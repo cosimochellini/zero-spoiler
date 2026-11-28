@@ -58,11 +58,14 @@ const STATUSES = [
   { id: 'kurton', chapter: 361, before: undefined, after: 'deceased' },
 ]
 
-// Each #1142 selection's targets at its chapter, from the scenes.
+// Each #1142 selection's targets the chapter before and at its pin: the
+// 360 diagram names Sevanti (Momoze, Marayam), Sayird stabs Kurton at 360
+// and is restrained at 361, Vergei's contract scene is 361.
 const SELECTIONS = [
   {
     id: 'momoze-hui-guo-rou',
     chapter: 360,
+    before: ['nasubi-hui-guo-rou', 'tserriednich-hui-guo-rou', 'hanzo'],
     targets: [
       'sevanti-hui-guo-rou',
       'nasubi-hui-guo-rou',
@@ -73,6 +76,11 @@ const SELECTIONS = [
   {
     id: 'marayam-hui-guo-rou',
     chapter: 360,
+    before: [
+      'nasubi-hui-guo-rou',
+      'tserriednich-hui-guo-rou',
+      'biscuit-krueger',
+    ],
     targets: [
       'sevanti-hui-guo-rou',
       'nasubi-hui-guo-rou',
@@ -80,10 +88,16 @@ const SELECTIONS = [
       'biscuit-krueger',
     ],
   },
-  { id: 'sayird', chapter: 361, targets: ['kurapika', 'kurton'] },
+  {
+    id: 'sayird',
+    chapter: 361,
+    before: ['kurapika', 'bill'],
+    targets: ['kurapika', 'kurton'],
+  },
   {
     id: 'vergei',
     chapter: 361,
+    before: [],
     targets: ['momoze-hui-guo-rou', 'sevanti-hui-guo-rou'],
   },
 ]
@@ -133,7 +147,13 @@ describe.each(LOCALES)('Kakin phase 2 in %s', (locale) => {
 
   it.each(SELECTIONS)(
     'selects $id’s targets at chapter $chapter',
-    ({ id, chapter, targets }) => {
+    ({ id, chapter, before, targets }) => {
+      expect(
+        relationshipsPage(
+          id,
+          read({ mode: 'chapter', chapter: chapter - 1 }),
+        ).map(({ person }) => person.id),
+      ).toStrictEqual(before)
       expect(
         relationshipsPage(id, read({ mode: 'chapter', chapter })).map(
           ({ person }) => person.id,

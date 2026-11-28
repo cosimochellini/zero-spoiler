@@ -9,7 +9,7 @@ records are drawn in #1156 (part of #917); chronicles belong to #918.
 
 | Character  |                         Chapter | Naming evidence                                                                                                                               |
 | ---------- | ------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Vergei     | Filed by #1142 at 361 (phase 2) | The synopsis says he introduces himself to Kurapika by telephone.                                                                             |
+| Vergei     | Filed by #1142 at 361 (phase 2) | Not the gate: at 373 he introduces himself to Kurapika by telephone, which opens his Kurapika selection.                                      |
 | Ken’i Wang |                             379 | The synopsis says Wang introduces himself as the underboss. His character page identifies the same meeting and name.                          |
 | Cashew     |                             379 | The synopsis explicitly reveals the witness as a Heil-Ly member named Cashew. The earlier appearance at 378 is not used as a gate.            |
 | Keeney     |                             381 | A caller tells Melody that Keeney will lead the operation to stop the princes from escaping. Chapter 377 identifies him only in the synopsis. |
