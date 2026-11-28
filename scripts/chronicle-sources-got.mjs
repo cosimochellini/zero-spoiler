@@ -228,6 +228,14 @@ const BWB_187 = `${ASOS_AWOIAF}43`
 const BWB_191 = `${ASOS_AWOIAF}47`
 const BWB_194 = `${ASOS_AWOIAF}50`
 const BWB_196 = `${ASOS_AWOIAF}52`
+// The Jaime, Brienne and Harrenhal cast of the third stage (#1663): Jaime I
+// to VI of A Storm of Swords, site chapters 145 to 188.
+const HAR_145 = `${ASOS_AWOIAF}1`
+const HAR_155 = `${ASOS_AWOIAF}11`
+const HAR_165 = `${ASOS_AWOIAF}21`
+const HAR_175 = `${ASOS_AWOIAF}31`
+const HAR_181 = `${ASOS_AWOIAF}37`
+const HAR_188 = `${ASOS_AWOIAF}44`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -1711,6 +1719,58 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:137': {
       source: `${SHOW}Jaime_Lannister`,
       note: 'Jaime Lannister page: her childhood, the three hanged women, then his mockery of her service and her answer that she serves Catelyn, the three Stark soldiers killed, his question and her loyalty to Catelyn’s task (GOT210).',
+    },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'Show: the Riverlands synopsis and the Jaime page: the leash, Renly served and fancied, Renly and Loras “the worst kept secret at court”, the farmer avoiding the roads, the order to kill him refused, the spare sword at the bridge, the fight in manacles after a year in a cell, the exhaustion, and Locke’s Bolton riders taking them prisoner (GOT302). Jaime III (site 165), which the episode adapts, orders it.',
+    },
+    '23:165': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis and the Jaime page: tied back to back, the warning and the advice not to resist, Brienne’s answer, the camp, Lord Selwyn’s heir and the Sapphire Isle, her weight in sapphires if unharmed, Locke calling his men back, the bribes, the stump as a chopping block and the carving knife (GOT303). Jaime III (site 165), which the episode adapts, orders it; the books tell the hand at Jaime IV (175).',
+    },
+    '24:175': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis and the Jaime page: the hand around his neck, the fever, the fall into the mud, the horse piss Locke hands him, the stolen sword in his left hand, hoping to die with a sword in his hand, the refusal to eat, “he was that hand”, revenge, Brienne’s scorn that gets him eating, and the unanswered question (GOT304). Jaime IV (site 175), which the episode adapts, orders it.',
+    },
+    '25:181': {
+      source: EPISODE_25,
+      note: 'Show: the Harrenhal synopsis and the Jaime page: Cersei alive and Stannis repulsed, Qyburn cutting out the rot, the bath, the jibe about Renly, the apology and the truce, the wildfire under the city, the sack, Tywin’s head and the order to burn the city, the pyromancer killed first and then Aerys, Stark who would not hear him, the faint into her arms, and “Jaime. My name is Jaime” (GOT305). Jaime V (site 181), the bath the episode adapts, orders it.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Harrenhal synopsis and the Jaime and Roose pages: the meat cut with one hand and Brienne helping, the safest course of killing them both, wars cost money, Tywin making time for his son, King’s Landing once he is well enough on condition he clear Bolton of the maiming, Brienne kept for abetting treason despite Jaime’s protests (GOT306). Jaime V (site 181), which the episode adapts, orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: the Harrenhal synopsis and the Jaime page: the debt, the pledge to return Catelyn’s daughters, the regards for Tywin and for Robb, Qyburn on the refused ransom and the men’s sport, the reward and the threat of Tywin’s retribution that turn the escort back, the bear pit and the wooden sword, the leap, the crossbow and the departure with Brienne (GOT307). Steelshanks, the books’ record alone, stays “the captain”. Jaime VI (site 188), which the episode adapts, orders it.',
+    },
+    '30:206': {
+      source: EPISODE_30,
+      note: 'Show: the King’s Landing synopsis and the Jaime and Brienne pages: arriving unrecognized with Brienne and Qyburn, the cart and “Country Boy”, Brienne’s reassuring smile, the Red Keep, Cersei admiring a seashell, her name, and her look at his stump (GOT310). Jaime VII (site 206), the chapter the episode adapts for his arrival, orders it, as Cersei’s story of the episode.',
+    },
+    '21:145': {
+      source: HAR_145,
+      note: 'Books only: Jaime I (site 145), cached synopsis: the oath sworn at sword point and drunk, the chains, the skiff on the Red Fork, Cleos shaving his head, the hanged wenches by the burned inn and Jaime’s mockery, Ser Robin Ryger’s galley from Riverrun, the challenge to single combat, the boulder from the cliff, and Brienne motivated only by her oath to Catelyn. No season-3 episode adapts the chapter (the “In the books” lists); 21, the season’s first, orders it.',
+    },
+    '22:155': {
+      source: HAR_155,
+      note: 'Books only: Jaime II (site 155), cached synopsis: the Inn of the Kneeling Man, the three horses, the cook’s path through the woods refused and the ambush Jaime suspects, why he joined the Kingsguard, Cersei’s word that Tywin meant to wed him to Lysa Arryn and her plan of the white cloak, Tywin resigning as Hand and taking Cersei to Casterly Rock, Aerys killed in the throne room, and Eddard finding him on the Iron Throne with the king’s blood on his hands. No episode adapts the chapter; 22, the inn’s show order, orders it.',
+    },
+    '22:chapter': {
+      source: HAR_165,
+      note: 'Books only: Jaime III (site 165), cached synopsis: deserted Maidenpool, the archers, Cleos dead, Cleos’s sword, Brienne stronger than him, beaten in a brook, the Brave Companions, Urswyck on Vargo named Lord of Harrenhal, Timeon on the change of sides, Rorge’s blow, the Sapphire Isle and the gold of Casterly Rock, the slap, and Vargo’s message for his father. The arakh falls as the chapter ends; Jaime IV (175) tells the hand, so the story stops before it. Episode 22, which adapts the capture, orders it.',
+    },
+    '25:175': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the hand cut off by Zollo, the infection and the fever, the Mummers coming to rape Brienne, taking her mind far away as he did when Aerys burned Rickard Stark, “sapphires” shouted for the Goat to hear, her thanks, a Lannister always pays his debts, Hoat presenting him to a disgusted Roose, Qyburn cleansing and bandaging the stump, and Brienne’s wounds. Episode 25, which adapts the arrival at Harrenhal, orders it.',
+    },
+    '26:chapter': {
+      source: HAR_181,
+      note: 'Books only: Jaime V (site 181), cached synopsis: the bathhouse and the dizziness, the caches of wildfire, “naught but ashes”, Tywin’s head, Rossart killed and then Aerys, Garigus and Belis hunted down, Brienne calling for Qyburn, Roose agreeing that Jaime carry word absolving him, and Brienne kept as Vargo’s prize. Episode 26, which adapts the talk with Roose, orders it.',
+    },
+    '27:chapter': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: the warm regards and “So long as you give mine to Robb Stark”, Steelshanks Walton and two hundred Dreadfort men, Qyburn on the three hundred dragons and Vargo wanting more, the fever dream and Brienne’s burning sword against the shades, the threat to Walton, the bear pit and the tourney sword, the leap, the quarrels, and “he had dreamed of her”. Episode 27, which adapts the chapter, orders it.',
     },
   },
   'tywin-lannister': {
@@ -3593,6 +3653,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}47`,
       note: 'Arya VII (site 104) brings him in with Amory’s column; Arya VIII (site 112) has his threat and the fear when she asks for Jaqen; Arya IX (site 121) has the kettle carried alone and the cells unlocked for Robett Glover’s men. Episode 18 orders it.',
     },
+    '22:165': {
+      source: HAR_165,
+      note: 'Books only: Jaime III (site 165), cached synopsis: the Brave Companions under Urswyck, Timeon, and Rorge hitting Jaime in the stomach. The Ice and Fire Wiki’s Rorge page: the foraging party, the threat goaded by Timeon, the joy in beating Jaime after his insult, and the bloody surcoat from Cleos’s corpse. His Brave Companions step is at 22/165. Episode 22 orders it.',
+    },
+    '25:175': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the Mummers come to rape Brienne and Jaime’s “sapphires” for the Goat to hear. The Ice and Fire Wiki’s Rorge page: with Zollo and Shagwell the Fool, the argument over who goes first, Jaime thwarting them; its Vargo Hoat page: Vargo stopping them for her weight in sapphires. A Wiki of Ice and Fire’s Brienne of Tarth page (cached) names the three, citing Chapter 31. Episode 25 orders it.',
+    },
   },
   'biter': {
     '12:79': {
@@ -5357,6 +5425,42 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}39`,
       note: 'Catelyn V (site 113): Roose, who took the ruby ford and the crossroads, ordered by Edmure to take Harrenhal with Helman Tallhart’s levies from the Twins, his marriage to one of Lord Walder’s daughters, Catelyn’s objection that Robb left those men to keep Walder Frey faithful. Episode 17 orders it.',
     },
+    '22:179': {
+      source: EPISODE_22,
+      note: 'Show: the Roose page: Harrenhal found abandoned, Roose assuring Rickard Karstark that the dead will be avenged (GOT301); the Riverlands synopsis: the two ravens, Hoster Tully’s death, the letter from his bastard son on the ironborn torching Winterfell, no sighting of Bran or Rickon, and Roose left to hold Harrenhal while Robb rides for Riverrun (GOT302). Hoster, Edmure and Riverrun open on screen at 23 and Ramsay at 30, so they stay unnamed. Catelyn IV (site 179), the chapter of the same news, orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the Harrenhal synopsis and the Roose page: Locke presenting the captives, the hand around Jaime’s neck, Roose angered and ordering it disposed of, the Blackwater told slowly and calmly as if Cersei were dead, Cersei alive and Tywin repulsing Stannis, Jaime collapsing, and Qyburn called (GOT305). Jaime IV (site 175), which the episode adapts, orders it.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Harrenhal synopsis and the Roose page: the dinner negotiation, murdering both and disposing of the bodies as the safest course, Roose unperturbed by Tywin as an enemy with the war keeping him occupied, Jaime released on condition he tell Tywin Bolton had no part in the hand, and Brienne kept to be charged with treason (GOT306). Jaime V (site 181), which the episode adapts, orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: the Harrenhal synopsis and the Roose and Qyburn pages: Roose about to depart for the Twins under Robb’s orders, the escort under one of his captains, the regards for Tywin and Jaime’s for Robb, his theory about Qyburn’s chain, and Locke left in charge, with Brienne in his custody (GOT307). Steelshanks, the books’ record alone, stays “one of Roose’s captains”. Jaime VI (site 188), which the episode adapts, orders it.',
+    },
+    '29:195': {
+      source: EPISODE_29,
+      note: 'Show: the Twins synopsis and the Roose page: seated beside Catelyn, Walder’s toast and “The Rains of Castamere”, the arm and the mail beneath his sleeve, the grin, the slap and the warning, Roose fleeing to safety as the Freys attack, the halt to the slaughter, Robb standing, “The Lannisters send their regards” and the stab to the heart (GOT309). His affiliation step is at 29/195. Catelyn VII (site 195), which the episode adapts, orders it; the books name no killer there (owner, 2026-11-28), so Roose has no book story at 195.',
+    },
+    '30:197': {
+      source: EPISODE_30,
+      note: 'Show: the Twins synopsis and the Roose page: the massacre in the camp watched from a tower, the gloating with Walder the next morning, Warden of the North, the Blackfish’s escape, Robb never once listening to his advice, Winterfell’s ruin, Ramsay Snow offering mercy to the ironborn for Theon, and “his own way of doing things” (GOT310). His Warden step is at 30/197. Tyrion VI (site 197), where the books tell the title, orders it.',
+    },
+    '25:chapter': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: Hoat presenting the Kingslayer to Roose Bolton, the fever and the hacked-off hand, Roose disgusted, Qyburn to cleanse the stump and bandage it, and Brienne’s wounds. Episode 25, which adapts the arrival, orders it.',
+    },
+    '26:chapter': {
+      source: HAR_181,
+      note: 'Books only: Jaime V (site 181), cached synopsis: Walda Frey wed for her weight in silver, Arya lost for a time and found, to be returned safely to the north, Harrenhal given to Vargo, a stranger to the Seven Kingdoms, because the prize was poisoned, the hand cut off for the Karstark bargain, Lord Karstark beheaded by Robb, the fear that Tywin will blame Bolton, Jaime’s word absolving him, and Brienne kept for Vargo. Walda is Lord Walder’s granddaughter (owner, 2026-11-28) and has no record. Episode 26, which adapts the talk, orders it.',
+    },
+    '27:chapter': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: Harrenhal left to Vargo Hoat, the march for the Twins, Steelshanks Walton and two hundred Dreadfort men, the warm regards for Tywin and “So long as you give mine to Robb Stark”, the return for Brienne, and the escort outnumbering the Mummers two to one. Qyburn monitoring Jaime’s wounds is A Wiki of Ice and Fire’s Qyburn page (cached). Episode 27, which adapts the chapter, orders it.',
+    },
   },
   'galbart-glover': {
     '8:episode': {
@@ -5578,6 +5682,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}45`,
       note: 'Catelyn V (site 113) has his men hanged; Catelyn VI (site 119) has the wine sent, the drunken prisoner of little use, Sansa alone at court looking drawn, Catelyn wondering whether Arya is hidden or dead. Episode 17 orders it.',
     },
+    '22:165': {
+      source: HAR_165,
+      note: 'Books only: Jaime I (site 145): the head shaved and the names Cleos suggests for the hanged women; Jaime II (site 155): the Inn of the Kneeling Man and the skiff left there; Jaime III (site 165): deserted Maidenpool, the archers, Cleos struck, thrown, his foot stuck in the stirrup, dragged with his head bouncing on the ground, and found dead (cached synopses). The envoy is A Wiki of Ice and Fire’s Brienne of Tarth page (cached). His death step is at 22/165. Episode 22 orders it.',
+    },
   },
   'talisa-maegyr': {
     '16:100': {
@@ -5683,6 +5791,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:138': {
       source: `${ACOK_AWOIAF}64`,
       note: 'Arya X (site 138): the staked heads of servants, Harrenhal to go to Vargo when Roose goes north, Arya to serve “the goat”, the lie to Gendry about the feet. Episode 18 orders it.',
+    },
+    '22:165': {
+      source: HAR_165,
+      note: 'Books only: Jaime III (site 165), cached synopsis: the Brave Companions, Urswyck on Vargo named Lord of Harrenhal (the synopsis does not say by whom), Timeon on the change from the Lannisters to the Starks, the small sept sacked, the ransom from Lord Tywin and Vargo’s message for Jaime’s father. His Lord of Harrenhal step is at 22/165. The arakh falls as the chapter ends, so the hand waits for his next story. Episode 22 orders it.',
+    },
+    '26:181': {
+      source: HAR_181,
+      note: 'Books only: Jaime IV (site 175): Zollo’s stroke, “sapphires” for the Goat to hear and Hoat presenting the Kingslayer to Roose; Jaime V (site 181): the hand sent to Tywin as a grisly token, the plan to return Jaime to Rickard Karstark for his daughter’s hand, safe in Karhold, Karstark beheaded by Robb, the poisoned prize, and Brienne left so as not to deprive Lord Vargo of both his prizes (cached synopses). That he stops the rape for the ransom is the Ice and Fire Wiki’s Vargo Hoat page. Episode 26, which adapts the talk with Roose, orders it.',
+    },
+    '27:188': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: Roose gone for the Twins, the three hundred dragons and the sapphires, the bandage where Brienne bit off his ear, the pit and the tourney sword, Vargo refusing to pull her up, the quarrels, the Mummers outnumbered two to one, the plea to say he had been merciful and the promised ransom. That he throws her in after the bite is the Ice and Fire Wiki’s Vargo Hoat page. Episode 27, which adapts the chapter, orders it.',
     },
   },
   // Stannis, Renly and the stormlands (#1485).
@@ -5918,6 +6038,58 @@ export const GAME_OF_THRONES_SOURCES = {
     '17:chapter': {
       source: ST_129,
       note: 'Catelyn VII (site 129): Riverrun celebrating, Catelyn alone with Brienne, the message of her sons’ deaths at Theon’s hands, the wine sent to Jaime, Brienne left outside the cell at midnight, and Catelyn calling for her sword when Jaime mocks Eddard. Episode 17 adapts the chapter.',
+    },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'Show: the Riverlands synopsis and the Brienne page: Renly served and loved, the angry denial of supporting Stannis, the “filthy lies” about Renly and Loras, the leash and watching him urinate, the farmer she will not kill, the bridge, the spare sword, the kicks and punches, Jaime slumping in exhaustion, and Locke’s Bolton riders (GOT302). Her captivity step is at 22/165. Jaime III (site 165), which the episode adapts, orders it.',
+    },
+    '23:165': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis and the Brienne page: tied back to back, the warning, fighting even if they kill her, dragged off kicking and screaming, Lord Selwyn’s sole heir, the Sapphire Isle and her weight in sapphires, Locke calling his men back, the tree, and Jaime’s hand that night (GOT303). Jaime III (site 165), which the episode adapts, orders it.',
+    },
+    '24:175': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis and the Brienne page: the prisoners led toward Harrenhal, Jaime’s fever, the refusal to eat, “he was that hand”, revenge, the first time something is taken from him, the eating, and the question why he helped her, left unanswered (GOT304). Jaime IV (site 175), which the episode adapts, orders it.',
+    },
+    '25:181': {
+      source: EPISODE_25,
+      note: 'Show: the Harrenhal synopsis and the Brienne page: Locke presenting them to Roose, the bathhouse, Jaime afraid of passing out and drowning, the jibe about Renly, Brienne standing up, the apology and the truce, the wildfire and the Mad King, the shocked question, the faint, the call for help for the “Kingslayer” and “My name is Jaime” (GOT305). Jaime V (site 181), the bath the episode adapts, orders it.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Harrenhal synopsis and the Jaime, Brienne and Roose pages: the supper, the meat she helps him cut, killing them both as the safest course, King’s Landing on condition he clear Bolton, and Brienne kept for abetting treason despite Jaime’s protests (GOT306). Jaime V (site 181), which the episode adapts, orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: the Harrenhal synopsis and the Brienne page: the debt and the pledge, Locke refusing Lord Selwyn’s three hundred gold dragons over the sapphire mines, the bear pit, the wooden sword, the mocking song, the leap, Steelshanks’s crossbow, the two pulled out and Locke unable to stop them (GOT307). Her release step is at 27/188. Jaime VI (site 188), which the episode adapts, orders it.',
+    },
+    '30:206': {
+      source: EPISODE_30,
+      note: 'Show: the King’s Landing synopsis and the Jaime and Brienne pages: Jaime, Brienne and Qyburn arriving, Jaime apprehensive at being recognized, the worker with the cart and “Country Boy”, Brienne’s reassuring smile, and Jaime heading for Cersei in the Red Keep (GOT310). The oath to Catelyn is her sworn task since season 2. Jaime VII (site 206), the chapter the episode adapts for the arrival, orders it, as Jaime’s story of the episode.',
+    },
+    '21:145': {
+      source: HAR_145,
+      note: 'Books only: Jaime I (site 145), cached synopsis: the skiff on the Red Fork, the chains, the exchange for Sansa and Arya, the mutual contempt, the wenches hanged by the burned inn for servicing Lannister men, the galley sent to return the Kingslayer to Riverrun, Jaime’s distraction, the cliff and the boulder, and the oath she swore to Catelyn as her only motive. Ser Robin Ryger’s master, Edmure, opens on screen only at 23, so the galley is “from Riverrun”. No season-3 episode adapts the chapter; 21 orders it.',
+    },
+    '22:155': {
+      source: HAR_155,
+      note: 'Books only: Jaime II (site 155), cached synopsis: the boy with the crossbow and Brienne’s “they mean no harm”, the cook’s warnings about the outlaws, the three horses for a golden dragon each and the skiff, “robbed blind”, the night at the inn refused, the path south by east through the woods and Brienne heading south instead, the ambush Jaime suspects, the denial that she killed Renly, and the wake before dawn. No episode adapts the chapter; 22, the inn’s show order, orders it.',
+    },
+    '22:chapter': {
+      source: HAR_165,
+      note: 'Books only: Jaime III (site 165), cached synopsis: Cleos killed by the archers, Cleos’s sword, the long fight, Brienne stronger than Jaime, forced into a brook, the Brave Companions, four sellswords capturing her, the warning and the advice, the Sapphire Isle and the ransom. Episode 22, which adapts the capture, orders it.',
+    },
+    '25:175': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the infected wound, the Mummers come to rape her, taking her mind far away, her stubbornness, “sapphires” for the Goat to hear, her thanks, Hoat presenting the captives to Roose, Qyburn and Brienne’s wounds. Episode 25, which adapts the arrival at Harrenhal, orders it.',
+    },
+    '26:chapter': {
+      source: HAR_181,
+      note: 'Books only: Jaime V (site 181), cached synopsis: the bathhouse, Aerys’s wildfire, why no one else knows (the Kingsguard’s secrets, Eddard who would never have believed him), the call for Qyburn, Brienne’s question about Arya, “lost for a time” and found, and “unconscionable of me to deprive Lord Vargo of both his prizes”. The pink gown is A Wiki of Ice and Fire’s Brienne of Tarth page (cached), citing Chapter 37. Episode 26, which adapts the talk with Roose, orders it.',
+    },
+    '27:chapter': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: Lord Selwyn’s three hundred dragons and Vargo wanting more for the sapphires, the bear pit and the tourney sword, the bandage where she bit off his ear, Jaime’s return and leap, Walton’s men filling the bear with quarrels, and “he had dreamed of her”. That Vargo has her thrown in after the bite is the Ice and Fire Wiki’s Vargo Hoat page. Her release step is at 27/188. Episode 27, which adapts the chapter, orders it.',
     },
   },
   'margaery-tyrell': {
@@ -6824,6 +6996,39 @@ export const GAME_OF_THRONES_SOURCES = {
     '27:187': {
       source: BWB_187,
       note: 'Arya VIII (site 187), cached synopsis: the earlier private talk with Lem, Tom and Greenbeard (Arya IV, Chapter 22), Beric called the Lord of Corpses, Lord Hoster dead, the maid at a feast with purple serpents in her hair, “blood child” and “dark heart”, the Twins and the wedding, and the song she always requests from Tom. Oldstones opens at 189, so the song goes unnamed. Episode 27, where the show tells the same stretch, orders it.',
+    },
+  },
+  // Jaime, Brienne and Harrenhal (#1663).
+  'qyburn': {
+    '21:175': {
+      source: EPISODE_21,
+      note: 'Show: the Harrenhal synopsis (the castle abandoned, two hundred prisoners massacred, one survivor) and the Qyburn page: the wound at his throat, waking as the northmen take the castle, giving Robb his name while Talisa tends him (GOT301). He opens here, so Jaime IV (site 175), his book gate, orders it (the FIRST test).',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the Harrenhal synopsis: Roose calling for Qyburn, the infected stump, “he won’t die”, the arm safest taken at the shoulder, no maester’s chain, stripped by the Citadel for experiments “too bold”, the elbow, Jaime’s left hand at his throat, cutting out the rot and burning it with boiling wine, the milk of the poppy refused, and the screams (GOT305). Jaime IV (site 175), which the episode adapts, orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: the Harrenhal synopsis and the Qyburn page: going with Jaime to keep treating the arm, Bolton’s theory about the chain, the experiments on the living to save lives, the lives Jaime has taken, half a million saved from the Mad King, Lord Selwyn’s three hundred gold dragons refused by Locke over the sapphires, the men likely to kill her for sport, and the ride back with Jaime and Steelshanks (GOT307). Steelshanks is the books’ record alone, so the story says “the escort”. Jaime VI (site 188), which the episode adapts, orders it.',
+    },
+    '25:chapter': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the infected wound and the fever on the way, Hoat presenting the Kingslayer, Roose disgusted that the Mummers hacked off his hand, Qyburn set to cleanse and bandage the stump, and Jaime asking him to see to Brienne’s wounds. That he was a maester and one of the Brave Companions stays out: the record files neither through 196. Episode 25, which adapts the chapter, orders it.',
+    },
+    '27:chapter': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: the escort under Steelshanks Walton, Pia declined and sent away, Lord Selwyn’s three hundred gold dragons and Vargo wanting more for the sapphires, Qyburn and Walton checking on Jaime after the fever dream, and the return to Harrenhal. A Wiki of Ice and Fire’s Qyburn page (cached) has him go back with the Bolton men. Episode 27, which adapts the chapter, orders it.',
+    },
+  },
+  'steelshanks-walton': {
+    '27:181': {
+      source: HAR_181,
+      note: 'Books only: A Wiki of Ice and Fire’s Steelshanks Walton page (cached): tall and dour (A Clash of Kings, Chapter 64), the steel greaves over his long legs (Chapter 3), part of Roose’s force that captured Harrenhal, and Roose naming him in Jaime V, “Steelshanks, he is called. A soldier of iron loyalty” (Chapter 37). Jaime V (site 181), cached synopsis: Jaime and Brienne before Roose, who agrees to send Jaime to his father (“Jaime agrees to carry word to his father absolving Bolton”). He opens here (the FIRST test); he is a soldier until Jaime VI (owner, 2026-11-28), so the story gives him no command. Episode 27 orders it, his show order.',
+    },
+    '27:188': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: Steelshanks Walton and two hundred Dreadfort men, the lake road on the eastern shore of the Gods Eye, the rest in the burned village refused, the fever dream, Walton insisting on King’s Landing until the threat that it was Walton, not Zollo, who chopped off the hand, the bear pit, the quarrels, and the escort outnumbering the Mummers two to one. His captaincy step is at this pair. Episode 27, which adapts the chapter, orders it.',
     },
   },
 }

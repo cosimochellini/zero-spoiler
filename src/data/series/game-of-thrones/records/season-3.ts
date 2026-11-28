@@ -1207,6 +1207,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles.qyburn,
     },
     'steelshanks-walton': {
       relationships: season3Relationships['steelshanks-walton'],
@@ -1248,6 +1249,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Bolton', en: 'House Bolton' },
         },
       ],
+      chronicle: season3Chronicles['steelshanks-walton'],
     },
     // #1640: Dragonstone. The three are the books' alone, and each opens at
     // Davos IV (chapter 180), the first chapter whose synopsis has his name
