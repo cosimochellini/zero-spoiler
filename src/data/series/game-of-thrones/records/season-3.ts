@@ -1275,6 +1275,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Florent', en: 'House Florent' },
         },
       ],
+      chronicle: season3Chronicles['axell-florent'],
     },
     'alester-florent': {
       relationships: season3Relationships['alester-florent'],
@@ -1302,6 +1303,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Florent', en: 'House Florent' },
         },
       ],
+      chronicle: season3Chronicles['alester-florent'],
     },
     'edric-storm': {
       relationships: season3Relationships['edric-storm'],
@@ -1324,6 +1326,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
+      chronicle: season3Chronicles['edric-storm'],
     },
     // #1641: Bran's road and Theon.
     // The show alone, so chapter 284 (Reek I of A Dance with Dragons, the

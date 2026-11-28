@@ -236,6 +236,12 @@ const HAR_165 = `${ASOS_AWOIAF}21`
 const HAR_175 = `${ASOS_AWOIAF}31`
 const HAR_181 = `${ASOS_AWOIAF}37`
 const HAR_188 = `${ASOS_AWOIAF}44`
+// The Dragonstone cast of the third stage (#1665): Davos I to IV of A Storm
+// of Swords, site chapters 149, 154, 169 and 180.
+const DRAG_149 = `${ASOS_AWOIAF}5`
+const DRAG_154 = `${ASOS_AWOIAF}10`
+const DRAG_169 = `${ASOS_AWOIAF}25`
+const DRAG_180 = `${ASOS_AWOIAF}36`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -5859,6 +5865,30 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ST_136,
       note: `Sansa VII (site 136): at dawn Dontos tells Sansa the battle is over and the city saved by Tywin and the Tyrells, the vanguard said to be led by Renly’s ghost. Tyrion XIII (${ST_133}) has half of Stannis’s fleet ablaze; Tyrion XIV (${ST_135}) has the sortie against his men at the King’s Gate and a great battle with Stannis’s men on the south shore. Episode 19 adapts them.`,
     },
+    '21:154': {
+      source: EPISODE_21,
+      note: 'Show: the Dragonstone synopsis: the shattered forces, Davos finding Stannis despondent and alone with Melisandre in the chamber of the Painted Table, the accusation of human sacrifice, her answer that Davos kept her from the battle and the blame for the burned men and his son, the knife, the guards and the dungeon; the Stannis Baratheon page: no one but Melisandre allowed to see him (GOT301). Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '23:169': {
+      source: EPISODE_23,
+      note: 'Show: the Dragonstone synopsis: Melisandre about to leave by boat, his fear that his enemies laugh at him, the Prince That Was Promised, something vital for his cause, Joffrey and Robb wanted dead, another son like the shadow refused because it would drain his life’s fire and could kill him, a king’s blood, others with his blood in their veins (GOT303); the Stannis Baratheon page adds that Renly laughed at him. Davos III (site 169), which the episode adapts, orders it.',
+    },
+    '25:169': {
+      source: EPISODE_25,
+      note: 'Show: the Dragonstone synopsis: the first visit to Selyse since the battle, the prayer over the fire, the confession cut short because Melisandre told her, no sin in the Lord of Light’s service, the three stillborn sons in jars, “nothing” and his answer, the distraction, Shireen told of the lost battle and of Davos the traitor in the dungeon, to be put out of her mind (GOT305). Davos III (site 169), Davos in the dungeon, is the episode’s Dragonstone chapter before the reading lessons, so it orders the story.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Dragonstone synopsis: Melisandre back with Gendry, the boy fed, bathed and clothed, the lamb and the knife, the visit to Davos’s cell and the sacrifice told, the boy who never did him wrong, the darkness and the great battle in the snow, the promise and the release, Gendry tied to the bed with leeches, and the three usurpers named as they burn (GOT308). Davos’s release is his status step at 28/180; Davos IV (site 180), the leeches, orders it.',
+    },
+    '30:207': {
+      source: EPISODE_30,
+      note: 'Show: the Dragonstone synopsis and the Stannis Baratheon page: Robb killed at the Twins and Melisandre making it seem the leeches did it, the sacrifice agreed over Davos’s protests, Gendry freed, the death sentence, the letter from the Night’s Watch, the duty and the men to rally, Melisandre burning it and agreeing that the true war is in the North, and the laugh at the Lord of Light’s humor (GOT310). Davos VI (site 207), the latest chapter the episode adapts, orders it; the show tells it alone in the stage.',
+    },
+    '28:chapter': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: Axell bringing Davos before the king, Alester to die for treason, Axell made to explain the Claw Isle plan, the folly, the angry Axell dismissed, Davos raised to lord, admiral of the narrow sea and Hand, Melisandre on the great battle, the cold and the endless night, the vision of men in black on a snowy hill, Edric to be burned for a king’s blood, the refusal and the three leeches named for Joffrey, Balon and Robb. Episode 28, Axell’s, Alester’s and Edric’s show gate, orders it.',
+    },
   },
   'melisandre': {
     '11:episode': {
@@ -5892,6 +5922,38 @@ export const GAME_OF_THRONES_SOURCES = {
     '14:chapter': {
       source: ST_116,
       note: 'Davos II (site 116): she shares Stannis’s pavilion and alone soothes his nightmares; Davos rows her beneath Storm’s End, asks if she is good or evil, “A champion of light and life”, calls her a liar for Cressen and Renly; Cressen poisoned himself, the walls warded against shadows from outside; she disrobes, pregnant, and births a shadow through a portcullis. Episode 14 adapts the chapter.',
+    },
+    '21:154': {
+      source: EPISODE_21,
+      note: 'Show: the Dragonstone synopsis and the Melisandre page: the burnings of those who speak against her, Stannis seeing no one but her, Davos finding them in the chamber of the Painted Table, the human sacrifices condemned, her answer that he urged Stannis to keep her from the battle and the implied blame for the dead and his son, the knife, the guards and the dungeon (GOT301). Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Dragonstone synopsis: the departure by boat, Stannis wanting her to stay, the Prince That Was Promised, something vital for his cause, another son like the shadow that killed Renly refused because it drains a man’s life force and could kill him, a king’s blood, not Stannis himself but others with his blood (GOT303). Davos III (site 169), which the episode adapts, orders it.',
+    },
+    '26:180': {
+      source: EPISODE_26,
+      note: 'Show: the Riverlands synopsis and the Melisandre page: Stannis’s men, High Valyrian, Thoros’s failed mission to convert Robert, the six deaths of Beric and her shock that Thoros should have such power, Beric on darkness beyond, someone the Lord of Light needs, two heavy sacks of gold for Gendry, Arya calling her a witch, the eyes she will shut forever and “we will meet again” (GOT306). The hideout stays unnamed: the hollow hill is the books’ record. Davos IV (site 180), which the episode adapts, orders it.',
+    },
+    '27:180': {
+      source: EPISODE_27,
+      note: 'Show: the Blackwater Bay synopsis and the Melisandre page: the wrecks of Stannis’s fleet and the battle she might have turned, born into slavery, surprised that Gendry does not know his father, and past the Red Keep the reveal that he is Robert’s bastard, the reason the City Watch hunted him (GOT307). Davos IV (site 180), which the episode adapts, orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Dragonstone synopsis: Gendry brought to Dragonstone, fed, bathed and clothed, the lamb and the knife, the lavish chamber and the seduction, tied to the bed with leeches, the demonstration Davos wanted of the power in king’s blood, the brazier, and Stannis naming Robb Stark, Balon Greyjoy and Joffrey (GOT308). Davos IV (site 180), which the episode adapts, orders it.',
+    },
+    '30:207': {
+      source: EPISODE_30,
+      note: 'Show: the Stannis Baratheon and Melisandre pages and the Dragonstone synopsis: Robb’s death twisted into the leeches’ work, the sacrifice prepared, Davos freeing Gendry, the death sentence, the Night’s Watch letter burned, the War of the Five Kings immaterial, the true war in the North and death marching on the Wall, and Davos not to be killed for his part to come (GOT310). Davos VI (site 207), the latest chapter the episode adapts, orders it; the show tells it alone in the stage.',
+    },
+    '23:chapter': {
+      source: DRAG_169,
+      note: 'Books only: Davos III (site 169), cached synopsis: the visit to Davos’s cell, keeping darkness at bay, Stannis too weak for another shadow, R’hllor and the Great Other whose name may not be spoken, fire and ice, the flames showing that he meant to murder her and his admission over his sons, Azor Ahai reborn amidst smoke and salt to wake dragons out of stone, and that he will serve R’hllor again. Episode 23 adapts the chapter.',
+    },
+    '28:chapter': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: after Davos is named Hand, Stannis speaks of battle and Melisandre, who has entered the room, answers, the great battle, the cold and the night that never ends, Westeros to unite under Stannis against the one whose name must not be spoken, the three leeches fat with Edric’s blood, this way both will and will not work, the better way a king’s blood in the flames to wake the stone dragon, one life for thousands, the refusal, and Joffrey, Balon and Robb named as the leeches burn. Episode 28, Edric’s show gate, orders it.',
     },
   },
   'davos-seaworth': {
@@ -5935,6 +5997,38 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ST_132,
       note: `Davos III (site 132): the Black Betha in the second line on the right, his doubts about Imry’s headlong attack, the chain seen but not raised, the fleets fighting in the river, the wildfire barge rammed, Davos overboard and the chain raised as the wrecks drift. Matthos killed on the Black Betha: ${ST_MATTHOS}, citing this chapter. Episode 19 adapts it.`,
     },
+    '21:154': {
+      source: EPISODE_21,
+      note: 'Show: the synopsis: rescued from the sea by Salladhor, Matthos’s death, Melisandre burning those who speak against her, Salladhor convinced to take him to Dragonstone, Stannis despondent and alone with her at the Painted Table, the condemnation, her answer and the blame for his son, the knife, the guards and the dungeon; the Davos Seaworth page has him dragged out protesting that she will lead them to ruin (GOT301). His imprisoned step is at 21/154. Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '25:198': {
+      source: EPISODE_25,
+      note: 'Show: the Dragonstone synopsis: Shireen sneaking down while the fat guard who drinks and sleeps is on duty, traitor because he disobeyed her father, still her friend, the book about Aegon the Conqueror and his dragons, he cannot read, she will teach him when that guard is on duty, lock them in cells, the quiet laugh, and the reading begun (GOT305). Davos V (site 198), where he is taught to read, is the chapter the episode adapts for it (its “In the books” list), so it orders the story.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Dragonstone synopsis and the Davos Seaworth page: his literacy improved, Stannis in his cell telling him of Gendry’s sacrifice, the boy who never did him wrong, Davos seeing that part of Stannis knows it is wrong, the great battle in the snow and the shadow he saw, the promise not to act against Melisandre and the release, then the leeches on Gendry as a demonstration and the three names (GOT308). His alive step is at 28/180; Davos IV (site 180) orders it.',
+    },
+    '30:207': {
+      source: EPISODE_30,
+      note: 'Show: the Dragonstone synopsis and the Davos Seaworth page: reading Stannis’s correspondence instead of more Aegon tales with Shireen, the letter from Maester Aemon of the Night’s Watch, Robb killed at the Twins, the horns, the argument, Gendry freed with a rowboat and directions to King’s Landing, the death sentence, the letter: Jeor Mormont dead and Samwell Tarly having seen the White Walkers’ army, the king’s duty and the troops to rally, Melisandre burning it and agreeing, and Stannis laughing (GOT310). Davos VI (site 207), the latest chapter the episode adapts, orders it; the show tells it alone in the stage.',
+    },
+    '21:149': {
+      source: DRAG_149,
+      note: 'Books only: Davos I (site 149), cached synopsis: washed up among the spears of the merling king, rainwater and tiny crabs, the chain and the wildfire, four sons lost, the missing finger bones, the prayer to the Mother blaming Melisandre and then himself, the striped hull of a Lysene ship of Salladhor’s, the rowboat and the question of which king he serves. His alive step is at 21/149, books only; episode 21 adapts the chapter.',
+    },
+    '25:154': {
+      source: DRAG_154,
+      note: 'Books only: Davos II (site 154), cached synopsis: Shayala’s Dance, the captain’s news of the defeat and the dirk meant for Melisandre, Salladhor in the harbor, Dale and Allard dead and Devan alive, the ship refused, the warning that Selyse and Melisandre burned Lord Guncer Sunglass and Ser Hubard Rambton’s sons as traitors, Shireen and the boy who resembles Robert playing with Patchface, the fingers remark, and the arrest by Axell and queen’s men for plotting to kill Melisandre. Axell and Edric open only at 180, so they are described. Episode 21 adapts the chapter; 25, Shireen’s show gate, orders it, because the story names her.',
+    },
+    '25:169': {
+      source: DRAG_169,
+      note: 'Books only: Davos III (site 169), cached synopsis: the cough and fever and Maester Pylos, Melisandre’s visit, the flames that showed he meant to kill her and his admission over his sons, R’hllor and the Great Other, Azor Ahai, his service to come, then Axell throwing his brother Alester, the Hand, into the cell, the letter to Tywin, Shireen offered to Tommen, and Davos’s answer that Stannis would rather die a king and would never wed his daughter to a child of incest. Axell and Alester open at 180, so they are described. Episode 25, which adapts the chapter and is Shireen’s show gate, orders it.',
+    },
+    '28:chapter': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: Axell taking the torch and leaving Alester in the dark, the threat in private over the Handship, Alester to die for treason, the Claw Isle plan and the folly, Axell dismissed, Davos made lord, admiral of the narrow sea and Hand, Melisandre on the great battle, Edric to be burned and the leeches instead. His Hand role and alive step are at 28/180; episode 28 orders it.',
+    },
   },
   'cressen': {
     '11:episode': {
@@ -5973,6 +6067,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ST_84,
       note: 'Davos I (site 84): the burning skipped as common in Lys, Tyrion in charge and Janos Slynt driven out, too few gold cloaks, gold not words and a swift strike, Renly gone from Highgarden with his army and new queen, the burnt sword not the true Lightbringer, and thirty thousand dragons more due. Episode 12, his show gate, orders it.',
     },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the synopsis and the Salladhor Saan page: Davos rescued from the sea, Salladhor having abandoned Stannis’s cause after the battle (worded as wanting no more part in his war, since his affiliation stays with the fleet), the hospitality, the attempt to dissuade him from killing Melisandre, who burns those who speak against her and calls them servants of darkness, two criminals best kept away, and the agreement to stay only long enough to see Davos ashore (GOT301). Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '21:chapter': {
+      source: DRAG_154,
+      note: 'Books only: Davos II (site 154), cached synopsis: Davos brought aboard Bountiful Harvest, a cog taken from Illyrio Mopatis, Salladhor happy he lives, named Lord of Blackwater Bay by Alester (the king’s new Hand, unnamed before 180), the offer of a ship refused, Stannis still owing him and seeing no one but Melisandre, the warning against killing her with Guncer Sunglass and Hubard Rambton’s sons burned as traitors, and Davos leaving. Episode 21 adapts the chapter.',
+    },
   },
   'selyse-baratheon': {
     '25:74': {
@@ -5983,11 +6085,23 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ST_84,
       note: 'Davos I (site 84): the sept wrecked by the queen’s men, the statues burning before the gates, Selyse echoing the prayer, the queen and her men chanting praises, Stannis impatiently escorting her inside, and Davos refusing to court her favor through the new god. Episode 25, her show gate, orders it.',
     },
+    '25:169': {
+      source: EPISODE_25,
+      note: 'Show: the Dragonstone synopsis and the Selyse Baratheon page: praying over a fire to the Lord of Light, the first visit since the battle, not to despair and he will be victorious, the confession cut short, Melisandre told her, no act in the Lord of Light’s service a sin, wept for joy at the son she never could give, the three stillborn sons in jars, given him nothing, Shireen a distraction, and not her place to question her king (GOT305). Davos III (site 169) orders it, as Stannis’s story at 25.',
+    },
   },
   'shireen-baratheon': {
     '25:74': {
       source: ST_74,
       note: 'Prologue (site 74): almost ten, scarred by greyscale, a princess now her father is king, the white raven from the Citadel with Patchface, dreams of dragons, the red woman’s dragon’s breath, the talking raven, the shadow song that frightens her, and Cressen’s proposal to send her to the Eyrie. Episode 25, her show gate, orders it.',
+    },
+    '25:198': {
+      source: EPISODE_25,
+      note: 'Show: the Dragonstone synopsis and the Shireen Baratheon page: drawing and singing in her room, Selyse dissuading Stannis, the lost battle, the Onion Knight who made her a toy ship, a traitor in the dungeon to be put out of her mind, the night visit while the drunk guard sleeps, the book about Aegon the Conqueror, friend still, and the reading lessons begun (GOT305). The song stays unnamed. Davos V (site 198), the reading lessons, orders it.',
+    },
+    '25:154': {
+      source: DRAG_154,
+      note: 'Books only: Davos II (site 154), cached synopsis: Shireen and Edric playing monsters and maidens with Patchface in Aegon’s Garden while Davos waits, the boy resembling Robert, his remark that his uncle Stannis should never have chopped off Davos’s fingers, and Axell arriving with queen’s men before he can say more. Edric and Axell open only at 180, so they are described. Episode 25, her show gate, orders it.',
     },
   },
   'brienne-of-tarth': {
@@ -7029,6 +7143,24 @@ export const GAME_OF_THRONES_SOURCES = {
     '27:188': {
       source: HAR_188,
       note: 'Books only: Jaime VI (site 188), cached synopsis: Steelshanks Walton and two hundred Dreadfort men, the lake road on the eastern shore of the Gods Eye, the rest in the burned village refused, the fever dream, Walton insisting on King’s Landing until the threat that it was Walton, not Zollo, who chopped off the hand, the bear pit, the quarrels, and the escort outnumbering the Mummers two to one. His captaincy step is at this pair. Episode 27, which adapts the chapter, orders it.',
+    },
+  },
+  'axell-florent': {
+    '28:180': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: bringing Davos before Stannis, taking the torch and leaving Alester in the dark, the threat in private to have Davos killed unless he helps Axell become Hand, the Claw Isle plan and the folly, and the enraged Axell dismissed. The arrest is Davos II (site 154) and Alester tossed into the cell Davos III (site 169), both cached. Castellan of Dragonstone is his record’s role. Episode 28, his show gate, orders it.',
+    },
+  },
+  'alester-florent': {
+    '28:180': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: left alone in the darkness when Axell takes the torch, and Stannis proclaiming he will die for treason. Davos III (site 169), cached: tossed into Davos’s cell, Hand since the Blackwater, the letter to Tywin offering peace, Stannis keeping Dragonstone and Storm’s End, Brightwater Keep for the Florents, Shireen for Tommen, the stone dragon called madness, and Davos’s answer. Episode 28, his show gate, orders it.',
+    },
+  },
+  'edric-storm': {
+    '28:180': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: Melisandre asking for him to be burned for the power in a king’s blood to wake the stone dragon, Stannis refusing, and the three leeches fat with his blood tossed one at a time into a brazier for Joffrey, Balon and Robb. Davos II (site 154), cached: monsters and maidens with Shireen and Patchface, the likeness to Robert and Renly, his reverence for his father, and the remark about Davos’s fingers. Episode 28, his show gate, orders it.',
     },
   },
 }
