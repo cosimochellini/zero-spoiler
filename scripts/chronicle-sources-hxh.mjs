@@ -3648,6 +3648,34 @@ export const HUNTER_X_HUNTER_SOURCES = {
       note: 'Chapter 349, owner-checked gate (#1141), with Nugui’s page: the rules (legal wives’ children, boarding and the departure ceremony, secrecy, cancellation before the horn, any means after, sole survivor as heir), the urn held out, the drop of blood and the hand inside.',
     },
   },
+  'woody': {
+    '148:359': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_359',
+      note: 'Chapter 359, owner-checked gate (#1142): the body found in the bathroom, the drained blood, the holes Kurapika finds and his question about Nen.',
+    },
+  },
+  'sayird': {
+    '148:360': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_360',
+      note: 'Chapter 360, owner-checked gate (#1142): the truthful answer about the succession war, the beasts asking if he is free, the small one that stays, the stabbing of the two bound guards and one other, and Bill’s confrontation.',
+    },
+    '148:361': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_361',
+      note: 'Chapter 361: the charge, the chain, the Steal Chain draining his aura, the creature leaving his ear, Little Eye named by Stealth Dolphin, the interrogation in the chair and the royal army taking him away.',
+    },
+  },
+  'kurton': {
+    '148:361': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_361',
+      note: 'Chapter 361, owner-checked gate (#1142): Bill names Kurton’s Conjuration ability (a boat or a car for five, using their aura) as the escape route lost with him; the other two routes need Pariston or Beyond. His death by Sayird’s knife is told at 360.',
+    },
+  },
+  'sevanti-hui-guo-rou': {
+    '148:361': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_361',
+      note: 'Chapter 361, with Vergei’s page: six guards left with Momoze, Marayam needing more, Vergei’s point about the contract, Momoze’s answer and Hanzo’s regret.',
+    },
+  },
   'benjamin-hui-guo-rou': {
     '148:349': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_349',
@@ -4163,6 +4191,10 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'vergei': {
+    '148:361': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_361',
+      note: 'Chapter 361, owner-checked gate (#1142), with Vergei’s page: the transfer to Marayam, the contract with Momoze, and his compliance once Momoze tells the guards to rest in the other room.',
+    },
     '148:374': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_374',
       note: 'Chapters 373–374: Vergei introduces himself on the phone while Hanzo finds Room 1013 empty (373); the insistence that they are still in Room 1013, the six suspects whom neither client can reach, the coalition, and the suspicion of Kurapika and of the Association (374).',
@@ -4521,6 +4553,10 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'balsamilco': {
+    '148:363': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_363',
+      note: 'Chapter 363, owner-checked gate (#1142): the order to bring Tserriednich alive, the parasite-type beasts and the ceremony limit, the two reasons for patience, the emergency call and the Hunters’ stalemate with the Dark Continent as their goal.',
+    },
     '148:403': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_403',
       note: 'Chapters 402–403: the cartridge and the vial in the shoe, the failed weapon that kills in half a day and erases its trace (402); the plan to infect Halkenburg in cross-examination, the soldier’s military sign language, the arrow through the wall, the “missed” report and the possession revealed at the chapter’s end (403). The signing soldier is Vict, filed at 404. Corrected after independent verification: order of events. The arrow hits him first, so both calls, the arrow that missed and the completed mission, are Halkenburg speaking in his body.',
@@ -4611,6 +4647,10 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'bill': {
+    '148:360': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_360',
+      note: 'Chapter 360, owner-checked gate (#1142): parasite-type Nen as a curse feeding on aura, the host unaware and tired, Bill refusing to resign, the Hunters’ real mission with Beyond and the three ways off the ship (chapter notes).',
+    },
     '148:412': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_412',
       note: 'Chapters 401 and 412: Bill in the room and his two hypotheses on the activation (401); the Shimanu correction, the masculine and feminine names, the whisper, and Oito’s two tones since setting sail (412).',

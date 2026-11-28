@@ -310,6 +310,55 @@ export const kakinChronicles = {
       },
     ),
   ],
+  // #1142: the deferred phase-2 names, filed at their owner-checked scenes.
+  'woody': [
+    told(
+      359,
+      { it: 'Senza sangue', en: 'Drained of blood' },
+      {
+        it: 'Al primo livello, una delle guardie di [[woble-hui-guo-rou|Woble]] trova Woody morto in bagno e dice a [[kurapika|Kurapika]] e agli altri che gli è stato tolto tutto il sangue. Kurapika gli toglie i vestiti e scopre fori su tutto il corpo. Crede che sia stato un attacco di Nen e chiede alle altre guardie se qualcuno di loro conosce il Nen.',
+        en: 'On Tier 1, one of [[woble-hui-guo-rou|Woble]]’s guards finds Woody dead in the bathroom and tells [[kurapika|Kurapika]] and the others that all his blood has been drained. Kurapika removes his clothes and finds holes all over the body. He believes it was a Nen attack and asks the other guards whether any of them know Nen.',
+      },
+    ),
+  ],
+  'sayird': [
+    told(
+      360,
+      { it: 'Sei libero?', en: 'Are you free?' },
+      {
+        it: 'Interrogato da [[kurapika|Kurapika]], Sayird dice la verità: non sapeva nulla della guerra di successione. Quando le bestie di Nen dei principi riempiono la stanza, una di loro gli chiede se è libero, e dopo che se ne sono andate una più piccola gli resta attaccata. Poco dopo Sayird accoltella le due guardie legate e un collega. [[bill|Bill]] lo affronta, e Sayird risponde che, siccome era libero, gli è stato chiesto di farlo.',
+        en: 'Questioned by [[kurapika|Kurapika]], Sayird tells the truth: he knew nothing about the succession war. When the princes’ Nen beasts fill the room, one of them asks him if he is free, and once they leave, a smaller one stays on him. Soon after, Sayird stabs the two bound guards and a colleague. [[bill|Bill]] confronts him, and Sayird answers that since he was free, it asked him to do it.',
+      },
+    ),
+    told(
+      361,
+      { it: 'Little Eye', en: 'Little Eye' },
+      {
+        it: 'Sayird si lancia con il coltello, e [[kurapika|Kurapika]] lo blocca con la catena e lo atterra. Con la catena dell’indice gli toglie l’aura e la sua capacità: la piccola creatura esce dal suo orecchio e scappa. La capacità rubata si chiama Little Eye. Legato a una sedia, Sayird racconta di aver perso il controllo del corpo appena ha detto di essere libero. L’esercito reale lo porta via per interrogarlo.',
+        en: 'Sayird charges with the knife, and [[kurapika|Kurapika]] stops him with the chain and pins him down. With his index finger chain, Kurapika draws out his aura and his ability: the small creature crawls out of his ear and escapes. The stolen ability is called Little Eye. Tied to a chair, Sayird says he lost control of his body the moment he said he was free. The royal army takes him away for questioning.',
+      },
+    ),
+  ],
+  'kurton': [
+    told(
+      361,
+      { it: 'La via di fuga perduta', en: 'The lost way out' },
+      {
+        it: 'Kurton è una delle tre persone accoltellate da [[sayird|Sayird]]. Mentre [[kurapika|Kurapika]] tiene fermo Sayird, [[bill|Bill]] spiega che serviva proprio la capacità di Kurton: con la materializzazione poteva trasformarsi in una barca o in un’auto per cinque persone, usando anche la loro aura, e portare Oito e Woble giù dalla nave. Le altre due vie di fuga richiedono l’aiuto di Pariston o di Beyond.',
+        en: 'Kurton is one of the three people [[sayird|Sayird]] stabbed. While [[kurapika|Kurapika]] holds Sayird down, [[bill|Bill]] explains that Kurton’s was the ability they needed: with Conjuration he could turn into a boat or a car for five people, drawing on their aura too, and take Oito and Woble off the ship. The two other ways out need Pariston’s or Beyond’s help.',
+      },
+    ),
+  ],
+  'sevanti-hui-guo-rou': [
+    told(
+      361,
+      { it: 'Le guardie di Momoze', en: 'Momoze’s guards' },
+      {
+        it: 'Negli alloggi di [[momoze-hui-guo-rou|Momoze]], la regina Sevanchi dice alle guardie che con Momoze ne bastano sei, perché il fratello [[marayam-hui-guo-rou|Marayam]] ha bisogno di più protezione per sentirsi al sicuro. [[vergei|Vergei]] le ricorda che il contratto è con Momoze. Sevanchi chiede a Momoze se sa badare a sé stessa, e Momoze risponde di non preoccuparsi per lei. [[hanzo|Hanzo]] guarda la scena e si dispiace che Momoze debba sentire tutto questo.',
+        en: 'In [[momoze-hui-guo-rou|Momoze]]’s quarters, Queen Sevanti tells the guards that only six of them need to stay with Momoze, because her brother [[marayam-hui-guo-rou|Marayam]] needs more protection to feel safe. [[vergei|Vergei]] reminds her that their contract is with Momoze. Sevanti asks Momoze whether she can take care of herself, and Momoze answers not to worry about her. [[hanzo|Hanzo]] watches and feels sorry that Momoze has to hear all of this.',
+      },
+    ),
+  ],
   'benjamin-hui-guo-rou': [
     told(
       349,
@@ -1889,6 +1938,14 @@ export const kakinChronicles = {
   // New in phases 3 and 4 (chapters 371–400).
   'vergei': [
     told(
+      361,
+      { it: 'Un contratto con Momoze', en: 'A contract with Momoze' },
+      {
+        it: 'La regina [[sevanti-hui-guo-rou|Sevanchi]] trasferisce la maggior parte delle guardie di [[momoze-hui-guo-rou|Momoze]] al fratello [[marayam-hui-guo-rou|Marayam]]. Vergei, uno degli Hunter assunti, le fa notare che il loro contratto è con Momoze. Obbedisce quando Momoze stessa dice alle guardie di non preoccuparsi per lei e di andare a riposare nell’altra stanza.',
+        en: 'Queen [[sevanti-hui-guo-rou|Sevanti]] moves most of [[momoze-hui-guo-rou|Momoze]]’s guards to her brother [[marayam-hui-guo-rou|Marayam]]. Vergei, one of the hired Hunters, points out that their contract is with Momoze. He complies when Momoze herself tells the guards not to worry about her and to rest in the other room.',
+      },
+    ),
+    told(
       374,
       { it: 'Una telefonata diffidente', en: 'A suspicious call' },
       {
@@ -2698,6 +2755,14 @@ export const kakinChronicles = {
   ],
   'balsamilco': [
     told(
+      363,
+      { it: 'Pazienza', en: 'Patience' },
+      {
+        it: '[[benjamin-hui-guo-rou|Benjamin]] lascia il banchetto e chiede alle sue guardie di dire a Balsamilco di portargli [[tserriednich-hui-guo-rou|Tserriednich]] vivo. Balsamilco gli spiega le bestie di Nen di tipo parassita e ipotizza che Benjamin non riesca a vederle per un limite della cerimonia. Gli consiglia pazienza: muoversi da solo è pericoloso, e dopo l’annuncio di Kurapika gli altri campi conoscono il Nen. Secondo lui gli Hunter vogliono uno stallo, perché il loro vero obiettivo è il Continente Oscuro.',
+        en: '[[benjamin-hui-guo-rou|Benjamin]] leaves the banquet and asks his guards to tell Balsamilco to bring [[tserriednich-hui-guo-rou|Tserriednich]] to him alive. Balsamilco explains parasite-type Nen beasts and suggests that Benjamin cannot see them because of a limit of the ceremony. He advises patience: going alone is dangerous, and after Kurapika’s announcement the other camps know about Nen. He reasons that the Hunters want a stalemate, since their real goal is the Dark Continent.',
+      },
+    ),
+    told(
       403,
       { it: 'La freccia nel corridoio', en: 'The arrow in the corridor' },
       {
@@ -2855,6 +2920,14 @@ export const kakinChronicles = {
     ),
   ],
   'bill': [
+    told(
+      360,
+      { it: 'Il Nen di tipo parassita', en: 'Parasite-type Nen' },
+      {
+        it: '[[kurapika|Kurapika]] chiede a Bill se il Nen di tipo parassita agisce come una maledizione. Bill conferma: si nutre dell’aura di chi lo ospita, che non se ne accorge, non può controllarlo e si sente stanco. Kurapika gli chiede se vuole andarsene, ma Bill rifiuta: il loro compito è proteggere Woble e Oito. Spiega che la vera missione degli Hunter è raggiungere il Continente Oscuro con [[beyond-netero|Beyond]], e che ci sono tre modi per far scendere Oito e Woble dalla nave.',
+        en: '[[kurapika|Kurapika]] asks Bill whether parasite-type Nen works like a curse. Bill confirms it: it feeds on its host’s aura, and the host does not notice, cannot control it and feels tired. Kurapika asks him if he wants out, but Bill refuses: their job is to protect Woble and Oito. He explains that the Hunters’ real mission is to reach the Dark Continent with [[beyond-netero|Beyond]], and that there are three ways to get Oito and Woble off the ship.',
+      },
+    ),
     told(
       412,
       { it: 'Due pronunce', en: 'Two pronunciations' },
