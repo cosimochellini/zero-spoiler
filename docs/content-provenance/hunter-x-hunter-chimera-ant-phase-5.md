@@ -38,7 +38,7 @@ to standalone facts.
 | Mitene Union                                                                                                                   | Omitted. The report names the union and the three countries accepting refugees. There is no separate visit to the union as a place.                  |
 | Ming Jol-ik’s farm, hospital, Rose blast site, underground rooms                                                               | Omitted as unnamed settings or parts of an existing place.                                                                                           |
 | Chimera Ant Nest, D² Manufacturing Plant, Rokario, Doli City, Pata City, Tri-Orb Hotel, Meteor City, Luonton City, Mandai City | Existing arc records from phases 1–3. The original inventories give the gate and the scene for each.                                                 |
-| Miera Mountains, Balsa Islands, Kakin Empire and other map or report labels                                                    | Carry the earlier inventory dispositions. A label alone does not establish a named visit.                                                            |
+| Miera Mountains, Balsa Islands and other map or report labels (the Kakin Empire is filed at 186 by #1141)                      | Carry the earlier inventory dispositions. A label alone does not establish a named visit.                                                            |
 
 ## Full cast reconciliation
 

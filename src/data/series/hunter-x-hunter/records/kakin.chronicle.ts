@@ -219,8 +219,8 @@ export const kakinChronicles = {
         en: 'Eight wives, fourteen princes',
       },
       {
-        it: 'Il re ha otto mogli legittime, che gli hanno dato quattordici figli, tutti chiamati principi a prescindere dal sesso e numerati in ordine di nascita. Ha stabilito che solo i figli delle mogli legittime che salgono sulla nave possono contendersi il trono, e che l’unico sopravvissuto del viaggio sarà il nuovo re. Il suo maggiordomo [[nugui|Nugui]] spiega le regole ai principi. Naisubi crede che la successione sia l’uso storicamente corretto dell’urna che il primo re di Cakin aveva materializzato.',
-        en: 'The king has eight legal wives, who have given him fourteen children, all called princes whatever their gender and numbered in order of birth. He has ruled that only the children of his legal wives who board the ship may compete for the throne, and that the sole survivor of the voyage will be the next king. His butler, [[nugui|Nugui]], explains the rules to the princes. Nasubi believes that the contest is the historically correct use of the urn that Kakin’s first king conjured.',
+        it: 'Il re ha otto mogli legittime, che gli hanno dato quattordici figli, tutti chiamati principi a prescindere dal sesso e numerati in ordine di nascita. Ha stabilito che solo i figli delle mogli legittime che salgono sulla nave possono contendersi il trono, e che l’unico sopravvissuto del viaggio sarà il nuovo re. Il suo maggiordomo [[nugui|Nugui]] spiega le regole ai principi. Naisubi crede che la successione sia l’uso storicamente corretto dell’urna che il primo re di Cakin aveva creato.',
+        en: 'The king has eight legal wives, who have given him fourteen children, all called princes whatever their gender and numbered in order of birth. He has ruled that only the children of his legal wives who board the ship may compete for the throne, and that the sole survivor of the voyage will be the next king. His butler, [[nugui|Nugui]], explains the rules to the princes. Nasubi believes that the contest is the historically correct use of the urn that Kakin’s first king created.',
       },
     ),
   ],
@@ -257,8 +257,8 @@ export const kakinChronicles = {
       344,
       { it: 'Nessuno ad aspettarlo', en: 'No one to welcome him back' },
       {
-        it: '[[kurapika|Kurapika]] ripensa a come ha recuperato le serie di occhi scarlatti che ora custodisce. Guardando la foto di [[tserriednich-hui-guo-rou|Tserriednich]], che possiede le ultime, pensa a Pairo, un ragazzo del clan dei Kurata che non è più vivo. Il suo viaggio forse sta per cominciare davvero, ma non ha una casa a cui tornare né nessuno ad aspettarlo.',
-        en: '[[kurapika|Kurapika]] recalls how he recovered the sets of Scarlet Eyes he now keeps. Looking at a photo of [[tserriednich-hui-guo-rou|Tserriednich]], who owns the last of them, he thinks of Pairo, a boy of the Kurta clan who is no longer alive. His journey may finally be starting, but he has no home to return to and no one to welcome him back.',
+        it: '[[kurapika|Kurapika]] ripensa a come ha recuperato le serie di occhi scarlatti che ora custodisce. Guardando la foto di [[tserriednich-hui-guo-rou|Tserriednich]], che possiede le ultime, pensa a Pairo, un ragazzo del clan dei Kurata che non è più vivo. Il viaggio di Kurapika forse sta per cominciare davvero, ma lui non ha una casa a cui tornare né nessuno ad aspettarlo.',
+        en: '[[kurapika|Kurapika]] recalls how he recovered the sets of Scarlet Eyes he now keeps. Looking at a photo of [[tserriednich-hui-guo-rou|Tserriednich]], who owns the last of them, he thinks of Pairo, a boy of the Kurta clan who is no longer alive. Kurapika’s own journey may finally be starting, but he has no home to return to and no one to welcome him back.',
       },
     ),
   ],

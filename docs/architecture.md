@@ -253,15 +253,16 @@ key a story by its chapter as well. Chapters 371–400 (#1157) add 120 more for
 the 40 characters filed there and 44 returning ones, and chapters 401–420
 (#1159) 84 for the 22 filed there and 37 returning ones. #1141 files eight
 phase-1 names at the scenes the owner checked (Nasubi at 340 through Nugui at
-349), with their drawings and 12 stories, moves Oito to 350, and files the Kakin
-Empire at chapter 186, manga-only. Candidates whose naming stays unverified are
-deferred to #1142–#1144. Gyro is unanchored at 78 / 203. Silva, Killua's father,
-is named in episode 24 but in chapter 95 in the manga, so his record is
-unanchored at 24 / 95 (#834), as is Chrollo, shown from chapter 71 but named in
-the episodes only from 53 and filed at 54 / 71 (#900); Kikyo is named only in
-credits and supplements, and Hishita only in chapter 329 (#912). Every Hunter
-Exam character has a chronicle (#762); the Heavens Arena characters get theirs
-in #898. Records are not added from unnamed appearances or supplemental names.
+349), with their drawings and 11 stories, moves Oito to 350 with a story there,
+and files the Kakin Empire at chapter 186, manga-only. Candidates whose naming
+stays unverified are deferred to #1142–#1144. Gyro is unanchored at 78 / 203.
+Silva, Killua's father, is named in episode 24 but in chapter 95 in the manga,
+so his record is unanchored at 24 / 95 (#834), as is Chrollo, shown from chapter
+71 but named in the episodes only from 53 and filed at 54 / 71 (#900); Kikyo is
+named only in credits and supplements, and Hishita only in chapter 329 (#912).
+Every Hunter Exam character has a chronicle (#762); the Heavens Arena characters
+get theirs in #898. Records are not added from unnamed appearances or
+supplemental names.
 
 A Hunter x Hunter character's Nen type is a dated field of its own (`nen`,
 `Series.features.nen`, #922), shown as a row of the character's facts in the

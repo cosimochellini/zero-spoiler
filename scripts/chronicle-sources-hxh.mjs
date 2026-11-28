@@ -3595,7 +3595,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
     '148:349': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_349',
-      note: 'Chapter 349: eight legal wives and fourteen princes numbered by birth whatever their gender, the rules set out by the butler, the sole survivor as king (announced to Tserriednich at 348) and the king’s belief that the contest is the historically correct use of the urn the first king conjured.',
+      note: 'Chapter 349: eight legal wives and fourteen princes numbered by birth whatever their gender, the rules set out by the butler, the sole survivor as king (announced to Tserriednich at 348) and the king’s belief that the contest is the historically correct use of the urn the first king created (the synopsis’s word at 349; the Nen wording comes later).',
     },
   },
   'marione': {

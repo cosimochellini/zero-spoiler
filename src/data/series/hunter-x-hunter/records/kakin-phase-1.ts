@@ -1230,8 +1230,8 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         en: 'Kurapika’s childhood friend',
       },
       log: {
-        it: 'Kurapika guarda la foto del quarto principe e ripensa a Pairo: non ha più una casa né nessuno che lo aspetti.',
-        en: 'Kurapika looks at the Fourth Prince’s photo and thinks of Pairo: he has no home left and no one waiting for him.',
+        it: 'Kurapika guarda la foto del quarto principe e ripensa a Pairo. Kurapika stesso non ha più una casa né nessuno che lo aspetti.',
+        en: 'Kurapika looks at the Fourth Prince’s photo and thinks of Pairo. Kurapika himself has no home left and no one waiting for him.',
       },
       affiliation: [
         { ...at(344), value: { it: 'Clan dei Kurata', en: 'Kurta clan' } },

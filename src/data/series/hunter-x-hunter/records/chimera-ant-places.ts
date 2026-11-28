@@ -390,8 +390,8 @@ export const CHIMERA_ANT_PLACES: Record<
     region: 'mainland',
     arc: 'chimera-ant-arc',
     landmark: {
-      it: 'La foresta della ricerca di Kaito',
-      en: 'The forest of Kite’s survey',
+      it: 'Il campo di Kaito sull’acqua',
+      en: 'Kite’s camp by the water',
     },
     log: {
       it: 'Gon e Killua ci arrivano da Greed Island e trovano Kaito. Lui e il suo gruppo lavorano qui da tre anni per il governo, studiando gli animali e cercando nuove specie.',
