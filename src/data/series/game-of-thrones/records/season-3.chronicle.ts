@@ -56,6 +56,17 @@ import { inBooks, onScreen } from './chronicle'
  * Davos V (198) for the reading lessons of 25, and Davos VI (207) for 30. A
  * book story sits at the episode that adapts its chapter, or at 25,
  * Shireen's show gate, when it names her.
+ *
+ * Bran’s road and Theon (#1666) follow, with the Iron Islands. Here too
+ * every story is one medium’s. Theon’s captivity is the show’s alone (owner,
+ * 2026-11-28): its stories sit at Reek I of A Dance with Dragons (284), the
+ * chapter they adapt, and call his captor “the young man” until “Mhysa”
+ * (30), Ramsay’s show gate. Myranda, the show’s alone, opens at 27. Bran’s
+ * show stories sit at the Bran chapter of A Storm of Swords nearest their
+ * episode (Bran I, 153, for 22; Bran II, 168, for 24 to 27; Bran III, 184,
+ * for 29) and at Bran IV (200) for 30; the Iron Islands’ at The Wayward
+ * Bride (298), except Dagmer’s, at 30/344, the pair of his `deceased`
+ * step. A book story sits at the episode that adapts its chapter.
  */
 export const season3Chronicles = {
   'missandei': [
@@ -787,6 +798,17 @@ export const season3Chronicles = {
       {
         it: 'Edric Storm è un figlio bastardo del defunto re [[robert-baratheon|Robert]] e vive a Roccia del Drago. Al ritorno di [[davos-seaworth|Davos]] giocava a mostri e fanciulle nel giardino del castello con [[shireen-baratheon|Shireen]] e il giullare di lei. Il ragazzo, che somiglia a Robert e lo venera, aveva detto a Davos che suo zio [[stannis-baratheon|Stannis]] non avrebbe mai dovuto tagliargli le dita. Ora [[melisandre|Melisandre]] vuole che Edric Storm sia dato al fuoco: nel sangue di un re c’è potere, e lei crede che la sua morte risveglierebbe il drago di pietra. Stannis non vuole sentirne parlare. Getta invece in un braciere tre sanguisughe gonfie del sangue del ragazzo, una alla volta, e per ognuna nomina un falso re: Joffrey, Balon Greyjoy e Robb Stark.',
         en: 'Edric Storm is a bastard son of the late King [[robert-baratheon|Robert]], and lives on Dragonstone. When [[davos-seaworth|Davos]] came back, he found him playing monsters and maidens in the castle garden with [[shireen-baratheon|Shireen]] and her fool. The boy, who has Robert’s looks and reveres him, told Davos that his uncle [[stannis-baratheon|Stannis]] should never have cut off his fingers. Now [[melisandre|Melisandre]] wants Edric Storm given to the fire: there is power in a king’s blood, and she believes his death would wake the stone dragon. Stannis will not hear of it. Instead he throws three leeches fat with the boy’s blood into a brazier, one at a time, naming a false king for each: Joffrey, Balon Greyjoy and Robb Stark.',
+      },
+    ),
+  ],
+  // Bran’s road and Theon (#1666).
+  'myranda': [
+    onScreen(
+      [27, 284],
+      { it: 'L’erede di Pyke', en: 'The heir to Pyke' },
+      {
+        it: 'Myranda e un’altra giovane donna entrano nella segreta dove [[theon-greyjoy|Theon]] è legato a una croce. Lo liberano, lo stendono su un letto e lo accarezzano. Hanno sentito dire, raccontano, che l’erede di Pyke è ben dotato, e vogliono vederlo di persona. Theon teme un altro inganno del suo aguzzino, ma quando Myranda, spogliata dalla compagna, gli sale sopra, cede. Poi suona un corno ed entra il giovane che lo tortura. Theon cerca di fuggire e viene gettato a terra. Due uomini lo tengono fermo mentre il giovane lo evira, e Myranda guarda divertita.',
+        en: 'Myranda and another young woman come into the cellar where [[theon-greyjoy|Theon]] is chained to a cross. They free him, lay him on a bed and fondle him. They have heard, they say, that the heir to Pyke is well endowed, and they want to see for themselves. Theon fears another of his tormentor’s tricks, but when Myranda, stripped by her companion, straddles him, he gives in. Then a horn sounds and the young man who tortures him walks in. Theon tries to run and is knocked to the floor. Two men hold him down while the young man gelds him, and Myranda watches, amused.',
       },
     ),
   ],

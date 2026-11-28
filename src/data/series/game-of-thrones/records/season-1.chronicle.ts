@@ -8474,6 +8474,62 @@ export const season1Chronicles = {
         en: 'For three days Bran has lived as [[summer-direwolf|Summer]], watching Winterfell burn from the wolfswood, while his body lay hidden in the crypts. Jojen wakes him. They take swords from the tombs, [[hodor|Hodor]] shifts the stone from the door, and they find the castle in ashes and Maester [[luwin|Luwin]] dying in the godswood. After Luwin’s last counsel, Bran sets out north with Jojen, Meera, Hodor and Summer, while [[osha|Osha]] takes [[rickon-stark|Rickon]] another way. Winterfell is not dead, Bran thinks, only broken, like him.',
       },
     ),
+    onScreen(
+      [22, 153],
+      { it: 'Il ragazzo del sogno', en: 'The boy from the dream' },
+      {
+        it: 'In viaggio verso la Barriera con [[rickon-stark|Rickon]], [[osha|Osha]], [[hodor|Hodor]] e i meta-lupi, Bran sogna di nuovo il corvo con tre occhi. Prende la mira e lo manca, e un ragazzo che non conosce gli dice che non può colpire il corvo. Più tardi lo stesso ragazzo entra nel loro accampamento. Quando Osha gli arriva alle spalle con una lancia, la sorella di lui le punta un coltello alla gola. Sono [[jojen-reed|Jojen]] e [[meera-reed|Meera Reed]], venuti a proteggere i ragazzi Stark. Lungo la strada Jojen spiega a Bran che è un warg, e che è stato lui a raggiungerlo nel sogno.',
+        en: 'On the road north to the Wall with [[rickon-stark|Rickon]], [[osha|Osha]], [[hodor|Hodor]] and the direwolves, Bran dreams again of the three-eyed raven. He takes aim at it and misses, and a boy he does not know tells him he cannot shoot the raven. Later the same boy walks into their camp. When Osha creeps up behind him with a spear, his sister holds a knife to her throat. They are [[jojen-reed|Jojen]] and [[meera-reed|Meera Reed]], come to protect the Stark boys. On the road Jojen tells Bran that he is a warg, and that it was Jojen who reached him in his dream.',
+      },
+    ),
+    onScreen(
+      [24, 168],
+      { it: 'Seguire il corvo', en: 'Follow the raven' },
+      {
+        it: 'In un sogno condiviso con [[jojen-reed|Jojen]], Bran cammina nel bosco e vede di nuovo il corvo con tre occhi. Jojen gli dice che deve seguirlo, e quando il corvo si posa su un albero, seguirlo vuol dire arrampicarsi. Bran comincia a salire, ma il ricordo della caduta dalla torre di Grande Inverno lo terrorizza. Rivede la madre [[catelyn-stark|Catelyn]] che gli fa promettere di non arrampicarsi mai più, la promessa che ha infranto. Spaventato dalle sue grida, Bran cade dall’albero. Lui e Jojen si svegliano nell’accampamento, delusi.',
+        en: 'In a dream he shares with [[jojen-reed|Jojen]], Bran walks through the woods and sees the three-eyed raven again. Jojen tells him he must follow it, and when the raven lands in a tree, following it means climbing. Bran starts up the tree, but the memory of his fall from the tower at Winterfell terrifies him. He sees his mother [[catelyn-stark|Catelyn]] making him promise never to climb again, the promise he broke. Frightened by her shouting, Bran falls from the tree. He and Jojen wake in their camp, disappointed.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'Il mulino nella tempesta', en: 'The mill in the storm' },
+      {
+        it: 'Il gruppo di Bran attraversa il Dono, terre buone e deserte a sud della Barriera, e si ripara da un temporale in un mulino abbandonato. Fuori, i bruti catturano un vecchio che alleva cavalli. Il tuono spaventa [[hodor|Hodor]], che si mette a gridare, e Bran, cercando di farlo tacere, entra nella sua mente e lo fa svenire. Su insistenza di [[jojen-reed|Jojen]] entra poi in [[summer-direwolf|Estate]], che insieme a [[shaggydog|Cagnaccio]] uccide due bruti che minacciano il suo fratellastro [[jon-snow|Jon]]; Jon riesce a fuggire. Quella notte Bran manda [[rickon-stark|Rickon]] all’Ultimo Focolare con [[osha|Osha]] e Cagnaccio, mentre lui intende passare la Barriera con i Reed.',
+        en: 'Bran’s party crosses the Gift, good empty land south of the Wall, and shelters from a storm in an abandoned mill. Outside, wildlings capture an old man who breeds horses. The thunder frightens [[hodor|Hodor]] into shouting, and Bran, trying to quiet him, slips into his mind and knocks him out. At [[jojen-reed|Jojen]]’s urging he then enters [[summer-direwolf|Summer]], who with [[shaggydog|Shaggydog]] kills two wildlings threatening his half-brother [[jon-snow|Jon]]; Jon gets away. That night Bran sends [[rickon-stark|Rickon]] to Last Hearth with [[osha|Osha]] and Shaggydog, while he means to go beyond the Wall with the Reeds.',
+      },
+    ),
+    onScreen(
+      [30, 200],
+      { it: 'Attraverso il Forte della Notte', en: 'Through the Nightfort' },
+      {
+        it: 'Nel Forte della Notte abbandonato, Bran racconta a [[meera-reed|Meera]], [[jojen-reed|Jojen]] e [[hodor|Hodor]] la storia del Cuoco Ratto, un confratello dei Guardiani della notte che uccise un ospite sotto il suo tetto. Nella notte un rumore lo sveglia, e Bran desta gli altri mentre qualcosa esce dal pozzo. Meera lo sopraffà: è [[samwell-tarly|Sam]], con [[gilly|Gilly]]. Sam riconosce Hodor ed [[summer-direwolf|Estate]], e quindi Bran. Bran gli chiede di portarli oltre la Barriera. Sam protesta, ma mostra loro il passaggio e dà loro il suo vetro di drago, che può uccidere gli Estranei. Bran passa oltre la Barriera con i Reed e Hodor.',
+        en: 'At the abandoned Nightfort, Bran tells [[meera-reed|Meera]], [[jojen-reed|Jojen]] and [[hodor|Hodor]] the tale of the Rat Cook, a brother of the Watch who killed a guest under his roof. In the night a sound wakes him, and he rouses the others as something climbs out of the well. Meera overpowers it: it is [[samwell-tarly|Sam]], with [[gilly|Gilly]]. Sam recognises Hodor and [[summer-direwolf|Summer]], and so Bran. Bran asks him to take them beyond the Wall. Sam protests, but shows them the way through and gives them his dragonglass, which can kill White Walkers. Bran goes beyond the Wall with the Reeds and Hodor.',
+      },
+    ),
+    inBooks(
+      [22, 153],
+      { it: 'Dal corvo', en: 'To the crow' },
+      {
+        it: 'Nei panni di [[summer-direwolf|Estate]], Bran caccia nella Foresta del Lupo, sottomette un branco di lupi e comincia a mangiare il loro cervo, finché [[hodor|Hodor]] non lo sveglia. I viaggiatori si riposano in una vecchia torre di guardia, lontani dalla gente per paura degli uomini di ferro e di quelli dei Bolton. [[jojen-reed|Jojen]] rimprovera Bran perché si gode il lupo invece di esercitarsi: lui ed Estate sono due creature diverse, e il suo corpo ha bisogno di lui. Poi Jojen dice che devono proseguire verso la Barriera. Bran deve trovare il corvo con tre occhi al di là, perché Jojen non ha più niente da insegnargli. [[meera-reed|Meera]] preferirebbe restare. Bran pensa ai castelli del Nord, ma vuole volare, e chiede di essere portato dal corvo.',
+        en: 'As [[summer-direwolf|Summer]], Bran hunts in the wolfswood, makes a wolf pack submit and starts to eat its deer, until [[hodor|Hodor]] wakes him. The travellers are resting in an old watchtower, keeping away from people for fear of ironmen and Bolton men. [[jojen-reed|Jojen]] scolds Bran for enjoying the wolf instead of practising: he and Summer are different beings, and his own body needs him. Then Jojen says they must go on to the Wall. Bran must find the three-eyed crow beyond it, because Jojen can teach him no more. [[meera-reed|Meera]] would rather stay. Bran thinks of the castles of the North, but he wants to fly, and asks to be taken to the crow.',
+      },
+    ),
+    inBooks(
+      [24, 168],
+      { it: 'Un uomo delle montagne', en: 'A man of the mountains' },
+      {
+        it: 'In viaggio verso nord tra le montagne, Bran racconta ai compagni dei clan che le abitano. Per sfuggire alla pioggia gelata si riparano in una grotta con un uomo dei clan, che divide con loro il suo cibo. Li avverte che nella Foresta del Lupo ci sono uomini di ferro, e che gli uomini del Bastardo di Bolton battono la strada del re, e che il Bastardo paga in oro le pelli di lupo. Guarda Bran ed [[summer-direwolf|Estate]] con aria d’intesa, e se ne va prima che si sveglino. Più tardi [[meera-reed|Meera]] racconta la storia del Cavaliere dell’Albero che Ride. Bran non l’ha mai sentita, e i Reed si stupiscono che suo padre non gliel’abbia mai raccontata.',
+        en: 'On the way north through the mountains, Bran tells his companions about the clans who live there. To escape the freezing rain they shelter in a cave with a man of the clans, who shares his food. He warns them that ironmen are in the wolfswood, and that the Bastard of Bolton’s men are hunting along the kingsroad, and that the Bastard pays gold for wolfskins. He looks knowingly at Bran and [[summer-direwolf|Summer]], and is gone before they wake. Later [[meera-reed|Meera]] tells the tale of the Knight of the Laughing Tree. Bran has never heard it, and the Reeds are surprised that his father never told it to him.',
+      },
+    ),
+    inBooks(
+      [29, 184],
+      { it: 'Corona della Regina', en: 'Queenscrown' },
+      {
+        it: 'Bran e gli altri raggiungono un villaggio deserto su un lago, con una torre su un’isola dove, dice Bran, un tempo soggiornò la buona regina Alysanne. Bran sa di una passerella nascosta appena sotto il pelo dell’acqua che porta fin lì. Passano la notte nella torre mentre infuria un temporale terribile, e Bran spiega che le porte della Barriera furono sbarrate quando i suoi castelli vennero abbandonati. Quando [[hodor|Hodor]] comincia a urlare per la paura dei tuoni, Bran lo raggiunge con la mente come fa con [[summer-direwolf|Estate]], e lo calma.',
+        en: 'Bran and the others reach an empty village on a lake, with a tower on an island where, Bran says, Good Queen Alysanne once stayed. He knows of a walkway hidden just beneath the water that leads to it. They spend the night in the tower while a terrible storm rages, and Bran explains that the gates through the Wall were sealed when its castles were abandoned. When [[hodor|Hodor]] starts to scream in fear of the thunder, Bran reaches out to him the way he does to [[summer-direwolf|Summer]], and calms him.',
+      },
+    ),
   ],
   'rickon-stark': [
     inBoth(
@@ -8565,6 +8621,14 @@ export const season1Chronicles = {
       {
         it: 'Rickon è fuggito da Grande Inverno con [[bran-stark|Bran]] e si è nascosto con lui nelle cripte. Dopo il saccheggio trovano il maestro [[luwin|Luwin]] morente nel parco degli dei. Luwin dice a [[osha|Osha]] di non tenere insieme i ragazzi: sono gli eredi di Robb, e vanno separati. Così Bran va a nord con i Reed e con [[hodor|Hodor]], mentre Osha porta Rickon e [[shaggydog|Cagnaccio]] per un’altra strada.',
         en: 'Rickon escaped Winterfell with [[bran-stark|Bran]] and hid with him in the crypts. After the sack they find Maester [[luwin|Luwin]] dying in the godswood. Luwin tells [[osha|Osha]] not to keep the boys together: they are the heirs of Robb, and must be separated. So Bran goes north with the Reeds and [[hodor|Hodor]], while Osha takes Rickon and [[shaggydog|Shaggydog]] another way.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'L’addio a Bran', en: 'Farewell to Bran' },
+      {
+        it: 'Rickon si ripara con il gruppo di [[bran-stark|Bran]] in un mulino abbandonato durante un temporale, mentre fuori ci sono i bruti. Attraverso i meta-lupi, Bran vede il loro fratellastro [[jon-snow|Jon]] battersi contro i bruti, e dice a Rickon che Jon è riuscito a fuggire. Bran vuole andare oltre la Barriera, e Rickon, un erede di Grande Inverno, deve essere messo al sicuro. Bran lo manda all’Ultimo Focolare, dalla Casa Umber, con [[osha|Osha]] e [[shaggydog|Cagnaccio]]. Rickon, in lacrime, saluta il fratello e parte nella notte.',
+        en: 'Rickon shelters with [[bran-stark|Bran]]’s party in an abandoned mill during a storm, while wildlings are outside. Through the direwolves, Bran sees their half-brother [[jon-snow|Jon]] fighting the wildlings, and tells Rickon that Jon got away. Bran means to go beyond the Wall, and Rickon, an heir to Winterfell, must be kept safe. Bran sends him to Last Hearth, the home of House Umber, with [[osha|Osha]] and [[shaggydog|Shaggydog]]. Rickon says a tearful farewell to his brother and leaves in the night.',
       },
     ),
   ],
@@ -8719,6 +8783,54 @@ export const season1Chronicles = {
       {
         it: 'Il maestro [[luwin|Luwin]] esorta Theon ad arrendersi, e più tardi a prendere il nero. Theon offre ai suoi uomini di ferro la scelta tra andarsene e morire al suo fianco; [[wex-pyke|Wex]] è il primo a schierarsi con lui. Al colloquio [[rodrik-cassel|ser Rodrik]] pretende il castello, e [[black-lorren|Black Lorren]] mostra sulle mura la figlia di Rodrik con un cappio al collo. Poi seicento uomini di Forte Terrore piombano sull’esercito di Rodrik e portano a Theon i cadaveri. Il loro capo è Reek, che dice di chiamarsi Ramsay Snow, stende Theon con un pugno e dà fuoco a Grande Inverno.',
         en: 'Maester [[luwin|Luwin]] urges Theon to yield, and later to take the black. Theon gives his ironborn the choice of leaving or dying beside him; [[wex-pyke|Wex]] steps to his side first. At the parley Ser [[rodrik-cassel|Rodrik]] demands the castle, and [[black-lorren|Black Lorren]] shows the daughter of Rodrik on the walls with a noose around her neck. Then six hundred Dreadfort men fall on Rodrik’s army and bring Theon the bodies. Their leader is Reek, who says his name is Ramsay Snow, punches Theon down and burns Winterfell.',
+      },
+    ),
+    onScreen(
+      [22, 284],
+      { it: 'Un salvatore nel buio', en: 'A rescuer in the dark' },
+      {
+        it: 'Theon è incatenato a una croce in una segreta, e non sa dove si trova. I suoi carcerieri, alcuni vestiti da uomini di ferro, gli strappano le unghie e gli piantano una vite nel piede, chiedendogli perché ha preso Grande Inverno. Lui dice la verità, che voleva fare colpo su [[balon-greyjoy|suo padre]], poi comincia a mentire: giura di odiare gli Stark e cerca di indovinare che cosa vogliano sentirsi dire. Quando se ne vanno, un giovane servitore allenta la vite e gli dice che lo manda sua sorella [[asha-greyjoy|Yara]] per liberarlo. Devono aspettare la notte. Gli rimette il sacco in testa, e Theon resta solo a invocare aiuto.',
+        en: 'Theon is chained to a cross in a dungeon, and does not know where he is. His captors, some in ironborn clothes, pry off his fingernails and drive a screw into his foot, asking why he took Winterfell. He tells the truth, that he wanted to impress [[balon-greyjoy|his father]], then starts to lie: he swears he hates the Starks and tries to guess what they want to hear. When they leave, a young servant loosens the screw and tells him that his sister [[asha-greyjoy|Yara]] has sent him to free Theon. They must wait for nightfall. He puts the sack back over Theon’s head, and Theon is left alone, crying for help.',
+      },
+    ),
+    onScreen(
+      [23, 284],
+      { it: 'Verso est', en: 'Ride east' },
+      {
+        it: 'Prima dell’alba il giovane servitore libera Theon e gli dà acqua e un cavallo: deve andare verso est, dove lo aspetta sua sorella. Theon promette di farlo lord delle Isole di Ferro; qui non siamo nelle Isole di Ferro, risponde il giovane. I carcerieri gli danno la caccia nei boschi, lo chiudono tra due gruppi e lo fanno cadere da cavallo con un flagello. Lo inchiodano a terra, e il loro capo vuole violentarlo per punirlo della fuga. Poi le frecce abbattono gli uomini uno a uno: il giovane è tornato, e li uccide tutti.',
+        en: 'Before dawn the young servant cuts Theon free and gives him water and a horse: he is to ride east, where his sister is waiting. Theon promises to make him a lord of the Iron Islands; they are not in the Iron Islands, the young man answers. Theon’s captors hunt him through the woods, trap him between two groups and knock him from his horse with a flail. His captors pin him down, and their leader means to rape him as punishment for running. Then arrows cut the men down one by one: the young man has come back, and he kills them all.',
+      },
+    ),
+    onScreen(
+      [24, 284],
+      { it: 'Di nuovo sulla croce', en: 'Back to the cross' },
+      {
+        it: 'Il giovane che lo ha salvato dice a Theon che lo porta da sua sorella [[asha-greyjoy|Yara]] a Deepwood Motte, passando per gli scoli, perché alcune guardie potrebbero tradirlo. Mentre il giovane armeggia con le chiavi di un cancello, Theon crolla. [[balon-greyjoy|Balon]] di sicuro lo ha dato per morto, dice; il suo vero padre era [[eddard-stark|Eddard Stark]], e lui ha scelto la famiglia sbagliata. Confessa che i due ragazzi fatti uccidere e spacciati per [[bran-stark|Bran]] e [[rickon-stark|Rickon]] erano due orfani di una fattoria. Dentro, il giovane accende una torcia: è la stessa croce, nella stessa segreta. Entrano le guardie; lui dice loro che Theon ha ucciso i loro compagni, e lo fa legare di nuovo.',
+        en: 'The young man who saved Theon says he is taking him to his sister [[asha-greyjoy|Yara]] at Deepwood Motte, through the drains, since some of the guards may betray him. While the young man fumbles with the keys to a gate, Theon breaks down. [[balon-greyjoy|Balon]] has surely left him for dead, he says; [[eddard-stark|Eddard Stark]] was his real father, and he chose the wrong family. He admits that the two boys he had killed and passed off as [[bran-stark|Bran]] and [[rickon-stark|Rickon]] were orphans from a farm. Inside, the young man lights a torch: it is the same cross, in the same dungeon. Guards come in; he tells them Theon killed their comrades, and has him tied up again.',
+      },
+    ),
+    onScreen(
+      [26, 284],
+      { it: 'Un gioco', en: 'A guessing game' },
+      {
+        it: 'Uno squillo di corno sveglia Theon sulla croce. Il giovane gli versa l’acqua sul pavimento e gli propone un gioco: se Theon indovina chi è e dove si trovano, vince Theon; se Theon lo supplica di tagliargli il dito, vince lui. Theon indovina che sono nel Nord, e ipotizza che il suo aguzzino sia un figlio di [[rickard-karstark|Rickard Karstark]] e che siano a Karhold. Il giovane gli lascia credere di aver indovinato, poi gli dice che avrebbe dovuto chiedersi se mentiva. Comincia a scuoiargli il mignolo: lo tortura, dice, solo per divertimento. Theon lo supplica di tagliargli il dito.',
+        en: 'A horn wakes Theon on his cross. The young man pours his water out on the floor and proposes a game: if Theon guesses who he is and where they are, Theon wins; if Theon begs him to cut off his finger, he wins. Theon guesses that they are in the North, and that his tormentor is a son of [[rickard-karstark|Rickard Karstark]] and they are at Karhold. The young man lets him believe he is right, then says Theon should have asked whether he was a liar. He starts to flay Theon’s little finger: he tortures him, he says, only for his own amusement. Theon begs him to cut the finger off.',
+      },
+    ),
+    onScreen(
+      [27, 284],
+      { it: 'La pietà', en: 'Mercy' },
+      {
+        it: 'Due giovani donne, [[myranda|Myranda]] e una compagna, liberano Theon dalla croce, lo stendono su un letto e lo accarezzano. Hanno sentito dire che l’erede di Pyke è ben dotato. Theon teme un altro inganno, ma cede quando Myranda gli sale sopra. Poi suona il solito corno ed entra il suo aguzzino. Theon cerca di fuggire e viene gettato a terra. Anche il giovane ha sentito quella voce, e tira fuori un coltello ricurvo. Theon implora pietà; questa è pietà, risponde il giovane, perché non lo ucciderà, lo cambierà soltanto. Due uomini tengono fermo Theon mentre il giovane lo evira.',
+        en: 'Two young women, [[myranda|Myranda]] and a companion, free Theon from the cross, lay him on a bed and fondle him. They have heard that the heir to Pyke is well endowed. Theon fears another trick, but gives in when Myranda straddles him. Then the familiar horn sounds and his tormentor walks in. Theon tries to escape and is knocked to the floor. The young man has heard the same tale, and draws a curved knife. Theon begs for mercy; this is mercy, the young man answers, since he will not kill Theon, only change him. Two men hold Theon down while the young man gelds him.',
+      },
+    ),
+    onScreen(
+      [30, 284],
+      { it: 'Un nome nuovo', en: 'A new name' },
+      {
+        it: 'Theon si risveglia sulla croce, con le brache insanguinate e ricucite. Il suo aguzzino mangia una salsiccia e ride di ciò che gli ha tolto. Theon lo supplica di ucciderlo. Vivo vale di più, risponde il giovane, e gli dà un nome nuovo: Reek, perché puzza. Per due volte Theon dice di chiamarsi Theon Greyjoy, e per due volte viene picchiato. Alla fine cede: si chiama Reek. Il suo aguzzino è il bastardo di [[roose-bolton|lord Bolton]], [[ramsay-snow|Ramsay Snow]], che manda ciò che gli ha tolto alla famiglia di Theon, a Pyke.',
+        en: 'Theon wakes on the cross, his trousers bloodied and sewn up. His tormentor eats a sausage and laughs about what he took from him. Theon begs to be killed. He is worth more alive, the young man answers, and gives him a new name: Reek, because he smells. Twice Theon says that his name is Theon Greyjoy, and twice he is beaten. At last he gives in: his name is Reek. His tormentor is [[roose-bolton|Lord Bolton]]’s bastard, [[ramsay-snow|Ramsay Snow]], who sends what he took to Theon’s family at Pyke.',
       },
     ),
   ],
@@ -8919,6 +9031,30 @@ export const season1Chronicles = {
         en: 'Hodor fled Winterfell with [[bran-stark|Bran]] in his basket, and hid with the others in the crypts. When they come out, it is Hodor who shifts the massive stone blocking the crypt door. They find the castle in ashes and Maester [[luwin|Luwin]] dying in the godswood. Afterwards Hodor goes north with Bran, Jojen, Meera and [[summer-direwolf|Summer]].',
       },
     ),
+    onScreen(
+      [29, 184],
+      { it: 'Il tuono', en: 'Thunder' },
+      {
+        it: 'Hodor si ripara con il gruppo di [[bran-stark|Bran]] in un mulino abbandonato durante un temporale. Fuori, i bruti catturano un vecchio. Il tuono terrorizza Hodor, e le sue grida rischiano di tradirli. [[jojen-reed|Jojen]] dice a Bran di farlo tacere, e Bran, senza volerlo, entra nella mente di Hodor e lo fa svenire. Quella notte [[rickon-stark|Rickon]] parte con [[osha|Osha]], e Hodor resta con Bran e i Reed.',
+        en: 'Hodor shelters with [[bran-stark|Bran]]’s party in an abandoned mill during a storm. Outside, wildlings capture an old man. The thunder terrifies Hodor, and his shouting threatens to give them away. [[jojen-reed|Jojen]] tells Bran to silence him, and Bran, without meaning to, enters Hodor’s mind and makes him pass out. That night [[rickon-stark|Rickon]] leaves with [[osha|Osha]], and Hodor stays with Bran and the Reeds.',
+      },
+    ),
+    onScreen(
+      [30, 200],
+      { it: 'Attraverso la Barriera', en: 'Through the Wall' },
+      {
+        it: 'Hodor raggiunge il Forte della Notte abbandonato con [[bran-stark|Bran]] e i Reed. Nella notte qualcosa esce dal pozzo; [[meera-reed|Meera]] lo sopraffà, ed è [[samwell-tarly|Sam]], con [[gilly|Gilly]]. Sam riconosce il gigantesco Hodor ed [[summer-direwolf|Estate]], e capisce così chi è Bran. Sam mostra loro il passaggio e dà loro il suo vetro di drago, e Hodor passa oltre la Barriera con Bran, Meera e [[jojen-reed|Jojen]].',
+        en: 'Hodor reaches the abandoned Nightfort with [[bran-stark|Bran]] and the Reeds. In the night something climbs out of the well; [[meera-reed|Meera]] overpowers it, and it is [[samwell-tarly|Sam]], with [[gilly|Gilly]]. Sam recognises the giant Hodor and [[summer-direwolf|Summer]], and so knows who Bran is. Sam shows them the way through and gives them his dragonglass, and Hodor goes beyond the Wall with Bran, Meera and [[jojen-reed|Jojen]].',
+      },
+    ),
+    inBooks(
+      [29, 184],
+      { it: 'Tuoni sul lago', en: 'Thunder over the lake' },
+      {
+        it: 'Hodor e i suoi compagni raggiungono un villaggio deserto su un lago, e per una passerella nascosta sotto il pelo dell’acqua arrivano a una torre su un’isola. Lì passano la notte mentre infuria un temporale terribile. Quando arrivano i tuoni, Hodor comincia a urlare di paura. [[bran-stark|Bran]] lo raggiunge con la mente come fa con [[summer-direwolf|Estate]], e calma il gigante.',
+        en: 'Hodor and his companions reach an empty village on a lake, and by a walkway hidden just beneath the water they come to a tower on an island. There they spend the night while a terrible storm rages. When the thunder comes, Hodor starts to scream in fear. [[bran-stark|Bran]] reaches out to him the way he does to [[summer-direwolf|Summer]], and calms the big man.',
+      },
+    ),
   ],
   'osha': [
     inBoth(
@@ -9033,6 +9169,30 @@ export const season1Chronicles = {
         en: 'Osha broke her oath to [[theon-greyjoy|Theon]] and fled Winterfell with the Stark boys; the direwolves were sent ahead to lay a false trail while the others doubled back to hide in the crypts. After the sack she takes from Lord Eddard’s tomb the sword [[mikken|Mikken]] forged for it. They find Maester [[luwin|Luwin]] dying, and he tells her the boys must be separated. Luwin asks her a boon, and she sends the others away. Then Osha sets off with [[rickon-stark|Rickon]] and [[shaggydog|Shaggydog]], while [[bran-stark|Bran]] goes north.',
       },
     ),
+    onScreen(
+      [22, 153],
+      { it: 'Sconosciuti nel bosco', en: 'Strangers in the woods' },
+      {
+        it: 'In viaggio verso nord con [[bran-stark|Bran]], [[rickon-stark|Rickon]], [[hodor|Hodor]] e i meta-lupi, quando Bran si sveglia da un brutto sogno Osha gli dice che hanno già abbastanza guai senza sogni oscuri. Quando un giovane sconosciuto entra nel loro accampamento, gli arriva alle spalle con una lancia appuntita, ma la sorella di lui la sorprende e le punta un coltello alla gola. Sono [[jojen-reed|Jojen]] e [[meera-reed|Meera Reed]], venuti a proteggere i ragazzi Stark. Osha non si fida di loro.',
+        en: 'On the road north with [[bran-stark|Bran]], [[rickon-stark|Rickon]], [[hodor|Hodor]] and the direwolves, Osha tells Bran, when he wakes from a bad dream, that they have enough problems without dark dreams. When a young stranger walks into their camp, she creeps up behind him with a sharpened spear, but his sister surprises her and holds a knife to her throat. They are [[jojen-reed|Jojen]] and [[meera-reed|Meera Reed]], come to protect the Stark boys. Osha does not trust them.',
+      },
+    ),
+    onScreen(
+      [27, 168],
+      { it: 'Niente per gli uomini', en: 'Nothing left for men' },
+      {
+        it: 'Osha continua a non fidarsi dei Reed, e quando [[jojen-reed|Jojen]] e [[meera-reed|Meera]] dicono di voler andare oltre la Barriera, inorridisce. Si rifiuta di andare. Ha perso il marito, che è risorto dalla morte e ha cercato di ucciderla. Nessuno di loro sa che cosa ci sia là, grida: non è rimasto niente per gli uomini. [[bran-stark|Bran]] dà ragione a Jojen: il corvo lo aspetta da quando è caduto dalla torre.',
+        en: 'Osha still distrusts the Reeds, and when [[jojen-reed|Jojen]] and [[meera-reed|Meera]] say they mean to go beyond the Wall, she is horrified. She refuses to go. She lost her husband, who rose from the dead and tried to kill her. None of them understand what lies there, she rages: there is nothing left for men. [[bran-stark|Bran]] sides with Jojen: the raven has been waiting for him since his fall from the tower.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'Verso l’Ultimo Focolare', en: 'To Last Hearth' },
+      {
+        it: 'Mentre il gruppo di [[bran-stark|Bran]] attraversa il Dono, Bran spiega che le razzie dei bruti hanno fatto fuggire i contadini, e Osha si sente a disagio. Si riparano da un temporale in un mulino abbandonato, e Bran, attraverso i meta-lupi, aiuta il fratellastro [[jon-snow|Jon]] a sfuggire ai bruti là fuori. Osha dice che dovrebbero andare anche loro a Castello Nero. Ma Bran andrà oltre la Barriera, e le chiede di portare [[rickon-stark|Rickon]] all’Ultimo Focolare, dagli Umber. Osha promette di badare a lui, ordina ai Reed di fare lo stesso con Bran, e parte nella notte con Rickon e [[shaggydog|Cagnaccio]].',
+        en: 'As [[bran-stark|Bran]]’s party crosses the Gift, Bran explains that wildling raids drove the smallfolk away, to Osha’s discomfort. They shelter from a storm in an abandoned mill, and Bran, through the direwolves, helps his half-brother [[jon-snow|Jon]] escape the wildlings outside. Osha says they should head for Castle Black too. But Bran will go beyond the Wall, and asks her to take [[rickon-stark|Rickon]] to Last Hearth, to the Umbers. Osha promises to look after him, orders the Reeds to do the same for Bran, and leaves in the night with Rickon and [[shaggydog|Shaggydog]].',
+      },
+    ),
   ],
   'mikken': [
     inBoth(
@@ -9135,6 +9295,22 @@ export const season1Chronicles = {
         en: 'Summer and [[shaggydog|Shaggydog]] were sent ahead into the wolfswood to lead the hunt of [[theon-greyjoy|Theon]] astray. From its edge they watch Winterfell sacked and burned, and [[bran-stark|Bran]] watches with them, for three days, through Summer’s eyes. The wolves pad through the ruins and rejoin Bran near the broken tower, and Summer leads him to Maester [[luwin|Luwin]], dying in the godswood. Summer goes north with Bran.',
       },
     ),
+    onScreen(
+      [29, 184],
+      { it: 'Lupi nella tempesta', en: 'Wolves in the storm' },
+      {
+        it: 'Estate è fuori dal mulino abbandonato dove il gruppo di [[bran-stark|Bran]] si ripara da un temporale, mentre poco lontano i bruti si rivoltano contro il fratellastro di Bran, [[jon-snow|Jon]]. Su insistenza di [[jojen-reed|Jojen]], Bran entra nella mente di Estate. Estate e [[shaggydog|Cagnaccio]] uccidono due bruti che minacciano Jon mentre combatte, e Jon fugge a cavallo. Estate prosegue verso nord con Bran, mentre Cagnaccio parte con [[rickon-stark|Rickon]].',
+        en: 'Summer is outside the abandoned mill where [[bran-stark|Bran]]’s party shelters from a storm, while nearby the wildlings turn on Bran’s half-brother [[jon-snow|Jon]]. At [[jojen-reed|Jojen]]’s urging, Bran enters Summer’s mind. Summer and [[shaggydog|Shaggydog]] kill two wildlings threatening Jon as he fights, and Jon escapes on a horse. Summer goes on north with Bran, while Shaggydog leaves with [[rickon-stark|Rickon]].',
+      },
+    ),
+    inBooks(
+      [22, 153],
+      { it: 'Il branco', en: 'The pack' },
+      {
+        it: 'Estate caccia nella Foresta del Lupo con [[bran-stark|Bran]] dentro di sé. Trova un branco di lupi che ha abbattuto un cervo, sfida il capobranco e costringe il branco a sottomettersi. Mentre comincia a mangiare, [[hodor|Hodor]] parla a Bran e lo sveglia dal sogno. [[jojen-reed|Jojen]] ricorda a Bran che lui ed Estate sono due creature diverse, e lo avverte di non restare troppo a lungo nella pelle del lupo.',
+        en: 'Summer hunts in the wolfswood with [[bran-stark|Bran]] inside him. He finds a wolf pack that has brought down a deer, challenges its leader and forces the pack to submit. As he starts to eat, [[hodor|Hodor]] speaks to Bran and wakes him from the dream. [[jojen-reed|Jojen]] reminds Bran that he and Summer are different beings, and warns him not to spend too long in the wolf’s skin.',
+      },
+    ),
   ],
   'shaggydog': [
     inBooks(
@@ -9199,6 +9375,14 @@ export const season1Chronicles = {
       {
         it: 'Quando i ragazzi sono fuggiti da Grande Inverno, Cagnaccio ed [[summer-direwolf|Estate]] sono stati mandati avanti a lasciare una falsa traccia. Guardano il castello bruciare dal margine della Foresta del Lupo, poi raggiungono gli altri vicino alla torre in rovina. Quando si decide che i fratelli devono separarsi, Cagnaccio va con [[rickon-stark|Rickon]] e [[osha|Osha]], mentre [[bran-stark|Bran]] va a nord con Estate.',
         en: 'Shaggydog and [[summer-direwolf|Summer]] were sent ahead to lay a false trail when the boys fled Winterfell. They watch the castle burn from the edge of the wolfswood, then rejoin the others near the broken tower. When it is decided that the brothers must part, Shaggydog goes with [[rickon-stark|Rickon]] and [[osha|Osha]], while [[bran-stark|Bran]] goes north with Summer.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'Con Rickon', en: 'With Rickon' },
+      {
+        it: 'Cagnaccio è fuori dal mulino abbandonato dove il gruppo di [[bran-stark|Bran]] si ripara da un temporale. Insieme a [[summer-direwolf|Estate]], nella cui mente è entrato Bran, uccide due bruti che minacciano il fratellastro di Bran, [[jon-snow|Jon]], che riesce a fuggire. Quella notte Bran manda [[rickon-stark|Rickon]] all’Ultimo Focolare con [[osha|Osha]], e Cagnaccio parte con loro.',
+        en: 'Shaggydog is outside the abandoned mill where [[bran-stark|Bran]]’s party shelters from a storm. With [[summer-direwolf|Summer]], whose mind Bran has entered, he kills two wildlings threatening Bran’s half-brother [[jon-snow|Jon]], who gets away. That night Bran sends [[rickon-stark|Rickon]] to Last Hearth with [[osha|Osha]], and Shaggydog leaves with them.',
       },
     ),
   ],

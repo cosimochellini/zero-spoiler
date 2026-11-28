@@ -242,6 +242,12 @@ const DRAG_149 = `${ASOS_AWOIAF}5`
 const DRAG_154 = `${ASOS_AWOIAF}10`
 const DRAG_169 = `${ASOS_AWOIAF}25`
 const DRAG_180 = `${ASOS_AWOIAF}36`
+// Bran’s road and Theon in the third stage (#1666): Bran I to III and
+// Catelyn V of A Storm of Swords, site chapters 153, 168, 184 and 189.
+const BRAN_153 = `${ASOS_AWOIAF}9`
+const BRAN_168 = `${ASOS_AWOIAF}24`
+const BRAN_184 = `${ASOS_AWOIAF}40`
+const BRAN_189 = `${ASOS_AWOIAF}45`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -4507,6 +4513,34 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): three days as Summer watching the sack from the wolfswood, Jojen waking him in the crypts, Brandon’s blade taken from the tomb, Hodor moving the stone, the ashes, Luwin dying in the godswood, the parting with Osha and Rickon, and Winterfell not dead, just broken. The Reeds are named unlinked: their show gate is 22.',
     },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'In the North: the dream of the three-eyed raven, the missed shot and the strange boy, Osha on dark dreams; Jojen walks into the camp, Meera holds a knife to Osha, the Reeds come to protect Bran and Rickon; Jojen explains that Bran is a warg and that he reached into his dream (Bran Stark page, GOT302).',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'In the North: the shared dream, Jojen telling him to follow the raven by climbing the tree, the memory of the fall and of Catelyn’s warning, the fall from the tree and the disappointed waking (Bran Stark page, GOT304).',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'In the Gift: the empty farmland, the abandoned mill, the old man captured, Hodor knocked out through Bran’s warging, Summer and Shaggydog killing two wildlings around Jon, Jon’s escape, and Rickon sent with Osha and Shaggydog to Last Hearth. The Bran Stark page (GOT309) has Bran tell Rickon that Jon got away.',
+    },
+    '30:200': {
+      source: EPISODE_30,
+      note: 'At the Wall: the Nightfort, the Rat Cook, Sam climbing out of the well and overpowered by Meera, Sam recognising Summer and Hodor, Bran asking to go north, the dragonglass, and the passage beyond the Wall (Bran Stark page, GOT310). The chapter is Bran IV (200), which the episode adapts and Bran’s role step shares.',
+    },
+    '22:chapter': {
+      source: BRAN_153,
+      note: 'Bran I (site 153): the wolf dream as Summer and the pack, Hodor waking him, the watchtower, Jojen’s warning that he and Summer are different, Meera’s frogs and trout, the fear of ironmen and Bolton men, the three-eyed crow beyond the Wall, Meera wanting to stay and Bran choosing the crow. Episode 22 adapts the chapter.',
+    },
+    '24:chapter': {
+      source: BRAN_168,
+      note: 'Bran II (site 168): the mountains and their clans, the cave in the freezing rain, the clansman’s warning about ironmen and the Bastard’s men paying for wolfskins, his knowing look, Meera’s tale of the Knight of the Laughing Tree, Bran never told it. No season-3 episode adapts it; episode 24 only orders it, as Meera’s relationship card does.',
+    },
+    '29:chapter': {
+      source: BRAN_184,
+      note: 'Bran III (site 184): the empty village and the island tower where Alysanne stayed, the hidden walkway, the storm, the sealed gates of the Wall, Bran reaching into Hodor as into Summer. The chapter ends with Bran entering Summer to see the men in the village, whose outcome is told past the stage, so the story stops before it. Episode 29 adapts the chapter.',
+    },
   },
   'rickon-stark': {
     '1:5': {
@@ -4552,6 +4586,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:chapter': {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the hiding in the crypts, Luwin dying in the godswood, the boys as Robb’s heirs who must be separated, Bran north with the Reeds, Hodor and Summer, and Osha taking Rickon and Shaggydog.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'In the Gift: the mill, the storm and the wildlings outside; Rickon would be heir to Winterfell, so Bran asks Osha to take him to Last Hearth, the home of House Umber. The Bran Stark page (GOT309) has Bran tell Rickon that Jon got away and the tearful farewell. The chapter only orders the story.',
     },
   },
   'theon-greyjoy': {
@@ -4630,6 +4668,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:chapter': {
       source: WF_THEON_VI,
       note: 'Theon VI (site 140): Luwin’s counsel to yield and to take the black, Wex first to step over, Lorren and Beth on the walls during Rodrik’s parley, the Dreadfort men and the corpses, Reek unmasked as Ramsay Snow, the punch and the sack. Ramsay is named unlinked: his show gate is 30.',
+    },
+    '22:284': {
+      source: EPISODE_22,
+      note: 'At the Dreadfort, a place the synopsis calls indeterminate: the fingernails, the screw in his foot, the truth about his father and then the lies, the sack, the servant boy sent by Yara who must wait for nightfall. Show only (owner, 2026-11-28); the chapter is Reek I (284), which the episode adapts.',
+    },
+    '23:284': {
+      source: EPISODE_23,
+      note: 'In the North: the young man frees him and gives him a horse, the Iron Islands exchange, the chase, the flail, the leader who means to rape him, and the archer who kills them. The Theon Greyjoy page (GOT303) has the water, heading east to Yara and the arrows.',
+    },
+    '24:284': {
+      source: EPISODE_24,
+      note: 'In the North: Deepwood Motte and the drains, the keys at the gate, Balon leaving him for dead, Eddard his real father, the two orphan boys passed off as Bran and Rickon, the torch on the same cross, the guards told that Theon killed their comrades.',
+    },
+    '26:284': {
+      source: EPISODE_26,
+      note: 'In the North: the guessing game and the little finger, the wrong guess of a Karstark son at Karhold, torture for amusement. The Theon Greyjoy page (GOT306) has the horn, the water poured out, the terms of the game, the right guess of the North and Theon begging for the finger to be cut off.',
+    },
+    '27:284': {
+      source: EPISODE_27,
+      note: 'At his prison: two young women free him and seduce him, the heir to Pyke, the horn, the blow, the knife. The Theon Greyjoy and Myranda pages (GOT307) name Myranda, have the curved knife and the mercy line, and tell the gelding in this episode, so the story tells it here.',
+    },
+    '30:284': {
+      source: EPISODE_30,
+      note: 'At the Dreadfort: the sausage and the sewn-up trousers, the plea for death, worth more alive, the name Reek, twice Theon Greyjoy and beaten, then Reek. The Iron Islands scene names Lord Bolton’s bastard as the sender of the box; Ramsay’s show gate is this episode. The Theon Greyjoy page (GOT310) has the waking on the cross.',
     },
   },
   'luwin': {
@@ -4733,6 +4795,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the hiding in the crypts, Hodor moving the massive stone from the door, Winterfell in ashes, Luwin dying in the godswood, and Hodor going north with Bran, the Reeds and Summer. Theon IV (site 124) has Bran in the basket on Hodor’s back. The Reeds are named unlinked: their show gate is 22.',
     },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'In the Gift: the mill in the storm, the old man captured outside, Hodor’s shouting at the thunder and Bran entering his mind so that he passes out. The Bran Stark page (GOT309) has Jojen telling Bran to silence him and Bran doing it unintentionally.',
+    },
+    '30:200': {
+      source: EPISODE_30,
+      note: 'At the Wall: the Nightfort, Sam out of the well, overpowered by Meera, recognising Hodor and Summer, the passage and the dragonglass, and the group beyond the Wall. The chapter is Bran IV (200), which the episode adapts.',
+    },
+    '29:chapter': {
+      source: BRAN_184,
+      note: 'Bran III (site 184): the empty village on the lake, the walkway beneath the surface, the tower, the storm, Hodor screaming at the thunder and Bran reaching out to him as to Summer. Episode 29 adapts the chapter.',
+    },
   },
   'osha': {
     '6:38': {
@@ -4791,6 +4865,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the wolves sent on while the humans doubled back to the crypts, the sword Mikken made for Eddard’s tomb, Luwin dying and the boys to be separated, the boon, and Osha taking Rickon and Shaggydog while Bran goes north. Theon IV (site 124) has the oath she took and broke.',
     },
+    '22:153': {
+      source: EPISODE_22,
+      note: 'In the North: Osha on dark dreams, Jojen in the camp, Osha behind him with a sharpened spear and Meera’s knife at her throat, the Reeds come to protect the boys. The Bran Stark page (GOT302) has Osha distrustful of the siblings. The chapter, Bran I, only orders it.',
+    },
+    '27:168': {
+      source: EPISODE_27,
+      note: 'In the North: Osha’s distrust of the Reeds, her horror at going beyond the Wall, her husband who rose from the dead, nothing left for men there. The Bran Stark page (GOT307) has Bran agreeing with Jojen about the raven. The chapter only orders it.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'In the Gift: Bran on the smallfolk driven away, to Osha’s discomfort; the mill; Rickon to Last Hearth, Osha’s promise and her order to the Reeds, and her leaving with Rickon and Shaggydog. The Bran Stark page (GOT309) has Osha saying they should go to Castle Black too.',
+    },
   },
   'mikken': {
     '2:54': {
@@ -4845,6 +4931,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): Summer and Shaggydog watching the sack from the edge of the wolfswood, the wolf dream of three days, the ruins of the winter town, the wolves rejoining them near the broken tower, Summer leading them to Luwin, and Summer going north with Bran.',
     },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'In the Gift: at Jojen’s urging Bran enters Summer, who with Shaggydog kills two wildlings threatening Jon as he fights; Jon escapes on a horse. The Bran Stark page (GOT309) has the direwolves outside and Bran going on north with Summer.',
+    },
+    '22:153': {
+      source: BRAN_153,
+      note: 'Bran I (site 153): Summer hunting in the wolfswood, the pack and its leader made to submit, the deer, Hodor waking Bran, and Jojen’s warning that he and Summer are different beings. Episode 22 adapts the chapter.',
+    },
   },
   'shaggydog': {
     '10:54': {
@@ -4878,6 +4972,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:chapter': {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the direwolves sent on to make a trail, watching the sack from the wolfswood, rejoining the others near the broken tower, and Osha taking Rickon and Shaggydog while Bran goes north with Summer.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'In the Gift: Summer and Shaggydog kill two wildlings threatening Jon, who escapes; Shaggydog leaves with Osha and Rickon that night. The Bran Stark page (GOT309) has Bran warging through the direwolves outside.',
     },
   },
   'ghost-direwolf': {
@@ -6396,6 +6494,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_THEON_II,
       note: 'Theon II (site 98): the feast of four hundred lords and captains, the solar with Victarion and Aeron, Theon’s suggestions refused, eight ships to harry the coast with Aeron, thirty ships and picked men for Asha against Deepwood Motte, Victarion’s thrust at Moat Cailin, and Winterfell holding a year while the rest falls. The Stony Shore is left unnamed (its book gate is 111) and Aeron unlinked (his show gate is 55).',
     },
+    '30:298': {
+      source: EPISODE_30,
+      note: 'On the Iron Islands: the letter from Lord Bolton’s bastard, the box carved with the kraken, the full moon, Balon’s indifference since Theon disobeyed and cannot further the line, Yara’s fastest ship and fifty men. The Balon Greyjoy page (GOT310) has him saddened and refusing the terms, and Yara openly defying him. The chapter is The Wayward Bride (298), which the episode adapts.',
+    },
+    '52:189': {
+      source: BRAN_189,
+      note: 'Catelyn V (site 189): the captain brought by Jason Mallister reports that Balon fell from a bridge at Pyke in the wind, that Euron returned to claim the throne and a lord was drowned; Robb knows Victarion and Asha will not stand for it. Episode 52 orders the story, as it orders Balon’s death step.',
+    },
   },
   'asha-greyjoy': {
     '12:98': {
@@ -6421,6 +6527,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:chapter': {
       source: WF_THEON_V,
       note: 'Theon V (site 130): Asha in the high seat with twenty men, the scolding for the heads on the gates, Dagmer’s defeat already known and the survivors led back to the Stony Shore, the castle to be razed and the princes taken to Pyke, the return to Deepwood Motte refused, and the castle held for the rest of his life.',
+    },
+    '30:298': {
+      source: EPISODE_30,
+      note: 'On the Iron Islands: Yara opens the box carved with the kraken, the letter from Lord Bolton’s bastard and its full moon, Balon’s refusal, and her plan to take her fastest ship and fifty best men to the Dreadfort. The Yara Greyjoy page (GOT310) has the fifty best killers of the isles. The chapter is The Wayward Bride (298).',
     },
   },
   'aeron-greyjoy': {
@@ -6471,6 +6581,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:140': {
       source: EPISODE_20,
       note: 'The Winterfell synopsis: the siege under Roose Bolton’s bastard son, twenty men, Theon rallying them, Dagmer knocking him out to deliver him to the Bolton army, Luwin stabbed with a spear and the bag over Theon’s head; the Dagmer page has his admiring the rhetoric (GOT210). Ramsay is left unnamed: his show gate is 30.',
+    },
+    '30:344': {
+      source: EPISODE_30,
+      note: 'On the Iron Islands: Ramsay’s letter tells of the twenty ironborn flayed alive at Winterfell after they surrendered on a promise of safe passage, and warns those left in the North. The Dagmer page (GOT310) puts Dagmer among them. Episode 20 has him knock Theon out. Chapter 344 only orders it, as it orders his death step.',
     },
   },
   'black-lorren': {
@@ -6528,6 +6642,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the wolves sent on to make a trail while the others doubled back to the crypts, Meera taking Rickard Stark’s sword, Hodor shifting the stone, Winterfell in ashes, Luwin’s last advice, and Bran going north with Jojen, Meera, Hodor and Summer.',
     },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'In the North: Jojen unarmed in the camp, Osha with a sharpened spear, Meera surprising her with a knife at her throat, the introductions, House Reed loyal to the Starks and searching for the boys. The Bran Stark page (GOT302) has Osha distrustful.',
+    },
+    '30:200': {
+      source: EPISODE_30,
+      note: 'At the Wall: Meera tells the others the Nightfort is safe, Bran wakes them as something large climbs out of the well, Meera attacks and overpowers Sam, with Gilly; the passage, the dragonglass and the group beyond the Wall.',
+    },
+    '22:chapter': {
+      source: BRAN_153,
+      note: 'Bran I (site 153): Meera’s frogs and trout, Bran set to help, the fear of ironmen and Bolton men, Jojen’s call to go on to the Wall and the crow, Meera preferring to stay. Episode 22 adapts the chapter.',
+    },
+    '24:168': {
+      source: BRAN_168,
+      note: 'Bran II (site 168): Meera’s tale of the year of the false spring, naming no names: the crannogman, the three squires, the she-wolf, the pup’s armour refused, the Knight of the Laughing Tree, the sadder tale after; Bran never heard it. Episode 24 only orders it, as her relationship card does.',
+    },
   },
   'jojen-reed': {
     '22:95': {
@@ -6550,11 +6680,39 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): Jojen waking Bran from three days as Summer, the wolf eating while Bran does not, the hiding in the crypts, Bran’s vision of the burning, the ashes, and Bran going north with Jojen, Meera, Hodor and Summer.',
     },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'In the North: the boy in Bran’s dream, Summer sniffing his hand, Osha with a spear and Meera’s knife, the introductions, the warg and the Sight, and Jojen reaching into Bran’s dream.',
+    },
+    '26:168': {
+      source: EPISODE_26,
+      note: 'In the North: tension between Osha and Meera calmed by Bran, Jojen’s seizure in his sleep, Meera on the visions, and Jon on the wrong side of the Wall, surrounded by enemies. The chapter only orders it.',
+    },
+    '24:168': {
+      source: EPISODE_24,
+      note: 'Added after review. In the North: the shared dream, Jojen telling Bran to follow the three-eyed raven by climbing the tree, Bran terrified by the memory of his fall, the fall, and both waking in camp, disappointed (Bran Stark page, GOT304). The chapter only orders it.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'Added after review. In the Gift: Bran and Jojen discuss crossing the Wall in the mill, Hodor shouting at the thunder near the wildlings, Bran entering Summer at Jojen’s urging, and Osha ordering the Reeds to look after Bran. The Bran Stark page (GOT309) has Jojen telling Bran to silence Hodor. The chapter, Bran III, only orders it.',
+    },
+    '30:200': {
+      source: EPISODE_30,
+      note: 'At the Wall: the Rat Cook, Sam out of the well and overpowered by Meera. The Bran Stark page (GOT310) has Sam offering Castle Black and Jojen answering that they go beyond the Wall, as no force in the realm could withstand the White Walkers; the passage and the obsidian blades.',
+    },
+    '22:chapter': {
+      source: BRAN_153,
+      note: 'Bran I (site 153): the watchtower, Bran enjoying the wolf instead of practising, Jojen’s warning that he and Summer are different beings and about his body, the call to go on to the Wall, the crow beyond it, Jojen can teach no more, Meera wanting to stay. Episode 22 adapts the chapter.',
+    },
   },
   'ramsay-snow': {
     '30:140': {
       source: WF_THEON_VI,
       note: 'Theon VI (site 140): the Dreadfort men fighting Rodrik’s army, which took them for allies, the corpses of Rodrik, Cley Cerwyn and Leobald Tallhart, the gates opened, the helm off, Reek dead and the name Ramsay Snow, six hundred men from his father’s garrison, Kyra preferred to Palla, the punch, and the order to burn it all. Episode 30 is his show gate.',
+    },
+    '30:284': {
+      source: EPISODE_30,
+      note: 'At the Dreadfort: Ramsay Snow and the sausage, Theon begging for death, worth more alive, Reek and the beating. On the Iron Islands: the letter and the box, the full moon, the flaying threat and the twenty ironborn flayed at Winterfell. The Theon Greyjoy page (GOT310) names the torturer of the earlier episodes as Ramsay. The chapter is Reek I (284).',
     },
   },
   'big-walder-frey': {
@@ -7161,6 +7319,12 @@ export const GAME_OF_THRONES_SOURCES = {
     '28:180': {
       source: DRAG_180,
       note: 'Books only: Davos IV (site 180), cached synopsis: Melisandre asking for him to be burned for the power in a king’s blood to wake the stone dragon, Stannis refusing, and the three leeches fat with his blood tossed one at a time into a brazier for Joffrey, Balon and Robb. Davos II (site 154), cached: monsters and maidens with Shireen and Patchface, the likeness to Robert and Renly, his reverence for his father, and the remark about Davos’s fingers. Episode 28, his show gate, orders it.',
+    },
+  },
+  'myranda': {
+    '27:284': {
+      source: EPISODE_27,
+      note: 'At his prison: two young women free Theon and seduce him, the heir to Pyke, the horn, the blow. The Myranda page (GOT307) names her and Violet, has Violet stripping her before she straddles him, and has her watching with amusement as Theon is held down and castrated. Show only; the chapter is Reek I (284), her gate.',
     },
   },
 }
