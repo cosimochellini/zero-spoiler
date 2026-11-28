@@ -1484,6 +1484,122 @@ export const season1Chronicles = {
         en: 'Jon and [[qhorin-halfhand|Qhorin]] are marched towards Mance Rayder’s camp. Qhorin breaks free, takes a sword and attacks Jon, and the leader of the war band lets them fight; [[ygritte|Ygritte]] gives Jon back his sword. Jon holds back until Qhorin calls his father a traitor and his mother a whore. Then Jon strikes him down. Dying, Qhorin whispers to him: we are the watchers on the Wall. Now the wildlings take Jon for a deserter. Their leader cuts his bonds, and Ygritte shows him the great wildling host in the valley below.',
       },
     ),
+    // Stage 3 (#1664). A show story sits at the Jon chapter its episode
+    // adapts: Jon I (151) for 21 and 22, Jon II (159) for 23, Jon III (170)
+    // for 25, Jon IV (174) for 26, Jon V (185) for 27 and 29, Jon VI (192)
+    // for 30. A book story sits at the episode that adapts its chapter.
+    onScreen(
+      [21, 151],
+      { it: 'Combattere per i vivi', en: 'To fight for the living' },
+      {
+        it: '[[ygritte|Ygritte]] e i bruti portano Jon nel loro grande accampamento tra le montagne, dove si muove un intero popolo, donne e bambini compresi. Jon vede passare un gigante, e Ygritte scaccia i ragazzini che gli tirano pietre. Nella tenda del re si inginocchia davanti a un uomo grosso e barbuto, tra le risate di tutti: il vero re, [[mance-rayder|Mance Rayder]], è seduto in un angolo. Mance è contento che Jon abbia ucciso [[qhorin-halfhand|Qhorin]]. Jon racconta di aver visto [[craster|Craster]] lasciare un figlio a una creatura nel bosco, e che [[jeor-mormont|Mormont]] lo sapeva: vuole combattere per i vivi. Mance lo accoglie.',
+        en: '[[ygritte|Ygritte]] and the wildlings lead Jon into their great camp in the mountains, where a whole people is on the move, women and children included. Jon sees a giant walk past, and Ygritte shoos off the boys who pelt him with stones. In the king’s tent he kneels to a big bearded man as everyone laughs: the real king, [[mance-rayder|Mance Rayder]], sits in a corner. Mance is glad that Jon killed [[qhorin-halfhand|Qhorin]]. Jon tells him he saw [[craster|Craster]] leave a son to a creature in the woods, and that [[jeor-mormont|Mormont]] knew: he wants to fight for the living. Mance takes him in.',
+      },
+    ),
+    inBooks(
+      [21, 151],
+      { it: 'Un mantello nuovo', en: 'A new cloak' },
+      {
+        it: 'La banda del [[lord-of-bones|Lord delle Ossa]] porta Jon all’accampamento dei bruti nella valle del Fiumelatte, sorvegliato da [[ygritte|Ygritte]]. Jon nota che i bruti sono sparsi per leghe, senza disciplina. Nella tenda del re scambia il Magnar di Thenn per [[mance-rayder|Mance Rayder]], ma Mance è il cantore con il liuto. Jon ricorda che [[qhorin-halfhand|Qhorin]] gli ha affidato il compito di guadagnarsi la fiducia dei bruti. Mance gli chiede perché abbia disertato, e Jon vuole prima sentire la sua storia: un mantello rammendato con la seta rossa, che i Guardiani della notte gli hanno sostituito. Allora Jon gli chiede se ricorda dove sedeva il bastardo alla festa di re [[robert-baratheon|Robert]]. Mance dice che gli troveranno un mantello nuovo.',
+        en: 'The [[lord-of-bones|Lord of Bones]]’s band brings Jon to the wildling camp in the valley of the Milkwater, with [[ygritte|Ygritte]] guarding him. Jon notes that the wildlings are spread over leagues, with no discipline. In the king’s tent he takes the Magnar of Thenn for [[mance-rayder|Mance Rayder]], but Mance is the singer with the lute. Jon remembers that [[qhorin-halfhand|Qhorin]] charged him with winning the wildlings’ trust. Mance asks why he deserted, and Jon wants to hear his story first: a cloak mended with scarlet silk, which the Night’s Watch replaced. Then Jon asks whether he remembers where the bastard sat at King [[robert-baratheon|Robert]]’s feast. Mance says they will find him a new cloak.',
+      },
+    ),
+    onScreen(
+      [22, 151],
+      { it: 'Che cos’è un warg', en: 'What a warg is' },
+      {
+        it: 'Jon marcia verso sud con l’esercito dei bruti. [[mance-rayder|Mance]] gli spiega che i suoi sono novanta clan, con sette lingue e molte rivalità, e che li ha uniti dicendo loro la verità: a nord della Barriera moriranno tutti. Poi lo porta da [[orell|Orell]], seduto con gli occhi rovesciati mentre un’aquila gira sopra di lui. Jon non sa cosa sia un warg, e [[ygritte|Ygritte]] se ne stupisce. Mance spiega che Orell entra nella mente degli animali e vede con i loro occhi. Orell dice di aver visto il Pugno dei Primi Uomini, e molti corvi morti.',
+        en: 'Jon marches south with the wildling host. [[mance-rayder|Mance]] explains that his people are some ninety clans, with seven languages and many rivalries, and that he united them by telling them the truth: north of the Wall they will all die. Then he takes Jon to [[orell|Orell]], who sits with his eyes rolled back while an eagle circles above. Jon does not know what a warg is, and [[ygritte|Ygritte]] is surprised. Mance explains that Orell enters the minds of animals and sees through their eyes. Orell says he has seen the Fist of the First Men, and many dead crows.',
+      },
+    ),
+    onScreen(
+      [23, 159],
+      { it: 'Il Pugno vuoto', en: 'The empty Fist' },
+      {
+        it: 'Con l’esercito di [[mance-rayder|Mance]] Jon arriva al Pugno dei Primi Uomini. I cavalli morti dei Guardiani della notte sono disposti a spirale, ma dei confratelli non c’è un corpo, anche se [[orell|Orell]] giura di averli visti. Jon dice che lì c’erano trecento uomini e chiede se [[jeor-mormont|Mormont]] possa essere vivo. Forse è scappato, risponde Mance, ma i morti del Pugno ora servono gli Estranei. Poi Mance manda Jon con [[tormund|Tormund]] e venti uomini a scalare la Barriera e prendere Castello Nero alle spalle: è la prova della sua lealtà, e se fallisce Tormund lo butterà giù.',
+        en: 'With [[mance-rayder|Mance]]’s host, Jon reaches the Fist of the First Men. The dead horses of the Night’s Watch are laid out in a spiral, but there is no body of any brother, though [[orell|Orell]] swears he saw them. Jon says three hundred men were there and asks whether [[jeor-mormont|Mormont]] could be alive. He may have escaped, Mance answers, but the dead of the Fist now serve the White Walkers. Then Mance sends Jon with [[tormund|Tormund]] and twenty men to climb the Wall and take Castle Black from behind: it is the test of his loyalty, and if he fails it Tormund will throw him off.',
+      },
+    ),
+    inBooks(
+      [23, 159],
+      { it: 'Trecento uomini al Pugno', en: 'Three hundred at the Fist' },
+      {
+        it: 'Lungo il Fiumelatte Jon passa con [[ygritte|Ygritte]] alla banda di [[tormund|Tormund]]. Ygritte flirta con lui e ogni notte dorme al suo fianco. L’aquila che un tempo era [[orell|Orell]] gli riga il viso, e il [[lord-of-bones|Lord delle Ossa]] lo porta da [[mance-rayder|Mance]] al Pugno dei Primi Uomini, tra cavalli morti e sangue gelato. Temendo di essere ucciso se mente ancora, Jon dice la verità: c’erano trecento uomini, guidati da [[jeor-mormont|Jeor Mormont]]. Ygritte lo salva dicendo che sono amanti, e Mance lo manda a scalare la Barriera con [[styr|Styr]] e [[jarl|Jarl]]. Scendendo dal Pugno, Ygritte gli dice che quella notte dormiranno insieme per la prima volta.',
+        en: 'Along the Milkwater, Jon and [[ygritte|Ygritte]] join [[tormund|Tormund]]’s band. Ygritte flirts with him and sleeps beside him every night. The eagle that was once [[orell|Orell]] rakes his face, and the [[lord-of-bones|Lord of Bones]] takes him to [[mance-rayder|Mance]] at the Fist of the First Men, among dead horses and frozen blood. Fearing he will be killed if he lies again, Jon tells the truth: there were three hundred men, led by [[jeor-mormont|Jeor Mormont]]. Ygritte saves him by saying they are lovers, and Mance sends him to climb the Wall with [[styr|Styr]] and [[jarl|Jarl]]. As they go down from the Fist, Ygritte tells him that that night they will sleep together for the first time.',
+      },
+    ),
+    onScreen(
+      [25, 170],
+      { it: 'Baciata dal fuoco', en: 'Kissed by fire' },
+      {
+        it: 'In marcia con la banda di [[tormund|Tormund]], Jon viene interrogato da [[orell|Orell]] sulle pattuglie e sui castelli dei Guardiani della notte. Dice che solo tre castelli sono presidiati, e sotto minaccia mente: a Castello Nero ci sono mille uomini. Tormund gli promette di sventrarlo se mente. Poi [[ygritte|Ygritte]] gli ruba la spada e lo attira in una grotta con una sorgente calda. Vuole che rompa il voto con lei, e Jon, che non è mai stato con una donna, lo rompe. Lei gli racconta che i capelli rossi come i suoi si dicono baciati dal fuoco, e vorrebbe restare nella grotta per sempre.',
+        en: 'Marching with [[tormund|Tormund]]’s band, Jon is questioned by [[orell|Orell]] about the patrols and castles of the Night’s Watch. He says only three castles are manned, and under threat he lies: there are a thousand men at Castle Black. Tormund promises to gut him if he is lying. Then [[ygritte|Ygritte]] steals his sword and leads him into a cave with a hot spring. She wants him to break his vow with her, and Jon, who has never been with a woman, breaks it. She tells him that red hair like hers is called kissed by fire, and wishes they could stay in the cave forever.',
+      },
+    ),
+    inBooks(
+      [25, 170],
+      { it: 'La grotta sotto la Barriera', en: 'The cave under the Wall' },
+      {
+        it: 'La banda di [[styr|Styr]] e [[jarl|Jarl]] passa la notte in una grotta vicino alla Barriera, prima della scalata. Jon dice a [[ghost-direwolf|Spettro]] che non può venire con lui e che si rivedranno a Castello Nero. Styr e Jarl lo costringono a parlare delle pattuglie dei Guardiani della notte, e decidono di salire dove una collina si appoggia alla Barriera. Più tardi Jon e [[ygritte|Ygritte]] si appartano in una caverna che, si dice, passa sotto la Barriera, anche se nessuno ricorda più la strada. Mentre fanno l’amore, Ygritte gli chiede di restare lì con lei e nascondersi per sempre.',
+        en: '[[styr|Styr]] and [[jarl|Jarl]]’s band spends the night in a cave near the Wall before the climb. Jon tells [[ghost-direwolf|Ghost]] that he cannot come with him, and that they will meet again at Castle Black. Styr and Jarl force him to tell them about the patrols of the Night’s Watch, and choose to climb where a hill rests against the Wall. Later Jon and [[ygritte|Ygritte]] slip into a cavern said to run under the Wall, though no one remembers the way any more. As they make love, Ygritte asks him to stay there with her and hide forever.',
+      },
+    ),
+    onScreen(
+      [26, 174],
+      { it: 'La scalata', en: 'The climb' },
+      {
+        it: 'Ai piedi della Barriera [[ygritte|Ygritte]] dice a Jon di sapere che è ancora fedele ai Guardiani della notte: ora però devono essere fedeli l’uno all’altra. Durante la scalata un colpo di Ygritte apre una crepa, e una lastra di ghiaccio porta via diversi bruti. Jon e Ygritte restano appesi alla corda, e [[orell|Orell]] comincia a tagliarla perché il loro peso trascina giù [[tormund|Tormund]]. Jon si sposta di lato e pianta un uncino nel ghiaccio, salvando entrambi. In cima, Ygritte guarda incantata il paesaggio a sud, e i due si baciano.',
+        en: 'At the foot of the Wall, [[ygritte|Ygritte]] tells Jon she knows he is still loyal to the Night’s Watch: now, though, they must be loyal to each other. During the climb a blow from Ygritte opens a crack, and a sheet of ice carries off several wildlings. Jon and Ygritte are left hanging from the rope, and [[orell|Orell]] begins to cut it because their weight is dragging [[tormund|Tormund]] down. Jon swings to one side and plants a hook in the ice, saving them both. At the top, Ygritte gazes in awe at the land to the south, and the two of them kiss.',
+      },
+    ),
+    inBooks(
+      [26, 174],
+      { it: 'In cima alla Barriera', en: 'Over the top' },
+      {
+        it: 'Jon guarda gli uomini di [[jarl|Jarl]] e quelli del Magnar fare a gara per arrivare per primi in cima alla Barriera. Molti scalatori precipitano e muoiono, Jarl compreso, ma alcuni arrivano in cima e calano lunghe scale di corda perché salgano gli altri. Jon vede che [[ygritte|Ygritte]] ha le lacrime agli occhi. Lei gli dice che non hanno mai trovato il Corno di Joramun, che avrebbe fatto crollare la Barriera senza combattere.',
+        en: 'Jon watches [[jarl|Jarl]]’s men race the Magnar’s to be first to the top of the Wall. Many of the climbers fall to their deaths, Jarl among them, but some reach the top and drop long rope ladders for the others to climb. Jon sees tears in [[ygritte|Ygritte]]’s eyes. She tells him that they never found the Horn of Joramun, which would have brought the Wall down without a fight.',
+      },
+    ),
+    onScreen(
+      [27, 185],
+      { it: 'Sei re prima di Mance', en: 'Six kings before' },
+      {
+        it: 'Dopo la scalata Jon, [[ygritte|Ygritte]] e la banda di [[tormund|Tormund]] marciano verso Castello Nero, in attesa del segnale di [[mance-rayder|Mance]] per l’attacco. Jon affronta [[orell|Orell]] per aver tagliato la corda sulla Barriera, e Orell gli risponde che Ygritte non se ne lamenta e che Jon non riuscirà mai a tenersela. Jon prova a convincere Ygritte che la causa dei bruti è persa: in mille anni sei Re oltre la Barriera hanno attaccato il Sud, e tutti sono stati respinti. Ygritte non ascolta. Se moriranno, dice, moriranno, ma prima vivranno l’uno nell’altra.',
+        en: 'After the climb, Jon, [[ygritte|Ygritte]] and [[tormund|Tormund]]’s band march towards Castle Black to wait for [[mance-rayder|Mance]]’s signal to attack. Jon confronts [[orell|Orell]] for cutting the rope on the Wall, and Orell answers that Ygritte does not complain and that Jon will never keep her. Jon tries to convince Ygritte that the wildlings’ cause is doomed: in a thousand years six Kings-Beyond-the-Wall have attacked the south, and all were driven back. Ygritte will not listen. If they die, she says, they die, but first they will live in each other.',
+      },
+    ),
+    onScreen(
+      [29, 185],
+      { it: 'Il vecchio dei cavalli', en: 'The horse breeder' },
+      {
+        it: 'A sud della Barriera la banda trova un vecchio che alleva cavalli per i Guardiani della notte. Jon dice che non è una minaccia, poi batte la spada su una pietra per avvertirlo e distrae [[ygritte|Ygritte]] quando lei prova a tirargli. Il vecchio viene ripreso. [[orell|Orell]] dice a [[tormund|Tormund]] di farlo uccidere da Jon, ma Jon non ci riesce, e Ygritte uccide il vecchio con una freccia. Tormund ordina ai suoi di uccidere Jon. Due meta-lupi uccidono due bruti, e Jon uccide Orell, la cui aquila gli artiglia il viso. Poi Jon salta a cavallo e fugge verso la Barriera, lasciando Ygritte.',
+        en: 'South of the Wall the band finds an old man who breeds horses for the Night’s Watch. Jon says he is no threat, then strikes a rock with his sword to warn him, and distracts [[ygritte|Ygritte]] when she tries to shoot. The old man is caught. [[orell|Orell]] tells [[tormund|Tormund]] to make Jon kill him, but Jon cannot, and Ygritte kills the old man with an arrow. Tormund orders his men to kill Jon. Two direwolves kill two wildlings, and Jon kills Orell, whose eagle claws his face. Then Jon leaps onto a horse and flees towards the Wall, leaving Ygritte behind.',
+      },
+    ),
+    inBooks(
+      [29, 185],
+      { it: 'Il meta-lupo del lago', en: 'The direwolf by the lake' },
+      {
+        it: 'Con i Thenn di [[styr|Styr]] Jon arriva a un villaggio sulle rive di un lago, e capisce che deve fuggire e avvertire Castello Nero prima che vi arrivino i bruti. I Thenn catturano un vecchio, e Styr ordina a Jon di ucciderlo. Jon esita, e [[ygritte|Ygritte]] taglia la gola al vecchio. All’improvviso un meta-lupo si avventa sui Thenn. Per un attimo Jon pensa a [[ghost-direwolf|Spettro]] o a [[grey-wind|Vento Grigio]]. Nella confusione monta sul cavallo del vecchio e fugge, ma una freccia lo colpisce al polpaccio: crede che l’abbia tirata Ygritte. Galoppa per ore verso Castello Nero.',
+        en: 'With [[styr|Styr]]’s Thenns, Jon reaches a village by a lake, and sees that he must escape and warn Castle Black before the wildlings get there. The Thenns capture an old man, and Styr orders Jon to kill him. Jon balks, and [[ygritte|Ygritte]] slits the old man’s throat. Suddenly a direwolf falls on the Thenns. For a moment Jon thinks of [[ghost-direwolf|Ghost]] or [[grey-wind|Grey Wind]]. In the confusion he mounts the old man’s horse and flees, but an arrow strikes his calf: he believes Ygritte shot it. He gallops for hours towards Castle Black.',
+      },
+    ),
+    onScreen(
+      [30, 192],
+      { it: 'Tre frecce', en: 'Three arrows' },
+      {
+        it: 'Mentre si ferma a curarsi le ferite, Jon si trova davanti [[ygritte|Ygritte]], furiosa, con una freccia incoccata. Le dice che la ama ancora, ma che lei doveva sapere che la sua lealtà ai Guardiani della notte non era mai sparita. Ygritte lo colpisce con tre frecce mentre lui fugge a cavallo, e lo guarda andare via con le lacrime agli occhi. Gravemente ferito e mezzo svenuto, Jon arriva a Castello Nero portato dal cavallo. Le guardie lo portano dentro, dove [[samwell-tarly|Sam]] e [[pypar|Pyp]], felici di rivederlo, chiedono che venga curato.',
+        en: 'As he stops to tend his wounds, Jon finds himself facing a furious [[ygritte|Ygritte]] with an arrow nocked. He tells her he still loves her, but that she should have known his loyalty to the Night’s Watch never went away. Ygritte shoots him three times as he flees on his horse, and watches him go with tears in her eyes. Badly wounded and drifting in and out of consciousness, Jon is carried by his horse to Castle Black. The guards bring him inside, where [[samwell-tarly|Sam]] and [[pypar|Pyp]], overjoyed to see him, insist that his wounds be seen to.',
+      },
+    ),
+    inBooks(
+      [30, 192],
+      { it: 'Ritorno a Castello Nero', en: 'Back at Castle Black' },
+      {
+        it: 'Jon arriva a Città della Talpa e avverte gli abitanti di andarsene. A Castello Nero scopre che i bruti hanno finto attacchi lungo tutta la Barriera e che i confratelli si sono sparpagliati per affrontarli. Maestro [[aemon|Aemon]] gli pulisce e fascia la ferita, e gli dice che [[jeor-mormont|Jeor Mormont]] è stato tradito e ucciso: dalla Fortezza di Craster sono tornati solo in dodici, tra cui [[grenn|Grenn]] ed [[eddison-tollett|Edd]]. Grenn gli dice che Grande Inverno è stata bruciata e che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono morti per mano di [[theon-greyjoy|Theon Greyjoy]]. Jon pensa che sia un errore: a Corona della Regina ha visto un meta-lupo grigio. Forse Bran vive nel suo lupo.',
+        en: 'Jon reaches Mole’s Town and warns its people to leave. At Castle Black he learns that the wildlings have been feinting all along the Wall, and that the brothers have been scattered to meet them. Maester [[aemon|Aemon]] cleans and binds his wound, and tells him that [[jeor-mormont|Jeor Mormont]] was betrayed and killed: only twelve men made it back from Craster’s Keep, [[grenn|Grenn]] and [[eddison-tollett|Edd]] among them. Grenn tells him that Winterfell has been burned, and that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are dead at [[theon-greyjoy|Theon Greyjoy]]’s hands. Jon thinks there is some mistake: he saw a grey direwolf at Queenscrown. Perhaps Bran lives on in his wolf.',
+      },
+    ),
   ],
   'jeor-mormont': [
     inBooks(
@@ -1606,6 +1722,65 @@ export const season1Chronicles = {
         en: 'Lord Commander Mormont camps on the Fist of the First Men to wait for [[qhorin-halfhand|Qhorin]] and his men from the Shadow Tower. Qhorin reports lookouts in the mountains and warns that Mance Rayder, once a brother of the Watch, will have the wildlings organized. He suggests fighting like the wildlings, with a small party. When [[jon-snow|Jon]] asks to join it, Mormont refuses at first: Jon is no ranger, and let Craster beat him. Qhorin speaks for Jon, and [[samwell-tarly|Sam]] promises to take on his duties. Mormont lets Jon go.',
       },
     ),
+    // Stage 3 (#1664). A show story sits at the Samwell chapter its episode
+    // adapts: Samwell I (162) for 21 and 22, Samwell II (177) for 23 and
+    // 24. A book story sits at the episode that adapts its chapter.
+    inBooks(
+      [21, 144],
+      { it: 'In marcia all’alba', en: 'March at dawn' },
+      {
+        it: 'Sul Pugno dei Primi Uomini [[thoren-smallwood|Thoren Smallwood]] è tornato dall’esplorazione: l’esercito dei bruti scende lungo il Fiumelatte, e lui vuole dare battaglia. Ser Ottyn Wythers e ser [[mallador-locke|Mallador Locke]] preferirebbero ritirarsi alla Barriera. Jeor vuole prima aspettare le pattuglie di [[jarman-buckwell|Jarman Buckwell]] e di [[qhorin-halfhand|Qhorin il Monco]]. Poi, una sera, davanti al fuoco annuncia che all’alba marceranno in forze contro i bruti, a una decina di giorni di distanza. Ammette che potrebbero morire tutti, e fa ripetere ai suoi uomini il giuramento. Nella notte comincia a nevicare, e un corno suona tre volte.',
+        en: 'On the Fist of the First Men, [[thoren-smallwood|Thoren Smallwood]] is back from scouting: the wildling host is coming down the Milkwater, and he wants to give battle. Ser Ottyn Wythers and Ser [[mallador-locke|Mallador Locke]] would rather fall back to the Wall. Jeor wants to wait first for the parties of [[jarman-buckwell|Jarman Buckwell]] and [[qhorin-halfhand|Qhorin Halfhand]]. Then, one evening by the fire, he announces that at dawn they will march in force against the wildlings, some ten days away. He admits they may all die, and has his men swear their oaths again. In the night it starts to snow, and a horn sounds three times.',
+      },
+    ),
+    onScreen(
+      [21, 162],
+      { it: 'Tornare alla Barriera', en: 'Back to the Wall' },
+      {
+        it: 'Dopo l’attacco degli Estranei e dei non morti al Pugno dei Primi Uomini, Jeor dà fuoco con una torcia al non morto che sta per uccidere [[samwell-tarly|Sam]] nella tormenta. Dei suoi trecento uomini ha radunato poche decine di sopravvissuti. È furioso perché Sam non ha mandato nessun corvo. Annuncia che devono tornare alla Barriera, non solo per salvarsi: Castello Nero e il resto dei Sette Regni vanno avvertiti, o moriranno tutti quelli che hanno conosciuto.',
+        en: 'After the White Walkers and their wights fall on the Fist of the First Men, Jeor sets fire with a torch to the wight about to kill [[samwell-tarly|Sam]] in the blizzard. Of his three hundred men he has rallied a few dozen survivors. He is angry that Sam sent no ravens. He announces that they must go back to the Wall, and not only to save themselves: Castle Black and the rest of the Seven Kingdoms must be warned, or everyone they have ever known will die.',
+      },
+    ),
+    inBooks(
+      [21, 162],
+      { it: 'Il cuneo', en: 'The wedge' },
+      {
+        it: 'Quando i morti attaccano il Pugno dei Primi Uomini, Jeor ordina a [[samwell-tarly|Sam]] di mandare i corvi per avvertire Castello Nero e la Torre delle Ombre. All’inizio i Guardiani della notte tengono il Pugno con le frecce infuocate, ma i morti non si fermano e i confratelli cadono a decine. [[thoren-smallwood|Thoren Smallwood]] muore ucciso da un orso morto. Allora Jeor fa montare a cavallo i sopravvissuti e li dispone a cuneo: si aprono un varco tra i morti e scendono lungo il fianco meridionale del Pugno, nella foresta. Ora corrono verso la Barriera, inseguiti.',
+        en: 'When the dead attack the Fist of the First Men, Jeor orders [[samwell-tarly|Sam]] to send ravens to warn Castle Black and the Shadow Tower. At first the Night’s Watch holds the Fist with fire arrows, but the dead keep coming and the brothers die by the score. [[thoren-smallwood|Thoren Smallwood]] is killed by a dead bear. Then Jeor has the survivors mount up and form a wedge: they cut their way through the dead and ride down the southern slope of the Fist into the forest. Now they are running for the Wall, pursued.',
+      },
+    ),
+    onScreen(
+      [22, 162],
+      { it: 'Proibito morire', en: 'Forbidden to die' },
+      {
+        it: 'Jeor guida verso sud i pochi sopravvissuti del Pugno dei Primi Uomini, sperando di raggiungere la Barriera. [[samwell-tarly|Sam]], sfinito, crolla nella neve. [[rast|Rast]] vorrebbe lasciarlo indietro, perché si è nascosto durante la battaglia e li rallenta. Jeor dice a Sam che deve continuare a camminare, e gli proibisce di morire. Poi ordina a Rast di tenere in vita Sam fino alla Barriera: se Sam muore, ne risponderà con la vita.',
+        en: 'Jeor leads the few survivors of the Fist of the First Men south, hoping to reach the Wall. [[samwell-tarly|Sam]], exhausted, collapses in the snow. [[rast|Rast]] would rather leave him behind, since Sam hid during the battle and is slowing them down. Jeor tells Sam that he must keep moving, and forbids him to die. Then he orders Rast to keep Sam alive until they reach the Wall: if Sam dies, Rast will answer for it with his life.',
+      },
+    ),
+    onScreen(
+      [23, 177],
+      { it: 'Un uomo devoto', en: 'A godly man' },
+      {
+        it: 'Jeor guida i sopravvissuti alla Fortezza di Craster. [[craster|Craster]] li deride e vorrebbe rifiutare loro un riparo, ma cede quando vede alcuni di loro accarezzare le armi. Accanto al fuoco dice che dovrebbero essergli grati, e che è un uomo devoto. Jeor, teso, mette in dubbio la sua devozione. Craster insiste: è devoto agli dei veri, gli Estranei, che divorano interi eserciti diretti alla Barriera ma risparmieranno lui. Ammette di nutrire i suoi maiali meglio dei confratelli, e scherza che potrebbero mangiarsi [[samwell-tarly|Sam]].',
+        en: 'Jeor leads the survivors to Craster’s Keep. [[craster|Craster]] mocks them and wants to refuse them shelter, but relents when he sees some of them stroking their weapons. By the fire he says they should be grateful, and that he is a godly man. Jeor, tense, questions his godliness. Craster insists: he is devoted to the real gods, the White Walkers, who devour whole armies on their way to the Wall but will spare him. He admits he feeds his pigs better than the brothers, and jokes that they could eat [[samwell-tarly|Sam]].',
+      },
+    ),
+    onScreen(
+      [24, 177],
+      { it: 'La sua guardia è finita', en: 'His watch is ended' },
+      {
+        it: 'Alla Fortezza di Craster Jeor rende onore a un confratello morto per le ferite, e chiude con le parole di rito: e ora la sua guardia è finita. [[craster|Craster]] gli dice di uccidere i feriti che non possono viaggiare, e Jeor rifiuta. Quando Craster minaccia [[rast|Rast]] con l’ascia, Jeor lo trattiene. Un altro confratello uccide Craster con un pugnale nella mascella. Jeor grida che gli dei malediranno chi uccide il padrone di casa, e sguaina la spada. Allora Rast lo pugnala alla schiena. Jeor lo afferra per la gola e quasi lo strozza, ma comincia a sputare sangue e crolla. Rast lo finisce colpendolo più volte alla gola.',
+        en: 'At Craster’s Keep, Jeor honours a brother who has died of his wounds, and closes with the words of the Watch: and now his watch is ended. [[craster|Craster]] tells him to kill the wounded who cannot travel, and Jeor refuses. When Craster threatens [[rast|Rast]] with his axe, Jeor holds Rast back. Another brother kills Craster with a dagger through the jaw. Jeor shouts that the gods will curse a man who kills his host, and draws his sword. Then Rast stabs him in the back. Jeor grabs Rast by the throat and nearly chokes him, but he starts to cough up blood and sinks down. Rast finishes him with blow after blow to the throat.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      { it: 'Perdonalo', en: 'Forgive him' },
+      {
+        it: 'Dei trecento uomini del Pugno dei Primi Uomini, alla Fortezza di Craster ne arrivano quarantaquattro. Il cibo è poco. Jeor parla con [[samwell-tarly|Sam]] del vetro di drago: un tempo i Guardiani della notte sapevano a cosa serviva, e che i loro veri nemici sono gli Estranei, ma l’hanno dimenticato. [[craster|Craster]] vuole i corvi fuori da casa sua, e la lite sul cibo diventa rivolta: [[dirk|Dirk]] taglia la gola a Craster. Jeor grida che non c’è crimine peggiore che uccidere un padrone di casa alla sua tavola, e [[ollo-lophand|Ollo Lophand]] lo pugnala. Morendo, Jeor ordina a Sam di tornare alla Barriera e di dire a suo figlio [[jorah-mormont|Jorah]] di prendere il nero: lo perdona.',
+        en: 'Of the three hundred men at the Fist of the First Men, forty-four reach Craster’s Keep. Food is short. Jeor talks with [[samwell-tarly|Sam]] about dragonglass: the Night’s Watch once knew what it was for, and that their true enemies are the Others, but it forgot. [[craster|Craster]] wants the crows out of his house, and the quarrel over food turns to mutiny: [[dirk|Dirk]] slits Craster’s throat. Jeor cries that there is no worse crime than murdering a host at his own table, and [[ollo-lophand|Ollo Lophand]] stabs him. Dying, Jeor orders Sam to go back to the Wall and to tell his son [[jorah-mormont|Jorah]] to take the black: he forgives him.',
+      },
+    ),
   ],
   'aemon': [
     onScreen(
@@ -1646,6 +1821,24 @@ export const season1Chronicles = {
       {
         it: 'Aemon capisce che [[jon-snow|Jon Snow]] è diviso tra il giuramento e la famiglia. Targaryen di nascita, Aemon rivela di essere figlio di un re e fratello di un altro. Quando la sua casata fu distrutta nel sud, Aemon, già vecchio e cieco, rimase alla Barriera senza fare nulla. Per questo non dirà a Jon se restare o partire: Jon deve scegliere da solo e convivere con la scelta per il resto della vita.',
         en: 'Aemon sees that [[jon-snow|Jon Snow]] is torn between his vows and his family. A Targaryen by birth, Aemon reveals that he was born the son of one king and the brother of another. When his house was destroyed in the south, Aemon, already old and blind, stayed at the Wall and did nothing. So he will not tell Jon whether to stay or go: Jon must make the choice himself and live with it for the rest of his life.',
+      },
+    ),
+    // Stage 3 (#1664). The show's Castle Black of "Mhysa" (30) sits at Jon
+    // VI (192), the chapter where the books' Aemon tends Jon.
+    onScreen(
+      [30, 192],
+      { it: 'Tutti i corvi stanotte', en: 'Every raven tonight' },
+      {
+        it: 'A Castello Nero [[samwell-tarly|Sam]] torna da oltre la Barriera con [[gilly|Gilly]] e il suo bambino. Aemon è furioso: Sam sembra aver infranto i voti. Sam si difende recitando il giuramento dei Guardiani della notte, che protegge i regni degli uomini da qualunque parte della Barriera si trovino, e ripete le parole di [[jeor-mormont|Jeor Mormont]]: un muro di ghiaccio così non è stato costruito contro i bruti. Quando sente che Gilly era una delle mogli di [[craster|Craster]], Aemon si addolcisce e la accoglie. Poi ordina a Sam di scrivere lettere e di nutrire tutti i quarantaquattro corvi: quella notte voleranno tutti, perché gli Estranei sono tornati.',
+        en: 'At Castle Black, [[samwell-tarly|Sam]] comes back from beyond the Wall with [[gilly|Gilly]] and her baby. Aemon is furious: Sam seems to have broken his vows. Sam defends himself by reciting the oath of the Night’s Watch, which guards the realms of men on whatever side of the Wall they are, and repeats [[jeor-mormont|Jeor Mormont]]’s words: such a wall of ice was not built against wildlings. When he hears that Gilly was one of [[craster|Craster]]’s wives, Aemon softens and takes her in. Then he orders Sam to write letters and feed all forty-four ravens: every one will fly that night, because the White Walkers have returned.',
+      },
+    ),
+    inBooks(
+      [30, 192],
+      { it: 'La morte del lord comandante', en: 'The Lord Commander’s death' },
+      {
+        it: '[[jon-snow|Jon Snow]] torna a Castello Nero da sud, ferito a una gamba da una freccia. Aemon gli pulisce e fascia la ferita. Gli racconta che il lord comandante [[jeor-mormont|Jeor Mormont]] è stato tradito e ucciso dai suoi uomini alla Fortezza di Craster, e che di quelli che erano là sono tornati alla Barriera solo in dodici. Tra loro ci sono [[grenn|Grenn]] ed [[eddison-tollett|Edd]].',
+        en: '[[jon-snow|Jon Snow]] comes back to Castle Black from the south, his leg wounded by an arrow. Aemon cleans and binds the wound. He tells Jon that Lord Commander [[jeor-mormont|Jeor Mormont]] was betrayed and killed by his own men at Craster’s Keep, and that of the men who were there only twelve made it back to the Wall. [[grenn|Grenn]] and [[eddison-tollett|Edd]] are among them.',
       },
     ),
   ],
@@ -1776,6 +1969,90 @@ export const season1Chronicles = {
       {
         it: 'Vicino al Pugno dei Primi Uomini Sam raccoglie sterco per i fuochi con [[grenn|Grenn]] ed [[eddison-tollett|Edd]], e parla di [[gilly|Gilly]] finché Edd non lo prende in giro. Poi un corno suona tre volte: il segnale degli Estranei. Corrono verso il Pugno, ma Sam inciampa nella neve e resta indietro. Mentre arriva una tormenta si nasconde dietro una roccia e guarda passare non morti ed Estranei. Un Estraneo su un cavallo morto lo vede e prosegue, poi alza la lancia e guida i morti verso il Pugno.',
         en: 'Near the Fist of the First Men Sam gathers dung for the fires with [[grenn|Grenn]] and [[eddison-tollett|Edd]], and talks about [[gilly|Gilly]] until Edd mocks him. Then a horn sounds three times: the signal for White Walkers. They run for the Fist, but Sam trips in the snow and is left behind. As a blizzard rolls in he hides behind a rock and watches wights and White Walkers march past. A White Walker on a dead horse sees him and passes on, then raises its spear and leads the dead towards the Fist.',
+      },
+    ),
+    // Stage 3 (#1664). A show story sits at the Samwell chapter its episode
+    // adapts: Samwell I (162) for 21 and 22, Samwell II (177) for 23 and 24,
+    // Samwell III (190) for 26 and 28, and Jon VI (192) for 30. A book story
+    // sits at the episode that adapts its chapter.
+    onScreen(
+      [21, 162],
+      { it: 'Un non morto nella neve', en: 'A wight in the snow' },
+      {
+        it: 'Dopo l’attacco al Pugno dei Primi Uomini, Sam vaga in una tormenta. Vede un confratello davanti a sé, ma è decapitato, con la testa tra le mani. Un non morto con un’ascia sta per colpirlo, quando [[ghost-direwolf|Spettro]] lo atterra e gli strazia le gambe. Il lord comandante [[jeor-mormont|Mormont]] lo brucia con una torcia. Mormont ha radunato poche decine di sopravvissuti ed è furioso perché Sam non ha mandato nessun corvo. Annuncia che devono tornare alla Barriera e avvertire Castello Nero e il resto dei Sette Regni.',
+        en: 'After the attack on the Fist of the First Men, Sam wanders through a blizzard. He sees a brother up ahead, but the man has been beheaded, his head placed in his own hands. A wight with an axe is about to strike Sam when [[ghost-direwolf|Ghost]] knocks it down and tears at its legs. Lord Commander [[jeor-mormont|Mormont]] burns it with a torch. Mormont has rallied a few dozen survivors, and he is angry that Sam sent no ravens. He announces that they must go back to the Wall and warn Castle Black and the rest of the Seven Kingdoms.',
+      },
+    ),
+    inBooks(
+      [21, 162],
+      { it: 'L’Estraneo nella neve', en: 'The Other in the snow' },
+      {
+        it: 'Nella fuga dal Pugno dei Primi Uomini Sam arranca nella neve. Ricorda la battaglia: i corvi con i messaggi già scritti, poi gli ultimi uccelli liberati senza i nuovi messaggi, e il cuneo con cui [[jeor-mormont|Mormont]] ha portato fuori i sopravvissuti. Sam crolla. [[grenn|Grenn]] non riesce a rimetterlo in piedi, e [[small-paul|Small Paul]] se lo carica in spalla. Rimasti indietro, vengono raggiunti da un Estraneo su un cavallo morto, che uccide Small Paul. Sam lo pugnala con il pugnale di vetro di drago che gli ha dato [[jon-snow|Jon]], e l’Estraneo si scioglie. Grenn raccoglie il pugnale gelato, e i due corrono a raggiungere gli altri.',
+        en: 'On the flight from the Fist of the First Men, Sam struggles through the snow. He remembers the battle: the ravens with their messages written in advance, then the last birds released without the new ones, and the wedge in which [[jeor-mormont|Mormont]] led the survivors out. Sam collapses. [[grenn|Grenn]] cannot get him back on his feet, and [[small-paul|Small Paul]] carries him. Fallen behind, they are overtaken by an Other on a dead horse, which kills Small Paul. Sam stabs it with the dragonglass dagger [[jon-snow|Jon]] gave him, and the Other melts away. Grenn picks up the icy dagger, and the two run to catch up with the others.',
+      },
+    ),
+    onScreen(
+      [22, 162],
+      { it: 'Non puoi morire', en: 'Not allowed to die' },
+      {
+        it: 'Nella marcia verso la Barriera Sam, sfinito, crolla nella neve. [[rast|Rast]] è infastidito perché Sam si è nascosto durante la battaglia, e vuole lasciarlo indietro perché li rallenta. Sam se la prende con [[grenn|Grenn]] ed [[eddison-tollett|Edd]], che lo hanno abbandonato all’inizio dell’attacco, ma ora loro si rifiutano di lasciarlo. Il lord comandante [[jeor-mormont|Mormont]] gli dice che deve continuare a camminare, e gli proibisce di morire. Poi ordina a Rast di tenere in vita Sam fino alla Barriera, pena la morte.',
+        en: 'On the march to the Wall, Sam collapses in the snow, exhausted. [[rast|Rast]] is annoyed that Sam hid during the battle, and wants to leave him behind because he is slowing them down. Sam is upset with [[grenn|Grenn]] and [[eddison-tollett|Edd]], who abandoned him when the attack began, but now they refuse to leave him. Lord Commander [[jeor-mormont|Mormont]] tells him he must keep moving, and forbids him to die. Then he orders Rast to keep Sam alive until they reach the Wall, on pain of death.',
+      },
+    ),
+    onScreen(
+      [23, 177],
+      { it: 'È un maschio', en: 'A boy' },
+      {
+        it: 'I sopravvissuti arrivano alla Fortezza di Craster. Mentre i confratelli si scaldano al fuoco, [[craster|Craster]] li deride e scherza che potrebbero mangiarsi Sam, che è grasso. Le grida di [[gilly|Gilly]], che sta partorendo, lo infastidiscono. Sam esce e va nella capanna dove Gilly partorisce con l’aiuto di altre donne. Con orrore di lei, il bambino è un maschio. Senza bisogno di parole, Sam e Gilly capiscono che Craster vorrà sacrificarlo agli Estranei.',
+        en: 'The survivors reach Craster’s Keep. As the brothers warm themselves by the fire, [[craster|Craster]] mocks them and jokes that they could eat Sam, who is fat. The cries of [[gilly|Gilly]], who is giving birth, annoy him. Sam leaves the hall for the hut where Gilly is giving birth with the help of other women. To her horror, the baby is a boy. Without a word, Sam and Gilly understand that Craster will want to sacrifice him to the White Walkers.',
+      },
+    ),
+    onScreen(
+      [24, 177],
+      { it: 'Nella notte', en: 'Into the night' },
+      {
+        it: 'Sam va a trovare [[gilly|Gilly]], disperata per il figlio. Lei gli grida di non dire “lui” così forte, perché Craster saprà che è un maschio. Non vuole dargli un nome, se deve essere sacrificato, e gli restituisce il ditale di sua madre. Poi nella sala scoppia la rivolta: [[craster|Craster]] viene ucciso, e [[rast|Rast]] uccide il lord comandante [[jeor-mormont|Mormont]]. Sam corre alla capanna di Gilly e le dice che devono scappare subito. Fuggono nella notte con il bambino, e Gilly fa strada nei boschi che conosce. Coperto del sangue di Mormont, Rast grida dietro a Sam che presto taglierà la gola anche a lui.',
+        en: 'Sam visits [[gilly|Gilly]], who is frantic about her son. She yells at him not to say “he” so loudly, or Craster will know it is a boy. She will not name a child who is to be sacrificed, and gives him back his mother’s thimble. Then mutiny breaks out in the hall: [[craster|Craster]] is killed, and [[rast|Rast]] kills Lord Commander [[jeor-mormont|Mormont]]. Sam runs to Gilly’s hut and tells her they must escape now. They flee into the night with the baby, and Gilly leads the way through the woods she knows. Covered in Mormont’s blood, Rast shouts after Sam that he will soon cut his throat too.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      { it: 'Di’ a Jorah', en: 'Tell Jorah' },
+      {
+        it: 'Dei trecento uomini del Pugno, alla Fortezza di Craster ne arrivano quarantaquattro. Il lord comandante [[jeor-mormont|Mormont]] parla con Sam del vetro di drago: i Guardiani della notte sapevano a cosa serviva, e l’hanno dimenticato. [[craster|Craster]] vuole i corvi fuori di casa sua. Quando si scaglia contro [[clubfoot-karl|Karl Piededuro]], [[dirk|Dirk]] gli taglia la gola e [[ollo-lophand|Ollo Lophand]] pugnala Mormont. Sam vede i disertori aggredire le mogli di Craster e i pochi fedeli fuggire. Morendo, Mormont gli ordina di tornare alla Barriera e di dire a [[jorah-mormont|Jorah]] di prendere il nero: lo perdona. Poi [[gilly|Gilly]], con il figlio appena nato, chiede a Sam di portarla via.',
+        en: 'Of the three hundred men at the Fist, forty-four reach Craster’s Keep. Lord Commander [[jeor-mormont|Mormont]] talks with Sam about dragonglass: the Night’s Watch once knew what it was for, and forgot. [[craster|Craster]] wants the crows out of his house. When he goes for [[clubfoot-karl|Clubfoot Karl]], [[dirk|Dirk]] slits his throat and [[ollo-lophand|Ollo Lophand]] stabs Mormont. Sam watches the deserters turn on Craster’s wives and the few loyal men flee. Dying, Mormont orders him back to the Wall, and to tell [[jorah-mormont|Jorah]] to take the black: he forgives him. Then [[gilly|Gilly]], with her newborn son, asks Sam to take her away.',
+      },
+    ),
+    onScreen(
+      [26, 190],
+      { it: 'Il pugnale del Pugno', en: 'The dagger from the Fist' },
+      {
+        it: 'Fuggiti dalla Fortezza di Craster, Sam e [[gilly|Gilly]] si accampano lungo la strada per la Barriera. Sam le mostra il pugnale di vetro di drago che ha trovato al Pugno dei Primi Uomini. Le racconta di Castello Nero, dove la sta portando, e le canta una canzone sui Sette. Gilly non ha mai visto niente di quello che Sam le descrive, e lo ascolta con il bambino in braccio.',
+        en: 'Having fled Craster’s Keep, Sam and [[gilly|Gilly]] make camp on the road to the Wall. Sam shows her the dragonglass dagger he found at the Fist of the First Men. He tells her about Castle Black, where he is taking her, and sings her a song about the Seven. Gilly has never seen anything Sam describes, and listens with the baby in her arms.',
+      },
+    ),
+    onScreen(
+      [28, 190],
+      { it: 'L’Estraneo alla capanna', en: 'The White Walker at the hut' },
+      {
+        it: 'Sam e [[gilly|Gilly]] si riparano in una capanna in rovina accanto a un albero del cuore. Sam non riesce ad accendere il fuoco, Gilly sì. Le suggerisce dei nomi per il figlio, e lei sceglie Randyll, il nome del padre di Sam. Sam le chiede di non usarlo, e le racconta della crudeltà di suo padre. Poi centinaia di corvi cominciano a gracchiare: arriva un Estraneo, venuto per il bambino. Al tocco dell’Estraneo la spada di Sam va in pezzi, e un manrovescio lo scaraventa via. Quando l’Estraneo allunga la mano verso il bambino, Sam lo pugnala con il vetro di drago, e l’Estraneo si frantuma. Sam e Gilly fuggono lasciando il pugnale.',
+        en: 'Sam and [[gilly|Gilly]] shelter in a ruined hut beside a heart tree. Sam cannot light a fire; Gilly can. He suggests names for her son, and she picks Randyll, Sam’s father’s name. Sam asks her not to, and tells her about his father’s cruelty. Then hundreds of crows begin to screech: a White Walker is coming, for the baby. At its touch Sam’s sword shatters, and a backhand blow sends him flying. As the White Walker reaches for the child, Sam stabs it with dragonglass, and it shatters. Sam and Gilly run, leaving the dagger behind.',
+      },
+    ),
+    inBooks(
+      [28, 190],
+      { it: 'Whitetree', en: 'Whitetree' },
+      {
+        it: 'Sam e [[gilly|Gilly]] raggiungono quella che sembra Whitetree, e Sam prega gli antichi dei davanti al volto dell’albero del cuore. Di notte, in una capanna, il cadavere di [[small-paul|Small Paul]] viene verso di lui. Il pugnale di ossidiana si spezza contro la sua maglia di ferro, e Sam gli caccia in bocca un tizzone acceso, dandogli fuoco. Fuori i morti hanno ucciso il cavallo e circondano Gilly e il bambino. All’improvviso migliaia di corvi si levano dall’albero e fanno a pezzi i morti, e un corvo sulla spalla di Sam gli dice di andare. Dalla neve un uomo in nero su un grande alce chiama: “Fratello!” La mano che tende a Sam è nera e fredda come il ghiaccio.',
+        en: 'Sam and [[gilly|Gilly]] reach what seems to be Whitetree, and Sam prays to the old gods before the face of the heart tree. At night, in a hut, the corpse of [[small-paul|Small Paul]] comes for him. The obsidian dagger shatters on its mail, and Sam thrusts a burning stick into its mouth, setting it alight. Outside, the dead have killed the horse and are closing in on Gilly and the baby. Suddenly thousands of ravens rise from the tree and tear the dead apart, and a raven on Sam’s shoulder tells him to go. Out of the snow a man in black on a great elk calls: “Brother!” The hand he offers Sam is black and cold as ice.',
+      },
+    ),
+    onScreen(
+      [30, 192],
+      { it: 'Attraverso il Forte della Notte', en: 'Through the Nightfort' },
+      {
+        it: 'Sam porta [[gilly|Gilly]] attraverso la Barriera dal pozzo del Forte della Notte. Uscendo, viene atterrato da [[meera-reed|Meera Reed]]. Riconosce [[bran-stark|Bran]] dal meta-lupo e da [[hodor|Hodor]], e dopo aver protestato accetta di guidare il suo gruppo a nord della Barriera, dandogli tutto il suo vetro di drago. A Castello Nero maestro [[aemon|Aemon]] è furioso con lui, finché Sam non recita il giuramento e non dice che Gilly era una moglie di [[craster|Craster]]. Aemon le dà riparo e ordina a Sam di mandare tutti i corvi: gli Estranei sono tornati. Poi Sam rivede [[jon-snow|Jon]], ferito, ed è felice che sia vivo.',
+        en: 'Sam brings [[gilly|Gilly]] through the Wall by the well of the Nightfort. As he climbs out, [[meera-reed|Meera Reed]] overpowers him. He knows [[bran-stark|Bran]] by his direwolf and by [[hodor|Hodor]], and after protesting he agrees to lead Bran’s party north of the Wall, giving them all his dragonglass. At Castle Black, Maester [[aemon|Aemon]] is furious with him, until Sam recites his oath and says that Gilly was one of [[craster|Craster]]’s wives. Aemon gives her shelter and orders Sam to send every raven: the White Walkers have returned. Then Sam sees [[jon-snow|Jon]] again, wounded, and is overjoyed that he is alive.',
       },
     ),
   ],
@@ -2041,6 +2318,40 @@ export const season1Chronicles = {
         en: 'Grenn gathers dung for the fires near the Fist of the First Men with [[samwell-tarly|Sam]] and [[eddison-tollett|Edd]], complaining that he came to fight wildlings, not to burn droppings. A horn sounds once, then twice, and Grenn draws his sword, but Edd tells them to go back rather than face the wildlings alone. At the third blast, the signal for White Walkers, Edd yells at them to run. Grenn and Edd reach the Fist without noticing that they have left Sam behind.',
       },
     ),
+    // Stage 3 (#1664). The show's Craster's Keep (24) sits at Samwell II
+    // (177); a book story sits at the episode that adapts its chapter.
+    inBooks(
+      [21, 162],
+      { it: 'Gli occhi di Small Paul', en: 'Small Paul’s eyes' },
+      {
+        it: 'Nella fuga dal Pugno dei Primi Uomini [[samwell-tarly|Sam]] cade nella neve, e Grenn prova a rimetterlo in piedi, ma Sam è troppo stanco. Arriva [[small-paul|Small Paul]] e se lo carica in spalla, ma i tre restano indietro rispetto alle torce degli altri. Un Estraneo su un cavallo morto esce dalla neve. Grenn gli agita contro la torcia, e la fiamma si spegne. L’Estraneo uccide Small Paul, e Sam lo pugnala con il vetro di drago. Grenn raccoglie il pugnale gelato, chiude gli occhi a Small Paul e corre con Sam a raggiungere gli altri.',
+        en: 'On the flight from the Fist of the First Men, [[samwell-tarly|Sam]] falls in the snow, and Grenn tries to get him back on his feet, but Sam is too tired. [[small-paul|Small Paul]] comes and carries him, but the three of them fall behind the others’ torches. An Other on a dead horse comes out of the snow. Grenn waves his torch at it, and the flame goes out. The Other kills Small Paul, and Sam stabs it with dragonglass. Grenn picks up the icy dagger, closes Small Paul’s eyes and runs with Sam to catch up with the others.',
+      },
+    ),
+    onScreen(
+      [24, 177],
+      { it: 'Contro gli ammutinati', en: 'Against the mutineers' },
+      {
+        it: 'Nella marcia dal Pugno dei Primi Uomini Grenn ed [[eddison-tollett|Edd]] si rifiutano di lasciare indietro [[samwell-tarly|Sam]], anche se lo hanno abbandonato all’inizio dell’attacco. Alla Fortezza di Craster spalano lo sterco dei maiali, e [[rast|Rast]] li avverte che lì non sono al sicuro: [[craster|Craster]] potrebbe consegnarli agli Estranei. Loro non vogliono parlarne. Quando nella sala Rast pugnala alla schiena il lord comandante [[jeor-mormont|Mormont]], Grenn si lancia sul confratello che ha appena ucciso Craster e lo atterra. La sala esplode nel caos.',
+        en: 'On the march from the Fist of the First Men, Grenn and [[eddison-tollett|Edd]] refuse to leave [[samwell-tarly|Sam]] behind, though they abandoned him when the attack began. At Craster’s Keep they shovel out the pigsties, and [[rast|Rast]] warns them they are not safe there: [[craster|Craster]] could hand them over to the White Walkers. They will not talk about it. When Rast stabs Lord Commander [[jeor-mormont|Mormont]] in the back in the hall, Grenn charges the brother who has just killed Craster and tackles him. The hall explodes into chaos.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      { it: 'Via dagli ammutinati', en: 'Away from the mutineers' },
+      {
+        it: 'Grenn è tra i quarantaquattro sopravvissuti del Pugno dei Primi Uomini che raggiungono la Fortezza di Craster, dove il cibo è poco. Quando [[craster|Craster]] si scaglia contro [[clubfoot-karl|Karl Piededuro]], [[dirk|Dirk]] gli taglia la gola, e [[ollo-lophand|Ollo Lophand]] pugnala il lord comandante [[jeor-mormont|Mormont]]. I disertori aggrediscono le mogli di Craster. I pochi confratelli rimasti fedeli sono in minoranza e fuggono: Grenn scappa con [[eddison-tollett|Edd]] e qualcun altro.',
+        en: 'Grenn is among the forty-four survivors of the Fist of the First Men who reach Craster’s Keep, where food is short. When [[craster|Craster]] goes for [[clubfoot-karl|Clubfoot Karl]], [[dirk|Dirk]] slits his throat, and [[ollo-lophand|Ollo Lophand]] stabs Lord Commander [[jeor-mormont|Mormont]]. The deserters turn on Craster’s wives. The few brothers still loyal are outnumbered and flee: Grenn gets away with [[eddison-tollett|Edd]] and a few others.',
+      },
+    ),
+    inBooks(
+      [30, 192],
+      { it: 'Notizie da Grande Inverno', en: 'News of Winterfell' },
+      {
+        it: 'Grenn è uno dei soli dodici uomini tornati alla Barriera dalla Fortezza di Craster, dove il lord comandante [[jeor-mormont|Jeor Mormont]] è stato tradito e ucciso. Quando [[jon-snow|Jon]] torna a Castello Nero da sud con una ferita alla gamba, Grenn gli dà le notizie arrivate al castello: Grande Inverno è stata bruciata, e [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono morti per mano di [[theon-greyjoy|Theon Greyjoy]]. Jon risponde che dev’esserci un errore, perché a Corona della Regina ha visto un meta-lupo grigio.',
+        en: 'Grenn is one of only twelve men back at the Wall from Craster’s Keep, where Lord Commander [[jeor-mormont|Jeor Mormont]] was betrayed and killed. When [[jon-snow|Jon]] comes back to Castle Black from the south with a wounded leg, Grenn gives him the news the castle has heard: Winterfell has been burned, and [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are dead at [[theon-greyjoy|Theon Greyjoy]]’s hands. Jon answers that there must be some mistake, because he saw a grey direwolf at Queenscrown.',
+      },
+    ),
   ],
   'pypar': [
     inBoth(
@@ -2083,6 +2394,16 @@ export const season1Chronicles = {
         en: 'Pyp is now a sworn brother of the Night’s Watch. When [[jon-snow|Jon Snow]] deserts Castle Black to join the war of his brother [[robb-stark|Robb]] in the south, Pyp rides after him with [[grenn|Grenn]] and other friends of Jon. They catch up with him, surround him and recite the vows of the Night’s Watch, until Jon agrees to come back with them.',
       },
     ),
+    // Stage 3 (#1664): the show's Castle Black of "Mhysa" (30), at Jon VI
+    // (192).
+    onScreen(
+      [30, 192],
+      { it: 'Jon è tornato', en: 'Jon is back' },
+      {
+        it: 'A Castello Nero Pyp è con [[samwell-tarly|Sam]], tornato da oltre la Barriera, quando le guardie portano dentro [[jon-snow|Jon]]. Jon è arrivato a cavallo da sud, gravemente ferito da tre frecce e mezzo svenuto, dopo essere fuggito dai bruti. Pyp e Sam sono felicissimi di rivederlo vivo, e insistono perché le sue ferite vengano curate subito.',
+        en: 'At Castle Black, Pyp is with [[samwell-tarly|Sam]], back from beyond the Wall, when the guards bring [[jon-snow|Jon]] inside. Jon has ridden in from the south, badly wounded by three arrows and drifting in and out of consciousness, after fleeing the wildlings. Pyp and Sam are overjoyed to see him alive, and insist that his wounds be seen to at once.',
+      },
+    ),
   ],
   'rast': [
     onScreen(
@@ -2115,6 +2436,25 @@ export const season1Chronicles = {
       {
         it: 'Rast è tra le reclute quando il lord comandante [[jeor-mormont|Jeor Mormont]] le accoglie nei Guardiani della notte e assegna gli incarichi. Rast viene assegnato ai ranger. [[jon-snow|Jon Snow]], che con il suo meta-lupo lo aveva costretto a lasciare in pace Sam, finisce agli attendenti.',
         en: 'Rast stands with the other recruits when Lord Commander [[jeor-mormont|Jeor Mormont]] takes them into the Night’s Watch and hands out their posts. Rast is assigned to the rangers. [[jon-snow|Jon Snow]], who once warned him off Sam with his direwolf, is sent to the stewards.',
+      },
+    ),
+    // Stage 3 (#1664), the show alone: the march of "Dark Wings, Dark Words"
+    // (22) at Samwell I (162), the mutiny of "And Now His Watch Is Ended"
+    // (24) at Samwell II (177).
+    onScreen(
+      [22, 162],
+      { it: 'Lasciarlo indietro', en: 'Leave him behind' },
+      {
+        it: 'Rast è tra i pochi sopravvissuti del Pugno dei Primi Uomini che il lord comandante [[jeor-mormont|Mormont]] guida verso la Barriera. Quando [[samwell-tarly|Sam]] crolla nella neve, Rast si infastidisce: Sam si è nascosto durante la battaglia, e ora li rallenta. Vuole lasciarlo indietro. Mormont proibisce a Sam di morire, e ordina a Rast di tenerlo in vita fino alla Barriera: se Sam muore, Rast ne risponderà con la vita.',
+        en: 'Rast is among the few survivors of the Fist of the First Men whom Lord Commander [[jeor-mormont|Mormont]] leads towards the Wall. When [[samwell-tarly|Sam]] collapses in the snow, Rast is annoyed: Sam hid during the battle, and now he is slowing them down. He wants to leave him behind. Mormont forbids Sam to die, and orders Rast to keep him alive until they reach the Wall: if Sam dies, Rast will answer for it with his life.',
+      },
+    ),
+    onScreen(
+      [24, 177],
+      { it: 'Il pugnale alla schiena', en: 'A knife in the back' },
+      {
+        it: 'Alla Fortezza di Craster Rast avverte [[grenn|Grenn]] ed [[eddison-tollett|Edd]] che [[craster|Craster]] potrebbe consegnarli agli Estranei. Nella sala accusa Craster di nascondere le scorte e lo chiama bastardo. Craster lo minaccia con l’ascia, e il lord comandante [[jeor-mormont|Mormont]] lo trattiene. Quando un altro confratello uccide Craster e Mormont sguaina la spada, Rast lo pugnala alla schiena. Mormont lo afferra per la gola e quasi lo strozza, poi crolla sputando sangue. Rast lo finisce a coltellate alla gola. Coperto di sangue, grida a [[samwell-tarly|Sam]], in fuga, che presto taglierà la gola anche a lui.',
+        en: 'At Craster’s Keep, Rast warns [[grenn|Grenn]] and [[eddison-tollett|Edd]] that [[craster|Craster]] could hand them over to the White Walkers. In the hall he accuses Craster of hiding his stores and calls him a bastard. Craster threatens him with his axe, and Lord Commander [[jeor-mormont|Mormont]] holds Rast back. When another brother kills Craster and Mormont draws his sword, Rast stabs him in the back. Mormont grabs him by the throat and nearly chokes him, then sinks down coughing blood. Rast finishes him with a knife to the throat. Covered in blood, he shouts after the fleeing [[samwell-tarly|Sam]] that he will soon cut his throat too.',
       },
     ),
   ],
@@ -2346,6 +2686,24 @@ export const season1Chronicles = {
       {
         it: '[[samwell-tarly|Sam]] ha preso il posto di Chett accanto a maestro [[aemon|Aemon]], e Bowen Marsh ha spostato Chett ai canili. Quando i corpi di [[othor|Othor]] e [[jafer-flowers|Jafer Flowers]] vengono trovati oltre la Barriera, il lord comandante [[jeor-mormont|Jeor Mormont]] ordina a Chett di avvicinare uno dei cani. Per quanto Chett si sforzi, il cane fa di tutto per restare lontano dai morti.',
         en: '[[samwell-tarly|Sam]] has taken the place of Chett with Maester [[aemon|Aemon]], and Bowen Marsh has moved Chett to the kennels. When the bodies of [[othor|Othor]] and [[jafer-flowers|Jafer Flowers]] are found beyond the Wall, Lord Commander [[jeor-mormont|Jeor Mormont]] orders Chett to bring one of the hounds closer. However hard Chett tries, the hound fights to stay away from the dead men.',
+      },
+    ),
+    // Stage 3 (#1664), the books alone: the prologue of A Storm of Swords
+    // (144), and Samwell III (190), where Sam meets him among the dead.
+    inBooks(
+      [21, 144],
+      { it: 'Quattordici disertori', en: 'Fourteen deserters' },
+      {
+        it: 'Oltre la Barriera Chett odia [[jon-snow|Jon Snow]] e [[samwell-tarly|Sam]], che gli hanno tolto il comodo posto di attendente di maestro Aemon. Ora guida quattordici confratelli, tra cui [[small-paul|Small Paul]], [[dirk|Dirk]], [[ollo-lophand|Ollo Lophand]] e [[clubfoot-karl|Karl Piededuro]], in un piano per disertare. Di notte uccideranno il lord comandante [[jeor-mormont|Mormont]] e altri ufficiali, perché nessuno dia loro la caccia, e Chett ucciderà Sam. Quella sera Mormont annuncia la marcia contro i bruti e fa ripetere a tutti il giuramento. Poi comincia a nevicare, e il piano salta. Chett striscia comunque verso Sam per ucciderlo, ma un corno suona tre volte: gli Estranei. Chett si piscia addosso.',
+        en: 'Beyond the Wall, Chett hates [[jon-snow|Jon Snow]] and [[samwell-tarly|Sam]], who cost him his easy post as Maester Aemon’s steward. Now he leads fourteen brothers, [[small-paul|Small Paul]], [[dirk|Dirk]], [[ollo-lophand|Ollo Lophand]] and [[clubfoot-karl|Clubfoot Karl]] among them, in a plot to desert. At night they will kill Lord Commander [[jeor-mormont|Mormont]] and other officers, so that no one hunts them, and Chett will kill Sam. That evening Mormont announces the march against the wildlings and has every man swear his oath again. Then it starts to snow, and the plan is ruined. Chett creeps towards Sam to kill him anyway, but a horn sounds three times: Others. Chett wets himself.',
+      },
+    ),
+    inBooks(
+      [28, 190],
+      { it: 'Tra i morti', en: 'Among the dead' },
+      {
+        it: 'Quando i morti hanno attaccato il Pugno dei Primi Uomini, [[samwell-tarly|Sam]] ha chiesto a Chett di aiutarlo con i corvi, ma Chett è scappato. È morto nella battaglia. Ora, in un villaggio dei bruti abbandonato, forse Whitetree, i morti escono dalla neve verso Sam e [[gilly|Gilly]], e tra loro c’è anche Chett, insieme a [[small-paul|Small Paul]]. Migliaia di corvi si levano dall’albero del cuore e fanno a pezzi i morti, e dalla neve un uomo in nero su un grande alce chiama Sam.',
+        en: 'When the dead attacked the Fist of the First Men, [[samwell-tarly|Sam]] asked Chett to help him send the ravens, but Chett ran away. He died in the battle. Now, in an empty wildling village, perhaps Whitetree, the dead come out of the snow for Sam and [[gilly|Gilly]], and among them is Chett, with [[small-paul|Small Paul]]. Thousands of ravens rise from the heart tree and tear the dead apart, and out of the snow a man in black on a great elk calls to Sam.',
       },
     ),
   ],
@@ -9465,6 +9823,24 @@ export const season1Chronicles = {
       {
         it: 'Quando i bruti del [[lord-of-bones|Lord delle Ossa]] raggiungono [[jon-snow|Jon]] e [[qhorin-halfhand|Qhorin]], Jon si arrende, come Qhorin gli ha ordinato. Per mettersi alla prova deve uccidere il ranger. Spettro si lancia e morde il polpaccio di Qhorin, e in quell’attimo Jon abbatte Qhorin con Lungo Artiglio. I bruti accolgono Jon come uno di loro.',
         en: 'When the wildlings of the [[lord-of-bones|Lord of Bones]] overtake [[jon-snow|Jon]] and [[qhorin-halfhand|Qhorin]], Jon yields, as Qhorin ordered him to. To prove himself he must kill the ranger. Ghost leaps in and bites Qhorin’s calf, and in that opening Jon cuts Qhorin down with Longclaw. The wildlings accept Jon as one of their own.',
+      },
+    ),
+    // Stage 3 (#1664). The show's Fist of "Valar Dohaeris" (21) sits at
+    // Samwell I (162); the book story at Jon III (170), episode 25.
+    onScreen(
+      [21, 162],
+      { it: 'Nella tormenta', en: 'In the blizzard' },
+      {
+        it: 'Dopo l’attacco degli Estranei e dei non morti al Pugno dei Primi Uomini, [[samwell-tarly|Sam]] vaga nella tormenta in cerca di salvezza. Un non morto con un’ascia sta per colpirlo, quando Spettro, il meta-lupo di [[jon-snow|Jon]], lo atterra e continua a straziargli le gambe, mentre la creatura si trascina verso Sam. Il lord comandante [[jeor-mormont|Mormont]] arriva con una torcia e dà fuoco al non morto. Poi raduna i sopravvissuti per tornare alla Barriera.',
+        en: 'After the White Walkers and their wights fall on the Fist of the First Men, [[samwell-tarly|Sam]] wanders through the blizzard looking for safety. A wight with an axe is about to strike him when Ghost, [[jon-snow|Jon]]’s direwolf, knocks it down and keeps tearing at its legs as the creature drags itself towards Sam. Lord Commander [[jeor-mormont|Mormont]] arrives with a torch and sets the wight on fire. Then he rallies the survivors to go back to the Wall.',
+      },
+    ),
+    inBooks(
+      [25, 170],
+      { it: 'Ci vediamo a Castello Nero', en: 'Meet me at Castle Black' },
+      {
+        it: 'Spettro ha seguito [[jon-snow|Jon]] tra i bruti. La notte prima della scalata la banda di [[styr|Styr]] e [[jarl|Jarl]] si ferma in una grotta vicino al muro di ghiaccio. Jon dice a Spettro che non può venire con lui sulla Barriera, e che si rivedranno a Castello Nero.',
+        en: 'Ghost has followed [[jon-snow|Jon]] among the wildlings. On the night before the climb, [[styr|Styr]] and [[jarl|Jarl]]’s band stops in a cave near the Wall. Jon tells Ghost that he cannot come with him over the Wall, and that they will meet again at Castle Black.',
       },
     ),
   ],

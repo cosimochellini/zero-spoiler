@@ -67,6 +67,17 @@ import { inBooks, onScreen } from './chronicle'
  * for 29) and at Bran IV (200) for 30; the Iron Islands’ at The Wayward
  * Bride (298), except Dagmer’s, at 30/344, the pair of his `deceased`
  * step. A book story sits at the episode that adapts its chapter.
+ *
+ * The Wall and beyond cast (#1664) follows. The show's wildlings are
+ * Tormund's band and Orell; the books' are Styr's Thenns and Jarl's raiders,
+ * with Dalla and Val in Mance's tent, and the books' mutineers at Craster's
+ * Keep are Chett's plotters. A show story sits at the Jon chapter its
+ * episode adapts (Jon I, 151, for 21 and 22; Jon II, 159, for 23; Jon III,
+ * 170, for 25; Jon IV, 174, for 26; Jon V, 185, for 27 and 29). A book story
+ * sits at the episode that adapts its chapter (21 for the prologue and Jon
+ * I, 23 for Jon II, 24 for Samwell II, 25 for Jon III, 26 for Jon IV, 29 for
+ * Jon V), or at the owner's show gate: Tormund's open at 23. Orell is dead
+ * in the books from his gate, so his book story tells his eagle.
  */
 export const season3Chronicles = {
   'missandei': [
@@ -809,6 +820,296 @@ export const season3Chronicles = {
       {
         it: 'Myranda e un’altra giovane donna entrano nella segreta dove [[theon-greyjoy|Theon]] è legato a una croce. Lo liberano, lo stendono su un letto e lo accarezzano. Hanno sentito dire, raccontano, che l’erede di Pyke è ben dotato, e vogliono vederlo di persona. Theon teme un altro inganno del suo aguzzino, ma quando Myranda, spogliata dalla compagna, gli sale sopra, cede. Poi suona un corno ed entra il giovane che lo tortura. Theon cerca di fuggire e viene gettato a terra. Due uomini lo tengono fermo mentre il giovane lo evira, e Myranda guarda divertita.',
         en: 'Myranda and another young woman come into the cellar where [[theon-greyjoy|Theon]] is chained to a cross. They free him, lay him on a bed and fondle him. They have heard, they say, that the heir to Pyke is well endowed, and they want to see for themselves. Theon fears another of his tormentor’s tricks, but when Myranda, stripped by her companion, straddles him, he gives in. Then a horn sounds and the young man who tortures him walks in. Theon tries to run and is knocked to the floor. Two men hold him down while the young man gelds him, and Myranda watches, amused.',
+      },
+    ),
+  ],
+  // The Wall and beyond (#1664).
+  'mance-rayder': [
+    onScreen(
+      [21, 151],
+      { it: 'Per chi combatte per i vivi', en: 'For the living' },
+      {
+        it: 'Nell’accampamento dei bruti Jon Snow si inginocchia davanti a un uomo grosso e barbuto e lo chiama “Vostra Grazia”: tutti scoppiano a ridere. Mance Rayder è un uomo qualunque seduto in un angolo. Si presenta e dice a [[jon-snow|Jon]] di alzarsi, perché tra il popolo libero nessuno si inginocchia. È contento che Jon abbia ucciso [[qhorin-halfhand|Qhorin il Monco]], che un tempo era suo confratello. Chiede a Jon perché voglia unirsi a loro. Jon racconta di aver visto [[craster|Craster]] lasciare un figlio neonato nel bosco a una creatura, e che il lord comandante lo sapeva: vuole combattere per i vivi. Mance gli dice di procurarsi un mantello nuovo.',
+        en: 'In the wildling camp, Jon Snow kneels to a big bearded man and calls him “Your Grace”, and everyone bursts out laughing. Mance Rayder is an unassuming man sitting in a corner. He introduces himself and tells [[jon-snow|Jon]] to stand, because among the free folk no one kneels. He is glad that Jon killed [[qhorin-halfhand|Qhorin Halfhand]], who was his brother once. He asks Jon why he wants to join them. Jon tells him he saw [[craster|Craster]] leave a newborn son in the woods for a creature, and that the Lord Commander knew: he wants to fight for the living. Mance tells him to get a new cloak.',
+      },
+    ),
+    inBooks(
+      [21, 151],
+      { it: 'Il cantore nella tenda', en: 'The singer in the tent' },
+      {
+        it: 'La banda del [[lord-of-bones|Lord delle Ossa]] porta Jon Snow nella tenda del Re oltre la Barriera. [[jon-snow|Jon]] scambia il Magnar di Thenn per il re, ma il re è l’uomo dai capelli grigi che suona il liuto e canta. Mance Rayder presenta i suoi: [[styr|Styr]], [[dalla|Dalla]], che aspetta un figlio, sua sorella [[val|Val]] e [[jarl|Jarl]], l’amante di lei. Da solo con Jon, Mance racconta di averlo già visto due volte a Grande Inverno, l’ultima travestito da cantore alla festa di re [[robert-baratheon|Robert]]. Ha disertato quando i Guardiani della notte gli hanno sostituito il mantello che una vecchia dei bruti gli aveva rammendato con la seta rossa. Jon gli ricorda dove sedeva lui, il bastardo, a quella festa. Mance risponde che gli troveranno un mantello nuovo.',
+        en: 'The [[lord-of-bones|Lord of Bones]]’s band brings Jon Snow to the tent of the King-Beyond-the-Wall. [[jon-snow|Jon]] takes the Magnar of Thenn for the king, but the king is the grey-haired man playing the lute and singing. Mance Rayder introduces his companions: [[styr|Styr]], the pregnant [[dalla|Dalla]], her sister [[val|Val]] and Val’s lover [[jarl|Jarl]]. Alone with Jon, Mance says he has seen him twice at Winterfell, the second time disguised as a singer at King [[robert-baratheon|Robert]]’s feast. He deserted after the Night’s Watch replaced the cloak an old wildling woman had mended for him with scarlet silk. Jon reminds him where he, the bastard, was seated at that feast. Mance answers that they will find him a new cloak.',
+      },
+    ),
+    onScreen(
+      [22, 151],
+      { it: 'Novanta clan', en: 'Ninety clans' },
+      {
+        it: 'In marcia verso sud con il suo esercito, Mance spiega a [[jon-snow|Jon]] che i bruti sono novanta clan diversi, che parlano sette lingue e hanno molte rivalità tra loro. Li ha uniti dicendo loro la verità: se restano a nord della Barriera, moriranno tutti. Poi porta Jon da uno dei suoi esploratori, [[orell|Orell]], seduto con gli occhi rovesciati mentre un’aquila gli vola sopra. È un warg, spiega Mance, uno che entra nella mente di un animale e vede quello che vede lui. Gli chiede cosa ha visto, e Orell risponde: il Pugno dei Primi Uomini, e molti corvi morti.',
+        en: 'Marching south with his host, Mance explains to [[jon-snow|Jon]] that the wildlings are some ninety clans who speak seven languages and have many rivalries. He united them by telling them the truth: if they stay north of the Wall, they will all die. Then he takes Jon to one of his scouts, [[orell|Orell]], who sits with his eyes rolled back while an eagle circles above him. He is a warg, Mance explains, a man who can enter an animal’s mind and see what it sees. He asks what Orell has seen, and Orell answers: the Fist of the First Men, and many dead crows.',
+      },
+    ),
+    onScreen(
+      [23, 159],
+      { it: 'Sempre artisti', en: 'Always the artists' },
+      {
+        it: 'Al Pugno dei Primi Uomini Mance guarda i cavalli morti dei Guardiani della notte, disposti a spirale: gli Estranei, dice, sono sempre artisti. Dei trecento confratelli di cui parla [[jon-snow|Jon]] non resta nessun corpo. Mance ammette che il lord comandante può essere scappato, ma i morti del Pugno ora servono gli Estranei. Poi ordina a [[tormund|Tormund]] di prendere venti uomini, scalare la Barriera e attaccare Castello Nero alle spalle quando Mance accenderà il fuoco più grande che il Nord abbia mai visto. Con loro manda Jon, che conosce il castello. Se si rivela falso, Tormund può buttarlo giù dalla Barriera.',
+        en: 'At the Fist of the First Men, Mance looks at the dead horses of the Night’s Watch, laid out in a spiral: the White Walkers, he says, are always the artists. Of the three hundred brothers [[jon-snow|Jon]] speaks of, no body is left. Mance allows that the Lord Commander may have escaped, but the dead of the Fist now serve the White Walkers. Then he orders [[tormund|Tormund]] to take twenty men, climb the Wall and attack Castle Black from behind when Mance lights the biggest fire the North has ever seen. He sends Jon with them, since Jon knows the castle. If he proves false, Tormund can throw him off the Wall.',
+      },
+    ),
+    inBooks(
+      [23, 159],
+      { it: 'Domande al Pugno', en: 'Questions at the Fist' },
+      {
+        it: 'Mance fa portare di nuovo [[jon-snow|Jon]] davanti a sé, questa volta al Pugno dei Primi Uomini, tra cavalli morti e sangue gelato ma senza un corpo umano. Gli chiede quanti uomini erano lì e chi li guidava. Jon teme che una bugia gli costi la vita e dice la verità: trecento, sotto [[jeor-mormont|Jeor Mormont]]. [[styr|Styr]] e il [[lord-of-bones|Lord delle Ossa]] non si fidano di lui, ma [[ygritte|Ygritte]] lo salva dicendo che sono amanti. Mance manda Jon e Ygritte con Styr e [[jarl|Jarl]] a scalare la Barriera, perché Styr si serva di quello che Jon sa dei Guardiani. Lui guiderà il resto dell’esercito verso sud.',
+        en: 'Mance has [[jon-snow|Jon]] brought before him again, this time at the Fist of the First Men, among dead horses and frozen blood but no human bodies. He asks how many men were there and who led them. Jon fears that a lie will cost him his life and tells the truth: three hundred, under [[jeor-mormont|Jeor Mormont]]. [[styr|Styr]] and the [[lord-of-bones|Lord of Bones]] do not trust him, but [[ygritte|Ygritte]] saves him by saying they are lovers. Mance sends Jon and Ygritte with Styr and [[jarl|Jarl]] to climb the Wall, so that Styr can use what Jon knows of the Watch. He will lead the rest of the host south.',
+      },
+    ),
+  ],
+  'tormund': [
+    inBooks(
+      [23, 151],
+      { it: 'Tormund Veleno dei Giganti', en: 'Tormund Giantsbane' },
+      {
+        it: 'Tormund è nella tenda di [[mance-rayder|Mance Rayder]], nella valle del Fiumelatte, quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Jon scambia il Magnar di Thenn per il re, finché il cantore con il liuto non si rivela Mance. Il re presenta a Jon i suoi compagni, e tra loro Tormund Veleno dei Giganti. Il Lord delle Ossa non si fida del corvo, ma [[ygritte|Ygritte]] spiega che è un disertore e che ha ucciso [[qhorin-halfhand|Qhorin il Monco]]. Mance vuole parlare con Jon da solo.',
+        en: 'Tormund is in [[mance-rayder|Mance Rayder]]’s tent in the valley of the Milkwater when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Jon takes the Magnar of Thenn for the king, until the singer with the lute turns out to be Mance. The king introduces his companions to Jon, Tormund Giantsbane among them. The Lord of Bones does not trust the crow, but [[ygritte|Ygritte]] explains that he is a deserter who killed [[qhorin-halfhand|Qhorin Halfhand]]. Mance wishes to speak with Jon alone.',
+      },
+    ),
+    onScreen(
+      [23, 159],
+      { it: 'Venti uomini oltre la Barriera', en: 'Twenty men over the Wall' },
+      {
+        it: 'Nell’accampamento dei bruti [[jon-snow|Jon Snow]] si era inginocchiato davanti a Tormund scambiandolo per il re, tra le risate di tutti. Al Pugno dei Primi Uomini, davanti ai cavalli morti dei Guardiani della notte, [[mance-rayder|Mance]] ordina a Tormund di prendere venti uomini, scalare la Barriera e attaccare Castello Nero alle spalle. Il segnale sarà un grande fuoco acceso da Mance. Tormund deve portare con sé Jon, che conosce il castello: se Jon si rivela falso, Tormund può buttarlo giù dalla Barriera.',
+        en: 'In the wildling camp, [[jon-snow|Jon Snow]] knelt to Tormund, taking him for the king, as everyone laughed. At the Fist of the First Men, by the dead horses of the Night’s Watch, [[mance-rayder|Mance]] orders Tormund to take twenty men, climb the Wall and attack Castle Black from behind. The signal will be a great fire lit by Mance. Tormund is to take Jon with him, since Jon knows the castle: if Jon proves false, Tormund can throw him off the Wall.',
+      },
+    ),
+    inBooks(
+      [23, 159],
+      { it: 'Storie esagerate', en: 'Tall tales' },
+      {
+        it: 'Lungo il Fiumelatte [[jon-snow|Jon]] e [[ygritte|Ygritte]] lasciano la banda del [[lord-of-bones|Lord delle Ossa]] e passano a quella di Tormund. Tormund parla con il capo dei giganti e racconta a Jon storie esagerate su sé stesso. Gli consiglia di andare a letto con Ygritte. Quando i suoi uomini cantano dell’ultimo dei giganti, Ygritte piange. Alla fine della canzone arriva il Lord delle Ossa, che porta via Jon per condurlo da [[mance-rayder|Mance]] al Pugno dei Primi Uomini.',
+        en: 'Along the Milkwater, [[jon-snow|Jon]] and [[ygritte|Ygritte]] leave the [[lord-of-bones|Lord of Bones]]’s band and join Tormund’s. Tormund speaks with the leader of the giants and tells Jon tall tales about himself. He advises Jon to sleep with Ygritte. When his men sing of the last of the giants, Ygritte weeps. As the song ends the Lord of Bones arrives, to take Jon to [[mance-rayder|Mance]] at the Fist of the First Men.',
+      },
+    ),
+    onScreen(
+      [25, 170],
+      { it: 'Le budella dalla gola', en: 'Guts through the throat' },
+      {
+        it: 'Tormund guida i venti bruti mandati avanti a scalare la Barriera, e [[jon-snow|Jon Snow]] è con loro. Mentre Jon e [[ygritte|Ygritte]] raccolgono legna, [[orell|Orell]] lo interroga sulle pattuglie dei Guardiani della notte e sui castelli presidiati. Minacciato da Orell, Jon dice che a Castello Nero ci sono mille uomini. Tormund gli dice che gli piace. Ma se sta mentendo, aggiunge, gli strapperà le budella dalla gola.',
+        en: 'Tormund leads the twenty wildlings sent ahead to climb the Wall, and [[jon-snow|Jon Snow]] is with them. While Jon and [[ygritte|Ygritte]] gather firewood, [[orell|Orell]] questions him about the patrols of the Night’s Watch and the castles it still mans. Threatened by Orell, Jon says there are a thousand men at Castle Black. Tormund tells Jon that he likes him. But if he is lying, he adds, he will rip his guts out through his throat.',
+      },
+    ),
+    onScreen(
+      [26, 174],
+      { it: 'Sulla corda di Orell', en: 'On Orell’s rope' },
+      {
+        it: 'La banda di Tormund si accampa ai piedi della Barriera e comincia a scalarla. Durante la salita un colpo di [[ygritte|Ygritte]] apre una grossa crepa nel ghiaccio, e una lastra si stacca portando alla morte diversi bruti. Ygritte e [[jon-snow|Jon]] restano appesi alla corda che li lega a Tormund e a [[orell|Orell]]. Il loro peso trascina giù Tormund, così Orell comincia a tagliare la corda. Jon si sposta di lato e pianta un uncino nel ghiaccio, salvando sé stesso e Ygritte. La banda raggiunge la cima.',
+        en: 'Tormund’s band makes camp at the foot of the Wall and begins to climb. On the way up a blow from [[ygritte|Ygritte]] opens a great crack in the ice, and a sheet of it breaks away, carrying several wildlings to their deaths. Ygritte and [[jon-snow|Jon]] are left hanging from the rope that ties them to Tormund and [[orell|Orell]]. Their weight is dragging Tormund down, so Orell begins to cut the rope. Jon swings to one side and plants a hook in the ice, saving himself and Ygritte. The band reaches the top.',
+      },
+    ),
+    onScreen(
+      [29, 185],
+      { it: 'Il vecchio allevatore', en: 'The old horse breeder' },
+      {
+        it: 'A sud della Barriera la banda trova un vecchio che alleva cavalli per i Guardiani della notte. Tormund e [[orell|Orell]] vogliono ucciderlo perché non dia l’allarme. [[jon-snow|Jon]] lo avverte e il vecchio scappa, ma viene ripreso. Tormund sta per ucciderlo, quando Orell gli dice di farlo fare a Jon, per metterlo alla prova. Jon non ci riesce, e [[ygritte|Ygritte]] uccide il vecchio con una freccia. Ora Tormund sa da che parte sta Jon e ordina ai suoi di ucciderlo, tenendo ferma Ygritte che vuole aiutarlo. Jon uccide Orell e fugge a cavallo.',
+        en: 'South of the Wall the band finds an old man who breeds horses for the Night’s Watch. Tormund and [[orell|Orell]] want to kill him so that he cannot raise the alarm. [[jon-snow|Jon]] warns him and the old man runs, but he is caught. Tormund moves to kill him, until Orell tells him to make Jon do it, as a test. Jon cannot, and [[ygritte|Ygritte]] kills the old man with an arrow. Now sure where Jon’s loyalty lies, Tormund orders his men to kill him, holding back Ygritte when she tries to help. Jon kills Orell and escapes on a horse.',
+      },
+    ),
+  ],
+  'orell': [
+    onScreen(
+      [22, 151],
+      { it: 'Il warg', en: 'The warg' },
+      {
+        it: 'Orell è uno degli esploratori di [[mance-rayder|Mance Rayder]]. Quando Mance gli porta [[jon-snow|Jon Snow]], Orell è seduto in silenzio con gli occhi rovesciati, mentre un’aquila gira in cerchio sopra di lui. Mance spiega che è un warg: può entrare nella mente di un animale, vedere quello che vede e guidarne le azioni. [[ygritte|Ygritte]] si stupisce che Jon non sappia cosa sia. Orell manda i suoi animali a esplorare per miglia davanti all’esercito. Quando Mance gli chiede cosa ha visto, risponde: il Pugno dei Primi Uomini, e molti corvi morti.',
+        en: 'Orell is one of [[mance-rayder|Mance Rayder]]’s scouts. When Mance brings [[jon-snow|Jon Snow]] to him, Orell sits silently with his eyes rolled back while an eagle circles above him. Mance explains that he is a warg: he can enter an animal’s mind, see what it sees and steer what it does. [[ygritte|Ygritte]] is surprised that Jon does not know what a warg is. Orell sends his animals to scout for miles ahead of the host. Asked what he has seen, he answers: the Fist of the First Men, and many dead crows.',
+      },
+    ),
+    inBooks(
+      [23, 159],
+      { it: 'L’aquila', en: 'The eagle' },
+      {
+        it: 'Orell era il bruto di guardia nel Passo Skirling che [[jon-snow|Jon Snow]] ha abbattuto accanto al fuoco, mentre la sua mente era nella sua aquila. Una parte di lui è rimasta nell’uccello, che odia Jon. Ora Jon marcia con i bruti lungo il Fiumelatte, insieme a [[ygritte|Ygritte]], che era di guardia con Orell nel passo ed è stata presa viva. Mentre la banda di [[tormund|Tormund]] finisce una canzone, l’aquila che un tempo era Orell piomba su Jon e gli riga il viso con gli artigli. Subito dopo arriva il [[lord-of-bones|Lord delle Ossa]] per portare Jon da [[mance-rayder|Mance]].',
+        en: 'Orell was the wildling watcher in the Skirling Pass whom [[jon-snow|Jon Snow]] cut down by the fire while his mind was in his eagle. Part of him stayed in the bird, which hates Jon. Now Jon marches with the wildlings along the Milkwater, with [[ygritte|Ygritte]], who kept watch with Orell in the pass and was taken alive. As [[tormund|Tormund]]’s band finishes a song, the eagle that was once Orell swoops on Jon and rakes his face with its talons. Then the [[lord-of-bones|Lord of Bones]] arrives to take Jon to [[mance-rayder|Mance]].',
+      },
+    ),
+    onScreen(
+      [25, 170],
+      { it: 'Diciannove castelli', en: 'Nineteen castles' },
+      {
+        it: 'In marcia con la banda di [[tormund|Tormund]], Orell interroga [[jon-snow|Jon]] mentre lui e [[ygritte|Ygritte]] raccolgono legna. Con gli occhi della sua aquila ha visto pattuglie sulla Barriera e vuole sapere quanto spesso passano. Jon risponde che vanno in quattro, due costruttori e due ranger, ma a intervalli che cambiano. Orell sa che i castelli lungo la Barriera sono diciannove e chiede quanti sono presidiati. Jon dice tre: Castello Nero, Forte Orientale e la Torre delle Ombre. Minacciato, aggiunge che a Castello Nero ci sono mille uomini.',
+        en: 'Marching with [[tormund|Tormund]]’s band, Orell questions [[jon-snow|Jon]] while he and [[ygritte|Ygritte]] gather firewood. Through his eagle’s eyes he has seen patrols on top of the Wall, and he wants to know how often they pass. Jon says they go in fours, two builders and two rangers, but at times that change. Orell knows there are nineteen castles along the Wall and asks how many are manned. Jon says three: Castle Black, Eastwatch and the Shadow Tower. Under threat, he adds that there are a thousand men at Castle Black.',
+      },
+    ),
+    onScreen(
+      [26, 174],
+      { it: 'La corda tagliata', en: 'The cut rope' },
+      {
+        it: 'Orell scala la Barriera legato alla stessa corda di [[tormund|Tormund]], [[jon-snow|Jon]] e [[ygritte|Ygritte]]. Quando un colpo di Ygritte spacca il ghiaccio e una lastra si stacca, lei e Jon restano appesi nel vuoto. Il loro peso trascina giù Tormund, e Orell decide che così non si può salire: comincia a tagliare la corda. Jon se ne accorge, si sposta di lato appena in tempo e pianta un uncino nel ghiaccio, salvando sé stesso e Ygritte. Tutti raggiungono la cima.',
+        en: 'Orell climbs the Wall on the same rope as [[tormund|Tormund]], [[jon-snow|Jon]] and [[ygritte|Ygritte]]. When a blow from Ygritte cracks the ice and a sheet of it breaks away, she and Jon are left hanging in the air. Their weight is dragging Tormund down, and Orell decides they cannot go on like this: he begins to cut the rope. Jon sees it, swings to one side just in time and plants a hook in the ice, saving himself and Ygritte. They all reach the top.',
+      },
+    ),
+    onScreen(
+      [27, 185],
+      { it: 'Un uomo migliore', en: 'A better man' },
+      {
+        it: 'In marcia verso Castello Nero, [[jon-snow|Jon]] affronta Orell per aver tagliato la corda sulla Barriera, rischiando di uccidere lui e [[ygritte|Ygritte]]. Orell risponde che Ygritte non se ne lamenta: è una bruta e ha capito che andava fatto. Per questo, aggiunge, Jon non riuscirà mai a tenersela. Più tardi, nel bosco, Orell dice a Ygritte che sarebbe un uomo migliore per lei di Jon, e torna a dire che di Jon non si fida.',
+        en: 'On the march to Castle Black, [[jon-snow|Jon]] confronts Orell for cutting the rope on the Wall and nearly killing him and [[ygritte|Ygritte]]. Orell answers that Ygritte does not complain: she is a wildling, and she understood that it had to be done. That, he adds, is why Jon will never keep her. Later, in the woods, Orell tells Ygritte that he would be a better man for her than Jon, and says again that he does not trust Jon.',
+      },
+    ),
+    onScreen(
+      [29, 185],
+      { it: 'L’ultimo volo', en: 'The last flight' },
+      {
+        it: 'A sud della Barriera Orell vuole uccidere il vecchio che alleva cavalli per i Guardiani della notte, perché non dia l’allarme. Quando il vecchio viene preso, dice a [[tormund|Tormund]] di farlo uccidere da [[jon-snow|Jon]], per metterlo alla prova. Jon non ci riesce, e [[ygritte|Ygritte]] uccide il vecchio con una freccia. Tormund ordina di uccidere Jon, e Orell si batte con lui fino alla morte. Jon lo uccide. Con le ultime forze Orell entra nella sua aquila, che piomba su Jon e gli artiglia il viso prima che lui riesca a scacciarla.',
+        en: 'South of the Wall, Orell wants to kill the old man who breeds horses for the Night’s Watch, so that he cannot raise the alarm. When the old man is caught, he tells [[tormund|Tormund]] to have [[jon-snow|Jon]] kill him, as a test. Jon cannot, and [[ygritte|Ygritte]] kills the old man with an arrow. Tormund orders Jon killed, and Orell fights him to the death. Jon kills him. With his last strength Orell wargs into his eagle, which swoops on Jon and claws his face before he beats it off.',
+      },
+    ),
+  ],
+  'styr': [
+    inBooks(
+      [21, 151],
+      { it: 'Scambiato per il re', en: 'Taken for the king' },
+      {
+        it: 'Quando la banda del [[lord-of-bones|Lord delle Ossa]] porta [[jon-snow|Jon Snow]] nella tenda di [[mance-rayder|Mance Rayder]], Jon scambia Styr per il re e lo chiama “Vostra Grazia”. Il re è invece il cantore con il liuto, che presenta Styr come il Magnar di Thenn, insieme agli altri suoi compagni. Jon dice di aver disertato i Guardiani della notte, e [[ygritte|Ygritte]] aggiunge che ha ucciso [[qhorin-halfhand|Qhorin il Monco]]. Styr diffida di lui.',
+        en: 'When the [[lord-of-bones|Lord of Bones]]’s band brings [[jon-snow|Jon Snow]] into [[mance-rayder|Mance Rayder]]’s tent, Jon takes Styr for the king and calls him “Your Grace”. The king is the singer with the lute instead, who introduces Styr as the Magnar of Thenn, along with his other companions. Jon claims to have deserted the Night’s Watch, and [[ygritte|Ygritte]] adds that he killed [[qhorin-halfhand|Qhorin Halfhand]]. Styr is wary of him.',
+      },
+    ),
+    inBooks(
+      [25, 170],
+      { it: 'Cento Thenn', en: 'A hundred Thenns' },
+      {
+        it: 'Al Pugno dei Primi Uomini [[mance-rayder|Mance]] ha mandato Styr e [[jarl|Jarl]] a scalare la Barriera e prendere Castello Nero alle spalle, con [[jon-snow|Jon]], perché Styr si serva di quello che sa dei Guardiani. Styr ha cento Thenn, cinque volte gli uomini di Jarl. Il comando è diviso, ma Styr non lo accetta e spesso agisce da unico capo. Nella banda c’è anche [[ygritte|Ygritte]], che ha salvato Jon. In una grotta vicino alla Barriera, lui e Jarl costringono Jon a parlare delle pattuglie, e scelgono di salire dove una collina si appoggia al muro di ghiaccio.',
+        en: 'At the Fist of the First Men, [[mance-rayder|Mance]] sent Styr and [[jarl|Jarl]] to climb the Wall and take Castle Black from behind, with [[jon-snow|Jon]], so that Styr could use what Jon knows of the Watch. Styr has a hundred Thenns, five times Jarl’s men. The command is shared, but Styr resents it and often acts as sole leader. [[ygritte|Ygritte]], who saved Jon, is in the band too. In a cave near the Wall, he and Jarl force Jon to tell them about the patrols, and they choose to climb where a hill rests against the ice.',
+      },
+    ),
+    inBooks(
+      [29, 185],
+      { it: 'Il vecchio sul lago', en: 'The old man by the lake' },
+      {
+        it: 'Dopo la scalata, in cui [[jarl|Jarl]] è precipitato, Styr guida i bruti sopravvissuti a sud della Barriera, e diffida di [[ygritte|Ygritte]], che difende Jon. A Corona della Regina, un villaggio sulle rive di un lago, i Thenn catturano un vecchio accampato tra le case in rovina. Styr ordina a [[jon-snow|Jon]] di ucciderlo. Jon esita, e Ygritte taglia la gola al vecchio con il pugnale. Mentre Styr dà ordini ai suoi nella Lingua Antica, un meta-lupo si avventa sui Thenn e ne uccide diversi. Nella confusione Jon fugge sul cavallo del vecchio.',
+        en: 'After the climb, in which [[jarl|Jarl]] fell, Styr leads the surviving wildlings south of the Wall, distrusting [[ygritte|Ygritte]] for standing up for Jon. At Queenscrown, a village by a lake, the Thenns capture an old man camped among the ruined houses. Styr orders [[jon-snow|Jon]] to kill him. Jon balks, and Ygritte slits the old man’s throat with her dagger. As Styr gives orders to his men in the Old Tongue, a direwolf falls on the Thenns and kills several of them. In the confusion Jon flees on the old man’s horse.',
+      },
+    ),
+  ],
+  'dalla': [
+    inBooks(
+      [21, 151],
+      { it: 'La moglie del re', en: 'The king’s wife' },
+      {
+        it: 'Dalla, incinta, sta cucinando un paio di galline nella tenda di [[mance-rayder|Mance Rayder]] quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Mance la presenta a Jon insieme alla sorella di lei, [[val|Val]], e agli altri suoi compagni. Jon si chiede se Mance abbia lasciato i Guardiani della notte per lei. Mance spiega di averla conosciuta solo dopo il suo ritorno oltre la Barriera, dopo essere stato di nascosto alla visita di re [[robert-baratheon|Robert]] a Grande Inverno.',
+        en: 'The pregnant Dalla is cooking a brace of hens in [[mance-rayder|Mance Rayder]]’s tent when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Mance introduces her to Jon, along with her sister [[val|Val]] and his other companions. Jon wonders whether Mance left the Night’s Watch for her. Mance explains that he met her only after his return beyond the Wall, after secretly attending King [[robert-baratheon|Robert]]’s visit to Winterfell.',
+      },
+    ),
+  ],
+  'val': [
+    inBooks(
+      [21, 151],
+      { it: 'La sorella di Dalla', en: 'Dalla’s sister' },
+      {
+        it: 'Val è nella tenda di [[mance-rayder|Mance Rayder]], con la sorella [[dalla|Dalla]], moglie del re e incinta, quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Mance presenta a Jon i suoi compagni, Val compresa, e il suo amante, il giovane razziatore [[jarl|Jarl]]. Mance chiama Jarl l’ultimo cucciolo di Val. Poi il re resta solo con Jon per chiedergli perché ha lasciato i Guardiani della notte.',
+        en: 'Val is in [[mance-rayder|Mance Rayder]]’s tent with her sister [[dalla|Dalla]], the king’s pregnant wife, when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Mance introduces his companions to Jon, Val among them, and her lover, the young raider [[jarl|Jarl]]. Mance calls Jarl her latest pet. Then the king stays alone with Jon, to ask him why he left the Night’s Watch.',
+      },
+    ),
+  ],
+  'jarl': [
+    inBooks(
+      [21, 151],
+      { it: 'L’ultimo cucciolo di Val', en: 'Val’s latest pet' },
+      {
+        it: 'Jarl è nella tenda di [[mance-rayder|Mance Rayder]] quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Jon scambia il Magnar di Thenn per il re, finché il cantore con il liuto non si rivela Mance. Il re presenta i suoi compagni: [[styr|Styr]], la moglie [[dalla|Dalla]], la sorella di lei [[val|Val]] e Jarl, l’amante di Val, che Mance chiama l’ultimo cucciolo di lei. Poi Mance chiede di parlare con Jon da solo.',
+        en: 'Jarl is in [[mance-rayder|Mance Rayder]]’s tent when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Jon takes the Magnar of Thenn for the king, until the singer with the lute turns out to be Mance. The king introduces his companions: [[styr|Styr]], his wife [[dalla|Dalla]], her sister [[val|Val]] and Jarl, Val’s lover, whom Mance calls her latest pet. Then Mance asks to speak with Jon alone.',
+      },
+    ),
+    inBooks(
+      [26, 174],
+      { it: 'La caduta', en: 'The fall' },
+      {
+        it: '[[mance-rayder|Mance]] ha mandato Jarl e [[styr|Styr]] a scalare la Barriera, e con loro [[jon-snow|Jon]], che Jarl tiene d’occhio. In una grotta vicino al muro di ghiaccio Jarl interroga Jon sui castelli lungo la Barriera e capisce subito quando mente sugli uomini di Castello Nero, Forte Orientale e la Torre delle Ombre. Alla Barriera divide i suoi undici uomini in squadre da quattro, e il dodicesimo a salire è lui. I suoi fanno a gara con quelli del Magnar. Alla sesta ora di salita si stacca un blocco di ghiaccio, e Jarl precipita con i tre della sua squadra. Il suo corpo viene ritrovato infilzato su un albero.',
+        en: '[[mance-rayder|Mance]] sent Jarl and [[styr|Styr]] to climb the Wall, and with them [[jon-snow|Jon]], whom Jarl keeps a suspicious eye on. In a cave near the Wall, Jarl questions Jon about the castles along it, and is quick to see when he lies about the men at Castle Black, Eastwatch and the Shadow Tower. At the Wall he splits his eleven men into teams of four, himself the twelfth climber. His men race the Magnar’s. In the sixth hour of the climb a great piece of ice breaks away, and Jarl falls with the three of his team. His body is found impaled on a tree.',
+      },
+    ),
+  ],
+  'small-paul': [
+    inBooks(
+      [21, 144],
+      { it: 'Il corvo del lord comandante', en: 'The Lord Commander’s raven' },
+      {
+        it: 'Oltre la Barriera, Small Paul va a caccia di un orso vicino al Fiumelatte con [[chett|Chett]] e un altro confratello, senza prenderlo. È uno dei quattordici che tramano con Chett di disertare. A lui spetta uccidere il lord comandante [[jeor-mormont|Jeor Mormont]], con l’aiuto di un altro confratello. Small Paul vuole per sé il corvo di Mormont. Quella notte però comincia a nevicare: nella neve fresca i disertori lascerebbero tracce, e il piano salta. Poco dopo un corno suona tre volte.',
+        en: 'Beyond the Wall, Small Paul hunts a bear near the Milkwater with [[chett|Chett]] and another brother, without success. He is one of the fourteen plotting with Chett to desert. His part is to kill Lord Commander [[jeor-mormont|Jeor Mormont]], with another brother’s help. Small Paul wants Mormont’s raven for himself. That night, though, it starts to snow: in fresh snow the deserters would leave tracks, and the plan is ruined. Soon after, a horn sounds three times.',
+      },
+    ),
+    inBooks(
+      [21, 162],
+      { it: 'Sam sulle spalle', en: 'Carrying Sam' },
+      {
+        it: 'Nella fuga dal Pugno dei Primi Uomini, [[samwell-tarly|Sam]] crolla nella neve e non ce la fa più. Small Paul se lo carica in spalla e gli chiede un corvo come animale, ma al Pugno sono stati liberati tutti. Lui, Sam e [[grenn|Grenn]] restano indietro rispetto alle torce degli altri. Dalla neve esce un Estraneo in sella a un cavallo morto. Small Paul lo carica con l’ascia, ma la spada dell’Estraneo lo trafigge. Morendo gli crolla addosso e gli strappa la spada di mano, e Sam pugnala l’Estraneo con il vetro di drago. Grenn chiude gli occhi a Small Paul.',
+        en: 'On the flight from the Fist of the First Men, [[samwell-tarly|Sam]] falls in the snow and cannot go on. Small Paul carries him, and asks Sam for a raven as a pet, but every bird was released at the Fist. He, Sam and [[grenn|Grenn]] fall behind the others’ torches. An Other comes out of the snow on a dead horse. Small Paul charges it with his axe, but the Other’s sword runs him through. Dying, he crashes into the Other and tears the sword from its hands, and Sam stabs it with dragonglass. Grenn closes Small Paul’s eyes.',
+      },
+    ),
+    inBooks(
+      [28, 190],
+      { it: 'Il morto nella capanna', en: 'The dead man in the hut' },
+      {
+        it: 'A Whitetree, sulla strada per la Barriera, il cadavere di Small Paul esce dalla neve ed entra nella capanna dove si riparano [[samwell-tarly|Sam]] e [[gilly|Gilly]]. Il pugnale di vetro di drago di Sam si spezza contro la sua maglia di ferro, e il morto comincia a strangolarlo, finché Sam non gli caccia in bocca un tizzone acceso e il cadavere prende fuoco.',
+        en: 'At Whitetree, on the road to the Wall, Small Paul’s corpse comes out of the snow into the hut where [[samwell-tarly|Sam]] and [[gilly|Gilly]] are sheltering. Sam’s dragonglass dagger shatters on his mail, and the dead man starts to strangle him, until Sam thrusts a burning stick into his mouth and the corpse goes up in flames.',
+      },
+    ),
+  ],
+  'dirk': [
+    inBooks(
+      [21, 144],
+      { it: 'Quattordici congiurati', en: 'Fourteen plotters' },
+      {
+        it: 'Dirk è uno dei ranger della grande spedizione oltre la Barriera, accampata sul Pugno dei Primi Uomini. È tra i quattordici confratelli che tramano con [[chett|Chett]] di uccidere il lord comandante [[jeor-mormont|Jeor Mormont]] e altri ufficiali, per poi disertare senza che nessuno dia loro la caccia. A Dirk tocca uccidere un severo ufficiale. Nella notte stabilita comincia a nevicare: nella neve fresca i disertori lascerebbero tracce, e Chett annulla il piano. Poco dopo un corno suona tre volte.',
+        en: 'Dirk is one of the rangers on the great ranging beyond the Wall, camped on the Fist of the First Men. He is among the fourteen brothers plotting with [[chett|Chett]] to kill Lord Commander [[jeor-mormont|Jeor Mormont]] and other officers, then desert with no one to hunt them. Dirk’s part is to kill a stern officer. On the chosen night it starts to snow: in fresh snow the deserters would leave tracks, and Chett calls the plan off. Soon after, a horn sounds three times.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      { it: 'Alla tavola di Craster', en: 'At Craster’s table' },
+      {
+        it: 'Dirk è tra i sopravvissuti del Pugno dei Primi Uomini che raggiungono la Fortezza di Craster. C’è poco cibo, e [[craster|Craster]] sembra nascondere le sue scorte. Quando muore un ferito, Dirk ne dà la colpa a Craster. I confratelli lo accusano di non dividere il cibo, finché Craster non si scaglia contro [[clubfoot-karl|Karl Piededuro]]. Allora Dirk gli taglia la gola. Il lord comandante [[jeor-mormont|Jeor Mormont]] grida che non c’è crimine peggiore che uccidere un padrone di casa alla sua tavola, e [[ollo-lophand|Ollo Lophand]] lo pugnala.',
+        en: 'Dirk is among the survivors of the Fist of the First Men who reach Craster’s Keep. There is little food, and [[craster|Craster]] seems to be hiding his stores. When one of the wounded dies, Dirk blames Craster. The brothers accuse him of not sharing his food, until Craster goes for [[clubfoot-karl|Clubfoot Karl]]. Then Dirk slits his throat. Lord Commander [[jeor-mormont|Jeor Mormont]] cries out that there is no worse crime than murdering a host at his own table, and [[ollo-lophand|Ollo Lophand]] stabs him.',
+      },
+    ),
+  ],
+  'ollo-lophand': [
+    inBooks(
+      [21, 144],
+      { it: 'Ritorno a Tyrosh', en: 'Back to Tyrosh' },
+      {
+        it: 'Ollo Lophand è nella grande spedizione dei Guardiani della notte oltre la Barriera, accampata sul Pugno dei Primi Uomini. È uno dei quattordici confratelli che tramano con [[chett|Chett]] di uccidere il lord comandante [[jeor-mormont|Jeor Mormont]] e altri ufficiali, per poi disertare. Se il piano riesce, Ollo pensa di tornare a Tyrosh. Nella notte stabilita, però, comincia a nevicare, e Chett annulla tutto: nella neve fresca sarebbero facili da seguire. Poco dopo un corno suona tre volte.',
+        en: 'Ollo Lophand is on the great ranging of the Night’s Watch beyond the Wall, camped on the Fist of the First Men. He is one of the fourteen brothers plotting with [[chett|Chett]] to kill Lord Commander [[jeor-mormont|Jeor Mormont]] and other officers, then desert. If the plan succeeds, Ollo means to go back to Tyrosh. On the chosen night, though, it starts to snow, and Chett calls everything off: in fresh snow they would be easy to follow. Soon after, a horn sounds three times.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      {
+        it: 'Il pugnale nel lord comandante',
+        en: 'A blade for the Lord Commander',
+      },
+      {
+        it: 'Ollo Lophand sopravvive al Pugno dei Primi Uomini e raggiunge la Fortezza di Craster con gli altri. Accudisce i cavalli rimasti, ed è convinto che [[craster|Craster]] nasconda il cibo. Quando Craster si scaglia contro [[clubfoot-karl|Karl Piededuro]], [[dirk|Dirk]] gli taglia la gola. Il lord comandante [[jeor-mormont|Jeor Mormont]] grida che non c’è crimine peggiore, e Ollo, armato insieme a un altro confratello, gli impedisce di intervenire. Quando Mormont mette mano al pugnale, Ollo lo pugnala a morte. Poi violenta una delle mogli di Craster.',
+        en: 'Ollo Lophand survives the Fist of the First Men and reaches Craster’s Keep with the others. He tends the horses that are left, and he is sure that [[craster|Craster]] is hiding food. When Craster goes for [[clubfoot-karl|Clubfoot Karl]], [[dirk|Dirk]] slits his throat. Lord Commander [[jeor-mormont|Jeor Mormont]] cries that there is no worse crime, and Ollo, blade drawn with another brother, keeps him from stepping in. When Mormont reaches for his dagger, Ollo stabs him, mortally. Then he rapes one of Craster’s wives.',
+      },
+    ),
+  ],
+  'clubfoot-karl': [
+    inBooks(
+      [21, 144],
+      { it: 'Le corde dei cavalli', en: 'The horse lines' },
+      {
+        it: 'Karl Piededuro è nella grande spedizione dei Guardiani della notte oltre la Barriera, accampata sul Pugno dei Primi Uomini. È uno dei quattordici confratelli che tramano con [[chett|Chett]] di uccidere il lord comandante [[jeor-mormont|Jeor Mormont]] e altri ufficiali, per poi disertare. A Karl tocca tagliare le corde che legano i cavalli. Nella notte stabilita, però, comincia a nevicare, e Chett annulla il piano: nella neve fresca i disertori lascerebbero tracce. Poco dopo un corno suona tre volte.',
+        en: 'Clubfoot Karl is on the great ranging of the Night’s Watch beyond the Wall, camped on the Fist of the First Men. He is one of the fourteen brothers plotting with [[chett|Chett]] to kill Lord Commander [[jeor-mormont|Jeor Mormont]] and other officers, then desert. Karl’s part is to cut the tethers of the horse lines. On the chosen night, though, it starts to snow, and Chett calls the plan off: in fresh snow the deserters would leave tracks. Soon after, a horn sounds three times.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      { it: 'Il primo colpo', en: 'The first blow' },
+      {
+        it: 'Karl Piededuro sopravvive al Pugno dei Primi Uomini e raggiunge la Fortezza di Craster con gli altri. Si lamenta del cibo che [[craster|Craster]] e le sue mogli danno ai confratelli, e gli altri lo accusano di nascondere le scorte. Quando la lite si fa più accesa, Craster si scaglia contro Karl, e la rivolta comincia: [[dirk|Dirk]] gli taglia la gola, e [[ollo-lophand|Ollo Lophand]] pugnala il lord comandante [[jeor-mormont|Jeor Mormont]]. Nella confusione Karl sta dalla parte di Dirk.',
+        en: 'Clubfoot Karl survives the Fist of the First Men and reaches Craster’s Keep with the others. He complains about the food [[craster|Craster]] and his wives give the brothers, and others accuse their host of hiding his stores. As the quarrel grows, Craster goes for Karl, and the mutiny begins: [[dirk|Dirk]] slits his throat, and [[ollo-lophand|Ollo Lophand]] stabs Lord Commander [[jeor-mormont|Jeor Mormont]]. In the chaos Karl sides with Dirk.',
       },
     ),
   ],

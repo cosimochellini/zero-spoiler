@@ -645,6 +645,7 @@ export const season3: ThronesSaga = {
       affiliation: [
         { episode: 21, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },
       ],
+      chronicle: season3Chronicles['mance-rayder'],
     },
     'tormund': {
       relationships: season3Relationships.tormund,
@@ -660,6 +661,7 @@ export const season3: ThronesSaga = {
       affiliation: [
         { episode: 23, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },
       ],
+      chronicle: season3Chronicles.tormund,
     },
     'orell': {
       relationships: season3Relationships.orell,
@@ -680,6 +682,7 @@ export const season3: ThronesSaga = {
       affiliation: [
         { episode: 22, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },
       ],
+      chronicle: season3Chronicles.orell,
     },
     'styr': {
       relationships: season3Relationships.styr,
@@ -704,6 +707,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Bruti', en: 'Wildlings' },
         },
       ],
+      chronicle: season3Chronicles.styr,
     },
     'dalla': {
       relationships: season3Relationships.dalla,
@@ -728,6 +732,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Bruti', en: 'Wildlings' },
         },
       ],
+      chronicle: season3Chronicles.dalla,
     },
     'val': {
       relationships: season3Relationships.val,
@@ -747,6 +752,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Bruti', en: 'Wildlings' },
         },
       ],
+      chronicle: season3Chronicles.val,
     },
     'jarl': {
       relationships: season3Relationships.jarl,
@@ -770,6 +776,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Bruti', en: 'Wildlings' },
         },
       ],
+      chronicle: season3Chronicles.jarl,
     },
     'small-paul': {
       relationships: season3Relationships['small-paul'],
@@ -795,6 +802,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
+      chronicle: season3Chronicles['small-paul'],
     },
     'dirk': {
       relationships: season3Relationships.dirk,
@@ -836,6 +844,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
+      chronicle: season3Chronicles.dirk,
     },
     'ollo-lophand': {
       relationships: season3Relationships['ollo-lophand'],
@@ -882,6 +891,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
+      chronicle: season3Chronicles['ollo-lophand'],
     },
     'clubfoot-karl': {
       relationships: season3Relationships['clubfoot-karl'],
@@ -922,6 +932,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
+      chronicle: season3Chronicles['clubfoot-karl'],
     },
     // #1636: Arya, the Brotherhood Without Banners and the Hound.
     'anguy': {
