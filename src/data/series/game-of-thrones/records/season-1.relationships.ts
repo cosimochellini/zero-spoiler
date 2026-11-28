@@ -19330,8 +19330,8 @@ const harrenhal3 = {
     character: 'ramsay-snow',
     type: { en: 'Bastard son', it: 'Figlio bastardo' },
     summary: {
-      en: 'His bastard son, who burned Winterfell and let the ironborn take the blame, and who has Theon Greyjoy captive.',
-      it: 'Suo figlio bastardo, che ha dato alle fiamme Grande Inverno lasciando la colpa agli uomini di ferro, e che tiene prigioniero Theon Greyjoy.',
+      en: 'His bastard son, who took Winterfell back from the ironborn by promising them mercy for Theon Greyjoy, and who has his own way of doing things. He holds Theon captive.',
+      it: 'Suo figlio bastardo, che ha ripreso Grande Inverno agli uomini di ferro promettendo loro clemenza in cambio di Theon Greyjoy, e che ha i suoi metodi. Tiene prigioniero Theon.',
     },
   },
   // Roose Bolton, the books
@@ -19664,8 +19664,8 @@ const brotherhood3 = {
     character: 'catelyn-stark',
     type: { en: 'Mother', it: 'Madre' },
     summary: {
-      en: 'Her mother, killed at the Twins. The Frey soldiers Arya comes upon by a fire were laughing about her death.',
-      it: 'Sua madre, uccisa alle Torri Gemelle. I soldati Frey che Arya trova intorno a un fuoco ridevano della sua morte.',
+      en: 'Her mother, killed at the Twins before Arya could reach her.',
+      it: 'Sua madre, uccisa alle Torri Gemelle prima che Arya riuscisse a raggiungerla.',
     },
   },
   aryJaqen30: {
