@@ -1273,7 +1273,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '28:chapter': {
       source: WALL_190,
-      note: 'Samwell III (site 190), cached synopsis: what seems to be Whitetree, the prayer before the heart tree, Small Paul’s corpse, the obsidian dagger shattering on his mail, the burning stick in its mouth, the horse killed, the wights round Gilly and her son, thousands of ravens, the raven that says go, the rider in black on a great elk and the black, cold hand. Episode 28 adapts the chapter.',
+      note: 'Samwell III (site 190), cached synopsis: what seems to be Whitetree, the prayer before the heart tree, Small Paul’s corpse, the obsidian dagger shattering on his mail, the burning stick in its mouth, the horse killed, the wights round Gilly and her son, thousands of ravens, and the raven that says go. The story stops before the rider on the elk. Episode 28 adapts the chapter.',
     },
     '30:192': {
       source: EPISODE_30,
@@ -1613,7 +1613,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '28:190': {
       source: WALL_190,
-      note: 'Books only: A Wiki of Ice and Fire’s Chett page (cached): at the Fist he ran away when Sam asked for help with the ravens (Chapter 18), and Sam meets him as a wight in a wildling village, possibly Whitetree, where ravens attack the dead and Coldhands rescues Sam (Chapter 46). Samwell III (site 190), cached synopsis, lists him among those appearing. His deceased step is at 28/190. Episode 28 adapts the chapter.',
+      note: 'Books only: A Wiki of Ice and Fire’s Chett page (cached): at the Fist he ran away when Sam asked for help with the ravens (Chapter 18), and Sam meets him as a wight in a wildling village, possibly Whitetree, where ravens attack the dead (Chapter 46). The story stops before the rider on the elk. Samwell III (site 190), cached synopsis, lists him among those appearing. His deceased step is at 28/190. Episode 28 adapts the chapter.',
     },
   },
   // King’s Landing, the riverlands and the Vale (#1362).
@@ -7076,7 +7076,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '28:chapter': {
       source: WALL_190,
-      note: 'Books only: Samwell III (site 190), cached synopsis: the hut at Whitetree, Small Paul’s corpse, the horse killed, the wights round Gilly and her son, the ravens, the run south on foot and the rider in black on a great elk. Her role step is at 190. Episode 28 adapts the chapter.',
+      note: 'Books only: Samwell III (site 190), cached synopsis: the hut at Whitetree, Small Paul’s corpse, the horse killed, the wights round Gilly and her son, the ravens and the run south on foot. The story stops before the rider on the elk. Her role step is at 190. Episode 28 adapts the chapter.',
     },
     '30:192': {
       source: EPISODE_30,
