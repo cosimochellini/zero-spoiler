@@ -42,30 +42,30 @@ name, said with the roster at 349.
 
 ## Filed characters
 
-| Record                                | Gate | Positive naming evidence                                                                                               |
-| ------------------------------------- | ---: | ---------------------------------------------------------------------------------------------------------------------- |
-| `oito-hui-guo-rou` (Oito Hui Guo Rou) |  401 | Longhi explains that the contract is a peace agreement with Prince Woble and Queen Oito.                               |
-| `makaha` (Makaha)                     |  401 | Longhi says the curse was discovered by her half-sister, Makaha. Makaha's debut is the flashback that follows.         |
-| `hashito` (Hashito)                   |  402 | Tenftory tells Zhang Lei that Woble is requesting that Sakata and Hashito extend their support indefinitely.           |
-| `sakata` (Sakata)                     |  402 | Same sentence of Tenftory's.                                                                                           |
-| `musse` (Musse)                       |  402 | Benjamin asks Kaiser whether they had found Musse yet. Musse was seen from 363 and was already dead.                   |
-| `balsamilco` (Balsamilco)             |  403 | On the phone Benjamin hears that Balsamilco, the plaintiff, was unprepared. The surname is not said in the window.     |
-| `worio-bay` (Worio Bay)               |  403 | Steiner identifies the staff member as Worio Bay in Room E-6. Debut.                                                   |
-| `vict` (Vict)                         |  404 | Halkenburg says that they experimented with Vict in advance.                                                           |
-| `shikaku` (Shikaku)                   |  404 | Halkenburg says that they proved their hypothesis in the experiment with Shikaku and Sumidori. Already dead.           |
-| `sumidori` (Sumidori)                 |  404 | Same speech. Seen in the chapter's flashback.                                                                          |
-| `cleapatro` (Cleapatro)               |  404 | Benjamin tells Balsamilco to let Cleapatro know that all charges are dropped.                                          |
-| `hinrigh` (Hinrigh)                   |  404 | Nobunaga says that they have time since Hinrigh put the transmitter where it cannot be found. The surname is not said. |
-| `morena` (Morena)                     |  405 | Ken'i says the Heil-Ly boss is a young woman named Morena. Borksen says "Morena Prudo" at 407.                         |
-| `risnorth` (Risnorth)                 |  405 | A newscast presenter speaks of the murder of Mr. Risnorth, chairman of Mom's Help, and shows his photograph.           |
-| `onior` (Onior)                       |  410 | A soldier reports that Zhang Lei crossed to Tier 2 from inside Xi-Yu boss Onior's residence. The surname is not said.  |
-| `kako` (Kako)                         |  411 | Sarahell asks Fukataki to have Kako take over for her. Kako was seen at 389 and is only mentioned here.                |
-| `bill` (Bill)                         |  412 | Kurapika tells Oito that Bill had noticed the difference in her pronunciation.                                         |
-| `shimanu` (Shimanu)                   |  412 | She tells Kurapika that her name is Shimanu, not Shimano.                                                              |
-| `rihan` (Rihan)                       |  413 | Benjamin says to leave Marayam to Saquelle and to dispatch Rihan if they do not come to Room 1001 by 2:30 p.m.         |
-| `saquelle` (Saquelle)                 |  413 | Same order of Benjamin's. His wiki infobox gives 413 as his name chapter.                                              |
-| `kanjidol` (Kanjidol)                 |  415 | Ridge tells Basho that his orders were to stall Kanjidol, and that Kanjidol had already killed Luzurus' guards.        |
-| `coventoba` (Coventoba)               |  417 | A soldier updates Benjamin about Coventoba's situation: Zhang Lei's beast manipulated him and he asked to be detained. |
+| Record                                | Gate | Positive naming evidence                                                                                                            |
+| ------------------------------------- | ---: | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `oito-hui-guo-rou` (Oito Hui Guo Rou) |  350 | Moved to 350 by #1141: "Queen Oito" is said when she meets Kurapika (owner-checked). At 401 Longhi names her in the contract terms. |
+| `makaha` (Makaha)                     |  401 | Longhi says the curse was discovered by her half-sister, Makaha. Makaha's debut is the flashback that follows.                      |
+| `hashito` (Hashito)                   |  402 | Tenftory tells Zhang Lei that Woble is requesting that Sakata and Hashito extend their support indefinitely.                        |
+| `sakata` (Sakata)                     |  402 | Same sentence of Tenftory's.                                                                                                        |
+| `musse` (Musse)                       |  402 | Benjamin asks Kaiser whether they had found Musse yet. Musse was seen from 363 and was already dead.                                |
+| `balsamilco` (Balsamilco)             |  403 | On the phone Benjamin hears that Balsamilco, the plaintiff, was unprepared. The surname is not said in the window.                  |
+| `worio-bay` (Worio Bay)               |  403 | Steiner identifies the staff member as Worio Bay in Room E-6. Debut.                                                                |
+| `vict` (Vict)                         |  404 | Halkenburg says that they experimented with Vict in advance.                                                                        |
+| `shikaku` (Shikaku)                   |  404 | Halkenburg says that they proved their hypothesis in the experiment with Shikaku and Sumidori. Already dead.                        |
+| `sumidori` (Sumidori)                 |  404 | Same speech. Seen in the chapter's flashback.                                                                                       |
+| `cleapatro` (Cleapatro)               |  404 | Benjamin tells Balsamilco to let Cleapatro know that all charges are dropped.                                                       |
+| `hinrigh` (Hinrigh)                   |  404 | Nobunaga says that they have time since Hinrigh put the transmitter where it cannot be found. The surname is not said.              |
+| `morena` (Morena)                     |  405 | Ken'i says the Heil-Ly boss is a young woman named Morena. Borksen says "Morena Prudo" at 407.                                      |
+| `risnorth` (Risnorth)                 |  405 | A newscast presenter speaks of the murder of Mr. Risnorth, chairman of Mom's Help, and shows his photograph.                        |
+| `onior` (Onior)                       |  410 | A soldier reports that Zhang Lei crossed to Tier 2 from inside Xi-Yu boss Onior's residence. The surname is not said.               |
+| `kako` (Kako)                         |  411 | Sarahell asks Fukataki to have Kako take over for her. Kako was seen at 389 and is only mentioned here.                             |
+| `bill` (Bill)                         |  412 | Kurapika tells Oito that Bill had noticed the difference in her pronunciation.                                                      |
+| `shimanu` (Shimanu)                   |  412 | She tells Kurapika that her name is Shimanu, not Shimano.                                                                           |
+| `rihan` (Rihan)                       |  413 | Benjamin says to leave Marayam to Saquelle and to dispatch Rihan if they do not come to Room 1001 by 2:30 p.m.                      |
+| `saquelle` (Saquelle)                 |  413 | Same order of Benjamin's. His wiki infobox gives 413 as his name chapter.                                                           |
+| `kanjidol` (Kanjidol)                 |  415 | Ridge tells Basho that his orders were to stall Kanjidol, and that Kanjidol had already killed Luzurus' guards.                     |
+| `coventoba` (Coventoba)               |  417 | A soldier updates Benjamin about Coventoba's situation: Zhang Lei's beast manipulated him and he asked to be detained.              |
 
 No place is filed. No named place is visited in the window (see Places).
 
@@ -152,9 +152,9 @@ scenes asked.
 | Babimyna           | Furykov asks him about a reassignment (401); Kurapika asks who represents Benjamin (404) and hands him the postcards (415)                                   | #1142, #1143                                                                                                                                     |
 | Butch              | Kaiser's request (402); Benjamin calls him over (403) and gives the Room 1009 order (413)                                                                    | #1142                                                                                                                                            |
 | Vantine            | Tserriednich's orders (402); the scene after the staged death (418)                                                                                          | #1142, #1144 (his self-introduction to Melody at 400; wiki name chapter 400, [Vantine](https://hunterxhunter.fandom.com/index.php?oldid=425501)) |
-| Salkov             | Tserriednich's orders (402, 418); the exchange Salkov replays (416); Benjamin calls to him (417)                                                             | #1141, #1142 (wiki name chapter 362, [Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508))                                          |
-| Steiner            | The Justice Bureau talk with Kaiser (403)                                                                                                                    | #1141, #1144                                                                                                                                     |
-| Nasubi Hui Guo Rou | Kaiser to Worio (403); Kurapika's "King Nasubi" line (411)                                                                                                   | #1141                                                                                                                                            |
+| Salkov             | Tserriednich's orders (402, 418); the exchange Salkov replays (416); Benjamin calls to him (417)                                                             | #1142 (wiki name chapter 362, [Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508)); #1141 found him unnamed at 348                 |
+| Steiner            | The Justice Bureau talk with Kaiser (403)                                                                                                                    | #1144                                                                                                                                            |
+| Nasubi Hui Guo Rou | Kaiser to Worio (403); Kurapika's "King Nasubi" line (411)                                                                                                   | Filed by #1141 at 340, where his name is printed beside him                                                                                      |
 | Dogman             | Morena's briefing, where she calls him "Dog" (405); his later appearances (407–410)                                                                          | #1143, #1144                                                                                                                                     |
 | Orarge             | The card game he deals (408–409); Morena's account of the cheat (410)                                                                                        | #1143, #1144                                                                                                                                     |
 | Naipei             | Belerainte answering her before the second class (411)                                                                                                       | #1142                                                                                                                                            |
@@ -166,7 +166,7 @@ scenes asked.
 | Yushohi            | Chiyamasi asking if he is ready (414)                                                                                                                        | #1142, #1143                                                                                                                                     |
 | Chiyamasi          | The Room 1009 scene, where his name is in Yushohi's thought (414)                                                                                            | #1142, #1143                                                                                                                                     |
 | Heisen             | Rihan, Tubeppa and Komiya in Room 1005 (415)                                                                                                                 | #1144                                                                                                                                            |
-| Theta              | Salkov telling her not to open the casket (418)                                                                                                              | #1141                                                                                                                                            |
+| Theta              | Salkov telling her not to open the casket (418)                                                                                                              | #1142 (#1141 found her unnamed at 348)                                                                                                           |
 
 ### Not asked, and still deferred to an earlier phase
 
@@ -175,23 +175,23 @@ They appear in narration, a narrated thought, a cast list or an image, or they
 speak without being addressed. Each keeps the owner check of the earlier phases
 listed, chosen as in the table above.
 
-| Candidate                | Window evidence                                                                                                                         | Deferred to  |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| Peuckert                 | Narration of Kaiser's escort (402)                                                                                                      | #1142        |
-| Sevanti Hui Guo Rou      | Narration (404) and a narrated thought (415)                                                                                            | #1141, #1142 |
-| Nugui                    | Speaks with Nasubi at the burial chamber; not addressed by name in the synopsis (413)                                                   | #1141        |
-| Orau                     | Narration (415)                                                                                                                         | #1142, #1143 |
-| Giuliano                 | Cast lists (404, 413, 415)                                                                                                              | #1142, #1143 |
-| Scairt                   | Narration (402)                                                                                                                         | #1142        |
-| Moswana                  | Narration of her death (416); not addressed by name in the synopsis                                                                     | #1142, #1143 |
-| Bachaem                  | Cast list (415)                                                                                                                         | #1142        |
-| Woody                    | Pictured in a flashback (414); his name is cited to the 358 synopsis ([Woody](https://hunterxhunter.fandom.com/index.php?oldid=423907)) | #1142        |
-| Brocco Li                | Only "their boss", "the mafia boss" and the Cha-R boss (405, 415, 417)                                                                  | #1143        |
-| Luini                    | Only "the wall guy", already dead (405)                                                                                                 | #1143        |
-| Gateaume, Notre, Soufflé | Images only (408, 410)                                                                                                                  | #1143, #1144 |
-| Bharate, Mozbe           | Narration (414, 416)                                                                                                                    | #1144        |
-| Javietti                 | Speaks with Satobi before the class; not addressed by name in the synopsis (411)                                                        | #1144        |
-| Macne, Odessa            | Cast list (415); their names are in Kanjidol's narrated thought at 389                                                                  | #1144        |
+| Candidate                | Window evidence                                                                                                                         | Deferred to           |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
+| Peuckert                 | Narration of Kaiser's escort (402)                                                                                                      | #1142                 |
+| Sevanti Hui Guo Rou      | Narration (404) and a narrated thought (415)                                                                                            | #1142                 |
+| Nugui                    | Speaks with Nasubi at the burial chamber; not addressed by name in the synopsis (413)                                                   | Filed by #1141 at 349 |
+| Orau                     | Narration (415)                                                                                                                         | #1142, #1143          |
+| Giuliano                 | Cast lists (404, 413, 415)                                                                                                              | #1142, #1143          |
+| Scairt                   | Narration (402)                                                                                                                         | #1142                 |
+| Moswana                  | Narration of her death (416); not addressed by name in the synopsis                                                                     | #1142, #1143          |
+| Bachaem                  | Cast list (415)                                                                                                                         | #1142                 |
+| Woody                    | Pictured in a flashback (414); his name is cited to the 358 synopsis ([Woody](https://hunterxhunter.fandom.com/index.php?oldid=423907)) | #1142                 |
+| Brocco Li                | Only "their boss", "the mafia boss" and the Cha-R boss (405, 415, 417)                                                                  | #1143                 |
+| Luini                    | Only "the wall guy", already dead (405)                                                                                                 | #1143                 |
+| Gateaume, Notre, Soufflé | Images only (408, 410)                                                                                                                  | #1143, #1144          |
+| Bharate, Mozbe           | Narration (414, 416)                                                                                                                    | #1144                 |
+| Javietti                 | Speaks with Satobi before the class; not addressed by name in the synopsis (411)                                                        | #1144                 |
+| Macne, Odessa            | Cast list (415); their names are in Kanjidol's narrated thought at 389                                                                  | #1144                 |
 
 ## Omitted
 

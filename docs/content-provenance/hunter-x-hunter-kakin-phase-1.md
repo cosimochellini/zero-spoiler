@@ -86,24 +86,66 @@ The Zodiac gates follow the pinned synopsis notes: chapter 343 (416289) says
 | Danjin    |              348 | Class introductions at 370.                                        | Pending phase 2.                                                                                                               |
 | Myuhan    |              348 | Gives his name during class introductions at 370.                  | Pending phase 2.                                                                                                               |
 
-## Deferred naming checks
+## Naming checks (#1141)
 
-The owner authorizes separate follow-up issues for unresolved candidates. These
-are tracked by
-[#1141](https://github.com/cosimochellini/zero-spoiler/issues/1141) and are
-**deferred**, not claims that a later naming scene was verified. A narration or
-cast-list name does not establish a gate.
+[#1141](https://github.com/cosimochellini/zero-spoiler/issues/1141) gives every
+candidate this phase deferred a disposition. The owner checked the scenes below
+on 2026-11-28 (owner-accepted, VIZ page not viewed), under the naming rule of
+2026-11-26: a character is named only when the name is said in a speech balloon,
+including to the listener, or printed beside the character in a caption or
+introduction box. A thought balloon, a nickname that differs from the record's
+name, the wiki's narration, cast lists and images alone do not count. The pinned
+synopses and the candidates' wiki pages pointed to the scenes asked about. No
+manga mirror, scan or fan transcript was used (#725). Every record filed here is
+manga-only (`source: 'chapter'`), and episode 148 only orders it.
 
-| Candidate                          |                                          Floor | Remaining evidence                                                                                                                                                     |
-| ---------------------------------- | ---------------------------------------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nasubi Hui Guo Rou                 |                                            340 | The owner reports that only the king’s surname is given initially and suggests first-name revelation at 349. Revision 425809 does not establish that first-name scene. |
-| Oito Hui Guo Rou                   |                                            349 | Seen with Woble; the chapter-350 meeting is named narratively. Revision 424207 does not explicitly establish an introduction by name.                                  |
-| Sevanti Hui Guo Rou                |            349 silhouette; 359 full appearance | Revision 424046 gives motherhood in narrative prose, without an explicit naming scene in this phase.                                                                   |
-| Muherr                             |                                            346 | Appearance and dialogue alone do not establish when his personal name is said.                                                                                         |
-| Pekotero, Usamen, Mascher, Marione |                                            340 | Their character pages use narrative labels; no explicit naming scene was established.                                                                                  |
-| Nugui                              |                                            349 | King’s messenger appears; personal naming signal remains unverified.                                                                                                   |
-| Theta, Salkov                      |                                            348 | Their appearance is a floor; naming dialogue remains to be checked.                                                                                                    |
-| Pairo                              | Earlier chapter-zero material; recalled at 344 | A cast-list flashback link does not establish a name at 344. Earlier coverage and a positive naming scene require separate review.                                     |
+### Filed
+
+| Candidate          | ID                   | Chapter | Owner-checked naming scene                                                                                                                                                                                                                  |
+| ------------------ | -------------------- | ------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nasubi Hui Guo Rou | `nasubi-hui-guo-rou` |     340 | His full name is printed beside him in the broadcast. This settles the #1134 lead (only the surname until a first-name reveal at 349): the owner's check of the page wins over the lead. The 342, 349 and 350 mentions come after the gate. |
+| Marione            | `marione`            |     343 | Ging names her as the strongest member of the team.                                                                                                                                                                                         |
+| Usamen             | `usamen`             |     343 | Named in a balloon when he goes for Ging. His 346 defence of Ging is a later step.                                                                                                                                                          |
+| Pairo              | `pairo`              |     344 | Named in Kurapika's flashback, which also tells that he is dead: the record opens `deceased`.                                                                                                                                               |
+| Muherr             | `muherr`             |     346 | Named in the confrontation with Ging and Pariston. The 347 talk and the 348 exam come after the gate.                                                                                                                                       |
+| Pekotero           | `pekotero`           |     346 | Named when he compliments Ging on beating Curly. His 340–345 appearances are floors.                                                                                                                                                        |
+| Mascher            | `mascher`            |     347 | Muherr asks for his opinion by name. His 344 and 345 appearances are floors.                                                                                                                                                                |
+| Nugui              | `nugui`              |     349 | Named in his scene with Tserriednich, the succession rules and the urn ceremony.                                                                                                                                                            |
+
+Oito Hui Guo Rou, filed by phase 5 at 401, moves to **350**: "Queen Oito" is
+said in balloons when she meets Kurapika, and her name is printed in that
+chapter's family tree. The chapter-349 roster prints only "14th Prince Woble"
+beside her, so 349 is a floor. Woble's 350 selection now names her as mother.
+
+Nasubi's own relationship selection is an editorial five (the test cap): Beyond,
+Unma, Benjamin, Tserriednich and Nugui. Every prince's roster selection links
+back to him as father, and every queen's as husband.
+
+### Asked, and still deferred to a later phase
+
+| Candidate           | Scene asked, owner-checked 2026-11-28                     | Deferred to                                                            |
+| ------------------- | --------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Theta               | Her phone call to Tserriednich (348): not named           | #1142                                                                  |
+| Sevanti Hui Guo Rou | The 349 roster: her name is printed, but she is not drawn | #1142 (her debut is 359; a name with no figure beside it is a mention) |
+
+### Not asked, and still deferred to a later phase
+
+| Candidate | Evidence                                                                                                                             | Deferred to |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| Salkov    | Pictured at 348. His wiki infobox gives 362 as his name chapter ([Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508)). | #1142       |
+| Steiner   | Seen at 341–342. His wiki page says he is first named at 384 (revision 424465), as the table above records.                          | #1144       |
+
+### Omitted
+
+None of the deferred candidates is omitted: each one was either named in the
+window or appears again in a later phase that holds its check.
+
+### Earlier-arc gaps
+
+| Candidate    | Disposition                                                                                                                                                                                                                                                      |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pairo        | Seen unnamed in the chapter-117 flashback and in episode 58 (2011). Those are floors: the main manga first names him at 344, and the anime never does. His name in the _Phantom Rouge_ film and the _Kurapika's Memories_ one-shot is outside the series' units. |
+| Kakin Empire | Filed by #1141 in the Chimera Ant places at **chapter 186**, manga-only. Gon and Killua arrive at 185. The name is first said in a balloon at 186, when Kite says that Kakin hired his team (owner-checked). The 2011 anime never says it (episodes 75–95).      |
 
 ## Omitted candidates and existing records
 
@@ -125,7 +167,7 @@ mention or appearance adds no second dossier.
 | Candidate                                                                                         | Disposition                                 | Evidence                                                                                                                                                                                      |
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Dark Continent                                                                                    | Filed, chapter 340, manga-only              | Explicitly named during the broadcast discussion in 340; visited in the pictured historical expedition in 344. A name given within this window may precede the visit. Source revision 425764. |
-| Kakin Empire                                                                                      | Deferred earlier-coverage follow-up         | Named and visited in the earlier survey arc (186); do not invent a manga-only first gate at 340.                                                                                              |
+| Kakin Empire                                                                                      | Filed by #1141, chapter 186, manga-only     | Visited at 185 and named at 186 (see Earlier-arc gaps). The Kakin arc names it again at 340.                                                                                                  |
 | Whale Island                                                                                      | Existing                                    | Gon returns in 345.                                                                                                                                                                           |
 | Heavens Arena                                                                                     | Existing                                    | The Floor Master fight takes place here in 351–357.                                                                                                                                           |
 | Hunter Association headquarters                                                                   | Existing building, no new descriptor record | The Zodiacs’ meetings and Beyond’s detention use the existing headquarters.                                                                                                                   |

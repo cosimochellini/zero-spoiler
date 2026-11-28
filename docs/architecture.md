@@ -251,15 +251,17 @@ manga-only stories for the 45 characters filed there and 20 returning
 characters; all sit at episode 148, so the home ledger and the uniqueness test
 key a story by its chapter as well. Chapters 371–400 (#1157) add 120 more for
 the 40 characters filed there and 44 returning ones, and chapters 401–420
-(#1159) 84 for the 22 filed there and 37 returning ones. Candidates whose naming
-stays unverified are deferred to #1141–#1144. Gyro is unanchored at 78 / 203.
-Silva, Killua's father, is named in episode 24 but in chapter 95 in the manga,
-so his record is unanchored at 24 / 95 (#834), as is Chrollo, shown from chapter
-71 but named in the episodes only from 53 and filed at 54 / 71 (#900); Kikyo is
-named only in credits and supplements, and Hishita only in chapter 329 (#912).
-Every Hunter Exam character has a chronicle (#762); the Heavens Arena characters
-get theirs in #898. Records are not added from unnamed appearances or
-supplemental names.
+(#1159) 84 for the 22 filed there and 37 returning ones. #1141 files eight
+phase-1 names at the scenes the owner checked (Nasubi at 340 through Nugui at
+349), with their drawings and 12 stories, moves Oito to 350, and files the Kakin
+Empire at chapter 186, manga-only. Candidates whose naming stays unverified are
+deferred to #1142–#1144. Gyro is unanchored at 78 / 203. Silva, Killua's father,
+is named in episode 24 but in chapter 95 in the manga, so his record is
+unanchored at 24 / 95 (#834), as is Chrollo, shown from chapter 71 but named in
+the episodes only from 53 and filed at 54 / 71 (#900); Kikyo is named only in
+credits and supplements, and Hishita only in chapter 329 (#912). Every Hunter
+Exam character has a chronicle (#762); the Heavens Arena characters get theirs
+in #898. Records are not added from unnamed appearances or supplemental names.
 
 A Hunter x Hunter character's Nen type is a dated field of its own (`nen`,
 `Series.features.nen`, #922), shown as a row of the character's facts in the
@@ -641,17 +643,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 369                                                     |
-| Characters                | 291                                                     |
+| Records                   | 378                                                     |
+| Characters                | 299                                                     |
 | Nen abilities             | 28                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
-| Arcs, places              | 7 · 43                                                  |
+| Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 369, one per record, plus 168 redrawings of 118 records |
-| Chronicle stories         | 1001, for 289 characters                                |
-| Dated timelines           | 1375                                                    |
-| Affiliation steps         | 466                                                     |
-| Status steps              | 395                                                     |
+| Line drawings             | 378, one per record, plus 168 redrawings of 118 records |
+| Chronicle stories         | 1013, for 297 characters                                |
+| Dated timelines           | 1407                                                    |
+| Affiliation steps         | 474                                                     |
+| Status steps              | 403                                                     |
 | Origins that link a place | 10                                                      |
 
 ### `game-of-thrones`

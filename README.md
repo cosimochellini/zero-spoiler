@@ -49,7 +49,7 @@ site.
   close, the landing page warns you, and the Filler episodes page lists every
   one.
 - **Hunter x Hunter**, from the Hunter Exam to Kakin, up to its latest chapter:
-  about 290 characters, 30 Nen abilities and 40 places. The abilities page
+  about 300 characters, 30 Nen abilities and 40 places. The abilities page
   groups the Nen abilities by Nen type.
 - **Game of Thrones**, the first two seasons and books, with the third season
   and the first part of the third book being filed: about 220 characters and 105
