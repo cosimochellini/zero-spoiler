@@ -141,6 +141,12 @@ Two candidates once listed here were filed later by #1141, from scenes in phase
 1's window: Nasubi Hui Guo Rou at 340 (asked here at 403 and 411) and Nugui at
 349 (not asked here, 413).
 
+#1142 settled six more from phase 2's window. It filed Woody at 359 (pictured
+here at 414) and Sevanti Hui Guo Rou at 360 (narration here at 404 and 415). It
+omitted Butch (asked here at 402, 403 and 413), Naipei (asked here at 411),
+Scairt (narration here at 402) and Bachaem (a cast list here at 415): none is
+named in a balloon in 358–370, and no open phase holds them.
+
 ### Asked, and still deferred to an earlier phase
 
 Each of these appears in an earlier phase's window, and the issues listed still
@@ -154,13 +160,11 @@ scenes asked.
 | Candidate | Scenes asked: owner-checked 2026-11-26, no naming balloon or caption                                                                                         | Deferred to                                                                                                                                                               |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Babimyna  | Furykov asks him about a reassignment (401); Kurapika asks who represents Benjamin (404) and hands him the postcards (415)                                   | #1143, #1144 (#1142 found him unnamed in 364–370)                                                                                                                         |
-| Butch     | Kaiser's request (402); Benjamin calls him over (403) and gives the Room 1009 order (413)                                                                    | Omitted by #1142: not named at 366 either                                                                                                                                 |
 | Vantine   | Tserriednich's orders (402); the scene after the staged death (418)                                                                                          | #1144 (his self-introduction to Melody at 400; wiki name chapter 400, [Vantine](https://hunterxhunter.fandom.com/index.php?oldid=425501)); #1142 found him unnamed at 363 |
 | Salkov    | Tserriednich's orders (402, 418); the exchange Salkov replays (416); Benjamin calls to him (417)                                                             | #1144 (wiki name chapter 362, [Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508), but #1142 found him unnamed there)                                       |
 | Steiner   | The Justice Bureau talk with Kaiser (403)                                                                                                                    | #1144                                                                                                                                                                     |
 | Dogman    | Morena's briefing, where she calls him "Dog" (405); his later appearances (407–410)                                                                          | #1143, #1144                                                                                                                                                              |
 | Orarge    | The card game he deals (408–409); Morena's account of the cheat (410)                                                                                        | #1143, #1144                                                                                                                                                              |
-| Naipei    | Belerainte answering her before the second class (411)                                                                                                       | Omitted by #1142: narration only in 358–370                                                                                                                               |
 | Roccoli   | Yuri hushing her (411)                                                                                                                                       | #1143                                                                                                                                                                     |
 | Sarahell  | Fukataki and her makeover (411)                                                                                                                              | #1143                                                                                                                                                                     |
 | Gadeau    | His debut in the second class (411). His wiki page says the 411 text spells him "Gateau" ([Gadeau](https://hunterxhunter.fandom.com/index.php?oldid=425799)) | #1144                                                                                                                                                                     |
@@ -178,22 +182,18 @@ They appear in narration, a narrated thought, a cast list or an image, or they
 speak without being addressed. Each keeps the owner check of the earlier phases
 listed, chosen as in the table above.
 
-| Candidate                | Window evidence                                                                                                                         | Deferred to                            |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
-| Peuckert                 | Narration of Kaiser's escort (402)                                                                                                      | #1144 (#1142 found him unnamed at 359) |
-| Sevanti Hui Guo Rou      | Narration (404) and a narrated thought (415)                                                                                            | Filed by #1142 at 360                  |
-| Orau                     | Narration (415)                                                                                                                         | #1143                                  |
-| Giuliano                 | Cast lists (404, 413, 415)                                                                                                              | #1143                                  |
-| Scairt                   | Narration (402)                                                                                                                         | Omitted by #1142: not named at 362     |
-| Moswana                  | Narration of her death (416); not addressed by name in the synopsis                                                                     | #1143                                  |
-| Bachaem                  | Cast list (415)                                                                                                                         | Omitted by #1142: not named at 366     |
-| Woody                    | Pictured in a flashback (414); his name is cited to the 358 synopsis ([Woody](https://hunterxhunter.fandom.com/index.php?oldid=423907)) | Filed by #1142 at 359                  |
-| Brocco Li                | Only "their boss", "the mafia boss" and the Cha-R boss (405, 415, 417)                                                                  | #1143                                  |
-| Luini                    | Only "the wall guy", already dead (405)                                                                                                 | #1143                                  |
-| Gateaume, Notre, Soufflé | Images only (408, 410)                                                                                                                  | #1143, #1144                           |
-| Bharate, Mozbe           | Narration (414, 416)                                                                                                                    | #1144                                  |
-| Javietti                 | Speaks with Satobi before the class; not addressed by name in the synopsis (411)                                                        | #1144                                  |
-| Macne, Odessa            | Cast list (415); their names are in Kanjidol's narrated thought at 389                                                                  | #1144                                  |
+| Candidate                | Window evidence                                                                  | Deferred to                            |
+| ------------------------ | -------------------------------------------------------------------------------- | -------------------------------------- |
+| Peuckert                 | Narration of Kaiser's escort (402)                                               | #1144 (#1142 found him unnamed at 359) |
+| Orau                     | Narration (415)                                                                  | #1143                                  |
+| Giuliano                 | Cast lists (404, 413, 415)                                                       | #1143                                  |
+| Moswana                  | Narration of her death (416); not addressed by name in the synopsis              | #1143                                  |
+| Brocco Li                | Only "their boss", "the mafia boss" and the Cha-R boss (405, 415, 417)           | #1143                                  |
+| Luini                    | Only "the wall guy", already dead (405)                                          | #1143                                  |
+| Gateaume, Notre, Soufflé | Images only (408, 410)                                                           | #1143, #1144                           |
+| Bharate, Mozbe           | Narration (414, 416)                                                             | #1144                                  |
+| Javietti                 | Speaks with Satobi before the class; not addressed by name in the synopsis (411) | #1144                                  |
+| Macne, Odessa            | Cast list (415); their names are in Kanjidol's narrated thought at 389           | #1144                                  |
 
 ## Omitted
 
