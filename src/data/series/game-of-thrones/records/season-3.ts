@@ -948,6 +948,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles.anguy,
     },
     'tom-of-sevenstreams': {
       relationships: season3Relationships['tom-of-sevenstreams'],
@@ -973,6 +974,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles['tom-of-sevenstreams'],
     },
     'lem': {
       relationships: season3Relationships.lem,
@@ -998,6 +1000,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles.lem,
     },
     'jack-be-lucky': {
       relationships: season3Relationships['jack-be-lucky'],
@@ -1023,6 +1026,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles['jack-be-lucky'],
     },
     'greenbeard': {
       relationships: season3Relationships.greenbeard,
@@ -1048,6 +1052,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles.greenbeard,
     },
     'mad-huntsman': {
       relationships: season3Relationships['mad-huntsman'],
@@ -1079,6 +1084,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles['mad-huntsman'],
     },
     'edric-dayne': {
       relationships: season3Relationships['edric-dayne'],
@@ -1104,6 +1110,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles['edric-dayne'],
     },
     'ghost-of-high-heart': {
       relationships: season3Relationships['ghost-of-high-heart'],
@@ -1123,6 +1130,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
         },
       ],
+      chronicle: season3Chronicles['ghost-of-high-heart'],
     },
     // #1637: Jaime, Brienne and Harrenhal.
     'qyburn': {

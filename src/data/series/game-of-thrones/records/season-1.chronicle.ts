@@ -4754,6 +4754,121 @@ export const season1Chronicles = {
         en: 'After leaving the battle Sandor waits in the shadows of [[sansa-stark|Sansa]]’s room, drunk and battered. He says he has lost, wishes [[tyrion-lannister|Tyrion]] burned, and is leaving King’s Landing, perhaps for the north. He could protect her, he says, and asks for the song she promised. She sings a verse of the Mother’s hymn and touches his cheek, wet with tears. He strips off his white cloak and leaves her room.',
       },
     ),
+    // Stage 3 (#1662), the show's, at the Arya chapter each episode adapts.
+    onScreen(
+      [22, 173],
+      { it: 'Prigioniero della Fratellanza', en: 'The Brotherhood’s prisoner' },
+      {
+        it: 'Alcuni uomini della Fratellanza senza vessilli portano Sandor Clegane prigioniero nella locanda dove la banda di [[thoros-of-myr|Thoros di Myr]] sta sfamando [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]]. I fuorilegge accolgono la cattura con un boato. Sandor scambia insulti con Thoros. Poi vede Arya che cerca di sgattaiolare via, la ferma sbalordito e chiede che diavolo ci facciano con la ragazza Stark, e così tutti i fuorilegge della locanda scoprono chi è.',
+        en: 'Men of the Brotherhood Without Banners bring Sandor Clegane as a captive into the inn where [[thoros-of-myr|Thoros of Myr]]’s band is feeding [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]]. The outlaws greet the catch with a roar. Sandor trades insults with Thoros. Then he spots Arya trying to slip away, stops her in astonishment and asks what in seven hells they are doing with the Stark girl, so every outlaw in the inn learns who she is.',
+      },
+    ),
+    onScreen(
+      [24, 178],
+      { it: 'I crimini dei Clegane', en: 'The Cleganes’ crimes' },
+      {
+        it: 'Nella grotta della Fratellanza Sandor viene portato davanti al suo capo, [[beric-dondarrion|Beric Dondarrion]]. I fuorilegge gli imputano i crimini dei Lannister: Mummer’s Ford, i figli dei Targaryen massacrati ad Approdo del Re. Sandor risponde che lui non c’era, che quei crimini sono quasi tutti di suo fratello [[gregor-clegane|Gregor]], e che non possono ucciderlo per essere nato Clegane. Si fa beffe del loro Signore della Luce. Poi [[arya-stark|Arya]] lo accusa di aver ucciso [[mycah|Mycah]], il garzone del macellaio. Lui lo ammette: non poteva discutere gli ordini del principe Joffrey. Beric lo condanna a un processo per combattimento, e sarà Beric stesso ad affrontarlo.',
+        en: 'In the Brotherhood’s cave Sandor is brought before its leader, [[beric-dondarrion|Beric Dondarrion]]. The outlaws charge him with the Lannisters’ crimes: the Mummer’s Ford, the Targaryen children butchered in King’s Landing. Sandor answers that he was not there, that most of those crimes were his brother [[gregor-clegane|Gregor]]’s, and that they cannot kill him for being born a Clegane. He mocks their Lord of Light. Then [[arya-stark|Arya]] accuses him of murdering [[mycah|Mycah]], the butcher’s boy. He admits it: he was in no place to question Prince Joffrey’s orders. Beric sentences him to a trial by combat, with Beric himself as his opponent.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Contro la spada di fuoco', en: 'Against the flaming sword' },
+      {
+        it: '[[beric-dondarrion|Beric]] accende la spada con il proprio sangue, e Sandor, che ha paura del fuoco, all’inizio arretra. Il suo scudo di legno prende fuoco, legato al braccio così stretto che non riesce a toglierlo. Poi vince la sua forza: con un solo colpo spezza la spada in fiamme e affonda nella spalla di Beric, che cade morto. Mentre Sandor spegne il fuoco, [[gendry|Gendry]] impedisce ad [[arya-stark|Arya]] di pugnalarlo. Sandor la schernisce, ma [[thoros-of-myr|Thoros]] ha riportato in vita Beric. Sandor è libero, anche se i fuorilegge si tengono il suo oro; getta a terra la promessa di pagamento che gli danno, e viene portato via incappucciato.',
+        en: '[[beric-dondarrion|Beric]] sets his sword alight with his own blood, and Sandor, who fears fire, falls back at first. His wooden shield catches fire, strapped so tight to his arm that he cannot get it off. Then his strength wins: with one blow he cuts through the flaming sword and deep into Beric’s shoulder, and Beric falls dead. While Sandor puts out the fire, [[gendry|Gendry]] stops [[arya-stark|Arya]] from stabbing him. Sandor taunts her, but [[thoros-of-myr|Thoros]] has brought Beric back to life. Sandor goes free, though the outlaws keep his gold; he throws down the promise of payment they give him, and is led away hooded.',
+      },
+    ),
+    onScreen(
+      [27, 187],
+      { it: 'In agguato', en: 'Lying in wait' },
+      {
+        it: 'Sandor non si è allontanato molto dal rifugio della Fratellanza: aspetta nei boschi intorno. [[arya-stark|Arya]] è furiosa perché i fuorilegge hanno venduto [[gendry|Gendry]] a [[melisandre|Melisandre]] per dell’oro e hanno rimandato il viaggio dalla sua famiglia per assalire dei soldati Lannister. Quando scappa nella notte, un arciere della Fratellanza viene mandato a riprenderla. Sandor arriva prima di lui, la afferra e se la porta via come prigioniera.',
+        en: 'Sandor has not gone far from the Brotherhood’s hideout: he waits in the woods around it. [[arya-stark|Arya]] is furious that the outlaws have sold [[gendry|Gendry]] to [[melisandre|Melisandre]] for gold and put off taking her to her family to raid some Lannister soldiers. When she runs off into the night, an archer of the Brotherhood is sent to bring her back. Sandor gets to her first, snatches her up and carries her off as his captive.',
+      },
+    ),
+    onScreen(
+      [28, 191],
+      { it: 'Il riscatto alle Torri Gemelle', en: 'A ransom at the Twins' },
+      {
+        it: 'Una notte [[arya-stark|Arya]] sta sopra Sandor con un sasso. Lui apre gli occhi e le dice che ha un solo colpo: se fallisce, le spezzerà le mani. Sul suo cavallo lei tiene il broncio e rifiuta il cibo, e lui le dice che poteva essere presa da uomini molto peggiori. Ha salvato sua sorella [[sansa-stark|Sansa]] da uomini che volevano violentarla, dice: chiedilo a lei, se mai la rivedrai. Alla Forca Rossa rivela il suo piano. Porta Arya alle Torri Gemelle, dove sua madre e suo fratello saranno alle nozze di suo zio, per chiederne il riscatto. Se lei non continuasse a cercare di ucciderlo, forse arriverebbero in tempo.',
+        en: 'One night [[arya-stark|Arya]] stands over Sandor with a rock. He opens his eyes and tells her she has one chance: if she fails, he will break her hands. On his horse she sulks and refuses his food, and he tells her she could have been taken by far worse men. He saved her sister [[sansa-stark|Sansa]] from would-be rapists, he says: ask her, if you ever see her again. At the Red Fork he reveals his plan. He is taking Arya to the Twins, where her mother and brother will be at her uncle’s wedding, to ransom her. If she would stop trying to kill him, they might make it in time.',
+      },
+    ),
+    onScreen(
+      [29, 196],
+      { it: 'Troppo tardi per entrare', en: 'Too late to go in' },
+      {
+        it: 'Per strada Sandor stende un allevatore di maiali e vuole ucciderlo, ma [[arya-stark|Arya]] lo supplica di risparmiarlo e lui cede. Arya gli dice di conoscere la sua paura del fuoco e quello che gli ha fatto suo fratello. Lui la provoca con la morte di suo padre, e lei promette che un giorno lo ucciderà. Alle Torri Gemelle, travestito da contadino con carne salata per il banchetto, viene respinto al cancello. Arya sgattaiola via proprio mentre i Frey si scagliano sugli uomini degli Stark. Quando lei cerca di correre nel castello, Sandor le dice che è troppo tardi, la fa svenire con un colpo e la porta via.',
+        en: 'On the road Sandor knocks out a hog farmer and means to kill him, but [[arya-stark|Arya]] begs for the man’s life and he relents. Arya tells him she knows his fear of fire and what his brother did to him. He taunts her with her father’s death, and she promises to kill him one day. At the Twins, posing as a farmer with salt pork for the feast, he is turned away at the gate. Arya slips off just as the Freys fall on the Stark men. When she tries to run into the castle, Sandor tells her it is too late, knocks her out and carries her away.',
+      },
+    ),
+    onScreen(
+      [30, 196],
+      { it: 'Sotto la bandiera dei Frey', en: 'Under a Frey banner' },
+      {
+        it: 'Sandor esce dal massacro a cavallo con [[arya-stark|Arya]] svenuta, portando una bandiera dei Frey perché nessuno lo fermi. Arya si risveglia mentre i Frey portano in parata il corpo di [[robb-stark|Robb Stark]], con la testa del suo meta-lupo cucita al posto della sua, e Sandor ne è sconvolto. Più tardi passano accanto a quattro soldati Frey attorno a un fuoco. Arya si avvicina a uno e lo pugnala al collo, e Sandor uccide gli altri tre. Le chiede dove abbia preso il coltello: era il suo. Le dice di avvertirlo, la prossima volta, e le chiede se era il primo. Il primo uomo, dice lei.',
+        en: 'Sandor rides out of the massacre with the unconscious [[arya-stark|Arya]], carrying a Frey banner so no one stops him. Arya wakes as the Freys parade [[robb-stark|Robb Stark]]’s body with his direwolf’s head sewn in place of his own, and Sandor is horrified. Later they pass four Frey soldiers at a fire. Arya walks up to one and stabs him in the neck, and Sandor kills the other three. He asks where she got the knife: it was his. He tells her to warn him next time, and asks if that was her first. Her first man, she says.',
+      },
+    ),
+    // Stage 3 (#1662), the books': Arya V (site chapter 173) to Arya XI
+    // (196), each at the episode where the show tells the same stretch.
+    inBooks(
+      [24, 173],
+      { it: 'Preso dal Cacciatore Pazzo', en: 'Caught by the Mad Huntsman' },
+      {
+        it: 'A Tempio di Pietra il [[mad-huntsman|Cacciatore Pazzo]] tiene gli uomini del Nord che cattura nelle gabbie per i corvi, a morire di fame, ed è partito a caccia dello Sterminatore di re fuggito. Nella notte un trambusto sveglia i fuorilegge che dormono nel bordello della città. Da una finestra [[arya-stark|Arya]] e [[gendry|Gendry]] vedono il Cacciatore tornare in città con un prigioniero in catene. Arya lo riconosce: è Sandor Clegane, il Mastino.',
+        en: 'At Stoney Sept the [[mad-huntsman|Mad Huntsman]] keeps the northmen he catches in crow cages, starving, and he has ridden out after the escaped Kingslayer. In the night a commotion wakes the outlaws sleeping at the town’s brothel. From a window [[arya-stark|Arya]] and [[gendry|Gendry]] watch the Huntsman ride back into the town with a prisoner in chains. Arya knows the captive: Sandor Clegane, the Hound.',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'Processo per combattimento', en: 'Trial by battle' },
+      {
+        it: 'Il [[mad-huntsman|Cacciatore Pazzo]] vorrebbe Sandor in una gabbia per i corvi, ma [[lem|Lem]], [[greenbeard|Barbaverde]] e [[anguy|Anguy]] lo costringono a portarlo da lord [[beric-dondarrion|Beric]] nella collina cava. Accusato dei crimini dei Lannister, Sandor sputa e li scarica su suo fratello e su altri. Quando [[arya-stark|Arya]] lo accusa di aver ucciso [[mycah|Mycah]], non lo nega. Beric lo condanna a un processo per combattimento e lo affronta di persona, con una spada in fiamme. Lo scudo di Sandor va in pezzi e il suo braccio sinistro prende fuoco, ma lui squarcia Beric dalla spalla allo sterno. Urlando per l’ustione, ammette davanti ad Arya di aver ucciso il ragazzo. Poi Beric ricompare vivo.',
+        en: 'The [[mad-huntsman|Mad Huntsman]] wants Sandor in a crow cage, but [[lem|Lem]], [[greenbeard|Greenbeard]] and [[anguy|Anguy]] make him bring the Hound to Lord [[beric-dondarrion|Beric]] in the hollow hill. Charged with the Lannisters’ crimes, Sandor spits and lays them at the feet of his brother and others. When [[arya-stark|Arya]] accuses him of killing [[mycah|Mycah]], he does not deny it. Beric sentences him to a trial by battle and faces him himself, with a burning sword. Sandor’s shield is destroyed and his left arm set alight, but he cuts Beric from shoulder to breastbone. Screaming from the burn, he admits to Arya that he killed the boy. Then Beric appears again, alive.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Senza il suo oro', en: 'Without his gold' },
+      {
+        it: 'Lord [[beric-dondarrion|Beric]] lascia andare Sandor, ma i fuorilegge gli prendono tutto l’oro. Più tardi Sandor torna al loro accampamento, sostiene di aver ucciso le sentinelle e rivuole il suo oro. [[lem|Lem]] vorrebbe ucciderlo e prendersi il suo cavallo, ma [[thoros-of-myr|Thoros]] gli dice di no e gli ordina di andarsene. Capito di non poter fare nulla, Sandor se ne va. Le sentinelle, si scopre, stavano solo dormendo. Quando alcuni temono che li segua per ucciderli nel sonno, Beric risponde che Sandor Clegane li ucciderebbe tutti volentieri, ma non nel sonno.',
+        en: 'Lord [[beric-dondarrion|Beric]] lets Sandor go, but the outlaws take all his gold. Later Sandor comes back to their camp, claiming he has killed the sentries, and demands his gold. [[lem|Lem]] wants to kill him and take his horse, but [[thoros-of-myr|Thoros]] refuses him and orders him away. Seeing he can do nothing, Sandor leaves. The sentries turn out to be only asleep. When some fear he will follow and murder them in their sleep, Beric answers that Sandor Clegane would gladly kill them all, but not in their sleep.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'La lupa in fuga', en: 'The runaway wolf' },
+      {
+        it: 'Lord [[beric-dondarrion|Beric]] fa sorvegliare i dintorni da [[anguy|Anguy]] e da altri nel caso torni Sandor, e i fuorilegge proseguono con la loro prigioniera. Una notte [[arya-stark|Arya]] scivola via dal loro accampamento mentre gli altri dormono: uomini che vogliono rivenderla alla sua famiglia per un riscatto non possono essere il suo branco. Corre nel bosco, e Sandor la cattura.',
+        en: 'Lord [[beric-dondarrion|Beric]] has [[anguy|Anguy]] and others keep watch for Sandor, and the outlaws ride on with their captive. One night [[arya-stark|Arya]] slips away from their camp while the others sleep: men who mean to ransom her to her family cannot be her pack. She races through the woods, and Sandor captures her.',
+      },
+    ),
+    inBooks(
+      [28, 191],
+      { it: 'Anche un cane si stanca', en: 'Even a dog gets tired' },
+      {
+        it: 'Sandor si sveglia mentre [[arya-stark|Arya]] cerca di ucciderlo con un sasso, e glielo toglie di mano. A Città di Lord Harroway, allagata, fa traghettare tutti e due oltre il Tridente con la promessa scritta di lord Beric invece delle monete. Quando Arya dice che suo fratello una volta l’aveva catturata, ride perché [[gregor-clegane|Gregor]] non ha mai saputo chi aveva preso, e giura di dirglielo prima di strappargli il cuore. Capisce che Arya e sua sorella non vanno d’accordo. Forse è un mostro, dice, ma ha salvato [[sansa-stark|Sansa]] dalla folla. Porta Arya alle Torri Gemelle per chiederne il riscatto a [[robb-stark|Robb]], e forse per entrare al suo servizio: anche un cane si stanca di prendere calci.',
+        en: 'Sandor wakes as [[arya-stark|Arya]] tries to kill him with a rock, and takes it from her hands. At Lord Harroway’s Town, flooded, he gets them both ferried across the Trident with Lord Beric’s promise on paper instead of coin. When Arya says his brother once caught her, he laughs that [[gregor-clegane|Gregor]] never knew who he had, and swears to tell him before he cuts his heart out. He sees that Arya and her sister do not get along. Maybe he is a monster, he says, but he saved [[sansa-stark|Sansa]] from the mob. He is taking Arya to the Twins to ransom her to [[robb-stark|Robb]], and perhaps to join his service: even a dog gets tired of being kicked.',
+      },
+    ),
+    inBooks(
+      [29, 194],
+      { it: 'Il carro rubato', en: 'The stolen wagon' },
+      {
+        it: 'Per arrivare alle Torri Gemelle Sandor ruba a un contadino il carro e i barili, e lui e [[arya-stark|Arya]] si fingono contadini che portano carne di maiale al banchetto di nozze. Convince un gruppo di esploratori dei Frey, guidati da ser Donnel Haigh, a lasciarli passare. Degli uomini del Nord al servizio dei Bolton non li fanno entrare nei castelli e li mandano invece a cercare un certo Sedgekins. Nell’accampamento i soldati brindano al Giovane Lupo e alla regina Jeyne. Arya vorrebbe fermarsi tra gli uomini del Nord, ma Sandor rifiuta: di Sedgekins non gli importa, gli interessa solo suo fratello.',
+        en: 'To reach the Twins, Sandor robs a farmer of his wagon and casks, and he and [[arya-stark|Arya]] pose as farmers bringing pork to the wedding feast. He talks a party of Frey outriders, led by Ser Donnel Haigh, into letting them pass. Northmen sworn to the Boltons will not let them into the castles, and send them to find a man called Sedgekins instead. In the camp the soldiers drink to the Young Wolf and Queen Jeyne. Arya wants to stop among the northmen, but Sandor refuses: he has no interest in Sedgekins, only in her brother.',
+      },
+    ),
+    inBooks(
+      [29, 196],
+      { it: 'Già morti', en: 'Already dead' },
+      {
+        it: 'Sandor e [[arya-stark|Arya]] stanno ancora cercando di raggiungere il castello quando dal cancello escono dei cavalieri che si scagliano sui padiglioni dove l’esercito degli Stark festeggia le nozze. I padiglioni crollano e bruciano. Degli uomini dei Frey vedono loro due, e devono difendersi. Arya vuole andare da sua madre e da suo fratello nel castello, ma Sandor le dice che sono già morti.',
+        en: 'Sandor and [[arya-stark|Arya]] are still trying to reach the castle when riders pour out of its gate and fall on the pavilions where the Stark host is celebrating the wedding. The pavilions collapse and burn. Frey men spot the two of them, and they have to defend themselves. Arya wants to go to her mother and brother in the castle, but Sandor tells her they are already dead.',
+      },
+    ),
   ],
   'janos-slynt': [
     inBoth(
@@ -4876,6 +4991,91 @@ export const season1Chronicles = {
       {
         it: "Quando [[tywin-lannister|Tywin]] parte e lascia Harrenhal a ser [[gregor-clegane|Gregor Clegane]], [[arya-stark|Arya]] organizza la fuga con [[jaqen-hghar|Jaqen H'ghar]]. A mezzanotte Gendry, Arya e [[hot-pie|Frittella]] si avviano verso il cancello sorvegliato. Solo passando si accorgono che le guardie sono morte, tenute in piedi dalle lance ai loro posti, e i tre escono dal castello.",
         en: "When [[tywin-lannister|Tywin]] marches out and leaves Harrenhal to Ser [[gregor-clegane|Gregor Clegane]], [[arya-stark|Arya]] arranges their escape with [[jaqen-hghar|Jaqen H'ghar]]. At midnight Gendry, Arya and [[hot-pie|Hot Pie]] walk towards the guarded gate. Only as they pass do they see that the guards are dead, held up on spears at their posts, and the three walk out of the castle.",
+      },
+    ),
+    // Stage 3 (#1662), the show's. Episode 22 sits at Arya V (site chapter
+    // 173) and 25 at Arya VII (183), the chapters they adapt; the
+    // Dragonstone stories share the pair of his show-only steps, 196.
+    onScreen(
+      [22, 173],
+      { it: 'Il doppio del prezzo', en: 'Double the price' },
+      {
+        it: 'In viaggio verso nord da Harrenhal, Gendry rimprovera ad [[arya-stark|Arya]] di aver sprecato i suoi nomi per delle guardie, quando poteva far uccidere [[joffrey-baratheon|Joffrey]] o [[tywin-lannister|Tywin]] e mettere fine alla guerra. La Fratellanza senza vessilli li trova, e [[thoros-of-myr|Thoros di Myr]] li porta in una locanda. Gendry racconta di aver lavorato come fabbro per [[tobho-mott|Tobho Mott]] ad Approdo del Re. Thoros lo conosce: si faceva pagare il doppio degli altri fabbri. Perché il suo lavoro valeva il doppio, risponde Gendry. Poi i fuorilegge portano dentro [[sandor-clegane|il Mastino]], che riconosce Arya e dice a tutti chi è.',
+        en: 'On the road north from Harrenhal, Gendry tells [[arya-stark|Arya]] she wasted her names on guards when she could have had [[joffrey-baratheon|Joffrey]] or [[tywin-lannister|Tywin]] killed and ended the war. The Brotherhood Without Banners finds them, and [[thoros-of-myr|Thoros of Myr]] takes them to an inn. Gendry says he was a smith for [[tobho-mott|Tobho Mott]] in King’s Landing. Thoros knows the man: he charged double what other smiths did. Because his work was twice as good, Gendry answers. Then the outlaws bring in [[sandor-clegane|the Hound]], who recognizes Arya and tells everyone who she is.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Una famiglia', en: 'A family' },
+      {
+        it: 'Dopo il processo per combattimento Gendry ripara l’armatura di [[beric-dondarrion|Beric]]. [[arya-stark|Arya]] gli chiede perché, visto che stanno per partire, e lui le dice che resta a lavorare come fabbro per la Fratellanza. Ha servito altri uomini per tutta la vita senza averne niente: [[tobho-mott|Tobho Mott]] lo ha venduto ai Guardiani della notte, e a Harrenhal era un prigioniero. La Fratellanza ha scelto il suo capo, e per lui è come una famiglia, una cosa che non ha mai avuto. Arya dice che potrebbe essere lei la sua famiglia. Se andasse con lei, risponde Gendry, lei sarebbe la sua signora.',
+        en: 'After the trial by combat Gendry is repairing [[beric-dondarrion|Beric]]’s armour. [[arya-stark|Arya]] asks why, since they are leaving, and he tells her he is staying to work as the Brotherhood’s smith. He has served other men all his life with nothing to show for it: [[tobho-mott|Tobho Mott]] sold him to the Night’s Watch, and at Harrenhal he was a prisoner. The Brotherhood chose its own leader, and to him it is like a family, something he has never had. Arya says she could be his family. If he went with her, Gendry answers, she would be “m’lady”.',
+      },
+    ),
+    onScreen(
+      [26, 196],
+      { it: 'Venduto per l’oro', en: 'Sold for gold' },
+      {
+        it: 'Gendry si sta esercitando con l’arco insieme alla Fratellanza quando arriva [[melisandre|Melisandre]] con alcuni soldati di [[stannis-baratheon|Stannis]]. Dice che i fuorilegge hanno qualcuno di cui il Signore della Luce ha bisogno. Con sgomento di Gendry, lo consegnano a lei in cambio di due sacchi d’oro. Gli avevano detto che era una fratellanza, protesta lui, e che poteva essere uno di loro. Melisandre risponde che lui è più di quanto loro saranno mai: sono soldati semplici, e lui farà salire e cadere dei re. I suoi uomini lo portano via.',
+        en: 'Gendry is at archery practice with the Brotherhood when [[melisandre|Melisandre]] arrives with some of [[stannis-baratheon|Stannis]]’s soldiers. She says the outlaws have someone the Lord of Light needs. To Gendry’s shock, they hand him over to her for two bags of gold. They told him this was a brotherhood, he protests, and that he could be one of them. Melisandre answers that he is more than they will ever be: they are foot soldiers, and he will make kings rise and fall. Her men take him away.',
+      },
+    ),
+    onScreen(
+      [27, 196],
+      { it: 'Il sangue del re', en: 'A king’s blood' },
+      {
+        it: 'Su una nave che attraversa la Baia delle Acque Nere, [[melisandre|Melisandre]] interroga Gendry e si stupisce che non sappia chi era suo padre. Lui dice di essere solo un bastardo. Mentre passano davanti alla Fortezza Rossa, lei glielo rivela: è il figlio bastardo di [[robert-baratheon|Robert Baratheon]], il defunto re. Per questo le cappe dorate lo cercavano. C’è potere nel sangue di un re, e lei lo sta portando dal fratello di Robert, [[stannis-baratheon|Stannis]], a Roccia del Drago.',
+        en: 'On a ship crossing Blackwater Bay, [[melisandre|Melisandre]] questions Gendry and is surprised that he does not know who his father was. He is just a bastard, he says. As they pass the Red Keep, she tells him: he is the bastard son of [[robert-baratheon|Robert Baratheon]], the late king. That is why the gold cloaks wanted him. There is power in a king’s blood, and she is taking him to Robert’s brother, [[stannis-baratheon|Stannis]], on Dragonstone.',
+      },
+    ),
+    onScreen(
+      [28, 196],
+      { it: 'Le sanguisughe', en: 'The leeches' },
+      {
+        it: 'A Roccia del Drago [[stannis-baratheon|Stannis]] squadra Gendry: è chiaramente il figlio di Robert. [[melisandre|Melisandre]] lo fa nutrire, lavare e vestire, solo perché si senta al sicuro fino al sacrificio. In una stanza sontuosa lo seduce, poi lo lega al letto e gli mette addosso delle sanguisughe. Stannis e [[davos-seaworth|Davos]] entrano per assistere a una prova del potere del sangue di un re. Melisandre stacca le sanguisughe, e Stannis le getta nel fuoco pronunciando i nomi di tre usurpatori: [[robb-stark|Robb Stark]], [[balon-greyjoy|Balon Greyjoy]] e [[joffrey-baratheon|Joffrey Baratheon]].',
+        en: 'On Dragonstone [[stannis-baratheon|Stannis]] looks Gendry over: he is clearly Robert’s son. [[melisandre|Melisandre]] has him fed, bathed and dressed, only so that he feels safe until he is sacrificed. In a lavish chamber she seduces him, then ties him to the bed and puts leeches on his body. Stannis and [[davos-seaworth|Davos]] come in to see a demonstration of the power in a king’s blood. Melisandre takes the leeches off, and Stannis throws them into the fire, naming three usurpers: [[robb-stark|Robb Stark]], [[balon-greyjoy|Balon Greyjoy]] and [[joffrey-baratheon|Joffrey Baratheon]].',
+      },
+    ),
+    onScreen(
+      [30, 196],
+      { it: 'Una barca a remi', en: 'A rowing boat' },
+      {
+        it: 'Dopo le sanguisughe Gendry è chiuso in una cella sotto il castello. Quando arriva la notizia della morte di [[robb-stark|Robb Stark]], [[stannis-baratheon|Stannis]] decide che Gendry va sacrificato. [[davos-seaworth|Davos]] va a trovarlo, e i due parlano di com’è crescere poveri a Fondo delle Pulci. Davos gli chiede perché si è fidato di [[melisandre|Melisandre]], e Gendry ammette di non essere mai stato con una bella donna nuda. Davos lo libera e lo mette su una barca a remi diretta ad Approdo del Re, il posto migliore per nascondersi, proprio sotto il naso dei Lannister. Gendry non sa nuotare e non è mai salito su una barca a remi. Davos gli dà delle provviste e gli dice di andare sempre verso ovest.',
+        en: 'After the leeches Gendry is held in a cell beneath the castle. When word comes that [[robb-stark|Robb Stark]] is dead, [[stannis-baratheon|Stannis]] decides Gendry must be sacrificed. [[davos-seaworth|Davos]] comes to see him, and the two talk of growing up poor in Flea Bottom. Asked why he trusted [[melisandre|Melisandre]], Gendry admits he had never been with a beautiful naked woman. Davos sets him free and puts him in a rowing boat for King’s Landing, the best place to hide, right under the Lannisters’ noses. Gendry cannot swim and has never been in a rowing boat. Davos gives him supplies and tells him to keep heading west.',
+      },
+    ),
+    // Stage 3 (#1662), the books', at the episode where the show tells the
+    // same stretch of the road.
+    inBooks(
+      [22, 157],
+      { it: 'Nella stalla', en: 'In the stable' },
+      {
+        it: 'Gendry cavalca verso nord da Harrenhal con [[arya-stark|Arya]] e [[hot-pie|Frittella]]; ragazzo di città, fatica a stare in sella, e sa chi è davvero Arya. Vicino al Tridente, quando tre fuorilegge trovano Arya, lui e Frittella escono allo scoperto per starle accanto. Come Arya, Gendry dà ai fuorilegge un nome falso. Alla locanda resta nella stalla a sorvegliare i cavalli, anche se i fuorilegge gli dicono che sono al sicuro. Poi corre dentro ad avvertire che una dozzina di soldati scende per la strada del fiume.',
+        en: 'Gendry rides north from Harrenhal with [[arya-stark|Arya]] and [[hot-pie|Hot Pie]]; a city boy, he struggles on a horse, and he knows who Arya really is. By the Trident, when three outlaws find Arya, he and Hot Pie come out to stand with her. Like Arya, Gendry gives the outlaws a false name. At the inn he stays in the stable to watch their horses, though the outlaws tell him they are safe. Then he runs in to warn that a dozen soldiers are coming down the river road.',
+      },
+    ),
+    inBooks(
+      [23, 166],
+      { it: 'La spada di Thoros', en: 'Thoros’s sword' },
+      {
+        it: 'Gendry prosegue con [[arya-stark|Arya]] e i fuorilegge, che vogliono chiedere un riscatto per lei, fino a Sala delle Ghiande e oltre. Nella forgia del castello l’ex apprendista spiega ad Arya che [[thoros-of-myr|Thoros di Myr]] era un ciarlatano: la sua famosa spada fiammeggiante era una spada qualunque accesa con l’altofuoco. Una zuffa per gioco tra loro due finisce con Arya che strappa il vestito regalatole da lady Smallwood. Tornati dalla forgia, sentono [[tom-of-sevenstreams|Tom di Settecorrenti]] cantare una canzone d’amore.',
+        en: 'Gendry rides on with [[arya-stark|Arya]] and the outlaws, who mean to ransom her, to Acorn Hall. In the castle forge the former apprentice explains to Arya that [[thoros-of-myr|Thoros of Myr]] was a charlatan: his famous flaming sword was an ordinary sword set alight with wildfire. A playful fight between the two of them ends with Arya tearing the dress Lady Smallwood gave her. Back from the forge, they hear [[tom-of-sevenstreams|Tom of Sevenstreams]] sing a love song.',
+      },
+    ),
+    inBooks(
+      [24, 173],
+      { it: 'Una figlia del re', en: 'A daughter of the king' },
+      {
+        it: 'A Tempio di Pietra i fuorilegge passano la notte in un bordello. Lì Bella, che dice di essere una figlia del defunto re Robert, si offre a Gendry, e lui la rifiuta. Quando un vecchio fa delle avances ad [[arya-stark|Arya]], Gendry lo manda via. Nella notte un trambusto li sveglia, e da una finestra Gendry e Arya vedono il [[mad-huntsman|Cacciatore Pazzo]] portare in città un prigioniero in catene.',
+        en: 'At Stoney Sept the outlaws spend the night at a brothel. There Bella, who claims to be a daughter of the late King Robert, offers herself to Gendry, and he turns her down. When an old man makes an advance at [[arya-stark|Arya]], Gendry warns him away. In the night a commotion wakes them, and from a window Gendry and Arya watch the [[mad-huntsman|Mad Huntsman]] bring a prisoner into the town in chains.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Ser Gendry', en: 'Ser Gendry' },
+      {
+        it: 'Dopo la battaglia al monastero in fiamme, dove i fuorilegge impiccano i Bravi Camerati che hanno catturato, Gendry chiede di unirsi alla fratellanza come fabbro. Lord [[beric-dondarrion|Beric]] lo accoglie, e lo nomina anche cavaliere. [[jack-be-lucky|Jack Fortunello]] approva. Poco dopo [[sandor-clegane|Sandor Clegane]] torna all’accampamento a reclamare il suo oro, e [[thoros-of-myr|Thoros]] lo manda via.',
+        en: 'After the battle at the burning septry, where the outlaws hang the Brave Companions they catch, Gendry asks to join the brotherhood as its smith. Lord [[beric-dondarrion|Beric]] takes him in, and knights him too. [[jack-be-lucky|Jack-Be-Lucky]] approves. Soon after, [[sandor-clegane|Sandor Clegane]] comes back to the camp to demand his gold, and [[thoros-of-myr|Thoros]] sends him away.',
       },
     ),
   ],
@@ -5445,6 +5645,73 @@ export const season1Chronicles = {
         en: 'Villages in the riverlands are raided and burned, and the survivors come to King’s Landing to ask for the king’s justice. [[eddard-stark|Eddard Stark]], who sits the Iron Throne in the king’s absence, holds Ser [[gregor-clegane|Gregor Clegane]] responsible and strips him of his knighthood and his lands. He then gives Lord Beric the command of a company of men and sends him into the riverlands to bring Gregor to justice.',
       },
     ),
+    // Stage 3 (#1662). The show's stories sit at the Arya chapter each
+    // episode adapts; the books' at the episode where the show tells the
+    // same stretch, Harwin's tale at his role step's pair, 24 / 161.
+    onScreen(
+      [24, 178],
+      { it: 'Il capo della Fratellanza', en: 'The Brotherhood’s leader' },
+      {
+        it: 'La banda di [[thoros-of-myr|Thoros]] porta [[sandor-clegane|il Mastino]] nella grotta dove Beric Dondarrion guida la Fratellanza senza vessilli. [[eddard-stark|Eddard Stark]] aveva mandato Beric a consegnare alla giustizia [[gregor-clegane|Gregor Clegane]], e lui segue ancora quella missione, difendendo la gente comune delle Terre dei Fiumi da entrambe le parti in guerra. Quando il Mastino dice che Eddard e Robert sono morti, Beric risponde che ora i fantasmi sono loro, la Fratellanza. Si è convertito al Signore della Luce. Dopo che [[arya-stark|Arya]] ha accusato il Mastino di omicidio, Beric gli concede un processo per combattimento e sceglie di essere lui il suo avversario.',
+        en: '[[thoros-of-myr|Thoros]]’s band brings [[sandor-clegane|the Hound]] to the cave where Beric Dondarrion leads the Brotherhood Without Banners. [[eddard-stark|Eddard Stark]] once sent Beric to bring [[gregor-clegane|Gregor Clegane]] to justice, and he still follows that mission, defending the smallfolk of the riverlands from both sides of the war. When the Hound says Eddard and Robert are dead, Beric answers that now the Brotherhood are the ghosts. He has turned to the Lord of Light. After [[arya-stark|Arya]] accuses the Hound of murder, Beric grants him a trial by combat and names himself his opponent.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Sei morti', en: 'Six deaths' },
+      {
+        it: 'Beric invoca il Signore della Luce, e il suo sangue accende la spada. [[sandor-clegane|Il Mastino]] ha paura del fuoco, ma vince la sua forza: un solo colpo spezza la spada in fiamme e affonda nella spalla di Beric, che cade morto. [[thoros-of-myr|Thoros]] prega su di lui, e Beric torna in vita. Lascia andare il Mastino, con una promessa di pagamento a fine guerra al posto del suo oro. Quella notte mostra le cicatrici ad [[arya-stark|Arya]]: una lancia, una freccia, un’impiccagione e un pugnale nell’occhio. È morto sei volte, e ogni volta perde un pezzo di chi era. Non augurerebbe la sua vita al padre di lei.',
+        en: 'Beric calls on the Lord of Light, and his blood sets his sword alight. [[sandor-clegane|The Hound]] fears fire, but his strength wins: one blow cuts through the burning sword and deep into Beric’s shoulder, and Beric falls dead. [[thoros-of-myr|Thoros]] prays over him, and Beric comes back to life. He lets the Hound go, with a promise of payment after the war in place of his gold. That night he shows [[arya-stark|Arya]] his scars: a lance, an arrow, a hanging and a dagger in the eye. He has died six times, and each time he loses more of who he was. He would not wish his life on her father.',
+      },
+    ),
+    onScreen(
+      [26, 187],
+      { it: 'Un prezzo per Gendry', en: 'A price for Gendry' },
+      {
+        it: '[[melisandre|Melisandre]] raggiunge la Fratellanza e resta sconvolta nello scoprire che [[thoros-of-myr|Thoros]] ha riportato Beric dalla morte sei volte. Lo esamina, chiaramente sbalordita. Al Signore della Luce, dice, serve qualcuno che la Fratellanza ha con sé. Contro la volontà di [[arya-stark|Arya]], Beric vende [[gendry|Gendry]] a Melisandre in cambio di due pesanti sacchi d’oro, e gli uomini della sacerdotessa rossa lo portano via.',
+        en: '[[melisandre|Melisandre]] comes to the Brotherhood and is shocked to learn that [[thoros-of-myr|Thoros]] has brought Beric back from death six times. She examines him, clearly astonished. The Lord of Light, she says, needs someone the Brotherhood has. Against [[arya-stark|Arya]]’s wishes, Beric sells [[gendry|Gendry]] to Melisandre for two heavy sacks of gold, and the red priestess’s men take him away.',
+      },
+    ),
+    onScreen(
+      [27, 187],
+      { it: 'Il riscatto rimandato', en: 'The ransom put off' },
+      {
+        it: '[[arya-stark|Arya]] è furiosa con la Fratellanza per aver venduto [[gendry|Gendry]], e Beric le dice che era la volontà del Signore della Luce, l’unico vero dio. Arya risponde che l’unico dio in cui crede è la Morte. Poi Beric decide di rimandare il viaggio verso Delta delle Acque, perché la Fratellanza possa attaccare un gruppo di soldati Lannister. Per Arya è la goccia che fa traboccare il vaso. Scappa, e la Fratellanza non riesce a riprenderla.',
+        en: '[[arya-stark|Arya]] is angry with the Brotherhood for selling [[gendry|Gendry]], and Beric tells her it was the will of the Lord of Light, the one true god. Arya answers that the only god she believes in is Death. Then Beric decides to put off taking her to Riverrun, so that the Brotherhood can attack a group of Lannister soldiers. For Arya it is the last straw. She runs away, and the Brotherhood fails to bring her back.',
+      },
+    ),
+    inBooks(
+      [24, 161],
+      { it: 'Il racconto di Harwin', en: 'Harwin’s tale' },
+      {
+        it: '[[harwin|Harwin]] racconta ad [[arya-stark|Arya]] che cosa è successo a lord Beric. Mandato da suo padre con centoventi uomini contro [[gregor-clegane|Gregor Clegane]], Beric è finito in una trappola a Mummer’s Ford, e quasi tutti i suoi uomini sono morti. Trafitto da una lancia, sarebbe dovuto morire, ma [[thoros-of-myr|Thoros di Myr]] lo ha salvato. Quando [[tywin-lannister|Tywin Lannister]] è diventato Primo Cavaliere, i superstiti di Beric sono diventati fuorilegge, ma hanno continuato a combattere in nome del defunto re Robert, assalendo i foraggiatori e le salmerie di Tywin. La gente comune è accorsa a unirsi a loro. Ora Harwin serve questa fratellanza, fedele a Beric.',
+        en: '[[harwin|Harwin]] tells [[arya-stark|Arya]] what became of Lord Beric. Sent by her father with a hundred and twenty men against [[gregor-clegane|Gregor Clegane]], Beric rode into a trap at the Mummer’s Ford, and most of his men are dead. Run through with a lance, he should have died, but [[thoros-of-myr|Thoros of Myr]] saved him. After [[tywin-lannister|Tywin Lannister]] became Hand, Beric’s survivors became outlaws, but kept fighting in the late King Robert’s name, harrying Tywin’s foragers and baggage trains. Commoners flocked to them. Harwin now serves this brotherhood, loyal to Beric.',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'La spada che brucia', en: 'The burning sword' },
+      {
+        it: 'Lord Beric è nella collina cava quando i fuorilegge gli portano davanti [[sandor-clegane|Sandor Clegane]]. Un tempo bello, ora è magrissimo, senza un occhio, con una parte del cranio sfondata, il segno di un cappio sul collo e una terribile ferita nel petto. Chiede le accuse, e condanna il Mastino a un processo per combattimento contro sé stesso. Dopo che [[thoros-of-myr|Thoros]] ha pregato il Signore della Luce, Beric si taglia il palmo con la spada e la lama prende fuoco. Il Mastino lo squarcia dalla spalla allo sterno. Poco dopo Beric ricompare vivo, appoggiato a Thoros, e dice a Sandor che è andato all’inferno.',
+        en: 'Lord Beric is in the hollow hill when the outlaws bring [[sandor-clegane|Sandor Clegane]] before him. Once handsome, he is now stick thin, missing an eye, with part of his skull crushed in, a noose scar around his neck and a terrible wound through his chest. He asks for charges, and sentences the Hound to a trial by battle against himself. After [[thoros-of-myr|Thoros]] prays to the Lord of Light, Beric cuts his palm with his sword and the blade takes fire. The Hound cuts him from shoulder to breastbone. Moments later Beric appears alive, leaning on Thoros, and tells Sandor he has gone to hell.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Sei ritorni', en: 'Six returns' },
+      {
+        it: 'Con le spade in fiamme, Beric e [[thoros-of-myr|Thoros]] sembrano essere ovunque nella battaglia al monastero in fiamme, e dopo la fratellanza impicca i Bravi Camerati catturati. Beric lascia andare [[sandor-clegane|Sandor Clegane]] dopo avergli preso l’oro. Nella birreria del monastero chiede a Thoros quante volte lo ha riportato indietro: sei, dice Thoros, per volere del Signore della Luce. Beric fatica a ricordare il suo passato, e non saprebbe nemmeno ritrovare la sua casa. Nomina cavaliere [[gendry|Gendry]]. Quando Sandor torna per il suo oro e viene mandato via, Beric dice che il Mastino li ucciderebbe tutti volentieri, ma non nel sonno.',
+        en: 'Flaming swords in hand, Beric and [[thoros-of-myr|Thoros]] seem to be everywhere at once in the battle at the burning septry, and afterwards the brotherhood hangs the Brave Companions it has caught. Beric lets [[sandor-clegane|Sandor Clegane]] go after taking his gold. In the septry’s brewhouse he asks Thoros how many times he has brought him back: six, says Thoros, by the will of the Lord of Light. Beric has trouble remembering his past, and could not even find his own home. He knights [[gendry|Gendry]]. When Sandor comes back for his gold and is sent away, Beric says the Hound would gladly kill them all, but not in their sleep.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'Il fuoco consuma', en: 'Fire consumes' },
+      {
+        it: 'Lungo la strada [[gendry|Gendry]] dice che il suo vecchio maestro considerava [[thoros-of-myr|Thoros]] un falso prete, e Thoros gli dà ragione. Beric lo zittisce: il fuoco consuma, e quando ha finito non resta niente. A Cuore Alto il [[ghost-of-high-heart|Fantasma di Cuore Alto]] lo chiama signore dei cadaveri, perché ha addosso il fetore fresco della tomba. Beric le dice che stanno portando [[arya-stark|Arya]] a Delta delle Acque, e lei gli dice di cercare invece sua madre alle Torri Gemelle. Quando Thoros vede nelle fiamme che Delta delle Acque sarà presto attaccata, Beric teme per il castello.',
+        en: 'On the road [[gendry|Gendry]] says that his old master thought [[thoros-of-myr|Thoros]] a false priest, and Thoros agrees. Beric silences him: fire consumes, and when it is done there is nothing left. At High Heart the [[ghost-of-high-heart|ghost of High Heart]] calls him the Lord of Corpses, for the stink of the grave is fresh on him. Beric tells her that [[arya-stark|Arya]] is being taken to Riverrun, and she tells him to seek the girl’s mother at the Twins instead. When Thoros sees in his flames that Riverrun will soon come under attack, Beric fears for the castle.',
+      },
+    ),
   ],
   'thoros-of-myr': [
     inBooks(
@@ -5461,6 +5728,67 @@ export const season1Chronicles = {
       {
         it: 'Quando ser [[gregor-clegane|Gregor Clegane]] viene accusato delle incursioni nelle Terre dei Fiumi, [[eddard-stark|Eddard Stark]] manda lord [[beric-dondarrion|Beric Dondarrion]] con una compagnia di uomini a consegnarlo alla giustizia del re. Eddard ordina anche a Thoros, che ha vinto la mischia al torneo del Primo Cavaliere, di cavalcare con loro. Così il prete rosso lascia Approdo del Re nella compagnia di lord Beric.',
         en: 'When Ser [[gregor-clegane|Gregor Clegane]] is accused of raiding the riverlands, [[eddard-stark|Eddard Stark]] sends Lord [[beric-dondarrion|Beric Dondarrion]] with a company of men to bring him to the king’s justice. Eddard also orders Thoros, who won the melee at the Hand’s tourney, to ride with them. So the red priest leaves King’s Landing in Lord Beric’s company.',
+      },
+    ),
+    // Stage 3 (#1662), at the Arya chapter each episode adapts and, for the
+    // books, the episode where the show tells the same stretch.
+    onScreen(
+      [22, 173],
+      { it: 'Il prete che canta', en: 'The singing priest' },
+      {
+        it: 'Thoros di Myr guida una banda della Fratellanza senza vessilli, e canta mentre attraversa il bosco. La banda incontra [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]], e Thoros, cordiale, li porta in una locanda e dà loro da mangiare. Conosce [[tobho-mott|Tobho Mott]], il vecchio maestro di Gendry, come un fabbro che si faceva pagare il doppio. Quando Arya prova a incrociare la spada con lui, la disarma subito. Quando i suoi uomini portano dentro [[sandor-clegane|il Mastino]] prigioniero, Thoros scambia insulti con lui, e il Mastino rivela che la ragazza è Arya Stark.',
+        en: 'Thoros of Myr leads a band of the Brotherhood Without Banners, singing as it comes through the forest. It runs into [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]], and Thoros, friendly, takes them to an inn and feeds them. He knows [[tobho-mott|Tobho Mott]], Gendry’s old master, as a smith who charged double. When Arya tries to fence with him, he disarms her at once. When his men bring in [[sandor-clegane|the Hound]] as a captive, Thoros trades insults with him, and the Hound reveals that the girl is Arya Stark.',
+      },
+    ),
+    onScreen(
+      [23, 161],
+      { it: 'Non siete prigionieri', en: 'Not prisoners' },
+      {
+        it: 'Prima di lasciare la locanda Thoros indossa una corazza d’acciaio che [[gendry|Gendry]] gli ha riparato. [[arya-stark|Arya]] chiede perché Gendry li aiuti, e Thoros le dice che non sono prigionieri: le Terre dei Fiumi in guerra non sono un posto per la figlia di Ned Stark. Ha fatto un accordo con la locanda: [[hot-pie|Frittella]], che resta lì a fare il pane, ripagherà con il suo lavoro i pasti della Fratellanza. I fuorilegge caricano [[sandor-clegane|il Mastino]] su un carro per prigionieri e ripartono.',
+        en: 'Before leaving the inn, Thoros puts on a steel breastplate [[gendry|Gendry]] has fixed for him. [[arya-stark|Arya]] asks why Gendry is helping them, and Thoros tells her they are not prisoners: the war-torn riverlands are simply no place for Ned Stark’s daughter. He has made a deal with the inn: [[hot-pie|Hot Pie]], who stays behind to bake, will pay with his work for the meals the Brotherhood had there. The outlaws load [[sandor-clegane|the Hound]] into a prisoner cart and ride on.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Un ubriacone fortunato', en: 'A lucky drunk' },
+      {
+        it: 'Prima del processo per combattimento Thoros prega il Signore della Luce di giudicare [[sandor-clegane|il Mastino]]. Quando il Mastino uccide [[beric-dondarrion|Beric]], Thoros corre da lui e prega, e Beric torna in vita. Quella notte Thoros ammette con [[arya-stark|Arya]] che vogliono chiedere un riscatto per lei: Beric la restituirebbe gratis, in memoria di suo padre, ma a loro serve l’oro. Non è lui a riportare in vita Beric, dice, ma il Signore della Luce; lui è solo un ubriacone fortunato che recita le preghiere. Quando Arya gli chiede di un uomo senza testa, Thoros non crede che funzioni così.',
+        en: 'Before the trial by combat Thoros prays to the Lord of Light to judge [[sandor-clegane|the Hound]]. When the Hound kills [[beric-dondarrion|Beric]], Thoros rushes to his side and prays, and Beric comes back to life. That night Thoros admits to [[arya-stark|Arya]] that they mean to ransom her: Beric would return her for free, for her father’s sake, but they need the gold. It is not he who brings Beric back, he says, but the Lord of Light; he is just a lucky drunk who says the prayers. When Arya asks about a man without a head, Thoros does not think it works that way.',
+      },
+    ),
+    onScreen(
+      [26, 187],
+      {
+        it: 'Faccia a faccia con Melisandre',
+        en: 'Face to face with Melisandre',
+      },
+      {
+        it: '[[melisandre|Melisandre]] trova la Fratellanza e parla a Thoros in alto valyriano, chiedendogli che fine abbia fatto la sua missione di convertire re Robert. È fallita, ammette lui. Lei è sconvolta che abbia riportato in vita [[beric-dondarrion|Beric]] sei volte: non dovrebbe avere un simile potere. Lui non ha nessun potere, risponde; chiede dei favori, e il Signore della Luce li concede. Aveva perso la fede, finché [[gregor-clegane|Gregor Clegane]] non ha ucciso Beric e le sue preghiere lo hanno riportato indietro. Melisandre prende [[gendry|Gendry]] e paga la Fratellanza in oro.',
+        en: '[[melisandre|Melisandre]] finds the Brotherhood and speaks to Thoros in High Valyrian, demanding to know what became of his mission to convert King Robert. He failed, he admits. She is shocked that he has brought [[beric-dondarrion|Beric]] back six times: he should not have that power. He has no power, he answers; he asks favours, and the Lord of Light grants them. He had lost his faith, until [[gregor-clegane|Gregor Clegane]] killed Beric and his prayers brought Beric back. Melisandre takes [[gendry|Gendry]], paying the Brotherhood in gold.',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'Non più il prete falso', en: 'No longer the false priest' },
+      {
+        it: 'Nella collina cava Thoros è un uomo cambiato, non più il prete grasso con la spada fiammeggiante finta che [[arya-stark|Arya]] ricorda. Il Signore della Luce si è risvegliato nella sua anima, dice, e poteri a lungo addormentati si stanno risvegliando. [[sandor-clegane|Sandor Clegane]] gli viene portato davanti legato, per essere giudicato da lord [[beric-dondarrion|Beric]]. Prima del combattimento tra Beric e il Mastino, Thoros recita una preghiera al Signore della Luce. Quando il Mastino abbatte Beric, Thoros si fa aiutare con il corpo dallo scudiero di Beric, e con un bacio lo riporta in vita.',
+        en: 'In the hollow hill Thoros is a changed man, no longer the fat priest with a false flaming sword whom [[arya-stark|Arya]] remembers. The Lord of Light has woken in his soul, he says, and powers long asleep are waking. [[sandor-clegane|Sandor Clegane]] is brought bound before him, to be judged by Lord [[beric-dondarrion|Beric]]. Before Beric and the Hound fight, Thoros says a prayer to the Lord of Light. When the Hound cuts Beric down, Thoros has Beric’s squire help him with the body, and with a kiss he brings Beric back to life.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Riportato sei volte', en: 'Brought back six times' },
+      {
+        it: 'Thoros combatte accanto a [[beric-dondarrion|Beric]] con la spada in fiamme nella battaglia al monastero in fiamme. Quella notte Beric gli chiede quante volte lo ha riportato indietro. Thoros dice che è il Signore della Luce ad avergli restituito la vita, sei volte, e la settima potrebbe essere la fine per tutti e due. Crede che il dio rosso non abbia ancora finito con Beric. Quando [[sandor-clegane|Sandor Clegane]] torna a reclamare il suo oro, Thoros rifiuta di restituirlo e gli ordina di andarsene.',
+        en: 'Thoros fights beside [[beric-dondarrion|Beric]] with a flaming sword in the battle at the burning septry. That night Beric asks him how many times he has brought him back. Thoros says it is the Lord of Light who has restored Beric’s life, six times, and the seventh may be the end of them both. He believes the red god is not done with Beric yet. When [[sandor-clegane|Sandor Clegane]] comes back to demand his gold, Thoros refuses to return it and orders him to leave.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'Visioni nelle fiamme', en: 'Visions in the flames' },
+      {
+        it: 'Quando [[gendry|Gendry]] ripete che il suo vecchio maestro considerava Thoros un falso prete, Thoros gli dà ragione. Era stato mandato nei Sette Regni a diffondere la parola del Signore della Luce, ma passava il tempo a mangiare e andare a donne, e re Robert si era affezionato a lui e alla sua spada fiammeggiante nelle mischie. Lord [[beric-dondarrion|Beric]] lo interrompe. Più tardi Thoros vede nelle fiamme che Delta delle Acque sarà presto attaccata di nuovo dai Lannister, e crede al sogno del [[ghost-of-high-heart|Fantasma di Cuore Alto]]: la madre e il fratello di [[arya-stark|Arya]] sono alle Torri Gemelle.',
+        en: 'When [[gendry|Gendry]] repeats that his old master thought Thoros a false priest, Thoros agrees. He was sent to the Seven Kingdoms to spread the word of the Lord of Light, but spent his time eating and whoring, and King Robert was fond of him and of his flaming sword in the melees. Lord [[beric-dondarrion|Beric]] cuts him short. Later Thoros sees in his flames that Riverrun will soon come under attack by the Lannisters again, and he believes the [[ghost-of-high-heart|ghost of High Heart]]’s dream: [[arya-stark|Arya]]’s mother and brother are at the Twins.',
       },
     ),
   ],
@@ -6214,6 +6542,23 @@ export const season1Chronicles = {
       {
         it: 'Arrivato a Harrenhal, Frittella non voleva entrare per paura dei fantasmi, finché [[chiswyck|Chiswyck]] non gli ha detto di unirsi a loro o di diventarne uno. Ora lavora nelle cucine, dove lui e [[arya-stark|Arya]] mangiano crostate, e preferisce il castello alla vita nei boschi. Quando [[roose-bolton|Roose Bolton]] sta per partire e lasciare il castello a [[vargo-hoat|Vargo Hoat]], [[gendry|Gendry]] va a chiamare Frittella per conto di Arya. Frittella li raggiunge vicino alla Torre degli Spettri, e i tre escono a cavallo da una porta secondaria.',
         en: 'Arriving at Harrenhal, Hot Pie did not want to go in for fear of ghosts, until [[chiswyck|Chiswyck]] told him to join them or become one. Now he works in the kitchens, where he and [[arya-stark|Arya]] eat tarts, and he prefers the castle to living in the woods. When [[roose-bolton|Roose Bolton]] is about to leave and hand the castle to [[vargo-hoat|Vargo Hoat]], [[gendry|Gendry]] fetches Hot Pie at Arya’s word. Hot Pie meets them near the Tower of Ghosts, and the three ride out through a sally port.',
+      },
+    ),
+    // Stage 3 (#1662): he stays at the inn, at his role step's pair, 23 / 161.
+    onScreen(
+      [23, 161],
+      { it: 'Pane per la locanda', en: 'Bread for the inn' },
+      {
+        it: 'Frittella non prosegue con la Fratellanza. Ha fatto il pane per la locanda, che è piaciuto così tanto da fargli avere un lavoro, e [[thoros-of-myr|Thoros]] si è accordato perché il suo lavoro ripaghi i pasti dei fuorilegge. Combattere e viaggiare non fa per lui. Prima che [[arya-stark|Arya]] e [[gendry|Gendry]] partano, regala ad Arya una pagnotta a forma di meta-lupo. Lei osserva che la coda sembra una testa. Si salutano augurandosi buona fortuna, e mentre si allontana a cavallo Arya gli grida che il pane è buonissimo.',
+        en: 'Hot Pie is not going on with the Brotherhood. The bread he baked for the inn was liked so much that he has been offered work there, and [[thoros-of-myr|Thoros]] has agreed that his work will pay for the outlaws’ meals. Fighting and travelling are not for him. Before [[arya-stark|Arya]] and [[gendry|Gendry]] leave, he gives Arya a loaf shaped like a direwolf. She remarks that the tail looks like a head. They wish each other well, and as she rides away Arya shouts back that the bread is very good.',
+      },
+    ),
+    inBooks(
+      [23, 161],
+      { it: 'Il fornaio di Sharna', en: 'Sharna’s baker' },
+      {
+        it: 'Quando tre fuorilegge trovano lui, [[arya-stark|Arya]] e [[gendry|Gendry]] vicino al Tridente, Frittella è l’unico dei tre a dire il suo vero nome. Sulla strada per la locanda si unisce a [[tom-of-sevenstreams|Tom di Settecorrenti]] nella canzone dell’orso e della fanciulla. Quando i fuorilegge ripartono con Arya e Gendry, Frittella resta indietro, con l’ostessa Sharna, come fornaio della locanda. Lungo la strada Arya sente la sua mancanza.',
+        en: 'When three outlaws find him, [[arya-stark|Arya]] and [[gendry|Gendry]] by the Trident, Hot Pie is the only one of the three to give his real name. On the road to the inn he joins [[tom-of-sevenstreams|Tom of Sevenstreams]] in singing “The Bear and the Maiden Fair”. When the outlaws ride on with Arya and Gendry, Hot Pie stays behind with the innkeep, Sharna, as the inn’s baker. On the road, Arya misses him.',
       },
     ),
   ],
@@ -7352,6 +7697,173 @@ export const season1Chronicles = {
         en: "Away from Harrenhal, Arya, [[gendry|Gendry]] and [[hot-pie|Hot Pie]] find [[jaqen-hghar|Jaqen H'ghar]] waiting for them. He offers to take her to Braavos and teach her what he knows, but she wants to find her family. He gives her an iron coin: if she ever needs him, she must give it to any man from Braavos and say “valar morghulis”. Then he changes his face and says goodbye, calling her Arya Stark.",
       },
     ),
+    // Stage 3 (#1662), the show's: each story sits at the Arya chapter its
+    // episode adapts (Arya V, 173, for 22; Arya III, 161, for 23; Arya VI,
+    // 178, for 24; Arya VII, 183, for 25; Arya VIII, 187, for 26 and 27;
+    // Arya IX, 191, for 28; Arya XI, 196, for 29 and 30).
+    onScreen(
+      [22, 173],
+      { it: 'La ragazza Stark', en: 'The Stark girl' },
+      {
+        it: 'In viaggio verso nord da Harrenhal, [[gendry|Gendry]] rimprovera ad Arya di aver sprecato due dei suoi tre nomi per delle guardie, quando poteva dire [[joffrey-baratheon|Joffrey]] o [[tywin-lannister|Tywin]] e mettere fine alla guerra. Nel bosco lei, Gendry e [[hot-pie|Frittella]] incontrano una banda di fuorilegge, la Fratellanza senza vessilli, guidata da [[thoros-of-myr|Thoros di Myr]], che li porta in una locanda e dà loro da mangiare. Arya insiste di saper usare la spada, ma quando incrocia la spada con Thoros lui la disarma subito. Poi altri fuorilegge portano dentro un prigioniero, [[sandor-clegane|il Mastino]]. Arya cerca di sgattaiolare via, ma lui la vede e rivela a tutti chi è.',
+        en: 'On the road north from Harrenhal, [[gendry|Gendry]] scolds Arya for spending two of her three names on guards when she could have named [[joffrey-baratheon|Joffrey]] or [[tywin-lannister|Tywin]] and ended the war. In the forest she, Gendry and [[hot-pie|Hot Pie]] run into a band of outlaws, the Brotherhood Without Banners, led by [[thoros-of-myr|Thoros of Myr]], who takes them to an inn and feeds them. Arya insists she can use a sword, but when she fences with Thoros he disarms her at once. Then other outlaws bring in a captive, [[sandor-clegane|the Hound]]. Arya tries to slip away, but he spots her and tells everyone who she is.',
+      },
+    ),
+    onScreen(
+      [23, 161],
+      { it: 'Il lupo di pane', en: 'The bread wolf' },
+      {
+        it: 'Mentre i fuorilegge si preparano a lasciare la locanda, [[thoros-of-myr|Thoros]] dice ad Arya che lei e [[gendry|Gendry]] non sono prigionieri: le Terre dei Fiumi in guerra non sono un posto sicuro per la figlia di Ned Stark. Arya vede caricare [[sandor-clegane|il Mastino]] su un carro per prigionieri e gli chiede se ricorda l’ultima volta che è stato lì. Le locande povere sono tutte uguali, risponde lui. [[hot-pie|Frittella]] resta a fare il pane alla locanda, e regala ad Arya una pagnotta a forma di meta-lupo. Mentre si allontana a cavallo, Arya ne addenta un pezzo e si volta a gridargli che è buonissima.',
+        en: 'As the outlaws get ready to leave the inn, [[thoros-of-myr|Thoros]] tells Arya that she and [[gendry|Gendry]] are not prisoners: the war-torn riverlands are simply no safe place for Ned Stark’s daughter. Arya sees [[sandor-clegane|the Hound]] loaded into a prisoner cart and asks him if he remembers the last time he was here. All poor inns look the same, he answers. [[hot-pie|Hot Pie]] stays behind to bake at the inn, and gives Arya a loaf of bread shaped like a direwolf. Riding away, she bites into it and turns to shout back that it is very good.',
+      },
+    ),
+    onScreen(
+      [24, 178],
+      { it: 'L’accusa', en: 'The accusation' },
+      {
+        it: 'Arya e [[gendry|Gendry]] vengono portati incappucciati in una grotta, il rifugio della Fratellanza, con [[sandor-clegane|il Mastino]] in catene. Lì il capo dei fuorilegge, [[beric-dondarrion|Beric Dondarrion]], lo processa per i crimini dei Lannister, e Sandor risponde che i peggiori sono di suo fratello, non suoi. Allora Arya prende la parola. Lo accusa di aver ucciso il suo amico [[mycah|Mycah]], il garzone del macellaio, e di averne caricato il corpo sul cavallo come un cervo. Sandor lo ammette: non era nella posizione di discutere gli ordini del principe Joffrey. La Fratellanza lo accusa dell’omicidio, e Beric lo affronterà di persona in un processo per combattimento.',
+        en: 'Arya and [[gendry|Gendry]] are led hooded into a cave, the Brotherhood’s hideout, with [[sandor-clegane|the Hound]] in bonds. There the outlaws’ leader, [[beric-dondarrion|Beric Dondarrion]], tries him for the Lannisters’ crimes, and Sandor answers that the worst of them were his brother’s, not his. Then Arya speaks up. She accuses him of killing her friend [[mycah|Mycah]], the butcher’s boy, and slinging his body over his horse like a deer. Sandor admits it: he was in no place to question Prince Joffrey’s orders. The Brotherhood charges him with the murder, and Beric will face him himself in a trial by combat.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Un uomo senza testa', en: 'A man without a head' },
+      {
+        it: 'Durante il processo per combattimento Arya invoca a gran voce la morte del [[sandor-clegane|Mastino]]. Lui uccide [[beric-dondarrion|Beric]], e mentre spegne lo scudo in fiamme Arya afferra un pugnale per finirlo, ma [[gendry|Gendry]] la ferma. [[thoros-of-myr|Thoros]] riporta Beric in vita, e il Mastino è libero, con disgusto di Arya. Quella notte Thoros ammette che vogliono chiedere un riscatto alla sua famiglia a Delta delle Acque. Beric le mostra le cicatrici: è morto sei volte. Arya chiede a Thoros se potrebbe riportare in vita un uomo senza testa. Lui non crede che funzioni così, e Beric non augurerebbe la sua vita al padre di Arya. Lei sì.',
+        en: 'During the trial by combat Arya calls out for [[sandor-clegane|the Hound]]’s death. He kills [[beric-dondarrion|Beric]], and while he puts out his burning shield she grabs a dagger to finish him, but [[gendry|Gendry]] stops her. [[thoros-of-myr|Thoros]] brings Beric back to life, and the Hound goes free, to Arya’s disgust. That night Thoros admits that they mean to ransom her to her family at Riverrun. Beric shows her his scars: he has died six times. Arya asks Thoros whether he could bring back a man without a head. He does not think it works that way, and Beric would not wish his life on her father. She would.',
+      },
+    ),
+    onScreen(
+      [26, 187],
+      { it: 'La strega rossa', en: 'The red witch' },
+      {
+        it: 'Un arciere della Fratellanza sta insegnando ad Arya a tirare con l’arco quando lei vede qualcuno dietro il bersaglio: [[melisandre|Melisandre]], con alcuni uomini di [[stannis-baratheon|Stannis]]. La sacerdotessa rossa dice che al Signore della Luce serve qualcuno che i fuorilegge hanno, e i suoi uomini prendono [[gendry|Gendry]]. Arya protesta, tanto più quando vede Melisandre dare alla Fratellanza due pesanti sacchi d’oro in cambio. La chiama strega. Melisandre la guarda negli occhi e ci vede molti altri occhi, occhi che Arya chiuderà per sempre. Si rivedranno, le dice.',
+        en: 'An archer of the Brotherhood is teaching Arya to shoot a bow when she spots someone behind her target: [[melisandre|Melisandre]], with a few of [[stannis-baratheon|Stannis]]’s men. The red priestess says the Lord of Light needs someone the outlaws have, and her men take [[gendry|Gendry]]. Arya protests, all the more when she sees Melisandre give the Brotherhood two heavy sacks of gold for him. She calls her a witch. Melisandre looks into her eyes and sees many other eyes there, eyes that Arya will shut forever. They will meet again, she tells her.',
+      },
+    ),
+    onScreen(
+      [27, 187],
+      { it: 'Il Mastino nel bosco', en: 'The Hound in the woods' },
+      {
+        it: 'Arya è furiosa con la Fratellanza per aver venduto [[gendry|Gendry]]. Quando [[beric-dondarrion|Beric]] dice che era la volontà dell’unico vero dio, lei risponde che l’unico dio in cui crede è la Morte. Poi Beric decide di rimandare il viaggio verso Delta delle Acque, per assalire un gruppo di soldati Lannister e prendersi armi e armature. Arya dà ai fuorilegge degli ipocriti e scappa nella notte, sperando che i Lannister li uccidano tutti. Sfugge alla Fratellanza, ma [[sandor-clegane|il Mastino]], che la aspettava nascosto, la afferra e la porta via.',
+        en: 'Arya is angry with the Brotherhood for selling [[gendry|Gendry]]. When [[beric-dondarrion|Beric]] calls it the will of the one true god, she answers that the only god she believes in is Death. Then Beric decides to put off taking her to Riverrun, to raid a group of Lannister soldiers for their arms and armour. Arya calls the outlaws hypocrites and runs off into the night, hoping the Lannisters will kill them all. She gets away from the Brotherhood, but [[sandor-clegane|the Hound]], lying in wait, snatches her up and carries her off.',
+      },
+    ),
+    onScreen(
+      [28, 191],
+      { it: 'Un colpo solo', en: 'One chance' },
+      {
+        it: 'Prigioniera del [[sandor-clegane|Mastino]], una notte Arya gli sta sopra con un sasso mentre lui sembra dormire. Lui apre gli occhi: ha un solo colpo per ucciderlo, e se fallisce le spezzerà le mani. In viaggio lei tiene il broncio e rifiuta il cibo che lui le offre. Lui le dice che poteva capitarle di peggio, e che una volta ha salvato [[sansa-stark|Sansa]] da uomini che volevano violentarla. Arya dice che mente. Alla Forca Rossa scopre che non la sta riportando ad Approdo del Re ma alle Torri Gemelle, per chiedere un riscatto a sua madre e a suo fratello alle nozze di suo zio.',
+        en: 'Now [[sandor-clegane|the Hound]]’s captive, Arya stands over him one night with a rock while he seems asleep. He opens his eyes: she has one chance to kill him, and if she fails he will break her hands. On the road she sulks and refuses the food he offers. He tells her she could have been taken by far worse, and that he once saved [[sansa-stark|Sansa]] from men who would have raped her. Arya says he is lying. At the Red Fork she learns he is not taking her back to King’s Landing but to the Twins, to ransom her to her mother and brother at her uncle’s wedding.',
+      },
+    ),
+    onScreen(
+      [29, 196],
+      { it: 'Alle porte delle Torri Gemelle', en: 'At the gates of the Twins' },
+      {
+        it: 'Sulla strada per le Torri Gemelle [[sandor-clegane|il Mastino]] stende un allevatore di maiali e sguaina un pugnale per ucciderlo. Arya lo supplica di non farlo, e lui cede. Vicino al castello Arya gli dice di sapere che ha paura del fuoco, e che un giorno lo pugnalerà in un occhio. Al cancello le guardie dei Frey li mandano via: il banchetto è finito. Arya sgattaiola via e si nasconde tra i soldati Stark proprio mentre dal castello escono uomini che li massacrano. Vede dei balestrieri uccidere [[grey-wind|Vento Grigio]] nella sua gabbia. Corre verso il castello, ma il Mastino la fa svenire con un colpo e la porta via.',
+        en: 'On the way to the Twins, [[sandor-clegane|the Hound]] knocks out a hog farmer and draws a dagger to kill him. Arya begs him not to, and he relents. Near the castle she tells him she knows he fears fire, and that one day she will stab him through the eye. At the gate the Frey guards turn them away: the feast is over. Arya slips off and hides among the Stark soldiers just as men pour out of the castle to kill them. She sees crossbowmen shoot [[grey-wind|Grey Wind]] in his cage. She runs for the castle, but the Hound knocks her unconscious and carries her away.',
+      },
+    ),
+    onScreen(
+      [30, 196],
+      { it: 'Il primo uomo', en: 'The first man' },
+      {
+        it: 'Arya rinviene sul cavallo del [[sandor-clegane|Mastino]], che attraversa il massacro con una bandiera dei Frey. Vede i Frey portare in parata il corpo di suo fratello [[robb-stark|Robb]], con la testa di [[grey-wind|Vento Grigio]] cucita al posto della sua. Più avanti passano accanto a dei soldati Frey attorno a un fuoco, e uno si vanta di averlo fatto. Arya chiede di scaldarsi, offre la moneta che le ha dato [[jaqen-hghar|Jaqen]], la lascia cadere e, quando l’uomo si china, lo pugnala al collo. Il Mastino uccide gli altri tre. Il coltello era suo. È il suo primo uomo, dice Arya, e sussurra “valar morghulis”.',
+        en: 'Arya comes to on [[sandor-clegane|the Hound]]’s horse as he rides through the massacre under a Frey banner. She sees the Freys parade the body of her brother, [[robb-stark|Robb]], with [[grey-wind|Grey Wind]]’s head sewn on in place of his own. Further on they pass Frey soldiers at a fire, one of them boasting that he did it. Arya asks to warm herself, offers the coin [[jaqen-hghar|Jaqen]] gave her, drops it, and when the man bends for it she stabs him in the neck. The Hound kills the other three. The knife was his. It is her first man, she says, and she whispers “valar morghulis”.',
+      },
+    ),
+    // Stage 3 (#1662), the books': one story for each Arya chapter, from
+    // Arya I (site chapter 147) to Arya XI (196), each at the episode where
+    // the show tells the same stretch of the road.
+    inBooks(
+      [22, 147],
+      { it: 'Il sogno del lupo', en: 'The wolf dream' },
+      {
+        it: 'Arya, [[gendry|Gendry]] e [[hot-pie|Frittella]] cavalcano verso nord da Harrenhal su tre cavalli rubati, evitando i lupi e passando per un villaggio bruciato. Gendry sa chi è davvero Arya; Frittella no. Con la mappa rubata a [[roose-bolton|Roose Bolton]], Arya vuole trovare il Tridente e seguire la Forca Rossa fino a Delta delle Acque, ma non riesce a riconoscere sulla mappa i fiumi che attraversano. Una notte, mentre Gendry fa la guardia, sogna di essere una lupa. Il suo branco assale quattro dei Bravi Camerati che li inseguono sotto la pioggia, e lei strappa il braccio all’ultimo, Iggo.',
+        en: 'Arya, [[gendry|Gendry]] and [[hot-pie|Hot Pie]] ride north from Harrenhal on three stolen horses, evading wolves and passing through a burned village. Gendry knows who she really is; Hot Pie does not. With the map she stole from [[roose-bolton|Roose Bolton]], Arya means to find the Trident and follow the Red Fork to Riverrun, but she cannot tell which rivers on it they are crossing. One night, while Gendry keeps watch, she dreams she is a wolf. Her pack falls on four of the Brave Companions riding after them in the rain, and she tears the arm off the last of them, Iggo.',
+      },
+    ),
+    inBooks(
+      [22, 157],
+      { it: 'Riconosciuta alla locanda', en: 'Known at the inn' },
+      {
+        it: 'Vicino al Tridente tre fuorilegge trovano Arya, [[gendry|Gendry]] e [[hot-pie|Frittella]]: [[tom-of-sevenstreams|Tom di Settecorrenti]], [[lem|Lem]] e [[anguy|Anguy]]. Frittella dice il suo nome, ma Arya e Gendry ne danno di falsi, e lei nega di servire i Bolton nonostante lo stemma sul farsetto. Dopo che Anguy ha mostrato la sua abilità con l’arco, i ragazzi devono seguirli a una locanda, dove Tom paga i loro cavalli con una promessa scritta. Quando dei soldati scendono per la strada, Arya sbatte un boccale in faccia a Lem e prova a scappare. Tra gli uomini che entrano riconosce [[harwin|Harwin]], un uomo di suo padre, e lui riconosce lei e grida il suo vero nome.',
+        en: 'By the Trident three outlaws find Arya, [[gendry|Gendry]] and [[hot-pie|Hot Pie]]: [[tom-of-sevenstreams|Tom of Sevenstreams]], [[lem|Lem]] and [[anguy|Anguy]]. Hot Pie gives his name, but Arya and Gendry give false ones, and she denies serving the Boltons despite the sigil on her doublet. After Anguy shows his skill with a bow, the three must go with the outlaws to an inn, where Tom pays for their horses with a promise on paper. When soldiers come down the road, Arya slams a tankard into Lem’s face and tries to run. Among the men who come in she knows [[harwin|Harwin]], her father’s man, and he knows her and calls out her real name.',
+      },
+    ),
+    inBooks(
+      [23, 161],
+      { it: 'Verso lord Beric', en: 'To Lord Beric' },
+      {
+        it: 'Ad Arya manca [[hot-pie|Frittella]], che è rimasto alla locanda a fare il fornaio. Lei ha raccontato a [[harwin|Harwin]] come suo padre, [[hullen|Hullen]], è stato ucciso quando hanno arrestato il padre di lei, e Harwin le racconta di come gli uomini di lord [[beric-dondarrion|Beric]] siano partiti contro [[gregor-clegane|Gregor Clegane]] finendo in una trappola, e abbiano continuato a combattere come fuorilegge in nome di re Robert. Un mattino la banda lascia la strada. Quando Arya si accorge che vanno a sud e non a ovest, verso Delta delle Acque, i fuorilegge ammettono di portarla da lord Beric, come fanno con tutti i prigionieri di nobile nascita. Lei prova a fuggire a cavallo, ma Harwin la riprende e le chiede scusa: ora appartiene a una fratellanza fedele a Beric.',
+        en: 'Arya misses [[hot-pie|Hot Pie]], who has stayed at the inn as a baker. She has told [[harwin|Harwin]] how his father, [[hullen|Hullen]], was killed when her own father was arrested, and Harwin tells her how Lord [[beric-dondarrion|Beric]]’s men rode out against [[gregor-clegane|Gregor Clegane]] into a trap, and kept fighting as outlaws in King Robert’s name. One morning the band leaves the road. When Arya sees they are heading south, not west to Riverrun, the outlaws admit they are taking her to Lord Beric, as they do with every highborn captive. She tries to ride off, but Harwin catches her and apologizes: he now belongs to a brotherhood loyal to Beric.',
+      },
+    ),
+    inBooks(
+      [23, 166],
+      { it: 'Il vestito strappato', en: 'The torn dress' },
+      {
+        it: 'I fuorilegge cercano lord [[beric-dondarrion|Beric]] ovunque, ma sentono solo voci sulla sua morte, e intendono chiedere un riscatto per Arya a Delta delle Acque dopo aver trovato lui e [[thoros-of-myr|Thoros]]. A Cuore Alto Arya sente di nascosto una vecchia nana raccontare i suoi sogni a [[lem|Lem]], [[tom-of-sevenstreams|Tom di Settecorrenti]] e [[greenbeard|Barbaverde]]. A Sala delle Ghiande lady Smallwood le regala un vestito. Nella forgia del castello [[gendry|Gendry]] le spiega che Thoros era un ciarlatano, e che la sua spada fiammeggiante era una spada qualunque accesa con l’altofuoco. Arya strappa il vestito azzuffandosi per gioco con lui. Prima di partire lady Smallwood le dà gli abiti di suo figlio morto, e Arya, vergognandosi, le chiede scusa.',
+        en: 'The outlaws look everywhere for Lord [[beric-dondarrion|Beric]] but hear only rumours of his death, and they mean to ransom Arya at Riverrun once they have found him and [[thoros-of-myr|Thoros]]. At High Heart Arya overhears an old dwarf woman telling [[lem|Lem]], [[tom-of-sevenstreams|Tom of Sevenstreams]] and [[greenbeard|Greenbeard]] her dreams. At Acorn Hall Lady Smallwood gives her a dress. In the castle forge [[gendry|Gendry]] tells her that Thoros was a charlatan, whose flaming sword was an ordinary sword set alight with wildfire. Arya tears the dress in a playful fight with him. Before they leave, Lady Smallwood gives her clothes that belonged to her dead son, and Arya, ashamed, apologizes.',
+      },
+    ),
+    inBooks(
+      [24, 173],
+      { it: 'Il prigioniero del Cacciatore', en: 'The Huntsman’s prisoner' },
+      {
+        it: 'A Tempio di Pietra [[harwin|Harwin]] racconta ad Arya la battaglia delle Campane, combattuta nelle strade della città, che a detta di re Robert fu vinta da suo padre. Arya è sconvolta dagli uomini del Nord che muoiono di fame nelle gabbie per i corvi, catturati dal [[mad-huntsman|Cacciatore Pazzo]], e dà da bere a uno di loro. [[anguy|Anguy]] pone fine alle sofferenze dei sopravvissuti. I fuorilegge passano la notte in un bordello, dove un vecchio fa delle avances ad Arya e [[gendry|Gendry]] lo manda via. Nella notte un trambusto li sveglia, e vedono il Cacciatore Pazzo portare in città un prigioniero in catene. Arya lo riconosce: è [[sandor-clegane|Sandor Clegane]].',
+        en: 'At Stoney Sept [[harwin|Harwin]] tells Arya about the Battle of the Bells, fought in the town’s streets, which King Robert always said her father won. Arya is disturbed by the northmen starving in crow cages, caught by the [[mad-huntsman|Mad Huntsman]], and gives one of them water. [[anguy|Anguy]] puts the survivors out of their misery. The outlaws spend the night at a brothel, where an old man makes an advance at Arya and [[gendry|Gendry]] warns him away. In the night a commotion wakes them, and they watch the Mad Huntsman bring a prisoner in chains into the town. Arya knows him: [[sandor-clegane|Sandor Clegane]].',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'Il giudizio della collina cava', en: 'Judged in the hollow hill' },
+      {
+        it: 'Arya e [[gendry|Gendry]] arrivano bendati alla collina cava, dove [[sandor-clegane|Sandor Clegane]] viene portato legato davanti a [[thoros-of-myr|Thoros]], un uomo cambiato, e a lord [[beric-dondarrion|Beric]]. Beric sconvolge Arya: magrissimo, senza un occhio, con il cranio in parte sfondato e il segno di un cappio sul collo. Quando Beric chiede le accuse, il Mastino le scarica su suo fratello, ma Arya lo accusa di aver ucciso [[mycah|Mycah]], e lui non lo nega. Beric lo condanna a un processo per combattimento contro Beric stesso. Il Mastino lo squarcia dalla spalla allo sterno e ammette davanti ad Arya di aver ucciso il ragazzo. Poi Beric ricompare, vivo, appoggiato a Thoros.',
+        en: 'Arya and [[gendry|Gendry]] ride blindfolded to the hollow hill, where [[sandor-clegane|Sandor Clegane]] is brought bound before [[thoros-of-myr|Thoros]], a changed man, and Lord [[beric-dondarrion|Beric]]. Beric appals Arya: stick thin, missing an eye, part of his skull crushed in, a noose scar around his neck. When Beric asks for charges, the Hound lays the crimes at his brother’s feet, but Arya accuses him of killing [[mycah|Mycah]], and he does not deny it. Beric sentences him to a trial by battle against Beric himself. The Hound cuts him from shoulder to breastbone, and admits to Arya that he killed the boy. Then Beric appears again, alive, leaning on Thoros.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Sei volte', en: 'Six times' },
+      {
+        it: 'Arya guarda lord [[beric-dondarrion|Beric]] e [[thoros-of-myr|Thoros]] combattere con le spade in fiamme contro i Bravi Camerati, in un monastero che brucia, e dopo i fuorilegge impiccano i mercenari. È arrabbiata perché Beric ha lasciato andare [[sandor-clegane|Sandor Clegane]] dopo avergli preso l’oro. Quella notte Beric chiede a Thoros quante volte lo ha riportato indietro: sei, dice Thoros, per volere del Signore della Luce, e la settima potrebbe essere la fine per tutti e due. Beric fatica a ricordare il suo passato. I fuorilegge vogliono chiedere un riscatto per Arya a sua madre o a suo fratello. [[gendry|Gendry]] si unisce a loro come fabbro, e Beric lo nomina cavaliere.',
+        en: 'Arya watches Lord [[beric-dondarrion|Beric]] and [[thoros-of-myr|Thoros]] fight the Brave Companions with flaming swords at a burning septry, and afterwards the outlaws hang the sellswords. She is angry that Beric let [[sandor-clegane|Sandor Clegane]] go after taking his gold. That night Beric asks Thoros how many times he has brought him back: six, says Thoros, by the will of the Lord of Light, and the seventh may be the end of them both. Beric has trouble remembering his past. The outlaws mean to ransom Arya to her mother or her brother. [[gendry|Gendry]] joins them as their smith, and Beric knights him.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'Nel bosco di notte', en: 'Into the woods at night' },
+      {
+        it: 'A Cuore Alto il [[ghost-of-high-heart|Fantasma di Cuore Alto]] chiama Arya figlia del sangue e cuore oscuro, e la scaccia; poi dice ai fuorilegge di cercare la madre di Arya alle Torri Gemelle, dove ci sarà un matrimonio. [[edric-dayne|Edric Dayne]] racconta ad Arya che suo padre amava sua zia Ashara, e [[harwin|Harwin]] le dice di lasciar perdere. [[thoros-of-myr|Thoros]] vede nelle fiamme che Delta delle Acque sarà presto attaccata. Arya decide che uomini che vogliono rivenderla alla sua famiglia per un riscatto non possono essere il suo branco. Quella notte, mentre gli altri dormono, scivola via e corre nel bosco, dove [[sandor-clegane|il Mastino]] la cattura.',
+        en: 'At High Heart the [[ghost-of-high-heart|ghost of High Heart]] calls Arya a blood child and a dark heart, and bids her leave; then she tells the outlaws to seek Arya’s mother at the Twins, where there is to be a wedding. [[edric-dayne|Edric Dayne]] tells Arya that her father loved his aunt Ashara, and [[harwin|Harwin]] tells her to let it lie. [[thoros-of-myr|Thoros]] sees in his flames that Riverrun will soon be attacked. Arya decides that men who mean to ransom her to her family cannot be her pack. That night, while the others sleep, she slips away and runs through the woods, where [[sandor-clegane|the Hound]] catches her.',
+      },
+    ),
+    inBooks(
+      [28, 191],
+      { it: 'Verso le Torri Gemelle', en: 'Bound for the Twins' },
+      {
+        it: 'Una notte Arya cerca di uccidere [[sandor-clegane|il Mastino]] con un sasso mentre dorme, ma lui si sveglia e glielo toglie di mano. A Città di Lord Harroway il fiume è in piena, e lui fa passare loro due dall’altra parte dando ai traghettatori la promessa scritta di lord Beric invece delle monete. Arya gli dice che una volta suo fratello l’aveva catturata, e il Mastino ride perché [[gregor-clegane|Gregor]] non ha mai saputo chi aveva preso. Dalla faccia di Arya capisce che lei e sua sorella non vanno d’accordo. Forse è un mostro, dice, ma ha salvato [[sansa-stark|Sansa]] dalla folla. Sta portando Arya alle Torri Gemelle, per chiederne il riscatto a [[robb-stark|Robb]] e forse entrare al suo servizio.',
+        en: 'One night Arya tries to kill [[sandor-clegane|the Hound]] with a rock while he sleeps, but he wakes and takes it from her. At Lord Harroway’s Town the river is in flood, and he gets the ferrymen to take them across with Lord Beric’s promise on paper instead of coin. Arya tells him his brother once caught her, and the Hound laughs that [[gregor-clegane|Gregor]] never knew who he had. From her face he sees that she and her sister do not get along. Maybe he is a monster, he says, but he saved [[sansa-stark|Sansa]] from the mob. He is taking Arya to the Twins to ransom her to [[robb-stark|Robb]], and perhaps to take service with him.',
+      },
+    ),
+    inBooks(
+      [29, 194],
+      { it: 'Carne di maiale per la festa', en: 'Pork for the feast' },
+      {
+        it: 'Per arrivare alle Torri Gemelle [[sandor-clegane|il Mastino]] ruba a un contadino il carro e i barili, e lui e Arya si fingono contadini che portano carne di maiale al banchetto di nozze. Il Mastino convince degli esploratori dei Frey a lasciarli passare, e degli uomini del Nord al servizio dei Bolton li mandano a cercare un certo Sedgekins. Nei padiglioni dei soldati Arya riconosce alcuni stemmi, ma nessuna persona. I soldati brindano al Giovane Lupo e alla regina Jeyne, un nome che Arya non conosce. Lei vorrebbe fermarsi lì, tra gli uomini del Nord, ma il Mastino vuole solo suo fratello, e si dirige al castello.',
+        en: 'To reach the Twins, [[sandor-clegane|the Hound]] robs a farmer of his wagon and casks, and he and Arya pose as farmers bringing pork to the wedding feast. He talks their way past Frey outriders, and northmen sworn to the Boltons send them to find a man called Sedgekins. In the soldiers’ pavilions Arya recognizes some coats of arms, but nobody she knows. The soldiers drink to the Young Wolf and to Queen Jeyne, a name Arya does not know. She wants to stop there, among the northmen, but the Hound wants only her brother, and heads for the castle.',
+      },
+    ),
+    inBooks(
+      [29, 196],
+      { it: 'Troppo tardi', en: 'Too late' },
+      {
+        it: 'Mentre Arya e [[sandor-clegane|il Mastino]] si avvicinano al castello, il cancello si apre ed escono cavalieri armati, diretti ai padiglioni dove l’esercito degli Stark festeggia le nozze. Arya sente un lupo ululare e una musica che le sembra di riconoscere. I padiglioni, preparati per crollare, cadono e prendono fuoco mentre i cavalieri attaccano gli uomini del Nord. Degli uomini dei Frey li vedono, e i due devono difendersi. Arya vuole raggiungere sua madre e suo fratello nel castello, ma il Mastino le dice che sono già morti.',
+        en: 'As Arya and [[sandor-clegane|the Hound]] near the castle, the gate opens and armed riders come out toward the pavilions where the Stark host is celebrating the wedding. She hears a wolf howling and music she half recognizes. The pavilions, rigged to fall, collapse and burn as the riders attack the northmen. Frey men spot the two of them, and they have to defend themselves. Arya wants to reach her mother and brother in the castle, but the Hound tells her they are already dead.',
+      },
+    ),
   ],
   'jory-cassel': [
     inBoth(
@@ -7506,6 +8018,31 @@ export const season1Chronicles = {
       {
         it: 'Harwin segue [[eddard-stark|Eddard Stark]] ad Approdo del Re. Quando dei contadini accusano ser Gregor Clegane di aver devastato i loro villaggi, Eddard, come Primo Cavaliere del Re, manda lord [[beric-dondarrion|Beric Dondarrion]] e Thoros di Myr con un gruppo di uomini a fare giustizia. Harwin parte con loro.',
         en: 'Harwin follows [[eddard-stark|Eddard Stark]] to King’s Landing. When peasants accuse Ser Gregor Clegane of ravaging their villages, Eddard, as Hand of the King, sends Lord [[beric-dondarrion|Beric Dondarrion]] and Thoros of Myr with a company of men to bring him to justice. Harwin rides with them.',
+      },
+    ),
+    // Stage 3 (#1662), the books' alone, as his record is.
+    inBooks(
+      [22, 157],
+      { it: 'L’uomo di suo padre', en: 'Her father’s man' },
+      {
+        it: 'Harwin è tra gli uomini malvestiti che entrano nella locanda dove [[tom-of-sevenstreams|Tom di Settecorrenti]], [[lem|Lem]] e [[anguy|Anguy]] hanno portato [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]]. Arya, che ha appena colpito Lem con un boccale e ha cercato di scappare, lo riconosce: era uno degli uomini di suo padre a Grande Inverno. Dopo un po’ anche Harwin riconosce lei, e grida il suo vero nome, con sorpresa di tutti nella locanda.',
+        en: 'Harwin is among the ragged men who come into the inn where [[tom-of-sevenstreams|Tom of Sevenstreams]], [[lem|Lem]] and [[anguy|Anguy]] have brought [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]]. Arya, who has just hit Lem with a tankard and tried to run, recognizes him: he was one of her father’s men at Winterfell. After a while Harwin recognizes her too, and calls out her real name, to the surprise of everyone in the inn.',
+      },
+    ),
+    inBooks(
+      [23, 161],
+      { it: 'Fedele a lord Beric', en: 'Loyal to Lord Beric' },
+      {
+        it: '[[arya-stark|Arya]] racconta a Harwin come suo padre, [[hullen|Hullen]], è stato ucciso quando hanno arrestato il padre di lei. Harwin a sua volta le racconta di come lui e gli altri uomini di lord [[beric-dondarrion|Beric]] siano partiti contro [[gregor-clegane|Gregor Clegane]], siano finiti in una trappola a Mummer’s Ford e abbiano perso quasi tutti i centoventi. Da allora i superstiti combattono come fuorilegge in nome di re Robert. Quando Arya scopre che la banda la porta da Beric e non a Delta delle Acque, e prova a fuggire a cavallo, Harwin la riprende. Le chiede scusa: ora appartiene a una fratellanza fedele a Beric, che protegge la gente comune.',
+        en: '[[arya-stark|Arya]] tells Harwin how his father, [[hullen|Hullen]], was killed when her own father was arrested. In turn Harwin tells her how he and the other men of Lord [[beric-dondarrion|Beric]]’s company rode out against [[gregor-clegane|Gregor Clegane]], fell into a trap at the Mummer’s Ford and lost most of the hundred and twenty. Since then the survivors have fought on as outlaws in King Robert’s name. When Arya learns the band is taking her to Beric, not to Riverrun, and tries to ride off, Harwin catches her. He apologizes: he now belongs to a brotherhood loyal to Beric, which protects the smallfolk.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'Lasciala stare', en: 'Let it lie' },
+      {
+        it: '[[edric-dayne|Edric Dayne]] ha detto ad [[arya-stark|Arya]] che suo padre amava sua zia Ashara, e Arya lo chiede a Harwin. Harwin conferma che Eddard e Ashara potrebbero essersi innamorati al torneo di Harrenhal, ma a quel tempo il fratello di Eddard, Brandon, era promesso a [[catelyn-stark|Catelyn]]. Ashara si è tolta la vita, dice, per il dolore per suo fratello. Poi chiede ad Arya di lasciar stare: sono morti, tutti quanti.',
+        en: '[[edric-dayne|Edric Dayne]] has told [[arya-stark|Arya]] that her father loved his aunt Ashara, and Arya asks Harwin about it. Harwin confirms that Eddard and Ashara may have fallen in love at the tourney at Harrenhal, but at that time Eddard’s brother Brandon was betrothed to [[catelyn-stark|Catelyn]]. Ashara killed herself, he says, out of grief for her own brother. Then he asks Arya to let it lie: they are dead, all of them.',
       },
     ),
   ],

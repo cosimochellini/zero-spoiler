@@ -215,6 +215,19 @@ const RIV_195 = `${ASOS_AWOIAF}51`
 const RIV_RYMAN = `${AWOIAF}Ryman_Frey`
 const RIV_WALDER_RIVERS = `${AWOIAF}Walder_Rivers`
 const RIV_JINGLEBELL = `${AWOIAF}Aegon_Frey_(son_of_Stevron)`
+// The Brotherhood Without Banners of the third stage (#1662): Arya I to XI
+// of A Storm of Swords, site chapters 147 to 196.
+const BWB_147 = `${ASOS_AWOIAF}3`
+const BWB_157 = `${ASOS_AWOIAF}13`
+const BWB_161 = `${ASOS_AWOIAF}17`
+const BWB_166 = `${ASOS_AWOIAF}22`
+const BWB_173 = `${ASOS_AWOIAF}29`
+const BWB_178 = `${ASOS_AWOIAF}34`
+const BWB_183 = `${ASOS_AWOIAF}39`
+const BWB_187 = `${ASOS_AWOIAF}43`
+const BWB_191 = `${ASOS_AWOIAF}47`
+const BWB_194 = `${ASOS_AWOIAF}50`
+const BWB_196 = `${ASOS_AWOIAF}52`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -2597,6 +2610,62 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_136,
       note: 'Sansa VII (site 136): Sandor hiding in her chambers, drunk and battered, his loss, his wish to see Tyrion burned, the road north, the protection he offers, the song, the Mother’s hymn, the tears, and the white cloak stripped off. His role step “Deserter from the Kingsguard” is at 19/136.',
     },
+    '22:173': {
+      source: EPISODE_22,
+      note: 'Show: Sandor’s and Anguy’s pages and the Riverlands synopsis: the captive brought into the inn, the roar of approval, the insults with Thoros, and “the Stark bitch” stopping Arya and revealing her identity (GOT302). His show captured step is at 22 / 173. Arya V (site 173), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '24:178': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis: before Beric, the Mummer’s Ford and the butchered Targaryen children, his answer that he was not there and that Gregor did them, the crime of being born a Clegane, the scoffing at the Lord of Light, the admission over Mycah and Joffrey’s orders, and Beric as his opponent (GOT304). Arya VI (site 178), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis: the sword lit with Beric’s blood, his fear of fire, the shield strapped tight and burning, the blow through the flaming sword into Beric’s shoulder, Gendry stopping Arya, the taunt, the revival, the gold kept, the promissory note thrown down, and the hood (GOT305). His alive step is at 25 / 183. Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: Sandor’s and Anguy’s pages: staying in the forest near the hollow hill, Arya fleeing over Gendry’s sale and the raid on Lannister soldiers, Anguy sent after her, and Sandor taking her hostage (GOT307). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Riverlands synopsis: the rock and the broken hands, the refused food, worse captors, Sansa saved from would-be rapists and “Ask your sister if you ever see her again”, the Red Fork, and the Twins, the ransom and the wedding they might make in time (GOT308). Arya IX (site 191), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'Show: Sandor’s page and the Riverlands synopsis: the hog farmer and Arya’s plea, fire and his brother, the taunt about her father and her promise to kill him, the disguise, the guards turning them away, the massacre, and Arya knocked unconscious and carried off (GOT309). Arya XI (site 196), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '30:196': {
+      source: EPISODE_30,
+      note: 'Show: the Twins and Riverlands synopses: the Frey banner, Robb’s corpse with his direwolf’s head, Sandor horrified, the Frey men at the fire, the stab, the other three killed, the knife his, “let him know the next time”, and her first man (GOT310). Arya XI (site 196), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: the Mad Huntsman’s crow cages and his search for the escaped Kingslayer (A Wiki of Ice and Fire’s Mad Huntsman page, citing Chapter 29), the commotion in the night, and Arya and Gendry watching him bring a prisoner in chains whom Arya recognizes. His books-only captured step is at 22 / 173. Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: the Mad Huntsman’s crow cage and the standoff with Lem, Greenbeard and Anguy (Mad Huntsman page, citing Chapter 34), the charges laid at his brother’s feet, Mycah not refuted, Beric’s flaming sword, the shield destroyed and the left arm in flames, shoulder to breastbone, the admission while screaming, and Beric alive telling him he has gone to hell. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Beric letting him go after taking all his gold, the claim that he killed the sentries, Lem’s idea to kill him and take his horse (Lem page, citing Chapter 39), Thoros rebuffing him, the sentries only asleep, and “not in our sleep”. His alive step is at 25 / 183. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '27:chapter': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Anguy set to keep watch for him (Anguy page, citing Chapter 39), Arya sneaking off while the others sleep because outlaws who would ransom her cannot be her pack, and the Hound capturing her in the woods. Episode 27, where the show tells the same stretch, orders it.',
+    },
+    '28:chapter': {
+      source: BWB_191,
+      note: 'Arya IX (site 191), cached synopsis: the rock, Lord Harroway’s Town flooded, the ferrymen given Beric’s parchment, Gregor never knowing whom he had caught and “before I cut his heart out”, the wolf and the bird, Sansa saved from the mob, the ransom to Robb, and “even a dog gets tired of being kicked”. Episode 28, where the show tells the same stretch, orders it.',
+    },
+    '29:194': {
+      source: BWB_194,
+      note: 'Arya X (site 194), cached synopsis: the robbed farmer’s wagon and casks, pork for the feast, Ser Donnel Haigh’s outriders, the Bolton sergeant and Sedgekins, the toast to the Young Wolf and Queen Jeyne, and the Hound wanting only her brother. Episode 29, where the show tells the same stretch, orders it.',
+    },
+    '29:chapter': {
+      source: BWB_196,
+      note: 'Arya XI (site 196), cached synopsis: the riders out of the gate, the pavilions collapsing and burning, the Frey men, and “already dead”. The axe brought down upon Arya’s head is a cliffhanger whose outcome Arya XII (site 209, stage 4) tells, so the story stops before it. No book story names Robb’s killer (owner, 2026-11-28). Episode 29, where the show tells the same stretch, orders it.',
+    },
   },
   'janos-slynt': {
     '4:28': {
@@ -2660,6 +2729,46 @@ export const GAME_OF_THRONES_SOURCES = {
     '13:episode': {
       source: `${SHOW}Gendry`,
       note: 'Gendry page, Season 2: the gold cloaks back with Lannister soldiers, Yoren killed, Gendry captured, Arya passing off the dead recruit with the bull’s head helm as Gendry (GOT203); the prisoners taken to Harrenhal is the episode synopsis. Amory and Polliver stay unnamed: their show gates are 16 and 14. Chapter 93, where the books tell the capture, orders it.',
+    },
+    '22:173': {
+      source: EPISODE_22,
+      note: 'Show: Gendry’s page and the Riverlands synopsis: the names wasted on guards, Thoros’s band and the inn, Tobho Mott charging double and Gendry’s “double the quality”, and the Hound revealing Arya (GOT302). Arya V (site 173), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis: Beric’s armour, staying as the Brotherhood’s smith, Tobho Mott selling him to the Night’s Watch, Harrenhal, a leader they chose and a family he never had, Arya’s “I could be your family” and “m’lady” (GOT305). His smith role step is at 25 / 183. Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '26:196': {
+      source: EPISODE_26,
+      note: 'Show: Gendry’s page and its quotes: the archery training, Melisandre and Stannis’s soldiers, two bags of gold, “You told me I could be one of you”, and the foot soldiers while he makes kings rise and fall (GOT306). Chapter 196 only orders it, the pair of his show-only role and status steps; the books keep him with the outlaws.',
+    },
+    '27:196': {
+      source: EPISODE_27,
+      note: 'Show: the Blackwater Bay synopsis and Gendry’s page: Melisandre surprised he does not know his father, the Red Keep, Robert’s bastard, the gold cloaks, power in a king’s blood, and his uncle Stannis on Dragonstone (GOT307). Chapter 196 only orders it, the pair of his show-only role and status steps; the books keep him with the outlaws.',
+    },
+    '28:196': {
+      source: EPISODE_28,
+      note: 'Show: the Dragonstone synopsis and Gendry’s page: Stannis seeing Robert’s son, fed, bathed and clothed as a sham, the seduction, the leeches, Davos’s demonstration, and the three usurpers named as the leeches burn (GOT308). Chapter 196 only orders it, the pair of his show-only role and status steps; the books keep him with the outlaws.',
+    },
+    '30:196': {
+      source: EPISODE_30,
+      note: 'Show: Gendry’s page and the Dragonstone synopsis: the cell, Stannis resolved after Robb’s death, Davos and Flea Bottom, the beautiful naked woman, the rowboat to King’s Landing under the Lannisters’ noses, no swimming, and west for several days (GOT310). Chapter 196 only orders it, the pair of his show-only role and status steps; the books keep him with the outlaws.',
+    },
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya I and II (sites 147 and 157), cached synopses: from Arya I (site 147), the city boys struggling on their horses and Gendry knowing who Arya is; from Arya II, Gendry and Hot Pie coming out to support her, the false names, the stable and the horses, and his warning of a dozen soldiers on the river road. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: Acorn Hall, the smithy, Thoros a charlatan whose flaming sword was a regular sword with wildfire, the playful fight and the torn dress, and Tom’s love song after they return from the forge (Tom of Sevenstreams page, citing Chapter 22). Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: the Peach, Bella claiming to be a daughter of the late King Robert and Gendry refusing her, the old man warned away, and the Mad Huntsman bringing a prisoner in chains. Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Gendry joining the outlaws as a blacksmith and knighted by Lord Beric, Jack-Be-Lucky approving (Jack-Be-Lucky page, citing Chapter 39), and Sandor returning for his gold. His smith role step is at 25 / 183. Episode 25, where the show tells the same stretch, orders it.',
     },
   },
   'ilyn-payne': {
@@ -2955,6 +3064,38 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Gregor_Clegane`,
       note: `Season 1, citing GOT106: refugees report the raids, Eddard strips Gregor and sends Beric with men to bring him to justice. The book side is Eddard XI, adapted by episode 6, and the reviewed relationship pin at 6/44 covers both media. Thoros, in the book company only, is left out. ${PAST_CHAPTER_PAGES}`,
     },
+    '24:178': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis: Thoros’s men bringing the Hound to the hollow hill, Eddard’s mission against Gregor, the smallfolk defended from both sides, the Brotherhood now the ghosts, the Lord of Light, and the trial by combat against Beric himself (GOT304). His leader role step is at 24 / 161. Arya VI (site 178), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis: the sword lit with his blood, the Hound’s fear of fire, the blow into his shoulder, Thoros’s prayer and the revival, the promissory note, the lance, the arrow, the hanging and the dagger in the eye, six deaths and lost memories, and not wishing it on Eddard (GOT305). Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '26:187': {
+      source: EPISODE_26,
+      note: 'Show: Beric’s and Thoros’s pages: Melisandre astonished at six revivals, someone the Lord of Light needs, and Beric selling Gendry for gold against Arya’s wishes (GOT306). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: Beric’s and Arya’s pages: the will of the one true god, Death as Arya’s only god, the ransom delayed to attack Lannister soldiers, the final straw, and Anguy failing to bring her back (GOT307). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '24:161': {
+      source: BWB_161,
+      note: 'Arya III (site 161), cached synopsis: Harwin’s tale of the hundred and twenty men sent against Gregor, the trap at the Mummer’s Ford, Beric run through with a lance and saved by Thoros, the survivors fighting on in King Robert’s name after Tywin became Hand, the foraging parties and baggage trains, and the commoners who flocked to them. His leader role step is at 24 / 161, the pair this story keeps, so episode 24 orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: Beric stick thin, missing an eye, skull crushed, noose scar and chest wound, the charges, the trial by battle against himself, Thoros’s prayer, the palm cut and the blade on fire, shoulder to breastbone, and Beric alive leaning against Thoros, telling Sandor he has gone to hell. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Beric and Thoros everywhere at once with flaming swords, the Mummers hanged, Sandor freed after his gold was taken, the brewhouse and the six restorations, the lost memories and the ancestral home he could not find, Gendry knighted, and “not in our sleep”. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '27:chapter': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Master Mott’s false priest, “Fire consumes”, the ghost calling Beric the Lord of Corpses, Arya bound for Riverrun and the Twins instead, Thoros’s flames, and Beric worried that Riverrun will soon come under attack (Lem page, citing Chapter 43). Episode 27, where the show tells the same stretch, orders it.',
+    },
   },
   'thoros-of-myr': {
     '22:30': {
@@ -2964,6 +3105,34 @@ export const GAME_OF_THRONES_SOURCES = {
     '22:44': {
       source: `${SHOW}Thoros_of_Myr`,
       note: `In the books section: Eddard orders Thoros to accompany Beric to arrest Gregor; he won the melee the day after the joust (chapter 31, Eddard VII synopsis). Relationship pin 22/44 chapter. ${PAST_CHAPTER_PAGES}`,
+    },
+    '22:173': {
+      source: EPISODE_22,
+      note: 'Show: the Riverlands synopsis: Thoros singing “The Rains of Castamere” as the band approaches, friendly, the inn and the food, Tobho Mott charging double, the mock fence and the disarming, the insults with Sandor, and Arya’s identity revealed (GOT302). Castamere opens later, so the story names no song. Arya V (site 173), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '23:161': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis: the breastplate Gendry fixed, not prisoners, no safe place for Ned Stark’s daughter, the deal that Hot Pie’s services pay for the free meals, and the Hound loaded into a prisoner cart (GOT303). Arya III (site 161), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis and Thoros’s page: the prayer before the fight, the revival chant, the ransom and Beric’s wish to return her free, “lucky drunk” reciting the prayers, and the man without a head (GOT305). Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '26:187': {
+      source: EPISODE_26,
+      note: 'Show: Thoros’s page and the Riverlands synopsis: High Valyrian, the failed mission to convert Robert, six revivals, no power but favours asked, the faith lost until Gregor killed Beric, and Gendry exchanged for gold (GOT306). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: “I am not the false priest you knew”, the Lord of Light woken in his soul, the Hound brought bound before him, the prayer to R’hllor before the fight, and the revival with the last kiss after the squire helps with the body (Edric Dayne page, citing Chapter 34). Edric opens at 187, so he is only Beric’s squire. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: the flaming swords at the septry, six restorations by R’hllor and the seventh perhaps the end of both, the red god not done with Beric, and Sandor rebuffed and commanded to leave. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '27:187': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Master Mott’s false priest and Thoros agreeing, sent to bring word of R’hllor but eating and whoring, Robert’s fondness and the flaming sword in melees, Beric silencing him, the flames showing Riverrun under attack again, and the ghost’s dream that Catelyn and Robb are at the Twins. Episode 27, where the show tells the same stretch, orders it.',
     },
   },
   'walder-frey': {
@@ -3340,6 +3509,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:chapter': {
       source: `${ACOK_AWOIAF}64`,
       note: 'Arya VI (site 100) has Chiswyck’s “join the ghosts or become one”; Arya IX (site 121) the tarts and his preferring the castle; Arya X (site 138) Gendry fetching him, the meeting near the Tower of Ghosts and the sally port. Episode 18 orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis and Hot Pie’s page: the bread the innkeeper loved and the job, Thoros’s deal paying for the meals, the fighting life not for him, the direwolf loaf with the tail like a head, and Arya shouting back that it is very good (GOT303). His role step is at 23 / 161. Arya III (site 161), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '23:chapter': {
+      source: BWB_161,
+      note: 'Arya II and III (sites 157 and 161), cached synopses: from Arya II (site 157), Hot Pie giving his name and singing “The Bear and the Maiden Fair” with Tom; in Arya III, Arya missing him after he decided to stay with Sharna as a baker at the inn. His role step is at 23 / 161. Episode 23, where the show tells the same stretch, orders it.',
     },
   },
   // Yoren’s prisoners and Lommy, first told in the second stage (#1486).
@@ -3922,6 +4099,86 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_17,
       note: 'Episode synopsis and Tywin Lannister page: Tywin hunting Amory’s killer, the meal and Harrenhal burned by Aegon’s dragons, “my lord” instead of “m’lord”, her mother said to have served royalty and taught her to speak (GOT207). Chapter 112 orders it, as Tywin’s episode-17 story.',
     },
+    '22:173': {
+      source: EPISODE_22,
+      note: 'Show: the Riverlands synopsis: Gendry criticizing her for spending two names on guards instead of Joffrey or Tywin, the band of the Brotherhood whose leader Thoros they hear singing, the inn and the food, Thoros disarming her when she tries to fence, and the captive Hound revealing her identity (GOT302). Arya V (site 173), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis: Thoros saying they are not prisoners, the Hound loaded into a prisoner cart and “all poor inns look the same”, Hot Pie staying to bake, the direwolf loaf, and Arya shouting back that it is very good (GOT303). Arya III (site 161), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '24:178': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis: Arya and Gendry hooded into the hollow hill cave, the Hound in restraints before Beric, the crimes laid on his brother Gregor, Arya’s accusation over Mycah slung over his horse like a deer, Joffrey’s orders, and the trial by combat against Beric himself (GOT304). The hollow hill is the books’ record, so the story says only a cave. Arya VI (site 178), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis and Arya’s page: Arya calling for his death, Beric killed and revived, Gendry stopping her dagger, the Hound released, Thoros on the ransom, Beric’s six deaths and scars, the man without a head, and “at least Beric is still alive” (GOT305). Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '26:187': {
+      source: EPISODE_26,
+      note: 'Show: the Riverlands synopsis: Anguy training her with a bow (the show names no Anguy, so the story has “an archer”), Melisandre and Stannis’s men behind the target, Gendry taken for two heavy sacks of gold, the witch, the eyes Arya will shut forever, and “we will meet again” (GOT306). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: Arya’s page and the hollow hill synopsis: disillusioned over Gendry’s sale, the only god she believes in is Death, Beric postponing her delivery to raid Lannister soldiers, her escape into the night, and Sandor snatching her up (GOT307). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Riverlands synopsis: the rock and “one chance”, her sulking, the rescue of Sansa from would-be rapists, the Red Fork mistaken for the Blackwater, and the Twins and the ransom at her uncle’s wedding (GOT308). Arya IX (site 191), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'Show: Arya’s page: the hog farmer spared at her plea, the talk of his fear of fire and her threat to stab him through the eye, the guards turning them away, the Stark men killed, Grey Wind shot in his cage by crossbowmen, and Sandor knocking her unconscious (GOT309). Arya XI (site 196), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '30:196': {
+      source: EPISODE_30,
+      note: 'Show: the Twins and Riverlands synopses: Sandor riding off under a Frey banner, Robb’s corpse with Grey Wind’s head, the Frey man bragging at the fire, Jaqen’s coin dropped, the stab in the neck, the other three killed, the knife his, “the first man” and “valar morghulis” (GOT310). Arya XI (site 196), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '22:147': {
+      source: BWB_147,
+      note: 'Arya I (site 147), cached synopsis: the three stolen horses, wolves and a burned village, Gendry knowing who she is while Hot Pie does not, Roose Bolton’s map, the Trident and the Red Fork to Riverrun, the rivers they cannot identify, and the wolf dream in which the pack kills four Brave Companions and she tears off Iggo’s arm. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: Tom, Lem and Anguy, Hot Pie giving his name while Arya and Gendry give false ones, the Bolton sigil on her doublet, Anguy’s archery, the inn, Tom’s paper for the horses, the soldiers on the river road, the tankard in Lem’s face, and Harwin proclaiming her real name. Her books-only captured step is at 22 / 157. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:chapter': {
+      source: BWB_161,
+      note: 'Arya III (site 161), cached synopsis: Hot Pie staying with Sharna as a baker, Hullen’s death told to Harwin, Harwin’s tale of the trap set for Beric’s men, the band leaving the road heading south instead of west, the outlaws admitting they take every highborn captive to Lord Beric, and Harwin catching her and apologizing. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '23:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: the rumours of Beric’s death, the ransom planned at Riverrun after they meet Beric and Thoros, the old dwarf woman overheard at High Heart, Lady Smallwood’s dress, Gendry calling Thoros a charlatan with wildfire on an ordinary sword, the torn dress, her dead son’s clothes, and Arya’s apology. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: Harwin on the Battle of the Bells (Robert always said Eddard won it), the northmen in cages caught by the Mad Huntsman, the water, Anguy ending their misery, the old man warned away by Gendry, and the Mad Huntsman bringing a prisoner in chains whom Arya recognizes, Sandor Clegane (Arya VI opens with him). Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: blindfolded to the hollow hill, Thoros changed, Beric’s missing eye, crushed skull and noose scar, the Hound laying the charges at his brother’s feet, the accusation over Mycah, the trial by battle, the cut from shoulder to breastbone, the admission, and Beric alive leaning against Thoros. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Beric and Thoros with flaming swords against the Mummers at the septry, the hangings, Arya upset that Beric let Sandor go after taking his gold, “How many times have you brought me back now?”, six by R’hllor and perhaps the end at seven, Beric’s lost memories, the ransom to her mother or brother, and Gendry joining and knighted. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '27:chapter': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: the ghost calling her “blood child” and “dark heart”, the Twins and the wedding, Edric on his aunt Ashara, Harwin telling her to let it lie, Thoros’s flames showing an attack on Riverrun, the outlaws who would ransom her not being her pack, and the Hound capturing her in the woods. Episode 27, where the show tells the same stretch, orders it.',
+    },
+    '28:chapter': {
+      source: BWB_191,
+      note: 'Arya IX (site 191), cached synopsis: the rock taken from her hands, Lord Harroway’s Town flooded, the ferrymen given Lord Beric’s parchment, Gregor never knowing whom he had caught, the sisters who do not get along, Sansa saved from the mob, and the Twins, where he will ransom her to Robb and perhaps join his service. Episode 28, where the show tells the same stretch, orders it.',
+    },
+    '29:194': {
+      source: BWB_194,
+      note: 'Arya X (site 194), cached synopsis: the farmer’s wagon and casks, pork for the feast, the outriders, the Bolton northmen directing them to Sedgekins, the pavilions and coats of arms, the toast to the Young Wolf and Queen Jeyne, a name unfamiliar to Arya, and the Hound refusing to stop, interested only in her brother. Episode 29, where the show tells the same stretch, orders it.',
+    },
+    '29:chapter': {
+      source: BWB_196,
+      note: 'Arya XI (site 196), cached synopsis: the gate opening and the riders, the wolf howling and the half-known music, the pavilions rigged to collapse and set on fire, the Frey men and the fight, and the Hound saying her mother and brother are already dead. The run for the castle and the axe are a cliffhanger whose outcome Arya XII (site 209, stage 4) tells, so the story stops before them. Episode 29, where the show tells the same stretch, orders it.',
+    },
   },
   'jory-cassel': {
     '1:2': {
@@ -4005,6 +4262,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '6:44': {
       source: `${BOOKS}Harwin`,
       note: `Books only: dispatched by Eddard under Lord Beric and Thoros of Myr. Corrected after review: filed at Eddard XI (chapter 44), the dispatch #1355 puts Alyn’s twenty men in, and his affiliation step moved there with it. ${PAST_CHAPTER_PAGES}`,
+    },
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: the ragged men coming in, Arya recognizing Harwin, her father’s man at Winterfell, and Harwin recognizing her and proclaiming her real name to the surprise of all. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:161': {
+      source: BWB_161,
+      note: 'Arya III (site 161), cached synopsis: Hullen killed at Eddard’s arrest, the men sent against Gregor, the hundred and twenty mostly dead, the trap at the Mummer’s Ford, the outlaws fighting in Robert’s name, Arya’s ride caught, and the apology for a brotherhood loyal to Beric protecting smallfolk. His books-only affiliation step is at 22 / 161. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '27:187': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Edric’s tale of Ashara, Harwin confirming that Eddard and Ashara may have fallen in love at Harrenhal while Brandon was betrothed to Catelyn, Ashara’s death from grief for her brother, and “Let it lie, my lady”. Episode 27, where the show tells the same stretch, orders it.',
     },
   },
   'alyn': {
@@ -6471,6 +6740,90 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:195': {
       source: RIV_JINGLEBELL,
       note: 'Books only: A Wiki of Ice and Fire’s Aegon Frey (son of Stevron) page (cached): present when Lord Walder receives Robb (Catelyn VI), the fool’s crown Catelyn takes as mockery, Robb praising Stevron, prancing and stealing food at the feast; seized by Catelyn, Walder’s answer, his throat cut after Robb is stabbed (Catelyn VII, site 195). Episode 29 adapts the chapter, his gate.',
+    },
+  },
+  'anguy': {
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: Tom, Lem and Anguy, the sword put away, Anguy’s skill with the bow, the inn, the duck given to Sharna, and Husband accusing Tom over Fern, who was interested in Anguy (Anguy page, citing Chapter 13). Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: the tales of the Dornish Marches, the longbow Arya cannot draw and the light bow promised at Riverrun (Anguy page, citing Chapter 22); the northmen in crow cages caught by the Mad Huntsman for rape and pillage, Anguy ending their misery, and the freckle-faced wench at the Peach (citing Chapter 29). Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:183': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Anguy page, citing Chapter 39: the battle at the burning septry with the Brave Companions, his fortune squandered at Chataya’s brothel with three of its girls, and Beric ordering him to help keep watch for Sandor, told after the Hound’s return; the return and the sentries asleep, from the chapter synopsis. Alayaya opens on her own gate, so the girls stay unnamed. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'tom-of-sevenstreams': {
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: Tom singing on the river road, king’s men serving the late King Robert, the nearby inn, “The Bear and the Maiden Fair” with Hot Pie, the paper for three dragons after the war, and Arya wondering how they will reach Riverrun. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: Tom telling Arya about High Heart and singing for its dwarf woman, Lady Ravella Smallwood, his one-time lover, accusing him of seducing milkmaids with a song, and another love song after the forge (Tom of Sevenstreams page, citing Chapter 22). The song is about Jenny of Oldstones, which opens at 189, so the story does not name it. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: Tom of Sevenstreams page, citing Chapter 34: the Mad Huntsman’s hounds soothed by his woodharp, and the victims of House Lannister listed to Sandor in the hollow hill; Alyn among the dead laid at the Hound’s feet (Alyn’s record, A Wiki of Ice and Fire’s Alyn page); the charges laid on his brother, Mycah, and the trial by battle from the chapter synopsis. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'lem': {
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: Lem with Tom and Anguy, these are their woods, Gendry’s warning of a dozen soldiers, Arya fearing Gregor’s men and slamming a tankard in Lem’s face, Harwin among the men, and the broken nose (Lem page, citing Chapter 13). The yellow cloak is his record summary. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: the nose healing crookedly (Lem page, citing Chapters 22 and 29), the rumours that Beric was hanged once and killed several times, Lem and Tom knowing he lives, the dwarf woman’s dreams heard in private, Lem skeptical of her (citing Chapter 22), and the ransom planned at Riverrun. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '25:183': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Lem page, citing Chapter 39: the Bloody Mummer who killed Kyle ridden down at the burning septry, and the proposal to kill the Hound and take his horse when he returns for his gold; the hangings, Thoros’s refusal and the sleeping sentries from the chapter synopsis. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'jack-be-lucky': {
+    '22:161': {
+      source: BWB_161,
+      note: 'Arya III (site 161), cached synopsis: the horn at the seemingly abandoned village, the villagers eating with the outlaws, Jaime’s escape, Tom’s song about the Kingswood Brotherhood, the road left, highborn captives taken to Lord Beric, and Harwin catching Arya (Jack-Be-Lucky page, citing Chapter 17). The Kingswood opens later in the books, so the story calls the song’s band an old band of outlaws. Episode 22, the owner’s own gate pair, orders it.',
+    },
+    '25:183': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Jack-Be-Lucky page, citing Chapter 39: the battle at the burning septry, Utt found hiding under the cellar steps and hanged, no luck at dice with Anguy, and his approval of Gendry’s knighting. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'greenbeard': {
+    '22:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: Greenbeard among the escort taking Arya to Beric rather than Riverrun (Greenbeard page, citing Chapter 17), the dwarf woman at High Heart speaking in private with Lem, Tom and Greenbeard, “a shadow with a burning heart killing a golden stag”, and Lady Smallwood saying that Thoros had been through recently. Episode 22, the owner’s own gate pair, orders it.',
+    },
+    '25:183': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Greenbeard page, citing Chapters 29, 34 and 39: at the Peach when the Mad Huntsman returns with Sandor, the trial by combat witnessed in the hollow hill, and the trip south of the Mander with the Mad Huntsman to buy grain with the Hound’s gold. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'mad-huntsman': {
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: Mad Huntsman page, citing Chapter 29: a leader of Stoney Sept after Ser Wilbert’s death, his wife and sister raped, crops torched, sheep eaten or killed, six dogs slain and their carcasses thrown into his well, and the northmen who raped and murdered after failing to find Jaime at Tumbler’s Falls caught and caged (Tumbler’s Falls has no record); Arya recognizing his prisoner, from the chapter synopsis. Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: Mad Huntsman page, citing Chapter 34: the crow cage meant for Sandor, the tense confrontation with Lem, Greenbeard and Anguy, the reluctant agreement to take him to Beric, the accusations over Sherrer and the Mummer’s Ford denied, the trial by battle and Thoros’s revival. His affiliation step to the Brotherhood is at 25 / 178. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'edric-dayne': {
+    '27:187': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Edric called Ned like her father, the Hand’s tourney, Wylla his wet nurse as Jon Snow’s mother, the Lord of Starfall, his aunt Ashara who killed herself after the war, Eddard and Ashara in love at Harrenhal, and Arya not believing him (Edric Dayne page, citing Chapter 43: she rides away from him). Episode 27, where the show tells the same stretch, orders it.',
+    },
+  },
+  'ghost-of-high-heart': {
+    '27:187': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: the earlier private talk with Lem, Tom and Greenbeard (Arya IV, Chapter 22), Beric called the Lord of Corpses, Lord Hoster dead, the maid at a feast with purple serpents in her hair, “blood child” and “dark heart”, the Twins and the wedding, and the song she always requests from Tom. Oldstones opens at 189, so the song goes unnamed. Episode 27, where the show tells the same stretch, orders it.',
     },
   },
 }

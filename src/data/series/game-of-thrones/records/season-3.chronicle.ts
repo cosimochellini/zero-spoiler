@@ -514,4 +514,165 @@ export const season3Chronicles = {
       },
     ),
   ],
+  // The Brotherhood Without Banners (#1662). Every record here is the
+  // books' alone, so every story is too. A book story sits at the episode
+  // where the show tells the same stretch of the road: 22 for Arya I and
+  // II (site chapters 147 and 157), 23 for Arya III and IV (161, 166), 24
+  // for Arya V (173), 25 for Arya VI and VII (178, 183) and 27 for Arya
+  // VIII (187). A new record's first story sits at its own gate, so
+  // Jack-Be-Lucky's opens at 22 / 161 and Greenbeard's at 22 / 166. The
+  // ghost of High Heart and Edric Dayne open at 187, so the stories before
+  // it leave them unnamed, and no story names Oldstones (189).
+  'anguy': [
+    inBooks(
+      [22, 157],
+      { it: 'Un arciere sulla strada', en: 'An archer on the road' },
+      {
+        it: 'Anguy è con [[tom-of-sevenstreams|Tom di Settecorrenti]] e [[lem|Lem]] quando trovano [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]] in un orto vicino al Tridente. Arya ha la spada in pugno, e i tre fuorilegge le chiedono di rimetterla via. Anguy mostra che cosa sa fare con l’arco, e Arya capisce di non avere scampo e accetta di seguirli a una locanda. Lungo la strada Anguy abbatte un’anatra vicino a un ruscello, e alla locanda i fuorilegge la danno all’ostessa, Sharna. Quando il marito di Sharna accusa Tom di aver messo incinta una ragazza, il cantante risponde che a lei interessava Anguy.',
+        en: 'Anguy is with [[tom-of-sevenstreams|Tom of Sevenstreams]] and [[lem|Lem]] when they come upon [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]] in a garden by the Trident. Arya has her sword out, and the three outlaws ask her to put it away. Anguy shows what he can do with a bow, and Arya sees that she stands no chance and agrees to go with them to an inn. On the way he brings down a duck by a brook, and at the inn the outlaws give it to the innkeep, Sharna. When her husband accuses Tom of getting a girl with child, the singer answers that she was interested in Anguy.',
+      },
+    ),
+    inBooks(
+      [24, 173],
+      { it: 'Le gabbie di Tempio di Pietra', en: 'The cages of Stoney Sept' },
+      {
+        it: 'In viaggio con i fuorilegge che portano [[arya-stark|Arya]] da lord [[beric-dondarrion|Beric]], Anguy le racconta storie delle Marche di Dorne. Arya non riesce a tendere il suo arco lungo, e lui promette di farle un arco leggero quando arriveranno a Delta delle Acque. A Tempio di Pietra trovano uomini del Nord che muoiono di fame nelle gabbie per i corvi, catturati dal [[mad-huntsman|Cacciatore Pazzo]] per stupri e saccheggi. Arya dà da bere a uno di loro. Anguy pone fine con le sue frecce alle sofferenze dei sopravvissuti. Quella notte i fuorilegge dormono in un bordello, dove Anguy fa il galante con una ragazza lentigginosa.',
+        en: 'Riding with the outlaws who are taking [[arya-stark|Arya]] to Lord [[beric-dondarrion|Beric]], Anguy tells her tales of the Dornish Marches. She cannot draw his longbow, and he offers to make her a light bow once they reach Riverrun. At Stoney Sept they find northmen starving in crow cages, caught by the [[mad-huntsman|Mad Huntsman]] for rape and plunder. Arya gives one of them water. Anguy uses his arrows to put the survivors out of their misery. That night the outlaws stay at a brothel, where Anguy flirts with a freckled girl.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Di guardia', en: 'On watch' },
+      {
+        it: 'Nella battaglia al monastero in fiamme contro i Bravi Camerati, Anguy abbatte con le frecce diversi mercenari. Dopo, mentre la fratellanza impicca i prigionieri, racconta di aver sperperato tutta la sua fortuna in un bordello di Approdo del Re, con tre delle sue ragazze. Lord [[beric-dondarrion|Beric]] ha lasciato andare [[sandor-clegane|Sandor Clegane]] dopo avergli preso l’oro. Il Mastino torna a reclamarlo, dicendo di aver ucciso le sentinelle, che invece dormivano soltanto, e Beric ordina ad Anguy di aiutare a sorvegliare nel caso torni.',
+        en: 'In the battle at the burning septry against the Brave Companions, Anguy shoots down several of the sellswords. Afterwards, as the brotherhood hangs its captives, he tells how he squandered his whole fortune at a brothel in King’s Landing, with three of its girls. Lord [[beric-dondarrion|Beric]] has let [[sandor-clegane|Sandor Clegane]] go after taking his gold. The Hound comes back to demand it, claiming he has killed the sentries, who were only asleep, and Beric orders Anguy to help keep watch for him.',
+      },
+    ),
+  ],
+  'tom-of-sevenstreams': [
+    inBooks(
+      [22, 157],
+      { it: 'Il cantante della banda', en: 'The band’s singer' },
+      {
+        it: 'Tom di Settecorrenti sta cantando sulla strada del fiume quando lui, [[lem|Lem]] e [[anguy|Anguy]] trovano [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]]. I tre dicono di essere uomini del re, al servizio del defunto re Robert, e Tom chiede ai ragazzi di seguirli a una locanda poco lontano. Lungo la strada chiede una canzone, e Frittella si unisce a lui in quella dell’orso e della fanciulla. Alla locanda Tom dà ad Arya un foglio che promette tre draghi d’oro per i loro cavalli, da pagare dopo la guerra. Arya protesta: senza cavalli, come arriverà a Delta delle Acque?',
+        en: 'Tom of Sevenstreams is singing on the river road when he, [[lem|Lem]] and [[anguy|Anguy]] come upon [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]]. The three say they are king’s men, serving the late King Robert, and Tom asks the youths to come with them to an inn nearby. On the way he asks for a song, and Hot Pie joins him in “The Bear and the Maiden Fair”. At the inn Tom gives Arya a paper that promises three golden dragons for their horses, to be paid after the war. Arya protests: without horses, how will she reach Riverrun?',
+      },
+    ),
+    inBooks(
+      [23, 166],
+      { it: 'Canzoni lungo la strada', en: 'Songs along the way' },
+      {
+        it: 'Mentre i fuorilegge cercano lord [[beric-dondarrion|Beric]], Tom racconta ad [[arya-stark|Arya]] di Cuore Alto, una collina sacra ai figli della foresta, dove degli alberi del cuore restano solo i ceppi. Lì una vecchia nana parla in disparte dei suoi sogni con Tom, [[lem|Lem]] e [[greenbeard|Barbaverde]], e si fa cantare una canzone da Tom. A Sala delle Ghiande lady Ravella Smallwood, che un tempo è stata la sua amante, lo accusa di sedurre le mungitrici con una delle sue canzoni. Quando Arya e [[gendry|Gendry]] tornano dalla forgia del castello, Tom canta un’altra canzone d’amore.',
+        en: 'As the outlaws look for Lord [[beric-dondarrion|Beric]], Tom tells [[arya-stark|Arya]] about High Heart, a hill sacred to the children of the forest, where only the stumps of its weirwoods remain. There an old dwarf woman speaks in private about her dreams with Tom, [[lem|Lem]] and [[greenbeard|Greenbeard]], and has Tom sing her a song. At Acorn Hall Lady Ravella Smallwood, once his lover, accuses him of seducing milkmaids with one of his songs. When Arya and [[gendry|Gendry]] come back from the castle forge, Tom sings another love song.',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'I morti dei Lannister', en: 'The Lannisters’ dead' },
+      {
+        it: 'Quando il [[mad-huntsman|Cacciatore Pazzo]] torna a Tempio di Pietra con un prigioniero, Tom calma i suoi cani con l’arpa. Nella collina cava, davanti a lord [[beric-dondarrion|Beric]], elenca al prigioniero, [[sandor-clegane|Sandor Clegane]], le vittime della violenza dei Lannister, e tra i morti dei fuorilegge c’è anche [[alyn|Alyn]], uno degli uomini di Eddard Stark. Sandor risponde che quei crimini sono di suo fratello e di altri, non suoi. Poi [[arya-stark|Arya]] lo accusa di aver ucciso [[mycah|Mycah]], e Beric lo condanna a un processo per combattimento.',
+        en: 'When the [[mad-huntsman|Mad Huntsman]] comes back to Stoney Sept with a prisoner, Tom soothes his hounds with his woodharp. In the hollow hill, before Lord [[beric-dondarrion|Beric]], he lists for the prisoner, [[sandor-clegane|Sandor Clegane]], the victims of House Lannister’s violence, and among the outlaws’ own dead is [[alyn|Alyn]], one of Eddard Stark’s men. Sandor answers that those crimes were his brother’s and others’, not his. Then [[arya-stark|Arya]] accuses him of murdering [[mycah|Mycah]], and Beric sentences him to a trial by battle.',
+      },
+    ),
+  ],
+  'lem': [
+    inBooks(
+      [22, 157],
+      { it: 'Un boccale in faccia', en: 'A tankard in the face' },
+      {
+        it: 'Lem, un omone dal mantello giallo, è con [[tom-of-sevenstreams|Tom di Settecorrenti]] e [[anguy|Anguy]] quando trovano [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]]. Lungo la strada spiega che quei boschi sono loro, e che saprebbero se ci fossero nemici in giro. Alla locanda Gendry corre dentro ad avvertire che una dozzina di soldati scende per la strada del fiume. Arya teme che siano gli uomini di [[gregor-clegane|ser Gregor Clegane]], sbatte un boccale in faccia a Lem e prova a scappare. Ma gli uomini che entrano sono amici dei fuorilegge, e tra loro c’è [[harwin|Harwin]]. Il boccale di Arya ha rotto il naso a Lem.',
+        en: 'Lem, a big man in a yellow cloak, is with [[tom-of-sevenstreams|Tom of Sevenstreams]] and [[anguy|Anguy]] when they come upon [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]]. On the road he explains that these woods are theirs, and they would know if enemies were near. At the inn Gendry runs in to warn that a dozen soldiers are coming down the river road. Arya fears they are [[gregor-clegane|Ser Gregor Clegane]]’s men, slams a tankard into Lem’s face and tries to run. But the men who come in are the outlaws’ friends, and [[harwin|Harwin]] is among them. Arya’s tankard has broken Lem’s nose.',
+      },
+    ),
+    inBooks(
+      [23, 166],
+      { it: 'Il naso storto', en: 'A crooked nose' },
+      {
+        it: 'Il naso di Lem guarisce storto mentre i fuorilegge attraversano le Terre dei Fiumi in cerca di lord [[beric-dondarrion|Beric]]. Dove si fermano hanno sentito solo voci sulla sua morte, impiccato una volta e ucciso più volte ancora, ma Lem e [[tom-of-sevenstreams|Tom di Settecorrenti]] sanno che è vivo. A Cuore Alto Lem, Tom e [[greenbeard|Barbaverde]] ascoltano in disparte i sogni di una vecchia nana che dorme tra i ceppi degli alberi del cuore, e Lem non le crede. I fuorilegge vogliono chiedere un riscatto per [[arya-stark|Arya]] a Delta delle Acque, dopo aver trovato Beric e [[thoros-of-myr|Thoros di Myr]].',
+        en: 'Lem’s nose heals crooked as the outlaws ride through the riverlands looking for Lord [[beric-dondarrion|Beric]]. Wherever they stop, people have heard only rumours of his death, hanged once and killed several times over, but Lem and [[tom-of-sevenstreams|Tom of Sevenstreams]] know he is alive. At High Heart Lem, Tom and [[greenbeard|Greenbeard]] listen in private to the dreams of an old dwarf woman who sleeps among the weirwood stumps, and Lem is skeptical of her. The outlaws mean to ransom [[arya-stark|Arya]] at Riverrun once they have found Beric and [[thoros-of-myr|Thoros of Myr]].',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Il cavallo del Mastino', en: 'The Hound’s horse' },
+      {
+        it: 'Nella battaglia al monastero in fiamme contro i Bravi Camerati, Lem travolge a cavallo il mercenario che ha ucciso uno dei fuorilegge, Kyle. Dopo, la fratellanza impicca i prigionieri. Lord [[beric-dondarrion|Beric]] ha lasciato andare [[sandor-clegane|Sandor Clegane]] dopo avergli preso tutto l’oro. Quando Sandor torna a reclamarlo, dicendo di aver ucciso le sentinelle, Lem propone di uccidere il Mastino e prendersi il suo cavallo. [[thoros-of-myr|Thoros]] rifiuta di ridargli l’oro e gli ordina di andarsene, e Sandor se ne va. Le sentinelle, si scopre, stavano soltanto dormendo.',
+        en: 'In the battle at the burning septry against the Brave Companions, Lem rides down the sellsword who killed one of the outlaws, Kyle. Afterwards the brotherhood hangs its captives. Lord [[beric-dondarrion|Beric]] has let [[sandor-clegane|Sandor Clegane]] go after taking all his gold. When Sandor comes back to demand it, claiming he has killed the sentries, Lem says they should kill the Hound and take his horse. [[thoros-of-myr|Thoros]] refuses to return the gold and orders him away, and Sandor leaves. The sentries turn out to have been only asleep.',
+      },
+    ),
+  ],
+  'jack-be-lucky': [
+    inBooks(
+      [22, 161],
+      { it: 'Il corno di Jack', en: 'Jack’s horn' },
+      {
+        it: 'Jack Fortunello cavalca con i fuorilegge che portano via [[arya-stark|Arya]] dalla locanda. In un villaggio che sembra abbandonato suona il corno, e gli abitanti escono ad accogliere la banda e mangiano con loro. Lì i fuorilegge vengono a sapere che lo Sterminatore di re è fuggito da Delta delle Acque, e [[tom-of-sevenstreams|Tom di Settecorrenti]] canta di una vecchia banda di fuorilegge. Il mattino dopo la banda lascia la strada. Quando Arya si accorge che vanno a sud, i fuorilegge ammettono di portarla da lord [[beric-dondarrion|Beric]], come fanno con tutti i prigionieri di nobile nascita. Arya prova a scappare a cavallo, ma [[harwin|Harwin]] la riprende.',
+        en: 'Jack-Be-Lucky rides with the outlaws who take [[arya-stark|Arya]] away from the inn. At a village that seems abandoned he blows his horn, and the villagers come out to greet the band and eat with them. There the outlaws learn that the Kingslayer has escaped from Riverrun, and [[tom-of-sevenstreams|Tom of Sevenstreams]] sings of an old band of outlaws. The next morning the band leaves the road. When Arya sees they are heading south, the outlaws admit they are taking her to Lord [[beric-dondarrion|Beric]], as they do with every highborn captive. She tries to ride away, but [[harwin|Harwin]] catches her.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Il septon sotto i gradini', en: 'The septon under the steps' },
+      {
+        it: 'Jack combatte con la fratellanza nella battaglia al monastero in fiamme, contro i Bravi Camerati. Dopo trova septon Utt, uno dei mercenari, nascosto sotto i gradini della cantina, e i fuorilegge impiccano il septon con gli altri per i loro crimini. Ai dadi contro [[anguy|Anguy]] Jack non ha fortuna. Quando [[gendry|Gendry]] si unisce ai fuorilegge come fabbro e lord [[beric-dondarrion|Beric]] lo nomina cavaliere, Jack approva.',
+        en: 'Jack fights with the brotherhood in the battle at the burning septry, against the Brave Companions. Afterwards he finds Septon Utt, one of the sellswords, hiding under the cellar steps, and the outlaws hang the septon with the others for their crimes. At dice against [[anguy|Anguy]] Jack has no luck. When [[gendry|Gendry]] joins the outlaws as their smith and Lord [[beric-dondarrion|Beric]] knights him, Jack approves.',
+      },
+    ),
+  ],
+  'greenbeard': [
+    inBooks(
+      [22, 166],
+      { it: 'I sogni della vecchia nana', en: 'The dwarf woman’s dreams' },
+      {
+        it: 'Barbaverde è uno dei fuorilegge che portano [[arya-stark|Arya]] da lord [[beric-dondarrion|Beric]] invece che a Delta delle Acque, dove lei vuole andare. A Cuore Alto, una collina sacra ai figli della foresta, lui, [[lem|Lem]] e [[tom-of-sevenstreams|Tom di Settecorrenti]] parlano in disparte con una vecchia nana, e Arya ascolta di nascosto. La donna sogna dormendo tra i ceppi degli alberi del cuore, e racconta di un’ombra dal cuore in fiamme che uccide un cervo d’oro. A Sala delle Ghiande Barbaverde parla con lady Smallwood, che dice alla banda che [[thoros-of-myr|Thoros]] è passato di lì da poco.',
+        en: 'Greenbeard is one of the outlaws taking [[arya-stark|Arya]] to Lord [[beric-dondarrion|Beric]] instead of to Riverrun, where she wants to go. At High Heart, a hill sacred to the children of the forest, he, [[lem|Lem]] and [[tom-of-sevenstreams|Tom of Sevenstreams]] speak in private with an old dwarf woman, and Arya overhears. The woman dreams as she sleeps among the weirwood stumps, and tells of a shadow with a burning heart killing a golden stag. At Acorn Hall Greenbeard speaks with Lady Smallwood, who tells the band that [[thoros-of-myr|Thoros]] passed through not long ago.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'L’oro del Mastino', en: 'The Hound’s gold' },
+      {
+        it: 'Barbaverde è a Tempio di Pietra quando il [[mad-huntsman|Cacciatore Pazzo]] porta in città [[sandor-clegane|Sandor Clegane]], e va con i fuorilegge che portano il prigioniero da lord [[beric-dondarrion|Beric]] nella collina cava. Lì assiste al processo per combattimento in cui Sandor abbatte Beric, e Beric torna in vita. Prima di lasciare andare Sandor, Beric gli prende tutto l’oro, e con quell’oro manda Barbaverde e il Cacciatore Pazzo a comprare grano a sud del Mander.',
+        en: 'Greenbeard is in Stoney Sept when the [[mad-huntsman|Mad Huntsman]] brings in [[sandor-clegane|Sandor Clegane]], and he goes with the outlaws who take the prisoner to Lord [[beric-dondarrion|Beric]] in the hollow hill. There he sees the trial by battle in which Sandor strikes Beric down, and Beric comes back to life. Before letting Sandor go, Beric takes all his gold, and with it he sends Greenbeard and the Mad Huntsman to buy grain south of the Mander.',
+      },
+    ),
+  ],
+  'mad-huntsman': [
+    inBooks(
+      [24, 173],
+      { it: 'Un prigioniero in catene', en: 'A prisoner in chains' },
+      {
+        it: 'Il Cacciatore Pazzo è uno dei capi di Tempio di Pietra. Durante la guerra i Lannister gli hanno violentato la moglie e la sorella, bruciato il raccolto, mangiato o ucciso le pecore, ucciso sei dei suoi cani e gettato le carcasse nel pozzo. Quando degli uomini del Nord hanno stuprato e ucciso dopo aver cercato invano lo Sterminatore di re alle Cascate di Tumbler, lui li ha catturati e li ha chiusi in città nelle gabbie per i corvi, a morire di fame. Una notte torna a Tempio di Pietra con un nuovo prigioniero in catene, e [[arya-stark|Arya]], che guarda da una finestra, riconosce [[sandor-clegane|Sandor Clegane]].',
+        en: 'The Mad Huntsman is one of the leaders of Stoney Sept. In the war the Lannisters raped his wife and his sister, burned his crops, ate or killed his sheep, killed six of his dogs and threw them into his well. When northmen raped and murdered after failing to find the Kingslayer at Tumbler’s Falls, he caught them and shut them in crow cages in the town to starve. One night he comes back into Stoney Sept with a new prisoner in chains, and [[arya-stark|Arya]], watching from a window, recognizes [[sandor-clegane|Sandor Clegane]].',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'Davanti a lord Beric', en: 'Before Lord Beric' },
+      {
+        it: 'Il Cacciatore Pazzo vuole chiudere [[sandor-clegane|Sandor Clegane]] in una gabbia per i corvi, ma dopo un teso confronto con [[lem|Lem]], [[greenbeard|Barbaverde]] e [[anguy|Anguy]] accetta a malincuore di portare il prigioniero da lord [[beric-dondarrion|Beric]]. Nella collina cava accusa Sandor di aver preso parte ai crimini dei Lannister a Sherrer e a Mummer’s Ford, e Sandor nega. Beric condanna Sandor a un processo per combattimento e lo affronta di persona. Sandor abbatte Beric, ma [[thoros-of-myr|Thoros]] lo riporta in vita.',
+        en: 'The Mad Huntsman means to put [[sandor-clegane|Sandor Clegane]] in a crow cage, but after a tense standoff with [[lem|Lem]], [[greenbeard|Greenbeard]] and [[anguy|Anguy]] he reluctantly agrees to take his prisoner to Lord [[beric-dondarrion|Beric]]. In the hollow hill he accuses Sandor of taking part in the Lannisters’ crimes at Sherrer and at the Mummer’s Ford, and Sandor denies it. Beric sentences Sandor to a trial by battle and fights him himself. Sandor strikes Beric down, but [[thoros-of-myr|Thoros]] brings him back to life.',
+      },
+    ),
+  ],
+  'edric-dayne': [
+    inBooks(
+      [27, 187],
+      { it: 'Un altro Ned', en: 'Another Ned' },
+      {
+        it: 'Edric Dayne, che chiamano Ned, è lo scudiero di lord [[beric-dondarrion|Beric]] e il giovane lord di Stelle al Tramonto. Lungo la strada cerca di fare amicizia con [[arya-stark|Arya]], diffidente, e le racconta di aver visto [[eddard-stark|Eddard Stark]] al torneo del Primo Cavaliere. Dice che la sua balia, Wylla, è la madre del fratellastro di Arya, [[jon-snow|Jon Snow]], e che quindi loro due sono fratelli di latte. Si stupisce che il padre di Arya non le abbia mai parlato di sua zia Ashara, che si è tolta la vita dopo la guerra: lei ed Eddard, dice, si erano innamorati al torneo di Harrenhal. Arya non vuole crederci e si allontana a cavallo.',
+        en: 'Edric Dayne, called Ned, is Lord [[beric-dondarrion|Beric]]’s squire and the young Lord of Starfall. On the road he tries to befriend a wary [[arya-stark|Arya]], and tells her he saw [[eddard-stark|Eddard Stark]] at the Hand’s tourney. He says his wet nurse, Wylla, is the mother of Arya’s half-brother, [[jon-snow|Jon Snow]], which makes the two of them milk brothers. He is surprised her father never spoke of his aunt Ashara, who killed herself after the war: she and Eddard, he says, fell in love at the tourney at Harrenhal. Arya does not want to believe it and rides away from him.',
+      },
+    ),
+  ],
+  'ghost-of-high-heart': [
+    inBooks(
+      [27, 187],
+      { it: 'Di nuovo a Cuore Alto', en: 'Back at High Heart' },
+      {
+        it: 'Il Fantasma di Cuore Alto è una minuscola vecchia che dorme tra i ceppi degli alberi del cuore di Cuore Alto, e sogna. Al primo passaggio dei fuorilegge ha raccontato i suoi sogni in disparte a [[lem|Lem]], [[tom-of-sevenstreams|Tom di Settecorrenti]] e [[greenbeard|Barbaverde]]. Ora tornano con lord [[beric-dondarrion|Beric]], e lei lo chiama signore dei cadaveri, perché ha addosso il fetore fresco della tomba. Racconta nuovi sogni: lord [[hoster-tully|Hoster]] è morto, e una fanciulla a un banchetto ha serpenti viola tra i capelli. A un tratto vede [[arya-stark|Arya]], la chiama figlia del sangue e cuore oscuro, e la scaccia. Saputo che la portano a Delta delle Acque, dice di cercare sua madre alle Torri Gemelle, dove ci sarà un matrimonio. Come compenso vuole la sua solita canzone da Tom.',
+        en: 'The ghost of High Heart is a tiny old woman who sleeps among the weirwood stumps of High Heart, and dreams. When the outlaws first came through, she told [[lem|Lem]], [[tom-of-sevenstreams|Tom of Sevenstreams]] and [[greenbeard|Greenbeard]] her dreams in private. Now they come back with Lord [[beric-dondarrion|Beric]], and she calls him the Lord of Corpses, for the stink of the grave is fresh on him. She tells new dreams: Lord [[hoster-tully|Hoster]] is dead, and a maid at a feast has purple serpents in her hair. Suddenly she sees [[arya-stark|Arya]], calls her a blood child and a dark heart, and bids her leave. Told that Arya is bound for Riverrun, she says to seek her mother at the Twins, where there is to be a wedding. As payment she wants her usual song from Tom.',
+      },
+    ),
+  ],
 } satisfies Record<string, Timeline<Story>>
