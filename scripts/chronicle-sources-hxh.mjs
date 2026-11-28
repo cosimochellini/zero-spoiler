@@ -3653,6 +3653,10 @@ export const HUNTER_X_HUNTER_SOURCES = {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_359',
       note: 'Chapter 359, owner-checked gate (#1142): the body found in the bathroom, the drained blood, the holes Kurapika finds and his question about Nen.',
     },
+    '148:360': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_360',
+      note: 'Chapter 360, with Woody’s page: the bound guards reveal that the five dead guards served the other queens as informants, and Kurapika’s theory that Woble’s beast killed them. Added after independent verification (missing beat).',
+    },
   },
   'sayird': {
     '148:360': {
@@ -4650,6 +4654,14 @@ export const HUNTER_X_HUNTER_SOURCES = {
     '148:360': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_360',
       note: 'Chapter 360, owner-checked gate (#1142): parasite-type Nen as a curse feeding on aura, the host unaware and tired, Bill refusing to resign, the Hunters’ real mission with Beyond and the three ways off the ship (chapter notes).',
+    },
+    '148:364': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_364',
+      note: 'Chapter 364: Kurapika avoiding a fight for legal reasons, Vincent distracted by what he takes for an attack on Oito, Bill closing in, the drained aura, the restraint and the poison behind his teeth. Added after independent verification (missing beat, the gate now at 360).',
+    },
+    '148:388': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_388',
+      note: 'Chapter 388: the seed in the glass sprouting under Bill’s hands, Kurapika naming him an Enhancer whose ability makes its target grow, the loan through Stealth Dolphin (Yuri) and Bill’s worry about corruption. Added after independent verification (missing beat).',
     },
     '148:412': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_412',

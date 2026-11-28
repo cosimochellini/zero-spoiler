@@ -3829,9 +3829,10 @@ held to: every story below has a row, and every row below has a story.
 
 ## Woody (`woody`, threshold ep 148)
 
-| Entry (en title) | Episode | Fandom page that settles it                       | Note                                                                                                                                             |
-| ---------------- | ------: | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Drained of blood |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_359 | Chapter 359, owner-checked gate (#1142): the body found in the bathroom, the drained blood, the holes Kurapika finds and his question about Nen. |
+| Entry (en title)       | Episode | Fandom page that settles it                       | Note                                                                                                                                                                                                                                |
+| ---------------------- | ------: | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Drained of blood       |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_359 | Chapter 359, owner-checked gate (#1142): the body found in the bathroom, the drained blood, the holes Kurapika finds and his question about Nen.                                                                                    |
+| The queens’ informants |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_360 | Chapter 360, with Woody’s page: the bound guards reveal that the five dead guards served the other queens as informants, and Kurapika’s theory that Woble’s beast killed them. Added after independent verification (missing beat). |
 
 ## Sayird (`sayird`, threshold ep 148)
 
@@ -3848,11 +3849,13 @@ held to: every story below has a row, and every row below has a story.
 
 ## Bill (`bill`, threshold ep 148)
 
-| Entry (en title)   | Episode | Fandom page that settles it                       | Note                                                                                                                                                                                                                                  |
-| ------------------ | ------: | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Parasite-type Nen  |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_360 | Chapter 360, owner-checked gate (#1142): parasite-type Nen as a curse feeding on aura, the host unaware and tired, Bill refusing to resign, the Hunters’ real mission with Beyond and the three ways off the ship (chapter notes).    |
-| Two pronunciations |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_412 | Chapters 401 and 412: Bill in the room and his two hypotheses on the activation (401); the Shimanu correction, the masculine and feminine names, the whisper, and Oito’s two tones since setting sail (412).                          |
-| A trap for Beyond  |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_414 | Chapter 414: negotiation as the realistic option, the pardon, the trap through Moonlight Act, Kurapika’s question, Bill no longer loyal to Beyond, protecting the Queen and Prince, stopping the contest and uniting the Association. |
+| Entry (en title)      | Episode | Fandom page that settles it                       | Note                                                                                                                                                                                                                                                                             |
+| --------------------- | ------: | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Parasite-type Nen     |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_360 | Chapter 360, owner-checked gate (#1142): parasite-type Nen as a curse feeding on aura, the host unaware and tired, Bill refusing to resign, the Hunters’ real mission with Beyond and the three ways off the ship (chapter notes).                                               |
+| Restraining Vincent   |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_364 | Chapter 364: Kurapika avoiding a fight for legal reasons, Vincent distracted by what he takes for an attack on Oito, Bill closing in, the drained aura, the restraint and the poison behind his teeth. Added after independent verification (missing beat, the gate now at 360). |
+| The seed in the glass |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_388 | Chapter 388: the seed in the glass sprouting under Bill’s hands, Kurapika naming him an Enhancer whose ability makes its target grow, the loan through Stealth Dolphin (Yuri) and Bill’s worry about corruption. Added after independent verification (missing beat).            |
+| Two pronunciations    |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_412 | Chapters 401 and 412: Bill in the room and his two hypotheses on the activation (401); the Shimanu correction, the masculine and feminine names, the whisper, and Oito’s two tones since setting sail (412).                                                                     |
+| A trap for Beyond     |     148 | https://hunterxhunter.fandom.com/wiki/Chapter_414 | Chapter 414: negotiation as the realistic option, the pardon, the trap through Moonlight Act, Kurapika’s question, Bill no longer loyal to Beyond, protecting the Queen and Prince, stopping the contest and uniting the Association.                                            |
 
 ## Kurton (`kurton`, threshold ep 148)
 

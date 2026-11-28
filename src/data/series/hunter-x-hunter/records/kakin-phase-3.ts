@@ -12,8 +12,8 @@ export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       revealedAtChapter: 361,
       name: { it: 'Vergei', en: 'Vergei' },
       summary: {
-        it: 'Un Hunter assunto per proteggere Momoze. Sevanchi lo trasferisce al fratello Marayam, e lui le ricorda che il suo contratto è con Momoze.',
-        en: 'A Hunter hired to guard Momoze. Sevanti moves him to her brother Marayam, and he reminds her that his contract is with Momoze.',
+        it: 'Una delle guardie di Momoze. Sevanchi lo trasferisce a Marayam, fratello di Momoze, e lui le ricorda che il suo contratto è con Momoze.',
+        en: 'One of Momoze’s guards. Sevanti moves him to Momoze’s brother Marayam, and he reminds her that his contract is with Momoze.',
       },
       visual: { art: 'vergei', tint: 'violet' },
     },
@@ -64,8 +64,8 @@ export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         en: 'Thirteenth Prince’s guard',
       },
       log: {
-        it: 'Sevanchi trasferisce la maggior parte delle guardie di Momoze al fratello Marayam. Vergei le ricorda che il contratto è con Momoze, ma obbedisce quando Momoze stessa gli dice di non preoccuparsi.',
-        en: 'Sevanti moves most of Momoze’s guards to her brother Marayam. Vergei reminds her that their contract is with Momoze, but complies when Momoze herself tells them not to worry.',
+        it: 'Sevanchi trasferisce la maggior parte delle guardie di Momoze a suo fratello Marayam. Vergei le ricorda che il contratto è con Momoze, ma obbedisce quando Momoze stessa gli dice di non preoccuparsi.',
+        en: 'Sevanti moves most of Momoze’s guards to Momoze’s brother Marayam. Vergei reminds her that their contract is with Momoze, but complies when Momoze herself tells them not to worry.',
       },
       affiliation: [
         {
