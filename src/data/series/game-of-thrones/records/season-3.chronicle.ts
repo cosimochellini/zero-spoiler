@@ -33,6 +33,18 @@ import { inBooks, onScreen } from './chronicle'
  * three cousins' stories open at 22, Oberyn's at 31 and Ellaria's at 32.
  * Mace Tyrell opens on screen only at 32, so the show stories and the book
  * stories before that episode leave him unnamed.
+ *
+ * The Dragonstone cast (#1665) follows. Axell Florent, Alester Florent and
+ * Edric Storm are the books' alone, so their one story each is a book
+ * story, at Davos IV (chapter 180), their gate, ordered at episode 28, their
+ * show gate; each tells from that chapter what Davos II and III (154, 169)
+ * showed of them before their names were said. The returning cast's
+ * stories are in `season-2.chronicle.ts`. A show story sits at the Davos
+ * chapter its episode adapts: Davos II (154) for episode 21, Davos III (169)
+ * for 23 and for Stannis's and Selyse's 25, Davos IV (180) for 26 to 28,
+ * Davos V (198) for the reading lessons of 25, and Davos VI (207) for 30. A
+ * book story sits at the episode that adapts its chapter, or at 25,
+ * Shireen's show gate, when it names her.
  */
 export const season3Chronicles = {
   'missandei': [
@@ -294,6 +306,37 @@ export const season3Chronicles = {
       {
         it: 'Ellaria Sand arriva ad Approdo del Re al fianco del suo amante, il [[oberyn-martell|principe Oberyn]], venuto per le nozze del re al posto del fratello Doran. Di nascita umile e amante di un principe, Ellaria dà a [[tyrion-lannister|Tyrion]] una nuova preoccupazione: dove farla sedere alle nozze di [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]]. Oberyn allude ai gusti di Ellaria. Lui ed Ellaria hanno condiviso molto, dice a Tyrion, ma mai una bella donna bionda, ed Ellaria è curiosa.',
         en: 'Ellaria Sand rides to King’s Landing at the side of her lover, [[oberyn-martell|Prince Oberyn]], who comes for the king’s wedding in his brother Doran’s place. Baseborn and a paramour, she gives [[tyrion-lannister|Tyrion]] a new worry: where to seat her at the wedding of [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]]. Oberyn hints at her tastes. The two of them have shared much, he tells Tyrion, but never a beautiful blonde woman, and Ellaria is curious.',
+      },
+    ),
+  ],
+  // Dragonstone (#1665).
+  'axell-florent': [
+    inBooks(
+      [28, 180],
+      { it: 'La torcia e la minaccia', en: 'The torch and the threat' },
+      {
+        it: 'Axell Florent, zio della regina e castellano di Roccia del Drago, ha arrestato [[davos-seaworth|Davos]] al suo ritorno per aver tramato contro la vita di [[melisandre|Melisandre]], e poi ha gettato nella sua cella il proprio fratello [[alester-florent|Alester]]. Ora porta Davos dal re e si prende la torcia, lasciando Alester al buio. In privato dice a Davos di aver visto nelle fiamme la vittoria di [[stannis-baratheon|Stannis]]: se Davos non lo aiuterà a diventare Primo Cavaliere, lo farà uccidere. Davanti al re, Axell espone il suo piano per attaccare l’isola di un lord che si è piegato a Joffrey. Davos lo definisce una follia, e Stannis congeda Axell, che se ne va furioso.',
+        en: 'Axell Florent, the queen’s uncle and castellan of Dragonstone, arrested [[davos-seaworth|Davos]] on his return for plotting to kill [[melisandre|Melisandre]], and later threw his own brother [[alester-florent|Alester]] into Davos’s cell. Now he takes Davos up to the king, and takes the torch with him, leaving Alester in the dark. In private he tells Davos that he has seen [[stannis-baratheon|Stannis]]’s victory in the flames: if Davos does not help make him Hand, Axell will see him killed. Before the king, Axell lays out his plan to attack the island of a lord who has bent the knee to Joffrey. Davos calls it a folly, and Stannis sends Axell out in a rage.',
+      },
+    ),
+  ],
+  'alester-florent': [
+    inBooks(
+      [28, 180],
+      { it: 'Una lettera a Tywin', en: 'A letter to Tywin' },
+      {
+        it: 'Quando [[davos-seaworth|Davos]] viene portato su dalle segrete, [[axell-florent|Axell Florent]] si prende la torcia e lascia il fratello Alester da solo al buio. Davanti a Davos, re [[stannis-baratheon|Stannis]] proclama che Alester morirà per tradimento. Alester era il suo Primo Cavaliere dopo le Acque Nere. Gettato da Axell nella cella di Davos, gli aveva raccontato la sua colpa: una lettera a [[tywin-lannister|Tywin Lannister]] che offriva la pace. Stannis si sarebbe piegato a Joffrey tenendo Roccia del Drago e Capo Tempesta, i Florent avrebbero riavuto Brightwater e [[shireen-baratheon|Shireen]] avrebbe sposato [[tommen-baratheon|Tommen]]. Alester chiamava follia i discorsi di [[melisandre|Melisandre]] sul drago di pietra. Davos gli aveva risposto che Stannis preferirebbe morire da re piuttosto che piegare il ginocchio.',
+        en: 'When [[davos-seaworth|Davos]] is brought up from the dungeon, [[axell-florent|Axell Florent]] takes the torch and leaves his brother Alester alone in the dark. Before Davos, King [[stannis-baratheon|Stannis]] proclaims that Alester will die for treason. Alester was his Hand after the Blackwater. Thrown into Davos’s cell by Axell, he had told Davos of his crime: a letter to [[tywin-lannister|Tywin Lannister]] offering peace. Stannis would bend the knee to Joffrey and keep Dragonstone and Storm’s End, the Florents would get Brightwater back, and [[shireen-baratheon|Shireen]] would marry [[tommen-baratheon|Tommen]]. Alester called [[melisandre|Melisandre]]’s talk of a stone dragon madness. Davos had answered that Stannis would rather die a king than bend the knee.',
+      },
+    ),
+  ],
+  'edric-storm': [
+    inBooks(
+      [28, 180],
+      { it: 'Tre sanguisughe', en: 'Three leeches' },
+      {
+        it: 'Edric Storm è un figlio bastardo del defunto re [[robert-baratheon|Robert]] e vive a Roccia del Drago. Al ritorno di [[davos-seaworth|Davos]] giocava a mostri e fanciulle nel giardino del castello con [[shireen-baratheon|Shireen]] e il giullare di lei. Il ragazzo, che somiglia a Robert e lo venera, aveva detto a Davos che suo zio [[stannis-baratheon|Stannis]] non avrebbe mai dovuto tagliargli le dita. Ora [[melisandre|Melisandre]] vuole che Edric Storm sia dato al fuoco: nel sangue di un re c’è potere, e lei crede che la sua morte risveglierebbe il drago di pietra. Stannis non vuole sentirne parlare. Getta invece in un braciere tre sanguisughe gonfie del sangue del ragazzo, una alla volta, e per ognuna nomina un falso re: Joffrey, Balon Greyjoy e Robb Stark.',
+        en: 'Edric Storm is a bastard son of the late King [[robert-baratheon|Robert]], and lives on Dragonstone. When [[davos-seaworth|Davos]] came back, he found him playing monsters and maidens in the castle garden with [[shireen-baratheon|Shireen]] and her fool. The boy, who has Robert’s looks and reveres him, told Davos that his uncle [[stannis-baratheon|Stannis]] should never have cut off his fingers. Now [[melisandre|Melisandre]] wants Edric Storm given to the fire: there is power in a king’s blood, and she believes his death would wake the stone dragon. Stannis will not hear of it. Instead he throws three leeches fat with the boy’s blood into a brazier, one at a time, naming a false king for each: Joffrey, Balon Greyjoy and Robb Stark.',
       },
     ),
   ],

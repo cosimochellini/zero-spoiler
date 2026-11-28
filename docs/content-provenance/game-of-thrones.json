@@ -4109,7 +4109,13 @@
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_59",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_61",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_62",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Approdo_del_Re"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Approdo_del_Re",
+      "https://gameofthrones.fandom.com/wiki/Valar_Dohaeris",
+      "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire",
+      "https://gameofthrones.fandom.com/wiki/Second_Sons_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Mhysa",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_36"
     ],
     "unverified": [
       "Show gate 11: Jaime's line \"Stannis is the rightful King\" is quoted on the episode page. Book gate 74: the prologue summary has Selyse say that Renly's army would join Stannis if Renly died. Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire chapter summaries read through the Firecrawl tool.",
@@ -4118,7 +4124,8 @@
       "Drawing (#1471): the sword he pulls burning from the statue of the Mother, which Melisandre names Lightbringer: \"The North Remembers\" (Game of Thrones Wiki, Lightbringer and Stannis pages) and A Clash of Kings, Chapter 10 (Davos I, site 84; A Wiki of Ice and Fire, through Firecrawl). The flames and the sword's shape are drawn by eye; episode and book not viewed.",
       "Crown stage (#1471), books only: a crown of red gold with points like flames, A Clash of Kings, Chapter 31 (Catelyn III, site 105), per A Wiki of Ice and Fire's Red gold page (through Firecrawl). The Game of Thrones Wiki's Crown page says the show's Stannis chose not to wear one; episode 14, the show's parley, only orders the stage. Book not viewed.",
       "Death (#1471, #1238), show only: Brienne executes him in \"Mother's Mercy\" (episode 50); A Wiki of Ice and Fire has him alive in the books. Filed as `deceased` 50 / 344 with the drawing's stage. Not viewed.",
-      "Chronicle (#1485): the book story at site 136 rests on the chapter summaries of Tyrion XIII, Tyrion XIV and Sansa VII on A Wiki of Ice and Fire; none of them states how Stannis himself leaves the field, so the story says only that his men are beaten. Not checked against the book text."
+      "Chronicle (#1485): the book story at site 136 rests on the chapter summaries of Tyrion XIII, Tyrion XIV and Sansa VII on A Wiki of Ice and Fire; none of them states how Stannis himself leaves the field, so the story says only that his men are beaten. Not checked against the book text.",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read."
     ]
   },
   "melisandre": {
@@ -4137,7 +4144,15 @@
       "https://gameofthrones.fandom.com/wiki/Valar_Morghulis",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_10",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_31",
-      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_42"
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_42",
+      "https://gameofthrones.fandom.com/wiki/Valar_Dohaeris",
+      "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
+      "https://gameofthrones.fandom.com/wiki/The_Climb",
+      "https://gameofthrones.fandom.com/wiki/The_Bear_and_the_Maiden_Fair_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Second_Sons_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Mhysa",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_25",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_36"
     ],
     "unverified": [
       "Owner check, show gate 11: \"The North Remembers\" shows her burning the Seven and Cressen's poison, but no quote on the wiki has her name said aloud; a later naming episode would move the gate. Book gate 74: Selyse says Melisandre has seen Renly dead in the flames (prologue summary). Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire chapter summaries read through the Firecrawl tool.",
@@ -4145,7 +4160,9 @@
       "Drawing (#1471): her ruby choker, from A Clash of Kings, Prologue (site 74; A Wiki of Ice and Fire, through Firecrawl: \"a red gold choker containing a ruby\") and the Game of Thrones Wiki (\"a large ruby necklace\", episode 11). Drawn by eye; not viewed.",
       "Shadow stage (#1471): she gives birth to a shadow under Storm's End, \"Garden of Bones\" (episode 14, Melisandre page) and A Clash of Kings, Chapter 42 (Davos II, site 116). Not viewed.",
       "True-age stage (#1471), show only: she takes off the necklace before a mirror in \"The Red Woman\" (episode 51); the books never show it, so 344 orders it. Death, show only: \"The Long Night\" (episode 70), filed `deceased` 70 / 344. Not viewed.",
-      "Redrawn (#1489): the same choker closed round a stand at a throat's height, the band deeper and the ruby an oval with its table facet, so it no longer reads as a ring at tile size. The stand is a display, not in either medium; the ruby's cut is drawn by eye."
+      "Redrawn (#1489): the same choker closed round a stand at a throat's height, the band deeper and the ruby an oval with its table facet, so it no longer reads as a ring at tile size. The stand is a display, not in either medium; the ruby's cut is drawn by eye.",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read.",
+      "Chronicles (#1665): the Italian “il Grande Altro” for the Great Other is assumed, not checked against the Mondadori edition."
     ]
   },
   "davos-seaworth": {
@@ -4190,7 +4207,9 @@
       "Missing stage (#1489, owner ruling: as Benjen's): the pouch drawn shut on a wet rock at the waterline, at the filed `missing` 19 / 132 (\"Blackwater\"; Davos III, site 132, A Wiki of Ice and Fire's chapter page: Davos goes overboard). The books' loss of the pouch, told after this stage, is left to stage 3. Drawn by eye; not viewed.",
       "Stage 3 (#1640). Status: alive at 149, the books' alone (Davos I, Chapter 5: a Lysene galley of Salladhor's picks him off his rock; the show rescues and jails him in the same episode, so 21 only orders it); imprisoned at 21 / 154 (\"Valar Dohaeris\": Stannis sends him to the dungeon after he draws a knife on Melisandre, GOT301; Davos II, Chapter 10: Axell Florent takes him into custody for plotting to kill her); alive at 28 / 180 (\"Second Sons\": Stannis frees him, GOT308; Davos IV, Chapter 36: Axell brings him before Stannis, who makes him Hand). In \"Mhysa\" (30) Stannis sentences him to death and spares him, which changes no field.",
       "Stage 3 (#1640). Role: \"Knight in King Stannis's service\" again at 21, the show's alone (the fleet he commanded burned on the Blackwater; Davos II, 154, which the episode adapts, orders it); \"Hand of King Stannis\" at 180, the books' alone (Davos IV, Chapter 36: Lord of the Rainwood, Admiral of the Narrow Sea and Hand; the Game of Thrones Wiki has the show's Stannis promise him the Handship in GOT208, and its season-3 synopses never call him Hand, so \"Second Sons\", 28, which adapts the chapter, only orders it). Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire's chapter pages in the shared cache.",
-      "Rescue stages (#1648), 21 / 149: the missing stage (19 / 132) ends when a Lysene galley of Salladhor's picks him up. Show: \"Valar Dohaeris\" (episode 21); the Game of Thrones Wiki's show sections never have him lose the finger bones, so the pouch comes back as the first drawing, a show-only stage that chapter 149 orders. Books: in Davos I of A Storm of Swords (chapter 5, site 149; A Wiki of Ice and Fire's chapter synopsis: he reaches for the pouch of finger bones and finds it gone; Game of Thrones Wiki, In the books: he loses it on the Blackwater). With the object gone the books' stage draws the banner of House Seaworth, a ship with an onion on its sail (Ice and Fire Wiki and Game of Thrones Wiki, House Seaworth), episode 21 ordering it. Owner checks: that the show's Davos still has the pouch after episode 21 is not stated by any page read, only not contradicted; his jailing (21 / 154) and release (28 / 180) change no object and are not drawn, as a state of the body keeps the drawing. Neither the episode nor the book was viewed."
+      "Rescue stages (#1648), 21 / 149: the missing stage (19 / 132) ends when a Lysene galley of Salladhor's picks him up. Show: \"Valar Dohaeris\" (episode 21); the Game of Thrones Wiki's show sections never have him lose the finger bones, so the pouch comes back as the first drawing, a show-only stage that chapter 149 orders. Books: in Davos I of A Storm of Swords (chapter 5, site 149; A Wiki of Ice and Fire's chapter synopsis: he reaches for the pouch of finger bones and finds it gone; Game of Thrones Wiki, In the books: he loses it on the Blackwater). With the object gone the books' stage draws the banner of House Seaworth, a ship with an onion on its sail (Ice and Fire Wiki and Game of Thrones Wiki, House Seaworth), episode 21 ordering it. Owner checks: that the show's Davos still has the pouch after episode 21 is not stated by any page read, only not contradicted; his jailing (21 / 154) and release (28 / 180) change no object and are not drawn, as a state of the body keeps the drawing. Neither the episode nor the book was viewed.",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read.",
+      "Chronicles (#1665): the Italian “il Grande Altro” for the Great Other and “le lance del re dei tritoni” for the spears of the merling king are assumed, not checked against the Mondadori edition."
     ]
   },
   "cressen": {
@@ -4240,11 +4259,14 @@
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Prologue",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_10",
       "https://iceandfire.fandom.com/wiki/Template:A_Clash_of_Kings",
-      "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco"
+      "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
+      "https://gameofthrones.fandom.com/wiki/Valar_Dohaeris",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_10"
     ],
     "unverified": [
       "Show gate 12: Davos reports recruiting Salladhor to Stannis (\"The Night Lands\", Matthos page). Book gate 84 (Davos I): Davos meets him at an inn; owner check: the prologue (74) names him only in the narration of the feast. Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire chapter summaries read through the Firecrawl tool.",
-      "Drawing (#1471): one of his thirty ships, a war galley under sail (\"The Night Lands\", Salladhor page; his flagship Valyrian is a great war galley in the books). Hull, oars and sail drawn by eye; not viewed."
+      "Drawing (#1471): one of his thirty ships, a war galley under sail (\"The Night Lands\", Salladhor page; his flagship Valyrian is a great war galley in the books). Hull, oars and sail drawn by eye; not viewed.",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read."
     ]
   },
   "selyse-baratheon": {
@@ -4268,7 +4290,8 @@
       "Drawing (#1471): the glass jars that keep her stillborn sons, \"Kissed by Fire\" (episode 25, Selyse page), the show's alone; drawn by eye, episode not viewed. Tint changed from wine to azure: the accent is not red.",
       "Crown stage (#1471), books only: her crown matches Stannis's, red gold with flame points, A Dance with Dragons, Chapter 44 (Jon IX, site 316), per A Wiki of Ice and Fire's Red gold page. Episode 41, the show's Selyse at Castle Black, only orders it. Book not viewed.",
       "Death (#1471), show only: she hangs herself in \"Mother's Mercy\" (episode 50); filed `deceased` 50 / 344. Not viewed.",
-      "Owner check, show gate 25 (#1628): the \"Kissed by Fire\" synopsis and her page tell the visit in narration (\"Queen Selyse\", Stannis's wife); no quoted line says her name. Episode not viewed."
+      "Owner check, show gate 25 (#1628): the \"Kissed by Fire\" synopsis and her page tell the visit in narration (\"Queen Selyse\", Stannis's wife); no quoted line says her name. Episode not viewed.",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read."
     ]
   },
   "shireen-baratheon": {
@@ -4279,12 +4302,15 @@
       "https://iceandfire.fandom.com/wiki/Prologue_-_A_Clash_of_Kings",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Prologue",
       "https://iceandfire.fandom.com/wiki/Template:A_Clash_of_Kings",
-      "https://it.wikipedia.org/wiki/Casa_Baratheon#Shireen_Baratheon"
+      "https://it.wikipedia.org/wiki/Casa_Baratheon#Shireen_Baratheon",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_10"
     ],
     "unverified": [
       "Book gate 74: Pylos tells Cressen that Princess Shireen wants to see the white raven (prologue summary). Show gate 25 (\"Kissed by Fire\"), her first appearance; the naming line is not confirmed. Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire chapter summaries read through the Firecrawl tool.",
       "Drawing (#1471): the book about Aegon the Conqueror she brings Davos and teaches him to read from, \"Kissed by Fire\" (episode 25, Shireen page). Drawn by eye; not viewed. Death, show only: burned in \"The Dance of Dragons\" (episode 49); filed `deceased` 49 / 344.",
-      "Owner check, show gate 25 (#1628): in \"Kissed by Fire\" no quoted line says her name; Davos speaks of \"your father\". Episode not viewed."
+      "Owner check, show gate 25 (#1628): in \"Kissed by Fire\" no quoted line says her name; Davos speaks of \"your father\". Episode not viewed.",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read.",
+      "Chronicles (#1665): the Italian “mostri e fanciulle” for monsters and maidens is assumed, not checked against the Mondadori edition."
     ]
   },
   "brienne-of-tarth": {
@@ -6362,7 +6388,8 @@
       "Show: first seen at his burning in \"The Lion and the Rose\" (episode 32), named in the episode synopsis and credits only. Owner check: if the show says his name there, the record becomes both media's at 32, dead in the show from its gate. The show has none of the three Dragonstone newcomers in season 3; \"Second Sons\" (episode 28), which adapts Davos IV, only orders the record.",
       "Selyse's uncle in the books (Ice and Fire Wiki: Stannis is the husband of his niece; the show makes him her brother). Role \"Castellan of Dragonstone\" (Ice and Fire Wiki; Italian Game of Thrones Wiki, \"castellano di Roccia del Drago\").",
       "Italian: \"Axell Florent\" (the Italian Game of Thrones Wiki), not checked against the Mondadori edition.",
-      "Drawing (#1648): the torch Axell takes with him from the cells when he brings Davos before the king, leaving his brother Alester in the dark, A Storm of Swords Davos IV (chapter 36, site 180; A Wiki of Ice and Fire's chapter synopsis: he takes the torch and leaves Alester in the dark); the same chapter has him say he has seen Stannis's victory in the flames. The torch's haft, wrapped head and flame are drawn by eye; the book was not viewed. Owner check: the torch is his gate chapter's own object but a plain one; A Wiki of Ice and Fire also gives him a dagger (Davos IV) and russet and fox fur (A Clash of Kings prologue). Tint red to orange: nothing of his is red, and the record is the books' (#851). He lives through everything filed, so there is no stage; the show's Axell burned in episode 32 is not this record's (it is the books' alone)."
+      "Drawing (#1648): the torch Axell takes with him from the cells when he brings Davos before the king, leaving his brother Alester in the dark, A Storm of Swords Davos IV (chapter 36, site 180; A Wiki of Ice and Fire's chapter synopsis: he takes the torch and leaves Alester in the dark); the same chapter has him say he has seen Stannis's victory in the flames. The torch's haft, wrapped head and flame are drawn by eye; the book was not viewed. Owner check: the torch is his gate chapter's own object but a plain one; A Wiki of Ice and Fire also gives him a dagger (Davos IV) and russet and fox fur (A Clash of Kings prologue). Tint red to orange: nothing of his is red, and the record is the books' (#851). He lives through everything filed, so there is no stage; the show's Axell burned in episode 32 is not this record's (it is the books' alone).",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read."
     ]
   },
   "alester-florent": {
@@ -6384,7 +6411,9 @@
       "Role \"Former Hand of King Stannis\": Davos IV gives the Handship to Davos in the chapter that opens him.",
       "Italian: \"Alester Florent\" (Italian Wikipedia, Salladhor Saan's section; the Italian Game of Thrones Wiki), not checked against the Mondadori edition.",
       "Drawing (#1648): the banner of House Florent, the fox's head poking its snout through a circle of flowers (A Wiki of Ice and Fire, Alester Florent: a red-gold fox poking its snout through lapis lazuli flowers on his breastplate, A Clash of Kings Davos II; Florent banners at Bitterbridge and before King's Landing). The books' arms, as the record is the books' alone (the show's Florent sigil is a full fox couchant with no flowers, Game of Thrones Wiki, House Florent). Nothing in Davos III or IV is his own object; his letter to Tywin was weighed and left out, since Matthos's and Catelyn's drawings are letters. The fox is drawn full face with no face, the snout as its chin through the circle; drawn by eye, not viewed.",
-      "Death stage and status (#1648), books only, 41 / 281: Davos remembers that Melisandre burned him alive for a fair wind when Stannis sailed for the Wall, A Dance with Dragons Davos I (chapter 9, site 281; A Wiki of Ice and Fire, Alester Florent, through Firecrawl). A Feast for Crows reports him sacrificed in its appendix only, which is no chapter. Unverified: whether an earlier chapter of A Dance with Dragons (Jon I or II) already tells it was not checked, so 281 is the safe later pin. Episode 41, when the show's Stannis is at the Wall, only orders it. The banner lies flat behind its fallen staff; how he died is not drawn."
+      "Death stage and status (#1648), books only, 41 / 281: Davos remembers that Melisandre burned him alive for a fair wind when Stannis sailed for the Wall, A Dance with Dragons Davos I (chapter 9, site 281; A Wiki of Ice and Fire, Alester Florent, through Firecrawl). A Feast for Crows reports him sacrificed in its appendix only, which is no chapter. Unverified: whether an earlier chapter of A Dance with Dragons (Jon I or II) already tells it was not checked, so 281 is the safe later pin. Episode 41, when the show's Stannis is at the Wall, only orders it. The banner lies flat behind its fallen staff; how he died is not drawn.",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read.",
+      "Chronicles (#1665): “Brightwater”, the keep Alester’s letter asks back for the Florents, is kept as in English in Italian, not checked against the Mondadori edition."
     ]
   },
   "edric-storm": {
@@ -6403,7 +6432,9 @@
       "Show: the Game of Thrones Wiki's \"Second Sons\" page says the show gives Edric's part (the bastard brought to Dragonstone, the leeches) to Gendry. The show has none of the three Dragonstone newcomers in season 3; \"Second Sons\" (episode 28), which adapts Davos IV, only orders the record.",
       "Italian: \"Edric Storm\" (Italian Wikipedia, Melisandre's section; the Italian Game of Thrones Wiki), not checked against the Mondadori edition.",
       "Drawing (#1648): the three leeches fat with his blood, which Stannis tosses into a brazier one at a time naming Joffrey, Balon and Robb, A Storm of Swords Davos IV (chapter 36, site 180, his gate; A Wiki of Ice and Fire's chapter synopsis and Edric Storm page). The leeches lie by the brazier. The vessel they are brought in is not in the synopsis, so none is drawn; the brazier's legs, coals and flames, and the leeches' rings, are drawn by eye; not viewed. He lives through everything filed (Davos sends him to Lys in Davos V, site 198, which changes no object), so there is no stage.",
-      "Drawing (#1667): the leeches are drawn larger, tapering and curled with a sucker at the head end, and the brazier smaller behind them, because the earlier leeches read as loaves at 56 px. Drawn by eye."
+      "Drawing (#1667): the leeches are drawn larger, tapering and curled with a sucker at the head end, and the brazier smaller behind them, because the earlier leeches read as loaves at 56 px. Drawn by eye.",
+      "Chronicles (#1665): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 5, 10, 25 and 36; the chapters’ own text was not read.",
+      "Chronicles (#1665): the Italian “mostri e fanciulle” for monsters and maidens is assumed, not checked against the Mondadori edition."
     ]
   },
   "myranda": {

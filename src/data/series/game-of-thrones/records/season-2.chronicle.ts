@@ -387,6 +387,54 @@ export const season2Chronicles = {
         en: 'Half of Stannis’s fleet burns in the wildfire. His men land anyway and attack the King’s Gate, until a sortie led by [[tyrion-lannister|Tyrion]] throws them back. Later Tyrion sees a great battle on the south bank, where Stannis’s men are. At dawn [[dontos-hollard|Dontos]] brings [[sansa-stark|Sansa]] the news: the battle is over, and the city has been saved by Lord [[tywin-lannister|Tywin]] and the Tyrells. Some say the vanguard was led by [[renly-baratheon|Renly]]’s ghost.',
       },
     ),
+    onScreen(
+      [21, 154],
+      { it: 'Solo con la sacerdotessa', en: 'Alone with the priestess' },
+      {
+        it: 'Dopo le Acque Nere Stannis si chiude a Roccia del Drago e non lascia avvicinare nessuno tranne [[melisandre|Melisandre]]. [[davos-seaworth|Davos]] torna e lo trova abbattuto, solo con lei nella sala della Tavola dipinta. Davos chiama Melisandre sua nemica, la condanna per i roghi di uomini vivi e dice che sta portando Stannis fuori strada. Lei risponde che è stato Davos a convincere Stannis a tenerla lontana dalla battaglia, e che gli uomini bruciati laggiù, suo figlio compreso, pesano su di lui. Davos le punta contro un coltello e le guardie lo bloccano. Stannis lo fa gettare in cella.',
+        en: 'After the Blackwater, Stannis shuts himself away on Dragonstone and lets no one near him but [[melisandre|Melisandre]]. [[davos-seaworth|Davos]] comes back and finds him despondent, alone with her in the chamber of the Painted Table. Davos calls Melisandre his enemy, condemns her for burning men alive and says she is leading Stannis astray. She answers that it was Davos who urged Stannis to keep her from the battle, and that the men who burned there, his son among them, are on him. Davos draws a knife on her, and the guards seize him. Stannis has him thrown in the dungeon.',
+      },
+    ),
+    onScreen(
+      [23, 169],
+      { it: 'Un altro figlio', en: 'Another son' },
+      {
+        it: '[[melisandre|Melisandre]] sta per lasciare Roccia del Drago in barca, e Stannis non vuole che parta. Teme che i suoi nemici lo credano sconfitto e ridano di lui, come rideva [[renly-baratheon|Renly]], e ora perfino lei lo abbandona. Melisandre gli assicura di crederlo ancora il principe promesso, ma deve andare a prendere qualcosa di essenziale per la sua causa. Stannis dice che vuole lei, e vuole morti [[joffrey-baratheon|Joffrey]] e [[robb-stark|Robb]], e le chiede di dargli un altro figlio come l’ombra. Lei rifiuta: un’altra ombra gli toglierebbe troppo del fuoco della vita, e potrebbe ucciderlo. Ciò che cerca è più potente, ma richiede il sangue di un re. E ci sono altri, gli fa notare, che hanno il suo sangue nelle vene.',
+        en: '[[melisandre|Melisandre]] is about to leave Dragonstone by boat, and Stannis does not want her to go. He fears his enemies think him beaten and laugh at him, as [[renly-baratheon|Renly]] did, and now even she is leaving him. She assures him she still believes he is the prince that was promised, but she must go and find something vital to his cause. Stannis says he wants her, and wants [[joffrey-baratheon|Joffrey]] and [[robb-stark|Robb]] dead, and asks her to give him another son like the shadow. She refuses: another would drain too much of his life’s fire, and could kill him. What she seeks is more powerful, but it needs a king’s blood. And there are others, she points out, with his blood in their veins.',
+      },
+    ),
+    onScreen(
+      [25, 169],
+      { it: 'La moglie e la figlia', en: 'His wife and daughter' },
+      {
+        it: 'Partita [[melisandre|Melisandre]], Stannis va dalla moglie [[selyse-baratheon|Selyse]] per la prima volta dopo la battaglia. Lei prega davanti a un fuoco e gli dice di non disperare. Stannis comincia a confessarle di aver tradito i voti con Melisandre, ma Selyse sa già tutto: gliel’ha detto Melisandre, e nulla di ciò che si fa per il Signore della Luce è peccato. Selyse piange sui loro tre figli nati morti, che tiene in vasi di vetro, e dice di non avergli dato nulla. Stannis risponde che non è vero, e vuole vedere la figlia, anche se Selyse la chiama una distrazione. A [[shireen-baratheon|Shireen]] dice di aver perso la battaglia. Quando lei chiede di Davos, le risponde che è un traditore chiuso in cella, e che deve dimenticarlo.',
+        en: 'With [[melisandre|Melisandre]] gone, Stannis visits his wife [[selyse-baratheon|Selyse]] for the first time since the battle. She is praying over a fire, and tells him not to despair. He begins to confess that he broke his vows with Melisandre, but Selyse already knows: Melisandre told her, and nothing done for the Lord of Light is a sin. Selyse weeps over their three stillborn sons, which she keeps in glass jars, and says she has given him nothing. Stannis says that is not true, and insists on seeing their daughter, though Selyse calls her a distraction. He tells [[shireen-baratheon|Shireen]] that he lost the battle. When she asks after Davos, he says the knight is a traitor in the dungeon and she should put him out of her mind.',
+      },
+    ),
+    onScreen(
+      [28, 180],
+      { it: 'Tre usurpatori', en: 'Three usurpers' },
+      {
+        it: '[[melisandre|Melisandre]] torna a Roccia del Drago con [[gendry|Gendry]], bastardo del defunto re Robert. Stannis non capisce perché lei faccia nutrire, lavare e vestire un ragazzo che vogliono sacrificare: così resta tranquillo, spiega lei, come un agnello che non deve vedere il coltello. Poi Stannis va da [[davos-seaworth|Davos]] in cella e gli parla del sacrificio. Davos protesta che il ragazzo non gli ha mai fatto alcun torto. Stannis risponde che la sua morte salverà il regno dall’oscurità, e di aver visto una grande battaglia nella neve. Libera Davos, che promette di non alzare mai più la mano contro Melisandre. Insieme trovano Gendry legato a un letto, con le sanguisughe addosso. Su indicazione di Melisandre, Stannis le getta nel fuoco e nomina tre usurpatori: Robb Stark, Balon Greyjoy e Joffrey.',
+        en: '[[melisandre|Melisandre]] comes back to Dragonstone with [[gendry|Gendry]], the late King Robert’s bastard. Stannis cannot see why she has a boy they mean to sacrifice fed, bathed and dressed: it keeps him calm, she explains, like a lamb that must not see the knife. Then Stannis visits [[davos-seaworth|Davos]] in his cell and tells him of the sacrifice. Davos protests that the boy has never done him any wrong. Stannis answers that his death will save the realm from the darkness, and that he has seen a great battle in the snow. He frees Davos on his promise never again to raise a hand against Melisandre. Together they find Gendry tied to a bed, with leeches on him. At Melisandre’s direction Stannis throws them into the fire, naming three usurpers: Robb Stark, Balon Greyjoy and Joffrey.',
+      },
+    ),
+    onScreen(
+      [30, 207],
+      { it: 'La lettera dalla Barriera', en: 'The letter from the Wall' },
+      {
+        it: '[[robb-stark|Robb Stark]] è stato ucciso alle Torri Gemelle, e [[melisandre|Melisandre]] convince Stannis che sono state le sanguisughe. Ora vuole bruciare [[gendry|Gendry]], e Stannis acconsente nonostante le proteste di [[davos-seaworth|Davos]]. Davos libera il ragazzo. Furioso, Stannis lo condanna a morte, ma Davos gli mostra una lettera dei Guardiani della notte che chiede aiuto: rispondere è il dovere del re, e per radunare uomini avrà bisogno di lui. Melisandre brucia la lettera e gli dà ragione: la guerra dei cinque re non conta, la vera guerra è al Nord, e Davos ha una parte da svolgere. Stannis ride del senso dell’umorismo del Signore della Luce.',
+        en: '[[robb-stark|Robb Stark]] has been killed at the Twins, and [[melisandre|Melisandre]] convinces Stannis that the leeches did it. Now she means to burn [[gendry|Gendry]], and Stannis agrees, over [[davos-seaworth|Davos]]’s protests. Davos sets the boy free. Furious, Stannis sentences him to death, but Davos shows him a letter from the Night’s Watch asking for help: answering it is the king’s duty, and he will need Davos to rally men. Melisandre burns the letter and agrees with him: the war of the five kings does not matter, the true war is in the North, and Davos has a part to play in it. Stannis laughs at the Lord of Light’s sense of humor.',
+      },
+    ),
+    inBooks(
+      [28, 180],
+      { it: 'Il nuovo Primo Cavaliere', en: 'The new Hand' },
+      {
+        it: '[[axell-florent|Axell Florent]] porta [[davos-seaworth|Davos]] su dalle segrete, e davanti a lui Stannis proclama che [[alester-florent|Alester Florent]], il Primo Cavaliere che aveva nominato dopo le Acque Nere, morirà per tradimento. Fa esporre ad Axell il piano per attaccare l’isola di un lord che si è piegato a Joffrey. Davos lo definisce una follia, e Stannis congeda Axell, furioso. Poi nomina Davos lord, ammiraglio del Mare Stretto e suo Primo Cavaliere. [[melisandre|Melisandre]] parla della grande battaglia contro il freddo e la notte senza fine, e Stannis ha visto nelle fiamme uomini in nero su una collina innevata. Lei gli chiede di bruciare [[edric-storm|Edric Storm]] per il potere nel sangue di un re. Stannis rifiuta, e getta in un braciere tre sanguisughe piene del sangue del ragazzo, nominando Joffrey, Balon Greyjoy e Robb Stark.',
+        en: '[[axell-florent|Axell Florent]] brings [[davos-seaworth|Davos]] up from the dungeon, and before him Stannis proclaims that [[alester-florent|Alester Florent]], the Hand he named after the Blackwater, will die for treason. He has Axell lay out his plan to attack the island of a lord who has bent the knee to Joffrey. Davos calls it a folly, and Stannis sends the angry Axell out. Then he makes Davos a lord, admiral of the narrow sea and his Hand. [[melisandre|Melisandre]] speaks of the great battle against the cold and the night that never ends, and Stannis has seen men in black on a snowy hill in the flames. She asks him to burn [[edric-storm|Edric Storm]] for the power in a king’s blood. Stannis refuses, and throws three leeches full of the boy’s blood into a brazier, naming Joffrey, Balon Greyjoy and Robb Stark.',
+      },
+    ),
   ],
   'melisandre': [
     inBooks(
@@ -451,6 +499,73 @@ export const season2Chronicles = {
       {
         it: 'Melisandre divide il padiglione di [[stannis-baratheon|Stannis]], ed è l’unica che riesce a calmarlo quando ha gli incubi. Di notte [[davos-seaworth|Davos]] la porta in barca sotto Capo Tempesta. Davos le chiede se è buona o malvagia, e lei risponde che è buona, una paladina della luce e della vita. Lui la chiama bugiarda: ha ucciso [[cressen|Cressen]] e [[renly-baratheon|Renly]]. Lei dice che Cressen si è avvelenato da solo, e che le mura del castello sono protette da incantesimi che nessuna ombra può superare da fuori. In una caverna sotto le mura si spoglia, ormai incinta, e partorisce un’ombra che scivola tra le sbarre di una saracinesca.',
         en: 'Melisandre shares [[stannis-baratheon|Stannis]]’s pavilion, and she alone can soothe him when he has nightmares. At night [[davos-seaworth|Davos]] takes her by boat beneath Storm’s End. Davos asks whether she is good or evil, and she answers that she is good, a champion of light and life. He calls her a liar: she killed [[cressen|Cressen]] and [[renly-baratheon|Renly]]. She says Cressen poisoned himself, and that the castle walls are woven with spells no shadow can pass from outside. In a cavern beneath the walls she disrobes, now with child, and gives birth to a shadow that slips between the bars of a portcullis.',
+      },
+    ),
+    onScreen(
+      [21, 154],
+      { it: 'La colpa di Davos', en: 'On Davos’s head' },
+      {
+        it: 'Dopo le Acque Nere Melisandre fa bruciare vivo chiunque parli contro di lei, e [[stannis-baratheon|Stannis]] non lascia avvicinare nessun altro. [[davos-seaworth|Davos]] torna a Roccia del Drago e li trova soli nella sala della Tavola dipinta. La chiama sua nemica, la condanna per i sacrifici umani e dice che sta portando Stannis fuori strada. Melisandre gli ricorda che è stato lui a convincere Stannis a tenerla lontana dalla battaglia, e lascia intendere che le migliaia di uomini bruciati, suo figlio compreso, sono morti per questo. Davos le punta contro un coltello e le guardie lo bloccano. Stannis lo fa gettare in cella.',
+        en: 'Since the Blackwater, Melisandre has had anyone who speaks against her burned alive, and [[stannis-baratheon|Stannis]] lets no one else near him. [[davos-seaworth|Davos]] comes back to Dragonstone and finds them alone in the chamber of the Painted Table. He calls her his enemy, condemns her human sacrifices and says she is leading Stannis astray. Melisandre reminds him that it was he who urged Stannis to keep her from the battle, and implies that the thousands who burned, his son among them, died for it. Davos draws a knife on her, and the guards seize him. Stannis has him thrown in the dungeon.',
+      },
+    ),
+    onScreen(
+      [23, 169],
+      { it: 'Il sangue di un re', en: 'A king’s blood' },
+      {
+        it: 'Melisandre sta per lasciare Roccia del Drago in barca, e [[stannis-baratheon|Stannis]] vuole che resti. Lei gli assicura di crederlo ancora il principe promesso, ma deve andare a prendere qualcosa di essenziale per la sua causa. Stannis le chiede di dargli un altro figlio come l’ombra che ha ucciso [[renly-baratheon|Renly]]. Melisandre rifiuta: crearne una consuma il fuoco della vita di un uomo, e un’altra potrebbe ucciderlo. Ciò che cerca è ancora più potente, e richiede il sangue di un re. Non può usare Stannis stesso, ma ci sono altri che hanno il suo sangue nelle vene.',
+        en: 'Melisandre is about to leave Dragonstone by boat, and [[stannis-baratheon|Stannis]] wants her to stay. She assures him she still believes he is the prince that was promised, but she must go and find something vital to his cause. He asks her to give him another son like the shadow that killed [[renly-baratheon|Renly]]. She refuses: making one drains the fire of a man’s life, and another could kill him. What she seeks is more powerful still, and it needs a king’s blood. She cannot use Stannis himself, but there are others with his blood in their veins.',
+      },
+    ),
+    onScreen(
+      [26, 180],
+      { it: 'Due sacchi d’oro', en: 'Two bags of gold' },
+      {
+        it: 'Melisandre arriva al rifugio della Fratellanza senza vessilli, nelle Terre dei Fiumi, con alcuni uomini di [[stannis-baratheon|Stannis]]. In alto valyriano chiede a [[thoros-of-myr|Thoros]] che ne è stato della sua missione di convertire il defunto re Robert, e lui risponde senza giri di parole che ha fallito. Melisandre resta sconvolta nello scoprire che le sue preghiere hanno riportato in vita [[beric-dondarrion|Beric Dondarrion]] sei volte: Thoros non dovrebbe avere un simile potere. Beric le dice che dall’altra parte c’è solo oscurità. Lei dice che la Fratellanza ha qualcuno di cui il Signore della Luce ha bisogno, e paga due pesanti sacchi d’oro per [[gendry|Gendry]]. Mentre se ne va, [[arya-stark|Arya]] le dà della strega. Melisandre vede nei suoi occhi molti altri occhi che Arya chiuderà per sempre, e le dice che si rivedranno.',
+        en: 'Melisandre comes to the hideout of the Brotherhood Without Banners in the Riverlands with some of [[stannis-baratheon|Stannis]]’s men. In High Valyrian she asks [[thoros-of-myr|Thoros]] what became of his mission to convert the late King Robert, and he bluntly says he failed. She is shocked to learn that his prayers have brought [[beric-dondarrion|Beric Dondarrion]] back from death six times: Thoros should not have that kind of power. Beric tells her there is only darkness on the other side. She says the Brotherhood has someone the Lord of Light needs, and pays two heavy bags of gold for [[gendry|Gendry]]. As she leaves, [[arya-stark|Arya]] calls her a witch. Melisandre sees in her eyes many other eyes that Arya will shut forever, and tells her they will meet again.',
+      },
+    ),
+    onScreen(
+      [27, 180],
+      { it: 'Davanti alla Fortezza Rossa', en: 'Past the Red Keep' },
+      {
+        it: 'Melisandre riporta [[gendry|Gendry]] per mare attraverso la Baia delle Acque Nere. Guardando i relitti della flotta di [[stannis-baratheon|Stannis]], dice che con lei presente la battaglia sarebbe potuta andare diversamente. Racconta a Gendry di essere nata schiava, e si stupisce che lui non sappia chi era suo padre. Mentre passano davanti alla Fortezza Rossa glielo rivela: è un figlio bastardo del defunto re Robert, ed è per questo che la Guardia cittadina gli dava la caccia.',
+        en: 'Melisandre sails with [[gendry|Gendry]] across Blackwater Bay. Looking at the wrecks of [[stannis-baratheon|Stannis]]’s fleet, she says her presence might have turned the battle. She tells Gendry she was born a slave, and is surprised that he does not know who his father was. As they pass the Red Keep she tells him: he is a bastard son of the late King Robert, and that is why the City Watch hunted him.',
+      },
+    ),
+    onScreen(
+      [28, 180],
+      { it: 'Un agnello e le sanguisughe', en: 'A lamb and the leeches' },
+      {
+        it: 'Melisandre porta [[gendry|Gendry]] a Roccia del Drago. [[stannis-baratheon|Stannis]] non capisce perché lei faccia nutrire, lavare e vestire un ragazzo che vogliono sacrificare, e lei spiega: un agnello che non vede il coltello si sacrifica più facilmente. Sistema Gendry in una stanza sfarzosa e lo seduce, poi lo lega al letto e gli mette addosso delle sanguisughe. Quando Stannis entra con [[davos-seaworth|Davos]], dice che Davos voleva una prova del potere nel sangue di un re. Toglie le sanguisughe e accende un braciere, e su sua indicazione Stannis le getta nel fuoco nominando tre usurpatori: Robb Stark, Balon Greyjoy e Joffrey.',
+        en: 'Melisandre brings [[gendry|Gendry]] to Dragonstone. [[stannis-baratheon|Stannis]] cannot see why she has a boy they mean to sacrifice fed, bathed and dressed, and she explains: a lamb that does not see the knife is easier to sacrifice. She puts Gendry in a lavish chamber and seduces him, then ties him to the bed and puts leeches on him. When Stannis comes in with [[davos-seaworth|Davos]], she says Davos wanted proof of the power in a king’s blood. She takes off the leeches and lights a brazier, and at her direction Stannis throws them into the fire, naming three usurpers: Robb Stark, Balon Greyjoy and Joffrey.',
+      },
+    ),
+    onScreen(
+      [30, 207],
+      { it: 'La vera guerra', en: 'The true war' },
+      {
+        it: 'Dopo che [[robb-stark|Robb Stark]] è stato ucciso alle Torri Gemelle, Melisandre convince [[stannis-baratheon|Stannis]] che sono state le sanguisughe, e si prepara a bruciare [[gendry|Gendry]]. Ma [[davos-seaworth|Davos]] libera il ragazzo. Stannis condanna Davos a morte, e Davos tira fuori una lettera dei Guardiani della notte che chiede aiuto. Melisandre la brucia e gli dà ragione: la guerra dei cinque re non conta nulla, la vera guerra è al Nord, e la morte marcia verso la Barriera. Poi dice a Stannis che Davos non deve morire, perché ha una parte da svolgere in ciò che verrà.',
+        en: 'After [[robb-stark|Robb Stark]] is killed at the Twins, Melisandre convinces [[stannis-baratheon|Stannis]] that the leeches did it, and prepares to burn [[gendry|Gendry]]. But [[davos-seaworth|Davos]] sets the boy free. Stannis sentences Davos to death, and Davos brings out a letter from the Night’s Watch asking for help. Melisandre burns it and agrees with him: the war of the five kings is nothing, the true war is in the North, and death is marching on the Wall. Then she tells Stannis that Davos must not die, because he has a part to play in what is coming.',
+      },
+    ),
+    inBooks(
+      [23, 169],
+      { it: 'Fuoco e ghiaccio', en: 'Fire and ice' },
+      {
+        it: 'Melisandre va a trovare [[davos-seaworth|Davos]] nella sua cella sotto Roccia del Drago. Il suo scopo, dice, è tenere a bada l’oscurità. Quando lui le chiede dell’ombra che ha partorito, risponde che [[stannis-baratheon|Stannis]] ora è troppo debole: se gli togliesse altra vita, morirebbe. Gli dei sono solo due, R’hllor e il Grande Altro, il cui nome non si può pronunciare: fuoco e ghiaccio, bene e male, in guerra per sempre. Nelle fiamme ha visto che Davos voleva ucciderla, e lui lo ammette, accusandola della morte dei suoi figli. Melisandre gli parla della profezia di Azor Ahai, che rinascerà tra il fumo e il sale per risvegliare draghi dalla pietra, e lei crede che sia Stannis. Andandosene, dice a Davos che ha già servito il Signore della Luce e lo servirà di nuovo.',
+        en: 'Melisandre visits [[davos-seaworth|Davos]] in his cell beneath Dragonstone. Her purpose, she says, is to keep the darkness at bay. When he asks about the shadow she gave birth to, she answers that [[stannis-baratheon|Stannis]] is too weak now: if she drew more life from him, he would die. There are only two gods, R’hllor and the Great Other, whose name may not be spoken: fire and ice, good and evil, at war forever. She saw in her flames that Davos meant to murder her, and he admits it, blaming her for the deaths of his sons. She tells him of the prophecy of Azor Ahai, reborn amid smoke and salt to wake dragons out of stone, and she believes Stannis is he. Leaving, she tells Davos that he has served the Lord of Light once and will again.',
+      },
+    ),
+    inBooks(
+      [28, 180],
+      {
+        it: 'Il potere nel sangue di un re',
+        en: 'The power in a king’s blood',
+      },
+      {
+        it: 'Melisandre entra mentre [[stannis-baratheon|Stannis]] nomina [[davos-seaworth|Davos]] suo Primo Cavaliere. La battaglia che li aspetta, dice, è la grande battaglia: presto verranno il freddo e la notte senza fine. Westeros deve unirsi sotto Stannis contro colui il cui nome non si può pronunciare. Stannis ha in mano tre sanguisughe gonfie del sangue di [[edric-storm|Edric Storm]]. Melisandre gli dice che quel modo funzionerà e insieme non funzionerà: è meglio dare il ragazzo al fuoco, perché nel sangue di un re c’è potere, e la sua morte risveglierebbe il drago di pietra. Una vita per salvarne migliaia. Stannis non vuole sentirne parlare, e getta le sanguisughe in un braciere una alla volta, nominando Joffrey, Balon Greyjoy e Robb Stark.',
+        en: 'Melisandre comes in as [[stannis-baratheon|Stannis]] names [[davos-seaworth|Davos]] his Hand. The battle ahead, she says, is the great one: soon comes the cold, and the night that never ends. Westeros must unite under Stannis against the one whose name may not be spoken. Stannis holds three leeches fat with the blood of [[edric-storm|Edric Storm]]. Melisandre tells him this way both will and will not work: the better way is to give the boy to the fire, for there is power in a king’s blood, and his death would wake the stone dragon. One life to save thousands. Stannis will not hear of it, and throws the leeches into a brazier one at a time, naming Joffrey, Balon Greyjoy and Robb Stark.',
       },
     ),
   ],
@@ -535,6 +650,73 @@ export const season2Chronicles = {
         en: 'Davos’s Black Betha is in the second line, on the right wing, when [[stannis-baratheon|Stannis]]’s fleet enters Blackwater Bay. Davos disapproves of the headlong attack of Ser Imry Florent, who commands it. He sees the chain between the two towers at the river’s mouth, but it is not raised. The two kings’ fleets fight in the river until a ship rams a barge full of wildfire. The explosion destroys the Black Betha and kills his son [[matthos-seaworth|Matthos]], and Davos goes into the water. As the wrecks drift toward the bay, the chain rises and closes the river.',
       },
     ),
+    onScreen(
+      [21, 154],
+      {
+        it: 'Un coltello per la sacerdotessa',
+        en: 'A knife for the priestess',
+      },
+      {
+        it: '[[salladhor-saan|Salladhor Saan]] ripesca Davos dal mare dopo le Acque Nere. Davos piange il figlio [[matthos-seaworth|Matthos]], e inorridisce quando scopre che [[melisandre|Melisandre]] fa bruciare vivo chiunque parli contro di lei. Convince Salladhor a portarlo a Roccia del Drago. Lì trova [[stannis-baratheon|Stannis]] abbattuto, solo con lei nella sala della Tavola dipinta. Davos la chiama sua nemica e la condanna per i sacrifici. Lei risponde che è stato lui a convincere Stannis a tenerla lontana dalla battaglia, e che gli uomini bruciati, suo figlio compreso, pesano su di lui. Davos le punta contro un coltello e le guardie lo bloccano. Stannis lo fa gettare in cella, mentre Davos grida che lei li porterà tutti alla rovina.',
+        en: '[[salladhor-saan|Salladhor Saan]] pulls Davos from the sea after the Blackwater. Grieving for his son [[matthos-seaworth|Matthos]], Davos is horrified to learn that [[melisandre|Melisandre]] has had anyone who speaks against her burned alive. He talks Salladhor into taking him to Dragonstone. There he finds [[stannis-baratheon|Stannis]] despondent, alone with her in the chamber of the Painted Table. Davos calls her his enemy and condemns her sacrifices. She answers that it was he who urged Stannis to keep her from the battle, and that the men who burned there, his son among them, are on him. Davos draws a knife on her, and the guards seize him. Stannis has him thrown in the dungeon, while Davos shouts that she will lead them all to ruin.',
+      },
+    ),
+    onScreen(
+      [25, 198],
+      { it: 'Lezioni in cella', en: 'Lessons in a cell' },
+      {
+        it: 'Una notte la principessa [[shireen-baratheon|Shireen]] scende di nascosto alla cella di Davos, mentre è di turno il carceriere grasso che beve e si addormenta. Gli chiede se è un traditore, e lui risponde di sì: ha disobbedito a suo padre. A lei non importa, è suo amico. Gli ha portato un libro su Aegon il Conquistatore e i suoi draghi, ma Davos ammette di non saper leggere. Shireen si offre di insegnarglielo, scendendo da lui quando è di turno lo stesso carceriere. Davos dice che non possono, ma lei chiede cosa potrebbero mai fare le guardie: rinchiuderli in cella? Ridono piano, e Shireen comincia a leggergli il libro.',
+        en: 'One night Princess [[shireen-baratheon|Shireen]] sneaks down to Davos’s cell, while the fat guard who drinks and sleeps through his watch is on duty. She asks whether he is a traitor, and he says he is: he disobeyed her father. She does not care; he is her friend. She has brought him a book about Aegon the Conqueror and his dragons, but Davos admits that he cannot read. Shireen offers to teach him, coming down whenever the same guard is on duty. Davos says they cannot, but she asks what the guards could do to them: lock them in cells? They laugh quietly, and Shireen starts reading the book to him.',
+      },
+    ),
+    onScreen(
+      [28, 180],
+      { it: 'Libero sulla parola', en: 'Free on his word' },
+      {
+        it: 'Davos ha imparato a leggere quando [[stannis-baratheon|Stannis]] scende nella sua cella. Il re gli dice che [[melisandre|Melisandre]] intende sacrificare [[gendry|Gendry]], bastardo di suo fratello. Davos protesta che il ragazzo non gli ha mai fatto alcun torto, e capisce che Stannis è venuto da lui perché una parte di lui sa che è sbagliato. Stannis ha visto una grande battaglia nella neve, e gli chiede come possa dubitare dopo l’ombra che ha visto. Lo libera, se promette di non alzare mai più la mano contro Melisandre. Poi lo porta nella stanza di Gendry, dove Melisandre ha messo le sanguisughe addosso al ragazzo per mostrare il potere nel sangue di un re. Stannis le getta nel fuoco, nominando Robb Stark, Balon Greyjoy e Joffrey.',
+        en: 'Davos has learned to read by the time [[stannis-baratheon|Stannis]] comes to his cell. The king tells him that [[melisandre|Melisandre]] means to sacrifice [[gendry|Gendry]], his brother’s bastard. Davos protests that the boy has never done him any wrong, and sees that Stannis has come to him because part of him knows it is wrong. Stannis has seen a great battle in the snow, and asks how Davos can doubt after the shadow he saw. He frees Davos on his promise never again to raise a hand against Melisandre. Then he takes him to Gendry’s room, where Melisandre has put leeches on the boy to show the power in a king’s blood. Stannis throws them into the fire, naming Robb Stark, Balon Greyjoy and Joffrey.',
+      },
+    ),
+    onScreen(
+      [30, 207],
+      { it: 'Una barca per Gendry', en: 'A rowboat for Gendry' },
+      {
+        it: 'Ora che sa leggere, Davos esamina la corrispondenza del re invece di leggere altre storie su Aegon con [[shireen-baratheon|Shireen]], e trova una lettera del maestro [[aemon|Aemon]] dei Guardiani della notte. [[robb-stark|Robb Stark]] è stato ucciso, e i corni annunciano che [[melisandre|Melisandre]] sta per sacrificare [[gendry|Gendry]]. Davos discute di nuovo con [[stannis-baratheon|Stannis]], senza convincerlo, e allora libera il ragazzo da sé, con una barca a remi e la strada per Approdo del Re. Stannis lo condanna a morte. Davos gli mostra la lettera: il Lord Comandante è morto, e [[samwell-tarly|Samwell Tarly]] ha visto l’esercito degli Estranei. Aiutare i Guardiani è dovere del re, e lui avrà bisogno di Davos per radunare uomini. Melisandre brucia la lettera e gli dà ragione: Davos ha una parte da svolgere. Stannis ride del senso dell’umorismo del Signore della Luce.',
+        en: 'Now that he can read, Davos goes through the king’s letters instead of reading more about Aegon with [[shireen-baratheon|Shireen]], and finds one from Maester [[aemon|Aemon]] of the Night’s Watch. [[robb-stark|Robb Stark]] has been killed, and horns announce that [[melisandre|Melisandre]] is about to sacrifice [[gendry|Gendry]]. Davos argues with [[stannis-baratheon|Stannis]] again and fails, so he frees the boy himself, with a rowboat and the way to King’s Landing. Stannis sentences him to death. Davos shows him the letter: the Lord Commander is dead, and [[samwell-tarly|Samwell Tarly]] has seen the army of the White Walkers. Helping the Watch is the king’s duty, and he will need Davos to rally men. Melisandre burns the letter and agrees: Davos has a part to play. Stannis laughs at the Lord of Light’s sense of humor.',
+      },
+    ),
+    inBooks(
+      [21, 149],
+      { it: 'Uno scoglio nella baia', en: 'A rock in the bay' },
+      {
+        it: 'Davos è approdato su un isolotto tra le lance del re dei tritoni, nella Baia delle Acque Nere. Vive di acqua piovana e di minuscoli granchi, e ricorda di aver nuotato sotto la catena e l’altofuoco. Piange quattro dei suoi figli perduti nella battaglia, e pensa di morire lì. Il sacchetto con le ossa delle sue dita è sparito. Prega la Madre, prima accusando [[melisandre|Melisandre]] di aver bruciato i Sette, poi se stesso per non aver fatto nulla. Quando avvista una vela su uno scafo a strisce, che crede una delle navi di Lys di [[salladhor-saan|Salladhor Saan]], si arrampica sullo scoglio e chiama. Arriva una barca, e gli uomini a bordo gli chiedono quale re serve. Lui risponde [[stannis-baratheon|Stannis]], e loro dicono di servirlo anche loro.',
+        en: 'Davos has washed up on a small island among the spears of the merling king in Blackwater Bay. He lives on rainwater and tiny crabs, and remembers swimming beneath the chain and the wildfire. He grieves for four of his sons, lost in the battle, and thinks of dying there. The pouch with his finger bones is gone. He prays to the Mother, first blaming [[melisandre|Melisandre]] for burning the Seven, then himself for doing nothing. When he sees a sail on a striped hull, which he takes for one of [[salladhor-saan|Salladhor Saan]]’s ships from Lys, he climbs his rock and calls out. A boat comes, and the men in it ask which king he serves. He says [[stannis-baratheon|Stannis]], and they say they serve him too.',
+      },
+    ),
+    inBooks(
+      [25, 154],
+      { it: 'Arrestato in giardino', en: 'Arrested in the garden' },
+      {
+        it: 'Davos torna a Roccia del Drago su una galea il cui capitano gli ha raccontato la sconfitta e gli ha regalato un pugnale, con cui Davos vuole uccidere [[melisandre|Melisandre]]. Al porto [[salladhor-saan|Salladhor Saan]] gli dice che i suoi figli Dale e Allard sono morti, mentre Devan è vivo. Salladhor gli offre una nave e cerca di dissuaderlo: la regina e Melisandre hanno bruciato dei lord come traditori. Ma Davos non vuole lasciare [[stannis-baratheon|Stannis]]. Al castello, mentre aspetta in giardino, vede [[shireen-baratheon|Shireen]] giocare con il suo giullare e con un ragazzo che ha l’aspetto del defunto re Robert. Il ragazzo dice che suo zio Stannis non avrebbe mai dovuto tagliare le dita a Davos. Poi arriva lo zio della regina con gli uomini della regina, e arresta Davos per aver tramato contro la vita di Melisandre.',
+        en: 'Davos sails back to Dragonstone on a galley whose captain has told him of the defeat and given him a dagger, with which Davos means to kill [[melisandre|Melisandre]]. In the harbor [[salladhor-saan|Salladhor Saan]] tells him that his sons Dale and Allard are dead, though Devan lives. Salladhor offers him a ship and tries to talk him out of his plan: the queen and Melisandre have burned lords as traitors. But Davos will not leave [[stannis-baratheon|Stannis]]. At the castle, waiting in the garden, he sees [[shireen-baratheon|Shireen]] playing with her fool and a boy who has the late King Robert’s looks. The boy says his uncle Stannis should never have cut off Davos’s fingers. Then the queen’s uncle comes with queen’s men and arrests Davos for plotting to kill Melisandre.',
+      },
+    ),
+    inBooks(
+      [25, 169],
+      { it: 'Un compagno di cella', en: 'A cellmate' },
+      {
+        it: 'Nelle segrete di Roccia del Drago Davos si ammala di tosse e di febbre, e un maestro lo cura. [[melisandre|Melisandre]] va a trovarlo: nelle fiamme ha visto che voleva ucciderla, e lui lo ammette, accusandola della morte dei suoi figli. Lei gli parla della guerra senza fine del suo dio contro il Grande Altro, e di Azor Ahai, che crede sia [[stannis-baratheon|Stannis]], e gli dice che servirà di nuovo il Signore della Luce. Più tardi lo zio della regina getta nella sua cella il proprio fratello, il Primo Cavaliere del re. Ha scritto a [[tywin-lannister|Tywin Lannister]] offrendo la pace: Stannis si piegherebbe a Joffrey, e [[shireen-baratheon|Shireen]] sposerebbe [[tommen-baratheon|Tommen]]. Davos gli risponde che Stannis preferirebbe morire da re, e che non darebbe mai sua figlia a un figlio dell’incesto.',
+        en: 'In a dungeon beneath Dragonstone, Davos falls ill with a cough and fever, and a maester nurses him back to health. [[melisandre|Melisandre]] visits him: she saw in her flames that he meant to kill her, and he admits it, blaming her for the deaths of his sons. She speaks of her god’s endless war with the Great Other, and of Azor Ahai, whom she believes [[stannis-baratheon|Stannis]] to be, and tells him he will serve the Lord of Light again. Later the queen’s uncle throws his own brother, the king’s Hand, into Davos’s cell. The Hand has written to [[tywin-lannister|Tywin Lannister]] offering peace: Stannis would bend the knee to Joffrey, and [[shireen-baratheon|Shireen]] would marry [[tommen-baratheon|Tommen]]. Davos tells him Stannis would rather die a king, and would never give his daughter to a child of incest.',
+      },
+    ),
+    inBooks(
+      [28, 180],
+      { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
+      {
+        it: '[[axell-florent|Axell Florent]] porta Davos su dalle segrete, prendendo la torcia e lasciando il fratello [[alester-florent|Alester]] al buio. In privato gli dice di aver visto nelle fiamme la vittoria di [[stannis-baratheon|Stannis]], e che lo farà uccidere se non lo aiuterà a diventare Primo Cavaliere. Stannis proclama che Alester morirà per tradimento, e fa esporre ad Axell il suo piano per attaccare l’isola di un lord che si è piegato a Joffrey. Davos lo definisce una follia, e Stannis congeda Axell. Poi nomina Davos lord, ammiraglio del Mare Stretto e Primo Cavaliere del re. [[melisandre|Melisandre]] parla della grande battaglia contro il freddo e la notte senza fine, e chiede a Stannis di bruciare [[edric-storm|Edric Storm]]. Lui rifiuta, e brucia invece tre sanguisughe piene del sangue del ragazzo.',
+        en: '[[axell-florent|Axell Florent]] brings Davos up from the dungeon, taking the torch and leaving his brother [[alester-florent|Alester]] in the dark. In private he tells Davos he has seen [[stannis-baratheon|Stannis]]’s victory in the flames, and that he will have him killed if Davos does not help make him Hand. Stannis proclaims that Alester will die for treason, and has Axell lay out his plan to attack the island of a lord who has bent the knee to Joffrey. Davos calls it a folly, and Stannis sends Axell out. Then he makes Davos a lord, admiral of the narrow sea and Hand of the King. [[melisandre|Melisandre]] speaks of the great battle against the cold and the night that never ends, and asks Stannis to burn [[edric-storm|Edric Storm]]. He refuses, and burns three leeches full of the boy’s blood instead.',
+      },
+    ),
   ],
   'cressen': [
     onScreen(
@@ -605,6 +787,22 @@ export const season2Chronicles = {
         en: 'Salladhor stays away from the burning of the Seven: such sights are common in Lys, and they bore him. At an inn in the port he tells [[davos-seaworth|Davos]] that [[tyrion-lannister|Tyrion Lannister]] now runs the capital and has driven out [[janos-slynt|Janos Slynt]], and that the gold cloaks are too few. He wants gold, not words, and urges a swift strike. He also says that [[renly-baratheon|Renly]] has left Highgarden with his army and his new queen. To him [[stannis-baratheon|Stannis]]’s sword is not the true Lightbringer but a burnt one. Before leaving he asks Davos to remind the king that he owes another thirty thousand dragons.',
       },
     ),
+    onScreen(
+      [21, 154],
+      { it: 'Ripescato dal mare', en: 'Out of the sea' },
+      {
+        it: 'La nave di Salladhor ripesca [[davos-seaworth|Davos]] dal mare dopo le Acque Nere. Salladhor ha lasciato il servizio di [[stannis-baratheon|Stannis]], e offre a Davos la sua ospitalità. Quando Davos vuole uccidere [[melisandre|Melisandre]], cerca di dissuaderlo: dalla battaglia lei fa bruciare chiunque parli contro di lei e lo chiama servo dell’oscurità, e due criminali come loro farebbero meglio a starle alla larga. Davos insiste per tornare al castello di Stannis, e Salladhor accetta di restare solo il tempo di sbarcarlo a Roccia del Drago.',
+        en: 'Salladhor’s ship pulls [[davos-seaworth|Davos]] from the sea after the Blackwater. Salladhor has left [[stannis-baratheon|Stannis]]’s service, and offers Davos his hospitality. When Davos means to kill [[melisandre|Melisandre]], he tries to talk him out of it: since the battle she has burned anyone who speaks against her, calling them servants of darkness, and two criminals like them should stay well away. Davos insists on going back to Stannis’s castle, and Salladhor agrees to stay only long enough to put him ashore on Dragonstone.',
+      },
+    ),
+    inBooks(
+      [21, 154],
+      { it: 'Lord della Baia delle Acque Nere', en: 'Lord of Blackwater Bay' },
+      {
+        it: 'Uno dei capitani di Salladhor ha raccolto [[davos-seaworth|Davos]] dopo le Acque Nere, e Salladhor lo accoglie su una cocca che ha preso a [[illyrio-mopatis|Illyrio Mopatis]], felice di trovarlo vivo. Il nuovo Primo Cavaliere del re lo ha nominato lord della Baia delle Acque Nere. Offre a Davos una nave tutta sua, ma Davos resta fedele al re. Salladhor aspetta ancora di essere pagato da [[stannis-baratheon|Stannis]], che non vede nessuno tranne [[melisandre|Melisandre]]. Quando Davos gli dice che vuole uccidere la sacerdotessa, Salladhor lo sconsiglia: la regina e Melisandre hanno già bruciato come traditori un lord e i figli di un cavaliere. Davos lo lascia e sale al castello.',
+        en: 'One of Salladhor’s captains picked [[davos-seaworth|Davos]] up after the Blackwater, and Salladhor, glad to find him alive, welcomes him aboard a cog he took from [[illyrio-mopatis|Illyrio Mopatis]]. The king’s new Hand has made him lord of Blackwater Bay. He offers Davos a ship of his own, but Davos stays loyal to the king. Salladhor is still waiting for [[stannis-baratheon|Stannis]] to pay him, and Stannis sees no one but [[melisandre|Melisandre]]. When Davos tells him he means to kill the priestess, Salladhor advises against it: the queen and Melisandre have already burned a lord and a knight’s sons as traitors. Davos leaves him for the castle.',
+      },
+    ),
   ],
   'selyse-baratheon': [
     inBooks(
@@ -626,6 +824,14 @@ export const season2Chronicles = {
         en: 'The queen’s men have overturned the altars of the sept on Dragonstone and pulled down the statues of the Seven. Now the statues burn before the castle gates, and as [[melisandre|Melisandre]] prays, Selyse echoes her words: the night is dark and full of terrors. When [[stannis-baratheon|Stannis]] draws the sword from the fire, the queen and her men chant praises. Then Stannis, impatient, escorts her back into the castle. [[davos-seaworth|Davos]] will not court Selyse’s favor by giving himself to the new god.',
       },
     ),
+    onScreen(
+      [25, 169],
+      { it: 'Tre figli nei vasi', en: 'Three sons in jars' },
+      {
+        it: 'Selyse prega il Signore della Luce davanti a un fuoco quando suo marito [[stannis-baratheon|Stannis]] va da lei per la prima volta dopo le Acque Nere. Gli dice di non disperare: vincerà. Lui comincia a confessarle di aver tradito i voti, ma lei sa già tutto: gliel’ha detto [[melisandre|Melisandre]], e nulla di ciò che si fa al servizio del Signore della Luce può essere peccato. Ha pianto di gioia, perché Melisandre gli ha dato il figlio che lei non ha mai potuto dargli. Poi piange sui tre figli nati morti, che tiene in vasi di vetro, e dice di non avergli dato nulla. Quando Stannis vuole vedere anche la figlia, [[shireen-baratheon|Shireen]], Selyse la chiama una distrazione, ma cede: non spetta a lei mettere in dubbio il suo re.',
+        en: 'Selyse is praying over a fire to the Lord of Light when her husband [[stannis-baratheon|Stannis]] visits her for the first time since the Blackwater. She tells him not to despair: he will be victorious. He begins to confess that he broke his vows, but she already knows: [[melisandre|Melisandre]] told her, and nothing done in the Lord of Light’s service can be a sin. She wept for joy, because Melisandre gave him the son she never could. Then she weeps over her three stillborn sons, kept in glass jars, and says she has given him nothing. When Stannis wants to see their daughter, [[shireen-baratheon|Shireen]], too, Selyse calls her a distraction, but gives way: it is not her place to question her king.',
+      },
+    ),
   ],
   'shireen-baratheon': [
     inBooks(
@@ -634,6 +840,22 @@ export const season2Chronicles = {
       {
         it: 'Shireen ha quasi dieci anni, e il morbo grigio le ha segnato il viso quando era piccola. Ora che suo padre [[stannis-baratheon|Stannis]] è re, la chiamano principessa. Una mattina va dal maestro [[cressen|Cressen]] con il suo giullare per vedere il corvo bianco arrivato dalla Cittadella. Racconta di aver sognato draghi che volevano mangiarla, e che la donna rossa dice che la cometa è il fiato del drago. Il corvo parla, e lei ne è felice. Ma il giullare canta una canzone sulle ombre che la spaventa. Più tardi Cressen propone di mandarla al Nido dell’Aquila per un fidanzamento.',
         en: 'Shireen is almost ten, and greyscale scarred her face when she was small. Now that her father [[stannis-baratheon|Stannis]] is king, she is called princess. One morning she goes to Maester [[cressen|Cressen]] with her fool to see the white raven come from the Citadel. She tells him she dreamed of dragons coming to eat her, and that the red woman says the comet is dragon’s breath. The raven speaks, and she is delighted. But the fool sings a song about shadows that frightens her. Later Cressen proposes sending her to the Eyrie for a betrothal.',
+      },
+    ),
+    onScreen(
+      [25, 198],
+      { it: 'Un libro per Davos', en: 'A book for Davos' },
+      {
+        it: 'Shireen disegna e canta nella sua stanza quando suo padre [[stannis-baratheon|Stannis]] va a trovarla, contro il parere della madre [[selyse-baratheon|Selyse]]. Gli chiede se ha vinto la battaglia, e lui risponde di no. Quando chiede se è tornato anche ser [[davos-seaworth|Davos]], che le aveva fatto una nave giocattolo, Stannis le dice che è un traditore chiuso in cella e che deve dimenticarlo. Quella notte Shireen scende di nascosto alla sua cella, quando la guardia di turno è quella che beve e dorme, con un libro su Aegon il Conquistatore. Traditore o no, Davos è suo amico, e quando lui ammette di non saper leggere, Shireen comincia a insegnargli.',
+        en: 'Shireen is drawing and singing in her room when her father [[stannis-baratheon|Stannis]] comes to see her, against the wishes of her mother [[selyse-baratheon|Selyse]]. She asks whether he won the battle, and he says no. When she asks whether Ser [[davos-seaworth|Davos]], who once made her a toy ship, came back too, Stannis tells her he is a traitor in the dungeon and she should put him out of her mind. That night Shireen sneaks down to his cell, while the guard on duty is the one who drinks and sleeps, with a book about Aegon the Conqueror. Traitor or not, Davos is her friend, and when he admits he cannot read, she starts teaching him.',
+      },
+    ),
+    inBooks(
+      [25, 154],
+      { it: 'Mostri e fanciulle', en: 'Monsters and maidens' },
+      {
+        it: 'Nel giardino del castello di Roccia del Drago, Shireen gioca a mostri e fanciulle con il suo giullare e con un ragazzo che ha l’aspetto del defunto re Robert. [[davos-seaworth|Davos]], tornato dopo le Acque Nere, li vede mentre aspetta di essere ricevuto da suo padre. Il ragazzo chiama zio [[stannis-baratheon|Stannis]] e dice a Davos che Stannis non avrebbe mai dovuto tagliargli le dita. Prima che possa aggiungere altro, arrivano gli uomini della regina e portano via Davos.',
+        en: 'In the castle garden on Dragonstone, Shireen plays monsters and maidens with her fool and a boy who has the late King Robert’s looks. [[davos-seaworth|Davos]], back from the Blackwater, sees them while he waits to see her father. The boy calls [[stannis-baratheon|Stannis]] his uncle, and tells Davos that Stannis should never have cut off his fingers. Before he can say more, the queen’s men come and take Davos away.',
       },
     ),
   ],
