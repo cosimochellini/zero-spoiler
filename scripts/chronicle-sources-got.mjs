@@ -202,6 +202,18 @@ const KL_163 = `${ASOS_AWOIAF}19`
 const KL_172 = `${ASOS_AWOIAF}28`
 const KL_176 = `${ASOS_AWOIAF}32`
 const KL_182 = `${ASOS_AWOIAF}38`
+// The Wall and beyond cast of the third stage (#1664): the prologue, Jon I
+// to VI and Samwell I to III of A Storm of Swords, by site chapter.
+const WALL_144 = `${AWOIAF}A_Storm_of_Swords-Prologue`
+const WALL_151 = `${ASOS_AWOIAF}7`
+const WALL_159 = `${ASOS_AWOIAF}15`
+const WALL_162 = `${ASOS_AWOIAF}18`
+const WALL_170 = `${ASOS_AWOIAF}26`
+const WALL_174 = `${ASOS_AWOIAF}30`
+const WALL_177 = `${ASOS_AWOIAF}33`
+const WALL_185 = `${ASOS_AWOIAF}41`
+const WALL_190 = `${ASOS_AWOIAF}46`
+const WALL_192 = `${ASOS_AWOIAF}48`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -939,6 +951,62 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_20,
       note: 'Beyond the Wall synopsis: the march to Mance’s camp, Qhorin stunning a captor and taking a sword, the Lord of Bones letting them fight, Ygritte giving Jon back his sword, the insult to his parentage, the killing, “We are the watchers on the Wall”, the bonds cut, and the army in the valley (GOT210). Jon’s role step and his freedom sit at 20/142. The leader stays unnamed: his record is the books’.',
     },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: Ygritte and the Lord of Bones lead Jon into the camp in the Frostfangs, a whole people on the move, the giant, the boys with ice and stones, kneeling to the wrong man, Mance in a corner, glad Qhorin is dead, Craster’s son and the creature, Mormont knowing, and to fight for the living (GOT301). The Lord of Bones is a books-only record, so the story calls them the wildlings. Jon I (site 151), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_151,
+      note: 'Jon I (site 151), cached synopsis: Rattleshirt’s band, Ygritte as guard, camps spread over leagues and undisciplined, the Magnar taken for the king, the singer as Mance, Qhorin’s charge to win their confidence, the question why he deserted, Mance’s story first, the scarlet silk and the black cloak, where the bastard sat, and the new cloak. Episode 21 adapts the chapter.',
+    },
+    '22:151': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: the march south, ninety clans, seven languages, many rivalries, united by the truth, Orell and the eagle, Jon not knowing what a warg is and Ygritte’s surprise, and the Fist with many dead crows (GOT302). Jon I (site 151), Orell’s book gate, orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: the Fist, the horses in a spiral, no human corpses though Orell insists they were there, three hundred men, Mormont possibly alive, the dead serving the White Walkers, and Jon sent with Tormund and twenty men to climb the Wall as a test, thrown off if false (GOT303). Jon II (site 159), which the episode adapts, orders it.',
+    },
+    '23:chapter': {
+      source: WALL_159,
+      note: 'Jon II (site 159), cached synopsis: Jon and Ygritte join Tormund’s band, her flirting and sleeping near him, the eagle that was once Orell, Rattleshirt bringing him to Mance at the Fist, dead horses and frozen blood, the truth of three hundred men under Jeor Mormont, Ygritte’s lie that they are lovers, Styr and Jarl, and their first night together. Episode 23 adapts the chapter.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the Beyond the Wall synopsis: Orell’s questions, three castles manned, the thousand men lie under threat, Tormund’s promise to gut him, Ygritte stealing Longclaw, the cave with the hot spring, the vow broken, red hair as kissed by fire, and her wish to stay forever (GOT305). Jon III (site 170), which the episode adapts, orders it.',
+    },
+    '25:chapter': {
+      source: WALL_170,
+      note: 'Jon III (site 170), cached synopsis: the cave near Greyguard, Ghost told he cannot come and that they will meet at Castle Black, Styr and Jarl forcing him to tell of the patrols, the climb where a hill rests against the Wall, the cavern said to lead beneath the Wall whose way no one knows, and Ygritte asking him to hide there forever. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: Ygritte knowing he is still loyal to the Watch and asking loyalty to each other, her blow cracking the Wall, the sheet of ice, Orell cutting the rope, the hook that saves them both, the view to the south and the kiss (GOT306). Jon IV (site 174), which the episode adapts, orders it.',
+    },
+    '26:chapter': {
+      source: WALL_174,
+      note: 'Jon IV (site 174), cached synopsis: Jarl’s men racing the Magnar’s, many falling to their deaths, Jarl among them, the rope ladders, Ygritte’s tears and the Horn of Joramun never found. Episode 26 adapts the chapter.',
+    },
+    '27:185': {
+      source: EPISODE_27,
+      note: 'Show: the In the North synopsis: the march to Castle Black to await Mance’s signal, Jon confronting Orell about the rope, Jon never able to keep her, the six Kings-Beyond-the-Wall all repelled, Jon one of them now, and if they die, they die (GOT307). Jon V (site 185), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'Show: the In the Gift synopsis: the old horse breeder, Jon insisting he is no threat, the sword on the rock, Ygritte distracted, the capture, Orell’s test, Ygritte’s arrow, Tormund’s order, Summer and Shaggydog killing two wildlings, Orell killed, the eagle clawing Jon’s face, and the escape on a horse, leaving Ygritte (GOT309). Jon V (site 185), which the episode adapts, orders it.',
+    },
+    '29:chapter': {
+      source: WALL_185,
+      note: 'Jon V (site 185), cached synopsis: the village by a lake, the need to warn Castle Black, the old man, Styr’s order, Ygritte’s dagger, the direwolf on the Thenns, Ghost or Grey Wind for a moment, the old man’s horse, the arrow in his calf he believes Ygritte shot, and the gallop for Castle Black. Episode 29 adapts the chapter.',
+    },
+    '30:episode': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: Ygritte with an arrow nocked, Jon still loving her and loyal to the Watch, three arrows as he flees, her tears, the horse carrying him to Castle Black half conscious, and Sam and Pypar overjoyed (GOT310). His role step is at 30. Jon VI (site 192), which the episode adapts, orders it.',
+    },
+    '30:chapter': {
+      source: WALL_192,
+      note: 'Jon VI (site 192), cached synopsis: Mole’s Town warned, the wildlings feinting all along the Wall and the brothers dispersed, Aemon on Mormont betrayed and killed and only twelve back from Craster’s Keep (Grenn and Dolorous Edd among them), the wound cleaned and wrapped, Grenn’s news of Winterfell, Bran and Rickon dead by Theon’s hand, the grey direwolf at Queenscrown and Bran perhaps living on in his wolf. Episode 30 adapts the chapter.',
+    },
   },
   'jeor-mormont': {
     '3:20': {
@@ -1001,6 +1069,34 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Jeor_Mormont`,
       note: 'Jeor Mormont page (GOT205): the camp on the Fist awaiting Qhorin, the lookouts, Mance’s past as a deserter of the Watch, the shift to wildling tactics with a small group, Jon’s request accepted with Qhorin’s encouragement and Sam’s promise; the Qhorin page has the objections (not a ranger, beaten by Craster) (GOT205).',
     },
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: Thoren back with word of Mance’s host down the Milkwater and wanting battle, Ottyn Wythers and Mallador Locke for retreat, Jeor waiting for Jarman Buckwell and Qhorin, then the evening announcement of the march at dawn with the host ten days away, the risk that all die, the oaths reaffirmed, the snow and the three horn blasts. Episode 21 adapts the chapter.',
+    },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: the wight burned with a torch, a few dozen survivors of three hundred, anger that Sam sent no ravens, and the retreat to warn Castle Black and Westeros (GOT301). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_162,
+      note: 'Samwell I (site 162), cached synopsis: Sam ordered to send ravens to Castle Black and the Shadow Tower, the Fist held at first with fire arrows, the dead overpowering the Watch, the wedge and the ride down the southern slope into the forest. Thoren’s death by the dead bear is A Wiki of Ice and Fire’s Thoren Smallwood page (cached), citing Chapter 18. Episode 21 adapts the chapter.',
+    },
+    '22:162': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: the survivors led south, Sam collapsing, Rast wanting to leave him because he hid, Mormont forbidding Sam to die and ordering Rast to keep him alive on pain of death (GOT302). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '23:177': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: Craster’s Keep, the refusal until he sees the weapons stroked, the godly man and the real gods, Mormont questioning it, the pigs fed better, and eating Sam (GOT303). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: the eulogy for Bannen, the wounded Craster would have killed, Rast held back from Craster’s axe, Craster killed with a dagger through the jaw, the curse on a guest who kills his host, the sword drawn, Rast’s knife in his back, the choke, the blood, and Rast stabbing his throat (GOT304). His deceased step is at 24. Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Samwell II (site 177), cached synopsis: forty-four survivors, little food, dragonglass and the forgotten enemy, Craster wanting the crows gone, Dirk slitting Craster’s throat, no crime worse than murder at a host’s table, Ollo’s stab, and the dying wish that Jorah take the black and be forgiven. His deceased step is at 177. Episode 24 adapts the chapter.',
+    },
   },
   'aemon': {
     '3:episode': {
@@ -1022,6 +1118,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '9:61': {
       source: EPISODE_9,
       note: 'Both media: Aemon sees Jon torn, reveals that he is the son of a king and brother of another, recalls staying at the Wall, old and blind, while his house was destroyed, and leaves the choice to Jon (episode 9 synopsis; Jon VIII, site 61, on A Wiki of Ice and Fire).',
+    },
+    '30:episode': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: Sam and Gilly at Castle Black, Aemon furious over the vows, the oath recited, Mormont’s words about the wall, Aemon softening at Craster’s wife, a refugee to be sheltered, and all forty-four ravens to fly that night because the White Walkers have returned (GOT310). Jon VI (site 192) orders it.',
+    },
+    '30:chapter': {
+      source: WALL_192,
+      note: 'Jon VI (site 192), cached synopsis: Aemon tells Jon that Mormont was betrayed and killed and that only twelve made it back from Craster’s Keep, among them Grenn and Dolorous Edd, and cleans and wraps his wound. The arrow in his calf is Jon V (185). Episode 30 adapts the chapter.',
     },
   },
   'samwell-tarly': {
@@ -1088,6 +1192,46 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:142': {
       source: `${SHOW}Samwell_Tarly`,
       note: 'Samwell Tarly page (GOT210): collecting dung, the three horn blasts, the panic, Sam tripping and left behind, the blizzard, the rock, the wights and White Walkers, the mounted White Walker that notices and ignores him and orders the wights on; the Eddison Tollett page has the talk of Gilly and Edd’s snark, and the episode synopsis the spear raised with a shriek (GOT210).',
+    },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: Sam in the blizzard, the beheaded brother with his head in his hands, the wight with an axe, Ghost knocking it down, Mormont’s torch, the few dozen survivors, no ravens sent, and the retreat to warn Castle Black and Westeros (GOT301). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_162,
+      note: 'Samwell I (site 162), cached synopsis: the flight in the snow, the pre-written messages, the last birds released without the new ones, the wedge, Sam falling, Grenn, Small Paul carrying him, the Other on a dead horse, the dragonglass dagger Jon gave him, the Other melting, and Grenn retrieving the dagger. Episode 21 adapts the chapter.',
+    },
+    '22:162': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: Sam collapsing, Rast annoyed that he hid, Grenn and Edd who abandoned him and now refuse to leave him, Mormont forbidding him to die, and Rast ordered to keep him alive on pain of death (GOT302). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '23:177': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: Craster’s Keep, the suggestion that they eat Sam, Gilly’s wailing, the birthing hut, the boy, and the wordless understanding of what Craster will do (GOT303). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: Gilly frantic, not to say he, no point naming the baby, the thimble given back, the mutiny, Sam running to her hut, the flight with Gilly leading through the woods, and Rast shouting that he will cut Sam’s throat too (GOT304). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Samwell II (site 177), cached synopsis: forty-four of three hundred, Mormont and dragonglass, Craster wanting the crows gone, Craster attacking Clubfoot Karl, Dirk’s blade, Ollo stabbing Mormont, the wives raped, the loyal men fleeing, the dying words for Jorah, and Gilly with her newborn son asking Sam to take her away. Episode 24 adapts the chapter.',
+    },
+    '26:190': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: camp on the way to the Wall, the dragonglass dagger found at the Fist, Castle Black described, and a song of the Seven (GOT306). Samwell III (site 190), which the episode adapts, orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Beyond the Wall synopsis: the destroyed cabin by a heart tree, Gilly lighting the fire, names, Randyll and Sam’s father’s cruelty, the crows, the White Walker after the child, the sword shattered, the backhand, the dragonglass, the Walker shattering, and the dagger left behind (GOT308). Samwell III (site 190), which the episode adapts, orders it.',
+    },
+    '28:chapter': {
+      source: WALL_190,
+      note: 'Samwell III (site 190), cached synopsis: what seems to be Whitetree, the prayer before the heart tree, Small Paul’s corpse, the obsidian dagger shattering on his mail, the burning stick in its mouth, the horse killed, the wights round Gilly and her son, thousands of ravens, the raven that says go, the rider in black on a great elk and the black, cold hand. Episode 28 adapts the chapter.',
+    },
+    '30:192': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: Sam climbing out of the Nightfort’s well, Meera overpowering him, Bran known by his direwolf and Hodor, the party led north and given the dragonglass, Aemon’s anger, the oath, Craster’s wife, every raven sent, and Jon brought in wounded to Sam and Pypar (GOT310). Jon VI (site 192) orders it.',
     },
   },
   'alliser-thorne': {
@@ -1225,6 +1369,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Eddison_Tollett`,
       note: 'Eddison Tollett page (GOT210): the frozen dung, the first and second blasts, Grenn drawing his sword, Edd telling them to return to the Fist, the third blast and the scream to run, and Sam left behind unnoticed; the Grenn page has the complaint about wildlings and burning droppings (GOT210).',
     },
+    '21:162': {
+      source: WALL_162,
+      note: 'Books only: Samwell I (site 162), cached synopsis: Grenn trying to get Sam to his feet, Small Paul carrying him, the three falling behind, the Other killing Small Paul, Sam’s dragonglass, and Grenn retrieving the icy dagger. A Wiki of Ice and Fire’s Small Paul page (cached): Grenn’s torch going out, and Grenn closing Small Paul’s eyes. Episode 21 orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopses: in episode 22 Grenn and Edd, who abandoned Sam at the start of the attack, refuse to leave him (GOT302); in episode 24 they shovel pig muck as Rast warns them, and Grenn charges and tackles Craster’s killer once Rast stabs Mormont (GOT304). Samwell II (site 177), which episode 24 adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors, Craster attacking Clubfoot Karl, Dirk’s blade, Ollo stabbing Mormont, the wives raped, and the outnumbered loyal men fleeing: Grenn, Giant, Dolorous Edd and a few others. Episode 24 orders it.',
+    },
+    '30:192': {
+      source: WALL_192,
+      note: 'Books only: Jon VI (site 192), cached synopsis: only twelve back from Craster’s Keep, Grenn among them, Mormont betrayed and killed, and Grenn telling Jon that Winterfell has been burned and Bran and Rickon killed by Theon Greyjoy, and Jon answering with the grey direwolf at Queenscrown. Episode 30 orders it.',
+    },
   },
   'pypar': {
     '3:20': {
@@ -1247,6 +1407,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_AGOT_48,
       note: 'Book only, added after review: Jon V (site 42) has Alliser passing eight recruits and Pyp squirting the wineskin in Jon’s face; Jon VI (site 49) names him to the rangers with Grenn, Todder and Matthar, and Jon to the stewards (A Wiki of Ice and Fire).',
     },
+    '30:192': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: Jon, badly injured and in and out of consciousness, carried by his horse to Castle Black after Ygritte’s three arrows, brought in by the guards to Sam and Pypar, who are overjoyed and insist his injuries be taken care of (GOT310). Jon VI (site 192) orders it.',
+    },
   },
   'rast': {
     '3:27': {
@@ -1264,6 +1428,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '7:49': {
       source: `${SHOW}Rast`,
       note: 'Show only, added after review, citing GOT107: Rast assigned to the rangers. Jon warning him off Sam with Ghost is GOT104.',
+    },
+    '22:162': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: Rast annoyed that Sam hid during the battle and wanting to leave him, and Mormont ordering Rast to keep Sam alive until they reach the Wall on pain of death (GOT302). Samwell I (site 162) orders it.',
+    },
+    '24:177': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: Rast warning Grenn and Edd, the accusations over the larder, calling Craster a bastard, the axe, Mormont restraining him, Craster killed, the knife in Mormont’s back, the near choke, the stabs to the throat, and the shout after Sam (GOT304). His mutineer step is at 24. Samwell II (site 177) orders it.',
     },
   },
   'dareon': {
@@ -1388,6 +1560,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '8:53': {
       source: WALL_AGOT_52,
       note: 'Book only, Jon VII (site 53): Mormont orders Chett to bring a hound closer and it fights to stay away. Sam replacing him and the kennels are Bowen Marsh’s words in Jon VI (site 49).',
+    },
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: Chett’s hatred of Jon and Sam for his lost steward’s post, the fourteen plotters, the plan to kill Mormont and other officers, Mormont’s announcement and the oaths, the snow, the creep towards Sam, three horn blasts for the Others, and Chett wetting himself. A Wiki of Ice and Fire’s Chett page (cached): Chett meant to kill Sam himself. His role step is at 144. Episode 21 orders it.',
+    },
+    '28:190': {
+      source: WALL_190,
+      note: 'Books only: A Wiki of Ice and Fire’s Chett page (cached): at the Fist he ran away when Sam asked for help with the ravens (Chapter 18), and Sam meets him as a wight in a wildling village, possibly Whitetree, where ravens attack the dead and Coldhands rescues Sam (Chapter 46). Samwell III (site 190), cached synopsis, lists him among those appearing. His deceased step is at 28/190. Episode 28 adapts the chapter.',
     },
   },
   // King’s Landing, the riverlands and the Vale (#1362).
@@ -4461,6 +4641,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WL_JON_VIII,
       note: 'Jon VIII (site 142): the hunters with the Lord of Bones, Jon yielding as ordered, the command to kill Qhorin, Ghost biting the man’s calf to give Jon an opening, Longclaw, and the wildlings accepting Jon.',
     },
+    '21:162': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: the wight about to attack Sam with an axe, Ghost knocking it down and tearing at its legs as it pulls itself forward, and Mormont’s torch (GOT301). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '25:170': {
+      source: WALL_170,
+      note: 'Books only: Jon III (site 170), cached synopsis: in the cave near Greyguard, Jon tells Ghost he cannot come with him and that they will meet again at Castle Black. Ghost appears in Jon I and Jon II (the cached character lists of Chapters 7 and 15). Episode 25 adapts the chapter.',
+    },
   },
   'benjen-stark': {
     '1:6': {
@@ -5746,6 +5934,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WL_JON_V,
       note: 'Jon V (site 117): Qhorin’s report of wargs, mammoths and the power Mance seeks, his advice, and the three parties: Buckwell with four men to the Giant’s Stair, Smallwood to probe the Milkwater, Qhorin to the Skirling Pass. The river and the pass stay unnamed (the pass opens at 125).',
     },
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: Thoren’s party the only one of three back, Mance’s host down the Milkwater, mostly women and children with few warriors, Thoren for battle, Ottyn and Mallador for retreat, Mormont waiting for Jarman and Qhorin, and the march announced. Episode 21 orders it.',
+    },
+    '21:162': {
+      source: WALL_162,
+      note: 'Books only: A Wiki of Ice and Fire’s Thoren Smallwood page (cached), citing Chapter 18: the fire arrows, the reserve for the west wall called back to cut their way out, the dead snow bear, the longsword nearly taking its head, and the bear taking his. Samwell I (site 162), cached synopsis, has Sam recall the fight. His deceased step is at 162. Episode 21 orders it.',
+    },
   },
   'eddison-tollett': {
     '20:87': {
@@ -5759,6 +5955,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:142': {
       source: `${SHOW}Eddison_Tollett`,
       note: 'Eddison Tollett page (GOT210): the frozen feces, the snark about Gilly, Sam finding nothing interesting about Edd, the first and second blasts, the order to return to the Fist, the third blast and the scream to run, and Sam left behind (GOT210). Episode 20 is his show gate.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopses: in episode 22 Edd and Grenn, who abandoned Sam at the start of the attack, refuse to leave him (GOT302); in episode 24 they shovel pig muck, Rast warns them about Craster and the White Walkers, they will not discuss it, and in the mutiny Rast kills Mormont (GOT304). Samwell II (site 177), which episode 24 adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors, the hidden food, Craster attacking Clubfoot Karl, Dirk’s blade, Ollo stabbing Mormont, the wives raped, and the loyal men fleeing, Dolorous Edd and Grenn among them. Episode 24 orders it.',
     },
   },
   'jarman-buckwell': {
@@ -5784,6 +5988,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WL_JON_IV,
       note: 'Jon IV (site 108): the officers and the hot spiced wine, Buckwell on the Milkwater and Mance knowing their approach, Locke recommending the Giant’s Stair or the Skirling Pass, and Mormont staying on the Fist to strengthen its defences. The two passes stay unnamed: the Skirling Pass opens at 125.',
     },
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: Thoren back from the Milkwater and wanting battle, Ser Ottyn Wythers and Ser Mallador Locke in favour of retreating to the Wall, Mormont waiting for Jarman Buckwell and Qhorin, then the march at dawn announced and the oaths reaffirmed. Episode 21 orders it.',
+    },
   },
   'craster': {
     '11:chapter': {
@@ -5802,6 +6010,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Craster`,
       note: 'Craster page (GOT203): Jon brought back bound and bloodied, kicked, the men roused and told to get out, Jon blamed for meddling, Longclaw handed to the Lord Commander with the demand to make things right, and the departure at dawn (GOT203).',
     },
+    '23:177': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: the refusal until he sees the weapons stroked, the mockery, the godly man and the real gods who will spare him, the pigs fed better, eating Sam, and Gilly’s wailing (GOT303). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: the wounded to be killed or left, the bread made with sawdust and the larder, the drink, the winter stores for his women, Rast’s insult and the axe, everyone thrown out, the second insult, the lunge and the dagger through the jaw (GOT304). His deceased step is at 24. Karl Tanner has no record and is named on screen only past the stage, so the story calls him a brother. Samwell II (site 177) orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors, little food, a hidden larder, the crows wanted gone, the accusations, Craster attacking Clubfoot Karl, Dirk slitting his throat, and Mormont’s cry. His deceased step is at 177. Episode 24 orders it.',
+    },
   },
   'gilly': {
     '15:97': {
@@ -5811,6 +6031,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '15:108': {
       source: `${SHOW}Gilly`,
       note: 'Gilly page (GOT201–GOT203): the wine served, the rehearsed speech that they are protected by Craster, Ghost and the rabbit, Sam’s help and her plea, Jon’s refusal, and the thimble with the promise to return; the Grenn and Eddison Tollett pages have Sam saying Gilly would love the Fist (GOT205). Her show gate is 15, so earlier episodes are told here.',
+    },
+    '23:177': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: Craster annoyed by Gilly’s loud wailing, Sam in the birthing hut with a few other women, the boy, and the wordless realisation that Craster will sacrifice him (GOT303). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: Gilly frantic, not to say he so loudly, no point naming the baby, the thimble given back, only her son’s life mattering, the mutiny, Sam at her hut and Gilly leading into the woods she knows (GOT304). Her role step is at 24. Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: Gilly recently delivered of a son, the mutiny, and Gilly with two older wives asking Sam to take her away on horseback, somewhere warm. Dirk’s blade is the same synopsis. Episode 24 orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Beyond the Wall synopsis: the cabin by the heart tree, the fire Gilly lights, no boys’ names, Randyll, the White Walker after her child, her refusal to give him up, and Sam’s dragonglass (GOT308). Samwell III (site 190), which the episode adapts, orders it.',
+    },
+    '28:chapter': {
+      source: WALL_190,
+      note: 'Books only: Samwell III (site 190), cached synopsis: the hut at Whitetree, Small Paul’s corpse, the horse killed, the wights round Gilly and her son, the ravens, the run south on foot and the rider in black on a great elk. Her role step is at 190. Episode 28 adapts the chapter.',
+    },
+    '30:192': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: the Nightfort and Bran’s party heading north, Aemon furious at Sam’s vows, softened at Craster’s wife, a refugee to be sheltered, and every raven flown (GOT310). Jon VI (site 192) orders it.',
     },
   },
   'qhorin-halfhand': {
@@ -5882,6 +6126,50 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Ygritte`,
       note: 'Ygritte page (GOT210): toying with Jon on the way to Mance, the fight, the band stunned but accepting Jon and freeing his hands; the Jon Snow page has the flat of Longclaw on his head and the crest over the encampment, and the episode synopsis Ygritte giving Jon back his sword (GOT210).',
     },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: Jon led into the camp in his black clothes, the shouts of crow, the boys with ice and stones shooed away, the kneeling and the laughter, Mance in a corner, and Jon taken in to fight for the living (GOT301). Jon I (site 151), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Ygritte guarding Jon on the way, the Magnar taken for the king, Rattleshirt’s distrust, Ygritte explaining that Jon is a deserter who slew Qhorin, and Mance wishing to speak with him alone. Episode 21 adapts the chapter.',
+    },
+    '23:159': {
+      source: WALL_159,
+      note: 'Books only: Jon II (site 159), cached synopsis: Tormund’s band, Ygritte a beauty among the free folk, her flirting and sleeping near Jon, her tears at the song of the last of the giants, Jon’s fear that Mance may still kill him, her lie that they are lovers, the order to climb, and the first night together. Episode 23 adapts the chapter.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the Beyond the Wall synopsis: Longclaw stolen, the cave with the hot springs, the vow broken, Jon a maid, the boys she has had, red hair as kissed by fire, and her wish to stay in the cave instead of facing winter and war (GOT305). Jon III (site 170), which the episode adapts, orders it.',
+    },
+    '25:chapter': {
+      source: WALL_170,
+      note: 'Books only: Jon III (site 170), cached synopsis: the cave near Greyguard, Styr and Jarl questioning Jon about the patrols, the cavern under the Wall known to no one since Gendel and Gorne, and Ygritte asking Jon to hide there forever. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: her knowing Jon is still loyal to the Watch, loyalty to each other, her blow cracking the Wall, the ice and the wildlings killed, Orell cutting the rope, the hook, the view and the kiss (GOT306). Her role step is at 26. Jon IV (site 174), which the episode adapts, orders it.',
+    },
+    '26:chapter': {
+      source: WALL_174,
+      note: 'Books only: Jon IV (site 174), cached synopsis: the race between Jarl’s men and the Magnar’s, the climbers who fall, Jarl among them, the rope ladders, her tears and the Horn of Joramun never found. Her role step is at 174. Episode 26 adapts the chapter.',
+    },
+    '27:185': {
+      source: EPISODE_27,
+      note: 'Show: the In the North synopsis: the march to Castle Black, a jealous Orell telling her he would be a better man, Jon on six Kings-Beyond-the-Wall all repelled, Jon one of them now, and if they die, they die (GOT307). Jon V (site 185), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'Show: the In the Gift synopsis: the attack on the farmstead, Jon distracting her when she tries to shoot, the capture, Orell’s test, her arrow, Tormund restraining her, Orell killed and Jon riding off without her (GOT309). Jon V (site 185), which the episode adapts, orders it.',
+    },
+    '29:chapter': {
+      source: WALL_185,
+      note: 'Books only: Jon V (site 185), cached synopsis: the village by a lake, the old man, Styr’s order, Ygritte slitting his throat with her dagger, the direwolf on the Thenns, the old man’s horse, and the arrow in Jon’s calf he believes she shot. Episode 29 adapts the chapter.',
+    },
+    '30:192': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: a furious Ygritte with an arrow nocked, Jon still loving her and loyal to the Watch, her feelings reciprocated, three arrows as he flees, and her tears (GOT310). Jon VI (site 192) orders it.',
+    },
   },
   'ebben': {
     '17:127': {
@@ -5903,6 +6191,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:142': {
       source: WL_JON_VIII,
       note: 'Jon VIII (site 142): fourteen hunters and eight dogs, the Lord of Bones their leader, Ygritte among them, Ebben’s head, the order to kill them, Jon yielding, the command to kill Qhorin, the wildlings accepting Jon despite Rattleshirt’s misgivings, the pyre and the charred bones. Ordered at episode 18, his show gate, though episode 20 tells the killing on screen: a new record’s first story opens at its gate episode (the FIRST test of thronesSeason2Chronicle.test.ts).',
+    },
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Rattleshirt’s band brings Jon to the Milkwater camp with Ygritte as guard, the outriders met on the way, Rattleshirt’s distrust, Ygritte’s explanation, and Mance asking to speak with Jon alone. Episode 21 adapts the chapter.',
+    },
+    '23:159': {
+      source: WALL_159,
+      note: 'Books only: Jon II (site 159), cached synopsis: Jon and Ygritte with Tormund’s band, Rattleshirt arriving as the song ends to bring Jon before Mance at the Fist, his continued distrust with Styr, and Ygritte’s lie that they are lovers. Episode 23 adapts the chapter.',
     },
   },
   'missandei': {
@@ -6046,6 +6342,157 @@ export const GAME_OF_THRONES_SOURCES = {
     '32:182': {
       source: KL_182,
       note: 'Tyrion V (site 182): A Wiki of Ice and Fire’s Ellaria Sand page (cached), citing Chapter 38: she accompanies Oberyn, who comes in Doran’s place; as a baseborn paramour her placement at the wedding worries Tyrion; Oberyn’s hint that they have never shared a beautiful blonde woman, “and Ellaria is curious”. Episode 32, her show gate, orders it.',
+    },
+  },
+  // The Wall and beyond (#1664).
+  'mance-rayder': {
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: Jon led into the camp, kneeling to Tormund as “Your Grace” amid laughter, Mance unassuming in a corner, no kneeling among the free folk, glad Qhorin is dead, once his brother, why Jon wants to join, Craster’s son and the creature, Mormont knowing, to fight for the living, and the new cloak (GOT301). Tormund opens on screen only at 23, so he is the big bearded man. Jon I (site 151), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_151,
+      note: 'Jon I (site 151), cached A Wiki of Ice and Fire synopsis: Rattleshirt’s band, Jon taking the Magnar for the king, the grey-haired singer with the lute, Styr, the pregnant Dalla, her sister Val and Val’s lover Jarl introduced, Winterfell twice (the second time as a singer at Robert’s feast), the cloak mended with scarlet silk and replaced by the Watch, where the bastard sat, and the new cloak. Tormund opens on screen only at 23, so the story leaves him out. Episode 21 adapts the chapter.',
+    },
+    '22:151': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: some ninety clans, seven languages and many rivalries, united by the truth that they will die north of the Wall, Orell with his eyes rolled back and the eagle above, the warg explained, and the Fist with many dead crows (GOT302). Jon I (site 151), Orell’s book gate, orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: the horses in a spiral, the White Walkers always the artists, no human corpses, three hundred men, Mormont possibly escaped, the dead now serving the White Walkers, Tormund ordered to take twenty men over the Wall and attack Castle Black from behind at the biggest fire the North has ever seen, Jon sent along and to be thrown off if false (GOT303). Jon II (site 159), which the episode adapts, orders it.',
+    },
+    '23:chapter': {
+      source: WALL_159,
+      note: 'Jon II (site 159), cached synopsis: Jon brought before Mance at the Fist, dead horses and frozen blood but no bodies, how many men and who led them, the truth told for fear of a lie, three hundred under Jeor Mormont, Styr and Rattleshirt distrustful, Ygritte’s lie that they are lovers, Jon and Ygritte sent with Styr and Jarl to climb the Wall, and Mance leading the host south. Episode 23 adapts the chapter.',
+    },
+  },
+  'tormund': {
+    '23:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Rattleshirt’s band brings Jon to the tent, the Magnar taken for the king, the singer revealed as Mance, Tormund Giantsbane among the companions he introduces, Rattleshirt’s distrust and Ygritte’s word that Jon killed Qhorin, and Mance wishing to speak with Jon alone. A Wiki of Ice and Fire’s Tormund page (cached) agrees. Episode 23, his show gate, orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis of episode 21 has Jon kneel to Tormund, taking him for Mance (GOT301); episode 23 has Mance order Tormund to take twenty men over the Wall, attack Castle Black from behind at his signal fire, and take Jon, whom he may throw off the Wall if false (GOT303). Jon II (site 159), which episode 23 adapts, orders it.',
+    },
+    '23:chapter': {
+      source: WALL_159,
+      note: 'Books only: Jon II (site 159), cached synopsis: Jon and Ygritte leave Rattleshirt’s band for Tormund’s, Tormund with the leader of the giants and his tall tales, the song of the last of the giants and Ygritte’s tears, and Rattleshirt arriving as the song ends. The advice to sleep with Ygritte is from A Wiki of Ice and Fire’s Tormund page (cached), citing Chapter 15. Episode 23 adapts the chapter.',
+    },
+    '25:170': {
+      source: EPISODE_25,
+      note: 'Show: the Beyond the Wall synopsis: the twenty under Tormund, Orell’s questions while Jon and Ygritte gather firewood, the thousand men under Orell’s threat, and Tormund liking Jon but promising to rip his guts out through his throat if he lies (GOT305). Jon III (site 170), which the episode adapts, orders it.',
+    },
+    '26:174': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: camp at the base of the Wall, Ygritte’s blow opening a crack, the sheet of ice and the wildlings killed, Jon and Ygritte on their rope, Orell cutting it because their weight drags Tormund down, the hook planted, and the top reached (GOT306). Jon IV (site 174), which the episode adapts, orders it.',
+    },
+    '29:185': {
+      source: EPISODE_29,
+      note: 'Show: the In the Gift synopsis: the old horse breeder, Orell and Tormund meaning to kill him, Jon warning him, the capture, Orell telling Tormund to have Jon do it, Ygritte’s arrow, Tormund ordering Jon killed and restraining Ygritte, Orell killed and Jon’s escape on a horse (GOT309). Jon V (site 185), which the episode adapts, orders it.',
+    },
+  },
+  'orell': {
+    '22:151': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: Mance brings Jon to his scout Orell, eyes rolled back, the eagle circling, the warg explained, Ygritte surprised Jon does not know, the menagerie scouting ahead, and the Fist with many dead crows (GOT302). Jon I (site 151), his book gate, orders it.',
+    },
+    '23:159': {
+      source: WALL_159,
+      note: 'Books only: Jon II (site 159), cached synopsis: the eagle that was once Orell rakes Jon’s face as the song ends, and Rattleshirt arrives to take Jon to Mance. A Wiki of Ice and Fire’s Orell page (cached): Jon killed his body in the Skirling Pass while he inhabited his eagle, and part of him stayed in the bird, hating Jon. Ygritte as his fellow watcher, taken alive, is the reviewed card at 151. Episode 23 adapts the chapter.',
+    },
+    '25:170': {
+      source: EPISODE_25,
+      note: 'Show: the Beyond the Wall synopsis: Orell’s questions while Jon and Ygritte gather firewood, the patrols of four (two builders, two rangers) at changing times, nineteen castles, three manned (Castle Black, Eastwatch and the Shadow Tower), and the thousand men under threat (GOT305). The Shadow Tower opens on screen here. Jon III (site 170), which the episode adapts, orders it.',
+    },
+    '26:174': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: Ygritte’s blow cracks the Wall, the sheet of ice, Jon and Ygritte hanging, Orell deciding Tormund cannot go on with their weight and cutting the rope, Jon’s swing and hook, and the top (GOT306). Jon IV (site 174), which the episode adapts, orders it.',
+    },
+    '27:185': {
+      source: EPISODE_27,
+      note: 'Show: the In the North synopsis: Jon confronting Orell about the rope, Ygritte not complaining because she understood, Jon never able to keep her, and Orell telling Ygritte he would be a better man for her while distrusting Jon (GOT307). Jon V (site 185), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '29:185': {
+      source: EPISODE_29,
+      note: 'Show: the In the Gift synopsis: Orell and Tormund meaning to kill the old man, Orell telling Tormund to have Jon do it, Ygritte’s arrow, Tormund’s order, Jon’s fight to the death with Orell, and the eagle warged with his last strength clawing Jon’s face (GOT309). His deceased step is at 29. Jon V (site 185), which the episode adapts, orders it.',
+    },
+  },
+  'styr': {
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Jon mistakes the Magnar of Thenn for Mance, the singer is the king and introduces Styr, and Ygritte says Jon is a deserter who slew Qhorin. A Wiki of Ice and Fire’s Styr page (cached), citing Chapter 7: called “Your Grace”, wary of the claimed deserter. Episode 21 adapts the chapter.',
+    },
+    '25:170': {
+      source: WALL_170,
+      note: 'Books only: Jon III (site 170), cached synopsis: the cave near Greyguard, Styr and Jarl forcing Jon to tell of the patrols, the climb where a hill rests against the Wall. A Wiki of Ice and Fire’s Styr page (cached): sent with Jarl and Jon at the Fist (Chapter 15), a hundred Thenns to Jarl’s twenty, the shared command he resents (Chapter 26). Episode 25 adapts the chapter.',
+    },
+    '29:185': {
+      source: WALL_185,
+      note: 'Books only: Jon V (site 185), cached synopsis: the village by a lake, the old man in a ruined house, Styr ordering Jon to kill him, Ygritte’s dagger, the Old Tongue, the direwolf among the Thenns, and Jon fleeing on the old man’s horse. A Wiki of Ice and Fire’s Styr page (cached): the descent after Jarl’s fall (Chapter 30), his distrust of Ygritte’s support for Jon and Queenscrown (Chapter 41). Episode 29 adapts the chapter.',
+    },
+  },
+  'dalla': {
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Mance introduces the pregnant Dalla. A Wiki of Ice and Fire’s Dalla page (cached), citing Chapter 7: cooking a brace of hens, and Mance telling Jon he met her only after his return beyond the Wall, after attending Robert’s visit to Winterfell in secret. Episode 21 orders it.',
+    },
+  },
+  'val': {
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Mance introduces Dalla’s sister Val and Val’s lover Jarl, then wishes to speak with Jon alone. A Wiki of Ice and Fire’s Val page (cached), citing Chapter 7: Mance calls Jarl her latest pet. Episode 21 orders it.',
+    },
+  },
+  'jarl': {
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: the Magnar taken for the king, the singer as Mance, Styr, Dalla, Val and her lover Jarl introduced. A Wiki of Ice and Fire’s Val page (cached): “her latest pet”. Episode 21 orders it.',
+    },
+    '26:174': {
+      source: WALL_174,
+      note: 'Books only: Jon IV (site 174), cached synopsis: Jarl’s men racing the Magnar’s up the Wall and Jarl among those who fall to their deaths. A Wiki of Ice and Fire’s Jarl page (cached): the suspicious eye on Jon and the lies about Castle Black, Eastwatch and the Shadow Tower (Chapter 26), the teams of four with Jarl the twelfth climber, the sixth hour, the chunk of ice and the body impaled on a tree (Chapter 30). His deceased step is at 174. Episode 26 adapts the chapter.',
+    },
+  },
+  'small-paul': {
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: the bear hunt near the Milkwater with Chett and Lark, the fourteen plotters, Small Paul wanting Mormont’s raven, the snow that ruins the plan and the three horn blasts. A Wiki of Ice and Fire’s Small Paul page (cached): his part is to kill Mormont with Softfoot. Episode 21 orders it.',
+    },
+    '21:162': {
+      source: WALL_162,
+      note: 'Books only: Samwell I (site 162), cached synopsis: Sam falls, Small Paul carries him, the three fall behind the torches, the Other on a dead horse kills Small Paul, and Sam stabs it with dragonglass. A Wiki of Ice and Fire’s Small Paul page (cached): the raven asked for, the axe charge, the sword torn away as he dies, and Grenn closing his eyes. His deceased step is at 162. Episode 21 orders it.',
+    },
+  },
+  'dirk': {
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: the fourteen plotters, Dirk among them, the plan to kill Mormont and other officers, and the snow that ruins it. A Wiki of Ice and Fire’s Chett page (cached): Dirk’s part is Blane, a stern officer; Chett cancels the plan. Episode 21 orders it.',
+    },
+    '24:177': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors at Craster’s Keep, the hidden larder, the accusations, Craster attacking Clubfoot Karl, Dirk slitting his throat, Mormont’s cry and Ollo’s stab. A Wiki of Ice and Fire’s Dirk page (cached): he blames Craster when Bannen dies. His mutineer step is at 177. Episode 24, the show’s mutiny, orders it.',
+    },
+  },
+  'ollo-lophand': {
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: the fourteen plotters, Ollo Lophand among them, and the snow that ruins the plan. A Wiki of Ice and Fire’s Ollo Lophand page (cached): the plan to kill Mormont at the Fist, and Tyrosh if it succeeds. Episode 21 orders it.',
+    },
+    '24:177': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: Dirk slits Craster’s throat, Mormont screams that there is no worse crime, and Ollo stabs him. A Wiki of Ice and Fire’s Ollo Lophand page (cached), citing Chapter 33: tending the horses with Tim Stone, sure Craster hoards food, blades drawn with Garth of Greenaway, the stab when Mormont reaches for his dagger, and the rape of one of Craster’s wives. His mutineer step is at 177. Episode 24 orders it.',
+    },
+  },
+  'clubfoot-karl': {
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: the fourteen plotters, Clubfoot Karl among them, and the snow. A Wiki of Ice and Fire’s Clubfoot Karl page (cached): his part is to cut the tethers of the horse lines. Episode 21 orders it.',
+    },
+    '24:177': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: the accusations over food, Craster attacking Clubfoot Karl and beginning the mutiny, Dirk’s blade and Ollo’s. A Wiki of Ice and Fire’s Clubfoot Karl page (cached): his complaints about the food, and siding with Dirk in the mutiny. His mutineer step is at 177. Episode 24 orders it.',
     },
   },
 }
