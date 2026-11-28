@@ -342,7 +342,7 @@ export const kakinChronicles = {
       361,
       { it: 'Little Eye', en: 'Little Eye' },
       {
-        it: 'Sayird si lancia con il coltello, e [[kurapika|Kurapika]] lo blocca con la catena e lo atterra. Con la catena dell’indice gli toglie l’aura e la sua capacità: la piccola creatura esce dal suo orecchio e scappa. La capacità rubata si chiama Little Eye. Legato a una sedia, Sayird racconta di aver perso il controllo del corpo appena ha detto di essere libero. L’esercito reale lo porta via per interrogarlo.',
+        it: 'Sayird si lancia con il coltello, e [[kurapika|Kurapika]] lo blocca con la catena e lo atterra. Con la catena dell’indice gli toglie l’aura e la sua capacità: la piccola creatura esce dall’orecchio di Sayird e scappa. La capacità rubata si chiama Little Eye. Legato a una sedia, Sayird racconta di aver perso il controllo del corpo appena ha detto di essere libero. L’esercito reale lo porta via per interrogarlo.',
         en: 'Sayird charges with the knife, and [[kurapika|Kurapika]] stops him with the chain and pins him down. With his index finger chain, Kurapika draws out his aura and his ability: the small creature crawls out of his ear and escapes. The stolen ability is called Little Eye. Tied to a chair, Sayird says he lost control of his body the moment he said he was free. The royal army takes him away for questioning.',
       },
     ),
@@ -352,7 +352,7 @@ export const kakinChronicles = {
       361,
       { it: 'La via di fuga perduta', en: 'The lost way out' },
       {
-        it: 'Kurton è una delle tre persone accoltellate da [[sayird|Sayird]]. Mentre [[kurapika|Kurapika]] tiene fermo Sayird, [[bill|Bill]] spiega che serviva proprio la capacità di Kurton: con la materializzazione poteva trasformarsi in una barca o in un’auto per cinque persone, usando anche la loro aura, e portare Oito e Woble giù dalla nave. Le altre due vie di fuga richiedono l’aiuto di Pariston o di Beyond.',
+        it: 'Kurton è una delle tre persone accoltellate da [[sayird|Sayird]]. Mentre [[kurapika|Kurapika]] tiene fermo Sayird, [[bill|Bill]] spiega che serviva proprio la capacità di Kurton: con la materializzazione poteva trasformarsi in una barca o in un’auto per cinque persone, usando anche la loro aura, e far scendere Oito e Woble dalla nave. Le altre due vie di fuga richiedono l’aiuto di Pariston o di Beyond.',
         en: 'Kurton is one of the three people [[sayird|Sayird]] stabbed. While [[kurapika|Kurapika]] holds Sayird down, [[bill|Bill]] explains that Kurton’s was the ability they needed: with Conjuration he could turn into a boat or a car for five people, drawing on their aura too, and take Oito and Woble off the ship. The two other ways out need Pariston’s or Beyond’s help.',
       },
     ),
@@ -1949,7 +1949,7 @@ export const kakinChronicles = {
       361,
       { it: 'Un contratto con Momoze', en: 'A contract with Momoze' },
       {
-        it: 'La regina [[sevanti-hui-guo-rou|Sevanchi]] trasferisce la maggior parte delle guardie di [[momoze-hui-guo-rou|Momoze]] a suo fratello [[marayam-hui-guo-rou|Marayam]]. Vergei, una delle guardie di Momoze, le fa notare che il loro contratto è con Momoze. Obbedisce quando Momoze stessa gli dice di non preoccuparsi per lei. A Momoze restano soprattutto le guardie reali scelte dalle regine di rango più alto.',
+        it: 'La regina [[sevanti-hui-guo-rou|Sevanchi]] trasferisce la maggior parte delle guardie di [[momoze-hui-guo-rou|Momoze]] a [[marayam-hui-guo-rou|Marayam]], fratello di Momoze. Vergei, una delle guardie di Momoze, le fa notare che il loro contratto è con Momoze. Obbedisce quando Momoze stessa gli dice di non preoccuparsi per lei. A Momoze restano soprattutto le guardie reali scelte dalle regine di rango più alto.',
         en: 'Queen [[sevanti-hui-guo-rou|Sevanti]] moves most of [[momoze-hui-guo-rou|Momoze]]’s guards to Momoze’s brother [[marayam-hui-guo-rou|Marayam]]. Vergei, one of Momoze’s guards, points out that their contract is with Momoze. He complies when Momoze herself tells them not to worry about her. Momoze is left mostly with the royal guards chosen by the higher-ranking queens.',
       },
     ),

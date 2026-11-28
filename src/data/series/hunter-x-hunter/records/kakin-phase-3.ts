@@ -64,7 +64,7 @@ export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         en: 'Thirteenth Prince’s guard',
       },
       log: {
-        it: 'Sevanchi trasferisce la maggior parte delle guardie di Momoze a suo fratello Marayam. Vergei le ricorda che il contratto è con Momoze, ma obbedisce quando Momoze stessa gli dice di non preoccuparsi.',
+        it: 'Sevanchi trasferisce la maggior parte delle guardie di Momoze a Marayam, fratello di Momoze. Vergei le ricorda che il contratto è con Momoze, ma obbedisce quando Momoze stessa gli dice di non preoccuparsi.',
         en: 'Sevanti moves most of Momoze’s guards to Momoze’s brother Marayam. Vergei reminds her that their contract is with Momoze, but complies when Momoze herself tells them not to worry.',
       },
       affiliation: [

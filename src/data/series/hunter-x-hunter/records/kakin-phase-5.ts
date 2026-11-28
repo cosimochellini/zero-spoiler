@@ -58,7 +58,8 @@ const LENT_BY = { it: 'Principe che lo ha prestato', en: 'Prince who lent him' }
 /**
  * Chapters 401–420, the last phase of Kakin (#1138). Every gate is an
  * explicit naming scene in the phase inventory,
- * `docs/content-provenance/hunter-x-hunter-kakin-phase-5.md`.
+ * `docs/content-provenance/hunter-x-hunter-kakin-phase-5.md`, or, for the
+ * records #1142 moved earlier (Bill, Balsamilco, Hashito, Sakata), in phase 2's.
  */
 const FILINGS: Filing[] = [
   {

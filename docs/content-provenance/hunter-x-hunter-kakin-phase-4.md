@@ -86,11 +86,13 @@ dossiers.
 Characters seen or mentioned here were already filed in an earlier phase or
 deferred there. Filed: Ken’i, the royal family, Furykov, Satobi, Maor, Longhi,
 Tenftory and the earlier Nen students. Deferred, with no record: Hinrigh, Luini,
-Morena, Theta, Salkov, Kanjidol, Balsamilco, Babimyna, Sakata, Bill, Sumidori,
-Shikaku, the Halkenburg guards, Peuckert, Giuliano, Sarahell, Moswana, Nukuocon,
-Umanma, Bucket, Hignori, Vict and Musse. An appearance or mention here does not
-alter an established gate or deferral. Because Hinrigh has no record, Maizan's
-only 393 exchange (with Hinrigh) is not filed as a relationship.
+Morena, Theta, Salkov, Kanjidol, Babimyna, Sumidori, Shikaku, the Halkenburg
+guards, Peuckert, Giuliano, Sarahell, Moswana, Nukuocon, Umanma, Bucket,
+Hignori, Vict, Musse and Vantine (whose self-introduction to Melody at 400 is
+this phase's to check). Balsamilco, Sakata and Bill were filed by #1142 at 363,
+366 and 360. An appearance or mention here does not alter an established gate or
+deferral. Because Hinrigh has no record, Maizan's only 393 exchange (with
+Hinrigh) is not filed as a relationship.
 
 Odessa, Gadeau and Macne are named only in the 389 synopsis's narration and cast
 list, and Tsudonke (deferred in phase 3 at 380) is addressed by Ken’i in
