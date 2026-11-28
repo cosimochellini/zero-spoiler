@@ -1320,6 +1320,13 @@ const STORIES: Row[] = [
   },
   {
     id: 'brienne-of-tarth',
+    medium: 'show',
+    episode: 30,
+    chapter: 206,
+    title: 'Into King’s Landing',
+  },
+  {
+    id: 'brienne-of-tarth',
     medium: 'books',
     episode: 21,
     chapter: 145,

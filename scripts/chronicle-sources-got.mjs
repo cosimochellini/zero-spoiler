@@ -1704,7 +1704,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '24:175': {
       source: EPISODE_24,
-      note: 'Show: the Riverlands synopsis and the Jaime page: the hand around his neck, the fever, the fall into the mud, the horse piss, the stolen sword in his left hand, hoping to die with a sword in his hand, the refusal to eat, “he was that hand”, revenge, Brienne’s scorn, the unanswered question and the eating (GOT304). Jaime IV (site 175), which the episode adapts, orders it.',
+      note: 'Show: the Riverlands synopsis and the Jaime page: the hand around his neck, the fever, the fall into the mud, the horse piss Locke hands him, the stolen sword in his left hand, hoping to die with a sword in his hand, the refusal to eat, “he was that hand”, revenge, Brienne’s scorn that gets him eating, and the unanswered question (GOT304). Jaime IV (site 175), which the episode adapts, orders it.',
     },
     '25:181': {
       source: EPISODE_25,
@@ -1732,7 +1732,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '22:chapter': {
       source: HAR_165,
-      note: 'Books only: Jaime III (site 165), cached synopsis: deserted Maidenpool, the archers, Cleos dead, Cleos’s sword, Brienne stronger than him, beaten in a brook, the Brave Companions, Urswyck on Vargo named Lord of Harrenhal and the change of sides, Rorge’s blow, the Sapphire Isle and the gold of Casterly Rock, the slap, and Vargo’s message for his father. The arakh falls as the chapter ends; Jaime IV (175) tells the hand, so the story stops before it. Episode 22, which adapts the capture, orders it.',
+      note: 'Books only: Jaime III (site 165), cached synopsis: deserted Maidenpool, the archers, Cleos dead, Cleos’s sword, Brienne stronger than him, beaten in a brook, the Brave Companions, Urswyck on Vargo named Lord of Harrenhal, Timeon on the change of sides, Rorge’s blow, the Sapphire Isle and the gold of Casterly Rock, the slap, and Vargo’s message for his father. The arakh falls as the chapter ends; Jaime IV (175) tells the hand, so the story stops before it. Episode 22, which adapts the capture, orders it.',
     },
     '25:175': {
       source: HAR_175,
@@ -5212,7 +5212,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '22:165': {
       source: HAR_165,
-      note: 'Books only: Jaime III (site 165), cached synopsis: the Brave Companions under Urswyck, Vargo named Lord of Harrenhal, gone over from the Lannisters to the Starks, the small sept sacked, the ransom from Lord Tywin and Vargo’s message for Jaime’s father. His Lord of Harrenhal step is at 22/165. The arakh falls as the chapter ends, so the hand waits for his next story. Episode 22 orders it.',
+      note: 'Books only: Jaime III (site 165), cached synopsis: the Brave Companions, Urswyck on Vargo named Lord of Harrenhal (the synopsis does not say by whom), Timeon on the change from the Lannisters to the Starks, the small sept sacked, the ransom from Lord Tywin and Vargo’s message for Jaime’s father. His Lord of Harrenhal step is at 22/165. The arakh falls as the chapter ends, so the hand waits for his next story. Episode 22 orders it.',
     },
     '26:181': {
       source: HAR_181,
@@ -5467,7 +5467,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '24:175': {
       source: EPISODE_24,
-      note: 'Show: the Riverlands synopsis and the Brienne page: the prisoners led toward Harrenhal, Jaime’s fever, the refusal to eat, “he was that hand”, revenge, the first time something is taken from him, the question why he helped her and the eating (GOT304). Jaime IV (site 175), which the episode adapts, orders it.',
+      note: 'Show: the Riverlands synopsis and the Brienne page: the prisoners led toward Harrenhal, Jaime’s fever, the refusal to eat, “he was that hand”, revenge, the first time something is taken from him, the eating, and the question why he helped her, left unanswered (GOT304). Jaime IV (site 175), which the episode adapts, orders it.',
     },
     '25:181': {
       source: EPISODE_25,
@@ -5481,6 +5481,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_27,
       note: 'Show: the Harrenhal synopsis and the Brienne page: the debt and the pledge, Locke refusing Lord Selwyn’s three hundred gold dragons over the sapphire mines, the bear pit, the wooden sword, the mocking song, the leap, Steelshanks’s crossbow, the two pulled out and Locke unable to stop them (GOT307). Her release step is at 27/188. Jaime VI (site 188), which the episode adapts, orders it.',
     },
+    '30:206': {
+      source: EPISODE_30,
+      note: 'Show: the King’s Landing synopsis and the Jaime and Brienne pages: Jaime, Brienne and Qyburn arriving, Jaime apprehensive at being recognized, the worker with the cart and “Country Boy”, Brienne’s reassuring smile, and Jaime heading for Cersei in the Red Keep (GOT310). The oath to Catelyn is her sworn task since season 2. Jaime VII (site 206), the chapter the episode adapts for the arrival, orders it, as Jaime’s story of the episode.',
+    },
     '21:145': {
       source: HAR_145,
       note: 'Books only: Jaime I (site 145), cached synopsis: the skiff on the Red Fork, the chains, the exchange for Sansa and Arya, the mutual contempt, the wenches hanged by the burned inn for servicing Lannister men, the galley sent to return the Kingslayer to Riverrun, Jaime’s distraction, the cliff and the boulder, and the oath she swore to Catelyn as her only motive. Ser Robin Ryger’s master, Edmure, opens on screen only at 23, so the galley is “from Riverrun”. No season-3 episode adapts the chapter; 21 orders it.',
@@ -5491,11 +5495,11 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '22:chapter': {
       source: HAR_165,
-      note: 'Books only: Jaime III (site 165), cached synopsis: Cleos killed by the archers, Cleos’s sword, the long fight, Brienne stronger than Jaime, forced into a brook, the Brave Companions, four sellswords capturing her, the warning and the advice, the Sapphire Isle and the ransom. The two teeth are A Wiki of Ice and Fire’s Brienne of Tarth page (cached), citing Chapter 21. Episode 22, which adapts the capture, orders it.',
+      note: 'Books only: Jaime III (site 165), cached synopsis: Cleos killed by the archers, Cleos’s sword, the long fight, Brienne stronger than Jaime, forced into a brook, the Brave Companions, four sellswords capturing her, the warning and the advice, the Sapphire Isle and the ransom. Episode 22, which adapts the capture, orders it.',
     },
     '25:175': {
       source: HAR_175,
-      note: 'Books only: Jaime IV (site 175), cached synopsis: the infected wound, the Mummers come to rape her, taking her mind far away, her stubbornness, “sapphires” for the Goat to hear, her thanks, Hoat presenting the captives to Roose, Qyburn and Brienne’s wounds. Living for revenge is A Wiki of Ice and Fire’s Brienne of Tarth page (cached), citing Chapter 31. Episode 25, which adapts the arrival at Harrenhal, orders it.',
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the infected wound, the Mummers come to rape her, taking her mind far away, her stubbornness, “sapphires” for the Goat to hear, her thanks, Hoat presenting the captives to Roose, Qyburn and Brienne’s wounds. Episode 25, which adapts the arrival at Harrenhal, orders it.',
     },
     '26:chapter': {
       source: HAR_181,
@@ -6242,7 +6246,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'steelshanks-walton': {
     '27:181': {
       source: HAR_181,
-      note: 'Books only: A Wiki of Ice and Fire’s Steelshanks Walton page (cached): tall and dour (A Clash of Kings, Chapter 64), the steel greaves over his long legs (Chapter 3), part of Roose’s force that captured Harrenhal, and Roose naming him in Jaime V, “Steelshanks, he is called. A soldier of iron loyalty” (Chapter 37). Jaime V (site 181), cached synopsis: Jaime and Brienne before Roose, who agrees to send Jaime to his father. He opens here (the FIRST test); he is a soldier until Jaime VI (owner, 2026-11-28), so the story gives him no command. Episode 27 orders it, his show order.',
+      note: 'Books only: A Wiki of Ice and Fire’s Steelshanks Walton page (cached): tall and dour (A Clash of Kings, Chapter 64), the steel greaves over his long legs (Chapter 3), part of Roose’s force that captured Harrenhal, and Roose naming him in Jaime V, “Steelshanks, he is called. A soldier of iron loyalty” (Chapter 37). Jaime V (site 181), cached synopsis: Jaime and Brienne before Roose, who agrees to send Jaime to his father (“Jaime agrees to carry word to his father absolving Bolton”). He opens here (the FIRST test); he is a soldier until Jaime VI (owner, 2026-11-28), so the story gives him no command. Episode 27 orders it, his show order.',
     },
     '27:188': {
       source: HAR_188,

@@ -754,8 +754,8 @@ export const season2Chronicles = {
       [24, 175],
       { it: 'Perché l’hai fatto', en: 'Why he helped' },
       {
-        it: 'Gli uomini di Locke conducono verso Harrenhal Brienne e [[jaime-lannister|Jaime]], mutilato e febbricitante. Quella notte, accanto al fuoco, Jaime rifiuta di mangiare e dice di voler morire: lui era quella mano, e senza non è niente. Brienne gli dice di vivere per la vendetta, poi si arrabbia: è la prima volta che a Jaime viene tolto qualcosa, e lui si piange addosso. Gli chiede perché l’abbia salvata dallo stupro. Jaime non risponde, ma comincia a mangiare.',
-        en: 'Locke’s men lead Brienne and the maimed, feverish [[jaime-lannister|Jaime]] toward Harrenhal. That night by the fire Jaime refuses to eat and says he wants to die: he was that hand, and without it he is nothing. Brienne tells him to live for revenge, then turns angry: this is the first time he has had something taken from him, and he is moping. She asks why he saved her from being raped. He does not answer, but he starts to eat.',
+        it: 'Gli uomini di Locke conducono verso Harrenhal Brienne e [[jaime-lannister|Jaime]], mutilato e febbricitante. Quella notte, accanto al fuoco, Jaime rifiuta di mangiare e dice di voler morire: lui era quella mano, e senza non è niente. Brienne gli dice di vivere per la vendetta, poi si arrabbia: è la prima volta che a Jaime viene tolto qualcosa, e lui si piange addosso. Jaime comincia a mangiare. Lei gli chiede perché l’abbia salvata dallo stupro, e lui non risponde.',
+        en: 'Locke’s men lead Brienne and the maimed, feverish [[jaime-lannister|Jaime]] toward Harrenhal. That night by the fire Jaime refuses to eat and says he wants to die: he was that hand, and without it he is nothing. Brienne tells him to live for revenge, then turns angry: this is the first time he has had something taken from him, and he is moping. He starts to eat. She asks why he saved her from being raped, and he does not answer.',
       },
     ),
     onScreen(
@@ -782,6 +782,14 @@ export const season2Chronicles = {
         en: 'Before [[jaime-lannister|Jaime]] leaves Harrenhal, he tells Brienne that he owes her a debt, and she tells him to pay it by keeping his pledge to [[catelyn-stark|Catelyn]]: he promises to return Catelyn’s daughters. Left behind with Locke, who turns down the three hundred gold dragons her father offers, sure that Tarth is rich in sapphires, Brienne is thrown into a pit with a bear and only a wooden sword, while Locke’s men sing. Jaime comes back and leaps into the pit. The captain of his escort shoots the bear with a crossbow, the two are pulled out, and Locke cannot stop Brienne leaving with Jaime.',
       },
     ),
+    onScreen(
+      [30, 206],
+      { it: 'Arrivo ad Approdo del Re', en: 'Into King’s Landing' },
+      {
+        it: 'Brienne porta [[jaime-lannister|Jaime]] ad Approdo del Re insieme a [[qyburn|Qyburn]], come aveva giurato a [[catelyn-stark|Catelyn]]. Jaime teme di essere riconosciuto in quello stato, senza la mano. Ma nessuno lo riconosce: un uomo che tira un carretto gli ordina di togliersi di mezzo e lo chiama campagnolo, e Brienne gli sorride per rassicurarlo. Jaime si avvia verso la Fortezza Rossa e la sorella.',
+        en: 'Brienne brings [[jaime-lannister|Jaime]] into King’s Landing with [[qyburn|Qyburn]], as she swore to [[catelyn-stark|Catelyn]]. Jaime fears being recognized in his state, with his hand gone. But no one knows him: a man pulling a cart orders him out of the way and calls him a country boy, and Brienne smiles to reassure him. Jaime heads for the Red Keep and his sister.',
+      },
+    ),
     inBooks(
       [21, 145],
       { it: 'La galea sul fiume', en: 'The galley on the river' },
@@ -802,16 +810,16 @@ export const season2Chronicles = {
       [22, 165],
       { it: 'Più forte di Jaime', en: 'Stronger than Jaime' },
       {
-        it: 'Dopo che degli arcieri hanno ucciso [[cleos-frey|Cleos]] sulla strada oltre Maidenpool, [[jaime-lannister|Jaime]] prende la spada del cugino e attacca Brienne, pur in catene. Si battono a lungo, e Jaime capisce che lei è più forte di lui; alla fine Brienne lo spinge in un torrente e lo vince. Poi i Bravi Camerati li circondano. Quattro mercenari afferrano Brienne, la picchiano e le fanno saltare due denti. Jaime la avverte che verrà stuprata e le consiglia di non resistere, e cerca di salvarla dicendo al loro comandante che Tarth è l’Isola di Zaffiro e che lei frutterà un grosso riscatto.',
-        en: 'After archers kill [[cleos-frey|Cleos]] on the road beyond Maidenpool, [[jaime-lannister|Jaime]] takes his cousin’s sword and attacks Brienne, chained as he is. They fight for a long time, and Jaime realizes she is stronger than he is; at last she forces him into a brook and beats him. Then the Brave Companions surround them. Four of the sellswords seize Brienne, beat her and knock out two of her teeth. Jaime warns her that she will be raped and advises her not to resist, and tries to save her by telling their commander that Tarth is the Sapphire Isle and she will fetch a high ransom.',
+        it: 'Dopo che degli arcieri hanno ucciso [[cleos-frey|Cleos]] sulla strada oltre Maidenpool, [[jaime-lannister|Jaime]] prende la spada del cugino e attacca Brienne, pur in catene. Si battono a lungo, e Jaime capisce che lei è più forte di lui; alla fine Brienne lo spinge in un torrente e lo vince. Poi i Bravi Camerati li circondano. Quattro mercenari afferrano Brienne. Jaime la avverte che verrà stuprata e le consiglia di non resistere, e cerca di salvarla dicendo al loro comandante che Tarth è l’Isola di Zaffiro e che lei frutterà un grosso riscatto.',
+        en: 'After archers kill [[cleos-frey|Cleos]] on the road beyond Maidenpool, [[jaime-lannister|Jaime]] takes his cousin’s sword and attacks Brienne, chained as he is. They fight for a long time, and Jaime realizes she is stronger than he is; at last she forces him into a brook and beats him. Then the Brave Companions surround them. Four of the sellswords seize Brienne. Jaime warns her that she will be raped and advises her not to resist, and tries to save her by telling their commander that Tarth is the Sapphire Isle and she will fetch a high ransom.',
       },
     ),
     inBooks(
       [25, 175],
       { it: 'Il grido di Jaime', en: 'Jaime’s shout' },
       {
-        it: 'Sulla strada per Harrenhal [[jaime-lannister|Jaime]] ha perso la mano della spada e la ferita si infetta, ma Brienne lo convince a vivere, per vendetta. Quando di notte alcuni dei Bravi Camerati vengono a stuprarla, Jaime le dice di portare la mente lontano; lei vuole resistere. Jaime la salva di nuovo gridando “zaffiri” così forte che [[vargo-hoat|Vargo Hoat]] lo sente, e Brienne lo ringrazia. A Harrenhal Vargo li presenta a [[roose-bolton|Roose Bolton]], il cui guaritore, [[qyburn|Qyburn]], cura il moncherino di Jaime, e Jaime gli chiede di occuparsi anche delle ferite di Brienne.',
-        en: 'On the way to Harrenhal, [[jaime-lannister|Jaime]] has lost his sword hand and the wound festers, but Brienne convinces him to live, for revenge. When some of the Brave Companions come in the night to rape her, Jaime tells her to take her mind far away; she means to resist. He saves her again by shouting “sapphires” loud enough for [[vargo-hoat|Vargo Hoat]] to hear, and she thanks him. At Harrenhal Vargo presents them to [[roose-bolton|Roose Bolton]], whose healer [[qyburn|Qyburn]] tends Jaime’s stump, and Jaime asks Qyburn to see to Brienne’s wounds as well.',
+        it: 'Sulla strada per Harrenhal [[jaime-lannister|Jaime]] ha perso la mano della spada, e la ferita si infetta. Quando di notte alcuni dei Bravi Camerati vengono a stuprarla, Jaime le dice di portare la mente lontano; lei vuole resistere. Jaime la salva di nuovo gridando “zaffiri” così forte che [[vargo-hoat|Vargo Hoat]] lo sente, e Brienne lo ringrazia. A Harrenhal Vargo li presenta a [[roose-bolton|Roose Bolton]], il cui guaritore, [[qyburn|Qyburn]], cura il moncherino di Jaime, e Jaime gli chiede di occuparsi anche delle ferite di Brienne.',
+        en: 'On the way to Harrenhal, [[jaime-lannister|Jaime]] has lost his sword hand, and the wound festers. When some of the Brave Companions come in the night to rape her, Jaime tells her to take her mind far away; she means to resist. He saves her again by shouting “sapphires” loud enough for [[vargo-hoat|Vargo Hoat]] to hear, and she thanks him. At Harrenhal Vargo presents them to [[roose-bolton|Roose Bolton]], whose healer [[qyburn|Qyburn]] tends Jaime’s stump, and Jaime asks Qyburn to see to Brienne’s wounds as well.',
       },
     ),
     inBooks(
@@ -1210,8 +1218,8 @@ export const season2Chronicles = {
       [22, 165],
       { it: 'Lord di Harrenhal', en: 'Lord of Harrenhal' },
       {
-        it: 'I Bravi Camerati di Vargo Hoat, guidati da Urswyck, catturano [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] sulla strada oltre Maidenpool. Urswyck dice a Jaime che [[roose-bolton|Roose Bolton]] ha nominato Vargo lord di Harrenhal, e che la compagnia è passata dai Lannister agli Stark. I prigionieri vengono portati da Vargo mentre i suoi uomini saccheggiano un piccolo tempio. Jaime cerca di convincerlo a liberarli in cambio di un ricco riscatto da suo padre, lord Tywin. Vargo risponde che a lord Tywin manderà un messaggio.',
-        en: 'Vargo Hoat’s Brave Companions, led by Urswyck, take [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] on the road beyond Maidenpool. Urswyck tells Jaime that [[roose-bolton|Roose Bolton]] has named Vargo Lord of Harrenhal, and that the company has gone over from the Lannisters to the Starks. The captives are brought before Vargo while his men sack a small sept. Jaime tries to persuade him to release them for a high ransom from his father, Lord Tywin. Vargo answers that he will give Lord Tywin a message.',
+        it: 'I Bravi Camerati di Vargo Hoat, guidati da Urswyck, catturano [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] sulla strada oltre Maidenpool. Urswyck dice a Jaime che Vargo è stato nominato lord di Harrenhal, e Timeon che la compagnia è passata dai Lannister agli Stark. I prigionieri vengono portati da Vargo mentre i suoi uomini saccheggiano un piccolo tempio. Jaime cerca di convincerlo a liberarli in cambio di un ricco riscatto da suo padre, lord Tywin. Vargo risponde che a lord Tywin manderà un messaggio.',
+        en: 'Vargo Hoat’s Brave Companions, led by Urswyck, take [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] on the road beyond Maidenpool. Urswyck tells Jaime that Vargo has been named Lord of Harrenhal, and Timeon that the company has gone over from the Lannisters to the Starks. The captives are brought before Vargo while his men sack a small sept. Jaime tries to persuade him to release them for a high ransom from his father, Lord Tywin. Vargo answers that he will give Lord Tywin a message.',
       },
     ),
     inBooks(

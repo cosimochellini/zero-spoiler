@@ -356,8 +356,8 @@ export const season3Chronicles = {
       [27, 181],
       { it: 'Un soldato di ferrea lealtà', en: 'A soldier of iron loyalty' },
       {
-        it: 'Steelshanks Walton è uno degli uomini di [[roose-bolton|Roose Bolton]] a Harrenhal, alto e cupo, e deve il nome agli schinieri d’acciaio che porta sulle lunghe gambe. Era con le forze di Roose quando hanno preso il castello. Quando [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] vengono condotti da Roose, lui accetta di rimandare Jaime da suo padre. A Harrenhal Roose nomina Steelshanks a Jaime: un soldato di ferrea lealtà.',
-        en: 'Steelshanks Walton is one of [[roose-bolton|Roose Bolton]]’s men at Harrenhal, a tall, dour man who takes his name from the steel greaves over his long legs. He was with Roose’s force when it took the castle. When [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] are brought before Roose, he agrees to send Jaime on to his father. At Harrenhal Roose names Steelshanks to Jaime: a soldier of iron loyalty.',
+        it: 'Steelshanks Walton è uno degli uomini di [[roose-bolton|Roose Bolton]] a Harrenhal, alto e cupo, e deve il nome agli schinieri d’acciaio che porta sulle lunghe gambe. Era con le forze di Roose quando hanno preso il castello. Quando [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] vengono condotti da Roose, Roose accetta di rimandare Jaime da suo padre. A Harrenhal Roose nomina Steelshanks a Jaime: un soldato di ferrea lealtà.',
+        en: 'Steelshanks Walton is one of [[roose-bolton|Roose Bolton]]’s men at Harrenhal, a tall, dour man who takes his name from the steel greaves over his long legs. He was with Roose’s force when it took the castle. When [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] are brought before Roose, Roose agrees to send Jaime on to his father. At Harrenhal Roose names Steelshanks to Jaime: a soldier of iron loyalty.',
       },
     ),
     inBooks(
