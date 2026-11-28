@@ -1706,7 +1706,36 @@
       "hxh-en-Sevanti_Hui_Guo_Rou-424046.json",
       "hxh-en-Chapter_360-421595.json"
     ],
-    "kurton": ["hxh-en-Kurton-424562.json", "hxh-en-Chapter_361-421596.json"]
+    "kurton": ["hxh-en-Kurton-424562.json", "hxh-en-Chapter_361-421596.json"],
+    "babimyna": [
+      "hxh-en-Babimyna-425044.json",
+      "hxh-en-Chapter_371-421605.json"
+    ],
+    "tuffdy": ["hxh-en-Tuffdy-423941.json", "hxh-en-Chapter_372-421904.json"],
+    "nagmum": ["hxh-en-Nagmum-424256.json", "hxh-en-Chapter_372-421904.json"],
+    "giuliano": [
+      "hxh-en-Giuliano-424779.json",
+      "hxh-en-Chapter_372-421904.json"
+    ],
+    "orau": ["hxh-en-Orau-424200.json", "hxh-en-Chapter_372-421904.json"],
+    "theta": ["hxh-en-Theta-425487.json", "hxh-en-Chapter_374-421905.json"],
+    "wolfe": ["hxh-en-Wolfe-423911.json", "hxh-en-Chapter_376-422723.json"],
+    "sun-bin": ["hxh-en-Sun-bin-424011.json", "hxh-en-Chapter_377-416309.json"],
+    "brocco-li": [
+      "hxh-en-Brocco_Li-425473.json",
+      "hxh-en-Chapter_378-416310.json"
+    ],
+    "luini": ["hxh-en-Luini-425633.json", "hxh-en-Chapter_378-416310.json"],
+    "ittoku": ["hxh-en-Ittoku-424667.json", "hxh-en-Chapter_379-416311.json"],
+    "tsudonke": [
+      "hxh-en-Tsudonke-425740.json",
+      "hxh-en-Chapter_380-416312.json"
+    ],
+    "mizuri": ["hxh-en-Mizuri-424306.json", "hxh-en-Chapter_380-416312.json"],
+    "yushohi": ["hxh-en-Yushohi-423892.json", "hxh-en-Chapter_381-416313.json"],
+    "gantai": ["hxh-en-Gantai-424805.json", "hxh-en-Chapter_383-409101.json"],
+    "tamazo": ["hxh-en-Tamazo-423975.json", "hxh-en-Chapter_383-409101.json"],
+    "ridge": ["hxh-en-Ridge-424121.json", "hxh-en-Chapter_383-409101.json"]
   },
   "omitted": {
     "khara": "Through episode 26 / chapter 43 she addresses the twenty-four applicants as a group on the boat to Zevil Island, sends them ashore in order and announces the end of the Fourth Phase; she has no individual exchange with an archived character. The anime's frightened look at Gittarackur (episode 14) comes before his 19/33 gate. Judged from hxh-en-Khara-424601.json.",

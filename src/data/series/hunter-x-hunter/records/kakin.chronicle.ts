@@ -367,6 +367,209 @@ export const kakinChronicles = {
       },
     ),
   ],
+  // #1143: the deferred phase-3 names, filed at their owner-checked scenes.
+  'babimyna': [
+    told(
+      371,
+      { it: 'Non intralciare', en: 'Do not interfere' },
+      {
+        it: 'Negli alloggi di [[woble-hui-guo-rou|Woble]], [[kurapika|Kurapika]] chiede alle guardie di ripensare al suo corso di Nen, poi porta la regina [[oito-hui-guo-rou|Oito]] in un’altra stanza. Mentre escono, [[furykov|Furykov]], un altro soldato di [[benjamin-hui-guo-rou|Benjamin]], chiede a Babimyna se debba andare anche lui. Babimyna alza le spalle e gli dice di non intralciare la sua missione. Benjamin lo ha mandato da Woble al posto di [[vincent|Vincent]].',
+        en: 'In [[woble-hui-guo-rou|Woble]]’s quarters, [[kurapika|Kurapika]] asks the guards to reconsider his Nen course, then takes Queen [[oito-hui-guo-rou|Oito]] to another room. As they leave, [[furykov|Furykov]], another of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers, asks Babimyna whether he should go too. Babimyna shrugs it off and tells him not to interfere with his mission. Benjamin sent him to Woble in [[vincent|Vincent]]’s place.',
+      },
+    ),
+    told(
+      374,
+      { it: 'Il permesso', en: 'Permission' },
+      {
+        it: '[[sakata|Sakata]] chiede a [[kurapika|Kurapika]] cosa stia succedendo nella stanza 1013. Prima di rispondere, Kurapika guarda Babimyna, il soldato di [[benjamin-hui-guo-rou|Benjamin]] presente nella stanza, per avere il suo permesso, e Babimyna glielo concede. Kurapika spiega a Sakata che la stanza 1013 è vuota e ipotizza che sia una difesa della bestia di Nen di [[marayam-hui-guo-rou|Marayam]].',
+        en: '[[sakata|Sakata]] asks [[kurapika|Kurapika]] what is happening in Room 1013. Before answering, Kurapika looks to Babimyna, the soldier of [[benjamin-hui-guo-rou|Benjamin]]’s in the room, for permission, and Babimyna lets them go ahead. Kurapika tells Sakata that Room 1013 is empty and guesses that it is a defence of [[marayam-hui-guo-rou|Marayam]]’s Nen beast.',
+      },
+    ),
+  ],
+  'tuffdy': [
+    told(
+      372,
+      { it: 'Il doppio di Hanzo', en: 'Hanzo’s double' },
+      {
+        it: 'Alle dieci, [[hanzo|Hanzo]] va a dormire e manda il suo doppio a indagare. Sveglia Tuffdy, una delle guardie di [[momoze-hui-guo-rou|Momoze]], e gli racconta che [[benjamin-hui-guo-rou|Benjamin]] vuole assumerlo e che faranno ricadere l’omicidio su [[nagmum|Nagmum]] con prove false. Tuffdy chiede come abbia fatto a scoprirlo, e così confessa. Hanzo gli rivela che aveva ristretto i sospettati a lui e a Nagmum, poi lo uccide e simula un suicidio.',
+        en: 'At ten, [[hanzo|Hanzo]] goes to bed and sends his double to investigate. He wakes Tuffdy, one of [[momoze-hui-guo-rou|Momoze]]’s guards, and tells him that [[benjamin-hui-guo-rou|Benjamin]] wants to hire him and that they will frame [[nagmum|Nagmum]] for the murder with forged evidence. Tuffdy asks how Hanzo knew it was him, and so confesses. Hanzo reveals that he had narrowed the suspects to him and Nagmum, then kills him and stages it as a suicide.',
+      },
+    ),
+  ],
+  'nagmum': [
+    told(
+      372,
+      { it: 'Un nome come esca', en: 'A name as bait' },
+      {
+        it: 'Nagmum è una delle guardie di [[momoze-hui-guo-rou|Momoze]]. Dopo la sua morte, [[hanzo|Hanzo]] restringe i sospettati a due: Nagmum e [[tuffdy|Tuffdy]], le due guardie che erano in pausa. Con il suo doppio, Hanzo racconta a Tuffdy che le prove false faranno ricadere la colpa su Nagmum. Tuffdy ci crede e si tradisce. Nagmum non è presente nella scena.',
+        en: 'Nagmum is one of [[momoze-hui-guo-rou|Momoze]]’s guards. After her death, [[hanzo|Hanzo]] narrows the suspects down to two: Nagmum and [[tuffdy|Tuffdy]], the two guards who were on break. Through his double, Hanzo tells Tuffdy that forged evidence will pin the blame on Nagmum. Tuffdy believes him and gives himself away. Nagmum is not in the scene.',
+      },
+    ),
+  ],
+  'giuliano': [
+    told(
+      372,
+      { it: 'Il libro di Tyson', en: 'Tyson’s book' },
+      {
+        it: '[[tyson-hui-guo-rou|Tyson]] chiede alle sue guardie cosa pensino del suo libro. [[izunavi|Izunabi]] ammette di non averlo ancora letto, mentre Giuliano mente e dice che gli è piaciuto. Poi Giuliano chiede a Izunabi cosa sia la piccola creatura che hanno sulle spalle. Izunabi non lo sa, ma non la crede una minaccia. Giuliano nota che la creatura non c’è sulla spalla di [[orau|Orau]], e ne deduce che faccia una distinzione.',
+        en: '[[tyson-hui-guo-rou|Tyson]] asks her guards what they thought of her book. [[izunavi|Izunavi]] admits that he has not read it yet, while Giuliano lies and says that he enjoyed it. Then Giuliano asks Izunavi about the small creature resting on their shoulders. Izunavi does not know, but does not think it is a threat. Giuliano points out that the creature is not on [[orau|Orau]], so it must draw some line.',
+      },
+    ),
+    told(
+      375,
+      { it: 'Gli occhietti', en: 'The eye-wogs' },
+      {
+        it: '[[tyson-hui-guo-rou|Tyson]] riunisce le sue guardie e predica il potere dell’amore e del suo libro; tutti applaudono. [[izunavi|Izunabi]] e Giuliano si chiedono ancora cosa siano le piccole creature che hanno sulle spalle. La bestia di Nen di Tyson è un emettitore: crea occhietti che si attaccano a chi riceve il suo libro e raccolgono la sua aura in cambio di felicità. Chi infrange l’unico tabù del libro riceve una punizione severa.',
+        en: '[[tyson-hui-guo-rou|Tyson]] holds a meeting with her guards and preaches the power of love and of her book; everyone applauds. [[izunavi|Izunavi]] and Giuliano still wonder about the small creatures on their shoulders. Tyson’s Nen beast is an Emitter: it creates eye-wogs that stick to whoever receives her book and collect their aura in exchange for happiness. Breaking the book’s one taboo brings a severe punishment.',
+      },
+    ),
+  ],
+  'orau': [
+    told(
+      372,
+      { it: 'Nessuna creatura', en: 'No creature' },
+      {
+        it: 'Orau è uno dei soldati che [[benjamin-hui-guo-rou|Benjamin]] ha mandato presso gli altri principi, come guardie e come spie; lui sta con [[tyson-hui-guo-rou|Tyson]]. Le guardie di Tyson hanno sulle spalle delle piccole creature, nate dalla bestia di Nen della principessa. [[giuliano|Giuliano]] fa notare a [[izunavi|Izunabi]] che sulla spalla di Orau non ce n’è nessuna, e ne deduce che le creature facciano una distinzione.',
+        en: 'Orau is one of the soldiers [[benjamin-hui-guo-rou|Benjamin]] has sent to the other princes as guards and spies; he is with [[tyson-hui-guo-rou|Tyson]]. Tyson’s guards carry small creatures on their shoulders, spawned by her Nen beast. [[giuliano|Giuliano]] points out to [[izunavi|Izunavi]] that there is none on Orau’s shoulder, and concludes that the creatures must draw some line.',
+      },
+    ),
+  ],
+  'theta': [
+    told(
+      376,
+      { it: 'La prova dell’acqua', en: 'The water divination' },
+      {
+        it: '[[danjin|Danjin]] riferisce a [[tserriednich-hui-guo-rou|Tserriednich]] la morte di [[myuhan|Myuhan]]. Il principe ipotizza che [[kurapika|Kurapika]] sia un manipolatore che deve insegnare il Nen per attivare la sua capacità. Teta resta colpita dalla rapidità del suo ragionamento e ripensa alla ferita che la bestia del principe le ha lasciato. Poi Tserriednich vuole fare la prova dell’acqua: è uno specialista, e l’acqua bolle, si sporca e manda un odore putrido, con orrore di Teta.',
+        en: '[[danjin|Danjin]] reports [[myuhan|Myuhan]]’s death to [[tserriednich-hui-guo-rou|Tserriednich]]. The prince suggests that [[kurapika|Kurapika]] may be a Manipulator who must teach Nen to activate his ability. Theta is struck by how fast he reasons and thinks back to the wound his beast left on her. Then Tserriednich wants to take the water divination test: he is a Specialist, and the water boils, turns filthy and gives off a putrid smell, to Theta’s horror.',
+      },
+    ),
+  ],
+  'wolfe': [
+    told(
+      376,
+      { it: 'Legittima difesa', en: 'Self-defence' },
+      {
+        it: 'Wolfe, una guardia della regina [[unma-hui-guo-rou|Unma]], sorvegliava con [[furykov|Furykov]] la porta di [[benjamin-hui-guo-rou|Benjamin]] quando [[camilla-hui-guo-rou|Camilla]] gli ha sparato alla testa. Al processo davanti a [[cleapatro|Cleapatro]], il legale di Camilla sostiene che lei ha sparato a Furykov e a Wolfe perché le puntavano contro le armi e temeva per la sua vita. Cleapatro rinvia il processo e mette sotto sorveglianza entrambi i principi.',
+        en: 'Wolfe, a guard of Queen [[unma-hui-guo-rou|Unma]]’s, was guarding [[benjamin-hui-guo-rou|Benjamin]]’s door with [[furykov|Furykov]] when [[camilla-hui-guo-rou|Camilla]] shot him in the head. At the trial before [[cleapatro|Cleapatro]], Camilla’s lawyer argues that she shot Furykov and Wolfe because their guns were pointed at her and she feared for her life. Cleapatro postpones the trial and puts both princes under surveillance.',
+      },
+    ),
+  ],
+  'sun-bin': [
+    told(
+      377,
+      { it: 'Draghi selvaggi', en: 'Wild firedrakes' },
+      {
+        it: 'Un gruppo dei Cha-R chiede alla Brigata Fantasma di lasciare il suo tavolo nella mensa del quinto livello. Il capo del gruppo ferma le pistole dei suoi uomini, invita i Ragni ad andarsene in silenzio e offre loro di unirsi ai Cha-R; [[chrollo|Quoll]] rifiuta. Poi il capo chiede a Sun-bin cosa ne pensi. Sun-bin risponde che sono draghi selvaggi, impossibili da domare, e che non si preoccupano di nascondere il Nen. Dice di odiare il sangue, ma il capo lo chiama bugiardo.',
+        en: 'A Cha-R group asks the Phantom Troupe to leave its table in the Tier 5 dining hall. The group’s leader stops his men’s guns, tells the Spiders to move on quietly and offers them a place in the Cha-R; [[chrollo|Chrollo]] declines. Then the leader asks Sun-bin what he thinks. Sun-bin answers that they are wild firedrakes that cannot be tamed, and that they do not care about hiding their Nen. He says he hates blood, but the leader calls him a liar.',
+      },
+    ),
+  ],
+  'brocco-li': [
+    told(
+      378,
+      { it: 'L’etichetta del potere', en: 'The etiquette of power' },
+      {
+        it: 'Brocco Li, il capo dei Cha-R, parla al telefono con [[onior|Onior]], il capo degli Xi-Yu, mentre se ne sta tra i suoi animali. Dice che la Brigata Fantasma non ha l’etichetta di chi ha il potere: selvaggi che non nascondono gli artigli e a cui non importa di vivere o morire. Alcuni dei suoi giovani, aggiunge, sono loro ammiratori segreti. I due vogliono decidere quando i Ragni si scontreranno con gli Heil-Ly, e ordinano ai loro vice di trovare [[hisoka|Hisoka]] prima di loro.',
+        en: 'Brocco Li, the Cha-R boss, talks on the phone with [[onior|Onior]], the Xi-Yu boss, while lounging among his animals. He says the Phantom Troupe lack the etiquette of those with power: savages who do not hide their talons and do not care whether they live or die. Some of his young associates, he adds, are secret fans of theirs. The two want to control when the Spiders clash with the Heil-Ly, and order their underbosses to find [[hisoka|Hisoka]] before the Spiders do.',
+      },
+    ),
+  ],
+  'luini': [
+    told(
+      378,
+      { it: 'I suoi idoli', en: 'His idols' },
+      {
+        it: 'Luini è uno dei membri degli Heil-Ly che [[morena|Morena]] bacia, trasmettendogli la sua capacità. Travestito da soldato, uccide venti passeggeri al terzo livello; l’unica testimone lo descrive con una cicatrice a mezzaluna sulla guancia sinistra. Al quinto livello uccide anche il mafioso dei Cha-R che guida [[nobunaga|Nobunaga]], [[phinks|Phinks]] e [[feitan|Feitan]] nel magazzino. Poi li spia da un’apertura nel soffitto: sono i suoi idoli, e vuole distruggere il mondo con loro.',
+        en: 'Luini is one of the Heil-Ly members [[morena|Morena]] kisses, passing her ability on to him. Disguised as a soldier, he kills twenty passengers on Tier 3; the only witness describes him with a crescent scar on his left cheek. On Tier 5 he also kills the Cha-R man guiding [[nobunaga|Nobunaga]], [[phinks|Phinks]] and [[feitan|Feitan]] through the warehouse. Then he spies on them through an opening in the ceiling: they are his idols, and he wants to destroy the world with them.',
+      },
+    ),
+    told(
+      379,
+      { it: 'La testimone', en: 'The witness' },
+      {
+        it: 'La testimone che descrive Luini a [[mizaistom-nana|Mizaistom]] è [[cashew|Cashew]], anche lei degli Heil-Ly: insieme hanno deciso di mescolare verità e menzogne, e Luini le ha chiesto di descrivere bene la sua cicatrice per vedere quanto ci mettono a trovarlo. Se lo scoprono, userà la sua capacità per fuggire: può spostarsi da una stanza chiusa con una sola porta. Uccide altre guardie del magazzino dei Cha-R e vuole collaborare con i Ragni.',
+        en: 'The witness who describes Luini to [[mizaistom-nana|Mizaistom]] is [[cashew|Cashew]], also of the Heil-Ly: together they decided to mix truth with lies, and Luini asked her to describe his scar well, to see how long they take to find him. If he is found, he will use his ability to escape: he can travel out of a sealed room with a single door. He kills more of the Cha-R warehouse guards and wants to work with the Spiders.',
+      },
+    ),
+  ],
+  'ittoku': [
+    told(
+      379,
+      { it: 'Il consigliere', en: 'The consigliere' },
+      {
+        it: 'Nella mensa centrale del quinto livello, [[franklin|Franklin]] mangia da solo quando lo raggiunge Ittoku, il consigliere dei Cha-R. Ittoku gli chiede se anche lui dia la caccia a [[hisoka|Hisoka]], poi gli dice che alcune guardie del magazzino sono state uccise e altre rapite. Franklin risponde che la Brigata non c’entra. Mentre se ne va, Ittoku gli chiede se Hisoka sia l’unico motivo per cui i Ragni sono a bordo. Franklin risponde che sono anche ladri, ma che Hisoka viene prima.',
+        en: 'In the Tier 5 central dining hall, [[franklin|Franklin]] is eating alone when Ittoku, the Cha-R consigliere, joins him. Ittoku asks whether he is hunting [[hisoka|Hisoka]] too, then tells him that some of the warehouse guards were killed and others taken. Franklin answers that the Troupe had nothing to do with it. As he leaves, Ittoku asks whether Hisoka is the only reason the Spiders are aboard. Franklin answers that they are thieves too, but Hisoka comes first.',
+      },
+    ),
+  ],
+  'tsudonke': [
+    told(
+      380,
+      { it: 'Un ammiratore segreto', en: 'A secret fan' },
+      {
+        it: '[[ken-i-wang|Ken’i]] porta [[feitan|Feitan]], [[phinks|Phinks]] e [[nobunaga|Nobunaga]] nella base dei Cha-R e mostra loro le riprese dell’uomo entrato nel magazzino. In cambio del loro aiuto per trovare l’assassino, li affianca a Tsudonke e alla sua squadra. Tsudonke si presenta come supervisore e spiega che a bordo ci sono circa duecentocinquanta Cha-R. Fuori resta calmo, ma dentro di sé vorrebbe chiedere ai Ragni un autografo.',
+        en: '[[ken-i-wang|Ken’i]] takes [[feitan|Feitan]], [[phinks|Phinks]] and [[nobunaga|Nobunaga]] to the Cha-R base and shows them the footage of the man who entered the warehouse. In exchange for their help in hunting the killer, he pairs them with Tsudonke and his squad. Tsudonke introduces himself as a supervisor and explains that about two hundred and fifty Cha-R are aboard. He stays calm, but inside he would like to ask the Spiders for their autographs.',
+      },
+    ),
+  ],
+  'mizuri': [
+    told(
+      380,
+      { it: 'Il biglietto VVIP', en: 'The VVIP ticket' },
+      {
+        it: 'Dopo gli omicidi, al terzo livello e sotto vige il coprifuoco. Il caporale Mizuri e i suoi soldati trovano [[illumi|Illumi]] e [[kalluto|Carte]] al terzo livello e chiedono i biglietti. Mizuri si chiede perché un VVIP sia nei livelli inferiori e insiste per riaccompagnarli, ma Illumi rifiuta. Arrivano [[botobai-gigante|Botobai]] e [[mizaistom-nana|Mizaistom]], che spiegano che Illumi è un Hunter, e i soldati se ne vanno.',
+        en: 'After the murders, a curfew holds on Tier 3 and below. Corporal Mizuri and his soldiers find [[illumi|Illumi]] and [[kalluto|Kalluto]] on Tier 3 and ask for their tickets. Mizuri wonders why a VVIP is in the lower tiers and insists on escorting them back, but Illumi refuses. [[botobai-gigante|Botobai]] and [[mizaistom-nana|Mizaistom]] arrive and explain that Illumi is a Hunter, and the soldiers leave.',
+      },
+    ),
+  ],
+  'yushohi': [
+    told(
+      381,
+      { it: 'Il cambio', en: 'The switch' },
+      {
+        it: '[[rihan|Rihan]] fa divorare la bestia di [[sale-sale-hui-guo-rou|Saresare]] dalla sua capacità, ma per quarantotto ore non potrà usare il Nen. Chiede allora di scambiarsi di posto con Yushohi, la cui capacità è la più adatta a un omicidio. Yushohi, di guardia a [[fugetsu-hui-guo-rou|Fugetsu]], riferisce che la sua bestia forse la teletrasporta. Aveva attaccato a Fugetsu una Stinger Ball, la piccola sfera alata da cui parte la sua capacità, ma la principessa si è allontanata. Poi riceve l’ordine del cambio.',
+        en: '[[rihan|Rihan]]’s ability devours [[sale-sale-hui-guo-rou|Salé-salé]]’s beast, but he cannot use Nen for forty-eight hours. He asks to switch places with Yushohi, whose ability is the best suited to an assassination. Yushohi, guarding [[fugetsu-hui-guo-rou|Fugetsu]], reports that her beast may teleport her. He had attached a Stinger Ball to her, the small winged orb that starts his ability, but she got away. Then he receives the order to switch.',
+      },
+    ),
+    told(
+      382,
+      { it: 'Missione compiuta', en: 'Mission accomplished' },
+      {
+        it: 'Nella stanza di [[sale-sale-hui-guo-rou|Saresare]], il principe è disteso sul letto e sembra non respirare. Una donna prova a rianimarlo e un’altra chiama aiuto. Yushohi resta a guardare e comunica via radio a [[benjamin-hui-guo-rou|Benjamin]] che l’omicidio è riuscito. Sono le otto di sera dell’ottavo giorno di viaggio, e il primo banchetto della domenica sta per cominciare.',
+        en: 'In [[sale-sale-hui-guo-rou|Salé-salé]]’s room, the prince lies on his bed and does not seem to be breathing. One woman tries to revive him and another shouts for help. Yushohi stands by and reports over the radio to [[benjamin-hui-guo-rou|Benjamin]] that the assassination has succeeded. It is eight in the evening of the eighth day of the voyage, and the first Sunday banquet is about to begin.',
+      },
+    ),
+  ],
+  'gantai': [
+    told(
+      383,
+      { it: 'Il primo banchetto', en: 'The first banquet' },
+      {
+        it: 'Gantai e [[tamazo|Tamazo]], i presentatori che avevano aperto la cerimonia di partenza, conducono il primo banchetto della domenica. Accolgono gli ospiti e annunciano un concerto della famiglia reale, a cui [[sale-sale-hui-guo-rou|Saresare]] non parteciperà perché malato. Presentano ogni esibizione e la lodano alla fine, e dopo l’intervallo tengono un talk show. Dopo l’assolo di pianoforte di [[keeney|Keeney]] presentano [[melody|Melody]], Hunter musicista, per il suo assolo di flauto.',
+        en: 'Gantai and [[tamazo|Tamazo]], the hosts who opened the departure ceremony, host the first Sunday banquet. They welcome the guests and announce a concert by the royal family, in which [[sale-sale-hui-guo-rou|Salé-salé]] will not take part because he is ill. They introduce each act and praise it afterwards, and after the intermission they put on a talk show. After [[keeney|Keeney]]’s piano solo they introduce [[melody|Melody]], a Music Hunter, for her flute solo.',
+      },
+    ),
+  ],
+  'tamazo': [
+    told(
+      383,
+      { it: 'I presentatori del concerto', en: 'Hosting the concert' },
+      {
+        it: 'Tamazo conduce con [[gantai|Gantai]] il primo banchetto della domenica, come aveva fatto con la cerimonia di partenza. Annunciano che la famiglia reale ha organizzato un concerto e che [[sale-sale-hui-guo-rou|Saresare]] non potrà esibirsi per una malattia, ma promettono molte esibizioni. Presentano [[melody|Melody]] come una Hunter musicista che suona molti strumenti, il flauto più di tutti. Il suo assolo incanta chiunque lo senta.',
+        en: 'Tamazo hosts the first Sunday banquet with [[gantai|Gantai]], as she did the departure ceremony. They announce that the royal family has planned a concert and that [[sale-sale-hui-guo-rou|Salé-salé]] cannot perform because of an illness, but promise many acts. They introduce [[melody|Melody]] as a Music Hunter who plays many instruments, the flute above all. Her solo entrances everyone who hears it.',
+      },
+    ),
+  ],
+  'ridge': [
+    told(
+      383,
+      { it: 'La sfida di rap', en: 'The rap battle' },
+      {
+        it: 'Al primo banchetto della domenica, la famiglia reale offre un concerto e anche alcune guardie salgono sul palco. Ridge è uno degli Hunter assunti da [[luzurus-hui-guo-rou|Loozlus]] per proteggerlo, come [[basho|Basho]]. Al banchetto i due si sfidano in una gara di rap freestyle, che Ridge prende molto sul serio. Tra le altre esibizioni, [[giuliano|Giuliano]] e [[izunavi|Izunabi]] suonano insieme del rock.',
+        en: 'At the first Sunday banquet, the royal family puts on a concert, and some of the guards take the stage too. Ridge is one of the Hunters [[luzurus-hui-guo-rou|Luzurus]] hired to guard him, as is [[basho|Basho]]. At the banquet the two face each other in a freestyle rap battle, which Ridge takes very seriously. Among the other acts, [[giuliano|Giuliano]] and [[izunavi|Izunavi]] play rock together.',
+      },
+    ),
+  ],
   'benjamin-hui-guo-rou': [
     told(
       349,
@@ -2845,6 +3048,22 @@ export const kakinChronicles = {
   ],
   'cleapatro': [
     told(
+      371,
+      { it: 'Nessuna accusa', en: 'No charges' },
+      {
+        it: 'Dopo la morte di [[barrigen|Barrigen]], [[sakata|Sakata]] chiama Cleapatro, che presiede la Corte suprema al primo livello, e le chiede di accusare la regina [[seiko-hui-guo-rou|Seiko]] di complicità nell’omicidio e di aver tramato contro [[woble-hui-guo-rou|Woble]]. Cleapatro respinge subito la richiesta: le prove indiziarie sono facili da fabbricare e non superano la protezione della famiglia reale. Manda però un investigatore a sorvegliare per settantadue ore la stanza 1010.',
+        en: 'After [[barrigen|Barrigen]]’s death, [[sakata|Sakata]] calls Cleapatro, who sits at the Supreme Court on Tier 1, and asks her to charge Queen [[seiko-hui-guo-rou|Seiko]] as an accomplice to the murder and with plotting against [[woble-hui-guo-rou|Woble]]. Cleapatro turns him down at once: circumstantial evidence is easy to fabricate and does not clear the royal family’s privilege protection. She does send an investigator to watch Room 1010 for seventy-two hours.',
+      },
+    ),
+    told(
+      376,
+      { it: 'Il processo', en: 'The trial' },
+      {
+        it: 'Cleapatro presiede l’udienza tra [[benjamin-hui-guo-rou|Benjamin]] e [[camilla-hui-guo-rou|Camilla]]. Il legale di Camilla sostiene che lei ha sparato per difendersi da [[musse|Musse]] e dalle guardie di Benjamin, e chiede che Musse le sia consegnato. [[balsamilco|Balsamilco]], per Benjamin, obietta che Camilla ha sparato decine di colpi a un uomo disarmato. Cleapatro rinvia il processo e confina entrambi i principi nell’area VVIP sotto sorveglianza finché Musse non sarà trovato.',
+        en: 'Cleapatro presides over the hearing between [[benjamin-hui-guo-rou|Benjamin]] and [[camilla-hui-guo-rou|Camilla]]. Camilla’s lawyer argues that she fired in self-defence against [[musse|Musse]] and Benjamin’s guards, and demands that Musse be handed over. [[balsamilco|Balsamilco]], for Benjamin, objects that she fired dozens of shots at an unarmed man. Cleapatro postpones the trial and confines both princes to the VVIP area under surveillance until Musse is found.',
+      },
+    ),
+    told(
       412,
       { it: 'Le cause di Beyond', en: 'Beyond’s lawsuits' },
       {
@@ -2855,6 +3074,14 @@ export const kakinChronicles = {
   ],
   'hinrigh': [
     told(
+      378,
+      { it: 'Le famiglie numerose', en: 'Large families' },
+      {
+        it: '[[onior|Onior]] ordina al suo vice, Hinrigh, di trovare [[hisoka|Hisoka]] prima dei Ragni. Hinrigh dice ai suoi uomini di procurarsi la lista dei passeggeri e di cercare tra gli uomini che viaggiano soli, poi tra le famiglie di più di tre persone, con anziani e bambini. Spiega che se Hisoka non è tra chi viaggia solo, sta prendendo precauzioni, e che probabilmente si è imbarcato di nascosto. Chiede di far controllare documenti e biglietti tramite una regina.',
+        en: '[[onior|Onior]] orders his underboss, Hinrigh, to find [[hisoka|Hisoka]] before the Spiders do. Hinrigh tells his men to get the passenger list and search the men travelling alone, then the families of more than three, elderly and children included. He explains that if Hisoka is not among those travelling alone, he is taking precautions, and has most likely stowed away. He asks for the soldiers to check IDs and tickets through a queen.',
+      },
+    ),
+    told(
       406,
       { it: 'Vendicare Lynch', en: 'Avenging Lynch' },
       {
@@ -2864,6 +3091,14 @@ export const kakinChronicles = {
     ),
   ],
   'morena': [
+    told(
+      378,
+      { it: 'Il contagio', en: 'Contagion' },
+      {
+        it: 'Nella stanza 302, Morena, la giovane capa degli Heil-Ly, ringrazia i ventidue membri che l’hanno seguita quando ha preso il nome della famiglia. Dice di non tenere a niente al mondo, nemmeno a sé stessa. Poi li bacia uno a uno, trasmettendo loro la sua capacità, Contagion: salgono di livello uccidendo, e al livello venti ottengono una capacità. Toccandosi la cicatrice, Morena trova la spinta per distruggere questo mondo.',
+        en: 'In Room 302, Morena, the young head of the Heil-Ly, thanks the twenty-two members who followed her when she took over the family name. She says she cares about nothing in the world, not even herself. Then she kisses them one by one, passing on her ability, Contagion: they level up by killing, and at level twenty they gain an ability. Tracing her scar, Morena finds the drive to destroy this world.',
+      },
+    ),
     told(
       405,
       { it: 'L’inizio della fine', en: 'The beginning of the end' },
@@ -3018,6 +3253,22 @@ export const kakinChronicles = {
     ),
   ],
   'coventoba': [
+    told(
+      374,
+      { it: 'La prima moneta', en: 'The first coin' },
+      {
+        it: 'Mentre [[zhang-lei-hui-guo-rou|Chowrai]] fa colazione, sente qualcosa cadere dietro di sé: una piccola moneta. Le due guardie presenti dicono che è caduta dal nulla. Coventoba, un soldato di [[benjamin-hui-guo-rou|Benjamin]] assegnato al principe, la raccoglie e gliela porge, senza dire che è caduta dalla bocca della bestia di Nen di Chowrai, né che un’altra era caduta il giorno prima. Sulla moneta ci sono un fiore e il numero uno.',
+        en: 'As [[zhang-lei-hui-guo-rou|Zhang Lei]] eats breakfast, he hears something fall behind him: a small coin. The two guards present say that it dropped out of nowhere. Coventoba, one of [[benjamin-hui-guo-rou|Benjamin]]’s soldiers posted with the prince, picks it up and hands it to him, without saying that it fell from the mouth of Zhang Lei’s Nen beast, or that another one fell the day before. The coin bears a flower and the number one.',
+      },
+    ),
+    told(
+      376,
+      { it: 'Le condizioni della moneta', en: 'The coin’s conditions' },
+      {
+        it: '[[zhang-lei-hui-guo-rou|Chowrai]] trova un’altra moneta e ora sa che arriva dalla sua bestia di Nen. Coventoba ipotizza che la moneta dia capacità speciali a chi la possiede, una volta soddisfatte certe condizioni. Non si sa ancora quali siano le condizioni né quali capacità conceda. Il soldato di [[benjamin-hui-guo-rou|Benjamin]] è l’unico a sapere della prima moneta.',
+        en: '[[zhang-lei-hui-guo-rou|Zhang Lei]] finds another coin and now knows that it comes from his Nen beast. Coventoba reasons that the coin grants special abilities to whoever holds it once certain conditions are met. Neither the conditions nor the abilities are known yet. The soldier of [[benjamin-hui-guo-rou|Benjamin]]’s is the only one who knows about the first coin.',
+      },
+    ),
     told(
       417,
       { it: 'Una moneta da 10', en: 'A coin worth 10' },

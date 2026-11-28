@@ -4,26 +4,35 @@ import type { CharacterStatus } from '~/lib/view/records'
 
 import type { HunterSaga } from './saga'
 
-type Dossier = HunterSaga['dossiers'][string]
-type Name = Record<'en' | 'it', string>
+/** A character's dossier in this series. */
+export type Dossier = HunterSaga['dossiers'][string]
+/** A record of this series. */
+export type Entry = HunterSaga['entries'][number]
+/** A text in both languages. */
+export type Name = Record<'en' | 'it', string>
 
-interface Dated {
+export interface Dated {
   chapter: number
   episode: 148
   source: 'chapter'
 }
 
 /** A dated fact of this phase: manga-only, episode 148 only orders it. */
-function at(chapter: number): Dated {
+export function at(chapter: number): Dated {
   return { episode: 148, chapter, source: 'chapter' }
 }
 
-function link(character: string, type: Name, summary: Name): Relationship {
+/** One exchange of a selection. */
+export function link(
+  character: string,
+  type: Name,
+  summary: Name,
+): Relationship {
   return { character, type, summary }
 }
 
 /** One record of the phase: its gate, its first facts and its exchanges. */
-interface Filing {
+export interface Filing {
   affiliation: Name
   chapter: number
   id: ArtId
@@ -38,16 +47,16 @@ interface Filing {
   summary: Name
 }
 
-const BENJAMIN_ARMY = {
+export const BENJAMIN_ARMY = {
   it: 'Esercito privato di Benjamin',
   en: 'Benjamin’s private army',
 }
-const BENJAMIN_SOLDIER = {
+export const BENJAMIN_SOLDIER = {
   it: 'Soldato privato di Benjamin',
   en: 'Benjamin’s private soldier',
 }
-const GUARDED = { it: 'Principe che sorveglia', en: 'Prince he guards' }
-const COMMANDER = { it: 'Comandante', en: 'Commander' }
+export const GUARDED = { it: 'Principe che sorveglia', en: 'Prince he guards' }
+export const COMMANDER = { it: 'Comandante', en: 'Commander' }
 const ZHANG_LEI_GUARDS = { it: 'Guardie di Chowrai', en: 'Zhang Lei’s guards' }
 const LENT_GUARD = {
   it: 'Guardia prestata al quattordicesimo principe',
@@ -59,7 +68,9 @@ const LENT_BY = { it: 'Principe che lo ha prestato', en: 'Prince who lent him' }
  * Chapters 401–420, the last phase of Kakin (#1138). Every gate is an
  * explicit naming scene in the phase inventory,
  * `docs/content-provenance/hunter-x-hunter-kakin-phase-5.md`, or, for the
- * records #1142 moved earlier (Bill, Balsamilco, Hashito, Sakata), in phase 2's.
+ * records #1142 moved earlier (Bill, Balsamilco, Hashito, Sakata), in phase
+ * 2's, and for those #1143 moved (Cleapatro, Coventoba, Hinrigh, Morena), in
+ * phase 3's.
  */
 const FILINGS: Filing[] = [
   {
@@ -327,12 +338,14 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 371, when Sakata calls her (#1143).
     id: 'cleapatro',
-    chapter: 404,
+    chapter: 371,
+    met: 404,
     name: { it: 'Cleapatro', en: 'Cleapatro' },
     summary: {
-      it: 'Presiede la Corte suprema della nave. Benjamin fa sapere alla Corte che tutte le accuse vengono ritirate.',
-      en: 'The ship’s Supreme Magistrate. Benjamin has the court told that all the charges are dropped.',
+      it: 'Presiede la Corte suprema della nave. Respinge la richiesta di Sakata di accusare la regina Seiko e manda un investigatore a sorvegliare la sua stanza per 72 ore.',
+      en: 'The ship’s Supreme Magistrate. She turns down Sakata’s request to charge Queen Seiko and sends an investigator to watch her room for 72 hours.',
     },
     role: { it: 'Giudice della Corte suprema', en: 'Supreme Magistrate' },
     affiliation: { it: 'Corte suprema di Cakin', en: 'Kakin Supreme Court' },
@@ -348,8 +361,9 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 378, as the Xi-Yu underboss (#1143).
     id: 'hinrigh',
-    chapter: 404,
+    chapter: 378,
     name: { it: 'Hinrigh', en: 'Hinrigh' },
     summary: {
       it: 'Il vicecapo degli Xi-Yu. Guida la ricerca di Hisoka da parte della famiglia.',
@@ -370,12 +384,13 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 378, as the Heil-Ly boss in Room 302 (#1143).
     id: 'morena',
-    chapter: 405,
+    chapter: 378,
     name: { it: 'Morena', en: 'Morena' },
     summary: {
-      it: 'La giovane a capo degli Heil-Ly. Per i Cha-R è una discendente reale senza diritti di successione.',
-      en: 'The young head of the Heil-Ly. The Cha-R describe her as a royal descendant with no right to the succession.',
+      it: 'La giovane capa degli Heil-Ly. Con un bacio trasmette la sua capacità di Nen, Contagion, ai ventidue membri che la seguono.',
+      en: 'The young head of the Heil-Ly. With a kiss, she passes her Nen ability, Contagion, to the twenty-two members who follow her.',
     },
     role: { it: 'Capo degli Heil-Ly', en: 'Heil-Ly boss' },
     affiliation: { it: 'Famiglia Heil-Ly', en: 'Heil-Ly Family' },
@@ -561,12 +576,14 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 374, in his caption as he hands over the coin (#1143).
     id: 'coventoba',
-    chapter: 417,
+    chapter: 374,
+    met: 417,
     name: { it: 'Coventoba', en: 'Coventoba' },
     summary: {
-      it: 'Un soldato di Benjamin assegnato a Chowrai. Un altro soldato riferisce che la bestia del principe lo ha manipolato e che ha chiesto di essere trattenuto.',
-      en: 'One of Benjamin’s soldiers, posted with Zhang Lei. Another soldier reports that the prince’s beast manipulated him and that he asked to be held.',
+      it: 'Un soldato di Benjamin assegnato a Chowrai. Raccoglie una moneta caduta dalla bocca della bestia del principe e gliela porge, senza dire da dove venga.',
+      en: 'One of Benjamin’s soldiers, posted with Zhang Lei. He picks up a coin that falls from the mouth of the prince’s beast and hands it over, without saying where it came from.',
     },
     role: BENJAMIN_SOLDIER,
     affiliation: BENJAMIN_ARMY,
@@ -579,7 +596,8 @@ const FILINGS: Filing[] = [
   },
 ]
 
-function dossierOf(filing: Filing): Dossier {
+/** A filing's dossier: role, log, opening facts and its one selection. */
+export function dossierOf(filing: Filing): Dossier {
   const opened = at(filing.chapter)
   return {
     role: filing.role,
@@ -595,8 +613,9 @@ function dossierOf(filing: Filing): Dossier {
   }
 }
 
-export const KAKIN_PHASE_5: Pick<HunterSaga, 'dossiers' | 'entries'> = {
-  entries: FILINGS.map(({ id, chapter, name, summary }) => ({
+/** A filing's record: a manga-only character, at episode 148. */
+export function entryOf({ id, chapter, name, summary }: Filing): Entry {
+  return {
     id,
     kind: 'character',
     source: 'chapter',
@@ -605,7 +624,11 @@ export const KAKIN_PHASE_5: Pick<HunterSaga, 'dossiers' | 'entries'> = {
     name,
     summary,
     visual: { art: id, tint: 'violet' },
-  })),
+  }
+}
+
+export const KAKIN_PHASE_5: Pick<HunterSaga, 'dossiers' | 'entries'> = {
+  entries: FILINGS.map((filing) => entryOf(filing)),
   dossiers: Object.fromEntries(
     FILINGS.map((filing) => [filing.id, dossierOf(filing)]),
   ),

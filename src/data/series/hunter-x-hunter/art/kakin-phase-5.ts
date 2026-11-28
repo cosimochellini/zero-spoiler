@@ -192,6 +192,30 @@ const BALSAMILCO_BOX: Stroke[] = [
   shadow(80, 168, 58),
 ]
 
+/**
+ * A handgun in 3/4 whose barrel has turned into a snake, in tint: Hinrigh's
+ * Biohazard turns the soldiers' guns into snakes, chapter 390. No eyes on
+ * the snake; the kind of gun is a frame check.
+ */
+const HINRIGH_BIOHAZARD: Stroke[] = [
+  { d: 'M20 86 H84 V102 H20 Z M20 86 L28 78 H92 L84 86 M92 78 V94 L84 102' },
+  {
+    d: 'M30 102 L24 146 Q24 152 30 152 H44 Q50 152 50 146 L54 116 H68 Q74 116 74 110 V102',
+  },
+  {
+    d: 'M54 116 Q56 128 66 126 Q72 124 72 116 M60 104 Q60 112 64 116',
+    role: 'soft',
+  },
+  { d: 'M30 80 H86 M30 118 l14 2 M28 128 l14 2 M26 138 l14 2', role: 'soft' },
+  {
+    d: 'M90 80 C106 78 110 66 104 58 C96 48 104 30 124 32 M88 98 C118 98 126 72 116 60 C110 52 116 44 126 46 M124 32 C136 28 150 32 152 40 C150 46 138 48 126 46',
+    role: 'accent',
+  },
+  { d: 'M104 90 l4 6 M114 80 l6 2 M108 52 l4 4', role: 'soft' },
+  { d: 'M40 148 l6 -6 M42 136 l6 -6', role: 'ambient' },
+  shadow(70, 172, 56),
+]
+
 export const KAKIN_PHASE_5_DRAWINGS = {
   // Queen Oito's light kimono in 3/4, the collar crossed and the obi wound
   // round her, and in her arms the baby, a bundle in tint: she holds her from
@@ -405,27 +429,35 @@ export const KAKIN_PHASE_5_DRAWINGS = {
     shadow(80, 188, 56),
   ],
 
-  // A handgun in 3/4, the top face of its slide showing, whose barrel has
-  // turned into a snake, in tint: Hinrigh's Biohazard turns the soldiers'
-  // guns into snakes, chapter 390 (named in 404). No eyes on the snake; the
-  // kind of gun is a frame check.
+  // Hinrigh from the front, his long fair hair wavy below the crown and
+  // falling to his shoulders, its outline in tint, the bangs curling across
+  // his forehead, over his striped suit: the Xi-Yu underboss, named in
+  // chapter 378. Which way the bangs curl is a frame check; the black
+  // make-up round his eyes is on his face, which is not drawn.
   'hinrigh': [
-    { d: 'M20 86 H84 V102 H20 Z M20 86 L28 78 H92 L84 86 M92 78 V94 L84 102' },
     {
-      d: 'M30 102 L24 146 Q24 152 30 152 H44 Q50 152 50 146 L54 116 H68 Q74 116 74 110 V102',
+      d: 'M58 62 C58 46 68 38 80 38 C92 38 102 46 102 62 C104 82 98 98 80 100 C62 98 56 82 58 62 Z',
     },
     {
-      d: 'M54 116 Q56 128 66 126 Q72 124 72 116 M60 104 Q60 112 64 116',
-      role: 'soft',
-    },
-    { d: 'M30 80 H86 M30 118 l14 2 M28 128 l14 2 M26 138 l14 2', role: 'soft' },
-    {
-      d: 'M90 80 C106 78 110 66 104 58 C96 48 104 30 124 32 M88 98 C118 98 126 72 116 60 C110 52 116 44 126 46 M124 32 C136 28 150 32 152 40 C150 46 138 48 126 46',
+      d: 'M58 54 C52 70 56 82 50 96 C46 108 54 118 48 130 M102 54 C108 70 104 82 110 96 C114 108 106 118 112 130 M58 54 C60 38 100 36 102 54',
       role: 'accent',
     },
-    { d: 'M104 90 l4 6 M114 80 l6 2 M108 52 l4 4', role: 'soft' },
-    { d: 'M40 148 l6 -6 M42 136 l6 -6', role: 'ambient' },
-    shadow(70, 172, 56),
+    { d: 'M100 52 C90 48 74 48 64 54 C58 58 60 64 66 62', role: 'soft' },
+    {
+      d: 'M54 70 C52 84 56 96 54 110 M106 70 C108 84 104 96 106 110',
+      role: 'soft',
+    },
+    { d: 'M70 98 V116 M90 98 V116' },
+    {
+      d: 'M18 186 C20 150 40 126 70 116 L80 136 L90 116 C120 126 140 150 142 186',
+    },
+    { d: 'M70 116 L80 128 L90 116', role: 'soft' },
+    {
+      d: 'M38 140 V186 M52 132 V186 M108 132 V186 M122 140 V186',
+      role: 'soft',
+    },
+    { d: 'M128 150 l8 -6 M132 164 l8 -6', role: 'ambient' },
+    shadow(80, 192, 58),
   ],
 
   // Morena's crown of thorns in 3/4, and round it the open lines of
@@ -612,6 +644,11 @@ export const KAKIN_PHASE_5_DRAWINGS = {
 
 /** The phase 5 records whose drawing changes in Kakin's chapters (#1158). */
 export const kakinPhaseFiveRedrawn: Redrawings = {
+  hinrigh: [
+    // The handgun turned into a snake (`HINRIGH_BIOHAZARD`): Biohazard, first
+    // shown when he fights the soldiers on Tier 3, chapter 390.
+    { ...KAKIN, chapter: 390, value: HINRIGH_BIOHAZARD },
+  ],
   balsamilco: [
     // The same box made small, its vials now soft, under Halkenburg's mark,
     // the pinion, in tint: Halkenburg's soul takes over Balsamilco's body
