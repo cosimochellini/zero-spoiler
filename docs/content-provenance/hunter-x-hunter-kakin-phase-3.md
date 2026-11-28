@@ -7,12 +7,12 @@ records are drawn in #1156 (part of #917); chronicles belong to #918.
 
 ## Verified naming gates
 
-| Character  | Chapter | Naming evidence                                                                                                                               |
-| ---------- | ------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| Vergei     |     373 | The synopsis says he introduces himself to Kurapika by telephone.                                                                             |
-| Ken’i Wang |     379 | The synopsis says Wang introduces himself as the underboss. His character page identifies the same meeting and name.                          |
-| Cashew     |     379 | The synopsis explicitly reveals the witness as a Heil-Ly member named Cashew. The earlier appearance at 378 is not used as a gate.            |
-| Keeney     |     381 | A caller tells Melody that Keeney will lead the operation to stop the princes from escaping. Chapter 377 identifies him only in the synopsis. |
+| Character  |                         Chapter | Naming evidence                                                                                                                               |
+| ---------- | ------------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Vergei     | Filed by #1142 at 361 (phase 2) | Not the gate: at 373 he introduces himself to Kurapika by telephone, which opens his Kurapika selection.                                      |
+| Ken’i Wang |                             379 | The synopsis says Wang introduces himself as the underboss. His character page identifies the same meeting and name.                          |
+| Cashew     |                             379 | The synopsis explicitly reveals the witness as a Heil-Ly member named Cashew. The earlier appearance at 378 is not used as a gate.            |
+| Keeney     |                             381 | A caller tells Melody that Keeney will lead the operation to stop the princes from escaping. Chapter 377 identifies him only in the synopsis. |
 
 Keeney opens alive and dies in chapter 383. The revised gate follows #1173.
 Vergei’s change to learning Nen from Biscuit opens at chapter 375. No new origin
@@ -45,7 +45,7 @@ not silently upgrade an unresolved earlier candidate.
 | Tserriednich Hui Guo Rou  | Existing or earlier-phase candidate; preserve established gate |                     371 |
 | Oito Hui Guo Rou          | Existing or earlier-phase candidate; preserve established gate |                     371 |
 | Woble (boy)               | Existing or earlier-phase candidate; preserve established gate |                     371 |
-| Balsamilco Might          | Deferred by owner: explicit naming scene not established       |                     373 |
+| Balsamilco Might          | Filed by #1142 at 363 (phase 2)                                |                     373 |
 | Orau                      | Deferred by owner: explicit naming scene not established       |                     372 |
 | Coventoba                 | Deferred by owner: explicit naming scene not established       |                     374 |
 | Vincent                   | Existing or earlier-phase candidate; preserve established gate |                     373 |
@@ -57,7 +57,7 @@ not silently upgrade an unresolved earlier candidate.
 | Mizaistom Nana            | Existing or earlier-phase candidate; preserve established gate |                     378 |
 | Botobai Gigante           | Existing or earlier-phase candidate; preserve established gate |                     380 |
 | Cheadle Yorkshire         | Existing or earlier-phase candidate; preserve established gate |                     380 |
-| Bill                      | Existing or earlier-phase candidate; preserve established gate |                     371 |
+| Bill                      | Filed by #1142 at 360 (phase 2)                                |                     371 |
 | Gel                       | Existing or earlier-phase candidate; preserve established gate |                     380 |
 | Pyon                      | Existing or earlier-phase candidate; preserve established gate |                     380 |
 | Ginta                     | Existing or earlier-phase candidate; preserve established gate |                     380 |
@@ -73,7 +73,7 @@ not silently upgrade an unresolved earlier candidate.
 | Biscuit Krueger           | Existing or earlier-phase candidate; preserve established gate |                     372 |
 | Izunavi                   | Existing or earlier-phase candidate; preserve established gate |                     372 |
 | Killua Zoldyck            | Omitted from this window: only mentioned or shown in a diagram |                     377 |
-| Vergei                    | Filed at verified naming gate above                            |                     373 |
+| Vergei                    | Filed by #1142 at 361 (phase 2)                                |                     373 |
 | Hanzo                     | Existing or earlier-phase candidate; preserve established gate |                     372 |
 | Theta                     | Existing or earlier-phase candidate; preserve established gate |                     376 |
 | Ridge                     | Deferred by owner: explicit naming scene not established       |                     383 |
@@ -104,8 +104,8 @@ not silently upgrade an unresolved earlier candidate.
 | Roccoli                   | Deferred by owner: explicit naming scene not established       |                     376 |
 | Yuri                      | Existing or earlier-phase candidate; preserve established gate |                     371 |
 | Loberry                   | Existing or earlier-phase candidate; preserve established gate |                     371 |
-| Hashito                   | Deferred by owner: explicit naming scene not established       |                     371 |
-| Sakata                    | Deferred by owner: explicit naming scene not established       |                     371 |
+| Hashito                   | Filed by #1142 at 366 (phase 2)                                |                     371 |
+| Sakata                    | Filed by #1142 at 366 (phase 2)                                |                     371 |
 | Chrollo Lucilfer          | Existing or earlier-phase candidate; preserve established gate |                     371 |
 | Barrigen                  | Existing or earlier-phase candidate; preserve established gate |                     371 |
 | Belerainte                | Existing or earlier-phase candidate; preserve established gate |                     371 |

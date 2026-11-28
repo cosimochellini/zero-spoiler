@@ -380,7 +380,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       revealedAtChapter: 361,
       name: { it: 'Kurton', en: 'Kurton' },
       summary: {
-        it: 'Un Hunter assunto come guardia del corpo di Woble, ucciso da Sayird. La sua capacità di materializzazione poteva portare Oito e Woble giù dalla nave.',
+        it: 'Un Hunter assunto come guardia del corpo di Woble, ucciso da Sayird. La sua capacità di materializzazione poteva far scendere Oito e Woble dalla nave.',
         en: 'A Hunter hired as Woble’s bodyguard, killed by Sayird. His Conjuration ability could have taken Oito and Woble off the ship.',
       },
       visual: { art: 'kurton', tint: 'violet' },
@@ -1012,7 +1012,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
               character: 'kurapika',
               type: { it: 'Collega di scorta', en: 'Fellow bodyguard' },
               summary: {
-                it: 'Kurapika esamina il suo corpo e capisce che è stato ucciso con il Nen.',
+                it: 'Kurapika esamina il corpo di Woody e capisce che è stato ucciso con il Nen.',
                 en: 'Kurapika examines his body and concludes that Nen killed him.',
               },
             },

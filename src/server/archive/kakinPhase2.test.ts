@@ -5,7 +5,7 @@ import type { Bookmark } from '~/lib/progress/episode'
 import { opened, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
-import { characterPage, drawingsFor } from './pages.server'
+import { characterPage, drawingsFor, relationshipsPage } from './pages.server'
 import { placePage } from './placePage.server'
 import { type Reader, readerFor } from './reader.server'
 
@@ -53,9 +53,53 @@ const MOVED = [
 
 // Each status the new records open with, or change to, at its pin.
 const STATUSES = [
-  { id: 'woody', chapter: 359, after: 'deceased' },
-  { id: 'sayird', chapter: 361, after: 'captured' },
-  { id: 'kurton', chapter: 361, after: 'deceased' },
+  { id: 'woody', chapter: 359, before: undefined, after: 'deceased' },
+  { id: 'sayird', chapter: 361, before: 'alive', after: 'captured' },
+  { id: 'kurton', chapter: 361, before: undefined, after: 'deceased' },
+]
+
+// Each #1142 selection's targets the chapter before and at its pin: the
+// 360 diagram names Sevanti (Momoze, Marayam), Sayird stabs Kurton at 360
+// and is restrained at 361, Vergei's contract scene is 361.
+const SELECTIONS = [
+  {
+    id: 'momoze-hui-guo-rou',
+    chapter: 360,
+    before: ['nasubi-hui-guo-rou', 'tserriednich-hui-guo-rou', 'hanzo'],
+    targets: [
+      'sevanti-hui-guo-rou',
+      'nasubi-hui-guo-rou',
+      'tserriednich-hui-guo-rou',
+      'hanzo',
+    ],
+  },
+  {
+    id: 'marayam-hui-guo-rou',
+    chapter: 360,
+    before: [
+      'nasubi-hui-guo-rou',
+      'tserriednich-hui-guo-rou',
+      'biscuit-krueger',
+    ],
+    targets: [
+      'sevanti-hui-guo-rou',
+      'nasubi-hui-guo-rou',
+      'tserriednich-hui-guo-rou',
+      'biscuit-krueger',
+    ],
+  },
+  {
+    id: 'sayird',
+    chapter: 361,
+    before: ['kurapika', 'bill'],
+    targets: ['kurapika', 'kurton'],
+  },
+  {
+    id: 'vergei',
+    chapter: 361,
+    before: [],
+    targets: ['momoze-hui-guo-rou', 'sevanti-hui-guo-rou'],
+  },
 ]
 
 describe.each(LOCALES)('Kakin phase 2 in %s', (locale) => {
@@ -85,12 +129,36 @@ describe.each(LOCALES)('Kakin phase 2 in %s', (locale) => {
 
   it.each(STATUSES)(
     'gives $id the status $after at chapter $chapter',
-    ({ id, chapter, after }) => {
+    ({ id, chapter, before, after }) => {
       const owner = recordIn(archive, id)
 
       expect(
+        archive.latestOf(
+          read({ mode: 'chapter', chapter: chapter - 1 }),
+          owner,
+          'status',
+        ),
+      ).toBe(before)
+      expect(
         archive.latestOf(read({ mode: 'chapter', chapter }), owner, 'status'),
       ).toBe(after)
+    },
+  )
+
+  it.each(SELECTIONS)(
+    'selects $id’s targets at chapter $chapter',
+    ({ id, chapter, before, targets }) => {
+      expect(
+        relationshipsPage(
+          id,
+          read({ mode: 'chapter', chapter: chapter - 1 }),
+        ).map(({ person }) => person.id),
+      ).toStrictEqual(before)
+      expect(
+        relationshipsPage(id, read({ mode: 'chapter', chapter })).map(
+          ({ person }) => person.id,
+        ),
+      ).toStrictEqual(targets)
     },
   )
 
@@ -111,7 +179,7 @@ describe.each(LOCALES)('Kakin phase 2 in %s', (locale) => {
     { mode: 'episode', episode: 148 },
     { mode: 'season', season: 6, episode: 12 },
   ])('anime bookmark $mode', (bookmark) => {
-    it.each(CASES)('omits $id from the anime', ({ id }) => {
+    it.each([...CASES, ...MOVED])('omits $id from the anime', ({ id }) => {
       const reader = read(bookmark)
 
       expect(characterPage(id, reader)).toBeUndefined()

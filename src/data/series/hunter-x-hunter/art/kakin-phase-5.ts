@@ -243,7 +243,7 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   // Hashito's voluminous fair hair from behind and a little to his left,
   // neatly combed back, its outline in tint, the side turning away hatched,
   // over the collar of his black suit: a guard Zhang Lei lends to Room
-  // 1014, chapter 366 (named in 402).
+  // 1014, chapter 366 (named there, #1142).
   'hashito': [
     {
       d: 'M48 100 C34 66 50 32 80 30 C110 30 124 58 112 102 M48 100 Q80 112 112 102',
@@ -307,8 +307,8 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   ],
 
   // The small box Balsamilco opens with a sequence of buttons, the three
-  // vials of TSK-17 inside in tint, chapter 402 (named in 403). Halkenburg
-  // takes over his body from chapter 403 to 417: two stages below.
+  // vials of TSK-17 inside in tint, chapter 402 (named in 363, #1142).
+  // Halkenburg takes over his body from chapter 403 to 417: two stages below.
   'balsamilco': BALSAMILCO_BOX,
 
   // Worio Bay's left hand held up to Kaiser, back out, the pinion on it in
@@ -631,7 +631,7 @@ export const kakinPhaseFiveRedrawn: Redrawings = {
   bill: [
     // The seed sprouting in its glass of water (`BILL_GLASS`), the shoot and
     // its two leaves in tint: Erigeron, which he shows on a seed for each
-    // student Kurapika calls in, chapter 388 (named in 412).
+    // student Kurapika calls in, chapter 388 (named in 360, #1142).
     { ...KAKIN, chapter: 388, value: BILL_GLASS },
   ],
   musse: [
