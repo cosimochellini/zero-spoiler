@@ -2527,6 +2527,14 @@ const links = {
       it: 'Il capo dei Guardiani della notte. Jaremy comandava i ranger ai suoi ordini.',
     },
   },
+  jarJeorLate: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
+    summary: {
+      en: 'The head of the Night’s Watch, under whom Jaremy commanded rangers.',
+      it: 'Il capo dei Guardiani della notte. Jaremy comandava i ranger ai suoi ordini.',
+    },
+  },
   jarJon: {
     character: 'jon-snow',
     type: { en: 'New brother', it: 'Nuovo confratello' },
@@ -18325,7 +18333,7 @@ const wall3 = {
   },
   jnJeor192: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander he served as steward. Jeor was betrayed by his own men and killed beyond the Wall.',
       it: 'Il lord comandante di cui era attendente. Jeor è stato tradito dai suoi uomini e ucciso oltre la Barriera.',
@@ -18391,7 +18399,7 @@ const wall3 = {
   },
   smJeor24: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, who forbade Sam to die on the march. He was killed in the mutiny at Craster’s Keep.',
       it: 'Il lord comandante, che durante la marcia aveva proibito a Sam di morire. È stato ucciso nell’ammutinamento alla Fortezza di Craster.',
@@ -18483,7 +18491,7 @@ const wall3 = {
   },
   smJeor177: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, who talked with Sam about dragonglass at Craster’s Keep. Ollo stabbed him in the mutiny, and dying he told Sam to reach the Wall and to ask his son Jorah to take the black.',
       it: 'Il lord comandante, che alla Fortezza di Craster ha parlato con Sam del vetro di drago. Ollo lo ha pugnalato nell’ammutinamento, e morendo ha detto a Sam di raggiungere la Barriera e di chiedere a suo figlio Jorah di prendere il nero.',
@@ -18675,7 +18683,7 @@ const wall3 = {
   // Grenn
   grJeor24: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, stabbed in the back by Rast. Grenn charged the mutineers when Jeor fell.',
       it: 'Il lord comandante, pugnalato alla schiena da Rast. Grenn si è lanciato contro gli ammutinati quando Jeor è caduto.',
@@ -18723,7 +18731,7 @@ const wall3 = {
   },
   grJeor192: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, betrayed and killed at Craster’s Keep. Grenn is one of the few who made it back to the Wall.',
       it: 'Il lord comandante, tradito e ucciso alla Fortezza di Craster. Grenn è uno dei pochi che sono tornati alla Barriera.',
@@ -18759,7 +18767,7 @@ const wall3 = {
   // Maester Aemon
   aeJeorPast: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The head of the Night’s Watch, whose maester Aemon was.',
       it: 'Il capo dei Guardiani della notte, di cui Aemon era il maestro.',
@@ -18793,7 +18801,7 @@ const wall3 = {
   // Jeor in the past tense on the pages of those who served under him
   alJeorPast: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The head of the Night’s Watch, who sent Alliser to King’s Landing with the dead man’s hand to ask the king for help.',
       it: 'Il capo dei Guardiani della notte, che aveva mandato Alliser ad Approdo del Re con la mano del morto, per chiedere aiuto al re.',
@@ -18801,7 +18809,7 @@ const wall3 = {
   },
   daJeorPast: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The head of the Night’s Watch, who took Dareon’s group of recruits into the Watch.',
       it: 'Il capo dei Guardiani della notte, che aveva accolto nei Guardiani il gruppo di reclute di Dareon.',
@@ -18809,7 +18817,7 @@ const wall3 = {
   },
   haJeorPast: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The head of the Night’s Watch, who took Halder’s group into the Watch and sent Halder to the builders.',
       it: 'Il capo dei Guardiani della notte, che aveva accolto nei Guardiani il gruppo di Halder e lo aveva assegnato ai costruttori.',
@@ -18817,7 +18825,7 @@ const wall3 = {
   },
   boJeorPast: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The head of the Night’s Watch. Bowen sat at his table among the officers.',
       it: 'Il capo dei Guardiani della notte. Bowen sedeva alla sua tavola con gli altri ufficiali.',
@@ -24188,7 +24196,7 @@ export const season1Relationships = {
       episode: 24,
       chapter: 177,
       source: 'episode',
-      value: [links.jarOthor, links.jarJafer, links.jarJeorDead],
+      value: [links.jarOthor, links.jarJafer, links.jarJeorLate],
     },
   ],
   // Both media bring him back dead at 8 / 53, where he opens.

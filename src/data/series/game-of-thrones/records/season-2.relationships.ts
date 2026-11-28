@@ -5310,7 +5310,7 @@ const wall3 = {
   },
   crJeor24: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, whom Craster told to kill his wounded or leave. Jeor held Rast back from Craster’s axe.',
       it: 'Il lord comandante, a cui Craster aveva detto di uccidere i feriti o di andarsene. Jeor ha trattenuto Rast davanti all’ascia di Craster.',
@@ -5342,7 +5342,7 @@ const wall3 = {
   },
   crJeor177: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, who brought forty-four survivors of the Fist to his keep. Craster wanted them gone.',
       it: 'Il lord comandante, che ha portato alla sua fortezza quarantaquattro sopravvissuti del Pugno. Craster li voleva fuori dai piedi.',
@@ -5376,7 +5376,7 @@ const wall3 = {
   },
   edJeor24: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, killed by Rast in the mutiny at Craster’s Keep.',
       it: 'Il lord comandante, ucciso da Rast nell’ammutinamento alla Fortezza di Craster.',
@@ -5392,7 +5392,7 @@ const wall3 = {
   },
   edJeor177: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, stabbed by Ollo in the mutiny at Craster’s Keep. Edd got away with Grenn and a few others.',
       it: 'Il lord comandante, pugnalato da Ollo durante l’ammutinamento alla Fortezza di Craster. Edd è riuscito a fuggire con Grenn e pochi altri.',
@@ -5434,7 +5434,7 @@ const wall3 = {
   },
   jaJeorPast: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, who had Jarman’s scouts ride out first from Whitetree.',
       it: 'Il lord comandante, che da Whitetree aveva mandato avanti per primi gli esploratori di Jarman.',
@@ -5450,7 +5450,7 @@ const wall3 = {
   },
   maJeorPast: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, who put him in charge of the baggage train.',
       it: 'Il lord comandante, che gli aveva affidato le salmerie.',
@@ -5458,7 +5458,7 @@ const wall3 = {
   },
   stJeorPast: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander at the Fist, to whom Qhorin sent him with word of what lay ahead: giants, wargs, and trees with eyes again.',
       it: 'Il lord comandante al Pugno, da cui Qhorin lo aveva mandato con notizie di ciò che li attendeva: giganti, mutaforma e alberi che avevano di nuovo gli occhi.',

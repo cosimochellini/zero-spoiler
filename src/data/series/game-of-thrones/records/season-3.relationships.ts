@@ -2028,7 +2028,7 @@ const wall = {
   },
   dirJeor: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, who cried that there was no worse crime than murder at a host’s table. Ollo stabbed him.',
       it: 'Il lord comandante, che ha gridato che non c’è delitto peggiore di un omicidio alla tavola di chi ti ospita. Ollo lo ha pugnalato.',
@@ -2098,7 +2098,7 @@ const wall = {
   },
   kaJeor: {
     character: 'jeor-mormont',
-    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord comandante' },
     summary: {
       en: 'The Lord Commander, stabbed by Ollo in the mutiny that followed.',
       it: 'Il lord comandante, pugnalato da Ollo nell’ammutinamento che è seguito.',
