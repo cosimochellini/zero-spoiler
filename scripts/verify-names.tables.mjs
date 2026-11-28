@@ -85,6 +85,8 @@ export const ITALIAN_TITLES = {
     'seiko-hui-guo-rou': 'Personaggi di Hunter × Hunter#Seiko Hoicoro',
     // Kakin phase 5: the same list, read 2026-11-06.
     'oito-hui-guo-rou': 'Personaggi di Hunter × Hunter#Oito Hoicoro',
+    // #1141: the same list, read 2026-11-28.
+    'nasubi-hui-guo-rou': 'Personaggi di Hunter × Hunter#Naisubi Hoicoro',
     'morena': 'Personaggi di Hunter × Hunter#Morena Prudo',
     'onior': 'Personaggi di Hunter × Hunter#Onior Longbao',
     'zigg-zoldyck': 'Famiglia Zoldick#Zigg',

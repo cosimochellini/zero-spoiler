@@ -36,7 +36,7 @@ export const CHIMERA_ANT_PLACE_RECORDS: HunterEntity[] = [
     revealedAtEpisode: 76,
     revealedAtChapter: 186,
     source: 'chapter',
-    name: { it: 'Impero di Cakin', en: 'Kakin Empire' },
+    name: { it: 'Cakin', en: 'Kakin Empire' },
     summary: {
       it: 'Un paese dove il gruppo di Kaito svolge una ricerca biologica per conto del governo.',
       en: 'A country where Kite’s team carries out a biological survey for its government.',

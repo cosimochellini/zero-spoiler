@@ -1611,7 +1611,8 @@
     "kaiser": ["hxh-en-Kaiser-425509.json", "hxh-en-Chapter_400-423578.json"],
     "oito-hui-guo-rou": [
       "hxh-en-Oito_Hui_Guo_Rou-424207.json",
-      "hxh-en-Chapter_401-421610.json"
+      "hxh-en-Chapter_401-421610.json",
+      "hxh-en-Chapter_350-416295.json"
     ],
     "makaha": ["hxh-en-Makaha-424366.json", "hxh-en-Chapter_401-421610.json"],
     "hashito": ["hxh-en-Hashito-424714.json", "hxh-en-Chapter_402-421875.json"],
@@ -1667,7 +1668,30 @@
       "hxh-en-Chapter_213-416219.json",
       "hxh-en-Chapter_215-418691.json",
       "hxh-en-Episode_92_(2011)-416454.json"
-    ]
+    ],
+    "nasubi-hui-guo-rou": [
+      "hxh-en-Nasubi_Hui_Guo_Rou-425809.json",
+      "hxh-en-Chapter_340-424661.json",
+      "hxh-en-Chapter_349-418815.json"
+    ],
+    "marione": ["hxh-en-Marione-424354.json", "hxh-en-Chapter_343-416289.json"],
+    "usamen": [
+      "hxh-en-Usamen-423932.json",
+      "hxh-en-Chapter_343-416289.json",
+      "hxh-en-Chapter_346-416292.json"
+    ],
+    "pairo": ["hxh-en-Pairo-424191.json", "hxh-en-Chapter_344-416290.json"],
+    "muherr": [
+      "hxh-en-Muherr-424268.json",
+      "hxh-en-Chapter_346-416292.json",
+      "hxh-en-Chapter_347-416293.json"
+    ],
+    "pekotero": [
+      "hxh-en-Pekotero-424182.json",
+      "hxh-en-Chapter_346-416292.json"
+    ],
+    "mascher": ["hxh-en-Mascher-424339.json", "hxh-en-Chapter_347-416293.json"],
+    "nugui": ["hxh-en-Nugui-424467.json", "hxh-en-Chapter_349-418815.json"]
   },
   "omitted": {
     "khara": "Through episode 26 / chapter 43 she addresses the twenty-four applicants as a group on the boat to Zevil Island, sends them ashore in order and announces the end of the Fourth Phase; she has no individual exchange with an archived character. The anime's frightened look at Gittarackur (episode 14) comes before his 19/33 gate. Judged from hxh-en-Khara-424601.json.",

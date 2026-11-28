@@ -36,6 +36,7 @@ export const PLACE_ITALIAN_TITLES = {
     'meteor-city': `${GEOGRAPHY}#Città delle Stelle Cadenti`,
     'republic-of-east-gorteau': `${GEOGRAPHY}#Repubblica del Golt Orientale`,
     'dark-continent': `${GEOGRAPHY}#Continente Oscuro`,
+    'kakin-empire': `${GEOGRAPHY}#Cakin`,
   },
   'game-of-thrones': {
     'haunted-forest': `${PLACES}#Foresta Stregata`,

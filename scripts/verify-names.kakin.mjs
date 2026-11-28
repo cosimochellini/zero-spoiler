@@ -95,4 +95,12 @@ export const KAKIN_NAMES_KEPT = {
   'curly': 'Curly',
   'golem': 'Golem',
   'mark': 'Mark',
+  // #1141: absent from the same lists (2026-11-28).
+  'marione': 'Marione',
+  'mascher': 'Mascher',
+  'muherr': 'Muherr',
+  'nugui': 'Nugui',
+  'pairo': 'Pairo',
+  'pekotero': 'Pekotero',
+  'usamen': 'Usamen',
 }

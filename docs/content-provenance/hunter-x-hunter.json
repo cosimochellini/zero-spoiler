@@ -6875,6 +6875,7 @@
     ],
     "unverified": [
       "#1138: Exact pages of the licensed manga have not been viewed; gates and facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "#1141: the gate moves from 401 to 350, where \"Queen Oito\" is said in balloons when she meets Kurapika and printed in the family tree (owner-accepted, 2026-11-28, VIZ page not viewed). The chapter-349 roster prints only \"14th Prince Woble\" beside her.",
       "#1336: her kimono in 3/4 (Appearance: light blue kimono) with the baby in her arms from chapter 350; the wrap of the bundle is a convention, and nothing says who the baby is. Frames not viewed."
     ]
   },
@@ -7548,6 +7549,112 @@
       "Italian ability name not verified.",
       "#1335: a six-shot revolver (Pakunoda/Equipment, chapter 119) with a conjured bullet leaving the muzzle (Memory Bomb, chapter 112). The revolver's model is not checked against a frame.",
       "#1337: the revolver and bullet lifted into shared consts (PAKUNODA_REVOLVER, MEMORY_BOMB_SHOT) for Pakunoda's stages; same strokes, the grip's hatching now drawn before the bullet."
+    ]
+  },
+  "nasubi-hui-guo-rou": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=425809",
+      "https://hunterxhunter.fandom.com/index.php?oldid=424661",
+      "https://hunterxhunter.fandom.com/index.php?oldid=418815",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: the naming scene was checked by the owner on 2026-11-28 (owner-accepted, VIZ page not viewed); facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "Gate 340: his full name is printed beside him in the broadcast (owner). This replaces the #1134 lead that only his surname is given until 349."
+    ]
+  },
+  "marione": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=424354",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416289",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416293",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: the naming scene was checked by the owner on 2026-11-28 (owner-accepted, VIZ page not viewed); facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "Gate 343: Ging names her as the team's strongest member (owner)."
+    ]
+  },
+  "usamen": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=423932",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416289",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416292",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: the naming scene was checked by the owner on 2026-11-28 (owner-accepted, VIZ page not viewed); facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "Gate 343: his name is said in a balloon when he threatens Ging (owner)."
+    ]
+  },
+  "pairo": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=424191",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416290",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: the naming scene was checked by the owner on 2026-11-28 (owner-accepted, VIZ page not viewed); facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "Gate 344: Kurapika says his name in the flashback, and the chapter tells that he is dead (owner). Unnamed floors: the chapter-117 flashback and episode 58 (2011); the anime never names him."
+    ]
+  },
+  "muherr": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=424268",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416292",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416293",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: the naming scene was checked by the owner on 2026-11-28 (owner-accepted, VIZ page not viewed); facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "Gate 346: his name is said in a balloon in the confrontation with Ging and Pariston (owner)."
+    ]
+  },
+  "pekotero": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=424182",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416291",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416292",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: the naming scene was checked by the owner on 2026-11-28 (owner-accepted, VIZ page not viewed); facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "Gate 346: his name is said in a balloon when he compliments Ging after the Curly match (owner)."
+    ]
+  },
+  "mascher": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=424339",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416290",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416291",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416293",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: the naming scene was checked by the owner on 2026-11-28 (owner-accepted, VIZ page not viewed); facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "Gate 347: Muherr asks him for his opinion by name (owner); his appearances at 344 and 345 are floors."
+    ]
+  },
+  "nugui": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=424467",
+      "https://hunterxhunter.fandom.com/index.php?oldid=418815",
+      "https://it.wikipedia.org/wiki/Personaggi_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: the naming scene was checked by the owner on 2026-11-28 (owner-accepted, VIZ page not viewed); facts were checked on pinned lawful English Wiki API revisions. The Italian licensed manga edition was not viewed.",
+      "Gate 349: he is named in his scene with Tserriednich (owner)."
+    ]
+  },
+  "kakin-empire": {
+    "sources": [
+      "https://hunterxhunter.fandom.com/index.php?oldid=424558",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416204",
+      "https://hunterxhunter.fandom.com/index.php?oldid=416206",
+      "https://it.wikipedia.org/wiki/Geografia_di_Hunter_%C3%97_Hunter"
+    ],
+    "unverified": [
+      "#1141: Gon and Killua arrive at chapter 185; Kakin is first named in a speech balloon at chapter 186 (owner-accepted, 2026-11-28, VIZ page not viewed). The 2011 anime never says the name (Chimera Ant phase 2 inventory for episodes 76–95; the owner confirms episode 75), so the record is manga-only and episode 76 only orders it."
     ]
   }
 }

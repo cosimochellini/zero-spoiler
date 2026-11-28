@@ -483,7 +483,7 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       revealedAtEpisode: 148,
       revealedAtChapter: 340,
       source: 'chapter',
-      name: { it: 'Nasubi Hoicoro', en: 'Nasubi Hui Guo Rou' },
+      name: { it: 'Naisubi Hoicoro', en: 'Nasubi Hui Guo Rou' },
       summary: {
         it: 'Il re di Cakin. In un video annuncia che il viaggio verso il Continente Oscuro partirà dal suo paese.',
         en: 'The King of Kakin. In a video he announces that the voyage to the Dark Continent will start from his country.',
