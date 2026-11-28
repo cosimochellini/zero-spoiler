@@ -5575,7 +5575,7 @@ const harrenhal3 = {
   },
   briCatelyn29: {
     character: 'catelyn-stark',
-    type: { en: 'Lady', it: 'Lady' },
+    type: { en: 'Former liege lady', it: 'Ex signora' },
     summary: {
       en: 'The lady she swore her fealty to, after Renly’s death. Catelyn was killed at the Twins.',
       it: 'La lady a cui ha giurato fedeltà dopo la morte di Renly. Catelyn è stata uccisa alle Torri Gemelle.',
@@ -5680,7 +5680,7 @@ const harrenhal3 = {
   },
   briCatelyn195: {
     character: 'catelyn-stark',
-    type: { en: 'Liege lady', it: 'Signora' },
+    type: { en: 'Former liege lady', it: 'Ex signora' },
     summary: {
       en: 'The lady she served. Brienne swore to her to bring Jaime to King’s Landing, in exchange for her daughters. Catelyn was killed at the Twins.',
       it: 'La lady che serviva. Brienne le aveva giurato di portare Jaime ad Approdo del Re, in cambio delle sue figlie. Catelyn è stata uccisa alle Torri Gemelle.',

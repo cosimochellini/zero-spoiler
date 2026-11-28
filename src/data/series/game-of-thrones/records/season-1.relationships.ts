@@ -12268,10 +12268,10 @@ const riverlands2 = {
   },
   rooWalder: {
     character: 'walder-frey',
-    type: { en: 'Father-in-law', it: 'Suocero' },
+    type: { en: 'Wife’s kin', it: 'Parente della moglie' },
     summary: {
-      en: 'The lord of the Twins, whose daughter Walda he has newly wed.',
-      it: 'Il lord dei Gemelli, di cui ha da poco sposato la figlia Walda.',
+      en: 'The lord of the Twins, from whose house he has newly taken a bride, Walda Frey.',
+      it: 'Il lord dei Gemelli, dalla cui casata ha da poco preso in sposa Walda Frey.',
     },
   },
 
@@ -19385,10 +19385,10 @@ const harrenhal3 = {
   },
   rooWalder181: {
     character: 'walder-frey',
-    type: { en: 'Father-in-law', it: 'Suocero' },
+    type: { en: 'Wife’s kin', it: 'Parente della moglie' },
     summary: {
-      en: 'The lord of the Twins, whose Walda he has wed. Roose chose her, he says, because Walder offered her weight in silver.',
-      it: 'Il lord delle Torri Gemelle, la cui Walda ha sposato. Dice di averla scelta perché Walder gli ha offerto il suo peso in argento.',
+      en: 'The lord of the Twins, from whose house he has taken his bride, Walda Frey. Roose says he chose her because Walder offered her weight in silver.',
+      it: 'Il lord delle Torri Gemelle, dalla cui casata ha preso in sposa Walda Frey. Roose dice di averla scelta perché Walder gli ha offerto il suo peso in argento.',
     },
   },
   rooJaime188: {
@@ -19417,7 +19417,7 @@ const harrenhal3 = {
   },
   rooRobb195: {
     character: 'robb-stark',
-    type: { en: 'Liege', it: 'Signore' },
+    type: { en: 'Former liege', it: 'Ex signore' },
     summary: {
       en: 'The king he served in the war, killed at the Twins during the wedding feast.',
       it: 'Il re che ha servito in guerra, ucciso alle Torri Gemelle durante il banchetto di nozze.',
