@@ -1372,7 +1372,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 29,
     chapter: 196,
-    title: 'The axe',
+    title: 'Already dead',
   },
   {
     id: 'gendry',

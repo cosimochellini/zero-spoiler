@@ -2651,7 +2651,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '29:chapter': {
       source: BWB_196,
-      note: 'Arya XI (site 196), cached synopsis: the riders out of the gate, the pavilions collapsing and burning, the Frey men, “already dead”, and the great axe brought down upon Arya’s head. No book story names Robb’s killer (owner, 2026-11-28). Episode 29, where the show tells the same stretch, orders it.',
+      note: 'Arya XI (site 196), cached synopsis: the riders out of the gate, the pavilions collapsing and burning, the Frey men, and “already dead”. The axe brought down upon Arya’s head is a cliffhanger whose outcome Arya XII (site 209, stage 4) tells, so the story stops before it. No book story names Robb’s killer (owner, 2026-11-28). Episode 29, where the show tells the same stretch, orders it.',
     },
   },
   'janos-slynt': {
@@ -4060,7 +4060,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '29:chapter': {
       source: BWB_196,
-      note: 'Arya XI (site 196), cached synopsis: the gate opening and the riders, the wolf howling and the half-known music, the pavilions rigged to collapse and set on fire, the Frey men and the fight, the Hound saying her mother and brother are already dead, and the axe brought down upon her head. Her fate is told in Arya XII (197), so the story stops at the blow. Episode 29, where the show tells the same stretch, orders it.',
+      note: 'Arya XI (site 196), cached synopsis: the gate opening and the riders, the wolf howling and the half-known music, the pavilions rigged to collapse and set on fire, the Frey men and the fight, and the Hound saying her mother and brother are already dead. The run for the castle and the axe are a cliffhanger whose outcome Arya XII (site 209, stage 4) tells, so the story stops before them. Episode 29, where the show tells the same stretch, orders it.',
     },
   },
   'jory-cassel': {
@@ -6328,7 +6328,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '25:183': {
       source: BWB_183,
-      note: 'Arya VII (site 183), cached synopsis: Anguy page, citing Chapter 39: the battle at the burning septry with the Brave Companions, his fortune squandered at Chataya’s brothel with three of its girls, and Beric ordering him to help keep watch for Sandor; the sentries asleep, from the chapter synopsis. Alayaya opens on her own gate, so the girls stay unnamed. Episode 25, where the show tells the same stretch, orders it.',
+      note: 'Arya VII (site 183), cached synopsis: Anguy page, citing Chapter 39: the battle at the burning septry with the Brave Companions, his fortune squandered at Chataya’s brothel with three of its girls, and Beric ordering him to help keep watch for Sandor, told after the Hound’s return; the return and the sentries asleep, from the chapter synopsis. Alayaya opens on her own gate, so the girls stay unnamed. Episode 25, where the show tells the same stretch, orders it.',
     },
   },
   'tom-of-sevenstreams': {
@@ -6382,7 +6382,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'mad-huntsman': {
     '24:173': {
       source: BWB_173,
-      note: 'Arya V (site 173), cached synopsis: Mad Huntsman page, citing Chapter 29: a leader of Stoney Sept after Ser Wilbert’s death, his wife and sister raped, crops torched, sheep eaten or killed, six dogs thrown into his well, and the northmen who raped and murdered caught and caged; Arya recognizing his prisoner, from the chapter synopsis. Episode 24, where the show tells the same stretch, orders it.',
+      note: 'Arya V (site 173), cached synopsis: Mad Huntsman page, citing Chapter 29: a leader of Stoney Sept after Ser Wilbert’s death, his wife and sister raped, crops torched, sheep eaten or killed, six dogs slain and their carcasses thrown into his well, and the northmen who raped and murdered after failing to find Jaime at Tumbler’s Falls caught and caged (Tumbler’s Falls has no record); Arya recognizing his prisoner, from the chapter synopsis. Episode 24, where the show tells the same stretch, orders it.',
     },
     '25:178': {
       source: BWB_178,

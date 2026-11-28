@@ -4863,10 +4863,10 @@ export const season1Chronicles = {
     ),
     inBooks(
       [29, 196],
-      { it: 'L’ascia', en: 'The axe' },
+      { it: 'Già morti', en: 'Already dead' },
       {
-        it: 'Sandor e [[arya-stark|Arya]] stanno ancora cercando di raggiungere il castello quando dal cancello escono dei cavalieri che si scagliano sui padiglioni dove l’esercito degli Stark festeggia le nozze. I padiglioni crollano e bruciano. Degli uomini dei Frey vedono loro due, e devono difendersi. Arya vuole andare da sua madre e da suo fratello nel castello, ma Sandor le dice che sono già morti. Quando lei corre comunque verso il castello, lui la raggiunge a cavallo e le cala sulla testa la sua grande ascia.',
-        en: 'Sandor and [[arya-stark|Arya]] are still trying to reach the castle when riders pour out of its gate and fall on the pavilions where the Stark host is celebrating the wedding. The pavilions collapse and burn. Frey men spot the two of them, and they have to defend themselves. Arya wants to go to her mother and brother in the castle, but Sandor tells her they are already dead. When she runs for the castle anyway, he rides her down and brings his great axe down on her head.',
+        it: 'Sandor e [[arya-stark|Arya]] stanno ancora cercando di raggiungere il castello quando dal cancello escono dei cavalieri che si scagliano sui padiglioni dove l’esercito degli Stark festeggia le nozze. I padiglioni crollano e bruciano. Degli uomini dei Frey vedono loro due, e devono difendersi. Arya vuole andare da sua madre e da suo fratello nel castello, ma Sandor le dice che sono già morti.',
+        en: 'Sandor and [[arya-stark|Arya]] are still trying to reach the castle when riders pour out of its gate and fall on the pavilions where the Stark host is celebrating the wedding. The pavilions collapse and burn. Frey men spot the two of them, and they have to defend themselves. Arya wants to go to her mother and brother in the castle, but Sandor tells her they are already dead.',
       },
     ),
   ],
@@ -5040,7 +5040,7 @@ export const season1Chronicles = {
       [30, 196],
       { it: 'Una barca a remi', en: 'A rowing boat' },
       {
-        it: 'Dopo le sanguisughe Gendry è chiuso in una cella sotto il castello. Quando arriva la notizia della morte di [[robb-stark|Robb Stark]], [[stannis-baratheon|Stannis]] decide che Gendry va sacrificato. [[davos-seaworth|Davos]] va a trovarlo, e i due parlano di com’è crescere poveri a Fondo delle Pulci. Davos gli chiede perché si è fidato di [[melisandre|Melisandre]], e Gendry ammette di non essere mai stato con una bella donna nuda. Davos lo libera e lo mette su una barca a remi diretta ad Approdo del Re, il posto migliore per nascondersi, proprio sotto il naso dei Lannister. Gendry non sa nuotare e non ha mai remato. Davos gli dà delle provviste e gli dice di andare sempre verso ovest.',
+        it: 'Dopo le sanguisughe Gendry è chiuso in una cella sotto il castello. Quando arriva la notizia della morte di [[robb-stark|Robb Stark]], [[stannis-baratheon|Stannis]] decide che Gendry va sacrificato. [[davos-seaworth|Davos]] va a trovarlo, e i due parlano di com’è crescere poveri a Fondo delle Pulci. Davos gli chiede perché si è fidato di [[melisandre|Melisandre]], e Gendry ammette di non essere mai stato con una bella donna nuda. Davos lo libera e lo mette su una barca a remi diretta ad Approdo del Re, il posto migliore per nascondersi, proprio sotto il naso dei Lannister. Gendry non sa nuotare e non è mai salito su una barca a remi. Davos gli dà delle provviste e gli dice di andare sempre verso ovest.',
         en: 'After the leeches Gendry is held in a cell beneath the castle. When word comes that [[robb-stark|Robb Stark]] is dead, [[stannis-baratheon|Stannis]] decides Gendry must be sacrificed. [[davos-seaworth|Davos]] comes to see him, and the two talk of growing up poor in Flea Bottom. Asked why he trusted [[melisandre|Melisandre]], Gendry admits he had never been with a beautiful naked woman. Davos sets him free and puts him in a rowing boat for King’s Landing, the best place to hide, right under the Lannisters’ noses. Gendry cannot swim and has never been in a rowing boat. Davos gives him supplies and tells him to keep heading west.',
       },
     ),
@@ -5058,8 +5058,8 @@ export const season1Chronicles = {
       [23, 166],
       { it: 'La spada di Thoros', en: 'Thoros’s sword' },
       {
-        it: 'Gendry va con [[arya-stark|Arya]] e i fuorilegge, che vogliono chiedere un riscatto per lei, fino a Sala delle Ghiande. Nella forgia del castello l’ex apprendista spiega ad Arya che [[thoros-of-myr|Thoros di Myr]] era un ciarlatano: la sua famosa spada fiammeggiante era una spada qualunque accesa con l’altofuoco. Una zuffa per gioco tra loro due finisce con Arya che strappa il vestito regalatole da lady Smallwood. Tornati dalla forgia, sentono [[tom-of-sevenstreams|Tom di Settecorrenti]] cantare una canzone d’amore.',
-        en: 'Gendry goes with [[arya-stark|Arya]] and the outlaws, who mean to ransom her, as far as Acorn Hall. In the castle forge the former apprentice explains to Arya that [[thoros-of-myr|Thoros of Myr]] was a charlatan: his famous flaming sword was an ordinary sword set alight with wildfire. A playful fight between the two of them ends with Arya tearing the dress Lady Smallwood gave her. Back from the forge, they hear [[tom-of-sevenstreams|Tom of Sevenstreams]] sing a love song.',
+        it: 'Gendry prosegue con [[arya-stark|Arya]] e i fuorilegge, che vogliono chiedere un riscatto per lei, fino a Sala delle Ghiande e oltre. Nella forgia del castello l’ex apprendista spiega ad Arya che [[thoros-of-myr|Thoros di Myr]] era un ciarlatano: la sua famosa spada fiammeggiante era una spada qualunque accesa con l’altofuoco. Una zuffa per gioco tra loro due finisce con Arya che strappa il vestito regalatole da lady Smallwood. Tornati dalla forgia, sentono [[tom-of-sevenstreams|Tom di Settecorrenti]] cantare una canzone d’amore.',
+        en: 'Gendry rides on with [[arya-stark|Arya]] and the outlaws, who mean to ransom her, to Acorn Hall. In the castle forge the former apprentice explains to Arya that [[thoros-of-myr|Thoros of Myr]] was a charlatan: his famous flaming sword was an ordinary sword set alight with wildfire. A playful fight between the two of them ends with Arya tearing the dress Lady Smallwood gave her. Back from the forge, they hear [[tom-of-sevenstreams|Tom of Sevenstreams]] sing a love song.',
       },
     ),
     inBooks(
@@ -7649,8 +7649,8 @@ export const season1Chronicles = {
       [29, 196],
       { it: 'Troppo tardi', en: 'Too late' },
       {
-        it: 'Mentre Arya e [[sandor-clegane|il Mastino]] si avvicinano al castello, il cancello si apre ed escono cavalieri armati, diretti ai padiglioni dove l’esercito degli Stark festeggia le nozze. Arya sente un lupo ululare e una musica che le sembra di riconoscere. I padiglioni, preparati per crollare, cadono e prendono fuoco mentre i cavalieri attaccano gli uomini del Nord. Degli uomini dei Frey li vedono, e i due devono difendersi. Arya vuole raggiungere sua madre e suo fratello nel castello, ma il Mastino le dice che sono già morti. Lei corre comunque verso il castello. Lui la raggiunge a cavallo e le cala l’ascia sulla testa.',
-        en: 'As Arya and [[sandor-clegane|the Hound]] near the castle, the gate opens and armed riders come out toward the pavilions where the Stark host is celebrating the wedding. She hears a wolf howling and music she half recognizes. The pavilions, rigged to fall, collapse and burn as the riders attack the northmen. Frey men spot the two of them, and they have to defend themselves. Arya wants to reach her mother and brother in the castle, but the Hound tells her they are already dead. She runs for the castle anyway. He rides her down and brings his axe down on her head.',
+        it: 'Mentre Arya e [[sandor-clegane|il Mastino]] si avvicinano al castello, il cancello si apre ed escono cavalieri armati, diretti ai padiglioni dove l’esercito degli Stark festeggia le nozze. Arya sente un lupo ululare e una musica che le sembra di riconoscere. I padiglioni, preparati per crollare, cadono e prendono fuoco mentre i cavalieri attaccano gli uomini del Nord. Degli uomini dei Frey li vedono, e i due devono difendersi. Arya vuole raggiungere sua madre e suo fratello nel castello, ma il Mastino le dice che sono già morti.',
+        en: 'As Arya and [[sandor-clegane|the Hound]] near the castle, the gate opens and armed riders come out toward the pavilions where the Stark host is celebrating the wedding. She hears a wolf howling and music she half recognizes. The pavilions, rigged to fall, collapse and burn as the riders attack the northmen. Frey men spot the two of them, and they have to defend themselves. Arya wants to reach her mother and brother in the castle, but the Hound tells her they are already dead.',
       },
     ),
   ],
