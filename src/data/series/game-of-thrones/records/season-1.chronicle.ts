@@ -5311,6 +5311,14 @@ export const season1Chronicles = {
         en: 'When war breaks out with the Lannisters, Lord Jason Mallister fights with the army of [[robb-stark|Robb Stark]]. In the battle in the Whispering Wood, where Robb defeats the army of [[jaime-lannister|Jaime Lannister]] and takes him prisoner, Lord Jason captures Lord Gawen Westerling, one of the Lannisters’ bannermen.',
       },
     ),
+    inBooks(
+      [27, 189],
+      { it: 'Notizie da Pyke', en: 'News from Pyke' },
+      {
+        it: 'Lord Jason Mallister è uno dei sette uomini che spingono nel fiume la barca funebre di [[hoster-tully|lord Hoster]] a Delta delle Acque. Più tardi raggiunge la marcia di [[robb-stark|Robb]] verso le Torri Gemelle, portando con sé il capitano di una nave con una notizia: [[balon-greyjoy|Balon Greyjoy]] è stato gettato dal vento giù da un ponte di Pyke ed è morto, e suo fratello Euron è tornato a prendersi il suo seggio. Robb manda due navi di Jason nell’Incollatura con [[maege-mormont|Maege Mormont]] e [[galbart-glover|Galbart Glover]], e intende lasciare [[catelyn-stark|Catelyn]] a Seagard sotto la protezione di Jason.',
+        en: 'Lord Jason Mallister is one of the seven who push the funeral boat of [[hoster-tully|Lord Hoster]] into the river at Riverrun. Later he joins [[robb-stark|Robb]]’s march to the Twins, bringing the captain of a ship with news: [[balon-greyjoy|Balon Greyjoy]] was blown off a bridge at Pyke and fell to his death, and his brother Euron has come back to claim his seat. Robb sends two of Jason’s longships into the Neck with [[maege-mormont|Maege Mormont]] and [[galbart-glover|Galbart Glover]], and means to leave [[catelyn-stark|Catelyn]] at Seagard under Jason’s protection.',
+      },
+    ),
   ],
   'willis-wode': [
     inBoth(
@@ -5473,6 +5481,38 @@ export const season1Chronicles = {
         en: 'Walder Frey, Lord of the Crossing, was slow to answer the call to arms of the Tullys, his liege lords, when the war began. When [[robb-stark|Robb Stark]]’s army needs to cross the river at the Twins, [[catelyn-stark|Catelyn Stark]] bargains with him. Walder lets the army cross in exchange for two marriages: Robb will wed one of his daughters, and [[arya-stark|Arya]] his youngest son, Elmar. Two of his grandsons, both named Walder, are to go to Winterfell as wards, and his son Olyvar is to become Robb’s squire.',
       },
     ),
+    onScreen(
+      [29, 195],
+      { it: 'Ne troverò un’altra', en: 'I’ll find another' },
+      {
+        it: 'Lord Walder offre a [[robb-stark|Robb]] l’ospitalità delle Torri Gemelle, ma lo deride per il giuramento infranto e squadra [[talisa-maegyr|Talisa]], finché dice che per una donna così avrebbe infranto cinquanta voti. Accetta le scuse di Robb e dà sua figlia [[roslin-frey|Roslin]] in sposa a [[edmure-tully|Edmure]]. Appena gli sposi vengono portati via per la cerimonia della messa a letto, fa chiudere la sala, dà il segnale ai suoi uomini e guarda il massacro degli Stark sorseggiando dalla coppa. Quando [[catelyn-stark|Catelyn]] punta un coltello alla gola di sua moglie, alza le spalle: ne troverà un’altra. Si è accordato con [[roose-bolton|Roose Bolton]] e con i Lannister.',
+        en: 'Lord Walder offers [[robb-stark|Robb]] the hospitality of the Twins, but mocks him over his broken oath and leers at [[talisa-maegyr|Talisa]], until he says he would have broken fifty vows for such a woman. He accepts Robb’s apology and gives his daughter [[roslin-frey|Roslin]] to [[edmure-tully|Edmure]]. Once the couple are carried off to the bedding, he has the hall sealed, signals his men, and watches the slaughter of the Starks, sipping from his cup. When [[catelyn-stark|Catelyn]] holds a knife to his wife’s throat, he shrugs that he will find another. He has made common cause with [[roose-bolton|Roose Bolton]] and the Lannisters.',
+      },
+    ),
+    inBooks(
+      [29, 193],
+      { it: 'Insulti velati', en: 'Veiled insults' },
+      {
+        it: 'Lord Walder riceve [[robb-stark|Robb]] nella sala grande delle Torri Gemelle, con l’ottava moglie, Joyeuse, al suo fianco. Non smette di lanciare insulti velati, e chiarisce che il re lo ha tradito infrangendo il suo giuramento solenne. Robb si scusa. Lord Walder fa condurre [[roslin-frey|Roslin]] davanti a [[edmure-tully|Edmure]], e quando [[catelyn-stark|Catelyn]] chiede da mangiare offre pane e sale e accoglie gli ospiti alla sua tavola.',
+        en: 'Lord Walder receives [[robb-stark|Robb]] in his great hall at the Twins, with his eighth wife, Joyeuse, beside him. He is relentless in his veiled insults, making it clear that the king betrayed him by breaking his solemn oath. Robb apologises. Lord Walder has [[roslin-frey|Roslin]] brought out to meet [[edmure-tully|Edmure]], and when [[catelyn-stark|Catelyn]] asks for food, he offers bread and salt and welcomes his guests to his table.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'Non è mai servito a molto', en: 'Never much use' },
+      {
+        it: 'Al banchetto per le nozze di [[roslin-frey|Roslin]] ed [[edmure-tully|Edmure]], lord Walder chiama la cerimonia della messa a letto. Poco dopo i musici si rivelano balestrieri, e i suoi parenti e i loro uomini si gettano sugli uomini del Nord. Lord Walder guarda avido dal suo seggio, poi fa tacere la musica per deridere [[robb-stark|Robb]], ferito. [[catelyn-stark|Catelyn]] punta un pugnale alla gola di suo nipote [[aegon-frey|Campanello]] e offre un figlio per un figlio. Lord Walder risponde che è solo un nipote, e che non è mai servito a molto. Un uomo con un mantello rosa uccide Robb, dicendo che [[jaime-lannister|Jaime Lannister]] manda i suoi saluti.',
+        en: 'At the feast for [[roslin-frey|Roslin]] and [[edmure-tully|Edmure]], Lord Walder calls for the bedding. Soon after, the musicians turn out to be crossbowmen, and his kin and their men turn on the northmen. Lord Walder watches greedily from his seat, then halts the music to mock the wounded [[robb-stark|Robb]]. [[catelyn-stark|Catelyn]] holds a dagger to the throat of his grandson [[aegon-frey|Jinglebell]] and offers a son for a son. Lord Walder answers that the boy is a grandson, and never was much use. A man in a pink cloak kills Robb, saying that [[jaime-lannister|Jaime Lannister]] sends his regards.',
+      },
+    ),
+    onScreen(
+      [30, 197],
+      { it: 'Signore di Delta delle Acque', en: 'Lord of Riverrun' },
+      {
+        it: 'Per il massacro [[tywin-lannister|Tywin Lannister]] concede a lord Walder Delta delle Acque e la sua protezione contro la vendetta degli uomini del Nord. Il mattino dopo, mentre i servi lavano il sangue dalla sala grande, lord Walder si gode la vittoria con [[roose-bolton|Roose Bolton]]. I Frey prenderanno il posto dei Tully come vassalli dei Lannister nelle terre dei fiumi. Quando Roose si preoccupa che [[brynden-tully|Brynden Tully]] sia fuggito, lord Walder non si scompone. Brinda per scherno a [[robb-stark|Robb]], un ragazzo stupido, e osserva che [[edmure-tully|Edmure]] ha passato la notte di nozze in una segreta.',
+        en: 'For the massacre, [[tywin-lannister|Tywin Lannister]] grants Lord Walder Riverrun and protection from the vengeful northmen. The next morning, as servants clean the blood from his great hall, Lord Walder gloats with [[roose-bolton|Roose Bolton]]. The Freys will replace the Tullys as the Lannisters’ vassals in the riverlands. When Roose worries that [[brynden-tully|Brynden Tully]] has escaped, Lord Walder is not disturbed. He drinks a mocking toast to [[robb-stark|Robb]], a stupid boy, and remarks that [[edmure-tully|Edmure]] spent his wedding night in a dungeon.',
+      },
+    ),
   ],
   'stevron-frey': [
     onScreen(
@@ -5536,6 +5576,89 @@ export const season1Chronicles = {
         en: 'Edmure leads his host out of Riverrun to hold the fords of the Red Fork. Mallister archers drive back Lannister riders, and Lord [[jason-mallister|Jason Mallister]] fends off an attack at another ford. Three days later his messenger brings word of a great victory: Lord Leo Lefford drowned, Ser Lyle Crakehall taken, Ser [[addam-marbrand|Addam Marbrand]] driven back three times, and Edmure himself holding off Ser [[gregor-clegane|Gregor Clegane]] at the Stone Mill. Lord [[tywin-lannister|Tywin]] marches away to the southeast, and Riverrun celebrates.',
       },
     ),
+    inBooks(
+      [23, 146],
+      { it: 'Di ritorno dai guadi', en: 'Back from the fords' },
+      {
+        it: 'Edmure torna a Delta delle Acque dalla battaglia dei guadi, dove ha respinto i Lannister, e va a trovare la sorella [[catelyn-stark|Catelyn]], confinata per aver liberato [[jaime-lannister|Jaime]]. Porta la notizia che [[stannis-baratheon|Stannis]] ha perso la battaglia per Approdo del Re. Rimprovera Catelyn: [[cersei-lannister|Cersei]] non libererà mai le sue figlie, la parola di Jaime non vale nulla, e [[tyrion-lannister|Tyrion]], che aveva dato la sua davanti alla corte, ha preso un colpo d’ascia in testa ed è probabilmente morto. Edmure ha mandato tre corvi a [[roose-bolton|Roose Bolton]], a Harrenhal, per avvertirlo che Jaime è fuggito.',
+        en: 'Edmure returns to Riverrun from the Battle of the Fords, where he turned back the Lannisters, and visits his sister [[catelyn-stark|Catelyn]], confined for freeing [[jaime-lannister|Jaime]]. He brings word that [[stannis-baratheon|Stannis]] has lost the battle for King’s Landing. He scolds Catelyn: [[cersei-lannister|Cersei]] will never free her daughters, Jaime’s word is worthless, and [[tyrion-lannister|Tyrion]], who gave his in open court, took an axe to the head and is most likely dead. Edmure has sent three ravens to [[roose-bolton|Roose Bolton]] at Harrenhal to say that Jaime has escaped.',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'Lodato, poi rimproverato', en: 'Praised, then scolded' },
+      {
+        it: 'Quando [[robb-stark|Robb]] torna a Delta delle Acque, loda Edmure davanti alla sala per la vittoria ai guadi. In privato Edmure comincia a raccontare la battaglia al [[brynden-tully|Pesce Nero]], e Brynden e Robb gli si rivoltano contro. Robb voleva attirare i Lannister a ovest e tenerli lì, lontano da Approdo del Re. Combattendo ai guadi, Edmure ha trattenuto [[tywin-lannister|Tywin]] abbastanza perché le notizie lo raggiungessero, e Tywin è tornato indietro in tempo per vincere la battaglia delle Acque Nere. Edmure chiede di rimediare, e si offre di guidare l’avanguardia nella prossima battaglia.',
+        en: 'When [[robb-stark|Robb]] returns to Riverrun, he praises Edmure before the hall for his victory at the fords. In private, Edmure starts telling [[brynden-tully|the Blackfish]] about the battle, and Brynden and Robb turn on him. Robb wanted the Lannisters drawn west and held there, away from King’s Landing. By fighting at the fords, Edmure delayed [[tywin-lannister|Tywin]] long enough for word to reach him, and Tywin turned back in time to win the Battle of the Blackwater. Edmure asks to make amends, and offers to lead the van in the next battle.',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'Tre frecce', en: 'Three arrows' },
+      {
+        it: 'Edmure presiede a Delta delle Acque il funerale del padre, [[hoster-tully|lord Hoster]]. Tira tre frecce infuocate alla barca funebre e la manca ogni volta, finché lo zio [[brynden-tully|Brynden]] lo spinge da parte e la colpisce con un solo tiro. Dopo, Edmure si vanta della vittoria ai guadi, che ha fatto scappare [[gregor-clegane|Gregor Clegane]]. [[robb-stark|Robb]] gli ricorda che l’ordine era di aspettare: voleva attirare la Montagna a ovest e intrappolarlo. I prigionieri di Edmure, [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]], non valgono nulla, e i suoi duecentootto morti sono uomini che a Robb servono. Edmure chiede scusa.',
+        en: 'Edmure presides over the funeral of his father, [[hoster-tully|Lord Hoster]], at Riverrun. He shoots three flaming arrows at the funeral boat and misses each time, until his uncle [[brynden-tully|Brynden]] pushes him aside and hits it with one shot. Afterwards Edmure boasts of his victory at the fords, which sent [[gregor-clegane|Gregor Clegane]] running. [[robb-stark|Robb]] reminds him that his orders were to wait: he meant to draw the Mountain west and trap him. Edmure’s captives, [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]], are worth nothing, and his 208 dead are men Robb needs. Edmure apologises.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Seppellirli in silenzio', en: 'Bury them quietly' },
+      {
+        it: 'Dopo che [[rickard-karstark|lord Karstark]] ha ucciso i due scudieri Lannister, Edmure avverte [[robb-stark|Robb]] che, se la notizia esce da Delta delle Acque, [[tywin-lannister|Tywin]] si vendicherà duramente per i suoi nipoti. Propone di seppellire i ragazzi in silenzio e di non dire nulla fino alla fine della guerra. Quando [[catelyn-stark|Catelyn]] dice che Karstark andrebbe tenuto come ostaggio, Edmure è d’accordo, e aggiunge che agli altri Karstark si potrebbe dire che non gli sarà fatto alcun male finché resteranno leali. Robb rifiuta, ed Edmure assiste alla decapitazione di Karstark sotto la pioggia.',
+        en: 'After [[rickard-karstark|Lord Karstark]] murders the two Lannister squires, Edmure warns [[robb-stark|Robb]] that if word leaves Riverrun, [[tywin-lannister|Tywin]] will take a heavy revenge for his nephews. He suggests burying the boys quietly and saying nothing until the war is over. When [[catelyn-stark|Catelyn]] says that Karstark should be kept as a hostage, Edmure agrees, and adds that the other Karstarks could be told he will come to no harm while they stay loyal. Robb refuses, and Edmure watches him behead Karstark in the rain.',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'Un ostaggio da tenere', en: 'A hostage worth keeping' },
+      {
+        it: 'Dopo che [[rickard-karstark|lord Karstark]] ha ucciso [[willem-lannister|Willem Lannister]] e Tion Frey nelle loro celle, Edmure insiste con [[robb-stark|Robb]] perché tenga Karstark come ostaggio invece di ucciderlo, e perché la notizia della morte degli scudieri non arrivi ai Frey e ai Lannister. Robb si sente tradito da quegli omicidi e non lo ascolta. Condanna a morte Karstark, e all’alba lo decapita di persona nel parco degli dei.',
+        en: 'After [[rickard-karstark|Lord Karstark]] murders [[willem-lannister|Willem Lannister]] and Tion Frey in their cells, Edmure urges [[robb-stark|Robb]] to hold Karstark as a hostage rather than kill him, and to keep word of the squires’ deaths from the Freys and the Lannisters. Robb feels betrayed by the murders and will not listen. He sentences Karstark to death, and at dawn beheads him himself in the godswood.',
+      },
+    ),
+    onScreen(
+      [26, 179],
+      {
+        it: 'Nessuno può costringere un uomo',
+        en: 'No man can be made to marry',
+      },
+      {
+        it: 'Due figli di lord [[walder-frey|Walder Frey]] portano a Delta delle Acque le condizioni del padre: Edmure, ora signore del castello, deve sposare [[roslin-frey|Roslin]], una delle sue figlie. Edmure rifiuta. Le leggi degli dei e degli uomini sono chiare, dice, nessuno può costringere un uomo a sposarsi, e vuole scegliersi la sposa, come ha fatto [[robb-stark|Robb]]. [[brynden-tully|Brynden]] minaccia di picchiarlo, e [[catelyn-stark|Catelyn]] gli chiede se rischierebbe le loro vite per una moglie più bella. Robb gli ricorda che voleva rimediare all’errore dei guadi. Edmure pensava a qualcosa di meno definitivo, ma accetta.',
+        en: 'Two of Lord [[walder-frey|Walder Frey]]’s sons bring their father’s terms to Riverrun: Edmure, now its lord, must marry [[roslin-frey|Roslin]], one of his daughters. Edmure refuses. The laws of gods and men are clear, he says, no man can be made to marry, and he wants to choose his own bride, as [[robb-stark|Robb]] did. [[brynden-tully|Brynden]] threatens to beat him, and [[catelyn-stark|Catelyn]] asks whether he would risk their lives for a prettier wife. Robb reminds him that he wanted to make amends for his blunder at the fords. Edmure had something less permanent in mind, but he agrees.',
+      },
+    ),
+    inBooks(
+      [26, 179],
+      { it: 'Una sposa scelta da altri', en: 'A bride chosen for him' },
+      {
+        it: 'Al funerale di [[hoster-tully|lord Hoster]] Edmure, ora signore di Delta delle Acque, tira tre frecce infuocate alla barca e la manca ogni volta, finché lo zio [[brynden-tully|Brynden]] prende l’arco e la incendia. Lord [[walder-frey|Walder Frey]] manda le sue condizioni tramite due figli: [[robb-stark|Robb]] deve scusarsi di persona, ed Edmure deve sposare subito [[roslin-frey|Roslin Frey]]. Edmure non accetta di non poter scegliere la moglie, e chiede di vedere Roslin prima, ma Brynden gli ricorda che deve rimediare al suo errore ai guadi.',
+        en: 'At the funeral of [[hoster-tully|Lord Hoster]], Edmure, now lord of Riverrun, shoots three fire arrows at the boat and misses every time, until his uncle [[brynden-tully|Brynden]] takes the bow and sets it alight. Lord [[walder-frey|Walder Frey]] sends terms through two of his sons: [[robb-stark|Robb]] must apologise in person, and Edmure must marry [[roslin-frey|Roslin Frey]] at once. Edmure balks at not choosing his own wife, and asks to see Roslin first, but Brynden reminds him that he must make amends for his blunder at the fords.',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      { it: 'La sposa senza velo', en: 'The bride unveiled' },
+      {
+        it: 'Alle Torri Gemelle Edmure osserva nervoso le figlie di lord [[walder-frey|Walder]], cercando di capire quale sarà sua moglie. Alla cerimonia lord Walder solleva il velo di [[roslin-frey|Roslin]], ed è una bellezza, con gran sollievo di Edmure. Al banchetto si diverte e ha occhi solo per la sposa, e quando viene chiamata la cerimonia della messa a letto si lascia portare via volentieri dalle donne dei Frey. Solo dopo che se n’è andato le porte si chiudono e comincia il massacro della sua famiglia e dei suoi alleati.',
+        en: 'At the Twins, Edmure nervously eyes Lord [[walder-frey|Walder]]’s daughters, trying to work out which of them is to be his wife. At the ceremony Lord Walder lifts [[roslin-frey|Roslin]]’s veil, and she is a beauty, to Edmure’s relief. He enjoys the feast and has eyes only for his bride, and when the bedding is called he gladly lets the Frey women lead him away. Only after he has gone do the doors close and the slaughter of his family and their allies begin.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'Lo sposo', en: 'The groom' },
+      {
+        it: 'Alle Torri Gemelle Edmure conosce la sua sposa, [[roslin-frey|Roslin]], la più bella dei figli di lord [[walder-frey|Walder]]. Al banchetto di nozze senza allegria è tutto per lei, mentre i tamburi rimbombano e [[robb-stark|Robb]] balla con le ragazze Frey. Quando lord Walder chiama la cerimonia della messa a letto, il [[greatjon-umber|Greatjon]] porta via Roslin in lacrime, ed Edmure viene condotto anche lui alla camera nuziale. Il massacro dei suoi parenti e dei loro alfieri comincia solo dopo che se n’è andato.',
+        en: 'At the Twins, Edmure meets his bride, [[roslin-frey|Roslin]], the most beautiful of Lord [[walder-frey|Walder]]’s children. At the joyless wedding feast he dotes on her while the drums pound and [[robb-stark|Robb]] dances with Frey maids. When Lord Walder calls for the bedding, the [[greatjon-umber|Greatjon]] carries the weeping Roslin off, and Edmure is taken to the bridal chamber too. The slaughter of his kin and their bannermen begins only after he has gone.',
+      },
+    ),
+    onScreen(
+      [30, 197],
+      { it: 'Una notte di nozze in cella', en: 'A wedding night in a cell' },
+      {
+        it: 'Edmure sopravvive al massacro delle Torri Gemelle, ma viene fatto prigioniero e tenuto come ostaggio da lord [[walder-frey|Walder Frey]]. Il mattino dopo lord Walder e [[roose-bolton|Roose Bolton]] si godono la vittoria nella sala grande. Lord Walder avrà Delta delle Acque, e i Frey prenderanno il posto dei Tully come vassalli dei Lannister nelle terre dei fiumi. A Roose fa notare che Edmure ha passato la prima notte di nozze in una segreta.',
+        en: 'Edmure lives through the slaughter at the Twins, but he is taken prisoner and kept as a hostage by Lord [[walder-frey|Walder Frey]]. The next morning Lord Walder and [[roose-bolton|Roose Bolton]] gloat over their victory in the great hall. Lord Walder will have Riverrun, and the Freys will replace the Tullys as the Lannisters’ vassals in the riverlands. He remarks to Roose that Edmure spent his wedding night in a dungeon.',
+      },
+    ),
   ],
   'hoster-tully': [
     inBooks(
@@ -5544,6 +5667,30 @@ export const season1Chronicles = {
       {
         it: 'Hoster Tully, signore di Delta delle Acque e padre di [[catelyn-stark|Catelyn]], [[lysa-arryn|Lysa]] ed [[edmure-tully|Edmure]], è gravemente malato. Quando i Lannister hanno cominciato a razziare le sue terre, ha nascosto la malattia ai suoi vassalli, ha voluto che la richiesta di aiuto fosse fatta davanti al re e ha affidato a Edmure il comando dei suoi eserciti. Quando suo nipote [[robb-stark|Robb Stark]] spezza l’assedio e Catelyn arriva a Delta delle Acque, lord Hoster le chiede di raggiungerlo nelle sue stanze. È ancora lucido.',
         en: 'Hoster Tully, lord of Riverrun and father of [[catelyn-stark|Catelyn]], [[lysa-arryn|Lysa]] and [[edmure-tully|Edmure]], is gravely ill. When the Lannisters began raiding his lands, he hid his illness from his bannermen, insisted that the plea for aid be made before the king, and handed the command of his armies to Edmure. When his grandson [[robb-stark|Robb Stark]] breaks the siege and Catelyn reaches Riverrun, Lord Hoster asks her to come to him in his chambers. He is still lucid.',
+      },
+    ),
+    inBooks(
+      [23, 146],
+      { it: 'Perdonami', en: 'Forgive me' },
+      {
+        it: 'Lord Hoster sta morendo nelle sue stanze a Delta delle Acque, dove la figlia [[catelyn-stark|Catelyn]] è confinata per aver liberato [[jaime-lannister|Jaime]]. Nella febbre mormora “Perdonami… il sangue”, un nome, Tansy, e che ci saranno altri bambini, legittimi. Maestro Vyman gli dà il latte di papavero, ma né lui né l’attendente conoscono nessuna Tansy. Catelyn scrive alla sorella [[lysa-arryn|Lysa]] supplicandola di venire dal padre prima che muoia, perché lui ha bisogno del suo perdono, pur sapendo che il corvo arriverà troppo tardi.',
+        en: 'Lord Hoster lies dying in his rooms at Riverrun, where his daughter [[catelyn-stark|Catelyn]] is confined for freeing [[jaime-lannister|Jaime]]. In his fever he mumbles “Forgive me… the blood”, and a name, Tansy, and that there will be other babes, trueborn ones. Maester Vyman gives him milk of the poppy, but neither he nor the steward knows any Tansy. Catelyn writes to her sister [[lysa-arryn|Lysa]], begging her to come to their father before he dies, because he needs her forgiveness, though she knows the raven will be too late.',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'La barca funebre', en: 'The funeral boat' },
+      {
+        it: 'Lord Hoster Tully è morto dopo una lunga malattia. Secondo l’usanza dei Tully, il suo corpo viene deposto su una barca e affidato alla Forca Rossa a Delta delle Acque, per essere incendiato da una freccia, mentre [[catelyn-stark|Catelyn]] e gli alfieri guardano dal pontile. [[robb-stark|Robb]] e [[brynden-tully|Brynden]] spingono la barca in acqua. Il figlio, [[edmure-tully|Edmure]], la manca tre volte prima che Brynden tiri al suo posto. Più tardi Brynden racconta a Catelyn che lui e Hoster avevano fatto pace prima della sua morte: Hoster gli aveva detto di smetterla di farsi chiamare Pesce Nero.',
+        en: 'Lord Hoster Tully has died after a long illness. As Tully custom demands, his body is laid in a boat and set adrift on the Red Fork at Riverrun, to be lit by a flaming arrow, while [[catelyn-stark|Catelyn]] and the bannermen watch from the dock. [[robb-stark|Robb]] and [[brynden-tully|Brynden]] launch the boat. His son, [[edmure-tully|Edmure]], misses it three times before Brynden takes the shot. Brynden later tells Catelyn that he and Hoster made peace before he died: Hoster told him to stop calling himself the Blackfish.',
+      },
+    ),
+    inBooks(
+      [23, 179],
+      { it: 'Sette uomini alla barca', en: 'Seven to launch the boat' },
+      {
+        it: 'Lord Hoster è morto, e la famiglia e gli alfieri si riuniscono a Delta delle Acque per il funerale. Il suo corpo viene deposto su una barca che sette uomini spingono nel fiume: [[robb-stark|Robb]], quattro lord dei fiumi tra cui [[jason-mallister|Jason Mallister]], ser Marq Piper e, come gesto verso la sua casata, un figlio di lord [[walder-frey|Walder Frey]]. Il figlio di Hoster, [[edmure-tully|Edmure]], manca la barca tre volte con le frecce infuocate, e il fratello [[brynden-tully|Brynden]] la incendia. Prima di morire, Hoster si era riconciliato con Brynden al suo capezzale.',
+        en: 'Lord Hoster has died, and his family and bannermen gather at Riverrun for his funeral. His body is laid in a boat, which seven men push into the river: [[robb-stark|Robb]], four river lords including [[jason-mallister|Jason Mallister]], Ser Marq Piper, and, as a gesture to his house, a son of Lord [[walder-frey|Walder Frey]]. His son [[edmure-tully|Edmure]] misses the boat three times with fire arrows, and his brother [[brynden-tully|Brynden]] sets it alight. Before he died, Hoster had made peace with Brynden at his bedside.',
       },
     ),
   ],
@@ -5570,6 +5717,70 @@ export const season1Chronicles = {
       {
         it: 'Mentre l’esercito di Robb scende nelle Terre dei Fiumi, Brynden e i suoi esploratori combattono gli esploratori dei Lannister guidati da ser [[addam-marbrand|Addam Marbrand]] e tengono nascosti al nemico i movimenti di Robb. Grazie a loro l’esercito di Robb coglie di sorpresa [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. L’esercito di Jaime viene sconfitto, e Jaime stesso viene fatto prigioniero.',
         en: 'As Robb’s army comes down into the riverlands, Brynden and his outriders fight the Lannister scouts under Ser [[addam-marbrand|Addam Marbrand]] and keep Robb’s movements hidden from the enemy. Thanks to them, Robb’s army takes [[jaime-lannister|Jaime Lannister]] by surprise in the Whispering Wood. Jaime’s army is defeated, and Jaime himself is taken prisoner.',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'Il prezzo dei guadi', en: 'The cost of the fords' },
+      {
+        it: 'Ser Brynden torna a Delta delle Acque con [[robb-stark|Robb]] e accoglie con calore la nipote [[catelyn-stark|Catelyn]]. Nella sala delle udienze di [[hoster-tully|lord Hoster]], [[edmure-tully|Edmure]] comincia a raccontargli la sua vittoria ai guadi, e Brynden lo interrompe. Lui e Robb lo rimproverano: Robb voleva tenere i Lannister nelle Terre dell’Ovest, perché non potessero difendere Approdo del Re da [[stannis-baratheon|Stannis]], e la battaglia di Edmure ha trattenuto [[tywin-lannister|Tywin]] finché le notizie non lo hanno raggiunto, permettendogli di tornare indietro in tempo.',
+        en: 'Ser Brynden returns to Riverrun with [[robb-stark|Robb]] and greets his niece [[catelyn-stark|Catelyn]] warmly. In the audience chamber of [[hoster-tully|Lord Hoster]], [[edmure-tully|Edmure]] begins to tell him about his victory at the fords, and Brynden cuts him short. He and Robb berate Edmure: Robb meant to hold the Lannisters in the westerlands, so that they could not defend King’s Landing against [[stannis-baratheon|Stannis]], and Edmure’s battle delayed [[tywin-lannister|Tywin]] until word reached him, so that he could turn back in time.',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'La freccia del Pesce Nero', en: 'The Blackfish’s arrow' },
+      {
+        it: 'Al funerale del fratello [[hoster-tully|Hoster]], Brynden spinge da parte il nipote [[edmure-tully|Edmure]], che ha mancato tre volte la barca funebre, e la colpisce con una sola freccia infuocata. Rimprovera Edmure perché chiama [[robb-stark|Robb]] nipote invece di trattarlo da re. Più tardi consola [[catelyn-stark|Catelyn]] nella sua vecchia stanza. Lui e Hoster hanno fatto pace sul letto di morte del fratello, le racconta: Hoster gli ha detto di smetterla di farsi chiamare Pesce Nero, una vecchia battuta che non è mai stata divertente.',
+        en: 'At the funeral of his brother [[hoster-tully|Hoster]], Brynden pushes his nephew [[edmure-tully|Edmure]] aside after Edmure misses the funeral boat three times, and hits it with one flaming arrow. He chides Edmure for calling [[robb-stark|Robb]] nephew instead of treating him as his king. Later he comforts [[catelyn-stark|Catelyn]] in her old chamber. He and Hoster made peace on his brother’s deathbed, he tells her: Hoster told him to stop calling himself the Blackfish, an old joke that was never funny.',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'All’inseguimento dei Karstark', en: 'After the Karstarks' },
+      {
+        it: 'Dopo che [[rickard-karstark|lord Karstark]] e i suoi uomini hanno ucciso due scudieri prigionieri, ser Brynden riferisce a [[robb-stark|Robb]] che gli altri uomini dei Karstark hanno già lasciato Delta delle Acque: Karstark ha promesso la mano della figlia Alys a chi gli porterà la testa dello [[jaime-lannister|Sterminatore di re]]. Quando Robb ha decapitato Karstark nel parco degli dei, Brynden guida cento uomini alla ricerca dei Karstark partiti.',
+        en: 'After [[rickard-karstark|Lord Karstark]] and his men murder two captive squires, Ser Brynden reports to [[robb-stark|Robb]] that the rest of the Karstark men have already left Riverrun: Karstark has promised the hand of his daughter Alys to whoever brings him the head of [[jaime-lannister|the Kingslayer]]. When Robb has beheaded Karstark in the godswood, Brynden leads a hundred men in search of the departed Karstarks.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Un pugno per Karstark', en: 'A punch for Karstark' },
+      {
+        it: 'Brynden porta [[rickard-karstark|Rickard Karstark]] e i suoi uomini davanti a [[robb-stark|Robb]] dopo che hanno ucciso [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]] nella loro cella. Quando Karstark ironizza su ciò che il padre ha insegnato a Robb, Brynden gli dà un pugno in faccia. Eppure consiglia a Robb di tenere Karstark come ostaggio, perché i suoi uomini restino leali. Robb decapita Karstark per tradimento, e Brynden assiste con [[edmure-tully|Edmure]], [[talisa-maegyr|Talisa]] e [[catelyn-stark|Catelyn]].',
+        en: 'Brynden brings [[rickard-karstark|Rickard Karstark]] and his men before [[robb-stark|Robb]] after they murder [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]] in their cell. When Karstark sneers at what Robb’s father taught him, Brynden punches him in the face. Even so, he counsels Robb to keep Karstark as a hostage, so that the Karstark men stay loyal. Robb beheads Karstark for treason, and Brynden watches with [[edmure-tully|Edmure]], [[talisa-maegyr|Talisa]] and [[catelyn-stark|Catelyn]].',
+      },
+    ),
+    onScreen(
+      [26, 179],
+      { it: 'Una minaccia per il nipote', en: 'A threat for his nephew' },
+      {
+        it: 'Brynden è presente quando due figli di lord [[walder-frey|Walder Frey]] arrivano a Delta delle Acque per discutere un’alleanza con [[robb-stark|Robb]]. Il padre pretende che [[edmure-tully|Edmure]] sposi una delle sue figlie, [[roslin-frey|Roslin]]. Quando Edmure dice che nessuno può costringere un uomo a sposarsi, Brynden minaccia di picchiarlo, e gli dice che deve accettare se vogliono avere qualche speranza di vincere la guerra. Edmure cede.',
+        en: 'Brynden is present when two of Lord [[walder-frey|Walder Frey]]’s sons come to Riverrun to discuss an alliance with [[robb-stark|Robb]]. Their father demands that [[edmure-tully|Edmure]] marry one of his daughters, [[roslin-frey|Roslin]]. When Edmure says that no man can compel another to marry, Brynden threatens to beat him, and tells him he must agree if they are to have any hope of winning the war. Edmure gives in.',
+      },
+    ),
+    inBooks(
+      [26, 179],
+      { it: 'La barca in fiamme', en: 'The burning boat' },
+      {
+        it: 'Al funerale del fratello [[hoster-tully|Hoster]], con cui si era riconciliato al suo capezzale, Brynden prende l’arco dalle mani di [[edmure-tully|Edmure]], che ha mancato tre volte la barca funebre, e la incendia con una sola freccia. Più tardi gli inviati di lord [[walder-frey|Walder Frey]] portano le sue condizioni: le scuse di [[robb-stark|Robb]], ed Edmure sposato subito con [[roslin-frey|Roslin]]. Quando Edmure non accetta di non poter scegliere la moglie, Brynden gli ricorda che deve rimediare al suo errore ai guadi.',
+        en: 'At the funeral of his brother [[hoster-tully|Hoster]], with whom he made peace at his bedside, Brynden takes the bow from [[edmure-tully|Edmure]], who has missed the funeral boat three times, and sets it alight with one arrow. Later the envoys of Lord [[walder-frey|Walder Frey]] bring his terms: an apology from [[robb-stark|Robb]], and Edmure married to [[roslin-frey|Roslin]] at once. When Edmure balks at not choosing his own wife, Brynden reminds him that he must make amends for his blunder at the fords.',
+      },
+    ),
+    inBooks(
+      [27, 189],
+      { it: 'A guardia di Delta delle Acque', en: 'Holding Riverrun' },
+      {
+        it: 'Quando [[robb-stark|Robb]] parte per le Torri Gemelle, alle nozze di [[edmure-tully|Edmure]], con gli uomini che lo seguono dal Bosco dei Sussurri, ser Brynden non va con lui. Resta a Delta delle Acque per difendere il castello in assenza del re, insieme alla regina [[jeyne-westerling|Jeyne]], e [[galbart-glover|Galbart Glover]] prende il suo posto al comando degli esploratori e delle avanguardie di Robb.',
+        en: 'When [[robb-stark|Robb]] rides for the Twins and [[edmure-tully|Edmure]]’s wedding, with the men who have followed him since the Whispering Wood, Ser Brynden does not go with him. He stays behind to hold Riverrun in the king’s absence, with Queen [[jeyne-westerling|Jeyne]], and [[galbart-glover|Galbart Glover]] takes his place at the head of Robb’s scouts and outriders.',
+      },
+    ),
+    onScreen(
+      [30, 197],
+      { it: 'Fuggito', en: 'Escaped' },
+      {
+        it: 'Al banchetto di nozze alle Torri Gemelle Brynden si irrita quando lord [[walder-frey|Walder]] insulta [[talisa-maegyr|Talisa]], ma si trattiene. Beve molto, e [[roose-bolton|Roose Bolton]] racconta a lui e a [[catelyn-stark|Catelyn]] di aver sposato una nipote di lord Walder per una dote in argento pari al suo peso. Brynden esce a fare i suoi bisogni, e così non è nella sala quando comincia il massacro. Il mattino dopo lord Walder e Roose scoprono che è fuggito. Roose teme che raggiunga Delta delle Acque, ma lord Walder non se ne preoccupa.',
+        en: 'At the wedding feast at the Twins, Brynden is angered when Lord [[walder-frey|Walder]] insults [[talisa-maegyr|Talisa]], but holds his tongue. He drinks heavily, and [[roose-bolton|Roose Bolton]] tells him and [[catelyn-stark|Catelyn]] that he married a granddaughter of Lord Walder for a dowry of her weight in silver. Brynden steps outside to relieve himself, and so is not in the hall when the massacre begins. The next morning Lord Walder and Roose learn that he has escaped. Roose fears that he will reach Riverrun, but Lord Walder is not worried.',
       },
     ),
   ],
@@ -8683,6 +8894,121 @@ export const season1Chronicles = {
         en: '[[robb-stark|Robb]] comes to Catelyn’s tent to tell her that he means to break his betrothal to a Frey and marry [[talisa-maegyr|Talisa]]. She tells him that she and [[eddard-stark|Eddard]] did not love each other when they married, and built their love over time, and warns him against breaking his oath for passion. Robb answers that she has no right to call anyone reckless. Against her advice, he marries Talisa in secret.',
       },
     ),
+    onScreen(
+      [21, 146],
+      { it: 'Prigioniera a Harrenhal', en: 'A prisoner at Harrenhal' },
+      {
+        it: 'Ancora prigioniera di [[robb-stark|Robb]] per aver liberato [[jaime-lannister|Jaime]], Catelyn marcia con l’esercito del Nord su Harrenhal. Il castello è abbandonato, e i duecento prigionieri che vi erano tenuti sono stati uccisi. Tra i morti Catelyn riconosce uno degli alfieri di suo padre. Robb ordina di tenerla prigioniera dentro la fortezza. Sua moglie, [[talisa-maegyr|Talisa]], gli chiede perché tratti la madre con tanta durezza.',
+        en: 'Still [[robb-stark|Robb]]’s prisoner for freeing [[jaime-lannister|Jaime]], Catelyn marches with the northern host on Harrenhal. The castle is abandoned, and the two hundred prisoners held there have been slain. Among the dead Catelyn recognises one of her father’s bannermen. Robb orders her held prisoner within the fortress. His wife, [[talisa-maegyr|Talisa]], asks him why he treats his mother so harshly.',
+      },
+    ),
+    onScreen(
+      [22, 179],
+      { it: 'La ruota di preghiera', en: 'The prayer wheel' },
+      {
+        it: '[[roose-bolton|Roose Bolton]] porta la notizia che il padre di Catelyn è morto dopo una lunga malattia, e che gli uomini di ferro hanno incendiato Grande Inverno: [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono scomparsi. Catelyn piange. Non vedeva il padre da anni, ed era lontana quando i figli avevano bisogno di lei. Durante la marcia intreccia una ruota di preghiera, e racconta a [[talisa-maegyr|Talisa]] di averne fatte solo due: per Bran dopo la caduta, e per [[jon-snow|Jon Snow]], da bambino, malato di vaiolo. Aveva pregato che Jon morisse, poi aveva supplicato gli dei di salvarlo, promettendo di farlo diventare uno Stark e di crescerlo come suo. Jon è guarito, ma lei non ha mantenuto la promessa, e crede che questa guerra sia la punizione degli dei.',
+        en: '[[roose-bolton|Roose Bolton]] brings word that Catelyn’s father has died after a long illness, and that the ironborn have burned Winterfell: [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are missing. Catelyn weeps. She had not seen her father in years, and was away when her sons needed her. On the march she makes a prayer wheel, and tells [[talisa-maegyr|Talisa]] she has made one only twice: for Bran after his fall, and for [[jon-snow|Jon Snow]] when he had the pox as a child. She had prayed for Jon to die, then begged the gods to spare him, promising to have him made a Stark and raise him as her own. Jon lived, but she did not keep her promise, and she believes this war is the gods’ punishment.',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'Dalla finestra', en: 'From the window' },
+      {
+        it: 'Catelyn assiste dal pontile di Delta delle Acque al funerale del padre. Nella sua vecchia stanza piange con lo zio [[brynden-tully|Brynden]], che le racconta di aver fatto pace con [[hoster-tully|Hoster]] sul letto di morte: il padre gli aveva detto di smetterla di farsi chiamare Pesce Nero. Da bambina, Catelyn guardava da questa finestra ogni volta che il padre partiva. Ora lui non tornerà più, e lei si chiede se [[bran-stark|Bran]] e [[rickon-stark|Rickon]] l’abbiano aspettata così a Grande Inverno. Brynden le dice che né lui né [[robb-stark|Robb]] hanno perso la speranza per i ragazzi, e le chiede di essere forte per Robb.',
+        en: 'Catelyn watches her father’s funeral from the dock at Riverrun. In her old chamber she mourns with her uncle, [[brynden-tully|Brynden]], who tells her that he made peace with [[hoster-tully|Hoster]] on his deathbed: her father told him to stop calling himself the Blackfish. As a girl, Catelyn watched from this window whenever her father rode out. Now he will not come back, and she wonders whether [[bran-stark|Bran]] and [[rickon-stark|Rickon]] watched for her that way at Winterfell. Brynden says that neither he nor [[robb-stark|Robb]] has given up hope for the boys, and tells her to be strong for Robb.',
+      },
+    ),
+    inBooks(
+      [23, 146],
+      { it: 'Tansy', en: 'Tansy' },
+      {
+        it: 'Catelyn è confinata nelle stanze del padre a Delta delle Acque per aver liberato [[jaime-lannister|Jaime]] senza il permesso di [[robb-stark|Robb]] o di [[edmure-tully|Edmure]]. [[hoster-tully|Lord Hoster]] sta morendo, e nella febbre chiede perdono e mormora un nome, Tansy, che nessuno conosce. Un corvo porta la notizia che Robb è stato ferito espugnando il Crag. Catelyn intuisce che [[lysa-arryn|Lysa]] perse un figlio prima di sposarsi, e le scrive supplicandola di venire dal padre. Edmure torna dalla vittoria ai guadi e la rimprovera: ora che Jaime risulta evaso, Catelyn teme che i Lannister non abbiano più motivo di liberare le sue figlie.',
+        en: 'Catelyn is confined to her father’s rooms at Riverrun for freeing [[jaime-lannister|Jaime]] without leave from [[robb-stark|Robb]] or [[edmure-tully|Edmure]]. [[hoster-tully|Lord Hoster]] is dying, and in his fever he begs forgiveness and mumbles a name, Tansy, that no one knows. A raven brings word that Robb was wounded storming the Crag. Catelyn guesses that [[lysa-arryn|Lysa]] lost a child before her marriage, and writes begging her to come to their father. Edmure returns from his victory at the fords and scolds her: with Jaime now reported escaped, Catelyn fears that the Lannisters have no reason left to free her daughters.',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'Qualcuno, non qualcosa', en: 'Someone, not something' },
+      {
+        it: '[[robb-stark|Robb]] torna a Delta delle Acque e davanti alla sala è gentile con Catelyn, che ha liberato [[jaime-lannister|Jaime]]: l’amore, dice, non è sempre saggio. [[rickard-karstark|Lord Karstark]] se ne va furioso. Poi Robb presenta [[jeyne-westerling|Jeyne Westerling]] come sua moglie, e Catelyn capisce subito che ha offeso i Frey e rotto l’alleanza, ma con quelle parole le ha tolto ogni modo di rimproverarlo. Nota che [[grey-wind|Vento Grigio]] viene tenuto lontano da Robb e ringhia a [[rolph-spicer|ser Rolph]], e convince Robb ad allontanare Rolph. Quando Robb si chiede cosa possa dare per placare l’orgoglio di lord [[walder-frey|Walder Frey]], Catelyn risponde: non qualcosa, qualcuno.',
+        en: 'Back at Riverrun, [[robb-stark|Robb]] is gentle before the hall with Catelyn, who freed [[jaime-lannister|Jaime]]: love, he says, is not always wise. [[rickard-karstark|Lord Karstark]] leaves in a fury. Then Robb presents [[jeyne-westerling|Jeyne Westerling]] as his wife, and Catelyn sees at once that he has insulted the Freys and broken the alliance, yet his words have left her no way to blame him. She notices that [[grey-wind|Grey Wind]] is kept from Robb and growls at [[rolph-spicer|Ser Rolph]], and has Robb send Rolph away. When Robb wonders what he can give to soothe the pride of Lord [[walder-frey|Walder Frey]], Catelyn answers: not something, someone.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Tenerlo in ostaggio', en: 'Keep him hostage' },
+      {
+        it: 'Quando [[rickard-karstark|Rickard Karstark]] uccide i due ragazzi Lannister prigionieri a Delta delle Acque, Catelyn si unisce a [[edmure-tully|Edmure]] e [[talisa-maegyr|Talisa]] nel consigliare [[robb-stark|Robb]]. Se giustizia il loro signore, avverte, i soldati dei Karstark torneranno a casa, e sono già in netta inferiorità numerica. Robb dovrebbe tenere lord Rickard come ostaggio. Robb non le dà ascolto. Decapita Karstark nel cortile sotto una pioggia battente, davanti a lei, e i Karstark se ne vanno portandosi via quasi metà del suo esercito.',
+        en: 'When [[rickard-karstark|Rickard Karstark]] murders the two Lannister boys held at Riverrun, Catelyn joins [[edmure-tully|Edmure]] and [[talisa-maegyr|Talisa]] in counselling [[robb-stark|Robb]]. The Karstark soldiers will go home if he executes their lord, she warns, and they are already badly outnumbered. Robb should keep Lord Rickard as a hostage. Robb will not listen. He beheads Karstark in the courtyard in a driving rain while Catelyn watches, and the Karstarks march away, taking almost half of his army.',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'Accanto al padre morente', en: 'At her dying father’s side' },
+      {
+        it: 'Dopo che [[rickard-karstark|lord Karstark]] ha ucciso due giovani prigionieri, [[robb-stark|Robb]] lo decapita nel parco degli dei, e ser [[brynden-tully|Brynden]] parte all’inseguimento degli uomini dei Karstark che se ne sono andati. Catelyn siede accanto a [[hoster-tully|lord Hoster]] nel suo solar, e maestro Vyman le dice che il padre non durerà ancora a lungo. Quella notte [[jeyne-westerling|Jeyne]] va da Catelyn a chiederle consiglio su come confortare Robb, e le promette che presto gli darà due gemelli, se gli dei ascolteranno le sue preghiere.',
+        en: 'After [[rickard-karstark|Lord Karstark]] murders two young captives, [[robb-stark|Robb]] beheads him in the godswood, and Ser [[brynden-tully|Brynden]] rides out after the Karstark men who have left. Catelyn sits with [[hoster-tully|Lord Hoster]] in his solar, and Maester Vyman tells her that her father will not last much longer. That night [[jeyne-westerling|Jeyne]] comes to Catelyn for advice on how to comfort Robb, and promises that she will soon bear him twins, if the gods answer her prayers.',
+      },
+    ),
+    onScreen(
+      [26, 179],
+      { it: 'Una moglie più bella', en: 'A prettier wife' },
+      {
+        it: 'Due figli di lord [[walder-frey|Walder Frey]] arrivano a Delta delle Acque con le sue condizioni: [[edmure-tully|Edmure]] deve sposare sua figlia [[roslin-frey|Roslin]]. Edmure rifiuta: vuole scegliersi la sposa, come ha fatto [[robb-stark|Robb]], e spera che lord Walder torni con un’offerta migliore. Catelyn si rivolta contro il fratello e gli chiede se rischierebbe la loro libertà e le loro vite per la possibilità di una moglie più bella. Incalzato da Catelyn, da Robb e da [[brynden-tully|Brynden]], Edmure cede.',
+        en: 'Two of Lord [[walder-frey|Walder Frey]]’s sons come to Riverrun with his terms: [[edmure-tully|Edmure]] must marry his daughter [[roslin-frey|Roslin]]. Edmure refuses. He wants to choose his own bride, as [[robb-stark|Robb]] did, and hopes that Lord Walder will come back with a better offer. Catelyn turns on her brother and asks whether he would risk their freedom and their lives for the chance of a prettier wife. Pressed by Catelyn, Robb and [[brynden-tully|Brynden]], Edmure gives way.',
+      },
+    ),
+    inBooks(
+      [26, 179],
+      { it: 'Piegare il ginocchio', en: 'Bend the knee' },
+      {
+        it: '[[hoster-tully|Lord Hoster]] muore e viene affidato al fiume su una barca in fiamme. [[robb-stark|Robb]] dice a Catelyn che [[sansa-stark|Sansa]] è stata data in sposa al [[tyrion-lannister|Folletto]]. Catelyn lo supplica di piegare il ginocchio e fare la pace con i Lannister, ma lui non vuole sentirne parlare. A cena un figlio di lord [[walder-frey|Walder Frey]], venuto con le condizioni del padre, racconta che Grande Inverno è bruciata, che [[rodrik-cassel|ser Rodrik]] è morto e che il bastardo di [[roose-bolton|Roose Bolton]] ha salvato i sopravvissuti, e Catelyn non riesce a crederci. Lord Walder vuole le scuse di Robb di persona, ed [[edmure-tully|Edmure]] sposato subito con [[roslin-frey|Roslin]].',
+        en: '[[hoster-tully|Lord Hoster]] dies and is sent down the river in a burning boat. [[robb-stark|Robb]] tells Catelyn that [[sansa-stark|Sansa]] has been married to [[tyrion-lannister|the Imp]]. Catelyn begs him to bend the knee and make peace with the Lannisters, but he will not hear of it. At dinner a son of Lord [[walder-frey|Walder Frey]], come with his father’s terms, says that Winterfell has burned, that [[rodrik-cassel|Ser Rodrik]] is dead, and that the bastard of [[roose-bolton|Roose Bolton]] saved the survivors, which Catelyn cannot believe. Lord Walder wants Robb’s apology in person, and [[edmure-tully|Edmure]] married to [[roslin-frey|Roslin]] at once.',
+      },
+    ),
+    onScreen(
+      [27, 189],
+      { it: 'Non le nozze che voleva', en: 'Not the wedding he wanted' },
+      {
+        it: 'La pioggia rallenta la marcia di [[robb-stark|Robb]] verso le Torri Gemelle, e l’esercito si accampa. Catelyn avverte che lord [[walder-frey|Walder Frey]], uomo permaloso, prenderà il ritardo come un insulto deliberato, e lo zio [[brynden-tully|Brynden]] le dà ragione. Quando [[edmure-tully|Edmure]] osserva che lord Walder avrà il matrimonio che voleva, Catelyn risponde che avrà un matrimonio, ma non quello che voleva, e intanto guarda Robb e [[talisa-maegyr|Talisa]]. Lord Walder voleva una figlia sposata a un re.',
+        en: 'Heavy rain slows [[robb-stark|Robb]]’s march to the Twins, and the army makes camp. Catelyn warns that Lord [[walder-frey|Walder Frey]], a prickly man, will take the delay as a deliberate insult, and her uncle [[brynden-tully|Brynden]] agrees. When [[edmure-tully|Edmure]] says that Lord Walder is getting the wedding he wanted, Catelyn answers that he is getting a wedding, but not the one he wanted, looking at Robb and [[talisa-maegyr|Talisa]] as she says it. Lord Walder wanted a daughter married to a king.',
+      },
+    ),
+    inBooks(
+      [27, 189],
+      { it: 'Non Jon', en: 'Not Jon' },
+      {
+        it: 'In viaggio sotto la pioggia verso le Torri Gemelle, Catelyn scopre che [[robb-stark|Robb]] intende legittimare [[jon-snow|Jon Snow]] e nominarlo erede, se lui e [[jeyne-westerling|Jeyne]] non avranno figli. Sconvolta, gli ricorda il re Targaryen che legittimò i suoi bastardi e le ribellioni che seguirono per cinque generazioni. Lo supplica di scegliere invece [[arya-stark|Arya]], ma Robb crede Arya morta, e le dice che non gli serve il suo appoggio: il re è lui. Poi Robb annuncia che dopo le nozze Catelyn andrà a Seagard, sotto la protezione di [[jason-mallister|lord Jason Mallister]].',
+        en: 'Riding through the rain to the Twins, Catelyn learns that [[robb-stark|Robb]] means to legitimise [[jon-snow|Jon Snow]] and name him heir, should he and [[jeyne-westerling|Jeyne]] have no child. Stunned, she reminds him of the Targaryen king who legitimised his bastards, and of the rebellions that followed for five generations. She pleads for [[arya-stark|Arya]] instead, but Robb believes Arya is dead, and tells her he does not need her support: he is the king. Then Robb announces that after the wedding Catelyn will go to Seagard, under the protection of [[jason-mallister|Lord Jason Mallister]].',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      {
+        it: 'Sul suo onore di Tully e di Stark',
+        en: 'On her honour as a Tully and a Stark',
+      },
+      {
+        it: 'Quando [[robb-stark|Robb]] le chiede del piano per Castel Granito, Catelyn gli dice di mostrare ai Lannister cosa si prova a perdere ciò che si ama. Alle Torri Gemelle gli posa una mano sul braccio quando lord [[walder-frey|Walder]] insulta [[talisa-maegyr|Talisa]]. Dopo la cerimonia della messa a letto le porte si chiudono e i musici suonano “Le piogge di Castamere”. Catelyn scopre la cotta di maglia sotto gli abiti di [[roose-bolton|Roose Bolton]], lo schiaffeggia e grida un avvertimento, troppo tardi. Ferita da un dardo, afferra la giovane moglie di lord Walder e giura sul suo onore di Tully e di Stark che la ucciderà se Robb non sarà libero. Lord Walder risponde che ne troverà un’altra. Roose uccide Robb, Catelyn taglia la gola alla ragazza, e uno dei figli di lord Walder taglia la sua.',
+        en: 'When [[robb-stark|Robb]] asks about his plan for Casterly Rock, Catelyn tells him to show the Lannisters how it feels to lose what they love. At the Twins she lays a hand on his arm when Lord [[walder-frey|Walder]] insults [[talisa-maegyr|Talisa]]. After the bedding, the doors close and the musicians play “The Rains of Castamere”. Catelyn finds mail under the clothes of [[roose-bolton|Roose Bolton]], slaps him and screams a warning, too late. Wounded by a bolt, she seizes Lord Walder’s young wife and swears on her honour as a Tully and a Stark to kill her unless Robb goes free. Lord Walder says he will find another. Roose kills Robb, Catelyn cuts the girl’s throat, and one of Lord Walder’s sons cuts hers.',
+      },
+    ),
+    inBooks(
+      [29, 193],
+      { it: 'Il diritto dell’ospite', en: 'Guest right' },
+      {
+        it: 'Mentre l’esercito di [[robb-stark|Robb]] si avvicina alle Torri Gemelle, Catelyn lo avverte di nuovo di non offendere lord [[walder-frey|Walder Frey]], e gli consiglia di chiedere cibo e vino appena arrivati, per avere la certezza del diritto dell’ospite. [[ryman-frey|Ser Ryman Frey]] si irrita perché la regina [[jeyne-westerling|Jeyne]] non è venuta, e Catelyn porge le sue scuse. Nella sala grande lord Walder punzecchia Robb sulla promessa infranta, e Robb si scusa. Dopo che [[roslin-frey|Roslin]] è stata presentata a [[edmure-tully|Edmure]], Catelyn chiede da mangiare, e lord Walder offre pane e sale.',
+        en: 'As [[robb-stark|Robb]]’s host nears the Twins, Catelyn warns him again not to offend Lord [[walder-frey|Walder Frey]], and tells him to ask for food and wine as soon as they arrive, to be sure of guest right. [[ryman-frey|Ser Ryman Frey]] is angry that Queen [[jeyne-westerling|Jeyne]] has not come, and Catelyn offers her apologies. In the great hall Lord Walder needles Robb over his broken oath, and Robb apologises. Once [[roslin-frey|Roslin]] has been brought out to meet [[edmure-tully|Edmure]], Catelyn asks for food, and Lord Walder offers bread and salt.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'Le piogge di Castamere', en: 'The Rains of Castamere' },
+      {
+        it: 'Al banchetto di nozze Catelyn siede tra [[ryman-frey|Ryman Frey]] e [[roose-bolton|Roose Bolton]]. Si insospettisce quando scopre che diversi Frey non ci sono. Dopo la cerimonia della messa a letto, i musici attaccano “Le piogge di Castamere”. Catelyn afferra il braccio di Edwyn Frey e sente la cotta di maglia sotto la manica, e i musici cominciano a tirare. [[robb-stark|Robb]] cade, colpito dai dardi. Catelyn afferra [[aegon-frey|Campanello]], gli punta un pugnale alla gola e offre un figlio per un figlio, ma lord [[walder-frey|Walder]] rifiuta. Quando Robb viene ucciso, lei taglia la gola al povero idiota, ridendo e gridando, finché qualcuno passa una lama sulla sua.',
+        en: 'At the wedding feast Catelyn sits between [[ryman-frey|Ryman Frey]] and [[roose-bolton|Roose Bolton]]. She grows wary when she learns that several Freys are not there. After the bedding, the musicians strike up “The Rains of Castamere”. Catelyn grabs Edwyn Frey by the arm and feels mail beneath his sleeve, and the musicians start shooting. [[robb-stark|Robb]] falls, struck by bolts. Catelyn seizes [[aegon-frey|Jinglebell]], puts a dagger to his throat and offers a son for a son, but Lord [[walder-frey|Walder]] refuses. When Robb is killed, she cuts the halfwit’s throat, laughing and shouting, until someone draws steel across her own.',
+      },
+    ),
   ],
   'robb-stark': [
     inBoth(
@@ -8843,6 +9169,127 @@ export const season1Chronicles = {
         en: 'Robb tells his mother, [[catelyn-stark|Catelyn]], that he loves [[talisa-maegyr|Talisa]] and will not marry a daughter of [[walder-frey|Walder Frey]]. Catelyn warns him against breaking his oath, and tells him that she and [[eddard-stark|Eddard]] did not love each other when they married, but built their love over time. Robb answers that after freeing [[jaime-lannister|Jaime]] she has no right to call anyone reckless. That night a septon marries Robb and Talisa in secret.',
       },
     ),
+    onScreen(
+      [21, 175],
+      { it: 'Harrenhal senza battaglia', en: 'Harrenhal without a fight' },
+      {
+        it: 'Robb non ottiene una vera vittoria da mesi: i Lannister non accettano più di affrontarlo in campo. Marcia su Harrenhal sperando in una battaglia, e trova il castello abbandonato. Prima di andarsene, i Lannister hanno ucciso i duecento prigionieri del Nord e delle terre dei fiumi che tenevano lì, e i cortili sono pieni di cadaveri. L’unico sopravvissuto è un maestro, [[qyburn|Qyburn]]. Robb fa rinchiudere nella fortezza la madre, [[catelyn-stark|Catelyn]], sua prigioniera da quando ha liberato [[jaime-lannister|Jaime]].',
+        en: 'Robb has not won a real victory in months: the Lannisters will no longer meet him in the field. He marches on Harrenhal hoping for a battle, and finds the castle abandoned. Before leaving, the Lannisters killed the two hundred northern and river prisoners held there, and the courtyards are full of bodies. The only survivor is a maester, [[qyburn|Qyburn]]. Robb has his mother, [[catelyn-stark|Catelyn]], his prisoner since she freed [[jaime-lannister|Jaime]], locked up in the fortress.',
+      },
+    ),
+    onScreen(
+      [22, 179],
+      { it: 'Due lettere', en: 'Two letters' },
+      {
+        it: 'A Harrenhal [[roose-bolton|Roose Bolton]] porta a Robb due lettere. Il nonno, il padre di [[catelyn-stark|Catelyn]], è morto dopo una lunga malattia. E il figlio bastardo di Roose scrive che gli uomini di ferro hanno incendiato Grande Inverno e passato a fil di spada la sua gente: di [[bran-stark|Bran]] e [[rickon-stark|Rickon]] non c’è traccia. Robb lascia Roose al comando di Harrenhal e riporta il grosso dell’esercito verso ovest, per il funerale. [[rickard-karstark|Rickard Karstark]] la chiama una perdita di tempo. Robb risponde che il fratello di Catelyn, ora signore del castello, porterà i suoi uomini, ma Karstark dice che non cambierà nulla, e che Robb ha perso la guerra il giorno in cui ha sposato [[talisa-maegyr|Talisa]].',
+        en: 'At Harrenhal, [[roose-bolton|Roose Bolton]] brings Robb two letters. His grandfather, the father of [[catelyn-stark|Catelyn]], has died after a long illness. And Roose’s bastard son writes that the ironborn have burned Winterfell and put its people to the sword: there is no sign of [[bran-stark|Bran]] or [[rickon-stark|Rickon]]. Robb leaves Roose in command of Harrenhal and leads his main host back west, to the funeral. [[rickard-karstark|Rickard Karstark]] calls it a waste of time. Robb answers that Catelyn’s brother, now lord of the castle, will add his men, but Karstark says it will make no difference, and that Robb lost the war the day he married [[talisa-maegyr|Talisa]].',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'La vittoria sbagliata', en: 'The wrong victory' },
+      {
+        it: 'A Delta delle Acque Robb aiuta a varare la barca funebre del nonno, [[hoster-tully|lord Hoster]], che [[brynden-tully|il Pesce Nero]] incendia dopo che [[edmure-tully|Edmure]] l’ha mancata tre volte. Poi Robb e Brynden se la prendono con Edmure. La sua vittoria ai guadi ha rovinato il loro piano: Edmure doveva cedere terreno e attirare [[gregor-clegane|Gregor Clegane]] a ovest, dove Robb lo avrebbe intrappolato, e invece ha tenuto i Lannister abbastanza vicini ad Approdo del Re da salvarla. Edmure si vanta di due prigionieri, [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]], ma Robb dice che per [[tywin-lannister|Tywin]] non valgono nulla, e che a lui servono i suoi uomini più di quanto a Tywin servano i suoi.',
+        en: 'At Riverrun, Robb helps launch the funeral boat of his grandfather, [[hoster-tully|Lord Hoster]], which [[brynden-tully|the Blackfish]] sets alight after [[edmure-tully|Edmure]] misses it three times. Then Robb and Brynden turn on Edmure. His victory at the fords ruined their plan: Edmure was meant to give way and draw [[gregor-clegane|Gregor Clegane]] west, where Robb would trap him, and instead he kept the Lannisters close enough to King’s Landing to save it. Edmure boasts of two captives, [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]], but Robb says they are worth nothing to [[tywin-lannister|Tywin]], and that he needs his men more than Tywin needs his.',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'L’amore non è sempre saggio', en: 'Love is not always wise' },
+      {
+        it: 'Robb torna dalle Terre dell’Ovest a Delta delle Acque con la corona e una ferita, ormai guarita, presa espugnando il Crag. Nella sala grande loda [[edmure-tully|Edmure]] per la vittoria ai guadi, e a [[catelyn-stark|Catelyn]], che ha liberato [[jaime-lannister|Jaime]], dice che l’amore non è sempre saggio. [[rickard-karstark|Lord Karstark]] se ne va furioso. Poi Robb presenta [[jeyne-westerling|Jeyne Westerling]] come sua moglie: lei lo ha curato, e lui l’ha sposata per il suo onore, rompendo la promessa di sposare una Frey. In privato lui e [[brynden-tully|il Pesce Nero]] rimproverano Edmure, la cui vittoria ha permesso ai Lannister di arrivare in tempo ad Approdo del Re. Robb deve riconquistare i Frey, e Catelyn gli dice che servirà qualcuno, non qualcosa.',
+        en: 'Robb comes back to Riverrun from the westerlands wearing a crown, and with a wound from the storming of the Crag that has healed. In the great hall he praises [[edmure-tully|Edmure]] for his victory at the fords, and tells [[catelyn-stark|Catelyn]], who freed [[jaime-lannister|Jaime]], that love is not always wise. [[rickard-karstark|Lord Karstark]] leaves in a fury. Then Robb presents [[jeyne-westerling|Jeyne Westerling]] as his lady wife: she nursed him, and he married her for her honour, breaking his vow to marry a Frey. In private he and [[brynden-tully|the Blackfish]] berate Edmure, whose victory let the Lannisters reach King’s Landing in time. Robb must win back the Freys, and Catelyn tells him it will take someone, not something.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      {
+        it: 'Chi pronuncia la sentenza',
+        en: 'The man who passes the sentence',
+      },
+      {
+        it: '[[rickard-karstark|Rickard Karstark]] e i suoi uomini uccidono [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]] nella loro cella, per vendicare i figli sui parenti di [[jaime-lannister|Jaime]]. Robb fa impiccare gli uomini dei Karstark. [[edmure-tully|Edmure]] vorrebbe seppellire i ragazzi in segreto, e [[catelyn-stark|Catelyn]] e [[talisa-maegyr|Talisa]] lo avvertono che i Karstark se ne andranno se il loro signore muore, ma Robb non vuole mentire né risparmiare un assassino. Sotto la pioggia decapita Karstark di persona, e i Karstark tornano a casa, portandosi via quasi metà del suo esercito. Robb ammette con Talisa che lei aveva ragione. Approdo del Re è troppo forte e il Nord troppo lontano: decide di colpire Castel Granito, e per farlo deve riconquistare lord [[walder-frey|Walder Frey]].',
+        en: '[[rickard-karstark|Rickard Karstark]] and his men murder [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]] in their cell, to avenge his sons on [[jaime-lannister|Jaime]]’s kin. Robb has the Karstark men hanged. [[edmure-tully|Edmure]] wants the boys buried in secret, and [[catelyn-stark|Catelyn]] and [[talisa-maegyr|Talisa]] warn that the Karstarks will leave if their lord dies, but Robb will not lie or spare a murderer. In the rain he beheads Karstark himself, and the Karstarks march home, taking almost half his army. Robb admits to Talisa that she was right. With King’s Landing too strong and the north too far, he decides to strike at Casterly Rock, and for that he must win back Lord [[walder-frey|Walder Frey]].',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'Tre colpi', en: 'Three strokes' },
+      {
+        it: 'I corpi di [[willem-lannister|Willem Lannister]] e di Tion Frey, assassinati nelle loro celle, vengono deposti davanti a Robb nella sala grande, e il [[greatjon-umber|Greatjon]] porta dentro [[rickard-karstark|lord Karstark]] e quattro dei suoi uomini. Robb fa impiccare i quattro. [[edmure-tully|Edmure]] gli consiglia di tenere Karstark come ostaggio e di non far trapelare le morti, ma Robb si sente tradito e lo condanna. All’alba, sotto la pioggia del parco degli dei, prende un’ascia e lo fa di persona, perché Stark e Karstark discendono entrambi dai Primi Uomini. Karstark lo accusa di versare il sangue dei suoi parenti. Robb lo uccide con un solo colpo davanti all’albero del cuore, ma gliene servono tre per staccargli la testa.',
+        en: 'The bodies of [[willem-lannister|Willem Lannister]] and Tion Frey, murdered in their cells, are laid before Robb in the great hall, and the [[greatjon-umber|Greatjon]] brings in [[rickard-karstark|Lord Karstark]] and four of his men. Robb has the four hanged. [[edmure-tully|Edmure]] urges him to keep Karstark as a hostage and the deaths quiet, but Robb feels betrayed and condemns him. At dawn, in the rain in the godswood, he takes a poleaxe and does it himself, since Starks and Karstarks both descend from the First Men. Karstark calls him a kinslayer. Robb kills him with one blow before the heart tree, but needs three strokes to sever his head.',
+      },
+    ),
+    onScreen(
+      [26, 179],
+      { it: 'Il prezzo di lord Walder', en: 'Lord Walder’s price' },
+      {
+        it: 'Due figli di lord [[walder-frey|Walder Frey]] arrivano a Delta delle Acque per discutere l’alleanza che serve a Robb per attaccare Castel Granito. Il padre vuole scuse formali da Robb, Harrenhal con tutte le sue terre e rendite, e [[edmure-tully|Edmure]] sposato con sua figlia [[roslin-frey|Roslin]]. All’inizio Edmure rifiuta: nessuno può costringere un uomo a sposarsi, e Robb la sposa se l’è scelta da sé. Robb gli dice che, se rifiuta, l’alleanza è morta, e gli ricorda che voleva rimediare all’errore dei guadi. Edmure accetta.',
+        en: 'Two of Lord [[walder-frey|Walder Frey]]’s sons come to Riverrun to discuss the alliance Robb needs for his attack on Casterly Rock. Their father wants a formal apology from Robb, Harrenhal with all its lands and incomes, and [[edmure-tully|Edmure]] married to his daughter [[roslin-frey|Roslin]]. Edmure refuses at first: no man can be made to marry, and Robb chose his own bride. Robb tells him that if he refuses, the alliance is dead, and reminds him that he wanted to make amends for his blunder at the fords. Edmure agrees.',
+      },
+    ),
+    inBooks(
+      [26, 179],
+      { it: 'Niente pace', en: 'No peace' },
+      {
+        it: 'Robb aiuta a varare la barca funebre del nonno, [[hoster-tully|lord Hoster]], e chiede a un figlio di lord [[walder-frey|Walder Frey]], venuto a trattare con lui, di spingerla con i lord dei fiumi. Arriva la notizia che il fratello di [[galbart-glover|Galbart Glover]] ha attaccato Duskendale con ser Helman Tallhart, perdendo quasi un terzo dei fanti di Robb, e Robb intende scambiarlo con un prigioniero Lannister. Robb dice a [[catelyn-stark|Catelyn]] che [[sansa-stark|Sansa]] è stata data in sposa al [[tyrion-lannister|Folletto]]. Catelyn lo supplica di piegare il ginocchio e fare la pace, ma lui non vuole sentirne parlare. Poi gli inviati dei Frey espongono le condizioni del padre: Robb deve scusarsi di persona alle Torri Gemelle, ed [[edmure-tully|Edmure]] deve sposare subito [[roslin-frey|Roslin]].',
+        en: 'Robb helps launch the funeral boat of his grandfather, [[hoster-tully|Lord Hoster]], and asks a son of Lord [[walder-frey|Walder Frey]], come to treat with him, to push it with the river lords. Word comes that the brother of [[galbart-glover|Galbart Glover]] attacked Duskendale with Ser Helman Tallhart, losing nearly a third of Robb’s foot, and Robb means to exchange him for a Lannister captive. Robb tells [[catelyn-stark|Catelyn]] that [[sansa-stark|Sansa]] has been married to [[tyrion-lannister|the Imp]]. Catelyn begs him to bend the knee and make peace, but he will not hear of it. Then the Frey envoys give their father’s terms: Robb must apologise at the Twins in person, and [[edmure-tully|Edmure]] must marry [[roslin-frey|Roslin]] at once.',
+      },
+    ),
+    onScreen(
+      [27, 189],
+      { it: 'Un figlio in arrivo', en: 'A child on the way' },
+      {
+        it: 'Sulla strada per le Torri Gemelle la pioggia costringe l’esercito di Robb ad accamparsi. [[catelyn-stark|Catelyn]] avverte che lord [[walder-frey|Walder]] prenderà il ritardo come un insulto, e che avrà un matrimonio, ma non quello che voleva. Robb risponde che [[edmure-tully|Edmure]] è il miglior partito mai offerto a Casa Frey. Quella notte [[talisa-maegyr|Talisa]] scrive alla madre e gli chiede di andare a Volantis con lei dopo la guerra, per conoscere sua madre e farle conoscere il nipote. Robb capisce che Talisa è incinta, ed è felice.',
+        en: 'On the road to the Twins, heavy rain forces Robb’s army to make camp. [[catelyn-stark|Catelyn]] warns that Lord [[walder-frey|Walder]] will take the delay as an insult, and that he is getting a wedding, but not the one he wanted. Robb answers that [[edmure-tully|Edmure]] is the best match House Frey has ever been offered. That night [[talisa-maegyr|Talisa]] writes to her mother and asks Robb to come to Volantis with her after the war, to meet her mother, and to bring her grandchild. Robb understands that Talisa is pregnant, and is glad.',
+      },
+    ),
+    inBooks(
+      [27, 189],
+      { it: 'Un erede per il Nord', en: 'An heir for the North' },
+      {
+        it: 'Sulla strada per le Torri Gemelle Robb dice a [[catelyn-stark|Catelyn]] che, se lui e [[jeyne-westerling|Jeyne]] non avranno figli, legittimerà il fratello [[jon-snow|Jon]] e lo nominerà erede. Catelyn lo supplica di ricordare i bastardi dei Targaryen e di nominare invece [[arya-stark|Arya]], ma Robb crede Arya morta, e le ricorda che il re è lui. [[jason-mallister|Lord Jason Mallister]] li raggiunge con la notizia che [[balon-greyjoy|Balon Greyjoy]] è morto. Robb manda [[maege-mormont|Maege Mormont]] e [[galbart-glover|Galbart Glover]] nell’Incollatura a cercare Howland Reed, i cui crannogmen dovranno guidarlo attorno agli uomini di ferro e prendere la loro fortezza da nord. Manderà Catelyn a Seagard, e fa apporre ai suoi alfieri il sigillo sul decreto che nomina il suo erede.',
+        en: 'On the road to the Twins, Robb tells [[catelyn-stark|Catelyn]] that if he and [[jeyne-westerling|Jeyne]] have no child, he will legitimise his brother [[jon-snow|Jon]] and name him heir. Catelyn begs him to remember the Targaryens’ bastards, and to name [[arya-stark|Arya]] instead, but Robb believes Arya is dead, and reminds her that he is the king. [[jason-mallister|Lord Jason Mallister]] joins them with word that [[balon-greyjoy|Balon Greyjoy]] is dead. Robb sends [[maege-mormont|Maege Mormont]] and [[galbart-glover|Galbart Glover]] into the Neck to find Howland Reed, whose crannogmen are to guide him round the ironborn and take their stronghold from the north. He will send Catelyn to Seagard, and has his bannermen seal his decree naming his heir.',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      {
+        it: 'I Lannister mandano i loro saluti',
+        en: 'The Lannisters send their regards',
+      },
+      {
+        it: 'Robb espone a [[catelyn-stark|Catelyn]] il suo piano per Castel Granito, e lei gli dice di mostrare ai Lannister cosa si prova a perdere ciò che si ama. Alle Torri Gemelle sopporta gli insulti di lord [[walder-frey|Walder]] e chiede scusa alle sue figlie per aver infranto la promessa. [[edmure-tully|Edmure]] sposa [[roslin-frey|Roslin]], e dopo la cerimonia della messa a letto le porte si chiudono e i musici suonano “Le piogge di Castamere”. Uno dei figli di lord Walder pugnala [[talisa-maegyr|Talisa]], incinta, e i dardi delle balestre abbattono Robb. Lui stringe Talisa mentre muore. Catelyn implora per la sua vita, ma [[roose-bolton|Roose Bolton]] gli dice che i Lannister mandano i loro saluti e lo trafigge al cuore.',
+        en: 'Robb tells [[catelyn-stark|Catelyn]] his plan for Casterly Rock, and she tells him to show the Lannisters how it feels to lose what they love. At the Twins he endures Lord [[walder-frey|Walder]]’s insults and apologises to his daughters for breaking his promise. [[edmure-tully|Edmure]] marries [[roslin-frey|Roslin]], and after the bedding the doors close and the musicians play “The Rains of Castamere”. One of Lord Walder’s sons stabs the pregnant [[talisa-maegyr|Talisa]], and crossbow bolts bring Robb down. He holds Talisa as she dies. Catelyn begs for his life, but [[roose-bolton|Roose Bolton]] tells him that the Lannisters send their regards, and stabs him through the heart.',
+      },
+    ),
+    inBooks(
+      [29, 193],
+      { it: 'Pane e sale', en: 'Bread and salt' },
+      {
+        it: 'Robb arriva alle Torri Gemelle sotto la pioggia, con [[catelyn-stark|Catelyn]] ed [[edmure-tully|Edmure]] al suo fianco e [[raynald-westerling|ser Raynald]] che porta il suo stendardo. [[ryman-frey|Ser Ryman Frey]] va loro incontro, irritato perché la regina [[jeyne-westerling|Jeyne]] non è venuta. Alla porta [[grey-wind|Vento Grigio]] si rifiuta di proseguire, e Robb lo lascia fuori con Raynald. Nella sala grande lord [[walder-frey|Walder]] punzecchia Robb sulla promessa infranta. Robb si scusa, e [[roslin-frey|Roslin]] viene presentata a Edmure. Catelyn chiede da mangiare, e lord Walder offre pane e sale e accoglie tutti come ospiti.',
+        en: 'Robb rides to the Twins in the rain, with [[catelyn-stark|Catelyn]] and [[edmure-tully|Edmure]] beside him and [[raynald-westerling|Ser Raynald]] bearing his banner. [[ryman-frey|Ser Ryman Frey]] meets them, angry that Queen [[jeyne-westerling|Jeyne]] has not come. At the gatehouse [[grey-wind|Grey Wind]] refuses to go on, so Robb leaves Raynald outside with him. In the great hall Lord [[walder-frey|Walder]] needles Robb over his broken oath. Robb apologises, and [[roslin-frey|Roslin]] is brought out to meet Edmure. Catelyn asks for food, and Lord Walder offers bread and salt and welcomes them as guests.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      {
+        it: 'Jaime Lannister manda i suoi saluti',
+        en: 'Jaime Lannister sends his regards',
+      },
+      {
+        it: 'Al banchetto per le nozze di [[edmure-tully|Edmure]] Robb balla con diverse ragazze Frey. Non partecipa alla cerimonia della messa a letto. Poi i musici suonano “Le piogge di Castamere” e si rivelano balestrieri. Un dardo colpisce Robb alla spalla e un altro alla gamba, e il figlio del [[greatjon-umber|Greatjon]] gli rovescia sopra un tavolo per proteggerlo. Robb si rialza con un terzo dardo nel petto. Lord [[walder-frey|Walder]] fa tacere la musica per deriderlo, mentre [[catelyn-stark|Catelyn]] tratta per la sua vita. Un uomo in armatura scura e mantello rosa pallido si avvicina a Robb, gli dice che [[jaime-lannister|Jaime Lannister]] manda i suoi saluti e gli pianta la spada nel cuore.',
+        en: 'At [[edmure-tully|Edmure]]’s wedding feast Robb dances with several Frey maids. He does not join the bedding. Then the musicians play “The Rains of Castamere” and turn out to be crossbowmen. A bolt takes Robb in the shoulder and another in the leg, and the son of the [[greatjon-umber|Greatjon]] throws a table over him to shield him. Robb gets up with a third bolt in his chest. Lord [[walder-frey|Walder]] stops the music to mock him while [[catelyn-stark|Catelyn]] bargains for his life. A man in dark armour and a pale pink cloak steps up to Robb, says that [[jaime-lannister|Jaime Lannister]] sends his regards, and thrusts his sword through Robb’s heart.',
+      },
+    ),
+    onScreen(
+      [30, 198],
+      { it: 'Ecco il re del Nord', en: 'Here comes the King in the North' },
+      {
+        it: 'Mentre i Frey massacrano l’esercito del Nord nel suo accampamento fuori dalle Torri Gemelle, fanno scempio del corpo di Robb. Gli tagliano la testa e al suo posto cuciono quella del suo meta-lupo, [[grey-wind|Vento Grigio]], poi portano il corpo a cavallo per il castello cantando “il re del Nord”. Il mattino dopo lord [[walder-frey|Walder]] e [[roose-bolton|Roose Bolton]] si godono la ricompensa. Roose, ora Protettore del Nord, dice che Robb era arrogante e non ascoltava i suoi consigli, e lord Walder brinda per scherno a quel ragazzo stupido.',
+        en: 'While the Freys massacre the northern army in its camp outside the Twins, they desecrate Robb’s body. They cut off his head and sew on the head of his direwolf, [[grey-wind|Grey Wind]], in its place, then parade the body round the castle on a horse, chanting “King in the North”. The next morning Lord [[walder-frey|Walder]] and [[roose-bolton|Roose Bolton]] gloat over their reward. Roose, now Warden of the North, says that Robb was arrogant and would not take his advice, and Lord Walder drinks a mocking toast to the stupid boy.',
+      },
+    ),
   ],
   'rodrik-cassel': [
     onScreen(
@@ -8984,6 +9431,38 @@ export const season1Chronicles = {
         en: 'Grey Wind shadows [[robb-stark|Robb]] as he rides out to spring his trap on [[jaime-lannister|Jaime Lannister]]’s army in the Whispering Wood, where Robb takes Jaime prisoner. When Robb’s host reaches Riverrun, [[theon-greyjoy|Theon Greyjoy]] tells the garrison how, in the fighting, Grey Wind tore the arm off a man and drove the Lannister horses mad.',
       },
     ),
+    inBooks(
+      [23, 158],
+      { it: 'Lontano dalla regina', en: 'Kept from the queen' },
+      {
+        it: 'Quando [[robb-stark|Robb]] torna a Delta delle Acque, [[catelyn-stark|Catelyn]] nota che Vento Grigio non è al fianco del figlio: [[jeyne-westerling|Jeyne]], la nuova moglie di Robb, ha paura del meta-lupo. Vento Grigio ringhia ogni volta che lo zio di lei, [[rolph-spicer|ser Rolph Spicer]], si avvicina. A Catelyn la cosa non piace, e pensa che Vento Grigio debba restare sempre vicino a Robb, così convince il figlio ad allontanare Rolph con un incarico.',
+        en: 'When [[robb-stark|Robb]] returns to Riverrun, [[catelyn-stark|Catelyn]] notices that Grey Wind is not at her son’s side: [[jeyne-westerling|Jeyne]], Robb’s new wife, is afraid of the direwolf. Grey Wind growls whenever her uncle, [[rolph-spicer|Ser Rolph Spicer]], comes near. Catelyn does not like it, and thinks that Grey Wind should always be near Robb, so she persuades her son to send Rolph away on an errand.',
+      },
+    ),
+    inBooks(
+      [29, 193],
+      { it: 'Alla porta', en: 'At the gate' },
+      {
+        it: 'Mentre l’esercito di [[robb-stark|Robb]] si avvicina alle Torri Gemelle, un gruppo di Frey guidato da [[ryman-frey|ser Ryman]] gli va incontro. Vento Grigio ringhia e balza in avanti, e il cavallo di uno dei figli di Ryman lo disarciona. Alla porta del castello Vento Grigio si rifiuta di proseguire e ulula. Un figlio di lord Walder si offre di affidarlo al maestro dei cani, ma Robb lo lascia fuori con [[raynald-westerling|ser Raynald]].',
+        en: 'As [[robb-stark|Robb]]’s host nears the Twins, a party of Freys led by [[ryman-frey|Ser Ryman]] rides out to meet it. Grey Wind growls and leaps forward, and the horse of one of Ryman’s sons throws him. At the castle gatehouse Grey Wind will go no further, and howls. A son of Lord Walder offers to give him to the master of hounds, but Robb leaves him outside with [[raynald-westerling|Ser Raynald]].',
+      },
+    ),
+    onScreen(
+      [29, 198],
+      { it: 'Nel canile', en: 'In the kennel' },
+      {
+        it: 'Vento Grigio segue l’esercito di [[robb-stark|Robb]] alle Torri Gemelle, per le nozze di [[edmure-tully|Edmure]] e [[roslin-frey|Roslin Frey]], ma lì viene chiuso in un canile. Diventa irrequieto, come se sentisse il tradimento che si prepara. Quando i Frey e i Bolton si rivoltano contro gli Stark, i balestrieri dei Frey colpiscono più volte Vento Grigio, prima che [[arya-stark|Arya]], arrivata al castello, possa liberarlo. Il meta-lupo muore per le ferite subito dopo averla guardata negli occhi.',
+        en: 'Grey Wind follows [[robb-stark|Robb]]’s host to the Twins for the wedding of [[edmure-tully|Edmure]] and [[roslin-frey|Roslin Frey]], but there he is shut in a kennel. He grows restless, as if he senses the betrayal to come. When the Freys and the Boltons turn on the Starks, Frey crossbowmen shoot Grey Wind several times, before [[arya-stark|Arya]], who has reached the castle, can free him. The direwolf dies of his wounds just after his eyes meet hers.',
+      },
+    ),
+    onScreen(
+      [30, 198],
+      { it: 'La testa del meta-lupo', en: 'The direwolf’s head' },
+      {
+        it: 'Mentre gli uomini dei Frey e dei Bolton continuano a massacrare l’esercito del Nord fuori dalle Torri Gemelle, tagliano la testa a Vento Grigio e al corpo di [[robb-stark|Robb]], e cuciono la testa del meta-lupo sul corpo del re. Ebbri della vittoria, i Frey portano il corpo a cavallo per il castello cantando “il re del Nord”, come ultimo insulto al defunto re. [[arya-stark|Arya]] e il [[sandor-clegane|Mastino]] lo vedono mentre si allontanano.',
+        en: 'While the Frey and Bolton men go on massacring the northern army outside the Twins, they cut off the heads of Grey Wind and of [[robb-stark|Robb]]’s body, and sew the direwolf’s head onto the king’s body. Drunk on their victory, the Freys parade the body round the castle on a horse, chanting “King in the North”, as a last insult to the late king. [[arya-stark|Arya]] and [[sandor-clegane|the Hound]] see it as they slip away.',
+      },
+    ),
   ],
   'greatjon-umber': [
     inBoth(
@@ -9018,6 +9497,22 @@ export const season1Chronicles = {
         en: 'After [[eddard-stark|Eddard]]’s execution, the northern and river lords argue over which king to follow, now that [[renly-baratheon|Renly Baratheon]] has claimed the throne. The Greatjon rises and says that the southern kings mean nothing to him: why should they rule the North from the south? It was the dragons the North bowed to, and the dragons are dead. He names [[robb-stark|Robb]] the only king he will bend the knee to, the King in the North, and the other lords take up the cry.',
       },
     ),
+    inBooks(
+      [25, 164],
+      { it: 'Karstark davanti al re', en: 'Karstark brought in' },
+      {
+        it: 'Il Greatjon è contento di rivedere [[catelyn-stark|Catelyn]] quando [[robb-stark|Robb]] torna a Delta delle Acque, anche se altri lord sono meno cordiali. Quando [[rickard-karstark|lord Karstark]] e i suoi uomini uccidono due scudieri prigionieri nelle loro celle, è il Greatjon a portare davanti a Robb Karstark e quattro dei suoi uomini, prigionieri. Robb fa impiccare i quattro, e il mattino dopo decapita Karstark nel parco degli dei.',
+        en: 'The Greatjon is glad to see [[catelyn-stark|Catelyn]] when [[robb-stark|Robb]] returns to Riverrun, though other lords are less friendly. When [[rickard-karstark|Lord Karstark]] and his men murder two captive squires in their cells, it is the Greatjon who brings Karstark and four of his men before Robb as prisoners. Robb has the four hanged, and the next morning beheads Karstark in the godswood.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'La sposa in braccio', en: 'Carrying the bride' },
+      {
+        it: 'Al banchetto di nozze alle Torri Gemelle, Merrett Frey cerca di far bere il Greatjon fino a farlo crollare, e il Greatjon canta “L’orso e la bella fanciulla”. Quando lord [[walder-frey|Walder]] chiama la cerimonia della messa a letto, [[robb-stark|Robb]] non partecipa, e il Greatjon porta [[roslin-frey|Roslin]] in lacrime nella camera nuziale. Poco dopo i musici si rivelano balestrieri, e i Frey si rivoltano contro i loro ospiti, uccidendo suo figlio, Robb e [[catelyn-stark|Catelyn]].',
+        en: 'At the wedding feast at the Twins, Merrett Frey tries to drink the Greatjon under the table, and the Greatjon sings “The Bear and the Maiden Fair”. When Lord [[walder-frey|Walder]] calls for the bedding, [[robb-stark|Robb]] stays out of it, and the Greatjon carries the weeping [[roslin-frey|Roslin]] to the bridal chamber. Soon after, the musicians turn out to be crossbowmen, and the Freys turn on their guests, killing his son, Robb and [[catelyn-stark|Catelyn]].',
+      },
+    ),
   ],
   'smalljon-umber': [
     inBooks(
@@ -9026,6 +9521,14 @@ export const season1Chronicles = {
       {
         it: 'Smalljon Umber è il figlio di [[greatjon-umber|Greatjon Umber]], lord dell’Ultimo Focolare, e marcia con il padre nell’esercito di [[robb-stark|Robb Stark]]. Cavalca nella guardia personale di Robb quando l’esercito piomba sulle truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime, vedendosi perduto, carica il gruppo di Robb, la guardia difende Robb e i figli di lord Karstark muoiono per farlo. Robb fa prigioniero Jaime.',
         en: 'Smalljon Umber is the son of [[greatjon-umber|Greatjon Umber]], the lord of Last Hearth, and marches with his father in [[robb-stark|Robb Stark]]’s host. He rides in Robb’s own guard when the host falls on the army of [[jaime-lannister|Jaime Lannister]] in the Whispering Wood. When Jaime sees he is lost and charges Robb’s party, the guard defends Robb, and Lord Karstark’s sons die doing it. Robb takes Jaime prisoner.',
+      },
+    ),
+    inBooks(
+      [59, 195],
+      { it: 'Un tavolo per scudo', en: 'A table for a shield' },
+      {
+        it: 'Quando i musici del banchetto per le nozze di [[edmure-tully|Edmure]] si rivelano balestrieri, lo Smalljon rovescia un tavolo sul [[robb-stark|Robb]] ferito per proteggerlo da altri tre dardi. Colpisce ser Raymund Frey in faccia con un cosciotto di montone, ma mentre cerca la cintura con la spada un dardo lo fa cadere in ginocchio. Uomini del Nord entrano da un’altra porta, e per un attimo [[catelyn-stark|Catelyn]] li crede venuti a salvarli, finché uno di loro decapita lo Smalljon.',
+        en: 'When the musicians at [[edmure-tully|Edmure]]’s wedding feast turn out to be crossbowmen, the Smalljon throws a table over the wounded [[robb-stark|Robb]] to shield him from three more bolts. He bludgeons Ser Raymund Frey across the face with a leg of mutton, but as he reaches for his swordbelt a bolt drives him to his knees. Northmen pour in through another door, and for a moment [[catelyn-stark|Catelyn]] takes them for a rescue, until one of them takes off the Smalljon’s head.',
       },
     ),
   ],
@@ -9044,6 +9547,46 @@ export const season1Chronicles = {
       {
         it: 'Nel Bosco dei Sussurri, quando [[jaime-lannister|Jaime Lannister]] carica il gruppo di [[robb-stark|Robb]], i figli di lord Karstark, Torrhen ed Eddard, sono tra quelli che muoiono per difendere Robb. Robb fa portare via Jaime sotto stretta sorveglianza, anche per sottrarlo alla vendetta di lord Rickard. A Delta delle Acque il lord in lutto prega con Robb nel parco degli dei. Al consiglio chiede che senso avrebbero avuto i loro sacrifici se ora facessero la pace, e si unisce ai lord che proclamano Robb Re del Nord.',
         en: 'In the Whispering Wood, when [[jaime-lannister|Jaime Lannister]] charges [[robb-stark|Robb]]’s party, Lord Karstark’s sons Torrhen and Eddard are among those who die defending Robb. Robb has Jaime taken away under strong guard, partly to keep him from Lord Rickard’s vengeance. At Riverrun the grieving lord prays with Robb in the godswood. At the council he asks what their sacrifices were worth if they make peace now, and he joins the lords who proclaim Robb King in the North.',
+      },
+    ),
+    onScreen(
+      [21, 146],
+      { it: 'La fede che vacilla', en: 'Faith wearing thin' },
+      {
+        it: 'Rickard Karstark marcia con l’esercito di [[robb-stark|Robb]] su Harrenhal, e trova i prigionieri del castello passati a fil di spada. [[roose-bolton|Roose Bolton]] cerca di rassicurarlo: ha mandato il suo cacciatore migliore dietro a [[jaime-lannister|Jaime]], l’uomo che ha ucciso il figlio di Rickard, e i morti saranno vendicati a tempo debito. Karstark non è convinto. Sta perdendo fiducia in Robb come capo, e nella vittoria del Nord.',
+        en: 'Rickard Karstark marches with [[robb-stark|Robb]]’s host on Harrenhal, and finds the prisoners there put to the sword. [[roose-bolton|Roose Bolton]] tries to reassure him: he has sent his best hunter after [[jaime-lannister|Jaime]], the man who killed Rickard’s son, and the dead will be avenged in time. Karstark is not convinced. He is losing faith in Robb as a leader, and in a northern victory.',
+      },
+    ),
+    onScreen(
+      [22, 179],
+      { it: 'Finché non nevica a Dorne', en: 'Until it snows in Dorne' },
+      {
+        it: 'Quando [[robb-stark|Robb]] riporta l’esercito attraverso le terre dei fiumi per il funerale del nonno, lord Karstark la chiama una perdita di tempo: per quanti uomini aggiunga lo zio di Robb, i Lannister e i loro nuovi alleati li superano due a uno. Robb gli chiede se abbia perso la fede nella loro causa, e Karstark risponde che, se la causa è la vendetta, la manterrà finché non nevicherà a Dorne. Poi dice ciò che pensa: Robb ha perso la guerra il giorno in cui ha sposato [[talisa-maegyr|Talisa]].',
+        en: 'When [[robb-stark|Robb]] leads his host back across the riverlands for his grandfather’s funeral, Lord Karstark calls it a waste of time: however many men Robb’s uncle adds, the Lannisters and their new allies outnumber them two to one. Robb asks whether he has lost faith in their cause, and Karstark answers that if the cause is revenge, he will keep faith until it snows in Dorne. Then he speaks his mind: Robb lost the war the day he married [[talisa-maegyr|Talisa]].',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'Nessun benvenuto', en: 'No welcome' },
+      {
+        it: 'Quando [[robb-stark|Robb]] torna a Delta delle Acque, lord Karstark non è contento di rivedere [[catelyn-stark|Catelyn]]: è stata lei a liberare [[jaime-lannister|Jaime Lannister]], che gli ha ucciso i figli Eddard e Torrhen nel Bosco dei Sussurri. Robb è gentile con la madre, e dice che l’amore non è sempre saggio, e Catelyn, pensando alle figlie, gli dà ragione. Karstark non si placa, e lascia la sala furioso.',
+        en: 'When [[robb-stark|Robb]] returns to Riverrun, Lord Karstark is unhappy to see [[catelyn-stark|Catelyn]]: she freed [[jaime-lannister|Jaime Lannister]], who killed his sons Eddard and Torrhen in the Whispering Wood. Robb is gentle with his mother, saying that love is not always wise, and Catelyn, thinking of her daughters, agrees. Karstark is not appeased, and leaves the hall in a fury.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Non sei il mio re', en: 'No king of mine' },
+      {
+        it: 'Rickard Karstark e i suoi uomini irrompono nella cella di [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]] e li uccidono entrambi: è Karstark in persona a pugnalare Martyn. Davanti a [[robb-stark|Robb]] la chiama la vendetta di un padre sui parenti di [[jaime-lannister|Jaime]], dà la colpa a [[catelyn-stark|Catelyn]] per aver liberato Jaime, e chiama Robb il re che ha perso il Nord. [[brynden-tully|Brynden]] lo prende a pugni. Robb fa impiccare i suoi uomini e decapita Karstark sotto la pioggia. Con le sue ultime parole Karstark dice che Robb sarà maledetto per aver versato il sangue di un parente, e che non è il suo re. I Karstark lasciano l’esercito di Robb e tornano a casa.',
+        en: 'Rickard Karstark and his men break into the cell of [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]] and kill them both, Karstark stabbing Martyn himself. Before [[robb-stark|Robb]] he calls it a father’s vengeance on [[jaime-lannister|Jaime]]’s kin, blames [[catelyn-stark|Catelyn]] for freeing Jaime, and calls Robb the King Who Lost the North. [[brynden-tully|Brynden]] punches him. Robb has his men hanged and beheads Karstark in the rain. With his last words Karstark says that Robb will be cursed for spilling the blood of his kin, and that he is no king of his. The Karstarks leave Robb’s army and march home.',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'L’accusa di Karstark', en: 'Kinslayer' },
+      {
+        it: 'Privato della vendetta quando [[catelyn-stark|Catelyn]] ha liberato [[jaime-lannister|Jaime]], lord Karstark e i suoi uomini uccidono [[willem-lannister|Willem Lannister]] e Tion Frey nelle loro celle, ammazzando due guardie. Il [[greatjon-umber|Greatjon]] lo porta davanti a [[robb-stark|Robb]]. I suoi uomini vengono impiccati, e lui ha promesso la figlia Alys a chi gli porterà la testa di Jaime. All’alba, nel parco degli dei, Robb lo decapita con un’ascia. Karstark lo accusa di versare il sangue dei suoi parenti, perché le loro casate hanno lo stesso sangue. Robb lo uccide con un solo colpo, ma gliene servono tre per staccargli la testa.',
+        en: 'Robbed of his vengeance when [[catelyn-stark|Catelyn]] freed [[jaime-lannister|Jaime]], Lord Karstark and his men murder [[willem-lannister|Willem Lannister]] and Tion Frey in their cells, killing two guards. The [[greatjon-umber|Greatjon]] brings him before [[robb-stark|Robb]]. His men are hanged, and he has promised his daughter Alys to whoever brings him Jaime’s head. At dawn in the godswood Robb beheads him with a poleaxe. Karstark calls Robb a kinslayer, since their houses share blood. Robb kills him with one blow, though it takes three strokes to sever his head.',
       },
     ),
   ],
@@ -9138,6 +9681,14 @@ export const season1Chronicles = {
         en: 'After [[eddard-stark|Eddard]]’s execution, Galbart Glover sits with the northern and river lords as they debate which king to follow, now that [[renly-baratheon|Renly Baratheon]] has claimed the throne. [[robb-stark|Robb]] holds that Renly cannot be king before his elder brother Stannis. When [[greatjon-umber|Greatjon Umber]] proclaims Robb King in the North, Galbart is among the lords who take up the cry.',
       },
     ),
+    inBooks(
+      [27, 189],
+      { it: 'Nell’Incollatura', en: 'Into the Neck' },
+      {
+        it: 'Galbart Glover torna a Delta delle Acque con [[robb-stark|Robb]] e scopre che il fratello è stato fatto prigioniero vicino a Duskendale: Robb accetta di scambiarlo con un prigioniero Lannister. Nella marcia verso le Torri Gemelle Galbart comanda gli esploratori e le avanguardie del re. Quando [[jason-mallister|lord Jason Mallister]] porta la notizia che [[balon-greyjoy|Balon Greyjoy]] è morto, Robb ordina a Galbart e a [[maege-mormont|Maege Mormont]] di entrare nell’Incollatura su navi dei Mallister e trovare Howland Reed, i cui crannogmen guideranno gli uomini di Robb attraverso le paludi. Galbart chiede cosa succederà se i crannogmen falliranno. Robb risponde che non falliranno: suo padre sapeva quanto valeva Howland Reed.',
+        en: 'Galbart Glover returns to Riverrun with [[robb-stark|Robb]] and finds that his brother has been taken prisoner near Duskendale: Robb agrees to exchange him for a Lannister captive. On the march to the Twins, Galbart commands the king’s scouts and outriders. When [[jason-mallister|Lord Jason Mallister]] brings word that [[balon-greyjoy|Balon Greyjoy]] is dead, Robb orders Galbart and [[maege-mormont|Maege Mormont]] to sail into the Neck on Mallister longships and find Howland Reed, whose crannogmen are to lead Robb’s men through the swamps. Galbart asks what will happen if the crannogmen fail him. Robb answers that they will not: his father knew the worth of Howland Reed.',
+      },
+    ),
   ],
   'robett-glover': [
     inBooks(
@@ -9166,6 +9717,14 @@ export const season1Chronicles = {
         en: 'Maege Mormont marches south with [[robb-stark|Robb]]’s host and follows him in the war against the Lannisters. After [[eddard-stark|Eddard]]’s execution she sits with the northern and river lords as they argue over which king to follow. When [[greatjon-umber|Greatjon Umber]] proclaims Robb King in the North, she is among the lords who take up the cry.',
       },
     ),
+    inBooks(
+      [27, 189],
+      { it: 'Verso i crannogmen', en: 'To the crannogmen' },
+      {
+        it: 'Lady Maege Mormont è contenta di rivedere [[catelyn-stark|Catelyn]] quando [[robb-stark|Robb]] torna a Delta delle Acque, e cavalca con lui verso le Torri Gemelle, con la figlia [[dacey-mormont|Dacey]]. Lungo la strada [[jason-mallister|lord Jason Mallister]] porta la notizia che [[balon-greyjoy|Balon Greyjoy]] è morto. Robb ordina a Maege e a [[galbart-glover|Galbart Glover]] di attraversare le paludi dell’Incollatura su navi dei Mallister e di cercare Howland Reed, i cui crannogmen dovranno guidare un piccolo esercito attorno agli uomini di ferro e prendere la loro fortezza da nord.',
+        en: 'Lady Maege Mormont is glad to see [[catelyn-stark|Catelyn]] when [[robb-stark|Robb]] comes back to Riverrun, and rides with him towards the Twins, with her daughter [[dacey-mormont|Dacey]]. On the way, [[jason-mallister|Lord Jason Mallister]] brings word that [[balon-greyjoy|Balon Greyjoy]] is dead. Robb commands Maege and [[galbart-glover|Galbart Glover]] to sail through the marshes of the Neck on Mallister longships and seek out Howland Reed, whose crannogmen are to guide a small force round the ironborn and take their stronghold from the north.',
+      },
+    ),
   ],
   'dacey-mormont': [
     inBooks(
@@ -9174,6 +9733,14 @@ export const season1Chronicles = {
       {
         it: 'Dacey Mormont è la figlia maggiore di [[maege-mormont|lady Maege Mormont]] ed erede dell’Isola dell’Orso. Cavalca nella guardia personale di [[robb-stark|Robb Stark]] quando l’esercito di Robb fa scattare la trappola contro le truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime carica il gruppo di Robb, la guardia difende Robb, e Robb fa prigioniero Jaime.',
         en: 'Dacey Mormont is the eldest daughter of [[maege-mormont|Lady Maege Mormont]] and the heir to Bear Island. She rides in [[robb-stark|Robb Stark]]’s personal guard when his host springs its trap on the army of [[jaime-lannister|Jaime Lannister]] in the Whispering Wood. When Jaime charges Robb’s party, the guard defends Robb, and Robb takes Jaime prisoner.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'L’ultimo ballo', en: 'The last dance' },
+      {
+        it: 'Dacey Mormont cavalca verso le Torri Gemelle tra le guardie di [[robb-stark|Robb]] e i lord del Nord, e lungo la strada racconta a [[catelyn-stark|Catelyn]] dell’Isola dell’Orso. Al banchetto di nozze balla con il re. Quando invita Edwyn Frey a ballare, lui la respinge con violenza, e poco dopo i musici cominciano a tirare. Ser Benfrey Frey la afferra per un braccio, e lei gli spacca in faccia una caraffa di vino e corre verso la porta. [[ryman-frey|Ser Ryman Frey]] entra da lì con i suoi uomini e le pianta l’ascia nel ventre.',
+        en: 'Dacey Mormont rides to the Twins among [[robb-stark|Robb]]’s guards and northern lords, and on the way tells [[catelyn-stark|Catelyn]] about Bear Island. At the wedding feast she dances with the king. When she asks Edwyn Frey to dance, he pushes her away violently, and soon the musicians start shooting. Ser Benfrey Frey seizes her by the arm, and she smashes a flagon of wine into his face and runs for the door. [[ryman-frey|Ser Ryman Frey]] comes through it with his men and sinks his axe into her belly.',
       },
     ),
   ],
@@ -9192,6 +9759,14 @@ export const season1Chronicles = {
       {
         it: 'Ser Wendel Manderly marcia a sud nell’esercito di [[robb-stark|Robb]] e cavalca nella guardia personale di Robb, tra gli uomini più anziani, quando l’esercito piomba sulle truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime carica il gruppo di Robb, la guardia difende Robb, e Robb fa prigioniero Jaime.',
         en: 'Ser Wendel Manderly marches south in [[robb-stark|Robb]]’s host and rides in his personal guard, one of its older men, when the host falls on [[jaime-lannister|Jaime Lannister]]’s army in the Whispering Wood. When Jaime charges Robb’s party, the guard defends Robb, and Robb takes Jaime prisoner.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'Un dardo in bocca', en: 'A quarrel through the mouth' },
+      {
+        it: 'Ser Wendel Manderly, che si era offerto di sposare una ragazza Frey per aiutare a riconciliarsi con lord [[walder-frey|Walder]], cavalca verso le Torri Gemelle al comando delle salmerie, per le nozze di [[edmure-tully|Edmure]]. Al banchetto di nozze i musici si rivelano balestrieri, e i Frey si rivoltano contro i loro ospiti. Mentre [[robb-stark|Robb]] cade sotto i dardi, Wendel viene abbattuto da un quadrello che lo colpisce in bocca.',
+        en: 'Ser Wendel Manderly, who had offered to marry a Frey girl to help make amends with Lord [[walder-frey|Walder]], rides to the Twins in command of the baggage train for [[edmure-tully|Edmure]]’s wedding. At the wedding feast the musicians turn out to be crossbowmen, and the Freys turn on their guests. As [[robb-stark|Robb]] falls under the bolts, Wendel is felled by a quarrel through the mouth.',
       },
     ),
   ],

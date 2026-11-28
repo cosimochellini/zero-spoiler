@@ -202,6 +202,19 @@ const KL_163 = `${ASOS_AWOIAF}19`
 const KL_172 = `${ASOS_AWOIAF}28`
 const KL_176 = `${ASOS_AWOIAF}32`
 const KL_182 = `${ASOS_AWOIAF}38`
+// The Robb’s war and Riverlands cast of the third stage (#1661): Catelyn I
+// to VII of A Storm of Swords, site chapters 146 to 195, and A Wiki of Ice
+// and Fire’s cached Ryman Frey, Walder Rivers and Aegon Frey pages.
+const RIV_146 = `${ASOS_AWOIAF}2`
+const RIV_158 = `${ASOS_AWOIAF}14`
+const RIV_164 = `${ASOS_AWOIAF}20`
+const RIV_179 = `${ASOS_AWOIAF}35`
+const RIV_189 = `${ASOS_AWOIAF}45`
+const RIV_193 = `${ASOS_AWOIAF}49`
+const RIV_195 = `${ASOS_AWOIAF}51`
+const RIV_RYMAN = `${AWOIAF}Ryman_Frey`
+const RIV_WALDER_RIVERS = `${AWOIAF}Walder_Rivers`
+const RIV_JINGLEBELL = `${AWOIAF}Aegon_Frey_(son_of_Stevron)`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -2872,6 +2885,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${BOOKS}Jason_Mallister`,
       note: `Added after review. Ice and Fire Wiki, Jason Mallister, A Game of Thrones: he captures Lord Gawen Westerling at the Battle of the Whispering Wood, which Catelyn X (site 64) tells with Jaime’s capture. The war council at Riverrun is left out, since no page names him there. ${PAST_CHAPTER_PAGES}`,
     },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Jason among the seven who launch Hoster’s boat; Catelyn V (site 189): he joins Robb’s force with the captain of the Myraham, Balon blown off a bridge at Pyke, Euron back to claim the Seastone Chair, the Mallister longships into the Neck, and Catelyn to go to Seagard under his protection. Episode 27 adapts the chapter.',
+    },
   },
   'willis-wode': {
     '4:29': {
@@ -2958,6 +2975,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${BOOKS}Walder_Frey`,
       note: `In the books: slow to answer Edmure’s call to arms, he lets Robb cross for two marriage pacts, Robb to a daughter and Arya to the youngest son, Elmar; Big Walder and Little Walder go to Winterfell as wards and Olyvar becomes Robb’s squire. The chapter is Catelyn IX, which episode 9 adapts. ${PAST_CHAPTER_PAGES}`,
     },
+    '29:episode': {
+      source: `${SHOW}Walder_Frey`,
+      note: 'Walder Frey page (GOT309): hospitality offered, mockery over the broken oath, leering over Talisa; the wedding and feast; the halls sealed after the bedding, the cue, watching in rapture and sipping from his cup, Catelyn’s hostage and his answer that he will find another; the alliance with Roose. The Talisa Stark page (GOT309) has the fifty vows. Catelyn VII (195), his affiliation step, orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Lord Walder and his eighth wife Joyeuse in the great hall, relentless veiled insults over the broken oath, Robb’s apology, Roslin brought out, Catelyn asking for food and the bread and salt. Episode 29 adapts the chapter.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Lord Walder calls for the bedding, watches greedily from his throne, halts the music and mocks Robb, answers “that’s a grandson ... and he never was much use”, and the man in the pink cloak brings Jaime’s regards. Episode 29 adapts the chapter, his affiliation step.',
+    },
+    '30:197': {
+      source: `${SHOW}Walder_Frey`,
+      note: 'Walder Frey page (GOT310): Riverrun and protection from the vengeful northmen granted by Tywin; gloating with Roose the next morning, Roose concerned about Brynden, Walder undisturbed, the mocking toast to the stupid boy. The episode synopsis has the servants cleaning the blood and the Freys replacing the Tullys; the Edmure Tully page (GOT310) the dungeon remark. Chapter 197, his role step, orders it.',
+    },
   },
   'stevron-frey': {
     '9:episode': {
@@ -2990,11 +3023,63 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}45`,
       note: 'Catelyn VI (site 119): the host leaving for the fords, the Mallister archers, Jason Mallister’s ford, the victory: Leo Lefford drowned, Lyle Crakehall taken, Addam Marbrand thrice driven back, Gregor held at the Stone Mill, Tywin marching southeast. Episode 23 orders it.',
     },
+    '23:146': {
+      source: RIV_146,
+      note: 'Books only: Catelyn I (site 146), cached synopsis: Edmure back from the Battle of the Fords, having turned away the Lannisters, Stannis’s defeat, his scolding over Jaime, Cersei, the word Tyrion spoke in open court and his axe wound, the three ravens to Roose at Harrenhal that Jaime escaped. Episode 23, his show gate, orders it.',
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Robb praising Edmure publicly, Edmure telling Brynden of the victory, the berating, the plan to hold the Lannisters in the westerlands, Tywin delayed long enough for messengers to reach him and the Blackwater, Edmure asking to make amends and volunteering to lead the van. Episode 23 orders it.',
+    },
+    '23:179': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT303): he presides over the funeral and misses three times, Brynden makes the shot; Edmure boasts that Stone Mill sent the Mountain running; Robb’s orders to wait and the plan to draw him west and kill him; Willem and Martyn; 208 men lost; his apology. Catelyn IV (179) orders it.',
+    },
+    '25:episode': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT305): the heavy reprisals Tywin would take if word left Riverrun, burying the boys quietly until the war is over, agreeing with Catelyn on a hostage, telling the Karstarks no harm will come to him while they stay loyal, witnessing the execution. Catelyn III (164) orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: Edmure urges Robb to hold Karstark hostage and to keep the deaths from the Freys and the Lannisters; Robb feels betrayed, sentences him and carries out the sentence at dawn in the godswood. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT306): the Frey emissaries and Roslin, the laws of gods and men, choosing for himself as Robb did, Brynden’s threat to beat him, Catelyn’s prettier wife, Robb’s reminder of the blunder at Stone Mill, “something less permanent”, his reluctant agreement. The Hoster Tully page (GOT303) makes him head of House Tully at his father’s death. Catelyn IV (179), his role step, orders it.',
+    },
+    '26:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Edmure misses three times with fire arrows and Brynden lights the boat; Lothar’s terms, Robb’s apology and Edmure to marry Roslin at once; Edmure balking at not choosing his wife and Brynden’s reminder of the fords. A Wiki of Ice and Fire’s Walder Rivers page (cached) quotes Edmure asking to see her face first. Lord of Riverrun from this chapter, his role step. Episode 26 adapts the chapter.',
+    },
+    '29:episode': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT309): eyeing Walder’s brood to work out which is his bride, the veil lifted, a beauty to his relief, enjoying the feast and eagerly led away by the Frey girls; the Red Wedding begins only after he leaves. Catelyn VII (195) orders it.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VI and VII (sites 193 and 195), cached synopses: Roslin brought out to meet him, the most beautiful of Walder’s get; at the joyless feast he dotes on her while the drums pound and Robb dances; the Greatjon carries the weeping Roslin to the bedding; the slaughter begins after. His capture is told only at 197, his status step, so the story stops before it. Episode 29 adapts the chapters.',
+    },
+    '30:197': {
+      source: EPISODE_30,
+      note: 'At the Twins, the next morning: Walder and Roose gloat; Walder made Lord of Riverrun and the Freys replacing the Tullys as the Lannisters’ vassals. The Edmure Tully page (GOT310) has him taken prisoner and Walder’s remark that he spent his wedding night in a dungeon. Chapter 197, his capture step, orders it.',
+    },
   },
   'hoster-tully': {
     '23:72': {
       source: `${BOOKS}Hoster_Tully`,
       note: `In the books: he hides his illness from his vassals, insists the plea for aid be made before the king, delegates to Edmure, and asks Catelyn to his chambers on her arrival; the Game of Thrones Wiki’s In the books section says he is still lucid then. Relationship pin 23/72 chapter. ${PAST_CHAPTER_PAGES}`,
+    },
+    '23:146': {
+      source: RIV_146,
+      note: 'Books only: Catelyn I (site 146), cached synopsis: the dying lord’s fever words, “Forgive me ... the blood”, Tansy and the trueborn babes, Vyman’s milk of the poppy, neither he nor Utherydes knowing Tansy, Catelyn’s letter asking Lysa to come because he needs her forgiveness, and the raven too late. Episode 23, his show gate, orders it.',
+    },
+    '23:episode': {
+      source: `${SHOW}Hoster_Tully`,
+      note: 'Hoster Tully page (GOT303): passed away after the Blackwater; Brynden, Edmure, Catelyn and Robb at the funeral; the body set adrift on the Red Fork in a funeral boat and lit by a flaming arrow, so his ashes return to the river; peace made with Brynden and the Blackfish joke. The episode synopsis has Robb and Brynden launching the boat, Edmure missing three times and the crowd on the dock. Catelyn IV (179), his death step, orders it.',
+    },
+    '23:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: the funeral, the boat launched by Robb, Tytos Blackwood, Jonos Bracken, Jason Mallister, Marq Piper, Karyl Vance and Lothar Frey, invited as a gesture to his house; Edmure misses three times and Brynden lights it. The reconciliation at the deathbed is on the Ice and Fire Wiki’s Brynden Tully page. Lothar opens on screen at 60, so he is a son of Lord Walder. Episode 23, his show gate and death step, orders it.',
     },
   },
   'brynden-tully': {
@@ -3009,6 +3094,38 @@ export const GAME_OF_THRONES_SOURCES = {
     '23:64': {
       source: `${BOOKS}Brynden_Tully`,
       note: `In the books: he fights the Lannister outriders under Addam Marbrand and keeps Robb’s crossing hidden, so that Robb surprises Jaime in the Whispering Wood; Jaime’s capture is his status at 9/64. The chapter is Catelyn X, which episode 9 adapts. ${PAST_CHAPTER_PAGES}`,
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Brynden greets Catelyn warmly; in Hoster’s audience chamber he interrupts Edmure, and with Robb berates him: the plan to hold the Lannisters in the westerlands, unable to defend King’s Landing against Stannis, and Tywin delayed until messengers reached him. Episode 23 orders it.',
+    },
+    '23:179': {
+      source: `${SHOW}Brynden_Tully`,
+      note: 'Brynden Tully page (GOT303): he takes Edmure’s place at the funeral after the misses, chides Edmure for calling Robb nephew instead of treating him as king, and consoles Catelyn. The episode synopsis has him push his nephew aside, and the peace with Hoster and the joke that was never funny. Catelyn IV (179) orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: Brynden reports that the rest of the Karstark men have departed, Alys promised to whoever brings Jaime’s head, and after the execution he leads a hundred men in search of them. Episode 25 adapts the chapter.',
+    },
+    '25:episode': {
+      source: `${SHOW}Brynden_Tully`,
+      note: 'Brynden Tully page (GOT305): he brings Rickard and his men before Robb, punches him for the remark about Ned and Robb, counsels keeping him hostage so the Karstarks stay loyal, and watches the execution for treason with Edmure, Talisa and Catelyn. Catelyn III (164) orders it.',
+    },
+    '26:episode': {
+      source: `${SHOW}Brynden_Tully`,
+      note: 'Brynden Tully page (GOT306): present when the Frey envoys come to discuss the alliance; Edmure must marry one of Walder’s daughters, and Brynden tells him he must if they hope to win the war. The Edmure Tully page (GOT306) has his threat to beat him, the laws of gods and men and Roslin’s name. The envoys open on screen at 60, so they go unnamed. Catelyn IV (179) orders it.',
+    },
+    '26:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Brynden lights the boat after Edmure misses three times, and reminds Edmure that he must make amends for the fords. The Ice and Fire Wiki’s Brynden Tully page has the reconciliation over Hoster’s deathbed. Episode 26 adapts the chapter.',
+    },
+    '27:189': {
+      source: `${BOOKS}Brynden_Tully`,
+      note: 'Books only: the Ice and Fire Wiki’s Brynden Tully page: he does not go north with Robb to the wedding, staying at Riverrun to hold it. Its Galbart Glover page: Galbart commands the scouts and outriders after Brynden is left behind. Catelyn V (site 189), cached, has Jeyne left at Riverrun and the men of the Whispering Wood riding with Robb. Pinned at 189, the first chapter of the march; the chapter text was not read. Episode 27 adapts the chapter.',
+    },
+    '30:197': {
+      source: `${SHOW}Brynden_Tully`,
+      note: 'Brynden Tully page (GOT309, GOT310): angered by Walder’s insult to Talisa but restraining himself, drinking heavily, Roose’s dowry of silver matching his bride’s weight, stepping out to relieve himself and escaping; Walder and Roose discovering his escape, Roose concerned, Walder undisturbed. The escape is known only at 30; chapter 197 orders it.',
     },
   },
   'bronn': {
@@ -4597,6 +4714,62 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Catelyn_Stark`,
       note: 'Catelyn Stark page: Robb in her tent about breaking the Frey betrothal for Talisa, her marriage to Eddard and their love built over time, “no right to call anyone reckless”, the secret wedding (GOT210).',
     },
+    '21:146': {
+      source: `${SHOW}Catelyn_Stark`,
+      note: 'Catelyn Stark page (GOT301): still Robb’s prisoner on the march to Harrenhal, the castle abandoned and the two hundred prisoners slain, her father’s bannerman among the dead, Robb ordering her imprisoned within the fortress. The Talisa Stark page (GOT301) has Talisa questioning his harsh treatment of his mother. Catelyn I (146) orders it.',
+    },
+    '22:179': {
+      source: `${SHOW}Catelyn_Stark`,
+      note: 'Catelyn Stark page (GOT302): Roose’s two letters, her tears, not having seen her father in years, the prayer wheel with Talisa, made twice before, for Bran and for Jon’s pox, her prayer that Jon die, her promise to have him legitimised and raised as her own, its breaking, and the war as the gods’ punishment. Hoster opens on screen at 23, so he is her father. Catelyn IV (179) orders it.',
+    },
+    '23:179': {
+      source: EPISODE_23,
+      note: 'At Riverrun: the funeral watched from the dock; in her old chamber with Brynden, the peace made with Hoster and the Blackfish name, the window she watched from as a child, Bran and Rickon watching for her, Brynden urging her to be strong for Robb. Catelyn IV (179) orders it.',
+    },
+    '23:146': {
+      source: RIV_146,
+      note: 'Books only: Catelyn I (site 146), cached synopsis: confined to Hoster’s rooms for releasing Jaime without the consent of Robb or Edmure, Tansy in his fever, the raven about Robb’s wound at the Crag, Lysa’s miscarriage deduced and the letter, Edmure back from the fords scolding her, the ravens to Roose that Jaime escaped, and her despair for her daughters. Episode 21 adapts the chapter; episode 23, Edmure’s and Riverrun’s show gate, orders it.',
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: “love is not always wise”, Karstark’s fury, Jeyne presented, Catelyn seeing the Frey alliance broken and Robb beyond blame, Grey Wind kept from Robb and growling at Rolph, Rolph sent off on an errand, and “Not something. Some one.” Episode 23 orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'At Riverrun: Catelyn and Talisa warn that the Karstarks will abandon Robb and that they are badly outnumbered, Catelyn’s advice to keep Rickard hostage, the execution in the courtyard in a driving rain, the Karstarks leaving with almost half of his forces. The Brynden Tully page (GOT305) has Catelyn watching. Catelyn III (164) orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: the execution in the godswood, Brynden leading a hundred men after the departed Karstarks, Catelyn at her dying father’s side in his solar, Vyman’s warning, and Jeyne’s night visit with the posset and the promise of twins. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT306): the Frey emissaries’ terms, Edmure’s refusal and wish to pick a daughter himself, as Robb was allowed to, his hope that Walder will offer one of his choosing, Catelyn asking whether he would risk their freedom and lives for a prettier wife, the pressure from Robb, Brynden and Catelyn, his consent. Catelyn IV (179) orders it.',
+    },
+    '26:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Hoster’s death and boat, Sansa married to the Imp, Catelyn begging Robb to bend the knee, Lothar’s news at dinner of Winterfell burned, Rodrik killed and the Bastard of Bolton rescuing the survivors, to her disbelief, and his father’s terms. Lothar opens on screen at 60, so he is a son of Lord Walder. Episode 26 adapts the chapter.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'En route to the Twins: camp in the rain, Catelyn’s warning that Walder will take the delay as a deliberate insult, Edmure’s answer, her “a wedding, but not the one he wanted” while glaring at Robb and Talisa, Walder wanting a daughter wed to a king. The Brynden Tully page (GOT307) has him agree that Walder is the prickliest man. Catelyn V (189) orders it.',
+    },
+    '27:chapter': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Robb’s plan to legitimise Jon, Catelyn stunned, Aegon IV and the Blackfyre Pretenders for five generations, her plea for Arya, Robb’s belief that Arya is dead, his answer that he does not need her support because he is king, and Seagard under Jason Mallister. Episode 27 adapts the chapter.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'In the Riverlands: “Show them how it feels to lose what they love”, the Twins, the bedding, the doors and the song, the mail under Roose’s clothing, the slap and the warning, Catelyn shot in the back, Walder’s wife taken hostage, “I’ll find another”, Robb’s death, the wife killed and Catelyn’s throat cut by Black Walder. The Talisa Stark page (GOT309) has her hand on Robb’s arm. Black Walder opens on screen at 60, so he is one of Walder’s sons. Catelyn VII (195), her death step, orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: her caution about offending Lord Walder and the advice to ask for food and wine for guest right, Ryman angry over Jeyne and her apologies, the veiled insults, Robb’s apology, Roslin brought out to Edmure, and bread and salt. Episode 29 adapts the chapter.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: seated between Ryman and Roose, the absent Freys, the bedding, “The Rains of Castamere”, the chain mail under Edwyn’s sleeve, the crossbows, Robb struck, Jinglebell seized, a son for a son refused, Robb killed, the halfwit’s throat cut, her laughing and shouting, and steel across her own throat. Episode 29 adapts the chapter, her death step.',
+    },
   },
   'robb-stark': {
     '1:2': {
@@ -4675,6 +4848,62 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Robb_Stark`,
       note: 'Robb Stark page: his love for Talisa confessed to Catelyn, her warning about the Frey oath and her marriage to Ned, “no right to call anyone reckless” after Jaime’s release, the secret marriage before a septon (GOT210).',
     },
+    '21:175': {
+      source: EPISODE_21,
+      note: 'The Harrenhal synopsis: no real victory since Oxcross, the Lannisters refusing battle, the castle taken without a fight, two hundred northern and river prisoners massacred, Qyburn the one survivor. The Robb Stark page has him order his mother imprisoned in the fortress (GOT301). Chapter 175, Qyburn’s book gate, orders it.',
+    },
+    '22:179': {
+      source: EPISODE_22,
+      note: 'The Riverlands synopsis: Roose brings two letters, the death of Catelyn’s father and the burning of Winterfell from his bastard son, Bran and Rickon unseen; Roose left in command at Harrenhal; Karstark calls the march a waste of time, says Edmure’s men will make no difference and that Robb lost the war the day he married Talisa. Hoster, Edmure and Riverrun open on screen at 23 and Ramsay at 30, so they go unnamed. Catelyn IV (179) orders it.',
+    },
+    '23:179': {
+      source: EPISODE_23,
+      note: 'At Riverrun: Robb and the Blackfish launch the boat and Edmure misses three times; in the meeting room Robb and Brynden berate Edmure over Stone Mill, the plan to lure the Lannisters west, Willem and Martyn worthless as hostages, and they need their men more than Tywin does. The Edmure Tully page (GOT303) has the plan to draw the Mountain west and trap him. Catelyn IV (179) orders it.',
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Robb returns crowned, praises Edmure publicly, the Crag wound healed, “love is not always wise”, Karstark leaves in a fury, Jeyne presented as his lady wife and the marriage out of honour, the private berating of Edmure, whose attack let Tywin reach the Blackwater, and Catelyn’s “Some one.” Mace Tyrell opens on screen at 32, so he is left out. Episode 23, Robb’s return to Riverrun, orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'At Riverrun: the squires killed, the Karstark men hanged, Edmure’s plan to bury the boys quietly, Catelyn and Talisa’s warning, the execution in the rain, the Karstarks leaving with almost half the army, Robb admitting Talisa was right, King’s Landing too strong and the North too far, Casterly Rock, and the need to win back House Frey. Catelyn III (164) orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: the bodies of Willem and Tion laid before Robb, the Greatjon bringing in Karstark and four of his men, the four hanged, Edmure urging him to hold Karstark hostage and keep the deaths quiet, Robb feeling betrayed, the execution at dawn in the rainy godswood with Long Lew’s poleaxe because both houses descend from the First Men, the charge of kinslaying, one blow and three swings. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'At Riverrun: two Frey envoys bring Walder Frey’s demands for the alliance against Casterly Rock, a formal apology, Harrenhal with its lands and incomes, and Edmure to marry Roslin; Edmure reluctant, then convinced. The Edmure Tully page (GOT306) has his refusal, the choice given to Robb, the alliance dead if he refuses and the amends for Stone Mill. The envoys open on screen only at 60, so they go unnamed. Catelyn IV (179) orders it.',
+    },
+    '26:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: the funeral boat launched by Robb, five river lords and Lothar Frey, invited as a gesture to his house; Duskendale, where Robett Glover and Helman Tallhart lost nearly a third of Robb’s infantry, and the exchange planned for a Lannister captive; Sansa married to the Imp; Catelyn’s plea for peace refused; Lothar’s terms. Lothar and Robett open on screen at 60 and 57, and the captive is the show’s Martyn, so none is named. Episode 26 adapts the chapter.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'En route to the Twins: camp in the rain, Catelyn’s warning, “a wedding, but not the one he wanted”, Edmure the best match House Frey has been offered; Talisa’s news that night. The Talisa Stark page (GOT307) has the letter to her mother and the visit to Volantis with her grandchild. Catelyn V (189) orders it.',
+    },
+    '27:chapter': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Robb’s plan to legitimise Jon and name him heir should he and Jeyne have no child, Catelyn’s plea about Aegon IV’s bastards and for Arya, Robb’s belief that Arya is dead and that he is king; Jason Mallister with news of Balon’s death; Maege and Galbart sent into the Neck to Howland Reed, the crannogmen to guide him to Moat Cailin from the north; Catelyn to Seagard; the bannermen’s seals on the decree. Moat Cailin opens on screen at 38, so it is unnamed. Episode 27 adapts the chapter.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'In the Riverlands: the talk about Casterly Rock and “Show them how it feels to lose what they love”, the apology to the Frey daughters and granddaughters, the wedding and the bedding, the doors closed and “The Rains of Castamere”, Talisa stabbed by Lothar, Robb shot, holding Talisa as she dies, Catelyn’s plea, Roose’s words and the stab to the heart. Lothar opens on screen at 60, so he is one of Walder’s sons. Catelyn VII (195), Robb’s death step, orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: the approach in the rain with Catelyn and Edmure beside him and Raynald bearing the banner, Ryman angry that Jeyne is absent, Grey Wind refusing the gatehouse and left with Raynald, Lord Walder’s veiled insults over the oath, the apology, Roslin brought out, Catelyn asking for food and the bread and salt. Roose’s report on Theon is left out (owner, 2026-11-28). Episode 29 adapts the chapter.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Robb dancing with Frey maids and not joining the bedding, the song and the crossbows, bolts in the shoulder and the leg, the Smalljon’s table, an arrow in his chest, Lord Walder halting the music to mock him, Catelyn’s bargain, and “a man in dark armor and a pale pink cloak” with Jaime’s regards. The Smalljon opens on screen at 53, so he is the Greatjon’s son. Episode 29 adapts the chapter, Robb’s death step.',
+    },
+    '30:198': {
+      source: EPISODE_30,
+      note: 'At the Twins: the camp massacre, Robb’s body beheaded with Grey Wind’s head sewn on and paraded on a horse with the chant, Walder and Roose gloating the next morning, Roose the new Warden of the North and his contempt for Robb. The Walder Frey page (GOT310) has the toast to the stupid boy. Chapter 198, Grey Wind’s death step, orders it.',
+    },
   },
   'rodrik-cassel': {
     '1:episode': {
@@ -4743,6 +4972,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_71`,
       note: 'Books only. Catelyn X (chapter 64): Grey Wind shadowing Robb into the battle. Catelyn XI (chapter 72): Theon telling how Grey Wind tore off a man’s arm and drove the Lannister horses mad.',
     },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Grey Wind not with Robb because Jeyne is afraid of him, growling whenever Rolph is near, Catelyn convincing Robb to send Rolph off because Grey Wind should always be near him. Episode 23 orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Grey Wind growls and leaps, Petyr’s horse throws him; at the gatehouse he refuses and howls; Lame Lothar’s offer of the master of hounds; Robb has Raynald stay with him. Lothar opens on screen at 60, so he is a son of Lord Walder. Episode 29 adapts the chapter.',
+    },
+    '29:198': {
+      source: `${SHOW}Grey_Wind`,
+      note: 'Grey Wind page (GOT309): kept in a kennel at the Twins, restless at the coming betrayal, shot several times by Frey crossbowmen before Arya can release him, dying just after making eye contact with her. Chapter 198, his death step, orders it.',
+    },
+    '30:198': {
+      source: `${SHOW}Grey_Wind`,
+      note: 'Grey Wind page (GOT310): the heads cut off, Grey Wind’s sewn onto Robb’s body and paraded round the Twins on a horse as a last mockery; the episode synopsis has the chant and Arya and the Hound watching as they leave. Chapter 198 orders it.',
+    },
   },
   'greatjon-umber': {
     '8:54': {
@@ -4761,11 +5006,23 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_10,
       note: 'Both media: the debate after Renly’s claim, the speech about southern kings and dead dragons, and “The King in the North” taken up by the lords (episode 10 quotes; Catelyn XI on A Wiki of Ice and Fire, chapter 71 there).',
     },
+    '25:164': {
+      source: RIV_164,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: the Greatjon happy to see Catelyn while Galbart Glover, Jason Mallister and Jonos Bracken are less friendly; Catelyn III (site 164): he brings Karstark and four of his men to Robb as prisoners, the four hanged, the execution the next dawn. Episode 25 adapts the chapter.',
+    },
+    '29:195': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Merrett trying to drink him under the table, Robb not joining the bedding, the Greatjon carrying the weeping Roslin; the slaughter, the Smalljon, Robb and Catelyn killed. A Wiki of Ice and Fire’s Aegon Frey page (cached) has him singing the bear song. Episode 29 adapts the chapter.',
+    },
   },
   'smalljon-umber': {
     '53:64': {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_63`,
       note: 'Books only, Catelyn X: Jaime charging Robb’s party and Lord Karstark’s sons dying for him. The Smalljon in Robb’s guard and son of the Greatjon is the relationship pin at 53/64 and the Game of Thrones Wiki’s Greatjon page, In the books; unverified on the chapter text.',
+    },
+    '59:195': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: the Smalljon throws a table over Robb against three more bolts, bludgeons Raymund Frey with a leg of mutton, a bolt drives him to his knees as he reaches for his swordbelt, northmen pour in and one decapitates him. Episode 59, his death step, orders it.',
     },
   },
   'rickard-karstark': {
@@ -4776,6 +5033,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '17:72': {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_71`,
       note: 'Books only. Catelyn X (chapter 64): Torrhen and Eddard dead defending Robb, Jaime guarded partly against Karstark vengeance. Catelyn XI (chapter 72): praying in the godswood, grief-stricken, asking what their sacrifices were worth, and the proclamation.',
+    },
+    '21:146': {
+      source: `${SHOW}Rickard_Karstark`,
+      note: 'Rickard Karstark page (GOT301): at Harrenhal, its inhabitants put to the sword; Roose’s best hunter sent after Jaime and the promise that the dead will be avenged; Karstark unconvinced and losing confidence in Robb’s leadership and a northern victory. Catelyn I (146) orders it.',
+    },
+    '22:179': {
+      source: `${SHOW}Rickard_Karstark`,
+      note: 'Rickard Karstark page (GOT302) and the episode synopsis: the march to the funeral a distraction, Edmure’s men no difference with the Lannisters outnumbering them two to one, faith in revenge “until it snows in Dorne”, and Robb lost the war the day he married Talisa. Edmure opens on screen at 23, so he is Robb’s uncle. Catelyn IV (179) orders it.',
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Karstark unhappy to see Catelyn, who released the slayer of his sons Eddard and Torrhen; Robb’s “love is not always wise”; Catelyn agreeing, thinking of her daughters; Karstark unappeased, leaving in a fury. Episode 23 orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'At Riverrun: Karstark fights his way into the cell, his men kill Willem and he stabs Martyn; a father’s vengeance, the blame on Catelyn, “the King Who Lost the North”; Brynden’s punch; his men hanged; the execution in the rain, kinship, the curse and no king of his; the Karstarks withdraw. Catelyn III (164), his death step, orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: Willem and Tion murdered in their cells and two Tully guards killed, the Greatjon bringing him in, his accomplices hanged, Alys promised for Jaime’s head, the execution at dawn in the godswood with a poleaxe, the charge of kinslaying, one blow and three swings. Episode 25 adapts the chapter, his death step.',
     },
   },
   'roose-bolton': {
@@ -4825,6 +5102,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Galbart_Glover`,
       note: 'Both media: at the debate after Renly’s claim, Robb holding that Renly is the younger brother, and Galbart joining the proclamation (GOT110; Catelyn XI, where he sits at the council).',
     },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Jason Mallister’s news, Maege and Galbart sent through the Neck on Mallister longships to Howland Reed, Galbart’s warning and Robb’s answer that his father knew Howland Reed’s worth. The Ice and Fire Wiki’s Galbart Glover page: Robett taken near Duskendale, the exchange, and Galbart commanding the scouts and outriders. Robett opens on screen at 57, so he is Galbart’s brother. Episode 27 adapts the chapter.',
+    },
   },
   'robett-glover': {
     '57:54': {
@@ -4841,11 +5122,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Maege_Mormont`,
       note: 'Both media: with the host and among the lords who proclaim Robb (GOT110; Catelyn XI on A Wiki of Ice and Fire, chapter 71 there, where she prays with Robb and sits at the council).',
     },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Maege happy to see Catelyn; Catelyn V (site 189): Jason Mallister’s news of Balon, Maege and Galbart sent through the marshes of the Neck on Mallister longships to Howland Reed, the crannogmen to guide a small force to Moat Cailin from the north. The Ice and Fire Wiki’s Dacey Mormont page has Dacey on the march. Moat Cailin opens on screen at 38, so it is unnamed. Episode 27 adapts the chapter.',
+    },
   },
   'dacey-mormont': {
     '9:64': {
       source: `${SHOW}Maege_Mormont`,
       note: 'Books only: Maege’s eldest daughter and heir, in Robb’s personal guard (In the books section; relationship pin at 9/64). Jaime’s charge and capture are Catelyn X on A Wiki of Ice and Fire; her place in the guard there is unverified on the chapter text.',
+    },
+    '29:195': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Edwyn pushing Dacey away, Benfrey smashed with a flagon, the run for the door and Ryman’s axe in her stomach. The Ice and Fire Wiki’s Dacey Mormont page: on the march she tells Catelyn of the Mormont keep (Catelyn V), and she dances with the king. Episode 29 adapts the chapter, her death step.',
     },
   },
   'wendel-manderly': {
@@ -4856,6 +5145,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:56': {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_55`,
       note: 'Books only, Catelyn VIII: Lord Wyman, too fat to sit a horse, keeps White Harbor and sends Ser Wylis and Ser Wendel with fifteen hundred men, riding with Catelyn and Brynden to Moat Cailin.',
+    },
+    '29:195': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Ser Wendel felled by a quarrel through the mouth. The Ice and Fire Wiki’s Wendel Manderly page: his offer to marry a Frey girl as part of the amends, and his command of the baggage train to the Twins; their chapters were not checked. Episode 29 adapts the chapter, his death step.',
     },
   },
   'kovarro': {
@@ -5029,6 +5322,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:141': {
       source: `${SHOW}Talisa_Stark`,
       note: 'Talisa Stark page: Robb telling Catelyn of his love, the secret marriage before a septon, their lives pledged (GOT210).',
+    },
+    '21:175': {
+      source: `${SHOW}Talisa_Stark`,
+      note: 'Talisa Stark page (GOT301): at the abandoned Harrenhal she questions Robb’s harsh treatment of his mother and nurses Qyburn back to health. The episode synopsis has the prisoners slain and Qyburn the one survivor, a maester. Chapter 175, Qyburn’s book gate, orders it.',
+    },
+    '23:164': {
+      source: EPISODE_23,
+      note: 'At Riverrun, after the funeral: Talisa bandages Willem and Martyn, boys of 14 and 15; the question whether Robb turns into a wolf and eats his enemies, the answer about children and the full moon, the guard asked about the moon, and the reassurance. Catelyn III (164), Willem’s book gate, orders it.',
+    },
+    '25:164': {
+      source: EPISODE_25,
+      note: 'At Riverrun: Catelyn and Talisa warn Robb about the Karstarks; the execution; Robb admitting that Talisa was right; over the war map she suggests taking the fight to the Lannisters, then going back to the North against the Greyjoys; Robb’s reasons against both, and Casterly Rock, for which he needs House Frey. Catelyn III (164) orders it.',
+    },
+    '27:189': {
+      source: `${SHOW}Talisa_Stark`,
+      note: 'Talisa Stark page (GOT307): Brynden apologises for his language and she is used to it from wounded soldiers; after lovemaking she writes to her mother in Valyrian, teases Robb about the language, asks him to Volantis to meet her mother and her grandchild; the embrace. Catelyn V (189) orders it.',
+    },
+    '29:195': {
+      source: `${SHOW}Talisa_Stark`,
+      note: 'Talisa Stark page (GOT309): Walder inspects her and says Robb broke his pact for her body, then that he would have broken fifty vows; the bedding as proof of consummation, the unborn child proof enough, the name Eddard; the doors closed. The episode synopsis has Lothar stabbing her in the stomach and Robb holding her as she dies. Lothar opens on screen at 60, so he is one of Walder’s sons. Catelyn VII (195), her death step, orders it.',
     },
   },
   'amory-lorch': {
@@ -6046,6 +6359,118 @@ export const GAME_OF_THRONES_SOURCES = {
     '32:182': {
       source: KL_182,
       note: 'Tyrion V (site 182): A Wiki of Ice and Fire’s Ellaria Sand page (cached), citing Chapter 38: she accompanies Oberyn, who comes in Doran’s place; as a baseborn paramour her placement at the wedding worries Tyrion; Oberyn’s hint that they have never shared a beautiful blonde woman, “and Ellaria is curious”. Episode 32, her show gate, orders it.',
+    },
+  },
+  'jeyne-westerling': {
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: introduced with Sybell, Rolph, Raynald, Eleyna and Rollam, and called his lady wife; the Crag wound and the nursing, the night of the news about Bran and Rickon, the marriage the next morning out of honour; the family escaping the Lannisters’ revenge; Grey Wind kept away because Jeyne fears him. Episode 23, her ordering episode, orders it.',
+    },
+    '25:164': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: after the execution and Catelyn’s evening with her dying father, Jeyne comes that night for advice on comforting Robb; her mother’s posset to make her fertile; twins if the gods answer her prayers. Episode 25 adapts the chapter.',
+    },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Robb left Jeyne at Riverrun, only Raynald travels with them, Rolph sent to the Golden Tooth with a captive, and Robb’s plan to name Jon heir should he and Jeyne not have a child. Episode 27 adapts the chapter.',
+    },
+  },
+  'rolph-spicer': {
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Rolph with his sister Sybell and her children, the Westerlings fleeing the Lannisters’ revenge, Grey Wind kept away because Jeyne fears him and growling whenever Rolph is near, Catelyn convincing Robb to send him off on some errand. Episode 23 orders it.',
+    },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Robb sent Rolph to deliver Martyn Lannister to the Golden Tooth in an exchange, with Robett Glover put on a ship at Duskendale; Jeyne left at Riverrun, Raynald alone with the king. Martyn is the show’s record and Robett opens on screen at 57, so neither is named. Episode 27 adapts the chapter.',
+    },
+  },
+  'raynald-westerling': {
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: introduced with his mother Sybell, his uncle Rolph, Eleyna, Rollam and Jeyne; the family escaping the Lannisters’ revenge with Jeyne. Episode 23 orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Raynald bearing the banner beside Robb, Catelyn and Edmure; Ryman angry that Queen Jeyne is absent; Grey Wind refusing the gatehouse, Lothar’s offer, Raynald left with him. Catelyn V (189) has him the only Westerling on the march. Lothar opens on screen at 60, so he is one of Lord Walder’s sons. Episode 29 adapts the chapter, his role step.',
+    },
+  },
+  'willem-lannister': {
+    '23:164': {
+      source: EPISODE_23,
+      note: 'At Riverrun: Edmure’s captives Willem and Martyn, Robb’s answer that Tywin did not stop for his own son, Talisa bandaging the boys of 14 and 15, the wolf question. The Willem Lannister page (GOT303): captured by Edmure’s forces at the fords and kept as hostages, Willem looking on in silence while Martyn asks. Catelyn III (164), his book gate, orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'At Riverrun: Martyn and Willem, fifteen and fourteen, wake to the fighting; Karstark breaks in and a guard is killed; Willem asks if this is a rescue and is killed by the Karstark men; Martyn stabbed; the bodies laid before Robb, who says they were boys and that Jaime killed Karstark’s sons. Catelyn III (164), his death step, orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: the bodies of Willem and Tion laid before Robb, Karstark’s vengeance after Catelyn released Jaime, two guards killed, the Greatjon bringing Karstark and four of his men as prisoners. The Ice and Fire Wiki’s Willem Lannister page: captured in the Whispering Wood with his cousin Jaime and held at Riverrun. Episode 25 adapts the chapter.',
+    },
+  },
+  'martyn-lannister': {
+    '23:164': {
+      source: EPISODE_23,
+      note: 'At Riverrun: Talisa bandages the squires, boys of 14 and 15; one asks if Robb turns into a wolf and eats his enemies; not children, except at the full moon; the guard and the reassurance. The Martyn Lannister page (GOT303): captured at the fords, Talisa tending his wounded hand, his question about Robb turning into a wolf at night. Catelyn III (164) orders it.',
+    },
+    '25:164': {
+      source: EPISODE_25,
+      note: 'At Riverrun: the brothers wake to the shouting; Karstark fights his way in; Willem killed by the Karstark men; Martyn begs that he is just a squire and did nothing; Karstark stabs him in the belly with a dagger; the bodies before Robb, the men hanged and Karstark beheaded. Catelyn III (164), his death step, orders it.',
+    },
+  },
+  'lothar-frey': {
+    '60:179': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Lame Lothar and Walder Rivers at Riverrun, Lothar among the seven at the funeral boat as a gesture to House Frey, his news at dinner of Winterfell burned, Rodrik killed and the Bastard of Bolton rescuing the survivors, and his father’s terms. Episode 60, his show gate, orders it.',
+    },
+    '60:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Grey Wind refuses the gatehouse and howls; Lame Lothar says he must fear the water and offers the master of hounds; Robb leaves Raynald with him; Lord Walder’s veiled insults, the apology, bread and salt. The Ice and Fire Wiki’s Lothar Frey page: polite towards Robb and Catelyn. Episode 60, his show gate, orders it.',
+    },
+  },
+  'walder-rivers': {
+    '60:179': {
+      source: RIV_WALDER_RIVERS,
+      note: 'Books only: A Wiki of Ice and Fire’s Walder Rivers page (cached), citing Catelyn IV (site 179): he commands Lothar’s forty-strong escort, is quiet and curt at supper, tells Edmure he must accept her now or the offer is withdrawn, and Catelyn sees a harsh sour man intent on meat and mead. Catelyn IV, cached, has Robb dismissing Lothar and Bastard Walder. Episode 60, his show gate, orders it.',
+    },
+  },
+  'roslin-frey': {
+    '26:episode': {
+      source: `${SHOW}Roslin_Tully`,
+      note: 'Roslin Tully page (GOT306): the Frey envoys at Riverrun, Edmure to marry Roslin immediately, Walder having gone off long engagements; Edmure’s refusal and consent. The episode synopsis has the apology and Harrenhal among the demands, for the attack on Casterly Rock. The envoys open on screen at 60, so they are two of Walder’s sons. Catelyn IV (179), her book gate, orders it.',
+    },
+    '26:chapter': {
+      source: RIV_WALDER_RIVERS,
+      note: 'Books only: A Wiki of Ice and Fire’s Walder Rivers page (cached), citing Catelyn IV (site 179), quotes Lothar: Roslin is the youngest daughter by Lady Bethany Rosby, the sixth wife, with “a gentle nature and a gift for music”; Edmure asks to see her face first, and must accept now or lose the offer. Catelyn IV, cached, has the terms. Lothar opens on screen at 60, so he is her brother. Episode 26, her show gate, orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: after Robb’s apology Roslin is brought out, by far the most beautiful of Walder’s get; Catelyn asks for food, bread and salt. Episode 29 adapts the chapter.',
+    },
+    '29:episode': {
+      source: `${SHOW}Roslin_Tully`,
+      note: 'Roslin Tully page (GOT309): unveiled at the wedding to Edmure’s shock and relief, her glance at Robb, getting along well with Edmure until the bedding, carried off to the bridal chamber. The Edmure Tully page (GOT309) has him eyeing the daughters; the episode synopsis the doors closing after the bedding. Catelyn VII (195), her role step, orders it.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: the joyless wedding, the drums, Edmure doting on his soon to be wife, the Greatjon carrying the weeping Roslin to the bedding, and Catelyn understanding Roslin’s crying. Episode 29 adapts the chapter, her role step.',
+    },
+  },
+  'ryman-frey': {
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Ryman and three of his sons, Grey Wind’s leap throwing Petyr Pimple, Ryman angry at Jeyne’s absence, Catelyn’s apology, Black Walder’s warning, rooms at the Water Tower and the army across the bridge with the men of Lord Frey and Roose Bolton. Episode 29 adapts the chapter.',
+    },
+    '29:195': {
+      source: RIV_RYMAN,
+      note: 'Books only: A Wiki of Ice and Fire’s Ryman Frey page (cached), citing Catelyn VII (site 195): perspiring while drinking, confirming that Olyvar and Alesander are absent, staggering out, storming back armored with longaxe men, killing Dacey, and circling behind Catelyn with his son. Catelyn VII, cached, agrees on Dacey. Episode 29 adapts the chapter.',
+    },
+  },
+  'aegon-frey': {
+    '29:195': {
+      source: RIV_JINGLEBELL,
+      note: 'Books only: A Wiki of Ice and Fire’s Aegon Frey (son of Stevron) page (cached): present when Lord Walder receives Robb (Catelyn VI), the fool’s crown Catelyn takes as mockery, Robb praising Stevron, prancing and stealing food at the feast; seized by Catelyn, Walder’s answer, his throat cut after Robb is stabbed (Catelyn VII, site 195). Episode 29 adapts the chapter, his gate.',
     },
   },
 }

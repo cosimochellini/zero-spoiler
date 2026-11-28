@@ -970,6 +970,46 @@ export const season2Chronicles = {
         en: '[[robb-stark|Robb]] tells his mother, [[catelyn-stark|Catelyn]], that he loves Talisa and will not marry a Frey, despite her warnings about the oath he swore. That night, before a septon, Talisa and Robb are married in secret and pledge their lives to each other.',
       },
     ),
+    onScreen(
+      [21, 175],
+      { it: 'Una guaritrice a Harrenhal', en: 'A healer at Harrenhal' },
+      {
+        it: 'Talisa marcia su Harrenhal con il marito, [[robb-stark|Robb]], e trova il castello abbandonato e i prigionieri del Nord uccisi. L’unico sopravvissuto è un maestro, [[qyburn|Qyburn]], e Talisa lo cura finché non si rimette. Contesta a Robb la durezza con cui tratta la madre, [[catelyn-stark|Catelyn]], che lui tiene prigioniera da quando ha liberato [[jaime-lannister|Jaime]].',
+        en: 'Talisa marches on Harrenhal with her husband, [[robb-stark|Robb]], and finds the castle abandoned and its northern prisoners slain. The only survivor is a maester, [[qyburn|Qyburn]], and Talisa nurses him back to health. She questions Robb’s harsh treatment of his mother, [[catelyn-stark|Catelyn]], whom he has kept a prisoner since she freed [[jaime-lannister|Jaime]].',
+      },
+    ),
+    onScreen(
+      [23, 164],
+      { it: 'La luna piena', en: 'The full moon' },
+      {
+        it: 'A Delta delle Acque, dopo il funerale di [[hoster-tully|lord Hoster]], Talisa scende nelle celle a medicare le ferite di [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]], due scudieri di quattordici e quindici anni catturati ai guadi. Martyn le chiede se [[robb-stark|Robb]] si trasformi davvero in lupo e mangi la carne dei suoi nemici. Talisa risponde di sì, ma non quella dei bambini, tranne con la luna piena. Chiede alla guardia se stanotte la luna è piena, poi rassicura il ragazzo terrorizzato: è al sicuro.',
+        en: 'At Riverrun, after the funeral of [[hoster-tully|Lord Hoster]], Talisa goes down to the cells to dress the wounds of [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]], two squires of fourteen and fifteen taken at the fords. Martyn asks her whether [[robb-stark|Robb]] really turns into a wolf and eats the flesh of his enemies. Talisa says yes, but not children, except at the full moon. She asks the guard whether the moon is full tonight, then tells the terrified boy that he is safe.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Avevi ragione', en: 'You were right' },
+      {
+        it: 'Quando [[rickard-karstark|lord Karstark]] uccide i due scudieri, Talisa avverte [[robb-stark|Robb]], insieme a [[catelyn-stark|Catelyn]], che i Karstark se ne andranno se lui giustizia il loro signore. Robb lo decapita, e i Karstark tornano a casa con quasi metà dei suoi uomini. Più tardi Robb ammette con Talisa che lei aveva ragione. Sulla mappa di guerra lei gli propone di attaccare i Lannister, poi di tornare a nord a scacciare gli uomini di ferro. Robb le spiega perché nessuna delle due strade può funzionare, e decide invece di colpire Castel Granito, per cui ha di nuovo bisogno dei Frey.',
+        en: 'When [[rickard-karstark|Lord Karstark]] murders the two squires, Talisa warns [[robb-stark|Robb]], with [[catelyn-stark|Catelyn]], that the Karstarks will leave if he executes their lord. Robb beheads him, and the Karstarks march home with almost half his men. Later Robb admits to Talisa that she was right. Over his war map she suggests attacking the Lannisters, then going back north to drive out the ironborn. Robb explains why neither can work, and decides instead to strike at Casterly Rock, for which he needs the Freys again.',
+      },
+    ),
+    onScreen(
+      [27, 189],
+      { it: 'Una lettera per Volantis', en: 'A letter to Volantis' },
+      {
+        it: 'Sulla strada per le Torri Gemelle, sotto la pioggia, [[brynden-tully|Brynden]] si scusa per il suo linguaggio, e Talisa gli risponde che c’è abituata, dopo tanto tempo tra i soldati feriti. Nella tenda, dopo aver fatto l’amore con [[robb-stark|Robb]], scrive una lettera alla madre in valyriano e lo prende in giro per quanto poco conosce la lingua. Gli chiede di andare a Volantis con lei dopo la guerra, per conoscere sua madre, e per farle conoscere il nipote. Robb capisce che Talisa è incinta, e i due si abbracciano.',
+        en: 'On the rainy road to the Twins, [[brynden-tully|Brynden]] apologises for his language, and Talisa tells him she is used to it from her time among wounded soldiers. In their tent, after making love with [[robb-stark|Robb]], she writes a letter to her mother in Valyrian and teases him about how little of the language he knows. She asks him to come to Volantis with her after the war, to meet her mother, and to bring her grandchild. Robb realises that Talisa is pregnant, and they embrace.',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      { it: 'Eddard, se è un maschio', en: 'Eddard, if it is a boy' },
+      {
+        it: 'Alle Torri Gemelle lord [[walder-frey|Walder Frey]] squadra Talisa, dice che Robb ha infranto il suo voto per il suo corpo, poi che anche lui ne avrebbe infranti cinquanta per una donna così. Al banchetto dopo le nozze di [[edmure-tully|Edmure]], lei trova strana la cerimonia della messa a letto: il loro bambino è una prova sufficiente, dice a [[robb-stark|Robb]], e se è un maschio dovrebbero chiamarlo Eddard. Dopo la cerimonia le porte si chiudono. Uno dei figli di lord Walder pugnala Talisa più volte al ventre, uccidendo lei e il bambino che porta in grembo, e lei muore tra le braccia di Robb.',
+        en: 'At the Twins, Lord [[walder-frey|Walder Frey]] looks Talisa over and says that Robb broke his vow for her body, then that he would have broken fifty vows for a woman like her. At the feast after [[edmure-tully|Edmure]]’s wedding, she finds the bedding a strange custom: their child is proof enough, she tells [[robb-stark|Robb]], and if it is a boy they should call him Eddard. After the bedding the doors close. One of Lord Walder’s sons stabs Talisa again and again in the belly, killing her and her unborn child, and she dies in Robb’s arms.',
+      },
+    ),
   ],
   'amory-lorch': [
     onScreen(

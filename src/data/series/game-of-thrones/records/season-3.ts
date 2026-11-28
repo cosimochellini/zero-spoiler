@@ -363,6 +363,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Westerling', en: 'House Westerling' },
         },
       ],
+      chronicle: season3Chronicles['jeyne-westerling'],
     },
     'rolph-spicer': {
       relationships: season3Relationships['rolph-spicer'],
@@ -382,6 +383,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Spicer', en: 'House Spicer' },
         },
       ],
+      chronicle: season3Chronicles['rolph-spicer'],
     },
     'raynald-westerling': {
       relationships: season3Relationships['raynald-westerling'],
@@ -432,6 +434,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Westerling', en: 'House Westerling' },
         },
       ],
+      chronicle: season3Chronicles['raynald-westerling'],
     },
     'willem-lannister': {
       relationships: season3Relationships['willem-lannister'],
@@ -460,6 +463,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      chronicle: season3Chronicles['willem-lannister'],
     },
     'martyn-lannister': {
       relationships: season3Relationships['martyn-lannister'],
@@ -485,6 +489,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      chronicle: season3Chronicles['martyn-lannister'],
     },
     'lothar-frey': {
       relationships: season3Relationships['lothar-frey'],
@@ -508,6 +513,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['lothar-frey'],
     },
     'walder-rivers': {
       relationships: season3Relationships['walder-rivers'],
@@ -530,6 +536,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['walder-rivers'],
     },
     'roslin-frey': {
       relationships: season3Relationships['roslin-frey'],
@@ -562,6 +569,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['roslin-frey'],
     },
     'ryman-frey': {
       relationships: season3Relationships['ryman-frey'],
@@ -588,6 +596,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['ryman-frey'],
     },
     'aegon-frey': {
       relationships: season3Relationships['aegon-frey'],
@@ -612,6 +621,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['aegon-frey'],
     },
     // #1638: the Wall and beyond.
     'mance-rayder': {

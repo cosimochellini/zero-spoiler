@@ -46,11 +46,24 @@
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_55",
       "https://gameofthrones.fandom.com/it/wiki/Polliver",
       "https://gameofthrones.fandom.com/it/wiki/Willem_Lannister",
-      "https://gameofthrones.fandom.com/it/wiki/Ponte_Amaro"
+      "https://gameofthrones.fandom.com/it/wiki/Ponte_Amaro",
+      "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_2",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
+      "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
+      "https://gameofthrones.fandom.com/wiki/Edmure_Tully",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
+      "https://gameofthrones.fandom.com/wiki/The_Bear_and_the_Maiden_Fair_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
     ],
     "unverified": [
       "Italian name: it.wikipedia's page heads 'Catelyn Stark, nata Tully'; the dub form 'Catelyn Stark' is assumed.",
-      "Stages (#1285): dies at the Red Wedding in episode 29 (Fandom DeathEp) and in Catelyn VII, ASOS chapter 51 (site 195; read on AWOIAF by the audit verifier); back as Lady Stoneheart in the books alone, ASOS epilogue (site 225, the book table's last ASOS chapter), ordered at episode 30 (owner, 2026-11-15). The epilogue pin is not checked on AWOIAF here. Episodes not viewed; AWOIAF could not be read in this session (#1285)."
+      "Stages (#1285): dies at the Red Wedding in episode 29 (Fandom DeathEp) and in Catelyn VII, ASOS chapter 51 (site 195; read on AWOIAF by the audit verifier); back as Lady Stoneheart in the books alone, ASOS epilogue (site 225, the book table's last ASOS chapter), ordered at episode 30 (owner, 2026-11-15). The epilogue pin is not checked on AWOIAF here. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): Italian forms assumed, not checked against the dub or the Mondadori edition: “ruota di preghiera” (prayer wheel), “Le piogge di Castamere”, “diritto dell’ospite” (guest right) and “pane e sale”."
     ]
   },
   "robb-stark": {
@@ -69,10 +82,25 @@
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_22",
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39",
       "https://gameofthrones.fandom.com/wiki/The_Old_Gods_and_the_New",
-      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_55"
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_55",
+      "https://gameofthrones.fandom.com/wiki/Valar_Dohaeris",
+      "https://gameofthrones.fandom.com/wiki/Dark_Wings,_Dark_Words",
+      "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
+      "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
+      "https://gameofthrones.fandom.com/wiki/The_Climb",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
+      "https://gameofthrones.fandom.com/wiki/The_Bear_and_the_Maiden_Fair_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
+      "https://gameofthrones.fandom.com/wiki/Mhysa"
     ],
     "unverified": [
-      "Stages (#1285): the crown is the books' alone (Fandom \"Crown\": the show's Robb chooses not to wear one), pinned at Catelyn I of A Clash of Kings (site 81), the chapter that first describes it (A Wiki of Ice and Fire, Robb Stark), and ordered at episode 10. Dies at the Red Wedding in episode 29 (Fandom DeathEp) and in Catelyn VII (site 195; read on AWOIAF by the audit verifier). Episodes not viewed; AWOIAF was read only for the crown's chapter (#1285)."
+      "Stages (#1285): the crown is the books' alone (Fandom \"Crown\": the show's Robb chooses not to wear one), pinned at Catelyn I of A Clash of Kings (site 81), the chapter that first describes it (A Wiki of Ice and Fire, Robb Stark), and ordered at episode 10. Dies at the Red Wedding in episode 29 (Fandom DeathEp) and in Catelyn VII (site 195; read on AWOIAF by the audit verifier). Episodes not viewed; AWOIAF was read only for the crown's chapter (#1285).",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): Italian forms assumed, not checked against the dub or the Mondadori edition: “Duskendale” (kept as in English), “Le piogge di Castamere”, “pane e sale”, “Protettore del Nord” and “il re del Nord” in the chant."
     ]
   },
   "sansa-stark": {
@@ -296,13 +324,16 @@
       "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming",
       "https://gameofthrones.fandom.com/wiki/The_Pointy_End",
       "https://it.wikipedia.org/wiki/Casa_Stark#Robb_Stark",
-      "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)"
+      "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49"
     ],
     "unverified": [
       "Chapter gate 11 (Jon II): AWOIAF lists him as appearing; whether he is named in that chapter is not confirmed. Named but absent in Bran II (site 9); certainly named and present in Bran IV (site 25).",
       "Italian 'Vento Grigio' comes from the books section of Casa Stark; the dub form is not confirmed.",
       "Show gate moved to episode 8, the first synopsis that names the wolf; an earlier spoken name on screen is not viewed",
-      "Stage (#1285): killed at the Red Wedding in episode 29 (Fandom DeathEp); the book first tells it in ASOS chapter 54 (site 198), per the audit verifier's reading of AWOIAF's Grey Wind page; the chapter itself is not checked. Episodes not viewed; AWOIAF could not be read in this session (#1285)."
+      "Stage (#1285): killed at the Red Wedding in episode 29 (Fandom DeathEp); the book first tells it in ASOS chapter 54 (site 198), per the audit verifier's reading of AWOIAF's Grey Wind page; the chapter itself is not checked. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "lady-direwolf": {
@@ -1083,13 +1114,15 @@
       "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)",
       "https://gameofthrones.fandom.com/wiki/Mhysa",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49"
     ],
     "unverified": [
       "Allegiance (#1286): the Red Wedding shows his pact with Tywin, in “The Rains of Castamere” (episode 29) and in Catelyn VII of A Storm of Swords (site chapter 195); book chapter not checked on A Wiki of Ice and Fire (no access from this session); episode not viewed.",
       "Death (#1286): Arya kills him in “The Winds of Winter” (episode 60, Fandom DeathEp, ref GOT610); the books leave him alive, so the stage and the status are the show’s alone, ordered at chapter 344; episode not viewed.",
       "Stage 3 (#1635): \"House Frey, allied with House Lannister\" at 29 / 195, the Red Wedding he hosts (\"The Rains of Castamere\"; Catelyn VII, A Storm of Swords 51, on A Wiki of Ice and Fire), the pact the drawing's allegiance stage already marks there (#1286).",
-      "Stage 3 (#1635), show only: \"Lord of the Crossing and of Riverrun\" at 30, from his line \"I'm lord of Riverrun!\" in \"Mhysa\" (quoted on his page). The books grant Riverrun to Ser Emmon Frey in Tyrion VI (A Storm of Swords 53, site 197), which only orders the step. Episodes not viewed."
+      "Stage 3 (#1635), show only: \"Lord of the Crossing and of Riverrun\" at 30, from his line \"I'm lord of Riverrun!\" in \"Mhysa\" (quoted on his page). The books grant Riverrun to Ser Emmon Frey in Tyrion VI (A Storm of Swords 53, site 197), which only orders the step. Episodes not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "ros": {
@@ -2427,11 +2460,15 @@
       "https://gameofthrones.fandom.com/wiki/Fire_and_Blood",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/it/wiki/Greatjon_Umber",
-      "https://gameofthrones.fandom.com/wiki/Oathbreaker"
+      "https://gameofthrones.fandom.com/wiki/Oathbreaker",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
     ],
     "unverified": [
       "Italian: it.wikipedia's TV cast list says \"Greatjon Umber\"; the Italian Fandom wiki calls him \"Grande Jon\". Kept the it.wikipedia form per the rule.",
-      "Death (#1288): Smalljon says he is dead in Oathbreaker (episode 53, Fandom ref GOT603), show only; the books leave him a prisoner of the Freys, so chapter 344 orders it. Episode not viewed."
+      "Death (#1288): Smalljon says he is dead in Oathbreaker (episode 53, Fandom ref GOT603), show only; the books leave him a prisoner of the Freys, so chapter 344 orders it. Episode not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): his singing “The Bear and the Maiden Fair” at the feast rests on A Wiki of Ice and Fire’s cached Aegon Frey page."
     ]
   },
   "smalljon-umber": {
@@ -2442,12 +2479,14 @@
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/it/wiki/Jon_Umber_(il_Piccolo)",
       "https://gameofthrones.fandom.com/wiki/Battle_of_the_Bastards",
-      "https://iceandfire.fandom.com/wiki/Red_Wedding"
+      "https://iceandfire.fandom.com/wiki/Red_Wedding",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
     ],
     "unverified": [
       "factsAtGate: the two media share almost nothing at the gate (book: Robb's guard in 298 AC; show: lord of Last Hearth in S6). Keep facts minimal.",
       "Italian Fandom calls him \"Jon Umber il Piccolo\"; it.wikipedia's cast list \"Smalljon Umber\".",
-      "Death (#1288): Tormund kills him in Battle of the Bastards (episode 59, Fandom DeathEp), and the Boltons' men at the Red Wedding in Catelyn VII, A Storm of Swords 51 (site 195, Bookref on the Game of Thrones Wiki's Red Wedding page). Chapter not read on A Wiki of Ice and Fire; episode not viewed. To check: https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51."
+      "Death (#1288): Tormund kills him in Battle of the Bastards (episode 59, Fandom DeathEp), and the Boltons' men at the Red Wedding in Catelyn VII, A Storm of Swords 51 (site 195, Bookref on the Game of Thrones Wiki's Red Wedding page). Chapter not read on A Wiki of Ice and Fire; episode not viewed. To check: https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "rickard-karstark": {
@@ -2463,12 +2502,15 @@
       "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire",
       "https://iceandfire.fandom.com/wiki/Rickard_Karstark",
       "https://gameofthrones.fandom.com/wiki/A_Man_Without_Honor",
-      "https://gameofthrones.fandom.com/wiki/Karhold"
+      "https://gameofthrones.fandom.com/wiki/Karhold",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20"
     ],
     "unverified": [
       "Show: his S1 figure (Steven Blount, Fire and Blood) is identified only through the actor's CV; Fandom says he is first named on screen in A Man Without Honor.",
       "Death (#1288, #1238): beheaded by Robb in Kissed by Fire (episode 25, Fandom DeathEp) and in Catelyn III, A Storm of Swords 20 (site 164). The Ice and Fire Wiki tells the beheading with no chapter; Tower of the Hand's chapter guide, not an allowed source, puts it in Catelyn III. Chapter not read on A Wiki of Ice and Fire; episode not viewed. To check: https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20.",
-      "Texts reworded (#1630): his summary, role, log and season-1 story no longer name Karhold, which the show first names in \"Kissed by Fire\" (episode 25; the Game of Thrones Wiki's Karhold page cites GOT305). His role is now \"Head of House Karstark\"."
+      "Texts reworded (#1630): his summary, role, log and season-1 story no longer name Karhold, which the show first names in \"Kissed by Fire\" (episode 25; the Game of Thrones Wiki's Karhold page cites GOT305). His role is now \"Head of House Karstark\".",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "roose-bolton": {
@@ -2519,11 +2561,14 @@
       "https://gameofthrones.fandom.com/wiki/The_Pointy_End",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/it/wiki/Galbart_Glover",
-      "https://gameofthrones.fandom.com/wiki/The_Broken_Man"
+      "https://gameofthrones.fandom.com/wiki/The_Broken_Man",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45"
     ],
     "unverified": [
       "Show: uncredited-style bit part; whether his name is said on screen in ep 8 is not confirmed (no later S1 number is better documented).",
-      "Presumed dead (#1288, owner): Robett speaks of him in the past tense in The Broken Man (episode 57), never saying he is dead; show only, chapter 344 orders it. Episode not viewed."
+      "Presumed dead (#1288, owner): Robett speaks of him in the past tense in The Broken Man (episode 57), never saying he is dead; show only, chapter 344 orders it. Episode not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): his command of the scouts and his brother’s capture near Duskendale rest on the Ice and Fire Wiki’s Galbart Glover page; Italian “Duskendale” is kept as in English, not checked against the Mondadori edition."
     ]
   },
   "robett-glover": {
@@ -2547,11 +2592,13 @@
       "https://gameofthrones.fandom.com/wiki/Maege_Mormont",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/it/wiki/Maege_Mormont",
-      "https://gameofthrones.fandom.com/wiki/The_Broken_Man"
+      "https://gameofthrones.fandom.com/wiki/The_Broken_Man",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45"
     ],
     "unverified": [
       "Show: no episode synopsis names her; whether her name is spoken on screen in ep 8 is not confirmed.",
-      "Death (#1288): Lyanna says she died fighting for Robb in The Broken Man (episode 57, Fandom ref GOT607); show only, the books never tell it, so chapter 344 orders it. Episode not viewed."
+      "Death (#1288): Lyanna says she died fighting for Robb in The Broken Man (episode 57, Fandom ref GOT607); show only, the books never tell it, so chapter 344 orders it. Episode not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "dacey-mormont": {
@@ -2561,10 +2608,13 @@
       "https://gameofthrones.fandom.com/wiki/Dacey_Mormont",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://iceandfire.fandom.com/wiki/Dacey_Mormont",
-      "https://iceandfire.fandom.com/wiki/Red_Wedding"
+      "https://iceandfire.fandom.com/wiki/Red_Wedding",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
     ],
     "unverified": [
-      "Death (#1288, #1238): Ryman Frey kills her at the Red Wedding in Catelyn VII, A Storm of Swords 51 (site 195): the Ice and Fire Wiki cites ASOS 51 for it. Chapter not read on A Wiki of Ice and Fire. To check: https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51."
+      "Death (#1288, #1238): Ryman Frey kills her at the Red Wedding in Catelyn VII, A Storm of Swords 51 (site 195): the Ice and Fire Wiki cites ASOS 51 for it. Chapter not read on A Wiki of Ice and Fire. To check: https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): her talk with Catelyn about Bear Island on the march rests on the Ice and Fire Wiki’s Dacey Mormont page, citing Catelyn V (site 189)."
     ]
   },
   "wendel-manderly": {
@@ -2583,7 +2633,9 @@
     ],
     "unverified": [
       "Book only (#1628): the Game of Thrones Wiki never has his name said or captioned. \"The Rains of Castamere\" (episode 29, his only appearance) names him in narration and the cast list alone, and in \"The Winds of Winter\" (episode 60) Lyanna Mormont speaks to Lord Wyman of his son, unnamed. Episode 29 orders the record. Owner check: restore the show gate 29 if the episode says the name on screen. it.wikipedia mentions him only inside the Wyman Manderly section.",
-      "Death (#1288, #1628): a quarrel through the mouth at the Red Wedding, in Catelyn VII, A Storm of Swords 51 (site 195), read on A Wiki of Ice and Fire's chapter page; the show kills him in episode 29 (Fandom DeathEp), which only orders the books' entry now that the record is the books'. Episode not viewed."
+      "Death (#1288, #1628): a quarrel through the mouth at the Red Wedding, in Catelyn VII, A Storm of Swords 51 (site 195), read on A Wiki of Ice and Fire's chapter page; the show kills him in episode 29 (Fandom DeathEp), which only orders the books' entry now that the record is the books'. Episode not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): his offer to marry a Frey girl and his command of the baggage train rest on the Ice and Fire Wiki’s Wendel Manderly page; the chapters that tell them were not checked."
     ]
   },
   "marillion": {
@@ -3005,10 +3057,12 @@
       "https://awoiaf.westeros.org/index.php/Jason_Mallister",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_28",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_29",
-      "https://gameofthrones.fandom.com/wiki/Jason_Mallister"
+      "https://gameofthrones.fandom.com/wiki/Jason_Mallister",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45"
     ],
     "unverified": [
-      "Book: he passes by in Catelyn V; Sansa II (30) is the first full scene if the owner wants one."
+      "Book: he passes by in Catelyn V; Sansa II (30) is the first full scene if the owner wants one.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "masha-heddle": {
@@ -3106,13 +3160,18 @@
       "https://gameofthrones.fandom.com/wiki/The_Climb",
       "https://gameofthrones.fandom.com/wiki/Mhysa",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_2",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
     ],
     "unverified": [
       "Book: mentioned in many earlier chapters (including his capture by Jaime), all before his gate, so no step.",
       "Owner check, show gate 23 (#1628): \"Walk of Punishment\" names him in its synopsis (the funeral arrows, Robb's council), but no quoted line there or in \"Kissed by Fire\" says his name; the Blackfish calls him \"nephew\" by proxy. Lower or raise the gate if the episode does not say it. Episode not viewed.",
       "Stage 3 (#1635): Lord of Riverrun at 26 / 179. Books: Lord Hoster dies and Edmure is lord at the funeral, Catelyn IV (A Storm of Swords 35). Show: Hoster is dead when Edmure's record opens at 23, so the step takes \"The Climb\" (26), where Edmure calls himself Lord Walder's liege lord (quoted on his page). Owner check: \"Dark Wings, Dark Words\" (22) has Robb call him lord of Riverrun, synopsis only.",
-      "Stage 3 (#1635): captured at 30 / 197. Lord Walder says Edmure \"spent his wedding night in a dungeon\" in \"Mhysa\" (quoted on his page); Lord Tywin tells Tyrion that Lord Frey keeps him hostage in Tyrion VI (A Storm of Swords 53, site 197, A Wiki of Ice and Fire), past the stage, the books' own later threshold (#852). His marriage to Roslin Frey (29 / 195) changes no field. Episodes not viewed."
+      "Stage 3 (#1635): captured at 30 / 197. Lord Walder says Edmure \"spent his wedding night in a dungeon\" in \"Mhysa\" (quoted on his page); Lord Tywin tells Tyrion that Lord Frey keeps him hostage in Tyrion VI (A Storm of Swords 53, site 197, A Wiki of Ice and Fire), past the stage, the books' own later threshold (#852). His marriage to Roslin Frey (29 / 195) changes no field. Episodes not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "hoster-tully": {
@@ -3123,12 +3182,14 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
       "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
       "https://gameofthrones.fandom.com/wiki/Baelor",
-      "https://gameofthrones.fandom.com/wiki/Mhysa"
+      "https://gameofthrones.fandom.com/wiki/Mhysa",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_2"
     ],
     "unverified": [
       "Media differ at the gate: alive and ailing in the book, already dead in the show; factsAtGate avoids both.",
       "Book death (#1242): Catelyn IV of A Storm of Swords (site chapter 179), the book's alone; the show's death is his status at his threshold.",
-      "Show gate 23 (#1628): his body at his funeral. Walder Frey has named him \"the fine Lord Tully\" in \"Baelor\" (episode 9), and at the funeral the Blackfish says \"Your father was a stubborn old ox\"; the first quote with \"Hoster\" is Walder's in \"Mhysa\" (episode 30). Owner check if \"Lord Tully\" does not count as his naming. Episodes not viewed."
+      "Show gate 23 (#1628): his body at his funeral. Walder Frey has named him \"the fine Lord Tully\" in \"Baelor\" (episode 9), and at the funeral the Blackfish says \"Your father was a stubborn old ox\"; the first quote with \"Hoster\" is Walder's in \"Mhysa\" (episode 30). Owner check if \"Lord Tully\" does not count as his naming. Episodes not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "brynden-tully": {
@@ -3139,13 +3200,19 @@
       "https://gameofthrones.fandom.com/wiki/Brynden_Tully",
       "https://gameofthrones.fandom.com/wiki/No_One",
       "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
-      "https://gameofthrones.fandom.com/wiki/Hoster_Tully"
+      "https://gameofthrones.fandom.com/wiki/Hoster_Tully",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
+      "https://iceandfire.fandom.com/wiki/Brynden_Tully"
     ],
     "unverified": [
       "Book gate is in the Vale storyline (Catelyn VI); check against the north-vale roster to avoid a duplicate record.",
       "Italian nickname: 'il Pesce Nero'.",
       "Death (#1290): dies fighting at Riverrun in episode 58 (Fandom DeathEp \"No One\"), the show's alone; the book's Blackfish escapes. Chapter 264 (A Feast for Crows 38, the siege, the verifier's value) only orders it; the wiki's adaptation list for \"No One\" puts Riverrun's surrender at A Feast for Crows 44 (site 270). Not checked on A Wiki of Ice and Fire.",
-      "Show gate 23 (#1628): he tells Catelyn her father \"asked me to stop calling myself Blackfish\" (Hoster Tully page, Quotes, \"Walk of Punishment\"). Episode not viewed."
+      "Show gate 23 (#1628): he tells Catelyn her father \"asked me to stop calling myself Blackfish\" (Hoster Tully page, Quotes, \"Walk of Punishment\"). Episode not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): his staying behind to hold Riverrun rests on the Ice and Fire Wiki’s Brynden Tully and Galbart Glover pages; it is pinned at Catelyn V (site 189), the first chapter of the march, unverified on the chapter text."
     ]
   },
   "hot-pie": {
@@ -3951,14 +4018,17 @@
       "https://gameofthrones.fandom.com/wiki/The_Old_Gods_and_the_New",
       "https://gameofthrones.fandom.com/wiki/Valar_Morghulis",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Talisa_Maegyr",
-      "https://gameofthrones.fandom.com/wiki/Robb_Stark"
+      "https://gameofthrones.fandom.com/wiki/Robb_Stark",
+      "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire"
     ],
     "unverified": [
       "Show gate 16: her page names her family, Maegyr, in \"The Old Gods and the New\" (episode 16), and the record, filed under the full name and its id, opens there (review round 1 of #1512). Owner check: \"Garden of Bones\" (episode 14) has her introduce herself as Talisa of Volantis; if a record named only Talisa should open at 14, it needs a new id. Episode not viewed.",
       "Marriage: she and Robb marry before a septon in \"Valar Morghulis\" (episode 20). Books: no such character; Robb's bride in the books is Jeyne Westerling, past the stage.",
       "Italian: Talisa Maegyr (Italian Wikipedia, Personaggi, \"Talisa Maegyr\").",
       "Drawing (#1472): the saw she takes a wounded soldier's leg off with after Oxcross, \"Garden of Bones\" (episode 14, Talisa Stark page), and a roll of bandage. The saw's shape is drawn by eye; episode not viewed.",
-      "Death (#1472, #1238), show only: killed at the Red Wedding, \"The Rains of Castamere\" (episode 29); filed `deceased` 29 / 195 with the drawing's stage, the saw dropped and the bandage run out. Chapter 195, the books' wedding, only orders it. Not viewed."
+      "Death (#1472, #1238), show only: killed at the Red Wedding, \"The Rains of Castamere\" (episode 29); filed `deceased` 29 / 195 with the drawing's stage, the saw dropped and the bandage run out. Chapter 195, the books' wedding, only orders it. Not viewed.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "amory-lorch": {
@@ -5774,14 +5844,17 @@
       "https://gameofthrones.fandom.com/wiki/Talisa_Stark",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
       "https://it.wikipedia.org/wiki/Casa_Stark#Jeyne_Westerling",
-      "https://iceandfire.fandom.com/wiki/House_Westerling"
+      "https://iceandfire.fandom.com/wiki/House_Westerling",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45"
     ],
     "unverified": [
       "Book gate 158: A Wiki of Ice and Fire's Catelyn II page (A Storm of Swords 14) has Robb introduce her to his mother and call her his lady wife; the line itself was not seen. A Clash of Kings tells only that Robb took the Crag. Neither the episodes nor the books were viewed.",
       "Show: no such character; the Game of Thrones Wiki's Jeyne Westerling is Maegor's queen, and Robb's bride is Talisa (episode 23 only orders her).",
       "Italian: Jeyne Westerling (Italian Wikipedia, Casa Stark); the Mondadori form was not checked.",
       "Drawing (#1643): no page read gives her an object of her own (the Ice and Fire Wiki: chestnut curls, a heart-shaped face, a slim figure), so the arms of House Westerling stand in: six seashells on sand (Ice and Fire Wiki, House Westerling), set three, two and one on a standard hung from its crossbar. The setting of the shells, the banner's shape and the shells themselves are drawn by eye.",
-      "Stages (#1643), none: she lives, and her mother's secret, the posset meant to keep her from conceiving (A Feast for Crows, Jaime VII), is Lady Sybell's, not hers. Owner check: whether it counts as a reveal for her."
+      "Stages (#1643), none: she lives, and her mother's secret, the posset meant to keep her from conceiving (A Feast for Crows, Jaime VII), is Lady Sybell's, not hers. Owner check: whether it counts as a reveal for her.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "rolph-spicer": {
@@ -5800,7 +5873,9 @@
       "Show: no such character (episode 23 only orders him).",
       "Italian: kept as Rolph Spicer; Italian Wikipedia has no entry for him.",
       "Drawing (#1643): the arms of House Spicer, three black pepperpots on a saffron bend across a field of green and silver stripes (Ice and Fire Wiki, House Spicer), on a shield rounded at its foot. No page gives him an object of his own. The stripes are drawn as pales, and the pots, the bend's width and the shield's shape are drawn by eye.",
-      "Allegiance stage (#1643), 270, the books' alone: Jaime confirms to Lady Sybell that her brother has been named Lord of Castamere and calls her a scheming turncloak, so the Spicers' part in the Red Wedding is told, in Jaime VII of A Feast for Crows (A Wiki of Ice and Fire, A Feast for Crows-Chapter 44, site 270). Episode 58, where the show's Jaime takes Riverrun, only orders it. Owner check: Jaime IX of A Storm of Swords (Chapter 72, site 216) already has the small council grant him Castamere and raise him to lord beside the Westerlings' pardon; the stage takes 270, where the scheme is told outright, the safe later pin. The Lannister lion is drawn as Kevan Lannister's."
+      "Allegiance stage (#1643), 270, the books' alone: Jaime confirms to Lady Sybell that her brother has been named Lord of Castamere and calls her a scheming turncloak, so the Spicers' part in the Red Wedding is told, in Jaime VII of A Feast for Crows (A Wiki of Ice and Fire, A Feast for Crows-Chapter 44, site 270). Episode 58, where the show's Jaime takes Riverrun, only orders it. Owner check: Jaime IX of A Storm of Swords (Chapter 72, site 216) already has the small council grant him Castamere and raise him to lord beside the Westerlings' pardon; the stage takes 270, where the scheme is told outright, the safe later pin. The Lannister lion is drawn as Kevan Lannister's.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): Italian “Duskendale” is kept as in English, not checked against the Mondadori edition."
     ]
   },
   "raynald-westerling": {
@@ -5818,7 +5893,8 @@
       "Show: no such character (episode 23 only orders him).",
       "Italian: kept as Raynald Westerling; Italian Wikipedia has no entry for him.",
       "Drawing (#1643): no page read gives him an object of his own (the Ice and Fire Wiki: young and lean, a bushy moustache), so the six seashells of House Westerling stand in, on a heater shield. Robb's banner, which he bears to the Twins at 193, is a weapon held beside the object and keeps the drawing. Drawn by eye.",
-      "Status and stage (#1643), presumed dead at 270, the books' alone: in Jaime VII of A Feast for Crows (Chapter 44, site 270) Edwyn Frey tells Jaime that he loosed Grey Wind on the Freys at the Twins and was shot full of quarrels before he went into the river, and his body was never found (A Wiki of Ice and Fire, A Feast for Crows-Chapter 44 and Walder Rivers; Ice and Fire Wiki, Raynald Westerling: \"supposedly\" dead). The shield lies flat, nothing of how. Episode 58 only orders it."
+      "Status and stage (#1643), presumed dead at 270, the books' alone: in Jaime VII of A Feast for Crows (Chapter 44, site 270) Edwyn Frey tells Jaime that he loosed Grey Wind on the Freys at the Twins and was shot full of quarrels before he went into the river, and his body was never found (A Wiki of Ice and Fire, A Feast for Crows-Chapter 44 and Walder Rivers; Ice and Fire Wiki, Raynald Westerling: \"supposedly\" dead). The shield lies flat, nothing of how. Episode 58 only orders it.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "willem-lannister": {
@@ -5837,7 +5913,8 @@
       "Log and summary (review round 1 of #1675): both say only that he was taken prisoner and brought to Riverrun, true at the show gate (a living hostage) and at the book gate (his body), in the past tense.",
       "Drawing (#1643): no page read gives him an object of his own; the show has the two boys held in a cell at Riverrun (Game of Thrones Wiki, Willem Lannister). The lion of House Lannister stands in, on a squire's round shield, drawn as Kevan Lannister's lion. Drawn by eye.",
       "Death stage (#1643), 25, the show's: killed in his cell in \"Kissed by Fire\" (episode 25). The books' record opens on his body at 164, as the Tickler's show record opens dead (#1546), so the first drawing serves both media and the stage is the show's; chapter 164 only orders it. The shield lies flat, nothing of how. Episode not viewed.",
-      "Drawing (#1667): the lion on the roundel is drawn for its size, its mane one scalloped mass and its tail raised, because Kevan's lion scaled down read as a goat. His death stage reuses it. Drawn by eye."
+      "Drawing (#1667): the lion on the roundel is drawn for its size, its mane one scalloped mass and its tail raised, because Kevan's lion scaled down read as a goat. His death stage reuses it. Drawn by eye.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "martyn-lannister": {
@@ -5854,7 +5931,8 @@
       "Italian: Martyn Lannister (Italian Wikipedia, Casa Lannister).",
       "Drawing (#1643): no page read gives him an object of his own; Talisa tends his wounded hand in \"Walk of Punishment\" (episode 23), but the bandage is hers. The lion of House Lannister stands in, on a swallow-tailed pennon flying from a lance, drawn as Kevan Lannister's lion. Drawn by eye.",
       "Death stage (#1643), 25: killed with Willem in \"Kissed by Fire\" (episode 25). The record is the show's alone. The lance and the pennon lie on the ground, nothing of how. Episode not viewed.",
-      "Drawing (#1667): the pennon's lion is the same small lion as Willem's, drawn for its size. Drawn by eye."
+      "Drawing (#1667): the pennon's lion is the same small lion as Willem's, drawn for its size. Drawn by eye.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "lothar-frey": {
@@ -5874,7 +5952,9 @@
       "Book gate 179: A Wiki of Ice and Fire's Catelyn IV page (A Storm of Swords 35) has him and Walder Rivers come to Riverrun with Lord Walder's terms; Robb has him help launch Lord Hoster's funeral boat. The naming line itself was not seen. Neither the episodes nor the books were viewed.",
       "Italian: Lothar Frey (Italian Wikipedia, the TV cast list).",
       "Drawing (#1643): no page read gives him an object of his own in either medium. The show's Lothar brings the terms and stabs Talisa with a knife from his sleeve (episode 29), which is part of the Red Wedding and stays out of the first drawing; the book's Lame Lothar is the Twins' steward with a twisted leg. The banner of House Frey, the twin towers and the bridge, stands in, flying from its staff, drawn with Stevron Frey's towers. Drawn by eye.",
-      "Death stage (#1643), 60, the show's alone: Arya kills him in \"The Winds of Winter\" (episode 60), the episode that names him, so the stage sits at his show gate (the show-only exception at the threshold, #1683) and a show reader meets it first. The books leave him alive; chapter 344 only orders it. The banner lies fallen, nothing of how he dies. Owner check: no stage for his part in the Red Wedding; his affiliation is House Frey throughout, and the Lannister pact is Lord Walder's step and drawing."
+      "Death stage (#1643), 60, the show's alone: Arya kills him in \"The Winds of Winter\" (episode 60), the episode that names him, so the stage sits at his show gate (the show-only exception at the threshold, #1683) and a show reader meets it first. The books leave him alive; chapter 344 only orders it. The banner lies fallen, nothing of how he dies. Owner check: no stage for his part in the Red Wedding; his affiliation is House Frey throughout, and the Lannister pact is Lord Walder's step and drawing.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
+      "Chronicles (#1661): his courtesy to Robb and Catelyn rests on the Ice and Fire Wiki’s Lothar Frey page."
     ]
   },
   "walder-rivers": {
@@ -5895,7 +5975,8 @@
       "Book gate 179: Catelyn IV (A Storm of Swords 35) on A Wiki of Ice and Fire; the naming line itself was not seen. Neither the episodes nor the books were viewed.",
       "Italian: Walder Rivers (Italian Wikipedia, the TV cast list and the section \"Walder Frey il Nero\"); the dub's \"Walder il Nero\" is not used, since the record's name is the one both media share.",
       "Drawing (#1643): his own shield, the arms of House Frey with the colours reversed, a silver-grey castle on blue, beneath a red bend sinister (A Wiki of Ice and Fire, Walder Rivers, through Firecrawl; the description is cited to A Feast for Crows). The show gives Black Walder no arms, so the books are the reference. The bend is the accent in the record's violet tint, not red. Drawn by eye.",
-      "Death stage (#1643), 60, the show's alone: Arya kills him with Lothar in \"The Winds of Winter\" (episode 60), the episode that names him, so the stage sits at his show gate (#1683). The books leave him alive; chapter 344 only orders it. The shield lies flat, nothing of how. Owner check: no stage for his part in the Red Wedding (he cuts Catelyn's throat in the show and leads the attack on the camps in the books), as Lothar's."
+      "Death stage (#1643), 60, the show's alone: Arya kills him with Lothar in \"The Winds of Winter\" (episode 60), the episode that names him, so the stage sits at his show gate (#1683). The books leave him alive; chapter 344 only orders it. The shield lies flat, nothing of how. Owner check: no stage for his part in the Red Wedding (he cuts Catelyn's throat in the show and leads the attack on the camps in the books), as Lothar's.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "roslin-frey": {
@@ -5906,7 +5987,9 @@
       "https://iceandfire.fandom.com/wiki/Roslin_Tully",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49",
-      "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Roslin_Frey"
+      "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Roslin_Frey",
+      "https://awoiaf.westeros.org/index.php/Walder_Rivers",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
     ],
     "unverified": [
       "Show gate 26 (review round 1 of #1675): Lothar brings Lord Walder's terms in \"The Climb\", \"Our father requires Lord Edmure to wed one of his daughters. Roslin.\" (quoted on his Game of Thrones Wiki page). She is first seen in \"The Rains of Castamere\" (episode 29). Episodes not viewed.",
@@ -5914,7 +5997,8 @@
       "Name: both wikis title her Roslin Tully, her married name; the record keeps Roslin Frey, her name until her wedding at the gate.",
       "Italian: Roslin Frey (Italian Wikipedia, Personaggi).",
       "Drawing (#1643): her bridal veil hung from a thin circlet and lifted back, the veil she wears down the aisle in \"The Rains of Castamere\" (episode 29), which her father pulls back to show her to Edmure (Game of Thrones Wiki, Roslin Tully, gallery captions). The circlet, the folds and the lace of the hem are drawn by eye. Episode not viewed.",
-      "Stages (#1643), none: she lives in both media. Her tears at the wedding, which Catelyn understands only as the killing starts (Catelyn VII, 195), are the books' and change no object."
+      "Stages (#1643), none: she lives in both media. Her tears at the wedding, which Catelyn understands only as the killing starts (Catelyn VII, 195), are the books' and change no object.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "ryman-frey": {
@@ -5931,7 +6015,8 @@
       "Show: the Game of Thrones Wiki has no Ryman Frey; the show's Freys are Lord Walder, Lothar and Walder Rivers (episode 29 only orders him).",
       "Italian: Ryman Frey (Italian Wikipedia, Personaggi).",
       "Drawing (#1643): a flagon and a cup of wine. At the wedding feast Catelyn watches him sweat over his wine (A Wiki of Ice and Fire, Ryman Frey, through Firecrawl, citing Catelyn VII, 195), and A Feast for Crows makes him a drunkard. The axe he kills Dacey Mormont with in Catelyn VII is part of the Red Wedding and stays out of the drawing. The flagon and the cup are drawn by eye.",
-      "Status and stage (#1643), dead at 270, the books' alone: Edwyn tells Jaime that his father and his escort were hanged near Fairmarket, in Jaime VII of A Feast for Crows (Chapter 44, site 270). The flagon and the cup lie on their sides, nothing of how. Episode 58 only orders it. Owner check: no stage for his part in the Red Wedding, as Lothar's."
+      "Status and stage (#1643), dead at 270, the books' alone: Edwyn tells Jaime that his father and his escort were hanged near Fairmarket, in Jaime VII of A Feast for Crows (Chapter 44, site 270). The flagon and the cup lie on their sides, nothing of how. Episode 58 only orders it. Owner check: no stage for his part in the Red Wedding, as Lothar's.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "aegon-frey": {
@@ -5947,7 +6032,8 @@
       "Book gate 195 (review round 1 of #1675): A Wiki of Ice and Fire's Catelyn VII page (A Storm of Swords 51) names Jinglebell Frey, whom Catelyn seizes, bargains with and kills, so the record opens dead. Catelyn VI (49, site 193) lists Aegon \"Jinglebell\" Frey as appearing but its synopsis does not name him, so the gate takes the safe later chapter. The Ice and Fire Wiki quotes Lord Walder, \"Forgive my Aegon the noise\"; which chapter has the line was not seen. A Clash of Kings only mentions him. Neither the episodes nor the books were viewed.",
       "Show: no such character; the Game of Thrones Wiki says the show gives his death to Lord Walder's wife (episode 29 only orders him).",
       "Italian: Aegon Frey, called Campanello (Italian Wikipedia, Personaggi).",
-      "Drawing (#1643): his fool's crown and collar of small brass bells (A Wiki of Ice and Fire, Aegon Frey, through Firecrawl, citing Catelyn VI, 193: \"a crown and collar decorated with small brass bells\"). The record opens with his death (#1425), so the crown lies tipped over on the floor with the collar beside it: what he left, nothing of how. The crown's points and the bells are drawn by eye."
+      "Drawing (#1643): his fool's crown and collar of small brass bells (A Wiki of Ice and Fire, Aegon Frey, through Firecrawl, citing Catelyn VI, 193: \"a crown and collar decorated with small brass bells\"). The record opens with his death (#1425), so the crown lies tipped over on the floor with the collar beside it: what he left, nothing of how. The crown's points and the bells are drawn by eye.",
+      "Chronicles (#1661): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read."
     ]
   },
   "mance-rayder": {
