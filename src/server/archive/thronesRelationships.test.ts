@@ -317,6 +317,7 @@ const STAGE_3_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'ros',
       'bronn',
       'daisy',
+      'janos-slynt',
     ],
   },
   {
@@ -365,9 +366,38 @@ const STAGE_3_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   {
     group: 'Arya, the Brotherhood Without Banners and the Hound',
     issue: '#1654',
-    owners: [],
+    owners: [
+      'anguy',
+      'tom-of-sevenstreams',
+      'lem',
+      'jack-be-lucky',
+      'greenbeard',
+      'mad-huntsman',
+      'edric-dayne',
+      'ghost-of-high-heart',
+      'arya-stark',
+      'sandor-clegane',
+      'gendry',
+      'hot-pie',
+      'beric-dondarrion',
+      'thoros-of-myr',
+      'harwin',
+    ],
   },
-  { group: 'Jaime, Brienne and Harrenhal', issue: '#1655', owners: [] },
+  {
+    group: 'Jaime, Brienne and Harrenhal',
+    issue: '#1655',
+    owners: [
+      'qyburn',
+      'steelshanks-walton',
+      'jaime-lannister',
+      'brienne-of-tarth',
+      'roose-bolton',
+      'vargo-hoat',
+      'rorge',
+      'cleos-frey',
+    ],
+  },
   {
     group: 'The Wall and beyond',
     issue: '#1656',
@@ -1406,9 +1436,10 @@ describe.each(LOCALES)(
       expect(
         people('masha-heddle', ep(archive.series.episodeCeiling)),
       ).not.toContain('tywin-lannister')
-      expect(
-        people('beric-dondarrion', ep(archive.series.episodeCeiling)),
-      ).not.toContain('thoros-of-myr')
+      // The show's Beric names Thoros from the hollow hill, "And Now His
+      // Watch Is Ended" (episode 24, #1654).
+      expect(people('beric-dondarrion', ep(23))).not.toContain('thoros-of-myr')
+      expect(people('beric-dondarrion', ep(24))).toContain('thoros-of-myr')
     })
 
     it('keeps the show-only recruits out of book pages', () => {
@@ -1427,7 +1458,6 @@ describe.each(LOCALES)(
         'mandon-moore',
         'arys-oakheart',
         'dontos-hollard',
-        'thoros-of-myr',
         'balon-swann',
         'robar-royce',
         'yohn-royce',
@@ -1445,6 +1475,11 @@ describe.each(LOCALES)(
         ).toStrictEqual([])
         expect(projected(id, ch(73), locale), id).not.toStrictEqual([])
       }
+
+      // Thoros's show cards open at his show gate, episode 22 (#1654).
+      expect(projected('thoros-of-myr', ep(21), locale)).toStrictEqual([])
+      expect(projected('thoros-of-myr', ep(22), locale)).not.toStrictEqual([])
+      expect(projected('thoros-of-myr', ch(73), locale)).not.toStrictEqual([])
 
       // The Tullys' show cards open at Hoster's funeral, episode 23 (#1653).
       for (const id of ['edmure-tully', 'hoster-tully', 'brynden-tully']) {
@@ -4039,6 +4074,619 @@ describe.each(LOCALES)(
       { owner: 'chett', unit: 'chapter', at: 177, person: 'jeor-mormont' },
       { owner: 'chett', unit: 'chapter', at: 190, person: 'samwell-tarly' },
       { owner: 'pypar', unit: 'episode', at: 30, person: 'jon-snow' },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(said(owner, person, mark(at - 1))).toBeDefined()
+        expect(said(owner, person, mark(at))).toBeDefined()
+        expect(said(owner, person, mark(at))).not.toBe(
+          said(owner, person, mark(at - 1)),
+        )
+      },
+    )
+  },
+)
+
+describe.each(LOCALES)(
+  'Game of Thrones stage-3 Harrenhal revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const showCeiling = ep(archive.series.episodeCeiling)
+
+    it('opens Qyburn at episode 21 and chapter 175, and Steelshanks in the books alone', () => {
+      expect(projected('qyburn', ep(20), locale)).toStrictEqual([])
+      expect(people('qyburn', ep(21))).toContain('robb-stark')
+      expect(projected('qyburn', ch(174), locale)).toStrictEqual([])
+      expect(people('qyburn', ch(175))).toContain('jaime-lannister')
+
+      expect(
+        projected('steelshanks-walton', showCeiling, locale),
+      ).toStrictEqual([])
+      expect(projected('steelshanks-walton', ch(180), locale)).toStrictEqual([])
+      expect(people('steelshanks-walton', ch(181))).toStrictEqual([
+        'roose-bolton',
+      ])
+      expect(people('jaime-lannister', ep(30))).not.toContain(
+        'steelshanks-walton',
+      )
+    })
+
+    it('keeps the Brave Companions’ captain on book pages alone', () => {
+      for (const owner of ['jaime-lannister', 'brienne-of-tarth']) {
+        expect(people(owner, ep(30)), owner).not.toContain('vargo-hoat')
+        expect(people(owner, ch(165)), owner).toContain('vargo-hoat')
+      }
+    })
+
+    it('turns Catelyn and Robb to the past tense at the Twins in each medium', () => {
+      for (const [owner, person, mark, at] of [
+        ['brienne-of-tarth', 'catelyn-stark', ep, 29],
+        ['roose-bolton', 'robb-stark', ep, 29],
+        ['jaime-lannister', 'catelyn-stark', ch, 195],
+        ['brienne-of-tarth', 'catelyn-stark', ch, 195],
+      ] as const) {
+        expect(said(owner, person, mark(at - 1)), owner).toBeDefined()
+        expect(said(owner, person, mark(at)), owner).not.toBe(
+          said(owner, person, mark(at - 1)),
+        )
+      }
+    })
+
+    it('names no killer on Roose’s book card on Robb', () => {
+      expect(said('roose-bolton', 'robb-stark', ch(195))).not.toMatch(
+        /stab|pugnal/iu,
+      )
+      expect(said('roose-bolton', 'robb-stark', ep(29))).toMatch(
+        /stab|pugnal/iu,
+      )
+    })
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it adds there
+      { owner: 'qyburn', unit: 'episode', at: 21, person: 'robb-stark' },
+      { owner: 'qyburn', unit: 'episode', at: 25, person: 'jaime-lannister' },
+      { owner: 'qyburn', unit: 'episode', at: 27, person: 'brienne-of-tarth' },
+      { owner: 'qyburn', unit: 'chapter', at: 175, person: 'jaime-lannister' },
+      {
+        owner: 'qyburn',
+        unit: 'chapter',
+        at: 188,
+        person: 'steelshanks-walton',
+      },
+      {
+        owner: 'steelshanks-walton',
+        unit: 'chapter',
+        at: 181,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'steelshanks-walton',
+        unit: 'chapter',
+        at: 188,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 23,
+        person: 'tywin-lannister',
+      },
+      { owner: 'jaime-lannister', unit: 'episode', at: 25, person: 'qyburn' },
+      {
+        owner: 'jaime-lannister',
+        unit: 'chapter',
+        at: 145,
+        person: 'cleos-frey',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'chapter',
+        at: 165,
+        person: 'vargo-hoat',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'chapter',
+        at: 175,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'chapter',
+        at: 181,
+        person: 'rickard-karstark',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'chapter',
+        at: 188,
+        person: 'steelshanks-walton',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 26,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'chapter',
+        at: 145,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'chapter',
+        at: 165,
+        person: 'vargo-hoat',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'chapter',
+        at: 181,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'chapter',
+        at: 188,
+        person: 'steelshanks-walton',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 25,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 29,
+        person: 'catelyn-stark',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 30, person: 'ramsay-snow' },
+      {
+        owner: 'roose-bolton',
+        unit: 'chapter',
+        at: 175,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'chapter',
+        at: 181,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'chapter',
+        at: 188,
+        person: 'steelshanks-walton',
+      },
+      { owner: 'roose-bolton', unit: 'chapter', at: 195, person: 'robb-stark' },
+      {
+        owner: 'vargo-hoat',
+        unit: 'chapter',
+        at: 165,
+        person: 'jaime-lannister',
+      },
+      { owner: 'rorge', unit: 'chapter', at: 165, person: 'jaime-lannister' },
+      {
+        owner: 'cleos-frey',
+        unit: 'chapter',
+        at: 145,
+        person: 'jaime-lannister',
+      },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(people(owner, mark(at - 1))).not.toContain(person)
+        expect(people(owner, mark(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it rewords
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 22,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 26,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 27,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 30,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'chapter',
+        at: 195,
+        person: 'catelyn-stark',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 22,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 25,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 27,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 29,
+        person: 'catelyn-stark',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'chapter',
+        at: 195,
+        person: 'catelyn-stark',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 22, person: 'robb-stark' },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 26,
+        person: 'jaime-lannister',
+      },
+      { owner: 'vargo-hoat', unit: 'chapter', at: 175, person: 'roose-bolton' },
+      {
+        owner: 'vargo-hoat',
+        unit: 'chapter',
+        at: 188,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'cleos-frey',
+        unit: 'chapter',
+        at: 165,
+        person: 'jaime-lannister',
+      },
+      { owner: 'varys', unit: 'chapter', at: 148, person: 'jacelyn-bywater' },
+      {
+        owner: 'janos-slynt',
+        unit: 'chapter',
+        at: 148,
+        person: 'jacelyn-bywater',
+      },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(said(owner, person, mark(at - 1))).toBeDefined()
+        expect(said(owner, person, mark(at))).toBeDefined()
+        expect(said(owner, person, mark(at))).not.toBe(
+          said(owner, person, mark(at - 1)),
+        )
+      },
+    )
+  },
+)
+
+// Arya, the Brotherhood Without Banners and the Hound in stage 3 (#1654):
+// every snapshot the group adds, checked just before its pin and at it, and
+// the links one medium alone tells.
+describe.each(LOCALES)(
+  'Game of Thrones stage-3 Brotherhood revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const showCeiling = ep(archive.series.episodeCeiling)
+
+    it('keeps the books’ outlaws off show pages', () => {
+      for (const id of [
+        'anguy',
+        'tom-of-sevenstreams',
+        'lem',
+        'jack-be-lucky',
+        'greenbeard',
+        'mad-huntsman',
+        'edric-dayne',
+        'ghost-of-high-heart',
+        'harwin',
+      ]) {
+        expect(projected(id, showCeiling, locale), id).toStrictEqual([])
+        expect(projected(id, ch(196), locale), id).not.toStrictEqual([])
+      }
+
+      expect(people('arya-stark', showCeiling)).not.toContain('anguy')
+      expect(people('arya-stark', ch(157))).toContain('anguy')
+    })
+
+    it('opens Thoros’s show cards at his show gate, episode 22', () => {
+      expect(projected('thoros-of-myr', ep(21), locale)).toStrictEqual([])
+      expect(people('thoros-of-myr', ep(22))).toContain('arya-stark')
+    })
+
+    it('names Robb and Catelyn on Arya’s page only after the Twins', () => {
+      for (const id of ['robb-stark', 'catelyn-stark']) {
+        expect(people('arya-stark', ep(29)), id).not.toContain(id)
+        expect(people('arya-stark', ep(30)), id).toContain(id)
+        expect(people('arya-stark', ch(195)), id).not.toContain(id)
+        expect(people('arya-stark', ch(196)), id).toContain(id)
+      }
+    })
+
+    it('leaves Hot Pie at the inn at episode 23 and chapter 161', () => {
+      expect(said('arya-stark', 'hot-pie', ep(23))).not.toBe(
+        said('arya-stark', 'hot-pie', ep(22)),
+      )
+      expect(said('arya-stark', 'hot-pie', ch(160))).toBeUndefined()
+      expect(said('arya-stark', 'hot-pie', ch(161))).toBeDefined()
+    })
+
+    it('keeps Gendry’s road to Dragonstone on show pages', () => {
+      for (const id of ['melisandre', 'stannis-baratheon', 'davos-seaworth']) {
+        expect(people('gendry', ch(196)), id).not.toContain(id)
+      }
+
+      expect(people('gendry', ep(26))).toContain('melisandre')
+      expect(people('gendry', ep(30))).toContain('davos-seaworth')
+    })
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it adds there
+      { owner: 'arya-stark', unit: 'episode', at: 22, person: 'thoros-of-myr' },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 25,
+        person: 'beric-dondarrion',
+      },
+      { owner: 'arya-stark', unit: 'episode', at: 26, person: 'melisandre' },
+      { owner: 'arya-stark', unit: 'episode', at: 29, person: 'grey-wind' },
+      { owner: 'arya-stark', unit: 'episode', at: 30, person: 'robb-stark' },
+      { owner: 'arya-stark', unit: 'chapter', at: 157, person: 'harwin' },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 161,
+        person: 'beric-dondarrion',
+      },
+      { owner: 'arya-stark', unit: 'chapter', at: 173, person: 'mad-huntsman' },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 178,
+        person: 'thoros-of-myr',
+      },
+      { owner: 'arya-stark', unit: 'chapter', at: 187, person: 'edric-dayne' },
+      { owner: 'arya-stark', unit: 'chapter', at: 196, person: 'robb-stark' },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 22,
+        person: 'thoros-of-myr',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 25,
+        person: 'beric-dondarrion',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 30,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 173,
+        person: 'mad-huntsman',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 178,
+        person: 'beric-dondarrion',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 196,
+        person: 'gregor-clegane',
+      },
+      { owner: 'gendry', unit: 'episode', at: 22, person: 'thoros-of-myr' },
+      { owner: 'gendry', unit: 'episode', at: 25, person: 'beric-dondarrion' },
+      { owner: 'gendry', unit: 'episode', at: 26, person: 'melisandre' },
+      { owner: 'gendry', unit: 'episode', at: 27, person: 'robert-baratheon' },
+      { owner: 'gendry', unit: 'episode', at: 28, person: 'stannis-baratheon' },
+      { owner: 'gendry', unit: 'episode', at: 30, person: 'davos-seaworth' },
+      {
+        owner: 'gendry',
+        unit: 'chapter',
+        at: 157,
+        person: 'tom-of-sevenstreams',
+      },
+      { owner: 'gendry', unit: 'chapter', at: 166, person: 'thoros-of-myr' },
+      { owner: 'gendry', unit: 'chapter', at: 183, person: 'beric-dondarrion' },
+      { owner: 'hot-pie', unit: 'episode', at: 23, person: 'thoros-of-myr' },
+      {
+        owner: 'hot-pie',
+        unit: 'chapter',
+        at: 157,
+        person: 'tom-of-sevenstreams',
+      },
+      {
+        owner: 'beric-dondarrion',
+        unit: 'episode',
+        at: 24,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'beric-dondarrion',
+        unit: 'episode',
+        at: 26,
+        person: 'melisandre',
+      },
+      {
+        owner: 'beric-dondarrion',
+        unit: 'chapter',
+        at: 178,
+        person: 'sandor-clegane',
+      },
+      { owner: 'beric-dondarrion', unit: 'chapter', at: 183, person: 'gendry' },
+      {
+        owner: 'beric-dondarrion',
+        unit: 'chapter',
+        at: 187,
+        person: 'ghost-of-high-heart',
+      },
+      { owner: 'thoros-of-myr', unit: 'episode', at: 22, person: 'arya-stark' },
+      {
+        owner: 'thoros-of-myr',
+        unit: 'episode',
+        at: 25,
+        person: 'beric-dondarrion',
+      },
+      { owner: 'thoros-of-myr', unit: 'episode', at: 26, person: 'melisandre' },
+      {
+        owner: 'thoros-of-myr',
+        unit: 'chapter',
+        at: 178,
+        person: 'sandor-clegane',
+      },
+      { owner: 'harwin', unit: 'chapter', at: 157, person: 'arya-stark' },
+      { owner: 'anguy', unit: 'chapter', at: 157, person: 'arya-stark' },
+      {
+        owner: 'tom-of-sevenstreams',
+        unit: 'chapter',
+        at: 157,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'tom-of-sevenstreams',
+        unit: 'chapter',
+        at: 187,
+        person: 'ghost-of-high-heart',
+      },
+      { owner: 'lem', unit: 'chapter', at: 157, person: 'arya-stark' },
+      {
+        owner: 'jack-be-lucky',
+        unit: 'chapter',
+        at: 161,
+        person: 'arya-stark',
+      },
+      { owner: 'greenbeard', unit: 'chapter', at: 166, person: 'arya-stark' },
+      {
+        owner: 'mad-huntsman',
+        unit: 'chapter',
+        at: 173,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'edric-dayne',
+        unit: 'chapter',
+        at: 187,
+        person: 'beric-dondarrion',
+      },
+      {
+        owner: 'ghost-of-high-heart',
+        unit: 'chapter',
+        at: 187,
+        person: 'beric-dondarrion',
+      },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(people(owner, mark(at - 1))).not.toContain(person)
+        expect(people(owner, mark(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it rewords
+      { owner: 'arya-stark', unit: 'episode', at: 23, person: 'hot-pie' },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 27,
+        person: 'sandor-clegane',
+      },
+      { owner: 'arya-stark', unit: 'chapter', at: 183, person: 'gendry' },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 27,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 183,
+        person: 'thoros-of-myr',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 187,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'beric-dondarrion',
+        unit: 'episode',
+        at: 25,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'beric-dondarrion',
+        unit: 'episode',
+        at: 27,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'thoros-of-myr',
+        unit: 'chapter',
+        at: 183,
+        person: 'beric-dondarrion',
+      },
+      { owner: 'harwin', unit: 'chapter', at: 161, person: 'arya-stark' },
+      { owner: 'harwin', unit: 'chapter', at: 187, person: 'arya-stark' },
     ] as const)(
       'rewords $owner’s card in its $unit $at snapshot for $person',
       ({ owner, unit, at, person }) => {

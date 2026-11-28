@@ -5529,6 +5529,247 @@ const wall3 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 3's Jaime, Brienne and Harrenhal cards for the season-2 cast (#1655):
+ * season 3 and A Storm of Swords through chapter 52. The show: "Dark Wings,
+ * Dark Words" (episode 22) to "The Rains of Castamere" (29). The books:
+ * Jaime I (chapter 145), III to VI (165, 175, 181 and 188) and Catelyn VII
+ * (195). Cleos Frey dies in Jaime III (165) and Catelyn Stark at the Twins
+ * (episode 29, chapter 195); from there every card that names them is in the
+ * past tense. The new characters' own cards are in
+ * `season-3.relationships.ts`.
+ */
+const harrenhal3 = {
+  // Brienne of Tarth, the show
+  briJaime22: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, whom she keeps on a leash on the way to King’s Landing. He mocks her love for Renly, then grabs her spare sword, and she beats him on a bridge. Bolton men take them both.',
+      it: 'Lo Sterminatore di re, che tiene legato lungo la strada per Approdo del Re. Lui la deride per il suo amore per Renly, poi le sfila la spada di riserva, e lei lo sconfigge su un ponte. Gli uomini dei Bolton li catturano entrambi.',
+    },
+  },
+  briJaime25: {
+    character: 'jaime-lannister',
+    type: { en: 'Fellow captive', it: 'Compagno di prigionia' },
+    summary: {
+      en: 'Taken with her. He talked their captors out of raping her and lost his sword hand to them. In the bath at Harrenhal he tells her why he killed King Aerys, and she catches him when he faints.',
+      it: 'Catturato con lei. Ha convinto i loro carcerieri a non violentarla, e da loro ha perso la mano della spada. Nel bagno di Harrenhal le racconta perché ha ucciso re Aerys, e lei lo sorregge quando sviene.',
+    },
+  },
+  briRoose26: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The lord holding Harrenhal. He sends Jaime to King’s Landing, but keeps her there to charge her with treason.',
+      it: 'Il lord che tiene Harrenhal. Manda Jaime ad Approdo del Re, ma trattiene lei per accusarla di tradimento.',
+    },
+  },
+  briJaime27: {
+    character: 'jaime-lannister',
+    type: { en: 'Man who saves her', it: 'Uomo che la salva' },
+    summary: {
+      en: 'She asks him to keep his word to Catelyn, and he promises. Then he comes back to Harrenhal, jumps into the bear pit where she has been thrown, and takes her away with him.',
+      it: 'Gli chiede di mantenere la parola data a Catelyn, e lui promette. Poi torna a Harrenhal, salta nella fossa dell’orso dove l’hanno gettata e la porta via con sé.',
+    },
+  },
+  briCatelyn29: {
+    character: 'catelyn-stark',
+    type: { en: 'Former liege lady', it: 'Ex signora' },
+    summary: {
+      en: 'The lady she swore her fealty to, after Renly’s death. Catelyn was killed at the Twins.',
+      it: 'La lady a cui ha giurato fedeltà dopo la morte di Renly. Catelyn è stata uccisa alle Torri Gemelle.',
+    },
+  },
+  // Brienne of Tarth, the books
+  briJaime145: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, whom she is taking down the river to King’s Landing. When a Tully galley overtakes them she sinks it with a boulder, and tells him she does it only for her oath.',
+      it: 'Lo Sterminatore di re, che porta lungo il fiume verso Approdo del Re. Quando una galea dei Tully li raggiunge la affonda con un masso, e gli dice di farlo solo per il suo giuramento.',
+    },
+  },
+  briCatelyn145: {
+    character: 'catelyn-stark',
+    type: { en: 'Liege lady', it: 'Signora' },
+    summary: {
+      en: 'The lady she serves. Brienne has sworn to her to bring Jaime to King’s Landing, in exchange for her daughters.',
+      it: 'La lady che serve. Brienne le ha giurato di portare Jaime ad Approdo del Re, in cambio delle sue figlie.',
+    },
+  },
+  briCleos145: {
+    character: 'cleos-frey',
+    type: { en: 'Travelling companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'Jaime’s cousin, sent along with them.',
+      it: 'Il cugino di Jaime, mandato con loro.',
+    },
+  },
+  briJaime165: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer. He attacks her with Cleos’s sword, still in chains, and she beats him. When the Brave Companions take them, he tells them Tarth will pay a high ransom for her.',
+      it: 'Lo Sterminatore di re. La attacca con la spada di Cleos, ancora in catene, e lei lo sconfigge. Quando i Bravi Camerati li catturano, dice loro che Tarth pagherà un ricco riscatto per lei.',
+    },
+  },
+  briVargo165: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The leader of the Brave Companions, whose men take her and Jaime and cut off Jaime’s hand.',
+      it: 'Il capo dei Bravi Camerati, i cui uomini catturano lei e Jaime e tagliano la mano a Jaime.',
+    },
+  },
+  briCleos165: {
+    character: 'cleos-frey',
+    type: { en: 'Travelling companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'Jaime’s cousin, killed on the road by outlaws’ arrows.',
+      it: 'Il cugino di Jaime, ucciso lungo la strada dalle frecce dei fuorilegge.',
+    },
+  },
+  briJaime181: {
+    character: 'jaime-lannister',
+    type: { en: 'Fellow captive', it: 'Compagno di prigionia' },
+    summary: {
+      en: 'On the road he saved her from rape by shouting about her ransom. In the bathhouse at Harrenhal he tells her why he killed King Aerys, and she calls for help when he faints.',
+      it: 'Lungo la strada l’ha salvata dallo stupro gridando del suo riscatto. Nel bagno di Harrenhal le racconta perché ha ucciso re Aerys, e lei chiama aiuto quando sviene.',
+    },
+  },
+  briRoose181: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The lord holding Harrenhal. When she asks about Arya, he says the girl has been found. He sends Jaime to his father but leaves her to Vargo.',
+      it: 'Il lord che tiene Harrenhal. Quando lei gli chiede di Arya, risponde che la ragazza è stata ritrovata. Manda Jaime da suo padre ma lascia lei a Vargo.',
+    },
+  },
+  briVargo181: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The sellsword who holds her for a ransom in sapphires he thinks Tarth has.',
+      it: 'Il mercenario che la tiene prigioniera per un riscatto in zaffiri che crede Tarth possieda.',
+    },
+  },
+  briJaime188: {
+    character: 'jaime-lannister',
+    type: { en: 'Man who saves her', it: 'Uomo che la salva' },
+    summary: {
+      en: 'He comes back to Harrenhal and jumps into the bear pit where she has been thrown. When she asks why, he says he dreamed of her.',
+      it: 'Torna a Harrenhal e salta nella fossa dell’orso dove l’hanno gettata. Quando lei gli chiede perché, risponde di averla sognata.',
+    },
+  },
+  briVargo188: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The sellsword whose ear she bit off. He has her thrown into the bear pit with a tourney sword, and will not pull her out.',
+      it: 'Il mercenario a cui ha staccato un orecchio a morsi. La fa gettare nella fossa dell’orso con una spada da torneo, e si rifiuta di tirarla fuori.',
+    },
+  },
+  briWalton188: {
+    character: 'steelshanks-walton',
+    type: { en: 'Rescuer', it: 'Soccorritore' },
+    summary: {
+      en: 'The captain of Jaime’s escort. His men fill the bear with crossbow bolts.',
+      it: 'Il capitano della scorta di Jaime. I suoi uomini crivellano l’orso di quadrelli.',
+    },
+  },
+  briCatelyn195: {
+    character: 'catelyn-stark',
+    type: { en: 'Former liege lady', it: 'Ex signora' },
+    summary: {
+      en: 'The lady she served. Brienne swore to her to bring Jaime to King’s Landing, in exchange for her daughters. Catelyn was killed at the Twins.',
+      it: 'La lady che serviva. Brienne le aveva giurato di portare Jaime ad Approdo del Re, in cambio delle sue figlie. Catelyn è stata uccisa alle Torri Gemelle.',
+    },
+  },
+  // Vargo Hoat, the books
+  vagJaime165: {
+    character: 'jaime-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, taken by his men. Jaime offers his father’s gold, and Vargo answers that he will send Tywin a message: Jaime’s sword hand, cut off.',
+      it: 'Lo Sterminatore di re, catturato dai suoi uomini. Jaime gli offre l’oro di suo padre, e Vargo risponde che manderà a Tywin un messaggio: la mano della spada di Jaime, tagliata.',
+    },
+  },
+  vagBrienne165: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman taken with Jaime, worth a high ransom, Jaime claims.',
+      it: 'La donna catturata con Jaime, che secondo Jaime vale un ricco riscatto.',
+    },
+  },
+  vagRoose175: {
+    character: 'roose-bolton',
+    type: { en: 'Paymaster', it: 'Committente' },
+    summary: {
+      en: 'The northern lord he brings Jaime to at Harrenhal. Roose is disgusted by the lost hand.',
+      it: 'Il lord del Nord a cui porta Jaime a Harrenhal. Roose è disgustato dalla mano perduta.',
+    },
+  },
+  vagBrienne175: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The captive his men come to rape on the road, until Jaime shouts, loud enough for Vargo to hear, that she is worth sapphires.',
+      it: 'La prigioniera che i suoi uomini vogliono violentare lungo la strada, finché Jaime non grida, abbastanza forte da farsi sentire da Vargo, che vale degli zaffiri.',
+    },
+  },
+  vagBrienne188: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The captive who bit off his ear. He has her thrown into the bear pit, and Jaime, back with Bolton’s men, takes her away.',
+      it: 'La prigioniera che gli ha staccato un orecchio a morsi. La fa gettare nella fossa dell’orso, e Jaime, tornato con gli uomini di Bolton, la porta via.',
+    },
+  },
+  vagJaime188: {
+    character: 'jaime-lannister',
+    type: { en: 'Captive he lost', it: 'Prigioniero perduto' },
+    summary: {
+      en: 'The Kingslayer, back with two hundred Bolton men to take Brienne. Outnumbered, Vargo asks him to tell his father he was merciful, and Jaime promises him his ransom.',
+      it: 'Lo Sterminatore di re, tornato con duecento uomini di Bolton per prendere Brienne. In inferiorità numerica, Vargo gli chiede di dire a suo padre che è stato misericordioso, e Jaime gli promette il riscatto.',
+    },
+  },
+  vagRoose188: {
+    character: 'roose-bolton',
+    type: { en: 'Paymaster', it: 'Committente' },
+    summary: {
+      en: 'The northern lord who left him Harrenhal when he marched for the Twins.',
+      it: 'Il lord del Nord che gli ha lasciato Harrenhal quando è partito per le Torri Gemelle.',
+    },
+  },
+  // Cleos Frey, the books
+  cleJaime145: {
+    character: 'jaime-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, sent with him toward King’s Landing. Cleos shaves Jaime’s head so he will be harder to recognize.',
+      it: 'Suo cugino, mandato con lui verso Approdo del Re. Cleos gli rasa la testa perché sia più difficile riconoscerlo.',
+    },
+  },
+  cleBrienne145: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'The woman taking Jaime and him down the river, for Catelyn Stark.',
+      it: 'La donna che porta lui e Jaime lungo il fiume, per conto di Catelyn Stark.',
+    },
+  },
+  cleJaime165: {
+    character: 'jaime-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin. On the road, outlaws’ arrows strike Cleos and his horse drags him to his death. Jaime takes his sword.',
+      it: 'Suo cugino. Lungo la strada le frecce dei fuorilegge colpiscono Cleos e il suo cavallo lo trascina a morte. Jaime prende la sua spada.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -6985,6 +7226,20 @@ export const season2Relationships = {
         riverlands.cleRobbAnswer,
       ],
     },
+    // Stage 3 (#1655). Books only: Jaime I (145), and Jaime III (165), where
+    // he dies. Episodes 22 and 23 only order the entries.
+    {
+      episode: 22,
+      chapter: 145,
+      source: 'chapter',
+      value: [harrenhal3.cleJaime145, harrenhal3.cleBrienne145],
+    },
+    {
+      episode: 23,
+      chapter: 165,
+      source: 'chapter',
+      value: [harrenhal3.cleJaime165, harrenhal3.cleBrienne145],
+    },
   ],
   // Show only: the healer of Robb's camp, from episode 16 to the wedding.
   'talisa-maegyr': [
@@ -7202,6 +7457,38 @@ export const season2Relationships = {
       chapter: 138,
       source: 'chapter',
       value: [riverlands.vagRooseCastle, riverlands.vagArya],
+    },
+    // Stage 3 (#1655). Books only: Jaime III, IV and VI (165, 175 and
+    // 188). The episodes only order the entries.
+    {
+      episode: 23,
+      chapter: 165,
+      source: 'chapter',
+      value: [
+        harrenhal3.vagJaime165,
+        harrenhal3.vagBrienne165,
+        riverlands.vagRooseCastle,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'chapter',
+      value: [
+        harrenhal3.vagRoose175,
+        harrenhal3.vagBrienne175,
+        harrenhal3.vagJaime165,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal3.vagBrienne188,
+        harrenhal3.vagJaime188,
+        harrenhal3.vagRoose188,
+      ],
     },
   ],
   // Stannis, Renly and the stormlands (#1480). The show's cards open at
@@ -7877,6 +8164,122 @@ export const season2Relationships = {
         stormlands.briCatelynSworn,
         stormlands.briRenlyDeadBook,
         stormlands.briStannis,
+      ],
+    },
+    // Stage 3 (#1655). The show: "Dark Wings, Dark Words" (22) to "The
+    // Bear and the Maiden Fair" (27), and Catelyn in the past tense from
+    // "The Rains of Castamere" (29). The books: Jaime I (145), III, V and
+    // VI (165, 181 and 188), and Catelyn VII (195).
+    {
+      episode: 22,
+      chapter: 165,
+      source: 'episode',
+      value: [
+        harrenhal3.briJaime22,
+        stormlands.briCatelynFealty,
+        stormlands.briRenlyDeadShow,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 181,
+      source: 'episode',
+      value: [
+        harrenhal3.briJaime25,
+        stormlands.briCatelynFealty,
+        stormlands.briRenlyDeadShow,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 181,
+      source: 'episode',
+      value: [
+        harrenhal3.briJaime25,
+        harrenhal3.briRoose26,
+        stormlands.briCatelynFealty,
+        stormlands.briRenlyDeadShow,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'episode',
+      value: [
+        harrenhal3.briJaime27,
+        stormlands.briCatelynFealty,
+        stormlands.briRenlyDeadShow,
+        harrenhal3.briRoose26,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'episode',
+      value: [
+        harrenhal3.briJaime27,
+        harrenhal3.briCatelyn29,
+        stormlands.briRenlyDeadShow,
+        harrenhal3.briRoose26,
+      ],
+    },
+    {
+      episode: 22,
+      chapter: 145,
+      source: 'chapter',
+      value: [
+        harrenhal3.briJaime145,
+        harrenhal3.briCatelyn145,
+        harrenhal3.briCleos145,
+        stormlands.briRenlyDeadBook,
+      ],
+    },
+    {
+      episode: 23,
+      chapter: 165,
+      source: 'chapter',
+      value: [
+        harrenhal3.briJaime165,
+        harrenhal3.briVargo165,
+        harrenhal3.briCleos165,
+        harrenhal3.briCatelyn145,
+        stormlands.briRenlyDeadBook,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 181,
+      source: 'chapter',
+      value: [
+        harrenhal3.briJaime181,
+        harrenhal3.briRoose181,
+        harrenhal3.briVargo181,
+        harrenhal3.briCatelyn145,
+        stormlands.briRenlyDeadBook,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal3.briJaime188,
+        harrenhal3.briVargo188,
+        harrenhal3.briWalton188,
+        harrenhal3.briCatelyn145,
+        stormlands.briRenlyDeadBook,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'chapter',
+      value: [
+        harrenhal3.briJaime188,
+        harrenhal3.briVargo188,
+        harrenhal3.briWalton188,
+        harrenhal3.briCatelyn195,
+        stormlands.briRenlyDeadBook,
       ],
     },
   ],

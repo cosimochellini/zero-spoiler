@@ -915,6 +915,7 @@ export const season3: ThronesSaga = {
     },
     // #1636: Arya, the Brotherhood Without Banners and the Hound.
     'anguy': {
+      relationships: season3Relationships.anguy,
       role: {
         it: 'Arciere della Fratellanza senza vessilli',
         en: 'Archer of the Brotherhood Without Banners',
@@ -939,6 +940,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'tom-of-sevenstreams': {
+      relationships: season3Relationships['tom-of-sevenstreams'],
       role: {
         it: 'Cantante della Fratellanza senza vessilli',
         en: 'Singer of the Brotherhood Without Banners',
@@ -963,6 +965,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'lem': {
+      relationships: season3Relationships.lem,
       role: {
         it: 'Fuorilegge della Fratellanza senza vessilli',
         en: 'Outlaw of the Brotherhood Without Banners',
@@ -987,6 +990,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'jack-be-lucky': {
+      relationships: season3Relationships['jack-be-lucky'],
       role: {
         it: 'Fuorilegge della Fratellanza senza vessilli',
         en: 'Outlaw of the Brotherhood Without Banners',
@@ -1011,6 +1015,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'greenbeard': {
+      relationships: season3Relationships.greenbeard,
       role: {
         it: 'Fuorilegge della Fratellanza senza vessilli',
         en: 'Outlaw of the Brotherhood Without Banners',
@@ -1035,6 +1040,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'mad-huntsman': {
+      relationships: season3Relationships['mad-huntsman'],
       role: { it: 'Cacciatore', en: 'Huntsman' },
       log: {
         it: 'Cattura gli uomini del nord che hanno saccheggiato le terre intorno e li lascia morire di fame nelle gabbie. Una notte porta in città in catene un nuovo prigioniero, Sandor Clegane.',
@@ -1065,6 +1071,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'edric-dayne': {
+      relationships: season3Relationships['edric-dayne'],
       role: {
         it: 'Lord di Stelle al Tramonto, scudiero di Beric Dondarrion',
         en: 'Lord of Starfall, squire to Beric Dondarrion',
@@ -1089,6 +1096,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'ghost-of-high-heart': {
+      relationships: season3Relationships['ghost-of-high-heart'],
       role: { it: 'Veggente di Cuore Alto', en: 'Seer of High Heart' },
       log: {
         it: 'Quando i fuorilegge tornano a Cuore Alto, racconta i suoi sogni a lord Beric e chiede una canzone in cambio. Caccia via Arya, poi dice loro di cercare sua madre alle Torri Gemelle, dove ci sarà un matrimonio.',
@@ -1108,6 +1116,7 @@ export const season3: ThronesSaga = {
     },
     // #1637: Jaime, Brienne and Harrenhal.
     'qyburn': {
+      relationships: season3Relationships.qyburn,
       // The gate texts hold what both media tell at his gates: the show's
       // 21 has him give his name to Robb while Talisa tends his wound, the
       // books' 175 has Roose Bolton set him to clean Jaime's stump. What he
@@ -1182,6 +1191,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'steelshanks-walton': {
+      relationships: season3Relationships['steelshanks-walton'],
       role: [
         {
           episode: 27,
