@@ -524,7 +524,7 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       source: 'chapter',
       name: { it: 'Pairo', en: 'Pairo' },
       summary: {
-        it: 'Un ragazzo del clan Kurta che Kurapika ricorda. Non è più vivo.',
+        it: 'Un ragazzo del clan dei Kurata che Kurapika ricorda. Non è più vivo.',
         en: 'A boy of the Kurta clan whom Kurapika remembers. He is no longer alive.',
       },
       visual: { art: 'pairo', tint: 'violet' },
