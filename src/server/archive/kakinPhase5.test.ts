@@ -10,7 +10,6 @@ import { readerFor } from './reader.server'
 const { archive } = loadedSeries('hunter-x-hunter')
 // Independent naming-scene expectations, not derived from the filed records.
 const RECORDS = [
-  { id: 'oito-hui-guo-rou', chapter: 401 },
   { id: 'makaha', chapter: 401 },
   { id: 'hashito', chapter: 402 },
   { id: 'sakata', chapter: 402 },
@@ -34,11 +33,6 @@ const RECORDS = [
   { id: 'coventoba', chapter: 417 },
 ]
 const RELATIONSHIPS = [
-  {
-    id: 'oito-hui-guo-rou',
-    chapter: 401,
-    targets: ['woble-hui-guo-rou', 'kurapika'],
-  },
   { id: 'makaha', chapter: 401, targets: ['longhi', 'beyond-netero'] },
   { id: 'hashito', chapter: 402, targets: ['zhang-lei-hui-guo-rou'] },
   { id: 'sakata', chapter: 402, targets: ['zhang-lei-hui-guo-rou'] },

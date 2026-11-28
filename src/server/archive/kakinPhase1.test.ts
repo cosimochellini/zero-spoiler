@@ -6,7 +6,7 @@ import { opened, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { homePage } from './home.server'
-import { characterPage, drawingsFor } from './pages.server'
+import { characterPage, drawingsFor, relationshipsPage } from './pages.server'
 import { payloadsFor } from './payloads.server'
 import { placePage } from './placePage.server'
 import { readerFor } from './reader.server'
@@ -41,6 +41,16 @@ const GATES: [string, number][] = [
   ['zigg-zoldyck', 344],
   ['curly', 346],
   ['mark', 345],
+  // #1141: the owner-checked naming scenes of the deferred candidates.
+  ['nasubi-hui-guo-rou', 340],
+  ['marione', 343],
+  ['usamen', 343],
+  ['pairo', 344],
+  ['muherr', 346],
+  ['pekotero', 346],
+  ['mascher', 347],
+  ['nugui', 349],
+  ['oito-hui-guo-rou', 350],
 ]
 const PINS: [string, Field, number][] = [
   ['beyond-netero', 'status', 341],
@@ -80,9 +90,46 @@ const PINS: [string, Field, number][] = [
   ['zigg-zoldyck', 'relationships', 344],
   ['curly', 'relationships', 346],
   ['mark', 'relationships', 345],
+  ['nasubi-hui-guo-rou', 'relationships', 349],
+  ['usamen', 'relationships', 346],
+  ['muherr', 'relationships', 347],
+  ['oito-hui-guo-rou', 'relationships', 350],
 ]
 
-const ANIME_HIDDEN = [...GATES.map(([id]) => id), 'dark-continent']
+// #1141: each new selection's targets at its first chapter, from the scenes.
+const SELECTIONS: { chapter: number; id: string; targets: string[] }[] = [
+  { id: 'nasubi-hui-guo-rou', chapter: 340, targets: ['beyond-netero'] },
+  { id: 'marione', chapter: 343, targets: ['beyond-netero', 'ging-freecss'] },
+  { id: 'usamen', chapter: 343, targets: ['beyond-netero', 'ging-freecss'] },
+  { id: 'pairo', chapter: 344, targets: ['kurapika'] },
+  {
+    id: 'muherr',
+    chapter: 346,
+    targets: ['beyond-netero', 'ging-freecss', 'pariston-hill'],
+  },
+  { id: 'pekotero', chapter: 346, targets: ['beyond-netero', 'ging-freecss'] },
+  {
+    id: 'mascher',
+    chapter: 347,
+    targets: ['beyond-netero', 'ging-freecss', 'muherr', 'marione'],
+  },
+  {
+    id: 'nugui',
+    chapter: 349,
+    targets: ['nasubi-hui-guo-rou', 'tserriednich-hui-guo-rou'],
+  },
+  {
+    id: 'oito-hui-guo-rou',
+    chapter: 350,
+    targets: ['nasubi-hui-guo-rou', 'woble-hui-guo-rou', 'kurapika'],
+  },
+]
+
+const ANIME_HIDDEN = [
+  ...GATES.map(([id]) => id),
+  'dark-continent',
+  'kakin-empire',
+]
 
 describe.each(LOCALES)('Kakin phase 1 in %s', (locale) => {
   const read = (chapter: number): ReturnType<typeof readerFor> =>
@@ -92,6 +139,25 @@ describe.each(LOCALES)('Kakin phase 1 in %s', (locale) => {
     expect(opened(id, read(chapter - 1))).toBe(false)
     expect(opened(id, read(chapter))).toBe(true)
   })
+
+  it.each(SELECTIONS)(
+    'gates $id’s selection at chapter $chapter',
+    ({ id, chapter, targets }) => {
+      expect(relationshipsPage(id, read(chapter - 1))).toStrictEqual([])
+      expect(
+        relationshipsPage(id, read(chapter)).map(({ person }) => person.id),
+      ).toStrictEqual(targets)
+    },
+  )
+
+  it.each(['benjamin-hui-guo-rou', 'unma-hui-guo-rou'])(
+    'links %s to the king at the roster',
+    (id) => {
+      expect(
+        relationshipsPage(id, read(349)).map(({ person }) => person.id),
+      ).toContain('nasubi-hui-guo-rou')
+    },
+  )
 
   it.each(PINS)('pins %s %s at chapter %i', (id, field, chapter) => {
     const owner = recordIn(archive, id)
@@ -160,6 +226,23 @@ describe.each(LOCALES)('Kakin phase 1 in %s', (locale) => {
     expect(
       placePage(
         'dark-continent',
+        readerFor(archive, { mode: 'episode', episode: 148 }, locale),
+      ),
+    ).toBeUndefined()
+  })
+
+  it('opens Pairo already dead, in the flashback that names him', () => {
+    expect(
+      archive.latestOf(read(344), recordIn(archive, 'pairo'), 'status'),
+    ).toBe('deceased')
+  })
+
+  it('opens the Kakin Empire at its chapter 186 naming, for manga readers only', () => {
+    expect(opened('kakin-empire', read(185))).toBe(false)
+    expect(opened('kakin-empire', read(186))).toBe(true)
+    expect(
+      placePage(
+        'kakin-empire',
         readerFor(archive, { mode: 'episode', episode: 148 }, locale),
       ),
     ).toBeUndefined()

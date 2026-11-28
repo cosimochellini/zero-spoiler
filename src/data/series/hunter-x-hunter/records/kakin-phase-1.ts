@@ -11,6 +11,24 @@ const ROSTER = { episode: 148, chapter: 349, source: 'chapter' } as const
 const HIRES = { episode: 148, chapter: 350, source: 'chapter' } as const
 const ROYAL_FAMILY = { it: 'Famiglia reale di Cakin', en: 'Kakin royal family' }
 
+const FATHER: Link = {
+  character: 'nasubi-hui-guo-rou',
+  type: { it: 'Padre', en: 'Father' },
+  summary: {
+    it: 'Il re è il padre dei quattordici principi.',
+    en: 'The king is the father of all fourteen princes.',
+  },
+}
+
+const HUSBAND: Link = {
+  character: 'nasubi-hui-guo-rou',
+  type: { it: 'Marito', en: 'Husband' },
+  summary: {
+    it: 'È una delle otto mogli legittime del re.',
+    en: 'She is one of the king’s eight legal wives.',
+  },
+}
+
 const SIBLING: Link = {
   character: 'tserriednich-hui-guo-rou',
   type: { it: 'Fratello o sorella', en: 'Sibling' },
@@ -53,9 +71,70 @@ function child(character: string, name: Name): Link {
   }
 }
 
+/** A dated fact of this phase: manga-only, episode 148 only orders it. */
+interface Dated {
+  chapter: number
+  episode: 148
+  source: 'chapter'
+}
+
+function at(chapter: number): Dated {
+  return { episode: 148, chapter, source: 'chapter' }
+}
+
+const BEYOND_TEAM = { it: 'Squadra di Beyond', en: 'Beyond’s team' }
+
+const TEAM_LEADER: Link = {
+  character: 'beyond-netero',
+  type: { it: 'Capo della spedizione', en: 'Expedition leader' },
+  summary: {
+    it: 'Fa parte della squadra riunita per il viaggio di Beyond.',
+    en: 'Belongs to the team assembled for Beyond’s voyage.',
+  },
+}
+
+const HIRED_BEYOND: Link = {
+  character: 'beyond-netero',
+  type: { it: 'Capo della spedizione', en: 'Expedition leader' },
+  summary: {
+    it: 'Il re annuncia che Beyond guiderà la spedizione di Cakin.',
+    en: 'The king announces that Beyond will lead Kakin’s expedition.',
+  },
+}
+
+/** One of Beyond's team members, opened with the link that names them. */
+function teamMember(chapter: number, log: Name, links: Link[]): Dossier {
+  return {
+    role: { it: 'Membro della spedizione', en: 'Expedition member' },
+    log,
+    affiliation: [{ ...at(chapter), value: BEYOND_TEAM }],
+    status: [{ ...at(chapter), value: 'alive' }],
+    relationships: [{ ...at(chapter), value: [TEAM_LEADER, ...links] }],
+  }
+}
+
+// Usamen opens like the rest of the team; his 346 step is added in the dossiers.
+const USAMEN = teamMember(
+  343,
+  {
+    it: 'Si lancia contro Ging. Ging lo solleva e lo colpisce più volte, ma i colpi sono solo finte.',
+    en: 'He rushes at Ging. Ging lifts him up and hits him several times, but the blows are only feints.',
+  },
+  [
+    {
+      character: 'ging-freecss',
+      type: { it: 'Nuovo arrivato', en: 'Newcomer' },
+      summary: {
+        it: 'Usamen lo affronta, e Ging lo solleva da terra senza sforzo.',
+        en: 'Usamen confronts him, and Ging lifts him off the ground with ease.',
+      },
+    },
+  ],
+)
+
 /** A prince named in the chapter 349 roster, and their chapter 350 bodyguard. */
 function prince(role: Name, mom: Link | undefined, guard?: Link): Dossier {
-  const family = mom === undefined ? [SIBLING] : [mom, SIBLING]
+  const family = mom === undefined ? [FATHER, SIBLING] : [mom, FATHER, SIBLING]
   return {
     role,
     log: {
@@ -81,7 +160,7 @@ function queen(role: Name, children: Link[]): Dossier {
     },
     affiliation: [{ ...ROSTER, value: ROYAL_FAMILY }],
     status: [{ ...ROSTER, value: 'alive' }],
-    relationships: [{ ...ROSTER, value: children }],
+    relationships: [{ ...ROSTER, value: [HUSBAND, ...children] }],
   }
 }
 
@@ -426,6 +505,112 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'mark', tint: 'violet' },
     },
+    // #1141: the deferred phase-1 names, each at the scene the owner checked
+    // (owner-accepted, 2026-11-28; VIZ page not viewed).
+    {
+      id: 'nasubi-hui-guo-rou',
+      kind: 'character',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 340,
+      source: 'chapter',
+      name: { it: 'Naisubi Hoicoro', en: 'Nasubi Hui Guo Rou' },
+      summary: {
+        it: 'Il re di Cakin. In un video annuncia che il viaggio verso il Continente Oscuro partirà dal suo paese.',
+        en: 'The King of Kakin. In a video he announces that the voyage to the Dark Continent will start from his country.',
+      },
+      visual: { art: 'nasubi-hui-guo-rou', tint: 'violet' },
+    },
+    {
+      id: 'marione',
+      kind: 'character',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 343,
+      source: 'chapter',
+      name: { it: 'Marione', en: 'Marione' },
+      summary: {
+        it: 'Una ragazza della squadra di Beyond. Ging la indica come la più forte del gruppo.',
+        en: 'A girl in Beyond’s team. Ging singles her out as the strongest of the group.',
+      },
+      visual: { art: 'marione', tint: 'violet' },
+    },
+    {
+      id: 'usamen',
+      kind: 'character',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 343,
+      source: 'chapter',
+      name: { it: 'Usamen', en: 'Usamen' },
+      summary: {
+        it: 'Un membro della squadra di Beyond. Si lancia contro Ging, che lo solleva da terra prima che possa fare qualcosa.',
+        en: 'A member of Beyond’s team. He rushes at Ging, who lifts him off the ground before he can do anything.',
+      },
+      visual: { art: 'usamen', tint: 'violet' },
+    },
+    {
+      id: 'pairo',
+      kind: 'character',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 344,
+      source: 'chapter',
+      name: { it: 'Pairo', en: 'Pairo' },
+      summary: {
+        it: 'Un ragazzo del clan dei Kurata che Kurapika ricorda. Non è più vivo.',
+        en: 'A boy of the Kurta clan whom Kurapika remembers. He is no longer alive.',
+      },
+      visual: { art: 'pairo', tint: 'violet' },
+    },
+    {
+      id: 'muherr',
+      kind: 'character',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 346,
+      source: 'chapter',
+      name: { it: 'Muherr', en: 'Muherr' },
+      summary: {
+        it: 'Il mercenario che guida i soldati della squadra di Beyond. Non si fida di Ging.',
+        en: 'The mercenary who leads the soldiers of Beyond’s team. He does not trust Ging.',
+      },
+      visual: { art: 'muherr', tint: 'violet' },
+    },
+    {
+      id: 'pekotero',
+      kind: 'character',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 346,
+      source: 'chapter',
+      name: { it: 'Pekotero', en: 'Pekotero' },
+      summary: {
+        it: 'Un membro della squadra di Beyond che ha accettato il denaro di Ging.',
+        en: 'A member of Beyond’s team who has taken Ging’s money.',
+      },
+      visual: { art: 'pekotero', tint: 'violet' },
+    },
+    {
+      id: 'mascher',
+      kind: 'character',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 347,
+      source: 'chapter',
+      name: { it: 'Mascher', en: 'Mascher' },
+      summary: {
+        it: 'Un membro della squadra di Beyond. Muherr gli chiede cosa pensa di Ging.',
+        en: 'A member of Beyond’s team. Muherr asks him what he thinks of Ging.',
+      },
+      visual: { art: 'mascher', tint: 'violet' },
+    },
+    {
+      id: 'nugui',
+      kind: 'character',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 349,
+      source: 'chapter',
+      name: { it: 'Nugui', en: 'Nugui' },
+      summary: {
+        it: 'Il maggiordomo del re di Cakin. Spiega al quarto principe le regole della successione.',
+        en: 'The King of Kakin’s butler. He explains the rules of the succession to the Fourth Prince.',
+      },
+      visual: { art: 'nugui', tint: 'violet' },
+    },
   ],
   dossiers: {
     'benjamin-hui-guo-rou': prince(
@@ -480,6 +665,7 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
               type: { it: 'Madre', en: 'Mother' },
               summary: { it: 'Unma è sua madre.', en: 'Unma is their mother.' },
             },
+            FATHER,
             {
               character: 'woble-hui-guo-rou',
               type: { it: 'Fratello o sorella', en: 'Sibling' },
@@ -575,6 +761,19 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         undefined,
         bodyguard('kurapika', { it: 'Kurapika', en: 'Kurapika' }),
       ),
+      // Her mother is named only when Kurapika meets her at 350 (#1141).
+      relationships: [
+        { ...ROSTER, value: [FATHER, SIBLING] },
+        {
+          ...HIRES,
+          value: [
+            mother('oito-hui-guo-rou', { it: 'Oito', en: 'Oito' }),
+            FATHER,
+            SIBLING,
+            bodyguard('kurapika', { it: 'Kurapika', en: 'Kurapika' }),
+          ],
+        },
+      ],
       // The baby in Room 1014 is Oito’s nephew; she does not know where her
       // daughter is (412, #1138).
       status: [
@@ -923,6 +1122,292 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
               summary: {
                 it: 'Invita le donne a incontrare il principe e riceve i suoi ordini al telefono.',
                 en: 'He invites the women to meet the prince and receives his orders over the phone.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'nasubi-hui-guo-rou': {
+      role: { it: 'Re di Cakin', en: 'King of Kakin' },
+      log: {
+        it: 'Nel video mostrato allo Zodiaco annuncia la spedizione verso il Continente Oscuro e presenta Beyond Netero come chi la guiderà.',
+        en: 'In the video shown to the Zodiacs he announces the expedition to the Dark Continent and presents Beyond Netero as its leader.',
+      },
+      affiliation: [{ ...at(340), value: ROYAL_FAMILY }],
+      status: [{ ...at(340), value: 'alive' }],
+      relationships: [
+        { ...at(340), value: [HIRED_BEYOND] },
+        // An editorial five: every prince and queen links back to him.
+        {
+          ...ROSTER,
+          value: [
+            HIRED_BEYOND,
+            {
+              character: 'unma-hui-guo-rou',
+              type: { it: 'Moglie', en: 'Wife' },
+              summary: {
+                it: 'Unma è la prima delle sue otto mogli legittime.',
+                en: 'Unma is the first of his eight legal wives.',
+              },
+            },
+            {
+              character: 'benjamin-hui-guo-rou',
+              type: { it: 'Figlio o figlia', en: 'Child' },
+              summary: {
+                it: 'Benjamin è il primo dei suoi quattordici figli.',
+                en: 'Benjamin is the first of his fourteen children.',
+              },
+            },
+            {
+              character: 'tserriednich-hui-guo-rou',
+              type: { it: 'Figlio o figlia', en: 'Child' },
+              summary: {
+                it: 'Tserriednich, il quarto principe, è uno dei suoi quattordici figli.',
+                en: 'Tserriednich, the Fourth Prince, is one of his fourteen children.',
+              },
+            },
+            {
+              character: 'nugui',
+              type: { it: 'Maggiordomo', en: 'Butler' },
+              summary: {
+                it: 'Nugui è il suo maggiordomo personale.',
+                en: 'Nugui is his personal butler.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'marione': teamMember(
+      343,
+      {
+        it: 'Ging chiede chi sia il più forte della stanza e guarda lei, seduta in un angolo.',
+        en: 'Ging asks who is the strongest in the room and looks at her, sitting in a corner.',
+      },
+      [
+        {
+          character: 'ging-freecss',
+          type: { it: 'Nuovo arrivato', en: 'Newcomer' },
+          summary: {
+            it: 'Ging la indica come la più forte della squadra.',
+            en: 'Ging singles her out as the strongest in the team.',
+          },
+        },
+      ],
+    ),
+    'usamen': {
+      ...USAMEN,
+      relationships: [
+        ...(USAMEN.relationships ?? []),
+        {
+          ...at(346),
+          value: [
+            TEAM_LEADER,
+            {
+              character: 'ging-freecss',
+              type: { it: 'Numero due', en: 'Number two' },
+              summary: {
+                it: 'Quando Muherr vuole cacciare Ging, Usamen lo difende.',
+                en: 'When Muherr wants Ging gone, Usamen speaks up for him.',
+              },
+            },
+            {
+              character: 'muherr',
+              type: { it: 'Capo dei soldati', en: 'Head of the soldiers' },
+              summary: {
+                it: 'Interrompe Muherr per dirgli che Ging non sta dalla parte dell’Associazione.',
+                en: 'He interrupts Muherr to tell him that Ging is not on the Association’s side.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'pairo': {
+      role: {
+        it: 'Amico d’infanzia di Kurapika',
+        en: 'Kurapika’s childhood friend',
+      },
+      log: {
+        it: 'Kurapika guarda la foto del quarto principe e ripensa a Pairo. Kurapika stesso non ha più una casa né nessuno che lo aspetti.',
+        en: 'Kurapika looks at the Fourth Prince’s photo and thinks of Pairo. Kurapika himself has no home left and no one waiting for him.',
+      },
+      affiliation: [
+        { ...at(344), value: { it: 'Clan dei Kurata', en: 'Kurta clan' } },
+      ],
+      status: [{ ...at(344), value: 'deceased' }],
+      relationships: [
+        {
+          ...at(344),
+          value: [
+            {
+              character: 'kurapika',
+              type: { it: 'Amico d’infanzia', en: 'Childhood friend' },
+              summary: {
+                it: 'Kurapika pensa a lui mentre si prepara a recuperare gli ultimi occhi scarlatti.',
+                en: 'Kurapika thinks of him as he prepares to recover the last Scarlet Eyes.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'muherr': {
+      role: {
+        it: 'Capo dei mercenari della spedizione',
+        en: 'Expedition mercenary leader',
+      },
+      log: {
+        it: 'Torna con i suoi soldati e trova Ging nella base. Lo prende per una spia dell’Associazione e gli dice di andarsene.',
+        en: 'He returns with his soldiers and finds Ging at the base. He takes him for an Association spy and tells him to leave.',
+      },
+      affiliation: [{ ...at(346), value: BEYOND_TEAM }],
+      status: [{ ...at(346), value: 'alive' }],
+      relationships: [
+        {
+          ...at(346),
+          value: [
+            TEAM_LEADER,
+            {
+              character: 'ging-freecss',
+              type: { it: 'Presunta spia', en: 'Suspected spy' },
+              summary: {
+                it: 'Non crede che Ging voglia aiutare Beyond, e i suoi soldati chiedono che lui o Pariston lasci la squadra.',
+                en: 'He does not believe Ging wants to help Beyond, and his soldiers demand that he or Pariston leave the team.',
+              },
+            },
+            {
+              character: 'pariston-hill',
+              type: { it: 'Compagno di squadra', en: 'Teammate' },
+              summary: {
+                it: 'I suoi soldati chiedono che Pariston o Ging lasci la squadra.',
+                en: 'His soldiers demand that Pariston or Ging leave the team.',
+              },
+            },
+          ],
+        },
+        {
+          ...at(347),
+          value: [
+            TEAM_LEADER,
+            {
+              character: 'ging-freecss',
+              type: { it: 'Numero due', en: 'Number two' },
+              summary: {
+                it: 'Accetta Ging come numero due quando il denaro va a una fondazione. Sul campo gli ordini restano suoi.',
+                en: 'He accepts Ging as number two once the money goes to a foundation. On the battlefield, the orders stay his.',
+              },
+            },
+            {
+              character: 'golem',
+              type: { it: 'Soldato', en: 'Soldier' },
+              summary: {
+                it: 'Presenta Golem a Ging.',
+                en: 'He introduces Golem to Ging.',
+              },
+            },
+            {
+              character: 'mascher',
+              type: { it: 'Compagno di squadra', en: 'Teammate' },
+              summary: {
+                it: 'Chiede a Mascher cosa pensa di Ging.',
+                en: 'He asks Mascher what he thinks of Ging.',
+              },
+            },
+            {
+              character: 'pariston-hill',
+              type: { it: 'Compagno di squadra', en: 'Teammate' },
+              summary: {
+                it: 'Pariston gli conferma che chi torna alla base accetterà Ging.',
+                en: 'Pariston tells him that those returning to the base will accept Ging.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'pekotero': teamMember(
+      346,
+      {
+        it: 'Fa i complimenti a Ging per aver battuto Curly, un professore di Varvard, nella gara sulla lingua antica.',
+        en: 'He compliments Ging on beating Curly, a Varvard professor, in the ancient-language contest.',
+      },
+      [
+        {
+          character: 'ging-freecss',
+          type: { it: 'Numero due', en: 'Number two' },
+          summary: {
+            it: 'Ha accettato il denaro di Ging e gioca con lui.',
+            en: 'He has taken Ging’s money and plays games with him.',
+          },
+        },
+      ],
+    ),
+    'mascher': teamMember(
+      347,
+      {
+        it: 'All’inizio pensava che Ging volesse solo creare problemi. Dopo averlo sentito parlare di Netero e del Continente Oscuro, riconosce che la sua guida ha dei meriti.',
+        en: 'At first he thought Ging only wanted to stir up trouble. After hearing him talk about Netero and the Dark Continent, he grants that his lead has merits.',
+      },
+      [
+        {
+          character: 'ging-freecss',
+          type: { it: 'Numero due', en: 'Number two' },
+          summary: {
+            it: 'Riconosce che la guida di Ging ha dei meriti.',
+            en: 'He grants that Ging’s lead has merits.',
+          },
+        },
+        {
+          character: 'muherr',
+          type: { it: 'Capo dei soldati', en: 'Head of the soldiers' },
+          summary: {
+            it: 'Muherr gli chiede cosa pensa di Ging.',
+            en: 'Muherr asks him what he thinks of Ging.',
+          },
+        },
+        {
+          character: 'marione',
+          type: { it: 'Compagna di squadra', en: 'Teammate' },
+          summary: {
+            it: 'Insieme a lei era pronto a combattere se la squadra fosse finita nel caos.',
+            en: 'Together with her, he was ready to fight if the team fell into disorder.',
+          },
+        },
+      ],
+    ),
+    'nugui': {
+      role: { it: 'Maggiordomo del re', en: 'The king’s butler' },
+      log: {
+        it: 'Spiega a Tserriednich che solo i figli delle mogli legittime che salgono sulla nave possono partecipare. Poi tiene l’urna per la sua cerimonia.',
+        en: 'He tells Tserriednich that only the children of the legal wives who board the ship may compete. Then he holds the urn for his ceremony.',
+      },
+      affiliation: [
+        {
+          ...ROSTER,
+          value: { it: 'Personale del re', en: 'The king’s staff' },
+        },
+      ],
+      status: [{ ...ROSTER, value: 'alive' }],
+      relationships: [
+        {
+          ...ROSTER,
+          value: [
+            {
+              character: 'nasubi-hui-guo-rou',
+              type: { it: 'Re che serve', en: 'King he serves' },
+              summary: {
+                it: 'È il maggiordomo personale del re.',
+                en: 'He is the king’s personal butler.',
+              },
+            },
+            {
+              character: 'tserriednich-hui-guo-rou',
+              type: { it: 'Principe', en: 'Prince' },
+              summary: {
+                it: 'Gli spiega le regole della successione e tiene l’urna mentre ci versa il sangue.',
+                en: 'He explains the succession rules to him and holds the urn as he drops his blood in.',
               },
             },
           ],

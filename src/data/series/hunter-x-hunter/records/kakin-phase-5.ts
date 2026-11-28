@@ -62,16 +62,26 @@ const LENT_BY = { it: 'Principe che lo ha prestato', en: 'Prince who lent him' }
  */
 const FILINGS: Filing[] = [
   {
+    // Named when Kurapika meets her at 350, a phase-1 scene (#1141); the
+    // chapter 349 roster prints only Woble's name beside her.
     id: 'oito-hui-guo-rou',
-    chapter: 401,
+    chapter: 350,
     name: { it: 'Oito Hoicoro', en: 'Oito Hui Guo Rou' },
     summary: {
-      it: 'Ottava regina di Cakin, una delle otto mogli del re.',
-      en: 'Eighth Queen of Kakin, one of the king’s eight wives.',
+      it: 'Ottava regina di Cakin, una delle otto mogli del re. Assume Kurapika per proteggere lei e Woble.',
+      en: 'Eighth Queen of Kakin, one of the king’s eight wives. She hires Kurapika to protect her and Woble.',
     },
     role: { it: 'Ottava regina di Cakin', en: 'Eighth Queen of Kakin' },
     affiliation: { it: 'Famiglia reale di Cakin', en: 'Kakin royal family' },
     links: [
+      link(
+        'nasubi-hui-guo-rou',
+        { it: 'Marito', en: 'Husband' },
+        {
+          it: 'È una delle otto mogli legittime del re.',
+          en: 'She is one of the king’s eight legal wives.',
+        },
+      ),
       link(
         'woble-hui-guo-rou',
         { it: 'Figlio o figlia', en: 'Child' },
@@ -84,15 +94,15 @@ const FILINGS: Filing[] = [
         'kurapika',
         { it: 'Guardia del corpo', en: 'Bodyguard' },
         {
-          it: 'Kurapika la protegge nella stanza 1014 e ascolta con lei il racconto di Longhi.',
-          en: 'Kurapika guards her in Room 1014 and hears Longhi’s account with her.',
+          it: 'Assume Kurapika per proteggere lei e Woble durante il viaggio.',
+          en: 'She hires Kurapika to protect her and Woble on the voyage.',
         },
       ),
     ],
     // Detained under martial law until the real Woble is found (#1159).
     later: {
       status: [
-        { ...at(401), value: 'alive' },
+        { ...at(350), value: 'alive' },
         { ...at(415), value: 'captured' },
       ],
     },

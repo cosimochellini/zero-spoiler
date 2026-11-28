@@ -23,6 +23,7 @@ const STAGES = [
   { id: 'mizaistom-nana', chapter: 343, change: 'Cross Game' },
   { id: 'ging-freecss', chapter: 347, change: 'remote punch' },
   { id: 'saiyu', chapter: 348, change: 'spy for Beyond' },
+  { id: 'nasubi-hui-guo-rou', chapter: 349, change: 'beast' },
   { id: 'chrollo', chapter: 353, change: 'disguise' },
   { id: 'hisoka', chapter: 356, change: 'presumed death' },
   { id: 'hisoka', chapter: 357, change: 'return' },

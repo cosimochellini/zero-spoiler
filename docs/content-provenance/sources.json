@@ -39721,6 +39721,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=19560",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=19560",
       "contentSha256": "cbf4ba106de4c57d592980bd5c1a897b706b5e319542bb19174dc54ad9acc3d2"
+    },
+    "hxh-en-Pairo-424191.json": {
+      "locale": "en",
+      "title": "Pairo",
+      "revision": 424191,
+      "revisionDate": "2026-08-10T21:14:43Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Pairo",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424191",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424191",
+      "contentSha256": "657765a752cf6419367e3c1708b33b0478fcba3c284201feb35552da7a904c03"
     }
   }
 }
