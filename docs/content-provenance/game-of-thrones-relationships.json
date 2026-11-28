@@ -1431,7 +1431,13 @@
         "got-en-Roose_Bolton-740312.json",
         "iaf-en-Roose_Bolton-24975.json",
         "got-en-Garden_of_Bones_(episode)-729784.json",
-        "got-en-The_Old_Gods_and_the_New-740283.json"
+        "got-en-The_Old_Gods_and_the_New-740283.json",
+        "got-en-Dark_Wings,_Dark_Words-740180.json",
+        "got-en-Kissed_by_Fire-740183.json",
+        "got-en-The_Climb-740184.json",
+        "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
+        "got-en-The_Rains_of_Castamere_(episode)-729892.json",
+        "got-en-Mhysa-740189.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1440,7 +1446,11 @@
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_62",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_64"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_64",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
         ]
       }
     },
@@ -1612,13 +1622,26 @@
         "got-en-A_Man_Without_Honor-740171.json",
         "got-en-The_Prince_of_Winterfell-740172.json",
         "got-en-Valar_Morghulis-740176.json",
-        "got-en-Alton_Lannister-748547.json"
+        "got-en-Alton_Lannister-748547.json",
+        "got-en-Dark_Wings,_Dark_Words-740180.json",
+        "got-en-Walk_of_Punishment_(episode)-737648.json",
+        "got-en-And_Now_His_Watch_Is_Ended-740182.json",
+        "got-en-Kissed_by_Fire-740183.json",
+        "got-en-The_Climb-740184.json",
+        "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
+        "got-en-Mhysa-740189.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_55"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_55",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_1",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
         ]
       }
     },
@@ -1983,7 +2006,8 @@
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_8",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_12"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_12",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_4"
         ]
       }
     },
@@ -2042,7 +2066,8 @@
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_8"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_8",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_4"
         ]
       }
     },
@@ -3097,7 +3122,9 @@
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_7",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_25"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_25",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_1",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21"
         ]
       }
     },
@@ -3193,7 +3220,10 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_7",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_30",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_64"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_64",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44"
         ]
       }
     },
@@ -3228,7 +3258,8 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_14",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_30",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_38",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21"
         ]
       }
     },
@@ -3406,14 +3437,27 @@
         "got-en-Brienne_of_Tarth-748929.json",
         "got-en-What_Is_Dead_May_Never_Die-740166.json",
         "got-en-The_Ghost_of_Harrenhal-748633.json",
-        "got-en-The_Prince_of_Winterfell-740172.json"
+        "got-en-The_Prince_of_Winterfell-740172.json",
+        "got-en-Dark_Wings,_Dark_Words-740180.json",
+        "got-en-Walk_of_Punishment_(episode)-737648.json",
+        "got-en-And_Now_His_Watch_Is_Ended-740182.json",
+        "got-en-Kissed_by_Fire-740183.json",
+        "got-en-The_Climb-740184.json",
+        "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
+        "got-en-The_Rains_of_Castamere_(episode)-729892.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_22",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_33",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_39",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_1",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
         ]
       }
     },
@@ -3896,6 +3940,34 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_33"
         ]
       }
+    },
+    "qyburn": {
+      "sources": [
+        "got-en-Valar_Dohaeris-746438.json",
+        "got-en-Kissed_by_Fire-740183.json",
+        "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
+        "got-en-Mhysa-740189.json",
+        "got-en-Qyburn-749126.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44"
+        ]
+      }
+    },
+    "steelshanks-walton": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44",
+          "https://awoiaf.westeros.org/index.php/Steelshanks_Walton"
+        ]
+      }
     }
   },
   "omitted": {},
@@ -3907,8 +3979,6 @@
     "greenbeard": "#1654",
     "mad-huntsman": "#1654",
     "edric-dayne": "#1654",
-    "ghost-of-high-heart": "#1654",
-    "qyburn": "#1655",
-    "steelshanks-walton": "#1655"
+    "ghost-of-high-heart": "#1654"
   }
 }

@@ -2123,6 +2123,156 @@ const wall = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Jaime, Brienne and Harrenhal (#1655): the cards of the group's new
+ * characters. The show: "Valar Dohaeris" (episode 21), "Kissed by Fire"
+ * (25) and "The Bear and the Maiden Fair" (27). The books: Jaime IV to VI
+ * (chapters 175, 181 and 188). Steelshanks Walton is the books' alone.
+ * Returning characters' stage-3 cards are in the `harrenhal3` blocks of
+ * `season-1.relationships.ts` and `season-2.relationships.ts`.
+ */
+const harrenhal = {
+  // Qyburn, the show
+  qybRobb21: {
+    character: 'robb-stark',
+    type: { en: 'King who finds him', it: 'Re che lo trova' },
+    summary: {
+      en: 'The king whose host takes Harrenhal and finds him alive among the slain prisoners. Qyburn gives Robb his name.',
+      it: 'Il re il cui esercito prende Harrenhal e lo trova vivo tra i prigionieri uccisi. Qyburn gli dice il proprio nome.',
+    },
+  },
+  qybTalisa21: {
+    character: 'talisa-maegyr',
+    type: { en: 'Healer who tends him', it: 'Guaritrice che lo cura' },
+    summary: {
+      en: 'Robb’s wife, who tends the wound in his throat.',
+      it: 'La moglie di Robb, che gli cura la ferita alla gola.',
+    },
+  },
+  qybJaime25: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, brought in with his stump rotting. Jaime will not let him take the arm, so Qyburn cuts out the rot with no milk of the poppy. He tells Jaime the Citadel took his chain for experiments it thought too bold.',
+      it: 'Lo Sterminatore di re, portato lì con il moncherino in cancrena. Jaime non gli permette di amputare il braccio, così Qyburn asporta la carne marcia senza latte di papavero. Gli racconta che la Cittadella gli ha tolto la catena per esperimenti che giudicava troppo audaci.',
+    },
+  },
+  qybRoose25: {
+    character: 'roose-bolton',
+    type: { en: 'Lord he serves', it: 'Lord che serve' },
+    summary: {
+      en: 'The lord holding Harrenhal, who sends for him to treat Jaime.',
+      it: 'Il lord che tiene Harrenhal, che lo fa chiamare per curare Jaime.',
+    },
+  },
+  qybJaime27: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, whom he goes with to King’s Landing to keep treating the arm. He tells Jaime he cut open the living to learn how to save lives, and goes back to Harrenhal with him for Brienne.',
+      it: 'Lo Sterminatore di re, che accompagna ad Approdo del Re per continuare a curargli il braccio. Gli racconta di aver aperto dei vivi per imparare a salvare vite, e torna con lui a Harrenhal per Brienne.',
+    },
+  },
+  qybBrienne27: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman left behind at Harrenhal. He tells Jaime her captors turned down her father’s ransom, and that the men will likely kill her for sport.',
+      it: 'La donna rimasta a Harrenhal. Racconta a Jaime che i suoi carcerieri hanno rifiutato il riscatto del padre, e che probabilmente gli uomini la uccideranno per divertimento.',
+    },
+  },
+  // Qyburn, the books
+  qybJaime175: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, brought to Harrenhal with his sword hand cut off. Qyburn cleans and bandages the stump.',
+      it: 'Lo Sterminatore di re, portato a Harrenhal con la mano della spada tagliata. Qyburn gli pulisce e gli fascia il moncherino.',
+    },
+  },
+  qybRoose175: {
+    character: 'roose-bolton',
+    type: { en: 'Lord he serves', it: 'Lord che serve' },
+    summary: {
+      en: 'The northern lord holding Harrenhal, who sets him to tend Jaime’s stump.',
+      it: 'Il lord del Nord che tiene Harrenhal, che gli affida le cure del moncherino di Jaime.',
+    },
+  },
+  qybBrienne175: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The woman brought in with Jaime, who asks him to see to her wounds as well.',
+      it: 'La donna portata lì con Jaime, che gli chiede di occuparsi anche delle sue ferite.',
+    },
+  },
+  qybJaime188: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, whose escort he rides with. When Jaime wakes from a fever dream, Qyburn comes to check on him, and Jaime turns the column back to Harrenhal.',
+      it: 'Lo Sterminatore di re, con la cui scorta viaggia. Quando Jaime si sveglia da un sogno febbrile, Qyburn va a vedere come sta, e Jaime fa tornare la colonna a Harrenhal.',
+    },
+  },
+  qybWalton188: {
+    character: 'steelshanks-walton',
+    type: { en: 'Escort captain', it: 'Capitano della scorta' },
+    summary: {
+      en: 'The captain of Jaime’s escort, with whom he checks on Jaime in the night.',
+      it: 'Il capitano della scorta di Jaime, con cui va a vedere come sta Jaime durante la notte.',
+    },
+  },
+  qybBrienne188: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman held at Harrenhal. He tells Jaime that her father has offered Vargo Hoat three hundred dragons for her, and that Vargo wants more.',
+      it: 'La donna prigioniera a Harrenhal. Racconta a Jaime che il padre ha offerto a Vargo Hoat trecento dragoni per lei, e che Vargo vuole di più.',
+    },
+  },
+  // Steelshanks Walton (books only)
+  walRoose181: {
+    character: 'roose-bolton',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'The lord he serves at Harrenhal. Roose names him to Jaime Lannister.',
+      it: 'Il lord che serve a Harrenhal. Roose lo nomina a Jaime Lannister.',
+    },
+  },
+  walJaime188: {
+    character: 'jaime-lannister',
+    type: { en: 'Man he escorts', it: 'Uomo che scorta' },
+    summary: {
+      en: 'The Kingslayer, whom he leads toward King’s Landing with two hundred Dreadfort men. Jaime threatens to tell his father that Walton cut off his hand unless they ride back to Harrenhal, and Walton gives in.',
+      it: 'Lo Sterminatore di re, che guida verso Approdo del Re con duecento uomini di Forte Terrore. Jaime minaccia di dire a suo padre che è stato Walton a tagliargli la mano se non tornano a Harrenhal, e Walton cede.',
+    },
+  },
+  walRoose188: {
+    character: 'roose-bolton',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'The lord who puts him at the head of Jaime’s escort before marching for the Twins.',
+      it: 'Il lord che lo mette a capo della scorta di Jaime prima di partire per le Torri Gemelle.',
+    },
+  },
+  walQyburn188: {
+    character: 'qyburn',
+    type: { en: 'Healer of the column', it: 'Guaritore della colonna' },
+    summary: {
+      en: 'The healer riding with the escort, with whom he checks on Jaime in the night.',
+      it: 'Il guaritore che viaggia con la scorta, con cui va a vedere come sta Jaime durante la notte.',
+    },
+  },
+  walBrienne188: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman his men save', it: 'Donna salvata dai suoi uomini' },
+    summary: {
+      en: 'The woman in Harrenhal’s bear pit. When Jaime jumps in after her, Walton’s men fill the bear with crossbow bolts.',
+      it: 'La donna nella fossa dell’orso di Harrenhal. Quando Jaime salta dentro da lei, gli uomini di Walton crivellano l’orso di quadrelli.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Megga's and Alla's snapshots before the wedding, the same in both: Margaery
  * and Sansa from Sansa I (150), and Elinor from Sansa II (160), where the
  * cousins' ranks are told. Books only; the episodes only order them.
@@ -3039,6 +3189,75 @@ export const season3Relationships = {
       chapter: 177,
       source: 'chapter',
       value: [wall.kaCraster, wall.kaJeor, wall.kaDirk, wall.kaOllo],
+    },
+  ],
+  // Jaime, Brienne and Harrenhal (#1655). The show: "Valar Dohaeris" (21),
+  // "Kissed by Fire" (25) and "The Bear and the Maiden Fair" (27). The
+  // books: Jaime IV (175), his gate, and VI (188).
+  'qyburn': [
+    {
+      episode: 21,
+      chapter: 175,
+      source: 'episode',
+      value: [harrenhal.qybRobb21, harrenhal.qybTalisa21],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'episode',
+      value: [harrenhal.qybJaime25, harrenhal.qybRoose25],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'episode',
+      value: [
+        harrenhal.qybJaime27,
+        harrenhal.qybBrienne27,
+        harrenhal.qybRoose25,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'chapter',
+      value: [
+        harrenhal.qybJaime175,
+        harrenhal.qybRoose175,
+        harrenhal.qybBrienne175,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal.qybJaime188,
+        harrenhal.qybWalton188,
+        harrenhal.qybBrienne188,
+        harrenhal.qybRoose175,
+      ],
+    },
+  ],
+  // Books only: Jaime V (181), his gate, and VI (188). Episode 27 only
+  // orders the entries.
+  'steelshanks-walton': [
+    {
+      episode: 27,
+      chapter: 181,
+      source: 'chapter',
+      value: [harrenhal.walRoose181],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal.walJaime188,
+        harrenhal.walRoose188,
+        harrenhal.walQyburn188,
+        harrenhal.walBrienne188,
+      ],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>

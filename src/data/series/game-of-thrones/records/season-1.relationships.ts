@@ -18975,6 +18975,525 @@ const wall3 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 3's Jaime, Brienne and Harrenhal cards for the season-1 cast (#1655):
+ * season 3 and A Storm of Swords through chapter 52. The show: "Dark Wings,
+ * Dark Words" (episode 22) to "Mhysa" (30). The books: Jaime I (chapter
+ * 145), III to VI (165, 175, 181 and 188) and Catelyn VII (195). Cleos Frey
+ * dies in Jaime III (165), Robb and Catelyn Stark at the Twins (episode 29,
+ * chapter 195); from there every card that names them is in the past tense.
+ * Varys's and Janos Slynt's cards on Jacelyn Bywater turn to the past tense
+ * in Tyrion I (148), where the books tell his death. The new characters' own
+ * cards are in `season-3.relationships.ts`.
+ */
+const harrenhal3 = {
+  // Jaime Lannister, the show
+  jaiBrienne22: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'The knight taking him to King’s Landing on a leash. He mocks her love for Renly, then grabs her spare sword and fights her on a bridge until he is spent. Bolton men take them both.',
+      it: 'La guerriera che lo porta ad Approdo del Re tenendolo legato. Lui la deride per il suo amore per Renly, poi le sfila la spada di riserva e si batte con lei su un ponte finché non ha più forze. Gli uomini dei Bolton li catturano entrambi.',
+    },
+  },
+  jaiBrienne23: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'Taken with him by Bolton men. He warns her they will rape her, then stops them by telling their leader that her father will pay her weight in sapphires.',
+      it: 'Catturata con lui dagli uomini dei Bolton. Lui la avverte che la violenteranno, poi li ferma dicendo al loro capo che il padre di lei pagherà il suo peso in zaffiri.',
+    },
+  },
+  jaiTywin23: {
+    character: 'tywin-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father. Jaime keeps promising Tywin’s gold to his captor, who cuts off his sword hand to show him that his father cannot help him.',
+      it: 'Suo padre. Jaime continua a promettere l’oro di Tywin al suo carceriere, che gli taglia la mano della spada per dimostrargli che suo padre non può aiutarlo.',
+    },
+  },
+  jaiRoose25: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The lord holding Harrenhal, angry to find him maimed. He makes Jaime wait for the news of the battle on the Blackwater before telling him that Cersei is alive.',
+      it: 'Il lord che tiene Harrenhal, irritato nel trovarlo mutilato. Fa attendere Jaime prima di dargli le notizie della battaglia delle Acque Nere e di dirgli che Cersei è viva.',
+    },
+  },
+  jaiQyburn25: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man who cuts the rot out of his stump, with no milk of the poppy. Jaime sees that he wears no maester’s chain.',
+      it: 'L’uomo che gli asporta la carne marcia dal moncherino, senza latte di papavero. Jaime nota che non porta la catena da maestro.',
+    },
+  },
+  jaiBrienne25: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'In the bath at Harrenhal he tells her why he killed King Aerys. When he faints, she catches him and calls for help.',
+      it: 'Nel bagno di Harrenhal le racconta perché ha ucciso re Aerys. Quando sviene, lei lo sorregge e chiama aiuto.',
+    },
+  },
+  jaiCersei25: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His sister, who is also his lover. Roose Bolton tells him she is alive after the battle on the Blackwater.',
+      it: 'Sua sorella, che è anche la sua amante. Roose Bolton gli dice che è viva dopo la battaglia delle Acque Nere.',
+    },
+  },
+  jaiRoose26: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The lord who will send him to King’s Landing if Jaime tells his father that Roose had no part in the lost hand. He keeps Brienne, to charge her with treason.',
+      it: 'Il lord che lo manderà ad Approdo del Re se Jaime dirà a suo padre che Roose non ha avuto parte nella mano perduta. Trattiene Brienne, per accusarla di tradimento.',
+    },
+  },
+  jaiBrienne27: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he saves', it: 'Donna che salva' },
+    summary: {
+      en: 'He promises her to keep his word to Catelyn Stark. On the road he turns back, jumps into the bear pit where she has been thrown, and takes her away with him.',
+      it: 'Le promette di mantenere la parola data a Catelyn Stark. Lungo la strada torna indietro, salta nella fossa dell’orso dove l’hanno gettata e la porta via con sé.',
+    },
+  },
+  jaiQyburn27: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The healer riding with him. He lost his chain for cutting open the living, and tells Jaime that Brienne’s captors turned down her father’s ransom.',
+      it: 'Il guaritore che viaggia con lui. Ha perso la catena per aver aperto dei vivi, e racconta a Jaime che i carcerieri di Brienne hanno rifiutato il riscatto offerto dal padre.',
+    },
+  },
+  jaiRoose27: {
+    character: 'roose-bolton',
+    type: { en: 'Lord who frees him', it: 'Lord che lo libera' },
+    summary: {
+      en: 'The lord who sends him home. Roose asks him to give his regards to Tywin, and Jaime asks him to give his own to Robb.',
+      it: 'Il lord che lo rimanda a casa. Roose gli chiede di portare i suoi saluti a Tywin, e Jaime gli chiede di portare i propri a Robb.',
+    },
+  },
+  jaiCersei30: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His sister and lover. He reaches her at last in the Red Keep, and she stares at his ragged look and his missing hand.',
+      it: 'Sua sorella e amante. La raggiunge infine nella Fortezza Rossa, e lei fissa il suo aspetto trasandato e la mano che non c’è più.',
+    },
+  },
+  // Jaime Lannister, the books
+  jaiBrienne145: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'The woman taking him down the river to King’s Landing for Catelyn Stark. When a Tully galley overtakes them she sinks it with a boulder, and says she does it only for her oath.',
+      it: 'La donna che lo porta lungo il fiume verso Approdo del Re per conto di Catelyn Stark. Quando una galea dei Tully li raggiunge la affonda con un masso, e dice di farlo solo per il suo giuramento.',
+    },
+  },
+  jaiCleos145: {
+    character: 'cleos-frey',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, sent along with them. He shaves Jaime’s head, so he will be harder to recognize.',
+      it: 'Suo cugino, mandato con loro. Gli rasa la testa, perché sia più difficile riconoscerlo.',
+    },
+  },
+  jaiCatelyn145: {
+    character: 'catelyn-stark',
+    type: { en: 'Liberator', it: 'Liberatrice' },
+    summary: {
+      en: 'The lady who freed him from Riverrun’s dungeons. Drunk and at sword point, he swore never again to fight the Starks or the Tullys, and to have her daughters sent home.',
+      it: 'La lady che lo ha liberato dalle segrete di Delta delle Acque. Ubriaco e sotto la minaccia di una spada, ha giurato di non combattere mai più gli Stark e i Tully, e di far tornare a casa le sue figlie.',
+    },
+  },
+  jaiBrienne165: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'The woman escorting him. He fights her with Cleos’s sword, still in chains, and she beats him. When the Brave Companions take them, he tries to spare her by saying Tarth will pay a high ransom.',
+      it: 'La donna che lo scorta. Si batte con lei con la spada di Cleos, ancora in catene, e lei lo sconfigge. Quando i Bravi Camerati li catturano, prova a risparmiarle il peggio dicendo che Tarth pagherà un ricco riscatto.',
+    },
+  },
+  jaiVargo165: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor who maimed him', it: 'Carceriere che lo ha mutilato' },
+    summary: {
+      en: 'The leader of the Brave Companions, who have gone over to the Starks. Jaime offers him his father’s gold, and Vargo sends Tywin a message instead: Jaime’s sword hand, cut off.',
+      it: 'Il capo dei Bravi Camerati, passati dalla parte degli Stark. Jaime gli offre l’oro di suo padre, e Vargo manda invece a Tywin un messaggio: la mano della spada di Jaime, tagliata.',
+    },
+  },
+  jaiRorge165: {
+    character: 'rorge',
+    type: { en: 'Sellsword', it: 'Mercenario' },
+    summary: {
+      en: 'One of the Brave Companions who take him. He punches Jaime in the stomach.',
+      it: 'Uno dei Bravi Camerati che lo catturano. Gli tira un pugno allo stomaco.',
+    },
+  },
+  jaiCleos165: {
+    character: 'cleos-frey',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, killed on the road when outlaws’ arrows struck him and his horse dragged him.',
+      it: 'Suo cugino, ucciso lungo la strada quando le frecce dei fuorilegge lo hanno colpito e il suo cavallo lo ha trascinato.',
+    },
+  },
+  jaiRoose175: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The northern lord holding Harrenhal. Disgusted that Vargo’s men cut off his hand, he has Qyburn clean and bind the stump.',
+      it: 'Il lord del Nord che tiene Harrenhal. Disgustato che gli uomini di Vargo gli abbiano tagliato la mano, gli fa pulire e fasciare il moncherino da Qyburn.',
+    },
+  },
+  jaiQyburn175: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man who cleans and bandages his stump on Roose Bolton’s orders. Jaime asks him to see to Brienne’s wounds too.',
+      it: 'L’uomo che gli pulisce e gli fascia il moncherino per ordine di Roose Bolton. Jaime gli chiede di occuparsi anche delle ferite di Brienne.',
+    },
+  },
+  jaiVargo175: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor who maimed him', it: 'Carceriere che lo ha mutilato' },
+    summary: {
+      en: 'The sellsword who had his hand cut off and brings him to Harrenhal. Jaime means to pay that debt.',
+      it: 'Il mercenario che gli ha fatto tagliare la mano e lo porta a Harrenhal. Jaime intende saldare quel debito.',
+    },
+  },
+  jaiBrienne175: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'The woman taken with him. When the sellswords come to rape her on the road, he shouts about her ransom loud enough for Vargo to hear, and she thanks him.',
+      it: 'La donna catturata con lui. Quando i mercenari vengono a violentarla lungo la strada, lui grida del suo riscatto abbastanza forte da farsi sentire da Vargo, e lei lo ringrazia.',
+    },
+  },
+  jaiBrienne181: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'In the bathhouse at Harrenhal he tells her why he killed King Aerys, a story he has told no one. Then the heat makes him faint, and she calls for Qyburn.',
+      it: 'Nel bagno di Harrenhal le racconta perché ha ucciso re Aerys, una storia che non ha mai raccontato a nessuno. Poi il caldo lo fa svenire, e lei chiama Qyburn.',
+    },
+  },
+  jaiRoose181: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The lord who will send him to his father if Jaime clears him of the lost hand. He leaves Brienne to Vargo.',
+      it: 'Il lord che lo manderà da suo padre se Jaime lo scagionerà per la mano perduta. Lascia Brienne a Vargo.',
+    },
+  },
+  jaiVargo181: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor who maimed him', it: 'Carceriere che lo ha mutilato' },
+    summary: {
+      en: 'The sellsword who maimed him. Vargo meant to hand him over to Lord Karstark for a reward, not knowing that Robb Stark had beheaded him.',
+      it: 'Il mercenario che lo ha mutilato. Vargo voleva consegnarlo a lord Karstark in cambio di una ricompensa, senza sapere che Robb Stark lo aveva fatto decapitare.',
+    },
+  },
+  jaiRickard181: {
+    character: 'rickard-karstark',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The lord who wanted him dead for his sons. Roose Bolton tells him that Robb Stark has beheaded him.',
+      it: 'Il lord che lo voleva morto per i suoi figli. Roose Bolton gli dice che Robb Stark lo ha fatto decapitare.',
+    },
+  },
+  jaiBrienne188: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he saves', it: 'Donna che salva' },
+    summary: {
+      en: 'He turns his escort back to Harrenhal for her, and jumps into the bear pit where Vargo has thrown her. When she asks why he came back, he says he dreamed of her.',
+      it: 'Fa tornare indietro la sua scorta fino a Harrenhal per lei, e salta nella fossa dell’orso dove Vargo l’ha gettata. Quando lei gli chiede perché sia tornato, risponde di averla sognata.',
+    },
+  },
+  jaiWalton188: {
+    character: 'steelshanks-walton',
+    type: { en: 'Escort captain', it: 'Capitano della scorta' },
+    summary: {
+      en: 'The captain of the two hundred Dreadfort men taking him to King’s Landing. Jaime makes him turn back by threatening to tell his father that it was Walton who cut off his hand.',
+      it: 'Il capitano dei duecento uomini di Forte Terrore che lo portano ad Approdo del Re. Jaime lo costringe a tornare indietro minacciando di dire a suo padre che è stato Walton a tagliargli la mano.',
+    },
+  },
+  jaiQyburn188: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The healer riding with his escort. He tells Jaime that Brienne’s father has offered Vargo a ransom, and that Vargo wants more.',
+      it: 'Il guaritore che viaggia con la sua scorta. Racconta a Jaime che il padre di Brienne ha offerto un riscatto a Vargo, e che Vargo vuole di più.',
+    },
+  },
+  jaiVargo188: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor who maimed him', it: 'Carceriere che lo ha mutilato' },
+    summary: {
+      en: 'The sellsword who maimed him, now holding Harrenhal, his ear bitten off by Brienne. Outnumbered, he asks Jaime to tell his father he was merciful.',
+      it: 'Il mercenario che lo ha mutilato, ora padrone di Harrenhal, con un orecchio staccato a morsi da Brienne. In inferiorità numerica, chiede a Jaime di dire a suo padre che è stato misericordioso.',
+    },
+  },
+  jaiCatelyn195: {
+    character: 'catelyn-stark',
+    type: { en: 'Liberator', it: 'Liberatrice' },
+    summary: {
+      en: 'The lady who freed him from Riverrun’s dungeons, on his oath to have her daughters sent home. She was killed at the Twins.',
+      it: 'La lady che lo ha liberato dalle segrete di Delta delle Acque, in cambio del giuramento di far tornare a casa le sue figlie. È stata uccisa alle Torri Gemelle.',
+    },
+  },
+  // Roose Bolton, the show
+  rooRobb22: {
+    character: 'robb-stark',
+    type: { en: 'Liege', it: 'Signore' },
+    summary: {
+      en: 'The king he serves. Roose brings the news that Robb’s grandfather has died and that Winterfell has burned, and Robb leaves him to hold Harrenhal.',
+      it: 'Il re che serve. Roose porta la notizia che il nonno di Robb è morto e che Grande Inverno è stata data alle fiamme, e Robb gli lascia Harrenhal da tenere.',
+    },
+  },
+  rooJaime25: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, brought to Harrenhal by his men without his sword hand. Angry at the maiming, Roose makes him wait for news of his sister.',
+      it: 'Lo Sterminatore di re, portato a Harrenhal dai suoi uomini senza la mano della spada. Irritato per la mutilazione, Roose lo fa attendere per le notizie di sua sorella.',
+    },
+  },
+  rooQyburn25: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The healer he sends for to treat Jaime’s stump.',
+      it: 'Il guaritore che fa chiamare per curare il moncherino di Jaime.',
+    },
+  },
+  rooBrienne25: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman who was escorting Jaime, brought in with him.',
+      it: 'La donna che scortava Jaime, portata lì con lui.',
+    },
+  },
+  rooJaime26: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner he frees', it: 'Prigioniero che libera' },
+    summary: {
+      en: 'The Kingslayer. Over dinner Roose agrees to send him to King’s Landing, if Jaime tells his father that Roose had no part in the lost hand.',
+      it: 'Lo Sterminatore di re. A cena Roose accetta di mandarlo ad Approdo del Re, se Jaime dirà a suo padre che Roose non ha avuto parte nella mano perduta.',
+    },
+  },
+  rooBrienne26: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Jaime’s escort, whom he keeps at Harrenhal to charge with treason.',
+      it: 'La scorta di Jaime, che trattiene a Harrenhal per accusarla di tradimento.',
+    },
+  },
+  rooRobb29: {
+    character: 'robb-stark',
+    type: { en: 'King he betrayed', it: 'Re che ha tradito' },
+    summary: {
+      en: 'The king he served. At the Twins, when the wedding feast turned into a massacre, Roose stabbed him in the heart with the Lannisters’ regards.',
+      it: 'Il re che serviva. Alle Torri Gemelle, quando il banchetto di nozze è diventato una strage, Roose lo ha pugnalato al cuore portandogli i saluti dei Lannister.',
+    },
+  },
+  rooCatelyn29: {
+    character: 'catelyn-stark',
+    type: { en: 'Lady at his side', it: 'Lady al suo fianco' },
+    summary: {
+      en: 'Robb’s mother, seated beside him at the feast. She found the mail under his sleeve and slapped him, and was killed in the massacre.',
+      it: 'La madre di Robb, seduta accanto a lui al banchetto. Ha scoperto la cotta di maglia sotto la sua manica e lo ha schiaffeggiato, ed è stata uccisa nella strage.',
+    },
+  },
+  rooWalder29: {
+    character: 'walder-frey',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The lord of the Twins, with whom he plotted against the Starks. At the wedding feast Walder gives the signal for the slaughter.',
+      it: 'Il lord delle Torri Gemelle, con cui ha tramato contro gli Stark. Al banchetto di nozze è Walder a dare il segnale della strage.',
+    },
+  },
+  rooWalder30: {
+    character: 'walder-frey',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The lord of the Twins, who gloats with him the morning after. Walder is to have Riverrun, and Roose is named Warden of the North.',
+      it: 'Il lord delle Torri Gemelle, che la mattina dopo gongola con lui. A Walder spetterà Delta delle Acque, e Roose viene nominato Protettore del Nord.',
+    },
+  },
+  rooRamsay30: {
+    character: 'ramsay-snow',
+    type: { en: 'Bastard son', it: 'Figlio bastardo' },
+    summary: {
+      en: 'His bastard son, who burned Winterfell and let the ironborn take the blame, and who has Theon Greyjoy captive.',
+      it: 'Suo figlio bastardo, che ha dato alle fiamme Grande Inverno lasciando la colpa agli uomini di ferro, e che tiene prigioniero Theon Greyjoy.',
+    },
+  },
+  // Roose Bolton, the books
+  rooJaime175: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, brought to him by Vargo Hoat with his sword hand cut off. Disgusted, Roose has Qyburn clean and bind the stump.',
+      it: 'Lo Sterminatore di re, che Vargo Hoat gli porta con la mano della spada tagliata. Disgustato, Roose fa pulire e fasciare il moncherino da Qyburn.',
+    },
+  },
+  rooVargo175: {
+    character: 'vargo-hoat',
+    type: { en: 'Hired captain', it: 'Capitano assoldato' },
+    summary: {
+      en: 'The sellsword captain in his pay, who brings him Jaime maimed.',
+      it: 'Il capitano mercenario al suo soldo, che gli porta Jaime mutilato.',
+    },
+  },
+  rooQyburn175: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man he sets to clean and bandage Jaime’s stump.',
+      it: 'L’uomo a cui affida la pulizia e la fasciatura del moncherino di Jaime.',
+    },
+  },
+  rooJaime181: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner he frees', it: 'Prigioniero che libera' },
+    summary: {
+      en: 'The Kingslayer. Roose will send him to his father, if Jaime tells Tywin that Roose had no part in the lost hand.',
+      it: 'Lo Sterminatore di re. Roose lo manderà da suo padre, se Jaime dirà a Tywin che Roose non ha avuto parte nella mano perduta.',
+    },
+  },
+  rooBrienne181: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Jaime’s escort, who asks him about Arya Stark. He tells her the girl was lost for a time but has been found, and leaves Brienne to Vargo.',
+      it: 'La scorta di Jaime, che gli chiede notizie di Arya Stark. Le risponde che la ragazza si era persa per un po’ ma è stata ritrovata, e lascia Brienne a Vargo.',
+    },
+  },
+  rooVargo181: {
+    character: 'vargo-hoat',
+    type: { en: 'Hired captain', it: 'Capitano assoldato' },
+    summary: {
+      en: 'The sellsword he gave Harrenhal to, a stranger who does not know the gift is poisoned. Vargo hoped to sell Jaime to Lord Karstark, whom Robb Stark has beheaded.',
+      it: 'Il mercenario a cui ha dato Harrenhal, uno straniero che non sa che il dono è avvelenato. Vargo sperava di vendere Jaime a lord Karstark, che Robb Stark ha fatto decapitare.',
+    },
+  },
+  rooWalder181: {
+    character: 'walder-frey',
+    type: { en: 'Father-in-law', it: 'Suocero' },
+    summary: {
+      en: 'The lord of the Twins, whose Walda he has wed. Roose chose her, he says, because Walder offered her weight in silver.',
+      it: 'Il lord delle Torri Gemelle, la cui Walda ha sposato. Dice di averla scelta perché Walder gli ha offerto il suo peso in argento.',
+    },
+  },
+  rooJaime188: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner he frees', it: 'Prigioniero che libera' },
+    summary: {
+      en: 'The Kingslayer, whom he sends to King’s Landing under escort. Roose sends his regards to Tywin, and Jaime sends his own to Robb Stark.',
+      it: 'Lo Sterminatore di re, che manda ad Approdo del Re sotto scorta. Roose manda i suoi saluti a Tywin, e Jaime manda i propri a Robb Stark.',
+    },
+  },
+  rooWalton188: {
+    character: 'steelshanks-walton',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'The man he puts at the head of two hundred Dreadfort men, to take Jaime to King’s Landing.',
+      it: 'L’uomo che mette a capo di duecento uomini di Forte Terrore, per portare Jaime ad Approdo del Re.',
+    },
+  },
+  rooVargo188: {
+    character: 'vargo-hoat',
+    type: { en: 'Hired captain', it: 'Capitano assoldato' },
+    summary: {
+      en: 'The sellsword he leaves Harrenhal to when he marches for the Twins.',
+      it: 'Il mercenario a cui lascia Harrenhal quando marcia verso le Torri Gemelle.',
+    },
+  },
+  rooRobb195: {
+    character: 'robb-stark',
+    type: { en: 'Liege', it: 'Signore' },
+    summary: {
+      en: 'The king he served in the war, killed at the Twins during the wedding feast.',
+      it: 'Il re che ha servito in guerra, ucciso alle Torri Gemelle durante il banchetto di nozze.',
+    },
+  },
+  rooCatelyn195: {
+    character: 'catelyn-stark',
+    type: { en: 'Lady at his side', it: 'Lady al suo fianco' },
+    summary: {
+      en: 'Robb’s mother, seated beside him at the wedding feast, killed in the hall.',
+      it: 'La madre di Robb, seduta accanto a lui al banchetto di nozze, uccisa nella sala.',
+    },
+  },
+  // Rorge, the books
+  rorJaime165: {
+    character: 'jaime-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, whom the Brave Companions take on the road. Rorge punches him in the stomach.',
+      it: 'Lo Sterminatore di re, che i Bravi Camerati catturano lungo la strada. Rorge gli tira un pugno allo stomaco.',
+    },
+  },
+  rorVargo165: {
+    character: 'vargo-hoat',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'The leader of the Brave Companions, whose men he rides with now.',
+      it: 'Il capo dei Bravi Camerati, con i cui uomini ora cavalca.',
+    },
+  },
+  rorBrienne165: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman escorting Jaime, seized by four of the sellswords.',
+      it: 'La donna che scortava Jaime, afferrata da quattro dei mercenari.',
+    },
+  },
+  // Varys and Janos Slynt, the books: Jacelyn Bywater in the past tense
+  varTyrion148: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'Tyrion, no longer Hand now that his father holds the office. Varys told him he served the realm, the king and him, and Tyrion never trusted him.',
+      it: 'Tyrion, che non è più Primo Cavaliere ora che la carica è di suo padre. Varys gli aveva detto di servire il regno, il re e lui, e Tyrion non si è mai fidato di lui.',
+    },
+  },
+  varJacelyn148: {
+    character: 'jacelyn-bywater',
+    type: { en: 'Man he backed', it: 'Uomo che ha sostenuto' },
+    summary: {
+      en: 'The knight he recommended to Tyrion to lead the City Watch. Jacelyn was killed by his own men in the battle on the Blackwater.',
+      it: 'Il cavaliere che aveva raccomandato a Tyrion per guidare la Guardia cittadina. Jacelyn è stato ucciso dai suoi stessi uomini nella battaglia delle Acque Nere.',
+    },
+  },
+  janTyrion148: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Hand who exiled him',
+      it: 'Primo Cavaliere che lo ha esiliato',
+    },
+    summary: {
+      en: 'The Hand at the time, who dined him, questioned him about Eddard’s death and the murder of Robert’s baby daughter, then sent him to the Wall.',
+      it: 'Il Primo Cavaliere di allora, che lo ha invitato a cena, lo ha interrogato sulla morte di Eddard e sulla figlia neonata di Robert uccisa, poi lo ha mandato alla Barriera.',
+    },
+  },
+  janJacelyn148: {
+    character: 'jacelyn-bywater',
+    type: { en: 'Successor', it: 'Successore' },
+    summary: {
+      en: 'The knight who took over the City Watch from him, met at the door as Janos was led away. He was killed by his own men in the battle on the Blackwater.',
+      it: 'Il cavaliere che gli è subentrato al comando della Guardia cittadina, incontrato sulla porta mentre Janos veniva portato via. È stato ucciso dai suoi stessi uomini nella battaglia delle Acque Nere.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -22845,6 +23364,109 @@ export const season1Relationships = {
         riverlands2.rooWalder,
       ],
     },
+    // Stage 3 (#1655). The show: "Dark Wings, Dark Words" (22) to "Mhysa"
+    // (30); Robb and Catelyn die at the Twins in "The Rains of Castamere"
+    // (29), where the show has Roose kill Robb. The books: Jaime IV to VI
+    // (175, 181 and 188) and Catelyn VII (195), whose cards name no killer
+    // (owner, 2026-11-28).
+    {
+      episode: 22,
+      chapter: 165,
+      source: 'episode',
+      value: [harrenhal3.rooRobb22],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'episode',
+      value: [
+        harrenhal3.rooJaime25,
+        harrenhal3.rooQyburn25,
+        harrenhal3.rooBrienne25,
+        harrenhal3.rooRobb22,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 181,
+      source: 'episode',
+      value: [
+        harrenhal3.rooJaime26,
+        harrenhal3.rooBrienne26,
+        harrenhal3.rooQyburn25,
+        harrenhal3.rooRobb22,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'episode',
+      value: [
+        harrenhal3.rooRobb29,
+        harrenhal3.rooCatelyn29,
+        harrenhal3.rooWalder29,
+        harrenhal3.rooJaime26,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 196,
+      source: 'episode',
+      value: [
+        harrenhal3.rooWalder30,
+        harrenhal3.rooRamsay30,
+        harrenhal3.rooRobb29,
+        harrenhal3.rooCatelyn29,
+        harrenhal3.rooJaime26,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'chapter',
+      value: [
+        harrenhal3.rooJaime175,
+        harrenhal3.rooVargo175,
+        harrenhal3.rooQyburn175,
+        riverlands2.rooWalder,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 181,
+      source: 'chapter',
+      value: [
+        harrenhal3.rooJaime181,
+        harrenhal3.rooBrienne181,
+        harrenhal3.rooVargo181,
+        harrenhal3.rooWalder181,
+        harrenhal3.rooQyburn175,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal3.rooJaime188,
+        harrenhal3.rooWalton188,
+        harrenhal3.rooVargo188,
+        harrenhal3.rooWalder181,
+        harrenhal3.rooQyburn175,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'chapter',
+      value: [
+        harrenhal3.rooRobb195,
+        harrenhal3.rooCatelyn195,
+        harrenhal3.rooWalder181,
+        harrenhal3.rooJaime188,
+        harrenhal3.rooWalton188,
+      ],
+    },
   ],
   // Show: "The Pointy End" gives him the vanguard, and "Fire and Blood" has
   // him among the lords who name Robb king. Books: Catelyn VIII, at the
@@ -24790,6 +25412,139 @@ export const season1Relationships = {
         riverlands2.jaiRickard129,
       ],
     },
+    // Stage 3 (#1655). The show: "Dark Wings, Dark Words" (22) to "Mhysa"
+    // (30). The books: Jaime I (145), III to VI (165, 175, 181 and 188),
+    // and Catelyn VII (195), where Catelyn dies.
+    {
+      episode: 22,
+      chapter: 165,
+      source: 'episode',
+      value: [harrenhal3.jaiBrienne22],
+    },
+    {
+      episode: 23,
+      chapter: 175,
+      source: 'episode',
+      value: [harrenhal3.jaiBrienne23, harrenhal3.jaiTywin23],
+    },
+    {
+      episode: 25,
+      chapter: 181,
+      source: 'episode',
+      value: [
+        harrenhal3.jaiRoose25,
+        harrenhal3.jaiQyburn25,
+        harrenhal3.jaiBrienne25,
+        harrenhal3.jaiCersei25,
+        harrenhal3.jaiTywin23,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 181,
+      source: 'episode',
+      value: [
+        harrenhal3.jaiRoose26,
+        harrenhal3.jaiQyburn25,
+        harrenhal3.jaiBrienne25,
+        harrenhal3.jaiCersei25,
+        harrenhal3.jaiTywin23,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'episode',
+      value: [
+        harrenhal3.jaiBrienne27,
+        harrenhal3.jaiQyburn27,
+        harrenhal3.jaiRoose27,
+        harrenhal3.jaiCersei25,
+        harrenhal3.jaiTywin23,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 196,
+      source: 'episode',
+      value: [
+        harrenhal3.jaiCersei30,
+        harrenhal3.jaiBrienne27,
+        harrenhal3.jaiQyburn27,
+        harrenhal3.jaiRoose27,
+        harrenhal3.jaiTywin23,
+      ],
+    },
+    {
+      episode: 22,
+      chapter: 145,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne145,
+        harrenhal3.jaiCleos145,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 23,
+      chapter: 165,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne165,
+        harrenhal3.jaiVargo165,
+        harrenhal3.jaiRorge165,
+        harrenhal3.jaiCleos165,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiRoose175,
+        harrenhal3.jaiQyburn175,
+        harrenhal3.jaiVargo175,
+        harrenhal3.jaiBrienne175,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 181,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne181,
+        harrenhal3.jaiRoose181,
+        harrenhal3.jaiVargo181,
+        harrenhal3.jaiRickard181,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne188,
+        harrenhal3.jaiWalton188,
+        harrenhal3.jaiQyburn188,
+        harrenhal3.jaiVargo188,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne188,
+        harrenhal3.jaiWalton188,
+        harrenhal3.jaiQyburn188,
+        harrenhal3.jaiVargo188,
+        harrenhal3.jaiCatelyn195,
+      ],
+    },
   ],
   'tywin-lannister': [
     {
@@ -25998,6 +26753,19 @@ export const season1Relationships = {
         kingsLanding3.varRosDead,
       ],
     },
+    // Jacelyn in the past tense from Tyrion I (148), where the books tell
+    // his death (#1655). Episode 20, his death pair, only orders it.
+    {
+      episode: 20,
+      chapter: 148,
+      source: 'chapter',
+      value: [
+        harrenhal3.varTyrion148,
+        harrenhal3.varJacelyn148,
+        kingsLanding2.varGendry,
+        kingsLanding2.varCerseiBastards,
+      ],
+    },
     // The books: Tyrion II (156).
     {
       episode: 22,
@@ -26165,6 +26933,14 @@ export const season1Relationships = {
       chapter: 82,
       source: 'chapter',
       value: [kingsLanding2.janTyrionBook, kingsLanding2.janJacelyn],
+    },
+    // Stage 3 (#1655): Jacelyn in the past tense from Tyrion I (148), where
+    // the books tell his death. Episode 20, his death pair, only orders it.
+    {
+      episode: 20,
+      chapter: 148,
+      source: 'chapter',
+      value: [harrenhal3.janTyrion148, harrenhal3.janJacelyn148],
     },
   ],
   'gendry': [
@@ -27329,6 +28105,18 @@ export const season1Relationships = {
         riverlands2.rorRobett,
         riverlands2.rorJaqenFree,
         riverlands2.rorBiterFree,
+      ],
+    },
+    // Stage 3 (#1655). Books only: Jaime III (165), where he rides with the
+    // Brave Companions. Episode 23 only orders it.
+    {
+      episode: 23,
+      chapter: 165,
+      source: 'chapter',
+      value: [
+        harrenhal3.rorJaime165,
+        harrenhal3.rorVargo165,
+        harrenhal3.rorBrienne165,
       ],
     },
   ],

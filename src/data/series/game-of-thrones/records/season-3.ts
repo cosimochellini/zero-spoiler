@@ -1108,6 +1108,7 @@ export const season3: ThronesSaga = {
     },
     // #1637: Jaime, Brienne and Harrenhal.
     'qyburn': {
+      relationships: season3Relationships.qyburn,
       // The gate texts hold what both media tell at his gates: the show's
       // 21 has him give his name to Robb while Talisa tends his wound, the
       // books' 175 has Roose Bolton set him to clean Jaime's stump. What he
@@ -1182,6 +1183,7 @@ export const season3: ThronesSaga = {
       ],
     },
     'steelshanks-walton': {
+      relationships: season3Relationships['steelshanks-walton'],
       role: [
         {
           episode: 27,
