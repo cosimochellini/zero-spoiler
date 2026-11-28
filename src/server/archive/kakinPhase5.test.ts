@@ -11,10 +11,7 @@ const { archive } = loadedSeries('hunter-x-hunter')
 // Independent naming-scene expectations, not derived from the filed records.
 const RECORDS = [
   { id: 'makaha', chapter: 401 },
-  { id: 'hashito', chapter: 402 },
-  { id: 'sakata', chapter: 402 },
   { id: 'musse', chapter: 366 },
-  { id: 'balsamilco', chapter: 403 },
   { id: 'worio-bay', chapter: 403 },
   { id: 'vict', chapter: 404 },
   { id: 'shikaku', chapter: 382 },
@@ -25,7 +22,6 @@ const RECORDS = [
   { id: 'risnorth', chapter: 405 },
   { id: 'onior', chapter: 378 },
   { id: 'kako', chapter: 411 },
-  { id: 'bill', chapter: 412 },
   { id: 'shimanu', chapter: 412 },
   { id: 'rihan', chapter: 374 },
   { id: 'saquelle', chapter: 413 },

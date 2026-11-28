@@ -45,6 +45,22 @@ const NINTH_GUARDS: Pair = {
   },
 }
 
+// #1141 and #1142: the owner-checked naming scenes of the deferred candidates.
+function at(chapter: number): Dated {
+  return { episode: 148, chapter, source: 'chapter' }
+}
+
+interface Dated {
+  chapter: number
+  episode: 148
+  source: 'chapter'
+}
+
+const WOBLE_HUNTERS = {
+  it: 'Associazione Hunter, scorta di Woble',
+  en: 'Hunter Association, Woble’s bodyguards',
+}
+
 /** One of two attendees sent to the class together, each the other's colleague. */
 function classmate(pair: Pair, partner: string): Dossier {
   return {
@@ -317,9 +333,61 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'slakka', tint: 'violet' },
     },
+    {
+      id: 'woody',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 359,
+      name: { it: 'Woody', en: 'Woody' },
+      summary: {
+        it: 'Una delle guardie assegnate a Oito e Woble. Viene trovato morto in un bagno, senza più sangue in corpo.',
+        en: 'One of the guards assigned to Oito and Woble. He is found dead in a bathroom, with all his blood drained.',
+      },
+      visual: { art: 'woody', tint: 'violet' },
+    },
+    {
+      id: 'sayird',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 360,
+      name: { it: 'Sayird', en: 'Sayird' },
+      summary: {
+        it: 'Un Hunter assunto come guardia del corpo di Woble. Una bestia di Nen gli si attacca e lo spinge ad accoltellare tre persone.',
+        en: 'A Hunter hired as Woble’s bodyguard. A Nen beast attaches itself to him and drives him to stab three people.',
+      },
+      visual: { art: 'sayird', tint: 'violet' },
+    },
+    {
+      id: 'sevanti-hui-guo-rou',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 360,
+      name: { it: 'Sevanchi Hoicoro', en: 'Sevanti Hui Guo Rou' },
+      summary: {
+        it: 'Settima regina di Cakin, una delle otto mogli del re, madre di Momoze e Marayam.',
+        en: 'Seventh Queen of Kakin, one of the king’s eight wives and the mother of Momoze and Marayam.',
+      },
+      visual: { art: 'sevanti-hui-guo-rou', tint: 'violet' },
+    },
+    {
+      id: 'kurton',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 148,
+      revealedAtChapter: 361,
+      name: { it: 'Kurton', en: 'Kurton' },
+      summary: {
+        it: 'Un Hunter assunto come guardia del corpo di Woble, ucciso da Sayird. La sua capacità di materializzazione poteva portare Oito e Woble giù dalla nave.',
+        en: 'A Hunter hired as Woble’s bodyguard, killed by Sayird. His Conjuration ability could have taken Oito and Woble off the ship.',
+      },
+      visual: { art: 'kurton', tint: 'violet' },
+    },
   ],
   dossiers: {
-    tokarine: {
+    'tokarine': {
       role: { it: 'Hunter addetta ai trasporti', en: 'Transport Hunter' },
       log: {
         it: 'Partecipa alla riunione sui trasporti della spedizione. La sua capacità non permette il teletrasporto e trasporta poche persone.',
@@ -354,7 +422,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    vincent: {
+    'vincent': {
       role: { it: 'Guardia del primo principe', en: 'First Prince’s guard' },
       log: {
         it: 'Si presenta alla porta degli alloggi del principe più giovane. Entra e uccide una domestica, sostenendo di essersi difeso.',
@@ -393,7 +461,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    barrigen: {
+    'barrigen': {
       role: {
         it: 'Guardia del tredicesimo principe',
         en: 'Thirteenth Prince’s guard',
@@ -434,7 +502,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    belerainte: {
+    'belerainte': {
       role: {
         it: 'Hunter e guardia del tredicesimo principe',
         en: 'Hunter and Thirteenth Prince’s guard',
@@ -478,7 +546,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    danjin: {
+    'danjin': {
       role: { it: 'Guardia del quarto principe', en: 'Fourth Prince’s guard' },
       log: {
         it: 'Partecipa al corso di Nen e cerca di fermare il collega che provoca l’insegnante. Si scusa per il suo comportamento.',
@@ -518,7 +586,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    furykov: {
+    'furykov': {
       role: { it: 'Soldato del primo principe', en: 'First Prince’s soldier' },
       log: {
         it: 'Si presenta al corso pur sapendo già usare il Nen. Studia l’aura degli altri partecipanti e dell’insegnante.',
@@ -559,9 +627,9 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    illardia: classmate(ELEVENTH_MAIDS, 'ladiolus'),
-    ladiolus: classmate(ELEVENTH_MAIDS, 'illardia'),
-    loberry: {
+    'illardia': classmate(ELEVENTH_MAIDS, 'ladiolus'),
+    'ladiolus': classmate(ELEVENTH_MAIDS, 'illardia'),
+    'loberry': {
       role: { it: 'Domestica del decimo principe', en: 'Tenth Prince’s maid' },
       log: {
         it: 'Durante il corso di Nen vede una donna che gli altri non riescono a vedere. Il suo grido distrae i presenti.',
@@ -601,7 +669,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    longhi: {
+    'longhi': {
       role: { it: 'Guardia del quinto principe', en: 'Fifth Prince’s guard' },
       log: {
         it: 'Partecipa al corso di Nen con l’incarico di reclutare l’insegnante. Discute con il collega come trattare in segreto.',
@@ -639,7 +707,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    maor: {
+    'maor': {
       role: { it: 'Guardia del quinto principe', en: 'Fifth Prince’s guard' },
       log: {
         it: 'Partecipa al corso di Nen con l’incarico di reclutare l’insegnante. Discute con la collega come trattare in segreto.',
@@ -677,7 +745,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    mushaho: {
+    'mushaho': {
       role: { it: 'Guardia dell’ottavo principe', en: 'Eighth Prince’s guard' },
       log: {
         it: 'Si presenta al corso di Nen dopo aver riconosciuto l’importanza dell’incarico. Assiste alla morte di un partecipante.',
@@ -715,7 +783,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    myuhan: {
+    'myuhan': {
       // Found killed by Silent Majority the morning after the class (376, #1136).
       role: { it: 'Guardia del quarto principe', en: 'Fourth Prince’s guard' },
       log: {
@@ -755,7 +823,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    satobi: {
+    'satobi': {
       role: {
         it: 'Guardia del settimo principe',
         en: 'Seventh Prince’s guard',
@@ -799,8 +867,8 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    shedule: classmate(NINTH_GUARDS, 'yuhirai'),
-    tenftory: {
+    'shedule': classmate(NINTH_GUARDS, 'yuhirai'),
+    'tenftory': {
       role: { it: 'Guardia del terzo principe', en: 'Third Prince’s guard' },
       log: {
         it: 'Partecipa al corso di Nen con l’incarico di osservare chi parla con l’insegnante. Tiene d’occhio le altre delegazioni.',
@@ -841,8 +909,8 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    yuhirai: classmate(NINTH_GUARDS, 'shedule'),
-    yuri: {
+    'yuhirai': classmate(NINTH_GUARDS, 'shedule'),
+    'yuri': {
       role: { it: 'Domestica del decimo principe', en: 'Tenth Prince’s maid' },
       log: {
         it: 'Partecipa al corso di Nen. Non vede la donna che spaventa la collega e cerca di capire cosa stia succedendo.',
@@ -880,7 +948,7 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    slakka: {
+    'slakka': {
       role: { it: 'Guardia del terzo principe', en: 'Third Prince’s guard' },
       log: {
         it: 'Viene assegnato alla scorta del principe più giovane. Si presenta a un altro soldato e concorda con lui come sorvegliare le guardie.',
@@ -912,6 +980,177 @@ export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
               summary: {
                 it: 'Viene mandato negli alloggi dove Kurapika presta servizio come guardia.',
                 en: 'He is sent to the quarters where Kurapika serves as a bodyguard.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'woody': {
+      role: { it: 'Guardia di Woble', en: 'Woble’s guard' },
+      log: {
+        it: 'Una guardia lo trova morto in bagno e lo riferisce a Kurapika. Kurapika gli toglie i vestiti e trova fori su tutto il corpo: crede che sia stato un attacco di Nen.',
+        en: 'A guard finds him dead in the bathroom and reports it to Kurapika. Kurapika removes his clothes and finds holes all over his body: he believes it was a Nen attack.',
+      },
+      affiliation: [
+        { ...at(359), value: { it: 'Guardie di Woble', en: 'Woble’s guards' } },
+      ],
+      status: [{ ...at(359), value: 'deceased' }],
+      relationships: [
+        {
+          ...at(359),
+          value: [
+            {
+              character: 'woble-hui-guo-rou',
+              type: { it: 'Principe che proteggeva', en: 'Prince he guarded' },
+              summary: {
+                it: 'Era una delle guardie assegnate al quattordicesimo principe.',
+                en: 'He was one of the guards assigned to the Fourteenth Prince.',
+              },
+            },
+            {
+              character: 'kurapika',
+              type: { it: 'Collega di scorta', en: 'Fellow bodyguard' },
+              summary: {
+                it: 'Kurapika esamina il suo corpo e capisce che è stato ucciso con il Nen.',
+                en: 'Kurapika examines his body and concludes that Nen killed him.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'sayird': {
+      role: { it: 'Guardia del corpo di Woble', en: 'Woble’s bodyguard' },
+      log: {
+        it: 'Interrogato da Kurapika, dice la verità: non sapeva nulla della guerra di successione. Poi una bestia di Nen gli chiede se è libero, e lui accoltella le due guardie legate e un collega.',
+        en: 'Questioned by Kurapika, he tells the truth: he knew nothing about the succession war. Then a Nen beast asks him if he is free, and he stabs the two bound guards and a colleague.',
+      },
+      affiliation: [{ ...at(360), value: WOBLE_HUNTERS }],
+      status: [
+        { ...at(360), value: 'alive' },
+        // Arrested by the royal army for the three killings (361).
+        { ...at(361), value: 'captured' },
+      ],
+      relationships: [
+        {
+          ...at(360),
+          value: [
+            {
+              character: 'kurapika',
+              type: { it: 'Collega di scorta', en: 'Fellow bodyguard' },
+              summary: {
+                it: 'Kurapika lo interroga con la sua catena.',
+                en: 'Kurapika questions him with his chain.',
+              },
+            },
+            {
+              character: 'bill',
+              type: { it: 'Collega di scorta', en: 'Fellow bodyguard' },
+              summary: {
+                it: 'Bill lo affronta dopo le coltellate e gli punta contro la pistola.',
+                en: 'Bill confronts him after the stabbing and draws his gun on him.',
+              },
+            },
+          ],
+        },
+        {
+          ...at(361),
+          value: [
+            {
+              character: 'kurapika',
+              type: { it: 'Collega di scorta', en: 'Fellow bodyguard' },
+              summary: {
+                it: 'Kurapika lo immobilizza e gli ruba la capacità con la sua catena.',
+                en: 'Kurapika pins him down and steals his ability with his chain.',
+              },
+            },
+            {
+              character: 'kurton',
+              type: { it: 'Collega che uccide', en: 'Colleague he kills' },
+              summary: {
+                it: 'Lo accoltella mentre la bestia di Nen lo controlla.',
+                en: 'He stabs him while the Nen beast controls him.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'sevanti-hui-guo-rou': {
+      role: { it: 'Settima regina di Cakin', en: 'Seventh Queen of Kakin' },
+      log: {
+        it: 'Il suo nome compare nello schema delle regine e dei principi. È la madre del dodicesimo e del tredicesimo principe.',
+        en: 'Her name appears in the diagram of the queens and princes. She is the mother of the Twelfth and Thirteenth Princes.',
+      },
+      affiliation: [
+        {
+          ...at(360),
+          value: { it: 'Famiglia reale di Cakin', en: 'Kakin royal family' },
+        },
+      ],
+      status: [{ ...at(360), value: 'alive' }],
+      relationships: [
+        {
+          ...at(360),
+          value: [
+            {
+              character: 'nasubi-hui-guo-rou',
+              type: { it: 'Marito', en: 'Husband' },
+              summary: {
+                it: 'È una delle otto mogli legittime del re.',
+                en: 'She is one of the king’s eight legal wives.',
+              },
+            },
+            {
+              character: 'momoze-hui-guo-rou',
+              type: { it: 'Figlio o figlia', en: 'Child' },
+              summary: {
+                it: 'Ha avuto Momoze dal re.',
+                en: 'Momoze is her child with the king.',
+              },
+            },
+            {
+              character: 'marayam-hui-guo-rou',
+              type: { it: 'Figlio o figlia', en: 'Child' },
+              summary: {
+                it: 'Ha avuto Marayam dal re.',
+                en: 'Marayam is her child with the king.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+    'kurton': {
+      role: { it: 'Guardia del corpo di Woble', en: 'Woble’s bodyguard' },
+      log: {
+        it: 'Bill spiega che serviva proprio la sua capacità: poteva trasformarsi in una barca o in un’auto per cinque persone e portarle via dalla nave.',
+        en: 'Bill explains that his was the ability they needed: he could turn into a boat or a car for five people and carry them off the ship.',
+      },
+      affiliation: [{ ...at(361), value: WOBLE_HUNTERS }],
+      status: [{ ...at(361), value: 'deceased' }],
+      relationships: [
+        {
+          ...at(361),
+          value: [
+            {
+              character: 'sayird',
+              type: {
+                it: 'Collega che lo uccide',
+                en: 'Colleague who kills him',
+              },
+              summary: {
+                it: 'Sayird lo accoltella mentre una bestia di Nen lo controlla.',
+                en: 'Sayird stabs him while a Nen beast controls him.',
+              },
+            },
+            {
+              character: 'bill',
+              type: { it: 'Collega di scorta', en: 'Fellow bodyguard' },
+              summary: {
+                it: 'Bill dice che la sua capacità era la via di fuga più necessaria.',
+                en: 'Bill says his ability was the escape route they needed most.',
               },
             },
           ],

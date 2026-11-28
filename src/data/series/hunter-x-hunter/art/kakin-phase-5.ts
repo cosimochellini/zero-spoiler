@@ -9,6 +9,7 @@ import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 
 import {
   BESIDE_THE_BEAST,
+  PINION,
   PINION_HAND,
   ROBE_COLLAR,
   SKULL,
@@ -132,6 +133,65 @@ const MUSSE_JACKET: Stroke[] = [
   { d: 'M122 156 l8 -6 M130 170 l8 -6 M136 182 l8 -6', role: 'ambient' },
 ]
 
+/**
+ * A seed sprouting in a glass of water, the shoot and its two leaves in
+ * tint: what Bill's Erigeron does to a seed.
+ */
+const BILL_GLASS: Stroke[] = [
+  { d: 'M54 76 L60 162 Q60 166 66 166 H94 Q100 166 100 162 L106 76' },
+  { d: ellipse(80, 76, 26, 5) },
+  { d: ellipse(80, 96, 24, 4), role: 'soft' },
+  {
+    d: `${ellipse(80, 152, 7, 4)} M74 155 q-4 5 -2 9 M86 155 q4 5 2 9`,
+    role: 'soft',
+  },
+  {
+    d: 'M80 148 C78 126 84 104 80 62 C79 48 81 40 80 34 M80 50 C68 42 58 46 54 54 C64 58 74 56 80 50 Z M80 40 C90 30 102 32 106 40 C98 46 88 46 80 40 Z',
+    role: 'accent',
+  },
+  { d: 'M96 110 l4 -3 M96 126 l4 -3 M96 142 l4 -3', role: 'ambient' },
+  shadow(80, 176, 40),
+]
+
+/**
+ * The small box Balsamilco opens with a sequence of buttons, in 3/4: its
+ * walls with their thickness, the lid up with the keypad on it, and the
+ * three vials of TSK-17 inside in tint. The box's shape and where its
+ * buttons sit are a frame check.
+ */
+const BALSAMILCO_BOX: Stroke[] = [
+  { d: 'M28 110 L96 96 L132 112 L64 128 Z' },
+  { d: 'M34 110 L96 98.5 L126 112 L64 125', role: 'soft' },
+  { d: 'M28 110 V134 L64 152 V128 M64 152 L132 136 V112' },
+  {
+    d: 'M49 117.3 L95.2 107.5 A3 3 0 0 0 94 101.7 L47.8 111.5 A3 3 0 0 0 49 117.3 Z M57.5 121.8 L103.7 112 A3 3 0 0 0 102.5 106.2 L56.3 116 A3 3 0 0 0 57.5 121.8 Z M66 126.3 L112.2 116.5 A3 3 0 0 0 111 110.7 L64.8 120.5 A3 3 0 0 0 66 126.3 Z',
+    role: 'accent',
+  },
+  {
+    d: 'M96 96 L98 50 L134 66 L132 112 M98 50 L102 47 L138 63 L134 66 M138 63 L136 108 L132 112',
+  },
+  { d: 'M104 62 L128 73 L126 102 L102 91 Z', role: 'soft' },
+  {
+    d: dots([
+      [109, 72],
+      [116, 75],
+      [123, 78],
+      [109, 80],
+      [116, 83],
+      [123, 86],
+      [109, 88],
+      [116, 91],
+      [123, 94],
+    ]),
+    role: 'soft',
+  },
+  {
+    d: 'M72 144 l8 -4 M88 140 l8 -4 M104 136 l8 -4 M118 132 l8 -4',
+    role: 'ambient',
+  },
+  shadow(80, 168, 58),
+]
+
 export const KAKIN_PHASE_5_DRAWINGS = {
   // Queen Oito's light kimono in 3/4, the collar crossed and the obi wound
   // round her, and in her arms the baby, a bundle in tint: she holds her from
@@ -199,9 +259,10 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   ],
 
   // Sakata's 9mm pistol in 3/4 in his hand, the slide in tint, out of the
-  // sleeve of his black suit, fired down at one of the white snakes, drawn
-  // plain: he shoots the snakes on Barrigen's body at the Nen class,
-  // chapter 370 (named in 402). The body is not drawn.
+  // sleeve of his black suit, fired: he shoots at the Nen class, chapter
+  // 370, and again at chapter 376. What he shoots, the snakes of Silent
+  // Majority, is a Nen ability first shown at 370, after his chapter 366
+  // opening, so it is not drawn.
   'sakata': [
     ...moved(
       [
@@ -220,14 +281,8 @@ export const KAKIN_PHASE_5_DRAWINGS = {
         { d: 'M144 92 l6 -7 M148 102 l8 -8', role: 'ambient' },
         { d: 'M30 78 h-8 M32 86 l-7 4 M32 70 l-7 -4', role: 'ambient' },
       ],
-      'rotate(-30 80 90) translate(10 -10)',
+      'translate(0 34) rotate(-30 80 90) translate(10 -10)',
     ),
-    { d: 'M8 190 C20 170 34 192 48 176 C58 164 54 152 66 148' },
-    {
-      d: 'M8 190 C20 170 34 192 48 176 C58 164 54 152 66 148',
-      transform: 'translate(5 6)',
-    },
-    { d: `${ellipse(70, 151, 8, 6)} M8 190 L13 196`, role: 'soft' },
   ],
 
   // An owl-shaped bird of Secret Window perched on the shoulder of Musse's
@@ -251,44 +306,10 @@ export const KAKIN_PHASE_5_DRAWINGS = {
     { d: 'M128 70 l4 -3 M132 100 l4 -3 M132 112 l4 -3', role: 'ambient' },
   ],
 
-  // The small box Balsamilco opens with a sequence of buttons, in 3/4: its
-  // walls with their thickness, the lid up with the keypad on it, and the
-  // three vials of TSK-17 inside in tint, chapter 402 (named in 403). The
-  // box's shape and where its buttons sit are a frame check. No stage for
-  // Halkenburg possessing him: the Chapter 403 synopsis already shows it,
-  // in his own opening chapter, so there is no entry or exit to draw.
-  'balsamilco': [
-    { d: 'M28 110 L96 96 L132 112 L64 128 Z' },
-    { d: 'M34 110 L96 98.5 L126 112 L64 125', role: 'soft' },
-    { d: 'M28 110 V134 L64 152 V128 M64 152 L132 136 V112' },
-    {
-      d: 'M49 117.3 L95.2 107.5 A3 3 0 0 0 94 101.7 L47.8 111.5 A3 3 0 0 0 49 117.3 Z M57.5 121.8 L103.7 112 A3 3 0 0 0 102.5 106.2 L56.3 116 A3 3 0 0 0 57.5 121.8 Z M66 126.3 L112.2 116.5 A3 3 0 0 0 111 110.7 L64.8 120.5 A3 3 0 0 0 66 126.3 Z',
-      role: 'accent',
-    },
-    {
-      d: 'M96 96 L98 50 L134 66 L132 112 M98 50 L102 47 L138 63 L134 66 M138 63 L136 108 L132 112',
-    },
-    { d: 'M104 62 L128 73 L126 102 L102 91 Z', role: 'soft' },
-    {
-      d: dots([
-        [109, 72],
-        [116, 75],
-        [123, 78],
-        [109, 80],
-        [116, 83],
-        [123, 86],
-        [109, 88],
-        [116, 91],
-        [123, 94],
-      ]),
-      role: 'soft',
-    },
-    {
-      d: 'M72 144 l8 -4 M88 140 l8 -4 M104 136 l8 -4 M118 132 l8 -4',
-      role: 'ambient',
-    },
-    shadow(80, 168, 58),
-  ],
+  // The small box Balsamilco opens with a sequence of buttons, the three
+  // vials of TSK-17 inside in tint, chapter 402 (named in 403). Halkenburg
+  // takes over his body from chapter 403 to 417: two stages below.
+  'balsamilco': BALSAMILCO_BOX,
 
   // Worio Bay's left hand held up to Kaiser, back out, the pinion on it in
   // tint, out of the sleeve of his suit, its opening an ellipse at the
@@ -474,23 +495,24 @@ export const KAKIN_PHASE_5_DRAWINGS = {
     ...TURNED_BODY,
   ],
 
-  // A seed sprouting in a glass of water, the shoot and its two leaves in
-  // tint: Bill's Erigeron, which he uses on a seed for each student Kurapika
-  // calls in, chapter 388 (named in 412).
+  // Bill's messy fair hair from behind and a little to his left, pointing
+  // upward, its outline in tint, over the collar of his black suit: the
+  // Hunter guarding Woble who explains parasitic Nen to Kurapika, chapter
+  // 360. The lean of the tufts is a convention.
   'bill': [
-    { d: 'M54 76 L60 162 Q60 166 66 166 H94 Q100 166 100 162 L106 76' },
-    { d: ellipse(80, 76, 26, 5) },
-    { d: ellipse(80, 96, 24, 4), role: 'soft' },
+    { d: TURNED_SKULL },
     {
-      d: `${ellipse(80, 152, 7, 4)} M74 155 q-4 5 -2 9 M86 155 q4 5 2 9`,
-      role: 'soft',
-    },
-    {
-      d: 'M80 148 C78 126 84 104 80 62 C79 48 81 40 80 34 M80 50 C68 42 58 46 54 54 C64 58 74 56 80 50 Z M80 40 C90 30 102 32 106 40 C98 46 88 46 80 40 Z',
+      d: 'M51 80 C44 66 40 52 44 40 C48 48 52 50 56 48 C52 36 54 24 62 14 C62 26 66 32 72 34 C72 22 78 14 88 8 C84 20 86 28 92 32 C98 24 106 22 114 22 C106 30 104 38 106 44 C112 44 116 46 120 50 C112 54 108 58 106 64',
       role: 'accent',
     },
-    { d: 'M96 110 l4 -3 M96 126 l4 -3 M96 142 l4 -3', role: 'ambient' },
-    shadow(80, 176, 40),
+    {
+      d: 'M56 64 C56 56 60 48 66 42 M68 58 C70 48 76 38 84 30 M82 56 C86 48 92 42 100 38 M94 62 C100 56 106 54 112 52',
+      role: 'soft',
+    },
+    { d: TURNED_EAR },
+    { d: 'M104 76 l5 -4 M106 90 l5 -4', role: 'ambient' },
+    { d: TURNED_COLLAR, role: 'soft' },
+    ...TURNED_BODY,
   ],
 
   // Shimanu's oval head from behind and a little to her left, her long hair
@@ -590,6 +612,28 @@ export const KAKIN_PHASE_5_DRAWINGS = {
 
 /** The phase 5 records whose drawing changes in Kakin's chapters (#1158). */
 export const kakinPhaseFiveRedrawn: Redrawings = {
+  balsamilco: [
+    // The same box made small, its vials now soft, under Halkenburg's mark,
+    // the pinion, in tint: Halkenburg's soul takes over Balsamilco's body
+    // when his arrow hits him at the courthouse, chapter 403.
+    {
+      ...KAKIN,
+      chapter: 403,
+      value: [
+        ...moved(softened(BALSAMILCO_BOX), BESIDE_THE_BEAST),
+        ...moved([PINION], 'translate(80 70) scale(2.2) translate(-81 -132)'),
+      ],
+    },
+    // Found tied to a chair in Room 1009, he answers Benjamin's questions
+    // and proves he is himself again, chapter 417: his first drawing again.
+    { ...KAKIN, chapter: 417, value: BALSAMILCO_BOX },
+  ],
+  bill: [
+    // The seed sprouting in its glass of water (`BILL_GLASS`), the shoot and
+    // its two leaves in tint: Erigeron, which he shows on a seed for each
+    // student Kurapika calls in, chapter 388 (named in 412).
+    { ...KAKIN, chapter: 388, value: BILL_GLASS },
+  ],
   musse: [
     // The same jacket shoulder, empty, the owl gone, and his handgun dropped
     // below it in tint: Camilla's Cat's Name crushes the life out of him and

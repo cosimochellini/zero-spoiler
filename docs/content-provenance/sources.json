@@ -39731,6 +39731,26 @@
       "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424191",
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424191",
       "contentSha256": "657765a752cf6419367e3c1708b33b0478fcba3c284201feb35552da7a904c03"
+    },
+    "hxh-en-Sayird-424061.json": {
+      "locale": "en",
+      "title": "Sayird",
+      "revision": 424061,
+      "revisionDate": "2026-08-10T11:06:42Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Sayird",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424061",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424061",
+      "contentSha256": "0fccc013cc2b0abc9eeeb4cb24a7a9169d6ea8a223a6295f60f67a11f1c17908"
+    },
+    "hxh-en-Kurton-424562.json": {
+      "locale": "en",
+      "title": "Kurton",
+      "revision": 424562,
+      "revisionDate": "2026-08-16T10:17:54Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Kurton",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424562",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424562",
+      "contentSha256": "dacea72a9f065ecdb84ef05913685c2bb5f22498afd91bda7a355a60ed4d1d9b"
     }
   }
 }

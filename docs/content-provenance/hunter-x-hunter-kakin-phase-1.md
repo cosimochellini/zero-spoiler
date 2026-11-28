@@ -123,17 +123,17 @@ back to him as father, and every queen's as husband.
 
 ### Asked, and still deferred to a later phase
 
-| Candidate           | Scene asked, owner-checked 2026-11-28                     | Deferred to                                                            |
-| ------------------- | --------------------------------------------------------- | ---------------------------------------------------------------------- |
-| Theta               | Her phone call to Tserriednich (348): not named           | #1142                                                                  |
-| Sevanti Hui Guo Rou | The 349 roster: her name is printed, but she is not drawn | #1142 (her debut is 359; a name with no figure beside it is a mention) |
+| Candidate           | Scene asked, owner-checked 2026-11-28                     | Deferred to                                                                |
+| ------------------- | --------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Theta               | Her phone call to Tserriednich (348): not named           | #1143, #1144 (#1142 found her unnamed at 362 and 368)                      |
+| Sevanti Hui Guo Rou | The 349 roster: her name is printed, but she is not drawn | Filed by #1142 at 360, where the diagram prints her name beside her figure |
 
 ### Not asked, and still deferred to a later phase
 
-| Candidate | Evidence                                                                                                                             | Deferred to |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
-| Salkov    | Pictured at 348. His wiki infobox gives 362 as his name chapter ([Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508)). | #1142       |
-| Steiner   | Seen at 341–342. His wiki page says he is first named at 384 (revision 424465), as the table above records.                          | #1144       |
+| Candidate | Evidence                                                                                                                             | Deferred to                            |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- |
+| Salkov    | Pictured at 348. His wiki infobox gives 362 as his name chapter ([Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508)). | #1144 (#1142 found him unnamed at 362) |
+| Steiner   | Seen at 341–342. His wiki page says he is first named at 384 (revision 424465), as the table above records.                          | #1144                                  |
 
 ### Omitted
 

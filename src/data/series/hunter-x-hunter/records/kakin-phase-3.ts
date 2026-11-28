@@ -8,11 +8,12 @@ export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       kind: 'character',
       source: 'chapter',
       revealedAtEpisode: 148,
-      revealedAtChapter: 373,
+      // Named at 361, when he raises Momoze's contract (#1142).
+      revealedAtChapter: 361,
       name: { it: 'Vergei', en: 'Vergei' },
       summary: {
-        it: 'Si presenta a Kurapika al telefono. Vuole informazioni su ciò che accade negli alloggi del principe che protegge.',
-        en: 'He introduces himself to Kurapika over the phone. He wants information about what is happening in the quarters of the prince he guards.',
+        it: 'Una delle guardie di Momoze. Sevanchi lo trasferisce a Marayam, fratello di Momoze, e lui le ricorda che il suo contratto è con Momoze.',
+        en: 'One of Momoze’s guards. Sevanti moves him to Momoze’s brother Marayam, and he reminds her that his contract is with Momoze.',
       },
       visual: { art: 'vergei', tint: 'violet' },
     },
@@ -63,13 +64,13 @@ export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         en: 'Thirteenth Prince’s guard',
       },
       log: {
-        it: 'Si presenta a Kurapika al telefono. Vuole informazioni su ciò che accade negli alloggi del principe che protegge.',
-        en: 'He introduces himself to Kurapika over the phone. He wants information about what is happening in the quarters of the prince he guards.',
+        it: 'Sevanchi trasferisce la maggior parte delle guardie di Momoze a suo fratello Marayam. Vergei le ricorda che il contratto è con Momoze, ma obbedisce quando Momoze stessa gli dice di non preoccuparsi.',
+        en: 'Sevanti moves most of Momoze’s guards to Momoze’s brother Marayam. Vergei reminds her that their contract is with Momoze, but complies when Momoze herself tells them not to worry.',
       },
       affiliation: [
         {
           episode: 148,
-          chapter: 373,
+          chapter: 361,
           source: 'chapter',
           value: {
             it: 'Personale del tredicesimo principe',
@@ -78,9 +79,38 @@ export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
       status: [
-        { episode: 148, chapter: 373, source: 'chapter', value: 'alive' },
+        { episode: 148, chapter: 361, source: 'chapter', value: 'alive' },
       ],
       relationships: [
+        {
+          episode: 148,
+          chapter: 361,
+          source: 'chapter',
+          value: [
+            {
+              character: 'momoze-hui-guo-rou',
+              type: {
+                it: 'Principe del contratto',
+                en: 'Prince of his contract',
+              },
+              summary: {
+                it: 'Il suo contratto è con Momoze, che gli dice di non preoccuparsi per lei.',
+                en: 'His contract is with Momoze, who tells him not to worry about her.',
+              },
+            },
+            {
+              character: 'sevanti-hui-guo-rou',
+              type: {
+                it: 'Regina che lo trasferisce',
+                en: 'Queen who moves him',
+              },
+              summary: {
+                it: 'Sevanchi lo manda a proteggere Marayam.',
+                en: 'Sevanti sends him to guard Marayam.',
+              },
+            },
+          ],
+        },
         {
           episode: 148,
           chapter: 373,

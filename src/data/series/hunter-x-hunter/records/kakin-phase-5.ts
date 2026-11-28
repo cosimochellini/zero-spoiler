@@ -137,12 +137,14 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 366, when Zhang Lei sends him to Kurapika (#1142).
     id: 'hashito',
-    chapter: 402,
+    chapter: 366,
+    met: 402,
     name: { it: 'Hashito', en: 'Hashito' },
     summary: {
-      it: 'Una guardia che Chowrai ha prestato alla stanza 1014. Woble chiede che resti con Sakata a tempo indeterminato.',
-      en: 'A guard Zhang Lei lent to Room 1014. Woble’s side asks for him and Sakata to stay on for good.',
+      it: 'Una guardia di Chowrai. Il principe lo manda con Sakata ad aiutare Kurapika a proteggere Woble.',
+      en: 'One of Zhang Lei’s guards. The prince sends him and Sakata to help Kurapika guard Woble.',
     },
     role: LENT_GUARD,
     affiliation: ZHANG_LEI_GUARDS,
@@ -154,12 +156,14 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 366, when Zhang Lei sends him to Kurapika (#1142).
     id: 'sakata',
-    chapter: 402,
+    chapter: 366,
+    met: 402,
     name: { it: 'Sakata', en: 'Sakata' },
     summary: {
-      it: 'Una guardia che Chowrai ha prestato alla stanza 1014. Bussa alla porta quando il colloquio con Longhi si prolunga.',
-      en: 'A guard Zhang Lei lent to Room 1014. He knocks on the door when the talk with Longhi runs long.',
+      it: 'Una guardia di Chowrai. Il principe lo manda con Hashito ad aiutare Kurapika a proteggere Woble.',
+      en: 'One of Zhang Lei’s guards. The prince sends him and Hashito to help Kurapika guard Woble.',
     },
     role: LENT_GUARD,
     affiliation: ZHANG_LEI_GUARDS,
@@ -195,12 +199,14 @@ const FILINGS: Filing[] = [
     },
   },
   {
+    // Named at 363, when Benjamin sends for him (#1142).
     id: 'balsamilco',
-    chapter: 403,
+    chapter: 363,
+    met: 403,
     name: { it: 'Balsamilco', en: 'Balsamilco' },
     summary: {
-      it: 'Il capitano delle guardie di Benjamin. Porta in tribunale Harkenburg, il cui potere prende il controllo del suo corpo.',
-      en: 'The captain of Benjamin’s guards. He takes Halkenburg to court, and Halkenburg’s ability takes over his body.',
+      it: 'Il capitano delle guardie di Benjamin. Gli consiglia pazienza, perché Benjamin non vede le bestie di Nen.',
+      en: 'The captain of Benjamin’s guards. He advises Benjamin to be patient, since Benjamin cannot see the Nen beasts.',
     },
     role: {
       it: 'Capitano delle guardie di Benjamin',
@@ -454,12 +460,14 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 360, when Kurapika asks him about parasite-type Nen (#1142).
     id: 'bill',
-    chapter: 412,
+    chapter: 360,
+    met: 412,
     name: { it: 'Bill', en: 'Bill' },
     summary: {
-      it: 'Un Hunter che protegge la stanza 1014 con Kurapika. Nota che Oito pronuncia il nome di Woble in due modi.',
-      en: 'A Hunter who guards Room 1014 with Kurapika. He notices that Oito says Woble’s name two ways.',
+      it: 'Un Hunter che protegge Woble e Oito con Kurapika. Spiega che il Nen di tipo parassita si nutre dell’aura di chi lo ospita, e rifiuta di dimettersi.',
+      en: 'A Hunter who guards Woble and Oito with Kurapika. He explains that parasite-type Nen feeds on its host’s aura, and refuses to resign.',
     },
     role: { it: 'Guardia del corpo di Woble', en: 'Woble’s bodyguard' },
     affiliation: { it: 'Associazione Hunter', en: 'Hunter Association' },

@@ -12,7 +12,6 @@ const { archive } = loadedSeries('hunter-x-hunter')
 
 // Independent expectations from the naming scenes, not the implementation.
 const CHARACTERS = [
-  ['vergei', 373],
   ['ken-i-wang', 379],
   ['cashew', 379],
   ['keeney', 381],

@@ -255,7 +255,9 @@ the 40 characters filed there and 44 returning ones, and chapters 401–420
 phase-1 names at the scenes the owner checked (Nasubi at 340 through Nugui at
 349), with their drawings and 11 stories, moves Oito to 350 with a story there,
 and files the Kakin Empire at chapter 186, manga-only. Candidates whose naming
-stays unverified are deferred to #1142–#1144. Gyro is unanchored at 78 / 203.
+stays unverified are deferred to #1143–#1144. #1142 files four phase-2 names
+(Woody at 359 through Kurton at 361) and moves Bill, Vergei, Balsamilco, Hashito
+and Sakata to their earlier naming scenes. Gyro is unanchored at 78 / 203.
 Silva, Killua's father, is named in episode 24 but in chapter 95 in the manga,
 so his record is unanchored at 24 / 95 (#834), as is Chrollo, shown from chapter
 71 but named in the episodes only from 53 and filed at 54 / 71 (#900); Kikyo is
@@ -644,17 +646,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 379                                                     |
-| Characters                | 300                                                     |
+| Records                   | 383                                                     |
+| Characters                | 304                                                     |
 | Nen abilities             | 28                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 379, one per record, plus 169 redrawings of 119 records |
-| Chronicle stories         | 1013, for 297 characters                                |
-| Dated timelines           | 1412                                                    |
-| Affiliation steps         | 475                                                     |
-| Status steps              | 404                                                     |
+| Line drawings             | 383, one per record, plus 173 redrawings of 122 records |
+| Chronicle stories         | 1024, for 301 characters                                |
+| Dated timelines           | 1431                                                    |
+| Affiliation steps         | 479                                                     |
+| Status steps              | 409                                                     |
 | Origins that link a place | 11                                                      |
 
 ### `game-of-thrones`

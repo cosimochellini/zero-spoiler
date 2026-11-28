@@ -1447,12 +1447,14 @@
     "momoze-hui-guo-rou": [
       "hxh-en-Momoze_Hui_Guo_Rou-425702.json",
       "hxh-en-Chapter_349-418815.json",
-      "hxh-en-Chapter_350-416295.json"
+      "hxh-en-Chapter_350-416295.json",
+      "hxh-en-Chapter_360-421595.json"
     ],
     "marayam-hui-guo-rou": [
       "hxh-en-Marayam_Hui_Guo_Rou-424357.json",
       "hxh-en-Chapter_349-418815.json",
-      "hxh-en-Chapter_350-416295.json"
+      "hxh-en-Chapter_350-416295.json",
+      "hxh-en-Chapter_360-421595.json"
     ],
     "woble-hui-guo-rou": [
       "hxh-en-Woble_Hui_Guo_Rou-423914.json",
@@ -1530,7 +1532,8 @@
     "vergei": [
       "hxh-en-Vergei-423927.json",
       "hxh-en-Chapter_373-421456.json",
-      "hxh-en-Chapter_375-423576.json"
+      "hxh-en-Chapter_375-423576.json",
+      "hxh-en-Chapter_361-421596.json"
     ],
     "ken-i-wang": [
       "hxh-en-Ken'i_Wang-424622.json",
@@ -1692,7 +1695,18 @@
       "hxh-en-Chapter_346-416292.json"
     ],
     "mascher": ["hxh-en-Mascher-424339.json", "hxh-en-Chapter_347-416293.json"],
-    "nugui": ["hxh-en-Nugui-424467.json", "hxh-en-Chapter_349-418815.json"]
+    "nugui": ["hxh-en-Nugui-424467.json", "hxh-en-Chapter_349-418815.json"],
+    "woody": ["hxh-en-Woody-423907.json", "hxh-en-Chapter_359-421594.json"],
+    "sayird": [
+      "hxh-en-Sayird-424061.json",
+      "hxh-en-Chapter_360-421595.json",
+      "hxh-en-Chapter_361-421596.json"
+    ],
+    "sevanti-hui-guo-rou": [
+      "hxh-en-Sevanti_Hui_Guo_Rou-424046.json",
+      "hxh-en-Chapter_360-421595.json"
+    ],
+    "kurton": ["hxh-en-Kurton-424562.json", "hxh-en-Chapter_361-421596.json"]
   },
   "omitted": {
     "khara": "Through episode 26 / chapter 43 she addresses the twenty-four applicants as a group on the boat to Zevil Island, sends them ashore in order and announces the end of the Fourth Phase; she has no individual exchange with an archived character. The anime's frightened look at Gittarackur (episode 14) comes before his 19/33 gate. Judged from hxh-en-Khara-424601.json.",

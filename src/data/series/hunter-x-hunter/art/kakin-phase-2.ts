@@ -54,6 +54,12 @@ export const TURNED_COLLAR = 'M58 122 Q78 132 100 124'
 export const ROBE_COLLAR =
   'M56 122 C64 134 94 134 102 124 L98 116 C90 126 68 126 60 116 Z'
 
+/** The pinion, Halkenburg's mark, in tint: a quill with its barbs. */
+export const PINION: Stroke = {
+  d: 'M68 148 C72 136 82 124 94 116 M74 136 l-5 -5 M79 130 l-4 -6 M85 124 l-2 -6 M77 136 l6 2 M83 129 l6 1 M89 123 l5 0',
+  role: 'accent',
+}
+
 /**
  * The back of a left hand held up in 3/4, fingers together, the thumb's
  * side of the hand turning away and hatched, and the pinion marked on it in
@@ -66,10 +72,7 @@ export const PINION_HAND: Stroke[] = [
   {
     d: 'M103 56 Q108 56 108 62 V108 C116 108 124 102 128 96 Q132 90 136 94 Q139 98 134 106 C126 122 114 140 104 152 L100 172',
   },
-  {
-    d: 'M68 148 C72 136 82 124 94 116 M74 136 l-5 -5 M79 130 l-4 -6 M85 124 l-2 -6 M77 136 l6 2 M83 129 l6 1 M89 123 l5 0',
-    role: 'accent',
-  },
+  PINION,
   { d: 'M67 74 V100 M79 56 V98 M91 56 V98', role: 'soft' },
   {
     d: 'M58 106 q4 -3 9 0 M68 104 q5 -3 10 0 M80 102 q5 -3 10 0 M92 104 q5 -3 10 0',
@@ -212,6 +215,45 @@ export const BLACK_WHALE: Stroke[] = [
     role: 'ambient',
   },
   ...SEA,
+]
+
+/**
+ * Sayird's medium-length fair hair from behind and a little to his left,
+ * its outline in tint, parted on the near side and falling over his ears
+ * to the collar of his black suit, where the ends turn out. The turn of the
+ * ends is a convention.
+ */
+const SAYIRD: Stroke[] = [
+  {
+    d: 'M54 112 C44 72 56 46 80 46 C104 46 116 72 106 114 C110 120 114 120 118 116 M54 112 C48 120 40 120 34 114 C42 116 46 116 50 118 L58 114 L66 120 L74 115 L82 121 L90 115 L98 120 L104 116 L106 114',
+    role: 'accent',
+  },
+  {
+    d: 'M70 48 C62 64 60 88 62 112 M70 48 C76 66 80 90 82 116 M70 48 C88 56 98 80 98 114',
+    role: 'soft',
+  },
+  { d: 'M106 72 l5 -4 M108 86 l5 -4 M108 100 l5 -4', role: 'ambient' },
+  { d: 'M60 118 V124 M100 118 V124' },
+  { d: TURNED_COLLAR, role: 'soft' },
+  ...TURNED_BACK.slice(1),
+  shadow(78, 188, 58),
+]
+
+/**
+ * The miniature of a Guardian Spirit Beast sitting on Sayird's far
+ * shoulder: the plump body, the large ears, the stubby arms, the heart on
+ * its belly and the mouse-like tail. Its face is not drawn.
+ */
+const SAYIRD_BEAST: Stroke[] = [
+  {
+    d: 'M114 128 C108 114 112 98 124 96 C136 98 140 114 134 128 C130 132 118 132 114 128 Z',
+  },
+  { d: 'M116 102 C110 90 118 86 120 97 M132 102 C138 90 130 86 128 97' },
+  {
+    d: 'M121 114 C120 110 124 110 124 113 C124 110 128 110 127 114 L124 118 Z M114 118 C110 118 109 122 112 123 M134 118 C138 118 139 122 136 123',
+    role: 'soft',
+  },
+  { d: 'M134 126 C144 128 150 120 146 112', role: 'soft' },
 ]
 
 export const KAKIN_PHASE_TWO_DRAWINGS = {
@@ -512,10 +554,92 @@ export const KAKIN_PHASE_TWO_DRAWINGS = {
     { d: TURNED_COLLAR, role: 'soft' },
     ...TURNED_BODY,
   ],
+
+  // Woody's head and shoulders from behind, fallen to the bathroom floor,
+  // the messy light hair on top of his head in tint, the collar of his black
+  // suit: the guard found there with all his blood drained, chapter 359. He
+  // is already dead when his record opens, so there is no death stage.
+  'woody': [
+    ...moved(
+      [
+        { d: TURNED_SKULL },
+        {
+          d: 'M54 66 Q50 54 60 56 Q58 42 70 48 Q72 36 82 44 Q90 34 94 48 Q106 44 102 58 Q110 60 106 70',
+          role: 'accent',
+        },
+        {
+          d: 'M64 58 l4 8 M78 50 l0 9 M90 52 l-3 8 M98 62 l-4 6',
+          role: 'soft',
+        },
+        { d: TURNED_EAR },
+        { d: 'M104 80 l5 -4 M106 94 l5 -4', role: 'ambient' },
+        { d: TURNED_COLLAR, role: 'soft' },
+        ...TURNED_BACK,
+      ],
+      FALLEN,
+    ),
+    { d: 'M4 180 H156', role: 'ambient', dashed: true },
+    shadow(80, 186, 50),
+  ],
+
+  // Sayird's medium-length fair hair from behind, in tint, falling to the
+  // collar of his black suit, and the miniature Guardian Spirit Beast that
+  // stays on his shoulder asking whether he is free, chapter 360. It drives
+  // him to stab three people.
+  'sayird': [...SAYIRD, ...moved(SAYIRD_BEAST, 'translate(12 8)')],
+
+  // Sevanti from the front, the two locks crossing on her forehead and
+  // falling either side of her face in tint, the rest of her elaborate hair
+  // round them, over her long robes, the far side hatched: the Seventh Queen,
+  // chapter 360. No face is drawn.
+  'sevanti-hui-guo-rou': [
+    {
+      d: 'M50 98 C38 62 52 26 80 26 C108 26 122 62 110 98 C106 106 102 110 98 114 M50 98 C54 106 58 110 62 114',
+    },
+    {
+      d: 'M60 40 C72 48 90 60 96 74 C100 86 100 100 98 116 M100 40 C88 48 70 60 64 74 C60 86 60 100 62 116',
+      role: 'accent',
+    },
+    {
+      d: 'M66 74 C66 100 72 114 80 116 C88 114 94 100 94 74 M54 50 C48 66 50 82 54 96 M106 50 C112 66 110 82 106 96',
+      role: 'soft',
+    },
+    { d: 'M72 116 V134 M88 116 V134' },
+    {
+      d: 'M14 190 C16 156 38 138 68 134 L80 150 L92 134 C122 138 144 156 146 190',
+    },
+    {
+      d: 'M68 134 Q80 140 92 134 M50 150 C52 166 52 180 50 190 M110 150 C108 166 108 180 110 190',
+      role: 'soft',
+    },
+    { d: 'M126 156 l8 -6 M132 170 l8 -6 M136 184 l8 -6', role: 'ambient' },
+  ],
+
+  // Kurton's short spiky hair from behind and a little to his left, the
+  // spikes close round his head in tint, over the collar of his black suit:
+  // the Hunter guard Sayird stabs, named in chapter 361. He is already dead
+  // when his record opens, so there is no death stage.
+  'kurton': [
+    { d: TURNED_SKULL },
+    {
+      d: 'M51 84 L46 76 L52 72 L48 62 L56 60 L54 50 L62 50 L64 40 L71 44 L76 34 L81 42 L88 34 L91 43 L98 38 L99 48 L106 46 L104 56 L111 58 L106 66 L112 72',
+      role: 'accent',
+    },
+    { d: TURNED_EAR },
+    { d: 'M104 80 l5 -4 M106 94 l5 -4', role: 'ambient' },
+    { d: TURNED_COLLAR, role: 'soft' },
+    ...TURNED_BODY,
+  ],
 } satisfies Drawings
 
 /** The Kakin records of phase 2 whose drawing changes in chapters 340–420 (#1154, #1156, #1158). */
 export const kakinPhaseTwoRedrawn: Redrawings = {
+  sayird: [
+    // The same hair and suit with the beast gone: it crawls out of his ear
+    // and escapes into a vent once Kurapika's chain drains his aura, chapter
+    // 361. Arrested by the royal army in that chapter, he keeps the drawing.
+    { episode: 148, chapter: 361, source: 'chapter', value: SAYIRD },
+  ],
   longhi: [
     // A sheet and a pen made of aura over the same ponytail made small, a
     // line left for the signature and open lines of aura round them: Moonlight
