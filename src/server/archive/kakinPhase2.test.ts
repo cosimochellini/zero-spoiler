@@ -32,9 +32,31 @@ const CHARACTERS = [
   ['tenftory', 370],
   ['yuhirai', 370],
   ['yuri', 370],
+  // #1142: the owner-checked naming scenes of the deferred candidates.
+  ['woody', 359],
+  ['sayird', 360],
+  ['sevanti-hui-guo-rou', 360],
+  ['kurton', 361],
+  ['vergei', 361],
 ] as const
 
 const CASES = CHARACTERS.map(([id, chapter]) => ({ id, chapter }))
+
+// #1142: records filed later whose gate moves to a scene in this window;
+// their first relationships stay at the later chapters that tell them.
+const MOVED = [
+  { id: 'bill', chapter: 360 },
+  { id: 'balsamilco', chapter: 363 },
+  { id: 'hashito', chapter: 366 },
+  { id: 'sakata', chapter: 366 },
+]
+
+// Each status the new records open with, or change to, at its pin.
+const STATUSES = [
+  { id: 'woody', chapter: 359, after: 'deceased' },
+  { id: 'sayird', chapter: 361, after: 'captured' },
+  { id: 'kurton', chapter: 361, after: 'deceased' },
+]
 
 describe.each(LOCALES)('Kakin phase 2 in %s', (locale) => {
   const read = (bookmark: Bookmark): Reader =>
@@ -48,6 +70,27 @@ describe.each(LOCALES)('Kakin phase 2 in %s', (locale) => {
 
       expect(opened(id, before)).toBe(false)
       expect(opened(id, reached)).toBe(true)
+    },
+  )
+
+  it.each(MOVED)(
+    'opens $id and its drawing at chapter $chapter',
+    ({ id, chapter }) => {
+      expect(opened(id, read({ mode: 'chapter', chapter: chapter - 1 }))).toBe(
+        false,
+      )
+      expect(opened(id, read({ mode: 'chapter', chapter }))).toBe(true)
+    },
+  )
+
+  it.each(STATUSES)(
+    'gives $id the status $after at chapter $chapter',
+    ({ id, chapter, after }) => {
+      const owner = recordIn(archive, id)
+
+      expect(
+        archive.latestOf(read({ mode: 'chapter', chapter }), owner, 'status'),
+      ).toBe(after)
     },
   )
 

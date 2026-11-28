@@ -150,6 +150,26 @@ function prince(role: Name, mom: Link | undefined, guard?: Link): Dossier {
   }
 }
 
+/** A child of Sevanti, whose name the chapter 360 diagram prints (#1142). */
+function sevantiChild(role: Name, guard: Link): Dossier {
+  const base = prince(role, undefined, guard)
+  return {
+    ...base,
+    relationships: [
+      ...(base.relationships ?? []),
+      {
+        ...at(360),
+        value: [
+          mother('sevanti-hui-guo-rou', { it: 'Sevanchi', en: 'Sevanti' }),
+          FATHER,
+          SIBLING,
+          guard,
+        ],
+      },
+    ],
+  }
+}
+
 /** One of the king's legal wives, named with her children at chapter 349. */
 function queen(role: Name, children: Link[]): Dossier {
   return {
@@ -736,9 +756,8 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       mother('seiko-hui-guo-rou', { it: 'Seiko', en: 'Seiko' }),
     ),
     'momoze-hui-guo-rou': {
-      ...prince(
+      ...sevantiChild(
         { it: 'Dodicesimo principe di Cakin', en: 'Twelfth Prince of Kakin' },
-        undefined,
         bodyguard('hanzo', { it: 'Hanzo', en: 'Hanzo' }),
       ),
       // Suffocated in her room in chapter 368 (phase 2, #1135).
@@ -747,9 +766,8 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         { ...ROSTER, chapter: 368, value: 'deceased' },
       ],
     },
-    'marayam-hui-guo-rou': prince(
+    'marayam-hui-guo-rou': sevantiChild(
       { it: 'Tredicesimo principe di Cakin', en: 'Thirteenth Prince of Kakin' },
-      undefined,
       bodyguard('biscuit-krueger', { it: 'Biscuit', en: 'Biscuit' }),
     ),
     'woble-hui-guo-rou': {

@@ -512,6 +512,11 @@ export const KAKIN_PHASE_TWO_DRAWINGS = {
     { d: TURNED_COLLAR, role: 'soft' },
     ...TURNED_BODY,
   ],
+  // #1142: placeholder strokes, replaced by the drawings in this branch.
+  'woody': [{ d: 'M60 60 L100 100' }],
+  'sayird': [{ d: 'M60 60 L100 100' }],
+  'sevanti-hui-guo-rou': [{ d: 'M60 60 L100 100' }],
+  'kurton': [{ d: 'M60 60 L100 100' }],
 } satisfies Drawings
 
 /** The Kakin records of phase 2 whose drawing changes in chapters 340–420 (#1154, #1156, #1158). */
