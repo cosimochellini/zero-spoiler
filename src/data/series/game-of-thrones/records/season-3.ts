@@ -1312,6 +1312,7 @@ export const season3: ThronesSaga = {
     // season 4, steps for the stage that reaches it.
     'myranda': {
       relationships: season3Relationships.myranda,
+      chronicle: season3Chronicles.myranda,
       role: {
         it: 'Giovane donna nella prigione di Theon',
         en: 'Young woman at Theon’s prison',

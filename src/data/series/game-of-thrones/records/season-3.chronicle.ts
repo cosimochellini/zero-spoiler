@@ -33,6 +33,16 @@ import { inBooks, onScreen } from './chronicle'
  * three cousins' stories open at 22, Oberyn's at 31 and Ellaria's at 32.
  * Mace Tyrell opens on screen only at 32, so the show stories and the book
  * stories before that episode leave him unnamed.
+ *
+ * Bran’s road and Theon (#1666) follow, with the Iron Islands. Here too
+ * every story is one medium’s. Theon’s captivity is the show’s alone (owner,
+ * 2026-11-28): its stories sit at Reek I of A Dance with Dragons (284), the
+ * chapter they adapt, and call his captor “the young man” until “Mhysa”
+ * (30), Ramsay’s show gate. Myranda, the show’s alone, opens at 27. Bran’s
+ * show stories sit at the Bran chapter of A Storm of Swords nearest their
+ * episode (Bran I, 153, for 22; Bran II, 168, for 24 to 27; Bran III, 184,
+ * for 29) and at Bran IV (200) for 30; the Iron Islands’ at The Wayward
+ * Bride (298). A book story sits at the episode that adapts its chapter.
  */
 export const season3Chronicles = {
   'missandei': [
@@ -293,7 +303,18 @@ export const season3Chronicles = {
       { it: 'Ellaria è curiosa', en: 'Ellaria is curious' },
       {
         it: 'Ellaria Sand arriva ad Approdo del Re al fianco del suo amante, il [[oberyn-martell|principe Oberyn]], venuto per le nozze del re al posto del fratello Doran. Di nascita umile e amante di un principe, Ellaria dà a [[tyrion-lannister|Tyrion]] una nuova preoccupazione: dove farla sedere alle nozze di [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]]. Oberyn allude ai gusti di Ellaria. Lui ed Ellaria hanno condiviso molto, dice a Tyrion, ma mai una bella donna bionda, ed Ellaria è curiosa.',
-        en: 'Ellaria Sand rides to King’s Landing at the side of her lover, [[oberyn-martell|Prince Oberyn]], who comes for the king’s wedding in his brother Doran’s place. Baseborn and a paramour, she gives [[tyrion-lannister|Tyrion]] a new worry: where to seat her at the wedding of [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]]. Oberyn hints at her tastes. The two of them have shared much, he tells Tyrion, but never a beautiful blonde woman, and Ellaria is curious.',
+        en: 'Ellaria Sand rides to King’s Landing at the side of her lover, [[oberyn-martell|Prince Oberyn]], who comes for the king’s wedding in hisbrother Doran’s place. Baseborn and a paramour, she gives [[tyrion-lannister|Tyrion]] a new worry: where to seat her at the wedding of [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]]. Oberyn hints at her tastes. The two of them have shared much, he tells Tyrion, but never a beautiful blonde woman, and Ellaria is curious.',
+      },
+    ),
+  ],
+  // Bran’s road and Theon (#1666).
+  'myranda': [
+    onScreen(
+      [27, 284],
+      { it: 'L’erede di Pyke', en: 'The heir to Pyke' },
+      {
+        it: 'Myranda e un’altra giovane donna entrano nella segreta dove [[theon-greyjoy|Theon]] è legato a una croce. Lo liberano, lo stendono su un letto e lo accarezzano. Hanno sentito dire, raccontano, che l’erede di Pyke è ben dotato, e vogliono vederlo di persona. Theon teme un altro inganno del suo aguzzino, ma quando Myranda, spogliata dalla compagna, gli sale sopra, cede. Poi suona un corno ed entra il giovane che lo tortura. Theon cerca di fuggire e viene gettato a terra. Due uomini lo tengono fermo mentre il giovane lo evira, e Myranda guarda divertita.',
+        en: 'Myranda and another young woman come into the cellar where [[theon-greyjoy|Theon]] is chained to a cross. They free him, lay him on a bed and fondle him. They have heard, they say, that the heir to Pyke is well endowed, and they want to see for themselves. Theon fears another of his tormentor’s tricks, but when Myranda, stripped by her companion, straddles him, he gives in. Then a horn sounds and the young man who tortures him walks in. Theon tries to run and is knocked to the floor. Two men hold him down while the young man gelds him, and Myranda watches, amused.',
       },
     ),
   ],

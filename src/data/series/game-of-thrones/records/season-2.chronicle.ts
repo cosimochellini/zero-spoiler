@@ -1317,6 +1317,22 @@ export const season2Chronicles = {
         en: 'After a feast for the lords and captains of the isles, Balon calls [[theon-greyjoy|Theon]] to his solar with his brothers [[victarion-greyjoy|Victarion]] and Aeron, and will not hear Theon’s counsel. Theon is to take eight ships and raid the coast of the North, with Aeron beside him. His daughter [[asha-greyjoy|Asha]] will take thirty ships to Deepwood Motte, and Victarion will strike at Moat Cailin to shut Robb out of the North. Winterfell may hold for a year, Balon says, but the rest will be theirs.',
       },
     ),
+    onScreen(
+      [30, 298],
+      { it: 'Una scatola da Forte Terrore', en: 'A box from the Dreadfort' },
+      {
+        it: 'A Pyke Balon legge una lettera del bastardo di lord Bolton, [[ramsay-snow|Ramsay Snow]], mentre la figlia [[asha-greyjoy|Yara]] apre la scatola arrivata con la lettera, intagliata con il kraken dei Greyjoy. Dentro c’è un pezzo di suo figlio [[theon-greyjoy|Theon]]. Gli uomini di ferro devono lasciare il Nord entro la luna piena, o ne arriveranno altri. Balon è scosso, ma non rinuncerà a ciò che ha preso. Theon gli ha disobbedito, dice, e non può più dare eredi ai Greyjoy: non serve a niente. Yara lo sfida. Prenderà la nave più veloce e i cinquanta uomini più feroci delle isole, e andrà a liberare suo fratello.',
+        en: 'At Pyke Balon reads a letter from Lord Bolton’s bastard, [[ramsay-snow|Ramsay Snow]], while his daughter [[asha-greyjoy|Yara]] opens the box that came with it, carved with the Greyjoy kraken. Inside is a piece of his son [[theon-greyjoy|Theon]]. The ironborn must leave the North by the full moon, or more pieces will follow. Balon is shaken, but he will not give up what he has taken. Theon disobeyed him, he says, and can no longer give the Greyjoys heirs: he is no use. Yara defies him. She will take the fastest ship and the fifty best killers of the isles, and go to free her brother.',
+      },
+    ),
+    inBooks(
+      [52, 189],
+      { it: 'Il vento di Pyke', en: 'A wind at Pyke' },
+      {
+        it: 'Balon Greyjoy, che si era incoronato re delle Isole di Ferro, è morto. La notizia arriva all’esercito di [[robb-stark|Robb Stark]] dal capitano di una nave: Balon è precipitato a Pyke, spinto dal vento giù da uno dei ponti tra le torri del castello. Appena morto lui, il fratello Euron Occhio di Corvo è tornato a reclamarne il seggio, e un lord che si è opposto è stato annegato. Robb è certo che [[victarion-greyjoy|Victarion]] e [[asha-greyjoy|Asha]], il fratello e la figlia di Balon, non lo accetteranno.',
+        en: 'Balon Greyjoy, who had crowned himself King of the Iron Islands, is dead. The news reaches [[robb-stark|Robb Stark]]’s host from the captain of a ship: Balon fell to his death at Pyke, blown by the wind off one of the bridges between the castle’s towers. No sooner was he dead than his brother Euron Crow’s Eye came back to claim his seat, and a lord who objected was drowned. Robb is sure that [[victarion-greyjoy|Victarion]] and [[asha-greyjoy|Asha]], Balon’s brother and daughter, will not stand for it.',
+      },
+    ),
   ],
   'asha-greyjoy': [
     onScreen(
@@ -1365,6 +1381,14 @@ export const season2Chronicles = {
       {
         it: 'Asha tiene Deepwood Motte, e arriva a Grande Inverno con venti uomini soltanto. [[theon-greyjoy|Theon]] la trova seduta sul seggio alto degli Stark. Lei lo rimprovera per aver ucciso i ragazzi Stark e averne messo le teste sulle porte. Sa già che [[dagmer|Dagmer]] ha perso a Piazza di Torrhen e sta riportando i superstiti verso la costa. La scelta saggia, dice, era radere al suolo il castello e portare a Pyke i due principi come ostaggi. Theon si rifiuta di partire con lei, e Asha gli dice che terrà Grande Inverno per il resto della sua vita.',
         en: 'Asha holds Deepwood Motte, and comes to Winterfell with only twenty men. [[theon-greyjoy|Theon]] finds her in the Starks’ high seat. She scolds him for killing the Stark boys and mounting their heads on the gates. She already knows that [[dagmer|Dagmer]] lost at Torrhen’s Square and is leading the survivors back to the coast. The wise course, she says, was to raze the castle and take the two princes to Pyke as hostages. Theon refuses to leave with her, and she tells him he will hold Winterfell for the rest of his life.',
+      },
+    ),
+    onScreen(
+      [30, 298],
+      { it: 'Cinquanta uomini', en: 'Fifty killers' },
+      {
+        it: 'A Pyke Yara apre una scatola intagliata con il kraken dei Greyjoy, mandata insieme a una lettera dal bastardo di lord Bolton, [[ramsay-snow|Ramsay Snow]]. Contiene un pezzo di suo fratello [[theon-greyjoy|Theon]]. Se gli uomini di ferro non lasceranno il Nord entro la luna piena, ne arriveranno altri. Il padre [[balon-greyjoy|Balon]] non cede, e dice che Theon non serve più a niente: ha disobbedito e non può dare eredi ai Greyjoy. Yara lo sfida. Prenderà la nave più veloce della flotta e i cinquanta uomini più feroci delle isole, marcerà su Forte Terrore e libererà suo fratello.',
+        en: 'At Pyke Yara opens a box carved with the Greyjoy kraken, sent with a letter from Lord Bolton’s bastard, [[ramsay-snow|Ramsay Snow]]. It holds a piece of her brother [[theon-greyjoy|Theon]]. Unless the ironborn leave the North by the full moon, more pieces will follow. Her father [[balon-greyjoy|Balon]] will not yield, and calls Theon useless: he disobeyed and can give the Greyjoys no heirs. Yara defies him. She will take the fastest ship in the fleet and the fifty best killers of the isles, march on the Dreadfort and free her brother.',
       },
     ),
   ],
@@ -1465,6 +1489,14 @@ export const season2Chronicles = {
       {
         it: 'Grande Inverno è assediato dagli uomini del Nord al comando del figlio bastardo di [[roose-bolton|Roose Bolton]], e a [[theon-greyjoy|Theon]] restano venti uomini. Quando Theon finisce un discorso infiammato per chiamarli all’ultima battaglia, Dagmer lo stende con un colpo: gli uomini di ferro vogliono consegnarlo agli assedianti e tornare a casa. Dagmer dice che il discorso gli è piaciuto. Quando il maestro [[luwin|Luwin]] cerca di fermarli, Dagmer lo trafigge con una lancia, e gli uomini trascinano via Theon con un sacco sulla testa.',
         en: 'Winterfell is besieged by northmen under the bastard son of [[roose-bolton|Roose Bolton]], and [[theon-greyjoy|Theon]] has twenty men left. When Theon finishes a rousing speech to rally them for a last fight, Dagmer knocks him out cold: the ironborn mean to hand him over to the besiegers and go home. Dagmer says he admired the speech. When Maester [[luwin|Luwin]] tries to stop them, Dagmer stabs him with a spear, and the men drag Theon away with a sack over his head.',
+      },
+    ),
+    onScreen(
+      [30, 344],
+      { it: 'Un salvacondotto', en: 'Safe passage' },
+      {
+        it: 'Dagmer aveva tramortito [[theon-greyjoy|Theon]], e gli uomini di ferro lo avevano consegnato agli assedianti di Grande Inverno. Una lettera del bastardo di lord Bolton, [[ramsay-snow|Ramsay Snow]], racconta ora a [[balon-greyjoy|Balon]], a Pyke, che fine hanno fatto. Dagmer e i suoi uomini si erano arresi in cambio di un salvacondotto, e Ramsay li ha fatti scuoiare vivi. Gli uomini di ferro rimasti nel Nord hanno tempo fino alla luna piena per andarsene, avverte la lettera, o faranno la stessa fine.',
+        en: 'Dagmer had knocked [[theon-greyjoy|Theon]] out, and the ironborn had handed him over to the men besieging Winterfell. A letter from Lord Bolton’s bastard, [[ramsay-snow|Ramsay Snow]], now tells [[balon-greyjoy|Balon]] at Pyke what became of them. Dagmer and his men surrendered on a promise of safe passage, and Ramsay had them flayed alive. The ironborn still in the North have until the full moon to leave, the letter warns, or they will be flayed the same way.',
       },
     ),
   ],
@@ -1571,6 +1603,41 @@ export const season2Chronicles = {
         en: 'Meera and [[jojen-reed|Jojen]] slipped out of Winterfell with [[bran-stark|Bran]] while the ironborn held it. The direwolves were sent on ahead to lead the hunt astray, and the others doubled back to hide in the crypts. After the sack Meera takes Lord Rickard Stark’s sword from his tomb, and they come up to find the castle in ashes. After Maester [[luwin|Luwin]]’s last counsel, it is decided that Meera and Jojen will go north with Bran, [[hodor|Hodor]] and [[summer-direwolf|Summer]].',
       },
     ),
+    onScreen(
+      [22, 153],
+      { it: 'Un coltello alla gola', en: 'A knife at her throat' },
+      {
+        it: 'Il fratello di Meera, [[jojen-reed|Jojen]], entra disarmato nell’accampamento del gruppo di [[bran-stark|Bran]]. Quando [[osha|Osha]] gli arriva alle spalle con una lancia appuntita, Meera la sorprende e le punta un coltello alla gola. Jojen la presenta come sua sorella, Meera Reed. Casa Reed è fedele agli Stark, e i due cercavano Bran e [[rickon-stark|Rickon]] per proteggerli. Proseguono verso nord con il gruppo, e Osha non si fida di loro.',
+        en: 'Meera’s brother [[jojen-reed|Jojen]] walks unarmed into the camp of [[bran-stark|Bran]]’s party. When [[osha|Osha]] comes up behind him with a sharpened spear, Meera surprises her and puts a knife to her throat. Jojen introduces her as his sister, Meera Reed. House Reed is loyal to the Starks, and the two have been searching for Bran and [[rickon-stark|Rickon]] to protect them. They go on north with the party, and Osha does not trust them.',
+      },
+    ),
+    onScreen(
+      [30, 200],
+      { it: 'Dal pozzo', en: 'Out of the well' },
+      {
+        it: 'Al Forte della Notte abbandonato, Meera dice a [[bran-stark|Bran]], al fratello [[jojen-reed|Jojen]] e a [[hodor|Hodor]] che possono entrare senza pericolo. Nella notte Bran li sveglia mentre qualcosa di grosso esce dal pozzo del castello. Meera lo attacca e lo sopraffà: è [[samwell-tarly|Sam]] dei Guardiani della notte, con [[gilly|Gilly]]. Sam mostra loro il passaggio attraverso la Barriera e dà loro il suo vetro di drago, e Meera passa oltre la Barriera con Bran, Jojen e Hodor.',
+        en: 'At the abandoned Nightfort, Meera tells [[bran-stark|Bran]], her brother [[jojen-reed|Jojen]] and [[hodor|Hodor]] that it is safe to enter. In the night Bran wakes them as something large climbs out of the castle’s well. Meera attacks and overpowers it: it is [[samwell-tarly|Sam]] of the Night’s Watch, with [[gilly|Gilly]]. Sam shows them the way through the Wall and gives them his dragonglass, and Meera goes beyond the Wall with Bran, Jojen and Hodor.',
+      },
+    ),
+    inBooks(
+      [22, 153],
+      { it: 'Rane e trote', en: 'Frogs and trout' },
+      {
+        it: 'Meera torna dalla caccia con rane e trote, e fa aiutare [[bran-stark|Bran]] a prepararle. Lungo la strada verso nord si sono tenuti lontani dalla gente, per paura che Bran venga visto dagli uomini di ferro o da quelli dei Bolton. Il fratello [[jojen-reed|Jojen]] dice che è ora di lasciare la vecchia torre di guardia dove si riposano e di proseguire verso la Barriera, perché Bran trovi il corvo con tre occhi al di là. Meera preferirebbe restare, ma Bran chiede di andare dal corvo.',
+        en: 'Meera comes back from hunting with frogs and trout, and sets [[bran-stark|Bran]] to help her prepare them. On the road north they have kept away from people, for fear that Bran is seen by ironmen or Bolton men. Her brother [[jojen-reed|Jojen]] says it is time to leave the old watchtower where they are resting and go on to the Wall, so that Bran can find the three-eyed crow beyond it. Meera would rather they stay, but Bran asks to go to the crow.',
+      },
+    ),
+    inBooks(
+      [24, 168],
+      {
+        it: 'Il Cavaliere dell’Albero che Ride',
+        en: 'The Knight of the Laughing Tree',
+      },
+      {
+        it: 'In viaggio verso nord tra le montagne, Meera racconta a [[bran-stark|Bran]] una storia dell’anno della falsa primavera, senza fare nomi. Un piccolo crannogman, di ritorno a casa, si fermò a un grande torneo, dove tre scudieri lo schernirono e lo gettarono a terra finché una lupa non lo salvò. Rifiutò l’armatura offerta da un cucciolo, ma il giorno dopo un cavaliere misterioso, il Cavaliere dell’Albero che Ride, sconfisse i tre cavalieri i cui scudieri lo avevano offeso, chiese loro soltanto di insegnare l’onore ai loro scudieri, e scomparve. Quello che venne dopo, dice Meera, è una storia più triste. Bran non l’ha mai sentita, e i Reed se ne stupiscono.',
+        en: 'On the way north through the mountains, Meera tells [[bran-stark|Bran]] a tale of the year of the false spring, naming no names. A little crannogman, on his way home, stopped at a great tourney, where three squires mocked him and knocked him down until a she-wolf rescued him. He refused a pup’s offer of armour, but the next day a mystery knight, the Knight of the Laughing Tree, beat the three knights whose squires had wronged him, asked them only to teach their squires honour, and vanished. What came next, Meera says, is a sadder tale. Bran has never heard it, and the Reeds are surprised.',
+      },
+    ),
   ],
   'jojen-reed': [
     inBooks(
@@ -1613,6 +1680,41 @@ export const season2Chronicles = {
         en: 'Jojen, his sister [[meera-reed|Meera]] and [[bran-stark|Bran]] have hidden in the crypts of Winterfell since their escape. Jojen wakes Bran from three days of wolf dreams and warns him that he spends too much time as [[summer-direwolf|Summer]]: the wolf eats in the dreams, but Bran does not. Bran says Winterfell has burned, and they come out to find it in ashes. It is decided that Jojen and Meera will go north with Bran, [[hodor|Hodor]] and Summer.',
       },
     ),
+    onScreen(
+      [22, 153],
+      { it: 'Nel sogno di Bran', en: 'In Bran’s dream' },
+      {
+        it: 'Jojen compare in sogno a [[bran-stark|Bran]], un ragazzo che Bran non conosce, e gli dice che non può colpire il corvo. Più tardi entra disarmato nell’accampamento del gruppo di Bran. [[summer-direwolf|Estate]] ringhia, poi gli annusa la mano e si allontana. Quando [[osha|Osha]] gli arriva alle spalle con una lancia, sua sorella [[meera-reed|Meera]] le punta un coltello alla gola. Jojen presenta entrambi: i Reed sono vassalli degli Stark, e sono venuti a proteggere Bran e [[rickon-stark|Rickon]]. Lungo la strada spiega a Bran che è un warg, che sognare il futuro è un altro dono, la Vista, e che è stato lui a entrare nel sogno di Bran.',
+        en: 'Jojen appears to [[bran-stark|Bran]] in a dream, a boy Bran does not know, and tells him he cannot shoot the raven. Later he walks unarmed into the camp of Bran’s party. [[summer-direwolf|Summer]] snarls, then sniffs his hand and turns away. When [[osha|Osha]] comes up behind him with a spear, his sister [[meera-reed|Meera]] puts a knife to Osha’s throat. Jojen introduces them both: the Reeds are bannermen of the Starks, come to protect Bran and [[rickon-stark|Rickon]]. On the road he tells Bran that he is a warg, that seeing the future is a different gift, the Sight, and that it was Jojen who reached into Bran’s dream.',
+      },
+    ),
+    onScreen(
+      [26, 168],
+      {
+        it: 'Dalla parte sbagliata della Barriera',
+        en: 'The wrong side of the Wall',
+      },
+      {
+        it: 'All’accampamento la tensione tra [[osha|Osha]] e la sorella di Jojen, [[meera-reed|Meera]], cresce finché [[bran-stark|Bran]] non la placa. Poi Jojen ha una crisi nel sonno. Meera spiega che sono le sue visioni a provocarle. Jojen racconta a Bran che cosa ha visto: [[jon-snow|Jon Snow]], dalla parte sbagliata della Barriera, circondato da nemici.',
+        en: 'In camp, tension between [[osha|Osha]] and Jojen’s sister [[meera-reed|Meera]] grows until [[bran-stark|Bran]] calms it. Then Jojen has a seizure in his sleep. Meera explains that his visions cause them. Jojen tells Bran what he saw: [[jon-snow|Jon Snow]], on the wrong side of the Wall, surrounded by enemies.',
+      },
+    ),
+    onScreen(
+      [30, 200],
+      { it: 'Oltre la Barriera', en: 'Beyond the Wall' },
+      {
+        it: 'Al Forte della Notte Jojen ascolta la storia del Cuoco Ratto raccontata da [[bran-stark|Bran]]. Nella notte qualcosa esce dal pozzo, e sua sorella [[meera-reed|Meera]] lo sopraffà: è [[samwell-tarly|Sam]], un confratello dei Guardiani della notte, con [[gilly|Gilly]]. Sam si offre di portarli a Castello Nero, ma Jojen gli dice che andranno oltre la Barriera: niente nel reame potrebbe resistere agli Estranei. Sam, riluttante, mostra loro il passaggio e dà loro il suo vetro di drago. Jojen passa oltre la Barriera con Meera, Bran e [[hodor|Hodor]].',
+        en: 'At the Nightfort Jojen hears [[bran-stark|Bran]]’s tale of the Rat Cook. In the night something climbs out of the well, and his sister [[meera-reed|Meera]] overpowers it: it is [[samwell-tarly|Sam]], a brother of the Night’s Watch, with [[gilly|Gilly]]. Sam offers to take them to Castle Black, but Jojen tells him they are going beyond the Wall: nothing in the realm could stand against the White Walkers. Sam reluctantly shows them the way through and gives them his dragonglass. Jojen goes beyond the Wall with Meera, Bran and [[hodor|Hodor]].',
+      },
+    ),
+    inBooks(
+      [22, 153],
+      { it: 'Niente più da insegnare', en: 'No more to teach' },
+      {
+        it: 'Jojen, la sorella [[meera-reed|Meera]], [[bran-stark|Bran]] e [[hodor|Hodor]] si riposano in una vecchia torre di guardia, lontano dagli uomini di ferro e da quelli dei Bolton. Bran dovrebbe esercitarsi nei panni di [[summer-direwolf|Estate]], ma si limita a godersi il lupo. Jojen gli ricorda che lui ed Estate sono due creature diverse, e lo avverte di non trascurare il proprio corpo. Poi dice che è ora di partire per la Barriera: Bran deve trovare il corvo con tre occhi al di là, perché Jojen non ha più niente da insegnargli. Meera preferirebbe restare, ma Bran chiede loro di portarlo dal corvo.',
+        en: 'Jojen, his sister [[meera-reed|Meera]], [[bran-stark|Bran]] and [[hodor|Hodor]] are resting in an old watchtower, away from ironmen and Bolton men. Bran is meant to practise tasks in [[summer-direwolf|Summer]]’s skin, but he only enjoys being the wolf. Jojen reminds him that he and Summer are different beings, and warns him not to neglect his own body. Then he says it is time to leave for the Wall: Bran must find the three-eyed crow beyond it, because Jojen can teach him no more. Meera would rather stay, but Bran asks them to take him to the crow.',
+      },
+    ),
   ],
   'ramsay-snow': [
     inBooks(
@@ -1621,6 +1723,14 @@ export const season2Chronicles = {
       {
         it: 'Centinaia di uomini di Forte Terrore arrivano a Grande Inverno e piombano sull’esercito di [[rodrik-cassel|ser Rodrik]], che li aveva presi per alleati. Il loro capo porta a [[theon-greyjoy|Theon]] i corpi di Rodrik, di Cley Cerwyn e di Leobald Tallhart, e Theon apre le porte. Poi l’uomo si toglie l’elmo: Theon lo conosceva come Reek. Reek è morto, dice; lui è Ramsay Snow, anche se preferisce Ramsay Bolton. Ha portato seicento uomini dalla guarnigione del padre, [[roose-bolton|Roose]], e non duecento, e come premio vuole la ragazza che scalda il letto di Theon. Quando Theon protesta, Ramsay lo stende con un pugno e ordina ai suoi di bruciare il castello.',
         en: 'Hundreds of men from the Dreadfort reach Winterfell and fall on the army of Ser [[rodrik-cassel|Rodrik]], who took them for allies. Their leader brings [[theon-greyjoy|Theon]] the bodies of Rodrik, Cley Cerwyn and Leobald Tallhart, and Theon opens the gates. Then the man takes off his helm: Theon knew him as Reek. Reek is dead, he says; he is Ramsay Snow, though he prefers Ramsay Bolton. He brought six hundred men from the garrison of his father, [[roose-bolton|Roose]], not two hundred, and claims Theon’s bedwarmer as his prize. When Theon objects, Ramsay punches him to the ground and orders his men to burn the castle.',
+      },
+    ),
+    onScreen(
+      [30, 284],
+      { it: 'Il bastardo di lord Bolton', en: 'Lord Bolton’s bastard' },
+      {
+        it: 'Il giovane che ha tenuto prigioniero e torturato [[theon-greyjoy|Theon]] è Ramsay Snow, il bastardo di [[roose-bolton|Roose Bolton]]. Mangia una salsiccia davanti a Theon, che ha evirato, e ci ride sopra. Quando Theon chiede di morire, Ramsay risponde che vivo vale di più, e lo picchia finché non accetta un nome nuovo, Reek. Scrive a [[balon-greyjoy|Balon Greyjoy]], a Pyke, e con la lettera manda una scatola. Gli uomini di ferro devono lasciare il Nord entro la luna piena, o lui manderà altri pezzi di Theon e scuoierà vivi tutti gli uomini di ferro che troverà, come ha fatto con quelli che si sono arresi a Grande Inverno.',
+        en: 'The young man who has held and tortured [[theon-greyjoy|Theon]] is Ramsay Snow, the bastard of [[roose-bolton|Roose Bolton]]. He eats a sausage in front of Theon, whom he has gelded, and laughs about it. When Theon begs for death, Ramsay answers that he is worth more alive, and beats him until he accepts a new name, Reek. Ramsay writes to [[balon-greyjoy|Balon Greyjoy]] at Pyke and sends a box with the letter. The ironborn must leave the North by the full moon, or he will send more pieces of Theon and flay alive every ironborn he finds, as he flayed those who surrendered at Winterfell.',
       },
     ),
   ],
