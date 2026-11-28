@@ -646,17 +646,17 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                     | Count                                                   |
 | ------------------------- | ------------------------------------------------------- |
-| Records                   | 379                                                     |
-| Characters                | 300                                                     |
+| Records                   | 383                                                     |
+| Characters                | 304                                                     |
 | Nen abilities             | 28                                                      |
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 379, one per record, plus 169 redrawings of 119 records |
-| Chronicle stories         | 1013, for 297 characters                                |
-| Dated timelines           | 1412                                                    |
-| Affiliation steps         | 475                                                     |
-| Status steps              | 404                                                     |
+| Line drawings             | 383, one per record, plus 173 redrawings of 122 records |
+| Chronicle stories         | 1024, for 301 characters                                |
+| Dated timelines           | 1431                                                    |
+| Affiliation steps         | 479                                                     |
+| Status steps              | 409                                                     |
 | Origins that link a place | 11                                                      |
 
 ### `game-of-thrones`

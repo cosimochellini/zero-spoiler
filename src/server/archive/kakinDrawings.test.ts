@@ -32,6 +32,7 @@ const STAGES = [
   { id: 'momoze-hui-guo-rou', chapter: 361, change: 'beast' },
   { id: 'hanzo', chapter: 361, change: 'bodyguard’s suit' },
   { id: 'halkenburg-hui-guo-rou', chapter: 361, change: 'beast' },
+  { id: 'sayird', chapter: 361, change: 'beast gone' },
   { id: 'benjamin-hui-guo-rou', chapter: 362, change: 'beast' },
   { id: 'izunavi', chapter: 362, change: 'bodyguard’s suit' },
   { id: 'camilla-hui-guo-rou', chapter: 362, change: 'beast' },
@@ -60,12 +61,14 @@ const STAGES = [
   { id: 'kacho-hui-guo-rou', chapter: 383, change: 'death and beast' },
   { id: 'keeney', chapter: 383, change: 'death' },
   { id: 'tserriednich-hui-guo-rou', chapter: 385, change: 'Laplace Devil' },
+  { id: 'bill', chapter: 388, change: 'Erigeron' },
   { id: 'shikaku', chapter: 386, change: 'death' },
   { id: 'sarasa', chapter: 397, change: 'death' },
   { id: 'terebellum', chapter: 399, change: 'Sweet Home' },
   { id: 'yokotani', chapter: 399, change: 'LSDF' },
   { id: 'beyond-netero', chapter: 401, change: 'curse' },
   { id: 'longhi', chapter: 401, change: 'Moonlight Act' },
+  { id: 'balsamilco', chapter: 403, change: 'Halkenburg’s possession' },
   { id: 'halkenburg-hui-guo-rou', chapter: 404, change: 'death' },
   { id: 'bonolenov', chapter: 405, change: 'Metamorphosen' },
   { id: 'lynch-fullbokko', chapter: 405, change: 'death' },
@@ -76,6 +79,7 @@ const STAGES = [
   { id: 'woble-hui-guo-rou', chapter: 412, change: 'missing' },
   { id: 'furykov', chapter: 415, change: 'Combo Master' },
   { id: 'fukataki', chapter: 416, change: 'death' },
+  { id: 'balsamilco', chapter: 417, change: 'himself again' },
 ]
 
 /** A character's status as a reader at a bookmark sees it. */
