@@ -87,6 +87,8 @@ export const ITALIAN_TITLES = {
     'oito-hui-guo-rou': 'Personaggi di Hunter × Hunter#Oito Hoicoro',
     // #1141: the same list, read 2026-11-28.
     'nasubi-hui-guo-rou': 'Personaggi di Hunter × Hunter#Naisubi Hoicoro',
+    // #1142: the same list, read 2026-11-28.
+    'sevanti-hui-guo-rou': 'Personaggi di Hunter × Hunter#Sevanchi Hoicoro',
     'morena': 'Personaggi di Hunter × Hunter#Morena Prudo',
     'onior': 'Personaggi di Hunter × Hunter#Onior Longbao',
     'zigg-zoldyck': 'Famiglia Zoldick#Zigg',

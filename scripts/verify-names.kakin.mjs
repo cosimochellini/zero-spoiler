@@ -103,4 +103,8 @@ export const KAKIN_NAMES_KEPT = {
   'pairo': 'Pairo',
   'pekotero': 'Pekotero',
   'usamen': 'Usamen',
+  // #1142: absent from the same lists (2026-11-28).
+  'kurton': 'Kurton',
+  'sayird': 'Sayird',
+  'woody': 'Woody',
 }
