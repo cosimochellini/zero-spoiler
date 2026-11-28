@@ -6,7 +6,12 @@ import {
 } from '~/data/art/stroke'
 import { circle, ellipse, SEA, shadow, star } from '~/lib/svg/primitives'
 
-import { BESIDE_THE_BEAST, TURNED_BODY, TURNED_COLLAR } from './kakin-phase-2'
+import {
+  BESIDE_THE_BEAST,
+  TURNED_BODY,
+  TURNED_COLLAR,
+  TURNED_SKULL,
+} from './kakin-phase-2'
 
 /**
  * Benjamin's military puffer jacket from the front, the quilted channels
@@ -471,6 +476,26 @@ const IZUNAVI_SUIT: Stroke[] = [
   },
 ]
 
+/**
+ * Nasubi's head from behind, shaped like an eggplant, narrow at the crown
+ * and heavy at the jowls, the top knot in tint, the fold of his thick neck
+ * and the collar of his robe, the far side hatched. His eyes, brows and
+ * moustache are on his face, so they are not drawn.
+ */
+const NASUBI_HEAD: Stroke[] = [
+  {
+    d: 'M50 124 C36 104 40 76 54 60 C60 46 68 36 82 36 C96 36 104 46 110 60 C124 76 128 104 114 126',
+  },
+  { d: 'M73 37 C68 28 74 18 82 18 C90 18 95 28 90 37', role: 'accent' },
+  { d: 'M72 36 Q81 41 91 36', role: 'soft' },
+  { d: 'M56 116 Q82 128 108 116', role: 'soft' },
+  { d: 'M110 70 l6 -4 M116 86 l6 -4 M118 102 l6 -4', role: 'ambient' },
+  { d: 'M46 124 Q80 142 118 126 L120 140 Q80 158 44 138 Z' },
+  { d: 'M8 186 C10 152 26 134 45 131 M152 186 C152 154 138 136 119 133' },
+  { d: 'M132 156 l8 -6 M138 170 l8 -6 M140 184 l7 -5', role: 'ambient' },
+  shadow(80, 192, 66),
+]
+
 export const KAKIN_PHASE_ONE_DRAWINGS = {
   // The map the king's video shows in chapter 340: the Dark Continent in a
   // ring round Lake Mobius, its outer coast in tint and its land hatched,
@@ -735,15 +760,171 @@ export const KAKIN_PHASE_ONE_DRAWINGS = {
     { d: 'M20 140 l8 -4 M30 144 l8 -4 M40 140 l8 -4', role: 'ambient' },
     shadow(76, 166, 52),
   ],
-  // #1141: placeholder strokes, replaced by the drawings in this branch.
-  'nasubi-hui-guo-rou': [{ d: 'M60 60 L100 100' }],
-  'marione': [{ d: 'M60 60 L100 100' }],
-  'usamen': [{ d: 'M60 60 L100 100' }],
-  'pairo': [{ d: 'M60 60 L100 100' }],
-  'muherr': [{ d: 'M60 60 L100 100' }],
-  'pekotero': [{ d: 'M60 60 L100 100' }],
-  'mascher': [{ d: 'M60 60 L100 100' }],
-  'nugui': [{ d: 'M60 60 L100 100' }],
+
+  // The King's head from behind, his top knot in tint, over the collar of
+  // his robe: the King who announces the voyage in a video, chapter 340.
+  'nasubi-hui-guo-rou': NASUBI_HEAD,
+
+  // Marione's twin tails from behind, in tint, falling either side of the
+  // parting, over the collar of her school-like uniform: one of Beyond's
+  // team, chapter 343. The marionette lines are on her face, so they are
+  // not drawn.
+  'marione': [
+    { d: TURNED_SKULL },
+    {
+      d: 'M80 47 V100 M78 56 C68 60 58 66 50 74 M82 56 C92 60 102 66 108 74',
+      role: 'soft',
+    },
+    {
+      d: 'M48 72 C32 82 26 108 28 132 C29 146 26 156 22 164 C34 160 40 148 40 132 C40 112 44 96 50 84 M110 74 C124 84 132 106 130 130 C129 144 132 154 136 160 C124 156 118 146 118 130 C118 112 114 96 108 84',
+      role: 'accent',
+    },
+    { d: 'M44 70 L52 82 M106 84 L114 72', role: 'soft' },
+    { d: 'M104 92 l5 -4 M106 104 l5 -4', role: 'ambient' },
+    { d: 'M60 102 V126 M98 104 V128' },
+    { d: 'M62 126 Q80 134 98 128', role: 'soft' },
+    { d: 'M42 184 C44 154 50 136 60 126 M116 184 C116 158 110 140 98 128' },
+    { d: 'M106 150 l6 -4 M108 164 l6 -4 M110 178 l6 -4', role: 'ambient' },
+    shadow(79, 190, 48),
+  ],
+
+  // Usamen's head from behind, the squared jaw showing either side, and
+  // round it his sushi chef's headband in tint: one of Beyond's team,
+  // chapter 343. The apron at his hip carries a kanji, so it is left out.
+  'usamen': [
+    {
+      d: 'M50 92 C46 62 58 44 80 44 C102 44 112 62 110 92 L108 106 L98 114 M50 92 L52 106 L62 114',
+    },
+    { d: 'M46 62 Q80 78 112 60 L113 70 Q80 90 46 72 Z', role: 'accent' },
+    { d: 'M49 80 C40 76 38 92 48 96', role: 'soft' },
+    { d: 'M106 78 l5 -4 M108 92 l5 -4', role: 'ambient' },
+    { d: 'M62 114 V124 M98 114 L100 126' },
+    { d: 'M16 180 C18 146 36 130 62 124 M138 180 C138 150 124 134 100 126' },
+    { d: 'M118 148 l8 -6 M124 162 l8 -6 M128 176 l7 -5', role: 'ambient' },
+    shadow(78, 188, 58),
+  ],
+
+  // Pairo's Kurta tabard in 3/4 over his shirt, the long sleeves either
+  // side, the far side hatched, and its pale hem in tint: Kurapika's
+  // childhood friend, as he remembers him in chapter 344. He is already
+  // dead when his record opens, so there is no death stage.
+  'pairo': [
+    { d: 'M64 46 Q80 58 96 46' },
+    {
+      d: 'M64 46 L42 56 C32 62 28 92 28 124 H38 L42 84 M96 46 L118 56 C128 62 132 92 132 120 H122 L118 82',
+    },
+    {
+      d: 'M42 84 L44 128 M118 82 L116 128 M44 128 Q50 130 54 130 M106 130 Q112 130 116 128',
+      role: 'soft',
+    },
+    { d: 'M54 140 V50 M106 50 V140' },
+    { d: 'M54 140 H106 V160 H54 Z', role: 'accent' },
+    { d: 'M54 150 H106', role: 'soft' },
+    { d: 'M46 130 L48 186 M114 130 L112 186 M80 160 V186', role: 'soft' },
+    {
+      d: 'M98 64 l6 -4 M98 84 l6 -4 M98 104 l6 -4 M98 124 l6 -4 M110 66 l5 -3 M112 82 l5 -3',
+      role: 'ambient',
+    },
+    shadow(80, 192, 50),
+  ],
+
+  // Muherr from behind, his pointy ears in tint standing out through his
+  // long hair, which falls down the back of his dark zipper jacket: the
+  // mercenary who leads the team's soldiers, chapter 346.
+  'muherr': [
+    { d: TURNED_SKULL },
+    {
+      d: 'M49 78 C40 72 30 64 22 56 C26 72 36 88 48 96 M109 78 C116 72 124 66 132 58 C128 74 120 86 110 94',
+      role: 'accent',
+    },
+    {
+      d: 'M50 100 C48 124 52 148 60 166 Q80 172 98 166 C106 148 110 124 108 100',
+    },
+    {
+      d: 'M68 52 C62 90 66 130 72 162 M90 50 C96 90 94 130 88 164',
+      role: 'soft',
+    },
+    { d: 'M104 120 l5 -4 M104 136 l5 -4 M100 152 l5 -4', role: 'ambient' },
+    { d: 'M16 180 C18 146 32 128 50 120 M138 180 C138 150 126 132 108 124' },
+    {
+      d: 'M120 148 l8 -6 M126 162 l8 -6 M128 176 l7 -5 M24 160 l8 -6 M28 174 l8 -6',
+      role: 'ambient',
+    },
+    shadow(78, 188, 58),
+  ],
+
+  // Pekotero's hat filled with bubbles in 3/4, its turned-up band and its
+  // far side hatched, and the lollipop he is often seen licking lying
+  // against it, in tint: one of Beyond's team, chapter 346.
+  'pekotero': [
+    { d: 'M24 116 C24 74 50 54 76 54 C102 54 126 74 126 116' },
+    { d: ellipse(75, 116, 51, 12) },
+    { d: 'M24 116 V124 C24 140 126 140 126 124 V116' },
+    {
+      d: `${circle(52, 90, 7)} ${circle(76, 76, 9)} ${circle(100, 92, 6)} ${circle(70, 100, 5)} ${circle(92, 72, 3)}`,
+      role: 'soft',
+    },
+    { d: 'M114 80 l6 -4 M118 96 l6 -4 M120 112 l5 -3', role: 'ambient' },
+    { d: circle(128, 138, 15), role: 'accent' },
+    { d: 'M120 130 Q127 125 135 129', role: 'soft' },
+    { d: 'M117 148 L86 176 M121 151 L90 179' },
+    shadow(76, 160, 58),
+  ],
+
+  // Mascher's egg-shaped head from behind, his fair bowl cut in tint, the
+  // double chin showing either side of his thick neck, over the crew neck
+  // of his military jacket: one of Beyond's team, chapter 347.
+  'mascher': [
+    {
+      d: 'M47 86 C44 50 60 38 80 38 C100 38 116 50 113 86 Q80 98 47 86 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M76 48 q4 -5 9 -1 M54 80 l2 6 M64 84 l1 6 M74 86 v6 M86 86 v6 M96 84 l-1 6 M106 80 l-2 6',
+      role: 'soft',
+    },
+    { d: 'M49 88 C50 100 54 108 58 112 M111 88 C110 100 106 108 102 112' },
+    { d: 'M52 106 Q44 118 56 122 M108 106 Q116 118 104 122', role: 'soft' },
+    { d: 'M60 114 Q80 122 100 114', role: 'soft' },
+    { d: 'M8 186 C10 150 28 128 56 122 M152 186 C150 152 132 128 104 122' },
+    { d: 'M56 122 Q80 134 104 122 M58 128 Q80 140 102 128', role: 'soft' },
+    {
+      d: 'M106 60 l5 -4 M108 74 l5 -4 M130 150 l8 -6 M136 164 l8 -6 M140 178 l7 -5',
+      role: 'ambient',
+    },
+    shadow(80, 192, 66),
+  ],
+
+  // Nugui from behind, small and narrow-shouldered, his hair combed
+  // neatly, his near ear with its long earlobe in tint, the collar of his
+  // white shirt above his black suit, the suit hatched: the King's butler,
+  // chapter 349.
+  'nugui': [
+    { d: 'M54 112 C48 80 60 60 80 60 C100 60 110 78 106 112' },
+    {
+      d: 'M60 70 C74 64 92 66 104 78 M56 84 C72 76 92 78 106 92 M70 62 C82 60 94 64 100 70',
+      role: 'soft',
+    },
+    {
+      d: 'M53 82 C42 76 36 90 41 100 C43 108 41 122 44 132 C47 138 53 136 54 126 L54 116',
+      role: 'accent',
+    },
+    {
+      d: 'M48 88 C44 90 45 96 48 98 M107 90 C112 90 112 100 108 104 C109 110 108 116 106 116',
+      role: 'soft',
+    },
+    { d: 'M102 92 l5 -4 M104 104 l5 -4', role: 'ambient' },
+    { d: 'M60 112 L62 128 M100 112 L98 128' },
+    { d: 'M62 128 Q80 136 98 128 L98 122 Q80 130 62 122', role: 'soft' },
+    {
+      d: 'M30 186 C32 160 44 140 62 132 M130 186 C130 162 120 142 98 132 M62 132 Q80 142 98 132',
+    },
+    {
+      d: 'M46 176 l10 -8 M62 178 l14 -11 M82 178 l14 -11 M102 176 l10 -8 M114 158 l7 -5',
+      role: 'ambient',
+    },
+    shadow(80, 190, 50),
+  ],
 } satisfies Drawings
 
 /**
@@ -923,6 +1104,27 @@ const TENTACLE = 'M80 40 C72 30 72 18 77 12 Q80 16 83 12 C88 18 88 30 80 40'
  * describes them here, and no face is drawn on any of them.
  */
 export const kakinPhaseOneBeasts: Redrawings = {
+  'nasubi-hui-guo-rou': [
+    // The King's head made small, and above it the form of his Guardian
+    // Spirit Beast with rows of paired breasts across its body, the one
+    // feature the wiki describes, chapter 349. Its outline is drawn plain.
+    {
+      ...KAKIN,
+      chapter: 349,
+      value: [
+        ...moved(NASUBI_HEAD, BESIDE_THE_BEAST),
+        { d: 'M36 92 C24 60 38 14 80 10 C122 14 136 60 124 92' },
+        {
+          d: 'M68 32 c0 9 12 9 12 0 c0 9 12 9 12 0 M56 52 c0 10 13 10 13 0 c0 10 13 10 13 0 M91 52 c0 10 13 10 13 0 M48 74 c0 10 13 10 13 0 c0 10 13 10 13 0 M86 74 c0 10 13 10 13 0 c0 10 13 10 13 0',
+          role: 'soft',
+        },
+        {
+          d: 'M116 36 l6 -4 M122 52 l6 -4 M124 68 l6 -4 M124 84 l5 -3',
+          role: 'ambient',
+        },
+      ],
+    },
+  ],
   'benjamin-hui-guo-rou': [
     // A humanoid beetle resting on his shoulders: a domed head with flat
     // triangular spikes for ears, beetle wings closed down its back, two

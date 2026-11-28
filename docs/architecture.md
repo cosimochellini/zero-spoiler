@@ -649,9 +649,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Bodies of power           | 5, with 61 seats                                        |
 | Arcs, places              | 7 · 44                                                  |
 | Saga modules              | 7                                                       |
-| Line drawings             | 378, one per record, plus 168 redrawings of 118 records |
+| Line drawings             | 378, one per record, plus 169 redrawings of 119 records |
 | Chronicle stories         | 1013, for 297 characters                                |
-| Dated timelines           | 1407                                                    |
+| Dated timelines           | 1408                                                    |
 | Affiliation steps         | 474                                                     |
 | Status steps              | 403                                                     |
 | Origins that link a place | 10                                                      |

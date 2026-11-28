@@ -269,8 +269,43 @@ export const CHIMERA_ANT_PLACE_DRAWINGS = {
     { d: 'M2 150 H158', role: 'ambient' },
     shadow(66, 156, 48),
   ],
-  // #1141: placeholder strokes, replaced by the drawings in this branch.
-  'kakin-empire': [{ d: 'M60 60 L100 100' }],
+  // A tree on the bank of a body of water, its roots at the water's edge,
+  // its crown in tint and its far side hatched, a campfire beside it and
+  // trees on the far shore: Gon and Killua land by the water where
+  // Kite fishes at the foot of a tree and talk round the fire (chapter
+  // 185), and learn in chapter 186 that Kakin has hired him for a
+  // biological survey. Nothing from the Kakin arc is drawn.
+  'kakin-empire': [
+    { d: 'M40 150 C44 130 46 110 44 88 M64 150 C60 130 60 110 64 88' },
+    {
+      d: 'M40 150 Q30 146 22 152 M64 150 Q74 146 84 152 M52 150 V140',
+      role: 'soft',
+    },
+    {
+      d: 'M44 88 Q20 90 18 72 Q8 60 18 48 Q16 30 34 28 Q40 12 58 16 Q72 6 84 18 Q100 20 100 36 Q112 46 104 60 Q108 76 92 80 Q84 92 64 88 Q54 94 44 88',
+      role: 'accent',
+    },
+    {
+      d: 'M86 64 l6 -6 M78 74 l6 -6 M58 100 l5 -3 M58 114 l5 -3 M58 128 l5 -3',
+      role: 'ambient',
+    },
+    { d: 'M36 46 Q46 40 56 44 M60 30 Q70 26 78 32', role: 'soft' },
+    {
+      d: 'M100 118 Q104 106 110 112 Q116 100 124 110 Q130 98 138 108 Q146 96 152 108 Q156 104 158 108 M100 120 H158',
+      role: 'ambient',
+    },
+    { d: 'M100 150 L126 142 M100 142 L126 150', role: 'soft' },
+    {
+      d: 'M106 142 Q104 132 112 124 Q114 132 120 130 Q122 138 120 142',
+      role: 'soft',
+    },
+    { d: 'M2 150 H158', role: 'ambient' },
+    {
+      d: 'M10 162 h24 M50 160 h30 M96 162 h28 M136 160 h18 M24 174 h30 M70 176 h26 M112 174 h32',
+      role: 'ambient',
+      dashed: true,
+    },
+  ],
 } satisfies Drawings
 
 /** The Chimera Ant places that change with the story: the palace's damage. */
