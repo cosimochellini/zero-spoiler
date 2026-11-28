@@ -111,6 +111,7 @@ describe('the place words of a series that labels its own', () => {
       { forms: { x: 'Country' } },
       [
         'republic-of-padokea',
+        'kakin-empire',
         'ngl',
         'republic-of-east-gorteau',
         'republic-of-rokario',
@@ -178,6 +179,7 @@ describe('the place words of a series that labels its own', () => {
       { forms: { x: 'Paese' } },
       [
         'republic-of-padokea',
+        'kakin-empire',
         'ngl',
         'republic-of-east-gorteau',
         'republic-of-rokario',
@@ -201,6 +203,7 @@ describe('the place words of a series that labels its own', () => {
         'cemetery-building',
         'southernpiece-auction-house',
         'hotel-beitacle',
+        'kakin-empire',
         'meteor-city',
         'parasta-airport',
         'swardani-city',

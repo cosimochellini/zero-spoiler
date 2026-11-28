@@ -735,6 +735,15 @@ export const KAKIN_PHASE_ONE_DRAWINGS = {
     { d: 'M20 140 l8 -4 M30 144 l8 -4 M40 140 l8 -4', role: 'ambient' },
     shadow(76, 166, 52),
   ],
+  // #1141: placeholder strokes, replaced by the drawings in this branch.
+  'nasubi-hui-guo-rou': [{ d: 'M60 60 L100 100' }],
+  'marione': [{ d: 'M60 60 L100 100' }],
+  'usamen': [{ d: 'M60 60 L100 100' }],
+  'pairo': [{ d: 'M60 60 L100 100' }],
+  'muherr': [{ d: 'M60 60 L100 100' }],
+  'pekotero': [{ d: 'M60 60 L100 100' }],
+  'mascher': [{ d: 'M60 60 L100 100' }],
+  'nugui': [{ d: 'M60 60 L100 100' }],
 } satisfies Drawings
 
 /**

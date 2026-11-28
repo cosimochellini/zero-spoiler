@@ -27,6 +27,22 @@ const NGL_RECORD: HunterEntity = {
  */
 export const CHIMERA_ANT_PLACE_RECORDS: HunterEntity[] = [
   NGL_RECORD,
+  // Gon and Killua land here at chapter 185; the name is first said at 186,
+  // where Kite says Kakin hired his team (owner check, #1141). The 2011
+  // anime never says it, so episode 76 only orders it.
+  {
+    id: 'kakin-empire',
+    kind: 'place',
+    revealedAtEpisode: 76,
+    revealedAtChapter: 186,
+    source: 'chapter',
+    name: { it: 'Impero di Cakin', en: 'Kakin Empire' },
+    summary: {
+      it: 'Un paese dove il gruppo di Kaito svolge una ricerca biologica per conto del governo.',
+      en: 'A country where Kite’s team carries out a biological survey for its government.',
+    },
+    visual: { art: 'kakin-empire', tint: 'ocher' },
+  },
   // Named in chapter 102 / episode 24 but first visited in chapter 224 /
   // episode 96, when the Phantom Troupe returns to it.
   {
@@ -366,6 +382,20 @@ export const CHIMERA_ANT_PLACES: Record<
     log: {
       it: 'Killua cerca di avvertire gli abitanti del pericolo. Gli abitanti gli tirano degli oggetti.',
       en: 'Killua tries to warn the residents of danger. They throw things at him.',
+    },
+    filedHere: [],
+  },
+  'kakin-empire': {
+    form: 'country',
+    region: 'mainland',
+    arc: 'chimera-ant-arc',
+    landmark: {
+      it: 'La foresta della ricerca di Kaito',
+      en: 'The forest of Kite’s survey',
+    },
+    log: {
+      it: 'Gon e Killua ci arrivano da Greed Island e trovano Kaito. Lui e il suo gruppo lavorano qui da tre anni per il governo, studiando gli animali e cercando nuove specie.',
+      en: 'Gon and Killua arrive from Greed Island and find Kite. He and his team have worked here for three years for the government, studying the wildlife and looking for new species.',
     },
     filedHere: [],
   },

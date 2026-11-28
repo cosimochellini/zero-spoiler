@@ -269,6 +269,8 @@ export const CHIMERA_ANT_PLACE_DRAWINGS = {
     { d: 'M2 150 H158', role: 'ambient' },
     shadow(66, 156, 48),
   ],
+  // #1141: placeholder strokes, replaced by the drawings in this branch.
+  'kakin-empire': [{ d: 'M60 60 L100 100' }],
 } satisfies Drawings
 
 /** The Chimera Ant places that change with the story: the palace's damage. */

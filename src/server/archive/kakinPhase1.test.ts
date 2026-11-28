@@ -41,6 +41,16 @@ const GATES: [string, number][] = [
   ['zigg-zoldyck', 344],
   ['curly', 346],
   ['mark', 345],
+  // #1141: the owner-checked naming scenes of the deferred candidates.
+  ['nasubi-hui-guo-rou', 340],
+  ['marione', 343],
+  ['usamen', 343],
+  ['pairo', 344],
+  ['muherr', 346],
+  ['pekotero', 346],
+  ['mascher', 347],
+  ['nugui', 349],
+  ['oito-hui-guo-rou', 350],
 ]
 const PINS: [string, Field, number][] = [
   ['beyond-netero', 'status', 341],
@@ -80,9 +90,17 @@ const PINS: [string, Field, number][] = [
   ['zigg-zoldyck', 'relationships', 344],
   ['curly', 'relationships', 346],
   ['mark', 'relationships', 345],
+  ['nasubi-hui-guo-rou', 'relationships', 349],
+  ['usamen', 'relationships', 346],
+  ['muherr', 'relationships', 347],
+  ['oito-hui-guo-rou', 'relationships', 350],
 ]
 
-const ANIME_HIDDEN = [...GATES.map(([id]) => id), 'dark-continent']
+const ANIME_HIDDEN = [
+  ...GATES.map(([id]) => id),
+  'dark-continent',
+  'kakin-empire',
+]
 
 describe.each(LOCALES)('Kakin phase 1 in %s', (locale) => {
   const read = (chapter: number): ReturnType<typeof readerFor> =>
@@ -160,6 +178,23 @@ describe.each(LOCALES)('Kakin phase 1 in %s', (locale) => {
     expect(
       placePage(
         'dark-continent',
+        readerFor(archive, { mode: 'episode', episode: 148 }, locale),
+      ),
+    ).toBeUndefined()
+  })
+
+  it('opens Pairo already dead, in the flashback that names him', () => {
+    expect(
+      archive.latestOf(read(344), recordIn(archive, 'pairo'), 'status'),
+    ).toBe('deceased')
+  })
+
+  it('opens the Kakin Empire at its chapter 186 naming, for manga readers only', () => {
+    expect(opened('kakin-empire', read(185))).toBe(false)
+    expect(opened('kakin-empire', read(186))).toBe(true)
+    expect(
+      placePage(
+        'kakin-empire',
         readerFor(archive, { mode: 'episode', episode: 148 }, locale),
       ),
     ).toBeUndefined()
