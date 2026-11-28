@@ -1279,9 +1279,23 @@ const STORIES: Row[] = [
   {
     id: 'jojen-reed',
     medium: 'show',
+    episode: 24,
+    chapter: 168,
+    title: 'Up the tree',
+  },
+  {
+    id: 'jojen-reed',
+    medium: 'show',
     episode: 26,
     chapter: 168,
     title: 'The wrong side of the Wall',
+  },
+  {
+    id: 'jojen-reed',
+    medium: 'show',
+    episode: 29,
+    chapter: 184,
+    title: 'The mill in the Gift',
   },
   {
     id: 'jojen-reed',

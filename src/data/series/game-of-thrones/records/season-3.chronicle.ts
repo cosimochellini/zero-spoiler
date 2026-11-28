@@ -42,7 +42,8 @@ import { inBooks, onScreen } from './chronicle'
  * show stories sit at the Bran chapter of A Storm of Swords nearest their
  * episode (Bran I, 153, for 22; Bran II, 168, for 24 to 27; Bran III, 184,
  * for 29) and at Bran IV (200) for 30; the Iron Islands’ at The Wayward
- * Bride (298). A book story sits at the episode that adapts its chapter.
+ * Bride (298), except Dagmer’s, at 30/344, the pair of his `deceased`
+ * step. A book story sits at the episode that adapts its chapter.
  */
 export const season3Chronicles = {
   'missandei': [
@@ -303,7 +304,7 @@ export const season3Chronicles = {
       { it: 'Ellaria è curiosa', en: 'Ellaria is curious' },
       {
         it: 'Ellaria Sand arriva ad Approdo del Re al fianco del suo amante, il [[oberyn-martell|principe Oberyn]], venuto per le nozze del re al posto del fratello Doran. Di nascita umile e amante di un principe, Ellaria dà a [[tyrion-lannister|Tyrion]] una nuova preoccupazione: dove farla sedere alle nozze di [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]]. Oberyn allude ai gusti di Ellaria. Lui ed Ellaria hanno condiviso molto, dice a Tyrion, ma mai una bella donna bionda, ed Ellaria è curiosa.',
-        en: 'Ellaria Sand rides to King’s Landing at the side of her lover, [[oberyn-martell|Prince Oberyn]], who comes for the king’s wedding in hisbrother Doran’s place. Baseborn and a paramour, she gives [[tyrion-lannister|Tyrion]] a new worry: where to seat her at the wedding of [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]]. Oberyn hints at her tastes. The two of them have shared much, he tells Tyrion, but never a beautiful blonde woman, and Ellaria is curious.',
+        en: 'Ellaria Sand rides to King’s Landing at the side of her lover, [[oberyn-martell|Prince Oberyn]], who comes for the king’s wedding in his brother Doran’s place. Baseborn and a paramour, she gives [[tyrion-lannister|Tyrion]] a new worry: where to seat her at the wedding of [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]]. Oberyn hints at her tastes. The two of them have shared much, he tells Tyrion, but never a beautiful blonde woman, and Ellaria is curious.',
       },
     ),
   ],

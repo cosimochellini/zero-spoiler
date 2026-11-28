@@ -1689,6 +1689,14 @@ export const season2Chronicles = {
       },
     ),
     onScreen(
+      [24, 168],
+      { it: 'Su per l’albero', en: 'Up the tree' },
+      {
+        it: 'In un sogno condiviso con [[bran-stark|Bran]], Jojen cammina con lui nel bosco fino al corvo con tre occhi, e gli dice che deve seguirlo arrampicandosi sull’albero dove si è posato. Terrorizzato dal ricordo della caduta, Bran cade, e tutti e due si svegliano nell’accampamento, delusi.',
+        en: 'In a dream he shares with [[bran-stark|Bran]], Jojen walks with him through the woods to the three-eyed raven and tells him he must follow it, by climbing the tree where it lands. Terrified by the memory of his fall, Bran falls, and both wake in camp, disappointed.',
+      },
+    ),
+    onScreen(
       [26, 168],
       {
         it: 'Dalla parte sbagliata della Barriera',
@@ -1697,6 +1705,14 @@ export const season2Chronicles = {
       {
         it: 'All’accampamento la tensione tra [[osha|Osha]] e la sorella di Jojen, [[meera-reed|Meera]], cresce finché [[bran-stark|Bran]] non la placa. Poi Jojen ha una crisi nel sonno. Meera spiega che sono le sue visioni a provocarle. Jojen racconta a Bran che cosa ha visto: [[jon-snow|Jon Snow]], dalla parte sbagliata della Barriera, circondato da nemici.',
         en: 'In camp, tension between [[osha|Osha]] and Jojen’s sister [[meera-reed|Meera]] grows until [[bran-stark|Bran]] calms it. Then Jojen has a seizure in his sleep. Meera explains that his visions cause them. Jojen tells Bran what he saw: [[jon-snow|Jon Snow]], on the wrong side of the Wall, surrounded by enemies.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'Il mulino nel Dono', en: 'The mill in the Gift' },
+      {
+        it: 'In un mulino abbandonato nel Dono, Jojen e [[bran-stark|Bran]] discutono di come passare la Barriera. Quando le grida di [[hodor|Hodor]], spaventato dal tuono, rischiano di farli scoprire dai bruti là fuori, Jojen dice a Bran di farlo tacere, poi lo spinge a entrare in [[summer-direwolf|Estate]] per aiutare [[jon-snow|Jon]]. Quella notte [[osha|Osha]] parte con [[rickon-stark|Rickon]] e ordina ai Reed di badare a Bran.',
+        en: 'In an abandoned mill in the Gift, Jojen and [[bran-stark|Bran]] talk over how to cross the Wall. When [[hodor|Hodor]]’s shouting at the thunder threatens to give them away to the wildlings outside, Jojen tells Bran to silence him, then urges him into [[summer-direwolf|Summer]] to help [[jon-snow|Jon]]. That night [[osha|Osha]] leaves with [[rickon-stark|Rickon]] and orders the Reeds to look after Bran.',
       },
     ),
     onScreen(

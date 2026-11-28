@@ -5820,6 +5820,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_26,
       note: 'In the North: tension between Osha and Meera calmed by Bran, Jojen’s seizure in his sleep, Meera on the visions, and Jon on the wrong side of the Wall, surrounded by enemies. The chapter only orders it.',
     },
+    '24:168': {
+      source: EPISODE_24,
+      note: 'Added after review. In the North: the shared dream, Jojen telling Bran to follow the three-eyed raven by climbing the tree, Bran terrified by the memory of his fall, the fall, and both waking in camp, disappointed (Bran Stark page, GOT304). The chapter only orders it.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'Added after review. In the Gift: Bran and Jojen discuss crossing the Wall in the mill, Hodor shouting at the thunder near the wildlings, Bran entering Summer at Jojen’s urging, and Osha ordering the Reeds to look after Bran. The Bran Stark page (GOT309) has Jojen telling Bran to silence Hodor. The chapter, Bran III, only orders it.',
+    },
     '30:200': {
       source: EPISODE_30,
       note: 'At the Wall: the Rat Cook, Sam out of the well and overpowered by Meera. The Bran Stark page (GOT310) has Sam offering Castle Black and Jojen answering that they go beyond the Wall, as no force in the realm could withstand the White Walkers; the passage and the obsidian blades.',
