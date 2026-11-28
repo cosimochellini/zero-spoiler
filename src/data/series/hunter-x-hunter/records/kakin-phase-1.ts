@@ -102,6 +102,36 @@ const HIRED_BEYOND: Link = {
   },
 }
 
+/** One of Beyond's team members, opened with the link that names them. */
+function teamMember(chapter: number, log: Name, links: Link[]): Dossier {
+  return {
+    role: { it: 'Membro della spedizione', en: 'Expedition member' },
+    log,
+    affiliation: [{ ...at(chapter), value: BEYOND_TEAM }],
+    status: [{ ...at(chapter), value: 'alive' }],
+    relationships: [{ ...at(chapter), value: [TEAM_LEADER, ...links] }],
+  }
+}
+
+// Usamen opens like the rest of the team; his 346 step is added in the dossiers.
+const USAMEN = teamMember(
+  343,
+  {
+    it: 'Si lancia contro Ging. Ging lo solleva e lo colpisce più volte, ma i colpi sono solo finte.',
+    en: 'He rushes at Ging. Ging lifts him up and hits him several times, but the blows are only feints.',
+  },
+  [
+    {
+      character: 'ging-freecss',
+      type: { it: 'Nuovo arrivato', en: 'Newcomer' },
+      summary: {
+        it: 'Usamen lo affronta, e Ging lo solleva da terra senza sforzo.',
+        en: 'Usamen confronts him, and Ging lifts him off the ground with ease.',
+      },
+    },
+  ],
+)
+
 /** A prince named in the chapter 349 roster, and their chapter 350 bodyguard. */
 function prince(role: Name, mom: Link | undefined, guard?: Link): Dossier {
   const family = mom === undefined ? [FATHER, SIBLING] : [mom, FATHER, SIBLING]
@@ -1149,54 +1179,27 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    'marione': {
-      role: { it: 'Membro della spedizione', en: 'Expedition member' },
-      log: {
+    'marione': teamMember(
+      343,
+      {
         it: 'Ging chiede chi sia il più forte della stanza e guarda lei, seduta in un angolo.',
         en: 'Ging asks who is the strongest in the room and looks at her, sitting in a corner.',
       },
-      affiliation: [{ ...at(343), value: BEYOND_TEAM }],
-      status: [{ ...at(343), value: 'alive' }],
-      relationships: [
+      [
         {
-          ...at(343),
-          value: [
-            TEAM_LEADER,
-            {
-              character: 'ging-freecss',
-              type: { it: 'Nuovo arrivato', en: 'Newcomer' },
-              summary: {
-                it: 'Ging la indica come la più forte della squadra.',
-                en: 'Ging singles her out as the strongest in the team.',
-              },
-            },
-          ],
+          character: 'ging-freecss',
+          type: { it: 'Nuovo arrivato', en: 'Newcomer' },
+          summary: {
+            it: 'Ging la indica come la più forte della squadra.',
+            en: 'Ging singles her out as the strongest in the team.',
+          },
         },
       ],
-    },
+    ),
     'usamen': {
-      role: { it: 'Membro della spedizione', en: 'Expedition member' },
-      log: {
-        it: 'Si lancia contro Ging. Ging lo solleva e lo colpisce più volte, ma i colpi sono solo finte.',
-        en: 'He rushes at Ging. Ging lifts him up and hits him several times, but the blows are only feints.',
-      },
-      affiliation: [{ ...at(343), value: BEYOND_TEAM }],
-      status: [{ ...at(343), value: 'alive' }],
+      ...USAMEN,
       relationships: [
-        {
-          ...at(343),
-          value: [
-            TEAM_LEADER,
-            {
-              character: 'ging-freecss',
-              type: { it: 'Nuovo arrivato', en: 'Newcomer' },
-              summary: {
-                it: 'Usamen lo affronta, e Ging lo solleva da terra senza sforzo.',
-                en: 'Usamen confronts him, and Ging lifts him off the ground with ease.',
-              },
-            },
-          ],
-        },
+        ...(USAMEN.relationships ?? []),
         {
           ...at(346),
           value: [
@@ -1324,72 +1327,56 @@ export const KAKIN_PHASE_ONE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
         },
       ],
     },
-    'pekotero': {
-      role: { it: 'Membro della spedizione', en: 'Expedition member' },
-      log: {
+    'pekotero': teamMember(
+      346,
+      {
         it: 'Fa i complimenti a Ging per aver battuto Curly, un professore di Varvard, nella gara sulla lingua antica.',
         en: 'He compliments Ging on beating Curly, a Varvard professor, in the ancient-language contest.',
       },
-      affiliation: [{ ...at(346), value: BEYOND_TEAM }],
-      status: [{ ...at(346), value: 'alive' }],
-      relationships: [
+      [
         {
-          ...at(346),
-          value: [
-            TEAM_LEADER,
-            {
-              character: 'ging-freecss',
-              type: { it: 'Numero due', en: 'Number two' },
-              summary: {
-                it: 'Ha accettato il denaro di Ging e gioca con lui.',
-                en: 'He has taken Ging’s money and plays games with him.',
-              },
-            },
-          ],
+          character: 'ging-freecss',
+          type: { it: 'Numero due', en: 'Number two' },
+          summary: {
+            it: 'Ha accettato il denaro di Ging e gioca con lui.',
+            en: 'He has taken Ging’s money and plays games with him.',
+          },
         },
       ],
-    },
-    'mascher': {
-      role: { it: 'Membro della spedizione', en: 'Expedition member' },
-      log: {
+    ),
+    'mascher': teamMember(
+      347,
+      {
         it: 'All’inizio pensava che Ging volesse solo creare problemi. Dopo averlo sentito parlare di Netero e del Continente Oscuro, riconosce che la sua guida ha dei meriti.',
         en: 'At first he thought Ging only wanted to stir up trouble. After hearing him talk about Netero and the Dark Continent, he grants that his lead has merits.',
       },
-      affiliation: [{ ...at(347), value: BEYOND_TEAM }],
-      status: [{ ...at(347), value: 'alive' }],
-      relationships: [
+      [
         {
-          ...at(347),
-          value: [
-            TEAM_LEADER,
-            {
-              character: 'ging-freecss',
-              type: { it: 'Numero due', en: 'Number two' },
-              summary: {
-                it: 'Riconosce che la guida di Ging ha dei meriti.',
-                en: 'He grants that Ging’s lead has merits.',
-              },
-            },
-            {
-              character: 'muherr',
-              type: { it: 'Capo dei soldati', en: 'Head of the soldiers' },
-              summary: {
-                it: 'Muherr gli chiede cosa pensa di Ging.',
-                en: 'Muherr asks him what he thinks of Ging.',
-              },
-            },
-            {
-              character: 'marione',
-              type: { it: 'Compagna di squadra', en: 'Teammate' },
-              summary: {
-                it: 'Insieme a lei era pronto a combattere se la squadra fosse finita nel caos.',
-                en: 'Together with her, he was ready to fight if the team fell into disorder.',
-              },
-            },
-          ],
+          character: 'ging-freecss',
+          type: { it: 'Numero due', en: 'Number two' },
+          summary: {
+            it: 'Riconosce che la guida di Ging ha dei meriti.',
+            en: 'He grants that Ging’s lead has merits.',
+          },
+        },
+        {
+          character: 'muherr',
+          type: { it: 'Capo dei soldati', en: 'Head of the soldiers' },
+          summary: {
+            it: 'Muherr gli chiede cosa pensa di Ging.',
+            en: 'Muherr asks him what he thinks of Ging.',
+          },
+        },
+        {
+          character: 'marione',
+          type: { it: 'Compagna di squadra', en: 'Teammate' },
+          summary: {
+            it: 'Insieme a lei era pronto a combattere se la squadra fosse finita nel caos.',
+            en: 'Together with her, he was ready to fight if the team fell into disorder.',
+          },
         },
       ],
-    },
+    ),
     'nugui': {
       role: { it: 'Maggiordomo del re', en: 'The king’s butler' },
       log: {
