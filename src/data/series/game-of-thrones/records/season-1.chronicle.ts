@@ -2962,6 +2962,113 @@ export const season1Chronicles = {
         en: 'On the road with [[brienne-of-tarth|Brienne]], Jaime asks about her childhood. They find three women hanged for sleeping with Lannister soldiers, and Jaime mocks her service to the Starks; she answers that she serves [[catelyn-stark|Catelyn]]. While Brienne goes to bury them, three Stark soldiers recognise Jaime, and she kills all three. Jaime is impressed, and asks her how she can kill Stark men; she answers that she is loyal to Catelyn and the task she was given.',
       },
     ),
+    onScreen(
+      [22, 165],
+      { it: 'La lotta sul ponte', en: 'The fight on the bridge' },
+      {
+        it: 'Jaime continua a schernire [[brienne-of-tarth|Brienne]], che lo conduce al guinzaglio attraverso le Terre dei Fiumi. Indovina che ha servito [[renly-baratheon|Renly]] e che lo amava, e le dice che l’amore di Renly per Loras era il segreto peggio custodito della corte. Quando un contadino li vede evitare le strade, Jaime la esorta a ucciderlo, ma lei rifiuta. Sul ponte di un fiume le sottrae la spada di riserva e taglia le corde. Si battono, ma in catene e indebolito da un anno di cella, Jaime si stanca, e Brienne lo sfinisce. Arrivano dei cavalieri di Casa Bolton, guidati da un uomo di nome Locke, e li fanno prigionieri entrambi.',
+        en: 'Jaime keeps mocking [[brienne-of-tarth|Brienne]] as she leads him across the riverlands on a leash. He guesses that she served [[renly-baratheon|Renly]] and loved him, and tells her that Renly’s love for Loras was the worst-kept secret at court. When a farmer sees them avoiding the roads, Jaime urges her to kill him, and she refuses. On a bridge over a river he snatches her spare sword and cuts his bonds. They fight, but in chains and weak from a year in a cell, Jaime tires, and Brienne wears him down. Riders from House Bolton arrive, led by a man named Locke, and take them both prisoner.',
+      },
+    ),
+    onScreen(
+      [23, 165],
+      { it: 'La mano della spada', en: 'The sword hand' },
+      {
+        it: 'Legato schiena contro schiena con [[brienne-of-tarth|Brienne]] su un cavallo, Jaime la avverte che quella notte gli uomini di Locke la stupreranno e le consiglia di non opporsi; lei risponde che si batterà. Quando al campo la trascinano via, Jaime dice a Locke che Brienne è l’erede di lord Selwyn di Tarth, l’Isola di Zaffiro, che pagherà il suo peso in zaffiri se non le verrà fatto del male, e Locke richiama i suoi uomini. Poi Jaime cerca di comprarsi la libertà con le ricchezze del padre. Stanco delle sue offerte, Locke lo fa tenere fermo su un ceppo e gli taglia la mano della spada con un coltello da cucina.',
+        en: 'Tied back to back with [[brienne-of-tarth|Brienne]] on a horse, Jaime warns her that Locke’s men will rape her that night and advises her not to resist; she says she will fight. When they drag her off at camp, Jaime tells Locke that she is the heir of Lord Selwyn of Tarth, the Sapphire Isle, who will pay her weight in sapphires if she is unharmed, and Locke calls his men back. Then Jaime tries to buy his own freedom with his father’s wealth. Tired of his bribes, Locke has him held down on a stump and cuts off his sword hand with a carving knife.',
+      },
+    ),
+    onScreen(
+      [24, 175],
+      { it: 'Vivere per vendetta', en: 'Live for revenge' },
+      {
+        it: 'Locke appende al collo di Jaime la sua mano mozzata. Febbricitante e mezzo delirante, Jaime cade da cavallo nel fango, e gli uomini di Locke gli danno da bere piscio di cavallo. Afferra una spada e prova a battersi con la sinistra, sperando di morire con una lama in pugno, ma crolla. Quella notte, accanto al fuoco, rifiuta di mangiare: lui era quella mano, e senza non è niente. [[brienne-of-tarth|Brienne]] gli dice di vivere per la vendetta, e lo disprezza perché si arrende la prima volta che qualcosa gli viene tolto. Gli chiede perché l’abbia salvata, e Jaime non risponde, ma comincia a mangiare.',
+        en: 'Locke hangs Jaime’s severed hand around his neck. Feverish and half-delirious, Jaime falls from his horse into the mud, and Locke’s men give him horse piss to drink. He grabs a sword and tries to fight with his left hand, hoping to die with a blade in his grip, but collapses. That night by the fire he refuses to eat: he was that hand, and without it he is nothing. [[brienne-of-tarth|Brienne]] tells him to live for revenge, and scorns him for giving up the first time something is taken from him. She asks why he saved her, and he does not answer, but he starts to eat.',
+      },
+    ),
+    onScreen(
+      [25, 181],
+      { it: 'Il mio nome è Jaime', en: 'My name is Jaime' },
+      {
+        it: 'A Harrenhal [[roose-bolton|Roose Bolton]] dice a Jaime che sua sorella è viva e che Stannis è stato respinto, e [[qyburn|Qyburn]] gli asporta la carne marcia dal moncherino. Più tardi Jaime raggiunge [[brienne-of-tarth|Brienne]] nel bagno e, dopo averla schernita per [[renly-baratheon|Renly]], si scusa e le chiede una tregua. Poi le racconta la sua versione del giorno in cui uccise il Re Folle. Aerys aveva nascosto altofuoco in tutta Approdo del Re, e quando i Lannister saccheggiarono la città ordinò a Jaime di portargli la testa di suo padre, e al suo piromante di bruciare la città. Jaime uccise il piromante, poi il re. [[eddard-stark|Eddard Stark]] lo giudicò senza ascoltarlo, dice. Svenendo, cade tra le braccia di Brienne; lei chiama aiuto per lo Sterminatore di re, e lui sussurra che il suo nome è Jaime.',
+        en: 'At Harrenhal, [[roose-bolton|Roose Bolton]] tells Jaime that his sister is alive and Stannis was driven off, and [[qyburn|Qyburn]] cuts the rot from his stump. Later Jaime joins [[brienne-of-tarth|Brienne]] in the bath and, after mocking her over [[renly-baratheon|Renly]], apologizes and asks for a truce. Then he tells her his side of the day he killed the Mad King. Aerys had hidden wildfire all over King’s Landing, and when the Lannisters sacked the city he ordered Jaime to bring him his father’s head, and his pyromancer to burn the city. Jaime killed the pyromancer, then the king. [[eddard-stark|Eddard Stark]] judged him without hearing him, he says. Fainting, he falls into Brienne’s arms; she calls for help for the Kingslayer, and he whispers that his name is Jaime.',
+      },
+    ),
+    onScreen(
+      [26, 181],
+      { it: 'A cena con Roose Bolton', en: 'Supper with Roose Bolton' },
+      {
+        it: 'A cena con [[roose-bolton|Roose Bolton]] e [[brienne-of-tarth|Brienne]], Jaime cerca goffamente di tagliare la carne con una mano sola, finché Brienne, seccata, non lo aiuta. Roose osserva che la cosa più sicura sarebbe ucciderli entrambi, che le guerre costano e che molti pagherebbero parecchio per Jaime. Jaime risponde che suo padre, per quanto impegnato nella guerra, troverebbe il tempo per lui. Roose accetta di mandarlo ad Approdo del Re quando potrà viaggiare, a patto che dica al padre che Roose non ha avuto parte nella sua mutilazione. Brienne invece deve restare, accusata di complicità in tradimento, e le proteste di Jaime non servono.',
+        en: 'At supper with [[roose-bolton|Roose Bolton]] and [[brienne-of-tarth|Brienne]], Jaime clumsily tries to cut his meat with one hand until Brienne, annoyed, helps him. Roose observes that the safest course would be to kill them both, that wars cost money, and that many would pay a great deal for Jaime. Jaime answers that his father, busy as he is with the war, would make time for him. Roose agrees to send him to King’s Landing once he can travel, on condition that he tell his father Roose had no part in his maiming. Brienne must stay, charged with abetting treason, and Jaime’s protests change nothing.',
+      },
+    ),
+    onScreen(
+      [27, 188],
+      { it: 'Ritorno per Brienne', en: 'Back for Brienne' },
+      {
+        it: 'Prima di lasciare Harrenhal, Jaime dice a [[brienne-of-tarth|Brienne]] di avere un debito con lei; lei gli risponde di ripagarlo mantenendo la parola data a [[catelyn-stark|Catelyn Stark]], e Jaime promette di riportare a Catelyn le figlie. [[roose-bolton|Roose Bolton]] gli chiede di portare i suoi saluti al padre, e Jaime gli chiede di portare i propri a [[robb-stark|Robb]]. Lungo la strada [[qyburn|Qyburn]] gli racconta che Locke ha rifiutato il riscatto del padre di Brienne e che probabilmente gli uomini la uccideranno per divertimento. Con promesse e minacce, Jaime convince il capitano della scorta a tornare indietro. A Harrenhal Brienne è in una fossa con un orso e una spada di legno. Jaime salta dentro, il capitano colpisce l’orso con la balestra, e Brienne parte con lui.',
+        en: 'Before leaving Harrenhal, Jaime tells [[brienne-of-tarth|Brienne]] that he owes her a debt; she tells him to repay it by keeping his word to [[catelyn-stark|Catelyn Stark]], and he promises to return Catelyn’s daughters. [[roose-bolton|Roose Bolton]] asks him to give his regards to his father, and Jaime asks Roose to give his to [[robb-stark|Robb]]. On the road [[qyburn|Qyburn]] tells him that Locke turned down Brienne’s ransom and that the men will likely kill her for sport. With a promise and a threat, Jaime makes the captain of his escort turn back. At Harrenhal Brienne is in a pit with a bear and a wooden sword. Jaime jumps in, the captain shoots the bear with a crossbow, and Brienne leaves with him.',
+      },
+    ),
+    onScreen(
+      [30, 206],
+      { it: 'Di nuovo alla Fortezza Rossa', en: 'Back to the Red Keep' },
+      {
+        it: 'Jaime entra ad Approdo del Re con [[brienne-of-tarth|Brienne]] e [[qyburn|Qyburn]]. Teme di essere riconosciuto in quello stato, ma nessuno lo riconosce: un uomo che tira un carretto gli ordina di togliersi di mezzo e lo chiama campagnolo, e Brienne gli sorride. Jaime va dritto alla Fortezza Rossa, nelle stanze della sorella [[cersei-lannister|Cersei]], che sta guardando con affetto una conchiglia. Pronuncia il suo nome. Lei si volta, e resta turbata davanti al moncherino al posto della mano.',
+        en: 'Jaime walks into King’s Landing with [[brienne-of-tarth|Brienne]] and [[qyburn|Qyburn]]. He fears being recognized in his state, but no one knows him: a man pulling a cart orders him out of the way and calls him a country boy, and Brienne smiles at him. Jaime goes straight to the Red Keep, to the rooms of his sister [[cersei-lannister|Cersei]], who is looking fondly at a seashell. He says her name. She turns, and is taken aback by the stump where his hand was.',
+      },
+    ),
+    inBooks(
+      [21, 145],
+      { it: 'Il masso', en: 'The boulder' },
+      {
+        it: 'Liberato da [[catelyn-stark|Catelyn Stark]] dopo aver giurato, ubriaco e sotto la minaccia di una spada, di non prendere mai più le armi contro gli Stark o i Tully, Jaime viene portato in barca lungo la Forca Rossa, ancora in catene, da [[brienne-of-tarth|Brienne]] e dal cugino [[cleos-frey|Cleos Frey]]. Si fa rasare la testa da Cleos, per essere meno riconoscibile. Brienne si ferma a seppellire alcune donne impiccate accanto a una locanda bruciata, e Jaime la schernisce. Poi una galea partita da Delta delle Acque piomba su di loro. Jaime sfida il capitano a duello per distrarre l’equipaggio, mentre Brienne si arrampica su una rupe e fa rotolare un masso sulla galea, affondandola. Lei dice di farlo solo per il giuramento fatto a Catelyn.',
+        en: 'Freed by [[catelyn-stark|Catelyn Stark]] after swearing, drunk and at sword point, never again to take up arms against the Starks or the Tullys, Jaime is taken down the Red Fork by skiff, still in chains, by [[brienne-of-tarth|Brienne]] and his cousin [[cleos-frey|Cleos Frey]]. He has Cleos shave his head, to be harder to recognize. Brienne stops to bury some women hanged by a burned inn, and Jaime mocks her. Then a galley from Riverrun bears down on them. Jaime challenges its captain to single combat to distract the crew while Brienne climbs a cliff and rolls a boulder onto the galley, sinking it. She says she acts only for her oath to Catelyn.',
+      },
+    ),
+    inBooks(
+      [22, 155],
+      { it: 'Il mantello bianco', en: 'The white cloak' },
+      {
+        it: 'Alla Locanda dell’Uomo in Ginocchio [[brienne-of-tarth|Brienne]] compra tre cavalli e non segue il sentiero che il cuoco consiglia, e Jaime capisce che forse volevano tendere loro un’imboscata. Quella notte le racconta come è entrato nella Guardia reale. Mentre si addormenta ricorda che la sorella [[cersei-lannister|Cersei]] gli disse che il padre voleva dargli in sposa Lysa Arryn, e che se avesse preso il mantello bianco sarebbero potuti stare insieme ad Approdo del Re. Lui lo prese, ma [[tywin-lannister|Tywin]] lasciò la carica di Primo Cavaliere e riportò Cersei a casa. Ricorda di aver ucciso re Aerys nella sala del trono, e [[eddard-stark|Eddard Stark]] che lo trovò seduto sul Trono di Spade, con il sangue del re sulle mani.',
+        en: 'At the Inn of the Kneeling Man, [[brienne-of-tarth|Brienne]] buys three horses and will not take the path the cook advises, and Jaime realizes they may have been set up for an ambush. That night he tells her how he joined the Kingsguard. Falling asleep, he remembers how his sister [[cersei-lannister|Cersei]] told him their father meant to wed him to Lysa Arryn, and that if he took the white cloak they could be together in King’s Landing. He took it, but [[tywin-lannister|Tywin]] resigned as Hand and took Cersei home. He remembers killing King Aerys in the throne room, and [[eddard-stark|Eddard Stark]] finding him on the Iron Throne, the king’s blood on his hands.',
+      },
+    ),
+    inBooks(
+      [22, 165],
+      { it: 'Il duello nel torrente', en: 'The fight in the brook' },
+      {
+        it: 'Superata Maidenpool deserta, degli arcieri li sorprendono sulla strada e uccidono [[cleos-frey|Cleos]]. Jaime prende la spada del cugino e attacca [[brienne-of-tarth|Brienne]], sicuro di batterla anche in catene. Lei è più forte di lui, e dopo un lungo duello lo vince in un torrente. Degli uomini li circondano: sono i Bravi Camerati. Il loro comandante, Urswyck, dice che [[vargo-hoat|Vargo Hoat]] ora è lord di Harrenhal e che sono passati dalla parte degli Stark. [[rorge|Rorge]] colpisce Jaime allo stomaco. Jaime promette un grosso riscatto per Brienne, dall’Isola di Zaffiro, e l’oro di Castel Granito per sé, e riceve uno schiaffo. Lo portano da Vargo, che dice che manderà un messaggio a lord Tywin.',
+        en: 'Past deserted Maidenpool, archers ambush them on the road and kill [[cleos-frey|Cleos]]. Jaime takes his cousin’s sword and attacks [[brienne-of-tarth|Brienne]], sure he can beat her even in chains. She is stronger than he is, and after a long fight she beats him in a brook. Men surround them: the Brave Companions. Their commander, Urswyck, says that [[vargo-hoat|Vargo Hoat]] is now Lord of Harrenhal and that they have gone over to the Starks. [[rorge|Rorge]] punches Jaime in the stomach. Jaime promises a high ransom for Brienne, from the Sapphire Isle, and the gold of Casterly Rock for himself, and is slapped. They bring him before Vargo, who says he will send Lord Tywin a message.',
+      },
+    ),
+    inBooks(
+      [25, 175],
+      {
+        it: 'Un Lannister paga sempre i suoi debiti',
+        en: 'A Lannister pays his debts',
+      },
+      {
+        it: 'Zollo ha tagliato a Jaime la mano della spada, e sulla strada per Harrenhal la ferita si infetta e gli viene la febbre. Quando alcuni dei Bravi Camerati vengono a stuprare [[brienne-of-tarth|Brienne]], Jaime le consiglia di portare la mente lontano, come fece lui una volta. Lei vuole resistere, e Jaime la salva di nuovo gridando “zaffiri” così forte che [[vargo-hoat|Vargo Hoat]] lo sente. Brienne lo ringrazia, e Jaime pensa al debito che ha con Vargo: un Lannister paga sempre i suoi debiti. A Harrenhal Vargo lo presenta a [[roose-bolton|Roose Bolton]], che è disgustato dalla mutilazione e fa pulire e fasciare il moncherino da [[qyburn|Qyburn]]. Jaime chiede a Qyburn di curare anche Brienne.',
+        en: 'Zollo has cut off Jaime’s sword hand, and on the way to Harrenhal the wound festers and he is feverish. When some of the Brave Companions come to rape [[brienne-of-tarth|Brienne]], Jaime advises her to take her mind far away, as he once did. She wants to resist, and he saves her again by shouting “sapphires” loud enough for [[vargo-hoat|Vargo Hoat]] to hear. She thanks him, and Jaime thinks of the debt he owes Vargo: a Lannister always pays his debts. At Harrenhal Vargo presents him to [[roose-bolton|Roose Bolton]], who is disgusted at the maiming and has [[qyburn|Qyburn]] clean and bandage the stump. Jaime asks Qyburn to tend Brienne too.',
+      },
+    ),
+    inBooks(
+      [26, 181],
+      { it: 'L’altofuoco del re', en: 'The king’s wildfire' },
+      {
+        it: 'Nel bagno di Harrenhal, stordito dall’acqua calda, Jaime racconta a [[brienne-of-tarth|Brienne]] perché uccise re Aerys. Il re aveva fatto nascondere dai suoi piromanti altofuoco in tutta Approdo del Re, per lasciare ai ribelli solo ceneri. Quando ordinò a Jaime di portargli la testa di suo padre, Jaime uccise il piromante Rossart, poi il re, e in seguito diede la caccia agli altri due piromanti. Mentre sta per svenire, Brienne chiama [[qyburn|Qyburn]]. Poi [[roose-bolton|Roose Bolton]] li riceve. Accetta di mandare Jaime dal padre se Jaime lo scagionerà da ogni colpa per la mano, ma tiene Brienne per [[vargo-hoat|Vargo Hoat]].',
+        en: 'In the bathhouse at Harrenhal, dizzy in the hot water, Jaime tells [[brienne-of-tarth|Brienne]] why he killed King Aerys. The king had his pyromancers hide wildfire all over King’s Landing, meaning to leave the rebels nothing but ashes. When he ordered Jaime to bring him his father’s head, Jaime killed the pyromancer Rossart, then the king, and later hunted down the other two pyromancers. As he nearly faints, Brienne calls for [[qyburn|Qyburn]]. Then [[roose-bolton|Roose Bolton]] receives them. He agrees to send Jaime to his father if Jaime clears him of all blame for the hand, but keeps Brienne for [[vargo-hoat|Vargo Hoat]].',
+      },
+    ),
+    inBooks(
+      [27, 188],
+      { it: 'Ho sognato te', en: 'I dreamed of you' },
+      {
+        it: 'Prima di partire per le Torri Gemelle, [[roose-bolton|Roose Bolton]] chiede a Jaime di portare i suoi calorosi saluti al padre, e Jaime risponde: purché Roose porti i suoi a [[robb-stark|Robb Stark]]. Jaime parte per Approdo del Re con [[steelshanks-walton|Steelshanks Walton]] e duecento uomini di Forte Terrore. [[qyburn|Qyburn]] gli racconta che Vargo vuole più dei trecento dragoni offerti dal padre di [[brienne-of-tarth|Brienne]]. Quella notte Jaime sogna Brienne che lo difende dalle ombre della Guardia reale. Con una minaccia costringe Walton a tornare indietro, e a Harrenhal trova Brienne nella fossa dell’orso con una spada da torneo. Salta dentro, e i balestrieri di Walton uccidono l’orso. Quando lei gli chiede perché è tornato, risponde di averla sognata.',
+        en: 'Before leaving for the Twins, [[roose-bolton|Roose Bolton]] asks Jaime to give his father his warm regards, and Jaime answers: so long as Roose gives his to [[robb-stark|Robb Stark]]. Jaime rides for King’s Landing with [[steelshanks-walton|Steelshanks Walton]] and two hundred Dreadfort men. [[qyburn|Qyburn]] tells him that Vargo wants more than the three hundred dragons [[brienne-of-tarth|Brienne]]’s father offers. That night Jaime dreams of Brienne defending him from the shades of the Kingsguard. With a threat he makes Walton turn back, and at Harrenhal he finds Brienne in the bear pit with a tourney sword. He jumps in, and Walton’s crossbowmen kill the bear. When she asks why he came back, he says he dreamed of her.',
+      },
+    ),
   ],
   'tywin-lannister': [
     onScreen(
@@ -6148,6 +6255,22 @@ export const season1Chronicles = {
         en: "Rorge rode into Harrenhal among Ser [[amory-lorch|Amory Lorch]]’s men and stayed as one of them. Out of chains, he threatens [[arya-stark|Arya]] again, but grows wary when she asks for [[jaqen-hghar|Jaqen H'ghar]]. On the night the Brave Companions turn on the Lannisters, Rorge carries a kettle of boiling soup on his own to the cells beneath the Widow’s Tower. Once the guards have been scalded and killed, he unlocks the cells and frees the northern prisoners.",
       },
     ),
+    inBooks(
+      [22, 165],
+      { it: 'La sopravveste di Cleos', en: 'Cleos’s surcoat' },
+      {
+        it: 'Rorge fa parte della squadra di Bravi Camerati guidata da Urswyck che cattura [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] sulla strada oltre Maidenpool, dopo che degli arcieri hanno ucciso [[cleos-frey|Cleos Frey]]. Istigato da un altro mercenario, Timeon, minaccia subito Brienne di stuprarla, e quando Jaime insulta la compagnia gli dà un pugno allo stomaco e si diverte a gettarlo a terra. Prende la sopravveste insanguinata dal cadavere di Cleos.',
+        en: 'Rorge rides with the Brave Companions’ foraging party under Urswyck that takes [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] on the road beyond Maidenpool, after archers have killed [[cleos-frey|Cleos Frey]]. Goaded by another sellsword, Timeon, he at once threatens Brienne with rape, and when Jaime insults the company he punches him in the stomach and enjoys beating him to the ground. He takes the bloody surcoat from Cleos’s corpse.',
+      },
+    ),
+    inBooks(
+      [25, 175],
+      { it: 'Chi viene per primo', en: 'Who goes first' },
+      {
+        it: 'Durante la marcia verso Harrenhal, Rorge si unisce a Zollo e al giullare Shagwell quando di notte vanno a prendere [[brienne-of-tarth|Brienne]], e litiga con Zollo su chi debba stuprarla per primo. [[jaime-lannister|Jaime]], febbricitante per la perdita della mano, grida “zaffiri” così forte che [[vargo-hoat|Vargo Hoat]] lo sente, e i tre vengono fermati prima di farle del male: Vargo crede che il padre di Brienne pagherà il suo peso in zaffiri se tornerà intatta.',
+        en: 'On the march to Harrenhal, Rorge joins Zollo and the fool Shagwell when they come for [[brienne-of-tarth|Brienne]] in the night, and argues with Zollo over who should rape her first. [[jaime-lannister|Jaime]], feverish from the loss of his hand, shouts “sapphires” loud enough for [[vargo-hoat|Vargo Hoat]] to hear, and the three are stopped before they can harm her: Vargo believes her father will pay her weight in sapphires if she comes back untouched.',
+      },
+    ),
   ],
   'biter': [
     inBooks(
@@ -9110,6 +9233,81 @@ export const season1Chronicles = {
       {
         it: 'A Harrenhal Roose si fa applicare le sanguisughe mentre i suoi consiglieri Frey lo esortano a chiedere la pace dopo la vittoria di [[tywin-lannister|Tywin]] alle Acque Nere; Roose risponde di non essere un uomo che si lascia sconfiggere. Ordina di bruciare il castello di Darry e di passare a fil di spada i prigionieri in nome di [[robb-stark|re Robb]], va a caccia di lupi e brucia un libro dopo averlo letto. Dice alla sua coppiera, [[arya-stark|Arya]], che lascerà Harrenhal a [[vargo-hoat|Vargo Hoat]] quando tornerà a nord, e che lei resterà a servirlo.',
         en: 'At Harrenhal Roose has himself leeched while his Frey advisers urge peace after [[tywin-lannister|Tywin]]’s victory at the Blackwater; Roose says he is not a man to be undone. He orders the castle at Darry burned and its captives put to the sword in the name of King [[robb-stark|Robb]], hunts wolves, and burns a book after reading it. He tells his cupbearer, [[arya-stark|Arya]], that he will give Harrenhal to [[vargo-hoat|Vargo Hoat]] when he goes north, and that she will stay to serve him.',
+      },
+    ),
+    onScreen(
+      [22, 179],
+      { it: 'Il comando di Harrenhal', en: 'In command of Harrenhal' },
+      {
+        it: 'A Harrenhal, appena presa dall’esercito di [[robb-stark|Robb]], Roose assicura a [[rickard-karstark|Rickard Karstark]] che i morti saranno vendicati a tempo debito. Poi porta a Robb e alla moglie, [[talisa-maegyr|Talisa]], due messaggi arrivati con i corvi: il padre di [[catelyn-stark|Catelyn]] è morto nel suo castello, e una lettera del figlio bastardo di Roose dice che gli uomini di ferro hanno bruciato Grande Inverno e passato a fil di spada i suoi abitanti. Dei fratelli minori di Robb non c’è traccia. Robb lascia Roose al comando di Harrenhal con una parte dell’esercito del Nord, e porta il resto nel castello del padre di Catelyn.',
+        en: 'At Harrenhal, newly taken by [[robb-stark|Robb]]’s host, Roose assures [[rickard-karstark|Rickard Karstark]] that the dead will be avenged in time. Then he brings Robb and his wife, [[talisa-maegyr|Talisa]], two messages carried by raven: [[catelyn-stark|Catelyn]]’s father has died at his castle, and a letter from Roose’s bastard son says the ironborn burned Winterfell and put its people to the sword. There is no sign of Robb’s younger brothers. Robb leaves Roose in command of Harrenhal with part of the northern army, and takes the rest to the castle of Catelyn’s father.',
+      },
+    ),
+    onScreen(
+      [25, 175],
+      { it: 'Notizie dalla capitale', en: 'News from the capital' },
+      {
+        it: 'Locke porta a Roose, a Harrenhal, [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]], fiero di aver tagliato la mano a Jaime e di avergliela appesa al collo. Roose, irritato che un ostaggio di tanto valore sia stato mutilato, ordina di sbarazzarsi della mano. Quando Jaime chiede notizie della capitale, Roose gli racconta con calma l’attacco di Stannis ad Approdo del Re, tirando in lungo come se Cersei fosse morta, prima di dirgli che è viva e che lord Tywin ha respinto Stannis. Jaime crolla per il sollievo, e Roose fa chiamare [[qyburn|Qyburn]] perché lo curi.',
+        en: 'Locke brings [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] to Roose at Harrenhal, proud of having cut off Jaime’s hand and hung it around his neck. Roose, angry that so valuable a hostage has been maimed, has the hand disposed of. When Jaime asks for news from the capital, Roose calmly tells him of Stannis’s attack on King’s Landing, drawing out the account as if Cersei were dead, before saying that she is alive and Lord Tywin drove Stannis off. Jaime collapses with relief, and Roose calls for [[qyburn|Qyburn]] to treat him.',
+      },
+    ),
+    onScreen(
+      [26, 181],
+      { it: 'Il prezzo di Jaime', en: 'Jaime’s price' },
+      {
+        it: 'Roose cena con i suoi prigionieri, [[jaime-lannister|Jaime]] e [[brienne-of-tarth|Brienne]]. Dice loro senza giri di parole che la cosa più sicura sarebbe ucciderli entrambi e far sparire i corpi, e resta impassibile quando Jaime gli ricorda suo padre: la guerra tiene già Roose abbastanza occupato. Accetta comunque di mandare Jaime ad Approdo del Re quando potrà viaggiare, a patto che dica a lord Tywin che Roose non ha avuto parte nella perdita della sua mano. Brienne resta a Harrenhal, accusata di complicità in tradimento.',
+        en: 'Roose sups with his captives, [[jaime-lannister|Jaime]] and [[brienne-of-tarth|Brienne]]. He tells them bluntly that the safest course would be to kill them both and get rid of the bodies, and is unmoved when Jaime reminds him of his father: the war keeps Roose busy enough. Still, he agrees to send Jaime to King’s Landing once he can travel, on condition that Jaime tell Lord Tywin that Roose had no part in the loss of his hand. Brienne stays at Harrenhal, charged with abetting treason.',
+      },
+    ),
+    onScreen(
+      [27, 188],
+      { it: 'I saluti a lord Tywin', en: 'Regards to Lord Tywin' },
+      {
+        it: 'Roose sta per lasciare Harrenhal per le Torri Gemelle, per ordine di [[robb-stark|Robb Stark]]. Quando [[jaime-lannister|Jaime]] parte per Approdo del Re con [[qyburn|Qyburn]] e con dei soldati dei Bolton guidati da uno dei capitani di Roose, Roose gli chiede di portare i suoi saluti al padre. Jaime gli chiede di portare i propri a Robb. Secondo Roose, Qyburn spera che lord Tywin gli faccia restituire la catena da maestro. Roose lascia Locke al comando del castello, e di [[brienne-of-tarth|Brienne]].',
+        en: 'Roose is about to leave Harrenhal for the Twins, on [[robb-stark|Robb Stark]]’s orders. As [[jaime-lannister|Jaime]] sets out for King’s Landing with [[qyburn|Qyburn]] and Bolton soldiers under one of Roose’s captains, Roose asks him to give his regards to his father. Jaime asks Roose to give his own to Robb. Roose thinks Qyburn hopes Lord Tywin will have his maester’s chain restored. Roose leaves Locke in charge of the castle, and of [[brienne-of-tarth|Brienne]].',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      {
+        it: 'I Lannister mandano i loro saluti',
+        en: 'The Lannisters send their regards',
+      },
+      {
+        it: 'Alle Torri Gemelle, per le nozze di [[edmure-tully|Edmure Tully]] e [[roslin-frey|Roslin Frey]], Roose siede accanto a [[catelyn-stark|Catelyn]] al banchetto. Mentre [[walder-frey|lord Walder]] si alza per brindare a [[robb-stark|Robb]] e i musici suonano “Le piogge di Castamere”, Roose le fa notare il proprio braccio, e lei trova la maglia di ferro sotto la manica. Lui sorride. Catelyn lo schiaffeggia e grida a Robb di fuggire, ma è troppo tardi: i Frey si scagliano sugli Stark, e Roose si mette in salvo. Quando il massacro si ferma e Robb, ferito, si rialza, Roose lo afferra, gli dice che i Lannister gli mandano i loro saluti e lo pugnala al cuore.',
+        en: 'At the Twins, for the wedding of [[edmure-tully|Edmure Tully]] and [[roslin-frey|Roslin Frey]], Roose sits beside [[catelyn-stark|Catelyn]] at the feast. As [[walder-frey|Lord Walder]] rises to toast [[robb-stark|Robb]] and the musicians play “The Rains of Castamere”, Roose draws her eye to his arm, and she finds mail under his sleeve. He smiles. Catelyn slaps him and screams a warning to Robb, but it is too late: the Freys turn on the Starks, and Roose runs to safety. When the slaughter stops and Robb, wounded, rises, Roose seizes him, says “The Lannisters send their regards”, and stabs him in the heart.',
+      },
+    ),
+    onScreen(
+      [30, 197],
+      { it: 'Protettore del Nord', en: 'Warden of the North' },
+      {
+        it: 'Da una torre delle Torri Gemelle Roose osserva gli uomini dei Frey massacrare l’esercito del Nord nel suo accampamento. La mattina dopo lui e [[walder-frey|Walder Frey]] si compiacciono della ricompensa: Roose è il nuovo Protettore del Nord. Lo preoccupa la fuga di [[brynden-tully|Brynden Tully]], e dice che [[robb-stark|Robb]] non ha mai seguito un suo consiglio. Walder chiede come Grande Inverno sia finita in rovina. Roose spiega che il figlio bastardo, [[ramsay-snow|Ramsay Snow]], ha offerto agli uomini di ferro le condizioni di Robb, la grazia in cambio di [[theon-greyjoy|Theon Greyjoy]], e che, quando glielo hanno consegnato, Ramsay ha mostrato di avere i suoi metodi.',
+        en: 'From a tower of the Twins, Roose watches the Frey men massacre the northern army in its camp. The next morning he and [[walder-frey|Walder Frey]] gloat over their reward: Roose is the new Warden of the North. He worries that [[brynden-tully|Brynden Tully]] escaped, and says that [[robb-stark|Robb]] never once took his advice. Walder asks how Winterfell came to ruin. Roose explains that his bastard son, [[ramsay-snow|Ramsay Snow]], offered the ironborn Robb’s terms, mercy in exchange for [[theon-greyjoy|Theon Greyjoy]], and that once they handed him over, Ramsay showed he has his own way of doing things.',
+      },
+    ),
+    inBooks(
+      [25, 175],
+      { it: 'Il prigioniero mutilato', en: 'The maimed prisoner' },
+      {
+        it: 'Roose tiene Harrenhal quando [[vargo-hoat|Vargo Hoat]] arriva con i suoi prigionieri, [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]]. Vargo gli presenta lo Sterminatore di re, febbricitante e con la mano della spada mozzata lungo la strada. Roose è disgustato che i mercenari lo abbiano mutilato. Fa pulire e fasciare il moncherino da [[qyburn|Qyburn]], e Jaime chiede a Qyburn di occuparsi anche delle ferite di Brienne.',
+        en: 'Roose holds Harrenhal when [[vargo-hoat|Vargo Hoat]] arrives with his captives, [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]]. Vargo presents the Kingslayer to him, feverish and with his sword hand hacked off on the road. Roose is disgusted that the sellswords maimed him. He has [[qyburn|Qyburn]] cleanse the stump and bandage it, and Jaime asks Qyburn to see to Brienne’s wounds as well.',
+      },
+    ),
+    inBooks(
+      [26, 181],
+      { it: 'Il peso in argento', en: 'Her weight in silver' },
+      {
+        it: 'Roose riceve [[jaime-lannister|Jaime]] e [[brienne-of-tarth|Brienne]] a Harrenhal. Ha sposato Walda Frey, una nipote di [[walder-frey|lord Walder]], perché lord Walder gli ha offerto il suo peso in argento. Quando Brienne gli chiede di [[arya-stark|Arya]], risponde che per un po’ era perduta, ma è stata ritrovata e sarà riportata sana e salva al Nord. Ha dato Harrenhal a [[vargo-hoat|Vargo Hoat]], dice, perché Vargo, straniero, non sapeva che il premio era avvelenato. Vargo ha fatto tagliare la mano a Jaime sperando di consegnarlo a [[rickard-karstark|lord Karstark]], senza sapere che [[robb-stark|Robb]] lo ha decapitato, e lord Tywin potrebbe incolpare Roose. Roose lascia andare Jaime dal padre se lo scagionerà dalla mutilazione, ma tiene Brienne per Vargo.',
+        en: 'Roose receives [[jaime-lannister|Jaime]] and [[brienne-of-tarth|Brienne]] at Harrenhal. He has wed Walda Frey, a granddaughter of [[walder-frey|Lord Walder]], because Lord Walder offered her weight in silver. Asked about [[arya-stark|Arya]], he says she was lost for a time but has been found, and will be returned safely to the north. He gave Harrenhal to [[vargo-hoat|Vargo Hoat]], he says, because the stranger did not know the prize was poisoned. Vargo had Jaime’s hand cut off hoping to deliver him to [[rickard-karstark|Lord Karstark]], not knowing that [[robb-stark|Robb]] has beheaded him, and Lord Tywin might blame Roose. Roose lets Jaime go to his father if he clears Roose of the maiming, but keeps Brienne for Vargo.',
+      },
+    ),
+    inBooks(
+      [27, 188],
+      { it: 'Verso le Torri Gemelle', en: 'For the Twins' },
+      {
+        it: 'Roose lascia Harrenhal a [[vargo-hoat|Vargo Hoat]] e marcia verso le Torri Gemelle. Prima di partire manda [[jaime-lannister|Jaime Lannister]] ad Approdo del Re sotto la protezione di [[steelshanks-walton|Steelshanks Walton]] e di duecento uomini di Forte Terrore, con [[qyburn|Qyburn]] a curargli il braccio. Dice a Jaime di portare i suoi calorosi saluti a lord Tywin. Jaime risponde: purché Roose porti i suoi a [[robb-stark|Robb Stark]]. Partito Roose, Jaime fa tornare indietro la scorta per [[brienne-of-tarth|Brienne]], e i duecento di Walton superano gli uomini di Vargo due a uno.',
+        en: 'Roose leaves Harrenhal to [[vargo-hoat|Vargo Hoat]] and marches for the Twins. Before going he sends [[jaime-lannister|Jaime Lannister]] to King’s Landing under the protection of [[steelshanks-walton|Steelshanks Walton]] and two hundred Dreadfort men, with [[qyburn|Qyburn]] to tend his arm. He tells Jaime to give his warm regards to Lord Tywin. Jaime answers: so long as Roose gives his to [[robb-stark|Robb Stark]]. With Roose gone, Jaime turns the escort back for [[brienne-of-tarth|Brienne]], and Walton’s two hundred outnumber Vargo’s men two to one.',
       },
     ),
   ],

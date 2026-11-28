@@ -33,6 +33,17 @@ import { inBooks, onScreen } from './chronicle'
  * three cousins' stories open at 22, Oberyn's at 31 and Ellaria's at 32.
  * Mace Tyrell opens on screen only at 32, so the show stories and the book
  * stories before that episode leave him unnamed.
+ *
+ * The Jaime, Brienne and Harrenhal cast (#1663) comes last. The show's Locke
+ * and the books' Brave Companions take Jaime and Brienne in different
+ * scenes, so every story is one medium's. A show story sits at the Jaime
+ * chapter its episode adapts (Jaime III, 165, for episodes 22 and 23; Jaime
+ * IV, 175, for 24 and Qyburn's and Roose's 25; Jaime V, 181, for Jaime's and
+ * Brienne's 25 and for 26; Jaime VI, 188, for 27; Jaime VII, 206, for 30), or
+ * at Qyburn's book gate (175) for his first story at 21. A book story sits at
+ * the episode that adapts its chapter; Jaime I and II (145 and 155), which no
+ * season-3 episode adapts, sit at 21 and 22. Steelshanks Walton is the books'
+ * record alone, so the show stories call him the captain of the escort.
  */
 export const season3Chronicles = {
   'missandei': [
@@ -294,6 +305,67 @@ export const season3Chronicles = {
       {
         it: 'Ellaria Sand arriva ad Approdo del Re al fianco del suo amante, il [[oberyn-martell|principe Oberyn]], venuto per le nozze del re al posto del fratello Doran. Di nascita umile e amante di un principe, Ellaria dà a [[tyrion-lannister|Tyrion]] una nuova preoccupazione: dove farla sedere alle nozze di [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]]. Oberyn allude ai gusti di Ellaria. Lui ed Ellaria hanno condiviso molto, dice a Tyrion, ma mai una bella donna bionda, ed Ellaria è curiosa.',
         en: 'Ellaria Sand rides to King’s Landing at the side of her lover, [[oberyn-martell|Prince Oberyn]], who comes for the king’s wedding in his brother Doran’s place. Baseborn and a paramour, she gives [[tyrion-lannister|Tyrion]] a new worry: where to seat her at the wedding of [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]]. Oberyn hints at her tastes. The two of them have shared much, he tells Tyrion, but never a beautiful blonde woman, and Ellaria is curious.',
+      },
+    ),
+  ],
+  // Jaime, Brienne and Harrenhal (#1663).
+  'qyburn': [
+    onScreen(
+      [21, 175],
+      { it: 'Vivo tra i morti', en: 'Alive among the dead' },
+      {
+        it: 'Quando l’esercito di [[robb-stark|Robb Stark]] prende Harrenhal, trova il castello abbandonato e i cortili pieni dei corpi di duecento prigionieri del Nord e delle Terre dei Fiumi, uccisi dai Lannister prima di andarsene. Un solo uomo è sopravvissuto, con una ferita alla gola. Si risveglia all’arrivo degli uomini del Nord e dice a Robb il proprio nome, Qyburn, mentre la moglie di Robb, [[talisa-maegyr|Talisa]], gli cura la ferita.',
+        en: 'When [[robb-stark|Robb Stark]]’s host takes Harrenhal, it finds the castle abandoned and the courtyards choked with the bodies of two hundred northern and river prisoners, killed by the Lannisters before they left. Only one man has survived, with a wound in his throat. He wakes when the northmen arrive and gives Robb his name, Qyburn, while Robb’s wife, [[talisa-maegyr|Talisa]], tends the wound.',
+      },
+    ),
+    onScreen(
+      [25, 175],
+      { it: 'Troppo audace per la Cittadella', en: 'Too bold for the Citadel' },
+      {
+        it: 'A Harrenhal [[roose-bolton|Roose Bolton]] fa chiamare Qyburn per curare [[jaime-lannister|Jaime Lannister]], arrivato con il moncherino della mano della spada in cancrena. Qyburn dice che Jaime vivrà, ma che la cosa più sicura sarebbe amputare il braccio. Jaime nota che non porta la catena da maestro, e Qyburn spiega che la Cittadella gliel’ha tolta per esperimenti giudicati troppo audaci. Quando propone di salvare almeno il gomito, Jaime lo afferra alla gola con la mano sinistra e minaccia di ucciderlo. Qyburn accetta allora di asportare la carne marcia e di bruciare la ferita con vino bollente. Jaime rifiuta il latte di papavero, e Qyburn comincia mentre Jaime urla.',
+        en: 'At Harrenhal, [[roose-bolton|Roose Bolton]] calls for Qyburn to tend [[jaime-lannister|Jaime Lannister]], brought in with the stump of his sword hand badly infected. Qyburn says Jaime will live, but that it would be safest to take the arm. Jaime notices that he wears no maester’s chain, and Qyburn explains that the Citadel stripped him of it for experiments it thought too bold. When he offers to save at least the elbow, Jaime grabs him by the throat with his left hand and threatens to kill him. Qyburn instead agrees to cut out the rotten flesh and burn the wound with boiling wine. Jaime refuses the milk of the poppy, and Qyburn begins as Jaime screams.',
+      },
+    ),
+    onScreen(
+      [27, 188],
+      { it: 'Aprire i vivi', en: 'Cutting open the living' },
+      {
+        it: 'Qyburn lascia Harrenhal con [[jaime-lannister|Jaime]] e con i soldati dei Bolton che lo portano ad Approdo del Re, per continuare a curargli il braccio. Lord Bolton pensa che speri di riavere la catena grazie a lord Tywin. Lungo la strada Jaime gli chiede perché l’ha persa. Qyburn risponde di aver aperto dei vivi per imparare a salvare vite, e chiede a Jaime quanti ne abbia uccisi lui. Jaime ribatte di averne salvati mezzo milione uccidendo il Re Folle. Interrogato su [[brienne-of-tarth|Brienne]], Qyburn dice che il padre ha offerto trecento dragoni d’oro per lei, ma Locke li ha rifiutati, convinto che Tarth sia piena di zaffiri, e che probabilmente gli uomini la uccideranno per divertimento. Qyburn torna a Harrenhal con Jaime e la scorta.',
+        en: 'Qyburn leaves Harrenhal with [[jaime-lannister|Jaime]] and the Bolton soldiers taking him to King’s Landing, to keep treating his arm. Lord Bolton thinks he hopes Lord Tywin will have his chain restored. On the road Jaime asks why he lost it. Qyburn says he cut open the living to learn how to save lives, and asks Jaime how many he has killed. Jaime answers that he saved half a million when he killed the Mad King. Asked about [[brienne-of-tarth|Brienne]], Qyburn says her father offered three hundred gold dragons for her, but Locke refused, sure that Tarth is full of sapphires, and that the men will likely kill her for sport. Qyburn rides back to Harrenhal with Jaime and the escort.',
+      },
+    ),
+    inBooks(
+      [25, 175],
+      { it: 'Il moncherino di Jaime', en: 'Jaime’s stump' },
+      {
+        it: 'Qyburn è a Harrenhal quando dei mercenari portano al castello [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]]. Lungo la strada a Jaime hanno tagliato la mano della spada, il moncherino si è infettato e Jaime ha la febbre. [[roose-bolton|Roose Bolton]], che tiene il castello, è disgustato che i mercenari abbiano mozzato la mano a un prigioniero di tanto valore, e incarica Qyburn di pulire e fasciare il moncherino. Jaime chiede a Qyburn di occuparsi anche delle ferite di Brienne.',
+        en: 'Qyburn is at Harrenhal when sellswords bring in [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]]. Jaime’s sword hand was cut off on the road, the stump is infected and he is feverish. [[roose-bolton|Roose Bolton]], who holds the castle, is disgusted that the sellswords hacked off the hand of so valuable a captive, and sets Qyburn to clean and bandage the stump. Jaime asks Qyburn to see to Brienne’s wounds as well.',
+      },
+    ),
+    inBooks(
+      [27, 188],
+      { it: 'Con la scorta', en: 'With the escort' },
+      {
+        it: 'Quando [[roose-bolton|Roose Bolton]] manda [[jaime-lannister|Jaime]] da suo padre, Qyburn viaggia con la scorta di [[steelshanks-walton|Steelshanks Walton]]. Chiede a Jaime se la sera prima si è goduto Pia, e scopre che Jaime l’ha mandata via. Gli racconta che lord Selwyn Tarth ha promesso a [[vargo-hoat|Vargo Hoat]] trecento dragoni d’oro perché [[brienne-of-tarth|Brienne]] torni sana e salva, ma che Vargo vuole di più, convinto che a Tarth ci siano zaffiri. Quando di notte Jaime grida per un sogno febbrile, Qyburn e Walton vanno a vedere come sta. Jaime fa tornare la colonna a Harrenhal, e Qyburn va con lui.',
+        en: 'When [[roose-bolton|Roose Bolton]] sends [[jaime-lannister|Jaime]] to his father, Qyburn rides with the escort of [[steelshanks-walton|Steelshanks Walton]]. He asks Jaime whether he enjoyed Pia the night before, and learns that Jaime sent her away. He tells Jaime that Lord Selwyn Tarth has promised [[vargo-hoat|Vargo Hoat]] three hundred gold dragons for [[brienne-of-tarth|Brienne]]’s safe return, but that Vargo wants more, sure there are sapphires on Tarth. When Jaime cries out from a fever dream in the night, Qyburn and Walton come to check on him. Jaime turns the column back to Harrenhal, and Qyburn goes with it.',
+      },
+    ),
+  ],
+  'steelshanks-walton': [
+    inBooks(
+      [27, 181],
+      { it: 'Un soldato di ferrea lealtà', en: 'A soldier of iron loyalty' },
+      {
+        it: 'Steelshanks Walton è uno degli uomini di [[roose-bolton|Roose Bolton]] a Harrenhal, alto e cupo, e deve il nome agli schinieri d’acciaio che porta sulle lunghe gambe. Era con le forze di Roose quando hanno preso il castello. Quando [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] vengono condotti da Roose, lui accetta di rimandare Jaime da suo padre. A Harrenhal Roose nomina Steelshanks a Jaime: un soldato di ferrea lealtà.',
+        en: 'Steelshanks Walton is one of [[roose-bolton|Roose Bolton]]’s men at Harrenhal, a tall, dour man who takes his name from the steel greaves over his long legs. He was with Roose’s force when it took the castle. When [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] are brought before Roose, he agrees to send Jaime on to his father. At Harrenhal Roose names Steelshanks to Jaime: a soldier of iron loyalty.',
+      },
+    ),
+    inBooks(
+      [27, 188],
+      { it: 'Ritorno a Harrenhal', en: 'Back to Harrenhal' },
+      {
+        it: 'Steelshanks guida i duecento uomini di Forte Terrore che scortano [[jaime-lannister|Jaime Lannister]] da Harrenhal ad Approdo del Re, insieme a [[qyburn|Qyburn]]. Prende una strada lungo la riva orientale dell’Occhio degli Dei e vorrebbe fermarsi in un villaggio bruciato, ma Jaime insiste per proseguire. Dopo un sogno febbrile, Jaime vuole tornare indietro. Steelshanks rifiuta, finché Jaime non minaccia di dire a suo padre che a tagliargli la mano è stato Walton, non Zollo. A Harrenhal Jaime salta nella fossa dell’orso per salvare [[brienne-of-tarth|Brienne]], e gli uomini di Walton crivellano l’orso di quadrelli. In inferiorità di due a uno, i Bravi Camerati non possono fermarli.',
+        en: 'Steelshanks leads the two hundred Dreadfort men who escort [[jaime-lannister|Jaime Lannister]] from Harrenhal to King’s Landing, with [[qyburn|Qyburn]] riding along. He takes a lake road on the eastern shore of the Gods Eye and wants to rest in a burned village, but Jaime insists they go on. After a fever dream, Jaime wants to turn back. Steelshanks refuses until Jaime threatens to tell his father that it was Walton, not Zollo, who cut off his hand. At Harrenhal Jaime jumps into the bear pit to save [[brienne-of-tarth|Brienne]], and Walton’s men fill the bear with quarrels. Outnumbered two to one, the Brave Companions cannot stop them.',
       },
     ),
   ],
