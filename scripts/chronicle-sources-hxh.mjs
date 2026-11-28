@@ -3588,6 +3588,66 @@ export const HUNTER_X_HUNTER_SOURCES = {
       note: 'Chapter 347: the Stone Wall squad, the symbiotic weapon worked by an Emitter, the firearms given to the henchmen, Ging’s question and the distorted answer about the name.',
     },
   },
+  'nasubi-hui-guo-rou': {
+    '148:340': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_340',
+      note: 'Chapter 340, owner-checked gate (#1141): the video with humanity’s dreams on Kakin’s back, the voyage starting in Kakin, Beyond as leader, the silent revolution thirty years earlier and Cheadle’s point about the treaties not renewed.',
+    },
+    '148:349': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_349',
+      note: 'Chapter 349: eight legal wives and fourteen princes numbered by birth whatever their gender, the rules set out by the butler, the sole survivor as king (announced to Tserriednich at 348) and the king’s belief that the contest is the historically correct use of the urn the first king conjured.',
+    },
+  },
+  'marione': {
+    '148:343': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_343',
+      note: 'Chapter 343, owner-checked gate (#1141): Ging lifts Usamen, asks who is strongest and turns to Marione in her corner; Pariston says he is number two and Ging claims the place (Marione’s page, chap343).',
+    },
+  },
+  'usamen': {
+    '148:343': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_343',
+      note: 'Chapter 343, owner-checked gate (#1141): Usamen goes for Ging, is lifted and imagines his face caved in; the blows were feints (Usamen’s page).',
+    },
+    '148:346': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_346',
+      note: 'Chapter 346: Pip-Play a month later, the self-proclaimed master who cannot keep up, ‘no practical use’ and his answer, and the interruption of Muherr with the request to give Ging a few days.',
+    },
+  },
+  'pairo': {
+    '148:344': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_344',
+      note: 'Chapter 344, owner-checked gate and death (#1141): Kurapika recalls recovering the eyes, holds Tserriednich’s picture and thinks of Pairo: no home to return to and no one to welcome him back (Pairo’s page, chap344).',
+    },
+  },
+  'muherr': {
+    '148:346': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_346',
+      note: 'Chapter 346, owner-checked gate (#1141): back at the hideout, Ging taken for an Association spy, Ging’s aims, Muherr unconvinced, Usamen’s defence, and the soldiers’ demand that Ging or Pariston leave.',
+    },
+    '148:347': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_347',
+      note: 'Chapter 347: the conjured-gun attack and Ging seeing through it (Muherr’s page: on Pariston’s orders, left out), Golem introduced, the money as the offence, the Norwell Fund, absolute battlefield orders and the salute; the question to Mascher.',
+    },
+  },
+  'pekotero': {
+    '148:346': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_346',
+      note: 'Chapter 346, owner-checked gate (#1141), with Pekotero’s page: he took the money (345), praises Ging for beating Curly, plays a video game with him, and Muherr tells him to scram.',
+    },
+  },
+  'mascher': {
+    '148:347': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_347',
+      note: 'Chapter 347, owner-checked gate (#1141): Muherr asks his opinion; he had questioned Ging during the argument with Pariston, took him for a troublemaker, forgave him after the talk of Netero and the Dark Continent, and with Marione grants the merits of Ging’s lead.',
+    },
+  },
+  'nugui': {
+    '148:349': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_349',
+      note: 'Chapter 349, owner-checked gate (#1141), with Nugui’s page: the rules (legal wives’ children, boarding and the departure ceremony, secrecy, cancellation before the horn, any means after, sole survivor as heir), the urn held out, the drop of blood and the hand inside.',
+    },
+  },
   'benjamin-hui-guo-rou': {
     '148:349': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_349',
@@ -4421,6 +4481,10 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'oito-hui-guo-rou': {
+    '148:350': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_350',
+      note: 'Chapter 350, owner-checked gate (#1141): Queen Oito as Kurapika’s employer, the sensed disappointment, the search for applicants who came for Halkenburg and the blackmail it allows, and Nasubi’s rule that a deserter is no longer his child.',
+    },
     '148:401': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_401',
       note: 'Chapter 401: Oito in the master bedroom during Longhi’s account, named in the contract’s terms, and her nervous answer that only the “children of legal wives” compete, unable to believe the loophole.',

@@ -202,6 +202,114 @@ export const kakinChronicles = {
       },
     ),
   ],
+  // #1141: the deferred phase-1 names, filed at their owner-checked scenes.
+  'nasubi-hui-guo-rou': [
+    told(
+      340,
+      { it: 'Il viaggio parte da Cakin', en: 'The voyage starts in Kakin' },
+      {
+        it: 'In un video mostrato allo Zodiaco, il re Naisubi dice che il suo paese porterà sulle spalle i sogni di tutta l’umanità. Annuncia che il viaggio verso il Continente Oscuro partirà da Cakin e presenta [[beyond-netero|Beyond Netero]] come la guida della spedizione. [[cheadle-yorkshire|Cheadle]] spiega che trent’anni prima Cakin è diventata una democrazia parlamentare e che, come nuova nazione, probabilmente non ha rinnovato i trattati che vietano il viaggio.',
+        en: 'In a video shown to the Zodiacs, King Nasubi says that his country will carry all of humanity’s dreams on its back. He announces that the voyage to the Dark Continent will start in Kakin and presents [[beyond-netero|Beyond Netero]] as the expedition’s leader. [[cheadle-yorkshire|Cheadle]] explains that Kakin became a parliamentary democracy thirty years ago and, as a new nation, probably never renewed the treaties that forbid the voyage.',
+      },
+    ),
+    told(
+      349,
+      {
+        it: 'Otto mogli, quattordici principi',
+        en: 'Eight wives, fourteen princes',
+      },
+      {
+        it: 'Il re ha otto mogli legittime, che gli hanno dato quattordici figli, tutti chiamati principi a prescindere dal sesso e numerati in ordine di nascita. Ha stabilito che solo i figli delle mogli legittime che salgono sulla nave possono contendersi il trono, e che l’unico sopravvissuto del viaggio sarà il nuovo re. Il suo maggiordomo [[nugui|Nugui]] spiega le regole ai principi. Naisubi crede che la successione sia l’uso storicamente corretto dell’urna che il primo re di Cakin aveva materializzato.',
+        en: 'The king has eight legal wives, who have given him fourteen children, all called princes whatever their gender and numbered in order of birth. He has ruled that only the children of his legal wives who board the ship may compete for the throne, and that the sole survivor of the voyage will be the next king. His butler, [[nugui|Nugui]], explains the rules to the princes. Nasubi believes that the contest is the historically correct use of the urn that Kakin’s first king conjured.',
+      },
+    ),
+  ],
+  'marione': [
+    told(
+      343,
+      { it: 'La più forte della stanza', en: 'The strongest in the room' },
+      {
+        it: 'Marione fa parte della squadra che [[beyond-netero|Beyond]] ha riunito per il viaggio. Quando [[ging-freecss|Ging]] si presenta nel loro rifugio e solleva da terra [[usamen|Usamen]], chiede chi sia il più forte e si volta verso di lei, seduta in silenzio in un angolo. [[pariston-hill|Pariston]] lo interrompe per dire che il numero due è lui, ma Ging dichiara che da quel momento il numero due sarà lui.',
+        en: 'Marione belongs to the team [[beyond-netero|Beyond]] has gathered for the voyage. When [[ging-freecss|Ging]] turns up at their hideout and lifts [[usamen|Usamen]] off the ground, he asks who is the strongest and turns to her, sitting quietly in a corner. [[pariston-hill|Pariston]] cuts in to say that he is number two, but Ging declares that from now on the number two is Ging.',
+      },
+    ),
+  ],
+  'usamen': [
+    told(
+      343,
+      { it: 'Solo finte', en: 'Only feints' },
+      {
+        it: 'Nel rifugio della squadra di [[beyond-netero|Beyond]], [[ging-freecss|Ging]] sta parlando con [[pariston-hill|Pariston]]. Usamen si alza e si lancia contro di lui. Prima che possa fare qualcosa, Ging lo solleva da terra, e Usamen si vede il volto sfondato da una serie di colpi. Per un momento crede di averli ricevuti davvero, ma erano solo finte.',
+        en: 'In the hideout of [[beyond-netero|Beyond]]’s team, [[ging-freecss|Ging]] is talking with [[pariston-hill|Pariston]]. Usamen stands up and goes for him. Before he can do anything, Ging lifts him off the ground, and Usamen sees his own face caved in by a string of blows. For a moment he believes they really landed, but they were only feints.',
+      },
+    ),
+    told(
+      346,
+      { it: 'Il maestro di Pip-Play', en: 'The Pip-Play master' },
+      {
+        it: 'Un mese dopo [[ging-freecss|Ging]] mostra alla squadra un trucco con il Nen, il Pip-Play. Usamen, che si considera un maestro del gioco, non riesce a stargli dietro. Quando Ging ammette che il gioco non serve a niente, Usamen risponde che è proprio questo a renderlo straordinario. Al ritorno di [[muherr|Muherr]], che vuole cacciare Ging, Usamen lo interrompe: Ging non sta dalla parte dell’Associazione, e gli chiede di concedergli qualche giorno.',
+        en: 'A month later, [[ging-freecss|Ging]] shows the team a Nen trick, Pip-Play. Usamen, who sees himself as a master of the game, cannot keep up. When Ging admits that the game has no practical use, Usamen answers that this is exactly what makes it amazing. When [[muherr|Muherr]] returns and wants Ging gone, Usamen interrupts him: Ging is not on the Association’s side, and Muherr should give him a few days.',
+      },
+    ),
+  ],
+  'pairo': [
+    told(
+      344,
+      { it: 'Nessuno ad aspettarlo', en: 'No one to welcome him back' },
+      {
+        it: '[[kurapika|Kurapika]] ripensa a come ha recuperato le serie di occhi scarlatti che ora custodisce. Guardando la foto di [[tserriednich-hui-guo-rou|Tserriednich]], che possiede le ultime, pensa a Pairo, un ragazzo del clan Kurta che non è più vivo. Il suo viaggio forse sta per cominciare davvero, ma non ha una casa a cui tornare né nessuno ad aspettarlo.',
+        en: '[[kurapika|Kurapika]] recalls how he recovered the sets of Scarlet Eyes he now keeps. Looking at a photo of [[tserriednich-hui-guo-rou|Tserriednich]], who owns the last of them, he thinks of Pairo, a boy of the Kurta clan who is no longer alive. His journey may finally be starting, but he has no home to return to and no one to welcome him back.',
+      },
+    ),
+  ],
+  'muherr': [
+    told(
+      346,
+      { it: 'Una spia nella squadra', en: 'A spy in the team' },
+      {
+        it: 'Muherr e i suoi soldati tornano al rifugio della squadra di [[beyond-netero|Beyond]] e ci trovano [[ging-freecss|Ging]]. Muherr lo prende per una spia dell’Associazione Hunter e gli dice di andarsene. Ging risponde che vuole aiutare Beyond e fermare [[pariston-hill|Pariston]]. Muherr non ci crede, e a sorpresa [[usamen|Usamen]] prende le difese di Ging. Poi i soldati di Muherr dicono a Ging e a Pariston che uno dei due deve lasciare la squadra.',
+        en: 'Muherr and his soldiers return to the hideout of [[beyond-netero|Beyond]]’s team and find [[ging-freecss|Ging]] there. Muherr takes him for a Hunter Association spy and tells him to leave. Ging answers that he wants to help Beyond and stop [[pariston-hill|Pariston]]. Muherr does not buy it, and to his surprise [[usamen|Usamen]] speaks up for Ging. Then Muherr’s soldiers tell Ging and Pariston that one of them must leave the team.',
+      },
+    ),
+    told(
+      347,
+      { it: 'Gli ordini sul campo', en: 'Orders on the battlefield' },
+      {
+        it: 'I soldati di Muherr attaccano [[ging-freecss|Ging]] e [[pariston-hill|Pariston]] con armi materializzate, e Ging capisce che l’attacco era una messinscena. Muherr gli presenta [[golem|Golem]], che fornisce le armi ai soldati. Poi gli spiega che non aveva niente contro di lui come numero due: imperdonabile era provare a comprare la fiducia della squadra con il denaro. Muherr chiede anche a [[mascher|Mascher]] cosa pensi di Ging. Ging si scusa e destina il denaro al fondo Norwell. Muherr lo accetta, purché sul campo di battaglia i suoi ordini restino assoluti, e Ging risponde con un saluto militare.',
+        en: 'Muherr’s soldiers attack [[ging-freecss|Ging]] and [[pariston-hill|Pariston]] with conjured guns, and Ging works out that the attack was staged. Muherr introduces him to [[golem|Golem]], who supplies the soldiers’ weapons. Then he explains that he had nothing against Ging as number two: what he could not forgive was trying to buy the team’s trust with money. Muherr also asks [[mascher|Mascher]] what he thinks of Ging. Ging apologises and sends the money to the Norwell Fund. Muherr accepts him, as long as his own orders on the battlefield stay absolute, and Ging answers with a salute.',
+      },
+    ),
+  ],
+  'pekotero': [
+    told(
+      346,
+      { it: 'Complimenti a Ging', en: 'Praise for Ging' },
+      {
+        it: 'Pekotero fa parte della squadra di [[beyond-netero|Beyond]] e ha accettato il denaro di [[ging-freecss|Ging]]. Si complimenta con lui per aver battuto [[curly|Curly]], un professore di Varvard, nella gara sulla lingua antica, e i due giocano insieme a un videogioco. Quando arrivano [[muherr|Muherr]] e i suoi uomini, Muherr gli dice di sparire, e Pekotero se ne va scontento.',
+        en: 'Pekotero belongs to [[beyond-netero|Beyond]]’s team and has taken [[ging-freecss|Ging]]’s money. He compliments Ging on beating [[curly|Curly]], a Varvard professor, at the ancient-language contest, and the two play a video game together. When [[muherr|Muherr]] and his men arrive, Muherr tells him to get lost, and Pekotero leaves, displeased.',
+      },
+    ),
+  ],
+  'mascher': [
+    told(
+      347,
+      { it: 'Il parere di Mascher', en: 'Mascher’s view' },
+      {
+        it: '[[muherr|Muherr]] chiede a Mascher cosa pensi di [[ging-freecss|Ging]]. Mascher lo aveva interrogato di persona mentre Ging litigava con [[pariston-hill|Pariston]]. All’inizio lo credeva un attaccabrighe che amava provocare e manipolare gli altri, ma lo ha perdonato dopo averlo sentito parlare di [[netero|Netero]] e del Continente Oscuro. Lui e [[marione|Marione]] erano pronti a combattere se fosse scoppiato il caos, ma riconoscono che la guida di Ging ha dei meriti.',
+        en: '[[muherr|Muherr]] asks Mascher what he thinks of [[ging-freecss|Ging]]. Mascher had questioned Ging himself while Ging was arguing with [[pariston-hill|Pariston]]. At first he took him for a troublemaker who liked to provoke and manipulate others, but he forgave him after hearing him talk about [[netero|Netero]] and the Dark Continent. He and [[marione|Marione]] were ready to fight if disorder broke out, but they grant that Ging’s lead has merits.',
+      },
+    ),
+  ],
+  'nugui': [
+    told(
+      349,
+      { it: 'La cerimonia dell’urna', en: 'The urn ceremony' },
+      {
+        it: 'Nugui, il maggiordomo del re [[nasubi-hui-guo-rou|Naisubi]], spiega a [[tserriednich-hui-guo-rou|Tserriednich]] le regole della successione: partecipano solo i figli delle mogli legittime che salgono sulla nave e prendono parte alla cerimonia di partenza, e chi siano resta segreto fino a quel giorno. Se uno degli eredi muore prima della sirena di partenza, la successione si annulla. Dopo, ogni mezzo per sopravvivere è lecito, e l’unico sopravvissuto sarà l’erede. Nugui gli porge l’urna: Tserriednich ci versa una goccia di sangue e ci infila la mano.',
+        en: 'Nugui, King [[nasubi-hui-guo-rou|Nasubi]]’s butler, explains the succession rules to [[tserriednich-hui-guo-rou|Tserriednich]]: only the children of the legal wives who board the ship and attend the departure ceremony may compete, and who they are stays secret until that day. If an heir dies before the departure horn sounds, the contest is called off. After that, any means of surviving is allowed, and the sole survivor will be the heir. Nugui holds out the urn: Tserriednich drops some of his blood into it and puts his hand inside.',
+      },
+    ),
+  ],
   'benjamin-hui-guo-rou': [
     told(
       349,
@@ -359,8 +467,8 @@ export const kakinChronicles = {
       350,
       { it: 'La richiesta della regina', en: 'The queen’s request' },
       {
-        it: '[[kurapika|Kurapika]] risponde a un annuncio che crede di [[halkenburg-hui-guo-rou|Harkenburg]], ma a ingaggiarlo è la madre di Woble, il quattordicesimo e più giovane principe. La regina gli rivela che il viaggio nasconde una guerra di successione e che chi si ritira verrebbe ucciso. Gli offre dieci volte la paga per far scendere lei e Woble dalla nave, e Kurapika accetta a certe condizioni. Lei dice di aver trovato il proprio valore nella figlia e lascia che Kurapika prenda in braccio la bambina.',
-        en: '[[kurapika|Kurapika]] answers a posting he believes is [[halkenburg-hui-guo-rou|Halkenburg]]’s, but his employer is the mother of Woble, the Fourteenth and youngest Prince. The queen reveals that the voyage hides a succession war and that deserters would be killed. She offers him ten times the pay to get her and Woble off the ship, and Kurapika agrees on certain conditions. She says she found her true worth in her daughter, and lets Kurapika hold the baby.',
+        it: '[[kurapika|Kurapika]] risponde a un annuncio che crede di [[halkenburg-hui-guo-rou|Harkenburg]], ma a ingaggiarlo è [[oito-hui-guo-rou|Oito]], la madre di Woble, il quattordicesimo e più giovane principe. La regina gli rivela che il viaggio nasconde una guerra di successione e che chi si ritira verrebbe ucciso. Gli offre dieci volte la paga per far scendere lei e Woble dalla nave, e Kurapika accetta a certe condizioni. Lei dice di aver trovato il proprio valore nella figlia e lascia che Kurapika prenda in braccio la bambina.',
+        en: '[[kurapika|Kurapika]] answers a posting he believes is [[halkenburg-hui-guo-rou|Halkenburg]]’s, but his employer is [[oito-hui-guo-rou|Oito]], the mother of Woble, the Fourteenth and youngest Prince. The queen reveals that the voyage hides a succession war and that deserters would be killed. She offers him ten times the pay to get her and Woble off the ship, and Kurapika agrees on certain conditions. She says she found her true worth in her daughter, and lets Kurapika hold the baby.',
       },
     ),
     told(
@@ -2511,6 +2619,17 @@ export const kakinChronicles = {
     ),
   ],
   'oito-hui-guo-rou': [
+    told(
+      350,
+      {
+        it: 'La madre del quattordicesimo principe',
+        en: 'The Fourteenth Prince’s mother',
+      },
+      {
+        it: 'La regina Oito, madre di [[woble-hui-guo-rou|Woble]], ingaggia [[kurapika|Kurapika]]. Intuisce la sua delusione e gli dice che proprio per questo è la persona giusta. Cerca chi si è candidato credendo di lavorare per [[halkenburg-hui-guo-rou|Harkenburg]], perché il principe sarebbe il più danneggiato se la guerra di successione diventasse pubblica, e lei spera di comprare così la salvezza sua e di Woble. Non può opporsi alla successione: il re [[nasubi-hui-guo-rou|Naisubi]] ha insegnato ai figli a non rinunciare mai, e chi si ritira non sarebbe più considerato suo figlio.',
+        en: 'Queen Oito, mother of [[woble-hui-guo-rou|Woble]], hires [[kurapika|Kurapika]]. She senses his disappointment and tells him that this is exactly why he is the right person. She is looking for whoever applied believing they would work for [[halkenburg-hui-guo-rou|Halkenburg]], because the prince would suffer most if the succession war became public, and she hopes to buy her own and Woble’s safety that way. She cannot oppose the contest: King [[nasubi-hui-guo-rou|Nasubi]] has taught his children never to give up the chance, and a deserter would no longer be considered his child.',
+      },
+    ),
     told(
       401,
       {
