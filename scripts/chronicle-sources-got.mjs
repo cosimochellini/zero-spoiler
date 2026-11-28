@@ -969,7 +969,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '23:chapter': {
       source: WALL_159,
-      note: 'Jon II (site 159), cached synopsis: Jon and Ygritte join Tormund’s band, her flirting and sleeping near him, the eagle that was once Orell, Rattleshirt bringing him to Mance at the Fist, dead horses and frozen blood, the truth of three hundred men under Jeor Mormont, Ygritte’s lie that they are lovers, Styr and Jarl, and their first night together. Episode 23 adapts the chapter.',
+      note: 'Jon II (site 159), cached synopsis: Jon and Ygritte join Tormund’s band, her flirting and sleeping near him, the eagle that was once Orell, Rattleshirt bringing him to Mance at the Fist, dead horses and frozen blood, the truth of three hundred men under Jeor Mormont, Ygritte’s lie that they are lovers, Styr and Jarl, and Ygritte telling him that they will sleep together that night for the first time. Episode 23 adapts the chapter.',
     },
     '25:episode': {
       source: EPISODE_25,
@@ -4647,7 +4647,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '25:170': {
       source: WALL_170,
-      note: 'Books only: Jon III (site 170), cached synopsis: in the cave near Greyguard, Jon tells Ghost he cannot come with him and that they will meet again at Castle Black. Ghost appears in Jon I and Jon II (the cached character lists of Chapters 7 and 15). Episode 25 adapts the chapter.',
+      note: 'Books only: Jon III (site 170), cached synopsis: in the cave near Greyguard, Jon tells Ghost he cannot come with him and that they will meet again at Castle Black. That Ghost has followed Jon among the wildlings rests on the cached character lists of Jon I and Jon II (Chapters 7 and 15), which have him appearing; no synopsis places him. Episode 25 adapts the chapter.',
     },
   },
   'benjen-stark': {
@@ -6136,7 +6136,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '23:159': {
       source: WALL_159,
-      note: 'Books only: Jon II (site 159), cached synopsis: Tormund’s band, Ygritte a beauty among the free folk, her flirting and sleeping near Jon, her tears at the song of the last of the giants, Jon’s fear that Mance may still kill him, her lie that they are lovers, the order to climb, and the first night together. Episode 23 adapts the chapter.',
+      note: 'Books only: Jon II (site 159), cached synopsis: Tormund’s band, Ygritte a beauty among the free folk, her flirting and sleeping near Jon, her tears at the song of the last of the giants, Jon’s fear that Mance may still kill him, her lie that they are lovers, the order to climb, and her telling him they will sleep together that night for the first time. Episode 23 adapts the chapter.',
     },
     '25:episode': {
       source: EPISODE_25,
@@ -6463,6 +6463,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '21:162': {
       source: WALL_162,
       note: 'Books only: Samwell I (site 162), cached synopsis: Sam falls, Small Paul carries him, the three fall behind the torches, the Other on a dead horse kills Small Paul, and Sam stabs it with dragonglass. A Wiki of Ice and Fire’s Small Paul page (cached): the raven asked for, the axe charge, the sword torn away as he dies, and Grenn closing his eyes. His deceased step is at 162. Episode 21 orders it.',
+    },
+    '28:190': {
+      source: WALL_190,
+      note: 'Books only: Samwell III (site 190), cached synopsis: the hut at Whitetree, Small Paul’s corpse coming after Sam, the obsidian dagger shattering on his chainmail, and the burning stick thrust into the wight’s mouth. A Wiki of Ice and Fire’s Small Paul page (cached), citing Chapter 46: the wight strangling Sam, with Gilly and her baby outside. He is dead from 162; the story tells his corpse. Episode 28 adapts the chapter.',
     },
   },
   'dirk': {

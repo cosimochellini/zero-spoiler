@@ -338,7 +338,7 @@ export const season3Chronicles = {
       [23, 159],
       { it: 'Sempre artisti', en: 'Always the artists' },
       {
-        it: 'Al Pugno dei Primi Uomini Mance guarda i cavalli morti dei Guardiani della notte, disposti a spirale: i White Walker, dice, sono sempre artisti. Dei trecento confratelli di cui parla [[jon-snow|Jon]] non resta nessun corpo. Mance ammette che il lord comandante può essere scappato, ma i morti del Pugno ora servono i White Walker. Poi ordina a [[tormund|Tormund]] di prendere venti uomini, scalare la Barriera e attaccare Castello Nero alle spalle quando Mance accenderà il fuoco più grande che il Nord abbia mai visto. Con loro manda Jon, che conosce il castello. Se si rivela falso, Tormund può buttarlo giù dalla Barriera.',
+        it: 'Al Pugno dei Primi Uomini Mance guarda i cavalli morti dei Guardiani della notte, disposti a spirale: gli Estranei, dice, sono sempre artisti. Dei trecento confratelli di cui parla [[jon-snow|Jon]] non resta nessun corpo. Mance ammette che il lord comandante può essere scappato, ma i morti del Pugno ora servono gli Estranei. Poi ordina a [[tormund|Tormund]] di prendere venti uomini, scalare la Barriera e attaccare Castello Nero alle spalle quando Mance accenderà il fuoco più grande che il Nord abbia mai visto. Con loro manda Jon, che conosce il castello. Se si rivela falso, Tormund può buttarlo giù dalla Barriera.',
         en: 'At the Fist of the First Men, Mance looks at the dead horses of the Night’s Watch, laid out in a spiral: the White Walkers, he says, are always the artists. Of the three hundred brothers [[jon-snow|Jon]] speaks of, no body is left. Mance allows that the Lord Commander may have escaped, but the dead of the Fist now serve the White Walkers. Then he orders [[tormund|Tormund]] to take twenty men, climb the Wall and attack Castle Black from behind when Mance lights the biggest fire the North has ever seen. He sends Jon with them, since Jon knows the castle. If he proves false, Tormund can throw him off the Wall.',
       },
     ),
@@ -492,7 +492,7 @@ export const season3Chronicles = {
       [21, 151],
       { it: 'La sorella di Dalla', en: 'Dalla’s sister' },
       {
-        it: 'Val è nella tenda di [[mance-rayder|Mance Rayder]], con la sorella [[dalla|Dalla]], moglie del re e incinta, quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Mance presenta a Jon i suoi compagni, Val compresa, e il suo amante, il giovane razziatore [[jarl|Jarl]]. Mance chiama Jarl il suo ultimo cucciolo. Poi il re resta solo con Jon per chiedergli perché ha lasciato i Guardiani della notte.',
+        it: 'Val è nella tenda di [[mance-rayder|Mance Rayder]], con la sorella [[dalla|Dalla]], moglie del re e incinta, quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Mance presenta a Jon i suoi compagni, Val compresa, e il suo amante, il giovane razziatore [[jarl|Jarl]]. Mance chiama Jarl l’ultimo cucciolo di Val. Poi il re resta solo con Jon per chiedergli perché ha lasciato i Guardiani della notte.',
         en: 'Val is in [[mance-rayder|Mance Rayder]]’s tent with her sister [[dalla|Dalla]], the king’s pregnant wife, when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Mance introduces his companions to Jon, Val among them, and her lover, the young raider [[jarl|Jarl]]. Mance calls Jarl her latest pet. Then the king stays alone with Jon, to ask him why he left the Night’s Watch.',
       },
     ),
@@ -502,7 +502,7 @@ export const season3Chronicles = {
       [21, 151],
       { it: 'L’ultimo cucciolo di Val', en: 'Val’s latest pet' },
       {
-        it: 'Jarl è nella tenda di [[mance-rayder|Mance Rayder]] quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Jon scambia il Magnar di Thenn per il re, finché il cantore con il liuto non si rivela Mance. Il re presenta i suoi compagni: [[styr|Styr]], la moglie [[dalla|Dalla]], la sorella di lei [[val|Val]] e Jarl, l’amante di Val, che Mance chiama il suo ultimo cucciolo. Poi Mance chiede di parlare con Jon da solo.',
+        it: 'Jarl è nella tenda di [[mance-rayder|Mance Rayder]] quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Jon scambia il Magnar di Thenn per il re, finché il cantore con il liuto non si rivela Mance. Il re presenta i suoi compagni: [[styr|Styr]], la moglie [[dalla|Dalla]], la sorella di lei [[val|Val]] e Jarl, l’amante di Val, che Mance chiama l’ultimo cucciolo di lei. Poi Mance chiede di parlare con Jon da solo.',
         en: 'Jarl is in [[mance-rayder|Mance Rayder]]’s tent when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Jon takes the Magnar of Thenn for the king, until the singer with the lute turns out to be Mance. The king introduces his companions: [[styr|Styr]], his wife [[dalla|Dalla]], her sister [[val|Val]] and Jarl, Val’s lover, whom Mance calls her latest pet. Then Mance asks to speak with Jon alone.',
       },
     ),
@@ -530,6 +530,14 @@ export const season3Chronicles = {
       {
         it: 'Nella fuga dal Pugno dei Primi Uomini, [[samwell-tarly|Sam]] crolla nella neve e non ce la fa più. Small Paul se lo carica in spalla e gli chiede un corvo come animale, ma al Pugno sono stati liberati tutti. Lui, Sam e [[grenn|Grenn]] restano indietro rispetto alle torce degli altri. Dalla neve esce un Estraneo in sella a un cavallo morto. Small Paul lo carica con l’ascia, ma la spada dell’Estraneo lo trafigge. Morendo gli crolla addosso e gli strappa la spada di mano, e Sam pugnala l’Estraneo con il vetro di drago. Grenn chiude gli occhi a Small Paul.',
         en: 'On the flight from the Fist of the First Men, [[samwell-tarly|Sam]] falls in the snow and cannot go on. Small Paul carries him, and asks Sam for a raven as a pet, but every bird was released at the Fist. He, Sam and [[grenn|Grenn]] fall behind the others’ torches. An Other comes out of the snow on a dead horse. Small Paul charges it with his axe, but the Other’s sword runs him through. Dying, he crashes into the Other and tears the sword from its hands, and Sam stabs it with dragonglass. Grenn closes Small Paul’s eyes.',
+      },
+    ),
+    inBooks(
+      [28, 190],
+      { it: 'Il morto nella capanna', en: 'The dead man in the hut' },
+      {
+        it: 'A Whitetree, sulla strada per la Barriera, il cadavere di Small Paul esce dalla neve ed entra nella capanna dove si riparano [[samwell-tarly|Sam]] e [[gilly|Gilly]]. Il pugnale di vetro di drago di Sam si spezza contro la sua maglia di ferro, e il morto comincia a strangolarlo, finché Sam non gli caccia in bocca un tizzone acceso e il cadavere prende fuoco.',
+        en: 'At Whitetree, on the road to the Wall, Small Paul’s corpse comes out of the snow into the hut where [[samwell-tarly|Sam]] and [[gilly|Gilly]] are sheltering. Sam’s dragonglass dagger shatters on his mail, and the dead man starts to strangle him, until Sam thrusts a burning stick into his mouth and the corpse goes up in flames.',
       },
     ),
   ],

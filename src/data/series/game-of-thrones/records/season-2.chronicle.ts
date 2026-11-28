@@ -1784,7 +1784,7 @@ export const season2Chronicles = {
       [24, 177],
       { it: 'Lo sterco dei maiali', en: 'Pig muck' },
       {
-        it: 'All’inizio dell’attacco al Pugno dei Primi Uomini Edd e [[grenn|Grenn]] hanno abbandonato [[samwell-tarly|Sam]], ma nella marcia verso sud si rifiutano di lasciarlo indietro. Alla Fortezza di Craster spalano lo sterco dei maiali. [[rast|Rast]] li avverte che lì non sono al sicuro: [[craster|Craster]] sacrifica i figli maschi ai White Walker e, se quelli arrivano, potrebbe consegnare loro i confratelli. Edd e Grenn non vogliono parlarne. Poi nella sala scoppia la rivolta: Craster viene ucciso, e Rast uccide il lord comandante [[jeor-mormont|Mormont]].',
+        it: 'All’inizio dell’attacco al Pugno dei Primi Uomini Edd e [[grenn|Grenn]] hanno abbandonato [[samwell-tarly|Sam]], ma nella marcia verso sud si rifiutano di lasciarlo indietro. Alla Fortezza di Craster spalano lo sterco dei maiali. [[rast|Rast]] li avverte che lì non sono al sicuro: [[craster|Craster]] sacrifica i figli maschi agli Estranei e, se quelli arrivano, potrebbe consegnare loro i confratelli. Edd e Grenn non vogliono parlarne. Poi nella sala scoppia la rivolta: Craster viene ucciso, e Rast uccide il lord comandante [[jeor-mormont|Mormont]].',
         en: 'When the attack on the Fist of the First Men began, Edd and [[grenn|Grenn]] left [[samwell-tarly|Sam]] behind, but on the march south they refuse to leave him again. At Craster’s Keep they shovel out the pigsties. [[rast|Rast]] warns them they are not safe there: [[craster|Craster]] gives his newborn sons to the White Walkers, and if they come he could hand the brothers over too. Edd and Grenn will not talk about it. Then mutiny breaks out in the hall: Craster is killed, and Rast kills Lord Commander [[jeor-mormont|Mormont]].',
       },
     ),
@@ -1890,7 +1890,7 @@ export const season2Chronicles = {
       [23, 177],
       { it: 'I suoi veri dei', en: 'His real gods' },
       {
-        it: 'I sopravvissuti del Pugno dei Primi Uomini arrivano alla Fortezza di Craster. Craster li deride e vorrebbe rifiutare loro un riparo, ma cede quando vede alcuni di loro accarezzare le armi. Accanto al fuoco dice che dovrebbero essergli grati, e che è un uomo devoto: devoto agli dei veri, i White Walker, che risparmieranno lui. Ammette di nutrire i suoi maiali meglio dei confratelli, e scherza che potrebbero mangiarsi [[samwell-tarly|Sam]]. Le grida di [[gilly|Gilly]], che sta partorendo, lo infastidiscono.',
+        it: 'I sopravvissuti del Pugno dei Primi Uomini arrivano alla Fortezza di Craster. Craster li deride e vorrebbe rifiutare loro un riparo, ma cede quando vede alcuni di loro accarezzare le armi. Accanto al fuoco dice che dovrebbero essergli grati, e che è un uomo devoto: devoto agli dei veri, gli Estranei, che risparmieranno lui. Ammette di nutrire i suoi maiali meglio dei confratelli, e scherza che potrebbero mangiarsi [[samwell-tarly|Sam]]. Le grida di [[gilly|Gilly]], che sta partorendo, lo infastidiscono.',
         en: 'The survivors of the Fist of the First Men reach Craster’s Keep. Craster mocks them and wants to refuse them shelter, but relents when he sees some of them stroking their weapons. By the fire he says they should be grateful, and that he is a godly man: devoted to the real gods, the White Walkers, who will spare him. He admits he feeds his pigs better than the brothers, and jokes that they could eat [[samwell-tarly|Sam]]. The cries of [[gilly|Gilly]], who is giving birth, annoy him.',
       },
     ),
@@ -1936,7 +1936,7 @@ export const season2Chronicles = {
       [23, 177],
       { it: 'Un figlio maschio', en: 'A son' },
       {
-        it: 'I sopravvissuti del Pugno dei Primi Uomini arrivano alla Fortezza di Craster mentre Gilly ha le doglie, e le sue grida infastidiscono [[craster|Craster]]. Gilly partorisce in una capanna con l’aiuto di altre donne, e [[samwell-tarly|Sam]] la raggiunge e assiste alla nascita. Con orrore di Gilly, il bambino è un maschio. Senza bisogno di parole, lei e Sam capiscono che Craster vorrà sacrificarlo ai White Walker.',
+        it: 'I sopravvissuti del Pugno dei Primi Uomini arrivano alla Fortezza di Craster mentre Gilly ha le doglie, e le sue grida infastidiscono [[craster|Craster]]. Gilly partorisce in una capanna con l’aiuto di altre donne, e [[samwell-tarly|Sam]] la raggiunge e assiste alla nascita. Con orrore di Gilly, il bambino è un maschio. Senza bisogno di parole, lei e Sam capiscono che Craster vorrà sacrificarlo agli Estranei.',
         en: 'The survivors of the Fist of the First Men reach Craster’s Keep while Gilly is in labour, and her cries annoy [[craster|Craster]]. She gives birth in a hut with the help of other women, and [[samwell-tarly|Sam]] comes in and sees the child born. To her horror, the baby is a boy. Without a word, she and Sam understand that Craster will want to sacrifice him to the White Walkers.',
       },
     ),
@@ -1960,7 +1960,7 @@ export const season2Chronicles = {
       [28, 190],
       { it: 'Un nome per il bambino', en: 'A name for the boy' },
       {
-        it: 'In viaggio verso Castello Nero, Gilly e [[samwell-tarly|Sam]] si riparano in una capanna in rovina accanto a un albero del cuore. Sam non riesce ad accendere il fuoco, e Gilly ci riesce subito. Lei non conosce nomi da maschio, e Sam gliene suggerisce alcuni: le piace Randyll, il nome del padre di Sam, ma lui le chiede di non usarlo. Poi arriva un White Walker, e Gilly capisce che è venuto per il bambino. Rifiuta di cederlo. Quando l’Estraneo allunga la mano, Sam lo pugnala con il vetro di drago, e l’Estraneo va in frantumi. Gilly e Sam fuggono.',
+        it: 'In viaggio verso Castello Nero, Gilly e [[samwell-tarly|Sam]] si riparano in una capanna in rovina accanto a un albero del cuore. Sam non riesce ad accendere il fuoco, e Gilly ci riesce subito. Lei non conosce nomi da maschio, e Sam gliene suggerisce alcuni: le piace Randyll, il nome del padre di Sam, ma lui le chiede di non usarlo. Poi arriva un Estraneo, e Gilly capisce che è venuto per il bambino. Rifiuta di cederlo. Quando l’Estraneo allunga la mano, Sam lo pugnala con il vetro di drago, e l’Estraneo va in frantumi. Gilly e Sam fuggono.',
         en: 'On the way to Castle Black, Gilly and [[samwell-tarly|Sam]] shelter in a ruined hut beside a heart tree. Sam cannot light a fire, and Gilly does it easily. She knows no boys’ names, and Sam suggests some: she likes Randyll, Sam’s father’s name, but he asks her not to use it. Then a White Walker comes, and Gilly knows it is after her child. She refuses to give him up. As it reaches out, Sam stabs it with dragonglass, and it shatters. Gilly and Sam run.',
       },
     ),

@@ -1307,6 +1307,13 @@ const STORIES: Row[] = [
     title: 'Carrying Sam',
   },
   {
+    id: 'small-paul',
+    medium: 'books',
+    episode: 28,
+    chapter: 190,
+    title: 'The dead man in the hut',
+  },
+  {
     id: 'dirk',
     medium: 'books',
     episode: 21,
