@@ -5251,7 +5251,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '28:chapter': {
       source: DRAG_180,
-      note: 'Books only: Davos IV (site 180), cached synopsis: she enters as Stannis speaks of battle, the great battle, the cold and the night that never ends, Westeros to unite under Stannis against the one whose name must not be spoken, the three leeches fat with Edric’s blood, this way both will and will not work, the better way a king’s blood in the flames to wake the stone dragon, one life for thousands, the refusal, and Joffrey, Balon and Robb named as the leeches burn. Episode 28, Edric’s show gate, orders it.',
+      note: 'Books only: Davos IV (site 180), cached synopsis: after Davos is named Hand, Stannis speaks of battle and Melisandre, who has entered the room, answers, the great battle, the cold and the night that never ends, Westeros to unite under Stannis against the one whose name must not be spoken, the three leeches fat with Edric’s blood, this way both will and will not work, the better way a king’s blood in the flames to wake the stone dragon, one life for thousands, the refusal, and Joffrey, Balon and Robb named as the leeches burn. Episode 28, Edric’s show gate, orders it.',
     },
   },
   'davos-seaworth': {
@@ -5317,7 +5317,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '25:154': {
       source: DRAG_154,
-      note: 'Books only: Davos II (site 154), cached synopsis: Shayala’s Dance, the captain’s news of the defeat and the dirk meant for Melisandre, Salladhor in the harbor, Dale and Allard dead and Devan alive, the ship refused, the warning that Selyse and Melisandre burned lords as traitors, Shireen and the boy who resembles Robert playing with Patchface, the fingers remark, and the arrest by Axell and queen’s men for plotting to kill Melisandre. Axell and Edric open only at 180, so they are described. Episode 21 adapts the chapter; 25, Shireen’s show gate, orders it, because the story names her.',
+      note: 'Books only: Davos II (site 154), cached synopsis: Shayala’s Dance, the captain’s news of the defeat and the dirk meant for Melisandre, Salladhor in the harbor, Dale and Allard dead and Devan alive, the ship refused, the warning that Selyse and Melisandre burned Lord Guncer Sunglass and Ser Hubard Rambton’s sons as traitors, Shireen and the boy who resembles Robert playing with Patchface, the fingers remark, and the arrest by Axell and queen’s men for plotting to kill Melisandre. Axell and Edric open only at 180, so they are described. Episode 21 adapts the chapter; 25, Shireen’s show gate, orders it, because the story names her.',
     },
     '25:169': {
       source: DRAG_169,
@@ -5367,7 +5367,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '21:episode': {
       source: EPISODE_21,
-      note: 'Show: the synopsis and the Salladhor Saan page: Davos rescued from the sea, Salladhor having abandoned Stannis, the hospitality, the attempt to dissuade him from killing Melisandre, who burns those who speak against her and calls them servants of darkness, two criminals best kept away, and the agreement to stay only long enough to see Davos ashore (GOT301). Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+      note: 'Show: the synopsis and the Salladhor Saan page: Davos rescued from the sea, Salladhor having abandoned Stannis’s cause after the battle (worded as wanting no more part in his war, since his affiliation stays with the fleet), the hospitality, the attempt to dissuade him from killing Melisandre, who burns those who speak against her and calls them servants of darkness, two criminals best kept away, and the agreement to stay only long enough to see Davos ashore (GOT301). Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
     },
     '21:chapter': {
       source: DRAG_154,
