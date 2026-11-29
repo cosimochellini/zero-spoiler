@@ -605,7 +605,7 @@ const FILINGS: Filing[] = [
 ]
 
 /** A filing's dossier: role, log, opening facts and its one selection. */
-export function dossierOf(filing: Filing): Dossier {
+function dossierOf(filing: Filing): Dossier {
   const opened = at(filing.chapter)
   return {
     role: filing.role,
@@ -622,7 +622,7 @@ export function dossierOf(filing: Filing): Dossier {
 }
 
 /** A filing's record: a manga-only character, at episode 148. */
-export function entryOf({ id, chapter, name, summary }: Filing): Entry {
+function entryOf({ id, chapter, name, summary }: Filing): Entry {
   return {
     id,
     kind: 'character',
@@ -635,9 +635,16 @@ export function entryOf({ id, chapter, name, summary }: Filing): Entry {
   }
 }
 
-export const KAKIN_PHASE_5: Pick<HunterSaga, 'dossiers' | 'entries'> = {
-  entries: FILINGS.map((filing) => entryOf(filing)),
-  dossiers: Object.fromEntries(
-    FILINGS.map((filing) => [filing.id, dossierOf(filing)]),
-  ),
+/** The records and dossiers of a list of filings. */
+export function filedAll(
+  filings: Filing[],
+): Pick<HunterSaga, 'dossiers' | 'entries'> {
+  return {
+    entries: filings.map((filing) => entryOf(filing)),
+    dossiers: Object.fromEntries(
+      filings.map((filing) => [filing.id, dossierOf(filing)]),
+    ),
+  }
 }
+
+export const KAKIN_PHASE_5 = filedAll(FILINGS)

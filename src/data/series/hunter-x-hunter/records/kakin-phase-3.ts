@@ -3,8 +3,7 @@ import {
   BENJAMIN_ARMY,
   BENJAMIN_SOLDIER,
   COMMANDER,
-  dossierOf,
-  entryOf,
+  filedAll,
   type Filing,
   GUARDED,
   link,
@@ -500,6 +499,8 @@ const FILINGS: Filing[] = [
   },
 ]
 
+const FILED = filedAll(FILINGS)
+
 /** Manga-only naming scenes in chapters 371–383. */
 export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   entries: [
@@ -556,12 +557,10 @@ export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'keeney', tint: 'violet' },
     },
-    ...FILINGS.map((filing) => entryOf(filing)),
+    ...FILED.entries,
   ],
   dossiers: {
-    ...Object.fromEntries(
-      FILINGS.map((filing) => [filing.id, dossierOf(filing)]),
-    ),
+    ...FILED.dossiers,
     'vergei': {
       role: {
         it: 'Guardia del tredicesimo principe',

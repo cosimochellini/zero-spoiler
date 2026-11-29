@@ -1,7 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 import type { CharacterStatus } from '~/lib/view/records'
 
-import { dossierOf, entryOf, type Filing, link } from './kakin-phase-5'
+import { filedAll, type Filing, link } from './kakin-phase-5'
 import type { HunterSaga, HunterVocabulary } from './saga'
 
 type Dossier = HunterSaga['dossiers'][string]
@@ -320,6 +320,8 @@ const FILINGS: Filing[] = [
     ],
   },
 ]
+
+const FILED = filedAll(FILINGS)
 
 /** Chapters 384–400: only explicit naming scenes in the phase inventory. */
 export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
@@ -818,12 +820,10 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'uga-forest', tint: 'sand' },
     },
-    ...FILINGS.map((filing) => entryOf(filing)),
+    ...FILED.entries,
   ],
   dossiers: {
-    ...Object.fromEntries(
-      FILINGS.map((filing) => [filing.id, dossierOf(filing)]),
-    ),
+    ...FILED.dossiers,
     'tajao': introduced(
       384,
       {
