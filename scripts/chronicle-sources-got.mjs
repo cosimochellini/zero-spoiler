@@ -202,6 +202,64 @@ const KL_163 = `${ASOS_AWOIAF}19`
 const KL_172 = `${ASOS_AWOIAF}28`
 const KL_176 = `${ASOS_AWOIAF}32`
 const KL_182 = `${ASOS_AWOIAF}38`
+// The Robb’s war and Riverlands cast of the third stage (#1661): Catelyn I
+// to VII of A Storm of Swords, site chapters 146 to 195, and A Wiki of Ice
+// and Fire’s cached Ryman Frey, Walder Rivers and Aegon Frey pages.
+const RIV_146 = `${ASOS_AWOIAF}2`
+const RIV_158 = `${ASOS_AWOIAF}14`
+const RIV_164 = `${ASOS_AWOIAF}20`
+const RIV_179 = `${ASOS_AWOIAF}35`
+const RIV_189 = `${ASOS_AWOIAF}45`
+const RIV_193 = `${ASOS_AWOIAF}49`
+const RIV_195 = `${ASOS_AWOIAF}51`
+const RIV_RYMAN = `${AWOIAF}Ryman_Frey`
+const RIV_WALDER_RIVERS = `${AWOIAF}Walder_Rivers`
+const RIV_JINGLEBELL = `${AWOIAF}Aegon_Frey_(son_of_Stevron)`
+// The Brotherhood Without Banners of the third stage (#1662): Arya I to XI
+// of A Storm of Swords, site chapters 147 to 196.
+const BWB_147 = `${ASOS_AWOIAF}3`
+const BWB_157 = `${ASOS_AWOIAF}13`
+const BWB_161 = `${ASOS_AWOIAF}17`
+const BWB_166 = `${ASOS_AWOIAF}22`
+const BWB_173 = `${ASOS_AWOIAF}29`
+const BWB_178 = `${ASOS_AWOIAF}34`
+const BWB_183 = `${ASOS_AWOIAF}39`
+const BWB_187 = `${ASOS_AWOIAF}43`
+const BWB_191 = `${ASOS_AWOIAF}47`
+const BWB_194 = `${ASOS_AWOIAF}50`
+const BWB_196 = `${ASOS_AWOIAF}52`
+// The Jaime, Brienne and Harrenhal cast of the third stage (#1663): Jaime I
+// to VI of A Storm of Swords, site chapters 145 to 188.
+const HAR_145 = `${ASOS_AWOIAF}1`
+const HAR_155 = `${ASOS_AWOIAF}11`
+const HAR_165 = `${ASOS_AWOIAF}21`
+const HAR_175 = `${ASOS_AWOIAF}31`
+const HAR_181 = `${ASOS_AWOIAF}37`
+const HAR_188 = `${ASOS_AWOIAF}44`
+// The Dragonstone cast of the third stage (#1665): Davos I to IV of A Storm
+// of Swords, site chapters 149, 154, 169 and 180.
+const DRAG_149 = `${ASOS_AWOIAF}5`
+const DRAG_154 = `${ASOS_AWOIAF}10`
+const DRAG_169 = `${ASOS_AWOIAF}25`
+const DRAG_180 = `${ASOS_AWOIAF}36`
+// Bran’s road and Theon in the third stage (#1666): Bran I to III and
+// Catelyn V of A Storm of Swords, site chapters 153, 168, 184 and 189.
+const BRAN_153 = `${ASOS_AWOIAF}9`
+const BRAN_168 = `${ASOS_AWOIAF}24`
+const BRAN_184 = `${ASOS_AWOIAF}40`
+const BRAN_189 = `${ASOS_AWOIAF}45`
+// The Wall and beyond cast of the third stage (#1664): the prologue, Jon I
+// to VI and Samwell I to III of A Storm of Swords, by site chapter.
+const WALL_144 = `${AWOIAF}A_Storm_of_Swords-Prologue`
+const WALL_151 = `${ASOS_AWOIAF}7`
+const WALL_159 = `${ASOS_AWOIAF}15`
+const WALL_162 = `${ASOS_AWOIAF}18`
+const WALL_170 = `${ASOS_AWOIAF}26`
+const WALL_174 = `${ASOS_AWOIAF}30`
+const WALL_177 = `${ASOS_AWOIAF}33`
+const WALL_185 = `${ASOS_AWOIAF}41`
+const WALL_190 = `${ASOS_AWOIAF}46`
+const WALL_192 = `${ASOS_AWOIAF}48`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -939,6 +997,62 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_20,
       note: 'Beyond the Wall synopsis: the march to Mance’s camp, Qhorin stunning a captor and taking a sword, the Lord of Bones letting them fight, Ygritte giving Jon back his sword, the insult to his parentage, the killing, “We are the watchers on the Wall”, the bonds cut, and the army in the valley (GOT210). Jon’s role step and his freedom sit at 20/142. The leader stays unnamed: his record is the books’.',
     },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: Ygritte and the Lord of Bones lead Jon into the camp in the Frostfangs, a whole people on the move, the giant, the boys with ice and stones, kneeling to the wrong man, Mance in a corner, glad Qhorin is dead, Craster’s son and the creature, Mormont knowing, and to fight for the living (GOT301). The Lord of Bones is a books-only record, so the story calls them the wildlings. Jon I (site 151), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_151,
+      note: 'Jon I (site 151), cached synopsis: Rattleshirt’s band, Ygritte as guard, camps spread over leagues and undisciplined, the Magnar taken for the king, the singer as Mance, Qhorin’s charge to win their confidence, the question why he deserted, Mance’s story first, the scarlet silk and the black cloak, where the bastard sat, and the new cloak. Episode 21 adapts the chapter.',
+    },
+    '22:151': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: the march south, ninety clans, seven languages, many rivalries, united by the truth, Orell and the eagle, Jon not knowing what a warg is and Ygritte’s surprise, and the Fist with many dead crows (GOT302). Jon I (site 151), Orell’s book gate, orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: the Fist, the horses in a spiral, no human corpses though Orell insists they were there, three hundred men, Mormont possibly alive, the dead serving the White Walkers, and Jon sent with Tormund and twenty men to climb the Wall as a test, thrown off if false (GOT303). Jon II (site 159), which the episode adapts, orders it.',
+    },
+    '23:chapter': {
+      source: WALL_159,
+      note: 'Jon II (site 159), cached synopsis: Jon and Ygritte join Tormund’s band, her flirting and sleeping near him, the eagle that was once Orell, Rattleshirt bringing him to Mance at the Fist, dead horses and frozen blood, the truth of three hundred men under Jeor Mormont, Ygritte’s lie that they are lovers, Styr and Jarl, and Ygritte telling him that they will sleep together that night for the first time. Episode 23 adapts the chapter.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the Beyond the Wall synopsis: Orell’s questions, three castles manned, the thousand men lie under threat, Tormund’s promise to gut him, Ygritte stealing Longclaw, the cave with the hot spring, the vow broken, red hair as kissed by fire, and her wish to stay forever (GOT305). Jon III (site 170), which the episode adapts, orders it.',
+    },
+    '25:chapter': {
+      source: WALL_170,
+      note: 'Jon III (site 170), cached synopsis: the cave near Greyguard, Ghost told he cannot come and that they will meet at Castle Black, Styr and Jarl forcing him to tell of the patrols, the climb where a hill rests against the Wall, the cavern said to lead beneath the Wall whose way no one knows, and Ygritte asking him to hide there forever. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: Ygritte knowing he is still loyal to the Watch and asking loyalty to each other, her blow cracking the Wall, the sheet of ice, Orell cutting the rope, the hook that saves them both, the view to the south and the kiss (GOT306). Jon IV (site 174), which the episode adapts, orders it.',
+    },
+    '26:chapter': {
+      source: WALL_174,
+      note: 'Jon IV (site 174), cached synopsis: Jarl’s men racing the Magnar’s, many falling to their deaths, Jarl among them, the rope ladders, Ygritte’s tears and the Horn of Joramun never found. Episode 26 adapts the chapter.',
+    },
+    '27:185': {
+      source: EPISODE_27,
+      note: 'Show: the In the North synopsis: the march to Castle Black to await Mance’s signal, Jon confronting Orell about the rope, Jon never able to keep her, the six Kings-Beyond-the-Wall all repelled, Jon one of them now, and if they die, they die (GOT307). Jon V (site 185), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'Show: the In the Gift synopsis: the old horse breeder, Jon insisting he is no threat, the sword on the rock, Ygritte distracted, the capture, Orell’s test, Ygritte’s arrow, Tormund’s order, Summer and Shaggydog killing two wildlings, Orell killed, the eagle clawing Jon’s face, and the escape on a horse, leaving Ygritte (GOT309). Jon V (site 185), which the episode adapts, orders it.',
+    },
+    '29:chapter': {
+      source: WALL_185,
+      note: 'Jon V (site 185), cached synopsis: the village by a lake, the need to warn Castle Black, the old man, Styr’s order, Ygritte’s dagger, the direwolf on the Thenns, Ghost or Grey Wind for a moment, the old man’s horse, the arrow in his calf he believes Ygritte shot, and the gallop for Castle Black. Episode 29 adapts the chapter.',
+    },
+    '30:episode': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: Ygritte with an arrow nocked, Jon still loving her and loyal to the Watch, three arrows as he flees, her tears, the horse carrying him to Castle Black half conscious, and Sam and Pypar overjoyed (GOT310). His role step is at 30. Jon VI (site 192), which the episode adapts, orders it.',
+    },
+    '30:chapter': {
+      source: WALL_192,
+      note: 'Jon VI (site 192), cached synopsis: Mole’s Town warned, the wildlings feinting all along the Wall and the brothers dispersed, Aemon on Mormont betrayed and killed and only twelve back from Craster’s Keep (Grenn and Dolorous Edd among them), the wound cleaned and wrapped, Grenn’s news of Winterfell, Bran and Rickon dead by Theon’s hand, the grey direwolf at Queenscrown and Bran perhaps living on in his wolf. Episode 30 adapts the chapter.',
+    },
   },
   'jeor-mormont': {
     '3:20': {
@@ -1001,6 +1115,34 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Jeor_Mormont`,
       note: 'Jeor Mormont page (GOT205): the camp on the Fist awaiting Qhorin, the lookouts, Mance’s past as a deserter of the Watch, the shift to wildling tactics with a small group, Jon’s request accepted with Qhorin’s encouragement and Sam’s promise; the Qhorin page has the objections (not a ranger, beaten by Craster) (GOT205).',
     },
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: Thoren back with word of Mance’s host down the Milkwater and wanting battle, Ottyn Wythers and Mallador Locke for retreat, Jeor waiting for Jarman Buckwell and Qhorin, then the evening announcement of the march at dawn with the host ten days away, the risk that all die, the oaths reaffirmed, the snow and the three horn blasts. Episode 21 adapts the chapter.',
+    },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: the wight burned with a torch, a few dozen survivors of three hundred, anger that Sam sent no ravens, and the retreat to warn Castle Black and Westeros (GOT301). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_162,
+      note: 'Samwell I (site 162), cached synopsis: Sam ordered to send ravens to Castle Black and the Shadow Tower, the Fist held at first with fire arrows, the dead overpowering the Watch, the wedge and the ride down the southern slope into the forest. Thoren’s death by the dead bear is A Wiki of Ice and Fire’s Thoren Smallwood page (cached), citing Chapter 18. Episode 21 adapts the chapter.',
+    },
+    '22:162': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: the survivors led south, Sam collapsing, Rast wanting to leave him because he hid, Mormont forbidding Sam to die and ordering Rast to keep him alive on pain of death (GOT302). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '23:177': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: Craster’s Keep, the refusal until he sees the weapons stroked, the godly man and the real gods, Mormont questioning it, the pigs fed better, and eating Sam (GOT303). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: the eulogy for Bannen, the wounded Craster would have killed, Rast held back from Craster’s axe, Craster killed with a dagger through the jaw, the curse on a guest who kills his host, the sword drawn, Rast’s knife in his back, the choke, the blood, and Rast stabbing his throat (GOT304). His deceased step is at 24. Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Samwell II (site 177), cached synopsis: forty-four survivors, little food, dragonglass and the forgotten enemy, Craster wanting the crows gone, Dirk slitting Craster’s throat, no crime worse than murder at a host’s table, Ollo’s stab, and the dying wish that Jorah take the black and be forgiven. His deceased step is at 177. Episode 24 adapts the chapter.',
+    },
   },
   'aemon': {
     '3:episode': {
@@ -1022,6 +1164,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '9:61': {
       source: EPISODE_9,
       note: 'Both media: Aemon sees Jon torn, reveals that he is the son of a king and brother of another, recalls staying at the Wall, old and blind, while his house was destroyed, and leaves the choice to Jon (episode 9 synopsis; Jon VIII, site 61, on A Wiki of Ice and Fire).',
+    },
+    '30:episode': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: Sam and Gilly at Castle Black, Aemon furious over the vows, the oath recited, Mormont’s words about the wall, Aemon softening at Craster’s wife, a refugee to be sheltered, and all forty-four ravens to fly that night because the White Walkers have returned (GOT310). Jon VI (site 192) orders it.',
+    },
+    '30:chapter': {
+      source: WALL_192,
+      note: 'Jon VI (site 192), cached synopsis: Aemon tells Jon that Mormont was betrayed and killed and that only twelve made it back from Craster’s Keep, among them Grenn and Dolorous Edd, and cleans and wraps his wound. The arrow in his calf is Jon V (185). Episode 30 adapts the chapter.',
     },
   },
   'samwell-tarly': {
@@ -1088,6 +1238,46 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:142': {
       source: `${SHOW}Samwell_Tarly`,
       note: 'Samwell Tarly page (GOT210): collecting dung, the three horn blasts, the panic, Sam tripping and left behind, the blizzard, the rock, the wights and White Walkers, the mounted White Walker that notices and ignores him and orders the wights on; the Eddison Tollett page has the talk of Gilly and Edd’s snark, and the episode synopsis the spear raised with a shriek (GOT210).',
+    },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: Sam in the blizzard, the beheaded brother with his head in his hands, the wight with an axe, Ghost knocking it down, Mormont’s torch, the few dozen survivors, no ravens sent, and the retreat to warn Castle Black and Westeros (GOT301). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_162,
+      note: 'Samwell I (site 162), cached synopsis: the flight in the snow, the pre-written messages, the last birds released without the new ones, the wedge, Sam falling, Grenn, Small Paul carrying him, the Other on a dead horse, the dragonglass dagger Jon gave him, the Other melting, and Grenn retrieving the dagger. Episode 21 adapts the chapter.',
+    },
+    '22:162': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: Sam collapsing, Rast annoyed that he hid, Grenn and Edd who abandoned him and now refuse to leave him, Mormont forbidding him to die, and Rast ordered to keep him alive on pain of death (GOT302). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '23:177': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: Craster’s Keep, the suggestion that they eat Sam, Gilly’s wailing, the birthing hut, the boy, and the wordless understanding of what Craster will do (GOT303). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: Gilly frantic, not to say he, no point naming the baby, the thimble given back, the mutiny, Sam running to her hut, the flight with Gilly leading through the woods, and Rast shouting that he will cut Sam’s throat too (GOT304). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Samwell II (site 177), cached synopsis: forty-four of three hundred, Mormont and dragonglass, Craster wanting the crows gone, Craster attacking Clubfoot Karl, Dirk’s blade, Ollo stabbing Mormont, the wives raped, the loyal men fleeing, the dying words for Jorah, and Gilly with her newborn son asking Sam to take her away. Episode 24 adapts the chapter.',
+    },
+    '26:190': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: camp on the way to the Wall, the dragonglass dagger found at the Fist, Castle Black described, and a song of the Seven (GOT306). Samwell III (site 190), which the episode adapts, orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Beyond the Wall synopsis: the destroyed cabin by a heart tree, Gilly lighting the fire, names, Randyll and Sam’s father’s cruelty, the crows, the White Walker after the child, the sword shattered, the backhand, the dragonglass, the Walker shattering, and the dagger left behind (GOT308). Samwell III (site 190), which the episode adapts, orders it.',
+    },
+    '28:chapter': {
+      source: WALL_190,
+      note: 'Samwell III (site 190), cached synopsis: what seems to be Whitetree, the prayer before the heart tree, Small Paul’s corpse, the obsidian dagger shattering on his mail, the burning stick in its mouth, the horse killed, the wights round Gilly and her son, thousands of ravens, and the raven that says go. The story stops before the rider on the elk. Episode 28 adapts the chapter.',
+    },
+    '30:192': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: Sam climbing out of the Nightfort’s well, Meera overpowering him, Bran known by his direwolf and Hodor, the party led north and given the dragonglass, Aemon’s anger, the oath, Craster’s wife, every raven sent, and Jon brought in wounded to Sam and Pypar (GOT310). Jon VI (site 192) orders it.',
     },
   },
   'alliser-thorne': {
@@ -1225,6 +1415,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Eddison_Tollett`,
       note: 'Eddison Tollett page (GOT210): the frozen dung, the first and second blasts, Grenn drawing his sword, Edd telling them to return to the Fist, the third blast and the scream to run, and Sam left behind unnoticed; the Grenn page has the complaint about wildlings and burning droppings (GOT210).',
     },
+    '21:162': {
+      source: WALL_162,
+      note: 'Books only: Samwell I (site 162), cached synopsis: Grenn trying to get Sam to his feet, Small Paul carrying him, the three falling behind, the Other killing Small Paul, Sam’s dragonglass, and Grenn retrieving the icy dagger. A Wiki of Ice and Fire’s Small Paul page (cached): Grenn’s torch going out, and Grenn closing Small Paul’s eyes. Episode 21 orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopses: in episode 22 Grenn and Edd, who abandoned Sam at the start of the attack, refuse to leave him (GOT302); in episode 24 they shovel pig muck as Rast warns them, and Grenn charges and tackles Craster’s killer once Rast stabs Mormont (GOT304). Samwell II (site 177), which episode 24 adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors, Craster attacking Clubfoot Karl, Dirk’s blade, Ollo stabbing Mormont, the wives raped, and the outnumbered loyal men fleeing: Grenn, Giant, Dolorous Edd and a few others. Episode 24 orders it.',
+    },
+    '30:192': {
+      source: WALL_192,
+      note: 'Books only: Jon VI (site 192), cached synopsis: only twelve back from Craster’s Keep, Grenn among them, Mormont betrayed and killed, and Grenn telling Jon that Winterfell has been burned and Bran and Rickon killed by Theon Greyjoy, and Jon answering with the grey direwolf at Queenscrown. Episode 30 orders it.',
+    },
   },
   'pypar': {
     '3:20': {
@@ -1247,6 +1453,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_AGOT_48,
       note: 'Book only, added after review: Jon V (site 42) has Alliser passing eight recruits and Pyp squirting the wineskin in Jon’s face; Jon VI (site 49) names him to the rangers with Grenn, Todder and Matthar, and Jon to the stewards (A Wiki of Ice and Fire).',
     },
+    '30:192': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: Jon, badly injured and in and out of consciousness, carried by his horse to Castle Black after Ygritte’s three arrows, brought in by the guards to Sam and Pypar, who are overjoyed and insist his injuries be taken care of (GOT310). Jon VI (site 192) orders it.',
+    },
   },
   'rast': {
     '3:27': {
@@ -1264,6 +1474,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '7:49': {
       source: `${SHOW}Rast`,
       note: 'Show only, added after review, citing GOT107: Rast assigned to the rangers. Jon warning him off Sam with Ghost is GOT104.',
+    },
+    '22:162': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: Rast annoyed that Sam hid during the battle and wanting to leave him, and Mormont ordering Rast to keep Sam alive until they reach the Wall on pain of death (GOT302). Samwell I (site 162) orders it.',
+    },
+    '24:177': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: Rast warning Grenn and Edd, the accusations over the larder, calling Craster a bastard, the axe, Mormont restraining him, Craster killed, the knife in Mormont’s back, the near choke, the stabs to the throat, and the shout after Sam (GOT304). His mutineer step is at 24. Samwell II (site 177) orders it.',
     },
   },
   'dareon': {
@@ -1388,6 +1606,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '8:53': {
       source: WALL_AGOT_52,
       note: 'Book only, Jon VII (site 53): Mormont orders Chett to bring a hound closer and it fights to stay away. Sam replacing him and the kennels are Bowen Marsh’s words in Jon VI (site 49).',
+    },
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: Chett’s hatred of Jon and Sam for his lost steward’s post, the fourteen plotters, the plan to kill Mormont and other officers, Mormont’s announcement and the oaths, the snow, the creep towards Sam, three horn blasts for the Others, and Chett wetting himself. A Wiki of Ice and Fire’s Chett page (cached): Chett meant to kill Sam himself. His role step is at 144. Episode 21 orders it.',
+    },
+    '28:190': {
+      source: WALL_190,
+      note: 'Books only: A Wiki of Ice and Fire’s Chett page (cached): at the Fist he ran away when Sam asked for help with the ravens (Chapter 18), and Sam meets him as a wight in a wildling village, possibly Whitetree, where ravens attack the dead (Chapter 46). The story stops before the rider on the elk. Samwell III (site 190), cached synopsis, lists him among those appearing. His deceased step is at 28/190. Episode 28 adapts the chapter.',
     },
   },
   // King’s Landing, the riverlands and the Vale (#1362).
@@ -1685,6 +1911,58 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:137': {
       source: `${SHOW}Jaime_Lannister`,
       note: 'Jaime Lannister page: her childhood, the three hanged women, then his mockery of her service and her answer that she serves Catelyn, the three Stark soldiers killed, his question and her loyalty to Catelyn’s task (GOT210).',
+    },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'Show: the Riverlands synopsis and the Jaime page: the leash, Renly served and fancied, Renly and Loras “the worst kept secret at court”, the farmer avoiding the roads, the order to kill him refused, the spare sword at the bridge, the fight in manacles after a year in a cell, the exhaustion, and Locke’s Bolton riders taking them prisoner (GOT302). Jaime III (site 165), which the episode adapts, orders it.',
+    },
+    '23:165': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis and the Jaime page: tied back to back, the warning and the advice not to resist, Brienne’s answer, the camp, Lord Selwyn’s heir and the Sapphire Isle, her weight in sapphires if unharmed, Locke calling his men back, the bribes, the stump as a chopping block and the carving knife (GOT303). Jaime III (site 165), which the episode adapts, orders it; the books tell the hand at Jaime IV (175).',
+    },
+    '24:175': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis and the Jaime page: the hand around his neck, the fever, the fall into the mud, the horse piss Locke hands him, the stolen sword in his left hand, hoping to die with a sword in his hand, the refusal to eat, “he was that hand”, revenge, Brienne’s scorn that gets him eating, and the unanswered question (GOT304). Jaime IV (site 175), which the episode adapts, orders it.',
+    },
+    '25:181': {
+      source: EPISODE_25,
+      note: 'Show: the Harrenhal synopsis and the Jaime page: Cersei alive and Stannis repulsed, Qyburn cutting out the rot, the bath, the jibe about Renly, the apology and the truce, the wildfire under the city, the sack, Tywin’s head and the order to burn the city, the pyromancer killed first and then Aerys, Stark who would not hear him, the faint into her arms, and “Jaime. My name is Jaime” (GOT305). Jaime V (site 181), the bath the episode adapts, orders it.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Harrenhal synopsis and the Jaime and Roose pages: the meat cut with one hand and Brienne helping, the safest course of killing them both, wars cost money, Tywin making time for his son, King’s Landing once he is well enough on condition he clear Bolton of the maiming, Brienne kept for abetting treason despite Jaime’s protests (GOT306). Jaime V (site 181), which the episode adapts, orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: the Harrenhal synopsis and the Jaime page: the debt, the pledge to return Catelyn’s daughters, the regards for Tywin and for Robb, Qyburn on the refused ransom and the men’s sport, the reward and the threat of Tywin’s retribution that turn the escort back, the bear pit and the wooden sword, the leap, the crossbow and the departure with Brienne (GOT307). Steelshanks, the books’ record alone, stays “the captain”. Jaime VI (site 188), which the episode adapts, orders it.',
+    },
+    '30:206': {
+      source: EPISODE_30,
+      note: 'Show: the King’s Landing synopsis and the Jaime and Brienne pages: arriving unrecognized with Brienne and Qyburn, the cart and “Country Boy”, Brienne’s reassuring smile, the Red Keep, Cersei admiring a seashell, her name, and her look at his stump (GOT310). Jaime VII (site 206), the chapter the episode adapts for his arrival, orders it, as Cersei’s story of the episode.',
+    },
+    '21:145': {
+      source: HAR_145,
+      note: 'Books only: Jaime I (site 145), cached synopsis: the oath sworn at sword point and drunk, the chains, the skiff on the Red Fork, Cleos shaving his head, the hanged wenches by the burned inn and Jaime’s mockery, Ser Robin Ryger’s galley from Riverrun, the challenge to single combat, the boulder from the cliff, and Brienne motivated only by her oath to Catelyn. No season-3 episode adapts the chapter (the “In the books” lists); 21, the season’s first, orders it.',
+    },
+    '22:155': {
+      source: HAR_155,
+      note: 'Books only: Jaime II (site 155), cached synopsis: the Inn of the Kneeling Man, the three horses, the cook’s path through the woods refused and the ambush Jaime suspects, why he joined the Kingsguard, Cersei’s word that Tywin meant to wed him to Lysa Arryn and her plan of the white cloak, Tywin resigning as Hand and taking Cersei to Casterly Rock, Aerys killed in the throne room, and Eddard finding him on the Iron Throne with the king’s blood on his hands. No episode adapts the chapter; 22, the inn’s show order, orders it.',
+    },
+    '22:chapter': {
+      source: HAR_165,
+      note: 'Books only: Jaime III (site 165), cached synopsis: deserted Maidenpool, the archers, Cleos dead, Cleos’s sword, Brienne stronger than him, beaten in a brook, the Brave Companions, Urswyck on Vargo named Lord of Harrenhal, Timeon on the change of sides, Rorge’s blow, the Sapphire Isle and the gold of Casterly Rock, the slap, and Vargo’s message for his father. The arakh falls as the chapter ends; Jaime IV (175) tells the hand, so the story stops before it. Episode 22, which adapts the capture, orders it.',
+    },
+    '25:175': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the hand cut off by Zollo, the infection and the fever, the Mummers coming to rape Brienne, taking her mind far away as he did when Aerys burned Rickard Stark, “sapphires” shouted for the Goat to hear, her thanks, a Lannister always pays his debts, Hoat presenting him to a disgusted Roose, Qyburn cleansing and bandaging the stump, and Brienne’s wounds. Episode 25, which adapts the arrival at Harrenhal, orders it.',
+    },
+    '26:chapter': {
+      source: HAR_181,
+      note: 'Books only: Jaime V (site 181), cached synopsis: the bathhouse and the dizziness, the caches of wildfire, “naught but ashes”, Tywin’s head, Rossart killed and then Aerys, Garigus and Belis hunted down, Brienne calling for Qyburn, Roose agreeing that Jaime carry word absolving him, and Brienne kept as Vargo’s prize. Episode 26, which adapts the talk with Roose, orders it.',
+    },
+    '27:chapter': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: the warm regards and “So long as you give mine to Robb Stark”, Steelshanks Walton and two hundred Dreadfort men, Qyburn on the three hundred dragons and Vargo wanting more, the fever dream and Brienne’s burning sword against the shades, the threat to Walton, the bear pit and the tourney sword, the leap, the quarrels, and “he had dreamed of her”. Episode 27, which adapts the chapter, orders it.',
     },
   },
   'tywin-lannister': {
@@ -2584,6 +2862,62 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_136,
       note: 'Sansa VII (site 136): Sandor hiding in her chambers, drunk and battered, his loss, his wish to see Tyrion burned, the road north, the protection he offers, the song, the Mother’s hymn, the tears, and the white cloak stripped off. His role step “Deserter from the Kingsguard” is at 19/136.',
     },
+    '22:173': {
+      source: EPISODE_22,
+      note: 'Show: Sandor’s and Anguy’s pages and the Riverlands synopsis: the captive brought into the inn, the roar of approval, the insults with Thoros, and “the Stark bitch” stopping Arya and revealing her identity (GOT302). His show captured step is at 22 / 173. Arya V (site 173), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '24:178': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis: before Beric, the Mummer’s Ford and the butchered Targaryen children, his answer that he was not there and that Gregor did them, the crime of being born a Clegane, the scoffing at the Lord of Light, the admission over Mycah and Joffrey’s orders, and Beric as his opponent (GOT304). Arya VI (site 178), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis: the sword lit with Beric’s blood, his fear of fire, the shield strapped tight and burning, the blow through the flaming sword into Beric’s shoulder, Gendry stopping Arya, the taunt, the revival, the gold kept, the promissory note thrown down, and the hood (GOT305). His alive step is at 25 / 183. Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: Sandor’s and Anguy’s pages: staying in the forest near the hollow hill, Arya fleeing over Gendry’s sale and the raid on Lannister soldiers, Anguy sent after her, and Sandor taking her hostage (GOT307). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Riverlands synopsis: the rock and the broken hands, the refused food, worse captors, Sansa saved from would-be rapists and “Ask your sister if you ever see her again”, the Red Fork, and the Twins, the ransom and the wedding they might make in time (GOT308). Arya IX (site 191), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'Show: Sandor’s page and the Riverlands synopsis: the hog farmer and Arya’s plea, fire and his brother, the taunt about her father and her promise to kill him, the disguise, the guards turning them away, the massacre, and Arya knocked unconscious and carried off (GOT309). Arya XI (site 196), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '30:196': {
+      source: EPISODE_30,
+      note: 'Show: the Twins and Riverlands synopses: the Frey banner, Robb’s corpse with his direwolf’s head, Sandor horrified, the Frey men at the fire, the stab, the other three killed, the knife his, “let him know the next time”, and her first man (GOT310). Arya XI (site 196), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: the Mad Huntsman’s crow cages and his search for the escaped Kingslayer (A Wiki of Ice and Fire’s Mad Huntsman page, citing Chapter 29), the commotion in the night, and Arya and Gendry watching him bring a prisoner in chains whom Arya recognizes. His books-only captured step is at 22 / 173. Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: the Mad Huntsman’s crow cage and the standoff with Lem, Greenbeard and Anguy (Mad Huntsman page, citing Chapter 34), the charges laid at his brother’s feet, Mycah not refuted, Beric’s flaming sword, the shield destroyed and the left arm in flames, shoulder to breastbone, the admission while screaming, and Beric alive telling him he has gone to hell. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Beric letting him go after taking all his gold, the claim that he killed the sentries, Lem’s idea to kill him and take his horse (Lem page, citing Chapter 39), Thoros rebuffing him, the sentries only asleep, and “not in our sleep”. His alive step is at 25 / 183. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '27:chapter': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Anguy set to keep watch for him (Anguy page, citing Chapter 39), Arya sneaking off while the others sleep because outlaws who would ransom her cannot be her pack, and the Hound capturing her in the woods. Episode 27, where the show tells the same stretch, orders it.',
+    },
+    '28:chapter': {
+      source: BWB_191,
+      note: 'Arya IX (site 191), cached synopsis: the rock, Lord Harroway’s Town flooded, the ferrymen given Beric’s parchment, Gregor never knowing whom he had caught and “before I cut his heart out”, the wolf and the bird, Sansa saved from the mob, the ransom to Robb, and “even a dog gets tired of being kicked”. Episode 28, where the show tells the same stretch, orders it.',
+    },
+    '29:194': {
+      source: BWB_194,
+      note: 'Arya X (site 194), cached synopsis: the robbed farmer’s wagon and casks, pork for the feast, Ser Donnel Haigh’s outriders, the Bolton sergeant and Sedgekins, the toast to the Young Wolf and Queen Jeyne, and the Hound wanting only her brother. Episode 29, where the show tells the same stretch, orders it.',
+    },
+    '29:chapter': {
+      source: BWB_196,
+      note: 'Arya XI (site 196), cached synopsis: the riders out of the gate, the pavilions collapsing and burning, the Frey men, and “already dead”. The axe brought down upon Arya’s head is a cliffhanger whose outcome Arya XII (site 209, stage 4) tells, so the story stops before it. No book story names Robb’s killer (owner, 2026-11-28). Episode 29, where the show tells the same stretch, orders it.',
+    },
   },
   'janos-slynt': {
     '4:28': {
@@ -2647,6 +2981,46 @@ export const GAME_OF_THRONES_SOURCES = {
     '13:episode': {
       source: `${SHOW}Gendry`,
       note: 'Gendry page, Season 2: the gold cloaks back with Lannister soldiers, Yoren killed, Gendry captured, Arya passing off the dead recruit with the bull’s head helm as Gendry (GOT203); the prisoners taken to Harrenhal is the episode synopsis. Amory and Polliver stay unnamed: their show gates are 16 and 14. Chapter 93, where the books tell the capture, orders it.',
+    },
+    '22:173': {
+      source: EPISODE_22,
+      note: 'Show: Gendry’s page and the Riverlands synopsis: the names wasted on guards, Thoros’s band and the inn, Tobho Mott charging double and Gendry’s “double the quality”, and the Hound revealing Arya (GOT302). Arya V (site 173), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis: Beric’s armour, staying as the Brotherhood’s smith, Tobho Mott selling him to the Night’s Watch, Harrenhal, a leader they chose and a family he never had, Arya’s “I could be your family” and “m’lady” (GOT305). His smith role step is at 25 / 183. Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '26:196': {
+      source: EPISODE_26,
+      note: 'Show: Gendry’s page and its quotes: the archery training, Melisandre and Stannis’s soldiers, two bags of gold, “You told me I could be one of you”, and the foot soldiers while he makes kings rise and fall (GOT306). Chapter 196 only orders it, the pair of his show-only role and status steps; the books keep him with the outlaws.',
+    },
+    '27:196': {
+      source: EPISODE_27,
+      note: 'Show: the Blackwater Bay synopsis and Gendry’s page: Melisandre surprised he does not know his father, the Red Keep, Robert’s bastard, the gold cloaks, power in a king’s blood, and his uncle Stannis on Dragonstone (GOT307). Chapter 196 only orders it, the pair of his show-only role and status steps; the books keep him with the outlaws.',
+    },
+    '28:196': {
+      source: EPISODE_28,
+      note: 'Show: the Dragonstone synopsis and Gendry’s page: Stannis seeing Robert’s son, fed, bathed and clothed as a sham, the seduction, the leeches, Davos’s demonstration, and the three usurpers named as the leeches burn (GOT308). Chapter 196 only orders it, the pair of his show-only role and status steps; the books keep him with the outlaws.',
+    },
+    '30:196': {
+      source: EPISODE_30,
+      note: 'Show: Gendry’s page and the Dragonstone synopsis: the cell, Stannis resolved after Robb’s death, Davos and Flea Bottom, the beautiful naked woman, the rowboat to King’s Landing under the Lannisters’ noses, no swimming, and west for several days (GOT310). Chapter 196 only orders it, the pair of his show-only role and status steps; the books keep him with the outlaws.',
+    },
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya I and II (sites 147 and 157), cached synopses: from Arya I (site 147), the city boys struggling on their horses and Gendry knowing who Arya is; from Arya II, Gendry and Hot Pie coming out to support her, the false names, the stable and the horses, and his warning of a dozen soldiers on the river road. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: Acorn Hall, the smithy, Thoros a charlatan whose flaming sword was a regular sword with wildfire, the playful fight and the torn dress, and Tom’s love song after they return from the forge (Tom of Sevenstreams page, citing Chapter 22). Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: the Peach, Bella claiming to be a daughter of the late King Robert and Gendry refusing her, the old man warned away, and the Mad Huntsman bringing a prisoner in chains. Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Gendry joining the outlaws as a blacksmith and knighted by Lord Beric, Jack-Be-Lucky approving (Jack-Be-Lucky page, citing Chapter 39), and Sandor returning for his gold. His smith role step is at 25 / 183. Episode 25, where the show tells the same stretch, orders it.',
     },
   },
   'ilyn-payne': {
@@ -2872,6 +3246,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${BOOKS}Jason_Mallister`,
       note: `Added after review. Ice and Fire Wiki, Jason Mallister, A Game of Thrones: he captures Lord Gawen Westerling at the Battle of the Whispering Wood, which Catelyn X (site 64) tells with Jaime’s capture. The war council at Riverrun is left out, since no page names him there. ${PAST_CHAPTER_PAGES}`,
     },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Jason among the seven who launch Hoster’s boat; Catelyn V (site 189): he joins Robb’s force with the captain of the Myraham, Balon blown off a bridge at Pyke, Euron back to claim the Seastone Chair, the Mallister longships into the Neck, and Catelyn to go to Seagard under his protection. Episode 27 adapts the chapter.',
+    },
   },
   'willis-wode': {
     '4:29': {
@@ -2938,6 +3316,38 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Gregor_Clegane`,
       note: `Season 1, citing GOT106: refugees report the raids, Eddard strips Gregor and sends Beric with men to bring him to justice. The book side is Eddard XI, adapted by episode 6, and the reviewed relationship pin at 6/44 covers both media. Thoros, in the book company only, is left out. ${PAST_CHAPTER_PAGES}`,
     },
+    '24:178': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis: Thoros’s men bringing the Hound to the hollow hill, Eddard’s mission against Gregor, the smallfolk defended from both sides, the Brotherhood now the ghosts, the Lord of Light, and the trial by combat against Beric himself (GOT304). His leader role step is at 24 / 161. Arya VI (site 178), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis: the sword lit with his blood, the Hound’s fear of fire, the blow into his shoulder, Thoros’s prayer and the revival, the promissory note, the lance, the arrow, the hanging and the dagger in the eye, six deaths and lost memories, and not wishing it on Eddard (GOT305). Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '26:187': {
+      source: EPISODE_26,
+      note: 'Show: Beric’s and Thoros’s pages: Melisandre astonished at six revivals, someone the Lord of Light needs, and Beric selling Gendry for gold against Arya’s wishes (GOT306). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: Beric’s and Arya’s pages: the will of the one true god, Death as Arya’s only god, the ransom delayed to attack Lannister soldiers, the final straw, and Anguy failing to bring her back (GOT307). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '24:161': {
+      source: BWB_161,
+      note: 'Arya III (site 161), cached synopsis: Harwin’s tale of the hundred and twenty men sent against Gregor, the trap at the Mummer’s Ford, Beric run through with a lance and saved by Thoros, the survivors fighting on in King Robert’s name after Tywin became Hand, the foraging parties and baggage trains, and the commoners who flocked to them. His leader role step is at 24 / 161, the pair this story keeps, so episode 24 orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: Beric stick thin, missing an eye, skull crushed, noose scar and chest wound, the charges, the trial by battle against himself, Thoros’s prayer, the palm cut and the blade on fire, shoulder to breastbone, and Beric alive leaning against Thoros, telling Sandor he has gone to hell. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Beric and Thoros everywhere at once with flaming swords, the Mummers hanged, Sandor freed after his gold was taken, the brewhouse and the six restorations, the lost memories and the ancestral home he could not find, Gendry knighted, and “not in our sleep”. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '27:chapter': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Master Mott’s false priest, “Fire consumes”, the ghost calling Beric the Lord of Corpses, Arya bound for Riverrun and the Twins instead, Thoros’s flames, and Beric worried that Riverrun will soon come under attack (Lem page, citing Chapter 43). Episode 27, where the show tells the same stretch, orders it.',
+    },
   },
   'thoros-of-myr': {
     '22:30': {
@@ -2948,6 +3358,34 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Thoros_of_Myr`,
       note: `In the books section: Eddard orders Thoros to accompany Beric to arrest Gregor; he won the melee the day after the joust (chapter 31, Eddard VII synopsis). Relationship pin 22/44 chapter. ${PAST_CHAPTER_PAGES}`,
     },
+    '22:173': {
+      source: EPISODE_22,
+      note: 'Show: the Riverlands synopsis: Thoros singing “The Rains of Castamere” as the band approaches, friendly, the inn and the food, Tobho Mott charging double, the mock fence and the disarming, the insults with Sandor, and Arya’s identity revealed (GOT302). Castamere opens later, so the story names no song. Arya V (site 173), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '23:161': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis: the breastplate Gendry fixed, not prisoners, no safe place for Ned Stark’s daughter, the deal that Hot Pie’s services pay for the free meals, and the Hound loaded into a prisoner cart (GOT303). Arya III (site 161), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis and Thoros’s page: the prayer before the fight, the revival chant, the ransom and Beric’s wish to return her free, “lucky drunk” reciting the prayers, and the man without a head (GOT305). Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '26:187': {
+      source: EPISODE_26,
+      note: 'Show: Thoros’s page and the Riverlands synopsis: High Valyrian, the failed mission to convert Robert, six revivals, no power but favours asked, the faith lost until Gregor killed Beric, and Gendry exchanged for gold (GOT306). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: “I am not the false priest you knew”, the Lord of Light woken in his soul, the Hound brought bound before him, the prayer to R’hllor before the fight, and the revival with the last kiss after the squire helps with the body (Edric Dayne page, citing Chapter 34). Edric opens at 187, so he is only Beric’s squire. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: the flaming swords at the septry, six restorations by R’hllor and the seventh perhaps the end of both, the red god not done with Beric, and Sandor rebuffed and commanded to leave. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '27:187': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Master Mott’s false priest and Thoros agreeing, sent to bring word of R’hllor but eating and whoring, Robert’s fondness and the flaming sword in melees, Beric silencing him, the flames showing Riverrun under attack again, and the ghost’s dream that Catelyn and Robb are at the Twins. Episode 27, where the show tells the same stretch, orders it.',
+    },
   },
   'walder-frey': {
     '9:episode': {
@@ -2957,6 +3395,22 @@ export const GAME_OF_THRONES_SOURCES = {
     '9:chapter': {
       source: `${BOOKS}Walder_Frey`,
       note: `In the books: slow to answer Edmure’s call to arms, he lets Robb cross for two marriage pacts, Robb to a daughter and Arya to the youngest son, Elmar; Big Walder and Little Walder go to Winterfell as wards and Olyvar becomes Robb’s squire. The chapter is Catelyn IX, which episode 9 adapts. ${PAST_CHAPTER_PAGES}`,
+    },
+    '29:episode': {
+      source: `${SHOW}Walder_Frey`,
+      note: 'Walder Frey page (GOT309): hospitality offered, mockery over the broken oath, leering over Talisa; the wedding and feast; the halls sealed after the bedding, the cue, watching in rapture and sipping from his cup, Catelyn’s hostage and his answer that he will find another; the alliance with Roose. The Talisa Stark page (GOT309) has the fifty vows. Catelyn VII (195), his affiliation step, orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Lord Walder and his eighth wife Joyeuse in the great hall, relentless veiled insults over the broken oath, Robb’s apology, Roslin brought out, Catelyn asking for food and the bread and salt. Episode 29 adapts the chapter.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Lord Walder calls for the bedding, watches greedily from his throne, halts the music and mocks Robb, answers “that’s a grandson ... and he never was much use”, and the man in the pink cloak brings Jaime’s regards. Episode 29 adapts the chapter, his affiliation step.',
+    },
+    '30:197': {
+      source: `${SHOW}Walder_Frey`,
+      note: 'Walder Frey page (GOT310): Riverrun and protection from the vengeful northmen granted by Tywin; gloating with Roose the next morning, Roose concerned about Brynden, Walder undisturbed, the mocking toast to the stupid boy. The episode synopsis has the servants cleaning the blood and the Freys replacing the Tullys; the Edmure Tully page (GOT310) the dungeon remark. Chapter 197, his role step, orders it.',
     },
   },
   'stevron-frey': {
@@ -2990,11 +3444,63 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}45`,
       note: 'Catelyn VI (site 119): the host leaving for the fords, the Mallister archers, Jason Mallister’s ford, the victory: Leo Lefford drowned, Lyle Crakehall taken, Addam Marbrand thrice driven back, Gregor held at the Stone Mill, Tywin marching southeast. Episode 23 orders it.',
     },
+    '23:146': {
+      source: RIV_146,
+      note: 'Books only: Catelyn I (site 146), cached synopsis: Edmure back from the Battle of the Fords, having turned away the Lannisters, Stannis’s defeat, his scolding over Jaime, Cersei, the word Tyrion spoke in open court and his axe wound, the three ravens to Roose at Harrenhal that Jaime escaped. Episode 23, his show gate, orders it.',
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Robb praising Edmure publicly, Edmure telling Brynden of the victory, the berating, the plan to hold the Lannisters in the westerlands, Tywin delayed long enough for messengers to reach him and the Blackwater, Edmure asking to make amends and volunteering to lead the van. Episode 23 orders it.',
+    },
+    '23:179': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT303): he presides over the funeral and misses three times, Brynden makes the shot; Edmure boasts that Stone Mill sent the Mountain running; Robb’s orders to wait and the plan to draw him west and kill him; Willem and Martyn; 208 men lost; his apology. Catelyn IV (179) orders it.',
+    },
+    '25:episode': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT305): the heavy reprisals Tywin would take if word left Riverrun, burying the boys quietly until the war is over, agreeing with Catelyn on a hostage, telling the Karstarks no harm will come to him while they stay loyal, witnessing the execution. Catelyn III (164) orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: Edmure urges Robb to hold Karstark hostage and to keep the deaths from the Freys and the Lannisters; Robb feels betrayed, sentences him and carries out the sentence at dawn in the godswood. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT306): the Frey emissaries and Roslin, the laws of gods and men, choosing for himself as Robb did, Brynden’s threat to beat him, Catelyn’s prettier wife, Robb’s reminder of the blunder at Stone Mill, “something less permanent”, his reluctant agreement. The Hoster Tully page (GOT303) makes him head of House Tully at his father’s death. Catelyn IV (179), his role step, orders it.',
+    },
+    '26:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Edmure misses three times with fire arrows and Brynden lights the boat; Lothar’s terms, Robb’s apology and Edmure to marry Roslin at once; Edmure balking at not choosing his wife and Brynden’s reminder of the fords. A Wiki of Ice and Fire’s Walder Rivers page (cached) quotes Edmure asking to see her face first. Lord of Riverrun from this chapter, his role step. Episode 26 adapts the chapter.',
+    },
+    '29:episode': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT309): eyeing Walder’s brood to work out which is his bride, the veil lifted, a beauty to his relief, enjoying the feast and eagerly led away by the Frey girls; the Red Wedding begins only after he leaves. Catelyn VII (195) orders it.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VI and VII (sites 193 and 195), cached synopses: Roslin brought out to meet him, the most beautiful of Walder’s get; at the joyless feast he dotes on her while the drums pound and Robb dances; the Greatjon carries the weeping Roslin to the bedding; the slaughter begins after. His capture is told only at 197, his status step, so the story stops before it. Episode 29 adapts the chapters.',
+    },
+    '30:197': {
+      source: EPISODE_30,
+      note: 'At the Twins, the next morning: Walder and Roose gloat; Walder made Lord of Riverrun and the Freys replacing the Tullys as the Lannisters’ vassals. The Edmure Tully page (GOT310) has him taken prisoner and Walder’s remark that he spent his wedding night in a dungeon. Chapter 197, his capture step, orders it.',
+    },
   },
   'hoster-tully': {
     '23:72': {
       source: `${BOOKS}Hoster_Tully`,
       note: `In the books: he hides his illness from his vassals, insists the plea for aid be made before the king, delegates to Edmure, and asks Catelyn to his chambers on her arrival; the Game of Thrones Wiki’s In the books section says he is still lucid then. Relationship pin 23/72 chapter. ${PAST_CHAPTER_PAGES}`,
+    },
+    '23:146': {
+      source: RIV_146,
+      note: 'Books only: Catelyn I (site 146), cached synopsis: the dying lord’s fever words, “Forgive me ... the blood”, Tansy and the trueborn babes, Vyman’s milk of the poppy, neither he nor Utherydes knowing Tansy, Catelyn’s letter asking Lysa to come because he needs her forgiveness, and the raven too late. Episode 23, his show gate, orders it.',
+    },
+    '23:episode': {
+      source: `${SHOW}Hoster_Tully`,
+      note: 'Hoster Tully page (GOT303): passed away after the Blackwater; Brynden, Edmure, Catelyn and Robb at the funeral; the body set adrift on the Red Fork in a funeral boat and lit by a flaming arrow, so his ashes return to the river; peace made with Brynden and the Blackfish joke. The episode synopsis has Robb and Brynden launching the boat, Edmure missing three times and the crowd on the dock. Catelyn IV (179), his death step, orders it.',
+    },
+    '23:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: the funeral, the boat launched by Robb, Tytos Blackwood, Jonos Bracken, Jason Mallister, Marq Piper, Karyl Vance and Lothar Frey, invited as a gesture to his house; Edmure misses three times and Brynden lights it. The reconciliation at the deathbed is on the Ice and Fire Wiki’s Brynden Tully page. Lothar opens on screen at 60, so he is a son of Lord Walder. Episode 23, his show gate and death step, orders it.',
     },
   },
   'brynden-tully': {
@@ -3009,6 +3515,38 @@ export const GAME_OF_THRONES_SOURCES = {
     '23:64': {
       source: `${BOOKS}Brynden_Tully`,
       note: `In the books: he fights the Lannister outriders under Addam Marbrand and keeps Robb’s crossing hidden, so that Robb surprises Jaime in the Whispering Wood; Jaime’s capture is his status at 9/64. The chapter is Catelyn X, which episode 9 adapts. ${PAST_CHAPTER_PAGES}`,
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Brynden greets Catelyn warmly; in Hoster’s audience chamber he interrupts Edmure, and with Robb berates him: the plan to hold the Lannisters in the westerlands, unable to defend King’s Landing against Stannis, and Tywin delayed until messengers reached him. Episode 23 orders it.',
+    },
+    '23:179': {
+      source: `${SHOW}Brynden_Tully`,
+      note: 'Brynden Tully page (GOT303): he takes Edmure’s place at the funeral after the misses, chides Edmure for calling Robb nephew instead of treating him as king, and consoles Catelyn. The episode synopsis has him push his nephew aside, and the peace with Hoster and the joke that was never funny. Catelyn IV (179) orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: Brynden reports that the rest of the Karstark men have departed, Alys promised to whoever brings Jaime’s head, and after the execution he leads a hundred men in search of them. Episode 25 adapts the chapter.',
+    },
+    '25:episode': {
+      source: `${SHOW}Brynden_Tully`,
+      note: 'Brynden Tully page (GOT305): he brings Rickard and his men before Robb, punches him for the remark about Ned and Robb, counsels keeping him hostage so the Karstarks stay loyal, and watches the execution for treason with Edmure, Talisa and Catelyn. Catelyn III (164) orders it.',
+    },
+    '26:episode': {
+      source: `${SHOW}Brynden_Tully`,
+      note: 'Brynden Tully page (GOT306): present when the Frey envoys come to discuss the alliance; Edmure must marry one of Walder’s daughters, and Brynden tells him he must if they hope to win the war. The Edmure Tully page (GOT306) has his threat to beat him, the laws of gods and men and Roslin’s name. The envoys open on screen at 60, so they go unnamed. Catelyn IV (179) orders it.',
+    },
+    '26:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Brynden lights the boat after Edmure misses three times, and reminds Edmure that he must make amends for the fords. The Ice and Fire Wiki’s Brynden Tully page has the reconciliation over Hoster’s deathbed. Episode 26 adapts the chapter.',
+    },
+    '27:189': {
+      source: `${BOOKS}Brynden_Tully`,
+      note: 'Books only: the Ice and Fire Wiki’s Brynden Tully page: he does not go north with Robb to the wedding, staying at Riverrun to hold it. Its Galbart Glover page: Galbart commands the scouts and outriders after Brynden is left behind. Catelyn V (site 189), cached, has Jeyne left at Riverrun and the men of the Whispering Wood riding with Robb. Pinned at 189, the first chapter of the march; the chapter text was not read. Episode 27 adapts the chapter.',
+    },
+    '30:197': {
+      source: `${SHOW}Brynden_Tully`,
+      note: 'Brynden Tully page (GOT309, GOT310): angered by Walder’s insult to Talisa but restraining himself, drinking heavily, Roose’s dowry of silver matching his bride’s weight, stepping out to relieve himself and escaping; Walder and Roose discovering his escape, Roose concerned, Walder undisturbed. The escape is known only at 30; chapter 197 orders it.',
     },
   },
   'bronn': {
@@ -3224,6 +3762,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}64`,
       note: 'Arya VI (site 100) has Chiswyck’s “join the ghosts or become one”; Arya IX (site 121) the tarts and his preferring the castle; Arya X (site 138) Gendry fetching him, the meeting near the Tower of Ghosts and the sally port. Episode 18 orders it.',
     },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis and Hot Pie’s page: the bread the innkeeper loved and the job, Thoros’s deal paying for the meals, the fighting life not for him, the direwolf loaf with the tail like a head, and Arya shouting back that it is very good (GOT303). His role step is at 23 / 161. Arya III (site 161), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '23:chapter': {
+      source: BWB_161,
+      note: 'Arya II and III (sites 157 and 161), cached synopses: from Arya II (site 157), Hot Pie giving his name and singing “The Bear and the Maiden Fair” with Tom; in Arya III, Arya missing him after he decided to stay with Sharna as a baker at the inn. His role step is at 23 / 161. Episode 23, where the show tells the same stretch, orders it.',
+    },
   },
   // Yoren’s prisoners and Lommy, first told in the second stage (#1486).
   'lommy': {
@@ -3298,6 +3844,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:121': {
       source: `${ACOK_AWOIAF}47`,
       note: 'Arya VII (site 104) brings him in with Amory’s column; Arya VIII (site 112) has his threat and the fear when she asks for Jaqen; Arya IX (site 121) has the kettle carried alone and the cells unlocked for Robett Glover’s men. Episode 18 orders it.',
+    },
+    '22:165': {
+      source: HAR_165,
+      note: 'Books only: Jaime III (site 165), cached synopsis: the Brave Companions under Urswyck, Timeon, and Rorge hitting Jaime in the stomach. The Ice and Fire Wiki’s Rorge page: the foraging party, the threat goaded by Timeon, the joy in beating Jaime after his insult, and the bloody surcoat from Cleos’s corpse. His Brave Companions step is at 22/165. Episode 22 orders it.',
+    },
+    '25:175': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the Mummers come to rape Brienne and Jaime’s “sapphires” for the Goat to hear. The Ice and Fire Wiki’s Rorge page: with Zollo and Shagwell the Fool, the argument over who goes first, Jaime thwarting them; its Vargo Hoat page: Vargo stopping them for her weight in sapphires. A Wiki of Ice and Fire’s Brienne of Tarth page (cached) names the three, citing Chapter 31. Episode 25 orders it.',
     },
   },
   'biter': {
@@ -3805,6 +4359,86 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_17,
       note: 'Episode synopsis and Tywin Lannister page: Tywin hunting Amory’s killer, the meal and Harrenhal burned by Aegon’s dragons, “my lord” instead of “m’lord”, her mother said to have served royalty and taught her to speak (GOT207). Chapter 112 orders it, as Tywin’s episode-17 story.',
     },
+    '22:173': {
+      source: EPISODE_22,
+      note: 'Show: the Riverlands synopsis: Gendry criticizing her for spending two names on guards instead of Joffrey or Tywin, the band of the Brotherhood whose leader Thoros they hear singing, the inn and the food, Thoros disarming her when she tries to fence, and the captive Hound revealing her identity (GOT302). Arya V (site 173), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis: Thoros saying they are not prisoners, the Hound loaded into a prisoner cart and “all poor inns look the same”, Hot Pie staying to bake, the direwolf loaf, and Arya shouting back that it is very good (GOT303). Arya III (site 161), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '24:178': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis: Arya and Gendry hooded into the hollow hill cave, the Hound in restraints before Beric, the crimes laid on his brother Gregor, Arya’s accusation over Mycah slung over his horse like a deer, Joffrey’s orders, and the trial by combat against Beric himself (GOT304). The hollow hill is the books’ record, so the story says only a cave. Arya VI (site 178), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the hollow hill synopsis and Arya’s page: Arya calling for his death, Beric killed and revived, Gendry stopping her dagger, the Hound released, Thoros on the ransom, Beric’s six deaths and scars, the man without a head, and “at least Beric is still alive” (GOT305). Arya VII (site 183), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '26:187': {
+      source: EPISODE_26,
+      note: 'Show: the Riverlands synopsis: Anguy training her with a bow (the show names no Anguy, so the story has “an archer”), Melisandre and Stannis’s men behind the target, Gendry taken for two heavy sacks of gold, the witch, the eyes Arya will shut forever, and “we will meet again” (GOT306). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: Arya’s page and the hollow hill synopsis: disillusioned over Gendry’s sale, the only god she believes in is Death, Beric postponing her delivery to raid Lannister soldiers, her escape into the night, and Sandor snatching her up (GOT307). Arya VIII (site 187), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Riverlands synopsis: the rock and “one chance”, her sulking, the rescue of Sansa from would-be rapists, the Red Fork mistaken for the Blackwater, and the Twins and the ransom at her uncle’s wedding (GOT308). Arya IX (site 191), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'Show: Arya’s page: the hog farmer spared at her plea, the talk of his fear of fire and her threat to stab him through the eye, the guards turning them away, the Stark men killed, Grey Wind shot in his cage by crossbowmen, and Sandor knocking her unconscious (GOT309). Arya XI (site 196), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '30:196': {
+      source: EPISODE_30,
+      note: 'Show: the Twins and Riverlands synopses: Sandor riding off under a Frey banner, Robb’s corpse with Grey Wind’s head, the Frey man bragging at the fire, Jaqen’s coin dropped, the stab in the neck, the other three killed, the knife his, “the first man” and “valar morghulis” (GOT310). Arya XI (site 196), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '22:147': {
+      source: BWB_147,
+      note: 'Arya I (site 147), cached synopsis: the three stolen horses, wolves and a burned village, Gendry knowing who she is while Hot Pie does not, Roose Bolton’s map, the Trident and the Red Fork to Riverrun, the rivers they cannot identify, and the wolf dream in which the pack kills four Brave Companions and she tears off Iggo’s arm. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: Tom, Lem and Anguy, Hot Pie giving his name while Arya and Gendry give false ones, the Bolton sigil on her doublet, Anguy’s archery, the inn, Tom’s paper for the horses, the soldiers on the river road, the tankard in Lem’s face, and Harwin proclaiming her real name. Her books-only captured step is at 22 / 157. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:chapter': {
+      source: BWB_161,
+      note: 'Arya III (site 161), cached synopsis: Hot Pie staying with Sharna as a baker, Hullen’s death told to Harwin, Harwin’s tale of the trap set for Beric’s men, the band leaving the road heading south instead of west, the outlaws admitting they take every highborn captive to Lord Beric, and Harwin catching her and apologizing. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '23:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: the rumours of Beric’s death, the ransom planned at Riverrun after they meet Beric and Thoros, the old dwarf woman overheard at High Heart, Lady Smallwood’s dress, Gendry calling Thoros a charlatan with wildfire on an ordinary sword, the torn dress, her dead son’s clothes, and Arya’s apology. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: Harwin on the Battle of the Bells (Robert always said Eddard won it), the northmen in cages caught by the Mad Huntsman, the water, Anguy ending their misery, the old man warned away by Gendry, and the Mad Huntsman bringing a prisoner in chains whom Arya recognizes, Sandor Clegane (Arya VI opens with him). Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: blindfolded to the hollow hill, Thoros changed, Beric’s missing eye, crushed skull and noose scar, the Hound laying the charges at his brother’s feet, the accusation over Mycah, the trial by battle, the cut from shoulder to breastbone, the admission, and Beric alive leaning against Thoros. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '25:chapter': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Beric and Thoros with flaming swords against the Mummers at the septry, the hangings, Arya upset that Beric let Sandor go after taking his gold, “How many times have you brought me back now?”, six by R’hllor and perhaps the end at seven, Beric’s lost memories, the ransom to her mother or brother, and Gendry joining and knighted. Episode 25, where the show tells the same stretch, orders it.',
+    },
+    '27:chapter': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: the ghost calling her “blood child” and “dark heart”, the Twins and the wedding, Edric on his aunt Ashara, Harwin telling her to let it lie, Thoros’s flames showing an attack on Riverrun, the outlaws who would ransom her not being her pack, and the Hound capturing her in the woods. Episode 27, where the show tells the same stretch, orders it.',
+    },
+    '28:chapter': {
+      source: BWB_191,
+      note: 'Arya IX (site 191), cached synopsis: the rock taken from her hands, Lord Harroway’s Town flooded, the ferrymen given Lord Beric’s parchment, Gregor never knowing whom he had caught, the sisters who do not get along, Sansa saved from the mob, and the Twins, where he will ransom her to Robb and perhaps join his service. Episode 28, where the show tells the same stretch, orders it.',
+    },
+    '29:194': {
+      source: BWB_194,
+      note: 'Arya X (site 194), cached synopsis: the farmer’s wagon and casks, pork for the feast, the outriders, the Bolton northmen directing them to Sedgekins, the pavilions and coats of arms, the toast to the Young Wolf and Queen Jeyne, a name unfamiliar to Arya, and the Hound refusing to stop, interested only in her brother. Episode 29, where the show tells the same stretch, orders it.',
+    },
+    '29:chapter': {
+      source: BWB_196,
+      note: 'Arya XI (site 196), cached synopsis: the gate opening and the riders, the wolf howling and the half-known music, the pavilions rigged to collapse and set on fire, the Frey men and the fight, and the Hound saying her mother and brother are already dead. The run for the castle and the axe are a cliffhanger whose outcome Arya XII (site 209, stage 4) tells, so the story stops before them. Episode 29, where the show tells the same stretch, orders it.',
+    },
   },
   'jory-cassel': {
     '1:2': {
@@ -3888,6 +4522,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '6:44': {
       source: `${BOOKS}Harwin`,
       note: `Books only: dispatched by Eddard under Lord Beric and Thoros of Myr. Corrected after review: filed at Eddard XI (chapter 44), the dispatch #1355 puts Alyn’s twenty men in, and his affiliation step moved there with it. ${PAST_CHAPTER_PAGES}`,
+    },
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: the ragged men coming in, Arya recognizing Harwin, her father’s man at Winterfell, and Harwin recognizing her and proclaiming her real name to the surprise of all. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:161': {
+      source: BWB_161,
+      note: 'Arya III (site 161), cached synopsis: Hullen killed at Eddard’s arrest, the men sent against Gregor, the hundred and twenty mostly dead, the trap at the Mummer’s Ford, the outlaws fighting in Robert’s name, Arya’s ride caught, and the apology for a brotherhood loyal to Beric protecting smallfolk. His books-only affiliation step is at 22 / 161. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '27:187': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Edric’s tale of Ashara, Harwin confirming that Eddard and Ashara may have fallen in love at Harrenhal while Brandon was betrothed to Catelyn, Ashara’s death from grief for her brother, and “Let it lie, my lady”. Episode 27, where the show tells the same stretch, orders it.',
     },
   },
   'alyn': {
@@ -4047,6 +4693,34 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): three days as Summer watching the sack from the wolfswood, Jojen waking him in the crypts, Brandon’s blade taken from the tomb, Hodor moving the stone, the ashes, Luwin dying in the godswood, the parting with Osha and Rickon, and Winterfell not dead, just broken. The Reeds are named unlinked: their show gate is 22.',
     },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'In the North: the dream of the three-eyed raven, the missed shot and the strange boy, Osha on dark dreams; Jojen walks into the camp, Meera holds a knife to Osha, the Reeds come to protect Bran and Rickon; Jojen explains that Bran is a warg and that he reached into his dream (Bran Stark page, GOT302).',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'In the North: the shared dream, Jojen telling him to follow the raven by climbing the tree, the memory of the fall and of Catelyn’s warning, the fall from the tree and the disappointed waking (Bran Stark page, GOT304).',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'In the Gift: the empty farmland, the abandoned mill, the old man captured, Hodor knocked out through Bran’s warging, Summer and Shaggydog killing two wildlings around Jon, Jon’s escape, and Rickon sent with Osha and Shaggydog to Last Hearth. The Bran Stark page (GOT309) has Bran tell Rickon that Jon got away.',
+    },
+    '30:200': {
+      source: EPISODE_30,
+      note: 'At the Wall: the Nightfort, the Rat Cook, Sam climbing out of the well and overpowered by Meera, Sam recognising Summer and Hodor, Bran asking to go north, the dragonglass, and the passage beyond the Wall (Bran Stark page, GOT310). The chapter is Bran IV (200), which the episode adapts and Bran’s role step shares.',
+    },
+    '22:chapter': {
+      source: BRAN_153,
+      note: 'Bran I (site 153): the wolf dream as Summer and the pack, Hodor waking him, the watchtower, Jojen’s warning that he and Summer are different, Meera’s frogs and trout, the fear of ironmen and Bolton men, the three-eyed crow beyond the Wall, Meera wanting to stay and Bran choosing the crow. Episode 22 adapts the chapter.',
+    },
+    '24:chapter': {
+      source: BRAN_168,
+      note: 'Bran II (site 168): the mountains and their clans, the cave in the freezing rain, the clansman’s warning about ironmen and the Bastard’s men paying for wolfskins, his knowing look, Meera’s tale of the Knight of the Laughing Tree, Bran never told it. No season-3 episode adapts it; episode 24 only orders it, as Meera’s relationship card does.',
+    },
+    '29:chapter': {
+      source: BRAN_184,
+      note: 'Bran III (site 184): the empty village and the island tower where Alysanne stayed, the hidden walkway, the storm, the sealed gates of the Wall, Bran reaching into Hodor as into Summer. The chapter ends with Bran entering Summer to see the men in the village, whose outcome is told past the stage, so the story stops before it. Episode 29 adapts the chapter.',
+    },
   },
   'rickon-stark': {
     '1:5': {
@@ -4092,6 +4766,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:chapter': {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the hiding in the crypts, Luwin dying in the godswood, the boys as Robb’s heirs who must be separated, Bran north with the Reeds, Hodor and Summer, and Osha taking Rickon and Shaggydog.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'In the Gift: the mill, the storm and the wildlings outside; Rickon would be heir to Winterfell, so Bran asks Osha to take him to Last Hearth, the home of House Umber. The Bran Stark page (GOT309) has Bran tell Rickon that Jon got away and the tearful farewell. The chapter only orders the story.',
     },
   },
   'theon-greyjoy': {
@@ -4170,6 +4848,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:chapter': {
       source: WF_THEON_VI,
       note: 'Theon VI (site 140): Luwin’s counsel to yield and to take the black, Wex first to step over, Lorren and Beth on the walls during Rodrik’s parley, the Dreadfort men and the corpses, Reek unmasked as Ramsay Snow, the punch and the sack. Ramsay is named unlinked: his show gate is 30.',
+    },
+    '22:284': {
+      source: EPISODE_22,
+      note: 'At the Dreadfort, a place the synopsis calls indeterminate: the fingernails, the screw in his foot, the truth about his father and then the lies, the sack, the servant boy sent by Yara who must wait for nightfall. Show only (owner, 2026-11-28); the chapter is Reek I (284), which the episode adapts.',
+    },
+    '23:284': {
+      source: EPISODE_23,
+      note: 'In the North: the young man frees him and gives him a horse, the Iron Islands exchange, the chase, the flail, the leader who means to rape him, and the archer who kills them. The Theon Greyjoy page (GOT303) has the water, heading east to Yara and the arrows.',
+    },
+    '24:284': {
+      source: EPISODE_24,
+      note: 'In the North: Deepwood Motte and the drains, the keys at the gate, Balon leaving him for dead, Eddard his real father, the two orphan boys passed off as Bran and Rickon, the torch on the same cross, the guards told that Theon killed their comrades.',
+    },
+    '26:284': {
+      source: EPISODE_26,
+      note: 'In the North: the guessing game and the little finger, the wrong guess of a Karstark son at Karhold, torture for amusement. The Theon Greyjoy page (GOT306) has the horn, the water poured out, the terms of the game, the right guess of the North and Theon begging for the finger to be cut off.',
+    },
+    '27:284': {
+      source: EPISODE_27,
+      note: 'At his prison: two young women free him and seduce him, the heir to Pyke, the horn, the blow, the knife. The Theon Greyjoy and Myranda pages (GOT307) name Myranda, have the curved knife and the mercy line, and tell the gelding in this episode, so the story tells it here.',
+    },
+    '30:284': {
+      source: EPISODE_30,
+      note: 'At the Dreadfort: the sausage and the sewn-up trousers, the plea for death, worth more alive, the name Reek, twice Theon Greyjoy and beaten, then Reek. The Iron Islands scene names Lord Bolton’s bastard as the sender of the box; Ramsay’s show gate is this episode. The Theon Greyjoy page (GOT310) has the waking on the cross.',
     },
   },
   'luwin': {
@@ -4273,6 +4975,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the hiding in the crypts, Hodor moving the massive stone from the door, Winterfell in ashes, Luwin dying in the godswood, and Hodor going north with Bran, the Reeds and Summer. Theon IV (site 124) has Bran in the basket on Hodor’s back. The Reeds are named unlinked: their show gate is 22.',
     },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'In the Gift: the mill in the storm, the old man captured outside, Hodor’s shouting at the thunder and Bran entering his mind so that he passes out. The Bran Stark page (GOT309) has Jojen telling Bran to silence him and Bran doing it unintentionally.',
+    },
+    '30:200': {
+      source: EPISODE_30,
+      note: 'At the Wall: the Nightfort, Sam out of the well, overpowered by Meera, recognising Hodor and Summer, the passage and the dragonglass, and the group beyond the Wall. The chapter is Bran IV (200), which the episode adapts.',
+    },
+    '29:chapter': {
+      source: BRAN_184,
+      note: 'Bran III (site 184): the empty village on the lake, the walkway beneath the surface, the tower, the storm, Hodor screaming at the thunder and Bran reaching out to him as to Summer. Episode 29 adapts the chapter.',
+    },
   },
   'osha': {
     '6:38': {
@@ -4331,6 +5045,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the wolves sent on while the humans doubled back to the crypts, the sword Mikken made for Eddard’s tomb, Luwin dying and the boys to be separated, the boon, and Osha taking Rickon and Shaggydog while Bran goes north. Theon IV (site 124) has the oath she took and broke.',
     },
+    '22:153': {
+      source: EPISODE_22,
+      note: 'In the North: Osha on dark dreams, Jojen in the camp, Osha behind him with a sharpened spear and Meera’s knife at her throat, the Reeds come to protect the boys. The Bran Stark page (GOT302) has Osha distrustful of the siblings. The chapter, Bran I, only orders it.',
+    },
+    '27:168': {
+      source: EPISODE_27,
+      note: 'In the North: Osha’s distrust of the Reeds, her horror at going beyond the Wall, her husband who rose from the dead, nothing left for men there. The Bran Stark page (GOT307) has Bran agreeing with Jojen about the raven. The chapter only orders it.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'In the Gift: Bran on the smallfolk driven away, to Osha’s discomfort; the mill; Rickon to Last Hearth, Osha’s promise and her order to the Reeds, and her leaving with Rickon and Shaggydog. The Bran Stark page (GOT309) has Osha saying they should go to Castle Black too.',
+    },
   },
   'mikken': {
     '2:54': {
@@ -4385,6 +5111,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): Summer and Shaggydog watching the sack from the edge of the wolfswood, the wolf dream of three days, the ruins of the winter town, the wolves rejoining them near the broken tower, Summer leading them to Luwin, and Summer going north with Bran.',
     },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'In the Gift: at Jojen’s urging Bran enters Summer, who with Shaggydog kills two wildlings threatening Jon as he fights; Jon escapes on a horse. The Bran Stark page (GOT309) has the direwolves outside and Bran going on north with Summer.',
+    },
+    '22:153': {
+      source: BRAN_153,
+      note: 'Bran I (site 153): Summer hunting in the wolfswood, the pack and its leader made to submit, the deer, Hodor waking Bran, and Jojen’s warning that he and Summer are different beings. Episode 22 adapts the chapter.',
+    },
   },
   'shaggydog': {
     '10:54': {
@@ -4418,6 +5152,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:chapter': {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the direwolves sent on to make a trail, watching the sack from the wolfswood, rejoining the others near the broken tower, and Osha taking Rickon and Shaggydog while Bran goes north with Summer.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'In the Gift: Summer and Shaggydog kill two wildlings threatening Jon, who escapes; Shaggydog leaves with Osha and Rickon that night. The Bran Stark page (GOT309) has Bran warging through the direwolves outside.',
     },
   },
   'ghost-direwolf': {
@@ -4460,6 +5198,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:142': {
       source: WL_JON_VIII,
       note: 'Jon VIII (site 142): the hunters with the Lord of Bones, Jon yielding as ordered, the command to kill Qhorin, Ghost biting the man’s calf to give Jon an opening, Longclaw, and the wildlings accepting Jon.',
+    },
+    '21:162': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: the wight about to attack Sam with an axe, Ghost knocking it down and tearing at its legs as it pulls itself forward, and Mormont’s torch (GOT301). Samwell I (site 162), which the episode adapts, orders it.',
+    },
+    '25:170': {
+      source: WALL_170,
+      note: 'Books only: Jon III (site 170), cached synopsis: in the cave near Greyguard, Jon tells Ghost he cannot come with him and that they will meet again at Castle Black. That Ghost has followed Jon among the wildlings rests on the cached character lists of Jon I and Jon II (Chapters 7 and 15), which have him appearing; no synopsis places him. Episode 25 adapts the chapter.',
     },
   },
   'benjen-stark': {
@@ -4597,6 +5343,62 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Catelyn_Stark`,
       note: 'Catelyn Stark page: Robb in her tent about breaking the Frey betrothal for Talisa, her marriage to Eddard and their love built over time, “no right to call anyone reckless”, the secret wedding (GOT210).',
     },
+    '21:146': {
+      source: `${SHOW}Catelyn_Stark`,
+      note: 'Catelyn Stark page (GOT301): still Robb’s prisoner on the march to Harrenhal, the castle abandoned and the two hundred prisoners slain, her father’s bannerman among the dead, Robb ordering her imprisoned within the fortress. The Talisa Stark page (GOT301) has Talisa questioning his harsh treatment of his mother. Catelyn I (146) orders it.',
+    },
+    '22:179': {
+      source: `${SHOW}Catelyn_Stark`,
+      note: 'Catelyn Stark page (GOT302): Roose’s two letters, her tears, not having seen her father in years, the prayer wheel with Talisa, made twice before, for Bran and for Jon’s pox, her prayer that Jon die, her promise to have him legitimised and raised as her own, its breaking, and the war as the gods’ punishment. Hoster opens on screen at 23, so he is her father. Catelyn IV (179) orders it.',
+    },
+    '23:179': {
+      source: EPISODE_23,
+      note: 'At Riverrun: the funeral watched from the dock; in her old chamber with Brynden, the peace made with Hoster and the Blackfish name, the window she watched from as a child, Bran and Rickon watching for her, Brynden urging her to be strong for Robb. Catelyn IV (179) orders it.',
+    },
+    '23:146': {
+      source: RIV_146,
+      note: 'Books only: Catelyn I (site 146), cached synopsis: confined to Hoster’s rooms for releasing Jaime without the consent of Robb or Edmure, Tansy in his fever, the raven about Robb’s wound at the Crag, Lysa’s miscarriage deduced and the letter, Edmure back from the fords scolding her, the ravens to Roose that Jaime escaped, and her despair for her daughters. Episode 21 adapts the chapter; episode 23, Edmure’s and Riverrun’s show gate, orders it.',
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: “love is not always wise”, Karstark’s fury, Jeyne presented, Catelyn seeing the Frey alliance broken and Robb beyond blame, Grey Wind kept from Robb and growling at Rolph, Rolph sent off on an errand, and “Not something. Some one.” Episode 23 orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'At Riverrun: Catelyn and Talisa warn that the Karstarks will abandon Robb and that they are badly outnumbered, Catelyn’s advice to keep Rickard hostage, the execution in the courtyard in a driving rain, the Karstarks leaving with almost half of his forces. The Brynden Tully page (GOT305) has Catelyn watching. Catelyn III (164) orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: the execution in the godswood, Brynden leading a hundred men after the departed Karstarks, Catelyn at her dying father’s side in his solar, Vyman’s warning, and Jeyne’s night visit with the posset and the promise of twins. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: `${SHOW}Edmure_Tully`,
+      note: 'Edmure Tully page (GOT306): the Frey emissaries’ terms, Edmure’s refusal and wish to pick a daughter himself, as Robb was allowed to, his hope that Walder will offer one of his choosing, Catelyn asking whether he would risk their freedom and lives for a prettier wife, the pressure from Robb, Brynden and Catelyn, his consent. Catelyn IV (179) orders it.',
+    },
+    '26:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Hoster’s death and boat, Sansa married to the Imp, Catelyn begging Robb to bend the knee, Lothar’s news at dinner of Winterfell burned, Rodrik killed and the Bastard of Bolton rescuing the survivors, to her disbelief, and his father’s terms. Lothar opens on screen at 60, so he is a son of Lord Walder. Episode 26 adapts the chapter.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'En route to the Twins: camp in the rain, Catelyn’s warning that Walder will take the delay as a deliberate insult, Edmure’s answer, her “a wedding, but not the one he wanted” while glaring at Robb and Talisa, Walder wanting a daughter wed to a king. The Brynden Tully page (GOT307) has him agree that Walder is the prickliest man. Catelyn V (189) orders it.',
+    },
+    '27:chapter': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Robb’s plan to legitimise Jon, Catelyn stunned, Aegon IV and the Blackfyre Pretenders for five generations, her plea for Arya, Robb’s belief that Arya is dead, his answer that he does not need her support because he is king, and Seagard under Jason Mallister. Episode 27 adapts the chapter.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'In the Riverlands: “Show them how it feels to lose what they love”, the Twins, the bedding, the doors and the song, the mail under Roose’s clothing, the slap and the warning, Catelyn shot in the back, Walder’s wife taken hostage, “I’ll find another”, Robb’s death, the wife killed and Catelyn’s throat cut by Black Walder. The Talisa Stark page (GOT309) has her hand on Robb’s arm. Black Walder opens on screen at 60, so he is one of Walder’s sons. Catelyn VII (195), her death step, orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: her caution about offending Lord Walder and the advice to ask for food and wine for guest right, Ryman angry over Jeyne and her apologies, the veiled insults, Robb’s apology, Roslin brought out to Edmure, and bread and salt. Episode 29 adapts the chapter.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: seated between Ryman and Roose, the absent Freys, the bedding, “The Rains of Castamere”, the chain mail under Edwyn’s sleeve, the crossbows, Robb struck, Jinglebell seized, a son for a son refused, Robb killed, the halfwit’s throat cut, her laughing and shouting, and steel across her own throat. Episode 29 adapts the chapter, her death step.',
+    },
   },
   'robb-stark': {
     '1:2': {
@@ -4675,6 +5477,62 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Robb_Stark`,
       note: 'Robb Stark page: his love for Talisa confessed to Catelyn, her warning about the Frey oath and her marriage to Ned, “no right to call anyone reckless” after Jaime’s release, the secret marriage before a septon (GOT210).',
     },
+    '21:175': {
+      source: EPISODE_21,
+      note: 'The Harrenhal synopsis: no real victory since Oxcross, the Lannisters refusing battle, the castle taken without a fight, two hundred northern and river prisoners massacred, Qyburn the one survivor. The Robb Stark page has him order his mother imprisoned in the fortress (GOT301). Chapter 175, Qyburn’s book gate, orders it.',
+    },
+    '22:179': {
+      source: EPISODE_22,
+      note: 'The Riverlands synopsis: Roose brings two letters, the death of Catelyn’s father and the burning of Winterfell from his bastard son, Bran and Rickon unseen; Roose left in command at Harrenhal; Karstark calls the march a waste of time, says Edmure’s men will make no difference and that Robb lost the war the day he married Talisa. Hoster, Edmure and Riverrun open on screen at 23 and Ramsay at 30, so they go unnamed. Catelyn IV (179) orders it.',
+    },
+    '23:179': {
+      source: EPISODE_23,
+      note: 'At Riverrun: Robb and the Blackfish launch the boat and Edmure misses three times; in the meeting room Robb and Brynden berate Edmure over Stone Mill, the plan to lure the Lannisters west, Willem and Martyn worthless as hostages, and they need their men more than Tywin does. The Edmure Tully page (GOT303) has the plan to draw the Mountain west and trap him. Catelyn IV (179) orders it.',
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Robb returns crowned, praises Edmure publicly, the Crag wound healed, “love is not always wise”, Karstark leaves in a fury, Jeyne presented as his lady wife and the marriage out of honour, the private berating of Edmure, whose attack let Tywin reach the Blackwater, and Catelyn’s “Some one.” Mace Tyrell opens on screen at 32, so he is left out. Episode 23, Robb’s return to Riverrun, orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'At Riverrun: the squires killed, the Karstark men hanged, Edmure’s plan to bury the boys quietly, Catelyn and Talisa’s warning, the execution in the rain, the Karstarks leaving with almost half the army, Robb admitting Talisa was right, King’s Landing too strong and the North too far, Casterly Rock, and the need to win back House Frey. Catelyn III (164) orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: the bodies of Willem and Tion laid before Robb, the Greatjon bringing in Karstark and four of his men, the four hanged, Edmure urging him to hold Karstark hostage and keep the deaths quiet, Robb feeling betrayed, the execution at dawn in the rainy godswood with Long Lew’s poleaxe because both houses descend from the First Men, the charge of kinslaying, one blow and three swings. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'At Riverrun: two Frey envoys bring Walder Frey’s demands for the alliance against Casterly Rock, a formal apology, Harrenhal with its lands and incomes, and Edmure to marry Roslin; Edmure reluctant, then convinced. The Edmure Tully page (GOT306) has his refusal, the choice given to Robb, the alliance dead if he refuses and the amends for Stone Mill. The envoys open on screen only at 60, so they go unnamed. Catelyn IV (179) orders it.',
+    },
+    '26:chapter': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: the funeral boat launched by Robb, five river lords and Lothar Frey, invited as a gesture to his house; Duskendale, where Robett Glover and Helman Tallhart lost nearly a third of Robb’s infantry, and the exchange planned for a Lannister captive; Sansa married to the Imp; Catelyn’s plea for peace refused; Lothar’s terms. Lothar and Robett open on screen at 60 and 57, and the captive is the show’s Martyn, so none is named. Episode 26 adapts the chapter.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'En route to the Twins: camp in the rain, Catelyn’s warning, “a wedding, but not the one he wanted”, Edmure the best match House Frey has been offered; Talisa’s news that night. The Talisa Stark page (GOT307) has the letter to her mother and the visit to Volantis with her grandchild. Catelyn V (189) orders it.',
+    },
+    '27:chapter': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Robb’s plan to legitimise Jon and name him heir should he and Jeyne have no child, Catelyn’s plea about Aegon IV’s bastards and for Arya, Robb’s belief that Arya is dead and that he is king; Jason Mallister with news of Balon’s death; Maege and Galbart sent into the Neck to Howland Reed, the crannogmen to guide him to Moat Cailin from the north; Catelyn to Seagard; the bannermen’s seals on the decree. Moat Cailin opens on screen at 38, so it is unnamed. Episode 27 adapts the chapter.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'In the Riverlands: the talk about Casterly Rock and “Show them how it feels to lose what they love”, the apology to the Frey daughters and granddaughters, the wedding and the bedding, the doors closed and “The Rains of Castamere”, Talisa stabbed by Lothar, Robb shot, holding Talisa as she dies, Catelyn’s plea, Roose’s words and the stab to the heart. Lothar opens on screen at 60, so he is one of Walder’s sons. Catelyn VII (195), Robb’s death step, orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: the approach in the rain with Catelyn and Edmure beside him and Raynald bearing the banner, Ryman angry that Jeyne is absent, Grey Wind refusing the gatehouse and left with Raynald, Lord Walder’s veiled insults over the oath, the apology, Roslin brought out, Catelyn asking for food and the bread and salt. Roose’s report on Theon is left out (owner, 2026-11-28). Episode 29 adapts the chapter.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Robb dancing with Frey maids and not joining the bedding, the song and the crossbows, bolts in the shoulder and the leg, the Smalljon’s table, an arrow in his chest, Lord Walder halting the music to mock him, Catelyn’s bargain, and “a man in dark armor and a pale pink cloak” with Jaime’s regards. The Smalljon opens on screen at 53, so he is the Greatjon’s son. Episode 29 adapts the chapter, Robb’s death step.',
+    },
+    '30:198': {
+      source: EPISODE_30,
+      note: 'At the Twins: the camp massacre, Robb’s body beheaded with Grey Wind’s head sewn on and paraded on a horse with the chant, Walder and Roose gloating the next morning, Roose the new Warden of the North and his contempt for Robb. The Walder Frey page (GOT310) has the toast to the stupid boy. Chapter 198, Grey Wind’s death step, orders it.',
+    },
   },
   'rodrik-cassel': {
     '1:episode': {
@@ -4743,6 +5601,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_71`,
       note: 'Books only. Catelyn X (chapter 64): Grey Wind shadowing Robb into the battle. Catelyn XI (chapter 72): Theon telling how Grey Wind tore off a man’s arm and drove the Lannister horses mad.',
     },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Grey Wind not with Robb because Jeyne is afraid of him, growling whenever Rolph is near, Catelyn convincing Robb to send Rolph off because Grey Wind should always be near him. Episode 23 orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Grey Wind growls and leaps, Petyr’s horse throws him; at the gatehouse he refuses and howls; Lame Lothar’s offer of the master of hounds; Robb has Raynald stay with him. Lothar opens on screen at 60, so he is a son of Lord Walder. Episode 29 adapts the chapter.',
+    },
+    '29:198': {
+      source: `${SHOW}Grey_Wind`,
+      note: 'Grey Wind page (GOT309): kept in a kennel at the Twins, restless at the coming betrayal, shot several times by Frey crossbowmen before Arya can release him, dying just after making eye contact with her. Chapter 198, his death step, orders it.',
+    },
+    '30:198': {
+      source: `${SHOW}Grey_Wind`,
+      note: 'Grey Wind page (GOT310): the heads cut off, Grey Wind’s sewn onto Robb’s body and paraded round the Twins on a horse as a last mockery; the episode synopsis has the chant and Arya and the Hound watching as they leave. Chapter 198 orders it.',
+    },
   },
   'greatjon-umber': {
     '8:54': {
@@ -4761,11 +5635,23 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_10,
       note: 'Both media: the debate after Renly’s claim, the speech about southern kings and dead dragons, and “The King in the North” taken up by the lords (episode 10 quotes; Catelyn XI on A Wiki of Ice and Fire, chapter 71 there).',
     },
+    '25:164': {
+      source: RIV_164,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: the Greatjon happy to see Catelyn while Galbart Glover, Jason Mallister and Jonos Bracken are less friendly; Catelyn III (site 164): he brings Karstark and four of his men to Robb as prisoners, the four hanged, the execution the next dawn. Episode 25 adapts the chapter.',
+    },
+    '29:195': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Merrett trying to drink him under the table, Robb not joining the bedding, the Greatjon carrying the weeping Roslin; the slaughter, the Smalljon, Robb and Catelyn killed. A Wiki of Ice and Fire’s Aegon Frey page (cached) has him singing the bear song. Episode 29 adapts the chapter.',
+    },
   },
   'smalljon-umber': {
     '53:64': {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_63`,
       note: 'Books only, Catelyn X: Jaime charging Robb’s party and Lord Karstark’s sons dying for him. The Smalljon in Robb’s guard and son of the Greatjon is the relationship pin at 53/64 and the Game of Thrones Wiki’s Greatjon page, In the books; unverified on the chapter text.',
+    },
+    '59:195': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: the Smalljon throws a table over Robb against three more bolts, bludgeons Raymund Frey with a leg of mutton, a bolt drives him to his knees as he reaches for his swordbelt, northmen pour in and one decapitates him. Episode 59, his death step, orders it.',
     },
   },
   'rickard-karstark': {
@@ -4776,6 +5662,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '17:72': {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_71`,
       note: 'Books only. Catelyn X (chapter 64): Torrhen and Eddard dead defending Robb, Jaime guarded partly against Karstark vengeance. Catelyn XI (chapter 72): praying in the godswood, grief-stricken, asking what their sacrifices were worth, and the proclamation.',
+    },
+    '21:146': {
+      source: `${SHOW}Rickard_Karstark`,
+      note: 'Rickard Karstark page (GOT301): at Harrenhal, its inhabitants put to the sword; Roose’s best hunter sent after Jaime and the promise that the dead will be avenged; Karstark unconvinced and losing confidence in Robb’s leadership and a northern victory. Catelyn I (146) orders it.',
+    },
+    '22:179': {
+      source: `${SHOW}Rickard_Karstark`,
+      note: 'Rickard Karstark page (GOT302) and the episode synopsis: the march to the funeral a distraction, Edmure’s men no difference with the Lannisters outnumbering them two to one, faith in revenge “until it snows in Dorne”, and Robb lost the war the day he married Talisa. Edmure opens on screen at 23, so he is Robb’s uncle. Catelyn IV (179) orders it.',
+    },
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Karstark unhappy to see Catelyn, who released the slayer of his sons Eddard and Torrhen; Robb’s “love is not always wise”; Catelyn agreeing, thinking of her daughters; Karstark unappeased, leaving in a fury. Episode 23 orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'At Riverrun: Karstark fights his way into the cell, his men kill Willem and he stabs Martyn; a father’s vengeance, the blame on Catelyn, “the King Who Lost the North”; Brynden’s punch; his men hanged; the execution in the rain, kinship, the curse and no king of his; the Karstarks withdraw. Catelyn III (164), his death step, orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: Willem and Tion murdered in their cells and two Tully guards killed, the Greatjon bringing him in, his accomplices hanged, Alys promised for Jaime’s head, the execution at dawn in the godswood with a poleaxe, the charge of kinslaying, one blow and three swings. Episode 25 adapts the chapter, his death step.',
     },
   },
   'roose-bolton': {
@@ -4811,6 +5717,42 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}39`,
       note: 'Catelyn V (site 113): Roose, who took the ruby ford and the crossroads, ordered by Edmure to take Harrenhal with Helman Tallhart’s levies from the Twins, his marriage to one of Lord Walder’s daughters, Catelyn’s objection that Robb left those men to keep Walder Frey faithful. Episode 17 orders it.',
     },
+    '22:179': {
+      source: EPISODE_22,
+      note: 'Show: the Roose page: Harrenhal found abandoned, Roose assuring Rickard Karstark that the dead will be avenged (GOT301); the Riverlands synopsis: the two ravens, Hoster Tully’s death, the letter from his bastard son on the ironborn torching Winterfell, no sighting of Bran or Rickon, and Roose left to hold Harrenhal while Robb rides for Riverrun (GOT302). Hoster, Edmure and Riverrun open on screen at 23 and Ramsay at 30, so they stay unnamed. Catelyn IV (site 179), the chapter of the same news, orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the Harrenhal synopsis and the Roose page: Locke presenting the captives, the hand around Jaime’s neck, Roose angered and ordering it disposed of, the Blackwater told slowly and calmly as if Cersei were dead, Cersei alive and Tywin repulsing Stannis, Jaime collapsing, and Qyburn called (GOT305). Jaime IV (site 175), which the episode adapts, orders it.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Harrenhal synopsis and the Roose page: the dinner negotiation, murdering both and disposing of the bodies as the safest course, Roose unperturbed by Tywin as an enemy with the war keeping him occupied, Jaime released on condition he tell Tywin Bolton had no part in the hand, and Brienne kept to be charged with treason (GOT306). Jaime V (site 181), which the episode adapts, orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: the Harrenhal synopsis and the Roose and Qyburn pages: Roose about to depart for the Twins under Robb’s orders, the escort under one of his captains, the regards for Tywin and Jaime’s for Robb, his theory about Qyburn’s chain, and Locke left in charge, with Brienne in his custody (GOT307). Steelshanks, the books’ record alone, stays “one of Roose’s captains”. Jaime VI (site 188), which the episode adapts, orders it.',
+    },
+    '29:195': {
+      source: EPISODE_29,
+      note: 'Show: the Twins synopsis and the Roose page: seated beside Catelyn, Walder’s toast and “The Rains of Castamere”, the arm and the mail beneath his sleeve, the grin, the slap and the warning, Roose fleeing to safety as the Freys attack, the halt to the slaughter, Robb standing, “The Lannisters send their regards” and the stab to the heart (GOT309). His affiliation step is at 29/195. Catelyn VII (site 195), which the episode adapts, orders it; the books name no killer there (owner, 2026-11-28), so Roose has no book story at 195.',
+    },
+    '30:197': {
+      source: EPISODE_30,
+      note: 'Show: the Twins synopsis and the Roose page: the massacre in the camp watched from a tower, the gloating with Walder the next morning, Warden of the North, the Blackfish’s escape, Robb never once listening to his advice, Winterfell’s ruin, Ramsay Snow offering mercy to the ironborn for Theon, and “his own way of doing things” (GOT310). His Warden step is at 30/197. Tyrion VI (site 197), where the books tell the title, orders it.',
+    },
+    '25:chapter': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: Hoat presenting the Kingslayer to Roose Bolton, the fever and the hacked-off hand, Roose disgusted, Qyburn to cleanse the stump and bandage it, and Brienne’s wounds. Episode 25, which adapts the arrival, orders it.',
+    },
+    '26:chapter': {
+      source: HAR_181,
+      note: 'Books only: Jaime V (site 181), cached synopsis: Walda Frey wed for her weight in silver, Arya lost for a time and found, to be returned safely to the north, Harrenhal given to Vargo, a stranger to the Seven Kingdoms, because the prize was poisoned, the hand cut off for the Karstark bargain, Lord Karstark beheaded by Robb, the fear that Tywin will blame Bolton, Jaime’s word absolving him, and Brienne kept for Vargo. Walda is Lord Walder’s granddaughter (owner, 2026-11-28) and has no record. Episode 26, which adapts the talk, orders it.',
+    },
+    '27:chapter': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: Harrenhal left to Vargo Hoat, the march for the Twins, Steelshanks Walton and two hundred Dreadfort men, the warm regards for Tywin and “So long as you give mine to Robb Stark”, the return for Brienne, and the escort outnumbering the Mummers two to one. Qyburn monitoring Jaime’s wounds is A Wiki of Ice and Fire’s Qyburn page (cached). Episode 27, which adapts the chapter, orders it.',
+    },
   },
   'galbart-glover': {
     '8:episode': {
@@ -4824,6 +5766,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '10:72': {
       source: `${SHOW}Galbart_Glover`,
       note: 'Both media: at the debate after Renly’s claim, Robb holding that Renly is the younger brother, and Galbart joining the proclamation (GOT110; Catelyn XI, where he sits at the council).',
+    },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Jason Mallister’s news, Maege and Galbart sent through the Neck on Mallister longships to Howland Reed, Galbart’s warning and Robb’s answer that his father knew Howland Reed’s worth. The Ice and Fire Wiki’s Galbart Glover page: Robett taken near Duskendale, the exchange, and Galbart commanding the scouts and outriders. Robett opens on screen at 57, so he is Galbart’s brother. Episode 27 adapts the chapter.',
     },
   },
   'robett-glover': {
@@ -4841,11 +5787,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Maege_Mormont`,
       note: 'Both media: with the host and among the lords who proclaim Robb (GOT110; Catelyn XI on A Wiki of Ice and Fire, chapter 71 there, where she prays with Robb and sits at the council).',
     },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Maege happy to see Catelyn; Catelyn V (site 189): Jason Mallister’s news of Balon, Maege and Galbart sent through the marshes of the Neck on Mallister longships to Howland Reed, the crannogmen to guide a small force to Moat Cailin from the north. The Ice and Fire Wiki’s Dacey Mormont page has Dacey on the march. Moat Cailin opens on screen at 38, so it is unnamed. Episode 27 adapts the chapter.',
+    },
   },
   'dacey-mormont': {
     '9:64': {
       source: `${SHOW}Maege_Mormont`,
       note: 'Books only: Maege’s eldest daughter and heir, in Robb’s personal guard (In the books section; relationship pin at 9/64). Jaime’s charge and capture are Catelyn X on A Wiki of Ice and Fire; her place in the guard there is unverified on the chapter text.',
+    },
+    '29:195': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Edwyn pushing Dacey away, Benfrey smashed with a flagon, the run for the door and Ryman’s axe in her stomach. The Ice and Fire Wiki’s Dacey Mormont page: on the march she tells Catelyn of the Mormont keep (Catelyn V), and she dances with the king. Episode 29 adapts the chapter, her death step.',
     },
   },
   'wendel-manderly': {
@@ -4856,6 +5810,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:56': {
       source: `${AWOIAF}A_Game_of_Thrones-Chapter_55`,
       note: 'Books only, Catelyn VIII: Lord Wyman, too fat to sit a horse, keeps White Harbor and sends Ser Wylis and Ser Wendel with fifteen hundred men, riding with Catelyn and Brynden to Moat Cailin.',
+    },
+    '29:195': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: Ser Wendel felled by a quarrel through the mouth. The Ice and Fire Wiki’s Wendel Manderly page: his offer to marry a Frey girl as part of the amends, and his command of the baggage train to the Twins; their chapters were not checked. Episode 29 adapts the chapter, his death step.',
     },
   },
   'kovarro': {
@@ -5016,6 +5974,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}45`,
       note: 'Catelyn V (site 113) has his men hanged; Catelyn VI (site 119) has the wine sent, the drunken prisoner of little use, Sansa alone at court looking drawn, Catelyn wondering whether Arya is hidden or dead. Episode 17 orders it.',
     },
+    '22:165': {
+      source: HAR_165,
+      note: 'Books only: Jaime I (site 145): the head shaved and the names Cleos suggests for the hanged women; Jaime II (site 155): the Inn of the Kneeling Man and the skiff left there; Jaime III (site 165): deserted Maidenpool, the archers, Cleos struck, thrown, his foot stuck in the stirrup, dragged with his head bouncing on the ground, and found dead (cached synopses). The envoy is A Wiki of Ice and Fire’s Brienne of Tarth page (cached). His death step is at 22/165. Episode 22 orders it.',
+    },
   },
   'talisa-maegyr': {
     '16:100': {
@@ -5029,6 +5991,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:141': {
       source: `${SHOW}Talisa_Stark`,
       note: 'Talisa Stark page: Robb telling Catelyn of his love, the secret marriage before a septon, their lives pledged (GOT210).',
+    },
+    '21:175': {
+      source: `${SHOW}Talisa_Stark`,
+      note: 'Talisa Stark page (GOT301): at the abandoned Harrenhal she questions Robb’s harsh treatment of his mother and nurses Qyburn back to health. The episode synopsis has the prisoners slain and Qyburn the one survivor, a maester. Chapter 175, Qyburn’s book gate, orders it.',
+    },
+    '23:164': {
+      source: EPISODE_23,
+      note: 'At Riverrun, after the funeral: Talisa bandages Willem and Martyn, boys of 14 and 15; the question whether Robb turns into a wolf and eats his enemies, the answer about children and the full moon, the guard asked about the moon, and the reassurance. Catelyn III (164), Willem’s book gate, orders it.',
+    },
+    '25:164': {
+      source: EPISODE_25,
+      note: 'At Riverrun: Catelyn and Talisa warn Robb about the Karstarks; the execution; Robb admitting that Talisa was right; over the war map she suggests taking the fight to the Lannisters, then going back to the North against the Greyjoys; Robb’s reasons against both, and Casterly Rock, for which he needs House Frey. Catelyn III (164) orders it.',
+    },
+    '27:189': {
+      source: `${SHOW}Talisa_Stark`,
+      note: 'Talisa Stark page (GOT307): Brynden apologises for his language and she is used to it from wounded soldiers; after lovemaking she writes to her mother in Valyrian, teases Robb about the language, asks him to Volantis to meet her mother and her grandchild; the embrace. Catelyn V (189) orders it.',
+    },
+    '29:195': {
+      source: `${SHOW}Talisa_Stark`,
+      note: 'Talisa Stark page (GOT309): Walder inspects her and says Robb broke his pact for her body, then that he would have broken fifty vows; the bedding as proof of consummation, the unborn child proof enough, the name Eddard; the doors closed. The episode synopsis has Lothar stabbing her in the stomach and Robb holding her as she dies. Lothar opens on screen at 60, so he is one of Walder’s sons. Catelyn VII (195), her death step, orders it.',
     },
   },
   'amory-lorch': {
@@ -5102,6 +6084,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}64`,
       note: 'Arya X (site 138): the staked heads of servants, Harrenhal to go to Vargo when Roose goes north, Arya to serve “the goat”, the lie to Gendry about the feet. Episode 18 orders it.',
     },
+    '22:165': {
+      source: HAR_165,
+      note: 'Books only: Jaime III (site 165), cached synopsis: the Brave Companions, Urswyck on Vargo named Lord of Harrenhal (the synopsis does not say by whom), Timeon on the change from the Lannisters to the Starks, the small sept sacked, the ransom from Lord Tywin and Vargo’s message for Jaime’s father. His Lord of Harrenhal step is at 22/165. The arakh falls as the chapter ends, so the hand waits for his next story. Episode 22 orders it.',
+    },
+    '26:181': {
+      source: HAR_181,
+      note: 'Books only: Jaime IV (site 175): Zollo’s stroke, “sapphires” for the Goat to hear and Hoat presenting the Kingslayer to Roose; Jaime V (site 181): the hand sent to Tywin as a grisly token, the plan to return Jaime to Rickard Karstark for his daughter’s hand, safe in Karhold, Karstark beheaded by Robb, the poisoned prize, and Brienne left so as not to deprive Lord Vargo of both his prizes (cached synopses). That he stops the rape for the ransom is the Ice and Fire Wiki’s Vargo Hoat page. Episode 26, which adapts the talk with Roose, orders it.',
+    },
+    '27:188': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: Roose gone for the Twins, the three hundred dragons and the sapphires, the bandage where Brienne bit off his ear, the pit and the tourney sword, Vargo refusing to pull her up, the quarrels, the Mummers outnumbered two to one, the plea to say he had been merciful and the promised ransom. That he throws her in after the bite is the Ice and Fire Wiki’s Vargo Hoat page. Episode 27, which adapts the chapter, orders it.',
+    },
   },
   // Stannis, Renly and the stormlands (#1485).
   'stannis-baratheon': {
@@ -5157,6 +6151,30 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ST_136,
       note: `Sansa VII (site 136): at dawn Dontos tells Sansa the battle is over and the city saved by Tywin and the Tyrells, the vanguard said to be led by Renly’s ghost. Tyrion XIII (${ST_133}) has half of Stannis’s fleet ablaze; Tyrion XIV (${ST_135}) has the sortie against his men at the King’s Gate and a great battle with Stannis’s men on the south shore. Episode 19 adapts them.`,
     },
+    '21:154': {
+      source: EPISODE_21,
+      note: 'Show: the Dragonstone synopsis: the shattered forces, Davos finding Stannis despondent and alone with Melisandre in the chamber of the Painted Table, the accusation of human sacrifice, her answer that Davos kept her from the battle and the blame for the burned men and his son, the knife, the guards and the dungeon; the Stannis Baratheon page: no one but Melisandre allowed to see him (GOT301). Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '23:169': {
+      source: EPISODE_23,
+      note: 'Show: the Dragonstone synopsis: Melisandre about to leave by boat, his fear that his enemies laugh at him, the Prince That Was Promised, something vital for his cause, Joffrey and Robb wanted dead, another son like the shadow refused because it would drain his life’s fire and could kill him, a king’s blood, others with his blood in their veins (GOT303); the Stannis Baratheon page adds that Renly laughed at him. Davos III (site 169), which the episode adapts, orders it.',
+    },
+    '25:169': {
+      source: EPISODE_25,
+      note: 'Show: the Dragonstone synopsis: the first visit to Selyse since the battle, the prayer over the fire, the confession cut short because Melisandre told her, no sin in the Lord of Light’s service, the three stillborn sons in jars, “nothing” and his answer, the distraction, Shireen told of the lost battle and of Davos the traitor in the dungeon, to be put out of her mind (GOT305). Davos III (site 169), Davos in the dungeon, is the episode’s Dragonstone chapter before the reading lessons, so it orders the story.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Dragonstone synopsis: Melisandre back with Gendry, the boy fed, bathed and clothed, the lamb and the knife, the visit to Davos’s cell and the sacrifice told, the boy who never did him wrong, the darkness and the great battle in the snow, the promise and the release, Gendry tied to the bed with leeches, and the three usurpers named as they burn (GOT308). Davos’s release is his status step at 28/180; Davos IV (site 180), the leeches, orders it.',
+    },
+    '30:207': {
+      source: EPISODE_30,
+      note: 'Show: the Dragonstone synopsis and the Stannis Baratheon page: Robb killed at the Twins and Melisandre making it seem the leeches did it, the sacrifice agreed over Davos’s protests, Gendry freed, the death sentence, the letter from the Night’s Watch, the duty and the men to rally, Melisandre burning it and agreeing that the true war is in the North, and the laugh at the Lord of Light’s humor (GOT310). Davos VI (site 207), the latest chapter the episode adapts, orders it; the show tells it alone in the stage.',
+    },
+    '28:chapter': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: Axell bringing Davos before the king, Alester to die for treason, Axell made to explain the Claw Isle plan, the folly, the angry Axell dismissed, Davos raised to lord, admiral of the narrow sea and Hand, Melisandre on the great battle, the cold and the endless night, the vision of men in black on a snowy hill, Edric to be burned for a king’s blood, the refusal and the three leeches named for Joffrey, Balon and Robb. Episode 28, Axell’s, Alester’s and Edric’s show gate, orders it.',
+    },
   },
   'melisandre': {
     '11:episode': {
@@ -5190,6 +6208,38 @@ export const GAME_OF_THRONES_SOURCES = {
     '14:chapter': {
       source: ST_116,
       note: 'Davos II (site 116): she shares Stannis’s pavilion and alone soothes his nightmares; Davos rows her beneath Storm’s End, asks if she is good or evil, “A champion of light and life”, calls her a liar for Cressen and Renly; Cressen poisoned himself, the walls warded against shadows from outside; she disrobes, pregnant, and births a shadow through a portcullis. Episode 14 adapts the chapter.',
+    },
+    '21:154': {
+      source: EPISODE_21,
+      note: 'Show: the Dragonstone synopsis and the Melisandre page: the burnings of those who speak against her, Stannis seeing no one but her, Davos finding them in the chamber of the Painted Table, the human sacrifices condemned, her answer that he urged Stannis to keep her from the battle and the implied blame for the dead and his son, the knife, the guards and the dungeon (GOT301). Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Dragonstone synopsis: the departure by boat, Stannis wanting her to stay, the Prince That Was Promised, something vital for his cause, another son like the shadow that killed Renly refused because it drains a man’s life force and could kill him, a king’s blood, not Stannis himself but others with his blood (GOT303). Davos III (site 169), which the episode adapts, orders it.',
+    },
+    '26:180': {
+      source: EPISODE_26,
+      note: 'Show: the Riverlands synopsis and the Melisandre page: Stannis’s men, High Valyrian, Thoros’s failed mission to convert Robert, the six deaths of Beric and her shock that Thoros should have such power, Beric on darkness beyond, someone the Lord of Light needs, two heavy sacks of gold for Gendry, Arya calling her a witch, the eyes she will shut forever and “we will meet again” (GOT306). The hideout stays unnamed: the hollow hill is the books’ record. Davos IV (site 180), which the episode adapts, orders it.',
+    },
+    '27:180': {
+      source: EPISODE_27,
+      note: 'Show: the Blackwater Bay synopsis and the Melisandre page: the wrecks of Stannis’s fleet and the battle she might have turned, born into slavery, surprised that Gendry does not know his father, and past the Red Keep the reveal that he is Robert’s bastard, the reason the City Watch hunted him (GOT307). Davos IV (site 180), which the episode adapts, orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Dragonstone synopsis: Gendry brought to Dragonstone, fed, bathed and clothed, the lamb and the knife, the lavish chamber and the seduction, tied to the bed with leeches, the demonstration Davos wanted of the power in king’s blood, the brazier, and Stannis naming Robb Stark, Balon Greyjoy and Joffrey (GOT308). Davos IV (site 180), which the episode adapts, orders it.',
+    },
+    '30:207': {
+      source: EPISODE_30,
+      note: 'Show: the Stannis Baratheon and Melisandre pages and the Dragonstone synopsis: Robb’s death twisted into the leeches’ work, the sacrifice prepared, Davos freeing Gendry, the death sentence, the Night’s Watch letter burned, the War of the Five Kings immaterial, the true war in the North and death marching on the Wall, and Davos not to be killed for his part to come (GOT310). Davos VI (site 207), the latest chapter the episode adapts, orders it; the show tells it alone in the stage.',
+    },
+    '23:chapter': {
+      source: DRAG_169,
+      note: 'Books only: Davos III (site 169), cached synopsis: the visit to Davos’s cell, keeping darkness at bay, Stannis too weak for another shadow, R’hllor and the Great Other whose name may not be spoken, fire and ice, the flames showing that he meant to murder her and his admission over his sons, Azor Ahai reborn amidst smoke and salt to wake dragons out of stone, and that he will serve R’hllor again. Episode 23 adapts the chapter.',
+    },
+    '28:chapter': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: after Davos is named Hand, Stannis speaks of battle and Melisandre, who has entered the room, answers, the great battle, the cold and the night that never ends, Westeros to unite under Stannis against the one whose name must not be spoken, the three leeches fat with Edric’s blood, this way both will and will not work, the better way a king’s blood in the flames to wake the stone dragon, one life for thousands, the refusal, and Joffrey, Balon and Robb named as the leeches burn. Episode 28, Edric’s show gate, orders it.',
     },
   },
   'davos-seaworth': {
@@ -5233,6 +6283,38 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ST_132,
       note: `Davos III (site 132): the Black Betha in the second line on the right, his doubts about Imry’s headlong attack, the chain seen but not raised, the fleets fighting in the river, the wildfire barge rammed, Davos overboard and the chain raised as the wrecks drift. Matthos killed on the Black Betha: ${ST_MATTHOS}, citing this chapter. Episode 19 adapts it.`,
     },
+    '21:154': {
+      source: EPISODE_21,
+      note: 'Show: the synopsis: rescued from the sea by Salladhor, Matthos’s death, Melisandre burning those who speak against her, Salladhor convinced to take him to Dragonstone, Stannis despondent and alone with her at the Painted Table, the condemnation, her answer and the blame for his son, the knife, the guards and the dungeon; the Davos Seaworth page has him dragged out protesting that she will lead them to ruin (GOT301). His imprisoned step is at 21/154. Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '25:198': {
+      source: EPISODE_25,
+      note: 'Show: the Dragonstone synopsis: Shireen sneaking down while the fat guard who drinks and sleeps is on duty, traitor because he disobeyed her father, still her friend, the book about Aegon the Conqueror and his dragons, he cannot read, she will teach him when that guard is on duty, lock them in cells, the quiet laugh, and the reading begun (GOT305). Davos V (site 198), where he is taught to read, is the chapter the episode adapts for it (its “In the books” list), so it orders the story.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Dragonstone synopsis and the Davos Seaworth page: his literacy improved, Stannis in his cell telling him of Gendry’s sacrifice, the boy who never did him wrong, Davos seeing that part of Stannis knows it is wrong, the great battle in the snow and the shadow he saw, the promise not to act against Melisandre and the release, then the leeches on Gendry as a demonstration and the three names (GOT308). His alive step is at 28/180; Davos IV (site 180) orders it.',
+    },
+    '30:207': {
+      source: EPISODE_30,
+      note: 'Show: the Dragonstone synopsis and the Davos Seaworth page: reading Stannis’s correspondence instead of more Aegon tales with Shireen, the letter from Maester Aemon of the Night’s Watch, Robb killed at the Twins, the horns, the argument, Gendry freed with a rowboat and directions to King’s Landing, the death sentence, the letter: Jeor Mormont dead and Samwell Tarly having seen the White Walkers’ army, the king’s duty and the troops to rally, Melisandre burning it and agreeing, and Stannis laughing (GOT310). Davos VI (site 207), the latest chapter the episode adapts, orders it; the show tells it alone in the stage.',
+    },
+    '21:149': {
+      source: DRAG_149,
+      note: 'Books only: Davos I (site 149), cached synopsis: washed up among the spears of the merling king, rainwater and tiny crabs, the chain and the wildfire, four sons lost, the missing finger bones, the prayer to the Mother blaming Melisandre and then himself, the striped hull of a Lysene ship of Salladhor’s, the rowboat and the question of which king he serves. His alive step is at 21/149, books only; episode 21 adapts the chapter.',
+    },
+    '25:154': {
+      source: DRAG_154,
+      note: 'Books only: Davos II (site 154), cached synopsis: Shayala’s Dance, the captain’s news of the defeat and the dirk meant for Melisandre, Salladhor in the harbor, Dale and Allard dead and Devan alive, the ship refused, the warning that Selyse and Melisandre burned Lord Guncer Sunglass and Ser Hubard Rambton’s sons as traitors, Shireen and the boy who resembles Robert playing with Patchface, the fingers remark, and the arrest by Axell and queen’s men for plotting to kill Melisandre. Axell and Edric open only at 180, so they are described. Episode 21 adapts the chapter; 25, Shireen’s show gate, orders it, because the story names her.',
+    },
+    '25:169': {
+      source: DRAG_169,
+      note: 'Books only: Davos III (site 169), cached synopsis: the cough and fever and Maester Pylos, Melisandre’s visit, the flames that showed he meant to kill her and his admission over his sons, R’hllor and the Great Other, Azor Ahai, his service to come, then Axell throwing his brother Alester, the Hand, into the cell, the letter to Tywin, Shireen offered to Tommen, and Davos’s answer that Stannis would rather die a king and would never wed his daughter to a child of incest. Axell and Alester open at 180, so they are described. Episode 25, which adapts the chapter and is Shireen’s show gate, orders it.',
+    },
+    '28:chapter': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: Axell taking the torch and leaving Alester in the dark, the threat in private over the Handship, Alester to die for treason, the Claw Isle plan and the folly, Axell dismissed, Davos made lord, admiral of the narrow sea and Hand, Melisandre on the great battle, Edric to be burned and the leeches instead. His Hand role and alive step are at 28/180; episode 28 orders it.',
+    },
   },
   'cressen': {
     '11:episode': {
@@ -5271,6 +6353,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ST_84,
       note: 'Davos I (site 84): the burning skipped as common in Lys, Tyrion in charge and Janos Slynt driven out, too few gold cloaks, gold not words and a swift strike, Renly gone from Highgarden with his army and new queen, the burnt sword not the true Lightbringer, and thirty thousand dragons more due. Episode 12, his show gate, orders it.',
     },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the synopsis and the Salladhor Saan page: Davos rescued from the sea, Salladhor having abandoned Stannis’s cause after the battle (worded as wanting no more part in his war, since his affiliation stays with the fleet), the hospitality, the attempt to dissuade him from killing Melisandre, who burns those who speak against her and calls them servants of darkness, two criminals best kept away, and the agreement to stay only long enough to see Davos ashore (GOT301). Davos II (site 154), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '21:chapter': {
+      source: DRAG_154,
+      note: 'Books only: Davos II (site 154), cached synopsis: Davos brought aboard Bountiful Harvest, a cog taken from Illyrio Mopatis, Salladhor happy he lives, named Lord of Blackwater Bay by Alester (the king’s new Hand, unnamed before 180), the offer of a ship refused, Stannis still owing him and seeing no one but Melisandre, the warning against killing her with Guncer Sunglass and Hubard Rambton’s sons burned as traitors, and Davos leaving. Episode 21 adapts the chapter.',
+    },
   },
   'selyse-baratheon': {
     '25:74': {
@@ -5281,11 +6371,23 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ST_84,
       note: 'Davos I (site 84): the sept wrecked by the queen’s men, the statues burning before the gates, Selyse echoing the prayer, the queen and her men chanting praises, Stannis impatiently escorting her inside, and Davos refusing to court her favor through the new god. Episode 25, her show gate, orders it.',
     },
+    '25:169': {
+      source: EPISODE_25,
+      note: 'Show: the Dragonstone synopsis and the Selyse Baratheon page: praying over a fire to the Lord of Light, the first visit since the battle, not to despair and he will be victorious, the confession cut short, Melisandre told her, no act in the Lord of Light’s service a sin, wept for joy at the son she never could give, the three stillborn sons in jars, given him nothing, Shireen a distraction, and not her place to question her king (GOT305). Davos III (site 169) orders it, as Stannis’s story at 25.',
+    },
   },
   'shireen-baratheon': {
     '25:74': {
       source: ST_74,
       note: 'Prologue (site 74): almost ten, scarred by greyscale, a princess now her father is king, the white raven from the Citadel with Patchface, dreams of dragons, the red woman’s dragon’s breath, the talking raven, the shadow song that frightens her, and Cressen’s proposal to send her to the Eyrie. Episode 25, her show gate, orders it.',
+    },
+    '25:198': {
+      source: EPISODE_25,
+      note: 'Show: the Dragonstone synopsis and the Shireen Baratheon page: drawing and singing in her room, Selyse dissuading Stannis, the lost battle, the Onion Knight who made her a toy ship, a traitor in the dungeon to be put out of her mind, the night visit while the drunk guard sleeps, the book about Aegon the Conqueror, friend still, and the reading lessons begun (GOT305). The song stays unnamed. Davos V (site 198), the reading lessons, orders it.',
+    },
+    '25:154': {
+      source: DRAG_154,
+      note: 'Books only: Davos II (site 154), cached synopsis: Shireen and Edric playing monsters and maidens with Patchface in Aegon’s Garden while Davos waits, the boy resembling Robert, his remark that his uncle Stannis should never have chopped off Davos’s fingers, and Axell arriving with queen’s men before he can say more. Edric and Axell open only at 180, so they are described. Episode 25, her show gate, orders it.',
     },
   },
   'brienne-of-tarth': {
@@ -5336,6 +6438,58 @@ export const GAME_OF_THRONES_SOURCES = {
     '17:chapter': {
       source: ST_129,
       note: 'Catelyn VII (site 129): Riverrun celebrating, Catelyn alone with Brienne, the message of her sons’ deaths at Theon’s hands, the wine sent to Jaime, Brienne left outside the cell at midnight, and Catelyn calling for her sword when Jaime mocks Eddard. Episode 17 adapts the chapter.',
+    },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'Show: the Riverlands synopsis and the Brienne page: Renly served and loved, the angry denial of supporting Stannis, the “filthy lies” about Renly and Loras, the leash and watching him urinate, the farmer she will not kill, the bridge, the spare sword, the kicks and punches, Jaime slumping in exhaustion, and Locke’s Bolton riders (GOT302). Her captivity step is at 22/165. Jaime III (site 165), which the episode adapts, orders it.',
+    },
+    '23:165': {
+      source: EPISODE_23,
+      note: 'Show: the Riverlands synopsis and the Brienne page: tied back to back, the warning, fighting even if they kill her, dragged off kicking and screaming, Lord Selwyn’s sole heir, the Sapphire Isle and her weight in sapphires, Locke calling his men back, the tree, and Jaime’s hand that night (GOT303). Jaime III (site 165), which the episode adapts, orders it.',
+    },
+    '24:175': {
+      source: EPISODE_24,
+      note: 'Show: the Riverlands synopsis and the Brienne page: the prisoners led toward Harrenhal, Jaime’s fever, the refusal to eat, “he was that hand”, revenge, the first time something is taken from him, the eating, and the question why he helped her, left unanswered (GOT304). Jaime IV (site 175), which the episode adapts, orders it.',
+    },
+    '25:181': {
+      source: EPISODE_25,
+      note: 'Show: the Harrenhal synopsis and the Brienne page: Locke presenting them to Roose, the bathhouse, Jaime afraid of passing out and drowning, the jibe about Renly, Brienne standing up, the apology and the truce, the wildfire and the Mad King, the shocked question, the faint, the call for help for the “Kingslayer” and “My name is Jaime” (GOT305). Jaime V (site 181), the bath the episode adapts, orders it.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Harrenhal synopsis and the Jaime, Brienne and Roose pages: the supper, the meat she helps him cut, killing them both as the safest course, King’s Landing on condition he clear Bolton, and Brienne kept for abetting treason despite Jaime’s protests (GOT306). Jaime V (site 181), which the episode adapts, orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: the Harrenhal synopsis and the Brienne page: the debt and the pledge, Locke refusing Lord Selwyn’s three hundred gold dragons over the sapphire mines, the bear pit, the wooden sword, the mocking song, the leap, Steelshanks’s crossbow, the two pulled out and Locke unable to stop them (GOT307). Her release step is at 27/188. Jaime VI (site 188), which the episode adapts, orders it.',
+    },
+    '30:206': {
+      source: EPISODE_30,
+      note: 'Show: the King’s Landing synopsis and the Jaime and Brienne pages: Jaime, Brienne and Qyburn arriving, Jaime apprehensive at being recognized, the worker with the cart and “Country Boy”, Brienne’s reassuring smile, and Jaime heading for Cersei in the Red Keep (GOT310). The oath to Catelyn is her sworn task since season 2. Jaime VII (site 206), the chapter the episode adapts for the arrival, orders it, as Jaime’s story of the episode.',
+    },
+    '21:145': {
+      source: HAR_145,
+      note: 'Books only: Jaime I (site 145), cached synopsis: the skiff on the Red Fork, the chains, the exchange for Sansa and Arya, the mutual contempt, the wenches hanged by the burned inn for servicing Lannister men, the galley sent to return the Kingslayer to Riverrun, Jaime’s distraction, the cliff and the boulder, and the oath she swore to Catelyn as her only motive. Ser Robin Ryger’s master, Edmure, opens on screen only at 23, so the galley is “from Riverrun”. No season-3 episode adapts the chapter; 21 orders it.',
+    },
+    '22:155': {
+      source: HAR_155,
+      note: 'Books only: Jaime II (site 155), cached synopsis: the boy with the crossbow and Brienne’s “they mean no harm”, the cook’s warnings about the outlaws, the three horses for a golden dragon each and the skiff, “robbed blind”, the night at the inn refused, the path south by east through the woods and Brienne heading south instead, the ambush Jaime suspects, the denial that she killed Renly, and the wake before dawn. No episode adapts the chapter; 22, the inn’s show order, orders it.',
+    },
+    '22:chapter': {
+      source: HAR_165,
+      note: 'Books only: Jaime III (site 165), cached synopsis: Cleos killed by the archers, Cleos’s sword, the long fight, Brienne stronger than Jaime, forced into a brook, the Brave Companions, four sellswords capturing her, the warning and the advice, the Sapphire Isle and the ransom. Episode 22, which adapts the capture, orders it.',
+    },
+    '25:175': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the infected wound, the Mummers come to rape her, taking her mind far away, her stubbornness, “sapphires” for the Goat to hear, her thanks, Hoat presenting the captives to Roose, Qyburn and Brienne’s wounds. Episode 25, which adapts the arrival at Harrenhal, orders it.',
+    },
+    '26:chapter': {
+      source: HAR_181,
+      note: 'Books only: Jaime V (site 181), cached synopsis: the bathhouse, Aerys’s wildfire, why no one else knows (the Kingsguard’s secrets, Eddard who would never have believed him), the call for Qyburn, Brienne’s question about Arya, “lost for a time” and found, and “unconscionable of me to deprive Lord Vargo of both his prizes”. The pink gown is A Wiki of Ice and Fire’s Brienne of Tarth page (cached), citing Chapter 37. Episode 26, which adapts the talk with Roose, orders it.',
+    },
+    '27:chapter': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: Lord Selwyn’s three hundred dragons and Vargo wanting more for the sapphires, the bear pit and the tourney sword, the bandage where she bit off his ear, Jaime’s return and leap, Walton’s men filling the bear with quarrels, and “he had dreamed of her”. That Vargo has her thrown in after the bite is the Ice and Fire Wiki’s Vargo Hoat page. Her release step is at 27/188. Episode 27, which adapts the chapter, orders it.',
     },
   },
   'margaery-tyrell': {
@@ -5528,6 +6682,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_THEON_II,
       note: 'Theon II (site 98): the feast of four hundred lords and captains, the solar with Victarion and Aeron, Theon’s suggestions refused, eight ships to harry the coast with Aeron, thirty ships and picked men for Asha against Deepwood Motte, Victarion’s thrust at Moat Cailin, and Winterfell holding a year while the rest falls. The Stony Shore is left unnamed (its book gate is 111) and Aeron unlinked (his show gate is 55).',
     },
+    '30:298': {
+      source: EPISODE_30,
+      note: 'On the Iron Islands: the letter from Lord Bolton’s bastard, the box carved with the kraken, the full moon, Balon’s indifference since Theon disobeyed and cannot further the line, Yara’s fastest ship and fifty men. The Balon Greyjoy page (GOT310) has him saddened and refusing the terms, and Yara openly defying him. The chapter is The Wayward Bride (298), which the episode adapts.',
+    },
+    '52:189': {
+      source: BRAN_189,
+      note: 'Catelyn V (site 189): the captain brought by Jason Mallister reports that Balon fell from a bridge at Pyke in the wind, that Euron returned to claim the throne and a lord was drowned; Robb knows Victarion and Asha will not stand for it. Episode 52 orders the story, as it orders Balon’s death step.',
+    },
   },
   'asha-greyjoy': {
     '12:98': {
@@ -5553,6 +6715,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:chapter': {
       source: WF_THEON_V,
       note: 'Theon V (site 130): Asha in the high seat with twenty men, the scolding for the heads on the gates, Dagmer’s defeat already known and the survivors led back to the Stony Shore, the castle to be razed and the princes taken to Pyke, the return to Deepwood Motte refused, and the castle held for the rest of his life.',
+    },
+    '30:298': {
+      source: EPISODE_30,
+      note: 'On the Iron Islands: Yara opens the box carved with the kraken, the letter from Lord Bolton’s bastard and its full moon, Balon’s refusal, and her plan to take her fastest ship and fifty best men to the Dreadfort. The Yara Greyjoy page (GOT310) has the fifty best killers of the isles. The chapter is The Wayward Bride (298).',
     },
   },
   'aeron-greyjoy': {
@@ -5603,6 +6769,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:140': {
       source: EPISODE_20,
       note: 'The Winterfell synopsis: the siege under Roose Bolton’s bastard son, twenty men, Theon rallying them, Dagmer knocking him out to deliver him to the Bolton army, Luwin stabbed with a spear and the bag over Theon’s head; the Dagmer page has his admiring the rhetoric (GOT210). Ramsay is left unnamed: his show gate is 30.',
+    },
+    '30:344': {
+      source: EPISODE_30,
+      note: 'On the Iron Islands: Ramsay’s letter tells of the twenty ironborn flayed alive at Winterfell after they surrendered on a promise of safe passage, and warns those left in the North. The Dagmer page (GOT310) puts Dagmer among them. Episode 20 has him knock Theon out. Chapter 344 only orders it, as it orders his death step.',
     },
   },
   'black-lorren': {
@@ -5660,6 +6830,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): the wolves sent on to make a trail while the others doubled back to the crypts, Meera taking Rickard Stark’s sword, Hodor shifting the stone, Winterfell in ashes, Luwin’s last advice, and Bran going north with Jojen, Meera, Hodor and Summer.',
     },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'In the North: Jojen unarmed in the camp, Osha with a sharpened spear, Meera surprising her with a knife at her throat, the introductions, House Reed loyal to the Starks and searching for the boys. The Bran Stark page (GOT302) has Osha distrustful.',
+    },
+    '30:200': {
+      source: EPISODE_30,
+      note: 'At the Wall: Meera tells the others the Nightfort is safe, Bran wakes them as something large climbs out of the well, Meera attacks and overpowers Sam, with Gilly; the passage, the dragonglass and the group beyond the Wall.',
+    },
+    '22:chapter': {
+      source: BRAN_153,
+      note: 'Bran I (site 153): Meera’s frogs and trout, Bran set to help, the fear of ironmen and Bolton men, Jojen’s call to go on to the Wall and the crow, Meera preferring to stay. Episode 22 adapts the chapter.',
+    },
+    '24:168': {
+      source: BRAN_168,
+      note: 'Bran II (site 168): Meera’s tale of the year of the false spring, naming no names: the crannogman, the three squires, the she-wolf, the pup’s armour refused, the Knight of the Laughing Tree, the sadder tale after; Bran never heard it. Episode 24 only orders it, as her relationship card does.',
+    },
   },
   'jojen-reed': {
     '22:95': {
@@ -5682,11 +6868,39 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_BRAN_VII,
       note: 'Bran VII (site 143): Jojen waking Bran from three days as Summer, the wolf eating while Bran does not, the hiding in the crypts, Bran’s vision of the burning, the ashes, and Bran going north with Jojen, Meera, Hodor and Summer.',
     },
+    '22:episode': {
+      source: EPISODE_22,
+      note: 'In the North: the boy in Bran’s dream, Summer sniffing his hand, Osha with a spear and Meera’s knife, the introductions, the warg and the Sight, and Jojen reaching into Bran’s dream.',
+    },
+    '26:168': {
+      source: EPISODE_26,
+      note: 'In the North: tension between Osha and Meera calmed by Bran, Jojen’s seizure in his sleep, Meera on the visions, and Jon on the wrong side of the Wall, surrounded by enemies. The chapter only orders it.',
+    },
+    '24:168': {
+      source: EPISODE_24,
+      note: 'Added after review. In the North: the shared dream, Jojen telling Bran to follow the three-eyed raven by climbing the tree, Bran terrified by the memory of his fall, the fall, and both waking in camp, disappointed (Bran Stark page, GOT304). The chapter only orders it.',
+    },
+    '29:184': {
+      source: EPISODE_29,
+      note: 'Added after review. In the Gift: Bran and Jojen discuss crossing the Wall in the mill, Hodor shouting at the thunder near the wildlings, Bran entering Summer at Jojen’s urging, and Osha ordering the Reeds to look after Bran. The Bran Stark page (GOT309) has Jojen telling Bran to silence Hodor. The chapter, Bran III, only orders it.',
+    },
+    '30:200': {
+      source: EPISODE_30,
+      note: 'At the Wall: the Rat Cook, Sam out of the well and overpowered by Meera. The Bran Stark page (GOT310) has Sam offering Castle Black and Jojen answering that they go beyond the Wall, as no force in the realm could withstand the White Walkers; the passage and the obsidian blades.',
+    },
+    '22:chapter': {
+      source: BRAN_153,
+      note: 'Bran I (site 153): the watchtower, Bran enjoying the wolf instead of practising, Jojen’s warning that he and Summer are different beings and about his body, the call to go on to the Wall, the crow beyond it, Jojen can teach no more, Meera wanting to stay. Episode 22 adapts the chapter.',
+    },
   },
   'ramsay-snow': {
     '30:140': {
       source: WF_THEON_VI,
       note: 'Theon VI (site 140): the Dreadfort men fighting Rodrik’s army, which took them for allies, the corpses of Rodrik, Cley Cerwyn and Leobald Tallhart, the gates opened, the helm off, Reek dead and the name Ramsay Snow, six hundred men from his father’s garrison, Kyra preferred to Palla, the punch, and the order to burn it all. Episode 30 is his show gate.',
+    },
+    '30:284': {
+      source: EPISODE_30,
+      note: 'At the Dreadfort: Ramsay Snow and the sausage, Theon begging for death, worth more alive, Reek and the beating. On the Iron Islands: the letter and the box, the full moon, the flaying threat and the twenty ironborn flayed at Winterfell. The Theon Greyjoy page (GOT310) names the torturer of the earlier episodes as Ramsay. The chapter is Reek I (284).',
     },
   },
   'big-walder-frey': {
@@ -5746,6 +6960,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WL_JON_V,
       note: 'Jon V (site 117): Qhorin’s report of wargs, mammoths and the power Mance seeks, his advice, and the three parties: Buckwell with four men to the Giant’s Stair, Smallwood to probe the Milkwater, Qhorin to the Skirling Pass. The river and the pass stay unnamed (the pass opens at 125).',
     },
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: Thoren’s party the only one of three back, Mance’s host down the Milkwater, mostly women and children with few warriors, Thoren for battle, Ottyn and Mallador for retreat, Mormont waiting for Jarman and Qhorin, and the march announced. Episode 21 orders it.',
+    },
+    '21:162': {
+      source: WALL_162,
+      note: 'Books only: A Wiki of Ice and Fire’s Thoren Smallwood page (cached), citing Chapter 18: the fire arrows, the reserve for the west wall called back to cut their way out, the dead snow bear, the longsword nearly taking its head, and the bear taking his. Samwell I (site 162), cached synopsis, has Sam recall the fight. His deceased step is at 162. Episode 21 orders it.',
+    },
   },
   'eddison-tollett': {
     '20:87': {
@@ -5759,6 +6981,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:142': {
       source: `${SHOW}Eddison_Tollett`,
       note: 'Eddison Tollett page (GOT210): the frozen feces, the snark about Gilly, Sam finding nothing interesting about Edd, the first and second blasts, the order to return to the Fist, the third blast and the scream to run, and Sam left behind (GOT210). Episode 20 is his show gate.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopses: in episode 22 Edd and Grenn, who abandoned Sam at the start of the attack, refuse to leave him (GOT302); in episode 24 they shovel pig muck, Rast warns them about Craster and the White Walkers, they will not discuss it, and in the mutiny Rast kills Mormont (GOT304). Samwell II (site 177), which episode 24 adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors, the hidden food, Craster attacking Clubfoot Karl, Dirk’s blade, Ollo stabbing Mormont, the wives raped, and the loyal men fleeing, Dolorous Edd and Grenn among them. Episode 24 orders it.',
     },
   },
   'jarman-buckwell': {
@@ -5784,6 +7014,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WL_JON_IV,
       note: 'Jon IV (site 108): the officers and the hot spiced wine, Buckwell on the Milkwater and Mance knowing their approach, Locke recommending the Giant’s Stair or the Skirling Pass, and Mormont staying on the Fist to strengthen its defences. The two passes stay unnamed: the Skirling Pass opens at 125.',
     },
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: Thoren back from the Milkwater and wanting battle, Ser Ottyn Wythers and Ser Mallador Locke in favour of retreating to the Wall, Mormont waiting for Jarman Buckwell and Qhorin, then the march at dawn announced and the oaths reaffirmed. Episode 21 orders it.',
+    },
   },
   'craster': {
     '11:chapter': {
@@ -5802,6 +7036,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Craster`,
       note: 'Craster page (GOT203): Jon brought back bound and bloodied, kicked, the men roused and told to get out, Jon blamed for meddling, Longclaw handed to the Lord Commander with the demand to make things right, and the departure at dawn (GOT203).',
     },
+    '23:177': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: the refusal until he sees the weapons stroked, the mockery, the godly man and the real gods who will spare him, the pigs fed better, eating Sam, and Gilly’s wailing (GOT303). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: the wounded to be killed or left, the bread made with sawdust and the larder, the drink, the winter stores for his women, Rast’s insult and the axe, everyone thrown out, the second insult, the lunge and the dagger through the jaw (GOT304). His deceased step is at 24. Karl Tanner has no record and is named on screen only past the stage, so the story calls him a brother. Samwell II (site 177) orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors, little food, a hidden larder, the crows wanted gone, the accusations, Craster attacking Clubfoot Karl, Dirk slitting his throat, and Mormont’s cry. His deceased step is at 177. Episode 24 orders it.',
+    },
   },
   'gilly': {
     '15:97': {
@@ -5811,6 +7057,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '15:108': {
       source: `${SHOW}Gilly`,
       note: 'Gilly page (GOT201–GOT203): the wine served, the rehearsed speech that they are protected by Craster, Ghost and the rabbit, Sam’s help and her plea, Jon’s refusal, and the thimble with the promise to return; the Grenn and Eddison Tollett pages have Sam saying Gilly would love the Fist (GOT205). Her show gate is 15, so earlier episodes are told here.',
+    },
+    '23:177': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: Craster annoyed by Gilly’s loud wailing, Sam in the birthing hut with a few other women, the boy, and the wordless realisation that Craster will sacrifice him (GOT303). Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:episode': {
+      source: EPISODE_24,
+      note: 'Show: the Beyond the Wall synopsis: Gilly frantic, not to say he so loudly, no point naming the baby, the thimble given back, only her son’s life mattering, the mutiny, Sam at her hut and Gilly leading into the woods she knows (GOT304). Her role step is at 24. Samwell II (site 177), which the episode adapts, orders it.',
+    },
+    '24:chapter': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: Gilly recently delivered of a son, the mutiny, and Gilly with two older wives asking Sam to take her away on horseback, somewhere warm. Dirk’s blade is the same synopsis. Episode 24 orders it.',
+    },
+    '28:episode': {
+      source: EPISODE_28,
+      note: 'Show: the Beyond the Wall synopsis: the cabin by the heart tree, the fire Gilly lights, no boys’ names, Randyll, the White Walker after her child, her refusal to give him up, and Sam’s dragonglass (GOT308). Samwell III (site 190), which the episode adapts, orders it.',
+    },
+    '28:chapter': {
+      source: WALL_190,
+      note: 'Books only: Samwell III (site 190), cached synopsis: the hut at Whitetree, Small Paul’s corpse, the horse killed, the wights round Gilly and her son, the ravens and the run south on foot. The story stops before the rider on the elk. Her role step is at 190. Episode 28 adapts the chapter.',
+    },
+    '30:192': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: the Nightfort and Bran’s party heading north, Aemon furious at Sam’s vows, softened at Craster’s wife, a refugee to be sheltered, and every raven flown (GOT310). Jon VI (site 192) orders it.',
     },
   },
   'qhorin-halfhand': {
@@ -5882,6 +7152,50 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Ygritte`,
       note: 'Ygritte page (GOT210): toying with Jon on the way to Mance, the fight, the band stunned but accepting Jon and freeing his hands; the Jon Snow page has the flat of Longclaw on his head and the crest over the encampment, and the episode synopsis Ygritte giving Jon back his sword (GOT210).',
     },
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: Jon led into the camp in his black clothes, the shouts of crow, the boys with ice and stones shooed away, the kneeling and the laughter, Mance in a corner, and Jon taken in to fight for the living (GOT301). Jon I (site 151), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Ygritte guarding Jon on the way, the Magnar taken for the king, Rattleshirt’s distrust, Ygritte explaining that Jon is a deserter who slew Qhorin, and Mance wishing to speak with him alone. Episode 21 adapts the chapter.',
+    },
+    '23:159': {
+      source: WALL_159,
+      note: 'Books only: Jon II (site 159), cached synopsis: Tormund’s band, Ygritte a beauty among the free folk, her flirting and sleeping near Jon, her tears at the song of the last of the giants, Jon’s fear that Mance may still kill him, her lie that they are lovers, the order to climb, and her telling him they will sleep together that night for the first time. Episode 23 adapts the chapter.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the Beyond the Wall synopsis: Longclaw stolen, the cave with the hot springs, the vow broken, Jon a maid, the boys she has had, red hair as kissed by fire, and her wish to stay in the cave instead of facing winter and war (GOT305). Jon III (site 170), which the episode adapts, orders it.',
+    },
+    '25:chapter': {
+      source: WALL_170,
+      note: 'Books only: Jon III (site 170), cached synopsis: the cave near Greyguard, Styr and Jarl questioning Jon about the patrols, the cavern under the Wall known to no one since Gendel and Gorne, and Ygritte asking Jon to hide there forever. Episode 25 adapts the chapter.',
+    },
+    '26:episode': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: her knowing Jon is still loyal to the Watch, loyalty to each other, her blow cracking the Wall, the ice and the wildlings killed, Orell cutting the rope, the hook, the view and the kiss (GOT306). Her role step is at 26. Jon IV (site 174), which the episode adapts, orders it.',
+    },
+    '26:chapter': {
+      source: WALL_174,
+      note: 'Books only: Jon IV (site 174), cached synopsis: the race between Jarl’s men and the Magnar’s, the climbers who fall, Jarl among them, the rope ladders, her tears and the Horn of Joramun never found. Her role step is at 174. Episode 26 adapts the chapter.',
+    },
+    '27:185': {
+      source: EPISODE_27,
+      note: 'Show: the In the North synopsis: the march to Castle Black, a jealous Orell telling her he would be a better man, Jon on six Kings-Beyond-the-Wall all repelled, Jon one of them now, and if they die, they die (GOT307). Jon V (site 185), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '29:episode': {
+      source: EPISODE_29,
+      note: 'Show: the In the Gift synopsis: the attack on the farmstead, Jon distracting her when she tries to shoot, the capture, Orell’s test, her arrow, Tormund restraining her, Orell killed and Jon riding off without her (GOT309). Jon V (site 185), which the episode adapts, orders it.',
+    },
+    '29:chapter': {
+      source: WALL_185,
+      note: 'Books only: Jon V (site 185), cached synopsis: the village by a lake, the old man, Styr’s order, Ygritte slitting his throat with her dagger, the direwolf on the Thenns, the old man’s horse, and the arrow in Jon’s calf he believes she shot. Episode 29 adapts the chapter.',
+    },
+    '30:192': {
+      source: EPISODE_30,
+      note: 'Show: the At the Wall synopsis: a furious Ygritte with an arrow nocked, Jon still loving her and loyal to the Watch, her feelings reciprocated, three arrows as he flees, and her tears (GOT310). Jon VI (site 192) orders it.',
+    },
   },
   'ebben': {
     '17:127': {
@@ -5903,6 +7217,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:142': {
       source: WL_JON_VIII,
       note: 'Jon VIII (site 142): fourteen hunters and eight dogs, the Lord of Bones their leader, Ygritte among them, Ebben’s head, the order to kill them, Jon yielding, the command to kill Qhorin, the wildlings accepting Jon despite Rattleshirt’s misgivings, the pyre and the charred bones. Ordered at episode 18, his show gate, though episode 20 tells the killing on screen: a new record’s first story opens at its gate episode (the FIRST test of thronesSeason2Chronicle.test.ts).',
+    },
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Rattleshirt’s band brings Jon to the Milkwater camp with Ygritte as guard, the outriders met on the way, Rattleshirt’s distrust, Ygritte’s explanation, and Mance asking to speak with Jon alone. Episode 21 adapts the chapter.',
+    },
+    '23:159': {
+      source: WALL_159,
+      note: 'Books only: Jon II (site 159), cached synopsis: Jon and Ygritte with Tormund’s band, Rattleshirt arriving as the song ends to bring Jon before Mance at the Fist, his continued distrust with Styr, and Ygritte’s lie that they are lovers. Episode 23 adapts the chapter.',
     },
   },
   'missandei': {
@@ -6046,6 +7368,414 @@ export const GAME_OF_THRONES_SOURCES = {
     '32:182': {
       source: KL_182,
       note: 'Tyrion V (site 182): A Wiki of Ice and Fire’s Ellaria Sand page (cached), citing Chapter 38: she accompanies Oberyn, who comes in Doran’s place; as a baseborn paramour her placement at the wedding worries Tyrion; Oberyn’s hint that they have never shared a beautiful blonde woman, “and Ellaria is curious”. Episode 32, her show gate, orders it.',
+    },
+  },
+  'jeyne-westerling': {
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: introduced with Sybell, Rolph, Raynald, Eleyna and Rollam, and called his lady wife; the Crag wound and the nursing, the night of the news about Bran and Rickon, the marriage the next morning out of honour; the family escaping the Lannisters’ revenge; Grey Wind kept away because Jeyne fears him. Episode 23, her ordering episode, orders it.',
+    },
+    '25:164': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: after the execution and Catelyn’s evening with her dying father, Jeyne comes that night for advice on comforting Robb; her mother’s posset to make her fertile; twins if the gods answer her prayers. Episode 25 adapts the chapter.',
+    },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Robb left Jeyne at Riverrun, only Raynald travels with them, Rolph sent to the Golden Tooth with a captive, and Robb’s plan to name Jon heir should he and Jeyne not have a child. Episode 27 adapts the chapter.',
+    },
+  },
+  'rolph-spicer': {
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: Rolph with his sister Sybell and her children, the Westerlings fleeing the Lannisters’ revenge, Grey Wind kept away because Jeyne fears him and growling whenever Rolph is near, Catelyn convincing Robb to send him off on some errand. Episode 23 orders it.',
+    },
+    '27:189': {
+      source: RIV_189,
+      note: 'Books only: Catelyn V (site 189), cached synopsis: Robb sent Rolph to deliver Martyn Lannister to the Golden Tooth in an exchange, with Robett Glover put on a ship at Duskendale; Jeyne left at Riverrun, Raynald alone with the king. Martyn is the show’s record and Robett opens on screen at 57, so neither is named. Episode 27 adapts the chapter.',
+    },
+  },
+  'raynald-westerling': {
+    '23:158': {
+      source: RIV_158,
+      note: 'Books only: Catelyn II (site 158), cached synopsis: introduced with his mother Sybell, his uncle Rolph, Eleyna, Rollam and Jeyne; the family escaping the Lannisters’ revenge with Jeyne. Episode 23 orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Raynald bearing the banner beside Robb, Catelyn and Edmure; Ryman angry that Queen Jeyne is absent; Grey Wind refusing the gatehouse, Lothar’s offer, Raynald left with him. Catelyn V (189) has him the only Westerling on the march. Lothar opens on screen at 60, so he is one of Lord Walder’s sons. Episode 29 adapts the chapter, his role step.',
+    },
+  },
+  'willem-lannister': {
+    '23:164': {
+      source: EPISODE_23,
+      note: 'At Riverrun: Edmure’s captives Willem and Martyn, Robb’s answer that Tywin did not stop for his own son, Talisa bandaging the boys of 14 and 15, the wolf question. The Willem Lannister page (GOT303): captured by Edmure’s forces at the fords and kept as hostages, Willem looking on in silence while Martyn asks. Catelyn III (164), his book gate, orders it.',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'At Riverrun: Martyn and Willem, fifteen and fourteen, wake to the fighting; Karstark breaks in and a guard is killed; Willem asks if this is a rescue and is killed by the Karstark men; Martyn stabbed; the bodies laid before Robb, who says they were boys and that Jaime killed Karstark’s sons. Catelyn III (164), his death step, orders it.',
+    },
+    '25:chapter': {
+      source: RIV_164,
+      note: 'Books only: Catelyn III (site 164), cached synopsis: the bodies of Willem and Tion laid before Robb, Karstark’s vengeance after Catelyn released Jaime, two guards killed, the Greatjon bringing Karstark and four of his men as prisoners. The Ice and Fire Wiki’s Willem Lannister page: captured in the Whispering Wood with his cousin Jaime and held at Riverrun. Episode 25 adapts the chapter.',
+    },
+  },
+  'martyn-lannister': {
+    '23:164': {
+      source: EPISODE_23,
+      note: 'At Riverrun: Talisa bandages the squires, boys of 14 and 15; one asks if Robb turns into a wolf and eats his enemies; not children, except at the full moon; the guard and the reassurance. The Martyn Lannister page (GOT303): captured at the fords, Talisa tending his wounded hand, his question about Robb turning into a wolf at night. Catelyn III (164) orders it.',
+    },
+    '25:164': {
+      source: EPISODE_25,
+      note: 'At Riverrun: the brothers wake to the shouting; Karstark fights his way in; Willem killed by the Karstark men; Martyn begs that he is just a squire and did nothing; Karstark stabs him in the belly with a dagger; the bodies before Robb, the men hanged and Karstark beheaded. Catelyn III (164), his death step, orders it.',
+    },
+  },
+  'lothar-frey': {
+    '60:179': {
+      source: RIV_179,
+      note: 'Books only: Catelyn IV (site 179), cached synopsis: Lame Lothar and Walder Rivers at Riverrun, Lothar among the seven at the funeral boat as a gesture to House Frey, his news at dinner of Winterfell burned, Rodrik killed and the Bastard of Bolton rescuing the survivors, and his father’s terms. Episode 60, his show gate, orders it.',
+    },
+    '60:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Grey Wind refuses the gatehouse and howls; Lame Lothar says he must fear the water and offers the master of hounds; Robb leaves Raynald with him; Lord Walder’s veiled insults, the apology, bread and salt. The Ice and Fire Wiki’s Lothar Frey page: polite towards Robb and Catelyn. Episode 60, his show gate, orders it.',
+    },
+  },
+  'walder-rivers': {
+    '60:179': {
+      source: RIV_WALDER_RIVERS,
+      note: 'Books only: A Wiki of Ice and Fire’s Walder Rivers page (cached), citing Catelyn IV (site 179): he commands Lothar’s forty-strong escort, is quiet and curt at supper, tells Edmure he must accept her now or the offer is withdrawn, and Catelyn sees a harsh sour man intent on meat and mead. Catelyn IV, cached, has Robb dismissing Lothar and Bastard Walder. Episode 60, his show gate, orders it.',
+    },
+  },
+  'roslin-frey': {
+    '26:episode': {
+      source: `${SHOW}Roslin_Tully`,
+      note: 'Roslin Tully page (GOT306): the Frey envoys at Riverrun, Edmure to marry Roslin immediately, Walder having gone off long engagements; Edmure’s refusal and consent. The episode synopsis has the apology and Harrenhal among the demands, for the attack on Casterly Rock. The envoys open on screen at 60, so they are two of Walder’s sons. Catelyn IV (179), her book gate, orders it.',
+    },
+    '26:chapter': {
+      source: RIV_WALDER_RIVERS,
+      note: 'Books only: A Wiki of Ice and Fire’s Walder Rivers page (cached), citing Catelyn IV (site 179), quotes Lothar: Roslin is the youngest daughter by Lady Bethany Rosby, the sixth wife, with “a gentle nature and a gift for music”; Edmure asks to see her face first, and must accept now or lose the offer. Catelyn IV, cached, has the terms. Lothar opens on screen at 60, so he is her brother. Episode 26, her show gate, orders it.',
+    },
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: after Robb’s apology Roslin is brought out, by far the most beautiful of Walder’s get; Catelyn asks for food, bread and salt. Episode 29 adapts the chapter.',
+    },
+    '29:episode': {
+      source: `${SHOW}Roslin_Tully`,
+      note: 'Roslin Tully page (GOT309): unveiled at the wedding to Edmure’s shock and relief, her glance at Robb, getting along well with Edmure until the bedding, carried off to the bridal chamber. The Edmure Tully page (GOT309) has him eyeing the daughters; the episode synopsis the doors closing after the bedding. Catelyn VII (195), her role step, orders it.',
+    },
+    '29:chapter': {
+      source: RIV_195,
+      note: 'Books only: Catelyn VII (site 195), cached synopsis: the joyless wedding, the drums, Edmure doting on his soon to be wife, the Greatjon carrying the weeping Roslin to the bedding, and Catelyn understanding Roslin’s crying. Episode 29 adapts the chapter, her role step.',
+    },
+  },
+  'ryman-frey': {
+    '29:193': {
+      source: RIV_193,
+      note: 'Books only: Catelyn VI (site 193), cached synopsis: Ryman and three of his sons, Grey Wind’s leap throwing Petyr Pimple, Ryman angry at Jeyne’s absence, Catelyn’s apology, Black Walder’s warning, rooms at the Water Tower and the army across the bridge with the men of Lord Frey and Roose Bolton. Episode 29 adapts the chapter.',
+    },
+    '29:195': {
+      source: RIV_RYMAN,
+      note: 'Books only: A Wiki of Ice and Fire’s Ryman Frey page (cached), citing Catelyn VII (site 195): perspiring while drinking, confirming that Olyvar and Alesander are absent, staggering out, storming back armored with longaxe men, killing Dacey, and circling behind Catelyn with his son. Catelyn VII, cached, agrees on Dacey. Episode 29 adapts the chapter.',
+    },
+  },
+  'aegon-frey': {
+    '29:195': {
+      source: RIV_JINGLEBELL,
+      note: 'Books only: A Wiki of Ice and Fire’s Aegon Frey (son of Stevron) page (cached): present when Lord Walder receives Robb (Catelyn VI), the fool’s crown Catelyn takes as mockery, Robb praising Stevron, prancing and stealing food at the feast; seized by Catelyn, Walder’s answer, his throat cut after Robb is stabbed (Catelyn VII, site 195). Episode 29 adapts the chapter, his gate.',
+    },
+  },
+  'anguy': {
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: Tom, Lem and Anguy, the sword put away, Anguy’s skill with the bow, the inn, the duck given to Sharna, and Husband accusing Tom over Fern, who was interested in Anguy (Anguy page, citing Chapter 13). Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: the tales of the Dornish Marches, the longbow Arya cannot draw and the light bow promised at Riverrun (Anguy page, citing Chapter 22); the northmen in crow cages caught by the Mad Huntsman for rape and pillage, Anguy ending their misery, and the freckle-faced wench at the Peach (citing Chapter 29). Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:183': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Anguy page, citing Chapter 39: the battle at the burning septry with the Brave Companions, his fortune squandered at Chataya’s brothel with three of its girls, and Beric ordering him to help keep watch for Sandor, told after the Hound’s return; the return and the sentries asleep, from the chapter synopsis. Alayaya opens on her own gate, so the girls stay unnamed. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'tom-of-sevenstreams': {
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: Tom singing on the river road, king’s men serving the late King Robert, the nearby inn, “The Bear and the Maiden Fair” with Hot Pie, the paper for three dragons after the war, and Arya wondering how they will reach Riverrun. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: Tom telling Arya about High Heart and singing for its dwarf woman, Lady Ravella Smallwood, his one-time lover, accusing him of seducing milkmaids with a song, and another love song after the forge (Tom of Sevenstreams page, citing Chapter 22). The song is about Jenny of Oldstones, which opens at 189, so the story does not name it. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: Tom of Sevenstreams page, citing Chapter 34: the Mad Huntsman’s hounds soothed by his woodharp, and the victims of House Lannister listed to Sandor in the hollow hill; Alyn among the dead laid at the Hound’s feet (Alyn’s record, A Wiki of Ice and Fire’s Alyn page); the charges laid on his brother, Mycah, and the trial by battle from the chapter synopsis. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'lem': {
+    '22:157': {
+      source: BWB_157,
+      note: 'Arya II (site 157), cached synopsis: Lem with Tom and Anguy, these are their woods, Gendry’s warning of a dozen soldiers, Arya fearing Gregor’s men and slamming a tankard in Lem’s face, Harwin among the men, and the broken nose (Lem page, citing Chapter 13). The yellow cloak is his record summary. Episode 22, where the show tells the same stretch, orders it.',
+    },
+    '23:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: the nose healing crookedly (Lem page, citing Chapters 22 and 29), the rumours that Beric was hanged once and killed several times, Lem and Tom knowing he lives, the dwarf woman’s dreams heard in private, Lem skeptical of her (citing Chapter 22), and the ransom planned at Riverrun. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '25:183': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Lem page, citing Chapter 39: the Bloody Mummer who killed Kyle ridden down at the burning septry, and the proposal to kill the Hound and take his horse when he returns for his gold; the hangings, Thoros’s refusal and the sleeping sentries from the chapter synopsis. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'jack-be-lucky': {
+    '22:161': {
+      source: BWB_161,
+      note: 'Arya III (site 161), cached synopsis: the horn at the seemingly abandoned village, the villagers eating with the outlaws, Jaime’s escape, Tom’s song about the Kingswood Brotherhood, the road left, highborn captives taken to Lord Beric, and Harwin catching Arya (Jack-Be-Lucky page, citing Chapter 17). The Kingswood opens later in the books, so the story calls the song’s band an old band of outlaws. Episode 22, the owner’s own gate pair, orders it.',
+    },
+    '25:183': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Jack-Be-Lucky page, citing Chapter 39: the battle at the burning septry, Utt found hiding under the cellar steps and hanged, no luck at dice with Anguy, and his approval of Gendry’s knighting. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'greenbeard': {
+    '22:166': {
+      source: BWB_166,
+      note: 'Arya IV (site 166), cached synopsis: Greenbeard among the escort taking Arya to Beric rather than Riverrun (Greenbeard page, citing Chapter 17), the dwarf woman at High Heart speaking in private with Lem, Tom and Greenbeard, “a shadow with a burning heart killing a golden stag”, and Lady Smallwood saying that Thoros had been through recently. Episode 22, the owner’s own gate pair, orders it.',
+    },
+    '25:183': {
+      source: BWB_183,
+      note: 'Arya VII (site 183), cached synopsis: Greenbeard page, citing Chapters 29, 34 and 39: at the Peach when the Mad Huntsman returns with Sandor, the trial by combat witnessed in the hollow hill, and the trip south of the Mander with the Mad Huntsman to buy grain with the Hound’s gold. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'mad-huntsman': {
+    '24:173': {
+      source: BWB_173,
+      note: 'Arya V (site 173), cached synopsis: Mad Huntsman page, citing Chapter 29: a leader of Stoney Sept after Ser Wilbert’s death, his wife and sister raped, crops torched, sheep eaten or killed, six dogs slain and their carcasses thrown into his well, and the northmen who raped and murdered after failing to find Jaime at Tumbler’s Falls caught and caged (Tumbler’s Falls has no record); Arya recognizing his prisoner, from the chapter synopsis. Episode 24, where the show tells the same stretch, orders it.',
+    },
+    '25:178': {
+      source: BWB_178,
+      note: 'Arya VI (site 178), cached synopsis: Mad Huntsman page, citing Chapter 34: the crow cage meant for Sandor, the tense confrontation with Lem, Greenbeard and Anguy, the reluctant agreement to take him to Beric, the accusations over Sherrer and the Mummer’s Ford denied, the trial by battle and Thoros’s revival. His affiliation step to the Brotherhood is at 25 / 178. Episode 25, where the show tells the same stretch, orders it.',
+    },
+  },
+  'edric-dayne': {
+    '27:187': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: Edric called Ned like her father, the Hand’s tourney, Wylla his wet nurse as Jon Snow’s mother, the Lord of Starfall, his aunt Ashara who killed herself after the war, Eddard and Ashara in love at Harrenhal, and Arya not believing him (Edric Dayne page, citing Chapter 43: she rides away from him). Episode 27, where the show tells the same stretch, orders it.',
+    },
+  },
+  'ghost-of-high-heart': {
+    '27:187': {
+      source: BWB_187,
+      note: 'Arya VIII (site 187), cached synopsis: the earlier private talk with Lem, Tom and Greenbeard (Arya IV, Chapter 22), Beric called the Lord of Corpses, Lord Hoster dead, the maid at a feast with purple serpents in her hair, “blood child” and “dark heart”, the Twins and the wedding, and the song she always requests from Tom. Oldstones opens at 189, so the song goes unnamed. Episode 27, where the show tells the same stretch, orders it.',
+    },
+  },
+  // Jaime, Brienne and Harrenhal (#1663).
+  'qyburn': {
+    '21:175': {
+      source: EPISODE_21,
+      note: 'Show: the Harrenhal synopsis (the castle abandoned, two hundred prisoners massacred, one survivor) and the Qyburn page: the wound at his throat, waking as the northmen take the castle, giving Robb his name while Talisa tends him (GOT301). He opens here, so Jaime IV (site 175), his book gate, orders it (the FIRST test).',
+    },
+    '25:episode': {
+      source: EPISODE_25,
+      note: 'Show: the Harrenhal synopsis: Roose calling for Qyburn, the infected stump, “he won’t die”, the arm safest taken at the shoulder, no maester’s chain, stripped by the Citadel for experiments “too bold”, the elbow, Jaime’s left hand at his throat, cutting out the rot and burning it with boiling wine, the milk of the poppy refused, and the screams (GOT305). Jaime IV (site 175), which the episode adapts, orders it.',
+    },
+    '27:episode': {
+      source: EPISODE_27,
+      note: 'Show: the Harrenhal synopsis and the Qyburn page: going with Jaime to keep treating the arm, Bolton’s theory about the chain, the experiments on the living to save lives, the lives Jaime has taken, half a million saved from the Mad King, Lord Selwyn’s three hundred gold dragons refused by Locke over the sapphires, the men likely to kill her for sport, and the ride back with Jaime and Steelshanks (GOT307). Steelshanks is the books’ record alone, so the story says “the escort”. Jaime VI (site 188), which the episode adapts, orders it.',
+    },
+    '25:chapter': {
+      source: HAR_175,
+      note: 'Books only: Jaime IV (site 175), cached synopsis: the infected wound and the fever on the way, Hoat presenting the Kingslayer, Roose disgusted that the Mummers hacked off his hand, Qyburn set to cleanse and bandage the stump, and Jaime asking him to see to Brienne’s wounds. That he was a maester and one of the Brave Companions stays out: the record files neither through 196. Episode 25, which adapts the chapter, orders it.',
+    },
+    '27:chapter': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: the escort under Steelshanks Walton, Pia declined and sent away, Lord Selwyn’s three hundred gold dragons and Vargo wanting more for the sapphires, Qyburn and Walton checking on Jaime after the fever dream, and the return to Harrenhal. A Wiki of Ice and Fire’s Qyburn page (cached) has him go back with the Bolton men. Episode 27, which adapts the chapter, orders it.',
+    },
+  },
+  'steelshanks-walton': {
+    '27:181': {
+      source: HAR_181,
+      note: 'Books only: A Wiki of Ice and Fire’s Steelshanks Walton page (cached): tall and dour (A Clash of Kings, Chapter 64), the steel greaves over his long legs (Chapter 3), part of Roose’s force that captured Harrenhal, and Roose naming him in Jaime V, “Steelshanks, he is called. A soldier of iron loyalty” (Chapter 37). Jaime V (site 181), cached synopsis: Jaime and Brienne before Roose, who agrees to send Jaime to his father (“Jaime agrees to carry word to his father absolving Bolton”). He opens here (the FIRST test); he is a soldier until Jaime VI (owner, 2026-11-28), so the story gives him no command. Episode 27 orders it, his show order.',
+    },
+    '27:188': {
+      source: HAR_188,
+      note: 'Books only: Jaime VI (site 188), cached synopsis: Steelshanks Walton and two hundred Dreadfort men, the lake road on the eastern shore of the Gods Eye, the rest in the burned village refused, the fever dream, Walton insisting on King’s Landing until the threat that it was Walton, not Zollo, who chopped off the hand, the bear pit, the quarrels, and the escort outnumbering the Mummers two to one. His captaincy step is at this pair. Episode 27, which adapts the chapter, orders it.',
+    },
+  },
+  'axell-florent': {
+    '28:180': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: bringing Davos before Stannis, taking the torch and leaving Alester in the dark, the threat in private to have Davos killed unless he helps Axell become Hand, the Claw Isle plan and the folly, and the enraged Axell dismissed. The arrest is Davos II (site 154) and Alester tossed into the cell Davos III (site 169), both cached. Castellan of Dragonstone is his record’s role. Episode 28, his show gate, orders it.',
+    },
+  },
+  'alester-florent': {
+    '28:180': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: left alone in the darkness when Axell takes the torch, and Stannis proclaiming he will die for treason. Davos III (site 169), cached: tossed into Davos’s cell, Hand since the Blackwater, the letter to Tywin offering peace, Stannis keeping Dragonstone and Storm’s End, Brightwater Keep for the Florents, Shireen for Tommen, the stone dragon called madness, and Davos’s answer. Episode 28, his show gate, orders it.',
+    },
+  },
+  'edric-storm': {
+    '28:180': {
+      source: DRAG_180,
+      note: 'Books only: Davos IV (site 180), cached synopsis: Melisandre asking for him to be burned for the power in a king’s blood to wake the stone dragon, Stannis refusing, and the three leeches fat with his blood tossed one at a time into a brazier for Joffrey, Balon and Robb. Davos II (site 154), cached: monsters and maidens with Shireen and Patchface, the likeness to Robert and Renly, his reverence for his father, and the remark about Davos’s fingers. Episode 28, his show gate, orders it.',
+    },
+  },
+  'myranda': {
+    '27:284': {
+      source: EPISODE_27,
+      note: 'At his prison: two young women free Theon and seduce him, the heir to Pyke, the horn, the blow. The Myranda page (GOT307) names her and Violet, has Violet stripping her before she straddles him, and has her watching with amusement as Theon is held down and castrated. Show only; the chapter is Reek I (284), her gate.',
+    },
+  },
+  // The Wall and beyond (#1664).
+  'mance-rayder': {
+    '21:episode': {
+      source: EPISODE_21,
+      note: 'Show: the Beyond the Wall synopsis: Jon led into the camp, kneeling to Tormund as “Your Grace” amid laughter, Mance unassuming in a corner, no kneeling among the free folk, glad Qhorin is dead, once his brother, why Jon wants to join, Craster’s son and the creature, Mormont knowing, to fight for the living, and the new cloak (GOT301). Tormund opens on screen only at 23, so he is the big bearded man. Jon I (site 151), which the episode adapts, orders it.',
+    },
+    '21:chapter': {
+      source: WALL_151,
+      note: 'Jon I (site 151), cached A Wiki of Ice and Fire synopsis: Rattleshirt’s band, Jon taking the Magnar for the king, the grey-haired singer with the lute, Styr, the pregnant Dalla, her sister Val and Val’s lover Jarl introduced, Winterfell twice (the second time as a singer at Robert’s feast), the cloak mended with scarlet silk and replaced by the Watch, where the bastard sat, and the new cloak. Tormund opens on screen only at 23, so the story leaves him out. Episode 21 adapts the chapter.',
+    },
+    '22:151': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: some ninety clans, seven languages and many rivalries, united by the truth that they will die north of the Wall, Orell with his eyes rolled back and the eagle above, the warg explained, and the Fist with many dead crows (GOT302). Jon I (site 151), Orell’s book gate, orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis: the horses in a spiral, the White Walkers always the artists, no human corpses, three hundred men, Mormont possibly escaped, the dead now serving the White Walkers, Tormund ordered to take twenty men over the Wall and attack Castle Black from behind at the biggest fire the North has ever seen, Jon sent along and to be thrown off if false (GOT303). Jon II (site 159), which the episode adapts, orders it.',
+    },
+    '23:chapter': {
+      source: WALL_159,
+      note: 'Jon II (site 159), cached synopsis: Jon brought before Mance at the Fist, dead horses and frozen blood but no bodies, how many men and who led them, the truth told for fear of a lie, three hundred under Jeor Mormont, Styr and Rattleshirt distrustful, Ygritte’s lie that they are lovers, Jon and Ygritte sent with Styr and Jarl to climb the Wall, and Mance leading the host south. Episode 23 adapts the chapter.',
+    },
+  },
+  'tormund': {
+    '23:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Rattleshirt’s band brings Jon to the tent, the Magnar taken for the king, the singer revealed as Mance, Tormund Giantsbane among the companions he introduces, Rattleshirt’s distrust and Ygritte’s word that Jon killed Qhorin, and Mance wishing to speak with Jon alone. A Wiki of Ice and Fire’s Tormund page (cached) agrees. Episode 23, his show gate, orders it.',
+    },
+    '23:episode': {
+      source: EPISODE_23,
+      note: 'Show: the Beyond the Wall synopsis of episode 21 has Jon kneel to Tormund, taking him for Mance (GOT301); episode 23 has Mance order Tormund to take twenty men over the Wall, attack Castle Black from behind at his signal fire, and take Jon, whom he may throw off the Wall if false (GOT303). Jon II (site 159), which episode 23 adapts, orders it.',
+    },
+    '23:chapter': {
+      source: WALL_159,
+      note: 'Books only: Jon II (site 159), cached synopsis: Jon and Ygritte leave Rattleshirt’s band for Tormund’s, Tormund with the leader of the giants and his tall tales, the song of the last of the giants and Ygritte’s tears, and Rattleshirt arriving as the song ends. The advice to sleep with Ygritte is from A Wiki of Ice and Fire’s Tormund page (cached), citing Chapter 15. Episode 23 adapts the chapter.',
+    },
+    '25:170': {
+      source: EPISODE_25,
+      note: 'Show: the Beyond the Wall synopsis: the twenty under Tormund, Orell’s questions while Jon and Ygritte gather firewood, the thousand men under Orell’s threat, and Tormund liking Jon but promising to rip his guts out through his throat if he lies (GOT305). Jon III (site 170), which the episode adapts, orders it.',
+    },
+    '26:174': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: camp at the base of the Wall, Ygritte’s blow opening a crack, the sheet of ice and the wildlings killed, Jon and Ygritte on their rope, Orell cutting it because their weight drags Tormund down, the hook planted, and the top reached (GOT306). Jon IV (site 174), which the episode adapts, orders it.',
+    },
+    '29:185': {
+      source: EPISODE_29,
+      note: 'Show: the In the Gift synopsis: the old horse breeder, Orell and Tormund meaning to kill him, Jon warning him, the capture, Orell telling Tormund to have Jon do it, Ygritte’s arrow, Tormund ordering Jon killed and restraining Ygritte, Orell killed and Jon’s escape on a horse (GOT309). Jon V (site 185), which the episode adapts, orders it.',
+    },
+  },
+  'orell': {
+    '22:151': {
+      source: EPISODE_22,
+      note: 'Show: the Beyond the Wall synopsis: Mance brings Jon to his scout Orell, eyes rolled back, the eagle circling, the warg explained, Ygritte surprised Jon does not know, the menagerie scouting ahead, and the Fist with many dead crows (GOT302). Jon I (site 151), his book gate, orders it.',
+    },
+    '23:159': {
+      source: WALL_159,
+      note: 'Books only: Jon II (site 159), cached synopsis: the eagle that was once Orell rakes Jon’s face as the song ends, and Rattleshirt arrives to take Jon to Mance. A Wiki of Ice and Fire’s Orell page (cached): Jon killed his body in the Skirling Pass while he inhabited his eagle, and part of him stayed in the bird, hating Jon. Ygritte as his fellow watcher, taken alive, is the reviewed card at 151. Episode 23 adapts the chapter.',
+    },
+    '25:170': {
+      source: EPISODE_25,
+      note: 'Show: the Beyond the Wall synopsis: Orell’s questions while Jon and Ygritte gather firewood, the patrols of four (two builders, two rangers) at changing times, nineteen castles, three manned (Castle Black, Eastwatch and the Shadow Tower), and the thousand men under threat (GOT305). The Shadow Tower opens on screen here. Jon III (site 170), which the episode adapts, orders it.',
+    },
+    '26:174': {
+      source: EPISODE_26,
+      note: 'Show: the Beyond the Wall synopsis: Ygritte’s blow cracks the Wall, the sheet of ice, Jon and Ygritte hanging, Orell deciding Tormund cannot go on with their weight and cutting the rope, Jon’s swing and hook, and the top (GOT306). Jon IV (site 174), which the episode adapts, orders it.',
+    },
+    '27:185': {
+      source: EPISODE_27,
+      note: 'Show: the In the North synopsis: Jon confronting Orell about the rope, Ygritte not complaining because she understood, Jon never able to keep her, and Orell telling Ygritte he would be a better man for her while distrusting Jon (GOT307). Jon V (site 185), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '29:185': {
+      source: EPISODE_29,
+      note: 'Show: the In the Gift synopsis: Orell and Tormund meaning to kill the old man, Orell telling Tormund to have Jon do it, Ygritte’s arrow, Tormund’s order, Jon’s fight to the death with Orell, and the eagle warged with his last strength clawing Jon’s face (GOT309). His deceased step is at 29. Jon V (site 185), which the episode adapts, orders it.',
+    },
+  },
+  'styr': {
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Jon mistakes the Magnar of Thenn for Mance, the singer is the king and introduces Styr, and Ygritte says Jon is a deserter who slew Qhorin. A Wiki of Ice and Fire’s Styr page (cached), citing Chapter 7: called “Your Grace”, wary of the claimed deserter. Episode 21 adapts the chapter.',
+    },
+    '25:170': {
+      source: WALL_170,
+      note: 'Books only: Jon III (site 170), cached synopsis: the cave near Greyguard, Styr and Jarl forcing Jon to tell of the patrols, the climb where a hill rests against the Wall. A Wiki of Ice and Fire’s Styr page (cached): sent with Jarl and Jon at the Fist (Chapter 15), a hundred Thenns to Jarl’s twenty, the shared command he resents (Chapter 26). Episode 25 adapts the chapter.',
+    },
+    '29:185': {
+      source: WALL_185,
+      note: 'Books only: Jon V (site 185), cached synopsis: the village by a lake, the old man in a ruined house, Styr ordering Jon to kill him, Ygritte’s dagger, the Old Tongue, the direwolf among the Thenns, and Jon fleeing on the old man’s horse. A Wiki of Ice and Fire’s Styr page (cached): the descent after Jarl’s fall (Chapter 30), his distrust of Ygritte’s support for Jon and Queenscrown (Chapter 41). Episode 29 adapts the chapter.',
+    },
+  },
+  'dalla': {
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Mance introduces the pregnant Dalla. A Wiki of Ice and Fire’s Dalla page (cached), citing Chapter 7: cooking a brace of hens, and Mance telling Jon he met her only after his return beyond the Wall, after attending Robert’s visit to Winterfell in secret. Episode 21 orders it.',
+    },
+  },
+  'val': {
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: Mance introduces Dalla’s sister Val and Val’s lover Jarl, then wishes to speak with Jon alone. A Wiki of Ice and Fire’s Val page (cached), citing Chapter 7: Mance calls Jarl her latest pet. Episode 21 orders it.',
+    },
+  },
+  'jarl': {
+    '21:151': {
+      source: WALL_151,
+      note: 'Books only: Jon I (site 151), cached synopsis: the Magnar taken for the king, the singer as Mance, Styr, Dalla, Val and her lover Jarl introduced. A Wiki of Ice and Fire’s Val page (cached): “her latest pet”. Episode 21 orders it.',
+    },
+    '26:174': {
+      source: WALL_174,
+      note: 'Books only: Jon IV (site 174), cached synopsis: Jarl’s men racing the Magnar’s up the Wall and Jarl among those who fall to their deaths. A Wiki of Ice and Fire’s Jarl page (cached): the suspicious eye on Jon and the lies about Castle Black, Eastwatch and the Shadow Tower (Chapter 26), the teams of four with Jarl the twelfth climber, the sixth hour, the chunk of ice and the body impaled on a tree (Chapter 30). His deceased step is at 174. Episode 26 adapts the chapter.',
+    },
+  },
+  'small-paul': {
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: the bear hunt near the Milkwater with Chett and Lark, the fourteen plotters, Small Paul wanting Mormont’s raven, the snow that ruins the plan and the three horn blasts. A Wiki of Ice and Fire’s Small Paul page (cached): his part is to kill Mormont with Softfoot. Episode 21 orders it.',
+    },
+    '21:162': {
+      source: WALL_162,
+      note: 'Books only: Samwell I (site 162), cached synopsis: Sam falls, Small Paul carries him, the three fall behind the torches, the Other on a dead horse kills Small Paul, and Sam stabs it with dragonglass. A Wiki of Ice and Fire’s Small Paul page (cached): the raven asked for, the axe charge, the sword torn away as he dies, and Grenn closing his eyes. His deceased step is at 162. Episode 21 orders it.',
+    },
+    '28:190': {
+      source: WALL_190,
+      note: 'Books only: Samwell III (site 190), cached synopsis: the hut at Whitetree, Small Paul’s corpse coming after Sam, the obsidian dagger shattering on his chainmail, and the burning stick thrust into the wight’s mouth. A Wiki of Ice and Fire’s Small Paul page (cached), citing Chapter 46: the wight strangling Sam, with Gilly and her baby outside. He is dead from 162; the story tells his corpse. Episode 28 adapts the chapter.',
+    },
+  },
+  'dirk': {
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: the fourteen plotters, Dirk among them, the plan to kill Mormont and other officers, and the snow that ruins it. A Wiki of Ice and Fire’s Chett page (cached): Dirk’s part is Blane, a stern officer; Chett cancels the plan. Episode 21 orders it.',
+    },
+    '24:177': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors at Craster’s Keep, the hidden larder, the accusations, Craster attacking Clubfoot Karl, Dirk slitting his throat, Mormont’s cry and Ollo’s stab. A Wiki of Ice and Fire’s Dirk page (cached): he blames Craster when Bannen dies. His mutineer step is at 177. Episode 24, the show’s mutiny, orders it.',
+    },
+  },
+  'ollo-lophand': {
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: the fourteen plotters, Ollo Lophand among them, and the snow that ruins the plan. A Wiki of Ice and Fire’s Ollo Lophand page (cached): the plan to kill Mormont at the Fist, and Tyrosh if it succeeds. Episode 21 orders it.',
+    },
+    '24:177': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: Dirk slits Craster’s throat, Mormont screams that there is no worse crime, and Ollo stabs him. A Wiki of Ice and Fire’s Ollo Lophand page (cached), citing Chapter 33: tending the horses with Tim Stone, sure Craster hoards food, blades drawn with Garth of Greenaway, the stab when Mormont reaches for his dagger, and the rape of one of Craster’s wives. His mutineer step is at 177. Episode 24 orders it.',
+    },
+  },
+  'clubfoot-karl': {
+    '21:144': {
+      source: WALL_144,
+      note: 'Books only: the prologue (site 144), cached synopsis: the fourteen plotters, Clubfoot Karl among them, and the snow. A Wiki of Ice and Fire’s Clubfoot Karl page (cached): his part is to cut the tethers of the horse lines. Episode 21 orders it.',
+    },
+    '24:177': {
+      source: WALL_177,
+      note: 'Books only: Samwell II (site 177), cached synopsis: the accusations over food, Craster attacking Clubfoot Karl and beginning the mutiny, Dirk’s blade and Ollo’s. A Wiki of Ice and Fire’s Clubfoot Karl page (cached): his complaints about the food, and siding with Dirk in the mutiny. His mutineer step is at 177. Episode 24 orders it.',
     },
   },
 }
