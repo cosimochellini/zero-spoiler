@@ -62,6 +62,15 @@ const CHANGES: {
     value: 'captured',
   },
   { id: 'ros', episode: 20, chapter: 141, source: 'episode', value: 'alive' },
+  // Robb has his mother kept under guard for freeing Jaime (#1725); the
+  // books first confine her in A Storm of Swords.
+  {
+    id: 'catelyn-stark',
+    episode: 18,
+    chapter: 146,
+    source: 'episode',
+    value: 'captured',
+  },
   // Told past the stage, in A Storm of Swords, with his drawing's stage
   // (#1470).
   {
