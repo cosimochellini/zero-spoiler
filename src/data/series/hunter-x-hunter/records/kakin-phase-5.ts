@@ -11,14 +11,15 @@ export type Entry = HunterSaga['entries'][number]
 /** A text in both languages. */
 export type Name = Record<'en' | 'it', string>
 
-export interface Dated {
+/** A manga-only date: episode 148 only orders it. */
+interface MangaDate {
   chapter: number
   episode: 148
   source: 'chapter'
 }
 
 /** A dated fact of this phase: manga-only, episode 148 only orders it. */
-export function at(chapter: number): Dated {
+function at(chapter: number): MangaDate {
   return { episode: 148, chapter, source: 'chapter' }
 }
 
