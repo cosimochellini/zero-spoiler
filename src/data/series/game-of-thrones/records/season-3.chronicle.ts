@@ -407,8 +407,8 @@ export const season3Chronicles = {
       [23, 158],
       { it: 'Il fratello della regina', en: 'The queen’s brother' },
       {
-        it: 'Ser Raynald Westerling cavalca con [[robb-stark|Robb]], che ha sposato la sorella di Raynald, [[jeyne-westerling|Jeyne]], e arriva con lui a Delta delle Acque insieme alla madre, lady Sybell, allo zio [[rolph-spicer|ser Rolph]] e ai fratelli più giovani, Eleyna e Rollam. Quando la sala grande si è svuotata, Robb presenta la famiglia a [[catelyn-stark|Catelyn]]. I Westerling erano vassalli dei Lannister, e sono passati dalla parte di Robb insieme a Jeyne per sfuggire alla vendetta dei Lannister.',
-        en: 'Ser Raynald Westerling rides with [[robb-stark|Robb]], who has married Raynald’s sister [[jeyne-westerling|Jeyne]]. He comes with Robb to Riverrun with his mother, Lady Sybell, his uncle [[rolph-spicer|Ser Rolph]], and his younger sister and brother, Eleyna and Rollam. When the great hall has emptied, Robb presents the family to [[catelyn-stark|Catelyn]]. The Westerlings were Lannister vassals, and they came over to Robb with Jeyne to escape the Lannisters’ revenge.',
+        it: 'Ser Raynald Westerling cavalca con [[robb-stark|Robb]], che ha sposato la sorella di Raynald, [[jeyne-westerling|Jeyne]], e arriva con lui a Delta delle Acque insieme alla madre, lady Sybell, allo zio [[rolph-spicer|ser Rolph]] e ai fratelli Eleyna e Rollam. Quando la sala grande si è svuotata, Robb presenta la famiglia a [[catelyn-stark|Catelyn]]. I Westerling erano vassalli dei Lannister, e sono passati dalla parte di Robb insieme a Jeyne per sfuggire alla vendetta dei Lannister.',
+        en: 'Ser Raynald Westerling rides with [[robb-stark|Robb]], who has married Raynald’s sister [[jeyne-westerling|Jeyne]]. He comes with Robb to Riverrun with his mother, Lady Sybell, his uncle [[rolph-spicer|Ser Rolph]], and his sister and brother, Eleyna and Rollam. When the great hall has emptied, Robb presents the family to [[catelyn-stark|Catelyn]]. The Westerlings were Lannister vassals, and they came over to Robb with Jeyne to escape the Lannisters’ revenge.',
       },
     ),
     inBooks(
