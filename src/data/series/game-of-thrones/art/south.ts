@@ -664,12 +664,8 @@ const WATCH_SPEAR: Stroke[] = [
   shadow(80, 154, 40),
 ]
 
-/**
- * Gendry: the bull's-head helm he made, side on, with no eye or muzzle, as
- * it stands in the armourer's shop in episode 4 and in Eddard VI (chapter
- * 28). The accent is the two great horns.
- */
-const BULL_HELM: Stroke[] = [
+/** The bull's-head helm alone, side on, with no eye or muzzle. */
+const BULL_HELM_SHELL: Stroke[] = [
   {
     d: 'M48 130 Q42 78 80 66 Q116 66 122 100 L138 112 Q142 122 132 126 L118 124 L112 130 Q80 140 48 130',
   },
@@ -680,6 +676,15 @@ const BULL_HELM: Stroke[] = [
   { d: 'M50 112 Q80 122 112 112', role: 'soft' },
   { d: 'M84 72 Q98 84 120 98', role: 'soft' },
   { d: 'M64 92 l8 -4 M58 100 l8 -4 M54 108 l8 -4', role: 'ambient' },
+]
+
+/**
+ * Gendry: the bull's-head helm he made, on its stand, as it stands in the
+ * armourer's shop in episode 4 and in Eddard VI (chapter 28). The accent is
+ * the two great horns.
+ */
+const BULL_HELM: Stroke[] = [
+  ...BULL_HELM_SHELL,
   { d: 'M60 136 L54 148 H118 L110 134' },
   shadow(84, 153, 42),
 ]
@@ -922,6 +927,20 @@ const STICK_FALLEN = 'translate(122 0) rotate(-106 18 150)'
 
 /** The southern cast drawn again later in the story. */
 export const southRedrawn: Redrawings = {
+  'gendry': [
+    // The helm alone, off its stand and tipped on the bare ground: he never
+    // wears it again once the Lannister men take him at the holdfast, in
+    // "What Is Dead May Never Die" (episode 13), where Lommy has it, and in
+    // Arya V (chapter 93), where a guard snatches it (#1716).
+    {
+      episode: 13,
+      chapter: 93,
+      value: [
+        ...moved(BULL_HELM_SHELL, 'translate(4 20) rotate(-12 48 130)'),
+        shadow(86, 153, 48),
+      ],
+    },
+  ],
   'cersei-lannister': [
     // The crown fallen on its side among stones, the lions gone out and the
     // band taking the accent: she dies under the Red Keep as it falls, in

@@ -46,11 +46,18 @@
       "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_55",
       "https://gameofthrones.fandom.com/it/wiki/Polliver",
       "https://gameofthrones.fandom.com/it/wiki/Willem_Lannister",
-      "https://gameofthrones.fandom.com/it/wiki/Ponte_Amaro"
+      "https://gameofthrones.fandom.com/it/wiki/Ponte_Amaro",
+      "https://gameofthrones.fandom.com/wiki/The_Prince_of_Winterfell",
+      "https://gameofthrones.fandom.com/wiki/Valar_Dohaeris",
+      "https://gameofthrones.fandom.com/wiki/Dark_Wings,_Dark_Words",
+      "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_2",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14"
     ],
     "unverified": [
       "Italian name: it.wikipedia's page heads 'Catelyn Stark, nata Tully'; the dub form 'Catelyn Stark' is assumed.",
-      "Stages (#1285): dies at the Red Wedding in episode 29 (Fandom DeathEp) and in Catelyn VII, ASOS chapter 51 (site 195; read on AWOIAF by the audit verifier); back as Lady Stoneheart in the books alone, ASOS epilogue (site 225, the book table's last ASOS chapter), ordered at episode 30 (owner, 2026-11-15). The epilogue pin is not checked on AWOIAF here. Episodes not viewed; AWOIAF could not be read in this session (#1285)."
+      "Stages (#1285): dies at the Red Wedding in episode 29 (Fandom DeathEp) and in Catelyn VII, ASOS chapter 51 (site 195; read on AWOIAF by the audit verifier); back as Lady Stoneheart in the books alone, ASOS epilogue (site 225, the book table's last ASOS chapter), ordered at episode 30 (owner, 2026-11-15). The epilogue pin is not checked on AWOIAF here. Episodes not viewed; AWOIAF could not be read in this session (#1285).",
+      "Confinement (#1725): show, Robb orders her kept under guard in \"The Prince of Winterfell\" (episode 18; Catelyn Stark and episode pages, GOT208), ordered at Catelyn I (chapter 146), which the episode page lists among the chapters it adapts; she is still his prisoner in \"Valar Dohaeris\" (21). Books, Catelyn I (site 146, cached synopsis) confines her to Hoster's rooms, ordered at episode 21, whose page lists Catelyn I. Free again: books, Catelyn II (site 158, cached synopsis), brought to the Great Hall and forgiven by Robb, ordered at episode 23; show, \"Walk of Punishment\" (23), at her father's funeral, ordered at Catelyn IV (chapter 179), the chapter whose funeral the episode adapts. Unconfirmed: the show never states her release; episode 23 is the first episode to show her free (in episode 22 she is still at Harrenhal with Talisa), so the pin is the safe later one. Episodes not viewed."
     ]
   },
   "robb-stark": {
@@ -1354,7 +1361,10 @@
       "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire",
       "https://gameofthrones.fandom.com/wiki/The_Climb",
       "https://gameofthrones.fandom.com/wiki/Second_Sons_(episode)",
-      "https://gameofthrones.fandom.com/wiki/Mhysa"
+      "https://gameofthrones.fandom.com/wiki/Mhysa",
+      "https://gameofthrones.fandom.com/wiki/Lommy",
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_26",
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_38"
     ],
     "unverified": [
       "Fandom's page title is 'Gendry Baratheon'; filed as 'Gendry' (id gendry) because the surname is a later reveal.",
@@ -1363,7 +1373,8 @@
       "Chronicle (#1618): \"mia signora\" for Gendry's \"m'lady\" is not checked: neither Italian Wikipedia nor the Italian Game of Thrones Wiki gives the word, and the Mondadori edition was not read.",
       "Stage 3 (#1636): smith of the Brotherhood Without Banners at 25 / 183, where he decides to stay with the outlaws in \"Kissed by Fire\" and joins them as their smith in Arya VII (Chapter 39). The books' Beric knights him there (the Ice and Fire Wiki cites Arya VII); the show does not, so the shared role leaves the knighthood out.",
       "Stage 3 (#1636), the show's alone: captured at 26, when the outlaws hand him to Melisandre for gold in \"The Climb\", and alive at 30, when Davos frees him from Dragonstone in \"Mhysa\"; affiliation \"No allegiance\" from 26. Chapter 196 only orders them; the books keep him with the outlaws. These steps cover his Dragonstone scenes too, which the Dragonstone group (#1640) shares. Neither the episodes nor the books were viewed.",
-      "Stage 3 (#1636, review round 1), the show's alone: role \"Melisandre's prisoner\" at 26 (\"The Climb\") and \"Escaped from Dragonstone\" at 30 (\"Mhysa\"), so the shared smith role does not stay on after he is sold. Chapter 196 only orders both."
+      "Stage 3 (#1636, review round 1), the show's alone: role \"Melisandre's prisoner\" at 26 (\"The Climb\") and \"Escaped from Dragonstone\" at 30 (\"Mhysa\"), so the shared smith role does not stay on after he is sold. Chapter 196 only orders both.",
+      "Drawing stage (#1716): the helm alone, off its stand, at 13 / 93. Show: Lommy grabs the bull's-head helm at the holdfast and it is left beside him in \"What Is Dead May Never Die\" (episode 13, GOT203; Lommy and Gendry Baratheon pages); neither page has Gendry wear it again in seasons 2 to 8. Books: a guard snatches it when Gregor's men take him in Arya V (site 93, cached synopsis of A Clash of Kings chapter 19); Dunsen wears it in Arya VI (site 100) and Polliver in Arya VIII (site 112), and no cached A Storm of Swords synopsis gives it back to him. Episodes and books not viewed."
     ]
   },
   "gregor-clegane": {

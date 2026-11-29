@@ -3122,6 +3122,21 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 1, chapter: 3, value: 'alive' },
+        // Held for freeing Jaime (#1725), split by medium. Robb orders her
+        // kept under guard in "The Prince of Winterfell" (episode 18), the
+        // episode that adapts Catelyn I (chapter 146), which only orders it.
+        // The books first tell her confined to her father's rooms in Catelyn
+        // I (chapter 146); episode 21, where she is still Robb's prisoner,
+        // only orders it.
+        { episode: 18, chapter: 146, source: 'episode', value: 'captured' },
+        { episode: 21, chapter: 146, source: 'chapter', value: 'captured' },
+        // Free again: in Catelyn II (chapter 158) she is brought to the hall
+        // and Robb forgives her; the show has her among the mourners at her
+        // father's funeral in "Walk of Punishment" (episode 23), the first
+        // episode to show her free, which adapts the funeral of Catelyn IV
+        // (chapter 179). Each other number only orders its step.
+        { episode: 23, chapter: 158, source: 'chapter', value: 'alive' },
+        { episode: 23, chapter: 179, source: 'episode', value: 'alive' },
         { episode: 29, chapter: 195, value: 'deceased' },
         { episode: 30, chapter: 225, source: 'chapter', value: 'alive' },
       ],

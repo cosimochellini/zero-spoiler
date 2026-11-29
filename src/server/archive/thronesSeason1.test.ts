@@ -1461,6 +1461,8 @@ const STAGES: {
   // The Vale, Riverlands and Night's Watch stages of the drawing audit
   // (#1290): deaths, Jaqen's coin and Pod's axe.
   { id: 'yoren', episode: 13, chapter: 93 },
+  // Gendry's helm, lost at the holdfast in both media (#1716).
+  { id: 'gendry', episode: 13, chapter: 93 },
   { id: 'jaqen-hghar', episode: 20, chapter: 121 },
   { id: 'jeor-mormont', episode: 24, chapter: 177 },
   { id: 'podrick-payne', episode: 34, chapter: 235, source: 'episode' },
