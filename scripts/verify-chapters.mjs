@@ -508,20 +508,13 @@ export function episodeStandOf(record, source, apart) {
 /** @typedef {import('./verify-chapters.report.mjs').Row} Row */
 
 /**
- * Every record of the series on the command line against its page, in
- * archive order.
+ * Every record of a series against its page, in archive order.
+ * @param {import('./archive-loader.mjs').Series} series The series.
+ * @param {{ wiki?: Wiki, cache?: string }} [read] Its wiki and the Firecrawl cache folder, where not the usual ones (tests).
  * @returns {Promise<{ rows: Row[], thrones: boolean, missing: string[] }>} One row per record, whether the series reads its show on a wiki of its own, and the book chapter pages the Firecrawl cache lacks.
  */
-async function verify() {
-  const series = await seriesOrExit()
-  const wiki = wikiOf(series)
-  const { books, chapterCeiling } = series.archive.series
-  const links =
-    books === undefined ? undefined : cachedChapterLinks(chapterCeiling, books)
-  const chapters =
-    books === undefined ?
-      await chapterTexts(chapterTitles(chapterCeiling), wiki)
-    : new Map()
+export async function verify(series, { wiki = wikiOf(series), cache } = {}) {
+  const { chapters, links } = await chaptersOf(series, wiki, cache)
   /** @type {Row[]} */
   const rows = []
   for (const record of series.archive.entities) {
@@ -530,19 +523,7 @@ async function verify() {
         await abilityReadingOf(record, wiki)
       : await sourceOf(record, { chapters, wiki, links })
 
-    rows.push({
-      id: record.id,
-      kind: record.kind,
-      filed: record.revealedAtChapter,
-      episode: record.revealedAtEpisode,
-      verdict: verdictOf(record.revealedAtChapter, source),
-      episodeVerdict: episodeStandOf(
-        record,
-        source,
-        wiki.episodes !== undefined,
-      ),
-      ...source,
-    })
+    rows.push(rowOf(record, source, wiki.episodes !== undefined))
   }
 
   return {
@@ -552,8 +533,47 @@ async function verify() {
   }
 }
 
+/**
+ * What a series' chapters are read from: its wiki's chapter pages, or, for a
+ * series read in books, the cached chapter pages' links.
+ * @param {import('./archive-loader.mjs').Series} series The series.
+ * @param {Wiki} wiki Its wiki.
+ * @param {string | undefined} cache The Firecrawl cache folder, or the usual one.
+ * @returns {Promise<{ chapters: Map<number, string>, links?: BookLinks }>} The chapters' wikitext, and the books' links.
+ */
+async function chaptersOf(series, wiki, cache) {
+  const { books, chapterCeiling } = series.archive.series
+  if (books === undefined) {
+    return { chapters: await chapterTexts(chapterTitles(chapterCeiling), wiki) }
+  }
+
+  return {
+    chapters: new Map(),
+    links: cachedChapterLinks(chapterCeiling, books, cache),
+  }
+}
+
+/**
+ * One record's row: its numbers, what the wiki says and both verdicts.
+ * @param {import('./archive-loader.mjs').Series['archive']['entities'][number]} record The record.
+ * @param {Source} source What the wiki says.
+ * @param {boolean} apart Whether the show is read on a wiki of its own.
+ * @returns {Row} The row.
+ */
+function rowOf(record, source, apart) {
+  return {
+    id: record.id,
+    kind: record.kind,
+    filed: record.revealedAtChapter,
+    episode: record.revealedAtEpisode,
+    verdict: verdictOf(record.revealedAtChapter, source),
+    episodeVerdict: episodeStandOf(record, source, apart),
+    ...source,
+  }
+}
+
 if (isMain(import.meta)) {
-  const { rows, ...run } = await verify()
+  const { rows, ...run } = await verify(await seriesOrExit())
   const { text, wrong } = reportOf(rows, run)
 
   console.log(text)

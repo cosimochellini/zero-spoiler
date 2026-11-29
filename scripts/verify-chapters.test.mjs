@@ -1,8 +1,9 @@
-import { mkdtempSync, rmSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
+import { pageKey } from './firecrawl-hook.mjs'
 import { abilityReadingOf } from './verify-chapters.abilities.mjs'
 import {
   chapterOf,
@@ -14,6 +15,7 @@ import {
   readingOf,
   titlesOf,
   verdictOf,
+  verify,
 } from './verify-chapters.mjs'
 import {
   bookSourceOf,
@@ -645,6 +647,168 @@ describe('what the two Game of Thrones sources say of a record', () => {
         read(['Syrio Forel']),
       ),
     ).resolves.toStrictEqual({ only: 'chapter', page: 'Syrio Forel', wiki: 23 })
+  })
+})
+
+/**
+ * Answers each request from a table of URL fragments, failing on any other.
+ * @param {Record<string, unknown>} answers Each fragment's JSON answer.
+ */
+function answering(answers) {
+  vi.stubGlobal(
+    'fetch',
+    vi.fn((url) => {
+      const found = Object.entries(answers).find(([part]) =>
+        decodeURIComponent(url).includes(part),
+      )
+      if (found === undefined) {
+        throw new Error(`unexpected request: ${url}`)
+      }
+
+      return Promise.resolve(Response.json(found[1]))
+    }),
+  )
+}
+
+/**
+ * Syrio Forel's page, as the API parses it.
+ * @param {string} wikitext The page's wikitext.
+ * @returns {object} The answer.
+ */
+function syrio(wikitext) {
+  return {
+    parse: {
+      title: 'Syrio Forel',
+      wikitext: { '*': wikitext },
+      text: { '*': '' },
+    },
+  }
+}
+
+describe('a whole run', () => {
+  let directory = ''
+
+  beforeEach(() => {
+    directory = mkdtempSync(path.join(tmpdir(), 'verify-'))
+  })
+
+  afterEach(() => {
+    vi.unstubAllGlobals()
+    rmSync(directory, { recursive: true, force: true })
+  })
+
+  const record = {
+    id: 'syrio-forel',
+    kind: 'character',
+    name: { en: 'Syrio Forel', it: 'Syrio Forel' },
+    revealedAtChapter: 2,
+    revealedAtEpisode: 3,
+  }
+
+  it('reads Game of Thrones books from the cache and lists the pages it lacks', async () => {
+    const cache = path.join(directory, 'firecrawl')
+    mkdirSync(cache)
+    // The prologue is not cached; Bran I, chapter 2, links Syrio.
+    writeFileSync(
+      path.join(
+        cache,
+        `${pageKey('https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_1')}.md`,
+      ),
+      '## Character list\n- [Syrio](https://awoiaf.westeros.org/index.php/Syrio_Forel "Syrio Forel")',
+    )
+    answering({ 'page=Syrio Forel': syrio('| First = "[[Lord Snow]]"') })
+    const series = {
+      slug: 'game-of-thrones',
+      folder: 'game-of-thrones',
+      wiki: { en: 'https://b/api.php', it: '', episodes: 'https://s/api.php' },
+      archive: {
+        series: {
+          chapterCeiling: 2,
+          books: [{ number: 1, first: 1, last: 2 }],
+        },
+        entities: [record],
+      },
+    }
+    const own = {
+      cache: directory,
+      en: 'https://b/api.php',
+      it: '',
+      slug: 'game-of-thrones',
+    }
+    const wiki = {
+      ...own,
+      episodes: {
+        ...own,
+        cache: path.join(directory, 'episodes'),
+        en: 'https://s/api.php',
+      },
+    }
+
+    await expect(verify(series, { wiki, cache })).resolves.toStrictEqual({
+      rows: [
+        {
+          id: 'syrio-forel',
+          kind: 'character',
+          filed: 2,
+          episode: 3,
+          verdict: 'equal',
+          episodeVerdict: 'ok',
+          page: 'Syrio Forel (chapter 1 not cached) / Syrio Forel (show)',
+          wiki: 2,
+          gap: 1,
+          wikiEpisode: 3,
+        },
+      ],
+      thrones: true,
+      missing: ['A_Game_of_Thrones-Prologue'],
+    })
+  })
+
+  it('reads a series without books from its own wiki', async () => {
+    answering({
+      'action=query': {
+        batchcomplete: '',
+        query: {
+          pages: {
+            1: {
+              title: 'Chapter 1',
+              revisions: [{ slots: { main: { '*': 'one' } } }],
+            },
+          },
+        },
+      },
+      'page=Syrio Forel': syrio('| first = [[Chapter 1]]; [[Episode 1]]'),
+    })
+    const series = {
+      slug: 'one-piece',
+      folder: 'one-piece',
+      wiki: { en: 'https://o/api.php', it: '' },
+      archive: { series: { chapterCeiling: 1 }, entities: [record] },
+    }
+    const wiki = {
+      cache: directory,
+      en: 'https://o/api.php',
+      it: '',
+      slug: 'one-piece',
+    }
+
+    await expect(verify(series, { wiki })).resolves.toStrictEqual({
+      rows: [
+        {
+          id: 'syrio-forel',
+          kind: 'character',
+          filed: 2,
+          episode: 3,
+          verdict: 'kept',
+          episodeVerdict: 'ok',
+          page: 'Syrio Forel',
+          wiki: 1,
+          wikiEpisode: 1,
+        },
+      ],
+      thrones: false,
+      missing: [],
+    })
   })
 })
 

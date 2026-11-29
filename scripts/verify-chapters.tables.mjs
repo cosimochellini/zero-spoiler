@@ -82,7 +82,9 @@ export const TITLES = {
     'little-walder-frey': 'Walder Frey (son of Merrett)',
     'lord-of-bones': 'Rattleshirt',
     // Barristan Selmy in disguise: the chapter pages link "Arstan" to his
-    // page (Daenerys V of A Clash of Kings, chapter 137).
+    // page (Daenerys V of A Clash of Kings, chapter 137). The floor this
+    // gives (chapter 9, Barristan's own first link) is nominal: it cannot
+    // tell an Arstan gate filed too early, which rests on that chapter.
     'arstan-whitebeard': 'Barristan Selmy',
     'strong-belwas': 'Belwas',
     // Jinglebell; the wiki's other Aegon Frey is an outlaw, son of Aenys.
