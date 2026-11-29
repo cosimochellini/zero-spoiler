@@ -410,7 +410,7 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   // the shoulders like an ancient Egyptian woman's, its outline in tint,
   // its near side turning towards us, over the high collar of her light
   // uniform with its black stripes: the Supreme Magistrate, first seen in
-  // chapter 371 (named in 404).
+  // chapter 371, where she is named.
   'cleapatro': [
     {
       d: 'M40 112 L42 74 C44 54 62 40 84 40 C104 40 118 54 116 76 L118 118 L56 124 Z',
@@ -462,7 +462,7 @@ export const KAKIN_PHASE_5_DRAWINGS = {
 
   // Morena's crown of thorns in 3/4, and round it the open lines of
   // Contagion, which she passes on with a kiss, chapter 378: the young
-  // head of the Heil-Ly, named in chapter 405.
+  // head of the Heil-Ly, named in the same chapter.
   'morena': [...MORENA_CROWN, CONTAGION, shadow(80, 176, 58)],
 
   // Risnorth's suit in 3/4, the white collar of his polo shirt, and the
@@ -618,7 +618,7 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   // Zhang Lei's coin tilted in 3/4 so its rim shows, held up between finger
   // and thumb out of the sleeve of Coventoba's Kakin army jacket, the design
   // on its face in tint: he picks up the first coin and keeps it in his
-  // pocket, chapter 374 (named in 417). The number on it is lettering, and
+  // pocket, chapter 374, where he is named. The number on it is lettering, and
   // the flower is the convention of Zhang Lei's coin, a frame check.
   'coventoba': [
     { d: ellipse(84, 62, 30, 23), transform: 'rotate(-15 84 62)' },

@@ -401,7 +401,7 @@ export const kakinChronicles = {
       372,
       { it: 'Un nome come esca', en: 'A name as bait' },
       {
-        it: 'Nagmum è una delle guardie di [[momoze-hui-guo-rou|Momoze]]. Dopo la sua morte, [[hanzo|Hanzo]] restringe i sospettati a due: Nagmum e [[tuffdy|Tuffdy]], le due guardie che erano in pausa. Con il suo doppio, Hanzo racconta a Tuffdy che le prove false faranno ricadere la colpa su Nagmum. Tuffdy ci crede e si tradisce. Nagmum non è presente nella scena.',
+        it: 'Nagmum è una delle guardie di [[momoze-hui-guo-rou|Momoze]]. Dopo la morte di Momoze, [[hanzo|Hanzo]] restringe i sospettati a due: Nagmum e [[tuffdy|Tuffdy]], le due guardie che erano in pausa. Con il suo doppio, Hanzo racconta a Tuffdy che le prove false faranno ricadere la colpa su Nagmum. Tuffdy ci crede e si tradisce. Nagmum non è presente nella scena.',
         en: 'Nagmum is one of [[momoze-hui-guo-rou|Momoze]]’s guards. After her death, [[hanzo|Hanzo]] narrows the suspects down to two: Nagmum and [[tuffdy|Tuffdy]], the two guards who were on break. Through his double, Hanzo tells Tuffdy that forged evidence will pin the blame on Nagmum. Tuffdy believes him and gives himself away. Nagmum is not in the scene.',
       },
     ),
