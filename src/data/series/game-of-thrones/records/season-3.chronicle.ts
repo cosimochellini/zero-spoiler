@@ -34,7 +34,7 @@ import { inBooks, onScreen } from './chronicle'
  * Mace Tyrell opens on screen only at 32, so the show stories and the book
  * stories before that episode leave him unnamed.
  *
- * The Jaime, Brienne and Harrenhal cast (#1663) comes last. The show's Locke
+ * The Jaime, Brienne and Harrenhal cast (#1663) comes next. The show's Locke
  * and the books' Brave Companions take Jaime and Brienne in different
  * scenes, so every story is one medium's. A show story sits at the Jaime
  * chapter its episode adapts (Jaime III, 165, for episodes 22 and 23; Jaime
@@ -1017,8 +1017,8 @@ export const season3Chronicles = {
       [21, 151],
       { it: 'L’ultimo cucciolo di Val', en: 'Val’s latest pet' },
       {
-        it: 'Jarl è nella tenda di [[mance-rayder|Mance Rayder]] quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Jon scambia il Magnar di Thenn per il re, finché il cantore con il liuto non si rivela Mance. Il re presenta i suoi compagni: [[styr|Styr]], la moglie [[dalla|Dalla]], la sorella di lei [[val|Val]] e Jarl, l’amante di Val, che Mance chiama l’ultimo cucciolo di lei. Poi Mance chiede di parlare con Jon da solo.',
-        en: 'Jarl is in [[mance-rayder|Mance Rayder]]’s tent when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Jon takes the Magnar of Thenn for the king, until the singer with the lute turns out to be Mance. The king introduces his companions: [[styr|Styr]], his wife [[dalla|Dalla]], her sister [[val|Val]] and Jarl, Val’s lover, whom Mance calls her latest pet. Then Mance asks to speak with Jon alone.',
+        it: 'Jarl è nella tenda di [[mance-rayder|Mance Rayder]] quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Jon scambia il Magnar di Thenn per il re, finché il cantore con il liuto non si rivela Mance. Il re presenta i suoi compagni: sua moglie [[dalla|Dalla]], la sorella di lei [[val|Val]], [[styr|Styr]] e Jarl, l’amante di Val, che Mance chiama l’ultimo cucciolo di lei. Poi Mance chiede di parlare con Jon da solo.',
+        en: 'Jarl is in [[mance-rayder|Mance Rayder]]’s tent when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Jon takes the Magnar of Thenn for the king, until the singer with the lute turns out to be Mance. The king introduces his companions: his wife [[dalla|Dalla]], her sister [[val|Val]], [[styr|Styr]] and Jarl, Val’s lover, whom Mance calls her latest pet. Then Mance asks to speak with Jon alone.',
       },
     ),
     inBooks(
