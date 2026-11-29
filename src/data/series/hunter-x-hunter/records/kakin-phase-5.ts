@@ -7,7 +7,7 @@ import type { HunterSaga } from './saga'
 /** A character's dossier in this series. */
 export type Dossier = HunterSaga['dossiers'][string]
 /** A record of this series. */
-export type Entry = HunterSaga['entries'][number]
+type Entry = HunterSaga['entries'][number]
 /** A text in both languages. */
 export type Name = Record<'en' | 'it', string>
 
