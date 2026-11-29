@@ -126,7 +126,7 @@ not silently upgrade an unresolved earlier candidate.
 | Killua Zoldyck            | Omitted from this window: only mentioned or shown in a diagram         |                     377 |
 | Vergei                    | Filed by #1142 at 361 (phase 2)                                        |                     373 |
 | Hanzo                     | Existing or earlier-phase candidate; preserve established gate         |                     372 |
-| Theta                     | Filed by #1143 at 374 (name printed beside her in the diagram)         |                     376 |
+| Theta                     | Filed by #1143 at 374 (name printed beside her in the diagram)         |                     374 |
 | Ridge                     | Filed by #1143 at 383                                                  |                     383 |
 | Basho                     | Existing or earlier-phase candidate; preserve established gate         |                     383 |
 | Giuliano                  | Filed by #1143 at 372                                                  |                     372 |

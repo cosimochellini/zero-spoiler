@@ -102,7 +102,7 @@ const FILINGS: Filing[] = [
     chapter: 372,
     name: { it: 'Nagmum', en: 'Nagmum' },
     summary: {
-      it: 'Una delle guardie di Momoze. Hanzo restringe a lui e a Tuffdy i sospettati del suo omicidio, e mente a Tuffdy dicendogli che sarà Nagmum a confessare.',
+      it: 'Una delle guardie di Momoze. Hanzo restringe a lui e a Tuffdy i sospettati dell’omicidio di Momoze, e mente a Tuffdy dicendogli che sarà Nagmum a confessare.',
       en: 'One of Momoze’s guards. Hanzo narrows the suspects in her murder down to him and Tuffdy, and tells Tuffdy, falsely, that Nagmum will confess.',
     },
     role: MOMOZE_GUARD,
