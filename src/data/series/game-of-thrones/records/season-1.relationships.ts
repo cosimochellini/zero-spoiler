@@ -12268,10 +12268,10 @@ const riverlands2 = {
   },
   rooWalder: {
     character: 'walder-frey',
-    type: { en: 'Father-in-law', it: 'Suocero' },
+    type: { en: 'Wife’s kin', it: 'Parente della moglie' },
     summary: {
-      en: 'The lord of the Twins, whose daughter Walda he has newly wed.',
-      it: 'Il lord dei Gemelli, di cui ha da poco sposato la figlia Walda.',
+      en: 'The lord of the Twins, from whose house he has newly taken a bride, Walda Frey.',
+      it: 'Il lord dei Gemelli, dalla cui casata ha da poco preso in sposa Walda Frey.',
     },
   },
 
@@ -18975,6 +18975,1658 @@ const wall3 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 3's Jaime, Brienne and Harrenhal cards for the season-1 cast (#1655):
+ * season 3 and A Storm of Swords through chapter 52. The show: "Dark Wings,
+ * Dark Words" (episode 22) to "Mhysa" (30). The books: Jaime I (chapter
+ * 145), III to VI (165, 175, 181 and 188) and Catelyn VII (195). Cleos Frey
+ * dies in Jaime III (165), Robb and Catelyn Stark at the Twins (episode 29,
+ * chapter 195); from there every card that names them is in the past tense.
+ * Varys's and Janos Slynt's cards on Jacelyn Bywater turn to the past tense
+ * in Tyrion I (148), where the books tell his death. The new characters' own
+ * cards are in `season-3.relationships.ts`.
+ */
+const harrenhal3 = {
+  // Jaime Lannister, the show
+  jaiBrienne22: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'The knight taking him to King’s Landing on a leash. He mocks her love for Renly, then grabs her spare sword and fights her on a bridge until he is spent. Bolton men take them both.',
+      it: 'La guerriera che lo porta ad Approdo del Re tenendolo legato. Lui la deride per il suo amore per Renly, poi le sfila la spada di riserva e si batte con lei su un ponte finché non ha più forze. Gli uomini dei Bolton li catturano entrambi.',
+    },
+  },
+  jaiBrienne23: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'Taken with him by Bolton men. He warns her they will rape her, then stops them by telling their leader that her father will pay her weight in sapphires.',
+      it: 'Catturata con lui dagli uomini dei Bolton. Lui la avverte che la violenteranno, poi li ferma dicendo al loro capo che il padre di lei pagherà il suo peso in zaffiri.',
+    },
+  },
+  jaiTywin23: {
+    character: 'tywin-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father. Jaime keeps promising Tywin’s gold to his captor, who cuts off his sword hand to show him that his father cannot help him.',
+      it: 'Suo padre. Jaime continua a promettere l’oro di Tywin al suo carceriere, che gli taglia la mano della spada per dimostrargli che suo padre non può aiutarlo.',
+    },
+  },
+  jaiRoose25: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The lord holding Harrenhal, angry to find him maimed. He makes Jaime wait for the news of the battle on the Blackwater before telling him that Cersei is alive.',
+      it: 'Il lord che tiene Harrenhal, irritato nel trovarlo mutilato. Fa attendere Jaime prima di dargli le notizie della battaglia delle Acque Nere e di dirgli che Cersei è viva.',
+    },
+  },
+  jaiQyburn25: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man who cuts the rot out of his stump, with no milk of the poppy. Jaime sees that he wears no maester’s chain.',
+      it: 'L’uomo che gli asporta la carne marcia dal moncherino, senza latte di papavero. Jaime nota che non porta la catena da maestro.',
+    },
+  },
+  jaiBrienne25: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'In the bath at Harrenhal he tells her why he killed King Aerys. When he faints, she catches him and calls for help.',
+      it: 'Nel bagno di Harrenhal le racconta perché ha ucciso re Aerys. Quando sviene, lei lo sorregge e chiama aiuto.',
+    },
+  },
+  jaiCersei25: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His sister, who is also his lover. Roose Bolton tells him she is alive after the battle on the Blackwater.',
+      it: 'Sua sorella, che è anche la sua amante. Roose Bolton gli dice che è viva dopo la battaglia delle Acque Nere.',
+    },
+  },
+  jaiRoose26: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The lord who will send him to King’s Landing if Jaime tells his father that Roose had no part in the lost hand. He keeps Brienne, to charge her with treason.',
+      it: 'Il lord che lo manderà ad Approdo del Re se Jaime dirà a suo padre che Roose non ha avuto parte nella mano perduta. Trattiene Brienne, per accusarla di tradimento.',
+    },
+  },
+  jaiBrienne27: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he saves', it: 'Donna che salva' },
+    summary: {
+      en: 'He promises her to keep his word to Catelyn Stark. On the road he turns back, jumps into the bear pit where she has been thrown, and takes her away with him.',
+      it: 'Le promette di mantenere la parola data a Catelyn Stark. Lungo la strada torna indietro, salta nella fossa dell’orso dove l’hanno gettata e la porta via con sé.',
+    },
+  },
+  jaiQyburn27: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The healer riding with him. He lost his chain for cutting open the living, and tells Jaime that Brienne’s captors turned down her father’s ransom.',
+      it: 'Il guaritore che viaggia con lui. Ha perso la catena per aver aperto dei vivi, e racconta a Jaime che i carcerieri di Brienne hanno rifiutato il riscatto offerto dal padre.',
+    },
+  },
+  jaiRoose27: {
+    character: 'roose-bolton',
+    type: { en: 'Lord who frees him', it: 'Lord che lo libera' },
+    summary: {
+      en: 'The lord who sends him home. Roose asks him to give his regards to Tywin, and Jaime asks him to give his own to Robb.',
+      it: 'Il lord che lo rimanda a casa. Roose gli chiede di portare i suoi saluti a Tywin, e Jaime gli chiede di portare i propri a Robb.',
+    },
+  },
+  jaiCersei30: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His sister and lover. He reaches her at last in the Red Keep, and she stares at his ragged look and his missing hand.',
+      it: 'Sua sorella e amante. La raggiunge infine nella Fortezza Rossa, e lei fissa il suo aspetto trasandato e la mano che non c’è più.',
+    },
+  },
+  // Jaime Lannister, the books
+  jaiBrienne145: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'The woman taking him down the river to King’s Landing for Catelyn Stark. When a Tully galley overtakes them she sinks it with a boulder, and says she does it only for her oath.',
+      it: 'La donna che lo porta lungo il fiume verso Approdo del Re per conto di Catelyn Stark. Quando una galea dei Tully li raggiunge la affonda con un masso, e dice di farlo solo per il suo giuramento.',
+    },
+  },
+  jaiCleos145: {
+    character: 'cleos-frey',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, sent along with them. He shaves Jaime’s head, so he will be harder to recognize.',
+      it: 'Suo cugino, mandato con loro. Gli rasa la testa, perché sia più difficile riconoscerlo.',
+    },
+  },
+  jaiCatelyn145: {
+    character: 'catelyn-stark',
+    type: { en: 'Liberator', it: 'Liberatrice' },
+    summary: {
+      en: 'The lady who freed him from Riverrun’s dungeons. Drunk and at sword point, he swore never again to fight the Starks or the Tullys, and to have her daughters sent home.',
+      it: 'La lady che lo ha liberato dalle segrete di Delta delle Acque. Ubriaco e sotto la minaccia di una spada, ha giurato di non combattere mai più gli Stark e i Tully, e di far tornare a casa le sue figlie.',
+    },
+  },
+  jaiBrienne165: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'The woman escorting him. He fights her with Cleos’s sword, still in chains, and she beats him. When the Brave Companions take them, he tries to spare her by saying Tarth will pay a high ransom.',
+      it: 'La donna che lo scorta. Si batte con lei con la spada di Cleos, ancora in catene, e lei lo sconfigge. Quando i Bravi Camerati li catturano, prova a risparmiarle il peggio dicendo che Tarth pagherà un ricco riscatto.',
+    },
+  },
+  jaiVargo165: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor who maimed him', it: 'Carceriere che lo ha mutilato' },
+    summary: {
+      en: 'The leader of the Brave Companions, who have gone over to the Starks. Jaime offers him his father’s gold, and Vargo sends Tywin a message instead: Jaime’s sword hand, cut off.',
+      it: 'Il capo dei Bravi Camerati, passati dalla parte degli Stark. Jaime gli offre l’oro di suo padre, e Vargo manda invece a Tywin un messaggio: la mano della spada di Jaime, tagliata.',
+    },
+  },
+  jaiRorge165: {
+    character: 'rorge',
+    type: { en: 'Sellsword', it: 'Mercenario' },
+    summary: {
+      en: 'One of the Brave Companions who take him. He punches Jaime in the stomach.',
+      it: 'Uno dei Bravi Camerati che lo catturano. Gli tira un pugno allo stomaco.',
+    },
+  },
+  jaiCleos165: {
+    character: 'cleos-frey',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, killed on the road when outlaws’ arrows struck him and his horse dragged him.',
+      it: 'Suo cugino, ucciso lungo la strada quando le frecce dei fuorilegge lo hanno colpito e il suo cavallo lo ha trascinato.',
+    },
+  },
+  jaiRoose175: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The northern lord holding Harrenhal. Disgusted that Vargo’s men cut off his hand, he has Qyburn clean and bind the stump.',
+      it: 'Il lord del Nord che tiene Harrenhal. Disgustato che gli uomini di Vargo gli abbiano tagliato la mano, gli fa pulire e fasciare il moncherino da Qyburn.',
+    },
+  },
+  jaiQyburn175: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man who cleans and bandages his stump on Roose Bolton’s orders. Jaime asks him to see to Brienne’s wounds too.',
+      it: 'L’uomo che gli pulisce e gli fascia il moncherino per ordine di Roose Bolton. Jaime gli chiede di occuparsi anche delle ferite di Brienne.',
+    },
+  },
+  jaiVargo175: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor who maimed him', it: 'Carceriere che lo ha mutilato' },
+    summary: {
+      en: 'The sellsword who had his hand cut off and brings him to Harrenhal. Jaime means to pay that debt.',
+      it: 'Il mercenario che gli ha fatto tagliare la mano e lo porta a Harrenhal. Jaime intende saldare quel debito.',
+    },
+  },
+  jaiBrienne175: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'The woman taken with him. When the sellswords come to rape her on the road, he shouts about her ransom loud enough for Vargo to hear, and she thanks him.',
+      it: 'La donna catturata con lui. Quando i mercenari vengono a violentarla lungo la strada, lui grida del suo riscatto abbastanza forte da farsi sentire da Vargo, e lei lo ringrazia.',
+    },
+  },
+  jaiBrienne181: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'In the bathhouse at Harrenhal he tells her why he killed King Aerys, a story he has told no one. Then the heat makes him faint, and she calls for Qyburn.',
+      it: 'Nel bagno di Harrenhal le racconta perché ha ucciso re Aerys, una storia che non ha mai raccontato a nessuno. Poi il caldo lo fa svenire, e lei chiama Qyburn.',
+    },
+  },
+  jaiRoose181: {
+    character: 'roose-bolton',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The lord who will send him to his father if Jaime clears him of the lost hand. He leaves Brienne to Vargo.',
+      it: 'Il lord che lo manderà da suo padre se Jaime lo scagionerà per la mano perduta. Lascia Brienne a Vargo.',
+    },
+  },
+  jaiVargo181: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor who maimed him', it: 'Carceriere che lo ha mutilato' },
+    summary: {
+      en: 'The sellsword who maimed him. Vargo meant to hand him over to Lord Karstark for a reward, not knowing that Robb Stark had beheaded him.',
+      it: 'Il mercenario che lo ha mutilato. Vargo voleva consegnarlo a lord Karstark in cambio di una ricompensa, senza sapere che Robb Stark lo aveva fatto decapitare.',
+    },
+  },
+  jaiRickard181: {
+    character: 'rickard-karstark',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The lord who wanted him dead for his sons. Roose Bolton tells him that Robb Stark has beheaded him.',
+      it: 'Il lord che lo voleva morto per i suoi figli. Roose Bolton gli dice che Robb Stark lo ha fatto decapitare.',
+    },
+  },
+  jaiBrienne188: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he saves', it: 'Donna che salva' },
+    summary: {
+      en: 'He turns his escort back to Harrenhal for her, and jumps into the bear pit where Vargo has thrown her. When she asks why he came back, he says he dreamed of her.',
+      it: 'Fa tornare indietro la sua scorta fino a Harrenhal per lei, e salta nella fossa dell’orso dove Vargo l’ha gettata. Quando lei gli chiede perché sia tornato, risponde di averla sognata.',
+    },
+  },
+  jaiWalton188: {
+    character: 'steelshanks-walton',
+    type: { en: 'Escort captain', it: 'Capitano della scorta' },
+    summary: {
+      en: 'The captain of the two hundred Dreadfort men taking him to King’s Landing. Jaime makes him turn back by threatening to tell his father that it was Walton who cut off his hand.',
+      it: 'Il capitano dei duecento uomini di Forte Terrore che lo portano ad Approdo del Re. Jaime lo costringe a tornare indietro minacciando di dire a suo padre che è stato Walton a tagliargli la mano.',
+    },
+  },
+  jaiQyburn188: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The healer riding with his escort. He tells Jaime that Brienne’s father has offered Vargo a ransom, and that Vargo wants more.',
+      it: 'Il guaritore che viaggia con la sua scorta. Racconta a Jaime che il padre di Brienne ha offerto un riscatto a Vargo, e che Vargo vuole di più.',
+    },
+  },
+  jaiVargo188: {
+    character: 'vargo-hoat',
+    type: { en: 'Captor who maimed him', it: 'Carceriere che lo ha mutilato' },
+    summary: {
+      en: 'The sellsword who maimed him, now holding Harrenhal, his ear bitten off by Brienne. Outnumbered, he asks Jaime to tell his father he was merciful.',
+      it: 'Il mercenario che lo ha mutilato, ora padrone di Harrenhal, con un orecchio staccato a morsi da Brienne. In inferiorità numerica, chiede a Jaime di dire a suo padre che è stato misericordioso.',
+    },
+  },
+  jaiCatelyn195: {
+    character: 'catelyn-stark',
+    type: { en: 'Liberator', it: 'Liberatrice' },
+    summary: {
+      en: 'The lady who freed him from Riverrun’s dungeons, on his oath to have her daughters sent home. She was killed at the Twins.',
+      it: 'La lady che lo ha liberato dalle segrete di Delta delle Acque, in cambio del giuramento di far tornare a casa le sue figlie. È stata uccisa alle Torri Gemelle.',
+    },
+  },
+  // Roose Bolton, the show
+  rooRobb22: {
+    character: 'robb-stark',
+    type: { en: 'Liege', it: 'Signore' },
+    summary: {
+      en: 'The king he serves. Roose brings the news that Robb’s grandfather has died and that Winterfell has burned, and Robb leaves him to hold Harrenhal.',
+      it: 'Il re che serve. Roose porta la notizia che il nonno di Robb è morto e che Grande Inverno è stata data alle fiamme, e Robb gli lascia Harrenhal da tenere.',
+    },
+  },
+  rooJaime25: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, brought to Harrenhal by his men without his sword hand. Angry at the maiming, Roose makes him wait for news of his sister.',
+      it: 'Lo Sterminatore di re, portato a Harrenhal dai suoi uomini senza la mano della spada. Irritato per la mutilazione, Roose lo fa attendere per le notizie di sua sorella.',
+    },
+  },
+  rooQyburn25: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The healer he sends for to treat Jaime’s stump.',
+      it: 'Il guaritore che fa chiamare per curare il moncherino di Jaime.',
+    },
+  },
+  rooBrienne25: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman who was escorting Jaime, brought in with him.',
+      it: 'La donna che scortava Jaime, portata lì con lui.',
+    },
+  },
+  rooJaime26: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner he frees', it: 'Prigioniero che libera' },
+    summary: {
+      en: 'The Kingslayer. Over dinner Roose agrees to send him to King’s Landing, if Jaime tells his father that Roose had no part in the lost hand.',
+      it: 'Lo Sterminatore di re. A cena Roose accetta di mandarlo ad Approdo del Re, se Jaime dirà a suo padre che Roose non ha avuto parte nella mano perduta.',
+    },
+  },
+  rooBrienne26: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Jaime’s escort, whom he keeps at Harrenhal to charge with treason.',
+      it: 'La scorta di Jaime, che trattiene a Harrenhal per accusarla di tradimento.',
+    },
+  },
+  rooRobb29: {
+    character: 'robb-stark',
+    type: { en: 'King he betrayed', it: 'Re che ha tradito' },
+    summary: {
+      en: 'The king he served. At the Twins, when the wedding feast turned into a massacre, Roose stabbed him in the heart with the Lannisters’ regards.',
+      it: 'Il re che serviva. Alle Torri Gemelle, quando il banchetto di nozze è diventato una strage, Roose lo ha pugnalato al cuore portandogli i saluti dei Lannister.',
+    },
+  },
+  rooCatelyn29: {
+    character: 'catelyn-stark',
+    type: { en: 'Lady at his side', it: 'Lady al suo fianco' },
+    summary: {
+      en: 'Robb’s mother, seated beside him at the feast. She found the mail under his sleeve and slapped him, and was killed in the massacre.',
+      it: 'La madre di Robb, seduta accanto a lui al banchetto. Ha scoperto la cotta di maglia sotto la sua manica e lo ha schiaffeggiato, ed è stata uccisa nella strage.',
+    },
+  },
+  rooWalder29: {
+    character: 'walder-frey',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The lord of the Twins, with whom he plotted against the Starks. At the wedding feast Walder gives the signal for the slaughter.',
+      it: 'Il lord delle Torri Gemelle, con cui ha tramato contro gli Stark. Al banchetto di nozze è Walder a dare il segnale della strage.',
+    },
+  },
+  rooWalder30: {
+    character: 'walder-frey',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The lord of the Twins, who gloats with him the morning after. Walder is to have Riverrun, and Roose is named Warden of the North.',
+      it: 'Il lord delle Torri Gemelle, che la mattina dopo gongola con lui. A Walder spetterà Delta delle Acque, e Roose viene nominato Protettore del Nord.',
+    },
+  },
+  rooRamsay30: {
+    character: 'ramsay-snow',
+    type: { en: 'Bastard son', it: 'Figlio bastardo' },
+    summary: {
+      en: 'His bastard son, who took Winterfell back from the ironborn by promising them mercy for Theon Greyjoy, and who has his own way of doing things. He holds Theon captive.',
+      it: 'Suo figlio bastardo, che ha ripreso Grande Inverno agli uomini di ferro promettendo loro clemenza in cambio di Theon Greyjoy, e che ha i suoi metodi. Tiene prigioniero Theon.',
+    },
+  },
+  // Roose Bolton, the books
+  rooJaime175: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, brought to him by Vargo Hoat with his sword hand cut off. Disgusted, Roose has Qyburn clean and bind the stump.',
+      it: 'Lo Sterminatore di re, che Vargo Hoat gli porta con la mano della spada tagliata. Disgustato, Roose fa pulire e fasciare il moncherino da Qyburn.',
+    },
+  },
+  rooVargo175: {
+    character: 'vargo-hoat',
+    type: { en: 'Hired captain', it: 'Capitano assoldato' },
+    summary: {
+      en: 'The sellsword captain in his pay, who brings him Jaime maimed.',
+      it: 'Il capitano mercenario al suo soldo, che gli porta Jaime mutilato.',
+    },
+  },
+  rooQyburn175: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man he sets to clean and bandage Jaime’s stump.',
+      it: 'L’uomo a cui affida la pulizia e la fasciatura del moncherino di Jaime.',
+    },
+  },
+  rooJaime181: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner he frees', it: 'Prigioniero che libera' },
+    summary: {
+      en: 'The Kingslayer. Roose will send him to his father, if Jaime tells Tywin that Roose had no part in the lost hand.',
+      it: 'Lo Sterminatore di re. Roose lo manderà da suo padre, se Jaime dirà a Tywin che Roose non ha avuto parte nella mano perduta.',
+    },
+  },
+  rooBrienne181: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Jaime’s escort, who asks him about Arya Stark. He tells her the girl was lost for a time but has been found, and leaves Brienne to Vargo.',
+      it: 'La scorta di Jaime, che gli chiede notizie di Arya Stark. Le risponde che la ragazza si era persa per un po’ ma è stata ritrovata, e lascia Brienne a Vargo.',
+    },
+  },
+  rooVargo181: {
+    character: 'vargo-hoat',
+    type: { en: 'Hired captain', it: 'Capitano assoldato' },
+    summary: {
+      en: 'The sellsword he gave Harrenhal to, a stranger who does not know the gift is poisoned. Vargo hoped to sell Jaime to Lord Karstark, whom Robb Stark has beheaded.',
+      it: 'Il mercenario a cui ha dato Harrenhal, uno straniero che non sa che il dono è avvelenato. Vargo sperava di vendere Jaime a lord Karstark, che Robb Stark ha fatto decapitare.',
+    },
+  },
+  rooWalder181: {
+    character: 'walder-frey',
+    type: { en: 'Wife’s kin', it: 'Parente della moglie' },
+    summary: {
+      en: 'The lord of the Twins, from whose house he has taken his bride, Walda Frey. Roose says he chose her because Walder offered her weight in silver.',
+      it: 'Il lord delle Torri Gemelle, dalla cui casata ha preso in sposa Walda Frey. Roose dice di averla scelta perché Walder gli ha offerto il suo peso in argento.',
+    },
+  },
+  rooJaime188: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner he frees', it: 'Prigioniero che libera' },
+    summary: {
+      en: 'The Kingslayer, whom he sends to King’s Landing under escort. Roose sends his regards to Tywin, and Jaime sends his own to Robb Stark.',
+      it: 'Lo Sterminatore di re, che manda ad Approdo del Re sotto scorta. Roose manda i suoi saluti a Tywin, e Jaime manda i propri a Robb Stark.',
+    },
+  },
+  rooWalton188: {
+    character: 'steelshanks-walton',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'The man he puts at the head of two hundred Dreadfort men, to take Jaime to King’s Landing.',
+      it: 'L’uomo che mette a capo di duecento uomini di Forte Terrore, per portare Jaime ad Approdo del Re.',
+    },
+  },
+  rooVargo188: {
+    character: 'vargo-hoat',
+    type: { en: 'Hired captain', it: 'Capitano assoldato' },
+    summary: {
+      en: 'The sellsword he leaves Harrenhal to when he marches for the Twins.',
+      it: 'Il mercenario a cui lascia Harrenhal quando marcia verso le Torri Gemelle.',
+    },
+  },
+  rooRobb195: {
+    character: 'robb-stark',
+    type: { en: 'Former liege', it: 'Ex signore' },
+    summary: {
+      en: 'The king he served in the war, killed at the Twins during the wedding feast.',
+      it: 'Il re che ha servito in guerra, ucciso alle Torri Gemelle durante il banchetto di nozze.',
+    },
+  },
+  rooCatelyn195: {
+    character: 'catelyn-stark',
+    type: { en: 'Lady at his side', it: 'Lady al suo fianco' },
+    summary: {
+      en: 'Robb’s mother, seated beside him at the wedding feast, killed in the hall.',
+      it: 'La madre di Robb, seduta accanto a lui al banchetto di nozze, uccisa nella sala.',
+    },
+  },
+  // Rorge, the books
+  rorJaime165: {
+    character: 'jaime-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, whom the Brave Companions take on the road. Rorge punches him in the stomach.',
+      it: 'Lo Sterminatore di re, che i Bravi Camerati catturano lungo la strada. Rorge gli tira un pugno allo stomaco.',
+    },
+  },
+  rorVargo165: {
+    character: 'vargo-hoat',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'The leader of the Brave Companions, whose men he rides with now.',
+      it: 'Il capo dei Bravi Camerati, con i cui uomini ora cavalca.',
+    },
+  },
+  rorBrienne165: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman escorting Jaime, seized by four of the sellswords.',
+      it: 'La donna che scortava Jaime, afferrata da quattro dei mercenari.',
+    },
+  },
+  // Varys and Janos Slynt, the books: Jacelyn Bywater in the past tense
+  varTyrion148: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'Tyrion, no longer Hand now that his father holds the office. Varys told him he served the realm, the king and him, and Tyrion never trusted him.',
+      it: 'Tyrion, che non è più Primo Cavaliere ora che la carica è di suo padre. Varys gli aveva detto di servire il regno, il re e lui, e Tyrion non si è mai fidato di lui.',
+    },
+  },
+  varJacelyn148: {
+    character: 'jacelyn-bywater',
+    type: { en: 'Man he backed', it: 'Uomo che ha sostenuto' },
+    summary: {
+      en: 'The knight he recommended to Tyrion to lead the City Watch. Jacelyn was killed by his own men in the battle on the Blackwater.',
+      it: 'Il cavaliere che aveva raccomandato a Tyrion per guidare la Guardia cittadina. Jacelyn è stato ucciso dai suoi stessi uomini nella battaglia delle Acque Nere.',
+    },
+  },
+  janTyrion148: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Hand who exiled him',
+      it: 'Primo Cavaliere che lo ha esiliato',
+    },
+    summary: {
+      en: 'The Hand at the time, who dined him, questioned him about Eddard’s death and the murder of Robert’s baby daughter, then sent him to the Wall.',
+      it: 'Il Primo Cavaliere di allora, che lo ha invitato a cena, lo ha interrogato sulla morte di Eddard e sulla figlia neonata di Robert uccisa, poi lo ha mandato alla Barriera.',
+    },
+  },
+  janJacelyn148: {
+    character: 'jacelyn-bywater',
+    type: { en: 'Successor', it: 'Successore' },
+    summary: {
+      en: 'The knight who took over the City Watch from him, met at the door as Janos was led away. He was killed by his own men in the battle on the Blackwater.',
+      it: 'Il cavaliere che gli è subentrato al comando della Guardia cittadina, incontrato sulla porta mentre Janos veniva portato via. È stato ucciso dai suoi stessi uomini nella battaglia delle Acque Nere.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 3's cards for the season-1 cast of Arya, the Brotherhood Without
+ * Banners and the Hound (#1654): season 3 and A Storm of Swords through
+ * chapter 52. The show: "Dark Wings, Dark Words" (episode 22) to "Mhysa"
+ * (30); Gendry's road to Dragonstone runs through "The Climb" (26), "The
+ * Bear and the Maiden Fair" (27), "Second Sons" (28) and "Mhysa". The
+ * books: Arya II to XI (chapters 157, 161, 166, 173, 178, 183, 187, 191,
+ * 194 and 196). Robb and Catelyn die at the Twins in episode 29 and
+ * chapter 195; every card that names them comes after, in the past tense.
+ * The Brotherhood's new characters are the books' alone, and their cards
+ * are in `season-3.relationships.ts`; show cards never name them.
+ */
+const brotherhood3 = {
+  // Arya Stark, the show
+  aryThoros22: {
+    character: 'thoros-of-myr',
+    type: { en: 'Outlaw priest', it: 'Prete fuorilegge' },
+    summary: {
+      en: 'The red priest whose outlaws find her, Gendry and Hot Pie in the woods and take them to an inn. When she tries to fence with him, he disarms her at once.',
+      it: 'Il prete rosso i cui fuorilegge trovano lei, Gendry e Frittella nel bosco e li portano in una locanda. Quando lei prova a battersi con lui, la disarma al primo colpo.',
+    },
+  },
+  arySandor22: {
+    character: 'sandor-clegane',
+    type: { en: 'Captive who unmasks her', it: 'Prigioniero che la smaschera' },
+    summary: {
+      en: 'The Hound, brought into the inn as the outlaws’ prisoner. He spots her as she tries to slip away, and tells them all who she is.',
+      it: 'Il Mastino, portato nella locanda come prigioniero dei fuorilegge. La nota mentre cerca di sgattaiolare via, e rivela a tutti chi è.',
+    },
+  },
+  aryGendry22: {
+    character: 'gendry',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The smith who fled Harrenhal with her. On the road he tells her she wasted two of her three names on guards, when she could have named the king.',
+      it: 'Il fabbro fuggito con lei da Harrenhal. Lungo la strada le dice che ha sprecato due dei suoi tre nomi per delle guardie, quando avrebbe potuto fare quello del re.',
+    },
+  },
+  aryHotPie22: {
+    character: 'hot-pie',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The baker’s boy who fled Harrenhal with her and Gendry. The outlaws feed all three of them at the inn.',
+      it: 'Il garzone di fornaio fuggito da Harrenhal con lei e Gendry. Alla locanda i fuorilegge danno da mangiare a tutti e tre.',
+    },
+  },
+  aryHotPie23: {
+    character: 'hot-pie',
+    type: { en: 'Friend left behind', it: 'Amico rimasto indietro' },
+    summary: {
+      en: 'The baker’s boy, who stays at the inn to bake for its keeper. As she rides off he gives her a loaf shaped like a direwolf.',
+      it: 'Il garzone di fornaio, che resta alla locanda a fare il pane per l’oste. Mentre lei parte le regala una pagnotta a forma di meta-lupo.',
+    },
+  },
+  arySandor23: {
+    character: 'sandor-clegane',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Hound, loaded into a cart as the outlaws’ prisoner. She asks if he remembers the last time he came to this inn; he answers that he cannot tell one inn from another.',
+      it: 'Il Mastino, caricato su un carro come prigioniero dei fuorilegge. Lei gli chiede se ricorda l’ultima volta che è passato da questa locanda; lui risponde che per lui le locande sono tutte uguali.',
+    },
+  },
+  aryThoros23: {
+    character: 'thoros-of-myr',
+    type: { en: 'Outlaw priest', it: 'Prete fuorilegge' },
+    summary: {
+      en: 'The red priest who leads the outlaws. He tells her she is not a prisoner: the riverlands are simply no place for Eddard Stark’s daughter to travel alone.',
+      it: 'Il prete rosso che guida i fuorilegge. Le dice che non è una prigioniera: le Terre dei Fiumi non sono un posto dove la figlia di Eddard Stark possa viaggiare da sola.',
+    },
+  },
+  arySandor25: {
+    character: 'sandor-clegane',
+    type: { en: 'Enemy set free', it: 'Nemico rimesso in libertà' },
+    summary: {
+      en: 'The Hound, whom she accused of killing Mycah. He wins his trial by combat against Beric, and when she goes at him with a dagger Gendry holds her back. The outlaws let him go.',
+      it: 'Il Mastino, che lei ha accusato di aver ucciso Mycah. Vince il processo per combattimento contro Beric, e quando lei gli si avventa contro con un pugnale Gendry la trattiene. I fuorilegge lo lasciano andare.',
+    },
+  },
+  aryGendry25: {
+    character: 'gendry',
+    type: { en: 'Friend who stays', it: 'Amico che resta' },
+    summary: {
+      en: 'The smith, who decides to stay and forge for the Brotherhood. She tells him she could be his family; he answers that with her he would only ever be a commoner serving a lady.',
+      it: 'Il fabbro, che decide di restare a lavorare alla forgia per la Fratellanza. Lei gli dice che potrebbe essere lei la sua famiglia; lui risponde che con lei sarebbe sempre solo un popolano al servizio di una signora.',
+    },
+  },
+  aryBeric25: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader of the Brotherhood', it: 'Capo della Fratellanza' },
+    summary: {
+      en: 'The lord who leads the outlaws, killed by the Hound in the trial and brought back by Thoros. He shows her the wounds of six deaths, and means to ransom her to her family.',
+      it: 'Il lord che guida i fuorilegge, ucciso dal Mastino nel processo e riportato in vita da Thoros. Le mostra le ferite di sei morti, e intende restituirla alla sua famiglia in cambio di un riscatto.',
+    },
+  },
+  aryThoros25: {
+    character: 'thoros-of-myr',
+    type: { en: 'Outlaw priest', it: 'Prete fuorilegge' },
+    summary: {
+      en: 'The red priest who brought Beric back. She asks him whether he could bring back a man without a head, and he tells her he does not think so.',
+      it: 'Il prete rosso che ha riportato in vita Beric. Lei gli chiede se potrebbe riportare in vita un uomo senza testa, e lui le risponde che non crede.',
+    },
+  },
+  aryMelisandre26: {
+    character: 'melisandre',
+    type: { en: 'Witch', it: 'Strega' },
+    summary: {
+      en: 'The red priestess who buys Gendry from the outlaws for two bags of gold. Arya calls her a witch; Melisandre looks into her eyes and tells her they will meet again.',
+      it: 'La sacerdotessa rossa che compra Gendry dai fuorilegge per due sacchi d’oro. Arya le dà della strega; Melisandre la guarda negli occhi e le dice che si rivedranno.',
+    },
+  },
+  aryGendry26: {
+    character: 'gendry',
+    type: { en: 'Friend taken away', it: 'Amico portato via' },
+    summary: {
+      en: 'The smith the outlaws sell to Melisandre. Her men lead him off while Arya protests.',
+      it: 'Il fabbro che i fuorilegge vendono a Melisandre. I suoi uomini lo portano via mentre Arya protesta.',
+    },
+  },
+  arySandor27: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound, who has been lying in wait in the woods. When she runs away from the outlaws he snatches her up.',
+      it: 'Il Mastino, rimasto in agguato nel bosco. Quando lei scappa dai fuorilegge, la afferra e la porta via.',
+    },
+  },
+  aryBeric27: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader she runs from', it: 'Capo da cui fugge' },
+    summary: {
+      en: 'The lord who sold Gendry, and who now puts off taking her home to raid a band of Lannister soldiers. She throws his hypocrisy in his face and runs off into the night.',
+      it: 'Il lord che ha venduto Gendry, e che ora rimanda il viaggio per riportarla a casa per assaltare dei soldati Lannister. Lei gli rinfaccia la sua ipocrisia e fugge nella notte.',
+    },
+  },
+  arySandor29: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound, who takes her to the Twins to sell her back to her family. On the way she stops him from killing a farmer. When the slaughter starts at the gates, he knocks her out and carries her off.',
+      it: 'Il Mastino, che la porta alle Torri Gemelle per rivenderla alla sua famiglia. Lungo la strada lei gli impedisce di uccidere un contadino. Quando alle porte comincia il massacro, lui la stordisce e la porta via.',
+    },
+  },
+  aryGreyWind29: {
+    character: 'grey-wind',
+    type: { en: 'Her brother’s direwolf', it: 'Il meta-lupo di suo fratello' },
+    summary: {
+      en: 'Robb’s direwolf, shot dead by crossbowmen in his cage outside the castle before she could let him out.',
+      it: 'Il meta-lupo di Robb, ucciso dai balestrieri nella sua gabbia fuori dal castello prima che lei riuscisse a liberarlo.',
+    },
+  },
+  arySandor30: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound, who rides her away from the Twins under a Frey banner. When she stabs a Frey soldier with a knife she took from him, he kills the man’s three companions.',
+      it: 'Il Mastino, che la porta via dalle Torri Gemelle sotto uno stendardo dei Frey. Quando lei pugnala un soldato Frey con un coltello che gli ha preso, lui uccide i tre compagni dell’uomo.',
+    },
+  },
+  aryRobb30: {
+    character: 'robb-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, killed at the Twins. She watched the Freys parade his body with his direwolf’s head sewn on.',
+      it: 'Suo fratello, ucciso alle Torri Gemelle. Ha visto i Frey portare in giro il suo corpo con la testa del suo meta-lupo cucita sopra.',
+    },
+  },
+  aryCatelyn30: {
+    character: 'catelyn-stark',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother, killed at the Twins before Arya could reach her.',
+      it: 'Sua madre, uccisa alle Torri Gemelle prima che Arya riuscisse a raggiungerla.',
+    },
+  },
+  aryJaqen30: {
+    character: 'jaqen-hghar',
+    type: { en: 'Helper', it: 'Alleato' },
+    summary: {
+      en: 'The man who gave her a coin. She uses it to draw a Frey soldier close, then picks it up again and says the words he taught her.',
+      it: 'L’uomo che le ha dato una moneta. La usa per attirare vicino un soldato Frey, poi la raccoglie e ripete le parole che lui le ha insegnato.',
+    },
+  },
+  // Arya Stark, the books
+  aryHarwin157: {
+    character: 'harwin',
+    type: { en: 'Her father’s man', it: 'Uomo di suo padre' },
+    summary: {
+      en: 'Her father’s man from Winterfell, who walks into the inn with the outlaws. She knows him first; when he knows her, he says her name to them all.',
+      it: 'Un uomo di suo padre a Grande Inverno, che entra nella locanda con i fuorilegge. Lei lo riconosce per prima; quando lui riconosce lei, dice a tutti il suo nome.',
+    },
+  },
+  aryTom157: {
+    character: 'tom-of-sevenstreams',
+    type: { en: 'Outlaw', it: 'Fuorilegge' },
+    summary: {
+      en: 'The singer among the three men who find her by the river. At the inn he takes their horses and gives her a paper promising three dragons after the war.',
+      it: 'Il cantante tra i tre uomini che la trovano vicino al fiume. Alla locanda si prende i loro cavalli e le dà un foglio che promette tre draghi a guerra finita.',
+    },
+  },
+  aryLem157: {
+    character: 'lem',
+    type: { en: 'Outlaw', it: 'Fuorilegge' },
+    summary: {
+      en: 'One of the three men who find her by the river. When soldiers are seen on the road, she hits him in the face with a tankard and tries to run.',
+      it: 'Uno dei tre uomini che la trovano vicino al fiume. Quando sulla strada si vedono dei soldati, lei lo colpisce in faccia con un boccale e prova a scappare.',
+    },
+  },
+  aryAnguy157: {
+    character: 'anguy',
+    type: { en: 'Archer', it: 'Arciere' },
+    summary: {
+      en: 'The archer among the three men by the river. Once she has seen what he can do with a bow, she knows she cannot fight them and agrees to go along.',
+      it: 'L’arciere tra i tre uomini vicino al fiume. Dopo aver visto cosa sa fare con l’arco, lei capisce che non può batterli e accetta di seguirli.',
+    },
+  },
+  aryGendry157: {
+    character: 'gendry',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The smith who fled Harrenhal with her; of the two boys, only he knows who she is. At the river he gives a false name, as she does.',
+      it: 'Il fabbro fuggito con lei da Harrenhal, l’unico dei due ragazzi a sapere chi è. Al fiume dà un nome falso, come lei.',
+    },
+  },
+  aryHarwin161: {
+    character: 'harwin',
+    type: {
+      en: 'Her father’s man, now an outlaw',
+      it: 'Uomo di suo padre, ora fuorilegge',
+    },
+    summary: {
+      en: 'Her father’s man, who rides with the outlaws now. He tells her how the company sent after Gregor Clegane was cut down, and when she bolts he rides her down and says he is sorry.',
+      it: 'Un uomo di suo padre, che ora cavalca con i fuorilegge. Le racconta come fu massacrata la compagnia mandata contro Gregor Clegane, e quando lei fugge la raggiunge e le chiede scusa.',
+    },
+  },
+  aryHotPie161: {
+    character: 'hot-pie',
+    type: { en: 'Friend left behind', it: 'Amico rimasto indietro' },
+    summary: {
+      en: 'The baker’s boy, who stayed at the inn to bake for its keeper. She misses him on the road.',
+      it: 'Il garzone di fornaio, rimasto alla locanda a fare il pane per l’ostessa. Lungo la strada le manca.',
+    },
+  },
+  aryBeric161: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord they take her to', it: 'Lord da cui la portano' },
+    summary: {
+      en: 'The lord the outlaws follow. They are taking her to him, as they do with every highborn captive, instead of to Riverrun.',
+      it: 'Il lord che i fuorilegge seguono. La stanno portando da lui, come fanno con ogni prigioniero di alto rango, invece che a Delta delle Acque.',
+    },
+  },
+  arySandor173: {
+    character: 'sandor-clegane',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The man the Mad Huntsman brings into the town in chains at night. She knows him on sight.',
+      it: 'L’uomo che il Cacciatore Pazzo porta in città in catene, di notte. Lei lo riconosce subito.',
+    },
+  },
+  aryMadHuntsman173: {
+    character: 'mad-huntsman',
+    type: { en: 'Hunter of men', it: 'Cacciatore di uomini' },
+    summary: {
+      en: 'The huntsman who caught the northmen starving in the town’s cages, and who brings in a new captive in chains at night.',
+      it: 'Il cacciatore che ha catturato i nordici che muoiono di fame nelle gabbie della città, e che di notte porta un nuovo prigioniero in catene.',
+    },
+  },
+  aryHarwin173: {
+    character: 'harwin',
+    type: {
+      en: 'Her father’s man, now an outlaw',
+      it: 'Uomo di suo padre, ora fuorilegge',
+    },
+    summary: {
+      en: 'Her father’s man. In the town he tells her how Eddard won a battle in its streets, while the wounded Robert hid there.',
+      it: 'L’uomo di suo padre. In città le racconta come Eddard vinse una battaglia per quelle strade, mentre Robert, ferito, vi si nascondeva.',
+    },
+  },
+  aryGendry173: {
+    character: 'gendry',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The smith who rides with her among the outlaws. At the brothel he turns down a girl who says she is King Robert’s daughter, and warns off an old man who comes after Arya.',
+      it: 'Il fabbro che viaggia con lei tra i fuorilegge. Al bordello rifiuta una ragazza che dice di essere figlia di re Robert, e allontana un vecchio che si avvicina ad Arya.',
+    },
+  },
+  arySandor178: {
+    character: 'sandor-clegane',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The Hound, brought bound before Lord Beric. She accuses him of killing Mycah. He wins the trial by combat, and when she faces him he admits the killing.',
+      it: 'Il Mastino, portato legato davanti a lord Beric. Lei lo accusa di aver ucciso Mycah. Vince il processo per combattimento, e quando lei lo affronta ammette l’omicidio.',
+    },
+  },
+  aryBeric178: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord of the outlaws', it: 'Signore dei fuorilegge' },
+    summary: {
+      en: 'The lord the outlaws serve: thin, one-eyed, his skull dented and a rope scar on his neck. The Hound cuts him down in the trial, and he stands up again, leaning on Thoros.',
+      it: 'Il lord che i fuorilegge servono: magrissimo, con un occhio solo, il cranio sfondato e il segno di una corda sul collo. Nel processo il Mastino lo abbatte, e lui si rialza appoggiandosi a Thoros.',
+    },
+  },
+  aryThoros178: {
+    character: 'thoros-of-myr',
+    type: { en: 'Red priest', it: 'Prete rosso' },
+    summary: {
+      en: 'The red priest from the tourneys at King’s Landing, so changed she hardly knows him. He says the Lord of Light has woken in him.',
+      it: 'Il prete rosso dei tornei di Approdo del Re, così cambiato che lei stenta a riconoscerlo. Dice che il Signore della Luce si è risvegliato in lui.',
+    },
+  },
+  aryMycah178: {
+    character: 'mycah',
+    type: { en: 'Friend killed', it: 'Amico ucciso' },
+    summary: {
+      en: 'The butcher’s boy. She names him as the Hound’s victim, and the Hound does not deny it.',
+      it: 'Il garzone del macellaio. Lei lo indica come vittima del Mastino, e il Mastino non lo nega.',
+    },
+  },
+  aryBeric183: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord of the outlaws', it: 'Signore dei fuorilegge' },
+    summary: {
+      en: 'The lord who let the Hound go after taking his gold. He tells her he forgets more of his past each time Thoros brings him back, and means to ransom her to her family.',
+      it: 'Il lord che ha lasciato andare il Mastino dopo avergli preso l’oro. Le dice che ogni volta che Thoros lo riporta indietro dimentica un altro pezzo del suo passato, e intende restituirla alla sua famiglia in cambio di un riscatto.',
+    },
+  },
+  aryThoros183: {
+    character: 'thoros-of-myr',
+    type: { en: 'Red priest', it: 'Prete rosso' },
+    summary: {
+      en: 'The red priest who has brought Beric back six times, by the grace of the Lord of Light, he says. When the Hound comes back for his gold, Thoros sends him away.',
+      it: 'Il prete rosso che ha riportato indietro Beric sei volte, per grazia del Signore della Luce, dice lui. Quando il Mastino torna a reclamare il suo oro, Thoros lo manda via.',
+    },
+  },
+  aryGendry183: {
+    character: 'gendry',
+    type: { en: 'Friend who stays', it: 'Amico che resta' },
+    summary: {
+      en: 'The smith, who joins the outlaws to forge for them, and whom Lord Beric knights.',
+      it: 'Il fabbro, che si unisce ai fuorilegge per lavorare alla loro forgia, e che lord Beric nomina cavaliere.',
+    },
+  },
+  arySandor183: {
+    character: 'sandor-clegane',
+    type: { en: 'Enemy set free', it: 'Nemico rimesso in libertà' },
+    summary: {
+      en: 'The Hound, freed after the trial but without his gold, to her anger. He comes back to demand it and is sent away.',
+      it: 'Il Mastino, liberato dopo il processo ma senza il suo oro, con grande rabbia di lei. Torna a pretenderlo e viene cacciato.',
+    },
+  },
+  aryEdric187: {
+    character: 'edric-dayne',
+    type: { en: 'Lord Beric’s squire', it: 'Scudiero di lord Beric' },
+    summary: {
+      en: 'The young Lord of Starfall, called Ned like her father. He saw Eddard at the Hand’s tourney, and tells her that her father loved his aunt Ashara. She does not believe him.',
+      it: 'Il giovane lord di Stelle al Tramonto, chiamato Ned come suo padre. Ha visto Eddard al torneo del Primo Cavaliere, e le racconta che suo padre amava sua zia Ashara. Lei non gli crede.',
+    },
+  },
+  aryGhost187: {
+    character: 'ghost-of-high-heart',
+    type: { en: 'Seer', it: 'Veggente' },
+    summary: {
+      en: 'The tiny old woman of High Heart, who dreams of what is to come. She shrinks from Arya and bids her leave, then tells the outlaws to look for her mother at the Twins, where there is to be a wedding.',
+      it: 'La minuscola vecchia di Cuore Alto, che sogna ciò che verrà. Si ritrae davanti ad Arya e le ordina di andarsene, poi dice ai fuorilegge di cercare sua madre alle Torri Gemelle, dove ci sarà un matrimonio.',
+    },
+  },
+  aryHarwin187: {
+    character: 'harwin',
+    type: {
+      en: 'Her father’s man, now an outlaw',
+      it: 'Uomo di suo padre, ora fuorilegge',
+    },
+    summary: {
+      en: 'Her father’s man. She asks him about Ashara, and he allows that Eddard may have loved her at Harrenhal, then tells her to let the dead lie.',
+      it: 'L’uomo di suo padre. Lei gli chiede di Ashara, e lui ammette che forse a Harrenhal Eddard l’ha amata; poi le dice di lasciare in pace i morti.',
+    },
+  },
+  arySandor187: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound, who catches her in the woods when she slips away from the outlaws at night.',
+      it: 'Il Mastino, che la cattura nel bosco quando di notte lei sfugge ai fuorilegge.',
+    },
+  },
+  aryBeric187: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord she runs from', it: 'Lord da cui fugge' },
+    summary: {
+      en: 'The lord who means to ransom her to her family. Deciding that men who would sell her are no pack of hers, she runs from his camp at night.',
+      it: 'Il lord che intende restituirla alla sua famiglia in cambio di un riscatto. Decisa che uomini pronti a venderla non sono il suo branco, di notte fugge dal suo accampamento.',
+    },
+  },
+  arySandor196: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound, who brought her to the Twins disguised as a farmer, to sell her back to her family. When the slaughter begins he tells her it is too late, and as she runs for the castle he rides her down and strikes her on the head with his axe.',
+      it: 'Il Mastino, che l’ha portata alle Torri Gemelle travestito da contadino, per rivenderla alla sua famiglia. Quando comincia il massacro le dice che è troppo tardi, e mentre lei corre verso il castello la raggiunge a cavallo e la colpisce alla testa con l’ascia.',
+    },
+  },
+  aryRobb196: {
+    character: 'robb-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, whose men were cut down at their uncle’s wedding feast. The Hound tells her he is already dead inside the castle.',
+      it: 'Suo fratello, i cui uomini sono stati massacrati alla festa di nozze dello zio. Il Mastino le dice che lui è già morto dentro il castello.',
+    },
+  },
+  aryCatelyn196: {
+    character: 'catelyn-stark',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother, who was inside the castle for the wedding. The Hound tells her she is already dead.',
+      it: 'Sua madre, che era dentro il castello per le nozze. Il Mastino le dice che è già morta.',
+    },
+  },
+  // Sandor Clegane, the show
+  sanThoros22: {
+    character: 'thoros-of-myr',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The red priest whose outlaws have taken him prisoner. He greets Thoros with an insult, and the two trade more at the inn.',
+      it: 'Il prete rosso i cui fuorilegge lo hanno fatto prigioniero. Lo accoglie con un insulto, e alla locanda i due se ne scambiano altri.',
+    },
+  },
+  sanArya22: {
+    character: 'arya-stark',
+    type: { en: 'Girl he unmasks', it: 'Ragazza che smaschera' },
+    summary: {
+      en: 'The girl trying to leave the inn unseen. He knows her, and tells the outlaws she is a Stark.',
+      it: 'La ragazza che cerca di uscire dalla locanda senza farsi vedere. Lui la riconosce, e dice ai fuorilegge che è una Stark.',
+    },
+  },
+  sanBeric25: {
+    character: 'beric-dondarrion',
+    type: { en: 'Judge and opponent', it: 'Giudice e avversario' },
+    summary: {
+      en: 'The leader of the Brotherhood, who sentences him to trial by combat and fights him with a burning sword. Sandor kills him, Thoros brings him back, and Beric lets him go with a paper promising his gold after the war.',
+      it: 'Il capo della Fratellanza, che lo condanna al processo per combattimento e lo affronta con una spada in fiamme. Sandor lo uccide, Thoros lo riporta in vita, e Beric lo lascia andare con un foglio che promette di rendergli l’oro a guerra finita.',
+    },
+  },
+  sanArya25: {
+    character: 'arya-stark',
+    type: { en: 'Accuser', it: 'Accusatrice' },
+    summary: {
+      en: 'The girl who accuses him of killing her friend Mycah. When she goes at him with a dagger after the fight, he taunts her that the god chose him over her friend.',
+      it: 'La ragazza che lo accusa di aver ucciso il suo amico Mycah. Quando dopo il duello lei gli si avventa contro con un pugnale, lui la schernisce: il dio ha scelto lui, non il suo amico.',
+    },
+  },
+  sanMycah25: {
+    character: 'mycah',
+    type: { en: 'Boy he killed', it: 'Ragazzo che ha ucciso' },
+    summary: {
+      en: 'The butcher’s boy he cut down. He admits it before the Brotherhood, and says it was not his place to question the prince’s orders.',
+      it: 'Il garzone del macellaio che ha ucciso. Lo ammette davanti alla Fratellanza, e dice che non stava a lui discutere gli ordini del principe.',
+    },
+  },
+  sanThoros25: {
+    character: 'thoros-of-myr',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The red priest who prays over the trial, then brings Beric back after Sandor kills him.',
+      it: 'Il prete rosso che prega prima del duello, poi riporta in vita Beric dopo che Sandor lo ha ucciso.',
+    },
+  },
+  sanArya27: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The Stark girl the outlaws meant to ransom. He waits in the woods near their camp and snatches her when she runs away.',
+      it: 'La ragazza Stark per cui i fuorilegge volevano un riscatto. Lui aspetta nel bosco vicino al loro accampamento e la afferra quando lei scappa.',
+    },
+  },
+  sanArya30: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The girl he took to the Twins to sell back to her family, and knocked out when the slaughter began. He carries her off under a Frey banner, and when she stabs a Frey soldier with his own knife, he kills the other three.',
+      it: 'La ragazza che ha portato alle Torri Gemelle per rivenderla alla sua famiglia, e che ha stordito quando è cominciato il massacro. La porta via sotto uno stendardo dei Frey, e quando lei pugnala un soldato Frey con il coltello di lui, lui uccide gli altri tre.',
+    },
+  },
+  sanSansa30: {
+    character: 'sansa-stark',
+    type: { en: 'Girl he saved', it: 'Ragazza che ha salvato' },
+    summary: {
+      en: 'Arya’s sister. On the road he tells Arya he once saved her from a mob in King’s Landing.',
+      it: 'La sorella di Arya. Lungo la strada lui racconta ad Arya di averla salvata una volta da una folla ad Approdo del Re.',
+    },
+  },
+  // Sandor Clegane, the books
+  sanMadHuntsman173: {
+    character: 'mad-huntsman',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The huntsman who takes him, and brings him into the town in chains at night.',
+      it: 'Il cacciatore che lo cattura, e di notte lo porta in città in catene.',
+    },
+  },
+  sanBeric178: {
+    character: 'beric-dondarrion',
+    type: { en: 'Judge and opponent', it: 'Giudice e avversario' },
+    summary: {
+      en: 'The lord of the outlaws, who judges him and fights him himself with a burning sword. Sandor’s arm burns, but he cuts Beric down, and Beric rises again.',
+      it: 'Il signore dei fuorilegge, che lo giudica e lo affronta di persona con una spada in fiamme. Il braccio di Sandor brucia, ma lui abbatte Beric, che si rialza.',
+    },
+  },
+  sanThoros178: {
+    character: 'thoros-of-myr',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The red priest he is brought before in bonds, no longer the fat man with a fake flaming sword. Thoros prays to his god before the fight.',
+      it: 'Il prete rosso davanti a cui viene portato legato, non più l’uomo grasso con la finta spada infuocata. Prima del duello Thoros prega il suo dio.',
+    },
+  },
+  sanArya178: {
+    character: 'arya-stark',
+    type: { en: 'Accuser', it: 'Accusatrice' },
+    summary: {
+      en: 'The Stark girl who accuses him of killing Mycah. The outlaws’ charges he lays at other men’s feet, but to her he admits that one.',
+      it: 'La ragazza Stark che lo accusa di aver ucciso Mycah. Le accuse dei fuorilegge lui le scarica su altri, ma a lei ammette quell’omicidio.',
+    },
+  },
+  sanMycah178: {
+    character: 'mycah',
+    type: { en: 'Boy he killed', it: 'Ragazzo che ha ucciso' },
+    summary: {
+      en: 'The butcher’s boy he killed, and admits to killing.',
+      it: 'Il garzone del macellaio che ha ucciso, e che ammette di aver ucciso.',
+    },
+  },
+  sanThoros183: {
+    character: 'thoros-of-myr',
+    type: { en: 'Keeper of his gold', it: 'Custode del suo oro' },
+    summary: {
+      en: 'The red priest who keeps the gold the outlaws took from him, and orders him off when he comes back for it.',
+      it: 'Il prete rosso che tiene l’oro che i fuorilegge gli hanno preso, e lo manda via quando torna a riprenderselo.',
+    },
+  },
+  sanBeric183: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord who freed him', it: 'Lord che lo ha liberato' },
+    summary: {
+      en: 'The lord who set him free after the trial but kept his gold. Beric tells his men Sandor would gladly kill them, but never in their sleep.',
+      it: 'Il lord che lo ha liberato dopo il processo ma gli ha tenuto l’oro. Beric dice ai suoi che Sandor li ucciderebbe volentieri, ma mai nel sonno.',
+    },
+  },
+  sanArya187: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The Stark girl the outlaws mean to ransom. He catches her in the woods as she runs from them at night.',
+      it: 'La ragazza Stark per cui i fuorilegge vogliono un riscatto. La cattura nel bosco mentre di notte lei fugge da loro.',
+    },
+  },
+  sanArya196: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The girl he brought to the Twins in a stolen wagon, to sell back to her family. When the slaughter begins he tells her it is too late, rides her down as she runs for the castle and strikes her on the head with his axe.',
+      it: 'La ragazza che ha portato alle Torri Gemelle su un carro rubato, per rivenderla alla sua famiglia. Quando comincia il massacro le dice che è troppo tardi, la raggiunge a cavallo mentre corre verso il castello e la colpisce alla testa con l’ascia.',
+    },
+  },
+  sanGregor191: {
+    character: 'gregor-clegane',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother. When Arya tells him Gregor once held her captive without knowing who she was, he promises to tell him so, right before he kills him.',
+      it: 'Suo fratello. Quando Arya gli racconta che Gregor l’ha tenuta prigioniera senza sapere chi fosse, lui promette di dirglielo, subito prima di ucciderlo.',
+    },
+  },
+  sanSansa191: {
+    character: 'sansa-stark',
+    type: { en: 'Girl he saved', it: 'Ragazza che ha salvato' },
+    summary: {
+      en: 'Arya’s sister. He tells Arya he saved her from the mob in King’s Landing.',
+      it: 'La sorella di Arya. Lui racconta ad Arya di averla salvata dalla folla ad Approdo del Re.',
+    },
+  },
+  // Gendry, the show
+  genThoros22: {
+    character: 'thoros-of-myr',
+    type: { en: 'Outlaw priest', it: 'Prete fuorilegge' },
+    summary: {
+      en: 'The red priest whose outlaws take him, Arya and Hot Pie to an inn. Thoros knows Tobho Mott and says he charged double; Gendry answers that his work was worth double.',
+      it: 'Il prete rosso i cui fuorilegge portano lui, Arya e Frittella in una locanda. Thoros conosce Tobho Mott e dice che si faceva pagare il doppio; Gendry risponde che il suo lavoro valeva il doppio.',
+    },
+  },
+  genArya22: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl who got him out of Harrenhal. He tells her she wasted her names on guards when she could have ended the war. At the inn the Hound tells the outlaws she is a Stark.',
+      it: 'La ragazza che lo ha fatto uscire da Harrenhal. Lui le dice che ha sprecato i suoi nomi per delle guardie quando avrebbe potuto mettere fine alla guerra. Alla locanda il Mastino rivela ai fuorilegge che è una Stark.',
+    },
+  },
+  genHotPie22: {
+    character: 'hot-pie',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The baker’s boy who fled Harrenhal with him and Arya.',
+      it: 'Il garzone di fornaio fuggito da Harrenhal con lui e Arya.',
+    },
+  },
+  genBeric25: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader he joins', it: 'Capo a cui si unisce' },
+    summary: {
+      en: 'The lord who leads the Brotherhood, killed by the Hound and brought back before Gendry’s eyes. Gendry stays to forge for his men, who feel to him like a family.',
+      it: 'Il lord che guida la Fratellanza, ucciso dal Mastino e riportato in vita davanti agli occhi di Gendry. Gendry resta a lavorare alla forgia per i suoi uomini, che per lui sono come una famiglia.',
+    },
+  },
+  genArya25: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl who wants him to come with her to her brother. When she offers to be his family, he tells her that with her he would just be a commoner serving his lady.',
+      it: 'La ragazza che vuole portarlo con sé da suo fratello. Quando lei si offre di essere la sua famiglia, lui le dice che con lei sarebbe solo un popolano al servizio della sua signora.',
+    },
+  },
+  genHotPie25: {
+    character: 'hot-pie',
+    type: { en: 'Friend left behind', it: 'Amico rimasto indietro' },
+    summary: {
+      en: 'The baker’s boy, who stayed at the inn to bake for its keeper.',
+      it: 'Il garzone di fornaio, rimasto alla locanda a fare il pane per l’oste.',
+    },
+  },
+  genMelisandre26: {
+    character: 'melisandre',
+    type: { en: 'Buyer', it: 'Acquirente' },
+    summary: {
+      en: 'The red priestess who comes to the Brotherhood’s camp and takes him away for two bags of gold.',
+      it: 'La sacerdotessa rossa che arriva all’accampamento della Fratellanza e lo porta via per due sacchi d’oro.',
+    },
+  },
+  genBeric26: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader who sells him', it: 'Capo che lo vende' },
+    summary: {
+      en: 'The lord he chose to serve, who hands him over to Melisandre for gold.',
+      it: 'Il lord che aveva scelto di servire, e che lo consegna a Melisandre in cambio d’oro.',
+    },
+  },
+  genArya26: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl who protests as Melisandre’s men lead him away.',
+      it: 'La ragazza che protesta mentre gli uomini di Melisandre lo portano via.',
+    },
+  },
+  genMelisandre27: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess taking him by ship to Dragonstone. Sailing past the Red Keep, she tells him he is King Robert’s bastard.',
+      it: 'La sacerdotessa rossa che lo porta per mare a Roccia del Drago. Passando davanti alla Fortezza Rossa, gli dice che è il bastardo di re Robert.',
+    },
+  },
+  genRobert27: {
+    character: 'robert-baratheon',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'The late king, whom Melisandre names as his father.',
+      it: 'Il defunto re, che Melisandre indica come suo padre.',
+    },
+  },
+  genMelisandre28: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess who has him fed, bathed and dressed at Dragonstone. She seduces him, ties him to the bed and puts leeches on him.',
+      it: 'La sacerdotessa rossa che a Roccia del Drago lo fa nutrire, lavare e vestire. Lo seduce, lo lega al letto e gli mette addosso delle sanguisughe.',
+    },
+  },
+  genStannis28: {
+    character: 'stannis-baratheon',
+    type: { en: 'King who uses his blood', it: 'Re che usa il suo sangue' },
+    summary: {
+      en: 'Robert’s brother, who looks him over when he arrives. Stannis throws the leeches full of his blood into the fire, naming three rival kings.',
+      it: 'Il fratello di Robert, che lo squadra al suo arrivo. Stannis getta nel fuoco le sanguisughe piene del suo sangue, nominando tre re rivali.',
+    },
+  },
+  genDavos30: {
+    character: 'davos-seaworth',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'The knight who visits him in his cell and talks with him of growing up in Flea Bottom, then frees him with a rowboat and the way to King’s Landing.',
+      it: 'Il cavaliere che va a trovarlo in cella e parla con lui di com’era crescere a Fondo delle Pulci, poi lo libera con una barca a remi e la rotta per Approdo del Re.',
+    },
+  },
+  genStannis30: {
+    character: 'stannis-baratheon',
+    type: { en: 'King who uses his blood', it: 'Re che usa il suo sangue' },
+    summary: {
+      en: 'Robert’s brother, who meant to sacrifice him once the leeches seemed to work.',
+      it: 'Il fratello di Robert, che voleva sacrificarlo dopo che le sanguisughe sembravano aver funzionato.',
+    },
+  },
+  genMelisandre30: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess who meant to burn him for his king’s blood.',
+      it: 'La sacerdotessa rossa che voleva bruciarlo per il suo sangue di re.',
+    },
+  },
+  // Gendry, the books
+  genArya157: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he fled Harrenhal with. When three outlaws find them by the river, both of them give false names.',
+      it: 'La ragazza con cui è fuggito da Harrenhal. Quando tre fuorilegge li trovano vicino al fiume, tutti e due danno nomi falsi.',
+    },
+  },
+  genHotPie157: {
+    character: 'hot-pie',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The baker’s boy who fled Harrenhal with him. He gives the outlaws his real name.',
+      it: 'Il garzone di fornaio fuggito con lui da Harrenhal. Ai fuorilegge dà il suo vero nome.',
+    },
+  },
+  genTom157: {
+    character: 'tom-of-sevenstreams',
+    type: { en: 'Outlaw', it: 'Fuorilegge' },
+    summary: {
+      en: 'The singer who leads the outlaws to the inn. He says the horses are safe, but Gendry stays in the stable to watch them, and runs in to warn of soldiers on the road.',
+      it: 'Il cantante che guida i fuorilegge alla locanda. Dice che i cavalli sono al sicuro, ma Gendry resta nella stalla a sorvegliarli, e corre dentro ad avvertire che sulla strada arrivano dei soldati.',
+    },
+  },
+  genThoros166: {
+    character: 'thoros-of-myr',
+    type: { en: 'Charlatan', it: 'Ciarlatano' },
+    summary: {
+      en: 'The red priest the outlaws are looking for. Gendry tells Arya his flaming sword was a cheat: plain steel coated in wildfire.',
+      it: 'Il prete rosso che i fuorilegge stanno cercando. Gendry spiega ad Arya che la sua spada fiammeggiante era un trucco: acciaio qualunque coperto di altofuoco.',
+    },
+  },
+  genArya166: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he rides with among the outlaws. In the smithy at Acorn Hall they get into a fight for fun, and she tears the dress Lady Smallwood gave her.',
+      it: 'La ragazza con cui viaggia tra i fuorilegge. Nella forgia di Sala delle Ghiande fanno una zuffa per gioco, e lei strappa il vestito che le ha dato lady Smallwood.',
+    },
+  },
+  genHotPie166: {
+    character: 'hot-pie',
+    type: { en: 'Friend left behind', it: 'Amico rimasto indietro' },
+    summary: {
+      en: 'The baker’s boy, who stayed behind at the inn to bake.',
+      it: 'Il garzone di fornaio, rimasto alla locanda a fare il pane.',
+    },
+  },
+  genBeric183: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord who knights him', it: 'Lord che lo nomina cavaliere' },
+    summary: {
+      en: 'The lord of the outlaws. Gendry joins them as their smith, and Beric knights him.',
+      it: 'Il signore dei fuorilegge. Gendry si unisce a loro come fabbro, e Beric lo nomina cavaliere.',
+    },
+  },
+  genArya183: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he fled Harrenhal with. He stays with the outlaws, who mean to ransom her to her family.',
+      it: 'La ragazza con cui è fuggito da Harrenhal. Lui resta con i fuorilegge, che intendono restituirla alla sua famiglia in cambio di un riscatto.',
+    },
+  },
+  // Hot Pie, the show
+  hotArya23: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he fled Harrenhal with, revealed at the inn as a Stark. He stays behind, and gives her a loaf he baked in the shape of a direwolf.',
+      it: 'La ragazza con cui è fuggito da Harrenhal, che alla locanda si scopre essere una Stark. Lui resta indietro, e le regala una pagnotta a forma di meta-lupo.',
+    },
+  },
+  hotGendry23: {
+    character: 'gendry',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The smith who fled Harrenhal with him. They wish each other well as Gendry and Arya ride off with the outlaws.',
+      it: 'Il fabbro fuggito con lui da Harrenhal. Si augurano buona fortuna mentre Gendry e Arya partono con i fuorilegge.',
+    },
+  },
+  hotThoros23: {
+    character: 'thoros-of-myr',
+    type: { en: 'Outlaw priest', it: 'Prete fuorilegge' },
+    summary: {
+      en: 'The red priest whose outlaws brought him to the inn. Thoros pays for their meals by leaving him there to bake for the innkeeper.',
+      it: 'Il prete rosso i cui fuorilegge lo hanno portato alla locanda. Thoros paga i loro pasti lasciandolo lì a fare il pane per l’oste.',
+    },
+  },
+  // Hot Pie, the books
+  hotTom157: {
+    character: 'tom-of-sevenstreams',
+    type: { en: 'Outlaw singer', it: 'Cantante fuorilegge' },
+    summary: {
+      en: 'The singer who finds them by the river. On the road to the inn Hot Pie sings with him.',
+      it: 'Il cantante che li trova vicino al fiume. Sulla strada per la locanda Frittella canta con lui.',
+    },
+  },
+  hotAnguy157: {
+    character: 'anguy',
+    type: { en: 'Archer', it: 'Arciere' },
+    summary: {
+      en: 'The archer among the three outlaws, who shows them how well he shoots.',
+      it: 'L’arciere dei tre fuorilegge, che mostra loro quanto tira bene.',
+    },
+  },
+  hotArya157: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he fled Harrenhal with, whose real name he does not know. At the inn, a man of her father’s tells everyone who she is.',
+      it: 'La ragazza con cui è fuggito da Harrenhal, di cui non conosce il vero nome. Alla locanda un uomo di suo padre rivela a tutti chi è.',
+    },
+  },
+  hotGendry157: {
+    character: 'gendry',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The smith who fled Harrenhal with him, and who keeps watch over the horses at the inn.',
+      it: 'Il fabbro fuggito con lui da Harrenhal, che alla locanda resta a sorvegliare i cavalli.',
+    },
+  },
+  // Beric Dondarrion, the show
+  berThoros24: {
+    character: 'thoros-of-myr',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The red priest whose party brings him the Hound as a prisoner. Beric has taken up the faith Thoros preaches.',
+      it: 'Il prete rosso il cui gruppo gli porta il Mastino prigioniero. Beric ha abbracciato la fede che Thoros predica.',
+    },
+  },
+  berSandor24: {
+    character: 'sandor-clegane',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The Hound, brought before the Brotherhood to answer for the Lannisters’ crimes. When Arya accuses him of killing Mycah, Beric sentences him to trial by combat and names himself as his opponent.',
+      it: 'Il Mastino, portato davanti alla Fratellanza a rispondere dei crimini dei Lannister. Quando Arya lo accusa di aver ucciso Mycah, Beric lo condanna al processo per combattimento e sceglie se stesso come avversario.',
+    },
+  },
+  berArya24: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'The daughter of the Hand who sent him out, brought to the Brotherhood’s cave. Her charge against the Hound is the one he is tried for.',
+      it: 'La figlia del Primo Cavaliere che lo ha mandato in missione, portata nella grotta della Fratellanza. L’accusa che lei muove al Mastino è quella per cui lui verrà processato.',
+    },
+  },
+  berSandor25: {
+    character: 'sandor-clegane',
+    type: { en: 'Opponent', it: 'Avversario' },
+    summary: {
+      en: 'The Hound, who kills him in the trial by combat. Brought back, Beric keeps his word: he takes the Hound’s gold for the cause and lets him go.',
+      it: 'Il Mastino, che lo uccide nel processo per combattimento. Tornato in vita, Beric mantiene la parola: gli prende l’oro per la causa e lo lascia andare.',
+    },
+  },
+  berThoros25: {
+    character: 'thoros-of-myr',
+    type: { en: 'Priest who revives him', it: 'Prete che lo riporta in vita' },
+    summary: {
+      en: 'The red priest who has brought him back from death six times, the last after the Hound’s blow. Each time Beric remembers less of who he was.',
+      it: 'Il prete rosso che lo ha riportato indietro dalla morte sei volte, l’ultima dopo il colpo del Mastino. Ogni volta Beric ricorda meno di chi era.',
+    },
+  },
+  berArya25: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, whom the Brotherhood means to ransom to her family for the gold it needs. He tells her he would not wish a life like his on her father.',
+      it: 'La figlia di Eddard, che la Fratellanza intende restituire alla sua famiglia in cambio dell’oro che le serve. Lui le dice che non augurerebbe a suo padre una vita come la sua.',
+    },
+  },
+  berMelisandre26: {
+    character: 'melisandre',
+    type: { en: 'Red priestess', it: 'Sacerdotessa rossa' },
+    summary: {
+      en: 'The red priestess who examines him, astonished at his six deaths, and buys Gendry from the Brotherhood for gold.',
+      it: 'La sacerdotessa rossa che lo esamina, sbalordita dalle sue sei morti, e compra Gendry dalla Fratellanza in cambio d’oro.',
+    },
+  },
+  berGendry26: {
+    character: 'gendry',
+    type: { en: 'Smith he sells', it: 'Fabbro che vende' },
+    summary: {
+      en: 'The young smith who stayed to forge for the Brotherhood. Beric sells him to Melisandre.',
+      it: 'Il giovane fabbro rimasto a lavorare alla forgia per la Fratellanza. Beric lo vende a Melisandre.',
+    },
+  },
+  berArya27: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, who turns on him for selling Gendry. When he delays her return to raid a Lannister company, she runs away.',
+      it: 'La figlia di Eddard, che gli si rivolta contro per aver venduto Gendry. Quando lui rimanda il suo ritorno per assaltare una compagnia di Lannister, lei scappa.',
+    },
+  },
+  // Beric Dondarrion, the books
+  berSandor178: {
+    character: 'sandor-clegane',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The Hound, brought bound to the hollow hill. Beric judges him and fights him himself; the Hound cuts him down, and Beric gets up again, alive.',
+      it: 'Il Mastino, portato legato alla collina cava. Beric lo giudica e lo affronta di persona; il Mastino lo abbatte, e Beric si rialza vivo.',
+    },
+  },
+  berThoros178: {
+    character: 'thoros-of-myr',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The red priest at his side, who prays before the trial and holds him up after it.',
+      it: 'Il prete rosso al suo fianco, che prega prima del duello e lo sorregge dopo.',
+    },
+  },
+  berArya178: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'The Stark girl his outlaws bring in. The Hound does not deny her charge that he murdered Mycah.',
+      it: 'La ragazza Stark che i suoi fuorilegge portano da lui. Il Mastino non nega la sua accusa di aver ucciso Mycah.',
+    },
+  },
+  berThoros183: {
+    character: 'thoros-of-myr',
+    type: { en: 'Priest who revives him', it: 'Prete che lo riporta in vita' },
+    summary: {
+      en: 'The red priest who has brought him back six times. Beric asks him how many; Thoros warns that a seventh may be the end of them both.',
+      it: 'Il prete rosso che lo ha riportato indietro sei volte. Beric gli chiede quante; Thoros avverte che la settima potrebbe essere la fine di entrambi.',
+    },
+  },
+  berArya183: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'The Stark girl he means to ransom to her family. He tells her he can hardly remember his past, or find the way to his own home.',
+      it: 'La ragazza Stark che intende restituire alla sua famiglia in cambio di un riscatto. Le dice che ricorda a stento il suo passato, e che non saprebbe ritrovare la strada di casa.',
+    },
+  },
+  berGendry183: {
+    character: 'gendry',
+    type: { en: 'Smith he knights', it: 'Fabbro che nomina cavaliere' },
+    summary: {
+      en: 'The young smith who joins the outlaws to forge for them. Beric knights him.',
+      it: 'Il giovane fabbro che si unisce ai fuorilegge per lavorare alla forgia. Beric lo nomina cavaliere.',
+    },
+  },
+  berSandor183: {
+    character: 'sandor-clegane',
+    type: { en: 'Man he freed', it: 'Uomo che ha liberato' },
+    summary: {
+      en: 'The Hound, freed after the trial without his gold. When he comes back for it and leaves empty-handed, Beric tells his men Sandor would kill them, but never in their sleep.',
+      it: 'Il Mastino, liberato dopo il processo senza il suo oro. Quando torna a reclamarlo e se ne va a mani vuote, Beric dice ai suoi che Sandor li ucciderebbe, ma mai nel sonno.',
+    },
+  },
+  berGhost187: {
+    character: 'ghost-of-high-heart',
+    type: { en: 'Seer', it: 'Veggente' },
+    summary: {
+      en: 'The old dwarf woman of High Heart, who says he smells of the grave, and trades him her dreams for a song.',
+      it: 'La vecchia nana di Cuore Alto, che dice che lui sa di tomba, e gli cede i suoi sogni in cambio di una canzone.',
+    },
+  },
+  berEdric187: {
+    character: 'edric-dayne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'The young Lord of Starfall, who squired for him at the Hand’s tourney and still does.',
+      it: 'Il giovane lord di Stelle al Tramonto, che gli faceva da scudiero al torneo del Primo Cavaliere e glielo fa ancora.',
+    },
+  },
+  berArya187: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'The Stark girl he is taking to Riverrun to ransom. The seer tells him to look for her mother at the Twins instead; that night Arya slips away.',
+      it: 'La ragazza Stark che sta portando a Delta delle Acque per il riscatto. La veggente gli dice di cercare piuttosto sua madre alle Torri Gemelle; quella notte Arya scappa.',
+    },
+  },
+  // Thoros of Myr, the show
+  thoArya22: {
+    character: 'arya-stark',
+    type: { en: 'Girl he takes in', it: 'Ragazza che accoglie' },
+    summary: {
+      en: 'A girl he finds in the woods with two boys and takes to an inn. She fences with him and he disarms her; then the Hound tells him she is a Stark.',
+      it: 'Una ragazza che trova nel bosco con due ragazzi e porta in una locanda. Lei incrocia la spada con lui e lui la disarma; poi il Mastino gli rivela che è una Stark.',
+    },
+  },
+  thoGendry22: {
+    character: 'gendry',
+    type: { en: 'Young smith', it: 'Giovane fabbro' },
+    summary: {
+      en: 'A young smith trained by Tobho Mott. Thoros says Mott charged double; Gendry says his work was worth it.',
+      it: 'Un giovane fabbro che ha imparato il mestiere da Tobho Mott. Thoros dice che Mott si faceva pagare il doppio; Gendry risponde che lo valeva.',
+    },
+  },
+  thoSandor22: {
+    character: 'sandor-clegane',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Hound, brought to the inn as the Brotherhood’s prisoner. The two trade insults.',
+      it: 'Il Mastino, portato alla locanda come prigioniero della Fratellanza. I due si scambiano insulti.',
+    },
+  },
+  thoBeric25: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader he revives', it: 'Capo che riporta in vita' },
+    summary: {
+      en: 'The lord who leads the Brotherhood. Killed by the Hound in the trial, he comes back through Thoros’s prayers, for the sixth time.',
+      it: 'Il lord che guida la Fratellanza. Ucciso dal Mastino nel processo, torna in vita grazie alle preghiere di Thoros, per la sesta volta.',
+    },
+  },
+  thoSandor25: {
+    character: 'sandor-clegane',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The Hound, whom the Brotherhood tries for Mycah’s death. Thoros asks the Lord of Light to judge him; he wins and is set free.',
+      it: 'Il Mastino, che la Fratellanza processa per la morte di Mycah. Thoros chiede al Signore della Luce di giudicarlo; lui vince e viene lasciato andare.',
+    },
+  },
+  thoArya25: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard Stark’s daughter, whom the Brotherhood means to ransom. She asks him whether he could bring back a man without a head; he does not think so.',
+      it: 'La figlia di Eddard Stark, per cui la Fratellanza vuole un riscatto. Lei gli chiede se potrebbe riportare in vita un uomo senza testa; lui non crede.',
+    },
+  },
+  thoGendry25: {
+    character: 'gendry',
+    type: { en: 'Young smith', it: 'Giovane fabbro' },
+    summary: {
+      en: 'The young smith, who mends armor for the Brotherhood and chooses to stay with it.',
+      it: 'Il giovane fabbro, che ripara armature per la Fratellanza e sceglie di restare con loro.',
+    },
+  },
+  thoMelisandre26: {
+    character: 'melisandre',
+    type: { en: 'Fellow priest', it: 'Consorella' },
+    summary: {
+      en: 'The red priestess who asks what became of his mission to convert King Robert; he says he failed. She is shaken that his prayers bring Beric back, and buys Gendry for gold.',
+      it: 'La sacerdotessa rossa che gli chiede che fine abbia fatto la sua missione di convertire re Robert; lui risponde che ha fallito. Lei è turbata che le sue preghiere riportino in vita Beric, e compra Gendry in cambio d’oro.',
+    },
+  },
+  thoGendry26: {
+    character: 'gendry',
+    type: { en: 'Young smith', it: 'Giovane fabbro' },
+    summary: {
+      en: 'The young smith the Brotherhood hands over to Melisandre.',
+      it: 'Il giovane fabbro che la Fratellanza consegna a Melisandre.',
+    },
+  },
+  // Thoros of Myr, the books
+  thoSandor178: {
+    character: 'sandor-clegane',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Hound, brought before him in bonds at the hollow hill. Thoros prays to the Lord of Light before the trial by combat.',
+      it: 'Il Mastino, portato legato davanti a lui alla collina cava. Prima del processo per combattimento Thoros prega il Signore della Luce.',
+    },
+  },
+  thoBeric178: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader', it: 'Comandante' },
+    summary: {
+      en: 'The lord he follows. The Hound cuts him down in the trial, and he stands again, leaning on Thoros.',
+      it: 'Il lord che segue. Nel processo il Mastino lo abbatte, e lui si rialza appoggiandosi a Thoros.',
+    },
+  },
+  thoArya178: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'The Stark girl who knew him as a fat priest with a fake flaming sword, and hardly knows him now.',
+      it: 'La ragazza Stark che lo ricordava come un prete grasso con una finta spada fiammeggiante, e che ora stenta a riconoscerlo.',
+    },
+  },
+  thoBeric183: {
+    character: 'beric-dondarrion',
+    type: { en: 'Leader he revives', it: 'Capo che riporta in vita' },
+    summary: {
+      en: 'The lord he has brought back six times, by the Lord of Light’s will, he says. He fears a seventh time may be the end of them both.',
+      it: 'Il lord che ha riportato indietro sei volte, per volontà del Signore della Luce, dice lui. Teme che la settima possa essere la fine di entrambi.',
+    },
+  },
+  thoSandor183: {
+    character: 'sandor-clegane',
+    type: { en: 'Man he sends away', it: 'Uomo che manda via' },
+    summary: {
+      en: 'The Hound, who comes back for the gold the outlaws took from him. Thoros refuses it and orders him away.',
+      it: 'Il Mastino, che torna a riprendersi l’oro preso dai fuorilegge. Thoros glielo nega e gli ordina di andarsene.',
+    },
+  },
+  // Harwin (books only)
+  harArya157: {
+    character: 'arya-stark',
+    type: { en: 'Lord Eddard’s daughter', it: 'Figlia di lord Eddard' },
+    summary: {
+      en: 'The girl at the inn who knows him before he knows her. When he does, he says her name aloud to the outlaws.',
+      it: 'La ragazza alla locanda che lo riconosce prima che lui riconosca lei. Quando ci arriva, dice il suo nome ad alta voce davanti ai fuorilegge.',
+    },
+  },
+  harArya161: {
+    character: 'arya-stark',
+    type: { en: 'Lord Eddard’s daughter', it: 'Figlia di lord Eddard' },
+    summary: {
+      en: 'Lord Eddard’s daughter, who tells him how his father died. He tells her of the trap at the Mummer’s Ford, and when she tries to flee he catches her and says he is sorry.',
+      it: 'La figlia di lord Eddard, che gli racconta come è morto suo padre. Lui le racconta della trappola al Mummer’s Ford, e quando lei prova a fuggire la raggiunge e le chiede scusa.',
+    },
+  },
+  harBeric161: {
+    character: 'beric-dondarrion',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'The lord he rode with against Gregor Clegane. Run through with a lance at the Mummer’s Ford, Beric lived because Thoros saved him, and he leads the outlaws who still fight in King Robert’s name.',
+      it: 'Il lord con cui partì contro Gregor Clegane. Trafitto da una lancia al Mummer’s Ford, Beric è sopravvissuto perché Thoros lo ha salvato, e guida i fuorilegge che combattono ancora nel nome di re Robert.',
+    },
+  },
+  harArya187: {
+    character: 'arya-stark',
+    type: { en: 'Lord Eddard’s daughter', it: 'Figlia di lord Eddard' },
+    summary: {
+      en: 'Lord Eddard’s daughter, whom the outlaws mean to ransom. She asks him whether her father loved Ashara; he allows it may have been so at Harrenhal, and tells her to let the dead lie.',
+      it: 'La figlia di lord Eddard, per cui i fuorilegge vogliono un riscatto. Gli chiede se suo padre amasse Ashara; lui ammette che a Harrenhal potrebbe essere andata così, e le dice di lasciare in pace i morti.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -21507,6 +23159,163 @@ export const season1Relationships = {
         riverlands2.aryHotPieRide,
       ],
     },
+    // Stage 3 (#1654): the Brotherhood, the Hound and the Twins. The
+    // show: episodes 22 to 30. The books: Arya II to XI (chapters 157 to
+    // 196).
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'episode',
+      value: [
+        brotherhood3.aryThoros22,
+        brotherhood3.arySandor22,
+        brotherhood3.aryGendry22,
+        brotherhood3.aryHotPie22,
+      ],
+    },
+    {
+      episode: 23,
+      chapter: 161,
+      source: 'episode',
+      value: [
+        brotherhood3.aryHotPie23,
+        brotherhood3.arySandor23,
+        brotherhood3.aryThoros23,
+        brotherhood3.aryGendry22,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 178,
+      source: 'episode',
+      value: [
+        brotherhood3.arySandor25,
+        brotherhood3.aryGendry25,
+        brotherhood3.aryBeric25,
+        brotherhood3.aryThoros25,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 183,
+      source: 'episode',
+      value: [
+        brotherhood3.aryMelisandre26,
+        brotherhood3.aryGendry26,
+        brotherhood3.aryBeric25,
+        brotherhood3.aryThoros25,
+        brotherhood3.arySandor25,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'episode',
+      value: [
+        brotherhood3.arySandor27,
+        brotherhood3.aryBeric27,
+        brotherhood3.aryGendry26,
+        brotherhood3.aryMelisandre26,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 196,
+      source: 'episode',
+      value: [brotherhood3.arySandor29, brotherhood3.aryGreyWind29],
+    },
+    {
+      episode: 30,
+      chapter: 196,
+      source: 'episode',
+      value: [
+        brotherhood3.arySandor30,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+        brotherhood3.aryJaqen30,
+        brotherhood3.aryGreyWind29,
+      ],
+    },
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'chapter',
+      value: [
+        brotherhood3.aryHarwin157,
+        brotherhood3.aryTom157,
+        brotherhood3.aryLem157,
+        brotherhood3.aryAnguy157,
+        brotherhood3.aryGendry157,
+      ],
+    },
+    {
+      episode: 23,
+      chapter: 161,
+      source: 'chapter',
+      value: [
+        brotherhood3.aryHarwin161,
+        brotherhood3.aryHotPie161,
+        brotherhood3.aryBeric161,
+        brotherhood3.aryTom157,
+        brotherhood3.aryGendry157,
+      ],
+    },
+    {
+      episode: 24,
+      chapter: 173,
+      source: 'chapter',
+      value: [
+        brotherhood3.arySandor173,
+        brotherhood3.aryMadHuntsman173,
+        brotherhood3.aryHarwin173,
+        brotherhood3.aryGendry173,
+      ],
+    },
+    {
+      episode: 24,
+      chapter: 178,
+      source: 'chapter',
+      value: [
+        brotherhood3.arySandor178,
+        brotherhood3.aryBeric178,
+        brotherhood3.aryThoros178,
+        brotherhood3.aryMycah178,
+        brotherhood3.aryGendry173,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 183,
+      source: 'chapter',
+      value: [
+        brotherhood3.aryBeric183,
+        brotherhood3.aryThoros183,
+        brotherhood3.aryGendry183,
+        brotherhood3.arySandor183,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'chapter',
+      value: [
+        brotherhood3.aryEdric187,
+        brotherhood3.aryGhost187,
+        brotherhood3.aryHarwin187,
+        brotherhood3.arySandor187,
+        brotherhood3.aryBeric187,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 196,
+      source: 'chapter',
+      value: [
+        brotherhood3.arySandor196,
+        brotherhood3.aryRobb196,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
   ],
   // The show has Jaime push him at the end of episode 1, his gate; the
   // book does it in Bran II (chapter 9).
@@ -22845,6 +24654,109 @@ export const season1Relationships = {
         riverlands2.rooWalder,
       ],
     },
+    // Stage 3 (#1655). The show: "Dark Wings, Dark Words" (22) to "Mhysa"
+    // (30); Robb and Catelyn die at the Twins in "The Rains of Castamere"
+    // (29), where the show has Roose kill Robb. The books: Jaime IV to VI
+    // (175, 181 and 188) and Catelyn VII (195), whose cards name no killer
+    // (owner, 2026-11-28).
+    {
+      episode: 22,
+      chapter: 165,
+      source: 'episode',
+      value: [harrenhal3.rooRobb22],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'episode',
+      value: [
+        harrenhal3.rooJaime25,
+        harrenhal3.rooQyburn25,
+        harrenhal3.rooBrienne25,
+        harrenhal3.rooRobb22,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 181,
+      source: 'episode',
+      value: [
+        harrenhal3.rooJaime26,
+        harrenhal3.rooBrienne26,
+        harrenhal3.rooQyburn25,
+        harrenhal3.rooRobb22,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'episode',
+      value: [
+        harrenhal3.rooRobb29,
+        harrenhal3.rooCatelyn29,
+        harrenhal3.rooWalder29,
+        harrenhal3.rooJaime26,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 196,
+      source: 'episode',
+      value: [
+        harrenhal3.rooWalder30,
+        harrenhal3.rooRamsay30,
+        harrenhal3.rooRobb29,
+        harrenhal3.rooCatelyn29,
+        harrenhal3.rooJaime26,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'chapter',
+      value: [
+        harrenhal3.rooJaime175,
+        harrenhal3.rooVargo175,
+        harrenhal3.rooQyburn175,
+        riverlands2.rooWalder,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 181,
+      source: 'chapter',
+      value: [
+        harrenhal3.rooJaime181,
+        harrenhal3.rooBrienne181,
+        harrenhal3.rooVargo181,
+        harrenhal3.rooWalder181,
+        harrenhal3.rooQyburn175,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal3.rooJaime188,
+        harrenhal3.rooWalton188,
+        harrenhal3.rooVargo188,
+        harrenhal3.rooWalder181,
+        harrenhal3.rooQyburn175,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'chapter',
+      value: [
+        harrenhal3.rooRobb195,
+        harrenhal3.rooCatelyn195,
+        harrenhal3.rooWalder181,
+        harrenhal3.rooJaime188,
+        harrenhal3.rooWalton188,
+      ],
+    },
   ],
   // Show: "The Pointy End" gives him the vanguard, and "Fire and Blood" has
   // him among the lords who name Robb king. Books: Catelyn VIII, at the
@@ -23029,6 +24941,41 @@ export const season1Relationships = {
       chapter: 66,
       source: 'chapter',
       value: [north.harEddardDead, north.harBericPast, north.harHullenDead],
+    },
+    // Stage 3 (#1654): Arya II, III and VIII (chapters 157, 161 and
+    // 187).
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'chapter',
+      value: [
+        brotherhood3.harArya157,
+        north.harBericPast,
+        north.harEddardDead,
+        north.harHullenDead,
+      ],
+    },
+    {
+      episode: 23,
+      chapter: 161,
+      source: 'chapter',
+      value: [
+        brotherhood3.harArya161,
+        brotherhood3.harBeric161,
+        north.harEddardDead,
+        north.harHullenDead,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'chapter',
+      value: [
+        brotherhood3.harArya187,
+        brotherhood3.harBeric161,
+        north.harEddardDead,
+        north.harHullenDead,
+      ],
     },
   ],
   'alyn': [
@@ -24790,6 +26737,139 @@ export const season1Relationships = {
         riverlands2.jaiRickard129,
       ],
     },
+    // Stage 3 (#1655). The show: "Dark Wings, Dark Words" (22) to "Mhysa"
+    // (30). The books: Jaime I (145), III to VI (165, 175, 181 and 188),
+    // and Catelyn VII (195), where Catelyn dies.
+    {
+      episode: 22,
+      chapter: 165,
+      source: 'episode',
+      value: [harrenhal3.jaiBrienne22],
+    },
+    {
+      episode: 23,
+      chapter: 175,
+      source: 'episode',
+      value: [harrenhal3.jaiBrienne23, harrenhal3.jaiTywin23],
+    },
+    {
+      episode: 25,
+      chapter: 181,
+      source: 'episode',
+      value: [
+        harrenhal3.jaiRoose25,
+        harrenhal3.jaiQyburn25,
+        harrenhal3.jaiBrienne25,
+        harrenhal3.jaiCersei25,
+        harrenhal3.jaiTywin23,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 181,
+      source: 'episode',
+      value: [
+        harrenhal3.jaiRoose26,
+        harrenhal3.jaiQyburn25,
+        harrenhal3.jaiBrienne25,
+        harrenhal3.jaiCersei25,
+        harrenhal3.jaiTywin23,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'episode',
+      value: [
+        harrenhal3.jaiBrienne27,
+        harrenhal3.jaiQyburn27,
+        harrenhal3.jaiRoose27,
+        harrenhal3.jaiCersei25,
+        harrenhal3.jaiTywin23,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 196,
+      source: 'episode',
+      value: [
+        harrenhal3.jaiCersei30,
+        harrenhal3.jaiBrienne27,
+        harrenhal3.jaiQyburn27,
+        harrenhal3.jaiRoose27,
+        harrenhal3.jaiTywin23,
+      ],
+    },
+    {
+      episode: 22,
+      chapter: 145,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne145,
+        harrenhal3.jaiCleos145,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 23,
+      chapter: 165,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne165,
+        harrenhal3.jaiVargo165,
+        harrenhal3.jaiRorge165,
+        harrenhal3.jaiCleos165,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiRoose175,
+        harrenhal3.jaiQyburn175,
+        harrenhal3.jaiVargo175,
+        harrenhal3.jaiBrienne175,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 181,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne181,
+        harrenhal3.jaiRoose181,
+        harrenhal3.jaiVargo181,
+        harrenhal3.jaiRickard181,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne188,
+        harrenhal3.jaiWalton188,
+        harrenhal3.jaiQyburn188,
+        harrenhal3.jaiVargo188,
+        harrenhal3.jaiCatelyn145,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 195,
+      source: 'chapter',
+      value: [
+        harrenhal3.jaiBrienne188,
+        harrenhal3.jaiWalton188,
+        harrenhal3.jaiQyburn188,
+        harrenhal3.jaiVargo188,
+        harrenhal3.jaiCatelyn195,
+      ],
+    },
   ],
   'tywin-lannister': [
     {
@@ -25998,6 +28078,19 @@ export const season1Relationships = {
         kingsLanding3.varRosDead,
       ],
     },
+    // Jacelyn in the past tense from Tyrion I (148), where the books tell
+    // his death (#1655). Episode 20, his death pair, only orders it.
+    {
+      episode: 20,
+      chapter: 148,
+      source: 'chapter',
+      value: [
+        harrenhal3.varTyrion148,
+        harrenhal3.varJacelyn148,
+        kingsLanding2.varGendry,
+        kingsLanding2.varCerseiBastards,
+      ],
+    },
     // The books: Tyrion II (156).
     {
       episode: 22,
@@ -26140,6 +28233,103 @@ export const season1Relationships = {
       chapter: 136,
       value: [kingsLanding2.sdrSansa, kingsLanding2.sdrJoffrey],
     },
+    // Stage 3 (#1654): the Brotherhood’s prisoner, then Arya’s captor.
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'episode',
+      value: [
+        brotherhood3.sanThoros22,
+        brotherhood3.sanArya22,
+        kingsLanding2.sdrSansa,
+        kingsLanding2.sdrJoffrey,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 178,
+      source: 'episode',
+      value: [
+        brotherhood3.sanBeric25,
+        brotherhood3.sanArya25,
+        brotherhood3.sanMycah25,
+        brotherhood3.sanThoros25,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'episode',
+      value: [
+        brotherhood3.sanArya27,
+        brotherhood3.sanBeric25,
+        brotherhood3.sanMycah25,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 196,
+      source: 'episode',
+      value: [
+        brotherhood3.sanArya30,
+        brotherhood3.sanSansa30,
+        brotherhood3.sanBeric25,
+        brotherhood3.sanThoros25,
+      ],
+    },
+    {
+      episode: 24,
+      chapter: 173,
+      source: 'chapter',
+      value: [
+        brotherhood3.sanMadHuntsman173,
+        kingsLanding2.sdrSansa,
+        kingsLanding2.sdrJoffrey,
+      ],
+    },
+    {
+      episode: 24,
+      chapter: 178,
+      source: 'chapter',
+      value: [
+        brotherhood3.sanBeric178,
+        brotherhood3.sanThoros178,
+        brotherhood3.sanArya178,
+        brotherhood3.sanMycah178,
+        brotherhood3.sanMadHuntsman173,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 183,
+      source: 'chapter',
+      value: [
+        brotherhood3.sanThoros183,
+        brotherhood3.sanBeric183,
+        brotherhood3.sanArya178,
+        brotherhood3.sanMycah178,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'chapter',
+      value: [
+        brotherhood3.sanArya187,
+        brotherhood3.sanThoros183,
+        brotherhood3.sanBeric183,
+      ],
+    },
+    {
+      episode: 29,
+      chapter: 196,
+      source: 'chapter',
+      value: [
+        brotherhood3.sanArya196,
+        brotherhood3.sanGregor191,
+        brotherhood3.sanSansa191,
+      ],
+    },
   ],
   'janos-slynt': [
     { episode: 4, chapter: 28, value: [crown.janNed] },
@@ -26165,6 +28355,14 @@ export const season1Relationships = {
       chapter: 82,
       source: 'chapter',
       value: [kingsLanding2.janTyrionBook, kingsLanding2.janJacelyn],
+    },
+    // Stage 3 (#1655): Jacelyn in the past tense from Tyrion I (148), where
+    // the books tell his death. Episode 20, his death pair, only orders it.
+    {
+      episode: 20,
+      chapter: 148,
+      source: 'chapter',
+      value: [harrenhal3.janTyrion148, harrenhal3.janJacelyn148],
     },
   ],
   'gendry': [
@@ -26241,6 +28439,102 @@ export const season1Relationships = {
       chapter: 138,
       source: 'chapter',
       value: [riverlands2.genAryaBook138, riverlands2.genHotPieBook138],
+    },
+    // Stage 3 (#1654): the Brotherhood; on the show, Dragonstone.
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'episode',
+      value: [
+        brotherhood3.genThoros22,
+        brotherhood3.genArya22,
+        brotherhood3.genHotPie22,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 178,
+      source: 'episode',
+      value: [
+        brotherhood3.genBeric25,
+        brotherhood3.genArya25,
+        brotherhood3.genHotPie25,
+        brotherhood3.genThoros22,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 183,
+      source: 'episode',
+      value: [
+        brotherhood3.genMelisandre26,
+        brotherhood3.genBeric26,
+        brotherhood3.genArya26,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'episode',
+      value: [
+        brotherhood3.genMelisandre27,
+        brotherhood3.genRobert27,
+        brotherhood3.genArya26,
+        brotherhood3.genBeric26,
+      ],
+    },
+    {
+      episode: 28,
+      chapter: 196,
+      source: 'episode',
+      value: [
+        brotherhood3.genMelisandre28,
+        brotherhood3.genStannis28,
+        brotherhood3.genRobert27,
+        brotherhood3.genArya26,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 196,
+      source: 'episode',
+      value: [
+        brotherhood3.genDavos30,
+        brotherhood3.genStannis30,
+        brotherhood3.genMelisandre30,
+        brotherhood3.genRobert27,
+      ],
+    },
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'chapter',
+      value: [
+        brotherhood3.genArya157,
+        brotherhood3.genHotPie157,
+        brotherhood3.genTom157,
+      ],
+    },
+    {
+      episode: 23,
+      chapter: 166,
+      source: 'chapter',
+      value: [
+        brotherhood3.genThoros166,
+        brotherhood3.genArya166,
+        brotherhood3.genHotPie166,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 183,
+      source: 'chapter',
+      value: [
+        brotherhood3.genBeric183,
+        brotherhood3.genArya183,
+        brotherhood3.genThoros166,
+        brotherhood3.genHotPie166,
+      ],
     },
   ],
   'gregor-clegane': [
@@ -26584,6 +28878,92 @@ export const season1Relationships = {
       source: 'chapter',
       value: [crown.berNed, crown.berGregor, crown.berThoros],
     },
+    // Stage 3 (#1654): the Brotherhood’s leader, the trial and its
+    // aftermath.
+    {
+      episode: 24,
+      chapter: 178,
+      source: 'episode',
+      value: [
+        brotherhood3.berThoros24,
+        brotherhood3.berSandor24,
+        brotherhood3.berArya24,
+        crown.berNed,
+        crown.berGregor,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 178,
+      source: 'episode',
+      value: [
+        brotherhood3.berSandor25,
+        brotherhood3.berThoros25,
+        brotherhood3.berArya25,
+        crown.berNed,
+        crown.berGregor,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 183,
+      source: 'episode',
+      value: [
+        brotherhood3.berMelisandre26,
+        brotherhood3.berGendry26,
+        brotherhood3.berThoros25,
+        brotherhood3.berArya25,
+        brotherhood3.berSandor25,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'episode',
+      value: [
+        brotherhood3.berArya27,
+        brotherhood3.berMelisandre26,
+        brotherhood3.berGendry26,
+        brotherhood3.berThoros25,
+        brotherhood3.berSandor25,
+      ],
+    },
+    {
+      episode: 24,
+      chapter: 178,
+      source: 'chapter',
+      value: [
+        brotherhood3.berSandor178,
+        brotherhood3.berThoros178,
+        brotherhood3.berArya178,
+        crown.berNed,
+        crown.berGregor,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 183,
+      source: 'chapter',
+      value: [
+        brotherhood3.berThoros183,
+        brotherhood3.berArya183,
+        brotherhood3.berGendry183,
+        brotherhood3.berSandor183,
+        crown.berNed,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'chapter',
+      value: [
+        brotherhood3.berGhost187,
+        brotherhood3.berEdric187,
+        brotherhood3.berArya187,
+        brotherhood3.berThoros183,
+        brotherhood3.berGendry183,
+      ],
+    },
   ],
   'thoros-of-myr': [
     {
@@ -26591,6 +28971,63 @@ export const season1Relationships = {
       chapter: 44,
       source: 'chapter',
       value: [crown.thoBeric, crown.thoNed, crown.thoGregor],
+    },
+    // Stage 3 (#1654): his first show cards, at his show gate (episode
+    // 22), and the hollow hill in the books.
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'episode',
+      value: [
+        brotherhood3.thoArya22,
+        brotherhood3.thoGendry22,
+        brotherhood3.thoSandor22,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 178,
+      source: 'episode',
+      value: [
+        brotherhood3.thoBeric25,
+        brotherhood3.thoSandor25,
+        brotherhood3.thoArya25,
+        brotherhood3.thoGendry25,
+      ],
+    },
+    {
+      episode: 26,
+      chapter: 183,
+      source: 'episode',
+      value: [
+        brotherhood3.thoMelisandre26,
+        brotherhood3.thoGendry26,
+        brotherhood3.thoBeric25,
+        brotherhood3.thoArya25,
+      ],
+    },
+    {
+      episode: 24,
+      chapter: 178,
+      source: 'chapter',
+      value: [
+        brotherhood3.thoSandor178,
+        brotherhood3.thoBeric178,
+        brotherhood3.thoArya178,
+        crown.thoNed,
+        crown.thoGregor,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 183,
+      source: 'chapter',
+      value: [
+        brotherhood3.thoBeric183,
+        brotherhood3.thoSandor183,
+        brotherhood3.thoArya178,
+        crown.thoGregor,
+      ],
     },
   ],
   'balon-swann': [
@@ -27058,6 +29495,28 @@ export const season1Relationships = {
       source: 'chapter',
       value: [riverlands2.hotAryaBook138, riverlands2.hotGendryBook138],
     },
+    // Stage 3 (#1654): the outlaws, and the inn where he stays.
+    {
+      episode: 23,
+      chapter: 161,
+      source: 'episode',
+      value: [
+        brotherhood3.hotArya23,
+        brotherhood3.hotGendry23,
+        brotherhood3.hotThoros23,
+      ],
+    },
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'chapter',
+      value: [
+        brotherhood3.hotTom157,
+        brotherhood3.hotAnguy157,
+        brotherhood3.hotArya157,
+        brotherhood3.hotGendry157,
+      ],
+    },
   ],
   'marillion': [
     { episode: 4, chapter: 29, value: [crown.marCatelyn, crown.marTyrion] },
@@ -27329,6 +29788,18 @@ export const season1Relationships = {
         riverlands2.rorRobett,
         riverlands2.rorJaqenFree,
         riverlands2.rorBiterFree,
+      ],
+    },
+    // Stage 3 (#1655). Books only: Jaime III (165), where he rides with the
+    // Brave Companions. Episode 23 only orders it.
+    {
+      episode: 23,
+      chapter: 165,
+      source: 'chapter',
+      value: [
+        harrenhal3.rorJaime165,
+        harrenhal3.rorVargo165,
+        harrenhal3.rorBrienne165,
       ],
     },
   ],

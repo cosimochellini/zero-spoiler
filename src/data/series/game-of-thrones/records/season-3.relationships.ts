@@ -2123,6 +2123,386 @@ const wall = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Jaime, Brienne and Harrenhal (#1655): the cards of the group's new
+ * characters. The show: "Valar Dohaeris" (episode 21), "Kissed by Fire"
+ * (25) and "The Bear and the Maiden Fair" (27). The books: Jaime IV to VI
+ * (chapters 175, 181 and 188). Steelshanks Walton is the books' alone.
+ * Returning characters' stage-3 cards are in the `harrenhal3` blocks of
+ * `season-1.relationships.ts` and `season-2.relationships.ts`.
+ */
+const harrenhal = {
+  // Qyburn, the show
+  qybRobb21: {
+    character: 'robb-stark',
+    type: { en: 'King who finds him', it: 'Re che lo trova' },
+    summary: {
+      en: 'The king whose host takes Harrenhal and finds him alive among the slain prisoners. Qyburn gives Robb his name.',
+      it: 'Il re il cui esercito prende Harrenhal e lo trova vivo tra i prigionieri uccisi. Qyburn gli dice il proprio nome.',
+    },
+  },
+  qybTalisa21: {
+    character: 'talisa-maegyr',
+    type: { en: 'Healer who tends him', it: 'Guaritrice che lo cura' },
+    summary: {
+      en: 'Robb’s wife, who tends the wound in his throat.',
+      it: 'La moglie di Robb, che gli cura la ferita alla gola.',
+    },
+  },
+  qybJaime25: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, brought in with his stump rotting. Jaime will not let him take the arm, so Qyburn cuts out the rot with no milk of the poppy. He tells Jaime the Citadel took his chain for experiments it thought too bold.',
+      it: 'Lo Sterminatore di re, portato lì con il moncherino in cancrena. Jaime non gli permette di amputare il braccio, così Qyburn asporta la carne marcia senza latte di papavero. Gli racconta che la Cittadella gli ha tolto la catena per esperimenti che giudicava troppo audaci.',
+    },
+  },
+  qybRoose25: {
+    character: 'roose-bolton',
+    type: { en: 'Lord he serves', it: 'Lord che serve' },
+    summary: {
+      en: 'The lord holding Harrenhal, who sends for him to treat Jaime.',
+      it: 'Il lord che tiene Harrenhal, che lo fa chiamare per curare Jaime.',
+    },
+  },
+  qybJaime27: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, whom he goes with to King’s Landing to keep treating the arm. He tells Jaime he cut open the living to learn how to save lives, and goes back to Harrenhal with him for Brienne.',
+      it: 'Lo Sterminatore di re, che accompagna ad Approdo del Re per continuare a curargli il braccio. Gli racconta di aver aperto dei vivi per imparare a salvare vite, e torna con lui a Harrenhal per Brienne.',
+    },
+  },
+  qybBrienne27: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman left behind at Harrenhal. He tells Jaime her captors turned down her father’s ransom, and that the men will likely kill her for sport.',
+      it: 'La donna rimasta a Harrenhal. Racconta a Jaime che i suoi carcerieri hanno rifiutato il riscatto del padre, e che probabilmente gli uomini la uccideranno per divertimento.',
+    },
+  },
+  // Qyburn, the books
+  qybJaime175: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, brought to Harrenhal with his sword hand cut off. Qyburn cleans and bandages the stump.',
+      it: 'Lo Sterminatore di re, portato a Harrenhal con la mano della spada tagliata. Qyburn gli pulisce e gli fascia il moncherino.',
+    },
+  },
+  qybRoose175: {
+    character: 'roose-bolton',
+    type: { en: 'Lord he serves', it: 'Lord che serve' },
+    summary: {
+      en: 'The northern lord holding Harrenhal, who sets him to tend Jaime’s stump.',
+      it: 'Il lord del Nord che tiene Harrenhal, che gli affida le cure del moncherino di Jaime.',
+    },
+  },
+  qybBrienne175: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The woman brought in with Jaime, who asks him to see to her wounds as well.',
+      it: 'La donna portata lì con Jaime, che gli chiede di occuparsi anche delle sue ferite.',
+    },
+  },
+  qybJaime188: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, whose escort he rides with. When Jaime wakes from a fever dream, Qyburn comes to check on him, and Jaime turns the column back to Harrenhal.',
+      it: 'Lo Sterminatore di re, con la cui scorta viaggia. Quando Jaime si sveglia da un sogno febbrile, Qyburn va a vedere come sta, e Jaime fa tornare la colonna a Harrenhal.',
+    },
+  },
+  qybWalton188: {
+    character: 'steelshanks-walton',
+    type: { en: 'Escort captain', it: 'Capitano della scorta' },
+    summary: {
+      en: 'The captain of Jaime’s escort, with whom he checks on Jaime in the night.',
+      it: 'Il capitano della scorta di Jaime, con cui va a vedere come sta Jaime durante la notte.',
+    },
+  },
+  qybBrienne188: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman held at Harrenhal. He tells Jaime that her father has offered Vargo Hoat three hundred dragons for her, and that Vargo wants more.',
+      it: 'La donna prigioniera a Harrenhal. Racconta a Jaime che il padre ha offerto a Vargo Hoat trecento dragoni per lei, e che Vargo vuole di più.',
+    },
+  },
+  // Steelshanks Walton (books only)
+  walRoose181: {
+    character: 'roose-bolton',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'The lord he serves at Harrenhal. Roose names him to Jaime Lannister.',
+      it: 'Il lord che serve a Harrenhal. Roose lo nomina a Jaime Lannister.',
+    },
+  },
+  walJaime188: {
+    character: 'jaime-lannister',
+    type: { en: 'Man he escorts', it: 'Uomo che scorta' },
+    summary: {
+      en: 'The Kingslayer, whom he leads toward King’s Landing with two hundred Dreadfort men. Jaime threatens to tell his father that Walton cut off his hand unless they ride back to Harrenhal, and Walton gives in.',
+      it: 'Lo Sterminatore di re, che guida verso Approdo del Re con duecento uomini di Forte Terrore. Jaime minaccia di dire a suo padre che è stato Walton a tagliargli la mano se non tornano a Harrenhal, e Walton cede.',
+    },
+  },
+  walRoose188: {
+    character: 'roose-bolton',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'The lord who puts him at the head of Jaime’s escort before marching for the Twins.',
+      it: 'Il lord che lo mette a capo della scorta di Jaime prima di partire per le Torri Gemelle.',
+    },
+  },
+  walQyburn188: {
+    character: 'qyburn',
+    type: { en: 'Healer of the column', it: 'Guaritore della colonna' },
+    summary: {
+      en: 'The healer riding with the escort, with whom he checks on Jaime in the night.',
+      it: 'Il guaritore che viaggia con la scorta, con cui va a vedere come sta Jaime durante la notte.',
+    },
+  },
+  walBrienne188: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman his men save', it: 'Donna salvata dai suoi uomini' },
+    summary: {
+      en: 'The woman in Harrenhal’s bear pit. When Jaime jumps in after her, Walton’s men fill the bear with crossbow bolts.',
+      it: 'La donna nella fossa dell’orso di Harrenhal. Quando Jaime salta dentro da lei, gli uomini di Walton crivellano l’orso di quadrelli.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Arya, the Brotherhood Without Banners and the Hound (#1654): the cards of
+ * the group's new characters, all of them the books' alone. Arya II to
+ * VIII (chapters 157, 161, 166, 173 and 187). Each record opens where its
+ * name is said, so a card written there may carry an earlier scene of the
+ * same chapters. Returning characters' stage-3 cards are in the
+ * `brotherhood3` block of `season-1.relationships.ts`.
+ */
+const brotherhood = {
+  // Anguy (books only)
+  angArya157: {
+    character: 'arya-stark',
+    type: { en: 'Girl with a sword', it: 'Ragazza con la spada' },
+    summary: {
+      en: 'A girl with a sword they find by the river. A show of his archery persuades her to come with them to the inn.',
+      it: 'Una ragazza armata di spada che trovano vicino al fiume. Una dimostrazione della sua abilità con l’arco la convince a seguirli alla locanda.',
+    },
+  },
+  angTom157: {
+    character: 'tom-of-sevenstreams',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The singer he rides with, who leads the way to the inn.',
+      it: 'Il cantante con cui cavalca, che fa strada fino alla locanda.',
+    },
+  },
+  angLem157: {
+    character: 'lem',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The big outlaw in the yellow cloak he rides with.',
+      it: 'Il fuorilegge grande e grosso dal mantello giallo con cui cavalca.',
+    },
+  },
+  // Tom of Sevenstreams (books only)
+  tomArya157: {
+    character: 'arya-stark',
+    type: { en: 'Girl with a sword', it: 'Ragazza con la spada' },
+    summary: {
+      en: 'The girl they find by the river, who tells him singing is dangerous. At the inn he takes her horses and gives her a paper promising three dragons after the war.',
+      it: 'La ragazza che trovano vicino al fiume, e che gli dice che cantare è pericoloso. Alla locanda le prende i cavalli e le dà un foglio che promette tre draghi a guerra finita.',
+    },
+  },
+  tomHotPie157: {
+    character: 'hot-pie',
+    type: { en: 'Boy who sings along', it: 'Ragazzo che canta con lui' },
+    summary: {
+      en: 'The baker’s boy who joins him in a song on the road to the inn.',
+      it: 'Il garzone di fornaio che canta con lui sulla strada per la locanda.',
+    },
+  },
+  tomLem157: {
+    character: 'lem',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The outlaw in the yellow cloak, who rides with him and tells the children these woods are theirs.',
+      it: 'Il fuorilegge dal mantello giallo, che cavalca con lui e dice ai ragazzi che quei boschi sono loro.',
+    },
+  },
+  tomAnguy157: {
+    character: 'anguy',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The archer who rides with him and brings down a duck on the way.',
+      it: 'L’arciere che cavalca con lui e lungo la strada abbatte un’anatra.',
+    },
+  },
+  tomGhost187: {
+    character: 'ghost-of-high-heart',
+    type: { en: 'Seer', it: 'Veggente' },
+    summary: {
+      en: 'The old woman of High Heart, who asks him for her song as payment for her dreams, the same song every time.',
+      it: 'La vecchia di Cuore Alto, che in cambio dei suoi sogni gli chiede la sua canzone, sempre la stessa.',
+    },
+  },
+  // Lem (books only)
+  lemArya157: {
+    character: 'arya-stark',
+    type: { en: 'Girl with a sword', it: 'Ragazza con la spada' },
+    summary: {
+      en: 'A girl they find by the river. At the inn she smashes a tankard into his face and tries to run.',
+      it: 'Una ragazza che trovano vicino al fiume. Alla locanda gli spacca un boccale in faccia e prova a scappare.',
+    },
+  },
+  lemTom157: {
+    character: 'tom-of-sevenstreams',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The singer he rides with, who leads the children to the inn.',
+      it: 'Il cantante con cui cavalca, che porta i ragazzi alla locanda.',
+    },
+  },
+  lemAnguy157: {
+    character: 'anguy',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The archer he rides with, whose bow persuades the children to come along.',
+      it: 'L’arciere con cui cavalca, il cui arco convince i ragazzi a seguirli.',
+    },
+  },
+  // Jack-Be-Lucky (books only)
+  jacArya161: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The Stark girl the band is taking to Lord Beric. When she bolts from the road, Harwin rides after her.',
+      it: 'La ragazza Stark che la banda sta portando da lord Beric. Quando lei scappa dalla strada, Harwin la insegue.',
+    },
+  },
+  jacHarwin161: {
+    character: 'harwin',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'Once Lord Eddard’s man, he rides with the band and tells Arya how it came to be.',
+      it: 'Un tempo uomo di lord Eddard, cavalca con la banda e racconta ad Arya come è nata.',
+    },
+  },
+  jacTom161: {
+    character: 'tom-of-sevenstreams',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The singer of the band, who sings for the villagers who come out to greet them at the sound of Jack’s horn.',
+      it: 'Il cantante della banda, che canta per gli abitanti del villaggio usciti ad accoglierli al suono del corno di Jack.',
+    },
+  },
+  // Greenbeard (books only)
+  grnTom166: {
+    character: 'tom-of-sevenstreams',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The singer of the band. At High Heart an old woman takes him, Lem and Greenbeard aside to tell them her dreams.',
+      it: 'Il cantante della banda. A Cuore Alto una vecchia prende da parte lui, Lem e Barbaverde per raccontare loro i suoi sogni.',
+    },
+  },
+  grnLem166: {
+    character: 'lem',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The outlaw in the yellow cloak, who listens to the old woman of High Heart with him.',
+      it: 'Il fuorilegge dal mantello giallo, che ascolta con lui la vecchia di Cuore Alto.',
+    },
+  },
+  grnArya166: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The Stark girl the band is taking to Lord Beric. She overhears the old woman’s dreams.',
+      it: 'La ragazza Stark che la banda sta portando da lord Beric. Origlia i sogni della vecchia.',
+    },
+  },
+  // The Mad Huntsman (books only)
+  madSandor173: {
+    character: 'sandor-clegane',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The man he takes and brings into the town in chains at night.',
+      it: 'L’uomo che cattura e porta in città in catene, di notte.',
+    },
+  },
+  // Edric Dayne (books only)
+  ednBeric187: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord he squires for', it: 'Lord di cui è scudiero' },
+    summary: {
+      en: 'The lord he squires for, as he did at the Hand’s tourney. Beric was once promised to Edric’s aunt.',
+      it: 'Il lord di cui è scudiero, come al torneo del Primo Cavaliere. Un tempo Beric era promesso a sua zia.',
+    },
+  },
+  ednArya187: {
+    character: 'arya-stark',
+    type: { en: 'Lord Eddard’s daughter', it: 'Figlia di lord Eddard' },
+    summary: {
+      en: 'Lord Eddard’s daughter. He tells her of his wet nurse Wylla, and that her father loved his aunt Ashara; she does not believe him.',
+      it: 'La figlia di lord Eddard. Le parla della sua balia Wylla, e le dice che suo padre amava sua zia Ashara; lei non gli crede.',
+    },
+  },
+  ednEddard187: {
+    character: 'eddard-stark',
+    type: {
+      en: 'Late Hand he saw',
+      it: 'Defunto Primo Cavaliere che ha visto',
+    },
+    summary: {
+      en: 'Arya’s father, whom he saw at the Hand’s tourney while squiring for Lord Beric. He says Eddard loved his aunt Ashara at Harrenhal.',
+      it: 'Il padre di Arya, che ha visto al torneo del Primo Cavaliere mentre faceva da scudiero a lord Beric. Dice che Eddard amò sua zia Ashara a Harrenhal.',
+    },
+  },
+  // The Ghost of High Heart (books only)
+  ghoBeric187: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord back from death', it: 'Lord tornato dalla morte' },
+    summary: {
+      en: 'The outlaws’ lord, on whom she smells the grave. She tells him her dreams of kings and of a wedding.',
+      it: 'Il signore dei fuorilegge, su cui sente l’odore della tomba. Gli racconta i suoi sogni di re e di un matrimonio.',
+    },
+  },
+  ghoArya187: {
+    character: 'arya-stark',
+    type: { en: 'Girl she sends away', it: 'Ragazza che scaccia' },
+    summary: {
+      en: 'A girl among the outlaws who frightens her. She bids her leave, then tells Beric to seek the girl’s mother at the Twins, where there is to be a wedding.',
+      it: 'Una ragazza tra i fuorilegge che la spaventa. Le ordina di andarsene, poi dice a Beric di cercare la madre di lei alle Torri Gemelle, dove ci sarà un matrimonio.',
+    },
+  },
+  ghoTom187: {
+    character: 'tom-of-sevenstreams',
+    type: { en: 'Singer', it: 'Cantante' },
+    summary: {
+      en: 'The singer she asks for the same song each time, as payment for her dreams.',
+      it: 'Il cantante a cui chiede ogni volta la stessa canzone, come pagamento per i suoi sogni.',
+    },
+  },
+  ghoLem187: {
+    character: 'lem',
+    type: { en: 'Outlaw', it: 'Fuorilegge' },
+    summary: {
+      en: 'The outlaw in the yellow cloak, one of the three she took aside on the band’s last visit to tell her dreams.',
+      it: 'Il fuorilegge dal mantello giallo, uno dei tre che ha preso da parte all’ultima visita della banda per raccontare i suoi sogni.',
+    },
+  },
+  ghoGreenbeard187: {
+    character: 'greenbeard',
+    type: { en: 'Outlaw', it: 'Fuorilegge' },
+    summary: {
+      en: 'The outlaw with the green beard, one of the three she took aside on the band’s last visit to tell her dreams.',
+      it: 'Il fuorilegge dalla barba verde, uno dei tre che ha preso da parte all’ultima visita della banda per raccontare i suoi sogni.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Megga's and Alla's snapshots before the wedding, the same in both: Margaery
  * and Sansa from Sansa I (150), and Elinor from Sansa II (160), where the
  * cousins' ranks are told. Books only; the episodes only order them.
@@ -3039,6 +3419,190 @@ export const season3Relationships = {
       chapter: 177,
       source: 'chapter',
       value: [wall.kaCraster, wall.kaJeor, wall.kaDirk, wall.kaOllo],
+    },
+  ],
+  // Jaime, Brienne and Harrenhal (#1655). The show: "Valar Dohaeris" (21),
+  // "Kissed by Fire" (25) and "The Bear and the Maiden Fair" (27). The
+  // books: Jaime IV (175), his gate, and VI (188).
+  'qyburn': [
+    {
+      episode: 21,
+      chapter: 175,
+      source: 'episode',
+      value: [harrenhal.qybRobb21, harrenhal.qybTalisa21],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'episode',
+      value: [harrenhal.qybJaime25, harrenhal.qybRoose25],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'episode',
+      value: [
+        harrenhal.qybJaime27,
+        harrenhal.qybBrienne27,
+        harrenhal.qybRoose25,
+      ],
+    },
+    {
+      episode: 25,
+      chapter: 175,
+      source: 'chapter',
+      value: [
+        harrenhal.qybJaime175,
+        harrenhal.qybRoose175,
+        harrenhal.qybBrienne175,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal.qybJaime188,
+        harrenhal.qybWalton188,
+        harrenhal.qybBrienne188,
+        harrenhal.qybRoose175,
+      ],
+    },
+  ],
+  // Books only: Jaime V (181), his gate, and VI (188). Episode 27 only
+  // orders the entries.
+  'steelshanks-walton': [
+    {
+      episode: 27,
+      chapter: 181,
+      source: 'chapter',
+      value: [harrenhal.walRoose181],
+    },
+    {
+      episode: 27,
+      chapter: 188,
+      source: 'chapter',
+      value: [
+        harrenhal.walJaime188,
+        harrenhal.walRoose188,
+        harrenhal.walQyburn188,
+        harrenhal.walBrienne188,
+      ],
+    },
+  ],
+  // Arya, the Brotherhood Without Banners and the Hound (#1654), all
+  // books only. Anguy: Arya II (chapter 157).
+  'anguy': [
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'chapter',
+      value: [
+        brotherhood.angArya157,
+        brotherhood.angTom157,
+        brotherhood.angLem157,
+      ],
+    },
+  ],
+  // Arya II and VIII (chapters 157 and 187).
+  'tom-of-sevenstreams': [
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'chapter',
+      value: [
+        brotherhood.tomArya157,
+        brotherhood.tomHotPie157,
+        brotherhood.tomLem157,
+        brotherhood.tomAnguy157,
+      ],
+    },
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'chapter',
+      value: [
+        brotherhood.tomGhost187,
+        brotherhood.tomArya157,
+        brotherhood.tomLem157,
+        brotherhood.tomAnguy157,
+      ],
+    },
+  ],
+  // Arya II (chapter 157).
+  'lem': [
+    {
+      episode: 22,
+      chapter: 157,
+      source: 'chapter',
+      value: [
+        brotherhood.lemArya157,
+        brotherhood.lemTom157,
+        brotherhood.lemAnguy157,
+      ],
+    },
+  ],
+  // Arya III (chapter 161).
+  'jack-be-lucky': [
+    {
+      episode: 22,
+      chapter: 161,
+      source: 'chapter',
+      value: [
+        brotherhood.jacArya161,
+        brotherhood.jacHarwin161,
+        brotherhood.jacTom161,
+      ],
+    },
+  ],
+  // Arya IV (chapter 166).
+  'greenbeard': [
+    {
+      episode: 22,
+      chapter: 166,
+      source: 'chapter',
+      value: [
+        brotherhood.grnTom166,
+        brotherhood.grnLem166,
+        brotherhood.grnArya166,
+      ],
+    },
+  ],
+  // Arya V (chapter 173).
+  'mad-huntsman': [
+    {
+      episode: 24,
+      chapter: 173,
+      source: 'chapter',
+      value: [brotherhood.madSandor173],
+    },
+  ],
+  // Arya VIII (chapter 187).
+  'edric-dayne': [
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'chapter',
+      value: [
+        brotherhood.ednBeric187,
+        brotherhood.ednArya187,
+        brotherhood.ednEddard187,
+      ],
+    },
+  ],
+  // Arya VIII (chapter 187), with her dreams of Arya IV (166).
+  'ghost-of-high-heart': [
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'chapter',
+      value: [
+        brotherhood.ghoBeric187,
+        brotherhood.ghoArya187,
+        brotherhood.ghoTom187,
+        brotherhood.ghoLem187,
+        brotherhood.ghoGreenbeard187,
+      ],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>

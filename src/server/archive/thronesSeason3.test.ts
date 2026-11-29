@@ -275,10 +275,15 @@ describe('the season’s leads', () => {
 /**
  * Every later death the King's Landing drawing child files on the group's
  * new records, with its drawing's stage (#1642), and Alayaya's release, which
- * the group's chronicles tell (#1660); `source` for a change one medium alone
- * tells.
+ * the group's chronicles tell (#1660), and Catelyn's confinement at Riverrun
+ * (#1725); `source` for a change one medium alone tells.
  */
 const CHANGES: {
+  /**
+   * The other medium reaches the same value by a step of its own (a return
+   * to `alive` both media tell), so its reader is not held out of it.
+   */
+  alsoInTheOther?: true
   chapter: number
   episode: number
   id: string
@@ -292,6 +297,30 @@ const CHANGES: {
     chapter: 148,
     source: 'chapter',
     value: 'alive',
+  },
+  // Catelyn confined at Riverrun in the books and free again, and free
+  // again at her father's funeral in the show (#1725).
+  {
+    id: 'catelyn-stark',
+    episode: 21,
+    chapter: 146,
+    source: 'chapter',
+    value: 'captured',
+  },
+  {
+    id: 'catelyn-stark',
+    episode: 23,
+    chapter: 158,
+    source: 'chapter',
+    value: 'alive',
+  },
+  {
+    id: 'catelyn-stark',
+    episode: 23,
+    chapter: 179,
+    source: 'episode',
+    value: 'alive',
+    alsoInTheOther: true,
   },
   { id: 'oberyn-martell', episode: 38, chapter: 214, value: 'deceased' },
   {
@@ -323,7 +352,12 @@ describe.each(
 })
 
 describe('the status changes one medium alone tells', () => {
-  it.each(CHANGES.filter(({ source }) => source !== undefined))(
+  it.each(
+    CHANGES.filter(
+      ({ source, alsoInTheOther }) =>
+        source !== undefined && alsoInTheOther === undefined,
+    ),
+  )(
     'never makes $id $value for a reader of the other medium',
     ({ id, source = 'episode', value }) => {
       const last = otherAtTheEnd(source)
