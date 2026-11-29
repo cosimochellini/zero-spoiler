@@ -1,4 +1,5 @@
 import {
+  at,
   BENJAMIN_ARMY,
   BENJAMIN_SOLDIER,
   COMMANDER,
@@ -311,6 +312,13 @@ const FILINGS: Filing[] = [
         en: 'He spies on him from the warehouse ceiling.',
       }),
     ],
+    // Nobunaga kills him in the Cha-R office (393, #1144).
+    later: {
+      status: [
+        { ...at(378), value: 'alive' },
+        { ...at(393), value: 'deceased' },
+      ],
+    },
   },
   {
     id: 'ittoku',

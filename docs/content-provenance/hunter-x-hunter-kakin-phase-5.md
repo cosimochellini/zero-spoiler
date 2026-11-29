@@ -65,7 +65,7 @@ name, said with the roster at 349.
 | `shimanu` (Shimanu)                   |  412 | She tells Kurapika that her name is Shimanu, not Shimano.                                                                                                                                          |
 | `rihan` (Rihan)                       |  413 | Benjamin says to leave Marayam to Saquelle and to dispatch Rihan if they do not come to Room 1001 by 2:30 p.m.                                                                                     |
 | `saquelle` (Saquelle)                 |  413 | Same order of Benjamin's. His wiki infobox gives 413 as his name chapter.                                                                                                                          |
-| `kanjidol` (Kanjidol)                 |  415 | Ridge tells Basho that his orders were to stall Kanjidol, and that Kanjidol had already killed Luzurus' guards.                                                                                    |
+| `kanjidol` (Kanjidol)                 |  415 | Ridge tells Basho that his orders were to stall Kanjidol, and that Kanjidol had already killed Luzurus' guards. Moved to 386 by #1144, where Benjamin says his name.                               |
 | `coventoba` (Coventoba)               |  417 | A soldier updates Benjamin about Coventoba's situation: Zhang Lei's beast manipulated him and he asked to be detained.                                                                             |
 
 No place is filed. No named place is visited in the window (see Places).
@@ -146,7 +146,8 @@ Two candidates once listed here were filed later by #1141, from scenes in phase
 here at 414) and Sevanti Hui Guo Rou at 360 (narration here at 404 and 415). It
 omitted Butch (asked here at 402, 403 and 413), Naipei (asked here at 411),
 Scairt (narration here at 402) and Bachaem (a cast list here at 415): none is
-named in a balloon in 358–370, and no open phase holds them.
+named in a balloon in 358–370, and no open phase holds them. Phase 4's window
+did hold Scairt: #1144 filed him at 389, where Basho names him to Kanjidol.
 
 ### Asked, and still deferred to an earlier phase
 
@@ -158,23 +159,23 @@ candidate forward from an earlier phase does not list that phase's issue. The
 401–420 answer does not set a gate. It only rules out a later fallback in the
 scenes asked.
 
-| Candidate | Scenes asked: owner-checked 2026-11-26, no naming balloon or caption                                                                                         | Deferred to                                                                                                                                                               |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Babimyna  | Furykov asks him about a reassignment (401); Kurapika asks who represents Benjamin (404) and hands him the postcards (415)                                   | #1143, #1144 (#1142 found him unnamed in 364–370)                                                                                                                         |
-| Vantine   | Tserriednich's orders (402); the scene after the staged death (418)                                                                                          | #1144 (his self-introduction to Melody at 400; wiki name chapter 400, [Vantine](https://hunterxhunter.fandom.com/index.php?oldid=425501)); #1142 found him unnamed at 363 |
-| Salkov    | Tserriednich's orders (402, 418); the exchange Salkov replays (416); Benjamin calls to him (417)                                                             | #1144 (wiki name chapter 362, [Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508), but #1142 found him unnamed there)                                       |
-| Steiner   | The Justice Bureau talk with Kaiser (403)                                                                                                                    | #1144                                                                                                                                                                     |
-| Dogman    | Morena's briefing, where she calls him "Dog" (405); his later appearances (407–410)                                                                          | #1143, #1144                                                                                                                                                              |
-| Orarge    | The card game he deals (408–409); Morena's account of the cheat (410)                                                                                        | #1143, #1144                                                                                                                                                              |
-| Roccoli   | Yuri hushing her (411)                                                                                                                                       | #1143                                                                                                                                                                     |
-| Sarahell  | Fukataki and her makeover (411)                                                                                                                              | #1143                                                                                                                                                                     |
-| Gadeau    | His debut in the second class (411). His wiki page says the 411 text spells him "Gateau" ([Gadeau](https://hunterxhunter.fandom.com/index.php?oldid=425799)) | #1144                                                                                                                                                                     |
-| Rice      | Basho and Luzurus in Room 1007 (414); the search for him once he is gone (415)                                                                               | #1144                                                                                                                                                                     |
-| Ridge     | Luzurus's order to stall Kanjidol (414); Basho's question (415)                                                                                              | #1143 (#1142 found him unnamed at 362)                                                                                                                                    |
-| Yushohi   | Chiyamasi asking if he is ready (414)                                                                                                                        | #1143                                                                                                                                                                     |
-| Chiyamasi | The Room 1009 scene, where his name is in Yushohi's thought (414)                                                                                            | #1143                                                                                                                                                                     |
-| Heisen    | Rihan, Tubeppa and Komiya in Room 1005 (415)                                                                                                                 | #1144                                                                                                                                                                     |
-| Theta     | Salkov telling her not to open the casket (418)                                                                                                              | #1143, #1144 (#1142 found her unnamed at 362 and 368)                                                                                                                     |
+| Candidate | Scenes asked: owner-checked 2026-11-26, no naming balloon or caption                                                                                         | Deferred to                                                                                             |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| Babimyna  | Furykov asks him about a reassignment (401); Kurapika asks who represents Benjamin (404) and hands him the postcards (415)                                   | Filed at 371 (#1143)                                                                                    |
+| Vantine   | Tserriednich's orders (402); the scene after the staged death (418)                                                                                          | Not filed (#1144): his self-introduction to Melody at 400 is unverified; #1142 found him unnamed at 363 |
+| Salkov    | Tserriednich's orders (402, 418); the exchange Salkov replays (416); Benjamin calls to him (417)                                                             | Filed at 386 (#1144)                                                                                    |
+| Steiner   | The Justice Bureau talk with Kaiser (403)                                                                                                                    | Not filed (#1144): not named at 389 (owner); his 400 line is unverified                                 |
+| Dogman    | Morena's briefing, where she calls him "Dog" (405); his later appearances (407–410)                                                                          | Not filed (#1144): the 394 intro box is unverified and may read “Dog”; owner check open                 |
+| Orarge    | The card game he deals (408–409); Morena's account of the cheat (410)                                                                                        | Not filed (#1144): the 394 intro box is unverified; owner check open                                    |
+| Roccoli   | Yuri hushing her (411)                                                                                                                                       | #1143                                                                                                   |
+| Sarahell  | Fukataki and her makeover (411)                                                                                                                              | #1143                                                                                                   |
+| Gadeau    | His debut in the second class (411). His wiki page says the 411 text spells him "Gateau" ([Gadeau](https://hunterxhunter.fandom.com/index.php?oldid=425799)) | Filed at 389 (#1144): Basho names him; “Gateau” at 411 is no alias                                      |
+| Rice      | Basho and Luzurus in Room 1007 (414); the search for him once he is gone (415)                                                                               | Filed at 389 (#1144)                                                                                    |
+| Ridge     | Luzurus's order to stall Kanjidol (414); Basho's question (415)                                                                                              | #1143 (#1142 found him unnamed at 362)                                                                  |
+| Yushohi   | Chiyamasi asking if he is ready (414)                                                                                                                        | #1143                                                                                                   |
+| Chiyamasi | The Room 1009 scene, where his name is in Yushohi's thought (414)                                                                                            | #1143                                                                                                   |
+| Heisen    | Rihan, Tubeppa and Komiya in Room 1005 (415)                                                                                                                 | Not filed (#1144): 388 shows his debut; no balloon verified                                             |
+| Theta     | Salkov telling her not to open the casket (418)                                                                                                              | Filed at 374 (#1143)                                                                                    |
 
 ### Not asked, and still deferred to an earlier phase
 
@@ -183,18 +184,18 @@ They appear in narration, a narrated thought, a cast list or an image, or they
 speak without being addressed. Each keeps the owner check of the earlier phases
 listed, chosen as in the table above.
 
-| Candidate                | Window evidence                                                                  | Deferred to                            |
-| ------------------------ | -------------------------------------------------------------------------------- | -------------------------------------- |
-| Peuckert                 | Narration of Kaiser's escort (402)                                               | #1144 (#1142 found him unnamed at 359) |
-| Orau                     | Narration (415)                                                                  | #1143                                  |
-| Giuliano                 | Cast lists (404, 413, 415)                                                       | #1143                                  |
-| Moswana                  | Narration of her death (416); not addressed by name in the synopsis              | #1143                                  |
-| Brocco Li                | Only "their boss", "the mafia boss" and the Cha-R boss (405, 415, 417)           | #1143                                  |
-| Luini                    | Only "the wall guy", already dead (405)                                          | #1143                                  |
-| Gateaume, Notre, Soufflé | Images only (408, 410)                                                           | #1143, #1144                           |
-| Bharate, Mozbe           | Narration (414, 416)                                                             | #1144                                  |
-| Javietti                 | Speaks with Satobi before the class; not addressed by name in the synopsis (411) | #1144                                  |
-| Macne, Odessa            | Cast list (415); their names are in Kanjidol's narrated thought at 389           | #1144                                  |
+| Candidate                | Window evidence                                                                  | Deferred to                                                                                             |
+| ------------------------ | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Peuckert                 | Narration of Kaiser's escort (402)                                               | Held (#1144): chapter 384, the research’s naming chapter, does not show him                             |
+| Orau                     | Narration (415)                                                                  | #1143                                                                                                   |
+| Giuliano                 | Cast lists (404, 413, 415)                                                       | #1143                                                                                                   |
+| Moswana                  | Narration of her death (416); not addressed by name in the synopsis              | #1143                                                                                                   |
+| Brocco Li                | Only "their boss", "the mafia boss" and the Cha-R boss (405, 415, 417)           | #1143                                                                                                   |
+| Luini                    | Only "the wall guy", already dead (405)                                          | #1143                                                                                                   |
+| Gateaume, Notre, Soufflé | Images only (408, 410)                                                           | Not filed (#1144): no naming at 393–394 (Gateaume); the 394 intro boxes are unverified (Notre, Soufflé) |
+| Bharate, Mozbe           | Narration (414, 416)                                                             | Bharate filed at 389 (#1144); Mozbe omitted (#1144): a cast list at 389                                 |
+| Javietti                 | Speaks with Satobi before the class; not addressed by name in the synopsis (411) | Filed at 389 (#1144)                                                                                    |
+| Macne, Odessa            | Cast list (415); their names are in Kanjidol's narrated thought at 389           | Filed at 389 (#1144): Basho names both                                                                  |
 
 ## Omitted
 

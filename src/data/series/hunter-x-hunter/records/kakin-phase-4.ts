@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 import type { CharacterStatus } from '~/lib/view/records'
 
+import { dossierOf, entryOf, type Filing, link } from './kakin-phase-5'
 import type { HunterSaga, HunterVocabulary } from './saga'
 
 type Dossier = HunterSaga['dossiers'][string]
@@ -46,6 +47,279 @@ function introduced(
     relationships: [{ ...gate, chapter: met, value: links }],
   }
 }
+
+const FELLOW_GUARD = { it: 'Collega di scorta', en: 'Fellow guard' }
+const DUAZUL_SOLDIER = {
+  it: 'Soldato della regina Duazul',
+  en: 'Queen Duazul’s soldier',
+}
+const DUAZUL_GUARDS = {
+  it: 'Guardie della regina Duazul',
+  en: 'Queen Duazul’s guards',
+}
+const LUZURUS_GUARD = {
+  it: 'Guardia del settimo principe',
+  en: 'Seventh Prince’s guard',
+}
+const LUZURUS_GUARDS = { it: 'Guardie di Loozlus', en: 'Luzurus’ guards' }
+const CAMILLA_GUARD = { it: 'Guardia di Camilla', en: 'Camilla’s guard' }
+const CAMILLA_GUARDS = { it: 'Guardie di Camilla', en: 'Camilla’s guards' }
+
+/**
+ * Chapters 384–400: the deferred names the owner's research found said in
+ * a balloon (#1144), all manga-only. The scenes are in
+ * `docs/content-provenance/hunter-x-hunter-kakin-phase-4.md`.
+ */
+const FILINGS: Filing[] = [
+  {
+    id: 'salkov',
+    chapter: 386,
+    name: { it: 'Salkov', en: 'Salkov' },
+    summary: {
+      it: 'Una delle guardie del corpo di Tserriednich, e con Teta l’unica che conosce il Nen. Dove Teta ha visto cadere il principe non trova tracce di sangue, e prende il suo posto negli allenamenti.',
+      en: 'One of Tserriednich’s bodyguards, and with Theta the only one who knows Nen. He finds no trace of blood where Theta saw the prince fall, and takes over his training.',
+    },
+    role: { it: 'Guardia del quarto principe', en: 'Fourth Prince’s guard' },
+    affiliation: {
+      it: 'Associazione Hunter; personale del quarto principe',
+      en: 'Hunter Association; Fourth Prince’s staff',
+    },
+    links: [
+      link('theta', FELLOW_GUARD, {
+        it: 'Le dice che il luminol non ha trovato sangue dove lei ha visto colpire il principe.',
+        en: 'He tells her the luminol found no blood where she saw the prince shot.',
+      }),
+      link(
+        'tserriednich-hui-guo-rou',
+        { it: 'Principe che protegge', en: 'Prince he guards' },
+        {
+          it: 'Il principe vuole battersi con lui quando entrerà in Zetsu in meno di un secondo.',
+          en: 'The prince wants to spar with him once he can enter Zetsu in under a second.',
+        },
+      ),
+    ],
+  },
+  {
+    id: 'bharate',
+    chapter: 389,
+    name: { it: 'Bharate', en: 'Bharate' },
+    summary: {
+      it: 'Una delle guardie di Loozlus. Quando Shikaku si spara davanti alla porta è nella stanza del principe, e Kanjidol lo nomina tra i presenti nel suo rapporto a Benjamin.',
+      en: 'One of Luzurus’ guards. He is in the prince’s quarters when Shikaku shoots himself at the door, and Kanjidol names him among those present in his report to Benjamin.',
+    },
+    role: LUZURUS_GUARD,
+    affiliation: LUZURUS_GUARDS,
+    links: [
+      link('famule', FELLOW_GUARD, {
+        it: 'Sono seduti allo stesso tavolo quando suona il campanello.',
+        en: 'They sit at the same table when the doorbell rings.',
+      }),
+    ],
+  },
+  {
+    id: 'rice',
+    chapter: 389,
+    name: { it: 'Rice', en: 'Rice' },
+    summary: {
+      it: 'Uno dei soldati della regina Duazul, assegnato a Loozlus. Risponde al campanello quando Shikaku si spara davanti alla porta, e Kanjidol lo nomina nel suo rapporto a Benjamin.',
+      en: 'One of Queen Duazul’s soldiers, posted with Luzurus. He answers the door when Shikaku shoots himself in front of it, and Kanjidol names him in his report to Benjamin.',
+    },
+    role: DUAZUL_SOLDIER,
+    affiliation: DUAZUL_GUARDS,
+    links: [
+      link(
+        'shikaku',
+        {
+          it: 'Soldato che si spara alla porta',
+          en: 'Soldier who shoots himself at the door',
+        },
+        {
+          it: 'Shikaku saluta, grida la sua fedeltà a Benjamin e si spara davanti a lui.',
+          en: 'Shikaku salutes, shouts his loyalty to Benjamin and shoots himself in front of him.',
+        },
+      ),
+    ],
+  },
+  {
+    id: 'javietti',
+    chapter: 389,
+    name: { it: 'Javietti', en: 'Javietti' },
+    summary: {
+      it: 'Uno dei soldati della regina Duazul, assegnato a Loozlus. Dopo lo sparo davanti alla porta corre armato da Rice a chiedere che cosa sia successo.',
+      en: 'One of Queen Duazul’s soldiers, posted with Luzurus. After the shot at the door he runs to Rice, armed, and demands to know what happened.',
+    },
+    role: DUAZUL_SOLDIER,
+    affiliation: DUAZUL_GUARDS,
+    links: [
+      link('rice', FELLOW_GUARD, {
+        it: 'Rice gli risponde che Shikaku si è semplicemente sparato in testa.',
+        en: 'Rice tells him that Shikaku simply shot himself in the head.',
+      }),
+    ],
+  },
+  {
+    id: 'odessa',
+    chapter: 389,
+    name: { it: 'Odessa', en: 'Odessa' },
+    summary: {
+      it: 'Uno dei soldati della regina Duazul, assegnato a Loozlus. Dormiva nella sala di riposo quando Shikaku è morto, e Basho dice a Kanjidol di tenere d’occhio lui e Gadeau.',
+      en: 'One of Queen Duazul’s soldiers, posted with Luzurus. He was asleep in the break room when Shikaku died, and Basho tells Kanjidol to keep an eye on him and Gadeau.',
+    },
+    role: DUAZUL_SOLDIER,
+    affiliation: DUAZUL_GUARDS,
+    links: [
+      link(
+        'basho',
+        { it: 'Guardia che lo sospetta', en: 'Guard who suspects him' },
+        {
+          it: 'Basho dice a Kanjidol che gli uomini della regina potrebbero tramare qualcosa e nascondere di saper usare il Nen.',
+          en: 'Basho tells Kanjidol that the queen’s men may be plotting something and hiding that they can use Nen.',
+        },
+      ),
+    ],
+  },
+  {
+    id: 'gadeau',
+    chapter: 389,
+    name: { it: 'Gadeau', en: 'Gadeau' },
+    summary: {
+      it: 'Uno dei soldati della regina Duazul, assegnato a Loozlus. Kanjidol sospetta che lui e Odessa abbiano approfittato della confusione dopo la morte di Shikaku.',
+      en: 'One of Queen Duazul’s soldiers, posted with Luzurus. Kanjidol suspects that he and Odessa used the confusion after Shikaku’s death.',
+    },
+    role: DUAZUL_SOLDIER,
+    affiliation: DUAZUL_GUARDS,
+    links: [
+      link(
+        'kanjidol',
+        { it: 'Soldato che lo sospetta', en: 'Soldier who suspects him' },
+        {
+          it: 'Kanjidol decide di non interrogarlo per non destare sospetti, e di aspettare.',
+          en: 'Kanjidol decides not to question him, so as not to rouse suspicion, and to wait.',
+        },
+      ),
+    ],
+  },
+  {
+    id: 'macne',
+    chapter: 389,
+    name: { it: 'Macne', en: 'Macne' },
+    summary: {
+      it: 'Una delle guardie di Loozlus. Dormiva nella sala di riposo quando Shikaku è morto, e Basho dice che lui e Scairt andrebbero tenuti sotto osservazione.',
+      en: 'One of Luzurus’ guards. He was asleep in the break room when Shikaku died, and Basho says that he and Scairt should be put under watch.',
+    },
+    role: LUZURUS_GUARD,
+    affiliation: LUZURUS_GUARDS,
+    links: [
+      link('basho', FELLOW_GUARD, {
+        it: 'Basho propone di sorvegliarlo, ma Loozlus non è d’accordo.',
+        en: 'Basho proposes watching him, but Luzurus disagrees.',
+      }),
+    ],
+  },
+  {
+    id: 'scairt',
+    chapter: 389,
+    name: { it: 'Scairt', en: 'Scairt' },
+    summary: {
+      it: 'Un Hunter di guardia a Loozlus. Ha detto al principe che ci vuole circa un anno per imparare a vedere il Nen, e dopo la morte di Shikaku Basho propone di sorvegliare lui e Macne.',
+      en: 'A Hunter guarding Luzurus. He told the prince it takes about a year to learn to see Nen, and after Shikaku’s death Basho proposes watching him and Macne.',
+    },
+    role: {
+      it: 'Hunter e guardia del settimo principe',
+      en: 'Hunter and Seventh Prince’s guard',
+    },
+    affiliation: {
+      it: 'Associazione Hunter; personale del settimo principe',
+      en: 'Hunter Association; Seventh Prince’s staff',
+    },
+    links: [
+      link('macne', FELLOW_GUARD, {
+        it: 'Dormivano insieme nella sala di riposo quando Shikaku si è sparato.',
+        en: 'They were asleep together in the break room when Shikaku shot himself.',
+      }),
+    ],
+  },
+  {
+    id: 'umanma',
+    chapter: 389,
+    name: { it: 'Umanma', en: 'Umanma' },
+    summary: {
+      it: 'Una delle guardie di Camilla. Ha cercato di fermarla quando voleva inseguire Musse, e ora resta pronta a esorcizzarla se una maledizione la colpisce.',
+      en: 'One of Camilla’s guards. She tried to stop Camilla from going after Musse, and now stands by to exorcise her if a curse reaches her.',
+    },
+    role: CAMILLA_GUARD,
+    affiliation: CAMILLA_GUARDS,
+    links: [
+      link(
+        'camilla-hui-guo-rou',
+        { it: 'Principe che protegge', en: 'Prince she guards' },
+        {
+          it: 'Accetta di rischiare la vita per esorcizzare Camilla, se verrà maledetta.',
+          en: 'She agrees to risk her life to exorcise Camilla if Camilla is cursed.',
+        },
+      ),
+    ],
+  },
+  {
+    id: 'nukuocon',
+    chapter: 389,
+    name: { it: 'Nukuocon', en: 'Nukuocon' },
+    summary: {
+      it: 'Una delle guardie di Camilla, che l’ha difesa all’udienza davanti a Cleapatro. Morto Saresare, il principe che doveva maledire, viene mandata a scoprire se gli altri campi hanno degli esorcisti.',
+      en: 'One of Camilla’s guards, who spoke for her at the hearing before Cleapatro. With Salé-salé, the prince they were to curse, dead, they are sent to find out whether the other camps have exorcists.',
+    },
+    role: CAMILLA_GUARD,
+    affiliation: CAMILLA_GUARDS,
+    links: [
+      link(
+        'camilla-hui-guo-rou',
+        { it: 'Principe che protegge', en: 'Prince they guard' },
+        {
+          it: 'Riceve un nuovo incarico che non deve creare problemi a Camilla.',
+          en: 'They get a new task that must cause Camilla no trouble.',
+        },
+      ),
+    ],
+  },
+  {
+    id: 'cavic',
+    chapter: 389,
+    name: { it: 'Cavic', en: 'Cavic' },
+    summary: {
+      it: 'Una delle guardie di Camilla. Momoze, il principe che doveva maledire, è morto, così viene mandata con Nukuocon a scoprire se gli altri campi hanno degli esorcisti.',
+      en: 'One of Camilla’s guards. Momoze, the prince they were to curse, is dead, so they are sent with Nukuocon to find out whether the other camps have exorcists.',
+    },
+    role: CAMILLA_GUARD,
+    affiliation: CAMILLA_GUARDS,
+    links: [
+      link('nukuocon', FELLOW_GUARD, {
+        it: 'Sono mandati insieme a cercare gli esorcisti degli altri campi.',
+        en: 'They are sent together to look for the other camps’ exorcists.',
+      }),
+    ],
+  },
+  {
+    id: 'connelly',
+    chapter: 393,
+    name: { it: 'Connelly', en: 'Connelly' },
+    summary: {
+      it: 'Un luogotenente degli Xi-Yu. Porta il denaro per il caporale che sa dove si nascondono gli Heil-Ly, e accompagna le due famiglie alla stanza 3101.',
+      en: 'A Xi-Yu lieutenant. He brings the money for the corporal who knows where the Heil-Ly hide, and goes with the two families to Room 3101.',
+    },
+    role: { it: 'Luogotenente degli Xi-Yu', en: 'Xi-Yu lieutenant' },
+    affiliation: { it: 'Famiglia Xi-Yu', en: 'Xi-Yu Family' },
+    links: [
+      link(
+        'hinrigh',
+        { it: 'Superiore', en: 'Superior' },
+        {
+          it: 'Porta la somma che Hinrigh ha promesso al caporale.',
+          en: 'He brings the sum Hinrigh promised the corporal.',
+        },
+      ),
+    ],
+  },
+]
 
 /** Chapters 384–400: only explicit naming scenes in the phase inventory. */
 export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
@@ -544,8 +818,12 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       },
       visual: { art: 'uga-forest', tint: 'sand' },
     },
+    ...FILINGS.map((filing) => entryOf(filing)),
   ],
   dossiers: {
+    ...Object.fromEntries(
+      FILINGS.map((filing) => [filing.id, dossierOf(filing)]),
+    ),
     'tajao': introduced(
       384,
       {
@@ -820,6 +1098,24 @@ export const KAKIN_PHASE_4: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
       status: [
         { episode: 148, chapter: 393, source: 'chapter', value: 'unknown' },
+      ],
+      // #1144: Hinrigh is filed since #1143, so the 393 exchange is kept.
+      relationships: [
+        {
+          episode: 148,
+          chapter: 393,
+          source: 'chapter',
+          value: [
+            link(
+              'hinrigh',
+              { it: 'Acquirente', en: 'Buyer' },
+              {
+                it: 'Vende a Hinrigh l’indicazione di una stanza che non compare nelle piante della nave, e lo guida alla stanza 3101.',
+                en: 'He sells Hinrigh a lead on a room missing from the ship’s plans, and leads him to Room 3101.',
+              },
+            ),
+          ],
+        },
       ],
     },
     'daemon': introduced(

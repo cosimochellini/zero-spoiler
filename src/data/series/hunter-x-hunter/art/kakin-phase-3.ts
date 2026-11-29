@@ -14,6 +14,60 @@ import {
   TURNED_EAR,
   TURNED_SKULL,
 } from './kakin-phase-2'
+import { FLOOR } from './kakin-phase-4'
+
+/**
+ * Luini's combed-back fair hair from behind and to his left, the crescent
+ * scar on his left cheek in tint, and his neck and shoulders.
+ */
+const LUINI: Stroke[] = [
+  { d: 'M50 100 C44 70 58 46 80 46 C102 46 112 66 108 104' },
+  { d: 'M48 96 C46 110 54 120 64 124' },
+  { d: 'M52 80 C50 60 62 48 80 48 C98 48 108 60 108 82', role: 'soft' },
+  {
+    d: 'M62 54 C58 64 58 72 60 82 M74 50 C72 62 72 72 74 84 M88 50 C90 62 90 72 88 84 M100 56 C102 64 104 72 104 82',
+    role: 'soft',
+  },
+  { d: 'M50 98 C53 108 59 114 66 116 C60 112 55 106 52 98', role: 'accent' },
+  { d: 'M64 124 L62 132 M100 108 L102 128' },
+  { d: 'M16 180 C18 148 36 134 62 132 M138 180 C138 150 124 134 102 128' },
+  { d: 'M118 148 l8 -6 M124 162 l8 -6 M128 176 l7 -5', role: 'ambient' },
+]
+
+/**
+ * Theta from the front, her light neck-length hair held by a hairband in
+ * tint, the adhesive bandage on her left cheek, and the earpiece in her
+ * left ear, over her black suit and tie.
+ */
+const THETA: Stroke[] = [
+  {
+    d: 'M54 62 C54 44 66 36 80 36 C94 36 106 44 106 62 C108 84 102 104 80 108 C58 104 52 84 54 62 Z',
+  },
+  {
+    d: 'M54 62 C46 72 44 94 46 114 L58 112 C54 96 54 80 56 66 M106 62 C114 72 116 94 114 114 L102 112 C106 96 106 80 104 66',
+    role: 'soft',
+  },
+  { d: 'M54 58 C62 46 98 46 106 58', role: 'accent' },
+  { d: 'M56 54 C64 40 96 40 104 54', role: 'soft' },
+  {
+    d: 'M88 84 L98 80 L100 86 L90 90 Z M92 84 h0.01 M96 84 h0.01',
+    role: 'soft',
+  },
+  {
+    d: 'M108.5 86 A2.5 2.5 0 1 0 113.5 86 A2.5 2.5 0 1 0 108.5 86',
+    role: 'soft',
+  },
+  { d: 'M70 106 V122 M90 106 V122' },
+  {
+    d: 'M18 186 C20 150 40 130 70 122 L80 140 L90 122 C120 130 140 150 142 186',
+  },
+  {
+    d: 'M70 122 L80 132 L90 122 M77 132 H83 L82 138 H78 Z M78 138 L76 170 L80 176 L84 170 L82 138',
+    role: 'soft',
+  },
+  { d: 'M118 146 l8 -6 M124 160 l8 -6 M128 174 l7 -5', role: 'ambient' },
+  shadow(80, 192, 58),
+]
 
 /** The stand-up collar of a Kakin army zipper jacket, round the same neck. */
 const ARMY_COLLAR =
@@ -269,35 +323,7 @@ export const KAKIN_PHASE_THREE_DRAWINGS = {
   // scratched her (368), and the earpiece in her left ear, over her black
   // suit and tie: his bodyguard and Nen teacher, named in the chapter 374
   // diagram. No face.
-  'theta': [
-    {
-      d: 'M54 62 C54 44 66 36 80 36 C94 36 106 44 106 62 C108 84 102 104 80 108 C58 104 52 84 54 62 Z',
-    },
-    {
-      d: 'M54 62 C46 72 44 94 46 114 L58 112 C54 96 54 80 56 66 M106 62 C114 72 116 94 114 114 L102 112 C106 96 106 80 104 66',
-      role: 'soft',
-    },
-    { d: 'M54 58 C62 46 98 46 106 58', role: 'accent' },
-    { d: 'M56 54 C64 40 96 40 104 54', role: 'soft' },
-    {
-      d: 'M88 84 L98 80 L100 86 L90 90 Z M92 84 h0.01 M96 84 h0.01',
-      role: 'soft',
-    },
-    {
-      d: 'M108.5 86 A2.5 2.5 0 1 0 113.5 86 A2.5 2.5 0 1 0 108.5 86',
-      role: 'soft',
-    },
-    { d: 'M70 106 V122 M90 106 V122' },
-    {
-      d: 'M18 186 C20 150 40 130 70 122 L80 140 L90 122 C120 130 140 150 142 186',
-    },
-    {
-      d: 'M70 122 L80 132 L90 122 M77 132 H83 L82 138 H78 Z M78 138 L76 170 L80 176 L84 170 L82 138',
-      role: 'soft',
-    },
-    { d: 'M118 146 l8 -6 M124 160 l8 -6 M128 174 l7 -5', role: 'ambient' },
-    shadow(80, 192, 58),
-  ],
+  'theta': THETA,
 
   // Wolfe's fair hair slicked back, in tint, his head and shoulders from
   // behind fallen by the door of Benjamin's room, where Camilla shoots him
@@ -379,17 +405,7 @@ export const KAKIN_PHASE_THREE_DRAWINGS = {
   // under the edge of the warehouse ceiling he spies from: a Heil-Ly member,
   // named in chapter 378.
   'luini': [
-    { d: 'M50 100 C44 70 58 46 80 46 C102 46 112 66 108 104' },
-    { d: 'M48 96 C46 110 54 120 64 124' },
-    { d: 'M52 80 C50 60 62 48 80 48 C98 48 108 60 108 82', role: 'soft' },
-    {
-      d: 'M62 54 C58 64 58 72 60 82 M74 50 C72 62 72 72 74 84 M88 50 C90 62 90 72 88 84 M100 56 C102 64 104 72 104 82',
-      role: 'soft',
-    },
-    { d: 'M50 98 C53 108 59 114 66 116 C60 112 55 106 52 98', role: 'accent' },
-    { d: 'M64 124 L62 132 M100 108 L102 128' },
-    { d: 'M16 180 C18 148 36 134 62 132 M138 180 C138 150 124 134 102 128' },
-    { d: 'M118 148 l8 -6 M124 162 l8 -6 M128 176 l7 -5', role: 'ambient' },
+    ...LUINI,
     { d: 'M20 28 H60 M100 28 H140 M60 28 V36 M100 28 V36', role: 'ambient' },
     shadow(78, 188, 58),
   ],
@@ -556,6 +572,34 @@ export const KAKIN_PHASE_THREE_DRAWINGS = {
 
 /** The Kakin records of phase 3 whose drawing changes after they open. */
 export const kakinPhaseThreeRedrawn: Redrawings = {
+  theta: [
+    // The same head and suit (`THETA`), the scratch under the bandage now
+    // spreading across her cheek like an infection: the beast's brand for
+    // her lie, after she tries to shoot Tserriednich, chapter 385. Only
+    // Nen users see it, so it is drawn as open lines.
+    {
+      episode: 148,
+      chapter: 385,
+      source: 'chapter',
+      value: [
+        ...THETA,
+        {
+          d: 'M100 82 C103 78 104 74 104 70 M100 87 C103 90 104 94 103 98 M90 90 C89 95 90 99 88 103 M88 85 C84 84 82 86 79 85',
+          role: 'soft',
+        },
+      ],
+    },
+  ],
+  luini: [
+    // The same head and shoulders (`LUINI`), fallen to the floor: Nobunaga
+    // runs him through and cuts him down in the Cha-R office, chapter 393.
+    {
+      episode: 148,
+      chapter: 393,
+      source: 'chapter',
+      value: [...moved(LUINI, FALLEN), ...FLOOR],
+    },
+  ],
   keeney: [
     // The same piano shut, the lid down and the fallboard closed over the
     // keys in tint: after the twins get away he shoots himself, chapter 383.

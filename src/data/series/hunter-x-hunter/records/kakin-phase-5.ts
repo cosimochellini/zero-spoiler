@@ -69,8 +69,8 @@ const LENT_BY = { it: 'Principe che lo ha prestato', en: 'Prince who lent him' }
  * explicit naming scene in the phase inventory,
  * `docs/content-provenance/hunter-x-hunter-kakin-phase-5.md`, or, for the
  * records #1142 moved earlier (Bill, Balsamilco, Hashito, Sakata), in phase
- * 2's, and for those #1143 moved (Cleapatro, Coventoba, Hinrigh, Morena), in
- * phase 3's.
+ * 2's, for those #1143 moved (Cleapatro, Coventoba, Hinrigh, Morena), in
+ * phase 3's, and for Kanjidol, moved by #1144, in phase 4's.
  */
 const FILINGS: Filing[] = [
   {
@@ -558,16 +558,24 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 386, when Benjamin has Balsamilco send for him (#1144).
     id: 'kanjidol',
-    chapter: 415,
+    chapter: 386,
+    met: 414,
     name: { it: 'Kanjidol', en: 'Kanjidol' },
     summary: {
-      it: 'Un soldato di Benjamin assegnato a Loozlus. Uccide le guardie del principe prima della legge marziale e finisce legato.',
-      en: 'One of Benjamin’s soldiers, posted with Luzurus. He kills the prince’s guards before martial law and ends up tied up.',
+      it: 'Un soldato di Benjamin assegnato a Loozlus. Quando Shikaku si spara davanti alla porta del principe, Benjamin lo fa chiamare perché racconti che cosa è successo.',
+      en: 'One of Benjamin’s soldiers, posted with Luzurus. When Shikaku shoots himself at the prince’s door, Benjamin sends for him to report what happened.',
     },
     role: BENJAMIN_SOLDIER,
     affiliation: BENJAMIN_ARMY,
-    status: 'captured',
+    // Tied up by Ridge once martial law begins (415).
+    later: {
+      status: [
+        { ...at(386), value: 'alive' },
+        { ...at(415), value: 'captured' },
+      ],
+    },
     links: [
       link('luzurus-hui-guo-rou', GUARDED, {
         it: 'Uccide le guardie di Loozlus nelle stanze della servitù prima della legge marziale.',

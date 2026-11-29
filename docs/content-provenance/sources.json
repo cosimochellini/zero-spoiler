@@ -39911,6 +39911,106 @@
       "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424121",
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424121",
       "contentSha256": "cd77146561cec0e3dbdca47295b9c679aeaebc4d9630117befd1d36a6ee3a669"
+    },
+    "hxh-en-Bharate-424992.json": {
+      "locale": "en",
+      "title": "Bharate",
+      "revision": 424992,
+      "revisionDate": "2026-08-23T15:30:12Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Bharate",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424992",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424992",
+      "contentSha256": "8850fbdbe08d55e32a1e93186fcf42be643bd74ffea316daf014f80afdb3b087"
+    },
+    "hxh-en-Rice-424124.json": {
+      "locale": "en",
+      "title": "Rice",
+      "revision": 424124,
+      "revisionDate": "2026-08-10T20:16:10Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Rice",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424124",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424124",
+      "contentSha256": "b46f5618485814ea3d8f65143fe2d9239c1a38e3cfd6218178dfdfd926b97e0b"
+    },
+    "hxh-en-Javietti-424655.json": {
+      "locale": "en",
+      "title": "Javietti",
+      "revision": 424655,
+      "revisionDate": "2026-08-17T20:16:29Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Javietti",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424655",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424655",
+      "contentSha256": "f321797ac3f23d042db1a8416c1ec5e7365f415bf850bfa52a4f2e3c0b087882"
+    },
+    "hxh-en-Odessa-424209.json": {
+      "locale": "en",
+      "title": "Odessa",
+      "revision": 424209,
+      "revisionDate": "2026-08-11T09:37:31Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Odessa",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424209",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424209",
+      "contentSha256": "0ba886433185ba208d5a8d61d55a0a1dd02d93a4051db007f6d051ffbcda9905"
+    },
+    "hxh-en-Macne-424375.json": {
+      "locale": "en",
+      "title": "Macne",
+      "revision": 424375,
+      "revisionDate": "2026-08-11T12:27:38Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Macne",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424375",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424375",
+      "contentSha256": "e34221a23a1b9cb2ea227724f7d1cda3d3e6eefeb3dde363d80511669414fd2e"
+    },
+    "hxh-en-Scairt-424060.json": {
+      "locale": "en",
+      "title": "Scairt",
+      "revision": 424060,
+      "revisionDate": "2026-08-10T11:06:32Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Scairt",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424060",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424060",
+      "contentSha256": "bae7af603845469458589b5806dd0e97efb75206c07760a8392da4a5f525981f"
+    },
+    "hxh-en-Umanma-423937.json": {
+      "locale": "en",
+      "title": "Umanma",
+      "revision": 423937,
+      "revisionDate": "2026-08-09T22:27:51Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Umanma",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=423937",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=423937",
+      "contentSha256": "976c82b6ee4a99ca9b492b1f1b9994964c69efc31ccce97fd7eb601c8531edcd"
+    },
+    "hxh-en-Nukuocon-424214.json": {
+      "locale": "en",
+      "title": "Nukuocon",
+      "revision": 424214,
+      "revisionDate": "2026-08-11T09:41:00Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Nukuocon",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424214",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424214",
+      "contentSha256": "36616f977206209455ca04d7607677de4e2afb358a6bf1680133ef5926fa9001"
+    },
+    "hxh-en-Cavic-424942.json": {
+      "locale": "en",
+      "title": "Cavic",
+      "revision": 424942,
+      "revisionDate": "2026-08-23T15:08:01Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Cavic",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424942",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424942",
+      "contentSha256": "248bdcf33200d88f6bdbbbb808b56ff25ef34b7a76d1408511b0a4d73825ef43"
+    },
+    "hxh-en-Connelly-424916.json": {
+      "locale": "en",
+      "title": "Connelly",
+      "revision": 424916,
+      "revisionDate": "2026-08-23T14:58:10Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Connelly",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424916",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424916",
+      "contentSha256": "45cde6077d6d4ca53b5afc68ca6e09cbe8da2986360841d1377be2830bd69215"
     }
   }
 }

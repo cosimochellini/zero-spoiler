@@ -80,11 +80,11 @@ The Zodiac gates follow the pinned synopsis notes: chapter 343 (416289) says
 
 ## Verified later naming scenes
 
-| Candidate | Appearance floor | Later scene                                                        | Disposition                                                                                                                    |
-| --------- | ---------------: | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Steiner   |              341 | Character revision 424465 explicitly says he is only named at 384. | Pending phase 4; verify the chapter-384 naming signal there. The owner’s unverified 389 lead does not replace source evidence. |
-| Danjin    |              348 | Class introductions at 370.                                        | Pending phase 2.                                                                                                               |
-| Myuhan    |              348 | Gives his name during class introductions at 370.                  | Pending phase 2.                                                                                                               |
+| Candidate | Appearance floor | Later scene                                                        | Disposition                                                                                                                                                         |
+| --------- | ---------------: | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Steiner   |              341 | Character revision 424465 explicitly says he is only named at 384. | Not filed (#1144): chapter 384 does not show him, the owner found him not named at 389, and his 400 line is unverified. The wiki’s “named at 384” stays unverified. |
+| Danjin    |              348 | Class introductions at 370.                                        | Pending phase 2.                                                                                                                                                    |
+| Myuhan    |              348 | Gives his name during class introductions at 370.                  | Pending phase 2.                                                                                                                                                    |
 
 ## Naming checks (#1141)
 
@@ -130,10 +130,10 @@ back to him as father, and every queen's as husband.
 
 ### Not asked, and still deferred to a later phase
 
-| Candidate | Evidence                                                                                                                             | Deferred to                            |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- |
-| Salkov    | Pictured at 348. His wiki infobox gives 362 as his name chapter ([Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508)). | #1144 (#1142 found him unnamed at 362) |
-| Steiner   | Seen at 341–342. His wiki page says he is first named at 384 (revision 424465), as the table above records.                          | #1144                                  |
+| Candidate | Evidence                                                                                                                             | Deferred to                                                                                                     |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
+| Salkov    | Pictured at 348. His wiki infobox gives 362 as his name chapter ([Salkov](https://hunterxhunter.fandom.com/index.php?oldid=425508)). | Filed at 386 (#1144)                                                                                            |
+| Steiner   | Seen at 341–342. His wiki page says he is first named at 384 (revision 424465), as the table above records.                          | Not filed (#1144): the wiki’s 384 claim is unverified (chapter 384 does not show him); not named at 389 (owner) |
 
 ### Omitted
 

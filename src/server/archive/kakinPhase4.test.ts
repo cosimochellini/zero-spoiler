@@ -47,6 +47,19 @@ const RECORDS = [
   { id: 'anzel', chapter: 400, place: false },
   { id: 'hyuga', chapter: 400, place: false },
   { id: 'kaiser', chapter: 400, place: false },
+  // #1144: the deferred names the owner's research found said in a balloon.
+  { id: 'salkov', chapter: 386, place: false },
+  { id: 'bharate', chapter: 389, place: false },
+  { id: 'rice', chapter: 389, place: false },
+  { id: 'javietti', chapter: 389, place: false },
+  { id: 'odessa', chapter: 389, place: false },
+  { id: 'gadeau', chapter: 389, place: false },
+  { id: 'macne', chapter: 389, place: false },
+  { id: 'scairt', chapter: 389, place: false },
+  { id: 'umanma', chapter: 389, place: false },
+  { id: 'nukuocon', chapter: 389, place: false },
+  { id: 'cavic', chapter: 389, place: false },
+  { id: 'connelly', chapter: 393, place: false },
   { id: 'all-faiths-church', chapter: 395, place: true },
   { id: 'uga-forest', chapter: 396, place: true },
 ]
@@ -86,6 +99,27 @@ const RELATIONSHIPS = [
   { id: 'anzel', chapter: 400, target: 'tyson-hui-guo-rou' },
   { id: 'hyuga', chapter: 400, target: 'tyson-hui-guo-rou' },
   { id: 'kaiser', chapter: 400, target: 'melody' },
+  // #1144: Maizan's exchange with Hinrigh, filed since #1143.
+  { id: 'maizan', chapter: 393, target: 'hinrigh' },
+]
+// #1144: each new record's selection at its gate, from the scenes.
+const SELECTIONS = [
+  {
+    id: 'salkov',
+    chapter: 386,
+    targets: ['theta', 'tserriednich-hui-guo-rou'],
+  },
+  { id: 'bharate', chapter: 389, targets: ['famule'] },
+  { id: 'rice', chapter: 389, targets: ['shikaku'] },
+  { id: 'javietti', chapter: 389, targets: ['rice'] },
+  { id: 'odessa', chapter: 389, targets: ['basho'] },
+  { id: 'gadeau', chapter: 389, targets: ['kanjidol'] },
+  { id: 'macne', chapter: 389, targets: ['basho'] },
+  { id: 'scairt', chapter: 389, targets: ['macne'] },
+  { id: 'umanma', chapter: 389, targets: ['camilla-hui-guo-rou'] },
+  { id: 'nukuocon', chapter: 389, targets: ['camilla-hui-guo-rou'] },
+  { id: 'cavic', chapter: 389, targets: ['nukuocon'] },
+  { id: 'connelly', chapter: 393, targets: ['hinrigh'] },
 ]
 
 describe.each(LOCALES)('Kakin phase 4 in %s', (locale) => {
@@ -118,6 +152,23 @@ describe.each(LOCALES)('Kakin phase 4 in %s', (locale) => {
       expect(
         relationshipsPage(id, reached).map(({ person }) => person.id),
       ).toStrictEqual([target])
+    },
+  )
+
+  it.each(SELECTIONS)(
+    'gates $id’s selection at chapter $chapter',
+    ({ id, chapter, targets }) => {
+      const before = readerFor(
+        archive,
+        { mode: 'chapter', chapter: chapter - 1 },
+        locale,
+      )
+      const reached = readerFor(archive, { mode: 'chapter', chapter }, locale)
+
+      expect(relationshipsPage(id, before)).toStrictEqual([])
+      expect(
+        relationshipsPage(id, reached).map(({ person }) => person.id),
+      ).toStrictEqual(targets)
     },
   )
 
@@ -158,6 +209,22 @@ describe.each(LOCALES)('Kakin phase 4 in %s', (locale) => {
     ).toBe('alive')
     expect(
       archive.latestOf(reached, recordIn(archive, 'sarasa'), 'status'),
+    ).toBe('deceased')
+  })
+
+  it('pins Luini’s death to chapter 393 (#1144)', () => {
+    const before = readerFor(archive, { mode: 'chapter', chapter: 392 }, locale)
+    const reached = readerFor(
+      archive,
+      { mode: 'chapter', chapter: 393 },
+      locale,
+    )
+
+    expect(archive.latestOf(before, recordIn(archive, 'luini'), 'status')).toBe(
+      'alive',
+    )
+    expect(
+      archive.latestOf(reached, recordIn(archive, 'luini'), 'status'),
     ).toBe('deceased')
   })
 
