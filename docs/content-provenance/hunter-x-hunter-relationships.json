@@ -1735,7 +1735,29 @@
     "yushohi": ["hxh-en-Yushohi-423892.json", "hxh-en-Chapter_381-416313.json"],
     "gantai": ["hxh-en-Gantai-424805.json", "hxh-en-Chapter_383-409101.json"],
     "tamazo": ["hxh-en-Tamazo-423975.json", "hxh-en-Chapter_383-409101.json"],
-    "ridge": ["hxh-en-Ridge-424121.json", "hxh-en-Chapter_383-409101.json"]
+    "ridge": ["hxh-en-Ridge-424121.json", "hxh-en-Chapter_383-409101.json"],
+    "salkov": ["hxh-en-Salkov-425508.json", "hxh-en-Chapter_386-421608.json"],
+    "bharate": ["hxh-en-Bharate-424992.json", "hxh-en-Chapter_389-423577.json"],
+    "rice": ["hxh-en-Rice-424124.json", "hxh-en-Chapter_389-423577.json"],
+    "javietti": [
+      "hxh-en-Javietti-424655.json",
+      "hxh-en-Chapter_389-423577.json"
+    ],
+    "odessa": ["hxh-en-Odessa-424209.json", "hxh-en-Chapter_389-423577.json"],
+    "gadeau": ["hxh-en-Gadeau-425799.json", "hxh-en-Chapter_389-423577.json"],
+    "macne": ["hxh-en-Macne-424375.json", "hxh-en-Chapter_389-423577.json"],
+    "scairt": ["hxh-en-Scairt-424060.json", "hxh-en-Chapter_389-423577.json"],
+    "umanma": ["hxh-en-Umanma-423937.json", "hxh-en-Chapter_389-423577.json"],
+    "nukuocon": [
+      "hxh-en-Nukuocon-424214.json",
+      "hxh-en-Chapter_389-423577.json"
+    ],
+    "cavic": ["hxh-en-Cavic-424942.json", "hxh-en-Chapter_389-423577.json"],
+    "connelly": [
+      "hxh-en-Connelly-424916.json",
+      "hxh-en-Chapter_393-416319.json"
+    ],
+    "maizan": ["hxh-en-Maizan-424369.json", "hxh-en-Chapter_393-416319.json"]
   },
   "omitted": {
     "khara": "Through episode 26 / chapter 43 she addresses the twenty-four applicants as a group on the boat to Zevil Island, sends them ashore in order and announces the end of the Fourth Phase; she has no individual exchange with an archived character. The anime's frightened look at Gittarackur (episode 14) comes before his 19/33 gate. Judged from hxh-en-Khara-424601.json.",
@@ -1749,7 +1771,6 @@
     "tsukuma": "His televised interview establishes no relationship with a filed character.",
     "bihorn": "Named only in Pike's boast in chapter 227 that not even Bihorn's strength could cut his threads; he has no exchange with an archived character in the window. Judged from hxh-en-Bihorn and the chapter 227 page.",
     "ming-jol-ik": "The real former leader appears alone on a farm. The unnamed double is not a filed character.",
-    "maizan": "His only exchange in his opening scene (393) is with Hinrigh, whose naming check is deferred (#1143).",
     "risnorth": "Dead ten years before the voyage; in the window he is only named and shown in a photograph on a newscast (405), with no exchange with a filed character. Judged from hxh-en-Risnorth and the chapter 405 page."
   },
   "pending": {}

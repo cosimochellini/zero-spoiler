@@ -22,7 +22,8 @@ const RECORDS = [
   { id: 'shimanu', chapter: 412 },
   { id: 'rihan', chapter: 374 },
   { id: 'saquelle', chapter: 413 },
-  { id: 'kanjidol', chapter: 415 },
+  // #1144: Benjamin has Balsamilco send for him at 386.
+  { id: 'kanjidol', chapter: 386 },
 ]
 const RELATIONSHIPS = [
   { id: 'makaha', chapter: 401, targets: ['longhi', 'beyond-netero'] },
@@ -47,7 +48,7 @@ const RELATIONSHIPS = [
   { id: 'shimanu', chapter: 412, targets: ['oito-hui-guo-rou'] },
   { id: 'rihan', chapter: 413, targets: ['benjamin-hui-guo-rou'] },
   { id: 'saquelle', chapter: 413, targets: ['benjamin-hui-guo-rou'] },
-  { id: 'kanjidol', chapter: 415, targets: ['luzurus-hui-guo-rou'] },
+  { id: 'kanjidol', chapter: 414, targets: ['luzurus-hui-guo-rou'] },
   { id: 'coventoba', chapter: 417, targets: ['zhang-lei-hui-guo-rou'] },
 ]
 // Each change of status in the window, with the status before and at its pin.
@@ -66,6 +67,7 @@ const STATUSES = [
   { id: 'borksen', chapter: 407, before: 'alive', after: 'captured' },
   { id: 'borksen', chapter: 410, before: 'captured', after: 'alive' },
   { id: 'woble-hui-guo-rou', chapter: 412, before: 'alive', after: 'missing' },
+  { id: 'kanjidol', chapter: 415, before: 'alive', after: 'captured' },
   { id: 'fukataki', chapter: 416, before: 'alive', after: 'deceased' },
   { id: 'onior', chapter: 417, before: 'alive', after: 'captured' },
 ]
@@ -128,7 +130,7 @@ describe.each(LOCALES)('Kakin phase 5 in %s', (locale) => {
   it.each([
     { id: 'sumidori', status: 'alive' },
     { id: 'risnorth', status: 'deceased' },
-    { id: 'kanjidol', status: 'captured' },
+    { id: 'kanjidol', status: 'alive' },
   ])('files $id as $status at the opening', ({ id, status }) => {
     const entity = recordIn(archive, id)
 

@@ -217,8 +217,26 @@ const LSDF_PUPPET: Stroke[] = [
   { d: 'M60 48 l3 -6 M60 48 l6 -3 M62 62 l5 -4 M62 62 l6 0', role: 'soft' },
 ]
 
+/**
+ * A head seen from the front over a black suit: the neck, the shoulders,
+ * the shirt collar and tie, the lapels, and the far shoulder hatched.
+ */
+const FRONT_SUIT: Stroke[] = [
+  { d: 'M70 108 V122 M90 108 V122' },
+  {
+    d: 'M18 186 C20 150 40 130 70 122 L80 140 L90 122 C120 130 140 150 142 186',
+  },
+  {
+    d: 'M70 122 L80 132 L90 122 M77 132 H83 L82 138 H78 Z M78 138 L76 172 L80 178 L84 172 L82 138',
+    role: 'soft',
+  },
+  { d: 'M70 122 L60 156 L80 172 M90 122 L100 156 L80 172', role: 'soft' },
+  { d: 'M118 146 l8 -6 M124 160 l8 -6 M128 174 l7 -5', role: 'ambient' },
+  shadow(80, 192, 58),
+]
+
 /** The floor a fallen guard or servant lies on, and the shadow on it. */
-const FLOOR: Stroke[] = [
+export const FLOOR: Stroke[] = [
   { d: 'M4 180 H156', role: 'ambient', dashed: true },
   shadow(80, 186, 50),
 ]
@@ -865,6 +883,268 @@ export const KAKIN_PHASE_4_DRAWINGS = {
     { d: 'M78 172 L100 166 L103 176 L81 182 Z', role: 'accent' },
     { d: 'M104 168 L124 172 L120 180 L104 178 M70 178 L84 170', role: 'soft' },
     { d: 'M44 186 H152', role: 'ambient', dashed: true },
+  ],
+  // #1144: the deferred names of chapters 384–400, each filed at its naming
+  // scene.
+
+  // Salkov's short fair hair from behind and a little to his left, cut
+  // square above the nape, its edge in tint, over the collar of his black
+  // suit: Tserriednich's bodyguard, who checks Theta's story with luminol,
+  // named in chapter 386.
+  'salkov': [
+    { d: TURNED_SKULL },
+    {
+      d: 'M51 88 C48 62 60 48 80 48 C100 48 110 62 108 90 L100 92 L92 90 L84 92 L76 90 L68 92 L60 90 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M62 56 l2 7 M72 52 l1 7 M84 51 l0 7 M95 54 l-1 7 M58 70 l2 6 M70 64 l1 7 M82 63 l0 7 M94 66 l-1 7',
+      role: 'soft',
+    },
+    { d: 'M56 98 L56 104 M104 100 L102 108', role: 'soft' },
+    { d: TURNED_EAR },
+    TURNED_FAR_SIDE,
+    { d: TURNED_COLLAR },
+    BLACK_BACK,
+    ...TURNED_BODY,
+  ],
+
+  // Bharate's head from behind and a little to his left: the short fair
+  // hair on the crown in tint, and the three parallel lines of hair he
+  // wears on the side of his head, over the collar of his black suit: one
+  // of Luzurus' guards, named in Kanjidol's report, chapter 389.
+  'bharate': [
+    { d: TURNED_SKULL },
+    {
+      d: 'M60 60 C64 50 72 46 80 46 C90 46 98 50 102 58 C96 64 86 66 80 66 C72 66 64 64 60 60 Z',
+      role: 'accent',
+    },
+    { d: 'M66 54 l3 6 M76 50 l1 7 M88 50 l-1 7 M96 54 l-3 6', role: 'soft' },
+    {
+      d: 'M50 72 C60 74 70 76 80 76 M48 82 C58 84 70 86 82 86 M48 92 C58 94 70 96 82 96',
+      role: 'soft',
+    },
+    { d: TURNED_EAR },
+    TURNED_FAR_SIDE,
+    { d: TURNED_COLLAR, role: 'soft' },
+    ...TURNED_BODY,
+  ],
+
+  // Rice from the front, his medium-length dark hair combed and parted on
+  // the right, hatched, and his soul patch and goatee in tint, over his
+  // black suit and tie: one of Queen Duazul's soldiers, who answers the
+  // door to Shikaku, named in chapter 389. No face.
+  'rice': [
+    {
+      d: 'M54 66 C54 46 66 38 80 38 C94 38 106 46 106 66 C108 86 102 104 80 108 C58 104 52 86 54 66 Z',
+    },
+    {
+      d: 'M54 70 C50 48 64 34 82 34 C98 34 110 46 106 70 C100 60 94 52 90 44 C84 54 70 62 54 70 Z',
+    },
+    {
+      d: 'M64 54 l6 -6 M58 62 l6 -6 M96 52 l5 4 M100 60 l4 4',
+      role: 'ambient',
+    },
+    { d: 'M90 44 C92 40 92 36 90 34', role: 'soft' },
+    {
+      d: 'M77 92 H83 V97 H77 Z M72 98 C72 106 76 110 80 110 C84 110 88 106 88 98',
+      role: 'accent',
+    },
+    ...FRONT_SUIT,
+  ],
+
+  // Javietti's fair hair from behind and a little to his left, combed
+  // neatly across, its outline in tint, over the collar of his black suit:
+  // one of Queen Duazul's soldiers, named in Kanjidol's report, chapter
+  // 389.
+  'javietti': [
+    { d: TURNED_SKULL },
+    { d: 'M50 100 C44 68 58 44 82 44 C104 44 114 66 108 100', role: 'accent' },
+    {
+      d: 'M58 64 C66 56 78 54 90 56 M54 76 C64 68 80 66 96 70 M52 88 C62 82 80 80 100 84 M54 98 C64 94 82 92 104 96',
+      role: 'soft',
+    },
+    { d: TURNED_EAR },
+    TURNED_FAR_SIDE,
+    { d: TURNED_COLLAR },
+    BLACK_BACK,
+    ...TURNED_BODY,
+  ],
+
+  // Odessa from the front, his short trimmed fair hair in tint above a
+  // refined jaw, over his black suit and tie: one of Queen Duazul's
+  // soldiers, whom Basho names to Kanjidol, chapter 389. No face.
+  'odessa': [
+    {
+      d: 'M56 62 C56 44 66 36 80 36 C94 36 104 44 104 62 C104 84 96 104 80 110 C64 104 56 84 56 62 Z',
+    },
+    {
+      d: 'M56 64 C54 44 66 34 80 34 C94 34 106 44 104 64 C102 56 98 50 94 46 L88 50 L82 44 L76 50 L70 44 L64 50 C60 54 58 58 56 64 Z',
+      role: 'accent',
+    },
+    { d: 'M64 96 C70 104 76 108 80 110 C84 108 90 104 96 96', role: 'soft' },
+    { d: 'M54 76 C50 76 50 86 55 88 M106 76 C110 76 110 86 105 88' },
+    ...FRONT_SUIT,
+  ],
+
+  // Gadeau from the front, his round head, his long ears and his
+  // mutton-chop beard in tint, over his black suit and tie: one of Queen
+  // Duazul's soldiers, whom Basho names to Kanjidol, chapter 389. No face.
+  'gadeau': [
+    { d: circle(80, 74, 30) },
+    {
+      d: 'M50 70 C40 60 34 76 38 96 C40 106 46 110 52 104 M110 70 C120 60 126 76 122 96 C120 106 114 110 108 104',
+    },
+    {
+      d: 'M52 76 C52 92 58 104 70 102 L72 92 C62 92 58 86 58 76 Z M108 76 C108 92 102 104 90 102 L88 92 C98 92 102 86 102 76 Z',
+      role: 'accent',
+    },
+    { d: 'M64 50 C72 46 88 46 96 50', role: 'soft' },
+    ...FRONT_SUIT,
+  ],
+
+  // Macne's medium-length fair hair from behind, standing out straight from
+  // his head, its points in tint, over the collar of his black suit: one of
+  // Luzurus' guards, whom Basho names to Kanjidol, chapter 389.
+  'macne': [
+    { d: TURNED_SKULL },
+    {
+      d: 'M50 92 L34 88 L48 80 L32 70 L50 68 L40 54 L58 58 L54 40 L68 50 L70 30 L80 46 L88 30 L92 48 L104 36 L104 54 L120 48 L110 64 L126 66 L110 76 L122 86 L108 92',
+      role: 'accent',
+    },
+    {
+      d: 'M60 72 L48 70 M68 62 L60 52 M80 58 L80 46 M92 62 L98 50 M100 72 L112 66',
+      role: 'soft',
+    },
+    TURNED_FAR_SIDE,
+    { d: TURNED_COLLAR },
+    BLACK_BACK,
+    ...TURNED_BODY,
+  ],
+
+  // Scairt from the front, his oblong head and his ears standing out from
+  // it in tint, over his black suit and tie: the Hunter guarding Luzurus,
+  // whom Basho names to Kanjidol, chapter 389. No face.
+  'scairt': [
+    {
+      d: 'M62 52 C62 30 70 22 80 22 C90 22 98 30 98 52 C100 80 96 100 80 108 C64 100 60 80 62 52 Z',
+    },
+    {
+      d: 'M62 60 C50 50 40 58 46 72 C50 80 58 82 63 78 M98 60 C110 50 120 58 114 72 C110 80 102 82 97 78',
+      role: 'accent',
+    },
+    {
+      d: 'M52 62 C50 66 52 72 56 74 M108 62 C110 66 108 72 104 74',
+      role: 'soft',
+    },
+    { d: 'M64 40 C70 30 90 30 96 40', role: 'soft' },
+    { d: 'M68 86 C70 92 74 94 76 94 M92 86 C90 92 86 94 84 94', role: 'soft' },
+    ...FRONT_SUIT,
+  ],
+
+  // Umanma's long wavy dark hair from behind, hatched, down to her
+  // shoulders, where its tips curl up in tint: the guard who stands by to
+  // exorcise Camilla, named in chapter 389.
+  'umanma': [
+    { d: TURNED_SKULL },
+    {
+      d: 'M48 98 C42 66 56 44 80 44 C104 44 116 66 110 98 C114 110 116 120 112 128 M48 98 C44 110 42 120 46 128',
+    },
+    {
+      d: 'M46 128 C40 134 42 142 50 140 C54 138 52 132 48 134 M112 128 C118 134 116 142 108 140 C104 138 106 132 110 134 M62 126 C58 134 62 140 68 136 M96 126 C100 134 96 140 90 136',
+      role: 'accent',
+    },
+    {
+      d: 'M60 56 C54 74 58 92 54 110 C52 118 58 122 62 126 M80 46 C76 66 82 84 78 104 C76 114 80 120 80 126 M98 54 C104 72 100 92 104 110 C106 118 100 122 96 126',
+      role: 'soft',
+    },
+    {
+      d: 'M66 64 l6 -5 M64 80 l8 -6 M84 70 l8 -6 M86 88 l8 -6 M66 98 l8 -6 M88 104 l8 -6',
+      role: 'ambient',
+    },
+    { d: 'M54 126 Q80 136 104 126', role: 'soft' },
+    ...TURNED_BODY,
+  ],
+
+  // Nukuocon's fair hair from behind and a little to the left, slicked
+  // straight back, its outline in tint, over the collar of the uniform of
+  // Camilla's private guards: sent to look for exorcists, named in chapter
+  // 389. The collar's shape is a convention.
+  'nukuocon': [
+    { d: TURNED_SKULL },
+    {
+      d: 'M50 100 C44 70 58 46 80 46 C102 46 112 66 108 100 Q80 92 50 100 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M64 50 C60 66 60 82 62 96 M76 47 C74 64 74 80 76 94 M90 48 C92 64 92 80 90 94 M102 56 C104 70 104 84 102 96',
+      role: 'soft',
+    },
+    { d: TURNED_EAR },
+    TURNED_FAR_SIDE,
+    { d: 'M56 112 Q78 120 102 114' },
+    { d: TURNED_COLLAR },
+    ...TURNED_BODY,
+  ],
+
+  // Cavic from the front, the short fair hair and the longer locks of the
+  // cowlick on the high forehead in tint, over the uniform of Camilla's
+  // private guards: sent with Nukuocon to look for exorcists, named in
+  // chapter 389. No face; the uniform's shape is a convention.
+  'cavic': [
+    {
+      d: 'M54 60 C54 42 66 32 80 32 C94 32 106 42 106 60 C108 84 100 104 80 108 C60 104 52 84 54 60 Z',
+    },
+    {
+      d: 'M54 56 C54 38 66 28 80 28 C94 28 106 38 106 56 C98 50 90 46 80 46 C70 46 62 50 54 56 Z',
+      role: 'soft',
+    },
+    {
+      d: 'M78 46 C72 54 68 62 62 66 M81 46 C80 56 78 64 74 72 M84 46 C90 54 94 60 98 64',
+      role: 'accent',
+    },
+    {
+      d: 'M60 88 C64 96 70 102 76 104 M100 88 C96 96 90 102 84 104',
+      role: 'soft',
+    },
+    { d: 'M70 106 V122 M90 106 V122' },
+    {
+      d: 'M18 186 C20 150 40 130 70 122 C76 130 84 130 90 122 C120 130 140 150 142 186',
+    },
+    {
+      d: 'M70 122 C66 134 64 150 66 186 M90 122 C94 134 96 150 94 186',
+      role: 'soft',
+    },
+    { d: 'M118 146 l8 -6 M124 160 l8 -6 M128 174 l7 -5', role: 'ambient' },
+    shadow(80, 192, 58),
+  ],
+
+  // Connelly from the front, his rectangular head under sleek dark hair,
+  // hatched, over his light shirt and the patterned tie in tint: the Xi-Yu
+  // lieutenant who brings Hinrigh's money, named in chapter 393. No face.
+  'connelly': [
+    {
+      d: 'M58 44 H102 Q106 44 106 50 V96 Q106 108 94 110 H66 Q54 108 54 96 V50 Q54 44 58 44 Z',
+    },
+    {
+      d: 'M54 66 C52 46 62 36 80 36 C98 36 108 46 106 66 C102 56 96 50 88 48 C78 46 62 52 54 66 Z',
+    },
+    {
+      d: 'M60 56 l8 -8 M70 50 l8 -8 M84 46 l8 -7 M96 50 l6 -6',
+      role: 'ambient',
+    },
+    { d: 'M70 110 V122 M90 110 V122' },
+    {
+      d: 'M18 186 C20 150 40 130 70 122 L80 134 L90 122 C120 130 140 150 142 186',
+    },
+    { d: 'M70 122 L66 130 L80 134 L94 130 L90 122', role: 'soft' },
+    {
+      d: 'M77 134 H83 L82 140 H78 Z M78 140 L75 176 L80 182 L85 176 L82 140',
+      role: 'accent',
+    },
+    { d: 'M78 148 l4 -3 M77 158 l6 -4 M77 168 l6 -4', role: 'soft' },
+    { d: 'M118 146 l8 -6 M124 160 l8 -6 M128 174 l7 -5', role: 'ambient' },
+    shadow(80, 192, 58),
   ],
 } satisfies Drawings
 

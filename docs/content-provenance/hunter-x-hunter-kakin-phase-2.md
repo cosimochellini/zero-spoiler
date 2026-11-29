@@ -128,7 +128,7 @@ confirmed.
 | Saccho Kobayakawa         | Existing or phase-1 candidate; preserve its established gate                       |                     359 |
 | Kanzai                    | Existing or phase-1 candidate; preserve its established gate                       |                     359 |
 | Steiner                   | Existing or phase-1 candidate; preserve its established gate                       |                     359 |
-| Peuckert                  | Not named at 359 (#1142, owner); deferred to #1144 (wiki: first named at 384)      |                     359 |
+| Peuckert                  | Not named at 359 (#1142, owner); held by #1144: chapter 384 does not show him      |                     359 |
 | IPA Director              | Omitted: descriptive title, not a verified personal name                           |                     359 |
 | Leorio Paradinight        | Existing or phase-1 candidate; preserve its established gate                       |                     359 |
 | Pariston Hill             | Existing or phase-1 candidate; preserve its established gate                       |                     359 |
@@ -148,11 +148,11 @@ confirmed.
 | Bladge                    | Omitted (#1142): not named at 361 (owner), and in no later inventory               |                     361 |
 | Nipaper                   | Omitted (#1142): not named at 361 (owner), and in no later inventory               |                     361 |
 | Kakin's First King        | Omitted: descriptive title, not a verified personal name                           |                     362 |
-| Salkov                    | Not named at 362 (#1142, owner); deferred to #1144                                 |                     362 |
+| Salkov                    | Not named at 362 (#1142, owner); filed at 386 (#1144)                              |                     362 |
 | Theta                     | Not named at 362 or 368 (#1142, owner); deferred to #1143, #1144                   |                     362 |
 | Ridge                     | Not named at 362 (#1142, owner); deferred to #1143                                 |                     362 |
 | Basho                     | Existing or phase-1 candidate; preserve its established gate                       |                     362 |
-| Scairt                    | Omitted (#1142): not named at 362 (owner); phase 5 shows only narration            |                     362 |
+| Scairt                    | Not named at 362 (#1142, owner); filed at 389 (#1144), Basho names him             |                     362 |
 | Giuliano                  | Narration only (#1142, not asked); deferred to #1143, #1144                        |                     362 |
 | Mushaho                   | Filed, naming gate 370                                                             |                     362 |
 | Kōbihi                    | Omitted: name only from Togashi’s December 2024 post                               |                     362 |

@@ -7,19 +7,19 @@ import type { HunterSaga } from './saga'
 /** A character's dossier in this series. */
 export type Dossier = HunterSaga['dossiers'][string]
 /** A record of this series. */
-export type Entry = HunterSaga['entries'][number]
+type Entry = HunterSaga['entries'][number]
 /** A text in both languages. */
 export type Name = Record<'en' | 'it', string>
 
 /** A manga-only date: episode 148 only orders it. */
-interface MangaDate {
+export interface MangaDate {
   chapter: number
   episode: 148
   source: 'chapter'
 }
 
 /** A dated fact of this phase: manga-only, episode 148 only orders it. */
-function at(chapter: number): MangaDate {
+export function at(chapter: number): MangaDate {
   return { episode: 148, chapter, source: 'chapter' }
 }
 
@@ -70,8 +70,8 @@ const LENT_BY = { it: 'Principe che lo ha prestato', en: 'Prince who lent him' }
  * explicit naming scene in the phase inventory,
  * `docs/content-provenance/hunter-x-hunter-kakin-phase-5.md`, or, for the
  * records #1142 moved earlier (Bill, Balsamilco, Hashito, Sakata), in phase
- * 2's, and for those #1143 moved (Cleapatro, Coventoba, Hinrigh, Morena), in
- * phase 3's.
+ * 2's, for those #1143 moved (Cleapatro, Coventoba, Hinrigh, Morena), in
+ * phase 3's, and for Kanjidol, moved by #1144, in phase 4's.
  */
 const FILINGS: Filing[] = [
   {
@@ -559,16 +559,24 @@ const FILINGS: Filing[] = [
     ],
   },
   {
+    // Named at 386, when Benjamin has Balsamilco send for him (#1144).
     id: 'kanjidol',
-    chapter: 415,
+    chapter: 386,
+    met: 414,
     name: { it: 'Kanjidol', en: 'Kanjidol' },
     summary: {
-      it: 'Un soldato di Benjamin assegnato a Loozlus. Uccide le guardie del principe prima della legge marziale e finisce legato.',
-      en: 'One of Benjamin’s soldiers, posted with Luzurus. He kills the prince’s guards before martial law and ends up tied up.',
+      it: 'Un soldato di Benjamin assegnato a Loozlus. Quando Shikaku si spara davanti alla porta del principe, Benjamin lo fa chiamare perché racconti che cosa è successo.',
+      en: 'One of Benjamin’s soldiers, posted with Luzurus. When Shikaku shoots himself at the prince’s door, Benjamin sends for him to report what happened.',
     },
     role: BENJAMIN_SOLDIER,
     affiliation: BENJAMIN_ARMY,
-    status: 'captured',
+    // Tied up by Ridge once martial law begins (415).
+    later: {
+      status: [
+        { ...at(386), value: 'alive' },
+        { ...at(415), value: 'captured' },
+      ],
+    },
     links: [
       link('luzurus-hui-guo-rou', GUARDED, {
         it: 'Uccide le guardie di Loozlus nelle stanze della servitù prima della legge marziale.',
@@ -598,7 +606,7 @@ const FILINGS: Filing[] = [
 ]
 
 /** A filing's dossier: role, log, opening facts and its one selection. */
-export function dossierOf(filing: Filing): Dossier {
+function dossierOf(filing: Filing): Dossier {
   const opened = at(filing.chapter)
   return {
     role: filing.role,
@@ -615,7 +623,7 @@ export function dossierOf(filing: Filing): Dossier {
 }
 
 /** A filing's record: a manga-only character, at episode 148. */
-export function entryOf({ id, chapter, name, summary }: Filing): Entry {
+function entryOf({ id, chapter, name, summary }: Filing): Entry {
   return {
     id,
     kind: 'character',
@@ -628,9 +636,16 @@ export function entryOf({ id, chapter, name, summary }: Filing): Entry {
   }
 }
 
-export const KAKIN_PHASE_5: Pick<HunterSaga, 'dossiers' | 'entries'> = {
-  entries: FILINGS.map((filing) => entryOf(filing)),
-  dossiers: Object.fromEntries(
-    FILINGS.map((filing) => [filing.id, dossierOf(filing)]),
-  ),
+/** The records and dossiers of a list of filings. */
+export function filedAll(
+  filings: Filing[],
+): Pick<HunterSaga, 'dossiers' | 'entries'> {
+  return {
+    entries: filings.map((filing) => entryOf(filing)),
+    dossiers: Object.fromEntries(
+      filings.map((filing) => [filing.id, dossierOf(filing)]),
+    ),
+  }
 }
+
+export const KAKIN_PHASE_5 = filedAll(FILINGS)

@@ -592,7 +592,8 @@ export const KAKIN_PHASE_5_DRAWINGS = {
   // Kanjidol's fist round a knife held point up, out of the sleeve of his
   // Kakin army zipper jacket, the blade in 3/4 with its far face hatched and
   // the guard in tint: he kills Luzurus's guards in their bunks with it,
-  // chapter 414 (named in 415). Which hand holds it is a convention.
+  // chapter 414, the object he is known by in the arc (named in 386). Which
+  // hand holds it is a convention.
   'kanjidol': [
     { d: 'M6 196 L50 142 M32 200 L72 152' },
     { d: ellipse(61, 147, 15, 6), transform: 'rotate(-50 61 147)' },

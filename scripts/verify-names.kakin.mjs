@@ -123,6 +123,19 @@ export const KAKIN_NAMES_KEPT = {
   'gantai': 'Gantai',
   'tamazo': 'Tamazo',
   'ridge': 'Ridge',
+  // #1144: absent from the same lists (2026-11-29).
+  'salkov': 'Salkov',
+  'bharate': 'Bharate',
+  'rice': 'Rice',
+  'javietti': 'Javietti',
+  'odessa': 'Odessa',
+  'gadeau': 'Gadeau',
+  'macne': 'Macne',
+  'scairt': 'Scairt',
+  'umanma': 'Umanma',
+  'nukuocon': 'Nukuocon',
+  'cavic': 'Cavic',
+  'connelly': 'Connelly',
   // #1143: the list names her Teta inside Tserriednich's section, which
   // opens on his name, not hers (2026-11-28).
   'theta': 'Teta',
