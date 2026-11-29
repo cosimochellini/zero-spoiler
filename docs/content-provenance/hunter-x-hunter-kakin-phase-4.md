@@ -151,6 +151,10 @@ Nukuocon's selections name Camilla, and Cavic's names Nukuocon.
   Balsamilco send for him. He opens alive; the captured step stays at 415 and
   his Luzurus selection at 414. His knife stays as the first drawing: it is the
   object he is known by in the arc.
+- `salkov` has no captured step at 417. Benjamin arranges for him and Danjin to
+  be taken to the Justice Bureau, and Danjin is filed as captured there, but
+  Salkov is free at 418, where he reads Tserriednich's will and tells Theta not
+  to open the casket.
 - `maizan` gains his 393 exchange with Hinrigh.
 - `luini` dies at 393, when Nobunaga cuts him down in the Cha-R office; the
   status step and a death stage of his drawing are pinned there.

@@ -76,7 +76,7 @@ const FILINGS: Filing[] = [
     chapter: 386,
     name: { it: 'Salkov', en: 'Salkov' },
     summary: {
-      it: 'Una delle guardie del corpo di Tserriednich, e con Teta l’unica che conosce il Nen. Dove Teta ha visto cadere il principe non trova tracce di sangue, e prende il suo posto negli allenamenti.',
+      it: 'Una delle guardie del corpo di Tserriednich: lui e Teta sono gli unici a conoscere il Nen. Dove Teta ha visto cadere il principe non trova tracce di sangue, e prende il suo posto negli allenamenti.',
       en: 'One of Tserriednich’s bodyguards, and with Theta the only one who knows Nen. He finds no trace of blood where Theta saw the prince fall, and takes over his training.',
     },
     role: { it: 'Guardia del quarto principe', en: 'Fourth Prince’s guard' },
@@ -134,8 +134,8 @@ const FILINGS: Filing[] = [
           en: 'Soldier who shoots himself at the door',
         },
         {
-          it: 'Shikaku saluta, grida la sua fedeltà a Benjamin e si spara davanti a lui.',
-          en: 'Shikaku salutes, shouts his loyalty to Benjamin and shoots himself in front of him.',
+          it: 'Shikaku saluta, grida la sua fedeltà a Benjamin e si spara davanti a Rice.',
+          en: 'Shikaku salutes, shouts his loyalty to Benjamin and shoots himself in front of Rice.',
         },
       ),
     ],
@@ -162,8 +162,8 @@ const FILINGS: Filing[] = [
     chapter: 389,
     name: { it: 'Odessa', en: 'Odessa' },
     summary: {
-      it: 'Uno dei soldati della regina Duazul, assegnato a Loozlus. Dormiva nella sala di riposo quando Shikaku è morto, e Basho dice a Kanjidol di tenere d’occhio lui e Gadeau.',
-      en: 'One of Queen Duazul’s soldiers, posted with Luzurus. He was asleep in the break room when Shikaku died, and Basho tells Kanjidol to keep an eye on him and Gadeau.',
+      it: 'Uno dei soldati della regina Duazul, assegnato a Loozlus. Al momento della morte di Shikaku dorme nella sala di riposo, e Basho dice a Kanjidol di tenere d’occhio lui e Gadeau.',
+      en: 'One of Queen Duazul’s soldiers, posted with Luzurus. He is asleep in the break room when Shikaku dies, and Basho tells Kanjidol to keep an eye on him and Gadeau.',
     },
     role: DUAZUL_SOLDIER,
     affiliation: DUAZUL_GUARDS,
@@ -204,8 +204,8 @@ const FILINGS: Filing[] = [
     chapter: 389,
     name: { it: 'Macne', en: 'Macne' },
     summary: {
-      it: 'Una delle guardie di Loozlus. Dormiva nella sala di riposo quando Shikaku è morto, e Basho dice che lui e Scairt andrebbero tenuti sotto osservazione.',
-      en: 'One of Luzurus’ guards. He was asleep in the break room when Shikaku died, and Basho says that he and Scairt should be put under watch.',
+      it: 'Una delle guardie di Loozlus. Al momento della morte di Shikaku dorme nella sala di riposo, e Basho dice che lui e Scairt andrebbero tenuti sotto osservazione.',
+      en: 'One of Luzurus’ guards. He is asleep in the break room when Shikaku dies, and Basho says that he and Scairt should be put under watch.',
     },
     role: LUZURUS_GUARD,
     affiliation: LUZURUS_GUARDS,
@@ -221,8 +221,8 @@ const FILINGS: Filing[] = [
     chapter: 389,
     name: { it: 'Scairt', en: 'Scairt' },
     summary: {
-      it: 'Un Hunter di guardia a Loozlus. Ha detto al principe che ci vuole circa un anno per imparare a vedere il Nen, e dopo la morte di Shikaku Basho propone di sorvegliare lui e Macne.',
-      en: 'A Hunter guarding Luzurus. He told the prince it takes about a year to learn to see Nen, and after Shikaku’s death Basho proposes watching him and Macne.',
+      it: 'Un Hunter di guardia a Loozlus. Dice al principe che per imparare a vedere il Nen ci vuole circa un anno, e dopo la morte di Shikaku Basho propone di sorvegliare lui e Macne.',
+      en: 'A Hunter guarding Luzurus. He tells the prince it takes about a year to learn to see Nen, and after Shikaku’s death Basho proposes watching him and Macne.',
     },
     role: {
       it: 'Hunter e guardia del settimo principe',
@@ -244,8 +244,8 @@ const FILINGS: Filing[] = [
     chapter: 389,
     name: { it: 'Umanma', en: 'Umanma' },
     summary: {
-      it: 'Una delle guardie di Camilla. Ha cercato di fermarla quando voleva inseguire Musse, e ora resta pronta a esorcizzarla se una maledizione la colpisce.',
-      en: 'One of Camilla’s guards. She tried to stop Camilla from going after Musse, and now stands by to exorcise her if a curse reaches her.',
+      it: 'Una delle guardie di Camilla. Cerca di fermarla quando vuole inseguire Musse, e resta pronta a esorcizzarla se una maledizione la colpisce.',
+      en: 'One of Camilla’s guards. She tries to stop Camilla from going after Musse, and stands by to exorcise her if a curse reaches her.',
     },
     role: CAMILLA_GUARD,
     affiliation: CAMILLA_GUARDS,
@@ -265,18 +265,18 @@ const FILINGS: Filing[] = [
     chapter: 389,
     name: { it: 'Nukuocon', en: 'Nukuocon' },
     summary: {
-      it: 'Una delle guardie di Camilla, che l’ha difesa all’udienza davanti a Cleapatro. Morto Saresare, il principe che doveva maledire, viene mandata a scoprire se gli altri campi hanno degli esorcisti.',
-      en: 'One of Camilla’s guards, who spoke for her at the hearing before Cleapatro. With Salé-salé, the prince they were to curse, dead, they are sent to find out whether the other camps have exorcists.',
+      it: 'Fa parte delle guardie di Camilla. Saresare, il principe da maledire, è morto, così Nukuocon riceve l’incarico di scoprire se gli altri campi hanno degli esorcisti.',
+      en: 'One of Camilla’s guards. Salé-salé, the prince Nukuocon was to curse, is dead, so Nukuocon is sent to find out whether the other camps have exorcists.',
     },
     role: CAMILLA_GUARD,
     affiliation: CAMILLA_GUARDS,
     links: [
       link(
         'camilla-hui-guo-rou',
-        { it: 'Principe che protegge', en: 'Prince they guard' },
+        { it: 'Principe protetto', en: 'Prince guarded' },
         {
-          it: 'Riceve un nuovo incarico che non deve creare problemi a Camilla.',
-          en: 'They get a new task that must cause Camilla no trouble.',
+          it: 'Un nuovo incarico, che non deve creare problemi a Camilla.',
+          en: 'A new task, one that must cause Camilla no trouble.',
         },
       ),
     ],
@@ -286,15 +286,15 @@ const FILINGS: Filing[] = [
     chapter: 389,
     name: { it: 'Cavic', en: 'Cavic' },
     summary: {
-      it: 'Una delle guardie di Camilla. Momoze, il principe che doveva maledire, è morto, così viene mandata con Nukuocon a scoprire se gli altri campi hanno degli esorcisti.',
-      en: 'One of Camilla’s guards. Momoze, the prince they were to curse, is dead, so they are sent with Nukuocon to find out whether the other camps have exorcists.',
+      it: 'Fa parte delle guardie di Camilla. Momoze, il principe da maledire, è morto, così Cavic e Nukuocon ricevono l’incarico di scoprire se gli altri campi hanno degli esorcisti.',
+      en: 'One of Camilla’s guards. Momoze, the prince Cavic was to curse, is dead, so Cavic and Nukuocon are sent to find out whether the other camps have exorcists.',
     },
     role: CAMILLA_GUARD,
     affiliation: CAMILLA_GUARDS,
     links: [
       link('nukuocon', FELLOW_GUARD, {
-        it: 'Sono mandati insieme a cercare gli esorcisti degli altri campi.',
-        en: 'They are sent together to look for the other camps’ exorcists.',
+        it: 'Ricevono insieme l’incarico di cercare gli esorcisti degli altri campi.',
+        en: 'The two are sent together to look for the other camps’ exorcists.',
       }),
     ],
   },

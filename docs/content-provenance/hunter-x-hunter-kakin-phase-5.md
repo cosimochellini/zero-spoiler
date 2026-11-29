@@ -65,7 +65,7 @@ name, said with the roster at 349.
 | `shimanu` (Shimanu)                   |  412 | She tells Kurapika that her name is Shimanu, not Shimano.                                                                                                                                          |
 | `rihan` (Rihan)                       |  413 | Benjamin says to leave Marayam to Saquelle and to dispatch Rihan if they do not come to Room 1001 by 2:30 p.m.                                                                                     |
 | `saquelle` (Saquelle)                 |  413 | Same order of Benjamin's. His wiki infobox gives 413 as his name chapter.                                                                                                                          |
-| `kanjidol` (Kanjidol)                 |  415 | Ridge tells Basho that his orders were to stall Kanjidol, and that Kanjidol had already killed Luzurus' guards. Moved to 386 by #1144, where Benjamin says his name.                               |
+| `kanjidol` (Kanjidol)                 |  386 | Ridge tells Basho that his orders were to stall Kanjidol, and that Kanjidol had already killed Luzurus' guards. Moved to 386 by #1144, where Benjamin says his name.                               |
 | `coventoba` (Coventoba)               |  417 | A soldier updates Benjamin about Coventoba's situation: Zhang Lei's beast manipulated him and he asked to be detained.                                                                             |
 
 No place is filed. No named place is visited in the window (see Places).
