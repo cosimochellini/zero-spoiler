@@ -332,91 +332,91 @@ before its drawings: Eddard, Jon, Daenerys and Tyrion have their own, with seven
 stages: Eddard's death and Ice melted, Jon's death, return and true name, and
 Daenerys's fire and death from the drawing audit (#1292), the Winterfell
 household's are in `art/winterfell.ts` (#854), with 25 stages after the drawing
-audit (#1285), the southern cast's are in `art/south.ts` (#1051), with
-thirty-seven, sixteen of them the later looks and deaths of #1286 and eighteen
-from the drawing audit (#1287), and the Night's Watch's and Essos cast's are in
-`art/wall.ts` and `art/essos.ts` (#1052), with twenty, four of them the deaths
-of Jeor, Aemon, Alliser and Yoren from the drawing audit (#1290), six from the
-drawing audit (#1296) and four those of Jorah, Irri, Doreah and Rakharo (#1292),
-and thirteen more of the Watch's in `art/wall.ts` (#1295), with ten, the places'
-are in `art/places.ts` (#1053), with sixteen stages for the damage and
-rebuilding later seasons and books give (#1236), Blackwater Bay's burned fleet
-and the House of the Undying burning among them (#1489), the northern
-household's are in `art/north.ts` (#1054), with fifteen, twelve of them the
-deaths, Roose Bolton's allegiance and Jeyne Poole's false identity from the
-drawing audit (#1288), the Vale cast's are in `art/vale.ts` (#1055), with two,
-the King's Landing cast's are in `art/court.ts` (#1056), with thirteen, twelve
-of them from the drawing audit (#1289), and the Riverlands cast's are in
-`art/riverlands.ts` (#1057), with ten: six of them the deaths later seasons and
-books give (#1242), and the Blackfish's death, Jaqen's coin and Pod's axe from
-the drawing audit (#1290). Every stage-1 and stage-2 character has its own
-drawing (the stage-2 casts in #1470–#1475), and the drawing tests hold the
-series like any other. Its places are the 23 a scene of the season or the book
-is set in (#853) and those both name without visiting it (#1035: the North's
-five in #1248, nine of the Riverlands, the Westerlands and the Vale in #1249,
-five of the south and the seas in #1250, Essos's ten in #1251), and eight
-visited places #853 left out (#1252), each filed in one of the realms, the Iron
-Islands, the Reach and the seas among them, beyond the Wall or Essos, with no
-arc: `PlaceDossier.arc` is optional, and an arcless series prints no arc row.
-Darry and six of #1252's places are the book's alone, and the Kingswood the
-show's. The demo shows the places the first ten episodes reach, and covers in
-its tail the four the show first visits in later seasons. Its chronicles cover
-the Essos cast of the first stage (#1360), 89 stories for 18 characters, the
-Night's Watch cast (#1363), 88 stories for 22, the King's Landing, riverlands
-and Vale cast (#1362), 228 stories for 65, and the Winterfell and northern cast
-(#1361), 160 stories for 39, in `records/season-1.chronicle.ts`: a story both
-media tell the same way holds at an episode and a chapter, and one only a single
-medium tells, or tells its own way, carries `source`, so it never reaches a
-reader of the other. Their notes are in `scripts/chronicle-sources-got.mjs`, and
-the chronicle lede is the series' own copy, since a story starts at an episode
-or a chapter. The second stage, season 2 and _A Clash of Kings_ (episodes 11–20,
-site chapters 74–143), was filed under #1455. `records/season-2.ts` holds its
-heading, the characters filed by cast group above and, in `SEASON_2_PLACES`, the
-15 places a scene of the stage is set in (#1469), three of them the book's alone
-and the Garden of Bones the show's, and the 11 places both media name in the
-stage and neither visits, plus the Crag, which the show visits and the book only
-names (#1252), all filed by #1476 with no one at them; the five places season 1
-filed as named only and the stage visits (Dragonstone, Pyke, the Gods Eye,
-Harrenhal, Qarth) keep their records and take the visit as a dated `visits`
-entry. A character an earlier season filed takes its new dated steps in that
-season's module, and the demo stays at stage 1. The third stage, season 3 and _A
-Storm of Swords_ through chapter 52, Arya XI (episodes 21–30, site chapters
-144–196), is filed under #1626 in `records/season-3.ts` and its
-`SEASON_3_PLACES`; stage 4 is season 4 and the book's chapters 53–81 (episodes
-31–40, site chapters 197–225). Its Essos cast (#1639) adds seven, two of them
-the books' alone, Grazdan mo Eraz filed under the books' name with the show's
-Razdal mo Eraz as his `episodeName`, drawn in #1647, with stage-3 steps on
-Daenerys and the show's on Barristan Selmy, and the season's drawing, the Fist
-of the First Men. King's Landing (#1634) adds six characters: Olenna Tyrell,
-Margaery's three cousins, the books' alone, and Oberyn Martell and Ellaria Sand,
-whose show gates are in season 4 (#852), with the stage's steps of six earlier
-characters. Every stage-3 character is drawn by its drawing child (#1631):
-King's Landing in `court.ts` (#1642), Robb's war and the Riverlands in
-`riverlands.ts` (#1643), Essos in `essos.ts` (#1647), Arya's group in
-`brotherhood.ts` (#1644), the Jaime, Brienne and Harrenhal cast, Qyburn and
-Steelshanks Walton, in `riverlands.ts` (#1645), the Wall and beyond in `wall.ts`
-and `wildlings.ts` (#1646), the Dragonstone cast, Axell and Alester Florent and
-Edric Storm, in `stormlands.ts` (#1648) and Bran's road and Theon, Myranda, in
-`north.ts` (#1649). Robb's war and the Riverlands (#1635) adds ten characters,
-five the books' alone, one the show's and four both media's, with the stage's
-steps of three season-1 characters. The Wall and beyond (#1638) adds eleven
-characters, eight of them the books' alone: Mance Rayder, Tormund and Orell,
-Styr, Dalla, Val and Jarl from Mance's host, and Small Paul and three mutineers
-of Craster's Keep, with the stage's steps of Jon Snow, Rast, Chett, Ygritte and
-Gilly. Arya, the Brotherhood and the Hound (#1636) adds eight outlaws and their
-allies, all the books' alone (Anguy is in the show but never named in the pages
-read), with the stage's steps of seven earlier characters, drawn in #1644.
-Jaime, Brienne and Harrenhal (#1637) adds two characters, one both media's and
-one the books' alone, with the stage's steps of five earlier records.
-Dragonstone (#1640) adds three, all the books' alone (Axell and Alester Florent,
-Edric Storm), with stage-3 steps on Davos Seaworth. Bran's road and Theon
-(#1641) adds Myranda, the show's alone, moves Ramsay Snow's show gate to episode
-30, where his name is first said, and adds the stage's steps of Bran, Osha and
-Theon, Bran's passing beyond the Wall keeping its later book chapter (#852). The
-stage's places (#1630) are the 13 a scene of the stage is set in: Astapor and
-Yunkai in both media, ten the book's alone, and the Nightfort, which the show
-visits and the book only names (#1252), and the 7 both media name and neither
-visits, each with its own drawing; Harrenhal, the Fist of the First Men,
+audit (#1285), the southern cast's are in `art/south.ts` (#1051), with forty,
+sixteen of them the later looks and deaths of #1286, eighteen from the drawing
+audit (#1287) and Gendry's lost helm (#1716), and the Night's Watch's and Essos
+cast's are in `art/wall.ts` and `art/essos.ts` (#1052), with twenty, four of
+them the deaths of Jeor, Aemon, Alliser and Yoren from the drawing audit
+(#1290), six from the drawing audit (#1296) and four those of Jorah, Irri,
+Doreah and Rakharo (#1292), and thirteen more of the Watch's in `art/wall.ts`
+(#1295), with ten, the places' are in `art/places.ts` (#1053), with sixteen
+stages for the damage and rebuilding later seasons and books give (#1236),
+Blackwater Bay's burned fleet and the House of the Undying burning among them
+(#1489), the northern household's are in `art/north.ts` (#1054), with fifteen,
+twelve of them the deaths, Roose Bolton's allegiance and Jeyne Poole's false
+identity from the drawing audit (#1288), the Vale cast's are in `art/vale.ts`
+(#1055), with two, the King's Landing cast's are in `art/court.ts` (#1056), with
+thirteen, twelve of them from the drawing audit (#1289), and the Riverlands
+cast's are in `art/riverlands.ts` (#1057), with ten: six of them the deaths
+later seasons and books give (#1242), and the Blackfish's death, Jaqen's coin
+and Pod's axe from the drawing audit (#1290). Every stage-1 and stage-2
+character has its own drawing (the stage-2 casts in #1470–#1475), and the
+drawing tests hold the series like any other. Its places are the 23 a scene of
+the season or the book is set in (#853) and those both name without visiting it
+(#1035: the North's five in #1248, nine of the Riverlands, the Westerlands and
+the Vale in #1249, five of the south and the seas in #1250, Essos's ten in
+#1251), and eight visited places #853 left out (#1252), each filed in one of the
+realms, the Iron Islands, the Reach and the seas among them, beyond the Wall or
+Essos, with no arc: `PlaceDossier.arc` is optional, and an arcless series prints
+no arc row. Darry and six of #1252's places are the book's alone, and the
+Kingswood the show's. The demo shows the places the first ten episodes reach,
+and covers in its tail the four the show first visits in later seasons. Its
+chronicles cover the Essos cast of the first stage (#1360), 89 stories for 18
+characters, the Night's Watch cast (#1363), 88 stories for 22, the King's
+Landing, riverlands and Vale cast (#1362), 228 stories for 65, and the
+Winterfell and northern cast (#1361), 160 stories for 39, in
+`records/season-1.chronicle.ts`: a story both media tell the same way holds at
+an episode and a chapter, and one only a single medium tells, or tells its own
+way, carries `source`, so it never reaches a reader of the other. Their notes
+are in `scripts/chronicle-sources-got.mjs`, and the chronicle lede is the
+series' own copy, since a story starts at an episode or a chapter. The second
+stage, season 2 and _A Clash of Kings_ (episodes 11–20, site chapters 74–143),
+was filed under #1455. `records/season-2.ts` holds its heading, the characters
+filed by cast group above and, in `SEASON_2_PLACES`, the 15 places a scene of
+the stage is set in (#1469), three of them the book's alone and the Garden of
+Bones the show's, and the 11 places both media name in the stage and neither
+visits, plus the Crag, which the show visits and the book only names (#1252),
+all filed by #1476 with no one at them; the five places season 1 filed as named
+only and the stage visits (Dragonstone, Pyke, the Gods Eye, Harrenhal, Qarth)
+keep their records and take the visit as a dated `visits` entry. A character an
+earlier season filed takes its new dated steps in that season's module, and the
+demo stays at stage 1. The third stage, season 3 and _A Storm of Swords_ through
+chapter 52, Arya XI (episodes 21–30, site chapters 144–196), is filed under
+#1626 in `records/season-3.ts` and its `SEASON_3_PLACES`; stage 4 is season 4
+and the book's chapters 53–81 (episodes 31–40, site chapters 197–225). Its Essos
+cast (#1639) adds seven, two of them the books' alone, Grazdan mo Eraz filed
+under the books' name with the show's Razdal mo Eraz as his `episodeName`, drawn
+in #1647, with stage-3 steps on Daenerys and the show's on Barristan Selmy, and
+the season's drawing, the Fist of the First Men. King's Landing (#1634) adds six
+characters: Olenna Tyrell, Margaery's three cousins, the books' alone, and
+Oberyn Martell and Ellaria Sand, whose show gates are in season 4 (#852), with
+the stage's steps of six earlier characters. Every stage-3 character is drawn by
+its drawing child (#1631): King's Landing in `court.ts` (#1642), Robb's war and
+the Riverlands in `riverlands.ts` (#1643), Essos in `essos.ts` (#1647), Arya's
+group in `brotherhood.ts` (#1644), the Jaime, Brienne and Harrenhal cast, Qyburn
+and Steelshanks Walton, in `riverlands.ts` (#1645), the Wall and beyond in
+`wall.ts` and `wildlings.ts` (#1646), the Dragonstone cast, Axell and Alester
+Florent and Edric Storm, in `stormlands.ts` (#1648) and Bran's road and Theon,
+Myranda, in `north.ts` (#1649). Robb's war and the Riverlands (#1635) adds ten
+characters, five the books' alone, one the show's and four both media's, with
+the stage's steps of three season-1 characters. The Wall and beyond (#1638) adds
+eleven characters, eight of them the books' alone: Mance Rayder, Tormund and
+Orell, Styr, Dalla, Val and Jarl from Mance's host, and Small Paul and three
+mutineers of Craster's Keep, with the stage's steps of Jon Snow, Rast, Chett,
+Ygritte and Gilly. Arya, the Brotherhood and the Hound (#1636) adds eight
+outlaws and their allies, all the books' alone (Anguy is in the show but never
+named in the pages read), with the stage's steps of seven earlier characters,
+drawn in #1644. Jaime, Brienne and Harrenhal (#1637) adds two characters, one
+both media's and one the books' alone, with the stage's steps of five earlier
+records. Dragonstone (#1640) adds three, all the books' alone (Axell and Alester
+Florent, Edric Storm), with stage-3 steps on Davos Seaworth. Bran's road and
+Theon (#1641) adds Myranda, the show's alone, moves Ramsay Snow's show gate to
+episode 30, where his name is first said, and adds the stage's steps of Bran,
+Osha and Theon, Bran's passing beyond the Wall keeping its later book chapter
+(#852). The stage's places (#1630) are the 13 a scene of the stage is set in:
+Astapor and Yunkai in both media, ten the book's alone, and the Nightfort, which
+the show visits and the book only names (#1252), and the 7 both media name and
+neither visits, each with its own drawing; Harrenhal, the Fist of the First Men,
 Craster's Keep, the Dreadfort and Flea Bottom take the stage's changes as dated
 `visits` entries, and Harrenhal, the Fist, Astapor and Yunkai a drawing stage,
 and Maidenpool a books-only one. The stage's drawing audit (#1667) redraws
