@@ -1484,6 +1484,122 @@ export const season1Chronicles = {
         en: 'Jon and [[qhorin-halfhand|Qhorin]] are marched towards Mance Rayder’s camp. Qhorin breaks free, takes a sword and attacks Jon, and the leader of the war band lets them fight; [[ygritte|Ygritte]] gives Jon back his sword. Jon holds back until Qhorin calls his father a traitor and his mother a whore. Then Jon strikes him down. Dying, Qhorin whispers to him: we are the watchers on the Wall. Now the wildlings take Jon for a deserter. Their leader cuts his bonds, and Ygritte shows him the great wildling host in the valley below.',
       },
     ),
+    // Stage 3 (#1664). A show story sits at the Jon chapter its episode
+    // adapts: Jon I (151) for 21 and 22, Jon II (159) for 23, Jon III (170)
+    // for 25, Jon IV (174) for 26, Jon V (185) for 27 and 29, Jon VI (192)
+    // for 30. A book story sits at the episode that adapts its chapter.
+    onScreen(
+      [21, 151],
+      { it: 'Combattere per i vivi', en: 'To fight for the living' },
+      {
+        it: '[[ygritte|Ygritte]] e i bruti portano Jon nel loro grande accampamento tra le montagne, dove si muove un intero popolo, donne e bambini compresi. Jon vede passare un gigante, e dei ragazzini tirano pietre a Jon finché Ygritte li scaccia. Nella tenda del re si inginocchia davanti a un uomo grosso e barbuto, tra le risate di tutti: il vero re, [[mance-rayder|Mance Rayder]], è seduto in un angolo. Mance è contento che Jon abbia ucciso [[qhorin-halfhand|Qhorin]]. Jon racconta di aver visto [[craster|Craster]] lasciare un figlio a una creatura nel bosco, e che [[jeor-mormont|Mormont]] lo sapeva. Jon dice di voler combattere per i vivi. Mance lo accoglie.',
+        en: '[[ygritte|Ygritte]] and the wildlings lead Jon into their great camp in the mountains, where a whole people is on the move, women and children included. Jon sees a giant walk past, and boys pelt Jon with stones until Ygritte shoos them off. In the king’s tent he kneels to a big bearded man as everyone laughs: the real king, [[mance-rayder|Mance Rayder]], sits in a corner. Mance is glad that Jon killed [[qhorin-halfhand|Qhorin]]. Jon tells him he saw [[craster|Craster]] leave a son to a creature in the woods, and that [[jeor-mormont|Mormont]] knew. Jon says he wants to fight for the living. Mance takes him in.',
+      },
+    ),
+    inBooks(
+      [21, 151],
+      { it: 'Un mantello nuovo', en: 'A new cloak' },
+      {
+        it: 'La banda del [[lord-of-bones|Lord delle Ossa]] porta Jon all’accampamento dei bruti nella valle del Fiumelatte, sorvegliato da [[ygritte|Ygritte]]. Jon nota che i bruti sono sparsi per leghe, senza disciplina. Nella tenda del re scambia il Magnar di Thenn per [[mance-rayder|Mance Rayder]], ma Mance è il cantore con il liuto. Jon ricorda che [[qhorin-halfhand|Qhorin]] gli ha affidato il compito di guadagnarsi la fiducia dei bruti. Mance gli chiede perché abbia disertato, e Jon vuole prima sentire la storia di Mance: un mantello rammendato con la seta rossa, che i Guardiani della notte gli hanno sostituito. Allora Jon chiede a Mance se ricorda dove sedeva il bastardo alla festa di re [[robert-baratheon|Robert]]. Mance dice che gli troveranno un mantello nuovo.',
+        en: 'The [[lord-of-bones|Lord of Bones]]’s band brings Jon to the wildling camp in the valley of the Milkwater, with [[ygritte|Ygritte]] guarding him. Jon notes that the wildlings are spread over leagues, with no discipline. In the king’s tent he takes the Magnar of Thenn for [[mance-rayder|Mance Rayder]], but Mance is the singer with the lute. Jon remembers that [[qhorin-halfhand|Qhorin]] charged him with winning the wildlings’ trust. Mance asks why he deserted, and Jon wants to hear Mance’s story first: a cloak mended with scarlet silk, which the Night’s Watch replaced. Then Jon asks Mance whether he remembers where the bastard sat at King [[robert-baratheon|Robert]]’s feast. Mance says they will find him a new cloak.',
+      },
+    ),
+    onScreen(
+      [22, 151],
+      { it: 'Che cos’è un warg', en: 'What a warg is' },
+      {
+        it: 'Jon marcia verso sud con l’esercito dei bruti. [[mance-rayder|Mance]] gli spiega che i suoi sono novanta clan, con sette lingue e molte rivalità, e che li ha uniti dicendo loro la verità: a nord della Barriera moriranno tutti. Poi lo porta da [[orell|Orell]], seduto con gli occhi rovesciati mentre un’aquila gira sopra di lui. Jon non sa cosa sia un warg, e [[ygritte|Ygritte]] se ne stupisce. Mance spiega che Orell entra nella mente degli animali e vede con i loro occhi. Orell dice di aver visto il Pugno dei Primi Uomini, e molti corvi morti.',
+        en: 'Jon marches south with the wildling host. [[mance-rayder|Mance]] explains that his people are some ninety clans, with seven languages and many rivalries, and that he united them by telling them the truth: north of the Wall they will all die. Then he takes Jon to [[orell|Orell]], who sits with his eyes rolled back while an eagle circles above. Jon does not know what a warg is, and [[ygritte|Ygritte]] is surprised. Mance explains that Orell enters the minds of animals and sees through their eyes. Orell says he has seen the Fist of the First Men, and many dead crows.',
+      },
+    ),
+    onScreen(
+      [23, 159],
+      { it: 'Il Pugno vuoto', en: 'The empty Fist' },
+      {
+        it: 'Con l’esercito di [[mance-rayder|Mance]] Jon arriva al Pugno dei Primi Uomini. I cavalli morti dei Guardiani della notte sono disposti a spirale, ma dei confratelli non c’è un corpo, anche se [[orell|Orell]] giura di averli visti. Jon dice che lì c’erano trecento uomini e chiede se [[jeor-mormont|Mormont]] possa essere vivo. Forse è scappato, risponde Mance, ma i morti del Pugno ora servono gli Estranei. Poi Mance manda Jon con [[tormund|Tormund]] e venti uomini a scalare la Barriera e prendere Castello Nero alle spalle: è la prova della lealtà di Jon, e se fallisce Tormund lo butterà giù.',
+        en: 'With [[mance-rayder|Mance]]’s host, Jon reaches the Fist of the First Men. The dead horses of the Night’s Watch are laid out in a spiral, but there is no body of any brother, though [[orell|Orell]] swears he saw them. Jon says three hundred men were there and asks whether [[jeor-mormont|Mormont]] could be alive. He may have escaped, Mance answers, but the dead of the Fist now serve the White Walkers. Then Mance sends Jon with [[tormund|Tormund]] and twenty men to climb the Wall and take Castle Black from behind: it is the test of Jon’s loyalty, and if he fails it Tormund will throw him off.',
+      },
+    ),
+    inBooks(
+      [23, 159],
+      { it: 'Trecento uomini al Pugno', en: 'Three hundred at the Fist' },
+      {
+        it: 'Lungo il Fiumelatte Jon passa con [[ygritte|Ygritte]] alla banda di [[tormund|Tormund]]. Ygritte flirta con lui e ogni notte dorme al suo fianco. L’aquila che un tempo era [[orell|Orell]] gli riga il viso, e il [[lord-of-bones|Lord delle Ossa]] lo porta da [[mance-rayder|Mance]] al Pugno dei Primi Uomini, tra cavalli morti e sangue gelato. Temendo di essere ucciso se mente ancora, Jon dice la verità: c’erano trecento uomini, guidati da [[jeor-mormont|Jeor Mormont]]. Ygritte lo salva dicendo che sono amanti, e Mance lo manda a scalare la Barriera con [[styr|Styr]] e [[jarl|Jarl]]. Scendendo dal Pugno, Ygritte gli dice che quella notte dormiranno insieme per la prima volta.',
+        en: 'Along the Milkwater, Jon and [[ygritte|Ygritte]] join [[tormund|Tormund]]’s band. Ygritte flirts with him and sleeps beside him every night. The eagle that was once [[orell|Orell]] rakes his face, and the [[lord-of-bones|Lord of Bones]] takes him to [[mance-rayder|Mance]] at the Fist of the First Men, among dead horses and frozen blood. Fearing he will be killed if he lies again, Jon tells the truth: there were three hundred men, led by [[jeor-mormont|Jeor Mormont]]. Ygritte saves him by saying they are lovers, and Mance sends him to climb the Wall with [[styr|Styr]] and [[jarl|Jarl]]. As they go down from the Fist, Ygritte tells him that that night they will sleep together for the first time.',
+      },
+    ),
+    onScreen(
+      [25, 170],
+      { it: 'Baciata dal fuoco', en: 'Kissed by fire' },
+      {
+        it: 'In marcia con la banda di [[tormund|Tormund]], Jon viene interrogato da [[orell|Orell]] sulle pattuglie e sui castelli dei Guardiani della notte. Dice che solo tre castelli sono presidiati, e sotto minaccia mente: a Castello Nero ci sono mille uomini. Tormund gli promette di sventrarlo se Jon mente. Poi [[ygritte|Ygritte]] gli ruba la spada e lo attira in una grotta con una sorgente calda. Vuole che rompa il voto con lei, e Jon, che non è mai stato con una donna, lo rompe. Lei gli racconta che chi ha i capelli rossi come lei si dice baciato dal fuoco, e vorrebbe restare nella grotta per sempre.',
+        en: 'Marching with [[tormund|Tormund]]’s band, Jon is questioned by [[orell|Orell]] about the patrols and castles of the Night’s Watch. He says only three castles are manned, and under threat he lies: there are a thousand men at Castle Black. Tormund promises to gut him if Jon is lying. Then [[ygritte|Ygritte]] steals his sword and leads him into a cave with a hot spring. She wants him to break his vow with her, and Jon, who has never been with a woman, breaks it. She tells him that red hair like hers is called kissed by fire, and wishes they could stay in the cave forever.',
+      },
+    ),
+    inBooks(
+      [25, 170],
+      { it: 'La grotta sotto la Barriera', en: 'The cave under the Wall' },
+      {
+        it: 'La banda di [[styr|Styr]] e [[jarl|Jarl]] passa la notte in una grotta vicino alla Barriera, prima della scalata. Jon dice a [[ghost-direwolf|Spettro]] che non può venire con lui e che si rivedranno a Castello Nero. Styr e Jarl lo costringono a parlare delle pattuglie dei Guardiani della notte, e decidono di salire dove una collina si appoggia alla Barriera. Più tardi Jon e [[ygritte|Ygritte]] si appartano in una caverna che, si dice, passa sotto la Barriera, anche se nessuno ricorda più la strada. Mentre fanno l’amore, Ygritte gli chiede di restare lì con lei e nascondersi per sempre.',
+        en: '[[styr|Styr]] and [[jarl|Jarl]]’s band spends the night in a cave near the Wall before the climb. Jon tells [[ghost-direwolf|Ghost]] that he cannot come with him, and that they will meet again at Castle Black. Styr and Jarl force him to tell them about the patrols of the Night’s Watch, and choose to climb where a hill rests against the Wall. Later Jon and [[ygritte|Ygritte]] slip into a cavern said to run under the Wall, though no one remembers the way any more. As they make love, Ygritte asks him to stay there with her and hide forever.',
+      },
+    ),
+    onScreen(
+      [26, 174],
+      { it: 'La scalata', en: 'The climb' },
+      {
+        it: 'Ai piedi della Barriera [[ygritte|Ygritte]] dice a Jon di sapere che lui è ancora fedele ai Guardiani della notte: ora però devono essere fedeli l’uno all’altra. Durante la scalata un colpo di Ygritte apre una crepa, e una lastra di ghiaccio porta via diversi bruti. Jon e Ygritte restano appesi alla corda, e [[orell|Orell]] comincia a tagliarla perché il loro peso trascina giù [[tormund|Tormund]]. Jon si sposta di lato e pianta un uncino nel ghiaccio, salvando entrambi. In cima, Ygritte guarda incantata il paesaggio a sud, e i due si baciano.',
+        en: 'At the foot of the Wall, [[ygritte|Ygritte]] tells Jon she knows he is still loyal to the Night’s Watch: now, though, they must be loyal to each other. During the climb a blow from Ygritte opens a crack, and a sheet of ice carries off several wildlings. Jon and Ygritte are left hanging from the rope, and [[orell|Orell]] begins to cut it because their weight is dragging [[tormund|Tormund]] down. Jon swings to one side and plants a hook in the ice, saving them both. At the top, Ygritte gazes in awe at the land to the south, and the two of them kiss.',
+      },
+    ),
+    inBooks(
+      [26, 174],
+      { it: 'In cima alla Barriera', en: 'Over the top' },
+      {
+        it: 'Jon guarda gli uomini di [[jarl|Jarl]] e quelli del Magnar fare a gara per arrivare per primi in cima alla Barriera. Molti scalatori precipitano e muoiono, Jarl compreso, ma alcuni arrivano in cima e calano lunghe scale di corda perché salgano gli altri. Jon vede che [[ygritte|Ygritte]] ha le lacrime agli occhi. Lei gli dice che non hanno mai trovato il Corno di Joramun, che avrebbe fatto crollare la Barriera senza combattere.',
+        en: 'Jon watches [[jarl|Jarl]]’s men race the Magnar’s to be first to the top of the Wall. Many of the climbers fall to their deaths, Jarl among them, but some reach the top and drop long rope ladders for the others to climb. Jon sees tears in [[ygritte|Ygritte]]’s eyes. She tells him that they never found the Horn of Joramun, which would have brought the Wall down without a fight.',
+      },
+    ),
+    onScreen(
+      [27, 185],
+      { it: 'Sei re prima di Mance', en: 'Six kings before' },
+      {
+        it: 'Dopo la scalata Jon, [[ygritte|Ygritte]] e la banda di [[tormund|Tormund]] marciano verso Castello Nero, in attesa del segnale di [[mance-rayder|Mance]] per l’attacco. Jon affronta [[orell|Orell]] per aver tagliato la corda sulla Barriera, e Orell gli risponde che Ygritte non se ne lamenta e che Jon non riuscirà mai a tenersela. Jon prova a convincere Ygritte che la causa dei bruti è persa: in mille anni sei Re oltre la Barriera hanno attaccato il Sud, e tutti sono stati respinti. Ygritte non ascolta. Se moriranno, dice, moriranno, ma prima vivranno l’uno nell’altra.',
+        en: 'After the climb, Jon, [[ygritte|Ygritte]] and [[tormund|Tormund]]’s band march towards Castle Black to wait for [[mance-rayder|Mance]]’s signal to attack. Jon confronts [[orell|Orell]] for cutting the rope on the Wall, and Orell answers that Ygritte does not complain and that Jon will never keep her. Jon tries to convince Ygritte that the wildlings’ cause is doomed: in a thousand years six Kings-Beyond-the-Wall have attacked the south, and all were driven back. Ygritte will not listen. If they die, she says, they die, but first they will live in each other.',
+      },
+    ),
+    onScreen(
+      [29, 185],
+      { it: 'Il vecchio dei cavalli', en: 'The horse breeder' },
+      {
+        it: 'A sud della Barriera la banda trova un vecchio che alleva cavalli per i Guardiani della notte. Jon dice che il vecchio non è una minaccia, poi batte la spada su una pietra per avvertirlo e distrae [[ygritte|Ygritte]] quando lei prova a tirargli. Il vecchio viene ripreso. [[orell|Orell]] dice a [[tormund|Tormund]] di far uccidere il vecchio a Jon, ma Jon non ci riesce, e Ygritte lo uccide con una freccia. Tormund ordina ai suoi di uccidere Jon. Due meta-lupi uccidono due bruti, e Jon uccide Orell, la cui aquila artiglia il viso a Jon. Poi Jon salta a cavallo e fugge verso la Barriera, lasciando Ygritte.',
+        en: 'South of the Wall the band finds an old man who breeds horses for the Night’s Watch. Jon says the old man is no threat, then strikes a rock with his sword to warn him, and distracts [[ygritte|Ygritte]] when she tries to shoot. The old man is caught. [[orell|Orell]] tells [[tormund|Tormund]] to have Jon kill the old man, but Jon cannot, and Ygritte kills him with an arrow. Tormund orders his men to kill Jon. Two direwolves kill two wildlings, and Jon kills Orell, whose eagle claws Jon’s face. Then Jon leaps onto a horse and flees towards the Wall, leaving Ygritte behind.',
+      },
+    ),
+    inBooks(
+      [29, 185],
+      { it: 'Il meta-lupo del lago', en: 'The direwolf by the lake' },
+      {
+        it: 'Con i Thenn di [[styr|Styr]] Jon arriva a un villaggio sulle rive di un lago, e capisce che deve fuggire e avvertire Castello Nero prima che vi arrivino i bruti. I Thenn catturano un vecchio, e Styr ordina a Jon di ucciderlo. Jon esita, e [[ygritte|Ygritte]] taglia la gola al vecchio. All’improvviso un meta-lupo si avventa sui Thenn. Per un attimo Jon pensa a [[ghost-direwolf|Spettro]] o a [[grey-wind|Vento Grigio]]. Nella confusione monta sul cavallo del vecchio e fugge, ma una freccia lo colpisce al polpaccio: crede che l’abbia tirata Ygritte. Galoppa per ore verso Castello Nero.',
+        en: 'With [[styr|Styr]]’s Thenns, Jon reaches a village by a lake, and sees that he must escape and warn Castle Black before the wildlings get there. The Thenns capture an old man, and Styr orders Jon to kill him. Jon balks, and [[ygritte|Ygritte]] slits the old man’s throat. Suddenly a direwolf falls on the Thenns. For a moment Jon thinks of [[ghost-direwolf|Ghost]] or [[grey-wind|Grey Wind]]. In the confusion he mounts the old man’s horse and flees, but an arrow strikes his calf: he believes Ygritte shot it. He gallops for hours towards Castle Black.',
+      },
+    ),
+    onScreen(
+      [30, 192],
+      { it: 'Tre frecce', en: 'Three arrows' },
+      {
+        it: 'Mentre si ferma a curarsi le ferite, Jon si trova davanti [[ygritte|Ygritte]], furiosa, con una freccia incoccata. Le dice che la ama ancora, ma che lei doveva sapere che la lealtà di lui ai Guardiani della notte non era mai sparita. Ygritte lo colpisce con tre frecce mentre lui fugge a cavallo, e lo guarda andare via con le lacrime agli occhi. Gravemente ferito e mezzo svenuto, Jon arriva a Castello Nero portato dal cavallo. Le guardie lo portano dentro, dove [[samwell-tarly|Sam]] e [[pypar|Pyp]], felici di rivederlo, chiedono che venga curato.',
+        en: 'As he stops to tend his wounds, Jon finds himself facing a furious [[ygritte|Ygritte]] with an arrow nocked. He tells her he still loves her, but that she should have known his loyalty to the Night’s Watch never went away. Ygritte shoots him three times as he flees on his horse, and watches him go with tears in her eyes. Badly wounded and drifting in and out of consciousness, Jon is carried by his horse to Castle Black. The guards bring him inside, where [[samwell-tarly|Sam]] and [[pypar|Pyp]], overjoyed to see him, insist that his wounds be seen to.',
+      },
+    ),
+    inBooks(
+      [30, 192],
+      { it: 'Ritorno a Castello Nero', en: 'Back at Castle Black' },
+      {
+        it: 'Jon arriva a Città della Talpa e avverte gli abitanti di andarsene. A Castello Nero scopre che i bruti hanno finto attacchi lungo tutta la Barriera e che i confratelli si sono sparpagliati per affrontarli. Maestro [[aemon|Aemon]] gli pulisce e fascia la ferita, e gli dice che [[jeor-mormont|Jeor Mormont]] è stato tradito e ucciso: dalla Fortezza di Craster sono tornati solo in dodici, tra cui [[grenn|Grenn]] ed [[eddison-tollett|Edd]]. Grenn gli dice che Grande Inverno è stata bruciata e che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono morti per mano di [[theon-greyjoy|Theon Greyjoy]]. Jon pensa che sia un errore: a Corona della Regina ha visto un meta-lupo grigio. Forse Bran vive nel suo lupo.',
+        en: 'Jon reaches Mole’s Town and warns its people to leave. At Castle Black he learns that the wildlings have been feinting all along the Wall, and that the brothers have been scattered to meet them. Maester [[aemon|Aemon]] cleans and binds his wound, and tells him that [[jeor-mormont|Jeor Mormont]] was betrayed and killed: only twelve men made it back from Craster’s Keep, [[grenn|Grenn]] and [[eddison-tollett|Edd]] among them. Grenn tells him that Winterfell has been burned, and that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are dead at [[theon-greyjoy|Theon Greyjoy]]’s hands. Jon thinks there is some mistake: he saw a grey direwolf at Queenscrown. Perhaps Bran lives on in his wolf.',
+      },
+    ),
   ],
   'jeor-mormont': [
     inBooks(
@@ -1606,6 +1722,65 @@ export const season1Chronicles = {
         en: 'Lord Commander Mormont camps on the Fist of the First Men to wait for [[qhorin-halfhand|Qhorin]] and his men from the Shadow Tower. Qhorin reports lookouts in the mountains and warns that Mance Rayder, once a brother of the Watch, will have the wildlings organized. He suggests fighting like the wildlings, with a small party. When [[jon-snow|Jon]] asks to join it, Mormont refuses at first: Jon is no ranger, and let Craster beat him. Qhorin speaks for Jon, and [[samwell-tarly|Sam]] promises to take on his duties. Mormont lets Jon go.',
       },
     ),
+    // Stage 3 (#1664). A show story sits at the Samwell chapter its episode
+    // adapts: Samwell I (162) for 21 and 22, Samwell II (177) for 23 and
+    // 24. A book story sits at the episode that adapts its chapter.
+    inBooks(
+      [21, 144],
+      { it: 'In marcia all’alba', en: 'March at dawn' },
+      {
+        it: 'Sul Pugno dei Primi Uomini [[thoren-smallwood|Thoren Smallwood]] è tornato dall’esplorazione: l’esercito dei bruti scende lungo il Fiumelatte, e lui vuole dare battaglia. Ser Ottyn Wythers e ser [[mallador-locke|Mallador Locke]] preferirebbero ritirarsi alla Barriera. Jeor vuole prima aspettare le pattuglie di [[jarman-buckwell|Jarman Buckwell]] e di [[qhorin-halfhand|Qhorin il Monco]]. Poi, una sera, davanti al fuoco annuncia che all’alba marceranno in forze contro i bruti, a una decina di giorni di distanza. Ammette che potrebbero morire tutti, e fa ripetere ai suoi uomini il giuramento. Nella notte comincia a nevicare, e un corno suona tre volte.',
+        en: 'On the Fist of the First Men, [[thoren-smallwood|Thoren Smallwood]] is back from scouting: the wildling host is coming down the Milkwater, and he wants to give battle. Ser Ottyn Wythers and Ser [[mallador-locke|Mallador Locke]] would rather fall back to the Wall. Jeor wants to wait first for the parties of [[jarman-buckwell|Jarman Buckwell]] and [[qhorin-halfhand|Qhorin Halfhand]]. Then, one evening by the fire, he announces that at dawn they will march in force against the wildlings, some ten days away. He admits they may all die, and has his men swear their oaths again. In the night it starts to snow, and a horn sounds three times.',
+      },
+    ),
+    onScreen(
+      [21, 162],
+      { it: 'Tornare alla Barriera', en: 'Back to the Wall' },
+      {
+        it: 'Dopo l’attacco degli Estranei e dei non morti al Pugno dei Primi Uomini, Jeor dà fuoco con una torcia al non morto che sta per uccidere [[samwell-tarly|Sam]] nella tormenta. Dei suoi trecento uomini ha radunato poche decine di sopravvissuti. È furioso perché Sam non ha mandato nessun corvo. Annuncia che devono tornare alla Barriera, non solo per salvarsi: Castello Nero e il resto dei Sette Regni vanno avvertiti, o moriranno tutti quelli che hanno conosciuto.',
+        en: 'After the White Walkers and their wights fall on the Fist of the First Men, Jeor sets fire with a torch to the wight about to kill [[samwell-tarly|Sam]] in the blizzard. Of his three hundred men he has rallied a few dozen survivors. He is angry that Sam sent no ravens. He announces that they must go back to the Wall, and not only to save themselves: Castle Black and the rest of the Seven Kingdoms must be warned, or everyone they have ever known will die.',
+      },
+    ),
+    inBooks(
+      [21, 162],
+      { it: 'Il cuneo', en: 'The wedge' },
+      {
+        it: 'Quando i morti attaccano il Pugno dei Primi Uomini, Jeor ordina a [[samwell-tarly|Sam]] di mandare i corvi per avvertire Castello Nero e la Torre delle Ombre. All’inizio i Guardiani della notte tengono il Pugno con le frecce infuocate, ma i morti non si fermano e i confratelli cadono a decine. [[thoren-smallwood|Thoren Smallwood]] muore ucciso da un orso morto. Allora Jeor fa montare a cavallo i sopravvissuti e li dispone a cuneo: si aprono un varco tra i morti e scendono lungo il fianco meridionale del Pugno, nella foresta. Ora corrono verso la Barriera, inseguiti.',
+        en: 'When the dead attack the Fist of the First Men, Jeor orders [[samwell-tarly|Sam]] to send ravens to warn Castle Black and the Shadow Tower. At first the Night’s Watch holds the Fist with fire arrows, but the dead keep coming and the brothers die by the score. [[thoren-smallwood|Thoren Smallwood]] is killed by a dead bear. Then Jeor has the survivors mount up and form a wedge: they cut their way through the dead and ride down the southern slope of the Fist into the forest. Now they are running for the Wall, pursued.',
+      },
+    ),
+    onScreen(
+      [22, 162],
+      { it: 'Proibito morire', en: 'Forbidden to die' },
+      {
+        it: 'Jeor guida verso sud i pochi sopravvissuti del Pugno dei Primi Uomini, sperando di raggiungere la Barriera. [[samwell-tarly|Sam]], sfinito, crolla nella neve. [[rast|Rast]] vorrebbe lasciarlo indietro, perché si è nascosto durante la battaglia e li rallenta. Jeor dice a Sam che deve continuare a camminare, e gli proibisce di morire. Poi ordina a Rast di tenere in vita Sam fino alla Barriera: se Sam muore, ne risponderà con la vita.',
+        en: 'Jeor leads the few survivors of the Fist of the First Men south, hoping to reach the Wall. [[samwell-tarly|Sam]], exhausted, collapses in the snow. [[rast|Rast]] would rather leave him behind, since Sam hid during the battle and is slowing them down. Jeor tells Sam that he must keep moving, and forbids him to die. Then he orders Rast to keep Sam alive until they reach the Wall: if Sam dies, Rast will answer for it with his life.',
+      },
+    ),
+    onScreen(
+      [23, 177],
+      { it: 'Un uomo devoto', en: 'A godly man' },
+      {
+        it: 'Jeor guida i sopravvissuti alla Fortezza di Craster. [[craster|Craster]] li deride e vorrebbe rifiutare loro un riparo, ma cede quando vede alcuni di loro accarezzare le armi. Accanto al fuoco dice che dovrebbero essergli grati, e che è un uomo devoto. Jeor, teso, mette in dubbio la devozione di Craster. Craster insiste: è devoto agli dei veri, gli Estranei, che divorano interi eserciti diretti alla Barriera ma risparmieranno lui. Ammette di nutrire i suoi maiali meglio dei confratelli, e scherza che potrebbero mangiarsi [[samwell-tarly|Sam]].',
+        en: 'Jeor leads the survivors to Craster’s Keep. [[craster|Craster]] mocks them and wants to refuse them shelter, but relents when he sees some of them stroking their weapons. By the fire he says they should be grateful, and that he is a godly man. Jeor, tense, questions Craster’s godliness. Craster insists: he is devoted to the real gods, the White Walkers, who devour whole armies on their way to the Wall but will spare him. He admits he feeds his pigs better than the brothers, and jokes that they could eat [[samwell-tarly|Sam]].',
+      },
+    ),
+    onScreen(
+      [24, 177],
+      { it: 'La sua guardia è finita', en: 'His watch is ended' },
+      {
+        it: 'Alla Fortezza di Craster Jeor rende onore a un confratello morto per le ferite, e chiude con le parole di rito: e ora la sua guardia è finita. [[craster|Craster]] gli dice di uccidere i feriti che non possono viaggiare, e Jeor rifiuta. Quando Craster minaccia [[rast|Rast]] con l’ascia, Jeor trattiene Rast. Un altro confratello uccide Craster con un pugnale nella mascella. Jeor grida che gli dei malediranno chi uccide il padrone di casa, e sguaina la spada. Allora Rast lo pugnala alla schiena. Jeor afferra Rast per la gola e quasi lo strozza, ma poi Jeor comincia a sputare sangue e crolla. Rast lo finisce colpendolo più volte alla gola.',
+        en: 'At Craster’s Keep, Jeor honours a brother who has died of his wounds, and closes with the words of the Watch: and now his watch is ended. [[craster|Craster]] tells him to kill the wounded who cannot travel, and Jeor refuses. When Craster threatens [[rast|Rast]] with his axe, Jeor holds Rast back. Another brother kills Craster with a dagger through the jaw. Jeor shouts that the gods will curse a man who kills his host, and draws his sword. Then Rast stabs him in the back. Jeor grabs Rast by the throat and nearly chokes him, but Jeor starts to cough up blood and sinks down. Rast finishes him with blow after blow to the throat.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      { it: 'Perdonalo', en: 'Forgive him' },
+      {
+        it: 'Dei trecento uomini del Pugno dei Primi Uomini, alla Fortezza di Craster ne arrivano quarantaquattro. Il cibo è poco. Jeor parla con [[samwell-tarly|Sam]] del vetro di drago: un tempo i Guardiani della notte sapevano a cosa serviva, e che i loro veri nemici sono gli Estranei, ma l’hanno dimenticato. [[craster|Craster]] vuole i corvi fuori da casa sua, e la lite sul cibo diventa rivolta: [[dirk|Dirk]] taglia la gola a Craster. Jeor grida che non c’è crimine peggiore che uccidere un padrone di casa alla sua tavola, e [[ollo-lophand|Ollo Lophand]] pugnala Jeor. Morendo, Jeor ordina a Sam di tornare alla Barriera e di dire a [[jorah-mormont|Jorah]], figlio di Jeor, di prendere il nero: Jeor lo perdona.',
+        en: 'Of the three hundred men at the Fist of the First Men, forty-four reach Craster’s Keep. Food is short. Jeor talks with [[samwell-tarly|Sam]] about dragonglass: the Night’s Watch once knew what it was for, and that their true enemies are the Others, but it forgot. [[craster|Craster]] wants the crows out of his house, and the quarrel over food turns to mutiny: [[dirk|Dirk]] slits Craster’s throat. Jeor cries that there is no worse crime than murdering a host at his own table, and [[ollo-lophand|Ollo Lophand]] stabs Jeor. Dying, Jeor orders Sam to go back to the Wall and to tell [[jorah-mormont|Jorah]], Jeor’s son, to take the black: Jeor forgives him.',
+      },
+    ),
   ],
   'aemon': [
     onScreen(
@@ -1646,6 +1821,24 @@ export const season1Chronicles = {
       {
         it: 'Aemon capisce che [[jon-snow|Jon Snow]] è diviso tra il giuramento e la famiglia. Targaryen di nascita, Aemon rivela di essere figlio di un re e fratello di un altro. Quando la sua casata fu distrutta nel sud, Aemon, già vecchio e cieco, rimase alla Barriera senza fare nulla. Per questo non dirà a Jon se restare o partire: Jon deve scegliere da solo e convivere con la scelta per il resto della vita.',
         en: 'Aemon sees that [[jon-snow|Jon Snow]] is torn between his vows and his family. A Targaryen by birth, Aemon reveals that he was born the son of one king and the brother of another. When his house was destroyed in the south, Aemon, already old and blind, stayed at the Wall and did nothing. So he will not tell Jon whether to stay or go: Jon must make the choice himself and live with it for the rest of his life.',
+      },
+    ),
+    // Stage 3 (#1664). The show's Castle Black of "Mhysa" (30) sits at Jon
+    // VI (192), the chapter where the books' Aemon tends Jon.
+    onScreen(
+      [30, 192],
+      { it: 'Tutti i corvi stanotte', en: 'Every raven tonight' },
+      {
+        it: 'A Castello Nero [[samwell-tarly|Sam]] torna da oltre la Barriera con [[gilly|Gilly]] e il suo bambino. Aemon è furioso: Sam sembra aver infranto i voti. Sam si difende recitando il giuramento dei Guardiani della notte, che protegge i regni degli uomini da qualunque parte della Barriera si trovino, e ripete le parole di [[jeor-mormont|Jeor Mormont]]: un muro di ghiaccio così non è stato costruito contro i bruti. Quando sente che Gilly era una delle mogli di [[craster|Craster]], Aemon si addolcisce e la accoglie. Poi ordina a Sam di scrivere lettere e di nutrire tutti i quarantaquattro corvi: quella notte voleranno tutti, perché gli Estranei sono tornati.',
+        en: 'At Castle Black, [[samwell-tarly|Sam]] comes back from beyond the Wall with [[gilly|Gilly]] and her baby. Aemon is furious: Sam seems to have broken his vows. Sam defends himself by reciting the oath of the Night’s Watch, which guards the realms of men on whatever side of the Wall they are, and repeats [[jeor-mormont|Jeor Mormont]]’s words: such a wall of ice was not built against wildlings. When Aemon hears that Gilly was one of [[craster|Craster]]’s wives, he softens and takes her in. Then he orders Sam to write letters and feed all forty-four ravens: every one will fly that night, because the White Walkers have returned.',
+      },
+    ),
+    inBooks(
+      [30, 192],
+      { it: 'La morte del lord comandante', en: 'The Lord Commander’s death' },
+      {
+        it: '[[jon-snow|Jon Snow]] torna a Castello Nero da sud, ferito a una gamba da una freccia. Aemon gli pulisce e fascia la ferita. Gli racconta che il lord comandante [[jeor-mormont|Jeor Mormont]] è stato tradito e ucciso dai suoi uomini alla Fortezza di Craster, e che di quelli che erano là sono tornati alla Barriera solo in dodici. Tra loro ci sono [[grenn|Grenn]] ed [[eddison-tollett|Edd]].',
+        en: '[[jon-snow|Jon Snow]] comes back to Castle Black from the south, his leg wounded by an arrow. Aemon cleans and binds the wound. He tells Jon that Lord Commander [[jeor-mormont|Jeor Mormont]] was betrayed and killed by his own men at Craster’s Keep, and that of the men who were there only twelve made it back to the Wall. [[grenn|Grenn]] and [[eddison-tollett|Edd]] are among them.',
       },
     ),
   ],
@@ -1776,6 +1969,90 @@ export const season1Chronicles = {
       {
         it: 'Vicino al Pugno dei Primi Uomini Sam raccoglie sterco per i fuochi con [[grenn|Grenn]] ed [[eddison-tollett|Edd]], e parla di [[gilly|Gilly]] finché Edd non lo prende in giro. Poi un corno suona tre volte: il segnale degli Estranei. Corrono verso il Pugno, ma Sam inciampa nella neve e resta indietro. Mentre arriva una tormenta si nasconde dietro una roccia e guarda passare non morti ed Estranei. Un Estraneo su un cavallo morto lo vede e prosegue, poi alza la lancia e guida i morti verso il Pugno.',
         en: 'Near the Fist of the First Men Sam gathers dung for the fires with [[grenn|Grenn]] and [[eddison-tollett|Edd]], and talks about [[gilly|Gilly]] until Edd mocks him. Then a horn sounds three times: the signal for White Walkers. They run for the Fist, but Sam trips in the snow and is left behind. As a blizzard rolls in he hides behind a rock and watches wights and White Walkers march past. A White Walker on a dead horse sees him and passes on, then raises its spear and leads the dead towards the Fist.',
+      },
+    ),
+    // Stage 3 (#1664). A show story sits at the Samwell chapter its episode
+    // adapts: Samwell I (162) for 21 and 22, Samwell II (177) for 23 and 24,
+    // Samwell III (190) for 26 and 28, and Jon VI (192) for 30. A book story
+    // sits at the episode that adapts its chapter.
+    onScreen(
+      [21, 162],
+      { it: 'Un non morto nella neve', en: 'A wight in the snow' },
+      {
+        it: 'Dopo l’attacco al Pugno dei Primi Uomini, Sam vaga in una tormenta. Vede un confratello davanti a sé, ma è decapitato, con la testa tra le mani. Un non morto con un’ascia sta per colpirlo, quando [[ghost-direwolf|Spettro]] lo atterra e gli strazia le gambe. Il lord comandante [[jeor-mormont|Mormont]] lo brucia con una torcia. Mormont ha radunato poche decine di sopravvissuti ed è furioso perché Sam non ha mandato nessun corvo. Annuncia che devono tornare alla Barriera e avvertire Castello Nero e il resto dei Sette Regni.',
+        en: 'After the attack on the Fist of the First Men, Sam wanders through a blizzard. He sees a brother up ahead, but the man has been beheaded, his head placed in his own hands. A wight with an axe is about to strike Sam when [[ghost-direwolf|Ghost]] knocks it down and tears at its legs. Lord Commander [[jeor-mormont|Mormont]] burns it with a torch. Mormont has rallied a few dozen survivors, and he is angry that Sam sent no ravens. He announces that they must go back to the Wall and warn Castle Black and the rest of the Seven Kingdoms.',
+      },
+    ),
+    inBooks(
+      [21, 162],
+      { it: 'L’Estraneo nella neve', en: 'The Other in the snow' },
+      {
+        it: 'Nella fuga dal Pugno dei Primi Uomini Sam arranca nella neve. Ricorda la battaglia: i corvi con i messaggi già scritti, poi gli ultimi uccelli liberati senza i nuovi messaggi, e il cuneo con cui [[jeor-mormont|Mormont]] ha portato fuori i sopravvissuti. Sam crolla. [[grenn|Grenn]] non riesce a rimetterlo in piedi, e [[small-paul|Small Paul]] se lo carica in spalla. Rimasti indietro, vengono raggiunti da un Estraneo su un cavallo morto, che uccide Small Paul. Sam pugnala l’Estraneo con il pugnale di vetro di drago che gli ha dato [[jon-snow|Jon]], e la creatura si scioglie. Grenn raccoglie il pugnale gelato, e i due corrono a raggiungere gli altri.',
+        en: 'On the flight from the Fist of the First Men, Sam struggles through the snow. He remembers the battle: the ravens with their messages written in advance, then the last birds released without the new ones, and the wedge in which [[jeor-mormont|Mormont]] led the survivors out. Sam collapses. [[grenn|Grenn]] cannot get him back on his feet, and [[small-paul|Small Paul]] carries him. Fallen behind, they are overtaken by an Other on a dead horse, which kills Small Paul. Sam stabs it with the dragonglass dagger [[jon-snow|Jon]] gave him, and the Other melts away. Grenn picks up the icy dagger, and the two run to catch up with the others.',
+      },
+    ),
+    onScreen(
+      [22, 162],
+      { it: 'Non puoi morire', en: 'Not allowed to die' },
+      {
+        it: 'Nella marcia verso la Barriera Sam, sfinito, crolla nella neve. [[rast|Rast]] è infastidito perché Sam si è nascosto durante la battaglia, e vuole lasciarlo indietro perché li rallenta. Sam se la prende con [[grenn|Grenn]] ed [[eddison-tollett|Edd]], che lo hanno abbandonato all’inizio dell’attacco, ma ora loro si rifiutano di lasciarlo. Il lord comandante [[jeor-mormont|Mormont]] gli dice che deve continuare a camminare, e gli proibisce di morire. Poi ordina a Rast di tenere in vita Sam fino alla Barriera, pena la morte.',
+        en: 'On the march to the Wall, Sam collapses in the snow, exhausted. [[rast|Rast]] is annoyed that Sam hid during the battle, and wants to leave him behind because he is slowing them down. Sam is upset with [[grenn|Grenn]] and [[eddison-tollett|Edd]], who abandoned him when the attack began, but now they refuse to leave him. Lord Commander [[jeor-mormont|Mormont]] tells him he must keep moving, and forbids him to die. Then he orders Rast to keep Sam alive until they reach the Wall, on pain of death.',
+      },
+    ),
+    onScreen(
+      [23, 177],
+      { it: 'È un maschio', en: 'A boy' },
+      {
+        it: 'I sopravvissuti arrivano alla Fortezza di Craster. Mentre i confratelli si scaldano al fuoco, [[craster|Craster]] li deride e scherza che potrebbero mangiarsi Sam, che è grasso. Le grida di [[gilly|Gilly]], che sta partorendo, infastidiscono Craster. Sam esce e va nella capanna dove Gilly partorisce con l’aiuto di altre donne. Con orrore di lei, il bambino è un maschio. Senza bisogno di parole, Sam e Gilly capiscono che Craster vorrà sacrificarlo agli Estranei.',
+        en: 'The survivors reach Craster’s Keep. As the brothers warm themselves by the fire, [[craster|Craster]] mocks them and jokes that they could eat Sam, who is fat. The cries of [[gilly|Gilly]], who is giving birth, annoy Craster. Sam leaves the hall for the hut where Gilly is giving birth with the help of other women. To her horror, the baby is a boy. Without a word, Sam and Gilly understand that Craster will want to sacrifice him to the White Walkers.',
+      },
+    ),
+    onScreen(
+      [24, 177],
+      { it: 'Nella notte', en: 'Into the night' },
+      {
+        it: 'Sam va a trovare [[gilly|Gilly]], disperata per il figlio. Lei gli grida di non dire “lui” così forte, perché Craster saprà che è un maschio. Non vuole dargli un nome, se deve essere sacrificato, e restituisce a Sam il ditale di sua madre. Poi nella sala scoppia la rivolta: [[craster|Craster]] viene ucciso, e [[rast|Rast]] uccide il lord comandante [[jeor-mormont|Mormont]]. Sam corre alla capanna di Gilly e le dice che devono scappare subito. Fuggono nella notte con il bambino, e Gilly fa strada nei boschi che conosce. Coperto del sangue di Mormont, Rast grida dietro a Sam che presto taglierà la gola anche a lui.',
+        en: 'Sam visits [[gilly|Gilly]], who is frantic about her son. She yells at him not to say “he” so loudly, or Craster will know it is a boy. She will not name a child who is to be sacrificed, and gives Sam back his mother’s thimble. Then mutiny breaks out in the hall: [[craster|Craster]] is killed, and [[rast|Rast]] kills Lord Commander [[jeor-mormont|Mormont]]. Sam runs to Gilly’s hut and tells her they must escape now. They flee into the night with the baby, and Gilly leads the way through the woods she knows. Covered in Mormont’s blood, Rast shouts after Sam that he will soon cut Sam’s throat too.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      { it: 'Di’ a Jorah', en: 'Tell Jorah' },
+      {
+        it: 'Dei trecento uomini del Pugno, alla Fortezza di Craster ne arrivano quarantaquattro. Il lord comandante [[jeor-mormont|Mormont]] parla con Sam del vetro di drago: i Guardiani della notte sapevano a cosa serviva, e l’hanno dimenticato. [[craster|Craster]] vuole i corvi fuori di casa sua. Quando si scaglia contro [[clubfoot-karl|Karl Piededuro]], [[dirk|Dirk]] taglia la gola a Craster e [[ollo-lophand|Ollo Lophand]] pugnala Mormont. Sam vede i disertori aggredire le mogli di Craster e i pochi fedeli fuggire. Morendo, Mormont gli ordina di tornare alla Barriera e di dire a [[jorah-mormont|Jorah]] di prendere il nero: lo perdona. Poi [[gilly|Gilly]], con il figlio appena nato, chiede a Sam di portarla via.',
+        en: 'Of the three hundred men at the Fist, forty-four reach Craster’s Keep. Lord Commander [[jeor-mormont|Mormont]] talks with Sam about dragonglass: the Night’s Watch once knew what it was for, and forgot. [[craster|Craster]] wants the crows out of his house. When he goes for [[clubfoot-karl|Clubfoot Karl]], [[dirk|Dirk]] slits Craster’s throat and [[ollo-lophand|Ollo Lophand]] stabs Mormont. Sam watches the deserters turn on Craster’s wives and the few loyal men flee. Dying, Mormont orders him back to the Wall, and to tell [[jorah-mormont|Jorah]] to take the black: he forgives him. Then [[gilly|Gilly]], with her newborn son, asks Sam to take her away.',
+      },
+    ),
+    onScreen(
+      [26, 190],
+      { it: 'Il pugnale del Pugno', en: 'The dagger from the Fist' },
+      {
+        it: 'Fuggiti dalla Fortezza di Craster, Sam e [[gilly|Gilly]] si accampano lungo la strada per la Barriera. Sam le mostra il pugnale di vetro di drago che ha trovato al Pugno dei Primi Uomini. Le racconta di Castello Nero, dove la sta portando, e le canta una canzone sui Sette. Gilly non ha mai visto niente di quello che Sam le descrive, e lo ascolta con il bambino in braccio.',
+        en: 'Having fled Craster’s Keep, Sam and [[gilly|Gilly]] make camp on the road to the Wall. Sam shows her the dragonglass dagger he found at the Fist of the First Men. He tells her about Castle Black, where he is taking her, and sings her a song about the Seven. Gilly has never seen anything Sam describes, and listens with the baby in her arms.',
+      },
+    ),
+    onScreen(
+      [28, 190],
+      { it: 'L’Estraneo alla capanna', en: 'The White Walker at the hut' },
+      {
+        it: 'Sam e [[gilly|Gilly]] si riparano in una capanna in rovina accanto a un albero del cuore. Sam non riesce ad accendere il fuoco, Gilly sì. Sam le suggerisce dei nomi per il figlio, e lei sceglie Randyll, il nome del padre di Sam. Sam le chiede di non usarlo, e le racconta della crudeltà di suo padre. Poi centinaia di corvi cominciano a gracchiare: arriva un Estraneo, venuto per il bambino. Al tocco dell’Estraneo la spada di Sam va in pezzi, e un manrovescio lo scaraventa via. Quando l’Estraneo allunga la mano verso il bambino, Sam pugnala l’Estraneo con il vetro di drago, e la creatura si frantuma. Sam e Gilly fuggono lasciando il pugnale.',
+        en: 'Sam and [[gilly|Gilly]] shelter in a ruined hut beside a heart tree. Sam cannot light a fire; Gilly can. He suggests names for her son, and she picks Randyll, Sam’s father’s name. Sam asks her not to, and tells her about his father’s cruelty. Then hundreds of crows begin to screech: a White Walker is coming, for the baby. At its touch Sam’s sword shatters, and a backhand blow sends him flying. As the White Walker reaches for the child, Sam stabs it with dragonglass, and it shatters. Sam and Gilly run, leaving the dagger behind.',
+      },
+    ),
+    inBooks(
+      [28, 190],
+      { it: 'Whitetree', en: 'Whitetree' },
+      {
+        it: 'Sam e [[gilly|Gilly]] raggiungono quella che sembra Whitetree, e Sam prega gli antichi dei davanti al volto dell’albero del cuore. Di notte, in una capanna, il cadavere di [[small-paul|Small Paul]] viene verso di lui. Il pugnale di ossidiana si spezza contro la maglia di ferro del morto, e Sam gli caccia in bocca un tizzone acceso, dandogli fuoco. Fuori i morti hanno ucciso il cavallo e circondano Gilly e il bambino. All’improvviso migliaia di corvi si levano dall’albero e fanno a pezzi i morti, e un corvo sulla spalla di Sam gli dice di andare.',
+        en: 'Sam and [[gilly|Gilly]] reach what seems to be Whitetree, and Sam prays to the old gods before the face of the heart tree. At night, in a hut, the corpse of [[small-paul|Small Paul]] comes for him. The obsidian dagger shatters on the dead man’s mail, and Sam thrusts a burning stick into its mouth, setting it alight. Outside, the dead have killed the horse and are closing in on Gilly and the baby. Suddenly thousands of ravens rise from the tree and tear the dead apart, and a raven on Sam’s shoulder tells him to go.',
+      },
+    ),
+    onScreen(
+      [30, 192],
+      { it: 'Attraverso il Forte della Notte', en: 'Through the Nightfort' },
+      {
+        it: 'Sam porta [[gilly|Gilly]] attraverso la Barriera dal pozzo del Forte della Notte. Uscendo, viene atterrato da [[meera-reed|Meera Reed]]. Riconosce [[bran-stark|Bran]] dal meta-lupo e da [[hodor|Hodor]], e dopo aver protestato accetta di guidare Bran e i suoi compagni a nord della Barriera, dando loro tutto il suo vetro di drago. A Castello Nero maestro [[aemon|Aemon]] è furioso con lui, finché Sam non recita il giuramento e non dice che Gilly era una moglie di [[craster|Craster]]. Aemon le dà riparo e ordina a Sam di mandare tutti i corvi: gli Estranei sono tornati. Poi Sam rivede [[jon-snow|Jon]], ferito, ed è felice che sia vivo.',
+        en: 'Sam brings [[gilly|Gilly]] through the Wall by the well of the Nightfort. As he climbs out, [[meera-reed|Meera Reed]] overpowers him. He knows [[bran-stark|Bran]] by his direwolf and by [[hodor|Hodor]], and after protesting he agrees to lead Bran’s party north of the Wall, giving them all his dragonglass. At Castle Black, Maester [[aemon|Aemon]] is furious with him, until Sam recites his oath and says that Gilly was one of [[craster|Craster]]’s wives. Aemon gives her shelter and orders Sam to send every raven: the White Walkers have returned. Then Sam sees [[jon-snow|Jon]] again, wounded, and is overjoyed that he is alive.',
       },
     ),
   ],
@@ -2041,6 +2318,40 @@ export const season1Chronicles = {
         en: 'Grenn gathers dung for the fires near the Fist of the First Men with [[samwell-tarly|Sam]] and [[eddison-tollett|Edd]], complaining that he came to fight wildlings, not to burn droppings. A horn sounds once, then twice, and Grenn draws his sword, but Edd tells them to go back rather than face the wildlings alone. At the third blast, the signal for White Walkers, Edd yells at them to run. Grenn and Edd reach the Fist without noticing that they have left Sam behind.',
       },
     ),
+    // Stage 3 (#1664). The show's Craster's Keep (24) sits at Samwell II
+    // (177); a book story sits at the episode that adapts its chapter.
+    inBooks(
+      [21, 162],
+      { it: 'Gli occhi di Small Paul', en: 'Small Paul’s eyes' },
+      {
+        it: 'Nella fuga dal Pugno dei Primi Uomini [[samwell-tarly|Sam]] cade nella neve, e Grenn prova a rimetterlo in piedi, ma Sam è troppo stanco. Arriva [[small-paul|Small Paul]] e se lo carica in spalla, ma i tre restano indietro rispetto alle torce degli altri. Un Estraneo su un cavallo morto esce dalla neve. Grenn gli agita contro la torcia, e la fiamma si spegne. L’Estraneo uccide Small Paul, e Sam colpisce l’Estraneo con il vetro di drago. Grenn raccoglie il pugnale gelato, chiude gli occhi a Small Paul e corre con Sam a raggiungere gli altri.',
+        en: 'On the flight from the Fist of the First Men, [[samwell-tarly|Sam]] falls in the snow, and Grenn tries to get him back on his feet, but Sam is too tired. [[small-paul|Small Paul]] comes and carries him, but the three of them fall behind the others’ torches. An Other on a dead horse comes out of the snow. Grenn waves his torch at it, and the flame goes out. The Other kills Small Paul, and Sam stabs it with dragonglass. Grenn picks up the icy dagger, closes Small Paul’s eyes and runs with Sam to catch up with the others.',
+      },
+    ),
+    onScreen(
+      [24, 177],
+      { it: 'Contro gli ammutinati', en: 'Against the mutineers' },
+      {
+        it: 'Nella marcia dal Pugno dei Primi Uomini Grenn ed [[eddison-tollett|Edd]] si rifiutano di lasciare indietro [[samwell-tarly|Sam]], anche se lo hanno abbandonato all’inizio dell’attacco. Alla Fortezza di Craster spalano lo sterco dei maiali, e [[rast|Rast]] li avverte che lì non sono al sicuro: [[craster|Craster]] potrebbe consegnarli agli Estranei. Loro non vogliono parlarne. Quando nella sala Rast pugnala alla schiena il lord comandante [[jeor-mormont|Mormont]], Grenn si lancia sul confratello che ha appena ucciso Craster e lo atterra. La sala esplode nel caos.',
+        en: 'On the march from the Fist of the First Men, Grenn and [[eddison-tollett|Edd]] refuse to leave [[samwell-tarly|Sam]] behind, though they abandoned him when the attack began. At Craster’s Keep they shovel out the pigsties, and [[rast|Rast]] warns them they are not safe there: [[craster|Craster]] could hand them over to the White Walkers. They will not talk about it. When Rast stabs Lord Commander [[jeor-mormont|Mormont]] in the back in the hall, Grenn charges the brother who has just killed Craster and tackles him. The hall explodes into chaos.',
+      },
+    ),
+    inBooks(
+      [24, 177],
+      { it: 'Via dagli ammutinati', en: 'Away from the mutineers' },
+      {
+        it: 'Grenn è tra i quarantaquattro sopravvissuti del Pugno dei Primi Uomini che raggiungono la Fortezza di Craster, dove il cibo è poco. Quando [[craster|Craster]] si scaglia contro [[clubfoot-karl|Karl Piededuro]], [[dirk|Dirk]] taglia la gola a Craster, e [[ollo-lophand|Ollo Lophand]] pugnala il lord comandante [[jeor-mormont|Mormont]]. I disertori aggrediscono le mogli di Craster. I pochi confratelli rimasti fedeli sono in minoranza e fuggono: Grenn scappa con [[eddison-tollett|Edd]] e qualcun altro.',
+        en: 'Grenn is among the forty-four survivors of the Fist of the First Men who reach Craster’s Keep, where food is short. When [[craster|Craster]] goes for [[clubfoot-karl|Clubfoot Karl]], [[dirk|Dirk]] slits Craster’s throat, and [[ollo-lophand|Ollo Lophand]] stabs Lord Commander [[jeor-mormont|Mormont]]. The deserters turn on Craster’s wives. The few brothers still loyal are outnumbered and flee: Grenn gets away with [[eddison-tollett|Edd]] and a few others.',
+      },
+    ),
+    inBooks(
+      [30, 192],
+      { it: 'Notizie da Grande Inverno', en: 'News of Winterfell' },
+      {
+        it: 'Grenn è uno dei soli dodici uomini tornati alla Barriera dalla Fortezza di Craster, dove il lord comandante [[jeor-mormont|Jeor Mormont]] è stato tradito e ucciso. Quando [[jon-snow|Jon]] torna a Castello Nero da sud con una ferita alla gamba, Grenn gli dà le notizie arrivate al castello: Grande Inverno è stata bruciata, e [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono morti per mano di [[theon-greyjoy|Theon Greyjoy]]. Jon risponde che dev’esserci un errore, perché a Corona della Regina ha visto un meta-lupo grigio.',
+        en: 'Grenn is one of only twelve men back at the Wall from Craster’s Keep, where Lord Commander [[jeor-mormont|Jeor Mormont]] was betrayed and killed. When [[jon-snow|Jon]] comes back to Castle Black from the south with a wounded leg, Grenn gives him the news the castle has heard: Winterfell has been burned, and [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are dead at [[theon-greyjoy|Theon Greyjoy]]’s hands. Jon answers that there must be some mistake, because he saw a grey direwolf at Queenscrown.',
+      },
+    ),
   ],
   'pypar': [
     inBoth(
@@ -2083,6 +2394,16 @@ export const season1Chronicles = {
         en: 'Pyp is now a sworn brother of the Night’s Watch. When [[jon-snow|Jon Snow]] deserts Castle Black to join the war of his brother [[robb-stark|Robb]] in the south, Pyp rides after him with [[grenn|Grenn]] and other friends of Jon. They catch up with him, surround him and recite the vows of the Night’s Watch, until Jon agrees to come back with them.',
       },
     ),
+    // Stage 3 (#1664): the show's Castle Black of "Mhysa" (30), at Jon VI
+    // (192).
+    onScreen(
+      [30, 192],
+      { it: 'Jon è tornato', en: 'Jon is back' },
+      {
+        it: 'A Castello Nero Pyp è con [[samwell-tarly|Sam]], tornato da oltre la Barriera, quando le guardie portano dentro [[jon-snow|Jon]]. Jon è arrivato a cavallo da sud, gravemente ferito da tre frecce e mezzo svenuto, dopo essere fuggito dai bruti. Pyp e Sam sono felicissimi di rivederlo vivo, e insistono perché le sue ferite vengano curate subito.',
+        en: 'At Castle Black, Pyp is with [[samwell-tarly|Sam]], back from beyond the Wall, when the guards bring [[jon-snow|Jon]] inside. Jon has ridden in from the south, badly wounded by three arrows and drifting in and out of consciousness, after fleeing the wildlings. Pyp and Sam are overjoyed to see him alive, and insist that his wounds be seen to at once.',
+      },
+    ),
   ],
   'rast': [
     onScreen(
@@ -2115,6 +2436,25 @@ export const season1Chronicles = {
       {
         it: 'Rast è tra le reclute quando il lord comandante [[jeor-mormont|Jeor Mormont]] le accoglie nei Guardiani della notte e assegna gli incarichi. Rast viene assegnato ai ranger. [[jon-snow|Jon Snow]], che con il suo meta-lupo lo aveva costretto a lasciare in pace Sam, finisce agli attendenti.',
         en: 'Rast stands with the other recruits when Lord Commander [[jeor-mormont|Jeor Mormont]] takes them into the Night’s Watch and hands out their posts. Rast is assigned to the rangers. [[jon-snow|Jon Snow]], who once warned him off Sam with his direwolf, is sent to the stewards.',
+      },
+    ),
+    // Stage 3 (#1664), the show alone: the march of "Dark Wings, Dark Words"
+    // (22) at Samwell I (162), the mutiny of "And Now His Watch Is Ended"
+    // (24) at Samwell II (177).
+    onScreen(
+      [22, 162],
+      { it: 'Lasciarlo indietro', en: 'Leave him behind' },
+      {
+        it: 'Rast è tra i pochi sopravvissuti del Pugno dei Primi Uomini che il lord comandante [[jeor-mormont|Mormont]] guida verso la Barriera. Quando [[samwell-tarly|Sam]] crolla nella neve, Rast si infastidisce: Sam si è nascosto durante la battaglia, e ora li rallenta. Rast vuole lasciare Sam indietro. Mormont proibisce a Sam di morire, e ordina a Rast di tenerlo in vita fino alla Barriera: se Sam muore, Rast ne risponderà con la vita.',
+        en: 'Rast is among the few survivors of the Fist of the First Men whom Lord Commander [[jeor-mormont|Mormont]] leads towards the Wall. When [[samwell-tarly|Sam]] collapses in the snow, Rast is annoyed: Sam hid during the battle, and now he is slowing them down. Rast wants to leave Sam behind. Mormont forbids Sam to die, and orders Rast to keep him alive until they reach the Wall: if Sam dies, Rast will answer for it with his life.',
+      },
+    ),
+    onScreen(
+      [24, 177],
+      { it: 'Il pugnale alla schiena', en: 'A knife in the back' },
+      {
+        it: 'Alla Fortezza di Craster Rast avverte [[grenn|Grenn]] ed [[eddison-tollett|Edd]] che [[craster|Craster]] potrebbe consegnarli agli Estranei. Nella sala accusa Craster di nascondere le scorte e lo chiama bastardo. Craster lo minaccia con l’ascia, e il lord comandante [[jeor-mormont|Mormont]] trattiene Rast. Quando un altro confratello uccide Craster e Mormont sguaina la spada, Rast pugnala Mormont alla schiena. Mormont lo afferra per la gola e quasi lo strozza, poi crolla sputando sangue. Rast lo finisce a coltellate alla gola. Coperto di sangue, grida a [[samwell-tarly|Sam]], in fuga, che presto taglierà la gola anche a lui.',
+        en: 'At Craster’s Keep, Rast warns [[grenn|Grenn]] and [[eddison-tollett|Edd]] that [[craster|Craster]] could hand them over to the White Walkers. In the hall he accuses Craster of hiding his stores and calls him a bastard. Craster threatens him with his axe, and Lord Commander [[jeor-mormont|Mormont]] holds Rast back. When another brother kills Craster and Mormont draws his sword, Rast stabs Mormont in the back. Mormont grabs him by the throat and nearly chokes him, then sinks down coughing blood. Rast finishes him with a knife to the throat. Covered in blood, he shouts after the fleeing [[samwell-tarly|Sam]] that he will soon cut Sam’s throat too.',
       },
     ),
   ],
@@ -2346,6 +2686,24 @@ export const season1Chronicles = {
       {
         it: '[[samwell-tarly|Sam]] ha preso il posto di Chett accanto a maestro [[aemon|Aemon]], e Bowen Marsh ha spostato Chett ai canili. Quando i corpi di [[othor|Othor]] e [[jafer-flowers|Jafer Flowers]] vengono trovati oltre la Barriera, il lord comandante [[jeor-mormont|Jeor Mormont]] ordina a Chett di avvicinare uno dei cani. Per quanto Chett si sforzi, il cane fa di tutto per restare lontano dai morti.',
         en: '[[samwell-tarly|Sam]] has taken the place of Chett with Maester [[aemon|Aemon]], and Bowen Marsh has moved Chett to the kennels. When the bodies of [[othor|Othor]] and [[jafer-flowers|Jafer Flowers]] are found beyond the Wall, Lord Commander [[jeor-mormont|Jeor Mormont]] orders Chett to bring one of the hounds closer. However hard Chett tries, the hound fights to stay away from the dead men.',
+      },
+    ),
+    // Stage 3 (#1664), the books alone: the prologue of A Storm of Swords
+    // (144), and Samwell III (190), where Sam meets him among the dead.
+    inBooks(
+      [21, 144],
+      { it: 'Quattordici disertori', en: 'Fourteen deserters' },
+      {
+        it: 'Oltre la Barriera Chett odia [[jon-snow|Jon Snow]] e [[samwell-tarly|Sam]], che gli hanno tolto il comodo posto di attendente di maestro Aemon. Ora guida quattordici confratelli, tra cui [[small-paul|Small Paul]], [[dirk|Dirk]], [[ollo-lophand|Ollo Lophand]] e [[clubfoot-karl|Karl Piededuro]], in un piano per disertare. Di notte uccideranno il lord comandante [[jeor-mormont|Mormont]] e altri ufficiali, perché nessuno dia loro la caccia, e Chett ucciderà Sam. Quella sera Mormont annuncia la marcia contro i bruti e fa ripetere a tutti il giuramento. Poi comincia a nevicare, e il piano salta. Chett striscia comunque verso Sam per ucciderlo, ma un corno suona tre volte: gli Estranei. Chett si piscia addosso.',
+        en: 'Beyond the Wall, Chett hates [[jon-snow|Jon Snow]] and [[samwell-tarly|Sam]], who cost him his easy post as Maester Aemon’s steward. Now he leads fourteen brothers, [[small-paul|Small Paul]], [[dirk|Dirk]], [[ollo-lophand|Ollo Lophand]] and [[clubfoot-karl|Clubfoot Karl]] among them, in a plot to desert. At night they will kill Lord Commander [[jeor-mormont|Mormont]] and other officers, so that no one hunts them, and Chett will kill Sam. That evening Mormont announces the march against the wildlings and has every man swear his oath again. Then it starts to snow, and the plan is ruined. Chett creeps towards Sam to kill him anyway, but a horn sounds three times: Others. Chett wets himself.',
+      },
+    ),
+    inBooks(
+      [28, 190],
+      { it: 'Tra i morti', en: 'Among the dead' },
+      {
+        it: 'Quando i morti hanno attaccato il Pugno dei Primi Uomini, [[samwell-tarly|Sam]] ha chiesto a Chett di aiutarlo con i corvi, ma Chett è scappato. È morto nella battaglia. Ora, in un villaggio dei bruti abbandonato, forse Whitetree, i morti escono dalla neve verso Sam e [[gilly|Gilly]], e tra loro c’è anche Chett, insieme a [[small-paul|Small Paul]]. Migliaia di corvi si levano dall’albero del cuore e fanno a pezzi i morti.',
+        en: 'When the dead attacked the Fist of the First Men, [[samwell-tarly|Sam]] asked Chett to help him send the ravens, but Chett ran away. He died in the battle. Now, in an empty wildling village, perhaps Whitetree, the dead come out of the snow for Sam and [[gilly|Gilly]], and among them is Chett, with [[small-paul|Small Paul]]. Thousands of ravens rise from the heart tree and tear the dead apart.',
       },
     ),
   ],
@@ -2960,6 +3318,113 @@ export const season1Chronicles = {
       {
         it: 'In viaggio con [[brienne-of-tarth|Brienne]], Jaime le chiede della sua infanzia. Trovano tre donne impiccate per essere andate a letto con soldati Lannister, e Jaime deride il suo servizio agli Stark; lei risponde che serve [[catelyn-stark|Catelyn]]. Mentre Brienne va a seppellirle, tre soldati Stark riconoscono Jaime, e lei li uccide tutti e tre. Jaime ne è colpito e le chiede come possa uccidere uomini degli Stark; Brienne risponde di essere fedele a Catelyn e al compito che le ha affidato.',
         en: 'On the road with [[brienne-of-tarth|Brienne]], Jaime asks about her childhood. They find three women hanged for sleeping with Lannister soldiers, and Jaime mocks her service to the Starks; she answers that she serves [[catelyn-stark|Catelyn]]. While Brienne goes to bury them, three Stark soldiers recognise Jaime, and she kills all three. Jaime is impressed, and asks her how she can kill Stark men; she answers that she is loyal to Catelyn and the task she was given.',
+      },
+    ),
+    onScreen(
+      [22, 165],
+      { it: 'La lotta sul ponte', en: 'The fight on the bridge' },
+      {
+        it: 'Jaime continua a schernire [[brienne-of-tarth|Brienne]], che lo conduce al guinzaglio attraverso le Terre dei Fiumi. Indovina che Brienne ha servito [[renly-baratheon|Renly]] e che lo amava, e le dice che l’amore di Renly per Loras era il segreto peggio custodito della corte. Quando un contadino li vede evitare le strade, Jaime la esorta a uccidere il contadino, ma lei rifiuta. Sul ponte di un fiume Jaime le sottrae la spada di riserva e taglia le corde. Si battono, ma in catene e indebolito da un anno di cella, Jaime si stanca, e Brienne lo sfinisce. Arrivano dei cavalieri di Casa Bolton, guidati da un uomo di nome Locke, e li fanno prigionieri entrambi.',
+        en: 'Jaime keeps mocking [[brienne-of-tarth|Brienne]] as she leads him across the riverlands on a leash. He guesses that she served [[renly-baratheon|Renly]] and loved him, and tells her that Renly’s love for Loras was the worst-kept secret at court. When a farmer sees them avoiding the roads, Jaime urges her to kill the farmer, and she refuses. On a bridge over a river he snatches her spare sword and cuts his bonds. They fight, but in chains and weak from a year in a cell, Jaime tires, and Brienne wears him down. Riders from House Bolton arrive, led by a man named Locke, and take them both prisoner.',
+      },
+    ),
+    onScreen(
+      [23, 165],
+      { it: 'La mano della spada', en: 'The sword hand' },
+      {
+        it: 'Legato schiena contro schiena con [[brienne-of-tarth|Brienne]] su un cavallo, Jaime la avverte che quella notte gli uomini di Locke la stupreranno e le consiglia di non opporsi; lei risponde che si batterà. Quando al campo la trascinano via, Jaime dice a Locke che Brienne è l’erede di lord Selwyn di Tarth, l’Isola di Zaffiro, che pagherà in zaffiri il peso della figlia se non le verrà fatto del male, e Locke richiama i suoi uomini. Poi Jaime cerca di comprarsi la libertà con le ricchezze del proprio padre. Stanco delle sue offerte, Locke lo fa tenere fermo su un ceppo e gli taglia la mano della spada con un coltello da cucina.',
+        en: 'Tied back to back with [[brienne-of-tarth|Brienne]] on a horse, Jaime warns her that Locke’s men will rape her that night and advises her not to resist; she says she will fight. When they drag her off at camp, Jaime tells Locke that she is the heir of Lord Selwyn of Tarth, the Sapphire Isle, who will pay Brienne’s weight in sapphires if she is unharmed, and Locke calls his men back. Then Jaime tries to buy his own freedom with his father’s wealth. Tired of his bribes, Locke has him held down on a stump and cuts off his sword hand with a carving knife.',
+      },
+    ),
+    onScreen(
+      [24, 175],
+      { it: 'Vivere per vendetta', en: 'Live for revenge' },
+      {
+        it: 'Locke appende al collo di Jaime la mano mozzata. Febbricitante e mezzo delirante, Jaime cade da cavallo nel fango, e Locke gli dà da bere piscio di cavallo. Jaime afferra una spada e prova a battersi con la sinistra, sperando di morire con una lama in pugno, ma crolla. Quella notte, accanto al fuoco, rifiuta di mangiare: lui era quella mano, e senza non è niente. [[brienne-of-tarth|Brienne]] gli dice di vivere per la vendetta, e lo disprezza perché si arrende la prima volta che qualcosa gli viene tolto, e lui comincia a mangiare. Lei gli chiede perché l’abbia salvata, e Jaime non risponde.',
+        en: 'Locke hangs the severed hand around Jaime’s neck. Feverish and half-delirious, Jaime falls from his horse into the mud, and Locke gives him horse piss to drink. Jaime grabs a sword and tries to fight with his left hand, hoping to die with a blade in his grip, but collapses. That night by the fire he refuses to eat: he was that hand, and without it he is nothing. [[brienne-of-tarth|Brienne]] tells him to live for revenge, and scorns him for giving up the first time something is taken from him, and he starts to eat. She asks why he saved her, and he does not answer.',
+      },
+    ),
+    onScreen(
+      [25, 181],
+      { it: 'Il mio nome è Jaime', en: 'My name is Jaime' },
+      {
+        it: 'A Harrenhal [[roose-bolton|Roose Bolton]] dice a Jaime che Cersei è viva e che Stannis è stato respinto, e [[qyburn|Qyburn]] asporta la carne marcia dal moncherino di Jaime. Più tardi Jaime raggiunge [[brienne-of-tarth|Brienne]] nel bagno e, dopo averla schernita per [[renly-baratheon|Renly]], si scusa e le chiede una tregua. Poi le racconta la sua versione del giorno in cui uccise il Re Folle. Aerys aveva nascosto altofuoco in tutta Approdo del Re, e quando i Lannister saccheggiarono la città ordinò a Jaime di portargli la testa del padre di Jaime, lord Tywin, e al suo piromante di bruciare la città. Jaime uccise il piromante, poi il re. [[eddard-stark|Eddard Stark]] lo giudicò senza ascoltarlo, dice. Svenendo, cade tra le braccia di Brienne; lei chiama aiuto per lo Sterminatore di re, e lui sussurra che il suo nome è Jaime.',
+        en: 'At Harrenhal, [[roose-bolton|Roose Bolton]] tells Jaime that Cersei is alive and Stannis was driven off, and [[qyburn|Qyburn]] cuts the rot from Jaime’s stump. Later Jaime joins [[brienne-of-tarth|Brienne]] in the bath and, after mocking her over [[renly-baratheon|Renly]], apologizes and asks for a truce. Then he tells her his side of the day he killed the Mad King. Aerys had hidden wildfire all over King’s Landing, and when the Lannisters sacked the city he ordered Jaime to bring him the head of Jaime’s father, Lord Tywin, and his pyromancer to burn the city. Jaime killed the pyromancer, then the king. [[eddard-stark|Eddard Stark]] judged him without hearing him, he says. Fainting, he falls into Brienne’s arms; she calls for help for the Kingslayer, and he whispers that his name is Jaime.',
+      },
+    ),
+    onScreen(
+      [26, 181],
+      { it: 'A cena con Roose Bolton', en: 'Supper with Roose Bolton' },
+      {
+        it: 'A cena con [[roose-bolton|Roose Bolton]] e [[brienne-of-tarth|Brienne]], Jaime cerca goffamente di tagliare la carne con una mano sola, finché Brienne, seccata, non lo aiuta. Roose osserva che la cosa più sicura sarebbe ucciderli entrambi, che le guerre costano e che molti pagherebbero parecchio per Jaime. Jaime risponde che suo padre, per quanto impegnato nella guerra, troverebbe il tempo per lui. Roose accetta di mandarlo ad Approdo del Re quando potrà viaggiare, a patto che Jaime dica a lord Tywin che Roose non ha avuto parte nella mutilazione. Brienne invece deve restare, accusata di complicità in tradimento, e le proteste di Jaime non servono.',
+        en: 'At supper with [[roose-bolton|Roose Bolton]] and [[brienne-of-tarth|Brienne]], Jaime clumsily tries to cut his meat with one hand until Brienne, annoyed, helps him. Roose observes that the safest course would be to kill them both, that wars cost money, and that many would pay a great deal for Jaime. Jaime answers that his father, busy as he is with the war, would make time for him. Roose agrees to send him to King’s Landing once he can travel, on condition that Jaime tell Lord Tywin that Roose had no part in the maiming. Brienne must stay, charged with abetting treason, and Jaime’s protests change nothing.',
+      },
+    ),
+    onScreen(
+      [27, 188],
+      { it: 'Ritorno per Brienne', en: 'Back for Brienne' },
+      {
+        it: 'Prima di lasciare Harrenhal, Jaime dice a [[brienne-of-tarth|Brienne]] di avere un debito con lei; lei gli risponde di ripagarlo mantenendo la parola data a [[catelyn-stark|Catelyn Stark]], e Jaime promette di riportare a Catelyn le figlie. [[roose-bolton|Roose Bolton]] gli chiede di portare i suoi saluti a lord Tywin, e Jaime gli chiede di portare i propri a [[robb-stark|Robb]]. Lungo la strada [[qyburn|Qyburn]] racconta a Jaime che Locke ha rifiutato il riscatto del padre di Brienne e che probabilmente gli uomini la uccideranno per divertimento. Con promesse e minacce, Jaime convince il capitano della scorta a tornare indietro. A Harrenhal Brienne è in una fossa con un orso e una spada di legno. Jaime salta dentro, il capitano colpisce l’orso con la balestra, e Brienne parte con Jaime.',
+        en: 'Before leaving Harrenhal, Jaime tells [[brienne-of-tarth|Brienne]] that he owes her a debt; she tells him to repay it by keeping his word to [[catelyn-stark|Catelyn Stark]], and he promises to return Catelyn’s daughters. [[roose-bolton|Roose Bolton]] asks him to give his regards to Lord Tywin, and Jaime asks Roose to give his to [[robb-stark|Robb]]. On the road [[qyburn|Qyburn]] tells Jaime that Locke turned down Brienne’s ransom and that the men will likely kill her for sport. With a promise and a threat, Jaime makes the captain of his escort turn back. At Harrenhal Brienne is in a pit with a bear and a wooden sword. Jaime jumps in, the captain shoots the bear with a crossbow, and Brienne leaves with Jaime.',
+      },
+    ),
+    onScreen(
+      [30, 206],
+      { it: 'Di nuovo alla Fortezza Rossa', en: 'Back to the Red Keep' },
+      {
+        it: 'Jaime entra ad Approdo del Re con [[brienne-of-tarth|Brienne]] e [[qyburn|Qyburn]]. Teme di essere riconosciuto in quello stato, ma nessuno lo riconosce: un uomo che tira un carretto gli ordina di togliersi di mezzo e lo chiama campagnolo, e Brienne sorride a Jaime. Jaime va dritto alla Fortezza Rossa, nelle stanze della sorella [[cersei-lannister|Cersei]], che sta guardando con affetto una conchiglia. Jaime la chiama per nome. Lei si volta, e resta turbata davanti al moncherino al posto della mano.',
+        en: 'Jaime walks into King’s Landing with [[brienne-of-tarth|Brienne]] and [[qyburn|Qyburn]]. He fears being recognized in his state, but no one knows him: a man pulling a cart orders him out of the way and calls him a country boy, and Brienne smiles at Jaime. Jaime goes straight to the Red Keep, to the rooms of his sister [[cersei-lannister|Cersei]], who is looking fondly at a seashell. He says her name. She turns, and is taken aback by the stump where his hand was.',
+      },
+    ),
+    inBooks(
+      [21, 145],
+      { it: 'Il masso', en: 'The boulder' },
+      {
+        it: 'Liberato da [[catelyn-stark|Catelyn Stark]] dopo aver giurato, ubriaco e sotto la minaccia di una spada, di non prendere mai più le armi contro gli Stark o i Tully, Jaime viene portato in barca lungo la Forca Rossa, ancora in catene, da [[brienne-of-tarth|Brienne]] e dal cugino [[cleos-frey|Cleos Frey]]. Si fa rasare la testa da Cleos, per essere meno riconoscibile. Brienne si ferma a seppellire alcune donne impiccate accanto a una locanda bruciata, e Jaime la schernisce. Poi una galea partita da Delta delle Acque piomba su di loro. Jaime sfida il capitano a duello per distrarre l’equipaggio, mentre Brienne si arrampica su una rupe e fa rotolare un masso sulla galea, affondandola. Lei dice di farlo solo per il giuramento fatto a Catelyn.',
+        en: 'Freed by [[catelyn-stark|Catelyn Stark]] after swearing, drunk and at sword point, never again to take up arms against the Starks or the Tullys, Jaime is taken down the Red Fork by skiff, still in chains, by [[brienne-of-tarth|Brienne]] and his cousin [[cleos-frey|Cleos Frey]]. He has Cleos shave his head, to be harder to recognize. Brienne stops to bury some women hanged by a burned inn, and Jaime mocks her. Then a galley from Riverrun bears down on them. Jaime challenges its captain to single combat to distract the crew while Brienne climbs a cliff and rolls a boulder onto the galley, sinking it. She says she acts only for her oath to Catelyn.',
+      },
+    ),
+    inBooks(
+      [22, 155],
+      { it: 'Il mantello bianco', en: 'The white cloak' },
+      {
+        it: 'Alla Locanda dell’Uomo in Ginocchio [[brienne-of-tarth|Brienne]] compra tre cavalli e non segue il sentiero che il cuoco consiglia, e Jaime capisce che forse volevano tendere loro un’imboscata. Quella notte le racconta come è entrato nella Guardia reale. Mentre si addormenta ricorda che la sorella [[cersei-lannister|Cersei]] gli disse che il padre voleva dargli in sposa Lysa Arryn, e che se avesse preso il mantello bianco sarebbero potuti stare insieme ad Approdo del Re. Lui lo prese, ma [[tywin-lannister|Tywin]] lasciò la carica di Primo Cavaliere e riportò Cersei a casa. Ricorda di aver ucciso re Aerys nella sala del trono, e [[eddard-stark|Eddard Stark]] che lo trovò seduto sul Trono di Spade, con il sangue del re sulle mani.',
+        en: 'At the Inn of the Kneeling Man, [[brienne-of-tarth|Brienne]] buys three horses and will not take the path the cook advises, and Jaime realizes they may have been set up for an ambush. That night he tells her how he joined the Kingsguard. Falling asleep, he remembers how his sister [[cersei-lannister|Cersei]] told him their father meant to wed him to Lysa Arryn, and that if he took the white cloak they could be together in King’s Landing. He took it, but [[tywin-lannister|Tywin]] resigned as Hand and took Cersei home. He remembers killing King Aerys in the throne room, and [[eddard-stark|Eddard Stark]] finding him on the Iron Throne, the king’s blood on his hands.',
+      },
+    ),
+    inBooks(
+      [22, 165],
+      { it: 'Il duello nel torrente', en: 'The fight in the brook' },
+      {
+        it: 'Superata Maidenpool deserta, degli arcieri li sorprendono sulla strada e uccidono [[cleos-frey|Cleos]]. Jaime prende la spada del cugino e attacca [[brienne-of-tarth|Brienne]], sicuro di batterla anche in catene. Lei è più forte di lui, e dopo un lungo duello lo vince in un torrente. Degli uomini li circondano: sono i Bravi Camerati. Il loro comandante, Urswyck, dice che [[vargo-hoat|Vargo Hoat]] ora è lord di Harrenhal, e un altro mercenario, Timeon, che sono passati dalla parte degli Stark. [[rorge|Rorge]] colpisce Jaime allo stomaco. Jaime promette un grosso riscatto per Brienne, dall’Isola di Zaffiro, e l’oro di Castel Granito per sé, e riceve uno schiaffo. Lo portano da Vargo, che dice che manderà un messaggio a lord Tywin.',
+        en: 'Past deserted Maidenpool, archers ambush them on the road and kill [[cleos-frey|Cleos]]. Jaime takes his cousin’s sword and attacks [[brienne-of-tarth|Brienne]], sure he can beat her even in chains. She is stronger than he is, and after a long fight she beats him in a brook. Men surround them: the Brave Companions. Their commander, Urswyck, says that [[vargo-hoat|Vargo Hoat]] is now Lord of Harrenhal, and another sellsword, Timeon, that they have gone over to the Starks. [[rorge|Rorge]] punches Jaime in the stomach. Jaime promises a high ransom for Brienne, from the Sapphire Isle, and the gold of Casterly Rock for himself, and is slapped. They bring him before Vargo, who says he will send Lord Tywin a message.',
+      },
+    ),
+    inBooks(
+      [25, 175],
+      {
+        it: 'Un Lannister paga sempre i suoi debiti',
+        en: 'A Lannister pays his debts',
+      },
+      {
+        it: 'Zollo ha tagliato a Jaime la mano della spada, e sulla strada per Harrenhal la ferita si infetta e Jaime ha la febbre. Quando alcuni dei Bravi Camerati vengono a stuprare [[brienne-of-tarth|Brienne]], Jaime le consiglia di portare la mente lontano, come fece lui una volta. Lei vuole resistere, e Jaime la salva di nuovo gridando “zaffiri” così forte che [[vargo-hoat|Vargo Hoat]] lo sente. Brienne lo ringrazia, e Jaime pensa al debito che ha con Vargo: un Lannister paga sempre i suoi debiti. A Harrenhal Vargo lo presenta a [[roose-bolton|Roose Bolton]], che è disgustato dalla mutilazione e fa pulire e fasciare il moncherino da [[qyburn|Qyburn]]. Jaime chiede a Qyburn di curare anche Brienne.',
+        en: 'Zollo has cut off Jaime’s sword hand, and on the way to Harrenhal the wound festers and Jaime is feverish. When some of the Brave Companions come to rape [[brienne-of-tarth|Brienne]], Jaime advises her to take her mind far away, as he once did. She wants to resist, and he saves her again by shouting “sapphires” loud enough for [[vargo-hoat|Vargo Hoat]] to hear. She thanks him, and Jaime thinks of the debt he owes Vargo: a Lannister always pays his debts. At Harrenhal Vargo presents him to [[roose-bolton|Roose Bolton]], who is disgusted at the maiming and has [[qyburn|Qyburn]] clean and bandage the stump. Jaime asks Qyburn to tend Brienne too.',
+      },
+    ),
+    inBooks(
+      [26, 181],
+      { it: 'L’altofuoco del re', en: 'The king’s wildfire' },
+      {
+        it: 'Nel bagno di Harrenhal, stordito dall’acqua calda, Jaime racconta a [[brienne-of-tarth|Brienne]] perché uccise re Aerys. Il re aveva fatto nascondere dai suoi piromanti altofuoco in tutta Approdo del Re, per lasciare ai ribelli solo ceneri. Quando ordinò a Jaime di portargli la testa del padre di Jaime, lord Tywin, Jaime uccise il piromante Rossart, poi il re, e in seguito diede la caccia agli altri due piromanti. Mentre Jaime sta per svenire, Brienne chiama [[qyburn|Qyburn]]. Poi [[roose-bolton|Roose Bolton]] li riceve. Roose accetta di mandare Jaime da lord Tywin se Jaime lo scagionerà da ogni colpa per la mano, ma tiene Brienne per [[vargo-hoat|Vargo Hoat]].',
+        en: 'In the bathhouse at Harrenhal, dizzy in the hot water, Jaime tells [[brienne-of-tarth|Brienne]] why he killed King Aerys. The king had his pyromancers hide wildfire all over King’s Landing, meaning to leave the rebels nothing but ashes. When he ordered Jaime to bring him the head of Jaime’s father, Lord Tywin, Jaime killed the pyromancer Rossart, then the king, and later hunted down the other two pyromancers. As Jaime nearly faints, Brienne calls for [[qyburn|Qyburn]]. Then [[roose-bolton|Roose Bolton]] receives them. Roose agrees to send Jaime to Lord Tywin if Jaime clears Roose of all blame for the hand, but keeps Brienne for [[vargo-hoat|Vargo Hoat]].',
+      },
+    ),
+    inBooks(
+      [27, 188],
+      { it: 'Ho sognato te', en: 'I dreamed of you' },
+      {
+        it: 'Prima di partire per le Torri Gemelle, [[roose-bolton|Roose Bolton]] chiede a Jaime di portare i suoi calorosi saluti a lord Tywin, e Jaime risponde: purché Roose porti i suoi a [[robb-stark|Robb Stark]]. Jaime parte per Approdo del Re con [[steelshanks-walton|Steelshanks Walton]] e duecento uomini di Forte Terrore. [[qyburn|Qyburn]] gli racconta che Vargo vuole più dei trecento dragoni offerti dal padre di [[brienne-of-tarth|Brienne]]. Quella notte Jaime sogna Brienne che lo difende dalle ombre della Guardia reale. Con una minaccia costringe Walton a tornare indietro, e a Harrenhal trova Brienne nella fossa dell’orso con una spada da torneo. Salta dentro, e i balestrieri di Walton uccidono l’orso. Quando lei gli chiede perché è tornato, risponde di averla sognata.',
+        en: 'Before leaving for the Twins, [[roose-bolton|Roose Bolton]] asks Jaime to give Lord Tywin his warm regards, and Jaime answers: so long as Roose gives his to [[robb-stark|Robb Stark]]. Jaime rides for King’s Landing with [[steelshanks-walton|Steelshanks Walton]] and two hundred Dreadfort men. [[qyburn|Qyburn]] tells him that Vargo wants more than the three hundred dragons [[brienne-of-tarth|Brienne]]’s father offers. That night Jaime dreams of Brienne defending him from the shades of the Kingsguard. With a threat he makes Walton turn back, and at Harrenhal he finds Brienne in the bear pit with a tourney sword. He jumps in, and Walton’s crossbowmen kill the bear. When she asks why he came back, he says he dreamed of her.',
       },
     ),
   ],
@@ -4754,6 +5219,121 @@ export const season1Chronicles = {
         en: 'After leaving the battle Sandor waits in the shadows of [[sansa-stark|Sansa]]’s room, drunk and battered. He says he has lost, wishes [[tyrion-lannister|Tyrion]] burned, and is leaving King’s Landing, perhaps for the north. He could protect her, he says, and asks for the song she promised. She sings a verse of the Mother’s hymn and touches his cheek, wet with tears. He strips off his white cloak and leaves her room.',
       },
     ),
+    // Stage 3 (#1662), the show's, at the Arya chapter each episode adapts.
+    onScreen(
+      [22, 173],
+      { it: 'Prigioniero della Fratellanza', en: 'The Brotherhood’s prisoner' },
+      {
+        it: 'Alcuni uomini della Fratellanza senza vessilli portano Sandor Clegane prigioniero nella locanda dove la banda di [[thoros-of-myr|Thoros di Myr]] sta sfamando [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]]. I fuorilegge accolgono la cattura con un boato. Sandor scambia insulti con Thoros. Poi vede Arya che cerca di sgattaiolare via, la ferma sbalordito e chiede che diavolo ci facciano con la ragazza Stark, e così tutti i fuorilegge della locanda scoprono chi è.',
+        en: 'Men of the Brotherhood Without Banners bring Sandor Clegane as a captive into the inn where [[thoros-of-myr|Thoros of Myr]]’s band is feeding [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]]. The outlaws greet the catch with a roar. Sandor trades insults with Thoros. Then he spots Arya trying to slip away, stops her in astonishment and asks what in seven hells they are doing with the Stark girl, so every outlaw in the inn learns who she is.',
+      },
+    ),
+    onScreen(
+      [24, 178],
+      { it: 'I crimini dei Clegane', en: 'The Cleganes’ crimes' },
+      {
+        it: 'Nella grotta della Fratellanza Sandor viene portato davanti al capo dei fuorilegge, [[beric-dondarrion|Beric Dondarrion]]. I fuorilegge gli imputano i crimini dei Lannister: Mummer’s Ford, i figli dei Targaryen massacrati ad Approdo del Re. Sandor risponde che lui non c’era, che quei crimini sono quasi tutti di suo fratello [[gregor-clegane|Gregor]], e che non possono ucciderlo per essere nato Clegane. Si fa beffe del loro Signore della Luce. Poi [[arya-stark|Arya]] lo accusa di aver ucciso [[mycah|Mycah]], il garzone del macellaio. Lui lo ammette: non poteva discutere gli ordini del principe Joffrey. Beric lo condanna a un processo per combattimento, e sarà Beric stesso ad affrontarlo.',
+        en: 'In the Brotherhood’s cave Sandor is brought before its leader, [[beric-dondarrion|Beric Dondarrion]]. The outlaws charge him with the Lannisters’ crimes: the Mummer’s Ford, the Targaryen children butchered in King’s Landing. Sandor answers that he was not there, that most of those crimes were his brother [[gregor-clegane|Gregor]]’s, and that they cannot kill him for being born a Clegane. He mocks their Lord of Light. Then [[arya-stark|Arya]] accuses him of murdering [[mycah|Mycah]], the butcher’s boy. He admits it: he was in no place to question Prince Joffrey’s orders. Beric sentences him to a trial by combat, with Beric himself as his opponent.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Contro la spada di fuoco', en: 'Against the flaming sword' },
+      {
+        it: '[[beric-dondarrion|Beric]] accende la spada con il proprio sangue, e Sandor, che ha paura del fuoco, all’inizio arretra. Il suo scudo di legno prende fuoco, legato al braccio così stretto che non riesce a toglierlo. Poi vince la sua forza: con un solo colpo spezza la spada in fiamme e affonda nella spalla di Beric, che cade morto. Mentre Sandor spegne il fuoco, [[gendry|Gendry]] impedisce ad [[arya-stark|Arya]] di pugnalarlo. Sandor la schernisce, ma [[thoros-of-myr|Thoros]] ha riportato in vita Beric. Sandor è libero, anche se i fuorilegge si tengono il suo oro; getta a terra la promessa di pagamento che gli danno, e viene portato via incappucciato.',
+        en: '[[beric-dondarrion|Beric]] sets his sword alight with his own blood, and Sandor, who fears fire, falls back at first. His wooden shield catches fire, strapped so tight to his arm that he cannot get it off. Then his strength wins: with one blow he cuts through the flaming sword and deep into Beric’s shoulder, and Beric falls dead. While Sandor puts out the fire, [[gendry|Gendry]] stops [[arya-stark|Arya]] from stabbing him. Sandor taunts her, but [[thoros-of-myr|Thoros]] has brought Beric back to life. Sandor goes free, though the outlaws keep his gold; he throws down the promise of payment they give him, and is led away hooded.',
+      },
+    ),
+    onScreen(
+      [27, 187],
+      { it: 'In agguato', en: 'Lying in wait' },
+      {
+        it: 'Sandor non si è allontanato molto dal rifugio della Fratellanza: aspetta nei boschi intorno. [[arya-stark|Arya]] è furiosa perché i fuorilegge hanno venduto [[gendry|Gendry]] a [[melisandre|Melisandre]] per dell’oro e hanno rimandato il viaggio dalla sua famiglia per assalire dei soldati Lannister. Quando scappa nella notte, un arciere della Fratellanza viene mandato a riprenderla. Sandor arriva prima di lui, la afferra e se la porta via come prigioniera.',
+        en: 'Sandor has not gone far from the Brotherhood’s hideout: he waits in the woods around it. [[arya-stark|Arya]] is furious that the outlaws have sold [[gendry|Gendry]] to [[melisandre|Melisandre]] for gold and put off taking her to her family to raid some Lannister soldiers. When she runs off into the night, an archer of the Brotherhood is sent to bring her back. Sandor gets to her first, snatches her up and carries her off as his captive.',
+      },
+    ),
+    onScreen(
+      [28, 191],
+      { it: 'Il riscatto alle Torri Gemelle', en: 'A ransom at the Twins' },
+      {
+        it: 'Una notte [[arya-stark|Arya]] sta sopra Sandor con un sasso. Lui apre gli occhi e le dice che ha un solo colpo: se fallisce, le spezzerà le mani. Sul cavallo di Sandor lei tiene il broncio e rifiuta il cibo, e lui le dice che poteva essere presa da uomini molto peggiori. Ha salvato la sorella di lei, [[sansa-stark|Sansa]], da uomini che volevano violentarla, dice: chiedilo a lei, se mai la rivedrai. Alla Forca Rossa rivela il suo piano. Porta Arya alle Torri Gemelle, dove la madre e il fratello di lei saranno alle nozze dello zio, per chiederne il riscatto. Se lei non continuasse a cercare di ucciderlo, forse arriverebbero in tempo.',
+        en: 'One night [[arya-stark|Arya]] stands over Sandor with a rock. He opens his eyes and tells her she has one chance: if she fails, he will break her hands. On his horse she sulks and refuses his food, and he tells her she could have been taken by far worse men. He saved her sister [[sansa-stark|Sansa]] from would-be rapists, he says: ask her, if you ever see her again. At the Red Fork he reveals his plan. He is taking Arya to the Twins, where her mother and brother will be at her uncle’s wedding, to ransom her. If she would stop trying to kill him, they might make it in time.',
+      },
+    ),
+    onScreen(
+      [29, 196],
+      { it: 'Troppo tardi per entrare', en: 'Too late to go in' },
+      {
+        it: 'Per strada Sandor stende un allevatore di maiali e vuole ucciderlo, ma [[arya-stark|Arya]] lo supplica di risparmiarlo e lui cede. Arya gli dice di sapere che lui ha paura del fuoco, e cosa gli ha fatto il fratello di lui. Lui la provoca con la morte del padre di lei, e lei promette che un giorno lo ucciderà. Alle Torri Gemelle, travestito da contadino con carne salata per il banchetto, viene respinto al cancello. Arya sgattaiola via proprio mentre i Frey si scagliano sugli uomini degli Stark. Quando lei cerca di correre nel castello, Sandor le dice che è troppo tardi, la fa svenire con un colpo e la porta via.',
+        en: 'On the road Sandor knocks out a hog farmer and means to kill him, but [[arya-stark|Arya]] begs for the man’s life and he relents. Arya tells him she knows his fear of fire and what his brother did to him. He taunts her with her father’s death, and she promises to kill him one day. At the Twins, posing as a farmer with salt pork for the feast, he is turned away at the gate. Arya slips off just as the Freys fall on the Stark men. When she tries to run into the castle, Sandor tells her it is too late, knocks her out and carries her away.',
+      },
+    ),
+    onScreen(
+      [30, 196],
+      { it: 'Sotto la bandiera dei Frey', en: 'Under a Frey banner' },
+      {
+        it: 'Sandor esce dal massacro a cavallo con [[arya-stark|Arya]] svenuta, portando una bandiera dei Frey perché nessuno lo fermi. Arya si risveglia mentre i Frey portano in parata il corpo di [[robb-stark|Robb Stark]], con la testa del suo meta-lupo cucita al posto della sua, e Sandor ne è sconvolto. Più tardi passano accanto a quattro soldati Frey attorno a un fuoco. Arya si avvicina a uno e lo pugnala al collo, e Sandor uccide gli altri tre. Le chiede dove abbia preso il coltello: era il suo. Le dice di avvertirlo, la prossima volta, e le chiede se era il primo. Il primo uomo, dice lei.',
+        en: 'Sandor rides out of the massacre with the unconscious [[arya-stark|Arya]], carrying a Frey banner so no one stops him. Arya wakes as the Freys parade [[robb-stark|Robb Stark]]’s body with his direwolf’s head sewn in place of his own, and Sandor is horrified. Later they pass four Frey soldiers at a fire. Arya walks up to one and stabs him in the neck, and Sandor kills the other three. He asks where she got the knife: it was his. He tells her to warn him next time, and asks if that was her first. Her first man, she says.',
+      },
+    ),
+    // Stage 3 (#1662), the books': Arya V (site chapter 173) to Arya XI
+    // (196), each at the episode where the show tells the same stretch.
+    inBooks(
+      [24, 173],
+      { it: 'Preso dal Cacciatore Pazzo', en: 'Caught by the Mad Huntsman' },
+      {
+        it: 'A Tempio di Pietra il [[mad-huntsman|Cacciatore Pazzo]] tiene gli uomini del Nord che cattura nelle gabbie per i corvi, a morire di fame, ed è partito a caccia dello Sterminatore di re fuggito. Nella notte un trambusto sveglia i fuorilegge che dormono nel bordello della città. Da una finestra [[arya-stark|Arya]] e [[gendry|Gendry]] vedono il Cacciatore tornare in città con un prigioniero in catene. Arya lo riconosce: è Sandor Clegane, il Mastino.',
+        en: 'At Stoney Sept the [[mad-huntsman|Mad Huntsman]] keeps the northmen he catches in crow cages, starving, and he has ridden out after the escaped Kingslayer. In the night a commotion wakes the outlaws sleeping at the town’s brothel. From a window [[arya-stark|Arya]] and [[gendry|Gendry]] watch the Huntsman ride back into the town with a prisoner in chains. Arya knows the captive: Sandor Clegane, the Hound.',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'Processo per combattimento', en: 'Trial by battle' },
+      {
+        it: 'Il [[mad-huntsman|Cacciatore Pazzo]] vorrebbe Sandor in una gabbia per i corvi, ma [[lem|Lem]], [[greenbeard|Barbaverde]] e [[anguy|Anguy]] lo costringono a portarlo da lord [[beric-dondarrion|Beric]] nella collina cava. Accusato dei crimini dei Lannister, Sandor sputa e li scarica su suo fratello e su altri. Quando [[arya-stark|Arya]] lo accusa di aver ucciso [[mycah|Mycah]], non lo nega. Beric lo condanna a un processo per combattimento e lo affronta di persona, con una spada in fiamme. Lo scudo di Sandor va in pezzi e il suo braccio sinistro prende fuoco, ma lui squarcia Beric dalla spalla allo sterno. Urlando per l’ustione, ammette davanti ad Arya di aver ucciso il ragazzo. Poi Beric ricompare vivo.',
+        en: 'The [[mad-huntsman|Mad Huntsman]] wants Sandor in a crow cage, but [[lem|Lem]], [[greenbeard|Greenbeard]] and [[anguy|Anguy]] make him bring the Hound to Lord [[beric-dondarrion|Beric]] in the hollow hill. Charged with the Lannisters’ crimes, Sandor spits and lays them at the feet of his brother and others. When [[arya-stark|Arya]] accuses him of killing [[mycah|Mycah]], he does not deny it. Beric sentences him to a trial by battle and faces him himself, with a burning sword. Sandor’s shield is destroyed and his left arm set alight, but he cuts Beric from shoulder to breastbone. Screaming from the burn, he admits to Arya that he killed the boy. Then Beric appears again, alive.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Senza il suo oro', en: 'Without his gold' },
+      {
+        it: 'Lord [[beric-dondarrion|Beric]] lascia andare Sandor, ma i fuorilegge gli prendono tutto l’oro. Più tardi Sandor torna al loro accampamento, sostiene di aver ucciso le sentinelle e rivuole il suo oro. [[lem|Lem]] vorrebbe ucciderlo e prendersi il suo cavallo, ma [[thoros-of-myr|Thoros]] gli dice di no e ordina a Sandor di andarsene. Capito di non poter fare nulla, Sandor se ne va. Le sentinelle, si scopre, stavano solo dormendo. Quando alcuni temono che li segua per ucciderli nel sonno, Beric risponde che Sandor Clegane li ucciderebbe tutti volentieri, ma non nel sonno.',
+        en: 'Lord [[beric-dondarrion|Beric]] lets Sandor go, but the outlaws take all his gold. Later Sandor comes back to their camp, claiming he has killed the sentries, and demands his gold. [[lem|Lem]] wants to kill him and take his horse, but [[thoros-of-myr|Thoros]] refuses him and orders Sandor away. Seeing he can do nothing, Sandor leaves. The sentries turn out to be only asleep. When some fear he will follow and murder them in their sleep, Beric answers that Sandor Clegane would gladly kill them all, but not in their sleep.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'La lupa in fuga', en: 'The runaway wolf' },
+      {
+        it: 'Lord [[beric-dondarrion|Beric]] fa sorvegliare i dintorni da [[anguy|Anguy]] e da altri nel caso torni Sandor, e i fuorilegge proseguono con la loro prigioniera. Una notte [[arya-stark|Arya]] scivola via dal loro accampamento mentre gli altri dormono: uomini che vogliono rivenderla alla sua famiglia per un riscatto non possono essere il suo branco. Corre nel bosco, e Sandor la cattura.',
+        en: 'Lord [[beric-dondarrion|Beric]] has [[anguy|Anguy]] and others keep watch for Sandor, and the outlaws ride on with their captive. One night [[arya-stark|Arya]] slips away from their camp while the others sleep: men who mean to ransom her to her family cannot be her pack. She races through the woods, and Sandor captures her.',
+      },
+    ),
+    inBooks(
+      [28, 191],
+      { it: 'Anche un cane si stanca', en: 'Even a dog gets tired' },
+      {
+        it: 'Sandor si sveglia mentre [[arya-stark|Arya]] cerca di ucciderlo con un sasso, e glielo toglie di mano. A Città di Lord Harroway, allagata, fa traghettare tutti e due oltre il Tridente con la promessa scritta di lord Beric invece delle monete. Quando Arya dice che il fratello di lui una volta l’aveva catturata, ride perché [[gregor-clegane|Gregor]] non ha mai saputo chi aveva preso, e giura di dirglielo prima di strappargli il cuore. Capisce che Arya e la sorella non vanno d’accordo. Forse è un mostro, dice, ma ha salvato [[sansa-stark|Sansa]] dalla folla. Porta Arya alle Torri Gemelle per chiederne il riscatto a [[robb-stark|Robb]], e forse per entrare al suo servizio: anche un cane si stanca di prendere calci.',
+        en: 'Sandor wakes as [[arya-stark|Arya]] tries to kill him with a rock, and takes it from her hands. At Lord Harroway’s Town, flooded, he gets them both ferried across the Trident with Lord Beric’s promise on paper instead of coin. When Arya says his brother once caught her, he laughs that [[gregor-clegane|Gregor]] never knew who he had, and swears to tell him before he cuts his heart out. He sees that Arya and her sister do not get along. Maybe he is a monster, he says, but he saved [[sansa-stark|Sansa]] from the mob. He is taking Arya to the Twins to ransom her to [[robb-stark|Robb]], and perhaps to join his service: even a dog gets tired of being kicked.',
+      },
+    ),
+    inBooks(
+      [29, 194],
+      { it: 'Il carro rubato', en: 'The stolen wagon' },
+      {
+        it: 'Per arrivare alle Torri Gemelle Sandor ruba a un contadino il carro e i barili, e lui e [[arya-stark|Arya]] si fingono contadini che portano carne di maiale al banchetto di nozze. Convince un gruppo di esploratori dei Frey, guidati da ser Donnel Haigh, a lasciarli passare. Degli uomini del Nord al servizio dei Bolton non li fanno entrare nei castelli e li mandano invece a cercare un certo Sedgekins. Nell’accampamento i soldati brindano al Giovane Lupo e alla regina Jeyne. Arya vorrebbe fermarsi tra gli uomini del Nord, ma Sandor rifiuta: di Sedgekins non gli importa, gli interessa solo il fratello di lei.',
+        en: 'To reach the Twins, Sandor robs a farmer of his wagon and casks, and he and [[arya-stark|Arya]] pose as farmers bringing pork to the wedding feast. He talks a party of Frey outriders, led by Ser Donnel Haigh, into letting them pass. Northmen sworn to the Boltons will not let them into the castles, and send them to find a man called Sedgekins instead. In the camp the soldiers drink to the Young Wolf and Queen Jeyne. Arya wants to stop among the northmen, but Sandor refuses: he has no interest in Sedgekins, only in her brother.',
+      },
+    ),
+    inBooks(
+      [29, 196],
+      { it: 'Già morti', en: 'Already dead' },
+      {
+        it: 'Sandor e [[arya-stark|Arya]] stanno ancora cercando di raggiungere il castello quando dal cancello escono dei cavalieri che si scagliano sui padiglioni dove l’esercito degli Stark festeggia le nozze. I padiglioni crollano e bruciano. Degli uomini dei Frey vedono loro due, e devono difendersi. Arya vuole andare da sua madre e da suo fratello nel castello, ma Sandor le dice che sono già morti.',
+        en: 'Sandor and [[arya-stark|Arya]] are still trying to reach the castle when riders pour out of its gate and fall on the pavilions where the Stark host is celebrating the wedding. The pavilions collapse and burn. Frey men spot the two of them, and they have to defend themselves. Arya wants to go to her mother and brother in the castle, but Sandor tells her they are already dead.',
+      },
+    ),
   ],
   'janos-slynt': [
     inBoth(
@@ -4876,6 +5456,91 @@ export const season1Chronicles = {
       {
         it: "Quando [[tywin-lannister|Tywin]] parte e lascia Harrenhal a ser [[gregor-clegane|Gregor Clegane]], [[arya-stark|Arya]] organizza la fuga con [[jaqen-hghar|Jaqen H'ghar]]. A mezzanotte Gendry, Arya e [[hot-pie|Frittella]] si avviano verso il cancello sorvegliato. Solo passando si accorgono che le guardie sono morte, tenute in piedi dalle lance ai loro posti, e i tre escono dal castello.",
         en: "When [[tywin-lannister|Tywin]] marches out and leaves Harrenhal to Ser [[gregor-clegane|Gregor Clegane]], [[arya-stark|Arya]] arranges their escape with [[jaqen-hghar|Jaqen H'ghar]]. At midnight Gendry, Arya and [[hot-pie|Hot Pie]] walk towards the guarded gate. Only as they pass do they see that the guards are dead, held up on spears at their posts, and the three walk out of the castle.",
+      },
+    ),
+    // Stage 3 (#1662), the show's. Episode 22 sits at Arya V (site chapter
+    // 173) and 25 at Arya VII (183), the chapters they adapt; the
+    // Dragonstone stories share the pair of his show-only steps, 196.
+    onScreen(
+      [22, 173],
+      { it: 'Il doppio del prezzo', en: 'Double the price' },
+      {
+        it: 'In viaggio verso nord da Harrenhal, Gendry rimprovera ad [[arya-stark|Arya]] di aver sprecato i propri nomi per delle guardie, quando poteva far uccidere [[joffrey-baratheon|Joffrey]] o [[tywin-lannister|Tywin]] e mettere fine alla guerra. La Fratellanza senza vessilli li trova, e [[thoros-of-myr|Thoros di Myr]] li porta in una locanda. Gendry racconta di aver lavorato come fabbro per [[tobho-mott|Tobho Mott]] ad Approdo del Re. Thoros conosce Mott: si faceva pagare il doppio degli altri fabbri. Perché il suo lavoro valeva il doppio, risponde Gendry. Poi i fuorilegge portano dentro [[sandor-clegane|il Mastino]], che riconosce Arya e dice a tutti chi è.',
+        en: 'On the road north from Harrenhal, Gendry tells [[arya-stark|Arya]] she wasted her names on guards when she could have had [[joffrey-baratheon|Joffrey]] or [[tywin-lannister|Tywin]] killed and ended the war. The Brotherhood Without Banners finds them, and [[thoros-of-myr|Thoros of Myr]] takes them to an inn. Gendry says he was a smith for [[tobho-mott|Tobho Mott]] in King’s Landing. Thoros knows the man: he charged double what other smiths did. Because his work was twice as good, Gendry answers. Then the outlaws bring in [[sandor-clegane|the Hound]], who recognizes Arya and tells everyone who she is.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Una famiglia', en: 'A family' },
+      {
+        it: 'Dopo il processo per combattimento Gendry ripara l’armatura di [[beric-dondarrion|Beric]]. [[arya-stark|Arya]] gli chiede perché, visto che stanno per partire, e lui le dice che resta a lavorare come fabbro per la Fratellanza. Ha servito altri uomini per tutta la vita senza averne niente: [[tobho-mott|Tobho Mott]] lo ha venduto ai Guardiani della notte, e a Harrenhal era un prigioniero. La Fratellanza ha scelto il suo capo, e per lui è come una famiglia, una cosa che non ha mai avuto. Arya dice che potrebbe essere lei la sua famiglia. Se andasse con lei, risponde Gendry, lei sarebbe la sua signora.',
+        en: 'After the trial by combat Gendry is repairing [[beric-dondarrion|Beric]]’s armour. [[arya-stark|Arya]] asks why, since they are leaving, and he tells her he is staying to work as the Brotherhood’s smith. He has served other men all his life with nothing to show for it: [[tobho-mott|Tobho Mott]] sold him to the Night’s Watch, and at Harrenhal he was a prisoner. The Brotherhood chose its own leader, and to him it is like a family, something he has never had. Arya says she could be his family. If he went with her, Gendry answers, she would be “m’lady”.',
+      },
+    ),
+    onScreen(
+      [26, 196],
+      { it: 'Venduto per l’oro', en: 'Sold for gold' },
+      {
+        it: 'Gendry si sta esercitando con l’arco insieme alla Fratellanza quando arriva [[melisandre|Melisandre]] con alcuni soldati di [[stannis-baratheon|Stannis]]. Dice che i fuorilegge hanno qualcuno di cui il Signore della Luce ha bisogno. Con sgomento di Gendry, lo consegnano a lei in cambio di due sacchi d’oro. Gli avevano detto che era una fratellanza, protesta lui, e che poteva essere uno di loro. Melisandre risponde che lui è più di quanto loro saranno mai: sono soldati semplici, e lui farà salire e cadere dei re. I suoi uomini lo portano via.',
+        en: 'Gendry is at archery practice with the Brotherhood when [[melisandre|Melisandre]] arrives with some of [[stannis-baratheon|Stannis]]’s soldiers. She says the outlaws have someone the Lord of Light needs. To Gendry’s shock, they hand him over to her for two bags of gold. They told him this was a brotherhood, he protests, and that he could be one of them. Melisandre answers that he is more than they will ever be: they are foot soldiers, and he will make kings rise and fall. Her men take him away.',
+      },
+    ),
+    onScreen(
+      [27, 196],
+      { it: 'Il sangue del re', en: 'A king’s blood' },
+      {
+        it: 'Su una nave che attraversa la Baia delle Acque Nere, [[melisandre|Melisandre]] interroga Gendry e si stupisce che non sappia chi era suo padre. Lui dice di essere solo un bastardo. Mentre passano davanti alla Fortezza Rossa, lei glielo rivela: è il figlio bastardo di [[robert-baratheon|Robert Baratheon]], il defunto re. Per questo le cappe dorate lo cercavano. C’è potere nel sangue di un re, e lei lo sta portando dal fratello di Robert, [[stannis-baratheon|Stannis]], a Roccia del Drago.',
+        en: 'On a ship crossing Blackwater Bay, [[melisandre|Melisandre]] questions Gendry and is surprised that he does not know who his father was. He is just a bastard, he says. As they pass the Red Keep, she tells him: he is the bastard son of [[robert-baratheon|Robert Baratheon]], the late king. That is why the gold cloaks wanted him. There is power in a king’s blood, and she is taking him to Robert’s brother, [[stannis-baratheon|Stannis]], on Dragonstone.',
+      },
+    ),
+    onScreen(
+      [28, 196],
+      { it: 'Le sanguisughe', en: 'The leeches' },
+      {
+        it: 'A Roccia del Drago [[stannis-baratheon|Stannis]] squadra Gendry: è chiaramente il figlio di Robert. [[melisandre|Melisandre]] lo fa nutrire, lavare e vestire, solo perché si senta al sicuro fino al sacrificio. In una stanza sontuosa lo seduce, poi lo lega al letto e gli mette addosso delle sanguisughe. Stannis e [[davos-seaworth|Davos]] entrano per assistere a una prova del potere del sangue di un re. Melisandre stacca le sanguisughe, e Stannis le getta nel fuoco pronunciando i nomi di tre usurpatori: [[robb-stark|Robb Stark]], [[balon-greyjoy|Balon Greyjoy]] e [[joffrey-baratheon|Joffrey Baratheon]].',
+        en: 'On Dragonstone [[stannis-baratheon|Stannis]] looks Gendry over: he is clearly Robert’s son. [[melisandre|Melisandre]] has him fed, bathed and dressed, only so that he feels safe until he is sacrificed. In a lavish chamber she seduces him, then ties him to the bed and puts leeches on his body. Stannis and [[davos-seaworth|Davos]] come in to see a demonstration of the power in a king’s blood. Melisandre takes the leeches off, and Stannis throws them into the fire, naming three usurpers: [[robb-stark|Robb Stark]], [[balon-greyjoy|Balon Greyjoy]] and [[joffrey-baratheon|Joffrey Baratheon]].',
+      },
+    ),
+    onScreen(
+      [30, 196],
+      { it: 'Una barca a remi', en: 'A rowing boat' },
+      {
+        it: 'Dopo le sanguisughe Gendry è chiuso in una cella sotto il castello. Quando arriva la notizia della morte di [[robb-stark|Robb Stark]], [[stannis-baratheon|Stannis]] decide che Gendry va sacrificato. [[davos-seaworth|Davos]] va a trovarlo, e i due parlano di com’è crescere poveri a Fondo delle Pulci. Davos gli chiede perché si è fidato di [[melisandre|Melisandre]], e Gendry ammette di non essere mai stato con una bella donna nuda. Davos lo libera e lo mette su una barca a remi diretta ad Approdo del Re, il posto migliore per nascondersi, proprio sotto il naso dei Lannister. Gendry non sa nuotare e non è mai salito su una barca a remi. Davos gli dà delle provviste e gli dice di andare sempre verso ovest.',
+        en: 'After the leeches Gendry is held in a cell beneath the castle. When word comes that [[robb-stark|Robb Stark]] is dead, [[stannis-baratheon|Stannis]] decides Gendry must be sacrificed. [[davos-seaworth|Davos]] comes to see him, and the two talk of growing up poor in Flea Bottom. Asked why he trusted [[melisandre|Melisandre]], Gendry admits he had never been with a beautiful naked woman. Davos sets him free and puts him in a rowing boat for King’s Landing, the best place to hide, right under the Lannisters’ noses. Gendry cannot swim and has never been in a rowing boat. Davos gives him supplies and tells him to keep heading west.',
+      },
+    ),
+    // Stage 3 (#1662), the books', at the episode where the show tells the
+    // same stretch of the road.
+    inBooks(
+      [22, 157],
+      { it: 'Nella stalla', en: 'In the stable' },
+      {
+        it: 'Gendry cavalca verso nord da Harrenhal con [[arya-stark|Arya]] e [[hot-pie|Frittella]]; ragazzo di città, fatica a stare in sella, e sa chi è davvero Arya. Vicino al Tridente, quando tre fuorilegge trovano Arya, lui e Frittella escono allo scoperto per starle accanto. Come Arya, Gendry dà ai fuorilegge un nome falso. Alla locanda resta nella stalla a sorvegliare i cavalli, anche se i fuorilegge gli dicono che sono al sicuro. Poi corre dentro ad avvertire che una dozzina di soldati scende per la strada del fiume.',
+        en: 'Gendry rides north from Harrenhal with [[arya-stark|Arya]] and [[hot-pie|Hot Pie]]; a city boy, he struggles on a horse, and he knows who Arya really is. By the Trident, when three outlaws find Arya, he and Hot Pie come out to stand with her. Like Arya, Gendry gives the outlaws a false name. At the inn he stays in the stable to watch their horses, though the outlaws tell him they are safe. Then he runs in to warn that a dozen soldiers are coming down the river road.',
+      },
+    ),
+    inBooks(
+      [23, 166],
+      { it: 'La spada di Thoros', en: 'Thoros’s sword' },
+      {
+        it: 'Gendry prosegue con [[arya-stark|Arya]] e i fuorilegge, che vogliono chiedere un riscatto per lei, fino a Sala delle Ghiande e oltre. Nella forgia del castello l’ex apprendista spiega ad Arya che [[thoros-of-myr|Thoros di Myr]] era un ciarlatano: la sua famosa spada fiammeggiante era una spada qualunque accesa con l’altofuoco. Una zuffa per gioco tra loro due finisce con Arya che strappa il vestito regalatole da lady Smallwood. Tornati dalla forgia, sentono [[tom-of-sevenstreams|Tom di Settecorrenti]] cantare una canzone d’amore.',
+        en: 'Gendry rides on with [[arya-stark|Arya]] and the outlaws, who mean to ransom her, to Acorn Hall. In the castle forge the former apprentice explains to Arya that [[thoros-of-myr|Thoros of Myr]] was a charlatan: his famous flaming sword was an ordinary sword set alight with wildfire. A playful fight between the two of them ends with Arya tearing the dress Lady Smallwood gave her. Back from the forge, they hear [[tom-of-sevenstreams|Tom of Sevenstreams]] sing a love song.',
+      },
+    ),
+    inBooks(
+      [24, 173],
+      { it: 'Una figlia del re', en: 'A daughter of the king' },
+      {
+        it: 'A Tempio di Pietra i fuorilegge passano la notte in un bordello. Lì Bella, che dice di essere una figlia del defunto re Robert, si offre a Gendry, e lui la rifiuta. Quando un vecchio fa delle avances ad [[arya-stark|Arya]], Gendry lo manda via. Nella notte un trambusto li sveglia, e da una finestra Gendry e Arya vedono il [[mad-huntsman|Cacciatore Pazzo]] portare in città un prigioniero in catene.',
+        en: 'At Stoney Sept the outlaws spend the night at a brothel. There Bella, who claims to be a daughter of the late King Robert, offers herself to Gendry, and he turns her down. When an old man makes an advance at [[arya-stark|Arya]], Gendry warns him away. In the night a commotion wakes them, and from a window Gendry and Arya watch the [[mad-huntsman|Mad Huntsman]] bring a prisoner into the town in chains.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Ser Gendry', en: 'Ser Gendry' },
+      {
+        it: 'Dopo la battaglia al monastero in fiamme, dove i fuorilegge impiccano i Bravi Camerati che hanno catturato, Gendry chiede di unirsi alla fratellanza come fabbro. Lord [[beric-dondarrion|Beric]] lo accoglie, e lo nomina anche cavaliere. [[jack-be-lucky|Jack Fortunello]] approva. Poco dopo [[sandor-clegane|Sandor Clegane]] torna all’accampamento a reclamare il suo oro, e [[thoros-of-myr|Thoros]] lo manda via.',
+        en: 'After the battle at the burning septry, where the outlaws hang the Brave Companions they catch, Gendry asks to join the brotherhood as its smith. Lord [[beric-dondarrion|Beric]] takes him in, and knights him too. [[jack-be-lucky|Jack-Be-Lucky]] approves. Soon after, [[sandor-clegane|Sandor Clegane]] comes back to the camp to demand his gold, and [[thoros-of-myr|Thoros]] sends him away.',
       },
     ),
   ],
@@ -5311,6 +5976,14 @@ export const season1Chronicles = {
         en: 'When war breaks out with the Lannisters, Lord Jason Mallister fights with the army of [[robb-stark|Robb Stark]]. In the battle in the Whispering Wood, where Robb defeats the army of [[jaime-lannister|Jaime Lannister]] and takes him prisoner, Lord Jason captures Lord Gawen Westerling, one of the Lannisters’ bannermen.',
       },
     ),
+    inBooks(
+      [27, 189],
+      { it: 'Notizie da Pyke', en: 'News from Pyke' },
+      {
+        it: 'Lord Jason Mallister è uno dei sette uomini che spingono nel fiume la barca funebre di [[hoster-tully|lord Hoster]] a Delta delle Acque. Più tardi raggiunge la marcia di [[robb-stark|Robb]] verso le Torri Gemelle, portando con sé il capitano di una nave con una notizia: [[balon-greyjoy|Balon Greyjoy]] è stato gettato dal vento giù da un ponte di Pyke ed è morto, e suo fratello Euron è tornato a prendersi il seggio di Balon. Robb manda due navi di Jason nell’Incollatura con [[maege-mormont|Maege Mormont]] e [[galbart-glover|Galbart Glover]], e intende lasciare [[catelyn-stark|Catelyn]] a Seagard sotto la protezione di Jason.',
+        en: 'Lord Jason Mallister is one of the seven who push the funeral boat of [[hoster-tully|Lord Hoster]] into the river at Riverrun. Later he joins [[robb-stark|Robb]]’s march to the Twins, bringing the captain of a ship with news: [[balon-greyjoy|Balon Greyjoy]] was blown off a bridge at Pyke and fell to his death, and his brother Euron has come back to claim Balon’s seat. Robb sends two of Jason’s longships into the Neck with [[maege-mormont|Maege Mormont]] and [[galbart-glover|Galbart Glover]], and means to leave [[catelyn-stark|Catelyn]] at Seagard under Jason’s protection.',
+      },
+    ),
   ],
   'willis-wode': [
     inBoth(
@@ -5437,6 +6110,73 @@ export const season1Chronicles = {
         en: 'Villages in the riverlands are raided and burned, and the survivors come to King’s Landing to ask for the king’s justice. [[eddard-stark|Eddard Stark]], who sits the Iron Throne in the king’s absence, holds Ser [[gregor-clegane|Gregor Clegane]] responsible and strips him of his knighthood and his lands. He then gives Lord Beric the command of a company of men and sends him into the riverlands to bring Gregor to justice.',
       },
     ),
+    // Stage 3 (#1662). The show's stories sit at the Arya chapter each
+    // episode adapts; the books' at the episode where the show tells the
+    // same stretch, Harwin's tale at his role step's pair, 24 / 161.
+    onScreen(
+      [24, 178],
+      { it: 'Il capo della Fratellanza', en: 'The Brotherhood’s leader' },
+      {
+        it: 'La banda di [[thoros-of-myr|Thoros]] porta [[sandor-clegane|il Mastino]] nella grotta dove Beric Dondarrion guida la Fratellanza senza vessilli. [[eddard-stark|Eddard Stark]] aveva mandato Beric a consegnare alla giustizia [[gregor-clegane|Gregor Clegane]], e Beric segue ancora quella missione, difendendo la gente comune delle Terre dei Fiumi da entrambe le parti in guerra. Quando il Mastino dice che Eddard e Robert sono morti, Beric risponde che ora i fantasmi sono loro, la Fratellanza. Si è convertito al Signore della Luce. Dopo che [[arya-stark|Arya]] ha accusato il Mastino di omicidio, Beric gli concede un processo per combattimento e sceglie di essere lui il suo avversario.',
+        en: '[[thoros-of-myr|Thoros]]’s band brings [[sandor-clegane|the Hound]] to the cave where Beric Dondarrion leads the Brotherhood Without Banners. [[eddard-stark|Eddard Stark]] once sent Beric to bring [[gregor-clegane|Gregor Clegane]] to justice, and Beric still follows that mission, defending the smallfolk of the riverlands from both sides of the war. When the Hound says Eddard and Robert are dead, Beric answers that now the Brotherhood are the ghosts. He has turned to the Lord of Light. After [[arya-stark|Arya]] accuses the Hound of murder, Beric grants him a trial by combat and names himself his opponent.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Sei morti', en: 'Six deaths' },
+      {
+        it: 'Beric invoca il Signore della Luce, e il suo sangue accende la spada. [[sandor-clegane|Il Mastino]] ha paura del fuoco, ma vince la sua forza: un solo colpo spezza la spada in fiamme e affonda nella spalla di Beric, che cade morto. [[thoros-of-myr|Thoros]] prega su di lui, e Beric torna in vita. Lascia andare il Mastino, con una promessa di pagamento a fine guerra al posto dell’oro che gli è stato preso. Quella notte mostra le cicatrici ad [[arya-stark|Arya]]: una lancia, una freccia, un’impiccagione e un pugnale nell’occhio. È morto sei volte, e ogni volta perde un pezzo di chi era. Non augurerebbe la sua vita al padre di lei.',
+        en: 'Beric calls on the Lord of Light, and his blood sets his sword alight. [[sandor-clegane|The Hound]] fears fire, but his strength wins: one blow cuts through the burning sword and deep into Beric’s shoulder, and Beric falls dead. [[thoros-of-myr|Thoros]] prays over him, and Beric comes back to life. He lets the Hound go, with a promise of payment after the war in place of the gold taken from him. That night he shows [[arya-stark|Arya]] his scars: a lance, an arrow, a hanging and a dagger in the eye. He has died six times, and each time he loses more of who he was. He would not wish his life on her father.',
+      },
+    ),
+    onScreen(
+      [26, 187],
+      { it: 'Un prezzo per Gendry', en: 'A price for Gendry' },
+      {
+        it: '[[melisandre|Melisandre]] raggiunge la Fratellanza e resta sconvolta nello scoprire che [[thoros-of-myr|Thoros]] ha riportato Beric dalla morte sei volte. Lo esamina, chiaramente sbalordita. Al Signore della Luce, dice, serve qualcuno che la Fratellanza ha con sé. Contro la volontà di [[arya-stark|Arya]], Beric vende [[gendry|Gendry]] a Melisandre in cambio di due pesanti sacchi d’oro, e gli uomini della sacerdotessa rossa lo portano via.',
+        en: '[[melisandre|Melisandre]] comes to the Brotherhood and is shocked to learn that [[thoros-of-myr|Thoros]] has brought Beric back from death six times. She examines him, clearly astonished. The Lord of Light, she says, needs someone the Brotherhood has. Against [[arya-stark|Arya]]’s wishes, Beric sells [[gendry|Gendry]] to Melisandre for two heavy sacks of gold, and the red priestess’s men take him away.',
+      },
+    ),
+    onScreen(
+      [27, 187],
+      { it: 'Il riscatto rimandato', en: 'The ransom put off' },
+      {
+        it: '[[arya-stark|Arya]] è furiosa con la Fratellanza per aver venduto [[gendry|Gendry]], e Beric le dice che era la volontà del Signore della Luce, l’unico vero dio. Arya risponde che l’unico dio in cui crede è la Morte. Poi Beric decide di rimandare il viaggio verso Delta delle Acque, perché la Fratellanza possa attaccare un gruppo di soldati Lannister. Per Arya è la goccia che fa traboccare il vaso. Scappa, e la Fratellanza non riesce a riprenderla.',
+        en: '[[arya-stark|Arya]] is angry with the Brotherhood for selling [[gendry|Gendry]], and Beric tells her it was the will of the Lord of Light, the one true god. Arya answers that the only god she believes in is Death. Then Beric decides to put off taking her to Riverrun, so that the Brotherhood can attack a group of Lannister soldiers. For Arya it is the last straw. She runs away, and the Brotherhood fails to bring her back.',
+      },
+    ),
+    inBooks(
+      [24, 161],
+      { it: 'Il racconto di Harwin', en: 'Harwin’s tale' },
+      {
+        it: '[[harwin|Harwin]] racconta ad [[arya-stark|Arya]] che cosa è successo a lord Beric. Mandato dal padre di lei con centoventi uomini contro [[gregor-clegane|Gregor Clegane]], Beric è finito in una trappola a Mummer’s Ford, e quasi tutti i suoi uomini sono morti. Trafitto da una lancia, sarebbe dovuto morire, ma [[thoros-of-myr|Thoros di Myr]] lo ha salvato. Quando [[tywin-lannister|Tywin Lannister]] è diventato Primo Cavaliere, i superstiti di Beric sono diventati fuorilegge, ma hanno continuato a combattere in nome del defunto re Robert, assalendo i foraggiatori e le salmerie di Tywin. La gente comune è accorsa a unirsi a loro. Ora Harwin serve questa fratellanza, fedele a Beric.',
+        en: '[[harwin|Harwin]] tells [[arya-stark|Arya]] what became of Lord Beric. Sent by her father with a hundred and twenty men against [[gregor-clegane|Gregor Clegane]], Beric rode into a trap at the Mummer’s Ford, and most of his men are dead. Run through with a lance, he should have died, but [[thoros-of-myr|Thoros of Myr]] saved him. After [[tywin-lannister|Tywin Lannister]] became Hand, Beric’s survivors became outlaws, but kept fighting in the late King Robert’s name, harrying Tywin’s foragers and baggage trains. Commoners flocked to them. Harwin now serves this brotherhood, loyal to Beric.',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'La spada che brucia', en: 'The burning sword' },
+      {
+        it: 'Lord Beric è nella collina cava quando i fuorilegge gli portano davanti [[sandor-clegane|Sandor Clegane]]. Un tempo bello, ora è magrissimo, senza un occhio, con una parte del cranio sfondata, il segno di un cappio sul collo e una terribile ferita nel petto. Chiede le accuse, e condanna il Mastino a un processo per combattimento contro sé stesso. Dopo che [[thoros-of-myr|Thoros]] ha pregato il Signore della Luce, Beric si taglia il palmo con la spada e la lama prende fuoco. Il Mastino lo squarcia dalla spalla allo sterno. Poco dopo Beric ricompare vivo, appoggiato a Thoros, e dice a Sandor che è andato all’inferno.',
+        en: 'Lord Beric is in the hollow hill when the outlaws bring [[sandor-clegane|Sandor Clegane]] before him. Once handsome, he is now stick thin, missing an eye, with part of his skull crushed in, a noose scar around his neck and a terrible wound through his chest. He asks for charges, and sentences the Hound to a trial by battle against himself. After [[thoros-of-myr|Thoros]] prays to the Lord of Light, Beric cuts his palm with his sword and the blade takes fire. The Hound cuts him from shoulder to breastbone. Moments later Beric appears alive, leaning on Thoros, and tells Sandor he has gone to hell.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Sei ritorni', en: 'Six returns' },
+      {
+        it: 'Con le spade in fiamme, Beric e [[thoros-of-myr|Thoros]] sembrano essere ovunque nella battaglia al monastero in fiamme, e dopo la fratellanza impicca i Bravi Camerati catturati. Beric lascia andare [[sandor-clegane|Sandor Clegane]] dopo avergli preso l’oro. Nella birreria del monastero chiede a Thoros quante volte lo ha riportato indietro: sei, dice Thoros, per volere del Signore della Luce. Beric fatica a ricordare il suo passato, e non saprebbe nemmeno ritrovare la sua casa. Nomina cavaliere [[gendry|Gendry]]. Quando Sandor torna per il suo oro e viene mandato via, Beric dice che il Mastino li ucciderebbe tutti volentieri, ma non nel sonno.',
+        en: 'Flaming swords in hand, Beric and [[thoros-of-myr|Thoros]] seem to be everywhere at once in the battle at the burning septry, and afterwards the brotherhood hangs the Brave Companions it has caught. Beric lets [[sandor-clegane|Sandor Clegane]] go after taking his gold. In the septry’s brewhouse he asks Thoros how many times he has brought him back: six, says Thoros, by the will of the Lord of Light. Beric has trouble remembering his past, and could not even find his own home. He knights [[gendry|Gendry]]. When Sandor comes back for his gold and is sent away, Beric says the Hound would gladly kill them all, but not in their sleep.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'Il fuoco consuma', en: 'Fire consumes' },
+      {
+        it: 'Lungo la strada [[gendry|Gendry]] dice che il suo vecchio maestro considerava [[thoros-of-myr|Thoros]] un falso prete, e Thoros gli dà ragione. Beric zittisce Thoros: il fuoco consuma, e quando ha finito non resta niente. A Cuore Alto il [[ghost-of-high-heart|Fantasma di Cuore Alto]] chiama Beric signore dei cadaveri, perché ha addosso il fetore fresco della tomba. Beric le dice che stanno portando [[arya-stark|Arya]] a Delta delle Acque, e lei gli dice di cercare invece la madre della ragazza alle Torri Gemelle. Quando Thoros vede nelle fiamme che Delta delle Acque sarà presto attaccata, Beric teme per il castello.',
+        en: 'On the road [[gendry|Gendry]] says that his old master thought [[thoros-of-myr|Thoros]] a false priest, and Thoros agrees. Beric silences Thoros: fire consumes, and when it is done there is nothing left. At High Heart the [[ghost-of-high-heart|Ghost of High Heart]] calls Beric the Lord of Corpses, for the stink of the grave is fresh on him. Beric tells her that [[arya-stark|Arya]] is being taken to Riverrun, and she tells him to seek the girl’s mother at the Twins instead. When Thoros sees in his flames that Riverrun will soon come under attack, Beric fears for the castle.',
+      },
+    ),
   ],
   'thoros-of-myr': [
     inBooks(
@@ -5455,6 +6195,67 @@ export const season1Chronicles = {
         en: 'When Ser [[gregor-clegane|Gregor Clegane]] is accused of raiding the riverlands, [[eddard-stark|Eddard Stark]] sends Lord [[beric-dondarrion|Beric Dondarrion]] with a company of men to bring him to the king’s justice. Eddard also orders Thoros, who won the melee at the Hand’s tourney, to ride with them. So the red priest leaves King’s Landing in Lord Beric’s company.',
       },
     ),
+    // Stage 3 (#1662), at the Arya chapter each episode adapts and, for the
+    // books, the episode where the show tells the same stretch.
+    onScreen(
+      [22, 173],
+      { it: 'Il prete che canta', en: 'The singing priest' },
+      {
+        it: 'Thoros di Myr guida una banda della Fratellanza senza vessilli, e canta mentre attraversa il bosco. La banda incontra [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]], e Thoros, cordiale, li porta in una locanda e dà loro da mangiare. Conosce [[tobho-mott|Tobho Mott]], il vecchio maestro di Gendry, come un fabbro che si faceva pagare il doppio. Quando Arya prova a incrociare la spada con lui, la disarma subito. Quando i suoi uomini portano dentro [[sandor-clegane|il Mastino]] prigioniero, Thoros scambia insulti con lui, e il Mastino rivela che la ragazza è Arya Stark.',
+        en: 'Thoros of Myr leads a band of the Brotherhood Without Banners, singing as it comes through the forest. It runs into [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]], and Thoros, friendly, takes them to an inn and feeds them. He knows [[tobho-mott|Tobho Mott]], Gendry’s old master, as a smith who charged double. When Arya tries to fence with him, he disarms her at once. When his men bring in [[sandor-clegane|the Hound]] as a captive, Thoros trades insults with him, and the Hound reveals that the girl is Arya Stark.',
+      },
+    ),
+    onScreen(
+      [23, 161],
+      { it: 'Non siete prigionieri', en: 'Not prisoners' },
+      {
+        it: 'Prima di lasciare la locanda Thoros indossa una corazza d’acciaio che [[gendry|Gendry]] gli ha riparato. [[arya-stark|Arya]] chiede perché Gendry li aiuti, e Thoros le dice che non sono prigionieri: le Terre dei Fiumi in guerra non sono un posto per la figlia di Ned Stark. Ha fatto un accordo con la locanda: [[hot-pie|Frittella]], che resta lì a fare il pane, ripagherà con il suo lavoro i pasti della Fratellanza. I fuorilegge caricano [[sandor-clegane|il Mastino]] su un carro per prigionieri e ripartono.',
+        en: 'Before leaving the inn, Thoros puts on a steel breastplate [[gendry|Gendry]] has fixed for him. [[arya-stark|Arya]] asks why Gendry is helping them, and Thoros tells her they are not prisoners: the war-torn riverlands are simply no place for Ned Stark’s daughter. He has made a deal with the inn: [[hot-pie|Hot Pie]], who stays behind to bake, will pay with his work for the meals the Brotherhood had there. The outlaws load [[sandor-clegane|the Hound]] into a prisoner cart and ride on.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Un ubriacone fortunato', en: 'A lucky drunk' },
+      {
+        it: 'Prima del processo per combattimento Thoros prega il Signore della Luce di giudicare [[sandor-clegane|il Mastino]]. Quando il Mastino uccide [[beric-dondarrion|Beric]], Thoros corre da lui e prega, e Beric torna in vita. Quella notte Thoros ammette con [[arya-stark|Arya]] che vogliono chiedere un riscatto per lei: Beric la restituirebbe gratis, in memoria del padre di lei, ma a loro serve l’oro. Non è lui a riportare in vita Beric, dice, ma il Signore della Luce; lui è solo un ubriacone fortunato che recita le preghiere. Quando Arya gli chiede di un uomo senza testa, Thoros non crede che funzioni così.',
+        en: 'Before the trial by combat Thoros prays to the Lord of Light to judge [[sandor-clegane|the Hound]]. When the Hound kills [[beric-dondarrion|Beric]], Thoros rushes to his side and prays, and Beric comes back to life. That night Thoros admits to [[arya-stark|Arya]] that they mean to ransom her: Beric would return her for free, for her father’s sake, but they need the gold. It is not he who brings Beric back, he says, but the Lord of Light; he is just a lucky drunk who says the prayers. When Arya asks about a man without a head, Thoros does not think it works that way.',
+      },
+    ),
+    onScreen(
+      [26, 187],
+      {
+        it: 'Faccia a faccia con Melisandre',
+        en: 'Face to face with Melisandre',
+      },
+      {
+        it: '[[melisandre|Melisandre]] trova la Fratellanza e parla a Thoros in alto valyriano, chiedendogli che fine abbia fatto la sua missione di convertire re Robert. È fallita, ammette lui. Lei è sconvolta che abbia riportato in vita [[beric-dondarrion|Beric]] sei volte: non dovrebbe avere un simile potere. Lui non ha nessun potere, risponde; chiede dei favori, e il Signore della Luce li concede. Aveva perso la fede, finché [[gregor-clegane|Gregor Clegane]] non ha ucciso Beric e le preghiere di Thoros lo hanno riportato indietro. Melisandre prende [[gendry|Gendry]] e paga la Fratellanza in oro.',
+        en: '[[melisandre|Melisandre]] finds the Brotherhood and speaks to Thoros in High Valyrian, demanding to know what became of his mission to convert King Robert. He failed, he admits. She is shocked that he has brought [[beric-dondarrion|Beric]] back six times: he should not have that power. He has no power, he answers; he asks favours, and the Lord of Light grants them. He had lost his faith, until [[gregor-clegane|Gregor Clegane]] killed Beric and Thoros’s prayers brought Beric back. Melisandre takes [[gendry|Gendry]], paying the Brotherhood in gold.',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'Non più il prete falso', en: 'No longer the false priest' },
+      {
+        it: 'Nella collina cava Thoros è un uomo cambiato, non più il prete grasso con la spada fiammeggiante finta che [[arya-stark|Arya]] ricorda. Il Signore della Luce si è risvegliato nella sua anima, dice, e poteri a lungo addormentati si stanno risvegliando. [[sandor-clegane|Sandor Clegane]] gli viene portato davanti legato, per essere giudicato da lord [[beric-dondarrion|Beric]]. Prima del combattimento tra Beric e il Mastino, Thoros recita una preghiera al Signore della Luce. Quando il Mastino abbatte Beric, Thoros si fa aiutare con il corpo dallo scudiero di Beric, e con un bacio riporta in vita Beric.',
+        en: 'In the hollow hill Thoros is a changed man, no longer the fat priest with a false flaming sword whom [[arya-stark|Arya]] remembers. The Lord of Light has woken in his soul, he says, and powers long asleep are waking. [[sandor-clegane|Sandor Clegane]] is brought bound before him, to be judged by Lord [[beric-dondarrion|Beric]]. Before Beric and the Hound fight, Thoros says a prayer to the Lord of Light. When the Hound cuts Beric down, Thoros has Beric’s squire help him with the body, and with a kiss he brings Beric back to life.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Riportato sei volte', en: 'Brought back six times' },
+      {
+        it: 'Thoros combatte accanto a [[beric-dondarrion|Beric]] con la spada in fiamme nella battaglia al monastero in fiamme. Quella notte Beric gli chiede quante volte lo ha riportato indietro. Thoros dice che è il Signore della Luce ad aver restituito la vita a Beric, sei volte, e la settima potrebbe essere la fine per tutti e due. Crede che il dio rosso non abbia ancora finito con Beric. Quando [[sandor-clegane|Sandor Clegane]] torna a reclamare il suo oro, Thoros rifiuta di restituirlo e gli ordina di andarsene.',
+        en: 'Thoros fights beside [[beric-dondarrion|Beric]] with a flaming sword in the battle at the burning septry. That night Beric asks him how many times he has brought him back. Thoros says it is the Lord of Light who has restored Beric’s life, six times, and the seventh may be the end of them both. He believes the red god is not done with Beric yet. When [[sandor-clegane|Sandor Clegane]] comes back to demand his gold, Thoros refuses to return it and orders him to leave.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'Visioni nelle fiamme', en: 'Visions in the flames' },
+      {
+        it: 'Quando [[gendry|Gendry]] ripete che il suo vecchio maestro considerava Thoros un falso prete, Thoros gli dà ragione. Era stato mandato nei Sette Regni a diffondere la parola del Signore della Luce, ma passava il tempo a mangiare e andare a donne, e re Robert si era affezionato a lui e alla sua spada fiammeggiante nelle mischie. Lord [[beric-dondarrion|Beric]] interrompe Thoros. Più tardi Thoros vede nelle fiamme che Delta delle Acque sarà presto attaccata di nuovo dai Lannister, e crede al sogno del [[ghost-of-high-heart|Fantasma di Cuore Alto]]: la madre e il fratello di [[arya-stark|Arya]] sono alle Torri Gemelle.',
+        en: 'When [[gendry|Gendry]] repeats that his old master thought Thoros a false priest, Thoros agrees. He was sent to the Seven Kingdoms to spread the word of the Lord of Light, but spent his time eating and whoring, and King Robert was fond of him and of his flaming sword in the melees. Lord [[beric-dondarrion|Beric]] cuts Thoros short. Later Thoros sees in his flames that Riverrun will soon come under attack by the Lannisters again, and he believes the [[ghost-of-high-heart|Ghost of High Heart]]’s dream: [[arya-stark|Arya]]’s mother and brother are at the Twins.',
+      },
+    ),
   ],
   'walder-frey': [
     onScreen(
@@ -5471,6 +6272,38 @@ export const season1Chronicles = {
       {
         it: 'Walder Frey, il Signore del Guado, è stato lento a rispondere alla chiamata alle armi dei Tully, suoi signori, quando è cominciata la guerra. Quando l’esercito di [[robb-stark|Robb Stark]] deve attraversare il fiume alle Torri Gemelle, [[catelyn-stark|Catelyn Stark]] tratta con lui. Walder lascia passare l’esercito in cambio di due matrimoni: Robb sposerà una delle sue figlie, e [[arya-stark|Arya]] il suo figlio più giovane, Elmar. Due suoi nipoti, che si chiamano entrambi Walder, andranno in custodia a Grande Inverno, e suo figlio Olyvar diventerà lo scudiero di Robb.',
         en: 'Walder Frey, Lord of the Crossing, was slow to answer the call to arms of the Tullys, his liege lords, when the war began. When [[robb-stark|Robb Stark]]’s army needs to cross the river at the Twins, [[catelyn-stark|Catelyn Stark]] bargains with him. Walder lets the army cross in exchange for two marriages: Robb will wed one of his daughters, and [[arya-stark|Arya]] his youngest son, Elmar. Two of his grandsons, both named Walder, are to go to Winterfell as wards, and his son Olyvar is to become Robb’s squire.',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      { it: 'Ne troverò un’altra', en: 'I’ll find another' },
+      {
+        it: 'Lord Walder offre a [[robb-stark|Robb]] l’ospitalità delle Torri Gemelle, ma lo deride per il giuramento infranto e squadra [[talisa-maegyr|Talisa]], finché dice che per una donna così avrebbe infranto cinquanta voti. Accetta le scuse di Robb e dà sua figlia [[roslin-frey|Roslin]] in sposa a [[edmure-tully|Edmure]]. Appena gli sposi vengono portati via per la cerimonia della messa a letto, fa chiudere la sala, dà il segnale ai suoi uomini e guarda il massacro degli Stark sorseggiando dalla coppa. Quando [[catelyn-stark|Catelyn]] punta un coltello alla gola della moglie di Walder, lui alza le spalle: ne troverà un’altra. Si è accordato con [[roose-bolton|Roose Bolton]] e con i Lannister.',
+        en: 'Lord Walder offers [[robb-stark|Robb]] the hospitality of the Twins, but mocks him over his broken oath and leers at [[talisa-maegyr|Talisa]], until he says he would have broken fifty vows for such a woman. He accepts Robb’s apology and gives his daughter [[roslin-frey|Roslin]] to [[edmure-tully|Edmure]]. Once the couple are carried off to the bedding, he has the hall sealed, signals his men, and watches the slaughter of the Starks, sipping from his cup. When [[catelyn-stark|Catelyn]] holds a knife to the throat of Walder’s wife, he shrugs that he will find another. He has made common cause with [[roose-bolton|Roose Bolton]] and the Lannisters.',
+      },
+    ),
+    inBooks(
+      [29, 193],
+      { it: 'Insulti velati', en: 'Veiled insults' },
+      {
+        it: 'Lord Walder riceve [[robb-stark|Robb]] nella sala grande delle Torri Gemelle, con l’ottava moglie, Joyeuse, al suo fianco. Non smette di lanciare insulti velati, e chiarisce che il re lo ha tradito infrangendo il suo giuramento solenne. Robb si scusa. Lord Walder fa condurre [[roslin-frey|Roslin]] davanti a [[edmure-tully|Edmure]], e quando [[catelyn-stark|Catelyn]] chiede da mangiare offre pane e sale e accoglie gli ospiti alla sua tavola.',
+        en: 'Lord Walder receives [[robb-stark|Robb]] in his great hall at the Twins, with his eighth wife, Joyeuse, beside him. He is relentless in his veiled insults, making it clear that the king betrayed him by breaking his solemn oath. Robb apologises. Lord Walder has [[roslin-frey|Roslin]] brought out to meet [[edmure-tully|Edmure]], and when [[catelyn-stark|Catelyn]] asks for food, he offers bread and salt and welcomes his guests to his table.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'Non è mai servito a molto', en: 'Never much use' },
+      {
+        it: 'Al banchetto per le nozze di [[roslin-frey|Roslin]] ed [[edmure-tully|Edmure]], lord Walder chiama la cerimonia della messa a letto. Poco dopo i musici si rivelano balestrieri, e i suoi parenti e i loro uomini si gettano sugli uomini del Nord. Lord Walder guarda avido dal suo seggio, poi fa tacere la musica per deridere [[robb-stark|Robb]], ferito. [[catelyn-stark|Catelyn]] punta un pugnale alla gola di [[aegon-frey|Campanello]], nipote di lord Walder, e offre un figlio per un figlio. Lord Walder risponde che è solo un nipote, e che non è mai servito a molto. Un uomo con un mantello rosa uccide Robb, dicendo che [[jaime-lannister|Jaime Lannister]] manda i suoi saluti.',
+        en: 'At the feast for [[roslin-frey|Roslin]] and [[edmure-tully|Edmure]], Lord Walder calls for the bedding. Soon after, the musicians turn out to be crossbowmen, and his kin and their men turn on the northmen. Lord Walder watches greedily from his seat, then halts the music to mock the wounded [[robb-stark|Robb]]. [[catelyn-stark|Catelyn]] holds a dagger to the throat of Lord Walder’s grandson [[aegon-frey|Jinglebell]] and offers a son for a son. Lord Walder answers that the boy is a grandson, and never was much use. A man in a pink cloak kills Robb, saying that [[jaime-lannister|Jaime Lannister]] sends his regards.',
+      },
+    ),
+    onScreen(
+      [30, 197],
+      { it: 'Signore di Delta delle Acque', en: 'Lord of Riverrun' },
+      {
+        it: 'Per il massacro [[tywin-lannister|Tywin Lannister]] concede a lord Walder Delta delle Acque e la sua protezione contro la vendetta degli uomini del Nord. Il mattino dopo, mentre i servi lavano il sangue dalla sala grande, lord Walder si gode la vittoria con [[roose-bolton|Roose Bolton]]. I Frey prenderanno il posto dei Tully come vassalli dei Lannister nelle terre dei fiumi. Quando Roose si preoccupa che [[brynden-tully|Brynden Tully]] sia fuggito, lord Walder non si scompone. Brinda per scherno a [[robb-stark|Robb]], un ragazzo stupido, e osserva che [[edmure-tully|Edmure]] ha passato la notte di nozze in una segreta.',
+        en: 'For the massacre, [[tywin-lannister|Tywin Lannister]] grants Lord Walder Riverrun and protection from the vengeful northmen. The next morning, as servants clean the blood from the great hall, Lord Walder gloats with [[roose-bolton|Roose Bolton]]. The Freys will replace the Tullys as the Lannisters’ vassals in the riverlands. When Roose worries that [[brynden-tully|Brynden Tully]] has escaped, Lord Walder is not disturbed. He drinks a mocking toast to [[robb-stark|Robb]], a stupid boy, and remarks that [[edmure-tully|Edmure]] spent his wedding night in a dungeon.',
       },
     ),
   ],
@@ -5536,6 +6369,89 @@ export const season1Chronicles = {
         en: 'Edmure leads his host out of Riverrun to hold the fords of the Red Fork. Mallister archers drive back Lannister riders, and Lord [[jason-mallister|Jason Mallister]] fends off an attack at another ford. Three days later his messenger brings word of a great victory: Lord Leo Lefford drowned, Ser Lyle Crakehall taken, Ser [[addam-marbrand|Addam Marbrand]] driven back three times, and Edmure himself holding off Ser [[gregor-clegane|Gregor Clegane]] at the Stone Mill. Lord [[tywin-lannister|Tywin]] marches away to the southeast, and Riverrun celebrates.',
       },
     ),
+    inBooks(
+      [23, 146],
+      { it: 'Di ritorno dai guadi', en: 'Back from the fords' },
+      {
+        it: 'Edmure torna a Delta delle Acque dalla battaglia dei guadi, dove ha respinto i Lannister, e va a trovare la sorella [[catelyn-stark|Catelyn]], confinata per aver liberato [[jaime-lannister|Jaime]]. Porta la notizia che [[stannis-baratheon|Stannis]] ha perso la battaglia per Approdo del Re. Rimprovera Catelyn: [[cersei-lannister|Cersei]] non libererà mai le figlie di Catelyn, la parola di Jaime non vale nulla, e [[tyrion-lannister|Tyrion]], che aveva dato la sua davanti alla corte, ha preso un colpo d’ascia in testa ed è probabilmente morto. Edmure ha mandato tre corvi a [[roose-bolton|Roose Bolton]], a Harrenhal, per avvertirlo che Jaime è fuggito.',
+        en: 'Edmure returns to Riverrun from the Battle of the Fords, where he turned back the Lannisters, and visits his sister [[catelyn-stark|Catelyn]], confined for freeing [[jaime-lannister|Jaime]]. He brings word that [[stannis-baratheon|Stannis]] has lost the battle for King’s Landing. He scolds Catelyn: [[cersei-lannister|Cersei]] will never free Catelyn’s daughters, Jaime’s word is worthless, and [[tyrion-lannister|Tyrion]], who gave his in open court, took an axe to the head and is most likely dead. Edmure has sent three ravens to [[roose-bolton|Roose Bolton]] at Harrenhal to say that Jaime has escaped.',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'Lodato, poi rimproverato', en: 'Praised, then scolded' },
+      {
+        it: 'Quando [[robb-stark|Robb]] torna a Delta delle Acque, loda Edmure davanti alla sala per la vittoria ai guadi. In privato Edmure comincia a raccontare la battaglia al [[brynden-tully|Pesce Nero]], e Brynden e Robb gli si rivoltano contro. Robb voleva attirare i Lannister a ovest e tenerli lì, lontano da Approdo del Re. Combattendo ai guadi, Edmure ha trattenuto [[tywin-lannister|Tywin]] abbastanza perché le notizie lo raggiungessero, e Tywin è tornato indietro in tempo per vincere la battaglia delle Acque Nere. Edmure chiede di rimediare, e si offre di guidare l’avanguardia nella prossima battaglia.',
+        en: 'When [[robb-stark|Robb]] returns to Riverrun, he praises Edmure before the hall for his victory at the fords. In private, Edmure starts telling [[brynden-tully|the Blackfish]] about the battle, and Brynden and Robb turn on him. Robb wanted the Lannisters drawn west and held there, away from King’s Landing. By fighting at the fords, Edmure delayed [[tywin-lannister|Tywin]] long enough for word to reach him, and Tywin turned back in time to win the Battle of the Blackwater. Edmure asks to make amends, and offers to lead the van in the next battle.',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'Tre frecce', en: 'Three arrows' },
+      {
+        it: 'Edmure presiede a Delta delle Acque il funerale del padre, [[hoster-tully|lord Hoster]]. Tira tre frecce infuocate alla barca funebre e la manca ogni volta, finché lo zio [[brynden-tully|Brynden]] lo spinge da parte e la colpisce con un solo tiro. Dopo, Edmure si vanta della vittoria ai guadi, che ha fatto scappare [[gregor-clegane|Gregor Clegane]]. [[robb-stark|Robb]] gli ricorda che l’ordine era di aspettare: voleva attirare la Montagna a ovest e intrappolarla. I prigionieri di Edmure, [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]], non valgono nulla, e i suoi duecentootto morti sono uomini che a Robb servono. Edmure chiede scusa.',
+        en: 'Edmure presides over the funeral of his father, [[hoster-tully|Lord Hoster]], at Riverrun. He shoots three flaming arrows at the funeral boat and misses each time, until his uncle [[brynden-tully|Brynden]] pushes him aside and hits it with one shot. Afterwards Edmure boasts of his victory at the fords, which sent [[gregor-clegane|Gregor Clegane]] running. [[robb-stark|Robb]] reminds him that his orders were to wait: he meant to draw the Mountain west and trap him. Edmure’s captives, [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]], are worth nothing, and his 208 dead are men Robb needs. Edmure apologises.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Seppellirli in silenzio', en: 'Bury them quietly' },
+      {
+        it: 'Dopo che [[rickard-karstark|lord Karstark]] ha ucciso i due scudieri Lannister, Edmure avverte [[robb-stark|Robb]] che, se la notizia esce da Delta delle Acque, [[tywin-lannister|Tywin]] si vendicherà duramente per i suoi nipoti. Propone di seppellire i ragazzi in silenzio e di non dire nulla fino alla fine della guerra. Quando [[catelyn-stark|Catelyn]] dice che Karstark andrebbe tenuto come ostaggio, Edmure è d’accordo, e aggiunge che agli altri Karstark si potrebbe dire che al loro signore non sarà fatto alcun male finché resteranno leali. Robb rifiuta, ed Edmure assiste alla decapitazione di Karstark sotto la pioggia.',
+        en: 'After [[rickard-karstark|Lord Karstark]] murders the two Lannister squires, Edmure warns [[robb-stark|Robb]] that if word leaves Riverrun, [[tywin-lannister|Tywin]] will take a heavy revenge for his nephews. He suggests burying the boys quietly and saying nothing until the war is over. When [[catelyn-stark|Catelyn]] says that Karstark should be kept as a hostage, Edmure agrees, and adds that the other Karstarks could be told their lord will come to no harm while they stay loyal. Robb refuses, and Edmure watches him behead Karstark in the rain.',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'Un ostaggio da tenere', en: 'A hostage worth keeping' },
+      {
+        it: 'Dopo che [[rickard-karstark|lord Karstark]] ha ucciso [[willem-lannister|Willem Lannister]] e Tion Frey nelle loro celle, Edmure insiste con [[robb-stark|Robb]] perché tenga Karstark come ostaggio invece di ucciderlo, e perché la notizia della morte degli scudieri non arrivi ai Frey e ai Lannister. Robb si sente tradito da quegli omicidi e non lo ascolta. Condanna a morte Karstark, e all’alba lo decapita di persona nel parco degli dei.',
+        en: 'After [[rickard-karstark|Lord Karstark]] murders [[willem-lannister|Willem Lannister]] and Tion Frey in their cells, Edmure urges [[robb-stark|Robb]] to hold Karstark as a hostage rather than kill him, and to keep word of the squires’ deaths from the Freys and the Lannisters. Robb feels betrayed by the murders and will not listen. He sentences Karstark to death, and at dawn beheads him himself in the godswood.',
+      },
+    ),
+    onScreen(
+      [26, 179],
+      {
+        it: 'Nessuno può costringere un uomo',
+        en: 'No man can be made to marry',
+      },
+      {
+        it: 'Due figli di lord [[walder-frey|Walder Frey]] portano a Delta delle Acque le condizioni del padre: Edmure, ora signore del castello, deve sposare [[roslin-frey|Roslin]], una delle figlie di lord Walder. Edmure rifiuta. Le leggi degli dei e degli uomini sono chiare, dice, nessuno può costringere un uomo a sposarsi, e vuole scegliersi la sposa, come ha fatto [[robb-stark|Robb]]. [[brynden-tully|Brynden]] minaccia di picchiarlo, e [[catelyn-stark|Catelyn]] gli chiede se rischierebbe le loro vite per una moglie più bella. Robb gli ricorda che era stato Edmure a voler rimediare all’errore dei guadi. Edmure pensava a qualcosa di meno definitivo, ma accetta.',
+        en: 'Two of Lord [[walder-frey|Walder Frey]]’s sons bring their father’s terms to Riverrun: Edmure, now its lord, must marry [[roslin-frey|Roslin]], one of Lord Walder’s daughters. Edmure refuses. The laws of gods and men are clear, he says, no man can be made to marry, and he wants to choose his own bride, as [[robb-stark|Robb]] did. [[brynden-tully|Brynden]] threatens to beat him, and [[catelyn-stark|Catelyn]] asks whether he would risk their lives for a prettier wife. Robb reminds him that it was Edmure who wanted to make amends for the blunder at the fords. Edmure had something less permanent in mind, but he agrees.',
+      },
+    ),
+    inBooks(
+      [26, 179],
+      { it: 'Una sposa scelta da altri', en: 'A bride chosen for him' },
+      {
+        it: 'Al funerale di [[hoster-tully|lord Hoster]] Edmure, ora signore di Delta delle Acque, tira tre frecce infuocate alla barca e la manca ogni volta, finché lo zio [[brynden-tully|Brynden]] prende l’arco e la incendia. Lord [[walder-frey|Walder Frey]] manda le sue condizioni tramite due figli: [[robb-stark|Robb]] deve scusarsi di persona, ed Edmure deve sposare subito [[roslin-frey|Roslin Frey]]. Edmure non accetta di non poter scegliere la moglie, e chiede di vedere Roslin prima, ma Brynden gli ricorda che deve rimediare al proprio errore ai guadi.',
+        en: 'At the funeral of [[hoster-tully|Lord Hoster]], Edmure, now lord of Riverrun, shoots three fire arrows at the boat and misses every time, until his uncle [[brynden-tully|Brynden]] takes the bow and sets it alight. Lord [[walder-frey|Walder Frey]] sends terms through two of his sons: [[robb-stark|Robb]] must apologise in person, and Edmure must marry [[roslin-frey|Roslin Frey]] at once. Edmure balks at not choosing his own wife, and asks to see Roslin first, but Brynden reminds him that he must make amends for his blunder at the fords.',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      { it: 'La sposa senza velo', en: 'The bride unveiled' },
+      {
+        it: 'Alle Torri Gemelle Edmure osserva nervoso le figlie di lord [[walder-frey|Walder]], cercando di capire quale sarà sua moglie. Alla cerimonia lord Walder solleva il velo di [[roslin-frey|Roslin]], ed è una bellezza, con gran sollievo di Edmure. Al banchetto si diverte e ha occhi solo per la sposa, e quando viene chiamata la cerimonia della messa a letto si lascia portare via volentieri dalle donne dei Frey. Solo dopo che se n’è andato le porte si chiudono e comincia il massacro della sua famiglia e dei suoi alleati.',
+        en: 'At the Twins, Edmure nervously eyes Lord [[walder-frey|Walder]]’s daughters, trying to work out which of them is to be his wife. At the ceremony Lord Walder lifts [[roslin-frey|Roslin]]’s veil, and she is a beauty, to Edmure’s relief. He enjoys the feast and has eyes only for his bride, and when the bedding is called he gladly lets the Frey women lead him away. Only after he has gone do the doors close and the slaughter of his family and their allies begin.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'Lo sposo', en: 'The groom' },
+      {
+        it: 'Alle Torri Gemelle Edmure conosce la sua sposa, [[roslin-frey|Roslin]], la più bella dei figli di lord [[walder-frey|Walder]]. Al banchetto di nozze senza allegria è tutto per lei, mentre i tamburi rimbombano e [[robb-stark|Robb]] balla con le ragazze Frey. Quando lord Walder chiama la cerimonia della messa a letto, il [[greatjon-umber|Greatjon]] porta via Roslin in lacrime, ed Edmure viene condotto anche lui alla camera nuziale. Il massacro dei suoi parenti e dei loro alfieri comincia solo dopo che se n’è andato.',
+        en: 'At the Twins, Edmure meets his bride, [[roslin-frey|Roslin]], the most beautiful of Lord [[walder-frey|Walder]]’s children. At the joyless wedding feast he dotes on her while the drums pound and [[robb-stark|Robb]] dances with Frey maids. When Lord Walder calls for the bedding, the [[greatjon-umber|Greatjon]] carries the weeping Roslin off, and Edmure is taken to the bridal chamber too. The slaughter of his kin and their bannermen begins only after he has gone.',
+      },
+    ),
+    onScreen(
+      [30, 197],
+      { it: 'Una notte di nozze in cella', en: 'A wedding night in a cell' },
+      {
+        it: 'Edmure sopravvive al massacro delle Torri Gemelle, ma viene fatto prigioniero e tenuto come ostaggio da lord [[walder-frey|Walder Frey]]. Il mattino dopo lord Walder e [[roose-bolton|Roose Bolton]] si godono la vittoria nella sala grande. Lord Walder avrà Delta delle Acque, e i Frey prenderanno il posto dei Tully come vassalli dei Lannister nelle terre dei fiumi. A Roose fa notare che Edmure ha passato la prima notte di nozze in una segreta.',
+        en: 'Edmure lives through the slaughter at the Twins, but he is taken prisoner and kept as a hostage by Lord [[walder-frey|Walder Frey]]. The next morning Lord Walder and [[roose-bolton|Roose Bolton]] gloat over their victory in the great hall. Lord Walder will have Riverrun, and the Freys will replace the Tullys as the Lannisters’ vassals in the riverlands. He remarks to Roose that Edmure spent his wedding night in a dungeon.',
+      },
+    ),
   ],
   'hoster-tully': [
     inBooks(
@@ -5544,6 +6460,30 @@ export const season1Chronicles = {
       {
         it: 'Hoster Tully, signore di Delta delle Acque e padre di [[catelyn-stark|Catelyn]], [[lysa-arryn|Lysa]] ed [[edmure-tully|Edmure]], è gravemente malato. Quando i Lannister hanno cominciato a razziare le sue terre, ha nascosto la malattia ai suoi vassalli, ha voluto che la richiesta di aiuto fosse fatta davanti al re e ha affidato a Edmure il comando dei suoi eserciti. Quando suo nipote [[robb-stark|Robb Stark]] spezza l’assedio e Catelyn arriva a Delta delle Acque, lord Hoster le chiede di raggiungerlo nelle sue stanze. È ancora lucido.',
         en: 'Hoster Tully, lord of Riverrun and father of [[catelyn-stark|Catelyn]], [[lysa-arryn|Lysa]] and [[edmure-tully|Edmure]], is gravely ill. When the Lannisters began raiding his lands, he hid his illness from his bannermen, insisted that the plea for aid be made before the king, and handed the command of his armies to Edmure. When his grandson [[robb-stark|Robb Stark]] breaks the siege and Catelyn reaches Riverrun, Lord Hoster asks her to come to him in his chambers. He is still lucid.',
+      },
+    ),
+    inBooks(
+      [23, 146],
+      { it: 'Perdonami', en: 'Forgive me' },
+      {
+        it: 'Lord Hoster sta morendo nelle sue stanze a Delta delle Acque, dove la figlia [[catelyn-stark|Catelyn]] è confinata per aver liberato [[jaime-lannister|Jaime]]. Nella febbre mormora “Perdonami… il sangue”, un nome, Tansy, e che ci saranno altri bambini, legittimi. Maestro Vyman gli dà il latte di papavero, ma né il maestro né l’attendente conoscono nessuna Tansy. Catelyn scrive alla sorella [[lysa-arryn|Lysa]] supplicandola di venire dal padre prima che muoia, perché lui ha bisogno del perdono di Lysa, pur sapendo che il corvo arriverà troppo tardi.',
+        en: 'Lord Hoster lies dying in his rooms at Riverrun, where his daughter [[catelyn-stark|Catelyn]] is confined for freeing [[jaime-lannister|Jaime]]. In his fever he mumbles “Forgive me… the blood”, and a name, Tansy, and that there will be other babes, trueborn ones. Maester Vyman gives him milk of the poppy, but neither the maester nor the steward knows any Tansy. Catelyn writes to her sister [[lysa-arryn|Lysa]], begging her to come to their father before he dies, because he needs Lysa’s forgiveness, though she knows the raven will be too late.',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'La barca funebre', en: 'The funeral boat' },
+      {
+        it: 'Lord Hoster Tully è morto dopo una lunga malattia. Secondo l’usanza dei Tully, il suo corpo viene deposto su una barca e affidato alla Forca Rossa a Delta delle Acque, per essere incendiato da una freccia, mentre [[catelyn-stark|Catelyn]] e gli alfieri guardano dal pontile. [[robb-stark|Robb]] e [[brynden-tully|Brynden]] spingono la barca in acqua. Il figlio, [[edmure-tully|Edmure]], la manca tre volte prima che Brynden tiri al suo posto. Più tardi Brynden racconta a Catelyn che lui e Hoster avevano fatto pace prima della morte di Hoster: il fratello gli aveva detto di smetterla di farsi chiamare Pesce Nero.',
+        en: 'Lord Hoster Tully has died after a long illness. As Tully custom demands, his body is laid in a boat and set adrift on the Red Fork at Riverrun, to be lit by a flaming arrow, while [[catelyn-stark|Catelyn]] and the bannermen watch from the dock. [[robb-stark|Robb]] and [[brynden-tully|Brynden]] launch the boat. His son, [[edmure-tully|Edmure]], misses it three times before Brynden takes the shot. Brynden later tells Catelyn that he and Hoster made peace before Hoster died: his brother told him to stop calling himself the Blackfish.',
+      },
+    ),
+    inBooks(
+      [23, 179],
+      { it: 'Sette uomini alla barca', en: 'Seven to launch the boat' },
+      {
+        it: 'Lord Hoster è morto, e la famiglia e gli alfieri si riuniscono a Delta delle Acque per il funerale. Il suo corpo viene deposto su una barca che sette uomini spingono nel fiume: [[robb-stark|Robb]], quattro lord dei fiumi tra cui [[jason-mallister|Jason Mallister]], ser Marq Piper e, come gesto verso la casata dei Frey, un figlio di lord [[walder-frey|Walder Frey]]. Il figlio di Hoster, [[edmure-tully|Edmure]], manca la barca tre volte con le frecce infuocate, e lo zio [[brynden-tully|Brynden]] la incendia. Prima di morire, Hoster si era riconciliato con Brynden al suo capezzale.',
+        en: 'Lord Hoster has died, and his family and bannermen gather at Riverrun for his funeral. His body is laid in a boat, which seven men push into the river: [[robb-stark|Robb]], four river lords including [[jason-mallister|Jason Mallister]], Ser Marq Piper, and, as a gesture to House Frey, a son of Lord [[walder-frey|Walder Frey]]. Hoster’s son [[edmure-tully|Edmure]] misses the boat three times with fire arrows, and his uncle [[brynden-tully|Brynden]] sets it alight. Before he died, Hoster had made peace with Brynden at his bedside.',
       },
     ),
   ],
@@ -5570,6 +6510,70 @@ export const season1Chronicles = {
       {
         it: 'Mentre l’esercito di Robb scende nelle Terre dei Fiumi, Brynden e i suoi esploratori combattono gli esploratori dei Lannister guidati da ser [[addam-marbrand|Addam Marbrand]] e tengono nascosti al nemico i movimenti di Robb. Grazie a loro l’esercito di Robb coglie di sorpresa [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. L’esercito di Jaime viene sconfitto, e Jaime stesso viene fatto prigioniero.',
         en: 'As Robb’s army comes down into the riverlands, Brynden and his outriders fight the Lannister scouts under Ser [[addam-marbrand|Addam Marbrand]] and keep Robb’s movements hidden from the enemy. Thanks to them, Robb’s army takes [[jaime-lannister|Jaime Lannister]] by surprise in the Whispering Wood. Jaime’s army is defeated, and Jaime himself is taken prisoner.',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'Il prezzo dei guadi', en: 'The cost of the fords' },
+      {
+        it: 'Ser Brynden torna a Delta delle Acque con [[robb-stark|Robb]] e accoglie con calore la nipote [[catelyn-stark|Catelyn]]. Nella sala delle udienze di [[hoster-tully|lord Hoster]], [[edmure-tully|Edmure]] comincia a raccontare a Brynden la sua vittoria ai guadi, e lo zio lo interrompe. Lui e Robb lo rimproverano: Robb voleva tenere i Lannister nelle Terre dell’Ovest, perché non potessero difendere Approdo del Re da [[stannis-baratheon|Stannis]], e la battaglia di Edmure ha trattenuto [[tywin-lannister|Tywin]] finché le notizie non lo hanno raggiunto, permettendogli di tornare indietro in tempo.',
+        en: 'Ser Brynden returns to Riverrun with [[robb-stark|Robb]] and greets his niece [[catelyn-stark|Catelyn]] warmly. In the audience chamber of [[hoster-tully|Lord Hoster]], [[edmure-tully|Edmure]] begins to tell Brynden about his victory at the fords, and his uncle cuts him short. He and Robb berate Edmure: Robb meant to hold the Lannisters in the westerlands, so that they could not defend King’s Landing against [[stannis-baratheon|Stannis]], and Edmure’s battle delayed [[tywin-lannister|Tywin]] until word reached him, so that he could turn back in time.',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'La freccia del Pesce Nero', en: 'The Blackfish’s arrow' },
+      {
+        it: 'Al funerale del fratello [[hoster-tully|Hoster]], Brynden spinge da parte il nipote [[edmure-tully|Edmure]], che ha mancato tre volte la barca funebre, e la colpisce con una sola freccia infuocata. Rimprovera Edmure perché chiama [[robb-stark|Robb]] nipote invece di trattarlo da re. Più tardi consola [[catelyn-stark|Catelyn]] nella sua vecchia stanza. Lui e Hoster hanno fatto pace sul letto di morte del fratello, le racconta: Hoster gli ha detto di smetterla di farsi chiamare Pesce Nero, una vecchia battuta che non è mai stata divertente.',
+        en: 'At the funeral of his brother [[hoster-tully|Hoster]], Brynden pushes his nephew [[edmure-tully|Edmure]] aside after Edmure misses the funeral boat three times, and hits it with one flaming arrow. He chides Edmure for calling [[robb-stark|Robb]] nephew instead of treating him as his king. Later he comforts [[catelyn-stark|Catelyn]] in her old chamber. He and Hoster made peace on his brother’s deathbed, he tells her: Hoster told him to stop calling himself the Blackfish, an old joke that was never funny.',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'All’inseguimento dei Karstark', en: 'After the Karstarks' },
+      {
+        it: 'Dopo che [[rickard-karstark|lord Karstark]] e i suoi uomini hanno ucciso due scudieri prigionieri, ser Brynden riferisce a [[robb-stark|Robb]] che gli altri uomini dei Karstark hanno già lasciato Delta delle Acque: Karstark ha promesso la mano della figlia Alys a chi gli porterà la testa dello [[jaime-lannister|Sterminatore di re]]. Quando Robb ha decapitato Karstark nel parco degli dei, Brynden guida cento uomini alla ricerca dei Karstark partiti.',
+        en: 'After [[rickard-karstark|Lord Karstark]] and his men murder two captive squires, Ser Brynden reports to [[robb-stark|Robb]] that the rest of the Karstark men have already left Riverrun: Karstark has promised the hand of his daughter Alys to whoever brings him the head of [[jaime-lannister|the Kingslayer]]. When Robb has beheaded Karstark in the godswood, Brynden leads a hundred men in search of the departed Karstarks.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Un pugno per Karstark', en: 'A punch for Karstark' },
+      {
+        it: 'Brynden porta [[rickard-karstark|Rickard Karstark]] e i suoi uomini davanti a [[robb-stark|Robb]] dopo che hanno ucciso [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]] nella loro cella. Quando Karstark ironizza su ciò che il padre ha insegnato a Robb, Brynden dà un pugno in faccia a Karstark. Eppure consiglia a Robb di tenere Karstark come ostaggio, perché gli uomini dei Karstark restino leali. Robb decapita Karstark per tradimento, e Brynden assiste con [[edmure-tully|Edmure]], [[talisa-maegyr|Talisa]] e [[catelyn-stark|Catelyn]].',
+        en: 'Brynden brings [[rickard-karstark|Rickard Karstark]] and his men before [[robb-stark|Robb]] after they murder [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]] in their cell. When Karstark sneers at what Robb’s father taught him, Brynden punches Karstark in the face. Even so, he counsels Robb to keep Karstark as a hostage, so that the Karstark men stay loyal. Robb beheads Karstark for treason, and Brynden watches with [[edmure-tully|Edmure]], [[talisa-maegyr|Talisa]] and [[catelyn-stark|Catelyn]].',
+      },
+    ),
+    onScreen(
+      [26, 179],
+      { it: 'Una minaccia per il nipote', en: 'A threat for his nephew' },
+      {
+        it: 'Brynden è presente quando due figli di lord [[walder-frey|Walder Frey]] arrivano a Delta delle Acque per discutere un’alleanza con [[robb-stark|Robb]]. Il loro padre pretende che [[edmure-tully|Edmure]] sposi una delle loro sorelle, [[roslin-frey|Roslin]]. Quando Edmure dice che nessuno può costringere un uomo a sposarsi, Brynden minaccia di picchiarlo, e gli dice che deve accettare se vogliono avere qualche speranza di vincere la guerra. Edmure cede.',
+        en: 'Brynden is present when two of Lord [[walder-frey|Walder Frey]]’s sons come to Riverrun to discuss an alliance with [[robb-stark|Robb]]. Their father demands that [[edmure-tully|Edmure]] marry one of their sisters, [[roslin-frey|Roslin]]. When Edmure says that no man can compel another to marry, Brynden threatens to beat him, and tells him he must agree if they are to have any hope of winning the war. Edmure gives in.',
+      },
+    ),
+    inBooks(
+      [26, 179],
+      { it: 'La barca in fiamme', en: 'The burning boat' },
+      {
+        it: 'Al funerale del fratello [[hoster-tully|Hoster]], con cui si era riconciliato al suo capezzale, Brynden prende l’arco dalle mani di [[edmure-tully|Edmure]], che ha mancato tre volte la barca funebre, e la incendia con una sola freccia. Più tardi gli inviati di lord [[walder-frey|Walder Frey]] portano le sue condizioni: le scuse di [[robb-stark|Robb]], ed Edmure sposato subito con [[roslin-frey|Roslin]]. Quando Edmure non accetta di non poter scegliere la moglie, Brynden gli ricorda che deve rimediare al proprio errore ai guadi.',
+        en: 'At the funeral of his brother [[hoster-tully|Hoster]], with whom he made peace at his bedside, Brynden takes the bow from [[edmure-tully|Edmure]], who has missed the funeral boat three times, and sets it alight with one arrow. Later the envoys of Lord [[walder-frey|Walder Frey]] bring his terms: an apology from [[robb-stark|Robb]], and Edmure married to [[roslin-frey|Roslin]] at once. When Edmure balks at not choosing his own wife, Brynden reminds him that he must make amends for his blunder at the fords.',
+      },
+    ),
+    inBooks(
+      [27, 189],
+      { it: 'A guardia di Delta delle Acque', en: 'Holding Riverrun' },
+      {
+        it: 'Quando [[robb-stark|Robb]] parte per le Torri Gemelle, alle nozze di [[edmure-tully|Edmure]], con gli uomini che lo seguono dal Bosco dei Sussurri, ser Brynden non va con lui. Resta a Delta delle Acque per difendere il castello in assenza del re, insieme alla regina [[jeyne-westerling|Jeyne]], e [[galbart-glover|Galbart Glover]] prende il suo posto al comando degli esploratori e delle avanguardie di Robb.',
+        en: 'When [[robb-stark|Robb]] rides for the Twins and [[edmure-tully|Edmure]]’s wedding, with the men who have followed him since the Whispering Wood, Ser Brynden does not go with him. He stays behind to hold Riverrun in the king’s absence, with Queen [[jeyne-westerling|Jeyne]], and [[galbart-glover|Galbart Glover]] takes his place at the head of Robb’s scouts and outriders.',
+      },
+    ),
+    onScreen(
+      [30, 197],
+      { it: 'Fuggito', en: 'Escaped' },
+      {
+        it: 'Al banchetto di nozze alle Torri Gemelle Brynden si irrita quando lord [[walder-frey|Walder]] insulta [[talisa-maegyr|Talisa]], ma si trattiene. Beve molto, e [[roose-bolton|Roose Bolton]] racconta a lui e a [[catelyn-stark|Catelyn]] di aver sposato una nipote di lord Walder per una dote in argento pari al peso della sposa. Brynden esce a fare i suoi bisogni, e così non è nella sala quando comincia il massacro. Il mattino dopo lord Walder e Roose scoprono che è fuggito. Roose teme che raggiunga Delta delle Acque, ma lord Walder non se ne preoccupa.',
+        en: 'At the wedding feast at the Twins, Brynden is angered when Lord [[walder-frey|Walder]] insults [[talisa-maegyr|Talisa]], but holds his tongue. He drinks heavily, and [[roose-bolton|Roose Bolton]] tells him and [[catelyn-stark|Catelyn]] that he married a granddaughter of Lord Walder for a dowry of the bride’s weight in silver. Brynden steps outside to relieve himself, and so is not in the hall when the massacre begins. The next morning Lord Walder and Roose learn that he has escaped. Roose fears that he will reach Riverrun, but Lord Walder is not worried.',
       },
     ),
   ],
@@ -6005,6 +7009,23 @@ export const season1Chronicles = {
         en: 'Arriving at Harrenhal, Hot Pie did not want to go in for fear of ghosts, until [[chiswyck|Chiswyck]] told him to join them or become one. Now he works in the kitchens, where he and [[arya-stark|Arya]] eat tarts, and he prefers the castle to living in the woods. When [[roose-bolton|Roose Bolton]] is about to leave and hand the castle to [[vargo-hoat|Vargo Hoat]], [[gendry|Gendry]] fetches Hot Pie at Arya’s word. Hot Pie meets them near the Tower of Ghosts, and the three ride out through a sally port.',
       },
     ),
+    // Stage 3 (#1662): he stays at the inn, at his role step's pair, 23 / 161.
+    onScreen(
+      [23, 161],
+      { it: 'Pane per la locanda', en: 'Bread for the inn' },
+      {
+        it: 'Frittella non prosegue con la Fratellanza. Ha fatto il pane per la locanda, che è piaciuto così tanto da fargli avere un lavoro, e [[thoros-of-myr|Thoros]] si è accordato perché il suo lavoro ripaghi i pasti dei fuorilegge. Combattere e viaggiare non fa per lui. Prima che [[arya-stark|Arya]] e [[gendry|Gendry]] partano, regala ad Arya una pagnotta a forma di meta-lupo. Lei osserva che la coda sembra una testa. Si salutano augurandosi buona fortuna, e mentre si allontana a cavallo Arya gli grida che il pane è buonissimo.',
+        en: 'Hot Pie is not going on with the Brotherhood. The bread he baked for the inn was liked so much that he has been offered work there, and [[thoros-of-myr|Thoros]] has agreed that his work will pay for the outlaws’ meals. Fighting and travelling are not for him. Before [[arya-stark|Arya]] and [[gendry|Gendry]] leave, he gives Arya a loaf shaped like a direwolf. She remarks that the tail looks like a head. They wish each other well, and as she rides away Arya shouts back that the bread is very good.',
+      },
+    ),
+    inBooks(
+      [23, 161],
+      { it: 'Il fornaio di Sharna', en: 'Sharna’s baker' },
+      {
+        it: 'Quando tre fuorilegge trovano lui, [[arya-stark|Arya]] e [[gendry|Gendry]] vicino al Tridente, Frittella è l’unico dei tre a dire il suo vero nome. Sulla strada per la locanda si unisce a [[tom-of-sevenstreams|Tom di Settecorrenti]] nella canzone dell’orso e della fanciulla. Quando i fuorilegge ripartono con Arya e Gendry, Frittella resta indietro, con l’ostessa Sharna, come fornaio della locanda. Lungo la strada Arya sente la sua mancanza.',
+        en: 'When three outlaws find him, [[arya-stark|Arya]] and [[gendry|Gendry]] by the Trident, Hot Pie is the only one of the three to give his real name. On the road to the inn he joins [[tom-of-sevenstreams|Tom of Sevenstreams]] in singing “The Bear and the Maiden Fair”. When the outlaws ride on with Arya and Gendry, Hot Pie stays behind with the innkeep, Sharna, as the inn’s baker. On the road, Arya misses him.',
+      },
+    ),
   ],
   // Yoren’s prisoners and Lommy, first told in the second stage (#1486).
   'lommy': [
@@ -6146,6 +7167,22 @@ export const season1Chronicles = {
       {
         it: "Rorge è arrivato a Harrenhal tra gli uomini di ser [[amory-lorch|Amory Lorch]] ed è rimasto con loro. Senza più catene, minaccia di nuovo [[arya-stark|Arya]], ma si fa guardingo quando lei chiede di [[jaqen-hghar|Jaqen H'ghar]]. La notte in cui i Bravi Camerati si rivoltano contro i Lannister, Rorge porta da solo un calderone di zuppa bollente fino alle celle sotto la Torre della Vedova. Quando le guardie sono state ustionate e uccise, apre le celle e libera i prigionieri del Nord.",
         en: "Rorge rode into Harrenhal among Ser [[amory-lorch|Amory Lorch]]’s men and stayed as one of them. Out of chains, he threatens [[arya-stark|Arya]] again, but grows wary when she asks for [[jaqen-hghar|Jaqen H'ghar]]. On the night the Brave Companions turn on the Lannisters, Rorge carries a kettle of boiling soup on his own to the cells beneath the Widow’s Tower. Once the guards have been scalded and killed, he unlocks the cells and frees the northern prisoners.",
+      },
+    ),
+    inBooks(
+      [22, 165],
+      { it: 'La sopravveste di Cleos', en: 'Cleos’s surcoat' },
+      {
+        it: 'Rorge fa parte della squadra di Bravi Camerati guidata da Urswyck che cattura [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] sulla strada oltre Maidenpool, dopo che degli arcieri hanno ucciso [[cleos-frey|Cleos Frey]]. Istigato da un altro mercenario, Timeon, minaccia subito Brienne di stuprarla, e quando Jaime insulta la compagnia, Rorge gli dà un pugno allo stomaco e si diverte a gettarlo a terra. Prende la sopravveste insanguinata dal cadavere di Cleos.',
+        en: 'Rorge rides with the Brave Companions’ foraging party under Urswyck that takes [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] on the road beyond Maidenpool, after archers have killed [[cleos-frey|Cleos Frey]]. Goaded by another sellsword, Timeon, he at once threatens Brienne with rape, and when Jaime insults the company, Rorge punches Jaime in the stomach and enjoys beating him to the ground. He takes the bloody surcoat from Cleos’s corpse.',
+      },
+    ),
+    inBooks(
+      [25, 175],
+      { it: 'Chi viene per primo', en: 'Who goes first' },
+      {
+        it: 'Durante la marcia verso Harrenhal, Rorge si unisce a Zollo e al giullare Shagwell quando di notte vanno a prendere [[brienne-of-tarth|Brienne]], e litiga con Zollo su chi debba stuprarla per primo. [[jaime-lannister|Jaime]], febbricitante per la perdita della mano, grida “zaffiri” così forte che [[vargo-hoat|Vargo Hoat]] lo sente, e i tre vengono fermati prima di farle del male: Vargo crede che il padre di Brienne pagherà in zaffiri il peso della figlia se tornerà intatta.',
+        en: 'On the march to Harrenhal, Rorge joins Zollo and the fool Shagwell when they come for [[brienne-of-tarth|Brienne]] in the night, and argues with Zollo over who should rape her first. [[jaime-lannister|Jaime]], feverish from the loss of his hand, shouts “sapphires” loud enough for [[vargo-hoat|Vargo Hoat]] to hear, and the three are stopped before they can harm her: Vargo believes her father will pay her weight in sapphires if she comes back untouched.',
       },
     ),
   ],
@@ -7141,6 +8178,173 @@ export const season1Chronicles = {
         en: "Away from Harrenhal, Arya, [[gendry|Gendry]] and [[hot-pie|Hot Pie]] find [[jaqen-hghar|Jaqen H'ghar]] waiting for them. He offers to take her to Braavos and teach her what he knows, but she wants to find her family. He gives her an iron coin: if she ever needs him, she must give it to any man from Braavos and say “valar morghulis”. Then he changes his face and says goodbye, calling her Arya Stark.",
       },
     ),
+    // Stage 3 (#1662), the show's: each story sits at the Arya chapter its
+    // episode adapts (Arya V, 173, for 22; Arya III, 161, for 23; Arya VI,
+    // 178, for 24; Arya VII, 183, for 25; Arya VIII, 187, for 26 and 27;
+    // Arya IX, 191, for 28; Arya XI, 196, for 29 and 30).
+    onScreen(
+      [22, 173],
+      { it: 'La ragazza Stark', en: 'The Stark girl' },
+      {
+        it: 'In viaggio verso nord da Harrenhal, [[gendry|Gendry]] rimprovera ad Arya di aver sprecato due dei propri tre nomi per delle guardie, quando poteva dire [[joffrey-baratheon|Joffrey]] o [[tywin-lannister|Tywin]] e mettere fine alla guerra. Nel bosco lei, Gendry e [[hot-pie|Frittella]] incontrano una banda di fuorilegge, la Fratellanza senza vessilli, guidata da [[thoros-of-myr|Thoros di Myr]], che li porta in una locanda e dà loro da mangiare. Arya insiste di saper usare la spada, ma quando incrocia la spada con Thoros lui la disarma subito. Poi altri fuorilegge portano dentro un prigioniero, [[sandor-clegane|il Mastino]]. Arya cerca di sgattaiolare via, ma lui la vede e rivela a tutti chi è.',
+        en: 'On the road north from Harrenhal, [[gendry|Gendry]] scolds Arya for spending two of her three names on guards when she could have named [[joffrey-baratheon|Joffrey]] or [[tywin-lannister|Tywin]] and ended the war. In the forest she, Gendry and [[hot-pie|Hot Pie]] run into a band of outlaws, the Brotherhood Without Banners, led by [[thoros-of-myr|Thoros of Myr]], who takes them to an inn and feeds them. Arya insists she can use a sword, but when she fences with Thoros he disarms her at once. Then other outlaws bring in a captive, [[sandor-clegane|the Hound]]. Arya tries to slip away, but he spots her and tells everyone who she is.',
+      },
+    ),
+    onScreen(
+      [23, 161],
+      { it: 'Il lupo di pane', en: 'The bread wolf' },
+      {
+        it: 'Mentre i fuorilegge si preparano a lasciare la locanda, [[thoros-of-myr|Thoros]] dice ad Arya che lei e [[gendry|Gendry]] non sono prigionieri: le Terre dei Fiumi in guerra non sono un posto sicuro per la figlia di Ned Stark. Arya vede caricare [[sandor-clegane|il Mastino]] su un carro per prigionieri e gli chiede se ricorda l’ultima volta che è stato lì. Le locande povere sono tutte uguali, risponde lui. [[hot-pie|Frittella]] resta a fare il pane alla locanda, e regala ad Arya una pagnotta a forma di meta-lupo. Mentre si allontana a cavallo, Arya ne addenta un pezzo e si volta a gridargli che è buonissima.',
+        en: 'As the outlaws get ready to leave the inn, [[thoros-of-myr|Thoros]] tells Arya that she and [[gendry|Gendry]] are not prisoners: the war-torn riverlands are simply no safe place for Ned Stark’s daughter. Arya sees [[sandor-clegane|the Hound]] loaded into a prisoner cart and asks him if he remembers the last time he was here. All poor inns look the same, he answers. [[hot-pie|Hot Pie]] stays behind to bake at the inn, and gives Arya a loaf of bread shaped like a direwolf. Riding away, she bites into it and turns to shout back that it is very good.',
+      },
+    ),
+    onScreen(
+      [24, 178],
+      { it: 'L’accusa', en: 'The accusation' },
+      {
+        it: 'Arya e [[gendry|Gendry]] vengono portati incappucciati in una grotta, il rifugio della Fratellanza, con [[sandor-clegane|il Mastino]] in catene. Lì il capo dei fuorilegge, [[beric-dondarrion|Beric Dondarrion]], lo processa per i crimini dei Lannister, e Sandor risponde che i peggiori sono di suo fratello, non suoi. Allora Arya prende la parola. Lo accusa di aver ucciso il suo amico [[mycah|Mycah]], il garzone del macellaio, e di averne caricato il corpo sul cavallo come un cervo. Sandor lo ammette: non era nella posizione di discutere gli ordini del principe Joffrey. La Fratellanza lo accusa dell’omicidio, e Beric lo affronterà di persona in un processo per combattimento.',
+        en: 'Arya and [[gendry|Gendry]] are led hooded into a cave, the Brotherhood’s hideout, with [[sandor-clegane|the Hound]] in bonds. There the outlaws’ leader, [[beric-dondarrion|Beric Dondarrion]], tries him for the Lannisters’ crimes, and Sandor answers that the worst of them were his brother’s, not his. Then Arya speaks up. She accuses him of killing her friend [[mycah|Mycah]], the butcher’s boy, and slinging his body over his horse like a deer. Sandor admits it: he was in no place to question Prince Joffrey’s orders. The Brotherhood charges him with the murder, and Beric will face him himself in a trial by combat.',
+      },
+    ),
+    onScreen(
+      [25, 183],
+      { it: 'Un uomo senza testa', en: 'A man without a head' },
+      {
+        it: 'Durante il processo per combattimento Arya invoca a gran voce la morte del [[sandor-clegane|Mastino]]. Lui uccide [[beric-dondarrion|Beric]], e mentre spegne lo scudo in fiamme Arya afferra un pugnale per finirlo, ma [[gendry|Gendry]] la ferma. [[thoros-of-myr|Thoros]] riporta Beric in vita, e il Mastino è libero, con disgusto di Arya. Quella notte Thoros ammette che vogliono chiedere un riscatto alla famiglia di lei a Delta delle Acque. Beric le mostra le cicatrici: è morto sei volte. Arya chiede a Thoros se potrebbe riportare in vita un uomo senza testa. Lui non crede che funzioni così, e Beric non augurerebbe la sua vita al padre di Arya. Lei sì.',
+        en: 'During the trial by combat Arya calls out for [[sandor-clegane|the Hound]]’s death. He kills [[beric-dondarrion|Beric]], and while he puts out his burning shield she grabs a dagger to finish him, but [[gendry|Gendry]] stops her. [[thoros-of-myr|Thoros]] brings Beric back to life, and the Hound goes free, to Arya’s disgust. That night Thoros admits that they mean to ransom her to her family at Riverrun. Beric shows her his scars: he has died six times. Arya asks Thoros whether he could bring back a man without a head. He does not think it works that way, and Beric would not wish his life on her father. She would.',
+      },
+    ),
+    onScreen(
+      [26, 187],
+      { it: 'La strega rossa', en: 'The red witch' },
+      {
+        it: 'Un arciere della Fratellanza sta insegnando ad Arya a tirare con l’arco quando lei vede qualcuno dietro il bersaglio: [[melisandre|Melisandre]], con alcuni uomini di [[stannis-baratheon|Stannis]]. La sacerdotessa rossa dice che al Signore della Luce serve qualcuno che i fuorilegge hanno, e i suoi uomini prendono [[gendry|Gendry]]. Arya protesta, tanto più quando vede Melisandre dare alla Fratellanza due pesanti sacchi d’oro in cambio. La chiama strega. Melisandre la guarda negli occhi e ci vede molti altri occhi, occhi che Arya chiuderà per sempre. Si rivedranno, le dice.',
+        en: 'An archer of the Brotherhood is teaching Arya to shoot a bow when she spots someone behind her target: [[melisandre|Melisandre]], with a few of [[stannis-baratheon|Stannis]]’s men. The red priestess says the Lord of Light needs someone the outlaws have, and her men take [[gendry|Gendry]]. Arya protests, all the more when she sees Melisandre give the Brotherhood two heavy sacks of gold for him. She calls her a witch. Melisandre looks into her eyes and sees many other eyes there, eyes that Arya will shut forever. They will meet again, she tells her.',
+      },
+    ),
+    onScreen(
+      [27, 187],
+      { it: 'Il Mastino nel bosco', en: 'The Hound in the woods' },
+      {
+        it: 'Arya è furiosa con la Fratellanza per aver venduto [[gendry|Gendry]]. Quando [[beric-dondarrion|Beric]] dice che era la volontà dell’unico vero dio, lei risponde che l’unico dio in cui crede è la Morte. Poi Beric decide di rimandare il viaggio verso Delta delle Acque, per assalire un gruppo di soldati Lannister e prendersi armi e armature. Arya dà ai fuorilegge degli ipocriti e scappa nella notte, sperando che i Lannister li uccidano tutti. Sfugge alla Fratellanza, ma [[sandor-clegane|il Mastino]], che la aspettava nascosto, la afferra e la porta via.',
+        en: 'Arya is angry with the Brotherhood for selling [[gendry|Gendry]]. When [[beric-dondarrion|Beric]] calls it the will of the one true god, she answers that the only god she believes in is Death. Then Beric decides to put off taking her to Riverrun, to raid a group of Lannister soldiers for their arms and armour. Arya calls the outlaws hypocrites and runs off into the night, hoping the Lannisters will kill them all. She gets away from the Brotherhood, but [[sandor-clegane|the Hound]], lying in wait, snatches her up and carries her off.',
+      },
+    ),
+    onScreen(
+      [28, 191],
+      { it: 'Un colpo solo', en: 'One chance' },
+      {
+        it: 'Prigioniera del [[sandor-clegane|Mastino]], una notte Arya gli sta sopra con un sasso mentre lui sembra dormire. Lui apre gli occhi: ha un solo colpo per ucciderlo, e se fallisce le spezzerà le mani. In viaggio lei tiene il broncio e rifiuta il cibo che lui le offre. Lui le dice che poteva capitarle di peggio, e che una volta ha salvato [[sansa-stark|Sansa]] da uomini che volevano violentarla. Arya dice che mente. Alla Forca Rossa scopre che non la sta riportando ad Approdo del Re ma alle Torri Gemelle, per chiedere un riscatto alla madre e al fratello di lei alle nozze dello zio.',
+        en: 'Now [[sandor-clegane|the Hound]]’s captive, Arya stands over him one night with a rock while he seems asleep. He opens his eyes: she has one chance to kill him, and if she fails he will break her hands. On the road she sulks and refuses the food he offers. He tells her she could have been taken by far worse, and that he once saved [[sansa-stark|Sansa]] from men who would have raped her. Arya says he is lying. At the Red Fork she learns he is not taking her back to King’s Landing but to the Twins, to ransom her to her mother and brother at her uncle’s wedding.',
+      },
+    ),
+    onScreen(
+      [29, 196],
+      { it: 'Alle porte delle Torri Gemelle', en: 'At the gates of the Twins' },
+      {
+        it: 'Sulla strada per le Torri Gemelle [[sandor-clegane|il Mastino]] stende un allevatore di maiali e sguaina un pugnale per ucciderlo. Arya lo supplica di non farlo, e lui cede. Vicino al castello Arya gli dice di sapere che lui ha paura del fuoco, e che un giorno lo pugnalerà in un occhio. Al cancello le guardie dei Frey li mandano via: il banchetto è finito. Arya sgattaiola via e si nasconde tra i soldati Stark proprio mentre dal castello escono uomini che li massacrano. Vede dei balestrieri uccidere [[grey-wind|Vento Grigio]] nella sua gabbia. Corre verso il castello, ma il Mastino la fa svenire con un colpo e la porta via.',
+        en: 'On the way to the Twins, [[sandor-clegane|the Hound]] knocks out a hog farmer and draws a dagger to kill him. Arya begs him not to, and he relents. Near the castle she tells him she knows he fears fire, and that one day she will stab him through the eye. At the gate the Frey guards turn them away: the feast is over. Arya slips off and hides among the Stark soldiers just as men pour out of the castle to kill them. She sees crossbowmen shoot [[grey-wind|Grey Wind]] in his cage. She runs for the castle, but the Hound knocks her unconscious and carries her away.',
+      },
+    ),
+    onScreen(
+      [30, 196],
+      { it: 'Il primo uomo', en: 'The first man' },
+      {
+        it: 'Arya rinviene sul cavallo del [[sandor-clegane|Mastino]], che attraversa il massacro con una bandiera dei Frey. Vede i Frey portare in parata il corpo di suo fratello [[robb-stark|Robb]], con la testa di [[grey-wind|Vento Grigio]] cucita al posto della sua. Più avanti passano accanto a dei soldati Frey attorno a un fuoco, e uno si vanta di averlo fatto. Arya chiede di scaldarsi, offre la moneta che le ha dato [[jaqen-hghar|Jaqen]], la lascia cadere e, quando l’uomo si china, lo pugnala al collo. Il Mastino uccide gli altri tre. Il coltello era suo. È il suo primo uomo, dice Arya, e sussurra “valar morghulis”.',
+        en: 'Arya comes to on [[sandor-clegane|the Hound]]’s horse as he rides through the massacre under a Frey banner. She sees the Freys parade the body of her brother, [[robb-stark|Robb]], with [[grey-wind|Grey Wind]]’s head sewn on in place of his own. Further on they pass Frey soldiers at a fire, one of them boasting that he did it. Arya asks to warm herself, offers the coin [[jaqen-hghar|Jaqen]] gave her, drops it, and when the man bends for it she stabs him in the neck. The Hound kills the other three. The knife was his. It is her first man, she says, and she whispers “valar morghulis”.',
+      },
+    ),
+    // Stage 3 (#1662), the books': one story for each Arya chapter, from
+    // Arya I (site chapter 147) to Arya XI (196), each at the episode where
+    // the show tells the same stretch of the road.
+    inBooks(
+      [22, 147],
+      { it: 'Il sogno del lupo', en: 'The wolf dream' },
+      {
+        it: 'Arya, [[gendry|Gendry]] e [[hot-pie|Frittella]] cavalcano verso nord da Harrenhal su tre cavalli rubati, evitando i lupi e passando per un villaggio bruciato. Gendry sa chi è davvero Arya; Frittella no. Con la mappa rubata a [[roose-bolton|Roose Bolton]], Arya vuole trovare il Tridente e seguire la Forca Rossa fino a Delta delle Acque, ma non riesce a riconoscere sulla mappa i fiumi che attraversano. Una notte, mentre Gendry fa la guardia, sogna di essere una lupa. Il suo branco assale quattro dei Bravi Camerati che li inseguono sotto la pioggia, e lei strappa il braccio all’ultimo, Iggo.',
+        en: 'Arya, [[gendry|Gendry]] and [[hot-pie|Hot Pie]] ride north from Harrenhal on three stolen horses, evading wolves and passing through a burned village. Gendry knows who she really is; Hot Pie does not. With the map she stole from [[roose-bolton|Roose Bolton]], Arya means to find the Trident and follow the Red Fork to Riverrun, but she cannot tell which rivers on it they are crossing. One night, while Gendry keeps watch, she dreams she is a wolf. Her pack falls on four of the Brave Companions riding after them in the rain, and she tears the arm off the last of them, Iggo.',
+      },
+    ),
+    inBooks(
+      [22, 157],
+      { it: 'Riconosciuta alla locanda', en: 'Known at the inn' },
+      {
+        it: 'Vicino al Tridente tre fuorilegge trovano Arya, [[gendry|Gendry]] e [[hot-pie|Frittella]]: [[tom-of-sevenstreams|Tom di Settecorrenti]], [[lem|Lem]] e [[anguy|Anguy]]. Frittella dice il suo nome, ma Arya e Gendry ne danno di falsi, e lei nega di servire i Bolton nonostante lo stemma sul farsetto. Dopo che Anguy ha mostrato la sua abilità con l’arco, i ragazzi devono seguirli a una locanda, dove Tom paga i loro cavalli con una promessa scritta. Quando dei soldati scendono per la strada, Arya sbatte un boccale in faccia a Lem e prova a scappare. Tra gli uomini che entrano riconosce [[harwin|Harwin]], un uomo di suo padre, e lui riconosce lei e grida il suo vero nome.',
+        en: 'By the Trident three outlaws find Arya, [[gendry|Gendry]] and [[hot-pie|Hot Pie]]: [[tom-of-sevenstreams|Tom of Sevenstreams]], [[lem|Lem]] and [[anguy|Anguy]]. Hot Pie gives his name, but Arya and Gendry give false ones, and she denies serving the Boltons despite the sigil on her doublet. After Anguy shows his skill with a bow, the three must go with the outlaws to an inn, where Tom pays for their horses with a promise on paper. When soldiers come down the road, Arya slams a tankard into Lem’s face and tries to run. Among the men who come in she knows [[harwin|Harwin]], her father’s man, and he knows her and calls out her real name.',
+      },
+    ),
+    inBooks(
+      [23, 161],
+      { it: 'Verso lord Beric', en: 'To Lord Beric' },
+      {
+        it: 'Ad Arya manca [[hot-pie|Frittella]], che è rimasto alla locanda a fare il fornaio. Lei ha raccontato a [[harwin|Harwin]] come il padre di lui, [[hullen|Hullen]], è stato ucciso quando hanno arrestato il padre di lei, e Harwin le racconta di come gli uomini di lord [[beric-dondarrion|Beric]] siano partiti contro [[gregor-clegane|Gregor Clegane]] finendo in una trappola, e abbiano continuato a combattere come fuorilegge in nome di re Robert. Un mattino la banda lascia la strada. Quando Arya si accorge che vanno a sud e non a ovest, verso Delta delle Acque, i fuorilegge ammettono di portarla da lord Beric, come fanno con tutti i prigionieri di nobile nascita. Lei prova a fuggire a cavallo, ma Harwin la riprende e le chiede scusa: ora appartiene a una fratellanza fedele a Beric.',
+        en: 'Arya misses [[hot-pie|Hot Pie]], who has stayed at the inn as a baker. She has told [[harwin|Harwin]] how his father, [[hullen|Hullen]], was killed when her own father was arrested, and Harwin tells her how Lord [[beric-dondarrion|Beric]]’s men rode out against [[gregor-clegane|Gregor Clegane]] into a trap, and kept fighting as outlaws in King Robert’s name. One morning the band leaves the road. When Arya sees they are heading south, not west to Riverrun, the outlaws admit they are taking her to Lord Beric, as they do with every highborn captive. She tries to ride off, but Harwin catches her and apologizes: he now belongs to a brotherhood loyal to Beric.',
+      },
+    ),
+    inBooks(
+      [23, 166],
+      { it: 'Il vestito strappato', en: 'The torn dress' },
+      {
+        it: 'I fuorilegge cercano lord [[beric-dondarrion|Beric]] ovunque, ma sentono solo voci sulla sua morte, e intendono chiedere un riscatto per Arya a Delta delle Acque dopo aver trovato lui e [[thoros-of-myr|Thoros]]. A Cuore Alto Arya sente di nascosto una vecchia nana raccontare i suoi sogni a [[lem|Lem]], [[tom-of-sevenstreams|Tom di Settecorrenti]] e [[greenbeard|Barbaverde]]. A Sala delle Ghiande lady Smallwood le regala un vestito. Nella forgia del castello [[gendry|Gendry]] le spiega che Thoros era un ciarlatano, e che la sua spada fiammeggiante era una spada qualunque accesa con l’altofuoco. Arya strappa il vestito azzuffandosi per gioco con lui. Prima di partire lady Smallwood le dà gli abiti di suo figlio morto, e Arya, vergognandosi, le chiede scusa.',
+        en: 'The outlaws look everywhere for Lord [[beric-dondarrion|Beric]] but hear only rumours of his death, and they mean to ransom Arya at Riverrun once they have found him and [[thoros-of-myr|Thoros]]. At High Heart Arya overhears an old dwarf woman telling [[lem|Lem]], [[tom-of-sevenstreams|Tom of Sevenstreams]] and [[greenbeard|Greenbeard]] her dreams. At Acorn Hall Lady Smallwood gives her a dress. In the castle forge [[gendry|Gendry]] tells her that Thoros was a charlatan, whose flaming sword was an ordinary sword set alight with wildfire. Arya tears the dress in a playful fight with him. Before they leave, Lady Smallwood gives her clothes that belonged to her dead son, and Arya, ashamed, apologizes.',
+      },
+    ),
+    inBooks(
+      [24, 173],
+      { it: 'Il prigioniero del Cacciatore', en: 'The Huntsman’s prisoner' },
+      {
+        it: 'A Tempio di Pietra [[harwin|Harwin]] racconta ad Arya la battaglia delle Campane, combattuta nelle strade della città, che a detta di re Robert fu vinta dal padre di lei. Arya è sconvolta dagli uomini del Nord che muoiono di fame nelle gabbie per i corvi, catturati dal [[mad-huntsman|Cacciatore Pazzo]], e dà da bere a uno di loro. [[anguy|Anguy]] pone fine alle sofferenze dei sopravvissuti. I fuorilegge passano la notte in un bordello, dove un vecchio fa delle avances ad Arya e [[gendry|Gendry]] lo manda via. Nella notte un trambusto li sveglia, e vedono il Cacciatore Pazzo portare in città un prigioniero in catene. Arya lo riconosce: è [[sandor-clegane|Sandor Clegane]].',
+        en: 'At Stoney Sept [[harwin|Harwin]] tells Arya about the Battle of the Bells, fought in the town’s streets, which King Robert always said her father won. Arya is disturbed by the northmen starving in crow cages, caught by the [[mad-huntsman|Mad Huntsman]], and gives one of them water. [[anguy|Anguy]] puts the survivors out of their misery. The outlaws spend the night at a brothel, where an old man makes an advance at Arya and [[gendry|Gendry]] warns him away. In the night a commotion wakes them, and they watch the Mad Huntsman bring a prisoner in chains into the town. Arya knows him: [[sandor-clegane|Sandor Clegane]].',
+      },
+    ),
+    inBooks(
+      [25, 178],
+      { it: 'Il giudizio della collina cava', en: 'Judged in the hollow hill' },
+      {
+        it: 'Arya e [[gendry|Gendry]] arrivano bendati alla collina cava, dove [[sandor-clegane|Sandor Clegane]] viene portato legato davanti a [[thoros-of-myr|Thoros]], un uomo cambiato, e a lord [[beric-dondarrion|Beric]]. Beric sconvolge Arya: magrissimo, senza un occhio, con il cranio in parte sfondato e il segno di un cappio sul collo. Quando Beric chiede le accuse, il Mastino le scarica su suo fratello, ma Arya lo accusa di aver ucciso [[mycah|Mycah]], e lui non lo nega. Beric lo condanna a un processo per combattimento contro Beric stesso. Il Mastino lo squarcia dalla spalla allo sterno e ammette davanti ad Arya di aver ucciso il ragazzo. Poi Beric ricompare, vivo, appoggiato a Thoros.',
+        en: 'Arya and [[gendry|Gendry]] ride blindfolded to the hollow hill, where [[sandor-clegane|Sandor Clegane]] is brought bound before [[thoros-of-myr|Thoros]], a changed man, and Lord [[beric-dondarrion|Beric]]. Beric appals Arya: stick thin, missing an eye, part of his skull crushed in, a noose scar around his neck. When Beric asks for charges, the Hound lays the crimes at his brother’s feet, but Arya accuses him of killing [[mycah|Mycah]], and he does not deny it. Beric sentences him to a trial by battle against Beric himself. The Hound cuts him from shoulder to breastbone, and admits to Arya that he killed the boy. Then Beric appears again, alive, leaning on Thoros.',
+      },
+    ),
+    inBooks(
+      [25, 183],
+      { it: 'Sei volte', en: 'Six times' },
+      {
+        it: 'Arya guarda lord [[beric-dondarrion|Beric]] e [[thoros-of-myr|Thoros]] combattere con le spade in fiamme contro i Bravi Camerati, in un monastero che brucia, e dopo i fuorilegge impiccano i mercenari. È arrabbiata perché Beric ha lasciato andare [[sandor-clegane|Sandor Clegane]] dopo avergli preso l’oro. Quella notte Beric chiede a Thoros quante volte lo ha riportato indietro: sei, dice Thoros, per volere del Signore della Luce, e la settima potrebbe essere la fine per tutti e due. Beric fatica a ricordare il suo passato. I fuorilegge vogliono chiedere un riscatto per Arya a sua madre o a suo fratello. [[gendry|Gendry]] si unisce a loro come fabbro, e Beric lo nomina cavaliere.',
+        en: 'Arya watches Lord [[beric-dondarrion|Beric]] and [[thoros-of-myr|Thoros]] fight the Brave Companions with flaming swords at a burning septry, and afterwards the outlaws hang the sellswords. She is angry that Beric let [[sandor-clegane|Sandor Clegane]] go after taking his gold. That night Beric asks Thoros how many times he has brought him back: six, says Thoros, by the will of the Lord of Light, and the seventh may be the end of them both. Beric has trouble remembering his past. The outlaws mean to ransom Arya to her mother or her brother. [[gendry|Gendry]] joins them as their smith, and Beric knights him.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'Nel bosco di notte', en: 'Into the woods at night' },
+      {
+        it: 'A Cuore Alto il [[ghost-of-high-heart|Fantasma di Cuore Alto]] chiama Arya figlia del sangue e cuore oscuro, e la scaccia; poi dice ai fuorilegge di cercare la madre di Arya alle Torri Gemelle, dove ci sarà un matrimonio. [[edric-dayne|Edric Dayne]] racconta ad Arya che il padre di lei amava sua zia Ashara, e [[harwin|Harwin]] le dice di lasciar perdere. [[thoros-of-myr|Thoros]] vede nelle fiamme che Delta delle Acque sarà presto attaccata. Arya decide che uomini che vogliono rivenderla alla sua famiglia per un riscatto non possono essere il suo branco. Quella notte, mentre gli altri dormono, scivola via e corre nel bosco, dove [[sandor-clegane|il Mastino]] la cattura.',
+        en: 'At High Heart the [[ghost-of-high-heart|Ghost of High Heart]] calls Arya a blood child and a dark heart, and bids her leave; then she tells the outlaws to seek Arya’s mother at the Twins, where there is to be a wedding. [[edric-dayne|Edric Dayne]] tells Arya that her father loved his aunt Ashara, and [[harwin|Harwin]] tells her to let it lie. [[thoros-of-myr|Thoros]] sees in his flames that Riverrun will soon be attacked. Arya decides that men who mean to ransom her to her family cannot be her pack. That night, while the others sleep, she slips away and runs through the woods, where [[sandor-clegane|the Hound]] catches her.',
+      },
+    ),
+    inBooks(
+      [28, 191],
+      { it: 'Verso le Torri Gemelle', en: 'Bound for the Twins' },
+      {
+        it: 'Una notte Arya cerca di uccidere [[sandor-clegane|il Mastino]] con un sasso mentre dorme, ma lui si sveglia e glielo toglie di mano. A Città di Lord Harroway il fiume è in piena, e lui fa passare loro due dall’altra parte dando ai traghettatori la promessa scritta di lord Beric invece delle monete. Arya gli dice che una volta il fratello di lui l’aveva catturata, e il Mastino ride perché [[gregor-clegane|Gregor]] non ha mai saputo chi aveva preso. Dalla faccia di Arya capisce che lei e la sorella non vanno d’accordo. Forse è un mostro, dice, ma ha salvato [[sansa-stark|Sansa]] dalla folla. Sta portando Arya alle Torri Gemelle, per chiederne il riscatto a [[robb-stark|Robb]] e forse entrare al suo servizio.',
+        en: 'One night Arya tries to kill [[sandor-clegane|the Hound]] with a rock while he sleeps, but he wakes and takes it from her. At Lord Harroway’s Town the river is in flood, and he gets the ferrymen to take them across with Lord Beric’s promise on paper instead of coin. Arya tells him his brother once caught her, and the Hound laughs that [[gregor-clegane|Gregor]] never knew who he had. From her face he sees that she and her sister do not get along. Maybe he is a monster, he says, but he saved [[sansa-stark|Sansa]] from the mob. He is taking Arya to the Twins to ransom her to [[robb-stark|Robb]], and perhaps to take service with him.',
+      },
+    ),
+    inBooks(
+      [29, 194],
+      { it: 'Carne di maiale per la festa', en: 'Pork for the feast' },
+      {
+        it: 'Per arrivare alle Torri Gemelle [[sandor-clegane|il Mastino]] ruba a un contadino il carro e i barili, e lui e Arya si fingono contadini che portano carne di maiale al banchetto di nozze. Il Mastino convince degli esploratori dei Frey a lasciarli passare, e degli uomini del Nord al servizio dei Bolton li mandano a cercare un certo Sedgekins. Nei padiglioni dei soldati Arya riconosce alcuni stemmi, ma nessuna persona. I soldati brindano al Giovane Lupo e alla regina Jeyne, un nome che Arya non conosce. Lei vorrebbe fermarsi lì, tra gli uomini del Nord, ma il Mastino vuole solo il fratello di lei, e si dirige al castello.',
+        en: 'To reach the Twins, [[sandor-clegane|the Hound]] robs a farmer of his wagon and casks, and he and Arya pose as farmers bringing pork to the wedding feast. He talks their way past Frey outriders, and northmen sworn to the Boltons send them to find a man called Sedgekins. In the soldiers’ pavilions Arya recognizes some coats of arms, but nobody she knows. The soldiers drink to the Young Wolf and to Queen Jeyne, a name Arya does not know. She wants to stop there, among the northmen, but the Hound wants only her brother, and heads for the castle.',
+      },
+    ),
+    inBooks(
+      [29, 196],
+      { it: 'Troppo tardi', en: 'Too late' },
+      {
+        it: 'Mentre Arya e [[sandor-clegane|il Mastino]] si avvicinano al castello, il cancello si apre ed escono cavalieri armati, diretti ai padiglioni dove l’esercito degli Stark festeggia le nozze. Arya sente un lupo ululare e una musica che le sembra di riconoscere. I padiglioni, preparati per crollare, cadono e prendono fuoco mentre i cavalieri attaccano gli uomini del Nord. Degli uomini dei Frey li vedono, e i due devono difendersi. Arya vuole raggiungere sua madre e suo fratello nel castello, ma il Mastino le dice che sono già morti.',
+        en: 'As Arya and [[sandor-clegane|the Hound]] near the castle, the gate opens and armed riders come out toward the pavilions where the Stark host is celebrating the wedding. She hears a wolf howling and music she half recognizes. The pavilions, rigged to fall, collapse and burn as the riders attack the northmen. Frey men spot the two of them, and they have to defend themselves. Arya wants to reach her mother and brother in the castle, but the Hound tells her they are already dead.',
+      },
+    ),
   ],
   'jory-cassel': [
     inBoth(
@@ -7295,6 +8499,31 @@ export const season1Chronicles = {
       {
         it: 'Harwin segue [[eddard-stark|Eddard Stark]] ad Approdo del Re. Quando dei contadini accusano ser Gregor Clegane di aver devastato i loro villaggi, Eddard, come Primo Cavaliere del Re, manda lord [[beric-dondarrion|Beric Dondarrion]] e Thoros di Myr con un gruppo di uomini a fare giustizia. Harwin parte con loro.',
         en: 'Harwin follows [[eddard-stark|Eddard Stark]] to King’s Landing. When peasants accuse Ser Gregor Clegane of ravaging their villages, Eddard, as Hand of the King, sends Lord [[beric-dondarrion|Beric Dondarrion]] and Thoros of Myr with a company of men to bring him to justice. Harwin rides with them.',
+      },
+    ),
+    // Stage 3 (#1662), the books' alone, as his record is.
+    inBooks(
+      [22, 157],
+      { it: 'L’uomo di suo padre', en: 'Her father’s man' },
+      {
+        it: 'Harwin è tra gli uomini malvestiti che entrano nella locanda dove [[tom-of-sevenstreams|Tom di Settecorrenti]], [[lem|Lem]] e [[anguy|Anguy]] hanno portato [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]]. Arya, che ha appena colpito Lem con un boccale e ha cercato di scappare, lo riconosce: era uno degli uomini di suo padre a Grande Inverno. Dopo un po’ anche Harwin riconosce lei, e grida il suo vero nome, con sorpresa di tutti nella locanda.',
+        en: 'Harwin is among the ragged men who come into the inn where [[tom-of-sevenstreams|Tom of Sevenstreams]], [[lem|Lem]] and [[anguy|Anguy]] have brought [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]]. Arya, who has just hit Lem with a tankard and tried to run, recognizes him: he was one of her father’s men at Winterfell. After a while Harwin recognizes her too, and calls out her real name, to the surprise of everyone in the inn.',
+      },
+    ),
+    inBooks(
+      [23, 161],
+      { it: 'Fedele a lord Beric', en: 'Loyal to Lord Beric' },
+      {
+        it: '[[arya-stark|Arya]] racconta a Harwin come il padre di lui, [[hullen|Hullen]], è stato ucciso quando hanno arrestato il padre di lei. Harwin a sua volta le racconta di come lui e gli altri uomini di lord [[beric-dondarrion|Beric]] siano partiti contro [[gregor-clegane|Gregor Clegane]], siano finiti in una trappola a Mummer’s Ford e abbiano perso quasi tutti i centoventi. Da allora i superstiti combattono come fuorilegge in nome di re Robert. Quando Arya scopre che la banda la porta da Beric e non a Delta delle Acque, e prova a fuggire a cavallo, Harwin la riprende. Le chiede scusa: ora appartiene a una fratellanza fedele a Beric, che protegge la gente comune.',
+        en: '[[arya-stark|Arya]] tells Harwin how his father, [[hullen|Hullen]], was killed when her own father was arrested. In turn Harwin tells her how he and the other men of Lord [[beric-dondarrion|Beric]]’s company rode out against [[gregor-clegane|Gregor Clegane]], fell into a trap at the Mummer’s Ford and lost most of the hundred and twenty. Since then the survivors have fought on as outlaws in King Robert’s name. When Arya learns the band is taking her to Beric, not to Riverrun, and tries to ride off, Harwin catches her. He apologizes: he now belongs to a brotherhood loyal to Beric, which protects the smallfolk.',
+      },
+    ),
+    inBooks(
+      [27, 187],
+      { it: 'Lasciala stare', en: 'Let it lie' },
+      {
+        it: '[[edric-dayne|Edric Dayne]] ha detto ad [[arya-stark|Arya]] che il padre di lei amava sua zia Ashara, e Arya lo chiede a Harwin. Harwin conferma che Eddard e Ashara potrebbero essersi innamorati al torneo di Harrenhal, ma a quel tempo il fratello di Eddard, Brandon, era promesso a [[catelyn-stark|Catelyn]]. Ashara si è tolta la vita, dice, per il dolore per suo fratello. Poi chiede ad Arya di lasciar stare: sono morti, tutti quanti.',
+        en: '[[edric-dayne|Edric Dayne]] has told [[arya-stark|Arya]] that her father loved his aunt Ashara, and Arya asks Harwin about it. Harwin confirms that Eddard and Ashara may have fallen in love at the tourney at Harrenhal, but at that time Eddard’s brother Brandon was betrothed to [[catelyn-stark|Catelyn]]. Ashara killed herself, he says, out of grief for her own brother. Then he asks Arya to let it lie: they are dead, all of them.',
       },
     ),
   ],
@@ -7603,6 +8832,62 @@ export const season1Chronicles = {
         en: 'For three days Bran has lived as [[summer-direwolf|Summer]], watching Winterfell burn from the wolfswood, while his body lay hidden in the crypts. Jojen wakes him. They take swords from the tombs, [[hodor|Hodor]] shifts the stone from the door, and they find the castle in ashes and Maester [[luwin|Luwin]] dying in the godswood. After Luwin’s last counsel, Bran sets out north with Jojen, Meera, Hodor and Summer, while [[osha|Osha]] takes [[rickon-stark|Rickon]] another way. Winterfell is not dead, Bran thinks, only broken, like him.',
       },
     ),
+    onScreen(
+      [22, 153],
+      { it: 'Il ragazzo del sogno', en: 'The boy from the dream' },
+      {
+        it: 'In viaggio verso la Barriera con [[rickon-stark|Rickon]], [[osha|Osha]], [[hodor|Hodor]] e i meta-lupi, Bran sogna di nuovo il corvo con tre occhi. Prende la mira e lo manca, e un ragazzo che non conosce gli dice che non può colpire il corvo. Più tardi lo stesso ragazzo entra nel loro accampamento. Quando Osha gli arriva alle spalle con una lancia, la sorella di lui le punta un coltello alla gola. Sono [[jojen-reed|Jojen]] e [[meera-reed|Meera Reed]], venuti a proteggere i ragazzi Stark. Lungo la strada Jojen dice a Bran che Bran è un warg, e che è stato Jojen a raggiungerlo nel sogno.',
+        en: 'On the road north to the Wall with [[rickon-stark|Rickon]], [[osha|Osha]], [[hodor|Hodor]] and the direwolves, Bran dreams again of the three-eyed raven. He takes aim at it and misses, and a boy he does not know tells him he cannot shoot the raven. Later the same boy walks into their camp. When Osha creeps up behind him with a spear, his sister holds a knife to her throat. They are [[jojen-reed|Jojen]] and [[meera-reed|Meera Reed]], come to protect the Stark boys. On the road Jojen tells Bran that Bran is a warg, and that it was Jojen who reached him in his dream.',
+      },
+    ),
+    onScreen(
+      [24, 168],
+      { it: 'Seguire il corvo', en: 'Follow the raven' },
+      {
+        it: 'In un sogno condiviso con [[jojen-reed|Jojen]], Bran cammina nel bosco e vede di nuovo il corvo con tre occhi. Jojen gli dice che deve seguirlo, e quando il corvo si posa su un albero, seguirlo vuol dire arrampicarsi. Bran comincia a salire, ma il ricordo della caduta dalla torre di Grande Inverno lo terrorizza. Rivede la madre [[catelyn-stark|Catelyn]] che gli fa promettere di non arrampicarsi mai più, la promessa che ha infranto. Spaventato dalle grida di lei, Bran cade dall’albero. Lui e Jojen si svegliano nell’accampamento, delusi.',
+        en: 'In a dream he shares with [[jojen-reed|Jojen]], Bran walks through the woods and sees the three-eyed raven again. Jojen tells him he must follow it, and when the raven lands in a tree, following it means climbing. Bran starts up the tree, but the memory of his fall from the tower at Winterfell terrifies him. He sees his mother [[catelyn-stark|Catelyn]] making him promise never to climb again, the promise he broke. Frightened by her shouting, Bran falls from the tree. He and Jojen wake in their camp, disappointed.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'Il mulino nella tempesta', en: 'The mill in the storm' },
+      {
+        it: 'Il gruppo di Bran attraversa il Dono, terre buone e deserte a sud della Barriera, e si ripara da un temporale in un mulino abbandonato. Fuori, i bruti catturano un vecchio che alleva cavalli. Il tuono spaventa [[hodor|Hodor]], che si mette a gridare, e Bran, cercando di farlo tacere, entra nella sua mente e lo fa svenire. Su insistenza di [[jojen-reed|Jojen]] entra poi in [[summer-direwolf|Estate]], che insieme a [[shaggydog|Cagnaccio]] uccide due bruti che minacciano il fratellastro di Bran, [[jon-snow|Jon]]; Jon riesce a fuggire. Quella notte Bran manda [[rickon-stark|Rickon]] all’Ultimo Focolare con [[osha|Osha]] e Cagnaccio, mentre lui intende passare la Barriera con i Reed.',
+        en: 'Bran’s party crosses the Gift, good empty land south of the Wall, and shelters from a storm in an abandoned mill. Outside, wildlings capture an old man who breeds horses. The thunder frightens [[hodor|Hodor]] into shouting, and Bran, trying to quiet him, slips into his mind and knocks him out. At [[jojen-reed|Jojen]]’s urging he then enters [[summer-direwolf|Summer]], who with [[shaggydog|Shaggydog]] kills two wildlings threatening Bran’s half-brother [[jon-snow|Jon]]; Jon gets away. That night Bran sends [[rickon-stark|Rickon]] to Last Hearth with [[osha|Osha]] and Shaggydog, while he means to go beyond the Wall with the Reeds.',
+      },
+    ),
+    onScreen(
+      [30, 200],
+      { it: 'Attraverso il Forte della Notte', en: 'Through the Nightfort' },
+      {
+        it: 'Nel Forte della Notte abbandonato, Bran racconta a [[meera-reed|Meera]], [[jojen-reed|Jojen]] e [[hodor|Hodor]] la storia del Cuoco Ratto, un confratello dei Guardiani della notte che uccise un ospite sotto il suo tetto. Nella notte un rumore sveglia Bran, che desta gli altri mentre qualcosa esce dal pozzo. Meera lo sopraffà: è [[samwell-tarly|Sam]], con [[gilly|Gilly]]. Sam riconosce Hodor ed [[summer-direwolf|Estate]], e quindi Bran. Bran gli chiede di portarli oltre la Barriera. Sam protesta, ma mostra loro il passaggio e dà loro il suo vetro di drago, che può uccidere gli Estranei. Bran passa oltre la Barriera con i Reed e Hodor.',
+        en: 'At the abandoned Nightfort, Bran tells [[meera-reed|Meera]], [[jojen-reed|Jojen]] and [[hodor|Hodor]] the tale of the Rat Cook, a brother of the Watch who killed a guest under his roof. In the night a sound wakes Bran, and he rouses the others as something climbs out of the well. Meera overpowers it: it is [[samwell-tarly|Sam]], with [[gilly|Gilly]]. Sam recognises Hodor and [[summer-direwolf|Summer]], and so Bran. Bran asks him to take them beyond the Wall. Sam protests, but shows them the way through and gives them his dragonglass, which can kill White Walkers. Bran goes beyond the Wall with the Reeds and Hodor.',
+      },
+    ),
+    inBooks(
+      [22, 153],
+      { it: 'Dal corvo', en: 'To the crow' },
+      {
+        it: 'Nei panni di [[summer-direwolf|Estate]], Bran caccia nella Foresta del Lupo, sottomette un branco di lupi e comincia a mangiare il loro cervo, finché [[hodor|Hodor]] non lo sveglia. I viaggiatori si riposano in una vecchia torre di guardia, lontani dalla gente per paura degli uomini di ferro e di quelli dei Bolton. [[jojen-reed|Jojen]] rimprovera Bran perché si gode il lupo invece di esercitarsi: Bran ed Estate sono due creature diverse, e il corpo di Bran ha bisogno di lui. Poi Jojen dice che devono proseguire verso la Barriera. Bran deve trovare il corvo con tre occhi al di là, perché Jojen non ha più niente da insegnargli. [[meera-reed|Meera]] preferirebbe restare. Bran pensa ai castelli del Nord, ma vuole volare, e chiede di essere portato dal corvo.',
+        en: 'As [[summer-direwolf|Summer]], Bran hunts in the wolfswood, makes a wolf pack submit and starts to eat its deer, until [[hodor|Hodor]] wakes him. The travellers are resting in an old watchtower, keeping away from people for fear of ironmen and Bolton men. [[jojen-reed|Jojen]] scolds Bran for enjoying the wolf instead of practising: Bran and Summer are different beings, and Bran’s own body needs him. Then Jojen says they must go on to the Wall. Bran must find the three-eyed crow beyond it, because Jojen can teach him no more. [[meera-reed|Meera]] would rather stay. Bran thinks of the castles of the North, but he wants to fly, and asks to be taken to the crow.',
+      },
+    ),
+    inBooks(
+      [24, 168],
+      { it: 'Un uomo delle montagne', en: 'A man of the mountains' },
+      {
+        it: 'In viaggio verso nord tra le montagne, Bran racconta ai compagni dei clan che le abitano. Per sfuggire alla pioggia gelata si riparano in una grotta con un uomo dei clan, che divide con loro il suo cibo. Li avverte che nella Foresta del Lupo ci sono uomini di ferro, e che gli uomini del Bastardo di Bolton battono la strada del re, e che il Bastardo paga in oro le pelli di lupo. Guarda Bran ed [[summer-direwolf|Estate]] con aria d’intesa, e se ne va prima che si sveglino. Più tardi [[meera-reed|Meera]] racconta la storia del Cavaliere dell’Albero che Ride. Bran non l’ha mai sentita, e i Reed si stupiscono che suo padre non gliel’abbia mai raccontata.',
+        en: 'On the way north through the mountains, Bran tells his companions about the clans who live there. To escape the freezing rain they shelter in a cave with a man of the clans, who shares his food. He warns them that ironmen are in the wolfswood, and that the Bastard of Bolton’s men are hunting along the kingsroad, and that the Bastard pays gold for wolfskins. He looks knowingly at Bran and [[summer-direwolf|Summer]], and is gone before they wake. Later [[meera-reed|Meera]] tells the tale of the Knight of the Laughing Tree. Bran has never heard it, and the Reeds are surprised that his father never told it to him.',
+      },
+    ),
+    inBooks(
+      [29, 184],
+      { it: 'Corona della Regina', en: 'Queenscrown' },
+      {
+        it: 'Bran e gli altri raggiungono un villaggio deserto su un lago, con una torre su un’isola dove, dice Bran, un tempo soggiornò la buona regina Alysanne. Bran sa di una passerella nascosta appena sotto il pelo dell’acqua che porta fin lì. Passano la notte nella torre mentre infuria un temporale terribile, e Bran spiega che le porte della Barriera furono sbarrate quando i suoi castelli vennero abbandonati. Quando [[hodor|Hodor]] comincia a urlare per la paura dei tuoni, Bran lo raggiunge con la mente come fa con [[summer-direwolf|Estate]], e lo calma.',
+        en: 'Bran and the others reach an empty village on a lake, with a tower on an island where, Bran says, Good Queen Alysanne once stayed. He knows of a walkway hidden just beneath the water that leads to it. They spend the night in the tower while a terrible storm rages, and Bran explains that the gates through the Wall were sealed when its castles were abandoned. When [[hodor|Hodor]] starts to scream in fear of the thunder, Bran reaches out to him the way he does to [[summer-direwolf|Summer]], and calms him.',
+      },
+    ),
   ],
   'rickon-stark': [
     inBoth(
@@ -7694,6 +8979,14 @@ export const season1Chronicles = {
       {
         it: 'Rickon è fuggito da Grande Inverno con [[bran-stark|Bran]] e si è nascosto con lui nelle cripte. Dopo il saccheggio trovano il maestro [[luwin|Luwin]] morente nel parco degli dei. Luwin dice a [[osha|Osha]] di non tenere insieme i ragazzi: sono gli eredi di Robb, e vanno separati. Così Bran va a nord con i Reed e con [[hodor|Hodor]], mentre Osha porta Rickon e [[shaggydog|Cagnaccio]] per un’altra strada.',
         en: 'Rickon escaped Winterfell with [[bran-stark|Bran]] and hid with him in the crypts. After the sack they find Maester [[luwin|Luwin]] dying in the godswood. Luwin tells [[osha|Osha]] not to keep the boys together: they are the heirs of Robb, and must be separated. So Bran goes north with the Reeds and [[hodor|Hodor]], while Osha takes Rickon and [[shaggydog|Shaggydog]] another way.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'L’addio a Bran', en: 'Farewell to Bran' },
+      {
+        it: 'Rickon si ripara con il gruppo di [[bran-stark|Bran]] in un mulino abbandonato durante un temporale, mentre fuori ci sono i bruti. Attraverso i meta-lupi, Bran vede il loro fratellastro [[jon-snow|Jon]] battersi contro i bruti, e dice a Rickon che Jon è riuscito a fuggire. Bran vuole andare oltre la Barriera, e Rickon, un erede di Grande Inverno, deve essere messo al sicuro. Bran lo manda all’Ultimo Focolare, dalla Casa Umber, con [[osha|Osha]] e [[shaggydog|Cagnaccio]]. Rickon, in lacrime, saluta il fratello e parte nella notte.',
+        en: 'Rickon shelters with [[bran-stark|Bran]]’s party in an abandoned mill during a storm, while wildlings are outside. Through the direwolves, Bran sees their half-brother [[jon-snow|Jon]] fighting the wildlings, and tells Rickon that Jon got away. Bran means to go beyond the Wall, and Rickon, an heir to Winterfell, must be kept safe. Bran sends him to Last Hearth, the home of House Umber, with [[osha|Osha]] and [[shaggydog|Shaggydog]]. Rickon says a tearful farewell to his brother and leaves in the night.',
       },
     ),
   ],
@@ -7848,6 +9141,54 @@ export const season1Chronicles = {
       {
         it: 'Il maestro [[luwin|Luwin]] esorta Theon ad arrendersi, e più tardi a prendere il nero. Theon offre ai suoi uomini di ferro la scelta tra andarsene e morire al suo fianco; [[wex-pyke|Wex]] è il primo a schierarsi con lui. Al colloquio [[rodrik-cassel|ser Rodrik]] pretende il castello, e [[black-lorren|Black Lorren]] mostra sulle mura la figlia di Rodrik con un cappio al collo. Poi seicento uomini di Forte Terrore piombano sull’esercito di Rodrik e portano a Theon i cadaveri. Il loro capo è Reek, che dice di chiamarsi Ramsay Snow, stende Theon con un pugno e dà fuoco a Grande Inverno.',
         en: 'Maester [[luwin|Luwin]] urges Theon to yield, and later to take the black. Theon gives his ironborn the choice of leaving or dying beside him; [[wex-pyke|Wex]] steps to his side first. At the parley Ser [[rodrik-cassel|Rodrik]] demands the castle, and [[black-lorren|Black Lorren]] shows the daughter of Rodrik on the walls with a noose around her neck. Then six hundred Dreadfort men fall on Rodrik’s army and bring Theon the bodies. Their leader is Reek, who says his name is Ramsay Snow, punches Theon down and burns Winterfell.',
+      },
+    ),
+    onScreen(
+      [22, 284],
+      { it: 'Un salvatore nel buio', en: 'A rescuer in the dark' },
+      {
+        it: 'Theon è incatenato a una croce in una segreta, e non sa dove si trova. I suoi carcerieri, alcuni vestiti da uomini di ferro, gli strappano le unghie e gli piantano una vite nel piede, chiedendogli perché ha preso Grande Inverno. Lui dice la verità, che voleva fare colpo su [[balon-greyjoy|suo padre]], poi comincia a mentire: giura di odiare gli Stark e cerca di indovinare che cosa vogliano sentirsi dire. Quando se ne vanno, un giovane servitore allenta la vite e dice a Theon di essere stato mandato da [[asha-greyjoy|Yara]], la sorella di Theon, per liberarlo. Devono aspettare la notte. Gli rimette il sacco in testa, e Theon resta solo a invocare aiuto.',
+        en: 'Theon is chained to a cross in a dungeon, and does not know where he is. His captors, some in ironborn clothes, pry off his fingernails and drive a screw into his foot, asking why he took Winterfell. He tells the truth, that he wanted to impress [[balon-greyjoy|his father]], then starts to lie: he swears he hates the Starks and tries to guess what they want to hear. When they leave, a young servant loosens the screw and says that Theon’s sister [[asha-greyjoy|Yara]] has sent him to set Theon free. They must wait for nightfall. He puts the sack back over Theon’s head, and Theon is left alone, crying for help.',
+      },
+    ),
+    onScreen(
+      [23, 284],
+      { it: 'Verso est', en: 'Ride east' },
+      {
+        it: 'Prima dell’alba il giovane servitore libera Theon e gli dà acqua e un cavallo: deve andare verso est, dove lo aspetta sua sorella. Theon promette di farlo lord delle Isole di Ferro; qui non siamo nelle Isole di Ferro, risponde il giovane. I carcerieri gli danno la caccia nei boschi, lo chiudono tra due gruppi e lo fanno cadere da cavallo con un flagello. Lo inchiodano a terra, e il loro capo vuole violentarlo per punirlo della fuga. Poi le frecce abbattono gli uomini uno a uno: il giovane è tornato, e li uccide tutti.',
+        en: 'Before dawn the young servant cuts Theon free and gives him water and a horse: he is to ride east, where his sister is waiting. Theon promises to make him a lord of the Iron Islands; they are not in the Iron Islands, the young man answers. Theon’s captors hunt him through the woods, trap him between two groups and knock him from his horse with a flail. His captors pin him down, and their leader means to rape him as punishment for running. Then arrows cut the men down one by one: the young man has come back, and he kills them all.',
+      },
+    ),
+    onScreen(
+      [24, 284],
+      { it: 'Di nuovo sulla croce', en: 'Back to the cross' },
+      {
+        it: 'Il giovane che lo ha salvato dice a Theon che lo porta da [[asha-greyjoy|Yara]], sorella di Theon, a Deepwood Motte, passando per gli scoli, perché alcune guardie potrebbero tradire Theon. Mentre il giovane armeggia con le chiavi di un cancello, Theon crolla. [[balon-greyjoy|Balon]] di sicuro lo ha dato per morto, dice; il suo vero padre era [[eddard-stark|Eddard Stark]], e lui ha scelto la famiglia sbagliata. Confessa che i due ragazzi fatti uccidere e spacciati per [[bran-stark|Bran]] e [[rickon-stark|Rickon]] erano due orfani di una fattoria. Dentro, il giovane accende una torcia: è la stessa croce, nella stessa segreta. Entrano le guardie; lui dice loro che Theon ha ucciso i loro compagni, e lo fa legare di nuovo.',
+        en: 'The young man who saved Theon says he is taking him to Theon’s sister [[asha-greyjoy|Yara]] at Deepwood Motte, through the drains, since some of the guards may betray Theon. While the young man fumbles with the keys to a gate, Theon breaks down. [[balon-greyjoy|Balon]] has surely left him for dead, he says; [[eddard-stark|Eddard Stark]] was his real father, and he chose the wrong family. He admits that the two boys he had killed and passed off as [[bran-stark|Bran]] and [[rickon-stark|Rickon]] were orphans from a farm. Inside, the young man lights a torch: it is the same cross, in the same dungeon. Guards come in; he tells them Theon killed their comrades, and has him tied up again.',
+      },
+    ),
+    onScreen(
+      [26, 284],
+      { it: 'Un gioco', en: 'A guessing game' },
+      {
+        it: 'Uno squillo di corno sveglia Theon sulla croce. Il giovane gli versa l’acqua sul pavimento e gli propone un gioco: se Theon indovina chi è il giovane e dove si trovano, vince Theon; se invece Theon implora di farsi tagliare il dito, vince il giovane. Theon indovina che sono nel Nord, e ipotizza che il suo aguzzino sia un figlio di [[rickard-karstark|Rickard Karstark]] e che siano a Karhold. Il giovane gli lascia credere di aver indovinato, poi gli dice che avrebbe dovuto chiedersi se mentiva. Comincia a scuoiargli il mignolo: lo tortura, dice, solo per divertimento. Theon lo supplica di tagliargli il dito.',
+        en: 'A horn wakes Theon on his cross. The young man pours Theon’s water out on the floor and proposes a game: if Theon guesses who the young man is and where they are, Theon wins; if Theon begs to have his finger cut off, the young man wins. Theon guesses that they are in the North, and that his tormentor is a son of [[rickard-karstark|Rickard Karstark]] and they are at Karhold. The young man lets him believe he is right, then says Theon should have asked whether he was a liar. He starts to flay Theon’s little finger: he tortures him, he says, only for his own amusement. Theon begs him to cut the finger off.',
+      },
+    ),
+    onScreen(
+      [27, 284],
+      { it: 'La pietà', en: 'Mercy' },
+      {
+        it: 'Due giovani donne, [[myranda|Myranda]] e una compagna, liberano Theon dalla croce, lo stendono su un letto e lo accarezzano. Hanno sentito dire che l’erede di Pyke è ben dotato. Theon teme un altro inganno, ma cede quando Myranda gli sale sopra. Poi suona il solito corno ed entra il suo aguzzino. Theon cerca di fuggire e viene gettato a terra. Anche il giovane ha sentito quella voce, e tira fuori un coltello ricurvo. Theon implora pietà; questa è pietà, risponde il giovane, perché non lo ucciderà, lo cambierà soltanto. Due uomini tengono fermo Theon mentre il giovane lo evira.',
+        en: 'Two young women, [[myranda|Myranda]] and a companion, free Theon from the cross, lay him on a bed and fondle him. They have heard that the heir to Pyke is well endowed. Theon fears another trick, but gives in when Myranda straddles him. Then the familiar horn sounds and his tormentor walks in. Theon tries to escape and is knocked to the floor. The young man has heard the same tale, and draws a curved knife. Theon begs for mercy; this is mercy, the young man answers, since he will not kill Theon, only change him. Two men hold Theon down while the young man gelds him.',
+      },
+    ),
+    onScreen(
+      [30, 284],
+      { it: 'Un nome nuovo', en: 'A new name' },
+      {
+        it: 'Theon si risveglia sulla croce, con le brache insanguinate e ricucite. Il suo aguzzino mangia una salsiccia e ride di ciò che gli ha tolto. Theon lo supplica di ucciderlo. Vivo vale di più, risponde il giovane, e gli dà un nome nuovo: Reek, perché puzza. Per due volte Theon dice di chiamarsi Theon Greyjoy, e per due volte viene picchiato. Alla fine cede: si chiama Reek. Il suo aguzzino è il bastardo di [[roose-bolton|lord Bolton]], [[ramsay-snow|Ramsay Snow]], che manda ciò che gli ha tolto alla famiglia di Theon, a Pyke.',
+        en: 'Theon wakes on the cross, his trousers bloodied and sewn up. His tormentor eats a sausage and laughs about what he took from him. Theon begs to be killed. He is worth more alive, the young man answers, and gives him a new name: Reek, because he smells. Twice Theon says that his name is Theon Greyjoy, and twice he is beaten. At last he gives in: his name is Reek. His tormentor is [[roose-bolton|Lord Bolton]]’s bastard, [[ramsay-snow|Ramsay Snow]], who sends what he took to Theon’s family at Pyke.',
       },
     ),
   ],
@@ -8048,6 +9389,30 @@ export const season1Chronicles = {
         en: 'Hodor fled Winterfell with [[bran-stark|Bran]] in his basket, and hid with the others in the crypts. When they come out, it is Hodor who shifts the massive stone blocking the crypt door. They find the castle in ashes and Maester [[luwin|Luwin]] dying in the godswood. Afterwards Hodor goes north with Bran, Jojen, Meera and [[summer-direwolf|Summer]].',
       },
     ),
+    onScreen(
+      [29, 184],
+      { it: 'Il tuono', en: 'Thunder' },
+      {
+        it: 'Hodor si ripara con il gruppo di [[bran-stark|Bran]] in un mulino abbandonato durante un temporale. Fuori, i bruti catturano un vecchio. Il tuono terrorizza Hodor, e le sue grida rischiano di tradirli. [[jojen-reed|Jojen]] dice a Bran di farlo tacere, e Bran, senza volerlo, entra nella mente di Hodor e lo fa svenire. Quella notte [[rickon-stark|Rickon]] parte con [[osha|Osha]], e Hodor resta con Bran e i Reed.',
+        en: 'Hodor shelters with [[bran-stark|Bran]]’s party in an abandoned mill during a storm. Outside, wildlings capture an old man. The thunder terrifies Hodor, and his shouting threatens to give them away. [[jojen-reed|Jojen]] tells Bran to silence him, and Bran, without meaning to, enters Hodor’s mind and makes him pass out. That night [[rickon-stark|Rickon]] leaves with [[osha|Osha]], and Hodor stays with Bran and the Reeds.',
+      },
+    ),
+    onScreen(
+      [30, 200],
+      { it: 'Attraverso la Barriera', en: 'Through the Wall' },
+      {
+        it: 'Hodor raggiunge il Forte della Notte abbandonato con [[bran-stark|Bran]] e i Reed. Nella notte qualcosa esce dal pozzo; [[meera-reed|Meera]] lo sopraffà, ed è [[samwell-tarly|Sam]], con [[gilly|Gilly]]. Sam riconosce il gigantesco Hodor ed [[summer-direwolf|Estate]], e capisce così chi è Bran. Sam mostra loro il passaggio e dà loro il suo vetro di drago, e Hodor passa oltre la Barriera con Bran, Meera e [[jojen-reed|Jojen]].',
+        en: 'Hodor reaches the abandoned Nightfort with [[bran-stark|Bran]] and the Reeds. In the night something climbs out of the well; [[meera-reed|Meera]] overpowers it, and it is [[samwell-tarly|Sam]], with [[gilly|Gilly]]. Sam recognises the giant Hodor and [[summer-direwolf|Summer]], and so knows who Bran is. Sam shows them the way through and gives them his dragonglass, and Hodor goes beyond the Wall with Bran, Meera and [[jojen-reed|Jojen]].',
+      },
+    ),
+    inBooks(
+      [29, 184],
+      { it: 'Tuoni sul lago', en: 'Thunder over the lake' },
+      {
+        it: 'Hodor e i suoi compagni raggiungono un villaggio deserto su un lago, e per una passerella nascosta sotto il pelo dell’acqua arrivano a una torre su un’isola. Lì passano la notte mentre infuria un temporale terribile. Quando arrivano i tuoni, Hodor comincia a urlare di paura. [[bran-stark|Bran]] lo raggiunge con la mente come fa con [[summer-direwolf|Estate]], e calma il gigante.',
+        en: 'Hodor and his companions reach an empty village on a lake, and by a walkway hidden just beneath the water they come to a tower on an island. There they spend the night while a terrible storm rages. When the thunder comes, Hodor starts to scream in fear. [[bran-stark|Bran]] reaches out to him the way he does to [[summer-direwolf|Summer]], and calms the big man.',
+      },
+    ),
   ],
   'osha': [
     inBoth(
@@ -8162,6 +9527,30 @@ export const season1Chronicles = {
         en: 'Osha broke her oath to [[theon-greyjoy|Theon]] and fled Winterfell with the Stark boys; the direwolves were sent ahead to lay a false trail while the others doubled back to hide in the crypts. After the sack she takes from Lord Eddard’s tomb the sword [[mikken|Mikken]] forged for it. They find Maester [[luwin|Luwin]] dying, and he tells her the boys must be separated. Luwin asks her a boon, and she sends the others away. Then Osha sets off with [[rickon-stark|Rickon]] and [[shaggydog|Shaggydog]], while [[bran-stark|Bran]] goes north.',
       },
     ),
+    onScreen(
+      [22, 153],
+      { it: 'Sconosciuti nel bosco', en: 'Strangers in the woods' },
+      {
+        it: 'In viaggio verso nord con [[bran-stark|Bran]], [[rickon-stark|Rickon]], [[hodor|Hodor]] e i meta-lupi, quando Bran si sveglia da un brutto sogno Osha gli dice che hanno già abbastanza guai senza sogni oscuri. Quando un giovane sconosciuto entra nel loro accampamento, gli arriva alle spalle con una lancia appuntita, ma la sorella di lui la sorprende e le punta un coltello alla gola. Sono [[jojen-reed|Jojen]] e [[meera-reed|Meera Reed]], venuti a proteggere i ragazzi Stark. Osha non si fida di loro.',
+        en: 'On the road north with [[bran-stark|Bran]], [[rickon-stark|Rickon]], [[hodor|Hodor]] and the direwolves, Osha tells Bran, when he wakes from a bad dream, that they have enough problems without dark dreams. When a young stranger walks into their camp, she creeps up behind him with a sharpened spear, but his sister surprises her and holds a knife to her throat. They are [[jojen-reed|Jojen]] and [[meera-reed|Meera Reed]], come to protect the Stark boys. Osha does not trust them.',
+      },
+    ),
+    onScreen(
+      [27, 168],
+      { it: 'Niente per gli uomini', en: 'Nothing left for men' },
+      {
+        it: 'Osha continua a non fidarsi dei Reed, e quando [[jojen-reed|Jojen]] e [[meera-reed|Meera]] dicono di voler andare oltre la Barriera, inorridisce. Si rifiuta di andare. Ha perso il marito, che è risorto dalla morte e ha cercato di ucciderla. Nessuno di loro sa che cosa ci sia là, grida: non è rimasto niente per gli uomini. [[bran-stark|Bran]] dà ragione a Jojen: il corvo aspetta Bran dalla sua caduta dalla torre.',
+        en: 'Osha still distrusts the Reeds, and when [[jojen-reed|Jojen]] and [[meera-reed|Meera]] say they mean to go beyond the Wall, she is horrified. She refuses to go. She lost her husband, who rose from the dead and tried to kill her. None of them understand what lies there, she rages: there is nothing left for men. [[bran-stark|Bran]] sides with Jojen: the raven has been waiting for Bran since his fall from the tower.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'Verso l’Ultimo Focolare', en: 'To Last Hearth' },
+      {
+        it: 'Mentre il gruppo di [[bran-stark|Bran]] attraversa il Dono, Bran spiega che le razzie dei bruti hanno fatto fuggire i contadini, e Osha si sente a disagio. Si riparano da un temporale in un mulino abbandonato, e Bran, attraverso i meta-lupi, aiuta il fratellastro [[jon-snow|Jon]] a sfuggire ai bruti là fuori. Osha dice che dovrebbero andare anche loro a Castello Nero. Ma Bran andrà oltre la Barriera, e le chiede di portare [[rickon-stark|Rickon]] all’Ultimo Focolare, dagli Umber. Osha promette di badare a Rickon, ordina ai Reed di fare lo stesso con Bran, e parte nella notte con Rickon e [[shaggydog|Cagnaccio]].',
+        en: 'As [[bran-stark|Bran]]’s party crosses the Gift, Bran explains that wildling raids drove the smallfolk away, to Osha’s discomfort. They shelter from a storm in an abandoned mill, and Bran, through the direwolves, helps his half-brother [[jon-snow|Jon]] escape the wildlings outside. Osha says they should head for Castle Black too. But Bran will go beyond the Wall, and asks her to take [[rickon-stark|Rickon]] to Last Hearth, to the Umbers. Osha promises to look after Rickon, orders the Reeds to do the same for Bran, and leaves in the night with Rickon and [[shaggydog|Shaggydog]].',
+      },
+    ),
   ],
   'mikken': [
     inBoth(
@@ -8264,6 +9653,22 @@ export const season1Chronicles = {
         en: 'Summer and [[shaggydog|Shaggydog]] were sent ahead into the wolfswood to lead the hunt of [[theon-greyjoy|Theon]] astray. From its edge they watch Winterfell sacked and burned, and [[bran-stark|Bran]] watches with them, for three days, through Summer’s eyes. The wolves pad through the ruins and rejoin Bran near the broken tower, and Summer leads him to Maester [[luwin|Luwin]], dying in the godswood. Summer goes north with Bran.',
       },
     ),
+    onScreen(
+      [29, 184],
+      { it: 'Lupi nella tempesta', en: 'Wolves in the storm' },
+      {
+        it: 'Estate è fuori dal mulino abbandonato dove il gruppo di [[bran-stark|Bran]] si ripara da un temporale, mentre poco lontano i bruti si rivoltano contro il fratellastro di Bran, [[jon-snow|Jon]]. Su insistenza di [[jojen-reed|Jojen]], Bran entra nella mente di Estate. Estate e [[shaggydog|Cagnaccio]] uccidono due bruti che minacciano Jon mentre combatte, e Jon fugge a cavallo. Estate prosegue verso nord con Bran, mentre Cagnaccio parte con [[rickon-stark|Rickon]].',
+        en: 'Summer is outside the abandoned mill where [[bran-stark|Bran]]’s party shelters from a storm, while nearby the wildlings turn on Bran’s half-brother [[jon-snow|Jon]]. At [[jojen-reed|Jojen]]’s urging, Bran enters Summer’s mind. Summer and [[shaggydog|Shaggydog]] kill two wildlings threatening Jon as he fights, and Jon escapes on a horse. Summer goes on north with Bran, while Shaggydog leaves with [[rickon-stark|Rickon]].',
+      },
+    ),
+    inBooks(
+      [22, 153],
+      { it: 'Il branco', en: 'The pack' },
+      {
+        it: 'Estate caccia nella Foresta del Lupo con [[bran-stark|Bran]] dentro di sé. Trova un branco di lupi che ha abbattuto un cervo, sfida il capobranco e costringe il branco a sottomettersi. Mentre comincia a mangiare, [[hodor|Hodor]] parla a Bran e lo sveglia dal sogno. [[jojen-reed|Jojen]] ricorda a Bran che lui ed Estate sono due creature diverse, e lo avverte di non restare troppo a lungo nella pelle del lupo.',
+        en: 'Summer hunts in the wolfswood with [[bran-stark|Bran]] inside him. He finds a wolf pack that has brought down a deer, challenges its leader and forces the pack to submit. As he starts to eat, [[hodor|Hodor]] speaks to Bran and wakes him from the dream. [[jojen-reed|Jojen]] reminds Bran that he and Summer are different beings, and warns him not to spend too long in the wolf’s skin.',
+      },
+    ),
   ],
   'shaggydog': [
     inBooks(
@@ -8328,6 +9733,14 @@ export const season1Chronicles = {
       {
         it: 'Quando i ragazzi sono fuggiti da Grande Inverno, Cagnaccio ed [[summer-direwolf|Estate]] sono stati mandati avanti a lasciare una falsa traccia. Guardano il castello bruciare dal margine della Foresta del Lupo, poi raggiungono gli altri vicino alla torre in rovina. Quando si decide che i fratelli devono separarsi, Cagnaccio va con [[rickon-stark|Rickon]] e [[osha|Osha]], mentre [[bran-stark|Bran]] va a nord con Estate.',
         en: 'Shaggydog and [[summer-direwolf|Summer]] were sent ahead to lay a false trail when the boys fled Winterfell. They watch the castle burn from the edge of the wolfswood, then rejoin the others near the broken tower. When it is decided that the brothers must part, Shaggydog goes with [[rickon-stark|Rickon]] and [[osha|Osha]], while [[bran-stark|Bran]] goes north with Summer.',
+      },
+    ),
+    onScreen(
+      [29, 184],
+      { it: 'Con Rickon', en: 'With Rickon' },
+      {
+        it: 'Cagnaccio è fuori dal mulino abbandonato dove il gruppo di [[bran-stark|Bran]] si ripara da un temporale. Insieme a [[summer-direwolf|Estate]], nella cui mente è entrato Bran, uccide due bruti che minacciano il fratellastro di Bran, [[jon-snow|Jon]], che riesce a fuggire. Quella notte Bran manda [[rickon-stark|Rickon]] all’Ultimo Focolare con [[osha|Osha]], e Cagnaccio parte con loro.',
+        en: 'Shaggydog is outside the abandoned mill where [[bran-stark|Bran]]’s party shelters from a storm. With [[summer-direwolf|Summer]], whose mind Bran has entered, he kills two wildlings threatening Bran’s half-brother [[jon-snow|Jon]], who gets away. That night Bran sends [[rickon-stark|Rickon]] to Last Hearth with [[osha|Osha]], and Shaggydog leaves with them.',
       },
     ),
   ],
@@ -8410,6 +9823,24 @@ export const season1Chronicles = {
       {
         it: 'Quando i bruti del [[lord-of-bones|Lord delle Ossa]] raggiungono [[jon-snow|Jon]] e [[qhorin-halfhand|Qhorin]], Jon si arrende, come Qhorin gli ha ordinato. Per mettersi alla prova deve uccidere il ranger. Spettro si lancia e morde il polpaccio di Qhorin, e in quell’attimo Jon abbatte Qhorin con Lungo Artiglio. I bruti accolgono Jon come uno di loro.',
         en: 'When the wildlings of the [[lord-of-bones|Lord of Bones]] overtake [[jon-snow|Jon]] and [[qhorin-halfhand|Qhorin]], Jon yields, as Qhorin ordered him to. To prove himself he must kill the ranger. Ghost leaps in and bites Qhorin’s calf, and in that opening Jon cuts Qhorin down with Longclaw. The wildlings accept Jon as one of their own.',
+      },
+    ),
+    // Stage 3 (#1664). The show's Fist of "Valar Dohaeris" (21) sits at
+    // Samwell I (162); the book story at Jon III (170), episode 25.
+    onScreen(
+      [21, 162],
+      { it: 'Nella tormenta', en: 'In the blizzard' },
+      {
+        it: 'Dopo l’attacco degli Estranei e dei non morti al Pugno dei Primi Uomini, [[samwell-tarly|Sam]] vaga nella tormenta in cerca di salvezza. Un non morto con un’ascia sta per colpirlo, quando Spettro, il meta-lupo di [[jon-snow|Jon]], lo atterra e continua a straziargli le gambe, mentre la creatura si trascina verso Sam. Il lord comandante [[jeor-mormont|Mormont]] arriva con una torcia e dà fuoco al non morto. Poi raduna i sopravvissuti per tornare alla Barriera.',
+        en: 'After the White Walkers and their wights fall on the Fist of the First Men, [[samwell-tarly|Sam]] wanders through the blizzard looking for safety. A wight with an axe is about to strike him when Ghost, [[jon-snow|Jon]]’s direwolf, knocks it down and keeps tearing at its legs as the creature drags itself towards Sam. Lord Commander [[jeor-mormont|Mormont]] arrives with a torch and sets the wight on fire. Then he rallies the survivors to go back to the Wall.',
+      },
+    ),
+    inBooks(
+      [25, 170],
+      { it: 'Ci vediamo a Castello Nero', en: 'Meet me at Castle Black' },
+      {
+        it: 'Spettro ha seguito [[jon-snow|Jon]] tra i bruti. La notte prima della scalata la banda di [[styr|Styr]] e [[jarl|Jarl]] si ferma in una grotta vicino al muro di ghiaccio. Jon dice a Spettro che non può venire con lui sulla Barriera, e che si rivedranno a Castello Nero.',
+        en: 'Ghost has followed [[jon-snow|Jon]] among the wildlings. On the night before the climb, [[styr|Styr]] and [[jarl|Jarl]]’s band stops in a cave near the Wall. Jon tells Ghost that he cannot come with him over the Wall, and that they will meet again at Castle Black.',
       },
     ),
   ],
@@ -8683,6 +10114,121 @@ export const season1Chronicles = {
         en: '[[robb-stark|Robb]] comes to Catelyn’s tent to tell her that he means to break his betrothal to a Frey and marry [[talisa-maegyr|Talisa]]. She tells him that she and [[eddard-stark|Eddard]] did not love each other when they married, and built their love over time, and warns him against breaking his oath for passion. Robb answers that she has no right to call anyone reckless. Against her advice, he marries Talisa in secret.',
       },
     ),
+    onScreen(
+      [21, 146],
+      { it: 'Prigioniera a Harrenhal', en: 'A prisoner at Harrenhal' },
+      {
+        it: 'Ancora prigioniera di [[robb-stark|Robb]] per aver liberato [[jaime-lannister|Jaime]], Catelyn marcia con l’esercito del Nord su Harrenhal. Il castello è abbandonato, e i duecento prigionieri che vi erano tenuti sono stati uccisi. Tra i morti Catelyn riconosce uno degli alfieri di suo padre. Robb ordina di tenerla prigioniera dentro la fortezza. Sua moglie, [[talisa-maegyr|Talisa]], gli chiede perché tratti la madre con tanta durezza.',
+        en: 'Still [[robb-stark|Robb]]’s prisoner for freeing [[jaime-lannister|Jaime]], Catelyn marches with the northern host on Harrenhal. The castle is abandoned, and the two hundred prisoners held there have been slain. Among the dead Catelyn recognises one of her father’s bannermen. Robb orders her held prisoner within the fortress. His wife, [[talisa-maegyr|Talisa]], asks him why he treats his mother so harshly.',
+      },
+    ),
+    onScreen(
+      [22, 179],
+      { it: 'La ruota di preghiera', en: 'The prayer wheel' },
+      {
+        it: '[[roose-bolton|Roose Bolton]] porta la notizia che il padre di Catelyn è morto dopo una lunga malattia, e che gli uomini di ferro hanno incendiato Grande Inverno: [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono scomparsi. Catelyn piange. Non vedeva il padre da anni, ed era lontana quando i figli avevano bisogno di lei. Durante la marcia intreccia una ruota di preghiera, e racconta a [[talisa-maegyr|Talisa]] di averne fatte solo due: per Bran dopo la caduta, e per [[jon-snow|Jon Snow]], da bambino, malato di vaiolo. Aveva pregato che Jon morisse, poi aveva supplicato gli dei di salvarlo, promettendo di farlo diventare uno Stark e di crescerlo come suo. Jon è guarito, ma lei non ha mantenuto la promessa, e crede che questa guerra sia la punizione degli dei.',
+        en: '[[roose-bolton|Roose Bolton]] brings word that Catelyn’s father has died after a long illness, and that the ironborn have burned Winterfell: [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are missing. Catelyn weeps. She had not seen her father in years, and was away when her sons needed her. On the march she makes a prayer wheel, and tells [[talisa-maegyr|Talisa]] she has made one only twice: for Bran after his fall, and for [[jon-snow|Jon Snow]] when he had the pox as a child. She had prayed for Jon to die, then begged the gods to spare him, promising to have him made a Stark and raise him as her own. Jon lived, but she did not keep her promise, and she believes this war is the gods’ punishment.',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'Dalla finestra', en: 'From the window' },
+      {
+        it: 'Catelyn assiste dal pontile di Delta delle Acque al funerale del padre. Nella sua vecchia stanza piange con lo zio [[brynden-tully|Brynden]], che le racconta di aver fatto pace con [[hoster-tully|Hoster]] sul letto di morte: il padre gli aveva detto di smetterla di farsi chiamare Pesce Nero. Da bambina, Catelyn guardava da questa finestra ogni volta che il padre partiva. Ora lui non tornerà più, e lei si chiede se [[bran-stark|Bran]] e [[rickon-stark|Rickon]] l’abbiano aspettata così a Grande Inverno. Brynden le dice che né lui né [[robb-stark|Robb]] hanno perso la speranza per i ragazzi, e le chiede di essere forte per Robb.',
+        en: 'Catelyn watches her father’s funeral from the dock at Riverrun. In her old chamber she mourns with her uncle, [[brynden-tully|Brynden]], who tells her that he made peace with [[hoster-tully|Hoster]] on his deathbed: her father told him to stop calling himself the Blackfish. As a girl, Catelyn watched from this window whenever her father rode out. Now he will not come back, and she wonders whether [[bran-stark|Bran]] and [[rickon-stark|Rickon]] watched for her that way at Winterfell. Brynden says that neither he nor [[robb-stark|Robb]] has given up hope for the boys, and tells her to be strong for Robb.',
+      },
+    ),
+    inBooks(
+      [23, 146],
+      { it: 'Tansy', en: 'Tansy' },
+      {
+        it: 'Catelyn è confinata nelle stanze del padre a Delta delle Acque per aver liberato [[jaime-lannister|Jaime]] senza il permesso di [[robb-stark|Robb]] o di [[edmure-tully|Edmure]]. [[hoster-tully|Lord Hoster]] sta morendo, e nella febbre chiede perdono e mormora un nome, Tansy, che nessuno conosce. Un corvo porta la notizia che Robb è stato ferito espugnando il Crag. Catelyn intuisce che [[lysa-arryn|Lysa]] perse un figlio prima di sposarsi, e le scrive supplicandola di venire dal padre. Edmure torna dalla vittoria ai guadi e la rimprovera: ora che Jaime risulta evaso, Catelyn teme che i Lannister non abbiano più motivo di liberare le sue figlie.',
+        en: 'Catelyn is confined to her father’s rooms at Riverrun for freeing [[jaime-lannister|Jaime]] without leave from [[robb-stark|Robb]] or [[edmure-tully|Edmure]]. [[hoster-tully|Lord Hoster]] is dying, and in his fever he begs forgiveness and mumbles a name, Tansy, that no one knows. A raven brings word that Robb was wounded storming the Crag. Catelyn guesses that [[lysa-arryn|Lysa]] lost a child before her marriage, and writes begging her to come to their father. Edmure returns from his victory at the fords and scolds her: with Jaime now reported escaped, Catelyn fears that the Lannisters have no reason left to free her daughters.',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'Qualcuno, non qualcosa', en: 'Someone, not something' },
+      {
+        it: '[[robb-stark|Robb]] torna a Delta delle Acque e davanti alla sala è gentile con Catelyn, che ha liberato [[jaime-lannister|Jaime]]: l’amore, dice, non è sempre saggio. [[rickard-karstark|Lord Karstark]] se ne va furioso. Poi Robb presenta [[jeyne-westerling|Jeyne Westerling]] come sua moglie, e Catelyn capisce subito che Robb ha offeso i Frey e rotto l’alleanza, ma con quelle parole le ha tolto ogni modo di rimproverarlo. Nota che [[grey-wind|Vento Grigio]] viene tenuto lontano da Robb e ringhia a [[rolph-spicer|ser Rolph]], e convince Robb ad allontanare Rolph. Quando Robb si chiede cosa possa dare per placare l’orgoglio di lord [[walder-frey|Walder Frey]], Catelyn risponde: non qualcosa, qualcuno.',
+        en: 'Back at Riverrun, [[robb-stark|Robb]] is gentle before the hall with Catelyn, who freed [[jaime-lannister|Jaime]]: love, he says, is not always wise. [[rickard-karstark|Lord Karstark]] leaves in a fury. Then Robb presents [[jeyne-westerling|Jeyne Westerling]] as his wife, and Catelyn sees at once that he has insulted the Freys and broken the alliance, yet his words have left her no way to blame him. She notices that [[grey-wind|Grey Wind]] is kept from Robb and growls at [[rolph-spicer|Ser Rolph]], and has Robb send Rolph away. When Robb wonders what he can give to soothe the pride of Lord [[walder-frey|Walder Frey]], Catelyn answers: not something, someone.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Tenerlo in ostaggio', en: 'Keep him hostage' },
+      {
+        it: 'Quando [[rickard-karstark|Rickard Karstark]] uccide i due ragazzi Lannister prigionieri a Delta delle Acque, Catelyn si unisce a [[edmure-tully|Edmure]] e [[talisa-maegyr|Talisa]] nel consigliare [[robb-stark|Robb]]. Se giustizia il loro signore, avverte, i soldati dei Karstark torneranno a casa, e sono già in netta inferiorità numerica. Robb dovrebbe tenere lord Rickard come ostaggio. Robb non le dà ascolto. Decapita Karstark nel cortile sotto una pioggia battente, davanti a lei, e i Karstark se ne vanno portandosi via quasi metà dell’esercito del re.',
+        en: 'When [[rickard-karstark|Rickard Karstark]] murders the two Lannister boys held at Riverrun, Catelyn joins [[edmure-tully|Edmure]] and [[talisa-maegyr|Talisa]] in counselling [[robb-stark|Robb]]. The Karstark soldiers will go home if he executes their lord, she warns, and they are already badly outnumbered. Robb should keep Lord Rickard as a hostage. Robb will not listen. He beheads Karstark in the courtyard in a driving rain while Catelyn watches, and the Karstarks march away, taking almost half of the king’s army.',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'Accanto al padre morente', en: 'At her dying father’s side' },
+      {
+        it: 'Dopo che [[rickard-karstark|lord Karstark]] ha ucciso due giovani prigionieri, [[robb-stark|Robb]] lo decapita nel parco degli dei, e ser [[brynden-tully|Brynden]] parte all’inseguimento degli uomini dei Karstark che se ne sono andati. Catelyn siede accanto a [[hoster-tully|lord Hoster]] nel suo solar, e maestro Vyman le dice che il padre non durerà ancora a lungo. Quella notte [[jeyne-westerling|Jeyne]] va da Catelyn a chiederle consiglio su come confortare Robb, e le promette che presto gli darà due gemelli, se gli dei ascolteranno le sue preghiere.',
+        en: 'After [[rickard-karstark|Lord Karstark]] murders two young captives, [[robb-stark|Robb]] beheads him in the godswood, and Ser [[brynden-tully|Brynden]] rides out after the Karstark men who have left. Catelyn sits with [[hoster-tully|Lord Hoster]] in his solar, and Maester Vyman tells her that her father will not last much longer. That night [[jeyne-westerling|Jeyne]] comes to Catelyn for advice on how to comfort Robb, and promises that she will soon bear him twins, if the gods answer her prayers.',
+      },
+    ),
+    onScreen(
+      [26, 179],
+      { it: 'Una moglie più bella', en: 'A prettier wife' },
+      {
+        it: 'Due figli di lord [[walder-frey|Walder Frey]] arrivano a Delta delle Acque con le condizioni del padre: [[edmure-tully|Edmure]] deve sposare la loro sorella [[roslin-frey|Roslin]]. Edmure rifiuta: vuole scegliersi la sposa, come ha fatto [[robb-stark|Robb]], e spera che lord Walder torni con un’offerta migliore. Catelyn si rivolta contro il fratello e gli chiede se rischierebbe la loro libertà e le loro vite per la possibilità di una moglie più bella. Incalzato da Catelyn, da Robb e da [[brynden-tully|Brynden]], Edmure cede.',
+        en: 'Two of Lord [[walder-frey|Walder Frey]]’s sons come to Riverrun with their father’s terms: [[edmure-tully|Edmure]] must marry their sister [[roslin-frey|Roslin]]. Edmure refuses. He wants to choose his own bride, as [[robb-stark|Robb]] did, and hopes that Lord Walder will come back with a better offer. Catelyn turns on her brother and asks whether he would risk their freedom and their lives for the chance of a prettier wife. Pressed by Catelyn, Robb and [[brynden-tully|Brynden]], Edmure gives way.',
+      },
+    ),
+    inBooks(
+      [26, 179],
+      { it: 'Piegare il ginocchio', en: 'Bend the knee' },
+      {
+        it: '[[hoster-tully|Lord Hoster]] muore e viene affidato al fiume su una barca in fiamme. [[robb-stark|Robb]] dice a Catelyn che [[sansa-stark|Sansa]] è stata data in sposa al [[tyrion-lannister|Folletto]]. Catelyn lo supplica di piegare il ginocchio e fare la pace con i Lannister, ma lui non vuole sentirne parlare. A cena un figlio di lord [[walder-frey|Walder Frey]], venuto con le condizioni del padre, racconta che Grande Inverno è bruciata, che [[rodrik-cassel|ser Rodrik]] è morto e che il bastardo di [[roose-bolton|Roose Bolton]] ha salvato i sopravvissuti, e Catelyn non riesce a crederci. Lord Walder vuole le scuse di Robb di persona, ed [[edmure-tully|Edmure]] sposato subito con [[roslin-frey|Roslin]].',
+        en: '[[hoster-tully|Lord Hoster]] dies and is sent down the river in a burning boat. [[robb-stark|Robb]] tells Catelyn that [[sansa-stark|Sansa]] has been married to [[tyrion-lannister|the Imp]]. Catelyn begs him to bend the knee and make peace with the Lannisters, but he will not hear of it. At dinner a son of Lord [[walder-frey|Walder Frey]], come with his father’s terms, says that Winterfell has burned, that [[rodrik-cassel|Ser Rodrik]] is dead, and that the bastard of [[roose-bolton|Roose Bolton]] saved the survivors, which Catelyn cannot believe. Lord Walder wants Robb’s apology in person, and [[edmure-tully|Edmure]] married to [[roslin-frey|Roslin]] at once.',
+      },
+    ),
+    onScreen(
+      [27, 189],
+      { it: 'Non le nozze che voleva', en: 'Not the wedding he wanted' },
+      {
+        it: 'La pioggia rallenta la marcia di [[robb-stark|Robb]] verso le Torri Gemelle, e l’esercito si accampa. Catelyn avverte che lord [[walder-frey|Walder Frey]], uomo permaloso, prenderà il ritardo come un insulto deliberato, e lo zio [[brynden-tully|Brynden]] le dà ragione. Quando [[edmure-tully|Edmure]] osserva che lord Walder avrà il matrimonio che voleva, Catelyn risponde che avrà un matrimonio, ma non quello che voleva, e intanto guarda Robb e [[talisa-maegyr|Talisa]]. Lord Walder voleva una figlia sposata a un re.',
+        en: 'Heavy rain slows [[robb-stark|Robb]]’s march to the Twins, and the army makes camp. Catelyn warns that Lord [[walder-frey|Walder Frey]], a prickly man, will take the delay as a deliberate insult, and her uncle [[brynden-tully|Brynden]] agrees. When [[edmure-tully|Edmure]] says that Lord Walder is getting the wedding he wanted, Catelyn answers that he is getting a wedding, but not the one he wanted, looking at Robb and [[talisa-maegyr|Talisa]] as she says it. Lord Walder wanted a daughter married to a king.',
+      },
+    ),
+    inBooks(
+      [27, 189],
+      { it: 'Non Jon', en: 'Not Jon' },
+      {
+        it: 'In viaggio sotto la pioggia verso le Torri Gemelle, Catelyn scopre che [[robb-stark|Robb]] intende legittimare [[jon-snow|Jon Snow]] e nominarlo erede, se dal matrimonio con [[jeyne-westerling|Jeyne]] non nasceranno figli. Sconvolta, gli ricorda il re Targaryen che legittimò i suoi bastardi e le ribellioni che seguirono per cinque generazioni. Lo supplica di scegliere invece [[arya-stark|Arya]], ma Robb crede Arya morta, e le dice che non gli serve l’appoggio di lei: il re è lui. Poi Robb annuncia che dopo le nozze Catelyn andrà a Seagard, sotto la protezione di [[jason-mallister|lord Jason Mallister]].',
+        en: 'Riding through the rain to the Twins, Catelyn learns that [[robb-stark|Robb]] means to legitimise [[jon-snow|Jon Snow]] and name him heir, should his marriage to [[jeyne-westerling|Jeyne]] bring no child. Stunned, she reminds him of the Targaryen king who legitimised his bastards, and of the rebellions that followed for five generations. She pleads for [[arya-stark|Arya]] instead, but Robb believes Arya is dead, and tells her he does not need her support: he is the king. Then Robb announces that after the wedding Catelyn will go to Seagard, under the protection of [[jason-mallister|Lord Jason Mallister]].',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      {
+        it: 'Sul suo onore di Tully e di Stark',
+        en: 'On her honour as a Tully and a Stark',
+      },
+      {
+        it: 'Quando [[robb-stark|Robb]] le chiede del piano per Castel Granito, Catelyn gli dice di mostrare ai Lannister cosa si prova a perdere ciò che si ama. Alle Torri Gemelle gli posa una mano sul braccio quando lord [[walder-frey|Walder]] insulta [[talisa-maegyr|Talisa]]. Dopo la cerimonia della messa a letto le porte si chiudono e i musici suonano “Le piogge di Castamere”. Catelyn scopre la cotta di maglia sotto gli abiti di [[roose-bolton|Roose Bolton]], lo schiaffeggia e grida un avvertimento, troppo tardi. Ferita da un dardo, afferra la giovane moglie di lord Walder e giura sul suo onore di Tully e di Stark che la ucciderà se Robb non sarà libero. Lord Walder risponde che ne troverà un’altra. Roose uccide Robb, Catelyn taglia la gola alla ragazza, e uno dei figli di lord Walder taglia quella di Catelyn.',
+        en: 'When [[robb-stark|Robb]] asks about his plan for Casterly Rock, Catelyn tells him to show the Lannisters how it feels to lose what they love. At the Twins she lays a hand on his arm when Lord [[walder-frey|Walder]] insults [[talisa-maegyr|Talisa]]. After the bedding, the doors close and the musicians play “The Rains of Castamere”. Catelyn finds mail under the clothes of [[roose-bolton|Roose Bolton]], slaps him and screams a warning, too late. Wounded by a bolt, she seizes Lord Walder’s young wife and swears on her honour as a Tully and a Stark to kill her unless Robb goes free. Lord Walder says he will find another. Roose kills Robb, Catelyn cuts the girl’s throat, and one of Lord Walder’s sons cuts hers.',
+      },
+    ),
+    inBooks(
+      [29, 193],
+      { it: 'Il diritto dell’ospite', en: 'Guest right' },
+      {
+        it: 'Mentre l’esercito di [[robb-stark|Robb]] si avvicina alle Torri Gemelle, Catelyn lo avverte di nuovo di non offendere lord [[walder-frey|Walder Frey]], e gli consiglia di chiedere cibo e vino appena arrivati, per avere la certezza del diritto dell’ospite. [[ryman-frey|Ser Ryman Frey]] si irrita perché la regina [[jeyne-westerling|Jeyne]] non è venuta, e Catelyn porge le sue scuse. Nella sala grande lord Walder punzecchia Robb sulla promessa infranta, e Robb si scusa. Dopo che [[roslin-frey|Roslin]] è stata presentata a [[edmure-tully|Edmure]], Catelyn chiede da mangiare, e lord Walder offre pane e sale.',
+        en: 'As [[robb-stark|Robb]]’s host nears the Twins, Catelyn warns him again not to offend Lord [[walder-frey|Walder Frey]], and tells him to ask for food and wine as soon as they arrive, to be sure of guest right. [[ryman-frey|Ser Ryman Frey]] is angry that Queen [[jeyne-westerling|Jeyne]] has not come, and Catelyn offers her apologies. In the great hall Lord Walder needles Robb over his broken oath, and Robb apologises. Once [[roslin-frey|Roslin]] has been brought out to meet [[edmure-tully|Edmure]], Catelyn asks for food, and Lord Walder offers bread and salt.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'Le piogge di Castamere', en: 'The Rains of Castamere' },
+      {
+        it: 'Al banchetto di nozze Catelyn siede tra [[ryman-frey|Ryman Frey]] e [[roose-bolton|Roose Bolton]]. Si insospettisce quando scopre che diversi Frey non ci sono. Dopo la cerimonia della messa a letto, i musici attaccano “Le piogge di Castamere”. Catelyn afferra il braccio di Edwyn Frey e sente la cotta di maglia sotto la manica, e i musici cominciano a tirare. [[robb-stark|Robb]] cade, colpito dai dardi. Catelyn afferra [[aegon-frey|Campanello]], gli punta un pugnale alla gola e offre un figlio per un figlio, ma lord [[walder-frey|Walder]] rifiuta. Quando Robb viene ucciso, lei taglia la gola al povero idiota, ridendo e gridando, finché qualcuno passa una lama sulla sua.',
+        en: 'At the wedding feast Catelyn sits between [[ryman-frey|Ryman Frey]] and [[roose-bolton|Roose Bolton]]. She grows wary when she learns that several Freys are not there. After the bedding, the musicians strike up “The Rains of Castamere”. Catelyn grabs Edwyn Frey by the arm and feels mail beneath his sleeve, and the musicians start shooting. [[robb-stark|Robb]] falls, struck by bolts. Catelyn seizes [[aegon-frey|Jinglebell]], puts a dagger to his throat and offers a son for a son, but Lord [[walder-frey|Walder]] refuses. When Robb is killed, she cuts the poor halfwit’s throat, laughing and shouting, until someone draws steel across her own.',
+      },
+    ),
   ],
   'robb-stark': [
     inBoth(
@@ -8843,6 +10389,127 @@ export const season1Chronicles = {
         en: 'Robb tells his mother, [[catelyn-stark|Catelyn]], that he loves [[talisa-maegyr|Talisa]] and will not marry a daughter of [[walder-frey|Walder Frey]]. Catelyn warns him against breaking his oath, and tells him that she and [[eddard-stark|Eddard]] did not love each other when they married, but built their love over time. Robb answers that after freeing [[jaime-lannister|Jaime]] she has no right to call anyone reckless. That night a septon marries Robb and Talisa in secret.',
       },
     ),
+    onScreen(
+      [21, 175],
+      { it: 'Harrenhal senza battaglia', en: 'Harrenhal without a fight' },
+      {
+        it: 'Robb non ottiene una vera vittoria da mesi: i Lannister non accettano più di affrontarlo in campo. Marcia su Harrenhal sperando in una battaglia, e trova il castello abbandonato. Prima di andarsene, i Lannister hanno ucciso i duecento prigionieri del Nord e delle terre dei fiumi che tenevano lì, e i cortili sono pieni di cadaveri. L’unico sopravvissuto è un maestro, [[qyburn|Qyburn]]. Robb fa rinchiudere nella fortezza la madre, [[catelyn-stark|Catelyn]], sua prigioniera da quando ha liberato [[jaime-lannister|Jaime]].',
+        en: 'Robb has not won a real victory in months: the Lannisters will no longer meet him in the field. He marches on Harrenhal hoping for a battle, and finds the castle abandoned. Before leaving, the Lannisters killed the two hundred northern and river prisoners held there, and the courtyards are full of bodies. The only survivor is a maester, [[qyburn|Qyburn]]. Robb has his mother, [[catelyn-stark|Catelyn]], his prisoner since she freed [[jaime-lannister|Jaime]], locked up in the fortress.',
+      },
+    ),
+    onScreen(
+      [22, 179],
+      { it: 'Due lettere', en: 'Two letters' },
+      {
+        it: 'A Harrenhal [[roose-bolton|Roose Bolton]] porta a Robb due lettere. Il nonno, il padre di [[catelyn-stark|Catelyn]], è morto dopo una lunga malattia. E il figlio bastardo di Roose scrive che gli uomini di ferro hanno incendiato Grande Inverno e passato a fil di spada la gente del castello: di [[bran-stark|Bran]] e [[rickon-stark|Rickon]] non c’è traccia. Robb lascia Roose al comando di Harrenhal e riporta il grosso dell’esercito verso ovest, per il funerale. [[rickard-karstark|Rickard Karstark]] la chiama una perdita di tempo. Robb risponde che il fratello di Catelyn, ora signore del castello, porterà i suoi uomini, ma Karstark dice che non cambierà nulla, e che Robb ha perso la guerra il giorno in cui ha sposato [[talisa-maegyr|Talisa]].',
+        en: 'At Harrenhal, [[roose-bolton|Roose Bolton]] brings Robb two letters. His grandfather, the father of [[catelyn-stark|Catelyn]], has died after a long illness. And Roose’s bastard son writes that the ironborn have burned Winterfell and put its people to the sword: there is no sign of [[bran-stark|Bran]] or [[rickon-stark|Rickon]]. Robb leaves Roose in command of Harrenhal and leads his main host back west, to the funeral. [[rickard-karstark|Rickard Karstark]] calls it a waste of time. Robb answers that Catelyn’s brother, now lord of the castle, will add his men, but Karstark says it will make no difference, and that Robb lost the war the day he married [[talisa-maegyr|Talisa]].',
+      },
+    ),
+    onScreen(
+      [23, 179],
+      { it: 'La vittoria sbagliata', en: 'The wrong victory' },
+      {
+        it: 'A Delta delle Acque Robb aiuta a varare la barca funebre del nonno, [[hoster-tully|lord Hoster]], che [[brynden-tully|il Pesce Nero]] incendia dopo che [[edmure-tully|Edmure]] l’ha mancata tre volte. Poi Robb e Brynden se la prendono con Edmure. La sua vittoria ai guadi ha rovinato il loro piano: Edmure doveva cedere terreno e attirare [[gregor-clegane|Gregor Clegane]] a ovest, dove Robb lo avrebbe intrappolato, e invece ha tenuto i Lannister abbastanza vicini ad Approdo del Re da salvarla. Edmure si vanta di due prigionieri, [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]], ma Robb dice che per [[tywin-lannister|Tywin]] non valgono nulla, e che a lui servono i suoi uomini più di quanto a Tywin servano i suoi.',
+        en: 'At Riverrun, Robb helps launch the funeral boat of his grandfather, [[hoster-tully|Lord Hoster]], which [[brynden-tully|the Blackfish]] sets alight after [[edmure-tully|Edmure]] misses it three times. Then Robb and Brynden turn on Edmure. His victory at the fords ruined their plan: Edmure was meant to give way and draw [[gregor-clegane|Gregor Clegane]] west, where Robb would trap him, and instead Edmure kept the Lannisters close enough to King’s Landing to save it. Edmure boasts of two captives, [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]], but Robb says they are worth nothing to [[tywin-lannister|Tywin]], and that he needs his men more than Tywin needs his.',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'L’amore non è sempre saggio', en: 'Love is not always wise' },
+      {
+        it: 'Robb torna dalle Terre dell’Ovest a Delta delle Acque con la corona e una ferita, ormai guarita, presa espugnando il Crag. Nella sala grande loda [[edmure-tully|Edmure]] per la vittoria ai guadi, e a [[catelyn-stark|Catelyn]], che ha liberato [[jaime-lannister|Jaime]], dice che l’amore non è sempre saggio. [[rickard-karstark|Lord Karstark]] se ne va furioso. Poi Robb presenta [[jeyne-westerling|Jeyne Westerling]] come sua moglie: lei lo ha curato, e lui l’ha sposata per l’onore di lei, rompendo la promessa di sposare una Frey. In privato lui e [[brynden-tully|il Pesce Nero]] rimproverano Edmure, la cui vittoria ha permesso ai Lannister di arrivare in tempo ad Approdo del Re. Robb deve riconquistare i Frey, e Catelyn gli dice che servirà qualcuno, non qualcosa.',
+        en: 'Robb comes back to Riverrun from the westerlands wearing a crown, and with a wound from the storming of the Crag that has healed. In the great hall he praises [[edmure-tully|Edmure]] for his victory at the fords, and tells [[catelyn-stark|Catelyn]], who freed [[jaime-lannister|Jaime]], that love is not always wise. [[rickard-karstark|Lord Karstark]] leaves in a fury. Then Robb presents [[jeyne-westerling|Jeyne Westerling]] as his lady wife: she nursed him, and he married her for her honour, breaking his vow to marry a Frey. In private he and [[brynden-tully|the Blackfish]] berate Edmure, whose victory let the Lannisters reach King’s Landing in time. Robb must win back the Freys, and Catelyn tells him it will take someone, not something.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      {
+        it: 'Chi pronuncia la sentenza',
+        en: 'The man who passes the sentence',
+      },
+      {
+        it: '[[rickard-karstark|Rickard Karstark]] e i suoi uomini uccidono [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]] nella loro cella, per vendicare i figli sui parenti di [[jaime-lannister|Jaime]]. Robb fa impiccare gli uomini dei Karstark. [[edmure-tully|Edmure]] vorrebbe seppellire i ragazzi in segreto, e [[catelyn-stark|Catelyn]] e [[talisa-maegyr|Talisa]] lo avvertono che i Karstark se ne andranno se il loro signore muore, ma Robb non vuole mentire né risparmiare un assassino. Sotto la pioggia decapita Karstark di persona, e i Karstark tornano a casa, portandosi via quasi metà dell’esercito del re. Robb ammette con Talisa che lei aveva ragione. Approdo del Re è troppo forte e il Nord troppo lontano: decide di colpire Castel Granito, e per farlo deve riconquistare lord [[walder-frey|Walder Frey]].',
+        en: '[[rickard-karstark|Rickard Karstark]] and his men murder [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]] in their cell, to avenge his sons on [[jaime-lannister|Jaime]]’s kin. Robb has the Karstark men hanged. [[edmure-tully|Edmure]] wants the boys buried in secret, and [[catelyn-stark|Catelyn]] and [[talisa-maegyr|Talisa]] warn that the Karstarks will leave if their lord dies, but Robb will not lie or spare a murderer. In the rain he beheads Karstark himself, and the Karstarks march home, taking almost half the king’s army. Robb admits to Talisa that she was right. With King’s Landing too strong and the north too far, he decides to strike at Casterly Rock, and for that he must win back Lord [[walder-frey|Walder Frey]].',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'Tre colpi', en: 'Three strokes' },
+      {
+        it: 'I corpi di [[willem-lannister|Willem Lannister]] e di Tion Frey, assassinati nelle loro celle, vengono deposti davanti a Robb nella sala grande, e il [[greatjon-umber|Greatjon]] porta dentro [[rickard-karstark|lord Karstark]] e quattro dei suoi uomini. Robb fa impiccare i quattro. [[edmure-tully|Edmure]] gli consiglia di tenere Karstark come ostaggio e di non far trapelare le morti, ma Robb si sente tradito e condanna Karstark. All’alba, sotto la pioggia del parco degli dei, prende un’ascia e lo fa di persona, perché Stark e Karstark discendono entrambi dai Primi Uomini. Karstark lo accusa di versare il sangue dei suoi parenti. Robb lo uccide con un solo colpo davanti all’albero del cuore, ma gliene servono tre per staccargli la testa.',
+        en: 'The bodies of [[willem-lannister|Willem Lannister]] and Tion Frey, murdered in their cells, are laid before Robb in the great hall, and the [[greatjon-umber|Greatjon]] brings in [[rickard-karstark|Lord Karstark]] and four of his men. Robb has the four hanged. [[edmure-tully|Edmure]] urges him to keep Karstark as a hostage and the deaths quiet, but Robb feels betrayed and condemns Karstark. At dawn, in the rain in the godswood, he takes a poleaxe and does it himself, since Starks and Karstarks both descend from the First Men. Karstark calls him a kinslayer. Robb kills him with one blow before the heart tree, but needs three strokes to sever his head.',
+      },
+    ),
+    onScreen(
+      [26, 179],
+      { it: 'Il prezzo di lord Walder', en: 'Lord Walder’s price' },
+      {
+        it: 'Due figli di lord [[walder-frey|Walder Frey]] arrivano a Delta delle Acque per discutere l’alleanza che serve a Robb per attaccare Castel Granito. Il padre vuole scuse formali da Robb, Harrenhal con tutte le sue terre e rendite, e [[edmure-tully|Edmure]] sposato con la loro sorella [[roslin-frey|Roslin]]. All’inizio Edmure rifiuta: nessuno può costringere un uomo a sposarsi, e Robb la sposa se l’è scelta da sé. Robb gli dice che, se rifiuta, l’alleanza è morta, e gli ricorda che era stato Edmure a voler rimediare all’errore dei guadi. Edmure accetta.',
+        en: 'Two of Lord [[walder-frey|Walder Frey]]’s sons come to Riverrun to discuss the alliance Robb needs for his attack on Casterly Rock. Their father wants a formal apology from Robb, Harrenhal with all its lands and incomes, and [[edmure-tully|Edmure]] married to their sister [[roslin-frey|Roslin]]. Edmure refuses at first: no man can be made to marry, and Robb chose his own bride. Robb tells him that if he refuses, the alliance is dead, and reminds him that it was Edmure who wanted to make amends for the blunder at the fords. Edmure agrees.',
+      },
+    ),
+    inBooks(
+      [26, 179],
+      { it: 'Niente pace', en: 'No peace' },
+      {
+        it: 'Robb aiuta a varare la barca funebre del nonno, [[hoster-tully|lord Hoster]], e chiede a un figlio di lord [[walder-frey|Walder Frey]], venuto a trattare con lui, di spingerla con i lord dei fiumi. Arriva la notizia che il fratello di [[galbart-glover|Galbart Glover]] ha attaccato Duskendale con ser Helman Tallhart, perdendo quasi un terzo dei fanti di Robb, e Robb intende scambiare il fratello di Galbart con un prigioniero Lannister. Robb dice a [[catelyn-stark|Catelyn]] che [[sansa-stark|Sansa]] è stata data in sposa al [[tyrion-lannister|Folletto]]. Catelyn lo supplica di piegare il ginocchio e fare la pace, ma lui non vuole sentirne parlare. Poi gli inviati dei Frey espongono le condizioni del padre: Robb deve scusarsi di persona alle Torri Gemelle, ed [[edmure-tully|Edmure]] deve sposare subito [[roslin-frey|Roslin]].',
+        en: 'Robb helps launch the funeral boat of his grandfather, [[hoster-tully|Lord Hoster]], and asks a son of Lord [[walder-frey|Walder Frey]], come to treat with him, to push it with the river lords. Word comes that the brother of [[galbart-glover|Galbart Glover]] attacked Duskendale with Ser Helman Tallhart, losing nearly a third of Robb’s foot, and Robb means to exchange Galbart’s brother for a Lannister captive. Robb tells [[catelyn-stark|Catelyn]] that [[sansa-stark|Sansa]] has been married to [[tyrion-lannister|the Imp]]. Catelyn begs him to bend the knee and make peace, but he will not hear of it. Then the Frey envoys give their father’s terms: Robb must apologise at the Twins in person, and [[edmure-tully|Edmure]] must marry [[roslin-frey|Roslin]] at once.',
+      },
+    ),
+    onScreen(
+      [27, 189],
+      { it: 'Un figlio in arrivo', en: 'A child on the way' },
+      {
+        it: 'Sulla strada per le Torri Gemelle la pioggia costringe l’esercito di Robb ad accamparsi. [[catelyn-stark|Catelyn]] avverte che lord [[walder-frey|Walder]] prenderà il ritardo come un insulto, e che avrà un matrimonio, ma non quello che voleva. Robb risponde che [[edmure-tully|Edmure]] è il miglior partito mai offerto a Casa Frey. Quella notte [[talisa-maegyr|Talisa]] scrive alla madre e chiede a Robb di andare a Volantis con lei dopo la guerra, per conoscere la madre di lei e farle conoscere il nipote. Robb capisce che Talisa è incinta, ed è felice.',
+        en: 'On the road to the Twins, heavy rain forces Robb’s army to make camp. [[catelyn-stark|Catelyn]] warns that Lord [[walder-frey|Walder]] will take the delay as an insult, and that he is getting a wedding, but not the one he wanted. Robb answers that [[edmure-tully|Edmure]] is the best match House Frey has ever been offered. That night [[talisa-maegyr|Talisa]] writes to her mother and asks Robb to come to Volantis with her after the war, to meet her mother, and to bring her grandchild. Robb understands that Talisa is pregnant, and is glad.',
+      },
+    ),
+    inBooks(
+      [27, 189],
+      { it: 'Un erede per il Nord', en: 'An heir for the North' },
+      {
+        it: 'Sulla strada per le Torri Gemelle Robb dice a [[catelyn-stark|Catelyn]] che, se lui e [[jeyne-westerling|Jeyne]] non avranno figli, legittimerà il fratello [[jon-snow|Jon]] e lo nominerà erede. Catelyn lo supplica di ricordare i bastardi dei Targaryen e di nominare invece [[arya-stark|Arya]], ma Robb crede Arya morta, e le ricorda che il re è lui. [[jason-mallister|Lord Jason Mallister]] li raggiunge con la notizia che [[balon-greyjoy|Balon Greyjoy]] è morto. Robb manda [[maege-mormont|Maege Mormont]] e [[galbart-glover|Galbart Glover]] nell’Incollatura a cercare Howland Reed, i cui crannogmen dovranno guidare una piccola forza al comando di Robb attorno agli uomini di ferro e prendere la loro fortezza da nord. Manderà Catelyn a Seagard, e fa apporre ai suoi alfieri il sigillo sul decreto che nomina il suo erede.',
+        en: 'On the road to the Twins, Robb tells [[catelyn-stark|Catelyn]] that if he and [[jeyne-westerling|Jeyne]] have no child, he will legitimise his brother [[jon-snow|Jon]] and name him heir. Catelyn begs him to remember the Targaryens’ bastards, and to name [[arya-stark|Arya]] instead, but Robb believes Arya is dead, and reminds her that he is the king. [[jason-mallister|Lord Jason Mallister]] joins them with word that [[balon-greyjoy|Balon Greyjoy]] is dead. Robb sends [[maege-mormont|Maege Mormont]] and [[galbart-glover|Galbart Glover]] into the Neck to find Howland Reed, whose crannogmen are to guide a small force under Robb’s command round the ironborn and take their stronghold from the north. He will send Catelyn to Seagard, and has his bannermen seal his decree naming his heir.',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      {
+        it: 'I Lannister mandano i loro saluti',
+        en: 'The Lannisters send their regards',
+      },
+      {
+        it: 'Robb espone a [[catelyn-stark|Catelyn]] il suo piano per Castel Granito, e lei gli dice di mostrare ai Lannister cosa si prova a perdere ciò che si ama. Alle Torri Gemelle sopporta gli insulti di lord [[walder-frey|Walder]] e chiede scusa alle ragazze Frey per aver infranto la promessa. [[edmure-tully|Edmure]] sposa [[roslin-frey|Roslin]], e dopo la cerimonia della messa a letto le porte si chiudono e i musici suonano “Le piogge di Castamere”. Uno dei figli di lord Walder pugnala [[talisa-maegyr|Talisa]], incinta, e i dardi delle balestre abbattono Robb. Lui stringe Talisa mentre muore. Catelyn implora per la vita di Robb, ma [[roose-bolton|Roose Bolton]] gli dice che i Lannister mandano i loro saluti e lo trafigge al cuore.',
+        en: 'Robb tells [[catelyn-stark|Catelyn]] his plan for Casterly Rock, and she tells him to show the Lannisters how it feels to lose what they love. At the Twins he endures Lord [[walder-frey|Walder]]’s insults and apologises to the Frey daughters for breaking his promise. [[edmure-tully|Edmure]] marries [[roslin-frey|Roslin]], and after the bedding the doors close and the musicians play “The Rains of Castamere”. One of Lord Walder’s sons stabs the pregnant [[talisa-maegyr|Talisa]], and crossbow bolts bring Robb down. He holds Talisa as she dies. Catelyn begs for his life, but [[roose-bolton|Roose Bolton]] tells him that the Lannisters send their regards, and stabs him through the heart.',
+      },
+    ),
+    inBooks(
+      [29, 193],
+      { it: 'Pane e sale', en: 'Bread and salt' },
+      {
+        it: 'Robb arriva alle Torri Gemelle sotto la pioggia, con [[catelyn-stark|Catelyn]] ed [[edmure-tully|Edmure]] al suo fianco e [[raynald-westerling|ser Raynald]] che porta lo stendardo del re. [[ryman-frey|Ser Ryman Frey]] va loro incontro, irritato perché la regina [[jeyne-westerling|Jeyne]] non è venuta. Alla porta [[grey-wind|Vento Grigio]] si rifiuta di proseguire, e Robb lo lascia fuori con Raynald. Nella sala grande lord [[walder-frey|Walder]] punzecchia Robb sulla promessa infranta. Robb si scusa, e [[roslin-frey|Roslin]] viene presentata a Edmure. Catelyn chiede da mangiare, e lord Walder offre pane e sale e accoglie tutti come ospiti.',
+        en: 'Robb rides to the Twins in the rain, with [[catelyn-stark|Catelyn]] and [[edmure-tully|Edmure]] beside him and [[raynald-westerling|Ser Raynald]] bearing the king’s banner. [[ryman-frey|Ser Ryman Frey]] meets them, angry that Queen [[jeyne-westerling|Jeyne]] has not come. At the gatehouse [[grey-wind|Grey Wind]] refuses to go on, so Robb leaves Raynald outside with him. In the great hall Lord [[walder-frey|Walder]] needles Robb over his broken oath. Robb apologises, and [[roslin-frey|Roslin]] is brought out to meet Edmure. Catelyn asks for food, and Lord Walder offers bread and salt and welcomes them as guests.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      {
+        it: 'Jaime Lannister manda i suoi saluti',
+        en: 'Jaime Lannister sends his regards',
+      },
+      {
+        it: 'Al banchetto per le nozze di [[edmure-tully|Edmure]] Robb balla con diverse ragazze Frey. Non partecipa alla cerimonia della messa a letto. Poi i musici suonano “Le piogge di Castamere” e si rivelano balestrieri. Un dardo colpisce Robb alla spalla e un altro alla gamba, e il figlio del [[greatjon-umber|Greatjon]] gli rovescia sopra un tavolo per proteggerlo. Robb si rialza con un terzo dardo nel petto. Lord [[walder-frey|Walder]] fa tacere la musica per deriderlo, mentre [[catelyn-stark|Catelyn]] tratta per la vita di Robb. Un uomo in armatura scura e mantello rosa pallido si avvicina a Robb, gli dice che [[jaime-lannister|Jaime Lannister]] manda i suoi saluti e gli pianta la spada nel cuore.',
+        en: 'At [[edmure-tully|Edmure]]’s wedding feast Robb dances with several Frey maids. He does not join the bedding. Then the musicians play “The Rains of Castamere” and turn out to be crossbowmen. A bolt takes Robb in the shoulder and another in the leg, and the son of the [[greatjon-umber|Greatjon]] throws a table over him to shield him. Robb gets up with a third bolt in his chest. Lord [[walder-frey|Walder]] stops the music to mock him while [[catelyn-stark|Catelyn]] bargains for his life. A man in dark armour and a pale pink cloak steps up to Robb, says that [[jaime-lannister|Jaime Lannister]] sends his regards, and thrusts his sword through Robb’s heart.',
+      },
+    ),
+    onScreen(
+      [30, 198],
+      { it: 'Ecco il re del Nord', en: 'Here comes the King in the North' },
+      {
+        it: 'Mentre i Frey massacrano l’esercito del Nord nel suo accampamento fuori dalle Torri Gemelle, fanno scempio del corpo di Robb. Gli tagliano la testa e al suo posto cuciono quella del suo meta-lupo, [[grey-wind|Vento Grigio]], poi portano il corpo a cavallo per il castello cantando “il re del Nord”. Il mattino dopo lord [[walder-frey|Walder]] e [[roose-bolton|Roose Bolton]] si godono la ricompensa. Roose, ora Protettore del Nord, dice che Robb era arrogante e non ascoltava i consigli di Roose, e lord Walder brinda per scherno a quel ragazzo stupido.',
+        en: 'While the Freys massacre the northern army in its camp outside the Twins, they desecrate Robb’s body. They cut off his head and sew on the head of his direwolf, [[grey-wind|Grey Wind]], in its place, then parade the body round the castle on a horse, chanting “King in the North”. The next morning Lord [[walder-frey|Walder]] and [[roose-bolton|Roose Bolton]] gloat over their reward. Roose, now Warden of the North, says that Robb was arrogant and would not take Roose’s advice, and Lord Walder drinks a mocking toast to the stupid boy.',
+      },
+    ),
   ],
   'rodrik-cassel': [
     onScreen(
@@ -8984,6 +10651,38 @@ export const season1Chronicles = {
         en: 'Grey Wind shadows [[robb-stark|Robb]] as he rides out to spring his trap on [[jaime-lannister|Jaime Lannister]]’s army in the Whispering Wood, where Robb takes Jaime prisoner. When Robb’s host reaches Riverrun, [[theon-greyjoy|Theon Greyjoy]] tells the garrison how, in the fighting, Grey Wind tore the arm off a man and drove the Lannister horses mad.',
       },
     ),
+    inBooks(
+      [23, 158],
+      { it: 'Lontano dalla regina', en: 'Kept from the queen' },
+      {
+        it: 'Quando [[robb-stark|Robb]] torna a Delta delle Acque, [[catelyn-stark|Catelyn]] nota che Vento Grigio non è al fianco del figlio: [[jeyne-westerling|Jeyne]], la nuova moglie di Robb, ha paura del meta-lupo. Vento Grigio ringhia ogni volta che lo zio di lei, [[rolph-spicer|ser Rolph Spicer]], si avvicina. A Catelyn la cosa non piace, e pensa che Vento Grigio debba restare sempre vicino a Robb, così convince il figlio ad allontanare Rolph con un incarico.',
+        en: 'When [[robb-stark|Robb]] returns to Riverrun, [[catelyn-stark|Catelyn]] notices that Grey Wind is not at her son’s side: [[jeyne-westerling|Jeyne]], Robb’s new wife, is afraid of the direwolf. Grey Wind growls whenever her uncle, [[rolph-spicer|Ser Rolph Spicer]], comes near. Catelyn does not like it, and thinks that Grey Wind should always be near Robb, so she persuades her son to send Rolph away on an errand.',
+      },
+    ),
+    inBooks(
+      [29, 193],
+      { it: 'Alla porta', en: 'At the gate' },
+      {
+        it: 'Mentre l’esercito di [[robb-stark|Robb]] si avvicina alle Torri Gemelle, un gruppo di Frey guidato da [[ryman-frey|ser Ryman]] gli va incontro. Vento Grigio ringhia e balza in avanti, e uno dei figli di Ryman viene disarcionato dal suo cavallo. Alla porta del castello Vento Grigio si rifiuta di proseguire e ulula. Un figlio di lord Walder si offre di affidarlo al maestro dei cani, ma Robb lascia il meta-lupo fuori con [[raynald-westerling|ser Raynald]].',
+        en: 'As [[robb-stark|Robb]]’s host nears the Twins, a party of Freys led by [[ryman-frey|Ser Ryman]] rides out to meet it. Grey Wind growls and leaps forward, and one of Ryman’s sons is thrown by his horse. At the castle gatehouse Grey Wind will go no further, and howls. A son of Lord Walder offers to give him to the master of hounds, but Robb leaves the direwolf outside with [[raynald-westerling|Ser Raynald]].',
+      },
+    ),
+    onScreen(
+      [29, 198],
+      { it: 'Nel canile', en: 'In the kennel' },
+      {
+        it: 'Vento Grigio segue l’esercito di [[robb-stark|Robb]] alle Torri Gemelle, per le nozze di [[edmure-tully|Edmure]] e [[roslin-frey|Roslin Frey]], ma lì viene chiuso in un canile. Diventa irrequieto, come se sentisse il tradimento che si prepara. Quando i Frey e i Bolton si rivoltano contro gli Stark, i balestrieri dei Frey colpiscono più volte Vento Grigio, prima che [[arya-stark|Arya]], arrivata al castello, possa liberarlo. Il meta-lupo muore per le ferite subito dopo averla guardata negli occhi.',
+        en: 'Grey Wind follows [[robb-stark|Robb]]’s host to the Twins for the wedding of [[edmure-tully|Edmure]] and [[roslin-frey|Roslin Frey]], but there he is shut in a kennel. He grows restless, as if he senses the betrayal to come. When the Freys and the Boltons turn on the Starks, Frey crossbowmen shoot Grey Wind several times, before [[arya-stark|Arya]], who has reached the castle, can free him. The direwolf dies of his wounds just after his eyes meet hers.',
+      },
+    ),
+    onScreen(
+      [30, 198],
+      { it: 'La testa del meta-lupo', en: 'The direwolf’s head' },
+      {
+        it: 'Mentre gli uomini dei Frey e dei Bolton continuano a massacrare l’esercito del Nord fuori dalle Torri Gemelle, decapitano Vento Grigio e il corpo di [[robb-stark|Robb]], e cuciono la testa del meta-lupo sul corpo del re. Ebbri della vittoria, i Frey portano il corpo a cavallo per il castello cantando “il re del Nord”, come ultimo insulto al defunto re. [[arya-stark|Arya]] e il [[sandor-clegane|Mastino]] lo vedono mentre si allontanano.',
+        en: 'While the Frey and Bolton men go on massacring the northern army outside the Twins, they behead Grey Wind and [[robb-stark|Robb]]’s body, and sew the direwolf’s head onto the king’s body. Drunk on their victory, the Freys parade the body round the castle on a horse, chanting “King in the North”, as a last insult to the late king. [[arya-stark|Arya]] and [[sandor-clegane|the Hound]] see it as they slip away.',
+      },
+    ),
   ],
   'greatjon-umber': [
     inBoth(
@@ -9018,6 +10717,22 @@ export const season1Chronicles = {
         en: 'After [[eddard-stark|Eddard]]’s execution, the northern and river lords argue over which king to follow, now that [[renly-baratheon|Renly Baratheon]] has claimed the throne. The Greatjon rises and says that the southern kings mean nothing to him: why should they rule the North from the south? It was the dragons the North bowed to, and the dragons are dead. He names [[robb-stark|Robb]] the only king he will bend the knee to, the King in the North, and the other lords take up the cry.',
       },
     ),
+    inBooks(
+      [25, 164],
+      { it: 'Karstark davanti al re', en: 'Karstark brought in' },
+      {
+        it: 'Il Greatjon è contento di rivedere [[catelyn-stark|Catelyn]] quando [[robb-stark|Robb]] torna a Delta delle Acque, anche se altri lord sono meno cordiali. Quando [[rickard-karstark|lord Karstark]] e i suoi uomini uccidono due scudieri prigionieri nelle loro celle, è il Greatjon a portare davanti a Robb Karstark e quattro dei suoi uomini, prigionieri. Robb fa impiccare i quattro, e il mattino dopo decapita Karstark nel parco degli dei.',
+        en: 'The Greatjon is glad to see [[catelyn-stark|Catelyn]] when [[robb-stark|Robb]] returns to Riverrun, though other lords are less friendly. When [[rickard-karstark|Lord Karstark]] and his men murder two captive squires in their cells, it is the Greatjon who brings Karstark and four of his men before Robb as prisoners. Robb has the four hanged, and the next morning beheads Karstark in the godswood.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'La sposa in braccio', en: 'Carrying the bride' },
+      {
+        it: 'Al banchetto di nozze alle Torri Gemelle, Merrett Frey cerca di far bere il Greatjon fino a farlo crollare, e il Greatjon canta “L’orso e la fanciulla bionda”. Quando lord [[walder-frey|Walder]] chiama la cerimonia della messa a letto, [[robb-stark|Robb]] non partecipa, e il Greatjon porta [[roslin-frey|Roslin]] in lacrime nella camera nuziale. Poco dopo i musici si rivelano balestrieri, e i Frey si rivoltano contro i loro ospiti, uccidendo il figlio del Greatjon, Robb e [[catelyn-stark|Catelyn]].',
+        en: 'At the wedding feast at the Twins, Merrett Frey tries to drink the Greatjon under the table, and the Greatjon sings “The Bear and the Maiden Fair”. When Lord [[walder-frey|Walder]] calls for the bedding, [[robb-stark|Robb]] stays out of it, and the Greatjon carries the weeping [[roslin-frey|Roslin]] to the bridal chamber. Soon after, the musicians turn out to be crossbowmen, and the Freys turn on their guests, killing the Greatjon’s son, Robb and [[catelyn-stark|Catelyn]].',
+      },
+    ),
   ],
   'smalljon-umber': [
     inBooks(
@@ -9026,6 +10741,14 @@ export const season1Chronicles = {
       {
         it: 'Smalljon Umber è il figlio di [[greatjon-umber|Greatjon Umber]], lord dell’Ultimo Focolare, e marcia con il padre nell’esercito di [[robb-stark|Robb Stark]]. Cavalca nella guardia personale di Robb quando l’esercito piomba sulle truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime, vedendosi perduto, carica il gruppo di Robb, la guardia difende Robb e i figli di lord Karstark muoiono per farlo. Robb fa prigioniero Jaime.',
         en: 'Smalljon Umber is the son of [[greatjon-umber|Greatjon Umber]], the lord of Last Hearth, and marches with his father in [[robb-stark|Robb Stark]]’s host. He rides in Robb’s own guard when the host falls on the army of [[jaime-lannister|Jaime Lannister]] in the Whispering Wood. When Jaime sees he is lost and charges Robb’s party, the guard defends Robb, and Lord Karstark’s sons die doing it. Robb takes Jaime prisoner.',
+      },
+    ),
+    inBooks(
+      [59, 195],
+      { it: 'Un tavolo per scudo', en: 'A table for a shield' },
+      {
+        it: 'Quando i musici del banchetto per le nozze di [[edmure-tully|Edmure]] si rivelano balestrieri, lo Smalljon rovescia un tavolo su [[robb-stark|Robb]], ferito, per proteggerlo da altri tre dardi. Colpisce ser Raymund Frey in faccia con un cosciotto di montone, ma mentre cerca la cintura con la spada un dardo lo fa cadere in ginocchio. Uomini del Nord entrano da un’altra porta, e per un attimo [[catelyn-stark|Catelyn]] li crede venuti a salvarli, finché uno di loro decapita lo Smalljon.',
+        en: 'When the musicians at [[edmure-tully|Edmure]]’s wedding feast turn out to be crossbowmen, the Smalljon throws a table over the wounded [[robb-stark|Robb]] to shield him from three more bolts. He bludgeons Ser Raymund Frey across the face with a leg of mutton, but as he reaches for his swordbelt a bolt drives him to his knees. Northmen pour in through another door, and for a moment [[catelyn-stark|Catelyn]] takes them for a rescue, until one of them takes off the Smalljon’s head.',
       },
     ),
   ],
@@ -9044,6 +10767,46 @@ export const season1Chronicles = {
       {
         it: 'Nel Bosco dei Sussurri, quando [[jaime-lannister|Jaime Lannister]] carica il gruppo di [[robb-stark|Robb]], i figli di lord Karstark, Torrhen ed Eddard, sono tra quelli che muoiono per difendere Robb. Robb fa portare via Jaime sotto stretta sorveglianza, anche per sottrarlo alla vendetta di lord Rickard. A Delta delle Acque il lord in lutto prega con Robb nel parco degli dei. Al consiglio chiede che senso avrebbero avuto i loro sacrifici se ora facessero la pace, e si unisce ai lord che proclamano Robb Re del Nord.',
         en: 'In the Whispering Wood, when [[jaime-lannister|Jaime Lannister]] charges [[robb-stark|Robb]]’s party, Lord Karstark’s sons Torrhen and Eddard are among those who die defending Robb. Robb has Jaime taken away under strong guard, partly to keep him from Lord Rickard’s vengeance. At Riverrun the grieving lord prays with Robb in the godswood. At the council he asks what their sacrifices were worth if they make peace now, and he joins the lords who proclaim Robb King in the North.',
+      },
+    ),
+    onScreen(
+      [21, 146],
+      { it: 'La fede che vacilla', en: 'Faith wearing thin' },
+      {
+        it: 'Rickard Karstark marcia con l’esercito di [[robb-stark|Robb]] su Harrenhal, e trova i prigionieri del castello passati a fil di spada. [[roose-bolton|Roose Bolton]] cerca di rassicurarlo: ha mandato il suo cacciatore migliore dietro a [[jaime-lannister|Jaime]], l’uomo che ha ucciso il figlio di Rickard, e i morti saranno vendicati a tempo debito. Karstark non è convinto. Sta perdendo fiducia in Robb come capo, e nella vittoria del Nord.',
+        en: 'Rickard Karstark marches with [[robb-stark|Robb]]’s host on Harrenhal, and finds the prisoners there put to the sword. [[roose-bolton|Roose Bolton]] tries to reassure him: he has sent his best hunter after [[jaime-lannister|Jaime]], the man who killed Rickard’s son, and the dead will be avenged in time. Karstark is not convinced. He is losing faith in Robb as a leader, and in a northern victory.',
+      },
+    ),
+    onScreen(
+      [22, 179],
+      { it: 'Finché non nevica a Dorne', en: 'Until it snows in Dorne' },
+      {
+        it: 'Quando [[robb-stark|Robb]] riporta l’esercito attraverso le terre dei fiumi per il funerale del nonno, lord Karstark la chiama una perdita di tempo: per quanti uomini aggiunga lo zio di Robb, i Lannister e i loro nuovi alleati li superano due a uno. Robb gli chiede se abbia perso la fede nella loro causa, e Karstark risponde che, se la causa è la vendetta, la manterrà finché non nevicherà a Dorne. Poi dice ciò che pensa: Robb ha perso la guerra il giorno in cui ha sposato [[talisa-maegyr|Talisa]].',
+        en: 'When [[robb-stark|Robb]] leads his host back across the riverlands for his grandfather’s funeral, Lord Karstark calls it a waste of time: however many men Robb’s uncle adds, the Lannisters and their new allies outnumber them two to one. Robb asks whether he has lost faith in their cause, and Karstark answers that if the cause is revenge, he will keep faith until it snows in Dorne. Then he speaks his mind: Robb lost the war the day he married [[talisa-maegyr|Talisa]].',
+      },
+    ),
+    inBooks(
+      [23, 158],
+      { it: 'Nessun benvenuto', en: 'No welcome' },
+      {
+        it: 'Quando [[robb-stark|Robb]] torna a Delta delle Acque, lord Karstark non è contento di rivedere [[catelyn-stark|Catelyn]]: è stata lei a liberare [[jaime-lannister|Jaime Lannister]], che gli ha ucciso i figli Eddard e Torrhen nel Bosco dei Sussurri. Robb è gentile con la madre, e dice che l’amore non è sempre saggio, e Catelyn, pensando alle figlie, gli dà ragione. Karstark non si placa, e lascia la sala furioso.',
+        en: 'When [[robb-stark|Robb]] returns to Riverrun, Lord Karstark is unhappy to see [[catelyn-stark|Catelyn]]: she freed [[jaime-lannister|Jaime Lannister]], who killed his sons Eddard and Torrhen in the Whispering Wood. Robb is gentle with his mother, saying that love is not always wise, and Catelyn, thinking of her daughters, agrees. Karstark is not appeased, and leaves the hall in a fury.',
+      },
+    ),
+    onScreen(
+      [25, 164],
+      { it: 'Non sei il mio re', en: 'No king of mine' },
+      {
+        it: 'Rickard Karstark e i suoi uomini irrompono nella cella di [[willem-lannister|Willem]] e [[martyn-lannister|Martyn Lannister]] e li uccidono entrambi: è Karstark in persona a pugnalare Martyn. Davanti a [[robb-stark|Robb]] dice che è la vendetta di un padre sui parenti di [[jaime-lannister|Jaime]], dà la colpa a [[catelyn-stark|Catelyn]] per aver liberato Jaime, e chiama Robb il re che ha perso il Nord. [[brynden-tully|Brynden]] prende a pugni Karstark. Robb fa impiccare gli uomini di Karstark e decapita Karstark sotto la pioggia. Con le sue ultime parole Karstark dice che Robb sarà maledetto per aver versato il sangue di un parente, e che non è il suo re. I Karstark lasciano l’esercito di Robb e tornano a casa.',
+        en: 'Rickard Karstark and his men break into the cell of [[willem-lannister|Willem]] and [[martyn-lannister|Martyn Lannister]] and kill them both, Karstark stabbing Martyn himself. Before [[robb-stark|Robb]] he calls it a father’s vengeance on [[jaime-lannister|Jaime]]’s kin, blames [[catelyn-stark|Catelyn]] for freeing Jaime, and calls Robb the King Who Lost the North. [[brynden-tully|Brynden]] punches Karstark. Robb has Karstark’s men hanged and beheads Karstark in the rain. With his last words Karstark says that Robb will be cursed for spilling the blood of his kin, and that he is no king of his. The Karstarks leave Robb’s army and march home.',
+      },
+    ),
+    inBooks(
+      [25, 164],
+      { it: 'L’accusa di Karstark', en: 'Kinslayer' },
+      {
+        it: 'Privato della vendetta quando [[catelyn-stark|Catelyn]] ha liberato [[jaime-lannister|Jaime]], lord Karstark e i suoi uomini uccidono [[willem-lannister|Willem Lannister]] e Tion Frey nelle loro celle, ammazzando due guardie. Il [[greatjon-umber|Greatjon]] lo porta davanti a [[robb-stark|Robb]]. Gli uomini di Karstark vengono impiccati, e lui ha promesso la figlia Alys a chi gli porterà la testa di Jaime. All’alba, nel parco degli dei, Robb lo decapita con un’ascia. Karstark lo accusa di versare il sangue dei suoi parenti, perché le loro casate hanno lo stesso sangue. Robb lo uccide con un solo colpo, ma gliene servono tre per staccargli la testa.',
+        en: 'Robbed of his vengeance when [[catelyn-stark|Catelyn]] freed [[jaime-lannister|Jaime]], Lord Karstark and his men murder [[willem-lannister|Willem Lannister]] and Tion Frey in their cells, killing two guards. The [[greatjon-umber|Greatjon]] brings him before [[robb-stark|Robb]]. Karstark’s men are hanged, and he has promised his daughter Alys to whoever brings him Jaime’s head. At dawn in the godswood Robb beheads him with a poleaxe. Karstark calls Robb a kinslayer, since their houses share blood. Robb kills him with one blow, though it takes three strokes to sever his head.',
       },
     ),
   ],
@@ -9112,6 +10875,81 @@ export const season1Chronicles = {
         en: 'At Harrenhal Roose has himself leeched while his Frey advisers urge peace after [[tywin-lannister|Tywin]]’s victory at the Blackwater; Roose says he is not a man to be undone. He orders the castle at Darry burned and its captives put to the sword in the name of King [[robb-stark|Robb]], hunts wolves, and burns a book after reading it. He tells his cupbearer, [[arya-stark|Arya]], that he will give Harrenhal to [[vargo-hoat|Vargo Hoat]] when he goes north, and that she will stay to serve him.',
       },
     ),
+    onScreen(
+      [22, 179],
+      { it: 'Il comando di Harrenhal', en: 'In command of Harrenhal' },
+      {
+        it: 'A Harrenhal, appena presa dall’esercito di [[robb-stark|Robb]], Roose assicura a [[rickard-karstark|Rickard Karstark]] che i morti saranno vendicati a tempo debito. Poi porta a Robb e alla moglie, [[talisa-maegyr|Talisa]], due messaggi arrivati con i corvi: il padre di [[catelyn-stark|Catelyn]] è morto nel suo castello, e una lettera del figlio bastardo di Roose dice che gli uomini di ferro hanno bruciato Grande Inverno e passato a fil di spada i suoi abitanti. Dei fratelli minori di Robb non c’è traccia. Robb lascia Roose al comando di Harrenhal con una parte dell’esercito del Nord, e porta il resto nel castello del padre di Catelyn.',
+        en: 'At Harrenhal, newly taken by [[robb-stark|Robb]]’s host, Roose assures [[rickard-karstark|Rickard Karstark]] that the dead will be avenged in time. Then he brings Robb and his wife, [[talisa-maegyr|Talisa]], two messages carried by raven: [[catelyn-stark|Catelyn]]’s father has died at his castle, and a letter from Roose’s bastard son says the ironborn burned Winterfell and put its people to the sword. There is no sign of Robb’s younger brothers. Robb leaves Roose in command of Harrenhal with part of the northern army, and takes the rest to the castle of Catelyn’s father.',
+      },
+    ),
+    onScreen(
+      [25, 175],
+      { it: 'Notizie dalla capitale', en: 'News from the capital' },
+      {
+        it: 'Locke porta a Roose, a Harrenhal, [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]], fiero di aver tagliato la mano a Jaime e di avergliela appesa al collo. Roose, irritato che un ostaggio di tanto valore sia stato mutilato, ordina di sbarazzarsi della mano. Quando Jaime chiede notizie della capitale, Roose gli racconta con calma l’attacco di Stannis ad Approdo del Re, tirando in lungo come se Cersei fosse morta, prima di dirgli che è viva e che lord Tywin ha respinto Stannis. Jaime crolla per il sollievo, e Roose fa chiamare [[qyburn|Qyburn]] perché lo curi.',
+        en: 'Locke brings [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] to Roose at Harrenhal, proud of having cut off Jaime’s hand and hung it around Jaime’s neck. Roose, angry that so valuable a hostage has been maimed, has the hand disposed of. When Jaime asks for news from the capital, Roose calmly tells him of Stannis’s attack on King’s Landing, drawing out the account as if Cersei were dead, before saying that she is alive and Lord Tywin drove Stannis off. Jaime collapses with relief, and Roose calls for [[qyburn|Qyburn]] to treat him.',
+      },
+    ),
+    onScreen(
+      [26, 181],
+      { it: 'Il prezzo di Jaime', en: 'Jaime’s price' },
+      {
+        it: 'Roose cena con i suoi prigionieri, [[jaime-lannister|Jaime]] e [[brienne-of-tarth|Brienne]]. Dice loro senza giri di parole che la cosa più sicura sarebbe ucciderli entrambi e far sparire i corpi, e resta impassibile quando Jaime ricorda a Roose che lord Tywin è il padre di Jaime: la guerra tiene già Roose abbastanza occupato. Accetta comunque di mandare Jaime ad Approdo del Re quando potrà viaggiare, a patto che Jaime dica a lord Tywin che Roose non ha avuto parte nella perdita della mano. Brienne resta a Harrenhal, accusata di complicità in tradimento.',
+        en: 'Roose sups with his captives, [[jaime-lannister|Jaime]] and [[brienne-of-tarth|Brienne]]. He tells them bluntly that the safest course would be to kill them both and get rid of the bodies, and is unmoved when Jaime reminds Roose that Lord Tywin is Jaime’s father: the war keeps Roose busy enough. Still, he agrees to send Jaime to King’s Landing once he can travel, on condition that Jaime tell Lord Tywin that Roose had no part in the loss of Jaime’s hand. Brienne stays at Harrenhal, charged with abetting treason.',
+      },
+    ),
+    onScreen(
+      [27, 188],
+      { it: 'I saluti a lord Tywin', en: 'Regards to Lord Tywin' },
+      {
+        it: 'Roose sta per lasciare Harrenhal per le Torri Gemelle, per ordine di [[robb-stark|Robb Stark]]. Quando [[jaime-lannister|Jaime]] parte per Approdo del Re con [[qyburn|Qyburn]] e con dei soldati dei Bolton guidati da uno dei capitani di Roose, Roose gli chiede di portare i suoi saluti a lord Tywin. Jaime gli chiede di portare i propri a Robb. Secondo Roose, Qyburn spera che lord Tywin gli faccia restituire la catena da maestro. Roose lascia Locke al comando del castello, e di [[brienne-of-tarth|Brienne]].',
+        en: 'Roose is about to leave Harrenhal for the Twins, on [[robb-stark|Robb Stark]]’s orders. As [[jaime-lannister|Jaime]] sets out for King’s Landing with [[qyburn|Qyburn]] and Bolton soldiers under one of Roose’s captains, Roose asks him to give his regards to Lord Tywin. Jaime asks Roose to give his own to Robb. Roose thinks Qyburn hopes Lord Tywin will have his maester’s chain restored. Roose leaves Locke in charge of the castle, and of [[brienne-of-tarth|Brienne]].',
+      },
+    ),
+    onScreen(
+      [29, 195],
+      {
+        it: 'I Lannister mandano i loro saluti',
+        en: 'The Lannisters send their regards',
+      },
+      {
+        it: 'Alle Torri Gemelle, per le nozze di [[edmure-tully|Edmure Tully]] e [[roslin-frey|Roslin Frey]], Roose siede accanto a [[catelyn-stark|Catelyn]] al banchetto. Mentre [[walder-frey|lord Walder]] si alza per brindare a [[robb-stark|Robb]] e i musici suonano “Le piogge di Castamere”, Roose le fa notare il proprio braccio, e lei trova la maglia di ferro sotto la manica. Lui sorride. Catelyn lo schiaffeggia e grida a Robb di fuggire, ma è troppo tardi: i Frey si scagliano sugli Stark, e Roose si mette in salvo. Quando il massacro si ferma e Robb, ferito, si rialza, Roose lo afferra, gli dice che i Lannister gli mandano i loro saluti e lo pugnala al cuore.',
+        en: 'At the Twins, for the wedding of [[edmure-tully|Edmure Tully]] and [[roslin-frey|Roslin Frey]], Roose sits beside [[catelyn-stark|Catelyn]] at the feast. As [[walder-frey|Lord Walder]] rises to toast [[robb-stark|Robb]] and the musicians play “The Rains of Castamere”, Roose draws her eye to his arm, and she finds mail under his sleeve. He smiles. Catelyn slaps him and screams a warning to Robb, but it is too late: the Freys turn on the Starks, and Roose runs to safety. When the slaughter stops and Robb, wounded, rises, Roose seizes him, says “The Lannisters send their regards”, and stabs him in the heart.',
+      },
+    ),
+    onScreen(
+      [30, 197],
+      { it: 'Protettore del Nord', en: 'Warden of the North' },
+      {
+        it: 'Da una torre delle Torri Gemelle Roose osserva gli uomini dei Frey massacrare l’esercito del Nord nel suo accampamento. La mattina dopo lui e [[walder-frey|Walder Frey]] si compiacciono della ricompensa: Roose è il nuovo Protettore del Nord. Lo preoccupa la fuga di [[brynden-tully|Brynden Tully]], e dice che [[robb-stark|Robb]] non ha mai seguito un suo consiglio. Walder chiede come Grande Inverno sia finita in rovina. Roose spiega che il proprio figlio bastardo, [[ramsay-snow|Ramsay Snow]], ha offerto agli uomini di ferro le condizioni di Robb, la grazia in cambio di [[theon-greyjoy|Theon Greyjoy]], e che, quando gli hanno consegnato Theon, Ramsay ha mostrato di avere i suoi metodi.',
+        en: 'From a tower of the Twins, Roose watches the Frey men massacre the northern army in its camp. The next morning he and [[walder-frey|Walder Frey]] gloat over their reward: Roose is the new Warden of the North. He worries that [[brynden-tully|Brynden Tully]] escaped, and says that [[robb-stark|Robb]] never once took his advice. Walder asks how Winterfell came to ruin. Roose explains that his own bastard son, [[ramsay-snow|Ramsay Snow]], offered the ironborn Robb’s terms, mercy in exchange for [[theon-greyjoy|Theon Greyjoy]], and that once they handed Theon over, Ramsay showed he has his own way of doing things.',
+      },
+    ),
+    inBooks(
+      [25, 175],
+      { it: 'Il prigioniero mutilato', en: 'The maimed prisoner' },
+      {
+        it: 'Roose tiene Harrenhal quando [[vargo-hoat|Vargo Hoat]] arriva con i suoi prigionieri, [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]]. Vargo presenta a Roose lo Sterminatore di re, febbricitante e con la mano della spada mozzata lungo la strada. Roose è disgustato che i mercenari abbiano mutilato Jaime. Fa pulire e fasciare il moncherino da [[qyburn|Qyburn]], e Jaime chiede a Qyburn di occuparsi anche delle ferite di Brienne.',
+        en: 'Roose holds Harrenhal when [[vargo-hoat|Vargo Hoat]] arrives with his captives, [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]]. Vargo presents Roose with the Kingslayer, who is feverish and whose sword hand was hacked off on the road. Roose is disgusted that the sellswords maimed Jaime. He has [[qyburn|Qyburn]] cleanse the stump and bandage it, and Jaime asks Qyburn to see to Brienne’s wounds as well.',
+      },
+    ),
+    inBooks(
+      [26, 181],
+      { it: 'Il peso in argento', en: 'Her weight in silver' },
+      {
+        it: 'Roose riceve [[jaime-lannister|Jaime]] e [[brienne-of-tarth|Brienne]] a Harrenhal. Ha sposato Walda Frey, una nipote di [[walder-frey|lord Walder]], perché lord Walder gli ha offerto in argento il peso della sposa. Quando Brienne gli chiede di [[arya-stark|Arya]], risponde che per un po’ era perduta, ma è stata ritrovata e sarà riportata sana e salva al Nord. Ha dato Harrenhal a [[vargo-hoat|Vargo Hoat]], dice, perché Vargo, straniero, non sapeva che il premio era avvelenato. Vargo ha fatto tagliare la mano a Jaime sperando di consegnarlo a [[rickard-karstark|lord Karstark]], senza sapere che [[robb-stark|Robb]] ha decapitato Karstark. Roose aggiunge che lord Tywin potrebbe incolpare lui. Lascia andare Jaime da lord Tywin se Jaime lo scagionerà dalla mutilazione, ma tiene Brienne per Vargo.',
+        en: 'Roose receives [[jaime-lannister|Jaime]] and [[brienne-of-tarth|Brienne]] at Harrenhal. He has wed Walda Frey, a granddaughter of [[walder-frey|Lord Walder]], because Lord Walder offered her weight in silver. Asked about [[arya-stark|Arya]], he says she was lost for a time but has been found, and will be returned safely to the north. He gave Harrenhal to [[vargo-hoat|Vargo Hoat]], he says, because the stranger did not know the prize was poisoned. Vargo had Jaime’s hand cut off hoping to deliver him to [[rickard-karstark|Lord Karstark]], not knowing that [[robb-stark|Robb]] has beheaded Karstark. Roose adds that Lord Tywin might blame him. He lets Jaime go to Lord Tywin if Jaime clears Roose of the maiming, but keeps Brienne for Vargo.',
+      },
+    ),
+    inBooks(
+      [27, 188],
+      { it: 'Verso le Torri Gemelle', en: 'For the Twins' },
+      {
+        it: 'Roose lascia Harrenhal a [[vargo-hoat|Vargo Hoat]] e marcia verso le Torri Gemelle. Prima di partire manda [[jaime-lannister|Jaime Lannister]] ad Approdo del Re sotto la protezione di [[steelshanks-walton|Steelshanks Walton]] e di duecento uomini di Forte Terrore, con [[qyburn|Qyburn]] a curare il braccio di Jaime. Dice a Jaime di portare i suoi calorosi saluti a lord Tywin. Jaime risponde: purché Roose porti i suoi a [[robb-stark|Robb Stark]]. Partito Roose, Jaime fa tornare indietro la scorta per [[brienne-of-tarth|Brienne]], e i duecento di Walton superano gli uomini di Vargo due a uno.',
+        en: 'Roose leaves Harrenhal to [[vargo-hoat|Vargo Hoat]] and marches for the Twins. Before going he sends [[jaime-lannister|Jaime Lannister]] to King’s Landing under the protection of [[steelshanks-walton|Steelshanks Walton]] and two hundred Dreadfort men, with [[qyburn|Qyburn]] to tend Jaime’s arm. He tells Jaime to give his warm regards to Lord Tywin. Jaime answers: so long as Roose gives his to [[robb-stark|Robb Stark]]. With Roose gone, Jaime turns the escort back for [[brienne-of-tarth|Brienne]], and Walton’s two hundred outnumber Vargo’s men two to one.',
+      },
+    ),
   ],
   'galbart-glover': [
     onScreen(
@@ -9136,6 +10974,14 @@ export const season1Chronicles = {
       {
         it: 'Dopo l’esecuzione di [[eddard-stark|Eddard]], Galbart Glover siede con i lord del Nord e dei fiumi mentre discutono su quale re seguire, ora che [[renly-baratheon|Renly Baratheon]] ha rivendicato il trono. [[robb-stark|Robb]] sostiene che Renly non può essere re prima del fratello maggiore Stannis. Quando [[greatjon-umber|Greatjon Umber]] proclama Robb Re del Nord, Galbart è tra i lord che riprendono il grido.',
         en: 'After [[eddard-stark|Eddard]]’s execution, Galbart Glover sits with the northern and river lords as they debate which king to follow, now that [[renly-baratheon|Renly Baratheon]] has claimed the throne. [[robb-stark|Robb]] holds that Renly cannot be king before his elder brother Stannis. When [[greatjon-umber|Greatjon Umber]] proclaims Robb King in the North, Galbart is among the lords who take up the cry.',
+      },
+    ),
+    inBooks(
+      [27, 189],
+      { it: 'Nell’Incollatura', en: 'Into the Neck' },
+      {
+        it: 'Galbart Glover torna a Delta delle Acque con [[robb-stark|Robb]] e scopre che il fratello è stato fatto prigioniero vicino a Duskendale: Robb accetta di scambiarlo con un prigioniero Lannister. Nella marcia verso le Torri Gemelle Galbart comanda gli esploratori e le avanguardie del re. Quando [[jason-mallister|lord Jason Mallister]] porta la notizia che [[balon-greyjoy|Balon Greyjoy]] è morto, Robb ordina a Galbart e a [[maege-mormont|Maege Mormont]] di entrare nell’Incollatura su navi dei Mallister e trovare Howland Reed, i cui crannogmen guideranno gli uomini di Robb attraverso le paludi. Galbart chiede cosa succederà se i crannogmen falliranno. Robb risponde che non falliranno: suo padre sapeva quanto valeva Howland Reed.',
+        en: 'Galbart Glover returns to Riverrun with [[robb-stark|Robb]] and finds that his brother has been taken prisoner near Duskendale: Robb agrees to exchange him for a Lannister captive. On the march to the Twins, Galbart commands the king’s scouts and outriders. When [[jason-mallister|Lord Jason Mallister]] brings word that [[balon-greyjoy|Balon Greyjoy]] is dead, Robb orders Galbart and [[maege-mormont|Maege Mormont]] to sail into the Neck on Mallister longships and find Howland Reed, whose crannogmen are to lead Robb’s men through the swamps. Galbart asks what will happen if the crannogmen fail him. Robb answers that they will not: his father knew the worth of Howland Reed.',
       },
     ),
   ],
@@ -9166,6 +11012,14 @@ export const season1Chronicles = {
         en: 'Maege Mormont marches south with [[robb-stark|Robb]]’s host and follows him in the war against the Lannisters. After [[eddard-stark|Eddard]]’s execution she sits with the northern and river lords as they argue over which king to follow. When [[greatjon-umber|Greatjon Umber]] proclaims Robb King in the North, she is among the lords who take up the cry.',
       },
     ),
+    inBooks(
+      [27, 189],
+      { it: 'Verso i crannogmen', en: 'To the crannogmen' },
+      {
+        it: 'Lady Maege Mormont è contenta di rivedere [[catelyn-stark|Catelyn]] quando [[robb-stark|Robb]] torna a Delta delle Acque, e cavalca con lui verso le Torri Gemelle, con la figlia [[dacey-mormont|Dacey]]. Lungo la strada [[jason-mallister|lord Jason Mallister]] porta la notizia che [[balon-greyjoy|Balon Greyjoy]] è morto. Robb ordina a Maege e a [[galbart-glover|Galbart Glover]] di attraversare le paludi dell’Incollatura su navi dei Mallister e di cercare Howland Reed, i cui crannogmen dovranno guidare un piccolo esercito attorno agli uomini di ferro e prendere la loro fortezza da nord.',
+        en: 'Lady Maege Mormont is glad to see [[catelyn-stark|Catelyn]] when [[robb-stark|Robb]] comes back to Riverrun, and rides with him towards the Twins, with her daughter [[dacey-mormont|Dacey]]. On the way, [[jason-mallister|Lord Jason Mallister]] brings word that [[balon-greyjoy|Balon Greyjoy]] is dead. Robb commands Maege and [[galbart-glover|Galbart Glover]] to sail through the marshes of the Neck on Mallister longships and seek out Howland Reed, whose crannogmen are to guide a small force round the ironborn and take their stronghold from the north.',
+      },
+    ),
   ],
   'dacey-mormont': [
     inBooks(
@@ -9174,6 +11028,14 @@ export const season1Chronicles = {
       {
         it: 'Dacey Mormont è la figlia maggiore di [[maege-mormont|lady Maege Mormont]] ed erede dell’Isola dell’Orso. Cavalca nella guardia personale di [[robb-stark|Robb Stark]] quando l’esercito di Robb fa scattare la trappola contro le truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime carica il gruppo di Robb, la guardia difende Robb, e Robb fa prigioniero Jaime.',
         en: 'Dacey Mormont is the eldest daughter of [[maege-mormont|Lady Maege Mormont]] and the heir to Bear Island. She rides in [[robb-stark|Robb Stark]]’s personal guard when his host springs its trap on the army of [[jaime-lannister|Jaime Lannister]] in the Whispering Wood. When Jaime charges Robb’s party, the guard defends Robb, and Robb takes Jaime prisoner.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'L’ultimo ballo', en: 'The last dance' },
+      {
+        it: 'Dacey Mormont cavalca verso le Torri Gemelle tra le guardie di [[robb-stark|Robb]] e i lord del Nord, e lungo la strada racconta a [[catelyn-stark|Catelyn]] dell’Isola dell’Orso. Al banchetto di nozze balla con il re. Quando invita Edwyn Frey a ballare, lui la respinge con violenza, e poco dopo i musici cominciano a tirare. Ser Benfrey Frey la afferra per un braccio, e lei gli spacca in faccia una caraffa di vino e corre verso la porta. [[ryman-frey|Ser Ryman Frey]] entra da lì con i suoi uomini e le pianta l’ascia nel ventre.',
+        en: 'Dacey Mormont rides to the Twins among [[robb-stark|Robb]]’s guards and northern lords, and on the way tells [[catelyn-stark|Catelyn]] about Bear Island. At the wedding feast she dances with the king. When she asks Edwyn Frey to dance, he pushes her away violently, and soon the musicians start shooting. Ser Benfrey Frey seizes her by the arm, and she smashes a flagon of wine into his face and runs for the door. [[ryman-frey|Ser Ryman Frey]] comes through it with his men and sinks his axe into her belly.',
       },
     ),
   ],
@@ -9192,6 +11054,14 @@ export const season1Chronicles = {
       {
         it: 'Ser Wendel Manderly marcia a sud nell’esercito di [[robb-stark|Robb]] e cavalca nella guardia personale di Robb, tra gli uomini più anziani, quando l’esercito piomba sulle truppe di [[jaime-lannister|Jaime Lannister]] nel Bosco dei Sussurri. Quando Jaime carica il gruppo di Robb, la guardia difende Robb, e Robb fa prigioniero Jaime.',
         en: 'Ser Wendel Manderly marches south in [[robb-stark|Robb]]’s host and rides in his personal guard, one of its older men, when the host falls on [[jaime-lannister|Jaime Lannister]]’s army in the Whispering Wood. When Jaime charges Robb’s party, the guard defends Robb, and Robb takes Jaime prisoner.',
+      },
+    ),
+    inBooks(
+      [29, 195],
+      { it: 'Un dardo in bocca', en: 'A quarrel through the mouth' },
+      {
+        it: 'Ser Wendel Manderly, che si era offerto di sposare una ragazza Frey per aiutare a riconciliarsi con lord [[walder-frey|Walder]], cavalca verso le Torri Gemelle al comando delle salmerie, per le nozze di [[edmure-tully|Edmure]]. Al banchetto di nozze i musici si rivelano balestrieri, e i Frey si rivoltano contro i loro ospiti. Mentre [[robb-stark|Robb]] cade sotto i dardi, Wendel viene abbattuto da un quadrello che lo colpisce in bocca.',
+        en: 'Ser Wendel Manderly, who had offered to marry a Frey girl to help make amends with Lord [[walder-frey|Walder]], rides to the Twins in command of the baggage train for [[edmure-tully|Edmure]]’s wedding. At the wedding feast the musicians turn out to be crossbowmen, and the Freys turn on their guests. As [[robb-stark|Robb]] falls under the bolts, Wendel is felled by a quarrel through the mouth.',
       },
     ),
   ],

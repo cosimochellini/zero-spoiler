@@ -363,6 +363,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Westerling', en: 'House Westerling' },
         },
       ],
+      chronicle: season3Chronicles['jeyne-westerling'],
     },
     'rolph-spicer': {
       relationships: season3Relationships['rolph-spicer'],
@@ -382,6 +383,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Spicer', en: 'House Spicer' },
         },
       ],
+      chronicle: season3Chronicles['rolph-spicer'],
     },
     'raynald-westerling': {
       relationships: season3Relationships['raynald-westerling'],
@@ -432,6 +434,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Westerling', en: 'House Westerling' },
         },
       ],
+      chronicle: season3Chronicles['raynald-westerling'],
     },
     'willem-lannister': {
       relationships: season3Relationships['willem-lannister'],
@@ -460,6 +463,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      chronicle: season3Chronicles['willem-lannister'],
     },
     'martyn-lannister': {
       relationships: season3Relationships['martyn-lannister'],
@@ -485,6 +489,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      chronicle: season3Chronicles['martyn-lannister'],
     },
     'lothar-frey': {
       relationships: season3Relationships['lothar-frey'],
@@ -508,6 +513,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['lothar-frey'],
     },
     'walder-rivers': {
       relationships: season3Relationships['walder-rivers'],
@@ -530,6 +536,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['walder-rivers'],
     },
     'roslin-frey': {
       relationships: season3Relationships['roslin-frey'],
@@ -562,6 +569,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['roslin-frey'],
     },
     'ryman-frey': {
       relationships: season3Relationships['ryman-frey'],
@@ -588,6 +596,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['ryman-frey'],
     },
     'aegon-frey': {
       relationships: season3Relationships['aegon-frey'],
@@ -612,6 +621,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Frey', en: 'House Frey' },
         },
       ],
+      chronicle: season3Chronicles['aegon-frey'],
     },
     // #1638: the Wall and beyond.
     'mance-rayder': {
@@ -635,6 +645,7 @@ export const season3: ThronesSaga = {
       affiliation: [
         { episode: 21, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },
       ],
+      chronicle: season3Chronicles['mance-rayder'],
     },
     'tormund': {
       relationships: season3Relationships.tormund,
@@ -650,6 +661,7 @@ export const season3: ThronesSaga = {
       affiliation: [
         { episode: 23, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },
       ],
+      chronicle: season3Chronicles.tormund,
     },
     'orell': {
       relationships: season3Relationships.orell,
@@ -670,6 +682,7 @@ export const season3: ThronesSaga = {
       affiliation: [
         { episode: 22, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },
       ],
+      chronicle: season3Chronicles.orell,
     },
     'styr': {
       relationships: season3Relationships.styr,
@@ -694,6 +707,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Bruti', en: 'Wildlings' },
         },
       ],
+      chronicle: season3Chronicles.styr,
     },
     'dalla': {
       relationships: season3Relationships.dalla,
@@ -718,6 +732,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Bruti', en: 'Wildlings' },
         },
       ],
+      chronicle: season3Chronicles.dalla,
     },
     'val': {
       relationships: season3Relationships.val,
@@ -737,6 +752,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Bruti', en: 'Wildlings' },
         },
       ],
+      chronicle: season3Chronicles.val,
     },
     'jarl': {
       relationships: season3Relationships.jarl,
@@ -760,6 +776,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Bruti', en: 'Wildlings' },
         },
       ],
+      chronicle: season3Chronicles.jarl,
     },
     'small-paul': {
       relationships: season3Relationships['small-paul'],
@@ -785,6 +802,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
+      chronicle: season3Chronicles['small-paul'],
     },
     'dirk': {
       relationships: season3Relationships.dirk,
@@ -826,6 +844,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
+      chronicle: season3Chronicles.dirk,
     },
     'ollo-lophand': {
       relationships: season3Relationships['ollo-lophand'],
@@ -872,6 +891,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
+      chronicle: season3Chronicles['ollo-lophand'],
     },
     'clubfoot-karl': {
       relationships: season3Relationships['clubfoot-karl'],
@@ -912,6 +932,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
+      chronicle: season3Chronicles['clubfoot-karl'],
     },
     // #1636: Arya, the Brotherhood Without Banners and the Hound.
     'anguy': {
@@ -938,6 +959,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles.anguy,
     },
     'tom-of-sevenstreams': {
       relationships: season3Relationships['tom-of-sevenstreams'],
@@ -963,6 +985,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles['tom-of-sevenstreams'],
     },
     'lem': {
       relationships: season3Relationships.lem,
@@ -988,6 +1011,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles.lem,
     },
     'jack-be-lucky': {
       relationships: season3Relationships['jack-be-lucky'],
@@ -1013,6 +1037,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles['jack-be-lucky'],
     },
     'greenbeard': {
       relationships: season3Relationships.greenbeard,
@@ -1038,6 +1063,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles.greenbeard,
     },
     'mad-huntsman': {
       relationships: season3Relationships['mad-huntsman'],
@@ -1069,6 +1095,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles['mad-huntsman'],
     },
     'edric-dayne': {
       relationships: season3Relationships['edric-dayne'],
@@ -1094,6 +1121,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles['edric-dayne'],
     },
     'ghost-of-high-heart': {
       relationships: season3Relationships['ghost-of-high-heart'],
@@ -1113,6 +1141,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
         },
       ],
+      chronicle: season3Chronicles['ghost-of-high-heart'],
     },
     // #1637: Jaime, Brienne and Harrenhal.
     'qyburn': {
@@ -1189,6 +1218,7 @@ export const season3: ThronesSaga = {
           },
         },
       ],
+      chronicle: season3Chronicles.qyburn,
     },
     'steelshanks-walton': {
       relationships: season3Relationships['steelshanks-walton'],
@@ -1230,6 +1260,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Bolton', en: 'House Bolton' },
         },
       ],
+      chronicle: season3Chronicles['steelshanks-walton'],
     },
     // #1640: Dragonstone. The three are the books' alone, and each opens at
     // Davos IV (chapter 180), the first chapter whose synopsis has his name
@@ -1255,6 +1286,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Florent', en: 'House Florent' },
         },
       ],
+      chronicle: season3Chronicles['axell-florent'],
     },
     'alester-florent': {
       relationships: season3Relationships['alester-florent'],
@@ -1282,6 +1314,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Florent', en: 'House Florent' },
         },
       ],
+      chronicle: season3Chronicles['alester-florent'],
     },
     'edric-storm': {
       relationships: season3Relationships['edric-storm'],
@@ -1304,6 +1337,7 @@ export const season3: ThronesSaga = {
           value: { it: 'Casa Baratheon', en: 'House Baratheon' },
         },
       ],
+      chronicle: season3Chronicles['edric-storm'],
     },
     // #1641: Bran's road and Theon.
     // The show alone, so chapter 284 (Reek I of A Dance with Dragons, the
@@ -1312,6 +1346,7 @@ export const season3: ThronesSaga = {
     // season 4, steps for the stage that reaches it.
     'myranda': {
       relationships: season3Relationships.myranda,
+      chronicle: season3Chronicles.myranda,
       role: {
         it: 'Giovane donna nella prigione di Theon',
         en: 'Young woman at Theon’s prison',
