@@ -48,6 +48,26 @@ const FIRST_STORIES: [id: string, chapter: number][] = [
   ['sevanti-hui-guo-rou', 361],
   ['vergei', 361],
   ['balsamilco', 363],
+  // #1143: the deferred phase-3 names, and the records moved into the window.
+  ['babimyna', 371],
+  ['cleapatro', 371],
+  ...['tuffdy', 'nagmum', 'giuliano', 'orau'].map((id): [string, number] => [
+    id,
+    372,
+  ]),
+  ['coventoba', 374],
+  ['theta', 376],
+  ['wolfe', 376],
+  ['sun-bin', 377],
+  ...['brocco-li', 'luini', 'hinrigh', 'morena'].map((id): [string, number] => [
+    id,
+    378,
+  ]),
+  ['ittoku', 379],
+  ['tsudonke', 380],
+  ['mizuri', 380],
+  ['yushohi', 381],
+  ...['gantai', 'tamazo', 'ridge'].map((id): [string, number] => [id, 383]),
   ['tokarine', 359],
   ['kacho-hui-guo-rou', 359],
   ['fugetsu-hui-guo-rou', 359],
@@ -134,14 +154,10 @@ const FIRST_STORIES: [id: string, chapter: number][] = [
   ['sakata', 412],
   ['worio-bay', 403],
   ['vict', 404],
-  ['cleapatro', 412],
-  ['hinrigh', 406],
-  ['morena', 405],
   ['risnorth', 405],
   ['kako', 411],
   ['shimanu', 414],
   ...['saquelle', 'kanjidol'].map((id): [string, number] => [id, 415]),
-  ['coventoba', 417],
 ]
 
 const STORIES = Object.entries(kakinChronicles).flatMap(([id, stories]) =>

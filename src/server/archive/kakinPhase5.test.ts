@@ -16,9 +16,6 @@ const RECORDS = [
   { id: 'vict', chapter: 404 },
   { id: 'shikaku', chapter: 382 },
   { id: 'sumidori', chapter: 386 },
-  { id: 'cleapatro', chapter: 404 },
-  { id: 'hinrigh', chapter: 404 },
-  { id: 'morena', chapter: 405 },
   { id: 'risnorth', chapter: 405 },
   { id: 'onior', chapter: 378 },
   { id: 'kako', chapter: 411 },
@@ -26,7 +23,6 @@ const RECORDS = [
   { id: 'rihan', chapter: 374 },
   { id: 'saquelle', chapter: 413 },
   { id: 'kanjidol', chapter: 415 },
-  { id: 'coventoba', chapter: 417 },
 ]
 const RELATIONSHIPS = [
   { id: 'makaha', chapter: 401, targets: ['longhi', 'beyond-netero'] },

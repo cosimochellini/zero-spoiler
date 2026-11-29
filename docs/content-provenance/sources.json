@@ -39752,6 +39752,166 @@
       "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424562",
       "contentSha256": "dacea72a9f065ecdb84ef05913685c2bb5f22498afd91bda7a355a60ed4d1d9b"
     },
+    "hxh-en-Babimyna-425044.json": {
+      "locale": "en",
+      "title": "Babimyna",
+      "revision": 425044,
+      "revisionDate": "2026-08-23T16:07:20Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Babimyna",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=425044",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=425044",
+      "contentSha256": "0b1bbf032cfad38dad840ae7b06e68e74c93d62f43bb8af676da07f6d860ece8"
+    },
+    "hxh-en-Tuffdy-423941.json": {
+      "locale": "en",
+      "title": "Tuffdy",
+      "revision": 423941,
+      "revisionDate": "2026-08-09T22:32:08Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Tuffdy",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=423941",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=423941",
+      "contentSha256": "e624632428762760be1864520cfe2336f2ea1348a4f657593768fd1573116802"
+    },
+    "hxh-en-Nagmum-424256.json": {
+      "locale": "en",
+      "title": "Nagmum",
+      "revision": 424256,
+      "revisionDate": "2026-08-11T10:09:06Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Nagmum",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424256",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424256",
+      "contentSha256": "75505ca020bb612b10c0be9fd12cc021bbd859fce9984563559bc679ab45e661"
+    },
+    "hxh-en-Giuliano-424779.json": {
+      "locale": "en",
+      "title": "Giuliano",
+      "revision": 424779,
+      "revisionDate": "2026-08-22T14:12:20Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Giuliano",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424779",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424779",
+      "contentSha256": "ff9b5fcfc5a2d9528456e974ef1544bb9dddf03d858e4e4a192fe43611328e1a"
+    },
+    "hxh-en-Orau-424200.json": {
+      "locale": "en",
+      "title": "Orau",
+      "revision": 424200,
+      "revisionDate": "2026-08-11T09:29:57Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Orau",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424200",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424200",
+      "contentSha256": "4bcb48cf14e6c4353351a71deff38562a6bf895fa66596c9395c9f4c0e6ca56f"
+    },
+    "hxh-en-Wolfe-423911.json": {
+      "locale": "en",
+      "title": "Wolfe",
+      "revision": 423911,
+      "revisionDate": "2026-08-09T22:10:17Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Wolfe",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=423911",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=423911",
+      "contentSha256": "82901cb590970d3f9c6dc7edc5e622ef68f67795434bf40cd7d76ebd4bc10cbf"
+    },
+    "hxh-en-Sun-bin-424011.json": {
+      "locale": "en",
+      "title": "Sun-bin",
+      "revision": 424011,
+      "revisionDate": "2026-08-10T09:52:30Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Sun-bin",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424011",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424011",
+      "contentSha256": "3dc2982b010f2c01217eb07dc28b401dd27a9096671ffc8fcb7f487a63dd041d"
+    },
+    "hxh-en-Brocco_Li-425473.json": {
+      "locale": "en",
+      "title": "Brocco Li",
+      "revision": 425473,
+      "revisionDate": "2026-09-02T10:12:22Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Brocco_Li",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=425473",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=425473",
+      "contentSha256": "64d2bf7bb677d9d1494969539a55eac4b811e9049b507bbcae94bbfaf4ffd25c"
+    },
+    "hxh-en-Luini-425633.json": {
+      "locale": "en",
+      "title": "Luini",
+      "revision": 425633,
+      "revisionDate": "2026-09-20T22:32:01Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Luini",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=425633",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=425633",
+      "contentSha256": "3697dd154c26c32574679360a386ff3f6a6ca4f0b737569c58cba3a43261ddc7"
+    },
+    "hxh-en-Ittoku-424667.json": {
+      "locale": "en",
+      "title": "Ittoku",
+      "revision": 424667,
+      "revisionDate": "2026-08-20T10:35:26Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Ittoku",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424667",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424667",
+      "contentSha256": "067ee045c6b045c424815589529d50446b49962c537e5282e50bc064ab9d8fd0"
+    },
+    "hxh-en-Tsudonke-425740.json": {
+      "locale": "en",
+      "title": "Tsudonke",
+      "revision": 425740,
+      "revisionDate": "2026-10-07T20:12:43Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Tsudonke",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=425740",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=425740",
+      "contentSha256": "288b461ccb2005edd9a176a3d83ebbf8e5526357bebf8b921cc0a876bfad33be"
+    },
+    "hxh-en-Mizuri-424306.json": {
+      "locale": "en",
+      "title": "Mizuri",
+      "revision": 424306,
+      "revisionDate": "2026-08-11T11:26:22Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Mizuri",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424306",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424306",
+      "contentSha256": "5f9ffd2fab3a87c920124deb85bf7f1c806b6e411a65bd5dc989da493acaa070"
+    },
+    "hxh-en-Yushohi-423892.json": {
+      "locale": "en",
+      "title": "Yushohi",
+      "revision": 423892,
+      "revisionDate": "2026-08-09T21:54:12Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Yushohi",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=423892",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=423892",
+      "contentSha256": "1de5fe4f3e675f190d73b09c6c17e0791b8490f20bcd7f343c261efbea26467b"
+    },
+    "hxh-en-Gantai-424805.json": {
+      "locale": "en",
+      "title": "Gantai",
+      "revision": 424805,
+      "revisionDate": "2026-08-22T14:31:04Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Gantai",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424805",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424805",
+      "contentSha256": "d378b570bd367201c48bd6b5cd94a57c15f1f16c4883b79cc4d75d780c40b3d2"
+    },
+    "hxh-en-Tamazo-423975.json": {
+      "locale": "en",
+      "title": "Tamazo",
+      "revision": 423975,
+      "revisionDate": "2026-08-09T22:57:00Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Tamazo",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=423975",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=423975",
+      "contentSha256": "ec57e91442f496afc5a56ae6e8324fe523a30775c22c912b1824bf87acb4987a"
+    },
+    "hxh-en-Ridge-424121.json": {
+      "locale": "en",
+      "title": "Ridge",
+      "revision": 424121,
+      "revisionDate": "2026-08-10T20:15:09Z",
+      "url": "https://hunterxhunter.fandom.com/wiki/Ridge",
+      "revisionUrl": "https://hunterxhunter.fandom.com/index.php?oldid=424121",
+      "apiUrl": "https://hunterxhunter.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=424121",
+      "contentSha256": "cd77146561cec0e3dbdca47295b9c679aeaebc4d9630117befd1d36a6ee3a669"
+    },
     "iaf-en-Grey_Wind-24563.json": {
       "locale": "en",
       "title": "Grey Wind",

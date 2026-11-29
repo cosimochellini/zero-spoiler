@@ -61,6 +61,7 @@ const STAGES = [
   { id: 'kacho-hui-guo-rou', chapter: 383, change: 'death and beast' },
   { id: 'keeney', chapter: 383, change: 'death' },
   { id: 'tserriednich-hui-guo-rou', chapter: 385, change: 'Laplace Devil' },
+  { id: 'hinrigh', chapter: 390, change: 'Biohazard' },
   { id: 'bill', chapter: 388, change: 'Erigeron' },
   { id: 'shikaku', chapter: 386, change: 'death' },
   { id: 'sarasa', chapter: 397, change: 'death' },

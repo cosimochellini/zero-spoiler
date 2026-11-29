@@ -107,4 +107,23 @@ export const KAKIN_NAMES_KEPT = {
   'kurton': 'Kurton',
   'sayird': 'Sayird',
   'woody': 'Woody',
+  // #1143: absent from the same lists (2026-11-28).
+  'babimyna': 'Babimyna',
+  'tuffdy': 'Tuffdy',
+  'nagmum': 'Nagmum',
+  'giuliano': 'Giuliano',
+  'orau': 'Orau',
+  'wolfe': 'Wolfe',
+  'sun-bin': 'Sun-bin',
+  'luini': 'Luini',
+  'ittoku': 'Ittoku',
+  'tsudonke': 'Tsudonke',
+  'mizuri': 'Mizuri',
+  'yushohi': 'Yushohi',
+  'gantai': 'Gantai',
+  'tamazo': 'Tamazo',
+  'ridge': 'Ridge',
+  // #1143: the list names her Teta inside Tserriednich's section, which
+  // opens on his name, not hers (2026-11-28).
+  'theta': 'Teta',
 }

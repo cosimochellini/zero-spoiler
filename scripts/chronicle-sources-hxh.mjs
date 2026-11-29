@@ -3680,6 +3680,124 @@ export const HUNTER_X_HUNTER_SOURCES = {
       note: 'Chapter 361, with Vergei’s page: six guards left with Momoze, Marayam needing more, Vergei’s point about the contract, Momoze’s answer and Hanzo’s regret.',
     },
   },
+  'babimyna': {
+    '148:371': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_371',
+      note: 'Chapter 371, owner-checked gate (#1143), with Babimyna’s page: Kurapika’s request about the Nen course, Oito taken to another room, Furykov’s question and Babimyna’s answer; his posting in Vincent’s place is told at 364.',
+    },
+    '148:374': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_374',
+      note: 'Chapter 374: Sakata’s question about Room 1013, Kurapika looking to Babimyna for permission, Babimyna allowing it, and Kurapika’s guess about Marayam’s Nen beast.',
+    },
+  },
+  'tuffdy': {
+    '148:372': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_372',
+      note: 'Chapter 372, owner-checked gate (#1143), with Tuffdy’s page: the shift at 10:00, Hanzo’s double, the story of Benjamin’s offer and the frame-up of Nagmum, the unintended confession, the two suspects, and the death staged as a suicide (chapter notes).',
+    },
+  },
+  'nagmum': {
+    '148:372': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_372',
+      note: 'Chapter 372, owner-checked gate (#1143), with Nagmum’s and Tuffdy’s pages: the two suspects on break (368), the frame-up Hanzo describes to Tuffdy, and Tuffdy’s confession. Nagmum is absent; he was seen at 366.',
+    },
+  },
+  'giuliano': {
+    '148:372': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_372',
+      note: 'Chapter 372, owner-checked gate (#1143), with Giuliano’s page: Tyson’s question about the book, Izunavi’s admission, Giuliano’s lie, the creature on their shoulders, and its absence on Orau.',
+    },
+    '148:375': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_375',
+      note: 'Chapter 375: Tyson’s meeting and the applause, Izunavi and Giuliano wondering about the creatures, and the narration on her beast (Emitter, diffusive levy type), the eye-wogs, the aura for happiness and the taboo.',
+    },
+  },
+  'orau': {
+    '148:372': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_372',
+      note: 'Chapter 372, owner-checked gate (#1143), with Orau’s page: Benjamin’s soldiers sent as guards and spies (363), and Giuliano’s remark that the eye-wogs are not on Orau (chapter notes: they avoid Benjamin’s soldier).',
+    },
+  },
+  'theta': {
+    '148:376': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_376',
+      note: 'Chapter 376, with Theta’s page: Danjin’s report on Myuhan, Tserriednich’s hypothesis about Kurapika, Theta’s astonishment and the wound from the beast (368), and the water divination (Specialist, boiling, filthy, putrid). Her name is printed in the 374 diagram (owner-checked gate, #1143).',
+    },
+  },
+  'wolfe': {
+    '148:376': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_376',
+      note: 'Chapters 373 and 376, owner-checked gate (#1143), with Wolfe’s and Cleapatro’s pages: the shot at Benjamin’s door (373); Nukuocon (no record) arguing self-defence and naming Wolfe, the postponement and the surveillance (376).',
+    },
+  },
+  'sun-bin': {
+    '148:377': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_377',
+      note: 'Chapter 377, owner-checked gate (#1143), with Sun-bin’s page: the table, the guns, the offer and Chrollo’s refusal, the leader’s question, “wild firedrakes”, the unhidden Nen, the hatred of blood and “liar”.',
+    },
+  },
+  'brocco-li': {
+    '148:378': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_378',
+      note: 'Chapter 378, owner-checked gate (#1143), with Brocco Li’s page: the call with Onior among the animals, the etiquette, the savages, the secret fans, the clash with the Heil-Ly and the order to the underbosses.',
+    },
+  },
+  'luini': {
+    '148:378': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_378',
+      note: 'Chapter 378, owner-checked gate (#1143), with Luini’s page: Contagion passed by a kiss, the twenty victims on Tier 3 and the witness’s description, the Cha-R guide killed in the warehouse, the opening in the ceiling and the idols.',
+    },
+    '148:379': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_379',
+      note: 'Chapter 379: Cashew’s testimony and the plan with Luini, the scar, the test of the investigators, the sealed room with one door (chapter notes), the further Cha-R guards and the “collaboration” with the Spiders.',
+    },
+  },
+  'ittoku': {
+    '148:379': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_379',
+      note: 'Chapter 379, owner-checked gate (#1143), with Ittoku’s page: Franklin alone, the question about Hisoka, the warehouse guards killed and taken, the denial, the last question and Franklin’s answer.',
+    },
+  },
+  'tsudonke': {
+    '148:380': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_380',
+      note: 'Chapter 380, owner-checked gate (#1143), with Tsudonke’s page: the base and the footage, the deal, the pairing with his squad, his introduction, the roughly 250 members and the autographs he wants.',
+    },
+  },
+  'mizuri': {
+    '148:380': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_380',
+      note: 'Chapter 380, owner-checked gate (#1143), with Mizuri’s page: the curfew, the tickets, the VVIP in the lower tiers, the escort refused, and Botobai and Mizaistom vouching for Illumi.',
+    },
+  },
+  'yushohi': {
+    '148:381': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_381',
+      note: 'Chapter 381, owner-checked gate (#1143), with Yushohi’s page: Predator eating the beast, the 48 hours, the request to switch, Yushohi’s report on Fugetsu, the Stinger Ball (Stand by Me) and the order.',
+    },
+    '148:382': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_382',
+      note: 'Chapter 382: Salé-salé on the bed, the attempt to revive him and the call for help, Yushohi’s radio report to Benjamin, 8:00 p.m. on the eighth day and the banquet.',
+    },
+  },
+  'gantai': {
+    '148:383': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_383',
+      note: 'Chapter 383, owner-checked gate (#1143), with Gantai’s and Tamazo’s pages: the departure ceremony (358), the welcome, the concert and Salé-salé’s illness, the acts, the talk show, Keeney’s solo and Melody’s introduction.',
+    },
+  },
+  'tamazo': {
+    '148:383': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_383',
+      note: 'Chapter 383, owner-checked gate (#1143), with Tamazo’s page: the departure ceremony (358), the concert, Salé-salé’s illness, Melody’s introduction as a Music Hunter whose favourite is the flute, and the solo that entrances its listeners.',
+    },
+  },
+  'ridge': {
+    '148:383': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_383',
+      note: 'Chapter 383, owner-checked gate (#1143), with Ridge’s and Giuliano’s pages: the concert, Luzurus’s hired Hunters (362), the freestyle rap battle and its seriousness, and the rock performance.',
+    },
+  },
   'benjamin-hui-guo-rou': {
     '148:349': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_349',
@@ -4531,7 +4649,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
     '148:415': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_415',
-      note: 'Chapters 414–415: the relative on her mother’s side at a Yamato post office and the coded letter without a return address (414); the general store dealer, the coded postcard and Kurapika’s advice, Babimyna (no record) handing the postcards over without inspection, and twenty minutes into martial law the clemency for the stand-in, her detention, the deferred indictment and the order not to leave the master bedroom (415). Her `captured` status is pinned at 415.',
+      note: 'Chapters 414–415: the relative on her mother’s side at a Yamato post office and the coded letter without a return address (414); the general store dealer, the coded postcard and Kurapika’s advice, Babimyna (filed at 371, #1143) handing the postcards over without inspection, and twenty minutes into martial law the clemency for the stand-in, her detention, the deferred indictment and the order not to leave the master bedroom (415). Her `captured` status is pinned at 415.',
     },
   },
   'hashito': {
@@ -4543,7 +4661,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'sakata': {
     '148:412': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_412',
-      note: 'Chapters 411–412: Sakata with Kurapika and Hashito, Slakka’s request, the contained anger and the grin, cutting Kurapika off (411); Sakata and Babimyna (no record) invited in during the 48-hours-earlier questioning (412).',
+      note: 'Chapters 411–412: Sakata with Kurapika and Hashito, Slakka’s request, the contained anger and the grin, cutting Kurapika off (411); Sakata and Babimyna (filed at 371, #1143) invited in during the 48-hours-earlier questioning (412).',
     },
   },
   'musse': {
@@ -4603,18 +4721,34 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'cleapatro': {
+    '148:371': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_371',
+      note: 'Chapter 371, owner-checked gate (#1143), with Cleapatro’s page: Sakata’s call, the charges against Seiko, the refusal, circumstantial evidence and the royal privilege, and the investigator sent to Room 1010 for 72 hours.',
+    },
+    '148:376': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_376',
+      note: 'Chapter 376, with Cleapatro’s page: Nukuocon (no record) for Camilla, self-defence and the demand for Musse, Balsamilco’s objection, the postponement and the confinement of both princes until Musse is found.',
+    },
     '148:412': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_412',
       note: 'Chapters 404 and 412: Benjamin’s instruction to let Cleapatro know that all charges are dropped (404); the visit with officials and boxes, the Zodiacs refusing to leave, the 1,047 dismissed cases, human rights and her complaint about her time (412).',
     },
   },
   'hinrigh': {
+    '148:378': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_378',
+      note: 'Chapter 378, owner-checked gate (#1143), with Hinrigh’s page: Onior’s order, the manifest, single men then families of more than three with elderly and children, the reasoning, the stowaway, and the ID and ticket checks through Queen Tang Zhao Li (unnamed in the story text).',
+    },
     '148:406': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_406',
       note: 'Chapters 404 and 406: Nobunaga on the transmitter Hinrigh hid (404); the transmitter reverting from a raw oyster, the crowd, Lynch’s body and the professional’s work, the cash, the deduction about the fake Lynch and the spared Zakuro, and the vow (406).',
     },
   },
   'morena': {
+    '148:378': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_378',
+      note: 'Chapter 378, owner-checked gate (#1143), with Morena’s page: Room 302, the thanks to the 22 members, caring about nothing, the kiss and Contagion, the levels and the ability at level 20 (chapter notes), the scar and “this dung heap of a world”.',
+    },
     '148:405': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_405',
       note: 'Chapter 405: Ken’i’s description, the Tier 2 hideout, the funeral as an opportunity, Dogman (no record) at level 62 sniffing Nen types, Sodom’s kidnapping ability for non-Nen users, the green light and “the beginning of the end”, and the three levelling up among the bodies before the Mafia hunt.',
@@ -4697,10 +4831,18 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'kanjidol': {
     '148:415': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_415',
-      note: 'Chapters 413–415: the knife fifteen minutes before (413); the two sleeping guards, the excitement, Ridge (no record) finding him and the self-defence claim, the leap (414); Ridge’s report that Kanjidol had killed the guards, and Kanjidol bound and bruised and smirking (415). His `captured` status at 415 is already filed. Ridge is a Hunter Association member per chapters 414 and 417.',
+      note: 'Chapters 413–415: the knife fifteen minutes before (413); the two sleeping guards, the excitement, Ridge (filed at 383, #1143) finding him and the self-defence claim, the leap (414); Ridge’s report that Kanjidol had killed the guards, and Kanjidol bound and bruised and smirking (415). His `captured` status at 415 is already filed. Ridge is a Hunter Association member per chapters 414 and 417.',
     },
   },
   'coventoba': {
+    '148:374': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_374',
+      note: 'Chapter 374, owner-checked gate (#1143), with Coventoba’s page: the breakfast, the coin behind the prince, the two guards, the coin handed over and its origin hidden, the coin of the day before, and its flower and number “1”.',
+    },
+    '148:376': {
+      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_376',
+      note: 'Chapters 374 and 376: the third coin and Zhang Lei’s awareness (376), Coventoba’s reasoning about abilities and conditions (376), and his being the only one who knows of the first coin (374 chapter notes).',
+    },
     '148:417': {
       source: 'https://hunterxhunter.fandom.com/wiki/Chapter_417',
       note: 'Chapters 404, 415 and 417: Kurapika on the person hiding the first coin (404); the panic in Room 1003 over the coin (415); the report on the manipulation and the request to be detained, the refusal, Gyo, taking up arms, the coins’ capabilities at “10”, and the order to keep holding his (417).',
