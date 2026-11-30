@@ -14,12 +14,16 @@
 // - Each link is kept as its target page (`Lady_(direwolf)` reads `Lady
 //   (direwolf)`), whatever its text says, so a link written "Reek" to the page
 //   `Ramsay Snow` counts for Ramsay Snow.
+// - Run alone (`npm run cache:awoiaf`), it lists every chapter page the cache
+//   lacks, from the books in `src/lib/progress/series.ts`, and exits 1 if
+//   any is missing: the list to fetch with the Firecrawl tool.
 import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import process from 'node:process'
 
-import { ROOT } from './archive-loader.mjs'
+import { ROOT, seriesOrExit } from './archive-loader.mjs'
 import { cacheDir, pageKey } from './firecrawl-hook.mjs'
+import { isMain } from './is-main.mjs'
 
 /** @typedef {{ number: number, first: number, last: number }} Book */
 /** @typedef {{ chapters: Map<number, string[]>, missing: Map<number, string> }} BookLinks */
@@ -229,4 +233,32 @@ export function cachedChapterLinks(
   }
 
   return read
+}
+
+/**
+ * The report of the chapter pages the cache lacks: one `not cached` line
+ * each, then how many of the books' pages it holds.
+ * @param {BookLinks} read Every cached chapter's links, and the chapters the cache lacks.
+ * @returns {string} The report.
+ */
+export function missingReportOf({ chapters, missing }) {
+  const total = chapters.size + missing.size
+  const lines = missing
+    .values()
+    .map((page) => notCachedLine(page))
+    .toArray()
+
+  return [
+    ...lines,
+    `${String(chapters.size)} of ${String(total)} chapter pages cached`,
+  ].join('\n')
+}
+
+if (isMain(import.meta)) {
+  const { archive } = await seriesOrExit(['--series', 'game-of-thrones'])
+  const { books = [], chapterCeiling } = archive.series
+  const read = cachedChapterLinks(chapterCeiling, books)
+
+  console.log(missingReportOf(read))
+  process.exitCode = read.missing.size > 0 ? 1 : 0
 }

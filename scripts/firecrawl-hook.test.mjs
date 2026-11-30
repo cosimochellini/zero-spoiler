@@ -1,10 +1,12 @@
 // @vitest-environment node
 import {
   existsSync,
+  mkdirSync,
   mkdtempSync,
   readdirSync,
   readFileSync,
   rmSync,
+  writeFileSync,
 } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
@@ -19,6 +21,7 @@ import {
   pageKey,
   respond,
   savePage,
+  spilledFileOf,
 } from './firecrawl-hook.mjs'
 
 const HOST = 'awoiaf.westeros.org'
@@ -45,6 +48,22 @@ const fresh = () => mkdtempSync(path.join(root, 'cache-'))
  * @returns {{ content: { type: string, text: string }[] }} The response.
  */
 const content = (text) => ({ content: [{ type: 'text', text }] })
+
+/**
+ * Claude Code's message for a response too large to hand back, with the
+ * response written to a file in a folder of the given name.
+ * @param {string} body The response.
+ * @param {string} [folder] The folder's name.
+ * @returns {string} The message.
+ */
+const spilled = (body, folder = 'tool-results') => {
+  const dir = path.join(mkdtempSync(path.join(root, 'spill-')), folder)
+  mkdirSync(dir)
+  const file = path.join(dir, 'mcp-firecrawl_scrape-1-abc.txt')
+  writeFileSync(file, body)
+
+  return `Error: result (67,215 characters) exceeds maximum allowed tokens. Output has been saved to ${file}.\nFormat: JSON with schema: {markdown: string}`
+}
 
 /**
  * The PostToolUse output for a scrape of the chapter.
@@ -222,9 +241,42 @@ describe('the markdown in a response', () => {
     expect(extractMarkdown(42)).toBeUndefined()
     expect(extractMarkdown(null)).toBeUndefined()
   })
+
+  it('reads a response too large to hand back from the file it was saved to', () => {
+    const body = JSON.stringify({ markdown: PAGE })
+    const message = spilled(body)
+
+    expect(spilledFileOf(message)).toMatch(/tool-results/u)
+    expect(extractMarkdown(message)).toBe(PAGE)
+    expect(extractMarkdown(content(message))).toBe(PAGE)
+  })
+
+  it('reads no file outside a tool-results folder, and no failure from one', () => {
+    const elsewhere = spilled(JSON.stringify({ markdown: PAGE }), 'elsewhere')
+    const failure = spilled(JSON.stringify({ success: false, error: 'x' }))
+
+    expect(spilledFileOf(elsewhere)).toBeUndefined()
+    expect(extractMarkdown(elsewhere)).toBeUndefined()
+    expect(extractMarkdown(failure)).toBeUndefined()
+    expect(extractMarkdown(spilled('not json'))).toBeUndefined()
+    expect(
+      spilledFileOf('Output has been saved to /x/tool-results/a.txt.'),
+    ).toBeUndefined()
+  })
 })
 
 describe('after a scrape', () => {
+  it('saves a page too large to hand back and points to it', () => {
+    const dir = fresh()
+    const output = after(spilled(JSON.stringify({ markdown: PAGE })), dir)
+    const file = path.join(dir, `${pageKey(CHAPTER)}.md`)
+
+    expect(readFileSync(file, 'utf8')).toBe(PAGE)
+    expect(output).toMatchObject({
+      updatedToolOutput: expect.stringMatching(/^Saved /u),
+    })
+  })
+
   it('saves the page atomically and returns a pointer in the same shape', () => {
     const dir = fresh()
     const output = after(content(JSON.stringify({ markdown: PAGE })), dir)
