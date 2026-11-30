@@ -7,6 +7,7 @@ import { pageKey } from './firecrawl-hook.mjs'
 import { abilityReadingOf } from './verify-chapters.abilities.mjs'
 import {
   chapterOf,
+  chapterStandOf,
   episodeOf,
   episodeStandOf,
   episodeVerdictOf,
@@ -382,6 +383,17 @@ describe('the verdict', () => {
     expect(verdictOf(2, { wiki: 2 })).toBe('equal')
     expect(verdictOf(3, { wiki: 2 })).toBe('kept')
     expect(verdictOf(3, {})).toBe('unresolved')
+  })
+
+  it('keeps a record no chapter page links only at the chapter checked', () => {
+    const record = { id: 'lannister-camp', revealedAtChapter: 63 }
+
+    expect(chapterStandOf(record, {})).toBe('kept')
+    expect(chapterStandOf({ ...record, revealedAtChapter: 64 }, {})).toBe(
+      'unresolved',
+    )
+    expect(chapterStandOf({ ...record, id: 'x' }, {})).toBe('unresolved')
+    expect(chapterStandOf(record, { wiki: 64 })).toBe('too low')
   })
 })
 

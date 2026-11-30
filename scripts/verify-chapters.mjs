@@ -54,7 +54,11 @@ import {
   EPISODE_ONLY,
   reportOf,
 } from './verify-chapters.report.mjs'
-import { EPISODE_KEPT, TITLES } from './verify-chapters.tables.mjs'
+import {
+  CHAPTER_KEPT,
+  EPISODE_KEPT,
+  TITLES,
+} from './verify-chapters.tables.mjs'
 import { thronesSourceOf } from './verify-chapters.thrones.mjs'
 import { chapterTexts, chapterTitles, fetchPage, wikiOf } from './wiki.mjs'
 
@@ -479,6 +483,26 @@ export function verdictOf(filed, source) {
 }
 
 /**
+ * Which way a record's chapter stands (`verdictOf`), where a record whose
+ * wiki page no chapter page links is kept after a hand check found its
+ * chapter (`CHAPTER_KEPT`).
+ * @param {{ id: string, revealedAtChapter: number }} record The record.
+ * @param {Source} source What the wiki says.
+ * @returns {'episode only' | 'equal' | 'kept' | 'too low' | 'unresolved'} The verdict.
+ */
+export function chapterStandOf(record, source) {
+  const verdict = verdictOf(record.revealedAtChapter, source)
+
+  return (
+      verdict === 'unresolved'
+        && source.wiki === undefined
+        && CHAPTER_KEPT[record.id] === record.revealedAtChapter
+    ) ?
+      'kept'
+    : verdict
+}
+
+/**
  * Which way a record's episode stands (`episodeVerdictOf`). A record the
  * books alone tell is listed apart; and where the show has a wiki of its own
  * (Game of Thrones), a page that gives no first episode is unresolved, since
@@ -566,7 +590,7 @@ function rowOf(record, source, apart) {
     kind: record.kind,
     filed: record.revealedAtChapter,
     episode: record.revealedAtEpisode,
-    verdict: verdictOf(record.revealedAtChapter, source),
+    verdict: chapterStandOf(record, source),
     episodeVerdict: episodeStandOf(record, source, apart),
     ...source,
   }

@@ -108,6 +108,12 @@ export const BOOK_ALIASES = {
   'Jon Umber': ['Greatjon Umber'],
   // Linked so from chapter 99; A Game of Thrones links `Hugh`.
   'Hugh': ['Hugh of the Vale'],
+  // Arya I of A Clash of Kings lists `Lommy` (chapter 75), a redirect.
+  'Lommy Greenhands': ['Lommy'],
+  // Catelyn X of A Game of Thrones (chapter 64) is set in the wood: its
+  // infobox names the place, which this does not read, and its Events list
+  // links the battle fought there.
+  'the Whispering Wood': ['Battle in the Whispering Wood'],
 }
 
 /**
@@ -168,6 +174,19 @@ export const ABILITY_SCENES = {
   'black-voice': [53, 98],
   'gallery-fake': [53, 100],
   'memory-bomb': [56, 112],
+}
+
+/**
+ * Records whose page on A Wiki of Ice and Fire no chapter page links, kept at
+ * their chapter after a hand check of that chapter's page. The value is the
+ * chapter checked, so a record moved since falls back to the rule.
+ * @type {Record<string, number>}
+ */
+export const CHAPTER_KEPT = {
+  // The wiki has no page for the camp. Tyrion VIII of A Game of Thrones
+  // (chapter 63) crosses the Lannister host's camp by the Green Fork, where
+  // Bronn has found him Podrick and Shae.
+  'lannister-camp': 63,
 }
 
 /**
