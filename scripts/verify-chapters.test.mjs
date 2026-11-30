@@ -1,11 +1,13 @@
-import { mkdtempSync, rmSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
+import { pageKey } from './firecrawl-hook.mjs'
 import { abilityReadingOf } from './verify-chapters.abilities.mjs'
 import {
   chapterOf,
+  chapterStandOf,
   episodeOf,
   episodeStandOf,
   episodeVerdictOf,
@@ -14,12 +16,10 @@ import {
   readingOf,
   titlesOf,
   verdictOf,
+  verify,
 } from './verify-chapters.mjs'
 import {
-  bookChapterOf,
-  bookFloorOf,
-  bookTexts,
-  citedChaptersOf,
+  bookSourceOf,
   episodeNumberOf,
   firstEpisodeOf,
   linkingChapterOf,
@@ -384,6 +384,17 @@ describe('the verdict', () => {
     expect(verdictOf(3, { wiki: 2 })).toBe('kept')
     expect(verdictOf(3, {})).toBe('unresolved')
   })
+
+  it('keeps a record no chapter page links only at the chapter checked', () => {
+    const record = { id: 'lannister-camp', revealedAtChapter: 63 }
+
+    expect(chapterStandOf(record, {})).toBe('kept')
+    expect(chapterStandOf({ ...record, revealedAtChapter: 64 }, {})).toBe(
+      'unresolved',
+    )
+    expect(chapterStandOf({ ...record, id: 'x' }, {})).toBe('unresolved')
+    expect(chapterStandOf(record, { wiki: 64 })).toBe('too low')
+  })
 })
 
 describe('the episode verdict', () => {
@@ -398,12 +409,6 @@ describe('the episode verdict', () => {
 })
 
 describe('Game of Thrones', () => {
-  const books = [
-    { number: 1, first: 1, last: 73 },
-    { number: 2, first: 74, last: 143 },
-    { number: 3, first: 144, last: 225 },
-  ]
-
   it('counts an episode title from the start of the show', () => {
     expect(episodeNumberOf('Winter Is Coming')).toBe(1)
     expect(episodeNumberOf('Fire and Blood')).toBe(10)
@@ -432,56 +437,90 @@ describe('Game of Thrones', () => {
     expect(firstEpisodeOf('| Last = "[[Baelor]]"')).toBeUndefined()
   })
 
-  it('counts a book chapter from the book first, a prologue first, an epilogue last', () => {
-    expect(bookChapterOf('AGOT', '1', books)).toBe(2)
-    expect(bookChapterOf('agot', '22', books)).toBe(23)
-    expect(bookChapterOf('ACOK', 'Prologue', books)).toBe(74)
-    expect(bookChapterOf('ASOS', 'Epilogue', books)).toBe(225)
-    expect(bookChapterOf('AFFC', '1', books)).toBeUndefined()
-    expect(bookChapterOf('AWOIAF', '1', books)).toBeUndefined()
-    expect(bookChapterOf('AGOT', 'Appendix', books)).toBeUndefined()
-  })
-
-  it('reads the book chapters a page cites, in either case, and no other source', () => {
+  it('reads a place with no first episode from the citation on its opening name', () => {
     expect(
-      citedChaptersOf(
-        'a{{ref|AGOT|50}} b{{Ref|AGOT|22}} c{{Ref|AWOIAF|Syrio Forel}} d{{ref|ACOK|Prologue}}',
-        books,
+      firstEpisodeOf(
+        "{{Settlement\n| Title = Bear Island\n}}\n'''Bear Island'''{{Ref|GOT502}} is a remote island.",
       ),
-    ).toStrictEqual([51, 23, 74])
+    ).toBe(42)
+    expect(
+      firstEpisodeOf(
+        "'''King's Landing'''{{Ref|GOT101}} is the capital.\nLater {{Ref|GOT201}}",
+      ),
+    ).toBe(1)
+    expect(
+      firstEpisodeOf("The '''Trident'''{{Ref|H&L114}} is a river."),
+    ).toBeUndefined()
+    // The infobox comes first.
+    expect(
+      firstEpisodeOf("| First = \"[[Lord Snow]]\"\n'''Ser'''{{Ref|GOT101}}"),
+    ).toBe(3)
   })
 
   const chapters = new Map([
-    [1, '[[Will]] and [[Waymar Royce]]'],
-    [22, '[[Arya Stark|Arya]] meets [[Syrio]]'],
-    [23, 'Arya trains with [[Syrio Forel]]'],
-    [24, '[[syrio Forel|the bravo]] again'],
+    [1, ['Will (prologue)', 'Waymar Royce']],
+    [22, ['Arya Stark', 'Syrio']],
+    [23, ['Syrio Forel', 'Wall']],
+    [24, ['syrio Forel']],
   ])
 
-  it('finds the first chapter linking a page, through its redirects and either case', () => {
+  it('finds the first chapter linking a page, by any of its titles, in either case, with or without a leading "the"', () => {
     expect(linkingChapterOf(chapters, ['Syrio Forel'])).toBe(23)
     expect(linkingChapterOf(chapters, ['Syrio Forel', 'Syrio'])).toBe(22)
-    expect(linkingChapterOf(chapters, ['Arya Stark'])).toBe(22)
-    expect(linkingChapterOf(chapters, ['Will (prologue)'])).toBeUndefined()
+    expect(linkingChapterOf(chapters, ['arya stark'])).toBe(22)
+    expect(linkingChapterOf(chapters, ['the Wall'])).toBe(23)
+    expect(linkingChapterOf(chapters, ['Will'])).toBeUndefined()
     // A link to a longer title is not a link to this one.
     expect(linkingChapterOf(chapters, ['Waymar'])).toBeUndefined()
   })
 
-  it('floors a character at its first linking chapter, else at its first citation', () => {
+  it('floors a record at the first chapter linking it, the later of a pair', () => {
+    const missing = new Map()
+
+    expect(bookSourceOf(['Syrio Forel'], { chapters, missing })).toStrictEqual({
+      page: 'Syrio Forel',
+      wiki: 23,
+    })
     expect(
-      bookFloorOf(chapters, ['Syrio Forel'], '{{Ref|AGOT|1}}', books),
-    ).toBe(23)
+      bookSourceOf(['Arya Stark', 'Waymar Royce'], { chapters, missing }),
+    ).toStrictEqual({ page: 'Arya Stark + Waymar Royce', wiki: 22 })
+  })
+
+  it('follows the titles a chapter links a page by', () => {
+    const lord = new Map([[117, ['Lord of Bones']]])
+
     expect(
-      bookFloorOf(
-        chapters,
-        ['Ser Nobody'],
-        '{{Ref|AGOT|30}}{{Ref|AGOT|9}}',
-        books,
-      ),
-    ).toBe(10)
+      bookSourceOf(['Rattleshirt'], { chapters: lord, missing: new Map() }),
+    ).toStrictEqual({ page: 'Rattleshirt', wiki: 117 })
+  })
+
+  it('marks a floor past an uncached chapter, and says why a page has none', () => {
+    const missing = new Map([[10, 'A_Game_of_Thrones-Chapter_9']])
+
+    expect(bookSourceOf(['Syrio Forel'], { chapters, missing })).toStrictEqual({
+      page: 'Syrio Forel (chapter 10 not cached)',
+      wiki: 23,
+      gap: 10,
+    })
     expect(
-      bookFloorOf(chapters, ['Ser Nobody'], 'no refs', books),
-    ).toBeUndefined()
+      bookSourceOf(['Will (prologue)'], { chapters, missing }),
+    ).toStrictEqual({ page: 'Will (prologue)', wiki: 1 })
+    expect(bookSourceOf(['Ser Nobody'], { chapters, missing })).toStrictEqual({
+      page: 'Ser Nobody (no cached chapter page links it)',
+    })
+    expect(
+      bookSourceOf(['Ser Nobody'], { chapters, missing: new Map() }),
+    ).toStrictEqual({ page: 'Ser Nobody (no chapter page links it)' })
+  })
+
+  it('calls a record below a floor past an uncached chapter unresolved, unless it is below the gap too', () => {
+    const source = { wiki: 23, gap: 10 }
+
+    expect(verdictOf(9, source)).toBe('too low')
+    expect(verdictOf(10, source)).toBe('unresolved')
+    expect(verdictOf(22, source)).toBe('unresolved')
+    expect(verdictOf(23, source)).toBe('equal')
+    expect(verdictOf(30, source)).toBe('kept')
   })
 
   it('lists a record one medium alone tells apart, not as unresolved', () => {
@@ -505,169 +544,48 @@ describe('Game of Thrones', () => {
     // One Piece reads both on one wiki, and a page without an episode passes.
     expect(episodeStandOf(record, {}, false)).toBe('ok')
   })
-})
 
-/**
- * A query answer holding one page per title, each with its wikitext.
- * @param {Record<string, string>} pages Each title's wikitext.
- * @returns {string} The answer.
- */
-function queryAnswer(pages) {
-  const entries = Object.entries(pages).map(([title, text], index) => [
-    index,
-    { title, revisions: [{ slots: { main: { '*': text } } }] },
-  ])
-
-  return JSON.stringify({
-    batchcomplete: '',
-    query: { pages: Object.fromEntries(entries) },
-  })
-}
-
-/**
- * A book's navbox: a link per chapter, then the appendix.
- * @param {string} book The book.
- * @param {string[]} chapters Each chapter's point of view.
- * @returns {string} The wikitext.
- */
-function navbox(book, chapters) {
-  return [...chapters, 'Appendix']
-    .map((chapter) => `[[${chapter} - ${book}|${chapter}]]`)
-    .join(' • ')
-}
-
-describe('the book chapters Game of Thrones is floored on', () => {
-  let directory = ''
-  const books = [
-    { number: 1, first: 1, last: 3 },
-    { number: 2, first: 4, last: 5 },
-  ]
-  const navboxes = queryAnswer({
-    'Template:A Game Of Thrones': navbox('A Game of Thrones', [
-      'Prologue',
-      'Bran I',
-      'Catelyn I',
-    ]),
-    'Template:A Clash of Kings': navbox('A Clash  of Kings', [
-      'Prologue',
-      'Arya I',
-    ]),
-  })
-  // Catelyn I, chapter 3, has no page; the books' prologues do.
-  const chapters = queryAnswer({
-    'Prologue - A Game of Thrones': 'one',
-    'Bran I - A Game of Thrones': 'two',
-    'Prologue - A Clash of Kings': 'four',
-  })
-
-  beforeEach(() => {
-    directory = mkdtempSync(path.join(tmpdir(), 'books-'))
-  })
-
-  afterEach(() => {
-    vi.unstubAllGlobals()
-    rmSync(directory, { recursive: true, force: true })
-  })
-
-  const wiki = () => ({
-    cache: directory,
-    en: 'https://b/api.php',
-    it: '',
-    slug: 'game-of-thrones',
-  })
-
-  it('reads each book in its navbox order, up to the first chapter with no page', async () => {
-    const fetch = vi.fn((url) =>
-      Promise.resolve(
-        new Response(url.includes('Template') ? navboxes : chapters),
-      ),
-    )
-    vi.stubGlobal('fetch', fetch)
-
-    const texts = await bookTexts(5, books, wiki())
-
-    expect(texts.entries().toArray()).toStrictEqual([
-      [1, 'one'],
-      [2, 'two'],
-    ])
-    const url = new URL(fetch.mock.calls[1]?.[0] ?? '')
-    const asked = url.searchParams
-    expect(asked.get('titles')?.split('|')).toStrictEqual([
-      'Prologue - A Game of Thrones',
-      'Bran I - A Game of Thrones',
-      'Catelyn I - A Game of Thrones',
-      'Prologue - A Clash of Kings',
-      'Arya I - A Clash of Kings',
-    ])
-  })
-
-  it('leaves a title the navboxes list twice without a chapter', async () => {
-    const twice = queryAnswer({
-      'Template:A Game Of Thrones': navbox('A Game of Thrones', [
-        'Prologue',
-        'Bran I',
-        'Prologue',
-      ]),
-    })
-    const fetch = vi.fn((url) =>
-      Promise.resolve(
-        new Response(url.includes('Template') ? twice : chapters),
-      ),
-    )
-    vi.stubGlobal('fetch', fetch)
-
-    await bookTexts(3, [{ number: 1, first: 1, last: 3 }], wiki())
-
-    const url = new URL(fetch.mock.calls[1]?.[0] ?? '')
-    expect(url.searchParams.get('titles')).toBe('Bran I - A Game of Thrones')
-  })
-
-  it('refuses a navbox that lists another number of chapters than the book has', async () => {
-    vi.stubGlobal(
-      'fetch',
-      vi.fn(() => Promise.resolve(new Response(navboxes))),
-    )
-
-    await expect(
-      bookTexts(73, [{ number: 1, first: 1, last: 73 }], wiki()),
-    ).rejects.toThrow(
-      'Template:A Game Of Thrones lists 3 chapters, the book has 73',
-    )
+  it('keeps a record a hand check kept at its episode where the page gives none', () => {
+    // The Haunted Forest's page gives no first episode; it was kept at 1.
+    expect(
+      episodeStandOf({ id: 'haunted-forest', revealedAtEpisode: 1 }, {}, true),
+    ).toBe('kept')
+    expect(
+      episodeStandOf({ id: 'haunted-forest', revealedAtEpisode: 2 }, {}, true),
+    ).toBe('unresolved')
   })
 })
 
-describe('what the two Game of Thrones wikis say of a record', () => {
+describe('what the two Game of Thrones sources say of a record', () => {
   let directory = ''
-  const parse = (wikitext) =>
+  const parse = (title, wikitext) =>
     JSON.stringify({
-      parse: {
-        title: 'Syrio Forel',
-        wikitext: { '*': wikitext },
-        text: { '*': '' },
-      },
+      parse: { title, wikitext: { '*': wikitext }, text: { '*': '' } },
     })
+  // The show's wiki pages, by the title asked; the books are never fetched.
   const answers = {
-    'https://b/api.php?action=parse': parse('{{Ref|AGOT|50}}'),
-    'https://b/api.php?action=query&prop=redirects': JSON.stringify({
-      batchcomplete: '',
-      query: {
-        pages: { 1: { title: 'Syrio Forel', redirects: [{ title: 'Syrio' }] } },
-      },
-    }),
-    'https://s/api.php?action=parse': parse('| First = "[[Lord Snow]]"'),
-  }
-
-  const answer = (url) => {
-    const [, body] = Object.entries(answers).find(([prefix]) =>
-      url.startsWith(prefix),
-    )
-
-    return Promise.resolve(new Response(body))
+    'Syrio Forel': parse('Syrio Forel', '| First = "[[Lord Snow]]"'),
+    'the Eyrie': JSON.stringify({ error: { code: 'missingtitle' } }),
+    'Eyrie': parse('Eyrie', "'''Eyrie'''{{Ref|GOT105}} is a castle."),
   }
 
   beforeEach(() => {
     directory = mkdtempSync(path.join(tmpdir(), 'thrones-'))
-    vi.stubGlobal('fetch', vi.fn(answer))
+    vi.stubGlobal(
+      'fetch',
+      vi.fn((url) => {
+        const asked = new URL(url)
+        const body =
+          asked.host === 's' ?
+            answers[asked.searchParams.get('page') ?? '']
+          : undefined
+        if (body === undefined) {
+          throw new Error(`unexpected request: ${url}`)
+        }
+
+        return Promise.resolve(new Response(body))
+      }),
+    )
   })
 
   afterEach(() => {
@@ -675,7 +593,7 @@ describe('what the two Game of Thrones wikis say of a record', () => {
     rmSync(directory, { recursive: true, force: true })
   })
 
-  const read = () => {
+  const read = (titles) => {
     const own = {
       cache: directory,
       en: 'https://b/api.php',
@@ -684,10 +602,14 @@ describe('what the two Game of Thrones wikis say of a record', () => {
     }
 
     return {
-      chapters: new Map([
-        [22, '[[Arya Stark]]'],
-        [23, '[[Syrio|the bravo]]'],
-      ]),
+      links: {
+        chapters: new Map([
+          [3, ['Eyrie']],
+          [22, ['Arya Stark']],
+          [23, ['Syrio Forel']],
+        ]),
+        missing: new Map(),
+      },
       wiki: {
         ...own,
         episodes: {
@@ -696,14 +618,13 @@ describe('what the two Game of Thrones wikis say of a record', () => {
           en: 'https://s/api.php',
         },
       },
-      books: [{ number: 1, first: 1, last: 73 }],
-      titles: ['Syrio Forel'],
+      titles,
     }
   }
 
-  it('floors the books at the first chapter linking a redirect, and reads the first episode', async () => {
+  it('floors the books on the cached chapter pages and reads the first episode', async () => {
     await expect(
-      thronesSourceOf({ name: { en: 'Syrio Forel' } }, read()),
+      thronesSourceOf({ name: { en: 'Syrio Forel' } }, read(['Syrio Forel'])),
     ).resolves.toStrictEqual({
       page: 'Syrio Forel / Syrio Forel (show)',
       wiki: 23,
@@ -711,11 +632,21 @@ describe('what the two Game of Thrones wikis say of a record', () => {
     })
   })
 
-  it('reads a record one medium alone tells on that medium wiki only', async () => {
+  it('reads the show page without a leading "the"', async () => {
+    await expect(
+      thronesSourceOf({ name: { en: 'the Eyrie' } }, read(['the Eyrie'])),
+    ).resolves.toStrictEqual({
+      page: 'the Eyrie / Eyrie (show)',
+      wiki: 3,
+      wikiEpisode: 5,
+    })
+  })
+
+  it('reads a record one medium alone tells on that medium only', async () => {
     await expect(
       thronesSourceOf(
         { name: { en: 'Syrio Forel' }, source: 'episode' },
-        read(),
+        read(['Syrio Forel']),
       ),
     ).resolves.toStrictEqual({
       only: 'episode',
@@ -725,9 +656,171 @@ describe('what the two Game of Thrones wikis say of a record', () => {
     await expect(
       thronesSourceOf(
         { name: { en: 'Syrio Forel' }, source: 'chapter' },
-        read(),
+        read(['Syrio Forel']),
       ),
     ).resolves.toStrictEqual({ only: 'chapter', page: 'Syrio Forel', wiki: 23 })
+  })
+})
+
+/**
+ * Answers each request from a table of URL fragments, failing on any other.
+ * @param {Record<string, unknown>} answers Each fragment's JSON answer.
+ */
+function answering(answers) {
+  vi.stubGlobal(
+    'fetch',
+    vi.fn((url) => {
+      const found = Object.entries(answers).find(([part]) =>
+        decodeURIComponent(url).includes(part),
+      )
+      if (found === undefined) {
+        throw new Error(`unexpected request: ${url}`)
+      }
+
+      return Promise.resolve(Response.json(found[1]))
+    }),
+  )
+}
+
+/**
+ * Syrio Forel's page, as the API parses it.
+ * @param {string} wikitext The page's wikitext.
+ * @returns {object} The answer.
+ */
+function syrio(wikitext) {
+  return {
+    parse: {
+      title: 'Syrio Forel',
+      wikitext: { '*': wikitext },
+      text: { '*': '' },
+    },
+  }
+}
+
+describe('a whole run', () => {
+  let directory = ''
+
+  beforeEach(() => {
+    directory = mkdtempSync(path.join(tmpdir(), 'verify-'))
+  })
+
+  afterEach(() => {
+    vi.unstubAllGlobals()
+    rmSync(directory, { recursive: true, force: true })
+  })
+
+  const record = {
+    id: 'syrio-forel',
+    kind: 'character',
+    name: { en: 'Syrio Forel', it: 'Syrio Forel' },
+    revealedAtChapter: 2,
+    revealedAtEpisode: 3,
+  }
+
+  it('reads Game of Thrones books from the cache and lists the pages it lacks', async () => {
+    const cache = path.join(directory, 'firecrawl')
+    mkdirSync(cache)
+    // The prologue is not cached; Bran I, chapter 2, links Syrio.
+    writeFileSync(
+      path.join(
+        cache,
+        `${pageKey('https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_1')}.md`,
+      ),
+      '## Character list\n- [Syrio](https://awoiaf.westeros.org/index.php/Syrio_Forel "Syrio Forel")',
+    )
+    answering({ 'page=Syrio Forel': syrio('| First = "[[Lord Snow]]"') })
+    const series = {
+      slug: 'game-of-thrones',
+      folder: 'game-of-thrones',
+      wiki: { en: 'https://b/api.php', it: '', episodes: 'https://s/api.php' },
+      archive: {
+        series: {
+          chapterCeiling: 2,
+          books: [{ number: 1, first: 1, last: 2 }],
+        },
+        entities: [record],
+      },
+    }
+    const own = {
+      cache: directory,
+      en: 'https://b/api.php',
+      it: '',
+      slug: 'game-of-thrones',
+    }
+    const wiki = {
+      ...own,
+      episodes: {
+        ...own,
+        cache: path.join(directory, 'episodes'),
+        en: 'https://s/api.php',
+      },
+    }
+
+    await expect(verify(series, { wiki, cache })).resolves.toStrictEqual({
+      rows: [
+        {
+          id: 'syrio-forel',
+          kind: 'character',
+          filed: 2,
+          episode: 3,
+          verdict: 'equal',
+          episodeVerdict: 'ok',
+          page: 'Syrio Forel (chapter 1 not cached) / Syrio Forel (show)',
+          wiki: 2,
+          gap: 1,
+          wikiEpisode: 3,
+        },
+      ],
+      thrones: true,
+      missing: ['A_Game_of_Thrones-Prologue'],
+    })
+  })
+
+  it('reads a series without books from its own wiki', async () => {
+    answering({
+      'action=query': {
+        batchcomplete: '',
+        query: {
+          pages: {
+            1: {
+              title: 'Chapter 1',
+              revisions: [{ slots: { main: { '*': 'one' } } }],
+            },
+          },
+        },
+      },
+      'page=Syrio Forel': syrio('| first = [[Chapter 1]]; [[Episode 1]]'),
+    })
+    const series = {
+      slug: 'one-piece',
+      folder: 'one-piece',
+      wiki: { en: 'https://o/api.php', it: '' },
+      archive: { series: { chapterCeiling: 1 }, entities: [record] },
+    }
+    const wiki = {
+      cache: directory,
+      en: 'https://o/api.php',
+      it: '',
+      slug: 'one-piece',
+    }
+
+    await expect(verify(series, { wiki })).resolves.toStrictEqual({
+      rows: [
+        {
+          id: 'syrio-forel',
+          kind: 'character',
+          filed: 2,
+          episode: 3,
+          verdict: 'kept',
+          episodeVerdict: 'ok',
+          page: 'Syrio Forel',
+          wiki: 1,
+          wikiEpisode: 1,
+        },
+      ],
+      thrones: false,
+      missing: [],
+    })
   })
 })
 

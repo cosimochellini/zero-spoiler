@@ -60,12 +60,20 @@ export const TITLES = {
     'kakin-arc': 'Succession Contest arc',
   },
   // A Game of Thrones record's English name is its Game of Thrones Wiki
-  // page; this is its book page where that differs, as Robin Arryn's is
-  // Robert Arryn. These are A Wiki of Ice and Fire's titles, not yet remapped
-  // to the Ice and Fire Wiki's (follow-up to #1625).
+  // page; this is its page on A Wiki of Ice and Fire, whose chapter pages
+  // `verify:chapters` reads from the Firecrawl cache (#1009), where that
+  // differs, as Robin Arryn's is Robert Arryn. A leading "the" and the case
+  // are matched loosely (`linkKeyOf`), so "the Wall" needs no entry.
   'game-of-thrones': {
     'nymeria': 'Nymeria (direwolf)',
+    'lady-direwolf': 'Lady (direwolf)',
     'robin-arryn': 'Robert Arryn',
+    'robert-baratheon': 'Robert I Baratheon',
+    'aemon': 'Aemon Targaryen (son of Maekar I)',
+    'greatjon-umber': 'Jon Umber',
+    'smalljon-umber': 'Jon Umber (son of Jon)',
+    'eastwatch': 'Eastwatch-by-the-Sea',
+    'hugh-of-the-vale': 'Hugh',
     'brienne-of-tarth': 'Brienne Tarth',
     'selyse-baratheon': 'Selyse Florent',
     'dagmer': 'Dagmer Cleftjaw',
@@ -73,9 +81,39 @@ export const TITLES = {
     'big-walder-frey': 'Walder Frey (son of Jammos)',
     'little-walder-frey': 'Walder Frey (son of Merrett)',
     'lord-of-bones': 'Rattleshirt',
+    // Barristan Selmy in disguise: the chapter pages link "Arstan" to his
+    // page (Daenerys V of A Clash of Kings, chapter 137). The floor this
+    // gives (chapter 9, Barristan's own first link) is nominal: it cannot
+    // tell an Arstan gate filed too early, which rests on that chapter.
+    'arstan-whitebeard': 'Barristan Selmy',
     'strong-belwas': 'Belwas',
-    'olenna-tyrell': 'Olenna Redwyne',
+    // Jinglebell; the wiki's other Aegon Frey is an outlaw, son of Aenys.
+    'aegon-frey': 'Aegon Frey (son of Stevron)',
   },
+}
+
+/**
+ * Other titles A Wiki of Ice and Fire's chapter pages link a page by, by the
+ * page's title: the wiki's redirects, which the Firecrawl cache cannot ask
+ * for, so each is added here when a chapter page shows it.
+ * @type {Record<string, string[]>}
+ */
+export const BOOK_ALIASES = {
+  // His name before his legitimisation, linked from Bran II of A Clash of
+  // Kings (chapter 90) on.
+  'Ramsay Bolton': ['Ramsay Snow'],
+  // Jon V of A Clash of Kings links `Lord_of_Bones` (chapter 117).
+  'Rattleshirt': ['Lord of Bones'],
+  // His epithet, linked from chapter 289.
+  'Jon Umber': ['Greatjon Umber'],
+  // Linked so from chapter 99; A Game of Thrones links `Hugh`.
+  'Hugh': ['Hugh of the Vale'],
+  // Arya I of A Clash of Kings lists `Lommy` (chapter 75), a redirect.
+  'Lommy Greenhands': ['Lommy'],
+  // Catelyn X of A Game of Thrones (chapter 64) is set in the wood: its
+  // infobox names the place, which this does not read, and its Events list
+  // links the battle fought there.
+  'the Whispering Wood': ['Battle in the Whispering Wood'],
 }
 
 /**
@@ -85,6 +123,8 @@ export const TITLES = {
  */
 export const SHOW_TITLES = {
   'nymeria': 'Nymeria (direwolf)',
+  // `Aggo` is a disambiguation page; this is Daenerys's bloodrider.
+  'aggo': 'Aggo (The North Remembers)',
   'viserys-targaryen': 'Viserys Targaryen (son of Aerys II)',
   'asha-greyjoy': 'Yara Greyjoy',
   'ramsay-snow': 'Ramsay Bolton',
@@ -93,6 +133,15 @@ export const SHOW_TITLES = {
   'grazdan-mo-eraz': 'Razdal mo Eraz',
   // #1635: the wiki titles her by her married name.
   'roslin-frey': 'Roslin Tully',
+  // #1668: `The Wall`, `The Red Keep` and `The Citadel` are the pages of
+  // Histories & Lore shorts, `Eastwatch` an episode's.
+  'the-wall': 'Wall',
+  'red-keep': 'Red Keep',
+  'the-citadel': 'Citadel',
+  'eastwatch': 'Eastwatch-by-the-Sea',
+  // No page of its own: the guild's page dates its first scene, Tyrion's
+  // visit to Hallyne at the guildhall.
+  'guildhall-of-the-alchemists': "Alchemists' Guild",
 }
 
 // The reviewed first-use pins. See the scene evidence in the Nen inventory.
@@ -128,10 +177,24 @@ export const ABILITY_SCENES = {
 }
 
 /**
+ * Records whose page on A Wiki of Ice and Fire no chapter page links, kept at
+ * their chapter after a hand check of that chapter's page. The value is the
+ * chapter checked, so a record moved since falls back to the rule.
+ * @type {Record<string, number>}
+ */
+export const CHAPTER_KEPT = {
+  // The wiki has no page for the camp. Tyrion VIII of A Game of Thrones
+  // (chapter 63) crosses the Lannister host's camp by the Green Fork, where
+  // Bronn has found him Podrick and Shae.
+  'lannister-camp': 63,
+}
+
+/**
  * Records kept below the wiki's first episode after a hand check found the
  * wiki late: it dates a first appearance the archive has an earlier, named
- * sighting for. The value is the episode checked, so a record moved since
- * falls back to the rule.
+ * sighting for. A Game of Thrones record is also kept where its page gives
+ * no first episode at all. The value is the episode checked, so a record
+ * moved since falls back to the rule.
  * @type {Record<string, number>}
  */
 export const EPISODE_KEPT = {
@@ -141,4 +204,80 @@ export const EPISODE_KEPT = {
   // Pouf names him in episode 86 (chapter 202), before he hatches; the wiki
   // dates his first sight, episode 88 (#1021).
   'menthuthuyoupi': 86,
+  // Game of Thrones (#1668). A place page's first episode is the citation on
+  // its opening name (`firstEpisodeOf`), which often dates a later sight;
+  // each of these opens at its first scene or naming, as its record's
+  // comment cites, and "the page" is its Game of Thrones Wiki page.
+  // "Winter Is Coming": Tyrion at the brothel in the winter town, which the
+  // page cites; its opening name cites season 7.
+  'winter-town': 1,
+  // "The Kingsroad": the royal party stops at the inn, which the page cites;
+  // its opening names cite season 7.
+  'inn-at-the-crossroads': 2,
+  // "The Kingsroad": the khalasar rides into the grass sea, the first scene
+  // set there; the page's opening name cites season 2.
+  'dothraki-sea': 2,
+  // "Lord Snow": Ned meets Jaime in the throne room, the first scene set in
+  // the castle; the page's opening name cites episode 4.
+  'red-keep': 3,
+  // "A Golden Crown": Robert hunts in the Kingswood, which the page cites;
+  // its opening name cites season 2.
+  'kingswood': 6,
+  // "Baelor": Ned's confession on the steps. The page cites "You Win or You
+  // Die" (episode 7) for the name Sept of Baelor; its opening name cites
+  // season 6.
+  'great-sept-of-baelor': 9,
+  // "Winter Is Coming": Jorah says he is from Bear Island, which the page
+  // cites; its opening name cites season 5.
+  'bear-island': 1,
+  // "Cripples, Bastards, and Broken Things": Thorne speaks of Eastwatch,
+  // and the page cites the episode for that name; its opening name cites
+  // episode 12.
+  'eastwatch': 4,
+  // "Cripples, Bastards, and Broken Things": Viserys tells Doreah the
+  // Targaryens flew from Valyria (the page's season 1 section); its opening
+  // name, Old Valyria, cites episode 10.
+  'valyria': 4,
+  // "The North Remembers": the ranging arrives at the keep; the page's
+  // opening name cites season 3.
+  'crasters-keep': 11,
+  // "What Is Dead May Never Die": Colen calls her Brienne of Tarth, and the
+  // episode's page lists Tarth; the place page's opening name cites season 3.
+  'tarth': 13,
+  // "The North Remembers": the episode's page lists Oldtown among the places
+  // mentioned; the place page's opening name cites season 5.
+  'oldtown': 11,
+  // "The Climb": Lothar names her in his father's terms ("Roslin."); the
+  // wiki dates her first sight, episode 29.
+  'roslin-frey': 26,
+  // These pages give no first episode.
+  // "Winter Is Coming": the cold open, the rangers find the dead wildlings;
+  // the page's picture is from that episode.
+  'haunted-forest': 1,
+  // "A Golden Crown": wildlings waylay Bran, which the page cites.
+  'wolfswood': 6,
+  // "You Win or You Die": Tywin skins a stag in his tent; the wiki has no
+  // page for the camp.
+  'lannister-camp': 7,
+  // "The Pointy End": the raid on a Lhazareen village, which the page cites.
+  'lhazar': 8,
+  // "The Wolf and the Lion": Barristan fought Ned at the Trident; the page's
+  // opening name cites a Histories & Lore short.
+  'the-trident': 5,
+  // "The Wolf and the Lion": "Ser Marlon of Tumblestone", whose epithet
+  // names it (owner); the page cites only a map.
+  'tumblestone': 5,
+  // "You Win or You Die": a trader cries Tyrosh pear brandy, which the page
+  // cites.
+  'tyrosh': 7,
+  // "Lord Snow": Aemon's reports from the Citadel, which the page cites.
+  'the-citadel': 3,
+  // "You Win or You Die": Ned sends a messenger to Dragonstone, which the
+  // page cites.
+  'dragonstone': 7,
+  // "The Night Lands": Theon lands at Lordsport, which the page cites.
+  'lordsport': 12,
+  // "Garden of Bones" opens on the field of Robb's night attack, which the
+  // page cites.
+  'oxcross': 14,
 }

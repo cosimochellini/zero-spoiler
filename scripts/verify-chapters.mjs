@@ -20,33 +20,46 @@
 // filed below the wiki's first episode opens before the anime shows it,
 // unless a hand check found the wiki late (`EPISODE_KEPT`, issue #175).
 //
-// Game of Thrones reads its two media on two wikis (`wiki.en` and
-// `wiki.episodes` in the series list). The Ice and Fire Wiki has no "first
-// appearance" field, so a character's chapter floor is the first chapter page
-// that links it, by its title or a redirect to it, read only up to the first
-// chapter with no page, or else the earliest chapter its page cites
-// (`{{Ref|AGOT|22}}`), wherever that falls: a cite bounds the first
-// appearance from above, so it can flag a record wrongly but never clear one
-// filed too early. The Game of
-// Thrones Wiki's infobox names the first episode by title (`| First =
-// "[[Lord Snow]]"`), counted through `EPISODES`. A record one medium alone
-// tells (`source`) is listed as such and not read on the other's wiki.
-// Hunter x Hunter also checks only the declared medium for a scoped record.
-// The two-wiki reading lives in `./verify-chapters.thrones.mjs`.
+// Game of Thrones reads its two media from two sources. The books are A Wiki
+// of Ice and Fire's chapter pages, read only from the Firecrawl cache and
+// never fetched (`./awoiaf-cache.mjs`, #1009): a record's chapter floor is
+// the first chapter page whose lists link its page. A page the cache lacks is
+// listed as "not cached", to be fetched with the Firecrawl tool, and fails
+// the run; a floor past it only bounds the first link from above, so a record
+// filed below such a floor, and not below the missing page, is unresolved,
+// not too low. The show is the Game of Thrones Wiki (`wiki.episodes` in the
+// series list), whose infobox names the first episode by title (`| First =
+// "[[Lord Snow]]"`), counted through `EPISODES`; a place page, whose infobox
+// has none, is read from the citation on its opening name. A record one
+// medium alone tells (`source`) is listed as such and not read on the
+// other's source. Hunter x Hunter also checks only the declared medium for a
+// scoped record. Game of Thrones' reading lives in
+// `./verify-chapters.thrones.mjs`; a record a hand check keeps below the
+// show's first episode, or where its page gives none, is in `EPISODE_KEPT`.
 //
 // Run it with `npm run verify:chapters`, or `npm run verify:chapters --
 // --series <slug>` for a series of `src/data/series/index.ts` other than One
 // Piece. It talks to the network, so it is not part of `npm run check` or CI;
-// the pages it reads are cached under `.gate/wiki/<slug>/` (`./wiki.mjs`) and
-// never expire, so delete that folder to read the wiki afresh, for instance
-// after new chapters come out.
+// the wiki pages it reads are cached under `.gate/wiki/<slug>/` (`./wiki.mjs`)
+// and never expire, so delete that folder to read the wiki afresh, for
+// instance after new chapters come out.
 import process from 'node:process'
 
 import { seriesOrExit } from './archive-loader.mjs'
+import { cachedChapterLinks } from './awoiaf-cache.mjs'
 import { isMain } from './is-main.mjs'
 import { abilityReadingOf } from './verify-chapters.abilities.mjs'
-import { EPISODE_KEPT, TITLES } from './verify-chapters.tables.mjs'
-import { bookTexts, thronesSourceOf } from './verify-chapters.thrones.mjs'
+import {
+  CHAPTER_ONLY,
+  EPISODE_ONLY,
+  reportOf,
+} from './verify-chapters.report.mjs'
+import {
+  CHAPTER_KEPT,
+  EPISODE_KEPT,
+  TITLES,
+} from './verify-chapters.tables.mjs'
+import { thronesSourceOf } from './verify-chapters.thrones.mjs'
 import { chapterTexts, chapterTitles, fetchPage, wikiOf } from './wiki.mjs'
 
 /** @typedef {import('./wiki.mjs').Page} Page */
@@ -348,24 +361,22 @@ function numberAfter(pattern, text) {
   return match?.groups === undefined ? undefined : Number(match.groups['n'])
 }
 
-const EPISODE_ONLY = 'episode only'
-const CHAPTER_ONLY = 'chapter only'
-
-/** @typedef {{ page?: string, wiki?: number, wikiEpisode?: number, only?: 'chapter' | 'episode' }} Source */
+/** @typedef {{ page?: string, wiki?: number, gap?: number, wikiEpisode?: number, only?: 'chapter' | 'episode' }} Source */
+/** @typedef {import('./awoiaf-cache.mjs').BookLinks} BookLinks */
 
 /**
  * The chapter the wiki gives one record, trying each alternative in turn;
- * or, for a series whose show has a wiki of its own, what the two wikis say
- * (`./verify-chapters.thrones.mjs`).
+ * or, for a series whose show has a wiki of its own, what its two sources
+ * say (`./verify-chapters.thrones.mjs`).
  * @param {{ id: string, kind: string, name: { en: string, it: string }, source?: 'chapter' | 'episode' }} record The record.
- * @param {{ chapters: Map<number, string>, wiki: Wiki, books?: { number: number, first: number, last: number }[] }} read Every chapter's wikitext, the wiki, and the series' books.
+ * @param {{ chapters: Map<number, string>, wiki: Wiki, links?: BookLinks }} read Every chapter's wikitext, the wiki, and for a series read in books every cached chapter page's links.
  * @returns {Promise<Source>} The page(s) read and the chapter, or neither.
  */
-async function sourceOf(record, { chapters, wiki, books = [] }) {
-  if (wiki.episodes !== undefined) {
+async function sourceOf(record, { chapters, wiki, links }) {
+  if (links !== undefined) {
     const titles = titlesOf(record, wiki.slug)[0] ?? []
 
-    return thronesSourceOf(record, { chapters, wiki, books, titles })
+    return thronesSourceOf(record, { links, wiki, titles })
   }
 
   const pages = await pagesOf(record, wiki)
@@ -445,7 +456,10 @@ function chapterReadingOf(record, pages, chapters, page) {
 }
 
 /**
- * Which way a record disagrees with its source, if it does.
+ * Which way a record disagrees with its source, if it does. A floor past an
+ * uncached chapter page (`gap`) may sit lower, since that page may link the
+ * record first: a record filed below it but not below the gap is
+ * unresolved.
  * @param {number} filed The record's chapter.
  * @param {Source} source What the wiki says.
  * @returns {'episode only' | 'equal' | 'kept' | 'too low' | 'unresolved'} The verdict.
@@ -460,17 +474,40 @@ export function verdictOf(filed, source) {
   }
 
   if (filed < source.wiki) {
-    return 'too low'
+    return source.gap === undefined || filed < source.gap ?
+        'too low'
+      : 'unresolved'
   }
 
   return filed === source.wiki ? 'equal' : 'kept'
 }
 
 /**
+ * Which way a record's chapter stands (`verdictOf`), where a record whose
+ * wiki page no chapter page links is kept after a hand check found its
+ * chapter (`CHAPTER_KEPT`).
+ * @param {{ id: string, revealedAtChapter: number }} record The record.
+ * @param {Source} source What the wiki says.
+ * @returns {'episode only' | 'equal' | 'kept' | 'too low' | 'unresolved'} The verdict.
+ */
+export function chapterStandOf(record, source) {
+  const verdict = verdictOf(record.revealedAtChapter, source)
+
+  return (
+      verdict === 'unresolved'
+        && source.wiki === undefined
+        && CHAPTER_KEPT[record.id] === record.revealedAtChapter
+    ) ?
+      'kept'
+    : verdict
+}
+
+/**
  * Which way a record's episode stands (`episodeVerdictOf`). A record the
  * books alone tell is listed apart; and where the show has a wiki of its own
  * (Game of Thrones), a page that gives no first episode is unresolved, since
- * the show is half of what that series checks.
+ * the show is half of what that series checks, unless a hand check kept the
+ * record at its episode (`EPISODE_KEPT`).
  * @param {{ id: string, revealedAtEpisode: number }} record The record.
  * @param {Source} source What the wikis say.
  * @param {boolean} apart Whether the show is read on a wiki of its own.
@@ -481,109 +518,88 @@ export function episodeStandOf(record, source, apart) {
     return CHAPTER_ONLY
   }
 
-  return (
-      (apart || source.only === 'episode') && source.wikiEpisode === undefined
-    ) ?
-      'unresolved'
-    : episodeVerdictOf(record.id, record.revealedAtEpisode, source.wikiEpisode)
+  const { id, revealedAtEpisode } = record
+  if (
+    (apart || source.only === 'episode')
+    && source.wikiEpisode === undefined
+  ) {
+    return EPISODE_KEPT[id] === revealedAtEpisode ? 'kept' : 'unresolved'
+  }
+
+  return episodeVerdictOf(id, revealedAtEpisode, source.wikiEpisode)
 }
 
-/** @typedef {{ id: string, kind: string, filed: number, episode: number, page?: string, wiki?: number, wikiEpisode?: number, verdict: string, episodeVerdict: string }} Row */
+/** @typedef {import('./verify-chapters.report.mjs').Row} Row */
 
 /**
- * Every record of the series on the command line against its page, in
- * archive order.
- * @returns {Promise<{ rows: Row[], thrones: boolean }>} One row per record, and whether the series reads its show on a wiki of its own.
+ * Every record of a series against its page, in archive order.
+ * @param {import('./archive-loader.mjs').Series} series The series.
+ * @param {{ wiki?: Wiki, cache?: string }} [read] Its wiki and the Firecrawl cache folder, where not the usual ones (tests).
+ * @returns {Promise<{ rows: Row[], thrones: boolean, missing: string[] }>} One row per record, whether the series reads its show on a wiki of its own, and the book chapter pages the Firecrawl cache lacks.
  */
-async function verify() {
-  const series = await seriesOrExit()
-  const wiki = wikiOf(series)
-  const { books, chapterCeiling } = series.archive.series
-  const chapters =
-    books === undefined ?
-      await chapterTexts(chapterTitles(chapterCeiling), wiki)
-    : await bookTexts(chapterCeiling, books, wiki)
+export async function verify(series, { wiki = wikiOf(series), cache } = {}) {
+  const { chapters, links } = await chaptersOf(series, wiki, cache)
   /** @type {Row[]} */
   const rows = []
   for (const record of series.archive.entities) {
     const source =
       record.kind === 'ability' ?
         await abilityReadingOf(record, wiki)
-      : await sourceOf(record, { chapters, wiki, books })
+      : await sourceOf(record, { chapters, wiki, links })
 
-    rows.push({
-      id: record.id,
-      kind: record.kind,
-      filed: record.revealedAtChapter,
-      episode: record.revealedAtEpisode,
-      verdict: verdictOf(record.revealedAtChapter, source),
-      episodeVerdict: episodeStandOf(
-        record,
-        source,
-        wiki.episodes !== undefined,
-      ),
-      ...source,
-    })
+    rows.push(rowOf(record, source, wiki.episodes !== undefined))
   }
 
-  return { rows, thrones: wiki.episodes !== undefined }
+  return {
+    rows,
+    thrones: wiki.episodes !== undefined,
+    missing: links?.missing.values().toArray() ?? [],
+  }
 }
 
 /**
- * A markdown table of the rows one filter keeps, under a heading.
- * @param {string} title The heading.
- * @param {Row[]} rows The rows to list.
- * @param {(row: Row) => (number | string | undefined)[]} cells The three columns after kind and record.
- * @returns {string} The heading and the table, or a one-line "none".
+ * What a series' chapters are read from: its wiki's chapter pages, or, for a
+ * series read in books, the cached chapter pages' links.
+ * @param {import('./archive-loader.mjs').Series} series The series.
+ * @param {Wiki} wiki Its wiki.
+ * @param {string | undefined} cache The Firecrawl cache folder, or the usual one.
+ * @returns {Promise<{ chapters: Map<number, string>, links?: BookLinks }>} The chapters' wikitext, and the books' links.
  */
-function table(title, rows, cells) {
-  const heading = `### ${title} (${String(rows.length)})`
-  if (rows.length === 0) {
-    return `${heading}\n\nnone`
+async function chaptersOf(series, wiki, cache) {
+  const { books, chapterCeiling } = series.archive.series
+  if (books === undefined) {
+    return { chapters: await chapterTexts(chapterTitles(chapterCeiling), wiki) }
   }
 
-  const lines = rows.map(
-    (row) =>
-      `| ${[row.kind, row.id, ...cells(row)].map((cell = '—') => String(cell)).join(' | ')} |`,
-  )
+  return {
+    chapters: new Map(),
+    links: cachedChapterLinks(chapterCeiling, books, cache),
+  }
+}
 
-  return `${heading}\n\n| kind | record | filed | wiki | page |\n| --- | --- | ---: | ---: | --- |\n${lines.join('\n')}`
+/**
+ * One record's row: its numbers, what the wiki says and both verdicts.
+ * @param {import('./archive-loader.mjs').Series['archive']['entities'][number]} record The record.
+ * @param {Source} source What the wiki says.
+ * @param {boolean} apart Whether the show is read on a wiki of its own.
+ * @returns {Row} The row.
+ */
+function rowOf(record, source, apart) {
+  return {
+    id: record.id,
+    kind: record.kind,
+    filed: record.revealedAtChapter,
+    episode: record.revealedAtEpisode,
+    verdict: chapterStandOf(record, source),
+    episodeVerdict: episodeStandOf(record, source, apart),
+    ...source,
+  }
 }
 
 if (isMain(import.meta)) {
-  const { rows, thrones } = await verify()
-  const failures = ['too low', 'unresolved', 'pin mismatch']
-  const wrong = rows.some((row) =>
-    failures.some(
-      (failure) => row.verdict === failure || row.episodeVerdict === failure,
-    ),
-  )
-  const verdicts = [...failures, 'equal', 'kept']
-  const episodeVerdicts = ['too low', 'kept', 'pin mismatch']
-  if (thrones || rows.some((row) => row.verdict === EPISODE_ONLY)) {
-    verdicts.push(EPISODE_ONLY)
-  }
-  if (thrones || rows.some((row) => row.episodeVerdict === 'unresolved')) {
-    episodeVerdicts.push('unresolved')
-  }
-  if (thrones || rows.some((row) => row.episodeVerdict === CHAPTER_ONLY)) {
-    episodeVerdicts.push(CHAPTER_ONLY)
-  }
-  const tables = verdicts.map((verdict) => {
-    return table(
-      verdict,
-      rows.filter((row) => row.verdict === verdict),
-      (row) => [row.filed, row.wiki, row.page],
-    )
-  })
-  const episodes = episodeVerdicts.map((verdict) => {
-    return table(
-      `episode ${verdict}`,
-      rows.filter((row) => row.episodeVerdict === verdict),
-      (row) => [row.episode, row.wikiEpisode, row.page],
-    )
-  })
+  const { rows, ...run } = await verify(await seriesOrExit())
+  const { text, wrong } = reportOf(rows, run)
 
-  console.log([...tables, ...episodes].join('\n\n'))
+  console.log(text)
   process.exitCode = wrong ? 1 : 0
 }

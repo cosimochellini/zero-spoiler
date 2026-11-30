@@ -189,34 +189,9 @@ export function chapterTitles(ceiling) {
 }
 
 /**
- * Each page's wikitext, fifty to a call, kept in a folder of the wiki's
- * cache. A missing page is left out.
- * @param {string[]} titles The page titles.
- * @param {Wiki} wiki The series' wiki.
- * @param {string} folder The cache folder, inside the wiki's.
- * @returns {Promise<Map<string, string>>} Asked title to wikitext.
- */
-export async function pageTexts(titles, wiki, folder) {
-  const pages = await queried(
-    wiki.en + REVISIONS,
-    // fallow-ignore-next-line security-sink -- the series' cache folder, from its slug in the repository's own list, and a literal from the caller
-    path.join(wiki.cache, folder),
-    titles,
-  )
-
-  return new Map(
-    pages.flatMap(([asked, page]) => {
-      const text = page.revisions?.[0]?.slots?.main?.['*']
-
-      return text === undefined ? [] : [[asked, text]]
-    }),
-  )
-}
-
-/**
  * Every chapter's wikitext, in chapter order, from the cache or the API in
  * batches of fifty titles.
- * @param {Map<string, number>} titles Each chapter page's title and chapter (`chapterTitles`, `bookTexts`).
+ * @param {Map<string, number>} titles Each chapter page's title and chapter (`chapterTitles`).
  * @param {Wiki} wiki The series' wiki.
  * @returns {Promise<Map<number, string>>} Chapter to wikitext.
  */
