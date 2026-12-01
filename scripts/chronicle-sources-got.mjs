@@ -52,6 +52,20 @@ const EPISODE_27 = `${SHOW}The_Bear_and_the_Maiden_Fair_(episode)`
 const EPISODE_28 = `${SHOW}Second_Sons_(episode)`
 const EPISODE_29 = `${SHOW}The_Rains_of_Castamere_(episode)`
 const EPISODE_30 = `${SHOW}Mhysa`
+// Season 4 (#1740). Episode 34 carries "(episode)": its bare title is a
+// sword.
+/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-4 chronicles of #1746 */
+const EPISODE_31 = `${SHOW}Two_Swords`
+const EPISODE_32 = `${SHOW}The_Lion_and_the_Rose`
+const EPISODE_33 = `${SHOW}Breaker_of_Chains`
+const EPISODE_34 = `${SHOW}Oathkeeper_(episode)`
+const EPISODE_35 = `${SHOW}First_of_His_Name`
+const EPISODE_36 = `${SHOW}The_Laws_of_Gods_and_Men`
+const EPISODE_37 = `${SHOW}Mockingbird`
+const EPISODE_38 = `${SHOW}The_Mountain_and_the_Viper`
+const EPISODE_39 = `${SHOW}The_Watchers_on_the_Wall`
+const EPISODE_40 = `${SHOW}The_Children`
+/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the season-4 episodes */
 const DANY_I = `${BOOKS}Daenerys_I_-_A_Game_of_Thrones`
 const DANY_II = `${BOOKS}Daenerys_II_-_A_Game_of_Thrones`
 const DANY_III = `${BOOKS}Daenerys_III_-_A_Game_of_Thrones`
@@ -105,11 +119,15 @@ const ACOK_AWOIAF = `${AWOIAF}A_Clash_of_Kings-Chapter_`
 // A Storm of Swords (#1627). The Ice and Fire Wiki has no chapter page of
 // it. A Wiki of Ice and Fire's page is `${ASOS_AWOIAF}N`, N counting from the
 // chapter after the prologue, so the site chapter is 144 + N; the prologue
-// is site chapter 144. The third stage ends at chapter 52, Arya XI (site 196).
+// is site chapter 144. The third stage ends at chapter 52, Arya XI (site 196);
+// the fourth runs from chapter 53, Tyrion VI (site 197), to the epilogue, site
+// 225, whose page is `ASOS_EPILOGUE`.
 /* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-3 chronicles of #1633 */
 const ASOS_PROLOGUE = `${AWOIAF}A_Storm_of_Swords-Prologue`
 const ASOS_AWOIAF = `${AWOIAF}A_Storm_of_Swords-Chapter_`
 /* eslint-enable @typescript-eslint/no-unused-vars -- back on after the A Storm of Swords pattern */
+/* eslint-disable-next-line @typescript-eslint/no-unused-vars -- cited by the season-4 chronicles of #1746 */
+const ASOS_EPILOGUE = `${AWOIAF}A_Storm_of_Swords-Epilogue`
 // The Essos and Qarth cast of the second stage (#1478): Daenerys I to V of
 // A Clash of Kings, site chapters 86, 101, 114, 122 and 137.
 const ACOK_12 = `${ACOK_AWOIAF}12`

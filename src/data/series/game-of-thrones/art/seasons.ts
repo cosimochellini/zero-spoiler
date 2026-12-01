@@ -2,6 +2,15 @@ import type { Drawings } from '~/data/art/stroke'
 import { circle, dots, shadow } from '~/lib/svg/primitives'
 
 /**
+ * A longsword standing point down at x 80, its grip and its crossguard, as
+ * season 4's two swords share them; each is turned about the crossing.
+ */
+const SWORD_GRIP = 'M77 30 H83 V50 H77 Z'
+const SWORD_GUARD = 'M62 51 Q80 47 98 51 L98 55 Q80 51 62 55 Z'
+const TURNED_LEFT = 'translate(0 8) rotate(-28 80 92)'
+const TURNED_RIGHT = 'translate(0 8) rotate(28 80 92)'
+
+/**
  * Game of Thrones' seasons, drawn for the home page's frame (#1601). A
  * season files no arc record: its heading (`Saga.heading`) stands for it,
  * keyed by `season-N`, and the home draws the one the reader is in.
@@ -120,5 +129,53 @@ export const SEASON_DRAWINGS = {
       role: 'ambient',
     },
     { d: 'M4 150 H156', role: 'ambient', dashed: true },
+  ],
+  /**
+   * The two longswords Tywin has made from Ice, crossed over the smith's
+   * fire. "Two Swords" (episode 31) opens on the greatsword melted down and
+   * reforged, with its wolf-pelt scabbard burning on that fire; in A Storm of
+   * Swords Tywin shows Tyrion the two new blades, black and red, in Tyrion IV
+   * (chapter 176), before the stage's first chapter. The far sword is hidden
+   * where the near one crosses it. The accent is the ripple in the near
+   * blade's steel, which is dark, so both blades are hatched.
+   */
+  'season-4': [
+    { d: circle(80, 25, 5), transform: TURNED_RIGHT },
+    { d: SWORD_GRIP, transform: TURNED_RIGHT },
+    { d: SWORD_GUARD, transform: TURNED_RIGHT },
+    {
+      d: 'M75 55 V82.6 M75 94.6 V136 L80 146 L85 136 V101.4 M85 89.4 V55',
+      transform: TURNED_RIGHT,
+    },
+    {
+      d: 'M81 66 l4 -3 M81 78 l4 -3 M81 114 l4 -3 M81 126 l4 -3',
+      transform: TURNED_RIGHT,
+      role: 'ambient',
+    },
+    { d: circle(80, 25, 5), transform: TURNED_LEFT },
+    { d: SWORD_GRIP, transform: TURNED_LEFT },
+    {
+      d: 'M77 35 L83 38 M77 40 L83 43 M77 45 L83 48',
+      transform: TURNED_LEFT,
+      role: 'soft',
+    },
+    { d: SWORD_GUARD, transform: TURNED_LEFT },
+    { d: 'M75 55 V136 L80 146 L85 136 V55', transform: TURNED_LEFT },
+    { d: 'M80 57 V138', transform: TURNED_LEFT, role: 'soft' },
+    {
+      d: 'M77.5 62 q2 5 0 10 t0 10 t0 10 t0 10 t0 10 t0 10 t0 10',
+      transform: TURNED_LEFT,
+      role: 'accent',
+    },
+    {
+      d: 'M81 66 l4 -3 M81 78 l4 -3 M81 90 l4 -3 M81 102 l4 -3 M81 114 l4 -3 M81 126 l4 -3',
+      transform: TURNED_LEFT,
+      role: 'ambient',
+    },
+    {
+      d: 'M72 150 Q66 140 72 132 Q73 138 77 140 Q74 128 80 118 Q84 130 83 138 Q87 136 88 130 Q94 140 88 150',
+    },
+    { d: 'M78 150 Q76 144 80 138 Q84 144 82 150', role: 'soft' },
+    { d: 'M30 150 H130', role: 'ambient', dashed: true },
   ],
 } satisfies Drawings

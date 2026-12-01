@@ -95,6 +95,7 @@ const STAGES: (Edge & { stage: number })[] = [
   { stage: 1, episode: 10, chapter: 73 },
   { stage: 2, episode: 20, chapter: 143 },
   { stage: 3, episode: 30, chapter: 196 },
+  { stage: 4, episode: 40, chapter: 225 },
 ]
 
 /**
@@ -483,6 +484,28 @@ const STAGE_3_GROUPS: { group: string; issue: string; owners: string[] }[] = [
  */
 const STAGE_3_EARLY: Record<string, string> = {}
 
+/**
+ * The owners each stage-4 relationships child authors (#1745), one row per
+ * cast group of #1739: its new characters and the earlier characters it
+ * gives a stage-4 snapshot. Each child fills its own row's `owners`.
+ */
+const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
+  { group: 'King’s Landing', issue: '#1763', owners: [] },
+  { group: 'Dorne’s visitors', issue: '#1764', owners: [] },
+  { group: 'The Eyrie', issue: '#1765', owners: [] },
+  { group: 'Arya and the Hound', issue: '#1766', owners: [] },
+  { group: 'Brienne, Pod and Jaime’s road', issue: '#1767', owners: [] },
+  { group: 'The Wall and beyond', issue: '#1768', owners: [] },
+  { group: 'The Dreadfort', issue: '#1769', owners: [] },
+  { group: 'Essos and Meereen', issue: '#1770', owners: [] },
+]
+
+/**
+ * Earlier owners with a stage-4 card filed before the stage-4 relationships
+ * children, by the issue that filed it, as `STAGE_2_EARLY`.
+ */
+const STAGE_4_EARLY: Record<string, string> = {}
+
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
   return a.localeCompare(b)
@@ -608,6 +631,7 @@ describe('Game of Thrones relationship stages', () => {
   it.each([
     { stage: 2, groups: STAGE_2_GROUPS, early: STAGE_2_EARLY },
     { stage: 3, groups: STAGE_3_GROUPS, early: STAGE_3_EARLY },
+    { stage: 4, groups: STAGE_4_GROUPS, early: STAGE_4_EARLY },
   ])(
     'files every stage-$stage owner in exactly one group row',
     ({ stage, groups, early }) => {
@@ -623,7 +647,7 @@ describe('Game of Thrones relationship stages', () => {
     },
   )
 
-  it.each([...STAGE_2_GROUPS, ...STAGE_3_GROUPS])(
+  it.each([...STAGE_2_GROUPS, ...STAGE_3_GROUPS, ...STAGE_4_GROUPS])(
     'moves the $group group ($issue) out of pending',
     ({ owners: ids }) => {
       for (const id of ids) {
@@ -665,6 +689,7 @@ describe.each(LOCALES)(
     it.each([
       ...STAGE_2_GROUPS.map((row) => ({ ...row, stage: 2 })),
       ...STAGE_3_GROUPS.map((row) => ({ ...row, stage: 3 })),
+      ...STAGE_4_GROUPS.map((row) => ({ ...row, stage: 4 })),
     ])(
       'holds the $group selections at the stage-$stage edge',
       ({ owners: ids, stage }) => {

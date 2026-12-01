@@ -13,6 +13,10 @@ import {
   THRONES_STAGE_3_TITLES,
 } from './verify-names.thrones-stage3.mjs'
 import {
+  THRONES_STAGE_4_KEPT,
+  THRONES_STAGE_4_TITLES,
+} from './verify-names.thrones-stage4.mjs'
+import {
   THRONES_ITALIAN_TITLES,
   THRONES_NAMES_KEPT,
 } from './verify-names.thrones.mjs'
@@ -216,10 +220,12 @@ export const ITALIAN_TITLES = {
   },
   // On Italian Wikipedia, which the Ice and Fire Wiki does not link: every
   // Game of Thrones character's page is named in `./verify-names.thrones.mjs`
-  // or, from the third stage, `./verify-names.thrones-stage3.mjs`.
+  // or, from the third and fourth stages, `./verify-names.thrones-stage3.mjs`
+  // and `./verify-names.thrones-stage4.mjs`.
   'game-of-thrones': {
     ...THRONES_ITALIAN_TITLES,
     ...THRONES_STAGE_3_TITLES,
+    ...THRONES_STAGE_4_TITLES,
     ...PLACE_ITALIAN_TITLES['game-of-thrones'],
   },
 }
@@ -232,6 +238,7 @@ export const ITALIAN_TITLES = {
 export const NAMES_KEPT = {
   ...THRONES_NAMES_KEPT,
   ...THRONES_STAGE_3_KEPT,
+  ...THRONES_STAGE_4_KEPT,
   ...KAKIN_NAMES_KEPT,
   ...PLACE_NAMES_KEPT,
   // Election names retained after checking Italian Wikipedia; dub not viewed.

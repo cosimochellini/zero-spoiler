@@ -7,6 +7,7 @@ import { DRAWINGS, REDRAWINGS } from './art'
 import { SEASON_1_PLACES } from './records/season-1'
 import { SEASON_2_PLACES } from './records/season-2'
 import { SEASON_3_PLACES } from './records/season-3'
+import { SEASON_4_PLACES } from './records/season-4'
 import { sagas as seasons } from './sagas'
 
 /**
@@ -15,6 +16,22 @@ import { sagas as seasons } from './sagas'
  * head, shelve or sweep, so the engine reads only the seasons that file one.
  */
 const sagas = seasons.filter((season) => season.entries.length > 0)
+
+/**
+ * The drawings, less the heading drawing of a season with no record yet.
+ * Season 4's landmark is drawn before its first record (#1740); no reader
+ * can reach a heading the archive does not hold, so it stays out until the
+ * season files one.
+ */
+const unfiled = new Set<string>()
+for (const { entries, heading } of seasons) {
+  if (heading !== undefined && entries.length === 0) {
+    unfiled.add(heading.id)
+  }
+}
+const drawings = Object.fromEntries(
+  Object.entries(DRAWINGS).filter(([id]) => !unfiled.has(id)),
+)
 
 /** The cast at the head of the landing chart and the featured row. */
 const LEADS = [
@@ -72,11 +89,19 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'bran-stark',
     'theon-greyjoy',
   ],
+  // The fourth stage's cast row (#1739): its filing children (#1742) add
+  // each lead as they file it.
+  'season-4': [],
 }
 
 const { core } = sagaArchive({
   featured: LEADS,
-  placeDossiers: { ...SEASON_1_PLACES, ...SEASON_2_PLACES, ...SEASON_3_PLACES },
+  placeDossiers: {
+    ...SEASON_1_PLACES,
+    ...SEASON_2_PLACES,
+    ...SEASON_3_PLACES,
+    ...SEASON_4_PLACES,
+  },
   redrawings: REDRAWINGS,
   sagas,
   series: SERIES,
@@ -92,7 +117,7 @@ export const GAME_OF_THRONES_ARCHIVE: SeriesArchive = {
     { mode: 'season', season: 1, episode: 10 },
     { mode: 'season', season: 2, episode: 1 },
   ]),
-  drawings: DRAWINGS,
+  drawings,
   ...core,
   leads: Object.fromEntries(
     Object.entries(LEADS_BY_SEASON).filter(([, ids]) => ids.length > 0),
