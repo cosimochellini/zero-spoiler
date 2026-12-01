@@ -9,6 +9,7 @@ import {
   chapterLinksOf,
   chapterPageOf,
   firecrawlCache,
+  missingReportOf,
   notCachedLine,
   titleOf,
 } from './awoiaf-cache.mjs'
@@ -184,6 +185,17 @@ describe('the chapter pages in the cache', () => {
   it('reports a page it lacks with the way to fetch it', () => {
     expect(notCachedLine('A_Game_of_Thrones-Chapter_37')).toBe(
       'not cached: https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_37; fetch it with the Firecrawl tool',
+    )
+  })
+
+  it('lists the pages to fetch, then how many are cached', () => {
+    const read = {
+      chapters: new Map([[1, []]]),
+      missing: new Map([[2, 'A_Game_of_Thrones-Chapter_1']]),
+    }
+
+    expect(missingReportOf(read)).toBe(
+      `${notCachedLine('A_Game_of_Thrones-Chapter_1')}\n1 of 2 chapter pages cached`,
     )
   })
 

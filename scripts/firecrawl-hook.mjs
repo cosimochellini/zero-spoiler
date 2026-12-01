@@ -9,7 +9,8 @@
 // it. Pages never expire; delete a page's `.md` and `.json` to fetch it again.
 // Only a JSON body with a `markdown` string and no failure is saved; anything
 // else, plain text included, passes through untouched, so an error is never
-// kept as a page.
+// kept as a page. A body too large to hand back reaches the hook as Claude
+// Code's message naming the file it was saved to; the hook reads that file.
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import {
@@ -246,12 +247,52 @@ function fromBody(body) {
 }
 
 /**
- * The markdown in a text that holds a JSON body. Plain text is never taken
- * for a page: an error message would read the same.
+ * Where Claude Code put a response too large to hand back: its message says
+ * "Output has been saved to <file>", a `.txt` in a `tool-results` folder.
+ */
+const SPILLED =
+  /^Error: result \(.*\) exceeds maximum allowed tokens\. Output has been saved to (?<file>\/[^\n]+?\.txt)\.(?:\n|$)/u
+
+/**
+ * The file a response too large to hand back was saved to, if the text is
+ * that message and the file is in a `tool-results` folder.
+ * @param {string} text The text.
+ * @returns {string | undefined} The file, or undefined.
+ */
+export function spilledFileOf(text) {
+  const file = SPILLED.exec(text)?.groups?.['file']
+
+  return (
+      file !== undefined && path.basename(path.dirname(file)) === 'tool-results'
+    ) ?
+      file
+    : undefined
+}
+
+/**
+ * The markdown in a text that holds a JSON body, or that says where a body
+ * too large to hand back was saved. Plain text is never taken for a page: an
+ * error message would read the same.
  * @param {string} text The text.
  * @returns {string | undefined} The markdown, or undefined.
  */
 function fromText(text) {
+  const spilled = spilledFileOf(text)
+  if (spilled === undefined) {
+    return fromJson(text)
+  }
+
+  return existsSync(spilled) ?
+      fromJson(readFileSync(spilled, 'utf8'))
+    : undefined
+}
+
+/**
+ * The markdown in a text that holds a JSON body.
+ * @param {string} text The text.
+ * @returns {string | undefined} The markdown, or undefined.
+ */
+function fromJson(text) {
   try {
     return fromBody(JSON.parse(text))
   } catch {
