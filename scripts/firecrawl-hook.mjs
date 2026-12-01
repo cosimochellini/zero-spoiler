@@ -251,7 +251,7 @@ function fromBody(body) {
  * "Output has been saved to <file>", a `.txt` in a `tool-results` folder.
  */
 const SPILLED =
-  /^Error: result \(.*\) exceeds maximum allowed tokens\. Output has been saved to (?<file>\/\S+\.txt)\./u
+  /^Error: result \(.*\) exceeds maximum allowed tokens\. Output has been saved to (?<file>\/[^\n]+?\.txt)\.(?:\n|$)/u
 
 /**
  * The file a response too large to hand back was saved to, if the text is
@@ -282,7 +282,6 @@ function fromText(text) {
     return fromJson(text)
   }
 
-  // fallow-ignore-next-line security-sink -- only a `.txt` in a `tool-results` folder, named by Claude Code's own message
   return existsSync(spilled) ?
       fromJson(readFileSync(spilled, 'utf8'))
     : undefined

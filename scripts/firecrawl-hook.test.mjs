@@ -54,10 +54,11 @@ const content = (text) => ({ content: [{ type: 'text', text }] })
  * response written to a file in a folder of the given name.
  * @param {string} body The response.
  * @param {string} [folder] The folder's name.
+ * @param {string} [prefix] The start of the name of the folder above it.
  * @returns {string} The message.
  */
-const spilled = (body, folder = 'tool-results') => {
-  const dir = path.join(mkdtempSync(path.join(root, 'spill-')), folder)
+const spilled = (body, folder = 'tool-results', prefix = 'spill-') => {
+  const dir = path.join(mkdtempSync(path.join(root, prefix)), folder)
   mkdirSync(dir)
   const file = path.join(dir, 'mcp-firecrawl_scrape-1-abc.txt')
   writeFileSync(file, body)
@@ -249,6 +250,7 @@ describe('the markdown in a response', () => {
     expect(spilledFileOf(message)).toMatch(/tool-results/u)
     expect(extractMarkdown(message)).toBe(PAGE)
     expect(extractMarkdown(content(message))).toBe(PAGE)
+    expect(extractMarkdown(spilled(body, 'tool-results', 'a home '))).toBe(PAGE)
   })
 
   it('reads no file outside a tool-results folder, and no failure from one', () => {
