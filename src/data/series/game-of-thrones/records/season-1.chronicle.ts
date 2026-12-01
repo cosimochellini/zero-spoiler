@@ -19,9 +19,10 @@ import { inBooks, inBoth, onScreen } from './chronicle'
  *
  * The King’s Landing, riverlands and Vale cast follows (#1362), on the same
  * rules. Boros, Mandon, Dontos, Thoros, Yohn Royce, Podrick, Edmure, Hoster,
- * Brynden, Donnel and Anya open on screen after episode 10, so their stories
- * are the books’; Ros and Mhaegen are the show’s records, and Hot Pie opens
- * in the books at chapter 75, so his is the show’s.
+ * Brynden and Anya open on screen after episode 10, and Donnel is the books’
+ * alone (#1741), so their stories are the books’; Ros and Mhaegen are the
+ * show’s records, and Hot Pie opens in the books at chapter 75, so his is
+ * the show’s.
  *
  * The Winterfell and northern cast (#1361) follows the same rules. Hullen,
  * Harwin, Alyn, Jeyne Poole, Hallis Mollen and Dacey Mormont are the books’

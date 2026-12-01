@@ -53,9 +53,10 @@ const WILLIS: Stroke[] = [...BAT_SHIELD, shadow(82, 156, 30)]
 
 /**
  * Donnel Waynwood: the great iron bar across the Bloody Gate's planks in
- * its two brackets, for the knight who keeps the gate and decides who
- * passes, in Catelyn VI (chapter 35) and in episode 35. The planks' far
- * side is hatched; the accent is the bar.
+ * its two brackets, for the knight who serves at the gate and rides out of
+ * it to save Catelyn's party, in Catelyn VI (chapter 35). The record is the
+ * books' alone (#1741). The planks' far side is hatched; the accent is the
+ * bar.
  */
 const GATE_BAR: Stroke[] = [
   { d: 'M24 36 V150 M136 36 V150 M24 36 H136', role: 'soft' },

@@ -29562,8 +29562,7 @@ export const season1Relationships = {
       value: [riverlands3.wwCatelyn195, crown.wilTyrion],
     },
   ],
-  // Donnel opens in the show at episode 35: his stage-1 links are the
-  // books'.
+  // Donnel is the books' alone (#1741): episode 35 only orders his links.
   'donnel-waynwood': [
     {
       episode: 35,
