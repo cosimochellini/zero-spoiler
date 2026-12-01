@@ -137,6 +137,7 @@ export function sagaArchive<V extends Vocabulary>({
       placeDossierOf: places.dossierOf,
       // The places map is One Piece's world map; a series without one is #795.
       chartPointOf: () => null,
+      regionsFor: () => new Set(),
       features,
     },
   }

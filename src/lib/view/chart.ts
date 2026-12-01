@@ -4,7 +4,7 @@ import type { Sea } from '~/lib/view/records'
 
 /**
  * A port's place on the sea chart, in the chart's own box
- * (`~/components/chartGeometry`). Close to where Oda puts it, spaced so the
+ * (`~/components/maps/one-piece`). Close to where Oda puts it, spaced so the
  * names stay clear: the stops sit along the route in order. Only an open
  * port carries one, so a covered stop's position is never in the HTML.
  * Declared apart from `records.ts` only for that file's length.
@@ -47,7 +47,7 @@ export function sailedBy(
 
 /**
  * One part of the world, drawn and named once the reader has opened it: the
- * sea chart (`~/components/chartGeometry`) draws it, and the server sends
+ * sea chart (`~/components/maps/one-piece`) draws it, and the server sends
  * its name (`seasOf`, `~/server/archive/printed.server`).
  */
 export type Region =
@@ -92,9 +92,11 @@ function isSea(region: string): region is Sea {
 }
 
 /**
- * The regions a reader who has entered these seas may see. A stop's region
- * is a word of its series (`PlaceWords`); only One Piece draws this map, and
- * a word that is none of its seas opens nothing.
+ * The regions a reader who has entered these seas may see: One Piece's
+ * world's opening rule (`regionsFor` on its world and on its archive). Here
+ * rather than with the rest of the world because both the page and the
+ * server read it. A stop's region is a word of its series (`PlaceWords`); a
+ * word that is none of its seas opens nothing.
  */
 export function regionsFor(seas: Iterable<string>): Set<Region> {
   return new Set([...seas].flatMap((sea) => (isSea(sea) ? OPENS[sea] : [])))

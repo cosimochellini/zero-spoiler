@@ -1,11 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
-import {
-  BELT_TOP,
-  CHART_HEIGHT,
-  CHART_WIDTH,
-  RED_LINE_X,
-} from '~/components/chartGeometry'
+import { CHART_HEIGHT, CHART_WIDTH } from '~/components/chartGeometry'
+import { BELT_TOP, RED_LINE_X } from '~/components/maps/one-piece/regions'
 import { orderByMode } from '~/data/order'
 import type { ChartPoint } from '~/lib/view/chart'
 

@@ -2,6 +2,7 @@ import * as stylex from '@stylexjs/stylex'
 import type { ReactElement } from 'react'
 
 import {
+  type Box,
   boxOf,
   type Orientation,
   type Point,
@@ -28,6 +29,8 @@ interface PlacedName {
 
 export interface StopNamesProps {
   bounds?: Rect | undefined
+  /** The world's box. */
+  box: Box
   here: null | StopView
   /** The id of the stop whose name is set in gold. */
   marked?: string | undefined
@@ -43,22 +46,29 @@ export interface StopNamesProps {
  */
 export function StopNames({
   bounds,
+  box,
   names,
   here,
   marked,
   orientation,
   scale,
 }: StopNamesProps): ReactElement {
-  const world = boxOf(orientation)
-  const placed = placedOf(names, here, { bounds, marked, orientation, scale })
+  const world = boxOf(orientation, box)
+  const placed = placedOf(names, here, {
+    bounds,
+    box,
+    marked,
+    orientation,
+    scale,
+  })
   const room = { x: world.x * scale, y: world.y * scale }
 
   return (
     <>
       <Leaders
         labels={placed}
-        orientation={orientation}
         scale={scale}
+        world={world}
       />
       {placed.map((label) => (
         <NameLabel
@@ -82,6 +92,7 @@ function placedOf(
   { marked, ...frame }: PlacedOfOptions,
 ): PlacedName[] {
   const { orientation } = frame
+  const world = frame.box
   const spots = names.map(({ port, side }) => ({
     at: pointOf(port),
     length: port.name.length,
@@ -92,7 +103,7 @@ function placedOf(
       {
         at: pointOf(here),
         length: CURRENT_LETTERS,
-        side: sideOf(pointOf(here), orientation),
+        side: sideOf(pointOf(here), orientation, world),
       }
     )
   const boxes = layoutLabels(spots, frame, current)
@@ -103,7 +114,7 @@ function placedOf(
         []
       : [
           {
-            at: project(pointOf(port), orientation),
+            at: project(pointOf(port), orientation, world),
             box,
             id: port.id,
             marked: port.id === marked,
@@ -115,13 +126,13 @@ function placedOf(
 
 interface LeadersProps {
   labels: PlacedName[]
-  orientation: Orientation
   scale: number
+  /** The world's box as drawn in this orientation. */
+  world: Point
 }
 
 /** Leaders keep a displaced name visibly attached to its own reached island. */
-function Leaders({ labels, orientation, scale }: LeadersProps): ReactElement {
-  const world = boxOf(orientation)
+function Leaders({ labels, scale, world }: LeadersProps): ReactElement {
   return (
     <svg
       aria-hidden="true"

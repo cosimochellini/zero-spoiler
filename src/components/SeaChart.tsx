@@ -2,8 +2,8 @@ import * as stylex from '@stylexjs/stylex'
 import { type ReactElement, type ReactNode, useMemo } from 'react'
 
 import {
+  type Box,
   boxOf,
-  FOG_END,
   type Orientation,
   type Rect,
   wholeOf,
@@ -28,6 +28,7 @@ import {
   useChartPeek,
 } from '~/components/useChartPeek'
 import { useChartZoom } from '~/components/useChartZoom'
+import { useMapWorld } from '~/components/useMapWorld'
 import { useT } from '~/i18n/LocaleContext'
 
 /**
@@ -57,10 +58,11 @@ export function SeaChart(props: SeaChartProps): ReactElement {
   const t = useT()
   const { bookmark, covered, lit, open, sagas, seas, ships } = props
   const orientation = useChartOrientation(props.served)
+  const world = useMapWorld()
   // The picks only light stops: a keystroke must not place the names again.
   const drawn = useMemo(
-    () => modelOf({ bookmark, covered, open, sagas, seas, ships }, t),
-    [bookmark, covered, open, sagas, seas, ships, t],
+    () => modelOf({ bookmark, covered, open, sagas, seas, ships }, t, world),
+    [bookmark, covered, open, sagas, seas, ships, t, world],
   )
   const model = useMemo(() => ({ ...drawn, lit: lit ?? null }), [drawn, lit])
 
@@ -99,8 +101,8 @@ function percent(value: number, of: number): string {
 }
 
 /** The frame's proportions and whether the reader can pan it. */
-function frameStyle(orientation: Orientation): stylex.StyleXStyles {
-  const box = boxOf(orientation)
+function frameStyle(orientation: Orientation, world: Box): stylex.StyleXStyles {
+  const box = boxOf(orientation, world)
 
   return [
     styles.frame,
@@ -110,8 +112,12 @@ function frameStyle(orientation: Orientation): stylex.StyleXStyles {
 }
 
 /** The world placed so the window's part of it fills the frame. */
-function worldAt(view: Rect, orientation: Orientation): stylex.StyleXStyles {
-  const box = boxOf(orientation)
+function worldAt(
+  view: Rect,
+  orientation: Orientation,
+  world: Box,
+): stylex.StyleXStyles {
+  const box = boxOf(orientation, world)
 
   return [
     styles.world,
@@ -129,14 +135,14 @@ function worldAt(view: Rect, orientation: Orientation): stylex.StyleXStyles {
  */
 function Chart({ model, orientation, peekPort }: ChartProps): ReactElement {
   const zoomable = orientation === 'across'
+  const { box } = model.world
   const { peek, target, trigger } = useChartPeek()
   const { frameRef, hands, scale, show, view, ...buttons } = useChartZoom(
-    zoomable ? model.opening : wholeOf(orientation),
-    zoomable,
-    peek.onDismiss,
+    zoomable ? model.opening : wholeOf(orientation, box),
+    { box, onMove: peek.onDismiss, zoomable },
   )
-  const world = worldAt(view, orientation)
-  const shared = { orientation, peek, view }
+  const world = worldAt(view, orientation, box)
+  const shared = { box, orientation, peek, view }
 
   return (
     <>
@@ -144,7 +150,7 @@ function Chart({ model, orientation, peekPort }: ChartProps): ReactElement {
         data-chart-orientation={orientation}
         ref={frameRef}
         {...hands}
-        {...stylex.props(frameStyle(orientation))}
+        {...stylex.props(frameStyle(orientation, box))}
       >
         <Clip world={world}>
           <Drawing
@@ -167,6 +173,7 @@ function Chart({ model, orientation, peekPort }: ChartProps): ReactElement {
         />
         <Clip world={world}>
           <ShipLayer
+            box={box}
             marks={model.marks}
             onReach={show}
             orientation={orientation}
@@ -210,6 +217,7 @@ function Clip({ children, world }: ClipProps): ReactElement {
 }
 
 interface ShipPeekAtProps {
+  box: Box
   mark: ShipMark | undefined
   orientation: Orientation
   peek: PeekProps
@@ -228,6 +236,7 @@ function ShipPeekAt({ mark, ...frame }: ShipPeekAtProps): null | ReactElement {
 }
 
 interface ShipLayerProps {
+  box: Box
   marks: ShipMark[]
   /** Brings a ship the focus reaches into the window, when it zooms. */
   onReach: (point: ShipMark['at']) => void
@@ -237,6 +246,7 @@ interface ShipLayerProps {
 
 /** The ships on the route, each a button, under the stops where they meet. */
 function ShipLayer({
+  box,
   marks,
   onReach,
   orientation,
@@ -249,6 +259,7 @@ function ShipLayer({
         return (
           <ShipOnRoute
             key={mark.ship.id}
+            box={box}
             mark={mark}
             orientation={orientation}
             trigger={{
@@ -269,6 +280,7 @@ function ShipLayer({
 
 interface RoutePeekProps extends Omit<ChartProps, 'model'> {
   /** The stop whose peek is open; `null` with none. */
+  box: Box
   index: null | number
   model: ChartModel
   peek: PeekProps
@@ -301,7 +313,7 @@ function Peek({ index, model, ...rest }: RoutePeekProps): null | ReactElement {
       <FogPeek
         // A fresh veil for every stop: one lifted stays with its own stop.
         key={entry.handle}
-        at={model.tail[offset] ?? FOG_END}
+        at={model.tail[offset] ?? model.world.fogEnd}
         entry={entry}
         stage={stage}
         {...rest}

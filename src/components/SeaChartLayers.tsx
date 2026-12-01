@@ -1,7 +1,8 @@
 import * as stylex from '@stylexjs/stylex'
 import { type ReactElement, useId } from 'react'
 
-import { boxOf, type Orientation, ORIGIN } from '~/components/chartGeometry'
+import { boxOf, type Orientation } from '~/components/chartGeometry'
+import type { MapWorld } from '~/components/mapWorld'
 import { styles } from '~/components/SeaChart.styles'
 import {
   type IsleMark,
@@ -29,7 +30,7 @@ import type { StopView } from '~/lib/view/places'
  */
 
 /** The open stops' islands, each in its saga's hue. */
-function islesOf(open: StopView[]): IsleMark[] {
+function islesOf(open: StopView[], world: MapWorld): IsleMark[] {
   const isles: IsleMark[] = []
   for (const port of open) {
     const outline = port.chart?.isle
@@ -38,7 +39,7 @@ function islesOf(open: StopView[]): IsleMark[] {
         at: pointOf(port),
         id: port.id,
         outline,
-        tint: sagaTintOf(port.saga),
+        tint: sagaTintOf(port.saga, world.sagaTints),
       })
     }
   }
@@ -62,7 +63,8 @@ export function Drawing({
   scale,
 }: LayerProps): ReactElement {
   const id = useId()
-  const box = boxOf(orientation)
+  const { world } = model
+  const box = boxOf(orientation, world.box)
   const main = model.open.findLast((port) => isOnRoute(pointOf(port)))
 
   return (
@@ -77,15 +79,21 @@ export function Drawing({
           id={id}
           orientation={orientation}
           regions={model.regions}
+          world={world}
         />
-        <SeaRoute
-          from={main === undefined ? ORIGIN : pointOf(main)}
-          legs={model.legs}
-          orientation={orientation}
-          tail={model.tail}
-        />
+        {world.route === undefined ? null : (
+          <SeaRoute
+            box={world.box}
+            from={main === undefined ? world.route.origin : pointOf(main)}
+            legs={model.legs}
+            orientation={orientation}
+            tail={model.tail}
+            tailLine={world.route.tailLine}
+          />
+        )}
         <Isles
-          isles={islesOf(model.open)}
+          box={world.box}
+          isles={islesOf(model.open, world)}
           orientation={orientation}
         />
       </svg>
@@ -190,7 +198,8 @@ function ZoomStep({ direction, limit, zoomBy }: ZoomStepProps): ReactElement {
  */
 function Words({ model, orientation, scale }: LayerProps): ReactElement {
   const t = useT()
-  const { here } = model
+  const { here, world } = model
+  const { box } = world
 
   return (
     <div
@@ -198,28 +207,36 @@ function Words({ model, orientation, scale }: LayerProps): ReactElement {
       {...stylex.props(styles.layer)}
     >
       <SagaNames
+        box={box}
         names={model.sagaNames.filter(
           (name) => scale >= name.from[orientation],
         )}
         orientation={orientation}
       />
       <RegionNames
+        box={box}
+        labels={world.labels}
         orientation={orientation}
         regions={model.regions}
         seas={model.seas}
       />
       <StopNames
+        box={box}
         here={here}
         names={model.stopNames}
         orientation={orientation}
         scale={scale}
       />
-      <Spot
-        at={ORIGIN}
-        orientation={orientation}
-      />
+      {world.route === undefined ? null : (
+        <Spot
+          at={world.route.origin}
+          box={box}
+          orientation={orientation}
+        />
+      )}
       {here === null ? null : (
         <Here
+          box={box}
           orientation={orientation}
           port={here}
           stage={t('places.stage', {

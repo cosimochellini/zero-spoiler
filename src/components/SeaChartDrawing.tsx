@@ -2,25 +2,29 @@ import * as stylex from '@stylexjs/stylex'
 import type { ReactElement } from 'react'
 
 import {
+  type Box,
   boxOf,
   type Orientation,
   type Point,
   project,
   projectRect,
-  REGIONS,
 } from '~/components/chartGeometry'
 import {
   type Leg,
   lineOfPoints,
   pathsOf,
   startsOf,
-  tailLine,
 } from '~/components/chartRoute'
 import { tintOf } from '~/components/drawing'
+import type {
+  MapRoute,
+  MapWorld,
+  RegionKind,
+  RegionShape,
+} from '~/components/mapWorld'
 import { styles } from '~/components/SeaChart.styles'
-import { Compass, Continent, SeaKing } from '~/components/SeaChartDecor'
+import { Decor } from '~/components/SeaChartDecor'
 import { worldStyles } from '~/components/SeaChartWorld.styles'
-import type { Region } from '~/lib/view/chart'
 import type { TintId } from '~/lib/view/records'
 
 /** What both halves of the drawing share: its orientation and its ids. */
@@ -31,23 +35,23 @@ export interface DrawingProps {
 }
 
 export interface SeaWorldProps extends DrawingProps {
-  regions: Region[]
+  regions: string[]
+  world: MapWorld
 }
 
 /**
- * The seas the reader has opened, over the fog, each with its own ground:
- * the Blues open sea with waves, the Grand Line a ruled band, the Calm
- * Belts a stipple with a Sea King in the first half's, the Red Line a
- * continent of ridges with Reverse Mountain at its right edge. The fog is
- * cloud. The compass rose appears with the West Blue it decorates.
+ * The regions the reader has opened, over the fog, each with its own
+ * ground by its kind: open sea with waves, a ruled band, a stippled belt,
+ * land. The fog is cloud. The world's decor appears with the region it
+ * belongs to.
  */
 export function SeaWorld({
   id,
   orientation,
   regions,
+  world,
 }: SeaWorldProps): ReactElement {
-  const box = boxOf(orientation)
-  const opened = new Set(regions)
+  const box = boxOf(orientation, world.box)
 
   return (
     <g aria-hidden="true">
@@ -58,32 +62,88 @@ export function SeaWorld({
         width={box.x}
       />
       {regions.flatMap((region) => {
-        return REGIONS[region].map((rect) => {
-          const drawn = projectRect(rect, orientation)
-          return (
-            <rect
-              key={`${region}-${String(rect.x)}-${String(rect.y)}`}
-              fill={groundOf(region, id)}
-              height={drawn.height}
-              vectorEffect="non-scaling-stroke"
-              width={drawn.width}
-              x={drawn.x}
-              y={drawn.y}
-              {...stylex.props(worldStyles.region, edgeOf(region))}
-            />
-          )
-        })
+        const shown = world.regions[region]
+        if (shown === undefined) {
+          return []
+        }
+        // The world's own list, fixed: a piece's place in it is its key.
+        return shown.shapes.map((shape, index) => (
+          <Shape
+            key={`${region}-${String(index)}`}
+            box={world.box}
+            fill={groundOf(shown.kind, id)}
+            orientation={orientation}
+            shape={shape}
+            sx={[worldStyles.region, EDGES[shown.kind]]}
+          />
+        ))
       })}
-      {opened.has('red-line') ?
-        <Continent orientation={orientation} />
-      : null}
-      {opened.has('calm-belt') ?
-        <SeaKing orientation={orientation} />
-      : null}
-      {opened.has('west-blue') ?
-        <Compass orientation={orientation} />
-      : null}
+      <Decor
+        box={world.box}
+        groups={world.decor}
+        opened={new Set(regions)}
+        orientation={orientation}
+      />
     </g>
+  )
+}
+
+interface ShapeProps {
+  box: Box
+  fill: string | undefined
+  orientation: Orientation
+  shape: RegionShape
+  sx: stylex.StyleXStyles
+}
+
+/** A quarter turn and the upright stretch: a path drawn across, stood up. */
+const UPRIGHT = 1.5
+
+/** One piece of a region, drawn in this orientation. */
+function Shape({
+  box,
+  fill,
+  orientation,
+  shape,
+  sx,
+}: ShapeProps): ReactElement {
+  if ('d' in shape) {
+    return (
+      <path
+        d={shape.d}
+        fill={fill}
+        transform={
+          orientation === 'down' ?
+            `matrix(0 ${String(-UPRIGHT)} 1 0 0 ${String(box.width * UPRIGHT)})`
+          : undefined
+        }
+        vectorEffect="non-scaling-stroke"
+        {...stylex.props(sx)}
+      />
+    )
+  }
+  if ('points' in shape) {
+    return (
+      <path
+        d={`${lineOfPoints(shape.points, orientation, box)}Z`}
+        fill={fill}
+        vectorEffect="non-scaling-stroke"
+        {...stylex.props(sx)}
+      />
+    )
+  }
+
+  const drawn = projectRect(shape, orientation, box)
+  return (
+    <rect
+      fill={fill}
+      height={drawn.height}
+      vectorEffect="non-scaling-stroke"
+      width={drawn.width}
+      x={drawn.x}
+      y={drawn.y}
+      {...stylex.props(sx)}
+    />
   )
 }
 
@@ -147,25 +207,24 @@ function Patterns({ id }: PatternsProps): ReactElement {
   )
 }
 
-/** The fill of a region: a pattern for the Blues and the belts, else the stylesheet's. */
-function groundOf(region: Region, id: string): string | undefined {
-  if (region === 'calm-belt' || region === 'new-world-calm-belt') {
-    return `url(#${id}-belt)`
-  }
-  if (region === 'grand-line' || region === 'new-world') {
-    return undefined
+/** The fill of a region: a pattern for the sea and the belts, else the stylesheet's. */
+function groundOf(kind: RegionKind, id: string): string | undefined {
+  const grounds: Record<RegionKind, string | undefined> = {
+    band: undefined,
+    belt: `url(#${id}-belt)`,
+    land: undefined,
+    sea: `url(#${id}-waves)`,
   }
 
-  return region === 'red-line' ? undefined : `url(#${id}-waves)`
+  return grounds[kind]
 }
 
-/** The Grand Line's two halves are ruled; the Red Line is land; the rest sea. */
-function edgeOf(region: Region): stylex.StyleXStyles {
-  if (region === 'grand-line' || region === 'new-world') {
-    return worldStyles.band
-  }
-
-  return region === 'red-line' ? worldStyles.wall : worldStyles.sea
+/** The edge of a region: a band is ruled, land walled, the rest sea. */
+const EDGES: Record<RegionKind, stylex.StyleXStyles> = {
+  band: worldStyles.band,
+  belt: worldStyles.sea,
+  land: worldStyles.wall,
+  sea: worldStyles.sea,
 }
 
 /** The route draws itself in over this long, origin to ship (1.5 s). */
@@ -179,7 +238,10 @@ const LINE = {
   second: styles.second,
 } as const
 
-export interface SeaRouteProps extends Omit<DrawingProps, 'id'> {
+export interface SeaRouteProps
+  extends Omit<DrawingProps, 'id'>, Pick<MapRoute, 'tailLine'> {
+  /** The world's box. */
+  box: Box
   from: Point
   legs: Leg[]
   still?: boolean
@@ -188,27 +250,29 @@ export interface SeaRouteProps extends Omit<DrawingProps, 'id'> {
 
 /**
  * The route sailed, drawn in once from the origin to the ship, and the fog
- * tail past it from the last stop the ship sailed to, along the Grand Line
- * to the fog's end. `still` draws it whole at once: a stretch of it on a
- * place's page has no origin to start from.
+ * tail past it from the last stop the ship sailed to, along the world's
+ * tail line to the fog's end. `still` draws it whole at once: a stretch of
+ * it on a place's page has no origin to start from.
  */
 export function SeaRoute({
+  box,
   from,
   legs,
   orientation,
   still = false,
   tail,
+  tailLine,
 }: SeaRouteProps): ReactElement {
   const delays = startsOf(legs).map(
     (share) => `${String(Math.round(share * DRAW_MS))}ms`,
   )
-  const paths = pathsOf(legs, orientation)
+  const paths = pathsOf(legs, orientation, box)
 
   return (
     <g aria-hidden="true">
       {tail.length === 0 ? null : (
         <path
-          d={lineOfPoints(tailLine(from), orientation)}
+          d={lineOfPoints(tailLine(from), orientation, box)}
           vectorEffect="non-scaling-stroke"
           {...stylex.props(styles.leg, styles.tail)}
         />
@@ -252,6 +316,8 @@ export interface IsleMark {
 }
 
 export interface IslesProps {
+  /** The world's box. */
+  box: Box
   isles: IsleMark[]
   orientation: Orientation
 }
@@ -261,11 +327,11 @@ export interface IslesProps {
  * hue, at its point: drawn in the chart's units, so they grow as it zooms.
  * Drawn after the route, so the route runs into each island, not over it.
  */
-export function Isles({ isles, orientation }: IslesProps): ReactElement {
+export function Isles({ box, isles, orientation }: IslesProps): ReactElement {
   return (
     <g aria-hidden="true">
       {isles.map((isle) => {
-        const drawn = project(isle.at, orientation)
+        const drawn = project(isle.at, orientation, box)
         return (
           <path
             key={isle.id}

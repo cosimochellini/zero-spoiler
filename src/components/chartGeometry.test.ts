@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest'
 
+import {
+  FOG_END,
+  ORIGIN,
+  REVERSE_MOUNTAIN,
+} from '~/components/maps/one-piece/regions'
+import { legsOf, tailLine, tailOf } from '~/components/maps/one-piece/route'
 import { regionsFor } from '~/lib/view/chart'
 
 import {
@@ -8,26 +14,16 @@ import {
   CHART_HEIGHT,
   CHART_WIDTH,
   cropAround,
-  FOG_END,
   nextOf,
-  ORIGIN,
   placeIn,
   placeOf,
   project,
   projectRect,
   pullIn,
   pullOf,
-  REVERSE_MOUNTAIN,
   sideOf,
 } from './chartGeometry'
-import {
-  legsOf,
-  pathsOf,
-  type RouteStop,
-  startsOf,
-  tailLine,
-  tailOf,
-} from './chartRoute'
+import { pathsOf, type RouteStop, startsOf } from './chartRoute'
 
 const a = { x: 1300, y: 100 }
 const b = { x: 1200, y: 400 }

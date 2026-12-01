@@ -6,7 +6,7 @@ import {
 } from 'react'
 
 import type { Point, Rect } from '~/components/chartGeometry'
-import { panView, zoomView } from '~/components/chartView'
+import type { ChartViews } from '~/components/chartView'
 
 /**
  * The chart frame's hands (`useChartZoom`): a drag pans, two fingers pinch,
@@ -58,11 +58,13 @@ interface Gesture {
   move: (next: Rect) => void
   now: Point
   view: Rect
+  /** How the window moves in the world's box. */
+  views: ChartViews
 }
 
 /** Two fingers: the gap between them sets the zoom, about their middle. */
 function pinch(
-  { element, last, move, now, view }: Gesture,
+  { element, last, move, now, view, views }: Gesture,
   other: Point,
 ): void {
   const before = Math.hypot(last.x - other.x, last.y - other.y)
@@ -71,11 +73,11 @@ function pinch(
   }
   const after = Math.hypot(now.x - other.x, now.y - other.y)
   const middle = { x: (now.x + other.x) * HALF, y: (now.y + other.y) * HALF }
-  move(zoomView(view, after / before, toChart(element, view, middle)))
+  move(views.zoomView(view, after / before, toChart(element, view, middle)))
 }
 
 /** One pointer: the window follows it, as far as the chart goes. */
-function drag({ element, last, move, now, view }: Gesture): void {
+function drag({ element, last, move, now, view, views }: Gesture): void {
   const { width } = element.getBoundingClientRect()
   if (width === 0) {
     return
@@ -83,7 +85,10 @@ function drag({ element, last, move, now, view }: Gesture): void {
   const unit = view.width / width
 
   move(
-    panView(view, { x: (last.x - now.x) * unit, y: (last.y - now.y) * unit }),
+    views.panView(view, {
+      x: (last.x - now.x) * unit,
+      y: (last.y - now.y) * unit,
+    }),
   )
 }
 
@@ -125,11 +130,17 @@ function moved(
   return true
 }
 
+/** How a gesture moves the window, and how the window moves in its box. */
+export interface UseHandsOptions {
+  move: (next: Rect) => void
+  views: ChartViews
+}
+
 /** The frame's hands: a drag pans, two fingers pinch, a drag is no click. */
 export function useHands(
   element: HTMLDivElement | null,
   viewRef: RefObject<Rect>,
-  move: (next: Rect) => void,
+  { move, views }: UseHandsOptions,
 ): ChartHands {
   const pressesRef = useRef<Presses>({
     dragged: false,
@@ -179,6 +190,7 @@ export function useHands(
           element,
           move,
           view: viewRef.current,
+          views,
         })
       }
     },

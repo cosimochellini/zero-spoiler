@@ -1,20 +1,11 @@
-import type { Region } from '~/lib/view/chart'
-
 /**
- * The geometry of the sea chart, apart from any page: the world it is drawn
- * on, how a point turns when the chart stands upright on a phone, which seas
- * a reader has opened, and the legs of the route between the stops. The
- * places page draws the whole chart from it; a place's own page draws a
- * stretch of it the same way.
- *
- * The world as Oda draws it, in a 1600×800 box: the Red Line a continent
- * standing upright down the middle, where Mary Geoise is, and at both edges,
- * where Reverse Mountain is; the Grand Line a band across the middle with a
- * Calm Belt either side, Paradise to the right of the middle and the New
- * World to the left; North Blue and East Blue above it, West Blue and South
- * Blue below, East and South on Paradise's side (owner, #728). The route
- * runs from East Blue up to Reverse Mountain at the right edge, then right
- * to left. Every point in `~/data/series/one-piece/chart` is in this box.
+ * The geometry of a world map, apart from any page and any series: the box
+ * a map is drawn in, how a point turns when the map stands upright on a
+ * phone, and where things stand over it. The places page draws the whole
+ * map from it; a place's own page draws a stretch of it the same way. What
+ * is drawn in the box, its regions, landmarks and route, is the series' own
+ * (`MapWorld`, `~/components/mapWorld`); every function that reads the box
+ * takes the world's, and the default box when it is left out.
  */
 
 /** A point in the chart's box. */
@@ -29,14 +20,22 @@ export interface Rect extends Point {
   width: number
 }
 
+/** A map's box across: its width and height, in its own units. */
+export interface Box {
+  height: number
+  width: number
+}
+
 /**
- * Across on a wide screen; down on a phone, where the route runs downward
- * and the Red Line lies across the page.
+ * Across on a wide screen; down on a phone, the map turned a quarter so its
+ * right edge is the top.
  */
 export type Orientation = 'across' | 'down'
 
+/** The default box: twice as wide as it is tall. */
 export const CHART_WIDTH = 1600
 export const CHART_HEIGHT = 800
+export const DEFAULT_BOX: Box = { width: CHART_WIDTH, height: CHART_HEIGHT }
 
 /**
  * How much longer the chart is upright than across. A phone scrolls, so the
@@ -45,97 +44,40 @@ export const CHART_HEIGHT = 800
 const STRETCH = 1.5
 
 /** The chart's box in this orientation: its width and height. */
-export function boxOf(orientation: Orientation): Point {
+export function boxOf(orientation: Orientation, box: Box = DEFAULT_BOX): Point {
   return orientation === 'across' ?
-      { x: CHART_WIDTH, y: CHART_HEIGHT }
-    : { x: CHART_HEIGHT, y: CHART_WIDTH * STRETCH }
+      { x: box.width, y: box.height }
+    : { x: box.height, y: box.width * STRETCH }
 }
 
 /**
  * A point of the chart as it is drawn in this orientation. Upright, the
- * right edge, where the route enters the Grand Line, is the top.
+ * right edge is the top.
  */
-export function project(point: Point, orientation: Orientation): Point {
+export function project(
+  point: Point,
+  orientation: Orientation,
+  box: Box = DEFAULT_BOX,
+): Point {
   return orientation === 'across' ?
       { x: point.x, y: point.y }
-    : { x: point.y, y: (CHART_WIDTH - point.x) * STRETCH }
+    : { x: point.y, y: (box.width - point.x) * STRETCH }
 }
 
 /** A rectangle of the chart as it is drawn in this orientation. */
-export function projectRect(rect: Rect, orientation: Orientation): Rect {
+export function projectRect(
+  rect: Rect,
+  orientation: Orientation,
+  box: Box = DEFAULT_BOX,
+): Rect {
   return orientation === 'across' ? rect : (
       {
         x: rect.y,
-        y: (CHART_WIDTH - rect.x - rect.width) * STRETCH,
+        y: (box.width - rect.x - rect.width) * STRETCH,
         width: rect.height,
         height: rect.width * STRETCH,
       }
     )
-}
-
-/**
- * Where the route starts, before the first stop: in East Blue, by the first
- * two stops. With no bookmark it is all the chart shows, a ring with no name.
- */
-export const ORIGIN: Point = { x: 860, y: 130 }
-
-/**
- * Reverse Mountain, where the Red Line's right edge meets the Grand Line:
- * the route climbs it from East Blue into the Grand Line.
- */
-export const REVERSE_MOUNTAIN: Point = { x: 1588, y: 400 }
-
-/**
- * Where the fog tail ends: the far end of the New World, at the left edge,
- * whatever the reader has reached. It is the same point for everyone, so the
- * tail says nothing about where the stops under fog lie.
- */
-export const FOG_END: Point = { x: 44, y: 400 }
-
-/** Half of something: the middle of a length. */
-const HALF = 0.5
-
-/** How wide the Red Line stands at either edge, and down the middle. */
-const EDGE = 24
-const MIDDLE_WIDTH = 40
-export const RED_LINE_X = (CHART_WIDTH - MIDDLE_WIDTH) * HALF
-const PARADISE_X = RED_LINE_X + MIDDLE_WIDTH
-const HALF_WIDTH = RED_LINE_X - EDGE
-export const BELT_TOP = 250
-export const BAND_TOP = 290
-const BAND_BOTTOM = 510
-export const BELT_BOTTOM = 550
-const BELT = BAND_TOP - BELT_TOP
-const BAND = BAND_BOTTOM - BAND_TOP
-const BLUE_BOTTOM = CHART_HEIGHT - BELT_BOTTOM
-
-/** The rectangles each region is made of, across. */
-export const REGIONS: Record<Region, Rect[]> = {
-  'north-blue': [{ x: EDGE, y: 0, width: HALF_WIDTH, height: BELT_TOP }],
-  'east-blue': [{ x: PARADISE_X, y: 0, width: HALF_WIDTH, height: BELT_TOP }],
-  'west-blue': [
-    { x: EDGE, y: BELT_BOTTOM, width: HALF_WIDTH, height: BLUE_BOTTOM },
-  ],
-  'south-blue': [
-    { x: PARADISE_X, y: BELT_BOTTOM, width: HALF_WIDTH, height: BLUE_BOTTOM },
-  ],
-  'grand-line': [
-    { x: PARADISE_X, y: BAND_TOP, width: HALF_WIDTH, height: BAND },
-  ],
-  'new-world': [{ x: EDGE, y: BAND_TOP, width: HALF_WIDTH, height: BAND }],
-  'calm-belt': [
-    { x: PARADISE_X, y: BELT_TOP, width: HALF_WIDTH, height: BELT },
-    { x: PARADISE_X, y: BAND_BOTTOM, width: HALF_WIDTH, height: BELT },
-  ],
-  'new-world-calm-belt': [
-    { x: EDGE, y: BELT_TOP, width: HALF_WIDTH, height: BELT },
-    { x: EDGE, y: BAND_BOTTOM, width: HALF_WIDTH, height: BELT },
-  ],
-  'red-line': [
-    { x: 0, y: 0, width: EDGE, height: CHART_HEIGHT },
-    { x: RED_LINE_X, y: 0, width: MIDDLE_WIDTH, height: CHART_HEIGHT },
-    { x: CHART_WIDTH - EDGE, y: 0, width: EDGE, height: CHART_HEIGHT },
-  ],
 }
 
 /**
@@ -146,31 +88,6 @@ export interface RegionLabel {
   at: Point
   /** A band, named along its length when it stands upright. */
   upright?: true
-}
-
-/**
- * One name per region, clear of the route and the ships: in the open sea of
- * each Blue, and along a Calm Belt for the Grand Line's halves and the Calm
- * Belt itself, where the sagas' names leave room (`sagaNamesOf`).
- */
-export const LABELS: Partial<Record<Region, RegionLabel>> = {
-  'east-blue': { at: { x: 1480, y: 36 } },
-  'north-blue': { at: { x: 400, y: 125 } },
-  'west-blue': { at: { x: 400, y: 675 } },
-  'south-blue': { at: { x: 1200, y: 675 } },
-  'grand-line': {
-    at: { x: 1200, y: (BELT_TOP + BAND_TOP) * HALF },
-    upright: true,
-  },
-  'new-world': {
-    at: { x: 400, y: (BELT_TOP + BAND_TOP) * HALF },
-    upright: true,
-  },
-  'calm-belt': {
-    at: { x: 1200, y: (BAND_BOTTOM + BELT_BOTTOM) * HALF },
-    upright: true,
-  },
-  'red-line': { at: { x: 800, y: 700 }, upright: true },
 }
 
 /** Which side of a point something is set on. */
@@ -185,9 +102,13 @@ const MIDDLE = 0.5
  * a point in the upper half and above one in the lower. Upright, it runs
  * down the page, so a label goes beside the point, towards the wider side.
  */
-export function sideOf(point: Point, orientation: Orientation): Side {
-  const drawn = project(point, orientation)
-  const box = boxOf(orientation)
+export function sideOf(
+  point: Point,
+  orientation: Orientation,
+  world: Box = DEFAULT_BOX,
+): Side {
+  const drawn = project(point, orientation, world)
+  const box = boxOf(orientation, world)
 
   if (orientation === 'down') {
     return drawn.x < box.x * MIDDLE ? 'right' : 'left'
@@ -232,8 +153,11 @@ export function placeIn(
   orientation: Orientation,
   view: Rect,
 ): Placement {
-  const drawn = project(point, orientation)
+  return placeAt(project(point, orientation), view)
+}
 
+/** As `placeIn`, the point already drawn in the world's box. */
+export function placeAt(drawn: Point, view: Rect): Placement {
   return {
     left: percent(drawn.x - view.x, view.width),
     top: percent(drawn.y - view.y, view.height),
@@ -241,9 +165,13 @@ export function placeIn(
 }
 
 /** Where a point is drawn, as CSS `left` and `top` over the drawing. */
-export function placeOf(point: Point, orientation: Orientation): Placement {
-  const drawn = project(point, orientation)
-  const box = boxOf(orientation)
+export function placeOf(
+  point: Point,
+  orientation: Orientation,
+  world: Box = DEFAULT_BOX,
+): Placement {
+  const drawn = project(point, orientation, world)
+  const box = boxOf(orientation, world)
 
   return { left: percent(drawn.x, box.x), top: percent(drawn.y, box.y) }
 }
@@ -252,8 +180,11 @@ export function placeOf(point: Point, orientation: Orientation): Placement {
 const GAP = '1rem'
 
 /** The whole chart in this orientation, as drawn: the window unzoomed. */
-export function wholeOf(orientation: Orientation): Rect {
-  const box = boxOf(orientation)
+export function wholeOf(
+  orientation: Orientation,
+  world: Box = DEFAULT_BOX,
+): Rect {
+  const box = boxOf(orientation, world)
 
   return { x: 0, y: 0, width: box.x, height: box.y }
 }
@@ -262,7 +193,7 @@ export function wholeOf(orientation: Orientation): Rect {
  * The CSS `transform` for words set beside a point: on the given side, or
  * centred on it with none. Above, below or centred, they are pulled left in
  * proportion to how far right the point is on the chart, so words at the
- * edge never run off it.
+ * edge never run off it. In the default box; `pullIn` takes a world's.
  */
 export function pullOf(
   point: Point,
@@ -274,6 +205,8 @@ export function pullOf(
 
 /** The orientation drawn, and the window the pull is in proportion to. */
 export interface PullInOptions {
+  /** The world's box; the default box when left out. */
+  box?: Box
   orientation: Orientation
   view: Rect
 }
@@ -282,9 +215,9 @@ export interface PullInOptions {
 export function pullIn(
   point: Point,
   side: null | Side,
-  { orientation, view }: PullInOptions,
+  { box = DEFAULT_BOX, orientation, view }: PullInOptions,
 ): string {
-  const drawn = project(point, orientation)
+  const drawn = project(point, orientation, box)
   const share = Math.min(Math.max(drawn.x - view.x, 0), view.width)
   const pull = `-${percent(share, view.width)}`
   const at: Record<'none' | Side, string> = {
@@ -335,7 +268,7 @@ const CROP_MARGINS = 120
  * a margin of sea, at least `CROP` and in its proportions, and kept inside
  * the chart. A place's own page draws this stretch of the route.
  */
-export function cropAround(points: Point[]): Rect {
+export function cropAround(points: Point[], box: Box = DEFAULT_BOX): Rect {
   const xs = points.map(({ x }) => x)
   const ys = points.map(({ y }) => y)
   const left = Math.min(...xs)
@@ -346,15 +279,15 @@ export function cropAround(points: Point[]): Rect {
   const tall = Math.max(bottom - top + CROP_MARGINS, CROP.y)
   const width = Math.min(
     Math.max(right - left + CROP_MARGINS, CROP.x, tall * ratio),
-    CHART_WIDTH,
+    box.width,
   )
-  const height = Math.min(width / ratio, CHART_HEIGHT)
+  const height = Math.min(width / ratio, box.height)
   const inside = (centre: number, size: number, room: number): number =>
     Math.min(Math.max(centre - size * MIDDLE, 0), room - size)
 
   return {
-    x: inside((left + right) * MIDDLE, width, CHART_WIDTH),
-    y: inside((top + bottom) * MIDDLE, height, CHART_HEIGHT),
+    x: inside((left + right) * MIDDLE, width, box.width),
+    y: inside((top + bottom) * MIDDLE, height, box.height),
     width,
     height,
   }

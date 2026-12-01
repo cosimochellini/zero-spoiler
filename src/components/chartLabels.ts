@@ -81,7 +81,15 @@ export function labelBoxOf(
   orientation: Orientation,
   scale: number,
 ): LabelBox {
-  const drawn = project(spot.at, orientation)
+  return labelBoxAt(spot, project(spot.at, orientation), scale)
+}
+
+/** As `labelBoxOf`, its point already drawn in the world's box. */
+export function labelBoxAt(
+  spot: NameSpot,
+  drawn: Point,
+  scale: number,
+): LabelBox {
   const box = offsetOf(spot)
 
   return { ...box, x: drawn.x * scale + box.x, y: drawn.y * scale + box.y }
@@ -116,7 +124,9 @@ function overlapAt(a: Obstacle, b: Obstacle, scale: number): boolean {
  *
  * Every box is its drawn point times the scale plus a fixed offset, so the
  * points and offsets are worked out once and each scale is arithmetic only
- * (#779).
+ * (#779). Only the gaps between drawn points count, and a world's box moves
+ * every drawn point by the same amount, so the default box serves any
+ * world.
  */
 export function scalesOf(
   spots: NameSpot[],

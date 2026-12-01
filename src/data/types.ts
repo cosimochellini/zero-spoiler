@@ -424,6 +424,11 @@ export interface SeriesArchive<V extends Vocabulary = Vocabulary> {
   chapterAtEpisode: (episode: number) => number
   characters: Entity[]
   chart: Entity[]
+  /**
+   * Where a place sits on the series' world map, and its outline: sent with
+   * a stop only once the reader has reached it. `null` for a record with
+   * none, and for every record of a series without a map.
+   */
   chartPointOf: (id: string) => ChartPoint | null
   /** The documented source review of the series, if it has had one. */
   credits?: CreditSample
@@ -454,6 +459,14 @@ export interface SeriesArchive<V extends Vocabulary = Vocabulary> {
     field: F,
   ) => Opened<Fields[F]>[]
   redrawn: (owner: Entity) => { gate: Gated; value: Stroke[] }[]
+  /**
+   * The regions of the series' world map that places filed under these
+   * words (a place dossier's `region`) open: the same rule the map draws
+   * by (`regionsFor` on its world, `~/components/maps`), so a region's name
+   * reaches a page no earlier than the map draws it (#993). Opens nothing
+   * for a series without a map.
+   */
+  regionsFor: (words: Iterable<string>) => Set<string>
   /**
    * A character's role as the reader has reached it, the first step of a
    * dated one before they have; `undefined` with no dossier.

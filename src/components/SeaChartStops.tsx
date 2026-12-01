@@ -3,7 +3,7 @@ import { Link } from '@tanstack/react-router'
 import { type KeyboardEvent, type ReactElement, useRef, useState } from 'react'
 
 import {
-  FOG_END,
+  type Box,
   nextOf,
   type Orientation,
   placeOf,
@@ -179,7 +179,7 @@ function stopPoint(model: ChartModel, index: number): Point {
   const port = model.open[index]
 
   return port === undefined ?
-      (model.tail[index - model.open.length] ?? FOG_END)
+      (model.tail[index - model.open.length] ?? model.world.fogEnd)
     : pointOf(port)
 }
 
@@ -202,6 +202,7 @@ function OpenStops({
 }: OpenStopsProps): ReactElement {
   const { series, locale } = useSeriesParams()
   const { here, lit, open } = model
+  const { box } = model.world
 
   return (
     <>
@@ -209,7 +210,9 @@ function OpenStops({
         return (
           <li
             key={port.id}
-            {...stylex.props(stopAt(pointOf(port), orientation, port === here))}
+            {...stylex.props(
+              stopAt(pointOf(port), { box, orientation }, port === here),
+            )}
           >
             <Link
               aria-current={port === here ? 'location' : undefined}
@@ -223,7 +226,7 @@ function OpenStops({
                 dim={lit !== null && !lit.has(port.id)}
                 here={port === here}
                 seen={port.chart?.seen === true}
-                tint={sagaTintOf(port.saga)}
+                tint={sagaTintOf(port.saga, model.world.sagaTints)}
               />
             </Link>
           </li>
@@ -268,7 +271,10 @@ function FogStops({
           <li
             key={entry.handle}
             {...stylex.props(
-              stopAt(model.tail[offset] ?? FOG_END, orientation),
+              stopAt(model.tail[offset] ?? model.world.fogEnd, {
+                box: model.world.box,
+                orientation,
+              }),
             )}
           >
             <button
@@ -290,6 +296,12 @@ function FogStops({
   )
 }
 
+/** The world's box, and the orientation it is drawn in. */
+interface StopFrame {
+  box: Box
+  orientation: Orientation
+}
+
 /**
  * A stop's place on the chart, centred on its point, and its place in the
  * pile where targets overlap: the reader's own stop on top, then the other
@@ -297,10 +309,10 @@ function FogStops({
  */
 function stopAt(
   point: Point,
-  orientation: Orientation,
+  { box, orientation }: StopFrame,
   here?: boolean,
 ): stylex.StyleXStyles {
-  const { left, top } = placeOf(point, orientation)
+  const { left, top } = placeOf(point, orientation, box)
   const lift = here === undefined ? null : PILE[String(here)]
   return [styles.stop, styles.at(left, top), lift]
 }

@@ -1,6 +1,6 @@
 import type { ReaderArchive } from '~/data/features'
 import type { Entity, LocalizedText, PlaceDossier } from '~/data/types'
-import { type ChartPoint, regionsFor } from '~/lib/view/chart'
+import type { ChartPoint } from '~/lib/view/chart'
 import type { PlacesView, SagaPick, StopView } from '~/lib/view/places'
 import type {
   PortDossier,
@@ -26,7 +26,7 @@ import type { Reader } from './reader.server'
 export function placesPage(r: Reader): PlacesView {
   const { covered, open, total } = r.split(r.archive.places, stopOf)
   const words = wordsOf(open, r)
-  const seas = seasOf(regionsFor(open.map(({ sea }) => sea)), r)
+  const seas = seasOf(r.archive.regionsFor(open.map(({ sea }) => sea)), r)
 
   return {
     // The ships sail the world map; a series without one has none to draw.
