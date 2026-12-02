@@ -1079,14 +1079,14 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 31,
     chapter: 206,
-    title: 'The queen’s gratitude',
+    title: 'The golden hand',
   },
   {
     id: 'qyburn',
     medium: 'show',
     episode: 40,
     chapter: 233,
-    title: 'Pycelle’s laboratory',
+    title: 'Less orthodox means',
   },
   {
     id: 'steelshanks-walton',

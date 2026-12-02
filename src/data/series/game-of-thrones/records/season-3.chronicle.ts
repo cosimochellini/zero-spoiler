@@ -901,18 +901,18 @@ export const season3Chronicles = {
     // Qyburn and the venom (#852), as Gregor’s story and Qyburn’s step do.
     onScreen(
       [31, 206],
-      { it: 'La gratitudine della regina', en: 'The queen’s gratitude' },
+      { it: 'La mano d’oro', en: 'The golden hand' },
       {
-        it: 'Nelle stanze di [[cersei-lannister|Cersei]], Qyburn applica a [[jaime-lannister|Jaime]] la mano d’oro che la regina ha fatto fare per il fratello. Jaime la trova inutile. Qyburn chiede a Cersei come stia, e lei risponde che i sintomi sono passati. Cersei è grata a Qyburn, e Qyburn comincia a rendersi utile alla regina anche in altre faccende.',
-        en: 'In [[cersei-lannister|Cersei]]’s rooms, Qyburn fits [[jaime-lannister|Jaime]] with the golden hand the queen has had made for her brother. Jaime finds it useless. Qyburn asks Cersei about her symptoms, and she answers that they are gone. Cersei is grateful to Qyburn, and Qyburn begins to make himself useful to the queen in other matters too.',
+        it: 'Nelle stanze di [[cersei-lannister|Cersei]], Qyburn, che a Harrenhal aveva curato il moncherino di [[jaime-lannister|Jaime]], gli applica la mano d’oro che la regina ha fatto fare per il fratello. Jaime la trova inutile. Qyburn chiede a Cersei come stia, e lei risponde che i sintomi sono passati.',
+        en: 'In [[cersei-lannister|Cersei]]’s rooms, Qyburn, who tended [[jaime-lannister|Jaime]]’s stump at Harrenhal, fits him with the golden hand the queen has had made for her brother. Jaime finds it useless. Qyburn asks Cersei about her symptoms, and she answers that they are gone.',
       },
     ),
     onScreen(
       [40, 233],
-      { it: 'Il laboratorio di Pycelle', en: 'Pycelle’s laboratory' },
+      { it: 'Metodi poco ortodossi', en: 'Less orthodox means' },
       {
-        it: '[[gregor-clegane|Gregor Clegane]] è gravemente ferito dopo il duello con [[oberyn-martell|Oberyn Martell]]. Qyburn e il Gran Maestro [[pycelle|Pycelle]] concordano che la lancia di Oberyn era intinta nel veleno di manticora. Pycelle dice a [[cersei-lannister|Cersei]] che per Gregor probabilmente non c’è speranza, ma Qyburn sostiene di poter salvare Gregor con metodi meno ortodossi, anche se a Harrenhal Gregor per poco non uccise Qyburn. Pycelle ricorda alla regina che Qyburn non è un maestro e che è stato cacciato dalla Cittadella per esperimenti contro natura. Cersei congeda Pycelle e affida a Qyburn il laboratorio di Pycelle. Qyburn avverte la regina che il trattamento potrebbe cambiare Gregor; quando è sicura che il trattamento non indebolirà Gregor, Cersei dice a Qyburn di procedere.',
-        en: '[[gregor-clegane|Gregor Clegane]] lies badly wounded after his fight with [[oberyn-martell|Oberyn Martell]]. Qyburn and Grand Maester [[pycelle|Pycelle]] agree that Oberyn’s spear was coated in manticore venom. Pycelle tells [[cersei-lannister|Cersei]] that Gregor probably cannot be saved, but Qyburn says that he may be able to save Gregor by less orthodox means, even though Gregor once nearly killed Qyburn at Harrenhal. Pycelle reminds the queen that Qyburn is no maester and was expelled from the Citadel for unnatural experiments. Cersei dismisses Pycelle and gives Pycelle’s laboratory to Qyburn. Qyburn warns the queen that the process may change Gregor; once she is sure that it will not weaken him, Cersei tells Qyburn to go ahead.',
+        it: '[[gregor-clegane|Gregor Clegane]] è gravemente ferito dopo il duello con [[oberyn-martell|Oberyn Martell]]. Qyburn e il Gran Maestro [[pycelle|Pycelle]] concordano che la lancia di Oberyn era intinta nel veleno di manticora. Pycelle dice a [[cersei-lannister|Cersei]] che per Gregor probabilmente non c’è speranza, ma Qyburn sostiene di poter salvare Gregor con metodi meno ortodossi. Pycelle ricorda alla regina che Qyburn non è un maestro e che è stato cacciato dalla Cittadella per esperimenti contro natura. Cersei congeda Pycelle e ordina a Qyburn di fare ciò che serve. Qyburn avverte la regina che il trattamento potrebbe cambiare Gregor; quando è sicura che il trattamento non indebolirà Gregor, Cersei dice a Qyburn di procedere.',
+        en: '[[gregor-clegane|Gregor Clegane]] lies badly wounded after his fight with [[oberyn-martell|Oberyn Martell]]. Qyburn and Grand Maester [[pycelle|Pycelle]] agree that Oberyn’s spear was coated in manticore venom. Pycelle tells [[cersei-lannister|Cersei]] that Gregor probably cannot be saved, but Qyburn says that he may be able to save Gregor by less orthodox means. Pycelle reminds the queen that Qyburn is no maester and was expelled from the Citadel for unnatural experiments. Cersei dismisses Pycelle and orders Qyburn to do what is necessary. Qyburn warns the queen that the process may change Gregor; once she is sure that it will not weaken him, Cersei tells Qyburn to go ahead.',
       },
     ),
   ],
