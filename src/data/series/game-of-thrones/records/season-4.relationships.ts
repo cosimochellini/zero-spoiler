@@ -98,6 +98,206 @@ const essos = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Wall and beyond (#1768). Karl Tanner is the show's alone: he holds
+ * Craster's Keep in "Oathkeeper" (34) and dies there in "First of His
+ * Name" (35). Coldhands and Cotter Pyke are the books': Bran IV (200) and
+ * Samwell V (222). The three-eyed crow opens in "The Children" (40) in both
+ * media; his book gate is past the stage (A Dance with Dragons, #852), so
+ * he has no book card here. Mag the Mighty, filed in `season-3.ts`, has
+ * his cards in `season-3.relationships.ts`.
+ */
+const wall = {
+  // Karl Tanner, the show
+  kaJeor34: {
+    character: 'jeor-mormont',
+    type: { en: 'Late Lord Commander', it: 'Defunto Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, killed in the mutiny at Craster’s Keep. Karl drinks wine from Jeor’s skull.',
+      it: 'Il Lord Comandante, ucciso nell’ammutinamento alla Fortezza di Craster. Karl beve vino dal teschio di Jeor.',
+    },
+  },
+  kaRast34: {
+    character: 'rast',
+    type: { en: 'Fellow mutineer', it: 'Altro ammutinato' },
+    summary: {
+      en: 'A mutineer under him, whom Karl orders to leave Craster’s last son in the woods and to feed the caged direwolf.',
+      it: 'Un ammutinato ai suoi ordini, a cui Karl ordina di lasciare nel bosco l’ultimo figlio di Craster e di dare da mangiare al meta-lupo in gabbia.',
+    },
+  },
+  kaBran34: {
+    character: 'bran-stark',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'A crippled boy his men take prisoner near the keep. To save his companions, Bran tells Karl he is Jon Snow’s brother.',
+      it: 'Un ragazzo storpio che i suoi uomini catturano vicino alla fortezza. Per salvare i compagni, Bran rivela a Karl di essere il fratello di Jon Snow.',
+    },
+  },
+  kaJojen34: {
+    character: 'jojen-reed',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The boy taken with Bran, whom Karl threatens to kill. Jojen falls into a fit.',
+      it: 'Il ragazzo catturato con Bran, che Karl minaccia di uccidere. Jojen ha una crisi.',
+    },
+  },
+  kaMeera34: {
+    character: 'meera-reed',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The girl taken with Bran. Karl threatens her, then lets her tend her brother.',
+      it: 'La ragazza catturata con Bran. Karl la minaccia, poi la lascia occuparsi del fratello.',
+    },
+  },
+  kaJon35: {
+    character: 'jon-snow',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'The bastard who leads men of the Watch against the mutineers. Karl has the better of Jon until one of Craster’s wives stabs Karl from behind, and Jon kills him with Longclaw.',
+      it: 'Il bastardo che guida i Guardiani della notte contro gli ammutinati. Karl ha la meglio su Jon finché una delle mogli di Craster pugnala Karl alle spalle, e Jon lo uccide con Lungo Artiglio.',
+    },
+  },
+  kaJojen35: {
+    character: 'jojen-reed',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The boy who tells Karl he will be dead before the night is out.',
+      it: 'Il ragazzo che predice a Karl la morte prima della fine della notte.',
+    },
+  },
+  kaMeera35: {
+    character: 'meera-reed',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The girl he tries to rape before the attack.',
+      it: 'La ragazza che tenta di violentare prima dell’attacco.',
+    },
+  },
+  kaRast35: {
+    character: 'rast',
+    type: { en: 'Fellow mutineer', it: 'Altro ammutinato' },
+    summary: {
+      en: 'The mutineer who warns him of the attack. Rast flees, and Jon’s direwolf kills him.',
+      it: 'L’ammutinato che lo avverte dell’attacco. Rast fugge, e il meta-lupo di Jon lo uccide.',
+    },
+  },
+  // Coldhands, the books
+  chSam200: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother he saves', it: 'Confratello che salva' },
+    summary: {
+      en: 'The brother he saves from the dead with his ravens and brings on his elk to the Black Gate. Sam calls him Coldhands for his icy hands.',
+      it: 'Il confratello che salva dai morti con i suoi corvi e porta sul suo alce fino alla Porta Nera. Sam lo chiama Manifredde per le mani gelide.',
+    },
+  },
+  chGilly200: {
+    character: 'gilly',
+    type: { en: 'Woman he saves', it: 'Donna che salva' },
+    summary: {
+      en: 'The woman he saves with Sam and brings to the Black Gate with her son.',
+      it: 'La donna che salva insieme a Sam e porta alla Porta Nera con il figlio.',
+    },
+  },
+  chBran200: {
+    character: 'bran-stark',
+    type: { en: 'Boy he seeks', it: 'Ragazzo che cerca' },
+    summary: {
+      en: 'The boy he is looking for, as Jojen tells Sam at the Nightfort.',
+      it: 'Il ragazzo che sta cercando, come Jojen dice a Sam al Forte della Notte.',
+    },
+  },
+  // Cotter Pyke, the books
+  cpSam222: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward who wins him over', it: 'Attendente che lo convince' },
+    summary: {
+      en: 'The steward who comes to see him during the choosing. Playing Cotter against his rival, Sam talks him into backing Jon.',
+      it: 'L’attendente che va da lui durante la scelta. Mettendo Cotter contro il suo rivale, Sam lo convince a sostenere Jon.',
+    },
+  },
+  cpJon222: {
+    character: 'jon-snow',
+    type: { en: 'Candidate he backs', it: 'Candidato che sostiene' },
+    summary: {
+      en: 'The young brother Sam puts forward. Rather than see his rival win, Cotter agrees to back Jon.',
+      it: 'Il giovane confratello proposto da Sam. Piuttosto che veder vincere il rivale, Cotter accetta di sostenere Jon.',
+    },
+  },
+  cpJanos222: {
+    character: 'janos-slynt',
+    type: { en: 'Rival candidate', it: 'Candidato rivale' },
+    summary: {
+      en: 'A candidate who has been gaining votes. Cotter agrees that Janos would be a bad choice.',
+      it: 'Un candidato che sta guadagnando voti. Cotter concorda che Janos sarebbe una pessima scelta.',
+    },
+  },
+  cpStannis222: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, angry that the Watch is taking so long to choose its Lord Commander.',
+      it: 'Il re a Castello Nero, irritato perché i Guardiani della notte impiegano tanto a scegliere il Lord Comandante.',
+    },
+  },
+  cpJon223: {
+    character: 'jon-snow',
+    type: { en: 'Candidate he backs', it: 'Candidato che sostiene' },
+    summary: {
+      en: 'The young brother he backs at the choosing. Jon is chosen Lord Commander.',
+      it: 'Il giovane confratello che sostiene alla scelta. Jon viene scelto come Lord Comandante.',
+    },
+  },
+  cpJanos223: {
+    character: 'janos-slynt',
+    type: { en: 'Rival candidate', it: 'Candidato rivale' },
+    summary: {
+      en: 'The rival candidate Cotter agreed would be a bad choice. Jon, whom Cotter backed, is chosen over Janos.',
+      it: 'Il candidato rivale che Cotter giudicava una pessima scelta. Jon, sostenuto da Cotter, viene scelto al posto di Janos.',
+    },
+  },
+  cpStannis223: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who was angry at how long the Watch took to choose. The Watch has now chosen Jon.',
+      it: 'Il re a Castello Nero, irritato per quanto i Guardiani della notte hanno impiegato a scegliere. Ora la scelta è caduta su Jon.',
+    },
+  },
+  // The three-eyed crow, the show
+  tcBran40: {
+    character: 'bran-stark',
+    type: { en: 'Boy he has watched', it: 'Ragazzo che ha osservato' },
+    summary: {
+      en: 'The boy he has watched all his life. He tells Bran that the boy will never walk again, but will fly.',
+      it: 'Il ragazzo che ha osservato per tutta la vita. Dice a Bran che non camminerà mai più, ma che volerà.',
+    },
+  },
+  tcJojen40: {
+    character: 'jojen-reed',
+    type: { en: 'Bran’s companion', it: 'Compagno di Bran' },
+    summary: {
+      en: 'Bran’s companion, who died at the heart tree. He says Jojen knew he would die helping Bran reach the cave, and came anyway.',
+      it: 'Il compagno di Bran, morto presso l’albero del cuore. Dice che Jojen sapeva che sarebbe morto aiutando Bran a raggiungere la grotta, e che è venuto lo stesso.',
+    },
+  },
+  tcMeera40: {
+    character: 'meera-reed',
+    type: { en: 'Bran’s companion', it: 'Compagna di Bran' },
+    summary: {
+      en: 'Jojen’s sister, who reaches the cave with Bran and grieves for her brother.',
+      it: 'La sorella di Jojen, che raggiunge la grotta con Bran e piange il fratello.',
+    },
+  },
+  tcHodor40: {
+    character: 'hodor',
+    type: { en: 'Bran’s carrier', it: 'Chi porta Bran' },
+    summary: {
+      en: 'The man who carries Bran into the cave.',
+      it: 'L’uomo che porta Bran nella grotta.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season4Relationships = {
   // King's Landing (#1763). Books only: Tyrion IX (chapter 210), the trial.
   // The show has no Taena; episode 36, its trial, only orders the entry.
@@ -128,6 +328,71 @@ export const season4Relationships = {
       chapter: 201,
       source: 'chapter',
       value: [essos.ozDaenerys, essos.ozBelwas],
+    },
+  ],
+  // The Wall and beyond (#1768). Show only: "Oathkeeper" (34), his gate,
+  // and his death in "First of His Name" (35). Chapter 276, which these
+  // episodes adapt, only orders them.
+  'karl-tanner': [
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'episode',
+      value: [
+        wall.kaJeor34,
+        wall.kaRast34,
+        wall.kaBran34,
+        wall.kaJojen34,
+        wall.kaMeera34,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 276,
+      source: 'episode',
+      value: [
+        wall.kaJon35,
+        wall.kaJojen35,
+        wall.kaMeera35,
+        wall.kaRast35,
+        wall.kaJeor34,
+      ],
+    },
+  ],
+  // Books only: Bran IV (chapter 200), his gate. Episode 30 only orders it.
+  'coldhands': [
+    {
+      episode: 30,
+      chapter: 200,
+      source: 'chapter',
+      value: [wall.chSam200, wall.chGilly200, wall.chBran200],
+    },
+  ],
+  // Books only: Samwell V (chapter 222), his gate, and Jon XII (223), the
+  // choosing. Episode 40 only orders them.
+  'cotter-pyke': [
+    {
+      episode: 40,
+      chapter: 222,
+      source: 'chapter',
+      value: [wall.cpSam222, wall.cpJon222, wall.cpJanos222, wall.cpStannis222],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [wall.cpJon223, wall.cpSam222, wall.cpJanos223, wall.cpStannis223],
+    },
+  ],
+  // The show: "The Children" (40), his gate. His book gate, Bran III of A
+  // Dance with Dragons (chapter 306), is past the stage and only orders the
+  // entry (#852).
+  'three-eyed-crow': [
+    {
+      episode: 40,
+      chapter: 306,
+      source: 'episode',
+      value: [wall.tcBran40, wall.tcJojen40, wall.tcMeera40, wall.tcHodor40],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>
