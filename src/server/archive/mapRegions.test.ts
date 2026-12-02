@@ -147,7 +147,8 @@ describe('a world map whose regions the server sends', () => {
     ])
   })
 
-  it('sends a place’s map the regions its route opens, and no other', () => {
+  // Named as on the places page, from the series' own words (#1737).
+  it('sends a place’s map the regions its route opens, named, and no other', () => {
     const before = placePage(
       tower.id,
       readerFor(archive, { mode: 'episode', episode: lake.at - 1 }, 'en'),
@@ -159,8 +160,14 @@ describe('a world map whose regions the server sends', () => {
     const chartOf = (page: typeof before): null | PlaceChartView =>
       page !== undefined && 'detail' in page ? page.detail.chart : null
 
-    expect(chartOf(before)?.regions).toStrictEqual([SHAPES[0]])
+    expect(chartOf(before)?.regions).toStrictEqual([
+      { ...SHAPES[0], name: 'Yorbia' },
+    ])
     expect(JSON.stringify(before)).not.toContain('M500 300')
-    expect(chartOf(after)?.regions).toStrictEqual(SHAPES)
+    expect(JSON.stringify(before)).not.toContain('Dark Continent')
+    expect(chartOf(after)?.regions).toStrictEqual([
+      { ...SHAPES[0], name: 'Yorbia' },
+      { ...SHAPES[1], name: 'Dark Continent' },
+    ])
   })
 })
