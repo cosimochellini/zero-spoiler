@@ -944,16 +944,9 @@ const STORIES: Row[] = [
   {
     id: 'arya-stark',
     medium: 'books',
-    episode: 31,
-    chapter: 218,
-    title: 'The inn at the crossroads',
-  },
-  {
-    id: 'arya-stark',
-    medium: 'books',
     episode: 40,
     chapter: 218,
-    title: 'A cabin for Braavos',
+    title: 'The inn at the crossroads',
   },
   {
     id: 'sandor-clegane',
@@ -1007,16 +1000,9 @@ const STORIES: Row[] = [
   {
     id: 'sandor-clegane',
     medium: 'books',
-    episode: 31,
-    chapter: 218,
-    title: 'The Mountain’s men',
-  },
-  {
-    id: 'sandor-clegane',
-    medium: 'books',
     episode: 40,
     chapter: 218,
-    title: 'The fever',
+    title: 'The Mountain’s men',
   },
   {
     id: 'lommy',

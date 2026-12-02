@@ -3203,13 +3203,9 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ARYA_209,
       note: 'Books only: Arya XII (site 209), cached synopsis: the ransom to Lysa at the Eyrie, the wounded bowman from the Twins and the gift of mercy, the village in the foothills, the clans bolder and carrying steel, the turn back to the Blackfish at Riverrun, the belly for fighting since the Blackwater and his laugh. The Ice and Fire Wiki’s Sandor Clegane page has the weeks and the palisade. Episode 37, which adapts the dying man, orders it.',
     },
-    '31:chapter': {
-      source: ARYA_218,
-      note: 'Books only: Arya XIII (site 218), cached synopsis: the inn at the crossroads, Polliver, the Tickler and the pimply squire, the insults about fleeing King’s Landing, the wine gulped, the room cleared, the news, Gregor at Harrenhal wanting him back, the refusal and the Tickler’s knife, Sandor drunk, Arya killing the Tickler and the squire, Sandor seriously wounded, a ship to the Vale. That Sandor cuts Polliver down is the Ice and Fire Wiki’s Polliver and Sandor Clegane pages. Episode 31, which adapts the fight, orders it.',
-    },
     '40:chapter': {
       source: ARYA_218,
-      note: 'Books only: Arya XIII (site 218), cached synopsis: the stop to tend his wounds, the fall from the saddle the next day, the fevered sleep, Arya thinking of killing him, his urging her to give him mercy, her riding on. The Ice and Fire Wiki’s Sandor Clegane page has the infected wounds and the tree beside the Trident. Neither source is used to say he dies; his presumed-dead step is at 40 / 218. Episode 40, which adapts the parting, orders it.',
+      note: 'Books only: Arya XIII (site 218), cached synopsis: the inn at the crossroads, Polliver, the Tickler and the pimply squire, the insults about fleeing King’s Landing, the wine gulped, the room cleared, the news, Gregor at Harrenhal wanting him back, the refusal and the Tickler’s knife, Sandor drunk, Arya killing the Tickler and the squire, Sandor seriously wounded, a ship to the Vale. That Sandor cuts Polliver down is the Ice and Fire Wiki’s Polliver and Sandor Clegane pages. Episode 31, which adapts the fight, orders it; then the stop to tend his wounds, the fall from the saddle the next day, the fevered sleep, Arya thinking of killing him, his urging her to give him mercy, her riding on. The Ice and Fire Wiki’s Sandor Clegane page has the infected wounds and the tree beside the Trident. Neither source is used to say he dies; his presumed-dead step is at 40 / 218. Episode 40, which adapts the parting, orders it.',
     },
   },
   'janos-slynt': {
@@ -4932,13 +4928,9 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ARYA_209,
       note: 'Books only: Arya XII (site 209), cached synopsis: the wolf dreams, the flat of the axe at the Twins, the ransom to Lysa at the Eyrie, her mother’s body pulled from the river, the wounded bowman of House Piper given water and the gift of mercy, the village in the foothills, the clans grown bolder with steel, the turn back to ransom her to the Blackfish at Riverrun, his belly for fighting since the Blackwater, his laugh. Episode 37, which adapts the dying man, orders it.',
     },
-    '31:chapter': {
-      source: ARYA_218,
-      note: 'Books only: Arya XIII (site 218), cached synopsis: the inn at the crossroads, Polliver, the Tickler and a pimply squire, the squire’s insults, the wine gulped, the news of Tyrion’s marriage, Joffrey’s death and Tyrion’s imprisonment, Gregor at Harrenhal, the refusal and the knife, the cup, the Hound drunk, the squire stabbed in the belly, the Tickler stabbed over and over with his own questions, Needle recovered from Polliver, the squire finished at the Hound’s word. That the Hound kills Polliver is the Ice and Fire Wiki’s Polliver and Sandor Clegane pages. Episode 31, which adapts the fight at the inn, orders it.',
-    },
     '40:chapter': {
       source: ARYA_218,
-      note: 'Books only: Arya XIII (site 218), cached synopsis: the Hound seriously wounded, a ship to the Vale, the stop to tend him, the fall from the saddle, the fevered sleep, Arya thinking of killing him, his urging her to give him mercy, her leaving him, a ship bound for Braavos and none north, too little money, the coin from Jaqen, “valar morghulis”, a cabin and passage. The town and the captain stay unnamed (#1807). Neither the synopsis nor the story says he dies. Episode 40, which adapts the parting, orders it.',
+      note: 'Books only: Arya XIII (site 218), cached synopsis: the inn at the crossroads, Polliver, the Tickler and a pimply squire, the squire’s insults, the wine gulped, the news of Tyrion’s marriage, Joffrey’s death and Tyrion’s imprisonment, Gregor at Harrenhal, the refusal and the knife, the cup, the Hound drunk, the squire stabbed in the belly, the Tickler stabbed over and over with his own questions, Needle recovered from Polliver, the squire finished at the Hound’s word. That the Hound kills Polliver is the Ice and Fire Wiki’s Polliver and Sandor Clegane pages. Episode 31, which adapts the fight at the inn, orders it; then the Hound seriously wounded, a ship to the Vale, the stop to tend him, the fall from the saddle, the fevered sleep, Arya thinking of killing him, his urging her to give him mercy, her leaving him, a ship bound for Braavos and none north, too little money, the coin from Jaqen, “valar morghulis”, a cabin and passage. The town and the captain stay unnamed (#1807). Neither the synopsis nor the story says he dies. Episode 40, which adapts the parting, orders it.',
     },
   },
   'jory-cassel': {
