@@ -91,6 +91,8 @@ export const PLACE_ITALIAN_TITLES = {
     'meereen': `${PLACES}#Meereen`,
     'karhold': `${PLACES}#Karhold`,
     'last-hearth': `${PLACES}#Ultimo Focolare`,
+    // The fourth stage's places (#1743).
+    'sunspear': `${PLACES}#Lancia del Sole`,
   },
 }
 
@@ -241,4 +243,11 @@ export const PLACE_NAMES_KEPT = {
   'lord-harroways-town': 'Città di Lord Harroway',
   'mummers-ford': 'Mummer’s Ford',
   'castamere': 'Castamere',
+  // The fourth stage's places (#1743) with no section of their own: Naath is
+  // the Italian Game of Thrones Wiki's page ("Isola di Naath" in Italian
+  // Wikipedia's prose), Barrowton is its "Città delle Tombe", and the
+  // Saltpans are assumed: no Italian page names them.
+  'naath': 'Naath',
+  'barrowton': 'Città delle Tombe',
+  'saltpans': 'Saltpans',
 }
