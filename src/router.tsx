@@ -1,6 +1,6 @@
 import { createRouter } from '@tanstack/react-router'
 
-import { loadMapWorld } from '~/components/maps'
+import { loadMapWorldOrReload } from '~/components/maps'
 import { localeOfPath } from '~/i18n/locales'
 import { loadDictionaryOrReload } from '~/i18n/translate'
 import { seriesSlugFromPath } from '~/lib/progress/series'
@@ -22,7 +22,7 @@ async function beforeHydrating(pathname: string): Promise<void> {
   const page = pathname.split('/', PAGE_SEGMENT + 1)[PAGE_SEGMENT]
   await Promise.all([
     loadDictionaryOrReload(localeOfPath(pathname)),
-    slug === null || page !== 'places' ? null : loadMapWorld(slug),
+    slug === null || page !== 'places' ? null : loadMapWorldOrReload(slug),
   ])
 }
 

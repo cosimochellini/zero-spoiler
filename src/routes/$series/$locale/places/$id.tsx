@@ -3,7 +3,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import type { ReactElement, ReactNode } from 'react'
 
 import { ArchivePage } from '~/components/ArchivePage'
-import { loadMapWorld } from '~/components/maps'
+import { loadMapWorld, loadMapWorldOrReload } from '~/components/maps'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useT } from '~/i18n/LocaleContext'
 import { PageUnitContext } from '~/lib/progress/BookmarkContext'
@@ -22,6 +22,7 @@ import { settleStyles } from '~/styles/settle'
 
 import { DrawingsBand, MapBand } from './-$id.bands'
 import { PlaceDiptych, ShipDiptych } from './-$id.entry'
+import { withWorldPreload } from './-worldHead'
 
 // The bands under the first in DOM order. The back link and the first band
 // are the page's header, there from the first frame. Named rather than
@@ -31,16 +32,20 @@ const BAND = { map: 0, drawings: 1 } as const
 
 export const Route = createFileRoute('/$series/$locale/places/$id')({
   // The series' world map, before the place's map draws with it.
-  beforeLoad: async ({ context }) => {
+  beforeLoad: async ({ abortController, context, preload }) => {
     requirePage(context.series, 'places')
-    await loadMapWorld(context.series.slug)
+    // A hovered link's preload must not reload the page into it.
+    await (preload ?
+      loadMapWorld(context.series.slug)
+    : loadMapWorldOrReload(context.series.slug, abortController.signal))
   },
   // The one decision the page turns on is made on the server, from the
   // bookmark in the request: the document title must not carry a name the
   // reader has not reached, and a title is set before any component runs.
   // Awaited whole: the map and the drawings are the page, not an extra.
   loader: async (match) => orNotFound(await loadPlace(recordArgs(match))),
-  head: (match) => recordHead(match, 'places') ?? {},
+  head: (match) =>
+    withWorldPreload(recordHead(match, 'places') ?? {}, match.params.series),
   component: PlacePage,
   notFoundComponent: PlaceNotFound,
 })

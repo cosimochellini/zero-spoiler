@@ -11,7 +11,6 @@ import { at, stop } from '~/test/fixtures'
 /** A routeless world, 400×200, whose regions the server sends. */
 const WORLD: MapWorld = {
   box: { width: 400, height: 200 },
-  decor: [],
   fogEnd: { x: 390, y: 100 },
   openingOf: () => ({ x: 0, y: 0, width: 400, height: 200 }),
   sagaSpotOf: (points) => points[0] ?? { x: 0, y: 0 },

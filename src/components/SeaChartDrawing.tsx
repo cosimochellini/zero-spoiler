@@ -73,7 +73,7 @@ export function SeaWorld({
       )}
       <Decor
         box={world.box}
-        groups={world.decor}
+        groups={world.decor ?? []}
         opened={new Set(regions.map(({ id: region }) => region))}
         orientation={orientation}
       />

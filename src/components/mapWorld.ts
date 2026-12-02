@@ -83,12 +83,10 @@ export interface StaticRegions {
   table: Partial<Record<string, MapRegion>>
 }
 
-/** A series' world map. */
-export interface MapWorld {
+/** What every world map has, whoever draws its regions. */
+interface WorldBase {
   /** The world's box across. */
   box: Box
-  /** Drawn on the world once its region is open, in this order. */
-  decor: DecorGroup[]
   /**
    * Where a stop under fog stands when nothing else places it: the end of
    * the fog, the same for everyone.
@@ -99,11 +97,6 @@ export interface MapWorld {
    * open stops, the reader's stop and the dots under fog, nearest first.
    */
   openingOf: (open: StopView[], here: null | StopView, tail: Point[]) => Rect
-  /**
-   * The world's own regions; absent for a world whose regions the server
-   * sends, the reached ones only, with the page.
-   */
-  regions?: StaticRegions
   /** The route, for a world that has one; without it no leg is drawn. */
   route?: MapRoute
   /** Where a saga's name is written, given its open stops' points. */
@@ -111,6 +104,28 @@ export interface MapWorld {
   /** The sagas' hues, by their place in route order from 1, in turn. */
   sagaTints: TintId[]
 }
+
+/** A world that draws its own regions, every one in the browser. */
+interface StaticWorld extends WorldBase {
+  /** Drawn on the world once its region is open, in this order. */
+  decor: DecorGroup[]
+  /** The world's own regions. */
+  regions: StaticRegions
+}
+
+/**
+ * A world whose regions the server sends, the reached ones only, with the
+ * page. It has no decor here either: decor is keyed by region, so a static
+ * list would name every region to every reader; it would come with the
+ * server's regions instead.
+ */
+interface ServerRegionWorld extends WorldBase {
+  decor?: never
+  regions?: never
+}
+
+/** A series' world map. */
+export type MapWorld = ServerRegionWorld | StaticWorld
 
 /** The regions the page sent, and the names of the seas it sent. */
 export interface DrawnRegionsOptions {
