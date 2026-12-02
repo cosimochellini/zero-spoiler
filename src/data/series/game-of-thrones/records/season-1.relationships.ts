@@ -22759,8 +22759,8 @@ const arya4 = {
     character: 'sandor-clegane',
     type: { en: 'Captor', it: 'Rapitore' },
     summary: {
-      en: 'The Hound, who means to ransom her to her aunt Lysa in the Vale. At an inn he takes on Polliver and his men, and she joins the fight.',
-      it: 'Il Mastino, che vuole venderla a Lysa, zia di Arya, nella Valle. In una locanda affronta Polliver e i suoi uomini, e lei si unisce alla lotta.',
+      en: 'The Hound, who means to ransom her to her aunt Lysa in the Vale. At an inn the Hound takes on Polliver and Polliver’s men, and she joins the fight.',
+      it: 'Il Mastino, che vuole venderla a Lysa, zia di Arya, nella Valle. In una locanda affronta Polliver e gli uomini di Polliver, e lei si unisce alla lotta.',
     },
   },
   aryPolliver31: {
@@ -22800,7 +22800,7 @@ const arya4 = {
     type: { en: 'Aunt', it: 'Zia' },
     summary: {
       en: 'Her mother’s sister, the lady of the Vale, to whom the Hound meant to sell her. At the Bloody Gate they learn she has died.',
-      it: 'La sorella di sua madre, signora della Valle, a cui il Mastino voleva venderla. Alla Porta Insanguinata scoprono che Lysa è morta.',
+      it: 'La sorella della madre di Arya, signora della Valle, a cui il Mastino voleva venderla. Alla Porta Insanguinata scoprono che Lysa è morta.',
     },
   },
   arySandor40: {
@@ -22843,7 +22843,7 @@ const arya4 = {
     type: { en: 'Aunt', it: 'Zia' },
     summary: {
       en: 'Her mother’s sister, the lady of the Eyrie, to whom the Hound meant to sell her until the mountain clans barred the way.',
-      it: 'La sorella di sua madre, signora del Nido dell’Aquila, a cui il Mastino voleva venderla finché i clan delle montagne non hanno sbarrato la strada.',
+      it: 'La sorella della madre di Arya, signora del Nido dell’Aquila, a cui il Mastino voleva venderla finché i clan delle montagne non hanno sbarrato la strada.',
     },
   },
   aryBrynden209: {
@@ -22851,7 +22851,7 @@ const arya4 = {
     type: { en: 'Great-uncle', it: 'Prozio' },
     summary: {
       en: 'Her mother’s uncle, the Blackfish, at Riverrun. The Hound now means to sell her to him.',
-      it: 'Lo zio di sua madre, il Pesce Nero, a Delta delle Acque. Ora il Mastino vuole venderla a lui.',
+      it: 'Lo zio della madre di Arya, il Pesce Nero, a Delta delle Acque. Ora il Mastino vuole venderla al Pesce Nero.',
     },
   },
   arySandor218: {
@@ -22884,7 +22884,7 @@ const arya4 = {
     type: { en: 'Captive', it: 'Prigioniera' },
     summary: {
       en: 'Eddard’s daughter, whom he means to ransom to her aunt Lysa in the Vale. At an inn she joins his fight with Polliver’s men and kills Polliver with Needle.',
-      it: 'La figlia di Eddard, che lui vuole vendere a Lysa, zia di Arya, nella Valle. In una locanda si unisce alla sua lotta con gli uomini di Polliver e uccide Polliver con Ago.',
+      it: 'La figlia di Eddard, che lui vuole vendere a Lysa, zia di Arya, nella Valle. In una locanda si unisce alla lotta di Sandor con gli uomini di Polliver e uccide Polliver con Ago.',
     },
   },
   sanPolliver31: {
@@ -22947,7 +22947,7 @@ const arya4 = {
     character: 'brienne-of-tarth',
     type: { en: 'Opponent', it: 'Avversaria' },
     summary: {
-      en: 'A woman sworn to Arya’s mother, who wants to take Arya with her. He calls her a Lannister’s creature for her sword, they fight, and she beats him and leaves him fallen below a drop.',
+      en: 'A woman sworn to Arya’s mother, who wants to take Arya with her. He calls Brienne a Lannister’s creature for her Lannister sword, they fight, and she beats him and leaves him fallen below a drop.',
       it: 'Una donna che aveva giurato fedeltà alla madre di Arya e vuole portare Arya con sé. Lui la accusa di servire i Lannister per via della spada di Brienne, si battono, e lei lo sconfigge e lo lascia caduto ai piedi di un dirupo.',
     },
   },
@@ -22981,7 +22981,7 @@ const arya4 = {
     type: { en: 'Arya’s great-uncle', it: 'Prozio di Arya' },
     summary: {
       en: 'The Blackfish, at Riverrun, Arya’s great-uncle. Sandor now means to sell her to the Blackfish.',
-      it: 'Il Pesce Nero, a Delta delle Acque, prozio di Arya. Ora Sandor vuole venderla a lui.',
+      it: 'Il Pesce Nero, a Delta delle Acque, prozio di Arya. Ora Sandor vuole venderla al Pesce Nero.',
     },
   },
   sanArya218: {
@@ -22989,23 +22989,23 @@ const arya4 = {
     type: { en: 'Girl who leaves him', it: 'Ragazza che lo abbandona' },
     summary: {
       en: 'Eddard’s daughter, his captive. She fights beside him at the inn at the crossroads. Wounded and feverish, he falls from his horse and asks her to kill him. She leaves him and rides on.',
-      it: 'La figlia di Eddard, sua prigioniera. Combatte al suo fianco alla locanda all’incrocio. Ferito e con la febbre, lui cade da cavallo e le chiede di ucciderlo. Lei lo lascia lì e prosegue a cavallo.',
+      it: 'La figlia di Eddard, sua prigioniera. Combatte al fianco di Sandor alla locanda all’incrocio. Ferito e con la febbre, lui cade da cavallo e le chiede di ucciderlo. Lei lo lascia lì e prosegue a cavallo.',
     },
   },
   sanPolliver218: {
     character: 'polliver',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'One of Gregor’s men, at the inn at the crossroads. He and the Tickler fight Sandor, and Sandor kills him.',
-      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Lui e Tickler si battono con Sandor, e Sandor lo uccide.',
+      en: 'One of Gregor’s men, at the inn at the crossroads. He and the Tickler fight Sandor, and Sandor kills Polliver.',
+      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Lui e Tickler si battono con Sandor, e Sandor uccide Polliver.',
     },
   },
   sanTickler218: {
     character: 'tickler',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'One of Gregor’s men, at the inn at the crossroads. He tells Sandor that Gregor wants him back at Harrenhal and throws a knife at Sandor when he refuses. Arya stabs the Tickler again and again and kills him.',
-      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Dice a Sandor che Gregor lo rivuole a Harrenhal e gli lancia un coltello quando lui rifiuta. Arya lo uccide a pugnalate.',
+      en: 'One of Gregor’s men, at the inn at the crossroads. He tells Sandor that Gregor wants him back at Harrenhal and throws a knife at Sandor when Sandor refuses. Arya stabs the Tickler again and again and kills him.',
+      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Dice a Sandor che Gregor lo rivuole a Harrenhal e gli lancia un coltello quando Sandor rifiuta. Arya lo uccide a pugnalate.',
     },
   },
   sanGregor218: {
