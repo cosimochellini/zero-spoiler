@@ -292,6 +292,12 @@ const KL_221 = `${ASOS_AWOIAF}77`
 // Dorne’s visitors of the fourth stage (#1772): A Wiki of Ice and Fire’s
 // Ellaria Sand page, cached, for her scenes the chapter synopses leave out.
 const ELLARIA_AWOIAF = `${AWOIAF}Ellaria_Sand`
+// Brienne, Pod and Jaime’s road of the fourth stage (#1775): Jaime VIII of
+// A Storm of Swords, and A Wiki of Ice and Fire’s cached Brienne of Tarth and
+// Steelshanks Walton pages for what the chapter synopses leave out.
+const ROAD_211 = `${ASOS_AWOIAF}67`
+const BRIENNE_AWOIAF = `${AWOIAF}Brienne_of_Tarth`
+const WALTON_AWOIAF = `${AWOIAF}Steelshanks_Walton`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -2051,6 +2057,50 @@ export const GAME_OF_THRONES_SOURCES = {
     '27:chapter': {
       source: HAR_188,
       note: 'Books only: Jaime VI (site 188), cached synopsis: the warm regards and “So long as you give mine to Robb Stark”, Steelshanks Walton and two hundred Dreadfort men, Qyburn on the three hundred dragons and Vargo wanting more, the fever dream and Brienne’s burning sword against the shades, the threat to Walton, the bear pit and the tourney sword, the leap, the quarrels, and “he had dreamed of her”. Episode 27, which adapts the chapter, orders it.',
+    },
+    '31:episode': {
+      source: EPISODE_31,
+      note: 'Show: the King’s Landing synopsis (GOT401): Tywin has Ice reforged into two swords and gives one to Jaime, wants him as heir at Casterly Rock, Jaime insists on staying in the Kingsguard; Qyburn attaches the golden hand Cersei had made, Cersei turns away from his kiss; Jaime, Meryn and Joffrey discuss security at the wedding, Joffrey boasting that he won the war, Jaime pointing out that Stannis is still alive, Joffrey leafing through the book of the Kingsguard, sneering at Jaime’s brief entry and questioning his ability to serve with one hand. The Jaime Lannister page (GOT401): Tywin no longer considers him a Lannister; Cersei says he took too long. The godswood is told in Brienne’s story. Jaime VII (site 206), the Red Keep the episode adapts, orders it.',
+    },
+    '32:204': {
+      source: EPISODE_32,
+      note: 'Show: the synopsis (GOT402): Jaime tells Tyrion over a meal that his instincts are wrong with the left hand and he fears people will find out; Tyrion’s advice to train with someone trustworthy; Bronn by the sea, his dirty tactics; Joffrey collapsing, vomiting and convulsing, Jaime and Cersei rushing to him, his death, Cersei ordering Tyrion seized for the poisoning. The Jaime Lannister page (GOT402): Loras bumps into him at the feast, Jaime says Loras will never marry Cersei, Loras answers that neither will Jaime; Jaime is with his son while he dies. Tyrion VIII (site 204), the wedding, orders it.',
+    },
+    '33:episode': {
+      source: EPISODE_33,
+      note: 'Show: the synopsis (GOT403): Jaime enters the Great Sept of Baelor, sends the septon and septas away, Cersei calling for the deaths of Tyrion and Sansa, her refusal and her plea to stop, Jaime refusing to stop, and sex beside their dead son’s body. The Jaime Lannister page (GOT403): he asks Tommen how he is coping, Cersei asks him to kill Tyrion, he refuses, almost sure Tyrion is innocent, she kisses him and pulls away, he tears at her dress. The words of the scene are not quoted. Jaime VII (site 206), the sept the episode adapts, orders it.',
+    },
+    '34:221': {
+      source: EPISODE_34,
+      note: 'Show: the synopsis (GOT404): Bronn urges Jaime to visit Tyrion, who named Jaime his champion at the Eyrie; Jaime confesses in the cell that Cersei asked him to murder Tyrion, and Tyrion convinces him that he did not kill Joffrey; Jaime tasks Brienne with finding Sansa and keeping her from Cersei, new armour, the sword his father gave him, forged from Ned Stark’s, Podrick as squire to keep him safe, the name Oathkeeper and her vow for Jaime and Lady Catelyn. The Jaime Lannister page (GOT404): Bronn takes off the golden hand and hits him with it; Jaime watches her leave. Tyrion XI (site 221), Jaime’s visit to the cell and the later of the two chapters the scenes adapt (Jaime IX, 216, for the sword), orders it.',
+    },
+    '36:214': {
+      source: EPISODE_36,
+      note: 'Show: the Jaime Lannister page (GOT406): ordered by Tywin to have Tyrion shackled, the trial a farce with witnesses against him and no one for him, the deal at the recess (leave the Kingsguard and be Tywin’s heir if Tyrion is spared), Tywin agreeing at once, Tyrion to be found guilty and allowed to join the Night’s Watch, Jaime realizing it was the plan from the start, telling Tyrion, Shae’s testimony and the demand for a trial by combat. Tyrion X (site 214), the trial’s end, orders it.',
+    },
+    '37:210': {
+      source: EPISODE_37,
+      note: 'Show: the Jaime Lannister page (GOT407): after the trial Jaime berates Tyrion in his cell for not going through with the deal, Tyrion could not since it was everything Tywin wanted, Jaime’s skill useless in a trial by combat despite the practice with Bronn, and Cersei’s champion, Gregor Clegane. The synopsis (GOT407) has Gregor as Cersei’s champion. Tyrion IX (site 210), which the episode adapts, orders it.',
+    },
+    '40:episode': {
+      source: EPISODE_40,
+      note: 'Show: the synopsis (GOT410): Cersei finds Jaime in the White Sword Tower, his disgust at her attempts to have Tyrion killed, their mother’s death at Tyrion’s birth, Tyrion an infant, family, her choice of Jaime, the secret told to Tywin, his question, her refusal to discuss their father, the table; in the night Jaime opens Tyrion’s cell, Varys’s galley to the Free Cities, the stairway and the door, the embrace and goodbyes, unsure whether they will meet again. Tyrion XI (site 221), the escape, orders it; Cersei’s word to Tywin is the show’s alone.',
+    },
+    '33:chapter': {
+      source: KL_206,
+      note: 'Books only: Jaime VII (site 206), cached synopsis: at an inn Jaime hears that the king, his firstborn son, is dead; at the Red Keep Loras accuses Brienne of killing Renly, Jaime orders him to sheathe his sword but has Brienne taken to a tower cell; the castle sept where Joffrey lies in state, Cersei asking him to kill Tyrion, Jaime wishing to learn more, the Mother’s altar, his proposal that they wed, her anger; Tywin’s plans to have him freed of his vows and perhaps married to Margaery, Jaime refusing to be anything but a knight of the Kingsguard, Tywin telling him to go do his duty. Episode 33, which adapts the sept, orders it; one story holds the chapter.',
+    },
+    '32:211': {
+      source: ROAD_211,
+      note: 'Books only: Jaime VIII (site 211), cached synopsis: the White Book, the history of the Kingsguard kept by the Lord Commander, Barristan’s deeds, the boy who wanted to be Arthur Dayne and became the Smiling Knight; Boros mocked for failing Tommen and made food taster; Osmund an upjumped sellsword with no reputation who can probably fight; Meryn to obey the Queen Regent, the Hand and the Lord Commander while the king is a boy; Balon Swann sworn to the Crown; Loras admitting that Garlan wore Renly’s armour at the Blackwater, and commanded to judge Brienne fairly on his honour. Episode 32 orders it, after the show’s Book of Brothers scene of 31.',
+    },
+    '35:216': {
+      source: KL_216,
+      note: 'Books only: Jaime IX (site 216), cached synopsis: the lost spar with Addam Marbrand and the left hand; Steelshanks leaving with a girl claimed to be Arya, whom Jaime thinks false; Cersei in the White Sword Tower, Tywin sending her to Casterly Rock, Jaime refusing to speak for her; Bran and the assassin Jaime works out Joffrey sent, Cersei not believing him nor he her about Tyrion; the breeches and his anger; Brienne brought before him, sent to find Catelyn’s daughters, the Valyrian sword from his father, forged from Ice, named Oathkeeper. Episode 35 orders it, as Brienne’s and Steelshanks’s book stories at 216 are.',
+    },
+    '40:chapter': {
+      source: KL_221,
+      note: 'Books only: Tyrion XI (site 221), cached synopsis: Jaime frees Tyrion from the black cells, the beheading set for the morrow, Varys coerced into chartering a ship, the debt, Tysha a crofter’s daughter and not a whore, Tywin forcing Jaime to lie, Tyrion’s punch and his warning to Jaime, Tywin and Cersei, the lie that he poisoned Joffrey, Cersei with Lancel, Osmund and perhaps others, and Tyrion stalking off. Episode 40 adapts the chapter.',
     },
   },
   'tywin-lannister': {
@@ -4018,6 +4068,30 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_148,
       note: 'Tyrion I (site 148), cached synopsis: Bronn and Podrick helping Tyrion dress to see his father, the drawbridge of Maegor’s Holdfast raised for the night and lowered by Meryn Trant at his father’s name, Bronn carrying him up the serpentine steps, and Bronn and Podrick waiting outside Tywin’s solar. Episode 21 adapts the chapter.',
     },
+    '33:210': {
+      source: `${SHOW}Podrick_Payne`,
+      note: 'Show: the Podrick Payne page (GOT403): a gold cloak offers him knighthood to testify against Tyrion, he refuses, visits the cell, Bronn under investigation, Pod a suspect for refusing, Tyrion insisting that he flee and Pod agreeing in tears only when ordered, the comfort about his loyalty. The synopsis (GOT403): the smuggled food, Sansa gone after Joffrey’s death, no word of Shae, Tyrion asking to speak with Jaime. Tyrion IX (site 210), the cell the episode adapts, orders it.',
+    },
+    '34:216': {
+      source: `${SHOW}Podrick_Payne`,
+      note: 'Show: the Podrick Payne page (GOT404): Jaime assigns him as Brienne’s squire, she thinks he will slow her down, Jaime insists that he is not safe in King’s Landing and that this is a favour for Tyrion, and Bronn gives him Tyrion’s axe from the Battle of the Blackwater. Jaime IX (site 216), the gift of the sword, orders it.',
+    },
+    '35:240': {
+      source: `${SHOW}Podrick_Payne`,
+      note: 'Show: the Podrick Payne page (GOT405): trouble with his horse, bound for Castle Black, the release from his vow refused, the rabbit set on fire, pouring wine, Mandon Moore killed with a spear through the head when he tried to kill Tyrion, the armour. The synopsis (GOT405) places it at the Blackwater. The episode page lists Brienne III of A Feast for Crows (site 240), so the story is ordered there (#852).',
+    },
+    '37:257': {
+      source: EPISODE_37,
+      note: 'Show: the synopsis and the Podrick Payne page (GOT407): Hot Pie’s kidney pie, Brienne’s quest told and the Starks called traitors, Podrick’s warning, Arya seen alive with the Hound, the family trees of the great houses, Lysa Arryn the Hound’s last chance of a ransom, the Eyrie. The episode page lists Brienne VI of A Feast for Crows (site 257), so the story is ordered there (#852).',
+    },
+    '40:268': {
+      source: `${SHOW}Podrick_Payne`,
+      note: 'Show: the Podrick Payne page (GOT410): a young girl practising with a thin sword, Podrick identifying her companion as Sandor Clegane, the girl revealed as Arya, the duel, Podrick watching instead of keeping an eye on Arya, and Arya lost from sight. The synopsis (GOT410) has the Bloody Gate and the vain search. The episode page lists Brienne VIII of A Feast for Crows (site 268), so the story is ordered there (#852).',
+    },
+    '38:214': {
+      source: KL_214,
+      note: 'Books only: Tyrion X (site 214), cached synopsis: on the morning of the trial Tyrion asks his squire whether he thinks Tyrion did it, and Podrick hesitates and sputters; Shae the last witness, the trial by battle, Oberyn as champion, his death at Gregor’s hands the next morning, and Tyrion taken to the black cells, condemned. Episode 38 adapts the combat.',
+    },
   },
   'addam-marbrand': {
     '10:63': {
@@ -4065,6 +4139,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '23:chapter': {
       source: BWB_161,
       note: 'Arya II and III (sites 157 and 161), cached synopses: from Arya II (site 157), Hot Pie giving his name and singing “The Bear and the Maiden Fair” with Tom; in Arya III, Arya missing him after he decided to stay with Sharna as a baker at the inn. His role step is at 23 / 161. Episode 23, where the show tells the same stretch, orders it.',
+    },
+    '37:257': {
+      source: `${SHOW}Hot_Pie`,
+      note: 'Show: the Hot Pie page (GOT407): Brienne and Podrick stop at the inn, the kidney pie and his talk of its ingredients, Brienne’s business, the Starks called traitors, the meeting outside as they ride away, his travels with Arya, the last time he saw her, and the direwolf-shaped loaf. The synopsis (GOT407): he has seen Arya alive along with the Hound. The episode page lists Brienne VI of A Feast for Crows (site 257), so the story is ordered there (#852); the books’ Brienne never meets him.',
     },
   },
   // Yoren’s prisoners and Lommy, first told in the second stage (#1486).
@@ -6787,6 +6865,38 @@ export const GAME_OF_THRONES_SOURCES = {
       source: HAR_188,
       note: 'Books only: Jaime VI (site 188), cached synopsis: Lord Selwyn’s three hundred dragons and Vargo wanting more for the sapphires, the bear pit and the tourney sword, the bandage where she bit off his ear, Jaime’s return and leap, Walton’s men filling the bear with quarrels, and “he had dreamed of her”. That Vargo has her thrown in after the bite is the Ice and Fire Wiki’s Vargo Hoat page. Her release step is at 27/188. Episode 27, which adapts the chapter, orders it.',
     },
+    '31:episode': {
+      source: `${SHOW}Brienne_of_Tarth`,
+      note: 'Show: the Brienne of Tarth page (GOT401): with Olenna present, Brienne and Margaery slip off to discuss Renly’s assassination, the shadow with Stannis’s face, her vow to avenge their king, Margaery’s reminder that Joffrey is king now; at the godswood Jaime says Arya has not been seen for months and is probably dead and Sansa is his sister-in-law, and cannot look her in the eye and say Sansa is safe. The synopsis (GOT401) has Catelyn’s death and the oath. Jaime VII (site 206), the Red Keep the episode adapts, orders it.',
+    },
+    '32:204': {
+      source: `${SHOW}Brienne_of_Tarth`,
+      note: 'Show: the Brienne of Tarth page (GOT402): at the wedding feast she bows to the king and queen, Joffrey mistakes her for Renly’s assassin and Margaery corrects him, Cersei thanks her for bringing Jaime back, Brienne says he saved her several times, Renly, Catelyn and now Jaime, her denial, Cersei asking whether she loves him, and Brienne leaving without an answer. Tyrion VIII (site 204), the wedding, orders it.',
+    },
+    '34:216': {
+      source: EPISODE_34,
+      note: 'Show: the synopsis (GOT404): Jaime tasks Brienne with finding Sansa, keeping her from Cersei, the armour, the sword forged from Ned Stark’s, Podrick as squire, the name Oathkeeper and her vow for Jaime and Lady Catelyn. The Brienne of Tarth page (GOT404): following Sansa’s escape; she thinks Podrick will slow her down. Jaime IX (site 216), the gift of the sword, orders it; the show’s Jaime giving her Podrick has no book counterpart.',
+    },
+    '35:240': {
+      source: EPISODE_35,
+      note: 'Show: the synopsis (GOT405): Podrick a hindrance, his horse, the burned rabbit, the release from his vow refused, bound for Castle Black where Sansa may be with Jon Snow, pouring wine, Mandon Moore killed with a spear through the head when he tried to kill Tyrion at the Blackwater, the armour. The episode page lists Brienne III of A Feast for Crows (site 240) for their road, so the story is ordered there (#852).',
+    },
+    '37:257': {
+      source: EPISODE_37,
+      note: 'Show: the synopsis (GOT407): the inn, Hot Pie’s kidney pie and his talk of the ingredients, Brienne in Lady Stark’s service to find Sansa, the Starks called traitors, Podrick’s warning, the wolf-shaped loaf, Arya seen alive with the Hound, Arya presumed dead, the ransom, Lysa Arryn as the Hound’s last chance, the Eyrie. The episode page lists Brienne VI of A Feast for Crows (site 257), where Brienne learns that Arya was seen with the Hound, so the story is ordered there (#852).',
+    },
+    '40:268': {
+      source: EPISODE_40,
+      note: 'Show: the synopsis (GOT410): heading for the Bloody Gate, Arya practising while the Hound is away, Brienne and Arya talking, Podrick recognizing the Hound, the girl revealed as Arya, the vow to Catelyn, the Valyrian sword from Jaime, Arya frightened, no safety, Lysa dead, swords then fists, the ear bitten, the rock, the cliffside, Arya slipping away, the search in vain. The episode page lists Brienne VIII of A Feast for Crows (site 268), where Brienne is accused of serving the Lannisters for her Lannister sword, the latest of its Brienne chapters, so the story is ordered there (#852).',
+    },
+    '31:chapter': {
+      source: BRIENNE_AWOIAF,
+      note: 'Books only: Jaime VII (site 206), cached synopsis: the inn on the road, the news of the king’s death and of Robb Stark’s, Loras confronting Brienne at the Red Keep for Renly’s death, Jaime ordering him to sheathe his sword and having her taken to a tower cell. A Wiki of Ice and Fire’s Brienne of Tarth page (cached), citing Chapter 62: Loras still believes her guilty, and Jaime has her arrested for her own protection. Steelshanks’s escort is on the Steelshanks Walton page (cached), citing Chapter 62. Episode 31 orders it.',
+    },
+    '35:216': {
+      source: KL_216,
+      note: 'Books only: Jaime IX (site 216), cached synopsis: Brienne and Loras brought before Jaime, Loras now believing she may be innocent, Jaime’s belief that Tyrion is innocent and that the girl sent north with Steelshanks is not Arya, the command to find and protect Lady Catelyn’s daughters as both pledged, the Valyrian sword from his father forged from Ice, named Oathkeeper, and Sansa his last chance for honour (paraphrased). A Wiki of Ice and Fire’s Brienne of Tarth page (cached), citing Chapter 72: two bags of coin, a mail hauberk, a shield and a letter signed by King Tommen. Episode 35, Tommen’s king step, orders it.',
+    },
   },
   'margaery-tyrell': {
     '13:episode': {
@@ -7972,6 +8082,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: HAR_188,
       note: 'Books only: Jaime VI (site 188), cached synopsis: the escort under Steelshanks Walton, Pia declined and sent away, Lord Selwyn’s three hundred gold dragons and Vargo wanting more for the sapphires, Qyburn and Walton checking on Jaime after the fever dream, and the return to Harrenhal. A Wiki of Ice and Fire’s Qyburn page (cached) has him go back with the Bolton men. Episode 27, which adapts the chapter, orders it.',
     },
+    '31:206': {
+      source: `${SHOW}Qyburn`,
+      note: 'Show: the Qyburn page (GOT401): he fits the gilded hand Cersei had made for Jaime, Cersei voices her gratitude and he ingratiates himself with the queen by aiding her in other matters. The synopsis (GOT401): Qyburn asks about her symptoms and she says they are gone. The Jaime Lannister page (GOT401): Jaime complains that the hand is useless. Jaime VII (site 206), the Red Keep the episode adapts, orders it.',
+    },
+    '40:233': {
+      source: `${SHOW}Qyburn`,
+      note: 'Show: the Qyburn page (GOT410): Gregor badly wounded after the fight with Oberyn, manticore venom on the spear, Pycelle saying Gregor is likely doomed, Qyburn able to save him by unorthodox means though Gregor once nearly killed him at Harrenhal, Pycelle on his expulsion from the Citadel for unnatural experiments, Cersei dismissing Pycelle from his duties and his laboratory, the warning that the process may change Gregor, and her satisfaction that it will not affect his strength. The episode page lists Cersei II of A Feast for Crows (site 233) for the venom and Qyburn, so the story is ordered there (#852), as Gregor’s story is.',
+    },
   },
   'steelshanks-walton': {
     '27:181': {
@@ -7981,6 +8099,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '27:188': {
       source: HAR_188,
       note: 'Books only: Jaime VI (site 188), cached synopsis: Steelshanks Walton and two hundred Dreadfort men, the lake road on the eastern shore of the Gods Eye, the rest in the burned village refused, the fever dream, Walton insisting on King’s Landing until the threat that it was Walton, not Zollo, who chopped off the hand, the bear pit, the quarrels, and the escort outnumbering the Mummers two to one. His captaincy step is at this pair. Episode 27, which adapts the chapter, orders it.',
+    },
+    '31:206': {
+      source: WALTON_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s Steelshanks Walton page (cached), citing Chapter 62, Jaime VII (site 206): on their arrival at King’s Landing Walton and his men are rewarded with the gold they were promised, and Ser Balon Swann finds quarters for the Bolton men. That he escorts Jaime and Brienne, and that the gold was promised for turning back to Harrenhal, is the same page, citing Chapter 44; Qyburn on the journey is A Wiki of Ice and Fire’s Qyburn page (cached), citing Chapter 62. Episode 31 orders it, as Jaime’s and Brienne’s book stories at 206 are.',
+    },
+    '35:216': {
+      source: KL_216,
+      note: 'Books only: Jaime IX (site 216), cached synopsis: the small council names Roose Bolton Warden of the North; Jaime watches Steelshanks Walton and his men prepare to leave King’s Landing with a girl who claims to be Arya Stark, to be presented to Roose and Ramsay Bolton at the Dreadfort, and is fairly sure she is not the real Arya. Episode 35, Tommen’s king step, orders it, as Jaime’s story is.',
     },
   },
   'axell-florent': {

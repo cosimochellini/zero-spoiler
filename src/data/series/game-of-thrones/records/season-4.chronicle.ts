@@ -42,6 +42,21 @@ import { inBooks } from './chronicle'
  * Oberyn's show gate, when it names him: Tyrion VI (197) and Jaime VII (206)
  * at 31, Sansa IV and Tyrion VIII (203, 204) at 32, Tyrion IX (210) at 37,
  * and Tyrion X and Jaime IX (214, 216) at 38, after the combat they follow.
+ *
+ * Brienne, Pod and Jaime’s road (#1775) files no new character either:
+ * Jaime’s, Podrick’s and Hot Pie’s stories go in `season-1.chronicle.ts`,
+ * Brienne’s in `season-2.chronicle.ts`, Qyburn’s and Steelshanks Walton’s in
+ * `season-3.chronicle.ts`. The show sends Brienne out with Podrick; the books
+ * send her alone at Jaime IX (216), and Podrick and her search wait for A
+ * Feast for Crows. A show story in King’s Landing sits at the chapter its
+ * scene adapts, on the King’s Landing pins; one on Brienne’s road at the
+ * Brienne chapter of A Feast for Crows its episode page lists (#852):
+ * Brienne III (240) for 35, Brienne VI (257) for 37 and Brienne VIII (268)
+ * for 40. Qyburn’s 40 sits at Cersei II (233), as Gregor’s does. A book
+ * story sits at the episode that adapts its chapter: 33 for Jaime VII (206,
+ * the sept), 32 for Jaime VIII (211, after the show’s 31), 35 for Jaime IX
+ * (216), 38 for Tyrion X (214) and 40 for Tyrion XI (221); Brienne’s and
+ * Steelshanks’s 206 at 31.
  */
 export const season4Chronicles = {
   // King’s Landing (#1771).
