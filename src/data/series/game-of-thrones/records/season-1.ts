@@ -6906,10 +6906,29 @@ export const season1: ThronesSaga = {
     'podrick-payne': {
       relationships: season1Relationships['podrick-payne'],
       chronicle: season1Chronicles['podrick-payne'],
-      role: {
-        it: 'Scudiero di Tyrion Lannister',
-        en: 'Squire to Tyrion Lannister',
-      },
+      role: [
+        {
+          episode: 19,
+          chapter: 63,
+          value: {
+            it: 'Scudiero di Tyrion Lannister',
+            en: 'Squire to Tyrion Lannister',
+          },
+        },
+        // Stage 4 (#1751): Jaime sends him with Brienne as her squire in
+        // "Oathkeeper" (episode 34). The books have him find her on the road
+        // to Maidenpool and ask to ride with her in Brienne II of A Feast for
+        // Crows (chapter 235), past the stage (#852). The text says only what
+        // both media tell.
+        {
+          episode: 34,
+          chapter: 235,
+          value: {
+            it: 'In viaggio con Brienne di Tarth',
+            en: 'Travelling with Brienne of Tarth',
+          },
+        },
+      ],
       log: {
         it: 'È un ragazzo timido e di poche parole, assegnato a Tyrion Lannister come scudiero.',
         en: 'He is a shy boy of few words, given to Tyrion Lannister as his squire.',

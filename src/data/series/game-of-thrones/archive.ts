@@ -99,6 +99,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // Dorne's visitors (#1748).
     'oberyn-martell',
     'gregor-clegane',
+    // Brienne, Pod and Jaime's road (#1751).
+    'jaime-lannister',
+    'brienne-of-tarth',
+    'podrick-payne',
   ],
 }
 

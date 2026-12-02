@@ -1287,6 +1287,19 @@ export const season3: ThronesSaga = {
             en: 'Captain of Jaime Lannister’s escort',
           },
         },
+        // Stage 4 (#1751): with Jaime delivered to King's Landing, he makes
+        // ready to ride back north to the Dreadfort with his men and a girl
+        // the court sends to Roose Bolton, in Jaime IX (chapter 216).
+        // "Oathkeeper" (episode 34), which adapts Jaime IX, only orders it.
+        {
+          episode: 34,
+          chapter: 216,
+          source: 'chapter',
+          value: {
+            it: 'Capitano della scorta che torna a Forte Terrore',
+            en: 'Captain of the escort riding back to the Dreadfort',
+          },
+        },
       ],
       log: {
         it: 'È un soldato di Roose Bolton a Harrenhal. Roose lo nomina a Jaime Lannister come un uomo di ferrea lealtà.',

@@ -3319,13 +3319,19 @@
       "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
       "https://iceandfire.fandom.com/wiki/Podrick_Payne",
       "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_4"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_4",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_9",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_14"
     ],
     "unverified": [
       "Drawing (#1290): the spear he kills Mandon Moore with in episode 19 (Fandom ref GOT209) and the wine he pours in episode 12 (GOT202); the book's Pod pushes Mandon into the river without a spear. Episodes not viewed.",
       "Axe stage (#1290): Bronn brings him Tyrion's axe in episode 34 (Fandom ref GOT404), the show's alone. Chapter 235 (A Feast for Crows 9, Brienne II, where Pod joins Brienne) only orders it; taken from the Game of Thrones Wiki's adaptation list for \"Oathkeeper\". Not checked on A Wiki of Ice and Fire.",
       "Show gate (#1457): moved from episode 12 to 19. The Game of Thrones Wiki names him only in narration in \"The Night Lands\" (episode 12, where he spills wine on Janos Slynt) and \"The Prince of Winterfell\". In \"Blackwater\" (episode 19) the Podrick page has \"Varys asks Tyrion if he trusts Podrick and Tyrion says that he does\" (GOT209), reported speech; neither the Podrick page nor the episode page quotes the line verbatim. Owner checks: 12 (on screen unnamed) and 19 (reported, not quoted); no later quoted line was looked for past season 2.",
-      "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read."
+      "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
+      "Role step 34 / 235 (#1751): \"Travelling with Brienne of Tarth\". Show: \"Oathkeeper\", Jaime sends him with Brienne as her squire (Jaime Lannister and Brienne pages, GOT404). Books: Brienne II (A Feast for Crows 9, site 235), he finds her near the Hollard ruins and asks to stay with her, hoping Sansa will lead him back to Tyrion (cached chapter synopsis); past the stage, kept there (#852). Owner check: the show calls him her squire, the books' synopses of Brienne II and III (235, 240) do not use the word, so the shared text says only that he travels with her. If the owner prefers the show's wording, the step splits by medium. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses, show scenes from the Game of Thrones Wiki.",
+      "Not stepped (#1751): Tyrion sends him away from King's Landing in \"Breaker of Chains\" (33), one episode before he joins Brienne; a show-only role step there was left out as too short-lived to read. Owner check."
     ]
   },
   "stevron-frey": {
@@ -4642,7 +4648,14 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_11",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31",
       "https://iceandfire.fandom.com/wiki/Vargo_Hoat",
-      "https://gameofthrones.fandom.com/wiki/Mhysa"
+      "https://gameofthrones.fandom.com/wiki/Mhysa",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/Mockingbird",
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_67",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
     ],
     "unverified": [
       "Show gate 13: she tells Catelyn to call her just \"Brienne\" (Brienne page). Book gate 96 (Catelyn II): Colen tells Catelyn the champion is Brienne of Tarth. Sworn sword of Catelyn: episode 15 (she swears fealty) and Catelyn V (113), where Catelyn takes her as her sworn sword. Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire chapter summaries read through the Firecrawl tool.",
@@ -4655,7 +4668,10 @@
       "Stage (#1667, owner ruling), the show alone: the stand empty at 31/216. The show's Brienne leaves the Harrenhal dress behind in King's Landing and wears a jerkin, then a tunic, until Jaime arms her in \"Oathkeeper\" (episode 34); Jaime IX (chapter 216), where the books' Jaime arms her, orders it. The costumes come from #1645's reading of the Game of Thrones Wiki's costume page; the episodes were not viewed (owner check). The stand is drawn by eye.",
       "Chronicles (#1663): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
       "Chronicles (#1663): Italian “l’Isola di Zaffiro” (the Sapphire Isle) is assumed, not checked against the dub or the Mondadori edition.",
-      "Chronicles (#1663): the pink gown (181) rests on A Wiki of Ice and Fire’s Brienne of Tarth page, not on the chapter synopses; the two lost teeth (165) and living for revenge (175), which only that page tells, are left out (verifier, phase 2)."
+      "Chronicles (#1663): the pink gown (181) rests on A Wiki of Ice and Fire’s Brienne of Tarth page, not on the chapter synopses; the two lost teeth (165) and living for revenge (175), which only that page tells, are left out (verifier, phase 2).",
+      "Role step 34 / 216 (#1751): \"Sent by Jaime Lannister to find Sansa Stark\". Show: \"Oathkeeper\", Jaime gives her his Valyrian steel sword, armour and Podrick and tasks her with finding Sansa and keeping her safe (Brienne page, GOT404; episode synopsis). Books: Jaime IX (A Storm of Swords 72), Jaime commands her to find and protect Lady Catelyn's daughters and gives her the sword, \"Sansa Stark is my last chance for honor\" (chapter synopsis quote). The shared text names only what both tell: Jaime, Sansa and the search. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses, show scenes from the Game of Thrones Wiki.",
+      "Status steps, books only (#1751): imprisoned at 206, Jaime VII (A Storm of Swords 62), where Jaime has her arrested and taken to a tower cell after Loras confronts her at the Red Keep; alive at 216, Jaime IX, where Jaime has her brought before him with Loras and sends her on her mission (chapter synopses). The show never holds her (Brienne page, GOT401-GOT404); episodes 31 (\"Two Swords\", which lists Jaime VII among its chapters) and 34 (\"Oathkeeper\", Jaime IX) only order the two entries. Owner check: whether the books' release at 216 is said explicitly; the synopsis has her \"brought before him\", and the Game of Thrones Wiki's Brienne page (In the books) says Jaime released her.",
+      "Not stepped (#1751): the show's fight with the Hound in \"The Children\" (40) changes no role, affiliation or status of hers; the Hound's side is filed by Arya and the Hound (#1750). Her meeting with Hot Pie in \"Mockingbird\" (37) and the turn towards the Eyrie change no field either. Her book search past Jaime IX is in A Feast for Crows, past the stage."
     ]
   },
   "margaery-tyrell": {
@@ -6794,7 +6810,9 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44",
-      "https://awoiaf.westeros.org/index.php/Steelshanks_Walton"
+      "https://awoiaf.westeros.org/index.php/Steelshanks_Walton",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
     ],
     "unverified": [
       "Book gate 181 (#1667): Roose Bolton names him to Jaime in speech, \"Steelshanks, he is called\", in Jaime V (A Storm of Swords 37), as A Wiki of Ice and Fire's Steelshanks Walton page quotes it; an explicit naming signal, so the owner moved the gate there from 188. The cached Jaime V synopsis does not name him, and the line itself was not seen. Former gate 188 (#1637): Jaime VI (A Storm of Swords 44), Jaime travels to King's Landing under the protection of Steelshanks Walton and two hundred Dreadfort men, threatens him into turning back to Harrenhal, and his men fill the bear with quarrels (chapter synopsis). Jaime IV (175) lists him as appearing and Jaime V (181) as mentioned, neither synopsis naming him (safe later pin). Which line names him was not seen. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses and character lists, show scenes from the Game of Thrones Wiki.",
@@ -6804,7 +6822,8 @@
       "Drawing (#1645): a pair of steel greaves. A Wiki of Ice and Fire (Steelshanks Walton, through Firecrawl) says he is known as Steelshanks for the steel greaves he wears over his long legs (cited to A Storm of Swords, Arya I), with a mail shirt and a spear. The greaves are the object the name comes from, not a pun on it. Their knee cops, wings, ridges and straps are drawn by eye. The tint moves from red to azure: the accent is steel, and the record is the books', where nothing of his is red.",
       "Stages (#1645), none: he lives through every chapter filed. The same page quotes Roose Bolton to Jaime, \"Steelshanks, he is called\", from Jaime V (Chapter 37, site 181); the owner ruled in #1667 that the line is the naming, so the gate is 181. The log now holds what 181 tells, and his escort of Jaime is a role step at 188.",
       "Chronicles (#1663): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
-      "Chronicles (#1663): his first story keeps him a soldier at 181 and gives him no command, as his role steps do (owner, 2026-11-28); the context of Roose’s “a soldier of iron loyalty” in Jaime V was not read. Italian “schinieri” for his steel greaves is assumed."
+      "Chronicles (#1663): his first story keeps him a soldier at 181 and gives him no command, as his role steps do (owner, 2026-11-28); the context of Roose’s “a soldier of iron loyalty” in Jaime V was not read. Italian “schinieri” for his steel greaves is assumed.",
+      "Role step, books only, 216 (#1751): \"Captain of the escort riding back to the Dreadfort\". Jaime IX (A Storm of Swords 72): Jaime watches Steelshanks Walton and his men prepare to leave King's Landing with a girl who claims to be Arya Stark, to be presented to Roose and Ramsay Bolton at the Dreadfort (chapter synopsis). The text does not name the girl. Jaime VII (206) lists him as appearing with no scene of his own in the synopsis. Episode 34 (\"Oathkeeper\", which lists Jaime IX among its chapters) only orders it. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses, show scenes from the Game of Thrones Wiki."
     ]
   },
   "axell-florent": {

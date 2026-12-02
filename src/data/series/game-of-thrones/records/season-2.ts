@@ -1982,6 +1982,18 @@ export const season2: ThronesSaga = {
             en: 'Sworn sword of Catelyn Stark',
           },
         },
+        // Stage 4 (#1751): Jaime gives her his Valyrian steel sword and sends
+        // her to find Sansa and keep her safe, in "Oathkeeper" (episode 34)
+        // and Jaime IX of A Storm of Swords (chapter 216), where she names
+        // the sword Oathkeeper.
+        {
+          episode: 34,
+          chapter: 216,
+          value: {
+            it: 'Mandata da Jaime Lannister a cercare Sansa Stark',
+            en: 'Sent by Jaime Lannister to find Sansa Stark',
+          },
+        },
       ],
       log: {
         it: 'Vince il torneo di re Renly battendo Loras Tyrell, e come ricompensa chiede un posto nella sua guardia.',
@@ -1998,6 +2010,14 @@ export const season2: ThronesSaga = {
         // pit, and she leaves with him, in "The Bear and the Maiden Fair"
         // (episode 27) and Jaime VI (chapter 188, #1637).
         { episode: 27, chapter: 188, value: 'alive' },
+        // Stage 4 (#1751), books only: Jaime has her arrested and taken to a
+        // tower cell when Loras Tyrell draws on her at the Red Keep, in Jaime
+        // VII (chapter 206), and has her brought before him and sends her on
+        // her way in Jaime IX (chapter 216). The show never holds her: "Two
+        // Swords" (episode 31), which adapts Jaime VII, and "Oathkeeper"
+        // (34), which adapts Jaime IX, only order the two entries.
+        { episode: 31, chapter: 206, source: 'chapter', value: 'imprisoned' },
+        { episode: 34, chapter: 216, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
