@@ -256,6 +256,9 @@ describe('Game of Thrones’ map in the places payload', () => {
       expect(page.open.filter(({ sea }) => sea === pin.region)).toStrictEqual(
         [],
       )
+      // The pinned place is a filed place of the pinned region, so the check
+      // below cannot pass on a misspelt id.
+      expect(regionOf(pin[unit].place)).toBe(pin.region)
       expect(page.open.map(({ id }) => id)).not.toContain(pin[unit].place)
 
       for (const entry of page.covered) {
@@ -279,12 +282,19 @@ describe('Game of Thrones’ map in the places payload', () => {
 
       expect(sentIds(page.regions)).toStrictEqual(landsOpenAt(unit, at))
       expect(page.words?.regions[pin.region]).toBe(pin[locale])
-      expect(first?.chart).not.toBeNull()
+      expect(first, place).toBeDefined()
+      expect(first?.chart, place).toStrictEqual(expect.any(Object))
       expect(region?.name ?? null).toBe(drawnName)
       expect((region?.shapes.length ?? 0) > 0).toBe(drawnName !== null)
     },
   )
 })
+
+/** A filed Game of Thrones place's region; `undefined` for no such place. */
+function regionOf(id: string): string | undefined {
+  const place = THRONES.getPlace(id)
+  return place === undefined ? undefined : THRONES.placeDossierOf(place)?.region
+}
 
 /** Game of Thrones' places page at a bookmark, in a locale. */
 function thronesPlacesPage(

@@ -182,11 +182,15 @@ export function namesOf(
     world.box,
   )
   const lead = here === null ? 0 : 1
-  const wide = scales.across.slice(lead)
-  const tall = scales.down.slice(lead)
+  // Read on demand: a page draws one orientation, and the server renders
+  // only the one it serves, so the other is never placed there (#1736).
   const from = (index: number): ShowsFrom => ({
-    across: wide[index] ?? Infinity,
-    down: tall[index] ?? Infinity,
+    get across() {
+      return scales('across')[lead + index] ?? Infinity
+    },
+    get down() {
+      return scales('down')[lead + index] ?? Infinity
+    },
   })
 
   return {
@@ -207,26 +211,45 @@ export function namesOf(
   }
 }
 
-/** How many placements are kept: a few bookmarks in each language. */
-const KEPT = 64
-/** Placements by every name's spot and every dot, least recently used first. */
-const placements = new Map<string, Record<Orientation, number[]>>()
+/** How many placements are kept: a few bookmarks in each language, each way up. */
+const KEPT = 128
+/** Placements by orientation, every name's spot and every dot, least recently used first. */
+const placements = new Map<string, number[]>()
+
+/** The least scale every name shows from, in one orientation. */
+type ScalesIn = (orientation: Orientation) => number[]
 
 /**
- * The least scale every name shows from, each way up. Placing the names is
- * the chart's costliest step and the same names at the same points always
- * place the same way, so a placement is kept by exactly what it reads: each
- * name's point, length and side, and each dot (#779). A page at a
- * bookmark placed before skips it.
+ * The least scale every name shows from, each way up, placed only when an
+ * orientation is asked for and then once. Placing the names is the chart's
+ * costliest step and the same names at the same points always place the
+ * same way, so a placement is kept by exactly what it reads: the
+ * orientation, each name's point, length and side, and each dot (#779). A
+ * page at a bookmark placed before skips it.
  */
-function scalesEachWay(
+function scalesEachWay(claims: Claims, dots: Point[], box: Box): ScalesIn {
+  const placed: Partial<Record<Orientation, number[]>> = {}
+
+  return (orientation) => {
+    placed[orientation] ??= placementIn(claims, dots, { box, orientation })
+    return placed[orientation]
+  }
+}
+
+/** The world's box, and the orientation names are placed in. */
+interface PlacementOptions {
+  box: Box
+  orientation: Orientation
+}
+
+/** The names' scales in one orientation, kept by what they read. */
+function placementIn(
   claims: Claims,
   dots: Point[],
-  box: Box,
-): Record<Orientation, number[]> {
-  const wide = spotsOf(claims, 'across', box)
-  const tall = spotsOf(claims, 'down', box)
-  const key = JSON.stringify([wide, tall, dots])
+  { box, orientation }: PlacementOptions,
+): number[] {
+  const spots = spotsOf(claims, orientation, box)
+  const key = JSON.stringify([orientation, spots, dots])
   const kept = placements.get(key)
   if (kept !== undefined) {
     placements.delete(key)
@@ -236,10 +259,7 @@ function scalesEachWay(
 
   // Only the gaps between drawn points count: the world's box, which moves
   // them all alike, is in the names' sides alone.
-  const scales = {
-    across: scalesOf(wide, dots, 'across'),
-    down: scalesOf(tall, dots, 'down'),
-  }
+  const scales = scalesOf(spots, dots, orientation)
   placements.set(key, scales)
   if (placements.size > KEPT) {
     placements.delete(placements.keys().next().value ?? key)
