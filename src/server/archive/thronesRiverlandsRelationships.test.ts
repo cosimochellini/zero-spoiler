@@ -101,9 +101,9 @@ describe.each(LOCALES)(
       expect(people('lommy', ch(75))).toContain('hot-pie')
       expect(people('lommy', ch(93))).toContain('gregor-clegane')
       expect(people('lommy', ep(30))).toStrictEqual([])
-      expect(people('lommy', ep(archive.series.episodeCeiling))).toStrictEqual(
-        [],
-      )
+      // The show names him at episode 31, where his show cards open (#1766).
+      expect(people('lommy', ep(31))).toContain('polliver')
+      expect(people('lommy', ep(31))).not.toContain('gregor-clegane')
     })
 
     it('tells Arya’s road from each medium’s side', () => {
