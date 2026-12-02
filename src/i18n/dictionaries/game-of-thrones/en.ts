@@ -28,6 +28,9 @@ export const gameOfThronesEn = {
   'place.order': 'Place {index} of {total}',
   'place.mapAround':
     'Where this place lies, with the regions and places around it up to your bookmark.',
+  // The places page's map counts places too (#1810).
+  'chart.fogPlaces': '{count} places under fog',
+  'chart.fogPlacesOne': '1 place under fog',
   'characters.count':
     '{count} characters, in the order they appear in the show. Characters under fog do not show up in search.',
   'characters.featuredLede': 'The key characters of the story.',

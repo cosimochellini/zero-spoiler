@@ -3351,6 +3351,38 @@ const essos4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Dreadfort (#1769): Myranda's stage-4 cards, the show's alone. "The
+ * Lion and the Rose" (32), the hunt, and "The Laws of Gods and Men" (36),
+ * the raid. The girl they hunt is pending (#1788), so no card names her.
+ */
+const dreadfort4 = {
+  myRamsay32: {
+    character: 'ramsay-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Roose Bolton’s bastard, whose bed she shares. Jealous of another girl Ramsay has bedded, Myranda hunts the girl through the woods with him. Myranda’s arrow brings the girl down, and Ramsay’s dogs tear the girl apart.',
+      it: 'Il bastardo di Roose Bolton, di cui divide il letto. Gelosa di un’altra ragazza che Ramsay si è portato a letto, Myranda le dà la caccia nei boschi insieme a lui. Myranda la ferisce con una freccia, e i cani di Ramsay sbranano la fuggitiva.',
+    },
+  },
+  myTheon32: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+    summary: {
+      en: 'The captive, now Ramsay’s servant Reek, who limps after the hunt and watches the dogs kill the girl.',
+      it: 'Il prigioniero, ora Reek, il servo di Ramsay, che arranca dietro la caccia e guarda i cani uccidere la fuggitiva.',
+    },
+  },
+  myRamsay36: {
+    character: 'ramsay-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Roose Bolton’s son, in bed with Myranda when the ironborn climb the Dreadfort’s walls to free Theon.',
+      it: 'Il figlio di Roose Bolton, a letto con Myranda quando gli uomini di ferro scalano le mura di Forte Terrore per liberare Theon.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -4333,6 +4365,21 @@ export const season3Relationships = {
   // Fair" (27); Reek I of A Dance with Dragons (284) only orders the entry.
   'myranda': [
     { episode: 27, chapter: 284, source: 'episode', value: [bran.myrTheon27] },
+    // Stage 4 (#1769), show only: "The Lion and the Rose" (32) and "The
+    // Laws of Gods and Men" (36). Reek I and II (284 and 292) only order
+    // them.
+    {
+      episode: 32,
+      chapter: 284,
+      source: 'episode',
+      value: [dreadfort4.myRamsay32, dreadfort4.myTheon32],
+    },
+    {
+      episode: 36,
+      chapter: 292,
+      source: 'episode',
+      value: [dreadfort4.myRamsay36, dreadfort4.myTheon32],
+    },
   ],
   // The Wall and beyond (#1656). The show: "Valar Dohaeris" (21) and "Walk
   // of Punishment" (23). The books: Jon I (151) and II (159).
