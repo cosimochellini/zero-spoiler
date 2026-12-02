@@ -4477,8 +4477,8 @@ export const season1Chronicles = {
       [31, 211],
       { it: 'Il libro della Guardia reale', en: 'The book of the Kingsguard' },
       {
-        it: 'Con le nozze ormai vicine, Joffrey discute della sicurezza con [[jaime-lannister|Jaime]] e con [[meryn-trant|ser Meryn Trant]]. Il re si vanta di sfamare il popolo e di aver vinto la guerra, e Meryn gli dà ragione; Jaime fa notare che a sfamare la città sono i Tyrell e che [[stannis-baratheon|Stannis]] è ancora vivo. Joffrey sfoglia il libro che racconta la storia della Guardia reale, ironizza sul fatto che qualcuno si sia scordato di scrivere le grandi imprese dello zio, e chiede come possa Jaime servire con una mano sola.',
-        en: 'With the wedding near, Joffrey discusses its security with [[jaime-lannister|Jaime]] and [[meryn-trant|Ser Meryn Trant]]. The king boasts that he keeps the people fed and that he won the war, and Meryn agrees; Jaime points out that the Tyrells feed the city and that [[stannis-baratheon|Stannis]] is still alive. Joffrey leafs through the book of the Kingsguard’s history, sneers that someone forgot to record his uncle’s great deeds, and asks how Jaime can serve with one hand.',
+        it: 'Con le nozze ormai vicine, Joffrey discute della sicurezza con [[jaime-lannister|Jaime]] e con [[meryn-trant|ser Meryn Trant]]. Il re si vanta di sfamare il popolo e di aver vinto la guerra, e Meryn gli dà ragione; Jaime fa notare che a sfamare la città sono i Tyrell e che [[stannis-baratheon|Stannis]] è ancora vivo. Joffrey sfoglia il libro che racconta la storia della Guardia reale, ironizza sul fatto che qualcuno si sia scordato di scrivere le grandi imprese di Jaime, e chiede come possa Jaime servire con una mano sola.',
+        en: 'With the wedding near, Joffrey discusses its security with [[jaime-lannister|Jaime]] and [[meryn-trant|Ser Meryn Trant]]. The king boasts that he keeps the people fed and that he won the war, and Meryn agrees; Jaime points out that the Tyrells feed the city and that [[stannis-baratheon|Stannis]] is still alive. Joffrey leafs through the book of the Kingsguard’s history, sneers that someone forgot to record Jaime’s great deeds, and asks how Jaime can serve with one hand.',
       },
     ),
     onScreen(
@@ -4751,8 +4751,8 @@ export const season1Chronicles = {
       [33, 206],
       { it: 'Le lezioni del nonno', en: 'Lessons from his grandfather' },
       {
-        it: 'Con la morte di [[joffrey-baratheon|Joffrey]], l’erede al trono è Tommen. Tommen va a rendere omaggio al corpo del fratello nel Grande Tempio di Baelor, dove veglia la madre, [[cersei-lannister|Cersei]]. C’è anche il nonno, [[tywin-lannister|Tywin]], che comincia subito a insegnare a Tommen le qualità di un buon re. Poi Tywin porta Tommen fuori dal tempio, mentre lo zio [[jaime-lannister|Jaime]] entra per raggiungere Cersei.',
-        en: 'With [[joffrey-baratheon|Joffrey]] dead, Tommen is the heir to the throne. Tommen pays his respects to his brother’s body in the Great Sept of Baelor, where his mother [[cersei-lannister|Cersei]] keeps watch. His grandfather [[tywin-lannister|Tywin]] is there too, and at once begins to teach Tommen the qualities of a good king. Then Tywin leads Tommen out of the sept, as his uncle [[jaime-lannister|Jaime]] comes in to Cersei.',
+        it: 'Con la morte di [[joffrey-baratheon|Joffrey]], l’erede al trono è Tommen. Tommen va a rendere omaggio al corpo del fratello nel Grande Tempio di Baelor, dove veglia la madre, [[cersei-lannister|Cersei]]. C’è anche il nonno, [[tywin-lannister|Tywin]], che comincia subito a insegnare a Tommen le qualità di un buon re. Poi Tywin porta Tommen fuori dal tempio, mentre [[jaime-lannister|Jaime]] entra per raggiungere Cersei.',
+        en: 'With [[joffrey-baratheon|Joffrey]] dead, Tommen is the heir to the throne. Tommen pays his respects to his brother’s body in the Great Sept of Baelor, where his mother [[cersei-lannister|Cersei]] keeps watch. His grandfather [[tywin-lannister|Tywin]] is there too, and at once begins to teach Tommen the qualities of a good king. Then Tywin leads Tommen out of the sept, as [[jaime-lannister|Jaime]] comes in to Cersei.',
       },
     ),
     onScreen(
