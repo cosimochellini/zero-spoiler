@@ -5325,6 +5325,31 @@ describe.each(LOCALES)(
       )
     })
 
+    it.each([
+      // Sansa vanishes at 32: no card keeps her match current (#1795 review).
+      {
+        owner: 'bronn',
+        person: 'tyrion-lannister',
+        stale: /is to marry Sansa/u,
+      },
+      {
+        owner: 'olenna-tyrell',
+        person: 'sansa-stark',
+        stale: /mean to wed her/u,
+      },
+      { owner: 'shae', person: 'sansa-stark', stale: /she serves/u },
+    ] as const)(
+      'drops Sansa’s match from $owner’s show card on $person at 32',
+      ({ owner, person, stale }) => {
+        const summary = (episode: number): string | undefined =>
+          wordsOf([owner, person], ep(episode), 'en')?.summary
+
+        expect(summary(31)).toMatch(stale)
+        expect(summary(32)).toBeDefined()
+        expect(summary(32)).not.toMatch(stale)
+      },
+    )
+
     it('opens Cersei’s books 206 card on Jaime with his return, not his capture', () => {
       const card = wordsOf(
         ['cersei-lannister', 'jaime-lannister'],

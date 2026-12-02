@@ -3107,6 +3107,20 @@ export const season3Relationships = {
         kingsLanding.oleLorasBooks,
       ],
     },
+    // "The Lion and the Rose" (32): Sansa vanishes, and the match the
+    // Tyrells wanted with her ends (#1795 review).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        kingsLanding.oleTywin,
+        kingsLanding.oleCerseiBride,
+        kingsLanding.oleLorasBetrothed,
+        kingsLanding.oleTyrion,
+        kingsLanding4.oleSansaGone,
+      ],
+    },
     // Stage 4 (#1763). The show: "Oathkeeper" (34), the new match. The
     // books: Tyrion VIII (204), the king's death.
     {

@@ -20642,6 +20642,24 @@ const brotherhood3 = {
  * `season-4.relationships.ts`.
  */
 const kingsLanding4 = {
+  // "The Lion and the Rose" (32): the arrest at the wedding feast, and
+  // Sansa gone that night (#1795 review).
+  brnTyrionArrested: {
+    character: 'tyrion-lannister',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'His employer, arrested at the wedding feast for the king’s murder.',
+      it: 'Il suo datore di lavoro, arrestato al banchetto di nozze per l’omicidio del re.',
+    },
+  },
+  shaSansaVanished: {
+    character: 'sansa-stark',
+    type: { en: 'Mistress', it: 'Padrona' },
+    summary: {
+      en: 'The Stark girl she served, Tyrion’s wife. Sansa vanished on the night of the wedding feast.',
+      it: 'La ragazza Stark che ha servito, moglie di Tyrion. Sansa è sparita la notte del banchetto di nozze.',
+    },
+  },
   // Tyrion, both media
   tyrJoffreyCup: {
     character: 'joffrey-baratheon',
@@ -29040,6 +29058,13 @@ export const season1Relationships = {
       source: 'episode',
       value: [kingsLanding3.brnTyrionAdvice, kingsLanding3.brnPodShow],
     },
+    // "The Lion and the Rose" (32): the match is made and Sansa gone.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [kingsLanding4.brnTyrionArrested, kingsLanding3.brnPodShow],
+    },
     {
       episode: 21,
       chapter: 148,
@@ -29180,7 +29205,7 @@ export const season1Relationships = {
         kingsLanding4.shaTyrionShip,
         kingsLanding4.shaBronnShip,
         kingsLanding4.shaCerseiSpots,
-        kingsLanding3.shaSansaCares,
+        kingsLanding4.shaSansaVanished,
         kingsLanding3.shaVarysDiamonds,
       ],
     },
