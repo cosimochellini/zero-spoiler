@@ -467,6 +467,13 @@ his own record, and a books-only role step at site chapter 201 says who he is
 (#1619). Hizdahr zo Loraq, Brown Ben Plumm and Meereen's petitioners wait for an
 explicit naming signal.
 
+The Dreadfort (#1753) files no record of its own: its new names are given by a
+lawful source only past the stage. It legitimises Ramsay Snow as Ramsay Bolton
+at episode 38 and chapter 216, gives Theon Greyjoy the name Reek, Game of
+Thrones' first `epithet`, and his embassy to Moat Cailin, and gives Myranda
+Ramsay's bed and House Bolton in the show. Ramsay and Theon keep the id and name
+they open with.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -711,8 +718,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 4                                                                                       |
 | Line drawings          | 375, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1310                                                                                    |
-| Affiliation steps      | 312                                                                                     |
+| Dated timelines        | 1313                                                                                    |
+| Affiliation steps      | 313                                                                                     |
 | Status steps           | 481                                                                                     |
 | Later visits to places | 16                                                                                      |
 

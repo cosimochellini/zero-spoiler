@@ -88,6 +88,7 @@ const EXPECTED: Record<string, Expected> = {
       'allRegions',
       'chronicle',
       'copy',
+      'epithet',
       'form',
       'landmark',
       'log',

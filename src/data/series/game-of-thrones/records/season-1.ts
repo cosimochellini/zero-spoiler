@@ -3708,9 +3708,9 @@ export const season1: ThronesSaga = {
         // ironborn handed Theon to Ramsay, and Yara means to sail for the
         // Dreadfort to bring him home. Catelyn VI of A Storm of Swords
         // (chapter 193): Roose tells Robb that Ramsay holds Theon at the
-        // Dreadfort and shows him a strip of his skin. The show's torture,
-        // gelding and the name Reek are told in the books only in A Dance
-        // with Dragons, so neither is filed here.
+        // Dreadfort and shows him a strip of his skin. The show's torture
+        // and gelding are told in the books only in A Dance with Dragons, so
+        // neither is filed here; the name Reek is his epithet (#1753).
         {
           episode: 30,
           chapter: 193,
@@ -3719,6 +3719,26 @@ export const season1: ThronesSaga = {
             en: 'Ramsay Snow’s prisoner at the Dreadfort',
           },
         },
+        // Stage 4 (#1753): Ramsay sends him to the ironborn holding Moat
+        // Cailin as Theon Greyjoy, to offer them terms, and the garrison
+        // surrenders, in "The Mountain and the Viper" (episode 38) and Reek
+        // II of A Dance with Dragons (chapter 292), past the stage (#852).
+        {
+          episode: 38,
+          chapter: 292,
+          value: {
+            it: 'Inviato di Ramsay agli uomini di ferro di Moat Cailin',
+            en: 'Ramsay’s envoy to the ironborn at Moat Cailin',
+          },
+        },
+      ],
+      // Stage 4 (#1753): the name his captor gives him. In "Mhysa" (episode
+      // 30) Ramsay tells him he smells and gives him the name, and beats him
+      // until he says it (Game of Thrones Wiki, the episode). The books
+      // tell it in Reek I of A Dance with Dragons (chapter 284), past the
+      // stage (#852), as the Dreadfort's visit does.
+      epithet: [
+        { episode: 30, chapter: 284, value: { it: 'Reek', en: 'Reek' } },
       ],
       log: {
         it: 'Accompagna Lord Stark all’esecuzione di un disertore dei Guardiani della notte. Al ritorno è con i ragazzi quando trovano una lupa morta e i suoi cuccioli, e vorrebbe ucciderli.',

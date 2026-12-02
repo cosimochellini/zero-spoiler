@@ -40531,6 +40531,66 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24790",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24790",
       "contentSha256": "da1903a43c13f063650cd92aae3d37df2207a8e7e02b2731020d14682755b7bb"
+    },
+    "got-en-Walda_Bolton-729385.json": {
+      "locale": "en",
+      "title": "Walda Bolton",
+      "revision": 729385,
+      "revisionDate": "2026-02-09T12:09:36Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Walda_Bolton",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=729385",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729385",
+      "contentSha256": "b38d0636047e3be5b9d617d32e38e4e2dbb5c0670232ae23835beb380e5a4eec"
+    },
+    "got-en-Tansy-728471.json": {
+      "locale": "en",
+      "title": "Tansy",
+      "revision": 728471,
+      "revisionDate": "2026-02-05T08:51:25Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Tansy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728471",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728471",
+      "contentSha256": "5bbfc8bcbd54a3ba736c14d54da8fde9fb7532e38214e65d28cb50df599d7a08"
+    },
+    "got-en-Ralf_Kenning-728207.json": {
+      "locale": "en",
+      "title": "Ralf Kenning",
+      "revision": 728207,
+      "revisionDate": "2026-02-05T06:59:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Ralf_Kenning",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728207",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728207",
+      "contentSha256": "fd15c9406355b106f5a02dfbb0a8cceba7372614388969d92bb5cdd6d5f6cbec"
+    },
+    "got-en-Adrack_Humble-728187.json": {
+      "locale": "en",
+      "title": "Adrack Humble",
+      "revision": 728187,
+      "revisionDate": "2026-02-05T05:43:56Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Adrack_Humble",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728187",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728187",
+      "contentSha256": "8d212b1b720129f1c979d4ee65fb5f4f9c53dea6d06d3768d43dad5540dd910b"
+    },
+    "iaf-en-Walda_Frey_(daughter_of_Merrett)-25126.json": {
+      "locale": "en",
+      "title": "Walda Frey (daughter of Merrett)",
+      "revision": 25126,
+      "revisionDate": "2022-03-10T21:02:19Z",
+      "url": "https://iceandfire.fandom.com/wiki/Walda_Frey_%28daughter_of_Merrett%29",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25126",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25126",
+      "contentSha256": "5cea9973140aee1ba0bbee1fc0e343ca7de1018bec3621dce70ea3e95d4aba60"
+    },
+    "iaf-en-Ralf_Kenning-27295.json": {
+      "locale": "en",
+      "title": "Ralf Kenning",
+      "revision": 27295,
+      "revisionDate": "2025-02-17T14:01:17Z",
+      "url": "https://iceandfire.fandom.com/wiki/Ralf_Kenning",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27295",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27295",
+      "contentSha256": "6a0958ecf4550c9c6814d997bbfeea07cb17e6b8dfa4842768efbf60747a7f69"
     }
   }
 }
