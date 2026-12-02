@@ -992,7 +992,11 @@
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
         "got-en-Second_Sons_(episode)-740340.json",
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
-        "got-en-Mhysa-740189.json"
+        "got-en-Mhysa-740189.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Mockingbird-740196.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-The_Children-740200.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1021,7 +1025,9 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_47",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_50",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_52"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_52",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_65",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74"
         ]
       }
     },
@@ -2183,7 +2189,12 @@
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
         "got-en-Second_Sons_(episode)-740340.json",
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
-        "got-en-Mhysa-740189.json"
+        "got-en-Mhysa-740189.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Mockingbird-740196.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-The_Children-740200.json",
+        "iaf-en-Polliver-15135.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2195,7 +2206,9 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_47",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_50",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_52"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_52",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_65",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74"
         ]
       }
     },
@@ -3439,12 +3452,16 @@
         "got-en-Polliver-728356.json",
         "got-en-What_Is_Dead_May_Never_Die-740166.json",
         "got-en-Garden_of_Bones_(episode)-729784.json",
-        "iaf-en-Polliver-15135.json"
+        "iaf-en-Polliver-15135.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Lommy-729365.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_26"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_26",
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_30",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74"
         ]
       }
     },
@@ -3457,7 +3474,9 @@
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_26"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_26",
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_30",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74"
         ]
       }
     },
@@ -3529,7 +3548,8 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_30",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_38",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62"
         ]
       }
     },
@@ -3546,7 +3566,7 @@
       }
     },
     "lommy": {
-      "sources": ["got-en-Lommy-729365.json"],
+      "sources": ["got-en-Lommy-729365.json", "got-en-Two_Swords-748948.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
