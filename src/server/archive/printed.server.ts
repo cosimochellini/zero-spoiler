@@ -83,6 +83,20 @@ export function wordsOf(
 }
 
 /**
+ * The names of the regions these words are, in the reader's locale, for a
+ * series that labels its words itself: only those, as `wordsOf` names them.
+ * `undefined` for a series its copy labels (One Piece), whose pages send
+ * none.
+ */
+export function regionNamesOf(
+  regions: string[],
+  r: Reader,
+): Partial<Record<string, string>> | undefined {
+  const words = placeWordsOf(r.archive.series.slug)
+  return words.dictionary ? undefined : labelled(words.regions, regions, r)
+}
+
+/**
  * The names of these regions, in the reader's locale, for the series whose
  * copy labels its other place words (One Piece): only those, so a page never
  * names a sea the reader has not opened (#993). `undefined` for a series that

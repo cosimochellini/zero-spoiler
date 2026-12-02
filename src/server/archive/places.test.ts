@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
+import { POINTS } from '~/data/series/game-of-thrones/map/points'
 import { chartPointOf } from '~/data/series/one-piece/chart'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { MapRegionView } from '~/lib/view/map'
+import type { PlaceChartView } from '~/lib/view/places'
 import {
   opHandleOf as handleOf,
   opPeekPort as peekPort,
@@ -10,6 +12,7 @@ import {
 } from '~/test/archive'
 import { loadedSeries, ONE_PIECE_LOADED as ONE_PIECE } from '~/test/series'
 
+import { type PlacePage, placePage } from './placePage.server'
 import { placesPage as gotPlacesPage } from './places.server'
 import { readerFor } from './reader.server'
 
@@ -289,6 +292,153 @@ describe('Game of Thrones’ map in the places payload', () => {
     },
   )
 })
+
+/**
+ * A place open at the first episode and the first chapter (the pins above):
+ * its page carries the map at every bookmark that sets one, and with it every
+ * region and place the reader has reached, as any open place's page does.
+ */
+const ALWAYS_OPEN = 'haunted-forest'
+
+type Locale = 'en' | 'it'
+
+/** Where a place's page is asked for: the bookmark and the locale. */
+interface PageAsk {
+  bookmark: Bookmark
+  locale: Locale
+}
+
+/** A covered place's page, as the parts the fog decides. */
+interface CoveredPage {
+  chart: unknown
+  keys: string[]
+  /** The words given that the page carries, each as a whole string. */
+  leaks: string[]
+  open: boolean
+}
+
+/** A place's map, as the parts the fog decides. */
+interface PageMap {
+  /** The place at `here`. */
+  here: string | undefined
+  /** The words given that the page carries, each as a whole string. */
+  leaks: string[]
+  /** Each sent region's name, by id; `null` for none. */
+  names: Record<string, null | string>
+  /** The point of the place at `here`. */
+  point: unknown
+  route: string[]
+  /** How many shapes each sent region has, by id. */
+  shapes: Record<string, number>
+}
+
+/** A pinned region's name in a locale; `undefined` for no pin. */
+function pinnedName(region: string, locale: Locale): string | undefined {
+  return REGION_PINS.find((pin) => pin.region === region)?.[locale]
+}
+
+describe('Game of Thrones’ map on a place’s page', () => {
+  it.each(REGION_CASES)(
+    'sends nothing of a region or its first place before it: $label',
+    ({ locale, pin, unit }) => {
+      const { place } = pin[unit]
+      const ask = { bookmark: bookmarkIn(unit, pin[unit].at - 1), locale }
+      const name = THRONES.getPlace(place)?.name[locale] ?? place
+
+      // The pinned place is a filed place of the pinned region, so the
+      // checks below cannot pass on a misspelt id.
+      expect(regionOf(place)).toBe(pin.region)
+      // Its own page: the slot's four keys, and no map.
+      expect(coveredPageOf(place, ask, [name, pin.region])).toStrictEqual({
+        chart: null,
+        keys: ['handle', 'kind', 'revealedAtChapter', 'revealedAtEpisode'],
+        leaks: [],
+        open: false,
+      })
+
+      // Another place's map: no name, outline or point of the region.
+      const other = pageMapOf(ALWAYS_OPEN, ask, [pin[locale], pin.region])
+
+      expect(Object.keys(other.names).toSorted(byText)).toStrictEqual(
+        landsOpenAt(unit, pin[unit].at - 1),
+      )
+      expect(other.leaks).toStrictEqual([])
+      expect(other.route).not.toContain(place)
+    },
+  )
+
+  it.each(REGION_CASES)(
+    'draws and names a region with its first place: $label',
+    ({ drawnName, locale, pin, unit }) => {
+      const { at, place } = pin[unit]
+      const map = pageMapOf(place, { bookmark: bookmarkIn(unit, at), locale })
+      const lands = landsOpenAt(unit, at)
+
+      expect(map.here).toBe(place)
+      expect(map.point).toStrictEqual(POINTS[place])
+      // Every land drawn is named in the locale; the sea is never drawn.
+      expect(map.names).toStrictEqual(
+        Object.fromEntries(lands.map((id) => [id, pinnedName(id, locale)])),
+      )
+      expect(map.names[pin.region] ?? null).toBe(drawnName)
+      expect((map.shapes[pin.region] ?? 0) > 0).toBe(drawnName !== null)
+    },
+  )
+})
+
+/** A Game of Thrones place's page; `undefined` for a ship or no page. */
+function thronesPlacePage(
+  id: string,
+  { bookmark, locale }: PageAsk,
+): PlacePage | undefined {
+  const page = placePage(id, readerFor(THRONES, bookmark, locale))
+  return page !== undefined && 'detail' in page ? page : undefined
+}
+
+/** Which of these words a payload carries as a whole string. */
+function leaksIn(payload: unknown, words: string[]): string[] {
+  const sent = JSON.stringify(payload)
+  return words.filter((word) => sent.includes(JSON.stringify(word)))
+}
+
+/** A place's page under fog, as the parts the fog decides. */
+function coveredPageOf(id: string, ask: PageAsk, words: string[]): CoveredPage {
+  const page = thronesPlacePage(id, ask)
+  const slot = page?.detail.slot
+
+  return {
+    chart: page?.detail.chart,
+    keys:
+      slot?.open === false ? Object.keys(slot.covered).toSorted(byText) : [],
+    leaks: leaksIn(page, words),
+    open: slot?.open ?? true,
+  }
+}
+
+/** A page with no map, read as an empty one. */
+const NO_MAP: PlaceChartView = { fogged: 0, here: -1, route: [] }
+
+/** A place's map, as the parts the fog decides. */
+function pageMapOf(id: string, ask: PageAsk, words: string[] = []): PageMap {
+  const page = thronesPlacePage(id, ask)
+  // No map: no place, no region and no route.
+  const chart = page?.detail.chart ?? NO_MAP
+  const regions = chart.regions ?? []
+  const here = chart.route[chart.here]
+
+  return {
+    here: here?.id,
+    leaks: leaksIn(page, words),
+    names: Object.fromEntries(
+      regions.map((region) => [region.id, region.name ?? null]),
+    ),
+    point: here?.at,
+    route: chart.route.map((stop) => stop.id),
+    shapes: Object.fromEntries(
+      regions.map((region) => [region.id, region.shapes.length]),
+    ),
+  }
+}
 
 /** A filed Game of Thrones place's region; `undefined` for no such place. */
 function regionOf(id: string): string | undefined {

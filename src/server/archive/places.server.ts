@@ -29,10 +29,7 @@ export function placesPage(r: Reader): PlacesView {
   const words = wordsOf(open, r)
   const opened = r.archive.regionsFor(open.map(({ sea }) => sea))
   const seas = seasOf(opened, r)
-  const regions = sentRegionsOf(opened, r)?.map((region) => {
-    const name = words?.regions[region.id]
-    return name === undefined ? region : { ...region, name }
-  })
+  const regions = namedRegionsOf(opened, words?.regions, r)
 
   return {
     // The ships sail the world map; a series without one has none to draw.
@@ -60,13 +57,29 @@ export function placesPage(r: Reader): PlacesView {
  * not reached is never sent. `undefined` for a world that draws its own,
  * and for a series without the map.
  */
-export function sentRegionsOf(
+function sentRegionsOf(
   opened: Set<string>,
   r: Reader,
 ): MapRegionView[] | undefined {
   return r.archive.series.features.worldMap ?
       r.archive.regionShapesFor?.(opened)
     : undefined
+}
+
+/**
+ * The opened regions' outlines (`sentRegionsOf`), each named from `names`
+ * where it has one: the series' own words for the regions the reader has
+ * reached, and no other (#1781, #1737).
+ */
+export function namedRegionsOf(
+  opened: Set<string>,
+  names: Partial<Record<string, string>> | undefined,
+  r: Reader,
+): MapRegionView[] | undefined {
+  return sentRegionsOf(opened, r)?.map((region) => {
+    const name = names?.[region.id]
+    return name === undefined ? region : { ...region, name }
+  })
 }
 
 /** The sagas these stops are filed under, in route order, named. */
