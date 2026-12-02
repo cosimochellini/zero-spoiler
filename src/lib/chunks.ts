@@ -15,6 +15,7 @@ export const LANDING_CHUNKS = {
  * the router's wait for it before hydrating is no extra round trip.
  */
 export const MAP_CHUNKS: Partial<Record<string, string>> = {
+  'game-of-thrones': 'components/maps/game-of-thrones/index.ts',
   'one-piece': 'components/maps/one-piece/index.ts',
 }
 

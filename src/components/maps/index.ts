@@ -17,6 +17,10 @@ import { loadOrReload, MAP_RELOADED } from '~/lib/reloadOnce'
  * downloads beside the entry.
  */
 const WORLDS: Partial<Record<string, () => Promise<MapWorld>>> = {
+  'game-of-thrones': async () => {
+    const { MAP } = await import('./game-of-thrones')
+    return MAP
+  },
   'one-piece': async () => {
     const { MAP } = await import('./one-piece')
     return MAP

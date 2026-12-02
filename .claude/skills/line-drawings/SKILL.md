@@ -1,6 +1,6 @@
 ---
 name: line-drawings
-description: How Zero Spoiler's line drawings are made, checked and audited, so every icon on the site reads as one set. Load it before drawing, redrawing, reviewing or auditing any drawing in src/data/series/<series>/art (One Piece's characters, redrawings, devil fruits, places, arcs and ships; Hunter x Hunter's arcs, characters, places and Nen abilities; Game of Thrones' characters, places and seasons), and before writing an issue that asks for one.
+description: How Zero Spoiler's line drawings are made, checked and audited, so every icon on the site reads as one set. Load it before drawing, redrawing, reviewing or auditing any drawing in src/data/series/<series>/art (One Piece's characters, redrawings, devil fruits, places, arcs and ships; Hunter x Hunter's arcs, characters, places and Nen abilities; Game of Thrones' characters, places and seasons) or a series' world map regions, and before writing an issue that asks for one.
 ---
 
 # Zero Spoiler line drawings
@@ -288,6 +288,40 @@ To bring a whole arc or kind up to the bar:
    the missing stages, the rules (this skill) and How to verify (`art:sheet`
    before and after, `npm run check`, crest and tile screenshots).
 4. One PR per child issue.
+
+## Map
+
+A series' world map is line art of the same hand: Game of Thrones' regions in
+`src/data/series/game-of-thrones/map/regions.ts` (#1734). One Piece's sea
+chart is Oda's world, set by the owner (#728), and keeps its own geometry.
+
+- **Your own drawing.** Draw the coasts by eye, loose and recognisable, never
+  surveyed. No map from the books, the show or a wiki goes under your shapes,
+  as a trace or as a grid to copy points from (owner, #1732).
+- **The house stroke and tints.** A region carries its `kind`, and the engine
+  draws it in the house style: land walled in the red-tinted `wall`, the sea
+  in waves, the fog as cloud (`SeaChartDrawing.tsx`, `SeaChartWorld.styles.ts`).
+  A region carries geometry alone: no colour, stroke or fill of its own.
+- **One region per dossier word.** Each `region` a place dossier uses has
+  exactly one entry, keyed by that word, so it can open alone. The table is
+  typed by the series' vocabulary, so a new word does not typecheck until it
+  has its shape; `map/regions.test.ts` pins the list.
+- **How a region is drawn.** Polygons only (`{ points }`): the phone's upright
+  view projects each point, so the fill stays upright; a `{ d }` path turns
+  its fill pattern with it. Two neighbours share each border as one run of
+  points, read forwards by one and backwards by the other (`ring`, `back`),
+  so they meet with no gap. Islands are extra polygons of their region; a
+  landmark on land (the Wall) is a thin polygon of its region. The sea goes
+  first in the table, so land is drawn over its coast. Each region has a
+  `label` point inside it, where its name is written.
+- **The box.** 1600×800, the default, so the framing constants in
+  `chartGeometry.ts` and `chartView.ts` hold. A larger box scales them.
+- **Server-only.** The geometry stays in the series' `map/` folder, read by
+  its archive alone; the client's world (`src/components/maps/<series>/`)
+  holds the box and framing and no region.
+- **The sheet.** Render the whole map and every region alone over the fog for
+  the owner, and put it in the pull request (#1734's sheet is
+  `docs/media/game-of-thrones-map-sheet.svg`).
 
 ## Pitfalls
 
