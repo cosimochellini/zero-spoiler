@@ -5859,6 +5859,40 @@ const kingsLanding4 = {
       it: 'Il cavaliere mercenario che deve sposare.',
     },
   },
+
+  // Round 1 (#1795)
+  macLorasSon: {
+    character: 'loras-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, the Knight of Flowers.',
+      it: 'Suo figlio, il Cavaliere di Fiori.',
+    },
+  },
+  osmJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King he guarded', it: 'Re che proteggeva' },
+    summary: {
+      en: 'The king he was to keep alive on the walls during the battle. He died at his wedding feast.',
+      it: 'Il re che doveva tenere in vita sulle mura durante la battaglia. È morto al suo banchetto di nozze.',
+    },
+  },
+  halJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King who ennobled him', it: 'Re che lo ha nominato lord' },
+    summary: {
+      en: 'The king who named him a lord for the wildfire. He died at his wedding feast.',
+      it: 'Il re che lo ha nominato lord per l’altofuoco. È morto al suo banchetto di nozze.',
+    },
+  },
+  daiJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King she was sent to', it: 'Re da cui è stata mandata' },
+    summary: {
+      en: 'The king she and Ros were hired out to as a gift. He made Ros beat her, and he died at his wedding feast.',
+      it: 'Il re da cui lei e Ros sono state mandate in dono. Ha costretto Ros a picchiarla, ed è morto al suo banchetto di nozze.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season2Relationships = {
@@ -5895,6 +5929,18 @@ export const season2Relationships = {
       source: 'episode',
       value: [
         kingsLanding.daiJoffrey,
+        kingsLanding3.daiRosDead,
+        kingsLanding.daiTyrionSent,
+      ],
+    },
+    // Stage 4 (#1763, round 1): the king dies at his wedding feast, "The
+    // Lion and the Rose" (32).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        kingsLanding4.daiJoffreyDead,
         kingsLanding3.daiRosDead,
         kingsLanding.daiTyrionSent,
       ],
@@ -5938,6 +5984,13 @@ export const season2Relationships = {
       chapter: 139,
       source: 'chapter',
       value: [kingsLanding.halJoffreyLord, kingsLanding.halTyrionWounded],
+    },
+    // Stage 4 (#1763, round 1): Tyrion VIII (204), the king's death.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [kingsLanding4.halJoffreyDead, kingsLanding.halTyrionWounded],
     },
   ],
   // Books only: Tyrion X (chapter 118), where Varys offers Shae a place in
@@ -5983,6 +6036,17 @@ export const season2Relationships = {
       value: [
         kingsLanding.osmTyrionOrder,
         kingsLanding.osmJoffreyGuard,
+        kingsLanding.osmCersei,
+      ],
+    },
+    // Stage 4 (#1763, round 1): Tyrion VIII (204), the king's death.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding.osmTyrionOrder,
+        kingsLanding4.osmJoffreyDead,
         kingsLanding.osmCersei,
       ],
     },
@@ -8565,7 +8629,7 @@ export const season2Relationships = {
       value: [
         kingsLanding4.macTyrionJudge,
         kingsLanding4.macMargaeryWidow,
-        stormlands.macLoras,
+        kingsLanding4.macLorasSon,
       ],
     },
   ],

@@ -512,6 +512,13 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'garlan-tyrell',
       'lollys-stokeworth',
       'olenna-tyrell',
+      'meryn-trant',
+      'ilyn-payne',
+      'boros-blount',
+      'arys-oakheart',
+      'osmund-kettleblack',
+      'hallyne',
+      'daisy',
     ],
   },
   { group: 'Dorne’s visitors', issue: '#1764', owners: [] },
@@ -4786,19 +4793,26 @@ describe.each(LOCALES)(
       )
     })
 
-    it('tells the king’s death on one card in both media at 32 and 204', () => {
-      expect(said('joffrey-baratheon', 'tyrion-lannister', ep(32))).toBe(
-        said('joffrey-baratheon', 'tyrion-lannister', ch(204)),
-      )
-      expect(said('tyrion-lannister', 'joffrey-baratheon', ep(32))).toBe(
-        said('tyrion-lannister', 'joffrey-baratheon', ch(204)),
-      )
-      expect(said('cersei-lannister', 'joffrey-baratheon', ep(32))).toBe(
-        said('cersei-lannister', 'joffrey-baratheon', ch(204)),
-      )
-    })
+    // The same card at both bookmarks, and not missing at either.
+    it.each([
+      { owner: 'joffrey-baratheon', person: 'tyrion-lannister' },
+      { owner: 'tyrion-lannister', person: 'joffrey-baratheon' },
+      { owner: 'cersei-lannister', person: 'joffrey-baratheon' },
+      { owner: 'meryn-trant', person: 'joffrey-baratheon' },
+      { owner: 'ilyn-payne', person: 'joffrey-baratheon' },
+    ])(
+      'tells the king’s death on $owner’s one card for $person at 32 and 204',
+      ({ owner, person }) => {
+        const card = said(owner, person, ep(32))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ch(204))).toBe(card)
+      },
+    )
 
     it('sends the show’s Shae to a ship and keeps the books’ in the castle', () => {
+      expect(said('tyrion-lannister', 'shae', ep(32))).toBeDefined()
+      expect(said('tyrion-lannister', 'shae', ch(204))).toBeDefined()
       expect(said('tyrion-lannister', 'shae', ep(32))).not.toBe(
         said('tyrion-lannister', 'shae', ch(204)),
       )
@@ -4806,30 +4820,263 @@ describe.each(LOCALES)(
       expect(people('shae', ch(213))).not.toContain('bronn')
     })
 
-    it('turns Tywin and Shae to the past tense at 40 and 221', () => {
-      for (const owner of [
-        'tyrion-lannister',
-        'kevan-lannister',
-        'pycelle',
-        'varys',
-        'shae',
-      ]) {
-        for (const [last, at] of [
-          [ep(39), ep(40)],
-          [ch(220), ch(221)],
-        ] as const) {
-          expect(people(owner, last), owner).not.toStrictEqual(
-            people(owner, at),
-          )
-          expect(people(owner, at), owner).toContain('tywin-lannister')
-        }
-      }
-      for (const owner of ['tyrion-lannister', 'tywin-lannister', 'varys']) {
-        expect(said(owner, 'shae', ep(40)), owner).toBe(
-          said(owner, 'shae', ch(221)),
-        )
-      }
+    it.each([
+      // owner, person, the medium, and the words its card says at 40 or
+      // 221 and not one number before: Tywin killed, Shae strangled
+      {
+        owner: 'tyrion-lannister',
+        person: 'tywin-lannister',
+        unit: 'episode',
+        en: 'crossbow',
+        it: 'balestra',
+      },
+      {
+        owner: 'tyrion-lannister',
+        person: 'tywin-lannister',
+        unit: 'chapter',
+        en: 'crossbow',
+        it: 'balestra',
+      },
+      {
+        owner: 'tyrion-lannister',
+        person: 'shae',
+        unit: 'episode',
+        en: 'strangles',
+        it: 'strangola',
+      },
+      {
+        owner: 'tyrion-lannister',
+        person: 'shae',
+        unit: 'chapter',
+        en: 'strangles',
+        it: 'strangola',
+      },
+      {
+        owner: 'cersei-lannister',
+        person: 'tywin-lannister',
+        unit: 'episode',
+        en: 'Tyrion kills him',
+        it: 'Tyrion lo uccide',
+      },
+      {
+        owner: 'cersei-lannister',
+        person: 'tywin-lannister',
+        unit: 'chapter',
+        en: 'Tyrion kills him',
+        it: 'Tyrion lo uccide',
+      },
+      {
+        owner: 'tywin-lannister',
+        person: 'tyrion-lannister',
+        unit: 'episode',
+        en: 'crossbow',
+        it: 'balestra',
+      },
+      {
+        owner: 'tywin-lannister',
+        person: 'tyrion-lannister',
+        unit: 'chapter',
+        en: 'crossbow',
+        it: 'balestra',
+      },
+      {
+        owner: 'tywin-lannister',
+        person: 'shae',
+        unit: 'episode',
+        en: 'strangled',
+        it: 'strangolata',
+      },
+      {
+        owner: 'tywin-lannister',
+        person: 'shae',
+        unit: 'chapter',
+        en: 'strangled',
+        it: 'strangolata',
+      },
+      {
+        owner: 'pycelle',
+        person: 'tywin-lannister',
+        unit: 'episode',
+        en: 'killed by Tyrion',
+        it: 'ucciso da Tyrion',
+      },
+      {
+        owner: 'pycelle',
+        person: 'tywin-lannister',
+        unit: 'chapter',
+        en: 'killed by Tyrion',
+        it: 'ucciso da Tyrion',
+      },
+      {
+        owner: 'varys',
+        person: 'tywin-lannister',
+        unit: 'episode',
+        en: 'killed by Tyrion',
+        it: 'ucciso da Tyrion',
+      },
+      {
+        owner: 'varys',
+        person: 'tywin-lannister',
+        unit: 'chapter',
+        en: 'killed by Tyrion',
+        it: 'ucciso da Tyrion',
+      },
+      {
+        owner: 'varys',
+        person: 'shae',
+        unit: 'episode',
+        en: 'strangled',
+        it: 'strangolata',
+      },
+      {
+        owner: 'varys',
+        person: 'shae',
+        unit: 'chapter',
+        en: 'strangled',
+        it: 'strangolata',
+      },
+      {
+        owner: 'shae',
+        person: 'tyrion-lannister',
+        unit: 'episode',
+        en: 'strangled',
+        it: 'strangolata',
+      },
+      {
+        owner: 'shae',
+        person: 'tyrion-lannister',
+        unit: 'chapter',
+        en: 'strangled',
+        it: 'strangolata',
+      },
+      {
+        owner: 'kevan-lannister',
+        person: 'tywin-lannister',
+        unit: 'chapter',
+        en: 'crossbow',
+        it: 'balestra',
+      },
+    ] as const)(
+      'tells on $owner’s $unit card for $person what happened at 40 and 221',
+      (row) => {
+        const [last, at] =
+          row.unit === 'episode' ? [ep(39), ep(40)] : [ch(220), ch(221)]
+        const words = row[locale]
+
+        expect(said(row.owner, row.person, at)).toContain(words)
+        expect(said(row.owner, row.person, last) ?? '').not.toContain(words)
+      },
+    )
+
+    it('keeps Kevan’s stage-4 cards to the books, where Tywin’s death is his', () => {
+      expect(said('kevan-lannister', 'tywin-lannister', ep(30))).toBeDefined()
+      expect(said('kevan-lannister', 'tywin-lannister', ep(40))).toBe(
+        said('kevan-lannister', 'tywin-lannister', ep(30)),
+      )
+      expect(said('kevan-lannister', 'tywin-lannister', ch(221))).toBeDefined()
     })
+
+    it.each([
+      // owner, the medium and number of a one-medium snapshot, a person on it
+      { owner: 'tyrion-lannister', unit: 'episode', at: 32, person: 'shae' },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'episode',
+        at: 34,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'episode',
+        at: 38,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'chapter',
+        at: 210,
+        person: 'oberyn-martell',
+      },
+      { owner: 'tyrion-lannister', unit: 'chapter', at: 214, person: 'shae' },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 40,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 214,
+        person: 'gregor-clegane',
+      },
+      {
+        owner: 'tywin-lannister',
+        unit: 'episode',
+        at: 36,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'tywin-lannister',
+        unit: 'chapter',
+        at: 216,
+        person: 'gregor-clegane',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 35,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 216,
+        person: 'tommen-baratheon',
+      },
+      { owner: 'bronn', unit: 'episode', at: 37, person: 'tyrion-lannister' },
+      { owner: 'pycelle', unit: 'chapter', at: 221, person: 'gregor-clegane' },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 32,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 221,
+        person: 'tywin-lannister',
+      },
+      { owner: 'daisy', unit: 'episode', at: 32, person: 'joffrey-baratheon' },
+      {
+        owner: 'boros-blount',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+    ] as const)(
+      'keeps $owner’s $unit $at card for $person out of the other medium',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, unit === 'episode' ? ep(at) : ch(at))
+        const others =
+          unit === 'episode' ?
+            [ch(197), ch(210), ch(221), ch(225)]
+          : [ep(31), ep(36), ep(40)]
+
+        expect(card).toBeDefined()
+
+        for (const other of others) {
+          expect(said(owner, person, other)).not.toBe(card)
+        }
+      },
+    )
 
     it.each([
       // owner, the medium, the number of a snapshot, a person it adds there
@@ -5023,6 +5270,12 @@ describe.each(LOCALES)(
         at: 34,
         person: 'tommen-baratheon',
       },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 32,
+        person: 'cersei-lannister',
+      },
     ] as const)(
       'opens $owner’s $unit $at snapshot with $person',
       ({ owner, unit, at, person }) => {
@@ -5046,12 +5299,6 @@ describe.each(LOCALES)(
         unit: 'chapter',
         at: 210,
         person: 'tyrion-lannister',
-      },
-      {
-        owner: 'kevan-lannister',
-        unit: 'episode',
-        at: 40,
-        person: 'tywin-lannister',
       },
       {
         owner: 'kevan-lannister',
@@ -5090,6 +5337,61 @@ describe.each(LOCALES)(
         at: 204,
         person: 'joffrey-baratheon',
       },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 216,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 32,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'ilyn-payne',
+        unit: 'episode',
+        at: 32,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'ilyn-payne',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'boros-blount',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'hallyne',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      { owner: 'daisy', unit: 'episode', at: 32, person: 'joffrey-baratheon' },
     ] as const)(
       'rewords $owner’s card in its $unit $at snapshot for $person',
       ({ owner, unit, at, person }) => {

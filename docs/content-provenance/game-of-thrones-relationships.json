@@ -2008,8 +2008,15 @@
         "got-en-The_Kingsroad-743072.json",
         "got-en-You_Win_or_You_Die-748332.json",
         "iaf-en-Ilyn_Payne-27095.json",
-        "iaf-en-Sansa_I_-_A_Game_of_Thrones-24668.json"
-      ]
+        "iaf-en-Sansa_I_-_A_Game_of_Thrones-24668.json",
+        "got-en-The_Lion_and_the_Rose-740191.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60"
+        ]
+      }
     },
     "barristan-selmy": {
       "sources": [
@@ -2424,14 +2431,27 @@
         "got-en-Meryn_Trant-746536.json",
         "got-en-The_Pointy_End-749071.json",
         "iaf-en-Joffrey_I_Baratheon-27368.json",
-        "iaf-en-Meryn_Trant-25362.json"
-      ]
+        "iaf-en-Meryn_Trant-25362.json",
+        "got-en-The_Lion_and_the_Rose-740191.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60"
+        ]
+      }
     },
     "boros-blount": {
       "sources": [
         "iaf-en-Barristan_Selmy-25348.json",
         "iaf-en-Boros_Blount-27123.json"
-      ]
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60"
+        ]
+      }
     },
     "mandon-moore": {
       "sources": [
@@ -2443,7 +2463,13 @@
       "sources": [
         "iaf-en-Arys_Oakheart-27313.json",
         "iaf-en-Barristan_Selmy-25348.json"
-      ]
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60"
+        ]
+      }
     },
     "lancel-lannister": {
       "sources": [
@@ -2591,8 +2617,7 @@
         "got-en-Fire_and_Blood-723065.json",
         "got-en-Kevan_Lannister-736314.json",
         "got-en-The_Pointy_End-749071.json",
-        "iaf-en-Kevan_Lannister-23666.json",
-        "got-en-The_Children-740200.json"
+        "iaf-en-Kevan_Lannister-23666.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2821,7 +2846,8 @@
         "got-en-The_North_Remembers-740163.json",
         "got-en-What_Is_Dead_May_Never_Die-740166.json",
         "got-en-Garden_of_Bones-740167.json",
-        "got-en-The_Climb-740184.json"
+        "got-en-The_Climb-740184.json",
+        "got-en-The_Lion_and_the_Rose-740191.json"
       ]
     },
     "jacelyn-bywater": {
@@ -2842,7 +2868,8 @@
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_20",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_49",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_65"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_65",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60"
         ]
       }
     },
@@ -2863,7 +2890,8 @@
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_49",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_59"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_59",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60"
         ]
       }
     },

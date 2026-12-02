@@ -20681,7 +20681,7 @@ const kingsLanding4 = {
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
       en: 'His brother, who visits him in his cell and admits that Cersei asked him to kill him. Tyrion convinces him he did not murder Joffrey.',
-      it: 'Suo fratello, che va a trovarlo in cella e gli confessa che Cersei gli ha chiesto di ucciderlo. Tyrion lo convince di non aver ucciso Joffrey.',
+      it: 'Suo fratello, che va a trovarlo in cella. Jaime confessa che Cersei gli ha chiesto di uccidere Tyrion, e Tyrion lo convince di non aver ucciso Joffrey.',
     },
   },
   tyrPodLoyal: {
@@ -20736,8 +20736,8 @@ const kingsLanding4 = {
     character: 'jaime-lannister',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His brother. He gives up his white cloak to save Tyrion’s life, and begs him to plead for mercy and keep quiet.',
-      it: 'Suo fratello. Rinuncia al mantello bianco per salvargli la vita, e lo supplica di chiedere pietà e di tacere.',
+      en: 'His brother. To save Tyrion’s life he offers their father to leave the Kingsguard and be his heir, and begs Tyrion to plead for mercy and keep quiet.',
+      it: 'Suo fratello. Per salvare la vita a Tyrion offre al padre di lasciare la Guardia reale e diventare il suo erede, e supplica Tyrion di chiedere pietà e di tacere.',
     },
   },
   tyrCerseiWitness: {
@@ -20809,8 +20809,8 @@ const kingsLanding4 = {
     character: 'shae',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'His lover, still hidden in the castle. Varys has warned him he will tell the queen the truth about her if asked, so Tyrion means to marry her to a knight.',
-      it: 'La sua amante, ancora nascosta nel castello. Varys lo ha avvertito che, se la regina glielo chiede, le dirà la verità su di lei, così Tyrion pensa di darla in moglie a un cavaliere.',
+      en: 'His lover, still hidden in the castle. Varys has warned Tyrion that he will tell the queen the truth about Shae if she asks. So Tyrion means to marry her to a knight.',
+      it: 'La sua amante, ancora nascosta nel castello. Varys ha avvertito Tyrion che, se la regina lo interrogherà, le dirà la verità su Shae. Così Tyrion pensa di darla in moglie a un cavaliere.',
     },
   },
   tyrKevanCell: {
@@ -20922,7 +20922,7 @@ const kingsLanding4 = {
     character: 'varys',
     type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
     summary: {
-      en: 'The eunuch who testified against him. At Jaime’s demand he finds a ship to take Tyrion out of the city.',
+      en: 'The eunuch who testified against him. At Jaime’s request he finds a ship to take Tyrion out of the city.',
       it: 'L’eunuco che ha testimoniato contro di lui. Su richiesta di Jaime trova una nave per portare Tyrion fuori dalla città.',
     },
   },
@@ -21179,8 +21179,8 @@ const kingsLanding4 = {
     character: 'margaery-tyrell',
     type: { en: 'Betrothed', it: 'Promessa sposa' },
     summary: {
-      en: 'His brother’s widow. She slipped into his chambers at night to win him over, and once he is crowned she is to marry him.',
-      it: 'La vedova di suo fratello. Si è intrufolata di notte nelle sue stanze per conquistarlo, e dopo l’incoronazione dovrà sposarlo.',
+      en: 'His brother’s widow. She slipped into his chambers at night to win him over, and now that he is crowned she is to marry him.',
+      it: 'La vedova di suo fratello. Si è intrufolata di notte nelle sue stanze per conquistarlo, e ora che lui è stato incoronato dovrà sposarlo.',
     },
   },
   // Tommen, the books
@@ -21388,7 +21388,7 @@ const kingsLanding4 = {
     character: 'tyrion-lannister',
     type: { en: 'Fugitive', it: 'Fuggiasco' },
     summary: {
-      en: 'The dwarf he testified against at the trial. At Jaime’s demand Varys finds a ship to take him out of the city.',
+      en: 'The dwarf he testified against at the trial. At Jaime’s request Varys finds a ship to take him out of the city.',
       it: 'Il nano contro cui ha testimoniato al processo. Su richiesta di Jaime, Varys trova una nave per portarlo fuori dalla città.',
     },
   },
@@ -21629,6 +21629,74 @@ const kingsLanding4 = {
     summary: {
       en: 'The king who once wanted him drowned. He died at his wedding feast.',
       it: 'Il re che un tempo voleva farlo annegare. È morto al suo banchetto di nozze.',
+    },
+  },
+
+  // Round 1 (#1795): the cards that turn Joffrey to the past tense on
+  // the Kingsguard's and the King's Justice's pages, and the stale cards
+  // replaced on Tyrion's, Tywin's, Kevan's and Loras's.
+  tyrTywinCombat: {
+    character: 'tywin-lannister',
+    type: { en: 'Father and judge', it: 'Padre e giudice' },
+    summary: {
+      en: 'His father, who presides over the trial. Tyrion has refused his terms and demanded a trial by combat.',
+      it: 'Suo padre, che presiede il processo. Tyrion ne ha respinto le condizioni e ha chiesto un processo per combattimento.',
+    },
+  },
+  tywCerseiMourns: {
+    character: 'cersei-lannister',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who wants Tyrion dead for her son’s murder.',
+      it: 'Sua figlia, che vuole la morte di Tyrion per l’omicidio del figlio.',
+    },
+  },
+  kevJaimeBack: {
+    character: 'jaime-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew, back in King’s Landing as Lord Commander of the Kingsguard.',
+      it: 'Suo nipote, tornato ad Approdo del Re come lord comandante della Guardia reale.',
+    },
+  },
+  lorCerseiBetrothed: {
+    character: 'cersei-lannister',
+    type: { en: 'Intended bride', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen regent, whom Lord Tywin means him to marry.',
+      it: 'La regina reggente, che lord Tywin vuole fargli sposare.',
+    },
+  },
+  lorMargaeryWidow: {
+    character: 'margaery-tyrell',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, widowed at her wedding feast when the king died.',
+      it: 'Sua sorella, rimasta vedova al banchetto di nozze quando il re è morto.',
+    },
+  },
+  kgJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king he guarded as a knight of the Kingsguard. He died at his wedding feast.',
+      it: 'Il giovane re che proteggeva come cavaliere della Guardia reale. È morto al suo banchetto di nozze.',
+    },
+  },
+  merJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king, on whose order he struck Sansa. He died at his wedding feast.',
+      it: 'Il giovane re, per ordine del quale ha colpito Sansa. È morto al suo banchetto di nozze.',
+    },
+  },
+  ilyJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king, who ordered him to behead Eddard Stark. He died at his wedding feast.',
+      it: 'Il giovane re, che gli ha ordinato di decapitare Eddard Stark. È morto al suo banchetto di nozze.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -27534,7 +27602,7 @@ export const season1Relationships = {
         kingsLanding4.tyrOberynOffer,
         kingsLanding4.tyrJaimeLeft,
         kingsLanding4.tyrCerseiMountain,
-        kingsLanding4.tyrTywinTrial,
+        kingsLanding4.tyrTywinCombat,
       ],
     },
     {
@@ -28247,7 +28315,7 @@ export const season1Relationships = {
         kingsLanding4.tywOberynJudge,
         kingsLanding4.tywJoffreyDead,
         kingsLanding4.tywTyrionAccused,
-        kingsLanding3.tywCerseiBed,
+        kingsLanding4.tywCerseiMourns,
       ],
     },
     {
@@ -28259,7 +28327,7 @@ export const season1Relationships = {
         kingsLanding4.tywTyrionTrial,
         kingsLanding4.tywShaeWitness,
         kingsLanding4.tywOberynJudge,
-        kingsLanding3.tywCerseiBed,
+        kingsLanding4.tywCerseiMourns,
       ],
     },
     {
@@ -29154,6 +29222,25 @@ export const season1Relationships = {
         crown.ilyJoffrey,
         crown.ilyRobertDead,
       ],
+    },
+    // Stage 4 (#1763, round 1): the king dies at his wedding feast, "The
+    // Lion and the Rose" (32) and Tyrion VIII (204).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        crown.ilyMarillion,
+        crown.ilyNed,
+        kingsLanding4.ilyJoffreyDead,
+        crown.ilyRobertDead,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [crown.ilyNed, kingsLanding4.ilyJoffreyDead, crown.ilyRobertDead],
     },
   ],
   'barristan-selmy': [
@@ -30156,9 +30243,9 @@ export const season1Relationships = {
       chapter: 204,
       source: 'episode',
       value: [
-        kingsLanding3.lorSansaPlans,
+        kingsLanding4.lorCerseiBetrothed,
         kingsLanding3.lorOlenna,
-        stormlands2.lorMargaeryHand,
+        kingsLanding4.lorMargaeryWidow,
         kingsLanding4.lorJoffreyFeast,
         kingsLanding3.lorRenlyDead,
       ],
@@ -30169,7 +30256,7 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         kingsLanding4.lorBrienneDoubt,
-        kingsLanding3.lorMargaeryBook,
+        kingsLanding4.lorMargaeryWidow,
         stormlands2.lorRenlyDeadBook,
         stormlands2.lorMace,
         kingsLanding4.lorJoffreyDead,
@@ -30192,6 +30279,18 @@ export const season1Relationships = {
       chapter: 68,
       value: [crown.merSansa, crown.merJoffrey, crown.merArya, crown.merSyrio],
     },
+    // Stage 4 (#1763, round 1): the king dies at his wedding feast, "The
+    // Lion and the Rose" (32) and Tyrion VIII (204). Both media.
+    {
+      episode: 32,
+      chapter: 204,
+      value: [
+        crown.merSansa,
+        kingsLanding4.merJoffreyDead,
+        crown.merArya,
+        crown.merSyrio,
+      ],
+    },
   ],
   // Boros and Mandon open in the show at episode 19, Arys never: their
   // stage-1 links are the books'.
@@ -30202,6 +30301,18 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         crown.kgJoffrey,
+        crown.kgBarristanLaugh,
+        crown.kgJaime,
+        crown.kgRobertDead,
+      ],
+    },
+    // Stage 4 (#1763, round 1): Tyrion VIII (204), the king's death.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding4.kgJoffreyDead,
         crown.kgBarristanLaugh,
         crown.kgJaime,
         crown.kgRobertDead,
@@ -30228,6 +30339,13 @@ export const season1Relationships = {
       chapter: 58,
       source: 'chapter',
       value: [crown.kgJoffrey, crown.kgBarristan, crown.kgJaime],
+    },
+    // Stage 4 (#1763, round 1): Tyrion VIII (204), the king's death.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [kingsLanding4.kgJoffreyDead, crown.kgBarristan, crown.kgJaime],
     },
   ],
   'lancel-lannister': [
@@ -30551,8 +30669,8 @@ export const season1Relationships = {
       chapter: 70,
       value: [crown.kevTywin, crown.kevJaime, crown.kevTyrionHand],
     },
-    // Stage 4 (#1763). The books: Tyrion IX (210). Both media: Tywin's
-    // death, "The Children" (40) and Tyrion XI (221).
+    // Stage 4 (#1763). The books: Tyrion IX (210) and Tywin's death in
+    // Tyrion XI (221). The show has no Kevan in season 4.
     {
       episode: 36,
       chapter: 210,
@@ -30560,16 +30678,17 @@ export const season1Relationships = {
       value: [
         kingsLanding4.kevTyrionCell,
         kingsLanding4.kevTywinLoyal,
-        crown.kevJaime,
+        kingsLanding4.kevJaimeBack,
       ],
     },
     {
       episode: 40,
       chapter: 221,
+      source: 'chapter',
       value: [
         kingsLanding4.kevTywinKilled,
         kingsLanding4.kevTyrionFled,
-        crown.kevJaime,
+        kingsLanding4.kevJaimeBack,
       ],
     },
   ],
