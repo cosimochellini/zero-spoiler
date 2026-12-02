@@ -5,6 +5,13 @@ import { stop } from '~/test/fixtures'
 import { MAP } from '.'
 
 describe('Game of Thrones’ world', () => {
+  it('holds its box alone: no region, no decor, no route', () => {
+    expect(MAP.box).toStrictEqual({ width: 1600, height: 800 })
+    expect(MAP).not.toHaveProperty('regions')
+    expect(MAP).not.toHaveProperty('decor')
+    expect(MAP).not.toHaveProperty('route')
+  })
+
   it('opens on the whole box before any place is reached', () => {
     expect(MAP.openingOf([], null, [])).toStrictEqual({
       x: 0,

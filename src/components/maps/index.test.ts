@@ -53,13 +53,4 @@ describe('the worlds’ cache', () => {
       box: { width: 1600, height: 800 },
     })
   })
-
-  it('loads Game of Thrones’ with its box alone: no region, no decor', async () => {
-    const world = await loadMapWorld('game-of-thrones')
-
-    expect(world).toMatchObject({ box: { width: 1600, height: 800 } })
-    expect(world).not.toHaveProperty('regions')
-    expect(world).not.toHaveProperty('decor')
-    expect(world).not.toHaveProperty('route')
-  })
 })

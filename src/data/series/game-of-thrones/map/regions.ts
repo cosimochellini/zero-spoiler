@@ -65,80 +65,88 @@ function ring(...runs: Run[]): Run {
 // tip, P the Reach's and the Stormlands' with Dorne, Q Cape Wrath's tip.
 
 /** Beyond the Wall's west coast, from the box's top to A. */
-const BEYOND_WEST = run('40 0, 30 40, 56 84, 44 130, 70 160, 95 178')
+const BEYOND_WEST = run('50 0, 38 40, 70 84, 55 130, 88 160, 119 178')
 /** The Wall, west to east: A to B. */
-const WALL = run('95 178, 180 174, 290 172, 392 170')
+const WALL = run('119 178, 225 174, 362 172, 490 170')
 /** Beyond the Wall's east coast, from B to the box's top. */
-const BEYOND_EAST = run('392 170, 430 150, 470 110, 452 60, 470 0')
+const BEYOND_EAST = run('490 170, 538 150, 588 110, 565 60, 588 0')
 /** The North's west coast, A to C. */
 const NORTH_WEST = run(
-  '95 178, 78 215, 62 262, 72 300, 66 334, 104 356, 150 378',
+  '119 178, 98 215, 78 262, 90 300, 82 334, 130 356, 188 378',
 )
 /** The North's east coast, past the Bay of Seals into the Bite: B to E. */
 const NORTH_EAST = run(
-  '392 170, 420 200, 438 238, 418 264, 402 300, 414 330, 360 352',
+  '490 170, 525 200, 548 238, 522 264, 502 300, 518 330, 450 352',
 )
 /** The Neck, the North's border with the Riverlands: C to D. */
-const NECK = run('150 378, 200 390, 260 386, 318 374')
+const NECK = run('188 378, 250 390, 325 386, 398 374')
 /** The North's border with the Vale: D to E. */
-const NORTH_VALE = run('318 374, 360 352')
+const NORTH_VALE = run('398 374, 450 352')
 /** The Vale's coast, round the Fingers: E to F. */
 const VALE_COAST = run(
-  '360 352, 404 366, 452 396, 428 408, 446 430, 420 452, 432 482, 416 510',
+  '450 352, 505 366, 565 396, 535 408, 558 430, 525 452, 540 482, 520 510',
 )
 /** The Vale's border with the Riverlands, the mountains: D to G. */
-const VALE_WEST = run('318 374, 318 420, 332 466, 312 508')
+const VALE_WEST = run('398 374, 398 420, 415 466, 390 508')
 /** The Vale's border with the Crownlands: G to F. */
-const VALE_SOUTH = run('312 508, 366 516, 416 510')
+const VALE_SOUTH = run('390 508, 458 516, 520 510')
 /** The Riverlands' coast, round Ironman's Bay: C to J. */
-const RIVER_COAST = run('150 378, 116 398, 144 410, 150 430, 126 444, 118 462')
+const RIVER_COAST = run('188 378, 145 398, 180 410, 188 430, 158 444, 148 462')
 /** The Riverlands' border with the Westerlands: J to H. */
-const RIVER_WEST = run('118 462, 176 474, 234 500')
+const RIVER_WEST = run('148 462, 220 474, 292 500')
 /** The Riverlands' border with the Reach: H to I. */
-const RIVER_REACH = run('234 500, 252 510, 272 516')
+const RIVER_REACH = run('292 500, 315 510, 340 516')
 /** The Riverlands' border with the Crownlands: G to I. */
-const RIVER_CROWN = run('312 508, 272 516')
+const RIVER_CROWN = run('390 508, 340 516')
 /** The Westerlands' coast: J to K. */
-const WEST_COAST = run('118 462, 96 490, 84 530, 102 560, 80 590, 92 612')
+const WEST_COAST = run('148 462, 120 490, 105 530, 128 560, 100 590, 115 612')
 /** The Westerlands' border with the Reach: K to H. */
-const WEST_REACH = run('92 612, 150 604, 196 580, 220 540, 234 500')
+const WEST_REACH = run('115 612, 188 604, 245 580, 275 540, 292 500')
 /** The Crownlands' coast, round Blackwater Bay: F to L. */
 const CROWN_COAST = run(
-  '416 510, 424 530, 400 540, 372 548, 386 566, 424 572, 440 596, 428 616',
+  '520 510, 530 530, 500 540, 465 548, 482 566, 530 572, 550 596, 535 616',
 )
 /** The Crownlands' border with the Stormlands: L to M. */
-const CROWN_STORM = run('428 616, 370 612, 300 604')
+const CROWN_STORM = run('535 616, 462 612, 375 604')
 /** The Crownlands' border with the Reach: M to I. */
-const CROWN_REACH = run('300 604, 292 560, 272 516')
+const CROWN_REACH = run('375 604, 365 560, 340 516')
 /** The Stormlands' coast: L to Q. */
-const STORM_COAST = run('428 616, 446 640, 432 668, 448 694, 420 716')
+const STORM_COAST = run('535 616, 558 640, 540 668, 560 694, 525 716')
 /** The Stormlands' border with Dorne: Q to P. */
-const STORM_SOUTH = run('420 716, 350 708, 262 712')
+const STORM_SOUTH = run('525 716, 438 708, 328 712')
 /** The Stormlands' border with the Reach: M to P. */
-const STORM_REACH = run('300 604, 286 650, 262 712')
+const STORM_REACH = run('375 604, 358 650, 328 712')
 /** The Reach's coast: K to O. */
-const REACH_COAST = run('92 612, 72 640, 84 680, 66 712, 92 744, 120 770')
+const REACH_COAST = run('115 612, 90 640, 105 680, 82 712, 115 744, 150 770')
 /** The Reach's border with Dorne: O to P. */
-const REACH_SOUTH = run('120 770, 170 760, 214 736, 262 712')
+const REACH_SOUTH = run('150 770, 212 760, 268 736, 328 712')
 /** Dorne's coast, which only the sea draws while Dorne has no region: Q to O. */
 const DORNE_COAST = run(
-  '420 716, 452 760, 400 784, 320 778, 250 790, 180 776, 120 770',
+  '525 716, 565 760, 500 784, 400 778, 312 790, 225 776, 150 770',
 )
 
 // Essos, from Braavos down the Free Cities' coast, east along the Summer
 // Sea past Slaver's Bay to Qarth, and back along the north coast.
 
-/** The Free Cities' coast, Braavos to Volantis. */
+/**
+ * The Free Cities' coast: Braavos's bay, Pentos's headland, the Sea of
+ * Myrth, the Disputed Lands reaching for Tyrosh and Lys, Volantis at the
+ * river's mouth, down Valyria's peninsula to its tip.
+ */
 const ESSOS_WEST = run(
-  '560 230, 576 300, 560 350, 586 390, 568 430, 590 470, 572 520, 600 560, 582 600, 598 640, 620 690, 680 740, 760 770',
+  '672 232, 676 262, 708 274, 684 296, 670 330, 690 370, 676 410, 694 440, 682 480, 712 500, 740 520, 730 548, 712 576, 694 606, 706 624, 740 640, 762 668, 780 690, 800 712, 812 750, 826 788',
 )
-/** The south coast: Valyria's sea, Slaver's Bay, the Red Waste, Qarth. */
+/**
+ * The south coast: up Valyria's peninsula, Slaver's Bay (Astapor on its
+ * west shore, Yunkai at its head, Meereen on its east), then the Red Waste
+ * narrowing to Qarth at the straits, and up the Jade Sea's coast.
+ */
 const ESSOS_SOUTH = run(
-  '760 770, 840 756, 920 776, 990 762, 1020 720, 1008 670, 1036 620, 1072 592, 1110 580, 1150 604, 1170 650, 1150 700, 1172 760, 1250 744, 1330 730, 1400 746, 1440 780, 1476 792, 1500 770, 1530 730, 1580 700, 1600 690',
+  '826 788, 850 760, 858 722, 900 712, 950 724, 994 704, 1004 660, 1020 612, 1044 574, 1080 552, 1116 560, 1130 600, 1118 650, 1128 700, 1170 724, 1240 720, 1310 736, 1380 744, 1430 760, 1470 784, 1490 790, 1508 772, 1520 740, 1530 700, 1504 660, 1494 612, 1520 560, 1560 520, 1600 500',
 )
 /** The north coast, on the Shivering Sea, Braavos to the box's edge. */
 const ESSOS_NORTH = run(
-  '560 230, 640 190, 720 170, 820 180, 920 150, 1040 140, 1140 110, 1260 130, 1380 100, 1500 120, 1600 96',
+  '672 232, 720 196, 790 176, 880 184, 960 154, 1060 142, 1150 112, 1260 130, 1380 100, 1500 120, 1600 96',
 )
 
 /** A region as the page draws it, less its id, and where its name goes. */
@@ -175,33 +183,33 @@ export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
           CROWN_COAST,
           STORM_COAST,
           DORNE_COAST,
-          run('100 800, 740 800'),
+          run('125 800, 826 800'),
           back(ESSOS_WEST),
           ESSOS_NORTH,
           run('1600 0'),
         ),
       },
     ],
-    label: { at: { x: 506, y: 330 } },
+    label: { at: { x: 610, y: 320 } },
   },
   'beyond-the-wall': land(
-    { x: 250, y: 90 },
-    ring(BEYOND_WEST, WALL, BEYOND_EAST, run('40 0')),
+    { x: 312, y: 90 },
+    ring(BEYOND_WEST, WALL, BEYOND_EAST, run('50 0')),
   ),
   // The North, Bear Island off its coast, and the Wall drawn as a line: a
   // strip as thin as the pen along its north edge.
   'the-north': land(
-    { x: 230, y: 280 },
+    { x: 288, y: 280 },
     ring(WALL, NORTH_EAST, back(NORTH_VALE), back(NECK), back(NORTH_WEST)),
-    run('34 250, 48 244, 54 258, 38 262'),
-    run('95 178, 392 170, 392 177, 95 185'),
+    run('42 250, 60 244, 68 258, 48 262'),
+    run('119 178, 490 170, 490 177, 119 185'),
   ),
   'the-vale': land(
-    { x: 380, y: 440 },
+    { x: 475, y: 440 },
     ring(NORTH_VALE, VALE_COAST, back(VALE_SOUTH), back(VALE_WEST)),
   ),
   'the-riverlands': land(
-    { x: 220, y: 440 },
+    { x: 275, y: 440 },
     ring(
       NECK,
       VALE_WEST,
@@ -213,30 +221,30 @@ export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
   ),
   // Great Wyk, Pyke and Harlaw, off Ironman's Bay.
   'the-iron-islands': land(
-    { x: 58, y: 384 },
-    run('18 398, 36 390, 46 406, 28 414'),
-    run('40 430, 58 422, 68 438, 48 448'),
-    run('72 458, 88 452, 94 468, 76 474'),
+    { x: 72, y: 384 },
+    run('22 398, 45 390, 58 406, 35 414'),
+    run('50 430, 72 422, 85 438, 60 448'),
+    run('90 458, 110 452, 118 468, 95 474'),
   ),
   'the-westerlands': land(
-    { x: 150, y: 545 },
+    { x: 188, y: 545 },
     ring(RIVER_WEST, back(WEST_REACH), back(WEST_COAST)),
   ),
   // King's Landing's land round Blackwater Bay, and Dragonstone off it.
   'the-crownlands': land(
-    { x: 350, y: 572 },
+    { x: 438, y: 572 },
     ring(VALE_SOUTH, CROWN_COAST, CROWN_STORM, CROWN_REACH, back(RIVER_CROWN)),
-    run('458 528, 474 522, 480 536, 464 544'),
+    run('572 528, 592 522, 600 536, 580 544'),
   ),
   // The Stormlands, and Tarth across its strait.
   'the-stormlands': land(
-    { x: 362, y: 664 },
+    { x: 452, y: 664 },
     ring(back(CROWN_STORM), STORM_COAST, STORM_SOUTH, back(STORM_REACH)),
-    run('462 632, 480 628, 486 642, 468 648'),
+    run('578 632, 600 628, 608 642, 585 648'),
   ),
   // The Reach, and the Arbor off its south tip.
   'the-reach': land(
-    { x: 180, y: 680 },
+    { x: 225, y: 680 },
     ring(
       RIVER_REACH,
       back(CROWN_REACH),
@@ -245,15 +253,14 @@ export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
       back(REACH_COAST),
       WEST_REACH,
     ),
-    run('66 772, 84 766, 92 780, 72 788'),
+    run('82 772, 105 766, 115 780, 90 788'),
   ),
-  // Essos from the Free Cities to Qarth, as one region; Tyrosh, Lys and
-  // Valyria off its coasts.
+  // Essos from the Free Cities to Qarth, as one region; Tyrosh and Lys off
+  // the Disputed Lands.
   'essos': land(
-    { x: 1000, y: 400 },
+    { x: 1100, y: 380 },
     ring(ESSOS_WEST, ESSOS_SOUTH, run('1600 96'), back(ESSOS_NORTH)),
-    run('536 650, 552 644, 558 658, 540 664'),
-    run('556 700, 574 694, 580 708, 562 714'),
-    run('770 784, 812 778, 830 792, 790 798'),
+    run('650 588, 666 582, 672 596, 654 602'),
+    run('690 648, 706 642, 712 656, 694 662'),
   ),
 }
