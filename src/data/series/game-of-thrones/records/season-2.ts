@@ -1113,9 +1113,9 @@ export const season2: ThronesSaga = {
     // who knocked the manticore from Daenerys's hands introduces himself
     // as Arstan Whitebeard, Strong Belwas's squire (A Wiki of Ice and Fire,
     // Chapter 63 and the Belwas page). Filed under the name he has in the
-    // stage (owner, 2026-11-22); the stage that reaches the books' later
-    // reveal of who he is folds this record into that character's. The
-    // show has no such character; episode 20 only orders him.
+    // stage (owner, 2026-11-22). The books' later reveal of who he is stays
+    // a dated role step on this record, not a merge (owner, #1619; filed by
+    // #1754). The show has no such character; episode 20 only orders him.
     {
       id: 'arstan-whitebeard',
       kind: 'character',
@@ -2695,7 +2695,31 @@ export const season2: ThronesSaga = {
     'ramsay-snow': {
       relationships: season2Relationships['ramsay-snow'],
       chronicle: season2Chronicles['ramsay-snow'],
-      role: { it: 'Bastardo di Roose Bolton', en: 'Bastard of Roose Bolton' },
+      role: [
+        {
+          episode: 30,
+          chapter: 140,
+          value: {
+            it: 'Bastardo di Roose Bolton',
+            en: 'Bastard of Roose Bolton',
+          },
+        },
+        // Stage 4 (#1753): the crown makes him a Bolton. In "The Mountain
+        // and the Viper" (episode 38) Roose hands him a decree under the
+        // royal seal that makes him a Bolton (Game of Thrones Wiki, the
+        // episode's synopsis and notes); in Jaime IX of A Storm of Swords
+        // (chapter 216) King Tommen signs, before the small council, the
+        // papers that legitimise Ramsay Snow (A Wiki of Ice and Fire,
+        // Chapter 72). The record keeps the id and name it opens with.
+        {
+          episode: 38,
+          chapter: 216,
+          value: {
+            it: 'Ramsay Bolton, figlio legittimato di Roose Bolton',
+            en: 'Ramsay Bolton, Roose Bolton’s legitimised son',
+          },
+        },
+      ],
       log: {
         it: 'I suoi uomini tolgono Grande Inverno agli uomini di ferro e la danno alle fiamme.',
         en: 'His men take Winterfell from the ironborn and set it on fire.',
@@ -3362,7 +3386,34 @@ export const season2: ThronesSaga = {
     'arstan-whitebeard': {
       relationships: season2Relationships['arstan-whitebeard'],
       chronicle: season2Chronicles['arstan-whitebeard'],
-      role: { it: 'Scudiero di Belwas il Forte', en: 'Strong Belwas’s squire' },
+      role: [
+        {
+          episode: 20,
+          chapter: 137,
+          source: 'chapter',
+          value: {
+            it: 'Scudiero di Belwas il Forte',
+            en: 'Strong Belwas’s squire',
+          },
+        },
+        // #1754: who he is. In Daenerys V (site chapter 201) he kills Mero
+        // with his staff, tells Daenerys that he is a knight, and Jorah
+        // knows him for Ser Barristan Selmy, once Lord Commander of the
+        // Kingsguard (A Wiki of Ice and Fire, Chapter 57). The record stays
+        // his own (owner, #1619); the step tells the reveal at its pair,
+        // the books' alone. Episode 21, where the show's Barristan gives his
+        // name to Daenerys in the scene this chapter's reveal becomes, only
+        // orders it.
+        {
+          episode: 21,
+          chapter: 201,
+          source: 'chapter',
+          value: {
+            it: 'Ser Barristan Selmy, giunto da Daenerys sotto falso nome',
+            en: 'Ser Barristan Selmy, who came to Daenerys under a false name',
+          },
+        },
+      ],
       log: {
         it: 'Al porto di Qarth fa cadere dalle mani di Daenerys la scatola con la manticora. Dice di venire dai Sette Regni e che il magistro Illyrio ha mandato lui e Belwas a riportarla a Pentos.',
         en: 'At the port of Qarth he knocks the box with the manticore out of Daenerys’s hands. He says he comes from the Seven Kingdoms, and that Magister Illyrio has sent him and Belwas to bring her back to Pentos.',

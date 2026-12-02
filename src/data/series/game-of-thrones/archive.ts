@@ -93,6 +93,7 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   // each lead as they file it. King's Landing (#1747): the accused, his
   // accuser and the judge who presides at his trial. The Eyrie (#1749): the
   // girl who flees the capital and the man who hides her in the Vale. The
+  // other groups add their own commented blocks below.
   // Wall and beyond (#1752): the brother who holds the Wall, the king who
   // attacks it, and the boy who reaches the cave beyond it.
   'season-4': [
@@ -116,6 +117,13 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jon-snow',
     'mance-rayder',
     'bran-stark',
+    // The Dreadfort (#1753).
+    'ramsay-snow',
+    'theon-greyjoy',
+    // Essos and Meereen (#1754): the queen who stays to rule the city she
+    // took, and the knight she banishes from it.
+    'daenerys-targaryen',
+    'jorah-mormont',
   ],
 }
 

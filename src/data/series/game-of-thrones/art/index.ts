@@ -195,10 +195,10 @@ const PERSON: Stroke[] = [
  * Wall and beyond cast, the brothers of Chett's plot in `wall.ts` and the
  * wildlings in `wildlings.ts` (#1646), its Dragonstone cast in `stormlands.ts`
  * (#1648) and its Bran's road and Theon cast, Myranda, in `north.ts` (#1649).
- * The fourth stage's King's Landing (#1747), Eyrie (#1749) and Wall and
- * beyond (#1752) casts show `PERSON` until their drawing children draw them.
- * `satisfies` rather than an annotation, so `ArtId` below stays the literal
- * keys.
+ * The fourth stage's King's Landing (#1747), Eyrie (#1749), Wall and beyond
+ * (#1752) and Essos and Meereen (#1754) casts show `PERSON` until their
+ * drawing children draw them. `satisfies` rather than an annotation, so
+ * `ArtId` below stays the literal keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -223,6 +223,8 @@ export const DRAWINGS = {
   'taena-merryweather': PERSON,
   // #1749: the fourth stage's Eyrie cast.
   'oswell-kettleblack': PERSON,
+  // #1754: the fourth stage's Essos and Meereen cast.
+  'oznak-zo-pahl': PERSON,
   // #1752: the fourth stage's Wall and beyond cast, with Mag the Mighty,
   // filed in `season-3.ts` for his book gate.
   'mag-the-mighty': PERSON,

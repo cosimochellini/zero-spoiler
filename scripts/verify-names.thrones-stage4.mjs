@@ -16,6 +16,9 @@ import { characters, watch } from './verify-names.thrones.mjs'
 export const THRONES_STAGE_4_TITLES = {
   // #1749, the fourth stage's Eyrie cast.
   'oswell-kettleblack': characters('Oswell Kettleblack'),
+  // #1754, the fourth stage's Essos and Meereen cast. Oznak is named only in
+  // the prose of Barristan Selmy's section.
+  'oznak-zo-pahl': characters('Barristan Selmy'),
   // #1752, the fourth stage's Wall and beyond cast.
   'cotter-pyke': watch('Cotter Pyke'),
 }
@@ -29,6 +32,9 @@ export const THRONES_STAGE_4_KEPT = {
   // #1747, the fourth stage's King's Landing cast. No Italian Wikipedia
   // entry: the name stays as it is until the Mondadori form is checked.
   'taena-merryweather': 'Taena Merryweather',
+  // #1754, the fourth stage's Essos and Meereen cast. Italian Wikipedia names
+  // Oznak only in the prose of Barristan Selmy's section, as the books do.
+  'oznak-zo-pahl': 'Oznak zo Pahl',
   // #1752, the fourth stage's Wall and beyond cast, Mag the Mighty included
   // (filed in season 3 for his book gate). No Italian Wikipedia entry: the
   // forms are the Italian Game of Thrones Wiki's (the show's Karl Tanner,

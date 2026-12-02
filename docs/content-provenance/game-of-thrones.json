@@ -531,7 +531,12 @@
       "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
       "https://gameofthrones.fandom.com/wiki/And_Now_His_Watch_Is_Ended",
       "https://gameofthrones.fandom.com/wiki/The_Climb",
-      "https://gameofthrones.fandom.com/wiki/Myranda"
+      "https://gameofthrones.fandom.com/wiki/Myranda",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_12",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_20"
     ],
     "unverified": [
       "Episode 1: the wikis give the first appearance, not who says the name aloud; check that the name is spoken or clearly given in “Winter Is Coming”.",
@@ -539,10 +544,13 @@
       "Stage-2 steps (#1466): Robb's envoy at 11 / 81 (Catelyn I, from \"The North Remembers\", \"In the books\"); House Greyjoy at 13 / 98 (his baptism in episode 13; Theon II, where he takes his part in Balon's war); Prince of Winterfell at 16 / 120 (\"You'll address me as Prince Theon\", the Game of Thrones Wiki's quote; Bran VI); captured at 20 in the show alone (Dagmer knocks him out for the Boltons), chapter 140 only ordering it. In Theon VI the books leave him struck down in the sack, his fate untold in the stage.",
       "Prince of Winterfell stage (#1473): the kraken on a banner over Winterfell from \"The Old Gods and the New\" (episode 16) and Bran VI (chapter 120), the pins of his \"Prince of Winterfell\" step; back to the kraken in the sea from \"Valar Morghulis\" (episode 20) and Theon VI (chapter 140), where the castle is lost. Not viewed.",
       "Stage-3 steps (#1641): role \"Ramsay Snow's prisoner at the Dreadfort\" at 30 / 193. Show: \"Mhysa\", where Roose tells Walder Frey the ironborn handed Theon to Ramsay and Yara means to march on the Dreadfort to free him (episode synopsis and quotes). Books: Catelyn VI (A Wiki of Ice and Fire's Chapter 49 synopsis, shared cache), where Roose tells Robb that Ramsay holds Theon hostage at the Dreadfort and shows a piece of his skin. Neither the episodes nor the books were viewed.",
-      "Book status captured at 193 (Catelyn VI), the chapter that tells a reader he is alive and held; the show has had him captive since episode 20, so episode 30 only orders it. His torture in season 3, the gelding of \"The Bear and the Maiden Fair\" (27) and the name Reek (\"Mhysa\", 30) are told in the books only in A Dance with Dragons (Reek I, site 284), so none is filed as a step.",
+      "Book status captured at 193 (Catelyn VI), the chapter that tells a reader he is alive and held; the show has had him captive since episode 20, so episode 30 only orders it. His torture in season 3 and the gelding of \"The Bear and the Maiden Fair\" (27) are told in the books only in A Dance with Dragons (Reek I, site 284), so neither is filed as a step; the name Reek is his epithet at 30 / 284 (#1753).",
       "Stage (#1667, owner ruling): the kraken back in the sea at 50/323, when he escapes Winterfell and the Boltons with Sansa in \"Mother's Mercy\" (episode 50) and with Jeyne Poole in Theon I of A Dance with Dragons (chapter 323), so Reek ends as a temporary identity does. The drawing is the 20/140 kraken again. Neither the episode nor the chapter was viewed.",
       "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. Captivity show only (owner, 2026-11-28); the stories sit at Reek I of A Dance with Dragons (284) and call his captor “the young man” until episode 30.",
-      "Chronicles (#1666): the gelding is told at episode 27 on the Theon Greyjoy and Myranda pages (GOT307); the episode synopsis ends with the captor moving in, and episode 30 shows the wound."
+      "Chronicles (#1666): the gelding is told at episode 27 on the Theon Greyjoy and Myranda pages (GOT307); the episode synopsis ends with the captor moving in, and episode 30 shows the wound.",
+      "Epithet \"Reek\", 30 / 284 (#1753): \"Mhysa\" (episode 30), Ramsay tells him he smells, gives him the name and beats him until he says it (Game of Thrones Wiki, Mhysa, synopsis). Books: Reek I of A Dance with Dragons (chapter 12, site 284), where Ramsay's captive knows his name is Reek and the reader learns he is Theon (cached chapter synopsis), past the stage (#852), at the Dreadfort visit's pin. Owner check: `epithet` is a field Game of Thrones files here for the first time, for the owner's ruling that a new name is a dated step on the existing record.",
+      "Role step 38 / 292 (#1753): \"Ramsay's envoy to the ironborn at Moat Cailin\". Show: \"The Mountain and the Viper\" (episode 38), Ramsay sends him as Theon Greyjoy to treat with the garrison, and the ironborn surrender (episode synopsis; set up in \"The Laws of Gods and Men\", 36). Books: Reek II of A Dance with Dragons (chapter 20, site 292), he gives the garrison Ramsay's terms and they yield (cached chapter synopsis), past the stage (#852). The step names Ramsay without a surname, since the show legitimises him later in the same episode. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses and character lists, show scenes from the Game of Thrones Wiki.",
+      "Not stepped (#1753): his refusal to leave with Yara in \"The Laws of Gods and Men\" (36) changes no role or status; he stays `captured`."
     ]
   },
   "luwin": {
@@ -1328,14 +1336,18 @@
       "https://gameofthrones.fandom.com/wiki/Valar_Dohaeris",
       "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_8",
-      "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire"
+      "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper"
     ],
     "unverified": [
       "Episode 3: that he is named aloud and identified as Lord Commander in the war-stories scene.",
       "Italian role wording 'Lord comandante della Guardia Reale' (it.wikipedia capitalisation, dub form not checked).",
       "Drawing stages (#1287): the death in \"Sons of the Harpy\" (episode 44, Fandom ref GOT504), show only; the Arstan Whitebeard stage, books only, at Daenerys V of A Storm of Swords (site chapter 201, AWOIAF not read: unverified), episode 21 only orders it.",
       "Show-only steps (#1639): in \"Valar Dohaeris\" (episode 21) he saves Daenerys in Astapor, gives his name and offers his service (episode synopsis); \"Walk of Punishment\" (episode 23) first shows him in it, advising her with Jorah (Barristan page, GOT303), so role \"Knight in Daenerys's service\" and affiliation \"Daenerys Targaryen's service\" open at 23. The books bring him as Arstan Whitebeard, his own record, and reveal him in Daenerys V (site chapter 201), the scene episode 21 adapts (episode page, \"In the books\"), which orders both.",
-      "Chronicles (#1659): his three show stories (episodes 21, 23, 25) are ordered at site 201, Daenerys V, where the books reveal him, as his show steps are (#852)."
+      "Chronicles (#1659): his three show stories (episodes 21, 23, 25) are ordered at site 201, Daenerys V, where the books reveal him, as his show steps are (#852).",
+      "Books-only steps (#1754): role \"Knight in Daenerys's service\" and affiliation \"Daenerys Targaryen's service\" at site 215, Daenerys VI (Chapter 71 synopsis: she absolves him and he swears his sword to her cause). Daenerys V (201) has him swear and her dismiss him with Jorah, so 201 is not the pin. Episode 38, where the show's Daenerys keeps him and banishes Jorah, only orders them."
     ]
   },
   "syrio-forel": {
@@ -1704,14 +1716,19 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
       "https://iceandfire.fandom.com/wiki/Daenerys_Targaryen",
       "https://gameofthrones.fandom.com/wiki/Razdal_mo_Eraz",
-      "https://gameofthrones.fandom.com/wiki/Daario_Naharis"
+      "https://gameofthrones.fandom.com/wiki/Daario_Naharis",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name"
     ],
     "unverified": [
       "Show wedding is in episode 1 (her gate); the khaleesi step is dated episode 2 only because episodes must strictly increase.",
       "Drawings (#1292): the dragon egg first drawing (wedding gift, episode 1, Daenerys II, site 12) and the pyre stage at episode 10 / chapter 73 (the pin Mirri's pyre stage already uses); dies in episode 73 (Fandom DeathEp, GOT806), the show's alone, ordered at chapter 344. Chapter pins not re-checked on AWOIAF (unreachable in this session). Episodes not viewed.",
       "Role and affiliation steps at 24 / 171 (#1639): she buys the Unsullied and turns them on the masters of Astapor in \"And Now His Watch Is Ended\" and Daenerys III (Chapter 27).",
       "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
-      "Chronicles (#1659): Quaithe’s night visit at 171 and the three ships rest on the Daenerys III synopsis and the Ice and Fire Wiki’s Daenerys page."
+      "Chronicles (#1659): Quaithe’s night visit at 171 and the three ships rest on the Daenerys III synopsis and the Ice and Fire Wiki’s Daenerys page.",
+      "Role step at 35 / 215 (#1754): \"Queen ruling Meereen\". Show: \"First of His Name\", told that Astapor and Yunkai have fallen back into slavery, she decides to stay and rule Meereen (episode synopsis). Books: Daenerys VI (Chapter 71 synopsis), Meereen taken, the news from Astapor's King Cleon, and her choice to stay and rule as queen. The city falls in \"Oathkeeper\" (episode 34) and between Daenerys V and VI in the books; the role pins her choice to rule, not the fall.",
+      "Italian role text \"Regina al governo di Meereen\" is mine."
     ]
   },
   "viserys-targaryen": {
@@ -1768,12 +1785,17 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_8",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_23",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
-      "https://awoiaf.westeros.org/index.php/Grey_Worm"
+      "https://awoiaf.westeros.org/index.php/Grey_Worm",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper"
     ],
     "unverified": [
       "That the show’s episode 1 makes clear he knows the Dothraki well (summary). The books say so at site chapter 4.",
       "Stage and status (#1292): dies at Winterfell in episode 70 (Fandom DeathEp, GOT803), the show's alone, ordered at chapter 344. Episode not viewed.",
-      "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted)."
+      "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
+      "Role step at 38 / 215 (#1754): \"Knight banished by Daenerys\". Show: \"The Mountain and the Viper\", Barristan brings Robert's pardon, Jorah admits informing on her, and she banishes him from Meereen (episode synopsis and its quoted dialogue). Books: Daenerys VI (Chapter 71 synopsis), he does not beg forgiveness and she exiles him on pain of death. Daenerys V (201), where Arstan reveals his spying and she dismisses him with Arstan, is not the pin: she sends both into the sewers and banishes him only in 215.",
+      "Owner check: his single role read \"Exiled knight\" through stages 1 to 3, with no step for his service to Daenerys; this PR turns it into a timeline and adds only the banishment."
     ]
   },
   "illyrio-mopatis": {
@@ -5061,7 +5083,11 @@
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/wiki/Mhysa",
       "https://gameofthrones.fandom.com/wiki/Roose_Bolton",
-      "https://gameofthrones.fandom.com/wiki/Theon_Greyjoy"
+      "https://gameofthrones.fandom.com/wiki/Theon_Greyjoy",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
     ],
     "unverified": [
       "Book gate 140 (Theon VI): the Dreadfort leader takes off his helm and tells Theon his name is Ramsay Snow. Owner check: from Bran V (109) he is at Winterfell as the captive Reek, under that name; Bran II (90) and Bran IV (102) name him only in talk of his crimes. Neither the episodes nor the books were viewed; book chapters are from A Wiki of Ice and Fire's chapter summaries and character lists, read through Firecrawl, which do not say whether a name is said in speech or narration.",
@@ -5072,7 +5098,9 @@
       "Death stage (#1473): \"Battle of the Bastards\" (episode 59, Fandom DeathEp); the books leave him alive, so chapter 344 orders it. Episode not viewed.",
       "Show gate 30 (\"Mhysa\", #1641): Roose tells Walder Frey that \"Ramsay delivered the terms. The Ironborn turned on Theon as we knew they would. ... But Ramsay... well, Ramsay has his own way of doing things\", quoted on the Game of Thrones Wiki's Ramsay Bolton page. #1466 had filed 32, the first episode the page cites for his birth name. In episodes 22 to 27 he is unnamed and credited as \"Boy\" (the same page, \"Behind the scenes\"). Episode not viewed.",
       "Drawing comment (#1649): the knife now dates from \"Mhysa\" (episode 30), the record's show gate since #1641; the boy comes at Theon with a knife through season 3 (GOT307). The drawing is unchanged.",
-      "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed."
+      "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed.",
+      "Role step 38 / 216 (#1753): \"Ramsay Bolton, Roose Bolton's legitimised son\". Show: \"The Mountain and the Viper\" (episode 38), Roose hands him a decree under the royal seal that makes him a Bolton (Game of Thrones Wiki, the episode's synopsis and notes, which say the decree carries the royal seal). Books: Jaime IX (A Storm of Swords 72, site 216), King Tommen signs the papers that legitimise Ramsay Snow before the small council (cached chapter synopsis). The record keeps the id and name it opens with (owner ruling for stage 4). Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses and character lists, show scenes from the Game of Thrones Wiki.",
+      "Not stepped (#1753): the hunt of a servant girl (32), Yara's raid (36) and the taking of Moat Cailin (38) change no role, affiliation or status of his; the books' Moat Cailin is Reek II (292), past the stage."
     ]
   },
   "big-walder-frey": {
@@ -5593,14 +5621,17 @@
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Barristan_Selmy",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_8",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_23",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
     ],
     "unverified": [
       "Books only, gate 137 (Daenerys V, Chapter 63): A Wiki of Ice and Fire's synopsis has Daenerys learn that the old man with the staff, who knocked the manticore out of her hands, is Strong Belwas's squire Arstan Whitebeard, and its Belwas page says Arstan introduces himself and Belwas to her. No earlier chapter of the stage names him. The book was not viewed. The show has no such character; episode 20 only orders him.",
-      "Owner ruling (2026-11-22): filed as a record of his own, under the name and id he has inside the stage, with nothing in his texts that hints at who he is. Plan: when the books reveal that he is Barristan Selmy (A Storm of Swords, a later stage), the stage that reaches the reveal folds this record into Barristan's.",
+      "Owner ruling (2026-11-22): filed as a record of his own, under the name and id he has inside the stage, with nothing in his texts before the reveal that hints at who he is. Owner, #1619: the record stays his own after the reveal too, which is told as a dated step (and a drawing stage, #1762) at its true pair.",
       "Italian: \"Arstan Barbabianca\", from Italian Wikipedia's prose (Barristan Selmy's section of Personaggi); the Mondadori form is assumed to match.",
       "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
-      "Chronicles (#1659): Italian “Sala dell’Estate” for Summerhall is assumed from the Mondadori edition, not checked."
+      "Chronicles (#1659): Italian “Sala dell’Estate” for Summerhall is assumed from the Mondadori edition, not checked.",
+      "Identity step at 201 (#1754), books only: role \"Ser Barristan Selmy, who came to Daenerys under a false name\". A Wiki of Ice and Fire's Chapter 57 synopsis: Arstan kills Mero with his staff, says he is a knight, Jorah recognizes him as Barristan the Bold, and he apologizes for deceiving her and swears his sword to her. The chapter's own text was not read. Episode 21, where the show's Barristan gives his name in the scene the reveal becomes, only orders the step. The show has no Arstan.",
+      "Italian role text \"Ser Barristan Selmy, giunto da Daenerys sotto falso nome\" is mine."
     ]
   },
   "olenna-tyrell": {
@@ -6993,7 +7024,8 @@
       "https://gameofthrones.fandom.com/wiki/Mhysa",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Myranda",
       "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
-      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy"
+      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
+      "https://gameofthrones.fandom.com/wiki/Tansy"
     ],
     "unverified": [
       "Show gate 27 (\"The Bear and the Maiden Fair\"): the Myranda page quotes Violet's \"Myranda knows what she's doing. Let her.\" from the episode. Episode not viewed.",
@@ -7003,7 +7035,8 @@
       "Drawing (#1649): the bed in Theon's prison cell, the one object of her season-3 scene (\"The Bear and the Maiden Fair\", episode 27: she and Violet release Theon from the cross and lay him on a bed, Game of Thrones Wiki, Myranda and Violet). The show gives her nothing of her own in season 3. The headboard, frame and thrown-back blanket are drawn by eye; the episode was not viewed. Nothing of what is done to Theon is drawn.",
       "Stages (#1649): her hunting bow with an arrow at 32 / 284 (\"The Lion and the Rose\": she hunts Tansy with Ramsay and shoots her with an arrow, Game of Thrones Wiki, Myranda; Reek I of A Dance with Dragons, where the books' Ramsay hunts a girl with his dogs, orders it, as the episode page lists). The bow fallen and the arrow apart at 50 / 323 (\"Mother's Mercy\", DeathEp; she corners Sansa with a bow and arrow before Theon throws her from the rampart; Theon I of A Dance with Dragons, chapter 51, where Theon escapes Winterfell, orders it). The record gains a show-only `deceased` at 50 / 323. The bow's shape is drawn by eye; episodes not viewed.",
       "Death stage (#1667): the bow now lies at an angle on the ground in 3/4, its string slack, the arrow apart, because the bow laid flat read as a sliver at 56 px. Drawn by eye.",
-      "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The gelding is told at episode 27 on the Myranda and Theon Greyjoy pages (GOT307)."
+      "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The gelding is told at episode 27 on the Myranda and Theon Greyjoy pages (GOT307).",
+      "Role step and affiliation, show only (#1753): \"Ramsay Snow's lover\" at 36 and House Bolton at 32. \"The Lion and the Rose\" (episode 32), she hunts a servant girl with Ramsay, jealous of her; \"The Laws of Gods and Men\" (36), she shares his bed, so the lover step takes that later, sure pin (#1788 review) (Game of Thrones Wiki, Myranda, which files her with House Bolton). Reek I of A Dance with Dragons (chapter 284) only orders both, as it orders her gate. Episodes not viewed."
     ]
   },
   "astapor": {
@@ -7303,6 +7336,23 @@
       "Affiliation House Kettleblack and the role in Petyr's service: A Wiki of Ice and Fire calls him a man-at-arms in Petyr's service, citing A Feast for Crows' appendix; the role keeps to what Sansa VI shows.",
       "Italian: Personaggi delle Cronache del ghiaccio e del fuoco#Oswell Kettleblack.",
       "Drawing: the shared placeholder bust until the stage-4 drawing child (#1757)."
+    ]
+  },
+  "oznak-zo-pahl": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/Oznak_zo_Pahl",
+      "https://iceandfire.fandom.com/wiki/Oznak_zo_Pahl",
+      "https://gameofthrones.fandom.com/wiki/Oznak_zo_Pahl",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Barristan_Selmy"
+    ],
+    "unverified": [
+      "Book gate 201 (Daenerys V): A Wiki of Ice and Fire's Oznak zo Pahl page quotes Brown Ben Plumm, \"I knew a man, Scarb, this Oznak cut his liver out\", cited to Chapter 57. The quote gives his first name alone; the full name is in the synopsis's narration. The book was not viewed.",
+      "Show: the Meereenese champion of \"Breaker of Chains\" (episode 33), whom Daario kills, is Oznak zo Pahl on the Game of Thrones Wiki, but only in narration and the credits (\"Stunt Performer\"); its one quote is Missandei translating his insults. Owner check: if a line in episode 33 says his name, the record becomes both media's, dead at 33. Episode 33 only orders him.",
+      "Status deceased from his gate: Strong Belwas kills him in the chapter that names him (Chapter 57 synopsis; Ice and Fire Wiki). Affiliation Great Masters (Game of Thrones Wiki infobox; A Wiki of Ice and Fire's categories); the House of Pahl is left out.",
+      "Italian: \"Oznak zo Pahl\", named in the prose of Barristan Selmy's section of Personaggi; \"Grandi Padroni\" not checked against Mondadori.",
+      "Drawing: the shared placeholder bust until the stage-4 drawing child (#1762)."
     ]
   },
   "karl-tanner": {

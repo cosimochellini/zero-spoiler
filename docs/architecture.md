@@ -460,6 +460,20 @@ books' arrest between Jaime VII and IX, start Podrick Payne's road with her,
 which the books tell in Brienne II of _A Feast for Crows_ (site chapter 235,
 #852), and turn Steelshanks Walton's escort back to the Dreadfort.
 
+Essos and Meereen (#1754) add Oznak zo Pahl, the books' alone, with the stage's
+steps of Daenerys Targaryen (ruling Meereen), Jorah Mormont (banished) and Ser
+Barristan Selmy (in Daenerys's service, in the books). Arstan Whitebeard keeps
+his own record, and a books-only role step at site chapter 201 says who he is
+(#1619). Hizdahr zo Loraq, Brown Ben Plumm and Meereen's petitioners wait for an
+explicit naming signal.
+
+The Dreadfort (#1753) files no record of its own: its new names are given by a
+lawful source only past the stage. It legitimises Ramsay Snow as Ramsay Bolton
+at episode 38 and chapter 216, gives Theon Greyjoy the name Reek, Game of
+Thrones' first `epithet`, and his embassy to Moat Cailin, and gives Myranda
+Ramsay's bed and House Bolton in the show. Ramsay and Theon keep the id and name
+they open with.
+
 The Wall and beyond (#1752) adds Karl Tanner, the show's alone and the stage's
 first record in the show; Coldhands and Cotter Pyke, the books' alone; the
 Three-Eyed Raven, filed under the books' "three-eyed crow" with his show name
@@ -710,15 +724,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 375                                                                                     |
-| Characters             | 268                                                                                     |
+| Records                | 376                                                                                     |
+| Characters             | 269                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 379, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 380, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1317                                                                                    |
-| Affiliation steps      | 316                                                                                     |
-| Status steps           | 501                                                                                     |
+| Dated timelines        | 1324                                                                                    |
+| Affiliation steps      | 319                                                                                     |
+| Status steps           | 502                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->
