@@ -96,6 +96,8 @@ const STAGES: {
   { id: 'viserion', episode: 66, chapter: 344, source: 'episode' },
   { id: 'viserion', episode: 70, chapter: 344, source: 'episode', stage: 1 },
   { id: 'rhaegal', episode: 71, chapter: 344, source: 'episode' },
+  // Who Arstan is, the books' alone as his record is, stage 4 (#1762).
+  { id: 'arstan-whitebeard', episode: 21, chapter: 201, source: 'chapter' },
 ]
 
 /**
