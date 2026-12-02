@@ -50,7 +50,7 @@ const STEPS: {
     id: 'myranda',
     en: 'Ramsay Snow’s lover',
     it: 'Amante di Ramsay Snow',
-    episode: 32,
+    episode: 36,
     chapter: 284,
     source: 'episode',
   },

@@ -1413,12 +1413,12 @@ export const season3: ThronesSaga = {
             en: 'Young woman at Theon’s prison',
           },
         },
-        // Stage 4 (#1753): she hunts Tansy with Ramsay near the Dreadfort,
-        // jealous of the girl, in "The Lion and the Rose" (episode 32), and
-        // shares his bed in "The Laws of Gods and Men" (36) (Game of Thrones
-        // Wiki, Myranda).
+        // Stage 4 (#1753): she shares Ramsay's bed in "The Laws of Gods and
+        // Men" (episode 36), the first scene that shows them as lovers; she
+        // hunts a servant girl with him in "The Lion and the Rose" (32)
+        // (Game of Thrones Wiki, Myranda; #1788 review).
         {
-          episode: 32,
+          episode: 36,
           chapter: 284,
           source: 'episode',
           value: { it: 'Amante di Ramsay Snow', en: 'Ramsay Snow’s lover' },
