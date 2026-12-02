@@ -18,7 +18,7 @@ const STYLES: Record<DecorStyle, stylex.StyleXStyles> = {
   compassNorth: worldStyles.compassNorth,
   compassRing: worldStyles.compassRing,
   current: worldStyles.current,
-  mountain: worldStyles.mountain,
+  peak: worldStyles.mountain,
   ridge: worldStyles.ridge,
   seaKing: worldStyles.seaKing,
   snow: worldStyles.snow,

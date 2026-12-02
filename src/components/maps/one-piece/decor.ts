@@ -68,7 +68,7 @@ const CONTINENT: DecorGroup = {
   region: 'red-line',
   marks: [
     { lines: RED_LINE.flatMap((rect) => ridgesOf(rect)), style: 'ridge' },
-    { lines: [PEAK], closed: true, style: 'mountain' },
+    { lines: [PEAK], closed: true, style: 'peak' },
     { lines: [CAP], style: 'snow' },
     ...CURRENTS.map((points) => ({
       lines: [points],

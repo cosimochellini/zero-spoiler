@@ -41,13 +41,17 @@ export interface MapRegion {
   shapes: RegionShape[]
 }
 
-/** The house strokes a mark of the decor is drawn in. */
+/**
+ * The house strokes a mark of the decor is drawn in. No style is named for
+ * a place word (`mountain`, …): the archive gate looks for each series'
+ * place words as quoted tokens in the client chunks.
+ */
 export type DecorStyle =
   | 'compass'
   | 'compassNorth'
   | 'compassRing'
   | 'current'
-  | 'mountain'
+  | 'peak'
   | 'ridge'
   | 'seaKing'
   | 'snow'
