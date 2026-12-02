@@ -99,6 +99,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // Dorne's visitors (#1748).
     'oberyn-martell',
     'gregor-clegane',
+    // Arya and the Hound (#1750).
+    'arya-stark',
+    'sandor-clegane',
   ],
 }
 

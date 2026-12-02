@@ -3241,10 +3241,27 @@ export const season1: ThronesSaga = {
     'arya-stark': {
       relationships: season1Relationships['arya-stark'],
       chronicle: season1Chronicles['arya-stark'],
-      role: {
-        it: 'Figlia di lord Eddard Stark',
-        en: 'Daughter of Lord Eddard Stark',
-      },
+      role: [
+        {
+          episode: 1,
+          chapter: 5,
+          value: {
+            it: 'Figlia di lord Eddard Stark',
+            en: 'Daughter of Lord Eddard Stark',
+          },
+        },
+        // Stage 4 (#1750): she leaves the Hound and shows the iron coin to a
+        // Braavosi captain, who takes her aboard for his home port: "The
+        // Children" (episode 40) and Arya XIII (chapter 218).
+        {
+          episode: 40,
+          chapter: 218,
+          value: {
+            it: 'Su una nave diretta a Braavos',
+            en: 'On a ship bound for Braavos',
+          },
+        },
+      ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Come i suoi fratelli, tiene uno dei cuccioli di meta-lupo.',
         en: 'She greets the king in the yard of Winterfell with the rest of her family. Like her brothers and sister, she keeps one of the direwolf pups.',
@@ -3266,6 +3283,11 @@ export const season1: ThronesSaga = {
         // still his captive at the end of season 3 (owner check: 22–25).
         { episode: 22, chapter: 157, source: 'chapter', value: 'captured' },
         { episode: 27, chapter: 187, source: 'episode', value: 'captured' },
+        // Stage 4 (#1750): she rides away from the Hound, left dying, and
+        // he holds her no longer. "The Children" (episode 40), after his
+        // fight with Brienne; Arya XIII (chapter 218), after his wounds at
+        // the inn at the crossroads.
+        { episode: 40, chapter: 218, value: 'alive' },
       ],
       affiliation: [
         {
@@ -4948,6 +4970,10 @@ export const season1: ThronesSaga = {
         { episode: 22, chapter: 173, source: 'episode', value: 'captured' },
         { episode: 22, chapter: 173, source: 'chapter', value: 'captured' },
         { episode: 25, chapter: 183, value: 'alive' },
+        // Arya leaves him dying, in each medium after its own fight: with
+        // Brienne in "The Children" (episode 40), with Polliver and the
+        // Tickler at the inn at the crossroads in Arya XIII (chapter 218).
+        // Stage 4 (#1750) checked the pair and adds no step.
         { episode: 40, chapter: 218, value: 'presumed-dead' },
         { episode: 57, chapter: 344, source: 'episode', value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
