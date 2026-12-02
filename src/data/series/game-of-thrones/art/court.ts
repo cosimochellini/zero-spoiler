@@ -399,6 +399,12 @@ const WATER: Stroke = {
 /** Ground, as a dashed line. */
 const GROUND: Stroke = { d: 'M10 154 H150', role: 'ambient', dashed: true }
 
+/** Mandon Moore's banner fallen flat, its pole broken, in both his stages. */
+const FALLEN_BANNER: Stroke[] = [
+  ...moved(STAG_BANNER, 'translate(6 108) scale(1 0.48)'),
+  { d: 'M48 124 L22 92 L18 82 L26 88 L24 80 L30 90' },
+]
+
 /**
  * Daisy: a leather belt dropped in a loose S on the floor, its buckle in the
  * accent, the belt Joffrey makes Ros beat her with in "Garden of Bones"
@@ -890,20 +896,24 @@ export const courtRedrawn: Redrawings = {
     },
   ],
   'mandon-moore': [
-    // The banner fallen into the river, its pole broken: he goes into the
-    // Blackwater, his drowning told by A Clash of Kings 67 (chapter 141), the
-    // first chapter known to confirm it. The show kills him in "Blackwater"
-    // (episode 19), the episode he opens in, where no stage can sit, so the
-    // stage is the book's (owner, as Mycah's).
+    // The show's: the banner fallen on the ground, its pole broken. Podrick
+    // kills him on the field in "Blackwater" (episode 19), the episode he
+    // opens in, so the stage sits at his gate (#1683, #1779); chapter 141,
+    // the books' death, orders it. The show has no river in it.
+    {
+      episode: 19,
+      chapter: 141,
+      source: 'episode',
+      value: [...FALLEN_BANNER, GROUND],
+    },
+    // The books': the same banner fallen into the river. He goes into the
+    // Blackwater, his drowning told by A Clash of Kings 67 (chapter 141),
+    // the first chapter known to confirm it.
     {
       episode: 19,
       chapter: 141,
       source: 'chapter',
-      value: [
-        ...moved(STAG_BANNER, 'translate(6 108) scale(1 0.48)'),
-        { d: 'M48 124 L22 92 L18 82 L26 88 L24 80 L30 90' },
-        WATER,
-      ],
+      value: [...FALLEN_BANNER, WATER],
     },
   ],
   'arys-oakheart': [

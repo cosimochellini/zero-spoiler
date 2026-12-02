@@ -390,19 +390,13 @@ const MAMMOTH: Stroke[] = [
 ]
 
 /**
- * The iron gate of the tunnel under the Wall, shut in its arch of ice, the
- * bars the accent, the ice blocks `soft` and the dark beyond the arch
- * hatched: the gate Mag goes into and never comes out of. Both his stages
- * draw it.
+ * The arch of ice over the tunnel under the Wall, its blocks `soft` and
+ * the ice on either side hatched: the gate Mag goes into and never comes
+ * out of. Both his stages draw it, each with its own iron gate.
  */
-const SHUT_GATE: Stroke[] = [
+const GATE_ARCH: Stroke[] = [
   { d: 'M20 150 V70 Q20 26 80 26 Q140 26 140 70 V150' },
   { d: 'M30 150 V72 Q30 36 80 36 Q130 36 130 72 V150', role: 'soft' },
-  {
-    d: 'M44 50 V150 M62 40 V150 M80 37 V150 M98 40 V150 M116 50 V150',
-    role: 'accent',
-  },
-  { d: 'M32 76 H128 M31 112 H129' },
   {
     d: 'M20 56 H30 M20 96 H30 M20 132 H30 M130 56 H140 M130 96 H140 M130 132 H140 M44 28 L48 37 M116 28 L112 37',
     role: 'soft',
@@ -412,6 +406,38 @@ const SHUT_GATE: Stroke[] = [
     role: 'ambient',
   },
   { d: 'M6 150 H154', role: 'ambient', dashed: true },
+]
+
+/**
+ * The show's: the iron gate shut and whole in the arch, its middle bar
+ * the accent. Grenn and his five hold it, and the giant dies against it,
+ * in "The Watchers on the Wall".
+ */
+const SHUT_GATE: Stroke[] = [
+  ...GATE_ARCH,
+  { d: 'M44 50 V150 M62 40 V150 M98 40 V150 M116 50 V150' },
+  { d: 'M80 37 V150', role: 'accent' },
+  { d: 'M32 76 H128 M31 112 H129' },
+]
+
+/**
+ * The books': the iron gate wrenched, its two middle bars bent apart (the
+ * accent) and the crossbars torn between them, a snapped chain hanging.
+ * Mag "wrench[es] the bars and chains of the iron gate" before Donal Noye
+ * kills him in Jon VIII (A Wiki of Ice and Fire, Mag Mar Tun Doh Weg).
+ */
+const WRENCHED_GATE: Stroke[] = [
+  ...GATE_ARCH,
+  { d: 'M44 50 V150 M98 40 V150 M116 50 V150' },
+  {
+    d: 'M62 40 Q61 62 52 84 Q44 102 54 124 Q62 140 62 150 M80 37 Q81 62 90 84 Q97 102 88 124 Q80 140 80 150',
+    role: 'accent',
+  },
+  { d: 'M32 76 H54 M31 112 H47 M89 76 H128 M94 112 H129' },
+  {
+    d: `${ellipse(104, 82, 2.5, 4)} ${ellipse(104, 89, 4, 2.5)} ${ellipse(104, 96, 2.5, 4)} M102 101 L105 105`,
+    role: 'soft',
+  },
 ]
 
 /**
@@ -592,8 +618,9 @@ export const wildlingsRedrawn: Redrawings = {
     // asks after the giant who went into the gate and never came out. The
     // show opens him dead, so its stage sits at his gate (#1683); the books
     // kill him in the tunnel on Donal Noye's sword in Jon VIII (chapter
-    // 208), and that stage is theirs.
+    // 208), after he wrenches the iron gate, and that stage is theirs
+    // (#1779).
     { episode: 40, chapter: 208, source: 'episode', value: SHUT_GATE },
-    { episode: 40, chapter: 208, source: 'chapter', value: SHUT_GATE },
+    { episode: 40, chapter: 208, source: 'chapter', value: WRENCHED_GATE },
   ],
 }

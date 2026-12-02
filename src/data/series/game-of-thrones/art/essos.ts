@@ -757,15 +757,16 @@ const STAFF_AND_BOX: Stroke[] = [
 
 /**
  * Who Arstan is: the same staff, plain now, with Barristan Selmy's own
- * sword in its scabbard leaning on it, the white grip the accent (his
- * drawing in `south.ts`). Arstan kills Mero with the staff alone and
+ * sword in its scabbard leaning on it by the pommel, its guard clear of
+ * the staff (#1779), the white grip the accent (his drawing in
+ * `south.ts`). Arstan kills Mero with the staff alone and
  * Jorah knows him for Barristan the Bold, who swears his sword to
  * Daenerys, in Daenerys V (chapter 201). The scabbard's far side and the
  * staff's are hatched.
  */
 const STAFF_AND_SWORD: Stroke[] = [
-  ...moved([{ d: STAFF_OUTLINE }, ...STAFF_GRAIN], 'translate(-30 0)'),
-  ...moved(SCABBARDED_SWORD, 'translate(36 0) rotate(-13 80 150)'),
+  ...moved([{ d: STAFF_OUTLINE }, ...STAFF_GRAIN], 'translate(-34 0)'),
+  ...moved(SCABBARDED_SWORD, 'translate(64 0) rotate(-32 80 150)'),
   { d: 'M14 150 H146', role: 'ambient' },
   shadow(82, 156, 56),
 ]
@@ -1007,7 +1008,7 @@ const SCALE_CUIRASS: Stroke[] = [
     role: 'soft',
   },
   {
-    d: 'M63 120 q4.5 4 9 0 q4.5 4 9 0 q4.5 4 9 0 q4.5 4 9 0 M62 132 q4.8 4 9.5 0 q4.8 4 9.5 0 q4.8 4 9.5 0 q4.8 4 9.5 0 M63 144 q4.5 4 9 0 q4.5 4 9 0 q4.5 4 9 0 q4.5 4 9 0',
+    d: 'M61 110 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M66 115 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M61 120 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M66 125 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M61 130 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M66 135 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0',
     role: 'accent',
   },
   { d: 'M104 100 L110 104 Q106 116 110 126 Q112 140 106 150 H100' },
@@ -1015,18 +1016,17 @@ const SCALE_CUIRASS: Stroke[] = [
 ]
 
 /**
- * Oznak zo Pahl: his scale armour standing empty, with his lance lying on
- * the ground at its foot, its vamplate and grip to the right; the record
- * opens on what he left, with nothing of how. The shaft's underside is
- * hatched.
+ * Oznak zo Pahl: his scale armour standing empty, its scales rows of
+ * overlapping arcs (the accent), with his lance lying on the ground at its
+ * foot, its grip to the right; the record opens on what he left, with
+ * nothing of how. The shaft's underside is hatched. No source gives the
+ * lance a vamplate, so it has none (#1779).
  */
 const EMPTY_CUIRASS: Stroke[] = [
   ...moved(SCALE_CUIRASS, 'translate(81 146) scale(1.3) translate(-81 -150)'),
   { d: `${circle(153, 154, 3)} M150 151 H134 V157 H150` },
   { d: 'M140 151 L144 157 M146 151 L150 157', role: 'soft' },
-  { d: ellipse(132, 154, 4, 10) },
-  { d: 'M132 144 L118 150 M132 164 L118 158' },
-  { d: 'M118 150 L12 153.5 L12 154.5 L118 158' },
+  { d: 'M134 151 L12 153.5 L12 154.5 L134 157' },
   { d: 'M40 159 l3 3 M70 158.5 l3 3 M100 158 l3 3', role: 'ambient' },
   { d: 'M6 165 H156', role: 'ambient', dashed: true },
 ]

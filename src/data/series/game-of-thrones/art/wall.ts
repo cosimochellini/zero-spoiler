@@ -1026,18 +1026,25 @@ const KARL_BOOTS: Stroke[] = [
 ]
 
 /**
- * The top of a skull made a cup, its rim seen from above, the sutures
- * `soft` and its far side hatched. Karl's death lays it on its side.
+ * Jeor Mormont's skull made a cup, standing face on with its crown cut
+ * away: the cut rim seen from above, the brow ridge `soft` and the two
+ * eye sockets hatched as empty hollows, with no nose, teeth or jaw. Karl's
+ * death lays it on its side.
  */
-const SKULL_BOWL: Stroke[] = [
-  { d: ellipse(74, 88, 36, 11) },
-  { d: 'M38 88 Q34 116 52 132 Q74 148 98 134 Q114 118 110 88' },
+const SKULL_CUP: Stroke[] = [
+  { d: ellipse(70, 72, 35, 10) },
   {
-    d: 'M44 110 q3 -3 6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0',
-    role: 'soft',
+    d: 'M35 72 Q30 92 38 104 Q42 112 40 120 Q44 128 52 130 Q52 140 58 145 H82 Q88 140 88 130 Q96 128 100 120 Q98 112 102 104 Q110 92 105 72',
   },
-  { d: 'M74 110 q-3 3 0 6 t0 6 t0 6 t0 6', role: 'soft' },
-  { d: 'M98 100 l6 -4 M102 112 l6 -4 M98 126 l5 -4', role: 'ambient' },
+  { d: 'M40 103 Q54 95 67 104 M73 104 Q86 95 100 103', role: 'soft' },
+  {
+    d: 'M44 107 Q43 125 56 125 Q67 124 66 109 Q57 101 44 107 Z M74 109 Q73 124 84 125 Q97 125 96 107 Q83 101 74 109 Z',
+  },
+  {
+    d: 'M47 115 l7 -7 M48 121 l12 -12 M55 124 l9 -9 M77 115 l6 -6 M78 122 l12 -12 M85 124 l9 -9',
+    role: 'ambient',
+  },
+  { d: 'M98 84 l5 -4 M90 136 l4 -3', role: 'ambient' },
 ]
 
 /** A dagger lying on the ground, its blade, crossguard and grip. */
@@ -1053,13 +1060,14 @@ const KARL_DAGGER: Stroke[] = [
  * wine from the Lord Commander's skull at Craster's Keep and boasts of the
  * men he killed in King's Landing; in "First of His Name" (episode 35) he
  * fights Jon with daggers (Game of Thrones Wiki, Karl Tanner, GOT404 and
- * GOT405). The bowl is drawn by eye. The accent is the wine, which is why
- * his tint is red. The record is the show's.
+ * GOT405). The skull is drawn by eye, its sockets so that it reads as a
+ * skull at tile size (#1779). The accent is the wine, which is why his
+ * tint is red. The record is the show's.
  */
 const KARL_CUP: Stroke[] = [
-  ...SKULL_BOWL,
-  { d: ellipse(74, 89, 30, 7.5), role: 'accent' },
-  ...KARL_DAGGER,
+  ...SKULL_CUP,
+  { d: ellipse(70, 73, 29, 6), role: 'accent' },
+  ...moved(KARL_DAGGER, 'translate(8 2)'),
   shadow(78, 158, 58),
 ]
 
@@ -1584,7 +1592,7 @@ export const wallRedrawn: Redrawings = {
       episode: 35,
       chapter: 276,
       value: [
-        ...moved(SKULL_BOWL, 'translate(-2 6) rotate(-90 74 110)'),
+        ...moved(SKULL_CUP, 'translate(0 2) rotate(-90 70 110)'),
         {
           d: 'M42 142 Q22 146 14 154 Q44 162 82 158 Q92 156 86 152',
           role: 'accent',
