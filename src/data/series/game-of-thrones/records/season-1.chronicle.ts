@@ -7428,8 +7428,8 @@ export const season1Chronicles = {
       [35, 35],
       { it: 'La sortita', en: 'The sortie' },
       {
-        it: 'Ser Donnel Waynwood è un cavaliere di Casa Waynwood che serve alla Porta Insanguinata, la fortezza che sbarra la strada per la Valle. Sulle Montagne della Luna gli uomini dei clan assalgono la compagnia di [[catelyn-stark|Catelyn Stark]], che porta prigioniero [[tyrion-lannister|Tyrion Lannister]] al Nido dell’Aquila. Donnel guida la sortita che li salva e li scorta alla Porta Insanguinata, dove interroga chi arriva prima di lasciarlo proseguire.',
-        en: 'Ser Donnel Waynwood is a knight of House Waynwood who serves at the Bloody Gate, the stronghold that bars the road into the Vale. In the Mountains of the Moon, clansmen attack the party of [[catelyn-stark|Catelyn Stark]], who is taking [[tyrion-lannister|Tyrion Lannister]] to the Eyrie as her prisoner. Donnel leads the sortie that saves them and escorts them to the Bloody Gate, where he questions travellers before he lets them ride on.',
+        it: 'Ser Donnel Waynwood è un cavaliere di Casa Waynwood che serve alla Porta Insanguinata, la fortezza che sbarra la strada per la Valle. Sulle Montagne della Luna gli uomini dei clan assalgono la compagnia di [[catelyn-stark|Catelyn Stark]], che porta prigioniero [[tyrion-lannister|Tyrion Lannister]] al Nido dell’Aquila. Donnel guida la sortita che li salva e li scorta alla Porta Insanguinata.',
+        en: 'Ser Donnel Waynwood is a knight of House Waynwood who serves at the Bloody Gate, the stronghold that bars the road into the Vale. In the Mountains of the Moon, clansmen attack the party of [[catelyn-stark|Catelyn Stark]], who is taking [[tyrion-lannister|Tyrion Lannister]] to the Eyrie as her prisoner. Donnel leads the sortie that saves them and escorts them to the Bloody Gate.',
       },
     ),
   ],

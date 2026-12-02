@@ -8204,8 +8204,8 @@ export const SEASON_1_PLACES: Record<
       en: 'Two towers bridged across a narrow pass',
     },
     log: {
-      it: 'La strada per la Valle ci passa sotto, in una gola così stretta che pochi uomini bastano a difenderla. Il cavaliere che la custodisce interroga ogni viaggiatore prima di lasciarlo passare.',
-      en: 'The road into the Vale passes beneath it, through a pass so narrow that a few men can hold it. The knight who keeps it questions every traveller before letting them through.',
+      it: 'La strada per la Valle ci passa sotto, in una gola così stretta che pochi uomini bastano a difenderla.',
+      en: 'The road into the Vale passes beneath it, through a pass so narrow that a few men can hold it.',
     },
     filedHere: [],
   },

@@ -3981,7 +3981,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'donnel-waynwood': {
     '35:35': {
       source: `${BOOKS}Donnel_Waynwood`,
-      note: `He leads the sortie that saves Catelyn and Tyrion in the Mountains of the Moon. Serving at the Bloody Gate is on the Game of Thrones Wiki’s page, In the books; questioning travellers is his record’s log, and the rescue is the relationship pin at 35/35 (Catelyn VI). ${PAST_CHAPTER_PAGES}`,
+      note: `He leads the sortie that saves Catelyn and Tyrion in the Mountains of the Moon. Serving at the Bloody Gate is on the Game of Thrones Wiki’s page, In the books, and the rescue is the relationship pin at 35/35 (Catelyn VI). The book does not show him questioning travellers, so the story leaves it out (#1741). ${PAST_CHAPTER_PAGES}`,
     },
   },
   'marillion': {
