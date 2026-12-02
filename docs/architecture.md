@@ -474,6 +474,18 @@ Thrones' first `epithet`, and his embassy to Moat Cailin, and gives Myranda
 Ramsay's bed and House Bolton in the show. Ramsay and Theon keep the id and name
 they open with.
 
+The Wall and beyond (#1752) adds Karl Tanner, the show's alone and the stage's
+first record in the show; Coldhands and Cotter Pyke, the books' alone; the
+Three-Eyed Raven, filed under the books' "three-eyed crow" with his show name
+for an episode reader and his book gate in _A Dance with Dragons_ (#852); and
+Mag the Mighty, filed in `records/season-3.ts` because his book gate is stage
+3's. It steps Mance Rayder (captured), Tormund (captured, in the show), Val and
+the Lord of Bones (captured, in the books), Jon Snow (held in an ice cell in the
+books, Lord Commander at site chapter 223 and episode 42), Alliser Thorne
+(acting Lord Commander, in the show), Janos Slynt (a brother at Castle Black),
+Gilly, and Bran's party at Craster's Keep and in the cave. Styr stays the books'
+alone: no line read says his name on screen.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -712,15 +724,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 371                                                                                     |
-| Characters             | 264                                                                                     |
+| Records                | 376                                                                                     |
+| Characters             | 269                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 375, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 380, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1313                                                                                    |
-| Affiliation steps      | 313                                                                                     |
-| Status steps           | 481                                                                                     |
+| Dated timelines        | 1324                                                                                    |
+| Affiliation steps      | 319                                                                                     |
+| Status steps           | 502                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->
