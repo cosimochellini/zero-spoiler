@@ -385,49 +385,53 @@ only and the stage visits (Dragonstone, Pyke, the Gods Eye, Harrenhal, Qarth)
 keep their records and take the visit as a dated `visits` entry. A character an
 earlier season filed takes its new dated steps in that season's module, and the
 demo stays at stage 1. The third stage, season 3 and _A Storm of Swords_ through
-chapter 52, Arya XI (episodes 21–30, site chapters 144–196), is filed under
-#1626 in `records/season-3.ts` and its `SEASON_3_PLACES`; stage 4 is season 4
-and the book's chapters 53–81 (episodes 31–40, site chapters 197–225). Its Essos
-cast (#1639) adds seven, two of them the books' alone, Grazdan mo Eraz filed
-under the books' name with the show's Razdal mo Eraz as his `episodeName`, drawn
-in #1647, with stage-3 steps on Daenerys and the show's on Barristan Selmy, and
-the season's drawing, the Fist of the First Men. King's Landing (#1634) adds six
-characters: Olenna Tyrell, Margaery's three cousins, the books' alone, and
-Oberyn Martell and Ellaria Sand, whose show gates are in season 4 (#852), with
-the stage's steps of six earlier characters. Every stage-3 character is drawn by
-its drawing child (#1631): King's Landing in `court.ts` (#1642), Robb's war and
-the Riverlands in `riverlands.ts` (#1643), Essos in `essos.ts` (#1647), Arya's
-group in `brotherhood.ts` (#1644), the Jaime, Brienne and Harrenhal cast, Qyburn
-and Steelshanks Walton, in `riverlands.ts` (#1645), the Wall and beyond in
-`wall.ts` and `wildlings.ts` (#1646), the Dragonstone cast, Axell and Alester
-Florent and Edric Storm, in `stormlands.ts` (#1648) and Bran's road and Theon,
-Myranda, in `north.ts` (#1649). Robb's war and the Riverlands (#1635) adds ten
-characters, five the books' alone, one the show's and four both media's, with
-the stage's steps of three season-1 characters. The Wall and beyond (#1638) adds
-eleven characters, eight of them the books' alone: Mance Rayder, Tormund and
-Orell, Styr, Dalla, Val and Jarl from Mance's host, and Small Paul and three
-mutineers of Craster's Keep, with the stage's steps of Jon Snow, Rast, Chett,
-Ygritte and Gilly. Arya, the Brotherhood and the Hound (#1636) adds eight
-outlaws and their allies, all the books' alone (Anguy is in the show but never
-named in the pages read), with the stage's steps of seven earlier characters,
-drawn in #1644. Jaime, Brienne and Harrenhal (#1637) adds two characters, one
-both media's and one the books' alone, with the stage's steps of five earlier
-records. Dragonstone (#1640) adds three, all the books' alone (Axell and Alester
-Florent, Edric Storm), with stage-3 steps on Davos Seaworth. Bran's road and
-Theon (#1641) adds Myranda, the show's alone, moves Ramsay Snow's show gate to
-episode 30, where his name is first said, and adds the stage's steps of Bran,
-Osha and Theon, Bran's passing beyond the Wall keeping its later book chapter
-(#852). The stage's places (#1630) are the 13 a scene of the stage is set in:
-Astapor and Yunkai in both media, ten the book's alone, and the Nightfort, which
-the show visits and the book only names (#1252), and the 7 both media name and
-neither visits, each with its own drawing; Harrenhal, the Fist of the First Men,
+chapter 52, Arya XI (episodes 21–30, site chapters 144–196), was filed under
+#1626 in `records/season-3.ts` and its `SEASON_3_PLACES`. Its Essos cast (#1639)
+adds seven, two of them the books' alone, Grazdan mo Eraz filed under the books'
+name with the show's Razdal mo Eraz as his `episodeName`, drawn in #1647, with
+stage-3 steps on Daenerys and the show's on Barristan Selmy, and the season's
+drawing, the Fist of the First Men. King's Landing (#1634) adds six characters:
+Olenna Tyrell, Margaery's three cousins, the books' alone, and Oberyn Martell
+and Ellaria Sand, whose show gates are in season 4 (#852), with the stage's
+steps of six earlier characters. Every stage-3 character is drawn by its drawing
+child (#1631): King's Landing in `court.ts` (#1642), Robb's war and the
+Riverlands in `riverlands.ts` (#1643), Essos in `essos.ts` (#1647), Arya's group
+in `brotherhood.ts` (#1644), the Jaime, Brienne and Harrenhal cast, Qyburn and
+Steelshanks Walton, in `riverlands.ts` (#1645), the Wall and beyond in `wall.ts`
+and `wildlings.ts` (#1646), the Dragonstone cast, Axell and Alester Florent and
+Edric Storm, in `stormlands.ts` (#1648) and Bran's road and Theon, Myranda, in
+`north.ts` (#1649). Robb's war and the Riverlands (#1635) adds ten characters,
+five the books' alone, one the show's and four both media's, with the stage's
+steps of three season-1 characters. The Wall and beyond (#1638) adds eleven
+characters, eight of them the books' alone: Mance Rayder, Tormund and Orell,
+Styr, Dalla, Val and Jarl from Mance's host, and Small Paul and three mutineers
+of Craster's Keep, with the stage's steps of Jon Snow, Rast, Chett, Ygritte and
+Gilly. Arya, the Brotherhood and the Hound (#1636) adds eight outlaws and their
+allies, all the books' alone (Anguy is in the show but never named in the pages
+read), with the stage's steps of seven earlier characters, drawn in #1644.
+Jaime, Brienne and Harrenhal (#1637) adds two characters, one both media's and
+one the books' alone, with the stage's steps of five earlier records.
+Dragonstone (#1640) adds three, all the books' alone (Axell and Alester Florent,
+Edric Storm), with stage-3 steps on Davos Seaworth. Bran's road and Theon
+(#1641) adds Myranda, the show's alone, moves Ramsay Snow's show gate to episode
+30, where his name is first said, and adds the stage's steps of Bran, Osha and
+Theon, Bran's passing beyond the Wall keeping its later book chapter (#852). The
+stage's places (#1630) are the 13 a scene of the stage is set in: Astapor and
+Yunkai in both media, ten the book's alone, and the Nightfort, which the show
+visits and the book only names (#1252), and the 7 both media name and neither
+visits, each with its own drawing; Harrenhal, the Fist of the First Men,
 Craster's Keep, the Dreadfort and Flea Bottom take the stage's changes as dated
 `visits` entries, and Harrenhal, the Fist, Astapor and Yunkai a drawing stage,
 and Maidenpool a books-only one. The stage's drawing audit (#1667) redraws
 Castamere as a ruin and Meereen as its Great Pyramid, and adds Meereen's taking
 and the show's bombardment of it, Last Hearth overrun in the show, Missandei
 freed, Brienne's empty stand in the show, Theon's escape, and Steelshanks
-Walton's book gate at 181.
+Walton's book gate at 181. The fourth stage, season 4 and the book's chapters
+53–81, Tyrion VI to the epilogue (episodes 31–40, site chapters 197–225), is
+filed under #1739 in `records/season-4.ts` and its `SEASON_4_PLACES`. So far the
+module holds only its heading; the heading's drawing, the two swords made from
+Ice, is in `art/seasons.ts`, and `game-of-thrones/archive.ts` leaves a season's
+heading drawing out of the archive until the season files a record.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
