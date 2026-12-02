@@ -294,6 +294,9 @@ const KL_221 = `${ASOS_AWOIAF}77`
 const EYRIE_212 = `${ASOS_AWOIAF}68`
 const EYRIE_224 = `${ASOS_AWOIAF}80`
 const OSWELL = `${AWOIAF}Oswell_Kettleblack`
+// Dorne’s visitors of the fourth stage (#1772): A Wiki of Ice and Fire’s
+// Ellaria Sand page, cached, for her scenes the chapter synopses leave out.
+const ELLARIA_AWOIAF = `${AWOIAF}Ellaria_Sand`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -3567,6 +3570,34 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:119': {
       source: `${ACOK_AWOIAF}45`,
       note: 'Catelyn VI (site 119): Edmure holding off Gregor in fierce fighting at the Stone Mill, Leo Lefford drowned, Tywin marching away southeast, the news brought by Edmure’s messenger. Edmure is unlinked: his show gate is 23. Episode 18 orders it.',
+    },
+    '37:210': {
+      source: EPISODE_37,
+      note: 'Show: the King’s Landing synopsis (GOT407): Gregor killing prisoners with a greatsword, Cersei thanking him for his haste in returning as her champion, his question about whom he will fight, her asking whether it matters and his shake of the head; Bronn betrothed and refusing to face the Mountain; Oberyn’s offer to be Tyrion’s champion. The Gregor Clegane page (GOT407): appointed so that no one will fight for Tyrion, Jaime declining without his sword hand, Oberyn wanting to avenge his sister. Tyrion IX (site 210), which the episode adapts, orders it.',
+    },
+    '38:episode': {
+      source: `${SHOW}Gregor_Clegane`,
+      note: 'Show: the Gregor Clegane page (GOT408): heavy plate and a broadsword in one hand, no match for Oberyn’s speed, the helmet knocked off, the taunts about Elia and her children, the spear in his chest, Oberyn standing too close, the trip, the punch, the eyes gouged as he roars his admission, the crushed skull, and Gregor collapsing beside him. The Oberyn Martell page and the episode synopsis (GOT408) agree. Tyrion X (site 214) orders it; Oberyn’s death is at 38/214.',
+    },
+    '40:233': {
+      source: EPISODE_40,
+      note: 'Show: the King’s Landing synopsis (GOT410): Gregor on a table in Pycelle’s laboratory, the putrefying wound on his right side and the stench, the manticore venom on Oberyn’s spear, beyond recovery, Qyburn’s unorthodox methods, Pycelle on his expulsion from the Citadel for unnatural experiments, Cersei dismissing Pycelle, the warning that he will change but not weaken, and the tainted blood drawn out. The episode page lists Cersei II of A Feast for Crows (site 233) for the venom and Qyburn, so the story is ordered there, past the stage (#852), as Qyburn’s affiliation step is.',
+    },
+    '31:197': {
+      source: KL_197,
+      note: 'Books only: Tyrion VI (site 197), cached synopsis: Tywin has commanded Gregor to attack Harrenhal and rid the realm of the Brave Companions; Tyrion expected him handed over to the Martells; Tywin will not sacrifice the Mountain, who served House Lannister well; Oberyn has only rumours, Gregor will be kept away while the Dornishmen are in the city, and Amory Lorch, killed by Vargo Hoat’s bear, will take the blame; the Mountain killed Elia only because Tywin did not tell him to spare her. Episode 31, Oberyn’s show gate, orders it.',
+    },
+    '31:206': {
+      source: KL_206,
+      note: 'Books only: Jaime VII (site 206), cached synopsis: Jaime visits his father, Tywin furious that Vargo Hoat maimed his son, the Bloody Mummers routed at Harrenhal, Gregor to kill Vargo soon but using him for amusement meanwhile, Tywin’s plans for Jaime and Jaime’s refusal to be anything but Lord Commander of the Kingsguard. That Tywin sent Gregor to take the castle is Tyrion VI (197). Episode 31 adapts the chapter.',
+    },
+    '38:chapter': {
+      source: KL_214,
+      note: 'Books only: Tyrion X (site 214), cached synopsis: Cersei’s champion Gregor, the trial by battle, Oberyn named, the combat in the outer yard of the Red Keep, Oberyn’s accusations, spear and light armour, Gregor wounded, disarmed and knocked down, Oberyn dragged down by the leg, teeth smashed and head crushed with bare hands while Gregor admits to the rape and murder of Elia and the murder of her children. Episode 38 adapts the combat; Oberyn’s death is at 38/214.',
+    },
+    '38:216': {
+      source: KL_216,
+      note: 'Books only: Jaime IX (site 216), cached synopsis: Gregor’s screams from Pycelle’s solar heard throughout the Red Keep, Tywin demanding that Pycelle heal him so that the King’s Justice can execute him rather than he die from a poisoned spear, to placate Dorne and House Martell, likely outraged by Oberyn’s death; Jaime outside in the yard. Episode 38, after the combat the chapter follows, orders it.',
     },
   },
   'beric-dondarrion': {
@@ -7781,15 +7812,71 @@ export const GAME_OF_THRONES_SOURCES = {
     },
   },
   'oberyn-martell': {
-    '31:182': {
+    '31:chapter': {
       source: KL_182,
       note: 'Tyrion V (site 182), cached synopsis: Oberyn leading the Dornishmen instead of Doran, the poisoned weapons, his sellsword company, the Citadel, Willas crippled in a tourney and never forgotten by the Tyrells, the visit to Casterly Rock with Elia when Tyrion was an infant, “when will justice be served?”, and Gregor made to say whence came his orders. Episode 31, his show gate, orders it.',
+    },
+    '31:episode': {
+      source: EPISODE_31,
+      note: 'Show: the King’s Landing synopsis and the Oberyn Martell page (GOT401): Lord Blackmont tells Tyrion that Doran stays at Sunspear in poor health and Oberyn, who arrived before dawn, comes in his stead; Oberyn helps his paramour choose a prostitute in Littlefinger’s brothel, hears Lannister men sing The Rains of Castamere and stabs one through the wrist; outside he tells Tyrion of Elia and Rhaegar, the butchered children, the story that the Mountain raped and killed her, Tywin giving the order, and the debts the Lannisters are not alone in paying. Ellaria is left unnamed: her show gate is 32. Tyrion V (site 182), the chapter the episode adapts for Oberyn, orders it.',
+    },
+    '32:204': {
+      source: `${SHOW}Oberyn_Martell`,
+      note: 'Show: the Oberyn Martell page (GOT402): at Joffrey’s wedding Oberyn introduces Ellaria to Tywin and Cersei, Tywin tactfully polite, Cersei mocking her baseborn origins, the debate over the Dornish and the rest of Westeros, Myrcella in Dorne; the Ellaria Sand page (GOT402) has his comparison of Elia’s children with Myrcella and the two of them witnessing the poisoning. The episode synopsis lists Prince Oberyn among the guests disgusted by the dwarves. Tyrion VIII (site 204), the wedding, orders it.',
+    },
+    '33:210': {
+      source: EPISODE_33,
+      note: 'Show: the King’s Landing synopsis (GOT403): Tywin interrupts Oberyn with Ellaria at the brothel, the poisons and the rumour that the king was poisoned, Elia and the Mountain, Tywin denying the order and promising a meeting with the Mountain, the small council seat for the third judge, the Greyjoys, the wildlings, the Targaryen girl with dragons, Dorne resisting Aegon’s dragons, and Tywin needing Dorne. The Oberyn Martell page (GOT403): he blames Tywin and reconsiders when the seat is offered. Tyrion IX (site 210), the judges the episode adapts, orders it.',
+    },
+    '35:216': {
+      source: `${SHOW}Oberyn_Martell`,
+      note: 'Show: the Oberyn Martell page (GOT405): after Tommen’s coronation Oberyn writes poetry in the gardens to his fifth daughter Elia, named after his sister; Cersei asks for a word, they discuss their children, he has eight daughters, Myrcella well and last seen playing with two of his daughters in the Water Gardens, the gift of a ship, and his promise to send it to Sunspear. The missed name day is the episode synopsis. Jaime IX (site 216), the crowning, orders it.',
+    },
+    '36:214': {
+      source: `${SHOW}Oberyn_Martell`,
+      note: 'Show: the Oberyn Martell page (GOT406): his first small council meeting, the early hour, not rising for Tywin, the warning about the Unsullied; Varys in the throne room, his years in Essos, Lys; Tommen naming Tywin, Mace and Oberyn judges, Oberyn questioning witnesses, his interest when Tyrion demands trial by combat. That the trial begins that afternoon is the episode synopsis. Tyrion X (site 214), the trial’s end, orders it.',
+    },
+    '37:episode': {
+      source: EPISODE_37,
+      note: 'Show: the King’s Landing synopsis (GOT407): Oberyn visits Tyrion, the tales of the Lannister monster, Cersei showing him the baby at Casterly Rock, saying he killed her mother and hurting him until Jaime stopped her, justice for Elia, Tyrion saying he is in the wrong place, all those he means to punish close at hand, starting with Gregor Clegane, and the offer to be his champion. Tyrion IX (site 210), which the episode adapts, orders it.',
+    },
+    '38:episode': {
+      source: EPISODE_38,
+      note: 'Show: the King’s Landing synopsis (GOT408): Oberyn without a helm, drinking, in light armour, always drinking before a fight and favouring speed; Ellaria concerned at the Mountain’s size, Oberyn confident; the spear, the taunts and the demand for a confession about Elia and her children; Gregor pinned, the demand to name who gave the order; standing too close, tripped, teeth smashed, eyes gouged, the admission and the crushed skull; Tywin’s sentence of death. Tyrion X (site 214) orders it; his death is at 38/214.',
+    },
+    '31:197': {
+      source: KL_197,
+      note: 'Books only: Tyrion VI (site 197), cached synopsis: the three hundred Dornishmen in a cornerfort far from the Tyrells, the Tyrell and Gargalen brawl leaving one dead, Oberyn asking for justice for Elia and her children every time he sees Tyrion; Tywin calling him half-mad and Doran reasoned, the plot for Viserys ended by Jon Arryn’s talks at Sunspear, the brothels, and Oberyn not satisfied with Gregor’s head alone. Olenna’s insult to Ellaria is left to Ellaria, whose show gate is 32. Episode 31, his show gate, orders it.',
+    },
+    '37:chapter': {
+      source: KL_210,
+      note: 'Books only: Tyrion IX (site 210), cached synopsis: Kevan naming Tywin, Mace and Oberyn the judges; Oberyn’s visit, Cersei trying to buy his vote with talk of marriage, Myrcella the heir by Dornish law and Doran able to crown his ward, Tywin’s tale of Amory Lorch, the truth from Tyrion that Lorch killed only Rhaenys and the Mountain killed Aegon and raped and murdered Elia, and the talk of saving Tyrion as champion, not judge. Episode 37, which adapts the visit, orders it.',
+    },
+    '38:chapter': {
+      source: KL_214,
+      note: 'Books only: Tyrion X (site 214), cached synopsis: Shae the last witness accusing Tyrion and Sansa, the trial by battle demanded, Oberyn, another judge, named champion; the spear Tyrion must not touch, light armour, the visit to Casterly Rock with his mother and Elia, the mothers’ hopes of Jaime and Elia or Cersei and Oberyn, Joanna dead and Tywin refusing, Oberyn’s belief that this is why Tywin had Elia killed; the outer yard, the accusations, Gregor badly wounded, Oberyn dragged down and killed with bare hands while Gregor admits the rape and murders. Episode 38 adapts the combat; his death is at 38/214.',
     },
   },
   'ellaria-sand': {
     '32:182': {
       source: KL_182,
       note: 'Tyrion V (site 182): A Wiki of Ice and Fire’s Ellaria Sand page (cached), citing Chapter 38: she accompanies Oberyn, who comes in Doran’s place; as a baseborn paramour her placement at the wedding worries Tyrion; Oberyn’s hint that they have never shared a beautiful blonde woman, “and Ellaria is curious”. Episode 32, her show gate, orders it.',
+    },
+    '32:episode': {
+      source: `${SHOW}Ellaria_Sand`,
+      note: 'Show: the Ellaria Sand page: in the brothel she tells Olyvar, who calls her a lady, to call her what she is, a bastard (GOT401, folded in from the episode before her gate); at Joffrey’s wedding she is introduced to Tywin and Cersei, Cersei mocks her bastard status, the debate over the Dornish and the rest of Westeros, Oberyn’s point about Myrcella, and the two of them witnessing the poisoning of the king (GOT402). Tywin tactfully polite is the Oberyn Martell page (GOT402). Olyvar is left unnamed: no season-4 page names him in a line. Tyrion VIII (site 204), the wedding, orders it.',
+    },
+    '38:episode': {
+      source: EPISODE_38,
+      note: 'Show: the Ellaria Sand page (GOT408): tales of the Mountain heard for years and disturbed by his size, the kiss and the plea not to be left alone in the world, watching with Tyrion, delight when Oberyn seems to have won, the nod when he demands a confession, the trip, the crushed skull and her scream. The episode synopsis has her concern at his size and her scream. Tyrion X (site 214) orders it; Oberyn’s death is at 38/214.',
+    },
+    '32:chapter': {
+      source: ELLARIA_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s Ellaria Sand page (cached): Olenna, angry at Oberyn for crippling Willas in a tourney, calls her the serpent’s whore in an ugly confrontation in the yard (Tyrion VI, site 197); Sansa walks with Oberyn and Ellaria on the wedding morning and they speak of Targaryen kings like Baelor the Blessed (Sansa IV, 203); at the feast she is seated with other Dornishmen at a place of honour, away from the Tyrells, and Joffrey chokes to death (Tyrion VIII, 204). The insult is paraphrased. Episode 32, her show gate and the wedding, orders it.',
+    },
+    '38:chapter': {
+      source: KL_214,
+      note: 'Books only: Tyrion X (site 214), cached synopsis: the trial by battle demanded, Cersei’s champion Gregor, Oberyn, another judge, named Tyrion’s champion, the combat the next morning in the outer yard, the spear and light armour, the accusations, Gregor wounded, Oberyn dragged down and killed with bare hands while Gregor admits the rape and murders. A Wiki of Ice and Fire’s Ellaria Sand page (cached), citing Tyrion X: she is present and wails in terror at her lover’s death. Episode 38 adapts the combat.',
     },
   },
   'jeyne-westerling': {

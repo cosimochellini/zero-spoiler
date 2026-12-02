@@ -351,6 +351,87 @@ export const season3Chronicles = {
         en: 'Oberyn Martell, the Red Viper of Dorne, leads the three hundred Dornishmen to King’s Landing in place of his brother, Prince Doran. He is known for poisoned weapons, a sellsword company of his own, a time at the Citadel, and a tourney in which he crippled the Tyrell heir, which the Tyrells have not forgotten. Greeting [[tyrion-lannister|Tyrion]], he recalls visiting Casterly Rock with his sister Elia when Tyrion was a baby. Then he asks when justice will be served: he means to kill [[gregor-clegane|Gregor Clegane]], and learn from him who gave the orders.',
       },
     ),
+    // Dorne’s visitors (#1772).
+    onScreen(
+      [31, 182],
+      { it: 'Un bordello prima dell’alba', en: 'A brothel before dawn' },
+      {
+        it: 'Il principe Doran resta a Lancia del Sole, malato, e al suo posto arriva ad Approdo del Re per le nozze del re il fratello Oberyn, giunto prima dell’alba e in anticipo sui lord dorniani. [[tyrion-lannister|Tyrion]] lo trova in uno dei bordelli di [[petyr-baelish|Ditocorto]]: Oberyn sta aiutando la sua amante a scegliere una ragazza. Quando alcuni soldati dei Lannister cantano “Le piogge di Castamere”, Oberyn trapassa con un pugnale il polso di uno di loro. Fuori racconta a Tyrion della sorella Elia, moglie di Rhaegar Targaryen, dei figli di lei massacrati nel sacco della città e della voce secondo cui [[gregor-clegane|Gregor Clegane]] l’ha violentata e uccisa. Se è stata la Montagna, dice Oberyn, l’ordine l’ha dato [[tywin-lannister|Tywin]], e i Lannister non sono i soli a pagare i propri debiti.',
+        en: 'Prince Doran stays at Sunspear in poor health, and his brother Oberyn comes to King’s Landing for the king’s wedding in his place, arriving before dawn, ahead of the Dornish lords. [[tyrion-lannister|Tyrion]] finds him in one of [[petyr-baelish|Littlefinger]]’s brothels, where Oberyn is helping his paramour choose a girl. When Lannister soldiers sing “The Rains of Castamere”, Oberyn drives a dagger through one man’s wrist. Outside, he tells Tyrion of his sister Elia, wife of Rhaegar Targaryen, of her children butchered in the sack of the city, and of the story that [[gregor-clegane|Gregor Clegane]] raped and killed her. If the Mountain did it, Oberyn says, [[tywin-lannister|Tywin]] gave the order, and the Lannisters are not the only ones who pay their debts.',
+      },
+    ),
+    onScreen(
+      [32, 204],
+      { it: 'Una figlia a Dorne', en: 'A daughter in Dorne' },
+      {
+        it: 'Alle nozze di re [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]], Oberyn presenta la sua amante, [[ellaria-sand|Ellaria Sand]], a [[tywin-lannister|Tywin]] e a [[cersei-lannister|Cersei]]. Tywin è cortese, ma Cersei deride Ellaria perché è bastarda, e si finisce a discutere di quanto i costumi di Dorne siano diversi da quelli del resto del regno. Oberyn mette a confronto il trattamento che i Lannister hanno riservato ai figli di Elia con le cure che Dorne dedica alla figlia di Cersei, [[myrcella-baratheon|Myrcella]], e ricorda alla regina che la ragazza si trova a Dorne. Al banchetto Oberyn guarda con evidente disgusto la finta battaglia dei nani. Più tardi, insieme a Ellaria, assiste alla morte del re.',
+        en: 'At the wedding of King [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]], Oberyn presents his paramour, [[ellaria-sand|Ellaria Sand]], to [[tywin-lannister|Tywin]] and [[cersei-lannister|Cersei]]. Tywin is courteous, but Cersei mocks Ellaria’s bastard birth, and the talk turns to how the ways of Dorne differ from those of the rest of the realm. Oberyn compares the Lannisters’ treatment of Elia’s children with the care Dorne gives Cersei’s daughter, [[myrcella-baratheon|Myrcella]], and reminds the queen that the girl is in Dorne. At the feast Oberyn watches the dwarves’ mock battle with open disgust. Later he and Ellaria witness the king’s death.',
+      },
+    ),
+    onScreen(
+      [33, 210],
+      { it: 'Il terzo giudice', en: 'The third judge' },
+      {
+        it: 'Qualche giorno dopo la morte del re, [[tywin-lannister|Tywin]] sorprende Oberyn ed [[ellaria-sand|Ellaria]] al bordello e chiede di parlare con Oberyn da solo. Tywin tira in ballo ciò che Oberyn sa dei veleni, perché c’è chi dice che il re sia stato avvelenato. Oberyn dice di ritenere Tywin responsabile della morte di Elia. Tywin nega di aver dato l’ordine e promette di organizzare un incontro tra Oberyn e la Montagna. Poi offre a Oberyn un seggio nel Concilio ristretto in cambio di un posto come terzo giudice al processo a [[tyrion-lannister|Tyrion]]: i Greyjoy sono in rivolta, i bruti marciano sulla Barriera, una ragazza Targaryen in Oriente ha dei draghi, e solo Dorne ha mai resistito ai draghi. Oberyn osserva asciutto che Tywin ha bisogno di Dorne, e il seggio convince Oberyn.',
+        en: 'Some days after the king’s death, [[tywin-lannister|Tywin]] walks in on Oberyn and [[ellaria-sand|Ellaria]] at the brothel and asks to speak with Oberyn alone. Tywin raises what Oberyn knows of poisons, since some say the king was poisoned. Oberyn says he holds Tywin to blame for Elia’s death. Tywin denies giving the order and promises to arrange a meeting between Oberyn and the Mountain. Tywin then offers Oberyn a seat on the small council in return for sitting as the third judge at [[tyrion-lannister|Tyrion]]’s trial: the Greyjoys are in rebellion, wildlings march on the Wall, a Targaryen girl in the east has dragons, and only Dorne ever withstood dragons. Oberyn notes dryly that Tywin needs Dorne, and the seat wins Oberyn over.',
+      },
+    ),
+    onScreen(
+      [35, 216],
+      { it: 'Una nave per Myrcella', en: 'A ship for Myrcella' },
+      {
+        it: 'Dopo l’incoronazione di [[tommen-baratheon|Tommen]], Oberyn siede nei giardini e scrive dei versi per la figlia Elia, che porta il nome della sorella di lui. [[cersei-lannister|Cersei]] chiede di parlargli, e i due parlano dei figli: Oberyn ha otto figlie. Cersei non vede la propria figlia, [[myrcella-baratheon|Myrcella]], da più di un anno. Oberyn le dice che la ragazza sta bene, e che l’ultima volta che l’ha vista giocava con due delle figlie di lui nei Giardini dell’Acqua. Cersei ha mancato l’ultimo giorno del nome di Myrcella e chiede a Oberyn di portare a Myrcella un dono, una nave. Oberyn promette di farla mandare a Lancia del Sole.',
+        en: 'After [[tommen-baratheon|Tommen]] is crowned, Oberyn sits in the gardens writing verses for his daughter Elia, named after his sister. [[cersei-lannister|Cersei]] asks for a word, and they speak of their children: Oberyn has eight daughters. Cersei has not seen her own daughter, [[myrcella-baratheon|Myrcella]], in more than a year. Oberyn says the girl is well, and that when he last saw her she was playing with two of his daughters in the Water Gardens. Cersei missed Myrcella’s last name day and asks Oberyn to take Myrcella a gift, a ship. Oberyn promises to have it sent to Sunspear.',
+      },
+    ),
+    onScreen(
+      [36, 214],
+      { it: 'Un seggio nel Concilio', en: 'A seat on the council' },
+      {
+        it: 'Oberyn prende il suo posto nel Concilio ristretto. Si lamenta dell’ora mattutina, non si alza quando entra [[tywin-lannister|Tywin]] e avverte gli altri di non sottovalutare gli Immacolati in battaglia. Dopo, nella sala del trono, parla con [[varys|Varys]] di Essos, dove ha passato diversi anni, e indovina che Varys viene da Lys. Quel pomeriggio re [[tommen-baratheon|Tommen]] nomina Tywin, [[mace-tyrell|Mace Tyrell]] e Oberyn giudici del processo a [[tyrion-lannister|Tyrion]], e Oberyn interroga alcuni dei testimoni. Quando Tyrion chiede un processo per combattimento, Oberyn si mostra interessato.',
+        en: 'Oberyn takes his seat on the small council. He complains about the early hour, does not rise when [[tywin-lannister|Tywin]] enters and warns the others not to underestimate the Unsullied in battle. Afterwards, in the throne room, he talks with [[varys|Varys]] about Essos, where he spent several years, and guesses that Varys comes from Lys. That afternoon King [[tommen-baratheon|Tommen]] names Tywin, [[mace-tyrell|Mace Tyrell]] and Oberyn as the judges at [[tyrion-lannister|Tyrion]]’s trial, and Oberyn questions some of the witnesses. When Tyrion demands a trial by combat, Oberyn looks on with interest.',
+      },
+    ),
+    onScreen(
+      [37, 210],
+      { it: 'Un’offerta in cella', en: 'An offer in the cells' },
+      {
+        it: 'Oberyn va a trovare [[tyrion-lannister|Tyrion]] in cella. Gli racconta che da bambini Oberyn ed Elia sentivano storie su un mostro dei Lannister, e che durante una visita a Castel Granito [[cersei-lannister|Cersei]] mostrò loro il fratellino appena nato. Non videro nessun mostro, solo un bambino. Cersei disse che il bambino le aveva ucciso la madre, e fece del male al piccolo finché [[jaime-lannister|Jaime]] non la fermò. Oberyn dice di essere venuto a cercare giustizia per Elia. Tyrion risponde che Approdo del Re è il posto sbagliato, ma per Oberyn è il posto giusto: tutti quelli che vuole punire per la morte della sorella sono a portata di mano. Oberyn comincerà da [[gregor-clegane|Gregor Clegane]], e si offre come campione di Tyrion nel processo per combattimento.',
+        en: 'Oberyn visits [[tyrion-lannister|Tyrion]] in his cell. He tells Tyrion how, as children, Oberyn and Elia heard tales of a Lannister monster, and how on a visit to Casterly Rock [[cersei-lannister|Cersei]] showed them her newborn brother. They saw no monster, only a baby. Cersei said the baby had killed her mother, and hurt the infant until [[jaime-lannister|Jaime]] made her stop. Oberyn says he has come for justice for Elia. Tyrion answers that King’s Landing is the wrong place for it, but Oberyn says it is the right one: all those he means to punish for her death are close at hand. Oberyn will begin with [[gregor-clegane|Gregor Clegane]], and offers to be Tyrion’s champion in the trial by combat.',
+      },
+    ),
+    onScreen(
+      [38, 214],
+      { it: 'Il processo per combattimento', en: 'The trial by combat' },
+      {
+        it: 'Oberyn arriva al processo per combattimento bevendo, senza elmo e con un’armatura leggera, e spiega a [[tyrion-lannister|Tyrion]] che beve sempre prima di battersi e che preferisce la velocità. [[ellaria-sand|Ellaria]] è turbata dalla mole di [[gregor-clegane|Gregor Clegane]], ma Oberyn è sicuro di vincere. Con la lancia resta fuori dalla portata di Gregor, lo ferisce più volte e pretende una confessione dello stupro e dell’omicidio di Elia e dell’uccisione dei figli di lei. Quando Gregor è a terra, trafitto, Oberyn gli gira intorno chiedendo la confessione e il nome di chi diede l’ordine. Ma si avvicina troppo: Gregor lo fa cadere, gli spacca i denti e gli cava gli occhi, poi urla la propria confessione mentre gli schiaccia il cranio. [[tywin-lannister|Tywin]] condanna a morte Tyrion.',
+        en: 'Oberyn comes to the trial by combat drinking, without a helm and in light armour, and tells [[tyrion-lannister|Tyrion]] that he always drinks before a fight and favours speed. [[ellaria-sand|Ellaria]] is shaken by the size of [[gregor-clegane|Gregor Clegane]], but Oberyn is sure of victory. With his spear he keeps out of Gregor’s reach, wounds him again and again and demands a confession to the rape and murder of Elia and the killing of her children. When Gregor lies pinned, Oberyn circles him, demanding the confession and the name of the man who gave the order. But Oberyn stands too close. He is tripped, his teeth are knocked out and his eyes gouged, and Gregor roars his confession as he crushes the prince’s skull. [[tywin-lannister|Tywin]] condemns Tyrion to death.',
+      },
+    ),
+    inBooks(
+      [31, 197],
+      { it: 'Trecento dorniani', en: 'Three hundred Dornishmen' },
+      {
+        it: 'I trecento dorniani venuti con Oberyn alloggiano nella Fortezza Rossa, il più lontano possibile dai Tyrell, come ha voluto [[tyrion-lannister|Tyrion]]; eppure una rissa tra soldati dei Tyrell e dorniani ha già lasciato un morto. Ogni volta che vede Tyrion, Oberyn chiede giustizia per la sorella Elia e per i figli di lei. Per [[tywin-lannister|Tywin]], Oberyn è mezzo matto e il principe Doran un uomo ragionevole. Tywin conferma che un tempo Oberyn cercò di continuare la guerra per [[viserys-targaryen|Viserys Targaryen]], finché i colloqui di Jon Arryn a Lancia del Sole non vi misero fine. Con [[tywin-lannister|Tywin]], Tyrion scherza sul portare Oberyn nei bordelli della città, e avverte che la sola testa di [[gregor-clegane|Gregor Clegane]] non basterà a Oberyn.',
+        en: 'The three hundred Dornishmen who came with Oberyn are lodged in the Red Keep as far from the Tyrells as [[tyrion-lannister|Tyrion]] can put them, yet a brawl between Tyrell and Dornish soldiers has already left a man dead. Each time he sees Tyrion, Oberyn asks for justice for his sister Elia and her children. To [[tywin-lannister|Tywin]], Oberyn is half-mad and Prince Doran a reasoned man. Tywin confirms that Oberyn once tried to carry on the war for [[viserys-targaryen|Viserys Targaryen]], until Jon Arryn’s talks at Sunspear ended it. To [[tywin-lannister|Tywin]], Tyrion jokes about showing Oberyn the city’s brothels, and warns that the head of [[gregor-clegane|Gregor Clegane]] alone will not satisfy Oberyn.',
+      },
+    ),
+    inBooks(
+      [37, 210],
+      { it: 'Un giudice in cella', en: 'A judge in the cell' },
+      {
+        it: 'Oberyn è uno dei tre giudici del processo a [[tyrion-lannister|Tyrion]], con [[tywin-lannister|Tywin]] e [[mace-tyrell|Mace Tyrell]]. Va a trovare Tyrion nella cella della torre dove è rinchiuso e racconta che [[cersei-lannister|Cersei]] ha cercato di comprare il voto di Oberyn parlando di matrimonio. Ricorda che per la legge di Dorne l’erede è [[myrcella-baratheon|Myrcella]], e che il principe Doran, di cui è pupilla, potrebbe incoronarla. Oberyn riferisce la versione di Tywin, secondo cui Elia e i suoi figli furono uccisi da [[amory-lorch|Amory Lorch]]. Tyrion gli dice la verità: Amory uccise solo la figlia di Elia, Rhaenys, mentre [[gregor-clegane|Gregor Clegane]] uccise il figlio, Aegon, e violentò e uccise Elia. Allora Oberyn parla di salvare Tyrion, non come giudice ma come campione.',
+        en: 'Oberyn is one of the three judges at [[tyrion-lannister|Tyrion]]’s trial, with [[tywin-lannister|Tywin]] and [[mace-tyrell|Mace Tyrell]]. He visits the tower cell where Tyrion is held. [[cersei-lannister|Cersei]], he says, has tried to buy his vote with talk of marriage. He notes that by Dornish law [[myrcella-baratheon|Myrcella]] is the heir, and that Prince Doran, whose ward she is, may crown her. Oberyn repeats Tywin’s tale that [[amory-lorch|Amory Lorch]] killed Elia and her children. Tyrion tells him the truth: Amory killed only Elia’s daughter, Rhaenys, while [[gregor-clegane|Gregor Clegane]] killed her son, Aegon, and raped and murdered Elia. Oberyn then speaks of saving Tyrion, not as his judge but as his champion.',
+      },
+    ),
+    inBooks(
+      [38, 214],
+      { it: 'Nel cortile esterno', en: 'In the outer yard' },
+      {
+        it: 'Quando [[shae|Shae]], l’ultima testimone della regina, accusa [[tyrion-lannister|Tyrion]] e [[sansa-stark|Sansa]], Tyrion chiede un processo per combattimento e nomina suo campione Oberyn, uno dei giudici. Prima del duello Oberyn, con un’armatura leggera e una lancia che Tyrion non deve toccare, racconta di quando da ragazzo andò a Castel Granito con la madre e la sorella Elia. Le due madri speravano di unire Elia a [[jaime-lannister|Jaime]], o Oberyn a [[cersei-lannister|Cersei]], ma la madre di Tyrion era morta e [[tywin-lannister|Tywin]] rifiutò entrambe le proposte. Oberyn crede che sia per questo che Tywin fece uccidere Elia. Nel cortile esterno ferisce gravemente [[gregor-clegane|Gregor Clegane]], accusandolo senza sosta, ma Gregor lo trascina a terra e lo uccide a mani nude, ammettendo di aver violentato e ucciso Elia e di averne ucciso i figli.',
+        en: 'When [[shae|Shae]], the queen’s last witness, accuses [[tyrion-lannister|Tyrion]] and [[sansa-stark|Sansa]], Tyrion demands a trial by battle and names Oberyn, one of his judges, as his champion. Before the fight Oberyn, in light armour with a spear Tyrion must not touch, tells of coming to Casterly Rock as a boy with his mother and his sister Elia. The two mothers hoped to match Elia with [[jaime-lannister|Jaime]], or Oberyn with [[cersei-lannister|Cersei]], but Tyrion’s mother had died and [[tywin-lannister|Tywin]] refused both matches. Oberyn believes that is why Tywin had Elia killed. In the outer yard he wounds [[gregor-clegane|Gregor Clegane]] badly, accusing him all the while, but Gregor drags Oberyn down and kills him with his bare hands, admitting to the rape and murder of Elia and the killing of her children.',
+      },
+    ),
   ],
   'ellaria-sand': [
     inBooks(
@@ -359,6 +440,39 @@ export const season3Chronicles = {
       {
         it: 'Ellaria Sand arriva ad Approdo del Re al fianco del suo amante, il [[oberyn-martell|principe Oberyn]], venuto per le nozze del re al posto del fratello Doran. Di nascita umile e amante di un principe, Ellaria dà a [[tyrion-lannister|Tyrion]] una nuova preoccupazione: dove farla sedere alle nozze di [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]]. Oberyn allude ai gusti di Ellaria. Lui ed Ellaria hanno condiviso molto, dice a Tyrion, ma mai una bella donna bionda, ed Ellaria è curiosa.',
         en: 'Ellaria Sand rides to King’s Landing at the side of her lover, [[oberyn-martell|Prince Oberyn]], who comes for the king’s wedding in his brother Doran’s place. Baseborn and a paramour, she gives [[tyrion-lannister|Tyrion]] a new worry: where to seat her at the wedding of [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]]. Oberyn hints at her tastes. The two of them have shared much, he tells Tyrion, but never a beautiful blonde woman, and Ellaria is curious.',
+      },
+    ),
+    // Dorne’s visitors (#1772).
+    onScreen(
+      [32, 204],
+      { it: 'Una Sand alle nozze', en: 'A Sand at the wedding' },
+      {
+        it: 'Ellaria Sand è l’amante del [[oberyn-martell|principe Oberyn]] ed è venuta con lui ad Approdo del Re. In un bordello, quando un uomo si rivolge a lei come a una signora, Ellaria gli dice di chiamarla per quello che è: una bastarda. Alle nozze di re [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]], Oberyn la presenta a [[tywin-lannister|Tywin]], che è cortese, e a [[cersei-lannister|Cersei]], che la deride perché è bastarda. Si finisce a parlare di quanto Dorne sia diversa dal resto del regno, e Oberyn ricorda alla regina che [[myrcella-baratheon|Myrcella]] si trova a Dorne. Più tardi Ellaria e Oberyn assistono alla morte del re durante il banchetto.',
+        en: 'Ellaria Sand is the paramour of [[oberyn-martell|Prince Oberyn]], and has come with him to King’s Landing. At a brothel, when a man there addresses her as a lady, she tells him to call her what she is, a bastard. At the wedding of King [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]], Oberyn presents her to [[tywin-lannister|Tywin]], who is courteous, and to [[cersei-lannister|Cersei]], who mocks her bastard birth. The talk turns to how Dorne differs from the rest of the realm, and Oberyn reminds the queen that [[myrcella-baratheon|Myrcella]] is in Dorne. Later Ellaria and Oberyn witness the king’s death at the feast.',
+      },
+    ),
+    onScreen(
+      [38, 214],
+      { it: 'A guardare il duello', en: 'Watching the fight' },
+      {
+        it: 'Al processo per combattimento di [[tyrion-lannister|Tyrion]], Ellaria ha sentito parlare della Montagna per anni, ma la mole di [[gregor-clegane|Gregor Clegane]] la turba lo stesso. Bacia [[oberyn-martell|Oberyn]] e gli chiede di non lasciarla sola al mondo. Guarda il duello a bordo campo insieme a Tyrion, felice quando Oberyn sembra aver vinto, e annuisce quando il principe pretende che Gregor, a terra, confessi. Poi Gregor fa cadere Oberyn e gli schiaccia il cranio, ed Ellaria urla di orrore.',
+        en: 'At [[tyrion-lannister|Tyrion]]’s trial by combat, Ellaria has heard tales of the Mountain for years, but the size of [[gregor-clegane|Gregor Clegane]] still shakes her. She kisses [[oberyn-martell|Oberyn]] and begs him not to leave her alone in the world. She watches from the side with Tyrion, delighted when Oberyn seems to have won, and nods when the prince demands that the fallen Gregor confess. Then Gregor trips Oberyn and crushes the prince’s skull, and Ellaria screams in horror.',
+      },
+    ),
+    inBooks(
+      [32, 204],
+      { it: 'Un posto d’onore', en: 'A place of honour' },
+      {
+        it: 'Nel cortile della Fortezza Rossa lady [[olenna-tyrell|Olenna Tyrell]], che non ha perdonato a [[oberyn-martell|Oberyn]] di aver reso storpio il proprio nipote in un torneo, insulta Ellaria chiamandola la sgualdrina di Oberyn, e ne nasce un brutto scontro. La mattina delle nozze reali [[sansa-stark|Sansa]] passeggia con Ellaria e Oberyn, e parlano di re Targaryen come Baelor il Benedetto. Al banchetto per re [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]], Ellaria siede con i dorniani in un posto d’onore, lontano dai Tyrell. Durante i festeggiamenti il re muore soffocato.',
+        en: 'In the yard of the Red Keep, Lady [[olenna-tyrell|Olenna Tyrell]], who has not forgiven [[oberyn-martell|Oberyn]] for crippling her grandson in a tourney, insults Ellaria by calling her Oberyn’s whore, and there is an ugly confrontation. On the morning of the royal wedding, [[sansa-stark|Sansa]] walks with Ellaria and Oberyn, and they talk of Targaryen kings such as Baelor the Blessed. At the feast for King [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]], Ellaria sits with the Dornishmen in a place of honour, away from the Tyrells. The king chokes to death during the festivities.',
+      },
+    ),
+    inBooks(
+      [38, 214],
+      { it: 'Il giorno del duello', en: 'The day of the combat' },
+      {
+        it: '[[tyrion-lannister|Tyrion]], processato per l’omicidio del re, chiede un processo per combattimento e nomina suo campione [[oberyn-martell|Oberyn]], uno dei giudici, contro il campione della regina, [[gregor-clegane|Gregor Clegane]]. La mattina dopo Ellaria è nel cortile esterno della Fortezza Rossa, dove Oberyn si batte con una lancia e un’armatura leggera, accusando Gregor dello stupro e dell’omicidio di Elia, la sorella del principe, e dell’uccisione dei figli di lei. Oberyn ferisce gravemente Gregor, ma Gregor lo trascina a terra e lo uccide a mani nude, ammettendo gli omicidi. Ellaria urla di terrore davanti alla morte del suo amante.',
+        en: '[[tyrion-lannister|Tyrion]], on trial for the king’s murder, demands a trial by battle and names [[oberyn-martell|Oberyn]], one of his judges, as his champion against the queen’s, [[gregor-clegane|Gregor Clegane]]. The next morning Ellaria is in the outer yard of the Red Keep, where Oberyn fights with a spear and light armour, accusing Gregor of the rape and murder of Elia, the prince’s sister, and the killing of her children. Oberyn wounds Gregor badly, but Gregor drags him down and kills him with his bare hands, admitting to the murders. Ellaria wails in terror at her lover’s death.',
       },
     ),
   ],
