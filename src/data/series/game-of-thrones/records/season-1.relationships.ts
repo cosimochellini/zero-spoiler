@@ -21029,16 +21029,16 @@ const kingsLanding4 = {
     character: 'tommen-baratheon',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'Her last son, the king, whom she will not leave to Margaery and her father.',
-      it: 'L’ultimo figlio che le resta, il re, che non vuole lasciare a Margaery e al padre.',
+      en: 'Her last son, the king, whom she will not leave to Margaery and the Tyrells.',
+      it: 'L’ultimo figlio che le resta, il re, che non vuole lasciare a Margaery e ai Tyrell.',
     },
   },
   cerLorasRefused: {
     character: 'loras-tyrell',
     type: { en: 'Intended husband', it: 'Promesso sposo' },
     summary: {
-      en: 'The Tyrell knight her father means her to marry. She refuses to be sent to Highgarden with him.',
-      it: 'Il cavaliere Tyrell che suo padre vuole farle sposare. Lei rifiuta di essere mandata con lui ad Alto Giardino.',
+      en: 'The Tyrell knight her father meant her to marry. She refused to be sent to Highgarden with him.',
+      it: 'Il cavaliere Tyrell che suo padre voleva farle sposare. Lei ha rifiutato di essere mandata con lui ad Alto Giardino.',
     },
   },
   // Cersei, the books

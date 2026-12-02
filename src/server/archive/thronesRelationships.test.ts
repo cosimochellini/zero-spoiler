@@ -5263,6 +5263,53 @@ describe.each(LOCALES)(
       },
     )
 
+    it.each([
+      // Tywin's plans, told in the past once he is dead (#1795 review).
+      {
+        owner: 'tywin-lannister',
+        person: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 221,
+      },
+      {
+        owner: 'tywin-lannister',
+        person: 'cersei-lannister',
+        unit: 'chapter',
+        at: 221,
+      },
+      {
+        owner: 'cersei-lannister',
+        person: 'loras-tyrell',
+        unit: 'episode',
+        at: 40,
+      },
+    ] as const)(
+      'tells Tywin’s plan in the past on $owner’s $unit $at card for $person',
+      ({ owner, person, unit, at }) => {
+        const bookmark = unit === 'episode' ? ep(at) : ch(at)
+        const card = wordsOf([owner, person], bookmark, locale)
+
+        expect(card?.summary).toMatch(
+          locale === 'en' ? /\bmeant\b/u : /\bvoleva\b/u,
+        )
+      },
+    )
+
+    it('opens Cersei’s books 206 card on Jaime with his return, not his capture', () => {
+      const card = wordsOf(
+        ['cersei-lannister', 'jaime-lannister'],
+        ch(206),
+        locale,
+      )
+
+      expect(card?.summary).toMatch(
+        locale === 'en' ? /one hand/u : /una mano sola/u,
+      )
+      expect(
+        wordsOf(['cersei-lannister', 'jaime-lannister'], ch(204), locale),
+      ).toBeUndefined()
+    })
+
     it('tells Tywin’s death on Kevan’s one card in both media at 40 and 221', () => {
       const card = said('kevan-lannister', 'tywin-lannister', ep(40))
 
