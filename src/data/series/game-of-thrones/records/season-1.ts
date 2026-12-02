@@ -4135,7 +4135,7 @@ export const season1: ThronesSaga = {
         // the Watch until a new Lord Commander is chosen. "Two Swords"
         // (episode 31) has him preside over Jon's hearing as acting Lord
         // Commander (synopsis), and in "Oathkeeper" (episode 34) Janos
-        // Slynt tells him he "can't be acting Lord Commander forever". In
+        // Slynt tells him he cannot stay acting Lord Commander forever. In
         // the books he comes back with Slynt in Jon IX (chapter 213) and
         // holds no such post; that chapter only orders the step.
         {

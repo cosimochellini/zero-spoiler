@@ -226,12 +226,12 @@ export const season4: ThronesSaga = {
       visual: { art: 'oswell-kettleblack', tint: 'ocher' },
     },
     // #1752: the Wall and beyond.
-    // Show: "Oathkeeper" (episode 34), drunk at Craster's Keep, he says,
-    // "Karl Tanner from Gin Alley drinking wine from the skull of Jeor
-    // fuckin' Mormont" (Game of Thrones Wiki, Karl Tanner, quotes). Lower
+    // Show: "Oathkeeper" (episode 34), drunk at Craster's Keep, he names
+    // himself in a boast about drinking from Lord Commander Mormont's skull
+    // (Game of Thrones Wiki, Karl Tanner, quotes). Lower
     // points, owner checks: "Walk of Punishment" (23) and "And Now His Watch
     // Is Ended" (24) name him in narration only, and in "Breaker of
-    // Chains" (33) the synopsis has Jon name "Rast and Karl Tanner" as the
+    // Chains" (33) the synopsis has Jon name Rast and Karl Tanner as the
     // mutineers who would betray the Watch, reported, not quoted. The books'
     // Karl is Clubfoot Karl, a record of his own (#1638); A Dance with
     // Dragons' Bran I (chapter 276), the chapter these episodes adapt for
@@ -268,13 +268,12 @@ export const season4: ThronesSaga = {
       },
       visual: { art: 'coldhands', tint: 'ice' },
     },
-    // Books: Samwell V (site chapter 222), Ser Denys Mallister tells Sam
-    // that "Cotter Pyke was raping and murdering when he was still half a
-    // boy" (A Wiki of Ice and Fire, Cotter Pyke, quotes cited to Chapter
-    // 78). Owner check: he first appears in Samwell IV (219), where the
-    // synopsis has Pyp suggest Sam win over "Ser Denys or Cotter Pyke",
+    // Books: Samwell V (site chapter 222), Ser Denys Mallister names Cotter
+    // Pyke to Sam in quoted speech, as a man violent since boyhood (A Wiki
+    // of Ice and Fire, Cotter Pyke, quotes cited to Chapter 78). Owner check: he first appears in Samwell IV (219), where the
+    // synopsis has Pyp suggest Sam win over Ser Denys or Cotter Pyke,
     // reported, not quoted; Jon X (217) has Mance say his name with him off
-    // the page. The show has no Cotter Pyke in season 4; episode 40 only
+    // the page (owner check: if that line is quoted, the gate is 217). The show has no Cotter Pyke in season 4; episode 40 only
     // orders him.
     {
       id: 'cotter-pyke',

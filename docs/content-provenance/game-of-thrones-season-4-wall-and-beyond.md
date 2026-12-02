@@ -48,13 +48,13 @@ Jon Snow, Mance Rayder and Bran Stark join the season's cast row
 Gates as episode / site chapter. A `source` record gives the other number only
 to order it.
 
-| Record                              | Show                                                                                                                                                       | Books                                                                                                                                                                          |
-| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `karl-tanner` (show only)           | 34, "Oathkeeper": "Karl Tanner from Gin Alley drinking wine from the skull of Jeor fuckin' Mormont" (Game of Thrones Wiki, Karl Tanner, quotes)            | none: the books' Karl is Clubfoot Karl, a record of his own (#1638); 276, _A Dance with Dragons_' Bran I, which these episodes adapt for the mutineers' end, orders him        |
-| `coldhands` (books only)            | none: the show has no Coldhands; 30, which adapts Bran IV, orders him                                                                                      | 200, Bran IV: Jojen asks, "This ... Coldhands?", and Gilly says it is only what she and Sam call him (A Wiki of Ice and Fire, Coldhands, quotes cited to Chapter 56)           |
-| `cotter-pyke` (books only)          | none in season 4; 40 orders him                                                                                                                            | 222, Samwell V: Ser Denys tells Sam that "Cotter Pyke was raping and murdering when he was still half a boy" (A Wiki of Ice and Fire, Cotter Pyke, quotes cited to Chapter 78) |
-| `three-eyed-crow`                   | 40, "The Children": Bran asks the old man in the roots if he is the Three-Eyed Raven of his visions, and he says he is (synopsis, reported; owner check)   | 306, _A Dance with Dragons_' Bran III, a safe later pin past the stage (#852): Bran II (285) takes Bran to him, naming him in narration only; no quote read (unverified)       |
-| `mag-the-mighty` (in `season-3.ts`) | 40, "The Children": Mance tells Jon that the giant who never came out of the tunnel was Mag the Mighty, the giants' king (synopsis, reported; owner check) | 159, Jon II: Tormund tells Jon, "That was Mag Mar Tun Doh Weg. Mag the Mighty" (A Wiki of Ice and Fire, Mag Mar Tun Doh Weg, quotes cited to Chapter 15)                       |
+| Record                              | Show                                                                                                                                                         | Books                                                                                                                                                                    |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `karl-tanner` (show only)           | 34, "Oathkeeper": his own boast names him as the man from Gin Alley drinking from Lord Commander Mormont's skull (Game of Thrones Wiki, Karl Tanner, quotes) | none: the books' Karl is Clubfoot Karl, a record of his own (#1638); 276, _A Dance with Dragons_' Bran I, which these episodes adapt for the mutineers' end, orders him  |
+| `coldhands` (books only)            | none: the show has no Coldhands; 30, which adapts Bran IV, orders him                                                                                        | 200, Bran IV: Jojen asks, "This ... Coldhands?", and Gilly says it is only what she and Sam call him (A Wiki of Ice and Fire, Coldhands, quotes cited to Chapter 56)     |
+| `cotter-pyke` (books only)          | none in season 4; 40 orders him                                                                                                                              | 222, Samwell V: Ser Denys names Cotter Pyke by name, as a man violent since boyhood, in quoted speech (A Wiki of Ice and Fire, Cotter Pyke, quotes cited to Chapter 78)  |
+| `three-eyed-crow`                   | 40, "The Children": Bran asks the old man in the roots if he is the Three-Eyed Raven of his visions, and he says he is (synopsis, reported; owner check)     | 306, _A Dance with Dragons_' Bran III, a safe later pin past the stage (#852): Bran II (285) takes Bran to him, naming him in narration only; no quote read (unverified) |
+| `mag-the-mighty` (in `season-3.ts`) | 40, "The Children": Mance tells Jon that the giant who never came out of the tunnel was Mag the Mighty, the giants' king (synopsis, reported; owner check)   | 159, Jon II: Tormund tells Jon, "That was Mag Mar Tun Doh Weg. Mag the Mighty" (A Wiki of Ice and Fire, Mag Mar Tun Doh Weg, quotes cited to Chapter 15)                 |
 
 - Karl Tanner: role leader of the mutineers at Craster's Keep, Night's Watch,
   alive at 34; `deceased` at 35 ("First of His Name": Jon drives Longclaw
@@ -64,7 +64,7 @@ to order it.
   and Bran known for Jon's brother. Lower points, owner checks: "Walk of
   Punishment" (23) and "And Now His Watch Is Ended" (24) name him in narration
   only (#1638 left him pending for it), and in "Breaker of Chains" (33) the
-  synopsis has Jon name "Rast and Karl Tanner", reported. Italian kept: "Karl
+  synopsis has Jon name Rast and Karl Tanner, reported. Italian kept: "Karl
   Tanner" (Italian Wikipedia's "Karl Piededuro" is the books' Clubfoot Karl). He
   is the stage's first show record, so the season-4 heading's episode row moves
   to `season-4` / `wine` (`thronesSeason4Heading.test.ts`).
@@ -81,9 +81,10 @@ to order it.
   log is Samwell V's: at Castle Black for the choosing, one of the two leading
   candidates, he despises the commander of the Shadow Tower, and Sam talks him
   into backing Jon. Owner check: he first appears in Samwell IV (219), where the
-  synopsis has Pyp suggest Sam win over "Ser Denys or Cotter Pyke", reported; if
-  a line there says his name, the gate is 219. Jon X (217) has Mance say his
-  name while he is off the page. Italian `Guardiani della notte#Cotter Pyke`.
+  synopsis has Pyp suggest Sam win over Ser Denys or Cotter Pyke, reported; if a
+  line there says his name, the gate is 219. Jon X (217) has Mance say his name
+  while he is off the page; owner check: if that line is quoted, the gate
+  is 217. Italian `Guardiani della notte#Cotter Pyke`.
 - Three-eyed crow: the books' name, with `episodeName` "Three-Eyed Raven" (the
   show never says crow, the books never raven), role greenseer in the cave
   beyond the Wall, "No allegiance", alive. His log is what episode 40 shows and
