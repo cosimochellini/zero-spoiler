@@ -4,7 +4,11 @@ import type { SeriesArchive } from '~/data/types'
 import { GAME_OF_THRONES_SERIES as SERIES } from '~/lib/progress/series'
 
 import { DRAWINGS, REDRAWINGS } from './art'
-import { thronesRegionsFor, thronesRegionShapesFor } from './map'
+import {
+  thronesPointOf,
+  thronesRegionsFor,
+  thronesRegionShapesFor,
+} from './map'
 import { SEASON_1_PLACES } from './records/season-1'
 import { SEASON_2_PLACES } from './records/season-2'
 import { SEASON_3_PLACES } from './records/season-3'
@@ -158,6 +162,9 @@ export const GAME_OF_THRONES_ARCHIVE: SeriesArchive = {
   // (`features.worldMap`, #1736).
   regionsFor: thronesRegionsFor,
   regionShapesFor: thronesRegionShapesFor,
+  // Each place's point (#1735), sent with a reached place only, and with
+  // none while the map is off.
+  chartPointOf: thronesPointOf,
   leads: Object.fromEntries(
     Object.entries(LEADS_BY_SEASON).filter(([, ids]) => ids.length > 0),
   ),
