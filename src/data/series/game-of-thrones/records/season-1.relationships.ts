@@ -22783,7 +22783,7 @@ const arya4 = {
     character: 'joffrey-baratheon',
     type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king whose name was on her list. A man they meet on the road tells her he is dead, and she crosses him off.',
+      en: 'The king whose name was on her list. A man they meet on the road tells her that Joffrey is dead, and she crosses him off.',
       it: 'Il re il cui nome era nella lista di Arya. Un uomo che incontrano lungo la strada le dice che Joffrey è morto, e lei lo toglie dalla lista.',
     },
   },
@@ -22799,7 +22799,7 @@ const arya4 = {
     character: 'lysa-arryn',
     type: { en: 'Aunt', it: 'Zia' },
     summary: {
-      en: 'Her mother’s sister, the lady of the Vale, to whom the Hound meant to sell her. At the Bloody Gate they learn she has died.',
+      en: 'Her mother’s sister, the lady of the Vale, to whom the Hound meant to sell her. At the Bloody Gate they learn Lysa has died.',
       it: 'La sorella della madre di Arya, signora della Valle, a cui il Mastino voleva venderla. Alla Porta Insanguinata scoprono che Lysa è morta.',
     },
   },
@@ -22815,7 +22815,7 @@ const arya4 = {
     character: 'brienne-of-tarth',
     type: { en: 'Her mother’s sworn sword', it: 'Spada giurata della madre' },
     summary: {
-      en: 'A woman sworn to her mother, who offers to take her to safety. Arya hides while Brienne fights the Hound, then slips away.',
+      en: 'A woman sworn to Arya’s mother, who offers to take her to safety. Arya hides while Brienne fights the Hound, then slips away.',
       it: 'Una donna che aveva giurato fedeltà a Catelyn, la madre di Arya, e si offre di portarla al sicuro. Arya si nasconde mentre Brienne combatte con il Mastino, poi se ne va di nascosto.',
     },
   },
@@ -22825,7 +22825,7 @@ const arya4 = {
     character: 'jaqen-hghar',
     type: { en: 'Helper', it: 'Alleato' },
     summary: {
-      en: 'The man who gave her a coin. She shows it to a Braavosi captain and says the words he taught her, and the captain gives her a cabin and passage to Braavos.',
+      en: 'The man who gave her a coin. She shows it to a Braavosi captain and says the words Jaqen taught her, and the captain gives her a cabin and passage to Braavos.',
       it: 'L’uomo che le ha dato una moneta. Arya la mostra a un capitano braavosiano e ripete le parole che Jaqen le ha insegnato, e il capitano le dà una cabina e un passaggio per Braavos.',
     },
   },
@@ -22875,7 +22875,7 @@ const arya4 = {
     type: { en: 'Man she kills', it: 'Uomo che uccide' },
     summary: {
       en: 'The Mountain’s questioner from the march. At the inn at the crossroads she kills him, stabbing him again and again and asking him his own questions.',
-      it: 'L’uomo che interrogava i prigionieri per la Montagna durante la marcia. Alla locanda all’incrocio Arya lo uccide, pugnalandolo più e più volte e facendogli le sue stesse domande.',
+      it: 'L’uomo che interrogava i prigionieri per la Montagna durante la marcia. Alla locanda all’incrocio Arya lo uccide, pugnalandolo più e più volte e facendogli le stesse domande che lui faceva ai prigionieri.',
     },
   },
   // Sandor Clegane, the show
@@ -22891,8 +22891,8 @@ const arya4 = {
     character: 'polliver',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'A Lannister man-at-arms at an inn, who asks him to ride with his men. Sandor refuses and they fight. Arya kills Polliver.',
-      it: 'Un uomo d’arme dei Lannister, in una locanda, che gli chiede di unirsi ai suoi uomini. Sandor rifiuta e si battono. Arya uccide Polliver.',
+      en: 'A Lannister man-at-arms at an inn, who asks Sandor to ride with Polliver’s men. Sandor refuses and they fight. Arya kills Polliver.',
+      it: 'Un uomo d’arme dei Lannister, in una locanda, che chiede a Sandor di unirsi agli uomini di Polliver. Sandor rifiuta e si battono. Arya uccide Polliver.',
     },
   },
   sanLysa31: {
@@ -22947,8 +22947,8 @@ const arya4 = {
     character: 'brienne-of-tarth',
     type: { en: 'Opponent', it: 'Avversaria' },
     summary: {
-      en: 'A woman sworn to Arya’s mother, who wants to take Arya with her. He calls Brienne a Lannister’s creature for her Lannister sword, they fight, and she beats him and leaves him fallen below a drop.',
-      it: 'Una donna che aveva giurato fedeltà alla madre di Arya e vuole portare Arya con sé. Lui la accusa di servire i Lannister per via della spada di Brienne, si battono, e lei lo sconfigge e lo lascia caduto ai piedi di un dirupo.',
+      en: 'A woman sworn to Arya’s mother, who wants to take Arya with her. He says her sword is Lannister gold and accuses her of serving the Lannisters. They fight, and she beats him and leaves him wounded at the foot of a drop.',
+      it: 'Una donna che aveva giurato fedeltà alla madre di Arya e vuole portare Arya con sé. Lui la accusa di servire i Lannister per via della spada di Brienne, si battono, e lei lo sconfigge e lo lascia ferito ai piedi di un dirupo.',
     },
   },
   sanPodrick40: {
@@ -23004,8 +23004,8 @@ const arya4 = {
     character: 'tickler',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'One of Gregor’s men, at the inn at the crossroads. He tells Sandor that Gregor wants him back at Harrenhal and throws a knife at Sandor when Sandor refuses. Arya stabs the Tickler again and again and kills him.',
-      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Dice a Sandor che Gregor lo rivuole a Harrenhal e gli lancia un coltello quando Sandor rifiuta. Arya lo uccide a pugnalate.',
+      en: 'One of Gregor’s men, at the inn at the crossroads. He tells Sandor that Gregor wants Sandor back at Harrenhal and throws a knife at Sandor when Sandor refuses. Arya stabs the Tickler again and again and kills him.',
+      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Dice a Sandor che Gregor rivuole Sandor a Harrenhal e gli lancia un coltello quando Sandor rifiuta. Arya lo uccide a pugnalate.',
     },
   },
   sanGregor218: {
@@ -23030,8 +23030,8 @@ const arya4 = {
     character: 'arya-stark',
     type: { en: 'Companion', it: 'Compagna' },
     summary: {
-      en: 'The girl going north with Yoren’s recruits as the boy Arry. When he is killed, she tells the Lannisters his body is Gendry’s. At an inn, later, she kills the man who killed him, the same way.',
-      it: 'La ragazza che va a nord con le reclute di Yoren come il ragazzo Arry. Quando lui viene ucciso, dice ai Lannister che il suo corpo è quello di Gendry. Più tardi, in una locanda, uccide nello stesso modo l’uomo che lo ha ucciso.',
+      en: 'The girl going north with Yoren’s recruits as the boy Arry. When Lommy is killed, she tells the Lannisters his body is Gendry’s. At an inn, later, she kills the man who killed him, the same way.',
+      it: 'La ragazza che va a nord con le reclute di Yoren come il ragazzo Arry. Quando Lommy viene ucciso, lei dice ai Lannister che il corpo di Lommy è quello di Gendry. Più tardi, in una locanda, uccide nello stesso modo l’uomo che lo ha ucciso.',
     },
   },
   lomPolliverShow: {
