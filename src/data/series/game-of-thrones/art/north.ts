@@ -631,9 +631,80 @@ const MOOSE_SHIELD: Stroke[] = [
 ]
 
 /**
+ * Coldhands: the great elk he rides, side on, its antlers the accent, its
+ * far legs `soft` and its belly hatched. In Bran IV (chapter 200), where
+ * the record opens, Gilly tells Bran's party that he saved her and Sam
+ * from the dead men with his ravens and brought them there on his elk (A
+ * Wiki of Ice and Fire, Coldhands, citing Chapter 56). The animal alone
+ * is drawn: nothing of the rider, and nothing of what he is. The record is
+ * the books'.
+ */
+const GREAT_ELK: Stroke[] = [
+  {
+    d: 'M30 86 Q34 74 52 74 Q76 70 96 66 Q106 62 116 66 L130 70 Q138 72 144 84 L148 94 Q146 98 140 96 L132 92 Q126 98 122 106 L120 120 L122 150 H112 L110 120 Q90 124 62 120 L56 150 H46 L46 116 Q32 108 30 86 Z',
+  },
+  { d: 'M66 120 L68 150 H60 M104 122 L100 150 H92', role: 'soft' },
+  { d: 'M124 68 L127 58 L132 69', role: 'soft' },
+  {
+    d: 'M126 66 Q112 56 102 52 Q96 44 100 32 M110 55 L104 40 M118 60 L114 44 M131 67 Q136 52 146 46 Q154 42 156 32 M140 52 L144 38 M148 46 L158 42',
+    role: 'accent',
+  },
+  { d: 'M134 94 Q136 104 128 108', role: 'soft' },
+  {
+    d: 'M58 116 l6 -4 M74 118 l6 -4 M90 118 l6 -4 M40 100 l6 -4',
+    role: 'ambient',
+  },
+  shadow(84, 154, 50),
+]
+
+/**
+ * The three-eyed crow: a seat woven of weirwood roots, coming down through
+ * the cave's roof (its earth hatched) and forking into the ground, the
+ * seat's hollow hatched and one pale root winding down through it the
+ * accent. Bran finds the old
+ * man among the roots in "The Children" (episode 40); the books bring Bran
+ * to him in the cave under the great weirwood in Bran II of A Dance with
+ * Dragons (chapter 285), and the record opens where he teaches Bran, Bran
+ * III (chapter 306). The seat is drawn empty, without the old man or any
+ * bird: the media name him differently, and the roots tell nothing of who
+ * he is.
+ */
+const ROOT_SEAT: Stroke[] = [
+  { d: 'M6 18 Q80 8 154 18' },
+  {
+    d: 'M14 12 l6 -6 M34 10 l6 -6 M120 10 l6 -6 M140 12 l6 -6',
+    role: 'ambient',
+  },
+  {
+    d: 'M40 16 Q46 40 36 64 Q26 90 34 116 Q40 136 26 150 M120 16 Q114 40 124 64 Q134 90 126 116 Q120 136 134 150',
+  },
+  {
+    d: 'M60 14 Q62 34 54 52 Q48 66 56 76 M100 14 Q98 34 106 52 Q112 66 104 76',
+  },
+  {
+    d: 'M34 116 Q80 100 126 116 Q128 124 124 128 Q80 114 36 128 Q32 124 34 116 Z',
+  },
+  {
+    d: 'M56 76 Q80 86 104 76 M42 40 Q34 46 30 58 M38 30 Q28 32 22 40 M118 40 Q126 46 130 58 M122 30 Q132 32 138 40 M56 50 Q48 54 46 62 M104 50 Q112 54 114 62',
+    role: 'soft',
+  },
+  {
+    d: 'M26 150 Q16 148 8 152 M26 150 Q26 156 20 160 M134 150 Q144 148 152 152 M134 150 Q134 156 140 160 M36 128 Q40 140 48 150 Q50 156 46 160 M124 128 Q120 140 112 150 Q110 156 114 160',
+    role: 'soft',
+  },
+  { d: 'M80 14 Q74 30 82 46 Q90 62 80 76 Q70 90 78 104', role: 'accent' },
+  {
+    d: 'M54 92 l6 -4 M70 90 l6 -4 M90 90 l6 -4 M104 92 l6 -4',
+    role: 'ambient',
+  },
+  { d: 'M4 152 H156', role: 'ambient', dashed: true },
+]
+
+/**
  * The first season's northern household and bannermen (#1054), the second
- * stage's Winterfell and northern cast (#1473) and the third stage's
- * Myranda (#1649), keyed by record id.
+ * stage's Winterfell and northern cast (#1473), the third stage's Myranda
+ * (#1649) and the fourth stage's Coldhands and three-eyed crow, Bran's
+ * road beyond the Wall (#1760), keyed by record id.
  */
 export const NORTH_DRAWINGS = {
   'hullen': HULLEN,
@@ -666,6 +737,8 @@ export const NORTH_DRAWINGS = {
   'wyman-manderly': LITTER,
   'donella-hornwood': MOOSE_SHIELD,
   'myranda': PRISON_BED,
+  'coldhands': GREAT_ELK,
+  'three-eyed-crow': ROOT_SEAT,
 } satisfies Drawings
 
 /** The northern household drawn again later in the story. */

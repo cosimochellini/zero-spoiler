@@ -1,14 +1,21 @@
 import { describe, expect, it } from 'vitest'
 
+import {
+  type ArtId,
+  DRAWINGS,
+  REDRAWINGS,
+} from '~/data/series/game-of-thrones/art'
 import { season3 } from '~/data/series/game-of-thrones/records/season-3'
 import { season4 } from '~/data/series/game-of-thrones/records/season-4'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { drawnIn, recordIn, sidesOf, unlisted } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
+import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
@@ -389,4 +396,216 @@ describe('the season’s leads', () => {
       expect.arrayContaining(['jon-snow', 'mance-rayder', 'bran-stark']),
     )
   })
+})
+
+/**
+ * The drawing each new record opens with, read at its gate in each unit
+ * that opens it on its first drawing (#1760). Mag the Mighty's is read in
+ * the books alone, which open him alive: the show opens him dead, at the
+ * stage below.
+ */
+const OWN_DRAWINGS: { gate: number; id: ArtId; unit: Unit }[] = [
+  { id: 'karl-tanner', unit: 'episode', gate: 34 },
+  { id: 'coldhands', unit: 'chapter', gate: 200 },
+  { id: 'cotter-pyke', unit: 'chapter', gate: 222 },
+  { id: 'three-eyed-crow', unit: 'episode', gate: 40 },
+  { id: 'three-eyed-crow', unit: 'chapter', gate: 306 },
+  { id: 'mag-the-mighty', unit: 'chapter', gate: 159 },
+]
+
+describe('the new records’ drawings', () => {
+  it.each(OWN_DRAWINGS)(
+    'draws $id with its own drawing at its $unit gate',
+    ({ id, unit, gate }) => {
+      // A drawing no other record shares: not the placeholder bust (#1744).
+      const sharers = Object.entries(DRAWINGS)
+        .filter(([other, strokes]) => other !== id && strokes === DRAWINGS[id])
+        .map(([other]) => other)
+
+      expect(sharers).toStrictEqual([])
+      expect(
+        drawingOf(recordIn(archive, id), reader(unit, gate)).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+    },
+  )
+
+  it.each(['coldhands', 'cotter-pyke', 'three-eyed-crow'] as const)(
+    'keeps %s’s drawing as it is to the end of both media',
+    (id) => {
+      expect(REDRAWINGS[id]).toBeUndefined()
+    },
+  )
+})
+
+/**
+ * Every stage the group's new drawings take after their first, pinned in
+ * both media (#1760): Karl Tanner's death, the show's alone as his record
+ * is, and Mag the Mighty's, one stage in each medium with the same
+ * drawing: the show's at his gate, where it already tells what the books
+ * tell at chapter 208 (#1683). `source` is the medium the engine reads
+ * for the stage; `stage` counts a record's stages from 0.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: ArtId
+  source?: Unit
+  stage?: number
+}[] = [
+  { id: 'karl-tanner', episode: 35, chapter: 276, source: 'episode' },
+  { id: 'mag-the-mighty', episode: 40, chapter: 208, source: 'episode' },
+  {
+    id: 'mag-the-mighty',
+    episode: 40,
+    chapter: 208,
+    source: 'chapter',
+    stage: 1,
+  },
+]
+
+const ART = { drawings: DRAWINGS, redrawings: REDRAWINGS }
+
+describe('the new records’ stages', () => {
+  it('lists every stage of the records it names', () => {
+    expect(unlisted(STAGES, REDRAWINGS)).toStrictEqual([])
+  })
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, unit, stage: index = 0, ...side }) => {
+    const stage = REDRAWINGS[id]?.[index]
+    // The drawing just before is the last earlier stage this unit reads, by
+    // the table: a stage the other medium alone tells is never shown here.
+    const previous = drawnIn(STAGES, ART, { id, unit, below: index })
+
+    it('at its pin, not one before', () => {
+      const owner = recordIn(archive, id)
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, side.before, 'en')).strokes,
+      ).toStrictEqual(previous)
+      expect(
+        drawingOf(owner, readerFor(archive, side.reached, 'en')).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)
+
+describe('Mag the Mighty’s drawing in each medium', () => {
+  it.each([
+    { unit: 'episode', stage: 0 },
+    { unit: 'chapter', stage: 1 },
+  ] as const)('is the $unit’s own stage at its end', ({ unit, stage }) => {
+    const end =
+      unit === 'episode' ?
+        archive.series.episodeCeiling
+      : archive.series.chapterCeiling
+    const drawn = drawingOf(
+      recordIn(archive, 'mag-the-mighty'),
+      reader(unit, end),
+    ).strokes
+
+    expect(drawn).toStrictEqual(REDRAWINGS['mag-the-mighty']?.at(stage)?.value)
+  })
+
+  it('stays the first drawing for a book reader before chapter 208', () => {
+    const drawn = drawingOf(
+      recordIn(archive, 'mag-the-mighty'),
+      reader('chapter', 207),
+    ).strokes
+
+    expect(drawn).toStrictEqual(DRAWINGS['mag-the-mighty'])
+  })
+})
+
+/** The fourth stage's episodes and site chapters (#1739). */
+const FIRST_EPISODE = 31
+const LAST_EPISODE = 40
+const FIRST_CHAPTER = 197
+const LAST_CHAPTER = 225
+
+/**
+ * Every drawing stage of the group's records that the fourth stage
+ * reaches, in the medium the engine reads it (#1760). The new records'
+ * are walked above: Karl Tanner's death (35/276) and Mag the Mighty's
+ * (40/208, one stage in each medium). The returning records' stages were
+ * filed with their seasons, each with its gate rows in that season's
+ * test: Janos Slynt's Night's Watch cloak (31/213), Jojen's show-only
+ * death (40/344), the deaths at the Wall (Ygritte, Grenn, Pyp, Styr and
+ * Donal Noye at 39, Rast at 35, Dalla at 40) and Orell's books-only empty
+ * branch (40/217). The captures (Mance, Tormund, Val, the Lord of Bones,
+ * Bran's party at Craster's Keep), Jon's cell and release and the roles
+ * (Alliser's and Jon's commands, Janos's, Gilly's, the cave) change no
+ * drawn object, so they add no stage. A stage-4 stage added to one of
+ * these records fails here until it is listed.
+ */
+const STAGE_FOUR = {
+  'karl-tanner': [{ episode: 35, chapter: 276 }],
+  'mag-the-mighty': [
+    { episode: 40, chapter: 208 },
+    { episode: 40, chapter: 208 },
+  ],
+  'coldhands': [],
+  'cotter-pyke': [],
+  'three-eyed-crow': [],
+  'mance-rayder': [],
+  'tormund': [],
+  'val': [],
+  'lord-of-bones': [],
+  'jon-snow': [],
+  'alliser-thorne': [],
+  'janos-slynt': [{ episode: 31, chapter: 213 }],
+  'gilly': [],
+  'samwell-tarly': [],
+  'eddison-tollett': [],
+  'bran-stark': [],
+  'hodor': [],
+  'meera-reed': [],
+  'jojen-reed': [{ episode: 40, chapter: 344 }],
+  'ygritte': [{ episode: 39, chapter: 199 }],
+  'grenn': [{ episode: 39, chapter: 199 }],
+  'pypar': [{ episode: 39, chapter: 199 }],
+  'rast': [{ episode: 35, chapter: 199 }],
+  'styr': [{ episode: 39, chapter: 199 }],
+  'donal-noye': [{ episode: 39, chapter: 208 }],
+  'dalla': [{ episode: 40, chapter: 219 }],
+  'orell': [{ episode: 40, chapter: 217 }],
+} satisfies Partial<Record<ArtId, { chapter: number; episode: number }[]>>
+
+describe('the group’s drawing stages in the fourth stage', () => {
+  it.each(Object.entries(STAGE_FOUR))(
+    'lists every one of %s’s',
+    (id, listed) => {
+      expect(DRAWINGS).toHaveProperty([id])
+
+      const owner = recordIn(archive, id)
+      const reached = (REDRAWINGS[id] ?? [])
+        .filter((stage) => {
+          const medium = owner.source ?? stage.source
+          // `index.test.ts` holds every stage of the series to a chapter.
+          const { episode, chapter = 0 } = stage
+          const byEpisode = episode >= FIRST_EPISODE && episode <= LAST_EPISODE
+          const byChapter = chapter >= FIRST_CHAPTER && chapter <= LAST_CHAPTER
+          if (medium === 'chapter') {
+            return byChapter
+          }
+          if (medium === 'episode') {
+            return byEpisode
+          }
+          return byEpisode || byChapter
+        })
+        .map(({ episode, chapter }) => ({ episode, chapter }))
+
+      expect(reached).toStrictEqual(listed)
+    },
+  )
 })

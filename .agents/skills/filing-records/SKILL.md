@@ -16,6 +16,7 @@ Every record has a **gate**: the episode and chapter at which it opens.
 - **Continuing a stage** (Game of Thrones, from stage 2 on): a returning character's new steps go past the old stage's ceiling in the module that first filed it (`season-1.ts`, `season-2.ts`, …), and a character the relationship registry lists under `omitted` as not reached in the old stage moves to `authored` in `docs/content-provenance/game-of-thrones-relationships.json` when the new stage writes its relationships.
 - Export the arc's places from the same module as `<ARC>_PLACES` and spread them in `<hxh>/places.ts`, as `trick-tower.ts` and `heavens-arena.ts` do. Prose under `records/` is in the archive gate's prose check; a place file anywhere else needs its own line in `EXTRA` in `scripts/archive-gate.mjs`.
 - A new place type goes in the `form` union in `<hxh>/records/saga.ts` and in `forms` in `<hxh>/placeWords.ts`, with both labels.
+- A Game of Thrones place is filed with its map point in `game-of-thrones/map/points.ts`, placed by eye inside its dossier region's outline (open water for `the-seas`); `map/points.test.ts` holds it.
 - Every record gets its own drawing, keyed by its id, in `<hxh>/art/<arc>.ts` and spread in `<hxh>/art/index.ts`. The test `gives every record the drawing made for it` in `src/data/series/index.test.ts` holds `visual.art === id`.
 
 Done when every new character has an entry and a dossier, every place an entry and a place dossier, every record a drawing, and `./node_modules/.bin/vitest run src/data` passes.

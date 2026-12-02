@@ -2,13 +2,16 @@ import type { MapRegionView } from '~/lib/view/map'
 
 import { REGIONS } from './regions'
 
+export { thronesPointOf } from './points'
+
 /**
- * Game of Thrones' world map on the server: the rule that opens its regions
- * and the outlines it sends. Each region is a place dossier's `region` word
- * and opens itself, once the reader has reached a place filed under it; its
- * outline and label point leave the server with that page and no earlier
- * (`placesPage`, `chartOf`). The browser's world holds the box alone
- * (`~/components/maps/game-of-thrones`).
+ * Game of Thrones' world map on the server: the rule that opens its regions,
+ * the outlines it sends and each place's point (`./points`). Each region is
+ * a place dossier's `region` word and opens itself, once the reader has
+ * reached a place filed under it; its outline and label point leave the
+ * server with that page and no earlier (`placesPage`, `chartOf`), as a
+ * place's point leaves with the place. The browser's world holds the box
+ * alone (`~/components/maps/game-of-thrones`).
  */
 
 const IDS = new Set<string>(Object.keys(REGIONS))

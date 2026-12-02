@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest'
 import { MAP } from '~/components/maps/game-of-thrones'
 import { GAME_OF_THRONES_ARCHIVE as ARCHIVE } from '~/data/series/game-of-thrones/archive'
 import type { MapPoint } from '~/lib/view/map'
+import { type Edge, edgesOf, inside } from '~/test/polygons'
 
 import { thronesRegionsFor, thronesRegionShapesFor } from '.'
 import { REGIONS } from './regions'
@@ -54,8 +55,6 @@ const NEIGHBOURS = [
 
 const PINNED = new Set<string>([...LANDS, SEA])
 
-type Edge = [MapPoint, MapPoint]
-
 /** A named polygon's edges. */
 interface Polygon {
   edges: Edge[]
@@ -90,14 +89,6 @@ function polygonsOf(id: keyof typeof REGIONS): MapPoint[][] {
   return polygons
 }
 
-/** A polygon's edges, the last closing back to its first point. */
-function edgesOf(points: MapPoint[]): Edge[] {
-  return points.map((point, at) => [
-    point,
-    points[(at + 1) % points.length] ?? point,
-  ])
-}
-
 const keyOf = ({ x, y }: MapPoint): string => `${String(x)} ${String(y)}`
 
 /** An edge's key, either way round. */
@@ -124,21 +115,6 @@ function crosses([p1, p2]: Edge, [q1, q2]: Edge): boolean {
   ]
 
   return a * b * c * d !== 0 && a !== b && c !== d
-}
-
-/** Whether a point lies inside a polygon (even-odd). */
-function inside({ x, y }: MapPoint, points: MapPoint[]): boolean {
-  let within = false
-  for (const [a, b] of edgesOf(points)) {
-    if (
-      a.y > y !== b.y > y
-      && x < ((b.x - a.x) * (y - a.y)) / (b.y - a.y) + a.x
-    ) {
-      within = !within
-    }
-  }
-
-  return within
 }
 
 /** Every land polygon, named by its region and place in it. */
@@ -346,7 +322,7 @@ describe('Game of Thrones’ map regions', () => {
   })
 })
 
-/** Where the geometry lives, under `src`. */
+/** Where the geometry and the places' points live, under `src`. */
 const GEOMETRY = path.join('data', 'series', 'game-of-thrones', 'map')
 
 /** Every quoted path a module names: an import or an export's specifier. */
@@ -414,6 +390,15 @@ describe('the map geometry’s boundary', () => {
     [
       'import type { RegionDrawing } from "~/data/series/game-of-thrones/map/index"',
       'lib/x.ts',
+    ],
+    // The places' points live beside the outlines, under the same boundary.
+    [
+      "import { POINTS } from '~/data/series/game-of-thrones/map/points'",
+      'components/maps/x.ts',
+    ],
+    [
+      'import { thronesPointOf } from "../map/points"',
+      'data/series/game-of-thrones/records/x.ts',
     ],
   ])('finds the geometry named as %s', (line, file) => {
     expect(namesGeometry(line, file, '/src')).toBe(true)
