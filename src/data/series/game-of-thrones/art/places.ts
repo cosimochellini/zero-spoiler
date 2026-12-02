@@ -3172,8 +3172,13 @@ export const placesRedrawn: Redrawings = {
   'red-keep': [
     { episode: 72, chapter: 344, source: 'episode', value: RED_KEEP_RUINED },
   ],
+  // Sealed (#1741): in Jon VIII (ASOS 64, site 208) Jon only proposes
+  // filling the tunnel with rubble, and the wildlings still drive a turtle
+  // at the gate in Jon IX; in Jon X (ASOS 73, site 217) Jon is lowered in
+  // the winch cage because the tunnel is sealed (A Wiki of Ice and Fire,
+  // Battle beneath the Wall). The books' alone; episode 39 orders it.
   'the-wall': [
-    { episode: 39, chapter: 208, source: 'chapter', value: THE_WALL_SEALED },
+    { episode: 39, chapter: 217, source: 'chapter', value: THE_WALL_SEALED },
   ],
   'castle-black': [
     {

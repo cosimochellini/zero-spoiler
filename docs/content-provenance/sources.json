@@ -40162,6 +40162,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=741423",
       "contentSha256": "51dd18b61ce91ff139b7526c7a2df4849abc23d0d6d4058466fba6d12080369b"
     },
+    "got-en-The_Watchers_on_the_Wall-740199.json": {
+      "locale": "en",
+      "title": "The Watchers on the Wall",
+      "revision": 740199,
+      "revisionDate": "2026-06-27T12:25:51Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Watchers_on_the_Wall",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740199",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740199",
+      "contentSha256": "3d36cfa695980de4ff55ad78d4866356e3f8640a2f77bca174493fa67c8a7962"
+    },
     "got-en-The_Children-740200.json": {
       "locale": "en",
       "title": "The Children",
@@ -40171,6 +40181,146 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740200",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740200",
       "contentSha256": "425c7667d3dda2cc1c1aace498982fb5705304cad2a825d624685e2c8621df95"
+    },
+    "got-en-Mole's_Town-749193.json": {
+      "locale": "en",
+      "title": "Mole's Town",
+      "revision": 749193,
+      "revisionDate": "2026-10-27T10:12:49Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Mole's_Town",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749193",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749193",
+      "contentSha256": "0c7e61c07c38ced6391a3899ed80e662f2ce5cd63eb1a4df28d9b21e18152600"
+    },
+    "got-en-Donnel_Waynwood-728534.json": {
+      "locale": "en",
+      "title": "Donnel Waynwood",
+      "revision": 728534,
+      "revisionDate": "2026-02-05T09:04:04Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Donnel_Waynwood",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728534",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728534",
+      "contentSha256": "dde365e192b0c74e80bc8088b47add2caa5774d7c55ffb87aec9c862b0ed0c66"
+    },
+    "got-en-Anya_Waynwood-728533.json": {
+      "locale": "en",
+      "title": "Anya Waynwood",
+      "revision": 728533,
+      "revisionDate": "2026-02-05T09:03:56Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Anya_Waynwood",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728533",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728533",
+      "contentSha256": "d67ea93e3eef531aea71131542c438d68713b94d0ae5ebf91ccc5ebaa7ec5aa7"
+    },
+    "got-en-Yohn_Royce-748395.json": {
+      "locale": "en",
+      "title": "Yohn Royce",
+      "revision": 748395,
+      "revisionDate": "2026-08-24T11:55:57Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Yohn_Royce",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748395",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748395",
+      "contentSha256": "a5693962fdaa2b68f89bad6124d5123322ce13778e834d20d939b795d97e82d5"
+    },
+    "got-en-Bloody_Gate-717286.json": {
+      "locale": "en",
+      "title": "Bloody Gate",
+      "revision": 717286,
+      "revisionDate": "2026-01-01T16:56:16Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Bloody_Gate",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=717286",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717286",
+      "contentSha256": "dcce0e9eca96ac368d5e09f0996b64b924ac5e0f74ed4a6a7b7e4c317740c842"
+    },
+    "got-en-Moat_Cailin-683196.json": {
+      "locale": "en",
+      "title": "Moat Cailin",
+      "revision": 683196,
+      "revisionDate": "2024-06-01T19:13:35Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Moat_Cailin",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=683196",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=683196",
+      "contentSha256": "b990389947192ee017174c1abd299bf4e204d88d61de2d5e7c3d55af5a1d2015"
+    },
+    "got-en-Todder-728494.json": {
+      "locale": "en",
+      "title": "Todder",
+      "revision": 728494,
+      "revisionDate": "2026-02-05T08:55:32Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Todder",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728494",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728494",
+      "contentSha256": "2148835415a38cbe213fc80cd01df28bb88a07f69dff4fc95b5e4353510bbab1"
+    },
+    "iaf-en-Rast-23893.json": {
+      "locale": "en",
+      "title": "Rast",
+      "revision": 23893,
+      "revisionDate": "2020-06-25T22:04:44Z",
+      "url": "https://iceandfire.fandom.com/wiki/Rast",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23893",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23893",
+      "contentSha256": "0729468d2e1d3a6e875d38aa58a1f6fd70ccffc26eb8df56fd0220e81148b52e"
+    },
+    "iaf-en-Mole's_Town-23890.json": {
+      "locale": "en",
+      "title": "Mole's Town",
+      "revision": 23890,
+      "revisionDate": "2020-06-25T13:50:49Z",
+      "url": "https://iceandfire.fandom.com/wiki/Mole's_Town",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23890",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23890",
+      "contentSha256": "148d5215a3a97a9411c7f71b88fc5f1c3f224fd29dccfcaa21264045e2c7046e"
+    },
+    "iaf-en-Todder-23891.json": {
+      "locale": "en",
+      "title": "Todder",
+      "revision": 23891,
+      "revisionDate": "2020-06-25T21:51:03Z",
+      "url": "https://iceandfire.fandom.com/wiki/Todder",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23891",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23891",
+      "contentSha256": "d24eb361831e4e421819c2d8573890db8469a1a501f0beb61b07901ec4e5f437"
+    },
+    "iaf-en-Knight_of_the_Gate-21213.json": {
+      "locale": "en",
+      "title": "Knight of the Gate",
+      "revision": 21213,
+      "revisionDate": "2018-02-14T09:03:52Z",
+      "url": "https://iceandfire.fandom.com/wiki/Knight_of_the_Gate",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=21213",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=21213",
+      "contentSha256": "4dbea55544ef91d96bb639f3b420d0243569e66c3685db2efac4e05cf648e5ff"
+    },
+    "iaf-en-The_Wall-25045.json": {
+      "locale": "en",
+      "title": "The Wall",
+      "revision": 25045,
+      "revisionDate": "2021-09-07T06:55:26Z",
+      "url": "https://iceandfire.fandom.com/wiki/The_Wall",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25045",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25045",
+      "contentSha256": "e06686227ef0badfbe0faff45e9ec40aabb7cccbd6e41b161da4d5e1c36ad5ff"
+    },
+    "iaf-en-Donal_Noye-24934.json": {
+      "locale": "en",
+      "title": "Donal Noye",
+      "revision": 24934,
+      "revisionDate": "2021-04-29T11:50:26Z",
+      "url": "https://iceandfire.fandom.com/wiki/Donal_Noye",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24934",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24934",
+      "contentSha256": "b8fb3b0d0985766bdc27c94c8888b1ff60cf7df6bfaca126fed8c83383a56ab7"
+    },
+    "iaf-en-Jaime_I_-_A_Feast_for_Crows-16922.json": {
+      "locale": "en",
+      "title": "Jaime I - A Feast for Crows",
+      "revision": 16922,
+      "revisionDate": "2016-07-21T00:35:22Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jaime_I_-_A_Feast_for_Crows",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16922",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16922",
+      "contentSha256": "e90f2de365b66c33442dbb6620cdb6b35d14dc869a46050fdf00f8077554a493"
     },
     "got-en-Tommen_Baratheon-749355.json": {
       "locale": "en",

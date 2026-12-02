@@ -114,7 +114,8 @@ const RECORDS: {
   { id: 'wendel-manderly', episode: 29, chapter: 56, source: 'chapter' },
   { id: 'marillion', episode: 4, chapter: 29 },
   { id: 'willis-wode', episode: 4, chapter: 29 },
-  { id: 'donnel-waynwood', episode: 35, chapter: 35 },
+  // Donnel is the books' alone: no quoted line names him on screen (#1741).
+  { id: 'donnel-waynwood', episode: 35, chapter: 35, source: 'chapter' },
   { id: 'nestor-royce', episode: 5, chapter: 35, source: 'chapter' },
   { id: 'mya-stone', episode: 5, chapter: 35, source: 'chapter' },
   { id: 'vardis-egen', episode: 6, chapter: 35 },
@@ -1441,7 +1442,8 @@ const STAGES: {
   { id: 'great-sept-of-baelor', episode: 60, chapter: 344, source: 'episode' },
   { id: 'kings-landing', episode: 72, chapter: 344, source: 'episode' },
   { id: 'red-keep', episode: 72, chapter: 344, source: 'episode' },
-  { id: 'the-wall', episode: 39, chapter: 208, source: 'chapter' },
+  // Jon X tells the tunnel sealed; Jon VIII only proposes it (#1741).
+  { id: 'the-wall', episode: 39, chapter: 217, source: 'chapter' },
   { id: 'castle-black', episode: 39, chapter: 199, source: 'chapter' },
   {
     id: 'castle-black',

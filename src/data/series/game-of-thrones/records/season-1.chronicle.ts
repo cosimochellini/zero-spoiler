@@ -19,9 +19,10 @@ import { inBooks, inBoth, onScreen } from './chronicle'
  *
  * The King’s Landing, riverlands and Vale cast follows (#1362), on the same
  * rules. Boros, Mandon, Dontos, Thoros, Yohn Royce, Podrick, Edmure, Hoster,
- * Brynden, Donnel and Anya open on screen after episode 10, so their stories
- * are the books’; Ros and Mhaegen are the show’s records, and Hot Pie opens
- * in the books at chapter 75, so his is the show’s.
+ * Brynden and Anya open on screen after episode 10, and Donnel is the books’
+ * alone (#1741), so their stories are the books’; Ros and Mhaegen are the
+ * show’s records, and Hot Pie opens in the books at chapter 75, so his is
+ * the show’s.
  *
  * The Winterfell and northern cast (#1361) follows the same rules. Hullen,
  * Harwin, Alyn, Jeyne Poole, Hallis Mollen and Dacey Mormont are the books’
@@ -7427,8 +7428,8 @@ export const season1Chronicles = {
       [35, 35],
       { it: 'La sortita', en: 'The sortie' },
       {
-        it: 'Ser Donnel Waynwood è un cavaliere di Casa Waynwood che serve alla Porta Insanguinata, la fortezza che sbarra la strada per la Valle. Sulle Montagne della Luna gli uomini dei clan assalgono la compagnia di [[catelyn-stark|Catelyn Stark]], che porta prigioniero [[tyrion-lannister|Tyrion Lannister]] al Nido dell’Aquila. Donnel guida la sortita che li salva e li scorta alla Porta Insanguinata, dove interroga chi arriva prima di lasciarlo proseguire.',
-        en: 'Ser Donnel Waynwood is a knight of House Waynwood who serves at the Bloody Gate, the stronghold that bars the road into the Vale. In the Mountains of the Moon, clansmen attack the party of [[catelyn-stark|Catelyn Stark]], who is taking [[tyrion-lannister|Tyrion Lannister]] to the Eyrie as her prisoner. Donnel leads the sortie that saves them and escorts them to the Bloody Gate, where he questions travellers before he lets them ride on.',
+        it: 'Ser Donnel Waynwood è un cavaliere di Casa Waynwood che serve alla Porta Insanguinata, la fortezza che sbarra la strada per la Valle. Sulle Montagne della Luna gli uomini dei clan assalgono la compagnia di [[catelyn-stark|Catelyn Stark]], che porta prigioniero [[tyrion-lannister|Tyrion Lannister]] al Nido dell’Aquila. Donnel guida la sortita che li salva e li scorta alla Porta Insanguinata.',
+        en: 'Ser Donnel Waynwood is a knight of House Waynwood who serves at the Bloody Gate, the stronghold that bars the road into the Vale. In the Mountains of the Moon, clansmen attack the party of [[catelyn-stark|Catelyn Stark]], who is taking [[tyrion-lannister|Tyrion Lannister]] to the Eyrie as her prisoner. Donnel leads the sortie that saves them and escorts them to the Bloody Gate.',
       },
     ),
   ],

@@ -1030,9 +1030,16 @@ Wikipedia has no entry (owner, 2026-11-03).
 ### Donnel Waynwood (`donnel-waynwood`)
 
 - Episode 35: First of His Name (S4E5 = 35): first appearance (Fandom); he lets
-  Littlefinger and "Alayne" through the Bloody Gate.
+  Littlefinger and "Alayne" through the Bloody Gate. That episode and The
+  Mountain and the Viper (episode 38) name him in the synopses and the cast list
+  only; his one quoted line, "Who would pass the Bloody Gate?", has no name. The
+  show never names him, so he is the books' alone (#1741) and episode 35 only
+  orders him.
 - Chapter 35: Catelyn VI (AGOT ch 34): the knight who meets Catelyn's party on
-  the way to the Bloody Gate; synopsis names him.
+  the way to the Bloody Gate; synopsis names him. Brynden is the Knight of the
+  Gate there; Donnel holds the post only from A Feast for Crows (site 267), so
+  his texts say he serves at the gate (#1741).
+- `source: 'chapter'`: the other number only orders the record.
 - Italian: Donnel Waynwood (it.wikipedia
   `Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Donnel Waynwood`).
 
