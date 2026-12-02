@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { season4Chronicles } from './season-4.chronicle'
 import { season4Relationships } from './season-4.relationships'
 
 /**
@@ -42,8 +43,8 @@ export const season4: ThronesSaga = {
         en: 'Wife of Lord Merryweather',
       },
       log: {
-        it: 'Viene da Myr ed è a corte con il marito, che arriva ad Approdo del Re con i Tyrell. Siede al banchetto di nozze del re. Al processo di Tyrion Lannister giura di averlo visto versare qualcosa nella coppa del re.',
-        en: 'She comes from Myr and is at court with her husband, who comes to King’s Landing with the Tyrells. She sits at the king’s wedding feast. At Tyrion Lannister’s trial she swears she saw him drop something into the king’s cup.',
+        it: 'È a corte con il marito, che arriva ad Approdo del Re con i Tyrell. Siede al banchetto di nozze del re. Al processo di Tyrion Lannister giura di averlo visto versare qualcosa nella coppa del re.',
+        en: 'She is at court with her husband, who comes to King’s Landing with the Tyrells. She sits at the king’s wedding feast. At Tyrion Lannister’s trial she swears she saw him drop something into the king’s cup.',
       },
       status: [
         { episode: 36, chapter: 210, source: 'chapter', value: 'alive' },
@@ -56,6 +57,7 @@ export const season4: ThronesSaga = {
           value: { it: 'Casa Merryweather', en: 'House Merryweather' },
         },
       ],
+      chronicle: season4Chronicles['taena-merryweather'],
     },
     // #1749: the Eyrie, Sansa and Petyr's road to the Vale.
     // Books only: his log is Sansa VI's (chapter 212), where Petyr calls him
@@ -233,8 +235,8 @@ export const season4: ThronesSaga = {
       revealedAtChapter: 210,
       name: { it: 'Taena Merryweather', en: 'Taena Merryweather' },
       summary: {
-        it: 'Una dama di Myr, moglie di un lord giunto ad Approdo del Re con i Tyrell.',
-        en: 'A lady from Myr, the wife of a lord who came to King’s Landing with the Tyrells.',
+        it: 'Una dama di corte, moglie di un lord giunto ad Approdo del Re con i Tyrell.',
+        en: 'A lady at court, the wife of a lord who came to King’s Landing with the Tyrells.',
       },
       visual: { art: 'taena-merryweather', tint: 'magenta' },
     },

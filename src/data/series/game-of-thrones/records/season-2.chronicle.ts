@@ -1180,6 +1180,39 @@ export const season2Chronicles = {
         en: '[[sansa-stark|Sansa]] grows close to Margaery and to her ladies and cousins. Margaery tells her she does not fear [[joffrey-baratheon|Joffrey]]: her father agreed to the match only on condition that her brother [[loras-tyrell|Loras]] be named to the Kingsguard, and Loras will protect her from the king, whatever he may do.',
       },
     ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [31, 206],
+      { it: 'La verità su Renly', en: 'The truth about Renly' },
+      {
+        it: 'Con le nozze del re ormai vicine, [[brienne-of-tarth|Brienne di Tarth]] interrompe Margaery e la nonna [[olenna-tyrell|Olenna]], che è felice di vedere che le voci su Brienne sono vere. Brienne chiede di parlare in privato con Margaery. Brienne le racconta la verità sulla morte di [[renly-baratheon|Renly]] e giura di vendicarsi un giorno di [[stannis-baratheon|Stannis Baratheon]], che ritiene responsabile. Passano davanti a una statua di re [[joffrey-baratheon|Joffrey]] in piedi su un metalupo morto.',
+        en: 'As the royal wedding draws near, [[brienne-of-tarth|Brienne of Tarth]] interrupts Margaery and her grandmother [[olenna-tyrell|Olenna]], who is delighted to see that the rumors about Brienne are true. Brienne asks for a private word with Margaery. Brienne tells her the truth of [[renly-baratheon|Renly]]’s death and vows to take revenge one day on [[stannis-baratheon|Stannis Baratheon]], whom she holds responsible. They walk past a statue of King [[joffrey-baratheon|Joffrey]] standing over a dead direwolf.',
+      },
+    ),
+    onScreen(
+      [32, 204],
+      { it: 'Il banchetto di nozze', en: 'The wedding feast' },
+      {
+        it: 'Margaery sposa re [[joffrey-baratheon|Joffrey]] nel Grande Tempio di Baelor. Al banchetto lei e la sua famiglia nascondono a fatica il disgusto per lo spettacolo dei nani sulla guerra dei cinque re. Quando Joffrey nomina [[tyrion-lannister|Tyrion]] suo coppiere e pretende che si inginocchi, Margaery interviene: è ora di tagliare il pasticcio di piccione. Joffrey le passa la sua coppa, e Margaery la posa sul tavolo. Più tardi serve a Joffrey una fetta di pasticcio. Quando il re comincia a soffocare, Margaery e [[olenna-tyrell|Olenna]] gridano che ha bisogno di aiuto, e Joffrey muore.',
+        en: 'Margaery weds King [[joffrey-baratheon|Joffrey]] in the Great Sept of Baelor. At the feast she and her family make little effort to hide their disgust at the dwarfs’ play of the war of the five kings. When Joffrey makes [[tyrion-lannister|Tyrion]] his cupbearer and demands that he kneel, Margaery breaks in: it is time to cut the pigeon pie. Joffrey hands her his goblet, and she sets it down. Later she serves Joffrey a piece of pie. When the king begins to choke, Margaery and [[olenna-tyrell|Olenna]] cry out that he needs help, and Joffrey dies.',
+      },
+    ),
+    onScreen(
+      [34, 216],
+      { it: 'Nelle stanze di Tommen', en: 'In Tommen’s chambers' },
+      {
+        it: '[[olenna-tyrell|Olenna]] annuncia a Margaery la propria partenza per Alto Giardino, e le parla delle nozze con il nuovo re, [[tommen-baratheon|Tommen]]. Margaery deve agire in fretta, dice Olenna, altrimenti [[cersei-lannister|Cersei]] metterà Tommen contro di lei prima del matrimonio; per ora Cersei è occupata ad accusare [[tyrion-lannister|Tyrion]]. Quella notte Margaery passa davanti alla Guardia reale senza farsi fermare, entra nelle stanze di Tommen e lo conquista: un giorno lei sarà sua moglie, quindi tanto vale che imparino a piacersi. Loda il suo gatto e promette di tornare.',
+        en: '[[olenna-tyrell|Olenna]] tells Margaery that she herself is about to leave for Highgarden, and speaks of Margaery’s marriage to the new king, [[tommen-baratheon|Tommen]]. Margaery must act fast, Olenna says, or [[cersei-lannister|Cersei]] will turn Tommen against her before they wed; for now Cersei is busy accusing [[tyrion-lannister|Tyrion]]. That night Margaery slips past the Kingsguard into Tommen’s chambers and charms him: one day she will be his, so they might as well learn to like each other. She praises his cat and promises to visit again.',
+      },
+    ),
+    inBooks(
+      [32, 204],
+      { it: 'La sposa', en: 'The bride' },
+      {
+        it: 'Margaery sposa re [[joffrey-baratheon|Joffrey]] nel Grande Tempio di Baelor, e quella sera siede accanto a lui al banchetto di nozze. Joffrey deride lo zio [[tyrion-lannister|Tyrion]] con due nani giostratori, gli versa il vino in testa e lo nomina suo coppiere. Dopo il pasticcio di piccione, Joffrey chiede altro vino, poi comincia a tossire e ad artigliarsi la gola. Margaery e la nonna [[olenna-tyrell|Olenna]] gridano aiuto, ma la Guardia reale non può fare nulla, e il re muore.',
+        en: 'Margaery weds King [[joffrey-baratheon|Joffrey]] in the Great Sept of Baelor, and that night sits at his side at the wedding feast. Joffrey mocks his uncle [[tyrion-lannister|Tyrion]] with two dwarf jousters, pours wine over his head and makes him his cupbearer. After the pigeon pie, Joffrey calls for more wine, then begins to cough and claw at his throat. Margaery and her grandmother [[olenna-tyrell|Olenna]] cry out for help, but the Kingsguard can do nothing, and the king dies.',
+      },
+    ),
   ],
   'mace-tyrell': [
     inBooks(
@@ -1199,6 +1232,23 @@ export const season2Chronicles = {
       {
         it: 'Mace Tyrell siede nel Concilio ristretto. Non gli piace l’idea di trecento dorniani che attraversano l’Altopiano, e parla da generale, anche se [[tyrion-lannister|Tyrion]] ricorda che la vittoria di Mace ad Ashford la vinse un altro lord, e che il suo assedio di Capo Tempesta durò un anno senza risultati, finché [[eddard-stark|Eddard Stark]] non lo spezzò. Il figlio [[garlan-tyrell|Garlan]] viene fatto lord. Quando [[tywin-lannister|Tywin]] offre [[cersei-lannister|Cersei]] in sposa all’erede di Mace, Willas, Mace rifiuta, forse su consiglio della madre, [[olenna-tyrell|Olenna]].',
         en: 'Mace Tyrell sits on the small council. He dislikes the idea of three hundred Dornishmen riding across the Reach, and talks like a general, though [[tyrion-lannister|Tyrion]] recalls that Mace’s victory at Ashford was won by another lord, and that his year-long siege of Storm’s End achieved nothing until [[eddard-stark|Eddard Stark]] relieved it. His son [[garlan-tyrell|Garlan]] is made a lord. When [[tywin-lannister|Tywin]] offers [[cersei-lannister|Cersei]] as a bride for Mace’s heir, Willas, Mace refuses, perhaps on the advice of his mother, [[olenna-tyrell|Olenna]].',
+      },
+    ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [36, 210],
+      { it: 'Il calice d’oro', en: 'The golden chalice' },
+      {
+        it: 'Alla colazione per le nozze della figlia [[margaery-tyrell|Margaery]], Mace dona a re [[joffrey-baratheon|Joffrey]] un magnifico calice d’oro con sette facce, una per ciascuna delle grandi casate, e augura agli sposi un matrimonio lungo e felice. Mace è al banchetto in cui Joffrey muore. In seguito re [[tommen-baratheon|Tommen]] nomina Mace uno dei tre giudici al processo a [[tyrion-lannister|Tyrion]], insieme a [[tywin-lannister|Tywin]] e a [[oberyn-martell|Oberyn Martell]].',
+        en: 'At the breakfast for his daughter [[margaery-tyrell|Margaery]]’s wedding, Mace gives King [[joffrey-baratheon|Joffrey]] a magnificent golden chalice with seven facets, one for each of the great houses, and wishes the couple a long and happy marriage. Mace is at the feast where Joffrey dies. Later King [[tommen-baratheon|Tommen]] names Mace one of the three judges at [[tyrion-lannister|Tyrion]]’s trial, with [[tywin-lannister|Tywin]] and [[oberyn-martell|Oberyn Martell]].',
+      },
+    ),
+    inBooks(
+      [36, 214],
+      { it: 'La domanda del giudice', en: 'The judge’s question' },
+      {
+        it: 'Mace siede con [[tywin-lannister|Tywin]] e [[oberyn-martell|Oberyn Martell]] come uno dei tre giudici al processo a [[tyrion-lannister|Tyrion]] per l’omicidio del re. Quando Tyrion chiede un processo per combattimento e la regina insiste perché gli sia concesso, Mace chiede a Tyrion chi sarà il suo campione. Con sgomento della corte, Tyrion nomina Oberyn, un altro dei giudici, e Tywin, adirato, accoglie la richiesta.',
+        en: 'Mace sits with [[tywin-lannister|Tywin]] and [[oberyn-martell|Oberyn Martell]] as one of the three judges at [[tyrion-lannister|Tyrion]]’s trial for the king’s murder. When Tyrion demands a trial by battle and the queen insists that it be granted, Mace asks Tyrion who his champion is. To the court’s consternation, Tyrion names Oberyn, another of the judges, and Tywin, angry, grants the request.',
       },
     ),
   ],

@@ -99,7 +99,7 @@ const STATUS_STEPS: {
   id: string
   value: CharacterStatus
 }[] = [
-  { id: 'tyrion-lannister', episode: 32, chapter: 204, value: 'imprisoned' },
+  { id: 'tyrion-lannister', episode: 32, chapter: 204, value: 'captured' },
   { id: 'tyrion-lannister', episode: 40, chapter: 221, value: 'alive' },
 ]
 
