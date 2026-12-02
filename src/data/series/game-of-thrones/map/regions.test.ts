@@ -217,6 +217,44 @@ function isOutside({ x, y }: MapPoint): boolean {
   return x < 0 || x > MAP.box.width || y < 0 || y > MAP.box.height
 }
 
+/**
+ * Whether any of these points lies strictly inside a land's polygons: off
+ * its corners, which a shared border puts on both sides.
+ */
+function enters(points: MapPoint[], land: keyof typeof REGIONS): boolean {
+  const polygons = polygonsOf(land)
+  const corners = new Set(polygons.flat().map((point) => keyOf(point)))
+
+  return points.some(
+    (point) =>
+      !corners.has(keyOf(point))
+      && polygons.some((polygon) => inside(point, polygon)),
+  )
+}
+
+/**
+ * Every land with a corner or its label inside another land, as
+ * `land in other`: one land overlapping or holding another.
+ */
+function overlaps(): string[] {
+  const found: string[] = []
+  for (const first of LANDS) {
+    const label = REGIONS[first].label?.at
+    const points = [
+      ...polygonsOf(first).flat(),
+      ...(label === undefined ? [] : [label]),
+    ]
+    const others = LANDS.filter((other) => other !== first)
+    for (const second of others) {
+      if (enters(points, second)) {
+        found.push(`${first} in ${second}`)
+      }
+    }
+  }
+
+  return found
+}
+
 /** Whether these edges make one unbroken run: a path with two ends. */
 function isOneRun(edges: string[]): boolean {
   const degree = new Map<string, number>()
@@ -285,6 +323,10 @@ describe('Game of Thrones’ map regions', () => {
         ).toStrictEqual([])
       }
     }
+  })
+
+  it('has no land overlapping or holding another', () => {
+    expect(overlaps()).toStrictEqual([])
   })
 
   it('has no polygon crossing itself or another', () => {

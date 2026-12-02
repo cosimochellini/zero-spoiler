@@ -449,26 +449,26 @@ export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
       back(RIVER_COAST),
     ),
   ),
-  // Five islands in Ironman's Bay.
+  // Four islands in Ironman's Bay, the label on Great Wyk, the largest.
   'the-iron-islands': land(
     { x: 83, y: 419 },
-    // Orkmont
+    // Great Wyk
     run(
       '71 409, 77 406, 83 404, 89 402, 93 405, 96 409, 100 412, 99 418',
       '97 423, 95 429, 89 430, 84 432, 78 434, 74 430, 70 426, 66 422',
       '70 416',
     ),
-    // Great Wyk
+    // Old Wyk
     run(
       '109 415, 114 413, 119 412, 121 417, 124 422, 119 425, 114 427',
       '112 421',
     ),
-    // Old Wyk
+    // Pyke
     run(
       '90 449, 95 447, 99 444, 104 443, 108 446, 112 451, 109 457',
       '106 463, 99 463, 92 463, 91 456',
     ),
-    // Pyke
+    // Harlaw
     run(
       '124 460, 130 458, 136 456, 139 461, 141 466, 135 469, 129 471',
       '128 465',
