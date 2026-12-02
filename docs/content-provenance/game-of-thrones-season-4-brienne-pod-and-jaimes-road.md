@@ -52,7 +52,8 @@ Steps in the module that first filed each, as episode / site chapter.
   - role "Sent by Jaime Lannister to find Sansa Stark", 34 / 216 ("Oathkeeper",
     where Jaime gives her his Valyrian steel sword, armour and Podrick and sends
     her to find Sansa; Jaime IX, where he commands her to find and protect Lady
-    Catelyn's daughters and gives her the sword she names Oathkeeper).
+    Catelyn's daughters and gives her the sword, asking her to call it
+    Oathkeeper).
   - status `imprisoned`, books only, 206 (Jaime VII: Jaime has her arrested and
     taken to a tower cell when Loras confronts her at the Red Keep), and `alive`
     216 (Jaime IX: she is brought before him and sent on her mission). The show

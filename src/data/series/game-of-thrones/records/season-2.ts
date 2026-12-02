@@ -1984,8 +1984,8 @@ export const season2: ThronesSaga = {
         },
         // Stage 4 (#1751): Jaime gives her his Valyrian steel sword and sends
         // her to find Sansa and keep her safe, in "Oathkeeper" (episode 34)
-        // and Jaime IX of A Storm of Swords (chapter 216), where she names
-        // the sword Oathkeeper.
+        // and Jaime IX of A Storm of Swords (chapter 216), where he asks her
+        // to call the sword Oathkeeper.
         {
           episode: 34,
           chapter: 216,
