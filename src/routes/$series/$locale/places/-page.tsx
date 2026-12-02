@@ -52,7 +52,7 @@ export interface PlacesBodyProps {
  * without the map the render is small.
  */
 export function PlacesBody({
-  page: { covered, filed, open, sagas, seas, ships, words },
+  page: { covered, filed, open, regions, sagas, seas, ships, words },
   peekPort,
   served,
 }: PlacesBodyProps): ReactElement {
@@ -91,6 +91,7 @@ export function PlacesBody({
             lit={lit}
             open={open}
             peekPort={peekPort}
+            regions={regions}
             sagas={sagas}
             seas={seas}
             served={served}

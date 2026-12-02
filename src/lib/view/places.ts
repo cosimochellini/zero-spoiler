@@ -7,6 +7,7 @@
 
 import type { Gated } from '~/lib/progress/spoiler'
 import type { ChartPoint } from '~/lib/view/chart'
+import type { MapRegionView } from '~/lib/view/map'
 import type {
   CoveredRecord,
   PageUnit,
@@ -48,6 +49,13 @@ export interface PlacesView {
   filed: number
   /** The stops the reader has reached, in their order. */
   open: StopView[]
+  /**
+   * The regions the open stops open on the world map, named, with their
+   * outlines, for a series whose world takes its regions from the server
+   * (`regionShapesFor` on its archive): those and no other. Absent for One
+   * Piece, whose regions are its world's own.
+   */
+  regions?: MapRegionView[]
   /** The sagas the open stops are filed under, in route order. */
   sagas: SagaPick[]
   /** The ships the reader has reached, in their order. */
@@ -90,6 +98,11 @@ export interface PlaceChartView {
   fogged: number
   /** This place's index in `route`. */
   here: number
+  /**
+   * The regions the route's stops open, with their outlines, for a series
+   * whose world takes its regions from the server; absent for One Piece.
+   */
+  regions?: MapRegionView[]
   /** Every stop the reader has reached, in their order. */
   route: RouteStopView[]
 }

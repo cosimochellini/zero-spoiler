@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
+import { openingOf } from '~/components/maps/one-piece/layout'
+import { tailOf } from '~/components/maps/one-piece/route'
 import { at, stop } from '~/test/fixtures'
 
 import type { Point, Rect } from './chartGeometry'
-import { tailOf } from './chartRoute'
 import { openingView } from './chartView'
-import { openingOf, pointOf } from './seaChartNames'
+import { pointOf } from './seaChartNames'
 
 const eastBlue = [
   stop({ id: 'foosha', ...at(1), chart: { x: 900, y: 95 } }),

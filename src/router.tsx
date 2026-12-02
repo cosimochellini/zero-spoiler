@@ -1,10 +1,30 @@
 import { createRouter } from '@tanstack/react-router'
 
+import { loadMapWorldOrReload } from '~/components/maps'
 import { localeOfPath } from '~/i18n/locales'
 import { loadDictionaryOrReload } from '~/i18n/translate'
+import { seriesSlugFromPath } from '~/lib/progress/series'
 import { ErrorPage, NotFoundPage } from '~/routes/-fallback'
 
 import { routeTree } from './routeTree.gen'
+
+// The page's own segment of a series address: `/<series>/<locale>/<page>`.
+const PAGE_SEGMENT = 3
+
+/**
+ * What a page needs before it hydrates: the shared copy of its language,
+ * and on a places page, which draws it, the series' world map. The places
+ * routes' `beforeLoad`, which loads the map on a navigation, does not run on
+ * hydration either. A series without a map loads nothing.
+ */
+async function beforeHydrating(pathname: string): Promise<void> {
+  const slug = seriesSlugFromPath(pathname)
+  const page = pathname.split('/', PAGE_SEGMENT + 1)[PAGE_SEGMENT]
+  await Promise.all([
+    loadDictionaryOrReload(localeOfPath(pathname)),
+    slug === null || page !== 'places' ? null : loadMapWorldOrReload(slug),
+  ])
+}
 
 // How long a page read once is kept as read: half an hour, in milliseconds.
 const PAGE_KEPT_MS = 1_800_000
@@ -70,7 +90,7 @@ export function getRouter(): ReturnType<typeof createRouter<typeof routeTree>> {
     // it, readable, its links ordinary page loads.
     hydrate: async () => {
       try {
-        await loadDictionaryOrReload(localeOfPath(location.pathname))
+        await beforeHydrating(location.pathname)
       } catch {
         await new Promise<never>(() => {
           // Never settles, on purpose.

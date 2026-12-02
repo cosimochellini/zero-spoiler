@@ -4,13 +4,14 @@ import type { ReactElement, ReactNode } from 'react'
 import { ArtStrokes } from '~/components/ChartArt'
 import {
   across,
-  LABELS,
+  type Box,
   type Orientation,
   placeOf,
   type Point,
-  pullOf,
+  pullIn,
   type Side,
   sideOf,
+  wholeOf,
 } from '~/components/chartGeometry'
 import { ART_VIEWBOX, tintOf } from '~/components/drawing'
 import { styles } from '~/components/SeaChart.styles'
@@ -20,7 +21,7 @@ import {
   type ShipMark,
 } from '~/components/seaChartModel'
 import type { TriggerProps } from '~/components/useChartPeek'
-import type { Region } from '~/lib/view/chart'
+import type { MapRegionView } from '~/lib/view/map'
 import type { StopView } from '~/lib/view/places'
 
 /**
@@ -29,15 +30,20 @@ import type { StopView } from '~/lib/view/places'
  * the drawing is scaled down.
  */
 
-/** Where on the chart, and in which orientation. */
-export interface AtProps {
-  at: Point
+/** The world's box, and the orientation it is drawn in. */
+export interface InBoxProps {
+  box: Box
   orientation: Orientation
 }
 
+/** Where on the chart, and in which orientation. */
+export interface AtProps extends InBoxProps {
+  at: Point
+}
+
 /** The route's origin: a gold ring with no name. */
-export function Spot({ at, orientation }: AtProps): ReactElement {
-  const { left, top } = placeOf(at, orientation)
+export function Spot({ at, box, orientation }: AtProps): ReactElement {
+  const { left, top } = placeOf(at, orientation, box)
 
   return (
     <span {...stylex.props(styles.spot, styles.at(left, top), styles.origin)} />
@@ -51,47 +57,51 @@ interface PinProps extends AtProps {
 }
 
 /** Words set beside a point, on the side that keeps them on the chart. */
-function Pin({ at, children, orientation, side, sx }: PinProps): ReactElement {
-  const { left, top } = placeOf(at, orientation)
+function Pin({
+  at,
+  box,
+  children,
+  orientation,
+  side,
+  sx,
+}: PinProps): ReactElement {
+  const { left, top } = placeOf(at, orientation, box)
+  const pull = pullIn(at, side, {
+    box,
+    orientation,
+    view: wholeOf(orientation, box),
+  })
 
   return (
-    <span
-      {...stylex.props(
-        styles.pin,
-        styles.placed(left, top, pullOf(at, orientation, side)),
-        sx,
-      )}
-    >
+    <span {...stylex.props(styles.pin, styles.placed(left, top, pull), sx)}>
       {children}
     </span>
   )
 }
 
-export interface RegionNamesProps {
-  orientation: Orientation
-  regions: Region[]
-  seas: Partial<Record<string, string>> | undefined
+export interface RegionNamesProps extends InBoxProps {
+  /** The regions the reader has opened, each with its label and name. */
+  regions: MapRegionView[]
 }
 
 /**
- * The names of the seas the reader has opened, each centred on its point,
- * as the server sent them with the page.
+ * The names of the regions the reader has opened, each centred on its
+ * point, as the server sent them with the page.
  */
 export function RegionNames({
+  box,
   orientation,
   regions,
-  seas,
 }: RegionNamesProps): ReactElement {
   return (
     <>
-      {regions.map((region) => {
-        const label = LABELS[region]
-        const name = seas?.[region]
+      {regions.map(({ id, label, name }) => {
         return label === undefined || name === undefined ?
             null
           : <Pin
-              key={region}
+              key={id}
               at={label.at}
+              box={box}
               orientation={orientation}
               side={null}
               sx={[
@@ -108,9 +118,8 @@ export function RegionNames({
   )
 }
 
-export interface SagaNamesProps {
+export interface SagaNamesProps extends InBoxProps {
   names: SagaName[]
-  orientation: Orientation
 }
 
 /**
@@ -119,13 +128,14 @@ export interface SagaNamesProps {
  * Upright it runs along the band, as the bands' names do.
  */
 export function SagaNames({
+  box,
   names,
   orientation,
 }: SagaNamesProps): ReactElement {
   return (
     <>
       {names.map((name) => {
-        const { left, top } = placeOf(name.at, orientation)
+        const { left, top } = placeOf(name.at, orientation, box)
         return (
           <span
             key={name.number}
@@ -143,19 +153,24 @@ export function SagaNames({
   )
 }
 
-export interface HereProps {
-  orientation: Orientation
+export interface HereProps extends InBoxProps {
   port: StopView
   stage: string
 }
 
 /** Where the reader is: the stop's name and its number, beside it. */
-export function Here({ orientation, port, stage }: HereProps): ReactElement {
+export function Here({
+  box,
+  orientation,
+  port,
+  stage,
+}: HereProps): ReactElement {
   return (
     <Pin
       at={pointOf(port)}
+      box={box}
       orientation={orientation}
-      side={sideOf(pointOf(port), orientation)}
+      side={sideOf(pointOf(port), orientation, box)}
       sx={[styles.here, styles.late]}
     >
       <span {...stylex.props(styles.hereName)}>{port.name}</span>
@@ -172,9 +187,8 @@ const SHIP_SIDE: Record<Side, stylex.StyleXStyles> = {
   right: styles.shipRight,
 }
 
-export interface ShipOnRouteProps {
+export interface ShipOnRouteProps extends InBoxProps {
   mark: ShipMark
-  orientation: Orientation
   trigger: TriggerProps
 }
 
@@ -184,12 +198,13 @@ export interface ShipOnRouteProps {
  * drawn smaller and in the rule's ink. A button: she opens her peek.
  */
 export function ShipOnRoute({
+  box,
   mark,
   orientation,
   trigger,
 }: ShipOnRouteProps): ReactElement {
-  const { left, top } = placeOf(mark.at, orientation)
-  const side = across(sideOf(mark.at, orientation))
+  const { left, top } = placeOf(mark.at, orientation, box)
+  const side = across(sideOf(mark.at, orientation, box))
 
   return (
     <button

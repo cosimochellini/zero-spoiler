@@ -1,6 +1,7 @@
 import { sweepOf } from '~/data/sweep'
 import type { SeriesArchive } from '~/data/types'
 import { ONE_PIECE_SERIES } from '~/lib/progress/series'
+import { regionsFor } from '~/lib/view/chart'
 
 import * as Art from './art'
 import * as FruitArt from './art/fruits'
@@ -51,6 +52,7 @@ export const ONE_PIECE_ARCHIVE: SeriesArchive = {
   sagas: Sagas.sagas,
   timelines: DatedArchive.timelines,
   redrawn: DatedArchive.redrawn,
+  regionsFor,
   // Every feature: One Piece is where they come from.
   features: {
     fruits: {

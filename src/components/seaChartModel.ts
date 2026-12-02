@@ -1,21 +1,21 @@
+import type { Orientation, Point, Rect } from '~/components/chartGeometry'
+import { type Leg, spacedAlong } from '~/components/chartRoute'
 import {
-  type Orientation,
-  ORIGIN,
-  type Point,
-  type Rect,
-} from '~/components/chartGeometry'
-import { type Leg, legsOf, tailOf } from '~/components/chartRoute'
+  drawnRegionsOf,
+  type MapRoute,
+  type MapWorld,
+} from '~/components/mapWorld'
 import {
   isOnRoute,
   namesOf,
-  openingOf,
   pointOf,
   type SagaName,
   type StopName,
 } from '~/components/seaChartNames'
 import type { Translate } from '~/i18n/types'
 import { type Bookmark, modeOf } from '~/lib/progress/episode'
-import { type Region, regionsFor, sailedBy } from '~/lib/view/chart'
+import { sailedBy } from '~/lib/view/chart'
+import type { MapRegionView } from '~/lib/view/map'
 import type { SagaPick, StopView } from '~/lib/view/places'
 import type { CoveredRecord, PortView, ShipView } from '~/lib/view/records'
 
@@ -41,6 +41,11 @@ export interface SeaChartProps {
   open: StopView[]
   /** Trades a stop under fog's handle for the place, once the reader asks. */
   peekPort: (handle: string) => Promise<PortView>
+  /**
+   * The reached regions the server sent (`regions` on the places page), for
+   * a world without its own.
+   */
+  regions?: MapRegionView[] | undefined
   /** The sagas the open stops are filed under, in route order, named. */
   sagas: SagaPick[]
   /** The names of the seas the open stops open (`seas` on the places page). */
@@ -72,7 +77,8 @@ export interface ChartModel {
   open: StopView[]
   /** The window the chart opens on across: the reader's saga and the fog next. */
   opening: Rect
-  regions: Region[]
+  /** The regions the open stops open, named, by the world's rule or the server's. */
+  regions: MapRegionView[]
   sagaNames: SagaName[]
   /** The names the server sent for the regions the reader has opened. */
   seas: Partial<Record<string, string>> | undefined
@@ -83,6 +89,8 @@ export interface ChartModel {
   /** Where each stop under fog is drawn, in order. */
   tail: Point[]
   total: number
+  /** The world the chart is drawn on. */
+  world: MapWorld
 }
 
 /** An open stop, and which of the reached ships sailed to it. */
@@ -94,11 +102,13 @@ interface Reached {
 /**
  * The chart at this bookmark. Only what the payload already holds goes in:
  * a covered stop is a handle and two thresholds, so its dot is placed on the
- * tail by its rank alone.
+ * tail by its rank alone. Without a route the world draws no leg and no
+ * tail.
  */
 export function modelOf(
   props: Omit<SeaChartProps, 'peekPort' | 'served'>,
   t: Translate,
+  world: MapWorld,
 ): ChartModel {
   const { covered, open } = props
   const total = open.length + covered.length
@@ -112,22 +122,23 @@ export function modelOf(
     here === null ?
       []
     : [t('places.stage', { index: open.length, total }), here.name]
-  const main = open.findLast((port) => isOnRoute(pointOf(port))) ?? null
-  const tail = tailOf(main === null ? ORIGIN : pointOf(main), covered.length)
+  const { legs, tail } = routeOf(world.route, { covered, reached })
 
   return {
     covered,
     fog,
     here,
-    legs: legsOf(
-      reached.map(({ port, ship }) => ({ at: pointOf(port), ship })),
-    ),
+    legs,
     lit: props.lit ?? null,
     marks: marksOf(props.ships, reached),
-    ...namesOf(open, here, props.sagas),
+    ...namesOf(open, here, { sagas: props.sagas, world }),
     open,
-    opening: openingOf(open, here, tail),
-    regions: [...regionsFor(open.flatMap((port) => port.sea))],
+    opening: world.openingOf(open, here, tail),
+    regions: drawnRegionsOf(
+      world,
+      open.map((port) => port.sea),
+      { seas: props.seas, sent: props.regions },
+    ),
     seas: props.seas,
     summary: [
       t('chart.title'),
@@ -136,6 +147,39 @@ export function modelOf(
     ].join('. '),
     tail,
     total,
+    world,
+  }
+}
+
+/** The stops under fog and the open ones, with the ship that reached each. */
+interface RouteOfOptions {
+  covered: CoveredRecord[]
+  reached: Reached[]
+}
+
+/** The legs through the open stops and the dots of the fog tail. */
+type RouteOfResult = Pick<ChartModel, 'legs' | 'tail'>
+
+/**
+ * The route through the open stops and the fog tail past the last stop the
+ * ship sails to, its dots spaced evenly by their count alone. A world
+ * without a route has neither.
+ */
+function routeOf(
+  route: MapRoute | undefined,
+  { covered, reached }: RouteOfOptions,
+): RouteOfResult {
+  if (route === undefined) {
+    return { legs: [], tail: [] }
+  }
+  const main = reached.findLast(({ port }) => isOnRoute(pointOf(port)))
+  const from = main === undefined ? route.origin : pointOf(main.port)
+
+  return {
+    legs: route.legsOf(
+      reached.map(({ port, ship }) => ({ at: pointOf(port), ship })),
+    ),
+    tail: spacedAlong(route.tailLine(from), covered.length),
   }
 }
 

@@ -6,7 +6,7 @@ import path from 'node:path'
 import { defineConfig, type Plugin, type Rollup } from 'vite'
 
 import { LOCALES } from './src/i18n/locales'
-import { LANDING_CHUNKS } from './src/lib/chunks'
+import { LANDING_CHUNKS, MAP_CHUNKS, mapChunk } from './src/lib/chunks'
 
 // @stylexjs/unplugin declares every bundler factory as `(options?) => any`, so
 // an unannotated call turns the whole `plugins` array into `any[]`. This is the
@@ -14,10 +14,11 @@ import { LANDING_CHUNKS } from './src/lib/chunks'
 // here keeps the rest of the file, and the array, checked.
 const stylexVite: (options?: Partial<UserOptions>) => Plugin = stylex.vite
 
-// The chunks a page asks for with `import()`: each locale's copy, and the two
-// branches of the series landing. Nothing imports them statically, so Start's
-// route manifest leaves them out of the document's module preloads and the page
-// asks for them only once the entry has run (#1575, #1573). The client build,
+// The chunks a page asks for with `import()`: each locale's copy, the two
+// branches of the series landing, and each series' world map. Nothing imports
+// them statically, so Start's route manifest leaves them out of the document's
+// module preloads and the page asks for them only once the entry has run
+// (#1575, #1573). The client build,
 // which runs first, names the chunks; the Worker build then reads them back as
 // `import.meta.env.PRELOADED_CHUNKS` for the heads that link them
 // (src/lib/chunks.ts). Dev and tests leave it undefined, and the heads add no
@@ -25,14 +26,20 @@ const stylexVite: (options?: Partial<UserOptions>) => Plugin = stylex.vite
 // without the preload.
 const PRELOADED = new Map(
   [
-    // Only the shared copy: a series' own `en.ts` sits a folder deeper.
-    ...LOCALES.map((locale) => `i18n/dictionaries/${locale}.ts`),
-    ...Object.values(LANDING_CHUNKS).map((name) => `components/${name}.tsx`),
-  ].map((file) => [
-    path.join(import.meta.dirname, 'src', file),
-    // A chunk is named after its file: `en`, `HomeLanding`.
-    path.parse(file).name,
-  ]),
+    ...[
+      // Only the shared copy: a series' own `en.ts` sits a folder deeper.
+      ...LOCALES.map((locale) => `i18n/dictionaries/${locale}.ts`),
+      ...Object.values(LANDING_CHUNKS).map((name) => `components/${name}.tsx`),
+    ].map((file): [string, string] => [
+      file,
+      // A chunk is named after its file: `en`, `HomeLanding`.
+      path.parse(file).name,
+    ]),
+    // A series' world map, named after its series: `map-one-piece`.
+    ...Object.entries(MAP_CHUNKS).flatMap(([slug, file]): [string, string][] =>
+      file === undefined ? [] : [[file, mapChunk(slug)]],
+    ),
+  ].map(([file, name]) => [path.join(import.meta.dirname, 'src', file), name]),
 )
 
 // A chunk and everything it imports statically. A module preload fetches the

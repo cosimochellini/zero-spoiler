@@ -9,11 +9,7 @@ import { PageUnitContext } from '~/lib/progress/BookmarkContext'
 import type { PageUnit } from '~/lib/view/records'
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
-import {
-  orNotFound,
-  recordArgs,
-  requirePage,
-} from '~/routes/$series/$locale/-found'
+import { orNotFound, recordArgs } from '~/routes/$series/$locale/-found'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { liftPort, liftRecord, liftShip, loadPlace } from '~/server/api'
@@ -21,6 +17,7 @@ import { settleStyles } from '~/styles/settle'
 
 import { DrawingsBand, MapBand } from './-$id.bands'
 import { PlaceDiptych, ShipDiptych } from './-$id.entry'
+import { beforePlacesLoad, withWorldPreload } from './-world'
 
 // The bands under the first in DOM order. The back link and the first band
 // are the page's header, there from the first frame. Named rather than
@@ -29,15 +26,15 @@ import { PlaceDiptych, ShipDiptych } from './-$id.entry'
 const BAND = { map: 0, drawings: 1 } as const
 
 export const Route = createFileRoute('/$series/$locale/places/$id')({
-  beforeLoad: ({ context }) => {
-    requirePage(context.series, 'places')
-  },
+  // A 404 for a series without the page, then its world map.
+  beforeLoad: beforePlacesLoad,
   // The one decision the page turns on is made on the server, from the
   // bookmark in the request: the document title must not carry a name the
   // reader has not reached, and a title is set before any component runs.
   // Awaited whole: the map and the drawings are the page, not an extra.
   loader: async (match) => orNotFound(await loadPlace(recordArgs(match))),
-  head: (match) => recordHead(match, 'places') ?? {},
+  head: (match) =>
+    withWorldPreload(recordHead(match, 'places') ?? {}, match.params.series),
   component: PlacePage,
   notFoundComponent: PlaceNotFound,
 })

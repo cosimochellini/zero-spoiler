@@ -8,8 +8,9 @@ import { Link } from '@tanstack/react-router'
 import type { ReactElement, ReactNode } from 'react'
 
 import {
+  type Box,
   type Orientation,
-  placeIn,
+  placeAt,
   type Point,
   project,
   pullIn,
@@ -39,6 +40,8 @@ const HALF = 2
 /** Where the peek stands, and the hook's props for it. */
 export interface PeekFrameProps {
   at: Point
+  /** The world's box. */
+  box: Box
   orientation: Orientation
   peek: PeekProps
   /** The window the chart shows, as drawn: the whole chart unless zoomed. */
@@ -57,6 +60,7 @@ interface FrameProps extends PeekFrameProps {
  */
 function Frame({
   at,
+  box,
   children,
   label,
   orientation,
@@ -64,9 +68,10 @@ function Frame({
   view,
 }: FrameProps): ReactElement {
   const t = useT()
-  const window = view ?? wholeOf(orientation)
-  const { left, top } = placeIn(at, orientation, window)
-  const below = project(at, orientation).y - window.y < window.height / HALF
+  const window = view ?? wholeOf(orientation, box)
+  const drawn = project(at, orientation, box)
+  const { left, top } = placeAt(drawn, window)
+  const below = drawn.y - window.y < window.height / HALF
   const { attach, id, onClose, onPointerEnter, onPointerLeave } = peek
 
   return (
@@ -85,7 +90,11 @@ function Frame({
         styles.placed(
           left,
           top,
-          pullIn(at, below ? 'below' : 'above', { orientation, view: window }),
+          pullIn(at, below ? 'below' : 'above', {
+            box,
+            orientation,
+            view: window,
+          }),
         ),
       )}
     >

@@ -9,6 +9,20 @@ export const LANDING_CHUNKS = {
   onboarding: 'OnboardingLanding',
 } as const
 
+/**
+ * Each series' world map, a chunk of its own (`~/components/maps`), by slug:
+ * the file the config finds it by. A places page links its series' own, so
+ * the router's wait for it before hydrating is no extra round trip.
+ */
+export const MAP_CHUNKS: Partial<Record<string, string>> = {
+  'one-piece': 'components/maps/one-piece/index.ts',
+}
+
+/** The name a series' world map chunk is preloaded by. */
+export function mapChunk(slug: string): string {
+  return `map-${slug}`
+}
+
 /** One `<link>` that fetches a chunk. */
 export interface PreloadLink {
   href: string

@@ -1,4 +1,5 @@
 import {
+  type Box,
   boxOf,
   type Orientation,
   project,
@@ -7,7 +8,7 @@ import {
 } from '~/components/chartGeometry'
 import {
   type LabelBox,
-  labelBoxOf,
+  labelBoxAt,
   type NameSpot,
 } from '~/components/chartLabels'
 
@@ -18,6 +19,8 @@ export interface LabelFrame {
    * page's stretch. The whole chart when absent.
    */
   bounds?: Rect | undefined
+  /** The world's box; the default box when absent. */
+  box?: Box | undefined
   orientation: Orientation
   scale: number
 }
@@ -59,12 +62,12 @@ function inside(label: LabelBox, room: Rect): LabelBox {
 }
 
 /** The room the names have, in rendered pixels: the bounds, or the world. */
-function roomOf({ bounds, orientation, scale }: LabelFrame): Rect {
-  const world = boxOf(orientation)
+function roomOf({ bounds, box, orientation, scale }: LabelFrame): Rect {
+  const world = boxOf(orientation, box)
   const area =
     bounds === undefined ?
       { x: 0, y: 0, width: world.x, height: world.y }
-    : projectRect(bounds, orientation)
+    : projectRect(bounds, orientation, box)
 
   return {
     x: area.x * scale,
@@ -74,9 +77,18 @@ function roomOf({ bounds, orientation, scale }: LabelFrame): Rect {
   }
 }
 
+/** A name's box at the frame's scale, off its point drawn in the world's box. */
+function labelBoxIn(spot: NameSpot, frame: LabelFrame): LabelBox {
+  return labelBoxAt(
+    spot,
+    project(spot.at, frame.orientation, frame.box),
+    frame.scale,
+  )
+}
+
 /** A name may wrap, but never disappears because another name is nearby. */
 function preferredBox(spot: NameSpot, frame: LabelFrame, room: Rect): LabelBox {
-  const raw = labelBoxOf(spot, frame.orientation, frame.scale)
+  const raw = labelBoxIn(spot, frame)
   const width = Math.min(raw.width, WIDTH, room.width - MARGIN * HALVES)
 
   return { ...raw, width, height: Math.ceil(raw.width / width) * raw.height }
@@ -138,7 +150,7 @@ function freeBox(
 
 /** Reserve the larger current-stop label, whose second line gives the stage. */
 function currentBox(spot: NameSpot, frame: LabelFrame): LabelBox {
-  const label = labelBoxOf(spot, frame.orientation, frame.scale)
+  const label = labelBoxIn(spot, frame)
   const shift = spot.side === 'above' ? -CURRENT_SHIFT : CURRENT_SHIFT
   return {
     ...label,
@@ -159,7 +171,7 @@ export function layoutLabels(
 ): LabelBox[] {
   const room = roomOf(frame)
   const obstacles = spots.map(({ at }) => {
-    const point = project(at, frame.orientation)
+    const point = project(at, frame.orientation, frame.box)
     return {
       x: point.x * frame.scale,
       y: point.y * frame.scale,

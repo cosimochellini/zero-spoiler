@@ -6,14 +6,12 @@ import {
   useState,
 } from 'react'
 
-import type { Point, Rect } from '~/components/chartGeometry'
+import type { Box, Point, Rect } from '~/components/chartGeometry'
 import {
+  type ChartViews,
   MAX_ZOOM,
   sameRect,
-  showing,
-  WHOLE,
-  zoomOf,
-  zoomView,
+  viewsOf,
 } from '~/components/chartView'
 import { type ChartHands, toChart, useHands } from '~/components/useChartHands'
 import { ASSUMED_PHONE, useFrameWidth } from '~/components/useFrameWidth'
@@ -64,17 +62,25 @@ export interface ChartZoom {
   zoomBy: (direction: -1 | 1) => void
 }
 
+/** The world's box, what a hand's move does first, and whether it zooms. */
+export interface UseChartZoomOptions {
+  box: Box
+  onMove: () => void
+  zoomable: boolean
+}
+
 /**
- * The window, opening on `opening`, and the hands that move it. Not
- * `zoomable`, it only measures the frame: the window stays as it opened.
- * Every move a hand makes calls `onMove` first: an open peek closes rather
- * than drift away from its stop. Bringing a focused stop into view does not.
+ * The window, opening on `opening`, and the hands that move it, in the
+ * world's box. Not `zoomable`, it only measures the frame: the window stays
+ * as it opened. Every move a hand makes calls `onMove` first: an open peek
+ * closes rather than drift away from its stop. Bringing a focused stop into
+ * view does not.
  */
 export function useChartZoom(
   opening: Rect,
-  zoomable: boolean,
-  onMove: () => void,
+  { box, onMove, zoomable }: UseChartZoomOptions,
 ): ChartZoom {
+  const views = viewsOf(box)
   const { move: place, read, view, viewRef } = useWindow(opening)
   const move = (next: Rect): void => {
     onMove()
@@ -83,16 +89,16 @@ export function useChartZoom(
   const [element, setElement] = useState<HTMLDivElement | null>(null)
   const hold = zoomable ? element : null
   const width = useFrameWidth(element, zoomable ? ASSUMED_WIDTH : ASSUMED_PHONE)
-  useWheel(hold, viewRef, move)
+  useWheel(hold, viewRef, { move, views })
 
   return {
     frameRef: setElement,
-    hands: useHands(hold, viewRef, move),
-    isIn: zoomOf(view) >= MAX_ZOOM - NEAR,
-    isOut: zoomOf(view) <= 1,
-    isWhole: sameRect(view, WHOLE),
+    hands: useHands(hold, viewRef, { move, views }),
+    isIn: views.zoomOf(view) >= MAX_ZOOM - NEAR,
+    isOut: views.zoomOf(view) <= 1,
+    isWhole: sameRect(view, views.whole),
     scale: width / view.width,
-    ...movesOf({ move, opening, place, read, zoomable }),
+    ...movesOf({ move, opening, place, read, views, zoomable }),
     view,
   }
 }
@@ -138,6 +144,7 @@ interface MovesOfOptions extends Pick<ZoomWindow, 'move' | 'read'> {
   opening: Rect
   /** Moves the window and leaves an open peek alone. */
   place: (next: Rect) => void
+  views: ChartViews
   zoomable: boolean
 }
 
@@ -147,29 +154,38 @@ function movesOf({
   opening,
   place,
   read,
+  views,
   zoomable,
 }: MovesOfOptions): Pick<ChartZoom, 'show' | 'toggle' | 'zoomBy'> {
+  const { whole } = views
+
   return {
     show: (point) => {
-      place(zoomable ? showing(read(), point) : read())
+      place(zoomable ? views.showing(read(), point) : read())
     },
     toggle:
-      sameRect(opening, WHOLE) ? null : (
+      sameRect(opening, whole) ? null : (
         () => {
-          move(sameRect(read(), WHOLE) ? opening : WHOLE)
+          move(sameRect(read(), whole) ? opening : whole)
         }
       ),
     zoomBy: (direction) => {
-      move(zoomView(read(), direction === 1 ? STEP : 1 / STEP))
+      move(views.zoomView(read(), direction === 1 ? STEP : 1 / STEP))
     },
   }
+}
+
+/** How the wheel moves the window, and how the window moves in its box. */
+interface UseWheelOptions {
+  move: (next: Rect) => void
+  views: ChartViews
 }
 
 /** Ctrl or ⌘ with the wheel zooms about the pointer; a plain wheel scrolls. */
 function useWheel(
   element: HTMLDivElement | null,
   viewRef: RefObject<Rect>,
-  move: (next: Rect) => void,
+  { move, views }: UseWheelOptions,
 ): void {
   const onMove = useEffectEvent(move)
 
@@ -187,12 +203,18 @@ function useWheel(
         x: event.clientX,
         y: event.clientY,
       })
-      onMove(zoomView(viewRef.current, Math.exp(-event.deltaY * WHEEL), anchor))
+      onMove(
+        views.zoomView(
+          viewRef.current,
+          Math.exp(-event.deltaY * WHEEL),
+          anchor,
+        ),
+      )
     }
     element.addEventListener('wheel', onWheel, { passive: false })
 
     return () => {
       element.removeEventListener('wheel', onWheel)
     }
-  }, [element, viewRef])
+  }, [element, viewRef, views])
 }

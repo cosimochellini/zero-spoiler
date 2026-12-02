@@ -80,6 +80,7 @@ describe('LegalPage', () => {
         'zs_game-of-thrones_try',
         'opzs_welcome',
         'zs-copy-reloaded:',
+        'zs-map-reloaded:',
       ]) {
         expect(main).toHaveTextContent(name)
       }
