@@ -901,7 +901,7 @@ export const season3Chronicles = {
     // Qyburn and the venom (#852), as Gregor’s story and Qyburn’s step do.
     onScreen(
       [31, 206],
-      { it: 'La mano d’oro', en: 'The golden hand' },
+      { it: 'La mano di Qyburn', en: 'Qyburn’s fitting' },
       {
         it: 'Nelle stanze di [[cersei-lannister|Cersei]], Qyburn, che a Harrenhal aveva curato il moncherino di [[jaime-lannister|Jaime]], gli applica la mano d’oro che la regina ha fatto fare per il fratello. Jaime la trova inutile. Qyburn chiede a Cersei come stia, e lei risponde che i sintomi sono passati.',
         en: 'In [[cersei-lannister|Cersei]]’s rooms, Qyburn, who tended [[jaime-lannister|Jaime]]’s stump at Harrenhal, fits him with the golden hand the queen has had made for her brother. Jaime finds it useless. Qyburn asks Cersei about her symptoms, and she answers that they are gone.',

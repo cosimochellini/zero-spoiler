@@ -8293,11 +8293,11 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '31:206': {
       source: `${SHOW}Qyburn`,
-      note: 'Show: the Qyburn page (GOT401): he fits the gilded hand Cersei had made for Jaime, Cersei voices her gratitude and he ingratiates himself with the queen by aiding her in other matters. The synopsis (GOT401): Qyburn asks about her symptoms and she says they are gone. The Jaime Lannister page (GOT401): Jaime complains that the hand is useless. Jaime VII (site 206), the Red Keep the episode adapts, orders it.',
+      note: 'Show: the Two Swords synopsis (GOT401): Qyburn fits the golden hand Cersei had made for Jaime, and asks about her symptoms, which she says are gone. The Jaime Lannister page (GOT401): Jaime finds the hand useless. The Qyburn page (GOT305, GOT307): Qyburn tended Jaime’s infected stump at Harrenhal. Jaime VII (site 206), the Red Keep the episode adapts, orders it.',
     },
     '40:233': {
       source: `${SHOW}Qyburn`,
-      note: 'Show: the Qyburn page (GOT410): Gregor badly wounded after the fight with Oberyn, manticore venom on the spear, Pycelle saying Gregor is likely doomed, Qyburn able to save him by unorthodox means though Gregor once nearly killed him at Harrenhal, Pycelle on his expulsion from the Citadel for unnatural experiments, Cersei dismissing Pycelle from his duties and his laboratory, the warning that the process may change Gregor, and her satisfaction that it will not affect his strength. The episode page lists Cersei II of A Feast for Crows (site 233) for the venom and Qyburn, so the story is ordered there (#852), as Gregor’s story is.',
+      note: 'Show: The Children synopsis (GOT410): Gregor badly wounded after the fight with Oberyn, manticore venom on the spear, Pycelle telling Cersei that Gregor is likely doomed, Qyburn insisting he can save Gregor by unorthodox methods, Pycelle on Qyburn’s expulsion from the Citadel for unnatural experiments, Cersei dismissing Pycelle and ordering Qyburn to do whatever is necessary, and Qyburn warning that the process may change Gregor. The Qyburn page (GOT410): Cersei tells Qyburn to carry on. Cersei II of A Feast for Crows (site 233), the chapter the episode page lists for Qyburn and the venom, orders it (#852).',
     },
   },
   'steelshanks-walton': {

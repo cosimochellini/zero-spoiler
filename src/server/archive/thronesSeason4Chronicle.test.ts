@@ -1079,7 +1079,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 31,
     chapter: 206,
-    title: 'The golden hand',
+    title: 'Qyburn’s fitting',
   },
   {
     id: 'qyburn',

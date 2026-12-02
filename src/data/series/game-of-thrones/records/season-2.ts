@@ -2013,10 +2013,11 @@ export const season2: ThronesSaga = {
         // Stage 4 (#1751), books only: captured, not imprisoned (held, not
         // sentenced; `CharacterStatus` in src/lib/view/records.ts, #1775's
         // verifier). Jaime has her arrested and taken to a tower cell when
-        // Loras Tyrell draws on her at the Red Keep, in Jaime VII (chapter 206), and has her brought before him and sends her on
-        // her way in Jaime IX (chapter 216). The show never holds her: "Two
-        // Swords" (episode 31), which adapts Jaime VII, and "Oathkeeper"
-        // (34), which adapts Jaime IX, only order the two entries.
+        // Loras Tyrell draws on her at the Red Keep, in Jaime VII (chapter
+        // 206), and has her brought before him and sends her on her way in
+        // Jaime IX (chapter 216). The show never holds her: "Two Swords"
+        // (episode 31), which adapts Jaime VII, and "Oathkeeper" (34), which
+        // adapts Jaime IX, only order the two entries.
         { episode: 31, chapter: 206, source: 'chapter', value: 'captured' },
         { episode: 34, chapter: 216, source: 'chapter', value: 'alive' },
       ],
