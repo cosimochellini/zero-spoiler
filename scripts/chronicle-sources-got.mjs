@@ -289,6 +289,11 @@ const KL_210 = `${ASOS_AWOIAF}66`
 const KL_214 = `${ASOS_AWOIAF}70`
 const KL_216 = `${ASOS_AWOIAF}72`
 const KL_221 = `${ASOS_AWOIAF}77`
+// The Eyrie cast of the fourth stage (#1773): Sansa VI and VII of A Storm of
+// Swords, by site chapter, and the Oswell Kettleblack page.
+const EYRIE_212 = `${ASOS_AWOIAF}68`
+const EYRIE_224 = `${ASOS_AWOIAF}80`
+const OSWELL = `${AWOIAF}Oswell_Kettleblack`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -2837,6 +2842,34 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_163,
       note: 'Tyrion III (site 163), cached synopsis: Petyr agreeing to go to the Eyrie and wed Lysa, the Vale delivered to Tywin, leaving within a day, Tyrion master of coin, Tyrion’s warning, and Tywin citing Petyr’s report of the plot to wed Sansa to Willas. Episode 23 adapts the council (its “In the books” list).',
     },
+    '34:205': {
+      source: EPISODE_34,
+      note: 'Show: folds in the escape of episode 33 (GOT403): the ship off the coast, Dontos killed with crossbows instead of paid. Then the ship scene (GOT404): Sansa’s accusation, his weeks away, Tyrion innocent, the necklace as the weapon, his absence from the wedding so no one will suspect him, Joffrey too volatile, and the death a gift to “new friends”. Sansa V (site 205), which both episodes adapt, orders it.',
+    },
+    '35:episode': {
+      source: EPISODE_35,
+      note: 'Show, the Vale synopsis: the Bloody Gate and the niece Alayne with her hair covered; Lysa insisting on marrying him at once, her husband’s wine poisoned and the letter to Catelyn blaming the Lannisters as proof of her love; the septon and witnesses waiting; the wedding that night; Lysa’s jealous questions to Sansa over lemon cakes (GOT405). Sansa VI (site 212) orders it; his husband step is at 35/212.',
+    },
+    '37:episode': {
+      source: EPISODE_37,
+      note: 'Show, the Eyrie synopsis: he sees the slap and will deal with Lysa, who should have disciplined her child; he should have been Sansa’s father; more beautiful than Catelyn; the kiss, seen by Lysa; at the Moon Door he swears to send Sansa away; the one woman he loved, her sister; the push (GOT407). Sansa VII (site 224) orders it; his widower step is at 37/224.',
+    },
+    '38:236': {
+      source: EPISODE_38,
+      note: 'Show, the Vale synopsis: the tribunal of Yohn Royce, Anya Waynwood and Vance Corbray (left unnamed, owner ruling), suspicious of a death so soon after the marriage; his claim of suicide, refused given her devotion to her son; the niece sent for; Sansa’s reveal and the changed details; why she lied; the tour of the Vale with Robin, Sansa raven-haired (GOT408). Sansa I of A Feast for Crows (site 236) orders it (#852).',
+    },
+    '33:205': {
+      source: KL_205,
+      note: 'Books: Sansa V (site 205), cached synopsis: the Merling King (unnamed in the story), the skiff, the ten thousand dragons, the three crossbowmen and the burning skiff, the fool who would sell her to the queen, the note to the godswood, the dwarf jousters, no motive and foes kept confused, the daughter she could have been. Oswell opens at 212 and Lothor is pending, so both stay unnamed. Episode 33 adapts the chapter.',
+    },
+    '35:chapter': {
+      source: EYRIE_212,
+      note: 'Books: Sansa VI (site 212), cached synopsis: the Vale, the tower in the Fingers he is lord of, the name Alayne Stone; Oswell examined until she knows a Kettleblack (A Wiki of Ice and Fire’s Oswell Kettleblack page, cited to Chapter 68); Olenna the poisoner with an amethyst from the hair net, the plans arranged with her over the Tyrell alliance; Lysa’s wedding at the tower and her wish for another child; Lysa knowing who Sansa is. Episode 35 adapts the chapter.',
+    },
+    '37:chapter': {
+      source: EYRIE_224,
+      note: 'Books: Sansa VII (site 224), cached synopsis: the snow castle, the kiss, Lysa at the Moon Door, his first post through Jon Arryn, the tears of Lys in Jon’s wine at his word, the letter to her sister naming the Lannisters, his promise never to leave her, the one woman, Cat, the shove, and the guards called on Marillion. Episode 37 adapts the chapter.',
+    },
   },
   'varys': {
     '3:19': {
@@ -4150,6 +4183,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Lysa_Arryn`,
       note: 'Season 1, citing GOT108: the letter about Robert’s death and Eddard’s arrest, which she delays showing, and her refusal to send the knights of the Vale, who must defend Robin. Chapter 56 only orders it.',
     },
+    '35:episode': {
+      source: EPISODE_35,
+      note: 'Show, the Vale synopsis: Lysa tells Sansa not to bother around her own flesh and blood, laments her treatment in King’s Landing, insists on marrying Petyr at once, poisoned her husband’s wine and wrote to Catelyn framing the Lannisters, the septon waiting, the wedding night, the lemon cakes, the jealous questions, and the match to Robin (GOT405). Her wife step is at 35/212; Sansa VI (site 212) orders it.',
+    },
+    '37:episode': {
+      source: EPISODE_37,
+      note: 'Show, the Eyrie synopsis: the kiss Lysa sees; she summons Sansa, delights in the gory details of Moon Door executions, threatens to throw her through for the kiss; Petyr swears to send Sansa away; she embraces him; the one woman he loved, her sister; the push and the fall to her death (GOT407). Her death is at 37/224; Sansa VII (site 224) orders it.',
+    },
+    '35:chapter': {
+      source: EYRIE_212,
+      note: 'Books: Sansa VI (site 212), cached synopsis: Lysa arrives with a small retinue and insists on the wedding at the tower instead of the Eyrie; she wants another child, her father having aborted the first years ago; the next morning Petyr tells Alayne that Lysa knows who she is; Lysa does not want her around but wishes her married to her son. Episode 35 adapts the chapter.',
+    },
+    '37:chapter': {
+      source: EYRIE_224,
+      note: 'Books: Sansa VII (site 224), cached synopsis: Lysa unconcerned with her son’s seizure but with the kiss; Catelyn having tried to steal Petyr; the drunken night, Petyr calling her Cat; Sansa dragged to the Moon Door while she calls for Marillion; the tears of Lys at Petyr’s word and the letter naming the Lannisters; his promise, the one woman, Cat, and the shove. Episode 37 adapts the chapter; her death is at 37/224.',
+    },
   },
   'robin-arryn': {
     '5:35': {
@@ -4163,6 +4212,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '6:chapter': {
       source: `${BOOKS}Robert_Arryn`,
       note: `A sickly child for whom his mother rules and whom she still nurses. Asking to see Tyrion fly is the relationship pin at 5/39; the trial and Vardis’s death are the pins at 6/41. ${PAST_CHAPTER_PAGES}`,
+    },
+    '35:212': {
+      source: EPISODE_35,
+      note: 'Show, the Vale synopsis: Robin delighted to see Petyr and to show his cousin the Moon Door; Lysa, giving him some independence, reminds him never to reveal Sansa’s identity and sends him to show her to her chambers; the wedding that night; Lysa says that since neither Tyrion nor Petyr slept with Sansa she can marry Robin (GOT405). Sansa VI (site 212) orders it.',
+    },
+    '37:episode': {
+      source: EPISODE_37,
+      note: 'Show, the Eyrie synopsis: impressed by the snow Winterfell, the question of the Moon Door, the tower knocked over, the demand to rebuild it, the tantrum, the slap, and the threat to tell his mother; later Petyr shoves Lysa out of the Moon Door (GOT407). Sansa VII (site 224) orders it.',
+    },
+    '37:chapter': {
+      source: EYRIE_224,
+      note: 'Books: Sansa VII (site 224), cached synopsis: Robert (the record’s Robin) interrupts the kiss, destroys the snow castle with his ragged doll, the doll tears in half, he shakes violently and the maester is called to leech him (Colemon, unfiled, so unnamed); Lysa cares more about the kiss; Petyr shoves her out of the Moon Door. Petyr is his stepfather since the wedding of 212. Episode 37 adapts the chapter.',
     },
   },
   'hugh-of-the-vale': {
@@ -4189,6 +4250,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:30': {
       source: `${BOOKS}Yohn_Royce`,
       note: 'Yohn rides to the Hand’s tourney with his sons Andar and Robar, and is unhorsed in the jousts (by whom is not said). The Game of Thrones Wiki’s Yohn page, In the books, cites AGOT 29, site 30. Sworn to House Arryn is his record’s log.',
+    },
+    '38:236': {
+      source: EPISODE_38,
+      note: 'Show only, his show gate: the Vale synopsis has Yohn Royce, Anya Waynwood and Vance Corbray (left unnamed, owner ruling) question Petyr about a death so soon after the marriage, refuse the suicide given Lysa’s devotion to her son, hear the niece Alayne, who reveals herself as Sansa and tells of her captivity, her escape, Lysa’s jealousy and death; the lords are convinced (GOT408). Sansa I of A Feast for Crows (site 236) orders it (#852).',
     },
   },
   'nestor-royce': {
@@ -4242,6 +4307,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Anya_Waynwood`,
       note: `In the books: Lady of Ironoaks, a widow with three sons, present in the High Hall surrounded by her sons when Tyrion demands a trial by combat. The Ice and Fire Wiki’s page says the same; her record files it at Tyrion V, site 39. ${PAST_CHAPTER_PAGES}`,
     },
+    '38:236': {
+      source: EPISODE_38,
+      note: 'Show only, her show gate: the Vale synopsis has the tribunal (Vance Corbray left unnamed, owner ruling) rebuff Petyr’s explanations and ask for the only other witness, his niece; after confirming Petyr may stay, Sansa reveals herself, tells of Lysa’s instability and jealousy, says Lysa threw herself through the Moon Door and breaks down in tears; the lords are convinced (GOT408). Sansa I of A Feast for Crows (site 236) orders it (#852).',
+    },
   },
   'donnel-waynwood': {
     '35:35': {
@@ -4265,6 +4334,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '10:73': {
       source: `${SHOW}Marillion`,
       note: 'Season 1, citing GOT110: the tavern song mocking Robert, “every man needs hands”, and Ilyn Payne cutting out his tongue before the court. Show only: the book’s singer is unnamed. Chapter 73 only orders it.',
+    },
+    '35:212': {
+      source: EYRIE_212,
+      note: 'Books only: Sansa VI (site 212), cached synopsis: Lysa weds Petyr at his tower in the Fingers, and that night a drunken Marillion tries to seduce Sansa until one of Petyr’s men (Lothor, pending, unnamed) forces him away; the chapter lists Marillion as appearing. Following Catelyn’s party to the Eyrie is his stage-1 log. The show’s Marillion has no part in season 4; episode 35 orders it.',
+    },
+    '37:224': {
+      source: EYRIE_224,
+      note: 'Books only: Sansa VII (site 224), cached synopsis: Lysa drags Sansa to the Moon Door while calling for Marillion, Petyr tells her to release Sansa, shoves Lysa out, and calls the guards, accusing Marillion of killing his wife. His accused role is at 37/224. Episode 37 orders it.',
     },
   },
   'stiv': {
@@ -4517,6 +4594,54 @@ export const GAME_OF_THRONES_SOURCES = {
     '28:chapter': {
       source: KL_172,
       note: 'Sansa III (site 172), cached synopsis: the gown, the daydream of Willas, Cersei’s news of the wedding that afternoon, no way out, Tyrion’s apology, the cloak refused in the royal sept, Garlan’s “He is a bigger man than he seems”, no bedding, and Tyrion’s promise. Episode 28 adapts the chapter.',
+    },
+    '31:202': {
+      source: EPISODE_31,
+      note: 'Show: in the garden Tyrion fails to console Sansa, who has heard how the bodies of her brother and mother were desecrated; she goes to the godswood because no one talks to her there; Dontos thanks her for his life and gives her what he claims was his mother’s necklace (GOT401). The episode’s list ties the garden to Tyrion VII (site 202), which orders it; the necklace scene adapts A Clash of Kings’ Sansa VIII.',
+    },
+    '32:episode': {
+      source: EPISODE_32,
+      note: 'Show: the dwarfs’ show of the five kings, the dwarf playing Robb losing his wolf’s head, the wine over Tyrion’s head and the cupbearer, the goblet kicked under the table that Sansa hands to Tyrion, Joffrey choking, and Dontos telling her to come with him quickly while the king convulses (GOT402). Tyrion VIII (site 204), which the episode adapts, orders it.',
+    },
+    '33:episode': {
+      source: EPISODE_33,
+      note: 'Show: Cersei calling for the deaths of Tyrion and his wife; the flashback of the escape with Dontos to a ship off the coast, Petyr’s greeting, the fee still owed, the two crossbowmen, Dontos a drunken fool who would sell her, the necklace made weeks ago on Petyr’s orders and his promise to keep her safe (GOT403). Sansa V (site 205) orders it. Her fugitive role and her status step are at 33/205.',
+    },
+    '34:205': {
+      source: EPISODE_34,
+      note: 'Show: on the ship Sansa accuses Petyr; his weeks away, Tyrion as a suspect, her certainty that Tyrion is innocent, Dontos too drunk to be trusted, the necklace as the murder weapon with a poisoned stone in the wine, Harrenhal, Joffrey too volatile, and his death a gift to “new friends” (GOT404). The episode’s list ties the ship to Sansa V (site 205), which orders it. No Tyrell is named on the show side.',
+    },
+    '35:episode': {
+      source: EPISODE_35,
+      note: 'Show, the Vale synopsis: the Bloody Gate, the covered auburn hair and the niece Alayne, Lysa telling her not to bother around her own flesh and blood, Robin eager to show the Moon Door, the wedding that night and the noise, the lemon cakes, Lysa’s jealous questions, Sansa swearing she is a virgin, and the match to Robin (GOT405). Sansa VI (site 212) orders it; her alias step is at 35/212.',
+    },
+    '37:episode': {
+      source: EPISODE_37,
+      note: 'Show, the Eyrie synopsis: the snow Winterfell, Robin’s Moon Door and the fallen tower, the tantrum and the slap, Petyr’s promise to deal with Lysa, more beautiful than her mother, the kiss Lysa sees, the threat at the Moon Door, Petyr swearing to send Sansa away, the one woman he loved, her sister Catelyn, and the push (GOT407). Sansa VII (site 224) orders it.',
+    },
+    '38:236': {
+      source: EPISODE_38,
+      note: 'Show, the Vale synopsis: Yohn Royce, Anya Waynwood and Vance Corbray (left unnamed, owner ruling) question Petyr; the niece Alayne sent for; Sansa reveals herself, tells of her captivity and escape, changes only the kiss and the fall; the lords convinced; why she lied; the tour of the Vale with Robin and her raven hair (GOT408). The episode adapts Sansa I of A Feast for Crows (site 236), which only orders it (#852).',
+    },
+    '32:203': {
+      source: KL_203,
+      note: 'Books: Sansa IV (site 203), cached synopsis: she has learned from Tyrion of the fate of her brother and mother; the gifts in the Queen’s Ballroom; the Lives of Four Kings hacked in half with the Valyrian sword from Joffrey’s grandfather; back in their rooms she asks not to know how they perished and Tyrion promises. Episode 32 adapts the chapter.',
+    },
+    '32:chapter': {
+      source: KL_204,
+      note: 'Books: Tyrion VIII (site 204), cached synopsis: the condolences, the silver hair net Dontos gave her, the dwarf jousters and Tyrion told to fight them, the wine over his head and the cupbearer, Ilyn’s new greatsword and Ice no longer his, the king choking and dying, Sansa slipping off in the confusion, Cersei’s order to arrest Tyrion. Olenna straightening the hair net is left out (owner check). Episode 32 adapts the chapter.',
+    },
+    '33:chapter': {
+      source: KL_205,
+      note: 'Books: Sansa V (site 205), cached synopsis: the godswood, the missing black amethyst, the accusation and Dontos’s denial, Tyrion arrested, the secret stairway to the river, the skiff, the ship and Petyr, the crossbows instead of the ten thousand dragons, the fool who would sell her to the queen, the note, the dwarf jousters, and the daughter she could have been. Oswell opens at 212, so the oarsman is unnamed; Lothor stays unnamed (pending). Episode 33 adapts the chapter.',
+    },
+    '35:chapter': {
+      source: EYRIE_212,
+      note: 'Books: Sansa VI (site 212), cached synopsis: the Vale, not home; the tower in the Fingers; Alayne Stone; Oswell the Kettleblacks’ father; Olenna the poisoner, with an amethyst from the hair net; Lysa arriving and wedding Petyr at the tower; the drunken Marillion forced away by one of Petyr’s men (Lothor, pending, unnamed); Lysa knowing who she is, not wanting her around, wanting her for her son. Episode 35 adapts the chapter.',
+    },
+    '37:chapter': {
+      source: EYRIE_224,
+      note: 'Books: Sansa VII (site 224), cached synopsis: the snow castle of Winterfell, Petyr’s help, more beautiful than her mother at her age, the kiss, Robin and his doll, the torn doll and the fit, Lysa’s accusation and her mother’s attempt to steal Petyr, the Moon Door, the tears of Lys and Jon Arryn, the one woman he loved, the shove and Marillion accused. Episode 37 adapts the chapter; Lysa dies at 37/224.',
     },
   },
   'arya-stark': {
@@ -8079,6 +8204,12 @@ export const GAME_OF_THRONES_SOURCES = {
     '36:210': {
       source: KL_210,
       note: 'Books only: Tyrion IX (site 210), cached synopsis: Taena Merryweather among the queen’s witnesses, claiming to have seen Tyrion drop something into the king’s wine. The Ice and Fire Wiki’s Taena Merryweather page, A Storm of Swords section: wife of Lord Orton Merryweather, at court with the Tyrell host for Margaery’s betrothal, present when the king dies. Her gate is 36/210; episode 36, the show’s trial, orders it.',
+    },
+  },
+  'oswell-kettleblack': {
+    '35:212': {
+      source: OSWELL,
+      note: 'Books only, his gate: A Wiki of Ice and Fire’s Oswell Kettleblack page (cached), A Storm of Swords section: he waits in a skiff on the shore and rows Sansa and Dontos to Petyr’s ship (Chapter 61); he helps row Sansa and Petyr ashore in the Fingers, Sansa examines him and knows a Kettleblack, and Petyr advised him to send his sons Osmund, Osfryd and Osney to King’s Landing when Bronn sought swords (Chapter 68). Sansa VI (site 212) cached synopsis agrees. Episode 35 orders it.',
     },
   },
 }
