@@ -490,7 +490,30 @@ const STAGE_3_EARLY: Record<string, string> = {}
  * gives a stage-4 snapshot. Each child fills its own row's `owners`.
  */
 const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
-  { group: 'King’s Landing', issue: '#1763', owners: [] },
+  {
+    group: 'King’s Landing',
+    issue: '#1763',
+    owners: [
+      'taena-merryweather',
+      'tyrion-lannister',
+      'cersei-lannister',
+      'joffrey-baratheon',
+      'tommen-baratheon',
+      'tywin-lannister',
+      'kevan-lannister',
+      'varys',
+      'pycelle',
+      'shae',
+      'bronn',
+      'loras-tyrell',
+      'dontos-hollard',
+      'margaery-tyrell',
+      'mace-tyrell',
+      'garlan-tyrell',
+      'lollys-stokeworth',
+      'olenna-tyrell',
+    ],
+  },
   { group: 'Dorne’s visitors', issue: '#1764', owners: [] },
   { group: 'The Eyrie', issue: '#1765', owners: [] },
   { group: 'Arya and the Hound', issue: '#1766', owners: [] },
@@ -1482,7 +1505,6 @@ describe.each(LOCALES)(
         'boros-blount',
         'mandon-moore',
         'arys-oakheart',
-        'dontos-hollard',
         'balon-swann',
         'robar-royce',
         'yohn-royce',
@@ -1500,6 +1522,11 @@ describe.each(LOCALES)(
         ).toStrictEqual([])
         expect(projected(id, ch(73), locale), id).not.toStrictEqual([])
       }
+
+      // Dontos's show cards open at his death, episode 33 (#1763).
+      expect(projected('dontos-hollard', ep(32), locale)).toStrictEqual([])
+      expect(projected('dontos-hollard', ep(33), locale)).not.toStrictEqual([])
+      expect(projected('dontos-hollard', ch(73), locale)).not.toStrictEqual([])
 
       // Thoros's show cards open at his show gate, episode 22 (#1654).
       expect(projected('thoros-of-myr', ep(21), locale)).toStrictEqual([])
@@ -4712,6 +4739,357 @@ describe.each(LOCALES)(
       },
       { owner: 'harwin', unit: 'chapter', at: 161, person: 'arya-stark' },
       { owner: 'harwin', unit: 'chapter', at: 187, person: 'arya-stark' },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(said(owner, person, mark(at - 1))).toBeDefined()
+        expect(said(owner, person, mark(at))).toBeDefined()
+        expect(said(owner, person, mark(at))).not.toBe(
+          said(owner, person, mark(at - 1)),
+        )
+      },
+    )
+  },
+)
+
+// King's Landing in stage 4 (#1763): every snapshot the group adds, checked
+// just before its pin and at it, and the links one medium alone tells.
+describe.each(LOCALES)(
+  'Game of Thrones stage-4 King’s Landing revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const showCeiling = ep(archive.series.episodeCeiling)
+
+    it('opens Taena at chapter 210 and keeps her and Lollys off show pages', () => {
+      expect(projected('taena-merryweather', ch(209), locale)).toStrictEqual([])
+      expect(
+        people('taena-merryweather', ch(210)).toSorted(byId),
+      ).toStrictEqual(['cersei-lannister', 'tyrion-lannister'])
+      expect(
+        projected('taena-merryweather', showCeiling, locale),
+      ).toStrictEqual([])
+      expect(people('cersei-lannister', showCeiling)).not.toContain(
+        'taena-merryweather',
+      )
+      expect(people('bronn', showCeiling)).not.toContain('lollys-stokeworth')
+      expect(people('bronn', ch(210))).toContain('lollys-stokeworth')
+      expect(projected('lollys-stokeworth', showCeiling, locale)).toStrictEqual(
+        [],
+      )
+    })
+
+    it('tells the king’s death on one card in both media at 32 and 204', () => {
+      expect(said('joffrey-baratheon', 'tyrion-lannister', ep(32))).toBe(
+        said('joffrey-baratheon', 'tyrion-lannister', ch(204)),
+      )
+      expect(said('tyrion-lannister', 'joffrey-baratheon', ep(32))).toBe(
+        said('tyrion-lannister', 'joffrey-baratheon', ch(204)),
+      )
+      expect(said('cersei-lannister', 'joffrey-baratheon', ep(32))).toBe(
+        said('cersei-lannister', 'joffrey-baratheon', ch(204)),
+      )
+    })
+
+    it('sends the show’s Shae to a ship and keeps the books’ in the castle', () => {
+      expect(said('tyrion-lannister', 'shae', ep(32))).not.toBe(
+        said('tyrion-lannister', 'shae', ch(204)),
+      )
+      expect(people('shae', ep(32))).toContain('bronn')
+      expect(people('shae', ch(213))).not.toContain('bronn')
+    })
+
+    it('turns Tywin and Shae to the past tense at 40 and 221', () => {
+      for (const owner of [
+        'tyrion-lannister',
+        'kevan-lannister',
+        'pycelle',
+        'varys',
+        'shae',
+      ]) {
+        for (const [last, at] of [
+          [ep(39), ep(40)],
+          [ch(220), ch(221)],
+        ] as const) {
+          expect(people(owner, last), owner).not.toStrictEqual(
+            people(owner, at),
+          )
+          expect(people(owner, at), owner).toContain('tywin-lannister')
+        }
+      }
+      for (const owner of ['tyrion-lannister', 'tywin-lannister', 'varys']) {
+        expect(said(owner, 'shae', ep(40)), owner).toBe(
+          said(owner, 'shae', ch(221)),
+        )
+      }
+    })
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it adds there
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 210,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'episode',
+        at: 34,
+        person: 'jaime-lannister',
+      },
+      { owner: 'tyrion-lannister', unit: 'episode', at: 36, person: 'varys' },
+      { owner: 'tyrion-lannister', unit: 'episode', at: 37, person: 'bronn' },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'episode',
+        at: 38,
+        person: 'gregor-clegane',
+      },
+      { owner: 'tyrion-lannister', unit: 'episode', at: 40, person: 'varys' },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'chapter',
+        at: 210,
+        person: 'kevan-lannister',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'chapter',
+        at: 214,
+        person: 'gregor-clegane',
+      },
+      { owner: 'tyrion-lannister', unit: 'chapter', at: 221, person: 'varys' },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 32,
+        person: 'tyrion-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 37,
+        person: 'gregor-clegane',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 40,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 204,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 214,
+        person: 'taena-merryweather',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 221,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'tywin-lannister',
+        unit: 'episode',
+        at: 33,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'tywin-lannister',
+        unit: 'episode',
+        at: 36,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'tywin-lannister',
+        unit: 'episode',
+        at: 40,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'tywin-lannister',
+        unit: 'chapter',
+        at: 206,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'tywin-lannister',
+        unit: 'chapter',
+        at: 216,
+        person: 'tommen-baratheon',
+      },
+      { owner: 'tywin-lannister', unit: 'chapter', at: 221, person: 'shae' },
+      {
+        owner: 'joffrey-baratheon',
+        unit: 'episode',
+        at: 32,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'joffrey-baratheon',
+        unit: 'chapter',
+        at: 204,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 35,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 216,
+        person: 'kevan-lannister',
+      },
+      { owner: 'varys', unit: 'episode', at: 40, person: 'jaime-lannister' },
+      { owner: 'varys', unit: 'chapter', at: 221, person: 'jaime-lannister' },
+      { owner: 'pycelle', unit: 'episode', at: 40, person: 'qyburn' },
+      { owner: 'pycelle', unit: 'chapter', at: 221, person: 'gregor-clegane' },
+      { owner: 'shae', unit: 'episode', at: 32, person: 'bronn' },
+      { owner: 'shae', unit: 'chapter', at: 214, person: 'sansa-stark' },
+      { owner: 'shae', unit: 'episode', at: 40, person: 'tywin-lannister' },
+      { owner: 'shae', unit: 'chapter', at: 221, person: 'tywin-lannister' },
+      { owner: 'bronn', unit: 'episode', at: 37, person: 'jaime-lannister' },
+      { owner: 'bronn', unit: 'chapter', at: 210, person: 'lollys-stokeworth' },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 216,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'dontos-hollard',
+        unit: 'episode',
+        at: 33,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'dontos-hollard',
+        unit: 'chapter',
+        at: 205,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 35,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 216,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 36,
+        person: 'tyrion-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 210,
+        person: 'tyrion-lannister',
+      },
+      { owner: 'lollys-stokeworth', unit: 'chapter', at: 210, person: 'bronn' },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 34,
+        person: 'tommen-baratheon',
+      },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(people(owner, mark(at - 1))).not.toContain(person)
+        expect(people(owner, mark(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it rewords
+      {
+        owner: 'tyrion-lannister',
+        unit: 'episode',
+        at: 32,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 210,
+        person: 'tyrion-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 40,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 221,
+        person: 'tywin-lannister',
+      },
+      { owner: 'shae', unit: 'episode', at: 36, person: 'tyrion-lannister' },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 32,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 32,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'garlan-tyrell',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
     ] as const)(
       'rewords $owner’s card in its $unit $at snapshot for $person',
       ({ owner, unit, at, person }) => {

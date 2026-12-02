@@ -5770,6 +5770,97 @@ const harrenhal3 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 4's King's Landing cards for the season-2 cast (#1763): season 4
+ * and A Storm of Swords from chapter 53, episodes 31 to 40 and chapters 197
+ * to 225. The king dies at his wedding feast at 32 / 204: from there each
+ * card that names him is in the past tense. A card without a medium in its
+ * comment reads in both.
+ */
+const kingsLanding4 = {
+  // Margaery, both media
+  marJoffreyWidow: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The king she married. He died the same day, at their wedding feast.',
+      it: 'Il re che ha sposato. È morto quello stesso giorno, al banchetto di nozze.',
+    },
+  },
+  // Margaery, the show
+  marTommenCourt: {
+    character: 'tommen-baratheon',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'The boy king she is now to marry. Before his coronation she slipped into his chambers at night to win him over.',
+      it: 'Il giovane re che ora dovrà sposare. Prima dell’incoronazione si è intrufolata di notte nelle sue stanze per conquistarlo.',
+    },
+  },
+  marOlennaWarns: {
+    character: 'olenna-tyrell',
+    type: { en: 'Grandmother', it: 'Nonna' },
+    summary: {
+      en: 'Her grandmother, about to leave for Highgarden. She warns Margaery to win Tommen over before Cersei turns him against her.',
+      it: 'Sua nonna, in partenza per Alto Giardino. La avverte di conquistare Tommen prima che Cersei glielo metta contro.',
+    },
+  },
+  marCerseiPeace: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'Tommen’s mother. At the coronation Cersei makes a show of peace, and Margaery stays wary.',
+      it: 'La madre di Tommen. All’incoronazione Cersei finge di cercare la pace, e Margaery resta diffidente.',
+    },
+  },
+  // Margaery, the books
+  marTommenPlan: {
+    character: 'tommen-baratheon',
+    type: { en: 'Intended husband', it: 'Futuro marito' },
+    summary: {
+      en: 'The new king, Joffrey’s brother, whom Lord Tywin means her to marry.',
+      it: 'Il nuovo re, fratello di Joffrey, che lord Tywin vuole farle sposare.',
+    },
+  },
+
+  // Mace, both media
+  macTyrionJudge: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The dwarf accused of the king’s murder. Mace sits in judgment of him beside Tywin and Prince Oberyn.',
+      it: 'Il nano accusato dell’omicidio del re. Mace lo giudica insieme a Tywin e al principe Oberyn.',
+    },
+  },
+  macMargaeryWidow: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, widowed on her wedding day when the king died at the feast.',
+      it: 'Sua figlia, rimasta vedova il giorno delle nozze, quando il re è morto al banchetto.',
+    },
+  },
+
+  // Garlan (books only)
+  garJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king his sister married. He died at the wedding feast.',
+      it: 'Il re che ha sposato sua sorella. È morto al banchetto di nozze.',
+    },
+  },
+
+  // Lollys (books only)
+  lolBronn: {
+    character: 'bronn',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'The sellsword knight she is to marry.',
+      it: 'Il cavaliere mercenario che deve sposare.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -5858,6 +5949,17 @@ export const season2Relationships = {
       source: 'chapter',
       value: [kingsLanding.lolShae, kingsLanding.lolTyrion],
     },
+    // Stage 4 (#1763): Tyrion IX (210), where Bronn is to marry her.
+    {
+      episode: 37,
+      chapter: 210,
+      source: 'chapter',
+      value: [
+        kingsLanding4.lolBronn,
+        kingsLanding.lolShae,
+        kingsLanding.lolTyrion,
+      ],
+    },
   ],
   // Books only: Tyrion XI (chapter 123), then Tyrion XIII (133), where
   // Tyrion sets the Kingsguard to guard the king on the walls.
@@ -5917,6 +6019,19 @@ export const season2Relationships = {
         kingsLanding3.garSansa,
         kingsLanding3.garTyrion,
         kingsLanding.garJoffrey,
+        kingsLanding.garMargaery,
+        kingsLanding.garLoras,
+      ],
+    },
+    // Stage 4 (#1763): Tyrion VIII (204), the king's death at the feast.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding3.garSansa,
+        kingsLanding3.garTyrion,
+        kingsLanding4.garJoffreyDead,
         kingsLanding.garMargaery,
         kingsLanding.garLoras,
       ],
@@ -8381,6 +8496,57 @@ export const season2Relationships = {
         stormlands.marRenlyDeadBook,
       ],
     },
+    // Stage 4 (#1763). The royal wedding, "The Lion and the Rose" (32) and
+    // Tyrion VIII (204), then the new match: "First of His Name" (35, with
+    // "Oathkeeper", 34) and Jaime IX (216).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        kingsLanding4.marJoffreyWidow,
+        kingsLanding3.marOlenna,
+        kingsLanding3.marLorasCourt,
+        kingsLanding3.marCerseiThreat,
+        kingsLanding3.marSansaConsoles,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        kingsLanding4.marTommenCourt,
+        kingsLanding4.marOlennaWarns,
+        kingsLanding4.marCerseiPeace,
+        kingsLanding4.marJoffreyWidow,
+        kingsLanding3.marLorasCourt,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding4.marJoffreyWidow,
+        kingsLanding3.marOlennaBook,
+        kingsLanding3.marLorasBook,
+        kingsLanding3.marSansaBook,
+        stormlands.marRenlyDeadBook,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        kingsLanding4.marTommenPlan,
+        kingsLanding4.marJoffreyWidow,
+        kingsLanding3.marOlennaBook,
+        kingsLanding3.marLorasBook,
+        kingsLanding3.marSansaBook,
+      ],
+    },
   ],
   // The show first has him at Joffrey's wedding (episode 32): his cards are
   // the books' in this stage, from Sansa VIII.
@@ -8390,6 +8556,17 @@ export const season2Relationships = {
       chapter: 139,
       source: 'chapter',
       value: [stormlands.macJoffrey, stormlands.macLoras],
+    },
+    // Stage 4 (#1763): Tyrion's judges, "The Laws of Gods and Men" (36)
+    // and Tyrion IX (210). Both media tell these cards.
+    {
+      episode: 36,
+      chapter: 210,
+      value: [
+        kingsLanding4.macTyrionJudge,
+        kingsLanding4.macMargaeryWidow,
+        stormlands.macLoras,
+      ],
     },
   ],
   // Books only: the siege of Storm's End.
