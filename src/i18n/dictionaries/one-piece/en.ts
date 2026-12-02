@@ -17,6 +17,7 @@ export const onePieceEn = {
   'places.allSagas': 'All sagas',
   'places.arc': 'Arc',
   'places.saga': 'Saga',
+  'chart.seeSaga': 'Your saga',
   'characters.count':
     '{count} characters, in the order they appear in the anime. Characters under fog do not show up in search.',
   'characters.featuredLede':

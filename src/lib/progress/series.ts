@@ -236,7 +236,8 @@ const GAME_OF_THRONES_BOOKMARK: BookmarkSeries = {
 
 /**
  * Game of Thrones' public description, filed in #849 and open since #856.
- * It files characters and places and no arcs; none of One Piece's features.
+ * It files characters and places and no arcs; of One Piece's features, the
+ * world map alone (#1732, on since #1736), with no route and no ship.
  */
 export const GAME_OF_THRONES_SERIES: Series = {
   ...GAME_OF_THRONES_BOOKMARK,
@@ -252,7 +253,7 @@ export const GAME_OF_THRONES_SERIES: Series = {
     fruits: false,
     nen: false,
     power: false,
-    worldMap: false,
+    worldMap: true,
   },
 }
 

@@ -123,6 +123,7 @@ describe('each series’ own copy', () => {
 /** The keys every series words for itself, as the copies hold them. */
 const COMMON = new Set<string>([
   'character.chronicleLede',
+  'chart.seeSaga',
   'characters.bookLede',
   'characters.count',
   'characters.featuredLede',
@@ -216,16 +217,6 @@ describe('the tone of voice', () => {
   })
 })
 
-/**
- * The shared keys no Game of Thrones page can print, each with the reason. A
- * shared key that says "arc" or "saga" must either move into each series'
- * own copy (`CommonKey`) or be listed here.
- */
-const NOT_ON_THRONES = new Set<string>([
-  // The world map's zoom toggle: `features.worldMap` is One Piece's alone.
-  'chart.seeSaga',
-])
-
 /** "Arc" and "saga" in either language, in any of their forms. */
 const ARC_OR_SAGA = /\b(?:arc(?:s|o|hi)?|sag(?:a|as|he))\b/iu
 
@@ -247,24 +238,16 @@ describe('the words a Game of Thrones page prints', () => {
     expect(word).not.toMatch(ARC_OR_SAGA)
   })
 
-  it.each([...NOT_ON_THRONES])(
-    'excuses %s only while it is a shared key that says it',
-    (key) => {
-      for (const shared of [enDictionary, itDictionary]) {
-        const value: unknown = Reflect.get(shared, key)
-
-        expect(value, key).toMatch(ARC_OR_SAGA)
-      }
-    },
-  )
-
-  // It files no arcs: its records are grouped by show season (#844).
+  // It files no arcs: its records are grouped by show season (#844). The
+  // world map is on (#1736), so every shared key, the map's included, is a
+  // word its pages can print: one that says "saga" belongs in each series'
+  // own copy (`CommonKey`), as `chart.seeSaga` does.
   it('name no arc or saga', () => {
     const shared = { en: enDictionary, it: itDictionary }
     const entries = [
       ...entriesOf(shared),
       ...entriesOf(COPIES['game-of-thrones']),
-    ].filter(([, key]) => !NOT_ON_THRONES.has(key))
+    ]
 
     for (const [locale, key, value] of entries) {
       expect(value, `${locale} ${key}`).not.toMatch(ARC_OR_SAGA)

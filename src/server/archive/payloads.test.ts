@@ -1,6 +1,8 @@
 import { isDeepStrictEqual } from 'node:util'
 import { describe, expect, it } from 'vitest'
 
+import { THRONES_MAP } from '~/components/maps/game-of-thrones'
+import { drawnRegionsOf } from '~/components/mapWorld'
 import { sourceOf } from '~/data/reveal'
 import { descriptionOf } from '~/data/series'
 import { archiveIn } from '~/data/source'
@@ -10,6 +12,7 @@ import { SEA_LABELS } from '~/i18n/dictionaries/one-piece/seas'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import { type Bookmark, serialiseBookmark } from '~/lib/progress/episode'
 import { regionsFor } from '~/lib/view/chart'
+import type { MapRegionView } from '~/lib/view/map'
 import type { SeatLink } from '~/lib/view/power'
 import * as api from '~/server/api'
 import * as shared from '~/server/series'
@@ -20,6 +23,7 @@ import {
 import { leaksOf } from '~/test/fog'
 import {
   type LoadedSeries as ListedSeries,
+  loadedSeries,
   ONE_PIECE_LOADED,
   LOADED_SERIES as SERIES,
 } from '~/test/series'
@@ -30,6 +34,7 @@ import { entityForHandle } from './handle.server'
 import { hubPageFor } from './hub.server'
 import { characterPage } from './pages.server'
 import { type Payload, payloadsFor } from './payloads.server'
+import { placesPage as thronesPlacesPage } from './places.server'
 import { powerPage } from './power.server'
 import { pageReader, readerFor } from './reader.server'
 
@@ -852,5 +857,93 @@ describe('a sea name', { timeout: 15_000 }, () => {
     expect(met.size).toBe(
       Object.keys(SEA_LABELS.en).length * LOCALES.length * 2,
     )
+  })
+})
+
+const THRONES = loadedSeries('game-of-thrones')
+
+/** How many lands Game of Thrones' map draws: every region but the sea. */
+const THRONES_LANDS = 11
+
+// Game of Thrones labels its own place words, so its places page names its
+// regions from them (`words`), never as seas, and each region the map draws
+// comes with its name (#1736). The archive's opening rule and what the
+// browser draws must agree, so no name is sent before its region is drawn
+// (#993). The pins for each region's first place are in `places.test.ts`.
+/** What Game of Thrones' places page sends of its map at one ask. */
+interface ThronesMapAt {
+  /** The ask, for a failure's message. */
+  at: string
+  /** What the browser draws from it. */
+  drawn: MapRegionView[]
+  /** The ids of the regions it draws. */
+  drawnIds: Set<string>
+  /** Its words' label for each region. */
+  labels: Partial<Record<string, string>>
+  /** The regions its words name, in order. */
+  named: string[]
+  /** The regions the archive's rule opens for its open places. */
+  opened: Set<string>
+  /** The sea names it sends: none, for a series with words of its own. */
+  seas: Partial<Record<string, string>> | undefined
+  /** The regions it sends. */
+  sent: MapRegionView[]
+}
+
+/** Game of Thrones' places page at one ask, as its map reads it. */
+function thronesMapAt(
+  { archive }: ListedSeries,
+  { bookmark, locale }: Ask,
+): ThronesMapAt {
+  const page = thronesPlacesPage(readerFor(archive, bookmark, locale))
+  const words = page.open.map(({ sea }) => sea)
+  const labels = page.words?.regions ?? {}
+  const drawn = drawnRegionsOf(THRONES_MAP, words, {
+    seas: page.seas,
+    sent: page.regions,
+  })
+
+  return {
+    at: `${JSON.stringify(bookmark)} ${locale}`,
+    drawn,
+    drawnIds: new Set(drawn.map(({ id }) => id)),
+    labels,
+    named: Object.keys(labels).toSorted(alphabetically),
+    opened: archive.regionsFor(words),
+    seas: page.seas,
+    sent: page.regions ?? [],
+  }
+}
+
+describe('a Game of Thrones region name', { timeout: 15_000 }, () => {
+  it('comes with the places page only for a region the map opens, and names it there', () => {
+    const met = new Set<string>()
+    for (const ask of asksOf(THRONES)) {
+      const { at, drawn, drawnIds, labels, named, opened, seas, sent } =
+        thronesMapAt(THRONES, ask)
+
+      expect(seas, at).toBeUndefined()
+      // The browser draws what the server sent, and nothing of its own.
+      expect(drawn, at).toStrictEqual(sent)
+      // The page names the regions the rule opens, and no other.
+      expect(named, at).toStrictEqual([...opened].toSorted(alphabetically))
+
+      for (const region of drawn) {
+        expect(opened.has(region.id), `${region.id} ${at}`).toBe(true)
+        expect(region.name, `${region.id} ${at}`).toBe(labels[region.id])
+
+        met.add(`${region.id} ${unitOf(ask.bookmark)} ${ask.locale}`)
+      }
+
+      // A region named and not drawn has no outline: the sea alone (owner,
+      // 2026-12-02).
+      expect(
+        named.filter((id) => !drawnIds.has(id)),
+        at,
+      ).toStrictEqual(named.includes('the-seas') ? ['the-seas'] : [])
+    }
+
+    // The sweep meets every land in both units and both locales.
+    expect(met.size).toBe(THRONES_LANDS * 2 * LOCALES.length)
   })
 })

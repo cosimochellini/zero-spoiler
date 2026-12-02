@@ -16,6 +16,7 @@ export const LANDING_CHUNKS = {
  */
 export const MAP_CHUNKS: Partial<Record<string, string>> = {
   'one-piece': 'components/maps/one-piece/index.ts',
+  'game-of-thrones': 'components/maps/game-of-thrones/index.ts',
 }
 
 /** The name a series' world map chunk is preloaded by. */

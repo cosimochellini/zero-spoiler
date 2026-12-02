@@ -21,6 +21,8 @@ export const gameOfThronesEn = {
   'places.allSagas': 'All seasons',
   'places.arc': 'Season',
   'places.saga': 'Season',
+  // The map's zoom back to the reader's own season (#1736).
+  'chart.seeSaga': 'Your season',
   'characters.count':
     '{count} characters, in the order they appear in the show. Characters under fog do not show up in search.',
   'characters.featuredLede': 'The key characters of the story.',

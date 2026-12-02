@@ -17,7 +17,12 @@ import { type Bookmark, modeOf } from '~/lib/progress/episode'
 import { sailedBy } from '~/lib/view/chart'
 import type { MapRegionView } from '~/lib/view/map'
 import type { SagaPick, StopView } from '~/lib/view/places'
-import type { CoveredRecord, PortView, ShipView } from '~/lib/view/records'
+import type {
+  CoveredRecord,
+  PlaceWordsView,
+  PortView,
+  ShipView,
+} from '~/lib/view/records'
 
 export {
   isOnRoute,
@@ -54,6 +59,11 @@ export interface SeaChartProps {
   served: Orientation
   /** The ships the reader has reached, in their order. */
   ships: ShipView[]
+  /**
+   * The labels of the open stops' words, for a series that labels them
+   * itself (`words` on the places page): a stop's peek prints them.
+   */
+  words?: PlaceWordsView | undefined
 }
 
 /** A ship drawn on the route, and the stop she stands at. */
@@ -89,6 +99,8 @@ export interface ChartModel {
   /** Where each stop under fog is drawn, in order. */
   tail: Point[]
   total: number
+  /** As the props have it: the open stops' words, for a stop's peek. */
+  words: PlaceWordsView | undefined
   /** The world the chart is drawn on. */
   world: MapWorld
 }
@@ -147,6 +159,7 @@ export function modelOf(
     ].join('. '),
     tail,
     total,
+    words: props.words,
     world,
   }
 }

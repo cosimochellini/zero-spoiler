@@ -158,12 +158,11 @@ export const GAME_OF_THRONES_ARCHIVE: SeriesArchive = {
   drawings,
   ...core,
   // The map's regions (#1734): each dossier's region opens itself, and its
-  // outline stays here until then. Nothing is sent while the map is off
-  // (`features.worldMap`, #1736).
+  // outline stays here until then. The map is on since #1736
+  // (`features.worldMap`); the places page names each region it sends.
   regionsFor: thronesRegionsFor,
   regionShapesFor: thronesRegionShapesFor,
-  // Each place's point (#1735), sent with a reached place only, and with
-  // none while the map is off.
+  // Each place's point (#1735), sent with a reached place only.
   chartPointOf: thronesPointOf,
   leads: Object.fromEntries(
     Object.entries(LEADS_BY_SEASON).filter(([, ids]) => ids.length > 0),

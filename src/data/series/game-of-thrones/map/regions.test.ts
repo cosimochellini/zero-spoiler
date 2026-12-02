@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 
-import { MAP } from '~/components/maps/game-of-thrones'
+import { THRONES_MAP as MAP } from '~/components/maps/game-of-thrones'
 import { GAME_OF_THRONES_ARCHIVE as ARCHIVE } from '~/data/series/game-of-thrones/archive'
 import type { MapPoint } from '~/lib/view/map'
 import { type Edge, edgesOf, inside } from '~/test/polygons'

@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
+import { loadedSeries } from '~/test/series'
+import { slowLayoutLabels } from '~/test/slowLabelLayout'
+
 import { boxOf } from './chartGeometry'
 import { labelsOverlap, layoutLabels } from './chartLabelLayout'
 import type { NameSpot } from './chartLabels'
@@ -69,4 +72,87 @@ describe('reached chart label placement', () => {
       )
     }
   })
+})
+
+/** A seeded run of numbers in [0, 1), the same on every run. */
+function randomFrom(seed: number): () => number {
+  let state = seed
+  return () => {
+    state = (state * 16_807) % 2_147_483_647
+    return state / 2_147_483_647
+  }
+}
+
+const SIDES = ['above', 'below', 'left', 'right', null] as const
+
+/** Crowded names, some on a coarse grid, as the random draws them. */
+function spotsFrom(random: () => number, count: number): NameSpot[] {
+  return Array.from({ length: count }, (_, index) => {
+    const coarse = index % 3 === 0
+    return {
+      at: {
+        x: coarse ? 40 * Math.floor(random() * 40) : random() * 1600,
+        y: coarse ? 40 * Math.floor(random() * 20) : random() * 800,
+      },
+      length: 1 + Math.floor(random() * 30),
+      side: SIDES[Math.floor(random() * SIDES.length)] ?? null,
+    }
+  })
+}
+
+/** Every place of a series with a point, as the map names them. */
+function namedPlaces(slug: string): NameSpot[] {
+  const { archive } = loadedSeries(slug)
+  const spots: NameSpot[] = []
+  for (const place of archive.places) {
+    const at = archive.chartPointOf(place.id)
+    if (at !== null) {
+      spots.push({ at, length: place.name.en.length, side: 'right' })
+    }
+  }
+
+  return spots
+}
+
+// The layout files its boxes in a grid (#1736); where each name lands must
+// not move by a pixel from checking every box in turn.
+describe('the grid the names are placed with', () => {
+  it.each(['across', 'down'] as const)(
+    'places every name %s exactly as checking every box does',
+    (orientation) => {
+      const random = randomFrom(5)
+      for (let layout = 0; layout < 8; layout++) {
+        const spots = spotsFrom(random, 30 + layout * 12)
+        const scale = 0.3 + random() * 2
+        const bounds =
+          layout % 2 === 0 ?
+            undefined
+          : { x: 300, y: 150, width: 500 + layout * 40, height: 300 }
+        const frame = { bounds, orientation, scale }
+        const here = layout % 3 === 0 ? (spots[0] ?? null) : null
+
+        expect(layoutLabels(spots, frame, here)).toStrictEqual(
+          slowLayoutLabels(spots, frame, here),
+        )
+      }
+    },
+  )
+
+  it.each([
+    ['game-of-thrones', 'across', 0.5],
+    ['game-of-thrones', 'down', 0.25],
+    ['one-piece', 'across', 0.5],
+    ['one-piece', 'down', 0.25],
+  ] as const)(
+    'places %s’s names %s exactly as checking every box does',
+    (slug, orientation, scale) => {
+      const spots = namedPlaces(slug)
+      const frame = { orientation, scale }
+
+      expect(spots.length).toBeGreaterThan(30)
+      expect(layoutLabels(spots, frame)).toStrictEqual(
+        slowLayoutLabels(spots, frame),
+      )
+    },
+  )
 })
