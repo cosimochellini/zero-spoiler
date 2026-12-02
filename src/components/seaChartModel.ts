@@ -1,6 +1,10 @@
 import type { Orientation, Point, Rect } from '~/components/chartGeometry'
 import { type Leg, spacedAlong } from '~/components/chartRoute'
-import type { MapRoute, MapWorld } from '~/components/mapWorld'
+import {
+  drawnRegionsOf,
+  type MapRoute,
+  type MapWorld,
+} from '~/components/mapWorld'
 import {
   isOnRoute,
   namesOf,
@@ -11,6 +15,7 @@ import {
 import type { Translate } from '~/i18n/types'
 import { type Bookmark, modeOf } from '~/lib/progress/episode'
 import { sailedBy } from '~/lib/view/chart'
+import type { MapRegionView } from '~/lib/view/map'
 import type { SagaPick, StopView } from '~/lib/view/places'
 import type { CoveredRecord, PortView, ShipView } from '~/lib/view/records'
 
@@ -36,6 +41,11 @@ export interface SeaChartProps {
   open: StopView[]
   /** Trades a stop under fog's handle for the place, once the reader asks. */
   peekPort: (handle: string) => Promise<PortView>
+  /**
+   * The reached regions the server sent (`regions` on the places page), for
+   * a world without its own.
+   */
+  regions?: MapRegionView[] | undefined
   /** The sagas the open stops are filed under, in route order, named. */
   sagas: SagaPick[]
   /** The names of the seas the open stops open (`seas` on the places page). */
@@ -67,8 +77,8 @@ export interface ChartModel {
   open: StopView[]
   /** The window the chart opens on across: the reader's saga and the fog next. */
   opening: Rect
-  /** The regions the open stops open, by the world's rule. */
-  regions: string[]
+  /** The regions the open stops open, named, by the world's rule or the server's. */
+  regions: MapRegionView[]
   sagaNames: SagaName[]
   /** The names the server sent for the regions the reader has opened. */
   seas: Partial<Record<string, string>> | undefined
@@ -124,7 +134,11 @@ export function modelOf(
     ...namesOf(open, here, { sagas: props.sagas, world }),
     open,
     opening: world.openingOf(open, here, tail),
-    regions: [...world.regionsFor(open.flatMap((port) => port.sea))],
+    regions: drawnRegionsOf(
+      world,
+      open.map((port) => port.sea),
+      { seas: props.seas, sent: props.regions },
+    ),
     seas: props.seas,
     summary: [
       t('chart.title'),

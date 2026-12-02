@@ -16,15 +16,11 @@ import {
   startsOf,
 } from '~/components/chartRoute'
 import { tintOf } from '~/components/drawing'
-import type {
-  MapRoute,
-  MapWorld,
-  RegionKind,
-  RegionShape,
-} from '~/components/mapWorld'
+import type { MapRoute, MapWorld } from '~/components/mapWorld'
 import { styles } from '~/components/SeaChart.styles'
 import { Decor } from '~/components/SeaChartDecor'
 import { worldStyles } from '~/components/SeaChartWorld.styles'
+import type { MapRegionView, RegionKind, RegionShape } from '~/lib/view/map'
 import type { TintId } from '~/lib/view/records'
 
 /** What both halves of the drawing share: its orientation and its ids. */
@@ -35,7 +31,8 @@ export interface DrawingProps {
 }
 
 export interface SeaWorldProps extends DrawingProps {
-  regions: string[]
+  /** The regions the reader has opened (`drawnRegionsOf`). */
+  regions: MapRegionView[]
   world: MapWorld
 }
 
@@ -61,27 +58,23 @@ export function SeaWorld({
         height={box.y}
         width={box.x}
       />
-      {regions.flatMap((region) => {
-        const shown = world.regions[region]
-        if (shown === undefined) {
-          return []
-        }
-        // The world's own list, fixed: a piece's place in it is its key.
-        return shown.shapes.map((shape, index) => (
+      {regions.flatMap((region) =>
+        // The region's own list, fixed: a piece's place in it is its key.
+        region.shapes.map((shape, index) => (
           <Shape
-            key={`${region}-${String(index)}`}
+            key={`${region.id}-${String(index)}`}
             box={world.box}
-            fill={groundOf(shown.kind, id)}
+            fill={groundOf(region.kind, id)}
             orientation={orientation}
             shape={shape}
-            sx={[worldStyles.region, EDGES[shown.kind]]}
+            sx={[worldStyles.region, EDGES[region.kind]]}
           />
-        ))
-      })}
+        )),
+      )}
       <Decor
         box={world.box}
         groups={world.decor}
-        opened={new Set(regions)}
+        opened={new Set(regions.map(({ id: region }) => region))}
         orientation={orientation}
       />
     </g>

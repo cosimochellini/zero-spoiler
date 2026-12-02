@@ -215,10 +215,8 @@ function Words({ model, orientation, scale }: LayerProps): ReactElement {
       />
       <RegionNames
         box={box}
-        labels={world.labels}
         orientation={orientation}
         regions={model.regions}
-        seas={model.seas}
       />
       <StopNames
         box={box}

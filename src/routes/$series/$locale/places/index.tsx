@@ -4,6 +4,7 @@ import { getRequestHeader } from '@tanstack/react-start/server'
 import type { ReactElement } from 'react'
 
 import type { Orientation } from '~/components/chartGeometry'
+import { loadMapWorld } from '~/components/maps'
 import { measuredOrientation } from '~/components/useChartOrientation'
 import { parsePlaceParams } from '~/lib/search/placeParams'
 import { seriesPageHead } from '~/routes/$locale/-head'
@@ -18,8 +19,10 @@ export const Route = createFileRoute('/$series/$locale/places/')({
   // filtered index can be shared and Back steps through the picks. An
   // unknown value falls back to its default.
   validateSearch: parsePlaceParams,
-  beforeLoad: ({ context }) => {
+  // The series' world map, before the chart draws with it.
+  beforeLoad: async ({ context }) => {
     requirePage(context.series, 'places')
+    await loadMapWorld(context.series.slug)
   },
   // Awaited, not streamed: the chart, or the index without one, is the
   // page. Only a series with the world map has an orientation to serve it in.

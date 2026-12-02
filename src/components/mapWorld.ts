@@ -1,45 +1,20 @@
 import type { Box, Point, Rect, RegionLabel } from '~/components/chartGeometry'
 import type { Leg, RouteStop } from '~/components/chartRoute'
+import type { MapRegion, MapRegionView } from '~/lib/view/map'
 import type { StopView } from '~/lib/view/places'
 import type { TintId } from '~/lib/view/records'
 
 /**
- * What a series' world map is drawn from: its box, its regions and the rule
- * that opens them, what stands on it besides, its sagas' hues, and its route
- * if it has one. The engine (`SeaChart*`, `PlaceMap`, `seaChartModel`) reads
- * the world and nothing else of the series. A world holds no record and no
- * prose, so it may reach the browser; where each place sits and its outline
- * stay on the server (`chartPointOf` on the series' archive), sent with a
- * stop only once the reader has reached it.
+ * What a series' world map is drawn from: its box, its regions, what stands
+ * on it besides, its sagas' hues, and its route if it has one. The engine
+ * (`SeaChart*`, `PlaceMap`, `seaChartModel`) reads the world and nothing
+ * else of the series. A world holds no record and no prose, so it may reach
+ * the browser; where each place sits and its outline stay on the server
+ * (`chartPointOf` on the series' archive), sent with a stop only once the
+ * reader has reached it. So do the regions of a world whose region ids or
+ * outlines would tell a reader where the story goes: the server sends the
+ * reached ones with the page (`regions` on the payload).
  */
-
-/**
- * How a region is drawn: open sea with waves, a stippled belt, a ruled band,
- * or land.
- */
-export type RegionKind = 'band' | 'belt' | 'land' | 'sea'
-
-/** A region's shape as a closed run of points, in the world's box across. */
-export interface RegionPolygon {
-  points: Point[]
-}
-
-/**
- * A region's shape as SVG path data, in the world's box across: upright it
- * is turned with the map as a whole.
- */
-export interface RegionPath {
-  d: string
-}
-
-/** One piece of a region: a rectangle, a polygon or a path. */
-export type RegionShape = Rect | RegionPath | RegionPolygon
-
-/** One region of the world: how it is drawn and the pieces it is made of. */
-export interface MapRegion {
-  kind: RegionKind
-  shapes: RegionShape[]
-}
 
 /**
  * The house strokes a mark of the decor is drawn in. No style is named for
@@ -92,6 +67,22 @@ export interface MapRoute {
   tailLine: (from: Point) => Point[]
 }
 
+/**
+ * The regions of a world that draws them from its own table, every one in
+ * the browser: One Piece's, whose names its copy already ships.
+ */
+export interface StaticRegions {
+  /** Where each region's name is written, across. */
+  labels: Partial<Record<string, RegionLabel>>
+  /**
+   * The rule that opens regions: the regions a reader who has reached
+   * places filed under these words (a place dossier's `region`) may see.
+   */
+  regionsFor: (words: Iterable<string>) => Set<string>
+  /** Every region, by the id the opening rule names it by. */
+  table: Partial<Record<string, MapRegion>>
+}
+
 /** A series' world map. */
 export interface MapWorld {
   /** The world's box across. */
@@ -103,24 +94,60 @@ export interface MapWorld {
    * the fog, the same for everyone.
    */
   fogEnd: Point
-  /** Where each region's name is written, across. */
-  labels: Partial<Record<string, RegionLabel>>
   /**
    * The window the map opens on across: the reader's own stretch, given the
    * open stops, the reader's stop and the dots under fog, nearest first.
    */
   openingOf: (open: StopView[], here: null | StopView, tail: Point[]) => Rect
-  /** Every region, by the id the opening rule names it by. */
-  regions: Partial<Record<string, MapRegion>>
   /**
-   * The rule that opens regions: the regions a reader who has reached
-   * places filed under these words (a place dossier's `region`) may see.
+   * The world's own regions; absent for a world whose regions the server
+   * sends, the reached ones only, with the page.
    */
-  regionsFor: (words: Iterable<string>) => Set<string>
+  regions?: StaticRegions
   /** The route, for a world that has one; without it no leg is drawn. */
   route?: MapRoute
   /** Where a saga's name is written, given its open stops' points. */
   sagaSpotOf: (points: Point[], saga: number) => Point
   /** The sagas' hues, by their place in route order from 1, in turn. */
   sagaTints: TintId[]
+}
+
+/** The regions the page sent, and the names of the seas it sent. */
+export interface DrawnRegionsOptions {
+  /** The reached regions the server sent, for a world without its own. */
+  sent?: MapRegionView[] | undefined
+  /** The names the server sent for a world's own regions, by id. */
+  seas?: Partial<Record<string, string>> | undefined
+}
+
+/**
+ * The regions to draw for open places filed under these words: the world's
+ * own that its rule opens, named from `seas`, or those the server sent.
+ */
+export function drawnRegionsOf(
+  world: MapWorld,
+  words: string[],
+  { seas, sent }: DrawnRegionsOptions,
+): MapRegionView[] {
+  const own = world.regions
+  if (own === undefined) {
+    return sent ?? []
+  }
+
+  const drawn: MapRegionView[] = []
+  for (const id of own.regionsFor(words)) {
+    const region = own.table[id]
+    const label = own.labels[id]
+    const name = seas?.[id]
+    if (region !== undefined) {
+      drawn.push({
+        id,
+        ...region,
+        ...(label !== undefined && { label }),
+        ...(name !== undefined && { name }),
+      })
+    }
+  }
+
+  return drawn
 }

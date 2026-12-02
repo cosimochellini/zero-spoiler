@@ -9,6 +9,7 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { Series } from '~/lib/progress/series'
 import type { Gated, Source } from '~/lib/progress/spoiler'
 import type { ChartPoint } from '~/lib/view/chart'
+import type { MapRegionView } from '~/lib/view/map'
 import type {
   CharacterStatus,
   EntityKind,
@@ -467,6 +468,13 @@ export interface SeriesArchive<V extends Vocabulary = Vocabulary> {
    * for a series without a map.
    */
   regionsFor: (words: Iterable<string>) => Set<string>
+  /**
+   * The outlines and label points of these opened regions, for a series
+   * whose world map takes its regions from the server: kept in a module of
+   * the series' own, never in the browser, so a region nobody has reached
+   * is never sent. Absent for a world that draws its own (One Piece's).
+   */
+  regionShapesFor?: (opened: Set<string>) => MapRegionView[]
   /**
    * A character's role as the reader has reached it, the first step of a
    * dated one before they have; `undefined` with no dossier.

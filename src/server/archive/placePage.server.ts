@@ -11,7 +11,13 @@ import type {
 import type { DocumentHead, RecordView } from '~/lib/view/records'
 
 import { headFor, type HeadKeys } from './head.server'
-import { portOf, reachedShips, sagaNumberOf, shipOf } from './places.server'
+import {
+  portOf,
+  reachedShips,
+  sagaNumberOf,
+  sentRegionsOf,
+  shipOf,
+} from './places.server'
 import { printedRegion } from './printed.server'
 import { recordOf } from './project.server'
 import { pageUnit, type Reader } from './reader.server'
@@ -154,9 +160,20 @@ function chartOf(
     })
   }
 
-  return here === -1 ? null : (
-      { fogged: order.filter((place) => !r.sees(place)).length, here, route }
-    )
+  if (here === -1) {
+    return null
+  }
+  const regions = sentRegionsOf(
+    r.archive.regionsFor(route.flatMap(({ sea }) => sea ?? [])),
+    r,
+  )
+
+  return {
+    fogged: order.filter((place) => !r.sees(place)).length,
+    here,
+    route,
+    ...(regions !== undefined && { regions }),
+  }
 }
 
 /**

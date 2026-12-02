@@ -10,7 +10,7 @@ import {
 } from '~/components/chartGeometry'
 import { spacedAlong } from '~/components/chartRoute'
 import { tintOf } from '~/components/drawing'
-import type { MapWorld } from '~/components/mapWorld'
+import { drawnRegionsOf, type MapWorld } from '~/components/mapWorld'
 import { styles as chart } from '~/components/SeaChart.styles'
 import {
   type IsleMark,
@@ -125,9 +125,11 @@ function Drawing({ from, id, map, tail, world }: DrawingProps): ReactElement {
       <SeaWorld
         id={id}
         orientation="across"
-        regions={[
-          ...world.regionsFor(map.route.flatMap(({ sea }) => sea ?? [])),
-        ]}
+        regions={drawnRegionsOf(
+          world,
+          map.route.flatMap(({ sea }) => sea ?? []),
+          { sent: map.regions },
+        )}
         world={world}
       />
       {route === undefined ? null : (

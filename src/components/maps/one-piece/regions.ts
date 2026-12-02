@@ -1,6 +1,6 @@
 import type { Box, Point, Rect, RegionLabel } from '~/components/chartGeometry'
-import type { MapRegion } from '~/components/mapWorld'
 import type { Region } from '~/lib/view/chart'
+import type { MapRegion } from '~/lib/view/map'
 import type { TintId } from '~/lib/view/records'
 
 /**

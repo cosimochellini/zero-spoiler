@@ -9,7 +9,6 @@ import {
   placeOf,
   type Point,
   pullIn,
-  type RegionLabel,
   type Side,
   sideOf,
   wholeOf,
@@ -22,6 +21,7 @@ import {
   type ShipMark,
 } from '~/components/seaChartModel'
 import type { TriggerProps } from '~/components/useChartPeek'
+import type { MapRegionView } from '~/lib/view/map'
 import type { StopView } from '~/lib/view/places'
 
 /**
@@ -80,32 +80,26 @@ function Pin({
 }
 
 export interface RegionNamesProps extends InBoxProps {
-  /** Where the world writes each region's name. */
-  labels: Partial<Record<string, RegionLabel>>
-  regions: string[]
-  seas: Partial<Record<string, string>> | undefined
+  /** The regions the reader has opened, each with its label and name. */
+  regions: MapRegionView[]
 }
 
 /**
- * The names of the seas the reader has opened, each centred on its point,
- * as the server sent them with the page.
+ * The names of the regions the reader has opened, each centred on its
+ * point, as the server sent them with the page.
  */
 export function RegionNames({
   box,
-  labels,
   orientation,
   regions,
-  seas,
 }: RegionNamesProps): ReactElement {
   return (
     <>
-      {regions.map((region) => {
-        const label = labels[region]
-        const name = seas?.[region]
+      {regions.map(({ id, label, name }) => {
         return label === undefined || name === undefined ?
             null
           : <Pin
-              key={region}
+              key={id}
               at={label.at}
               box={box}
               orientation={orientation}

@@ -3,6 +3,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import type { ReactElement, ReactNode } from 'react'
 
 import { ArchivePage } from '~/components/ArchivePage'
+import { loadMapWorld } from '~/components/maps'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useT } from '~/i18n/LocaleContext'
 import { PageUnitContext } from '~/lib/progress/BookmarkContext'
@@ -29,8 +30,10 @@ import { PlaceDiptych, ShipDiptych } from './-$id.entry'
 const BAND = { map: 0, drawings: 1 } as const
 
 export const Route = createFileRoute('/$series/$locale/places/$id')({
-  beforeLoad: ({ context }) => {
+  // The series' world map, before the place's map draws with it.
+  beforeLoad: async ({ context }) => {
     requirePage(context.series, 'places')
+    await loadMapWorld(context.series.slug)
   },
   // The one decision the page turns on is made on the server, from the
   // bookmark in the request: the document title must not carry a name the

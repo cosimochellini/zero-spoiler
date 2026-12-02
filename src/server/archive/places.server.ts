@@ -1,6 +1,7 @@
 import type { ReaderArchive } from '~/data/features'
 import type { Entity, LocalizedText, PlaceDossier } from '~/data/types'
 import type { ChartPoint } from '~/lib/view/chart'
+import type { MapRegionView } from '~/lib/view/map'
 import type { PlacesView, SagaPick, StopView } from '~/lib/view/places'
 import type {
   PortDossier,
@@ -26,7 +27,12 @@ import type { Reader } from './reader.server'
 export function placesPage(r: Reader): PlacesView {
   const { covered, open, total } = r.split(r.archive.places, stopOf)
   const words = wordsOf(open, r)
-  const seas = seasOf(r.archive.regionsFor(open.map(({ sea }) => sea)), r)
+  const opened = r.archive.regionsFor(open.map(({ sea }) => sea))
+  const seas = seasOf(opened, r)
+  const regions = sentRegionsOf(opened, r)?.map((region) => {
+    const name = words?.regions[region.id]
+    return name === undefined ? region : { ...region, name }
+  })
 
   return {
     // The ships sail the world map; a series without one has none to draw.
@@ -44,7 +50,23 @@ export function placesPage(r: Reader): PlacesView {
     covered,
     ...(words !== undefined && { words }),
     ...(seas !== undefined && { seas }),
+    ...(regions !== undefined && { regions }),
   }
+}
+
+/**
+ * The opened regions' outlines, for a series whose world map takes its
+ * regions from the server: these and no other, so a region the reader has
+ * not reached is never sent. `undefined` for a world that draws its own,
+ * and for a series without the map.
+ */
+export function sentRegionsOf(
+  opened: Set<string>,
+  r: Reader,
+): MapRegionView[] | undefined {
+  return r.archive.series.features.worldMap ?
+      r.archive.regionShapesFor?.(opened)
+    : undefined
 }
 
 /** The sagas these stops are filed under, in route order, named. */
