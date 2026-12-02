@@ -66,7 +66,7 @@ to order it.
   `Personaggi delle Cronache del ghiaccio e del fuoco#Barristan Selmy`.
   Relationships: `pending` → #1770.
 
-He shows the placeholder bust until the drawing child (#1762).
+He is drawn in the drawing child (#1762, below).
 
 The season-4 heading frame is unchanged: Oznak is the books' alone, and the
 books' row already turned to season 4 with Taena Merryweather (#1747).
@@ -168,3 +168,31 @@ to the places child (#1743).
 - **Past the stage:** Reznak mo Reznak, Skahaz mo Kandaq, Galazza Galare and
   Hazzea's father, _A Dance with Dragons_' Daenerys I (274) with no scene in
   season 4; Mossador, season 5.
+
+## Drawings (#1762)
+
+- **Oznak zo Pahl** (`art/essos.ts`): his armour of copper and jet scales
+  standing empty, the scales the accent, with his fourteen-foot lance lying at
+  its foot (A Wiki of Ice and Fire, Oznak zo Pahl, Appearance and Daenerys V,
+  201). It replaces the `PERSON` placeholder, the last one, so the placeholder
+  is gone. He opens dead, so the drawing is what he left, with nothing of how,
+  and has no stage.
+- **Arstan Whitebeard** (`art/essos.ts`, #1619): one stage at 21 / 201, books
+  only as the record. The staff, plain now, with Barristan Selmy's own
+  white-gripped sword leaning on it, the grip the accent: who he is, from
+  Daenerys V, where Jorah knows him for Barristan the Bold. Episode 21, where
+  the show's Barristan gives his name, only orders it. Nothing in his first
+  drawing hints at the reveal.
+- **Barristan Selmy** (`art/south.ts`): one stage at 38 / 215, books only. His
+  first drawing again, the sword back on its rack, ending the Arstan disguise
+  his 201 stage draws: in Daenerys VI Daenerys absolves him and he swears his
+  sword to her. Episode 38 only orders it. Owner check: the show keeps his
+  thrown sword (8) through his service from episode 21 to 44; a show stage for
+  it would fall in stage 3.
+- **Returning characters, no stage added.** Daenerys ruling Meereen (35 / 215)
+  and Jorah's banishment (38 / 215) are roles; Rhaegal and Viserion chained in
+  "The Children" (40) are a state; the champion the show's Daario kills with a
+  thrown dagger (33) is one fight. Missandei, Grey Worm, Strong Belwas, Drogon,
+  Irri, Jhiqui, Aggo, Jhogo and Rakharo change no drawn object. Mero's
+  books-only death (28 / 201) was already drawn. `thronesSeason4Essos.test.ts`
+  lists every stage-4 stage of these records in `STAGE_FOUR`.
