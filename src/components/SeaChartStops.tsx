@@ -21,6 +21,7 @@ import type {
   PeekTarget,
   TriggerProps as PeekTrigger,
 } from '~/components/useChartPeek'
+import { useChartWords } from '~/components/useChartWords'
 import { useT } from '~/i18n/LocaleContext'
 import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
 import type { TintId } from '~/lib/view/records'
@@ -143,6 +144,7 @@ export function SeaChartStops({
   trigger,
 }: SeaChartStopsProps): ReactElement {
   const t = useT()
+  const said = useChartWords()
   const { open, total } = model
   const fogged = model.world.route !== undefined
   const target = useTargets({
@@ -153,8 +155,7 @@ export function SeaChartStops({
     start: Math.max(open.length - 1, 0),
     trigger,
   })
-  const stage = (index: number): string =>
-    t('places.stage', { index: index + 1, total })
+  const stage = (index: number): string => said.stage(index + 1, total)
 
   return (
     <ol

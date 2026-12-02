@@ -27,9 +27,9 @@ import {
   type PeekProps,
   useChartPeek,
 } from '~/components/useChartPeek'
+import { useChartWords } from '~/components/useChartWords'
 import { useChartZoom } from '~/components/useChartZoom'
 import { useMapWorld } from '~/components/useMapWorld'
-import { useT } from '~/i18n/LocaleContext'
 
 /**
  * The sea chart at the top of the places page, a map of the world.
@@ -55,7 +55,7 @@ import { useT } from '~/i18n/LocaleContext'
  * reader asks.
  */
 export function SeaChart(props: SeaChartProps): ReactElement {
-  const t = useT()
+  const said = useChartWords()
   const { bookmark, covered, lit, open, regions, sagas, seas, ships, words } =
     props
   const orientation = useChartOrientation(props.served)
@@ -65,10 +65,10 @@ export function SeaChart(props: SeaChartProps): ReactElement {
     () =>
       modelOf(
         { bookmark, covered, open, regions, sagas, seas, ships, words },
-        t,
+        said,
         world,
       ),
-    [bookmark, covered, open, regions, sagas, seas, ships, t, words, world],
+    [bookmark, covered, open, regions, sagas, said, seas, ships, words, world],
   )
   const model = useMemo(() => ({ ...drawn, lit: lit ?? null }), [drawn, lit])
 
@@ -295,11 +295,11 @@ interface RoutePeekProps extends Omit<ChartProps, 'model'> {
 
 /** The peek of the stop at `index` in the route: open, or under fog. */
 function Peek({ index, model, ...rest }: RoutePeekProps): null | ReactElement {
-  const t = useT()
+  const said = useChartWords()
   if (index === null) {
     return null
   }
-  const stage = t('places.stage', { index: index + 1, total: model.total })
+  const stage = said.stage(index + 1, model.total)
   const port = model.open[index]
   if (port !== undefined) {
     return (

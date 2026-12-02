@@ -663,7 +663,10 @@ draws no leg, tail or origin. A covered place gets no stop on the map, only the
 count under it, and the roving focus moves between open stops alone
 (`SeaChartStops.tsx`). A place's map frames the place and its region's label
 point, not its neighbours in the story (`placeMapStretch.ts`); a sea place is
-framed alone.
+framed alone. With no route there are no stops to count, so the maps number
+places in the series' own words: `useChartWords` on the places page (the stop
+labels, the peek, the map's label and the count under it), `useBandWords` on a
+place's page. One Piece keeps the shared "Stop N of M".
 
 **Cost.** Label placement is the map's costliest step. The server places names
 for the orientation it serves only (#781): `namesOf` (`seaChartNames.ts`) reads

@@ -12,7 +12,7 @@ import {
   type SagaName,
   type StopName,
 } from '~/components/seaChartNames'
-import type { Translate } from '~/i18n/types'
+import type { ChartWords } from '~/components/useChartWords'
 import { type Bookmark, modeOf } from '~/lib/progress/episode'
 import { sailedBy } from '~/lib/view/chart'
 import type { MapRegionView } from '~/lib/view/map'
@@ -119,21 +119,16 @@ interface Reached {
  */
 export function modelOf(
   props: Omit<SeaChartProps, 'peekPort' | 'served'>,
-  t: Translate,
+  words: ChartWords,
   world: MapWorld,
 ): ChartModel {
   const { covered, open } = props
   const total = open.length + covered.length
   const reached = reachedOf(props)
   const here = open.at(-1) ?? null
-  const fog =
-    covered.length === 1 ?
-      t('chart.fogOne')
-    : t('chart.fog', { count: covered.length })
+  const fog = words.fog(covered.length)
   const where =
-    here === null ?
-      []
-    : [t('places.stage', { index: open.length, total }), here.name]
+    here === null ? [] : [words.stage(open.length, total), here.name]
   const { legs, tail } = routeOf(world.route, { covered, reached })
 
   return {
@@ -153,7 +148,7 @@ export function modelOf(
     ),
     seas: props.seas,
     summary: [
-      t('chart.title'),
+      words.title,
       ...where,
       ...(covered.length === 0 ? [] : [fog]),
     ].join('. '),
