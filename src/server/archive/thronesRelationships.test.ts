@@ -519,6 +519,7 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'osmund-kettleblack',
       'hallyne',
       'daisy',
+      'mandon-moore',
     ],
   },
   { group: 'Dorne’s visitors', issue: '#1764', owners: [] },
@@ -4968,12 +4969,279 @@ describe.each(LOCALES)(
       },
     )
 
-    it('keeps Kevan’s stage-4 cards to the books, where Tywin’s death is his', () => {
-      expect(said('kevan-lannister', 'tywin-lannister', ep(30))).toBeDefined()
-      expect(said('kevan-lannister', 'tywin-lannister', ep(40))).toBe(
-        said('kevan-lannister', 'tywin-lannister', ep(30)),
-      )
-      expect(said('kevan-lannister', 'tywin-lannister', ch(221))).toBeDefined()
+    // The gaps between a death and an owner's next snapshot (#1795, round
+    // 2): wherever a King's Landing page still names the dead, its card
+    // tells the death.
+    const deathWords = {
+      en: /\b(?:died|dies|dead|killed|kills|strangled|strangles)\b/u,
+      it: /\b(?:mort[ao]|muore|moriva|uccis[ao]|uccide|strangol)/u,
+    }
+
+    it.each([
+      // owner, the medium, a bookmark past the death, the dead person
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 33,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 34,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 205,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 215,
+        person: 'joffrey-baratheon',
+      },
+      { owner: 'varys', unit: 'episode', at: 33, person: 'joffrey-baratheon' },
+      { owner: 'varys', unit: 'episode', at: 36, person: 'joffrey-baratheon' },
+      { owner: 'varys', unit: 'episode', at: 39, person: 'joffrey-baratheon' },
+      {
+        owner: 'tywin-lannister',
+        unit: 'episode',
+        at: 32,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'tywin-lannister',
+        unit: 'chapter',
+        at: 215,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 34,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 205,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 215,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 206,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'dontos-hollard',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 34,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'garlan-tyrell',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 34,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 36,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'ilyn-payne',
+        unit: 'episode',
+        at: 36,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'ilyn-payne',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'boros-blount',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'mandon-moore',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'hallyne',
+        unit: 'chapter',
+        at: 210,
+        person: 'joffrey-baratheon',
+      },
+      { owner: 'daisy', unit: 'episode', at: 36, person: 'joffrey-baratheon' },
+      {
+        owner: 'tywin-lannister',
+        unit: 'episode',
+        at: 39,
+        person: 'oberyn-martell',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'episode',
+        at: 39,
+        person: 'oberyn-martell',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'chapter',
+        at: 215,
+        person: 'oberyn-martell',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'episode',
+        at: 40,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'tyrion-lannister',
+        unit: 'chapter',
+        at: 225,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 40,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 225,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 40,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 225,
+        person: 'tywin-lannister',
+      },
+      { owner: 'varys', unit: 'episode', at: 40, person: 'tywin-lannister' },
+      { owner: 'varys', unit: 'chapter', at: 225, person: 'tywin-lannister' },
+      { owner: 'pycelle', unit: 'episode', at: 40, person: 'tywin-lannister' },
+      { owner: 'pycelle', unit: 'chapter', at: 225, person: 'tywin-lannister' },
+      { owner: 'shae', unit: 'episode', at: 40, person: 'tywin-lannister' },
+      { owner: 'shae', unit: 'chapter', at: 225, person: 'tywin-lannister' },
+      { owner: 'tyrion-lannister', unit: 'episode', at: 40, person: 'shae' },
+      { owner: 'tyrion-lannister', unit: 'chapter', at: 225, person: 'shae' },
+      { owner: 'tywin-lannister', unit: 'episode', at: 40, person: 'shae' },
+      { owner: 'tywin-lannister', unit: 'chapter', at: 225, person: 'shae' },
+      { owner: 'varys', unit: 'episode', at: 40, person: 'shae' },
+      { owner: 'varys', unit: 'chapter', at: 225, person: 'shae' },
+    ] as const)(
+      'tells $person’s death on $owner’s $unit $at card',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, unit === 'episode' ? ep(at) : ch(at))
+
+        expect(card).toBeDefined()
+        expect(card).toMatch(deathWords[locale])
+      },
+    )
+
+    it.each([
+      // owner, the medium, a bookmark past Tyrion's arrest at 32 / 204
+      { owner: 'daisy', unit: 'episode', at: 36 },
+      { owner: 'kevan-lannister', unit: 'episode', at: 36 },
+      { owner: 'kevan-lannister', unit: 'chapter', at: 205 },
+      { owner: 'lollys-stokeworth', unit: 'chapter', at: 205 },
+      { owner: 'lollys-stokeworth', unit: 'chapter', at: 215 },
+      { owner: 'osmund-kettleblack', unit: 'chapter', at: 210 },
+    ] as const)(
+      'no longer calls Tyrion the Hand on $owner’s $unit $at card',
+      ({ owner, unit, at }) => {
+        const bookmark = unit === 'episode' ? ep(at) : ch(at)
+        const card = wordsOf([owner, 'tyrion-lannister'], bookmark, locale)
+
+        expect(card).toBeDefined()
+        expect(card?.summary).toMatch(
+          locale === 'en' ? /accused|arrested/u : /accusato|arrestato/u,
+        )
+      },
+    )
+
+    it('tells Tywin’s death on Kevan’s one card in both media at 40 and 221', () => {
+      const card = said('kevan-lannister', 'tywin-lannister', ep(40))
+
+      expect(card).toBeDefined()
+      expect(card).not.toBe(said('kevan-lannister', 'tywin-lannister', ep(39)))
+      expect(said('kevan-lannister', 'tywin-lannister', ch(221))).toBe(card)
     })
 
     it.each([
@@ -5051,7 +5319,7 @@ describe.each(LOCALES)(
       {
         owner: 'kevan-lannister',
         unit: 'chapter',
-        at: 221,
+        at: 210,
         person: 'tywin-lannister',
       },
       { owner: 'daisy', unit: 'episode', at: 32, person: 'joffrey-baratheon' },
@@ -5340,7 +5608,7 @@ describe.each(LOCALES)(
       {
         owner: 'loras-tyrell',
         unit: 'chapter',
-        at: 216,
+        at: 204,
         person: 'margaery-tyrell',
       },
       {

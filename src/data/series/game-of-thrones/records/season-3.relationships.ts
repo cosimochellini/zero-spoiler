@@ -2542,6 +2542,24 @@ const kingsLanding4 = {
       it: 'Il re che Margaery ha sposato. Ha cominciato a soffocare al banchetto di nozze, e Olenna ha chiamato aiuto mentre moriva.',
     },
   },
+
+  // Round 2 (#1795)
+  oleMaceHighgarden: {
+    character: 'mace-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the lord of Highgarden, who wanted his daughter on the throne.',
+      it: 'Suo figlio, il signore di Alto Giardino, che voleva la figlia sul trono.',
+    },
+  },
+  oleSansaGone: {
+    character: 'sansa-stark',
+    type: { en: 'Guest', it: 'Ospite' },
+    summary: {
+      en: 'The Stark girl she had to supper, now Tyrion’s wife. She vanished on the night of the wedding feast.',
+      it: 'La ragazza Stark che ha avuto a cena, ora moglie di Tyrion. È sparita la notte del banchetto di nozze.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -3089,9 +3107,9 @@ export const season3Relationships = {
       chapter: 204,
       source: 'chapter',
       value: [
-        kingsLanding.oleSansaBooks,
+        kingsLanding4.oleSansaGone,
         kingsLanding4.oleMargaeryWidow,
-        kingsLanding.oleMace,
+        kingsLanding4.oleMaceHighgarden,
         kingsLanding4.oleJoffreyDead,
         kingsLanding.oleLorasBooks,
       ],

@@ -5817,8 +5817,8 @@ const kingsLanding4 = {
     character: 'tommen-baratheon',
     type: { en: 'Intended husband', it: 'Futuro marito' },
     summary: {
-      en: 'The new king, Joffrey’s brother, whom Lord Tywin means her to marry.',
-      it: 'Il nuovo re, fratello di Joffrey, che lord Tywin vuole farle sposare.',
+      en: 'The new king, Joffrey’s brother, chosen by Lord Tywin as her next husband.',
+      it: 'Il nuovo re, fratello di Joffrey, scelto da lord Tywin come suo prossimo marito.',
     },
   },
 
@@ -5827,8 +5827,8 @@ const kingsLanding4 = {
     character: 'tyrion-lannister',
     type: { en: 'Accused', it: 'Accusato' },
     summary: {
-      en: 'The dwarf accused of the king’s murder. Mace sits in judgment of him beside Tywin and Prince Oberyn.',
-      it: 'Il nano accusato dell’omicidio del re. Mace lo giudica insieme a Tywin e al principe Oberyn.',
+      en: 'The dwarf accused of the king’s murder, whom Mace is one of three lords to judge.',
+      it: 'Il nano accusato dell’omicidio del re, che Mace è uno dei tre lord a giudicare.',
     },
   },
   macMargaeryWidow: {
@@ -5887,10 +5887,60 @@ const kingsLanding4 = {
   },
   daiJoffreyDead: {
     character: 'joffrey-baratheon',
-    type: { en: 'King she was sent to', it: 'Re da cui è stata mandata' },
+    type: { en: 'King she was sent to', it: 'Re a cui è stata mandata' },
     summary: {
       en: 'The king she and Ros were hired out to as a gift. He made Ros beat her, and he died at his wedding feast.',
-      it: 'Il re da cui lei e Ros sono state mandate in dono. Ha costretto Ros a picchiarla, ed è morto al suo banchetto di nozze.',
+      it: 'Il re a cui lei e Ros sono state mandate in dono. Ha costretto Ros a picchiarla, ed è morto al suo banchetto di nozze.',
+    },
+  },
+
+  // Round 2 (#1795)
+  macJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king his daughter married. He died at the wedding feast.',
+      it: 'Il re che ha sposato sua figlia. È morto al banchetto di nozze.',
+    },
+  },
+  macTyrionCondemned: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The dwarf he judged for the king’s murder, condemned once his champion fell.',
+      it: 'Il nano che ha giudicato per l’omicidio del re, condannato dopo la caduta del suo campione.',
+    },
+  },
+  marSansaGone: {
+    character: 'sansa-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The Stark girl she befriended, now Tyrion’s wife. She vanished on the night of the wedding feast.',
+      it: 'La ragazza Stark di cui è diventata amica, ora moglie di Tyrion. È sparita la notte del banchetto di nozze.',
+    },
+  },
+  daiTyrionAccused: {
+    character: 'tyrion-lannister',
+    type: { en: 'Her payer', it: 'Chi la pagava' },
+    summary: {
+      en: 'The former Hand, who hired her and Ros out to the king. He is accused of the king’s murder.',
+      it: 'L’ex Primo Cavaliere, che ha mandato lei e Ros dal re. È accusato dell’omicidio del re.',
+    },
+  },
+  osmTyrionAccused: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'The former Hand, who set the Kingsguard to guard the king on the walls. He is accused of the king’s murder.',
+      it: 'L’ex Primo Cavaliere, che ha messo la Guardia reale a proteggere il re sulle mura. È accusato dell’omicidio del re.',
+    },
+  },
+  lolTyrionAccused: {
+    character: 'tyrion-lannister',
+    type: { en: 'Match her mother wanted', it: 'Marito voluto dalla madre' },
+    summary: {
+      en: 'The dwarf her mother once wanted for her, now accused of the king’s murder.',
+      it: 'Il nano che sua madre un tempo voleva per lei, ora accusato dell’omicidio del re.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -5942,7 +5992,7 @@ export const season2Relationships = {
       value: [
         kingsLanding4.daiJoffreyDead,
         kingsLanding3.daiRosDead,
-        kingsLanding.daiTyrionSent,
+        kingsLanding4.daiTyrionAccused,
       ],
     },
   ],
@@ -6002,16 +6052,19 @@ export const season2Relationships = {
       source: 'chapter',
       value: [kingsLanding.lolShae, kingsLanding.lolTyrion],
     },
+    // Stage 4 (#1763, round 2): Tyrion's arrest, Tyrion VIII (204).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [kingsLanding.lolShae, kingsLanding4.lolTyrionAccused],
+    },
     // Stage 4 (#1763): Tyrion IX (210), where Bronn is to marry her.
     {
       episode: 37,
       chapter: 210,
       source: 'chapter',
-      value: [
-        kingsLanding4.lolBronn,
-        kingsLanding.lolShae,
-        kingsLanding.lolTyrion,
-      ],
+      value: [kingsLanding4.lolBronn, kingsLanding4.lolTyrionAccused],
     },
   ],
   // Books only: Tyrion XI (chapter 123), then Tyrion XIII (133), where
@@ -6045,7 +6098,7 @@ export const season2Relationships = {
       chapter: 204,
       source: 'chapter',
       value: [
-        kingsLanding.osmTyrionOrder,
+        kingsLanding4.osmTyrionAccused,
         kingsLanding4.osmJoffreyDead,
         kingsLanding.osmCersei,
       ],
@@ -8572,7 +8625,7 @@ export const season2Relationships = {
         kingsLanding3.marOlenna,
         kingsLanding3.marLorasCourt,
         kingsLanding3.marCerseiThreat,
-        kingsLanding3.marSansaConsoles,
+        kingsLanding4.marSansaGone,
       ],
     },
     {
@@ -8595,7 +8648,7 @@ export const season2Relationships = {
         kingsLanding4.marJoffreyWidow,
         kingsLanding3.marOlennaBook,
         kingsLanding3.marLorasBook,
-        kingsLanding3.marSansaBook,
+        kingsLanding4.marSansaGone,
         stormlands.marRenlyDeadBook,
       ],
     },
@@ -8608,7 +8661,7 @@ export const season2Relationships = {
         kingsLanding4.marJoffreyWidow,
         kingsLanding3.marOlennaBook,
         kingsLanding3.marLorasBook,
-        kingsLanding3.marSansaBook,
+        kingsLanding4.marSansaGone,
       ],
     },
   ],
@@ -8621,6 +8674,17 @@ export const season2Relationships = {
       source: 'chapter',
       value: [stormlands.macJoffrey, stormlands.macLoras],
     },
+    // Stage 4 (#1763, round 2): Tyrion VIII (204), the king's death.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding4.macJoffreyDead,
+        kingsLanding4.macMargaeryWidow,
+        stormlands.macLoras,
+      ],
+    },
     // Stage 4 (#1763): Tyrion's judges, "The Laws of Gods and Men" (36)
     // and Tyrion IX (210). Both media tell these cards.
     {
@@ -8628,6 +8692,17 @@ export const season2Relationships = {
       chapter: 210,
       value: [
         kingsLanding4.macTyrionJudge,
+        kingsLanding4.macMargaeryWidow,
+        kingsLanding4.macLorasSon,
+      ],
+    },
+    // The verdict: "The Mountain and the Viper" (38) and Tyrion X (214).
+    // Both media.
+    {
+      episode: 38,
+      chapter: 214,
+      value: [
+        kingsLanding4.macTyrionCondemned,
         kingsLanding4.macMargaeryWidow,
         kingsLanding4.macLorasSon,
       ],
