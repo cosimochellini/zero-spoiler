@@ -81,6 +81,30 @@ export const season4: ThronesSaga = {
         },
       ],
     },
+    // #1754: Essos and Meereen, Daenerys at Meereen.
+    // Books only: his log is Daenerys V's (chapter 201), where he rides out
+    // of Meereen to challenge Daenerys to send a champion, insults her host,
+    // and Strong Belwas kills him and cuts off his head (A Wiki of Ice and
+    // Fire, Chapter 57 and Oznak zo Pahl). He dies in the chapter that names
+    // him, so the record opens dead, as Kraznys mo Nakloz's does.
+    'oznak-zo-pahl': {
+      role: { it: 'Campione di Meereen', en: 'Champion of Meereen' },
+      log: {
+        it: 'È un nobile di Meereen. Quando Daenerys assedia la città, esce a cavallo e la sfida a mandargli contro un campione, poi insulta a lungo lei e il suo esercito. Belwas il Forte lo affronta, lo uccide e gli taglia la testa.',
+        en: 'He is a noble of Meereen. When Daenerys lays siege to the city, he rides out and challenges her to send a champion against him, then insults her and her army at length. Strong Belwas fights him, kills him and cuts off his head.',
+      },
+      status: [
+        { episode: 33, chapter: 201, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 33,
+          chapter: 201,
+          source: 'chapter',
+          value: { it: 'Grandi Padroni', en: 'Great Masters' },
+        },
+      ],
+    },
   },
   entries: [
     // #1747: King's Landing.
@@ -120,6 +144,27 @@ export const season4: ThronesSaga = {
         en: 'An old man in Petyr Baelish’s service, the father of the three Kettleblack brothers.',
       },
       visual: { art: 'oswell-kettleblack', tint: 'ocher' },
+    },
+    // #1754: Essos and Meereen.
+    // Books: Daenerys V (site chapter 201), Brown Ben Plumm tells Daenerys
+    // of a man named Scarb, "this Oznak cut his liver out" (A Wiki of Ice
+    // and Fire, Oznak zo Pahl, quotes, cited to Chapter 57). The show's
+    // champion in "Breaker of Chains" (episode 33) has no name said: the
+    // Game of Thrones Wiki names him in narration and the credits only, and
+    // its one quote is Missandei translating his insults (an owner check).
+    // Episode 33, where Daario kills the show's champion, only orders him.
+    {
+      id: 'oznak-zo-pahl',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 33,
+      revealedAtChapter: 201,
+      name: { it: 'Oznak zo Pahl', en: 'Oznak zo Pahl' },
+      summary: {
+        it: 'Un nobile di Meereen, che esce come campione della città quando Daenerys l’assedia.',
+        en: 'A noble of Meereen, who rides out as the city’s champion when Daenerys lays siege to it.',
+      },
+      visual: { art: 'oznak-zo-pahl', tint: 'pink' },
     },
   ],
 }
