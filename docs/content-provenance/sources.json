@@ -40961,6 +40961,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=18684",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=18684",
       "contentSha256": "0c374f8d646f8bfb7095375a2b74c061a3637a56207472568932b2d9159e4a25"
+    },
+    "iaf-en-House_Merryweather-25052.json": {
+      "locale": "en",
+      "title": "House Merryweather",
+      "revision": 25052,
+      "revisionDate": "2021-09-07T14:38:01Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Merryweather",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25052",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25052",
+      "contentSha256": "ab02a07cd597145aa3591523d29474f7ad8d03ffe07f479afd56f6fe5934e629"
     }
   }
 }

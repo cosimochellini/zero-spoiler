@@ -1673,7 +1673,15 @@ const STAGES: {
     source: 'episode',
     stage: 1,
   },
-  { id: 'tommen-baratheon', episode: 60, chapter: 344, source: 'episode' },
+  // Tommen's crown, stage 4 (#1755).
+  { id: 'tommen-baratheon', episode: 35, chapter: 216 },
+  {
+    id: 'tommen-baratheon',
+    episode: 60,
+    chapter: 344,
+    source: 'episode',
+    stage: 1,
+  },
   // Renly's crown, stage 2 (#1471).
   { id: 'renly-baratheon', episode: 13, chapter: 96 },
   { id: 'renly-baratheon', episode: 15, chapter: 107, stage: 1 },
