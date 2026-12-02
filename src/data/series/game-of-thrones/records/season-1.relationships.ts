@@ -23060,6 +23060,1444 @@ const arya4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 4 (#1768), the Wall and beyond. The show: "Two Swords" (31) to "The
+ * Children" (40). The books: Jon VII (199), Bran IV (200), Jon VIII (208),
+ * Jon IX (213), Jon X (217), Samwell IV (219), Jon XI (220), Samwell V (222)
+ * and Jon XII (223). The battle differs between the media: in the show
+ * Ygritte, Pyp and Grenn die at Castle Black in "The Watchers on the Wall"
+ * (39), and Jon kills the mutineers' leader Karl at Craster's Keep in "First
+ * of His Name" (35); in the books Ygritte, Styr and Rast die in the Thenns'
+ * attack (199), Donal Noye in the tunnel with the giant (208), and Jon is
+ * chosen Lord Commander (223), which the show tells only in season 5. The
+ * show has no Coldhands; the books have no Karl Tanner and no siege of
+ * Craster's Keep.
+ */
+const wall4 = {
+  // Jon Snow, the show
+  jnAlliser31: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    summary: {
+      en: 'The acting Lord Commander. At Jon’s hearing Alliser doubts every word Jon says about Qhorin and the wildlings, and still distrusts him after it.',
+      it: 'Il Lord Comandante facente funzione. All’udienza Alliser dubita di ogni parola di Jon su Qhorin e sui bruti, e anche dopo continua a diffidare di Jon.',
+    },
+  },
+  jnJanos31: {
+    character: 'janos-slynt',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The former commander of the City Watch, now a brother at Castle Black. At the hearing Janos calls Jon a traitor’s bastard and wants him executed for lying with a wildling.',
+      it: 'L’ex comandante della Guardia cittadina, ora confratello a Castello Nero. All’udienza Janos chiama Jon il bastardo di un traditore e vuole farlo giustiziare perché è stato con una bruta.',
+    },
+  },
+  jnAemon31: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester of Castle Black, who sits on the panel at Jon’s hearing. Aemon believes Jon’s warning about Mance’s army, and Jon keeps his head.',
+      it: 'Il maestro di Castello Nero, membro della commissione all’udienza di Jon. Aemon crede all’avvertimento di Jon sull’esercito di Mance, e Jon ha salva la vita.',
+    },
+  },
+  jnSam31: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, to whom Jon confides that he always envied Robb, now dead, but could never hate Robb.',
+      it: 'L’amico a cui Jon confessa di aver sempre invidiato Robb, ora morto, senza mai riuscire a odiarlo.',
+    },
+  },
+  jnAlliser34: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    summary: {
+      en: 'The acting Lord Commander, who reminds Jon of his place as a steward. On Janos’s advice Alliser lets Jon lead volunteers against the mutineers at Craster’s Keep, hoping Jon will not come back.',
+      it: 'Il Lord Comandante facente funzione, che ricorda a Jon di essere un attendente. Su consiglio di Janos, Alliser lascia che Jon guidi dei volontari contro gli ammutinati alla Fortezza di Craster, sperando che Jon non torni.',
+    },
+  },
+  jnJanos34: {
+    character: 'janos-slynt',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The brother who warns Alliser that Jon could be chosen Lord Commander, and talks Alliser into sending Jon to Craster’s Keep.',
+      it: 'Il confratello che avverte Alliser che Jon potrebbe essere scelto come Lord Comandante, e convince Alliser a mandare Jon alla Fortezza di Craster.',
+    },
+  },
+  jnBran34: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'The brother Jon thought dead. Since Sam told Jon that Bran is alive and beyond the Wall, Jon has wanted to find his brother, and hopes Bran has taken shelter at Craster’s Keep.',
+      it: 'Il fratello che Jon credeva morto. Da quando Sam ha detto a Jon che Bran è vivo e oltre la Barriera, Jon vuole ritrovarlo, e spera che Bran si sia rifugiato alla Fortezza di Craster.',
+    },
+  },
+  jnSam34: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who told him that Bran is alive and has gone beyond the Wall. Sam frets about Gilly, whom he has left in Mole’s Town.',
+      it: 'L’amico che ha detto a Jon che Bran è vivo ed è andato oltre la Barriera. Sam è in ansia per Gilly, che ha lasciato alla Città della Talpa.',
+    },
+  },
+  jnGrenn34: {
+    character: 'grenn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, back from Craster’s Keep with Edd. Grenn volunteers for Jon’s party against the mutineers.',
+      it: 'L’amico tornato dalla Fortezza di Craster con Edd. Grenn si offre volontario per la spedizione di Jon contro gli ammutinati.',
+    },
+  },
+  jnKarl35: {
+    character: 'karl-tanner',
+    type: { en: 'Mutineer he kills', it: 'Ammutinato che uccide' },
+    summary: {
+      en: 'The leader of the mutineers at Craster’s Keep. Karl gets the better of Jon in the fight, until one of Craster’s wives stabs Karl from behind and Jon kills him with Longclaw.',
+      it: 'Il capo degli ammutinati alla Fortezza di Craster. Nello scontro Karl ha la meglio su Jon, finché una delle mogli di Craster pugnala Karl alle spalle e Jon lo uccide con Lungo Artiglio.',
+    },
+  },
+  jnRast35: {
+    character: 'rast',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'One of the mutineers. Rast flees the fight at Craster’s Keep, and Ghost kills him in the woods.',
+      it: 'Uno degli ammutinati. Rast fugge dallo scontro alla Fortezza di Craster, e Spettro lo uccide nel bosco.',
+    },
+  },
+  jnGhost35: {
+    character: 'ghost-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, caged by the mutineers at Craster’s Keep. Freed, Ghost kills Rast and finds Jon again.',
+      it: 'Il suo meta-lupo, chiuso in gabbia dagli ammutinati alla Fortezza di Craster. Liberato, Spettro uccide Rast e ritrova Jon.',
+    },
+  },
+  jnBran35: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, held by the mutineers in a hut at Craster’s Keep the night Jon’s party attacks. Bran sees Jon but leaves without him, and Jon does not learn that Bran was there.',
+      it: 'Il fratello, tenuto prigioniero dagli ammutinati in una capanna della Fortezza di Craster la notte dell’attacco di Jon. Bran vede Jon ma se ne va senza di lui, e Jon non scopre che Bran era lì.',
+    },
+  },
+  jnYgritte39: {
+    character: 'ygritte',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, who fights for the wildlings at Castle Black. She has Jon at the end of her arrow and does not shoot. A boy of the castle shoots her, and she dies in Jon’s arms.',
+      it: 'La sua amante, che combatte con i bruti a Castello Nero. Ha Jon sotto tiro e non scocca. Un ragazzo del castello la colpisce con una freccia, e Ygritte muore tra le braccia di Jon.',
+    },
+  },
+  jnTormund39: {
+    character: 'tormund',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The wildling leader who attacks Castle Black from the south. Jon brings him down with crossbow bolts, and the Watch takes him prisoner.',
+      it: 'Il capo dei bruti che attacca Castello Nero da sud. Jon lo abbatte con le frecce di balestra, e i Guardiani della notte lo fanno prigioniero.',
+    },
+  },
+  jnGrenn39: {
+    character: 'grenn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, whom Jon sends with a few men to hold the inner gate against a giant. Grenn and his men die there, and the gate holds.',
+      it: 'L’amico che Jon manda con pochi uomini a tenere il cancello interno contro un gigante. Grenn e i suoi uomini muoiono lì, e il cancello regge.',
+    },
+  },
+  jnPyp39: {
+    character: 'pypar',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, killed by Ygritte’s arrow in the battle at Castle Black.',
+      it: 'L’amico ucciso da una freccia di Ygritte nella battaglia di Castello Nero.',
+    },
+  },
+  jnSam39: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who fights at Castle Black. Before Jon goes north to kill Mance, he leaves Longclaw with Sam.',
+      it: 'L’amico che combatte a Castello Nero. Prima di andare a nord per uccidere Mance, Jon lascia Lungo Artiglio a Sam.',
+    },
+  },
+  jnMance40: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The wildling king, to whom Jon goes to parley, meaning to kill him. They drink to Ygritte and to the giant who died at the gate. Before Jon can act, Stannis’s riders break the camp and Mance surrenders.',
+      it: 'Il re dei bruti, da cui Jon va a trattare con l’intenzione di ucciderlo. Brindano a Ygritte e al gigante morto al cancello. Prima che Jon possa agire, i cavalieri di Stannis travolgono l’accampamento e Mance si arrende.',
+    },
+  },
+  jnStannis40: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king whose riders break Mance’s host. Jon tells Stannis he is Eddard Stark’s son, and urges the king to take Mance prisoner and to burn the dead.',
+      it: 'Il re i cui cavalieri travolgono l’esercito di Mance. Jon si presenta a Stannis come figlio di Eddard Stark, e consiglia al re di prendere Mance prigioniero e di bruciare i morti.',
+    },
+  },
+  jnYgritte40: {
+    character: 'ygritte',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, killed in the battle at Castle Black. At Tormund’s asking, Jon carries her body north of the Wall and burns it beside a heart tree.',
+      it: 'La sua amante, uccisa nella battaglia di Castello Nero. Su richiesta di Tormund, Jon porta il corpo di Ygritte a nord della Barriera e lo brucia accanto a un albero del cuore.',
+    },
+  },
+  jnTormund40: {
+    character: 'tormund',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The wildling held at Castle Black, whose wounds Aemon has dressed. Tormund tells Jon that Ygritte loved Jon, and asks that she be burned in the true north.',
+      it: 'Il bruto prigioniero a Castello Nero, curato da Aemon. Secondo Tormund, Ygritte amava Jon, e Tormund chiede che lei sia bruciata nel vero nord.',
+    },
+  },
+  jnMelisandre40: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess who comes north with Stannis. At the funeral pyre for the Watch’s dead she stares at Jon across the flames.',
+      it: 'La sacerdotessa rossa venuta a nord con Stannis. Al rogo dei caduti dei Guardiani della notte fissa Jon attraverso le fiamme.',
+    },
+  },
+  // Jon Snow, the books
+  jnNoye199: {
+    character: 'donal-noye',
+    type: { en: 'Armorer', it: 'Armaiolo' },
+    summary: {
+      en: 'The armorer, left in charge of Castle Black. With Jon he readies the castle against the Thenns, and when they storm the stair Noye fires the kegs set along it and brings it down on them.',
+      it: 'L’armaiolo, rimasto a capo di Castello Nero. Con Jon prepara il castello contro i Thenn, e quando i Thenn assaltano la scala Noye dà fuoco ai barili sistemati lungo i gradini e la fa crollare su di loro.',
+    },
+  },
+  jnYgritte199: {
+    character: 'ygritte',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, among the Thenns who attack Castle Black. Jon has her in his sights and cannot shoot. After the fight he finds her with someone else’s crossbow bolt in her chest, and she dies in his arms.',
+      it: 'La sua amante, tra i Thenn che attaccano Castello Nero. Jon la tiene sotto tiro e non riesce a scoccare. Dopo lo scontro la trova colpita al petto dal dardo di balestra di qualcun altro, e Ygritte muore tra le braccia di Jon.',
+    },
+  },
+  jnStyr199: {
+    character: 'styr',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Magnar of Thenn, who leads the attack on Castle Black from the south. Styr and his men die when the stair and a slab of the Wall fall on them.',
+      it: 'Il Magnar di Thenn, che guida l’attacco a Castello Nero da sud. Styr e i suoi uomini muoiono quando la scala e un pezzo della Barriera crollano su di loro.',
+    },
+  },
+  jnNoye208: {
+    character: 'donal-noye',
+    type: { en: 'Armorer', it: 'Armaiolo' },
+    summary: {
+      en: 'The armorer, who leaves Jon in command atop the Wall and goes down to hold the gate. Jon finds him dead in the tunnel beside the giant he fought.',
+      it: 'L’armaiolo, che lascia Jon al comando in cima alla Barriera e scende a difendere il cancello. Jon lo trova morto nel tunnel accanto al gigante contro cui si è battuto.',
+    },
+  },
+  jnMag208: {
+    character: 'mag-the-mighty',
+    type: { en: 'Giant', it: 'Gigante' },
+    summary: {
+      en: 'The giant at the head of Mance’s giants. He forced his way into the tunnel beneath the Wall, and Jon finds him dead beside Donal Noye.',
+      it: 'Il gigante a capo dei giganti dell’esercito di Mance. Si è aperto la strada nel tunnel sotto la Barriera, e Jon lo trova morto accanto a Donal Noye.',
+    },
+  },
+  jnAemon208: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester of Castle Black. When Jon brings him word of Noye’s death, Aemon tells Jon that the Watch is his to lead now.',
+      it: 'Il maestro di Castello Nero. Quando Jon porta ad Aemon la notizia della morte di Noye, Aemon dice che ora è Jon a dover guidare i Guardiani della notte.',
+    },
+  },
+  jnMance208: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The wildling king, whose host attacks the Wall from the north. From the top Jon’s men drive back attack after attack.',
+      it: 'Il re dei bruti, il cui esercito attacca la Barriera da nord. Dall’alto gli uomini di Jon respingono un assalto dopo l’altro.',
+    },
+  },
+  jnJanos213: {
+    character: 'janos-slynt',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The former commander of the City Watch, come to Castle Black with Alliser. Janos calls Jon a turncloak and an oathbreaker, and has him thrown into an ice cell.',
+      it: 'L’ex comandante della Guardia cittadina, arrivato a Castello Nero con Alliser. Janos chiama Jon voltagabbana e spergiuro, e lo fa gettare in una cella di ghiaccio.',
+    },
+  },
+  jnAlliser213: {
+    character: 'alliser-thorne',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The knight back at Castle Black with his new friend Janos. Alliser accuses Jon of being a turncloak.',
+      it: 'Il cavaliere tornato a Castello Nero con il suo nuovo amico Janos. Alliser accusa Jon di essere un voltagabbana.',
+    },
+  },
+  jnLord213: {
+    character: 'lord-of-bones',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'The wildling raider, now a captive of the Watch. Janos and Alliser bring him out to say that Jon killed Qhorin Halfhand.',
+      it: 'Il predone dei bruti, ora prigioniero dei Guardiani della notte. Janos e Alliser lo fanno parlare perché dica che Jon ha ucciso Qhorin il Monco.',
+    },
+  },
+  jnAemon213: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester of Castle Black, who speaks for Jon. Janos will not relent.',
+      it: 'Il maestro di Castello Nero, che prende le difese di Jon. Janos non vuole sentire ragioni.',
+    },
+  },
+  jnJanos217: {
+    character: 'janos-slynt',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The brother who holds Jon in the ice cell. Janos sends Jon to parley with Mance, with orders to kill the wildling king: Jon’s last chance to prove he is no traitor.',
+      it: 'Il confratello che tiene Jon nella cella di ghiaccio. Janos manda Jon a trattare con Mance, con l’ordine di uccidere il re dei bruti: è l’ultima occasione di Jon per dimostrare di non essere un traditore.',
+    },
+  },
+  jnMance217: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The wildling king, who shows Jon the Horn of Winter and offers it in exchange for passage south of the Wall. During the parley Stannis’s knights fall on the camp and Mance is taken.',
+      it: 'Il re dei bruti, che mostra a Jon il Corno dell’Inverno e lo offre in cambio del passaggio a sud della Barriera. Durante il colloquio i cavalieri di Stannis piombano sull’accampamento e Mance viene catturato.',
+    },
+  },
+  jnTormund217: {
+    character: 'tormund',
+    type: { en: 'Wildling chief', it: 'Capo dei bruti' },
+    summary: {
+      en: 'The wildling chief who greets Jon almost as a friend when Jon comes to parley, and takes him to Mance.',
+      it: 'Il capo dei bruti che accoglie Jon quasi come un amico quando Jon arriva per trattare, e lo porta da Mance.',
+    },
+  },
+  jnStannis217: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king whose knights fall on Mance’s host from the east during the parley. Jon hears them shout the name of Stannis.',
+      it: 'Il re i cui cavalieri piombano da est sull’esercito di Mance durante il colloquio. Jon li sente gridare il nome di Stannis.',
+    },
+  },
+  jnVal217: {
+    character: 'val',
+    type: { en: 'Dalla’s sister', it: 'Sorella di Dalla' },
+    summary: {
+      en: 'Dalla’s sister. As Stannis’s knights attack, Jon finds her in Mance’s tent helping Dalla give birth.',
+      it: 'La sorella di Dalla. Mentre i cavalieri di Stannis attaccano, Jon la trova nella tenda di Mance ad aiutare Dalla a partorire.',
+    },
+  },
+  jnStannis220: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, now at Castle Black, who does not believe Jon a traitor. Stannis offers Jon the Stark name and Winterfell, if Jon accepts the Lord of Light and weds Val. Jon asks for time.',
+      it: 'Il re, ora a Castello Nero, che non crede Jon un traditore. Stannis offre a Jon il nome degli Stark e Grande Inverno, se Jon accetterà il Signore della Luce e sposerà Val. Jon chiede tempo.',
+    },
+  },
+  jnMelisandre220: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess who comes for Jon in the yard and takes him to Stannis.',
+      it: 'La sacerdotessa rossa che va a prendere Jon nel cortile e lo porta da Stannis.',
+    },
+  },
+  jnVal220: {
+    character: 'val',
+    type: { en: 'Bride Stannis offers', it: 'Sposa offerta da Stannis' },
+    summary: {
+      en: 'Dalla’s sister, held at Castle Black. Stannis means to wed her to Jon to make peace with the wildlings.',
+      it: 'La sorella di Dalla, tenuta a Castello Nero. Stannis vuole dare Val in sposa a Jon per fare pace con i bruti.',
+    },
+  },
+  jnJanos220: {
+    character: 'janos-slynt',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The brother who still calls Jon a traitor, because Jon did not kill Mance as he was sent to.',
+      it: 'Il confratello che chiama ancora Jon traditore, perché Jon non ha ucciso Mance come gli era stato ordinato.',
+    },
+  },
+  jnSam220: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, back at Castle Black. Sam asks Jon whether a lie can be honourable if it is told for a good purpose.',
+      it: 'L’amico tornato a Castello Nero. Sam chiede a Jon se una bugia può essere onorevole, se detta a fin di bene.',
+    },
+  },
+  jnSam223: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who talked the two leading candidates into backing Jon. At the choosing Jon is named Lord Commander of the Night’s Watch.',
+      it: 'L’amico che ha convinto i due candidati più votati a sostenere Jon. Alla scelta Jon viene eletto Lord Comandante dei Guardiani della notte.',
+    },
+  },
+  jnJanos223: {
+    character: 'janos-slynt',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The candidate Alliser and Bowen Marsh push for Lord Commander, with a letter Lord Tywin sent in support of Janos. When Othell withdraws in Jon’s favor, Jon wins the vote.',
+      it: 'Il candidato che Alliser e Bowen Marsh spingono a Lord Comandante, con una lettera che Lord Tywin aveva mandato a sostegno di Janos. Quando Othell si ritira in favore di Jon, è Jon a vincere la votazione.',
+    },
+  },
+  jnOthell223: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Alliser and Bowen want to withdraw and back Janos. At the choosing Othell withdraws in Jon’s favor instead.',
+      it: 'Il Primo Costruttore, che Alliser e Bowen vorrebbero far ritirare in favore di Janos. Alla scelta Othell si ritira invece in favore di Jon.',
+    },
+  },
+  jnGhost223: {
+    character: 'ghost-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, who comes back to Jon beyond the Wall. Looking into Ghost’s red eyes, Jon makes up his mind and goes to the choosing.',
+      it: 'Il suo meta-lupo, che torna da Jon oltre la Barriera. Guardando gli occhi rossi di Spettro, Jon prende la sua decisione e va alla scelta.',
+    },
+  },
+  jnStannis223: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king who offered Jon Winterfell. Jon is chosen Lord Commander instead, and must bring Stannis the news.',
+      it: 'Il re che aveva offerto Grande Inverno a Jon. Jon viene invece scelto come Lord Comandante, e deve darne notizia a Stannis.',
+    },
+  },
+  // Samwell Tarly, the show
+  smGilly33: {
+    character: 'gilly',
+    type: { en: 'Woman in his care', it: 'Donna affidata a lui' },
+    summary: {
+      en: 'The woman he brought to Castle Black with her son. Fearing for her among the brothers, Sam takes her to Mole’s Town and leaves her working at an inn.',
+      it: 'La donna che ha portato a Castello Nero con il figlio. Temendo per lei tra i confratelli, Sam la porta alla Città della Talpa e la lascia a lavorare in una locanda.',
+    },
+  },
+  smGilly38: {
+    character: 'gilly',
+    type: { en: 'Woman in his care', it: 'Donna affidata a lui' },
+    summary: {
+      en: 'The woman he left in Mole’s Town. When the wildlings sack the town, Sam blames himself and fears she is dead.',
+      it: 'La donna che ha lasciato alla Città della Talpa. Quando i bruti saccheggiano la città, Sam si sente in colpa e teme che sia morta.',
+    },
+  },
+  smGilly39: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he had left in Mole’s Town. She survives the raid and reaches Castle Black just before the attack. Sam hides her and her son, promises her he will not die, and they kiss.',
+      it: 'La donna che aveva lasciato alla Città della Talpa. Sopravvive al saccheggio e arriva a Castello Nero poco prima dell’attacco. Sam nasconde lei e il bambino, le promette che non morirà, e si baciano.',
+    },
+  },
+  smPyp39: {
+    character: 'pypar',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'A friend who fights beside him at the gate. Ygritte shoots Pyp through the neck, and Sam stays with him until he dies.',
+      it: 'Un amico che combatte al suo fianco al cancello. Ygritte trafigge Pyp al collo con una freccia, e Sam resta con Pyp finché non muore.',
+    },
+  },
+  smJon39: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who takes command atop the Wall. Before going north to kill Mance, Jon leaves Longclaw with Sam.',
+      it: 'L’amico che prende il comando in cima alla Barriera. Prima di andare a nord per uccidere Mance, Jon lascia Lungo Artiglio a Sam.',
+    },
+  },
+  smGrenn39: {
+    character: 'grenn',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'A friend who dies holding the inner gate against a giant. Sam finds his body with Jon the next morning.',
+      it: 'Un amico che muore tenendo il cancello interno contro un gigante. Il mattino dopo Sam e Jon ne trovano il corpo.',
+    },
+  },
+  smJon40: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who went north to kill Mance and came back after Stannis’s riders broke the wildling host. Jon had left Longclaw with Sam.',
+      it: 'L’amico che è andato a nord per uccidere Mance ed è tornato dopo che i cavalieri di Stannis hanno travolto l’esercito dei bruti. Jon aveva lasciato Lungo Artiglio a Sam.',
+    },
+  },
+  smAemon40: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester he serves. At the funeral for the Watch’s dead, Sam helps Aemon light the pyre.',
+      it: 'Il maestro che serve. Al funerale dei caduti dei Guardiani della notte, Sam aiuta Aemon ad accendere il rogo.',
+    },
+  },
+  // Samwell Tarly, the books
+  smBran200: {
+    character: 'bran-stark',
+    type: { en: 'Jon’s brother', it: 'Fratello di Jon' },
+    summary: {
+      en: 'Jon’s brother, whom Sam meets at the Nightfort. Sam swears to keep Bran’s secret and leads Bran’s party through the Black Gate.',
+      it: 'Il fratello di Jon, che Sam incontra al Forte della Notte. Sam giura di mantenere il segreto di Bran e guida il gruppo di Bran attraverso la Porta Nera.',
+    },
+  },
+  smColdhands200: {
+    character: 'coldhands',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'The rider in black who saved Sam and Gilly from the dead and brought them to the Black Gate, which Coldhands cannot pass himself.',
+      it: 'Il cavaliere vestito di nero che ha salvato Sam e Gilly dai morti e li ha portati alla Porta Nera, che Manifredde non può attraversare.',
+    },
+  },
+  smGilly200: {
+    character: 'gilly',
+    type: { en: 'Woman in his care', it: 'Donna affidata a lui' },
+    summary: {
+      en: 'The woman he is taking south with her son. Coming up the well at the Nightfort, they meet Bran and the Reeds.',
+      it: 'La donna che sta portando a sud con il figlio. Uscendo dal pozzo del Forte della Notte incontrano Bran e i Reed.',
+    },
+  },
+  smJojen200: {
+    character: 'jojen-reed',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The Reed boy with Bran. Jojen tells Sam that Bran is the one Coldhands is looking for.',
+      it: 'Il ragazzo dei Reed che accompagna Bran. Jojen dice a Sam che è Bran la persona che Manifredde cerca.',
+    },
+  },
+  smGilly219: {
+    character: 'gilly',
+    type: { en: 'Woman in his care', it: 'Donna affidata a lui' },
+    summary: {
+      en: 'The woman back at Castle Black with him, nursing her own son and Mance’s. Sam thinks of sending her to Horn Hill with a letter saying he fathered her son.',
+      it: 'La donna tornata con Sam a Castello Nero, che allatta suo figlio e quello di Mance. Sam pensa di mandarla a Collina del Corno con una lettera in cui si dichiara padre del bambino di Gilly.',
+    },
+  },
+  smJon219: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, with whom Sam is glad to be reunited. Janos still calls Jon a traitor for not killing Mance.',
+      it: 'L’amico che Sam è felice di ritrovare. Janos chiama ancora Jon traditore per non aver ucciso Mance.',
+    },
+  },
+  smColdhands219: {
+    character: 'coldhands',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'The rider who saved him. Coldhands made Sam swear to let the world believe Bran dead, and Sam keeps the oath, even with Jon.',
+      it: 'Il cavaliere che lo ha salvato. Manifredde ha fatto giurare a Sam di lasciar credere a tutti che Bran sia morto, e Sam mantiene il giuramento, anche con Jon.',
+    },
+  },
+  smCotter222: {
+    character: 'cotter-pyke',
+    type: { en: 'Candidate', it: 'Candidato' },
+    summary: {
+      en: 'The commander of Eastwatch, one of the two leading candidates for Lord Commander. Playing Cotter against his rival, Sam talks him into backing Jon.',
+      it: 'Il comandante del Forte Orientale, uno dei due candidati più votati a Lord Comandante. Mettendo Cotter contro il suo rivale, Sam lo convince a sostenere Jon.',
+    },
+  },
+  smStannis222: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who questions Sam about dragonglass and asks to be shown the Black Gate, since he means to make the Nightfort his seat.',
+      it: 'Il re a Castello Nero, che interroga Sam sul vetro di drago e chiede di vedere la Porta Nera, perché vuole fare del Forte della Notte la sua sede.',
+    },
+  },
+  smAemon222: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester he serves. Aemon asks Sam to describe the king’s glowing sword, and lets Sam understand that Sam could help bring the choosing to an end.',
+      it: 'Il maestro che serve. Aemon chiede a Sam di descrivere la spada splendente del re, e lascia intendere che Sam potrebbe aiutare a chiudere la scelta.',
+    },
+  },
+  smJon222: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend. Sam sets things up so that both leading candidates will back Jon at the choosing.',
+      it: 'L’amico per cui Sam fa in modo che entrambi i candidati più votati lo sostengano alla scelta.',
+    },
+  },
+  smJon223: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend. With the support Sam won for him, Jon is chosen Lord Commander of the Night’s Watch.',
+      it: 'L’amico che, con l’appoggio procurato da Sam, viene scelto come Lord Comandante dei Guardiani della notte.',
+    },
+  },
+  // Alliser Thorne, the show
+  alJon31: {
+    character: 'jon-snow',
+    type: { en: 'Steward he distrusts', it: 'Attendente di cui diffida' },
+    summary: {
+      en: 'The steward back from the wildlings. At the hearing Alliser, who was Qhorin’s friend, does not believe Jon’s account of Qhorin’s death.',
+      it: 'L’attendente tornato dai bruti. All’udienza Alliser, amico di Qhorin, non crede al racconto di Jon sulla morte di Qhorin.',
+    },
+  },
+  alJanos31: {
+    character: 'janos-slynt',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The former commander of the City Watch, who sits with Alliser at Jon’s hearing and wants Jon executed.',
+      it: 'L’ex comandante della Guardia cittadina, che siede con Alliser all’udienza di Jon e vuole che Jon sia giustiziato.',
+    },
+  },
+  alAemon31: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester, who believes Jon’s warning at the hearing and saves Jon from the block.',
+      it: 'Il maestro, che all’udienza crede all’avvertimento di Jon e salva la vita a Jon.',
+    },
+  },
+  alJon34: {
+    character: 'jon-snow',
+    type: { en: 'Steward he distrusts', it: 'Attendente di cui diffida' },
+    summary: {
+      en: 'The steward who wants to lead men against the mutineers at Craster’s Keep. Alliser reminds Jon he is no ranger, but on Janos’s advice lets Jon go with volunteers, hoping Jon will not come back.',
+      it: 'L’attendente che vuole guidare degli uomini contro gli ammutinati alla Fortezza di Craster. Alliser ricorda a Jon che non è un ranger, ma su consiglio di Janos lascia partire Jon con dei volontari, sperando che non torni.',
+    },
+  },
+  alJanos34: {
+    character: 'janos-slynt',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The brother who warns Alliser that Jon is liked and could be chosen Lord Commander, and proposes sending Jon against the mutineers.',
+      it: 'Il confratello che avverte Alliser che Jon è benvoluto e potrebbe diventare Lord Comandante, e propone di mandare Jon contro gli ammutinati.',
+    },
+  },
+  alJon39: {
+    character: 'jon-snow',
+    type: { en: 'Steward he distrusts', it: 'Attendente di cui diffida' },
+    summary: {
+      en: 'The steward whose advice to seal the tunnel Alliser refused. As the wildlings attack, Alliser admits that Jon was right.',
+      it: 'L’attendente di cui Alliser aveva respinto il consiglio di sbarrare il tunnel. Quando i bruti attaccano, Alliser ammette che Jon aveva ragione.',
+    },
+  },
+  alTormund39: {
+    character: 'tormund',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The wildling leader he duels on the walkways of Castle Black. Tormund wounds him badly, and Alliser is dragged to safety.',
+      it: 'Il capo dei bruti con cui si batte sui camminamenti di Castello Nero. Tormund lo ferisce gravemente, e Alliser viene trascinato in salvo.',
+    },
+  },
+  alJanos39: {
+    character: 'janos-slynt',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The brother Alliser leaves in command atop the Wall when he goes down to fight. Janos breaks down and leaves his post.',
+      it: 'Il confratello che Alliser lascia al comando in cima alla Barriera quando scende a combattere. Janos crolla e abbandona il posto.',
+    },
+  },
+  // Alliser Thorne, the books
+  alJon213: {
+    character: 'jon-snow',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The steward he accuses of being a turncloak. With Janos he has Jon thrown into an ice cell.',
+      it: 'L’attendente che Alliser accusa di essere un voltagabbana. Con Janos fa gettare Jon in una cella di ghiaccio.',
+    },
+  },
+  alJanos213: {
+    character: 'janos-slynt',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His new friend, with whom Alliser comes back to Castle Black and puts Jon on trial.',
+      it: 'Il nuovo amico con cui Alliser torna a Castello Nero e mette Jon sotto accusa.',
+    },
+  },
+  alLord213: {
+    character: 'lord-of-bones',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'The captive wildling Alliser and Janos bring out to say that Jon killed Qhorin Halfhand.',
+      it: 'Il bruto prigioniero che Alliser e Janos fanno parlare perché dica che Jon ha ucciso Qhorin il Monco.',
+    },
+  },
+  alJon223: {
+    character: 'jon-snow',
+    type: { en: 'Steward he opposes', it: 'Attendente che osteggia' },
+    summary: {
+      en: 'The steward whose name is put forward at the choosing. Alliser shouts against it, but Jon wins the vote.',
+      it: 'L’attendente il cui nome viene proposto alla scelta. Alliser protesta, ma Jon vince la votazione.',
+    },
+  },
+  alJanos223: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate he backs', it: 'Candidato che sostiene' },
+    summary: {
+      en: 'The candidate Alliser backs for Lord Commander, with a letter Lord Tywin sent in support of Janos. Janos loses to Jon.',
+      it: 'Il candidato che Alliser sostiene a Lord Comandante, con una lettera che Lord Tywin aveva mandato a sostegno di Janos. Janos perde contro Jon.',
+    },
+  },
+  alOthell223: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Alliser and Bowen Marsh press to withdraw and back Janos. At the choosing Othell backs Jon instead.',
+      it: 'Il Primo Costruttore, che Alliser e Bowen Marsh spingono a ritirarsi in favore di Janos. Alla scelta Othell sostiene invece Jon.',
+    },
+  },
+  // Janos Slynt, the show
+  jaJon31: {
+    character: 'jon-snow',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Eddard Stark’s bastard, back from the wildlings. At the hearing Janos calls Jon a traitor’s bastard and wants him executed for lying with a wildling.',
+      it: 'Il bastardo di Eddard Stark, tornato dai bruti. All’udienza Janos chiama Jon il bastardo di un traditore e vuole farlo giustiziare perché è stato con una bruta.',
+    },
+  },
+  jaAlliser31: {
+    character: 'alliser-thorne',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The acting Lord Commander, beside whom Janos sits at Jon’s hearing.',
+      it: 'Il Lord Comandante facente funzione, al cui fianco Janos siede all’udienza di Jon.',
+    },
+  },
+  jaAemon31: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester, who argues against executing Jon and believes Jon’s warning about Mance.',
+      it: 'Il maestro, che si oppone all’esecuzione di Jon e crede all’avvertimento di Jon su Mance.',
+    },
+  },
+  jaTyrion31: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand who exiled him',
+      it: 'Ex Primo Cavaliere che lo ha esiliato',
+    },
+    summary: {
+      en: 'Tywin’s son, the former Hand, who sent him to the Wall to take the black.',
+      it: 'L’ex Primo Cavaliere in vece del padre, che ha mandato Janos alla Barriera a prendere il nero.',
+    },
+  },
+  jaAlliser34: {
+    character: 'alliser-thorne',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The acting Lord Commander. Janos warns Alliser that Jon is better liked and could be chosen Lord Commander, and talks him into sending Jon against the mutineers at Craster’s Keep.',
+      it: 'Il Lord Comandante facente funzione. Janos avverte Alliser che Jon è più benvoluto e potrebbe essere scelto come Lord Comandante, e lo convince a mandare Jon contro gli ammutinati alla Fortezza di Craster.',
+    },
+  },
+  jaJon34: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The steward Janos would rather see dead than chosen Lord Commander. Janos has Alliser send Jon against the mutineers.',
+      it: 'L’attendente che Janos preferirebbe vedere morto piuttosto che Lord Comandante. Janos fa in modo che Alliser mandi Jon contro gli ammutinati.',
+    },
+  },
+  jaAlliser39: {
+    character: 'alliser-thorne',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The acting Lord Commander, who leaves Janos in command atop the Wall. At the sight of the wildling host Janos breaks down.',
+      it: 'Il Lord Comandante facente funzione, che lascia Janos al comando in cima alla Barriera. Alla vista dell’esercito dei bruti Janos crolla.',
+    },
+  },
+  jaGrenn39: {
+    character: 'grenn',
+    type: { en: 'Brother who tricks him', it: 'Confratello che lo inganna' },
+    summary: {
+      en: 'A brother on the Wall, who gets rid of Janos by saying Alliser needs him below. Later that night Grenn dies holding the inner gate.',
+      it: 'Un confratello sulla Barriera, che allontana Janos dicendo che Alliser ha bisogno di lui di sotto. Più tardi, quella notte, Grenn muore tenendo il cancello interno.',
+    },
+  },
+  jaGilly39: {
+    character: 'gilly',
+    type: { en: 'Woman he hides with', it: 'Donna con cui si nasconde' },
+    summary: {
+      en: 'The wildling woman hidden in a storeroom with her baby. Janos hides there with her through the battle, and Sam finds them both.',
+      it: 'La bruta nascosta in un magazzino con il suo bambino. Janos si nasconde lì con lei per tutta la battaglia, e Sam li trova entrambi.',
+    },
+  },
+  jaJon39: {
+    character: 'jon-snow',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The steward who takes command of the Wall once Janos leaves it.',
+      it: 'L’attendente che prende il comando della Barriera quando Janos la lascia.',
+    },
+  },
+  // Janos Slynt, the books
+  jaTyrionBook: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand who exiled him',
+      it: 'Ex Primo Cavaliere che lo ha esiliato',
+    },
+    summary: {
+      en: 'The former Hand, who dined Janos and then sent him to the Wall.',
+      it: 'L’ex Primo Cavaliere, che ha invitato Janos a cena e poi lo ha mandato alla Barriera.',
+    },
+  },
+  jaJon213: {
+    character: 'jon-snow',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Eddard Stark’s bastard, whom Janos accuses of being a turncloak and an oathbreaker. Janos has him thrown into an ice cell, glad to punish one of Ned Stark’s sons.',
+      it: 'Il bastardo di Eddard Stark, che Janos accusa di essere un voltagabbana e uno spergiuro. Janos lo fa gettare in una cella di ghiaccio, felice di punire un figlio di Ned Stark.',
+    },
+  },
+  jaAlliser213: {
+    character: 'alliser-thorne',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His new friend, with whom Janos comes to Castle Black and puts Jon on trial.',
+      it: 'Il nuovo amico con cui Janos arriva a Castello Nero e mette Jon sotto accusa.',
+    },
+  },
+  jaLord213: {
+    character: 'lord-of-bones',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'The captive wildling brought out to say that Jon killed Qhorin. Janos mocks him.',
+      it: 'Il bruto prigioniero portato a testimoniare che Jon ha ucciso Qhorin. Janos lo deride.',
+    },
+  },
+  jaAemon213: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester, who speaks for Jon. Janos will not relent.',
+      it: 'Il maestro, che prende le difese di Jon. Janos non cede.',
+    },
+  },
+  jaJon217: {
+    character: 'jon-snow',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The prisoner Janos would hang but for Maester Aemon. Janos sends Jon to parley with Mance, with orders to kill the wildling king.',
+      it: 'Il prigioniero che Janos impiccherebbe, se non fosse per maestro Aemon. Janos manda Jon a trattare con Mance, con l’ordine di uccidere il re dei bruti.',
+    },
+  },
+  jaJon219: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The bastard Janos sent to kill Mance. Jon did not, and Janos still calls him a traitor.',
+      it: 'Il bastardo che Janos aveva mandato a uccidere Mance. Jon non lo ha fatto, e Janos lo chiama ancora traditore.',
+    },
+  },
+  jaBowen219: {
+    character: 'bowen-marsh',
+    type: { en: 'Supporter', it: 'Sostenitore' },
+    summary: {
+      en: 'A brother who withdraws his own name from the choosing and backs Janos for Lord Commander.',
+      it: 'Un confratello che ritira la propria candidatura alla scelta e sostiene Janos come Lord Comandante.',
+    },
+  },
+  jaStannis222: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who sees through Janos’s flattery: in King’s Landing Stannis knew him as a man who took bribes.',
+      it: 'Il re a Castello Nero, che non si lascia ingannare dalle lusinghe di Janos: ad Approdo del Re Stannis lo conosceva come uno che accettava tangenti.',
+    },
+  },
+  jaJon223: {
+    character: 'jon-snow',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The bastard put forward at the choosing. Janos shouts against him, but Jon wins the vote and becomes Lord Commander.',
+      it: 'Il bastardo proposto alla scelta. Janos protesta, ma Jon vince la votazione e diventa Lord Comandante.',
+    },
+  },
+  // Grenn, the show
+  grJon33: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, whom Grenn finds alive at Castle Black when he and Edd come back from Craster’s Keep, having escaped the mutineers.',
+      it: 'L’amico che Grenn ritrova vivo a Castello Nero quando torna con Edd dalla Fortezza di Craster, sfuggito agli ammutinati.',
+    },
+  },
+  grEdd33: {
+    character: 'eddison-tollett',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'A brother who escapes the mutineers at Craster’s Keep with him and makes it back to Castle Black.',
+      it: 'Un confratello che fugge con lui dagli ammutinati alla Fortezza di Craster e torna a Castello Nero.',
+    },
+  },
+  grSam33: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'A friend, back at Castle Black before him.',
+      it: 'Un amico, tornato a Castello Nero prima di lui.',
+    },
+  },
+  grJon39: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who sends him with a few men to hold the inner gate against a giant. Grenn steadies them with the Watch’s oath, and dies holding the gate.',
+      it: 'L’amico che lo manda con pochi uomini a tenere il cancello interno contro un gigante. Grenn rincuora gli uomini recitando il giuramento dei Guardiani della notte, e muore tenendo il cancello.',
+    },
+  },
+  grJanos39: {
+    character: 'janos-slynt',
+    type: { en: 'Brother he tricks', it: 'Confratello che inganna' },
+    summary: {
+      en: 'The brother left in command atop the Wall. When Janos breaks down, Grenn sends him below with a lie so that Jon can take command.',
+      it: 'Il confratello lasciato al comando in cima alla Barriera. Quando Janos crolla, Grenn lo manda di sotto con una bugia perché Jon possa prendere il comando.',
+    },
+  },
+  grSam39: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'A friend who fights in the castle below. Sam and Jon find Grenn’s body at the gate the next morning.',
+      it: 'Un amico che combatte nel castello, di sotto. Il mattino dopo Sam e Jon trovano il corpo di Grenn al cancello.',
+    },
+  },
+  // Pypar, the show
+  pySam39: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who loads crossbows for him at the gate. Ygritte’s arrow takes Pyp through the neck, and Sam stays with him as he dies.',
+      it: 'L’amico che gli carica le balestre al cancello. Una freccia di Ygritte trafigge Pyp al collo, e Sam resta con lui mentre muore.',
+    },
+  },
+  pyYgritte39: {
+    character: 'ygritte',
+    type: { en: 'Killer', it: 'Assassina' },
+    summary: {
+      en: 'The wildling archer who shoots him through the neck in the battle at Castle Black.',
+      it: 'L’arciera dei bruti che lo trafigge al collo nella battaglia di Castello Nero.',
+    },
+  },
+  pyGilly39: {
+    character: 'gilly',
+    type: { en: 'Woman at the gate', it: 'Donna al cancello' },
+    summary: {
+      en: 'The woman who begs at the gate to be let in before the attack. Pyp refuses until Sam shouts at him.',
+      it: 'La donna che supplica al cancello di essere fatta entrare prima dell’attacco. Pyp rifiuta finché Sam non gli urla contro.',
+    },
+  },
+  pyGrenn39: {
+    character: 'grenn',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'A friend of Jon’s, who dies the same night holding the inner gate.',
+      it: 'Un amico di Jon, che muore la stessa notte tenendo il cancello interno.',
+    },
+  },
+  // Donal Noye, the books
+  dnJon199: {
+    character: 'jon-snow',
+    type: { en: 'Brother at his side', it: 'Confratello al suo fianco' },
+    summary: {
+      en: 'Eddard Stark’s bastard, back from the wildlings. With Jon, Noye readies Castle Black against the Thenns.',
+      it: 'Il bastardo di Eddard Stark, tornato dai bruti. Con Jon, Noye prepara Castello Nero contro i Thenn.',
+    },
+  },
+  dnStyr199: {
+    character: 'styr',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Magnar of Thenn. When his men climb the stair, Noye fires the kegs he set along it, and the stair and the ice above fall on Styr and his men and kill them.',
+      it: 'Il Magnar di Thenn. Quando i Thenn salgono la scala, Noye dà fuoco ai barili sistemati lungo i gradini, e la scala e il ghiaccio sovrastante crollano su Styr e sui suoi uomini e li uccidono.',
+    },
+  },
+  dnJon208: {
+    character: 'jon-snow',
+    type: { en: 'Brother at his side', it: 'Confratello al suo fianco' },
+    summary: {
+      en: 'The brother Noye leaves in command atop the Wall when he goes down to hold the gate. Jon finds Noye dead in the tunnel.',
+      it: 'Il confratello che Noye lascia al comando in cima alla Barriera quando scende a difendere il cancello. Jon trova Noye morto nel tunnel.',
+    },
+  },
+  dnMag208: {
+    character: 'mag-the-mighty',
+    type: { en: 'Giant who kills him', it: 'Gigante che lo uccide' },
+    summary: {
+      en: 'The giant who forces his way into the tunnel beneath the Wall. Noye and Mag kill each other there.',
+      it: 'Il gigante che si apre la strada nel tunnel sotto la Barriera. Lì Noye e Mag si uccidono a vicenda.',
+    },
+  },
+  // Aemon, the show
+  aeJon31: {
+    character: 'jon-snow',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The steward questioned about his time with the wildlings. Aemon believes Jon’s warning about Mance’s army, and speaks against executing him.',
+      it: 'L’attendente interrogato sul tempo passato tra i bruti. Aemon crede all’avvertimento di Jon sull’esercito di Mance, e si oppone all’esecuzione di Jon.',
+    },
+  },
+  aeAlliser31: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    summary: {
+      en: 'The acting Lord Commander, who sits beside Aemon on the panel at Jon’s hearing.',
+      it: 'Il Lord Comandante facente funzione, che siede con Aemon nella commissione all’udienza di Jon.',
+    },
+  },
+  aeJanos31: {
+    character: 'janos-slynt',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The former commander of the City Watch, on the panel at Jon’s hearing. Janos wants Jon executed.',
+      it: 'L’ex comandante della Guardia cittadina, membro della commissione all’udienza di Jon. Janos vuole che Jon sia giustiziato.',
+    },
+  },
+  aeTormund40: {
+    character: 'tormund',
+    type: { en: 'Wounded prisoner', it: 'Prigioniero ferito' },
+    summary: {
+      en: 'The wildling taken at Castle Black. Aemon tends his arrow wounds, as he is sworn to heal friend and foe.',
+      it: 'Il bruto catturato a Castello Nero. Aemon gli cura le ferite di freccia, perché ha giurato di curare amici e nemici.',
+    },
+  },
+  aeSam40: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward. At the funeral for the Watch’s dead, Sam helps Aemon light the pyre.',
+      it: 'Il suo attendente. Al funerale dei caduti dei Guardiani della notte, Sam aiuta Aemon ad accendere il rogo.',
+    },
+  },
+  // Aemon, the books
+  aeJon208: {
+    character: 'jon-snow',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The young brother who brings him word that Donal Noye is dead. Aemon tells Jon that the Watch is his to lead now.',
+      it: 'Il giovane confratello che porta ad Aemon la notizia della morte di Donal Noye. Aemon dice che ora è Jon a dover guidare i Guardiani della notte.',
+    },
+  },
+  aeJon213: {
+    character: 'jon-snow',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The young brother Janos and Alliser accuse of being a turncloak. Aemon speaks for Jon, but cannot sway Janos, who has Jon thrown into an ice cell.',
+      it: 'Il giovane confratello che Janos e Alliser accusano di essere un voltagabbana. Aemon prende le difese di Jon, ma non riesce a smuovere Janos, che fa gettare Jon in una cella di ghiaccio.',
+    },
+  },
+  aeJanos213: {
+    character: 'janos-slynt',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The former commander of the City Watch, who has Jon put in an ice cell. Aemon cannot persuade Janos to relent.',
+      it: 'L’ex comandante della Guardia cittadina, che fa gettare Jon in una cella di ghiaccio. Aemon non riesce a convincere Janos a cedere.',
+    },
+  },
+  aeJon222: {
+    character: 'jon-snow',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The young brother, out of the ice cell since Janos sent him to treat with Mance.',
+      it: 'Il giovane confratello, fuori dalla cella di ghiaccio da quando Janos lo ha mandato a trattare con Mance.',
+    },
+  },
+  aeSam222: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward. Aemon asks Sam to describe the king’s glowing sword, and learns that Sam felt no heat from it. Aemon lets Sam understand that Sam could help end the choosing.',
+      it: 'Il suo attendente. Aemon chiede a Sam di descrivere la spada splendente del re, e scopre che Sam non ne ha sentito il calore. Aemon lascia intendere che Sam potrebbe aiutare a chiudere la scelta.',
+    },
+  },
+  aeMelisandre222: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess at Castle Black. When she speaks of the war to come, Aemon knows she means the prophesied War for the Dawn.',
+      it: 'La sacerdotessa rossa a Castello Nero. Quando parla della guerra che verrà, Aemon capisce che si riferisce alla profetizzata Guerra per l’Alba.',
+    },
+  },
+  aeStannis222: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who means to garrison the abandoned castles on the Wall with his men once the Watch chooses its Lord Commander.',
+      it: 'Il re a Castello Nero, che vuole presidiare con i suoi uomini i castelli abbandonati della Barriera una volta che i Guardiani della notte avranno scelto il Lord Comandante.',
+    },
+  },
+  // Bran Stark, the show
+  brKarl34: {
+    character: 'karl-tanner',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The leader of the mutineers at Craster’s Keep, whose men take Bran’s party prisoner. To save the Reeds, Bran tells Karl who he is, and Karl learns Bran is Jon Snow’s brother.',
+      it: 'Il capo degli ammutinati alla Fortezza di Craster, i cui uomini catturano il gruppo di Bran. Per salvare i Reed, Bran rivela a Karl chi è, e Karl scopre che Bran è il fratello di Jon Snow.',
+    },
+  },
+  brJojen34: {
+    character: 'jojen-reed',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The Reed boy, taken with Bran at Craster’s Keep. Jojen falls into a fit when Karl threatens him.',
+      it: 'Il ragazzo dei Reed, catturato con Bran alla Fortezza di Craster. Quando Karl lo minaccia, Jojen ha una crisi.',
+    },
+  },
+  brMeera34: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl, who wanted them to move on. Taken with Bran at Craster’s Keep, she begs Karl to let her help her brother.',
+      it: 'La ragazza dei Reed, che voleva proseguire. Catturata con Bran alla Fortezza di Craster, supplica Karl di lasciarla aiutare il fratello.',
+    },
+  },
+  brHodor34: {
+    character: 'hodor',
+    type: { en: 'Carrier', it: 'Portatore' },
+    summary: {
+      en: 'Hodor, taken with them at Craster’s Keep, where the mutineers torment him.',
+      it: 'Hodor, catturato con loro alla Fortezza di Craster, dove gli ammutinati lo tormentano.',
+    },
+  },
+  brSummer34: {
+    character: 'summer-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, caught in a trap outside Craster’s Keep while Bran is inside him.',
+      it: 'Il suo meta-lupo, finito in una trappola fuori dalla Fortezza di Craster mentre Bran è dentro di lui.',
+    },
+  },
+  brJon35: {
+    character: 'jon-snow',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who storms Craster’s Keep with men of the Watch. Bran sees Jon but, at Jojen’s urging, leaves without going to him.',
+      it: 'Il fratello, che assalta la Fortezza di Craster con i Guardiani della notte. Bran vede Jon, ma su insistenza di Jojen se ne va senza raggiungerlo.',
+    },
+  },
+  brKarl35: {
+    character: 'karl-tanner',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The leader of the mutineers, who held them prisoner at Craster’s Keep. Jon kills him in the attack.',
+      it: 'Il capo degli ammutinati, che li teneva prigionieri alla Fortezza di Craster. Jon lo uccide durante l’attacco.',
+    },
+  },
+  brHodor35: {
+    character: 'hodor',
+    type: { en: 'Carrier', it: 'Portatore' },
+    summary: {
+      en: 'Hodor. When a man tries to carry Bran off during the attack, Bran slips into Hodor and kills the man with Hodor’s hands.',
+      it: 'Hodor. Quando un uomo cerca di portare via Bran durante l’attacco, Bran entra in Hodor e uccide l’uomo con le mani di Hodor.',
+    },
+  },
+  brJojen35: {
+    character: 'jojen-reed',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The Reed boy, who reminds Bran that Jon would stop them from going north, and that they must reach the three-eyed raven.',
+      it: 'Il ragazzo dei Reed, che ricorda a Bran che Jon impedirebbe loro di andare a nord, e che devono raggiungere il corvo con tre occhi.',
+    },
+  },
+  brCrow40: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man among the weirwood roots deep in the cave, who has watched Bran all his life. He tells Bran that the boy will never walk again, but will fly.',
+      it: 'Il vecchio tra le radici dell’albero-diga in fondo alla grotta, che ha osservato Bran per tutta la vita. Dice a Bran che non camminerà mai più, ma che volerà.',
+    },
+  },
+  brJojen40: {
+    character: 'jojen-reed',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The Reed boy who led him north. At the great heart tree the dead drag Jojen down and stab him, and Meera cuts his throat to spare him before a child of the forest burns his body.',
+      it: 'Il ragazzo dei Reed che lo ha guidato a nord. Presso il grande albero del cuore i morti trascinano a terra Jojen e lo trafiggono, e Meera gli taglia la gola per pietà prima che una figlia della foresta ne bruci il corpo.',
+    },
+  },
+  brMeera40: {
+    character: 'meera-reed',
+    type: { en: 'Protector', it: 'Protettrice' },
+    summary: {
+      en: 'The Reed girl, who kills her dying brother to spare him and follows Bran into the cave.',
+      it: 'La ragazza dei Reed, che uccide il fratello morente per risparmiargli altro dolore e segue Bran nella grotta.',
+    },
+  },
+  brHodor40: {
+    character: 'hodor',
+    type: { en: 'Carrier', it: 'Portatore' },
+    summary: {
+      en: 'Hodor, who carries him to the cave. Bran fights the dead through Hodor until a child of the forest drives them back.',
+      it: 'Hodor, che lo porta fino alla grotta. Bran combatte i morti attraverso Hodor finché una figlia della foresta non li respinge.',
+    },
+  },
+  brSummer40: {
+    character: 'summer-direwolf',
+    type: { en: 'Direwolf', it: 'Meta-lupo' },
+    summary: {
+      en: 'His direwolf, who fights the dead beside Hodor and reaches the cave with Bran.',
+      it: 'Il suo meta-lupo, che combatte i morti accanto a Hodor e raggiunge la grotta con Bran.',
+    },
+  },
+  // Bran Stark, the books
+  brSam200: {
+    character: 'samwell-tarly',
+    type: { en: 'Guide through the Wall', it: 'Guida attraverso la Barriera' },
+    summary: {
+      en: 'A brother of the Night’s Watch who climbs out of the Nightfort’s well with Gilly. Sam knows Bran for Jon’s brother, swears to keep it secret, and opens the Black Gate for them.',
+      it: 'Un confratello dei Guardiani della notte che esce dal pozzo del Forte della Notte con Gilly. Sam riconosce in Bran il fratello di Jon, giura di mantenere il segreto e apre loro la Porta Nera.',
+    },
+  },
+  brColdhands200: {
+    character: 'coldhands',
+    type: { en: 'Rider who seeks him', it: 'Cavaliere che lo cerca' },
+    summary: {
+      en: 'A rider in black whom Sam and Gilly describe, who brought them to the Black Gate and could not pass it. Jojen says Bran is the one Coldhands seeks.',
+      it: 'Un cavaliere vestito di nero di cui parlano Sam e Gilly, che li ha portati alla Porta Nera senza poterla attraversare. Jojen dice che è Bran la persona che Manifredde cerca.',
+    },
+  },
+  brJojen200: {
+    character: 'jojen-reed',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The Reed boy, who tells Sam that Bran is the one Coldhands seeks and has Sam take them to the Black Gate.',
+      it: 'Il ragazzo dei Reed, che dice a Sam che è Bran la persona cercata da Manifredde e si fa portare da Sam alla Porta Nera.',
+    },
+  },
+  brHodor200: {
+    character: 'hodor',
+    type: { en: 'Carrier', it: 'Portatore' },
+    summary: {
+      en: 'Hodor. Woken by steps in the well, Bran slips into him and has him arm himself with a sword from the crypts.',
+      it: 'Hodor. Svegliato da passi nel pozzo, Bran entra in Hodor e gli fa impugnare una spada presa nelle cripte.',
+    },
+  },
+  // Hodor
+  hoBran35: {
+    character: 'bran-stark',
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
+    summary: {
+      en: 'The boy he carries. During the attack on Craster’s Keep Bran slips into Hodor, and with Hodor’s hands kills the man trying to carry Bran off.',
+      it: 'Il ragazzo che porta in spalla. Durante l’attacco alla Fortezza di Craster Bran entra in Hodor e con le mani di Hodor uccide l’uomo che cerca di rapire Bran.',
+    },
+  },
+  hoKarl35: {
+    character: 'karl-tanner',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The leader of the mutineers who held them at Craster’s Keep, where his men tormented Hodor. Jon kills Karl in the attack.',
+      it: 'Il capo degli ammutinati che li teneva prigionieri alla Fortezza di Craster, dove i suoi uomini tormentavano Hodor. Jon uccide Karl durante l’attacco.',
+    },
+  },
+  hoBran40: {
+    character: 'bran-stark',
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
+    summary: {
+      en: 'The boy he carries to the cave beneath the great heart tree. When the dead attack, Bran fights them through Hodor.',
+      it: 'Il ragazzo che porta fino alla grotta sotto il grande albero del cuore. Quando i morti attaccano, Bran li combatte attraverso Hodor.',
+    },
+  },
+  hoJojen40: {
+    character: 'jojen-reed',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Reed boy who joined them on the road north. The dead stab him at the heart tree, and Meera ends his life.',
+      it: 'Il ragazzo dei Reed che si è unito a loro lungo la strada verso nord. Presso l’albero del cuore i morti lo trafiggono, e Meera pone fine alla sua vita.',
+    },
+  },
+  hoCrow40: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man in the roots at the bottom of the cave, whom they came north to find.',
+      it: 'Il vecchio tra le radici in fondo alla grotta, che sono venuti a cercare a nord.',
+    },
+  },
+  hoBran200: {
+    character: 'bran-stark',
+    type: { en: 'Boy he carries', it: 'Ragazzo che porta' },
+    summary: {
+      en: 'The boy he carries. At the Nightfort, hearing steps in the well, Bran slips into Hodor and has him take up a sword.',
+      it: 'Il ragazzo che porta in spalla. Al Forte della Notte, sentendo dei passi nel pozzo, Bran entra in Hodor e gli fa prendere una spada.',
+    },
+  },
+  hoSam200: {
+    character: 'samwell-tarly',
+    type: { en: 'Guide through the Wall', it: 'Guida attraverso la Barriera' },
+    summary: {
+      en: 'The man of the Night’s Watch who climbs out of the well and leads them through the Black Gate.',
+      it: 'L’uomo dei Guardiani della notte che esce dal pozzo e li guida attraverso la Porta Nera.',
+    },
+  },
+  // Rast
+  raKarl34: {
+    character: 'karl-tanner',
+    type: { en: 'Leader', it: 'Capo' },
+    summary: {
+      en: 'The leader of the mutineers at Craster’s Keep. At Karl’s orders Rast leaves Craster’s last son in the woods and keeps Ghost caged and hungry.',
+      it: 'Il capo degli ammutinati alla Fortezza di Craster. Agli ordini di Karl, Rast lascia nel bosco l’ultimo figlio di Craster e tiene Spettro in gabbia, affamato.',
+    },
+  },
+  raGhost34: {
+    character: 'ghost-direwolf',
+    type: { en: 'Caged direwolf', it: 'Meta-lupo in gabbia' },
+    summary: {
+      en: 'Jon’s direwolf, caged by the mutineers. Rast taunts Ghost with food and water.',
+      it: 'Il meta-lupo di Jon, chiuso in gabbia dagli ammutinati. Rast lo provoca con cibo e acqua.',
+    },
+  },
+  raGhost35: {
+    character: 'ghost-direwolf',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'Jon’s direwolf. Rast flees the attack on Craster’s Keep and finds the cage open; Ghost springs on him and kills him.',
+      it: 'Il meta-lupo di Jon. Rast fugge dall’attacco alla Fortezza di Craster e trova la gabbia aperta; Spettro gli balza addosso e lo uccide.',
+    },
+  },
+  raJon35: {
+    character: 'jon-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Eddard Stark’s bastard, who leads men of the Watch against the mutineers at Craster’s Keep. Rast runs from the fight.',
+      it: 'Il bastardo di Eddard Stark, che guida i Guardiani della notte contro gli ammutinati alla Fortezza di Craster. Rast fugge dallo scontro.',
+    },
+  },
+  raKarl35: {
+    character: 'karl-tanner',
+    type: { en: 'Leader', it: 'Capo' },
+    summary: {
+      en: 'The leader of the mutineers, whom Rast warns of the attack. Jon kills Karl in the fight.',
+      it: 'Il capo degli ammutinati, che Rast avverte dell’attacco. Jon uccide Karl nello scontro.',
+    },
+  },
+  raStyr199: {
+    character: 'styr',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Magnar of Thenn, whose men attack Castle Black. One of them kills Rast with a spear, and Styr dies when the stair falls.',
+      it: 'Il Magnar di Thenn, i cui uomini attaccano Castello Nero. Uno di loro uccide Rast con una lancia, e Styr muore quando la scala crolla.',
+    },
+  },
+  raJon199: {
+    character: 'jon-snow',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'Eddard Stark’s bastard, back from the wildlings, who defends Castle Black with the few brothers left behind.',
+      it: 'Il bastardo di Eddard Stark, tornato dai bruti, che difende Castello Nero con i pochi confratelli rimasti.',
+    },
+  },
+  // Othell Yarwyck
+  otJon31: {
+    character: 'jon-snow',
+    type: { en: 'Brother on trial', it: 'Confratello sotto accusa' },
+    summary: {
+      en: 'Eddard Stark’s bastard, questioned by the panel Othell sits on. Jon admits killing Qhorin and warns of Mance’s army.',
+      it: 'Il bastardo di Eddard Stark, interrogato dalla commissione di cui Othell fa parte. Jon ammette di aver ucciso Qhorin e avverte dell’esercito di Mance.',
+    },
+  },
+  otAlliser31: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Acting Lord Commander',
+      it: 'Lord Comandante facente funzione',
+    },
+    summary: {
+      en: 'The acting Lord Commander, who presides over Jon’s hearing.',
+      it: 'Il Lord Comandante facente funzione, che presiede l’udienza di Jon.',
+    },
+  },
+  otJon223: {
+    character: 'jon-snow',
+    type: { en: 'Candidate he backs', it: 'Candidato che sostiene' },
+    summary: {
+      en: 'The steward put forward for Lord Commander. Othell withdraws from the choosing in Jon’s favor, and Jon wins.',
+      it: 'L’attendente proposto come Lord Comandante. Othell si ritira dalla scelta in favore di Jon, che vince.',
+    },
+  },
+  otAlliser223: {
+    character: 'alliser-thorne',
+    type: { en: 'Brother who presses him', it: 'Confratello che lo incalza' },
+    summary: {
+      en: 'The knight who, with Bowen Marsh, shows Othell a letter from Lord Tywin in support of Janos and presses him to withdraw for Janos.',
+      it: 'Il cavaliere che, con Bowen Marsh, mostra a Othell una lettera di Lord Tywin a sostegno di Janos e lo spinge a ritirarsi in favore di Janos.',
+    },
+  },
+  otJanos223: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate', it: 'Candidato' },
+    summary: {
+      en: 'The candidate Alliser and Bowen want Othell to back. Othell backs Jon instead.',
+      it: 'Il candidato che Alliser e Bowen vogliono far sostenere a Othell. Othell sostiene invece Jon.',
+    },
+  },
+  // Bowen Marsh, the books
+  boJanos219: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate he backs', it: 'Candidato che sostiene' },
+    summary: {
+      en: 'The candidate Bowen backs for Lord Commander once he withdraws his own name.',
+      it: 'Il candidato che Bowen sostiene a Lord Comandante, dopo aver ritirato il proprio nome.',
+    },
+  },
+  boJon223: {
+    character: 'jon-snow',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The steward who wins the choosing. Bowen and Alliser had pressed Othell to back Janos, with a letter from Lord Tywin.',
+      it: 'L’attendente che vince la scelta. Bowen e Alliser avevano spinto Othell a sostenere Janos, con una lettera di Lord Tywin.',
+    },
+  },
+  boOthell223: {
+    character: 'othell-yarwyck',
+    type: { en: 'First Builder', it: 'Primo Costruttore' },
+    summary: {
+      en: 'The First Builder, whom Bowen and Alliser press to withdraw for Janos. Othell withdraws for Jon instead.',
+      it: 'Il Primo Costruttore, che Bowen e Alliser spingono a ritirarsi in favore di Janos. Othell si ritira invece in favore di Jon.',
+    },
+  },
+  // Ghost
+  ghJon35: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, who comes to Craster’s Keep against the mutineers. Freed from his cage, Ghost kills Rast and finds Jon again.',
+      it: 'Il suo padrone, venuto alla Fortezza di Craster contro gli ammutinati. Liberato dalla gabbia, Spettro uccide Rast e ritrova Jon.',
+    },
+  },
+  ghRast35: {
+    character: 'rast',
+    type: { en: 'Captor he kills', it: 'Carceriere che uccide' },
+    summary: {
+      en: 'The mutineer who kept him caged and hungry at Craster’s Keep. Ghost kills him in the woods.',
+      it: 'L’ammutinato che lo teneva in gabbia, affamato, alla Fortezza di Craster. Spettro lo uccide nel bosco.',
+    },
+  },
+  ghYgritte199: {
+    character: 'ygritte',
+    type: { en: 'Spearwife', it: 'Lancera' },
+    summary: {
+      en: 'The spearwife who stayed close to Jon on the march. She dies in the attack on Castle Black.',
+      it: 'La lancera che restava accanto a Jon durante la marcia. Muore nell’attacco a Castello Nero.',
+    },
+  },
+  ghJon223: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, whom Ghost finds again beyond the Wall before the choosing.',
+      it: 'Il suo padrone, che Spettro ritrova oltre la Barriera prima della scelta.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -26191,6 +27629,57 @@ export const season1Relationships = {
         bran3.brMeera184,
       ],
     },
+    // Stage 4 (#1768). The show: Craster's Keep (34, 35) and the cave (40).
+    // The books: Bran IV (200), the Nightfort and the Black Gate; the cave
+    // is A Dance with Dragons' (#852).
+    {
+      episode: 34,
+      chapter: 276,
+      source: 'episode',
+      value: [
+        wall4.brKarl34,
+        wall4.brJojen34,
+        wall4.brMeera34,
+        wall4.brHodor34,
+        wall4.brSummer34,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 276,
+      source: 'episode',
+      value: [
+        wall4.brJon35,
+        wall4.brKarl35,
+        wall4.brHodor35,
+        wall4.brJojen35,
+        wall4.brMeera34,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 285,
+      source: 'episode',
+      value: [
+        wall4.brCrow40,
+        wall4.brJojen40,
+        wall4.brMeera40,
+        wall4.brHodor40,
+        wall4.brSummer40,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 200,
+      source: 'chapter',
+      value: [
+        wall4.brSam200,
+        wall4.brColdhands200,
+        wall4.brJojen200,
+        wall4.brHodor200,
+        bran3.brMeera184,
+      ],
+    },
   ],
   'benjen-stark': [
     { episode: 1, chapter: 6, value: [north.benJon, north.benEddard] },
@@ -26437,6 +27926,26 @@ export const season1Relationships = {
       chapter: 170,
       source: 'chapter',
       value: [wall3.ghJon170, wall3.ghYgritte170],
+    },
+    // Stage 4 (#1768). The show: Craster's Keep (35). The books: Ygritte's
+    // death in Jon VII (199), and Jon XII (223), where he comes back to Jon.
+    {
+      episode: 35,
+      chapter: 199,
+      source: 'episode',
+      value: [wall4.ghJon35, wall4.ghRast35, wall3.ghSam21],
+    },
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'chapter',
+      value: [wall3.ghJon170, wall4.ghYgritte199],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [wall4.ghJon223, wall4.ghYgritte199],
     },
   ],
   'theon-greyjoy': [
@@ -26897,6 +28406,31 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         bran3.hoBran184,
+        winterfell2.hoBJojen143,
+        winterfell2.hoBMeera143,
+      ],
+    },
+    // Stage 4 (#1768). The show: Craster's Keep (35) and the cave (40). The
+    // books: Bran IV (200).
+    {
+      episode: 35,
+      chapter: 276,
+      source: 'episode',
+      value: [wall4.hoBran35, wall4.hoKarl35, bran3.hoJojen22, bran3.hoMeera22],
+    },
+    {
+      episode: 40,
+      chapter: 285,
+      source: 'episode',
+      value: [wall4.hoBran40, wall4.hoJojen40, bran3.hoMeera22, wall4.hoCrow40],
+    },
+    {
+      episode: 30,
+      chapter: 200,
+      source: 'chapter',
+      value: [
+        wall4.hoBran200,
+        wall4.hoSam200,
         winterfell2.hoBJojen143,
         winterfell2.hoBMeera143,
       ],
@@ -27994,6 +29528,141 @@ export const season1Relationships = {
         wall3.jnYgritte185,
       ],
     },
+    // Stage 4 (#1768). The show: "Two Swords" (31) to "The Children" (40).
+    // The books: Jon VII (199) to Jon XII (223); his choosing as Lord
+    // Commander (223) is the books' alone in the stage.
+    {
+      episode: 31,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall4.jnAlliser31,
+        wall4.jnJanos31,
+        wall4.jnAemon31,
+        wall4.jnSam31,
+        wall3.jnYgritte30,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 208,
+      source: 'episode',
+      value: [
+        wall4.jnAlliser34,
+        wall4.jnJanos34,
+        wall4.jnBran34,
+        wall4.jnSam34,
+        wall4.jnGrenn34,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 208,
+      source: 'episode',
+      value: [
+        wall4.jnKarl35,
+        wall4.jnRast35,
+        wall4.jnGhost35,
+        wall4.jnBran35,
+        wall4.jnSam34,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 213,
+      source: 'episode',
+      value: [
+        wall4.jnYgritte39,
+        wall4.jnTormund39,
+        wall4.jnGrenn39,
+        wall4.jnPyp39,
+        wall4.jnSam39,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'episode',
+      value: [
+        wall4.jnMance40,
+        wall4.jnStannis40,
+        wall4.jnYgritte40,
+        wall4.jnTormund40,
+        wall4.jnMelisandre40,
+      ],
+    },
+    {
+      episode: 31,
+      chapter: 199,
+      source: 'chapter',
+      value: [
+        wall4.jnNoye199,
+        wall4.jnYgritte199,
+        wall4.jnStyr199,
+        wall3.jnAemon192,
+        wall3.jnGrenn192,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 208,
+      source: 'chapter',
+      value: [
+        wall4.jnNoye208,
+        wall4.jnMag208,
+        wall4.jnAemon208,
+        wall4.jnMance208,
+        wall4.jnYgritte199,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 213,
+      source: 'chapter',
+      value: [
+        wall4.jnJanos213,
+        wall4.jnAlliser213,
+        wall4.jnLord213,
+        wall4.jnAemon213,
+        wall4.jnMance208,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.jnJanos217,
+        wall4.jnMance217,
+        wall4.jnTormund217,
+        wall4.jnStannis217,
+        wall4.jnVal217,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 220,
+      source: 'chapter',
+      value: [
+        wall4.jnStannis220,
+        wall4.jnMelisandre220,
+        wall4.jnVal220,
+        wall4.jnJanos220,
+        wall4.jnSam220,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [
+        wall4.jnSam223,
+        wall4.jnJanos223,
+        wall4.jnOthell223,
+        wall4.jnGhost223,
+        wall4.jnStannis223,
+      ],
+    },
   ],
   // Books: Jon III (chapter 20) has him give Jon word of Bran; the show has
   // no such scene, and its Jeor first deals with Jon at the oath.
@@ -28253,6 +29922,61 @@ export const season1Relationships = {
       source: 'chapter',
       value: [wall3.aeJon192, wall3.aeJeorPast, links.aemSamwell],
     },
+    // Stage 4 (#1768). The show: the hearing (31) and the funeral (40). The
+    // books: Jon VIII (208), Jon IX (213) and Samwell V (222).
+    {
+      episode: 31,
+      chapter: 208,
+      source: 'episode',
+      value: [
+        wall4.aeJon31,
+        wall4.aeAlliser31,
+        wall4.aeJanos31,
+        wall3.aeSam30,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 222,
+      source: 'episode',
+      value: [
+        wall4.aeTormund40,
+        wall4.aeSam40,
+        wall4.aeJon31,
+        wall4.aeAlliser31,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 208,
+      source: 'chapter',
+      value: [wall4.aeJon208, wall3.aeJeorPast, links.aemSamwell],
+    },
+    {
+      episode: 39,
+      chapter: 213,
+      source: 'chapter',
+      value: [
+        wall4.aeJon213,
+        wall4.aeJanos213,
+        wall3.aeJeorPast,
+        links.aemSamwell,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 222,
+      source: 'chapter',
+      value: [
+        wall4.aeSam222,
+        wall4.aeMelisandre222,
+        wall4.aeStannis222,
+        wall4.aeJon222,
+        wall3.aeJeorPast,
+      ],
+    },
   ],
   'samwell-tarly': [
     {
@@ -28417,6 +30141,104 @@ export const season1Relationships = {
         wall3.smJon162,
       ],
     },
+    // Stage 4 (#1768). The show: Mole's Town (33, 38) and the battle at
+    // Castle Black (39). The books: Bran IV (200), Samwell IV (219), Samwell
+    // V (222) and Jon XII (223).
+    {
+      episode: 33,
+      chapter: 200,
+      source: 'episode',
+      value: [
+        wall4.smGilly33,
+        wall3.smJon30,
+        wall3.smAemon30,
+        wall3.smBran30,
+        wall3.smJeor24,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 200,
+      source: 'episode',
+      value: [
+        wall4.smGilly38,
+        wall3.smJon30,
+        wall3.smAemon30,
+        wall3.smBran30,
+        wall3.smJeor24,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 219,
+      source: 'episode',
+      value: [
+        wall4.smGilly39,
+        wall4.smPyp39,
+        wall4.smJon39,
+        wall4.smGrenn39,
+        wall3.smAemon30,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 222,
+      source: 'episode',
+      value: [
+        wall4.smJon40,
+        wall4.smAemon40,
+        wall4.smGilly39,
+        wall4.smPyp39,
+        wall4.smGrenn39,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 200,
+      source: 'chapter',
+      value: [
+        wall4.smBran200,
+        wall4.smColdhands200,
+        wall4.smGilly200,
+        wall4.smJojen200,
+        wall3.smJon162,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 219,
+      source: 'chapter',
+      value: [
+        wall4.smGilly219,
+        wall4.smJon219,
+        wall4.smColdhands219,
+        wall4.smBran200,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 222,
+      source: 'chapter',
+      value: [
+        wall4.smCotter222,
+        wall4.smStannis222,
+        wall4.smAemon222,
+        wall4.smJon222,
+        wall4.smGilly219,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [
+        wall4.smJon223,
+        wall4.smCotter222,
+        wall4.smStannis222,
+        wall4.smAemon222,
+        wall4.smGilly219,
+      ],
+    },
   ],
   // Tyrion mocks him at the officers' table in the book alone.
   'alliser-thorne': [
@@ -28455,6 +30277,66 @@ export const season1Relationships = {
       episode: 24,
       chapter: 177,
       value: [wall3.alJeorPast, links.allJonKnife, links.allSamwell],
+    },
+    // Stage 4 (#1768). The show: the hearing (31), the mission to Craster's
+    // Keep (34) and the battle (39). The books: Jon IX (213) and Jon XII
+    // (223).
+    {
+      episode: 31,
+      chapter: 213,
+      source: 'episode',
+      value: [
+        wall4.alJon31,
+        wall4.alJanos31,
+        wall4.alAemon31,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 213,
+      source: 'episode',
+      value: [
+        wall4.alJon34,
+        wall4.alJanos34,
+        wall4.alAemon31,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 213,
+      source: 'episode',
+      value: [
+        wall4.alJon39,
+        wall4.alTormund39,
+        wall4.alJanos39,
+        wall4.alAemon31,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 213,
+      source: 'chapter',
+      value: [
+        wall4.alJon213,
+        wall4.alJanos213,
+        wall4.alLord213,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [
+        wall4.alJon223,
+        wall4.alJanos223,
+        wall4.alOthell223,
+        wall4.alLord213,
+        wall3.alJeorPast,
+      ],
     },
   ],
   // The show names him at Castle Black as he leaves with Tyrion; the book
@@ -28606,6 +30488,27 @@ export const season1Relationships = {
       source: 'chapter',
       value: [wall3.grJon192, wall3.grJeor192, wall3.grSam162, links.grePyp],
     },
+    // Stage 4 (#1768). The show alone: back at Castle Black (33), and his
+    // death at the inner gate (39). The books' Grenn lives through the
+    // stage.
+    {
+      episode: 33,
+      chapter: 199,
+      source: 'episode',
+      value: [wall4.grJon33, wall4.grEdd33, wall4.grSam33, wall3.grJeor24],
+    },
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall4.grJon39,
+        wall4.grJanos39,
+        wall4.grSam39,
+        wall4.grEdd33,
+        wall3.grJeor24,
+      ],
+    },
   ],
   'pypar': [
     { episode: 3, chapter: 20, value: [links.pypJon, links.pypAlliser] },
@@ -28630,6 +30533,20 @@ export const season1Relationships = {
       chapter: 192,
       source: 'episode',
       value: [wall3.pyJon30, wall3.pySam30, links.pypGrenn],
+    },
+    // Stage 4 (#1768). The show alone: his death at the gate of Castle
+    // Black (39). The books' Pyp lives through the stage.
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall4.pySam39,
+        wall4.pyYgritte39,
+        wall4.pyGilly39,
+        wall3.pyJon30,
+        wall4.pyGrenn39,
+      ],
     },
   ],
   // The show beats and names him in the yard in episode 3; the book opens
@@ -28664,6 +30581,38 @@ export const season1Relationships = {
       chapter: 177,
       source: 'episode',
       value: [wall3.raJeor24, wall3.raCraster24, wall3.raSam24],
+    },
+    // Stage 4 (#1768). The show: Craster's Keep (34), and his death there
+    // (35). The books: his death in the Thenns' attack on Castle Black, Jon
+    // VII (199).
+    {
+      episode: 34,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall4.raKarl34,
+        wall4.raGhost34,
+        wall3.raJeor24,
+        wall3.raCraster24,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall4.raGhost35,
+        wall4.raJon35,
+        wall4.raKarl35,
+        wall3.raJeor24,
+        wall3.raCraster24,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 199,
+      source: 'chapter',
+      value: [wall4.raStyr199, wall4.raJon199, links.rastGhost],
     },
   ],
   'dareon': [
@@ -28726,6 +30675,20 @@ export const season1Relationships = {
       source: 'episode',
       value: [links.othlJon, links.othlSamwell],
     },
+    // Stage 4 (#1768). The show: the hearing (31). The books: Jon XII (223),
+    // where he withdraws in Jon's favor.
+    {
+      episode: 31,
+      chapter: 223,
+      source: 'episode',
+      value: [wall4.otJon31, wall4.otAlliser31, links.othlSamwell],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [wall4.otJon223, wall4.otAlliser223, wall4.otJanos223],
+    },
   ],
   // Books only: his show gate (episode 41) is past the stage.
   'bowen-marsh': [
@@ -28758,6 +30721,30 @@ export const season1Relationships = {
         links.bowSamwell,
         wall3.boJeorPast,
         wall3.boChettPast,
+      ],
+    },
+    // Stage 4 (#1768), books only: Samwell IV (219) and Jon XII (223).
+    {
+      episode: 41,
+      chapter: 219,
+      source: 'chapter',
+      value: [
+        wall4.boJanos219,
+        links.bowJon,
+        links.bowSamwell,
+        wall3.boJeorPast,
+      ],
+    },
+    {
+      episode: 41,
+      chapter: 223,
+      source: 'chapter',
+      value: [
+        wall4.boJon223,
+        wall4.boJanos219,
+        wall4.boOthell223,
+        links.bowSamwell,
+        wall3.boJeorPast,
       ],
     },
   ],
@@ -28825,6 +30812,20 @@ export const season1Relationships = {
       chapter: 20,
       source: 'chapter',
       value: [links.noyJon, links.noyGrenn],
+    },
+    // Stage 4 (#1768), books only: Jon VII (199), the Thenns' attack, and
+    // Jon VIII (208), his death in the tunnel. The episodes only order them.
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'chapter',
+      value: [wall4.dnJon199, wall4.dnStyr199, links.noyGrenn],
+    },
+    {
+      episode: 39,
+      chapter: 208,
+      source: 'chapter',
+      value: [wall4.dnJon208, wall4.dnMag208, wall4.dnStyr199],
     },
   ],
   // Books only: Jon V (chapter 42), then Sam takes his place (Jon VI).
@@ -31810,6 +33811,113 @@ export const season1Relationships = {
       chapter: 148,
       source: 'chapter',
       value: [harrenhal3.janTyrion148, harrenhal3.janJacelyn148],
+    },
+    // Stage 4 (#1768). Tyrion as the former Hand from Tyrion's arrest in
+    // the books (204), and from Janos's first show scene of the stage (31).
+    // The show: the hearing (31), Alliser's counsel (34) and the battle
+    // (39). The books: Jon IX (213), Jon X (217), Samwell IV (219), Samwell
+    // V (222) and Jon XII (223).
+    {
+      episode: 31,
+      chapter: 213,
+      source: 'episode',
+      value: [
+        wall4.jaJon31,
+        wall4.jaAlliser31,
+        wall4.jaAemon31,
+        wall4.jaTyrion31,
+        kingsLanding2.janBronn,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 213,
+      source: 'episode',
+      value: [
+        wall4.jaAlliser34,
+        wall4.jaJon34,
+        wall4.jaAemon31,
+        wall4.jaTyrion31,
+        kingsLanding2.janBronn,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 213,
+      source: 'episode',
+      value: [
+        wall4.jaAlliser39,
+        wall4.jaGrenn39,
+        wall4.jaGilly39,
+        wall4.jaJon39,
+        wall4.jaTyrion31,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [wall4.jaTyrionBook, harrenhal3.janJacelyn148],
+    },
+    {
+      episode: 39,
+      chapter: 213,
+      source: 'chapter',
+      value: [
+        wall4.jaJon213,
+        wall4.jaAlliser213,
+        wall4.jaLord213,
+        wall4.jaAemon213,
+        wall4.jaTyrionBook,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.jaJon217,
+        wall4.jaAlliser213,
+        wall4.jaLord213,
+        wall4.jaAemon213,
+        wall4.jaTyrionBook,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 219,
+      source: 'chapter',
+      value: [
+        wall4.jaJon219,
+        wall4.jaBowen219,
+        wall4.jaAlliser213,
+        wall4.jaAemon213,
+        wall4.jaTyrionBook,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 222,
+      source: 'chapter',
+      value: [
+        wall4.jaStannis222,
+        wall4.jaJon219,
+        wall4.jaBowen219,
+        wall4.jaAlliser213,
+        wall4.jaTyrionBook,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [
+        wall4.jaJon223,
+        wall4.jaStannis222,
+        wall4.jnOthell223,
+        wall4.jaBowen219,
+        wall4.jaAlliser213,
+      ],
     },
   ],
   'gendry': [

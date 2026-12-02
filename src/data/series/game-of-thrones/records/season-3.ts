@@ -1480,6 +1480,7 @@ export const season3: ThronesSaga = {
     // in "The Children" (episode 40) Mance names him to Jon after the
     // battle, where he rode a mammoth to the gate.
     'mag-the-mighty': {
+      relationships: season3Relationships['mag-the-mighty'],
       role: {
         it: 'Gigante dell’esercito di Mance Rayder',
         en: 'Giant in Mance Rayder’s host',
