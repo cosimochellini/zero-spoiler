@@ -552,7 +552,24 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#1764',
     owners: ['oberyn-martell', 'ellaria-sand', 'gregor-clegane'],
   },
-  { group: 'The Eyrie', issue: '#1765', owners: [] },
+  {
+    group: 'The Eyrie',
+    issue: '#1765',
+    owners: [
+      'oswell-kettleblack',
+      'sansa-stark',
+      'petyr-baelish',
+      'lysa-arryn',
+      'robin-arryn',
+      'marillion',
+      'yohn-royce',
+      'anya-waynwood',
+      'nestor-royce',
+      'mord',
+      'lyn-corbray',
+      'brynden-tully',
+    ],
+  },
   {
     group: 'Arya and the Hound',
     issue: '#1766',
@@ -1548,6 +1565,17 @@ describe.each(LOCALES)(
       expect(projected('lommy', ep(31), locale)).not.toStrictEqual([])
     })
 
+    // Yohn Royce's and Anya Waynwood's show cards open at the lords'
+    // questions, episode 38 (#1765).
+    it.each(['yohn-royce', 'anya-waynwood'])(
+      'opens %s’s show cards at episode 38',
+      (id) => {
+        expect(projected(id, ep(37), locale)).toStrictEqual([])
+        expect(projected(id, ep(38), locale)).not.toStrictEqual([])
+        expect(projected(id, ch(73), locale)).not.toStrictEqual([])
+      },
+    )
+
     it('keeps the riverlands and Vale books-only roster out of show pages', () => {
       for (const id of [
         'boros-blount',
@@ -1555,14 +1583,12 @@ describe.each(LOCALES)(
         'arys-oakheart',
         'balon-swann',
         'robar-royce',
-        'yohn-royce',
         'jason-mallister',
         'podrick-payne',
         'donnel-waynwood',
         'nestor-royce',
         'mya-stone',
         'lyn-corbray',
-        'anya-waynwood',
       ]) {
         expect(
           projected(id, ep(archive.series.episodeCeiling), locale),
@@ -6130,6 +6156,562 @@ describe.each(LOCALES)(
         at: 221,
         person: 'tywin-lannister',
       },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(said(owner, person, mark(at - 1))).toBeDefined()
+        expect(said(owner, person, mark(at))).toBeDefined()
+        expect(said(owner, person, mark(at))).not.toBe(
+          said(owner, person, mark(at - 1)),
+        )
+      },
+    )
+  },
+)
+
+describe.each(LOCALES)(
+  'Game of Thrones stage-4 Eyrie revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const showCeiling = ep(archive.series.episodeCeiling)
+
+    it('opens Oswell at chapter 212 and keeps him off show pages', () => {
+      expect(projected('oswell-kettleblack', ch(211), locale)).toStrictEqual([])
+      expect(
+        people('oswell-kettleblack', ch(212)).toSorted(byId),
+      ).toStrictEqual([
+        'dontos-hollard',
+        'osmund-kettleblack',
+        'petyr-baelish',
+        'sansa-stark',
+      ])
+      expect(
+        projected('oswell-kettleblack', showCeiling, locale),
+      ).toStrictEqual([])
+
+      for (const owner of ['sansa-stark', 'petyr-baelish']) {
+        expect(people(owner, ch(211)), owner).not.toContain(
+          'oswell-kettleblack',
+        )
+        expect(people(owner, ch(212)), owner).toContain('oswell-kettleblack')
+
+        for (let episode = 31; episode <= 40; episode += 1) {
+          expect(people(owner, ep(episode)), owner).not.toContain(
+            'oswell-kettleblack',
+          )
+        }
+      }
+    })
+
+    it('keeps the books’ Marillion of Sansa VI and VII off show pages', () => {
+      expect(projected('marillion', ep(40), locale)).toStrictEqual(
+        projected('marillion', ep(30), locale),
+      )
+      expect(people('marillion', ch(212))).toContain('sansa-stark')
+      expect(people('marillion', ch(224))).toContain('lysa-arryn')
+
+      for (const owner of ['sansa-stark', 'petyr-baelish']) {
+        expect(people(owner, ch(224)), owner).toContain('marillion')
+        expect(people(owner, showCeiling), owner).not.toContain('marillion')
+      }
+    })
+
+    // One entry in both media, or one card in both: the same words at both
+    // bookmarks.
+    it.each([
+      {
+        owner: 'sansa-stark',
+        person: 'petyr-baelish',
+        episode: 33,
+        chapter: 205,
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'dontos-hollard',
+        episode: 33,
+        chapter: 205,
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'tyrion-lannister',
+        episode: 33,
+        chapter: 205,
+      },
+      {
+        owner: 'petyr-baelish',
+        person: 'sansa-stark',
+        episode: 33,
+        chapter: 205,
+      },
+      {
+        owner: 'petyr-baelish',
+        person: 'dontos-hollard',
+        episode: 33,
+        chapter: 205,
+      },
+      {
+        owner: 'robin-arryn',
+        person: 'sansa-stark',
+        episode: 35,
+        chapter: 212,
+      },
+      { owner: 'robin-arryn', person: 'lysa-arryn', episode: 35, chapter: 212 },
+      {
+        owner: 'lysa-arryn',
+        person: 'petyr-baelish',
+        episode: 37,
+        chapter: 224,
+      },
+      { owner: 'lysa-arryn', person: 'sansa-stark', episode: 37, chapter: 224 },
+      { owner: 'sansa-stark', person: 'lysa-arryn', episode: 37, chapter: 224 },
+      {
+        owner: 'sansa-stark',
+        person: 'petyr-baelish',
+        episode: 37,
+        chapter: 224,
+      },
+      {
+        owner: 'petyr-baelish',
+        person: 'lysa-arryn',
+        episode: 37,
+        chapter: 224,
+      },
+      { owner: 'robin-arryn', person: 'lysa-arryn', episode: 37, chapter: 224 },
+      { owner: 'mord', person: 'lysa-arryn', episode: 37, chapter: 224 },
+    ] as const)(
+      'tells $owner’s card for $person the same way at $episode and $chapter',
+      ({ owner, person, episode, chapter }) => {
+        const card = said(owner, person, ep(episode))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ch(chapter))).toBe(card)
+      },
+    )
+
+    it('splits the cousins’ quarrel and Petyr’s scapegoat by medium', () => {
+      expect(said('sansa-stark', 'robin-arryn', ep(37))).toBeDefined()
+      expect(said('sansa-stark', 'robin-arryn', ch(224))).toBeDefined()
+      expect(said('sansa-stark', 'robin-arryn', ep(37))).not.toBe(
+        said('sansa-stark', 'robin-arryn', ch(224)),
+      )
+      expect(said('robin-arryn', 'sansa-stark', ep(37))).not.toBe(
+        said('robin-arryn', 'sansa-stark', ch(224)),
+      )
+      expect(people('petyr-baelish', ch(224))).toContain('marillion')
+      expect(people('petyr-baelish', ep(37))).not.toContain('marillion')
+    })
+
+    it('holds Lysa’s page at her death, 37 and 224', () => {
+      expect(projected('lysa-arryn', showCeiling, locale)).toStrictEqual(
+        projected('lysa-arryn', ep(37), locale),
+      )
+      expect(projected('lysa-arryn', ch(225), locale)).toStrictEqual(
+        projected('lysa-arryn', ch(224), locale),
+      )
+      expect(projected('lysa-arryn', ep(36), locale)).not.toStrictEqual(
+        projected('lysa-arryn', ep(37), locale),
+      )
+    })
+
+    it('ends Pycelle’s show card on Littlefinger’s match at episode 32', () => {
+      const plan = { en: 'is to wed', it: 'sposerà' }[locale]
+
+      expect(said('pycelle', 'petyr-baelish', ep(31))).toContain(plan)
+      expect(said('pycelle', 'petyr-baelish', ep(32))).toBeDefined()
+      expect(said('pycelle', 'petyr-baelish', ep(32))).not.toContain(plan)
+      expect(said('pycelle', 'petyr-baelish', showCeiling)).toBeUndefined()
+    })
+
+    // Wherever an Eyrie page still names the dead after the death, its card
+    // tells it: Joffrey at 32 / 204, Dontos at 33 / 205, Lysa at 37 / 224.
+    const deathWords = {
+      en: /\b(?:died|dies|dead|killed|kills)\b/iu,
+      it: /\b(?:mort[ao]|muore|uccis[ao]|uccide)/iu,
+    }
+
+    it.each([
+      // owner, the medium, a bookmark past the death, the person whose
+      // card tells it: the dead, or Lysa's husband on her own page
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 32,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 34,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 211,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 33,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 37,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 223,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 33,
+        person: 'dontos-hollard',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 34,
+        person: 'dontos-hollard',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 205,
+        person: 'dontos-hollard',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 34,
+        person: 'dontos-hollard',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 211,
+        person: 'dontos-hollard',
+      },
+      {
+        owner: 'oswell-kettleblack',
+        unit: 'chapter',
+        at: 225,
+        person: 'dontos-hollard',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 37, person: 'lysa-arryn' },
+      { owner: 'sansa-stark', unit: 'episode', at: 40, person: 'lysa-arryn' },
+      { owner: 'sansa-stark', unit: 'chapter', at: 225, person: 'lysa-arryn' },
+      { owner: 'petyr-baelish', unit: 'episode', at: 37, person: 'lysa-arryn' },
+      { owner: 'petyr-baelish', unit: 'episode', at: 40, person: 'lysa-arryn' },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 225,
+        person: 'lysa-arryn',
+      },
+      { owner: 'lysa-arryn', unit: 'episode', at: 40, person: 'petyr-baelish' },
+      {
+        owner: 'lysa-arryn',
+        unit: 'chapter',
+        at: 225,
+        person: 'petyr-baelish',
+      },
+      { owner: 'robin-arryn', unit: 'episode', at: 37, person: 'lysa-arryn' },
+      { owner: 'robin-arryn', unit: 'episode', at: 40, person: 'lysa-arryn' },
+      { owner: 'robin-arryn', unit: 'chapter', at: 225, person: 'lysa-arryn' },
+      { owner: 'marillion', unit: 'chapter', at: 225, person: 'lysa-arryn' },
+      { owner: 'yohn-royce', unit: 'episode', at: 40, person: 'lysa-arryn' },
+      { owner: 'anya-waynwood', unit: 'episode', at: 40, person: 'lysa-arryn' },
+      { owner: 'nestor-royce', unit: 'chapter', at: 225, person: 'lysa-arryn' },
+      { owner: 'mord', unit: 'episode', at: 40, person: 'lysa-arryn' },
+      { owner: 'mord', unit: 'chapter', at: 225, person: 'lysa-arryn' },
+      { owner: 'lyn-corbray', unit: 'chapter', at: 225, person: 'lysa-arryn' },
+      {
+        owner: 'brynden-tully',
+        unit: 'chapter',
+        at: 225,
+        person: 'lysa-arryn',
+      },
+    ] as const)(
+      'tells the death on $owner’s $unit $at card for $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(said(owner, person, mark(at))).toMatch(deathWords[locale])
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it adds
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 31,
+        person: 'dontos-hollard',
+      },
+      { owner: 'sansa-stark', unit: 'chapter', at: 203, person: 'robb-stark' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 33,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 205,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 34,
+        person: 'cersei-lannister',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 35, person: 'lysa-arryn' },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 212,
+        person: 'oswell-kettleblack',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 38, person: 'yohn-royce' },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 33,
+        person: 'dontos-hollard',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 205,
+        person: 'dontos-hollard',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 35,
+        person: 'robin-arryn',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 212,
+        person: 'oswell-kettleblack',
+      },
+      { owner: 'petyr-baelish', unit: 'episode', at: 38, person: 'yohn-royce' },
+      { owner: 'petyr-baelish', unit: 'chapter', at: 224, person: 'marillion' },
+      { owner: 'lysa-arryn', unit: 'episode', at: 35, person: 'petyr-baelish' },
+      {
+        owner: 'lysa-arryn',
+        unit: 'chapter',
+        at: 212,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'robin-arryn',
+        unit: 'episode',
+        at: 35,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'robin-arryn',
+        unit: 'chapter',
+        at: 212,
+        person: 'petyr-baelish',
+      },
+      { owner: 'marillion', unit: 'chapter', at: 212, person: 'sansa-stark' },
+      { owner: 'marillion', unit: 'chapter', at: 224, person: 'lysa-arryn' },
+      {
+        owner: 'oswell-kettleblack',
+        unit: 'chapter',
+        at: 212,
+        person: 'petyr-baelish',
+      },
+      { owner: 'yohn-royce', unit: 'episode', at: 38, person: 'petyr-baelish' },
+      {
+        owner: 'anya-waynwood',
+        unit: 'episode',
+        at: 38,
+        person: 'petyr-baelish',
+      },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(people(owner, mark(at - 1))).not.toContain(person)
+        expect(people(owner, mark(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it rewords
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 31,
+        person: 'tyrion-lannister',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 32,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 203,
+        person: 'tyrion-lannister',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 33,
+        person: 'dontos-hollard',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 205,
+        person: 'tyrion-lannister',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 34,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 35,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 212,
+        person: 'petyr-baelish',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 37, person: 'lysa-arryn' },
+      { owner: 'sansa-stark', unit: 'chapter', at: 224, person: 'lysa-arryn' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 38,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 172,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 204,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 33,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 205,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 34,
+        person: 'sansa-stark',
+      },
+      { owner: 'petyr-baelish', unit: 'episode', at: 35, person: 'lysa-arryn' },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 212,
+        person: 'lysa-arryn',
+      },
+      { owner: 'petyr-baelish', unit: 'episode', at: 37, person: 'lysa-arryn' },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 224,
+        person: 'lysa-arryn',
+      },
+      { owner: 'petyr-baelish', unit: 'episode', at: 38, person: 'lysa-arryn' },
+      { owner: 'lysa-arryn', unit: 'episode', at: 35, person: 'robin-arryn' },
+      { owner: 'lysa-arryn', unit: 'chapter', at: 212, person: 'robin-arryn' },
+      { owner: 'lysa-arryn', unit: 'episode', at: 37, person: 'petyr-baelish' },
+      {
+        owner: 'lysa-arryn',
+        unit: 'chapter',
+        at: 224,
+        person: 'petyr-baelish',
+      },
+      { owner: 'robin-arryn', unit: 'episode', at: 35, person: 'lysa-arryn' },
+      { owner: 'robin-arryn', unit: 'chapter', at: 212, person: 'lysa-arryn' },
+      { owner: 'robin-arryn', unit: 'episode', at: 37, person: 'lysa-arryn' },
+      { owner: 'robin-arryn', unit: 'chapter', at: 224, person: 'lysa-arryn' },
+      {
+        owner: 'robin-arryn',
+        unit: 'episode',
+        at: 38,
+        person: 'petyr-baelish',
+      },
+      { owner: 'nestor-royce', unit: 'chapter', at: 224, person: 'lysa-arryn' },
+      { owner: 'mord', unit: 'episode', at: 37, person: 'lysa-arryn' },
+      { owner: 'mord', unit: 'chapter', at: 224, person: 'lysa-arryn' },
+      { owner: 'lyn-corbray', unit: 'chapter', at: 212, person: 'lysa-arryn' },
+      { owner: 'lyn-corbray', unit: 'chapter', at: 224, person: 'lysa-arryn' },
+      {
+        owner: 'brynden-tully',
+        unit: 'chapter',
+        at: 224,
+        person: 'lysa-arryn',
+      },
+      { owner: 'pycelle', unit: 'episode', at: 32, person: 'petyr-baelish' },
     ] as const)(
       'rewords $owner’s card in its $unit $at snapshot for $person',
       ({ owner, unit, at, person }) => {

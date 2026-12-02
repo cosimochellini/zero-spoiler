@@ -63,6 +63,7 @@ export const season4: ThronesSaga = {
     // had rowed her out of King's Landing in Sansa V (chapter 205) (A Wiki
     // of Ice and Fire, Chapters 61 and 68 and Oswell Kettleblack).
     'oswell-kettleblack': {
+      relationships: season4Relationships['oswell-kettleblack'],
       role: {
         it: 'Uomo al servizio di Petyr Baelish',
         en: 'Man in Petyr Baelish’s service',
