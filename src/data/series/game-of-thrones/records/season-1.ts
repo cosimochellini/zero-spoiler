@@ -2489,9 +2489,9 @@ export const season1: ThronesSaga = {
     // Show: "Breaker of Chains" (season 4 episode 3, absolute 33), Sam brings
     // Gilly to the village. Books: Jon IX (site chapter 71), Jon rides south
     // through it. Naming (#1741): the show says the name in episode 4 (Sam on
-    // its brothel) and again in "Two Swords" (episode 31, Thorne on "the
-    // Mole's Town brothel"), so it opens at its first visit; the episode 33
-    // synopsis calls it "a vassal town" (owner check).
+    // its brothel), so it opens at its first visit; "Two Swords" (episode
+    // 31) lists it as mentioned, with no quote found (unverified), and the
+    // episode 33 synopsis calls it "a vassal town" (owner check).
     {
       id: 'moles-town',
       kind: 'place',
@@ -5941,8 +5941,8 @@ export const season1: ThronesSaga = {
         en: 'Knight at the Bloody Gate',
       },
       log: {
-        it: 'Presta servizio alla Porta Insanguinata, dove la strada entra nella Valle. Porterebbe degli uomini sulle montagne contro i clan, ma lady Lysa lo ha proibito.',
-        en: 'He serves at the Bloody Gate, where the road enters the Vale. He would lead men into the mountains against the clans, but Lady Lysa has forbidden it.',
+        it: 'Presta servizio alla Porta Insanguinata, dove la strada entra nella Valle. Lady Lysa ha proibito di mandare uomini contro i clan.',
+        en: 'He serves at the Bloody Gate, where the road enters the Vale. Lady Lysa has forbidden sending men out against the clans.',
       },
       status: [{ episode: 35, chapter: 35, source: 'chapter', value: 'alive' }],
       affiliation: [
