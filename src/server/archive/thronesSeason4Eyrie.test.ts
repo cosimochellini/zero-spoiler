@@ -1,13 +1,16 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season4 } from '~/data/series/game-of-thrones/records/season-4'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { drawnIn, recordIn, sidesOf, unlisted } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
+import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
@@ -23,7 +26,7 @@ const { archive } = series
 const RECORDS: {
   chapter: number
   episode: number
-  id: string
+  id: keyof typeof DRAWINGS
   source?: 'chapter' | 'episode'
 }[] = [
   { id: 'oswell-kettleblack', episode: 35, chapter: 212, source: 'chapter' },
@@ -247,3 +250,82 @@ describe('the season’s leads', () => {
     )
   })
 })
+
+/**
+ * Every stage of the drawings of the records the Eyrie group redraws
+ * (#1757), with the medium the engine reads it in; `stage` is its index
+ * among the record's stages. The fourth stage adds none to them: Lysa's
+ * fall (37/224) and Petyr's Arryn badge (38/224) were drawn before it, and
+ * the season-1 table, which filed both, walks them too
+ * (`thronesSeason1.test.ts`).
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  source?: 'chapter' | 'episode'
+  stage?: number
+}[] = [
+  { id: 'lysa-arryn', episode: 37, chapter: 224 },
+  { id: 'petyr-baelish', episode: 38, chapter: 224 },
+  {
+    id: 'petyr-baelish',
+    episode: 67,
+    chapter: 344,
+    source: 'episode',
+    stage: 1,
+  },
+]
+
+/** The drawings the table's stages are read against. */
+const ART = { drawings: DRAWINGS, redrawings: REDRAWINGS }
+
+describe('the table of stages', () => {
+  it('lists every stage of each record it redraws', () => {
+    expect(unlisted(STAGES, REDRAWINGS)).toStrictEqual([])
+  })
+})
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    const reached = reader('chapter', archive.series.chapterCeiling)
+    // A drawing no other record shares: not the placeholder bust (#1757).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([other, strokes]) => other !== id && strokes === DRAWINGS[id])
+      .map(([other]) => other)
+
+    expect(sharers).toStrictEqual([])
+    expect(drawingOf(recordIn(archive, id), reached).strokes).toStrictEqual(
+      DRAWINGS[id],
+    )
+    expect(REDRAWINGS[id]).toBeUndefined()
+  })
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, unit, stage: index = 0, ...side }) => {
+    const stage = REDRAWINGS[id]?.[index]
+    // The drawing just before is the last earlier stage this unit reads.
+    const previous = drawnIn(STAGES, ART, { id, unit, below: index })
+
+    it('at its pin, not one before', () => {
+      const owner = recordIn(archive, id)
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, side.before, 'en')).strokes,
+      ).toStrictEqual(previous)
+      expect(
+        drawingOf(owner, readerFor(archive, side.reached, 'en')).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)

@@ -61,7 +61,7 @@ to order it.
   `Personaggi delle Cronache del ghiaccio e del fuoco#Oswell Kettleblack`.
   Relationships: `pending` → #1765.
 
-He shows the placeholder bust until the drawing child (#1757).
+He is drawn as the oar he rows (#1757, see Drawings below).
 
 ## Pending
 
@@ -156,3 +156,28 @@ new to the stage (the Fingers' tower, the Moon Door) belong to the places child
   sons (Sansa VI and VII).
 - **Show descriptors:** the septon who weds Lysa and Petyr in "First of His
   Name", Petyr's crossbowmen in "Breaker of Chains".
+
+## Drawings (#1757)
+
+- **Oswell Kettleblack** (`art/vale.ts`): an oar out over the rail of a rowing
+  boat, its blade in the sea. He rows Sansa to the _Merling King_ in Sansa V
+  (205) and rows her and Petyr ashore in the Fingers in Sansa VI (212), his gate
+  (A Wiki of Ice and Fire, Oswell Kettleblack). It replaces his `PERSON`
+  placeholder. No stage.
+- **Already drawn:** Lysa's fall through the Moon Door (37 / 224) and Petyr's
+  Arryn badge (38 / 224). The group's test walks both, with Petyr's show-only
+  death stage (67 / 344), in a table that must list every stage of each record
+  it names.
+- **No new stage**, because these are roles that change no drawn object:
+  - Sansa's flight (33 / 205) and her alias (35 / 212, split by medium);
+  - Lysa's marriage (35 / 212);
+  - Petyr's marriage (35 / 212) and widowhood (37 / 224);
+  - Marillion's accusation (224, books only). His sky cell is _A Feast for
+    Crows_', past the stage.
+- **Sansa's dark hair** (owner check, not drawn). The show darkens her hair in
+  "The Mountain and the Viper" (38; Game of Thrones Wiki, Sansa Stark, ref
+  GOT408). In the books, Lysa plans the dye in Sansa VII (224; A Wiki of Ice and
+  Fire, Hair dye), and the page first tells the dyeing in Alayne I of _A Feast
+  for Crows_ (249). The hair does not touch her hoop, and no draft read at 56
+  px. If the owner wants a stage, it is 38 / 249, or 38 / 224 if Sansa VII
+  already shows the dye.
