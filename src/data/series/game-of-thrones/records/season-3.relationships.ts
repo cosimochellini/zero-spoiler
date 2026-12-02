@@ -2591,6 +2591,323 @@ const kingsLanding4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Dorne's visitors (#1764): Oberyn's and Ellaria's stage-4 cards. The show:
+ * "Two Swords" (31), "The Lion and the Rose" (32), "Breaker of Chains" (33),
+ * "First of His Name" (35), "The Laws of Gods and Men" (36), "Mockingbird"
+ * (37) and "The Mountain and the Viper" (38). The books: Tyrion VI (197),
+ * Tyrion IX (210) and Tyrion X (214). Oberyn dies at 38 / 214, the one pair
+ * both media share; every card from there on speaks of him in the past.
+ */
+const dorne4 = {
+  // Oberyn, the show
+  obeTyrion31: {
+    character: 'tyrion-lannister',
+    type: { en: 'Lannister he warns', it: 'Lannister che avverte' },
+    summary: {
+      en: 'Tywin’s son, who comes for him at a brothel on the day he arrives. Oberyn tells him how Elia and her children were butchered, and wants his father told that Dorne has a debt to collect.',
+      it: 'Il figlio di Tywin, che va a cercarlo in un bordello il giorno del suo arrivo. Oberyn gli racconta come sono stati massacrati Elia e i suoi figli, e vuole che suo padre sappia che Dorne ha un debito da riscuotere.',
+    },
+  },
+  obeTywin31: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord he blames', it: 'Lord che accusa' },
+    summary: {
+      en: 'Tyrion’s father. Oberyn holds that if the Mountain killed Elia, he did it on Tywin’s order.',
+      it: 'Il padre di Tyrion. Per Oberyn, se la Montagna ha ucciso Elia, lo ha fatto per ordine di Tywin.',
+    },
+  },
+  obeGregor31: {
+    character: 'gregor-clegane',
+    type: { en: 'Man he wants dead', it: 'Uomo che vuole morto' },
+    summary: {
+      en: 'The Mountain, who by every account raped and killed Elia in the sack of King’s Landing. Oberyn has come for him.',
+      it: 'La Montagna, che a quanto si dice ha violentato e ucciso Elia nel sacco di Approdo del Re. Oberyn è venuto per lui.',
+    },
+  },
+  obeEllariaShow: {
+    character: 'ellaria-sand',
+    type: { en: 'Paramour', it: 'Amante' },
+    summary: {
+      en: 'The woman who came to King’s Landing with him. They pick lovers together at the brothel, and she goes with him to the royal wedding.',
+      it: 'La donna venuta con lui ad Approdo del Re. Al bordello scelgono insieme con chi andare a letto, e lei lo accompagna alle nozze reali.',
+    },
+  },
+  obeTywin32: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord he blames', it: 'Lord che accusa' },
+    summary: {
+      en: 'Tyrion’s father, whom he meets at the wedding. Oberyn holds that if the Mountain killed Elia, he did it on Tywin’s order.',
+      it: 'Il padre di Tyrion, che incontra alle nozze. Per Oberyn, se la Montagna ha ucciso Elia, lo ha fatto per ordine di Tywin.',
+    },
+  },
+  obeCersei32: {
+    character: 'cersei-lannister',
+    type: { en: 'Lannister he taunts', it: 'Lannister che provoca' },
+    summary: {
+      en: 'Joffrey’s mother, who sneers at Ellaria’s birth at the wedding. Oberyn reminds her that her daughter Myrcella is in Dorne.',
+      it: 'La madre di Joffrey, che alle nozze disprezza le origini di Ellaria. Oberyn le ricorda che sua figlia Myrcella si trova a Dorne.',
+    },
+  },
+  obeJoffrey32: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king whose wedding he attends in his brother’s place. Joffrey dies at the feast.',
+      it: 'Il re alle cui nozze partecipa al posto del fratello. Joffrey muore al banchetto.',
+    },
+  },
+  obeTywin33: {
+    character: 'tywin-lannister',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The Hand, who walks in on him at the brothel. Tywin denies ordering Elia’s death, asks him to sit as the third judge at Tyrion’s trial, and offers him a seat on the small council and a meeting with the Mountain. Oberyn accepts.',
+      it: 'Il Primo Cavaliere, che lo sorprende nel bordello. Tywin nega di aver ordinato la morte di Elia, gli chiede di essere il terzo giudice al processo di Tyrion e gli offre un seggio nel concilio ristretto e un incontro con la Montagna. Oberyn accetta.',
+    },
+  },
+  obeTyrion33: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Tywin’s son, accused of the king’s murder. Tywin asks Oberyn, who knows poisons, whether he helped Tyrion.',
+      it: 'Il figlio di Tywin, accusato dell’omicidio del re. Tywin chiede a Oberyn, esperto di veleni, se abbia aiutato Tyrion.',
+    },
+  },
+  obeGregor33: {
+    character: 'gregor-clegane',
+    type: { en: 'Man he wants dead', it: 'Uomo che vuole morto' },
+    summary: {
+      en: 'The Mountain, whom he holds guilty of Elia’s death. Tywin promises to bring the two of them face to face.',
+      it: 'La Montagna, che ritiene colpevole della morte di Elia. Tywin promette di metterli faccia a faccia.',
+    },
+  },
+  obeCersei35: {
+    character: 'cersei-lannister',
+    type: { en: 'Myrcella’s mother', it: 'Madre di Myrcella' },
+    summary: {
+      en: 'Joffrey’s mother. She finds him in the gardens, asks after Myrcella, and gives him a gift to take to her daughter.',
+      it: 'La madre di Joffrey. Lo raggiunge nei giardini, gli chiede notizie di Myrcella e gli affida un regalo per la figlia.',
+    },
+  },
+  obeMyrcella35: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Ward of his house', it: 'Ospite della sua casa' },
+    summary: {
+      en: 'Cersei’s daughter, who lives in Dorne. Oberyn tells Cersei she is well and plays with two of his daughters.',
+      it: 'La figlia di Cersei, che vive a Dorne. Oberyn racconta a Cersei che sta bene e gioca con due delle sue figlie.',
+    },
+  },
+  obeTyrion36: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused he judges', it: 'Accusato che giudica' },
+    summary: {
+      en: 'Tywin’s son, on trial for the king’s murder. Oberyn sits as one of his three judges, and looks interested when Tyrion demands a trial by combat.',
+      it: 'Il figlio di Tywin, processato per l’omicidio del re. Oberyn è uno dei suoi tre giudici, e si mostra interessato quando Tyrion chiede un processo per combattimento.',
+    },
+  },
+  obeTywin36: {
+    character: 'tywin-lannister',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The Hand, who sits with him on the small council and as a judge at Tyrion’s trial. Oberyn does not rise when Tywin enters.',
+      it: 'Il Primo Cavaliere, che siede con lui nel concilio ristretto e come giudice al processo di Tyrion. Oberyn non si alza quando Tywin entra.',
+    },
+  },
+  obeMace36: {
+    character: 'mace-tyrell',
+    type: { en: 'Fellow judge', it: 'Altro giudice' },
+    summary: {
+      en: 'The lord of Highgarden, who sits with him on the small council and as a judge at Tyrion’s trial.',
+      it: 'Il signore di Alto Giardino, che siede con lui nel concilio ristretto e come giudice al processo di Tyrion.',
+    },
+  },
+  obeVarys36: {
+    character: 'varys',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'The eunuch he unsettles in the throne room by guessing that he was born in Lys. Varys says the throne is the one thing he cares about.',
+      it: 'L’eunuco che mette a disagio nella sala del trono indovinando che è nato a Lys. Varys dice che il trono è l’unica cosa che gli interessa.',
+    },
+  },
+  obeTyrion37: {
+    character: 'tyrion-lannister',
+    type: { en: 'Champion', it: 'Campione' },
+    summary: {
+      en: 'Tywin’s son, whom he first saw as a baby at Casterly Rock. Oberyn visits his cell, tells him so, and offers to be his champion against the Mountain.',
+      it: 'Il figlio di Tywin, che ha visto per la prima volta in fasce a Castel Granito. Oberyn va a trovarlo in cella, glielo racconta e si offre come suo campione contro la Montagna.',
+    },
+  },
+  obeCersei37: {
+    character: 'cersei-lannister',
+    type: { en: 'Lannister he taunts', it: 'Lannister che provoca' },
+    summary: {
+      en: 'Tywin’s daughter, who showed him and Elia her baby brother at Casterly Rock and already hated him. She has chosen the Mountain as her champion.',
+      it: 'La figlia di Tywin, che a Castel Granito mostrò a lui e a Elia il fratellino in fasce, e già lo odiava. Ha scelto la Montagna come suo campione.',
+    },
+  },
+  obeGregor37: {
+    character: 'gregor-clegane',
+    type: { en: 'Man he wants dead', it: 'Uomo che vuole morto' },
+    summary: {
+      en: 'The Mountain, Cersei’s champion. Oberyn means to begin his revenge for Elia with him.',
+      it: 'La Montagna, campione di Cersei. Oberyn vuole cominciare da lui la sua vendetta per Elia.',
+    },
+  },
+  // Oberyn, the books: Tyrion IX (210)
+  obeTyrion210: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused he judges', it: 'Accusato che giudica' },
+    summary: {
+      en: 'Tywin’s son, on trial for the king’s murder, with Oberyn among his judges. Oberyn visits his cell, hears from him that the Mountain killed Elia, and speaks of standing as his champion.',
+      it: 'Il figlio di Tywin, processato per l’omicidio del re, con Oberyn tra i giudici. Oberyn va a trovarlo in cella, sente da lui che è stata la Montagna a uccidere Elia e parla di battersi come suo campione.',
+    },
+  },
+  obeCersei210: {
+    character: 'cersei-lannister',
+    type: {
+      en: 'Queen who wants his vote',
+      it: 'Regina che vuole il suo voto',
+    },
+    summary: {
+      en: 'Tyrion’s sister, who has tried to buy his vote at the trial with talk of marriage.',
+      it: 'La sorella di Tyrion, che ha cercato di comprare il suo voto al processo parlando di nozze.',
+    },
+  },
+  obeTywin210: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord he blames', it: 'Lord che accusa' },
+    summary: {
+      en: 'Tyrion’s father, who sits with him as a judge. Tywin has told him that Amory Lorch killed Elia and her children.',
+      it: 'Il padre di Tyrion, che siede con lui come giudice. Tywin gli ha detto che a uccidere Elia e i suoi figli è stato Amory Lorch.',
+    },
+  },
+  obeGregor210: {
+    character: 'gregor-clegane',
+    type: { en: 'Man he wants dead', it: 'Uomo che vuole morto' },
+    summary: {
+      en: 'The Mountain. Tywin named Amory Lorch, but Tyrion tells Oberyn that it was the Mountain who raped and killed Elia. Oberyn means to kill him.',
+      it: 'La Montagna. Tywin ha fatto il nome di Amory Lorch, ma Tyrion dice a Oberyn che è stata la Montagna a violentare e uccidere Elia. Oberyn intende ucciderlo.',
+    },
+  },
+  // Oberyn, both media: his death, 38 / 214
+  obeGregorKiller: {
+    character: 'gregor-clegane',
+    type: { en: 'Man who killed him', it: 'Uomo che lo ha ucciso' },
+    summary: {
+      en: 'The Mountain, Cersei’s champion. Oberyn wounded him badly while accusing him of Elia’s murder, but the Mountain dragged him down and killed him with his bare hands, admitting the murder as he did.',
+      it: 'La Montagna, campione di Cersei. Oberyn lo ha ferito gravemente accusandolo dell’omicidio di Elia, ma la Montagna lo ha trascinato a terra e lo ha ucciso a mani nude, confessando il delitto.',
+    },
+  },
+  obeTyrionFought: {
+    character: 'tyrion-lannister',
+    type: { en: 'Man he fought for', it: 'Uomo per cui ha combattuto' },
+    summary: {
+      en: 'Tywin’s son, accused of the king’s murder. Oberyn fought as his champion in the trial by combat, and died in it.',
+      it: 'Il figlio di Tywin, accusato dell’omicidio del re. Oberyn ha combattuto come suo campione nel processo per combattimento, e ci è morto.',
+    },
+  },
+  obeEllariaWatched: {
+    character: 'ellaria-sand',
+    type: { en: 'Paramour', it: 'Amante' },
+    summary: {
+      en: 'The woman who came to King’s Landing with him. She watched him die in the trial by combat.',
+      it: 'La donna venuta con lui ad Approdo del Re. Lo ha visto morire nel processo per combattimento.',
+    },
+  },
+  obeTywinBlamed: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord he blamed', it: 'Lord che accusava' },
+    summary: {
+      en: 'Tyrion’s father, one of the judges at Tyrion’s trial. Oberyn held him to blame for Elia’s death.',
+      it: 'Il padre di Tyrion, uno dei giudici al processo del figlio. Oberyn lo riteneva responsabile della morte di Elia.',
+    },
+  },
+  obeCerseiChampion: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'Tywin’s daughter, who chose the Mountain as her champion against Tyrion.',
+      it: 'La figlia di Tywin, che ha scelto la Montagna come suo campione contro Tyrion.',
+    },
+  },
+
+  // Ellaria, the show
+  ellOberynShow: {
+    character: 'oberyn-martell',
+    type: { en: 'Paramour', it: 'Amante' },
+    summary: {
+      en: 'The Dornish prince she came to King’s Landing with. They pick lovers together at the brothel, and she goes with him to the royal wedding.',
+      it: 'Il principe dorniano con cui è venuta ad Approdo del Re. Al bordello scelgono insieme con chi andare a letto, e lei lo accompagna alle nozze reali.',
+    },
+  },
+  ellCersei32: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen who scorns her', it: 'Regina che la disprezza' },
+    summary: {
+      en: 'Joffrey’s mother, who sneers at her bastard birth when Oberyn introduces her at the wedding.',
+      it: 'La madre di Joffrey, che disprezza la sua nascita illegittima quando Oberyn gliela presenta alle nozze.',
+    },
+  },
+  ellTywin32: {
+    character: 'tywin-lannister',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Cersei’s father, who is courteous to her when Oberyn introduces her at the wedding.',
+      it: 'Il padre di Cersei, che è cortese con lei quando Oberyn gliela presenta alle nozze.',
+    },
+  },
+  ellJoffrey32: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king whose wedding she attends with Oberyn. Joffrey dies at the feast.',
+      it: 'Il re alle cui nozze partecipa con Oberyn. Joffrey muore al banchetto.',
+    },
+  },
+  ellTywin33: {
+    character: 'tywin-lannister',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The Hand, who walks in on her and Oberyn at the brothel and asks to speak with Oberyn alone. She leaves them.',
+      it: 'Il Primo Cavaliere, che sorprende lei e Oberyn nel bordello e chiede di parlare da solo con Oberyn. Lei li lascia.',
+    },
+  },
+  // Ellaria, the books: Tyrion VI (197)
+  ellOlenna: {
+    character: 'olenna-tyrell',
+    type: { en: 'Lady who insults her', it: 'Lady che la insulta' },
+    summary: {
+      en: 'The Tyrells’ grandmother, who calls her Oberyn’s whore in the yard of the Red Keep.',
+      it: 'La nonna dei Tyrell, che nel cortile della Fortezza Rossa le dà della sgualdrina di Oberyn.',
+    },
+  },
+  // Ellaria, both media: Oberyn's death, 38 / 214
+  ellOberynKilled: {
+    character: 'oberyn-martell',
+    type: { en: 'Paramour', it: 'Amante' },
+    summary: {
+      en: 'The Dornish prince she came to King’s Landing with. She watched the Mountain kill him in the trial by combat.',
+      it: 'Il principe dorniano con cui è venuta ad Approdo del Re. Ha visto la Montagna ucciderlo nel processo per combattimento.',
+    },
+  },
+  ellGregor: {
+    character: 'gregor-clegane',
+    type: { en: 'Oberyn’s killer', it: 'Uccisore di Oberyn' },
+    summary: {
+      en: 'The Mountain, Cersei’s champion, who killed Oberyn with his bare hands before her eyes.',
+      it: 'La Montagna, campione di Cersei, che ha ucciso Oberyn a mani nude davanti ai suoi occhi.',
+    },
+  },
+  ellTyrion: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Tywin’s son, accused of the king’s murder. Oberyn died fighting as his champion.',
+      it: 'Il figlio di Tywin, accusato dell’omicidio del re. Oberyn è morto combattendo come suo campione.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Megga's and Alla's snapshots before the wedding, the same in both: Margaery
  * and Sansa from Sansa I (150), and Elinor from Sansa II (160), where the
  * cousins' ranks are told. Books only; the episodes only order them.
@@ -3242,6 +3559,101 @@ export const season3Relationships = {
         kingsLanding.obeEllaria,
       ],
     },
+    // Stage 4 (#1764). The show, from his gate: "Two Swords" (31) to
+    // "Mockingbird" (37). Ellaria opens at 32, so she joins there.
+    {
+      episode: 31,
+      chapter: 182,
+      source: 'episode',
+      value: [dorne4.obeTyrion31, dorne4.obeTywin31, dorne4.obeGregor31],
+    },
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        dorne4.obeEllariaShow,
+        dorne4.obeTywin32,
+        dorne4.obeCersei32,
+        dorne4.obeJoffrey32,
+        dorne4.obeGregor31,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 210,
+      source: 'episode',
+      value: [
+        dorne4.obeTywin33,
+        dorne4.obeTyrion33,
+        dorne4.obeGregor33,
+        dorne4.obeEllariaShow,
+        dorne4.obeCersei32,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 210,
+      source: 'episode',
+      value: [
+        dorne4.obeCersei35,
+        dorne4.obeMyrcella35,
+        dorne4.obeTywin33,
+        dorne4.obeGregor33,
+        dorne4.obeEllariaShow,
+      ],
+    },
+    {
+      episode: 36,
+      chapter: 210,
+      source: 'episode',
+      value: [
+        dorne4.obeTyrion36,
+        dorne4.obeTywin36,
+        dorne4.obeMace36,
+        dorne4.obeVarys36,
+        dorne4.obeEllariaShow,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 214,
+      source: 'episode',
+      value: [
+        dorne4.obeTyrion37,
+        dorne4.obeCersei37,
+        dorne4.obeGregor37,
+        dorne4.obeTywin36,
+        dorne4.obeEllariaShow,
+      ],
+    },
+    // The books: Tyrion IX (210), where he sits as a judge and visits
+    // Tyrion's cell.
+    {
+      episode: 36,
+      chapter: 210,
+      source: 'chapter',
+      value: [
+        dorne4.obeTyrion210,
+        dorne4.obeGregor210,
+        dorne4.obeTywin210,
+        dorne4.obeCersei210,
+        kingsLanding.obeEllaria,
+      ],
+    },
+    // Both media: his death in the trial by combat, "The Mountain and the
+    // Viper" (38) and Tyrion X (214). His page holds there.
+    {
+      episode: 38,
+      chapter: 214,
+      value: [
+        dorne4.obeGregorKiller,
+        dorne4.obeTyrionFought,
+        dorne4.obeEllariaWatched,
+        dorne4.obeTywinBlamed,
+        dorne4.obeCerseiChampion,
+      ],
+    },
   ],
   // Tyrion V (182); episode 32, her show gate, only orders the entry.
   'ellaria-sand': [
@@ -3250,6 +3662,45 @@ export const season3Relationships = {
       chapter: 182,
       source: 'chapter',
       value: [kingsLanding.ellOberyn, kingsLanding.ellTyrion],
+    },
+    // Stage 4 (#1764). The show: "The Lion and the Rose" (32), her gate,
+    // which also tells the brothel of "Two Swords" (31), and "Breaker of
+    // Chains" (33).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        dorne4.ellOberynShow,
+        dorne4.ellCersei32,
+        dorne4.ellTywin32,
+        dorne4.ellJoffrey32,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        dorne4.ellOberynShow,
+        dorne4.ellTywin33,
+        dorne4.ellCersei32,
+        dorne4.ellJoffrey32,
+      ],
+    },
+    // The books: Tyrion VI (197), Olenna's insult in the yard.
+    {
+      episode: 32,
+      chapter: 197,
+      source: 'chapter',
+      value: [kingsLanding.ellOberyn, kingsLanding.ellTyrion, dorne4.ellOlenna],
+    },
+    // Both media: Oberyn's death, "The Mountain and the Viper" (38) and
+    // Tyrion X (214).
+    {
+      episode: 38,
+      chapter: 214,
+      value: [dorne4.ellOberynKilled, dorne4.ellGregor, dorne4.ellTyrion],
     },
   ],
   // Dragonstone (#1657). Books only: Davos IV (180), their gate. Episode 28,

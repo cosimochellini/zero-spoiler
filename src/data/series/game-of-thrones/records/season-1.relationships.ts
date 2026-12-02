@@ -21813,6 +21813,191 @@ const kingsLanding4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Dorne's visitors (#1764): Gregor's stage-4 cards. The show: "Two Swords"
+ * (31), "Mockingbird" (37), "The Mountain and the Viper" (38) and "The
+ * Children" (40). The books: Tyrion VI (197), Jaime VII (206), Tyrion X
+ * (214), Jaime IX (216) and Tyrion XI (221). He kills Oberyn at 38 / 214,
+ * the one pair both media share. Only the show tells inside the stage that
+ * Oberyn's spear was poisoned, so the books' cards say only that he is
+ * wounded.
+ */
+const dorne4 = {
+  // The show
+  greOberyn31: {
+    character: 'oberyn-martell',
+    type: {
+      en: 'Prince who wants him dead',
+      it: 'Principe che lo vuole morto',
+    },
+    summary: {
+      en: 'The Dornish prince who comes to King’s Landing for revenge. He holds the Mountain guilty of raping and killing his sister Elia.',
+      it: 'Il principe dorniano che viene ad Approdo del Re in cerca di vendetta. Ritiene la Montagna colpevole di aver violentato e ucciso sua sorella Elia.',
+    },
+  },
+  greCersei37: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he fights for', it: 'Regina per cui combatte' },
+    summary: {
+      en: 'The queen who names him her champion for Tyrion’s trial by combat. She watches him cut down prisoners and is pleased.',
+      it: 'La regina che lo nomina suo campione per il processo per combattimento di Tyrion. Lo guarda fare a pezzi dei prigionieri, soddisfatta.',
+    },
+  },
+  greTyrion37: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Cersei’s brother, accused of the king’s murder, who has demanded a trial by combat.',
+      it: 'Il fratello di Cersei, accusato dell’omicidio del re, che ha chiesto un processo per combattimento.',
+    },
+  },
+  greOberyn37: {
+    character: 'oberyn-martell',
+    type: {
+      en: 'Prince who wants him dead',
+      it: 'Principe che lo vuole morto',
+    },
+    summary: {
+      en: 'The Dornish prince who blames him for Elia’s death. He offers to fight him as Tyrion’s champion.',
+      it: 'Il principe dorniano che lo accusa della morte di Elia. Si offre di affrontarlo come campione di Tyrion.',
+    },
+  },
+  greQyburn40: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man stripped of his maester’s chain, who offers to save him where Pycelle cannot. Cersei lets him try, though Qyburn warns that it may change him.',
+      it: 'L’uomo a cui è stata tolta la catena da maestro, che si offre di salvarlo dove Pycelle non può. Cersei glielo lascia fare, anche se Qyburn avverte che potrebbe cambiarlo.',
+    },
+  },
+  grePycelle40: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who finds that Oberyn’s spear was poisoned and says nothing can save him. Cersei dismisses him.',
+      it: 'Il Gran Maestro, che scopre che la lancia di Oberyn era avvelenata e dice che niente può salvarlo. Cersei lo congeda.',
+    },
+  },
+  greCersei40: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he fought for', it: 'Regina per cui ha combattuto' },
+    summary: {
+      en: 'The queen who named him her champion. She lets Qyburn do whatever he can to save him.',
+      it: 'La regina che lo ha nominato suo campione. Lascia che Qyburn faccia tutto il possibile per salvarlo.',
+    },
+  },
+  greOberynPoison: {
+    character: 'oberyn-martell',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'The Dornish prince who fought him as Tyrion’s champion and died at his hands. Oberyn’s spear was poisoned, and the Mountain’s wounds are rotting.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion ed è morto per mano sua. La lancia di Oberyn era avvelenata, e le ferite della Montagna stanno marcendo.',
+    },
+  },
+  // The books
+  greTywin197: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'His lord, who will not give him up to the Dornish. Tywin means to keep him away from the city while Oberyn is there.',
+      it: 'Il suo signore, che non intende consegnarlo ai dorniani. Tywin vuole tenerlo lontano dalla città finché Oberyn resta lì.',
+    },
+  },
+  greOberynBooks: {
+    character: 'oberyn-martell',
+    type: {
+      en: 'Prince who wants him dead',
+      it: 'Principe che lo vuole morto',
+    },
+    summary: {
+      en: 'The Dornish prince who has come to King’s Landing seeking justice for his sister Elia, whom the Mountain is said to have killed.',
+      it: 'Il principe dorniano venuto ad Approdo del Re a chiedere giustizia per la sorella Elia, che si dice sia stata uccisa dalla Montagna.',
+    },
+  },
+  greTywin206: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'His lord. Tywin tells Jaime that the Mountain has taken Harrenhal from Vargo Hoat’s company and will kill Vargo soon.',
+      it: 'Il suo signore. Tywin racconta a Jaime che la Montagna ha strappato Harrenhal alla compagnia di Vargo Hoat e che presto ucciderà Vargo.',
+    },
+  },
+  greVargo206: {
+    character: 'vargo-hoat',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The sellsword captain whose company he routed at Harrenhal. He keeps Vargo alive for his own amusement.',
+      it: 'Il capitano di ventura la cui compagnia ha sbaragliato a Harrenhal. Tiene in vita Vargo per divertirsi.',
+    },
+  },
+  // Both media: Oberyn's death, 38 / 214
+  greOberynKilled: {
+    character: 'oberyn-martell',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'The Dornish prince who fought him as Tyrion’s champion. Oberyn wounded him badly, but the Mountain dragged him down and killed him with his bare hands, admitting to Elia’s murder as he did.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. Oberyn lo ha ferito gravemente, ma la Montagna lo ha trascinato a terra e lo ha ucciso a mani nude, confessando l’omicidio di Elia.',
+    },
+  },
+  greCerseiChampion: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he fought for', it: 'Regina per cui ha combattuto' },
+    summary: {
+      en: 'The queen who named him her champion for Tyrion’s trial by combat.',
+      it: 'La regina che lo ha nominato suo campione per il processo per combattimento di Tyrion.',
+    },
+  },
+  greTyrionChampion: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Cersei’s brother, accused of the king’s murder. The Mountain killed his champion.',
+      it: 'Il fratello di Cersei, accusato dell’omicidio del re. La Montagna gli ha ucciso il campione.',
+    },
+  },
+  // The books, after the combat
+  grePycelle216: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who keeps him in his solar and tends his wounds. On Tywin’s orders he must keep him alive.',
+      it: 'Il Gran Maestro, che lo tiene nel suo studio e gli cura le ferite. Per ordine di Tywin deve tenerlo in vita.',
+    },
+  },
+  greTywin216: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'His lord, who wants him kept alive so that he can be executed and Dorne placated.',
+      it: 'Il suo signore, che vuole tenerlo in vita per poterlo giustiziare e placare Dorne.',
+    },
+  },
+  greOberynWounds: {
+    character: 'oberyn-martell',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'The Dornish prince who fought him as Tyrion’s champion. The Mountain killed him, and now lies screaming from the wounds Oberyn gave him.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, e ora urla per le ferite che Oberyn gli ha inferto.',
+    },
+  },
+  grePycelle221: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who keeps him in his solar and tends his wounds, as Tywin ordered.',
+      it: 'Il Gran Maestro, che lo tiene nel suo studio e gli cura le ferite, come aveva ordinato Tywin.',
+    },
+  },
+  greTywin221: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'His lord, who meant to keep him alive so that he could be executed. Tyrion killed Tywin with a crossbow.',
+      it: 'Il suo signore, che voleva tenerlo in vita per poterlo giustiziare. Tyrion ha ucciso Tywin con una balestra.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -30287,6 +30472,103 @@ export const season1Relationships = {
         riverlands2.gregChiswyck,
         riverlands2.gregPolliverBook,
         riverlands2.gregAryaBook,
+      ],
+    },
+    // Stage 4 (#1764). The show: "Two Swords" (31), Oberyn's arrival, and
+    // "Mockingbird" (37), the trial by combat set.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'episode',
+      value: [
+        dorne4.greOberyn31,
+        riverlands2.gregTywinCastellan,
+        riverlands2.gregAryaLeft,
+        riverlands2.gregAmory,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 214,
+      source: 'episode',
+      value: [dorne4.greCersei37, dorne4.greTyrion37, dorne4.greOberyn37],
+    },
+    // The books: Tyrion VI (197), the Dornishmen in the city, where
+    // Chiswyck, dead since Arya VII (104), leaves the selection; Jaime VII
+    // (206), Harrenhal taken.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'chapter',
+      value: [
+        dorne4.greTywin197,
+        dorne4.greOberynBooks,
+        riverlands2.gregTickler,
+        riverlands2.gregPolliverBook,
+        riverlands2.gregAryaBook,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        dorne4.greTywin206,
+        dorne4.greVargo206,
+        dorne4.greOberynBooks,
+        riverlands2.gregTickler,
+        riverlands2.gregPolliverBook,
+      ],
+    },
+    // Both media: the trial by combat, "The Mountain and the Viper" (38)
+    // and Tyrion X (214).
+    {
+      episode: 38,
+      chapter: 214,
+      value: [
+        dorne4.greOberynKilled,
+        dorne4.greCerseiChampion,
+        dorne4.greTyrionChampion,
+      ],
+    },
+    // The show: "The Children" (40), Qyburn and the poison. Tywin, killed
+    // that night, leaves the selection.
+    {
+      episode: 40,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        dorne4.greQyburn40,
+        dorne4.grePycelle40,
+        dorne4.greCersei40,
+        dorne4.greOberynPoison,
+        dorne4.greTyrionChampion,
+      ],
+    },
+    // The books: Jaime IX (216), kept alive in Pycelle's solar, and Tyrion
+    // XI (221), Tywin's death.
+    {
+      episode: 39,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        dorne4.grePycelle216,
+        dorne4.greTywin216,
+        dorne4.greOberynWounds,
+        dorne4.greCerseiChampion,
+        dorne4.greTyrionChampion,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'chapter',
+      value: [
+        dorne4.grePycelle221,
+        dorne4.greTywin221,
+        dorne4.greOberynWounds,
+        dorne4.greCerseiChampion,
+        dorne4.greTyrionChampion,
       ],
     },
   ],
