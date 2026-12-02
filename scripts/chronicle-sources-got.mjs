@@ -5446,7 +5446,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '32:284': {
       source: EPISODE_32,
-      note: 'Show: the At the Dreadfort synopsis (GOT402): Ramsay addressing Theon as Reek, the hunt with Myranda and the dogs, the girl torn apart to Reek’s horror, Roose’s return, the razor, the boys alive, Robb’s death at the Twins taunted. The Theon Greyjoy page (GOT402) has him limping behind the hunt, Roose stabbing Robb through the heart, the razor held at Ramsay’s neck before he goes on shaving, and Jon at Castle Black. The girl, Roose’s wife and the man sent after the boys stay unnamed (pending, #1788). Reek I (site 284), past the stage (#852), orders it.',
+      note: 'Show: the At the Dreadfort synopsis (GOT402): Ramsay addressing Theon as Reek, the hunt with Myranda and the dogs, the girl torn apart to Reek’s horror, Roose’s return, the razor, the boys alive, Robb’s death at the Twins taunted. The Theon Greyjoy page (GOT402) has him limping behind the hunt, Roose stabbing Robb through the heart, the razor held at Ramsay’s neck before he goes on shaving, and, when Roose sends his man after the boys, Reek’s answer that they may be with Jon at Castle Black. The girl, Roose’s wife and the man sent after the boys stay unnamed (pending, #1788). Reek I (site 284), past the stage (#852), orders it.',
     },
     '36:292': {
       source: `${SHOW}Theon_Greyjoy`,
