@@ -442,6 +442,18 @@ Dorne's visitors (#1748) file no record of their own: they step Oberyn Martell
 champion), and give Qyburn the queen's service at episode 40, which the books
 tell only in Cersei II of _A Feast for Crows_ (site chapter 233, #852).
 
+The Eyrie (#1749) adds Oswell Kettleblack, the books' alone, with the stage's
+steps of Sansa Stark (fled and hidden in the Vale as Alayne, by medium), Petyr
+Baelish and Lysa Arryn (wed), and Marillion (accused, in the books); Lysa's
+death was filed with her season-1 record. Lothor Brune waits for stage 5, where
+a quote first names him.
+
+Arya and the Hound (#1750) file no record of their own either: Arya Stark leaves
+the Hound and boards a ship bound for Braavos at episode 40 and site chapter
+218, which ends her captivity. Sandor Clegane's fate at that pair and the deaths
+of Polliver and the Tickler at the inn were filed with their earlier records;
+Rorge and Biter stay the books' alone (#1490).
+
 Brienne, Pod and Jaime's road (#1751) file no record of their own either: they
 send Brienne of Tarth to find Sansa at episode 34 and chapter 216, with the
 books' arrest between Jaime VII and IX, start Podrick Payne's road with her,
@@ -686,15 +698,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 369                                                                                     |
-| Characters             | 262                                                                                     |
+| Records                | 370                                                                                     |
+| Characters             | 263                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 373, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 374, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1301                                                                                    |
-| Affiliation steps      | 309                                                                                     |
-| Status steps           | 477                                                                                     |
+| Dated timelines        | 1306                                                                                    |
+| Affiliation steps      | 310                                                                                     |
+| Status steps           | 480                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->

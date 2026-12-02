@@ -55,6 +55,32 @@ export const season4: ThronesSaga = {
         },
       ],
     },
+    // #1749: the Eyrie, Sansa and Petyr's road to the Vale.
+    // Books only: his log is Sansa VI's (chapter 212), where Petyr calls him
+    // up to let Sansa look at him and she knows him for a Kettleblack; he
+    // had rowed her out of King's Landing in Sansa V (chapter 205) (A Wiki
+    // of Ice and Fire, Chapters 61 and 68 and Oswell Kettleblack).
+    'oswell-kettleblack': {
+      role: {
+        it: 'Uomo al servizio di Petyr Baelish',
+        en: 'Man in Petyr Baelish’s service',
+      },
+      log: {
+        it: 'È lui a portare in barca Sansa Stark da Approdo del Re alla nave di Petyr Baelish la notte della fuga. Alle Dita Petyr lo presenta a Sansa: è il padre dei tre fratelli Kettleblack, che lui stesso ha mandato ad Approdo del Re su consiglio di Petyr.',
+        en: 'He is the one who rows Sansa Stark from King’s Landing to Petyr Baelish’s ship the night she flees. In the Fingers Petyr has Sansa take a look at him: he is the father of the three Kettleblack brothers, whom he sent to King’s Landing on Petyr’s advice.',
+      },
+      status: [
+        { episode: 35, chapter: 212, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 35,
+          chapter: 212,
+          source: 'chapter',
+          value: { it: 'Casa Kettleblack', en: 'House Kettleblack' },
+        },
+      ],
+    },
   },
   entries: [
     // #1747: King's Landing.
@@ -75,6 +101,25 @@ export const season4: ThronesSaga = {
         en: 'A lady from Myr, the wife of a lord who came to King’s Landing with the Tyrells.',
       },
       visual: { art: 'taena-merryweather', tint: 'magenta' },
+    },
+    // #1749: the Eyrie.
+    // Books: Sansa VI (site chapter 212), Petyr says, "Oswell, come up here
+    // and let the Lady Sansa have a look at you" (A Wiki of Ice and Fire,
+    // Oswell Kettleblack, quotes). He rows Sansa out in Sansa V (205), where
+    // the page calls him Oswell without a quote (owner check). The show has
+    // no Oswell; episode 35, where Sansa reaches the Vale, only orders him.
+    {
+      id: 'oswell-kettleblack',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 35,
+      revealedAtChapter: 212,
+      name: { it: 'Oswell Kettleblack', en: 'Oswell Kettleblack' },
+      summary: {
+        it: 'Un vecchio al servizio di Petyr Baelish, padre dei tre fratelli Kettleblack.',
+        en: 'An old man in Petyr Baelish’s service, the father of the three Kettleblack brothers.',
+      },
+      visual: { art: 'oswell-kettleblack', tint: 'ocher' },
     },
   ],
 }

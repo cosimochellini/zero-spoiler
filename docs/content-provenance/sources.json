@@ -40361,6 +40361,96 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728292",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728292",
       "contentSha256": "b812f2284deccad4f3455d2bec65101a9f00c3a0a988186139e74ca72608441f"
+    },
+    "iaf-en-Lothor_Brune-27162.json": {
+      "locale": "en",
+      "title": "Lothor Brune",
+      "revision": 27162,
+      "revisionDate": "2025-02-11T15:46:22Z",
+      "url": "https://iceandfire.fandom.com/wiki/Lothor_Brune",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27162",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27162",
+      "contentSha256": "d6ccf147c171ebd3c8e7ca8882af6ed2023319bd68ef728c96b34f4fb12250c9"
+    },
+    "iaf-en-Colemon-24846.json": {
+      "locale": "en",
+      "title": "Colemon",
+      "revision": 24846,
+      "revisionDate": "2021-04-19T17:36:32Z",
+      "url": "https://iceandfire.fandom.com/wiki/Colemon",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24846",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24846",
+      "contentSha256": "955ed62c754ce77932e2633956e311fe698a7cf724da12cb4eaf2a2d6ada12ae"
+    },
+    "got-en-Vance_Corbray-728008.json": {
+      "locale": "en",
+      "title": "Vance Corbray",
+      "revision": 728008,
+      "revisionDate": "2026-02-05T04:47:15Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Vance_Corbray",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728008",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728008",
+      "contentSha256": "46e370090561f2701f635339feb758a83d079ca621a5534fa9151bc96291f03b"
+    },
+    "got-en-Ternesio_Terys-728484.json": {
+      "locale": "en",
+      "title": "Ternesio Terys",
+      "revision": 728484,
+      "revisionDate": "2026-02-05T08:53:23Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Ternesio_Terys",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728484",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728484",
+      "contentSha256": "0993823eb2f87e46ab1fb50850c74c02cc94dce879d60eac6d72169da00c32cd"
+    },
+    "got-en-Lowell-739946.json": {
+      "locale": "en",
+      "title": "Lowell",
+      "revision": 739946,
+      "revisionDate": "2026-06-27T08:12:25Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lowell",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=739946",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=739946",
+      "contentSha256": "261f5eeb6f71ba0f80b6243029ab167b547f12d6f7bd12e2fffa9fe88c6fada1"
+    },
+    "got-en-Sally-728410.json": {
+      "locale": "en",
+      "title": "Sally",
+      "revision": 728410,
+      "revisionDate": "2026-02-05T08:35:50Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Sally",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728410",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728410",
+      "contentSha256": "ec6f7b5a61990756cbd87ac586776b5480cf7e1acd48e71950b55772f245f354"
+    },
+    "got-en-Dying_man-728046.json": {
+      "locale": "en",
+      "title": "Dying man",
+      "revision": 728046,
+      "revisionDate": "2026-02-05T04:54:51Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Dying_man",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728046",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728046",
+      "contentSha256": "8d0fec04eacdca45adf180fbdd661027de01b37818b6038972ebebc5f3eb12fb"
+    },
+    "got-en-Farmer-728056.json": {
+      "locale": "en",
+      "title": "Farmer",
+      "revision": 728056,
+      "revisionDate": "2026-02-05T04:57:25Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Farmer",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728056",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728056",
+      "contentSha256": "1ffda89252d56c2f88e903ca8306051a59b779eb2d2ec27a3a0be8bdede7dc2a"
+    },
+    "iaf-en-Ternesio_Terys-16288.json": {
+      "locale": "en",
+      "title": "Ternesio Terys",
+      "revision": 16288,
+      "revisionDate": "2016-05-31T18:48:04Z",
+      "url": "https://iceandfire.fandom.com/wiki/Ternesio_Terys",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16288",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16288",
+      "contentSha256": "b66d3548ce4a1f6d35741007adff8e6d9e33c8340b4b8a62fbf3c44e4aab7be1"
     }
   }
 }
