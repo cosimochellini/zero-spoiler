@@ -91,6 +91,7 @@ export const season4: ThronesSaga = {
     // Fire, Chapter 57 and Oznak zo Pahl). He dies in the chapter that names
     // him, so the record opens dead, as Kraznys mo Nakloz's does.
     'oznak-zo-pahl': {
+      relationships: season4Relationships['oznak-zo-pahl'],
       role: { it: 'Campione di Meereen', en: 'Champion of Meereen' },
       log: {
         it: 'È un nobile di Meereen. Quando Daenerys assedia la città, esce a cavallo e la sfida a mandargli contro un campione, poi insulta a lungo lei e il suo esercito. Belwas il Forte lo affronta, lo uccide e gli taglia la testa.',

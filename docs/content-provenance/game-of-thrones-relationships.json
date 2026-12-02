@@ -22,7 +22,15 @@
         "got-en-Kissed_by_Fire-740183.json",
         "got-en-Second_Sons_(episode)-740340.json",
         "got-en-Missandei-728282.json",
-        "got-en-Grey_Worm-728152.json"
+        "got-en-Grey_Worm-728152.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Breaker_of_Chains-749138.json",
+        "got-en-Oathkeeper_(episode)-729801.json",
+        "got-en-First_of_His_Name-740194.json",
+        "got-en-Mockingbird-740196.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-The_Children-740200.json",
+        "iaf-en-Daenerys_I_Targaryen-27599.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -46,7 +54,10 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
           "https://awoiaf.westeros.org/index.php/Grey_Worm",
           "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz",
-          "https://awoiaf.westeros.org/index.php/Daario_Naharis"
+          "https://awoiaf.westeros.org/index.php/Daario_Naharis",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/Ben_Plumm"
         ]
       }
     },
@@ -112,7 +123,14 @@
         "got-en-Valar_Dohaeris-746438.json",
         "got-en-Walk_of_Punishment_(episode)-737648.json",
         "got-en-Kissed_by_Fire-740183.json",
-        "got-en-The_Rains_of_Castamere_(episode)-729892.json"
+        "got-en-The_Rains_of_Castamere_(episode)-729892.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Breaker_of_Chains-749138.json",
+        "got-en-First_of_His_Name-740194.json",
+        "got-en-Mockingbird-740196.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "iaf-en-Jorah_Mormont-24790.json",
+        "iaf-en-Daenerys_I_Targaryen-27599.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -134,7 +152,9 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_23",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
           "https://awoiaf.westeros.org/index.php/Grey_Worm",
-          "https://awoiaf.westeros.org/index.php/Daario_Naharis"
+          "https://awoiaf.westeros.org/index.php/Daario_Naharis",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
         ]
       }
     },
@@ -149,7 +169,8 @@
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_3",
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_11",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
         ]
       }
     },
@@ -2152,8 +2173,22 @@
         "iaf-en-Sansa_I_-_A_Game_of_Thrones-24668.json",
         "got-en-Valar_Dohaeris-746438.json",
         "got-en-Walk_of_Punishment_(episode)-737648.json",
-        "got-en-Second_Sons_(episode)-740340.json"
-      ]
+        "got-en-Second_Sons_(episode)-740340.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Breaker_of_Chains-749138.json",
+        "got-en-Oathkeeper_(episode)-729801.json",
+        "got-en-First_of_His_Name-740194.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-The_Children-740200.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+          "https://awoiaf.westeros.org/index.php/Ben_Plumm"
+        ]
+      }
     },
     "syrio-forel": {
       "sources": [
@@ -2995,7 +3030,10 @@
       }
     },
     "drogon": {
-      "sources": ["got-en-Razdal_mo_Eraz-728052.json"],
+      "sources": [
+        "got-en-Razdal_mo_Eraz-728052.json",
+        "got-en-The_Children-740200.json"
+      ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
@@ -3029,19 +3067,23 @@
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/Oznak_zo_Pahl"
         ]
       }
     },
     "arstan-whitebeard": {
-      "sources": [],
+      "sources": ["iaf-en-Barristan_Selmy-25348.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_8",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_23",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
         ]
       }
     },
@@ -3978,14 +4020,19 @@
         "got-en-Missandei-728282.json",
         "got-en-Walk_of_Punishment_(episode)-737648.json",
         "got-en-Kissed_by_Fire-740183.json",
-        "got-en-Second_Sons_(episode)-740340.json"
+        "got-en-Second_Sons_(episode)-740340.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Oathkeeper_(episode)-729801.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-The_Children-740200.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_23",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_27",
-          "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz"
+          "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
         ]
       }
     },
@@ -4004,13 +4051,18 @@
       "sources": [
         "got-en-Grey_Worm-728152.json",
         "got-en-Kissed_by_Fire-740183.json",
-        "got-en-The_Rains_of_Castamere_(episode)-729892.json"
+        "got-en-The_Rains_of_Castamere_(episode)-729892.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Oathkeeper_(episode)-729801.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-The_Children-740200.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
-          "https://awoiaf.westeros.org/index.php/Grey_Worm"
+          "https://awoiaf.westeros.org/index.php/Grey_Worm",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
         ]
       }
     },
@@ -4034,7 +4086,9 @@
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/Ben_Plumm"
         ]
       }
     },
@@ -4042,13 +4096,21 @@
       "sources": [
         "got-en-Daario_Naharis-749230.json",
         "got-en-Second_Sons_(episode)-740340.json",
-        "got-en-The_Rains_of_Castamere_(episode)-729892.json"
+        "got-en-The_Rains_of_Castamere_(episode)-729892.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Breaker_of_Chains-749138.json",
+        "got-en-First_of_His_Name-740194.json",
+        "got-en-Mockingbird-740196.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "iaf-en-Daario_Naharis-21579.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
-          "https://awoiaf.westeros.org/index.php/Daario_Naharis"
+          "https://awoiaf.westeros.org/index.php/Daario_Naharis",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
         ]
       }
     },
@@ -4639,8 +4701,18 @@
         ]
       }
     },
-    "three-eyed-crow": { "sources": ["got-en-The_Children-740200.json"] }
+    "three-eyed-crow": { "sources": ["got-en-The_Children-740200.json"] },
+    "oznak-zo-pahl": {
+      "sources": ["iaf-en-Oznak_zo_Pahl-27007.json"],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+          "https://awoiaf.westeros.org/index.php/Oznak_zo_Pahl"
+        ]
+      }
+    }
   },
   "omitted": {},
-  "pending": { "oznak-zo-pahl": "#1770" }
+  "pending": {}
 }
