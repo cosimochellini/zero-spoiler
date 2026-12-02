@@ -27,6 +27,21 @@ import { inBooks } from './chronicle'
  * IX (Taena's gate) and Shae's testimony, 37 for Bronn's betrothal, 38 for
  * Tyrion X's combat and 40 for Tyrion XI. Taena Merryweather is the books'
  * alone, so her one story is a book story, at her gate.
+ *
+ * Dorne's visitors (#1772) file no new character: Oberyn's and Ellaria's
+ * stories go in `season-3.chronicle.ts`, Gregor's in `season-1.chronicle.ts`.
+ * The show and the books tell Oberyn's arrival, his bargain and the trial by
+ * combat in different scenes, so here too every story is one medium's. A
+ * show story sits at the chapter its scene adapts, on the King's Landing
+ * pins: Tyrion V, 182, for Oberyn's arrival in 31; Tyrion VIII, 204, for the
+ * wedding of 32; Tyrion IX, 210, for the bargain of 33 and the cells of 37;
+ * Jaime IX, 216, for the gardens of 35; Tyrion X, 214, for the trial of 36
+ * and the combat of 38. Gregor's 40 sits at Cersei II of A Feast for Crows,
+ * 233, the chapter that tells Qyburn and the venom (#852), as Qyburn's step
+ * does. A book story sits at the episode that adapts its chapter, or at 31,
+ * Oberyn's show gate, when it names him: Tyrion VI (197) and Jaime VII (206)
+ * at 31, Sansa IV and Tyrion VIII (203, 204) at 32, Tyrion IX (210) at 37,
+ * and Tyrion X and Jaime IX (214, 216) at 38, after the combat they follow.
  */
 export const season4Chronicles = {
   // King’s Landing (#1771).

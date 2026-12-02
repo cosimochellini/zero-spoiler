@@ -3823,8 +3823,8 @@ export const season1Chronicles = {
       [35, 216],
       { it: 'Dorne e Stannis', en: 'Dorne and Stannis' },
       {
-        it: 'Le urla di [[gregor-clegane|Gregor Clegane]] riempiono la Fortezza Rossa dallo studio di [[pycelle|Pycelle]]: Tywin ha ordinato a Pycelle di guarirlo, perché Gregor sia giustiziato invece di morire per la lancia avvelenata, e Dorne sia placata dopo la morte di [[oberyn-martell|Oberyn]]. [[stannis-baratheon|Stannis]] ha lasciato la Roccia del Drago, e a differenza di Pycelle Tywin crede che voglia continuare a combattere altrove: se Stannis conquistasse Dorne, la guerra potrebbe durare anni. Tywin intende rimandare [[cersei-lannister|Cersei]] a Castel Granito e dare in sposa [[margaery-tyrell|Margaery]] al re [[tommen-baratheon|Tommen]].',
-        en: 'The screams of [[gregor-clegane|Gregor Clegane]] fill the Red Keep from [[pycelle|Pycelle]]’s solar: Tywin has ordered Pycelle to heal him, so that Gregor can be executed rather than die of the poisoned spear, and Dorne placated after [[oberyn-martell|Oberyn]]’s death. [[stannis-baratheon|Stannis]] has left Dragonstone, and unlike Pycelle, Tywin believes he means to fight on elsewhere: if Stannis wins Dorne, the war could last for years. Tywin means to send [[cersei-lannister|Cersei]] back to Casterly Rock and to marry King [[tommen-baratheon|Tommen]] to [[margaery-tyrell|Margaery]].',
+        it: 'Le urla di [[gregor-clegane|Gregor Clegane]] riempiono la Fortezza Rossa dallo studio di [[pycelle|Pycelle]]: Tywin ha ordinato a Pycelle di guarire Gregor, perché Gregor sia giustiziato invece di morire per la lancia avvelenata, e Dorne sia placata dopo la morte di [[oberyn-martell|Oberyn]]. [[stannis-baratheon|Stannis]] ha lasciato la Roccia del Drago, e a differenza di Pycelle Tywin crede che voglia continuare a combattere altrove: se Stannis conquistasse Dorne, la guerra potrebbe durare anni. Tywin intende rimandare [[cersei-lannister|Cersei]] a Castel Granito e dare in sposa [[margaery-tyrell|Margaery]] al re [[tommen-baratheon|Tommen]].',
+        en: 'The screams of [[gregor-clegane|Gregor Clegane]] fill the Red Keep from [[pycelle|Pycelle]]’s solar: Tywin has ordered Pycelle to heal Gregor, so that Gregor can be executed rather than die of the poisoned spear, and Dorne placated after [[oberyn-martell|Oberyn]]’s death. [[stannis-baratheon|Stannis]] has left Dragonstone, and unlike Pycelle, Tywin believes he means to fight on elsewhere: if Stannis wins Dorne, the war could last for years. Tywin means to send [[cersei-lannister|Cersei]] back to Casterly Rock and to marry King [[tommen-baratheon|Tommen]] to [[margaery-tyrell|Margaery]].',
       },
     ),
     inBooks(
@@ -6501,6 +6501,63 @@ export const season1Chronicles = {
       {
         it: 'Gregor combatte per lord [[tywin-lannister|Tywin]] ai guadi della Forca Rossa, dove i lord dei fiumi di Edmure Tully tengono i passaggi. Al Mulino di Pietra, dopo duri combattimenti, è Edmure in persona a respingerlo. Il messaggero di Edmure porta la notizia a [[catelyn-stark|Catelyn]] a Delta delle Acque, insieme alla morte di lord Leo Lefford, annegato, e alla ritirata di Tywin verso sud-est.',
         en: 'Gregor fights for Lord [[tywin-lannister|Tywin]] at the fords of the Red Fork, where Edmure Tully’s river lords hold the crossings. At the Stone Mill, after fierce fighting, Edmure himself holds him off. Edmure’s messenger brings the news to [[catelyn-stark|Catelyn]] at Riverrun, along with Lord Leo Lefford drowned and Tywin marching away to the southeast.',
+      },
+    ),
+    // Dorne’s visitors (#1772).
+    onScreen(
+      [37, 210],
+      { it: 'Il campione di Cersei', en: 'Cersei’s champion' },
+      {
+        it: 'Dopo che [[tyrion-lannister|Tyrion]] ha chiesto un processo per combattimento, [[cersei-lannister|Cersei]] nomina Gregor suo campione, perché nessuno osi battersi per il fratello di lei. Gregor sta abbattendo dei prigionieri con lo spadone quando Cersei va a ringraziarlo per essere tornato in fretta ad Approdo del Re. Gregor chiede contro chi dovrà battersi. Cersei gli chiede se abbia importanza, e lui scuote la testa. [[jaime-lannister|Jaime]], che dopo aver perso la mano della spada non sa più combattere come prima, e [[bronn|Bronn]] rifiutano entrambi di affrontare la Montagna. Allora [[oberyn-martell|Oberyn Martell]], che vuole giustizia per la sorella, si offre come campione di Tyrion.',
+        en: 'After [[tyrion-lannister|Tyrion]] demands a trial by combat, [[cersei-lannister|Cersei]] names Gregor her champion, so that no one will dare to fight for her brother. Gregor is cutting down prisoners with a greatsword when Cersei comes to thank him for hurrying back to King’s Landing. He asks whom he will fight. Cersei asks whether it matters, and he shakes his head. [[jaime-lannister|Jaime]], who cannot fight as he once did since losing his sword hand, and [[bronn|Bronn]] both refuse to face the Mountain. Then [[oberyn-martell|Oberyn Martell]], who wants justice for his sister, offers to be Tyrion’s champion.',
+      },
+    ),
+    onScreen(
+      [38, 214],
+      { it: 'L’armatura pesante', en: 'Heavy armour' },
+      {
+        it: 'Con un’armatura pesante e uno spadone in una mano, Gregor affronta [[oberyn-martell|Oberyn Martell]], il campione di [[tyrion-lannister|Tyrion]], nel processo per combattimento. Oberyn, armato di lancia, è troppo veloce per la Montagna: fa saltare l’elmo a Gregor, lo ferisce più volte e pretende una confessione dello stupro e dell’omicidio di Elia e dell’uccisione dei figli di lei. Un colpo di lancia manda Gregor a terra. Ma Oberyn si avvicina troppo. Gregor lo fa cadere e colpisce il principe in faccia con un pugno. Poi, urlando di aver ucciso i figli di Elia e poi di aver violentato e ucciso lei, Gregor cava gli occhi al principe e gli schiaccia il cranio. Gregor crolla accanto al corpo.',
+        en: 'In heavy armour, with a greatsword in one hand, Gregor faces [[oberyn-martell|Oberyn Martell]], [[tyrion-lannister|Tyrion]]’s champion, in the trial by combat. Oberyn, with a spear, is too quick for the Mountain: he knocks off Gregor’s helm, wounds him again and again and demands a confession to the rape and murder of Elia and the killing of her children. A thrust of the spear brings Gregor down. But Oberyn stands too close. Gregor trips him and smashes a fist into the prince’s face. Then, roaring that he killed Elia’s children and then raped and killed her, Gregor gouges out the prince’s eyes and crushes the prince’s skull. Gregor collapses beside the body.',
+      },
+    ),
+    onScreen(
+      [40, 233],
+      { it: 'L’offerta di Qyburn', en: 'Qyburn’s offer' },
+      {
+        it: 'Gregor giace su un tavolo nel laboratorio del Gran Maestro [[pycelle|Pycelle]], con una ferita al fianco destro che marcisce e manda un fetore terribile. Pycelle dice a [[cersei-lannister|Cersei]] che [[oberyn-martell|Oberyn]] aveva intinto la lancia nel veleno di manticora, e che per Gregor non c’è più speranza di guarigione. [[qyburn|Qyburn]] sostiene di poterlo salvare con altri metodi. Pycelle obietta che Qyburn non è un maestro e che è stato cacciato dalla Cittadella per esperimenti contro natura. Cersei congeda Pycelle e ordina a Qyburn di fare tutto il necessario. Qyburn avverte che il trattamento cambierà Gregor, ma non lo indebolirà. Poi comincia a togliere a Gregor il sangue infetto.',
+        en: 'Gregor lies on a table in Grand Maester [[pycelle|Pycelle]]’s laboratory, a wound in his right side rotting and giving off a terrible stench. Pycelle tells [[cersei-lannister|Cersei]] that [[oberyn-martell|Oberyn]] had coated his spear with manticore venom, and that Gregor is beyond any hope of recovery. [[qyburn|Qyburn]] says he can save Gregor by other methods. Pycelle objects that Qyburn is no maester and was expelled from the Citadel for unnatural experiments. Cersei dismisses Pycelle and tells Qyburn to do whatever is needed. Qyburn warns that the process will change Gregor, but not weaken him. Then he begins to draw out Gregor’s tainted blood.',
+      },
+    ),
+    inBooks(
+      [31, 197],
+      { it: 'Lontano dagli occhi', en: 'Kept out of sight' },
+      {
+        it: '[[tywin-lannister|Tywin]] dice a [[tyrion-lannister|Tyrion]] di aver mandato ser Gregor ad attaccare Harrenhal e a liberare il regno dai Bravi Camerati. Tyrion credeva che la Montagna sarebbe stata consegnata a [[oberyn-martell|Oberyn]] e ai Martell, ma Tywin non intende rinunciare a un uomo che ha servito bene casa Lannister. Oberyn ha solo delle voci, dice Tywin, e Gregor resterà lontano finché i dorniani saranno in città. Se qualcuno chiederà, Tywin darà la colpa ad [[amory-lorch|Amory Lorch]], ucciso da un orso che [[vargo-hoat|Vargo Hoat]] gli ha aizzato contro. Tywin ammette che Gregor uccise Elia solo perché Tywin non gli aveva detto di risparmiarla.',
+        en: '[[tywin-lannister|Tywin]] tells [[tyrion-lannister|Tyrion]] that he has sent Ser Gregor to attack Harrenhal and rid the realm of the Brave Companions. Tyrion expected the Mountain to be handed over to [[oberyn-martell|Oberyn]] and the Martells, but Tywin will not give up a man who has served House Lannister well. Oberyn has only rumours, Tywin says, and Gregor will be kept away while the Dornishmen are in the city. If asked, Tywin will blame [[amory-lorch|Amory Lorch]], killed by a bear that [[vargo-hoat|Vargo Hoat]] set on him. Tywin admits that Gregor killed Elia only because Tywin never told him to spare her.',
+      },
+    ),
+    inBooks(
+      [31, 206],
+      { it: 'Svago a Harrenhal', en: 'Sport at Harrenhal' },
+      {
+        it: '[[jaime-lannister|Jaime]], di nuovo ad Approdo del Re, va dal padre, [[tywin-lannister|Tywin]]. Tywin è furioso quando scopre che a mutilare il figlio è stato [[vargo-hoat|Vargo Hoat]]. Racconta a Jaime che i Bravi Camerati sono stati sbaragliati a Harrenhal da Gregor, che Tywin aveva mandato a prendere il castello. Gregor ucciderà presto Vargo, dice Tywin, ma per ora Gregor lo tiene in vita per divertirsi. Poi Tywin passa ai suoi piani per Jaime, che Jaime rifiuta: vuole restare Lord Comandante della Guardia reale.',
+        en: '[[jaime-lannister|Jaime]], back in King’s Landing, goes to see his father, [[tywin-lannister|Tywin]]. Tywin is furious to learn that [[vargo-hoat|Vargo Hoat]] is the man who maimed Jaime. He tells Jaime that the Brave Companions have been routed at Harrenhal by Gregor, whom Tywin sent to take the castle. Gregor will kill Vargo soon, Tywin says, but for now Gregor keeps Vargo alive for his own amusement. Tywin then turns to his plans for Jaime, which Jaime refuses: he means to stay Lord Commander of the Kingsguard.',
+      },
+    ),
+    inBooks(
+      [38, 214],
+      { it: 'Il processo per combattimento', en: 'Trial by battle' },
+      {
+        it: 'Gregor è il campione della regina quando [[tyrion-lannister|Tyrion]] chiede un processo per combattimento, e Tyrion sceglie [[oberyn-martell|Oberyn Martell]] per battersi al suo posto. Il duello si tiene nel cortile esterno della Fortezza Rossa. Oberyn, con una lancia e un’armatura leggera, resta fuori dalla portata di Gregor e intanto lo accusa dello stupro e dell’omicidio di Elia. Ferisce gravemente Gregor, lo disarma e lo getta a terra. Prima che Oberyn possa finirlo, Gregor lo afferra per una gamba e lo trascina giù. A mani nude Gregor spacca i denti a Oberyn e gli schiaccia la testa, ammettendo di aver violentato e ucciso Elia e di averne ucciso i figli.',
+        en: 'Gregor is the queen’s champion when [[tyrion-lannister|Tyrion]] demands a trial by battle, and Tyrion names [[oberyn-martell|Oberyn Martell]] to fight for him. The combat is held in the outer yard of the Red Keep. Oberyn, with a spear and light armour, keeps out of Gregor’s reach, accusing him all the while of the rape and murder of Elia. He wounds Gregor badly, disarms him and knocks him to the ground. Before Oberyn can finish him, Gregor grabs Oberyn by the leg and drags him down. With his bare hands Gregor smashes Oberyn’s teeth and crushes the prince’s head, admitting to the rape and murder of Elia and the murder of her children.',
+      },
+    ),
+    inBooks(
+      [38, 216],
+      { it: 'Urla nella Fortezza Rossa', en: 'Screams in the Red Keep' },
+      {
+        it: 'Le urla di Gregor si sentono in tutta la Fortezza Rossa, dalle stanze del Gran Maestro [[pycelle|Pycelle]]. Gregor è stato ferito da una lancia avvelenata durante il duello, e [[tywin-lannister|Tywin]] ha ordinato a Pycelle di guarirlo, perché a ucciderlo sia il boia del re e non il veleno. Tywin spera così di placare Dorne e casa Martell, che con ogni probabilità saranno indignati per la morte del principe Oberyn. Anche [[jaime-lannister|Jaime]], nel cortile, sente le urla.',
+        en: 'Gregor’s screams carry through the Red Keep from Grand Maester [[pycelle|Pycelle]]’s solar. Gregor was wounded by a poisoned spear in the fight, and [[tywin-lannister|Tywin]] has ordered Pycelle to heal him, so that the king’s headsman can execute him rather than let the poison kill him. Tywin hopes this will placate Dorne and House Martell, who are likely to be outraged by Prince Oberyn’s death. [[jaime-lannister|Jaime]] hears the screams from the yard outside.',
       },
     ),
   ],
