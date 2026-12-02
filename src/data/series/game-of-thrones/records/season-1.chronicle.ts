@@ -7310,8 +7310,8 @@ export const season1Chronicles = {
         en: 'Beaten by the Knight of Flowers',
       },
       {
-        it: 'Robar è uno dei figli di Yohn Royce, il lord di Runestone, nella Valle di Arryn. Arriva ad Approdo del Re con il padre e con il fratello Andar per il torneo del Primo Cavaliere. Nelle giostre sconfigge un cavaliere di ventura, ma poi perde contro ser Loras Tyrell, il Cavaliere di Fiori, che grazie a quella vittoria è tra gli ultimi quattro rimasti in gara. [[sansa-stark|Sansa Stark]] assiste alle giostre dalle tribune.',
-        en: 'Robar is one of the sons of Yohn Royce, the lord of Runestone, in the Vale of Arryn. He comes to King’s Landing with his father and his brother Andar for the Hand’s tourney. In the jousts he beats a freerider, but then loses to Ser Loras Tyrell, the Knight of Flowers, whose win puts him among the last four riders left. [[sansa-stark|Sansa Stark]] watches the jousts from the stands.',
+        it: 'Robar è uno dei figli di Yohn Royce, il lord di Runestone, nella Valle di Arryn. Arriva ad Approdo del Re con il padre e con il fratello Andar per il torneo del Primo Cavaliere. Nelle giostre sconfigge ser Lothor Brune, ma poi perde contro ser Loras Tyrell, il Cavaliere di Fiori, che grazie a quella vittoria è tra gli ultimi quattro rimasti in gara. [[sansa-stark|Sansa Stark]] assiste alle giostre dalle tribune.',
+        en: 'Robar is one of the sons of Yohn Royce, the lord of Runestone, in the Vale of Arryn. He comes to King’s Landing with his father and his brother Andar for the Hand’s tourney. In the jousts he beats Ser Lothor Brune, but then loses to Ser Loras Tyrell, the Knight of Flowers, whose win puts him among the last four riders left. [[sansa-stark|Sansa Stark]] watches the jousts from the stands.',
       },
     ),
   ],

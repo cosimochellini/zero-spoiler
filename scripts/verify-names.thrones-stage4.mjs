@@ -27,7 +27,4 @@ export const THRONES_STAGE_4_KEPT = {
   // #1747, the fourth stage's King's Landing cast. No Italian Wikipedia
   // entry: the name stays as it is until the Mondadori form is checked.
   'taena-merryweather': 'Taena Merryweather',
-  // #1749, the fourth stage's Eyrie cast. The list names him only in Dontos
-  // Hollard's section, with no entry of his own.
-  'lothor-brune': 'Lothor Brune',
 }

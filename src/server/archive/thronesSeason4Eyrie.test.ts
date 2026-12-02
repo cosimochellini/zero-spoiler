@@ -26,7 +26,6 @@ const RECORDS: {
   id: string
   source?: 'chapter' | 'episode'
 }[] = [
-  { id: 'lothor-brune', episode: 33, chapter: 205, source: 'chapter' },
   { id: 'oswell-kettleblack', episode: 35, chapter: 212, source: 'chapter' },
 ]
 

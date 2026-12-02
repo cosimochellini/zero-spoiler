@@ -221,7 +221,6 @@ export const DRAWINGS = {
   // #1747: the fourth stage's King's Landing cast.
   'taena-merryweather': PERSON,
   // #1749: the fourth stage's Eyrie cast.
-  'lothor-brune': PERSON,
   'oswell-kettleblack': PERSON,
 } satisfies Drawings
 

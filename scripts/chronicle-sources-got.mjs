@@ -3935,7 +3935,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'robar-royce': {
     '4:30': {
       source: `${BOOKS}Robar_Royce`,
-      note: 'Robar comes with his father and brother to the Hand’s tourney, beats a freerider and loses to Loras, who so reaches the last four. The freerider, Lothor Brune, goes unnamed: his record opens at Sansa V (site 205, #1749). The Sansa II synopsis (site 30) has the loss to Loras; the brother’s name Andar is on the Yohn Royce page.',
+      note: 'Robar comes with his father and brother to the Hand’s tourney, beats Ser Lothor Brune and loses to Loras, who so reaches the last four. The Sansa II synopsis (site 30) has the loss to Loras; the brother’s name Andar is on the Yohn Royce page.',
     },
   },
   'yohn-royce': {

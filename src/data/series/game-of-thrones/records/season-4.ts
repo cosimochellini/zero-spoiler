@@ -56,30 +56,6 @@ export const season4: ThronesSaga = {
       ],
     },
     // #1749: the Eyrie, Sansa and Petyr's road to the Vale.
-    // Books only: his log is Sansa V's (chapter 205), where he waits on
-    // Petyr's ship and his crossbowmen kill Dontos (A Wiki of Ice and Fire,
-    // Chapter 61 and Lothor Brune).
-    'lothor-brune': {
-      role: {
-        it: 'Cavaliere al servizio di Petyr Baelish',
-        en: 'Knight in Petyr Baelish’s service',
-      },
-      log: {
-        it: 'Aspetta con Petyr Baelish sulla nave che porta Sansa Stark via da Approdo del Re. Per ordine di Petyr i suoi balestrieri uccidono ser Dontos Hollard, che l’ha condotta fin lì, e lui dà fuoco alla barca con il corpo.',
-        en: 'He waits with Petyr Baelish on the ship that takes Sansa Stark away from King’s Landing. On Petyr’s orders his crossbowmen kill Ser Dontos Hollard, who brought her there, and he sets the boat alight with the body.',
-      },
-      status: [
-        { episode: 33, chapter: 205, source: 'chapter', value: 'alive' },
-      ],
-      affiliation: [
-        {
-          episode: 33,
-          chapter: 205,
-          source: 'chapter',
-          value: { it: 'Casa Baelish', en: 'House Baelish' },
-        },
-      ],
-    },
     // Books only: his log is Sansa VI's (chapter 212), where Petyr calls him
     // up to let Sansa look at him and she knows him for a Kettleblack; he
     // had rowed her out of King's Landing in Sansa V (chapter 205) (A Wiki
@@ -127,28 +103,6 @@ export const season4: ThronesSaga = {
       visual: { art: 'taena-merryweather', tint: 'magenta' },
     },
     // #1749: the Eyrie.
-    // Books: Sansa V (site chapter 205), he waits on the Merling King and
-    // Petyr has him kill Dontos (A Wiki of Ice and Fire, Chapter 61: "Petyr
-    // commands Lothor Brune to kill the drunk"); no quote read says his name
-    // there or in Sansa VI (212), the first quoted one found is in A Feast
-    // for Crows (owner check). The Hand's tourney of A Game of Thrones and
-    // Joffrey's name-day tourney of A Clash of Kings name him in narration
-    // only, in one scene each. The show's Lothor is a bit part of "The North
-    // Remembers" (episode 11), which stage 2 left unfiled, and season 4 has
-    // no Lothor; episode 33, its escape, only orders him.
-    {
-      id: 'lothor-brune',
-      kind: 'character',
-      source: 'chapter',
-      revealedAtEpisode: 33,
-      revealedAtChapter: 205,
-      name: { it: 'Lothor Brune', en: 'Lothor Brune' },
-      summary: {
-        it: 'Un cavaliere al servizio di Petyr Baelish.',
-        en: 'A knight in Petyr Baelish’s service.',
-      },
-      visual: { art: 'lothor-brune', tint: 'sand' },
-    },
     // Books: Sansa VI (site chapter 212), Petyr says, "Oswell, come up here
     // and let the Lady Sansa have a look at you" (A Wiki of Ice and Fire,
     // Oswell Kettleblack, quotes). He rows Sansa out in Sansa V (205), where

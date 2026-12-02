@@ -7,9 +7,11 @@ Vale, Lysa Arryn, Robin Arryn, Marillion by medium, the Vale's lords and the
 Bloody Gate.
 
 - **Gates.** A character opens at the first explicit naming signal in each
-  medium: an introduction, the name in quoted or reported speech, a caption or a
-  title card (owner, 2026-11-21). Narration and the credits never count. Each
-  gate cites its naming scene (#1425).
+  medium (`filing-records` §2): in a book chapter, the name in quoted dialogue;
+  in an episode, a spoken line or an on-screen caption, a title card included.
+  Narration, thought, cast lists and the credits never count, and a medium with
+  no such signal waits for its next one. Each gate cites its naming scene
+  (#1425).
 - **Chapters.** Site chapter = 144 + the book's chapter N, prologue 0 (A Wiki of
   Ice and Fire's `A_Storm_of_Swords-Chapter_N`). The group's chapters are Sansa
   V (205), Sansa VI (212) and Sansa VII (224); the episodes are "Breaker of
@@ -38,7 +40,7 @@ and Fire's synopses and Appearing lists of the chapters above; and the Ice and
 Fire Wiki's pages for Sansa, Petyr, Lysa, Robert Arryn, Marillion, Lothor Brune
 and Colemon.
 
-Counts: 2 filed, 0 pending, 1 owner check left unfiled, the rest omitted; 4
+Counts: 1 filed, 1 pending, 1 owner check left unfiled, the rest omitted; 4
 earlier records stepped.
 
 ## Filed
@@ -46,26 +48,10 @@ earlier records stepped.
 Gates as episode / site chapter. A `source` record gives the other number only
 to order it.
 
-| Record                            | Show                                                                                                                                                            | Books                                                                                                                                                                                                       |
-| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `lothor-brune` (books only)       | none in season 4: Petyr's crossbowmen in "Breaker of Chains" are unnamed; the show's Lothor is a bit part of episode 11, left unfiled by stage 2; 33 orders him | 205, Sansa V: on the _Merling King_, Petyr commands him to kill Dontos (Chapter 61 synopsis; no quote seen)                                                                                                 |
-| `oswell-kettleblack` (books only) | none: the rower of "Breaker of Chains" is unnamed; 35 orders him                                                                                                | 212, Sansa VI: Petyr says, "Oswell, come up here and let the Lady Sansa have a look at you", and Sansa knows him for a Kettleblack (A Wiki of Ice and Fire, Oswell Kettleblack, quotes cited to Chapter 68) |
+| Record                            | Show                                                             | Books                                                                                                                                                                                                       |
+| --------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `oswell-kettleblack` (books only) | none: the rower of "Breaker of Chains" is unnamed; 35 orders him | 212, Sansa VI: Petyr says, "Oswell, come up here and let the Lady Sansa have a look at you", and Sansa knows him for a Kettleblack (A Wiki of Ice and Fire, Oswell Kettleblack, quotes cited to Chapter 68) |
 
-- Lothor Brune: role knight in Petyr Baelish's service, House Baelish, alive.
-  His log holds Sansa V: he waits on Petyr's ship, his crossbowmen kill Dontos
-  on Petyr's orders, and he burns the boat with the body. Owner checks: no quote
-  read names him in Sansa V or Sansa VI (212, where he drives Marillion off
-  Sansa); A Wiki of Ice and Fire's first quote naming him is _A Feast for
-  Crows_' (Petyr: "Ser Lothor knows as well"), so a strict reading leaves him
-  pending until stage 5. Lower narration-only points: the Hand's tourney of _A
-  Game of Thrones_ and Joffrey's name-day tourney of _A Clash of Kings_ name him
-  among the jousters, one scene each (stage 2 omitted him as a bit part). The
-  show's bout in "The North Remembers" (episode 11) may name him aloud; if so,
-  the owner may open the record to a show viewer there. His captaincy of the
-  Eyrie's guard is not filed: no page read pins it inside the stage. Italian:
-  the list names him only in Dontos's section, so the name is kept. Stage 1's
-  chronicle of Robar Royce named him at chapter 30; it now says "a freerider",
-  as his record opens at 205. Relationships: `pending` → #1765.
 - Oswell Kettleblack: role man in Petyr Baelish's service, House Kettleblack,
   alive. His log holds what Sansa VI tells: he rowed Sansa from King's Landing
   to the ship, and he is the father of the three Kettleblack brothers, whom he
@@ -75,7 +61,25 @@ to order it.
   `Personaggi delle Cronache del ghiaccio e del fuoco#Oswell Kettleblack`.
   Relationships: `pending` → #1765.
 
-Both show the placeholder bust until the drawing child (#1757).
+He shows the placeholder bust until the drawing child (#1757).
+
+## Pending
+
+- **Lothor Brune** (books; stage 5). He has scenes inside the stage: in Sansa V
+  (205) Petyr has his crossbowmen kill Dontos on the _Merling King_, and in
+  Sansa VI (212) he drives Marillion off Sansa. But no quote read names him in
+  either: the Chapter 61 synopsis names him in narration, and A Wiki of Ice and
+  Fire's Lothor Brune page quotes him in Sansa VI without his name said. The
+  first quote naming him is in Sansa I of _A Feast for Crows_ (chapter 10, site
+  chapter 236), where Petyr tells Sansa, "Ser Lothor knows as well" (A Wiki of
+  Ice and Fire, Oswell Kettleblack, quote cited to that chapter). Lower
+  narration-only points: the Hand's tourney of _A Game of Thrones_ and Joffrey's
+  name-day tourney of _A Clash of Kings_ name him among the jousters (stage 2
+  omitted him as a bit part). The show's Lothor is a bit part of "The North
+  Remembers" (episode 11), also left unfiled by stage 2; season 4 has no Lothor,
+  and Petyr's crossbowmen in "Breaker of Chains" are unnamed. Stage 1's
+  chronicle of Robar Royce names him at chapter 30; the stage that files him
+  must drop that name from it, as the leak scan will flag it.
 
 ## Earlier records stepped
 

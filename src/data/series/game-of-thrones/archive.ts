@@ -97,6 +97,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'tyrion-lannister',
     'cersei-lannister',
     'tywin-lannister',
+    // Dorne's visitors (#1748).
+    'oberyn-martell',
+    'gregor-clegane',
+    // The Eyrie (#1749).
     'sansa-stark',
     'petyr-baelish',
   ],

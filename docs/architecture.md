@@ -435,11 +435,18 @@ archive until the season files a record. King's Landing (#1747) adds Taena
 Merryweather, the books' alone and the stage's first record in the books, with
 the stage's steps of Tyrion Lannister (accused, condemned and fled), Tommen
 (king), Margaery Tyrell and Bronn; Joffrey's, Tywin's and Shae's deaths were
-filed with their season-1 records. The Eyrie (#1749) adds Lothor Brune and
-Oswell Kettleblack, both the books' alone, with the stage's steps of Sansa Stark
-(fled and hidden in the Vale as Alayne, by medium), Petyr Baelish and Lysa Arryn
-(wed), and Marillion (accused, in the books); Lysa's death was filed with her
-season-1 record.
+filed with their season-1 records.
+
+Dorne's visitors (#1748) file no record of their own: they step Oberyn Martell
+(judge at Tyrion's trial, then his champion) and Ser Gregor Clegane (the queen's
+champion), and give Qyburn the queen's service at episode 40, which the books
+tell only in Cersei II of _A Feast for Crows_ (site chapter 233, #852).
+
+The Eyrie (#1749) adds Oswell Kettleblack, the books' alone, with the stage's
+steps of Sansa Stark (fled and hidden in the Vale as Alayne, by medium), Petyr
+Baelish and Lysa Arryn (wed), and Marillion (accused, in the books); Lysa's
+death was filed with her season-1 record. Lothor Brune waits for stage 5, where
+a quote first names him.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -679,15 +686,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 371                                                                                     |
-| Characters             | 264                                                                                     |
+| Records                | 370                                                                                     |
+| Characters             | 263                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 375, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 374, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1305                                                                                    |
+| Dated timelines        | 1304                                                                                    |
 | Affiliation steps      | 310                                                                                     |
-| Status steps           | 478                                                                                     |
+| Status steps           | 477                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->
