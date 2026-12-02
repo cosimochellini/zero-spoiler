@@ -40672,6 +40672,296 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23868",
       "contentSha256": "cd053c4854323225e52f4b09a31db8aed0d978a7faf88d380eca2cdbe12d5f52"
     },
+    "got-en-Two_Swords/Appearances-741220.json": {
+      "locale": "en",
+      "title": "Two Swords/Appearances",
+      "revision": 741220,
+      "revisionDate": "2026-06-30T08:30:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Two_Swords/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=741220",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=741220",
+      "contentSha256": "4fab4012155875ad3c14eea6b097465ae83d9065a5b69b1a4a71115095d14f7f"
+    },
+    "got-en-The_Lion_and_the_Rose/Appearances-740215.json": {
+      "locale": "en",
+      "title": "The Lion and the Rose/Appearances",
+      "revision": 740215,
+      "revisionDate": "2026-06-27T12:31:43Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740215",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740215",
+      "contentSha256": "b5bd8a01ac7deadcbcec1fad781c60f00367a494e2fe52a6b131c0913ec6f723"
+    },
+    "got-en-Breaker_of_Chains/Appearances-728728.json": {
+      "locale": "en",
+      "title": "Breaker of Chains/Appearances",
+      "revision": 728728,
+      "revisionDate": "2026-02-06T05:03:15Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728728",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728728",
+      "contentSha256": "d65a93fd0d98fb0e27a50f9530477be75b73951778b23b935ff5aa5211755694"
+    },
+    "got-en-First_of_His_Name/Appearances-726947.json": {
+      "locale": "en",
+      "title": "First of His Name/Appearances",
+      "revision": 726947,
+      "revisionDate": "2026-02-02T03:56:05Z",
+      "url": "https://gameofthrones.fandom.com/wiki/First_of_His_Name/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=726947",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=726947",
+      "contentSha256": "977767e77efc19bc902ccdaa24e5e028330308ce30b35e79ecd769f84447ac14"
+    },
+    "got-en-The_Laws_of_Gods_and_Men/Appearances-723021.json": {
+      "locale": "en",
+      "title": "The Laws of Gods and Men/Appearances",
+      "revision": 723021,
+      "revisionDate": "2026-01-12T06:22:14Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723021",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723021",
+      "contentSha256": "4c6b831c3c7f9422c0f96545aa0d059bea557b729eb1c8e63cc8f000843087ae"
+    },
+    "got-en-Mockingbird/Appearances-723022.json": {
+      "locale": "en",
+      "title": "Mockingbird/Appearances",
+      "revision": 723022,
+      "revisionDate": "2026-01-12T06:22:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Mockingbird/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723022",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723022",
+      "contentSha256": "3aac930a2b816691b3a3d626c5ed09aa4da0bede87815af8d500951712673a18"
+    },
+    "got-en-The_Mountain_and_the_Viper/Appearances-723023.json": {
+      "locale": "en",
+      "title": "The Mountain and the Viper/Appearances",
+      "revision": 723023,
+      "revisionDate": "2026-01-12T06:22:23Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723023",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723023",
+      "contentSha256": "611c9cc3077773b5a7c5640353be17e20188b408e0d2d48d9058267006eee352"
+    },
+    "got-en-The_Watchers_on_the_Wall/Appearances-694259.json": {
+      "locale": "en",
+      "title": "The Watchers on the Wall/Appearances",
+      "revision": 694259,
+      "revisionDate": "2024-06-30T12:35:42Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Watchers_on_the_Wall/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=694259",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=694259",
+      "contentSha256": "643ab73b7c1bc2f173a107b8c7704016c7fe7697f196da8204b2e31074bcab87"
+    },
+    "got-en-The_Children/Appearances-723024.json": {
+      "locale": "en",
+      "title": "The Children/Appearances",
+      "revision": 723024,
+      "revisionDate": "2026-01-12T06:22:27Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Children/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723024",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723024",
+      "contentSha256": "91220b1d5b0a33f7a00600365f5adc41c73924ddcc194a19850825bf86f5db13"
+    },
+    "got-en-Oathkeeper_(episode)/Appearances-741221.json": {
+      "locale": "en",
+      "title": "Oathkeeper (episode)/Appearances",
+      "revision": 741221,
+      "revisionDate": "2026-06-30T08:31:22Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Oathkeeper_%28episode%29/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=741221",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=741221",
+      "contentSha256": "6491e6111778b328a1b832778ba4ffceb0f22865e941fa9aae636c01300accb3"
+    },
+    "got-en-Braavos-720770.json": {
+      "locale": "en",
+      "title": "Braavos",
+      "revision": 720770,
+      "revisionDate": "2026-01-07T12:48:59Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Braavos",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720770",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720770",
+      "contentSha256": "a9bfaf9c626204fe0cea1a556c36b1237951b95bbacb0c14cb891e131a098c0d"
+    },
+    "got-en-Castle_Black-715743.json": {
+      "locale": "en",
+      "title": "Castle Black",
+      "revision": 715743,
+      "revisionDate": "2025-12-28T23:07:40Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Castle_Black",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=715743",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=715743",
+      "contentSha256": "3689070d3fc8df3cef92be97866598c84c1afd7b9e9e8a4b94091a63fd64c8d2"
+    },
+    "got-en-Wall-748380.json": {
+      "locale": "en",
+      "title": "Wall",
+      "revision": 748380,
+      "revisionDate": "2026-08-23T20:16:31Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Wall",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748380",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748380",
+      "contentSha256": "00a4fe71f9599a570e0297a18183aec4e5db958735281f9628a8dd9c17fee632"
+    },
+    "got-en-Naath-720819.json": {
+      "locale": "en",
+      "title": "Naath",
+      "revision": 720819,
+      "revisionDate": "2026-01-07T13:29:09Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Naath",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720819",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720819",
+      "contentSha256": "c4c7523226e68d665b174e0672295c32ad33c36dc914ecb5b832d4f1b5065195"
+    },
+    "got-en-Fairmarket-748830.json": {
+      "locale": "en",
+      "title": "Fairmarket",
+      "revision": 748830,
+      "revisionDate": "2026-09-21T17:11:57Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Fairmarket",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748830",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748830",
+      "contentSha256": "b7c7e9e8c43b75d8cabc74844e2641abcbbce5faa6bdbc875426262fd8e66ce7"
+    },
+    "got-en-Saltpans-671106.json": {
+      "locale": "en",
+      "title": "Saltpans",
+      "revision": 671106,
+      "revisionDate": "2024-03-18T03:43:00Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Saltpans",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=671106",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=671106",
+      "contentSha256": "a8b279d54f392ed6b3f72522e0e96db0c8d837e3c0f0af7771e32cd2eed3de49"
+    },
+    "got-en-Land_of_Always_Winter-732496.json": {
+      "locale": "en",
+      "title": "Land of Always Winter",
+      "revision": 732496,
+      "revisionDate": "2026-02-26T12:47:54Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Land_of_Always_Winter",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=732496",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=732496",
+      "contentSha256": "f4c784afb27bf382055985e792d1e6592976e277f87dca212bb1722d4e5db7f3"
+    },
+    "got-en-Cave_of_the_Three-Eyed_Raven-741778.json": {
+      "locale": "en",
+      "title": "Cave of the Three-Eyed Raven",
+      "revision": 741778,
+      "revisionDate": "2026-07-02T02:47:47Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Cave_of_the_Three-Eyed_Raven",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=741778",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=741778",
+      "contentSha256": "c0a8258a11c8fe9d35c24aa942dd2d81e7bec2187416018df41c0769b750c233"
+    },
+    "got-en-Lemonwood-684350.json": {
+      "locale": "en",
+      "title": "Lemonwood",
+      "revision": 684350,
+      "revisionDate": "2024-06-05T04:00:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lemonwood",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=684350",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=684350",
+      "contentSha256": "6f9e140286a1737748c17fa5eb83488365e2243fe3a1497b752d0d46652b8f30"
+    },
+    "got-en-Kingsgrave-684358.json": {
+      "locale": "en",
+      "title": "Kingsgrave",
+      "revision": 684358,
+      "revisionDate": "2024-06-05T04:11:21Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Kingsgrave",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=684358",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=684358",
+      "contentSha256": "ef13a03bb7661342368cb1df19327951e8bde66228ff3098d3df9407455555c9"
+    },
+    "got-en-Water_Gardens-716160.json": {
+      "locale": "en",
+      "title": "Water Gardens",
+      "revision": 716160,
+      "revisionDate": "2025-12-31T15:18:08Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Water_Gardens",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=716160",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=716160",
+      "contentSha256": "3709b2a4155141362cad03c25f420a1368bae78e2e74ad565c8a1aeee474d5b3"
+    },
+    "got-en-Mantarys-735955.json": {
+      "locale": "en",
+      "title": "Mantarys",
+      "revision": 735955,
+      "revisionDate": "2026-05-16T14:58:17Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Mantarys",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735955",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735955",
+      "contentSha256": "064b802c4389cfd459466ca31ff91c9a72e474c2c65dd9480d67cb9dc4332de0"
+    },
+    "got-en-Osric's_Hill-660238.json": {
+      "locale": "en",
+      "title": "Osric's Hill",
+      "revision": 660238,
+      "revisionDate": "2024-01-13T11:10:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Osric's_Hill",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=660238",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=660238",
+      "contentSha256": "134de63a185bb86d64e396d5df15a5a94720034f949227343bcb532b42174708"
+    },
+    "got-en-Gin_Alley-719830.json": {
+      "locale": "en",
+      "title": "Gin Alley",
+      "revision": 719830,
+      "revisionDate": "2026-01-05T09:14:11Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Gin_Alley",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=719830",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=719830",
+      "contentSha256": "97dfbfde8e0bd5b43b5122dff7bad6bcd820ccef9a6d0ca261377cd2a04f8d7e"
+    },
+    "got-en-Temple_of_the_Graces-670341.json": {
+      "locale": "en",
+      "title": "Temple of the Graces",
+      "revision": 670341,
+      "revisionDate": "2024-03-14T14:27:37Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Temple_of_the_Graces",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=670341",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=670341",
+      "contentSha256": "d85f8059c9bddabad44e5d31bba7714ba54d8455b5799582d1743fd6f918cfba"
+    },
+    "iaf-en-Saltpans-15431.json": {
+      "locale": "en",
+      "title": "Saltpans",
+      "revision": 15431,
+      "revisionDate": "2016-04-10T17:22:55Z",
+      "url": "https://iceandfire.fandom.com/wiki/Saltpans",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=15431",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=15431",
+      "contentSha256": "1550cc23543f29f4e3a227eddb48b97e71f1df56598f4608888ca99329b8849b"
+    },
+    "iaf-en-Sunspear-24506.json": {
+      "locale": "en",
+      "title": "Sunspear",
+      "revision": 24506,
+      "revisionDate": "2021-02-21T21:00:47Z",
+      "url": "https://iceandfire.fandom.com/wiki/Sunspear",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24506",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24506",
+      "contentSha256": "d6a7960bbb93cb1a5307924841fd3c67981d4aa4844b553e06c2df80e650f1e1"
+    },
+    "iaf-en-Naath-8972.json": {
+      "locale": "en",
+      "title": "Naath",
+      "revision": 8972,
+      "revisionDate": "2013-05-22T22:34:49Z",
+      "url": "https://iceandfire.fandom.com/wiki/Naath",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=8972",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=8972",
+      "contentSha256": "495edde410b781da47069bf00e3369625cbd573036dfac04c0b0c804c7d3182c"
+    },
+    "iaf-en-Fairmarket-18684.json": {
+      "locale": "en",
+      "title": "Fairmarket",
+      "revision": 18684,
+      "revisionDate": "2017-04-17T12:39:20Z",
+      "url": "https://iceandfire.fandom.com/wiki/Fairmarket",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=18684",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=18684",
+      "contentSha256": "0c374f8d646f8bfb7095375a2b74c061a3637a56207472568932b2d9159e4a25"
+    },
     "iaf-en-House_Merryweather-25052.json": {
       "locale": "en",
       "title": "House Merryweather",

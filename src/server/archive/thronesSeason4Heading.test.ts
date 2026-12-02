@@ -60,10 +60,9 @@ describe('the fourth season’s heading', () => {
     // Each medium's frame turns to season 4 with that medium's first season-4
     // record: the filing child that files it moves its row to `season-4` and
     // `wine`, the other row staying until that medium has one too. The
-    // books' row moved with Taena Merryweather at chapter 210 (#1747), a
-    // record the show does not have; Coldhands, at chapter 200 (#1752), is
-    // now their first. The show's is Karl Tanner at episode 34 (#1752), a
-    // record the books do not have.
+    // books' first is Sunspear at chapter 197 (#1743), before Barrowton at
+    // 199 and Coldhands at 200; the show's is Sunspear at episode 31, before
+    // Karl Tanner at 34 (#1752).
     { unit: 'episode', count: LAST_EPISODE, season: 'season-4', tint: 'wine' },
     { unit: 'chapter', count: LAST_CHAPTER, season: 'season-4', tint: 'wine' },
   ] as const)(

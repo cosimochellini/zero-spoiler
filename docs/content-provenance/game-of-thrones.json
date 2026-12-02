@@ -1966,13 +1966,15 @@
       "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_64",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_73",
-      "https://awoiaf.westeros.org/index.php/Battle_beneath_the_Wall"
+      "https://awoiaf.westeros.org/index.php/Battle_beneath_the_Wall",
+      "https://gameofthrones.fandom.com/wiki/The_Watchers_on_the_Wall"
     ],
     "unverified": [
       "Show gate: the cold open of episode 1 shows the rangers leaving through the tunnel under the Wall (Fandom: they \"depart from the Wall\"); no transcript checked.",
       "Book gate set at Tyrion III (site 22), the first scene on top of the Wall, the later of 20 and 22 (owner rule: lean later).",
       "commonWord is set for want of a chapter-side nameSaidAt: texts gated before the book gate (Castle Black at site 20) name the Wall, and nameSaidAt is episode-only. It takes \"the Wall\" / \"la Barriera\" out of the name scan for good.",
-      "Stage (#1236, #1741): Mag breaks the gate in Jon VIII of ASOS (site 208), where Jon only proposes blocking the tunnel up to the second gate with rubble and ice; the wildlings still bring a turtle against the gate in Jon IX (213). In Jon X (217) Jon is lowered in the winch cage, the tunnel sealed (A Wiki of Ice and Fire, Battle beneath the Wall, citing chapters 64, 69 and 73). The stage moves from 208 to 217, the first chapter where the tunnel is shut. The book's alone; episode 39 orders it. The show's breach at Eastwatch (episode 67) is another stretch of the Wall, Eastwatch's stage."
+      "Stage (#1236, #1741): Mag breaks the gate in Jon VIII of ASOS (site 208), where Jon only proposes blocking the tunnel up to the second gate with rubble and ice; the wildlings still bring a turtle against the gate in Jon IX (213). In Jon X (217) Jon is lowered in the winch cage, the tunnel sealed (A Wiki of Ice and Fire, Battle beneath the Wall, citing chapters 64, 69 and 73). The stage moves from 208 to 217, the first chapter where the tunnel is shut. The book's alone; episode 39 orders it. The show's breach at Eastwatch (episode 67) is another stretch of the Wall, Eastwatch's stage.",
+      "Visit 39 / 208 (#1743): Mance's host attacks the Wall; a giant breaks into the tunnel and dies with the brothers holding it (Grenn's six in \"The Watchers on the Wall\"; Donal Noye, found dead beside Mag the Mighty, in Jon VIII). The books' sealed tunnel (217) stays a drawing stage only: a visit needs an episode of its own. Neither the episodes nor the books were viewed."
     ]
   },
   "winter-town": {
@@ -2029,11 +2031,13 @@
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Barriera",
       "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55",
-      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5"
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
+      "https://gameofthrones.fandom.com/wiki/The_Watchers_on_the_Wall"
     ],
     "unverified": [
       "Show gate: the arrival at the end of episode 2 is taken to be at Castle Black (Fandom first names it there); the first scene the synopsis sets \"At Castle Black\" is episode 3.",
-      "Stages (#1236): the stair's lower third breaks off and the common hall burns in Jon VII of ASOS (site 199); a new stair is being built in Samwell I of AFFC (site 231). The book's alone (the show damages neither); episodes 39 and 41 order them."
+      "Stages (#1236): the stair's lower third breaks off and the common hall burns in Jon VII of ASOS (site 199); a new stair is being built in Samwell I of AFFC (site 231). The book's alone (the show damages neither); episodes 39 and 41 order them.",
+      "Visit 39 / 199 (#1743): the raiders who climbed the Wall attack from the south, in \"The Watchers on the Wall\" and Jon VII (the Thenns' attack). Neither the episodes nor the books were viewed."
     ]
   },
   "dothraki-sea": {
@@ -2192,14 +2196,16 @@
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Città_della_Talpa",
       "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55",
-      "https://gameofthrones.fandom.com/wiki/Two_Swords"
+      "https://gameofthrones.fandom.com/wiki/Two_Swords",
+      "https://iceandfire.fandom.com/wiki/Mole's_Town"
     ],
     "unverified": [
       "Show gate: the \"Breaker of Chains\" synopsis calls it \"a vassal town\"; the Fandom place page ties the scene to Mole's Town.",
       "Name first said in episode 4, no nameSaidAt filed (no text needs it): Sam mentions the brothel in \"Cripples, Bastards, and Broken Things\" (Fandom ref GOT104).",
       "Uses the proposed new form \"town\".",
       "Stage (#1236): sacked by the wildlings in episode 38 (Fandom ref GOT408) and burned in Jon VII of ASOS (site 199, 'the smoke of Mole's Town burning'); one stage for both raids, a cold, emptied town (owner). Episode not viewed.",
-      "Naming (#1741): the name is said in episode 4, so the place opens at its first visit, episode 33; \"Two Swords\" (episode 31) lists it as mentioned, with no quote found (unverified)."
+      "Naming (#1741): the name is said in episode 4, so the place opens at its first visit, episode 33; \"Two Swords\" (episode 31) lists it as mentioned, with no quote found (unverified).",
+      "Visit 38 / 199 (#1743): the wildling raid, as the drawing stage. The show's raiders kill everyone they find (\"The Mountain and the Viper\" synopsis); the books' set the village alight after most of its people fled (Ice and Fire Wiki, Mole's Town). The shared note says only that they fall on it and leave it in ruins. Neither the episodes nor the books were viewed."
     ]
   },
   "bloody-gate": {
@@ -2340,11 +2346,13 @@
       "https://gameofthrones.fandom.com/wiki/The_Fingers",
       "https://gameofthrones.fandom.com/wiki/Cripples,_Bastards,_and_Broken_Things",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_13",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_68"
     ],
     "unverified": [
       "Show gate: Littlefinger's line in episode 4 (Fandom ref GOT104); not viewed.",
-      "Italian: \"Dita\" is the books' form; Italian Wikipedia does not name it, and the dub form is unconfirmed (owner, #1249)."
+      "Italian: \"Dita\" is the books' form; Italian Wikipedia does not name it, and the dub form is unconfirmed (owner, #1249).",
+      "Visit 35 / 212, the books alone (#1743): Sansa VI, Petyr lands Sansa at his tiny tower on the Fingers and Lysa marries him there. The show's Sansa goes straight to the Eyrie; episode 35 only orders it. Not viewed."
     ]
   },
   "the-trident": {
@@ -2452,11 +2460,14 @@
       "https://gameofthrones.fandom.com/wiki/Braavos",
       "https://gameofthrones.fandom.com/wiki/Lord_Snow",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_3",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Braavos"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Braavos",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men/Appearances"
     ],
     "unverified": [
       "Show gate: Syrio's line on the Sealord of Braavos in episode 3 (Fandom ref GOT103); not viewed.",
-      "Book gate: Daenerys I, \"from Braavos to Myr\"; checked against the text, the city's name and not only a demonym."
+      "Book gate: Daenerys I, \"from Braavos to Myr\"; checked against the text, the city's name and not only a demonym.",
+      "Visit 36 / 210, the show alone (#1743): Stannis and Davos at the Iron Bank, \"The Laws of Gods and Men\". The books' Stannis never goes; their first visit is Arya's, in A Feast for Crows, past the stage. Chapter 210 (Tyrion IX, the trial the episode also tells) only orders it. Not viewed."
     ]
   },
   "qohor": {
@@ -5765,13 +5776,16 @@
       "https://iceandfire.fandom.com/wiki/Craster's_Keep",
       "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(terza_stagione)",
       "https://gameofthrones.fandom.com/wiki/And_Now_His_Watch_Is_Ended",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_33"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_33",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name/Appearances"
     ],
     "unverified": [
       "Show gate 11: the ranging arrives at the keep in \"The North Remembers\"; whether the keep's own name is said in the episode is not checked. Neither the episodes nor the books were viewed.",
       "Book gate 97 (Jon III): the arrival, per \"The North Remembers\"' In the books list.",
       "Italian: \"Fortezza di Craster\" from Italian Wikipedia's season 3 and 4 episode lists (\"la fortezza di Craster\"); dub form unconfirmed.",
-      "Visit 24 / 177 (#1630): the mutiny, \"And Now His Watch Is Ended\" and Samwell II. The survivors reach the keep in \"Walk of Punishment\" (23); one visit carries both. The keep is not damaged, so it has no drawing stage (owner check). Not viewed."
+      "Visit 24 / 177 (#1630): the mutiny, \"And Now His Watch Is Ended\" and Samwell II. The survivors reach the keep in \"Walk of Punishment\" (23); one visit carries both. The keep is not damaged, so it has no drawing stage (owner check). Not viewed.",
+      "Visit and drawing stage 35 / 212, the show alone (#1743): Jon's raid kills the mutineers and the keep is burned at one of Craster's wives' urging (\"First of His Name\"; Game of Thrones Wiki, Craster's Keep). The books never return to the keep in the stage; chapter 212, where they reach the same point, only orders both. Not viewed."
     ]
   },
   "red-waste": {
@@ -7212,13 +7226,18 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_8",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Meereen",
       "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
-      "https://gameofthrones.fandom.com/wiki/No_One"
+      "https://gameofthrones.fandom.com/wiki/No_One",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains/Appearances",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71"
     ],
     "unverified": [
       "Show gate 28: Mero hands out coins from Volantis, Meereen and Braavos in \"Second Sons\" (synopsis; the line is not quoted), and the episode's Appearances page lists Meereen. Episode 23's \"Meereenese Knot\" names the city only in an adjective (owner check). Neither the episodes nor the books were viewed.",
       "Book gate 152 (Daenerys I): A Wiki of Ice and Fire's chapter page lists it among the places mentioned; the line is not read.",
       "Drawing (review round 3): the walls and towers of a far city; no medium shows Meereen in the stage, so its pyramids and harpy wait for the drawing audit (#1667).",
-      "Drawing and stages (#1667, owner ruling): the Great Pyramid with the bronze harpy on top, over the city wall, under the rule that a named city may open on a later season's look (as Braavos). Taken at 34/215: \"Oathkeeper\" (Game of Thrones Wiki: \"With the city hers\") and Daenerys VI (cached synopsis: her troops conquer the city after the men in the sewers open the gates); the Targaryen banner flies from the pyramid (the wiki's gallery caption). Bombarded at 58/344, the show alone: \"No One\" (Meereen page: the fleet's trebuchets cause extensive damage); the harpy is gone, pulled down in \"The Wars to Come\" (episode 41, Meereen page gallery). The pyramid's tiers, the harpy's pose and the banner are drawn by eye; the episodes were not viewed."
+      "Drawing and stages (#1667, owner ruling): the Great Pyramid with the bronze harpy on top, over the city wall, under the rule that a named city may open on a later season's look (as Braavos). Taken at 34/215: \"Oathkeeper\" (Game of Thrones Wiki: \"With the city hers\") and Daenerys VI (cached synopsis: her troops conquer the city after the men in the sewers open the gates); the Targaryen banner flies from the pyramid (the wiki's gallery caption). Bombarded at 58/344, the show alone: \"No One\" (Meereen page: the fleet's trebuchets cause extensive damage); the harpy is gone, pulled down in \"The Wars to Come\" (episode 41, Meereen page gallery). The pyramid's tiers, the harpy's pose and the banner are drawn by eye; the episodes were not viewed.",
+      "Visits (#1743): 33 / 201, the army at the walls and the city's champion killed (\"Breaker of Chains\": Daario kills him; Daenerys V: Belwas kills Oznak); 34 / 215, the city taken through the sewers (\"Oathkeeper\"; Daenerys VI tells it done), as the drawing stage. Neither the episodes nor the books were viewed."
     ]
   },
   "karhold": {
@@ -7437,6 +7456,69 @@
       "Status: the books' alive at 159; deceased at 40 / 208, dead from his show gate (he dies at the inner gate fighting Grenn's men in episode 39) and in Jon VIII (chapter 208), where Jon finds him dead beside Donal Noye. Neither the episodes nor the books were viewed.",
       "Italian: \"Mag il Possente\", as on the Italian Game of Thrones Wiki; no Italian Wikipedia entry, and the Mondadori form was not checked.",
       "Drawing: the shared placeholder bust until the stage-4 drawing child (#1760)."
+    ]
+  },
+  "sunspear": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Sunspear",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords/Appearances",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+      "https://iceandfire.fandom.com/wiki/Sunspear",
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Lancia_del_Sole"
+    ],
+    "unverified": [
+      "Show gate 31 (#1743): Lord Blackmont tells Tyrion that Prince Doran stays at Sunspear for his health (\"Two Swords\", quoted on the place page). Neither the episodes nor the books were viewed.",
+      "Book gate 197 (Tyrion VI): Tywin recounts Jon Arryn's talks with Prince Doran in Sunspear (the chapter page's synopsis, reported speech). The books name it from A Clash of Kings (site 115) on; a named-only place opens at the stage's own naming.",
+      "nameSaidAt 16: the order of Myrcella's books-only story at 16 / 115 in season-1.chronicle.ts, which says Sunspear.",
+      "New region \"Dorne\" (Dorne / Dorne).",
+      "Drawing: a castle on the sea, the Spear Tower topped by a steel spear and a domed tower beside it, from the Game of Thrones Wiki's description; the show first shows Sunspear in season 5. Drawn by eye."
+    ]
+  },
+  "naath": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Naath",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)/Appearances",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+      "https://iceandfire.fandom.com/wiki/Naath",
+      "https://gameofthrones.fandom.com/it/wiki/Naath"
+    ],
+    "unverified": [
+      "Show gate 34 (#1743): Missandei tells Grey Worm she comes from Naath (\"Oathkeeper\"; the episode page notes it is the first time she says it in dialogue). Neither the episodes nor the books were viewed.",
+      "Book gate 215 (Daenerys VI): A Wiki of Ice and Fire's chapter page lists it among the places mentioned; the line is not read (owner check). The books name it first in Daenerys II (site 167), stage 3, when the show had not.",
+      "Summary and log say only that it is an island in the seas south of Essos: Missandei's capture there is the show's at the gate and A Dance with Dragons' in the books.",
+      "Italian \"Naath\", the Italian Game of Thrones Wiki's page title; Italian Wikipedia has \"Isola di Naath\" in prose.",
+      "Drawing: the palms are the show's (season 7, \"The Queen's Justice\"), the island and the sea the wikis'. Drawn by eye."
+    ]
+  },
+  "barrowton": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Barrowton",
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://gameofthrones.fandom.com/wiki/The_Children/Appearances",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55",
+      "https://gameofthrones.fandom.com/it/wiki/Citt%C3%A0_delle_Tombe"
+    ],
+    "unverified": [
+      "Show gate 40 (#1743): Maester Aemon's eulogy names White Harbor and Barrowton (\"The Children\", quoted on the episode page). The show first named it in \"The Ghost of Harrenhal\" (episode 15, GOT205). Neither the episodes nor the books were viewed.",
+      "Book gate 199 (Jon VII): A Wiki of Ice and Fire's chapter page lists it among the places mentioned; the line is not read (owner check).",
+      "Italian \"Città delle Tombe\", the Italian Game of Thrones Wiki's page; the dub form is unconfirmed.",
+      "Drawing: a timber hall on a great barrow with houses at its foot, from the Italian Game of Thrones Wiki's description (the town built around the hill of Barrow Hall); never shown on screen. Drawn by eye."
+    ]
+  },
+  "saltpans": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74",
+      "https://iceandfire.fandom.com/wiki/Saltpans",
+      "https://gameofthrones.fandom.com/wiki/Saltpans",
+      "https://gameofthrones.fandom.com/wiki/The_Children"
+    ],
+    "unverified": [
+      "Books only (#1743): Arya XIII (218), Sandor says they will make for the Saltpans to find a ship, and Arya rides on there alone and finds passage on the Titan's Daughter. The Game of Thrones Wiki gives the show's harbour in \"The Children\" this name only as a book conjecture, so the record is the books' and episode 40 only orders it. Neither the episodes nor the books were viewed.",
+      "Log: the harbour's shops partly plundered when Arya arrives (the Game of Thrones Wiki's In the books note, the Ice and Fire Wiki's Saltpans page). The sack by Rorge's band is A Feast for Crows', past the stage.",
+      "Italian \"Saltpans\" assumed: no Italian page names it; the Mondadori form is unchecked.",
+      "Drawing: the small castle over the harbour from the Game of Thrones Wiki's In the books note; the ship at the quay is the galley Arya boards. Drawn by eye."
     ]
   }
 }
