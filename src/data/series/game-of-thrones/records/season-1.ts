@@ -8276,6 +8276,21 @@ export const SEASON_1_PLACES: Record<
       en: 'The Night’s Watch guards this wall of ice against what lies to the north, and its rangers ride out beyond it. A man who takes the black swears to serve on the Wall for the rest of his life.',
     },
     filedHere: [],
+    // The stage's attack (#1743): "The Watchers on the Wall" (episode 39)
+    // and Jon VIII (site chapter 208), Mance's host at the gate; the giant
+    // in the tunnel is Mag the Mighty in both, killed with the brothers
+    // holding it (Grenn's six in the show, Donal Noye in the books). The
+    // books' sealed tunnel is the drawing stage at 217.
+    visits: [
+      {
+        episode: 39,
+        chapter: 208,
+        value: {
+          it: 'L’esercito di Mance Rayder, con dei giganti, attacca la Barriera da nord. Un gigante si apre la strada nel tunnel sotto il ghiaccio e muore lì, combattendo contro i confratelli che lo tengono.',
+          en: 'Mance Rayder’s host, giants among it, attacks the Wall from the north. A giant forces his way into the tunnel under the ice and dies there, fighting the brothers who hold it.',
+        },
+      },
+    ],
   },
   'winter-town': {
     form: 'town',
@@ -8328,6 +8343,19 @@ export const SEASON_1_PLACES: Record<
       en: 'The Night’s Watch is commanded from here, and recruits from all over the realm are brought here to be trained. Many of them are thieves and convicts who chose the black over their punishment.',
     },
     filedHere: ['jeor-mormont', 'aemon', 'samwell-tarly', 'alliser-thorne'],
+    // The stage's attack (#1743): "The Watchers on the Wall" (episode 39)
+    // and Jon VII (site chapter 199), the raiders who climbed the Wall
+    // attack from the south. The books' burned stair is the drawing stage.
+    visits: [
+      {
+        episode: 39,
+        chapter: 199,
+        value: {
+          it: 'I predoni bruti che hanno scalato la Barriera attaccano il castello da sud. I confratelli rimasti a difenderlo li respingono, e molti muoiono da entrambe le parti.',
+          en: 'The wildling raiders who climbed the Wall attack the castle from the south. The brothers left to hold it beat them back, and many die on both sides.',
+        },
+      },
+    ],
   },
   'dothraki-sea': {
     form: 'plain',
@@ -8492,6 +8520,20 @@ export const SEASON_1_PLACES: Record<
       en: 'The village keeps a brothel that men of the Night’s Watch visit despite their vows. The road south from Castle Black runs through it.',
     },
     filedHere: [],
+    // The stage's raid (#1743): "The Mountain and the Viper" (episode 38)
+    // and Jon VII (site chapter 199), as the drawing stage. The show's
+    // raiders kill everyone they find; the books' set the emptied village
+    // alight.
+    visits: [
+      {
+        episode: 38,
+        chapter: 199,
+        value: {
+          it: 'I predoni bruti che hanno scalato la Barriera piombano sul villaggio mentre marciano sul Castello Nero, e lo lasciano in rovina.',
+          en: 'The wildling raiders who climbed the Wall fall on the village on their way to Castle Black and leave it in ruins.',
+        },
+      },
+    ],
   },
   'bloody-gate': {
     form: 'fortress',
@@ -8677,6 +8719,20 @@ export const SEASON_1_PLACES: Record<
       en: 'It is a stretch of land on the coast of the Vale.',
     },
     filedHere: [],
+    // The books' first visit (#1743): Sansa VI (site chapter 212), at
+    // Petyr's tower on the Fingers. The show's Sansa goes straight to the
+    // Eyrie; episode 35, where she reaches the Vale, only orders it.
+    visits: [
+      {
+        episode: 35,
+        chapter: 212,
+        source: 'chapter',
+        value: {
+          it: 'Petyr Baelish porta qui Sansa Stark, nella sua piccola torre, dopo la fuga da Approdo del Re. Lysa Arryn li raggiunge e sposa Petyr.',
+          en: 'Petyr Baelish brings Sansa Stark to his small tower here after her flight from King’s Landing. Lysa Arryn joins them and marries Petyr.',
+        },
+      },
+    ],
   },
   'the-trident': {
     form: 'river',
@@ -8786,6 +8842,21 @@ export const SEASON_1_PLACES: Record<
       en: 'It is one of the Free Cities, across the Narrow Sea.',
     },
     filedHere: [],
+    // The show's first visit (#1743): "The Laws of Gods and Men" (episode
+    // 36). The books' Stannis never goes; Arya reaches the city in A Feast
+    // for Crows, past the stage. Chapter 210, the trial the episode also
+    // tells, only orders it.
+    visits: [
+      {
+        episode: 36,
+        chapter: 210,
+        source: 'episode',
+        value: {
+          it: 'Stannis Baratheon e Davos Seaworth vengono qui a chiedere un prestito alla Banca di Ferro. I banchieri respingono Stannis, finché Davos non li convince.',
+          en: 'Stannis Baratheon and Davos Seaworth come here to ask the Iron Bank for a loan. The bankers turn Stannis down until Davos talks them round.',
+        },
+      },
+    ],
   },
   'myr': {
     form: 'city',

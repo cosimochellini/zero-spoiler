@@ -2926,6 +2926,30 @@ export const SEASON_3_PLACES: Record<
     },
     log: { it: 'È una città di Essos.', en: 'It is a city in Essos.' },
     filedHere: [],
+    // The stage's visit and taking (#1743): "Breaker of Chains" (episode
+    // 33) and Daenerys V (site chapter 201) bring the army to the walls,
+    // where the city's champion is killed (by Daario in the show, by
+    // Belwas in the books); "Oathkeeper" (episode 34) takes the city
+    // through the sewers, which Daenerys VI (site chapter 215) tells as
+    // done, as the drawing stage does.
+    visits: [
+      {
+        episode: 33,
+        chapter: 201,
+        value: {
+          it: 'Daenerys Targaryen porta il suo esercito sotto le mura. La città manda fuori un campione a sfidarla, e il campione di lei lo uccide.',
+          en: 'Daenerys Targaryen brings her army to the walls. The city sends out a champion to challenge her, and her own champion kills him.',
+        },
+      },
+      {
+        episode: 34,
+        chapter: 215,
+        value: {
+          it: 'Gli uomini che Daenerys manda dentro attraverso le fogne le aprono la strada, e la città cade nelle sue mani.',
+          en: 'The men Daenerys sends in through the sewers open the way for her, and the city falls to her.',
+        },
+      },
+    ],
   },
   'karhold': {
     form: 'castle',

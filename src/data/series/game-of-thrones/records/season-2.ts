@@ -3434,6 +3434,19 @@ export const SEASON_2_PLACES: Record<
           en: 'The brothers who escaped the Fist shelter here. Some of them turn on Craster and kill him, then Lord Commander Mormont, and Gilly begs Samwell Tarly to take her and her son away.',
         },
       },
+      // Raided and burned, the show alone (#1743): "First of His Name"
+      // (episode 35). The books never return to the keep in the stage;
+      // chapter 212, where they reach the same point of the story, only
+      // orders it, as the drawing stage does.
+      {
+        episode: 35,
+        chapter: 212,
+        source: 'episode',
+        value: {
+          it: 'Jon Snow guida un gruppo di confratelli fino alla fortezza, dove i rivoltosi tengono ancora le mogli di Craster. Uccidono i rivoltosi, e la sala viene data alle fiamme.',
+          en: 'Jon Snow leads a party of brothers to the keep, where the mutineers still hold Craster’s wives. They kill the mutineers, and the hall is put to the torch.',
+        },
+      },
     ],
   },
   'red-waste': {

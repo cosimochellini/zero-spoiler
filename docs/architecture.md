@@ -474,6 +474,14 @@ Thrones' first `epithet`, and his embassy to Moat Cailin, and gives Myranda
 Ramsay's bed and House Bolton in the show. Ramsay and Theon keep the id and name
 they open with.
 
+The stage's places (#1743) add the Saltpans, where the books' Arya finds her
+ship, and three places both media name and neither visits: Sunspear, in the new
+region Dorne, Naath and Barrowton, each with its own drawing. Meereen (reached
+and taken), Mole's Town (raided), Castle Black and the Wall (attacked) take
+dated `visits` entries beside their earlier drawing stages; Braavos and
+Craster's Keep (raided and burned, with a drawing stage) take show-only ones,
+and the Fingers a books-only one.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -712,15 +720,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 371                                                                                     |
+| Records                | 375                                                                                     |
 | Characters             | 264                                                                                     |
-| Places                 | 107                                                                                     |
+| Places                 | 111                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 375, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 379, one per record and 4 for the seasons' headings, plus 258 redrawings of 188 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1313                                                                                    |
+| Dated timelines        | 1314                                                                                    |
 | Affiliation steps      | 313                                                                                     |
 | Status steps           | 481                                                                                     |
-| Later visits to places | 16                                                                                      |
+| Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->

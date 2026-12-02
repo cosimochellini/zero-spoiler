@@ -2572,9 +2572,93 @@ const CASTAMERE: Stroke[] = [
 ]
 
 /**
+ * Sunspear: the Martells' castle on the sea, its tall Spear Tower topped by
+ * a steel spear and a domed tower beside it, for the place named in "Two
+ * Swords" (episode 31) and in Tyrion VI (chapter 197) and never visited in
+ * the stage. The towers' far faces are hatched; the accent is the spear on
+ * the tower.
+ */
+const SUNSPEAR: Stroke[] = [
+  { d: 'M18 150 V112 H142 V150' },
+  {
+    d: 'M18 112 V106 H26 V112 M34 112 V106 H42 V112 M118 112 V106 H126 V112 M134 112 V106 H142 V112',
+    role: 'soft',
+  },
+  { d: 'M70 112 V44 H90 V112' },
+  { d: 'M80 44 V18 M75 28 L80 14 L85 28 Z', role: 'accent' },
+  { d: 'M100 112 V76 H124 V112 M100 76 Q112 58 124 76' },
+  { d: 'M38 150 V134 Q46 124 54 134 V150', role: 'soft' },
+  { d: 'M80 58 V66 M80 80 V88 M112 86 V94', role: 'soft' },
+  {
+    d: 'M90 56 l-5 3 M90 76 l-5 3 M90 96 l-5 3 M124 86 l-5 3 M124 102 l-5 3',
+    role: 'ambient',
+  },
+  ...SEA,
+]
+
+/**
+ * Naath: a small island with palms in a warm sea under the sun, for the
+ * island Missandei names as her home in "Oathkeeper" (episode 34), named
+ * in Daenerys VI (chapter 215) and never visited. The island's far slope
+ * is hatched; the accent is the palms' crowns.
+ */
+const NAATH: Stroke[] = [
+  { d: 'M18 150 Q46 126 80 128 Q114 126 142 150' },
+  { d: 'M66 130 Q60 108 70 84' },
+  { d: 'M98 129 Q102 112 94 98' },
+  {
+    d: 'M70 84 q-14 -4 -24 6 M70 84 q-10 -12 -24 -10 M70 84 q8 -12 22 -8 M70 84 q14 0 20 12 M94 98 q-12 -6 -20 2 M94 98 q2 -12 14 -14 M94 98 q12 -2 18 8',
+    role: 'accent',
+  },
+  { d: circle(124, 44, 10), role: 'soft' },
+  { d: 'M36 144 l5 -3 M112 140 l5 -3 M126 146 l5 -3', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * Barrowton: a timber hall on top of a great grassy barrow, with houses at
+ * its foot, for the northern town named in Jon VII (chapter 199) and in
+ * "The Children" (episode 40) and never visited. The barrow's far side is
+ * hatched; the accent is the hall on the barrow.
+ */
+const BARROWTON: Stroke[] = [
+  { d: 'M32 150 Q48 100 80 96 Q112 100 128 150' },
+  { d: 'M62 97 V80 H98 V97 M58 82 L80 66 L102 82', role: 'accent' },
+  { d: 'M76 97 V88 H84 V97', role: 'soft' },
+  {
+    d: 'M8 150 V138 L16 130 L24 138 V150 M136 150 V138 L144 130 L152 138 V150',
+  },
+  { d: 'M50 126 q4 -4 8 0 M100 120 q4 -4 8 0 M66 112 q4 -4 8 0', role: 'soft' },
+  { d: 'M112 114 l5 -3 M118 126 l5 -3 M122 138 l5 -3', role: 'ambient' },
+  { d: 'M24 146 H32 M128 146 H136', role: 'soft' },
+  shadow(80, 156, 66),
+]
+
+/**
+ * The Saltpans: a small castle on a rise over the harbour, a row of houses
+ * and a ship at the quay, as Arya finds the town in Arya XIII (chapter 218),
+ * the books' alone. The castle's far face is hatched; the accent is the
+ * ship's mast and sail.
+ */
+const SALTPANS: Stroke[] = [
+  { d: 'M10 150 Q20 124 44 120 Q60 122 66 150' },
+  { d: 'M30 122 V92 H48 V122 M30 92 V86 H35 V92 M43 92 V86 H48 V92' },
+  { d: 'M38 108 V114', role: 'soft' },
+  {
+    d: 'M66 150 V136 L74 128 L82 136 V150 M86 150 V138 L94 130 L102 138 V150',
+    role: 'soft',
+  },
+  { d: 'M104 150 V146 H150', role: 'ambient' },
+  { d: 'M108 150 Q120 160 140 158 L148 146' },
+  { d: 'M126 152 V108 M126 112 Q142 124 126 140', role: 'accent' },
+  { d: 'M44 100 l4 -3 M44 114 l4 -3', role: 'ambient' },
+  ...SEA,
+]
+
+/**
  * The first season's places (#1053), the ones it only names (#1035), the
- * second stage's visited places (#1469) and named ones (#1476), and the
- * third stage's places (#1630), keyed by record id.
+ * second stage's visited places (#1469) and named ones (#1476), the third
+ * stage's places (#1630) and the fourth's (#1743), keyed by record id.
  */
 export const PLACE_DRAWINGS = {
   'haunted-forest': HAUNTED_FOREST,
@@ -2684,6 +2768,10 @@ export const PLACE_DRAWINGS = {
   'shadow-tower': SHADOW_TOWER,
   'bay-of-seals': BAY_OF_SEALS,
   'castamere': CASTAMERE,
+  'sunspear': SUNSPEAR,
+  'naath': NAATH,
+  'barrowton': BARROWTON,
+  'saltpans': SALTPANS,
 } satisfies Drawings
 
 /** Smoke rising from a ruin: two curls. */
@@ -2828,6 +2916,27 @@ const MOLES_TOWN_SACKED: Stroke[] = [
     role: 'ambient',
     dashed: true,
   },
+]
+
+/**
+ * Craster's Keep burning: the same hall and earthen banks, its roof gone
+ * but for the charred gable ends, flames in the gap and smoke over it, the
+ * walls hatched with soot. The accent stays on the door.
+ */
+const CRASTERS_KEEP_BURNED: Stroke[] = [
+  ...CRASTERS_KEEP.slice(0, 1),
+  { d: 'M34 116 L48 102 M112 102 L126 116' },
+  {
+    d: 'M56 114 q-8 -14 4 -26 q0 10 8 6 q2 12 -6 20 M96 114 q-8 -14 4 -26 q0 10 8 6 q2 12 -6 20',
+    role: 'soft',
+  },
+  ...CRASTERS_KEEP.slice(3, 5),
+  { d: `${smokeAt(66, 82)} ${smokeAt(96, 86)}`, role: 'soft' },
+  {
+    d: 'M44 124 l6 -3 M44 136 l6 -3 M106 122 l6 -3 M106 136 l6 -3',
+    role: 'ambient',
+  },
+  ...CRASTERS_KEEP.slice(7),
 ]
 
 /** The Great Sept blown apart: broken stumps over a heap of stone on the steps. */
@@ -3097,6 +3206,18 @@ export const placesRedrawn: Redrawings = {
     { episode: 41, chapter: 256, value: DARRY },
   ],
   'moles-town': [{ episode: 38, chapter: 199, value: MOLES_TOWN_SACKED }],
+  // Burned, the show alone (#1743): Jon's party kills the mutineers and
+  // burns the hall in "First of His Name" (episode 35). The books never
+  // burn it; chapter 212, where they reach the same point of the story
+  // (Sansa in the Vale), only orders it.
+  'crasters-keep': [
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'episode',
+      value: CRASTERS_KEEP_BURNED,
+    },
+  ],
   // Taken (#1630): Robb's host takes the abandoned castle in "Valar
   // Dohaeris" (episode 21, #1667); the northmen take it in Arya IX (ACOK
   // 47, site 121).

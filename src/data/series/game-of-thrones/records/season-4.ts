@@ -166,15 +166,138 @@ export const season4: ThronesSaga = {
       },
       visual: { art: 'oznak-zo-pahl', tint: 'pink' },
     },
+    // #1743: the places of the stage, as `game-of-thrones-season-4-places.md`
+    // lists them: the places both media name in the stage and neither
+    // visits, each at its first naming in each medium in the stage, and the
+    // one place only the books visit.
+    // Show: "Two Swords" (episode 31), Lord Blackmont tells Tyrion that
+    // Prince Doran's health keeps him at Sunspear. Books: Tyrion VI (site
+    // chapter 197), Tywin recalls Jon Arryn's talks with Prince Doran at
+    // Sunspear. The books name it from A Clash of Kings on (site chapter
+    // 115), and Myrcella's books-only story there, ordered at episode 16,
+    // says it.
+    {
+      id: 'sunspear',
+      kind: 'place',
+      nameSaidAt: 16,
+      revealedAtEpisode: 31,
+      revealedAtChapter: 197,
+      name: { it: 'Lancia del Sole', en: 'Sunspear' },
+      summary: {
+        it: 'La sede dei Martell, i principi di Dorne.',
+        en: 'The seat of the Martells, the princes of Dorne.',
+      },
+      visual: { art: 'sunspear', tint: 'orange' },
+    },
+    // Show: "Oathkeeper" (episode 34), Missandei tells Grey Worm she comes
+    // from the island of Naath, the first time the show says the name.
+    // Books: Daenerys VI (site chapter 215), A Wiki of Ice and Fire's
+    // chapter page listing it among the places mentioned (the line not
+    // read); the books named it first in Daenerys II (167), before the show.
+    {
+      id: 'naath',
+      kind: 'place',
+      revealedAtEpisode: 34,
+      revealedAtChapter: 215,
+      name: { it: 'Naath', en: 'Naath' },
+      summary: {
+        it: 'Un’isola nei mari del sud.',
+        en: 'An island in the southern seas.',
+      },
+      visual: { art: 'naath', tint: 'green' },
+    },
+    // Show: "The Children" (episode 40), Maester Aemon says the dead
+    // brothers came to the Watch from White Harbor and Barrowton, among
+    // other places; the show first named it in "The Ghost of Harrenhal"
+    // (episode 15). Books: Jon VII (site chapter 199), A Wiki of Ice and
+    // Fire's chapter page listing it among the places mentioned (the line
+    // not read).
+    {
+      id: 'barrowton',
+      kind: 'place',
+      revealedAtEpisode: 40,
+      revealedAtChapter: 199,
+      name: { it: 'Città delle Tombe', en: 'Barrowton' },
+      summary: { it: 'Una città del Nord.', en: 'A town in the North.' },
+      visual: { art: 'barrowton', tint: 'sand' },
+    },
+    // Books: Arya XIII (site chapter 218), Sandor says they will make for
+    // the Saltpans to find a ship, and Arya rides on there alone. The show's
+    // Arya reaches an unnamed harbour in "The Children" (episode 40): the
+    // Game of Thrones Wiki gives the town's name as a book conjecture, so
+    // the episode only orders it.
+    {
+      id: 'saltpans',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 40,
+      revealedAtChapter: 218,
+      name: { it: 'Saltpans', en: 'the Saltpans' },
+      summary: {
+        it: 'Un borgo sulla costa delle Terre dei Fiumi, con un piccolo castello sopra il porto.',
+        en: 'A town on the coast of the Riverlands, with a small castle above its harbour.',
+      },
+      visual: { art: 'saltpans', tint: 'teal' },
+    },
   ],
 }
 
 /**
  * The log entry of every season-4 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_3_PLACES` has season 3's. Empty until the
- * stage's places are filed.
+ * (`../placeWords`), as `SEASON_3_PLACES` has season 3's (#1743). A cast
+ * group filed later adds its own characters to `filedHere`.
  */
 export const SEASON_4_PLACES: Record<
   string,
   PlaceDossier<ThronesVocabulary>
-> = {}
+> = {
+  sunspear: {
+    form: 'castle',
+    region: 'dorne',
+    landmark: {
+      it: 'Un castello sul mare, con una lancia d’acciaio in cima alla torre più alta',
+      en: 'A castle on the sea, a steel spear on top of its tallest tower',
+    },
+    log: {
+      it: 'È la sede dei principi di Dorne, dove vive il principe Doran Martell.',
+      en: 'It is the seat of the princes of Dorne, where Prince Doran Martell lives.',
+    },
+    filedHere: [],
+  },
+  naath: {
+    form: 'island',
+    region: 'the-seas',
+    landmark: {
+      it: 'Una piccola isola con le palme in un mare caldo',
+      en: 'A small island with palms in a warm sea',
+    },
+    log: {
+      it: 'È un’isola lontana, nei mari a sud di Essos.',
+      en: 'It is a far island, in the seas south of Essos.',
+    },
+    filedHere: [],
+  },
+  barrowton: {
+    form: 'town',
+    region: 'the-north',
+    landmark: {
+      it: 'Una sala di legno in cima a un grande tumulo erboso',
+      en: 'A timber hall on top of a great grassy barrow',
+    },
+    log: { it: 'È una città del Nord.', en: 'It is a town in the North.' },
+    filedHere: [],
+  },
+  saltpans: {
+    form: 'town',
+    region: 'the-riverlands',
+    landmark: {
+      it: 'Un piccolo castello sopra un porto, con una nave alla banchina',
+      en: 'A small castle above a harbour, with a ship at the quay',
+    },
+    log: {
+      it: 'Arya Stark ci arriva da sola e trova le botteghe del porto in parte saccheggiate dalla guerra. Cerca una nave per il Nord e trova invece passaggio per Braavos, mostrando al capitano una moneta di ferro.',
+      en: 'Arya Stark rides in alone and finds the harbour’s shops partly plundered by the war. She looks for a ship to the North and finds passage to Braavos instead, by showing the captain an iron coin.',
+    },
+    filedHere: [],
+  },
+}

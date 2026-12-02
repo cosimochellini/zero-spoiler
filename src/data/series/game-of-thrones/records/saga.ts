@@ -48,6 +48,7 @@ export interface ThronesVocabulary extends Vocabulary {
   group: never
   region:
     | 'beyond-the-wall'
+    | 'dorne'
     | 'essos'
     | 'the-crownlands'
     | 'the-iron-islands'
