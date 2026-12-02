@@ -24,6 +24,7 @@ export const GAME_OF_THRONES_PLACE_WORDS: PlaceWords<ThronesVocabulary> = {
     'the-reach': { en: 'The Reach', it: 'Altopiano' },
     'the-seas': { en: 'The Seas', it: 'Mari' },
     'the-stormlands': { en: 'The Stormlands', it: 'Terre della Tempesta' },
+    'dorne': { en: 'Dorne', it: 'Dorne' },
   },
   forms: {
     'bay': { en: 'Bay', it: 'Baia' },

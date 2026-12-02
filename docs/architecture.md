@@ -486,6 +486,14 @@ books, Lord Commander at site chapter 223 and episode 42), Alliser Thorne
 Gilly, and Bran's party at Craster's Keep and in the cave. Styr stays the books'
 alone: no line read says his name on screen.
 
+The stage's places (#1743) add the Saltpans, where the books' Arya finds her
+ship, and three places both media name and neither visits, each with its own
+drawing: Naath, Barrowton and Sunspear, the last in the new region Dorne.
+Meereen (reached and taken), Mole's Town (raided), Castle Black and the Wall
+(attacked) take dated `visits` entries beside their earlier drawing stages;
+Braavos and Craster's Keep (raided and burned, with a drawing stage) take
+show-only ones, and the Fingers a books-only one.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -724,15 +732,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 376                                                                                     |
+| Records                | 380                                                                                     |
 | Characters             | 269                                                                                     |
-| Places                 | 107                                                                                     |
+| Places                 | 111                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 380, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 384, one per record and 4 for the seasons' headings, plus 258 redrawings of 188 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1324                                                                                    |
+| Dated timelines        | 1325                                                                                    |
 | Affiliation steps      | 319                                                                                     |
 | Status steps           | 502                                                                                     |
-| Later visits to places | 16                                                                                      |
+| Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->
