@@ -22,11 +22,14 @@ export function thronesRegionsFor(words: Iterable<string>): Set<string> {
   return new Set([...words].filter((word) => isRegion(word)))
 }
 
-/** The outlines of these opened regions, the sea first, and no other. */
+/**
+ * The outlines of these opened lands, and no other. The sea is never sent:
+ * it has no shape, so its places stand on the fog (owner, 2026-12-02).
+ */
 export function thronesRegionShapesFor(opened: Set<string>): MapRegionView[] {
   const shapes: MapRegionView[] = []
   for (const [id, region] of Object.entries(REGIONS)) {
-    if (opened.has(id)) {
+    if (opened.has(id) && region.label !== undefined) {
       shapes.push({ id, ...region })
     }
   }

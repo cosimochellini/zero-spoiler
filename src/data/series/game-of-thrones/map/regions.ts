@@ -18,6 +18,10 @@ import type { MapPoint, MapRegion, RegionLabelView } from '~/lib/view/map'
  * backwards by the other, so two open regions meet with no gap and no
  * overlap. Westeros sits on the left, with Dorne its own region below the
  * Reach and the Stormlands; Essos on the right.
+ *
+ * The sea has no shape (owner, 2026-12-02): drawn, the water's outline
+ * would be every coast at once, so reaching one sea place would show the
+ * shapes of lands nobody has reached. Only reached lands are drawn.
  */
 
 type Run = MapPoint[]
@@ -379,10 +383,13 @@ const ESSOS_NORTH = run(
   '1577 209, 1583 207, 1589 206, 1594 204, 1600 203',
 )
 
-/** A region as the page draws it, less its id, and where its name goes. */
-export interface RegionDrawing extends MapRegion {
-  label: RegionLabelView
-}
+/**
+ * A region as the page draws it, less its id, and where its name goes: a
+ * land with its shapes and label, or the sea with neither.
+ */
+export type RegionDrawing =
+  | (MapRegion & { label: RegionLabelView })
+  | { kind: 'sea'; label?: never; shapes: [] }
 
 /** A region of land, in pieces. */
 function land(at: MapPoint, ...pieces: Run[]): RegionDrawing {
@@ -395,41 +402,15 @@ function land(at: MapPoint, ...pieces: Run[]): RegionDrawing {
 
 /**
  * Every region a Game of Thrones place dossier names (`region`), by its
- * word: the vocabulary's whole list, so a word with no shape fails to
- * typecheck. The sea first, so the land is drawn over its edges.
+ * word: the vocabulary's whole list, so a new word fails to typecheck until
+ * it is drawn here. Every land has its shape and a label inside it; the sea
+ * has neither.
  */
 export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
-  // Every sea in the box, coast to coast and out to its edges: the Sunset
-  // Sea, the Shivering Sea, the Narrow Sea with the Stepstones, the Sea of
-  // Dorne and the Summer Sea. It follows the coasts all round, so no seam
-  // of it runs through open water.
-  'the-seas': {
-    kind: 'sea',
-    shapes: [
-      {
-        points: ring(
-          run('357 0, 1600 0, 1600 203'),
-          back(ESSOS_NORTH),
-          ESSOS_WEST,
-          ESSOS_SOUTH,
-          run('1600 800, 0 800, 0 0'),
-          BEYOND_WEST,
-          NORTH_WEST,
-          RIVER_COAST,
-          WEST_COAST,
-          REACH_COAST,
-          DORNE_SOUTH,
-          back(DORNE_NORTH),
-          back(STORM_COAST),
-          back(CROWN_COAST),
-          back(VALE_COAST),
-          back(NORTH_EAST),
-          BEYOND_EAST,
-        ),
-      },
-    ],
-    label: { at: { x: 451, y: 460 } },
-  },
+  // The sea is never drawn (owner, 2026-12-02): an outline of the water
+  // would trace every coast and show unreached lands. Its places get a
+  // point and a name, and the water stays fog.
+  'the-seas': { kind: 'sea', shapes: [] },
   'beyond-the-wall': land(
     { x: 204, y: 51 },
     ring(BEYOND_WEST, WALL, BEYOND_EAST),
@@ -470,7 +451,7 @@ export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
   ),
   // Five islands in Ironman's Bay.
   'the-iron-islands': land(
-    { x: 63, y: 388 },
+    { x: 83, y: 419 },
     // Orkmont
     run(
       '71 409, 77 406, 83 404, 89 402, 93 405, 96 409, 100 412, 99 418',
