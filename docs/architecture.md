@@ -487,12 +487,12 @@ Gilly, and Bran's party at Craster's Keep and in the cave. Styr stays the books'
 alone: no line read says his name on screen.
 
 The stage's places (#1743) add the Saltpans, where the books' Arya finds her
-ship, and three places both media name and neither visits: Sunspear, in the new
-region Dorne, Naath and Barrowton, each with its own drawing. Meereen (reached
-and taken), Mole's Town (raided), Castle Black and the Wall (attacked) take
-dated `visits` entries beside their earlier drawing stages; Braavos and
-Craster's Keep (raided and burned, with a drawing stage) take show-only ones,
-and the Fingers a books-only one.
+ship, and three places both media name and neither visits, each with its own
+drawing: Naath, Barrowton and Sunspear, the last in the new region Dorne.
+Meereen (reached and taken), Mole's Town (raided), Castle Black and the Wall
+(attacked) take dated `visits` entries beside their earlier drawing stages;
+Braavos and Craster's Keep (raided and burned, with a drawing stage) take
+show-only ones, and the Fingers a books-only one.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
