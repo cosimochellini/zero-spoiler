@@ -1481,6 +1481,7 @@ export const season3: ThronesSaga = {
     // battle, where he rode a mammoth to the gate.
     'mag-the-mighty': {
       relationships: season3Relationships['mag-the-mighty'],
+      chronicle: season3Chronicles['mag-the-mighty'],
       role: {
         it: 'Gigante dell’esercito di Mance Rayder',
         en: 'Giant in Mance Rayder’s host',

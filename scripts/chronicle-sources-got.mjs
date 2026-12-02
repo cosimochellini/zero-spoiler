@@ -54,7 +54,6 @@ const EPISODE_29 = `${SHOW}The_Rains_of_Castamere_(episode)`
 const EPISODE_30 = `${SHOW}Mhysa`
 // Season 4 (#1740). Episode 34 carries "(episode)": its bare title is a
 // sword.
-/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-4 chronicles of #1746 */
 const EPISODE_31 = `${SHOW}Two_Swords`
 const EPISODE_32 = `${SHOW}The_Lion_and_the_Rose`
 const EPISODE_33 = `${SHOW}Breaker_of_Chains`
@@ -65,7 +64,6 @@ const EPISODE_37 = `${SHOW}Mockingbird`
 const EPISODE_38 = `${SHOW}The_Mountain_and_the_Viper`
 const EPISODE_39 = `${SHOW}The_Watchers_on_the_Wall`
 const EPISODE_40 = `${SHOW}The_Children`
-/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the season-4 episodes */
 const DANY_I = `${BOOKS}Daenerys_I_-_A_Game_of_Thrones`
 const DANY_II = `${BOOKS}Daenerys_II_-_A_Game_of_Thrones`
 const DANY_III = `${BOOKS}Daenerys_III_-_A_Game_of_Thrones`
@@ -301,6 +299,26 @@ const ELLARIA_AWOIAF = `${AWOIAF}Ellaria_Sand`
 // Storm of Swords, by site chapter.
 const ARYA_209 = `${ASOS_AWOIAF}65`
 const ARYA_218 = `${ASOS_AWOIAF}74`
+// The Wall and beyond of the fourth stage (#1776): Jon VII to XII, Bran IV,
+// Davos VI and Samwell IV and V of A Storm of Swords, by site chapter; A
+// Wiki of Ice and Fire’s Tormund, Styr, Dalla, Cotter Pyke and Mag Mar Tun
+// Doh Weg pages, cached; and the Ice and Fire Wiki’s Rast page.
+const WALL_199 = `${ASOS_AWOIAF}55`
+const WALL_200 = `${ASOS_AWOIAF}56`
+const WALL_207 = `${ASOS_AWOIAF}63`
+const WALL_208 = `${ASOS_AWOIAF}64`
+const WALL_213 = `${ASOS_AWOIAF}69`
+const WALL_217 = `${ASOS_AWOIAF}73`
+const WALL_219 = `${ASOS_AWOIAF}75`
+const WALL_220 = `${ASOS_AWOIAF}76`
+const WALL_222 = `${ASOS_AWOIAF}78`
+const WALL_223 = `${ASOS_AWOIAF}79`
+const TORMUND_AWOIAF = `${AWOIAF}Tormund`
+const STYR_AWOIAF = `${AWOIAF}Styr`
+const DALLA_AWOIAF = `${AWOIAF}Dalla`
+const COTTER_AWOIAF = `${AWOIAF}Cotter_Pyke`
+const MAG_AWOIAF = `${AWOIAF}Mag_Mar_Tun_Doh_Weg`
+const RAST_BOOKS = `${BOOKS}Rast`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -1094,6 +1112,38 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_192,
       note: 'Jon VI (site 192), cached synopsis: Mole’s Town warned, the wildlings feinting all along the Wall and the brothers dispersed, Aemon on Mormont betrayed and killed and only twelve back from Craster’s Keep (Grenn and Dolorous Edd among them), the wound cleaned and wrapped, Grenn’s news of Winterfell, Bran and Rickon dead by Theon’s hand, the grey direwolf at Queenscrown and Bran perhaps living on in his wolf. Episode 30 adapts the chapter.',
     },
+    '31:213': {
+      source: EPISODE_31,
+      note: 'Show: the Wall synopsis (GOT401): Jon recovered, his envy of Robb told to Sam, the panel of five with Aemon, Alliser as acting Lord Commander, Othell and Janos, Qhorin’s death at Qhorin’s wish, living and lying with the wildlings, Janos calling for his execution, Alliser’s disbelief, the hundred thousand wildlings, Aemon believing him. No transcript is used. Jon IX (site 213), which the episode adapts for the hearing, orders it.',
+    },
+    '35:276': {
+      source: EPISODE_35,
+      note: 'Show: the Beyond the Wall synopsis (GOT405): the scout who finds Bran’s hut and lies that only hounds are kept there, the attack at nightfall, Bran seeing Jon and leaving, Jon’s duel with Karl, Sissy stabbing Karl, Longclaw through the back of Karl’s skull, Ghost back with Jon, the wives refusing and the keep burned. Episode 34’s synopsis (GOT404) has Grenn and Edd among the volunteers. The scout (Locke) stays unnamed: the record of that name is the books’ Mallador Locke. Ordered at Bran I of A Dance with Dragons (site 276), the chapter the episode adapts for the mutineers’ end and Karl’s gate chapter (#852).',
+    },
+    '39:208': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): the army from the north and Tormund’s band from the south, Alliser leaving Janos in command, Grenn’s lie and Jon in command, Grenn sent to the inner gate, Jon killing the Thenn leader with a blacksmith’s hammer, Ygritte hesitating and shot by Olly, her death in his arms, Tormund subdued with a crossbow, Grenn among the dead at the gate, Longclaw left with Sam, the plan to kill Mance. The Thenn leader and Olly stay unnamed: the record named Styr is the books’, and Olly has none. The giant is unnamed until episode 40. Jon VIII (site 208), which the episode adapts for the gate, orders it.',
+    },
+    '40:220': {
+      source: EPISODE_40,
+      note: 'Show: the Wall synopsis (GOT410): the camp, the toasts to Ygritte, Mag and Grenn, Mance’s terms, the cooking knife and Mance seeing why Jon came, Stannis’s charge and the surrender, Jon as Eddard’s son, the advice to take Mance prisoner and listen, the pyre and Melisandre’s stare, Tormund’s request and Ygritte burned beyond the Wall. No transcript is used. Jon XI (site 220), which the episode adapts for Stannis’s question about Eddard, orders it.',
+    },
+    '39:199': {
+      source: WALL_199,
+      note: 'Books only: Jon VII (site 199), cached synopsis: Noye and Jon fortifying Castle Black, Styr’s attack from the south, the defenders dying, Jon on a roof unable to shoot Ygritte, the kegs on the lower stair, the stair and the ice crushing the Magnar and his men, Ygritte shot by someone else with a crossbow and dying in his arms. Episode 39, which adapts the attack, orders it; Ygritte’s death is 39 / 199 in both media.',
+    },
+    '39:213': {
+      source: WALL_213,
+      note: 'Books only: Jon IX (site 213), cached synopsis: the siege turtle destroyed, Jon pulled from bed by men from Eastwatch, Alliser and his new friend Janos, the charges of turncloak and oathbreaker, the captive Rattleshirt (the Lord of Bones) used to support them, Aemon unable to persuade Janos, the ice cell, Janos relishing punishing a son of Ned Stark. His imprisoned step is at 39 / 213, which orders it.',
+    },
+    '40:217': {
+      source: WALL_217,
+      note: 'Books only: Jon X (site 217), cached synopsis: Jon out of the ice cell, sent by Janos to meet Mance and kill him, Tormund treating him almost as a friend, the Horn of Winter and Mance’s reasons not to blow it, the Others, the offer of the Horn for passage south, the attack from the east and the north, the knights shouting Stannis, Mance captured, Dalla giving birth with Val. His alive step is at 40 / 217; episode 40, which adapts the parley, orders it.',
+    },
+    '42:223': {
+      source: WALL_223,
+      note: 'Books only: Jon XII (site 223), cached synopsis: Stannis’s offer to make him Jon Stark, Lord of Winterfell (Jon XI, site 220), Alliser and Bowen with Tywin’s letter backing Janos, Jon going beyond the Wall, Ghost’s return and his weirwood eyes, the old gods, his name put forward, Othell withdrawing for Jon, Mormont’s raven on his shoulder, the 998th Lord Commander. His Lord Commander role is 42 / 223; the show tells the choosing only in episode 42, which orders it (#852).',
+    },
   },
   'jeor-mormont': {
     '3:20': {
@@ -1214,6 +1264,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_192,
       note: 'Jon VI (site 192), cached synopsis: Aemon tells Jon that Mormont was betrayed and killed and that only twelve made it back from Craster’s Keep, among them Grenn and Dolorous Edd, and cleans and wraps his wound. The arrow in his calf is Jon V (185). Episode 30 adapts the chapter.',
     },
+    '40:220': {
+      source: EPISODE_40,
+      note: 'Show: the Wall synopsis (GOT410): the eulogy at the pyre, the people of the south who will never know who the dead were, the duty to keep their memory, Sam helping Aemon set the pyre alight with Stannis and Davos watching, Aemon patching Tormund’s arrow wounds as sworn to heal all wounded men. Episode 39’s synopsis (GOT409) has the library, the guess about Gilly and the girl he once loved. Ordered at Jon XI (site 220), which the episode adapts.',
+    },
   },
   'samwell-tarly': {
     '4:27': {
@@ -1320,6 +1374,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_30,
       note: 'Show: the At the Wall synopsis: Sam climbing out of the Nightfort’s well, Meera overpowering him, Bran known by his direwolf and Hodor, the party led north and given the dragonglass, Aemon’s anger, the oath, Craster’s wife, every raven sent, and Jon brought in wounded to Sam and Pypar (GOT310). Jon VI (site 192) orders it.',
     },
+    '33:199': {
+      source: EPISODE_33,
+      note: 'Show: the Wall synopsis (GOT403): Sam fearing for Gilly, the town that services the brothers’ vices, the inn and the order that she is not to be touched, the promise to visit, Grenn and Edd back from Craster’s Keep, Jon insisting on dealing with the mutineers before Mance reaches them. Jon VII (site 199), which the episode adapts, orders it.',
+    },
+    '39:208': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): the watch with Jon and the questions about Ygritte, Aemon guessing Sam loves Gilly, Gilly at the gate after Mole’s Town, Sam roaring at Pyp to let her in, the storeroom and the kiss, Pyp shot through the neck and dying with Sam, the Thenn warg killed with a crossbow bolt, Ghost released at Jon’s order, Longclaw left with Sam. Jon VIII (site 208), which the episode adapts, orders it.',
+    },
+    '30:200': {
+      source: WALL_200,
+      note: 'Books only: Bran IV (site 200), cached synopsis: Sam and Gilly out of the well with her son, Coldhands dressed in black with a wight’s cold, the Black Gate he could not pass, Jojen saying Bran is the one he seeks, Sam’s promise on his honour and his friendship with Jon, the weirwood face, Sam reciting his oath, the gate opening. A Wiki of Ice and Fire’s Coldhands page (cached): he charged Sam and Gilly with bringing Bran to the gate. Episode 30, which adapts Bran IV, orders it.',
+    },
+    '40:222': {
+      source: WALL_222,
+      note: 'Books only: Samwell IV (site 219), cached synopsis: Gilly nursing her son and Mance’s, Dalla dead in childbirth, Sam keeping his oath to Coldhands and to Bran and Jojen, the votes drifting to Janos. Samwell V (site 222), cached synopsis: Aemon hinting at the choosing, Sam meeting Cotter Pyke and the rival of the Shadow Tower, playing one off the other until each backs Jon. Ser Denys Mallister stays unnamed: his record is pending. Episode 40 orders it.',
+    },
   },
   'alliser-thorne': {
     '3:20': {
@@ -1341,6 +1411,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '9:61': {
       source: EPISODE_9,
       note: 'Both media: Mormont sends Alliser to King’s Landing with the hand of the wight to ask the king for aid (episode 9 synopsis; Jon VIII, site 61, on A Wiki of Ice and Fire).',
+    },
+    '39:208': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): the conflagration to the north, Alliser admitting they should have heeded Jon and blocked the gates, Janos left in command when Tormund’s band appears at the southern entrance, the speech and the charge, the duel with Tormund on the catwalks, the grievous wound, dragged to safety shouting orders. Jon VIII (site 208), which the episode adapts, orders it.',
     },
   },
   'yoren': {
@@ -1472,6 +1546,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_192,
       note: 'Books only: Jon VI (site 192), cached synopsis: only twelve back from Craster’s Keep, Grenn among them, Mormont betrayed and killed, and Grenn telling Jon that Winterfell has been burned and Bran and Rickon killed by Theon Greyjoy, and Jon answering with the grey direwolf at Queenscrown. Episode 30 orders it.',
     },
+    '39:199': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): Grenn’s false claim to Janos, the giant through the outer gate, the men led by Grenn sent to hold the inner gate at any cost, Donnel Hill cowering, the oath recited, the giant slamming into the gate, Grenn among the dead found the next morning. Episode 33 (GOT403) has his return with Edd. The giant is unnamed until episode 40. His death step is 39 / 199, which orders it.',
+    },
   },
   'pypar': {
     '3:20': {
@@ -1498,6 +1576,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_30,
       note: 'Show: the At the Wall synopsis: Jon, badly injured and in and out of consciousness, carried by his horse to Castle Black after Ygritte’s three arrows, brought in by the guards to Sam and Pypar, who are overjoyed and insist his injuries be taken care of (GOT310). Jon VI (site 192) orders it.',
     },
+    '39:199': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): Pyp not allowed to open the gate under any circumstances, Sam roaring at him, Pyp never having seen a real battle, the missed crossbow shots, the wildling he kills, Ygritte’s arrow through his neck, Sam comforting him until he dies. His death step is 39 / 199, which orders it.',
+    },
   },
   'rast': {
     '3:27': {
@@ -1523,6 +1605,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '24:177': {
       source: EPISODE_24,
       note: 'Show: the Beyond the Wall synopsis: Rast warning Grenn and Edd, the accusations over the larder, calling Craster a bastard, the axe, Mormont restraining him, Craster killed, the knife in Mormont’s back, the near choke, the stabs to the throat, and the shout after Sam (GOT304). His mutineer step is at 24. Samwell II (site 177) orders it.',
+    },
+    '35:276': {
+      source: EPISODE_35,
+      note: 'Show: the Beyond the Wall synopses of GOT404 (Karl’s order to feed the beast, the infant left on open ground, Ghost caged and taunted with water) and GOT405 (Rast warning Karl, his flight through the forest, the open cage, Ghost killing him). His death is 35 / 199 in both media, told differently; Bran I of A Dance with Dragons (site 276), Karl’s gate chapter, orders the show story (#852).',
+    },
+    '35:199': {
+      source: RAST_BOOKS,
+      note: 'Books only: the Ice and Fire Wiki’s Rast page, A Storm of Swords: left behind at Castle Black when Bowen Marsh follows the reports of wildlings to the west, killed by a Thenn’s spear. Jon VII (site 199), cached synopsis: the fortification by Noye and Jon and the attack from the south. Bowen stays unnamed: his episode gate is 41, after the story’s episode. His death step is 35 / 199, which orders it.',
     },
   },
   'dareon': {
@@ -1637,6 +1727,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '3:20': {
       source: `${BOOKS}Donal_Noye`,
       note: 'Book only, site chapter 20: the one-armed armorer who breaks up the armory fight and tells Jon he had castle training the others never had and is making enemies. The warhammer is the chapter line the page quotes; sending the others away is in Jon III on the same wiki.',
+    },
+    '39:208': {
+      source: WALL_208,
+      note: 'Books only: Jon VII (site 199), cached synopsis: the fortification, the kegs on the lower staircase, Styr and his men crushed. Jon VIII (site 208), cached synopsis: Jon left in command as Noye goes to defend the gate, Noye found dead in the tunnel beside Mag. The giant stays unnamed: Mag’s episode gate is 40, after the story’s episode. His death step is 39 / 208, which orders it.',
     },
   },
   'chett': {
@@ -3232,6 +3326,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '12:chapter': {
       source: KL_82,
       note: 'Tyrion I (site 77) has Janos at the council; Tyrion II (site 82): the dinner, the Dornish wine, Allar Deem and the whore and her daughter, the silence about who gave the order, the bloody spear, “you have no honor”, Morros to inherit but not Harrenhal, the Summer’s Dream to the Wall, and Jacelyn at the door.',
+    },
+    '39:208': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): Janos ordered to assume command of the Wall, breaking down at the sight of the army with no true leadership experience, Grenn’s false claim, Jon in command, the storeroom with Gilly and her baby, Sam discovering him hiding. Jon VIII (site 208), which the episode adapts, orders it.',
+    },
+    '39:213': {
+      source: WALL_213,
+      note: 'Books only: Jon IX (site 213), cached synopsis: Jon brought by men from Eastwatch before Alliser and his new friend Janos, the charges of turncloak and oathbreaker, the captive Rattleshirt, Aemon unable to persuade Slynt, the former commander of the City Watch relishing punishing one of Ned Stark’s sons, the ice cell. Jon’s imprisoned step at 39 / 213 orders it.',
     },
   },
   'gendry': {
@@ -5198,7 +5300,7 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_29,
       note: 'In the Gift: the empty farmland, the abandoned mill, the old man captured, Hodor knocked out through Bran’s warging, Summer and Shaggydog killing two wildlings around Jon, Jon’s escape, and Rickon sent with Osha and Shaggydog to Last Hearth. The Bran Stark page (GOT309) has Bran tell Rickon that Jon got away.',
     },
-    '30:200': {
+    '30:episode': {
       source: EPISODE_30,
       note: 'At the Wall: the Nightfort, the Rat Cook, Sam climbing out of the well and overpowered by Meera, Sam recognising Summer and Hodor, Bran asking to go north, the dragonglass, and the passage beyond the Wall (Bran Stark page, GOT310). The chapter is Bran IV (200), which the episode adapts and Bran’s role step shares.',
     },
@@ -5213,6 +5315,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:chapter': {
       source: BRAN_184,
       note: 'Bran III (site 184): the empty village and the island tower where Alysanne stayed, the hidden walkway, the storm, the sealed gates of the Wall, Bran reaching into Hodor as into Summer. The chapter ends with Bran entering Summer to see the men in the village, whose outcome is told past the stage, so the story stops before it. Episode 29 adapts the chapter.',
+    },
+    '32:276': {
+      source: EPISODE_32,
+      note: 'Show: the Beyond the Wall synopsis (GOT402): the deer hunted in Summer, the hours away, Jojen and Meera on the danger of being trapped, the weirwood, the vision of crows, wights, his fall, his father before his execution and a weirwood on a barren mountain, the voice telling him to look beneath the tree to the north, and his knowing where to go. The raven of the vision stays unnamed (gate 40). No transcript is used. Ordered at Bran I of A Dance with Dragons (site 276), which the episode page lists for the journey north (#852).',
+    },
+    '34:276': {
+      source: EPISODE_34,
+      note: 'Show: the Beyond the Wall synopsis (GOT404): the child’s cries, Summer in a trap, Bran insisting on freeing Ghost and Summer, the capture, Karl threatening to kill Meera and Jojen, Jojen’s seizure, Bran revealing his identity. His captured step is 34 / 276; Bran I of A Dance with Dragons (site 276), the chapter the episode lists, orders it (#852).',
+    },
+    '35:276': {
+      source: EPISODE_35,
+      note: 'Show: the Beyond the Wall synopsis (GOT405): Karl attempting to rape Meera, Jojen claiming to have seen Karl dead before the night is out, the attack, the man who slips into the hut and tries to abduct Bran, Bran warging into Hodor to kill him, Jon seen in the fighting, Jojen’s reminder, the departure. The man (Locke) stays unnamed: the record of that name is the books’ Mallador Locke. His alive step is 35 / 276; Bran I of A Dance with Dragons (site 276) orders it (#852).',
+    },
+    '40:285': {
+      source: EPISODE_40,
+      note: 'Show: the Beyond the Wall synopsis (GOT410): the heart tree of the visions, Jojen collapsing, the wights out of the snow, Bran in Hodor and Summer fighting, Jojen stabbed, the girl’s fireballs, Meera slitting her brother’s throat, the body burned, the old man in the roots who has watched him and the promise that he will fly. The old man stays unnamed here: his record’s chapter gate is 306. His cave role step is 40 / 285; Bran II of A Dance with Dragons (site 285), which the episode adapts, orders it (#852).',
+    },
+    '30:chapter': {
+      source: WALL_200,
+      note: 'Books only: Bran IV (site 200), cached synopsis: the horror tales of the Nightfort, the Reeds unafraid, the footsteps from the well, Hodor armed through Bran, Sam and Gilly with her son, Coldhands and the Black Gate, Sam’s promise to keep Bran’s whereabouts secret, the weirwood gate opening and Sam left behind. Episode 30, which adapts Bran IV, orders it.',
     },
   },
   'rickon-stark': {
@@ -5480,6 +5602,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: BRAN_184,
       note: 'Bran III (site 184): the empty village on the lake, the walkway beneath the surface, the tower, the storm, Hodor screaming at the thunder and Bran reaching out to him as to Summer. Episode 29 adapts the chapter.',
     },
+    '35:276': {
+      source: EPISODE_35,
+      note: 'Show: the Beyond the Wall synopses of GOT404 (the capture and the deserters tormenting Hodor) and GOT405 (the attack, the man trying to abduct Bran, Bran warging into Hodor to kill him, the departure north). The man (Locke) stays unnamed. His alive step is 35 / 276; Bran I of A Dance with Dragons (site 276) orders it (#852).',
+    },
   },
   'osha': {
     '6:38': {
@@ -5699,6 +5825,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '25:170': {
       source: WALL_170,
       note: 'Books only: Jon III (site 170), cached synopsis: in the cave near Greyguard, Jon tells Ghost he cannot come with him and that they will meet again at Castle Black. That Ghost has followed Jon among the wildlings rests on the cached character lists of Jon I and Jon II (Chapters 7 and 15), which have him appearing; no synopsis places him. Episode 25 adapts the chapter.',
+    },
+    '35:223': {
+      source: EPISODE_35,
+      note: 'Show: the Beyond the Wall synopses of GOT404 (Ghost caged, Rast withholding food and water) and GOT405 (the open cage, Rast the sole surviving mutineer, Ghost killing him and finding his way back to an overjoyed Jon). Jon XII (site 223), which the episode page lists for the reunion, orders it.',
     },
   },
   'benjen-stark': {
@@ -6680,6 +6810,26 @@ export const GAME_OF_THRONES_SOURCES = {
       source: DRAG_180,
       note: 'Books only: Davos IV (site 180), cached synopsis: Axell bringing Davos before the king, Alester to die for treason, Axell made to explain the Claw Isle plan, the folly, the angry Axell dismissed, Davos raised to lord, admiral of the narrow sea and Hand, Melisandre on the great battle, the cold and the endless night, the vision of men in black on a snowy hill, Edric to be burned for a king’s blood, the refusal and the three leeches named for Joffrey, Balon and Robb. Episode 28, Axell’s, Alester’s and Edric’s show gate, orders it.',
     },
+    '33:episode': {
+      source: EPISODE_33,
+      note: 'Show: the Dragonstone synopsis (GOT403): the news of Joffrey’s death, the warning that time dwindles without an army, Davos’s reading lessons with Shireen, the Iron Bank as a possible ally across the Narrow Sea. Davos VI (site 207), which the episode adapts for the news, orders it.',
+    },
+    '36:281': {
+      source: EPISODE_36,
+      note: 'Show: the Braavos synopsis (GOT406): the visit to the Iron Bank, Tycho Nestoris’s refusal, Davos’s argument about the gold lent to Tywin, the loan, Salladhor Saan recruited again. Tycho stays unnamed: he has no record. Ordered at Davos I of A Dance with Dragons (site 281), the chapter the episode page lists for Salladhor (#852).',
+    },
+    '40:episode': {
+      source: EPISODE_40,
+      note: 'Show: the Wall synopsis (GOT410): the cavalry under Stannis and Davos, the wildlings resting and caught unawares, Mance’s surrender and refusal to kneel, Jon as the bastard son of Eddard Stark, Eddard an honourable man, what Ned would have done with Mance, the answer, the dead to be burned. Jon XI (site 220), which the episode adapts for the question, orders it.',
+    },
+    '33:chapter': {
+      source: WALL_207,
+      note: 'Books only: Davos V (site 198), cached synopsis: Salladhor’s news of the Red Wedding, Melisandre and the stone dragon, Davos questioning her need for Edric Storm’s life, Stannis not yet satisfied, the letter from the Wall. Davos VI (site 207), cached synopsis: Edric smuggled to Salladhor’s ship, Joffrey’s death told, Melisandre asking for the boy, Edric gone, Stannis drawing his sword, Davos reading the letter. Episode 33, which adapts both chapters, orders it.',
+    },
+    '40:chapter': {
+      source: WALL_220,
+      note: 'Books only: Jon X (site 217), cached synopsis: the knights from the east and north, Mance captured. Jon XI (site 220), cached synopsis: Melisandre fetching Jon, Stannis knowing Janos and Ned, the offer to legitimize Jon as Lord of Winterfell, the wildlings in the Gift, the marriage to Val, the Lord of Light and the godswood, Jon asking for time. Episode 40, which adapts both chapters, orders it.',
+    },
   },
   'melisandre': {
     '11:episode': {
@@ -6745,6 +6895,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '28:chapter': {
       source: DRAG_180,
       note: 'Books only: Davos IV (site 180), cached synopsis: after Davos is named Hand, Stannis speaks of battle and Melisandre, who has entered the room, answers, the great battle, the cold and the night that never ends, Westeros to unite under Stannis against the one whose name must not be spoken, the three leeches fat with Edric’s blood, this way both will and will not work, the better way a king’s blood in the flames to wake the stone dragon, one life for thousands, the refusal, and Joffrey, Balon and Robb named as the leeches burn. Episode 28, Edric’s show gate, orders it.',
+    },
+    '32:207': {
+      source: EPISODE_32,
+      note: 'Show: the Dragonstone synopsis (GOT402): the burning of three people on the beach, Selyse’s brother among them for his lack of faith, Davos’s disgust, Selyse’s suggestion at dinner, the talk with Shireen, the two gods and the one hell. The brother stays unnamed: Axell Florent is the books’ record. Ordered at Davos VI (site 207), as her episode-30 story is.',
+    },
+    '40:220': {
+      source: WALL_220,
+      note: 'Books only: Davos VI (site 207), cached synopsis: Joffrey’s death told, Tommen to be named king, the request for the boy, the warning that she will pay with her life, the prophecy of 5,000 years, Edric gone and her reaction. Jon XI (site 220), cached synopsis: Melisandre arriving to take Jon from the yard to Stannis, the war she has seen in her flames. Episode 40, which adapts Jon XI, orders it.',
     },
   },
   'davos-seaworth': {
@@ -6819,6 +6977,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '28:chapter': {
       source: DRAG_180,
       note: 'Books only: Davos IV (site 180), cached synopsis: Axell taking the torch and leaving Alester in the dark, the threat in private over the Handship, Alester to die for treason, the Claw Isle plan and the folly, Axell dismissed, Davos made lord, admiral of the narrow sea and Hand, Melisandre on the great battle, Edric to be burned and the leeches instead. His Hand role and alive step are at 28/180; episode 28 orders it.',
+    },
+    '36:281': {
+      source: EPISODE_36,
+      note: 'Show: the Braavos synopsis (GOT406): the Iron Bank, the representative’s refusal, Davos entreating him and the argument about the gold lent to Tywin, the loan, his old pirate friend Salladhor recruited again. Episode 33’s synopsis (GOT403) has the reading lessons with Shireen and the idea of the bank. Tycho Nestoris stays unnamed. Ordered at Davos I of A Dance with Dragons (site 281), the chapter the episode page lists for Salladhor (#852).',
+    },
+    '33:207': {
+      source: WALL_207,
+      note: 'Books only: Davos V (site 198), cached synopsis: Davos asking Melisandre why she needs Edric Storm’s life to raise the stone dragon and how her leeches caused the deaths of Robb, killed by Walder Frey, and Balon, fallen from a bridge, and Pylos showing him the letter from the Wall the king has not seen. Davos VI (site 207), cached synopsis: Pylos calling him the King’s Hand, Edric smuggled to Salladhor’s ship, Joffrey’s death and Edric’s escape told, Stannis drawing his sword, the letter read. Episode 33, which adapts both chapters, orders it.',
     },
   },
   'cressen': {
@@ -7375,6 +7541,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: BRAN_168,
       note: 'Bran II (site 168): Meera’s tale of the year of the false spring, naming no names: the crannogman, the three squires, the she-wolf, the pup’s armour refused, the Knight of the Laughing Tree, the sadder tale after; Bran never heard it. Episode 24 only orders it, as her relationship card does.',
     },
+    '40:344': {
+      source: EPISODE_40,
+      note: 'Show: the Beyond the Wall synopsis (GOT410): Meera begging Jojen to go on, the wights, Hodor too scared to fight, Jojen stabbed, the girl telling Meera to leave him if she wants to live, Meera crying as she slits his throat, Meera upset that her brother died to reach the Three-Eyed Raven, and his answer. Jojen’s show death step at 40 / 344 orders it.',
+    },
   },
   'jojen-reed': {
     '22:95': {
@@ -7420,6 +7590,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '22:chapter': {
       source: BRAN_153,
       note: 'Bran I (site 153): the watchtower, Bran enjoying the wolf instead of practising, Jojen’s warning that he and Summer are different beings and about his body, the call to go on to the Wall, the crow beyond it, Jojen can teach no more, Meera wanting to stay. Episode 22 adapts the chapter.',
+    },
+    '40:344': {
+      source: EPISODE_40,
+      note: 'Show: the Beyond the Wall synopsis (GOT410): Jojen sick and collapsing, the wights grabbing his ankles, the stabbing, the girl telling Meera he is lost, Jojen urging her to save herself, Meera slitting his throat, the body burned, and the Three-Eyed Raven saying Jojen knew he would die helping Bran arrive. His show death step is 40 / 344, which orders it; the books do not tell his death.',
     },
   },
   'ramsay-snow': {
@@ -7519,6 +7693,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_177,
       note: 'Books only: Samwell II (site 177), cached synopsis: forty-four survivors, the hidden food, Craster attacking Clubfoot Karl, Dirk’s blade, Ollo stabbing Mormont, the wives raped, and the loyal men fleeing, Dolorous Edd and Grenn among them. Episode 24 orders it.',
     },
+    '39:208': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): Edd left in command atop the Wall, the scythe on its chain mowing down the climbers, the withdrawal into the Haunted Forest, Mance testing their defences. Episode 38’s synopsis (GOT408) has his wish to be burned by the last man alive. Jon VIII (site 208), which the episode adapts, orders it.',
+    },
   },
   'jarman-buckwell': {
     '11:87': {
@@ -7610,6 +7788,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '30:192': {
       source: EPISODE_30,
       note: 'Show: the At the Wall synopsis: the Nightfort and Bran’s party heading north, Aemon furious at Sam’s vows, softened at Craster’s wife, a refugee to be sheltered, and every raven flown (GOT310). Jon VI (site 192) orders it.',
+    },
+    '38:199': {
+      source: EPISODE_38,
+      note: 'Show: the synopsis (GOT408): the whore arguing with Gilly about the baby waking her, the wildlings with Tormund and Ygritte killing everyone in their path, Ygritte finding Gilly hiding and urging her to keep quiet. Episode 33’s synopsis (GOT403) has Sam taking her to the inn for her safety. Jon VII (site 199), which the episode adapts for the raid, orders it.',
+    },
+    '39:208': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): the cloaked figure passing the wildling camp, Gilly at the gate, Pyp refusing until Sam roars at him, Sam’s promise to go where she goes, the storeroom, the promise not to die and the kiss, Janos hiding in the storeroom with Gilly and her baby, Sam returning as he promised. Jon VIII (site 208), which the episode adapts, orders it.',
+    },
+    '40:219': {
+      source: WALL_219,
+      note: 'Books only: Samwell IV (site 219), cached synopsis: Gilly nursing both her son and Mance’s, Dalla dead in childbirth, the return to Castle Black, Val wanting to bring the baby to Mance and only Aemon allowed to see him, Sam thinking of sending Gilly and her son to Horn Hill with a letter claiming he fathered the boy. A Wiki of Ice and Fire’s Dalla page (cached): the birth during the battle beneath the Wall. Dalla’s death step at 40 / 219 orders it.',
     },
   },
   'qhorin-halfhand': {
@@ -7724,6 +7914,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '30:192': {
       source: EPISODE_30,
       note: 'Show: the At the Wall synopsis: a furious Ygritte with an arrow nocked, Jon still loving her and loyal to the Watch, her feelings reciprocated, three arrows as he flees, and her tears (GOT310). Jon VI (site 192) orders it.',
+    },
+    '38:199': {
+      source: EPISODE_38,
+      note: 'Show: the North synopses of GOT401 (Tormund chiding her over Jon, the Thenns and the roasting arm) and GOT403 (the village massacred and the boy sent to Castle Black), and the synopsis of GOT408 (Mole’s Town, Ygritte finding Gilly and urging her to keep quiet). The Thenn leader stays unnamed. Jon VII (site 199), which the episode adapts for the raid, orders it.',
+    },
+    '39:episode': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): the camp and her wish to kill Jon herself, the arrow for anyone else, the sniping at the gate, Pyp shot through the neck, Jon after killing the Thenn leader, the drawn bow, his smile and her hesitation, Olly’s arrow near the heart, her death in his arms and the cave. The Thenn leader and Olly stay unnamed. Her death is 39 / 199 in both media; Jon VII (site 199) orders it.',
+    },
+    '39:chapter': {
+      source: WALL_199,
+      note: 'Books only: Jon VII (site 199), cached synopsis: Styr’s attack, Jon on the roof unable to loose at Ygritte, Noye’s kegs on the lower stair, the stair and the ice crushing the Magnar’s men, Ygritte shot through the chest with a crossbow by someone else, dying in his arms. Her death is 39 / 199 in both media; episode 39 orders it.',
     },
   },
   'ebben': {
@@ -8238,6 +8440,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_159,
       note: 'Jon II (site 159), cached synopsis: Jon brought before Mance at the Fist, dead horses and frozen blood but no bodies, how many men and who led them, the truth told for fear of a lie, three hundred under Jeor Mormont, Styr and Rattleshirt distrustful, Ygritte’s lie that they are lovers, Jon and Ygritte sent with Styr and Jarl to climb the Wall, and Mance leading the host south. Episode 23 adapts the chapter.',
     },
+    '40:episode': {
+      source: EPISODE_40,
+      note: 'Show: the Wall synopsis (GOT410): Jon in black again, Ygritte’s death and the toast, Mag the Mighty named as king of the giants and the toast with Grenn, the four hundred men sent to climb, the offer to open the gates and the White Walkers, the cooking knife and Jon’s purpose, Stannis and Davos charging, the surrender and the refusal to kneel. No transcript is used. His captured step is 40 / 217; Jon X (site 217), which the episode adapts, orders it.',
+    },
+    '40:chapter': {
+      source: WALL_217,
+      note: 'Books only: Jon X (site 217), cached synopsis: Jon sent by Janos to meet Mance and kill him, the Watch nearly out of provisions, the Horn of Winter and the Wall’s fall, the Others, the offer for passage south, the threat of the Horn of Joramun in three days, the attack from the east and north, the knights shouting Stannis, Mance surrounded and captured, Dalla giving birth with Val. His captured step is 40 / 217; episode 40 orders it.',
+    },
   },
   'tormund': {
     '23:151': {
@@ -8263,6 +8473,22 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:185': {
       source: EPISODE_29,
       note: 'Show: the In the Gift synopsis: the old horse breeder, Orell and Tormund meaning to kill him, Jon warning him, the capture, Orell telling Tormund to have Jon do it, Ygritte’s arrow, Tormund ordering Jon killed and restraining Ygritte, Orell killed and Jon’s escape on a horse (GOT309). Jon V (site 185), which the episode adapts, orders it.',
+    },
+    '33:199': {
+      source: EPISODE_33,
+      note: 'Show: the North synopses of GOT401 (Tormund chiding Ygritte, the Thenns through the ravine, his hatred of them said out of earshot, the raided village, the mockery over Jon and the warg) and GOT403 (the village massacred under Tormund and the Thenns, the boy sent as a messenger to Castle Black). The Thenn leader stays unnamed: the record named Styr is the books’. Jon VII (site 199), which the episode adapts, orders it.',
+    },
+    '39:208': {
+      source: EPISODE_39,
+      note: 'Show: the synopsis (GOT409): the camp outside the southern entrance, the bear, the signal and the charge, the duel with Alliser on the catwalks and Alliser’s grievous wound, Tormund heavily wounded and the only wildling alive in the castle, subdued by Jon with a crossbow and taken prisoner. His captured step is 39 / 208, which orders it.',
+    },
+    '40:220': {
+      source: EPISODE_40,
+      note: 'Show: the Wall synopsis (GOT410): Tormund held, Aemon patching his arrow wounds and sworn to heal friend and foe, Ygritte’s love shown by her talk of killing Jon, the request for the real north, the pyre beside a heart tree beyond the Wall. Ordered at Jon XI (site 220), which the episode adapts.',
+    },
+    '40:217': {
+      source: TORMUND_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s Tormund page (cached), A Storm of Swords section: the first to greet Jon, bringing him to Mance’s tent and defending his right to speak, the threat to have Tormund blow the Horn of Winter, the triple line of spearmen broken on the flank by Stannis’s knights, his escape. Jon X (site 217), cached synopsis, agrees on the parley and the attack. Episode 40, which adapts Jon X, orders it.',
     },
   },
   'orell': {
@@ -8304,11 +8530,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_185,
       note: 'Books only: Jon V (site 185), cached synopsis: the village by a lake, the old man in a ruined house, Styr ordering Jon to kill him, Ygritte’s dagger, the Old Tongue, the direwolf among the Thenns, and Jon fleeing on the old man’s horse. A Wiki of Ice and Fire’s Styr page (cached): the descent after Jarl’s fall (Chapter 30), his distrust of Ygritte’s support for Jon and Queenscrown (Chapter 41). Episode 29 adapts the chapter.',
     },
+    '39:199': {
+      source: STYR_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s Styr page (cached), A Storm of Swords section: the attack on Castle Black, Jon seeing the Magnar climb the barricade, the Thenns trapped between fires on the steps, the Wall collapsing on the lower third of the stair. Jon VII (site 199), cached synopsis: the fortification, the Magnar and his men perishing, Ygritte shot with a crossbow. His death step is 39 / 199, which orders it.',
+    },
   },
   'dalla': {
     '21:151': {
       source: WALL_151,
       note: 'Books only: Jon I (site 151), cached synopsis: Mance introduces the pregnant Dalla. A Wiki of Ice and Fire’s Dalla page (cached), citing Chapter 7: cooking a brace of hens, and Mance telling Jon he met her only after his return beyond the Wall, after attending Robert’s visit to Winterfell in secret. Episode 21 orders it.',
+    },
+    '40:219': {
+      source: DALLA_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s Dalla page (cached), A Storm of Swords section: the pregnant Dalla in Mance’s camp, Jon protecting the tent during the battle and Val as midwife, the son and her death in childbirth, the baby at Castle Black fed goat’s milk and Aemon’s potions, then nursed by Gilly. Jon X (site 217) and Samwell IV (site 219), cached synopses, agree. Her death step is 40 / 219, which orders it.',
     },
   },
   'val': {
@@ -8381,6 +8615,44 @@ export const GAME_OF_THRONES_SOURCES = {
     '35:212': {
       source: OSWELL,
       note: 'Books only, his gate: A Wiki of Ice and Fire’s Oswell Kettleblack page (cached), A Storm of Swords section: he waits in a skiff on the shore and rows Sansa and Dontos to Petyr’s ship (Chapter 61); he helps row Sansa and Petyr ashore in the Fingers, Sansa examines him and knows a Kettleblack, and Petyr advised him to send his sons Osmund, Osfryd and Osney to King’s Landing when Bronn sought swords (Chapter 68). Sansa VI (site 212) cached synopsis agrees. Episode 35 orders it.',
+    },
+  },
+  'karl-tanner': {
+    '34:276': {
+      source: EPISODE_34,
+      note: 'Show: the Beyond the Wall synopsis (GOT404): the mutineers indulging on the stores and raping Craster’s wives, Karl drinking from Jeor Mormont’s skull and boasting of his skill as a hired killer in King’s Landing, Craster’s last son, Rast ordered to leave the infant, the capture of Bran’s group, the threat to the Reeds, Bran revealing his identity. His gate is 34; Bran I of A Dance with Dragons (site 276), his gate chapter, orders it.',
+    },
+    '35:276': {
+      source: EPISODE_35,
+      note: 'Show: the Beyond the Wall synopsis (GOT405): Karl attempting to rape Meera, Jojen’s Sight, Rast warning of the attack, the traitors overcome, the single combat, Karl’s dirty tactics, Sissy stabbing him from behind, Longclaw through the back of his skull. His death step is 35 / 276, which orders it.',
+    },
+  },
+  'coldhands': {
+    '30:200': {
+      source: WALL_200,
+      note: 'Books only, his gate: Bran IV (site 200), cached synopsis: Gilly naming Coldhands, Sam’s account of him dressed in black with a wight’s skin and cold, speaking, his eyes not blue, his ravens, the Black Gate and the spells woven into the Wall that keep him out, Jojen saying Bran is the one he seeks. A Wiki of Ice and Fire’s Coldhands page (cached): he charged Sam and Gilly with bringing Bran to the gate. Episode 30, which adapts Bran IV, orders it.',
+    },
+  },
+  'cotter-pyke': {
+    '40:222': {
+      source: COTTER_AWOIAF,
+      note: 'Books only, his gate: A Wiki of Ice and Fire’s Cotter Pyke page (cached), A Storm of Swords section: commander at Eastwatch, a leading candidate with Ser Denys of the Shadow Tower, the divided support letting Janos rise, Sam’s meeting, a candidate only to keep his rival from winning, Janos worse, Sam persuading him to back Jon. Samwell V (site 222), cached synopsis, agrees. Ser Denys stays unnamed: his record is pending. Episode 40 orders it.',
+    },
+  },
+  'three-eyed-crow': {
+    '40:306': {
+      source: EPISODE_40,
+      note: 'Show, his gate: the Beyond the Wall synopsis (GOT410): the Children of the Forest, the old man in the roots, Bran asking if he is the Three-Eyed Raven of his visions and his answer, the watching of their lives, Jojen knowing he would die, Bran never to walk again but to fly. The man’s other name in the synopsis is not used. Ordered at Bran III of A Dance with Dragons (site 306), his chapter gate (#852).',
+    },
+  },
+  'mag-the-mighty': {
+    '40:208': {
+      source: MAG_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s Mag Mar Tun Doh Weg page (cached), A Storm of Swords section: leading the giants of Mance’s host, the assault on the gate, the outer door of studded oak, the crossbow quarrels and spears, the iron gate, Spotted Pate killed, Noye’s spine crushed and Noye’s sword in his throat. Jon VIII (site 208), cached synopsis: Jon finding them dead together. His death step is 40 / 208, at his episode gate, which orders it.',
+    },
+    '40:217': {
+      source: EPISODE_40,
+      note: 'Show, his gate: the Wall synopsis (GOT410): Mance asking about the giant who got through the gate and never came out, Jon telling him the giant died at the inner gate at Grenn’s hands, Mag the Mighty named as king of the giants, the last of a line older than the First Men, Grenn from a farm, the toast. Episode 39’s synopsis (GOT409) has the giant lifting the outer gate and the brothers at the inner gate. His death step is 40 / 208; Jon X (site 217), which the episode adapts, orders it.',
     },
   },
 }
