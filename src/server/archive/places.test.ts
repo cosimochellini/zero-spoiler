@@ -283,7 +283,7 @@ describe('Game of Thrones’ map in the places payload', () => {
       expect(sentIds(page.regions)).toStrictEqual(landsOpenAt(unit, at))
       expect(page.words?.regions[pin.region]).toBe(pin[locale])
       expect(first, place).toBeDefined()
-      expect(first?.chart, place).toStrictEqual(expect.any(Object))
+      expect(first?.chart, place).toMatchObject({})
       expect(region?.name ?? null).toBe(drawnName)
       expect((region?.shapes.length ?? 0) > 0).toBe(drawnName !== null)
     },

@@ -213,6 +213,10 @@ interface ScanRowsOptions {
   rows: Rows
 }
 
+/** How far the scan's step-th row sits from the wanted one: 0, −1, +1… */
+const rowOffset = (step: number): number =>
+  Math.ceil(step / HALVES) * STEP * (step % HALVES === 0 ? 1 : -1)
+
 /** Search nearby rows and columns instead of suppressing a crowded label. */
 function scanRows(
   wanted: LabelBox,
@@ -224,8 +228,7 @@ function scanRows(
   // options: one that failed fails again, so each height is tried once.
   const tried = new Set<number>()
   for (let step = 0; step <= count; step += 1) {
-    const offset =
-      Math.ceil(step / HALVES) * STEP * (step % HALVES === 0 ? 1 : -1)
+    const offset = rowOffset(step)
     const y = clamp(wanted.y + offset, wanted.height, [room.y, room.height])
     const row = { level: [], room, wanted: { ...wanted, y: wanted.y + offset } }
     const level = tried.has(y) ? null : levelOf(y, { ...row, obstacles, rows })
