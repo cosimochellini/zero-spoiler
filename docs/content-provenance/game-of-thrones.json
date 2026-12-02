@@ -930,14 +930,24 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_12",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_28",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_32",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_38"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_38",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://gameofthrones.fandom.com/wiki/Court_trial_of_Tyrion_Lannister",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77"
     ],
     "unverified": [
       "Stage-2 step (#1463): former acting Hand at 20 / 141, from the Game of Thrones Wiki's \"Valar Morghulis\" (Tyrion XV). Chapter numbering from the Ice and Fire Wiki's chapter navigation.",
       "Stage 3 (#1634): master of coin at 23 / 163, the small council of \"Walk of Punishment\" and Tyrion III (A Wiki of Ice and Fire, Chapter 19, shared cache).",
       "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
       "Chronicles (#1660): Tyrion II (site 156) is adapted by no season-3 episode; episode 22 only orders its book story. Italian “Symon Lingua d’Argento” is assumed, not checked against the Mondadori edition.",
-      "Chronicles (#1660): Italian “Symon Lingua d’Argento” and Elinor’s betrothed “Alyn Ambrose” are kept as assumed, not checked against the Mondadori edition."
+      "Chronicles (#1660): Italian “Symon Lingua d’Argento” and Elinor’s betrothed “Alyn Ambrose” are kept as assumed, not checked against the Mondadori edition.",
+      "Stage 4 (#1747): accused of the king's murder and imprisoned at 32 / 204 (Cersei has him seized as Joffrey dies: the Game of Thrones Wiki's Tyrion page, GOT402, and A Wiki of Ice and Fire, Chapter 60, Tyrion VIII); condemned at 38 / 214 (Tywin sentences him to death after the trial by combat, Tyrion page, GOT408; Tyrion X, Chapter 70, where he 'realizes that he is condemned' as the gold cloaks take him to the black cells); fugitive and free at 40 / 221 (Jaime frees him and Varys ships him out: Tyrion page, GOT410; Tyrion XI, Chapter 77). 'Imprisoned' stands for a cell held from arrest to escape, as Pycelle's stage-2 step does. Neither the episodes nor the books were viewed."
     ]
   },
   "tywin-lannister": {
@@ -1049,12 +1059,19 @@
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_5",
       "https://gameofthrones.fandom.com/wiki/Winter_Is_Coming",
       "https://gameofthrones.fandom.com/wiki/The_Kingsroad",
-      "https://gameofthrones.fandom.com/wiki/The_Wolf_and_the_Lion"
+      "https://gameofthrones.fandom.com/wiki/The_Wolf_and_the_Lion",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://iceandfire.fandom.com/wiki/Tommen_I_Baratheon",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
     ],
     "unverified": [
       "Episode gate 1 is Fandom’s first appearance; the first quoted line naming him is in episode 5 (‘Tommen is eight’). If episodes 1–4 never say his name, the gate is 5.",
       "Chapter gate 6 (Jon I): listed as appearing in Eddard I (chapter 5) but named only in Jon I by the synopses.",
-      "Death (#1286): “The Winds of Winter” (episode 60, Fandom DeathEp, ref GOT610); the books leave him alive, so the stage and the status are the show’s alone, ordered at chapter 344; episode not viewed."
+      "Death (#1286): “The Winds of Winter” (episode 60, Fandom DeathEp, ref GOT610); the books leave him alive, so the stage and the status are the show’s alone, ordered at chapter 344; episode not viewed.",
+      "Stage 4 (#1747): King of the Seven Kingdoms at 35 / 206. The show crowns him in \"First of His Name\" (episode 35); \"Oathkeeper\" (34) already calls him the new king in Olenna's talk with Margaery, and \"Breaker of Chains\" (33) has Tywin teach him what makes a good king, so the show pin may be one or two episodes late (owner check). The book pin is Jaime VII (Chapter 62, site 206), where Jaime tells Cersei that Tommen would lose the Iron Throne if they wed; Tyrion VIII (204) tells only Joffrey's death, and Jaime IX (216) is the first synopsis to say 'King Tommen'."
     ]
   },
   "robert-baratheon": {
@@ -1151,7 +1168,9 @@
       "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
       "https://gameofthrones.fandom.com/wiki/The_Bear_and_the_Maiden_Fair_(episode)",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_32",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_12"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_12",
+      "https://gameofthrones.fandom.com/wiki/Mockingbird",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66"
     ],
     "unverified": [
       "Episode gate 4 is Fandom’s first appearance (he offers Tyrion his room). No source quotes his name said aloud in episodes 4–6; if it is first said later, the gate moves.",
@@ -1161,7 +1180,8 @@
       "Show stage (#1286): Lord of Highgarden in “The Iron Throne” (episode 73, Fandom ref GOT806), the show’s alone, ordered at chapter 344; episode not viewed.",
       "Stage-2 steps (#1463), show only: commander of the City Watch at 12, former commander at 20, from the Game of Thrones Wiki's Bronn page (GOT202, GOT210), which says the books give the command to Jacelyn Bywater. Chapters 82 and 141 only order them.",
       "Stage 3 (#1634): knight in Tyrion's pay at 21 / 148: the Bronn page has Podrick confirm to Meryn Trant that he is Ser Bronn of the Blackwater in \"Valar Dohaeris\"; Chapter 4 (Tyrion I) has Bronn knighted. The lines are not quoted.",
-      "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read."
+      "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
+      "Stage 4 (#1747): betrothed at 37 / 210, split by medium. \"Mockingbird\" (episode 37): Bronn tells Tyrion he is to marry Lollys Stokeworth in a match Cersei arranged, and will not fight the Mountain (Tyrion page, GOT407); the show's text does not name Lollys, whose record is the books' alone. Tyrion IX (Chapter 66, site 210): Bronn is 'soon to marry Lollys Stokeworth' and paid by the queen (A Wiki of Ice and Fire); the Ice and Fire Wiki has Cersei arrange the match. This confirms 210 as the book chapter that first tells the match, the candidate the drawing note above leaves to check."
     ]
   },
   "shae": {
@@ -4630,14 +4650,20 @@
       "https://gameofthrones.fandom.com/wiki/The_Bear_and_the_Maiden_Fair_(episode)",
       "https://gameofthrones.fandom.com/wiki/Second_Sons_(episode)",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_6",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_16"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_16",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
     ],
     "unverified": [
       "Gate 13 / 96: Renly introduces her to Catelyn (\"What Is Dead May Never Die\"; Catelyn II). Betrothal 20 / 139: Joffrey agrees to wed her in \"Valar Morghulis\"; Sansa VIII has Garlan ask it, and that the king agrees in the same chapter is taken from the summary. Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire chapter summaries read through the Firecrawl tool.",
       "Widow of King Renly at 15 / 107 (#1464 review): Renly is killed in \"The Ghost of Harrenhal\" (episode 15) and Catelyn IV (A Clash of Kings 33, site 107).",
       "Drawing (#1471): a gown cut low and bare at the shoulders, on a dressmaker's form; drawn by eye from the show's look, episode 13 not viewed (owner check: the gown is generic).",
       "Crown stage (#1471), show only: she is crowned on marrying Joffrey, \"The Lion and the Rose\" (episode 32; Game of Thrones Wiki, Crown page). A Wiki of Ice and Fire's Margaery page describes no crown at the wedding (A Storm of Swords, Chapter 60, site 204, which orders it). Death, show only: \"The Winds of Winter\" (episode 60), filed `deceased` 60 / 344. Not viewed.",
-      "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read."
+      "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
+      "Stage 4 (#1747): widow of King Joffrey at 32 / 204, the wedding and the feast where he dies (Margaery page, GOT402; A Wiki of Ice and Fire, Chapter 60). Betrothed to King Tommen at 35 / 216: in \"First of His Name\" Cersei and Tywin set the wedding for a fortnight after the coronation (Margaery page, GOT405; \"Oathkeeper\", 34, has Olenna speak of the prospective match only). Book pin, owner check: Jaime IX (Chapter 72, site 216) has Cersei tell Jaime that their father plans to marry Tommen to Margaery; a plan, not a betrothal sworn on the page. The Ice and Fire Wiki has the wedding date talked over only at Tywin's wake, in A Feast for Crows."
     ]
   },
   "mace-tyrell": {
@@ -7087,6 +7113,23 @@
       "Book gate 163 (Tyrion III): A Wiki of Ice and Fire's chapter page lists it among the places mentioned. The books name it earlier (A Clash of Kings, site 113); a named-only place opens at the stage's own naming.",
       "Drawing (review round 4): the castle whole on its hill, the gate as accent. The show tells the Reynes' fall in \"Second Sons\", the gate episode; the book's gate chapter does not, and a stage at the record's own show gate is not allowed, so neither medium is shown the ruin. The rain was a pun on the song and is gone.",
       "Drawing (#1667, owner ruling): the castle in ruins on its hill, towers broken and the gate arch standing alone, no rain. The Game of Thrones Wiki gives its status as ruined and has Cersei tell Margaery of its destruction in \"Second Sons\" (episode 28); Tyrion III (chapter 163) lists the Reyne-Tarbeck revolt among its events (A Wiki of Ice and Fire, cached). A place already ruined when it opens draws what is left. The ruin's shape is drawn by eye."
+    ]
+  },
+  "taena-merryweather": {
+    "sources": [
+      "https://iceandfire.fandom.com/wiki/Taena_Merryweather",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_28",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/Court_trial_of_Tyrion_Lannister"
+    ],
+    "unverified": [
+      "Book gate 210 (Tyrion IX): A Wiki of Ice and Fire's Chapter 66 synopsis has her claim at the trial that she saw Tyrion drop something into the king's wine; the line that names her is not quoted (no scene-level quote seen). Sansa I (150), Sansa III (172) and Tyrion VIII (204) list her as appearing with no scene of her own (verify:chapters puts her book floor at 150): owner check, if any of them names her in quoted speech the gate is that chapter. Neither the books nor the episodes were viewed.",
+      "Show: the court trial of \"The Laws of Gods and Men\" (episode 36) calls Meryn Trant, Pycelle, Varys and Shae, never Taena (Game of Thrones Wiki, Court trial of Tyrion Lannister), so the record is the books' alone; episode 36 only orders it.",
+      "Log: Myrish and the wife of Lord Orton Merryweather, who came to King's Landing with the Tyrell host (Ice and Fire Wiki, Taena Merryweather). That she was at the king's wedding feast is from Chapter 60's Appearing list and the Ice and Fire Wiki.",
+      "Italian: no Italian Wikipedia entry found for her; the name stays as it is until the Mondadori form is checked.",
+      "Drawing: the shared placeholder bust until the stage-4 drawing child (#1744)."
     ]
   }
 }

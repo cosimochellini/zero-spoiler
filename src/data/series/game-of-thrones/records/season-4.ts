@@ -5,8 +5,8 @@ import type { ThronesSaga, ThronesVocabulary } from './saga'
 /**
  * Season 4 of the show and the rest of *A Storm of Swords*: the fourth stage
  * (#1739), episodes 31 to 40 and site chapters 197 to 225 (the book's
- * Tyrion VI to its epilogue). No records filed yet; each cast group's filing
- * child adds its new characters here. A character an earlier season filed
+ * Tyrion VI to its epilogue). Each cast group's filing child adds its new
+ * characters here. A character an earlier season filed
  * keeps its dossier and its new dated steps in the module that filed it.
  * Chapters are site chapters: A Storm of Swords' prologue is chapter 144, so
  * its chapter N (prologue 0) is 144 + N.
@@ -27,8 +27,56 @@ export const season4: ThronesSaga = {
     },
     visual: { art: 'season-4', tint: 'wine' },
   },
-  dossiers: {},
-  entries: [],
+  dossiers: {
+    // #1747: King's Landing, the court after the royal wedding and through
+    // Tyrion's trial.
+    // Books only: her log is Tyrion IX's (chapter 210), where she is at the
+    // king's wedding feast and testifies at the trial that she saw Tyrion
+    // drop something into the king's wine (A Wiki of Ice and Fire,
+    // Chapter 66; Ice and Fire Wiki, Taena Merryweather).
+    'taena-merryweather': {
+      role: {
+        it: 'Moglie di lord Merryweather',
+        en: 'Wife of Lord Merryweather',
+      },
+      log: {
+        it: 'Viene da Myr ed è a corte con il marito, arrivato ad Approdo del Re con i Tyrell. Era al banchetto di nozze del re. Al processo di Tyrion Lannister giura di averlo visto versare qualcosa nella coppa del re.',
+        en: 'She comes from Myr and is at court with her husband, who came to King’s Landing with the Tyrells. She was at the king’s wedding feast. At Tyrion Lannister’s trial she swears she saw him drop something into the king’s cup.',
+      },
+      status: [
+        { episode: 36, chapter: 210, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 36,
+          chapter: 210,
+          source: 'chapter',
+          value: { it: 'Casa Merryweather', en: 'House Merryweather' },
+        },
+      ],
+    },
+  },
+  entries: [
+    // #1747: King's Landing.
+    // Books: Tyrion IX (site chapter 210), she is among the queen's witnesses
+    // at Tyrion's trial (A Wiki of Ice and Fire, Chapter 66). Sansa I
+    // (150), Sansa III (172) and Tyrion VIII (204) list her as appearing,
+    // with no scene of her own. The show has no Taena; episode 36, its
+    // trial, only orders her.
+    {
+      id: 'taena-merryweather',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 36,
+      revealedAtChapter: 210,
+      name: { it: 'Taena Merryweather', en: 'Taena Merryweather' },
+      summary: {
+        it: 'Una dama di Myr, moglie di un lord giunto ad Approdo del Re con i Tyrell.',
+        en: 'A lady from Myr, the wife of a lord who came to King’s Landing with the Tyrells.',
+      },
+      visual: { art: 'taena-merryweather', tint: 'magenta' },
+    },
+  ],
 }
 
 /**

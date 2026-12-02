@@ -40121,6 +40121,76 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27243",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27243",
       "contentSha256": "14a7a5bd9b4f7497f99bad4f63f7b7e06caf871f20164878d56e7662fee1d252"
+    },
+    "got-en-Breaker_of_Chains-749138.json": {
+      "locale": "en",
+      "title": "Breaker of Chains",
+      "revision": 749138,
+      "revisionDate": "2026-10-23T17:23:11Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749138",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749138",
+      "contentSha256": "35f34f2afac454cd57210b1ee0836c4807236b91b9d10e108fc142c70a6dff5a"
+    },
+    "got-en-First_of_His_Name-740194.json": {
+      "locale": "en",
+      "title": "First of His Name",
+      "revision": 740194,
+      "revisionDate": "2026-06-27T12:24:23Z",
+      "url": "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740194",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740194",
+      "contentSha256": "1fd428e4839d0ed0d3d81cfb02028171c4026d93f320d8d265e632836a960626"
+    },
+    "got-en-The_Laws_of_Gods_and_Men-748947.json": {
+      "locale": "en",
+      "title": "The Laws of Gods and Men",
+      "revision": 748947,
+      "revisionDate": "2026-10-02T12:07:37Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748947",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748947",
+      "contentSha256": "b6737ec8a9cc5db65f3df68c3251b01ae4314dd78e66a7edb902b6022e87f4b6"
+    },
+    "got-en-The_Mountain_and_the_Viper-741423.json": {
+      "locale": "en",
+      "title": "The Mountain and the Viper",
+      "revision": 741423,
+      "revisionDate": "2026-06-30T13:12:39Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=741423",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=741423",
+      "contentSha256": "51dd18b61ce91ff139b7526c7a2df4849abc23d0d6d4058466fba6d12080369b"
+    },
+    "got-en-The_Children-740200.json": {
+      "locale": "en",
+      "title": "The Children",
+      "revision": 740200,
+      "revisionDate": "2026-06-27T12:26:40Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Children",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740200",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740200",
+      "contentSha256": "425c7667d3dda2cc1c1aace498982fb5705304cad2a825d624685e2c8621df95"
+    },
+    "got-en-Tommen_Baratheon-749355.json": {
+      "locale": "en",
+      "title": "Tommen Baratheon",
+      "revision": 749355,
+      "revisionDate": "2026-11-06T14:20:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Tommen_Baratheon",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749355",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749355",
+      "contentSha256": "61201781b8809268e4ee4a67aceeab3ff25a8b066f1515712d97c11b0886f42b"
+    },
+    "iaf-en-Taena_Merryweather-27051.json": {
+      "locale": "en",
+      "title": "Taena Merryweather",
+      "revision": 27051,
+      "revisionDate": "2025-01-28T09:55:01Z",
+      "url": "https://iceandfire.fandom.com/wiki/Taena_Merryweather",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27051",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27051",
+      "contentSha256": "acacb6a3870e3a510effaf04ef5dcf0123c941179e6545ac3b31c9a23b9f99c4"
     }
   }
 }

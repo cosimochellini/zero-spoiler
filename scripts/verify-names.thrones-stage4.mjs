@@ -18,4 +18,8 @@ export const THRONES_STAGE_4_TITLES = {}
  * `NAMES_KEPT`.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_4_KEPT = {}
+export const THRONES_STAGE_4_KEPT = {
+  // #1747, the fourth stage's King's Landing cast. No Italian Wikipedia
+  // entry: the name stays as it is until the Mondadori form is checked.
+  'taena-merryweather': 'Taena Merryweather',
+}

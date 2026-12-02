@@ -428,10 +428,14 @@ and the show's bombardment of it, Last Hearth overrun in the show, Missandei
 freed, Brienne's empty stand in the show, Theon's escape, and Steelshanks
 Walton's book gate at 181. The fourth stage, season 4 and the book's chapters
 53–81, Tyrion VI to the epilogue (episodes 31–40, site chapters 197–225), is
-filed under #1739 in `records/season-4.ts` and its `SEASON_4_PLACES`. So far the
-module holds only its heading; the heading's drawing, the two swords made from
-Ice, is in `art/seasons.ts`, and `game-of-thrones/archive.ts` leaves a season's
-heading drawing out of the archive until the season files a record.
+filed under #1739 in `records/season-4.ts` and its `SEASON_4_PLACES`. The
+heading's drawing, the two swords made from Ice, is in `art/seasons.ts`, and
+`game-of-thrones/archive.ts` leaves a season's heading drawing out of the
+archive until the season files a record. King's Landing (#1747) adds Taena
+Merryweather, the books' alone and the stage's first record in the books, with
+the stage's steps of Tyrion Lannister (accused, condemned and fled), Tommen
+(king), Margaery Tyrell and Bronn; Joffrey's, Tywin's and Shae's deaths were
+filed with their season-1 records.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -671,15 +675,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 368                                                                                     |
-| Characters             | 261                                                                                     |
+| Records                | 369                                                                                     |
+| Characters             | 262                                                                                     |
 | Places                 | 107                                                                                     |
-| Saga modules           | 3                                                                                       |
-| Line drawings          | 371, one per record and 3 for the seasons' headings, plus 257 redrawings of 187 records |
+| Saga modules           | 4                                                                                       |
+| Line drawings          | 373, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1296                                                                                    |
-| Affiliation steps      | 307                                                                                     |
-| Status steps           | 472                                                                                     |
+| Dated timelines        | 1299                                                                                    |
+| Affiliation steps      | 308                                                                                     |
+| Status steps           | 475                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->

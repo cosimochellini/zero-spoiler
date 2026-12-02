@@ -4172,11 +4172,46 @@ export const season1: ThronesSaga = {
           chapter: 163,
           value: { it: 'Maestro del conio', en: 'Master of coin' },
         },
+        // Stage 4 (#1747): the queen has him seized as the king dies at the
+        // wedding feast, "The Lion and the Rose" (episode 32) and Tyrion
+        // VIII (chapter 204).
+        {
+          episode: 32,
+          chapter: 204,
+          value: {
+            it: 'Accusato della morte del re',
+            en: 'Accused of the king’s murder',
+          },
+        },
+        // His champion loses the trial by combat and he is condemned: "The
+        // Mountain and the Viper" (episode 38), where Tywin sentences him to
+        // death, and Tyrion X (chapter 214), where the gold cloaks take him
+        // to the black cells.
+        {
+          episode: 38,
+          chapter: 214,
+          value: {
+            it: 'Condannato per la morte del re',
+            en: 'Condemned for the king’s murder',
+          },
+        },
+        // Jaime frees him and Varys gets him out of the city: "The
+        // Children" (episode 40) and Tyrion XI (chapter 221).
+        {
+          episode: 40,
+          chapter: 221,
+          value: { it: 'Fuggiasco', en: 'Fugitive' },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
         { episode: 4, chapter: 29, value: 'captured' },
         { episode: 6, chapter: 41, value: 'alive' },
+        // Stage 4 (#1747): held in a cell of the Red Keep from his arrest at
+        // the wedding feast (episode 32, chapter 204) until Jaime frees him
+        // (episode 40, chapter 221).
+        { episode: 32, chapter: 204, value: 'imprisoned' },
+        { episode: 40, chapter: 221, value: 'alive' },
       ],
     },
     'tywin-lannister': {
@@ -4295,7 +4330,17 @@ export const season1: ThronesSaga = {
         it: 'È il figlio più piccolo del re e della regina. Viaggia verso nord con i genitori, il fratello e la sorella.',
         en: 'He is the youngest child of the king and queen. He travels north with his parents, his brother and his sister.',
       },
-      role: { it: 'Principe', en: 'Prince' },
+      role: [
+        { episode: 1, chapter: 6, value: { it: 'Principe', en: 'Prince' } },
+        // Stage 4 (#1747): king after his brother. "First of His Name"
+        // (episode 35) crowns him; in Jaime VII (chapter 206) Jaime tells
+        // Cersei that Tommen would lose the Iron Throne if they wed.
+        {
+          episode: 35,
+          chapter: 206,
+          value: { it: 'Re dei Sette Regni', en: 'King of the Seven Kingdoms' },
+        },
+      ],
       status: [
         { episode: 1, chapter: 6, value: 'alive' },
         { episode: 60, chapter: 344, source: 'episode', value: 'deceased' },
@@ -4464,6 +4509,29 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere al soldo di Tyrion',
             en: 'Knight in Tyrion’s pay',
+          },
+        },
+        // Stage 4 (#1747): the queen arranges his match with Lollys
+        // Stokeworth, and he will not stand for Tyrion against the
+        // Mountain: "Mockingbird" (episode 37) and Tyrion IX (chapter 210).
+        // Split by medium: Lollys's record is the books' alone, so the
+        // show's text does not name her.
+        {
+          episode: 37,
+          chapter: 210,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere promesso sposo a una nobile',
+            en: 'Knight betrothed to a noblewoman',
+          },
+        },
+        {
+          episode: 37,
+          chapter: 210,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere promesso sposo a Lollys Stokeworth',
+            en: 'Knight betrothed to Lollys Stokeworth',
           },
         },
       ],
