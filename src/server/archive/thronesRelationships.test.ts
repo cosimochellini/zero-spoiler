@@ -14,6 +14,31 @@ import coverage from '../../../docs/content-provenance/game-of-thrones-relations
 import { relationshipsPage } from './pages.server'
 import { readerFor } from './reader.server'
 
+/** A relationship card's words, as `wordsOf` gives them. */
+interface CallsHandOptions {
+  summary?: string
+  type?: string
+}
+
+/**
+ * Whether a card names Tyrion's post as the current one: "Hand" or "Primo
+ * Cavaliere" without "former" or "ex" before it.
+ * @param card The card, if any.
+ * @param locale The locale it is read in.
+ * @returns Whether it does.
+ */
+function callsHand(
+  card: CallsHandOptions | undefined,
+  locale: 'en' | 'it',
+): boolean {
+  const hand =
+    locale === 'en' ?
+      /(?<![Ff]ormer )\bHand\b/u
+    : /(?<![Ee]x )\bPrimo Cavaliere\b/u
+
+  return hand.test(`${card?.type ?? ''} ${card?.summary ?? ''}`)
+}
+
 const { archive } = loadedSeries('game-of-thrones')
 
 const ep = (episode: number): Bookmark => ({ mode: 'episode', episode })
@@ -5233,6 +5258,8 @@ describe.each(LOCALES)(
         expect(card?.summary).toMatch(
           locale === 'en' ? /accused|arrested/u : /accusato|arrestato/u,
         )
+
+        expect(callsHand(card, locale)).toBe(false)
       },
     )
 

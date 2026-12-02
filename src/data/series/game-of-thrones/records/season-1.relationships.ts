@@ -21332,6 +21332,24 @@ const kingsLanding4 = {
       it: 'Sua figlia, che vuole rimandare a Castel Granito.',
     },
   },
+  // Tyrion XI (221): his plans of Jaime IX (216), told in the past once he
+  // is dead (#1795 review).
+  tywTommenMeant: {
+    character: 'tommen-baratheon',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'His grandson, now king, whom he meant to raise himself and marry to Margaery.',
+      it: 'Suo nipote, ora re, che voleva crescere di persona e far sposare con Margaery.',
+    },
+  },
+  tywCerseiMeant: {
+    character: 'cersei-lannister',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, whom he meant to send back to Casterly Rock.',
+      it: 'Sua figlia, che voleva rimandare a Castel Granito.',
+    },
+  },
   tywGregorHeal: {
     character: 'gregor-clegane',
     type: { en: 'Bannerman', it: 'Alfiere' },
@@ -27954,7 +27972,19 @@ export const season1Relationships = {
         kingsLanding4.cerTyrionAccused,
         kingsLanding4.cerMargaeryWidowed,
         kingsLanding3.cerTywinWillas,
-        crown.cerJaimeCaptive,
+      ],
+    },
+    // Jaime VII (206): Jaime is back; the prisoner card goes.
+    {
+      episode: 32,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        kingsLanding4.cerJoffreyDies,
+        kingsLanding4.cerTyrionAccused,
+        kingsLanding4.cerMargaeryWidowed,
+        kingsLanding3.cerTywinWillas,
+        kingsLanding4.cerJaimeHome,
       ],
     },
     {
@@ -28469,8 +28499,8 @@ export const season1Relationships = {
         kingsLanding4.tywTyrionKiller,
         kingsLanding4.tywShaeBed,
         kingsLanding4.tywJaimeFreed,
-        kingsLanding4.tywCerseiRock,
-        kingsLanding4.tywTommenRaise,
+        kingsLanding4.tywCerseiMeant,
+        kingsLanding4.tywTommenMeant,
       ],
     },
   ],
