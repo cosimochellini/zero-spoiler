@@ -266,8 +266,8 @@ const NECKLACE: Stroke[] = [
 ]
 
 /**
- * Oswell Kettleblack: an oar out over the rail of a rowing boat, the loom
- * between its two thole pins and the blade dipped in the sea. He rows Sansa
+ * Oswell Kettleblack: an oar out over the rail of a rowing boat, beside its
+ * two thole pins, with the blade dipped in the sea. He rows Sansa
  * from the shore below King's Landing out to Petyr's ship in Sansa V
  * (chapter 205), and rows her and Petyr ashore in the Fingers in Sansa VI
  * (chapter 212), where Petyr names him. The record is the books'. The near
