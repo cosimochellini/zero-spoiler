@@ -161,7 +161,7 @@ export const season4: ThronesSaga = {
       revealedAtChapter: 201,
       name: { it: 'Oznak zo Pahl', en: 'Oznak zo Pahl' },
       summary: {
-        it: 'Un nobile di Meereen, che esce come campione della città quando Daenerys la assedia.',
+        it: 'Un nobile di Meereen, che esce come campione della città quando Daenerys l’assedia.',
         en: 'A noble of Meereen, who rides out as the city’s champion when Daenerys lays siege to it.',
       },
       visual: { art: 'oznak-zo-pahl', tint: 'pink' },

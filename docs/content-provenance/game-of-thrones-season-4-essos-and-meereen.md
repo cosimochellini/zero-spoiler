@@ -88,7 +88,9 @@ books' row already turned to season 4 with Taena Merryweather (#1747).
   is at court in Daenerys VI (215), but A Wiki of Ice and Fire's synopses name
   him in narration and its Ben Plumm page quotes no _A Storm of Swords_ line
   that says his name. Owner check: if a line in Daenerys V calls him Ben or
-  Plumm, his gate is 201. The show has no Ben Plumm.
+  Plumm, his gate is 201. Otherwise his first quoted naming on that page is
+  Tyrion's "Plumm" in _A Dance with Dragons_ chapter 57 (site 329). The show has
+  no Ben Plumm.
 - **Fennesz** (show only). In "The Children" (40) the old freedman asks Daenerys
   to let him sell himself back to his master. The Game of Thrones Wiki names him
   in narration only, and its one quote of his says no name (owner check). The
