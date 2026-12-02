@@ -20,6 +20,9 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'places.arc': 'Stagione',
   'places.saga': 'Stagione',
   'chart.seeSaga': 'La tua stagione',
+  'place.order': 'Luogo {index} di {total}',
+  'place.mapAround':
+    'Dove si trova questo luogo, con le regioni e i luoghi intorno fino al tuo segnalibro.',
   'characters.count':
     '{count} personaggi, nell’ordine in cui compaiono nella serie. Quelli nella nebbia non compaiono nei risultati della ricerca.',
   'characters.featuredLede': 'I personaggi chiave della storia.',

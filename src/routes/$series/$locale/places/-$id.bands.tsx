@@ -64,16 +64,20 @@ export interface MapBandProps {
  * comes back to it. Under fog there is no map, nor the line about it: where
  * a place lies is what the fog is for, so only the number stays. A series
  * with no world map (`features.worldMap`) has no map to be on, so the stop
- * number is the band's title.
+ * number is the band's title. Game of Thrones has no route: its places are
+ * numbered as places, not stops, and its map frames what lies around the
+ * place, so the band says so in its own words.
  */
 export function MapBand({ detail }: MapBandProps): ReactElement {
   const t = useT()
+  const thrones = useSeriesT('game-of-thrones')
   const titleId = useId()
   const worldMap = useWorldMap()
-  const stage = t('places.stage', {
-    index: detail.index + 1,
-    total: detail.total,
-  })
+  const position = { index: detail.index + 1, total: detail.total }
+  const stage =
+    thrones === undefined ?
+      t('places.stage', position)
+    : thrones('place.order', position)
   const map = mapOf(detail)
 
   return (
@@ -92,7 +96,11 @@ export function MapBand({ detail }: MapBandProps): ReactElement {
           <p {...stylex.props(styles.position)}>{stage}</p>
         : null}
         {map === null ? null : (
-          <p {...stylex.props(page.lede)}>{t('place.mapLede')}</p>
+          <p {...stylex.props(page.lede)}>
+            {thrones === undefined ?
+              t('place.mapLede')
+            : thrones('place.mapAround')}
+          </p>
         )}
         <Visits visits={detail.visits} />
       </div>

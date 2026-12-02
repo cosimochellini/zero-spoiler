@@ -623,7 +623,10 @@ Game of Thrones' map (on since #1736) holds no region of its own: the server
 sends the outline of each region a reached place lies in (`regionShapesFor` on
 its archive, `src/data/series/game-of-thrones/map`), named from the series' own
 place words (`wordsOf`), and no other; the sea is named and never drawn. The map
-has no route, so a covered place has no stop on it, only the count under it.
+has no route, so a covered place has no stop on it, only the count under it. A
+place's page sends the regions of the places the reader has reached, named the
+same way (`regionNamesOf`), and its map frames the place and its region's name
+rather than the places either side of it in the story (#1737).
 
 ## Extending the archive boundary
 

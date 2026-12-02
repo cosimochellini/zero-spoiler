@@ -12,13 +12,13 @@ import type { DocumentHead, RecordView } from '~/lib/view/records'
 
 import { headFor, type HeadKeys } from './head.server'
 import {
+  namedRegionsOf,
   portOf,
   reachedShips,
   sagaNumberOf,
-  sentRegionsOf,
   shipOf,
 } from './places.server'
-import { printedRegion } from './printed.server'
+import { printedRegion, regionNamesOf } from './printed.server'
 import { recordOf } from './project.server'
 import { pageUnit, type Reader } from './reader.server'
 
@@ -163,8 +163,12 @@ function chartOf(
   if (here === -1) {
     return null
   }
-  const regions = sentRegionsOf(
-    r.archive.regionsFor(route.flatMap(({ sea }) => sea ?? [])),
+  // Named as on the places page: the regions of the places the reader has
+  // reached, and no other (#1737).
+  const seas = route.flatMap(({ sea }) => sea ?? [])
+  const regions = namedRegionsOf(
+    r.archive.regionsFor(seas),
+    regionNamesOf(seas, r),
     r,
   )
 
