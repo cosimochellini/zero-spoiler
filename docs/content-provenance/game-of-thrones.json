@@ -1692,7 +1692,10 @@
       "https://iceandfire.fandom.com/wiki/Gregor_Clegane",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72",
+      "https://gameofthrones.fandom.com/wiki/Oberyn_Martell",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62"
     ],
     "unverified": [
       "Show step at episode 6 ('A Golden Crown'): Fandom's Gregor page cites GOT106 for Eddard's sentence; the episode page itself was not read.",
@@ -1700,7 +1703,8 @@
       "Return as the white-armoured knight (#1287): \"Mother's Mercy\" (episode 50, GOT510), show only.",
       "Stage 2 (#1465): castellan of Harrenhal in \"The Prince of Winterfell\" (episode 18), show only; the books leave Harrenhal to Amory Lorch (Arya VIII, 112). Episode not viewed.",
       "Stage 4 (#1748): Queen Cersei's champion in the trial by combat at 37 / 214. \"Mockingbird\" (episode 37): Cersei appoints him the Crown's champion when Tyrion demands a trial by combat (Gregor page, GOT407). Tyrion X (A Wiki of Ice and Fire, Chapter 70, site 214): Tyrion demands the trial by battle and Cersei's champion is Ser Gregor. Owner check, the later pin taken: in Tyrion IX (Chapter 66, site 210) Kevan only tells Tyrion that Cersei will name Gregor. Neither the episodes nor the books were viewed.",
-      "Stage 4 (#1748), not stepped: his poisoned wounds after the duel. The show has Pycelle give him up and Qyburn take him on in \"The Children\" (40, GOT410); Jaime IX (Chapter 72, site 216) has Pycelle try to heal him so he can be executed. No status in the vocabulary says wounded, and his death stays where #1287 filed it."
+      "Stage 4 (#1748), not stepped: his poisoned wounds after the duel. The show has Pycelle give him up and Qyburn take him on in \"The Children\" (40, GOT410); Jaime IX (Chapter 72, site 216) has Pycelle try to heal him so he can be executed. No status in the vocabulary says wounded, and his death stays where #1287 filed it.",
+      "Chronicles (#1772): the show stories rest on the Game of Thrones Wiki’s Gregor Clegane and Oberyn Martell pages and the synopses of episodes 37, 38 and 40; the episodes were not viewed. The show story of episode 40 is ordered at Cersei II of A Feast for Crows (site 233), the chapter its episode page lists for Qyburn and the venom (#852). The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 53, 62, 70 and 72 (sites 197, 206, 214 and 216); the chapters’ own text was not read."
     ]
   },
   "loras-tyrell": {
@@ -5813,7 +5817,9 @@
       "https://gameofthrones.fandom.com/wiki/Mockingbird",
       "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name"
     ],
     "unverified": [
       "Book gate 182 (Tyrion V): Chapter 38 has Tyrion ride out to greet the Dornishmen and find them led by Prince Oberyn, not Prince Doran; the line that says his name is not quoted. Tyrion III (163) only tells that three hundred Dornishmen ride for the city. Neither the episodes nor the books were viewed.",
@@ -5825,7 +5831,8 @@
       "Naming (#1741): \"Two Swords\" has Lord Blackmont tell Tyrion that Doran's brother, Prince Oberyn, attends in his place, in the synopsis's paraphrase; the episode's quotes have no line with his name (owner check).",
       "Stage 4 (#1748): judge at Tyrion Lannister's trial at 36 / 210. \"The Laws of Gods and Men\" (episode 36): Tommen recuses himself and names Tywin, Mace Tyrell and Oberyn the judges (Oberyn page, GOT406). Tyrion IX (A Wiki of Ice and Fire, Chapter 66, site 210): Kevan tells Tyrion that Tywin, Mace Tyrell and Oberyn will stand in judgment of him. Owner check: in \"Breaker of Chains\" (33) Tywin asks him to be the third judge and he agrees for a seat on the small council (GOT403); the step is pinned where he sits as judge.",
       "Stage 4 (#1748): Tyrion Lannister's champion in the trial by combat at 37 / 214. \"Mockingbird\" (episode 37): he offers himself as Tyrion's champion in the cell (Oberyn page, GOT407). Tyrion X (Chapter 70, site 214): Tyrion names him his champion before the court. Owner check, the later pin taken: Tyrion IX (Chapter 66, site 210) ends with him speaking in the cell 'of saving Tyrion, not as his judge, but as his champion'; a step at 210 would share the chapter of the judge step and hide it from a book reader.",
-      "Stage 4 (#1748), not stepped: the show's seat on the small council, offered in \"Breaker of Chains\" (33) and taken in \"The Laws of Gods and Men\" (36, GOT406). A role is one value at a time, the judge step holds episode 36, and the books give him no seat inside the stage. Neither the episodes nor the books were viewed."
+      "Stage 4 (#1748), not stepped: the show's seat on the small council, offered in \"Breaker of Chains\" (33) and taken in \"The Laws of Gods and Men\" (36, GOT406). A role is one value at a time, the judge step holds episode 36, and the books give him no seat inside the stage. Neither the episodes nor the books were viewed.",
+      "Chronicles (#1772): the show stories rest on the Game of Thrones Wiki’s Oberyn Martell page and the season-4 episode synopses (31 to 38); the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 53, 66 and 70 (sites 197, 210 and 214); the chapters’ own text was not read."
     ]
   },
   "ellaria-sand": {
@@ -5835,7 +5842,14 @@
       "https://iceandfire.fandom.com/wiki/Ellaria_Sand",
       "https://awoiaf.westeros.org/index.php/Ellaria_Sand",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_38",
-      "https://it.wikipedia.org/wiki/Casa_Martell"
+      "https://it.wikipedia.org/wiki/Casa_Martell",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_59",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70"
     ],
     "unverified": [
       "Book gate 182 (Tyrion V): A Wiki of Ice and Fire's Ellaria Sand page (through Firecrawl) quotes Oberyn telling Tyrion \"Ellaria is curious\", citing Chapter 38. Neither the episodes nor the books were viewed.",
@@ -5843,7 +5857,8 @@
       "Italian: Ellaria Sand (Italian Wikipedia, Casa Martell); the dub and Mondadori forms were not checked.",
       "Drawing (#1642): no page read gives her an object of her own in season 4 or by Tyrion V, so the banner of House Martell, the sun pierced by a spear, stands in for the house she comes with. The sun is red on the show's banner, so the record's wine tint is kept. The banner's shape is drawn by eye.",
       "Stages (#1642), none filed: Myrcella's poisoning (episode 50), the coup in Dorne (51), her capture (63) and her end in the black cells, which the show never tells, are the show's alone; none is a death, a disguise or a crown the drawing would show. Owner check: whether the coup counts as a crown.",
-      "Chronicles (#1660): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read."
+      "Chronicles (#1660): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
+      "Chronicles (#1772): the show stories rest on the Game of Thrones Wiki’s Ellaria Sand and Oberyn Martell pages and the synopses of episodes 31, 32 and 38; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached Ellaria Sand page (citing Tyrion VI, Sansa IV, Tyrion VIII and Tyrion X) and the cached synopses of chapters 53, 60 and 70; the chapters’ own text was not read. The walk with Sansa and her seat at the feast are on the Ellaria Sand page alone."
     ]
   },
   "crasters-keep": {
