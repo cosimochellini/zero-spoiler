@@ -5719,6 +5719,89 @@ export const season1Chronicles = {
         en: 'Sandor and [[arya-stark|Arya]] are still trying to reach the castle when riders pour out of its gate and fall on the pavilions where the Stark host is celebrating the wedding. The pavilions collapse and burn. Frey men spot the two of them, and they have to defend themselves. Arya wants to go to her mother and brother in the castle, but Sandor tells her they are already dead.',
       },
     ),
+    // Stage 4 (#1774), the show's: each story sits at the Arya chapter its
+    // episode adapts (Arya XIII, 218, for 31, 37 and 40; Arya XII, 209, for
+    // 33, and for 35, which adapts no Arya chapter and is still on the road
+    // to the Vale). The Bloody Gate of 38 sits at Cat of the Canals (A Feast
+    // for Crows, site 260), the Arya chapter its episode page lists (#852).
+    // The show parts the pair with Brienne's fight; it has no inn at the
+    // crossroads, no Tickler and no fever.
+    onScreen(
+      [31, 218],
+      { it: 'I colori del re', en: 'The king’s colours' },
+      {
+        it: 'Ora Sandor vuole consegnare [[arya-stark|Arya]] alla zia di lei, [[lysa-arryn|Lysa Arryn]], nella Valle, in cambio di un riscatto. Non le dà un cavallo: ha lasciato Approdo del Re senza niente, e Arya è l’unica cosa di valore che ha. In una taverna lei riconosce [[polliver|Polliver]], uno dei cinque soldati dei Lannister che bevono lì, e vuole riprendersi la spada che Polliver le aveva tolto. Polliver riconosce Sandor e lo invita a unirsi ai soldati, che con i colori del re vogliono stuprare e saccheggiare fino ad Approdo del Re. Sandor maledice il re, e lo stallo finisce in uno scontro. Sandor uccide quasi tutti i soldati. Arya azzoppa Polliver e lo uccide con Ago. Sandor se ne va con un pollo, Arya con un cavallo tutto suo.',
+        en: 'Sandor now means to ransom [[arya-stark|Arya]] to her aunt, [[lysa-arryn|Lysa Arryn]], in the Vale. He will not give her a horse: he left King’s Landing with nothing, and she is the only thing of value he has. At a tavern she recognises [[polliver|Polliver]], one of five Lannister soldiers drinking there, and wants back the sword Polliver took from her. Polliver knows Sandor and invites him to join the soldiers, who mean to rape and plunder their way back to King’s Landing in the king’s colours. Sandor curses the king, and the standoff turns into a fight. Sandor kills most of the soldiers. Arya cripples Polliver and kills him with Needle. Sandor leaves with a chicken, and Arya with a horse of her own.',
+      },
+    ),
+    onScreen(
+      [33, 209],
+      { it: 'L’argento del contadino', en: 'The farmer’s silver' },
+      {
+        it: 'In viaggio verso la Valle, [[arya-stark|Arya]] chiede a Sandor che cosa farà dopo il riscatto. Forse si unirà ai Secondi Figli, risponde. Un contadino e la sua figlioletta li trovano sulla loro terra. Arya racconta che Sandor è suo padre, un soldato di Casa Tully ferito in guerra, e il contadino li accoglie per la notte e divide con loro il cibo. Il contadino offre anche il poco argento rimasto in casa perché Sandor resti a lavorare al podere, e Sandor accetta. Al mattino Arya si sveglia alle urla della bambina: Sandor ha picchiato il contadino e si è preso l’argento. Ad Arya, furiosa, Sandor risponde che padre e figlia non arriveranno vivi alla fine dell’inverno, e che ai morti il denaro non serve.',
+        en: 'On the way to the Vale, [[arya-stark|Arya]] asks Sandor what he will do once he has ransomed her. He might join the Second Sons, he says. A farmer and his young daughter come upon the two of them on their land. Arya says Sandor is her father, a soldier of House Tully wounded in the war, and the farmer takes them in for the night and shares his food. The farmer also offers what little silver is left to him if Sandor will stay and work, and Sandor agrees. In the morning Arya wakes to the girl’s screams: Sandor has beaten the farmer and taken the silver. When Arya rages at him, Sandor answers that father and daughter will not live through the winter, and the dead have no use for money.',
+      },
+    ),
+    onScreen(
+      [35, 209],
+      { it: 'L’ultimo nome', en: 'The last name' },
+      {
+        it: 'Una notte Sandor dice ad [[arya-stark|Arya]] di smettere di recitare la sua lista di nomi e di lasciarlo dormire. L’odio tiene in piedi una persona come qualsiasi altra cosa, ammette, e se incontrassero suo fratello [[gregor-clegane|Gregor]] potrebbero cancellare un nome a testa. Poi Arya dice che l’ultimo nome della sua lista è proprio quello di Sandor. Il giorno dopo Sandor la trova vicino a un fiume mentre fa la danza dell’acqua, e la deride. Deride anche [[syrio-forel|Syrio Forel]], ucciso, secondo lei, da un pessimo combattente come [[meryn-trant|Meryn Trant]]. Le lascia provare Ago su di lui, per [[mycah|Mycah]], ma la lama non passa l’armatura di Sandor. Sandor le dà un manrovescio e le dice di imparare dai vivi, non da un morto.',
+        en: 'One night Sandor tells [[arya-stark|Arya]] to stop reciting her list of names and let him sleep. Hate keeps a person going as well as anything, he allows, and if they met his brother [[gregor-clegane|Gregor]], they could each cross off a name. Then Arya tells him the last name on her list is Sandor’s. The next day Sandor finds her water dancing by a river and mocks her. He mocks [[syrio-forel|Syrio Forel]] too, killed, as she believes, by [[meryn-trant|Meryn Trant]], a worthless fighter. He lets her try Needle on him, for [[mycah|Mycah]], but the blade does not get through Sandor’s armour. Sandor backhands her and tells her to learn from the living, not from a dead man.',
+      },
+    ),
+    onScreen(
+      [37, 218],
+      { it: 'Il morso', en: 'The bite' },
+      {
+        it: 'In un villaggio saccheggiato Sandor concede a un moribondo il dono della pietà, con una lama nel cuore. Poco dopo un uomo salta addosso a Sandor e lo morde al collo, e Sandor spezza il collo all’aggressore. L’altro uomo, uno dei prigionieri che [[arya-stark|Arya]] ricorda sul carro di [[yoren|Yoren]], dice che c’è una taglia sulla testa di Sandor e che [[joffrey-baratheon|Joffrey]] è morto. Sandor chiede all’uomo come si chiama. L’uomo risponde, e Arya trafigge l’uomo al cuore con Ago. Più tardi Sandor prova goffamente a ricucirsi la ferita, che comincia a marcire. Non lascia che Arya la bruci, perché ha paura del fuoco, e le racconta che Gregor ha bruciato il volto di Sandor per un cavaliere giocattolo di legno, e che il loro padre ha coperto la cosa. Arya lava la ferita a Sandor.',
+        en: 'In a ransacked village Sandor gives a dying man the gift of mercy, a blade through the heart. Then a man falls on Sandor and bites him in the neck, and Sandor snaps the attacker’s neck. The other man, one of the prisoners [[arya-stark|Arya]] remembers from [[yoren|Yoren]]’s wagon, says there is a price on Sandor’s head and that [[joffrey-baratheon|Joffrey]] is dead. Sandor asks the man his name. The man gives it, and Arya stabs the man through the heart with Needle. Later Sandor tries clumsily to stitch the bite, which has begun to fester. He will not let Arya burn it, for he fears fire, and tells her that Gregor burned Sandor’s face over a wooden toy knight, and their father covered it up. Arya washes the wound for him.',
+      },
+    ),
+    onScreen(
+      [38, 260],
+      { it: 'Un morso di pulce', en: 'A flea bite' },
+      {
+        it: 'Sulla strada per la Valle, Sandor dice ad [[arya-stark|Arya]] che niente la rende felice. Uccidere uomini come [[polliver|Polliver]], risponde lei. Le dispiace non aver visto morire [[joffrey-baratheon|Joffrey]] e non averlo ucciso lei. Sandor ammette che il re se l’è meritato, ma disprezza il veleno come un’arma da donne: gli uomini uccidono con l’acciaio. Arya dice che è orgoglio, ed è per questo che lui non sarà mai un grande assassino. Sandor ride. La ferita del morso gli fa male, ma lui la chiama un morso di pulce. Alla Porta Insanguinata Sandor presenta Arya come la nipote di lady [[lysa-arryn|Lysa]], e la guardia gli dice che Lysa è morta. Sandor resta di sasso, mentre Arya scoppia a ridere per l’ennesimo riscatto andato in fumo.',
+        en: 'On the way to the Vale, Sandor tells [[arya-stark|Arya]] that nothing makes her happy. Killing men like [[polliver|Polliver]] does, she answers. She is sorry she did not see [[joffrey-baratheon|Joffrey]] die, or kill him herself. Sandor agrees the king deserved it, but scorns poison as a woman’s weapon: men kill with steel. Arya calls that pride, and the reason he will never be a great killer. Sandor laughs. His bite wound pains him, though he calls it a flea bite. At the Bloody Gate Sandor names Arya as Lady [[lysa-arryn|Lysa]]’s niece, and the guard tells him Lysa is dead. Sandor stands dumbstruck, while Arya laughs at another ransom lost.',
+      },
+    ),
+    onScreen(
+      [40, 218],
+      { it: 'Un giuramento a lady Catelyn', en: 'An oath to Lady Catelyn' },
+      {
+        it: 'Sandor torna da [[arya-stark|Arya]] e la trova con [[brienne-of-tarth|Brienne di Tarth]] e [[podrick-payne|Podrick Payne]], che lo riconosce dai tempi di Approdo del Re. Brienne dice di aver giurato a lady [[catelyn-stark|Catelyn]] di proteggere Arya. Sandor vede il leone sulla spada di Brienne, un dono di [[jaime-lannister|Jaime]], e la accusa di servire i Lannister: per Arya non c’è più un posto sicuro, dice, ora che la sua famiglia è morta. Si battono con le spade, poi con i pugni. Brienne strappa a morsi un pezzo d’orecchio a Sandor, lo colpisce con una pietra e lo fa cadere da un dirupo. Arya lo trova più in basso, con una gamba rotta. Sandor la implora di ucciderlo, e per spingerla a farlo le parla di [[mycah|Mycah]] e di [[sansa-stark|Sansa]]. Arya gli prende il denaro e se ne va.',
+        en: 'Sandor comes back to [[arya-stark|Arya]] to find her with [[brienne-of-tarth|Brienne of Tarth]] and [[podrick-payne|Podrick Payne]], who knows him from King’s Landing. Brienne says she swore to Lady [[catelyn-stark|Catelyn]] to protect Arya. Sandor sees the lion on Brienne’s sword, a gift from [[jaime-lannister|Jaime]], and accuses her of serving the Lannisters: Arya has no safe place left, he says, with her family dead. They fight with swords, then with their fists. Brienne bites off part of Sandor’s ear, beats him with a stone and sends him over a drop. Arya finds him below, his leg broken. Sandor begs her to kill him, and taunts her with [[mycah|Mycah]] and with [[sansa-stark|Sansa]] to goad her into it. She takes his money and walks away.',
+      },
+    ),
+    // Stage 4 (#1774), the books': Arya XII (site chapter 209) at episode 37,
+    // which adapts its dying man, and Arya XIII (218) twice, the inn at 31
+    // and the road after it at 40, the episodes that adapt each part. Neither
+    // medium says Sandor dies.
+    inBooks(
+      [37, 209],
+      { it: 'Le tribù delle montagne', en: 'The mountain clans' },
+      {
+        it: 'Dopo le Torri Gemelle Sandor vuole consegnare [[arya-stark|Arya]] in cambio di un riscatto alla zia di lei, [[lysa-arryn|Lysa]], al Nido dell’Aquila. Per strada trovano un arciere ferito sopravvissuto alle nozze, e Sandor gli concede il dono della pietà. Per settimane lavorano in un villaggio ai piedi delle Montagne della Luna e aiutano a finire una palizzata. Lì vengono a sapere che le tribù delle montagne sono sempre più audaci e ora portano armi d’acciaio. Sandor capisce che non arriveranno mai al Nido dell’Aquila, e torna indietro verso Delta delle Acque, per chiedere il riscatto al [[brynden-tully|Pesce Nero]]. Quando Arya dice a Sandor che dalla battaglia delle Acque Nere ha perso la voglia di combattere, lui ride.',
+        en: 'After the Twins, Sandor means to ransom [[arya-stark|Arya]] to her aunt [[lysa-arryn|Lysa]] at the Eyrie. On the way they find a bowman wounded at the wedding, and Sandor gives him the gift of mercy. For weeks they work in a village in the foothills of the Mountains of the Moon, helping to finish a palisade. There they learn that the mountain clans have grown bolder and now carry steel. Sandor sees they will never reach the Eyrie, and turns back for Riverrun, to ransom Arya to [[brynden-tully|the Blackfish]] instead. When Arya tells Sandor he has lost his belly for fighting since the Blackwater, he laughs.',
+      },
+    ),
+    inBooks(
+      [31, 218],
+      { it: 'Gli uomini della Montagna', en: 'The Mountain’s men' },
+      {
+        it: 'Sandor porta [[arya-stark|Arya]] alla Locanda all’Incrocio, dove bevono tre uomini di suo fratello [[gregor-clegane|Gregor]]: [[polliver|Polliver]], il [[tickler|Tickler]] e uno scudiero brufoloso. Lo scudiero deride Sandor per la sua fuga da Approdo del Re. Sandor tracanna il vino e fa sgomberare la sala al locandiere e agli altri avventori. Il Tickler gli racconta le notizie del regno, e dice che Gregor, che ha preso Harrenhal, preferirebbe riavere Sandor laggiù. Sandor rifiuta, e il Tickler gli lancia un coltello. Ubriaco, Sandor combatte male, ma abbatte Polliver; Arya uccide il Tickler e lo scudiero. Sandor esce dallo scontro gravemente ferito, e dice che andranno verso la costa a cercare una nave per la Valle.',
+        en: 'Sandor brings [[arya-stark|Arya]] to the inn at the crossroads, where three of his brother [[gregor-clegane|Gregor]]’s men are drinking: [[polliver|Polliver]], the [[tickler|Tickler]] and a pimply squire. The squire mocks Sandor for running from King’s Landing. Sandor gulps down his wine and frightens the innkeeper and the other drinkers out of the room. The Tickler tells him the news of the realm, and says Gregor, who has taken Harrenhal, would rather have Sandor back there. Sandor refuses, and the Tickler throws a knife at him. Drunk, Sandor fights badly, but cuts down Polliver; Arya kills the Tickler and the squire. Sandor comes out of the fight badly wounded, and says they will make for the coast to find a ship to the Vale.',
+      },
+    ),
+    inBooks(
+      [40, 218],
+      { it: 'La febbre', en: 'The fever' },
+      {
+        it: 'Le ferite che Sandor ha riportato alla locanda vanno curate, e lui e [[arya-stark|Arya]] devono fermarsi. Il giorno dopo è così debole che cade di sella. Giace sotto un albero accanto al Tridente, in preda alla febbre, con le ferite che si infettano. Arya pensa di ucciderlo. Sandor si sveglia, capisce che cosa sta pensando e la incita a farlo, a concedergli il dono della pietà. Arya non lo fa: lo lascia lì e prosegue da sola.',
+        en: 'The wounds Sandor took at the inn need tending, and he and [[arya-stark|Arya]] have to stop. The next day he is so weak that he falls from his saddle. He lies in a fever under a tree by the Trident, his wounds turning bad. Arya thinks about killing him. Sandor wakes, sees what she is thinking, and urges her to do it, to give him the gift of mercy. She does not. She leaves him there and rides on alone.',
+      },
+    ),
   ],
   'janos-slynt': [
     inBoth(
@@ -7595,6 +7678,17 @@ export const season1Chronicles = {
         en: 'His wound festering, Lommy is carried on a litter along the shore of the Gods Eye by [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]]. He talks of little but yielding, and Gendry thinks he will die. When Arya and Hot Pie are caught trying to free Gendry, Ser [[gregor-clegane|Gregor Clegane]]’s soldiers make them lead the way back to Lommy, who yields at once. A spearman asks if he can walk; when Lommy says they will have to carry him, the man drives his spear through his throat.',
       },
     ),
+    // Stage 4 (#1774), the show's: "Two Swords" (episode 31) first names
+    // him, so his one show story sits there, telling the seasons before it
+    // and Arya's revenge, at Arya XIII (218), which the episode adapts.
+    onScreen(
+      [31, 218],
+      { it: 'L’elmo di Gendry', en: 'Gendry’s helm' },
+      {
+        it: 'Lommy, un apprendista tintore, è tra i ragazzi che [[yoren|Yoren]] porta a nord per i Guardiani della notte. Con [[hot-pie|Frittella]] tormenta [[arya-stark|Arya]], pretendendo la spada di lei, finché [[gendry|Gendry]] non li affronta. Quando i soldati dei Lannister attaccano le reclute di notte, Lommy prende l’elmo a testa di toro di Gendry e corre fuori, e un dardo di balestra lo colpisce alla gamba. Non può camminare, dice, qualcuno deve portarlo. [[polliver|Polliver]] tende la mano al ragazzo e lo tira sulla punta di Ago, la spada che Polliver aveva tolto ad Arya, trafiggendogli la gola. Arya dice ai soldati che il ragazzo morto era Gendry, e indica l’elmo accanto al corpo. Molto tempo dopo, in una taverna, Arya uccide Polliver con Ago nello stesso modo, ripetendo le parole che Polliver aveva detto a Lommy.',
+        en: 'Lommy, a dyer’s apprentice, is one of the boys [[yoren|Yoren]] takes north for the Night’s Watch. With [[hot-pie|Hot Pie]] he bullies [[arya-stark|Arya]] over her sword, until [[gendry|Gendry]] faces them down. When Lannister soldiers fall on the recruits at night, Lommy grabs Gendry’s bull’s-head helm and runs out, and a crossbow bolt hits him in the leg. Lommy cannot walk, he says; someone must carry him. [[polliver|Polliver]] offers the boy a hand and pulls him onto the point of Needle, the sword Polliver took from Arya, through the throat. Arya tells the soldiers that the dead boy was Gendry, and points to the helm beside the body. Long after, at a tavern, Arya kills Polliver with Needle the same way, repeating the words Polliver said to Lommy.',
+      },
+    ),
   ],
   'jaqen-hghar': [
     onScreen(
@@ -8885,6 +8979,86 @@ export const season1Chronicles = {
       {
         it: 'Mentre Arya e [[sandor-clegane|il Mastino]] si avvicinano al castello, il cancello si apre ed escono cavalieri armati, diretti ai padiglioni dove l’esercito degli Stark festeggia le nozze. Arya sente un lupo ululare e una musica che le sembra di riconoscere. I padiglioni, preparati per crollare, cadono e prendono fuoco mentre i cavalieri attaccano gli uomini del Nord. Degli uomini dei Frey li vedono, e i due devono difendersi. Arya vuole raggiungere sua madre e suo fratello nel castello, ma il Mastino le dice che sono già morti.',
         en: 'As Arya and [[sandor-clegane|the Hound]] near the castle, the gate opens and armed riders come out toward the pavilions where the Stark host is celebrating the wedding. She hears a wolf howling and music she half recognizes. The pavilions, rigged to fall, collapse and burn as the riders attack the northmen. Frey men spot the two of them, and they have to defend themselves. Arya wants to reach her mother and brother in the castle, but the Hound tells her they are already dead.',
+      },
+    ),
+    // Stage 4 (#1774), the show's: each story sits at the Arya chapter its
+    // episode adapts (Arya XIII, 218, for 31, 37 and 40; Arya XII, 209, for
+    // 33, and for 35, which adapts no Arya chapter and is still on the road
+    // to the Vale). The Bloody Gate of 38 sits at Cat of the Canals (A Feast
+    // for Crows, site 260), the Arya chapter its episode page lists (#852).
+    onScreen(
+      [31, 218],
+      { it: 'La taverna', en: 'The tavern' },
+      {
+        it: 'Il [[sandor-clegane|Mastino]] vuole consegnare Arya alla zia di lei, [[lysa-arryn|Lysa Arryn]], nella Valle, in cambio di un riscatto, e non le dà un cavallo: Arya è l’unica cosa di valore che ha. In una taverna lungo la strada lei vede [[polliver|Polliver]], il soldato dei Lannister che le aveva tolto Ago e con quella spada aveva ucciso [[lommy|Lommy]]. Ago pende ancora alla cintura di Polliver. Polliver riconosce il Mastino e lo invita a unirsi ai soldati, e la discussione finisce in uno scontro. Il Mastino uccide quasi tutti i soldati. Arya colpisce Polliver alla gamba da dietro e si riprende Ago. Ripete a Polliver le parole che Polliver aveva detto a Lommy, poi pianta lentamente Ago nella gola di Polliver, come Polliver aveva fatto con Lommy. Se ne va con un cavallo tutto suo.',
+        en: '[[sandor-clegane|The Hound]] means to ransom Arya to her aunt, [[lysa-arryn|Lysa Arryn]], in the Vale, and will not give her a horse: she is the only thing of value he has. At a tavern on the road Arya sees [[polliver|Polliver]], the Lannister soldier who took Needle from her and killed [[lommy|Lommy]] with it. Needle still hangs at Polliver’s belt. Polliver knows the Hound and invites him to join the soldiers, and the talk ends in a fight. The Hound kills most of the soldiers. Arya cuts Polliver behind the leg and takes back Needle. She repeats to Polliver the words Polliver said to Lommy, then drives Needle slowly into Polliver’s throat, the way Polliver killed Lommy. She leaves with a horse of her own.',
+      },
+    ),
+    onScreen(
+      [33, 209],
+      { it: 'Padre e figlia', en: 'Father and daughter' },
+      {
+        it: 'In viaggio verso la Valle, Arya chiede al [[sandor-clegane|Mastino]] che cosa farà dopo il riscatto. Forse si unirà ai Secondi Figli, risponde lui; Arya un giorno vorrebbe vedere Braavos. Un contadino e la sua figlioletta li trovano sulla loro terra, e Arya racconta che il Mastino è suo padre, un soldato di Casa Tully ferito in guerra. Il contadino li accoglie per la notte, divide con loro il cibo e offre il poco argento rimasto in casa perché il Mastino resti a lavorare al podere. Al mattino Arya si sveglia alle urla della bambina: il Mastino ha picchiato il contadino e si è preso l’argento. Arya è furiosa. Il Mastino risponde che padre e figlia non arriveranno vivi alla fine dell’inverno, e che ai morti il denaro non serve.',
+        en: 'On the way to the Vale, Arya asks [[sandor-clegane|the Hound]] what he will do once he has ransomed her. He might join the Second Sons, he says; Arya would like to see Braavos one day. A farmer and his young daughter come upon them on their land, and Arya tells them the Hound is her father, a soldier of House Tully wounded in the war. The farmer takes them in for the night, shares his food, and offers what little silver is left to him if the Hound will stay and work. In the morning Arya wakes to the girl’s screams: the Hound has beaten the farmer and taken the silver. Arya is furious. The Hound answers that father and daughter will not live through the winter, and the dead have no use for money.',
+      },
+    ),
+    onScreen(
+      [35, 209],
+      { it: 'La lista', en: 'The list' },
+      {
+        it: 'Accanto al fuoco Arya recita la sua lista di nomi mentre il [[sandor-clegane|Mastino]] cerca di dormire. Non riesce a dormire, dice, se non li ripete tutti: sono quelli che vuole uccidere. Il Mastino risponde che, se incontrassero suo fratello [[gregor-clegane|Gregor]], potrebbero cancellare un nome a testa. Alla fine Arya rivela che sulla lista le resta un solo nome: quello del Mastino. Il giorno dopo, vicino a un fiume, il Mastino deride Arya che fa la danza dell’acqua, e deride [[syrio-forel|Syrio Forel]], che secondo Arya è stato ucciso da [[meryn-trant|Meryn Trant]]. Il Mastino si lascia colpire da lei per [[mycah|Mycah]], ma Ago non passa l’armatura. Il Mastino le dà un manrovescio: Syrio è morto, le dice, e lei deve imparare dai vivi.',
+        en: 'By the fire Arya recites her list of names while [[sandor-clegane|the Hound]] tries to sleep. She cannot sleep, she says, without saying them all: they are the people she means to kill. The Hound answers that if they met his brother, [[gregor-clegane|Gregor]], they could each cross off a name. At last Arya says that one name is left on her list: the Hound’s. The next day, by a river, the Hound mocks her water dancing, and mocks [[syrio-forel|Syrio Forel]], killed, as Arya believes, by [[meryn-trant|Meryn Trant]]. The Hound lets her strike at him for [[mycah|Mycah]], but Needle does not get through the Hound’s armour. The Hound backhands her: Syrio is dead, he tells her, and she should learn from the living.',
+      },
+    ),
+    onScreen(
+      [37, 218],
+      { it: 'Un villaggio saccheggiato', en: 'A ransacked village' },
+      {
+        it: 'In un villaggio saccheggiato Arya e il [[sandor-clegane|Mastino]] trovano un moribondo, e il Mastino gli dà il dono della pietà con una lama nel cuore. Poi un uomo salta addosso al Mastino e lo morde al collo, e il Mastino spezza il collo all’aggressore. Arriva un altro uomo, uno dei prigionieri del carro di [[yoren|Yoren]]; Arya non sa come si chiama. Lo sconosciuto dice che c’è una taglia sulla testa del Mastino, e che [[joffrey-baratheon|Joffrey]] è morto. Il Mastino si fa dire il nome dell’uomo, e Arya trafigge l’uomo al cuore con Ago. La ferita del Mastino comincia a marcire. Arya vorrebbe bruciarla, ma lui ha paura del fuoco. Le racconta che [[gregor-clegane|Gregor]] ha bruciato il volto del fratello, e che il loro padre ha coperto la cosa. Arya pulisce e ricuce la ferita.',
+        en: 'In a ransacked village Arya and [[sandor-clegane|the Hound]] find a dying man, and the Hound gives him the gift of mercy, a blade through the heart. Then a man jumps the Hound and bites him in the neck, and the Hound snaps the attacker’s neck. Another man comes up, one of the prisoners from [[yoren|Yoren]]’s wagon; Arya does not know his name. The stranger says there is a price on the Hound’s head, and that [[joffrey-baratheon|Joffrey]] is dead. The Hound makes the man give his name, and Arya runs the man through the heart with Needle. The Hound’s bite begins to fester. Arya offers to burn it clean, but he fears fire. He tells her that [[gregor-clegane|Gregor]] burned his brother’s face, and that their father covered it up. Arya cleans and stitches the wound.',
+      },
+    ),
+    onScreen(
+      [38, 260],
+      { it: 'La Porta Insanguinata', en: 'The Bloody Gate' },
+      {
+        it: 'Sulla strada per il Nido dell’Aquila, Arya dice che la morte di [[joffrey-baratheon|Joffrey]] non le dà nessuna soddisfazione: non era lì a vederla, e non l’ha ucciso lei. Il [[sandor-clegane|Mastino]] disprezza il veleno come un’arma da donne, ma Arya risponde che lei avrebbe ucciso il re con qualsiasi cosa, anche con un osso di pollo, e il Mastino ride. Alla Porta Insanguinata il Mastino presenta Arya come la nipote di lady [[lysa-arryn|Lysa]], e la guardia risponde che Lysa è morta tre giorni prima. Il Mastino resta di sasso, e Arya scoppia a ridere.',
+        en: 'On the road to the Eyrie, Arya says that [[joffrey-baratheon|Joffrey]]’s death gives her no satisfaction: she was not there to see it, and she did not kill him herself. [[sandor-clegane|The Hound]] scorns poison as a woman’s weapon, but Arya answers that she would have killed the king with anything, even a chicken bone, and the Hound laughs. At the Bloody Gate the Hound names Arya as Lady [[lysa-arryn|Lysa]]’s niece, and the guard answers that Lysa died three days before. The Hound stands dumbstruck, and Arya bursts out laughing.',
+      },
+    ),
+    onScreen(
+      [40, 218],
+      { it: 'La moneta di ferro', en: 'The iron coin' },
+      {
+        it: 'Arya si esercita nella danza dell’acqua quando arrivano [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]]. Quando il [[sandor-clegane|Mastino]] torna, Podrick lo riconosce, e Brienne capisce chi è la ragazza. Ha giurato a [[catelyn-stark|Catelyn]] di proteggere Arya, e chiede ad Arya di andare con lei. Il Mastino vede il leone sulla spada di Brienne, un dono di [[jaime-lannister|Jaime Lannister]], e la accusa di servire i Lannister. Si battono finché Brienne non fa cadere il Mastino da un dirupo. Arya si nasconde, poi scende da lui, gravemente ferito. Il Mastino la implora di ucciderlo. Arya gli prende il denaro e se ne va. In un porto chiede a un capitano di portarla al Nord. La nave torna a Braavos, ma quando Arya mostra la moneta di ferro di [[jaqen-hghar|Jaqen]] e dice “valar morghulis”, il capitano le dà una cabina.',
+        en: 'Arya is practising her water dancing when [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] ride up. When [[sandor-clegane|the Hound]] comes back, Podrick knows him, and Brienne realises who the girl is. She swore to [[catelyn-stark|Catelyn]] to protect Arya, and asks Arya to come with her. The Hound sees the lion on Brienne’s sword, a gift from [[jaime-lannister|Jaime Lannister]], and accuses her of serving the Lannisters. They fight until Brienne sends the Hound over a drop. Arya hides, then climbs down to him, badly hurt. The Hound begs her to kill him. She takes his money and walks away. At a harbour she asks a captain to take her north. His ship is going home to Braavos, but when Arya shows the iron coin [[jaqen-hghar|Jaqen]] gave her and says “valar morghulis”, the captain gives her a cabin.',
+      },
+    ),
+    // Stage 4 (#1774), the books': Arya XII (site chapter 209) at episode 37,
+    // which adapts its dying man, and Arya XIII (218) twice, the inn at 31
+    // and the road after it at 40, the episodes that adapt each part.
+    inBooks(
+      [37, 209],
+      { it: 'Verso le montagne', en: 'Toward the mountains' },
+      {
+        it: 'Ogni notte Arya sogna di correre con un branco di lupi; di giorno è ancora prigioniera del [[sandor-clegane|Mastino]]. Ora lui vuole consegnarla in cambio di un riscatto alla zia di lei, [[lysa-arryn|Lysa]], al Nido dell’Aquila. In un sogno Arya trova il corpo di sua madre nel fiume e lo trascina a riva. Per strada trovano un arciere ferito alle Torri Gemelle, e il Mastino gli concede il dono della pietà. Lavorando in un villaggio ai piedi delle Montagne della Luna, scoprono che le tribù delle montagne, più audaci, ora portano l’acciaio. Il Mastino capisce che non arriveranno mai al Nido dell’Aquila, e torna indietro per chiedere il riscatto al [[brynden-tully|Pesce Nero]], a Delta delle Acque. Arya dice al Mastino che dalla battaglia delle Acque Nere ha perso la voglia di combattere. Il Mastino ride.',
+        en: 'Every night Arya dreams she runs with a pack of wolves; by day she is still [[sandor-clegane|the Hound]]’s captive. He now means to ransom her to her aunt [[lysa-arryn|Lysa]] at the Eyrie. In one dream Arya finds her mother’s body in the river and drags it ashore. On the road they find a bowman wounded at the Twins, and the Hound gives him the gift of mercy. Working in a village in the foothills of the Mountains of the Moon, they learn that the mountain clans have grown bolder and now carry steel. The Hound sees they will never reach the Eyrie, and turns back to ransom her to [[brynden-tully|the Blackfish]] at Riverrun. Arya tells the Hound he has lost his belly for fighting since the Blackwater. He laughs.',
+      },
+    ),
+    inBooks(
+      [31, 218],
+      { it: 'La locanda all’incrocio', en: 'The inn at the crossroads' },
+      {
+        it: 'Il [[sandor-clegane|Mastino]] porta Arya alla Locanda all’Incrocio. Dentro, con sgomento di Arya, ci sono [[polliver|Polliver]] e il [[tickler|Tickler]], con uno scudiero brufoloso. Lo scudiero provoca il Mastino, che tracanna il vino. Il Tickler racconta le notizie: le nozze di [[tyrion-lannister|Tyrion]], la morte di [[joffrey-baratheon|Joffrey]] e l’arresto di Tyrion, e [[gregor-clegane|Gregor]] che ha preso Harrenhal. Quando il Mastino rifiuta di tornare dal fratello, il Tickler lancia un coltello al Mastino e comincia lo scontro. Il Mastino ha bevuto troppo in fretta e combatte male, ma abbatte Polliver. Arya stende lo scudiero con una coppa e lo pugnala alla pancia. Poi pugnala il Tickler più e più volte, ripetendo le domande che il Tickler faceva ai suoi prigionieri, finché il Mastino non la ferma. Arya si riprende Ago, e su ordine del Mastino finisce lo scudiero.',
+        en: '[[sandor-clegane|The Hound]] brings Arya to the inn at the crossroads. Inside, to her dismay, are [[polliver|Polliver]] and the [[tickler|Tickler]], with a pimply squire. The squire baits the Hound, who gulps down his wine. The Tickler tells the news: [[tyrion-lannister|Tyrion]]’s marriage, [[joffrey-baratheon|Joffrey]]’s death and Tyrion’s arrest, and [[gregor-clegane|Gregor]] holding Harrenhal. When the Hound refuses to go back to his brother, the Tickler throws a knife at the Hound and the fight begins. The Hound has drunk too fast and fights badly, but he cuts Polliver down. Arya knocks the squire down with a cup and stabs him in the belly. Then she stabs the Tickler over and over, asking the questions the Tickler used to ask his prisoners, until the Hound stops her. She takes back Needle, and at the Hound’s word she finishes the squire.',
+      },
+    ),
+    inBooks(
+      [40, 218],
+      { it: 'Una cabina per Braavos', en: 'A cabin for Braavos' },
+      {
+        it: 'Dopo la locanda il [[sandor-clegane|Mastino]] è gravemente ferito. Dice che andranno verso la costa a cercare una nave per la Valle. Ma le sue ferite vanno curate, e il giorno dopo cade di sella. Mentre lui giace nella febbre, Arya pensa di ucciderlo. Il Mastino si sveglia, capisce e la incita a concedergli il dono della pietà. Arya lo lascia lì e prosegue da sola fino a un porto. Nessuna nave va al Nord: l’unica è diretta a Braavos, e Arya non ha abbastanza denaro per il viaggio. Mostra al capitano la moneta che le aveva dato [[jaqen-hghar|Jaqen]] e dice “valar morghulis”, e il capitano le concede una cabina e il passaggio.',
+        en: 'After the inn [[sandor-clegane|the Hound]] is badly wounded. He says they will make for the coast to find a ship to the Vale. But his wounds need tending, and the next day he falls from his saddle. While he lies in a fever, Arya thinks about killing him. The Hound wakes, sees it, and urges her to give him the gift of mercy. She leaves him there and rides on alone to a port. No ship there sails north: the only one is bound for Braavos, and she has too little money for passage. She shows the captain the coin [[jaqen-hghar|Jaqen]] gave her and says “valar morghulis”, and the captain gives her a cabin and passage.',
       },
     ),
   ],

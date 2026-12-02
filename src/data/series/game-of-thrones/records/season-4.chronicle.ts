@@ -42,6 +42,21 @@ import { inBooks } from './chronicle'
  * Oberyn's show gate, when it names him: Tyrion VI (197) and Jaime VII (206)
  * at 31, Sansa IV and Tyrion VIII (203, 204) at 32, Tyrion IX (210) at 37,
  * and Tyrion X and Jaime IX (214, 216) at 38, after the combat they follow.
+ *
+ * Arya and the Hound (#1774) file no new character either: Arya's, Sandor's
+ * and Lommy's stories go in `season-1.chronicle.ts`, Polliver's and the
+ * Tickler's in `season-2.chronicle.ts`. The show parts the pair at Brienne's
+ * fight and lets Arya kill Polliver; the books part them after the inn at
+ * the crossroads, where the Hound kills Polliver and Arya the Tickler, and
+ * the Hound's wound turns to fever. So every story is one medium's, and none
+ * says the Hound dies. A show story sits at the Arya chapter its episode
+ * adapts: Arya XIII, 218, for 31, 37 and 40; Arya XII, 209, for 33 and for
+ * the road of 35; Cat of the Canals of A Feast for Crows, 260, for the
+ * Bloody Gate of 38 (#852). A book story sits at the episode that adapts its
+ * part: 37 for Arya XII, 31 for the inn of Arya XIII and 40 for the road
+ * after it. Rorge and Biter have no show record (#1490), so the show's 37
+ * leaves them unnamed, and the harbour and the Braavosi captain stay
+ * unnamed in both media.
  */
 export const season4Chronicles = {
   // King’s Landing (#1771).

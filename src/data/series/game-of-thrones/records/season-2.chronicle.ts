@@ -1446,6 +1446,25 @@ export const season2Chronicles = {
         en: 'Polliver, a black-bearded, balding man-at-arms of Ser [[gregor-clegane|Gregor Clegane]], took Needle from [[arya-stark|Arya]] when she was caught, and now wears it at his hip. He is one of the men marching the prisoners from the Gods Eye to Harrenhal, with [[chiswyck|Chiswyck]] and the Tickler. Arya hates him for taking her sword, and his is one of the names she whispers every night.',
       },
     ),
+    // Stage 4 (#1774): the show and the books part on who kills him, Arya in
+    // "Two Swords" (episode 31), the Hound in Arya XIII (site chapter 218),
+    // so each medium has its own story at the pair.
+    onScreen(
+      [31, 218],
+      { it: 'I colori del re', en: 'The king’s colours' },
+      {
+        it: 'Polliver e altri quattro soldati dei Lannister bevono in una taverna delle Terre dei Fiumi. Polliver porta ancora Ago, la spada che aveva tolto ad [[arya-stark|Arya]]. Quando entra il [[sandor-clegane|Mastino]] con Arya, Polliver riconosce il Mastino, ma scambia la ragazzina per la donna del Mastino. Polliver invita il Mastino a unirsi ai soldati, che portano i colori del re e si prendono ciò che vogliono. Il Mastino maledice il re, e scoppia uno scontro. Il Mastino uccide quasi tutti i soldati. Arya ferisce Polliver alla gamba da dietro e si riprende Ago. Ripete le parole che Polliver aveva detto a [[lommy|Lommy]], poi quelle che Polliver le aveva detto prendendole la spada, e solo allora Polliver la riconosce. Arya pianta Ago nella gola di Polliver, come Polliver aveva fatto con Lommy.',
+        en: 'Polliver and four other Lannister soldiers are drinking at a tavern in the Riverlands. Polliver still carries Needle, the sword he took from [[arya-stark|Arya]]. When [[sandor-clegane|the Hound]] comes in with Arya, Polliver knows the Hound but takes the girl for the Hound’s woman. Polliver invites the Hound to join the soldiers, who wear the king’s colours and take what they like. The Hound curses the king, and a fight breaks out. The Hound kills most of the soldiers. Arya cuts Polliver behind the leg and takes back Needle. She repeats the words Polliver said to [[lommy|Lommy]], then those Polliver said to her when he took her sword, and only then does Polliver know her. She drives Needle into Polliver’s throat, the way Polliver killed Lommy.',
+      },
+    ),
+    inBooks(
+      [31, 218],
+      { it: 'Alla Locanda all’Incrocio', en: 'At the crossroads inn' },
+      {
+        it: 'Polliver cavalca con il [[tickler|Tickler]] e uno scudiero brufoloso al servizio di [[gregor-clegane|Gregor Clegane]], che ha preso Harrenhal. Alla Locanda all’Incrocio trovano il fratello di Gregor, [[sandor-clegane|Sandor]], arrivato con [[arya-stark|Arya]]. Lo scudiero provoca Sandor per la sua fuga da Approdo del Re. Il Tickler racconta a Sandor le notizie del regno, e dice che Gregor preferirebbe riavere Sandor a Harrenhal. Quando Sandor rifiuta, il Tickler lancia un coltello a Sandor, e comincia lo scontro. Sandor ha bevuto troppo in fretta, ma abbatte Polliver. Arya uccide il Tickler e lo scudiero, e si riprende Ago, la spada che Polliver portava da quando gliel’aveva tolta.',
+        en: 'Polliver rides with the [[tickler|Tickler]] and a pimply squire in the service of [[gregor-clegane|Gregor Clegane]], who has taken Harrenhal. At the inn at the crossroads they find Gregor’s brother, [[sandor-clegane|Sandor]], come in with [[arya-stark|Arya]]. The squire baits Sandor about running from King’s Landing. The Tickler tells Sandor the news of the realm, and says Gregor would rather have Sandor back at Harrenhal. When Sandor refuses, the Tickler throws a knife at Sandor, and the fight begins. Sandor has drunk too fast, but he cuts Polliver down. Arya kills the Tickler and the squire, and takes back Needle, the sword Polliver had carried since he took it from her.',
+      },
+    ),
   ],
   'tickler': [
     inBooks(
@@ -1462,6 +1481,17 @@ export const season2Chronicles = {
       {
         it: "Il Tickler è il torturatore degli uomini di [[gregor-clegane|ser Gregor Clegane]] a Harrenhal. Ogni giorno interroga un prigioniero scelto da Gregor, con un topo in un secchio arroventato legato al petto, chiedendo dell’oro nascosto e della Fratellanza, e va avanti finché il prigioniero non muore. [[gendry|Gendry]] si salva quando [[tywin-lannister|Tywin]] fa smettere la tortura. [[arya-stark|Arya]] dà il nome del Tickler a [[jaqen-hghar|Jaqen H'ghar]] come prima delle tre morti, e il Tickler viene trovato nel cortile con il collo spezzato.",
         en: "The Tickler is the torturer among Ser [[gregor-clegane|Gregor Clegane]]’s men at Harrenhal. Each day he questions a prisoner Gregor picks, with a rat in a heated bucket strapped to the chest, asking about hidden gold and the Brotherhood, and goes on until the prisoner dies. [[gendry|Gendry]] is spared when [[tywin-lannister|Tywin]] stops the torture. [[arya-stark|Arya]] gives the Tickler’s name to [[jaqen-hghar|Jaqen H'ghar]] as the first of three deaths, and the Tickler is found in the courtyard with his neck broken.",
+      },
+    ),
+    // Stage 4 (#1774), the books': Arya XIII (site chapter 218), at episode
+    // 31, which adapts the fight at the inn. The show's Tickler died in
+    // stage 2, so the story is the books' alone.
+    inBooks(
+      [31, 218],
+      { it: 'Le notizie del regno', en: 'News of the realm' },
+      {
+        it: 'Il Tickler cavalca con [[polliver|Polliver]] e uno scudiero brufoloso al servizio di [[gregor-clegane|Gregor Clegane]]. Alla Locanda all’Incrocio trovano il fratello di Gregor, [[sandor-clegane|Sandor]], con [[arya-stark|Arya]]. Il Tickler racconta a Sandor le notizie: [[tyrion-lannister|Tyrion]] si è sposato, re [[joffrey-baratheon|Joffrey]] è morto e Tyrion è stato arrestato; Gregor ha preso Harrenhal, e Delta delle Acque è assediata. Gregor, dice il Tickler, preferirebbe che Sandor tornasse con loro a Harrenhal. Quando Sandor rifiuta, il Tickler lancia un coltello a Sandor, e tutti sguainano le spade. Mentre il Tickler combatte, Arya arriva alle spalle del Tickler e lo pugnala più e più volte, ripetendo le domande che il Tickler faceva ai suoi prigionieri, finché Sandor non la ferma.',
+        en: 'The Tickler rides with [[polliver|Polliver]] and a pimply squire in the service of [[gregor-clegane|Gregor Clegane]]. At the inn at the crossroads they find Gregor’s brother, [[sandor-clegane|Sandor]], with [[arya-stark|Arya]]. The Tickler tells Sandor the news: [[tyrion-lannister|Tyrion]] has married, King [[joffrey-baratheon|Joffrey]] is dead and Tyrion has been arrested; Gregor has taken Harrenhal, and Riverrun is under siege. Gregor, the Tickler says, would rather Sandor came back with them to Harrenhal. When Sandor refuses, the Tickler throws a knife at Sandor, and they all draw swords. While the Tickler is fighting, Arya comes up behind the Tickler and stabs him over and over, asking the questions the Tickler used to ask his prisoners, until Sandor stops her.',
       },
     ),
   ],
