@@ -1,11 +1,16 @@
 /**
  * Loading a chunk the page cannot do without, and reloading the page once
  * when it fails: the shared copy (`loadDictionaryOrReload`) and a series'
- * world map (`loadMapWorldOrReload`) share it, and its flag, once per tab
- * and address (#930).
+ * world map (`loadMapWorldOrReload`) share it, once per tab and address
+ * (#930). Each keeps a flag of its own: one loader's success must not clear
+ * the mark another set before reloading, or a chunk that keeps failing
+ * would reload the page forever.
  */
 
-const RELOADED = 'zs-copy-reloaded:'
+/** The shared copy's flag: the one this site has always set. */
+export const COPY_RELOADED = 'zs-copy-reloaded:'
+/** A series' world map's flag. */
+export const MAP_RELOADED = 'zs-map-reloaded:'
 
 /** The page a failed load would reload: its address, and how to reload it. */
 export interface ReloadPage {
@@ -26,27 +31,32 @@ const CURRENT_PAGE: ReloadPage = {
  * when storage is out of reach (private mode, blocked storage, the server):
  * then nothing reloads, so a reload can never loop.
  */
-function firstReload(page: ReloadPage): boolean {
+function firstReload(flag: () => string): boolean {
   try {
-    const flag = RELOADED + page.address()
-    const fresh = sessionStorage.getItem(flag) === null
-    sessionStorage.setItem(flag, '1')
+    const key = flag()
+    const fresh = sessionStorage.getItem(key) === null
+    sessionStorage.setItem(key, '1')
     return fresh
   } catch {
     return false
   }
 }
 
-function forgetReload(page: ReloadPage): void {
+function forgetReload(flag: () => string): void {
   try {
-    sessionStorage.removeItem(RELOADED + page.address())
+    sessionStorage.removeItem(flag())
   } catch {
     // Nothing was stored.
   }
 }
 
-/** The navigation a load belongs to, and the page it would reload. */
+/**
+ * Whose flag a load keeps, the navigation it belongs to, and the page it
+ * would reload.
+ */
 export interface LoadOrReloadOptions {
+  /** The loader's own flag, before the address (`COPY_RELOADED`, …). */
+  flag: string
   /** The page in the address bar unless a test hands its own. */
   page?: ReloadPage
   /** The navigation's own: once superseded, a failure only rethrows. */
@@ -69,8 +79,9 @@ export interface LoadOrReloadOptions {
  */
 export async function loadOrReload<T>(
   load: () => Promise<T>,
-  { page = CURRENT_PAGE, signal }: LoadOrReloadOptions = {},
+  { flag, page = CURRENT_PAGE, signal }: LoadOrReloadOptions,
 ): Promise<T> {
+  const key = (): string => flag + page.address()
   let loaded: T
   try {
     loaded = await load()
@@ -78,7 +89,7 @@ export async function loadOrReload<T>(
     if (signal?.aborted === true) {
       throw error
     }
-    if (!firstReload(page)) {
+    if (!firstReload(key)) {
       // eslint-disable-next-line no-console -- a broken chunk after a deploy would otherwise leave every page static without a word.
       console.error(error)
       throw error
@@ -89,7 +100,7 @@ export async function loadOrReload<T>(
       // Never settles, on purpose.
     })
   }
-  forgetReload(page)
+  forgetReload(key)
 
   return loaded
 }

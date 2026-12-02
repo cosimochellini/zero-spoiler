@@ -1,5 +1,5 @@
 import type { MapWorld } from '~/components/mapWorld'
-import { loadOrReload } from '~/lib/reloadOnce'
+import { loadOrReload, MAP_RELOADED } from '~/lib/reloadOnce'
 
 /**
  * Every series' world map, by slug, each in a chunk of its own: a reader
@@ -91,5 +91,8 @@ export async function loadMapWorldOrReload(
   slug: string,
   signal?: AbortSignal,
 ): Promise<MapWorld | null> {
-  return loadOrReload(async () => loadMapWorld(slug), { signal })
+  return loadOrReload(async () => loadMapWorld(slug), {
+    flag: MAP_RELOADED,
+    signal,
+  })
 }

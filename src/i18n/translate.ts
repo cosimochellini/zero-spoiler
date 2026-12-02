@@ -1,4 +1,4 @@
-import { loadOrReload } from '~/lib/reloadOnce'
+import { COPY_RELOADED, loadOrReload } from '~/lib/reloadOnce'
 
 import type { Locale } from './locales'
 import type {
@@ -50,7 +50,10 @@ export async function loadDictionaryOrReload(
   locale: Locale,
   signal?: AbortSignal,
 ): Promise<void> {
-  await loadOrReload(async () => loadDictionary(locale), { signal })
+  await loadOrReload(async () => loadDictionary(locale), {
+    flag: COPY_RELOADED,
+    signal,
+  })
 }
 
 /**
