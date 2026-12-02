@@ -23579,6 +23579,633 @@ const arya4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 4 (#1770), Essos and Meereen: stage 4's cards for Daenerys, Jorah,
+ * Barristan and Illyrio. The show: "Two Swords" (episode 31), "Breaker of
+ * Chains" (33), "Oathkeeper" (34), "First of His Name" (35), "Mockingbird"
+ * (37), "The Mountain and the Viper" (38) and "The Children" (40). The
+ * books: Daenerys V (chapter 201) and VI (215). No card is shared: the two
+ * media take Meereen, unmask Jorah and keep Barristan in different ways.
+ * The march ends when the city falls (34; between 201 and 215), Jorah's
+ * place at the queen's side when she banishes him (38 / 215), and the books'
+ * Arstan when he names himself Barristan (201). The show names Drogon only
+ * at 40, and the books' Mero dies at 201; the masters Daenerys crucifies at
+ * 34 are the show's alone.
+ */
+const essos4 = {
+  // Daenerys, the show
+  daeJorah31: {
+    character: 'jorah-mormont',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her knight. When one of her dragons snaps at her, he tells her no one can tame a dragon, not even its mother. On the road he tells her the masters have nailed up a slave child at every mile, a hundred and sixty-three of them.',
+      it: 'Il suo cavaliere. Quando uno dei suoi draghi le ringhia contro, le dice che nessuno può domare un drago, nemmeno la madre. Lungo la strada le spiega che i padroni hanno crocifisso un bambino schiavo a ogni miglio, centosessantatré in tutto.',
+    },
+  },
+  daeBarristan31: {
+    character: 'barristan-selmy',
+    type: { en: 'Queensguard', it: 'Guardia della regina' },
+    summary: {
+      en: 'Her old knight. He offers to send riders ahead to bury the crucified children; she has every one of them buried, but only once she has looked at each face.',
+      it: 'Il suo vecchio cavaliere. Si offre di mandare avanti degli uomini a seppellire i bambini crocifissi; lei li fa seppellire tutti, ma solo dopo averne guardato ogni volto.',
+    },
+  },
+  daeDaario31: {
+    character: 'daario-naharis',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'The sellsword who sits up all night with Grey Worm, swords held out, to settle who will ride beside her. She sends them both to the rear. Later he brings her flowers, to show her the land ahead.',
+      it: 'Il mercenario che passa la notte con Verme Grigio, le spade tese, per decidere chi le cavalcherà accanto. Lei li manda entrambi in coda. Più tardi Daario le porta dei fiori, per mostrarle la terra che hanno davanti.',
+    },
+  },
+  daeGreyWorm31: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. For keeping her waiting over his contest with Daario, she sends them both to the rear of the column.',
+      it: 'Il comandante dei suoi Immacolati. Per averla fatta aspettare con la sua sfida a Daario, lei manda entrambi in coda alla colonna.',
+    },
+  },
+  daeMissandei31: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter. On the road she tells Daenerys that Meereen would be wise to fear her coming.',
+      it: 'La sua interprete. Lungo la strada dice a Daenerys che Meereen farebbe bene a temere il suo arrivo.',
+    },
+  },
+  daeDaario33: {
+    character: 'daario-naharis',
+    type: { en: 'Champion', it: 'Campione' },
+    summary: {
+      en: 'The commander of the Second Sons. When a rider comes out of Meereen to challenge her, she lets Daario fight for her, and he kills the man in moments.',
+      it: 'Il comandante dei Secondi Figli. Quando un cavaliere esce da Meereen a sfidarla, lei lascia che sia Daario a combattere per lei, e Daario lo uccide in pochi istanti.',
+    },
+  },
+  daeJorah33: {
+    character: 'jorah-mormont',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her knight. He offers to fight Meereen’s champion for her; she refuses, because she cannot spare him.',
+      it: 'Il suo cavaliere. Si offre di affrontare il campione di Meereen per lei; lei rifiuta, perché non può fare a meno di Jorah.',
+    },
+  },
+  daeBarristan33: {
+    character: 'barristan-selmy',
+    type: { en: 'Queensguard', it: 'Guardia della regina' },
+    summary: {
+      en: 'Her old knight. He asks to be her champion against the rider from Meereen; she will not risk him.',
+      it: 'Il suo vecchio cavaliere. Chiede di essere il suo campione contro il cavaliere di Meereen; lei non vuole rischiare di perdere Barristan.',
+    },
+  },
+  daeGreyWorm33: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. He offers to fight Meereen’s champion; she will not risk him.',
+      it: 'Il comandante dei suoi Immacolati. Si offre di affrontare il campione di Meereen; lei non vuole rischiare di perdere Verme Grigio.',
+    },
+  },
+  daeGreyWorm34: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. She sends him and some of his men into Meereen dressed as slaves, with weapons for the slaves. They rise, and the city is hers.',
+      it: 'Il comandante dei suoi Immacolati. Lei manda Verme Grigio e alcuni dei suoi uomini dentro Meereen vestiti da schiavi, con armi per gli schiavi. Gli schiavi insorgono, e la città è sua.',
+    },
+  },
+  daeBarristan34: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. Once the city is hers, he urges her to show the masters mercy. She chooses justice instead, and has a hundred and sixty-three of them crucified, one for each child nailed up on the road.',
+      it: 'Il suo vecchio cavaliere. Presa la città, la esorta a mostrare clemenza ai padroni. Lei sceglie invece la giustizia, e ne fa crocifiggere centosessantatré, uno per ogni bambino inchiodato lungo la strada.',
+    },
+  },
+  daeMissandei34: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter, who teaches Grey Worm the Common Tongue.',
+      it: 'La sua interprete, che insegna la lingua comune a Verme Grigio.',
+    },
+  },
+  daeDaario35: {
+    character: 'daario-naharis',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'The commander of the Second Sons, who takes Meereen’s fleet without waiting for her orders.',
+      it: 'Il comandante dei Secondi Figli, che si impadronisce della flotta di Meereen senza aspettare i suoi ordini.',
+    },
+  },
+  daeBarristan35: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. With Meereen’s ships, he believes, she could take King’s Landing, and the old houses would rally to her. She chooses to stay and rule Meereen instead.',
+      it: 'Il suo vecchio cavaliere. Con le navi di Meereen, secondo lui, potrebbe prendere Approdo del Re, e le antiche casate si schiererebbero con lei. Lei sceglie invece di restare a governare Meereen.',
+    },
+  },
+  daeJorah35: {
+    character: 'jorah-mormont',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her knight. He warns that taking King’s Landing would not win her the rest of the Seven Kingdoms. When she hears that the masters have taken Yunkai back and a butcher has seized Astapor, she tells him she will stay and rule Meereen.',
+      it: 'Il suo cavaliere. La avverte che prendere Approdo del Re non le darebbe il resto dei Sette Regni. Quando lei viene a sapere che i padroni si sono ripresi Yunkai e che un macellaio si è impadronito di Astapor, dice a Jorah che resterà a governare Meereen.',
+    },
+  },
+  daeDaario37: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. He comes to her rooms complaining that he has no one to fight. She takes him to bed, then sends him and the Second Sons to Yunkai, where the masters have taken the city back.',
+      it: 'Il comandante dei Secondi Figli. Viene nelle stanze di Daenerys a lamentarsi di non avere nessuno da combattere. Lei lo porta a letto, poi lo manda a Yunkai con i Secondi Figli, dove i padroni si sono ripresi la città.',
+    },
+  },
+  daeJorah37: {
+    character: 'jorah-mormont',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her knight, who is not pleased to find Daario leaving her rooms. He talks her out of killing Yunkai’s masters: they will be offered a choice between her new order and death.',
+      it: 'Il suo cavaliere, a cui non piace vedere Daario uscire dalle stanze della regina. La convince a non far uccidere i padroni di Yunkai: verrà offerta loro la scelta tra il nuovo ordine di Daenerys e la morte.',
+    },
+  },
+  daeJorah38: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser. Barristan brings her a pardon Robert signed for Jorah the year they met: Jorah had spied on her for Varys. She will not forgive him, and banishes him: he has a day to leave Meereen on pain of death.',
+      it: 'Il suo più vecchio consigliere. Barristan le porta un perdono firmato da Robert per Jorah l’anno in cui si sono conosciuti: Jorah la spiava per conto di Varys. Lei non perdona Jorah e lo bandisce: ha un giorno per lasciare Meereen, pena la morte.',
+    },
+  },
+  daeBarristan38: {
+    character: 'barristan-selmy',
+    type: { en: 'Queensguard', it: 'Guardia della regina' },
+    summary: {
+      en: 'Her old knight, who brings her the pardon that proves Jorah spied on her.',
+      it: 'Il suo vecchio cavaliere, che le porta il perdono da cui risulta che Jorah la spiava.',
+    },
+  },
+  daeMissandei38: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter. After Grey Worm sees Missandei bathing, Daenerys asks her about him, and Missandei admits she has wondered about him.',
+      it: 'La sua interprete. Dopo che Verme Grigio ha visto Missandei fare il bagno, Daenerys le chiede di lui, e Missandei ammette di essersi fatta delle domande su di lui.',
+    },
+  },
+  daeDrogon40: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, the largest of her three. He burns a goatherd’s small daughter and has not been seen since. Daenerys chains his two brothers in the catacombs under the city.',
+      it: 'Il drago nero, il più grande dei suoi tre. Brucia la figlioletta di un pastore di capre e da allora nessuno lo ha più visto. Daenerys incatena i suoi due fratelli nelle catacombe sotto la città.',
+    },
+  },
+  daeBarristan40: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. When she lets an old freedman sell himself back to his master for a year, Barristan warns her that the masters will use such contracts to make slaves again.',
+      it: 'Il suo vecchio cavaliere. Quando lei permette a un vecchio liberto di rivendersi al suo padrone per un anno, Barristan la avverte che i padroni useranno quei contratti per tornare ad avere schiavi.',
+    },
+  },
+  daeMissandei40: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter. She translates for a goatherd who brings Daenerys the burned bones of his small daughter.',
+      it: 'La sua interprete. Traduce per un pastore di capre che porta a Daenerys le ossa bruciate della figlioletta.',
+    },
+  },
+  daeGreyWorm40: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. He tells her that no one has seen Drogon for three days.',
+      it: 'Il comandante dei suoi Immacolati. Le riferisce che da tre giorni nessuno ha più visto Drogon.',
+    },
+  },
+  // Daenerys, the books
+  daeBarristan201: {
+    character: 'barristan-selmy',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'The old squire Arstan, who came to her with Belwas. After he strikes Mero down with only his staff, he tells her he is Ser Barristan Selmy, once of the Kingsguard, and swears her his sword. She sends him away with Jorah.',
+      it: 'Il vecchio scudiero Arstan, venuto da lei con Belwas. Dopo aver abbattuto Mero con il solo bastone, le dice di essere ser Barristan Selmy, un tempo della Guardia reale, e le giura la sua spada. Lei lo allontana insieme a Jorah.',
+    },
+  },
+  daeJorah201: {
+    character: 'jorah-mormont',
+    type: { en: 'Dismissed knight', it: 'Cavaliere allontanato' },
+    summary: {
+      en: 'Her first knight. When Barristan names himself, Jorah tells her not to trust a man who served Robert; Barristan answers that Jorah spied on her for Varys to win a pardon. Jorah swears he has been loyal since her dragons hatched, but she sends both knights from her sight.',
+      it: 'Il suo primo cavaliere. Quando Barristan dice chi è, Jorah la avverte di non fidarsi di un uomo che ha servito Robert; Barristan risponde che Jorah la spiava per Varys, in cambio del perdono. Jorah giura di esserle fedele dalla nascita dei draghi, ma lei allontana entrambi i cavalieri.',
+    },
+  },
+  daeMero201: {
+    character: 'mero',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The captain of the Second Sons, who vanished in the fighting at Yunkai. He attacked her in the camps outside Meereen, and died there, struck down by Arstan’s staff.',
+      it: 'Il capitano dei Secondi Figli, sparito durante i combattimenti a Yunkai. L’ha aggredita negli accampamenti fuori Meereen ed è morto lì, abbattuto dal bastone di Arstan.',
+    },
+  },
+  daeBelwas201: {
+    character: 'strong-belwas',
+    type: { en: 'Champion', it: 'Campione' },
+    summary: {
+      en: 'The eunuch fighter Illyrio sent her. She sends him out against Meereen’s champion, and Belwas kills Oznak zo Pahl and cuts off his head.',
+      it: 'Il combattente eunuco che le ha mandato Illyrio. Lei lo manda contro il campione di Meereen, e Belwas uccide Oznak zo Pahl e gli taglia la testa.',
+    },
+  },
+  daeDaario201: {
+    character: 'daario-naharis',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'The Tyroshi captain of the Stormcrows. He leads her van on the march to Meereen and brings her flowers every day, and she finds herself thinking of him.',
+      it: 'Il capitano tyroshi dei Corvi della Tempesta. Guida l’avanguardia di Daenerys nella marcia su Meereen e le porta fiori ogni giorno, e lei si sorprende a pensare a Daario.',
+    },
+  },
+  daeJorah215: {
+    character: 'jorah-mormont',
+    type: { en: 'Exiled knight', it: 'Cavaliere esiliato' },
+    summary: {
+      en: 'Her first knight. He and Barristan lead the way into Meereen through the sewers and open its gates, but Jorah will not ask her forgiveness. She exiles him, and swears to have him killed if she sees him again.',
+      it: 'Il suo primo cavaliere. Jorah e Barristan aprono la strada dentro Meereen attraverso le fogne e ne spalancano le porte, ma Jorah non le chiede perdono. Lei esilia Jorah, e giura di farlo uccidere se lo rivedrà.',
+    },
+  },
+  daeBarristan215: {
+    character: 'barristan-selmy',
+    type: { en: 'Queensguard', it: 'Guardia della regina' },
+    summary: {
+      en: 'The old knight who came to her as Arstan. He tells her of her father’s madness. She forgives Barristan, and he swears his sword to her, taking it back from her own hand.',
+      it: 'Il vecchio cavaliere arrivato da lei come Arstan. Le racconta della follia del re Aerys, il padre di Daenerys. Lei perdona Barristan, che le giura la sua spada, ricevendola dalle mani di lei.',
+    },
+  },
+  daeDaario215: {
+    character: 'daario-naharis',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'The Tyroshi captain of the Stormcrows. He tells her she should have kept Jorah close or had him killed, not sent him away.',
+      it: 'Il capitano tyroshi dei Corvi della Tempesta. Le dice che avrebbe dovuto tenere Jorah vicino a sé o farlo uccidere, non mandarlo via.',
+    },
+  },
+
+  // Jorah, the show
+  jorDaenerys31: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When one of her dragons snaps at her, he tells her dragons cannot be tamed, not even by their mother. On the road he tells her of the hundred and sixty-three crucified children.',
+      it: 'La regina che serve. Quando uno dei suoi draghi le ringhia contro, le dice che i draghi non si possono domare, nemmeno dalla loro madre. Lungo la strada le parla dei centosessantatré bambini crocifissi.',
+    },
+  },
+  jorBarristan31: {
+    character: 'barristan-selmy',
+    type: { en: 'Fellow knight', it: 'Altro cavaliere' },
+    summary: {
+      en: 'Daenerys’s other knight. She gives the two of them the place at the head of the march.',
+      it: 'L’altro cavaliere di Daenerys. Lei affida a loro due il posto in testa alla colonna.',
+    },
+  },
+  jorDaario31: {
+    character: 'daario-naharis',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The sellsword, sent to the rear with Grey Worm after their contest over who would ride beside the queen.',
+      it: 'Il mercenario, mandato in coda con Verme Grigio dopo la loro sfida per decidere chi avrebbe cavalcato accanto alla regina.',
+    },
+  },
+  jorGreyWorm31: {
+    character: 'grey-worm',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The Unsullied commander, sent to the rear with Daario after their contest.',
+      it: 'Il comandante degli Immacolati, mandato in coda con Daario dopo la loro sfida.',
+    },
+  },
+  jorDaenerys33: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. Outside Meereen he offers to fight the city’s champion for her; she refuses, unwilling to lose him.',
+      it: 'La regina che serve. Fuori Meereen si offre di affrontare per lei il campione della città; lei rifiuta, perché non vuole perdere Jorah.',
+    },
+  },
+  jorBarristan33: {
+    character: 'barristan-selmy',
+    type: { en: 'Fellow knight', it: 'Altro cavaliere' },
+    summary: {
+      en: 'Daenerys’s other knight, who also offers to be her champion and is refused.',
+      it: 'L’altro cavaliere di Daenerys, che si offre anche lui come suo campione e viene respinto.',
+    },
+  },
+  daarioChampion33: {
+    character: 'daario-naharis',
+    type: { en: 'Queen’s champion', it: 'Campione della regina' },
+    summary: {
+      en: 'The commander of the Second Sons, whom Daenerys lets fight Meereen’s champion. Daario kills him at once.',
+      it: 'Il comandante dei Secondi Figli, a cui Daenerys lascia affrontare il campione di Meereen. Daario lo uccide subito.',
+    },
+  },
+  jorGreyWorm33: {
+    character: 'grey-worm',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The Unsullied commander, who also offers to be the queen’s champion and is refused.',
+      it: 'Il comandante degli Immacolati, che si offre anche lui come campione della regina e viene respinto.',
+    },
+  },
+  jorDaenerys35: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When she weighs sailing for King’s Landing, he warns that the city is not the Seven Kingdoms. He reminds her who she is, and she decides to stay and rule Meereen.',
+      it: 'La regina che serve. Quando lei pensa di salpare per Approdo del Re, Jorah la avverte che quella città non è i Sette Regni. Le ricorda chi è, e lei decide di restare a governare Meereen.',
+    },
+  },
+  jorBarristan35: {
+    character: 'barristan-selmy',
+    type: { en: 'Fellow knight', it: 'Altro cavaliere' },
+    summary: {
+      en: 'Daenerys’s other knight, who believes the old houses of Westeros would rally to her. Jorah is less sure.',
+      it: 'L’altro cavaliere di Daenerys, convinto che le antiche casate di Westeros si schiererebbero con lei. Jorah ne è meno sicuro.',
+    },
+  },
+  daarioFleet35: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword', it: 'Mercenario' },
+    summary: {
+      en: 'The commander of the Second Sons, who takes Meereen’s fleet without the queen’s orders.',
+      it: 'Il comandante dei Secondi Figli, che si impadronisce della flotta di Meereen senza un ordine della regina.',
+    },
+  },
+  jorDaenerys37: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. He finds Daario leaving her rooms, then talks her out of killing the masters who have taken Yunkai back: they will be offered a choice instead.',
+      it: 'La regina che serve. Trova Daario che esce dalle stanze di lei, poi la convince a non far uccidere i padroni che si sono ripresi Yunkai: verrà offerta loro una scelta.',
+    },
+  },
+  jorDaario37: {
+    character: 'daario-naharis',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The commander of the Second Sons. Leaving the queen’s rooms one morning, Daario lets Jorah know where he spent the night.',
+      it: 'Il comandante dei Secondi Figli. Una mattina, uscendo dalle stanze della regina, Daario fa capire a Jorah dove ha passato la notte.',
+    },
+  },
+  jorDaenerys38: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who banished him', it: 'Regina che lo ha bandito' },
+    summary: {
+      en: 'The queen he served. Barristan brings her a pardon Robert signed for Jorah the year they met, and Jorah admits he spied on her for Varys. She will not forgive him, and banishes him from Meereen.',
+      it: 'La regina che serviva. Barristan le porta un perdono firmato da Robert per Jorah l’anno in cui si sono conosciuti, e Jorah ammette di averla spiata per Varys. Lei non perdona Jorah e lo bandisce da Meereen.',
+    },
+  },
+  jorBarristan38: {
+    character: 'barristan-selmy',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'Daenerys’s other knight. Handed the pardon, Barristan confronts Jorah with it and tells him he will never be alone with the queen again.',
+      it: 'L’altro cavaliere di Daenerys. Ricevuto il perdono, Barristan lo mette davanti a Jorah e gli dice che non resterà mai più solo con la regina.',
+    },
+  },
+  jorGreyWorm38: {
+    character: 'grey-worm',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The Unsullied commander, whom Jorah has taught words of the Common Tongue.',
+      it: 'Il comandante degli Immacolati, a cui Jorah ha insegnato alcune parole della lingua comune.',
+    },
+  },
+  // Jorah, the books
+  jorDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When Arstan names himself Barristan Selmy, Barristan tells her that Jorah spied on her for Varys. Jorah says he has been loyal since her dragons hatched, but she sends both knights from her sight.',
+      it: 'La regina che serve. Quando Arstan dice di essere Barristan Selmy, Barristan le rivela che Jorah la spiava per Varys. Jorah sostiene di esserle fedele dalla nascita dei draghi, ma lei allontana entrambi i cavalieri.',
+    },
+  },
+  jorBarristan201: {
+    character: 'barristan-selmy',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The old squire Arstan, who strikes Mero down with only a staff. Jorah knows him then: Ser Barristan Selmy. Jorah warns Daenerys that Barristan served Robert; Barristan tells her Jorah spied on her.',
+      it: 'Il vecchio scudiero Arstan, che abbatte Mero con il solo bastone. Allora Jorah lo riconosce: è ser Barristan Selmy. Jorah avverte Daenerys che Barristan ha servito Robert; Barristan le dice che Jorah la spiava.',
+    },
+  },
+  jorGreyWorm201: {
+    character: 'grey-worm',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'An officer of the freed Unsullied, whom Jorah taught to command.',
+      it: 'Un ufficiale degli Immacolati liberati, a cui Jorah ha insegnato a comandare.',
+    },
+  },
+  jorBelwas201: {
+    character: 'strong-belwas',
+    type: { en: 'Queen’s champion', it: 'Campione della regina' },
+    summary: {
+      en: 'The eunuch fighter Illyrio sent, whom Jorah warned Daenerys not to trust. Before Meereen, Belwas kills the city’s champion for her.',
+      it: 'Il combattente eunuco mandato da Illyrio, di cui Jorah aveva detto a Daenerys di non fidarsi. Davanti a Meereen, Belwas uccide per lei il campione della città.',
+    },
+  },
+  jorDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who exiled him', it: 'Regina che lo ha esiliato' },
+    summary: {
+      en: 'The queen he served. After he and Barristan open Meereen’s gates from within, through the sewers, Jorah will not ask her forgiveness. She exiles him and swears to have him killed if he returns.',
+      it: 'La regina che serviva. Dopo che Jorah e Barristan hanno aperto le porte di Meereen dall’interno, passando per le fogne, Jorah non le chiede perdono. Lei lo esilia e giura di farlo uccidere se Jorah tornerà.',
+    },
+  },
+  jorBarristan215: {
+    character: 'barristan-selmy',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The old knight who exposed Jorah. Daenerys forgives Barristan and takes his sword, but exiles Jorah.',
+      it: 'Il vecchio cavaliere che ha smascherato Jorah. Daenerys perdona Barristan e accetta la sua spada, ma esilia Jorah.',
+    },
+  },
+  jorDaario215: {
+    character: 'daario-naharis',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Tyroshi captain. Daario tells Daenerys she should have kept Jorah close or had him killed, not sent him away.',
+      it: 'Il capitano tyroshi. Daario dice a Daenerys che avrebbe dovuto tenere Jorah vicino a sé o farlo uccidere, non mandarlo via.',
+    },
+  },
+
+  // Barristan, the show
+  barDaenerys31: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. On the road to Meereen he offers to send riders ahead to bury the crucified children; she will bury them only once she has looked at every face.',
+      it: 'La regina che serve. Sulla strada per Meereen si offre di mandare avanti degli uomini a seppellire i bambini crocifissi; lei li farà seppellire solo dopo averne guardato ogni volto.',
+    },
+  },
+  barJorah31: {
+    character: 'jorah-mormont',
+    type: { en: 'Fellow knight', it: 'Altro cavaliere' },
+    summary: {
+      en: 'Daenerys’s other knight. She gives the two of them the place at the head of the march.',
+      it: 'L’altro cavaliere di Daenerys. Lei affida a loro due il posto in testa alla colonna.',
+    },
+  },
+  barDaario31: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword', it: 'Mercenario' },
+    summary: {
+      en: 'The sellsword, sent to the rear with Grey Worm for keeping the queen waiting.',
+      it: 'Il mercenario, mandato in coda con Verme Grigio per aver fatto aspettare la regina.',
+    },
+  },
+  barDaenerys33: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. Outside Meereen he offers to fight the city’s champion for her; she refuses, unwilling to lose him.',
+      it: 'La regina che serve. Fuori Meereen si offre di affrontare per lei il campione della città; lei rifiuta, perché non vuole perdere Barristan.',
+    },
+  },
+  barJorah33: {
+    character: 'jorah-mormont',
+    type: { en: 'Fellow knight', it: 'Altro cavaliere' },
+    summary: {
+      en: 'Daenerys’s other knight, who also offers to be her champion and is refused.',
+      it: 'L’altro cavaliere di Daenerys, che si offre anche lui come suo campione e viene respinto.',
+    },
+  },
+  barDaenerys34: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. Once Meereen is hers, he urges mercy for the masters; she has a hundred and sixty-three of them crucified, one for each child on the road.',
+      it: 'La regina che serve. Presa Meereen, Barristan le chiede clemenza per i padroni; lei ne fa crocifiggere centosessantatré, uno per ogni bambino lungo la strada.',
+    },
+  },
+  barDaenerys35: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. He believes the old houses of Westeros would rally to her if she sailed with Meereen’s ships, but she decides to stay and rule Meereen.',
+      it: 'La regina che serve. Barristan è convinto che le antiche casate di Westeros si schiererebbero con lei se salpasse con le navi di Meereen, ma lei decide di restare a governare Meereen.',
+    },
+  },
+  barJorah35: {
+    character: 'jorah-mormont',
+    type: { en: 'Fellow knight', it: 'Altro cavaliere' },
+    summary: {
+      en: 'Daenerys’s other knight, who doubts that taking King’s Landing would win her the Seven Kingdoms.',
+      it: 'L’altro cavaliere di Daenerys, che dubita che prendere Approdo del Re le darebbe i Sette Regni.',
+    },
+  },
+  barJorah38: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Daenerys’s other knight, until a boy hands Barristan a pardon Robert signed for Jorah. Barristan confronts Jorah, who admits to the queen that he spied on her for Varys, and she banishes him from Meereen.',
+      it: 'L’altro cavaliere di Daenerys, finché un ragazzo non consegna a Barristan un perdono firmato da Robert per Jorah. Barristan affronta Jorah, che ammette davanti alla regina di averla spiata per Varys, e lei bandisce Jorah da Meereen.',
+    },
+  },
+  barDaenerys38: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. He brings her the pardon that proves Jorah spied on her, and she banishes Jorah.',
+      it: 'La regina che serve. Barristan le porta il perdono da cui risulta che Jorah la spiava, e lei bandisce Jorah.',
+    },
+  },
+  barDaenerys40: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When she lets an old freedman sell himself back to his master for a year, Barristan warns her that the masters will use such contracts to make slaves again.',
+      it: 'La regina che serve. Quando lei permette a un vecchio liberto di rivendersi al suo padrone per un anno, Barristan la avverte che i padroni useranno quei contratti per tornare ad avere schiavi.',
+    },
+  },
+  // Barristan, the books. Daenerys V (201) is where he names himself; his
+  // books page had no card from his years in Essos before it.
+  barDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he came to as Arstan, Belwas’s squire. After he strikes Mero down with his staff, he tells her who he is, asks her pardon for the deceit and swears her his sword. She sends him away with Jorah.',
+      it: 'La regina da cui è arrivato come Arstan, scudiero di Belwas. Dopo aver abbattuto Mero con il bastone, le dice chi è, le chiede perdono per l’inganno e le giura la sua spada. Lei lo allontana insieme a Jorah.',
+    },
+  },
+  barJorah201: {
+    character: 'jorah-mormont',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Daenerys’s first knight, who knows him at last. When Jorah warns her that Barristan served Robert, Barristan tells her that Jorah spied on her for Varys to win a pardon.',
+      it: 'Il primo cavaliere di Daenerys, che finalmente lo riconosce. Quando Jorah la avverte che Barristan ha servito Robert, Barristan le rivela che Jorah la spiava per Varys, in cambio del perdono.',
+    },
+  },
+  barMero201: {
+    character: 'mero',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The captain of the Second Sons, who attacked Daenerys in the camps outside Meereen. Barristan struck him down with only a staff, and Mero died.',
+      it: 'Il capitano dei Secondi Figli, che ha aggredito Daenerys negli accampamenti fuori Meereen. Barristan lo ha abbattuto con il solo bastone, e Mero è morto.',
+    },
+  },
+  barBelwas201: {
+    character: 'strong-belwas',
+    type: { en: 'Master he served', it: 'Padrone che serviva' },
+    summary: {
+      en: 'The eunuch fighter he served as squire under the name Arstan, on the voyage from Qarth and the march through Slaver’s Bay.',
+      it: 'Il combattente eunuco di cui è stato scudiero sotto il nome di Arstan, nel viaggio da Qarth e nella marcia lungo la Baia degli Schiavisti.',
+    },
+  },
+  barDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. He tells her of her father’s madness. She forgives Barristan, and he swears his sword to her, taking it from her own hand.',
+      it: 'La regina che serve. Le racconta della follia del re Aerys, il padre di Daenerys. Lei perdona Barristan, che le giura la sua spada, ricevendola dalle mani di lei.',
+    },
+  },
+  barJorah215: {
+    character: 'jorah-mormont',
+    type: { en: 'Exiled knight', it: 'Cavaliere esiliato' },
+    summary: {
+      en: 'Daenerys’s first knight, who went with him through the sewers into Meereen. Jorah will not ask her forgiveness, and she exiles him.',
+      it: 'Il primo cavaliere di Daenerys, che è entrato con lui a Meereen attraverso le fogne. Jorah non le chiede perdono, e lei lo esilia.',
+    },
+  },
+
+  // Illyrio Mopatis, the books
+  ilyDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Former guest', it: 'Ex ospite' },
+    summary: {
+      en: 'The queen he once kept in his house. The ships he sent to bring her back to Pentos took her to Slaver’s Bay instead.',
+      it: 'La regina che un tempo ospitava in casa sua. Le navi che aveva mandato a riportarla a Pentos l’hanno portata invece nella Baia degli Schiavisti.',
+    },
+  },
+  ilyBelwas201: {
+    character: 'strong-belwas',
+    type: { en: 'His man', it: 'Suo uomo' },
+    summary: {
+      en: 'The eunuch pit fighter he sent to Qarth. Belwas stays with Daenerys, and outside Meereen kills the city’s champion for her.',
+      it: 'Il combattente eunuco delle arene che ha mandato a Qarth. Belwas resta con Daenerys, e fuori Meereen uccide per lei il campione della città.',
+    },
+  },
+  ilyBarristan201: {
+    character: 'barristan-selmy',
+    type: { en: 'His man', it: 'Suo uomo' },
+    summary: {
+      en: 'The old man he sent to Qarth as Belwas’s squire, Arstan. Outside Meereen the squire tells Daenerys his true name: Ser Barristan Selmy.',
+      it: 'Il vecchio che ha mandato a Qarth come scudiero di Belwas, Arstan. Fuori Meereen lo scudiero dice a Daenerys il suo vero nome: ser Barristan Selmy.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -23847,6 +24474,123 @@ export const season1Relationships = {
         essos3.daeArstanShadow,
         essos3.daeGreyWormOfficer,
         essos3.daeGrazdan,
+      ],
+    },
+    // Stage 4 (#1770), the show: the road to Meereen ("Two Swords", 31),
+    // its champion ("Breaker of Chains", 33), its fall ("Oathkeeper", 34),
+    // her choice to rule ("First of His Name", 35), Daario and Yunkai
+    // ("Mockingbird", 37), Jorah's banishment ("The Mountain and the Viper",
+    // 38) and the dragons ("The Children", 40). The show names Drogon only
+    // at 40. Chapters only order these entries.
+    {
+      episode: 31,
+      chapter: 201,
+      source: 'episode',
+      value: [
+        essos4.daeJorah31,
+        essos4.daeBarristan31,
+        essos4.daeDaario31,
+        essos4.daeGreyWorm31,
+        essos4.daeMissandei31,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'episode',
+      value: [
+        essos4.daeDaario33,
+        essos4.daeJorah33,
+        essos4.daeBarristan33,
+        essos4.daeGreyWorm33,
+        essos4.daeMissandei31,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.daeGreyWorm34,
+        essos4.daeBarristan34,
+        essos4.daeMissandei34,
+        essos4.daeDaario33,
+        essos4.daeJorah33,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.daeJorah35,
+        essos4.daeBarristan35,
+        essos4.daeDaario35,
+        essos4.daeGreyWorm34,
+        essos4.daeMissandei34,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.daeDaario37,
+        essos4.daeJorah37,
+        essos4.daeBarristan35,
+        essos4.daeGreyWorm34,
+        essos4.daeMissandei34,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.daeJorah38,
+        essos4.daeBarristan38,
+        essos4.daeMissandei38,
+        essos4.daeDaario37,
+        essos4.daeGreyWorm34,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.daeDrogon40,
+        essos4.daeBarristan40,
+        essos4.daeMissandei40,
+        essos4.daeGreyWorm40,
+        essos4.daeJorah38,
+      ],
+    },
+    // The books: Daenerys V (201), Meereen's champion, Mero and Arstan's
+    // name; Daenerys VI (215), after the city falls. Episodes only order
+    // these entries.
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        essos4.daeBarristan201,
+        essos4.daeJorah201,
+        essos4.daeMero201,
+        essos4.daeBelwas201,
+        essos4.daeDaario201,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        essos4.daeJorah215,
+        essos4.daeBarristan215,
+        essos4.daeDaario215,
+        essos4.daeBelwas201,
+        essos3.daeGreyWormOfficer,
       ],
     },
   ],
@@ -24244,6 +24988,88 @@ export const season1Relationships = {
         essos3.jorBelwasWary,
       ],
     },
+    // Stage 4 (#1770). The show: "Two Swords" (31) to "The Mountain and
+    // the Viper" (38), where Daenerys banishes him. The books: Daenerys V
+    // (201) and VI (215), where she exiles him.
+    {
+      episode: 31,
+      chapter: 201,
+      source: 'episode',
+      value: [
+        essos4.jorDaenerys31,
+        essos4.jorBarristan31,
+        essos4.jorDaario31,
+        essos4.jorGreyWorm31,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'episode',
+      value: [
+        essos4.jorDaenerys33,
+        essos4.jorBarristan33,
+        essos4.daarioChampion33,
+        essos4.jorGreyWorm33,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.jorDaenerys35,
+        essos4.jorBarristan35,
+        essos4.daarioFleet35,
+        essos4.jorGreyWorm33,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.jorDaenerys37,
+        essos4.jorDaario37,
+        essos4.jorBarristan35,
+        essos4.jorGreyWorm33,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.jorDaenerys38,
+        essos4.jorBarristan38,
+        essos4.jorGreyWorm38,
+        essos4.jorDaario37,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        essos4.jorDaenerys201,
+        essos4.jorBarristan201,
+        essos3.jorDaarioWary,
+        essos4.jorGreyWorm201,
+        essos4.jorBelwas201,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        essos4.jorDaenerys215,
+        essos4.jorBarristan215,
+        essos4.jorDaario215,
+        essos4.jorGreyWorm201,
+        essos4.jorBelwas201,
+      ],
+    },
   ],
   // Varys is the show's alone: the book never names the man Arya overhears.
   'illyrio-mopatis': [
@@ -24309,6 +25135,18 @@ export const season1Relationships = {
       chapter: 137,
       source: 'chapter',
       value: [essos2.ilyDaenerysBelwas, essos2.ilyBelwas, essos2.ilyArstan],
+    },
+    // Stage 4 (#1770): Daenerys V (201), where Belwas kills Meereen's
+    // champion and the squire he sent names himself.
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        essos4.ilyDaenerys201,
+        essos4.ilyBelwas201,
+        essos4.ilyBarristan201,
+      ],
     },
   ],
   'irri': [
@@ -31727,6 +32565,67 @@ export const season1Relationships = {
         essos3.barMeroDead,
         essos3.barDaario,
         essos3.barJorahRival,
+      ],
+    },
+    // Stage 4 (#1770). The show: "Two Swords" (31) to "The Children" (40).
+    // The books: Daenerys V (201), where Arstan names himself, and VI (215),
+    // where she takes him back. Episodes only order the books' entries.
+    {
+      episode: 31,
+      chapter: 201,
+      source: 'episode',
+      value: [essos4.barDaenerys31, essos4.barJorah31, essos4.barDaario31],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'episode',
+      value: [essos4.barDaenerys33, essos4.barJorah33, essos4.daarioChampion33],
+    },
+    {
+      episode: 34,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.barDaenerys34, essos4.barJorah33, essos4.daarioChampion33],
+    },
+    {
+      episode: 35,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.barDaenerys35, essos4.barJorah35, essos4.daarioFleet35],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.barJorah38, essos4.barDaenerys38, essos4.daarioFleet35],
+    },
+    {
+      episode: 40,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.barDaenerys40, essos4.barJorah38, essos4.daarioFleet35],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        essos4.barDaenerys201,
+        essos4.barJorah201,
+        essos4.barMero201,
+        essos4.barBelwas201,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        essos4.barDaenerys215,
+        essos4.barJorah215,
+        essos4.barMero201,
+        essos4.barBelwas201,
       ],
     },
   ],

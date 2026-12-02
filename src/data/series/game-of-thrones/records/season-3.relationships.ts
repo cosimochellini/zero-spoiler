@@ -3058,6 +3058,299 @@ const COUSINS_BEFORE_THE_WEDDING = [
   },
 ] satisfies Timeline<Relationship[]>
 
+/**
+ * Stage 4 (#1770), Essos and Meereen: the cards of Missandei, Grey Worm,
+ * Mero and Daario Naharis. The show: "Two Swords" (episode 31) to "The
+ * Children" (40); Missandei and Grey Worm's lessons and the river are the
+ * show's alone. The books: Daenerys V (chapter 201), the war council before
+ * Meereen and Mero's attack, and Daenerys VI (215), Jorah's exile. The
+ * books' Mero dies at 201; the show's died at 28.
+ */
+const essos4 = {
+  // Missandei, the show
+  misDaenerys31: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. On the road she tells Daenerys that Meereen would be wise to fear her coming.',
+      it: 'La regina che serve. Lungo la strada dice a Daenerys che Meereen farebbe bene a temere il suo arrivo.',
+    },
+  },
+  misDaenerys34: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. Grey Worm’s men stir up Meereen’s slaves, and the city falls to Daenerys.',
+      it: 'La regina che serve. Gli uomini di Verme Grigio sollevano gli schiavi di Meereen, e la città cade nelle mani di Daenerys.',
+    },
+  },
+  misGreyWorm34: {
+    character: 'grey-worm',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The Unsullied commander, to whom she teaches the Common Tongue. Grey Worm remembers only that he was born in the Summer Isles; Missandei remembers Naath burning when she was taken.',
+      it: 'Il comandante degli Immacolati, a cui insegna la lingua comune. Verme Grigio ricorda solo di essere nato nelle Isole dell’Estate; Missandei ricorda Naath in fiamme quando è stata presa.',
+    },
+  },
+  misGreyWorm38: {
+    character: 'grey-worm',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The Unsullied commander. He sees her bathing in the river and comes to apologise; Missandei tells him she is glad he saw her.',
+      it: 'Il comandante degli Immacolati. Verme Grigio la vede fare il bagno nel fiume e poi viene a scusarsi; Missandei gli dice di essere contenta che l’abbia vista.',
+    },
+  },
+  misDaenerys38: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. After Grey Worm sees Missandei bathing, Daenerys asks whether she has wondered about him, and Missandei admits she has.',
+      it: 'La regina che serve. Dopo che Verme Grigio ha visto Missandei fare il bagno, Daenerys le chiede se si sia mai fatta domande su di lui, e Missandei ammette di sì.',
+    },
+  },
+  misDaenerys40: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. Missandei translates for a goatherd who brings Daenerys the burned bones of his small daughter.',
+      it: 'La regina che serve. Missandei traduce per un pastore di capre che porta a Daenerys le ossa bruciate della figlioletta.',
+    },
+  },
+  misGreyWorm40: {
+    character: 'grey-worm',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The Unsullied commander. They meet the queen in private about her dragons, and Grey Worm reports that no one has seen Drogon for three days.',
+      it: 'Il comandante degli Immacolati. Insieme incontrano la regina in privato per parlare dei draghi, e Verme Grigio riferisce che da tre giorni nessuno ha più visto Drogon.',
+    },
+  },
+  // Missandei, the books
+  misDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. Missandei is with her and Arstan in the camps outside Meereen when Mero attacks.',
+      it: 'La regina che serve. Missandei è con lei e con Arstan negli accampamenti fuori Meereen quando Mero aggredisce la regina.',
+    },
+  },
+  misBarristan201: {
+    character: 'barristan-selmy',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The old squire Arstan, who strikes Mero down with only a staff and then tells the queen he is Ser Barristan Selmy.',
+      it: 'Il vecchio scudiero Arstan, che abbatte Mero con il solo bastone e poi dice alla regina di essere ser Barristan Selmy.',
+    },
+  },
+  misMero201: {
+    character: 'mero',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The captain of the Second Sons, who attacked the queen in the camps. Arstan struck him down with his staff, and Mero died.',
+      it: 'Il capitano dei Secondi Figli, che ha aggredito la regina negli accampamenti. Arstan lo ha abbattuto con il bastone, e Mero è morto.',
+    },
+  },
+
+  // Grey Worm, the show
+  greDaario31: {
+    character: 'daario-naharis',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The sellsword. They sit up all night, swords held out, to settle who rides beside the queen, until she sends them both to the rear.',
+      it: 'Il mercenario. Passano la notte con le spade tese per decidere chi cavalcherà accanto alla regina, finché lei non li manda entrambi in coda.',
+    },
+  },
+  greDaenerys31: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, who sends him and Daario to the rear for keeping her waiting.',
+      it: 'La regina che serve, che manda lui e Daario in coda per averla fatta aspettare.',
+    },
+  },
+  greDaenerys34: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. She sends him into Meereen dressed as a slave, with weapons for the slaves. They rise, and the city falls to her.',
+      it: 'La regina che serve. Lo manda dentro Meereen vestito da schiavo, con armi per gli schiavi. Gli schiavi insorgono, e la città cade nelle mani di Daenerys.',
+    },
+  },
+  greMissandei34: {
+    character: 'missandei',
+    type: { en: 'Teacher', it: 'Insegnante' },
+    summary: {
+      en: 'Daenerys’s interpreter, who teaches him the Common Tongue. Missandei remembers Naath burning; Grey Worm remembers only that he was born in the Summer Isles.',
+      it: 'L’interprete di Daenerys, che gli insegna la lingua comune. Missandei ricorda Naath in fiamme; Verme Grigio ricorda solo di essere nato nelle Isole dell’Estate.',
+    },
+  },
+  greMissandei38: {
+    character: 'missandei',
+    type: { en: 'Teacher', it: 'Insegnante' },
+    summary: {
+      en: 'Daenerys’s interpreter. He sees her bathing in the river and comes to apologise; Missandei tells him she is glad he saw her.',
+      it: 'L’interprete di Daenerys. Verme Grigio la vede fare il bagno nel fiume e poi viene a scusarsi; Missandei gli dice di essere contenta che l’abbia vista.',
+    },
+  },
+  greJorah38: {
+    character: 'jorah-mormont',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The knight who has taught him words of the Common Tongue. Daenerys banishes Jorah from Meereen for spying on her.',
+      it: 'Il cavaliere che gli ha insegnato alcune parole della lingua comune. Daenerys bandisce Jorah da Meereen perché la spiava.',
+    },
+  },
+  greDaenerys40: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. After a dragon burns a goatherd’s child, he tells her that no one has seen Drogon for three days.',
+      it: 'La regina che serve. Dopo che un drago ha bruciato la figlia di un pastore di capre, Verme Grigio le riferisce che da tre giorni nessuno ha più visto Drogon.',
+    },
+  },
+  // Grey Worm, the books
+  greDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who freed the Unsullied. At her war council before Meereen he says that with a ram they would break the gate or die; she will not throw their lives away.',
+      it: 'La regina che ha liberato gli Immacolati. Al suo consiglio di guerra davanti a Meereen Verme Grigio dice che con un ariete abbatterebbero la porta o morirebbero; lei non vuole sprecare le loro vite.',
+    },
+  },
+  greDaario201: {
+    character: 'daario-naharis',
+    type: { en: 'Fellow captain', it: 'Altro capitano' },
+    summary: {
+      en: 'The Tyroshi captain, who says boiling oil is a warm bath to the Unsullied. Grey Worm answers that it would blind and kill them.',
+      it: 'Il capitano tyroshi, secondo cui per gli Immacolati l’olio bollente è un bagno caldo. Verme Grigio risponde che li accecherebbe e li ucciderebbe.',
+    },
+  },
+  greJorah201: {
+    character: 'jorah-mormont',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The knight who taught him how to command.',
+      it: 'Il cavaliere che gli ha insegnato a comandare.',
+    },
+  },
+
+  // Mero, the books. He dies at his own pin.
+  merDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he attacked', it: 'Regina che ha aggredito' },
+    summary: {
+      en: 'The queen his company fought at Yunkai. He vanished in the fighting there, then attacked her in the camps outside Meereen, and died there.',
+      it: 'La regina contro cui la sua compagnia ha combattuto a Yunkai. Mero è sparito durante i combattimenti, poi l’ha aggredita negli accampamenti fuori Meereen, e lì è morto.',
+    },
+  },
+  merBarristan201: {
+    character: 'barristan-selmy',
+    type: { en: 'Killer', it: 'Uccisore' },
+    summary: {
+      en: 'The old squire at Daenerys’s side, who struck him down with only a staff and killed him. Then the squire gave his true name: Ser Barristan Selmy.',
+      it: 'Il vecchio scudiero al fianco di Daenerys, che lo ha abbattuto e ucciso con il solo bastone. Poi lo scudiero ha detto il suo vero nome: ser Barristan Selmy.',
+    },
+  },
+
+  // Daario Naharis, the show
+  daaDaenerys31: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. After his contest with Grey Worm she sends them both to the rear. He brings her flowers, to show her the land ahead.',
+      it: 'La regina che serve. Dopo la sua sfida con Verme Grigio, lei li manda entrambi in coda. Daario le porta dei fiori, per mostrarle la terra che hanno davanti.',
+    },
+  },
+  daaGreyWorm31: {
+    character: 'grey-worm',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Unsullied commander. They sit up all night, swords held out, to settle who rides beside the queen, until she sends them both to the rear.',
+      it: 'Il comandante degli Immacolati. Passano la notte con le spade tese per decidere chi cavalcherà accanto alla regina, finché lei non li manda entrambi in coda.',
+    },
+  },
+  daaDaenerys33: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. He offers to be her champion against the rider from Meereen. She accepts, and he kills the man at once.',
+      it: 'La regina che serve. Si offre come suo campione contro il cavaliere di Meereen. Lei accetta, e Daario lo uccide subito.',
+    },
+  },
+  daaDaenerys35: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. He takes Meereen’s fleet without her orders, which annoys her.',
+      it: 'La regina che serve. Si impadronisce della flotta di Meereen senza un suo ordine, e questo la irrita.',
+    },
+  },
+  daaDaenerys37: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves. He comes to her rooms complaining that he has no one to fight. She takes him to bed, then sends him with the Second Sons to Yunkai, where the masters have taken the city back.',
+      it: 'La regina che serve. Daario va nelle stanze di lei a lamentarsi di non avere nessuno da combattere. Lei lo porta a letto, poi lo manda con i Secondi Figli a Yunkai, dove i padroni si sono ripresi la città.',
+    },
+  },
+  daaJorah37: {
+    character: 'jorah-mormont',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Daenerys’s knight. Leaving her rooms one morning, Daario lets Jorah know where he spent the night.',
+      it: 'Il cavaliere di Daenerys. Una mattina, uscendo dalle stanze di lei, Daario fa capire a Jorah dove ha passato la notte.',
+    },
+  },
+  daaJorah38: {
+    character: 'jorah-mormont',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The knight Daario met leaving the queen’s rooms. A pardon from Robert shows that Jorah spied on her for Varys, and she banishes him from Meereen.',
+      it: 'Il cavaliere che Daario ha incontrato uscendo dalle stanze della regina. Un perdono di Robert rivela che Jorah la spiava per Varys, e lei bandisce Jorah da Meereen.',
+    },
+  },
+  // Daario Naharis, the books
+  daaDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. He leads her van on the march to Meereen and brings her flowers every day.',
+      it: 'La regina che serve. Guida l’avanguardia della regina nella marcia su Meereen e le porta fiori ogni giorno.',
+    },
+  },
+  daaGreyWorm201: {
+    character: 'grey-worm',
+    type: { en: 'Fellow captain', it: 'Altro capitano' },
+    summary: {
+      en: 'An officer of the Unsullied. At the war council Daario says boiling oil is a warm bath to them; Grey Worm answers that it would blind and kill them.',
+      it: 'Un ufficiale degli Immacolati. Al consiglio di guerra Daario dice che per loro l’olio bollente è un bagno caldo; Verme Grigio risponde che li accecherebbe e li ucciderebbe.',
+    },
+  },
+  daaJorah201: {
+    character: 'jorah-mormont',
+    type: { en: 'Wary knight', it: 'Cavaliere diffidente' },
+    summary: {
+      en: 'The knight who warned Daenerys not to trust Daario.',
+      it: 'Il cavaliere che ha detto a Daenerys di non fidarsi di Daario.',
+    },
+  },
+  daaDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves, who takes Meereen. He tells her she should have kept Jorah close or had him killed, not sent him away.',
+      it: 'La regina che serve, che prende Meereen. Le dice che avrebbe dovuto tenere Jorah vicino a sé o farlo uccidere, non mandarlo via.',
+    },
+  },
+  daaJorah215: {
+    character: 'jorah-mormont',
+    type: { en: 'Exiled knight', it: 'Cavaliere esiliato' },
+    summary: {
+      en: 'The knight Daenerys exiles. Daario tells her she should have kept Jorah close or killed him.',
+      it: 'Il cavaliere che Daenerys esilia. Daario le dice che avrebbe dovuto tenere Jorah vicino a sé o ucciderlo.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -3091,6 +3384,65 @@ export const season3Relationships = {
       chapter: 171,
       source: 'chapter',
       value: [essos.misDaenerysFreed, essos.misKraznys],
+    },
+    // Stage 4 (#1770), the show: the road (31), the city's fall and her
+    // lessons to Grey Worm (34), the river (38) and the goatherd (40). The
+    // books: Daenerys V (201), Mero's attack. Each medium's other number
+    // only orders its entries.
+    {
+      episode: 31,
+      chapter: 201,
+      source: 'episode',
+      value: [
+        essos4.misDaenerys31,
+        essos.misGreyWorm,
+        essos.misDaario,
+        essos.misMero,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.misGreyWorm34,
+        essos4.misDaenerys34,
+        essos.misDaario,
+        essos.misMero,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.misGreyWorm38,
+        essos4.misDaenerys38,
+        essos.misDaario,
+        essos.misMero,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.misDaenerys40,
+        essos4.misGreyWorm40,
+        essos.misDaario,
+        essos.misMero,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        essos4.misDaenerys201,
+        essos4.misBarristan201,
+        essos4.misMero201,
+        essos.misKraznys,
+      ],
     },
   ],
   // Books only: Daenerys II and III (chapters 167 and 171), told at his
@@ -3128,6 +3480,49 @@ export const season3Relationships = {
       chapter: 186,
       source: 'chapter',
       value: [essos.greDaenerysFreed, essos.greJorahTeacher],
+    },
+    // Stage 4 (#1770), the show: the contest with Daario (31), Meereen's
+    // fall (34), the river and Jorah's banishment (38), and Drogon (40). The
+    // books: the war council of Daenerys V (201).
+    {
+      episode: 31,
+      chapter: 201,
+      source: 'episode',
+      value: [essos4.greDaario31, essos4.greDaenerys31, essos.greMissandei],
+    },
+    {
+      episode: 34,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.greDaenerys34, essos4.greMissandei34, essos4.greDaario31],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.greMissandei38,
+        essos4.greJorah38,
+        essos4.greDaenerys34,
+        essos4.greDaario31,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos4.greDaenerys40,
+        essos4.greMissandei38,
+        essos4.greJorah38,
+        essos4.greDaario31,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [essos4.greDaenerys201, essos4.greDaario201, essos4.greJorah201],
     },
   ],
   // The show keeps the gold and gives Drogon no name in this stage; the
@@ -3167,6 +3562,13 @@ export const season3Relationships = {
       source: 'chapter',
       value: [essos.merDaenerysBooks],
     },
+    // Stage 4 (#1770). Books only: Daenerys V (201), where he dies.
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [essos4.merDaenerys201, essos4.merBarristan201],
+    },
   ],
   // The show: an officer of the Second Sons, "Second Sons" (28) and "The
   // Rains of Castamere" (29). The books: a captain of the Stormcrows,
@@ -3197,6 +3599,62 @@ export const season3Relationships = {
         essos.daaDaenerysStormcrows,
         essos.daaPrendahl,
         essos.daaJorahWary,
+      ],
+    },
+    // Stage 4 (#1770). The show: "Two Swords" (31), "Breaker of Chains"
+    // (33), "First of His Name" (35), "Mockingbird" (37) and Jorah's
+    // banishment in "The Mountain and the Viper" (38). The books: Daenerys
+    // V (201) and VI (215).
+    {
+      episode: 31,
+      chapter: 201,
+      source: 'episode',
+      value: [essos4.daaDaenerys31, essos4.daaGreyWorm31],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'episode',
+      value: [essos4.daaDaenerys33, essos4.daaGreyWorm31],
+    },
+    {
+      episode: 35,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.daaDaenerys35, essos4.daaGreyWorm31],
+    },
+    {
+      episode: 37,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.daaDaenerys37, essos4.daaJorah37, essos4.daaGreyWorm31],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.daaDaenerys37, essos4.daaJorah38, essos4.daaGreyWorm31],
+    },
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        essos4.daaDaenerys201,
+        essos4.daaGreyWorm201,
+        essos4.daaJorah201,
+        essos.daaPrendahl,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        essos4.daaDaenerys215,
+        essos4.daaJorah215,
+        essos4.daaGreyWorm201,
+        essos.daaPrendahl,
       ],
     },
   ],

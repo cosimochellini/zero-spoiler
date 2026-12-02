@@ -596,7 +596,24 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
   { group: 'The Wall and beyond', issue: '#1768', owners: [] },
   { group: 'The Dreadfort', issue: '#1769', owners: [] },
-  { group: 'Essos and Meereen', issue: '#1770', owners: [] },
+  {
+    group: 'Essos and Meereen',
+    issue: '#1770',
+    owners: [
+      'oznak-zo-pahl',
+      'daenerys-targaryen',
+      'jorah-mormont',
+      'barristan-selmy',
+      'arstan-whitebeard',
+      'daario-naharis',
+      'missandei',
+      'grey-worm',
+      'mero',
+      'strong-belwas',
+      'drogon',
+      'illyrio-mopatis',
+    ],
+  },
 ]
 
 /**
@@ -1712,6 +1729,11 @@ describe.each(LOCALES)(
         expect(people('daenerys-targaryen', ch(85))).not.toContain(dragon)
         expect(people('daenerys-targaryen', ch(86))).toContain(dragon)
         expect(projected(dragon, ch(86), locale)).not.toStrictEqual([])
+        // The show names Drogon at episode 40 and his brothers in season 5;
+        // before that no dragon has a show card (#1770).
+        expect(projected(dragon, ep(39), locale)).toStrictEqual([])
+      }
+      for (const dragon of ['rhaegal', 'viserion']) {
         expect(
           projected(dragon, ep(archive.series.episodeCeiling), locale),
         ).toStrictEqual([])
@@ -2287,7 +2309,9 @@ describe.each(LOCALES)(
       expect(said('drogon', 'kraznys-mo-nakloz', ch(186))).not.toBe(
         said('drogon', 'kraznys-mo-nakloz', ch(171)),
       )
-      expect(projected('drogon', showCeiling, locale)).toStrictEqual([])
+      // His show page opens only at episode 40, with no book card (#1770).
+      expect(people('drogon', showCeiling)).not.toContain('kraznys-mo-nakloz')
+      expect(people('drogon', showCeiling)).not.toContain('grazdan-mo-eraz')
     })
 
     it('opens the books’ voyage to Astapor at chapter 152', () => {
@@ -7578,6 +7602,481 @@ describe.each(LOCALES)(
         expect(said(owner, person, mark(at))).toBeDefined()
         expect(said(owner, person, mark(at))).not.toBe(
           said(owner, person, mark(at - 1)),
+        )
+      },
+    )
+  },
+)
+
+// Essos and Meereen (#1770): Daenerys's road to Meereen, its fall and her
+// choice to rule, Jorah's banishment, Arstan's true name in the books, and
+// Meereen's champion. Each pin is checked one number before and at it.
+
+/** The bookmark at a number of one unit. */
+function markIn(unit: Source, at: number): Bookmark {
+  return unit === 'episode' ? ep(at) : ch(at)
+}
+
+describe.each(LOCALES)(
+  'Game of Thrones stage-4 Essos and Meereen revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+
+    it('opens Oznak in the books alone, at his gate', () => {
+      expect(projected('oznak-zo-pahl', ch(200), locale)).toStrictEqual([])
+      expect(people('oznak-zo-pahl', ch(201))).toStrictEqual([
+        'daenerys-targaryen',
+        'strong-belwas',
+      ])
+      expect(
+        projected('oznak-zo-pahl', ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual([])
+    })
+
+    it('opens Drogon’s show page at the episode that names him', () => {
+      expect(projected('drogon', ep(39), locale)).toStrictEqual([])
+      expect(people('drogon', ep(40))).toStrictEqual(['daenerys-targaryen'])
+      expect(people('daenerys-targaryen', ep(39))).not.toContain('drogon')
+      expect(people('daenerys-targaryen', ep(40))).toContain('drogon')
+    })
+
+    // The books' Arstan names himself Barristan in Daenerys V (201): from
+    // there the cards of the people around him name Barristan instead.
+    it.each([
+      'daenerys-targaryen',
+      'jorah-mormont',
+      'strong-belwas',
+      'illyrio-mopatis',
+    ])('ends Arstan’s disguise on %s’s books page at 201', (owner) => {
+      expect(people(owner, ch(200))).toContain('arstan-whitebeard')
+      expect(people(owner, ch(200))).not.toContain('barristan-selmy')
+      expect(people(owner, ch(201))).not.toContain('arstan-whitebeard')
+      expect(people(owner, ch(201))).toContain('barristan-selmy')
+    })
+
+    it('gives Barristan’s books page his time in Essos from 201', () => {
+      expect(people('barristan-selmy', ch(200))).toContain('joffrey-baratheon')
+      expect(people('barristan-selmy', ch(201))).not.toContain(
+        'joffrey-baratheon',
+      )
+      expect(people('barristan-selmy', ch(201))).toContain('daenerys-targaryen')
+      expect(people('arstan-whitebeard', ch(201))).toContain('mero')
+    })
+
+    // The books' Mero dies at 201 and Oznak at his gate there; every card
+    // that names either from 201 tells the death.
+    const deathWords = {
+      en: /\b(?:died|dies|dead|killed|kills)\b/iu,
+      it: /(?:mort[oaie]|muore|uccis[oaie]|uccide)/iu,
+    }
+
+    it.each([
+      { owner: 'mero', person: 'daenerys-targaryen' },
+      { owner: 'mero', person: 'barristan-selmy' },
+      { owner: 'daenerys-targaryen', person: 'mero' },
+      { owner: 'barristan-selmy', person: 'mero' },
+      { owner: 'arstan-whitebeard', person: 'mero' },
+      { owner: 'missandei', person: 'mero' },
+      { owner: 'oznak-zo-pahl', person: 'strong-belwas' },
+      { owner: 'strong-belwas', person: 'oznak-zo-pahl' },
+    ])(
+      'tells the death on $owner’s chapter 201 card for $person',
+      ({ owner, person }) => {
+        expect(said(owner, person, ch(201))).toMatch(deathWords[locale])
+      },
+    )
+
+    // Daenerys banishes Jorah at 38 in the show and exiles him at 215 in
+    // the books: from there no card on him keeps him at her side.
+    const banishWords = {
+      en: /\b(?:banish(?:es|ed)?|exiles?|exiled)\b/iu,
+      it: /(?:bandisce|bandito|esilia)/iu,
+    }
+
+    it.each([
+      { owner: 'daenerys-targaryen', person: 'jorah-mormont', unit: 'episode' },
+      { owner: 'jorah-mormont', person: 'daenerys-targaryen', unit: 'episode' },
+      { owner: 'barristan-selmy', person: 'jorah-mormont', unit: 'episode' },
+      { owner: 'daario-naharis', person: 'jorah-mormont', unit: 'episode' },
+      { owner: 'grey-worm', person: 'jorah-mormont', unit: 'episode' },
+      { owner: 'daenerys-targaryen', person: 'jorah-mormont', unit: 'chapter' },
+      { owner: 'jorah-mormont', person: 'daenerys-targaryen', unit: 'chapter' },
+      { owner: 'barristan-selmy', person: 'jorah-mormont', unit: 'chapter' },
+      { owner: 'arstan-whitebeard', person: 'jorah-mormont', unit: 'chapter' },
+      { owner: 'daario-naharis', person: 'jorah-mormont', unit: 'chapter' },
+    ] as const)(
+      'banishes Jorah on $owner’s $unit card for $person at the pin',
+      ({ owner, person, unit }) => {
+        const pin = unit === 'episode' ? 38 : 215
+        const last = unit === 'episode' ? 40 : 225
+
+        expect(said(owner, person, markIn(unit, pin - 1)) ?? '').not.toMatch(
+          banishWords[locale],
+        )
+        expect(said(owner, person, markIn(unit, pin))).toMatch(
+          banishWords[locale],
+        )
+        expect(said(owner, person, markIn(unit, last))).toMatch(
+          banishWords[locale],
+        )
+      },
+    )
+
+    it('keeps Grey Worm’s books card on Jorah off the queen’s side from 201', () => {
+      const queen = { en: /queen’s knight/iu, it: /cavaliere della regina/iu }
+
+      expect(said('grey-worm', 'jorah-mormont', ch(200))).toMatch(queen[locale])
+
+      for (const chapter of [201, 215, 225]) {
+        expect(said('grey-worm', 'jorah-mormont', ch(chapter))).not.toMatch(
+          queen[locale],
+        )
+      }
+    })
+
+    // The march ends when Meereen falls ("Oathkeeper", 34): the knights'
+    // place at its head leaves their show pages before then.
+    it('ends the march on the knights’ show pages before the city falls', () => {
+      const head = { en: /head of the march/iu, it: /in testa alla colonna/iu }
+
+      expect(said('jorah-mormont', 'barristan-selmy', ep(31))).toMatch(
+        head[locale],
+      )
+      expect(said('barristan-selmy', 'jorah-mormont', ep(31))).toMatch(
+        head[locale],
+      )
+
+      for (let episode = 33; episode <= 40; episode += 1) {
+        for (const owner of ['jorah-mormont', 'barristan-selmy']) {
+          const cards = projected(owner, ep(episode), locale)
+
+          for (const card of cards) {
+            expect(card.summary).not.toMatch(head[locale])
+          }
+        }
+      }
+    })
+
+    // She chooses to rule Meereen at 35 / 215, and gives up sailing west.
+    it('tells her choice to stay and rule at 35 and 215', () => {
+      const rule = { en: /stay and rule/iu, it: /a governare Meereen/iu }
+
+      expect(said('daenerys-targaryen', 'jorah-mormont', ep(34))).not.toMatch(
+        rule[locale],
+      )
+      expect(said('daenerys-targaryen', 'jorah-mormont', ep(35))).toMatch(
+        rule[locale],
+      )
+      expect(said('barristan-selmy', 'daenerys-targaryen', ep(35))).toMatch(
+        /Meereen/u,
+      )
+      expect(said('daario-naharis', 'daenerys-targaryen', ch(214))).not.toBe(
+        said('daario-naharis', 'daenerys-targaryen', ch(215)),
+      )
+    })
+
+    it('keeps the hundred and sixty-three crucified masters on show cards', () => {
+      const count = {
+        en: /hundred and sixty-three/iu,
+        it: /centosessantatré/iu,
+      }
+      const group = [
+        'daenerys-targaryen',
+        'jorah-mormont',
+        'barristan-selmy',
+        'arstan-whitebeard',
+        'daario-naharis',
+        'missandei',
+        'grey-worm',
+      ]
+
+      expect(said('daenerys-targaryen', 'barristan-selmy', ep(34))).toMatch(
+        count[locale],
+      )
+
+      for (const owner of group) {
+        const cards = projected(owner, ch(225), locale)
+
+        for (const card of cards) {
+          expect(card.summary).not.toMatch(count[locale])
+        }
+      }
+    })
+
+    it('keeps Missandei and Grey Worm’s lessons on show pages', () => {
+      expect(people('missandei', ep(34))).toContain('grey-worm')
+      expect(people('grey-worm', ep(34))).toContain('missandei')
+      expect(people('missandei', ch(225))).not.toContain('grey-worm')
+      expect(people('grey-worm', ch(225))).not.toContain('missandei')
+    })
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it adds
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'episode',
+        at: 31,
+        person: 'jorah-mormont',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'episode',
+        at: 40,
+        person: 'drogon',
+      },
+      { owner: 'daenerys-targaryen', unit: 'chapter', at: 201, person: 'mero' },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'chapter',
+        at: 201,
+        person: 'strong-belwas',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'chapter',
+        at: 201,
+        person: 'barristan-selmy',
+      },
+      {
+        owner: 'jorah-mormont',
+        unit: 'chapter',
+        at: 201,
+        person: 'barristan-selmy',
+      },
+      {
+        owner: 'barristan-selmy',
+        unit: 'chapter',
+        at: 201,
+        person: 'jorah-mormont',
+      },
+      {
+        owner: 'barristan-selmy',
+        unit: 'chapter',
+        at: 201,
+        person: 'strong-belwas',
+      },
+      { owner: 'arstan-whitebeard', unit: 'chapter', at: 201, person: 'mero' },
+      {
+        owner: 'daario-naharis',
+        unit: 'episode',
+        at: 37,
+        person: 'jorah-mormont',
+      },
+      {
+        owner: 'daario-naharis',
+        unit: 'chapter',
+        at: 201,
+        person: 'grey-worm',
+      },
+      {
+        owner: 'missandei',
+        unit: 'chapter',
+        at: 201,
+        person: 'barristan-selmy',
+      },
+      { owner: 'missandei', unit: 'chapter', at: 201, person: 'mero' },
+      { owner: 'grey-worm', unit: 'episode', at: 38, person: 'jorah-mormont' },
+      {
+        owner: 'grey-worm',
+        unit: 'chapter',
+        at: 201,
+        person: 'daario-naharis',
+      },
+      { owner: 'mero', unit: 'chapter', at: 201, person: 'barristan-selmy' },
+      {
+        owner: 'strong-belwas',
+        unit: 'chapter',
+        at: 201,
+        person: 'oznak-zo-pahl',
+      },
+      {
+        owner: 'strong-belwas',
+        unit: 'chapter',
+        at: 201,
+        person: 'barristan-selmy',
+      },
+      {
+        owner: 'illyrio-mopatis',
+        unit: 'chapter',
+        at: 201,
+        person: 'barristan-selmy',
+      },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at - 1))).not.toContain(person)
+        expect(people(owner, markIn(unit, at))).toContain(person)
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it rewords
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'episode',
+        at: 31,
+        person: 'barristan-selmy',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'episode',
+        at: 33,
+        person: 'daario-naharis',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'episode',
+        at: 34,
+        person: 'grey-worm',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'episode',
+        at: 35,
+        person: 'jorah-mormont',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'episode',
+        at: 37,
+        person: 'daario-naharis',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'episode',
+        at: 38,
+        person: 'jorah-mormont',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'chapter',
+        at: 201,
+        person: 'jorah-mormont',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        unit: 'chapter',
+        at: 215,
+        person: 'jorah-mormont',
+      },
+      {
+        owner: 'jorah-mormont',
+        unit: 'episode',
+        at: 33,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'jorah-mormont',
+        unit: 'episode',
+        at: 35,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'jorah-mormont',
+        unit: 'episode',
+        at: 37,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'jorah-mormont',
+        unit: 'chapter',
+        at: 215,
+        person: 'daario-naharis',
+      },
+      {
+        owner: 'barristan-selmy',
+        unit: 'episode',
+        at: 34,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'barristan-selmy',
+        unit: 'episode',
+        at: 40,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'barristan-selmy',
+        unit: 'chapter',
+        at: 215,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'arstan-whitebeard',
+        unit: 'chapter',
+        at: 201,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'arstan-whitebeard',
+        unit: 'chapter',
+        at: 215,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'daario-naharis',
+        unit: 'episode',
+        at: 35,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'daario-naharis',
+        unit: 'episode',
+        at: 38,
+        person: 'jorah-mormont',
+      },
+      {
+        owner: 'daario-naharis',
+        unit: 'chapter',
+        at: 201,
+        person: 'daenerys-targaryen',
+      },
+      { owner: 'missandei', unit: 'episode', at: 34, person: 'grey-worm' },
+      {
+        owner: 'missandei',
+        unit: 'episode',
+        at: 40,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'missandei',
+        unit: 'chapter',
+        at: 201,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'grey-worm',
+        unit: 'episode',
+        at: 34,
+        person: 'daenerys-targaryen',
+      },
+      { owner: 'grey-worm', unit: 'chapter', at: 201, person: 'jorah-mormont' },
+      { owner: 'mero', unit: 'chapter', at: 201, person: 'daenerys-targaryen' },
+      {
+        owner: 'strong-belwas',
+        unit: 'chapter',
+        at: 201,
+        person: 'daenerys-targaryen',
+      },
+      {
+        owner: 'illyrio-mopatis',
+        unit: 'chapter',
+        at: 201,
+        person: 'strong-belwas',
+      },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        expect(said(owner, person, markIn(unit, at - 1))).toBeDefined()
+        expect(said(owner, person, markIn(unit, at))).toBeDefined()
+        expect(said(owner, person, markIn(unit, at))).not.toBe(
+          said(owner, person, markIn(unit, at - 1)),
         )
       },
     )
