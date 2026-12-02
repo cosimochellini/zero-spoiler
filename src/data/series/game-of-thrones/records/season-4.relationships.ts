@@ -31,6 +31,47 @@ const kingsLanding = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Eyrie (#1765): Oswell Kettleblack, the books' alone. Sansa V (chapter
+ * 205) has him row Sansa and Dontos out to Petyr's ship; Sansa VI (212), his
+ * gate, has Petyr show him to Sansa as the Kettleblacks' father (A Wiki of
+ * Ice and Fire, Chapters 61 and 68 and Oswell Kettleblack).
+ */
+const eyrie = {
+  oswPetyr: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord he serves', it: 'Signore che serve' },
+    summary: {
+      en: 'The lord he rows for. On Petyr’s advice he sent his three sons to King’s Landing.',
+      it: 'Il signore per cui rema. Su consiglio di Petyr ha mandato i suoi tre figli ad Approdo del Re.',
+    },
+  },
+  oswSansa: {
+    character: 'sansa-stark',
+    type: { en: 'Passenger', it: 'Passeggera' },
+    summary: {
+      en: 'The girl he rows out to Petyr’s ship the night the king dies, then ashore in the Fingers. Petyr has her look at him until she knows him.',
+      it: 'La ragazza che porta in barca alla nave di Petyr la notte in cui muore il re, e poi a riva alle Dita. Petyr le fa osservare Oswell finché lei non lo riconosce.',
+    },
+  },
+  oswDontos: {
+    character: 'dontos-hollard',
+    type: { en: 'Passenger', it: 'Passeggero' },
+    summary: {
+      en: 'The fool he rows out to the ship with Sansa. There, instead of paying him, Petyr has him killed with crossbows.',
+      it: 'Il buffone che porta in barca alla nave insieme a Sansa. Lì, invece di pagarlo, Petyr lo fa uccidere a colpi di balestra.',
+    },
+  },
+  oswOsmund: {
+    character: 'osmund-kettleblack',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'One of the three sons he sent to King’s Landing, a knight in the queen’s service.',
+      it: 'Uno dei tre figli che ha mandato ad Approdo del Re, un cavaliere al servizio della regina.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season4Relationships = {
   // King's Landing (#1763). Books only: Tyrion IX (chapter 210), the trial.
   // The show has no Taena; episode 36, its trial, only orders the entry.
@@ -40,6 +81,16 @@ export const season4Relationships = {
       chapter: 210,
       source: 'chapter',
       value: [kingsLanding.taeCersei, kingsLanding.taeTyrion],
+    },
+  ],
+  // The Eyrie (#1765). Books only: Sansa VI (chapter 212), his gate. The
+  // show has no Oswell; episode 35 only orders the entry.
+  'oswell-kettleblack': [
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'chapter',
+      value: [eyrie.oswPetyr, eyrie.oswSansa, eyrie.oswDontos, eyrie.oswOsmund],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>
