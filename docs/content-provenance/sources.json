@@ -40451,6 +40451,86 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16288",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16288",
       "contentSha256": "b66d3548ce4a1f6d35741007adff8e6d9e33c8340b4b8a62fbf3c44e4aab7be1"
+    },
+    "got-en-Oznak_zo_Pahl-728350.json": {
+      "locale": "en",
+      "title": "Oznak zo Pahl",
+      "revision": 728350,
+      "revisionDate": "2026-02-05T07:32:11Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Oznak_zo_Pahl",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728350",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728350",
+      "contentSha256": "bc65a45259b2c7cdfbb48afc6d4355f897f70cbc16a5e14ad52c1e0f86959302"
+    },
+    "got-en-Hizdahr_zo_Loraq-729683.json": {
+      "locale": "en",
+      "title": "Hizdahr zo Loraq",
+      "revision": 729683,
+      "revisionDate": "2026-02-10T22:32:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Hizdahr_zo_Loraq",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=729683",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729683",
+      "contentSha256": "4611847b84847427b037fd048e219fcb4fc968770e6f4da20eeac764e531ea28"
+    },
+    "got-en-Fennesz-728057.json": {
+      "locale": "en",
+      "title": "Fennesz",
+      "revision": 728057,
+      "revisionDate": "2026-02-05T04:57:33Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Fennesz",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728057",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728057",
+      "contentSha256": "5911baf140c152732c1989805bd9ba714d32bdd21265cced113772299ba04c87"
+    },
+    "got-en-Zalla-728552.json": {
+      "locale": "en",
+      "title": "Zalla",
+      "revision": 728552,
+      "revisionDate": "2026-02-05T09:07:55Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Zalla",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728552",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728552",
+      "contentSha256": "a299c606d702e526d28cc0bb4870dbb1efd0bf776078c9de9c24598b055fd70d"
+    },
+    "got-en-Great_Masters-744838.json": {
+      "locale": "en",
+      "title": "Great Masters",
+      "revision": 744838,
+      "revisionDate": "2026-07-26T03:58:14Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Great_Masters",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=744838",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744838",
+      "contentSha256": "25c0cf086c8ad7b6cb05f2c64555214736a01256ca477ca11f5188257c8a6a94"
+    },
+    "iaf-en-Oznak_zo_Pahl-27007.json": {
+      "locale": "en",
+      "title": "Oznak zo Pahl",
+      "revision": 27007,
+      "revisionDate": "2025-01-27T23:22:26Z",
+      "url": "https://iceandfire.fandom.com/wiki/Oznak_zo_Pahl",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27007",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27007",
+      "contentSha256": "409b4a8278506dec39f5d32735ba3b8c7c1d0de941a736b203f99d371624fc3e"
+    },
+    "iaf-en-Hizdahr_zo_Loraq-26320.json": {
+      "locale": "en",
+      "title": "Hizdahr zo Loraq",
+      "revision": 26320,
+      "revisionDate": "2023-03-29T15:12:43Z",
+      "url": "https://iceandfire.fandom.com/wiki/Hizdahr_zo_Loraq",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26320",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26320",
+      "contentSha256": "a8f9ebb4e3a069e595f43a07b1e6241f35c5809cfa12cab1c9ccfb1407184d04"
+    },
+    "iaf-en-Jorah_Mormont-24790.json": {
+      "locale": "en",
+      "title": "Jorah Mormont",
+      "revision": 24790,
+      "revisionDate": "2021-04-09T13:24:52Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jorah_Mormont",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24790",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24790",
+      "contentSha256": "da1903a43c13f063650cd92aae3d37df2207a8e7e02b2731020d14682755b7bb"
     }
   }
 }

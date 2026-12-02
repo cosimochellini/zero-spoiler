@@ -110,6 +110,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jaime-lannister',
     'brienne-of-tarth',
     'podrick-payne',
+    // Essos and Meereen (#1754): the queen who stays to rule the city she
+    // took, and the knight she banishes from it.
+    'daenerys-targaryen',
+    'jorah-mormont',
   ],
 }
 
