@@ -2955,7 +2955,7 @@ const road4 = {
     type: { en: 'Rival', it: 'Rivale' },
     summary: {
       en: 'The Grand Maester, who scorns him as no maester at all. Cersei dismisses Pycelle and gives Qyburn his laboratory.',
-      it: 'Il Gran Maestro, che lo disprezza perché non è nemmeno un maestro. Cersei congeda Pycelle e affida a Qyburn il laboratorio del Gran Maestro.',
+      it: 'Il Gran Maestro, che disprezza Qyburn perché Qyburn non è nemmeno un maestro. Cersei congeda Pycelle e affida a Qyburn il laboratorio del Gran Maestro.',
     },
   },
   qybCersei40: {

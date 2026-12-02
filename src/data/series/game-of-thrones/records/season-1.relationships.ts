@@ -22763,7 +22763,7 @@ const road4 = {
     type: { en: 'Sister and lover', it: 'Sorella e amante' },
     summary: {
       en: 'His twin, who has a golden hand made for him. When he tries to kiss her she turns away: he was gone too long.',
-      it: 'La sua gemella, che gli fa fare una mano d’oro. Quando lui prova a baciarla si volta dall’altra parte: è rimasto lontano troppo a lungo.',
+      it: 'La sua gemella, che gli fa fare una mano d’oro. Quando Jaime prova a baciarla, Cersei si volta dall’altra parte: lui è rimasto lontano troppo a lungo.',
     },
   },
   jaiTywin31: {
@@ -22803,8 +22803,8 @@ const road4 = {
     character: 'joffrey-baratheon',
     type: { en: 'Late king and son', it: 'Defunto re e figlio' },
     summary: {
-      en: 'His son by Cersei, the king. Poisoned at his own wedding feast, Joffrey dies with Jaime at his side, and Cersei has Tyrion seized.',
-      it: 'Suo figlio avuto da Cersei, il re. Avvelenato al suo banchetto di nozze, Joffrey muore con Jaime al suo fianco, e Cersei fa arrestare Tyrion.',
+      en: 'His son by Cersei, the late king. Poisoned at his own wedding feast, Joffrey dies with Jaime beside him, and Cersei has Tyrion seized.',
+      it: 'Suo figlio avuto da Cersei, il re defunto. Avvelenato al proprio banchetto di nozze, Joffrey muore con Jaime accanto, e Cersei fa arrestare Tyrion.',
     },
   },
   jaiTyrion32: {
@@ -22829,7 +22829,7 @@ const road4 = {
     type: { en: 'Sister and lover', it: 'Sorella e amante' },
     summary: {
       en: 'His twin. In the sept, beside their dead son, she asks him to kill Tyrion. He refuses, and takes her there despite her protests.',
-      it: 'La sua gemella. Nel tempio, accanto al figlio morto, gli chiede di uccidere Tyrion. Lui rifiuta, e la prende lì nonostante le sue proteste.',
+      it: 'La sua gemella. Nel tempio, accanto al figlio morto, gli chiede di uccidere Tyrion. Lui rifiuta, e la prende lì nonostante le proteste di lei.',
     },
   },
   // Jaime, the show: "Oathkeeper" (34) and "First of His Name" (35).
@@ -22995,8 +22995,8 @@ const road4 = {
     character: 'joffrey-baratheon',
     type: { en: 'Late king and son', it: 'Defunto re e figlio' },
     summary: {
-      en: 'His firstborn son by Cersei, the king. On the road Jaime hears that he died at his wedding feast, and finds him lying in state in the sept.',
-      it: 'Il suo primogenito avuto da Cersei, il re. Lungo la strada Jaime viene a sapere che è morto al banchetto di nozze, e lo trova esposto nel tempio.',
+      en: 'His firstborn son by Cersei, the late king. On the road Jaime hears that he died at his wedding feast, and finds him lying in state in the sept.',
+      it: 'Il suo primogenito avuto da Cersei, il re defunto. Lungo la strada Jaime viene a sapere che è morto al banchetto di nozze, e lo trova esposto nel tempio.',
     },
   },
   jaiBrienne206: {
@@ -23111,8 +23111,8 @@ const road4 = {
     character: 'tyrion-lannister',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'His brother, condemned to die. Jaime frees him from the black cells, makes Varys find him a ship and tells him the truth about his first wife. Tyrion strikes him, claims in his anger that he did poison Joffrey, and that night kills their father.',
-      it: 'Suo fratello, condannato a morte. Jaime lo libera dalle celle nere, costringe Varys a trovargli una nave e gli racconta la verità sulla sua prima moglie. Tyrion lo colpisce, per rabbia sostiene di aver davvero avvelenato Joffrey, e quella notte uccide il loro padre.',
+      en: 'His brother, condemned to die. Jaime frees him from the black cells, makes Varys find him a ship and tells him the truth about Tyrion’s first wife. Tyrion strikes him, claims in his anger that he did poison Joffrey, and that night kills their father.',
+      it: 'Suo fratello, condannato a morte. Jaime lo libera dalle celle nere, costringe Varys a trovargli una nave e gli racconta la verità sulla prima moglie di Tyrion. Tyrion lo colpisce, per rabbia sostiene di aver davvero avvelenato Joffrey, e quella notte uccide il loro padre.',
     },
   },
   // Podrick, the show: "Two Swords" (31) and "Breaker of Chains" (33).
@@ -23145,8 +23145,8 @@ const road4 = {
     character: 'tyrion-lannister',
     type: { en: 'Former lord', it: 'Ex signore' },
     summary: {
-      en: 'The lord he served as squire, who sent him away from the city when he was accused of the king’s murder.',
-      it: 'Il signore di cui era scudiero, che lo ha mandato via dalla città quando è stato accusato dell’omicidio del re.',
+      en: 'The lord he served as squire. Accused of the king’s murder, Tyrion sent Pod away from the city.',
+      it: 'Il signore di cui era scudiero. Accusato dell’omicidio del re, Tyrion ha mandato Pod via dalla città.',
     },
   },
   podBrienne34: {
