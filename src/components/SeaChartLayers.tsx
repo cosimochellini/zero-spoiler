@@ -19,6 +19,7 @@ import {
 } from '~/components/seaChartModel'
 import { Here, RegionNames, SagaNames, Spot } from '~/components/SeaChartPins'
 import { Button } from '~/components/ui/Button'
+import { useChartWords } from '~/components/useChartWords'
 import type { ChartZoom } from '~/components/useChartZoom'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
 import type { StopView } from '~/lib/view/places'
@@ -199,7 +200,7 @@ function ZoomStep({ direction, limit, zoomBy }: ZoomStepProps): ReactElement {
  * reader.
  */
 function Words({ model, orientation, scale }: LayerProps): ReactElement {
-  const t = useT()
+  const said = useChartWords()
   const { here, world } = model
   const { box } = world
 
@@ -239,10 +240,7 @@ function Words({ model, orientation, scale }: LayerProps): ReactElement {
           box={box}
           orientation={orientation}
           port={here}
-          stage={t('places.stage', {
-            index: model.open.length,
-            total: model.total,
-          })}
+          stage={said.stage(model.open.length, model.total)}
         />
       )}
     </div>

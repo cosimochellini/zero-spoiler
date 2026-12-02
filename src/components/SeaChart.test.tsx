@@ -2,6 +2,7 @@ import { act, fireEvent, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
+import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { GAME_OF_THRONES_SERIES } from '~/lib/progress/series'
 import type { MapRegionView } from '~/lib/view/map'
@@ -476,6 +477,7 @@ const north: MapRegionView = {
 /** Draws Game of Thrones' chart across, with the regions the page sent. */
 function drawThrones(
   covered: CoveredRecord[],
+  locale: Locale = 'en',
 ): ReturnType<typeof renderWithProviders> {
   return renderWithProviders(
     <SeaChart
@@ -499,7 +501,8 @@ function drawThrones(
     />,
     {
       bookmark: ep(1),
-      path: '/game-of-thrones/en/places',
+      locale,
+      path: `/game-of-thrones/${locale}/places`,
       series: GAME_OF_THRONES_SERIES,
     },
   )
@@ -512,13 +515,57 @@ describe('a map with no route', () => {
     expect(within(stops()).getAllByRole('link')).toHaveLength(2)
     expect(within(stops()).queryAllByRole('button')).toHaveLength(0)
     expect(within(stops()).getAllByRole('listitem')).toHaveLength(2)
-    expect(screen.getByText('2 stops under fog')).toBeInTheDocument()
+    expect(screen.getByText('2 places under fog')).toBeInTheDocument()
     expect(
       screen.getAllByRole('img', {
-        name: 'Map of the places. Stop 2 of 4. King’s Landing. 2 stops under fog',
+        name: 'Map of the places. Place 2 of 4. King’s Landing. 2 places under fog',
       }),
     ).toHaveLength(1)
   })
+
+  it.each([
+    {
+      locale: 'en' as const,
+      one: '1 place under fog',
+      label:
+        'Map of the places. Place 2 of 3. King’s Landing. 1 place under fog',
+      links: ['Place 1 of 3. Winterfell', 'Place 2 of 3. King’s Landing'],
+      peek: 'Place 1 of 3',
+      title: 'Map of the places',
+    },
+    {
+      locale: 'it' as const,
+      one: '1 luogo nella nebbia',
+      label:
+        'Mappa dei luoghi. Luogo 2 di 3. King’s Landing. 1 luogo nella nebbia',
+      links: ['Luogo 1 di 3. Winterfell', 'Luogo 2 di 3. King’s Landing'],
+      peek: 'Luogo 1 di 3',
+      title: 'Mappa dei luoghi',
+    },
+  ])(
+    'counts places, not stops, in $locale',
+    async ({ label, links, locale, one, peek: stage, title }) => {
+      const user = userEvent.setup()
+      const { container } = drawThrones(fogged.slice(0, 1), locale)
+
+      expect(screen.getByText(one)).toBeInTheDocument()
+      expect(screen.getAllByRole('img', { name: label })).toHaveLength(1)
+
+      const [across] = screen.getAllByRole('list', { name: title })
+
+      expect(
+        within(across ?? container)
+          .getAllByRole('link')
+          .map((link) => link.getAttribute('aria-label')),
+      ).toStrictEqual(links)
+
+      await user.tab()
+      await user.keyboard('{Home}')
+
+      expect(peek()).toHaveTextContent(stage)
+      expect(container).not.toHaveTextContent(/\b(?:stops?|tapp[ae])\b/iu)
+    },
+  )
 
   it('moves the keys between the open stops alone', async () => {
     const user = userEvent.setup()

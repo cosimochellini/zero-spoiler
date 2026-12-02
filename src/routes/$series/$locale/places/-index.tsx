@@ -20,6 +20,7 @@ import { CatalogueSection } from '~/components/CatalogueSection'
 import { Marked } from '~/components/CharacterCard'
 import { OpenPortPlate } from '~/components/PortPlate'
 import { Button } from '~/components/ui/Button'
+import { useChartWords } from '~/components/useChartWords'
 import { usePlaceLabels } from '~/components/usePlaceLabels'
 import { useT } from '~/i18n/LocaleContext'
 import type { Translate } from '~/i18n/types'
@@ -199,14 +200,17 @@ function useGroupInView(indexRef: RefObject<HTMLDivElement | null>): number {
   )
 }
 
-/** How many stops are under fog. */
+/** How many places are under fog. */
 interface FogLineProps {
   count: number
 }
 
-/** The stops under fog, one line for all of them; nothing with none. */
+/**
+ * The places under fog, one line for all of them; nothing with none. Each
+ * series counts them in its own words (`useChartWords`).
+ */
 function FogLine({ count }: FogLineProps): null | ReactElement {
-  const t = useT()
+  const said = useChartWords()
   if (count === 0) {
     return null
   }
@@ -217,7 +221,7 @@ function FogLine({ count }: FogLineProps): null | ReactElement {
         aria-hidden="true"
         {...stylex.props(styles.fogDot)}
       />
-      {count === 1 ? t('chart.fogOne') : t('chart.fog', { count })}
+      {said.fog(count)}
     </p>
   )
 }

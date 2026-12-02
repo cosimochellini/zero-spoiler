@@ -81,7 +81,7 @@ describe('a world whose regions the server sends', () => {
         sagas: [],
         ships: [],
       },
-      (key) => key,
+      { fog: String, stage: String, title: 'title' },
       WORLD,
     )
 
