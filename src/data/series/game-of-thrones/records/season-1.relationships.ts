@@ -23579,6 +23579,192 @@ const arya4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Dreadfort (#1769): stage 4's cards for Theon and Roose Bolton. The
+ * show: "The Lion and the Rose" (32), where Roose comes home and sends
+ * Ramsay to Moat Cailin; "The Laws of Gods and Men" (36), the ironborn raid;
+ * and "The Mountain and the Viper" (38), where Moat Cailin yields and Roose
+ * legitimises Ramsay. The books tell the Dreadfort in A Dance with Dragons
+ * (Reek I and II, 284 and 292), past the stage (#852), so Theon has no book
+ * card here. Roose's book cards: Jaime VII (206), where the escort reaches
+ * King's Landing, and Jaime IX (216), where the crown legitimises Ramsay.
+ * The girls Ramsay hunts and Roose's new wife are pending (#1788), so the
+ * cards name neither.
+ */
+const dreadfort4 = {
+  // Theon, the show
+  thRamsay32: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'Roose Bolton’s bastard, whom Theon now serves as Reek. Ramsay takes Theon along when he hunts a girl with the dogs, has Theon shave him with a razor, and tells Theon that Roose stabbed Robb at the Twins.',
+      it: 'Il bastardo di Roose Bolton, che Theon ora serve con il nome di Reek. Ramsay porta Theon con sé quando dà la caccia a una ragazza con i cani, si fa radere da Theon con un rasoio e gli racconta che alle Torri Gemelle è stato Roose a pugnalare Robb.',
+    },
+  },
+  thRoose32: {
+    character: 'roose-bolton',
+    type: { en: 'Ramsay’s father', it: 'Padre di Ramsay' },
+    summary: {
+      en: 'Ramsay’s father, back at the Dreadfort. Roose is angry to find Theon flayed and broken, since he meant to trade Theon for the ironborn’s stronghold that bars the road north. Roose sends Ramsay to take it, with Theon.',
+      it: 'Il padre di Ramsay, tornato a Forte Terrore. Roose si infuria nel trovare Theon scuoiato e distrutto, perché voleva scambiare Theon con la roccaforte degli uomini di ferro che sbarra la strada verso il Nord. Manda Ramsay a prenderla, insieme a Theon.',
+    },
+  },
+  thBran32: {
+    character: 'bran-stark',
+    type: { en: 'Boy who escaped him', it: 'Ragazzo che gli è sfuggito' },
+    summary: {
+      en: 'The Stark boy who got away with Rickon. Theon admits to Roose and Ramsay that both boys are alive, and that Jon Snow may know where they went.',
+      it: 'Il ragazzo Stark fuggito insieme a Rickon. Theon ammette davanti a Roose e Ramsay che i due ragazzi sono vivi, e che Jon Snow potrebbe sapere dove sono andati.',
+    },
+  },
+  thRobb32: {
+    character: 'robb-stark',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Lord Eddard’s heir, with whom Theon grew up. Theon learns from Ramsay that Robb was killed at the Twins, stabbed in the heart by Roose, and goes on shaving Ramsay.',
+      it: 'L’erede di lord Eddard, con cui Theon è cresciuto. Theon viene a sapere da Ramsay che Robb è stato ucciso alle Torri Gemelle, pugnalato al cuore da Roose, e continua a radere Ramsay.',
+    },
+  },
+  thMyranda32: {
+    character: 'myranda',
+    type: { en: 'Ramsay’s lover', it: 'Amante di Ramsay' },
+    summary: {
+      en: 'The young woman who hunts the girl beside Ramsay. Myranda’s arrow brings the girl down, and Theon watches the dogs tear the girl apart.',
+      it: 'La ragazza che caccia la fuggitiva al fianco di Ramsay. La freccia di Myranda abbatte la fuggitiva, che i cani sbranano sotto gli occhi di Theon.',
+    },
+  },
+  thAsha36: {
+    character: 'asha-greyjoy',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who breaks into the Dreadfort with her ironborn to free him. Theon will not leave the kennels: he says his name is Reek and bites her hand. She escapes the hounds without Theon, and tells her men her brother is dead.',
+      it: 'Sua sorella, che entra a Forte Terrore con i suoi uomini di ferro per liberarlo. Theon non vuole lasciare i canili: dice di chiamarsi Reek e le morde la mano. Lei sfugge ai cani senza Theon, e ai suoi uomini dice che Theon è morto.',
+    },
+  },
+  thRamsay36: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The master Theon stayed with. Ramsay rewards Theon with a bath, then tells Theon he must pose as Theon Greyjoy to win back a castle.',
+      it: 'Il padrone da cui Theon è rimasto. Ramsay ricompensa Theon con un bagno, poi gli dice che dovrà fingersi Theon Greyjoy per riconquistare un castello.',
+    },
+  },
+  thRamsay38: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The master who sends Theon into Moat Cailin as Theon Greyjoy, to offer the ironborn safe passage home. The garrison yields, and Ramsay has every man flayed.',
+      it: 'Il padrone che manda Theon a Moat Cailin come Theon Greyjoy, per offrire agli uomini di ferro di tornare a casa sani e salvi. La guarnigione si arrende, e Ramsay fa scuoiare tutti.',
+    },
+  },
+  thRoose38: {
+    character: 'roose-bolton',
+    type: { en: 'Ramsay’s father', it: 'Padre di Ramsay' },
+    summary: {
+      en: 'Ramsay’s father, who meets them after Moat Cailin falls and hands Ramsay a decree that makes him a Bolton. Theon follows their army towards Winterfell.',
+      it: 'Il padre di Ramsay, che li raggiunge dopo la caduta di Moat Cailin e consegna a Ramsay un decreto che fa di Ramsay un Bolton. Theon segue il loro esercito verso Grande Inverno.',
+    },
+  },
+  // Roose Bolton, the show
+  rooRamsay32: {
+    character: 'ramsay-snow',
+    type: { en: 'Bastard son', it: 'Figlio bastardo' },
+    summary: {
+      en: 'His bastard son, who has flayed and broken Theon, the hostage Roose meant to trade for the ironborn’s stronghold that bars the road north. Roose sends Ramsay to take it with Theon, and will consider making Ramsay a Bolton if he succeeds.',
+      it: 'Suo figlio bastardo, che ha scuoiato e distrutto Theon, l’ostaggio che Roose voleva scambiare con la roccaforte degli uomini di ferro che sbarra la strada verso il Nord. Roose manda Ramsay a prenderla con Theon, e se Ramsay ci riesce valuterà di farne un Bolton.',
+    },
+  },
+  rooTheon32: {
+    character: 'theon-greyjoy',
+    type: { en: 'Hostage', it: 'Ostaggio' },
+    summary: {
+      en: 'Balon Greyjoy’s last son, a hostage worth trading until Ramsay broke him into Reek. Theon admits that Bran and Rickon Stark are alive.',
+      it: 'L’ultimo figlio di Balon Greyjoy, un ostaggio da scambiare finché Ramsay non lo ha ridotto a Reek. Theon ammette che Bran e Rickon Stark sono vivi.',
+    },
+  },
+  rooBran32: {
+    character: 'bran-stark',
+    type: { en: 'Stark heir', it: 'Erede Stark' },
+    summary: {
+      en: 'Robb’s brother, alive after all, like Rickon. Roose wants both boys found and killed before the North learns they live.',
+      it: 'Il fratello di Robb, vivo dopo tutto, come Rickon. Roose vuole che i due ragazzi siano trovati e uccisi prima che il Nord sappia che sono vivi.',
+    },
+  },
+  rooJaime31: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner he freed', it: 'Prigioniero che ha liberato' },
+    summary: {
+      en: 'The Kingslayer, maimed by one of Roose’s men. Roose let Jaime go home to King’s Landing, on the word that Jaime would clear Roose of the lost hand.',
+      it: 'Lo Sterminatore di re, mutilato da uno degli uomini di Roose. Roose ha lasciato tornare Jaime ad Approdo del Re, sulla parola che Jaime avrebbe scagionato Roose per la mano perduta.',
+    },
+  },
+  rooRamsay38: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who takes Moat Cailin and brings Roose its Greyjoy banner. Roose hands Ramsay a decree that makes him Ramsay Bolton, and leads the army towards Winterfell.',
+      it: 'Suo figlio, che prende Moat Cailin e porta a Roose lo stendardo dei Greyjoy che vi sventolava. Roose consegna a Ramsay un decreto che fa di lui Ramsay Bolton, e guida l’esercito verso Grande Inverno.',
+    },
+  },
+  rooTheon38: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s captive', it: 'Prigioniero di Ramsay' },
+    summary: {
+      en: 'Ramsay’s captive, sent into Moat Cailin under the name Theon Greyjoy to talk the ironborn into yielding.',
+      it: 'Il prigioniero di Ramsay, mandato a Moat Cailin con il nome di Theon Greyjoy per convincere gli uomini di ferro ad arrendersi.',
+    },
+  },
+  rooBran38: {
+    character: 'bran-stark',
+    type: { en: 'Stark heir', it: 'Erede Stark' },
+    summary: {
+      en: 'Robb’s brother. Roose has had no word of Bran or Rickon, and thinks both boys most likely dead.',
+      it: 'Il fratello di Robb. Roose non ha avuto notizie né di Bran né di Rickon, e pensa che i due ragazzi siano quasi certamente morti.',
+    },
+  },
+  // Roose Bolton, the books: Jaime VII (206) and IX (216).
+  rooJaime206: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner he freed', it: 'Prigioniero che ha liberato' },
+    summary: {
+      en: 'The Kingslayer, whom Roose sent to King’s Landing under escort. Jaime reaches the city with the Dreadfort men.',
+      it: 'Lo Sterminatore di re, che Roose ha mandato ad Approdo del Re sotto scorta. Jaime arriva in città con gli uomini di Forte Terrore.',
+    },
+  },
+  rooWalton206: {
+    character: 'steelshanks-walton',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'The captain of his two hundred Dreadfort men, who brings Jaime to King’s Landing.',
+      it: 'Il capitano dei suoi duecento uomini di Forte Terrore, che porta Jaime ad Approdo del Re.',
+    },
+  },
+  rooRamsay216: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son Ramsay, born a bastard, whom the crown legitimises in King’s Landing. A girl the court presents as Arya Stark is sent to the Dreadfort for Ramsay.',
+      it: 'Suo figlio Ramsay, nato bastardo, che la corona legittima ad Approdo del Re. Una ragazza che la corte presenta come Arya Stark viene mandata a Forte Terrore per Ramsay.',
+    },
+  },
+  rooTommen216: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The boy king, who signs the papers that name Roose Warden of the North and legitimise Roose’s son Ramsay.',
+      it: 'Il re bambino, che firma i documenti con cui Roose viene nominato Protettore del Nord e Ramsay, il figlio di Roose, viene legittimato.',
+    },
+  },
+  rooWalton216: {
+    character: 'steelshanks-walton',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'The captain of his men, who leaves King’s Landing to bring Roose the girl the court presents as Arya Stark.',
+      it: 'Il capitano dei suoi uomini, che lascia Approdo del Re per portare a Roose la ragazza che la corte presenta come Arya Stark.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -27118,6 +27304,46 @@ export const season1Relationships = {
         bran3.thBran24,
       ],
     },
+    // Stage 4 (#1769), the show alone: "The Lion and the Rose" (32), "The
+    // Laws of Gods and Men" (36) and "The Mountain and the Viper" (38). Reek
+    // I and II of A Dance with Dragons (284 and 292), past the stage, only
+    // order the entries; the raid of 36 has no book scene.
+    {
+      episode: 32,
+      chapter: 284,
+      source: 'episode',
+      value: [
+        dreadfort4.thRamsay32,
+        dreadfort4.thRoose32,
+        dreadfort4.thBran32,
+        dreadfort4.thRobb32,
+        dreadfort4.thMyranda32,
+      ],
+    },
+    {
+      episode: 36,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        dreadfort4.thAsha36,
+        dreadfort4.thRamsay36,
+        dreadfort4.thRoose32,
+        dreadfort4.thBran32,
+        dreadfort4.thRobb32,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        dreadfort4.thRamsay38,
+        dreadfort4.thRoose38,
+        dreadfort4.thAsha36,
+        dreadfort4.thRobb32,
+        dreadfort4.thBran32,
+      ],
+    },
   ],
   'luwin': [
     { episode: 1, chapter: 7, value: [north.luwEddard, north.luwCatelyn] },
@@ -27924,6 +28150,71 @@ export const season1Relationships = {
         harrenhal3.rooWalder181,
         harrenhal3.rooJaime188,
         harrenhal3.rooWalton188,
+      ],
+    },
+    // Stage 4 (#1769). The show: "Two Swords" (31), where Jaime is back in
+    // King's Landing, "The Lion and the Rose" (32) and "The Mountain and the
+    // Viper" (38); Reek II of A Dance with Dragons (292), where the books
+    // bring him north, only orders them. The books: Jaime VII (206) and IX
+    // (216); episodes 31 and 38 only order them.
+    {
+      episode: 31,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        harrenhal3.rooWalder30,
+        harrenhal3.rooRamsay30,
+        harrenhal3.rooRobb29,
+        harrenhal3.rooCatelyn29,
+        dreadfort4.rooJaime31,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        dreadfort4.rooRamsay32,
+        dreadfort4.rooTheon32,
+        dreadfort4.rooBran32,
+        dreadfort4.rooJaime31,
+        harrenhal3.rooRobb29,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        dreadfort4.rooRamsay38,
+        dreadfort4.rooTheon38,
+        dreadfort4.rooBran38,
+        dreadfort4.rooJaime31,
+        harrenhal3.rooRobb29,
+      ],
+    },
+    {
+      episode: 31,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        dreadfort4.rooJaime206,
+        dreadfort4.rooWalton206,
+        harrenhal3.rooRobb195,
+        harrenhal3.rooCatelyn195,
+        harrenhal3.rooWalder181,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        dreadfort4.rooRamsay216,
+        dreadfort4.rooWalton216,
+        dreadfort4.rooTommen216,
+        dreadfort4.rooJaime206,
+        harrenhal3.rooRobb195,
       ],
     },
   ],

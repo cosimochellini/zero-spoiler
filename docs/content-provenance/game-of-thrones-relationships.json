@@ -1212,7 +1212,10 @@
         "got-en-Dark_Wings,_Dark_Words-740180.json",
         "got-en-And_Now_His_Watch_Is_Ended-740182.json",
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
-        "got-en-Mhysa-740189.json"
+        "got-en-Mhysa-740189.json",
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-The_Laws_of_Gods_and_Men-748947.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1474,7 +1477,10 @@
         "got-en-The_Climb-740184.json",
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
-        "got-en-Mhysa-740189.json"
+        "got-en-Mhysa-740189.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1487,7 +1493,10 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_31",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_37",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
         ]
       }
     },
@@ -3230,7 +3239,8 @@
         "got-en-The_Night_Lands-740164.json",
         "got-en-What_Is_Dead_May_Never_Die-740166.json",
         "got-en-Balon_Greyjoy-728154.json",
-        "got-en-Mhysa-740189.json"
+        "got-en-Mhysa-740189.json",
+        "got-en-The_Laws_of_Gods_and_Men-748947.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3246,7 +3256,8 @@
         "got-en-The_Night_Lands-740164.json",
         "got-en-The_Prince_of_Winterfell-740172.json",
         "got-en-Yara_Greyjoy-732245.json",
-        "got-en-Mhysa-740189.json"
+        "got-en-Mhysa-740189.json",
+        "got-en-The_Laws_of_Gods_and_Men-748947.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3366,13 +3377,21 @@
       }
     },
     "ramsay-snow": {
-      "sources": ["got-en-Mhysa-740189.json"],
+      "sources": [
+        "got-en-Mhysa-740189.json",
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-The_Laws_of_Gods_and_Men-748947.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-Ramsay_Bolton-749437.json"
+      ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_16",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_35",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_66"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_66",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
         ]
       }
     },
@@ -4164,7 +4183,9 @@
     "myranda": {
       "sources": [
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
-        "got-en-Myranda-728306.json"
+        "got-en-Myranda-728306.json",
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-The_Laws_of_Gods_and_Men-748947.json"
       ]
     },
     "mance-rayder": {
