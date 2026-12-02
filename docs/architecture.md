@@ -49,8 +49,8 @@ gates.
   sends covered records only.
 - A record page and a list drawn with no bookmark are the one other exception,
   and what they open reads no request header but the cookies: a search engine
-  and a person get the same records (#1430). The places chart's orientation is
-  the one thing the `User-Agent` decides (below). `pageReader`
+  and a person get the same records (#1430). The places map's orientation is the
+  one thing the `User-Agent` decides (below). `pageReader`
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
   own first appearance, and a list (characters, places, fruits, abilities,
   ranks, the filler guide) at the end of the demo, each with `revealAt`
@@ -165,7 +165,7 @@ under `pending` with the issue that will author it
 (`docs/content-provenance/game-of-thrones-relationships.json`). No relationships
 are inferred. Character archive-order navigation and nearby recommendations have
 been retired, and so has the place page's previous and next stop; a place's map
-names the reached stops around it instead. The fruit rails remain.
+names the reached places around it instead. The fruit rails remain.
 
 The authoring contract and provenance requirements are in
 [Contributing](../CONTRIBUTING.md#authoring-relationship-selections). Selection
@@ -187,7 +187,7 @@ bookmark, shows it as it stands at its first appearance, or, told by one source
 only, as that source's reader sees it at its own threshold (#1431). No content
 or fog decision reads the `User-Agent`: a crawler and a person with no bookmark
 are sent the same records, because answering a crawler differently is cloaking
-(#1430). The one exception is layout: the places chart is drawn upright for a
+(#1430). The one exception is layout: the places map is drawn upright for a
 phone (`Mobi` in the `User-Agent`, or `Sec-CH-UA-Mobile`, with a `Vary` header;
 `src/routes/$series/$locale/places/index.tsx`), never with more or less open.
 See `src/lib/progress/requestBookmark.ts` and `pageReader` in
@@ -597,36 +597,91 @@ and reach a page only the second way. Both tables are a series' `groups` in the
 registry (`src/data/series/index.ts`), read through `groupLabel`
 (`src/server/archive/printed.server.ts`). One Piece's seas' names live in
 `src/i18n/dictionaries/one-piece/seas.ts` and reach the places page only for the
-regions its open stops open on the chart (`regionsFor`,
-`src/lib/view/chart.ts`), and a place's page or peek for its own sea. The shared
-dictionary is one chunk per locale: the root route awaits the copy of the
-address's language in `beforeLoad` (`localeOfPath`), for a locale route's page
-and for the not-found page of an address no locale route matches, and the router
-awaits it before hydrating, so a page downloads its own language only. The
-document's head preloads that chunk, so it downloads beside the entry and not
-after it (#1575): Start's manifest holds only static imports, so the build names
-the chunk (`preloadedChunks`, `vite.config.ts`) and the root route's `head`
-reads it (`preloadChunk`, `src/lib/chunks.ts`). What renders above a locale
-route (`<html lang>`, the shared shell of a not-found page) reads the language
-from the root's context, which lands with that copy, never from the router's
-location, which moves when a navigation starts. A chunk that fails to load
-reloads the page once per tab and address (a `sessionStorage` flag; without
-storage, no reload); a hovered link's preload never reloads. If it fails again,
-a page that is hydrating deliberately stays as the server rendered it, while a
-client-side navigation shows the root's own error page, which needs no
-dictionary. The privacy notice (`src/i18n/dictionaries/privacy.ts`) and the
-legal page's own copy (`legal.ts`, beside it) ship with the legal page alone.
-Copy rules live in the
+regions its open stops open on the map ([Places map](#places-map)), and a
+place's page or peek for its own sea. The shared dictionary is one chunk per
+locale: the root route awaits the copy of the address's language in `beforeLoad`
+(`localeOfPath`), for a locale route's page and for the not-found page of an
+address no locale route matches, and the router awaits it before hydrating, so a
+page downloads its own language only. The document's head preloads that chunk,
+so it downloads beside the entry and not after it (#1575): Start's manifest
+holds only static imports, so the build names the chunk (`preloadedChunks`,
+`vite.config.ts`) and the root route's `head` reads it (`preloadChunk`,
+`src/lib/chunks.ts`). What renders above a locale route (`<html lang>`, the
+shared shell of a not-found page) reads the language from the root's context,
+which lands with that copy, never from the router's location, which moves when a
+navigation starts. A chunk that fails to load reloads the page once per tab and
+address (a `sessionStorage` flag; without storage, no reload); a hovered link's
+preload never reloads. If it fails again, a page that is hydrating deliberately
+stays as the server rendered it, while a client-side navigation shows the root's
+own error page, which needs no dictionary. The privacy notice
+(`src/i18n/dictionaries/privacy.ts`) and the legal page's own copy (`legal.ts`,
+beside it) ship with the legal page alone. Copy rules live in the
 [tone-of-voice skill](../.claude/skills/tone-of-voice/SKILL.md).
 
-Game of Thrones' map (on since #1736) holds no region of its own: the server
-sends the outline of each region a reached place lies in (`regionShapesFor` on
-its archive, `src/data/series/game-of-thrones/map`), named from the series' own
-place words (`wordsOf`), and no other; the sea is named and never drawn. The map
-has no route, so a covered place has no stop on it, only the count under it. A
-place's page sends the regions of the places the reader has reached, named the
-same way (`regionNamesOf`), and its map frames the place and its region's name
-rather than the places either side of it in the story (#1737).
+## Places map
+
+A series with `features.worldMap` (One Piece, Game of Thrones;
+`src/lib/progress/series.ts`) draws a world map on its places page and on each
+place's page. One engine draws every map (`SeaChart*`, `PlaceMap`,
+`seaChartModel.ts`) and reads nothing of a series but its world, a `MapWorld`
+(`src/components/mapWorld.ts`), one of two kinds:
+
+- A `StaticWorld` carries its own regions, decor and route to the browser: One
+  Piece's (`src/components/maps/one-piece/`), whose sea names its copy ships
+  anyway. Its opening rule, `regionsFor` in `src/lib/view/chart.ts`, is read by
+  the world and the archive alike.
+- A `ServerRegionWorld` carries only the box, the fog's end, the season tints
+  and the framing; its type forbids regions and decor, since a region's id or
+  outline tells a reader where the story goes. Game of Thrones' is one
+  (`src/components/maps/game-of-thrones/`).
+
+**Loading.** Each world is a chunk of its own (`WORLDS`,
+`src/components/maps/index.ts`), so a reader downloads their own series' world
+only. The places routes' `beforeLoad` (`beforePlacesLoad`, `places/-world.ts`)
+loads it on the server and on a navigation, and the router's `hydrate` hook
+before a places page hydrates. The head links the chunk as a `modulepreload`
+(`withWorldPreload`; `MAP_CHUNKS`, `src/lib/chunks.ts`), as it does the
+dictionary (#1575). A failed load is not cached and reloads the page once per
+tab and address under its own flag (`zs-map-reloaded:`,
+`src/lib/reloadOnce.ts`); a hovered link's preload never reloads.
+
+**What the server sends.** A place's point stays on the server (`chartPointOf`
+on the archive; Game of Thrones' in
+`src/data/series/game-of-thrones/map/points.ts`) and leaves with an open stop
+only. The archive's `regionsFor` opens the regions of the reached places'
+`region` words; on Game of Thrones each word opens itself. For a server-region
+world, `regionShapesFor` returns the polygons and label points of those regions
+and no other (`namedRegionsOf`, `src/server/archive/places.server.ts`), each
+named from the series' own place words for the reached places: `wordsOf` on the
+places page, `regionNamesOf` (`printed.server.ts`) on a place's page. The sea
+(`the-seas`) is named in the index's region picker and never drawn, because its
+outline would trace every coast. One Piece's payloads carry no `regions`: its
+names come from `seasOf`.
+
+**A routeless world.** Game of Thrones' world has no `route`, so the engine
+draws no leg, tail or origin. A covered place gets no stop on the map, only the
+count under it, and the roving focus moves between open stops alone
+(`SeaChartStops.tsx`). A place's map frames the place and its region's label
+point, not its neighbours in the story (`placeMapStretch.ts`); a sea place is
+framed alone.
+
+**Cost.** Label placement is the map's costliest step. The server places names
+for the orientation it serves only (#781): `namesOf` (`seaChartNames.ts`) reads
+each orientation's scales on demand and keeps a placement by what it reads
+(#779). `scalesOf` (`chartLabels.ts`) and `layoutLabels` (`chartLabelLayout.ts`)
+are optimised and must give exactly the output of the plain algorithms:
+`src/test/slowLabelLayout.ts` keeps the old layout as the reference their test
+compares against.
+
+**Spoiler contract.** No region, name, point or outline leaves the server before
+the reader reaches a place in it, in their own unit, and a place one medium
+alone has is absent for the other's reader. A covered place sends its handle,
+kind and two thresholds. In `src/server/archive/`, `places.test.ts` pins each
+region at its first place's gate and one bookmark earlier, in both units and
+locales; `thronesMapPoints.test.ts` pins the points and the place pages; and the
+#993 sweep in `payloads.test.ts` holds what the browser draws to what the server
+sent. Only `game-of-thrones/archive.ts` imports the geometry
+(`map/regions.test.ts`).
 
 ## Extending the archive boundary
 
