@@ -8078,7 +8078,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'taena-merryweather': {
     '36:210': {
       source: KL_210,
-      note: 'Books only: Tyrion IX (site 210), cached synopsis: Taena Merryweather among the queen’s witnesses, claiming to have seen Tyrion drop something into the king’s wine. The Ice and Fire Wiki’s Taena Merryweather page: from Myr, wife of Lord Orton Merryweather, at court with the Tyrell host for Margaery’s betrothal, present when the king dies. Her gate is 36/210; episode 36, the show’s trial, orders it.',
+      note: 'Books only: Tyrion IX (site 210), cached synopsis: Taena Merryweather among the queen’s witnesses, claiming to have seen Tyrion drop something into the king’s wine. The Ice and Fire Wiki’s Taena Merryweather page, A Storm of Swords section: wife of Lord Orton Merryweather, at court with the Tyrell host for Margaery’s betrothal, present when the king dies. Her gate is 36/210; episode 36, the show’s trial, orders it.',
     },
   },
 }
