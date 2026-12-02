@@ -433,6 +433,11 @@ module holds only its heading; the heading's drawing, the two swords made from
 Ice, is in `art/seasons.ts`, and `game-of-thrones/archive.ts` leaves a season's
 heading drawing out of the archive until the season files a record.
 
+Dorne's visitors (#1748) file no record of their own: they step Oberyn Martell
+(judge at Tyrion's trial, then his champion) and Ser Gregor Clegane (the queen's
+champion), and give Qyburn the queen's service at episode 40, which the books
+tell only in Cersei II of _A Feast for Crows_ (site chapter 233, #852).
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -677,8 +682,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 3                                                                                       |
 | Line drawings          | 371, one per record and 3 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1296                                                                                    |
-| Affiliation steps      | 307                                                                                     |
+| Dated timelines        | 1297                                                                                    |
+| Affiliation steps      | 308                                                                                     |
 | Status steps           | 472                                                                                     |
 | Later visits to places | 16                                                                                      |
 

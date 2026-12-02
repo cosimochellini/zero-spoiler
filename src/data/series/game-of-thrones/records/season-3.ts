@@ -303,10 +303,39 @@ export const season3: ThronesSaga = {
     },
     'oberyn-martell': {
       relationships: season3Relationships['oberyn-martell'],
-      role: {
-        it: 'Fratello del principe di Dorne',
-        en: 'Brother of the Prince of Dorne',
-      },
+      role: [
+        {
+          episode: 31,
+          chapter: 182,
+          value: {
+            it: 'Fratello del principe di Dorne',
+            en: 'Brother of the Prince of Dorne',
+          },
+        },
+        // Stage 4 (#1748): he sits with Tywin and Mace Tyrell in judgment of
+        // Tyrion, "The Laws of Gods and Men" (episode 36) and Tyrion IX
+        // (chapter 210), where Kevan names the three judges to Tyrion.
+        {
+          episode: 36,
+          chapter: 210,
+          value: {
+            it: 'Giudice al processo di Tyrion Lannister',
+            en: 'Judge at Tyrion Lannister’s trial',
+          },
+        },
+        // He stands for Tyrion against the queen's champion: "Mockingbird"
+        // (episode 37), where he offers himself in Tyrion's cell, and Tyrion
+        // X (chapter 214), where Tyrion names him before the court. Tyrion
+        // IX (210) already has him speak of it in the cell (owner check).
+        {
+          episode: 37,
+          chapter: 214,
+          value: {
+            it: 'Campione di Tyrion Lannister nel processo per combattimento',
+            en: 'Tyrion Lannister’s champion in the trial by combat',
+          },
+        },
+      ],
       log: {
         it: 'Arriva ad Approdo del Re per le nozze del re, al posto del fratello Doran. Dice a Tyrion che vuole giustizia per la sorella Elia.',
         en: 'He comes to King’s Landing for the king’s wedding, in his brother Doran’s place. He tells Tyrion he wants justice for his sister Elia.',
@@ -1215,6 +1244,20 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Al servizio di Roose Bolton',
             en: 'In Roose Bolton’s service',
+          },
+        },
+        // Stage 4 (#1748): the queen sets him to save the Mountain from the
+        // poisoned wounds Pycelle cannot heal, in "The Children" (episode
+        // 40). The books tell the same past the stage, in Cersei II of A
+        // Feast for Crows (site chapter 233), so that later pin stands
+        // (#852). "Two Swords" (31) already has him fit Jaime's golden
+        // hand for Cersei (owner check).
+        {
+          episode: 40,
+          chapter: 233,
+          value: {
+            it: 'Al servizio della regina Cersei',
+            en: 'In Queen Cersei’s service',
           },
         },
       ],
