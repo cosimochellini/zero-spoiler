@@ -297,6 +297,10 @@ const OSWELL = `${AWOIAF}Oswell_Kettleblack`
 // Dorne’s visitors of the fourth stage (#1772): A Wiki of Ice and Fire’s
 // Ellaria Sand page, cached, for her scenes the chapter synopses leave out.
 const ELLARIA_AWOIAF = `${AWOIAF}Ellaria_Sand`
+// Arya and the Hound of the fourth stage (#1774): Arya XII and XIII of A
+// Storm of Swords, by site chapter.
+const ARYA_209 = `${ASOS_AWOIAF}65`
+const ARYA_218 = `${ASOS_AWOIAF}74`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -3171,6 +3175,38 @@ export const GAME_OF_THRONES_SOURCES = {
       source: BWB_196,
       note: 'Arya XI (site 196), cached synopsis: the riders out of the gate, the pavilions collapsing and burning, the Frey men, and “already dead”. The axe brought down upon Arya’s head is a cliffhanger whose outcome Arya XII (site 209, stage 4) tells, so the story stops before it. No book story names Robb’s killer (owner, 2026-11-28). Episode 29, where the show tells the same stretch, orders it.',
     },
+    '31:episode': {
+      source: EPISODE_31,
+      note: 'Show: the Riverlands synopsis (GOT401): Lysa in the Vale as the ransom, Arya the only thing of value since he left King’s Landing with nothing, five men at the tavern, Polliver with Needle, the invitation to rape and pillage in the king’s colours, the curse on the king, the fight, Polliver’s leg slashed and Needle into his throat, the horse and the chicken. The Sandor Clegane page (GOT401) agrees. No transcript is used. Arya XIII (site 218), which the episode adapts, orders it.',
+    },
+    '33:209': {
+      source: `${SHOW}Sandor_Clegane`,
+      note: 'Show: the Sandor Clegane page, Season 4 (GOT403): the Second Sons, the farmer and his daughter, the father wounded in the war fighting for House Tully, the shelter and food, the silver offered for his service and his agreeing, the farmer robbed, both to die by winter and the dead needing no money. Arya XII (site 209), which the episode adapts, orders it.',
+    },
+    '35:209': {
+      source: `${SHOW}Sandor_Clegane`,
+      note: 'Show: the Arya Stark page, Season 4 (GOT405): the list by the campfire, hate as a reason to keep going, his brother and one name each, the last name his; the water dancing, Syrio mocked for losing to a worthless Meryn Trant, Needle against his armour for Mycah, the backhand, learning from the living. The Sandor Clegane page (GOT405) agrees. The episode adapts no Arya chapter; Arya XII (site 209), the road to the Vale, orders it.',
+    },
+    '37:218': {
+      source: `${SHOW}Sandor_Clegane`,
+      note: 'Show: the Sandor Clegane page, Season 4 (GOT407): the mortally wounded man put out of his misery, the bite on the neck and the snapped neck, the other man known to Arya from Yoren’s wagon, the price on his head, his name asked and Needle to the heart, the remark that she learns, the festering bite stitched clumsily, the torch refused for fear of fire, Gregor and the wooden toy knight, the father’s cover-up, the wound washed. The Mockingbird synopsis (GOT407) has the news of Joffrey. Both men stay unnamed: they have no show record (#1490). Arya XIII (site 218) orders it.',
+    },
+    '38:260': {
+      source: `${SHOW}Sandor_Clegane`,
+      note: 'Show: the Sandor Clegane page, Season 4 (GOT408): nothing makes her happy, killing men like Polliver, Joffrey’s death unseen, poison a woman’s weapon and men killing with steel, stupid pride and never a great killer, his laugh, the flea bite, Arya named as Lady Lysa’s niece, the guard, Lysa dead, Sandor dumbstruck and Arya laughing at another failed ransom. The guard stays unnamed: Donnel Waynwood is the books’ record. Ordered at Cat of the Canals (site 260), the Arya chapter the episode page lists (#852).',
+    },
+    '40:episode': {
+      source: `${SHOW}Sandor_Clegane`,
+      note: 'Show: the Sandor Clegane page, Season 4 (GOT410): Brienne and Podrick, Podrick knowing him from King’s Landing, the vow to Arya’s mother, the Lannisters, the fight with swords and fists, the ear bitten, the stone, the clifftop, the broken leg, wine asked for, the plea, Mycah and Sansa, the coins taken. The Vale synopsis (GOT410) has the sword from Jaime and the family dead. The story stops where Arya walks away; no story says he dies. Arya XIII (site 218), which the episode adapts, orders it.',
+    },
+    '37:209': {
+      source: ARYA_209,
+      note: 'Books only: Arya XII (site 209), cached synopsis: the ransom to Lysa at the Eyrie, the wounded bowman from the Twins and the gift of mercy, the village in the foothills, the clans bolder and carrying steel, the turn back to the Blackfish at Riverrun, the belly for fighting since the Blackwater and his laugh. The Ice and Fire Wiki’s Sandor Clegane page has the weeks and the palisade. Episode 37, which adapts the dying man, orders it.',
+    },
+    '40:chapter': {
+      source: ARYA_218,
+      note: 'Books only: Arya XIII (site 218), cached synopsis: the inn at the crossroads, Polliver, the Tickler and the pimply squire, the insults about fleeing King’s Landing, the wine gulped, the room cleared, the news, Gregor at Harrenhal wanting him back, the refusal and the Tickler’s knife, Sandor drunk, Arya killing the Tickler and the squire, Sandor seriously wounded, a ship to the Vale. That Sandor cuts Polliver down is the Ice and Fire Wiki’s Polliver and Sandor Clegane pages. Episode 31, which adapts the fight, orders it; then the stop to tend his wounds, the fall from the saddle the next day, the fevered sleep, Arya thinking of killing him, his urging her to give him mercy, her riding on. The Ice and Fire Wiki’s Sandor Clegane page has the infected wounds and the tree beside the Trident. Neither source is used to say he dies; his presumed-dead step is at 40 / 218. Episode 40, which adapts the parting, orders it.',
+    },
   },
   'janos-slynt': {
     '4:28': {
@@ -4114,6 +4150,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}19`,
       note: 'Arya V (site 93): carried on a litter, his talk of yielding, Gendry thinking he will die, Gregor’s men led back to him, his yielding, “Think so?” and the spear through his throat. Episode 31 orders it.',
     },
+    '31:218': {
+      source: `${SHOW}Lommy`,
+      note: 'Show: the Lommy page: Hot Pie and Lommy bullying Arya over Needle until Gendry confronts them (GOT110), the dyer’s apprentice with Yoren’s recruits (GOT202), the night attack on the barn, Gendry’s bull’s-head helm, the crossbow bolt in his leg, Polliver’s hand and Needle through the throat, Arya passing the body off as Gendry (GOT203), and Arya repeating Polliver’s words and killing him with Needle at a tavern (GOT401). “Two Swords” is his show gate; Arya XIII (site 218), which it adapts, orders it.',
+    },
   },
   'jaqen-hghar': {
     '12:episode': {
@@ -4859,6 +4899,38 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:chapter': {
       source: BWB_196,
       note: 'Arya XI (site 196), cached synopsis: the gate opening and the riders, the wolf howling and the half-known music, the pavilions rigged to collapse and set on fire, the Frey men and the fight, and the Hound saying her mother and brother are already dead. The run for the castle and the axe are a cliffhanger whose outcome Arya XII (site 209, stage 4) tells, so the story stops before them. Episode 29, where the show tells the same stretch, orders it.',
+    },
+    '31:episode': {
+      source: EPISODE_31,
+      note: 'Show: the Riverlands synopsis (GOT401): the single horse, Lysa in the Vale as the ransom, Arya the only thing of value he has, the tavern, Polliver with Needle who killed Lommy, the invitation, the fight, the slashed leg, Lommy’s words and then Polliver’s own, Needle slowly into the throat, and the horse she leaves with. The Arya Stark page (GOT401) has the Hound killing most of the men. No transcript is used. Arya XIII (site 218), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '33:209': {
+      source: `${SHOW}Arya_Stark`,
+      note: 'Show: the Arya Stark page, Season 4 (GOT403): the Second Sons, the farmer and his daughter, the story of a father in the service of House Tully, the meal, the scream, the farmer beaten and the silver taken, Arya furious, both dead by winter. The Sandor Clegane page (GOT403) has Braavos and the silver offered for his service. Arya XII (site 209), which the episode adapts (its list of adapted chapters), orders it.',
+    },
+    '35:209': {
+      source: `${SHOW}Arya_Stark`,
+      note: 'Show: the Arya Stark page, Season 4 (GOT405): the list by the campfire, only the people she means to kill, Gregor and one name each, the one name left, his own; the water dancing by the river, Syrio mocked as killed by Meryn Trant, Needle against his armour for Mycah, the backhand, and learning from the living. The episode adapts no Arya chapter; Arya XII (site 209), the road to the Vale, orders it.',
+    },
+    '37:218': {
+      source: EPISODE_37,
+      note: 'Show: the Riverlands synopsis (GOT407): the dying man and the blade in the heart, the bite on the neck and the snapped neck, the second man, the news of Joffrey, Needle to the heart, the burn refused for fear of fire, Gregor and their father, the stitching. The Arya Stark page (GOT407): one of the prisoners from Yoren’s group who threatened her, his name unknown to her, the price on the Hound’s head, the Hound asking his name. Both men stay unnamed: they have no show record (#1490). Arya XIII (site 218), the last Arya chapter the episode adapts, orders it.',
+    },
+    '38:260': {
+      source: EPISODE_38,
+      note: 'Show: the Vale synopsis (GOT408): the Bloody Gate and Lysa’s death, the Hound in shock, Arya laughing. The Arya Stark page (GOT408): no satisfaction in Joffrey’s death, three days before. The Sandor Clegane page (GOT408): poison a woman’s weapon, the chicken bone, the laugh, Arya named as Lady Lysa’s niece. The guard stays unnamed: Donnel Waynwood is the books’ record. The episode page lists Cat of the Canals, A Feast for Crows chapter 34 (site 260), where Arya hears of Lysa’s death, so the story is ordered there, past the stage (#852).',
+    },
+    '40:episode': {
+      source: EPISODE_40,
+      note: 'Show: the Vale synopsis (GOT410): the water dancing, Brienne and Podrick, Podrick knowing the Hound, the vow, the sword from Jaime, the Lannisters, aunt, mother and brother dead, the fight, the stone and the cliffside, Arya hiding and the vain search, the plea, Mycah and Sansa, the money purse, the harbour, the captain, passage north refused, Braavos, the coin and the words, the cabin. The Arya Stark page (GOT410): Catelyn as the one Brienne swore to. The harbour and the captain stay unnamed (#1807). Arya XIII (site 218), which the episode adapts, orders it.',
+    },
+    '37:209': {
+      source: ARYA_209,
+      note: 'Books only: Arya XII (site 209), cached synopsis: the wolf dreams, the flat of the axe at the Twins, the ransom to Lysa at the Eyrie, her mother’s body pulled from the river, the wounded bowman of House Piper given water and the gift of mercy, the village in the foothills, the clans grown bolder with steel, the turn back to ransom her to the Blackfish at Riverrun, his belly for fighting since the Blackwater, his laugh. Episode 37, which adapts the dying man, orders it.',
+    },
+    '40:chapter': {
+      source: ARYA_218,
+      note: 'Books only: Arya XIII (site 218), cached synopsis: the inn at the crossroads, Polliver, the Tickler and a pimply squire, the squire’s insults, the wine gulped, the news of Tyrion’s marriage, Joffrey’s death and Tyrion’s imprisonment, Gregor at Harrenhal, the refusal and the knife, the cup, the Hound drunk, the squire stabbed in the belly, the Tickler stabbed over and over with his own questions, Needle recovered from Polliver, the squire finished at the Hound’s word. That the Hound kills Polliver is the Ice and Fire Wiki’s Polliver and Sandor Clegane pages. Episode 31, which adapts the fight at the inn, orders it; then the Hound seriously wounded, a ship to the Vale, the stop to tend him, the fall from the saddle, the fevered sleep, Arya thinking of killing him, his urging her to give him mercy, her leaving him, a ship bound for Braavos and none north, too little money, the coin from Jaqen, “valar morghulis”, a cabin and passage. The town and the captain stay unnamed (#1807). Neither the synopsis nor the story says he dies. Episode 40, which adapts the parting, orders it.',
     },
   },
   'jory-cassel': {
@@ -6461,6 +6533,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${ACOK_AWOIAF}26`,
       note: 'Arya VI (site 100): the black-bearded, balding Polliver wearing Needle at his hip, one of the Mountain’s men on the march with Chiswyck and the Tickler, Arya hating him for the sword.',
     },
+    '31:episode': {
+      source: EPISODE_31,
+      note: 'Show: the Riverlands synopsis (GOT401): five men, the innkeeper’s daughter, Needle still at his belt, the Hound recognised and Arya taken for his latest conquest, the invitation in the king’s colours, the curse on the king, the fight, the leg slashed from behind, Needle taken, Lommy’s words not understood, then his own words about the blade, the recognition, Needle slowly into the throat. Arya XIII (site 218), which the episode adapts, orders it.',
+    },
+    '31:chapter': {
+      source: `${BOOKS}Polliver`,
+      note: 'Books only: the Ice and Fire Wiki’s Polliver page, A Storm of Swords: under Gregor’s command, the inn, the fight, and Sandor slaying Polliver. Arya XIII (site 218), cached synopsis: the Tickler and the pimply squire, the insults, the news, Gregor wanting Sandor back at Harrenhal, the refusal and the knife, Sandor drunk, Arya killing the Tickler and the squire, Needle recovered from Polliver. Episode 31, which adapts the fight, orders it.',
+    },
   },
   'tickler': {
     '15:episode': {
@@ -6470,6 +6550,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '15:chapter': {
       source: `${ACOK_AWOIAF}26`,
       note: 'Arya VI (site 100): the ordinary-looking man who questions, helped by Chiswyck, about food, valuables and Beric Dondarrion until the prisoner dies, quieter than most on the march, almost too scary to hate. Episode 15, his show gate, orders it.',
+    },
+    '31:218': {
+      source: ARYA_218,
+      note: 'Books only: Arya XIII (site 218), cached synopsis: the Tickler with Polliver and a pimply squire at the inn at the crossroads, the news of Tyrion’s marriage, Joffrey’s death and Tyrion’s imprisonment, Harrenhal taken by Gregor, Riverrun under siege, Gregor wanting Sandor back at Harrenhal, the refusal and the knife, swords drawn, Arya stabbing him over and over with the questions he once asked his victims until Sandor stops her. Episode 31, which adapts the fight, orders it.',
     },
   },
   'chiswyck': {
