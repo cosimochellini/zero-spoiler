@@ -142,3 +142,27 @@ itself here:
 - `wiki:pairs`, `archive:table` and `art:shots` read One Piece only. Check
   every pair by hand against both wikis and the owner's own copies of the
   books and the show, or mark it "not viewed" in the PR.
+
+## World map
+
+The places map's regions are line art of the same hand, in
+`src/data/series/game-of-thrones/map/regions.ts` (#1734). The tests hold the
+geometry (polygons, shared borders, the box, the server boundary); these
+rules are the owner's.
+
+- **Your own drawing** (#1732). Draw the coasts by eye, recognisable and never
+  surveyed. No map from the books, the show or a wiki goes under your shapes,
+  as a trace or as a grid to copy points from.
+- **Detailed coasts, natural proportions** (#1791). Each coast is many points
+  a few px apart, with its bays, capes, estuaries and islands, so it reads as
+  a shore drawn by hand. The continents keep their own proportions: nothing
+  is stretched to fill the box.
+- **One region per dossier word.** Each `region` a place dossier uses is one
+  land, so it opens alone. Its label point sits inside it; an archipelago's
+  sits on its largest island (Great Wyk for the Iron Islands).
+- **The sea is never drawn** (owner, 2026-12-02). `the-seas` has no shape:
+  the water's outline would trace every coast and show lands nobody has
+  reached. A sea place gets a point and a name, and the water stays fog.
+- **The sheet.** Render the whole map and every land alone over the fog for
+  the owner, and put it in the pull request
+  (`docs/media/game-of-thrones-map-sheet.svg`).
