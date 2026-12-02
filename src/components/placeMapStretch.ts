@@ -25,12 +25,12 @@ export function isIn(at: Point, crop: Rect): boolean {
 }
 
 /** What the stretch is framed on: the regions drawn, and the world. */
-interface StretchOfOptions {
+export interface StretchOfOptions {
   regions: MapRegionView[]
   world: MapWorld
 }
 
-interface StretchOfResult {
+export interface StretchOfResult {
   crop: Rect
   /** Where the fog tail starts: the last stop the ship sails to. */
   from: Point

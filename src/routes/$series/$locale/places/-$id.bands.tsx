@@ -53,6 +53,30 @@ function mapOf(detail: PlaceDetail): null | PlaceMap {
     : { chart: detail.chart, name: detail.slot.record.name }
 }
 
+/** What the map band says: the place's number, and the line on the map. */
+interface BandWords {
+  lede: string
+  stage: string
+}
+
+/**
+ * The band's words. Game of Thrones has no route: its places are numbered
+ * as places, not stops, and its map frames what lies around the place, so
+ * it says so in its own words (#1737).
+ */
+function useBandWords({ index, total }: PlaceDetail): BandWords {
+  const t = useT()
+  const thrones = useSeriesT('game-of-thrones')
+  const position = { index: index + 1, total }
+
+  return thrones === undefined ?
+      { lede: t('place.mapLede'), stage: t('places.stage', position) }
+    : {
+        lede: thrones('place.mapAround'),
+        stage: thrones('place.order', position),
+      }
+}
+
 /** A place's page. */
 export interface MapBandProps {
   detail: PlaceDetail
@@ -64,20 +88,13 @@ export interface MapBandProps {
  * comes back to it. Under fog there is no map, nor the line about it: where
  * a place lies is what the fog is for, so only the number stays. A series
  * with no world map (`features.worldMap`) has no map to be on, so the stop
- * number is the band's title. Game of Thrones has no route: its places are
- * numbered as places, not stops, and its map frames what lies around the
- * place, so the band says so in its own words.
+ * number is the band's title.
  */
 export function MapBand({ detail }: MapBandProps): ReactElement {
   const t = useT()
-  const thrones = useSeriesT('game-of-thrones')
   const titleId = useId()
   const worldMap = useWorldMap()
-  const position = { index: detail.index + 1, total: detail.total }
-  const stage =
-    thrones === undefined ?
-      t('places.stage', position)
-    : thrones('place.order', position)
+  const { lede, stage } = useBandWords(detail)
   const map = mapOf(detail)
 
   return (
@@ -95,13 +112,7 @@ export function MapBand({ detail }: MapBandProps): ReactElement {
         {worldMap ?
           <p {...stylex.props(styles.position)}>{stage}</p>
         : null}
-        {map === null ? null : (
-          <p {...stylex.props(page.lede)}>
-            {thrones === undefined ?
-              t('place.mapLede')
-            : thrones('place.mapAround')}
-          </p>
-        )}
+        {map === null ? null : <p {...stylex.props(page.lede)}>{lede}</p>}
         <Visits visits={detail.visits} />
       </div>
       {map === null ? null : (
