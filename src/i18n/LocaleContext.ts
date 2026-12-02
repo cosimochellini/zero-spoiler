@@ -79,7 +79,7 @@ export function useSeriesT(
 
 /**
  * What a component only one series' pages reach is given, or a throw: the
- * fruits, the filler guide, the ships and the world map are One Piece's, and
+ * fruits, the filler guide and the ships are One Piece's, and
  * their routes answer 404 for any other series, so reaching one elsewhere is
  * a routing bug, not a page to draw.
  */

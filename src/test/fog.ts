@@ -50,22 +50,105 @@ function named(
   says: (key: string) => boolean,
   found = new Set<string>(),
 ): Set<string> {
-  if (payload === null || typeof payload !== 'object') {
-    return found
-  }
-
-  const isList = Array.isArray(payload)
-  for (const [key, value] of Object.entries(payload)) {
-    if (!isList) {
-      found.add(key)
-    }
-    if (typeof value === 'string' && says(key)) {
-      found.add(value)
-    }
-    named(value, says, found)
+  if (payload !== null && typeof payload === 'object') {
+    walkKept(payload, namedKeptBy(says), {
+      into: found,
+      walk: (own) => {
+        namedOwn(payload, says, own)
+      },
+    })
   }
 
   return found
+}
+
+/** What one level of a payload names, and what each value under it does. */
+function namedOwn(
+  payload: object,
+  says: (key: string) => boolean,
+  own: Set<string>,
+): void {
+  const isList = Array.isArray(payload)
+  for (const [key, value] of Object.entries(payload)) {
+    if (!isList) {
+      own.add(key)
+    }
+    if (typeof value === 'string' && says(key)) {
+      own.add(value)
+    }
+    named(value, says, own)
+  }
+}
+
+/**
+ * How long a list is before what it holds is kept. A world map's outlines
+ * come with every page that draws them, the very same lists each time, and
+ * walking their thousands of points on every page made the sweep crawl
+ * (#1736): what a list holds is worked out once, by the list itself.
+ */
+const LONG = 4
+
+/** What a walk finds, kept by the list it was found under. */
+interface Kept<T> {
+  /** An empty find. */
+  fresh: () => T
+  kept: WeakMap<object, T>
+  /** Adds one find to another. */
+  merge: (into: T, from: T) => void
+}
+
+/** Where a walk puts what it finds, and the walk of one level. */
+interface Walk<T> {
+  into: T
+  walk: (own: T) => void
+}
+
+/**
+ * Walks a value into `into`: a list `LONG` or longer once, its find kept
+ * by the list and added again each time the same list comes back, and
+ * anything else every time.
+ */
+function walkKept<T>(
+  value: object,
+  { fresh, kept, merge }: Kept<T>,
+  { into, walk }: Walk<T>,
+): void {
+  if (!Array.isArray(value) || value.length < LONG) {
+    walk(into)
+    return
+  }
+  let own = kept.get(value)
+  if (own === undefined) {
+    own = fresh()
+    walk(own)
+    kept.set(value, own)
+  }
+  merge(into, own)
+}
+
+/** Adds one set of strings to another. */
+function mergeSets(into: Set<string>, from: Set<string>): void {
+  for (const string of from) {
+    into.add(string)
+  }
+}
+
+/** What long lists name, by the key test that read them. */
+const namedKept = new Map<(key: string) => boolean, Kept<Set<string>>>()
+
+/** The finds kept for one key test. */
+function namedKeptBy(says: (key: string) => boolean): Kept<Set<string>> {
+  let kept = namedKept.get(says)
+  if (kept === undefined) {
+    kept = {
+      fresh: () => new Set<string>(),
+      kept: new WeakMap(),
+      merge: mergeSets,
+    }
+    namedKept.set(says, kept)
+  }
+
+  return kept
 }
 
 /**
@@ -76,18 +159,30 @@ const MATCHED_BY = 'aliases'
 
 /** Every alias a payload lists for a search, however deeply nested. */
 function aliasesIn(payload: unknown, found: string[] = []): string[] {
-  if (payload === null || typeof payload !== 'object') {
-    return found
-  }
-
-  for (const [key, value] of Object.entries(payload)) {
-    const listed =
-      key === MATCHED_BY && Array.isArray(value) ? value.map(String) : []
-    found.push(...listed)
-    aliasesIn(value, found)
+  if (payload !== null && typeof payload === 'object') {
+    walkKept(payload, ALIASES_KEPT, {
+      into: found,
+      walk: (own) => {
+        for (const [key, value] of Object.entries(payload)) {
+          const listed =
+            key === MATCHED_BY && Array.isArray(value) ? value.map(String) : []
+          own.push(...listed)
+          aliasesIn(value, own)
+        }
+      },
+    })
   }
 
   return found
+}
+
+/** The aliases each long list lists, once it is walked. */
+const ALIASES_KEPT: Kept<string[]> = {
+  fresh: () => [],
+  kept: new WeakMap(),
+  merge: (into, from) => {
+    into.push(...from)
+  },
 }
 
 /**
@@ -258,15 +353,25 @@ function isDrawing(value: unknown): value is Stroke[] {
 function drawnIn(payload: unknown, found = new Set<string>()): Set<string> {
   if (isDrawing(payload)) {
     found.add(drawingKey(payload))
-    return found
-  }
-  if (payload !== null && typeof payload === 'object') {
-    for (const value of Object.values(payload)) {
-      drawnIn(value, found)
-    }
+  } else if (payload !== null && typeof payload === 'object') {
+    walkKept(payload, DRAWN_KEPT, {
+      into: found,
+      walk: (own) => {
+        for (const value of Object.values(payload)) {
+          drawnIn(value, own)
+        }
+      },
+    })
   }
 
   return found
+}
+
+/** The drawings each long list carries, once it is walked. */
+const DRAWN_KEPT: Kept<Set<string>> = {
+  fresh: () => new Set<string>(),
+  kept: new WeakMap(),
+  merge: mergeSets,
 }
 
 /** One drawing of a record: its key, and whether the reader may see it. */

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import { stop } from '~/test/fixtures'
 
-import { MAP } from '.'
+import { THRONES_MAP as MAP } from '.'
 
 describe('Game of Thrones’ world', () => {
   it('holds its box alone: no region, no decor, no route', () => {

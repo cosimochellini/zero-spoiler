@@ -198,7 +198,6 @@ export const itDictionary: Dictionary = {
   'chart.zoomIn': 'Ingrandisci',
   'chart.zoomOut': 'Riduci',
   'chart.seeAll': 'Vedi tutto',
-  'chart.seeSaga': 'La tua saga',
   'chart.zoomHint':
     'Ctrl o ⌘ con la rotellina per ingrandire, trascina per spostarti.',
 

@@ -83,8 +83,12 @@ function openingOf(open: StopView[], here: null | StopView): Rect {
   return openingView(points, middleOf(points))
 }
 
-/** Game of Thrones' world, its regions sent by the server. */
-export const MAP: MapWorld = {
+/**
+ * Game of Thrones' world, its regions sent by the server. Named for the
+ * series, not `MAP` as One Piece's is: both are reachable now (#1736), and
+ * one name exported twice reads as a duplicate export.
+ */
+export const THRONES_MAP: MapWorld = {
   box: BOX,
   fogEnd: FOG_END,
   openingOf,
