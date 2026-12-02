@@ -1026,9 +1026,111 @@ const KARL_BOOTS: Stroke[] = [
 ]
 
 /**
+ * The top of a skull made a cup, its rim seen from above, the sutures
+ * `soft` and its far side hatched. Karl's death lays it on its side.
+ */
+const SKULL_BOWL: Stroke[] = [
+  { d: ellipse(74, 88, 36, 11) },
+  { d: 'M38 88 Q34 116 52 132 Q74 148 98 134 Q114 118 110 88' },
+  {
+    d: 'M44 110 q3 -3 6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0',
+    role: 'soft',
+  },
+  { d: 'M74 110 q-3 3 0 6 t0 6 t0 6 t0 6', role: 'soft' },
+  { d: 'M98 100 l6 -4 M102 112 l6 -4 M98 126 l5 -4', role: 'ambient' },
+]
+
+/** A dagger lying on the ground, its blade, crossguard and grip. */
+const KARL_DAGGER: Stroke[] = [
+  { d: 'M104 146 L150 134 L148 140 L106 150 Z' },
+  { d: 'M106 148 L148 137', role: 'soft' },
+  { d: 'M102 140 L106 156 M80 152 L104 147 Q78 150 80 156 Q86 157 105 152' },
+]
+
+/**
+ * Karl Tanner: Jeor Mormont's skull made a cup and filled with wine, the
+ * dagger he fights with beside it. In "Oathkeeper" (episode 34) he drinks
+ * wine from the Lord Commander's skull at Craster's Keep and boasts of the
+ * men he killed in King's Landing; in "First of His Name" (episode 35) he
+ * fights Jon with daggers (Game of Thrones Wiki, Karl Tanner, GOT404 and
+ * GOT405). The bowl is drawn by eye. The accent is the wine, which is why
+ * his tint is red. The record is the show's.
+ */
+const KARL_CUP: Stroke[] = [
+  ...SKULL_BOWL,
+  { d: ellipse(74, 89, 30, 7.5), role: 'accent' },
+  ...KARL_DAGGER,
+  shadow(78, 158, 58),
+]
+
+/**
+ * Cotter Pyke: the studded brigantine he wears, its studs the accent, its
+ * plates `soft` and its far side hatched, with two dice at its foot. In
+ * Samwell V (chapter 222), where the record opens, he wears a studded
+ * brigantine and roughspun breeches, and likes dicing (A Wiki of Ice and
+ * Fire, Cotter Pyke, citing Chapter 78). The record is the books'.
+ */
+const BRIGANTINE: Stroke[] = [
+  {
+    d: 'M50 40 Q64 48 80 48 Q96 48 110 40 L118 60 Q114 70 116 82 L118 128 Q80 140 42 128 L44 82 Q46 70 42 60 Z',
+  },
+  { d: 'M66 46 Q80 64 94 46', role: 'soft' },
+  { d: 'M80 62 V134', role: 'soft' },
+  { d: 'M44 82 Q80 90 116 82 M43 106 Q80 114 117 106', role: 'soft' },
+  {
+    d: dots([
+      [54, 72],
+      [64, 74],
+      [96, 74],
+      [106, 72],
+      [52, 94],
+      [62, 97],
+      [72, 98],
+      [88, 98],
+      [98, 97],
+      [108, 94],
+      [52, 118],
+      [62, 121],
+      [72, 122],
+      [88, 122],
+      [98, 121],
+      [108, 118],
+    ]),
+    role: 'accent',
+  },
+  {
+    d: 'M106 60 l6 -4 M108 86 l6 -4 M110 100 l6 -4 M110 124 l6 -4',
+    role: 'ambient',
+  },
+  {
+    d: 'M26 146 L40 140 L52 146 L38 152 Z M26 146 V158 L38 164 V152 M52 146 V158 L38 164',
+  },
+  {
+    d: dots([
+      [39, 146],
+      [44, 157],
+      [32, 155],
+    ]),
+    role: 'soft',
+  },
+  {
+    d: 'M120 150 L132 144 L144 150 L132 156 Z M120 150 V160 L132 166 V156 M144 150 V160 L132 166',
+  },
+  {
+    d: dots([
+      [132, 150],
+      [138, 160],
+      [126, 158],
+    ]),
+    role: 'soft',
+  },
+  shadow(80, 170, 62),
+]
+
+/**
  * The first season's Night's Watch (#1052), the second season's rangers
- * (#1474) and the third season's brothers of Chett's plot (#1646), keyed
- * by record id.
+ * (#1474), the third season's brothers of Chett's plot (#1646) and the
+ * fourth stage's Karl Tanner and Cotter Pyke (#1760), keyed by record id.
  */
 export const WALL_DRAWINGS = {
   'jeor-mormont': BEAR,
@@ -1064,6 +1166,8 @@ export const WALL_DRAWINGS = {
   'dirk': DIRK_WHETSTONE,
   'ollo-lophand': OLLO_STUMP,
   'clubfoot-karl': KARL_BOOTS,
+  'karl-tanner': KARL_CUP,
+  'cotter-pyke': BRIGANTINE,
 } satisfies Drawings
 
 /** The Night's Watch drawn again later in the story. */
@@ -1466,6 +1570,27 @@ export const wallRedrawn: Redrawings = {
       value: [
         ...moved(STUMP, 'translate(2 16) rotate(-90 80 100)'),
         { d: 'M10 152 H150', role: 'ambient', dashed: true },
+      ],
+    },
+  ],
+  // #1760: the fourth stage's Wall and beyond cast.
+  'karl-tanner': [
+    // The skull tipped on its side and the wine spilled out of it, the
+    // dagger fallen: Jon kills him at Craster's Keep in "First of His
+    // Name" (episode 35), the night after his gate. The record is the
+    // show's, and Bran I of A Dance with Dragons (chapter 276), the chapter
+    // the episode adapts for the mutineers' end, orders it.
+    {
+      episode: 35,
+      chapter: 276,
+      value: [
+        ...moved(SKULL_BOWL, 'translate(-2 6) rotate(-90 74 110)'),
+        {
+          d: 'M42 142 Q22 146 14 154 Q44 162 82 158 Q92 156 86 152',
+          role: 'accent',
+        },
+        ...moved(KARL_DAGGER, 'translate(6 8)'),
+        { d: 'M8 162 H152', role: 'ambient', dashed: true },
       ],
     },
   ],

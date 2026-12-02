@@ -104,8 +104,8 @@ to order it.
   3 (owner check). "The Watchers on the Wall" names him only in the credits.
   Italian "Mag il Possente" (Italian Game of Thrones Wiki).
 
-Each shows the placeholder bust until the drawing child (#1760). Relationships:
-`pending` → #1768.
+Each one is drawn in the drawing child (#1760, below). Relationships: `pending`
+→ #1768.
 
 ## Pending
 
@@ -230,3 +230,39 @@ The Wall's sealed-tunnel stage (39 / 217, #1782) and Mole's Town (open at 33,
 sacked at 38 / 199) are filed and need no change here. New places (the cave of
 the three-eyed crow, the Shieldhall, the Lance) belong to the places child
 (#1743).
+
+## Drawings (#1760)
+
+Each replaces its `PERSON` placeholder.
+
+- **Karl Tanner** (`art/wall.ts`): Jeor Mormont's skull made a cup of wine, with
+  a dagger beside it. He drinks from the skull in "Oathkeeper" (34) and fights
+  Jon with daggers in "First of His Name" (35; Game of Thrones Wiki, Karl
+  Tanner). The wine is the accent. Stage at 35 / 276 (show only, as the record):
+  the cup on its side and the wine spilled.
+- **Coldhands** (`art/north.ts`): the great elk he rides. At his gate Gilly says
+  he brought her and Sam there on it (Bran IV, 200). No stage: that he is dead
+  is told in _A Dance with Dragons_, past the stage, and so is his elk's end.
+- **Cotter Pyke** (`art/wall.ts`): his studded brigantine, with two dice at its
+  foot (Samwell V, 222; A Wiki of Ice and Fire, Cotter Pyke). No stage.
+- **The three-eyed crow** (`art/north.ts`): an empty seat woven of weirwood
+  roots. Neither the old man nor a bird is drawn, so the drawing tells nothing
+  of who he is in either medium. No stage.
+- **Mag the Mighty** (`art/wildlings.ts`): the mammoth he rides, as the books
+  open him alive at 159 (Jon II). His death draws the tunnel's iron gate shut,
+  the gate he went into and never came out of. It is two stages with the same
+  drawing:
+  - the show's, at 40 / 208 with source episode, at his gate, since the show
+    opens him dead (#1683);
+  - the books', at 40 / 208 with source chapter (Jon VIII).
+- **Returning characters, no stage added.** The captures (Mance at 40 / 217,
+  Tormund at 39 in the show, Val at 219 and the Lord of Bones at 213 in the
+  books, Bran's party at Craster's Keep at 34 in the show) are states, not
+  objects. So are Jon's cell (213) and release (217). The roles change no drawn
+  object: Alliser's acting command (31, show), Janos's posting (31 / 213, whose
+  black cloak stage was already filed), Gilly's new role (30 / 219), the cave
+  (40 / 285) and Jon's command (42 / 223, owner check). The deaths at the Wall
+  were already drawn: Ygritte, Grenn, Pyp and Styr (39 / 199), Donal Noye (39 /
+  208), Rast (35 / 199), Dalla (40 / 219) and Jojen in the show (40 / 344).
+  `thronesSeason4Wall.test.ts` lists every stage-4 stage of these records in
+  `STAGE_FOUR`.
