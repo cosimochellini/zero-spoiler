@@ -21813,6 +21813,939 @@ const kingsLanding4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 4's Eyrie cards for the season-1 cast (#1765): Sansa and Petyr's
+ * road to the Vale, Lysa, Robin and the lords of the Vale. The show: "Two
+ * Swords" (episode 31), "The Lion and the Rose" (32), "Breaker of Chains"
+ * (33), "Oathkeeper" (34), "First of His Name" (35), "Mockingbird" (37)
+ * and "The Mountain and the Viper" (38). The books: Sansa IV (chapter 203),
+ * Tyrion VIII (204), Sansa V (205), VI (212) and VII (224). Dontos dies at
+ * 33 / 205 and Lysa at 37 / 224: from there each card that names them
+ * tells it. A card without a medium in its comment reads in both. Oswell
+ * Kettleblack's own cards are in `season-4.relationships.ts`.
+ */
+const eyrie4 = {
+  // Sansa, the show: "Two Swords" (31).
+  sanTyrionGrief: {
+    character: 'tyrion-lannister',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband. In the gardens he tries to comfort her over her mother and brother, and fails.',
+      it: 'Suo marito. Nei giardini prova a consolarla per la madre e il fratello, senza riuscirci.',
+    },
+  },
+  sanDontosNecklace: {
+    character: 'dontos-hollard',
+    type: { en: 'Fool she saved', it: 'Buffone che ha salvato' },
+    summary: {
+      en: 'The fool whose life she saved. In the godswood he gives her a necklace in thanks, saying it was his mother’s.',
+      it: 'Il buffone a cui ha salvato la vita. Nel parco degli dei le regala una collana per ringraziarla, dicendo che era di sua madre.',
+    },
+  },
+  // Sansa, the show: "The Lion and the Rose" (32).
+  sanDontosFeast: {
+    character: 'dontos-hollard',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'The fool who comes up behind her as the king chokes at the feast, and leads her away.',
+      it: 'Il buffone che le arriva alle spalle mentre il re soffoca al banchetto, e la porta via.',
+    },
+  },
+  // Sansa: "The Lion and the Rose" (32) and Tyrion VIII (204).
+  sanJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Former betrothed', it: 'Ex promesso sposo' },
+    summary: {
+      en: 'The king, who dies at his wedding feast. In the confusion she slips away.',
+      it: 'Il re, che muore al suo banchetto di nozze. Nella confusione lei si allontana di nascosto.',
+    },
+  },
+  sanTyrionCupbearer: {
+    character: 'tyrion-lannister',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, made the king’s cupbearer at the feast. When the king dies, Cersei has him seized for poisoning him.',
+      it: 'Suo marito, costretto a fare da coppiere al re durante il banchetto. Quando il re muore, Cersei lo fa arrestare con l’accusa di averlo avvelenato.',
+    },
+  },
+  // Sansa, the books: Sansa IV (203), the morning of the royal wedding.
+  sanTyrionTold: {
+    character: 'tyrion-lannister',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who brought her the news of her brother and mother. On the king’s wedding day she asks not to hear how they died, and he promises to say no more.',
+      it: 'Suo marito, che le ha portato la notizia del fratello e della madre. Il giorno delle nozze del re lei chiede di non sapere come sono morti, e lui promette di non dirle altro.',
+    },
+  },
+  sanJoffreyGifts: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Former betrothed', it: 'Ex promesso sposo' },
+    summary: {
+      en: 'The king, who is to marry that night. When the gifts are given, he hacks Tyrion’s book in half with his new sword.',
+      it: 'Il re, che si sposa quella sera. Alla consegna dei doni taglia in due con la sua nuova spada il libro regalatogli da Tyrion.',
+    },
+  },
+  // Sansa: "Breaker of Chains" (33) and Sansa V (205), the escape.
+  sanDontosKilled: {
+    character: 'dontos-hollard',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'The fool who leads her out of the city to Petyr’s ship. There, instead of paying him, Petyr has him killed with crossbows.',
+      it: 'Il buffone che la porta fuori dalla città fino alla nave di Petyr. Lì, invece di pagarlo, Petyr lo fa uccidere a colpi di balestra.',
+    },
+  },
+  sanPetyrWaits: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The man waiting for her on the ship. He has Dontos killed, saying the fool would have sold her for gold, and says he will keep her safe.',
+      it: 'L’uomo che la aspetta sulla nave. Fa uccidere Dontos, dicendo che quel buffone l’avrebbe venduta per dell’oro, e le dice che la terrà al sicuro.',
+    },
+  },
+  sanTyrionAccused: {
+    character: 'tyrion-lannister',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, accused of poisoning the king.',
+      it: 'Suo marito, accusato di aver avvelenato il re.',
+    },
+  },
+  // Sansa, the show: "Oathkeeper" (34), with Cersei's call in "Breaker of
+  // Chains" (33).
+  sanPetyrNecklace: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The man who took her from the city. He tells her Tyrion is innocent, that the poison came from the necklace Dontos gave her, which Petyr had had made, and that his new friends wanted the king dead.',
+      it: 'L’uomo che l’ha portata via dalla città. Le dice che Tyrion è innocente, che il veleno veniva dalla collana avuta da Dontos, fatta fare da Petyr stesso, e che i suoi nuovi amici volevano la morte del re.',
+    },
+  },
+  sanCerseiHunts: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who calls for her death along with Tyrion’s and offers a knighthood to whoever finds her.',
+      it: 'La regina, che chiede la sua morte insieme a quella di Tyrion e offre un cavalierato a chi la ritroverà.',
+    },
+  },
+  // Sansa, the show: "First of His Name" (35).
+  sanPetyrAlayne: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector. At the Bloody Gate he passes her off as his niece, Alayne; at the Eyrie he weds her aunt Lysa.',
+      it: 'Il suo protettore. Alla Porta Insanguinata la fa passare per sua nipote Alayne; al Nido dell’Aquila sposa sua zia Lysa.',
+    },
+  },
+  sanLysaJealous: {
+    character: 'lysa-arryn',
+    type: { en: 'Aunt', it: 'Zia' },
+    summary: {
+      en: 'Her aunt, who knows who she is. Jealous over Petyr, she questions her harshly, then says Sansa will marry her son.',
+      it: 'Sua zia, che sa chi è. Gelosa di Petyr, la interroga con durezza, poi le dice che sposerà suo figlio.',
+    },
+  },
+  sanRobinMoonDoor: {
+    character: 'robin-arryn',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her young cousin, the lord of the Eyrie, who is eager to show her the Moon Door. Lysa means her to marry him.',
+      it: 'Il cugino piccolo, lord del Nido dell’Aquila, impaziente di mostrarle la Porta della Luna. Lysa vuole che lo sposi.',
+    },
+  },
+  sanTyrionDefends: {
+    character: 'tyrion-lannister',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, accused of poisoning the king. She defends him to Petyr and to Lysa.',
+      it: 'Suo marito, accusato di aver avvelenato il re. Lei lo difende davanti a Petyr e a Lysa.',
+    },
+  },
+  // Sansa, the books: Sansa VI (212), the Fingers.
+  sanPetyrStone: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector, who takes her to the Vale instead of home. In the Fingers he names her Alayne Stone, his bastard daughter, and weds her aunt Lysa.',
+      it: 'Il suo protettore, che la porta nella Valle invece che a casa. Alle Dita le dà il nome di Alayne Stone, sua figlia bastarda, e sposa sua zia Lysa.',
+    },
+  },
+  sanLysaTower: {
+    character: 'lysa-arryn',
+    type: { en: 'Aunt', it: 'Zia' },
+    summary: {
+      en: 'Her aunt, who comes to Petyr’s tower and weds him there. She knows who Sansa is and does not want her near, but means her to marry her son.',
+      it: 'Sua zia, che raggiunge la torre di Petyr e lo sposa lì. Sa chi è Sansa e non la vuole intorno, ma intende darla in sposa a suo figlio.',
+    },
+  },
+  sanOlennaPoison: {
+    character: 'olenna-tyrell',
+    type: { en: 'Queen of Thorns', it: 'Regina di Spine' },
+    summary: {
+      en: 'Margaery’s grandmother. Petyr leads Sansa to see that Olenna poisoned the king, with a stone taken from Sansa’s hairnet.',
+      it: 'La nonna di Margaery. Petyr porta Sansa a capire che è stata Olenna ad avvelenare il re, con una pietra presa dalla retina per capelli di Sansa.',
+    },
+  },
+  sanOswell: {
+    character: 'oswell-kettleblack',
+    type: { en: 'Boatman', it: 'Barcaiolo' },
+    summary: {
+      en: 'The old man who rowed her out to Petyr’s ship. Petyr has her look at him until she knows him for the Kettleblacks’ father.',
+      it: 'Il vecchio che l’ha portata in barca fino alla nave di Petyr. Petyr le fa osservare Oswell finché lei non riconosce in lui il padre dei Kettleblack.',
+    },
+  },
+  sanMarillionDrunk: {
+    character: 'marillion',
+    type: { en: 'Singer', it: 'Cantore' },
+    summary: {
+      en: 'A drunken singer who tries to seduce her on the night of Lysa’s wedding, until one of Petyr’s men drives him away.',
+      it: 'Un cantore ubriaco che la notte delle nozze di Lysa cerca di sedurla, finché uno degli uomini di Petyr non lo scaccia.',
+    },
+  },
+  // Sansa: "Mockingbird" (37) and Sansa VII (224).
+  sanPetyrKiss: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector, Lysa’s husband. He kisses her in the snow, then saves her from Lysa at the Moon Door by pushing his wife through it.',
+      it: 'Il suo protettore, marito di Lysa. La bacia nella neve, poi la salva da Lysa alla Porta della Luna spingendo di sotto la moglie.',
+    },
+  },
+  sanLysaMoonDoor: {
+    character: 'lysa-arryn',
+    type: { en: 'Aunt', it: 'Zia' },
+    summary: {
+      en: 'Her aunt, who learns of Petyr’s kiss and drags her to the Moon Door. Petyr pushes Lysa through it, and she dies.',
+      it: 'Sua zia, che scopre il bacio di Petyr e la trascina alla Porta della Luna. Petyr spinge Lysa di sotto, e lei muore.',
+    },
+  },
+  // The show: "Mockingbird" (37).
+  sanRobinSlap: {
+    character: 'robin-arryn',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her young cousin, who wrecks the snow Winterfell she builds. She slaps him.',
+      it: 'Il cugino piccolo, che distrugge la Grande Inverno di neve costruita da lei. Lei lo schiaffeggia.',
+    },
+  },
+  // The books: Sansa VII (224).
+  sanRobinDoll: {
+    character: 'robin-arryn',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her young cousin, who wrecks her snow castle with his doll. When she tears the doll in two, he falls into a fit.',
+      it: 'Il cugino piccolo, che le distrugge il castello di neve con la sua bambola. Quando lei strappa la bambola in due, lui ha una crisi.',
+    },
+  },
+  sanMarillionBlamed: {
+    character: 'marillion',
+    type: { en: 'Singer', it: 'Cantore' },
+    summary: {
+      en: 'The singer Petyr names to the guards as Lysa’s killer.',
+      it: 'Il cantore che Petyr indica alle guardie come l’assassino di Lysa.',
+    },
+  },
+  // Sansa, the show: "The Mountain and the Viper" (38).
+  sanPetyrLies: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector. Before the lords of the Vale she tells who she is and lies for him about Lysa’s death; then she sets out with him and her cousin on a tour of the Vale.',
+      it: 'Il suo protettore. Davanti ai lord della Valle rivela chi è e mente per lui sulla morte di Lysa; poi parte con lui e con il cugino per un giro della Valle.',
+    },
+  },
+  sanYohn: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of the Vale', it: 'Lord della Valle' },
+    summary: {
+      en: 'One of the lords of the Vale who question Petyr over Lysa’s death. She tells them who she is.',
+      it: 'Uno dei lord della Valle che interrogano Petyr sulla morte di Lysa. Lei rivela loro chi è.',
+    },
+  },
+  sanAnya: {
+    character: 'anya-waynwood',
+    type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
+    summary: {
+      en: 'A lady of the Vale who questions Petyr with Lord Royce over Lysa’s death. Sansa tells them who she is.',
+      it: 'Una signora della Valle che con lord Royce interroga Petyr sulla morte di Lysa. Sansa rivela loro chi è.',
+    },
+  },
+  sanRobinTour: {
+    character: 'robin-arryn',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her young cousin, the lord of the Eyrie, who sets out with Petyr and her on a tour of the Vale.',
+      it: 'Il cugino piccolo, lord del Nido dell’Aquila, che parte con Petyr e con lei per un giro della Valle.',
+    },
+  },
+
+  // Petyr, the books: Sansa III (172), a stage-3 gap this sweep found: the
+  // Tyrells' plan for Sansa ends when Tywin weds her to Tyrion.
+  petSansaGiven: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl the Tyrells wanted for Willas. He told Tywin of their plan, and Tywin married her to Tyrion instead.',
+      it: 'La ragazza Stark che i Tyrell volevano per Willas. Lui ha rivelato il loro piano a Tywin, che l’ha data in sposa a Tyrion.',
+    },
+  },
+  // Petyr: Tyrion VIII (204), "Breaker of Chains" (33) and Sansa V (205).
+  petJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King who rewarded him', it: 'Re che lo ha ricompensato' },
+    summary: {
+      en: 'The king who gave him Harrenhal. He dies of poison at his wedding feast.',
+      it: 'Il re che gli ha dato Harrenhal. Muore avvelenato al suo banchetto di nozze.',
+    },
+  },
+  petTyrionAccused: {
+    character: 'tyrion-lannister',
+    type: { en: 'Successor', it: 'Successore' },
+    summary: {
+      en: 'His successor as master of coin, accused of poisoning the king.',
+      it: 'Il suo successore come maestro del conio, accusato di aver avvelenato il re.',
+    },
+  },
+  petSansaShip: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl Dontos brings to his ship. He has the fool killed, saying he would have sold her for gold, and promises to keep her safe.',
+      it: 'La ragazza Stark che Dontos porta alla sua nave. Fa uccidere il buffone, dicendo che l’avrebbe venduta per dell’oro, e promette di tenerla al sicuro.',
+    },
+  },
+  petDontosKilled: {
+    character: 'dontos-hollard',
+    type: { en: 'Hired fool', it: 'Buffone assoldato' },
+    summary: {
+      en: 'The fool who gets Sansa out of the city for him. On the ship, instead of paying him, Petyr has him killed with crossbows.',
+      it: 'Il buffone che porta Sansa fuori dalla città per lui. Sulla nave, invece di pagarlo, Petyr lo fa uccidere a colpi di balestra.',
+    },
+  },
+  petLysaSuit: {
+    character: 'lysa-arryn',
+    type: { en: 'Widow he is to win', it: 'Vedova da conquistare' },
+    summary: {
+      en: 'The widow of the Eyrie, whom he means to marry.',
+      it: 'La vedova del Nido dell’Aquila, che intende sposare.',
+    },
+  },
+  // Petyr, the show: "Oathkeeper" (34).
+  petSansaNecklace: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he took from the city. He tells her Tyrion is innocent, that her necklace carried the poison, and that the king’s death was a gift to his new friends.',
+      it: 'La ragazza Stark che ha portato via dalla città. Le dice che Tyrion è innocente, che il veleno era nella collana di lei e che la morte del re è stata un dono ai suoi nuovi amici.',
+    },
+  },
+  // Petyr, the show: "First of His Name" (35).
+  petLysaWed: {
+    character: 'lysa-arryn',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'The lady of the Eyrie, who weds him at once. She reminds him that she poisoned her husband, Jon Arryn, at his word, and wrote to Catelyn to blame the Lannisters.',
+      it: 'La signora del Nido dell’Aquila, che lo sposa subito. Gli ricorda di aver avvelenato il marito, Jon Arryn, su richiesta di Petyr, e di aver scritto a Catelyn per dare la colpa ai Lannister.',
+    },
+  },
+  petSansaAlayne: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he brings to the Eyrie, passing her off as his niece, Alayne.',
+      it: 'La ragazza Stark che porta al Nido dell’Aquila, facendola passare per sua nipote Alayne.',
+    },
+  },
+  petRobin: {
+    character: 'robin-arryn',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Lysa’s young son, the lord of the Eyrie, who is delighted to see him.',
+      it: 'Il figlio piccolo di Lysa, lord del Nido dell’Aquila, felicissimo di vederlo.',
+    },
+  },
+  // Petyr, the books: Sansa VI (212).
+  petLysaTower: {
+    character: 'lysa-arryn',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'The lady of the Eyrie, who comes to his tower in the Fingers and insists on marrying him there. She wants another child by him.',
+      it: 'La signora del Nido dell’Aquila, che raggiunge la torre di Petyr alle Dita e pretende di sposarlo lì. Vuole un altro figlio da lui.',
+    },
+  },
+  petSansaStone: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he takes to the Vale instead of home, as Alayne Stone, his bastard daughter. He leads her to see who poisoned the king.',
+      it: 'La ragazza Stark che porta nella Valle invece che a casa, come Alayne Stone, sua figlia bastarda. La porta a capire chi ha avvelenato il re.',
+    },
+  },
+  petOlenna: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The Queen of Thorns, whom he met while brokering the Tyrell alliance. He arranged the king’s death, and she took the poison from Sansa’s hairnet.',
+      it: 'La Regina di Spine, conosciuta mentre trattava l’alleanza con i Tyrell. Lui ha organizzato la morte del re, e lei ha preso il veleno dalla retina per capelli di Sansa.',
+    },
+  },
+  petOswell: {
+    character: 'oswell-kettleblack',
+    type: { en: 'Man in his service', it: 'Uomo al suo servizio' },
+    summary: {
+      en: 'The old man who rows for him. Petyr has Sansa look at him until she knows him for the Kettleblacks’ father.',
+      it: 'Il vecchio che rema per lui. Petyr lo fa guardare a Sansa finché lei non riconosce in lui il padre dei Kettleblack.',
+    },
+  },
+  // Petyr: "Mockingbird" (37) and Sansa VII (224).
+  petLysaPushed: {
+    character: 'lysa-arryn',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who threatens Sansa at the Moon Door. He tells her he has only ever loved her sister, Catelyn, then pushes Lysa through it, and she dies.',
+      it: 'Sua moglie, che minaccia Sansa alla Porta della Luna. Lui le dice di aver amato una sola donna, la sorella di lei, Catelyn, e spinge di sotto Lysa, che muore.',
+    },
+  },
+  petSansaKiss: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he hides at the Eyrie. He kisses her in the snow, then saves her from Lysa at the Moon Door.',
+      it: 'La ragazza Stark che nasconde al Nido dell’Aquila. La bacia nella neve, poi la salva da Lysa alla Porta della Luna.',
+    },
+  },
+  petRobinMotherless: {
+    character: 'robin-arryn',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Lysa’s young son, the lord of the Eyrie, whose mother dies at the Moon Door.',
+      it: 'Il figlio piccolo di Lysa, lord del Nido dell’Aquila, la cui madre muore alla Porta della Luna.',
+    },
+  },
+  // Petyr, the books: Sansa VII (224).
+  petMarillion: {
+    character: 'marillion',
+    type: { en: 'Scapegoat', it: 'Capro espiatorio' },
+    summary: {
+      en: 'The singer he names to the guards as Lysa’s killer.',
+      it: 'Il cantore che indica alle guardie come l’assassino di Lysa.',
+    },
+  },
+  // Petyr, the show: "The Mountain and the Viper" (38).
+  petSansaLies: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl who tells the lords of the Vale who she is and lies for him about Lysa’s death. She comes with him and Lysa’s son on a tour of the Vale.',
+      it: 'La ragazza Stark che rivela ai lord della Valle chi è e mente per lui sulla morte di Lysa. Lo accompagna con il figlio di Lysa in un giro della Valle.',
+    },
+  },
+  petYohn: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of the Vale', it: 'Lord della Valle' },
+    summary: {
+      en: 'One of the lords of the Vale who question him over Lysa’s death. They do not believe she took her own life.',
+      it: 'Uno dei lord della Valle che lo interrogano sulla morte di Lysa. Non credono che si sia tolta la vita.',
+    },
+  },
+  petAnya: {
+    character: 'anya-waynwood',
+    type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
+    summary: {
+      en: 'A lady of the Vale who questions him with Lord Royce over Lysa’s death. They do not believe she took her own life.',
+      it: 'Una signora della Valle che con lord Royce lo interroga sulla morte di Lysa. Non credono che si sia tolta la vita.',
+    },
+  },
+  petLysaDead: {
+    character: 'lysa-arryn',
+    type: { en: 'Late wife', it: 'Defunta moglie' },
+    summary: {
+      en: 'His wife, killed when he pushed her through the Moon Door. To the lords of the Vale he says she took her own life.',
+      it: 'Sua moglie, uccisa quando lui l’ha spinta giù dalla Porta della Luna. Ai lord della Valle dice che si è tolta la vita.',
+    },
+  },
+  petRobinTour: {
+    character: 'robin-arryn',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Lysa’s young son, the lord of the Eyrie, whom he takes on a tour of the Vale.',
+      it: 'Il figlio piccolo di Lysa, lord del Nido dell’Aquila, che porta con sé in un giro della Valle.',
+    },
+  },
+
+  // Lysa, the show: "First of His Name" (35).
+  lysPetyrWed: {
+    character: 'petyr-baelish',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The man she has loved since they were young. She weds him at once, reminding him that she poisoned Jon Arryn at his word and wrote to Catelyn to blame the Lannisters.',
+      it: 'L’uomo che ama da quando erano ragazzi. Lo sposa subito, ricordandogli di aver avvelenato Jon Arryn su richiesta di lui e di aver scritto a Catelyn per dare la colpa ai Lannister.',
+    },
+  },
+  lysSansaJealous: {
+    character: 'sansa-stark',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Her niece, whom Petyr brings to the Eyrie. Jealous, Lysa questions her about him, then promises her to her son.',
+      it: 'Sua nipote, che Petyr porta al Nido dell’Aquila. Gelosa, Lysa la interroga su di lui, poi la promette a suo figlio.',
+    },
+  },
+  // Lysa and Robin: "First of His Name" (35) and Sansa VI (212).
+  lysRobinMatch: {
+    character: 'robin-arryn',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her only son, the young lord of the Eyrie, whom she means to marry to Sansa.',
+      it: 'Il suo unico figlio, il giovane lord del Nido dell’Aquila, che vuole far sposare a Sansa.',
+    },
+  },
+  // Lysa, the books: Sansa VI (212).
+  lysPetyrTower: {
+    character: 'petyr-baelish',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The man she has loved since they were young. She comes to his tower and insists they wed there, and wants another child by him.',
+      it: 'L’uomo che ama da quando erano ragazzi. Raggiunge la torre di Petyr e pretende che si sposino lì, e vuole un altro figlio da lui.',
+    },
+  },
+  lysSansaHidden: {
+    character: 'sansa-stark',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Her niece, hidden by Petyr. Lysa does not want her near, but means to marry her to her son.',
+      it: 'Sua nipote, nascosta da Petyr. Lysa non la vuole intorno, ma intende darla in sposa a suo figlio.',
+    },
+  },
+  // Lysa: "Mockingbird" (37) and Sansa VII (224), her death.
+  lysPetyrPushes: {
+    character: 'petyr-baelish',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, for whom she poisoned Jon Arryn. She threatens Sansa at the Moon Door, and he pushes Lysa through it. She dies.',
+      it: 'Suo marito, per cui ha avvelenato Jon Arryn. Lysa minaccia Sansa alla Porta della Luna, e lui spinge di sotto Lysa, che muore.',
+    },
+  },
+  lysSansaThreat: {
+    character: 'sansa-stark',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Her niece, whom Petyr kisses. Lysa drags her to the Moon Door and threatens to throw her through it.',
+      it: 'Sua nipote, baciata da Petyr. Lysa la trascina alla Porta della Luna e minaccia di gettarla di sotto.',
+    },
+  },
+  lysRobinSon: {
+    character: 'robin-arryn',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her only son, the young lord of the Eyrie.',
+      it: 'Il suo unico figlio, il giovane lord del Nido dell’Aquila.',
+    },
+  },
+
+  // Robin: "First of His Name" (35) and Sansa VI (212).
+  rbnLysaWeds: {
+    character: 'lysa-arryn',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, who weds Petyr and means to marry him to Sansa.',
+      it: 'Sua madre, che sposa Petyr e vuole fargli sposare Sansa.',
+    },
+  },
+  rbnSansaMatch: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, hidden in the Vale by Petyr, whom his mother means him to marry.',
+      it: 'Sua cugina, nascosta nella Valle da Petyr, che sua madre vuole fargli sposare.',
+    },
+  },
+  rbnPetyr: {
+    character: 'petyr-baelish',
+    type: { en: 'Stepfather', it: 'Patrigno' },
+    summary: {
+      en: 'Petyr Baelish, his mother’s new husband.',
+      it: 'Petyr Baelish, il nuovo marito di sua madre.',
+    },
+  },
+  // Robin: "Mockingbird" (37) and Sansa VII (224).
+  rbnLysaDead: {
+    character: 'lysa-arryn',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, who dies when Petyr pushes her through the Moon Door.',
+      it: 'Sua madre, che muore quando Petyr la spinge giù dalla Porta della Luna.',
+    },
+  },
+  rbnPetyrWidower: {
+    character: 'petyr-baelish',
+    type: { en: 'Stepfather', it: 'Patrigno' },
+    summary: {
+      en: 'Petyr Baelish, who married his mother shortly before her death.',
+      it: 'Petyr Baelish, che ha sposato sua madre poco prima della sua morte.',
+    },
+  },
+  // The show: "Mockingbird" (37).
+  rbnSansaSlap: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin. He wrecks the snow Winterfell she builds, and she slaps him.',
+      it: 'Sua cugina. Lui distrugge la Grande Inverno di neve che lei ha costruito, e lei lo schiaffeggia.',
+    },
+  },
+  // The books: Sansa VII (224).
+  rbnSansaDoll: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin. He wrecks her snow castle with his doll, and when she tears the doll in two he falls into a fit.',
+      it: 'Sua cugina. Lui le distrugge il castello di neve con la sua bambola, e quando lei strappa la bambola in due ha una crisi.',
+    },
+  },
+  // Robin, the show: "The Mountain and the Viper" (38).
+  rbnPetyrTour: {
+    character: 'petyr-baelish',
+    type: { en: 'Stepfather', it: 'Patrigno' },
+    summary: {
+      en: 'His mother’s widower, who takes him on a tour of the Vale.',
+      it: 'Il vedovo di sua madre, che lo porta con sé in un giro della Valle.',
+    },
+  },
+  rbnSansaTour: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, who comes with them on the tour of the Vale.',
+      it: 'Sua cugina, che va con loro nel giro della Valle.',
+    },
+  },
+
+  // Marillion, the books: Sansa VI (212) and VII (224).
+  mrlSansa: {
+    character: 'sansa-stark',
+    type: { en: 'Girl he pursues', it: 'Ragazza che insidia' },
+    summary: {
+      en: 'The girl Petyr calls his daughter. Drunk on the night of Lysa’s wedding, he tries to seduce her until one of Petyr’s men drives him away.',
+      it: 'La ragazza che Petyr chiama sua figlia. Ubriaco, la notte delle nozze di Lysa cerca di sedurla, finché uno degli uomini di Petyr non lo scaccia.',
+    },
+  },
+  mrlLysa: {
+    character: 'lysa-arryn',
+    type: { en: 'Lady of the Eyrie', it: 'Signora del Nido dell’Aquila' },
+    summary: {
+      en: 'The lady of the Eyrie. When Petyr pushes her through the Moon Door and she dies, he names Marillion as her killer.',
+      it: 'La signora del Nido dell’Aquila. Quando Petyr la spinge giù dalla Porta della Luna e lei muore, lui accusa Marillion di averla uccisa.',
+    },
+  },
+  mrlPetyr: {
+    character: 'petyr-baelish',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'Lysa’s husband, who tells the guards that Marillion killed her.',
+      it: 'Il marito di Lysa, che dice alle guardie che è stato Marillion a ucciderla.',
+    },
+  },
+
+  // Yohn Royce and Anya Waynwood, the show: "The Mountain and the Viper"
+  // (38), the lords' questions after Lysa's death.
+  yohPetyr: {
+    character: 'petyr-baelish',
+    type: { en: 'Questioned', it: 'Interrogato' },
+    summary: {
+      en: 'Lysa’s widower, whom he questions with the other lords of the Vale over her death. They do not believe she took her own life.',
+      it: 'Il vedovo di Lysa, che interroga con gli altri lord della Valle sulla morte di lei. Non credono che si sia tolta la vita.',
+    },
+  },
+  yohSansa: {
+    character: 'sansa-stark',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'The girl Petyr calls his niece. Questioned as the only other witness, she says she is Sansa Stark and backs Petyr’s account.',
+      it: 'La ragazza che Petyr chiama sua nipote. Interrogata come unica altra testimone, dice di essere Sansa Stark e conferma il racconto di Petyr.',
+    },
+  },
+  yohLysa: {
+    character: 'lysa-arryn',
+    type: { en: 'Late lady', it: 'Defunta signora' },
+    summary: {
+      en: 'The lady of the Eyrie, dead so soon after her wedding that the lords doubt she took her own life.',
+      it: 'La signora del Nido dell’Aquila, morta così poco dopo le nozze che i lord dubitano si sia tolta la vita.',
+    },
+  },
+  yohAnya: {
+    character: 'anya-waynwood',
+    type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
+    summary: {
+      en: 'Lady Waynwood, who questions Petyr beside him.',
+      it: 'Lady Waynwood, che interroga Petyr al suo fianco.',
+    },
+  },
+  anyPetyr: {
+    character: 'petyr-baelish',
+    type: { en: 'Questioned', it: 'Interrogato' },
+    summary: {
+      en: 'Lysa’s widower, whom she and the other lords of the Vale question over his wife’s death. They do not believe Lysa took her own life.',
+      it: 'Il vedovo di Lysa, che lei e gli altri lord della Valle interrogano sulla morte della moglie. Non credono che Lysa si sia tolta la vita.',
+    },
+  },
+  anyYohn: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of the Vale', it: 'Lord della Valle' },
+    summary: {
+      en: 'Lord Royce, who questions Petyr beside her.',
+      it: 'Lord Royce, che interroga Petyr al suo fianco.',
+    },
+  },
+
+  // Lysa's death, for the Vale's other owners: "Mockingbird" (37) and
+  // Sansa VII (224).
+  nesLysaDead: {
+    character: 'lysa-arryn',
+    type: { en: 'Liege lady', it: 'Signora' },
+    summary: {
+      en: 'The lady of the Eyrie, for whom he held the Gates of the Moon. She dies at the Moon Door.',
+      it: 'La signora del Nido dell’Aquila, per cui teneva le Porte della Luna. Muore alla Porta della Luna.',
+    },
+  },
+  morLysaDead: {
+    character: 'lysa-arryn',
+    type: { en: 'Liege lady', it: 'Signora' },
+    summary: {
+      en: 'The lady of the Eyrie, whose sky cells he kept. She dies at the Moon Door.',
+      it: 'La signora del Nido dell’Aquila, di cui custodiva le celle del cielo. Muore alla Porta della Luna.',
+    },
+  },
+  // Lyn Corbray, the books: Sansa VI (212), Lysa weds Petyr.
+  lynLysaWed: {
+    character: 'lysa-arryn',
+    type: { en: 'Lady he courted', it: 'Signora da lui corteggiata' },
+    summary: {
+      en: 'The lady of the Eyrie. He offered to be her champion, and she chose Vardis Egen instead. She has wed Petyr Baelish.',
+      it: 'La signora del Nido dell’Aquila. Si era offerto come suo campione, ma lei aveva scelto Vardis Egen. Ha sposato Petyr Baelish.',
+    },
+  },
+  lynLysaDead: {
+    character: 'lysa-arryn',
+    type: { en: 'Lady he courted', it: 'Signora da lui corteggiata' },
+    summary: {
+      en: 'The lady of the Eyrie. He offered to be her champion, and she chose Vardis Egen instead. She dies at the Moon Door.',
+      it: 'La signora del Nido dell’Aquila. Si era offerto come suo campione, ma lei aveva scelto Vardis Egen. Muore alla Porta della Luna.',
+    },
+  },
+  bryLysaDead: {
+    character: 'lysa-arryn',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, the lady of the Eyrie, who never answered Robb’s letters. She dies at the Moon Door.',
+      it: 'Sua nipote, la signora del Nido dell’Aquila, che non ha mai risposto alle lettere di Robb. Muore alla Porta della Luna.',
+    },
+  },
+
+  // Pycelle, the show: "The Lion and the Rose" (32). Littlefinger is gone
+  // to the Vale ("Two Swords", 31), and Tyrion is seized at the feast.
+  pycPetyrGone: {
+    character: 'petyr-baelish',
+    type: { en: 'Former councillor', it: 'Ex collega del concilio' },
+    summary: {
+      en: 'Littlefinger, who has left the council for the Vale to wed Lysa Arryn.',
+      it: 'Ditocorto, che ha lasciato il concilio per andare nella Valle a sposare Lysa Arryn.',
+    },
+  },
+  pycTyrionSeized: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The master of coin, seized at the wedding feast and accused of poisoning the king.',
+      it: 'Il maestro del conio, arrestato al banchetto di nozze con l’accusa di aver avvelenato il re.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Dorne's visitors (#1764): Gregor's stage-4 cards. The show: "Two Swords"
+ * (31), "Mockingbird" (37), "The Mountain and the Viper" (38) and "The
+ * Children" (40). The books: Tyrion VI (197), Jaime VII (206), Tyrion X
+ * (214), Jaime IX (216) and Tyrion XI (221). He kills Oberyn at 38 / 214,
+ * the one pair both media share. Only the show tells inside the stage that
+ * Oberyn's spear was poisoned, so the books' cards say only that he is
+ * wounded.
+ */
+const dorne4 = {
+  // The show
+  greOberyn31: {
+    character: 'oberyn-martell',
+    type: {
+      en: 'Prince who wants him dead',
+      it: 'Principe che lo vuole morto',
+    },
+    summary: {
+      en: 'The Dornish prince who comes to King’s Landing for revenge. He holds the Mountain guilty of raping and killing his sister Elia.',
+      it: 'Il principe dorniano che viene ad Approdo del Re in cerca di vendetta. Ritiene la Montagna colpevole di aver violentato e ucciso sua sorella Elia.',
+    },
+  },
+  greCersei37: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he fights for', it: 'Regina per cui combatte' },
+    summary: {
+      en: 'The queen who names him her champion for Tyrion’s trial by combat. She watches him cut down prisoners and is pleased.',
+      it: 'La regina che lo nomina suo campione per il processo per combattimento di Tyrion. Lo guarda fare a pezzi dei prigionieri, soddisfatta.',
+    },
+  },
+  greTyrion37: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Cersei’s brother, accused of the king’s murder, who has demanded a trial by combat.',
+      it: 'Il fratello di Cersei, accusato dell’omicidio del re, che ha chiesto un processo per combattimento.',
+    },
+  },
+  greOberyn37: {
+    character: 'oberyn-martell',
+    type: {
+      en: 'Prince who wants him dead',
+      it: 'Principe che lo vuole morto',
+    },
+    summary: {
+      en: 'The Dornish prince who blames him for Elia’s death. He offers to fight him as Tyrion’s champion.',
+      it: 'Il principe dorniano che lo accusa della morte di Elia. Si offre di affrontarlo come campione di Tyrion.',
+    },
+  },
+  greQyburn40: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The man stripped of his maester’s chain, who offers to save him where Pycelle cannot. Cersei lets him try, though Qyburn warns that it may change him.',
+      it: 'L’uomo a cui è stata tolta la catena da maestro, che si offre di salvarlo dove Pycelle non può. Cersei glielo lascia fare, anche se Qyburn avverte che potrebbe cambiarlo.',
+    },
+  },
+  grePycelle40: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who finds that Oberyn’s spear was poisoned and says nothing can save him. Cersei dismisses him.',
+      it: 'Il Gran Maestro, che scopre che la lancia di Oberyn era avvelenata e dice che niente può salvarlo. Cersei lo congeda.',
+    },
+  },
+  greCersei40: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he fought for', it: 'Regina per cui ha combattuto' },
+    summary: {
+      en: 'The queen who named him her champion. She lets Qyburn do whatever he can to save him.',
+      it: 'La regina che lo ha nominato suo campione. Lascia che Qyburn faccia tutto il possibile per salvarlo.',
+    },
+  },
+  greOberynPoison: {
+    character: 'oberyn-martell',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'The Dornish prince who fought him as Tyrion’s champion and died at his hands. Oberyn’s spear was poisoned, and the Mountain’s wounds are rotting.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion ed è morto per mano sua. La lancia di Oberyn era avvelenata, e le ferite della Montagna stanno marcendo.',
+    },
+  },
+  // The books
+  greTywin197: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'His lord, who will not give him up to the Dornish. Tywin means to keep him away from the city while Oberyn is there.',
+      it: 'Il suo signore, che non intende consegnarlo ai dorniani. Tywin vuole tenerlo lontano dalla città finché Oberyn resta lì.',
+    },
+  },
+  greOberynBooks: {
+    character: 'oberyn-martell',
+    type: {
+      en: 'Prince who wants him dead',
+      it: 'Principe che lo vuole morto',
+    },
+    summary: {
+      en: 'The Dornish prince who has come to King’s Landing seeking justice for his sister Elia, whom the Mountain is said to have killed.',
+      it: 'Il principe dorniano venuto ad Approdo del Re a chiedere giustizia per la sorella Elia, che si dice sia stata uccisa dalla Montagna.',
+    },
+  },
+  greTywin206: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'His lord. Tywin tells Jaime that the Mountain has taken Harrenhal from Vargo Hoat’s company and will kill Vargo soon.',
+      it: 'Il suo signore. Tywin racconta a Jaime che la Montagna ha strappato Harrenhal alla compagnia di Vargo Hoat e che presto ucciderà Vargo.',
+    },
+  },
+  greVargo206: {
+    character: 'vargo-hoat',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The sellsword captain whose company he routed at Harrenhal. He keeps Vargo alive for his own amusement.',
+      it: 'Il capitano di ventura la cui compagnia ha sbaragliato a Harrenhal. Tiene in vita Vargo per divertirsi.',
+    },
+  },
+  // Both media: Oberyn's death, 38 / 214
+  greOberynKilled: {
+    character: 'oberyn-martell',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'The Dornish prince who fought him as Tyrion’s champion. Oberyn wounded him badly, but the Mountain dragged him down and killed him with his bare hands, admitting to Elia’s murder as he did.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. Oberyn lo ha ferito gravemente, ma la Montagna lo ha trascinato a terra e lo ha ucciso a mani nude, confessando l’omicidio di Elia.',
+    },
+  },
+  greCerseiChampion: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he fought for', it: 'Regina per cui ha combattuto' },
+    summary: {
+      en: 'The queen who named him her champion for Tyrion’s trial by combat.',
+      it: 'La regina che lo ha nominato suo campione per il processo per combattimento di Tyrion.',
+    },
+  },
+  greTyrionChampion: {
+    character: 'tyrion-lannister',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'Cersei’s brother, accused of the king’s murder. The Mountain killed his champion.',
+      it: 'Il fratello di Cersei, accusato dell’omicidio del re. La Montagna gli ha ucciso il campione.',
+    },
+  },
+  // The books, after the combat
+  grePycelle216: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who keeps him in his solar and tends his wounds. On Tywin’s orders he must keep him alive.',
+      it: 'Il Gran Maestro, che lo tiene nel suo studio e gli cura le ferite. Per ordine di Tywin deve tenerlo in vita.',
+    },
+  },
+  greTywin216: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'His lord, who wants him kept alive so that he can be executed and Dorne placated.',
+      it: 'Il suo signore, che vuole tenerlo in vita per poterlo giustiziare e placare Dorne.',
+    },
+  },
+  greOberynWounds: {
+    character: 'oberyn-martell',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'The Dornish prince who fought him as Tyrion’s champion. The Mountain killed him, and now lies screaming from the wounds of Oberyn’s poisoned spear.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, e ora urla per le ferite della lancia avvelenata di Oberyn.',
+    },
+  },
+  grePycelle221: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who keeps him in his solar and tends his wounds, as Tywin ordered.',
+      it: 'Il Gran Maestro, che lo tiene nel suo studio e gli cura le ferite, come aveva ordinato Tywin.',
+    },
+  },
+  greTywin221: {
+    character: 'tywin-lannister',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'His lord, who meant to keep him alive so that he could be executed. Tyrion killed Tywin with a crossbow.',
+      it: 'Il suo signore, che voleva tenerlo in vita per poterlo giustiziare. Tyrion ha ucciso Tywin con una balestra.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -24163,6 +25096,144 @@ export const season1Relationships = {
         kingsLanding3.sanGarlan,
         kingsLanding3.sanJoffreyBedding,
         kingsLanding3.sanDontosWary,
+      ],
+    },
+    // Stage 4 (#1765). The show: "Two Swords" (31) and "The Lion and the
+    // Rose" (32); the books: Sansa IV (203) and Tyrion VIII (204).
+    {
+      episode: 31,
+      chapter: 203,
+      source: 'episode',
+      value: [
+        eyrie4.sanTyrionGrief,
+        eyrie4.sanDontosNecklace,
+        kingsLanding3.sanCatelynDead,
+        kingsLanding3.sanJoffreyWedding,
+        kingsLanding3.sanShaeWarns,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        eyrie4.sanJoffreyDead,
+        eyrie4.sanDontosFeast,
+        eyrie4.sanTyrionCupbearer,
+        kingsLanding3.sanCatelynDead,
+        kingsLanding3.sanRobbDead,
+      ],
+    },
+    {
+      episode: 31,
+      chapter: 203,
+      source: 'chapter',
+      value: [
+        eyrie4.sanTyrionTold,
+        eyrie4.sanJoffreyGifts,
+        kingsLanding3.sanRobbDead,
+        kingsLanding3.sanCatelynDead,
+        kingsLanding3.sanDontosWary,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        eyrie4.sanJoffreyDead,
+        eyrie4.sanTyrionCupbearer,
+        kingsLanding3.sanDontosWary,
+        kingsLanding3.sanRobbDead,
+        kingsLanding3.sanCatelynDead,
+      ],
+    },
+    // Both media: the escape, "Breaker of Chains" (33) and Sansa V (205).
+    {
+      episode: 33,
+      chapter: 205,
+      value: [
+        eyrie4.sanPetyrWaits,
+        eyrie4.sanDontosKilled,
+        eyrie4.sanTyrionAccused,
+        eyrie4.sanJoffreyDead,
+        kingsLanding3.sanCatelynDead,
+      ],
+    },
+    // The show: "Oathkeeper" (34), "First of His Name" (35).
+    {
+      episode: 34,
+      chapter: 206,
+      source: 'episode',
+      value: [
+        eyrie4.sanPetyrNecklace,
+        eyrie4.sanCerseiHunts,
+        eyrie4.sanTyrionAccused,
+        eyrie4.sanJoffreyDead,
+        eyrie4.sanDontosKilled,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'episode',
+      value: [
+        eyrie4.sanPetyrAlayne,
+        eyrie4.sanLysaJealous,
+        eyrie4.sanRobinMoonDoor,
+        eyrie4.sanTyrionDefends,
+        kingsLanding3.sanCatelynDead,
+      ],
+    },
+    // The books: Sansa VI (212), the Fingers.
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'chapter',
+      value: [
+        eyrie4.sanPetyrStone,
+        eyrie4.sanLysaTower,
+        eyrie4.sanOlennaPoison,
+        eyrie4.sanOswell,
+        eyrie4.sanMarillionDrunk,
+      ],
+    },
+    // Lysa's death: "Mockingbird" (37) and Sansa VII (224). The cousin's
+    // tantrum differs by medium, and Marillion is the books' alone.
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'episode',
+      value: [
+        eyrie4.sanPetyrKiss,
+        eyrie4.sanLysaMoonDoor,
+        eyrie4.sanRobinSlap,
+        eyrie4.sanTyrionDefends,
+        kingsLanding3.sanCatelynDead,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 224,
+      source: 'episode',
+      value: [
+        eyrie4.sanPetyrLies,
+        eyrie4.sanLysaMoonDoor,
+        eyrie4.sanYohn,
+        eyrie4.sanAnya,
+        eyrie4.sanRobinTour,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [
+        eyrie4.sanPetyrKiss,
+        eyrie4.sanLysaMoonDoor,
+        eyrie4.sanRobinDoll,
+        eyrie4.sanMarillionBlamed,
+        eyrie4.sanOlennaPoison,
       ],
     },
   ],
@@ -28996,6 +30067,41 @@ export const season1Relationships = {
         crown.lysRobin,
       ],
     },
+    // Stage 4 (#1765): the wedding, "First of His Name" (35) and Sansa VI
+    // (212), then her death in both media, "Mockingbird" (37) and Sansa VII
+    // (224). Her page holds there.
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'episode',
+      value: [
+        eyrie4.lysPetyrWed,
+        eyrie4.lysSansaJealous,
+        eyrie4.lysRobinMatch,
+        riverlands3.lyCatelyn,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'chapter',
+      value: [
+        eyrie4.lysPetyrTower,
+        eyrie4.lysSansaHidden,
+        eyrie4.lysRobinMatch,
+        riverlands3.lyCatelyn,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 224,
+      value: [
+        eyrie4.lysPetyrPushes,
+        eyrie4.lysSansaThreat,
+        eyrie4.lysRobinSon,
+        riverlands3.lyCatelyn,
+      ],
+    },
   ],
   'robin-arryn': [
     // The same split as Lysa's: the show has the nursing and the fly line in
@@ -29028,6 +30134,56 @@ export const season1Relationships = {
       episode: 29,
       chapter: 195,
       value: [crown.rbnLysa, riverlands3.rnCatelyn, crown.rbnTyrionFreed],
+    },
+    // Stage 4 (#1765): his mother's wedding, "First of His Name" (35) and
+    // Sansa VI (212); her death, "Mockingbird" (37) and Sansa VII (224),
+    // where the cousins' quarrel differs by medium; the tour of the Vale,
+    // "The Mountain and the Viper" (38).
+    {
+      episode: 35,
+      chapter: 212,
+      value: [
+        eyrie4.rbnLysaWeds,
+        eyrie4.rbnSansaMatch,
+        eyrie4.rbnPetyr,
+        riverlands3.rnCatelyn,
+        crown.rbnTyrionFreed,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'episode',
+      value: [
+        eyrie4.rbnLysaDead,
+        eyrie4.rbnSansaSlap,
+        eyrie4.rbnPetyrWidower,
+        riverlands3.rnCatelyn,
+        crown.rbnTyrionFreed,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 224,
+      source: 'episode',
+      value: [
+        eyrie4.rbnPetyrTour,
+        eyrie4.rbnSansaTour,
+        eyrie4.rbnLysaDead,
+        riverlands3.rnCatelyn,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [
+        eyrie4.rbnLysaDead,
+        eyrie4.rbnSansaDoll,
+        eyrie4.rbnPetyrWidower,
+        riverlands3.rnCatelyn,
+        crown.rbnTyrionFreed,
+      ],
     },
   ],
   // Show: Bronn joins Catelyn's party between "Cripples, Bastards, and
@@ -29601,6 +30757,122 @@ export const season1Relationships = {
         kingsLanding2.petJoffreyHarrenhal,
       ],
     },
+    // Stage 3's books gap (#1765): Sansa III (172), Tywin weds Sansa to
+    // Tyrion and the Tyrells' plan ends.
+    {
+      episode: 28,
+      chapter: 172,
+      source: 'chapter',
+      value: [
+        kingsLanding3.petTywinBook,
+        kingsLanding3.petLysaBook,
+        kingsLanding3.petTyrionBook,
+        eyrie4.petSansaGiven,
+        kingsLanding2.petJoffreyHarrenhal,
+      ],
+    },
+    // Stage 4 (#1765). The books: Tyrion VIII (204), the king's death.
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        eyrie4.petJoffreyDead,
+        eyrie4.petTyrionAccused,
+        kingsLanding3.petTywinBook,
+        kingsLanding3.petLysaBook,
+        eyrie4.petSansaGiven,
+      ],
+    },
+    // Both media: the escape, "Breaker of Chains" (33) and Sansa V (205).
+    {
+      episode: 33,
+      chapter: 205,
+      value: [
+        eyrie4.petSansaShip,
+        eyrie4.petDontosKilled,
+        eyrie4.petJoffreyDead,
+        eyrie4.petTyrionAccused,
+        eyrie4.petLysaSuit,
+      ],
+    },
+    // The show: "Oathkeeper" (34) and "First of His Name" (35).
+    {
+      episode: 34,
+      chapter: 206,
+      source: 'episode',
+      value: [
+        eyrie4.petSansaNecklace,
+        eyrie4.petDontosKilled,
+        eyrie4.petJoffreyDead,
+        eyrie4.petTyrionAccused,
+        eyrie4.petLysaSuit,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'episode',
+      value: [
+        eyrie4.petLysaWed,
+        eyrie4.petSansaAlayne,
+        eyrie4.petRobin,
+        eyrie4.petJoffreyDead,
+        eyrie4.petTyrionAccused,
+      ],
+    },
+    // The books: Sansa VI (212).
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'chapter',
+      value: [
+        eyrie4.petLysaTower,
+        eyrie4.petSansaStone,
+        eyrie4.petOlenna,
+        eyrie4.petOswell,
+        eyrie4.petJoffreyDead,
+      ],
+    },
+    // Lysa's death: "Mockingbird" (37) and Sansa VII (224), where the books
+    // add Marillion. Then the lords' questions, "The Mountain and the
+    // Viper" (38).
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'episode',
+      value: [
+        eyrie4.petLysaPushed,
+        eyrie4.petSansaKiss,
+        eyrie4.petRobinMotherless,
+        eyrie4.petJoffreyDead,
+        eyrie4.petTyrionAccused,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 224,
+      source: 'episode',
+      value: [
+        eyrie4.petSansaLies,
+        eyrie4.petYohn,
+        eyrie4.petAnya,
+        eyrie4.petLysaDead,
+        eyrie4.petRobinTour,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [
+        eyrie4.petLysaPushed,
+        eyrie4.petSansaKiss,
+        eyrie4.petMarillion,
+        eyrie4.petRobinMotherless,
+        eyrie4.petOlenna,
+      ],
+    },
   ],
   // The show's Varys meets Illyrio and hears from Jorah; the books never
   // name the man Arya overhears and bring Jorah's reports to the council in
@@ -29857,6 +31129,20 @@ export const season1Relationships = {
     // Stage 4 (#1763). The show: "The Children" (40), with his testimony
     // at 36. The books: Tyrion XI (221), with his testimony at 210 and
     // the Mountain in his solar at 216.
+    // Stage 4 (#1765), the show: Littlefinger gone to the Vale to wed Lysa
+    // ("Two Swords", 31) and Tyrion seized at the feast ("The Lion and the
+    // Rose", 32).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        kingsLanding3.pycTywinShow,
+        eyrie4.pycPetyrGone,
+        eyrie4.pycTyrionSeized,
+        kingsLanding3.pycCerseiChair,
+      ],
+    },
     {
       episode: 40,
       chapter: 221,
@@ -30287,6 +31573,103 @@ export const season1Relationships = {
         riverlands2.gregChiswyck,
         riverlands2.gregPolliverBook,
         riverlands2.gregAryaBook,
+      ],
+    },
+    // Stage 4 (#1764). The show: "Two Swords" (31), Oberyn's arrival, and
+    // "Mockingbird" (37), the trial by combat set.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'episode',
+      value: [
+        dorne4.greOberyn31,
+        riverlands2.gregTywinCastellan,
+        riverlands2.gregAryaLeft,
+        riverlands2.gregAmory,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 214,
+      source: 'episode',
+      value: [dorne4.greCersei37, dorne4.greTyrion37, dorne4.greOberyn37],
+    },
+    // The books: Tyrion VI (197), the Dornishmen in the city, where
+    // Chiswyck, dead since Arya VII (104), leaves the selection; Jaime VII
+    // (206), Harrenhal taken.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'chapter',
+      value: [
+        dorne4.greTywin197,
+        dorne4.greOberynBooks,
+        riverlands2.gregTickler,
+        riverlands2.gregPolliverBook,
+        riverlands2.gregAryaBook,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        dorne4.greTywin206,
+        dorne4.greVargo206,
+        dorne4.greOberynBooks,
+        riverlands2.gregTickler,
+        riverlands2.gregPolliverBook,
+      ],
+    },
+    // Both media: the trial by combat, "The Mountain and the Viper" (38)
+    // and Tyrion X (214).
+    {
+      episode: 38,
+      chapter: 214,
+      value: [
+        dorne4.greOberynKilled,
+        dorne4.greCerseiChampion,
+        dorne4.greTyrionChampion,
+      ],
+    },
+    // The show: "The Children" (40), Qyburn and the poison. Tywin, killed
+    // that night, leaves the selection.
+    {
+      episode: 40,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        dorne4.greQyburn40,
+        dorne4.grePycelle40,
+        dorne4.greCersei40,
+        dorne4.greOberynPoison,
+        dorne4.greTyrionChampion,
+      ],
+    },
+    // The books: Jaime IX (216), kept alive in Pycelle's solar, and Tyrion
+    // XI (221), Tywin's death.
+    {
+      episode: 39,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        dorne4.grePycelle216,
+        dorne4.greTywin216,
+        dorne4.greOberynWounds,
+        dorne4.greCerseiChampion,
+        dorne4.greTyrionChampion,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'chapter',
+      value: [
+        dorne4.grePycelle221,
+        dorne4.greTywin221,
+        dorne4.greOberynWounds,
+        dorne4.greCerseiChampion,
+        dorne4.greTyrionChampion,
       ],
     },
   ],
@@ -30847,6 +32230,13 @@ export const season1Relationships = {
   ],
   'yohn-royce': [
     { episode: 38, chapter: 30, source: 'chapter', value: [crown.yohRobar] },
+    // Stage 4 (#1765), the show: "The Mountain and the Viper" (38).
+    {
+      episode: 38,
+      chapter: 224,
+      source: 'episode',
+      value: [eyrie4.yohPetyr, eyrie4.yohSansa, eyrie4.yohLysa, eyrie4.yohAnya],
+    },
   ],
   'stiv': [
     {
@@ -31283,6 +32673,19 @@ export const season1Relationships = {
         riverlands3.brLysa195,
       ],
     },
+    // Stage 4 (#1765): his niece Lysa dies in Sansa VII (224).
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [
+        riverlands3.brRobb195,
+        riverlands3.brCatelyn195,
+        riverlands3.brEdmure179,
+        riverlands3.brHoster179,
+        eyrie4.bryLysaDead,
+      ],
+    },
   ],
   // Hot Pie's book record opens after stage 1 (chapter 75). Lommy's show
   // record opens at episode 31, past stage 2, where his name is first said
@@ -31395,6 +32798,26 @@ export const season1Relationships = {
       source: 'chapter',
       value: [riverlands3.mrCatelyn, crown.marTyrion],
     },
+    // Stage 4 (#1765), the books alone: Sansa VI (212) and VII (224). The
+    // show's Marillion has no part in season 4.
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'chapter',
+      value: [eyrie4.mrlSansa, riverlands3.mrCatelyn, crown.marTyrion],
+    },
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [
+        eyrie4.mrlLysa,
+        eyrie4.mrlPetyr,
+        eyrie4.mrlSansa,
+        riverlands3.mrCatelyn,
+        crown.marTyrion,
+      ],
+    },
   ],
   'willis-wode': [
     { episode: 4, chapter: 29, value: [crown.wilCatelyn, crown.wilTyrion] },
@@ -31437,6 +32860,13 @@ export const season1Relationships = {
       source: 'chapter',
       value: [riverlands3.neCatelyn195, crown.nesLysa],
     },
+    // Stage 4 (#1765): Lysa dies in Sansa VII (224).
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [riverlands3.neCatelyn195, eyrie4.nesLysaDead],
+    },
   ],
   'mya-stone': [
     { episode: 5, chapter: 35, source: 'chapter', value: [crown.myaCatelyn] },
@@ -31463,6 +32893,8 @@ export const season1Relationships = {
   ],
   'mord': [
     { episode: 6, chapter: 39, value: [crown.morTyrion, crown.morLysa] },
+    // Stage 4 (#1765): Lysa dies, "Mockingbird" (37) and Sansa VII (224).
+    { episode: 37, chapter: 224, value: [crown.morTyrion, eyrie4.morLysaDead] },
   ],
   // Books: the hearing is Tyrion V (chapter 39). The chapter that has him
   // turned down and sent down the mountain with Tyrion is not named by the
@@ -31476,9 +32908,30 @@ export const season1Relationships = {
       source: 'chapter',
       value: [crown.lynLysa, crown.lynTyrionEscort, crown.lynBronn],
     },
+    // Stage 4 (#1765): Lysa weds Petyr in Sansa VI (212) and dies in
+    // Sansa VII (224).
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'chapter',
+      value: [eyrie4.lynLysaWed, crown.lynTyrionEscort, crown.lynBronn],
+    },
+    {
+      episode: 37,
+      chapter: 224,
+      source: 'chapter',
+      value: [eyrie4.lynLysaDead, crown.lynTyrionEscort, crown.lynBronn],
+    },
   ],
   'anya-waynwood': [
     { episode: 38, chapter: 39, source: 'chapter', value: [crown.anyTyrion] },
+    // Stage 4 (#1765), the show: "The Mountain and the Viper" (38).
+    {
+      episode: 38,
+      chapter: 224,
+      source: 'episode',
+      value: [eyrie4.anyPetyr, eyrie4.yohSansa, eyrie4.yohLysa, eyrie4.anyYohn],
+    },
   ],
   'shagga': [
     {
