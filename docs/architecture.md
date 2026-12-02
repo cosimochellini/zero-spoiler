@@ -460,6 +460,14 @@ books' arrest between Jaime VII and IX, start Podrick Payne's road with her,
 which the books tell in Brienne II of _A Feast for Crows_ (site chapter 235,
 #852), and turn Steelshanks Walton's escort back to the Dreadfort.
 
+The Dreadfort (#1753) adds Tansy, the show's alone, Walda Frey and Ralf Kenning,
+the stage's first records in the show, whose book gates sit in _A Dance with
+Dragons_ (site chapters 292 and 304, #852). It legitimises Ramsay Snow as Ramsay
+Bolton at episode 38 and chapter 216, gives Theon Greyjoy the name Reek, Game of
+Thrones' first `epithet`, and his embassy to Moat Cailin, and gives Myranda
+Ramsay's bed and House Bolton in the show. Ramsay and Theon keep the id and name
+they open with.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
