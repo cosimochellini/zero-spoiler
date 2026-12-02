@@ -504,10 +504,12 @@ const STAGE_3_GROUPS: { group: string; issue: string; owners: string[] }[] = [
 ]
 
 /**
- * Earlier owners with a stage-3 card filed before the stage-3 relationships
- * children, by the issue that filed it, as `STAGE_2_EARLY`.
+ * Owners with a stage-3 card filed outside the stage-3 relationships
+ * children, by the issue that filed it, as `STAGE_2_EARLY`. Mag the Mighty
+ * is a stage-4 record whose book gate, Jon II (159), sits in stage 3
+ * (#1752); the stage-4 Wall child gives him his card there (#1768).
  */
-const STAGE_3_EARLY: Record<string, string> = {}
+const STAGE_3_EARLY: Record<string, string> = { 'mag-the-mighty': '#1768' }
 
 /**
  * The owners each stage-4 relationships child authors (#1745), one row per
@@ -594,7 +596,45 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'steelshanks-walton',
     ],
   },
-  { group: 'The Wall and beyond', issue: '#1768', owners: [] },
+  {
+    group: 'The Wall and beyond',
+    issue: '#1768',
+    owners: [
+      'karl-tanner',
+      'coldhands',
+      'cotter-pyke',
+      'three-eyed-crow',
+      'mag-the-mighty',
+      'jon-snow',
+      'samwell-tarly',
+      'gilly',
+      'ygritte',
+      'tormund',
+      'mance-rayder',
+      'styr',
+      'val',
+      'dalla',
+      'lord-of-bones',
+      'alliser-thorne',
+      'janos-slynt',
+      'othell-yarwyck',
+      'bowen-marsh',
+      'grenn',
+      'pypar',
+      'eddison-tollett',
+      'donal-noye',
+      'aemon',
+      'rast',
+      'ghost-direwolf',
+      'bran-stark',
+      'hodor',
+      'meera-reed',
+      'jojen-reed',
+      'stannis-baratheon',
+      'davos-seaworth',
+      'melisandre',
+    ],
+  },
   {
     group: 'The Dreadfort',
     issue: '#1769',
@@ -1281,9 +1321,15 @@ describe.each(LOCALES)(
     it('keeps the show’s escort at the oath out of the books', () => {
       expect(projected('othell-yarwyck', ep(6), locale)).toStrictEqual([])
       expect(people('othell-yarwyck', ep(7))).toContain('jon-snow')
+      // Othell's first book cards are the choosing of Jon XII (223, #1768),
+      // none of them the oath.
+      expect(projected('othell-yarwyck', ch(222), locale)).toStrictEqual([])
+      expect(people('othell-yarwyck', ch(223))).toContain('jon-snow')
       expect(
-        projected('othell-yarwyck', ch(archive.series.chapterCeiling), locale),
-      ).toStrictEqual([])
+        wordsOf(['othell-yarwyck', 'jon-snow'], ch(223), locale)?.summary,
+      ).not.toBe(
+        wordsOf(['othell-yarwyck', 'jon-snow'], ep(7), locale)?.summary,
+      )
       expect(people('jaremy-rykker', ep(6))).not.toContain('jon-snow')
       expect(people('jaremy-rykker', ep(7))).toContain('jon-snow')
       expect(
@@ -7881,6 +7927,660 @@ describe.each(LOCALES)(
         at: 36,
         person: 'ramsay-snow',
       },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(said(owner, person, mark(at - 1))).toBeDefined()
+        expect(said(owner, person, mark(at))).toBeDefined()
+        expect(said(owner, person, mark(at))).not.toBe(
+          said(owner, person, mark(at - 1)),
+        )
+      },
+    )
+  },
+)
+
+// The Wall and beyond (#1768): season 4 and chapters 197–225 at the Wall,
+// beyond it and in Stannis's host. The battle differs by medium: the show
+// kills Ygritte, Pyp and Grenn at Castle Black (39) and Karl and Rast at
+// Craster's Keep (35); the books kill Ygritte, Styr and Rast in the Thenns'
+// attack (199), Donal Noye and Mag in the tunnel (208) and Dalla in
+// childbirth (219), and choose Jon Lord Commander (223), which the show tells
+// only in season 5.
+describe.each(LOCALES)(
+  'Game of Thrones stage-4 Wall and beyond revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const deathWords = {
+      en: /\b(?:died|dies|die|dead|death|killed|kills|kill|killing)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|muoion|uccis[aoie]|uccid|cadavere|corpo)/iu,
+    }
+
+    // Every card on the group's pages for someone dead by then tells the
+    // death.
+    it.each([
+      { owner: 'jon-snow', unit: 'episode', at: 35, person: 'karl-tanner' },
+      { owner: 'jon-snow', unit: 'episode', at: 35, person: 'rast' },
+      { owner: 'jon-snow', unit: 'episode', at: 39, person: 'ygritte' },
+      { owner: 'jon-snow', unit: 'episode', at: 39, person: 'pypar' },
+      { owner: 'jon-snow', unit: 'episode', at: 39, person: 'grenn' },
+      { owner: 'jon-snow', unit: 'episode', at: 40, person: 'ygritte' },
+      { owner: 'jon-snow', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'jon-snow', unit: 'chapter', at: 199, person: 'styr' },
+      { owner: 'jon-snow', unit: 'chapter', at: 208, person: 'donal-noye' },
+      { owner: 'jon-snow', unit: 'chapter', at: 208, person: 'mag-the-mighty' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 39, person: 'pypar' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 40, person: 'grenn' },
+      { owner: 'gilly', unit: 'episode', at: 39, person: 'ygritte' },
+      { owner: 'gilly', unit: 'chapter', at: 219, person: 'dalla' },
+      { owner: 'ygritte', unit: 'chapter', at: 199, person: 'styr' },
+      { owner: 'tormund', unit: 'episode', at: 39, person: 'ygritte' },
+      { owner: 'tormund', unit: 'episode', at: 40, person: 'ygritte' },
+      { owner: 'tormund', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'tormund', unit: 'chapter', at: 225, person: 'ygritte' },
+      { owner: 'mance-rayder', unit: 'episode', at: 39, person: 'ygritte' },
+      {
+        owner: 'mance-rayder',
+        unit: 'episode',
+        at: 40,
+        person: 'mag-the-mighty',
+      },
+      { owner: 'mance-rayder', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'mance-rayder', unit: 'chapter', at: 199, person: 'styr' },
+      { owner: 'mance-rayder', unit: 'chapter', at: 225, person: 'dalla' },
+      { owner: 'styr', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'val', unit: 'chapter', at: 219, person: 'dalla' },
+      { owner: 'lord-of-bones', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'lord-of-bones', unit: 'chapter', at: 225, person: 'ygritte' },
+      { owner: 'janos-slynt', unit: 'episode', at: 39, person: 'grenn' },
+      { owner: 'pypar', unit: 'episode', at: 39, person: 'grenn' },
+      { owner: 'eddison-tollett', unit: 'episode', at: 39, person: 'grenn' },
+      { owner: 'eddison-tollett', unit: 'episode', at: 40, person: 'pypar' },
+      { owner: 'donal-noye', unit: 'chapter', at: 199, person: 'styr' },
+      {
+        owner: 'donal-noye',
+        unit: 'chapter',
+        at: 208,
+        person: 'mag-the-mighty',
+      },
+      { owner: 'rast', unit: 'episode', at: 35, person: 'karl-tanner' },
+      { owner: 'rast', unit: 'chapter', at: 199, person: 'styr' },
+      { owner: 'ghost-direwolf', unit: 'episode', at: 35, person: 'rast' },
+      { owner: 'ghost-direwolf', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'ghost-direwolf', unit: 'chapter', at: 223, person: 'ygritte' },
+      { owner: 'bran-stark', unit: 'episode', at: 35, person: 'karl-tanner' },
+      { owner: 'bran-stark', unit: 'episode', at: 40, person: 'jojen-reed' },
+      { owner: 'hodor', unit: 'episode', at: 35, person: 'karl-tanner' },
+      { owner: 'hodor', unit: 'episode', at: 40, person: 'jojen-reed' },
+      { owner: 'meera-reed', unit: 'episode', at: 35, person: 'karl-tanner' },
+      { owner: 'meera-reed', unit: 'episode', at: 40, person: 'jojen-reed' },
+      { owner: 'jojen-reed', unit: 'episode', at: 35, person: 'karl-tanner' },
+      { owner: 'karl-tanner', unit: 'episode', at: 35, person: 'rast' },
+      {
+        owner: 'three-eyed-crow',
+        unit: 'episode',
+        at: 40,
+        person: 'jojen-reed',
+      },
+      { owner: 'mag-the-mighty', unit: 'episode', at: 40, person: 'grenn' },
+      {
+        owner: 'mag-the-mighty',
+        unit: 'chapter',
+        at: 208,
+        person: 'donal-noye',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'chapter',
+        at: 207,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'chapter',
+        at: 207,
+        person: 'joffrey-baratheon',
+      },
+    ] as const)(
+      'tells $person’s death on $owner’s $unit $at card',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, unit === 'episode' ? ep(at) : ch(at))
+
+        expect(card).toBeDefined()
+        expect(card).toMatch(deathWords[locale])
+      },
+    )
+
+    it('ends the attack on the Wall where each medium ends it', () => {
+      const climb = locale === 'en' ? /climb the Wall/u : /scalare la Barriera/u
+
+      // The show: Tormund's band strikes Castle Black at 39, the night
+      // Mance's host attacks from the north; Stannis breaks the host at 40.
+      expect(said('tormund', 'mance-rayder', ep(38))).toMatch(climb)
+      expect(said('tormund', 'mance-rayder', ep(39))).not.toMatch(climb)
+      expect(said('mance-rayder', 'tormund', ep(38))).toMatch(climb)
+      expect(said('mance-rayder', 'tormund', ep(39))).not.toMatch(climb)
+      expect(people('mance-rayder', ep(39))).not.toContain('stannis-baratheon')
+      expect(people('mance-rayder', ep(40))).toContain('stannis-baratheon')
+
+      // The books: Stannis's knights take Mance during the parley (217).
+      expect(people('mance-rayder', ch(216))).not.toContain('stannis-baratheon')
+      expect(people('mance-rayder', ch(217))).toContain('stannis-baratheon')
+    })
+
+    it('ends Jon’s errand to Mance once Stannis takes him', () => {
+      const kill = locale === 'en' ? /to kill Mance/u : /uccidere Mance/u
+      const back = locale === 'en' ? /came back/u : /è tornato/u
+
+      expect(said('samwell-tarly', 'jon-snow', ep(39))).toMatch(kill)
+      expect(said('samwell-tarly', 'jon-snow', ep(40))).toMatch(back)
+      expect(said('jon-snow', 'janos-slynt', ch(217))).toMatch(
+        locale === 'en' ?
+          /kill the wildling king/u
+        : /uccidere il re dei bruti/u,
+      )
+      expect(said('jon-snow', 'janos-slynt', ch(220))).not.toMatch(
+        locale === 'en' ?
+          /kill the wildling king/u
+        : /uccidere il re dei bruti/u,
+      )
+    })
+
+    // Review round 1 (#1813): the contest is open at 222 and told in the
+    // past at Jon XII (223), where Jon is chosen.
+    it.each([
+      {
+        owner: 'cotter-pyke',
+        person: 'janos-slynt',
+        open: { en: 'has been gaining votes', it: 'sta guadagnando voti' },
+        past: {
+          en: 'is chosen over Janos',
+          it: 'viene scelto al posto di Janos',
+        },
+      },
+      {
+        owner: 'cotter-pyke',
+        person: 'stannis-baratheon',
+        open: { en: 'is taking so long', it: 'impiegano tanto' },
+        past: { en: 'has now chosen Jon', it: 'la scelta è caduta su Jon' },
+      },
+      {
+        owner: 'samwell-tarly',
+        person: 'cotter-pyke',
+        open: {
+          en: 'talks him into backing Jon',
+          it: 'lo convince a sostenere',
+        },
+        past: {
+          en: 'who is chosen Lord Commander',
+          it: 'che viene scelto come Lord Comandante',
+        },
+      },
+      {
+        owner: 'samwell-tarly',
+        person: 'aemon',
+        open: {
+          en: 'could help bring the choosing to an end',
+          it: 'potrebbe aiutare a chiudere la scelta',
+        },
+        past: {
+          en: 'It ends with Jon chosen Lord Commander',
+          it: 'La scelta si chiude con Jon scelto',
+        },
+      },
+      {
+        owner: 'aemon',
+        person: 'samwell-tarly',
+        open: {
+          en: 'could help end the choosing',
+          it: 'potrebbe aiutare a chiudere la scelta',
+        },
+        past: {
+          en: 'and Jon is chosen Lord Commander',
+          it: 'che viene scelto come Lord Comandante',
+        },
+      },
+      {
+        owner: 'aemon',
+        person: 'stannis-baratheon',
+        open: {
+          en: 'once the Watch chooses its Lord Commander',
+          it: 'avranno scelto il Lord Comandante',
+        },
+        past: {
+          en: 'The Watch has now chosen Jon',
+          it: 'Ora i Guardiani della notte hanno scelto Jon',
+        },
+      },
+      {
+        owner: 'janos-slynt',
+        person: 'bowen-marsh',
+        open: { en: 'and backs Janos', it: 'e sostiene Janos' },
+        past: { en: 'Janos lost to Jon', it: 'Janos ha perso contro Jon' },
+      },
+      {
+        owner: 'bowen-marsh',
+        person: 'janos-slynt',
+        open: {
+          en: 'The candidate Bowen backs',
+          it: 'Il candidato che Bowen sostiene',
+        },
+        past: { en: 'Janos loses to Jon', it: 'Janos perde contro Jon' },
+      },
+    ] as const)(
+      'tells the choosing in the past on $owner’s card for $person from 223',
+      ({ owner, person, open, past }) => {
+        const before = said(owner, person, ch(222))
+        const after = said(owner, person, ch(223))
+
+        expect(before).toContain(open[locale])
+        expect(before).not.toContain(past[locale])
+        expect(after).toContain(past[locale])
+        expect(after).not.toContain(open[locale])
+        expect(said(owner, person, ch(225))).toBe(after)
+      },
+    )
+
+    it.each([
+      // Jon leaves the ice cell as Janos's envoy in Jon X (217).
+      { owner: 'aemon', person: 'jon-snow' },
+      { owner: 'aemon', person: 'janos-slynt' },
+      { owner: 'alliser-thorne', person: 'jon-snow' },
+      { owner: 'lord-of-bones', person: 'jon-snow' },
+      { owner: 'janos-slynt', person: 'aemon' },
+    ] as const)(
+      'moves Jon out of the cell on $owner’s card for $person at 217',
+      ({ owner, person }) => {
+        const mance =
+          locale === 'en' ?
+            /treat with Mance|from hanging Jon/u
+          : /trattare con Mance|impiccare Jon/u
+
+        expect(said(owner, person, ch(216))).toBeDefined()
+        expect(said(owner, person, ch(216))).not.toMatch(mance)
+        expect(said(owner, person, ch(217))).toMatch(mance)
+      },
+    )
+
+    it('drops Davos’s cell from Stannis’s show card on Shireen at 33', () => {
+      const cell = locale === 'en' ? /dungeon/u : /in cella/u
+
+      expect(said('stannis-baratheon', 'shireen-baratheon', ep(32))).toMatch(
+        cell,
+      )
+      expect(
+        said('stannis-baratheon', 'shireen-baratheon', ep(33)),
+      ).not.toMatch(cell)
+      expect(people('stannis-baratheon', ep(33))).toContain('davos-seaworth')
+    })
+
+    it('ends Stannis’s offer to Jon at the choosing, in the books alone', () => {
+      const chosen =
+        locale === 'en' ?
+          /chosen Lord Commander/u
+        : /scelto come Lord Comandante/u
+
+      expect(said('stannis-baratheon', 'jon-snow', ch(222))).not.toMatch(chosen)
+      expect(said('stannis-baratheon', 'jon-snow', ch(223))).toMatch(chosen)
+      expect(said('samwell-tarly', 'jon-snow', ch(223))).toMatch(chosen)
+
+      for (const owner of ['stannis-baratheon', 'samwell-tarly', 'jon-snow']) {
+        const cards = projected(owner, ep(40), locale)
+        for (const card of cards) {
+          expect(card.summary, owner).not.toMatch(chosen)
+        }
+      }
+    })
+
+    it('brings Bran to the cave in the show and to the Black Gate in the books', () => {
+      expect(people('bran-stark', ep(39))).not.toContain('three-eyed-crow')
+      expect(people('bran-stark', ep(40))).toContain('three-eyed-crow')
+      expect(people('bran-stark', ch(199))).not.toContain('coldhands')
+      expect(people('bran-stark', ch(200))).toContain('coldhands')
+
+      for (const chapter of [200, 225]) {
+        expect(people('bran-stark', ch(chapter))).not.toContain(
+          'three-eyed-crow',
+        )
+      }
+
+      expect(projected('three-eyed-crow', ep(39), locale)).toStrictEqual([])
+      expect(people('three-eyed-crow', ep(40))).toContain('bran-stark')
+    })
+
+    it('keeps each medium’s own people in its medium', () => {
+      for (const owner of ['bran-stark', 'samwell-tarly', 'gilly']) {
+        expect(people(owner, ch(200)), owner).toContain('coldhands')
+        expect(people(owner, ep(40)), owner).not.toContain('coldhands')
+      }
+
+      expect(people('jon-snow', ep(35))).toContain('karl-tanner')
+      expect(people('jon-snow', ch(225))).not.toContain('karl-tanner')
+      expect(people('jon-snow', ch(199))).toContain('styr')
+      expect(people('jon-snow', ep(39))).not.toContain('styr')
+      expect(people('jon-snow', ep(40))).not.toContain('cotter-pyke')
+      expect(people('samwell-tarly', ch(222))).toContain('cotter-pyke')
+      expect(people('samwell-tarly', ep(39))).toContain('pypar')
+      expect(people('samwell-tarly', ch(225))).not.toContain('pypar')
+      expect(projected('karl-tanner', ch(225), locale)).toStrictEqual([])
+      expect(projected('coldhands', ep(40), locale)).toStrictEqual([])
+    })
+
+    it('opens Mag the Mighty’s cards at his gate in each medium', () => {
+      expect(projected('mag-the-mighty', ch(158), locale)).toStrictEqual([])
+      expect(people('mag-the-mighty', ch(159))).toContain('tormund')
+      expect(projected('mag-the-mighty', ep(39), locale)).toStrictEqual([])
+      expect(people('mag-the-mighty', ep(40))).toContain('grenn')
+    })
+
+    it.each([
+      { unit: 'episode', at: 31 },
+      { unit: 'episode', at: 40 },
+      { unit: 'chapter', at: 204 },
+      { unit: 'chapter', at: 222 },
+    ] as const)(
+      'no longer calls Tyrion the Hand on Janos’s $unit $at card',
+      ({ unit, at }) => {
+        const card = wordsOf(
+          ['janos-slynt', 'tyrion-lannister'],
+          unit === 'episode' ? ep(at) : ch(at),
+          locale,
+        )
+
+        expect(card).toBeDefined()
+        expect(callsHand(card, locale)).toBe(false)
+      },
+    )
+
+    it.each([
+      // owner, the medium and number of a one-medium snapshot, a person on it
+      { owner: 'jon-snow', unit: 'episode', at: 31, person: 'janos-slynt' },
+      { owner: 'jon-snow', unit: 'episode', at: 34, person: 'grenn' },
+      { owner: 'jon-snow', unit: 'episode', at: 35, person: 'karl-tanner' },
+      { owner: 'jon-snow', unit: 'episode', at: 39, person: 'pypar' },
+      { owner: 'jon-snow', unit: 'episode', at: 40, person: 'melisandre' },
+      { owner: 'jon-snow', unit: 'chapter', at: 199, person: 'donal-noye' },
+      { owner: 'jon-snow', unit: 'chapter', at: 208, person: 'mag-the-mighty' },
+      { owner: 'jon-snow', unit: 'chapter', at: 213, person: 'lord-of-bones' },
+      { owner: 'jon-snow', unit: 'chapter', at: 217, person: 'val' },
+      { owner: 'jon-snow', unit: 'chapter', at: 220, person: 'melisandre' },
+      { owner: 'jon-snow', unit: 'chapter', at: 223, person: 'othell-yarwyck' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 39, person: 'pypar' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 200, person: 'coldhands' },
+      {
+        owner: 'samwell-tarly',
+        unit: 'chapter',
+        at: 222,
+        person: 'cotter-pyke',
+      },
+      { owner: 'gilly', unit: 'episode', at: 38, person: 'ygritte' },
+      { owner: 'gilly', unit: 'episode', at: 39, person: 'janos-slynt' },
+      { owner: 'gilly', unit: 'chapter', at: 200, person: 'coldhands' },
+      { owner: 'gilly', unit: 'chapter', at: 219, person: 'dalla' },
+      { owner: 'ygritte', unit: 'episode', at: 38, person: 'gilly' },
+      { owner: 'ygritte', unit: 'episode', at: 39, person: 'pypar' },
+      { owner: 'tormund', unit: 'episode', at: 39, person: 'alliser-thorne' },
+      { owner: 'tormund', unit: 'episode', at: 40, person: 'aemon' },
+      {
+        owner: 'tormund',
+        unit: 'chapter',
+        at: 217,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'mance-rayder',
+        unit: 'episode',
+        at: 40,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'mance-rayder', unit: 'chapter', at: 217, person: 'val' },
+      { owner: 'mance-rayder', unit: 'chapter', at: 219, person: 'gilly' },
+      { owner: 'styr', unit: 'chapter', at: 199, person: 'donal-noye' },
+      { owner: 'val', unit: 'chapter', at: 217, person: 'jon-snow' },
+      { owner: 'val', unit: 'chapter', at: 219, person: 'gilly' },
+      { owner: 'dalla', unit: 'chapter', at: 217, person: 'jon-snow' },
+      { owner: 'dalla', unit: 'chapter', at: 219, person: 'gilly' },
+      {
+        owner: 'lord-of-bones',
+        unit: 'chapter',
+        at: 213,
+        person: 'janos-slynt',
+      },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 31,
+        person: 'janos-slynt',
+      },
+      { owner: 'alliser-thorne', unit: 'episode', at: 39, person: 'tormund' },
+      {
+        owner: 'alliser-thorne',
+        unit: 'chapter',
+        at: 213,
+        person: 'janos-slynt',
+      },
+      {
+        owner: 'alliser-thorne',
+        unit: 'chapter',
+        at: 223,
+        person: 'othell-yarwyck',
+      },
+      { owner: 'janos-slynt', unit: 'episode', at: 31, person: 'jon-snow' },
+      { owner: 'janos-slynt', unit: 'episode', at: 39, person: 'gilly' },
+      { owner: 'janos-slynt', unit: 'chapter', at: 213, person: 'jon-snow' },
+      { owner: 'janos-slynt', unit: 'chapter', at: 219, person: 'bowen-marsh' },
+      {
+        owner: 'janos-slynt',
+        unit: 'chapter',
+        at: 222,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'othell-yarwyck',
+        unit: 'episode',
+        at: 31,
+        person: 'alliser-thorne',
+      },
+      { owner: 'othell-yarwyck', unit: 'chapter', at: 223, person: 'jon-snow' },
+      { owner: 'bowen-marsh', unit: 'chapter', at: 219, person: 'janos-slynt' },
+      {
+        owner: 'bowen-marsh',
+        unit: 'chapter',
+        at: 223,
+        person: 'othell-yarwyck',
+      },
+      { owner: 'grenn', unit: 'episode', at: 39, person: 'janos-slynt' },
+      { owner: 'pypar', unit: 'episode', at: 39, person: 'ygritte' },
+      { owner: 'eddison-tollett', unit: 'episode', at: 39, person: 'pypar' },
+      { owner: 'donal-noye', unit: 'chapter', at: 199, person: 'styr' },
+      {
+        owner: 'donal-noye',
+        unit: 'chapter',
+        at: 208,
+        person: 'mag-the-mighty',
+      },
+      { owner: 'aemon', unit: 'episode', at: 31, person: 'alliser-thorne' },
+      { owner: 'aemon', unit: 'episode', at: 40, person: 'tormund' },
+      { owner: 'aemon', unit: 'chapter', at: 213, person: 'janos-slynt' },
+      { owner: 'aemon', unit: 'chapter', at: 222, person: 'melisandre' },
+      { owner: 'rast', unit: 'episode', at: 34, person: 'karl-tanner' },
+      { owner: 'rast', unit: 'episode', at: 35, person: 'jon-snow' },
+      { owner: 'rast', unit: 'chapter', at: 199, person: 'styr' },
+      { owner: 'ghost-direwolf', unit: 'episode', at: 35, person: 'rast' },
+      { owner: 'bran-stark', unit: 'episode', at: 34, person: 'karl-tanner' },
+      { owner: 'bran-stark', unit: 'episode', at: 35, person: 'jon-snow' },
+      {
+        owner: 'bran-stark',
+        unit: 'episode',
+        at: 40,
+        person: 'three-eyed-crow',
+      },
+      { owner: 'bran-stark', unit: 'chapter', at: 200, person: 'coldhands' },
+      { owner: 'hodor', unit: 'episode', at: 35, person: 'karl-tanner' },
+      { owner: 'hodor', unit: 'episode', at: 40, person: 'three-eyed-crow' },
+      { owner: 'hodor', unit: 'chapter', at: 200, person: 'samwell-tarly' },
+      { owner: 'meera-reed', unit: 'episode', at: 35, person: 'karl-tanner' },
+      {
+        owner: 'meera-reed',
+        unit: 'episode',
+        at: 40,
+        person: 'three-eyed-crow',
+      },
+      {
+        owner: 'meera-reed',
+        unit: 'chapter',
+        at: 200,
+        person: 'samwell-tarly',
+      },
+      { owner: 'jojen-reed', unit: 'episode', at: 35, person: 'karl-tanner' },
+      {
+        owner: 'jojen-reed',
+        unit: 'episode',
+        at: 40,
+        person: 'three-eyed-crow',
+      },
+      { owner: 'jojen-reed', unit: 'chapter', at: 200, person: 'coldhands' },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 40,
+        person: 'mance-rayder',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'chapter',
+        at: 207,
+        person: 'joffrey-baratheon',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'chapter',
+        at: 217,
+        person: 'mance-rayder',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'chapter',
+        at: 220,
+        person: 'jon-snow',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'chapter',
+        at: 222,
+        person: 'janos-slynt',
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 36,
+        person: 'salladhor-saan',
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 40,
+        person: 'mance-rayder',
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'chapter',
+        at: 207,
+        person: 'joffrey-baratheon',
+      },
+      { owner: 'melisandre', unit: 'episode', at: 40, person: 'jon-snow' },
+      { owner: 'melisandre', unit: 'chapter', at: 220, person: 'jon-snow' },
+      { owner: 'melisandre', unit: 'chapter', at: 222, person: 'aemon' },
+      { owner: 'karl-tanner', unit: 'episode', at: 34, person: 'rast' },
+      { owner: 'karl-tanner', unit: 'episode', at: 35, person: 'jon-snow' },
+      { owner: 'coldhands', unit: 'chapter', at: 200, person: 'samwell-tarly' },
+      {
+        owner: 'cotter-pyke',
+        unit: 'chapter',
+        at: 222,
+        person: 'samwell-tarly',
+      },
+      {
+        owner: 'three-eyed-crow',
+        unit: 'episode',
+        at: 40,
+        person: 'bran-stark',
+      },
+      { owner: 'mag-the-mighty', unit: 'chapter', at: 159, person: 'tormund' },
+      {
+        owner: 'mag-the-mighty',
+        unit: 'chapter',
+        at: 208,
+        person: 'donal-noye',
+      },
+      { owner: 'mag-the-mighty', unit: 'episode', at: 40, person: 'grenn' },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person, in that medium only',
+      ({ owner, unit, at, person }) => {
+        const [mark, other] =
+          unit === 'episode' ?
+            [ep, ch(archive.series.chapterCeiling)]
+          : [ch, ep(archive.series.episodeCeiling)]
+
+        expect(people(owner, mark(at - 1))).not.toContain(person)
+        expect(people(owner, mark(at))).toContain(person)
+        expect(said(owner, person, other)).not.toBe(
+          said(owner, person, mark(at)),
+        )
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it rewords
+      { owner: 'samwell-tarly', unit: 'episode', at: 33, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 38, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 40, person: 'jon-snow' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 219, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 223, person: 'jon-snow' },
+      { owner: 'gilly', unit: 'episode', at: 33, person: 'samwell-tarly' },
+      { owner: 'ygritte', unit: 'episode', at: 31, person: 'tormund' },
+      { owner: 'ygritte', unit: 'chapter', at: 199, person: 'jon-snow' },
+      { owner: 'tormund', unit: 'episode', at: 31, person: 'ygritte' },
+      { owner: 'tormund', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'mance-rayder', unit: 'episode', at: 39, person: 'ygritte' },
+      { owner: 'mance-rayder', unit: 'chapter', at: 199, person: 'styr' },
+      { owner: 'lord-of-bones', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'alliser-thorne', unit: 'episode', at: 34, person: 'jon-snow' },
+      { owner: 'janos-slynt', unit: 'episode', at: 34, person: 'jon-snow' },
+      {
+        owner: 'janos-slynt',
+        unit: 'chapter',
+        at: 204,
+        person: 'tyrion-lannister',
+      },
+      { owner: 'janos-slynt', unit: 'chapter', at: 217, person: 'jon-snow' },
+      { owner: 'janos-slynt', unit: 'chapter', at: 223, person: 'jon-snow' },
+      { owner: 'grenn', unit: 'episode', at: 33, person: 'jon-snow' },
+      { owner: 'eddison-tollett', unit: 'episode', at: 33, person: 'grenn' },
+      { owner: 'aemon', unit: 'chapter', at: 208, person: 'jon-snow' },
+      { owner: 'ghost-direwolf', unit: 'chapter', at: 199, person: 'ygritte' },
+      { owner: 'ghost-direwolf', unit: 'chapter', at: 223, person: 'jon-snow' },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'chapter',
+        at: 223,
+        person: 'jon-snow',
+      },
+      {
+        owner: 'melisandre',
+        unit: 'chapter',
+        at: 207,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'cotter-pyke', unit: 'chapter', at: 223, person: 'jon-snow' },
     ] as const)(
       'rewords $owner’s card in its $unit $at snapshot for $person',
       ({ owner, unit, at, person }) => {

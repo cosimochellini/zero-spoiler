@@ -3059,6 +3059,464 @@ const COUSINS_BEFORE_THE_WEDDING = [
 ] satisfies Timeline<Relationship[]>
 
 /**
+ * Stage 4 (#1768), the Wall and beyond: the wildlings. The show: Tormund's
+ * band south of the Wall (31), the attack on Castle Black (39) and Stannis's
+ * charge (40). The books: the Thenns' attack (Jon VII, 199), the giant in the
+ * tunnel (Jon VIII, 208), the parley and Stannis's charge (Jon X, 217) and
+ * Dalla's death (Samwell IV, 219). The show's Styr, Val and Dalla are not
+ * filed in the stage, and its Tormund is taken at Castle Black (39), where
+ * the books' Tormund escapes Stannis's knights (217). Mag the Mighty's book
+ * side opens in stage 3, at his gate (Jon II, 159).
+ */
+const wall4 = {
+  // Tormund, the show
+  toYgritte31: {
+    character: 'ygritte',
+    type: { en: 'Raider of his band', it: 'Predatrice della sua banda' },
+    summary: {
+      en: 'A raider of his band, whom he chides for not finishing Jon off.',
+      it: 'Una predatrice della sua banda, che Tormund rimprovera per non aver finito Jon.',
+    },
+  },
+  toJon39: {
+    character: 'jon-snow',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The crow who left them for the Watch. In the battle at Castle Black Jon brings Tormund down with crossbow bolts, and the Watch takes him prisoner.',
+      it: 'Il corvo che li ha lasciati per i Guardiani della notte. Nella battaglia di Castello Nero Jon abbatte Tormund con le frecce di balestra, e i Guardiani della notte lo fanno prigioniero.',
+    },
+  },
+  toYgritte39: {
+    character: 'ygritte',
+    type: { en: 'Raider of his band', it: 'Predatrice della sua banda' },
+    summary: {
+      en: 'A raider of his band, killed in the attack on Castle Black.',
+      it: 'Una predatrice della sua banda, uccisa nell’attacco a Castello Nero.',
+    },
+  },
+  toAlliser39: {
+    character: 'alliser-thorne',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The knight he duels on the walkways of Castle Black. Tormund wounds him badly.',
+      it: 'Il cavaliere con cui si batte sui camminamenti di Castello Nero. Tormund lo ferisce gravemente.',
+    },
+  },
+  toJon40: {
+    character: 'jon-snow',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The crow who took him prisoner. Tormund tells Jon that Ygritte loved Jon, and asks Jon to burn her in the true north.',
+      it: 'Il corvo che lo ha fatto prigioniero. Secondo Tormund, Ygritte amava Jon, e Tormund chiede a Jon di bruciarla nel vero nord.',
+    },
+  },
+  toAemon40: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The blind maester who dresses his arrow wounds.',
+      it: 'Il maestro cieco che gli cura le ferite di freccia.',
+    },
+  },
+  toMance40: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall. The day after the battle, Stannis’s riders break his host and Mance surrenders.',
+      it: 'Il Re oltre la Barriera. Il giorno dopo la battaglia i cavalieri di Stannis travolgono il suo esercito e Mance si arrende.',
+    },
+  },
+  // Tormund, the books
+  toYgritte199: {
+    character: 'ygritte',
+    type: { en: 'Spearwife of his band', it: 'Lancera della sua banda' },
+    summary: {
+      en: 'A spearwife who joined his band with Jon. She dies in the attack on Castle Black.',
+      it: 'Una lancera che si è unita alla sua banda con Jon. Muore nell’attacco a Castello Nero.',
+    },
+  },
+  toJon217: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who comes to parley for the Watch. Tormund greets him almost as a friend, takes him to Mance and defends Jon’s right to speak.',
+      it: 'Il corvo che viene a trattare per i Guardiani della notte. Tormund lo accoglie quasi come un amico, lo porta da Mance e difende il diritto di Jon a parlare.',
+    },
+  },
+  toMance217: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, who threatens to have Tormund sound the Horn of Winter. When Stannis’s knights attack, Mance is taken.',
+      it: 'Il Re oltre la Barriera, che minaccia di far suonare a Tormund il Corno dell’Inverno. Quando i cavalieri di Stannis attaccano, Mance viene catturato.',
+    },
+  },
+  toStannis217: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The king whose knights break Tormund’s spearmen from the flank. Tormund escapes them.',
+      it: 'Il re i cui cavalieri travolgono di fianco i lancieri di Tormund. Tormund riesce a sfuggire.',
+    },
+  },
+  // Fixes for ended plans
+  toMance39: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, whose host attacks the Wall from the north the night Tormund’s band strikes Castle Black from the south.',
+      it: 'Il Re oltre la Barriera, il cui esercito attacca la Barriera da nord la notte in cui la banda di Tormund colpisce Castello Nero da sud.',
+    },
+  },
+  toJon199: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who rode with his war band and went back to the Watch. Jon helps hold Castle Black against the Thenns.',
+      it: 'Il corvo che ha viaggiato con la sua banda ed è tornato dai Guardiani della notte. Jon aiuta a difendere Castello Nero contro i Thenn.',
+    },
+  },
+  maJon39: {
+    character: 'jon-snow',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The deserter who climbed the Wall with Tormund and went back to the Watch. Jon fights for Castle Black when the wildlings attack it.',
+      it: 'Il disertore che ha scalato la Barriera con Tormund ed è tornato dai Guardiani della notte. Jon combatte per Castello Nero quando i bruti lo attaccano.',
+    },
+  },
+  maJon199: {
+    character: 'jon-snow',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The deserter he questioned at the Fist, who climbed the Wall with the Magnar and went back to the Watch. Jon helps hold Castle Black against Styr.',
+      it: 'Il disertore interrogato al Pugno, che ha scalato la Barriera con il Magnar ed è tornato dai Guardiani della notte. Jon aiuta a difendere Castello Nero contro Styr.',
+    },
+  },
+  // Mance Rayder, the show
+  maTormund39: {
+    character: 'tormund',
+    type: { en: 'War leader', it: 'Condottiero' },
+    summary: {
+      en: 'His lieutenant, who leads the attack on Castle Black from the south. The Watch takes Tormund prisoner.',
+      it: 'Il suo luogotenente, che guida l’attacco a Castello Nero da sud. I Guardiani della notte fanno prigioniero Tormund.',
+    },
+  },
+  maYgritte39: {
+    character: 'ygritte',
+    type: { en: 'Wildling of his host', it: 'Bruta del suo esercito' },
+    summary: {
+      en: 'The wildling girl who led Jon into his camp. She is killed in the attack on Castle Black.',
+      it: 'La ragazza dei bruti che ha condotto Jon nel suo accampamento. Viene uccisa nell’attacco a Castello Nero.',
+    },
+  },
+  maJon40: {
+    character: 'jon-snow',
+    type: { en: 'Envoy of the Watch', it: 'Inviato dei Guardiani della notte' },
+    summary: {
+      en: 'The crow who comes to parley after the battle and tells him that Ygritte is dead. Mance sees that Jon came to kill him, but Stannis’s riders strike first.',
+      it: 'Il corvo che viene a trattare dopo la battaglia e gli dice che Ygritte è morta. Mance capisce che Jon è venuto per ucciderlo, ma i cavalieri di Stannis colpiscono per primi.',
+    },
+  },
+  maStannis40: {
+    character: 'stannis-baratheon',
+    type: { en: 'King who takes him', it: 'Re che lo cattura' },
+    summary: {
+      en: 'The king whose riders break his host. Mance throws down his arms but will not kneel, and on Jon’s advice Stannis takes Mance prisoner.',
+      it: 'Il re i cui cavalieri travolgono il suo esercito. Mance getta le armi ma non si inginocchia, e su consiglio di Jon Stannis fa prigioniero Mance.',
+    },
+  },
+  maMag40: {
+    character: 'mag-the-mighty',
+    type: { en: 'King of the giants', it: 'Re dei giganti' },
+    summary: {
+      en: 'The king of the giants, last of an ancient line, who died in the tunnel beneath the Wall. Mance and Jon drink to him.',
+      it: 'Il re dei giganti, ultimo di una stirpe antichissima, morto nel tunnel sotto la Barriera. Mance e Jon brindano alla sua memoria.',
+    },
+  },
+  maYgritte40: {
+    character: 'ygritte',
+    type: { en: 'Wildling of his host', it: 'Bruta del suo esercito' },
+    summary: {
+      en: 'The wildling girl who led Jon into his camp. She died in the battle at Castle Black, and Mance drinks to her with Jon.',
+      it: 'La ragazza dei bruti che ha condotto Jon nel suo accampamento. È morta nella battaglia di Castello Nero, e Mance brinda a lei con Jon.',
+    },
+  },
+  // Mance Rayder, the books
+  maYgritte199: {
+    character: 'ygritte',
+    type: { en: 'Spearwife', it: 'Lancera' },
+    summary: {
+      en: 'The spearwife he sent to climb the Wall with Jon. She dies in the attack on Castle Black.',
+      it: 'La lancera che ha mandato a scalare la Barriera con Jon. Muore nell’attacco a Castello Nero.',
+    },
+  },
+  maStyr199: {
+    character: 'styr',
+    type: { en: 'Chief', it: 'Capo' },
+    summary: {
+      en: 'The Magnar of Thenn, whom he sent over the Wall. Styr dies leading the attack on Castle Black.',
+      it: 'Il Magnar di Thenn, che ha mandato oltre la Barriera. Styr muore guidando l’attacco a Castello Nero.',
+    },
+  },
+  maJon217: {
+    character: 'jon-snow',
+    type: { en: 'Envoy of the Watch', it: 'Inviato dei Guardiani della notte' },
+    summary: {
+      en: 'The crow sent to treat with him. Mance shows Jon the Horn of Winter and offers it for passage south of the Wall. During the parley Stannis’s knights attack.',
+      it: 'Il corvo mandato a trattare con lui. Mance mostra a Jon il Corno dell’Inverno e glielo offre in cambio del passaggio a sud della Barriera. Durante il colloquio i cavalieri di Stannis attaccano.',
+    },
+  },
+  maStannis217: {
+    character: 'stannis-baratheon',
+    type: { en: 'King who takes him', it: 'Re che lo cattura' },
+    summary: {
+      en: 'The king whose knights fall on his host from the east and take him.',
+      it: 'Il re i cui cavalieri piombano da est sul suo esercito e lo catturano.',
+    },
+  },
+  maDalla217: {
+    character: 'dalla',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, giving birth in his tent as Stannis’s knights attack.',
+      it: 'Sua moglie, che partorisce nella tenda del re mentre i cavalieri di Stannis attaccano.',
+    },
+  },
+  maVal217: {
+    character: 'val',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'His wife’s sister, who helps Dalla give birth.',
+      it: 'La sorella di sua moglie, che aiuta Dalla a partorire.',
+    },
+  },
+  maDalla219: {
+    character: 'dalla',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who dies giving birth to their son.',
+      it: 'Sua moglie, che muore dando alla luce il loro figlio.',
+    },
+  },
+  maVal219: {
+    character: 'val',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'His wife’s sister, held at Castle Black. Jon will not let her bring the baby to Mance.',
+      it: 'La sorella di sua moglie, tenuta a Castello Nero. Jon non le permette di portare il bambino da Mance.',
+    },
+  },
+  maGilly219: {
+    character: 'gilly',
+    type: { en: 'Wet nurse', it: 'Balia' },
+    summary: {
+      en: 'The wildling woman at Castle Black who nurses his son.',
+      it: 'La bruta di Castello Nero che allatta il figlio di Mance.',
+    },
+  },
+  // Styr, the books
+  stJon199: {
+    character: 'jon-snow',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The crow who fled his band. Jon helps hold Castle Black when Styr attacks it.',
+      it: 'Il corvo fuggito dalla sua banda. Jon aiuta a difendere Castello Nero quando Styr lo attacca.',
+    },
+  },
+  stNoye199: {
+    character: 'donal-noye',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'The armorer holding Castle Black. When Styr and his men climb the stair, Noye fires the kegs along it and brings the stair down on them, killing them.',
+      it: 'L’armaiolo che tiene Castello Nero. Quando Styr e i suoi uomini salgono la scala, Noye dà fuoco ai barili lungo i gradini e fa crollare la scala su di loro, uccidendoli.',
+    },
+  },
+  stYgritte199: {
+    character: 'ygritte',
+    type: { en: 'Raider of the party', it: 'Predatrice del gruppo' },
+    summary: {
+      en: 'The spearwife of his party. She dies in the same attack.',
+      it: 'La lancera del suo gruppo. Muore nello stesso attacco.',
+    },
+  },
+  // Val, the books
+  vaDalla217: {
+    character: 'dalla',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her sister, whom she helps through childbirth in Mance’s tent as Stannis’s knights attack.',
+      it: 'Sua sorella, che Val aiuta a partorire nella tenda di Mance mentre i cavalieri di Stannis attaccano.',
+    },
+  },
+  vaMance217: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband, captured by Stannis’s knights during the battle.',
+      it: 'Il marito di sua sorella, catturato dai cavalieri di Stannis durante la battaglia.',
+    },
+  },
+  vaJon217: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who comes into Mance’s tent during the birth.',
+      it: 'Il corvo che entra nella tenda di Mance durante il parto.',
+    },
+  },
+  vaDalla219: {
+    character: 'dalla',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her sister, who died giving birth.',
+      it: 'Sua sorella, morta di parto.',
+    },
+  },
+  vaMance219: {
+    character: 'mance-rayder',
+    type: { en: 'Sister’s husband', it: 'Marito della sorella' },
+    summary: {
+      en: 'Her sister’s husband, held at Castle Black, whom only Maester Aemon may see.',
+      it: 'Il marito di sua sorella, prigioniero a Castello Nero, che solo maestro Aemon può vedere.',
+    },
+  },
+  vaJon219: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who tells her she may not bring her sister’s son to Mance.',
+      it: 'Il corvo che le dice che non può portare da Mance il figlio di sua sorella.',
+    },
+  },
+  vaGilly219: {
+    character: 'gilly',
+    type: { en: 'Wet nurse', it: 'Balia' },
+    summary: {
+      en: 'The woman who nurses her sister’s son.',
+      it: 'La donna che allatta il figlio di sua sorella.',
+    },
+  },
+  // Dalla, the books
+  dlMance217: {
+    character: 'mance-rayder',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, captured by Stannis’s knights while she is giving birth.',
+      it: 'Suo marito, catturato dai cavalieri di Stannis mentre lei partorisce.',
+    },
+  },
+  dlVal217: {
+    character: 'val',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her sister, who helps her give birth.',
+      it: 'Sua sorella, che la aiuta a partorire.',
+    },
+  },
+  dlJon217: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who comes into the tent during the birth.',
+      it: 'Il corvo che entra nella tenda durante il parto.',
+    },
+  },
+  dlMance219: {
+    character: 'mance-rayder',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, a prisoner at Castle Black. She dies giving birth to his son.',
+      it: 'Suo marito, prigioniero a Castello Nero. Dalla muore dando alla luce il figlio di Mance.',
+    },
+  },
+  dlVal219: {
+    character: 'val',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her sister, who wants to bring Dalla’s son to Mance.',
+      it: 'Sua sorella, che vuole portare il figlio di Dalla da Mance.',
+    },
+  },
+  dlGilly219: {
+    character: 'gilly',
+    type: { en: 'Wet nurse', it: 'Balia' },
+    summary: {
+      en: 'The wildling woman at Castle Black who nurses Dalla’s son.',
+      it: 'La bruta di Castello Nero che allatta il figlio di Dalla.',
+    },
+  },
+  // Mag the Mighty, the books
+  mgMance159: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, whose host he follows south at the head of the giants.',
+      it: 'Il Re oltre la Barriera, di cui segue l’esercito verso sud alla testa dei giganti.',
+    },
+  },
+  mgTormund159: {
+    character: 'tormund',
+    type: { en: 'Wildling chief', it: 'Capo dei bruti' },
+    summary: {
+      en: 'The wildling chief who tells Jon the giant’s name.',
+      it: 'Il capo dei bruti che dice a Jon il nome del gigante.',
+    },
+  },
+  mgJon159: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow riding with Tormund’s band, who sees him at the head of the giants.',
+      it: 'Il corvo che viaggia con la banda di Tormund e lo vede alla testa dei giganti.',
+    },
+  },
+  mgNoye208: {
+    character: 'donal-noye',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'The armorer who meets him in the tunnel beneath the Wall. Mag and Noye kill each other there.',
+      it: 'L’armaiolo che lo affronta nel tunnel sotto la Barriera. Lì Mag e Noye si uccidono a vicenda.',
+    },
+  },
+  mgJon208: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow in command atop the Wall, who finds him dead in the tunnel beside Donal Noye.',
+      it: 'Il corvo al comando in cima alla Barriera, che lo trova morto nel tunnel accanto a Donal Noye.',
+    },
+  },
+  // Mag the Mighty, the show
+  mgMance40: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, who tells Jon after the battle that the giant who never came out of the tunnel was Mag the Mighty, king of the giants, and drinks to him.',
+      it: 'Il Re oltre la Barriera, che dopo la battaglia dice a Jon che il gigante mai uscito dal tunnel era Mag il Possente, re dei giganti, e brinda alla sua memoria.',
+    },
+  },
+  mgGrenn40: {
+    character: 'grenn',
+    type: {
+      en: 'Brother who held the gate',
+      it: 'Confratello che teneva il cancello',
+    },
+    summary: {
+      en: 'The brother who held the inner gate against him with a handful of men. Mag and Grenn both died there.',
+      it: 'Il confratello che con pochi uomini gli ha tenuto testa al cancello interno. Lì sono morti sia Mag sia Grenn.',
+    },
+  },
+  mgJon40: {
+    character: 'jon-snow',
+    type: { en: 'Crow', it: 'Corvo' },
+    summary: {
+      en: 'The crow who sent Grenn to hold the gate. Jon tells Mance how the giant died.',
+      it: 'Il corvo che ha mandato Grenn a tenere il cancello. Jon racconta a Mance come è morto il gigante.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * The Dreadfort (#1769): Myranda's stage-4 cards, the show's alone. "The
  * Lion and the Rose" (32), the hunt, and "The Laws of Gods and Men" (36),
  * the raid. The girl they hunt is pending (#1788), so no card names her.
@@ -3967,6 +4425,68 @@ export const season3Relationships = {
         wall.manTormundBook,
       ],
     },
+    // Stage 4 (#1768). The show: the attack on Castle Black (39) and
+    // Stannis's charge (40). The books: the Thenns' attack (199), the parley
+    // and Stannis's charge (217), and Dalla's death (219).
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall4.maTormund39,
+        wall4.maJon39,
+        wall4.maYgritte39,
+        wall.manQhorin21,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'episode',
+      value: [
+        wall4.maJon40,
+        wall4.maStannis40,
+        wall4.maMag40,
+        wall4.maYgritte40,
+        wall4.maTormund39,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'chapter',
+      value: [
+        wall4.maJon199,
+        wall4.maYgritte199,
+        wall4.maStyr199,
+        wall.manDalla,
+        wall.manTormundBook,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.maJon217,
+        wall4.maStannis217,
+        wall4.maDalla217,
+        wall4.maVal217,
+        wall.manTormundBook,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 219,
+      source: 'chapter',
+      value: [
+        wall4.maDalla219,
+        wall4.maVal219,
+        wall4.maGilly219,
+        wall4.maJon217,
+        wall4.maStannis217,
+      ],
+    },
   ],
   // The show: "Walk of Punishment" (23), where it names him, "The Climb"
   // (26) and "The Rains of Castamere" (29). The books: Jon I (151) and II
@@ -4001,6 +4521,56 @@ export const season3Relationships = {
       chapter: 159,
       source: 'chapter',
       value: [wall.torJonMarch, wall.torYgritteMarch, wall.torManceBook],
+    },
+    // Stage 4 (#1768). The show: his band south of the Wall (31), taken at
+    // Castle Black (39), a prisoner there (40). The books: Ygritte's death
+    // (199), and the parley and Stannis's charge, which he escapes (217).
+    {
+      episode: 31,
+      chapter: 199,
+      source: 'episode',
+      value: [wall.torJon29, wall4.toYgritte31, wall.torOrell29, wall.torMance],
+    },
+    {
+      episode: 39,
+      chapter: 208,
+      source: 'episode',
+      value: [
+        wall4.toJon39,
+        wall4.toYgritte39,
+        wall4.toAlliser39,
+        wall.torOrell29,
+        wall4.toMance39,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'episode',
+      value: [
+        wall4.toJon40,
+        wall4.toYgritte39,
+        wall4.toAemon40,
+        wall4.toMance40,
+        wall4.toAlliser39,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'chapter',
+      value: [wall4.toJon199, wall4.toYgritte199, wall.torManceBook],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.toJon217,
+        wall4.toMance217,
+        wall4.toStannis217,
+        wall4.toYgritte199,
+      ],
     },
   ],
   // The show: "Dark Wings, Dark Words" (22) to "The Rains of Castamere"
@@ -4080,6 +4650,20 @@ export const season3Relationships = {
         wall.styManceFist,
       ],
     },
+    // Stage 4 (#1768), books only: his death on the stair at Castle Black,
+    // Jon VII (199). Episode 39 only orders it.
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'chapter',
+      value: [
+        wall4.stJon199,
+        wall4.stNoye199,
+        wall4.stYgritte199,
+        wall.styJarlDead,
+        wall.styManceFist,
+      ],
+    },
   ],
   // Books only: Jon I (151).
   'dalla': [
@@ -4088,6 +4672,20 @@ export const season3Relationships = {
       chapter: 151,
       source: 'chapter',
       value: [wall.dalMance, wall.dalVal],
+    },
+    // Stage 4 (#1768), books only: the birth in Mance's tent (Jon X, 217)
+    // and her death, which Samwell IV (219) tells.
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [wall4.dlMance217, wall4.dlVal217, wall4.dlJon217],
+    },
+    {
+      episode: 40,
+      chapter: 219,
+      source: 'chapter',
+      value: [wall4.dlMance219, wall4.dlVal219, wall4.dlGilly219],
     },
   ],
   // Books only: Jon I (151), and Jarl in the past tense from his fall in Jon
@@ -4104,6 +4702,31 @@ export const season3Relationships = {
       chapter: 174,
       source: 'chapter',
       value: [wall.valDalla, wall.valJarlDead, wall.valMance],
+    },
+    // Stage 4 (#1768), books only: the birth in Mance's tent (Jon X, 217)
+    // and Dalla's death (Samwell IV, 219).
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla217,
+        wall4.vaMance217,
+        wall4.vaJon217,
+        wall.valJarlDead,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 219,
+      source: 'chapter',
+      value: [
+        wall4.vaDalla219,
+        wall4.vaMance219,
+        wall4.vaJon219,
+        wall4.vaGilly219,
+        wall.valJarlDead,
+      ],
     },
   ],
   // Books only: Jon I (151), II (159) and IV (174), where he falls.
@@ -4416,6 +5039,36 @@ export const season3Relationships = {
         brotherhood.ghoLem187,
         brotherhood.ghoGreenbeard187,
       ],
+    },
+  ],
+  // The Wall and beyond (#1768). The books: Jon II (chapter 159), his
+  // gate, where Tormund names him to Jon, and Jon VIII (208), where Jon
+  // finds him dead in the tunnel beside Donal Noye. The show: "The
+  // Children" (40), his gate, where Mance names him the night after his
+  // death in the tunnel ("The Watchers on the Wall", 39).
+  'mag-the-mighty': [
+    {
+      episode: 40,
+      chapter: 159,
+      source: 'chapter',
+      value: [wall4.mgMance159, wall4.mgTormund159, wall4.mgJon159],
+    },
+    {
+      episode: 40,
+      chapter: 208,
+      source: 'chapter',
+      value: [
+        wall4.mgNoye208,
+        wall4.mgJon208,
+        wall4.mgMance159,
+        wall4.mgTormund159,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 208,
+      source: 'episode',
+      value: [wall4.mgMance40, wall4.mgGrenn40, wall4.mgJon40],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>

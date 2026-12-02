@@ -6224,6 +6224,721 @@ const arya4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 4 (#1768), the Wall and beyond: Gilly, Ygritte, the Lord of Bones,
+ * Edd, the Reeds, and Stannis's host on its way to the Wall. The show:
+ * "Two Swords" (31) to "The Children" (40). The books: Jon VII (199), Bran
+ * IV (200), Davos VI (207), Jon IX (213), Jon X (217), Samwell IV (219),
+ * Jon XI (220), Samwell V (222) and Jon XII (223). Ygritte dies at Castle
+ * Black in both media (39 / 199), shot by a boy of the castle in the show
+ * and by an unknown crossbowman in the books; Jojen dies at the cave in the
+ * show alone (40). The books' Davos stays behind when Stannis sails north.
+ */
+const wall4 = {
+  // Gilly, the show
+  giSam33: {
+    character: 'samwell-tarly',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The brother who brought her to Castle Black. Fearing for her there, Sam takes her and her son to Mole’s Town and leaves her at an inn.',
+      it: 'Il confratello che l’ha portata a Castello Nero. Temendo per lei, Sam porta lei e il figlio alla Città della Talpa e la lascia in una locanda.',
+    },
+  },
+  giYgritte38: {
+    character: 'ygritte',
+    type: { en: 'Raider who spares her', it: 'Predatrice che la risparmia' },
+    summary: {
+      en: 'A wildling raider who finds her hiding with her baby when the wildlings sack Mole’s Town, and spares them.',
+      it: 'Una predatrice dei bruti che la trova nascosta con il bambino durante il saccheggio della Città della Talpa, e li risparmia.',
+    },
+  },
+  giSam39: {
+    character: 'samwell-tarly',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The brother who brought her to Castle Black. She reaches the gate just before the attack; Sam hides her and her son, promises he will not die, and they kiss.',
+      it: 'Il confratello che l’ha portata a Castello Nero. Gilly arriva al cancello poco prima dell’attacco; Sam nasconde lei e il figlio, le promette che non morirà, e si baciano.',
+    },
+  },
+  giYgritte39: {
+    character: 'ygritte',
+    type: {
+      en: 'Raider who spared her',
+      it: 'Predatrice che l’ha risparmiata',
+    },
+    summary: {
+      en: 'The wildling who spared her at Mole’s Town. Ygritte is killed in the attack on Castle Black.',
+      it: 'La bruta che l’ha risparmiata alla Città della Talpa. Ygritte viene uccisa nell’attacco a Castello Nero.',
+    },
+  },
+  giJanos39: {
+    character: 'janos-slynt',
+    type: {
+      en: 'Brother who hides with her',
+      it: 'Confratello nascosto con lei',
+    },
+    summary: {
+      en: 'A brother of the Watch who hides from the battle in the storeroom where she is hiding with her son.',
+      it: 'Un confratello dei Guardiani della notte che si nasconde dalla battaglia nel magazzino dove lei è nascosta con il figlio.',
+    },
+  },
+  // Gilly, the books
+  giSam200: {
+    character: 'samwell-tarly',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The brother taking her south. At the Nightfort he opens the Black Gate for Bran’s party.',
+      it: 'Il confratello che la porta a sud. Al Forte della Notte apre la Porta Nera al gruppo di Bran.',
+    },
+  },
+  giBran200: {
+    character: 'bran-stark',
+    type: { en: 'Boy at the Nightfort', it: 'Ragazzo al Forte della Notte' },
+    summary: {
+      en: 'The crippled boy they meet at the Nightfort. She asks whether Bran and his friends are the ones Coldhands was sent to find.',
+      it: 'Il ragazzo storpio che incontrano al Forte della Notte. Gilly chiede se Bran e i suoi compagni sono le persone che Manifredde doveva trovare.',
+    },
+  },
+  giColdhands200: {
+    character: 'coldhands',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'The rider in black who saved her, her son and Sam from the dead and brought them to the Black Gate. She and Sam call him Coldhands.',
+      it: 'Il cavaliere vestito di nero che ha salvato lei, il figlio e Sam dai morti e li ha portati alla Porta Nera. Lei e Sam lo chiamano Manifredde.',
+    },
+  },
+  giSam219: {
+    character: 'samwell-tarly',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The brother who brought her to Castle Black. Sam thinks of sending her and her son to Horn Hill with a letter saying the boy is his.',
+      it: 'Il confratello che l’ha portata a Castello Nero. Sam pensa di mandare lei e il bambino a Collina del Corno con una lettera in cui si dichiara padre del piccolo.',
+    },
+  },
+  giDalla219: {
+    character: 'dalla',
+    type: {
+      en: 'Mother of the baby she nurses',
+      it: 'Madre del bambino che allatta',
+    },
+    summary: {
+      en: 'Mance’s wife, who died giving birth. Gilly nurses Dalla’s son with her own.',
+      it: 'La moglie di Mance, morta di parto. Gilly allatta il figlio di Dalla insieme al proprio.',
+    },
+  },
+  giVal219: {
+    character: 'val',
+    type: { en: 'Dalla’s sister', it: 'Sorella di Dalla' },
+    summary: {
+      en: 'Dalla’s sister, who wants to take the baby to see Mance.',
+      it: 'La sorella di Dalla, che vuole portare il bambino da Mance.',
+    },
+  },
+  giMance219: {
+    character: 'mance-rayder',
+    type: {
+      en: 'Father of the baby she nurses',
+      it: 'Padre del bambino che allatta',
+    },
+    summary: {
+      en: 'The captive wildling king, father of the baby she nurses.',
+      it: 'Il re dei bruti prigioniero, padre del bambino che allatta.',
+    },
+  },
+  // Ygritte, the show
+  ygTormund31: {
+    character: 'tormund',
+    type: { en: 'Leader of the band', it: 'Capo della banda' },
+    summary: {
+      en: 'The leader of her band, who chides her for not finishing Jon off.',
+      it: 'Il capo della sua banda, che la rimprovera per non aver finito Jon.',
+    },
+  },
+  ygGilly38: {
+    character: 'gilly',
+    type: { en: 'Woman she spares', it: 'Donna che risparmia' },
+    summary: {
+      en: 'A woman she finds hiding with a baby when the wildlings sack Mole’s Town. Ygritte spares them.',
+      it: 'Una donna che trova nascosta con un bambino durante il saccheggio della Città della Talpa. Ygritte li risparmia.',
+    },
+  },
+  ygJon39: {
+    character: 'jon-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, now fighting for the Watch. In the battle at Castle Black she has Jon at the end of her arrow and hesitates. A boy of the castle shoots her, and she dies in Jon’s arms.',
+      it: 'Il suo amante, che ora combatte per i Guardiani della notte. Nella battaglia di Castello Nero Ygritte ha Jon sotto tiro ed esita. Un ragazzo del castello la colpisce con una freccia, e lei muore tra le braccia di Jon.',
+    },
+  },
+  ygPyp39: {
+    character: 'pypar',
+    type: { en: 'Brother she kills', it: 'Confratello che uccide' },
+    summary: {
+      en: 'A brother of the Watch she shoots through the neck in the battle.',
+      it: 'Un confratello dei Guardiani della notte che trafigge al collo durante la battaglia.',
+    },
+  },
+  ygTormund39: {
+    character: 'tormund',
+    type: { en: 'Leader of the band', it: 'Capo della banda' },
+    summary: {
+      en: 'The leader of the band that attacks Castle Black from the south with her.',
+      it: 'Il capo della banda che con lei attacca Castello Nero da sud.',
+    },
+  },
+  ygMance39: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, whose host attacks the Wall from the north the same night.',
+      it: 'Il Re oltre la Barriera, il cui esercito attacca la Barriera da nord la stessa notte.',
+    },
+  },
+  // Ygritte, the books
+  ygJon199: {
+    character: 'jon-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, back with the Watch. When the Thenns attack Castle Black he cannot bring himself to shoot her. After the fight he finds her shot by someone else’s crossbow, and she dies in his arms.',
+      it: 'Il suo amante, tornato con i Guardiani della notte. Quando i Thenn attaccano Castello Nero, Jon non riesce a colpirla. Dopo lo scontro la trova trafitta dal dardo di balestra di qualcun altro, e Ygritte muore tra le braccia di Jon.',
+    },
+  },
+  ygStyr199: {
+    character: 'styr',
+    type: { en: 'Leader of the climb', it: 'Capo della scalata' },
+    summary: {
+      en: 'The Magnar, who leads the attack on Castle Black. He dies when the stair falls on his men.',
+      it: 'Il Magnar, che guida l’attacco a Castello Nero. Muore quando la scala crolla sui suoi uomini.',
+    },
+  },
+  // The Lord of Bones, the books
+  lbYgritte199: {
+    character: 'ygritte',
+    type: { en: 'Hunter of his band', it: 'Cacciatrice della sua banda' },
+    summary: {
+      en: 'A spearwife of his band, who guarded Jon on the way and spoke for him. She dies in the attack on Castle Black.',
+      it: 'Una lancera della sua banda, che sorvegliava Jon lungo la strada e ha parlato a favore di Jon. Muore nell’attacco a Castello Nero.',
+    },
+  },
+  lbJon213: {
+    character: 'jon-snow',
+    type: { en: 'Crow he accuses', it: 'Corvo che accusa' },
+    summary: {
+      en: 'The crow he took to Mance, now on trial at Castle Black. Brought out as a captive, the Lord of Bones bears witness that Jon killed Qhorin.',
+      it: 'Il corvo che aveva portato da Mance, ora sotto accusa a Castello Nero. Portato fuori come prigioniero, il Lord delle Ossa testimonia che Jon ha ucciso Qhorin.',
+    },
+  },
+  lbJanos213: {
+    character: 'janos-slynt',
+    type: { en: 'Brother who mocks him', it: 'Confratello che lo deride' },
+    summary: {
+      en: 'The brother who mocks him at Jon’s trial. When the Lord of Bones boasts back, a knight kicks him silent.',
+      it: 'Il confratello che lo deride al processo di Jon. Quando il Lord delle Ossa ribatte vantandosi, un cavaliere lo zittisce a calci.',
+    },
+  },
+  lbAlliser213: {
+    character: 'alliser-thorne',
+    type: {
+      en: 'Knight who brings him out',
+      it: 'Cavaliere che lo fa testimoniare',
+    },
+    summary: {
+      en: 'The knight who brings him out as a witness against Jon.',
+      it: 'Il cavaliere che lo porta a testimoniare contro Jon.',
+    },
+  },
+  // Eddison Tollett, the show
+  edGrenn33: {
+    character: 'grenn',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'A brother who escapes the mutineers at Craster’s Keep with him. They make it back to Castle Black together.',
+      it: 'Un confratello che fugge con lui dagli ammutinati alla Fortezza di Craster. Insieme tornano a Castello Nero.',
+    },
+  },
+  edJon33: {
+    character: 'jon-snow',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'A brother of the ranging, alive and back at Castle Black when Edd returns.',
+      it: 'Un confratello della spedizione, vivo e di nuovo a Castello Nero quando Edd ritorna.',
+    },
+  },
+  edJon39: {
+    character: 'jon-snow',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'The brother who takes command atop the Wall, and leaves its defence to Edd when he goes down to fight.',
+      it: 'Il confratello che prende il comando in cima alla Barriera, e ne lascia la difesa a Edd quando scende a combattere.',
+    },
+  },
+  edGrenn39: {
+    character: 'grenn',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'A brother who escaped Craster’s Keep with him. Grenn dies holding the inner gate against a giant.',
+      it: 'Un confratello fuggito con lui dalla Fortezza di Craster. Grenn muore tenendo il cancello interno contro un gigante.',
+    },
+  },
+  edPyp39: {
+    character: 'pypar',
+    type: { en: 'Fellow brother', it: 'Confratello' },
+    summary: {
+      en: 'A brother who comforts Sam with him after Mole’s Town is sacked. Pyp is killed in the battle at Castle Black.',
+      it: 'Un confratello che con lui consola Sam dopo il saccheggio della Città della Talpa. Pyp viene ucciso nella battaglia di Castello Nero.',
+    },
+  },
+  // Meera Reed, the show
+  meBran35: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she protects. Freed in the attack on Craster’s Keep, Bran goes on north without going to Jon.',
+      it: 'Il ragazzo che protegge. Liberato durante l’attacco alla Fortezza di Craster, Bran prosegue verso nord senza raggiungere Jon.',
+    },
+  },
+  meKarl35: {
+    character: 'karl-tanner',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The leader of the mutineers who holds them at Craster’s Keep. He tries to rape her, and Jon kills him in the attack.',
+      it: 'Il capo degli ammutinati che li tiene prigionieri alla Fortezza di Craster. Tenta di violentarla, e Jon lo uccide durante l’attacco.',
+    },
+  },
+  meJojen35: {
+    character: 'jojen-reed',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who tells Karl he will be dead before the night is out.',
+      it: 'Suo fratello, che predice a Karl la morte prima della fine della notte.',
+    },
+  },
+  meBran40: {
+    character: 'bran-stark',
+    type: { en: 'Boy she protects', it: 'Ragazzo che protegge' },
+    summary: {
+      en: 'The boy she brought to the cave. She is bitter that Jojen died to get him there.',
+      it: 'Il ragazzo che ha portato fino alla grotta. Meera soffre perché Jojen è morto per condurlo lì.',
+    },
+  },
+  meJojen40: {
+    character: 'jojen-reed',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, stabbed by the dead at the great heart tree. Meera cuts his throat to spare him.',
+      it: 'Suo fratello, trafitto dai morti presso il grande albero del cuore. Meera gli taglia la gola per risparmiargli altro dolore.',
+    },
+  },
+  meCrow40: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man in the roots, who tells her Jojen knew he would die bringing Bran to the cave.',
+      it: 'Il vecchio tra le radici, che le dice che Jojen sapeva che sarebbe morto portando Bran fino alla grotta.',
+    },
+  },
+  // Meera Reed, the books
+  meBran200: {
+    character: 'bran-stark',
+    type: { en: 'Boy lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord she goes north with, through the Black Gate beneath the Nightfort.',
+      it: 'Il giovane lord con cui va a nord, attraverso la Porta Nera sotto il Forte della Notte.',
+    },
+  },
+  meSam200: {
+    character: 'samwell-tarly',
+    type: { en: 'Stranger she overpowers', it: 'Sconosciuto che sopraffà' },
+    summary: {
+      en: 'A stranger climbing out of the Nightfort’s well. He is a brother of the Watch, and leads them through the Black Gate.',
+      it: 'Uno sconosciuto che esce dal pozzo del Forte della Notte. È un confratello dei Guardiani della notte, e li guida attraverso la Porta Nera.',
+    },
+  },
+  // Jojen Reed, the show
+  joBran35: {
+    character: 'bran-stark',
+    type: { en: 'Warg', it: 'Warg' },
+    summary: {
+      en: 'The boy he is taking north. When Bran sees Jon at Craster’s Keep, Jojen reminds him that Jon would stop them, and they go on.',
+      it: 'Il ragazzo che sta portando a nord. Quando Bran vede Jon alla Fortezza di Craster, Jojen gli ricorda che Jon li fermerebbe, e proseguono.',
+    },
+  },
+  joKarl35: {
+    character: 'karl-tanner',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The leader of the mutineers. When Karl tries to rape Meera, Jojen tells Karl he will be dead before the night is out, and Jon kills Karl in the attack.',
+      it: 'Il capo degli ammutinati. Quando Karl tenta di violentare Meera, Jojen gli predice la morte prima della fine della notte, e Jon uccide Karl durante l’attacco.',
+    },
+  },
+  joBran40: {
+    character: 'bran-stark',
+    type: { en: 'Warg', it: 'Warg' },
+    summary: {
+      en: 'The boy he led north. They reach the great heart tree, where the dead attack. Jojen always knew he would die bringing Bran there.',
+      it: 'Il ragazzo che ha guidato a nord. Raggiungono il grande albero del cuore, dove i morti li attaccano. Jojen ha sempre saputo che sarebbe morto per portare Bran fin lì.',
+    },
+  },
+  joMeera40: {
+    character: 'meera-reed',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister. When the dead stab him at the heart tree, Meera cuts his throat to spare him.',
+      it: 'Sua sorella. Quando i morti lo trafiggono presso l’albero del cuore, Meera gli taglia la gola per risparmiargli altro dolore.',
+    },
+  },
+  joCrow40: {
+    character: 'three-eyed-crow',
+    type: { en: 'Greenseer', it: 'Veggente verde' },
+    summary: {
+      en: 'The old man in the cave beneath the tree, to whom he was bringing Bran.',
+      it: 'Il vecchio nella grotta sotto l’albero, da cui stava portando Bran.',
+    },
+  },
+  // Jojen Reed, the books
+  joBran200: {
+    character: 'bran-stark',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The boy he is taking north, through the Black Gate beneath the Nightfort.',
+      it: 'Il ragazzo che sta portando a nord, attraverso la Porta Nera sotto il Forte della Notte.',
+    },
+  },
+  joSam200: {
+    character: 'samwell-tarly',
+    type: { en: 'Guide through the Wall', it: 'Guida attraverso la Barriera' },
+    summary: {
+      en: 'A brother of the Watch who climbs out of the well at the Nightfort. Jojen tells Sam that Bran is the one Coldhands seeks, and has Sam open the Black Gate.',
+      it: 'Un confratello dei Guardiani della notte che esce dal pozzo al Forte della Notte. Jojen dice a Sam che è Bran la persona che Manifredde cerca, e gli fa aprire la Porta Nera.',
+    },
+  },
+  joColdhands200: {
+    character: 'coldhands',
+    type: { en: 'Rider who seeks Bran', it: 'Cavaliere che cerca Bran' },
+    summary: {
+      en: 'The rider in black Sam and Gilly speak of. Jojen tells them Bran is the one Coldhands seeks.',
+      it: 'Il cavaliere vestito di nero di cui parlano Sam e Gilly. Jojen dice loro che è Bran la persona che Manifredde cerca.',
+    },
+  },
+  // Stannis Baratheon, the show
+  staMance40: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, whose host Stannis’s riders break. Mance throws down his arms, but will not kneel.',
+      it: 'Il Re oltre la Barriera, il cui esercito viene travolto dai cavalieri di Stannis. Mance getta le armi, ma non si inginocchia.',
+    },
+  },
+  staJon40: {
+    character: 'jon-snow',
+    type: { en: 'Eddard Stark’s son', it: 'Figlio di Eddard Stark' },
+    summary: {
+      en: 'A brother of the Watch found in Mance’s camp, who tells Stannis he is Eddard Stark’s son. Stannis asks what Eddard would have done with Mance, and Jon says Eddard would have taken Mance prisoner.',
+      it: 'Un confratello dei Guardiani della notte trovato nell’accampamento di Mance, che dice a Stannis di essere il figlio di Eddard Stark. Stannis chiede cosa avrebbe fatto Eddard con Mance, e Jon risponde che Eddard avrebbe preso Mance prigioniero.',
+    },
+  },
+  staDavos40: {
+    character: 'davos-seaworth',
+    type: { en: 'Loyal knight', it: 'Cavaliere fedele' },
+    summary: {
+      en: 'The knight who won him the Iron Bank’s gold in Braavos, and rides beside him against Mance’s host.',
+      it: 'Il cavaliere che a Braavos gli ha ottenuto l’oro della Banca di Ferro, e cavalca al suo fianco contro l’esercito di Mance.',
+    },
+  },
+  staMelisandre40: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess who comes north with him to Castle Black.',
+      it: 'La sacerdotessa rossa che lo accompagna a nord fino a Castello Nero.',
+    },
+  },
+  staShireen40: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who comes north with him to Castle Black and watches the Watch burn its dead.',
+      it: 'Sua figlia, che lo accompagna a nord fino a Castello Nero e assiste al rogo dei caduti dei Guardiani della notte.',
+    },
+  },
+  // Review round 1 (#1813)
+  staDavos33: {
+    character: 'davos-seaworth',
+    type: { en: 'Loyal knight', it: 'Cavaliere fedele' },
+    summary: {
+      en: 'The knight he spared. When Stannis learns that the boy king is dead, Davos thinks of asking the Iron Bank of Braavos for help.',
+      it: 'Il cavaliere che ha risparmiato. Quando Stannis scopre che il re ragazzo è morto, Davos pensa di chiedere aiuto alla Banca di Ferro di Braavos.',
+    },
+  },
+  staShireen33: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who gives Davos reading lessons.',
+      it: 'Sua figlia, che dà lezioni di lettura a Davos.',
+    },
+  },
+  lbJon217: {
+    character: 'jon-snow',
+    type: { en: 'Crow he accused', it: 'Corvo che ha accusato' },
+    summary: {
+      en: 'The crow he took to Mance, and against whom he bore witness at Castle Black. Janos sends Jon out to treat with Mance.',
+      it: 'Il corvo che aveva portato da Mance e contro cui ha testimoniato a Castello Nero. Janos manda Jon a trattare con Mance.',
+    },
+  },
+  lbMance217: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken by Stannis’s knights during the parley.',
+      it: 'Il Re oltre la Barriera, catturato dai cavalieri di Stannis durante il colloquio.',
+    },
+  },
+  // Stannis Baratheon, the books
+  staDavos207: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'His Hand, who smuggles Edric Storm off Dragonstone. When Stannis draws his sword on Davos, Davos begins to read the king the letter from the Night’s Watch.',
+      it: 'Il suo Primo Cavaliere, che fa fuggire Edric Storm da Roccia del Drago. Quando Stannis sguaina la spada contro Davos, Davos comincia a leggere al re la lettera dei Guardiani della notte.',
+    },
+  },
+  staMelisandre207: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who says Tommen will be named king and asks again for Edric. She has not seen in her flames that the boy is gone.',
+      it: 'La sacerdotessa rossa, che annuncia che Tommen sarà proclamato re e chiede di nuovo Edric. Nelle sue fiamme non ha visto che il ragazzo è partito.',
+    },
+  },
+  staEdric207: {
+    character: 'edric-storm',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His brother Robert’s bastard, whom Davos sends away by ship before Melisandre can burn him.',
+      it: 'Il bastardo del fratello Robert, che Davos fa portare via per nave prima che Melisandre possa bruciarlo.',
+    },
+  },
+  staJoffrey207: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Rival king', it: 'Re rivale' },
+    summary: {
+      en: 'The boy king, whose death Davos brings him word of.',
+      it: 'Il re ragazzo, della cui morte Davos gli porta notizia.',
+    },
+  },
+  staMance217: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The King-Beyond-the-Wall. Stannis’s knights fall on his host from the east and take him.',
+      it: 'Il Re oltre la Barriera. I cavalieri di Stannis piombano da est sul suo esercito e lo catturano.',
+    },
+  },
+  staJon220: {
+    character: 'jon-snow',
+    type: { en: 'Eddard Stark’s son', it: 'Figlio di Eddard Stark' },
+    summary: {
+      en: 'Eddard Stark’s bastard, whom Stannis does not believe a traitor. Stannis offers to make Jon a Stark and Lord of Winterfell, if Jon accepts the Lord of Light and weds Val.',
+      it: 'Il bastardo di Eddard Stark, che Stannis non crede un traditore. Stannis offre a Jon il nome degli Stark e Grande Inverno, se Jon accetterà il Signore della Luce e sposerà Val.',
+    },
+  },
+  staVal220: {
+    character: 'val',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Dalla’s sister, held at Castle Black. Stannis means to wed her to Jon to seal his peace with the wildlings.',
+      it: 'La sorella di Dalla, tenuta a Castello Nero. Stannis vuole darla in sposa a Jon per suggellare la pace con i bruti.',
+    },
+  },
+  staMance220: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The captive King-Beyond-the-Wall. Stannis means to let the wildlings settle the Gift if they swear him fealty and take the Lord of Light.',
+      it: 'Il Re oltre la Barriera, prigioniero. Stannis vuole lasciare che i bruti si stabiliscano nel Dono, se gli giureranno fedeltà e accetteranno il Signore della Luce.',
+    },
+  },
+  staJanos222: {
+    character: 'janos-slynt',
+    type: { en: 'Flatterer', it: 'Adulatore' },
+    summary: {
+      en: 'A brother of the Watch, whose fawning Stannis sees through: he knew Janos in King’s Landing as a taker of bribes.',
+      it: 'Un confratello dei Guardiani della notte, le cui lusinghe non ingannano Stannis: ad Approdo del Re il re lo conosceva come uno che accettava tangenti.',
+    },
+  },
+  staSam222: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The steward who killed an Other with dragonglass. Stannis questions Sam about it, and asks to be shown the Black Gate.',
+      it: 'L’attendente che ha ucciso un Estraneo con il vetro di drago. Stannis lo interroga in proposito e chiede di vedere la Porta Nera.',
+    },
+  },
+  staJon223: {
+    character: 'jon-snow',
+    type: { en: 'Eddard Stark’s son', it: 'Figlio di Eddard Stark' },
+    summary: {
+      en: 'Eddard Stark’s bastard, to whom Stannis offered legitimacy and Winterfell. Jon is chosen Lord Commander of the Night’s Watch instead.',
+      it: 'Il bastardo di Eddard Stark, a cui Stannis aveva offerto la legittimazione e Grande Inverno. Jon viene invece scelto come Lord Comandante dei Guardiani della notte.',
+    },
+  },
+  staVal223: {
+    character: 'val',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Dalla’s sister, held at Castle Black, whom Stannis meant to wed to Jon.',
+      it: 'La sorella di Dalla, tenuta a Castello Nero, che Stannis voleva dare in sposa a Jon.',
+    },
+  },
+  // Davos Seaworth, the show
+  daStannis36: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king he goes with to Braavos. Davos wins the Iron Bank over to Stannis’s cause.',
+      it: 'Il re che accompagna a Braavos. Davos convince la Banca di Ferro a sostenere la causa di Stannis.',
+    },
+  },
+  daSalladhor36: {
+    character: 'salladhor-saan',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'His old friend the pirate, whom Davos hires again with the Iron Bank’s gold.',
+      it: 'Il vecchio amico pirata, che Davos assolda di nuovo con l’oro della Banca di Ferro.',
+    },
+  },
+  daStannis40: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king he rides beside against Mance’s host, and then to Castle Black.',
+      it: 'Il re al cui fianco cavalca contro l’esercito di Mance, e poi fino a Castello Nero.',
+    },
+  },
+  daMance40: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, whose host Davos and Stannis ride down. Davos names Stannis to Mance as the true king.',
+      it: 'Il Re oltre la Barriera, il cui esercito Davos e Stannis travolgono. Davos presenta Stannis a Mance come il vero re.',
+    },
+  },
+  daJon40: {
+    character: 'jon-snow',
+    type: {
+      en: 'Brother of the Watch',
+      it: 'Confratello dei Guardiani della notte',
+    },
+    summary: {
+      en: 'A brother of the Watch in Mance’s camp. Davos asks what Jon is doing there, and Jon says he came to treat with Mance.',
+      it: 'Un confratello dei Guardiani della notte nell’accampamento di Mance. Davos chiede a Jon cosa ci faccia lì, e Jon risponde di essere venuto a trattare con Mance.',
+    },
+  },
+  // Davos Seaworth, the books
+  daStannis207: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king who would behead him for sending Edric away. As Stannis draws his sword, Davos begins to read him the letter from the Night’s Watch.',
+      it: 'Il re che vorrebbe decapitarlo per aver fatto partire Edric. Mentre Stannis sguaina la spada, Davos comincia a leggergli la lettera dei Guardiani della notte.',
+    },
+  },
+  daEdric207: {
+    character: 'edric-storm',
+    type: { en: 'Boy he saves', it: 'Ragazzo che salva' },
+    summary: {
+      en: 'The boy he smuggles off Dragonstone by night on one of Salladhor’s ships, before Melisandre can burn him.',
+      it: 'Il ragazzo che di notte fa partire da Roccia del Drago su una delle navi di Salladhor, prima che Melisandre possa bruciarlo.',
+    },
+  },
+  daMelisandre207: {
+    character: 'melisandre',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The red priestess, who had not seen in her flames that Edric would be gone.',
+      it: 'La sacerdotessa rossa, che nelle sue fiamme non aveva visto che Edric sarebbe partito.',
+    },
+  },
+  daSalladhor207: {
+    character: 'salladhor-saan',
+    type: { en: 'Old friend', it: 'Vecchio amico' },
+    summary: {
+      en: 'The pirate whose ship carries Edric away.',
+      it: 'Il pirata sulla cui nave Edric viene portato via.',
+    },
+  },
+  daJoffrey207: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Rival king', it: 'Re rivale' },
+    summary: {
+      en: 'The boy king. Davos brings Stannis word of Joffrey’s death.',
+      it: 'Il re ragazzo. Davos porta a Stannis la notizia della morte di Joffrey.',
+    },
+  },
+  // Melisandre, the show
+  mlStannis40: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king she follows north, whose riders break Mance’s host beneath the Wall.',
+      it: 'Il re che segue a nord, i cui cavalieri travolgono l’esercito di Mance sotto la Barriera.',
+    },
+  },
+  mlJon40: {
+    character: 'jon-snow',
+    type: {
+      en: 'Brother of the Watch',
+      it: 'Confratello dei Guardiani della notte',
+    },
+    summary: {
+      en: 'A young brother of the Watch, whom she stares at across the funeral pyre at Castle Black.',
+      it: 'Un giovane confratello dei Guardiani della notte, che fissa attraverso il rogo funebre a Castello Nero.',
+    },
+  },
+  // Melisandre, the books
+  mlStannis207: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who warns that she will pay with her life if she is wrong about Tommen. She is sure Stannis is the one the prophecy foretold.',
+      it: 'Il re, che la avverte che pagherà con la vita se si sbaglia su Tommen. Melisandre è certa che Stannis sia il prescelto della profezia.',
+    },
+  },
+  mlEdric207: {
+    character: 'edric-storm',
+    type: { en: 'King’s blood', it: 'Sangue di re' },
+    summary: {
+      en: 'Robert’s bastard, whom she asks Stannis for again. Davos has already sent the boy away, which she did not see in her flames.',
+      it: 'Il bastardo di Robert, che chiede di nuovo a Stannis. Davos ha già fatto partire il ragazzo, e Melisandre non lo aveva visto nelle fiamme.',
+    },
+  },
+  mlDavos207: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'The Hand, who tells Stannis that a king must protect his people, and reads him the letter from the Night’s Watch.',
+      it: 'Il Primo Cavaliere, che dice a Stannis che un re deve proteggere il suo popolo, e gli legge la lettera dei Guardiani della notte.',
+    },
+  },
+  mlJon220: {
+    character: 'jon-snow',
+    type: { en: 'Bastard of Winterfell', it: 'Bastardo di Grande Inverno' },
+    summary: {
+      en: 'The bastard of Winterfell, whom she fetches from the yard at Castle Black and brings before Stannis.',
+      it: 'Il bastardo di Grande Inverno, che va a prendere nel cortile di Castello Nero e porta davanti a Stannis.',
+    },
+  },
+  mlAemon222: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, who knows that the war she speaks of is the prophesied War for the Dawn.',
+      it: 'Il vecchio maestro, che sa che la guerra di cui lei parla è la profetizzata Guerra per l’Alba.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * The Dreadfort (#1769): stage 4's cards for Ramsay, Yara (Asha) and Balon.
  * The show: "The Lion and the Rose" (32), "The Laws of Gods and Men" (36),
  * the raid the books do not have, and "The Mountain and the Viper" (38),
@@ -6980,6 +7695,32 @@ export const season2Relationships = {
         wall.eddSamBook,
       ],
     },
+    // Stage 4 (#1768), the show: back at Castle Black (33), and the battle
+    // (39), where Jon leaves him the defence of the Wall.
+    {
+      episode: 33,
+      chapter: 219,
+      source: 'episode',
+      value: [
+        wall4.edGrenn33,
+        wall4.edJon33,
+        wall3.edSam24,
+        wall3.edJeor24,
+        wall3.edCraster24,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 219,
+      source: 'episode',
+      value: [
+        wall4.edJon39,
+        wall4.edGrenn39,
+        wall4.edPyp39,
+        wall3.edSam24,
+        wall3.edJeor24,
+      ],
+    },
   ],
   // The show's Craster beats Jon and sends the Watch away in episodes 12–13;
   // those cards wait for Gilly's gate at 15, which they name her in. The
@@ -7107,6 +7848,66 @@ export const season2Relationships = {
         wall3.giCraster177,
         wall.gilJonBook,
         wall.gilGhostBook,
+      ],
+    },
+    // Stage 4 (#1768). The show: Mole's Town (33, 38) and the battle at
+    // Castle Black (39). The books: Bran IV (200) and Samwell IV (219).
+    {
+      episode: 33,
+      chapter: 200,
+      source: 'episode',
+      value: [
+        wall4.giSam33,
+        wall3.giAemon30,
+        wall3.giBran30,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 200,
+      source: 'episode',
+      value: [
+        wall4.giSam33,
+        wall4.giYgritte38,
+        wall3.giAemon30,
+        wall3.giBran30,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 219,
+      source: 'episode',
+      value: [
+        wall4.giSam39,
+        wall4.giYgritte39,
+        wall4.giJanos39,
+        wall3.giAemon30,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 30,
+      chapter: 200,
+      source: 'chapter',
+      value: [
+        wall4.giSam200,
+        wall4.giBran200,
+        wall4.giColdhands200,
+        wall3.giCraster177,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 219,
+      source: 'chapter',
+      value: [
+        wall4.giSam219,
+        wall4.giDalla219,
+        wall4.giVal219,
+        wall4.giMance219,
+        wall4.giColdhands200,
       ],
     },
   ],
@@ -7284,6 +8085,55 @@ export const season2Relationships = {
         wall3.ygMance151,
       ],
     },
+    // Stage 4 (#1768). The show: Tormund's band (31), Mole's Town (38) and
+    // her death at Castle Black (39). The books: her death in the Thenns'
+    // attack on Castle Black, Jon VII (199).
+    {
+      episode: 31,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall3.ygJon30,
+        wall4.ygTormund31,
+        wall3.ygOrell29,
+        wall3.ygMance21,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall3.ygJon30,
+        wall4.ygTormund31,
+        wall4.ygGilly38,
+        wall3.ygOrell29,
+        wall3.ygMance21,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'episode',
+      value: [
+        wall4.ygJon39,
+        wall4.ygPyp39,
+        wall4.ygTormund39,
+        wall4.ygGilly38,
+        wall4.ygMance39,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'chapter',
+      value: [
+        wall4.ygJon199,
+        wall4.ygStyr199,
+        wall3.ygTormund159,
+        wall3.ygMance151,
+      ],
+    },
   ],
   // Books only: Jon VII (chapter 127), and Jon VIII (142) where his head
   // comes back.
@@ -7321,6 +8171,43 @@ export const season2Relationships = {
         wall3.lbMance151,
         wall3.lbYgritte151,
         wall.lobQhorin,
+      ],
+    },
+    // Stage 4 (#1768), books only: Ygritte's death in Jon VII (199), and
+    // Jon IX (213), where he is a captive witness at Jon's trial.
+    {
+      episode: 39,
+      chapter: 199,
+      source: 'chapter',
+      value: [
+        wall3.lbJon151,
+        wall3.lbMance151,
+        wall4.lbYgritte199,
+        wall.lobQhorin,
+      ],
+    },
+    {
+      episode: 39,
+      chapter: 213,
+      source: 'chapter',
+      value: [
+        wall4.lbJon213,
+        wall4.lbJanos213,
+        wall4.lbAlliser213,
+        wall4.lbYgritte199,
+        wall3.lbMance151,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.lbJon217,
+        wall4.lbJanos213,
+        wall4.lbAlliser213,
+        wall4.lbYgritte199,
+        wall4.lbMance217,
       ],
     },
   ],
@@ -7670,6 +8557,31 @@ export const season2Relationships = {
       source: 'chapter',
       value: [bran3.meBran168, bran3.meJojen153, winterfell.meeHodor143],
     },
+    // Stage 4 (#1768). The show: Craster's Keep (35) and the cave (40). The
+    // books: Bran IV (200).
+    {
+      episode: 35,
+      chapter: 276,
+      source: 'episode',
+      value: [wall4.meBran35, wall4.meKarl35, wall4.meJojen35, bran3.meHodor29],
+    },
+    {
+      episode: 40,
+      chapter: 285,
+      source: 'episode',
+      value: [wall4.meBran40, wall4.meJojen40, wall4.meCrow40, bran3.meHodor29],
+    },
+    {
+      episode: 30,
+      chapter: 200,
+      source: 'chapter',
+      value: [
+        wall4.meBran200,
+        wall4.meSam200,
+        bran3.meJojen153,
+        winterfell.meeHodor143,
+      ],
+    },
   ],
   'jojen-reed': [
     {
@@ -7750,6 +8662,31 @@ export const season2Relationships = {
         bran3.joMeera153,
         bran3.joSummer153,
         winterfell.jojHodor143,
+      ],
+    },
+    // Stage 4 (#1768). The show: Craster's Keep (35) and his death at the
+    // cave (40). The books: Bran IV (200).
+    {
+      episode: 35,
+      chapter: 276,
+      source: 'episode',
+      value: [wall4.joBran35, wall4.joKarl35, bran3.joMeera30, bran3.joHodor30],
+    },
+    {
+      episode: 40,
+      chapter: 344,
+      source: 'episode',
+      value: [wall4.joBran40, wall4.joMeera40, wall4.joCrow40, bran3.joHodor30],
+    },
+    {
+      episode: 30,
+      chapter: 200,
+      source: 'chapter',
+      value: [
+        wall4.joBran200,
+        wall4.joSam200,
+        wall4.joColdhands200,
+        bran3.joMeera153,
       ],
     },
   ],
@@ -8400,6 +9337,93 @@ export const season2Relationships = {
         dragonstone3.staEdric180,
       ],
     },
+    // Stage 4 (#1768): his host where it reaches the Wall. The show: "The
+    // Children" (40). The books: Davos VI (207), Jon X (217), Jon XI (220),
+    // Samwell V (222) and Jon XII (223).
+    {
+      episode: 33,
+      chapter: 207,
+      source: 'episode',
+      value: [
+        wall4.staDavos33,
+        wall4.staShireen33,
+        dragonstone3.staMelisandreNorth30,
+        dragonstone3.staGendryFreed30,
+        dragonstone3.staRobbLeech30,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'episode',
+      value: [
+        wall4.staMance40,
+        wall4.staJon40,
+        wall4.staDavos40,
+        wall4.staMelisandre40,
+        wall4.staShireen40,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 207,
+      source: 'chapter',
+      value: [
+        wall4.staDavos207,
+        wall4.staMelisandre207,
+        wall4.staEdric207,
+        wall4.staJoffrey207,
+        dragonstone3.staAxell180,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.staMance217,
+        wall4.staDavos207,
+        wall4.staMelisandre207,
+        wall4.staEdric207,
+        wall4.staJoffrey207,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 220,
+      source: 'chapter',
+      value: [
+        wall4.staJon220,
+        wall4.staVal220,
+        wall4.staMance220,
+        wall4.staMelisandre207,
+        wall4.staDavos207,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 222,
+      source: 'chapter',
+      value: [
+        wall4.staJon220,
+        wall4.staJanos222,
+        wall4.staSam222,
+        wall4.staVal220,
+        wall4.staMelisandre207,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [
+        wall4.staJon223,
+        wall4.staJanos222,
+        wall4.staSam222,
+        wall4.staVal223,
+        wall4.staMelisandre207,
+      ],
+    },
   ],
   'melisandre': [
     {
@@ -8534,6 +9558,43 @@ export const season2Relationships = {
         dragonstone3.melStannisLeeches180,
         dragonstone3.melEdric180,
         dragonstone3.melDavosHand180,
+      ],
+    },
+    // Stage 4 (#1768). The show: the Wall (40). The books: Davos VI (207),
+    // Jon XI (220) and Samwell V (222).
+    {
+      episode: 40,
+      chapter: 207,
+      source: 'episode',
+      value: [wall4.mlStannis40, wall4.mlJon40, dragonstone3.melDavosSpared30],
+    },
+    {
+      episode: 32,
+      chapter: 207,
+      source: 'chapter',
+      value: [wall4.mlStannis207, wall4.mlEdric207, wall4.mlDavos207],
+    },
+    {
+      episode: 40,
+      chapter: 220,
+      source: 'chapter',
+      value: [
+        wall4.mlStannis207,
+        wall4.mlJon220,
+        wall4.mlDavos207,
+        wall4.mlEdric207,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 222,
+      source: 'chapter',
+      value: [
+        wall4.mlStannis207,
+        wall4.mlJon220,
+        wall4.mlAemon222,
+        wall4.mlDavos207,
+        wall4.mlEdric207,
       ],
     },
   ],
@@ -8699,6 +9760,44 @@ export const season2Relationships = {
         dragonstone3.davAlester180,
         dragonstone3.davMelisandreBattle180,
         dragonstone3.davEdric180,
+      ],
+    },
+    // Stage 4 (#1768). The show: Braavos (36) and the Wall (40). The books:
+    // Davos VI (207), Edric sent away and the Night's Watch's letter.
+    {
+      episode: 36,
+      chapter: 207,
+      source: 'episode',
+      value: [
+        wall4.daStannis36,
+        wall4.daSalladhor36,
+        dragonstone3.davMelisandreSpared30,
+        dragonstone3.davShireenLetters30,
+        stormlands.davMatthosDead,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 207,
+      source: 'episode',
+      value: [
+        wall4.daStannis40,
+        wall4.daMance40,
+        wall4.daJon40,
+        wall4.daSalladhor36,
+        dragonstone3.davMelisandreSpared30,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 207,
+      source: 'chapter',
+      value: [
+        wall4.daStannis207,
+        wall4.daEdric207,
+        wall4.daMelisandre207,
+        wall4.daSalladhor207,
+        wall4.daJoffrey207,
       ],
     },
   ],

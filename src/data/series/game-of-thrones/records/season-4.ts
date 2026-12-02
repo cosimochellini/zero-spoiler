@@ -115,6 +115,7 @@ export const season4: ThronesSaga = {
     // Watch Is Ended" (episode 24), where he kills Craster, is behind it
     // (Game of Thrones Wiki, Karl Tanner and the episode pages).
     'karl-tanner': {
+      relationships: season4Relationships['karl-tanner'],
       role: {
         it: 'Capo degli ammutinati alla Fortezza di Craster',
         en: 'Leader of the mutineers at Craster’s Keep',
@@ -144,6 +145,7 @@ export const season4: ThronesSaga = {
     // 190) shows the rescue with the rider unnamed (A Wiki of Ice and Fire,
     // Chapter 56 and Coldhands).
     'coldhands': {
+      relationships: season4Relationships.coldhands,
       role: {
         it: 'Cavaliere vestito di nero oltre la Barriera',
         en: 'Rider in black beyond the Wall',
@@ -170,6 +172,7 @@ export const season4: ThronesSaga = {
     // in the Shieldhall during the choosing (A Wiki of Ice and Fire,
     // Chapter 78 and Cotter Pyke).
     'cotter-pyke': {
+      relationships: season4Relationships['cotter-pyke'],
       role: {
         it: 'Comandante del Forte Orientale',
         en: 'Commander of Eastwatch-by-the-Sea',
@@ -195,6 +198,7 @@ export const season4: ThronesSaga = {
     // stage for the record's book gate (#852): a child of the forest leads
     // Bran's party down through the roots to him.
     'three-eyed-crow': {
+      relationships: season4Relationships['three-eyed-crow'],
       role: {
         it: 'Veggente verde nella grotta oltre la Barriera',
         en: 'Greenseer in the cave beyond the Wall',
