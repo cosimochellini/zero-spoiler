@@ -196,10 +196,10 @@ const PERSON: Stroke[] = [
  * wildlings in `wildlings.ts` (#1646), its Dragonstone cast in `stormlands.ts`
  * (#1648) and its Bran's road and Theon cast, Myranda, in `north.ts` (#1649).
  * The fourth stage's King's Landing cast, Taena Merryweather, is drawn in
- * `court.ts` (#1755); its Eyrie (#1749), Wall and beyond (#1752) and Essos
- * and Meereen (#1754) casts show `PERSON` until their drawing children draw
- * them. `satisfies` rather than an annotation, so `ArtId` below stays the
- * literal keys.
+ * `court.ts` (#1755), and its Eyrie cast, Oswell Kettleblack, in `vale.ts`
+ * (#1757); its Wall and beyond (#1752) and Essos and Meereen (#1754) casts
+ * show `PERSON` until their drawing children draw them. `satisfies` rather
+ * than an annotation, so `ArtId` below stays the literal keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -220,8 +220,6 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #1749: the fourth stage's Eyrie cast.
-  'oswell-kettleblack': PERSON,
   // #1754: the fourth stage's Essos and Meereen cast.
   'oznak-zo-pahl': PERSON,
   // #1752: the fourth stage's Wall and beyond cast, with Mag the Mighty,

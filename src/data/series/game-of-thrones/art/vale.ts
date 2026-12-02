@@ -4,7 +4,7 @@ import {
   type Redrawings,
   type Stroke,
 } from '~/data/art/stroke'
-import { circle, dots, shadow } from '~/lib/svg/primitives'
+import { circle, dots, SEA, shadow } from '~/lib/svg/primitives'
 
 /**
  * Marillion: a round-backed lute lying aslant, its rose, neck and bent-back
@@ -265,7 +265,36 @@ const NECKLACE: Stroke[] = [
   { d: 'M60 140 Q80 148 100 140', role: 'ambient', dashed: true },
 ]
 
-/** The first season's Vale cast and mountain clans (#1055), keyed by record id. */
+/**
+ * Oswell Kettleblack: an oar out over the rail of a rowing boat, beside its
+ * two thole pins, with the blade dipped in the sea. He rows Sansa
+ * from the shore below King's Landing out to Petyr's ship in Sansa V
+ * (chapter 205), and rows her and Petyr ashore in the Fingers in Sansa VI
+ * (chapter 212), where Petyr names him. The record is the books'. The near
+ * face of the blade is hatched where it turns from the viewer; the accent
+ * is the blade.
+ */
+const OAR: Stroke[] = [
+  { d: 'M12 104 Q48 114 98 104 M12 112 Q48 122 98 112' },
+  { d: 'M14 112 Q20 138 40 150 H96 Q104 132 98 112' },
+  { d: 'M18 126 Q50 136 100 126 M26 140 Q56 148 98 140', role: 'soft' },
+  { d: 'M70 104 V96 M80 104 V94', role: 'soft' },
+  { d: 'M40.4 26 L104 120 M35.6 29.2 L99.2 123.2' },
+  { d: 'M35.6 29.2 Q34 24 40.4 26', role: 'soft' },
+  { d: 'M66 66 l5 -3.4 M70 72 l5 -3.4', role: 'soft' },
+  {
+    d: 'M99.2 123.2 Q96 146 114 170 Q124 178 132 168 Q126 144 104 120',
+    role: 'accent',
+  },
+  { d: 'M101.6 121.6 Q108 148 124 172', role: 'soft' },
+  { d: 'M112 140 l5 -3 M118 152 l5 -3 M124 162 l4 -3', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * The first season's Vale cast and mountain clans (#1055), with the fourth
+ * stage's Eyrie cast (#1757), keyed by record id.
+ */
 export const VALE_DRAWINGS = {
   'marillion': LUTE,
   'willis-wode': WILLIS,
@@ -279,6 +308,8 @@ export const VALE_DRAWINGS = {
   'shagga': AXES,
   'timett': HOT_KNIFE,
   'chella': NECKLACE,
+  // #1757: the fourth stage's Eyrie cast.
+  'oswell-kettleblack': OAR,
 } satisfies Drawings
 
 /** The Vale cast drawn again later in the story. */
