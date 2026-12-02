@@ -5311,6 +5311,20 @@ describe.each(LOCALES)(
       )
     })
 
+    it('closes Olenna’s show card on Loras’s match at 40', () => {
+      const card = (episode: number): ReturnType<typeof wordsOf> =>
+        wordsOf(['olenna-tyrell', 'loras-tyrell'], ep(episode), locale)
+
+      expect(card(39)?.summary).toMatch(
+        locale === 'en' ? /agrees to give/u : /accetta di dare/u,
+      )
+      expect(card(40)?.summary).toBe(
+        locale === 'en' ?
+          'Her grandson, whom she agreed to give to Cersei. Cersei refused the match.'
+        : 'Suo nipote, che aveva accettato di dare in sposo a Cersei. Cersei ha rifiutato le nozze.',
+      )
+    })
+
     it('opens Cersei’s books 206 card on Jaime with his return, not his capture', () => {
       const card = wordsOf(
         ['cersei-lannister', 'jaime-lannister'],

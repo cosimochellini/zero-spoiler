@@ -2510,6 +2510,14 @@ const brotherhood = {
 const kingsLanding4 = {
   // "The Children" (40): Cersei refuses Tywin the match, and Tyrion kills
   // Tywin the same night (#1795 review).
+  oleLorasSpared: {
+    character: 'loras-tyrell',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'Her grandson, whom she agreed to give to Cersei. Cersei refused the match.',
+      it: 'Suo nipote, che aveva accettato di dare in sposo a Cersei. Cersei ha rifiutato le nozze.',
+    },
+  },
   oleCerseiRefused: {
     character: 'cersei-lannister',
     type: { en: 'Refused bride', it: 'Sposa mancata' },
@@ -3121,7 +3129,7 @@ export const season3Relationships = {
         kingsLanding4.oleMargaeryTommen,
         kingsLanding4.oleTommen,
         kingsLanding4.oleCerseiRefused,
-        kingsLanding.oleLorasBetrothed,
+        kingsLanding4.oleLorasSpared,
       ],
     },
     {
