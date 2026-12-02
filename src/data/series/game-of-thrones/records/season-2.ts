@@ -2037,6 +2037,26 @@ export const season2: ThronesSaga = {
             en: 'Betrothed to King Joffrey',
           },
         },
+        // Stage 4 (#1747): she weds Joffrey and he dies at the feast that
+        // follows, "The Lion and the Rose" (episode 32) and Tyrion VIII
+        // (chapter 204).
+        {
+          episode: 32,
+          chapter: 204,
+          value: { it: 'Vedova di re Joffrey', en: 'Widow of King Joffrey' },
+        },
+        // Matched with the new king: in "First of His Name" (episode 35)
+        // Cersei and Tywin set the wedding for after the mourning; in Jaime
+        // IX (chapter 216) Cersei tells Jaime that their father means to
+        // marry Tommen to her.
+        {
+          episode: 35,
+          chapter: 216,
+          value: {
+            it: 'Promessa sposa di re Tommen',
+            en: 'Betrothed to King Tommen',
+          },
+        },
       ],
       log: {
         it: 'È la giovane moglie di re Renly, e il loro matrimonio lega Casa Tyrell alla sua causa. Renly la presenta a Catelyn Stark.',

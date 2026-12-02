@@ -59,9 +59,11 @@ describe('the fourth season’s heading', () => {
   it.each([
     // Each medium's frame turns to season 4 with that medium's first season-4
     // record: the filing child that files it moves its row to `season-4` and
-    // `wine`, the other row staying until that medium has one too.
+    // `wine`, the other row staying until that medium has one too. The
+    // books' first is Taena Merryweather at chapter 210 (#1747), a record
+    // the show does not have.
     { unit: 'episode', count: LAST_EPISODE, season: 'season-3', tint: 'ocher' },
-    { unit: 'chapter', count: LAST_CHAPTER, season: 'season-3', tint: 'ocher' },
+    { unit: 'chapter', count: LAST_CHAPTER, season: 'season-4', tint: 'wine' },
   ] as const)(
     'frames a reader at $unit $count in $season',
     ({ unit, count, season, tint }) => {
