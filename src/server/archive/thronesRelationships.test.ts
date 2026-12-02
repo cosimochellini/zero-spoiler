@@ -635,7 +635,18 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'melisandre',
     ],
   },
-  { group: 'The Dreadfort', issue: '#1769', owners: [] },
+  {
+    group: 'The Dreadfort',
+    issue: '#1769',
+    owners: [
+      'theon-greyjoy',
+      'ramsay-snow',
+      'roose-bolton',
+      'myranda',
+      'asha-greyjoy',
+      'balon-greyjoy',
+    ],
+  },
   { group: 'Essos and Meereen', issue: '#1770', owners: [] },
 ]
 
@@ -7614,6 +7625,307 @@ describe.each(LOCALES)(
         unit: 'chapter',
         at: 216,
         person: 'tyrion-lannister',
+      },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(said(owner, person, mark(at - 1))).toBeDefined()
+        expect(said(owner, person, mark(at))).toBeDefined()
+        expect(said(owner, person, mark(at))).not.toBe(
+          said(owner, person, mark(at - 1)),
+        )
+      },
+    )
+  },
+)
+
+// The Dreadfort (#1769): Theon as Reek, Ramsay, Roose's return, Myranda,
+// and Yara's raid and Balon in the show. The books tell the Dreadfort in A
+// Dance with Dragons, past the stage, so only Roose's and Ramsay's book
+// pages move, at Jaime VII (206) and IX (216). Each pin is checked one
+// number before and at it.
+describe.each(LOCALES)(
+  'Game of Thrones stage-4 Dreadfort revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const card = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): RelationshipView | undefined =>
+      wordsOf([owner, person], bookmark, locale)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => card(owner, person, bookmark)?.summary
+    const dreadfort = [
+      'theon-greyjoy',
+      'ramsay-snow',
+      'roose-bolton',
+      'myranda',
+      'asha-greyjoy',
+      'balon-greyjoy',
+    ]
+    const chapters = Array.from({ length: 29 }, (_, index) => 197 + index)
+    const episodes = Array.from({ length: 10 }, (_, index) => 31 + index)
+    // Every card an owner's show pages give before an episode.
+    const showCards = (owner: string, below: number): RelationshipView[] =>
+      episodes
+        .filter((episode) => episode < below)
+        .flatMap((episode) => projected(owner, ep(episode), locale))
+
+    it('keeps the show’s Dreadfort off book pages', () => {
+      for (const chapter of chapters) {
+        for (const owner of ['theon-greyjoy', 'ramsay-snow']) {
+          expect(people(owner, ch(chapter)), owner).not.toContain('myranda')
+          expect(people(owner, ch(chapter)), owner).not.toContain(
+            'asha-greyjoy',
+          )
+        }
+
+        expect(people('roose-bolton', ch(chapter))).not.toContain(
+          'theon-greyjoy',
+        )
+        expect(people('roose-bolton', ch(chapter))).not.toContain('bran-stark')
+      }
+    })
+
+    // Tansy, Walda, Locke, Ralf Kenning and Adrack Humble wait for a lawful
+    // naming (#1788); the show's cards name none of them.
+    it('names none of the pending Dreadfort cast on a show card', () => {
+      const pending = /Tansy|Walda|Locke|Kenning|Adrack/u
+
+      for (const owner of dreadfort) {
+        const views = showCards(owner, 41)
+
+        for (const view of views) {
+          expect(`${view.type} ${view.summary}`, owner).not.toMatch(pending)
+        }
+      }
+    })
+
+    // Moat Cailin opens at its first visit, episode 38 (#1741): before it,
+    // the cards speak of the ironborn's stronghold.
+    it('names Moat Cailin on the show’s cards from episode 38', () => {
+      for (const owner of dreadfort) {
+        const views = showCards(owner, 38)
+
+        for (const view of views) {
+          expect(view.summary, owner).not.toContain('Moat Cailin')
+        }
+      }
+
+      expect(said('theon-greyjoy', 'ramsay-snow', ep(38))).toContain(
+        'Moat Cailin',
+      )
+    })
+
+    it('makes Ramsay Roose’s son at 38 and 216', () => {
+      const bastard = { en: 'Bastard son', it: 'Figlio bastardo' }[locale]
+      const son = { en: 'Son', it: 'Figlio' }[locale]
+
+      expect(card('roose-bolton', 'ramsay-snow', ep(37))?.type).toBe(bastard)
+      expect(card('roose-bolton', 'ramsay-snow', ep(38))?.type).toBe(son)
+      expect(people('roose-bolton', ch(215))).not.toContain('ramsay-snow')
+      expect(card('roose-bolton', 'ramsay-snow', ch(216))?.type).toBe(son)
+    })
+
+    // Yara set out to free Theon at 30; the raid fails at 36.
+    it('ends the rescue plan when the raid fails', () => {
+      const fifty = { en: 'fifty', it: 'cinquanta' }[locale]
+
+      expect(said('asha-greyjoy', 'theon-greyjoy', ep(35))).toContain(fifty)
+      expect(said('asha-greyjoy', 'theon-greyjoy', ep(36))).not.toContain(fifty)
+      expect(said('balon-greyjoy', 'asha-greyjoy', ep(35))).toContain(fifty)
+      expect(said('balon-greyjoy', 'asha-greyjoy', ep(36))).not.toContain(fifty)
+    })
+
+    // Jaime is home in King's Landing at 31 / 206: Roose freed him.
+    it('frees Roose’s prisoner once Jaime is home', () => {
+      const frees = { en: 'Prisoner he frees', it: 'Prigioniero che libera' }[
+        locale
+      ]
+      const freed = {
+        en: 'Prisoner he freed',
+        it: 'Prigioniero che ha liberato',
+      }[locale]
+
+      expect(card('roose-bolton', 'jaime-lannister', ep(30))?.type).toBe(frees)
+      expect(card('roose-bolton', 'jaime-lannister', ep(31))?.type).toBe(freed)
+      expect(card('roose-bolton', 'jaime-lannister', ch(205))?.type).toBe(frees)
+      expect(card('roose-bolton', 'jaime-lannister', ch(206))?.type).toBe(freed)
+    })
+
+    it('tells Robb’s death on Theon’s card when Ramsay tells him', () => {
+      const killed = { en: /\bkilled\b/u, it: /uccis[ao]/u }[locale]
+
+      expect(said('theon-greyjoy', 'robb-stark', ep(32))).toMatch(killed)
+    })
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it adds
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 32,
+        person: 'roose-bolton',
+      },
+      { owner: 'theon-greyjoy', unit: 'episode', at: 32, person: 'robb-stark' },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 36,
+        person: 'asha-greyjoy',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 32, person: 'myranda' },
+      { owner: 'ramsay-snow', unit: 'episode', at: 36, person: 'asha-greyjoy' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'chapter',
+        at: 216,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 32,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 32, person: 'bran-stark' },
+      {
+        owner: 'roose-bolton',
+        unit: 'chapter',
+        at: 216,
+        person: 'ramsay-snow',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'chapter',
+        at: 216,
+        person: 'tommen-baratheon',
+      },
+      { owner: 'myranda', unit: 'episode', at: 32, person: 'ramsay-snow' },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(people(owner, mark(at - 1))).not.toContain(person)
+        expect(people(owner, mark(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it rewords
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 32,
+        person: 'ramsay-snow',
+      },
+      { owner: 'theon-greyjoy', unit: 'episode', at: 32, person: 'bran-stark' },
+      { owner: 'theon-greyjoy', unit: 'episode', at: 32, person: 'myranda' },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 36,
+        person: 'ramsay-snow',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 38,
+        person: 'ramsay-snow',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 38,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 32,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 32, person: 'roose-bolton' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 36,
+        person: 'theon-greyjoy',
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 38,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 38, person: 'roose-bolton' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'chapter',
+        at: 216,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 31,
+        person: 'jaime-lannister',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 32, person: 'ramsay-snow' },
+      { owner: 'roose-bolton', unit: 'episode', at: 38, person: 'ramsay-snow' },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 38,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 38, person: 'bran-stark' },
+      {
+        owner: 'roose-bolton',
+        unit: 'chapter',
+        at: 206,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'chapter',
+        at: 206,
+        person: 'steelshanks-walton',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'chapter',
+        at: 216,
+        person: 'steelshanks-walton',
+      },
+      { owner: 'myranda', unit: 'episode', at: 32, person: 'theon-greyjoy' },
+      { owner: 'myranda', unit: 'episode', at: 36, person: 'ramsay-snow' },
+      {
+        owner: 'asha-greyjoy',
+        unit: 'episode',
+        at: 36,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'asha-greyjoy', unit: 'episode', at: 36, person: 'ramsay-snow' },
+      {
+        owner: 'balon-greyjoy',
+        unit: 'episode',
+        at: 36,
+        person: 'asha-greyjoy',
+      },
+      {
+        owner: 'balon-greyjoy',
+        unit: 'episode',
+        at: 36,
+        person: 'ramsay-snow',
       },
     ] as const)(
       'rewords $owner’s card in its $unit $at snapshot for $person',
