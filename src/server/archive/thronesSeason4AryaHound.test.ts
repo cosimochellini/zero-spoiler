@@ -1,9 +1,15 @@
 import { describe, expect, it } from 'vitest'
 
+import {
+  type ArtId,
+  DRAWINGS,
+  REDRAWINGS,
+} from '~/data/series/game-of-thrones/art'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { recordIn } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -53,6 +59,12 @@ const STATUS_STEPS: {
 
 type Unit = 'chapter' | 'episode'
 const UNITS: Unit[] = ['episode', 'chapter']
+
+/** The fourth stage's episodes and site chapters (#1739). */
+const FIRST_EPISODE = 31
+const LAST_EPISODE = 40
+const FIRST_CHAPTER = 197
+const LAST_CHAPTER = 225
 
 function at(unit: Unit, count: number): Bookmark {
   return unit === 'chapter' ?
@@ -128,4 +140,54 @@ describe('the season’s leads', () => {
       expect.arrayContaining(['arya-stark', 'sandor-clegane']),
     )
   })
+})
+
+/**
+ * Every drawing stage of the group's records that the fourth stage reaches,
+ * in the medium the engine reads it (#1758). Each one was already filed:
+ * Needle back on its point (31/218) and the Hound's fallen helm (40/218) in
+ * `thronesSeason1.test.ts`, Polliver's fallen belt (31/218) and the
+ * Tickler's books-only bucket (31/218) in `thronesSeason2Riverlands.test.ts`.
+ * Arya's ship and her release change no object, so the drawing child added
+ * no stage. Rorge's and Biter's records are the books' alone, and their
+ * stages sit at chapters 263 and 268, past the stage (#852). A stage-4 stage
+ * added to one of these records fails here until it is listed, with its gate
+ * rows in the table of the season that filed the record.
+ */
+const STAGE_FOUR = {
+  'arya-stark': [{ episode: 31, chapter: 218 }],
+  'sandor-clegane': [{ episode: 40, chapter: 218 }],
+  'polliver': [{ episode: 31, chapter: 218 }],
+  'tickler': [{ episode: 31, chapter: 218 }],
+  'rorge': [],
+  'biter': [],
+} satisfies Partial<Record<ArtId, { chapter: number; episode: number }[]>>
+
+describe('the group’s drawing stages in the fourth stage', () => {
+  it.each(Object.entries(STAGE_FOUR))(
+    'lists every one of %s’s',
+    (id, listed) => {
+      expect(DRAWINGS).toHaveProperty([id])
+
+      const owner = recordIn(archive, id)
+      const reached = (REDRAWINGS[id] ?? [])
+        .filter((stage) => {
+          const medium = owner.source ?? stage.source
+          // `index.test.ts` holds every stage of the series to a chapter.
+          const { episode, chapter = 0 } = stage
+          const byEpisode = episode >= FIRST_EPISODE && episode <= LAST_EPISODE
+          const byChapter = chapter >= FIRST_CHAPTER && chapter <= LAST_CHAPTER
+          if (medium === 'chapter') {
+            return byChapter
+          }
+          if (medium === 'episode') {
+            return byEpisode
+          }
+          return byEpisode || byChapter
+        })
+        .map(({ episode, chapter }) => ({ episode, chapter }))
+
+      expect(reached).toStrictEqual(listed)
+    },
+  )
 })
