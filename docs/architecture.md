@@ -454,6 +454,12 @@ the Hound and boards a ship bound for Braavos at episode 40 and site chapter
 of Polliver and the Tickler at the inn were filed with their earlier records;
 Rorge and Biter stay the books' alone (#1490).
 
+Brienne, Pod and Jaime's road (#1751) file no record of their own either: they
+send Brienne of Tarth to find Sansa at episode 34 and chapter 216, with the
+books' arrest between Jaime VII and IX, start Podrick Payne's road with her,
+which the books tell in Brienne II of _A Feast for Crows_ (site chapter 235,
+#852), and turn Steelshanks Walton's escort back to the Dreadfort.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -698,9 +704,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 4                                                                                       |
 | Line drawings          | 374, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1305                                                                                    |
+| Dated timelines        | 1306                                                                                    |
 | Affiliation steps      | 310                                                                                     |
-| Status steps           | 478                                                                                     |
+| Status steps           | 480                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->

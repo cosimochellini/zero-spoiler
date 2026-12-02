@@ -106,6 +106,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // Arya and the Hound (#1750).
     'arya-stark',
     'sandor-clegane',
+    // Brienne, Pod and Jaime's road (#1751).
+    'jaime-lannister',
+    'brienne-of-tarth',
+    'podrick-payne',
   ],
 }
 
