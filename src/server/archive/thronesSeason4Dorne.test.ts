@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
+import { REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { recordIn } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -60,7 +62,10 @@ const STEPS: {
 type Unit = 'chapter' | 'episode'
 const UNITS: Unit[] = ['episode', 'chapter']
 
-/** The fourth stage's last chapter (#1739). */
+/** The fourth stage's episodes and site chapters (#1739). */
+const FIRST_EPISODE = 31
+const LAST_EPISODE = 40
+const FIRST_CHAPTER = 197
 const LAST_CHAPTER = 225
 
 function at(unit: Unit, count: number): Bookmark {
@@ -104,4 +109,46 @@ describe('the steps the books tell past the stage', () => {
       )
     },
   )
+})
+
+/**
+ * Every drawing stage of the group's records that the fourth stage reaches,
+ * in the medium the engine reads it (#1756). The group's steps (Oberyn as
+ * judge and as champion, Gregor as champion, Qyburn in Cersei's service)
+ * change no object, so the drawing child added none. Oberyn's fallen spear
+ * is his season-3 death stage, which `thronesSeason3.test.ts` walks.
+ * Gregor's books-only stage sits at chapter 243, past the stage; its episode
+ * only orders it. A stage-4 stage added to one of these records fails here
+ * until it is listed, with its gate rows in the table of the season that
+ * filed the record.
+ */
+const STAGE_FOUR: Record<string, { chapter: number; episode: number }[]> = {
+  'oberyn-martell': [{ episode: 38, chapter: 214 }],
+  'ellaria-sand': [],
+  'gregor-clegane': [],
+  'qyburn': [],
+}
+
+describe('the group’s drawing stages in the fourth stage', () => {
+  it.each(Object.keys(STAGE_FOUR))('lists every one of %s’s', (id) => {
+    const owner = recordIn(archive, id)
+    const reached = (REDRAWINGS[id] ?? [])
+      .filter((stage) => {
+        const medium = owner.source ?? stage.source
+        // `index.test.ts` holds every stage of the series to a chapter.
+        const { episode, chapter = 0 } = stage
+        const byEpisode = episode >= FIRST_EPISODE && episode <= LAST_EPISODE
+        const byChapter = chapter >= FIRST_CHAPTER && chapter <= LAST_CHAPTER
+        if (medium === 'chapter') {
+          return byChapter
+        }
+        if (medium === 'episode') {
+          return byEpisode
+        }
+        return byEpisode || byChapter
+      })
+      .map(({ episode, chapter }) => ({ episode, chapter }))
+
+    expect(reached).toStrictEqual(STAGE_FOUR[id])
+  })
 })
