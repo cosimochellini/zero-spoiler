@@ -23020,8 +23020,8 @@ const road4 = {
     character: 'brienne-of-tarth',
     type: { en: 'Prisoner', it: 'Prigioniera' },
     summary: {
-      en: 'The woman held in a tower cell for Renly’s death. Jaime bids Loras judge her fairly, on his honour as a knight.',
-      it: 'La donna rinchiusa in una cella della torre per la morte di Renly. Jaime chiede a Loras di giudicarla con onestà, sul suo onore di cavaliere.',
+      en: 'The woman held in a tower cell for Renly’s death. Jaime bids Loras judge her fairly, on Loras’s own honour as a knight.',
+      it: 'La donna rinchiusa in una cella della torre per la morte di Renly. Jaime chiede a Loras di giudicarla con onestà, sull’onore di cavaliere di Loras.',
     },
   },
   jaiBoros211: {
