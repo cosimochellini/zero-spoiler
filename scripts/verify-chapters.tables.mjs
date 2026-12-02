@@ -89,6 +89,10 @@ export const TITLES = {
     'strong-belwas': 'Belwas',
     // Jinglebell; the wiki's other Aegon Frey is an outlaw, son of Aenys.
     'aegon-frey': 'Aegon Frey (son of Stevron)',
+    // #1752: the giant's page is his full name; the books' crow is the
+    // wiki's lower-case page.
+    'mag-the-mighty': 'Mag Mar Tun Doh Weg',
+    'three-eyed-crow': 'Three-eyed crow',
   },
 }
 
@@ -142,6 +146,12 @@ export const SHOW_TITLES = {
   // No page of its own: the guild's page dates its first scene, Tyrion's
   // visit to Hallyne at the guildhall.
   'guildhall-of-the-alchemists': "Alchemists' Guild",
+  // #1752: the giant's page is his full name. `Three-Eyed Raven` is the
+  // wiki's page for the title, first cited in season 6; the man Bran meets
+  // in "The Children" has the page of the name both media give him only
+  // later, past the stage.
+  'mag-the-mighty': 'Mag Mar Tun Doh Weg',
+  'three-eyed-crow': 'Brynden Rivers',
 }
 
 // The reviewed first-use pins. See the scene evidence in the Nen inventory.

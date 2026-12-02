@@ -2648,7 +2648,15 @@ export const season2: ThronesSaga = {
         it: 'Con il fratello Jojen raggiunge Bran Stark e resta al suo fianco.',
         en: 'With her brother Jojen she comes to Bran Stark and stays at his side.',
       },
-      status: [{ episode: 22, chapter: 95, value: 'alive' }],
+      status: [
+        { episode: 22, chapter: 95, value: 'alive' },
+        // Stage 4 (#1752), the show's alone: held with Bran by the
+        // mutineers at Craster's Keep from "Oathkeeper" (episode 34) to
+        // "First of His Name" (episode 35), as Bran's steps; Bran I of A
+        // Dance with Dragons (chapter 276) only orders them.
+        { episode: 34, chapter: 276, source: 'episode', value: 'captured' },
+        { episode: 35, chapter: 276, source: 'episode', value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 22,
@@ -2667,6 +2675,10 @@ export const season2: ThronesSaga = {
       },
       status: [
         { episode: 22, chapter: 95, value: 'alive' },
+        // Stage 4 (#1752), the show's alone: held with Bran at Craster's
+        // Keep, as his sister's steps.
+        { episode: 34, chapter: 276, source: 'episode', value: 'captured' },
+        { episode: 35, chapter: 276, source: 'episode', value: 'alive' },
         // The show alone: he dies at the mouth of the Three-Eyed Raven's
         // cave in "The Children" (episode 40). The books leave him alive,
         // so chapter 344 only orders it (#1473).
@@ -2957,6 +2969,22 @@ export const season2: ThronesSaga = {
             en: 'Craster’s daughter, fleeing south with Samwell Tarly',
           },
         },
+        // Stage 4 (#1752): she reaches the Wall with Sam, who keeps her
+        // near him. In "Mhysa" (episode 30) Maester Aemon lets her stay at
+        // Castle Black; Sam moves her to Mole's Town in "Breaker of Chains"
+        // (episode 33) and she comes back before the battle. In Samwell IV
+        // (chapter 219) they are back at Castle Black, she nurses Mance
+        // Rayder's newborn son with her own, and Sam thinks of sending her
+        // to Horn Hill. The show's side is stage 3's last episode, the
+        // book's in this stage.
+        {
+          episode: 30,
+          chapter: 219,
+          value: {
+            it: 'Figlia di Craster, protetta da Samwell Tarly alla Barriera',
+            en: 'Craster’s daughter, under Samwell Tarly’s protection at the Wall',
+          },
+        },
       ],
       log: {
         it: 'È incinta e ha paura di cosa farà Craster se nascerà un maschio. Chiede ai Guardiani della notte di portarla via, ma la spedizione riparte senza di lei.',
@@ -3124,6 +3152,11 @@ export const season2: ThronesSaga = {
       },
       status: [
         { episode: 18, chapter: 142, source: 'chapter', value: 'alive' },
+        // Stage 4 (#1752): Cotter Pyke's rangers take him near the Long
+        // Barrow, and Janos Slynt brings him out, a captive, to say Jon
+        // killed Qhorin, in Jon IX (chapter 213; A Wiki of Ice and Fire,
+        // Lord of Bones). Episode 39 only orders it.
+        { episode: 39, chapter: 213, source: 'chapter', value: 'captured' },
         // Burned at Castle Black under a glamour as Mance Rayder, which
         // Melisandre I of A Dance with Dragons (chapter 303) tells, filed
         // with his drawing's stage (#1474). Episode 41 only orders it.
