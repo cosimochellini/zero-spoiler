@@ -3541,6 +3541,97 @@ export const season1Chronicles = {
         en: 'Before leaving for the Twins, [[roose-bolton|Roose Bolton]] asks Jaime to give Lord Tywin his warm regards, and Jaime answers: so long as Roose gives his to [[robb-stark|Robb Stark]]. Jaime rides for King’s Landing with [[steelshanks-walton|Steelshanks Walton]] and two hundred Dreadfort men. [[qyburn|Qyburn]] tells him that Vargo wants more than the three hundred dragons [[brienne-of-tarth|Brienne]]’s father offers. That night Jaime dreams of Brienne defending him from the shades of the Kingsguard. With a threat he makes Walton turn back, and at Harrenhal he finds Brienne in the bear pit with a tourney sword. He jumps in, and Walton’s crossbowmen kill the bear. When she asks why he came back, he says he dreamed of her.',
       },
     ),
+    // Brienne, Pod and Jaime’s road (#1775). A show story sits at the
+    // King’s Landing chapter its scene adapts (`season-4.chronicle.ts`); a
+    // book story at the episode that adapts its chapter.
+    onScreen(
+      [31, 206],
+      { it: 'La mano d’oro', en: 'The golden hand' },
+      {
+        it: '[[tywin-lannister|Tywin]] fa forgiare da Ghiaccio, lo spadone degli Stark, due spade nuove, e ne regala una a Jaime. Tywin vuole che Jaime lasci la Guardia reale e torni a Castel Granito come erede di Tywin. Jaime rifiuta, e Tywin risponde di non considerarlo più un Lannister. [[qyburn|Qyburn]] applica al moncherino di Jaime la mano d’oro fatta fare da [[cersei-lannister|Cersei]], ma quando Jaime cerca di baciarla, Cersei si volta dall’altra parte: Jaime, dice, è tornato troppo tardi. Con [[meryn-trant|ser Meryn Trant]] e re [[joffrey-baratheon|Joffrey]], Jaime stabilisce i posti di guardia per le nozze reali. Quando Joffrey si vanta di aver vinto la guerra, Jaime gli ricorda che [[stannis-baratheon|Stannis]] è ancora vivo. Joffrey sfoglia il libro della Guardia reale, deride la pagina di Jaime, così breve, e chiede se un uomo con una mano sola possa proteggere un re.',
+        en: '[[tywin-lannister|Tywin]] has Ice, the Starks’ greatsword, forged into two new swords, and gives one to Jaime. Tywin wants Jaime to leave the Kingsguard and go home to Casterly Rock as Tywin’s heir. Jaime refuses, and Tywin answers that Jaime is no longer a Lannister to him. [[qyburn|Qyburn]] fits Jaime’s stump with the golden hand [[cersei-lannister|Cersei]] has had made, but when Jaime tries to kiss her, Cersei turns away: Jaime, she says, came back too late. With [[meryn-trant|Ser Meryn Trant]] and King [[joffrey-baratheon|Joffrey]], Jaime goes over the guard posts for the royal wedding. When Joffrey boasts that he has won the war, Jaime reminds him that [[stannis-baratheon|Stannis]] is still alive. Joffrey leafs through the book of the Kingsguard, mocks how short Jaime’s page is, and asks whether a one-handed man can guard a king.',
+      },
+    ),
+    onScreen(
+      [32, 204],
+      { it: 'Con la sinistra', en: 'Left-handed' },
+      {
+        it: 'Jaime confessa a [[tyrion-lannister|Tyrion]] di non saper più combattere: con la sinistra ogni istinto è sbagliato, e Jaime teme che la corte se ne accorga. Tyrion gli trova un compagno di allenamento che saprà tacere, [[bronn|Bronn]]. In riva al mare Bronn batte Jaime con colpi scorretti. Al banchetto delle nozze reali Jaime avverte [[loras-tyrell|ser Loras Tyrell]] che Loras non sposerà mai [[cersei-lannister|Cersei]], e Loras risponde che non la sposerà nemmeno Jaime. Poi re [[joffrey-baratheon|Joffrey]] si sente male, scosso dalle convulsioni, e crolla a terra. Jaime e Cersei corrono dal figlio, e Jaime è accanto al re quando muore. Cersei fa arrestare Tyrion per l’avvelenamento del re.',
+        en: 'Jaime admits to [[tyrion-lannister|Tyrion]] that Jaime can no longer fight: with his left hand every instinct is wrong, and Jaime fears the court will find out. Tyrion finds him a sparring partner who will keep quiet, [[bronn|Bronn]]. By the sea, Bronn beats Jaime with dirty tricks. At the royal wedding feast, Jaime warns [[loras-tyrell|Ser Loras Tyrell]] that Loras will never marry [[cersei-lannister|Cersei]], and Loras answers that neither will Jaime. Then King [[joffrey-baratheon|Joffrey]] is taken ill, convulsing, and collapses. Jaime and Cersei rush to their son, and Jaime is with the king when he dies. Cersei has Tyrion seized for poisoning the king.',
+      },
+    ),
+    onScreen(
+      [33, 206],
+      { it: 'Nel Grande Tempio', en: 'In the Great Sept' },
+      {
+        it: 'Nel Grande Tempio di Baelor, dove è esposto il corpo di re [[joffrey-baratheon|Joffrey]], Jaime trova [[cersei-lannister|Cersei]] e chiede a [[tommen-baratheon|Tommen]] come stia. Poi manda via il septon e le septe. Cersei vuole la morte di [[tyrion-lannister|Tyrion]] e della moglie di Tyrion, [[sansa-stark|Sansa]], e chiede a Jaime di uccidere Tyrion. Jaime rifiuta: è quasi certo che Tyrion non c’entri. Cersei lo bacia, poi si stacca e torna a voltarsi verso il figlio morto. Jaime si infuria e le strappa il vestito. Cersei gli dice che quello non è il luogo, e gli chiede più volte di fermarsi. Jaime non si ferma, e la prende sul pavimento accanto al corpo di Joffrey.',
+        en: 'In the Great Sept of Baelor, where King [[joffrey-baratheon|Joffrey]]’s body lies, Jaime finds [[cersei-lannister|Cersei]] and asks [[tommen-baratheon|Tommen]] how he is bearing it. Then Jaime sends the septon and the septas away. Cersei wants [[tyrion-lannister|Tyrion]] and his wife [[sansa-stark|Sansa]] dead, and asks Jaime to kill Tyrion. Jaime refuses: he is almost certain that Tyrion did not do it. Cersei kisses Jaime, then pulls away and turns back to their dead son. Jaime grows angry and tears at her dress. Cersei tells him that this is not the place, and asks him again and again to stop. Jaime will not stop, and has sex with her on the floor beside Joffrey’s body.',
+      },
+    ),
+    onScreen(
+      [34, 221],
+      { it: 'Una spada per Brienne', en: 'A sword for Brienne' },
+      {
+        it: 'In allenamento [[bronn|Bronn]] sfila a Jaime la mano d’oro e lo colpisce con quella, poi gli chiede perché non sia ancora andato da [[tyrion-lannister|Tyrion]]: al Nido dell’Aquila Tyrion aveva scelto proprio Jaime come campione. In cella, Jaime rivela a Tyrion che [[cersei-lannister|Cersei]] vuole che sia Jaime a uccidere Tyrion. Tyrion giura di non aver avvelenato [[joffrey-baratheon|Joffrey]], e Jaime gli crede. Poi Jaime manda [[brienne-of-tarth|Brienne]] a cercare [[sansa-stark|Sansa]] e a tenerla lontana da Cersei. Le dà un’armatura nuova, la spada d’acciaio di Valyria che il padre [[tywin-lannister|Tywin]] gli ha regalato, forgiata dallo spadone di [[eddard-stark|Eddard Stark]], e uno scudiero, [[podrick-payne|Podrick]], che in città non è al sicuro. Brienne chiama la spada Giuramento e giura di trovare Sansa, per Jaime e per [[catelyn-stark|Catelyn]]. Jaime la guarda partire.',
+        en: 'In training, [[bronn|Bronn]] pulls off Jaime’s golden hand and hits him with it, then asks why Jaime has not been to see [[tyrion-lannister|Tyrion]]: at the Eyrie, Tyrion named Jaime his champion. In the cell, Jaime tells Tyrion that [[cersei-lannister|Cersei]] wants Jaime to kill Tyrion. Tyrion swears that he did not poison [[joffrey-baratheon|Joffrey]], and Jaime believes him. Then Jaime sends [[brienne-of-tarth|Brienne]] to find [[sansa-stark|Sansa]] and keep her far from Cersei. He gives Brienne new armour, the Valyrian steel sword his father, [[tywin-lannister|Tywin]], gave him, forged from [[eddard-stark|Eddard Stark]]’s greatsword, and a squire, [[podrick-payne|Podrick]], who is not safe in the city. Brienne names the sword Oathkeeper and swears to find Sansa, for Jaime and for [[catelyn-stark|Catelyn]]. Jaime watches her ride away.',
+      },
+    ),
+    onScreen(
+      [36, 214],
+      { it: 'Il patto', en: 'The deal' },
+      {
+        it: 'Per ordine di [[tywin-lannister|Tywin]], Jaime fa portare [[tyrion-lannister|Tyrion]] al processo in catene. Un testimone dopo l’altro parla contro Tyrion, e nessuno prende le parti di Tyrion. Durante una pausa Jaime propone un patto al padre: lascerà la Guardia reale e tornerà a casa come erede di Tywin, se Tyrion avrà salva la vita. Tywin accetta subito: Tyrion sarà dichiarato colpevole e potrà unirsi ai Guardiani della notte. Jaime capisce che era il piano di Tywin fin dall’inizio, ma accetta, e spiega il piano a Tyrion. Poi [[shae|Shae]] testimonia contro Tyrion, e Tyrion chiede un processo per combattimento.',
+        en: 'On [[tywin-lannister|Tywin]]’s orders, Jaime has [[tyrion-lannister|Tyrion]] brought to his trial in chains. Witness after witness speaks against Tyrion, and no one speaks for him. At a recess Jaime offers his father a deal: Jaime will leave the Kingsguard and go home as Tywin’s heir if Tyrion’s life is spared. Tywin agrees at once. Tyrion will be found guilty and allowed to join the Night’s Watch. Jaime realizes that this was Tywin’s plan from the start, but agrees, and tells Tyrion of the plan. Then [[shae|Shae]] testifies against Tyrion, and Tyrion demands a trial by combat.',
+      },
+    ),
+    onScreen(
+      [37, 210],
+      { it: 'Di nuovo in cella', en: 'Back in the cell' },
+      {
+        it: 'Jaime va nella cella di [[tyrion-lannister|Tyrion]] e lo rimprovera per aver mandato all’aria il patto con il padre. Tyrion risponde che quel patto era tutto ciò che [[tywin-lannister|Tywin]] voleva, e che non poteva accettarlo. Jaime fa notare che, nonostante gli allenamenti con [[bronn|Bronn]], in un processo per combattimento non servirebbe a nulla. Poi Jaime dice a Tyrion chi ha scelto [[cersei-lannister|Cersei]] come campione: ser [[gregor-clegane|Gregor Clegane]].',
+        en: 'Jaime goes to [[tyrion-lannister|Tyrion]]’s cell and berates him for throwing away the deal with their father. Tyrion answers that the deal was everything [[tywin-lannister|Tywin]] wanted, and that he could not go through with it. Jaime points out that, even after his practice with [[bronn|Bronn]], he would be of no use in a trial by combat. Then Jaime tells Tyrion whom [[cersei-lannister|Cersei]] has chosen as her champion: Ser [[gregor-clegane|Gregor Clegane]].',
+      },
+    ),
+    onScreen(
+      [40, 221],
+      { it: 'La scelta di Cersei', en: 'Cersei’s choice' },
+      {
+        it: 'Jaime è disgustato dai tentativi di [[cersei-lannister|Cersei]] di far uccidere [[tyrion-lannister|Tyrion]]. Cersei incolpa ancora Tyrion della morte della loro madre, morta dandolo alla luce; Jaime le ricorda che Tyrion era un neonato, e insiste che Tyrion fa parte della famiglia di lei. Cersei risponde che non è così, e che lei sceglie Jaime: ha rivelato al padre, [[tywin-lannister|Tywin]], la verità su loro due. Jaime le chiede come l’abbia presa Tywin, ma Cersei non vuole parlare del padre, e i due fanno l’amore sul tavolo. Quella notte Jaime apre la cella di Tyrion. [[varys|Varys]] ha trovato una nave che porterà Tyrion oltre il mare, e Jaime accompagna Tyrion fino a una scala: alla porta in cima Varys aspetta Tyrion per condurlo alla nave. I due fratelli si abbracciano e si salutano, senza sapere se si rivedranno mai.',
+        en: 'Jaime is disgusted at [[cersei-lannister|Cersei]]’s efforts to have [[tyrion-lannister|Tyrion]] killed. Cersei still blames Tyrion for their mother’s death in childbirth; Jaime reminds her that Tyrion was a baby, and insists that Tyrion is her family. Cersei answers that Tyrion is not, and that she chooses Jaime: she has told their father, [[tywin-lannister|Tywin]], the truth about the two of them. Jaime asks how Tywin took it, but Cersei will not talk about their father, and they lie together on the table. That night Jaime opens Tyrion’s cell. [[varys|Varys]] has found a ship to take Tyrion across the sea, and Jaime leads Tyrion to a stair: at the door at the top, Varys waits to take Tyrion to the ship. The brothers embrace and say goodbye, unsure whether they will ever meet again.',
+      },
+    ),
+    inBooks(
+      [33, 206],
+      { it: 'Il tempio del castello', en: 'The castle sept' },
+      {
+        it: 'Lungo la strada Jaime viene a sapere della morte di re [[joffrey-baratheon|Joffrey]], suo primogenito. Alla Fortezza Rossa [[loras-tyrell|ser Loras Tyrell]] accusa [[brienne-of-tarth|Brienne]] di aver ucciso [[renly-baratheon|Renly]]; Jaime ordina a Loras di rinfoderare la spada, ma fa rinchiudere Brienne in una cella di una torre. Nel tempio del castello, dove è esposto il corpo di Joffrey, [[cersei-lannister|Cersei]] chiede a Jaime di uccidere [[tyrion-lannister|Tyrion]]. Jaime vuole prima saperne di più. I due giacciono insieme sull’altare della Madre, e Jaime propone di smettere di nascondersi e di sposarsi; Cersei lo manda via, furiosa. Poi [[tywin-lannister|Tywin]] dice a Jaime di voler far sciogliere Jaime dai voti e forse dargli in sposa [[margaery-tyrell|Margaery Tyrell]]. Jaime rifiuta: è un cavaliere della Guardia reale, e non vuole essere altro. Tywin, disgustato, gli dice di andare a fare il suo dovere di Lord Comandante.',
+        en: 'On the road, Jaime learns that King [[joffrey-baratheon|Joffrey]], his firstborn son, is dead. At the Red Keep, [[loras-tyrell|Ser Loras Tyrell]] accuses [[brienne-of-tarth|Brienne]] of killing [[renly-baratheon|Renly]]; Jaime orders Loras to sheathe his sword, but has Brienne taken to a cell in a tower. In the castle sept, where Joffrey lies in state, [[cersei-lannister|Cersei]] asks Jaime to kill [[tyrion-lannister|Tyrion]]. Jaime wants to learn more first. They lie together on the Mother’s altar, and Jaime says they should stop hiding and marry; Cersei sends him away in anger. Then [[tywin-lannister|Tywin]] tells Jaime that Tywin means to have Jaime released from his vows and perhaps married to [[margaery-tyrell|Margaery Tyrell]]. Jaime refuses: he is a knight of the Kingsguard, and means to be nothing else. Tywin, disgusted, tells him to go and do his duty as Lord Commander.',
+      },
+    ),
+    inBooks(
+      [32, 211],
+      { it: 'Il Libro Bianco', en: 'The White Book' },
+      {
+        it: 'Jaime legge il Libro Bianco, la storia della Guardia reale scritta da ogni Lord Comandante. Da ragazzo voleva essere Arthur Dayne; lungo la strada, pensa, è diventato invece il Cavaliere Sorridente. Poi riceve i cinque cavalieri ai suoi ordini. Deride [[boros-blount|ser Boros Blount]], che non ha saputo proteggere [[tommen-baratheon|Tommen]], e lo incarica di assaggiare il cibo del re. Giudica [[osmund-kettleblack|ser Osmund Kettleblack]] un mercenario senza fama, anche se forse sa combattere. Ordina a [[meryn-trant|ser Meryn Trant]] di obbedire alla regina reggente, al Primo Cavaliere e al Lord Comandante finché il re è un bambino, e fa giurare a [[balon-swann|ser Balon Swann]] fedeltà alla Corona. Per ultimo, [[loras-tyrell|ser Loras Tyrell]] ammette che nell’armatura di [[renly-baratheon|Renly]], sulle Acque Nere, c’era [[garlan-tyrell|Garlan]]. Jaime ordina a Loras di giudicare [[brienne-of-tarth|Brienne]] con equità, sull’onore di Loras come cavaliere.',
+        en: 'Jaime reads the White Book, the history of the Kingsguard kept by each Lord Commander. As a boy he wanted to be Arthur Dayne; somewhere along the way, he thinks, he became the Smiling Knight instead. Then he receives the five knights under his command. He mocks [[boros-blount|Ser Boros Blount]] for failing to protect [[tommen-baratheon|Tommen]], and makes Boros taste the king’s food. He judges [[osmund-kettleblack|Ser Osmund Kettleblack]] a sellsword of no reputation, though one who can likely fight. He orders [[meryn-trant|Ser Meryn Trant]] to obey the queen regent, the Hand and the Lord Commander while the king is a boy, and has [[balon-swann|Ser Balon Swann]] swear to stay true to the Crown. Last, [[loras-tyrell|Ser Loras Tyrell]] admits that [[garlan-tyrell|Garlan]] wore [[renly-baratheon|Renly]]’s armour at the Blackwater. Jaime commands Loras to judge [[brienne-of-tarth|Brienne]] fairly, on Loras’s honour as a knight.',
+      },
+    ),
+    inBooks(
+      [35, 216],
+      { it: 'La spada nuova', en: 'The new sword' },
+      {
+        it: 'Jaime ha appena perso un duello di allenamento con [[addam-marbrand|ser Addam Marbrand]]: con la sinistra non sa combattere. Guarda [[steelshanks-walton|Steelshanks Walton]] partire per il Nord con una ragazza che dicono sia [[arya-stark|Arya Stark]], ed è quasi certo che non lo sia. [[cersei-lannister|Cersei]] gli racconta che il padre vuole rimandarla a Castel Granito, ma Jaime non intercede per lei. Parlando di [[bran-stark|Bran]], Jaime capisce che fu Joffrey a mandare il sicario contro il ragazzo; Cersei non crede a Jaime, come Jaime non crede a lei quando accusa [[tyrion-lannister|Tyrion]] della morte di Joffrey. Jaime la manda via, furioso. Poi fa portare da sé [[brienne-of-tarth|Brienne]], la manda a cercare le figlie di [[catelyn-stark|Catelyn]] e le dà la spada che [[tywin-lannister|Tywin]] gli ha regalato, forgiata con l’acciaio dello spadone di [[eddard-stark|Eddard Stark]]. Le chiede di chiamarla Giuramento.',
+        en: 'Jaime has just lost a practice bout to [[addam-marbrand|Ser Addam Marbrand]]: he cannot fight with his left hand. He watches [[steelshanks-walton|Steelshanks Walton]] leave for the north with a girl said to be [[arya-stark|Arya Stark]], and is fairly sure that she is not. [[cersei-lannister|Cersei]] tells him that their father means to send her back to Casterly Rock, but Jaime will not plead for her. Talking of [[bran-stark|Bran]], Jaime works out that Joffrey sent the assassin after the boy; Cersei does not believe Jaime, just as Jaime does not believe her when she blames [[tyrion-lannister|Tyrion]] for Joffrey’s death. Jaime sends her away in anger. Then he has [[brienne-of-tarth|Brienne]] brought to him, sends her to find [[catelyn-stark|Catelyn]]’s daughters, and gives her the sword [[tywin-lannister|Tywin]] gave him, forged from the steel of [[eddard-stark|Eddard Stark]]’s greatsword. He asks her to call it Oathkeeper.',
+      },
+    ),
+    inBooks(
+      [40, 221],
+      { it: 'Le celle nere', en: 'The black cells' },
+      {
+        it: 'Jaime libera [[tyrion-lannister|Tyrion]] dalle celle nere la notte prima che Tyrion venga decapitato. Ha costretto [[varys|Varys]] ad aiutare Jaime a trovare una nave che porti Tyrion via da Approdo del Re. È un debito, dice Jaime, e Tyrion insiste finché Jaime non ammette la verità su Tysha, la prima moglie di Tyrion: non era una prostituta, ma la figlia di un contadino, e [[tywin-lannister|Tywin]] costrinse Jaime a mentire. Tyrion colpisce Jaime e giura che la farà pagare a Jaime, al padre e a [[cersei-lannister|Cersei]]. Quando Jaime gli chiede se ha avvelenato [[joffrey-baratheon|Joffrey]], Tyrion, per rabbia, mente e dice di sì. Racconta anche a Jaime che Cersei è andata a letto con [[lancel-lannister|Lancel]], con [[osmund-kettleblack|ser Osmund Kettleblack]] e forse con altri. Poi Tyrion se ne va senza un’altra parola.',
+        en: 'Jaime frees [[tyrion-lannister|Tyrion]] from the black cells the night before Tyrion is to be beheaded. Jaime has forced [[varys|Varys]] to help find a ship to take Tyrion out of King’s Landing. It is a debt, Jaime says, and Tyrion presses until Jaime admits the truth about Tysha, Tyrion’s first wife: she was no whore, but a crofter’s daughter, and [[tywin-lannister|Tywin]] made Jaime lie. Tyrion strikes Jaime and swears to make Jaime, their father and [[cersei-lannister|Cersei]] pay. When Jaime asks whether Tyrion poisoned [[joffrey-baratheon|Joffrey]], Tyrion, in his anger, lies that he did. He also tells Jaime that Cersei has slept with [[lancel-lannister|Lancel]], [[osmund-kettleblack|Ser Osmund Kettleblack]] and perhaps others. Then Tyrion walks off without another word.',
+      },
+    ),
   ],
   'tywin-lannister': [
     onScreen(
@@ -7601,6 +7692,56 @@ export const season1Chronicles = {
         en: 'Podrick helps [[bronn|Bronn]] dress [[tyrion-lannister|Tyrion]], still weak from his wounds, so that he can call on his father, the Hand. With Maegor’s Holdfast closed for the night, Tyrion invokes his father’s name to have [[meryn-trant|Ser Meryn Trant]] lower the drawbridge, and Bronn carries him up the steps. Podrick and Bronn wait outside the solar in the Tower of the Hand while Tyrion speaks with [[tywin-lannister|Tywin]].',
       },
     ),
+    // Brienne, Pod and Jaime’s road (#1775). His road with Brienne is the
+    // show’s; the books send her out alone.
+    onScreen(
+      [33, 210],
+      { it: 'Il titolo rifiutato', en: 'A knighthood refused' },
+      {
+        it: 'Una cappa dorata offre a Podrick il titolo di cavaliere se testimonierà contro [[tyrion-lannister|Tyrion]], e Pod rifiuta. Porta di nascosto da mangiare nella cella di Tyrion, con le notizie: [[sansa-stark|Sansa]] è sparita subito dopo la morte di [[joffrey-baratheon|Joffrey]], [[bronn|Bronn]] è sotto indagine e non può fare visita a Tyrion, e di [[shae|Shae]] non si sa nulla. Tyrion chiede di parlare con [[jaime-lannister|Jaime]]. Poi spiega a Pod che, rifiutando l’offerta, il ragazzo si è messo in pericolo, e gli ordina di lasciare Approdo del Re. Pod, in lacrime, obbedisce solo quando Tyrion insiste. Prima che Pod vada, Tyrion lo ringrazia per la sua fedeltà.',
+        en: 'A gold cloak offers Podrick a knighthood if he will testify against [[tyrion-lannister|Tyrion]], and Pod refuses. He smuggles food into Tyrion’s cell and brings news: [[sansa-stark|Sansa]] vanished just after [[joffrey-baratheon|Joffrey]]’s death, [[bronn|Bronn]] is under suspicion and cannot visit Tyrion, and there is no word of [[shae|Shae]]. Tyrion asks to see [[jaime-lannister|Jaime]]. Then Tyrion tells Pod that by refusing the offer the boy has put himself in danger, and orders him to leave King’s Landing. Pod, in tears, obeys only when Tyrion insists. Before Pod goes, Tyrion thanks him for his loyalty.',
+      },
+    ),
+    onScreen(
+      [34, 216],
+      { it: 'Lo scudiero di Brienne', en: 'Brienne’s squire' },
+      {
+        it: '[[jaime-lannister|Jaime]] manda Podrick via da Approdo del Re come scudiero di [[brienne-of-tarth|Brienne]], che sta partendo per cercare [[sansa-stark|Sansa]]. Brienne preferirebbe andare da sola, convinta che il ragazzo la rallenterà, ma Jaime insiste: in città Pod non è al sicuro, ed è un favore a [[tyrion-lannister|Tyrion]]. Prima della partenza [[bronn|Bronn]] dà a Pod un dono da parte di Tyrion: l’ascia con cui Tyrion ha combattuto nella battaglia delle Acque Nere.',
+        en: '[[jaime-lannister|Jaime]] sends Podrick away from King’s Landing as squire to [[brienne-of-tarth|Brienne]], who is setting out to find [[sansa-stark|Sansa]]. Brienne would rather go alone, sure the boy will slow her down, but Jaime insists: Pod is not safe in the city, and this is a favour to [[tyrion-lannister|Tyrion]]. Before they leave, [[bronn|Bronn]] gives Pod a gift from Tyrion: the axe Tyrion fought with in the Battle of the Blackwater.',
+      },
+    ),
+    onScreen(
+      [35, 240],
+      { it: 'Non solo vino', en: 'More than wine' },
+      {
+        it: 'In viaggio con [[brienne-of-tarth|Brienne]] verso il Castello Nero, Podrick non sa governare il cavallo e brucia il coniglio che sta cucinando. Brienne si offre di scioglierlo dal giuramento, ma Pod resta. Quando lei gli chiede che cosa facesse per [[tyrion-lannister|Tyrion]], Pod risponde che per lo più versava il vino a Tyrion, e poi che ha ucciso [[mandon-moore|ser Mandon Moore]] della Guardia reale, piantandogli una lancia nella testa mentre ser Mandon cercava di uccidere Tyrion nella battaglia delle Acque Nere. Brienne lascia che Pod la aiuti a togliersi l’armatura.',
+        en: 'Riding with [[brienne-of-tarth|Brienne]] towards Castle Black, Podrick has trouble with his horse and burns the rabbit he is cooking. Brienne offers to release him from his vow, but he stays. When she asks what he did for [[tyrion-lannister|Tyrion]], Pod says that he mostly poured Tyrion’s wine, and then that he killed [[mandon-moore|Ser Mandon Moore]] of the Kingsguard, driving a spear through the knight’s head as Ser Mandon tried to kill Tyrion in the Battle of the Blackwater. Brienne lets Pod help her take off her armour.',
+      },
+    ),
+    onScreen(
+      [37, 257],
+      { it: 'La strada per il Nido dell’Aquila', en: 'The way to the Eyrie' },
+      {
+        it: 'In una locanda [[hot-pie|Frittella]] serve a Podrick e a [[brienne-of-tarth|Brienne]] un pasticcio di rognone. Quando Brienne dice a Frittella che sta cercando [[sansa-stark|Sansa]], Frittella dà degli Stark dei traditori e se ne va, e Pod avverte Brienne che parlarne in giro è pericoloso. Ma Frittella torna con una notizia: ha visto viva la sorella di Sansa, [[arya-stark|Arya]], con [[sandor-clegane|il Mastino]]. Pod, che conosce a memoria gli alberi genealogici delle grandi casate, ne deduce che per il Mastino l’unica speranza di un riscatto è la zia di Arya, [[lysa-arryn|Lysa Arryn]], e i due partono per il Nido dell’Aquila.',
+        en: 'At an inn, [[hot-pie|Hot Pie]] serves Podrick and [[brienne-of-tarth|Brienne]] a kidney pie. When Brienne tells Hot Pie that she is searching for [[sansa-stark|Sansa]], Hot Pie calls the Starks traitors and walks off, and Pod warns Brienne that it is dangerous to tell people. But Hot Pie comes back with news: he has seen Sansa’s sister [[arya-stark|Arya]] alive, with [[sandor-clegane|the Hound]]. Pod, who knows the great houses’ family trees by heart, reasons that the Hound’s only remaining hope of a ransom is Arya’s aunt, [[lysa-arryn|Lysa Arryn]], and the two set out for the Eyrie.',
+      },
+    ),
+    onScreen(
+      [40, 268],
+      { it: 'Un volto che Pod conosce', en: 'A face Pod knows' },
+      {
+        it: 'Sulla strada per la Porta Insanguinata, Podrick e [[brienne-of-tarth|Brienne]] incontrano una ragazzina che si esercita con la spada. Quando torna il compagno della ragazzina, Pod riconosce [[sandor-clegane|Sandor Clegane]], e Brienne capisce che la ragazzina è [[arya-stark|Arya]]. Brienne e Sandor si battono. Pod dovrebbe tenere d’occhio Arya, ma guarda il combattimento, e quando Brienne ha battuto Sandor, Arya è sparita. Brienne e Pod la cercano invano.',
+        en: 'On the way to the Bloody Gate, Podrick and [[brienne-of-tarth|Brienne]] meet a girl practising with a sword. When the girl’s companion returns, Pod recognizes [[sandor-clegane|Sandor Clegane]], and Brienne understands that the girl is [[arya-stark|Arya]]. Brienne and Sandor fight. Pod is meant to keep an eye on Arya, but watches the fight instead, and when Brienne has beaten Sandor, Arya is gone. Brienne and Pod search for her in vain.',
+      },
+    ),
+    inBooks(
+      [38, 214],
+      { it: 'L’esitazione di Pod', en: 'Pod hesitates' },
+      {
+        it: 'La mattina dell’ultimo giorno del processo, [[tyrion-lannister|Tyrion]] chiede a Podrick se lo crede colpevole. Podrick esita e balbetta. Quel giorno [[shae|Shae]] testimonia contro Tyrion, e Tyrion chiede un processo per combattimento. Quando il campione di Tyrion, [[oberyn-martell|Oberyn Martell]], cade per mano di [[gregor-clegane|Gregor Clegane]] la mattina dopo, Tyrion viene condannato e portato nelle celle nere.',
+        en: 'On the morning of the last day of his trial, [[tyrion-lannister|Tyrion]] asks Podrick whether Pod believes him guilty. Podrick hesitates and stammers. That day [[shae|Shae]] testifies against Tyrion, and Tyrion demands a trial by battle. When Tyrion’s champion, [[oberyn-martell|Oberyn Martell]], falls to [[gregor-clegane|Gregor Clegane]] the next morning, Tyrion is condemned and taken to the black cells.',
+      },
+    ),
   ],
   'addam-marbrand': [
     onScreen(
@@ -7698,6 +7839,16 @@ export const season1Chronicles = {
       {
         it: 'Quando tre fuorilegge trovano lui, [[arya-stark|Arya]] e [[gendry|Gendry]] vicino al Tridente, Frittella è l’unico dei tre a dire il suo vero nome. Sulla strada per la locanda si unisce a [[tom-of-sevenstreams|Tom di Settecorrenti]] nella canzone dell’orso e della fanciulla. Quando i fuorilegge ripartono con Arya e Gendry, Frittella resta indietro, con l’ostessa Sharna, come fornaio della locanda. Lungo la strada Arya sente la sua mancanza.',
         en: 'When three outlaws find him, [[arya-stark|Arya]] and [[gendry|Gendry]] by the Trident, Hot Pie is the only one of the three to give his real name. On the road to the inn he joins [[tom-of-sevenstreams|Tom of Sevenstreams]] in singing “The Bear and the Maiden Fair”. When the outlaws ride on with Arya and Gendry, Hot Pie stays behind with the innkeep, Sharna, as the inn’s baker. On the road, Arya misses him.',
+      },
+    ),
+    // Brienne, Pod and Jaime’s road (#1775): the show’s alone; the books’
+    // Brienne never meets him.
+    onScreen(
+      [37, 257],
+      { it: 'Un pane a forma di lupo', en: 'A loaf like a wolf' },
+      {
+        it: 'Frittella fa ancora il fornaio alla locanda quando vi si fermano [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]]. Serve loro un pasticcio di rognone e si dilunga sugli ingredienti e sul sugo. Quando Brienne dice di servire lady [[catelyn-stark|Catelyn]] e di cercare [[sansa-stark|Sansa]], Frittella dà degli Stark dei traditori e se ne va. Mentre i due ripartono, torna con un pane a forma di metalupo. Non sa niente di Sansa, dice, ma ha viaggiato con la sorella di Sansa, [[arya-stark|Arya]], e l’ultima volta che l’ha vista Arya era viva, con [[sandor-clegane|il Mastino]].',
+        en: 'Hot Pie is still baking at the inn when [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] stop there. He serves them a kidney pie and talks at length about the ingredients and the gravy. When Brienne says that she serves Lady [[catelyn-stark|Catelyn]] and is looking for [[sansa-stark|Sansa]], Hot Pie calls the Starks traitors and walks off. As the two are leaving, he comes back with a loaf shaped like a direwolf. He knows nothing of Sansa, he says, but he travelled with Sansa’s sister [[arya-stark|Arya]], and when he last saw Arya she was alive, with [[sandor-clegane|the Hound]].',
       },
     ),
   ],

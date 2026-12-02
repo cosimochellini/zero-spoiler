@@ -1060,6 +1060,79 @@ export const season2Chronicles = {
         en: 'After Jaime leaves, [[vargo-hoat|Vargo Hoat]] keeps Brienne at Harrenhal, still sure there are sapphires on Tarth, though her father has offered three hundred dragons. She bites off Vargo’s ear, and he has her thrown into the castle’s bear pit with only a tourney sword. [[jaime-lannister|Jaime]], who has turned his escort back, finds her there. He jumps into the pit and holds off the bear until [[steelshanks-walton|Steelshanks Walton]]’s men fill it with quarrels. Vargo, bandaged where his ear was, cannot stop them. When Brienne asks Jaime why he came back, he says he dreamed of her.',
       },
     ),
+    // Brienne, Pod and Jaime’s road (#1775). The show sends her out with
+    // Podrick at 34; the books send her alone at Jaime IX (216), and her
+    // search is A Feast for Crows’. A show story on her road sits at the
+    // Brienne chapter of A Feast for Crows that its episode page lists
+    // (#852): Brienne III (240) for 35, Brienne VI (257) for 37 and
+    // Brienne VIII (268) for 40.
+    onScreen(
+      [31, 206],
+      { it: 'Una parola con Margaery', en: 'A word with Margaery' },
+      {
+        it: 'Brienne chiede a [[margaery-tyrell|Margaery Tyrell]], che è con la nonna [[olenna-tyrell|Olenna]], di parlarle in privato. Racconta a Margaery come è morto [[renly-baratheon|Renly]]: l’ombra che lo ha ucciso aveva il volto di [[stannis-baratheon|Stannis]], e Brienne giura di vendicare il loro re. Margaery le ricorda che ora il loro re è [[joffrey-baratheon|Joffrey]]. Più tardi, nel parco degli dèi, Brienne ricorda a [[jaime-lannister|Jaime]] il giuramento di riportare a casa le figlie di [[catelyn-stark|Catelyn]]. Catelyn è morta, risponde Jaime, anche [[arya-stark|Arya]] è probabilmente morta, e per [[sansa-stark|Sansa]] non c’è posto più sicuro di Approdo del Re. Brienne gli chiede di guardarla negli occhi e di dirlo, e Jaime non ci riesce.',
+        en: 'Brienne asks [[margaery-tyrell|Margaery Tyrell]], who is with her grandmother [[olenna-tyrell|Olenna]], for a word in private. She tells Margaery how [[renly-baratheon|Renly]] died: the shadow that killed him had [[stannis-baratheon|Stannis]]’s face, and Brienne swears to avenge their king. Margaery reminds her that their king is now [[joffrey-baratheon|Joffrey]]. Later, in the godswood, Brienne holds [[jaime-lannister|Jaime]] to his oath to return [[catelyn-stark|Catelyn]]’s daughters. Catelyn is dead, Jaime answers, [[arya-stark|Arya]] is probably dead too, and nowhere is safer for [[sansa-stark|Sansa]] than King’s Landing. Brienne asks him to look her in the eye and say so, and Jaime cannot.',
+      },
+    ),
+    onScreen(
+      [32, 204],
+      { it: 'Al banchetto di nozze', en: 'At the wedding feast' },
+      {
+        it: 'Al banchetto per le nozze di re [[joffrey-baratheon|Joffrey]], Brienne si inchina davanti al re e alla regina [[margaery-tyrell|Margaery]]. Joffrey la scambia per la donna che ha ucciso [[renly-baratheon|Renly]], e Margaery lo corregge subito. [[cersei-lannister|Cersei]] ringrazia Brienne per averle riportato sano e salvo il fratello [[jaime-lannister|Jaime]]; Brienne risponde che è stato Jaime a salvare lei più di una volta. Cersei osserva che Brienne ha servito Renly, poi [[catelyn-stark|Catelyn]], e ora Jaime. Brienne risponde di non servire Jaime. Cersei le chiede se è innamorata di lui, e Brienne se ne va senza rispondere.',
+        en: 'At the feast for King [[joffrey-baratheon|Joffrey]]’s wedding, Brienne bows before the king and Queen [[margaery-tyrell|Margaery]]. Joffrey takes her for the woman who killed [[renly-baratheon|Renly]], and Margaery quickly corrects him. [[cersei-lannister|Cersei]] thanks Brienne for bringing her brother [[jaime-lannister|Jaime]] back safely; Brienne answers that it was Jaime who saved her life more than once. Cersei remarks that Brienne served Renly, then [[catelyn-stark|Catelyn]], and now Jaime. Brienne says that she does not serve Jaime. Cersei asks whether Brienne loves Jaime, and Brienne leaves without answering.',
+      },
+    ),
+    onScreen(
+      [34, 216],
+      { it: 'Giuramento', en: 'Oathkeeper' },
+      {
+        it: '[[jaime-lannister|Jaime]] chiede a Brienne di trovare [[sansa-stark|Sansa]], scomparsa dalla città, e di portarla in un posto sicuro, lontano da [[cersei-lannister|Cersei]]. Le dà un’armatura nuova e la spada d’acciaio di Valyria che [[tywin-lannister|Tywin]] ha regalato a Jaime, forgiata dallo spadone del padre di Sansa, [[eddard-stark|Eddard Stark]]. Le affida anche uno scudiero, [[podrick-payne|Podrick Payne]]. Brienne pensa che il ragazzo la rallenterà, ma accetta. Prima di partire chiama la spada Giuramento e giura di trovare Sansa, per Jaime e per [[catelyn-stark|Catelyn]].',
+        en: '[[jaime-lannister|Jaime]] asks Brienne to find [[sansa-stark|Sansa]], who has vanished from the city, and to take her somewhere safe, far from [[cersei-lannister|Cersei]]. He gives Brienne a new suit of armour and the Valyrian steel sword that [[tywin-lannister|Tywin]] gave Jaime, forged from the greatsword of Sansa’s father, [[eddard-stark|Eddard Stark]]. He also gives her a squire, [[podrick-payne|Podrick Payne]]. Brienne thinks the boy will slow her down, but accepts. Before she leaves, she names the sword Oathkeeper and swears to find Sansa, for Jaime and for [[catelyn-stark|Catelyn]].',
+      },
+    ),
+    onScreen(
+      [35, 240],
+      { it: 'La strada verso nord', en: 'The road north' },
+      {
+        it: 'Lungo la strada [[podrick-payne|Podrick]] è più d’impiccio che d’aiuto: non sa governare il cavallo e dà fuoco a un coniglio che sta cucinando. Brienne prova a scioglierlo dal giuramento di scudiero, ma Pod non se ne va. Sono diretti al Castello Nero, dove Brienne pensa che [[sansa-stark|Sansa]] possa essersi rifugiata dal fratellastro [[jon-snow|Jon Snow]]. Quando Brienne chiede a Pod che cosa facesse per [[tyrion-lannister|Tyrion]], Pod risponde che per lo più versava il vino a Tyrion. Poi le racconta di aver ucciso [[mandon-moore|ser Mandon Moore]] della Guardia reale, piantandogli una lancia nella testa, quando ser Mandon ha cercato di uccidere Tyrion nella battaglia delle Acque Nere. Brienne lascia che Pod la aiuti a togliersi l’armatura.',
+        en: 'On the road, [[podrick-payne|Podrick]] is more hindrance than help: he struggles with his horse and sets fire to a rabbit he is cooking. Brienne tries to release him from his vow as her squire, but he will not go. They are bound for Castle Black, where Brienne thinks [[sansa-stark|Sansa]] may have gone to her half-brother [[jon-snow|Jon Snow]]. When Brienne asks what Pod did for [[tyrion-lannister|Tyrion]], Pod says that he mostly poured Tyrion’s wine. Then he tells her that he killed [[mandon-moore|Ser Mandon Moore]] of the Kingsguard, driving a spear through the knight’s head, when Ser Mandon tried to kill Tyrion in the Battle of the Blackwater. Brienne lets Pod help her out of her armour.',
+      },
+    ),
+    onScreen(
+      [37, 257],
+      { it: 'Un pasticcio alla locanda', en: 'A pie at the inn' },
+      {
+        it: 'In una locanda [[hot-pie|Frittella]] serve a Brienne e a [[podrick-payne|Podrick]] un pasticcio di rognone e si dilunga a spiegare come lo ha fatto. Quando Brienne dice di essere al servizio di [[catelyn-stark|lady Catelyn]] e di cercare [[sansa-stark|Sansa]], Frittella dà degli Stark dei traditori e se ne va. Pod avverte Brienne che parlare a tutti della loro ricerca è pericoloso. Ma mentre ripartono, Frittella porta loro un pane a forma di lupo: non sa niente di Sansa, ma ha visto viva la sorella di Sansa, [[arya-stark|Arya]], con [[sandor-clegane|il Mastino]]. Brienne credeva che Arya fosse morta. Pod ne deduce che il Mastino cercherà di farsi pagare un riscatto dalla zia di Arya, [[lysa-arryn|Lysa Arryn]], e i due partono per il Nido dell’Aquila.',
+        en: 'At an inn, [[hot-pie|Hot Pie]] serves Brienne and [[podrick-payne|Podrick]] a kidney pie and talks at length about how he made it. When Brienne says that she is in [[catelyn-stark|Lady Catelyn]]’s service, searching for [[sansa-stark|Sansa]], Hot Pie calls the Starks traitors and walks off. Pod warns Brienne that telling everyone about their search is dangerous. But as they leave, Hot Pie brings them a loaf shaped like a wolf: he knows nothing of Sansa, but he has seen Sansa’s sister [[arya-stark|Arya]] alive, with [[sandor-clegane|the Hound]]. Brienne thought Arya was dead. Pod reasons that the Hound will try to ransom Arya to her aunt, [[lysa-arryn|Lysa Arryn]], and the two set out for the Eyrie.',
+      },
+    ),
+    onScreen(
+      [40, 268],
+      {
+        it: 'Sulla strada per la Porta Insanguinata',
+        en: 'On the road to the Bloody Gate',
+      },
+      {
+        it: 'Sulla strada per la Porta Insanguinata, Brienne e [[podrick-payne|Podrick]] incontrano una ragazzina che si esercita con una spada sottile. Quando torna il compagno della ragazzina, Pod lo riconosce subito: è [[sandor-clegane|Sandor Clegane]], il Mastino. Brienne capisce che la ragazzina è [[arya-stark|Arya]], e le racconta del giuramento fatto da Brienne a [[catelyn-stark|Catelyn]]. Il Mastino nota la spada dei Lannister che Brienne porta, e Brienne ammette di averla avuta da [[jaime-lannister|Jaime]]. Arya non vuole andare con Brienne. Il Mastino deride Brienne: per Arya non c’è più un posto sicuro, e la zia di Arya, [[lysa-arryn|Lysa Arryn]], è morta. Combattono finché Brienne strappa a morsi un pezzo d’orecchio a Sandor, lo colpisce con una pietra e lo fa cadere da un dirupo. Intanto Arya è sparita, e Brienne e Pod la cercano invano.',
+        en: 'On the way to the Bloody Gate, Brienne and [[podrick-payne|Podrick]] come upon a girl practising with a thin sword. When the girl’s companion returns, Pod knows him at once: [[sandor-clegane|Sandor Clegane]], the Hound. Brienne realizes that the girl is [[arya-stark|Arya]], and tells Arya of the oath Brienne swore to [[catelyn-stark|Catelyn]]. The Hound sees the Lannister sword Brienne carries, and Brienne admits that [[jaime-lannister|Jaime]] gave it to her. Arya will not go with Brienne. The Hound mocks Brienne: there is no safe place left for Arya, and Arya’s aunt, [[lysa-arryn|Lysa Arryn]], is dead. They fight until Brienne bites off part of Sandor’s ear, beats him with a rock and sends him over the edge of a cliff. By then Arya has slipped away, and Brienne and Pod search for her in vain.',
+      },
+    ),
+    inBooks(
+      [31, 206],
+      { it: 'Accusata alla Fortezza Rossa', en: 'Accused at the Red Keep' },
+      {
+        it: 'Brienne arriva ad Approdo del Re con [[jaime-lannister|Jaime]] e con la scorta di [[steelshanks-walton|Steelshanks Walton]]. Lungo la strada hanno saputo della morte di [[robb-stark|Robb Stark]] e di [[catelyn-stark|Catelyn]], e Jaime anche di quella di re [[joffrey-baratheon|Joffrey]]. Alla Fortezza Rossa [[loras-tyrell|ser Loras Tyrell]], ancora convinto che Brienne abbia ucciso [[renly-baratheon|Renly]], la affronta con la spada in pugno. Jaime ordina a Loras di rinfoderare la spada, e fa arrestare Brienne, per proteggerla, e rinchiudere in una cella di una torre.',
+        en: 'Brienne rides into King’s Landing with [[jaime-lannister|Jaime]] and the escort of [[steelshanks-walton|Steelshanks Walton]]. On the road they have heard of the deaths of [[robb-stark|Robb Stark]] and [[catelyn-stark|Catelyn]], and Jaime of King [[joffrey-baratheon|Joffrey]]’s too. At the Red Keep, [[loras-tyrell|Ser Loras Tyrell]], who still believes that Brienne killed [[renly-baratheon|Renly]], confronts her with his sword drawn. Jaime orders Loras to sheathe the sword, and has Brienne arrested, for her own protection, and taken to a cell in a tower.',
+      },
+    ),
+    inBooks(
+      [35, 216],
+      { it: 'Fuori dalla torre', en: 'Out of the tower' },
+      {
+        it: '[[jaime-lannister|Jaime]] fa portare Brienne fuori dalla cella insieme a [[loras-tyrell|ser Loras Tyrell]], che dopo averle parlato ora crede che lei possa essere innocente della morte di [[renly-baratheon|Renly]]. Congedato Loras, Jaime dice a Brienne di credere innocente anche il fratello, [[tyrion-lannister|Tyrion]], e che la ragazza appena mandata al Nord come [[arya-stark|Arya Stark]] non è Arya. Le chiede di trovare e proteggere le figlie di [[catelyn-stark|Catelyn]], come avevano giurato entrambi. Le dà la spada d’acciaio di Valyria che [[tywin-lannister|Tywin]] ha regalato a Jaime, forgiata con l’acciaio dello spadone di [[eddard-stark|Eddard Stark]], e le chiede di chiamarla Giuramento. Le dà anche del denaro, una cotta di maglia, uno scudo e una lettera firmata da re [[tommen-baratheon|Tommen]]. Jaime le confida che [[sansa-stark|Sansa]] è per lui l’ultima occasione di riscattarsi.',
+        en: '[[jaime-lannister|Jaime]] has Brienne brought from her cell with [[loras-tyrell|Ser Loras Tyrell]], who, having talked with her, now believes she may be innocent of [[renly-baratheon|Renly]]’s death. When Loras has gone, Jaime tells Brienne that he believes his brother [[tyrion-lannister|Tyrion]] innocent too, and that the girl just sent north as [[arya-stark|Arya Stark]] is not Arya. He asks Brienne to find and protect [[catelyn-stark|Catelyn]]’s daughters, as both of them swore to do. He gives her the Valyrian steel sword that [[tywin-lannister|Tywin]] gave Jaime, forged from the steel of [[eddard-stark|Eddard Stark]]’s greatsword, and asks her to call it Oathkeeper. He also gives her money, a mail shirt, a shield and a letter signed by King [[tommen-baratheon|Tommen]]. [[sansa-stark|Sansa]], Jaime tells her, is his last chance for honour.',
+      },
+    ),
   ],
   'margaery-tyrell': [
     onScreen(

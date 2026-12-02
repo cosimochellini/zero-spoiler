@@ -66,7 +66,7 @@ const STEPS: {
 /** Every status step the group adds, each the books' alone. */
 const STATUS_STEPS: { chapter: number; id: string; value: CharacterStatus }[] =
   [
-    { id: 'brienne-of-tarth', chapter: 206, value: 'imprisoned' },
+    { id: 'brienne-of-tarth', chapter: 206, value: 'captured' },
     { id: 'brienne-of-tarth', chapter: 216, value: 'alive' },
   ]
 
