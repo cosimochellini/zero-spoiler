@@ -2683,7 +2683,31 @@ export const season2: ThronesSaga = {
     'ramsay-snow': {
       relationships: season2Relationships['ramsay-snow'],
       chronicle: season2Chronicles['ramsay-snow'],
-      role: { it: 'Bastardo di Roose Bolton', en: 'Bastard of Roose Bolton' },
+      role: [
+        {
+          episode: 30,
+          chapter: 140,
+          value: {
+            it: 'Bastardo di Roose Bolton',
+            en: 'Bastard of Roose Bolton',
+          },
+        },
+        // Stage 4 (#1753): the crown makes him a Bolton. In "The Mountain
+        // and the Viper" (episode 38) Roose hands him a royal decree: "you
+        // are Ramsay Bolton, son of Roose Bolton" (a fan transcript, an owner
+        // check; the Game of Thrones Wiki tells it in narration); in Jaime IX of A Storm of
+        // Swords (chapter 216) King Tommen signs, before the small council,
+        // the papers that legitimise Ramsay Snow (A Wiki of Ice and Fire,
+        // Chapter 72). The record keeps the id and name it opens with.
+        {
+          episode: 38,
+          chapter: 216,
+          value: {
+            it: 'Ramsay Bolton, figlio legittimato di Roose Bolton',
+            en: 'Ramsay Bolton, Roose Bolton’s legitimised son',
+          },
+        },
+      ],
       log: {
         it: 'I suoi uomini tolgono Grande Inverno agli uomini di ferro e la danno alle fiamme.',
         en: 'His men take Winterfell from the ironborn and set it on fire.',

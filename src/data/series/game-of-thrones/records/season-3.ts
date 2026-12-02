@@ -1403,10 +1403,27 @@ export const season3: ThronesSaga = {
     'myranda': {
       relationships: season3Relationships.myranda,
       chronicle: season3Chronicles.myranda,
-      role: {
-        it: 'Giovane donna nella prigione di Theon',
-        en: 'Young woman at Theon’s prison',
-      },
+      role: [
+        {
+          episode: 27,
+          chapter: 284,
+          source: 'episode',
+          value: {
+            it: 'Giovane donna nella prigione di Theon',
+            en: 'Young woman at Theon’s prison',
+          },
+        },
+        // Stage 4 (#1753): she hunts Tansy with Ramsay near the Dreadfort,
+        // jealous of the girl, in "The Lion and the Rose" (episode 32), and
+        // shares his bed in "The Laws of Gods and Men" (36) (Game of Thrones
+        // Wiki, Myranda).
+        {
+          episode: 32,
+          chapter: 284,
+          source: 'episode',
+          value: { it: 'Amante di Ramsay Snow', en: 'Ramsay Snow’s lover' },
+        },
+      ],
       log: {
         it: 'Con un’altra ragazza, Violet, libera Theon dalla croce a cui è legato, lo stende su un letto e lo seduce. Poi entra il suo carceriere, che fa tenere fermo Theon per evirarlo.',
         en: 'With another young woman, Violet, she frees Theon from the cross he is bound to, lays him on a bed and seduces him. Then his captor comes in and has Theon held down to geld him.',
@@ -1424,6 +1441,15 @@ export const season3: ThronesSaga = {
           chapter: 284,
           source: 'episode',
           value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
+        },
+        // Stage 4 (#1753): she rides out from the Dreadfort with Ramsay and
+        // his dogs in "The Lion and the Rose" (episode 32); the Game of
+        // Thrones Wiki files her with House Bolton.
+        {
+          episode: 32,
+          chapter: 284,
+          source: 'episode',
+          value: { it: 'Casa Bolton', en: 'House Bolton' },
         },
       ],
     },

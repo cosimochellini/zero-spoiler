@@ -3719,6 +3719,26 @@ export const season1: ThronesSaga = {
             en: 'Ramsay Snow’s prisoner at the Dreadfort',
           },
         },
+        // Stage 4 (#1753): Ramsay sends him to the ironborn holding Moat
+        // Cailin as Theon Greyjoy, to offer them terms, and the garrison
+        // surrenders, in "The Mountain and the Viper" (episode 38) and Reek
+        // II of A Dance with Dragons (chapter 292), past the stage (#852).
+        {
+          episode: 38,
+          chapter: 292,
+          value: {
+            it: 'Inviato di Ramsay agli uomini di ferro di Moat Cailin',
+            en: 'Ramsay’s envoy to the ironborn at Moat Cailin',
+          },
+        },
+      ],
+      // Stage 4 (#1753): the name his captor gives him. "Mhysa" (episode
+      // 30): Ramsay says he reeks, "Reek! That's a good name for you!", and
+      // beats him until he says it (Game of Thrones Wiki quotes). The books
+      // tell it in Reek I of A Dance with Dragons (chapter 284), past the
+      // stage (#852), as the Dreadfort's visit does.
+      epithet: [
+        { episode: 30, chapter: 284, value: { it: 'Reek', en: 'Reek' } },
       ],
       log: {
         it: 'Accompagna Lord Stark all’esecuzione di un disertore dei Guardiani della notte. Al ritorno è con i ragazzi quando trovano una lupa morta e i suoi cuccioli, e vorrebbe ucciderli.',

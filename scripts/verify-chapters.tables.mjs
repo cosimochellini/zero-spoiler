@@ -89,6 +89,8 @@ export const TITLES = {
     'strong-belwas': 'Belwas',
     // Jinglebell; the wiki's other Aegon Frey is an outlaw, son of Aenys.
     'aegon-frey': 'Aegon Frey (son of Stevron)',
+    // #1753: Roose Bolton's wife; the wiki has several Walda Freys.
+    'walda-frey': 'Walda Frey (daughter of Merrett)',
   },
 }
 
@@ -133,6 +135,8 @@ export const SHOW_TITLES = {
   'grazdan-mo-eraz': 'Razdal mo Eraz',
   // #1635: the wiki titles her by her married name.
   'roslin-frey': 'Roslin Tully',
+  // #1753: and Roose Bolton's wife by hers.
+  'walda-frey': 'Walda Bolton',
   // #1668: `The Wall`, `The Red Keep` and `The Citadel` are the pages of
   // Histories & Lore shorts, `Eastwatch` an episode's.
   'the-wall': 'Wall',

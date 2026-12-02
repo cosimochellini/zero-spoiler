@@ -521,7 +521,13 @@
       "https://gameofthrones.fandom.com/wiki/Walk_of_Punishment_(episode)",
       "https://gameofthrones.fandom.com/wiki/And_Now_His_Watch_Is_Ended",
       "https://gameofthrones.fandom.com/wiki/The_Climb",
-      "https://gameofthrones.fandom.com/wiki/Myranda"
+      "https://gameofthrones.fandom.com/wiki/Myranda",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_12",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_20",
+      "https://gameofthrones.fandom.com/wiki/Ralf_Kenning"
     ],
     "unverified": [
       "Episode 1: the wikis give the first appearance, not who says the name aloud; check that the name is spoken or clearly given in “Winter Is Coming”.",
@@ -532,7 +538,10 @@
       "Book status captured at 193 (Catelyn VI), the chapter that tells a reader he is alive and held; the show has had him captive since episode 20, so episode 30 only orders it. His torture in season 3, the gelding of \"The Bear and the Maiden Fair\" (27) and the name Reek (\"Mhysa\", 30) are told in the books only in A Dance with Dragons (Reek I, site 284), so none is filed as a step.",
       "Stage (#1667, owner ruling): the kraken back in the sea at 50/323, when he escapes Winterfell and the Boltons with Sansa in \"Mother's Mercy\" (episode 50) and with Jeyne Poole in Theon I of A Dance with Dragons (chapter 323), so Reek ends as a temporary identity does. The drawing is the 20/140 kraken again. Neither the episode nor the chapter was viewed.",
       "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. Captivity show only (owner, 2026-11-28); the stories sit at Reek I of A Dance with Dragons (284) and call his captor “the young man” until episode 30.",
-      "Chronicles (#1666): the gelding is told at episode 27 on the Theon Greyjoy and Myranda pages (GOT307); the episode synopsis ends with the captor moving in, and episode 30 shows the wound."
+      "Chronicles (#1666): the gelding is told at episode 27 on the Theon Greyjoy and Myranda pages (GOT307); the episode synopsis ends with the captor moving in, and episode 30 shows the wound.",
+      "Epithet \"Reek\", 30 / 284 (#1753): \"Mhysa\" (episode 30), Ramsay says he reeks and makes him say his new name, \"Reek! That's a good name for you!\" (Game of Thrones Wiki, Mhysa, quotes). Books: Reek I of A Dance with Dragons (chapter 12, site 284), where Ramsay's captive knows his name is Reek and the reader learns he is Theon (cached chapter synopsis), past the stage (#852), at the Dreadfort visit's pin. Owner check: `epithet` is a field Game of Thrones files here for the first time, for the owner's ruling that a new name is a dated step on the existing record.",
+      "Role step 38 / 292 (#1753): \"Ramsay's envoy to the ironborn at Moat Cailin\". Show: \"The Mountain and the Viper\" (episode 38), Ramsay sends him as Theon Greyjoy to treat with the garrison, and the ironborn surrender (episode synopsis; set up in \"The Laws of Gods and Men\", 36). Books: Reek II of A Dance with Dragons (chapter 20, site 292), he gives the garrison Ramsay's terms and they yield (cached chapter synopsis), past the stage (#852). The step names Ramsay without a surname, since the show legitimises him later in the same episode. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses and character lists, show scenes from the Game of Thrones Wiki.",
+      "Not stepped (#1753): his refusal to leave with Yara in \"The Laws of Gods and Men\" (36) changes no role or status; he stays `captured`."
     ]
   },
   "luwin": {
@@ -5035,7 +5044,11 @@
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/wiki/Mhysa",
       "https://gameofthrones.fandom.com/wiki/Roose_Bolton",
-      "https://gameofthrones.fandom.com/wiki/Theon_Greyjoy"
+      "https://gameofthrones.fandom.com/wiki/Theon_Greyjoy",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
     ],
     "unverified": [
       "Book gate 140 (Theon VI): the Dreadfort leader takes off his helm and tells Theon his name is Ramsay Snow. Owner check: from Bran V (109) he is at Winterfell as the captive Reek, under that name; Bran II (90) and Bran IV (102) name him only in talk of his crimes. Neither the episodes nor the books were viewed; book chapters are from A Wiki of Ice and Fire's chapter summaries and character lists, read through Firecrawl, which do not say whether a name is said in speech or narration.",
@@ -5046,7 +5059,9 @@
       "Death stage (#1473): \"Battle of the Bastards\" (episode 59, Fandom DeathEp); the books leave him alive, so chapter 344 orders it. Episode not viewed.",
       "Show gate 30 (\"Mhysa\", #1641): Roose tells Walder Frey that \"Ramsay delivered the terms. The Ironborn turned on Theon as we knew they would. ... But Ramsay... well, Ramsay has his own way of doing things\", quoted on the Game of Thrones Wiki's Ramsay Bolton page. #1466 had filed 32, the first episode the page cites for his birth name. In episodes 22 to 27 he is unnamed and credited as \"Boy\" (the same page, \"Behind the scenes\"). Episode not viewed.",
       "Drawing comment (#1649): the knife now dates from \"Mhysa\" (episode 30), the record's show gate since #1641; the boy comes at Theon with a knife through season 3 (GOT307). The drawing is unchanged.",
-      "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed."
+      "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed.",
+      "Role step 38 / 216 (#1753): \"Ramsay Bolton, Roose Bolton's legitimised son\". Show: \"The Mountain and the Viper\" (episode 38), Roose hands him a decree under the royal seal that makes him a Bolton (episode synopsis and notes; the spoken line, \"you are Ramsay Bolton, son of Roose Bolton\", rests on a fan transcript of the episode, outside the lawful sources: owner check). Books: Jaime IX (A Storm of Swords 72, site 216), King Tommen signs the papers that legitimise Ramsay Snow before the small council (cached chapter synopsis). The record keeps the id and name it opens with (owner ruling for stage 4). Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses and character lists, show scenes from the Game of Thrones Wiki.",
+      "Not stepped (#1753): the hunt of Tansy (32), Yara's raid (36) and the taking of Moat Cailin (38) change no role, affiliation or status of his; the books' Moat Cailin is Reek II (292), past the stage."
     ]
   },
   "big-walder-frey": {
@@ -6946,7 +6961,8 @@
       "https://gameofthrones.fandom.com/wiki/Mhysa",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Myranda",
       "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
-      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy"
+      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
+      "https://gameofthrones.fandom.com/wiki/Tansy"
     ],
     "unverified": [
       "Show gate 27 (\"The Bear and the Maiden Fair\"): the Myranda page quotes Violet's \"Myranda knows what she's doing. Let her.\" from the episode. Episode not viewed.",
@@ -6956,7 +6972,8 @@
       "Drawing (#1649): the bed in Theon's prison cell, the one object of her season-3 scene (\"The Bear and the Maiden Fair\", episode 27: she and Violet release Theon from the cross and lay him on a bed, Game of Thrones Wiki, Myranda and Violet). The show gives her nothing of her own in season 3. The headboard, frame and thrown-back blanket are drawn by eye; the episode was not viewed. Nothing of what is done to Theon is drawn.",
       "Stages (#1649): her hunting bow with an arrow at 32 / 284 (\"The Lion and the Rose\": she hunts Tansy with Ramsay and shoots her with an arrow, Game of Thrones Wiki, Myranda; Reek I of A Dance with Dragons, where the books' Ramsay hunts a girl with his dogs, orders it, as the episode page lists). The bow fallen and the arrow apart at 50 / 323 (\"Mother's Mercy\", DeathEp; she corners Sansa with a bow and arrow before Theon throws her from the rampart; Theon I of A Dance with Dragons, chapter 51, where Theon escapes Winterfell, orders it). The record gains a show-only `deceased` at 50 / 323. The bow's shape is drawn by eye; episodes not viewed.",
       "Death stage (#1667): the bow now lies at an angle on the ground in 3/4, its string slack, the arrow apart, because the bow laid flat read as a sliver at 56 px. Drawn by eye.",
-      "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The gelding is told at episode 27 on the Myranda and Theon Greyjoy pages (GOT307)."
+      "Chronicles (#1666): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed. The gelding is told at episode 27 on the Myranda and Theon Greyjoy pages (GOT307).",
+      "Role step and affiliation, show only, 32 (#1753): \"Ramsay Snow's lover\" and House Bolton. \"The Lion and the Rose\" (episode 32), she hunts Tansy with Ramsay, jealous of the girl; \"The Laws of Gods and Men\" (36), she shares his bed (Game of Thrones Wiki, Myranda, which files her with House Bolton). Reek I of A Dance with Dragons (chapter 284) only orders both, as it orders her gate. Episodes not viewed."
     ]
   },
   "astapor": {
@@ -7256,6 +7273,54 @@
       "Affiliation House Kettleblack and the role in Petyr's service: A Wiki of Ice and Fire calls him a man-at-arms in Petyr's service, citing A Feast for Crows' appendix; the role keeps to what Sansa VI shows.",
       "Italian: Personaggi delle Cronache del ghiaccio e del fuoco#Oswell Kettleblack.",
       "Drawing: the shared placeholder bust until the stage-4 drawing child (#1757)."
+    ]
+  },
+  "tansy": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Tansy",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/Myranda"
+    ],
+    "unverified": [
+      "Show gate 32 (\"The Lion and the Rose\"): Ramsay and Myranda call her name as they hunt her (\"Tansy! Tansy!\", \"Run, Tansy, run!\"), from a fan transcript of the episode, outside the lawful sources (#725); the Game of Thrones Wiki names her only in narration and calls her \"a peasant girl\" in the synopsis. Owner check: keep the gate at 32 on the transcript, as the owner kept Alton Lannister's (2026-11-22); otherwise the next naming the wiki gives is Myranda's in \"Unbowed, Unbent, Unbroken\" (episode 46, Game of Thrones Wiki, Tansy, GOT506), past the stage.",
+      "Show only: the books' Tansies are an innkeeper at Stoney Sept and an orphan at the crossroads inn, and the Dreadfort girl's part is the books' Kyra (Game of Thrones Wiki, Tansy, \"In the books\"). Reek I of A Dance with Dragons (chapter 12, site 284), which the episode adapts, only orders the record.",
+      "`nameSaidAt` 21: the show's Hoster Tully murmurs the name in his fever, meaning someone else, and Catelyn's and Hoster's relationships and stories repeat it from episode 21.",
+      "Status deceased at her gate: the dogs kill her in the same episode. Italian: kept as \"Tansy\"; Italian Wikipedia has no entry and the dub was not checked.",
+      "Drawing: the shared placeholder bust until the stage-4 drawing child (#1761)."
+    ]
+  },
+  "walda-frey": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Walda_Bolton",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose",
+      "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)",
+      "https://iceandfire.fandom.com/wiki/Walda_Frey_(daughter_of_Merrett)",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_20",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_32",
+      "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Walda_Frey"
+    ],
+    "unverified": [
+      "Show gate 32 (\"The Lion and the Rose\"): Roose introduces her, \"Walda, this is Ramsay Snow, my bastard\", from a fan transcript of the episode, outside the lawful sources (#725); the Game of Thrones Wiki's synopsis and Walda Bolton page name her in narration only. Owner check, as for Tansy.",
+      "Book gate 304 (Reek III, A Dance with Dragons 32): Roose tells Theon, \"Lady Walda is a Frey, and she has a fertile feel to her\" (Ice and Fire Wiki, Walda Frey (daughter of Merrett), quote cited to the chapter), past the stage (#852). Owner checks on lower points: Catelyn VII (A Storm of Swords 51, site 195), where she talks with Ser Wendel at the Red Wedding, names her in narration (\"Lady Walda Bolton told Ser Wendel\"), and her own line names her cousin Fair Walda, not her; Reek II (A Dance with Dragons 20, site 292) lists her as appearing at Moat Cailin, and no line naming her was read; A Clash of Kings' Arya X (site 138) only mentions her letters to Roose. `verify:chapters` keeps 304 above its floor of 113.",
+      "Filed under her birth name, as Roslin Frey is: A Wiki of Ice and Fire and Italian Wikipedia (Walda Frey) name her so; the Game of Thrones Wiki titles her Walda Bolton (`SHOW_TITLES`).",
+      "Log: only what both media tell at her gate, the dowry of her weight in silver (\"The Rains of Castamere\", 29; Catelyn VII, 195) and her road north with Roose, where she meets Ramsay (the Dreadfort in episode 32; Moat Cailin in Reek II, 292). Episode 32 lists Reek III among the chapters it adapts (Game of Thrones Wiki, the episode's \"In the books\"), so the pair is anchored. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses and character lists, show scenes from the Game of Thrones Wiki.",
+      "Drawing: the shared placeholder bust until the stage-4 drawing child (#1761)."
+    ]
+  },
+  "ralf-kenning": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Ralf_Kenning",
+      "https://gameofthrones.fandom.com/wiki/Adrack_Humble",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://iceandfire.fandom.com/wiki/Ralf_Kenning",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_20"
+    ],
+    "unverified": [
+      "Show gate 38 (\"The Mountain and the Viper\"): Ramsay tells Theon to bring him Lord Kenning, and the commander introduces himself, \"I'm Kenning, commander of this garrison\", from a fan transcript of the episode, outside the lawful sources (#725); the Game of Thrones Wiki names him in narration and its quote has no name. Owner checks: the transcript, and that the show says only the surname, never Ralf.",
+      "Book gate 292 (Reek II, A Dance with Dragons 20): Theon is told that Ralf Kenning commands the garrison, though he lies dying (Ice and Fire Wiki, Ralf Kenning; A Wiki of Ice and Fire's cached synopsis), past the stage (#852). Whether the line is quoted speech was not read. A Feast for Crows' The Iron Captain (site 244), where Victarion leaves him in command, is the floor `verify:chapters` reports; no line from it was read (owner check).",
+      "Status deceased at his gate in both media, by different hands: Adrack Humble kills him with an axe in the show; Theon mercy-kills him in the books. The log names neither. Episode 38 lists Reek II among the chapters it adapts, so the pair is anchored. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses and character lists, show scenes from the Game of Thrones Wiki.",
+      "Italian: kept as \"Ralf Kenning\"; Italian Wikipedia has no entry and the Mondadori form was not checked.",
+      "Drawing: the shared placeholder bust until the stage-4 drawing child (#1761)."
     ]
   }
 }

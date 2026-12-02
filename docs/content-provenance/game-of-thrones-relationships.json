@@ -4135,5 +4135,11 @@
     }
   },
   "omitted": {},
-  "pending": { "taena-merryweather": "#1763", "oswell-kettleblack": "#1765" }
+  "pending": {
+    "taena-merryweather": "#1763",
+    "oswell-kettleblack": "#1765",
+    "tansy": "#1769",
+    "walda-frey": "#1769",
+    "ralf-kenning": "#1769"
+  }
 }

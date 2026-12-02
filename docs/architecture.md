@@ -698,15 +698,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 370                                                                                     |
-| Characters             | 263                                                                                     |
+| Records                | 373                                                                                     |
+| Characters             | 266                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 374, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 377, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1306                                                                                    |
-| Affiliation steps      | 310                                                                                     |
-| Status steps           | 480                                                                                     |
+| Dated timelines        | 1315                                                                                    |
+| Affiliation steps      | 314                                                                                     |
+| Status steps           | 483                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->

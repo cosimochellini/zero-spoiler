@@ -110,6 +110,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jaime-lannister',
     'brienne-of-tarth',
     'podrick-payne',
+    // The Dreadfort (#1753).
+    'ramsay-snow',
+    'theon-greyjoy',
   ],
 }
 
