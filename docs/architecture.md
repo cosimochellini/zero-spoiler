@@ -448,6 +448,12 @@ Baelish and Lysa Arryn (wed), and Marillion (accused, in the books); Lysa's
 death was filed with her season-1 record. Lothor Brune waits for stage 5, where
 a quote first names him.
 
+Arya and the Hound (#1750) file no record of their own either: Arya Stark leaves
+the Hound and boards a ship bound for Braavos at episode 40 and site chapter
+218, which ends her captivity. Sandor Clegane's fate at that pair and the deaths
+of Polliver and the Tickler at the inn were filed with their earlier records;
+Rorge and Biter stay the books' alone (#1490).
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -692,9 +698,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 4                                                                                       |
 | Line drawings          | 374, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1304                                                                                    |
+| Dated timelines        | 1305                                                                                    |
 | Affiliation steps      | 310                                                                                     |
-| Status steps           | 477                                                                                     |
+| Status steps           | 478                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->

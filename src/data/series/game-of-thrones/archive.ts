@@ -103,6 +103,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // The Eyrie (#1749).
     'sansa-stark',
     'petyr-baelish',
+    // Arya and the Hound (#1750).
+    'arya-stark',
+    'sandor-clegane',
   ],
 }
 
