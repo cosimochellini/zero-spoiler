@@ -1572,8 +1572,10 @@ export const season3: ThronesSaga = {
     },
     // Books: Tyrion V (site chapter 182), Tyrion rides out to greet the
     // Dornishmen and finds them led by Prince Oberyn, not Prince Doran. The
-    // show meets him in season 4: in "Two Swords" (episode 31) the Dornish
-    // lords tell Tyrion that Oberyn has come in Doran's place.
+    // show meets him in season 4: in "Two Swords" (episode 31) Lord
+    // Blackmont tells Tyrion that Doran's brother, Prince Oberyn, has come in
+    // his place (the synopsis's paraphrase; no quote read has his name,
+    // #1741).
     {
       id: 'oberyn-martell',
       kind: 'character',

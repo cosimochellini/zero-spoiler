@@ -1201,16 +1201,26 @@ export const season1: ThronesSaga = {
       },
       visual: { art: 'willis-wode', tint: 'sand' },
     },
-    // Show: “First of His Name” (episode 35), his first appearance, letting Littlefinger and his companion through the Bloody Gate. Books: Catelyn VI (site chapter 35), he meets Catelyn’s party on the road to the Bloody Gate.
+    // Book only (#1741). Books: Catelyn VI (site chapter 35), he leads the
+    // sortie that saves Catelyn's party and tells her the clans have grown
+    // bolder since Lord Jon died. The show has him at the Bloody Gate in
+    // "First of His Name" (episode 35) and "The Mountain and the Viper"
+    // (episode 38), named in the synopses and the credits alone: his one
+    // quoted line, "Who would pass the Bloody Gate?", says no name (owner
+    // check). Episode 35 orders him. Brynden is the Knight of the Gate in
+    // Catelyn VI; the books first tell Donnel in that post in A Feast for
+    // Crows (Alayne II, chapter 267), past the stage, so his texts say he
+    // serves at the gate.
     {
       id: 'donnel-waynwood',
       kind: 'character',
+      source: 'chapter',
       revealedAtEpisode: 35,
       revealedAtChapter: 35,
       name: { it: 'Donnel Waynwood', en: 'Donnel Waynwood' },
       summary: {
-        it: 'Un cavaliere di Casa Waynwood che custodisce la Porta Insanguinata, l’accesso alla Valle.',
-        en: 'A knight of House Waynwood who keeps the Bloody Gate, the way into the Vale.',
+        it: 'Un cavaliere di Casa Waynwood che presta servizio alla Porta Insanguinata, l’accesso alla Valle.',
+        en: 'A knight of House Waynwood who serves at the Bloody Gate, the way into the Vale.',
       },
       visual: { art: 'donnel-waynwood', tint: 'ocher' },
     },
@@ -1283,6 +1293,7 @@ export const season1: ThronesSaga = {
       visual: { art: 'lyn-corbray', tint: 'violet' },
     },
     // Show: “The Mountain and the Viper” (episode 38), her only appearance, at the inquiry at the Eyrie. Books: Tyrion V (site chapter 39), in the hall with her sons when Tyrion demands a trial.
+    // Naming (#1741): at 38 the synopsis has Sansa say she does not know what “Royce, Corbray, and Waynwood” would want of her; no quote read says “Anya” (owner check). Tyrion V names her in narration (a stage-1 gate; owner check).
     {
       id: 'anya-waynwood',
       kind: 'character',
@@ -1601,7 +1612,9 @@ export const season1: ThronesSaga = {
     },
     // Show: "The Mountain and the Viper" (episode 38), on the Vale lords' tribunal
     // that questions Littlefinger. Books: Sansa II (site chapter 30), Bronze Yohn
-    // at the Hand's tourney.
+    // at the Hand's tourney. Naming (#1741): at 38 the synopsis has Sansa
+    // explain herself to "Lord Royce", who grew up with her father at the
+    // Eyrie; no quote read says "Yohn" (owner check).
     {
       id: 'yohn-royce',
       kind: 'character',
@@ -2475,7 +2488,10 @@ export const season1: ThronesSaga = {
     },
     // Show: "Breaker of Chains" (season 4 episode 3, absolute 33), Sam brings
     // Gilly to the village. Books: Jon IX (site chapter 71), Jon rides south
-    // through it.
+    // through it. Naming (#1741): the show says the name in episode 4 (Sam on
+    // its brothel), so it opens at its first visit; "Two Swords" (episode
+    // 31) lists it as mentioned, with no quote found (unverified), and the
+    // episode 33 synopsis calls it "a vassal town" (owner check).
     {
       id: 'moles-town',
       kind: 'place',
@@ -2489,8 +2505,9 @@ export const season1: ThronesSaga = {
       visual: { art: 'moles-town', tint: 'ice' },
     },
     // Show: "First of His Name" (season 4 episode 5, absolute 35), Littlefinger
-    // and Sansa arrive at the gate. Books: Catelyn VI (site chapter 35),
-    // Catelyn's party reaches the gate.
+    // and Sansa arrive at the gate, and its knight asks, "Who would pass the
+    // Bloody Gate?" (Game of Thrones Wiki, Donnel Waynwood; #1741). Books:
+    // Catelyn VI (site chapter 35), Catelyn's party reaches the gate.
     {
       id: 'bloody-gate',
       kind: 'place',
@@ -2505,7 +2522,10 @@ export const season1: ThronesSaga = {
     },
     // Show: "The Mountain and the Viper" (season 4 episode 8, absolute 38),
     // Ramsay sends Reek to the ironborn garrison. Books: Catelyn VIII (site
-    // chapter 56), Catelyn joins Robb's host at Moat Cailin.
+    // chapter 56), Catelyn joins Robb's host at Moat Cailin. Naming (#1741):
+    // the show says the name in "The Ghost of Harrenhal" (episode 15) and in
+    // "The Lion and the Rose" (episode 32, Roose: "ride for Moat Cailin"), so
+    // it opens at its first visit.
     {
       id: 'moat-cailin',
       kind: 'place',
@@ -5917,18 +5937,19 @@ export const season1: ThronesSaga = {
       relationships: season1Relationships['donnel-waynwood'],
       chronicle: season1Chronicles['donnel-waynwood'],
       role: {
-        it: 'Custode della Porta Insanguinata',
-        en: 'Keeper of the Bloody Gate',
+        it: 'Cavaliere alla Porta Insanguinata',
+        en: 'Knight at the Bloody Gate',
       },
       log: {
-        it: 'Comanda la Porta Insanguinata, dove la strada entra nella Valle. Interroga i viaggiatori prima di lasciarli salire verso il Nido dell’Aquila.',
-        en: 'He commands the Bloody Gate, where the road enters the Vale. He questions travellers before he lets them ride on toward the Eyrie.',
+        it: 'Presta servizio alla Porta Insanguinata, dove la strada entra nella Valle. Lady Lysa ha proibito di mandare uomini contro i clan.',
+        en: 'He serves at the Bloody Gate, where the road enters the Vale. Lady Lysa has forbidden sending men out against the clans.',
       },
-      status: [{ episode: 35, chapter: 35, value: 'alive' }],
+      status: [{ episode: 35, chapter: 35, source: 'chapter', value: 'alive' }],
       affiliation: [
         {
           episode: 35,
           chapter: 35,
+          source: 'chapter',
           value: { it: 'Casa Waynwood', en: 'House Waynwood' },
         },
       ],
@@ -8183,8 +8204,8 @@ export const SEASON_1_PLACES: Record<
       en: 'Two towers bridged across a narrow pass',
     },
     log: {
-      it: 'La strada per la Valle ci passa sotto, in una gola così stretta che pochi uomini bastano a difenderla. Il cavaliere che la custodisce interroga ogni viaggiatore prima di lasciarlo passare.',
-      en: 'The road into the Vale passes beneath it, through a pass so narrow that a few men can hold it. The knight who keeps it questions every traveller before letting them through.',
+      it: 'La strada per la Valle ci passa sotto, in una gola così stretta che pochi uomini bastano a difenderla.',
+      en: 'The road into the Vale passes beneath it, through a pass so narrow that a few men can hold it.',
     },
     filedHere: [],
   },

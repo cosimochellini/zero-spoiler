@@ -1858,13 +1858,14 @@
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Barriera",
       "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_64",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_73"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_73",
+      "https://awoiaf.westeros.org/index.php/Battle_beneath_the_Wall"
     ],
     "unverified": [
       "Show gate: the cold open of episode 1 shows the rangers leaving through the tunnel under the Wall (Fandom: they \"depart from the Wall\"); no transcript checked.",
       "Book gate set at Tyrion III (site 22), the first scene on top of the Wall, the later of 20 and 22 (owner rule: lean later).",
       "commonWord is set for want of a chapter-side nameSaidAt: texts gated before the book gate (Castle Black at site 20) name the Wall, and nameSaidAt is episode-only. It takes \"the Wall\" / \"la Barriera\" out of the name scan for good.",
-      "Stage (#1236): Mag breaks the gate and Jon has the tunnel blocked in Jon VIII of ASOS (site 208); Jon X (217) finds it 'sealed with rubble'. The book's alone; episode 39 orders it. The show's breach at Eastwatch (episode 67) is another stretch of the Wall, Eastwatch's stage."
+      "Stage (#1236, #1741): Mag breaks the gate in Jon VIII of ASOS (site 208), where Jon only proposes blocking the tunnel up to the second gate with rubble and ice; the wildlings still bring a turtle against the gate in Jon IX (213). In Jon X (217) Jon is lowered in the winch cage, the tunnel sealed (A Wiki of Ice and Fire, Battle beneath the Wall, citing chapters 64, 69 and 73). The stage moves from 208 to 217, the first chapter where the tunnel is shut. The book's alone; episode 39 orders it. The show's breach at Eastwatch (episode 67) is another stretch of the Wall, Eastwatch's stage."
     ]
   },
   "winter-town": {
@@ -2083,13 +2084,15 @@
       "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Città_della_Talpa",
       "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords"
     ],
     "unverified": [
       "Show gate: the \"Breaker of Chains\" synopsis calls it \"a vassal town\"; the Fandom place page ties the scene to Mole's Town.",
       "Name first said in episode 4, no nameSaidAt filed (no text needs it): Sam mentions the brothel in \"Cripples, Bastards, and Broken Things\" (Fandom ref GOT104).",
       "Uses the proposed new form \"town\".",
-      "Stage (#1236): sacked by the wildlings in episode 38 (Fandom ref GOT408) and burned in Jon VII of ASOS (site 199, 'the smoke of Mole's Town burning'); one stage for both raids, a cold, emptied town (owner). Episode not viewed."
+      "Stage (#1236): sacked by the wildlings in episode 38 (Fandom ref GOT408) and burned in Jon VII of ASOS (site 199, 'the smoke of Mole's Town burning'); one stage for both raids, a cold, emptied town (owner). Episode not viewed.",
+      "Naming (#1741): the name is said in episode 4, so the place opens at its first visit, episode 33; \"Two Swords\" (episode 31) lists it as mentioned, with no quote found (unverified)."
     ]
   },
   "bloody-gate": {
@@ -2097,11 +2100,13 @@
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_34",
       "https://gameofthrones.fandom.com/wiki/Bloody_Gate",
       "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Nido_dell%27Aquila"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Nido_dell%27Aquila",
+      "https://gameofthrones.fandom.com/wiki/Donnel_Waynwood"
     ],
     "unverified": [
       "Italian: it.wikipedia spells it \"Porta Insaguinata\" (a typo); \"Porta Insanguinata\" assumed. Dub form unconfirmed.",
-      "Season 1 skips the gate: Catelyn's party meets Ser Vardis Egen's patrol instead (Fandom, High Road)."
+      "Season 1 skips the gate: Catelyn's party meets Ser Vardis Egen's patrol instead (Fandom, High Road).",
+      "Naming (#1741): \"Who would pass the Bloody Gate?\", the knight of the gate in \"First of His Name\" (episode 35; Game of Thrones Wiki, Donnel Waynwood)."
     ]
   },
   "moat-cailin": {
@@ -2109,11 +2114,13 @@
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_55",
       "https://gameofthrones.fandom.com/wiki/Moat_Cailin",
       "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Moat_Cailin"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Moat_Cailin",
+      "https://gameofthrones.fandom.com/wiki/The_Lion_and_the_Rose"
     ],
     "unverified": [
       "Season 1 sets the matching scene (ep 8, Catelyn meets Robb's army) \"in the Neck\" without naming Moat Cailin, so the show gate is season 4.",
-      "Name first said in episode 15, no nameSaidAt filed (no text needs it): first named in \"The Ghost of Harrenhal\" (season 2 episode 5, Fandom ref GOT205)."
+      "Name first said in episode 15, no nameSaidAt filed (no text needs it): first named in \"The Ghost of Harrenhal\" (season 2 episode 5, Fandom ref GOT205).",
+      "Naming (#1741): Roose tells Ramsay to \"ride for Moat Cailin\" in \"The Lion and the Rose\" (episode 32, quoted); the name was said earlier, in episode 15, so the place opens at its first visit, episode 38."
     ]
   },
   "bear-island": {
@@ -2802,7 +2809,15 @@
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_38",
       "https://gameofthrones.fandom.com/wiki/Donnel_Waynwood",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
-      "https://gameofthrones.fandom.com/it/wiki/Donnel_Waynwood"
+      "https://gameofthrones.fandom.com/it/wiki/Donnel_Waynwood",
+      "https://awoiaf.westeros.org/index.php/Donnel_Waynwood",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://iceandfire.fandom.com/wiki/Donnel_Waynwood"
+    ],
+    "unverified": [
+      "Books only (#1741): \"First of His Name\" (episode 35) and \"The Mountain and the Viper\" (episode 38) name him in their synopses and the cast list alone; his one quoted line, \"Who would pass the Bloody Gate?\", says no name. Owner check: restore the show gate 35 if either episode says his name on screen. Episodes not viewed.",
+      "Texts (#1741): Brynden is the Knight of the Gate in Catelyn VI (AGOT ch 34, site 35), where Donnel leads the sortie and tells Catelyn the clans have grown bolder and Lysa forbids him to go after them (A Wiki of Ice and Fire, Donnel Waynwood). A Wiki of Ice and Fire places him in that post from the A Clash of Kings appendix and, in a chapter, from A Feast for Crows, Alayne II (ch 41, site 267), past the stage, so no step is filed. Book naming: Catelyn VI names him in narration (a stage-1 gate; owner check)."
     ]
   },
   "nestor-royce": {
@@ -2868,7 +2883,11 @@
       "https://awoiaf.westeros.org/index.php/Anya_Waynwood",
       "https://gameofthrones.fandom.com/wiki/Anya_Waynwood",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
-      "https://gameofthrones.fandom.com/it/wiki/Anya_Waynwood"
+      "https://gameofthrones.fandom.com/it/wiki/Anya_Waynwood",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper"
+    ],
+    "unverified": [
+      "Naming (#1741): at episode 38 the synopsis has Sansa say she does not know what \"Royce, Corbray, and Waynwood\" would want of her; no quote read says \"Anya\". Tyrion V (site 39) names her in narration (stage-1 gate). Owner checks; episodes not viewed."
     ]
   },
   "shagga": {
@@ -3194,7 +3213,11 @@
     "sources": [
       "https://awoiaf.westeros.org/index.php/Yohn_Royce",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_29",
-      "https://gameofthrones.fandom.com/wiki/Yohn_Royce"
+      "https://gameofthrones.fandom.com/wiki/Yohn_Royce",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper"
+    ],
+    "unverified": [
+      "Naming (#1741): at episode 38 the synopsis has Sansa explain herself to \"Lord Royce\", who grew up with her father at the Eyrie; no quote read says \"Yohn\". Owner check; episode not viewed."
     ]
   },
   "jason-mallister": {
@@ -4657,7 +4680,8 @@
     "unverified": [
       "Book gate 139 (Sansa VIII): he is presented to Joffrey with his sons among the heroes of the Blackwater; Catelyn II to IV and the prologue only mention him. Show gate 32 (\"The Lion and the Rose\"), his first appearance, where he toasts Joffrey and his daughter; that his name is said there is not confirmed. Neither the episodes nor the books were viewed; book chapters come from A Wiki of Ice and Fire chapter summaries read through the Firecrawl tool.",
       "Drawing (#1471): the seven-faced golden chalice he gives Joffrey, \"The Lion and the Rose\" (episode 32, Mace page) and A Storm of Swords, Chapter 59 (Sansa IV, site 203; A Wiki of Ice and Fire). Owner check: a book reader sees it from his gate, 139, before the wedding that shows it. Death, show only: \"The Winds of Winter\" (episode 60), filed `deceased` 60 / 344. Not viewed.",
-      "Chronicles (#1660): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read."
+      "Chronicles (#1660): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
+      "Naming (#1741): no quote read on \"The Lion and the Rose\" says his name (owner check)."
     ]
   },
   "cortnay-penrose": {
@@ -5534,7 +5558,8 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_19",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_38",
       "https://it.wikipedia.org/wiki/Casa_Martell",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords"
     ],
     "unverified": [
       "Book gate 182 (Tyrion V): Chapter 38 has Tyrion ride out to greet the Dornishmen and find them led by Prince Oberyn, not Prince Doran; the line that says his name is not quoted. Tyrion III (163) only tells that three hundred Dornishmen ride for the city. Neither the episodes nor the books were viewed.",
@@ -5542,7 +5567,8 @@
       "Italian: Oberyn Martell (Italian Wikipedia, Casa Martell); the dub and Mondadori forms were not checked.",
       "Drawing (#1642): his spear, \"a light spear with a heavy blade\" in the duel of \"The Mountain and the Viper\" (episode 38, Game of Thrones Wiki, Oberyn Martell); A Wiki of Ice and Fire's Chapter 70 (Tyrion X, site 214, shared cache) has him fight with a spear in light armour. The season and the book that bring him to King's Landing. The blade's shape and the grip's wrapping are drawn by eye; neither viewed.",
       "Death stage and status (#1642), 38 / 214: the Mountain kills him in the trial by combat in \"The Mountain and the Viper\" (episode 38) and in Tyrion X (Chapter 70, site 214). The spear lies fallen, nothing of how he dies. Neither viewed.",
-      "Chronicles (#1660): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read."
+      "Chronicles (#1660): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
+      "Naming (#1741): \"Two Swords\" has Lord Blackmont tell Tyrion that Doran's brother, Prince Oberyn, attends in his place, in the synopsis's paraphrase; the episode's quotes have no line with his name (owner check)."
     ]
   },
   "ellaria-sand": {

@@ -315,7 +315,9 @@ export const season2: ThronesSaga = {
     // Books: Sansa VIII (site chapter 139), he is presented to Joffrey with
     // his sons among the heroes of the Blackwater; earlier chapters only
     // mention him. The show first has him in "The Lion and the Rose"
-    // (episode 32), at Joffrey's wedding: that later threshold stands.
+    // (episode 32), at Joffrey's wedding: that later threshold stands. No
+    // quote read there says his name; the synopsis has him give Joffrey a
+    // chalice and toast the couple (owner check, #1741).
     {
       id: 'mace-tyrell',
       kind: 'character',
