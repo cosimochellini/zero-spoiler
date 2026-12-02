@@ -4841,6 +4841,21 @@ export const season1: ThronesSaga = {
             en: 'Knight in Daenerys’s service',
           },
         },
+        // #1754: the books' side. Arstan Whitebeard, a record of his own,
+        // says who he is in Daenerys V (site chapter 201) and swears his
+        // sword to Daenerys, who sends him away; in Daenerys VI (215) she
+        // forgives him and takes his sword (A Wiki of Ice and Fire,
+        // Chapters 57 and 71). "The Mountain and the Viper" (episode 38),
+        // where the show's Daenerys keeps him and banishes Jorah, orders it.
+        {
+          episode: 38,
+          chapter: 215,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere al servizio di Daenerys',
+            en: 'Knight in Daenerys’s service',
+          },
+        },
       ],
       log: {
         it: 'Guida la Guardia Reale, i cavalieri che hanno giurato di proteggere il re. È anziano ma ancora forte, e veste di bianco come tutti i suoi confratelli.',
@@ -4866,6 +4881,16 @@ export const season1: ThronesSaga = {
           episode: 23,
           chapter: 201,
           source: 'episode',
+          value: {
+            it: 'Al servizio di Daenerys Targaryen',
+            en: 'Daenerys Targaryen’s service',
+          },
+        },
+        // #1754: the books' side, as his role step above.
+        {
+          episode: 38,
+          chapter: 215,
+          source: 'chapter',
           value: {
             it: 'Al servizio di Daenerys Targaryen',
             en: 'Daenerys Targaryen’s service',
@@ -5401,6 +5426,21 @@ export const season1: ThronesSaga = {
             en: 'Khaleesi at the head of her khalasar and the Unsullied',
           },
         },
+        // #1754: Meereen taken, she stays to rule it. "First of His Name"
+        // (episode 35): told that Astapor and Yunkai have fallen back into
+        // slavery, she decides to stay in Meereen and rule as its queen
+        // (Game of Thrones Wiki, "First of His Name"). Books: Daenerys VI
+        // (site chapter 215), in the Great Pyramid after the city's fall,
+        // the same news from Astapor and the same choice (A Wiki of Ice and
+        // Fire, Chapter 71).
+        {
+          episode: 35,
+          chapter: 215,
+          value: {
+            it: 'Regina al governo di Meereen',
+            en: 'Queen ruling Meereen',
+          },
+        },
       ],
       log: {
         it: 'Vive a Pentos con il fratello Viserys, ospite del magistro Illyrio. Viserys vuole darla in sposa a khal Drogo per avere l’esercito con cui riprendersi il Trono di Spade. Lei gli dice che vuole tornare a casa, e lui non la ascolta.',
@@ -5489,7 +5529,27 @@ export const season1: ThronesSaga = {
     'jorah-mormont': {
       relationships: season1Relationships['jorah-mormont'],
       chronicle: season1Chronicles['jorah-mormont'],
-      role: { it: 'Cavaliere in esilio', en: 'Exiled knight' },
+      role: [
+        {
+          episode: 1,
+          chapter: 4,
+          value: { it: 'Cavaliere in esilio', en: 'Exiled knight' },
+        },
+        // #1754: Daenerys banishes him from Meereen once she learns he
+        // informed on her, in "The Mountain and the Viper" (episode 38;
+        // Game of Thrones Wiki) and Daenerys VI (site chapter 215; A Wiki of
+        // Ice and Fire, Chapter 71). Daenerys V (201) tells the books' side
+        // of what he did and has her send him away from her, into the
+        // sewers, without banishing him yet.
+        {
+          episode: 38,
+          chapter: 215,
+          value: {
+            it: 'Cavaliere bandito da Daenerys',
+            en: 'Knight banished by Daenerys',
+          },
+        },
+      ],
       log: {
         it: 'Ha lasciato i Sette Regni e vive in esilio a Essos. Conosce i Dothraki e le loro usanze. A Pentos è tra gli ospiti riuniti intorno a khal Drogo e ai Targaryen.',
         en: 'He has left the Seven Kingdoms and lives in exile in Essos. He knows the Dothraki and their customs. In Pentos he is among the guests gathered around Khal Drogo and the Targaryens.',

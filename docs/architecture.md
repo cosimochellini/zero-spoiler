@@ -460,6 +460,13 @@ books' arrest between Jaime VII and IX, start Podrick Payne's road with her,
 which the books tell in Brienne II of _A Feast for Crows_ (site chapter 235,
 #852), and turn Steelshanks Walton's escort back to the Dreadfort.
 
+Essos and Meereen (#1754) add Oznak zo Pahl, the books' alone, with the stage's
+steps of Daenerys Targaryen (ruling Meereen), Jorah Mormont (banished) and Ser
+Barristan Selmy (in Daenerys's service, in the books). Arstan Whitebeard keeps
+his own record, and a books-only role step at site chapter 201 says who he is
+(#1619). Hizdahr zo Loraq, Brown Ben Plumm and Meereen's petitioners wait for an
+explicit naming signal.
+
 The Dreadfort (#1753) files no record of its own: its new names are given by a
 lawful source only past the stage. It legitimises Ramsay Snow as Ramsay Bolton
 at episode 38 and chapter 216, gives Theon Greyjoy the name Reek, Game of
@@ -705,15 +712,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 370                                                                                     |
-| Characters             | 263                                                                                     |
+| Records                | 371                                                                                     |
+| Characters             | 264                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 374, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 375, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1309                                                                                    |
-| Affiliation steps      | 311                                                                                     |
-| Status steps           | 480                                                                                     |
+| Dated timelines        | 1313                                                                                    |
+| Affiliation steps      | 313                                                                                     |
+| Status steps           | 481                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->
