@@ -2863,7 +2863,7 @@ const dorne4 = {
       it: 'Il re alle cui nozze partecipa con Oberyn. Joffrey muore al banchetto.',
     },
   },
-  // After the feast (33): the late king (#1805 review).
+  // Joffrey is dead from 33, so the card is in the past.
   ellJoffreyDead: {
     character: 'joffrey-baratheon',
     type: { en: 'Late king', it: 'Re defunto' },
