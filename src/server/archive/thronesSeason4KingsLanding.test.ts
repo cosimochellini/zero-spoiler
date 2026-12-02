@@ -59,7 +59,7 @@ const STEPS: {
     id: 'tommen-baratheon',
     en: 'King of the Seven Kingdoms',
     episode: 35,
-    chapter: 206,
+    chapter: 216,
   },
   {
     id: 'margaery-tyrell',

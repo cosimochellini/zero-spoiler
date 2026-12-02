@@ -4333,11 +4333,11 @@ export const season1: ThronesSaga = {
       role: [
         { episode: 1, chapter: 6, value: { it: 'Principe', en: 'Prince' } },
         // Stage 4 (#1747): king after his brother. "First of His Name"
-        // (episode 35) crowns him; in Jaime VII (chapter 206) Jaime tells
-        // Cersei that Tommen would lose the Iron Throne if they wed.
+        // (episode 35) crowns him. The books first call him king in Jaime IX
+        // (chapter 216); earlier chapters only make him heir (#1783 review).
         {
           episode: 35,
-          chapter: 206,
+          chapter: 216,
           value: { it: 'Re dei Sette Regni', en: 'King of the Seven Kingdoms' },
         },
       ],

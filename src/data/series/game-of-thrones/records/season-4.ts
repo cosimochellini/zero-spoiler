@@ -40,8 +40,8 @@ export const season4: ThronesSaga = {
         en: 'Wife of Lord Merryweather',
       },
       log: {
-        it: 'Viene da Myr ed è a corte con il marito, arrivato ad Approdo del Re con i Tyrell. Era al banchetto di nozze del re. Al processo di Tyrion Lannister giura di averlo visto versare qualcosa nella coppa del re.',
-        en: 'She comes from Myr and is at court with her husband, who came to King’s Landing with the Tyrells. She was at the king’s wedding feast. At Tyrion Lannister’s trial she swears she saw him drop something into the king’s cup.',
+        it: 'Viene da Myr ed è a corte con il marito, che arriva ad Approdo del Re con i Tyrell. Siede al banchetto di nozze del re. Al processo di Tyrion Lannister giura di averlo visto versare qualcosa nella coppa del re.',
+        en: 'She comes from Myr and is at court with her husband, who comes to King’s Landing with the Tyrells. She sits at the king’s wedding feast. At Tyrion Lannister’s trial she swears she saw him drop something into the king’s cup.',
       },
       status: [
         { episode: 36, chapter: 210, source: 'chapter', value: 'alive' },
