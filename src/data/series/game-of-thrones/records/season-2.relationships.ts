@@ -6039,8 +6039,8 @@ const arya4 = {
     character: 'gregor-clegane',
     type: { en: 'Commander', it: 'Comandante' },
     summary: {
-      en: 'The Mountain, whom he served. He wanted his brother brought back to Harrenhal.',
-      it: 'La Montagna, che serviva. Voleva che il fratello tornasse a Harrenhal.',
+      en: 'The Mountain, whom he served. Gregor wanted Sandor brought back to Harrenhal.',
+      it: 'La Montagna, che serviva. Gregor voleva che Sandor tornasse a Harrenhal.',
     },
   },
 } satisfies Record<string, Relationship>

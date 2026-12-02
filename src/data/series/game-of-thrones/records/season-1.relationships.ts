@@ -22760,7 +22760,7 @@ const arya4 = {
     type: { en: 'Captor', it: 'Rapitore' },
     summary: {
       en: 'The Hound, who means to ransom her to her aunt Lysa in the Vale. At an inn he takes on Polliver and his men, and she joins the fight.',
-      it: 'Il Mastino, che vuole venderla a sua zia Lysa, nella Valle. In una locanda affronta Polliver e i suoi uomini, e lei si unisce alla lotta.',
+      it: 'Il Mastino, che vuole venderla a Lysa, zia di Arya, nella Valle. In una locanda affronta Polliver e i suoi uomini, e lei si unisce alla lotta.',
     },
   },
   aryPolliver31: {
@@ -22781,10 +22781,10 @@ const arya4 = {
   },
   aryJoffrey37: {
     character: 'joffrey-baratheon',
-    type: { en: 'King on her list', it: 'Re nella sua lista' },
+    type: { en: 'Late king', it: 'Re defunto' },
     summary: {
-      en: 'The king whose name is on her list. A man they meet on the road tells her he is dead, and she crosses him off.',
-      it: 'Il re il cui nome è nella sua lista. Un uomo che incontrano lungo la strada le dice che Joffrey è morto, e lei lo toglie dalla lista.',
+      en: 'The king whose name was on her list. A man they meet on the road tells her he is dead, and she crosses him off.',
+      it: 'Il re il cui nome era nella lista di Arya. Un uomo che incontrano lungo la strada le dice che Joffrey è morto, e lei lo toglie dalla lista.',
     },
   },
   arySandor38: {
@@ -22792,7 +22792,7 @@ const arya4 = {
     type: { en: 'Captor', it: 'Rapitore' },
     summary: {
       en: 'The Hound, who meant to ransom her to her aunt. At the Bloody Gate they learn that Lysa has died, and Arya laughs.',
-      it: 'Il Mastino, che voleva venderla a sua zia. Alla Porta Insanguinata scoprono che Lysa è morta, e Arya scoppia a ridere.',
+      it: 'Il Mastino, che voleva venderla a Lysa, zia di Arya. Alla Porta Insanguinata scoprono che Lysa è morta, e Arya scoppia a ridere.',
     },
   },
   aryLysa38: {
@@ -22813,10 +22813,10 @@ const arya4 = {
   },
   aryBrienne40: {
     character: 'brienne-of-tarth',
-    type: { en: 'Her mother’s sworn sword', it: 'Spada giurata di sua madre' },
+    type: { en: 'Her mother’s sworn sword', it: 'Spada giurata della madre' },
     summary: {
       en: 'A woman sworn to her mother, who offers to take her to safety. Arya hides while Brienne fights the Hound, then slips away.',
-      it: 'Una donna che aveva giurato fedeltà a sua madre e si offre di portarla al sicuro. Arya si nasconde mentre Brienne combatte con il Mastino, poi se ne va di nascosto.',
+      it: 'Una donna che aveva giurato fedeltà a Catelyn, la madre di Arya, e si offre di portarla al sicuro. Arya si nasconde mentre Brienne combatte con il Mastino, poi se ne va di nascosto.',
     },
   },
   // Both media: the coin buys her passage, "The Children" (40) and Arya
@@ -22835,7 +22835,7 @@ const arya4 = {
     type: { en: 'Captor', it: 'Rapitore' },
     summary: {
       en: 'The Hound, who means to ransom her to her aunt Lysa at the Eyrie. When they hear that the mountain clans have grown bolder, he turns back for Riverrun, to sell her to her great-uncle.',
-      it: 'Il Mastino, che vuole venderla a sua zia Lysa, al Nido dell’Aquila. Quando sentono che i clan delle montagne sono diventati più audaci, torna indietro verso Delta delle Acque, per venderla al suo prozio.',
+      it: 'Il Mastino, che vuole venderla a Lysa, zia di Arya, al Nido dell’Aquila. Quando sentono che i clan delle montagne sono diventati più audaci, torna indietro verso Delta delle Acque, per venderla al Pesce Nero, prozio di Arya.',
     },
   },
   aryLysa209: {
@@ -22884,7 +22884,7 @@ const arya4 = {
     type: { en: 'Captive', it: 'Prigioniera' },
     summary: {
       en: 'Eddard’s daughter, whom he means to ransom to her aunt Lysa in the Vale. At an inn she joins his fight with Polliver’s men and kills Polliver with Needle.',
-      it: 'La figlia di Eddard, che lui vuole vendere a sua zia Lysa, nella Valle. In una locanda si unisce alla sua lotta con gli uomini di Polliver e uccide Polliver con Ago.',
+      it: 'La figlia di Eddard, che lui vuole vendere a Lysa, zia di Arya, nella Valle. In una locanda si unisce alla sua lotta con gli uomini di Polliver e uccide Polliver con Ago.',
     },
   },
   sanPolliver31: {
@@ -22924,7 +22924,7 @@ const arya4 = {
     type: { en: 'Captive', it: 'Prigioniera' },
     summary: {
       en: 'Eddard’s daughter, whom he meant to ransom to her aunt. At the Bloody Gate they learn that Lysa has died, and Arya laughs.',
-      it: 'La figlia di Eddard, che lui voleva vendere a sua zia. Alla Porta Insanguinata scoprono che Lysa è morta, e Arya scoppia a ridere.',
+      it: 'La figlia di Eddard, che lui voleva vendere a Lysa, zia di Arya. Alla Porta Insanguinata scoprono che Lysa è morta, e Arya scoppia a ridere.',
     },
   },
   sanLysa38: {
@@ -22948,15 +22948,15 @@ const arya4 = {
     type: { en: 'Opponent', it: 'Avversaria' },
     summary: {
       en: 'A woman sworn to Arya’s mother, who wants to take Arya with her. He calls her a Lannister’s creature for her sword, they fight, and she beats him and leaves him fallen below a drop.',
-      it: 'Una donna che aveva giurato fedeltà alla madre di Arya e vuole portare Arya con sé. Lui la accusa di servire i Lannister per via della sua spada, si battono, e lei lo sconfigge e lo lascia caduto ai piedi di un dirupo.',
+      it: 'Una donna che aveva giurato fedeltà alla madre di Arya e vuole portare Arya con sé. Lui la accusa di servire i Lannister per via della spada di Brienne, si battono, e lei lo sconfigge e lo lascia caduto ai piedi di un dirupo.',
     },
   },
   sanPodrick40: {
     character: 'podrick-payne',
     type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
     summary: {
-      en: 'The squire with Brienne, who knows him on sight.',
-      it: 'Lo scudiero che è con Brienne, che lo riconosce subito.',
+      en: 'Brienne’s squire. Podrick knows Sandor on sight.',
+      it: 'Lo scudiero di Brienne. Podrick riconosce subito Sandor.',
     },
   },
   // Sandor Clegane, the books
@@ -22965,7 +22965,7 @@ const arya4 = {
     type: { en: 'Captive', it: 'Prigioniera' },
     summary: {
       en: 'Eddard’s daughter, whom he means to ransom to her aunt Lysa at the Eyrie. When they hear that the mountain clans have grown bolder, he turns back for Riverrun, to sell her to her great-uncle.',
-      it: 'La figlia di Eddard, che lui vuole vendere a sua zia Lysa, al Nido dell’Aquila. Quando sentono che i clan delle montagne sono diventati più audaci, torna indietro verso Delta delle Acque, per venderla al suo prozio.',
+      it: 'La figlia di Eddard, che lui vuole vendere a Lysa, zia di Arya, al Nido dell’Aquila. Quando sentono che i clan delle montagne sono diventati più audaci, torna indietro verso Delta delle Acque, per venderla al Pesce Nero, prozio di Arya.',
     },
   },
   sanLysa209: {
@@ -22980,7 +22980,7 @@ const arya4 = {
     character: 'brynden-tully',
     type: { en: 'Arya’s great-uncle', it: 'Prozio di Arya' },
     summary: {
-      en: 'The Blackfish, at Riverrun, Arya’s great-uncle. He now means to sell her to him.',
+      en: 'The Blackfish, at Riverrun, Arya’s great-uncle. Sandor now means to sell her to the Blackfish.',
       it: 'Il Pesce Nero, a Delta delle Acque, prozio di Arya. Ora Sandor vuole venderla a lui.',
     },
   },
@@ -23004,7 +23004,7 @@ const arya4 = {
     character: 'tickler',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'One of Gregor’s men, at the inn at the crossroads. He tells Sandor that Gregor wants him back at Harrenhal and throws a knife at him when he refuses. Arya stabs him again and again and kills him.',
+      en: 'One of Gregor’s men, at the inn at the crossroads. He tells Sandor that Gregor wants him back at Harrenhal and throws a knife at Sandor when he refuses. Arya stabs the Tickler again and again and kills him.',
       it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Dice a Sandor che Gregor lo rivuole a Harrenhal e gli lancia un coltello quando lui rifiuta. Arya lo uccide a pugnalate.',
     },
   },
