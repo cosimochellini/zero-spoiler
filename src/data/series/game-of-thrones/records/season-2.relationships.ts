@@ -6224,6 +6224,107 @@ const arya4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 4 (#1770), Essos and Meereen: the cards of Arstan Whitebeard, Strong
+ * Belwas and Drogon. The books: Daenerys V (chapter 201), where Belwas kills
+ * Meereen's champion and Arstan names himself Barristan Selmy (#1619), and
+ * Daenerys VI (215), where she takes Barristan back and exiles Jorah. The
+ * show: Drogon, named at "The Children" (episode 40).
+ */
+const essos4 = {
+  // Arstan Whitebeard (books only)
+  arsDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he served as Belwas’s squire. After he strikes Mero down with his staff, he tells her he is Ser Barristan Selmy, asks her pardon and swears her his sword. She sends him from her sight with Jorah.',
+      it: 'La regina che ha servito come scudiero di Belwas. Dopo aver abbattuto Mero con il bastone, le dice di essere ser Barristan Selmy, le chiede perdono e le giura la sua spada. Lei lo allontana insieme a Jorah.',
+    },
+  },
+  arsJorah201: {
+    character: 'jorah-mormont',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Daenerys’s first knight, who knows him at last for Barristan the Bold. Jorah warns her that Barristan served Robert; Barristan tells her Jorah spied on her for Varys.',
+      it: 'Il primo cavaliere di Daenerys, che finalmente riconosce in lui Barristan Selmy. Jorah la avverte che Barristan ha servito Robert; Barristan le rivela che Jorah la spiava per Varys.',
+    },
+  },
+  arsBelwas201: {
+    character: 'strong-belwas',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The eunuch fighter he served as squire under a false name. Outside Meereen Belwas kills the city’s champion for Daenerys.',
+      it: 'Il combattente eunuco di cui è stato scudiero sotto falso nome. Fuori Meereen Belwas uccide per Daenerys il campione della città.',
+    },
+  },
+  arsMero201: {
+    character: 'mero',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The captain of the Second Sons, who attacked Daenerys in the camps outside Meereen. The old squire struck him down with only a staff, and Mero died.',
+      it: 'Il capitano dei Secondi Figli, che ha aggredito Daenerys negli accampamenti fuori Meereen. Il vecchio scudiero lo ha abbattuto con il solo bastone, e Mero è morto.',
+    },
+  },
+  arsDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he came to under a false name. Once Meereen falls she forgives him, and Ser Barristan swears his sword to her, taking it from her own hand.',
+      it: 'La regina da cui è arrivato sotto falso nome. Caduta Meereen, lei lo perdona, e ser Barristan le giura la sua spada, ricevendola dalle mani di lei.',
+    },
+  },
+  arsJorah215: {
+    character: 'jorah-mormont',
+    type: { en: 'Exiled knight', it: 'Cavaliere esiliato' },
+    summary: {
+      en: 'Daenerys’s first knight, who went with him through the sewers into Meereen. Daenerys forgives Barristan; Jorah will not ask her to, and she exiles him.',
+      it: 'Il primo cavaliere di Daenerys, che è entrato con lui a Meereen attraverso le fogne. Daenerys perdona Barristan; Jorah non le chiede perdono, e lei lo esilia.',
+    },
+  },
+  // Strong Belwas (books only)
+  belDaenerys201: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he has followed from Qarth. Outside Meereen she sends him against the city’s champion, and he kills Oznak zo Pahl and cuts off Oznak’s head.',
+      it: 'La regina che ha seguito da Qarth. Fuori Meereen lei lo manda contro il campione della città, e Belwas uccide Oznak zo Pahl e gli taglia la testa.',
+    },
+  },
+  belOznak201: {
+    character: 'oznak-zo-pahl',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Meereen’s champion, who rode out to challenge Daenerys. Belwas let him land one cut, then killed him and cut off his head.',
+      it: 'Il campione di Meereen, uscito a cavallo a sfidare Daenerys. Belwas gli ha lasciato mettere a segno un colpo, poi lo ha ucciso e gli ha tagliato la testa.',
+    },
+  },
+  belBarristan201: {
+    character: 'barristan-selmy',
+    type: { en: 'Former squire', it: 'Ex scudiero' },
+    summary: {
+      en: 'The old man who served him as squire under the name Arstan. In the camps outside Meereen he tells Daenerys he is Ser Barristan Selmy.',
+      it: 'Il vecchio che gli ha fatto da scudiero sotto il nome di Arstan. Negli accampamenti fuori Meereen dice a Daenerys di essere ser Barristan Selmy.',
+    },
+  },
+  belIllyrio201: {
+    character: 'illyrio-mopatis',
+    type: { en: 'Patron', it: 'Mandante' },
+    summary: {
+      en: 'The magister of Pentos who sent him to Qarth to bring Daenerys back. She sailed for Slaver’s Bay instead, and Belwas went with her.',
+      it: 'Il magistro di Pentos che lo ha mandato a Qarth a riportare indietro Daenerys. Lei ha fatto vela invece verso la Baia degli Schiavisti, e Belwas l’ha seguita.',
+    },
+  },
+  // Drogon, the show
+  drgDaenerys40: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. He has grown wild: he burns a goatherd’s small daughter and flies off, and she chains his two brothers in the catacombs under Meereen.',
+      it: 'La madre dei draghi. Drogon è diventato selvaggio: brucia la figlioletta di un pastore di capre e vola via, e lei incatena i suoi due fratelli nelle catacombe sotto Meereen.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 4 (#1768), the Wall and beyond: Gilly, Ygritte, the Lord of Bones,
  * Edd, the Reeds, and Stannis's host on its way to the Wall. The show:
  * "Two Swords" (31) to "The Children" (40). The books: Jon VII (199), Bran
@@ -7482,6 +7583,15 @@ export const season2Relationships = {
         essos.drgViserion,
       ],
     },
+    // Stage 4 (#1770), the show: "The Children" (40) names him, the child
+    // he burns and his flight. Rhaegal and Viserion are named only in
+    // season 5, so the card names neither. Chapter 215 only orders it.
+    {
+      episode: 40,
+      chapter: 215,
+      source: 'episode',
+      value: [essos4.drgDaenerys40],
+    },
   ],
   'rhaegal': [
     {
@@ -7514,6 +7624,19 @@ export const season2Relationships = {
         essos.belArstan,
         essos.belIllyrio,
         essos.belJorah,
+      ],
+    },
+    // Stage 4 (#1770): Daenerys V (201), Meereen's champion and his squire's
+    // true name.
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        essos4.belDaenerys201,
+        essos4.belOznak201,
+        essos4.belBarristan201,
+        essos4.belIllyrio201,
       ],
     },
   ],
@@ -7549,6 +7672,31 @@ export const season2Relationships = {
         essos3.arsDaenerysShadow,
         essos3.arsJorahWary,
         essos3.arsBelwasMaster,
+      ],
+    },
+    // Stage 4 (#1770): Daenerys V (201), where he names himself Barristan
+    // Selmy, and VI (215), where she takes him back. His disguise ends at
+    // 201, so Belwas is no longer the master he serves.
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        essos4.arsDaenerys201,
+        essos4.arsJorah201,
+        essos4.arsMero201,
+        essos4.arsBelwas201,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        essos4.arsDaenerys215,
+        essos4.arsJorah215,
+        essos4.arsMero201,
+        essos4.arsBelwas201,
       ],
     },
   ],

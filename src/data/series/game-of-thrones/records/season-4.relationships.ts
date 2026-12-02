@@ -73,6 +73,32 @@ const eyrie = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Essos and Meereen (#1770): Oznak zo Pahl, the books' alone. Daenerys V
+ * (chapter 201), his gate, has him ride out of Meereen to challenge
+ * Daenerys and die there at Strong Belwas's hands (A Wiki of Ice and Fire,
+ * Chapter 57 and Oznak zo Pahl). He opens dead, so his cards tell it in
+ * the past.
+ */
+const essos = {
+  ozDaenerys: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Besieger', it: 'Assediante' },
+    summary: {
+      en: 'The queen who was besieging Meereen. He rode out to challenge her to send a champion, and insulted her and her army for an hour.',
+      it: 'La regina che assediava Meereen. Lui è uscito a cavallo a sfidarla a mandargli contro un campione, e per un’ora ha insultato lei e il suo esercito.',
+    },
+  },
+  ozBelwas: {
+    character: 'strong-belwas',
+    type: { en: 'Killer', it: 'Uccisore' },
+    summary: {
+      en: 'The eunuch champion Daenerys sent against him. Belwas let him land one cut, then killed him and cut off his head.',
+      it: 'Il campione eunuco che Daenerys gli ha mandato contro. Belwas gli ha lasciato mettere a segno un colpo, poi lo ha ucciso e gli ha tagliato la testa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * The Wall and beyond (#1768). Karl Tanner is the show's alone: he holds
  * Craster's Keep in "Oathkeeper" (34) and dies there in "First of His
  * Name" (35). Coldhands and Cotter Pyke are the books': Bran IV (200) and
@@ -291,6 +317,17 @@ export const season4Relationships = {
       chapter: 212,
       source: 'chapter',
       value: [eyrie.oswPetyr, eyrie.oswSansa, eyrie.oswDontos, eyrie.oswOsmund],
+    },
+  ],
+  // Essos and Meereen (#1770). Books only: Daenerys V (chapter 201), his
+  // gate, where he dies. The show names no champion; episode 33 only
+  // orders the entry.
+  'oznak-zo-pahl': [
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [essos.ozDaenerys, essos.ozBelwas],
     },
   ],
   // The Wall and beyond (#1768). Show only: "Oathkeeper" (34), his gate,
