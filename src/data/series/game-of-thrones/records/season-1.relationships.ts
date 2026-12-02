@@ -24982,6 +24982,95 @@ const wall4 = {
       it: 'Il Primo Costruttore, che Bowen e Alliser spingono a ritirarsi in favore di Janos. Othell si ritira invece in favore di Jon.',
     },
   },
+  // Review round 1 (#1813): the release (217) and the choosing (223)
+  smCotter223: {
+    character: 'cotter-pyke',
+    type: { en: 'Candidate', it: 'Candidato' },
+    summary: {
+      en: 'The commander of Eastwatch, one of the two leading candidates. Sam talked him into backing Jon, who is chosen Lord Commander.',
+      it: 'Il comandante del Forte Orientale, uno dei due candidati più votati. Sam lo ha convinto a sostenere Jon, che viene scelto come Lord Comandante.',
+    },
+  },
+  smAemon223: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester he serves, who hinted that Sam could help end the choosing. It ends with Jon chosen Lord Commander.',
+      it: 'Il maestro che serve, che aveva lasciato intendere che Sam poteva aiutare a chiudere la scelta. La scelta si chiude con Jon scelto come Lord Comandante.',
+    },
+  },
+  aeJon217: {
+    character: 'jon-snow',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The young brother Janos held in an ice cell. Only Aemon keeps Janos from hanging Jon, and Janos sends Jon out to treat with Mance.',
+      it: 'Il giovane confratello che Janos teneva in una cella di ghiaccio. Solo Aemon impedisce a Janos di impiccare Jon, e Janos manda Jon a trattare con Mance.',
+    },
+  },
+  aeJanos217: {
+    character: 'janos-slynt',
+    type: { en: 'Brother of the Watch', it: 'Confratello' },
+    summary: {
+      en: 'The former commander of the City Watch, who would hang Jon but for Aemon, and sends Jon to treat with Mance instead.',
+      it: 'L’ex comandante della Guardia cittadina, che impiccherebbe Jon se non fosse per Aemon, e manda invece Jon a trattare con Mance.',
+    },
+  },
+  aeSam223: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, whom Aemon hinted might help end the choosing. Sam won the two leading candidates over to Jon, and Jon is chosen Lord Commander.',
+      it: 'Il suo attendente, a cui Aemon aveva lasciato intendere di poter aiutare a chiudere la scelta. Sam ha portato i due candidati più votati a sostenere Jon, che viene scelto come Lord Comandante.',
+    },
+  },
+  aeStannis223: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who said he would garrison the abandoned castles on the Wall once the Watch chose its Lord Commander. The Watch has now chosen Jon.',
+      it: 'Il re a Castello Nero, che ha detto che avrebbe presidiato i castelli abbandonati della Barriera una volta scelto il Lord Comandante. Ora i Guardiani della notte hanno scelto Jon.',
+    },
+  },
+  aeJon223: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The young brother chosen Lord Commander of the Night’s Watch.',
+      it: 'Il giovane confratello scelto come Lord Comandante dei Guardiani della notte.',
+    },
+  },
+  alJon217: {
+    character: 'jon-snow',
+    type: { en: 'Accused', it: 'Accusato' },
+    summary: {
+      en: 'The steward Alliser accused of being a turncloak. Janos lets Jon out of the ice cell to treat with Mance.',
+      it: 'L’attendente che Alliser ha accusato di essere un voltagabbana. Janos fa uscire Jon dalla cella di ghiaccio per mandarlo a trattare con Mance.',
+    },
+  },
+  jaAemon217: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester, who speaks for Jon. Only Aemon keeps Janos from hanging Jon.',
+      it: 'Il maestro, che prende le difese di Jon. Solo Aemon impedisce a Janos di impiccare Jon.',
+    },
+  },
+  jaBowen223: {
+    character: 'bowen-marsh',
+    type: { en: 'Supporter', it: 'Sostenitore' },
+    summary: {
+      en: 'A brother who withdrew his own name from the choosing and, with Alliser, backed Janos for Lord Commander. Janos lost to Jon.',
+      it: 'Un confratello che aveva ritirato la propria candidatura e, con Alliser, sostenuto Janos come Lord Comandante. Janos ha perso contro Jon.',
+    },
+  },
+  boJanos223: {
+    character: 'janos-slynt',
+    type: { en: 'Candidate he backed', it: 'Candidato che sosteneva' },
+    summary: {
+      en: 'The candidate Bowen backed for Lord Commander after withdrawing his own name. Janos loses to Jon.',
+      it: 'Il candidato che Bowen aveva sostenuto a Lord Comandante dopo aver ritirato il proprio nome. Janos perde contro Jon.',
+    },
+  },
   // Ghost
   ghJon35: {
     character: 'jon-snow',
@@ -30486,6 +30575,17 @@ export const season1Relationships = {
     },
     {
       episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.aeJon217,
+        wall4.aeJanos217,
+        wall3.aeJeorPast,
+        links.aemSamwell,
+      ],
+    },
+    {
+      episode: 40,
       chapter: 222,
       source: 'chapter',
       value: [
@@ -30493,6 +30593,18 @@ export const season1Relationships = {
         wall4.aeMelisandre222,
         wall4.aeStannis222,
         wall4.aeJon222,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 223,
+      source: 'chapter',
+      value: [
+        wall4.aeSam223,
+        wall4.aeMelisandre222,
+        wall4.aeStannis223,
+        wall4.aeJon223,
         wall3.aeJeorPast,
       ],
     },
@@ -30752,9 +30864,9 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         wall4.smJon223,
-        wall4.smCotter222,
+        wall4.smCotter223,
         wall4.smStannis222,
-        wall4.smAemon222,
+        wall4.smAemon223,
         wall4.smGilly219,
       ],
     },
@@ -30840,6 +30952,17 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         wall4.alJon213,
+        wall4.alJanos213,
+        wall4.alLord213,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.alJon217,
         wall4.alJanos213,
         wall4.alLord213,
         wall3.alJeorPast,
@@ -31260,7 +31383,7 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         wall4.boJon223,
-        wall4.boJanos219,
+        wall4.boJanos223,
         wall4.boOthell223,
         links.bowSamwell,
         wall3.boJeorPast,
@@ -34569,7 +34692,7 @@ export const season1Relationships = {
         wall4.jaJon217,
         wall4.jaAlliser213,
         wall4.jaLord213,
-        wall4.jaAemon213,
+        wall4.jaAemon217,
         wall4.jaTyrionBook,
       ],
     },
@@ -34581,7 +34704,7 @@ export const season1Relationships = {
         wall4.jaJon219,
         wall4.jaBowen219,
         wall4.jaAlliser213,
-        wall4.jaAemon213,
+        wall4.jaAemon217,
         wall4.jaTyrionBook,
       ],
     },
@@ -34605,7 +34728,7 @@ export const season1Relationships = {
         wall4.jaJon223,
         wall4.jaStannis222,
         wall4.jnOthell223,
-        wall4.jaBowen219,
+        wall4.jaBowen223,
         wall4.jaAlliser213,
       ],
     },

@@ -7782,6 +7782,134 @@ describe.each(LOCALES)(
       )
     })
 
+    // Review round 1 (#1813): the contest is open at 222 and told in the
+    // past at Jon XII (223), where Jon is chosen.
+    it.each([
+      {
+        owner: 'cotter-pyke',
+        person: 'janos-slynt',
+        open: { en: 'has been gaining votes', it: 'sta guadagnando voti' },
+        past: {
+          en: 'is chosen over Janos',
+          it: 'viene scelto al posto di Janos',
+        },
+      },
+      {
+        owner: 'cotter-pyke',
+        person: 'stannis-baratheon',
+        open: { en: 'is taking so long', it: 'impiegano tanto' },
+        past: { en: 'has now chosen Jon', it: 'la scelta è caduta su Jon' },
+      },
+      {
+        owner: 'samwell-tarly',
+        person: 'cotter-pyke',
+        open: {
+          en: 'talks him into backing Jon',
+          it: 'lo convince a sostenere',
+        },
+        past: {
+          en: 'who is chosen Lord Commander',
+          it: 'che viene scelto come Lord Comandante',
+        },
+      },
+      {
+        owner: 'samwell-tarly',
+        person: 'aemon',
+        open: {
+          en: 'could help bring the choosing to an end',
+          it: 'potrebbe aiutare a chiudere la scelta',
+        },
+        past: {
+          en: 'It ends with Jon chosen Lord Commander',
+          it: 'La scelta si chiude con Jon scelto',
+        },
+      },
+      {
+        owner: 'aemon',
+        person: 'samwell-tarly',
+        open: {
+          en: 'could help end the choosing',
+          it: 'potrebbe aiutare a chiudere la scelta',
+        },
+        past: {
+          en: 'and Jon is chosen Lord Commander',
+          it: 'che viene scelto come Lord Comandante',
+        },
+      },
+      {
+        owner: 'aemon',
+        person: 'stannis-baratheon',
+        open: {
+          en: 'once the Watch chooses its Lord Commander',
+          it: 'avranno scelto il Lord Comandante',
+        },
+        past: {
+          en: 'The Watch has now chosen Jon',
+          it: 'Ora i Guardiani della notte hanno scelto Jon',
+        },
+      },
+      {
+        owner: 'janos-slynt',
+        person: 'bowen-marsh',
+        open: { en: 'and backs Janos', it: 'e sostiene Janos' },
+        past: { en: 'Janos lost to Jon', it: 'Janos ha perso contro Jon' },
+      },
+      {
+        owner: 'bowen-marsh',
+        person: 'janos-slynt',
+        open: {
+          en: 'The candidate Bowen backs',
+          it: 'Il candidato che Bowen sostiene',
+        },
+        past: { en: 'Janos loses to Jon', it: 'Janos perde contro Jon' },
+      },
+    ] as const)(
+      'tells the choosing in the past on $owner’s card for $person from 223',
+      ({ owner, person, open, past }) => {
+        const before = said(owner, person, ch(222))
+        const after = said(owner, person, ch(223))
+
+        expect(before).toContain(open[locale])
+        expect(before).not.toContain(past[locale])
+        expect(after).toContain(past[locale])
+        expect(after).not.toContain(open[locale])
+        expect(said(owner, person, ch(225))).toBe(after)
+      },
+    )
+
+    it.each([
+      // Jon leaves the ice cell as Janos's envoy in Jon X (217).
+      { owner: 'aemon', person: 'jon-snow' },
+      { owner: 'aemon', person: 'janos-slynt' },
+      { owner: 'alliser-thorne', person: 'jon-snow' },
+      { owner: 'lord-of-bones', person: 'jon-snow' },
+      { owner: 'janos-slynt', person: 'aemon' },
+    ] as const)(
+      'moves Jon out of the cell on $owner’s card for $person at 217',
+      ({ owner, person }) => {
+        const mance =
+          locale === 'en' ?
+            /treat with Mance|from hanging Jon/u
+          : /trattare con Mance|impiccare Jon/u
+
+        expect(said(owner, person, ch(216))).toBeDefined()
+        expect(said(owner, person, ch(216))).not.toMatch(mance)
+        expect(said(owner, person, ch(217))).toMatch(mance)
+      },
+    )
+
+    it('drops Davos’s cell from Stannis’s show card on Shireen at 33', () => {
+      const cell = locale === 'en' ? /dungeon/u : /in cella/u
+
+      expect(said('stannis-baratheon', 'shireen-baratheon', ep(32))).toMatch(
+        cell,
+      )
+      expect(
+        said('stannis-baratheon', 'shireen-baratheon', ep(33)),
+      ).not.toMatch(cell)
+      expect(people('stannis-baratheon', ep(33))).toContain('davos-seaworth')
+    })
+
     it('ends Stannis’s offer to Jon at the choosing, in the books alone', () => {
       const chosen =
         locale === 'en' ?

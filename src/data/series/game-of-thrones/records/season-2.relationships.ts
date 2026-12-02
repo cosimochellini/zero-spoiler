@@ -6660,6 +6660,39 @@ const wall4 = {
       it: 'Sua figlia, che lo accompagna a nord fino a Castello Nero e assiste al rogo dei caduti dei Guardiani della notte.',
     },
   },
+  // Review round 1 (#1813)
+  staDavos33: {
+    character: 'davos-seaworth',
+    type: { en: 'Loyal knight', it: 'Cavaliere fedele' },
+    summary: {
+      en: 'The knight he spared. When Stannis learns that the boy king is dead, Davos thinks of asking the Iron Bank of Braavos for help.',
+      it: 'Il cavaliere che ha risparmiato. Quando Stannis scopre che il re ragazzo è morto, Davos pensa di chiedere aiuto alla Banca di Ferro di Braavos.',
+    },
+  },
+  staShireen33: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who gives Davos reading lessons.',
+      it: 'Sua figlia, che dà lezioni di lettura a Davos.',
+    },
+  },
+  lbJon217: {
+    character: 'jon-snow',
+    type: { en: 'Crow he accused', it: 'Corvo che ha accusato' },
+    summary: {
+      en: 'The crow he took to Mance, and against whom he bore witness at Castle Black. Janos sends Jon out to treat with Mance.',
+      it: 'Il corvo che aveva portato da Mance e contro cui ha testimoniato a Castello Nero. Janos manda Jon a trattare con Mance.',
+    },
+  },
+  lbMance217: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, taken by Stannis’s knights during the parley.',
+      it: 'Il Re oltre la Barriera, catturato dai cavalieri di Stannis durante il colloquio.',
+    },
+  },
   // Stannis Baratheon, the books
   staDavos207: {
     character: 'davos-seaworth',
@@ -8036,6 +8069,18 @@ export const season2Relationships = {
         wall3.lbMance151,
       ],
     },
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'chapter',
+      value: [
+        wall4.lbJon217,
+        wall4.lbJanos213,
+        wall4.lbAlliser213,
+        wall4.lbYgritte199,
+        wall4.lbMance217,
+      ],
+    },
   ],
   'balon-greyjoy': [
     {
@@ -9099,6 +9144,18 @@ export const season2Relationships = {
     // Stage 4 (#1768): his host where it reaches the Wall. The show: "The
     // Children" (40). The books: Davos VI (207), Jon X (217), Jon XI (220),
     // Samwell V (222) and Jon XII (223).
+    {
+      episode: 33,
+      chapter: 207,
+      source: 'episode',
+      value: [
+        wall4.staDavos33,
+        wall4.staShireen33,
+        dragonstone3.staMelisandreNorth30,
+        dragonstone3.staGendryFreed30,
+        dragonstone3.staRobbLeech30,
+      ],
+    },
     {
       episode: 40,
       chapter: 217,

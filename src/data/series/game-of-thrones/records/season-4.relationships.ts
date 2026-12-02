@@ -221,6 +221,22 @@ const wall = {
       it: 'Il giovane confratello che sostiene alla scelta. Jon viene scelto come Lord Comandante.',
     },
   },
+  cpJanos223: {
+    character: 'janos-slynt',
+    type: { en: 'Rival candidate', it: 'Candidato rivale' },
+    summary: {
+      en: 'The rival candidate Cotter agreed would be a bad choice. Jon, whom Cotter backed, is chosen over Janos.',
+      it: 'Il candidato rivale che Cotter giudicava una pessima scelta. Jon, sostenuto da Cotter, viene scelto al posto di Janos.',
+    },
+  },
+  cpStannis223: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who was angry at how long the Watch took to choose. The Watch has now chosen Jon.',
+      it: 'Il re a Castello Nero, irritato per quanto i Guardiani della notte hanno impiegato a scegliere. Ora la scelta è caduta su Jon.',
+    },
+  },
   // The three-eyed crow, the show
   tcBran40: {
     character: 'bran-stark',
@@ -328,7 +344,7 @@ export const season4Relationships = {
       episode: 40,
       chapter: 223,
       source: 'chapter',
-      value: [wall.cpJon223, wall.cpSam222, wall.cpJanos222, wall.cpStannis222],
+      value: [wall.cpJon223, wall.cpSam222, wall.cpJanos223, wall.cpStannis223],
     },
   ],
   // The show: "The Children" (40), his gate. His book gate, Bran III of A
