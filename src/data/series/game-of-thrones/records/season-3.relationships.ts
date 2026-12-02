@@ -2503,6 +2503,94 @@ const brotherhood = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 4's King's Landing cards for the season-3 cast (#1763): season 4
+ * and A Storm of Swords from chapter 53, episodes 31 to 40 and chapters 197
+ * to 225. The new characters' own cards are in `season-4.relationships.ts`.
+ */
+const kingsLanding4 = {
+  // "The Lion and the Rose" (32): the show's meeting was in the gardens, so
+  // the books' supper card stays in the books (#1795 review).
+  oleSansaGoneShow: {
+    character: 'sansa-stark',
+    type: { en: 'Guest', it: 'Ospite' },
+    summary: {
+      en: 'The Stark girl she walked with in the gardens, now Tyrion’s wife. She vanished on the night of the wedding feast.',
+      it: 'La ragazza Stark con cui ha passeggiato nei giardini, ora moglie di Tyrion. È sparita la notte del banchetto di nozze.',
+    },
+  },
+  // "The Children" (40): Cersei refuses Tywin the match, and Tyrion kills
+  // Tywin the same night (#1795 review).
+  oleLorasSpared: {
+    character: 'loras-tyrell',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'Her grandson, whom she agreed to give to Cersei. Cersei refused the match.',
+      it: 'Suo nipote, che aveva accettato di dare in sposo a Cersei. Cersei ha rifiutato le nozze.',
+    },
+  },
+  oleCerseiRefused: {
+    character: 'cersei-lannister',
+    type: { en: 'Refused bride', it: 'Sposa mancata' },
+    summary: {
+      en: 'Tywin’s daughter, whom Loras was to marry. She refused the match.',
+      it: 'La figlia di Tywin, che Loras avrebbe dovuto sposare. Ha rifiutato le nozze.',
+    },
+  },
+  // Olenna, the show
+  oleMargaeryTommen: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, Joffrey’s widow. Before leaving for Highgarden, Olenna urges her to win over the new king, Tommen, before Cersei turns him against her.',
+      it: 'Sua nipote, vedova di Joffrey. Prima di partire per Alto Giardino, Olenna la esorta a conquistare il nuovo re, Tommen, prima che Cersei glielo metta contro.',
+    },
+  },
+  oleTommen: {
+    character: 'tommen-baratheon',
+    type: { en: 'New king', it: 'Nuovo re' },
+    summary: {
+      en: 'Joffrey’s younger brother and heir, the match she now wants for Margaery.',
+      it: 'Il fratello minore ed erede di Joffrey, il partito che ora vuole per Margaery.',
+    },
+  },
+  // Olenna, the books
+  oleMargaeryWidow: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, widowed at her own wedding feast.',
+      it: 'Sua nipote, rimasta vedova al suo stesso banchetto di nozze.',
+    },
+  },
+  oleJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Granddaughter’s husband', it: 'Marito della nipote' },
+    summary: {
+      en: 'The king Margaery married. He choked at the wedding feast, and Olenna called for help as he died.',
+      it: 'Il re che Margaery ha sposato. Ha cominciato a soffocare al banchetto di nozze, e Olenna ha chiamato aiuto mentre moriva.',
+    },
+  },
+
+  // Round 2 (#1795)
+  oleMaceHighgarden: {
+    character: 'mace-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the lord of Highgarden, who wanted his daughter on the throne.',
+      it: 'Suo figlio, il signore di Alto Giardino, che voleva la figlia sul trono.',
+    },
+  },
+  oleSansaGone: {
+    character: 'sansa-stark',
+    type: { en: 'Guest', it: 'Ospite' },
+    summary: {
+      en: 'The Stark girl she had to supper, now Tyrion’s wife. She vanished on the night of the wedding feast.',
+      it: 'La ragazza Stark che ha avuto a cena, ora moglie di Tyrion. È sparita la notte del banchetto di nozze.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Megga's and Alla's snapshots before the wedding, the same in both: Margaery
  * and Sansa from Sansa I (150), and Elinor from Sansa II (160), where the
  * cousins' ranks are told. Books only; the episodes only order them.
@@ -3026,6 +3114,57 @@ export const season3Relationships = {
         kingsLanding.oleMargaeryBooks,
         kingsLanding.oleMace,
         kingsLanding.oleJoffrey,
+        kingsLanding.oleLorasBooks,
+      ],
+    },
+    // "The Lion and the Rose" (32): Sansa vanishes, and the match the
+    // Tyrells wanted with her ends (#1795 review).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'episode',
+      value: [
+        kingsLanding.oleTywin,
+        kingsLanding.oleCerseiBride,
+        kingsLanding.oleLorasBetrothed,
+        kingsLanding.oleTyrion,
+        kingsLanding4.oleSansaGoneShow,
+      ],
+    },
+    // Stage 4 (#1763). The show: "Oathkeeper" (34), the new match. The
+    // books: Tyrion VIII (204), the king's death.
+    {
+      episode: 34,
+      chapter: 206,
+      source: 'episode',
+      value: [
+        kingsLanding4.oleMargaeryTommen,
+        kingsLanding4.oleTommen,
+        kingsLanding.oleCerseiBride,
+        kingsLanding.oleLorasBetrothed,
+      ],
+    },
+    // "The Children" (40): the match with Cersei is off.
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'episode',
+      value: [
+        kingsLanding4.oleMargaeryTommen,
+        kingsLanding4.oleTommen,
+        kingsLanding4.oleCerseiRefused,
+        kingsLanding4.oleLorasSpared,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding4.oleSansaGone,
+        kingsLanding4.oleMargaeryWidow,
+        kingsLanding4.oleMaceHighgarden,
+        kingsLanding4.oleJoffreyDead,
         kingsLanding.oleLorasBooks,
       ],
     },
