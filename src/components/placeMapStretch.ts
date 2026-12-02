@@ -32,7 +32,10 @@ export interface StretchOfOptions {
 
 export interface StretchOfResult {
   crop: Rect
-  /** Where the fog tail starts: the last stop the ship sails to. */
+  /**
+   * Where the fog tail starts: the last stop the ship sails to on a world
+   * with a route; on a world without one, the place itself (no tail).
+   */
   from: Point
   tail: Point[]
 }

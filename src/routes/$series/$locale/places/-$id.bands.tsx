@@ -83,7 +83,8 @@ export interface MapBandProps {
 }
 
 /**
- * Where the place is: its stop number and a line on what the map shows,
+ * Where the place is: its stop number (its place number on a world with no
+ * route) and a line on what the map shows,
  * beside the stretch of the sea chart around it, then the times the story
  * comes back to it. Under fog there is no map, nor the line about it: where
  * a place lies is what the fog is for, so only the number stays. A series
