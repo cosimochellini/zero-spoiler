@@ -52,7 +52,7 @@ to order it.
   floor at 150); if any of them names her in quoted speech, the gate is that
   chapter. Stage 3 omitted her as a background courtier of Sansa I and III. No
   Italian Wikipedia entry; the name stays as it is until the Mondadori form is
-  checked. She shows the placeholder bust until the drawing child (#1744).
+  checked. Drawn by #1755 as the Merryweather sigil, a golden horn of plenty.
   Relationships: `pending` → #1763.
 
 ## Earlier records stepped
@@ -66,10 +66,11 @@ Steps in the module that first filed each, as episode / site chapter.
   death; Tyrion X, where he knows himself condemned as the gold cloaks take him
   to the black cells); role fugitive and status `alive`, 40 / 221 ("The
   Children"; Tyrion XI, Jaime frees him and Varys gets him out of the city).
-- Tommen Baratheon (`season-1.ts`): role King of the Seven Kingdoms, 35 / 206
-  ("First of His Name", his coronation; Jaime VII, where Jaime tells Cersei that
-  Tommen would lose the Iron Throne if they wed). His single role becomes a
-  timeline that opens with Prince at his gate.
+- Tommen Baratheon (`season-1.ts`): role King of the Seven Kingdoms, 35 / 216
+  ("First of His Name", his coronation; Jaime IX, the first synopsis to say
+  "King Tommen"; the #1783 review moved it from Jaime VII, 206, where Jaime
+  tells Cersei only that Tommen would lose the Iron Throne if they wed). His
+  single role becomes a timeline that opens with Prince at his gate.
 - Margaery Tyrell (`season-2.ts`): role widow of King Joffrey, 32 / 204 (the
   wedding and the feast); role betrothed to King Tommen, 35 / 216 ("First of His
   Name", where Cersei and Tywin set the wedding; Jaime IX, where Cersei tells
@@ -101,6 +102,30 @@ Not stepped:
   of role, affiliation or status inside the stage in the pages read. Mace sits
   as a judge in both media without a new title. Qyburn's service to Cersei comes
   with the Mountain, in Dorne's visitors (#1748).
+
+## Drawings (#1755)
+
+- Taena Merryweather: the Merryweather sigil, a golden horn of plenty lying on
+  its side with fruit spilling from its mouth (Ice and Fire Wiki, House
+  Merryweather: "a golden horn full of fruits over a white field"). No page read
+  gives her an object of her own. No stage: nothing changes for her before 225.
+- Tommen Baratheon: the crown set on his applecake at 35 / 216, the pair of his
+  King step (crowns count, #1286). His show-only fall at 60 / 344 now keeps the
+  crown, set down whole on the upturned plate, because he lays it down before he
+  falls (Game of Thrones Wiki, ref GOT610).
+
+Checked, no drawing stage added:
+
+- Joffrey's death (32 / 204), Tywin's and Shae's (40 / 221), Dontos's (33 /
+  205), Oberyn's (38 / 214), Olenna's reveal (34 / 212) and Margaery's show-only
+  crown (32 / 204) already had their stages.
+- Tyrion: accused, held, condemned and fleeing (32 / 204 to 40 / 221). A cell is
+  a state of the body and the rest are roles; none touches his goblet.
+- Margaery: widowed (32 / 204) and betrothed to Tommen (35 / 216) are roles; her
+  crown stage stands.
+- Shae's testimony (36 / 210), Varys's part in the escape (40 / 221), Bronn's
+  betrothal (37 / 210, by medium) and the others under "Not stepped" change no
+  drawn object.
 
 ## Owner check, not filed
 

@@ -814,6 +814,30 @@ const SUN_BANNER: Stroke[] = [
   shadow(40, 156, 18),
 ]
 
+/**
+ * Taena Merryweather: the sigil of House Merryweather, a golden horn of
+ * plenty lying on its side with fruit spilling from its mouth, for the
+ * Myrish lady at court who swears at Tyrion's trial that she saw him drop
+ * something into the king's wine, in Tyrion IX (chapter 210). The books
+ * give her nothing of her own to carry, so her husband's house stands in.
+ * The horn's far side is hatched; the accent is the rim of its mouth.
+ */
+const HORN_OF_PLENTY: Stroke[] = [
+  { d: 'M50 95 Q96 92 116 70 Q130 54 126 38 Q122 30 114 34 Q112 42 118 44' },
+  { d: 'M50 149 Q106 146 128 104 Q140 72 126 38' },
+  { d: ellipse(48, 122, 13, 27), role: 'accent' },
+  { d: 'M80 94 Q90 120 82 147 M104 86 Q114 108 108 136', role: 'soft' },
+  { d: 'M92 140 l5 -4 M108 130 l5 -4 M120 114 l5 -4', role: 'ambient' },
+  { d: 'M37 130 Q40 116 48 122 Q52 110 60 118', role: 'soft' },
+  { d: circle(30, 124, 7) },
+  { d: 'M46 110 Q38 98 44 88 Q54 96 48 110' },
+  { d: circle(24, 141, 9) },
+  { d: circle(8, 148, 4), role: 'soft' },
+  { d: 'M24 132 Q26 126 30 124', role: 'soft' },
+  { d: 'M2 154 H150', role: 'ambient', dashed: true },
+  shadow(80, 160, 58),
+]
+
 /** The first season's King's Landing guard and tourney cast (#1056), keyed by record id. */
 export const COURT_DRAWINGS = {
   'meryn-trant': WHITE_HELM,
@@ -845,6 +869,8 @@ export const COURT_DRAWINGS = {
   'elinor-tyrell': ROSE_ROUNDEL,
   'oberyn-martell': STANDING_SPEAR,
   'ellaria-sand': SUN_BANNER,
+  // #1755: the fourth stage's King's Landing cast.
+  'taena-merryweather': HORN_OF_PLENTY,
 } satisfies Drawings
 
 /** The King's Landing cast drawn again later in the story. */
