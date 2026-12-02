@@ -2234,14 +2234,24 @@
         "iaf-en-Sansa_II_-_A_Game_of_Thrones-24945.json",
         "got-en-Garden_of_Bones_(episode)-729784.json",
         "got-en-A_Man_Without_Honor-740171.json",
-        "got-en-The_Prince_of_Winterfell-740172.json"
+        "got-en-The_Prince_of_Winterfell-740172.json",
+        "got-en-Two_Swords-748948.json",
+        "got-en-Mockingbird-740196.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-The_Children-740200.json",
+        "got-en-Gregor_Clegane-746272.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_19",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_26",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_38"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_38",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77"
         ]
       }
     },
@@ -3863,22 +3873,41 @@
       }
     },
     "oberyn-martell": {
-      "sources": [],
+      "sources": [
+        "got-en-Two_Swords-748948.json",
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-Breaker_of_Chains-749138.json",
+        "got-en-First_of_His_Name-740194.json",
+        "got-en-The_Laws_of_Gods_and_Men-748947.json",
+        "got-en-Mockingbird-740196.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-Oberyn_Martell-736470.json"
+      ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_38",
-          "https://awoiaf.westeros.org/index.php/Ellaria_Sand"
+          "https://awoiaf.westeros.org/index.php/Ellaria_Sand",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70"
         ]
       }
     },
     "ellaria-sand": {
-      "sources": [],
+      "sources": [
+        "got-en-Two_Swords-748948.json",
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-Breaker_of_Chains-749138.json",
+        "got-en-The_Mountain_and_the_Viper-741423.json",
+        "got-en-Ellaria_Sand-742089.json"
+      ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_38",
-          "https://awoiaf.westeros.org/index.php/Ellaria_Sand"
+          "https://awoiaf.westeros.org/index.php/Ellaria_Sand",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70"
         ]
       }
     },
