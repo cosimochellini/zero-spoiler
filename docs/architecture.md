@@ -668,20 +668,20 @@ framed alone.
 **Cost.** Label placement is the map's costliest step. The server places names
 for the orientation it serves only (#781): `namesOf` (`seaChartNames.ts`) reads
 each orientation's scales on demand and keeps a placement by what it reads
-(#779). `scalesOf` (`chartLabels.ts`) tries only the scales inside each
-obstacle's clash interval, and `layoutLabels` (`chartLabelLayout.ts`) files
-obstacles in row bands and skips a blocked row. Both give exactly the output of
-the plain algorithms; `src/test/slowLabelLayout.ts` keeps the old layout as the
-reference its test compares against.
+(#779). `scalesOf` (`chartLabels.ts`) and `layoutLabels` (`chartLabelLayout.ts`)
+are optimised and must give exactly the output of the plain algorithms:
+`src/test/slowLabelLayout.ts` keeps the old layout as the reference their test
+compares against.
 
 **Spoiler contract.** No region, name, point or outline leaves the server before
 the reader reaches a place in it, in their own unit, and a place one medium
 alone has is absent for the other's reader. A covered place sends its handle,
-kind and two thresholds. In `src/server/archive/`, `places.test.ts` and
-`thronesMapPoints.test.ts` pin each region at its first place's gate and one
-bookmark earlier, in both units and locales, and the #993 sweep in
-`payloads.test.ts` holds what the browser draws to what the server sent. Only
-`game-of-thrones/archive.ts` imports the geometry (`map/regions.test.ts`).
+kind and two thresholds. In `src/server/archive/`, `places.test.ts` pins each
+region at its first place's gate and one bookmark earlier, in both units and
+locales; `thronesMapPoints.test.ts` pins the points and the place pages; and the
+#993 sweep in `payloads.test.ts` holds what the browser draws to what the server
+sent. Only `game-of-thrones/archive.ts` imports the geometry
+(`map/regions.test.ts`).
 
 ## Extending the archive boundary
 
