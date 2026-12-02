@@ -2508,6 +2508,16 @@ const brotherhood = {
  * to 225. The new characters' own cards are in `season-4.relationships.ts`.
  */
 const kingsLanding4 = {
+  // "The Children" (40): Cersei refuses Tywin the match, and Tyrion kills
+  // Tywin the same night (#1795 review).
+  oleCerseiRefused: {
+    character: 'cersei-lannister',
+    type: { en: 'Refused bride', it: 'Sposa mancata' },
+    summary: {
+      en: 'Tywin’s daughter, whom Loras was to marry. She refused the match.',
+      it: 'La figlia di Tywin, che Loras avrebbe dovuto sposare. Ha rifiutato le nozze.',
+    },
+  },
   // Olenna, the show
   oleMargaeryTommen: {
     character: 'margaery-tyrell',
@@ -3099,6 +3109,18 @@ export const season3Relationships = {
         kingsLanding4.oleMargaeryTommen,
         kingsLanding4.oleTommen,
         kingsLanding.oleCerseiBride,
+        kingsLanding.oleLorasBetrothed,
+      ],
+    },
+    // "The Children" (40): the match with Cersei is off.
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'episode',
+      value: [
+        kingsLanding4.oleMargaeryTommen,
+        kingsLanding4.oleTommen,
+        kingsLanding4.oleCerseiRefused,
         kingsLanding.oleLorasBetrothed,
       ],
     },

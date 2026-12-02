@@ -5295,6 +5295,22 @@ describe.each(LOCALES)(
       },
     )
 
+    it('closes Olenna’s show card on the match with Cersei at 40', () => {
+      const card = (episode: number): ReturnType<typeof wordsOf> =>
+        wordsOf(['olenna-tyrell', 'cersei-lannister'], ep(episode), locale)
+
+      expect(card(39)?.summary).toBe(
+        locale === 'en' ?
+          'Tywin’s daughter, whom Loras is now to marry. Olenna doubts she can still give the Tyrells heirs.'
+        : 'La figlia di Tywin, che ora Loras dovrà sposare. Olenna dubita che possa ancora dare eredi ai Tyrell.',
+      )
+      expect(card(40)?.summary).toBe(
+        locale === 'en' ?
+          'Tywin’s daughter, whom Loras was to marry. She refused the match.'
+        : 'La figlia di Tywin, che Loras avrebbe dovuto sposare. Ha rifiutato le nozze.',
+      )
+    })
+
     it('opens Cersei’s books 206 card on Jaime with his return, not his capture', () => {
       const card = wordsOf(
         ['cersei-lannister', 'jaime-lannister'],
