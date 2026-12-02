@@ -21998,6 +21998,320 @@ const dorne4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 4 (#1766), Arya and the Hound: their road from the Twins to the
+ * Vale's edge in the show ("Two Swords" 31 to "The Children" 40) and to the
+ * Saltpans in the books (Arya XII, chapter 209, and Arya XIII, 218). The two
+ * media part them differently: Brienne beats the Hound in the show; in the
+ * books he is wounded at the inn at the crossroads and falls in a fever.
+ */
+const arya4 = {
+  // Arya Stark, the show
+  arySandor31: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound, who means to ransom her to her aunt Lysa in the Vale. At an inn he takes on Polliver and his men, and she joins the fight.',
+      it: 'Il Mastino, che vuole venderla a sua zia Lysa, nella Valle. In una locanda affronta Polliver e i suoi uomini, e lei si unisce alla lotta.',
+    },
+  },
+  aryPolliver31: {
+    character: 'polliver',
+    type: { en: 'Man she kills', it: 'Uomo che uccide' },
+    summary: {
+      en: 'The Lannister man who took Needle and killed Lommy with it. At an inn she slashes his leg, takes her sword back and kills him the way he killed Lommy.',
+      it: 'L’uomo dei Lannister che le ha preso Ago e con quella spada ha ucciso Lommy. In una locanda Arya lo ferisce a una gamba, si riprende la spada e lo uccide come lui aveva ucciso Lommy.',
+    },
+  },
+  arySandor37: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound. Bitten on the neck in a fight on the road, he lets her clean and sew the wound, and tells her how his brother Gregor burned his face.',
+      it: 'Il Mastino. Morso al collo in uno scontro lungo la strada, lascia che Arya gli pulisca e gli cucia la ferita, e le racconta come Gregor, suo fratello, gli ha bruciato la faccia.',
+    },
+  },
+  aryJoffrey37: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King on her list', it: 'Re nella sua lista' },
+    summary: {
+      en: 'The king whose name is on her list. A man they meet on the road tells her he is dead, and she crosses him off.',
+      it: 'Il re il cui nome è nella sua lista. Un uomo che incontrano lungo la strada le dice che Joffrey è morto, e lei lo toglie dalla lista.',
+    },
+  },
+  arySandor38: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound, who meant to ransom her to her aunt. At the Bloody Gate they learn that Lysa has died, and Arya laughs.',
+      it: 'Il Mastino, che voleva venderla a sua zia. Alla Porta Insanguinata scoprono che Lysa è morta, e Arya scoppia a ridere.',
+    },
+  },
+  aryLysa38: {
+    character: 'lysa-arryn',
+    type: { en: 'Aunt', it: 'Zia' },
+    summary: {
+      en: 'Her mother’s sister, the lady of the Vale, to whom the Hound meant to sell her. At the Bloody Gate they learn she has died.',
+      it: 'La sorella di sua madre, signora della Valle, a cui il Mastino voleva venderla. Alla Porta Insanguinata scoprono che Lysa è morta.',
+    },
+  },
+  arySandor40: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor she leaves', it: 'Rapitore che abbandona' },
+    summary: {
+      en: 'The Hound. Beaten by Brienne in a fight over her, he lies badly hurt and begs Arya to kill him. She takes his silver and leaves him.',
+      it: 'Il Mastino. Sconfitto da Brienne in uno scontro per lei, giace gravemente ferito e implora Arya di ucciderlo. Lei gli prende l’argento e lo lascia lì.',
+    },
+  },
+  aryBrienne40: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Her mother’s sworn sword', it: 'Spada giurata di sua madre' },
+    summary: {
+      en: 'A woman sworn to her mother, who offers to take her to safety. Arya hides while Brienne fights the Hound, then slips away.',
+      it: 'Una donna che aveva giurato fedeltà a sua madre e si offre di portarla al sicuro. Arya si nasconde mentre Brienne combatte con il Mastino, poi se ne va di nascosto.',
+    },
+  },
+  // Both media: the coin buys her passage, "The Children" (40) and Arya
+  // XIII (218).
+  aryJaqenCoin: {
+    character: 'jaqen-hghar',
+    type: { en: 'Helper', it: 'Alleato' },
+    summary: {
+      en: 'The man who gave her a coin. She shows it to a Braavosi captain and says the words he taught her, and the captain gives her a cabin and passage to Braavos.',
+      it: 'L’uomo che le ha dato una moneta. Arya la mostra a un capitano braavosiano e ripete le parole che Jaqen le ha insegnato, e il capitano le dà una cabina e un passaggio per Braavos.',
+    },
+  },
+  // Arya Stark, the books
+  arySandor209: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'The Hound, who means to ransom her to her aunt Lysa at the Eyrie. When they hear that the mountain clans have grown bolder, he turns back for Riverrun, to sell her to her great-uncle.',
+      it: 'Il Mastino, che vuole venderla a sua zia Lysa, al Nido dell’Aquila. Quando sentono che i clan delle montagne sono diventati più audaci, torna indietro verso Delta delle Acque, per venderla al suo prozio.',
+    },
+  },
+  aryLysa209: {
+    character: 'lysa-arryn',
+    type: { en: 'Aunt', it: 'Zia' },
+    summary: {
+      en: 'Her mother’s sister, the lady of the Eyrie, to whom the Hound meant to sell her until the mountain clans barred the way.',
+      it: 'La sorella di sua madre, signora del Nido dell’Aquila, a cui il Mastino voleva venderla finché i clan delle montagne non hanno sbarrato la strada.',
+    },
+  },
+  aryBrynden209: {
+    character: 'brynden-tully',
+    type: { en: 'Great-uncle', it: 'Prozio' },
+    summary: {
+      en: 'Her mother’s uncle, the Blackfish, at Riverrun. The Hound now means to sell her to him.',
+      it: 'Lo zio di sua madre, il Pesce Nero, a Delta delle Acque. Ora il Mastino vuole venderla a lui.',
+    },
+  },
+  arySandor218: {
+    character: 'sandor-clegane',
+    type: { en: 'Captor she leaves', it: 'Rapitore che abbandona' },
+    summary: {
+      en: 'The Hound. At the inn at the crossroads he fights Polliver and the Tickler and is badly wounded. Feverish, he falls from his horse and asks her to kill him. She leaves him and rides on.',
+      it: 'Il Mastino. Alla locanda all’incrocio combatte con Polliver e Tickler e resta gravemente ferito. Con la febbre, cade da cavallo e le chiede di ucciderlo. Lei lo lascia lì e prosegue a cavallo.',
+    },
+  },
+  aryPolliver218: {
+    character: 'polliver',
+    type: { en: 'Man who took Needle', it: 'Uomo che le ha preso Ago' },
+    summary: {
+      en: 'The man-at-arms who wore Needle on the march. At the inn at the crossroads the Hound kills him, and she takes her sword back.',
+      it: 'L’uomo d’arme che portava Ago durante la marcia. Alla locanda all’incrocio il Mastino lo uccide, e lei si riprende la spada.',
+    },
+  },
+  aryTickler218: {
+    character: 'tickler',
+    type: { en: 'Man she kills', it: 'Uomo che uccide' },
+    summary: {
+      en: 'The Mountain’s questioner from the march. At the inn at the crossroads she kills him, stabbing him again and again and asking him his own questions.',
+      it: 'L’uomo che interrogava i prigionieri per la Montagna durante la marcia. Alla locanda all’incrocio Arya lo uccide, pugnalandolo più e più volte e facendogli le sue stesse domande.',
+    },
+  },
+  // Sandor Clegane, the show
+  sanArya31: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Eddard’s daughter, whom he means to ransom to her aunt Lysa in the Vale. At an inn she joins his fight with Polliver’s men and kills Polliver with Needle.',
+      it: 'La figlia di Eddard, che lui vuole vendere a sua zia Lysa, nella Valle. In una locanda si unisce alla sua lotta con gli uomini di Polliver e uccide Polliver con Ago.',
+    },
+  },
+  sanPolliver31: {
+    character: 'polliver',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'A Lannister man-at-arms at an inn, who asks him to ride with his men. Sandor refuses and they fight. Arya kills Polliver.',
+      it: 'Un uomo d’arme dei Lannister, in una locanda, che gli chiede di unirsi ai suoi uomini. Sandor rifiuta e si battono. Arya uccide Polliver.',
+    },
+  },
+  sanLysa31: {
+    character: 'lysa-arryn',
+    type: { en: 'Arya’s aunt', it: 'Zia di Arya' },
+    summary: {
+      en: 'The lady of the Vale, Arya’s aunt, to whom he means to ransom her.',
+      it: 'La signora della Valle, zia di Arya, a cui lui vuole venderla.',
+    },
+  },
+  sanArya37: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Eddard’s daughter, his captive on the road. When he is bitten on the neck in a fight, she cleans and sews the wound, and he tells her how Gregor burned his face.',
+      it: 'La figlia di Eddard, sua prigioniera lungo la strada. Quando lui viene morso al collo in uno scontro, Arya gli pulisce e gli cuce la ferita, e lui le racconta come Gregor gli ha bruciato la faccia.',
+    },
+  },
+  sanGregor37: {
+    character: 'gregor-clegane',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His older brother, who burned his face in a fire when they were boys. Their father covered it up.',
+      it: 'Suo fratello maggiore, che da ragazzi gli ha bruciato la faccia nel fuoco. Il loro padre ha nascosto la verità.',
+    },
+  },
+  sanArya38: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Eddard’s daughter, whom he meant to ransom to her aunt. At the Bloody Gate they learn that Lysa has died, and Arya laughs.',
+      it: 'La figlia di Eddard, che lui voleva vendere a sua zia. Alla Porta Insanguinata scoprono che Lysa è morta, e Arya scoppia a ridere.',
+    },
+  },
+  sanLysa38: {
+    character: 'lysa-arryn',
+    type: { en: 'Arya’s aunt', it: 'Zia di Arya' },
+    summary: {
+      en: 'The lady of the Vale, Arya’s aunt, to whom he meant to ransom her. At the Bloody Gate he learns she has died.',
+      it: 'La signora della Valle, zia di Arya, a cui lui voleva venderla. Alla Porta Insanguinata lui scopre che Lysa è morta.',
+    },
+  },
+  sanArya40: {
+    character: 'arya-stark',
+    type: { en: 'Girl who leaves him', it: 'Ragazza che lo abbandona' },
+    summary: {
+      en: 'Eddard’s daughter, his captive. Badly hurt after the fight with Brienne, he begs her to kill him. She takes his silver and leaves him.',
+      it: 'La figlia di Eddard, sua prigioniera. Gravemente ferito dopo lo scontro con Brienne, lui la implora di ucciderlo. Lei gli prende l’argento e lo lascia lì.',
+    },
+  },
+  sanBrienne40: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Opponent', it: 'Avversaria' },
+    summary: {
+      en: 'A woman sworn to Arya’s mother, who wants to take Arya with her. He calls her a Lannister’s creature for her sword, they fight, and she beats him and leaves him fallen below a drop.',
+      it: 'Una donna che aveva giurato fedeltà alla madre di Arya e vuole portare Arya con sé. Lui la accusa di servire i Lannister per via della sua spada, si battono, e lei lo sconfigge e lo lascia caduto ai piedi di un dirupo.',
+    },
+  },
+  sanPodrick40: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
+    summary: {
+      en: 'The squire with Brienne, who knows him on sight.',
+      it: 'Lo scudiero che è con Brienne, che lo riconosce subito.',
+    },
+  },
+  // Sandor Clegane, the books
+  sanArya209: {
+    character: 'arya-stark',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Eddard’s daughter, whom he means to ransom to her aunt Lysa at the Eyrie. When they hear that the mountain clans have grown bolder, he turns back for Riverrun, to sell her to her great-uncle.',
+      it: 'La figlia di Eddard, che lui vuole vendere a sua zia Lysa, al Nido dell’Aquila. Quando sentono che i clan delle montagne sono diventati più audaci, torna indietro verso Delta delle Acque, per venderla al suo prozio.',
+    },
+  },
+  sanLysa209: {
+    character: 'lysa-arryn',
+    type: { en: 'Arya’s aunt', it: 'Zia di Arya' },
+    summary: {
+      en: 'The lady of the Eyrie, Arya’s aunt, to whom he meant to ransom her until the mountain clans barred the way.',
+      it: 'La signora del Nido dell’Aquila, zia di Arya, a cui lui voleva venderla finché i clan delle montagne non hanno sbarrato la strada.',
+    },
+  },
+  sanBrynden209: {
+    character: 'brynden-tully',
+    type: { en: 'Arya’s great-uncle', it: 'Prozio di Arya' },
+    summary: {
+      en: 'The Blackfish, at Riverrun, Arya’s great-uncle. He now means to sell her to him.',
+      it: 'Il Pesce Nero, a Delta delle Acque, prozio di Arya. Ora Sandor vuole venderla a lui.',
+    },
+  },
+  sanArya218: {
+    character: 'arya-stark',
+    type: { en: 'Girl who leaves him', it: 'Ragazza che lo abbandona' },
+    summary: {
+      en: 'Eddard’s daughter, his captive. She fights beside him at the inn at the crossroads. Wounded and feverish, he falls from his horse and asks her to kill him. She leaves him and rides on.',
+      it: 'La figlia di Eddard, sua prigioniera. Combatte al suo fianco alla locanda all’incrocio. Ferito e con la febbre, lui cade da cavallo e le chiede di ucciderlo. Lei lo lascia lì e prosegue a cavallo.',
+    },
+  },
+  sanPolliver218: {
+    character: 'polliver',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'One of Gregor’s men, at the inn at the crossroads. He and the Tickler fight Sandor, and Sandor kills him.',
+      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Lui e Tickler si battono con Sandor, e Sandor lo uccide.',
+    },
+  },
+  sanTickler218: {
+    character: 'tickler',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'One of Gregor’s men, at the inn at the crossroads. He tells Sandor that Gregor wants him back at Harrenhal and throws a knife at him when he refuses. Arya stabs him again and again and kills him.',
+      it: 'Uno degli uomini di Gregor, alla locanda all’incrocio. Dice a Sandor che Gregor lo rivuole a Harrenhal e gli lancia un coltello quando lui rifiuta. Arya lo uccide a pugnalate.',
+    },
+  },
+  sanGregor218: {
+    character: 'gregor-clegane',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who has taken Harrenhal and wants him back there. Sandor will not go.',
+      it: 'Suo fratello, che ha preso Harrenhal e lo rivuole lì. Sandor non ci va.',
+    },
+  },
+  // Rorge, the books: Jaime VII (206), the Brave Companions routed
+  rorVargo206: {
+    character: 'vargo-hoat',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'The leader of the Brave Companions, the company he rode with. The Mountain routs the company at Harrenhal and keeps Hoat alive for sport.',
+      it: 'Il capo dei Bravi Camerati, la compagnia con cui cavalcava. La Montagna sbaraglia la compagnia a Harrenhal e tiene in vita Hoat per divertimento.',
+    },
+  },
+  // Lommy, the show: named at episode 31, dead since episode 13
+  lomAryaShow: {
+    character: 'arya-stark',
+    type: { en: 'Companion', it: 'Compagna' },
+    summary: {
+      en: 'The girl going north with Yoren’s recruits as the boy Arry. When he is killed, she tells the Lannisters his body is Gendry’s. At an inn, later, she kills the man who killed him, the same way.',
+      it: 'La ragazza che va a nord con le reclute di Yoren come il ragazzo Arry. Quando lui viene ucciso, dice ai Lannister che il suo corpo è quello di Gendry. Più tardi, in una locanda, uccide nello stesso modo l’uomo che lo ha ucciso.',
+    },
+  },
+  lomPolliverShow: {
+    character: 'polliver',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'The Lannister man-at-arms who took Arya’s sword. When a crossbow bolt leaves Lommy unable to walk, Polliver pulls him onto Needle. Later, at an inn, Arya kills Polliver the same way.',
+      it: 'L’uomo d’arme dei Lannister che ha preso la spada di Arya. Quando un dardo di balestra lascia Lommy incapace di camminare, Polliver lo tira verso di sé e lo infilza con Ago. Più tardi, in una locanda, Arya uccide Polliver nello stesso modo.',
+    },
+  },
+  lomGendryShow: {
+    character: 'gendry',
+    type: { en: 'Fellow recruit', it: 'Recluta come lui' },
+    summary: {
+      en: 'The armorer’s apprentice the gold cloaks are hunting. Lommy dies wearing Gendry’s bull’s head helm, and Arya passes his body off as Gendry’s.',
+      it: 'L’apprendista armaiolo a cui danno la caccia le cappe dorate. Lommy muore con addosso l’elmo a testa di toro di Gendry, e Arya fa passare il suo corpo per quello di Gendry.',
+    },
+  },
+  lomHotPieShow: {
+    character: 'hot-pie',
+    type: { en: 'Fellow recruit', it: 'Recluta come lui' },
+    summary: {
+      en: 'Another of Yoren’s recruits. Together they bully the new boy, Arry.',
+      it: 'Un’altra delle reclute di Yoren. Insieme tormentano il ragazzo nuovo, Arry.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -24684,6 +24998,85 @@ export const season1Relationships = {
       value: [
         brotherhood3.arySandor196,
         brotherhood3.aryRobb196,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
+    // Stage 4 (#1766). The show: "Two Swords" (31), Polliver at the inn;
+    // "Mockingbird" (37), Biter's bite and the news of the king; "The
+    // Mountain and the Viper" (38), Lysa dead at the Bloody Gate; "The
+    // Children" (40), Brienne, and the ship to Braavos. Joffrey is not on
+    // her page before 37, and Lysa only once she knows of the death.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'episode',
+      value: [
+        arya4.arySandor31,
+        arya4.aryPolliver31,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+        brotherhood3.aryJaqen30,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 208,
+      source: 'episode',
+      value: [
+        arya4.arySandor37,
+        arya4.aryJoffrey37,
+        arya4.aryPolliver31,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 214,
+      source: 'episode',
+      value: [
+        arya4.arySandor38,
+        arya4.aryLysa38,
+        arya4.aryJoffrey37,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 218,
+      source: 'episode',
+      value: [
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        arya4.aryJaqenCoin,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    // The books: Arya XII (209), the Eyrie given up for Riverrun; Arya XIII
+    // (218), the inn at the crossroads and the ship to Braavos.
+    {
+      episode: 34,
+      chapter: 209,
+      source: 'chapter',
+      value: [
+        arya4.arySandor209,
+        arya4.aryLysa209,
+        arya4.aryBrynden209,
+        brotherhood3.aryRobb196,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 218,
+      source: 'chapter',
+      value: [
+        arya4.arySandor218,
+        arya4.aryPolliver218,
+        arya4.aryTickler218,
+        arya4.aryJaqenCoin,
         brotherhood3.aryCatelyn196,
       ],
     },
@@ -30204,6 +30597,85 @@ export const season1Relationships = {
         brotherhood3.sanSansa191,
       ],
     },
+    // Stage 4 (#1766). The show: "Two Swords" (31), Polliver at the inn;
+    // "Mockingbird" (37), the bite and the story of his face, where Lysa,
+    // dead that episode, leaves the selection; "The Mountain and the Viper"
+    // (38), the Bloody Gate; "The Children" (40), Brienne. His page holds
+    // there, where his status turns to presumed dead.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'episode',
+      value: [
+        arya4.sanArya31,
+        arya4.sanPolliver31,
+        arya4.sanLysa31,
+        brotherhood3.sanSansa30,
+        brotherhood3.sanBeric25,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 208,
+      source: 'episode',
+      value: [
+        arya4.sanArya37,
+        arya4.sanGregor37,
+        brotherhood3.sanSansa30,
+        brotherhood3.sanBeric25,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 214,
+      source: 'episode',
+      value: [
+        arya4.sanArya38,
+        arya4.sanLysa38,
+        arya4.sanGregor37,
+        brotherhood3.sanSansa30,
+        brotherhood3.sanBeric25,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 218,
+      source: 'episode',
+      value: [
+        arya4.sanArya40,
+        arya4.sanBrienne40,
+        arya4.sanPodrick40,
+        arya4.sanLysa38,
+        arya4.sanGregor37,
+      ],
+    },
+    // The books: Arya XII (209), the Eyrie given up for Riverrun; Arya XIII
+    // (218), the inn at the crossroads. Lysa, who dies at 224, is off the
+    // 218 selection, which his page holds from his presumed death on.
+    {
+      episode: 34,
+      chapter: 209,
+      source: 'chapter',
+      value: [
+        arya4.sanArya209,
+        arya4.sanLysa209,
+        arya4.sanBrynden209,
+        brotherhood3.sanGregor191,
+        brotherhood3.sanSansa191,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 218,
+      source: 'chapter',
+      value: [
+        arya4.sanArya218,
+        arya4.sanPolliver218,
+        arya4.sanTickler218,
+        arya4.sanGregor218,
+        brotherhood3.sanSansa191,
+      ],
+    },
   ],
   'janos-slynt': [
     { episode: 4, chapter: 28, value: [crown.janNed] },
@@ -31928,6 +32400,18 @@ export const season1Relationships = {
         harrenhal3.rorBrienne165,
       ],
     },
+    // Stage 4 (#1766). Books only: Jaime VII (206), where the Mountain
+    // routs the Brave Companions at Harrenhal. Episode 34 only orders it.
+    {
+      episode: 34,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        harrenhal3.rorJaime165,
+        arya4.rorVargo206,
+        harrenhal3.rorBrienne165,
+      ],
+    },
   ],
   // Books only (#1457).
   'biter': [
@@ -31976,6 +32460,19 @@ export const season1Relationships = {
         riverlands2.lomHotPie93,
         riverlands2.lomGendry93,
         riverlands2.lomGregor,
+      ],
+    },
+    // Stage 4 (#1766). The show names him in "Two Swords" (31), where Arya
+    // kills Polliver; his show side tells season 2 and that night.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'episode',
+      value: [
+        arya4.lomAryaShow,
+        arya4.lomPolliverShow,
+        arya4.lomGendryShow,
+        arya4.lomHotPieShow,
       ],
     },
   ],

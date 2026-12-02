@@ -553,7 +553,18 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     owners: ['oberyn-martell', 'ellaria-sand', 'gregor-clegane'],
   },
   { group: 'The Eyrie', issue: '#1765', owners: [] },
-  { group: 'Arya and the Hound', issue: '#1766', owners: [] },
+  {
+    group: 'Arya and the Hound',
+    issue: '#1766',
+    owners: [
+      'arya-stark',
+      'sandor-clegane',
+      'polliver',
+      'tickler',
+      'rorge',
+      'lommy',
+    ],
+  },
   { group: 'Brienne, Pod and Jaime’s road', issue: '#1767', owners: [] },
   { group: 'The Wall and beyond', issue: '#1768', owners: [] },
   { group: 'The Dreadfort', issue: '#1769', owners: [] },
@@ -1531,10 +1542,10 @@ describe.each(LOCALES)(
       expect(projected('hot-pie', ep(9), locale)).toStrictEqual([])
       expect(projected('hot-pie', ep(10), locale)).not.toStrictEqual([])
       expect(projected('hot-pie', ch(73), locale)).toStrictEqual([])
-      // Lommy's show record opens at episode 31, past stage 2 (#1457).
-      expect(
-        projected('lommy', ep(archive.series.episodeCeiling), locale),
-      ).toStrictEqual([])
+      // Lommy's show record opens at episode 31, past stage 2 (#1457), with
+      // his show cards (#1766).
+      expect(projected('lommy', ep(30), locale)).toStrictEqual([])
+      expect(projected('lommy', ep(31), locale)).not.toStrictEqual([])
     })
 
     it('keeps the riverlands and Vale books-only roster out of show pages', () => {
@@ -6119,6 +6130,323 @@ describe.each(LOCALES)(
         at: 221,
         person: 'tywin-lannister',
       },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const mark = unit === 'episode' ? ep : ch
+
+        expect(said(owner, person, mark(at - 1))).toBeDefined()
+        expect(said(owner, person, mark(at))).toBeDefined()
+        expect(said(owner, person, mark(at))).not.toBe(
+          said(owner, person, mark(at - 1)),
+        )
+      },
+    )
+  },
+)
+
+// Arya and the Hound (#1766): their road through season 4 and chapters
+// 197–225. Polliver dies at the inn in both media (31 / 218), the Tickler
+// in the books (218), Lysa at 37 / 224. The media part the pair
+// differently: Brienne in the show (40), the inn and the fever in the books
+// (218).
+describe.each(LOCALES)(
+  'Game of Thrones stage-4 Arya and the Hound revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const deathWords = {
+      en: /\b(?:died|dies|dead|killed|kills|kill)\b/u,
+      it: /\b(?:mort[ao]|muore|uccis[ao]|uccide)/u,
+    }
+
+    // Every card on the group's pages for someone dead by then tells the
+    // death, up to the stage's last episode and chapter.
+    it.each([
+      { owner: 'arya-stark', unit: 'episode', at: 31, person: 'polliver' },
+      { owner: 'arya-stark', unit: 'episode', at: 37, person: 'polliver' },
+      { owner: 'arya-stark', unit: 'chapter', at: 218, person: 'polliver' },
+      { owner: 'arya-stark', unit: 'chapter', at: 225, person: 'polliver' },
+      { owner: 'arya-stark', unit: 'chapter', at: 218, person: 'tickler' },
+      { owner: 'arya-stark', unit: 'chapter', at: 225, person: 'tickler' },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 37,
+        person: 'joffrey-baratheon',
+      },
+      { owner: 'arya-stark', unit: 'episode', at: 38, person: 'lysa-arryn' },
+      { owner: 'sandor-clegane', unit: 'episode', at: 31, person: 'polliver' },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 38,
+        person: 'lysa-arryn',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 40,
+        person: 'lysa-arryn',
+      },
+      { owner: 'sandor-clegane', unit: 'chapter', at: 218, person: 'polliver' },
+      { owner: 'sandor-clegane', unit: 'chapter', at: 225, person: 'tickler' },
+      { owner: 'polliver', unit: 'chapter', at: 218, person: 'tickler' },
+      { owner: 'tickler', unit: 'chapter', at: 225, person: 'polliver' },
+      { owner: 'lommy', unit: 'episode', at: 31, person: 'polliver' },
+      { owner: 'lommy', unit: 'episode', at: 40, person: 'polliver' },
+    ] as const)(
+      'tells $person’s death on $owner’s $unit $at card',
+      ({ owner, unit, at, person }) => {
+        const bookmark = unit === 'episode' ? ep(at) : ch(at)
+
+        expect(said(owner, person, bookmark)).toMatch(deathWords[locale])
+      },
+    )
+
+    it('ends the Hound’s ransom plan for Lysa where each medium ends it', () => {
+      // The show: the plan holds until Lysa dies in "Mockingbird" (37); her
+      // card comes back at the Bloody Gate (38), with her death.
+      expect(people('sandor-clegane', ep(36))).toContain('lysa-arryn')
+      expect(people('sandor-clegane', ep(37))).not.toContain('lysa-arryn')
+      expect(people('arya-stark', ep(37))).not.toContain('lysa-arryn')
+
+      for (const [owner, person] of [
+        ['arya-stark', 'sandor-clegane'],
+        ['sandor-clegane', 'arya-stark'],
+      ] as const) {
+        expect(said(owner, person, ep(36)), owner).toMatch(/Lysa/u)
+        expect(said(owner, person, ep(37)), owner).not.toMatch(/Lysa/u)
+      }
+
+      // The books: the Eyrie gives way to Riverrun at 209, and both are off
+      // the pages at the inn (218), before Lysa dies at 224.
+      for (const owner of ['arya-stark', 'sandor-clegane']) {
+        expect(people(owner, ch(217)), owner).toContain('brynden-tully')
+
+        for (const chapter of [218, 224, 225]) {
+          expect(people(owner, ch(chapter)), owner).not.toContain(
+            'brynden-tully',
+          )
+          expect(people(owner, ch(chapter)), owner).not.toContain('lysa-arryn')
+        }
+      }
+    })
+
+    it('parts the pair with Brienne in the show and at the inn in the books', () => {
+      const brienne = /Brienne/u
+      const inn = locale === 'en' ? /crossroads/u : /incrocio/u
+
+      for (const [owner, person] of [
+        ['arya-stark', 'sandor-clegane'],
+        ['sandor-clegane', 'arya-stark'],
+      ] as const) {
+        expect(said(owner, person, ep(39)), owner).not.toMatch(brienne)
+        expect(said(owner, person, ep(40)), owner).toMatch(brienne)
+        expect(said(owner, person, ep(40)), owner).not.toMatch(inn)
+        expect(said(owner, person, ch(217)), owner).not.toMatch(inn)
+        expect(said(owner, person, ch(218)), owner).toMatch(inn)
+        expect(said(owner, person, ch(225)), owner).not.toMatch(brienne)
+      }
+
+      expect(people('arya-stark', ch(225))).not.toContain('brienne-of-tarth')
+      expect(people('sandor-clegane', ch(225))).not.toContain(
+        'brienne-of-tarth',
+      )
+      expect(people('arya-stark', ep(40))).not.toContain('tickler')
+      expect(people('sandor-clegane', ep(40))).not.toContain('tickler')
+    })
+
+    it('tells the coin and the ship to Braavos in one card at 40 and 218', () => {
+      const card = said('arya-stark', 'jaqen-hghar', ep(40))
+
+      expect(card).toMatch(/Braavos/u)
+      expect(said('arya-stark', 'jaqen-hghar', ch(218))).toBe(card)
+      expect(said('arya-stark', 'jaqen-hghar', ep(39))).not.toBe(card)
+      expect(said('arya-stark', 'jaqen-hghar', ch(217))).not.toBe(card)
+    })
+
+    it('keeps the books’ Tickler and the show’s Lommy cards in their medium', () => {
+      expect(said('tickler', 'sandor-clegane', ep(40))).toBeUndefined()
+      expect(said('lommy', 'polliver', ch(225))).toBeUndefined()
+      expect(said('polliver', 'lommy', ch(225))).toBeUndefined()
+      expect(said('polliver', 'sandor-clegane', ep(30))).toBeUndefined()
+    })
+
+    it('drops Chiswyck, dead at Arya VII (104), from Polliver’s and the Tickler’s book pages', () => {
+      for (const owner of ['polliver', 'tickler']) {
+        expect(people(owner, ch(103)), owner).toContain('chiswyck')
+        expect(people(owner, ch(104)), owner).not.toContain('chiswyck')
+        expect(people(owner, ch(225)), owner).not.toContain('chiswyck')
+      }
+    })
+
+    it.each([
+      // owner, the medium and number of a one-medium snapshot, a person on it
+      { owner: 'arya-stark', unit: 'episode', at: 31, person: 'polliver' },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 37,
+        person: 'joffrey-baratheon',
+      },
+      { owner: 'arya-stark', unit: 'episode', at: 38, person: 'lysa-arryn' },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 40,
+        person: 'brienne-of-tarth',
+      },
+      { owner: 'arya-stark', unit: 'chapter', at: 209, person: 'lysa-arryn' },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 209,
+        person: 'brynden-tully',
+      },
+      { owner: 'arya-stark', unit: 'chapter', at: 218, person: 'tickler' },
+      { owner: 'arya-stark', unit: 'chapter', at: 218, person: 'polliver' },
+      { owner: 'sandor-clegane', unit: 'episode', at: 31, person: 'polliver' },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 37,
+        person: 'gregor-clegane',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 38,
+        person: 'lysa-arryn',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 40,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 40,
+        person: 'podrick-payne',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 209,
+        person: 'brynden-tully',
+      },
+      { owner: 'sandor-clegane', unit: 'chapter', at: 218, person: 'tickler' },
+      { owner: 'polliver', unit: 'episode', at: 31, person: 'lommy' },
+      { owner: 'polliver', unit: 'chapter', at: 218, person: 'sandor-clegane' },
+      { owner: 'tickler', unit: 'chapter', at: 218, person: 'sandor-clegane' },
+      { owner: 'lommy', unit: 'episode', at: 31, person: 'polliver' },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person, in that medium only',
+      ({ owner, unit, at, person }) => {
+        const [mark, other] =
+          unit === 'episode' ?
+            [ep, ch(archive.series.chapterCeiling)]
+          : [ch, ep(archive.series.episodeCeiling)]
+
+        expect(people(owner, mark(at - 1))).not.toContain(person)
+        expect(people(owner, mark(at))).toContain(person)
+        expect(said(owner, person, other)).not.toBe(
+          said(owner, person, mark(at)),
+        )
+      },
+    )
+
+    it.each([
+      // owner, the medium, the number of a snapshot, a person it rewords
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 31,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 37,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 38,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 40,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 209,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 218,
+        person: 'sandor-clegane',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 31,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 37,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 38,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'episode',
+        at: 40,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 209,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 218,
+        person: 'arya-stark',
+      },
+      {
+        owner: 'sandor-clegane',
+        unit: 'chapter',
+        at: 218,
+        person: 'gregor-clegane',
+      },
+      { owner: 'polliver', unit: 'episode', at: 31, person: 'arya-stark' },
+      { owner: 'polliver', unit: 'chapter', at: 218, person: 'arya-stark' },
+      { owner: 'tickler', unit: 'chapter', at: 218, person: 'arya-stark' },
+      { owner: 'rorge', unit: 'chapter', at: 206, person: 'vargo-hoat' },
     ] as const)(
       'rewords $owner’s card in its $unit $at snapshot for $person',
       ({ owner, unit, at, person }) => {

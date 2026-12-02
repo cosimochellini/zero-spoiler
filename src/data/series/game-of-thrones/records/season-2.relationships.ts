@@ -5945,6 +5945,106 @@ const kingsLanding4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 4 (#1766), Arya and the Hound: Polliver dies at the inn in both
+ * media, by Arya's hand in the show ("Two Swords", 31) and by the Hound's
+ * in the books (Arya XIII, 218), where the Tickler dies too. The show's
+ * Tickler died in season 2.
+ */
+const arya4 = {
+  // Polliver, the show
+  polArya31: {
+    character: 'arya-stark',
+    type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
+    summary: {
+      en: 'The girl whose sword he took. At an inn she slashes his leg, takes Needle back and kills him with it, the way he killed her friend Lommy.',
+      it: 'La ragazza a cui aveva preso la spada. In una locanda Arya lo ferisce a una gamba, si riprende Ago e lo uccide con quella spada, come lui aveva ucciso Lommy, amico di Arya.',
+    },
+  },
+  polSandor31: {
+    character: 'sandor-clegane',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Hound, whom he asks to ride with his men. Sandor refuses, and they fight.',
+      it: 'Il Mastino, a cui chiede di unirsi ai suoi uomini. Sandor rifiuta, e si battono.',
+    },
+  },
+  polLommy31: {
+    character: 'lommy',
+    type: { en: 'Boy he killed', it: 'Ragazzo che ha ucciso' },
+    summary: {
+      en: 'The wounded recruit he killed with Needle at the holdfast. Arya kills Polliver the same way.',
+      it: 'La recluta ferita che Polliver ha ucciso con Ago alla fortezza. Arya uccide Polliver nello stesso modo.',
+    },
+  },
+  // Polliver, the books
+  polArya218: {
+    character: 'arya-stark',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The captive whose sword he wore. She comes to the inn at the crossroads with the Hound, and after the fight she takes Needle back.',
+      it: 'La prigioniera di cui portava la spada. Arriva alla locanda all’incrocio con il Mastino, e dopo lo scontro si riprende Ago.',
+    },
+  },
+  polSandor218: {
+    character: 'sandor-clegane',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'The Hound, who will not go back to Harrenhal. Polliver and the Tickler fight him at the inn at the crossroads, and the Hound kills Polliver.',
+      it: 'Il Mastino, che non vuole tornare a Harrenhal. Polliver e Tickler si battono con lui alla locanda all’incrocio, e il Mastino uccide Polliver.',
+    },
+  },
+  polTickler218: {
+    character: 'tickler',
+    type: { en: 'Fellow man-at-arms', it: 'Altro uomo d’arme' },
+    summary: {
+      en: 'Another of the Mountain’s men at the inn, killed in the same fight.',
+      it: 'Un altro degli uomini della Montagna alla locanda, ucciso nello stesso scontro.',
+    },
+  },
+  polGregor218: {
+    character: 'gregor-clegane',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'The Mountain, whose man-at-arms he was.',
+      it: 'La Montagna, di cui era uomo d’arme.',
+    },
+  },
+  // The Tickler, the books
+  tikArya218: {
+    character: 'arya-stark',
+    type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
+    summary: {
+      en: 'A prisoner from the march to Harrenhal, now with the Hound. At the inn at the crossroads she kills him, stabbing him again and again and asking him the questions he asked his prisoners.',
+      it: 'Una prigioniera della marcia verso Harrenhal, ora con il Mastino. Alla locanda all’incrocio lo uccide a pugnalate, facendogli le domande che lui faceva ai prigionieri.',
+    },
+  },
+  tikSandor218: {
+    character: 'sandor-clegane',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The Hound. The Tickler tells him the news of the realm, and that Gregor wants him back at Harrenhal. When Sandor refuses, the Tickler throws a knife at him.',
+      it: 'Il Mastino. Tickler gli racconta le notizie del reame, e che Gregor lo rivuole a Harrenhal. Quando Sandor rifiuta, Tickler gli lancia un coltello.',
+    },
+  },
+  tikPolliver218: {
+    character: 'polliver',
+    type: { en: 'Fellow man-at-arms', it: 'Altro uomo d’arme' },
+    summary: {
+      en: 'Another of the Mountain’s men at the inn, killed in the same fight.',
+      it: 'Un altro degli uomini della Montagna alla locanda, ucciso nello stesso scontro.',
+    },
+  },
+  tikGregor218: {
+    character: 'gregor-clegane',
+    type: { en: 'Commander', it: 'Comandante' },
+    summary: {
+      en: 'The Mountain, whom he served. He wanted his brother brought back to Harrenhal.',
+      it: 'La Montagna, che serviva. Voleva che il fratello tornasse a Harrenhal.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -7601,6 +7701,42 @@ export const season2Relationships = {
         riverlands.polTickler,
       ],
     },
+    // Chiswyck falls to his death in Arya VII (104) and leaves the
+    // selection there (#1766).
+    {
+      episode: 15,
+      chapter: 104,
+      source: 'chapter',
+      value: [
+        riverlands.polAryaBook,
+        riverlands.polGregorBook,
+        riverlands.polTickler,
+      ],
+    },
+    // Stage 4 (#1766). The show: "Two Swords" (31), his death at the inn.
+    // The books: Arya XIII (218), his death at the inn at the crossroads.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'episode',
+      value: [
+        arya4.polArya31,
+        arya4.polSandor31,
+        arya4.polLommy31,
+        riverlands.polGregor,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 218,
+      source: 'chapter',
+      value: [
+        arya4.polArya218,
+        arya4.polSandor218,
+        arya4.polTickler218,
+        arya4.polGregor218,
+      ],
+    },
   ],
   // The show's Tickler dies in episode 15, where his record opens.
   'tickler': [
@@ -7624,6 +7760,31 @@ export const season2Relationships = {
         riverlands.tikChiswyck,
         riverlands.tikAryaBook,
         riverlands.tikPolliver,
+      ],
+    },
+    // Chiswyck falls to his death in Arya VII (104) and leaves the
+    // selection there (#1766).
+    {
+      episode: 15,
+      chapter: 104,
+      source: 'chapter',
+      value: [
+        riverlands.tikGregorBook,
+        riverlands.tikAryaBook,
+        riverlands.tikPolliver,
+      ],
+    },
+    // Stage 4 (#1766). Books only: Arya XIII (218), his death at the inn at
+    // the crossroads. Episode 40 only orders it.
+    {
+      episode: 40,
+      chapter: 218,
+      source: 'chapter',
+      value: [
+        arya4.tikArya218,
+        arya4.tikSandor218,
+        arya4.tikPolliver218,
+        arya4.tikGregor218,
       ],
     },
   ],
