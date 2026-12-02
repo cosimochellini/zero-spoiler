@@ -91,7 +91,8 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   ],
   // The fourth stage's cast row (#1739): its filing children (#1742) add
   // each lead as they file it. King's Landing (#1747): the accused, his
-  // accuser and the judge who presides at his trial.
+  // accuser and the judge who presides at his trial. The Eyrie (#1749): the
+  // girl who flees the capital and the man who hides her in the Vale.
   'season-4': [
     'tyrion-lannister',
     'cersei-lannister',
@@ -99,6 +100,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     // Dorne's visitors (#1748).
     'oberyn-martell',
     'gregor-clegane',
+    // The Eyrie (#1749).
+    'sansa-stark',
+    'petyr-baelish',
     // Arya and the Hound (#1750).
     'arya-stark',
     'sandor-clegane',

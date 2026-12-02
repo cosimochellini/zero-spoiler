@@ -40362,6 +40362,36 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728292",
       "contentSha256": "b812f2284deccad4f3455d2bec65101a9f00c3a0a988186139e74ca72608441f"
     },
+    "iaf-en-Lothor_Brune-27162.json": {
+      "locale": "en",
+      "title": "Lothor Brune",
+      "revision": 27162,
+      "revisionDate": "2025-02-11T15:46:22Z",
+      "url": "https://iceandfire.fandom.com/wiki/Lothor_Brune",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27162",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27162",
+      "contentSha256": "d6ccf147c171ebd3c8e7ca8882af6ed2023319bd68ef728c96b34f4fb12250c9"
+    },
+    "iaf-en-Colemon-24846.json": {
+      "locale": "en",
+      "title": "Colemon",
+      "revision": 24846,
+      "revisionDate": "2021-04-19T17:36:32Z",
+      "url": "https://iceandfire.fandom.com/wiki/Colemon",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24846",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24846",
+      "contentSha256": "955ed62c754ce77932e2633956e311fe698a7cf724da12cb4eaf2a2d6ada12ae"
+    },
+    "got-en-Vance_Corbray-728008.json": {
+      "locale": "en",
+      "title": "Vance Corbray",
+      "revision": 728008,
+      "revisionDate": "2026-02-05T04:47:15Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Vance_Corbray",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728008",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728008",
+      "contentSha256": "46e370090561f2701f635339feb758a83d079ca621a5534fa9151bc96291f03b"
+    },
     "got-en-Ternesio_Terys-728484.json": {
       "locale": "en",
       "title": "Ternesio Terys",
