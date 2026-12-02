@@ -403,9 +403,9 @@ const WHITE_HILT: Stroke[] = [
 
 /**
  * The same sword in its scabbard. Barristan Selmy's first drawing and his
- * stage share it.
+ * stage share it, and so does Arstan Whitebeard's stage in `essos.ts`.
  */
-const SCABBARDED_SWORD: Stroke[] = [
+export const SCABBARDED_SWORD: Stroke[] = [
   ...WHITE_HILT,
   { d: 'M72 60 V144 Q80 152 88 144 V60' },
   { d: 'M72 70 H88 M72 134 H88', role: 'soft' },
@@ -1378,6 +1378,12 @@ export const southRedrawn: Redrawings = {
         shadow(58, 158, 18),
       ],
     },
+    // The books alone: the staff put away and his sword back on its rack,
+    // his first drawing again. Daenerys forgives him and he swears his
+    // sword to her in Daenerys VI (chapter 215), the chapter of his books
+    // role step; the show has him in her service from episode 23, so
+    // episode 38, the step's, only orders the stage.
+    { episode: 38, chapter: 215, source: 'chapter', value: RACKED_SWORD },
     // The show alone: the sword out of its scabbard and broken in two on
     // the floor, the white grip whole. He falls to the Sons of the Harpy in
     // "Sons of the Harpy" (episode 44); the books keep him alive, so their

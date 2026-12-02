@@ -1,13 +1,20 @@
 import { describe, expect, it } from 'vitest'
 
+import {
+  type ArtId,
+  DRAWINGS,
+  REDRAWINGS,
+} from '~/data/series/game-of-thrones/art'
 import { season4 } from '~/data/series/game-of-thrones/records/season-4'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { drawnIn, recordIn, sidesOf, unlisted } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
+import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
@@ -246,4 +253,199 @@ describe('the season’s leads', () => {
       expect.arrayContaining(['daenerys-targaryen', 'jorah-mormont']),
     )
   })
+})
+
+/**
+ * The drawing each new record opens with, read at its gate in the one unit
+ * that tells it (#1762): Oznak zo Pahl opens dead, on what he left, so his
+ * first drawing is his last.
+ */
+const OWN_DRAWINGS: { gate: number; id: ArtId; unit: Unit }[] = [
+  { id: 'oznak-zo-pahl', unit: 'chapter', gate: 201 },
+]
+
+describe('the new records’ drawings', () => {
+  it.each(OWN_DRAWINGS)(
+    'draws $id with its own drawing at its $unit gate',
+    ({ id, unit, gate }) => {
+      // A drawing no other record shares: not the placeholder bust (#1744).
+      const sharers = Object.entries(DRAWINGS)
+        .filter(([other, strokes]) => other !== id && strokes === DRAWINGS[id])
+        .map(([other]) => other)
+
+      expect(sharers).toStrictEqual([])
+      expect(
+        drawingOf(recordIn(archive, id), reader(unit, gate)).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+    },
+  )
+
+  it('keeps Oznak zo Pahl’s drawing as it is to the end of the books', () => {
+    expect(REDRAWINGS['oznak-zo-pahl']).toBeUndefined()
+  })
+})
+
+/**
+ * Every stage of the drawings this group redraws, pinned in both media
+ * (#1762): Arstan Whitebeard's identity (#1619), the books' alone as his
+ * record is, and Barristan Selmy's four, the books' disguise and his sword
+ * back on its rack the two this stage reaches. `source` is the medium the
+ * engine reads for the stage; `stage` counts a record's stages from 0.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: ArtId
+  source?: Unit
+  stage?: number
+}[] = [
+  { id: 'arstan-whitebeard', episode: 21, chapter: 201, source: 'chapter' },
+  { id: 'barristan-selmy', episode: 8, chapter: 58 },
+  {
+    id: 'barristan-selmy',
+    episode: 21,
+    chapter: 201,
+    source: 'chapter',
+    stage: 1,
+  },
+  {
+    id: 'barristan-selmy',
+    episode: 38,
+    chapter: 215,
+    source: 'chapter',
+    stage: 2,
+  },
+  {
+    id: 'barristan-selmy',
+    episode: 44,
+    chapter: 344,
+    source: 'episode',
+    stage: 3,
+  },
+]
+
+const ART = { drawings: DRAWINGS, redrawings: REDRAWINGS }
+
+describe('the table of stages', () => {
+  it('lists every stage of each record it redraws', () => {
+    expect(unlisted(STAGES, REDRAWINGS)).toStrictEqual([])
+  })
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, unit, stage: index = 0, ...side }) => {
+    const stage = REDRAWINGS[id]?.[index]
+    // The drawing just before is the last earlier stage this unit reads, by
+    // the table: a stage the other medium alone tells is never shown here.
+    const previous = drawnIn(STAGES, ART, { id, unit, below: index })
+
+    it('at its pin, not one before', () => {
+      const owner = recordIn(archive, id)
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, side.before, 'en')).strokes,
+      ).toStrictEqual(previous)
+      expect(
+        drawingOf(owner, readerFor(archive, side.reached, 'en')).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)
+
+describe('Barristan Selmy’s books-only stages', () => {
+  it('never reach a show reader at the last episode', () => {
+    // The show's last stage is his broken sword (episode 44).
+    expect(
+      drawingOf(
+        recordIn(archive, 'barristan-selmy'),
+        reader('episode', archive.series.episodeCeiling),
+      ).strokes,
+    ).toStrictEqual(REDRAWINGS['barristan-selmy']?.[3]?.value)
+  })
+
+  it('give a book reader his first drawing back from chapter 215', () => {
+    expect(REDRAWINGS['barristan-selmy']?.[2]?.value).toBe(
+      DRAWINGS['barristan-selmy'],
+    )
+  })
+})
+
+/** The fourth stage's episodes and site chapters (#1739). */
+const FIRST_EPISODE = 31
+const LAST_EPISODE = 40
+const FIRST_CHAPTER = 197
+const LAST_CHAPTER = 225
+
+/**
+ * Every drawing stage of the group's records that the fourth stage
+ * reaches, in the medium the engine reads it (#1762). Arstan's identity
+ * (21/201) and Barristan's sword back on its rack (38/215) are walked
+ * above; Barristan's disguise (21/201) and Mero's books-only death
+ * (28/201) were filed with their seasons. Daenerys's rule over Meereen
+ * and Jorah's banishment are roles; Rhaegal and Viserion chained under
+ * the pyramid in "The Children" (episode 40) are a state; the champion
+ * the show's Daario kills with a thrown dagger is one fight. None changes
+ * a drawn object, so they add no stage. A stage-4 stage added to one of
+ * these records fails here until it is listed.
+ */
+const STAGE_FOUR = {
+  'oznak-zo-pahl': [],
+  'daenerys-targaryen': [],
+  'jorah-mormont': [],
+  'arstan-whitebeard': [{ episode: 21, chapter: 201 }],
+  'barristan-selmy': [
+    { episode: 21, chapter: 201 },
+    { episode: 38, chapter: 215 },
+  ],
+  'missandei': [],
+  'grey-worm': [],
+  'daario-naharis': [],
+  'strong-belwas': [],
+  'mero': [{ episode: 28, chapter: 201 }],
+  'drogon': [],
+  'rhaegal': [],
+  'viserion': [],
+  'irri': [],
+  'jhiqui': [],
+  'aggo': [],
+  'jhogo': [],
+  'rakharo': [],
+} satisfies Partial<Record<ArtId, { chapter: number; episode: number }[]>>
+
+describe('the group’s drawing stages in the fourth stage', () => {
+  it.each(Object.entries(STAGE_FOUR))(
+    'lists every one of %s’s',
+    (id, listed) => {
+      expect(DRAWINGS).toHaveProperty([id])
+
+      const owner = recordIn(archive, id)
+      const reached = (REDRAWINGS[id] ?? [])
+        .filter((stage) => {
+          const medium = owner.source ?? stage.source
+          // `index.test.ts` holds every stage of the series to a chapter.
+          const { episode, chapter = 0 } = stage
+          const byEpisode = episode >= FIRST_EPISODE && episode <= LAST_EPISODE
+          const byChapter = chapter >= FIRST_CHAPTER && chapter <= LAST_CHAPTER
+          if (medium === 'chapter') {
+            return byChapter
+          }
+          if (medium === 'episode') {
+            return byEpisode
+          }
+          return byEpisode || byChapter
+        })
+        .map(({ episode, chapter }) => ({ episode, chapter }))
+
+      expect(reached).toStrictEqual(listed)
+    },
+  )
 })

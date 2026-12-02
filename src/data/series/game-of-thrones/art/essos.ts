@@ -13,6 +13,8 @@ import {
   shadow,
 } from '~/lib/svg/primitives'
 
+import { SCABBARDED_SWORD } from './south'
+
 /**
  * The three-headed dragon of House Targaryen, with no eyes: three necks
  * from one body, the wings spread and the tail curled. The accent is the
@@ -720,6 +722,18 @@ const SCARRED_CHEST: Stroke[] = [
   shadow(80, 160, 46),
 ]
 
+/** Arstan Whitebeard's staff, in the accent where it stands for him. */
+const STAFF_OUTLINE = 'M98 20 Q108 20 106 30 L90 150 H80 L94 28 Q92 20 98 20 Z'
+
+/** The staff's knots and the hatching on its far side, in every drawing. */
+const STAFF_GRAIN: Stroke[] = [
+  { d: 'M98 44 q4 2 3 7 M93 82 q4 2 3 7 M88 118 q4 2 3 7', role: 'soft' },
+  {
+    d: 'M102 40 l2 -2 M98 72 l2 -2 M94 104 l2 -2 M91 132 l2 -2',
+    role: 'ambient',
+  },
+]
+
 /**
  * Arstan Whitebeard: his tall hardwood staff, the accent, with its knots,
  * beside the manticore it knocks from Daenerys's hands at the port of Qarth
@@ -727,15 +741,8 @@ const SCARRED_CHEST: Stroke[] = [
  * The staff's far side and the box's are hatched. The show has no Arstan.
  */
 const STAFF_AND_BOX: Stroke[] = [
-  {
-    d: 'M98 20 Q108 20 106 30 L90 150 H80 L94 28 Q92 20 98 20 Z',
-    role: 'accent',
-  },
-  { d: 'M98 44 q4 2 3 7 M93 82 q4 2 3 7 M88 118 q4 2 3 7', role: 'soft' },
-  {
-    d: 'M102 40 l2 -2 M98 72 l2 -2 M94 104 l2 -2 M91 132 l2 -2',
-    role: 'ambient',
-  },
+  { d: STAFF_OUTLINE, role: 'accent' },
+  ...STAFF_GRAIN,
   {
     d: 'M22 150 V128 H50 V150 Z M50 150 L60 142 V120 L50 128 M22 128 L32 120 H60',
   },
@@ -746,6 +753,21 @@ const STAFF_AND_BOX: Stroke[] = [
   },
   { d: 'M14 150 H146', role: 'ambient' },
   shadow(82, 154, 52),
+]
+
+/**
+ * Who Arstan is: the same staff, plain now, with Barristan Selmy's own
+ * sword in its scabbard leaning on it, the white grip the accent (his
+ * drawing in `south.ts`). Arstan kills Mero with the staff alone and
+ * Jorah knows him for Barristan the Bold, who swears his sword to
+ * Daenerys, in Daenerys V (chapter 201). The scabbard's far side and the
+ * staff's are hatched.
+ */
+const STAFF_AND_SWORD: Stroke[] = [
+  ...moved([{ d: STAFF_OUTLINE }, ...STAFF_GRAIN], 'translate(-30 0)'),
+  ...moved(SCABBARDED_SWORD, 'translate(36 0) rotate(-13 80 150)'),
+  { d: 'M14 150 H146', role: 'ambient' },
+  shadow(82, 156, 56),
 ]
 
 /** The low block in 3/4 that Missandei's collar rests on, in every drawing. */
@@ -970,6 +992,46 @@ const FALLEN_STORMCROWS: Stroke[] = [
 ]
 
 /**
+ * Oznak zo Pahl's armour of copper and jet scales, upright, in 3/4: the
+ * neck and the arm holes, the ridge down the front, the scales in the
+ * accent, and its side, hatched. He rides out of Meereen in it with a
+ * fourteen-foot lance to challenge Daenerys in Daenerys V (chapter 201),
+ * where Strong Belwas kills him.
+ */
+const SCALE_CUIRASS: Stroke[] = [
+  {
+    d: 'M66 96 Q81 104 96 96 L104 100 Q100 112 104 124 Q106 138 100 150 H62 Q56 138 58 124 Q62 112 58 100 Z',
+  },
+  {
+    d: 'M81 104 V148 M66 96 Q72 108 60 112 M96 96 Q90 108 102 112',
+    role: 'soft',
+  },
+  {
+    d: 'M63 120 q4.5 4 9 0 q4.5 4 9 0 q4.5 4 9 0 q4.5 4 9 0 M62 132 q4.8 4 9.5 0 q4.8 4 9.5 0 q4.8 4 9.5 0 q4.8 4 9.5 0 M63 144 q4.5 4 9 0 q4.5 4 9 0 q4.5 4 9 0 q4.5 4 9 0',
+    role: 'accent',
+  },
+  { d: 'M104 100 L110 104 Q106 116 110 126 Q112 140 106 150 H100' },
+  { d: 'M105 112 l4 -3 M106 124 l4 -3 M106 136 l4 -3', role: 'ambient' },
+]
+
+/**
+ * Oznak zo Pahl: his scale armour standing empty, with his lance lying on
+ * the ground at its foot, its vamplate and grip to the right; the record
+ * opens on what he left, with nothing of how. The shaft's underside is
+ * hatched.
+ */
+const EMPTY_CUIRASS: Stroke[] = [
+  ...moved(SCALE_CUIRASS, 'translate(81 146) scale(1.3) translate(-81 -150)'),
+  { d: `${circle(153, 154, 3)} M150 151 H134 V157 H150` },
+  { d: 'M140 151 L144 157 M146 151 L150 157', role: 'soft' },
+  { d: ellipse(132, 154, 4, 10) },
+  { d: 'M132 144 L118 150 M132 164 L118 158' },
+  { d: 'M118 150 L12 153.5 L12 154.5 L118 158' },
+  { d: 'M40 159 l3 3 M70 158.5 l3 3 M100 158 l3 3', role: 'ambient' },
+  { d: 'M6 165 H156', role: 'ambient', dashed: true },
+]
+
+/**
  * The open collar slid off its block and tipped on the ground, whole,
  * with nothing of how: the show executes her in "The Last of the Starks"
  * (episode 71).
@@ -999,8 +1061,8 @@ const SPILLED_CHEST: Stroke[] = [
 
 /**
  * The Essos cast, keyed by record id: the first season's (#1052), the
- * second season's Essos and Qarth cast (#1475) and the third season's
- * Essos cast (#1647).
+ * second season's Essos and Qarth cast (#1475), the third season's Essos
+ * cast (#1647) and the fourth's Essos and Meereen cast (#1762).
  */
 export const ESSOS_DRAWINGS = {
   'viserys-targaryen': [...BANNER, shadow(36, 153, 14)],
@@ -1037,6 +1099,7 @@ export const ESSOS_DRAWINGS = {
   'mero': WINE_BARREL,
   'daario-naharis': CROSSED_BLADES,
   'prendahl-na-ghezn': FALLEN_STORMCROWS,
+  'oznak-zo-pahl': EMPTY_CUIRASS,
 } satisfies Drawings
 
 /** The Essos cast drawn again later in the story. */
@@ -1403,5 +1466,12 @@ export const essosRedrawn: Redrawings = {
     // staff and the freedmen end him.
     { episode: 28, chapter: 201, source: 'episode', value: FALLEN_BARREL },
     { episode: 28, chapter: 201, source: 'chapter', value: FALLEN_BARREL },
+  ],
+  // #1762: the fourth stage's Essos and Meereen cast.
+  'arstan-whitebeard': [
+    // Who he is (#1619), the books' alone as his record is: Daenerys V
+    // (chapter 201). The show brings Barristan to Daenerys under his own
+    // name in "Valar Dohaeris" (episode 21), which only orders the stage.
+    { episode: 21, chapter: 201, source: 'chapter', value: STAFF_AND_SWORD },
   ],
 }
