@@ -288,7 +288,7 @@ describe('the new records’ drawings', () => {
 /**
  * Every stage of the drawings this group redraws, pinned in both media
  * (#1762): Arstan Whitebeard's identity (#1619), the books' alone as his
- * record is, and Barristan Selmy's four, the books' disguise and his sword
+ * record is, and Barristan Selmy's five, the books' disguise and his sword
  * back on its rack the two this stage reaches. `source` is the medium the
  * engine reads for the stage; `stage` counts a record's stages from 0.
  */
@@ -310,17 +310,24 @@ const STAGES: {
   },
   {
     id: 'barristan-selmy',
+    episode: 23,
+    chapter: 201,
+    source: 'episode',
+    stage: 2,
+  },
+  {
+    id: 'barristan-selmy',
     episode: 38,
     chapter: 215,
     source: 'chapter',
-    stage: 2,
+    stage: 3,
   },
   {
     id: 'barristan-selmy',
     episode: 44,
     chapter: 344,
     source: 'episode',
-    stage: 3,
+    stage: 4,
   },
 ]
 
@@ -369,11 +376,11 @@ describe('Barristan Selmy’s books-only stages', () => {
         recordIn(archive, 'barristan-selmy'),
         reader('episode', archive.series.episodeCeiling),
       ).strokes,
-    ).toStrictEqual(REDRAWINGS['barristan-selmy']?.[3]?.value)
+    ).toStrictEqual(REDRAWINGS['barristan-selmy']?.[4]?.value)
   })
 
   it('give a book reader his first drawing back from chapter 215', () => {
-    expect(REDRAWINGS['barristan-selmy']?.[2]?.value).toBe(
+    expect(REDRAWINGS['barristan-selmy']?.[3]?.value).toBe(
       DRAWINGS['barristan-selmy'],
     )
   })

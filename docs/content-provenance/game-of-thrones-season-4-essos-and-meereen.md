@@ -176,19 +176,22 @@ to the places child (#1743).
   its foot (A Wiki of Ice and Fire, Oznak zo Pahl, Appearance and Daenerys V,
   201). It replaces the `PERSON` placeholder, the last one, so the placeholder
   is gone. He opens dead, so the drawing is what he left, with nothing of how,
-  and has no stage.
+  and has no stage. The drawing audit (#1779) draws the scales as rows of
+  overlapping arcs, which had read as water, and drops the lance's vamplate,
+  which no source gives.
 - **Arstan Whitebeard** (`art/essos.ts`, #1619): one stage at 21 / 201, books
   only as the record. The staff, plain now, with Barristan Selmy's own
   white-gripped sword leaning on it, the grip the accent: who he is, from
   Daenerys V, where Jorah knows him for Barristan the Bold. Episode 21, where
   the show's Barristan gives his name, only orders it. Nothing in his first
-  drawing hints at the reveal.
+  drawing hints at the reveal. The drawing audit (#1779) leans the sword on the
+  staff by its pommel, its guard clear of the staff.
 - **Barristan Selmy** (`art/south.ts`): one stage at 38 / 215, books only. His
   first drawing again, the sword back on its rack, ending the Arstan disguise
   his 201 stage draws: in Daenerys VI Daenerys absolves him and he swears his
-  sword to her. Episode 38 only orders it. Owner check: the show keeps his
-  thrown sword (8) through his service from episode 21 to 44; a show stage for
-  it would fall in stage 3.
+  sword to her. Episode 38 only orders it. The drawing audit (#1779) adds the
+  show's return of the same drawing at 23 / 201, show only, the pair of his show
+  role step "Knight in Daenerys's service"; chapter 201 orders it.
 - **Returning characters, no stage added.** Daenerys ruling Meereen (35 / 215)
   and Jorah's banishment (38 / 215) are roles; Rhaegal and Viserion chained in
   "The Children" (40) are a state; the champion the show's Daario kills with a

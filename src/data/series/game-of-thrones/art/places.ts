@@ -2618,8 +2618,10 @@ const NAATH: Stroke[] = [
 /**
  * Barrowton: a timber hall on top of a great grassy barrow, with houses at
  * its foot, for the northern town named in Jon VII (chapter 199) and in
- * "The Children" (episode 40) and never visited. The barrow's far side is
- * hatched; the accent is the hall on the barrow.
+ * "The Children" (episode 40) and never visited. Grass tufts grow on its
+ * left flank and a stone lies at its foot, off the line under the hall
+ * (#1779). The barrow's far side is hatched; the accent is the hall on the
+ * barrow.
  */
 const BARROWTON: Stroke[] = [
   { d: 'M32 150 Q48 100 80 96 Q112 100 128 150' },
@@ -2628,7 +2630,10 @@ const BARROWTON: Stroke[] = [
   {
     d: 'M8 150 V138 L16 130 L24 138 V150 M136 150 V138 L144 130 L152 138 V150',
   },
-  { d: 'M50 126 q4 -4 8 0 M100 120 q4 -4 8 0 M66 112 q4 -4 8 0', role: 'soft' },
+  {
+    d: 'M37 136 q-3 -2 -6 -2 M37 136 q-2 -4 -2 -8 M37 136 q1 -4 4 -6 M44 120 q-3 -2 -6 -2 M44 120 q-2 -4 -2 -8 M44 120 q1 -4 4 -6 M27 150 q1 -4 5 -4 q4 0 4 4',
+    role: 'soft',
+  },
   { d: 'M112 114 l5 -3 M118 126 l5 -3 M122 138 l5 -3', role: 'ambient' },
   { d: 'M24 146 H32 M128 146 H136', role: 'soft' },
   shadow(80, 156, 66),

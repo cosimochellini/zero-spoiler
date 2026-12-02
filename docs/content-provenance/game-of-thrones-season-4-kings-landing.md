@@ -112,7 +112,8 @@ Not stepped:
 - Tommen Baratheon: the crown set on his applecake at 35 / 216, the pair of his
   King step (crowns count, #1286). His show-only fall at 60 / 344 now keeps the
   crown, set down whole on the upturned plate, because he lays it down before he
-  falls (Game of Thrones Wiki, ref GOT610).
+  falls (Game of Thrones Wiki, ref GOT610). The drawing audit (#1779) seats the
+  crown's band on the dome and gives its points a second face.
 
 Checked, no drawing stage added:
 

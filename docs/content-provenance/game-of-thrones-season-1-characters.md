@@ -1153,6 +1153,9 @@ Wikipedia has no entry (owner, 2026-11-03).
 
 - Episode 19: Blackwater (S2E9): reports the fleeing groom and maids to Cersei,
   then is sent with Ser Boros to fight beside Tyrion; Fandom names him there.
+  Podrick kills him in the same episode, so the drawing audit (#1779) gives his
+  fallen banner, on the ground, as a show-only stage at 19 / 141 (#1683); the
+  books' stage keeps it in the river.
 - Chapter 52: Sansa IV: guards the council chamber doors and walks Sansa back
   (Appearing list; Mandon page cites AGOT 51).
 - Italian: Mandon Moore (it.wikipedia
@@ -1426,7 +1429,9 @@ Wikipedia has no entry (owner, 2026-11-03).
   GOT401), the first quoted line with his name (#1457). The record opens dead.
   Owner checks: he is on screen from Fire and Blood (episode 10), bullying
   'Arry', and dies in What Is Dead May Never Die (episode 13), where Arya passes
-  his body off as Gendry's; both name him only in narration.
+  his body off as Gendry's; both name him only in narration. The drawing audit
+  (#1779) gives his fallen dye vat as a show-only stage at 31 / 93 (#1683), so a
+  viewer meets him dead, beside the books' stage at the same pair.
 - Chapter 75: A Clash of Kings, Arya I: names Arya 'Lumpyhead' and eggs Hot Pie
   on (Appearing list; synopsis names him).
 - Italian: Lommy Maniverdi (it.wikipedia

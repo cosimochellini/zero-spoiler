@@ -494,6 +494,13 @@ Meereen (reached and taken), Mole's Town (raided), Castle Black and the Wall
 Braavos and Craster's Keep (raided and burned, with a drawing stage) take
 show-only ones, and the Fingers a books-only one.
 
+The stage's drawing audit (#1779) redraws Karl Tanner's cup plainly as a skull,
+the three-eyed crow's roots as a throne, Oznak zo Pahl's scales, Barrowton's
+barrow, Tommen's crown and Arstan's sword. It splits Mag the Mighty's death into
+the show's shut gate and the books' wrenched one, and adds show-only deaths at
+their gates for Lommy, Mandon Moore and Amory Lorch, and Barristan Selmy's sword
+back on its rack in the show at episode 23.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -803,7 +810,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 269                                                                                     |
 | Places                 | 111                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 384, one per record and 4 for the seasons' headings, plus 264 redrawings of 191 records |
+| Line drawings          | 384, one per record and 4 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 1812, for 262 characters                                                                |
 | Dated timelines        | 1337                                                                                    |
 | Affiliation steps      | 319                                                                                     |

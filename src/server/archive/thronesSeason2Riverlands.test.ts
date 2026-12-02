@@ -125,8 +125,10 @@ const CHANGES: {
  * Every stage the group's drawings take after their first, pinned in both
  * media (#1472): the deaths, each drawn as its object fallen. `source` for
  * a stage one medium alone tells; `stage` counts a record's stages from 0.
- * The Tickler's and Amory Lorch's show records open dead, so their stages
- * are the books'. Arya's costume at Harrenhal is a season-1 record's, in
+ * The Tickler's show record opens dead, so its stage is the books'. Amory
+ * Lorch's opens dead too, and his death is a stage in each medium with the
+ * same drawing: the show's at his gate, where it already tells what the
+ * books tell at chapter 121 (#1683, #1779). Arya's costume at Harrenhal is a season-1 record's, in
  * `thronesSeason1.test.ts`.
  */
 const STAGES: {
@@ -139,7 +141,8 @@ const STAGES: {
   { id: 'alton-lannister', episode: 17, chapter: 113, source: 'episode' },
   { id: 'cleos-frey', episode: 22, chapter: 165, source: 'chapter' },
   { id: 'talisa-maegyr', episode: 29, chapter: 195, source: 'episode' },
-  { id: 'amory-lorch', episode: 16, chapter: 121, source: 'chapter' },
+  { id: 'amory-lorch', episode: 16, chapter: 121, source: 'episode' },
+  { id: 'amory-lorch', episode: 16, chapter: 121, source: 'chapter', stage: 1 },
   { id: 'polliver', episode: 31, chapter: 218 },
   { id: 'tickler', episode: 31, chapter: 218, source: 'chapter' },
   { id: 'chiswyck', episode: 15, chapter: 104, source: 'chapter' },
@@ -433,7 +436,12 @@ describe('the Riverlands stages one medium alone tells', () => {
   // A reader of the other medium who has reached its end sees the last
   // stage their medium tells, or the first drawing when it tells none, both
   // read off the table: a stage that lost its `source` fails here.
-  it.each(STAGES.filter(({ source }) => source !== undefined))(
+  // Amory Lorch's two stages share one drawing, walked below instead.
+  it.each(
+    STAGES.filter(
+      ({ id, source }) => source !== undefined && id !== 'amory-lorch',
+    ),
+  )(
     'never redraws $id for a reader of the other medium',
     ({ id, source = 'episode', stage: index = 0 }) => {
       const other: Unit = source === 'chapter' ? 'episode' : 'chapter'
@@ -446,4 +454,31 @@ describe('the Riverlands stages one medium alone tells', () => {
       expect(drawn).toStrictEqual(drawnIn(STAGES, ART, { id, unit: other }))
     },
   )
+})
+
+describe('Amory Lorch’s death in each medium', () => {
+  it.each([
+    { unit: 'episode', stage: 0 },
+    { unit: 'chapter', stage: 1 },
+  ] as const)('is the $unit’s own stage at its end', ({ unit, stage }) => {
+    const end =
+      unit === 'episode' ?
+        archive.series.episodeCeiling
+      : archive.series.chapterCeiling
+    const drawn = drawingOf(
+      recordIn(archive, 'amory-lorch'),
+      reader(unit, end),
+    ).strokes
+
+    expect(drawn).toStrictEqual(REDRAWINGS['amory-lorch']?.at(stage)?.value)
+  })
+
+  it('stays the first drawing for a book reader before chapter 121', () => {
+    const drawn = drawingOf(
+      recordIn(archive, 'amory-lorch'),
+      reader('chapter', 120),
+    ).strokes
+
+    expect(drawn).toStrictEqual(DRAWINGS['amory-lorch'])
+  })
 })

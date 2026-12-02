@@ -658,10 +658,11 @@ const GREAT_ELK: Stroke[] = [
 ]
 
 /**
- * The three-eyed crow: a seat woven of weirwood roots, coming down through
- * the cave's roof (its earth hatched) and forking into the ground, the
- * seat's hollow hatched and one pale root winding down through it the
- * accent. Bran finds the old
+ * The three-eyed crow: a throne of weirwood roots in 3/4, its back, two
+ * arms and the front edge of its seat, the roots coming down into it
+ * from the cave's roof (its earth hatched) and forking into the ground,
+ * the shadow under the seat hatched and one pale root winding down through
+ * it the accent (#1779). Bran finds the old
  * man among the roots in "The Children" (episode 40); the books bring Bran
  * to him in the cave under the great weirwood in Bran II of A Dance with
  * Dragons (chapter 285), and the record opens where he teaches Bran, Bran
@@ -670,33 +671,30 @@ const GREAT_ELK: Stroke[] = [
  * he is.
  */
 const ROOT_SEAT: Stroke[] = [
-  { d: 'M6 18 Q80 8 154 18' },
+  { d: 'M6 16 Q80 6 154 16' },
+  { d: 'M14 10 l6 -6 M36 8 l6 -6 M118 8 l6 -6 M140 10 l6 -6', role: 'ambient' },
   {
-    d: 'M14 12 l6 -6 M34 10 l6 -6 M120 10 l6 -6 M140 12 l6 -6',
-    role: 'ambient',
+    d: 'M50 12 Q62 28 54 44 Q48 62 58 76 Q62 84 58 92 M128 14 Q114 28 122 46 Q128 64 118 78 Q114 86 118 96',
+  },
+  { d: 'M56 46 Q74 36 90 44 Q106 50 121 46', role: 'soft' },
+  { d: 'M58 92 L36 106 L36 122 L104 130 L104 114 L118 96' },
+  { d: 'M36 106 L104 114', role: 'soft' },
+  {
+    d: 'M36 106 Q30 92 42 86 Q50 82 58 84 M36 106 Q28 104 30 98 M104 114 Q100 100 110 92 Q116 88 120 90 M104 114 Q96 112 98 106',
   },
   {
-    d: 'M40 16 Q46 40 36 64 Q26 90 34 116 Q40 136 26 150 M120 16 Q114 40 124 64 Q134 90 126 116 Q120 136 134 150',
-  },
-  {
-    d: 'M60 14 Q62 34 54 52 Q48 66 56 76 M100 14 Q98 34 106 52 Q112 66 104 76',
-  },
-  {
-    d: 'M34 116 Q80 100 126 116 Q128 124 124 128 Q80 114 36 128 Q32 124 34 116 Z',
-  },
-  {
-    d: 'M56 76 Q80 86 104 76 M42 40 Q34 46 30 58 M38 30 Q28 32 22 40 M118 40 Q126 46 130 58 M122 30 Q132 32 138 40 M56 50 Q48 54 46 62 M104 50 Q112 54 114 62',
+    d: 'M36 122 Q36 140 22 148 Q16 150 10 148 M36 134 Q42 144 48 150 M104 130 Q102 142 112 150 M118 96 V118 Q118 136 138 146 Q144 148 150 146 M118 122 Q126 132 124 140',
     role: 'soft',
   },
   {
-    d: 'M26 150 Q16 148 8 152 M26 150 Q26 156 20 160 M134 150 Q144 148 152 152 M134 150 Q134 156 140 160 M36 128 Q40 140 48 150 Q50 156 46 160 M124 128 Q120 140 112 150 Q110 156 114 160',
-    role: 'soft',
-  },
-  { d: 'M80 14 Q74 30 82 46 Q90 62 80 76 Q70 90 78 104', role: 'accent' },
-  {
-    d: 'M54 92 l6 -4 M70 90 l6 -4 M90 90 l6 -4 M104 92 l6 -4',
+    d: 'M44 128 l6 -4 M58 130 l8 -5 M74 132 l8 -5 M90 133 l7 -4',
     role: 'ambient',
   },
+  {
+    d: 'M88 12 Q80 30 90 50 Q98 68 86 84 Q74 98 84 110 Q92 120 76 125',
+    role: 'accent',
+  },
+  { d: 'M110 58 l5 -3 M110 72 l5 -3 M114 104 l4 -3', role: 'ambient' },
   { d: 'M4 152 H156', role: 'ambient', dashed: true },
 ]
 
