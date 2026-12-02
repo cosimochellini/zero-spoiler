@@ -47,7 +47,8 @@ export interface PlacesBodyProps {
  * served HTML keeps the render inside a Worker's CPU limit (#781). Each
  * place's own page is served in full.
  *
- * The chart is One Piece's world map. A series without one has the index
+ * The chart is the series' world map: One Piece's, or Game of Thrones',
+ * which has no route and no ship (#1736). A series without one has the index
  * alone, its places grouped by region, served in full like a place's page:
  * without the map the render is small.
  */
@@ -96,6 +97,7 @@ export function PlacesBody({
             seas={seas}
             served={served}
             ships={ships}
+            words={words}
           />
           <ClientOnly>{index}</ClientOnly>
         </>

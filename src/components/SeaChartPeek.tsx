@@ -204,6 +204,11 @@ export interface StopPeekProps extends PeekFrameProps {
   /** The names of the seas the reader has opened, from the places page. */
   seas: Partial<Record<string, string>> | undefined
   stage: string
+  /**
+   * The labels of the open stops' words, from the places page, for a series
+   * that labels them itself.
+   */
+  words?: PlaceWordsView | undefined
 }
 
 /** The peek of a stop the reader has reached. */
@@ -211,6 +216,7 @@ export function StopPeek({
   port,
   seas,
   stage,
+  words,
   ...frame
 }: StopPeekProps): ReactElement {
   const { onDismiss } = frame.peek
@@ -223,7 +229,7 @@ export function StopPeek({
       <p {...stylex.props(styles.stage)}>{stage}</p>
       <PlaceCard
         onDismiss={onDismiss}
-        port={{ ...port, seaName: seas?.[port.sea] }}
+        port={{ ...port, seaName: seas?.[port.sea], words }}
       />
     </Frame>
   )

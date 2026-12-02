@@ -129,6 +129,10 @@ export interface SeaChartStopsProps {
  * that says its number and episode for one under fog. One tab stop for the
  * lot, on the reader's own stop; the arrow keys move between them.
  *
+ * A world without a route has no tail to put the stops under fog on, and
+ * a covered place gets no point (#1732): they are left out, and only the
+ * count under the map says how many there are (#1736).
+ *
  * Every stop opens its peek (`useChartPeek`): a click on an open one still
  * follows its link, a tap on a phone peeks first.
  */
@@ -140,8 +144,9 @@ export function SeaChartStops({
 }: SeaChartStopsProps): ReactElement {
   const t = useT()
   const { open, total } = model
+  const fogged = model.world.route !== undefined
   const target = useTargets({
-    count: total,
+    count: fogged ? total : open.length,
     onReach: (index) => {
       onReach?.(stopPoint(model, index))
     },
@@ -162,14 +167,16 @@ export function SeaChartStops({
         stage={stage}
         target={target}
       />
-      <FogStops
-        dim={model.lit !== null}
-        from={open.length}
-        model={model}
-        orientation={orientation}
-        stage={stage}
-        target={target}
-      />
+      {fogged ?
+        <FogStops
+          dim={model.lit !== null}
+          from={open.length}
+          model={model}
+          orientation={orientation}
+          stage={stage}
+          target={target}
+        />
+      : null}
     </ol>
   )
 }

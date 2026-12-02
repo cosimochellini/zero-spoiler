@@ -3,6 +3,8 @@ import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
 import type { Bookmark } from '~/lib/progress/episode'
+import { GAME_OF_THRONES_SERIES } from '~/lib/progress/series'
+import type { MapRegionView } from '~/lib/view/map'
 import type { SagaPick, StopView } from '~/lib/view/places'
 import type { CoveredRecord, PortView, ShipView } from '~/lib/view/records'
 import {
@@ -430,6 +432,139 @@ describe('SeaChart', () => {
     const { container } = draw({ bookmark: ep(9), open: eastBlue.slice(0, 2) })
 
     expect(container.querySelectorAll(':scope button > svg')).toHaveLength(0)
+  })
+})
+
+// Game of Thrones' world is routeless and its regions come from the server
+// (#1736).
+
+const westeros = [
+  stop({
+    id: 'winterfell',
+    name: 'Winterfell',
+    ...at(1),
+    chart: { x: 192, y: 248 },
+    sea: 'the-north',
+    form: 'castle',
+  }),
+  stop({
+    id: 'kings-landing',
+    name: 'King’s Landing',
+    ...at(1),
+    chart: { x: 330, y: 560 },
+    sea: 'the-crownlands',
+    form: 'city',
+  }),
+]
+
+const north: MapRegionView = {
+  id: 'the-north',
+  kind: 'land',
+  shapes: [
+    {
+      points: [
+        { x: 100, y: 110 },
+        { x: 290, y: 110 },
+        { x: 250, y: 370 },
+      ],
+    },
+  ],
+  label: { at: { x: 204, y: 238 } },
+  name: 'The North',
+}
+
+/** Draws Game of Thrones' chart across, with the regions the page sent. */
+function drawThrones(
+  covered: CoveredRecord[],
+): ReturnType<typeof renderWithProviders> {
+  return renderWithProviders(
+    <SeaChart
+      bookmark={ep(1)}
+      covered={covered}
+      open={westeros}
+      peekPort={peekTo(port())}
+      regions={[north]}
+      sagas={[{ number: 1, title: 'Season 1' }]}
+      served="across"
+      ships={[]}
+      words={{
+        region: 'Region',
+        allRegions: 'All regions',
+        regions: {
+          'the-north': 'The North',
+          'the-crownlands': 'The Crownlands',
+        },
+        forms: { castle: 'Castle', city: 'City' },
+      }}
+    />,
+    {
+      bookmark: ep(1),
+      path: '/game-of-thrones/en/places',
+      series: GAME_OF_THRONES_SERIES,
+    },
+  )
+}
+
+describe('a map with no route', () => {
+  it('gives a covered place no stop on the map, and only counts them', () => {
+    drawThrones(fogged)
+
+    expect(within(stops()).getAllByRole('link')).toHaveLength(2)
+    expect(within(stops()).queryAllByRole('button')).toHaveLength(0)
+    expect(within(stops()).getAllByRole('listitem')).toHaveLength(2)
+    expect(screen.getByText('2 stops under fog')).toBeInTheDocument()
+    expect(
+      screen.getAllByRole('img', {
+        name: 'Map of the places. Stop 2 of 4. King’s Landing. 2 stops under fog',
+      }),
+    ).toHaveLength(1)
+  })
+
+  it('moves the keys between the open stops alone', async () => {
+    const user = userEvent.setup()
+    drawThrones(fogged)
+
+    const links = within(stops()).getAllByRole('link')
+
+    expect(links.map((link) => link.tabIndex)).toStrictEqual([-1, 0])
+
+    // Past the last open stop there is nothing to reach: End stays on it.
+    links[0]?.focus()
+    await user.keyboard('{End}')
+
+    expect(links[1]).toHaveFocus()
+    expect(links[1]).toHaveAttribute('tabindex', '0')
+
+    await user.keyboard('{ArrowRight}')
+
+    expect(links[1]).toHaveFocus()
+  })
+
+  it('names the regions the page sent, and no other', () => {
+    const { container } = drawThrones([])
+
+    expect(container).toHaveTextContent('The North')
+    expect(container).not.toHaveTextContent('The Crownlands')
+  })
+
+  it('labels a stop’s peek with the words the page sent', async () => {
+    const user = userEvent.setup()
+    drawThrones([])
+
+    await user.tab()
+    await user.keyboard('{Home}')
+
+    expect(peek()).toHaveTextContent('The North · Castle')
+  })
+
+  it('offers the way back to the reader’s season in its own words', async () => {
+    const user = userEvent.setup()
+    drawThrones([])
+
+    await user.click(screen.getByRole('button', { name: 'See all' }))
+
+    expect(screen.getByRole('button', { name: 'Your season' })).toBeEnabled()
+    expect(screen.queryByText(/saga/iu)).not.toBeInTheDocument()
   })
 })
 

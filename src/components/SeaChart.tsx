@@ -56,18 +56,19 @@ import { useT } from '~/i18n/LocaleContext'
  */
 export function SeaChart(props: SeaChartProps): ReactElement {
   const t = useT()
-  const { bookmark, covered, lit, open, regions, sagas, seas, ships } = props
+  const { bookmark, covered, lit, open, regions, sagas, seas, ships, words } =
+    props
   const orientation = useChartOrientation(props.served)
   const world = useMapWorld()
   // The picks only light stops: a keystroke must not place the names again.
   const drawn = useMemo(
     () =>
       modelOf(
-        { bookmark, covered, open, regions, sagas, seas, ships },
+        { bookmark, covered, open, regions, sagas, seas, ships, words },
         t,
         world,
       ),
-    [bookmark, covered, open, regions, sagas, seas, ships, t, world],
+    [bookmark, covered, open, regions, sagas, seas, ships, t, words, world],
   )
   const model = useMemo(() => ({ ...drawn, lit: lit ?? null }), [drawn, lit])
 
@@ -307,6 +308,7 @@ function Peek({ index, model, ...rest }: RoutePeekProps): null | ReactElement {
         port={port}
         seas={model.seas}
         stage={stage}
+        words={model.words}
         {...rest}
       />
     )

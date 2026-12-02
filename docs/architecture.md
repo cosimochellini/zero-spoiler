@@ -619,6 +619,12 @@ legal page's own copy (`legal.ts`, beside it) ship with the legal page alone.
 Copy rules live in the
 [tone-of-voice skill](../.claude/skills/tone-of-voice/SKILL.md).
 
+Game of Thrones' map (on since #1736) holds no region of its own: the server
+sends the outline of each region a reached place lies in (`regionShapesFor` on
+its archive, `src/data/series/game-of-thrones/map`), named from the series' own
+place words (`wordsOf`), and no other; the sea is named and never drawn. The map
+has no route, so a covered place has no stop on it, only the count under it.
+
 ## Extending the archive boundary
 
 - Describe a new server function once, as an entry of `ENDPOINTS` in

@@ -21,6 +21,10 @@ const WORLDS: Partial<Record<string, () => Promise<MapWorld>>> = {
     const { MAP } = await import('./one-piece')
     return MAP
   },
+  'game-of-thrones': async () => {
+    const { MAP } = await import('./game-of-thrones')
+    return MAP
+  },
 }
 
 /** Loading worlds once each, and reading the ones loaded. */
