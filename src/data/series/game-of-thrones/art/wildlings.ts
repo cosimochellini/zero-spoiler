@@ -362,8 +362,61 @@ const JARL_ROPE: Stroke[] = [
 ]
 
 /**
- * The wildlings of the second season (#1474) and the third (#1646), keyed
- * by record id.
+ * Mag the Mighty: the mammoth he rides, side on, its tusks the accent, its
+ * pelt hanging in `soft` strands and its far flank hatched. He leads the
+ * giants into Mance's camp on their mammoths in Jon II (chapter 159), where
+ * Tormund names him (A Wiki of Ice and Fire, Mag Mar Tun Doh Weg, citing
+ * Chapter 15), and rides one up to the gate of Castle Black in "The
+ * Watchers on the Wall" (episode 39; Game of Thrones Wiki, Mag Mar Tun Doh
+ * Weg, GOT409). The drawing is the giant as the books open him, alive.
+ */
+const MAMMOTH: Stroke[] = [
+  {
+    d: 'M20 100 Q20 76 36 66 Q52 56 74 58 Q86 44 104 46 Q122 48 128 66 Q132 80 126 92 Q122 100 120 108 L118 150 H106 L104 124 Q82 130 56 126 L52 150 H40 L38 122 Q22 116 20 100 Z',
+  },
+  { d: 'M126 90 Q134 112 130 132 Q128 144 136 148' },
+  { d: 'M118 102 Q122 136 146 132 Q160 128 158 106', role: 'accent' },
+  { d: 'M112 106 Q114 128 130 130', role: 'soft' },
+  {
+    d: 'M26 112 l-2 10 M34 118 l-1 10 M46 122 l0 10 M68 128 l0 10 M80 128 l0 10 M98 126 l1 10',
+    role: 'soft',
+  },
+  { d: 'M60 126 L62 150 H54 M94 126 L92 150 H84', role: 'soft' },
+  {
+    d: 'M38 74 l6 -4 M36 90 l6 -4 M40 106 l6 -4 M56 70 l6 -4',
+    role: 'ambient',
+  },
+  shadow(78, 156, 56),
+]
+
+/**
+ * The iron gate of the tunnel under the Wall, shut in its arch of ice, the
+ * bars the accent, the ice blocks `soft` and the dark beyond the arch
+ * hatched: the gate Mag goes into and never comes out of. Both his stages
+ * draw it.
+ */
+const SHUT_GATE: Stroke[] = [
+  { d: 'M20 150 V70 Q20 26 80 26 Q140 26 140 70 V150' },
+  { d: 'M30 150 V72 Q30 36 80 36 Q130 36 130 72 V150', role: 'soft' },
+  {
+    d: 'M44 50 V150 M62 40 V150 M80 37 V150 M98 40 V150 M116 50 V150',
+    role: 'accent',
+  },
+  { d: 'M32 76 H128 M31 112 H129' },
+  {
+    d: 'M20 56 H30 M20 96 H30 M20 132 H30 M130 56 H140 M130 96 H140 M130 132 H140 M44 28 L48 37 M116 28 L112 37',
+    role: 'soft',
+  },
+  {
+    d: 'M12 64 l6 -4 M12 88 l6 -4 M12 112 l6 -4 M142 64 l6 -4 M142 88 l6 -4 M142 112 l6 -4',
+    role: 'ambient',
+  },
+  { d: 'M6 150 H154', role: 'ambient', dashed: true },
+]
+
+/**
+ * The wildlings of the second season (#1474), the third (#1646) and the
+ * fourth stage's Mag the Mighty (#1760), keyed by record id.
  */
 export const WILDLING_DRAWINGS = {
   'craster': CRASTER_AXE,
@@ -377,6 +430,7 @@ export const WILDLING_DRAWINGS = {
   'dalla': DALLA_BRAZIER,
   'val': VAL_BRAID,
   'jarl': JARL_ROPE,
+  'mag-the-mighty': MAMMOTH,
 } satisfies Drawings
 
 /** The wildlings drawn again later in the story. */
@@ -530,5 +584,16 @@ export const wildlingsRedrawn: Redrawings = {
         { d: 'M10 152 H150', role: 'ambient', dashed: true },
       ],
     },
+  ],
+  // #1760: the fourth stage's Wall and beyond cast.
+  'mag-the-mighty': [
+    // The show kills him in "The Watchers on the Wall" (episode 39) and
+    // names him only in "The Children" (episode 40), his gate, where Mance
+    // asks after the giant who went into the gate and never came out. The
+    // show opens him dead, so its stage sits at his gate (#1683); the books
+    // kill him in the tunnel on Donal Noye's sword in Jon VIII (chapter
+    // 208), and that stage is theirs.
+    { episode: 40, chapter: 208, source: 'episode', value: SHUT_GATE },
+    { episode: 40, chapter: 208, source: 'chapter', value: SHUT_GATE },
   ],
 }
