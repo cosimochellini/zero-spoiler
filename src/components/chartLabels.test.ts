@@ -143,4 +143,29 @@ describe('the names on the chart', () => {
       }
     },
   )
+
+  // Points that share a row or a column, or stand on one another, are where
+  // a clash holds at every scale or at a bound exactly (#1736).
+  it.each(['across', 'down'] as const)(
+    'places names on a coarse grid %s exactly as box-by-box placement does',
+    (orientation) => {
+      const random = randomFrom(11)
+      for (let layout = 0; layout < 12; layout++) {
+        const spots: NameSpot[] = Array.from({ length: 110 }, () => ({
+          at: {
+            x: 40 * Math.floor(random() * 40),
+            y: 40 * Math.floor(random() * 20),
+          },
+          length: 1 + Math.floor(random() * 24),
+          side: SIDES[Math.floor(random() * SIDES.length)] ?? null,
+          upright: random() < 0.1,
+        }))
+        const dots = spots.slice(0, 95).map((spot) => spot.at)
+
+        expect(scalesOf(spots, dots, orientation)).toStrictEqual(
+          slowScalesOf(spots, dots, orientation),
+        )
+      }
+    },
+  )
 })

@@ -11,7 +11,7 @@ import { FIRST_CHAPTER, FIRST_EPISODE } from '~/lib/progress/episode'
 import type { Gated, Source } from '~/lib/progress/spoiler'
 import type { Stroke } from '~/lib/view/records'
 import { ACCENT_EXCEPTIONS } from '~/test/accents'
-import { LOADED_SERIES } from '~/test/series'
+import { LOADED_SERIES, loadedSeries } from '~/test/series'
 
 import { SERIES } from '.'
 
@@ -32,16 +32,38 @@ describe('the series list', () => {
     expect(slugs.size).toBe(SERIES.length)
   })
 
-  it('draws the world map only for a series its copy labels', () => {
-    // The map's peeks print a place's form from the copy and its sea from
-    // the names the page came with (`seas`); a series with words of its own
-    // would see their raw ids there.
+  it('draws the world map only for a series whose map can label every place', () => {
+    // The map's peeks print a place's region and form, and its regions'
+    // names. A series its copy labels prints its forms from the copy and
+    // its seas from the names the page came with (`seas`). A series with
+    // words of its own prints them from the labels the page came with
+    // (`words`, #1736), and names the regions the server sends from them:
+    // it needs a label in every locale for every word its places use, or
+    // the map would print a raw id.
     const mapped = SERIES.filter(({ description }) => {
       return description.features.worldMap
     })
 
+    expect(mapped.length).toBeGreaterThan(0)
+
     for (const { placeWords, slug } of mapped) {
-      expect(placeWords.dictionary, slug).toBe(true)
+      if (placeWords.dictionary) {
+        continue
+      }
+      const { archive } = loadedSeries(slug)
+
+      expect(archive.places.length, slug).toBeGreaterThan(0)
+
+      for (const place of archive.places) {
+        const dossier = archive.placeDossierOf(place)
+        const region = placeWords.regions[dossier?.region ?? '']
+        const form = placeWords.forms[dossier?.form ?? '']
+
+        expect(
+          LOCALES.flatMap((locale) => [region?.[locale], form?.[locale]]),
+          `${slug} ${place.id}`,
+        ).not.toContainEqual(undefined)
+      }
     }
   })
 })

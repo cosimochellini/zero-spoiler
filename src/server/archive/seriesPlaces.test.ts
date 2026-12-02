@@ -183,10 +183,27 @@ describe('Hunter x Hunter’s place words', () => {
 })
 
 describe('the world map', () => {
-  it('is drawn for One Piece alone', () => {
+  // Hunter x Hunter gets none for now (owner, #1732).
+  it('is drawn for One Piece and Game of Thrones alone', () => {
     expect(
       SERIES.filter(({ description }) => description.features.worldMap),
-    ).toMatchObject([{ slug: 'one-piece' }])
+    ).toMatchObject([{ slug: 'one-piece' }, { slug: 'game-of-thrones' }])
+  })
+
+  it('names Game of Thrones’ regions with the regions it sends, not as seas', async () => {
+    const thrones = await filedArchiveOf('game-of-thrones')
+    const page = placesPage(readerAt(thrones))
+
+    expect(page).not.toHaveProperty('seas')
+    expect(page).toHaveProperty('words')
+
+    const regions = page.regions ?? []
+    const labels = page.words?.regions ?? {}
+
+    expect(regions.length).toBeGreaterThan(0)
+    expect(regions.map(({ id, name }) => [id, name])).toStrictEqual(
+      regions.map(({ id }) => [id, labels[id]]),
+    )
   })
 
   it('leaves One Piece’s pages unlabelled but for its seas’ names', async () => {

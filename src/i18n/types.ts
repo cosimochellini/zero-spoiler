@@ -17,6 +17,7 @@ export type CommonKey =
   | 'characters.count'
   | 'characters.featuredLede'
   | 'characters.sectionFogged'
+  | 'chart.seeSaga'
   | 'credits.coverage'
   | 'credits.otherTerms'
   | 'credits.source.wiki-en'

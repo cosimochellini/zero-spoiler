@@ -153,9 +153,6 @@ export function scalesOf(
   return placed.map(({ from }) => from)
 }
 
-/** The scales tried, the closest zoom first. */
-const DOWNWARD = SCALES.toReversed()
-
 /** A name already placed, and the least scale it is shown from. */
 interface PlacedName {
   from: number
@@ -168,22 +165,140 @@ interface LeastForOptions {
   placed: PlacedName[]
 }
 
+/** How far a computed bound is widened, so rounding never hides a clash. */
+const SLACK = 1e-9
+
+/** The scales, as a range of their indices in `SCALES`, low to high. */
+interface ScaleRange {
+  high: number
+  low: number
+}
+
 /**
- * The least scale one name stands clear from: the step past its last clash
- * with another stop's dot or a name before it, shown there.
+ * The open range of scales one axis of two boxes overlaps on: `|d·s + c| <
+ * reach`, widened a hair. All of them when the points line up on it and
+ * the boxes overlap; `null` when none.
  */
-function leastFor(name: Obstacle, { others, placed }: LeastForOptions): number {
-  for (const scale of DOWNWARD) {
-    const clash =
-      others.some((dot) => overlapAt(name, dot, scale))
-      || placed.some(
-        (other) => other.from <= scale && overlapAt(name, other.name, scale),
-      )
-    if (clash) {
-      const from = scale * STEP
-      return from > MOST ? Infinity : from
+function axisRange(d: number, c: number, reach: number): Interval | null {
+  if (d === 0) {
+    return Math.abs(c) < reach + SLACK ?
+        { from: -Infinity, to: Infinity }
+      : null
+  }
+  const a = (-reach - c) / d
+  const b = (reach - c) / d
+  const from = Math.min(a, b)
+  const to = Math.max(a, b)
+  const slack = SLACK * (1 + Math.abs(from) + Math.abs(to))
+
+  return { from: from - slack, to: to + slack }
+}
+
+/** An interval of scales, open at both ends. */
+interface Interval {
+  from: number
+  to: number
+}
+
+/** The first index whose scale is above `value`. */
+function firstAbove(value: number): number {
+  let low = 0
+  let high = SCALES.length
+  while (low < high) {
+    const middle = (low + high) >> 1
+    if ((SCALES[middle] ?? Infinity) > value) {
+      high = middle
+    } else {
+      low = middle + 1
     }
   }
 
-  return LEAST
+  return low
+}
+
+/**
+ * The scales at which two boxes may overlap, as indices into `SCALES`: a
+ * superset of the scales `overlapAt` holds at, which only the exact test
+ * then decides. `null` when there are none.
+ */
+function rangeOf(a: Obstacle, b: Obstacle): null | ScaleRange {
+  const x = axisRange(
+    a.drawn.x - b.drawn.x,
+    a.box.x - b.box.x,
+    (a.box.width + b.box.width) * HALF,
+  )
+  const y =
+    x === null ? null : (
+      axisRange(
+        a.drawn.y - b.drawn.y,
+        a.box.y - b.box.y,
+        (a.box.height + b.box.height) * HALF,
+      )
+    )
+  if (x === null || y === null) {
+    return null
+  }
+  const low = firstAbove(Math.max(x.from, y.from))
+  // The last index below the upper bound.
+  const high = firstAbove(Math.min(x.to, y.to)) - 1
+
+  return low > high ? null : { high, low }
+}
+
+/** The index to beat, and the least scale an obstacle is shown from. */
+interface ClashOptions {
+  floor: number
+  least: number
+}
+
+/**
+ * The highest index of `SCALES`, above `floor`, at which a name clashes
+ * with one obstacle shown from `least`: `floor` when it clashes at none
+ * above it. Only the scales its range can hold are tried, each with the
+ * exact test, so the answer is the one a scan of every scale gives.
+ */
+function lastClash(
+  name: Obstacle,
+  obstacle: Obstacle,
+  { floor, least }: ClashOptions,
+): number {
+  const range = rangeOf(name, obstacle)
+  if (range === null) {
+    return floor
+  }
+  for (
+    let index = range.high;
+    index > Math.max(range.low - 1, floor);
+    index--
+  ) {
+    const scale = SCALES[index] ?? Infinity
+    if (least <= scale && overlapAt(name, obstacle, scale)) {
+      return index
+    }
+  }
+
+  return floor
+}
+
+/**
+ * The least scale one name stands clear from: the step past its last clash
+ * with another stop's dot or a name before it, shown there. Each obstacle's
+ * clashes are an interval of scales, so only the scales in it are tried
+ * (#1736): the same answer as trying every scale with every obstacle, at a
+ * fraction of the work.
+ */
+function leastFor(name: Obstacle, { others, placed }: LeastForOptions): number {
+  let last = -1
+  for (const dot of others) {
+    last = lastClash(name, dot, { floor: last, least: -Infinity })
+  }
+  for (const other of placed) {
+    last = lastClash(name, other.name, { floor: last, least: other.from })
+  }
+  if (last === -1) {
+    return LEAST
+  }
+  const from = (SCALES[last] ?? Infinity) * STEP
+
+  return from > MOST ? Infinity : from
 }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { MAP } from '~/components/maps/game-of-thrones'
+import { THRONES_MAP as MAP } from '~/components/maps/game-of-thrones'
 import { GAME_OF_THRONES_ARCHIVE as ARCHIVE } from '~/data/series/game-of-thrones/archive'
 import type { Entity } from '~/data/types'
 import type { MapPoint } from '~/lib/view/map'

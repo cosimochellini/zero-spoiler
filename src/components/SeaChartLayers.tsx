@@ -20,7 +20,7 @@ import {
 import { Here, RegionNames, SagaNames, Spot } from '~/components/SeaChartPins'
 import { Button } from '~/components/ui/Button'
 import type { ChartZoom } from '~/components/useChartZoom'
-import { useT } from '~/i18n/LocaleContext'
+import { useSeriesT, useT } from '~/i18n/LocaleContext'
 import type { StopView } from '~/lib/view/places'
 
 /**
@@ -117,6 +117,8 @@ export interface ZoomButtonsProps extends Pick<
 /**
  * Under the chart across: how the window moves, then + and −, and the
  * switch between the whole chart and the reader's saga, with a bookmark.
+ * Each series words that switch itself (`chart.seeSaga`): Game of Thrones
+ * has seasons, not sagas.
  */
 export function ZoomButtons({
   isIn,
@@ -126,7 +128,7 @@ export function ZoomButtons({
   toggle,
   zoomBy,
 }: ZoomButtonsProps): null | ReactElement {
-  const t = useT()
+  const t = useSeriesT()
   if (!shown) {
     return null
   }
