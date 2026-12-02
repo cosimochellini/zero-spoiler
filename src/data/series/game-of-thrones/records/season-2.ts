@@ -2693,11 +2693,11 @@ export const season2: ThronesSaga = {
           },
         },
         // Stage 4 (#1753): the crown makes him a Bolton. In "The Mountain
-        // and the Viper" (episode 38) Roose hands him a royal decree: "you
-        // are Ramsay Bolton, son of Roose Bolton" (a fan transcript, an owner
-        // check; the Game of Thrones Wiki tells it in narration); in Jaime IX of A Storm of
-        // Swords (chapter 216) King Tommen signs, before the small council,
-        // the papers that legitimise Ramsay Snow (A Wiki of Ice and Fire,
+        // and the Viper" (episode 38) Roose hands him a decree under the
+        // royal seal that makes him a Bolton (Game of Thrones Wiki, the
+        // episode's synopsis and notes); in Jaime IX of A Storm of Swords
+        // (chapter 216) King Tommen signs, before the small council, the
+        // papers that legitimise Ramsay Snow (A Wiki of Ice and Fire,
         // Chapter 72). The record keeps the id and name it opens with.
         {
           episode: 38,

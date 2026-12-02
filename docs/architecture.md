@@ -460,10 +460,9 @@ books' arrest between Jaime VII and IX, start Podrick Payne's road with her,
 which the books tell in Brienne II of _A Feast for Crows_ (site chapter 235,
 #852), and turn Steelshanks Walton's escort back to the Dreadfort.
 
-The Dreadfort (#1753) adds Tansy, the show's alone, Walda Frey and Ralf Kenning,
-the stage's first records in the show, whose book gates sit in _A Dance with
-Dragons_ (site chapters 292 and 304, #852). It legitimises Ramsay Snow as Ramsay
-Bolton at episode 38 and chapter 216, gives Theon Greyjoy the name Reek, Game of
+The Dreadfort (#1753) files no record of its own: its new names are given by a
+lawful source only past the stage. It legitimises Ramsay Snow as Ramsay Bolton
+at episode 38 and chapter 216, gives Theon Greyjoy the name Reek, Game of
 Thrones' first `epithet`, and his embassy to Moat Cailin, and gives Myranda
 Ramsay's bed and House Bolton in the show. Ramsay and Theon keep the id and name
 they open with.
@@ -706,15 +705,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 373                                                                                     |
-| Characters             | 266                                                                                     |
+| Records                | 370                                                                                     |
+| Characters             | 263                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 377, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 374, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1315                                                                                    |
-| Affiliation steps      | 314                                                                                     |
-| Status steps           | 483                                                                                     |
+| Dated timelines        | 1309                                                                                    |
+| Affiliation steps      | 311                                                                                     |
+| Status steps           | 480                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->

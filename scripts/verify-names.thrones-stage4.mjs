@@ -16,8 +16,6 @@ import { characters } from './verify-names.thrones.mjs'
 export const THRONES_STAGE_4_TITLES = {
   // #1749, the fourth stage's Eyrie cast.
   'oswell-kettleblack': characters('Oswell Kettleblack'),
-  // #1753, the fourth stage's Dreadfort cast.
-  'walda-frey': characters('Walda Frey'),
 }
 
 /**
@@ -29,9 +27,4 @@ export const THRONES_STAGE_4_KEPT = {
   // #1747, the fourth stage's King's Landing cast. No Italian Wikipedia
   // entry: the name stays as it is until the Mondadori form is checked.
   'taena-merryweather': 'Taena Merryweather',
-  // #1753, the fourth stage's Dreadfort cast. Italian Wikipedia has no entry
-  // for either: Tansy is the show's alone, and Ralf Kenning stays as he is
-  // until the Mondadori form is checked.
-  'tansy': 'Tansy',
-  'ralf-kenning': 'Ralf Kenning',
 }
