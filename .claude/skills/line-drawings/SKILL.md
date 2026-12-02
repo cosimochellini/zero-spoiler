@@ -295,9 +295,13 @@ A series' world map is line art of the same hand: Game of Thrones' regions in
 `src/data/series/game-of-thrones/map/regions.ts` (#1734). One Piece's sea
 chart is Oda's world, set by the owner (#728), and keeps its own geometry.
 
-- **Your own drawing.** Draw the coasts by eye, loose and recognisable, never
+- **Your own drawing.** Draw the coasts by eye, recognisable and never
   surveyed. No map from the books, the show or a wiki goes under your shapes,
   as a trace or as a grid to copy points from (owner, #1732).
+- **Detailed, freehand coasts.** Each coast is many points, a few px apart,
+  with its bays, capes, estuaries and islands, so it reads as a shore drawn
+  by hand and not as a box (owner, #1791). The continents keep their natural
+  proportions: no stretch to fill the box.
 - **The house stroke and tints.** A region carries its `kind`, and the engine
   draws it in the house style: land walled in the red-tinted `wall`, the sea
   in waves, the fog as cloud (`SeaChartDrawing.tsx`, `SeaChartWorld.styles.ts`).
