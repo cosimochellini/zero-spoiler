@@ -38,11 +38,8 @@ Counts: 0 filed, 0 pending, the rest omitted; 3 earlier records stepped.
 None. Every Dornish name of the stage's scenes is a bit part, only mentioned, or
 not named in speech in the pages read (see Omitted). Because the group files no
 record, the season-4 heading frame's episode row stays at `season-3` / `ocher`,
-and `leads['season-4']` waits too: the archive lists a season's leads only once
-the season files a record
-(`files each arc’s leads as distinct characters of the same archive`). Once
-#1783 lands Taena Merryweather, `oberyn-martell` and `gregor-clegane` can join
-the row.
+and `oberyn-martell` and `gregor-clegane` join `leads['season-4']` now that
+#1783 has filed the season's first record (Taena Merryweather).
 
 ## Earlier records stepped
 
@@ -69,10 +66,11 @@ Steps in the module that first filed each, as episode / site chapter.
   Children", where Cersei dismisses Pycelle and sets Qyburn to save Gregor). The
   books tell it past the stage, in Cersei II of _A Feast for Crows_ (chapter 7,
   site 233: Cersei has him examine the dying Gregor and gives him gold, A Wiki
-  of Ice and Fire's Qyburn page), so that pin stays (#852). Unverified: the
-  chapter page itself was not read; Cersei I (229), where he is brought to her
-  to examine Tywin's body, is a lower candidate. Owner check: "Two Swords" (31)
-  already has him fit Jaime's golden hand for Cersei.
+  of Ice and Fire's Qyburn page and the cached chapter page, whose synopsis has
+  Cersei agree to his request about Gregor), so that pin stays (#852). Cersei I
+  (229), where he is brought to her to examine Tywin's body, is a lower
+  candidate. Owner check: "Two Swords" (31) already has him fit Jaime's golden
+  hand for Cersei.
 
 Not stepped:
 
