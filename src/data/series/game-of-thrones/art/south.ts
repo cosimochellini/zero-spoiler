@@ -878,6 +878,18 @@ const LITTLE_CROWN =
   'M48 58 L49 46 L54 52 L59 42 L64 52 L69 46 L70 58 Q59 62 48 58'
 
 /**
+ * Tommen Baratheon's crown in 3/4, sitting on the dome of his applecake: a
+ * plain gold band, its far rim and five points, the near end of the band
+ * hatched. The points are the accent.
+ */
+const TOMMEN_CROWN: Stroke[] = [
+  { d: 'M46 82 V91 Q64 97 82 91 V82 Q64 88 46 82' },
+  { d: 'M46 82 Q64 76 82 82', role: 'soft' },
+  { d: 'M46 82 L48 66 L56 84.5 L64 62 L72 84.5 L80 66 L82 82', role: 'accent' },
+  { d: 'M74 88 l4 -3 M78 87 l3 -3', role: 'ambient' },
+]
+
+/**
  * A stag lying on its side on the ground, its neck slack and its head down,
  * the antlers flat behind it.
  */
@@ -1125,9 +1137,26 @@ export const southRedrawn: Redrawings = {
     },
   ],
   'tommen-baratheon': [
+    // The crown set on the applecake, the accent moved from the glaze to
+    // its points: he is king after Joffrey, crowned by the High Septon in
+    // "First of His Name" (episode 35). A Storm of Swords tells no crowning
+    // on the page; Jaime IX (chapter 216) is the first chapter to call him
+    // King Tommen, the pin of his role step (#1747). Crowns count (owner,
+    // #1286).
+    {
+      episode: 35,
+      chapter: 216,
+      value: [
+        ...APPLECAKE.slice(0, 3),
+        ...softened(APPLECAKE.slice(3, 4)),
+        ...APPLECAKE.slice(4),
+        ...TOMMEN_CROWN,
+      ],
+    },
     // The plate upside down, the cake rolled off on its side and the apple
-    // away, the glaze gone out and the cake taking the accent: he falls from
-    // a window of the Red Keep in "The Winds of Winter" (episode 60). The
+    // away, the glaze gone out and the cake taking the accent, the crown
+    // set down whole on the plate: he lays his crown down and falls from a
+    // window of the Red Keep in "The Winds of Winter" (episode 60). The
     // show's alone (the books leave him alive); chapter 344 orders it.
     {
       episode: 60,
@@ -1135,7 +1164,7 @@ export const southRedrawn: Redrawings = {
       source: 'episode',
       value: [
         { d: 'M62 152 Q66 138 92 136 Q118 138 122 152 Z' },
-        { d: ellipse(92, 140, 13, 2.5), role: 'soft' },
+        ...moved(softened(TOMMEN_CROWN.slice(0, 3)), 'translate(28 43)'),
         ...moved(
           [
             { ...APPLECAKE_TOP, role: 'accent' },
