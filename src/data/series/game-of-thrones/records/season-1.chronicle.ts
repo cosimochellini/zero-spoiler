@@ -5121,6 +5121,63 @@ export const season1Chronicles = {
         en: 'At the small council Petyr agrees to go to the Eyrie, marry [[lysa-arryn|Lysa Arryn]] and, once he is her consort, deliver the Vale into [[tywin-lannister|Tywin]]’s hands. He is to leave within a day, so [[tyrion-lannister|Tyrion]] becomes master of coin. Tyrion warns his family not to trust him, but Tywin answers that Petyr has proved his loyalty: only days ago he told them of a Tyrell plot to take [[sansa-stark|Sansa]] to Highgarden and wed her to Willas.',
       },
     ),
+    // Stage 4, the Eyrie (#1773).
+    onScreen(
+      [34, 205],
+      { it: 'Un compenso mai pagato', en: 'A fee unpaid' },
+      {
+        it: 'Petyr aspetta su una nave al largo [[sansa-stark|Sansa Stark]], che ser [[dontos-hollard|Dontos]] porta fuori da Approdo del Re la notte in cui muore il re. Invece di pagare Dontos, lo fa uccidere a colpi di balestra. Sulla nave Sansa accusa Petyr dell’omicidio di [[joffrey-baratheon|Joffrey]]. Petyr le ricorda di essere stato lontano per settimane, ma ammette che il marito di lei, [[tyrion-lannister|Tyrion]], è innocente e che l’arma del delitto era la collana regalata a Sansa da Dontos. Petyr non era alle nozze, perciò nessuno lo sospetterà. Il re era un alleato troppo imprevedibile, spiega, e la morte del re era un dono per dei nuovi amici che la volevano molto.',
+        en: 'Petyr waits on a ship off the coast for [[sansa-stark|Sansa Stark]], whom Ser [[dontos-hollard|Dontos]] brings out of King’s Landing the night the king dies. Instead of paying Dontos, he has Dontos killed with crossbows. On the ship Sansa accuses Petyr of [[joffrey-baratheon|Joffrey]]’s murder. Petyr reminds her that he has been away for weeks, but admits that her husband, [[tyrion-lannister|Tyrion]], is innocent and that the necklace Dontos gave her was the murder weapon. Petyr was not at the wedding, so no one will suspect him. The king was too unpredictable an ally, he says, and the king’s death was a gift to new friends who wanted it very much.',
+      },
+    ),
+    onScreen(
+      [35, 212],
+      { it: 'Le nozze al Nido dell’Aquila', en: 'The wedding at the Eyrie' },
+      {
+        it: 'Petyr fa passare [[sansa-stark|Sansa]] dalla Porta Insanguinata come Alayne, una propria nipote, con i capelli ramati coperti. Al Nido dell’Aquila, appena [[lysa-arryn|Lysa Arryn]] resta sola con lui, pretende di sposarlo subito. Gli ricorda di aver avvelenato il vino del marito, Jon Arryn, e di aver scritto alla sorella [[catelyn-stark|Catelyn]] accusando i Lannister, tutto per amore di Petyr. Petyr non riesce a rimandare: un septon e i testimoni aspettano già alla porta. Si sposano quella notte. In seguito Lysa, gelosa, chiede a Sansa se è andata a letto con Petyr, e si calma solo quando Sansa giura di no.',
+        en: 'Petyr brings [[sansa-stark|Sansa]] through the Bloody Gate as Alayne, his niece, with her auburn hair covered. At the Eyrie, as soon as [[lysa-arryn|Lysa Arryn]] is alone with him, she insists on marrying him at once. She reminds him that she poisoned the wine of her husband, Jon Arryn, and wrote to her sister [[catelyn-stark|Catelyn]] blaming the Lannisters, all out of love for Petyr. Petyr cannot put her off: a septon and witnesses are already waiting at the door. They wed that night. Later Lysa, jealous, asks Sansa whether she has slept with Petyr, and calms down only when Sansa swears she has not.',
+      },
+    ),
+    onScreen(
+      [37, 224],
+      { it: 'Un bacio nella neve', en: 'A kiss in the snow' },
+      {
+        it: 'Petyr vede [[sansa-stark|Sansa]] schiaffeggiare [[robin-arryn|Robin]], che le ha distrutto il castello di neve, e promette di occuparsi di [[lysa-arryn|Lysa]], che avrebbe dovuto educare il figlio da tempo. Dice a Sansa che avrebbe dovuto essere lui il padre di lei, e che lei è più bella della madre; poi la bacia. Lysa li vede. Quando Lysa fa chiamare Sansa davanti alla Porta della Luna e minaccia di gettarla di sotto, Petyr giura che manderà via la ragazza. Lysa lascia andare Sansa e lo abbraccia. Petyr le dice di aver amato una sola donna, la sorella di Lysa, [[catelyn-stark|Catelyn]], e spinge Lysa giù dalla Porta della Luna.',
+        en: 'Petyr sees [[sansa-stark|Sansa]] slap [[robin-arryn|Robin]] for wrecking her snow castle, and promises to deal with [[lysa-arryn|Lysa]], who should have disciplined the boy long ago. He tells Sansa he should have been her father and that she is more beautiful than her mother, and kisses her. Lysa sees the kiss. When she has Sansa at the Moon Door and threatens to throw her through it, Petyr swears he will send the girl away. Lysa lets Sansa go and embraces him. Petyr tells his wife he has only ever loved one woman, Lysa’s sister, [[catelyn-stark|Catelyn]], and pushes Lysa out of the Moon Door.',
+      },
+    ),
+    onScreen(
+      [38, 236],
+      { it: 'Le domande dei signori', en: 'The lords’ questions' },
+      {
+        it: 'Lord [[yohn-royce|Yohn Royce]], lady [[anya-waynwood|Anya Waynwood]] e un cavaliere della Valle interrogano Petyr sulla morte di [[lysa-arryn|Lysa]], avvenuta così presto dopo le nozze. Petyr sostiene che Lysa si sia tolta la vita, ma i tre non gli credono, perché lei era devota al figlio. Fanno chiamare l’unica altra testimone, la ragazza che Petyr chiama sua nipote, Alayne. [[sansa-stark|Sansa]] rivela chi è e conferma la versione di Petyr, cambiando solo qualche dettaglio, e i signori si convincono. Più tardi Petyr le chiede perché abbia mentito per lui; lei risponde che sa che cosa vuole Petyr. Poi Petyr parte per un giro della Valle con [[robin-arryn|Robin]], e Sansa, con i capelli ormai scuri, va con loro.',
+        en: 'Lord [[yohn-royce|Yohn Royce]], Lady [[anya-waynwood|Anya Waynwood]] and a knight of the Vale question Petyr about the death of [[lysa-arryn|Lysa]], so soon after the wedding. Petyr says she took her own life, but the three do not believe him, since she was devoted to her son. They send for the only other witness, the girl Petyr calls his niece, Alayne. [[sansa-stark|Sansa]] reveals who she is and backs Petyr’s account, changing only a few details, and the lords are convinced. Later Petyr asks her why she lied for him; she says she knows what he wants. Then Petyr leaves on a tour of the Vale with [[robin-arryn|Robin]], and Sansa, her hair now dark, goes with them.',
+      },
+    ),
+    inBooks(
+      [33, 205],
+      { it: 'Nessun movente', en: 'No motive' },
+      {
+        it: 'Petyr aspetta a bordo di una nave nella baia quando un uomo porta in barca [[sansa-stark|Sansa Stark]] e ser [[dontos-hollard|Dontos]] da Approdo del Re, la notte in cui muore il re. Dontos chiede i diecimila dragoni che gli erano stati promessi; Petyr lo fa colpire dai balestrieri, e la barca viene data alle fiamme con il corpo. Petyr dice a Sansa che quel buffone l’avrebbe venduta alla regina. Racconta di aver scritto lui il vecchio biglietto che la mandò nel parco degli dèi, e di aver voluto i nani giostratori al banchetto. Quando Sansa gli chiede perché volesse morto il re, risponde di non aver avuto alcun movente: per confondere i nemici, a volte bisogna fare mosse senza scopo. Sansa poteva essere figlia di Petyr, dice lui, perciò deve proteggerla.',
+        en: 'Petyr waits aboard a ship in the bay when a man rows [[sansa-stark|Sansa Stark]] and Ser [[dontos-hollard|Dontos]] out from King’s Landing on the night the king dies. Dontos asks for the ten thousand dragons he was promised; Petyr has crossbowmen shoot him, and the skiff is set on fire with the body in it. Petyr tells Sansa the fool would have sold her to the queen. He wrote the note that once brought her to the godswood, he says, and he arranged the dwarf jousters at the feast. Asked why he would want the king dead, he answers that he had no motive: keeping his foes confused sometimes means making moves with no purpose. She could have been his daughter, he says, so he must look after her.',
+      },
+    ),
+    inBooks(
+      [35, 212],
+      { it: 'Nozze alla torre', en: 'A wedding at the tower' },
+      {
+        it: 'Petyr porta [[sansa-stark|Sansa]] non a casa ma nella Valle. Alla sua piccola torre nelle Dita le dà il nome di Alayne Stone, perché nessuno la riconosca. Le fa osservare [[oswell-kettleblack|Oswell]] finché lei non capisce che è il padre dei Kettleblack, e la porta a scoprire che ad avvelenare il re è stata [[olenna-tyrell|lady Olenna]], con una pietra della reticella di Sansa. Petyr ha organizzato tutto con Olenna, che ha conosciuto mentre trattava l’alleanza tra i Tyrell e i Lannister. Poi arriva [[lysa-arryn|Lysa Arryn]], che pretende di sposarlo subito, lì alla torre: vuole un altro figlio da lui. Il mattino dopo Petyr dice a Sansa che Lysa sa chi è lei.',
+        en: 'Petyr takes [[sansa-stark|Sansa]] not home but to the Vale. At his small tower in the Fingers he gives her the name Alayne Stone, so that no one will know her. He has her look at [[oswell-kettleblack|Oswell]] until she knows him for the Kettleblacks’ father, and leads her to work out that [[olenna-tyrell|Lady Olenna]] poisoned the king with a stone from Sansa’s hair net. Petyr planned it all with Olenna, whom he met while he arranged the Tyrell alliance with the Lannisters. Then [[lysa-arryn|Lysa Arryn]] arrives and insists on marrying him at once, there at the tower: she wants another child by him. The next morning Petyr tells Sansa that Lysa knows who she is.',
+      },
+    ),
+    inBooks(
+      [37, 224],
+      { it: 'Neve al Nido dell’Aquila', en: 'Snow at the Eyrie' },
+      {
+        it: 'Al Nido dell’Aquila Petyr aiuta [[sansa-stark|Sansa]] a finire un castello di neve, le dice che è più bella di quanto fosse la madre alla stessa età e la bacia. La moglie, [[lysa-arryn|Lysa]], viene a saperlo, trascina Sansa alla Porta della Luna e la spinge verso il vuoto. Petyr le ordina di lasciare la ragazza. Lysa racconta di avergli procurato il primo incarico grazie a Jon Arryn, di aver messo le lacrime di Lys nel vino del marito su ordine di Petyr e di aver scritto alla sorella, [[catelyn-stark|Catelyn]], accusando i Lannister. Petyr promette di non lasciarla mai più. Quando Lysa gli cade tra le braccia, le dice di aver amato soltanto Catelyn e spinge Lysa giù dalla Porta della Luna. Poi chiama le guardie e accusa del delitto [[marillion|Marillion]].',
+        en: 'At the Eyrie, Petyr helps [[sansa-stark|Sansa]] finish a snow castle, tells her she is more beautiful than her mother was at her age, and kisses her. His wife, [[lysa-arryn|Lysa]], learns of it, drags Sansa to the Moon Door and pushes her toward the edge. Petyr comes and tells Lysa to let the girl go. Lysa pours out how she got him his first post through Jon Arryn, put the tears of Lys in her husband’s wine at Petyr’s word, and wrote to her sister, [[catelyn-stark|Catelyn]], blaming the Lannisters. Petyr promises never to leave her again. As she falls into his arms, he says he has only ever loved Catelyn, and shoves Lysa out of the Moon Door. He calls the guards and accuses [[marillion|Marillion]] of Lysa’s death.',
+      },
+    ),
   ],
   'varys': [
     inBooks(
@@ -7787,6 +7844,39 @@ export const season1Chronicles = {
         en: 'A letter reaches the Eyrie from King’s Landing: [[robert-baratheon|King Robert]] is dead, and [[eddard-stark|Eddard Stark]] has been arrested as a traitor. Lysa is slow to show it to her sister [[catelyn-stark|Catelyn]], who is annoyed. Before she leaves to join her son Robb’s army, Catelyn asks Lysa to send the knights of the Vale to fight the Lannisters beside the Starks and the Tullys. Lysa refuses: the knights must stay at home to defend her son [[robin-arryn|Robin]]. Catelyn leaves, frustrated.',
       },
     ),
+    // Stage 4, the Eyrie (#1773).
+    onScreen(
+      [35, 212],
+      { it: 'Le nozze di Lysa', en: 'Lysa’s wedding' },
+      {
+        it: '[[petyr-baelish|Petyr Baelish]] porta [[sansa-stark|Sansa]] al Nido dell’Aquila facendola passare per una propria nipote, ma Lysa le dice di non fingere con chi ha il suo stesso sangue, e compiange Sansa per come è stata trattata ad Approdo del Re. Appena Lysa resta sola con Petyr, pretende di sposarlo subito: per lui ha avvelenato il marito, Jon Arryn, e ha scritto alla sorella [[catelyn-stark|Catelyn]] accusando i Lannister. Un septon aspetta già, e si sposano quella notte. Più tardi, davanti a delle tortine al limone, Lysa diventa gelosa e vuole sapere se Sansa è andata a letto con Petyr. Quando Sansa giura di essere vergine, Lysa si calma e dice che Sansa sposerà il figlio, [[robin-arryn|Robin]].',
+        en: '[[petyr-baelish|Petyr Baelish]] brings [[sansa-stark|Sansa]] to the Eyrie disguised as his niece, but Lysa tells her not to bother pretending with her own flesh and blood, and laments how Sansa was treated in King’s Landing. As soon as Lysa is alone with Petyr, she insists on marrying him at once: for him she poisoned her husband, Jon Arryn, and wrote to her sister [[catelyn-stark|Catelyn]] blaming the Lannisters. A septon is already waiting, and they wed that night. Later, over lemon cakes, Lysa grows jealous and demands to know whether Sansa has slept with Petyr. When Sansa swears she is a virgin, Lysa calms down and says that Sansa will marry her son, [[robin-arryn|Robin]].',
+      },
+    ),
+    onScreen(
+      [37, 224],
+      { it: 'Gelosia', en: 'Jealousy' },
+      {
+        it: 'Nel cortile innevato Lysa vede il marito, [[petyr-baelish|Petyr]], baciare la nipote [[sansa-stark|Sansa]]. Fa chiamare Sansa davanti alla Porta della Luna, le racconta con gusto i dettagli più cruenti delle esecuzioni, poi la afferra e minaccia di gettarla di sotto per quel bacio. Petyr arriva e giura su tutto ciò che gli viene in mente che manderà via Sansa. Lysa lascia andare la ragazza e lo abbraccia. Petyr le dice di aver amato una sola donna, la sorella di lei, [[catelyn-stark|Catelyn]]. Prima che Lysa possa capire, Petyr la spinge giù dalla Porta della Luna, e lei precipita e muore.',
+        en: 'In the snowy courtyard, Lysa sees her husband, [[petyr-baelish|Petyr]], kiss her niece [[sansa-stark|Sansa]]. She summons Sansa to the Moon Door, takes pleasure in telling her the goriest details of the executions there, then seizes her and threatens to throw her through it for that kiss. Petyr arrives and swears by everything he can think of that he will send Sansa away. Lysa lets the girl go and embraces him. Petyr tells Lysa he has only ever loved one woman, her sister, [[catelyn-stark|Catelyn]]. Before Lysa can take it in, Petyr pushes her out of the Moon Door, and she falls to her death.',
+      },
+    ),
+    inBooks(
+      [35, 212],
+      { it: 'Le nozze alla torre', en: 'The wedding at the tower' },
+      {
+        it: 'Lysa arriva con un piccolo seguito alla torre nelle Dita dove è sbarcato [[petyr-baelish|Petyr Baelish]], e pretende che lui la sposi lì, subito, invece che al Nido dell’Aquila. Vuole dargli un altro figlio: anni fa il padre le ha fatto perdere il primo. Il mattino dopo Petyr dice a [[sansa-stark|Sansa]], che ora chiama Alayne Stone, che Lysa sa chi è lei. Lysa non vuole la nipote intorno, ma intende darla in sposa al figlio, [[robin-arryn|Robin]].',
+        en: 'Lysa comes with a small retinue to the tower in the Fingers where [[petyr-baelish|Petyr Baelish]] has landed, and insists that he marry her there and then, not at the Eyrie. She wants to give him another child: years ago her father took their first one from her. The next morning Petyr tells [[sansa-stark|Sansa]], whom he now calls Alayne Stone, that Lysa knows who she is. Lysa does not want her niece around, but means to marry Sansa to her own son, [[robin-arryn|Robin]].',
+      },
+    ),
+    inBooks(
+      [37, 224],
+      { it: 'Una moglie gelosa', en: 'A jealous wife' },
+      {
+        it: 'Lysa si preoccupa meno della crisi del figlio [[robin-arryn|Robin]] che del bacio tra la nipote [[sansa-stark|Sansa]] e il marito, [[petyr-baelish|Petyr]]. Accusa Sansa di volerglielo rubare, come un tempo aveva cercato di fare la sorella [[catelyn-stark|Catelyn]], e racconta della notte in cui, ubriaca, andò nel letto di Petyr respinto da Catelyn, e lui la chiamò con il nome della sorella. Trascina Sansa alla Porta della Luna chiamando [[marillion|Marillion]] e la spinge verso il vuoto. Petyr le ordina di lasciare la ragazza. Lysa confessa di aver avvelenato Jon Arryn con le lacrime di Lys su ordine di Petyr, e di aver scritto la lettera che accusava i Lannister. Petyr promette di non lasciarla mai più, le dice di aver amato soltanto Catelyn e spinge Lysa giù dalla Porta della Luna.',
+        en: 'Lysa cares less about her son [[robin-arryn|Robin]]’s fit than about her niece [[sansa-stark|Sansa]] kissing her husband, [[petyr-baelish|Petyr]]. She accuses Sansa of trying to steal him, as her sister [[catelyn-stark|Catelyn]] once did, and tells of the drunken night she went to Petyr’s bed after Catelyn spurned him, and he called her by her sister’s name. She drags Sansa to the Moon Door, calling for [[marillion|Marillion]], and pushes her toward the edge. Petyr tells her to let the girl go. Lysa pours out that she poisoned Jon Arryn with the tears of Lys at Petyr’s word, and wrote the letter that blamed the Lannisters. Petyr promises never to leave her, tells her he has only ever loved Catelyn, and shoves Lysa out of the Moon Door.',
+      },
+    ),
   ],
   'robin-arryn': [
     onScreen(
@@ -7814,6 +7904,31 @@ export const season1Chronicles = {
       {
         it: 'Robin è il giovane lord del Nido dell’Aquila, un bambino gracile e malaticcio. Sua madre [[lysa-arryn|Lysa]] governa la Valle in suo nome e lo allatta ancora. Quando [[tyrion-lannister|Tyrion Lannister]], il prigioniero della zia [[catelyn-stark|Catelyn]], viene portato dalle celle del cielo davanti alla corte, Robin chiede di farlo volare. Tyrion invece pretende un processo per singolar tenzone. Il mercenario [[bronn|Bronn]] combatte per lui e uccide il campione di Lysa, ser [[vardis-egen|Vardis Egen]], e Tyrion è libero.',
         en: 'Robin is the young lord of the Eyrie, a small and sickly child. His mother [[lysa-arryn|Lysa]] rules the Vale in his name and still nurses him. When [[tyrion-lannister|Tyrion Lannister]], his aunt [[catelyn-stark|Catelyn]]’s prisoner, is brought from the sky cells before the court, Robin asks to make him fly. Tyrion demands a trial by combat instead. The sellsword [[bronn|Bronn]] fights for him and kills Lysa’s champion, Ser [[vardis-egen|Vardis Egen]], and Tyrion goes free.',
+      },
+    ),
+    // Stage 4, the Eyrie (#1773).
+    onScreen(
+      [35, 212],
+      { it: 'Una cugina al Nido dell’Aquila', en: 'A cousin at the Eyrie' },
+      {
+        it: 'Robin è felice quando [[petyr-baelish|Petyr Baelish]] arriva al Nido dell’Aquila, e non vede l’ora di mostrare alla cugina [[sansa-stark|Sansa]] la Porta della Luna. La madre, [[lysa-arryn|Lysa]], ora gli lascia un po’ più di libertà: gli ricorda di non rivelare mai a nessuno chi sia davvero Sansa e lo manda ad accompagnare la cugina nelle stanze di lei. Quella notte Lysa sposa Petyr. In seguito Lysa dice a Sansa che, visto che né [[tyrion-lannister|Tyrion]] né Petyr sono andati a letto con lei, Sansa potrà sposare Robin.',
+        en: 'Robin is delighted when [[petyr-baelish|Petyr Baelish]] arrives at the Eyrie, and eager to show his cousin [[sansa-stark|Sansa]] the Moon Door. His mother, [[lysa-arryn|Lysa]], now gives him a little more freedom: she reminds him never to tell anyone who Sansa really is, and sends him to show his cousin to her chambers. That night Lysa marries Petyr. Later Lysa tells Sansa that, since neither [[tyrion-lannister|Tyrion]] nor Petyr has slept with her, Sansa can marry Robin.',
+      },
+    ),
+    onScreen(
+      [37, 224],
+      { it: 'Lo schiaffo', en: 'The slap' },
+      {
+        it: 'Robin trova la cugina [[sansa-stark|Sansa]] che costruisce Grande Inverno con la neve nel cortile del Nido dell’Aquila, e ne resta colpito. Vanno d’accordo finché lui non chiede dov’è la Porta della Luna. Sansa accetta di aggiungerla, ma Robin abbatte per sbaglio una torre e pretende che lei la ricostruisca. Quando Sansa si spazientisce, lui fa una scenata e distrugge tutto il castello. Sansa gli dà uno schiaffo. Prima che lei possa scusarsi, Robin scappa minacciando di dirlo alla madre, [[lysa-arryn|Lysa]]. Più tardi Lysa viene spinta giù dalla Porta della Luna dal marito, [[petyr-baelish|Petyr Baelish]].',
+        en: 'Robin finds his cousin [[sansa-stark|Sansa]] building Winterfell out of snow in the courtyard of the Eyrie, and is impressed. They get along until he asks where its Moon Door is. Sansa agrees to add one, but Robin knocks over a tower by accident and demands that she rebuild it. When Sansa loses patience, he throws a tantrum and wrecks the whole castle. Sansa slaps him. Before she can apologize, Robin runs off, threatening to tell his mother, [[lysa-arryn|Lysa]]. Later Lysa’s husband, [[petyr-baelish|Petyr Baelish]], pushes Lysa out of the Moon Door.',
+      },
+    ),
+    inBooks(
+      [37, 224],
+      { it: 'La bambola', en: 'The doll' },
+      {
+        it: 'Al Nido dell’Aquila Robin sorprende la cugina [[sansa-stark|Sansa]] mentre il patrigno, [[petyr-baelish|Petyr Baelish]], la bacia accanto al castello di neve che lei ha costruito a immagine di Grande Inverno. Robin comincia a distruggerlo con la sua bambola di pezza. Sansa gliela strappa, la bambola si rompe in due e Robin comincia a tremare con violenza. Viene chiamato il maestro, per curarlo con le sanguisughe. La madre, [[lysa-arryn|Lysa]], si preoccupa più del bacio che della crisi del figlio, e poco dopo Petyr spinge Lysa giù dalla Porta della Luna.',
+        en: 'At the Eyrie, Robin comes upon his cousin [[sansa-stark|Sansa]] as his stepfather, [[petyr-baelish|Petyr Baelish]], kisses her beside the snow castle she has built in the likeness of Winterfell. Robin starts to wreck it with his ragged doll. Sansa grabs the doll, it tears in half, and Robin begins to shake violently. The maester is sent for to leech him. His mother, [[lysa-arryn|Lysa]], cares less about the fit than about the kiss, and soon after Petyr pushes Lysa out of the Moon Door.',
       },
     ),
   ],
@@ -7866,6 +7981,15 @@ export const season1Chronicles = {
       {
         it: 'Yohn Royce è il lord di Runestone e il capo di Casa Royce, una delle grandi casate della Valle, giurate a Casa Arryn. Arriva ad Approdo del Re con i figli, ser Andar e ser [[robar-royce|Robar]], per il torneo in onore del nuovo Primo Cavaliere, [[eddard-stark|Eddard Stark]]. Anche lui giostra, e viene disarcionato. Suo figlio Robar arriva più avanti nelle giostre, finché non lo batte ser [[loras-tyrell|Loras Tyrell]].',
         en: 'Yohn Royce is the lord of Runestone and the head of House Royce, one of the great houses of the Vale, sworn to House Arryn. He comes to King’s Landing with his sons, Ser Andar and Ser [[robar-royce|Robar]], for the tourney held for the new Hand of the King, [[eddard-stark|Eddard Stark]]. He rides in the jousts himself and is unhorsed. His son Robar goes further, until Ser [[loras-tyrell|Loras Tyrell]] beats him.',
+      },
+    ),
+    // Stage 4, the Eyrie (#1773).
+    onScreen(
+      [38, 236],
+      { it: 'L’inchiesta', en: 'The inquiry' },
+      {
+        it: 'Lord Yohn Royce siede con lady [[anya-waynwood|Anya Waynwood]] e un cavaliere della Valle per interrogare [[petyr-baelish|Petyr Baelish]] sulla morte di [[lysa-arryn|Lysa Arryn]], avvenuta così presto dopo le nozze. Non credono che Lysa si sia tolta la vita, come sostiene Petyr, perché era devota al figlio. Ascoltano l’unica altra testimone, la ragazza che Petyr chiama sua nipote, Alayne. Lei rivela di essere [[sansa-stark|Sansa Stark]] e racconta la prigionia e la fuga da Approdo del Re, poi la gelosia e la morte di Lysa. I signori si convincono.',
+        en: 'Lord Yohn Royce sits with Lady [[anya-waynwood|Anya Waynwood]] and a knight of the Vale to question [[petyr-baelish|Petyr Baelish]] about the death of [[lysa-arryn|Lysa Arryn]], so soon after her marriage. They do not believe Petyr’s claim that Lysa took her own life, given her devotion to her son. They hear the only other witness, the girl Petyr calls his niece, Alayne. She reveals that she is [[sansa-stark|Sansa Stark]], tells how she was held and escaped in King’s Landing, then of Lysa’s jealousy and death. The lords are convinced.',
       },
     ),
   ],
@@ -7963,6 +8087,15 @@ export const season1Chronicles = {
         en: 'Lady Anya Waynwood is the lady of Ironoaks and the head of House Waynwood, one of the great houses of the Vale. She is a widow with three sons. She sits in the hall of the Eyrie, surrounded by her sons, among the lords of the Vale who attend the hearing of [[tyrion-lannister|Tyrion Lannister]] before Lady [[lysa-arryn|Lysa Arryn]]. Tyrion, brought there from the sky cells, demands a trial by combat instead of confessing.',
       },
     ),
+    // Stage 4, the Eyrie (#1773).
+    onScreen(
+      [38, 236],
+      { it: 'Le domande di lady Waynwood', en: 'Lady Waynwood’s questions' },
+      {
+        it: 'Lady Anya Waynwood, con lord [[yohn-royce|Yohn Royce]] e un cavaliere della Valle, interroga [[petyr-baelish|Petyr Baelish]] sulla morte di [[lysa-arryn|Lysa Arryn]]. I tre respingono la spiegazione di Petyr, che Lysa si sia tolta la vita, e chiedono di parlare con l’unica altra testimone, la ragazza che Petyr chiama sua nipote, Alayne. Dopo aver accettato che Petyr resti, ascoltano la ragazza rivelare di essere [[sansa-stark|Sansa Stark]]. Lei racconta l’instabilità e la gelosia di Lysa, dice che Lysa si è gettata da sola dalla Porta della Luna e scoppia in lacrime. I signori le credono.',
+        en: 'Lady Anya Waynwood, with Lord [[yohn-royce|Yohn Royce]] and a knight of the Vale, questions [[petyr-baelish|Petyr Baelish]] about the death of [[lysa-arryn|Lysa Arryn]]. The three reject Petyr’s claim that Lysa took her own life, and ask to speak with the only other witness, the girl Petyr calls his niece, Alayne. Once they agree that Petyr may stay, the girl tells them she is [[sansa-stark|Sansa Stark]]. She speaks of Lysa’s instability and jealousy, says that Lysa threw herself through the Moon Door, and breaks down in tears. The lords believe her.',
+      },
+    ),
   ],
   'donnel-waynwood': [
     inBooks(
@@ -8005,6 +8138,26 @@ export const season1Chronicles = {
       {
         it: 'Tornato ad Approdo del Re, Marillion canta in una taverna una canzone che si prende gioco del defunto [[robert-baratheon|re Robert]], e viene portato davanti a [[joffrey-baratheon|re Joffrey]]. Joffrey gli chiede se preferisce tenersi le dita o la lingua. Marillion, paralizzato dalla paura, balbetta che a ogni uomo servono le mani. Joffrey ordina allora al boia, ser [[ilyn-payne|Ilyn Payne]], di tagliargli la lingua, e Ilyn lo fa davanti a tutta la corte mentre Marillion implora pietà.',
         en: 'Back in King’s Landing, Marillion sings a song mocking the late [[robert-baratheon|King Robert]] in a tavern, and he is brought before [[joffrey-baratheon|King Joffrey]]. Joffrey asks him whether he would rather keep his fingers or his tongue. Marillion, frozen with fear, stammers that every man needs his hands. Joffrey then orders the headsman, Ser [[ilyn-payne|Ilyn Payne]], to cut out his tongue, and Ilyn does it before the whole court while Marillion begs for mercy.',
+      },
+    ),
+    // Stage 4, the Eyrie (#1773).
+    inBooks(
+      [35, 212],
+      { it: 'Una notte da ubriaco', en: 'A drunken night' },
+      {
+        it: 'Marillion, il cantastorie che un tempo ha seguito il gruppo di [[catelyn-stark|Catelyn]] fino al Nido dell’Aquila, è alla torre nelle Dita quando lady [[lysa-arryn|Lysa Arryn]] arriva per sposare [[petyr-baelish|Petyr Baelish]]. Quella notte, ubriaco, cerca di sedurre [[sansa-stark|Sansa]], che Petyr fa passare per Alayne Stone. Uno degli uomini di Petyr lo allontana da lei.',
+        en: 'Marillion, the singer who once followed [[catelyn-stark|Catelyn]]’s party to the Eyrie, is at the tower in the Fingers when Lady [[lysa-arryn|Lysa Arryn]] comes there to marry [[petyr-baelish|Petyr Baelish]]. That night, drunk, he tries to seduce [[sansa-stark|Sansa]], whom Petyr passes off as Alayne Stone. One of Petyr’s men forces him away from her.',
+      },
+    ),
+    inBooks(
+      [37, 224],
+      {
+        it: 'Il cantastorie al Nido dell’Aquila',
+        en: 'The singer at the Eyrie',
+      },
+      {
+        it: 'Marillion è al Nido dell’Aquila quando lady [[lysa-arryn|Lysa]] trascina la nipote [[sansa-stark|Sansa]] fino alla Porta della Luna, chiamandolo a gran voce. Il marito di Lysa, [[petyr-baelish|Petyr Baelish]], le ordina di lasciare andare la ragazza, poi spinge giù dalla Porta della Luna Lysa stessa. Petyr chiama le guardie e accusa Marillion della morte di Lysa.',
+        en: 'Marillion is at the Eyrie when Lady [[lysa-arryn|Lysa]] drags her niece [[sansa-stark|Sansa]] to the Moon Door, calling for him as she goes. Lysa’s husband, [[petyr-baelish|Petyr Baelish]], tells her to let the girl go, then pushes Lysa herself out of the Moon Door. Petyr calls the guards and accuses Marillion of Lysa’s death.',
       },
     ),
   ],
@@ -8508,6 +8661,109 @@ export const season1Chronicles = {
       {
         it: 'Mentre indossa l’abito che [[cersei-lannister|Cersei]] le ha fatto fare, Sansa sogna a occhi aperti Willas, finché la regina non le annuncia che sposerà [[tyrion-lannister|Tyrion]] quel pomeriggio stesso. Sansa non vede via d’uscita. Tyrion le chiede scusa. Nel tempio reale lei non si piega perché lui possa metterle il mantello, e Tyrion viene umiliato. Al banchetto [[garlan-tyrell|ser Garlan Tyrell]] la consola: Tyrion è più grande di quanto sembri. Tyrion rifiuta la cerimonia della messa a letto, e quella notte, vedendola terrorizzata, promette di non toccarla finché non sarà lei a volerlo.',
         en: 'Dressing in the gown [[cersei-lannister|Cersei]] had made for her, Sansa daydreams about Willas, until the queen tells her she will marry [[tyrion-lannister|Tyrion]] that very afternoon. Sansa sees no way out. Tyrion apologizes to her. In the royal sept she will not bend for him to cloak her, and he is shamed. At the feast [[garlan-tyrell|Ser Garlan Tyrell]] comforts her: Tyrion is a bigger man than he seems. Tyrion refuses the bedding, and in bed that night, seeing her terror, promises not to touch her until she wants him.',
+      },
+    ),
+    // Stage 4, the Eyrie (#1773).
+    onScreen(
+      [31, 202],
+      { it: 'Il lutto in giardino', en: 'Grief in the garden' },
+      {
+        it: 'Sansa siede in un giardino con il marito, [[tyrion-lannister|Tyrion]], e con l’ancella [[shae|Shae]]. Non riesce a smettere di piangere il fratello [[robb-stark|Robb]] e la madre [[catelyn-stark|Catelyn]]: ha saputo come sono stati profanati i loro corpi dopo che li hanno uccisi. Tyrion cerca di consolarla, senza riuscirci. Sansa va nel parco degli dèi, l’unico posto dove nessuno le rivolge la parola. Mentre ne esce, ser [[dontos-hollard|Dontos Hollard]] la ringrazia per avergli salvato la vita e le regala una collana che, dice, era appartenuta alla propria madre.',
+        en: 'Sansa sits in a garden with her husband, [[tyrion-lannister|Tyrion]], and her handmaiden [[shae|Shae]]. She cannot stop grieving for her brother [[robb-stark|Robb]] and her mother [[catelyn-stark|Catelyn]]: she has heard how their bodies were desecrated after they were killed. Tyrion tries to console her and fails. Sansa goes to the godswood, the one place where no one talks to her. As she leaves it, Ser [[dontos-hollard|Dontos Hollard]] thanks her for saving his life and gives her a necklace that he says was his mother’s.',
+      },
+    ),
+    onScreen(
+      [32, 204],
+      { it: 'Lontano dal banchetto', en: 'Away from the feast' },
+      {
+        it: 'Al banchetto per le nozze di [[joffrey-baratheon|re Joffrey]] una compagnia di nani mette in scena la guerra dei cinque re, e Sansa vede il nano che interpreta il fratello Robb perdere la testa di lupo. Joffrey versa del vino in testa al marito di Sansa, [[tyrion-lannister|Tyrion]], e lo nomina suo coppiere. Quando il re lascia cadere la coppa e la spinge sotto il tavolo con un calcio, Sansa la porge a Tyrion, che la riempie. Più tardi Joffrey beve e comincia a soffocare. Mentre il re si contorce a terra, ser [[dontos-hollard|Dontos]] arriva alle spalle di Sansa e le dice di andare con lui, in fretta, e lei lo segue.',
+        en: 'At the feast for [[joffrey-baratheon|King Joffrey]]’s wedding, a troupe of dwarfs acts out the war of the five kings, and Sansa watches the dwarf playing her brother Robb lose his wolf’s head. Joffrey pours wine over the head of her husband, [[tyrion-lannister|Tyrion]], and makes him his cupbearer. When the king drops his goblet and kicks it under the table, Sansa hands it to Tyrion, who fills it. Later Joffrey drinks and begins to choke. As the king writhes on the floor, Ser [[dontos-hollard|Dontos]] comes up behind Sansa and tells her to come with him quickly, and she goes.',
+      },
+    ),
+    onScreen(
+      [33, 205],
+      { it: 'Una nave al largo', en: 'A ship off the coast' },
+      {
+        it: 'Ser [[dontos-hollard|Dontos]] fa uscire Sansa da Approdo del Re e la porta su una nave al largo della costa. Quando lei sale a bordo, ad accoglierla c’è lord [[petyr-baelish|Petyr Baelish]]. Petyr ricorda di dovere ancora a Dontos il suo compenso, e fa uccidere il cavaliere da due uomini armati di balestra. Poi spiega a Sansa che Dontos era un ubriacone che l’ha aiutata solo per denaro, e che per altro denaro l’avrebbe venduta. Per provarlo, le mostra che la collana avuta da Dontos è stata fatta poche settimane prima, su ordine di Petyr. Sansa è sconvolta, ma Petyr promette di proteggerla. Ad Approdo del Re la regina [[cersei-lannister|Cersei]] chiede la morte di Sansa e di [[tyrion-lannister|Tyrion]].',
+        en: 'Ser [[dontos-hollard|Dontos]] gets Sansa out of King’s Landing and takes her to a ship off the coast. As she comes aboard, Lord [[petyr-baelish|Petyr Baelish]] greets her. Petyr remembers that he still owes Dontos his fee, and has two men kill the knight with crossbows. He tells Sansa that Dontos was a drunken fool who helped her only for money, and would have sold her for more. To prove it, he shows her that the necklace Dontos gave her was made a few weeks ago, on Petyr’s orders. Sansa is horrified, but Petyr promises to keep her safe. In King’s Landing, Queen [[cersei-lannister|Cersei]] calls for the deaths of Sansa and [[tyrion-lannister|Tyrion]].',
+      },
+    ),
+    onScreen(
+      [34, 205],
+      { it: 'Domande sulla nave', en: 'Questions on the ship' },
+      {
+        it: 'Sulla nave Sansa accusa [[petyr-baelish|Petyr Baelish]] di aver fatto uccidere [[joffrey-baratheon|Joffrey]]. Petyr le fa notare di essere stato lontano per settimane, e che l’assassino potrebbe essere il marito di Sansa, [[tyrion-lannister|Tyrion]]. Sansa è certa che Tyrion sia innocente, e dice che Petyr è troppo furbo per fidarsi di un ubriacone come Dontos. Petyr ammette che Tyrion è innocente e le rivela che l’arma del delitto era la collana di Dontos: una sua pietra avvelenata è finita nel vino del re. Sansa chiede perché Petyr volesse la morte del re, dopo tutto quello che i Lannister gli hanno dato, Harrenhal compreso. Petyr risponde che un re come Joffrey era un alleato troppo imprevedibile, e che la morte del re era un dono per dei nuovi amici che la volevano molto.',
+        en: 'On the ship, Sansa accuses [[petyr-baelish|Petyr Baelish]] of having [[joffrey-baratheon|Joffrey]] murdered. Petyr points out that he has been away for weeks, and that her husband, [[tyrion-lannister|Tyrion]], could be the killer. Sansa is sure Tyrion is innocent, and says Petyr is too clever to trust a drunk like Dontos. Petyr admits that Tyrion is innocent, and tells her that Dontos’s necklace was the murder weapon: a poisoned stone from it went into the king’s wine. Sansa asks why Petyr would want the king dead, after all the Lannisters have given him, Harrenhal included. Petyr answers that a king like Joffrey was too unpredictable an ally, and that the king’s death was a gift to new friends who wanted it very much.',
+      },
+    ),
+    onScreen(
+      [35, 212],
+      { it: 'Tortine al limone', en: 'Lemon cakes' },
+      {
+        it: 'Alla Porta Insanguinata [[petyr-baelish|Petyr Baelish]] fa coprire a Sansa i capelli ramati e la fa passare per una propria nipote, Alayne. Al Nido dell’Aquila la zia, [[lysa-arryn|Lysa Arryn]], le dice di non fingere con chi ha il suo stesso sangue, e il cugino [[robin-arryn|Robin]] non vede l’ora di mostrarle la Porta della Luna. Quella notte Lysa sposa Petyr, e Sansa non riesce a dormire per il chiasso. Più tardi, davanti a delle tortine al limone, Lysa si fa gelosa e vuole sapere se Petyr è andato a letto con Sansa. Sansa piange e giura di essere ancora vergine. Lysa si calma, le crede e annuncia che Sansa sposerà Robin.',
+        en: 'At the Bloody Gate, [[petyr-baelish|Petyr Baelish]] has Sansa cover her auburn hair and passes her off as his niece, Alayne. At the Eyrie her aunt, [[lysa-arryn|Lysa Arryn]], tells her not to bother pretending with her own family, and her cousin [[robin-arryn|Robin]] is eager to show her the Moon Door. That night Lysa weds Petyr, and Sansa cannot sleep for the noise. Later, over lemon cakes, Lysa turns jealous and demands to know whether Petyr has slept with Sansa. Sansa weeps and swears she is still a virgin. Lysa calms down, believes her, and announces that Sansa will marry Robin.',
+      },
+    ),
+    onScreen(
+      [37, 224],
+      { it: 'Grande Inverno nella neve', en: 'Winterfell in the snow' },
+      {
+        it: 'Nel cortile innevato del Nido dell’Aquila Sansa costruisce Grande Inverno con la neve. Il cugino [[robin-arryn|Robin]] vuole aggiungerci una Porta della Luna, abbatte per sbaglio una torre e, quando Sansa si spazientisce, distrugge tutto il castello. Sansa gli dà uno schiaffo, e lui scappa minacciando di dirlo alla madre. [[petyr-baelish|Petyr Baelish]] promette di occuparsi di [[lysa-arryn|Lysa]], dice a Sansa che è più bella della madre, [[catelyn-stark|Catelyn]], e la bacia. Lysa li vede. Più tardi fa chiamare Sansa davanti alla Porta della Luna e minaccia di gettarla di sotto. Petyr arriva e giura che manderà via Sansa; quando Lysa lo abbraccia, le dice di aver amato una sola donna, Catelyn. Poi spinge Lysa giù dalla Porta della Luna.',
+        en: 'In the snowy courtyard of the Eyrie, Sansa builds Winterfell out of snow. Her cousin [[robin-arryn|Robin]] wants a Moon Door in it, knocks over a tower by accident and, when Sansa loses patience, wrecks the whole castle. Sansa slaps him, and he runs off threatening to tell his mother. [[petyr-baelish|Petyr Baelish]] promises to deal with [[lysa-arryn|Lysa]], tells Sansa she is more beautiful than her mother, [[catelyn-stark|Catelyn]], and kisses her. Lysa sees them. Later she summons Sansa to the Moon Door and threatens to throw her through it. Petyr arrives and swears he will send Sansa away; as Lysa embraces him, he tells her he has only ever loved one woman, Catelyn. Then he pushes Lysa out of the Moon Door.',
+      },
+    ),
+    onScreen(
+      [38, 236],
+      {
+        it: 'Davanti ai signori della Valle',
+        en: 'Before the lords of the Vale',
+      },
+      {
+        it: 'Lord [[yohn-royce|Yohn Royce]], lady [[anya-waynwood|Anya Waynwood]] e un cavaliere della Valle interrogano [[petyr-baelish|Petyr Baelish]] sulla morte di [[lysa-arryn|Lysa]], e non credono che si sia tolta la vita. Fanno chiamare l’unica altra testimone, Alayne, la ragazza che Petyr chiama sua nipote. Sansa rivela chi è davvero e racconta la prigionia e la fuga da Approdo del Re. Dice la verità sulla gelosia e sulla morte di Lysa, cambiando solo qualche dettaglio: il bacio di Petyr diventa un bacio sulla guancia, e Lysa si getta da sola dalla Porta della Luna. I signori le credono. Più tardi Petyr le chiede perché abbia mentito per lui; lei risponde che sa che cosa vuole Petyr. Quando Petyr parte con [[robin-arryn|Robin]] per un giro della Valle, Sansa li accompagna, con i capelli ormai scuri.',
+        en: 'Lord [[yohn-royce|Yohn Royce]], Lady [[anya-waynwood|Anya Waynwood]] and a knight of the Vale question [[petyr-baelish|Petyr Baelish]] about [[lysa-arryn|Lysa]]’s death, and do not believe that she took her own life. They send for the only other witness, Alayne, the girl Petyr calls his niece. Sansa tells them who she really is and how she was held and escaped in King’s Landing. She tells the truth about Lysa’s jealousy and death, changing only a few details: Petyr’s kiss becomes a kiss on the cheek, and Lysa throws herself through the Moon Door. The lords believe her. Later Petyr asks why she lied for him, and she says she knows what he wants. When Petyr leaves with [[robin-arryn|Robin]] on a tour of the Vale, Sansa goes with them, her hair now dark.',
+      },
+    ),
+    inBooks(
+      [32, 203],
+      { it: 'I doni per il re', en: 'Gifts for the king' },
+      {
+        it: 'Sansa ha saputo dal marito, [[tyrion-lannister|Tyrion]], che il fratello [[robb-stark|Robb]] e la madre [[catelyn-stark|Catelyn]] sono stati uccisi. Il giorno delle nozze di [[joffrey-baratheon|re Joffrey]] lei e Tyrion raggiungono gli altri ospiti nella sala da ballo della regina per consegnare i doni al re. Tyrion regala al nipote una rara copia delle Vite di quattro re, e Joffrey la taglia in due con la spada d’acciaio di Valyria che il nonno, [[tywin-lannister|lord Tywin]], gli ha appena donato. Tornata nelle loro stanze, Sansa dice a Tyrion che preferisce non sapere come sono morti Robb e la madre, e lui promette di non dirle altro.',
+        en: 'Sansa has learned from her husband, [[tyrion-lannister|Tyrion]], that her brother [[robb-stark|Robb]] and her mother [[catelyn-stark|Catelyn]] have been killed. On the day of [[joffrey-baratheon|King Joffrey]]’s wedding, she and Tyrion join the other guests in the Queen’s Ballroom to give the king his gifts. Tyrion gives his nephew a rare copy of the Lives of Four Kings, and Joffrey hacks it in half with the Valyrian steel sword his grandfather, [[tywin-lannister|Lord Tywin]], has just given him. Back in their rooms, Sansa tells Tyrion she would rather not know how Robb and her mother died, and he promises to say no more.',
+      },
+    ),
+    inBooks(
+      [32, 204],
+      {
+        it: 'Il banchetto nella sala da ballo',
+        en: 'The feast in the ballroom',
+      },
+      {
+        it: 'Al banchetto di nozze di [[joffrey-baratheon|Joffrey]] molti ospiti fanno a Sansa le condoglianze per la madre e per il fratello. Sansa porta la reticella d’argento che le ha regalato ser [[dontos-hollard|Dontos]]. Joffrey fa giostrare due nani, poi ordina al marito di Sansa, [[tyrion-lannister|Tyrion]], di battersi anche lui; quando Tyrion rifiuta, il re gli rovescia in testa una coppa di vino e lo costringe a fargli da coppiere. Quando Joffrey chiede lo spadone nuovo di ser [[ilyn-payne|Ilyn Payne]] per tagliare il pasticcio, Sansa scopre con orrore che Ilyn non ha più Ghiaccio, la spada del padre di lei. Poi il re comincia a soffocare, e nella confusione Sansa si allontana. Joffrey muore, e la regina [[cersei-lannister|Cersei]] fa arrestare Tyrion per l’omicidio.',
+        en: 'At [[joffrey-baratheon|Joffrey]]’s wedding feast, many guests offer Sansa their condolences for her mother and her brother. Sansa wears the silver hair net that Ser [[dontos-hollard|Dontos]] gave her. Joffrey sets two dwarfs jousting, then orders her husband, [[tyrion-lannister|Tyrion]], to fight them too; when Tyrion refuses, the king pours a goblet of wine over Tyrion’s head and makes him serve as cupbearer. When Joffrey calls for Ser [[ilyn-payne|Ilyn Payne]]’s new greatsword to cut the pie, Sansa is horrified to learn that Ilyn no longer holds Ice, her father’s sword. Then the king begins to choke, and in the confusion Sansa slips away. Joffrey dies, and Queen [[cersei-lannister|Cersei]] has Tyrion arrested for the murder.',
+      },
+    ),
+    inBooks(
+      [33, 205],
+      { it: 'Giù fino al fiume', en: 'Down to the river' },
+      {
+        it: 'Sansa si rifugia nel parco degli dèi e si accorge che dalla reticella d’argento che ser [[dontos-hollard|Dontos]] le ha fatto indossare manca un’ametista nera. Quando Dontos arriva, lei lo accusa di aver ucciso il re; lui nega e le dice che il marito di lei, [[tyrion-lannister|Tyrion]], è stato arrestato per l’avvelenamento. Dontos la porta giù per una scala segreta fino al fiume, dove un uomo li conduce in barca a una nave. Lì Sansa trova [[petyr-baelish|Petyr Baelish]], che invece di pagare Dontos lo fa uccidere a colpi di balestra. Petyr le dice che quel buffone l’avrebbe venduta alla regina. Le rivela di aver scritto lui il vecchio biglietto che la mandò nel parco degli dèi, e di aver voluto i nani giostratori al banchetto. Sansa poteva essere figlia di Petyr, dice lui, perciò deve proteggerla.',
+        en: 'Sansa flees to the godswood and finds a black amethyst missing from the silver hair net Ser [[dontos-hollard|Dontos]] made her wear. When he comes, she accuses him of murdering the king; he denies it and tells her that her husband, [[tyrion-lannister|Tyrion]], has been arrested for the poisoning. Dontos leads her down a secret stair to the river, where a man rows them out to a ship. There Sansa finds [[petyr-baelish|Petyr Baelish]], who has Dontos shot with crossbows instead of paying him. Petyr tells her the fool would have sold her to the queen. He says he wrote the note that once sent her to the godswood, and arranged the dwarf jousters at the feast. She could have been his daughter, he says, so he must look after her.',
+      },
+    ),
+    inBooks(
+      [35, 212],
+      { it: 'Portata nella Valle', en: 'Taken to the Vale' },
+      {
+        it: 'Sansa scopre che [[petyr-baelish|Petyr Baelish]] non la sta riportando a casa, ma nella Valle. Sbarcano nelle Dita, presso la piccola torre di cui Petyr è signore, e lui le dice che ora dovrà chiamarsi Alayne Stone. Sansa scopre che [[oswell-kettleblack|Oswell]], l’uomo che l’ha portata in barca alla nave, è il padre dei Kettleblack, e Petyr la porta a capire che ad avvelenare il re è stata [[olenna-tyrell|lady Olenna]], con un’ametista presa dalla reticella di Sansa. Poi arriva la zia, [[lysa-arryn|Lysa Arryn]], che sposa Petyr alla torre. Quella notte [[marillion|Marillion]], ubriaco, cerca di sedurre Sansa, ma uno degli uomini di Petyr lo caccia. Lysa sa chi è Sansa e non la vuole intorno, ma intende darla in sposa al figlio, [[robin-arryn|Robin]].',
+        en: 'Sansa learns that [[petyr-baelish|Petyr Baelish]] is not taking her home but to the Vale. They land in the Fingers, at the small tower Petyr is lord of, and he tells her she must now be Alayne Stone. She learns that [[oswell-kettleblack|Oswell]], the man who rowed her out to the ship, is the Kettleblacks’ father, and Petyr leads her to see that it was [[olenna-tyrell|Lady Olenna]] who poisoned the king, with an amethyst taken from Sansa’s hair net. Then her aunt, [[lysa-arryn|Lysa Arryn]], arrives and weds Petyr at the tower. That night a drunken [[marillion|Marillion]] tries to seduce Sansa, but one of Petyr’s men drives him off. Lysa knows who Sansa is and does not want her around, but means to marry her to her own son, [[robin-arryn|Robin]].',
+      },
+    ),
+    inBooks(
+      [37, 224],
+      { it: 'Il castello di neve', en: 'The snow castle' },
+      {
+        it: 'Al Nido dell’Aquila Sansa fa con la neve un castello come Grande Inverno. [[petyr-baelish|Petyr]] la aiuta a finirlo, le dice che è più bella di quanto fosse la madre alla stessa età e la bacia. Il cugino [[robin-arryn|Robin]] li interrompe e distrugge il castello con la sua bambola. Sansa gliela strappa, la bambola si rompe in due e Robin ha una crisi. La zia [[lysa-arryn|Lysa]] accusa Sansa di voler sedurre Petyr, come un tempo la madre di Sansa, [[catelyn-stark|Catelyn]]; la trascina alla Porta della Luna e la spinge verso il vuoto. Petyr le ordina di lasciarla. Lysa dice di aver avvelenato Jon Arryn su ordine di Petyr. Petyr le dice di aver amato solo Catelyn e spinge Lysa giù dalla Porta della Luna. Poi chiama le guardie e accusa [[marillion|Marillion]].',
+        en: 'At the Eyrie, Sansa builds Winterfell in snow. [[petyr-baelish|Petyr]] helps her finish it, tells her she is more beautiful than her mother was at her age, and kisses her. Her cousin [[robin-arryn|Robin]] interrupts them and wrecks the castle with his doll. Sansa grabs the doll, it tears in half, and Robin falls into a fit. Her aunt [[lysa-arryn|Lysa]] then accuses Sansa of trying to seduce Petyr, as Sansa’s mother, [[catelyn-stark|Catelyn]], once tried to steal him; she drags Sansa to the Moon Door and pushes her toward the edge. Petyr tells his wife to let her go. Lysa says she poisoned Jon Arryn at Petyr’s word. Petyr tells her he has only ever loved Catelyn, and shoves Lysa out of the Moon Door. He calls the guards and blames [[marillion|Marillion]].',
       },
     ),
   ],
