@@ -40322,6 +40322,26 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16922",
       "contentSha256": "e90f2de365b66c33442dbb6620cdb6b35d14dc869a46050fdf00f8077554a493"
     },
+    "got-en-Tommen_Baratheon-749355.json": {
+      "locale": "en",
+      "title": "Tommen Baratheon",
+      "revision": 749355,
+      "revisionDate": "2026-11-06T14:20:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Tommen_Baratheon",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749355",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749355",
+      "contentSha256": "61201781b8809268e4ee4a67aceeab3ff25a8b066f1515712d97c11b0886f42b"
+    },
+    "iaf-en-Taena_Merryweather-27051.json": {
+      "locale": "en",
+      "title": "Taena Merryweather",
+      "revision": 27051,
+      "revisionDate": "2025-01-28T09:55:01Z",
+      "url": "https://iceandfire.fandom.com/wiki/Taena_Merryweather",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27051",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27051",
+      "contentSha256": "acacb6a3870e3a510effaf04ef5dcf0123c941179e6545ac3b31c9a23b9f99c4"
+    },
     "got-en-Lord_Blackmont-739859.json": {
       "locale": "en",
       "title": "Lord Blackmont",
