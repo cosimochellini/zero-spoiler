@@ -1,6 +1,6 @@
 ---
 name: line-drawings
-description: How Zero Spoiler's line drawings are made, checked and audited, so every icon on the site reads as one set. Load it before drawing, redrawing, reviewing or auditing any drawing in src/data/series/<series>/art (One Piece's characters, redrawings, devil fruits, places, arcs and ships; Hunter x Hunter's arcs, characters, places and Nen abilities; Game of Thrones' characters, places and seasons), and before writing an issue that asks for one.
+description: How Zero Spoiler's line drawings are made, checked and audited, so every icon on the site reads as one set. Load it before drawing, redrawing, reviewing or auditing any drawing in src/data/series/<series>/art (One Piece's characters, redrawings, devil fruits, places, arcs and ships; Hunter x Hunter's arcs, characters, places and Nen abilities; Game of Thrones' characters, places and seasons, and its world map), and before writing an issue that asks for one.
 ---
 
 # Zero Spoiler line drawings
@@ -19,7 +19,8 @@ beside this one; read it before you draw, review or audit that series:
   [`one-piece.md`](one-piece.md).
 - Hunter x Hunter (palette, motifs, Nen, manga-only stages):
   [`hunter-x-hunter.md`](hunter-x-hunter.md).
-- Game of Thrones (palette, the show as the reference, one-medium stages):
+- Game of Thrones (palette, the show as the reference, one-medium stages,
+  the world map):
   [`game-of-thrones.md`](game-of-thrones.md).
 
 The worked example for the pen, the volume and the shared geometry is One
