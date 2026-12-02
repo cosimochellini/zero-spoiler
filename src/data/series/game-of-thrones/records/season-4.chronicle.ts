@@ -28,6 +28,19 @@ import { inBooks } from './chronicle'
  * Tyrion X's combat and 40 for Tyrion XI. Taena Merryweather is the books'
  * alone, so her one story is a book story, at her gate.
  *
+ * The Eyrie cast (#1773) follows, on the same rules. The show and the books
+ * part over Sansa's escape, Lysa's wedding, the snow castle and Lysa's death,
+ * so every story is again one medium's. A show story sits at the chapter its
+ * episode adapts: Tyrion VII, 202, for the garden and the godswood of 31;
+ * Tyrion VIII, 204, for the feast of 32; Sansa V, 205, for the ship of 33
+ * and 34; Sansa VI, 212, for the Eyrie of 35; Sansa VII, 224, for the snow
+ * of 37; and Sansa I of A Feast for Crows, 236, past the stage, for the
+ * lords' questions of 38, which only orders those stories (#852). A book
+ * story sits at the episode that adapts its chapter: 32 for Sansa IV and
+ * Tyrion VIII, 33 for Sansa V, 35 for Sansa VI and 37 for Sansa VII. Oswell
+ * Kettleblack is the books' alone, so his one story is a book story, at his
+ * gate, 35 / 212.
+ *
  * Dorne's visitors (#1772) file no new character: Oberyn's and Ellaria's
  * stories go in `season-3.chronicle.ts`, Gregor's in `season-1.chronicle.ts`.
  * The show and the books tell Oberyn's arrival, his bargain and the trial by
@@ -57,6 +70,21 @@ import { inBooks } from './chronicle'
  * the sept), 32 for Jaime VIII (211, after the show’s 31), 35 for Jaime IX
  * (216), 38 for Tyrion X (214) and 40 for Tyrion XI (221); Brienne’s and
  * Steelshanks’s 206 at 31.
+ *
+ * Arya and the Hound (#1774) file no new character either: Arya's, Sandor's
+ * and Lommy's stories go in `season-1.chronicle.ts`, Polliver's and the
+ * Tickler's in `season-2.chronicle.ts`. The show parts the pair at Brienne's
+ * fight and lets Arya kill Polliver; the books part them after the inn at
+ * the crossroads, where the Hound kills Polliver and Arya the Tickler, and
+ * the Hound's wound turns to fever. So every story is one medium's, and none
+ * says the Hound dies. A show story sits at the Arya chapter its episode
+ * adapts: Arya XIII, 218, for 31, 37 and 40; Arya XII, 209, for 33 and for
+ * the road of 35; Cat of the Canals of A Feast for Crows, 260, for the
+ * Bloody Gate of 38 (#852). A book story sits at the episode that adapts its
+ * part: 37 for Arya XII, 31 for the inn of Arya XIII and 40 for the road
+ * after it. Rorge and Biter have no show record (#1490), so the show's 37
+ * leaves them unnamed, and the harbour and the Braavosi captain stay
+ * unnamed in both media.
  */
 export const season4Chronicles = {
   // King’s Landing (#1771).
@@ -67,6 +95,17 @@ export const season4Chronicles = {
       {
         it: 'Taena Merryweather è la moglie di lord Merryweather, venuto ad Approdo del Re con l’esercito dei Tyrell per il fidanzamento di [[margaery-tyrell|Margaery]] con re [[joffrey-baratheon|Joffrey]]. È al banchetto di nozze in cui il re muore. Al processo a [[tyrion-lannister|Tyrion]] è una dei molti testimoni di [[cersei-lannister|Cersei]], e giura di aver visto Tyrion versare qualcosa nel vino del re.',
         en: 'Taena Merryweather is the wife of Lord Merryweather, who came to King’s Landing with the Tyrell host for [[margaery-tyrell|Margaery]]’s betrothal to King [[joffrey-baratheon|Joffrey]]. She is at the wedding feast where the king dies. At [[tyrion-lannister|Tyrion]]’s trial she is one of [[cersei-lannister|Cersei]]’s many witnesses, and swears that she saw Tyrion drop something into the king’s wine.',
+      },
+    ),
+  ],
+  // The Eyrie (#1773).
+  'oswell-kettleblack': [
+    inBooks(
+      [35, 212],
+      { it: 'Il rematore', en: 'The oarsman' },
+      {
+        it: 'La notte in cui muore re [[joffrey-baratheon|Joffrey]], Oswell aspetta su una piccola barca alla riva del fiume e porta [[sansa-stark|Sansa Stark]] e ser [[dontos-hollard|Dontos]] fino alla nave di [[petyr-baelish|Petyr Baelish]]. Nelle Dita aiuta a portare a terra Sansa e Petyr. Alla torre Petyr lo fa avvicinare perché Sansa lo guardi bene, e lei lo riconosce come un Kettleblack. Petyr le racconta che, quando [[bronn|Bronn]], l’uomo di [[tyrion-lannister|Tyrion]], cercava spade da assoldare, è stato Petyr stesso a consigliare a Oswell di mandare i tre figli ad Approdo del Re, tra cui [[osmund-kettleblack|Osmund]].',
+        en: 'On the night King [[joffrey-baratheon|Joffrey]] dies, Oswell waits in a skiff on the riverbank and rows [[sansa-stark|Sansa Stark]] and Ser [[dontos-hollard|Dontos]] out to [[petyr-baelish|Petyr Baelish]]’s ship. In the Fingers he helps row Sansa and Petyr ashore. At the tower Petyr calls him up so that Sansa can take a good look at him, and she knows him for a Kettleblack. Petyr tells her that when [[bronn|Bronn]], [[tyrion-lannister|Tyrion]]’s man, was hiring swords, it was Petyr who advised Oswell to send his three sons to King’s Landing, [[osmund-kettleblack|Osmund]] among them.',
       },
     ),
   ],
