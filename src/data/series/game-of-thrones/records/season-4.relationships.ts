@@ -84,7 +84,7 @@ const essos = {
     character: 'daenerys-targaryen',
     type: { en: 'Besieger', it: 'Assediante' },
     summary: {
-      en: 'The queen besieging Meereen. He rode out to challenge her to send a champion, and insulted her and her army for an hour.',
+      en: 'The queen who was besieging Meereen. He rode out to challenge her to send a champion, and insulted her and her army for an hour.',
       it: 'La regina che assediava Meereen. Lui è uscito a cavallo a sfidarla a mandargli contro un campione, e per un’ora ha insultato lei e il suo esercito.',
     },
   },

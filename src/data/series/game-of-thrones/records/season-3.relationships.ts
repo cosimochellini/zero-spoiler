@@ -3236,7 +3236,7 @@ const essos4 = {
   // Mero, the books. He dies at his own pin.
   merDaenerys201: {
     character: 'daenerys-targaryen',
-    type: { en: 'Queen he attacked', it: 'Regina che ha aggredito' },
+    type: { en: 'Queen he attacked', it: 'Regina da lui aggredita' },
     summary: {
       en: 'The queen his company fought at Yunkai. He vanished in the fighting there, then attacked her in the camps outside Meereen, and died there.',
       it: 'La regina contro cui la sua compagnia ha combattuto a Yunkai. Mero è sparito durante i combattimenti, poi l’ha aggredita negli accampamenti fuori Meereen, e lì è morto.',
@@ -3281,7 +3281,7 @@ const essos4 = {
     type: { en: 'Queen', it: 'Regina' },
     summary: {
       en: 'The queen he serves. He takes Meereen’s fleet without her orders, which annoys her.',
-      it: 'La regina che serve. Si impadronisce della flotta di Meereen senza un suo ordine, e questo la irrita.',
+      it: 'La regina che serve. Si impadronisce della flotta di Meereen senza un ordine della regina, e questo la irrita.',
     },
   },
   daaDaenerys37: {
