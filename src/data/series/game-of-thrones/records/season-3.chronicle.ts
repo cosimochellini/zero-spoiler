@@ -896,6 +896,25 @@ export const season3Chronicles = {
         en: 'When [[roose-bolton|Roose Bolton]] sends [[jaime-lannister|Jaime]] to Lord Tywin, Qyburn rides with the escort of [[steelshanks-walton|Steelshanks Walton]]. He asks Jaime whether he enjoyed Pia the night before, and learns that Jaime sent her away. He tells Jaime that Lord Selwyn Tarth has promised [[vargo-hoat|Vargo Hoat]] three hundred gold dragons for [[brienne-of-tarth|Brienne]]’s safe return, but that Vargo wants more, sure there are sapphires on Tarth. When Jaime cries out from a fever dream in the night, Qyburn and Walton come to check on him. Jaime turns the column back to Harrenhal, and Qyburn goes with it.',
       },
     ),
+    // Brienne, Pod and Jaime’s road (#1775). His show 40 sits at Cersei II
+    // of A Feast for Crows (233), the chapter its episode page lists for
+    // Qyburn and the venom (#852), as Gregor’s story and Qyburn’s step do.
+    onScreen(
+      [31, 206],
+      { it: 'La mano di Qyburn', en: 'Qyburn’s fitting' },
+      {
+        it: 'Nelle stanze di [[cersei-lannister|Cersei]], Qyburn, che a Harrenhal aveva curato il moncherino di [[jaime-lannister|Jaime]], gli applica la mano d’oro che la regina ha fatto fare per il fratello. Jaime la trova inutile. Qyburn chiede a Cersei come stia, e lei risponde che i sintomi sono passati.',
+        en: 'In [[cersei-lannister|Cersei]]’s rooms, Qyburn, who tended [[jaime-lannister|Jaime]]’s stump at Harrenhal, fits him with the golden hand the queen has had made for her brother. Jaime finds it useless. Qyburn asks Cersei about her symptoms, and she answers that they are gone.',
+      },
+    ),
+    onScreen(
+      [40, 233],
+      { it: 'Metodi poco ortodossi', en: 'Less orthodox means' },
+      {
+        it: '[[gregor-clegane|Gregor Clegane]] è gravemente ferito dopo il duello con [[oberyn-martell|Oberyn Martell]]. Qyburn e il Gran Maestro [[pycelle|Pycelle]] concordano che la lancia di Oberyn era intinta nel veleno di manticora. Pycelle dice a [[cersei-lannister|Cersei]] che per Gregor probabilmente non c’è speranza, ma Qyburn sostiene di poter salvare Gregor con metodi meno ortodossi. Pycelle ricorda alla regina che Qyburn non è un maestro e che è stato cacciato dalla Cittadella per esperimenti contro natura. Cersei congeda Pycelle e ordina a Qyburn di fare ciò che serve. Qyburn avverte la regina che il trattamento potrebbe cambiare Gregor; quando è sicura che il trattamento non indebolirà Gregor, Cersei dice a Qyburn di procedere.',
+        en: '[[gregor-clegane|Gregor Clegane]] lies badly wounded after his fight with [[oberyn-martell|Oberyn Martell]]. Qyburn and Grand Maester [[pycelle|Pycelle]] agree that Oberyn’s spear was coated in manticore venom. Pycelle tells [[cersei-lannister|Cersei]] that Gregor probably cannot be saved, but Qyburn says that he may be able to save Gregor by less orthodox means. Pycelle reminds the queen that Qyburn is no maester and was expelled from the Citadel for unnatural experiments. Cersei dismisses Pycelle and orders Qyburn to do what is necessary. Qyburn warns the queen that the process may change Gregor; once she is sure that it will not weaken him, Cersei tells Qyburn to go ahead.',
+      },
+    ),
   ],
   'steelshanks-walton': [
     inBooks(
@@ -912,6 +931,24 @@ export const season3Chronicles = {
       {
         it: 'Steelshanks guida i duecento uomini di Forte Terrore che scortano [[jaime-lannister|Jaime Lannister]] da Harrenhal ad Approdo del Re, insieme a [[qyburn|Qyburn]]. Prende una strada lungo la riva orientale dell’Occhio degli Dei e vorrebbe fermarsi in un villaggio bruciato, ma Jaime insiste per proseguire. Dopo un sogno febbrile, Jaime vuole tornare indietro. Steelshanks rifiuta, finché Jaime non minaccia di dire a lord Tywin che a tagliargli la mano è stato Walton, non Zollo. A Harrenhal Jaime salta nella fossa dell’orso per salvare [[brienne-of-tarth|Brienne]], e gli uomini di Walton crivellano l’orso di quadrelli. In inferiorità di due a uno, i Bravi Camerati non possono fermarli.',
         en: 'Steelshanks leads the two hundred Dreadfort men who escort [[jaime-lannister|Jaime Lannister]] from Harrenhal to King’s Landing, with [[qyburn|Qyburn]] riding along. He takes a lake road on the eastern shore of the Gods Eye and wants to rest in a burned village, but Jaime insists they go on. After a fever dream, Jaime wants to turn back. Steelshanks refuses until Jaime threatens to tell Lord Tywin that it was Walton, not Zollo, who cut off his hand. At Harrenhal Jaime jumps into the bear pit to save [[brienne-of-tarth|Brienne]], and Walton’s men fill the bear with quarrels. Outnumbered two to one, the Brave Companions cannot stop them.',
+      },
+    ),
+    // Brienne, Pod and Jaime’s road (#1775): Jaime VII (206) and Jaime IX
+    // (216), ordered at the episodes of Jaime’s book stories there.
+    inBooks(
+      [31, 206],
+      { it: 'L’oro promesso', en: 'The promised gold' },
+      {
+        it: 'Steelshanks Walton e i suoi uomini di Forte Terrore portano a termine il viaggio da Harrenhal e conducono [[jaime-lannister|Jaime Lannister]] e [[brienne-of-tarth|Brienne]] ad Approdo del Re, con [[qyburn|Qyburn]] al seguito. Lì Walton e i suoi uomini ricevono l’oro che Jaime aveva promesso loro per tornare indietro a Harrenhal, e [[balon-swann|ser Balon Swann]] trova un alloggio per gli uomini dei Bolton.',
+        en: 'Steelshanks Walton and his Dreadfort men finish the journey from Harrenhal and bring [[jaime-lannister|Jaime Lannister]] and [[brienne-of-tarth|Brienne]] to King’s Landing, with [[qyburn|Qyburn]] riding along. There Walton and his men are paid the gold that Jaime promised them for turning back to Harrenhal, and [[balon-swann|Ser Balon Swann]] finds quarters for the Bolton men.',
+      },
+    ),
+    inBooks(
+      [35, 216],
+      { it: 'Una ragazza per il Nord', en: 'A girl for the north' },
+      {
+        it: 'Steelshanks Walton e i suoi uomini si preparano a lasciare Approdo del Re per il Nord con una ragazza che dice di essere [[arya-stark|Arya Stark]]. La ragazza sarà presentata a [[roose-bolton|Roose Bolton]], che il re ha appena nominato Protettore del Nord, e al figlio di Roose, Ramsay, a Forte Terrore. [[jaime-lannister|Jaime]] li guarda partire, ed è quasi certo che la ragazza non sia la vera Arya.',
+        en: 'Steelshanks Walton and his men make ready to leave King’s Landing for the north with a girl who claims to be [[arya-stark|Arya Stark]]. She is to be presented to [[roose-bolton|Roose Bolton]], whom the king has just named Warden of the North, and to Roose’s son Ramsay at the Dreadfort. [[jaime-lannister|Jaime]] watches them go, and is fairly sure the girl is not the real Arya.',
       },
     ),
   ],
