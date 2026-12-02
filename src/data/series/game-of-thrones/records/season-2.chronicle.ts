@@ -1942,6 +1942,18 @@ export const season2Chronicles = {
         en: 'At Pyke Yara opens a box carved with the Greyjoy kraken, sent with a letter from Lord Bolton’s bastard, [[ramsay-snow|Ramsay Snow]]. It holds a piece of her brother [[theon-greyjoy|Theon]]. Unless the ironborn leave the North by the full moon, more pieces will follow. Her father [[balon-greyjoy|Balon]] will not yield, and calls Theon useless: he disobeyed and can give the Greyjoys no heirs. Yara defies him. She will take the fastest ship in the fleet and the fifty best killers of the isles, sail for the Dreadfort and free her brother.',
       },
     ),
+    // Stage 4 (#1777), the show's: the raid on the Dreadfort, "The Laws of
+    // Gods and Men" (36). The episode's notes say the books have no
+    // equivalent; The Wayward Bride (298) orders it, as it orders her
+    // relationships.
+    onScreen(
+      [36, 298],
+      { it: 'Oltre le mura', en: 'Over the walls' },
+      {
+        it: 'Yara mantiene la parola e salpa per liberare il fratello [[theon-greyjoy|Theon]]. Prima dell’assalto legge la lettera in cui [[ramsay-snow|Ramsay Snow]] minaccia di scuoiare ogni uomo di ferro rimasto nel Nord. Poi risale il fiume in barca con gli uomini di ferro fino a Forte Terrore. Scalano le mura ed eliminano le guardie in silenzio. Da una guardia Yara viene a sapere che Theon è nei canili, poi uccide la guardia. Ma Theon, ormai Reek, non vuole andare: grida di essere Reek e morde la mano di Yara. Arriva Ramsay con i soldati e sguinzaglia i cani, e gli uomini di ferro fuggono alla nave. Quando uno degli uomini chiede di Theon, Yara risponde che il fratello è morto.',
+        en: 'Yara keeps her word and sails to free her brother [[theon-greyjoy|Theon]]. Before the attack she reads the letter in which [[ramsay-snow|Ramsay Snow]] threatens to flay every ironborn left in the North. Then she takes the ironborn upriver in boats to the Dreadfort. They climb the walls and quietly kill the guards. Yara learns from one guard that Theon is in the kennels, then kills the guard. But Theon, now Reek, will not come: Theon screams that he is Reek, and bites Yara’s hand. Ramsay arrives with his soldiers and looses the dogs, and the ironborn flee to their ship. When one of her men asks about Theon, Yara answers that her brother is dead.',
+      },
+    ),
   ],
   'aeron-greyjoy': [
     inBooks(
@@ -2298,6 +2310,43 @@ export const season2Chronicles = {
       {
         it: 'Il giovane che ha tenuto prigioniero e torturato [[theon-greyjoy|Theon]] è Ramsay Snow, il bastardo di [[roose-bolton|Roose Bolton]]. Mangia una salsiccia davanti a Theon, che ha evirato, e ci ride sopra. Quando Theon chiede di morire, Ramsay risponde che vivo vale di più, e lo picchia finché non accetta un nome nuovo, Reek. Scrive a [[balon-greyjoy|Balon Greyjoy]], a Pyke, e con la lettera manda una scatola. Gli uomini di ferro devono lasciare il Nord entro la luna piena, o lui manderà altri pezzi di Theon e scuoierà vivi tutti gli uomini di ferro che troverà, come ha fatto con quelli che si sono arresi a Grande Inverno.',
         en: 'The young man who has held and tortured [[theon-greyjoy|Theon]] is Ramsay Snow, the bastard of [[roose-bolton|Roose Bolton]]. He eats a sausage in front of Theon, whom he has gelded, and laughs about it. When Theon begs for death, Ramsay answers that he is worth more alive, and beats him until he accepts a new name, Reek. Ramsay writes to [[balon-greyjoy|Balon Greyjoy]] at Pyke and sends a box with the letter. The ironborn must leave the North by the full moon, or he will send more pieces of Theon and flay alive every ironborn he finds, as he flayed those who surrendered at Winterfell.',
+      },
+    ),
+    // Stage 4 (#1777). The show's: "The Lion and the Rose" (32), "The Laws
+    // of Gods and Men" (36) and "The Mountain and the Viper" (38); Reek I and
+    // II of A Dance with Dragons (284 and 292), past the stage (#852), only
+    // order them. The books': Jaime IX (216), the legitimisation, at episode
+    // 38, as his role step is.
+    onScreen(
+      [32, 284],
+      { it: 'La caccia', en: 'The hunt' },
+      {
+        it: 'Con archi e cani, Ramsay dà la caccia a una ragazza nei boschi vicino a Forte Terrore, insieme a [[myranda|Myranda]] e a [[theon-greyjoy|Theon]], che ora serve Ramsay con il nome di Reek. La ragazza ha reso gelosa Myranda, spiega Ramsay, e deve sparire. Myranda colpisce la ragazza a una gamba con una freccia, e Ramsay aizza i cani contro la ragazza, che viene uccisa. Poi torna a casa il padre di Ramsay, [[roose-bolton|Roose]], con una nuova moglie. Roose è furioso perché Ramsay ha mutilato un ostaggio prezioso. Per dimostrare quanto Reek sia docile, Ramsay si fa radere da Reek, e Reek ammette che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono vivi. Roose manda Ramsay e Reek a prendere la roccaforte degli uomini di ferro che sbarra la strada verso il Nord: se Ramsay ci riuscirà, Roose valuterà di legittimare Ramsay.',
+        en: 'With bows and dogs, Ramsay hunts a girl through the woods near the Dreadfort, with [[myranda|Myranda]] and with [[theon-greyjoy|Theon]], who now serves Ramsay as Reek. The girl made Myranda jealous, Ramsay explains, so the girl has to go. Myranda hits the girl in the leg with an arrow, and Ramsay lets his dogs kill the girl. Then Ramsay’s father, [[roose-bolton|Roose]], comes home with a new wife. Roose is furious that Ramsay has maimed a valuable hostage. To show how docile Reek is, Ramsay has Reek shave Ramsay, and Reek admits that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are alive. Roose sends Ramsay and Reek to take the ironborn’s stronghold that bars the road north: if Ramsay succeeds, Roose will consider legitimising Ramsay.',
+      },
+    ),
+    onScreen(
+      [36, 292],
+      { it: 'Un bagno per Reek', en: 'A bath for Reek' },
+      {
+        it: 'Ramsay è a letto con [[myranda|Myranda]] quando [[asha-greyjoy|Yara]] e un gruppo di uomini di ferro scalano le mura di Forte Terrore per liberare il fratello di Yara, [[theon-greyjoy|Theon]]. Trovano Theon nei canili, ma Theon, ormai Reek, non vuole andare con loro. Ramsay arriva con i soldati, e nello scontro cadono uomini da entrambe le parti. Yara offre a Ramsay la vita in cambio di Theon; Ramsay invece sguinzaglia i cani, e gli uomini di ferro fuggono senza Theon. Per premiare la fedeltà di Reek, Ramsay prepara un bagno per Reek e lava Reek di persona. Ramsay chiede a Reek se vuole bene al padrone, e Reek risponde di sì. A Ramsay serve che Reek si finga Theon Greyjoy, per riprendere la roccaforte degli uomini di ferro che sbarra la strada verso il Nord.',
+        en: 'Ramsay is in bed with [[myranda|Myranda]] when [[asha-greyjoy|Yara]] and a band of ironborn climb the walls of the Dreadfort to free Yara’s brother, [[theon-greyjoy|Theon]]. They find Theon in the kennels, but Theon, now Reek, will not go with them. Ramsay arrives with his soldiers, and men fall on both sides. Yara offers to spare Ramsay if Ramsay hands Theon over; instead Ramsay looses his dogs, and the ironborn flee without Theon. To reward Reek’s loyalty, Ramsay gives Reek a bath and washes Reek in person. Ramsay asks whether Reek loves Ramsay, and Reek says yes. Ramsay needs Reek to pretend to be Theon Greyjoy, to win back the ironborn’s stronghold that bars the road north.',
+      },
+    ),
+    onScreen(
+      [38, 292],
+      { it: 'Lo stendardo dei Greyjoy', en: 'The Greyjoy banner' },
+      {
+        it: 'Ramsay assedia Moat Cailin e manda dentro la fortezza [[theon-greyjoy|Theon]], il servo Reek, nei panni di Theon Greyjoy, per promettere agli uomini di ferro della guarnigione che chi si arrende potrà tornare a casa sano e salvo. La guarnigione si arrende, e Ramsay fa scuoiare vivi tutti gli uomini di ferro: non ha mai avuto intenzione di lasciarli andare. Ramsay porta al padre, [[roose-bolton|Roose]], lo stendardo dei Greyjoy preso alla fortezza. Su una collina Roose consegna a Ramsay un documento che fa di Ramsay un Bolton legittimo. Ramsay giura di onorare il padre, e cavalca con Reek e con l’esercito di Roose verso Grande Inverno.',
+        en: 'Ramsay lays siege to Moat Cailin and sends [[theon-greyjoy|Theon]], his servant Reek, into the fortress as Theon Greyjoy, to promise the ironborn garrison safe passage home if they surrender. The garrison surrenders, and Ramsay has every one of the ironborn flayed alive: Ramsay never meant to let them go. Ramsay brings the Greyjoy banner from the fortress to his father, [[roose-bolton|Roose]]. On a hill Roose hands Ramsay a document that makes Ramsay a legitimate Bolton. Ramsay swears to honour his father, and rides with Reek and Roose’s army toward Winterfell.',
+      },
+    ),
+    inBooks(
+      [38, 216],
+      { it: 'Firmato dal re', en: 'Signed by the king' },
+      {
+        it: 'Ad Approdo del Re, re [[tommen-baratheon|Tommen]] firma i documenti che [[kevan-lannister|ser Kevan]] porta davanti al Concilio ristretto. Con questi la corona legittima Ramsay Snow e nomina il padre di Ramsay, [[roose-bolton|Roose Bolton]], Protettore del Nord. [[steelshanks-walton|Steelshanks Walton]] si prepara a partire con una ragazza che dice di essere [[arya-stark|Arya Stark]], da presentare a Roose e a Ramsay a Forte Terrore. [[jaime-lannister|Jaime]] guarda i preparativi, ed è quasi certo che la ragazza non sia la vera Arya.',
+        en: 'In King’s Landing, King [[tommen-baratheon|Tommen]] signs the papers that [[kevan-lannister|Ser Kevan]] brings before the small council. With them the crown legitimises Ramsay Snow and names Ramsay’s father, [[roose-bolton|Roose Bolton]], Warden of the North. [[steelshanks-walton|Steelshanks Walton]] makes ready to leave with a girl who claims to be [[arya-stark|Arya Stark]], to be presented to Roose and Ramsay at the Dreadfort. [[jaime-lannister|Jaime]] watches them make ready, and is fairly sure the girl is not the real Arya.',
       },
     ),
   ],
