@@ -1591,12 +1591,20 @@ const STAGES: {
     source: 'chapter',
     stage: 1,
   },
+  // His sword back on its rack in the books, stage 4 (#1762).
+  {
+    id: 'barristan-selmy',
+    episode: 38,
+    chapter: 215,
+    source: 'chapter',
+    stage: 2,
+  },
   {
     id: 'barristan-selmy',
     episode: 44,
     chapter: 344,
     source: 'episode',
-    stage: 2,
+    stage: 3,
   },
   { id: 'petyr-baelish', episode: 38, chapter: 224 },
   {
