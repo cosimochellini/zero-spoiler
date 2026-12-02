@@ -258,7 +258,7 @@ function sourceOf(story) {
   )
 }
 
-/** The Game of Thrones Wiki's episode pages, in airing order (seasons 1–3). */
+/** The Game of Thrones Wiki's episode pages, in airing order (seasons 1–4). */
 const THRONES_EPISODE_PAGES = [
   'Winter_Is_Coming',
   'The_Kingsroad',
@@ -290,6 +290,16 @@ const THRONES_EPISODE_PAGES = [
   'Second_Sons_(episode)',
   'The_Rains_of_Castamere_(episode)',
   'Mhysa',
+  'Two_Swords',
+  'The_Lion_and_the_Rose',
+  'Breaker_of_Chains',
+  'Oathkeeper_(episode)',
+  'First_of_His_Name',
+  'The_Laws_of_Gods_and_Men',
+  'Mockingbird',
+  'The_Mountain_and_the_Viper',
+  'The_Watchers_on_the_Wall',
+  'The_Children',
 ]
 
 /**

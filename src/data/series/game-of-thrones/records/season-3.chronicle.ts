@@ -270,6 +270,23 @@ export const season3Chronicles = {
         en: 'Olenna Tyrell, the Queen of Thorns, joins her granddaughter [[margaery-tyrell|Margaery]] for supper with [[sansa-stark|Sansa]] and takes the most interest in her. She scoffs at [[renly-baratheon|Renly]]’s ambitions and calls her own son an oaf for allying with the Lannisters. She wants the truth about [[joffrey-baratheon|Joffrey]], and when Sansa fears listeners, has her fool sing at the top of his voice. Sansa whispers that Joffrey is a monster. The wedding will go on, Olenna says, and she proposes that Sansa marry her grandson Willas.',
       },
     ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [34, 216],
+      { it: 'La partenza per Alto Giardino', en: 'Leaving for Highgarden' },
+      {
+        it: 'Olenna dice alla nipote [[margaery-tyrell|Margaery]] che sta per partire per Alto Giardino. Le parla delle prossime nozze con il nuovo re, [[tommen-baratheon|Tommen]], e la avverte che [[cersei-lannister|Cersei]] metterà Tommen contro Margaery se lei non agisce in fretta. Per ora Cersei è occupata ad accusare il fratello [[tyrion-lannister|Tyrion]] dell’omicidio del figlio. Margaery chiede come possa Olenna essere certa che Tyrion sia innocente; Olenna risponde che lo è di sicuro, e chiude il discorso.',
+        en: 'Olenna tells her granddaughter [[margaery-tyrell|Margaery]] that she is about to leave for Highgarden. She speaks of Margaery’s coming marriage to the new king, [[tommen-baratheon|Tommen]], and warns that [[cersei-lannister|Cersei]] will turn Tommen against Margaery unless she acts fast. For now Cersei is busy accusing her brother [[tyrion-lannister|Tyrion]] of murdering her son. Margaery asks how Olenna can be sure Tyrion is innocent; Olenna says he certainly is, and firmly ends the talk.',
+      },
+    ),
+    inBooks(
+      [32, 204],
+      { it: 'Le nozze reali', en: 'The royal wedding' },
+      {
+        it: 'Mentre gli ospiti entrano nel salone per il banchetto di nozze di re [[joffrey-baratheon|Joffrey]] e della nipote [[margaery-tyrell|Margaery]], Olenna va da [[sansa-stark|Sansa]] a dirle quanto è bella. Durante il banchetto Joffrey costringe lo zio [[tyrion-lannister|Tyrion]] a servirgli il vino. Quando il re comincia a soffocare, Olenna e Margaery gridano aiuto, ma la Guardia reale non può fare nulla, e Joffrey muore. [[cersei-lannister|Cersei]] fa arrestare Tyrion.',
+        en: 'As the guests enter the ballroom for the wedding feast of King [[joffrey-baratheon|Joffrey]] and her granddaughter [[margaery-tyrell|Margaery]], Olenna comes over to tell [[sansa-stark|Sansa]] how beautiful she looks. During the feast Joffrey makes his uncle [[tyrion-lannister|Tyrion]] serve him wine. When the king begins to choke, Olenna and Margaery cry out for help, but the Kingsguard can do nothing, and Joffrey dies. [[cersei-lannister|Cersei]] has Tyrion arrested.',
+      },
+    ),
   ],
   'megga-tyrell': [
     inBooks(

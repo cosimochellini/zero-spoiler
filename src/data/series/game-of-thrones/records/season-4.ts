@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { season4Chronicles } from './season-4.chronicle'
 import { season4Relationships } from './season-4.relationships'
 
 /**
@@ -56,6 +57,7 @@ export const season4: ThronesSaga = {
           value: { it: 'Casa Merryweather', en: 'House Merryweather' },
         },
       ],
+      chronicle: season4Chronicles['taena-merryweather'],
     },
     // #1749: the Eyrie, Sansa and Petyr's road to the Vale.
     // Books only: his log is Sansa VI's (chapter 212), where Petyr calls him

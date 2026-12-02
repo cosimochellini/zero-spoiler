@@ -278,6 +278,17 @@ const WALL_177 = `${ASOS_AWOIAF}33`
 const WALL_185 = `${ASOS_AWOIAF}41`
 const WALL_190 = `${ASOS_AWOIAF}46`
 const WALL_192 = `${ASOS_AWOIAF}48`
+// The King’s Landing cast of the fourth stage (#1771): Tyrion VI to XI,
+// Sansa IV and V and Jaime VII and IX of A Storm of Swords, by site chapter.
+const KL_197 = `${ASOS_AWOIAF}53`
+const KL_203 = `${ASOS_AWOIAF}59`
+const KL_204 = `${ASOS_AWOIAF}60`
+const KL_205 = `${ASOS_AWOIAF}61`
+const KL_206 = `${ASOS_AWOIAF}62`
+const KL_210 = `${ASOS_AWOIAF}66`
+const KL_214 = `${ASOS_AWOIAF}70`
+const KL_216 = `${ASOS_AWOIAF}72`
+const KL_221 = `${ASOS_AWOIAF}77`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -1836,7 +1847,7 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_28,
       note: 'Show: the King’s Landing synopsis: the promise not to mistreat her, the ceremony at the Great Sept, Joffrey removing the stool, Sansa asked to kneel, the drinking, Joffrey calling for the bedding, the dagger slammed into the table and the threat, Tywin defusing it, Tyrion feigning drunkenness, his refusal to consummate unless she wants it, and the couch (GOT308). Sansa III (site 172), which the episode adapts, orders it.',
     },
-    '30:197': {
+    '30:episode': {
       source: EPISODE_30,
       note: 'Show: the King’s Landing synopsis: the walk in the garden and Sansa’s prank, Podrick summoning him, Pycelle’s coded letter from Lord Frey, Robb and Catelyn dead, Joffrey and Robb’s head, Tyrion forbidding it, Tywin confirming he orchestrated it, the wish to throw his newborn son into the sea, and Sansa already informed (GOT310). Tyrion VI (site 197), which the episode adapts, orders it; the show tells it alone in the stage.',
     },
@@ -1863,6 +1874,62 @@ export const GAME_OF_THRONES_SOURCES = {
     '31:182': {
       source: KL_182,
       note: 'Tyrion V (site 182), cached synopsis: the small retinue, Oberyn instead of Doran, the Red Viper who crippled Willas Tyrell, the visit to Casterly Rock with Elia when Tyrion was an infant, “when will justice be served?”, Gregor and whence came his orders, and Tyrion’s warning about the Tyrell host. Episode 31, Oberyn’s show gate, orders it.',
+    },
+    '31:202': {
+      source: EPISODE_31,
+      note: 'Show: the King’s Landing synopsis: Tyrion, Bronn and Podrick wait on the road for Doran, a Dornish lord says he stayed home in poor health and Oberyn came in his place, the brothel where Oberyn stabs a Lannister soldier through the wrist, his wish for revenge for Elia and her children, the failed comfort for Sansa, and Shae in Tyrion’s bed accusing him of the diamonds and the ship he knows nothing of (GOT401). Tyrion VII (site 202), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '32:episode': {
+      source: EPISODE_32,
+      note: 'Show: the King’s Landing synopsis: Varys warns that Shae has been seen and Cersei told, Tyrion tells Shae she is only a whore and sends her to a ship for Pentos, the dwarfs at the feast, the suggestion that Tyrion fight, his retort, the wine poured over his head, the cupbearer, the cup Joffrey drains, his death and Cersei’s order to seize Tyrion (GOT402). Tyrion VIII (site 204), which the episode adapts, orders it; Tyrion’s imprisoned step is at 32/204.',
+    },
+    '33:210': {
+      source: EPISODE_33,
+      note: 'Show: the King’s Landing synopsis: Podrick in the cell with smuggled food and the list of witnesses, Sansa vanished after the death, Bronn under investigation, no word of Shae, the request for Jaime, the many with a motive and only Cersei ruled out, the knighthood Podrick refused for testifying, and the order to leave the city (GOT403). Tyrion IX (site 210), which the episode adapts, orders it.',
+    },
+    '34:221': {
+      source: EPISODE_34,
+      note: 'Show: the King’s Landing synopsis: Jaime in the cell confessing that Cersei asked him to kill Tyrion, Tyrion convincing him of his innocence, no proof or confession would satisfy Cersei, a judge who always wanted him dead, the knighthood for whoever captures Sansa, and Sansa’s part denied despite the best motive (GOT404). Tyrion XI (site 221), the chapter the episode’s “In the books” list ties to Jaime’s visit to the cell, orders it.',
+    },
+    '36:214': {
+      source: EPISODE_36,
+      note: 'Show: the King’s Landing synopsis: Tommen recuses himself and names Tywin, Oberyn and Mace as judges; Meryn, Pycelle, Cersei and Varys testify; Jaime’s deal at the recess and his plea to Tyrion to keep quiet; Shae says Tyrion and Sansa planned the murder and tells of his desires; Tyrion’s outburst, guilty of being a dwarf, the wish to watch them all die of poison, and the demand for a trial by combat (GOT406). Tyrion X (site 214), Shae’s testimony and the demand, orders it.',
+    },
+    '37:210': {
+      source: EPISODE_37,
+      note: 'Show: the King’s Landing synopsis: Jaime declines to be champion, unable to fight well with his left hand; Bronn in a lord’s clothes, betrothed by Cersei’s doing, refusing to face the Mountain; Tyrion heartbroken but understanding; Oberyn’s visit, the baby he saw at Casterly Rock instead of the monster he and Elia were told of, Cersei blaming Tyrion for their mother and hurting him until Jaime stopped her, those he blames close at hand, and the offer to be Tyrion’s champion (GOT407). Tyrion IX (site 210), which the episode adapts, orders it.',
+    },
+    '38:episode': {
+      source: EPISODE_38,
+      note: 'Show: the King’s Landing synopsis: the last drink in the cell and the simple-minded cousin who smashed beetles, Oberyn drinking without a helm in light armor against the Mountain in heavy armor, the wounds and the spear that pins Gregor, the demand to confess and name who gave the order, Gregor’s trip, admission and the crushed skull, and Tywin’s sentence of death (GOT408). Tyrion X (site 214), which the episode adapts, orders it; Tyrion’s condemned step and Oberyn’s death are at 38/214.',
+    },
+    '40:episode': {
+      source: EPISODE_40,
+      note: 'Show: the King’s Landing synopsis: Jaime opens the cell, Varys has a galley for the Free Cities, the goodbye, the secret passages to the Tower of the Hand, Shae in Tywin’s bed, the knife, the necklace, Joffrey’s old crossbow, Tywin in the privy, the word whore said again, the two bolts, and Varys hiding Tyrion in a crate and sailing with him when the bells toll (GOT410). Tyrion XI (site 221), which the episode adapts, orders it; Tyrion’s escape, Shae’s death and Tywin’s are at 40/221.',
+    },
+    '30:chapter': {
+      source: KL_197,
+      note: 'Tyrion VI (site 197), cached A Wiki of Ice and Fire synopsis: the summons to the Hand’s solar with Joffrey, Cersei, Kevan and Pycelle, the trout and the pair of wolf pelts, Robb killed at his uncle’s wedding and Catelyn probably too, Joffrey’s wish to serve Robb’s head to Sansa, Tyrion calling him a monster and warning that kings are dying, Joffrey sent to bed, the Mountain not to be given up, Roose Bolton made Warden of the North, and the bitter question about Sansa’s fertility. Episode 30 adapts the chapter.',
+    },
+    '32:203': {
+      source: KL_203,
+      note: 'Tyrion VII and Sansa IV (sites 202 and 203), cached synopses: the details of what the Freys did to the corpses, Varys’s warning that he will tell the queen the truth about Shae, the plan to marry her to Ser Tallad, the copy of the Lives of Four Kings, Joffrey hacking it with Tywin’s Valyrian sword, another gift owed, and the dagger with a dragonbone hilt that unsettles him. Site 203, the later chapter, holds it all; episode 32 adapts both.',
+    },
+    '32:chapter': {
+      source: KL_204,
+      note: 'Tyrion VIII (site 204), cached synopsis: Tyrion drinking through the wedding in the Great Sept and the feast, the order to fight the dwarf jousters as champion, the refusal, the goblet of wine over his head, the cupbearer, Joffrey eating from Tyrion’s slice of pigeon pie, the choking, Olenna and Margaery calling for help, the wine poured out, the dying king reaching or pointing, Sansa slipping off, and Cersei’s order to arrest him. Episode 32 adapts the chapter; Tyrion’s imprisoned step is at 32/204.',
+    },
+    '36:210': {
+      source: KL_210,
+      note: 'Tyrion IX (site 210), cached synopsis: the tower cell, Kevan naming the judges, Cersei to name Gregor as champion, Bronn to marry Lollys and paid by the queen, refusing; at the trial no witnesses of his own, Pycelle on the stolen poisons, Taena on what he dropped into the wine; Kevan’s offer of the black that night, Varys’s evidence the next morning, and Oberyn’s visit, the truth about Elia and the talk of saving him as champion. Episode 36, the trial and Taena’s show order, orders it.',
+    },
+    '38:chapter': {
+      source: KL_214,
+      note: 'Tyrion X (site 214), cached synopsis: Podrick hesitating, Shae the last witness accusing Tyrion and Sansa, the laughter, the offer to confess, the trial by battle demanded, Oberyn as champion, Tywin setting it for the next morning, the spear and light armor, Gregor wounded and brought down, Oberyn dragged down and his head crushed while Gregor admits to Elia and her children, and the gold cloaks taking Tyrion to the black cells. Episode 38 adapts the combat; Tyrion’s condemned step is at 38/214.',
+    },
+    '40:chapter': {
+      source: KL_221,
+      note: 'Tyrion XI (site 221), cached synopsis: Jaime frees him before the beheading and has coerced Varys into finding a ship, Tysha a crofter’s daughter and the lie Tywin forced on Jaime, the punch, the false admission, Cersei with Lancel and Osmund, Varys and the ladder to the Tower of the Hand, Shae in Tywin’s bed with the chain of office, the strangling, Tywin in the privy, the question about Tysha, and the bolt that kills him. Episode 40 adapts the chapter; Tyrion’s escape, Shae’s death and Tywin’s are at 40/221.',
     },
   },
   'jaime-lannister': {
@@ -2076,7 +2143,7 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_27,
       note: 'Show: the King’s Landing synopsis: the summons, the council moved to the Tower of the Hand, too many steps, Tywin ascending to stand by the throne and offering to have him carried, the dragons dismissed as curiosities far away, heeding counsel, and the slight bow (GOT307). Sansa III (site 172), the last King’s Landing chapter before the episode, orders it.',
     },
-    '30:197': {
+    '30:episode': {
       source: EPISODE_30,
       note: 'Show: the King’s Landing synopsis: the council in Tywin’s chambers, Lord Frey’s letter, Robb and Catelyn dead, Robb’s head for Sansa, everyone his to torment, a man who must say he is king is “no true king”, Joffrey sent to bed with a sedative from Pycelle, Tywin confirming he orchestrated it, and the newborn he wanted to throw into the sea (GOT310). Tyrion VI (site 197), which the episode adapts, orders it.',
     },
@@ -2092,6 +2159,42 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_176,
       note: 'Tyrion IV (site 176), cached synopsis: the two Valyrian swords reworked by Tobho Mott for Joffrey and Jaime, no Valyrian sword in the house for hundreds of years, the order to consummate, Mace rejecting the Cersei and Willas match, probably on the Queen of Thorns’ word, Pycelle’s tidings from the Wall, and Janos Slynt for Lord Commander. Mace opens on screen only at 32, so he is “Lord Tyrell”. Episode 28 orders it, as for Tyrion’s story of the chapter.',
     },
+    '31:episode': {
+      source: EPISODE_31,
+      note: 'Show: the King’s Landing synopsis: Ice melted down and reforged into two swords, the wolf-pelt scabbard burned, one sword given to Jaime, no Valyrian blade in the family for generations, the steel from someone who no longer needed it, the wish that Jaime be his heir at Casterly Rock, Jaime’s refusal, and the sword kept anyway (GOT401). Jaime VII (site 206), which the episode adapts (its “In the books” list), orders it.',
+    },
+    '33:210': {
+      source: EPISODE_33,
+      note: 'Show: the King’s Landing synopsis: the capital sealed, Tywin teaching Tommen in the Great Sept, the visit to Oberyn with Ellaria, poisons and the trial, Elia and the Mountain, the denial, the promised meeting with Gregor, the small council seat for the third judge, and Dorne against the Greyjoys, the wildlings and the Targaryen girl with three dragons (GOT403). Tyrion IX (site 210), the judges the episode adapts, orders it.',
+    },
+    '36:214': {
+      source: EPISODE_36,
+      note: 'Show: the King’s Landing synopsis: the small council, the Hound seen in the Riverlands and the bounty, Daenerys’s conquest of Meereen and the measures against an invasion, the trial with Tywin as judge, Jaime’s offer at the recess to leave the Kingsguard and be his heir, Tywin’s acceptance with the Night’s Watch for Tyrion, Shae called as the next witness, Tyrion sent back to the dungeons and his demand for a trial by combat (GOT406). Tyrion X (site 214), which the episode adapts, orders it.',
+    },
+    '38:214': {
+      source: EPISODE_38,
+      note: 'Show: the King’s Landing synopsis: Pycelle’s long-winded prayer for the gods to favor the innocent cut short by Tywin, Oberyn wounding the Mountain and demanding a confession and that it was Tywin who gave the order, Gregor seizing him, admitting to Elia and crushing his skull, and Tywin proclaiming the will of the gods: Tyrion guilty and sentenced to death (GOT408). Tyrion X (site 214), which the episode adapts, orders it.',
+    },
+    '40:episode': {
+      source: EPISODE_40,
+      note: 'Show: the King’s Landing synopsis: Cersei refusing to wed Loras, Tywin calling the matter closed, her threat to tell everyone the truth about her and Jaime, his charge that she lies; then Tyrion with the crossbow in the privy, Tywin’s claim that he never meant to have him killed, Shae dead and called a whore, the word said again, and the two bolts that kill him (GOT410). Tyrion XI (site 221), which the episode adapts, orders it; Tywin’s death is at 40/221.',
+    },
+    '30:chapter': {
+      source: KL_197,
+      note: 'Tyrion VI (site 197), cached synopsis: generous terms for the lords who yield, every castle spared but Harrenhal, which Gregor is to take from the Brave Companions, the Mountain kept and Amory Lorch to be blamed if the Dornish ask, why Rhaegar’s children had to die, Robb’s killing planned with Walder Frey at his uncle’s wedding, the blood on Frey’s hands, Roose Bolton as Warden and his bastard to marry Arya. Episode 30 adapts the chapter.',
+    },
+    '31:chapter': {
+      source: KL_206,
+      note: 'Jaime VII (site 206), cached synopsis: Tywin furious that Vargo Hoat maimed Jaime, the Bloody Mummers routed at Harrenhal, Gregor to kill Vargo soon, the plan to bribe the High Septon to release Jaime from his vows, a new husband for Cersei and perhaps Margaery for Jaime, Jaime’s refusal, and Tywin turning away: not his son, go do your duty. Episode 31 adapts the chapter (its “In the books” list).',
+    },
+    '35:216': {
+      source: KL_216,
+      note: 'Jaime IX (site 216), cached synopsis: Gregor’s screams from Pycelle’s solar, Tywin’s order to heal him so that the King’s Justice can execute him rather than let him die of a poisoned spear, to placate Dorne after Oberyn’s death; Stannis gone from Dragonstone, Tywin unlike Pycelle sure he will fight on, Dorne the danger; and, as Cersei tells Jaime, Tywin’s plan to send her to Casterly Rock and marry Tommen to Margaery. Episode 35, Tommen’s king step, orders it.',
+    },
+    '40:chapter': {
+      source: KL_221,
+      note: 'Tyrion XI (site 221), cached synopsis: Tyrion, freed by Jaime, up the ladder into the Tower of the Hand, Shae strangled in Tywin’s bed, the crossbow from the wall, Tywin in the privy ordering him to put it down, the promise that he never meant to carry out the sentence and would let him take the black, the question about Tysha, the steward who sent her away, and the bolt that kills him. Episode 40 adapts the chapter; Tywin’s death is at 40/221.',
+    },
   },
   'kevan-lannister': {
     '8:57': {
@@ -2105,6 +2208,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '25:163': {
       source: KL_163,
       note: 'Tyrion III (site 163), cached synopsis: Kevan revealing Balon Greyjoy’s letters with terms of alliance, the north as his price, Tywin refusing while other options present themselves, Tyrion, Cersei and Kevan kept back, Robb’s marriage to Jeyne Westerling, and Kevan on Sybell, a Spicer of low birth descended from traders. Episode 25 orders it, as for Tywin’s story of the chapter; Jeyne opens there too (23).',
+    },
+    '36:210': {
+      source: KL_210,
+      note: 'Tyrion IX (site 210), cached synopsis: Kevan telling Tyrion in his tower cell that Tywin, Mace and Oberyn will judge him and that Cersei will name Gregor as champion, the offer that night to confess and take the black, Tyrion dismissive, and Kevan’s loyalty to Tywin, who made the Lannisters’ enemies pay for their abuse of Tytos, a peaceful but weak man. Episode 36, the trial, orders it.',
     },
   },
   'cersei-lannister': {
@@ -2256,6 +2363,42 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_172,
       note: 'Sansa III (site 172), cached synopsis: the gown Cersei had made, the daydream of Willas, the queen revealing the wedding that afternoon, no way out, and Tyrion threatening Joffrey over the bedding. The smoke-spoiled and outgrown clothes are Sansa II’s (site 160), in the same cache. Episode 28 adapts the chapter.',
     },
+    '31:206': {
+      source: EPISODE_31,
+      note: 'Show: the King’s Landing synopsis: the golden hand Cersei had made, Qyburn fitting it, her symptoms gone, Jaime staying in the Kingsguard to be close to her, the kiss refused, her hint of other lovers, and the handmaiden coming with important news for her (GOT401). Jaime VII (site 206), which the episode adapts, orders it.',
+    },
+    '32:204': {
+      source: EPISODE_32,
+      note: 'Show: the King’s Landing synopsis: Cersei spots Shae at the breakfast and tells Tywin she is Tyrion’s whore, Tywin has her sent to the Tower of the Hand, Joffrey, Tommen and Cersei laughing at the dwarfs, Jaime and Cersei turning Joffrey over, his death, and her sobbing order to seize Tyrion (GOT402). Tyrion VIII (site 204), which the episode adapts, orders it; Joffrey’s death is at 32/204.',
+    },
+    '33:episode': {
+      source: EPISODE_33,
+      note: 'Show: the King’s Landing synopsis: Cersei, still holding Joffrey, demands that Sansa be found; in the Great Sept she calls for the deaths of Tyrion and Sansa; Jaime sends the septon and septas away; she refuses him and asks him to stop, he does not, and they have sex beside the corpse (GOT403). Jaime VII (site 206), the sept scene the episode adapts, orders it.',
+    },
+    '35:episode': {
+      source: EPISODE_35,
+      note: 'Show: the King’s Landing synopsis: Tommen crowned, Cersei’s apparent gesture of peace to a wary Margaery, the ship she asks Oberyn to take to Myrcella, unseen for over a year, for the missed nameday, and Tywin on the debt to the Iron Bank, the mines dry for three years, the need for the Tyrells and her idea of dealing with the bank dismissed (GOT405). Jaime IX (site 216), where the books make Tommen king, orders it; his king step is at 35/216.',
+    },
+    '37:210': {
+      source: EPISODE_37,
+      note: 'Show: the King’s Landing synopsis: Gregor killing prisoners with a greatsword, Cersei thanking him for his haste in returning as her champion, his question about whom he will fight and her answer, and Bronn betrothed by Cersei’s doing and refusing Tyrion (GOT407). Tyrion IX (site 210), where the books have Cersei name Gregor, orders it.',
+    },
+    '40:221': {
+      source: EPISODE_40,
+      note: 'Show: the King’s Landing synopsis: Pycelle on the manticore venom and Gregor beyond hope, Qyburn claiming he can save him, Pycelle dismissed, Cersei refusing to wed Loras and be sent away from her last son, her threat to tell everyone that the rumors about her and Jaime are true, Tywin saying she lies, and Cersei telling Jaime in the White Sword Tower that she chooses him (GOT410). Tyrion XI (site 221), which the episode adapts, orders it.',
+    },
+    '30:197': {
+      source: KL_197,
+      note: 'Tyrion VI (site 197), cached synopsis: Cersei saying it is Tywin who won the war, calling Joffrey’s demand for Robb’s head a jest, ordering him to apologize when he says Tywin hid at Casterly Rock, blaming Robert for the idea once Joffrey is sent to bed, Robert hitting Joffrey so hard he lost two teeth and her threat to kill him, and Tywin sending her away. Episode 30 adapts the chapter.',
+    },
+    '33:chapter': {
+      source: KL_206,
+      note: 'Jaime VII (site 206), cached synopsis: Jaime finds Cersei in the castle sept where Joffrey lies in state and shows her his stump, she asks him to kill Tyrion and recalls Tyrion’s threat over Alayaya, he wants to learn more, they have sex on the Mother’s altar, she calls it folly with their father in the castle, he proposes they wed openly, Tommen keeping Casterly Rock, and she sends him away. Episode 33 adapts the sept scene.',
+    },
+    '35:chapter': {
+      source: KL_216,
+      note: 'Jaime IX (site 216), cached synopsis: Cersei in the White Sword Tower, Tywin’s plan to send her to Casterly Rock for a free hand with Tommen and to marry Tommen to Margaery, Jaime refusing to talk to him, Cersei denying the assassin sent after Bran, Jaime’s realization that it was Joffrey, neither believing the other about Joffrey or about Tyrion, and Jaime sending her off when she unlaces his breeches. Episode 35, Tommen’s king step, orders it.',
+    },
   },
   'joffrey-baratheon': {
     '1:5': {
@@ -2362,13 +2505,33 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_28,
       note: 'Show: the King’s Landing synopsis: Joffrey escorting Sansa in her father’s place, the stool removed and the snickers, the drinking against Cersei’s protests, the taunts, the threat with the Kingsguard holding her down, the bedding called for, the dagger and Tyrion’s threat, and Tywin blaming the drink (GOT308). Sansa III (site 172), which the episode adapts, orders it.',
     },
-    '30:197': {
+    '30:episode': {
       source: EPISODE_30,
       note: 'Show: the King’s Landing synopsis: Joffrey explaining Lord Frey’s coded message, Robb and Catelyn dead, Robb’s head for Sansa at the wedding feast, Tyrion forbidding it, everyone his to torment, “no true king”, the coward who hid under Casterly Rock while Robert won the war, and Joffrey sent to bed (GOT310). Tyrion VI (site 197), which the episode adapts, orders it.',
     },
     '28:chapter': {
       source: KL_172,
       note: 'Sansa III (site 172), cached synopsis: the wedding in the royal sept, Tywin’s wish, the feast in the Small Hall, Tyrion demanding no bedding, and Tyrion having to threaten Joffrey to keep him from making the tense moment worse. Added after verification (#1660). Episode 28 adapts the chapter.',
+    },
+    '31:211': {
+      source: EPISODE_31,
+      note: 'Show: the King’s Landing synopsis: Jaime, Meryn and Joffrey on the wedding’s security, the boast of feeding the people and winning the war, Jaime on the Tyrells and Stannis still alive, the book of the Kingsguard’s history, the sneer at Jaime’s brief entry and the question about serving with one hand (GOT401). Jaime VIII (site 211), the White Book chapter the episode adapts, orders it.',
+    },
+    '32:episode': {
+      source: EPISODE_32,
+      note: 'Show: the King’s Landing synopsis: Mace’s golden chalice, Tyrion’s book presented by Podrick, Tywin’s Valyrian steel sword used to slash it, the wedding in the Great Sept, the five dwarfs as the five kings, the wine over Tyrion’s head and the cupbearer, the pie cut with the new sword, the cup drained, the choking, red eyes and blood from his nose, and his death (GOT402). Tyrion VIII (site 204), which the episode adapts, orders it; Joffrey’s death is at 32/204.',
+    },
+    '30:chapter': {
+      source: KL_197,
+      note: 'Tyrion VI (site 197), cached synopsis: Joffrey elated at the news, every traitor to be executed, Robb’s head for Sansa at the feast, Tyrion calling him a monster, Tywin on the king who must remind people of his power and on Margaery’s maidenhead, Joffrey’s charge that Tywin hid at Casterly Rock while Robert fought, the strong king who acts boldly, and Kevan taking him to bed with Pycelle’s dreamwine. Episode 30 adapts the chapter.',
+    },
+    '32:203': {
+      source: KL_203,
+      note: 'Sansa IV (site 203), cached synopsis: the gifts in the Queen’s Ballroom, Tyrion’s copy of the Lives of Four Kings, Kevan calling it a book every king should read, Joffrey hacking it in half with the Valyrian sword from his grandfather, no stranger to Valyrian steel, another gift owed, and the dragonbone dagger that unsettles him before he asks for a gold hilt. Episode 32 adapts the chapter.',
+    },
+    '32:chapter': {
+      source: KL_204,
+      note: 'Tyrion VIII (site 204), cached synopsis: the wedding in the Great Sept, the royal jousters, Tyrion ordered to fight them, the goblet of wine over his head, the cupbearer, Ser Ilyn’s new greatsword for the pie, Joffrey eating from Tyrion’s slice, more wine, the coughing and clawing at his throat, Olenna and Margaery calling for help, the Kingsguard powerless, and the dying king reaching for or pointing at Tyrion. Episode 32 adapts the chapter; Joffrey’s death is at 32/204.',
     },
   },
   'robert-baratheon': {
@@ -2485,6 +2648,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '2:10': {
       source: TYRION_I,
       note: 'Chapter 10 and episode 2 (GOT102): breakfast with Cersei, Jaime and Myrcella, Tyrion saying Bran may live, the queen’s and Jaime’s reaction, the trip north, and Cersei taking the children away.',
+    },
+    '33:206': {
+      source: EPISODE_33,
+      note: 'Show: the King’s Landing synopsis: Joffrey dead with Tommen the heir, Tommen paying his respects in the Great Sept of Baelor, Cersei there, Tywin at once instructing him on the qualities of a good king, and the two leaving as Jaime enters (GOT403). Jaime VII (site 206), the sept the episode adapts, orders it.',
+    },
+    '35:episode': {
+      source: EPISODE_35,
+      note: 'Show: Margaery slips past the Kingsguard into Tommen’s chambers, one day she will be his, the cat, his kindness, the promise to visit again, and Tommen asleep smiling (GOT404); then his crowning by the High Septon and Cersei’s gesture of peace to Margaery, the King’s Landing synopsis of episode 35 (GOT405). Jaime IX (site 216), where the books make Tommen king, orders it; his king step is at 35/216.',
+    },
+    '35:chapter': {
+      source: KL_216,
+      note: 'Jaime IX (site 216), cached synopsis: King Tommen signing every paper Kevan brings, Riverrun granted to Emmon Frey once the Blackfish surrenders, Ramsay legitimized, Roose Bolton named Warden of the North, the Westerlings and other lords pardoned for entering his service, and, as Cersei tells Jaime, Tywin’s plan to send her to Casterly Rock for a free hand in raising Tommen and to marry him to Margaery. Episode 35, his show crowning, orders it; his king step is at 35/216.',
     },
   },
   'lancel-lannister': {
@@ -2748,6 +2923,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_163,
       note: 'Tyrion III (site 163), cached synopsis: Varys on the three-headed dragon born in Qarth and the Night’s Watch begging for help against a wildling army, Tywin dismissing dragons and wildlings, the Starks and Greyjoys facing a new enemy, a possible deal with Mance Rayder, and the deserting gold cloaks. Episode 23 adapts the council.',
     },
+    '32:202': {
+      source: EPISODE_32,
+      note: 'Show: the King’s Landing synopsis: Varys stops Tyrion on his way to the wedding breakfast, Shae spotted and Cersei notified, nothing more he can do for fear of Tywin or Cersei finding he has lied, Tyrion saying Shae will not leave, and Tywin’s threat to hang the next whore (GOT402). Tyrion VII (site 202), Varys’s warning in the books, which the episode adapts, orders it.',
+    },
+    '36:210': {
+      source: EPISODE_36,
+      note: 'Show: the King’s Landing synopsis: Varys reports the Hound in the Riverlands and Daenerys’s conquest of Meereen, Tywin’s bounty and measures, the trial that afternoon before Tywin, Oberyn and Mace, and Varys among the witnesses with Meryn, Pycelle and Cersei, all backing the accusations (GOT406). Tyrion IX (site 210), the trial’s first day, orders it.',
+    },
+    '40:episode': {
+      source: EPISODE_40,
+      note: 'Show: the King’s Landing synopsis: Varys has a galley in the harbor, Jaime sends Tyrion up the stair to him, Varys seeing at once that Tyrion has done something terrible, the docks, the crate aboard the ship, the bells for Tywin’s body as he walks back, and his return to sit beside the crate as they sail for Essos (GOT410). Tyrion XI (site 221), which the episode adapts, orders it.',
+    },
+    '40:chapter': {
+      source: KL_221,
+      note: 'Tyrion XI (site 221), cached synopsis: Jaime has coerced Varys into helping charter a ship, Tyrion to be beheaded on the morrow, Tyrion confronting Varys for his betrayal, no trace of Sansa, the fourth level where Maegor built torture chambers, the tower chamber with a ladder up to the Tower of the Hand, and Tyrion telling Varys to wait. Episode 40 adapts the chapter.',
+    },
   },
   'pycelle': {
     '3:21': {
@@ -2801,6 +2992,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '28:176': {
       source: KL_176,
       note: 'Tyrion IV (site 176), cached synopsis: Pycelle’s dire tidings from the Wall, the fear that Lord Mormont is dead, the veiled message about Janos Slynt for Lord Commander, and Tyrion’s regret at sparing Slynt and Pycelle. The Watch officer who sends the letter opens on screen only at 41 and stays unnamed. Episode 28 orders it, as for the chapter’s other stories.',
+    },
+    '40:221': {
+      source: EPISODE_40,
+      note: 'Show: the King’s Landing synopsis: Gregor immobilized on a table in Pycelle’s laboratory, the manticore venom on Oberyn’s spear, beyond any hope, Qyburn’s unorthodox methods, Pycelle on the expulsion from the Citadel for dangerous and unnatural experiments, and Cersei dismissing him as he shuffles out angry (GOT410). Tyrion XI (site 221), which the episode adapts, orders it.',
+    },
+    '38:216': {
+      source: KL_216,
+      note: 'Tyrion IX and Jaime IX (sites 210 and 216), cached synopses: Pycelle notes at the trial that Tyrion stole poisons from his solar; after the combat Gregor’s screams from that solar, Tywin’s demand that Pycelle heal him so the King’s Justice can execute him to placate Dorne, and Pycelle thinking Stannis has conceded where Tywin does not. Site 216, the later chapter, holds it all; episode 38, which adapts Jaime IX after the combat, orders it.',
     },
   },
   'sandor-clegane': {
@@ -3164,6 +3363,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_160,
       note: 'Sansa II (site 160), cached synopsis: Sansa telling Dontos in the godswood of Olenna’s plan to wed her to Willas, the warning that the Tyrells want her claim to Winterfell, “These Tyrells are only Lannisters with flowers”, and the escape on Joffrey’s wedding day. Episode 26 adapts the chapter.',
     },
+    '33:episode': {
+      source: EPISODE_33,
+      note: 'Show: Dontos gives Sansa what he claims was his mother’s necklace as thanks for his life (GOT401); at the feast he tells her to come with him quickly (GOT402); the flashback of episode 33: the escape to a ship off the coast, Petyr’s greeting, the fee still owed, the two crossbowmen, Dontos a drunken fool who would have sold her, and the necklace made weeks ago on Petyr’s orders (GOT403). Sansa V (site 205), which the episode adapts, orders it; his death is at 33/205.',
+    },
+    '33:chapter': {
+      source: KL_205,
+      note: 'Sansa V (site 205), cached synopsis: the missing black amethyst in the silver hair net Dontos told her to wear, her accusation, his denial and the news of Tyrion’s arrest, the secret stairway down to the river, the man waiting with a skiff, the ship and Petyr, the ten thousand dragons asked for, the three crossbowmen and the skiff set alight with his body. Oswell opens at 212, so the oarsman is unnamed. Episode 33 adapts the chapter; his death is at 33/205.',
+    },
   },
   'balon-swann': {
     '4:30': {
@@ -3243,6 +3450,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '22:chapter': {
       source: KL_150,
       note: 'Sansa I (site 150), cached synopsis: Ser Loras of the Kingsguard as escort, the two dozen men in the yard with his elder brother Garlan, the red rose of the Hand’s tourney he does not remember, and Sansa unknowingly upsetting him by speaking of Renly’s death. Episode 22 adapts the chapter.',
+    },
+    '35:216': {
+      source: KL_216,
+      note: 'Jaime VII and Jaime IX (sites 206 and 216), cached synopses: Loras confronting Brienne at the Red Keep and accusing her of Renly’s death, Jaime ordering him as Lord Commander to sheathe his sword but sending Brienne to a tower cell; later Brienne and Loras brought before Jaime, Loras now believing she may be innocent, and his dismissal. Site 216, the later chapter, holds it all; episode 35 orders it.',
     },
   },
   'masha-heddle': {
@@ -3652,6 +3863,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_176,
       note: 'Tyrion II (site 156), cached synopsis: Podrick finding Bronn at Chataya’s and the errand to find Symon. Tyrion IV (site 176), cached synopsis: Symon’s blackmail over Shae and the singers’ contest, Bronn to visit him in three days, and the order to kill him. That Bronn can now afford Chataya’s is the Ice and Fire Wiki’s Bronn page. Episode 28 orders it, as for the chapter’s other stories.',
     },
+    '32:202': {
+      source: EPISODE_32,
+      note: 'Show: the King’s Landing synopsis: Tyrion arranges a training partner for Jaime, who cannot fight with his left hand, Bronn’s dirty tactics and the lesson to fight dirtier; on the wedding day Shae slaps him and runs out, he confirms she boarded, no one followed, only Varys and the two of them know, and the advice to drink (GOT402). Tyrion VII (site 202), Shae sent away, which the episode adapts, orders it.',
+    },
+    '37:episode': {
+      source: EPISODE_37,
+      note: 'Show: Bronn urging Jaime during their training to visit Tyrion (GOT404); then the King’s Landing synopsis of episode 37: Bronn in a lord’s clothes, betrothed by Cersei’s doing, Tyrion hoping he will stand for him as at the Eyrie, the refusal for lack of reward and fear of the Mountain, the farewell, and Tyrion heartbroken but understanding (GOT407). Tyrion IX (site 210), which the episode adapts, orders it; his betrothed step is at 37/210.',
+    },
+    '37:chapter': {
+      source: KL_210,
+      note: 'Tyrion IX (site 210), cached synopsis: Tyrion, told that Cersei will name Gregor as champion, sends for Bronn and finds a changed man, soon to marry Lollys Stokeworth and paid well by the queen, who leaves Tyrion to fend for himself, unwilling to stand for him against the Mountain. Episode 37, Bronn’s show refusal, adapts that part of the chapter; his betrothed step is at 37/210.',
+    },
   },
   'shae': {
     '9:episode': {
@@ -3725,6 +3948,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '22:156': {
       source: KL_156,
       note: 'Tyrion II (site 156), cached synopsis: Shae brought to Varys’s chambers at moonrise, Varys departing, Tyrion’s plan to send her away from his father, her wish to remain, the secret steps beneath Varys’s bed, and Symon Silver Tongue, her confidant, to be dealt with. No episode adapts the chapter; 22 orders it.',
+    },
+    '31:202': {
+      source: EPISODE_31,
+      note: 'Show: the King’s Landing synopsis: Shae in Tyrion’s bed, his scolding that no one can find out, the seduction he resists, her charge that he tried to bribe her with diamonds and ship her to the Free Cities, which he knows nothing of, her angry exit, and the handmaiden behind a pillar who overheard and then brings Cersei important information (GOT401). Tyrion VII (site 202), which the episode adapts, orders it.',
+    },
+    '32:202': {
+      source: EPISODE_32,
+      note: 'Show: the King’s Landing synopsis: Shae in Tyrion’s chambers after the breakfast, the ship for Pentos, their friendship at an end, the brutal rejection, only a whore he cannot love, Bronn entering, the slap, her furious and broken-hearted exit, and Bronn confirming she boarded with only Varys and the two of them knowing (GOT402). Tyrion VII (site 202), which the episode adapts, orders it.',
+    },
+    '36:episode': {
+      source: EPISODE_36,
+      note: 'Show: the King’s Landing synopsis: Shae called as the next witness, astounding Tyrion and Jaime, her testimony that Tyrion and Sansa planned the murder for Sansa’s revenge for her father, mother and brother, the account of his sexual desires, and Tyrion’s demand to confess, his denial and his demand for a trial by combat (GOT406). Tyrion X (site 214), which the episode adapts, orders it.',
+    },
+    '40:episode': {
+      source: EPISODE_40,
+      note: 'Show: the King’s Landing synopsis: Shae in Tywin’s bed with his clothes on a chair, calling out to him as she once called Tyrion, the betrayed look, the knife, the struggle, the necklace Tyrion gave her, and Tyrion weeping beside her body and saying he is sorry (GOT410). Tyrion XI (site 221), which the episode adapts, orders it; her death is at 40/221.',
+    },
+    '36:chapter': {
+      source: KL_214,
+      note: 'Tyrion X (site 214), cached synopsis: Shae as Cersei’s last witness, accusing Tyrion and Sansa, the innocent girl he abused and made his whore, the lie about the name he made her call him and the laughter, and Tyrion telling them to take her away and let him confess, then demanding a trial by battle. Episode 36, her show testimony, adapts the chapter.',
+    },
+    '40:chapter': {
+      source: KL_221,
+      note: 'Tyrion XI (site 221), cached synopsis: the ladder to the Tower of the Hand, the secret door to Tyrion’s old chamber, Shae naked in Tywin’s bed with the Hand’s chain of office around her neck, her plea that the queen made her say those things, the strangling with the chain he once wore, and the crossbow taken from the wall. Episode 40 adapts the chapter; her death is at 40/221.',
     },
   },
   'podrick-payne': {
@@ -6567,6 +6814,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_160,
       note: 'Sansa II (site 160), cached synopsis: Sansa closer to Margaery and her ladies and cousins, Margaery unafraid of Joffrey because her father conceded her hand only if Loras were named to the Kingsguard, and Loras to protect her. Mace opens on screen only at 32, so he is “her father”. Episode 26 adapts the chapter.',
     },
+    '31:206': {
+      source: EPISODE_31,
+      note: 'Show: the King’s Landing synopsis: Brienne interrupting Margaery and Olenna, Olenna delighted by the truth of the rumors about her, the private word, the truth of Renly’s death, the vow of revenge on Stannis, and the statue of Joffrey over a dead direwolf (GOT401). Jaime VII (site 206), Brienne’s arrival in the books, which the episode adapts, orders it.',
+    },
+    '32:episode': {
+      source: EPISODE_32,
+      note: 'Show: the King’s Landing synopsis: the wedding in the Great Sept, the Tyrells’ disgust at the dwarfs’ play, Joffrey demanding that Tyrion kneel, Margaery interrupting for the pigeon pie, taking the goblet, serving Joffrey a piece of pie, Margaery and Olenna calling out that he is choking, and his death (GOT402). Tyrion VIII (site 204), which the episode adapts, orders it; her widow step is at 32/204.',
+    },
+    '34:216': {
+      source: EPISODE_34,
+      note: 'Show: the King’s Landing synopsis: Olenna leaving for Highgarden, the prospective marriage to the new king, Tommen, the warning to act fast before Cersei turns him, Cersei distracted by accusing Tyrion, and Margaery slipping past the Kingsguard into Tommen’s chambers, the idea that one day she will be his, the cat and the promise to return (GOT404). Jaime IX (site 216), where the books plan the match, orders it.',
+    },
+    '32:chapter': {
+      source: KL_204,
+      note: 'Tyrion VIII (site 204), cached synopsis: Joffrey and Margaery wed in the Great Sept of Baelor, the feast, the dwarf jousters, the wine over Tyrion’s head and the cupbearer, the pigeon pie, more wine, Joffrey coughing and clawing at his throat, Olenna and Margaery calling out for help, the Kingsguard powerless, and his death. Episode 32 adapts the chapter; her widow step is at 32/204.',
+    },
   },
   'mace-tyrell': {
     '32:139': {
@@ -6576,6 +6839,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '32:176': {
       source: KL_176,
       note: 'Books: Tyrion III (site 163), cached synopsis: Mace disliking the Dornishmen crossing the Reach, talking like a general, Ashford won by Randyll Tarly, the year-long siege of Storm’s End relieved by Eddard Stark, and Garlan named Lord of Brightwater Keep; Tywin’s plan to offer Cersei to Willas. Tyrion IV (site 176), cached synopsis: Mace rejecting the match, probably because the Queen of Thorns told him to. Episode 32, his show gate, orders it.',
+    },
+    '36:210': {
+      source: EPISODE_36,
+      note: 'Show: the golden chalice with seven facets at the wedding breakfast and the wish for a long and happy marriage, and Mace among the Tyrells at the feast (GOT402); then the King’s Landing synopsis of episode 36: Tommen appointing Tywin, Oberyn and Mace as judges (GOT406). Tyrion IX (site 210), the judges, orders it.',
+    },
+    '36:214': {
+      source: KL_214,
+      note: 'Tyrion IX and X (sites 210 and 214), cached synopses: Mace one of the three judges with Tywin and Oberyn; the trial by battle demanded, Cersei insisting it be granted, Mace asking Tyrion who his champion is, Oberyn named to the court’s consternation, and Tywin, angry, granting it. Site 214, the later chapter, holds it all; episode 36 adapts it.',
     },
   },
   'cortnay-penrose': {
@@ -7345,6 +7616,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_150,
       note: 'Sansa I (site 150), cached synopsis: the Queen of Thorns taking the most interest in Sansa, scoffing at Renly’s ambitions, her son an oaf for the Lannister alliance, the truth about Joffrey, the fool Butterbumps singing at the top of his voice, “a monster”, the wedding going on, and Willas proposed. Mace opens on screen only at 32, so the story calls him her son. Episode 22 adapts the chapter.',
     },
+    '34:216': {
+      source: EPISODE_34,
+      note: 'Show: the King’s Landing synopsis: Olenna leaving for Highgarden, the new and prospective marriage to Tommen, Cersei turning him against Margaery unless she acts fast, Cersei distracted by accusing Tyrion, Margaery’s doubt, Olenna certain of his innocence, and the conversation firmly ended (GOT404). Jaime IX (site 216), where the books plan the match, orders it.',
+    },
+    '32:204': {
+      source: KL_204,
+      note: 'Tyrion VIII (site 204), cached synopsis: Olenna, the Queen of Thorns, coming over in the Queen’s Ballroom to tell Sansa how beautiful she looks, the feast, Tyrion made to serve the king wine, the choking, Olenna and Margaery calling for help, the Kingsguard powerless, the king’s death and Cersei’s order to arrest Tyrion. Episode 32 adapts the chapter.',
+    },
   },
   'megga-tyrell': {
     '22:150': {
@@ -7794,6 +8073,12 @@ export const GAME_OF_THRONES_SOURCES = {
     '24:177': {
       source: WALL_177,
       note: 'Books only: Samwell II (site 177), cached synopsis: the accusations over food, Craster attacking Clubfoot Karl and beginning the mutiny, Dirk’s blade and Ollo’s. A Wiki of Ice and Fire’s Clubfoot Karl page (cached): his complaints about the food, and siding with Dirk in the mutiny. His mutineer step is at 177. Episode 24 orders it.',
+    },
+  },
+  'taena-merryweather': {
+    '36:210': {
+      source: KL_210,
+      note: 'Books only: Tyrion IX (site 210), cached synopsis: Taena Merryweather among the queen’s witnesses, claiming to have seen Tyrion drop something into the king’s wine. The Ice and Fire Wiki’s Taena Merryweather page: from Myr, wife of Lord Orton Merryweather, at court with the Tyrell host for Margaery’s betrothal, present when the king dies. Her gate is 36/210; episode 36, the show’s trial, orders it.',
     },
   },
 }

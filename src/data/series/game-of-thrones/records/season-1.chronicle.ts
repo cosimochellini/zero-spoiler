@@ -3189,6 +3189,119 @@ export const season1Chronicles = {
         en: 'Sent with a small escort to greet the Dornishmen, Tyrion finds them led not by Prince Doran but by his brother [[oberyn-martell|Oberyn]], the Red Viper, who once crippled the Tyrell heir in a tourney. Oberyn recalls visiting Casterly Rock with his sister Elia when Tyrion was a baby, and asks when justice will be served. He means to kill [[gregor-clegane|Gregor Clegane]], but not before learning who gave the orders. Tyrion reminds him that tens of thousands of Tyrell men are in the city, and that the Tyrells hate him.',
       },
     ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [31, 202],
+      { it: 'In attesa di Dorne', en: 'Waiting for Dorne' },
+      {
+        it: 'Tyrion aspetta fuori città, con [[bronn|Bronn]] e [[podrick-payne|Podrick]], il principe Doran Martell, invitato alle nozze del re. Un lord dorniano li informa che Doran è rimasto a casa, malato, e che al posto di Doran è già arrivato il fratello, [[oberyn-martell|Oberyn]]. Tyrion trova Oberyn in un bordello, dove Oberyn ha appena trafitto con un pugnale il polso di un soldato dei Lannister. Oberyn vuole vendetta per la sorella Elia, uccisa con i figli durante il sacco di Approdo del Re. Più tardi Tyrion non riesce a consolare [[sansa-stark|Sansa]] per la morte della madre e del fratello. Trova [[shae|Shae]] nel suo letto e la respinge: nessuno deve sapere di loro. Shae lo accusa di volerla mandare oltre il mare con dei diamanti, cosa di cui Tyrion non sa nulla, e se ne va furiosa.',
+        en: 'Tyrion waits outside the city with [[bronn|Bronn]] and [[podrick-payne|Podrick]] for Prince Doran Martell, invited to the royal wedding. A Dornish lord tells them that Doran has stayed home, ill, and that his brother [[oberyn-martell|Oberyn]] has already come in his place. Tyrion finds Oberyn in a brothel, where Oberyn has just stabbed a Lannister soldier through the wrist. Oberyn wants revenge for his sister Elia, killed with her children in the sack of King’s Landing. Later Tyrion fails to comfort [[sansa-stark|Sansa]] over her mother and brother. He finds [[shae|Shae]] in his bed and refuses her: no one must learn of them. Shae accuses him of trying to send her across the sea with diamonds, which Tyrion knows nothing about, and storms out.',
+      },
+    ),
+    onScreen(
+      [32, 204],
+      { it: 'Il coppiere del re', en: 'The king’s cupbearer' },
+      {
+        it: 'La mattina delle nozze del re, [[varys|Varys]] avverte Tyrion che [[shae|Shae]] è stata vista e che la regina lo sa. Tyrion dice a Shae che per lui è solo una puttana e la fa imbarcare su una nave per Pentos. Al banchetto [[joffrey-baratheon|Joffrey]] lo deride con uno spettacolo di nani e gli propone di battersi con il vincitore. Tyrion risponde con una battuta, e il re gli versa il vino in testa e lo nomina suo coppiere. Joffrey vuota la coppa che Tyrion gli porge, soffoca e muore. [[cersei-lannister|Cersei]] ordina alla Guardia reale di arrestare Tyrion per aver avvelenato il re.',
+        en: 'On the morning of the royal wedding, [[varys|Varys]] warns Tyrion that [[shae|Shae]] has been seen and the queen told. Tyrion tells Shae that she is only a whore to him and has her put on a ship for Pentos. At the feast [[joffrey-baratheon|Joffrey]] mocks him with a show of dwarfs and suggests that Tyrion fight the winner. Tyrion answers with a jibe, and the king pours wine over his head and makes him his cupbearer. Joffrey drains the cup Tyrion hands him, chokes and dies. [[cersei-lannister|Cersei]] orders the Kingsguard to seize Tyrion for poisoning the king.',
+      },
+    ),
+    onScreen(
+      [33, 210],
+      { it: 'Uno scudiero leale', en: 'A loyal squire' },
+      {
+        it: 'In una cella, Tyrion attende il processo per l’omicidio del re. [[podrick-payne|Podrick]] gli porta di nascosto del cibo e deve compilare la lista dei suoi testimoni. [[sansa-stark|Sansa]] è sparita pochi istanti dopo la morte di Joffrey, e [[bronn|Bronn]], anche lui sotto indagine, non può venire. Di [[shae|Shae]] non si sa nulla, e Tyrion lo prende per una buona notizia. Chiede di vedere [[jaime-lannister|Jaime]]. Tyrion conta le molte persone che avevano un motivo per volere morto il re, ed esclude solo [[cersei-lannister|Cersei]]. A Podrick hanno offerto il cavalierato perché testimoniasse contro Tyrion, e Podrick ha rifiutato: Tyrion gli dice di lasciare Approdo del Re e lo chiama il più leale degli scudieri.',
+        en: 'In a cell, Tyrion awaits his trial for the king’s murder. [[podrick-payne|Podrick]] smuggles in food and is to draw up the list of his witnesses. [[sansa-stark|Sansa]] vanished moments after Joffrey’s death, and [[bronn|Bronn]], under suspicion himself, cannot come. There is no word of [[shae|Shae]], which Tyrion takes for good news. He asks for [[jaime-lannister|Jaime]]. Tyrion counts the many people with a reason to want the king dead, and rules out only [[cersei-lannister|Cersei]]. Podrick was offered a knighthood to testify against Tyrion and refused, so Tyrion tells him to leave King’s Landing, and calls him the most loyal of squires.',
+      },
+    ),
+    onScreen(
+      [34, 221],
+      { it: 'La visita di Jaime', en: 'A visit from Jaime' },
+      {
+        it: '[[jaime-lannister|Jaime]] va a trovare Tyrion in cella e ammette che [[cersei-lannister|Cersei]] gli ha chiesto di uccidere Tyrion. Tyrion convince Jaime di non aver ucciso Joffrey. Niente basterebbe a Cersei, dice Tyrion, nemmeno le prove e la confessione del vero assassino: vuole il sangue di Tyrion. Il processo è anche peggio, perché almeno uno dei giudici ha sempre voluto Tyrion morto. Jaime racconta a Tyrion che Cersei ha promesso il cavalierato a chi catturerà [[sansa-stark|Sansa]]. Tyrion insiste che Sansa non ha avuto parte nell’omicidio, anche se aveva il motivo migliore.',
+        en: '[[jaime-lannister|Jaime]] visits Tyrion in his cell and admits that [[cersei-lannister|Cersei]] has asked him to kill Tyrion. Tyrion convinces Jaime that he did not kill Joffrey. Nothing would satisfy Cersei, Tyrion says, not even proof and a confession from the real killer: she wants Tyrion’s blood. The trial is worse still, since at least one of Tyrion’s judges has always wanted him dead. Jaime tells Tyrion that Cersei has offered a knighthood to whoever captures [[sansa-stark|Sansa]]. Tyrion insists that Sansa had no part in the murder, even though she had the best reason.',
+      },
+    ),
+    onScreen(
+      [36, 214],
+      { it: 'Il processo', en: 'The trial' },
+      {
+        it: 'Il re [[tommen-baratheon|Tommen]] nomina tre giudici per il processo a Tyrion: [[tywin-lannister|Tywin]], [[oberyn-martell|Oberyn Martell]] e [[mace-tyrell|Mace Tyrell]]. [[meryn-trant|Ser Meryn Trant]], [[pycelle|Pycelle]], [[cersei-lannister|Cersei]] e [[varys|Varys]] testimoniano tutti contro Tyrion. Durante una pausa [[jaime-lannister|Jaime]] supplica Tyrion di chiedere clemenza e di tacere: Jaime ha fatto un patto con il padre, e Tyrion potrà unirsi ai Guardiani della notte. Poi viene chiamata la testimone successiva, [[shae|Shae]]. Shae giura che Tyrion e [[sansa-stark|Sansa]] hanno organizzato insieme l’omicidio, e racconta alla corte i gusti di Tyrion a letto. Tyrion perde la calma. Dice di essere colpevole di essere un nano, di desiderare di aver ucciso lui il re e di voler vedere tutti loro morire avvelenati, e chiede un processo per combattimento.',
+        en: 'King [[tommen-baratheon|Tommen]] names three judges for Tyrion’s trial: [[tywin-lannister|Tywin]], [[oberyn-martell|Oberyn Martell]] and [[mace-tyrell|Mace Tyrell]]. [[meryn-trant|Ser Meryn Trant]], [[pycelle|Pycelle]], [[cersei-lannister|Cersei]] and [[varys|Varys]] all testify against Tyrion. At a recess [[jaime-lannister|Jaime]] begs Tyrion to plead for mercy and keep quiet: Jaime has struck a deal with their father, and Tyrion may join the Night’s Watch. Then the next witness is called: [[shae|Shae]]. She swears that Tyrion and [[sansa-stark|Sansa]] planned the murder together, and tells the court of Tyrion’s tastes in bed. Tyrion loses his temper. He says he is guilty of being a dwarf, that he wishes he had killed the king himself and would gladly watch them all die of poison, and he demands a trial by combat.',
+      },
+    ),
+    onScreen(
+      [37, 210],
+      { it: 'Un campione da Dorne', en: 'A champion from Dorne' },
+      {
+        it: '[[jaime-lannister|Jaime]] non sa combattere abbastanza bene con la mano sinistra per essere il campione di Tyrion. [[bronn|Bronn]] arriva in cella vestito da lord, fidanzato con una nobildonna per volere di [[cersei-lannister|Cersei]], e non vuole affrontare [[gregor-clegane|Gregor Clegane]], il campione della regina. Tyrion capisce. Poi [[oberyn-martell|Oberyn Martell]] va a trovare Tyrion. A Oberyn e alla sorella Elia avevano raccontato di un mostro, ma quando videro Tyrion appena nato a Castel Granito trovarono solo un bambino. Cersei disse loro che Tyrion aveva ucciso la madre di lei, e fece male al neonato finché Jaime non la fermò. Oberyn vuole giustizia per Elia, e gli uomini che ritiene colpevoli sono tutti a portata di mano. Si offre di combattere per Tyrion, cominciando da Gregor.',
+        en: '[[jaime-lannister|Jaime]] cannot fight well enough with his left hand to be Tyrion’s champion. [[bronn|Bronn]] comes to the cell dressed as a lord, betrothed to a noblewoman by [[cersei-lannister|Cersei]]’s doing, and will not face [[gregor-clegane|Gregor Clegane]], the queen’s champion. Tyrion understands. Then [[oberyn-martell|Oberyn Martell]] visits Tyrion. Oberyn and his sister Elia were told of a monster, but when they saw the newborn Tyrion at Casterly Rock they found only a baby. Cersei told them that Tyrion had killed her mother, and hurt the baby until Jaime stopped her. Oberyn wants justice for Elia, and the men he blames are all close at hand. He offers to fight for Tyrion, starting with Gregor.',
+      },
+    ),
+    onScreen(
+      [38, 214],
+      { it: 'Da bere prima del duello', en: 'A drink before the fight' },
+      {
+        it: 'Prima del processo per combattimento, Tyrion e [[jaime-lannister|Jaime]] bevono un’ultima volta insieme in cella e parlano di un cugino sempliciotto che passava le giornate a schiacciare scarafaggi. Nell’arena Tyrion si allarma: [[oberyn-martell|Oberyn]] beve, non ha l’elmo e porta un’armatura leggera, contro [[gregor-clegane|Gregor Clegane]] chiuso in un’armatura pesante. Oberyn ferisce Gregor più volte, lo inchioda a terra con la lancia e pretende che confessi di aver ucciso Elia e i suoi figli, e che dica chi ne diede l’ordine. Gregor fa cadere Oberyn, ammette gli omicidi e gli schiaccia il cranio con le mani. [[tywin-lannister|Tywin]] dichiara Tyrion colpevole e lo condanna a morte.',
+        en: 'Before the trial by combat, Tyrion and [[jaime-lannister|Jaime]] share a last drink in the cell and talk of a simple-minded cousin who spent his days smashing beetles. In the arena Tyrion is alarmed to find [[oberyn-martell|Oberyn]] drinking, with no helm and in light armor, against [[gregor-clegane|Gregor Clegane]] in heavy armor. Oberyn wounds Gregor again and again, pins him to the ground with his spear and demands that he confess to killing Elia and her children, and name who gave the order. Gregor trips Oberyn, admits to the killings and crushes Oberyn’s skull with his hands. [[tywin-lannister|Tywin]] declares Tyrion guilty and sentences him to death.',
+      },
+    ),
+    onScreen(
+      [40, 221],
+      { it: 'La Torre del Primo Cavaliere', en: 'The Tower of the Hand' },
+      {
+        it: 'Nella notte [[jaime-lannister|Jaime]] fa uscire Tyrion dalla cella: [[varys|Varys]] ha una nave pronta a portarlo nelle Città Libere. I due fratelli si salutano. Invece di andare da Varys, Tyrion sale per i passaggi segreti fino alla Torre del Primo Cavaliere. Nel letto del padre trova [[shae|Shae]]. Shae afferra un coltello, lottano, e Tyrion la strangola con la collana che le aveva regalato. Prende una balestra dalla parete e trova [[tywin-lannister|Tywin]] nella latrina. Quando Tywin chiama di nuovo Shae puttana, Tyrion lo colpisce con due dardi e lo uccide. Varys nasconde Tyrion in una cassa a bordo della nave, sente suonare le campane e salpa con lui.',
+        en: 'In the night [[jaime-lannister|Jaime]] frees Tyrion from his cell: [[varys|Varys]] has a ship waiting to take him to the Free Cities. The brothers say goodbye. Instead of going to Varys, Tyrion climbs through the secret passages into the Tower of the Hand. In his father’s bed he finds [[shae|Shae]]. Shae grabs a knife, they struggle, and Tyrion strangles her with the necklace he gave her. He takes a crossbow from the wall and finds [[tywin-lannister|Tywin]] in the privy. When Tywin calls Shae a whore once more, Tyrion shoots him twice and kills him. Varys hides Tyrion in a crate aboard the ship, hears the bells ring, and sails with him.',
+      },
+    ),
+    inBooks(
+      [30, 197],
+      { it: 'Due pelli di lupo', en: 'Two wolf pelts' },
+      {
+        it: '[[tywin-lannister|Lord Tywin]] convoca Tyrion nel suo studio, dove aspettano [[joffrey-baratheon|Joffrey]], [[cersei-lannister|Cersei]], [[kevan-lannister|Kevan]] e [[pycelle|Pycelle]]. Un messaggio dalle Torri Gemelle parla di una trota catturata e di due pelli di lupo. [[robb-stark|Robb Stark]] è morto, ucciso alle nozze dello zio, e con ogni probabilità anche la madre di Robb. Joffrey vuole la testa di Robb per servirla a [[sansa-stark|Sansa]] al proprio banchetto di nozze. Tyrion gli dà del mostro e lo avverte che i re muoiono come mosche, e Tywin manda il re a letto. Rimasto solo con il padre, Tyrion scopre che [[gregor-clegane|Gregor Clegane]] non sarà consegnato ai Dorniani e che [[roose-bolton|Roose Bolton]] sarà Protettore del Nord. Tyrion chiede con amarezza se Sansa sarà più fertile prima o dopo che lui le avrà detto tutto.',
+        en: '[[tywin-lannister|Lord Tywin]] summons Tyrion to his solar, where [[joffrey-baratheon|Joffrey]], [[cersei-lannister|Cersei]], [[kevan-lannister|Kevan]] and [[pycelle|Pycelle]] wait. A message from the Twins tells of a trout caught and two wolf pelts. [[robb-stark|Robb Stark]] is dead, killed at his uncle’s wedding, and his mother most likely too. Joffrey wants Robb’s head to serve to [[sansa-stark|Sansa]] at his own wedding feast. Tyrion calls him a monster and warns that kings are dying like flies, and Tywin sends the king to bed. Alone with his father, Tyrion learns that [[gregor-clegane|Gregor Clegane]] will not be handed over to the Dornish, and that [[roose-bolton|Roose Bolton]] will be Warden of the North. Tyrion asks bitterly whether Sansa will be more fertile before or after he tells her.',
+      },
+    ),
+    inBooks(
+      [32, 203],
+      { it: 'Le vite di quattro re', en: 'The Lives of Four Kings' },
+      {
+        it: 'Ad Approdo del Re sono arrivati i particolari di ciò che i Frey hanno fatto ai corpi di [[robb-stark|Robb]] e di [[catelyn-stark|Catelyn]]. [[varys|Varys]] ha avvertito Tyrion che, se la regina glielo chiederà, le dirà la verità su [[shae|Shae]], e Tyrion decide di dare Shae in moglie a ser Tallad. Il giorno delle nozze del re, Tyrion regala a [[joffrey-baratheon|Joffrey]] una copia rara delle Vite di quattro re. Il re la fa a pezzi con la spada di acciaio di Valyria che il nonno gli ha appena donato, e dice che Tyrion gli deve un altro regalo. Tyrion propone un pugnale di acciaio di Valyria con l’elsa di osso di drago, e per un momento Joffrey sembra turbato.',
+        en: 'Word of what the Freys did to the bodies of [[robb-stark|Robb]] and [[catelyn-stark|Catelyn]] has reached King’s Landing. [[varys|Varys]] has warned Tyrion that he will tell the queen the truth about [[shae|Shae]] if she asks, so Tyrion decides to marry Shae off to Ser Tallad. On the day of the royal wedding, Tyrion gives [[joffrey-baratheon|Joffrey]] a rare copy of the Lives of Four Kings. The king hacks it apart with the Valyrian steel sword his grandfather has just given him, and says that Tyrion owes him another gift. Tyrion suggests a Valyrian steel dagger with a dragonbone hilt, and for a moment Joffrey seems unsettled.',
+      },
+    ),
+    inBooks(
+      [32, 204],
+      { it: 'Il vino in testa', en: 'Wine over his head' },
+      {
+        it: 'Tyrion beve per tutta la cerimonia nuziale di [[joffrey-baratheon|Joffrey]] e [[margaery-tyrell|Margaery]] nel Grande Tempio di Baelor e per tutto il banchetto. Joffrey gli ordina di battersi contro due nani giostratori come campione del re. Quando Tyrion rifiuta, Joffrey gli rovescia in testa una coppa di vino e lo costringe a fargli da coppiere. Joffrey mangia dalla fetta di pasticcio di piccione di Tyrion, chiede altro vino, poi comincia a soffocare. [[olenna-tyrell|Lady Olenna]] e Margaery gridano aiuto. Tyrion versa a terra il vino rimasto, e il re morente sembra indicarlo. [[sansa-stark|Sansa]] sparisce, e [[cersei-lannister|Cersei]] fa arrestare Tyrion per l’omicidio.',
+        en: 'Tyrion drinks through the wedding of [[joffrey-baratheon|Joffrey]] and [[margaery-tyrell|Margaery]] in the Great Sept of Baelor and through the feast. Joffrey orders him to fight two dwarf jousters as the king’s champion. When Tyrion refuses, Joffrey pours a goblet of wine over his head and makes him serve as cupbearer. Joffrey eats from Tyrion’s slice of pigeon pie, calls for more wine, then begins to choke. [[olenna-tyrell|Lady Olenna]] and Margaery cry for help. Tyrion pours out what is left of the wine, and the dying king seems to point at him. [[sansa-stark|Sansa]] slips away, and [[cersei-lannister|Cersei]] has Tyrion arrested for the murder.',
+      },
+    ),
+    inBooks(
+      [36, 210],
+      { it: 'Tre giudici', en: 'Three judges' },
+      {
+        it: 'Chiuso in una cella della torre, Tyrion sa dallo zio [[kevan-lannister|Kevan]] che lo giudicheranno [[tywin-lannister|Tywin]], [[mace-tyrell|Mace Tyrell]] e [[oberyn-martell|Oberyn Martell]], e che in un processo per combattimento [[cersei-lannister|Cersei]] sceglierebbe [[gregor-clegane|Gregor Clegane]] come campione. [[bronn|Bronn]], che sta per sposare [[lollys-stokeworth|Lollys Stokeworth]], non vuole battersi per Tyrion. Al processo Tyrion non ha testimoni, Cersei ne ha molti: [[pycelle|Pycelle]] dice che Tyrion gli ha rubato dei veleni, e [[taena-merryweather|Taena Merryweather]] giura di aver visto Tyrion versare qualcosa nel vino del re. Quella notte Kevan gli offre di prendere il nero se confessa, e il mattino dopo [[varys|Varys]] porta altre prove contro di lui. Poi Oberyn viene a trovarlo, e Tyrion gli dice chi uccise davvero Elia, la sorella di Oberyn. Oberyn parla di salvare Tyrion, non come giudice ma come campione.',
+        en: 'Held in a tower cell, Tyrion learns from his uncle [[kevan-lannister|Kevan]] that [[tywin-lannister|Tywin]], [[mace-tyrell|Mace Tyrell]] and [[oberyn-martell|Oberyn Martell]] will judge him, and that in a trial by combat [[cersei-lannister|Cersei]] would name [[gregor-clegane|Gregor Clegane]] as her champion. [[bronn|Bronn]], soon to marry [[lollys-stokeworth|Lollys Stokeworth]], will not fight for Tyrion. At the trial Tyrion has no witnesses, and Cersei has many: [[pycelle|Pycelle]] says Tyrion stole poisons from him, and [[taena-merryweather|Taena Merryweather]] swears she saw Tyrion drop something into the king’s wine. That night Kevan offers him the black if he confesses, and the next morning [[varys|Varys]] brings more evidence against him. Then Oberyn visits, and Tyrion tells him who truly killed Oberyn’s sister Elia. Oberyn speaks of saving Tyrion, not as his judge but as his champion.',
+      },
+    ),
+    inBooks(
+      [38, 214],
+      { it: 'Il processo per combattimento', en: 'Trial by battle' },
+      {
+        it: 'Quando Tyrion chiede a [[podrick-payne|Podrick]] se lo crede colpevole, Podrick esita e balbetta. L’ultima testimone di [[cersei-lannister|Cersei]] è [[shae|Shae]], che accusa dell’omicidio Tyrion e [[sansa-stark|Sansa]]. Le sue bugie sulle loro notti fanno ridere la corte, e Tyrion si offre di confessare, poi chiede invece un processo per combattimento. Il suo campione è [[oberyn-martell|Oberyn Martell]], uno dei giudici, e [[tywin-lannister|Tywin]] fissa il duello per il mattino dopo. Con la lancia e un’armatura leggera, Oberyn ferisce gravemente [[gregor-clegane|Gregor Clegane]] e lo atterra, ma Gregor trascina Oberyn a terra e gli schiaccia la testa, confessando di aver ucciso Elia e i suoi figli. Quando le cappe dorate portano Tyrion nelle celle nere, lui capisce di essere condannato.',
+        en: 'When Tyrion asks [[podrick-payne|Podrick]] whether he thinks Tyrion did it, Podrick hesitates and stammers. [[cersei-lannister|Cersei]]’s last witness is [[shae|Shae]], who accuses Tyrion and [[sansa-stark|Sansa]] of the murder. Her lies about their nights make the court laugh, and Tyrion offers to confess, then demands a trial by battle instead. His champion is [[oberyn-martell|Oberyn Martell]], one of his judges, and [[tywin-lannister|Tywin]] sets the fight for the next morning. With his spear and light armor, Oberyn badly wounds [[gregor-clegane|Gregor Clegane]] and brings him down, but Gregor drags Oberyn to the ground and crushes Oberyn’s head, admitting to the killing of Elia and her children. Tyrion knows he is condemned when the gold cloaks take him to the black cells.',
+      },
+    ),
+    inBooks(
+      [40, 221],
+      { it: 'La scala', en: 'The ladder' },
+      {
+        it: 'Alla vigilia della decapitazione [[jaime-lannister|Jaime]] fa uscire Tyrion dalle celle nere, e ha costretto [[varys|Varys]] a trovargli una nave. Tyrion insiste e scopre che Tysha, la sua prima moglie, non era una puttana: il padre costrinse Jaime a mentire. Tyrion colpisce Jaime con un pugno, dice falsamente di aver avvelenato Joffrey e gli rivela che [[cersei-lannister|Cersei]] è andata a letto con [[lancel-lannister|Lancel]] e con [[osmund-kettleblack|Osmund Kettleblack]]. Varys porta Tyrion a una scala che sale fino alla Torre del Primo Cavaliere. Nel letto del padre Tyrion trova [[shae|Shae]], con al collo la catena del Primo Cavaliere, e la strangola con quella. Con una balestra trova [[tywin-lannister|Tywin]] nella latrina. Tywin non sa dire che fine abbia fatto Tysha, e Tyrion lo uccide con un dardo.',
+        en: 'On the eve of his beheading, [[jaime-lannister|Jaime]] frees Tyrion from the black cells, and has made [[varys|Varys]] find him a ship. Tyrion presses him and learns that Tysha, his first wife, was no whore: their father made Jaime lie. Tyrion punches Jaime, falsely claims to have poisoned Joffrey, and tells him that [[cersei-lannister|Cersei]] has slept with [[lancel-lannister|Lancel]] and [[osmund-kettleblack|Osmund Kettleblack]]. Varys leads Tyrion to a ladder up into the Tower of the Hand. In his father’s bed Tyrion finds [[shae|Shae]], wearing the Hand’s chain, and strangles her with it. With a crossbow he finds [[tywin-lannister|Tywin]] in the privy. Tywin cannot say what became of Tysha, and Tyrion kills him with a bolt.',
+      },
+    ),
   ],
   // Chapter 5 only shows Jaime riding in beside the prince, so the book side
   // opens at chapter 9, where he acts.
@@ -3649,6 +3762,79 @@ export const season1Chronicles = {
         en: 'Tywin shows [[tyrion-lannister|Tyrion]] two new swords for [[joffrey-baratheon|Joffrey]] and [[jaime-lannister|Jaime]], reforged from Valyrian steel by [[tobho-mott|Tobho Mott]]: House Lannister has had no such blade in centuries. He tells Tyrion to consummate his marriage, and says Lord Tyrell has refused the match with [[cersei-lannister|Cersei]], probably on the advice of the [[olenna-tyrell|Queen of Thorns]]. When [[pycelle|Pycelle]] brings dire news from the Wall, Tywin has him answer that no men will be sent unless [[janos-slynt|Janos Slynt]] is considered for Lord Commander.',
       },
     ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [31, 206],
+      { it: 'Ghiaccio riforgiato', en: 'Ice reforged' },
+      {
+        it: 'Tywin fa fondere Ghiaccio, lo spadone di acciaio di Valyria di Casa Stark, e ne fa forgiare due spade più piccole, e sorride mentre brucia il fodero di pelle di lupo. Regala una delle spade a [[jaime-lannister|Jaime]]: i Lannister non hanno una lama di Valyria tutta loro da generazioni. Tywin dice di aver avuto l’acciaio da qualcuno che non ne aveva più bisogno. Vuole che Jaime lasci la Guardia reale, diventi il suo erede e torni a Castel Granito. Jaime insiste per restare nella Guardia reale, e Tywin, furioso, lo respinge, ma gli dice di tenere comunque la spada.',
+        en: 'Tywin has Ice, the Valyrian steel greatsword of House Stark, melted down and forged into two smaller swords, and smiles as he burns its wolf-pelt scabbard. He gives one of the swords to [[jaime-lannister|Jaime]]: the Lannisters have had no Valyrian blade of their own for generations. Tywin says he got the steel from someone who no longer needed it. He wants Jaime to leave the Kingsguard, be his heir and go home to Casterly Rock. Jaime insists on staying in the Kingsguard, and Tywin, furious, rebuffs him, but tells him to keep the sword anyway.',
+      },
+    ),
+    onScreen(
+      [33, 210],
+      { it: 'Il terzo giudice', en: 'A third judge' },
+      {
+        it: 'Tywin fa chiudere la città. Nel Grande Tempio di Baelor, accanto al corpo di [[joffrey-baratheon|Joffrey]], comincia a insegnare a [[tommen-baratheon|Tommen]] le qualità di un buon re. Poi interrompe [[oberyn-martell|Oberyn Martell]] con [[ellaria-sand|Ellaria]] per parlare del processo a [[tyrion-lannister|Tyrion]] e di quanto Oberyn sappia di veleni. Tywin nega di aver ordinato la morte di Elia, la sorella di Oberyn, ma gli promette un incontro con [[gregor-clegane|Gregor Clegane]] e gli offre un posto nel Concilio ristretto se farà da terzo giudice. Tywin vuole riportare Dorne nel regno contro la ribellione dei Greyjoy, i bruti alla Barriera e una ragazza Targaryen a est con tre draghi.',
+        en: 'Tywin has the city sealed. In the Great Sept of Baelor, beside [[joffrey-baratheon|Joffrey]]’s body, he begins to teach [[tommen-baratheon|Tommen]] the qualities of a good king. Then he interrupts [[oberyn-martell|Oberyn Martell]] with [[ellaria-sand|Ellaria]] to talk about [[tyrion-lannister|Tyrion]]’s trial and Oberyn’s knowledge of poisons. Tywin denies ordering the death of Oberyn’s sister Elia, but promises him a meeting with [[gregor-clegane|Gregor Clegane]] and offers a seat on the small council if Oberyn will be the third judge. Tywin wants Dorne back in the fold against the Greyjoys’ rebellion, the wildlings at the Wall and a Targaryen girl in the east with three dragons.',
+      },
+    ),
+    onScreen(
+      [36, 214],
+      { it: 'Il patto', en: 'The deal' },
+      {
+        it: 'Al Concilio ristretto Tywin mette una taglia sulla testa del [[sandor-clegane|Mastino]] e decide di impedire a [[daenerys-targaryen|Daenerys]], che ha preso Meereen, di invadere il regno. Poi siede come giudice al processo a [[tyrion-lannister|Tyrion]]. Durante una pausa [[jaime-lannister|Jaime]] si offre di lasciare la Guardia reale e tornare a Castel Granito come erede di Tywin, se Tyrion sarà risparmiato. Tywin accetta: una volta dichiarato colpevole, Tyrion potrà chiedere clemenza e unirsi ai Guardiani della notte. Poi Tywin chiama a testimoniare [[shae|Shae]]. Quando Tyrion si scaglia contro la corte, Tywin lo fa riportare in cella, e Tyrion chiede un processo per combattimento.',
+        en: 'At the small council Tywin puts a bounty on [[sandor-clegane|the Hound]]’s head and resolves to stop [[daenerys-targaryen|Daenerys]], who has taken Meereen, from invading. Then he sits as a judge at [[tyrion-lannister|Tyrion]]’s trial. At a recess [[jaime-lannister|Jaime]] offers to leave the Kingsguard and go home to Casterly Rock as Tywin’s heir if Tyrion is spared. Tywin accepts: once found guilty, Tyrion may plead for mercy and join the Night’s Watch. Then Tywin calls [[shae|Shae]] to testify. When Tyrion rages at the court, Tywin has him taken back to the cells, and Tyrion demands a trial by combat.',
+      },
+    ),
+    onScreen(
+      [38, 214],
+      { it: 'La volontà degli dei', en: 'The will of the gods' },
+      {
+        it: 'Al processo per combattimento di [[tyrion-lannister|Tyrion]], [[pycelle|Pycelle]] comincia una lunga preghiera perché gli dei favoriscano l’innocente, e Tywin lo interrompe e dà inizio al duello. [[oberyn-martell|Oberyn Martell]] ferisce gravemente [[gregor-clegane|Gregor Clegane]] e pretende che confessi di aver ucciso Elia e che dica che fu Tywin a dare l’ordine. Gregor afferra Oberyn, ammette di aver ucciso Elia e schiaccia il cranio di Oberyn. Tywin si alza e dichiara che gli dei si sono espressi: Tyrion è colpevole e condannato a morte.',
+        en: 'At [[tyrion-lannister|Tyrion]]’s trial by combat, [[pycelle|Pycelle]] begins a long prayer for the gods to favor the innocent, and Tywin cuts him short and starts the fight. [[oberyn-martell|Oberyn Martell]] badly wounds [[gregor-clegane|Gregor Clegane]] and demands that he confess to killing Elia and say that Tywin gave the order. Gregor seizes Oberyn, admits to killing Elia and crushes Oberyn’s skull. Tywin stands and declares that the gods have spoken: Tyrion is guilty, and sentenced to death.',
+      },
+    ),
+    onScreen(
+      [40, 221],
+      { it: 'Questione chiusa', en: 'A matter closed' },
+      {
+        it: '[[cersei-lannister|Cersei]] rifiuta di sposare [[loras-tyrell|Loras Tyrell]]. Tywin dice che la questione è chiusa, e Cersei gli rivela che le voci su di lei e [[jaime-lannister|Jaime]] sono vere, e che lo dirà a tutti. Tywin dice che mente. Quella notte [[tyrion-lannister|Tyrion]], uscito dalla cella e armato di balestra, trova Tywin nella latrina. Tywin gli dice di abbassarla e afferma di non aver mai voluto far uccidere Tyrion. Tyrion dice di aver appena ucciso [[shae|Shae]], e Tywin la chiama puttana. Quando Tywin ripete la parola, Tyrion lo colpisce con due dardi e lo uccide.',
+        en: '[[cersei-lannister|Cersei]] refuses to marry [[loras-tyrell|Loras Tyrell]]. Tywin says the matter is closed, so she tells him that the rumors about her and [[jaime-lannister|Jaime]] are true, and that she will tell everyone. Tywin says she is lying. That night [[tyrion-lannister|Tyrion]], out of his cell and armed with a crossbow, finds Tywin in the privy. Tywin tells him to put it down and claims he never meant to have Tyrion killed. Tyrion says he has just killed [[shae|Shae]], and Tywin calls her a whore. When Tywin says the word again, Tyrion shoots him twice and kills him.',
+      },
+    ),
+    inBooks(
+      [30, 197],
+      { it: 'Condizioni generose', en: 'Generous terms' },
+      {
+        it: 'Tywin mostra al suo consiglio un messaggio delle Torri Gemelle: [[robb-stark|Robb Stark]] è morto. Vuole offrire condizioni generose ai lord che si arrendono e risparmiare ogni castello tranne Harrenhal, che [[gregor-clegane|Gregor Clegane]] dovrà strappare ai Bravi Camerati. Non consegnerà Gregor ai Dorniani: se il principe di Dorne chiederà giustizia, darà la colpa ad [[amory-lorch|Amory Lorch]]. Da solo con [[tyrion-lannister|Tyrion]], Tywin spiega perché i figli di Rhaegar dovevano morire, e come ha preparato con [[walder-frey|Walder Frey]] l’uccisione di Robb alle nozze dello zio. Il sangue, dice, è sulle mani di lord Walder. [[roose-bolton|Roose Bolton]] diventa Protettore del Nord, e il suo figlio bastardo sposerà [[arya-stark|Arya Stark]].',
+        en: 'Tywin shows his council a message from the Twins: [[robb-stark|Robb Stark]] is dead. He means to offer generous terms to the lords who yield and to spare every castle except Harrenhal, which [[gregor-clegane|Gregor Clegane]] is to take from the Brave Companions. He will not hand Gregor over to the Dornish: if their prince asks for justice, he will blame [[amory-lorch|Amory Lorch]]. Alone with [[tyrion-lannister|Tyrion]], Tywin explains why Rhaegar’s children had to die, and how he planned the killing of Robb at his uncle’s wedding with [[walder-frey|Walder Frey]]. The blood, he says, is on Lord Walder’s hands. [[roose-bolton|Roose Bolton]] becomes Warden of the North, and his bastard son is to marry [[arya-stark|Arya Stark]].',
+      },
+    ),
+    inBooks(
+      [31, 206],
+      { it: 'I piani di Tywin', en: 'Tywin’s plans' },
+      {
+        it: '[[jaime-lannister|Jaime]] torna ad Approdo del Re, e Tywin è furioso quando scopre che è stato [[vargo-hoat|Vargo Hoat]] a mutilare il figlio. I Bravi Camerati sono stati sconfitti a Harrenhal, e presto [[gregor-clegane|Gregor Clegane]] ucciderà Vargo. Tywin vuole comprare l’Alto Septon perché sciolga Jaime dai voti della Guardia reale, trovare un nuovo marito a [[cersei-lannister|Cersei]] e forse dare in sposa [[margaery-tyrell|Margaery]] a Jaime. Jaime rifiuta: è un cavaliere della Guardia reale e non vuole essere altro. Tywin gli volta le spalle disgustato, gli dice che non è suo figlio e lo manda a fare il suo dovere di Lord Comandante.',
+        en: '[[jaime-lannister|Jaime]] returns to King’s Landing, and Tywin is furious to learn that [[vargo-hoat|Vargo Hoat]] maimed his son. The Brave Companions have been routed at Harrenhal, and [[gregor-clegane|Gregor Clegane]] will kill Vargo soon. Tywin plans to bribe the High Septon to release Jaime from his Kingsguard vows, to find a new husband for [[cersei-lannister|Cersei]], and perhaps to marry Jaime to [[margaery-tyrell|Margaery]]. Jaime refuses: he is a knight of the Kingsguard and means to be nothing else. Tywin turns from him in disgust, tells Jaime that he is not his son, and sends him to do his duty as Lord Commander.',
+      },
+    ),
+    inBooks(
+      [35, 216],
+      { it: 'Dorne e Stannis', en: 'Dorne and Stannis' },
+      {
+        it: 'Le urla di [[gregor-clegane|Gregor Clegane]] riempiono la Fortezza Rossa dallo studio di [[pycelle|Pycelle]]: Tywin ha ordinato a Pycelle di guarirlo, perché Gregor sia giustiziato invece di morire per la lancia avvelenata, e Dorne sia placata dopo la morte di [[oberyn-martell|Oberyn]]. [[stannis-baratheon|Stannis]] ha lasciato la Roccia del Drago, e a differenza di Pycelle Tywin crede che voglia continuare a combattere altrove: se Stannis conquistasse Dorne, la guerra potrebbe durare anni. Tywin intende rimandare [[cersei-lannister|Cersei]] a Castel Granito e dare in sposa [[margaery-tyrell|Margaery]] al re [[tommen-baratheon|Tommen]].',
+        en: 'The screams of [[gregor-clegane|Gregor Clegane]] fill the Red Keep from [[pycelle|Pycelle]]’s solar: Tywin has ordered Pycelle to heal him, so that Gregor can be executed rather than die of the poisoned spear, and Dorne placated after [[oberyn-martell|Oberyn]]’s death. [[stannis-baratheon|Stannis]] has left Dragonstone, and unlike Pycelle, Tywin believes he means to fight on elsewhere: if Stannis wins Dorne, the war could last for years. Tywin means to send [[cersei-lannister|Cersei]] back to Casterly Rock and to marry King [[tommen-baratheon|Tommen]] to [[margaery-tyrell|Margaery]].',
+      },
+    ),
+    inBooks(
+      [40, 221],
+      { it: 'Che fine ha fatto Tysha', en: 'What became of Tysha' },
+      {
+        it: 'Nella notte [[tyrion-lannister|Tyrion]], liberato da [[jaime-lannister|Jaime]], sale per un passaggio segreto fino alla Torre del Primo Cavaliere, strangola [[shae|Shae]] nel letto di Tywin e prende una balestra dalla parete. Trova Tywin nella latrina. Tywin gli ordina di posare la balestra e promette che non aveva mai inteso eseguire la sentenza: Tyrion avrebbe potuto prendere il nero. Tyrion gli chiede che fine abbia fatto Tysha. Tywin risponde che non lo sa: il castaldo deve averla mandata via, e la chiama di nuovo puttana. Tyrion gli scocca un dardo, e lord Tywin muore.',
+        en: 'In the night [[tyrion-lannister|Tyrion]], freed by [[jaime-lannister|Jaime]], climbs a secret passage into the Tower of the Hand, strangles [[shae|Shae]] in Tywin’s bed and takes a crossbow from the wall. He finds Tywin in the privy. Tywin orders him to put the crossbow down, and promises that he never meant to carry out the sentence: Tyrion could have taken the black. Tyrion asks what became of Tysha. Tywin says he does not know: the steward must have sent her away, and he calls her a whore again. Tyrion looses a bolt, and Lord Tywin dies.',
+      },
+    ),
   ],
   'kevan-lannister': [
     inBoth(
@@ -3673,6 +3859,15 @@ export const season1Chronicles = {
       {
         it: 'Al Concilio ristretto Kevan riferisce che [[balon-greyjoy|Balon Greyjoy]] ha scritto offrendo un’alleanza: vuole il Nord. [[tywin-lannister|Tywin]] non tratterà con lui finché ci sono altre possibilità. Dopo, trattenuto con [[tyrion-lannister|Tyrion]] e [[cersei-lannister|Cersei]], Kevan aggiunge un dettaglio alla notizia che [[robb-stark|Robb]] ha sposato [[jeyne-westerling|Jeyne Westerling]]: la madre di lei, Sybell, è una Spicer, di una casata discesa da mercanti.',
         en: 'At the small council Kevan reports that [[balon-greyjoy|Balon Greyjoy]] has written offering terms of alliance: he wants the north. [[tywin-lannister|Tywin]] will not treat with him while other options remain. Afterwards, kept back with [[tyrion-lannister|Tyrion]] and [[cersei-lannister|Cersei]], Kevan adds to the news that [[robb-stark|Robb]] has married [[jeyne-westerling|Jeyne Westerling]]: her mother, Sybell, is a Spicer, of a house descended from traders.',
+      },
+    ),
+    // King’s Landing, the fourth stage (#1771).
+    inBooks(
+      [36, 210],
+      { it: 'Prendere il nero', en: 'Take the black' },
+      {
+        it: 'Kevan va a trovare il nipote [[tyrion-lannister|Tyrion]] nella sua cella della torre e gli dice che lo giudicheranno [[tywin-lannister|Tywin]], [[mace-tyrell|Mace Tyrell]] e [[oberyn-martell|Oberyn Martell]]. Se Tyrion chiederà un processo per combattimento, [[cersei-lannister|Cersei]] sceglierà come campione [[gregor-clegane|Gregor Clegane]]. Dopo il primo giorno del processo, Kevan dice a Tyrion che l’unica speranza è confessare: allora potrà prendere il nero. Tyrion respinge l’offerta. Parlano di Tywin, e Kevan si mostra fedelissimo al fratello, che fece pagare ai nemici dei Lannister il disprezzo con cui avevano trattato il loro padre Tytos, un uomo mite ma debole.',
+        en: 'Kevan visits his nephew [[tyrion-lannister|Tyrion]] in his tower cell and tells him that [[tywin-lannister|Tywin]], [[mace-tyrell|Mace Tyrell]] and [[oberyn-martell|Oberyn Martell]] will judge him. If Tyrion demands a trial by combat, [[cersei-lannister|Cersei]] will name [[gregor-clegane|Gregor Clegane]] as her champion. After the first day of the trial, Kevan tells Tyrion that his only hope is to confess: then he may take the black. Tyrion dismisses the offer. They talk of Tywin, and Kevan shows himself fiercely loyal to his brother, who made the Lannisters’ enemies pay for the way they had abused their father Tytos, a peaceful but weak man.',
       },
     ),
   ],
@@ -3975,6 +4170,79 @@ export const season1Chronicles = {
         en: 'Cersei has a new gown made for [[sansa-stark|Sansa]], whose clothes have been spoiled by smoke or outgrown. On the day Sansa puts it on, dreaming of Willas Tyrell, Cersei tells her that she is to marry [[tyrion-lannister|Tyrion]] that very afternoon. Sansa sees no way out and goes through with it. At the feast, Tyrion has to threaten [[joffrey-baratheon|Joffrey]], Cersei’s son, to stop him pressing for the bedding.',
       },
     ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [31, 206],
+      { it: 'Una mano d’oro', en: 'A golden hand' },
+      {
+        it: 'Cersei ha fatto fare una mano d’oro per [[jaime-lannister|Jaime]], e [[qyburn|Qyburn]] la fissa al moncherino. Quando Qyburn le chiede dei suoi sintomi, Cersei risponde che sono spariti. Rimasto solo con lei, Jaime dice che resterà nella Guardia reale per starle vicino e cerca di baciarla, ma Cersei si volta. Gli lascia capire che tra loro qualcosa è cambiato mentre lui era via, e che lei non è rimasta sola. Poi entra un’ancella con una notizia importante per la regina.',
+        en: 'Cersei has had a golden hand made for [[jaime-lannister|Jaime]], and [[qyburn|Qyburn]] fits it to his stump. When Qyburn asks about her symptoms, Cersei says they are gone. Alone with her, Jaime says he will stay in the Kingsguard to be close to her and tries to kiss her, but Cersei turns away. She lets him understand that things have changed between them while he was gone, and that she has not been alone. Then a handmaiden comes in with important news for the queen.',
+      },
+    ),
+    onScreen(
+      [32, 204],
+      { it: 'Le nozze del re', en: 'The king’s wedding' },
+      {
+        it: 'Alla colazione prima delle nozze del re, Cersei nota [[shae|Shae]] e dice a [[tywin-lannister|Tywin]] che è la puttana di Tyrion; Tywin ordina di portare Shae alla Torre del Primo Cavaliere prima delle nozze. Al banchetto Cersei ride con i figli allo spettacolo dei nani. Quando [[joffrey-baratheon|Joffrey]] crolla a terra, Cersei e [[jaime-lannister|Jaime]] corrono da lui e lo girano sulla schiena. Joffrey muore davanti a Cersei. In lacrime, Cersei ordina alla Guardia reale di arrestare [[tyrion-lannister|Tyrion]] per aver avvelenato il re.',
+        en: 'At the breakfast before the royal wedding, Cersei spots [[shae|Shae]] and tells [[tywin-lannister|Tywin]] that she is Tyrion’s whore; Tywin has Shae brought to the Tower of the Hand before the wedding. At the feast Cersei laughs with her sons at the dwarfs’ show. When [[joffrey-baratheon|Joffrey]] collapses, she and [[jaime-lannister|Jaime]] rush to him and turn him onto his back. Joffrey dies before her eyes. Sobbing, Cersei orders the Kingsguard to seize [[tyrion-lannister|Tyrion]] for poisoning the king.',
+      },
+    ),
+    onScreen(
+      [33, 206],
+      { it: 'Nel Grande Tempio', en: 'In the Great Sept' },
+      {
+        it: 'Ancora con il corpo di [[joffrey-baratheon|Joffrey]] tra le braccia, Cersei pretende che si trovi [[sansa-stark|Sansa]]. Joffrey è esposto nel Grande Tempio di Baelor, e lì Cersei chiede la morte di [[tyrion-lannister|Tyrion]] e di Sansa. [[jaime-lannister|Jaime]] manda via il septon e le septe per restare solo con lei. Cersei lo respinge e gli chiede di fermarsi, dicendo che non è giusto, lì accanto al figlio, ma Jaime non si ferma, e fanno sesso accanto al corpo.',
+        en: 'Still holding [[joffrey-baratheon|Joffrey]]’s body, Cersei demands that [[sansa-stark|Sansa]] be found. Joffrey lies in the Great Sept of Baelor, and there Cersei calls for the deaths of [[tyrion-lannister|Tyrion]] and Sansa. [[jaime-lannister|Jaime]] sends the septon and septas away to be alone with her. Cersei refuses him and asks him to stop, saying it is not right, there beside their son, but Jaime does not stop, and they have sex beside the body.',
+      },
+    ),
+    onScreen(
+      [35, 216],
+      { it: 'L’incoronazione di Tommen', en: 'Tommen’s crowning' },
+      {
+        it: '[[tommen-baratheon|Tommen]] viene incoronato re. Cersei fa quello che sembra un gesto di pace verso [[margaery-tyrell|Margaery]], che resta diffidente. Chiede a [[oberyn-martell|Oberyn Martell]] di portare una nave alla figlia [[myrcella-baratheon|Myrcella]], che Cersei non vede da più di un anno, come dono per l’onomastico che ha mancato. Poi [[tywin-lannister|Tywin]] le dice la verità sull’oro dei Lannister: devono una somma enorme alla Banca di Ferro di Braavos, e le miniere dell’ovest sono esaurite da tre anni. Hanno bisogno dei Tyrell. Tywin respinge l’idea di Cersei di trovare un accordo con la banca.',
+        en: '[[tommen-baratheon|Tommen]] is crowned king. Cersei makes what looks like a gesture of peace toward [[margaery-tyrell|Margaery]], who stays wary. She asks [[oberyn-martell|Oberyn Martell]] to take a ship to her daughter [[myrcella-baratheon|Myrcella]], whom Cersei has not seen in over a year, as a gift for the nameday she missed. Then [[tywin-lannister|Tywin]] tells her the truth about the Lannisters’ gold: they owe a tremendous sum to the Iron Bank of Braavos, and the mines of the west ran dry three years ago. They need the Tyrells. Tywin dismisses Cersei’s idea of coming to terms with the bank.',
+      },
+    ),
+    onScreen(
+      [37, 210],
+      { it: 'Il campione della regina', en: 'The queen’s champion' },
+      {
+        it: '[[gregor-clegane|Gregor Clegane]] è tornato in fretta ad Approdo del Re per essere il campione di Cersei nel processo per combattimento di Tyrion. Cersei lo trova mentre abbatte dei prigionieri con lo spadone e lo ringrazia per la fretta. Gregor chiede contro chi combatterà; Cersei gli chiede se ha importanza, e Gregor scuote la testa. Cersei ha anche fatto fidanzare [[bronn|Bronn]] con una nobildonna, e Bronn non combatterà per [[tyrion-lannister|Tyrion]].',
+        en: '[[gregor-clegane|Gregor Clegane]] has hurried back to King’s Landing to be Cersei’s champion in Tyrion’s trial by combat. Cersei finds him cutting down prisoners with his greatsword and thanks him for his haste. Gregor asks whom he will fight; Cersei asks whether it matters, and he shakes his head. Cersei has also seen to it that [[bronn|Bronn]] is betrothed to a noblewoman, and Bronn will not fight for [[tyrion-lannister|Tyrion]].',
+      },
+    ),
+    onScreen(
+      [40, 221],
+      { it: 'Un matrimonio rifiutato', en: 'A match refused' },
+      {
+        it: '[[pycelle|Pycelle]] dice a Cersei che la lancia di [[oberyn-martell|Oberyn]] era intinta nel veleno di manticora e che [[gregor-clegane|Gregor]] non si può salvare. [[qyburn|Qyburn]] dice di poter salvare Gregor, e Cersei congeda Pycelle e lascia provare Qyburn. Poi Cersei dice a [[tywin-lannister|Tywin]] che non sposerà [[loras-tyrell|Loras Tyrell]] e non si farà mandare lontano dall’ultimo figlio. Quando Tywin non cede, Cersei gli rivela che le voci su di lei e [[jaime-lannister|Jaime]] sono vere, e che lo dirà a tutti, anche a costo della vita sua e di Tommen. Tywin dice che mente. Nella torre della Guardia reale Cersei dice a Jaime che sceglie lui sopra chiunque altro, e fanno sesso.',
+        en: '[[pycelle|Pycelle]] tells Cersei that [[oberyn-martell|Oberyn]]’s spear was coated in manticore venom and that [[gregor-clegane|Gregor]] is beyond saving. [[qyburn|Qyburn]] says he can save Gregor, and Cersei dismisses Pycelle and lets Qyburn try. Then Cersei tells [[tywin-lannister|Tywin]] that she will not marry [[loras-tyrell|Loras Tyrell]] and be sent away from her last son. When Tywin will not yield, she tells him that the rumors about her and [[jaime-lannister|Jaime]] are true, and that she will tell everyone, even at the cost of her life and Tommen’s. Tywin says she is lying. In the Kingsguard’s tower Cersei tells Jaime that she chooses him above everyone, and they have sex.',
+      },
+    ),
+    inBooks(
+      [30, 197],
+      { it: 'Due denti', en: 'Two teeth' },
+      {
+        it: 'Nello studio di [[tywin-lannister|lord Tywin]] la corte apprende la morte di [[robb-stark|Robb Stark]]. Cersei dice che è stato il padre a vincere la guerra. Quando [[joffrey-baratheon|Joffrey]] chiede la testa di Robb per servirla a [[sansa-stark|Sansa]], Cersei dice che è uno scherzo. Poi Joffrey accusa Tywin di essersi nascosto a Castel Granito mentre Robert conquistava la corona, e Cersei gli ordina di scusarsi. Mandato Joffrey a letto, Tywin chiede chi abbia messo certe idee in testa al ragazzo. Cersei dà la colpa a [[robert-baratheon|Robert]], a cui il figlio non importava nulla e che una volta lo colpì così forte da fargli perdere due denti, finché lei non minacciò di ucciderlo. Tywin la manda via, e Cersei se ne va furiosa.',
+        en: 'In [[tywin-lannister|Lord Tywin]]’s solar the court learns of [[robb-stark|Robb Stark]]’s death. Cersei says it is their father who has won the war. When [[joffrey-baratheon|Joffrey]] demands Robb’s head to serve to [[sansa-stark|Sansa]], Cersei calls it a jest. Then Joffrey accuses Tywin of hiding at Casterly Rock while Robert won the crown, and Cersei orders him to apologize. Once Joffrey has been sent to bed, Tywin asks who put such ideas in the boy’s head. Cersei blames [[robert-baratheon|Robert]], who cared nothing for his son and once hit him so hard that Joffrey lost two teeth, until she threatened to kill Robert. Tywin sends her away, and she leaves seething.',
+      },
+    ),
+    inBooks(
+      [33, 206],
+      { it: 'L’altare della Madre', en: 'The Mother’s altar' },
+      {
+        it: '[[jaime-lannister|Jaime]] torna ad Approdo del Re e trova Cersei nel tempio del castello, dove è esposto [[joffrey-baratheon|Joffrey]]. Le mostra il moncherino. Cersei gli chiede di uccidere [[tyrion-lannister|Tyrion]] per l’omicidio del figlio, e gli ricorda che Tyrion la minacciò quando lei teneva prigioniera [[alayaya|Alayaya]]. Jaime vuole prima saperne di più. Fanno sesso sull’altare della Madre. Poi Cersei dice che è stata una follia, con il padre al castello. Jaime dice che dovrebbero smettere di nascondersi e sposarsi: [[tommen-baratheon|Tommen]] perderebbe il trono ma avrebbe Castel Granito. Cersei lo manda via, furiosa.',
+        en: '[[jaime-lannister|Jaime]] returns to King’s Landing and finds Cersei in the castle sept, where [[joffrey-baratheon|Joffrey]] lies in state. He shows her his stump. Cersei asks him to kill [[tyrion-lannister|Tyrion]] for murdering their son, and reminds him that Tyrion threatened her when she held [[alayaya|Alayaya]]. Jaime wants to learn more first. They have sex on the Mother’s altar. Afterwards Cersei calls it folly, with their father in the castle. Jaime says they should stop hiding and wed: [[tommen-baratheon|Tommen]] would lose the throne but keep Casterly Rock. She sends him away in anger.',
+      },
+    ),
+    inBooks(
+      [35, 216],
+      { it: 'Ritorno a Castel Granito', en: 'Back to Casterly Rock' },
+      {
+        it: 'Cersei va da [[jaime-lannister|Jaime]] nella torre della Guardia reale. Il padre vuole rimandarla a Castel Granito, per crescere [[tommen-baratheon|Tommen]] come vuole lui, e dare Tommen in sposo a [[margaery-tyrell|Margaery Tyrell]]; Jaime non vuole chiedergli di cambiare idea. Cersei nega di aver mandato il sicario contro [[bran-stark|Bran Stark]], e Jaime capisce che fu [[joffrey-baratheon|Joffrey]], ma Cersei non gli crede, come Jaime non crede a lei quando insiste che fu [[tyrion-lannister|Tyrion]] a uccidere Joffrey. Quando Cersei comincia a slacciargli le brache, Jaime la manda via, furioso.',
+        en: 'Cersei comes to [[jaime-lannister|Jaime]] in the Kingsguard’s tower. Their father means to send her back to Casterly Rock, to have a free hand in raising [[tommen-baratheon|Tommen]], and to marry Tommen to [[margaery-tyrell|Margaery Tyrell]]; Jaime will not ask him to change his mind. Cersei denies sending the assassin after [[bran-stark|Bran Stark]], and Jaime realizes it was [[joffrey-baratheon|Joffrey]], but Cersei does not believe him, as Jaime does not believe her when she insists that [[tyrion-lannister|Tyrion]] killed Joffrey. When she begins to unlace his breeches, Jaime sends her off in anger.',
+      },
+    ),
   ],
   'joffrey-baratheon': [
     inBoth(
@@ -4202,6 +4470,47 @@ export const season1Chronicles = {
       {
         it: '[[tyrion-lannister|Tyrion]] ha sposato [[sansa-stark|Sansa]] nel tempio reale, per volere di lord Tywin. Al banchetto di nozze, quando arriva il momento della cerimonia della messa a letto, Tyrion dichiara che non ci sarà. Joffrey continua a pretenderla anche dopo che lo zio ha parlato, e rende ancora più tesa la situazione, finché Tyrion non deve minacciarlo.',
         en: '[[tyrion-lannister|Tyrion]] has married [[sansa-stark|Sansa]] in the royal sept, on Lord Tywin’s orders. At the wedding feast, when the time comes for the bedding, Tyrion declares there will be none. Joffrey keeps pushing for it after his uncle has spoken, and makes the tense moment worse, until Tyrion has to threaten him.',
+      },
+    ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [31, 211],
+      { it: 'Il libro della Guardia reale', en: 'The book of the Kingsguard' },
+      {
+        it: 'Con le nozze ormai vicine, Joffrey discute della sicurezza con [[jaime-lannister|Jaime]] e con [[meryn-trant|ser Meryn Trant]]. Il re si vanta di sfamare il popolo e di aver vinto la guerra, e Meryn gli dà ragione; Jaime fa notare che a sfamare la città sono i Tyrell e che [[stannis-baratheon|Stannis]] è ancora vivo. Joffrey sfoglia il libro che racconta la storia della Guardia reale, ironizza sul fatto che qualcuno si sia scordato di scrivere le grandi imprese dello zio, e chiede come possa Jaime servire con una mano sola.',
+        en: 'With the wedding near, Joffrey discusses its security with [[jaime-lannister|Jaime]] and [[meryn-trant|Ser Meryn Trant]]. The king boasts that he keeps the people fed and that he won the war, and Meryn agrees; Jaime points out that the Tyrells feed the city and that [[stannis-baratheon|Stannis]] is still alive. Joffrey leafs through the book of the Kingsguard’s history, sneers that someone forgot to record his uncle’s great deeds, and asks how Jaime can serve with one hand.',
+      },
+    ),
+    onScreen(
+      [32, 204],
+      { it: 'Cinque re', en: 'Five kings' },
+      {
+        it: 'Alla colazione di nozze Joffrey riceve un calice d’oro da [[mace-tyrell|Mace Tyrell]], un libro raro da [[tyrion-lannister|Tyrion]] e da [[tywin-lannister|Tywin]] una spada di acciaio di Valyria, con cui fa a pezzi il libro. Sposa [[margaery-tyrell|Margaery]] nel Grande Tempio di Baelor. Al banchetto cinque nani mettono in scena la guerra dei cinque re, e Joffrey versa il vino in testa a Tyrion e lo nomina suo coppiere. Taglia il pasticcio di piccione con la nuova spada, vuota la coppa che Tyrion gli porge e comincia a soffocare. Gli occhi gli diventano rossi, il naso gli sanguina, e Joffrey muore davanti alla corte.',
+        en: 'At the wedding breakfast Joffrey receives a golden chalice from [[mace-tyrell|Mace Tyrell]], a rare book from [[tyrion-lannister|Tyrion]] and a Valyrian steel sword from [[tywin-lannister|Tywin]], with which he hacks the book apart. He weds [[margaery-tyrell|Margaery]] in the Great Sept of Baelor. At the feast five dwarfs act out the war of the five kings, and Joffrey pours wine over Tyrion’s head and makes him his cupbearer. He cuts the pigeon pie with his new sword, drains the cup Tyrion hands him and begins to choke. His eyes turn red, blood runs from his nose, and Joffrey dies before the court.',
+      },
+    ),
+    inBooks(
+      [30, 197],
+      { it: 'Un re forte', en: 'A strong king' },
+      {
+        it: 'Quando un messaggio dalle Torri Gemelle annuncia la morte di [[robb-stark|Robb Stark]], Joffrey esulta. Vuole che ogni traditore sia giustiziato e che gli mandino la testa di Robb, per servirla a [[sansa-stark|Sansa]] al banchetto di nozze. [[tyrion-lannister|Tyrion]] gli dà del mostro. [[tywin-lannister|Tywin]] dice a Joffrey che un re che deve ricordare a tutti il proprio potere non è un vero re, e che l’unica testa a cui deve pensare è la verginità di [[margaery-tyrell|Margaery Tyrell]]. Joffrey risponde che Tywin si nascose a Castel Granito mentre Robert combatteva, e che un re forte agisce con audacia. Tywin fa portare il re a letto da [[kevan-lannister|Kevan]] e gli fa dare il vino dei sogni da [[pycelle|Pycelle]].',
+        en: 'When a message from the Twins tells of [[robb-stark|Robb Stark]]’s death, Joffrey is elated. He wants every traitor executed and Robb’s head sent to him, to serve to [[sansa-stark|Sansa]] at his wedding feast. [[tyrion-lannister|Tyrion]] calls him a monster. [[tywin-lannister|Tywin]] tells Joffrey that a king who must remind people of his power is no true king, and that the only head he should think about is [[margaery-tyrell|Margaery Tyrell]]’s maidenhead. Joffrey answers that Tywin hid at Casterly Rock while Robert fought, and that a strong king acts boldly. Tywin has [[kevan-lannister|Kevan]] take the king to bed and [[pycelle|Pycelle]] give him dreamwine.',
+      },
+    ),
+    inBooks(
+      [32, 203],
+      { it: 'I doni di nozze', en: 'The wedding gifts' },
+      {
+        it: 'La mattina delle nozze, Joffrey riceve i doni degli ospiti. Il nonno [[tywin-lannister|Tywin]] gli regala una spada di acciaio di Valyria. Quando [[tyrion-lannister|Tyrion]] gli dona una copia rara delle Vite di quattro re, che secondo [[kevan-lannister|Kevan]] ogni re dovrebbe leggere, Joffrey la taglia in due con la spada nuova. Si vanta di conoscere bene l’acciaio di Valyria e dice che Tyrion gli deve un altro regalo. Tyrion propone un pugnale di acciaio di Valyria con l’elsa di osso di drago. Per un momento Joffrey sembra turbato, poi dice che preferirebbe un’elsa d’oro.',
+        en: 'On the morning of his wedding, Joffrey receives his guests’ gifts. His grandfather [[tywin-lannister|Tywin]] gives him a Valyrian steel sword. When [[tyrion-lannister|Tyrion]] gives him a rare copy of the Lives of Four Kings, which [[kevan-lannister|Kevan]] says every king should read, Joffrey hacks it in half with the new sword. He boasts that he is no stranger to Valyrian steel and says that Tyrion owes him another gift. Tyrion suggests a Valyrian steel dagger with a dragonbone hilt. For a moment Joffrey seems unsettled, then he says he would rather have a gold hilt.',
+      },
+    ),
+    inBooks(
+      [32, 204],
+      { it: 'Il pasticcio di piccione', en: 'The pigeon pie' },
+      {
+        it: 'Joffrey sposa [[margaery-tyrell|Margaery Tyrell]] nel Grande Tempio di Baelor. Al banchetto fa chiamare due nani giostratori, poi ordina a [[tyrion-lannister|Tyrion]] di battersi con loro come campione del re. Quando Tyrion rifiuta, Joffrey gli rovescia in testa una coppa di vino e lo nomina suo coppiere. Fa portare il nuovo spadone di [[ilyn-payne|ser Ilyn]] per tagliare il pasticcio di piccione, mangia dalla fetta di Tyrion e chiede altro vino. Poi comincia a tossire e si artiglia la gola. [[olenna-tyrell|Lady Olenna]] e Margaery gridano aiuto, ma la Guardia reale non può fare nulla. Ormai nero in volto, Joffrey tende la mano o punta il dito verso Tyrion, e muore.',
+        en: 'Joffrey weds [[margaery-tyrell|Margaery Tyrell]] in the Great Sept of Baelor. At the feast he calls for two dwarf jousters, then orders [[tyrion-lannister|Tyrion]] to fight them as the king’s champion. When Tyrion refuses, Joffrey pours a goblet of wine over his head and makes him his cupbearer. He has [[ilyn-payne|Ser Ilyn]]’s new greatsword brought to cut the pigeon pie, eats from Tyrion’s slice and calls for more wine. Then he begins to cough and claws at his throat. [[olenna-tyrell|Lady Olenna]] and Margaery cry for help, but the Kingsguard can do nothing. Turning black, Joffrey reaches or points toward Tyrion, and dies.',
       },
     ),
   ],
@@ -4435,6 +4744,31 @@ export const season1Chronicles = {
       {
         it: 'Dopo la caduta di [[bran-stark|Bran Stark]], Tommen fa colazione con la madre [[cersei-lannister|Cersei]], lo zio [[jaime-lannister|Jaime]] e la sorella [[myrcella-baratheon|Myrcella]]. Arriva lo zio [[tyrion-lannister|Tyrion]], che dice che Bran potrebbe vivere, cosa che turba la regina e Jaime. Poi Tyrion annuncia che andrà a nord con [[benjen-stark|Benjen Stark]] e racconta che cosa vuole fare una volta lassù. Cersei si alza e porta via i figli.',
         en: 'After [[bran-stark|Bran Stark]]’s fall, Tommen breaks his fast with his mother [[cersei-lannister|Cersei]], his uncle [[jaime-lannister|Jaime]] and his sister [[myrcella-baratheon|Myrcella]]. Their uncle [[tyrion-lannister|Tyrion]] joins them and says that Bran may live, which unsettles the queen and Jaime. Then Tyrion announces that he will go north with [[benjen-stark|Benjen Stark]] and says what he means to do once he is up there. Cersei gets up and takes the children away.',
+      },
+    ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [33, 206],
+      { it: 'Le lezioni del nonno', en: 'Lessons from his grandfather' },
+      {
+        it: 'Con la morte di [[joffrey-baratheon|Joffrey]], l’erede al trono è Tommen. Tommen va a rendere omaggio al corpo del fratello nel Grande Tempio di Baelor, dove veglia la madre, [[cersei-lannister|Cersei]]. C’è anche il nonno, [[tywin-lannister|Tywin]], che comincia subito a insegnare a Tommen le qualità di un buon re. Poi Tywin porta Tommen fuori dal tempio, mentre lo zio [[jaime-lannister|Jaime]] entra per raggiungere Cersei.',
+        en: 'With [[joffrey-baratheon|Joffrey]] dead, Tommen is the heir to the throne. Tommen pays his respects to his brother’s body in the Great Sept of Baelor, where his mother [[cersei-lannister|Cersei]] keeps watch. His grandfather [[tywin-lannister|Tywin]] is there too, and at once begins to teach Tommen the qualities of a good king. Then Tywin leads Tommen out of the sept, as his uncle [[jaime-lannister|Jaime]] comes in to Cersei.',
+      },
+    ),
+    onScreen(
+      [35, 216],
+      { it: 'Il nuovo re', en: 'The new king' },
+      {
+        it: 'Una notte [[margaery-tyrell|Margaery]] passa davanti alla Guardia reale senza farsi fermare ed entra nelle stanze di Tommen. Gli dice che un giorno sarà sua, quindi tanto vale che imparino a piacersi, loda il suo gatto e la sua gentilezza, e promette di tornare. Tommen si addormenta sorridendo. Poco dopo l’Alto Septon lo incorona re dei Sette Regni, mentre la madre, [[cersei-lannister|Cersei]], fa un gesto di pace verso Margaery.',
+        en: 'One night [[margaery-tyrell|Margaery]] slips past the Kingsguard into Tommen’s chambers. She tells him that one day she will be his, so they might as well learn to like each other, praises his cat and his kindness, and promises to come again. Tommen falls asleep smiling. Soon after, the High Septon crowns him king of the Seven Kingdoms, while his mother [[cersei-lannister|Cersei]] makes a gesture of peace toward Margaery.',
+      },
+    ),
+    inBooks(
+      [35, 216],
+      { it: 'Le carte del re', en: 'The king’s papers' },
+      {
+        it: 'Tommen, ormai re, siede con il Concilio ristretto e firma ogni carta che il prozio [[kevan-lannister|Kevan]] gli mette davanti. Concedono Delta delle Acque a ser Emmon Frey quando il [[brynden-tully|Pesce Nero]] si sarà arreso, legittimano [[ramsay-snow|Ramsay Snow]], nominano [[roose-bolton|Roose Bolton]] Protettore del Nord e perdonano i Westerling e gli altri lord che entrano al servizio di Tommen. Il nonno, [[tywin-lannister|Tywin]], vuole crescerlo come crede, rimandare la madre di Tommen a Castel Granito e dargli in sposa [[margaery-tyrell|Margaery Tyrell]].',
+        en: 'Tommen, king now, sits with the small council and signs every paper his great-uncle [[kevan-lannister|Kevan]] puts before him. They grant Riverrun to Ser Emmon Frey once [[brynden-tully|the Blackfish]] surrenders, legitimize [[ramsay-snow|Ramsay Snow]], name [[roose-bolton|Roose Bolton]] Warden of the North and pardon the Westerlings and other lords who enter Tommen’s service. His grandfather [[tywin-lannister|Tywin]] means to raise him with a free hand, to send Tommen’s mother back to Casterly Rock, and to marry him to [[margaery-tyrell|Margaery Tyrell]].',
       },
     ),
   ],
@@ -4957,6 +5291,39 @@ export const season1Chronicles = {
         en: 'At the small council Varys brings word of a three-headed dragon born in Qarth, and of the Night’s Watch begging for help against a wildling army. [[tywin-lannister|Tywin]] will not hear rumours of dragons and cares little for the wildlings: if the Wall falls, the Starks and the Greyjoys will have a new enemy. Tywin even thinks of a deal with [[mance-rayder|Mance Rayder]], and brushes aside Varys and [[tyrion-lannister|Tyrion]] when they want the gold cloaks who deserted in the battle sent to take the black.',
       },
     ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [32, 202],
+      { it: 'Nessuna protezione', en: 'No more protection' },
+      {
+        it: 'Il giorno delle nozze del re, Varys ferma [[tyrion-lannister|Tyrion]] mentre va alla colazione. [[shae|Shae]] è stata vista, dice, e [[cersei-lannister|Cersei]] lo sa. Varys non può più fare nulla per proteggere Shae: se [[tywin-lannister|Tywin]] o Cersei scoprissero che ha mentito loro, sarebbe in pericolo lui stesso. Tyrion dice che Shae non lascerà Approdo del Re, e Varys gli ricorda che Tywin ha minacciato di impiccare la prossima puttana con cui Tyrion sarà visto.',
+        en: 'On the day of the royal wedding, Varys stops [[tyrion-lannister|Tyrion]] on his way to the breakfast. [[shae|Shae]] has been seen, he says, and [[cersei-lannister|Cersei]] has been told. Varys can do nothing more to protect Shae: if [[tywin-lannister|Tywin]] or Cersei learned that he has lied to them, he would be in danger himself. Tyrion says that Shae will not leave King’s Landing, and Varys reminds him that Tywin has threatened to hang the next whore Tyrion is seen with.',
+      },
+    ),
+    onScreen(
+      [36, 210],
+      { it: 'Testimone dell’accusa', en: 'A witness for the crown' },
+      {
+        it: 'Al Concilio ristretto Varys riferisce che il [[sandor-clegane|Mastino]] è stato visto nelle Terre dei Fiumi e che [[daenerys-targaryen|Daenerys]] ha preso Meereen. [[tywin-lannister|Tywin]] mette una taglia sulla testa del Mastino e decide di impedire a Daenerys di invadere il regno. Quel pomeriggio comincia il processo a [[tyrion-lannister|Tyrion]], davanti a Tywin, [[oberyn-martell|Oberyn Martell]] e [[mace-tyrell|Mace Tyrell]]. Varys è uno dei testimoni, con [[meryn-trant|ser Meryn Trant]], [[pycelle|Pycelle]] e [[cersei-lannister|Cersei]], e come loro dà una testimonianza che sostiene l’accusa contro Tyrion.',
+        en: 'At the small council Varys reports that [[sandor-clegane|the Hound]] has been seen in the Riverlands and that [[daenerys-targaryen|Daenerys]] has taken Meereen. [[tywin-lannister|Tywin]] puts a price on the Hound’s head and resolves to stop Daenerys from invading. That afternoon [[tyrion-lannister|Tyrion]]’s trial begins, before Tywin, [[oberyn-martell|Oberyn Martell]] and [[mace-tyrell|Mace Tyrell]]. Varys is one of the witnesses, with [[meryn-trant|Ser Meryn Trant]], [[pycelle|Pycelle]] and [[cersei-lannister|Cersei]], and like them he gives testimony that backs the charge against Tyrion.',
+      },
+    ),
+    onScreen(
+      [40, 221],
+      { it: 'La galea', en: 'The galley' },
+      {
+        it: 'Varys ha trovato nel porto una galea per portare [[tyrion-lannister|Tyrion]] fuori da Approdo del Re, e [[jaime-lannister|Jaime]] manda Tyrion su per una scala a cercarlo. Quando finalmente Tyrion lo raggiunge, Varys capisce subito che Tyrion ha fatto qualcosa di terribile. Lo guida comunque fuori dal castello fino al porto e lo nasconde in una cassa a bordo della nave. Mentre torna verso la Fortezza Rossa, Varys sente le campane suonare per la morte di [[tywin-lannister|Tywin]]. Torna indietro, sale sulla nave e si siede accanto alla cassa di Tyrion mentre salpano per Essos.',
+        en: 'Varys has found a galley in the harbor to take [[tyrion-lannister|Tyrion]] out of King’s Landing, and [[jaime-lannister|Jaime]] sends Tyrion up a stair to find him. When Tyrion finally reaches him, Varys sees at once that Tyrion has done something terrible. Still, Varys leads him out of the castle to the docks and hides him in a crate aboard the ship. Walking back toward the Red Keep, Varys hears the bells toll for [[tywin-lannister|Tywin]]’s body. He turns around, returns to the ship and sits beside Tyrion’s crate as they sail for Essos.',
+      },
+    ),
+    inBooks(
+      [40, 221],
+      { it: 'Il quarto livello', en: 'The fourth level' },
+      {
+        it: '[[jaime-lannister|Jaime]] ha costretto Varys ad aiutarlo a trovare una nave per [[tyrion-lannister|Tyrion]], che il mattino dopo dovrebbe essere decapitato. Quando Jaime ha liberato il fratello, Tyrion affronta Varys per il suo tradimento. Varys ammette di non riuscire a trovare traccia di [[sansa-stark|Sansa]]. Porta Tyrion più in basso, al quarto livello, dove Maegor fece costruire le sue camere di tortura, fino a una scala che sale alla Torre del Primo Cavaliere. Tyrion ordina a Varys di aspettarlo lì e comincia a salire.',
+        en: '[[jaime-lannister|Jaime]] has forced Varys to help him find a ship for [[tyrion-lannister|Tyrion]], who is to be beheaded in the morning. Once Jaime has freed his brother, Tyrion confronts Varys over his betrayal. Varys admits that he can find no trace of [[sansa-stark|Sansa]]. He leads Tyrion deeper down, to the fourth level, where Maegor built his torture chambers, and to a ladder that rises to the Tower of the Hand. Tyrion orders Varys to wait for him there and starts to climb.',
+      },
+    ),
   ],
   'pycelle': [
     inBoth(
@@ -5064,6 +5431,23 @@ export const season1Chronicles = {
       {
         it: 'Pycelle porta a [[tywin-lannister|Tywin]] brutte notizie dalla Barriera: i Guardiani della notte temono che il loro Lord Comandante, [[jeor-mormont|lord Mormont]], sia morto. Tywin gli fa mandare una risposta velata: nessun uomo andrà alla Barriera se [[janos-slynt|Janos Slynt]] non sarà preso in considerazione come Lord Comandante. Assistendo alla scena, [[tyrion-lannister|Tyrion]] pensa che avrebbe dovuto far giustiziare sia Slynt sia Pycelle quando ne aveva l’occasione.',
         en: 'Pycelle brings [[tywin-lannister|Tywin]] dire tidings from the Wall: the Night’s Watch fears that its Lord Commander, [[jeor-mormont|Lord Mormont]], is dead. Tywin has him send a veiled answer: no men will go to the Wall unless [[janos-slynt|Janos Slynt]] is considered for Lord Commander. Watching, [[tyrion-lannister|Tyrion]] thinks he should have had both Slynt and Pycelle put to death when he had the chance.',
+      },
+    ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [40, 221],
+      { it: 'Veleno di manticora', en: 'Manticore venom' },
+      {
+        it: 'Nel laboratorio di Pycelle, [[gregor-clegane|Gregor Clegane]] giace ferito su un tavolo. Pycelle dice a [[cersei-lannister|Cersei]] che [[oberyn-martell|Oberyn Martell]] aveva intinto la lancia nel veleno di manticora, e che per Gregor non c’è speranza. [[qyburn|Qyburn]] dice di poter salvare Gregor con metodi meno ortodossi. Pycelle protesta che Qyburn non è nemmeno un maestro e che la Cittadella lo cacciò per esperimenti pericolosi e contro natura. Cersei congeda Pycelle e dice a Qyburn di fare tutto il necessario, e Pycelle esce furioso, strascicando i piedi.',
+        en: 'In Pycelle’s laboratory, [[gregor-clegane|Gregor Clegane]] lies wounded on a table. Pycelle tells [[cersei-lannister|Cersei]] that [[oberyn-martell|Oberyn Martell]] coated his spear with manticore venom, and that Gregor is beyond hope. [[qyburn|Qyburn]] says he can save Gregor by less orthodox means. Pycelle protests that Qyburn is not even a maester, and that the Citadel expelled him for dangerous and unnatural experiments. Cersei dismisses Pycelle and tells Qyburn to do whatever is needed, and Pycelle shuffles out, furious.',
+      },
+    ),
+    inBooks(
+      [38, 216],
+      { it: 'Le urla nello studio', en: 'Screams from the solar' },
+      {
+        it: 'Al processo a [[tyrion-lannister|Tyrion]] Pycelle fa notare alla corte che Tyrion gli ha rubato dei veleni dallo studio. Dopo il processo per combattimento, [[gregor-clegane|Gregor Clegane]], ferito dalla lancia avvelenata di [[oberyn-martell|Oberyn]], giace proprio in quello studio, e le sue urla si sentono in tutta la Fortezza Rossa. [[tywin-lannister|Lord Tywin]] ha ordinato a Pycelle di guarirlo, perché Gregor possa essere giustiziato e Dorne sia placata. Pycelle crede che [[stannis-baratheon|Stannis]], lasciando la Roccia del Drago, si sia arreso; Tywin no.',
+        en: 'At [[tyrion-lannister|Tyrion]]’s trial Pycelle notes before the court that Tyrion stole poisons from his solar. After the trial by battle, [[gregor-clegane|Gregor Clegane]], wounded by [[oberyn-martell|Oberyn]]’s poisoned spear, lies in that same solar, and his screams can be heard all over the Red Keep. [[tywin-lannister|Lord Tywin]] has ordered Pycelle to heal him, so that Gregor can be executed and Dorne placated. Pycelle believes that [[stannis-baratheon|Stannis]], in leaving Dragonstone, has given up; Tywin does not.',
       },
     ),
   ],
@@ -5781,6 +6165,23 @@ export const season1Chronicles = {
         en: 'In the godswood, [[sansa-stark|Sansa]] tells Dontos of [[olenna-tyrell|Lady Olenna]]’s plan to marry her to Willas, the old lady’s grandson. The drunken fool warns her that the Tyrells only want her for her claim to Winterfell: these Tyrells are only Lannisters with flowers. He tells her that they will escape, as he promised, on [[joffrey-baratheon|Joffrey]]’s wedding day.',
       },
     ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [33, 205],
+      { it: 'La collana', en: 'The necklace' },
+      {
+        it: 'Nel parco degli dei Dontos regala a [[sansa-stark|Sansa]] una collana, per ringraziarla di avergli salvato la vita, e dice che era di sua madre. Al banchetto delle nozze del re, mentre il re muore, Dontos dice a Sansa che deve seguirlo subito, e la porta fuori dalla città fino a una nave al largo. Lì [[petyr-baelish|Petyr Baelish]] accoglie Sansa. Petyr si ricorda di dovere ancora a Dontos il suo compenso, e lo fa uccidere da due uomini con le balestre. Petyr spiega a Sansa che Dontos l’avrebbe venduta per denaro, e che la collana fu fatta poche settimane prima su ordine di Petyr.',
+        en: 'In the godswood Dontos gives [[sansa-stark|Sansa]] a necklace, as thanks for saving his life, and says it was his mother’s. At the royal wedding feast, as the king dies, Dontos tells Sansa she must come with him at once, and takes her out of the city to a ship off the coast. There [[petyr-baelish|Petyr Baelish]] greets Sansa. Petyr remembers that he still owes Dontos his fee, and has two men kill him with crossbows. Petyr tells Sansa that Dontos would have sold her for money, and that the necklace was made a few weeks ago on Petyr’s orders.',
+      },
+    ),
+    inBooks(
+      [33, 205],
+      { it: 'Diecimila dragoni', en: 'Ten thousand dragons' },
+      {
+        it: 'Dopo la morte del re, Dontos trova [[sansa-stark|Sansa]] nel parco degli dei. Sansa nota che manca una pietra alla reticella d’argento che lui le aveva fatto indossare e lo accusa di aver avvelenato il re; Dontos nega e le dice che [[tyrion-lannister|Tyrion]] è stato arrestato. La guida giù per una scala segreta fino al fiume, dove un uomo li aspetta con una barca e li porta a remi fino a una nave. Lì Sansa trova [[petyr-baelish|Petyr Baelish]]. Dontos chiede i diecimila dragoni che Petyr gli aveva promesso, e Petyr lo fa colpire dai balestrieri. La barca viene data alle fiamme con il corpo di Dontos.',
+        en: 'After the king’s death, Dontos finds [[sansa-stark|Sansa]] in the godswood. She notices a stone missing from the silver hair net he made her wear and accuses him of poisoning the king; Dontos denies it and tells her that [[tyrion-lannister|Tyrion]] has been arrested. He leads her down a secret stair to the river, where a man waits with a skiff and rows them out to a ship. There Sansa finds [[petyr-baelish|Petyr Baelish]]. Dontos asks for the ten thousand dragons Petyr promised him, and Petyr has crossbowmen shoot him. The skiff is set on fire with Dontos’s body in it.',
+      },
+    ),
   ],
   'balon-swann': [
     inBooks(
@@ -5936,6 +6337,15 @@ export const season1Chronicles = {
       {
         it: 'Ser Loras della Guardia reale accompagna [[sansa-stark|Sansa]] a cena dalla sorella [[margaery-tyrell|Margaery]] e dalla nonna, [[olenna-tyrell|lady Olenna]]. Nel cortile passano accanto a due dozzine di uomini che si addestrano, tra cui il fratello maggiore di Loras, [[garlan-tyrell|ser Garlan]]. Sansa gli ricorda la rosa rossa che le ha regalato al torneo del Primo Cavaliere, e capisce che lui non se ne ricorda. Poi, senza volerlo, lo turba parlando della morte di [[renly-baratheon|Renly]].',
         en: 'Ser Loras of the Kingsguard escorts [[sansa-stark|Sansa]] to supper with his sister [[margaery-tyrell|Margaery]] and their grandmother [[olenna-tyrell|Lady Olenna]]. In the yard they pass two dozen men at practice, his elder brother [[garlan-tyrell|Ser Garlan]] among them. Sansa reminds him of the red rose he gave her at the Hand’s tourney, and sees that he does not remember. Then, without meaning to, she upsets him by speaking of [[renly-baratheon|Renly]]’s death.',
+      },
+    ),
+    // King’s Landing, the fourth stage (#1771).
+    inBooks(
+      [35, 216],
+      { it: 'L’accusa a Brienne', en: 'The charge against Brienne' },
+      {
+        it: 'Quando [[jaime-lannister|Jaime]] torna alla Fortezza Rossa con [[brienne-of-tarth|Brienne]], Loras affronta Brienne e la accusa di aver ucciso [[renly-baratheon|Renly]]. Jaime ricorda a Loras di essere il suo Lord Comandante e gli ordina di rinfoderare la spada, ma fa portare Brienne in una cella della torre. Più tardi Jaime fa condurre davanti a sé Brienne e Loras. Dopo aver parlato con Brienne, Loras dice di credere ora che possa essere innocente, e Jaime lo congeda.',
+        en: 'When [[jaime-lannister|Jaime]] returns to the Red Keep with [[brienne-of-tarth|Brienne]], Loras confronts her and accuses her of killing [[renly-baratheon|Renly]]. Jaime reminds Loras that Jaime is his Lord Commander and orders him to sheathe his sword, but has Brienne taken to a tower cell. Later Jaime has Brienne and Loras brought before him. After speaking with Brienne, Loras says he now believes she may be innocent, and Jaime dismisses him.',
       },
     ),
   ],
@@ -6753,6 +7163,31 @@ export const season1Chronicles = {
         en: 'When [[tyrion-lannister|Tyrion]] needs him to track down Symon Silver Tongue, the singer who knows about [[shae|Shae]], [[podrick-payne|Podrick]] finds Bronn at Chataya’s brothel, which he can now afford. When Symon tries to blackmail Tyrion for a place at [[joffrey-baratheon|Joffrey]]’s wedding, Tyrion promises that Bronn will visit him in three days. Outside, he orders Bronn to kill the singer.',
       },
     ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [32, 202],
+      { it: 'Con la sinistra', en: 'Left-handed' },
+      {
+        it: '[[tyrion-lannister|Tyrion]] sceglie Bronn come compagno di allenamento per [[jaime-lannister|Jaime]], che non sa combattere con la mano sinistra. Bronn ha la meglio con i suoi soliti trucchi sporchi e gli insegna a combattere in modo ancora più sporco. Il giorno delle nozze del re, Bronn viene a prendere [[shae|Shae]] per portarla alla nave, e lei gli dà uno schiaffo e corre via. Bronn dice a Tyrion che Shae è salita a bordo, che nessuno li ha seguiti e che lo sanno solo loro due e [[varys|Varys]]. Gli consiglia di bere finché non gli sembrerà di aver fatto la cosa giusta.',
+        en: '[[tyrion-lannister|Tyrion]] picks Bronn as a training partner for [[jaime-lannister|Jaime]], who cannot fight with his left hand. Bronn gets the better of him with his usual dirty tricks and teaches him to fight dirtier still. On the day of the royal wedding, Bronn comes to take [[shae|Shae]] to her ship, and she slaps him and runs off. Bronn tells Tyrion that Shae has boarded, that no one followed them and that only the two of them and [[varys|Varys]] know. He advises Tyrion to drink until it feels like he did the right thing.',
+      },
+    ),
+    onScreen(
+      [37, 210],
+      { it: 'Fidanzato', en: 'Betrothed' },
+      {
+        it: 'Durante gli allenamenti con [[jaime-lannister|Jaime]], Bronn lo esorta ad andare a trovare il fratello in cella. Più tardi Bronn va lui stesso nella cella di [[tyrion-lannister|Tyrion]], vestito da lord: [[cersei-lannister|Cersei]] lo ha fatto fidanzare con una nobildonna. Tyrion spera che Bronn sia il suo campione contro [[gregor-clegane|Gregor Clegane]], come lo fu al Nido dell’Aquila. Bronn rifiuta: non ha niente da guadagnarci, e Gregor è troppo pericoloso. Saluta Tyrion, che ha il cuore spezzato ma capisce.',
+        en: 'While training with [[jaime-lannister|Jaime]], Bronn urges him to visit his brother in the cells. Later Bronn himself comes to [[tyrion-lannister|Tyrion]]’s cell dressed as a lord: [[cersei-lannister|Cersei]] has had him betrothed to a noblewoman. Tyrion hopes Bronn will be his champion against [[gregor-clegane|Gregor Clegane]], as he was at the Eyrie. Bronn refuses: there is nothing in it for him, and the Mountain is too dangerous. He bids Tyrion farewell, and Tyrion, though heartbroken, understands.',
+      },
+    ),
+    inBooks(
+      [37, 210],
+      { it: 'Un matrimonio da lord', en: 'A lord’s match' },
+      {
+        it: 'Dalla sua cella nella torre, [[tyrion-lannister|Tyrion]] manda a chiamare Bronn, sperando che sia il suo campione se si arriverà a un processo per combattimento contro [[gregor-clegane|Gregor Clegane]]. Bronn è un uomo cambiato. Sta per sposare [[lollys-stokeworth|Lollys Stokeworth]], e la regina lo paga bene. Bronn non si batterà per Tyrion contro la Montagna, e lascia che il nano se la cavi da solo.',
+        en: 'From his tower cell, [[tyrion-lannister|Tyrion]] sends for Bronn, hoping he will be his champion if it comes to a trial by combat against [[gregor-clegane|Gregor Clegane]]. Bronn is a changed man. He is soon to marry [[lollys-stokeworth|Lollys Stokeworth]], and the queen is paying him well. Bronn will not stand for Tyrion against the Mountain, and he leaves the dwarf to fend for himself.',
+      },
+    ),
   ],
   'shae': [
     onScreen(
@@ -6900,6 +7335,55 @@ export const season1Chronicles = {
       {
         it: 'Al sorgere della luna [[varys|Varys]] porta Shae nelle sue stanze, dove la aspetta [[tyrion-lannister|Tyrion]], e li lascia soli. Tyrion vuole mandarla via per proteggerla da lord Tywin, ma Shae vuole restare. Dopo che sono stati insieme una seconda volta, gli mostra una scala segreta sotto il letto di Varys, e ancora una volta Tyrion non riesce a separarsi da lei. Per tenerla in città, decide di occuparsi del confidente di Shae, Symon Lingua d’Argento.',
         en: '[[varys|Varys]] brings Shae to his chambers at moonrise to meet [[tyrion-lannister|Tyrion]], and leaves them alone. Tyrion means to send her away to protect her from his father, but Shae wants to stay. After they have lain together a second time, she shows him secret steps beneath Varys’s bed, and Tyrion again cannot bear to part with her. To keep her in the city, he sets out to deal with her confidant, Symon Silver Tongue.',
+      },
+    ),
+    // King’s Landing, the fourth stage (#1771).
+    onScreen(
+      [31, 202],
+      { it: 'Diamanti e una nave', en: 'Diamonds and a ship' },
+      {
+        it: 'Shae aspetta [[tyrion-lannister|Tyrion]] nel letto di lui. Tyrion la rimprovera: nessuno deve scoprire la loro relazione. Shae cerca di sedurlo, ma Tyrion resiste. Shae lo accusa di volerla comprare con dei diamanti e mandarla via nelle Città Libere, e Tyrion non capisce di cosa parli. Shae se ne va arrabbiata, e un’ancella nascosta dietro una colonna, che ha sentito tutto, la vede uscire. Quell’ancella porta poi a [[cersei-lannister|Cersei]] una notizia importante.',
+        en: 'Shae waits in [[tyrion-lannister|Tyrion]]’s bed. Tyrion scolds her: no one must find out about them. Shae tries to seduce him, but Tyrion resists. She accuses him of trying to buy her off with diamonds and send her away to the Free Cities, and Tyrion does not know what she means. Shae leaves angry, and a handmaiden hidden behind a pillar, who has overheard them, sees her go. That handmaiden then brings [[cersei-lannister|Cersei]] important news.',
+      },
+    ),
+    onScreen(
+      [32, 202],
+      { it: 'Una nave per Pentos', en: 'A ship for Pentos' },
+      {
+        it: 'Il giorno delle nozze del re, Shae va nelle stanze di [[tyrion-lannister|Tyrion]]. Tyrion le dice che una nave diretta a Pentos la aspetta e che la loro amicizia è finita. Quando Shae non vuole partire, Tyrion le dice che è solo una puttana e che non può amarla. Entra [[bronn|Bronn]] per portarla via: Shae gli dà uno schiaffo e corre fuori, furiosa e con il cuore spezzato. Più tardi Bronn dice a Tyrion che Shae è salita sulla nave, e che lo sanno solo loro due e [[varys|Varys]].',
+        en: 'On the day of the royal wedding, Shae comes to [[tyrion-lannister|Tyrion]]’s chambers. He tells her that a ship bound for Pentos is waiting and that their friendship is over. When Shae will not go, Tyrion tells her that she is only a whore and that he cannot love her. [[bronn|Bronn]] comes in to take her away; Shae slaps him and runs out, furious and heartbroken. Later Bronn tells Tyrion that Shae has boarded the ship, and that no one but the two of them and [[varys|Varys]] knows.',
+      },
+    ),
+    onScreen(
+      [36, 214],
+      { it: 'La testimonianza', en: 'The testimony' },
+      {
+        it: 'Shae viene chiamata a testimoniare al processo a [[tyrion-lannister|Tyrion]], con grande stupore di Tyrion e di [[jaime-lannister|Jaime]]. Shae dichiara che Tyrion e [[sansa-stark|Sansa]] hanno organizzato insieme l’omicidio di [[joffrey-baratheon|Joffrey]], perché Sansa voleva vendicare il padre, la madre e il fratello. Poi racconta ai giudici i desideri di Tyrion a letto, umiliandolo davanti alla corte. Prima che possa continuare, Tyrion, furioso, chiede di confessare, poi nega l’omicidio e chiede un processo per combattimento.',
+        en: 'Shae is called as a witness at [[tyrion-lannister|Tyrion]]’s trial, to the astonishment of Tyrion and [[jaime-lannister|Jaime]]. She testifies that Tyrion and [[sansa-stark|Sansa]] planned [[joffrey-baratheon|Joffrey]]’s murder together, because Sansa wanted revenge for her father, mother and brother. Then she tells the judges of Tyrion’s desires in bed, shaming him before the court. Before she can go on, Tyrion, enraged, demands to confess, then denies the murder and demands a trial by combat.',
+      },
+    ),
+    onScreen(
+      [40, 221],
+      { it: 'Nel letto del Primo Cavaliere', en: 'In the Hand’s bed' },
+      {
+        it: 'Shae è distesa nel letto di [[tywin-lannister|Tywin]], nella Torre del Primo Cavaliere, con i vestiti di Tywin piegati su una sedia, quando [[tyrion-lannister|Tyrion]] entra dai passaggi segreti. Credendo che sia Tywin, Shae lo chiama con il nome che usava un tempo per Tyrion. Quando vede chi è, afferra un coltello. Tyrion glielo fa cadere di mano, e lottano finché Tyrion non la strangola con la collana che le aveva regalato. Poi piange accanto al corpo di Shae e le chiede perdono.',
+        en: 'Shae is lying in [[tywin-lannister|Tywin]]’s bed in the Tower of the Hand, Tywin’s clothes folded on a chair, when [[tyrion-lannister|Tyrion]] comes in through the secret passages. Thinking he is Tywin, she calls him by the name she once used for Tyrion. When she sees who it is, she grabs a knife. Tyrion knocks it from her hands, and they struggle until he strangles her with the necklace he once gave her. Then Tyrion weeps beside her body and tells her he is sorry.',
+      },
+    ),
+    inBooks(
+      [36, 214],
+      { it: 'L’ultima testimone', en: 'The last witness' },
+      {
+        it: 'Shae è l’ultima testimone di [[cersei-lannister|Cersei]] al processo a [[tyrion-lannister|Tyrion]]. Accusa dell’omicidio del re Tyrion e [[sansa-stark|Sansa]]. Racconta alla corte che era una ragazza innocente prima che Tyrion abusasse di lei e ne facesse la sua puttana. Quando mente sul nome con cui Tyrion la costringeva a chiamarlo a letto, la corte ride. Tyrion, furioso, dice di portarla via e che confesserà, poi chiede invece un processo per combattimento.',
+        en: 'Shae is [[cersei-lannister|Cersei]]’s last witness at [[tyrion-lannister|Tyrion]]’s trial. She accuses Tyrion and [[sansa-stark|Sansa]] of the king’s murder. She tells the court that she was an innocent girl before Tyrion abused her and made her his whore. When she lies about the name he made her call him in bed, the court laughs. Tyrion, furious, tells them to take her away and says he will confess, then demands a trial by battle instead.',
+      },
+    ),
+    inBooks(
+      [40, 221],
+      { it: 'La catena del Primo Cavaliere', en: 'The chain of office' },
+      {
+        it: '[[tyrion-lannister|Tyrion]], fuggito dalle celle nere, sale per una scala segreta fino alla Torre del Primo Cavaliere e apre la porta della sua vecchia stanza. Shae è nel letto di [[tywin-lannister|Tywin]], nuda, con al collo soltanto la catena del Primo Cavaliere. Supplica Tyrion: è stata la regina a farle dire quelle cose contro di lui al processo. Tyrion la strangola con la catena che un tempo portava lui come Primo Cavaliere, poi prende una balestra dalla parete e va a cercare il padre.',
+        en: '[[tyrion-lannister|Tyrion]], out of the black cells, climbs a secret ladder into the Tower of the Hand and opens the door to his old chamber. Shae is in [[tywin-lannister|Tywin]]’s bed, naked but for the Hand’s chain of office around her neck. She pleads that the queen made her say those things against him at the trial. Tyrion strangles her with the chain he once wore as Hand, then takes a crossbow from the wall and goes to find his father.',
       },
     ),
   ],
