@@ -6223,6 +6223,135 @@ const arya4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Dreadfort (#1769): stage 4's cards for Ramsay, Yara (Asha) and Balon.
+ * The show: "The Lion and the Rose" (32), "The Laws of Gods and Men" (36),
+ * the raid the books do not have, and "The Mountain and the Viper" (38),
+ * where Moat Cailin yields and Roose legitimises Ramsay. The books tell the
+ * Dreadfort in A Dance with Dragons, past the stage (#852); inside it only
+ * Jaime IX (216) reaches Ramsay, when the crown legitimises him. The girl
+ * Ramsay hunts and Roose's new wife are pending (#1788), so no card names
+ * them.
+ */
+const dreadfort4 = {
+  // Ramsay, the show
+  raTheon32: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Theon Greyjoy, now his servant Reek. To show Roose that Theon will never betray them, Ramsay makes Theon shave him with a razor. Reek admits that Bran and Rickon Stark are alive.',
+      it: 'Theon Greyjoy, ora il suo servo Reek. Per dimostrare a Roose che Theon non li tradirà mai, Ramsay si fa radere da Theon con un rasoio. Reek ammette che Bran e Rickon Stark sono vivi.',
+    },
+  },
+  raRoose32: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, home at the Dreadfort with a new wife. Roose is angry that Ramsay flayed a hostage worth trading, and sends Ramsay with Theon to take the ironborn’s stronghold that bars the road north. If Ramsay succeeds, Roose will consider making him a Bolton.',
+      it: 'Suo padre, tornato a Forte Terrore con una nuova moglie. Roose è furioso perché Ramsay ha scuoiato un ostaggio che valeva uno scambio, e manda Ramsay con Theon a prendere la roccaforte degli uomini di ferro che sbarra la strada verso il Nord. Se Ramsay ci riesce, Roose valuterà di farne un Bolton.',
+    },
+  },
+  raMyranda32: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The young woman who shares his bed. Jealous of another girl, Myranda hunts her through the woods with Ramsay; Myranda’s arrow brings the girl down, and Ramsay sets the dogs on the girl.',
+      it: 'La ragazza che divide il suo letto. Gelosa di un’altra ragazza, Myranda le dà la caccia nei boschi con Ramsay; la freccia di Myranda la abbatte, e Ramsay aizza i cani contro la fuggitiva.',
+    },
+  },
+  raTheon36: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who will not go when the ironborn break into the kennels to free him: Theon says his name is Reek and bites his sister’s hand. Ramsay rewards Theon with a bath, and tells Theon to pose as Theon Greyjoy to win back a castle.',
+      it: 'Reek, che non se ne va quando gli uomini di ferro entrano nei canili per liberarlo: Theon dice di chiamarsi Reek e morde la mano alla sorella. Ramsay ricompensa Theon con un bagno, e gli ordina di fingersi Theon Greyjoy per riconquistare un castello.',
+    },
+  },
+  raAsha36: {
+    character: 'asha-greyjoy',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'Theon’s sister, who raids the Dreadfort with her ironborn to free Theon. Ramsay’s men and hounds drive the raiders back to their boats without Theon.',
+      it: 'La sorella di Theon, che assalta Forte Terrore con i suoi uomini di ferro per liberare Theon. Gli uomini e i cani di Ramsay ricacciano gli assalitori alle barche senza Theon.',
+    },
+  },
+  raMyranda36: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The young woman in Ramsay’s bed when the ironborn climb the Dreadfort’s walls.',
+      it: 'La ragazza nel letto di Ramsay quando gli uomini di ferro scalano le mura di Forte Terrore.',
+    },
+  },
+  raTheon38: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, whom Ramsay sends into Moat Cailin as Theon Greyjoy with an offer of safe passage home. The ironborn yield, and Ramsay has them all flayed.',
+      it: 'Reek, che Ramsay manda a Moat Cailin come Theon Greyjoy con l’offerta di tornare a casa sani e salvi. Gli uomini di ferro si arrendono, e Ramsay li fa scuoiare tutti.',
+    },
+  },
+  raRoose38: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, to whom Ramsay brings the Greyjoy banner from Moat Cailin. Roose hands Ramsay a decree that makes him Ramsay Bolton, and they ride for Winterfell.',
+      it: 'Suo padre, a cui Ramsay porta lo stendardo dei Greyjoy preso a Moat Cailin. Roose consegna a Ramsay un decreto che fa di lui Ramsay Bolton, e partono per Grande Inverno.',
+    },
+  },
+  // Ramsay, the books: Jaime IX (216).
+  raRoose216: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, named Warden of the North. In King’s Landing the crown legitimises Ramsay, and a girl the court presents as Arya Stark is sent to the Dreadfort for Ramsay.',
+      it: 'Suo padre, nominato Protettore del Nord. Ad Approdo del Re la corona legittima Ramsay, e una ragazza che la corte presenta come Arya Stark viene mandata a Forte Terrore per Ramsay.',
+    },
+  },
+  raTommen216: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The boy king, who signs the papers that legitimise Ramsay.',
+      it: 'Il re bambino, che firma i documenti con cui Ramsay viene legittimato.',
+    },
+  },
+  // Yara (Asha), the show
+  asTheon36: {
+    character: 'theon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, whom she finds caged in Ramsay’s kennels. Theon will not come: he says his name is Reek and bites her hand. She leaves without Theon, and tells her men her brother is dead.',
+      it: 'Suo fratello, che lei trova in gabbia nei canili di Ramsay. Theon non vuole venire: dice di chiamarsi Reek e le morde la mano. Lei se ne va senza Theon, e ai suoi uomini dice che Theon è morto.',
+    },
+  },
+  asRamsay36: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Roose Bolton’s son, whose men and hounds drive her ironborn out of the Dreadfort.',
+      it: 'Il figlio di Roose Bolton, i cui uomini e cani cacciano da Forte Terrore lei e gli uomini di ferro venuti con lei.',
+    },
+  },
+  // Balon, the show
+  baAsha36: {
+    character: 'asha-greyjoy',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who went against him to free her brother. Her raid on the Dreadfort fails: Theon will not leave with her, and she tells her men that Theon is dead.',
+      it: 'Sua figlia, che è andata contro di lui per liberare il fratello. L’assalto della figlia a Forte Terrore fallisce: Theon non vuole andarsene con lei, e lei dice ai suoi uomini che Theon è morto.',
+    },
+  },
+  baRamsay36: {
+    character: 'ramsay-snow',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Roose Bolton’s son, whose letter ordered the ironborn out of the North. Ramsay’s men and hounds drive Balon’s daughter out of the Dreadfort.',
+      it: 'Il figlio di Roose Bolton, la cui lettera ha intimato agli uomini di ferro di lasciare il Nord. Gli uomini e i cani di Ramsay cacciano la figlia di Balon da Forte Terrore.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -7234,6 +7363,14 @@ export const season2Relationships = {
       source: 'episode',
       value: [bran3.baTheon30, bran3.baAsha30, bran3.baRamsay30],
     },
+    // Stage 4 (#1769), the show alone: the raid on the Dreadfort, "The
+    // Laws of Gods and Men" (36). The Wayward Bride (298) only orders it.
+    {
+      episode: 36,
+      chapter: 298,
+      source: 'episode',
+      value: [bran3.baTheon30, dreadfort4.baAsha36, dreadfort4.baRamsay36],
+    },
     {
       episode: 52,
       chapter: 189,
@@ -7285,6 +7422,15 @@ export const season2Relationships = {
       chapter: 298,
       source: 'episode',
       value: [bran3.asTheon30, bran3.asBalon30, bran3.asRamsay30],
+    },
+    // Stage 4 (#1769), the show alone: the raid, "The Laws of Gods and
+    // Men" (36). The episode's notes say the books have no equivalent; The
+    // Wayward Bride (298) only orders it.
+    {
+      episode: 36,
+      chapter: 298,
+      source: 'episode',
+      value: [dreadfort4.asTheon36, dreadfort4.asRamsay36, bran3.asBalon30],
     },
   ],
   'aeron-greyjoy': [
@@ -7621,6 +7767,57 @@ export const season2Relationships = {
       chapter: 284,
       source: 'episode',
       value: [bran3.raTheon30, bran3.raRoose30, bran3.raBalon30],
+    },
+    // Stage 4 (#1769). The show: "The Lion and the Rose" (32), "The Laws of
+    // Gods and Men" (36) and "The Mountain and the Viper" (38); Reek I and
+    // II of A Dance with Dragons (284 and 292), past the stage, only order
+    // them. The books: Jaime IX (216), the legitimisation; episode 38 only
+    // orders it.
+    {
+      episode: 32,
+      chapter: 284,
+      source: 'episode',
+      value: [
+        dreadfort4.raTheon32,
+        dreadfort4.raRoose32,
+        dreadfort4.raMyranda32,
+        bran3.raBalon30,
+      ],
+    },
+    {
+      episode: 36,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        dreadfort4.raTheon36,
+        dreadfort4.raAsha36,
+        dreadfort4.raMyranda36,
+        dreadfort4.raRoose32,
+        bran3.raBalon30,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        dreadfort4.raTheon38,
+        dreadfort4.raRoose38,
+        dreadfort4.raAsha36,
+        dreadfort4.raMyranda36,
+        bran3.raBalon30,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        dreadfort4.raRoose216,
+        dreadfort4.raTommen216,
+        winterfell.ramTheon,
+        winterfell.ramRodrik,
+      ],
     },
   ],
   'big-walder-frey': [
