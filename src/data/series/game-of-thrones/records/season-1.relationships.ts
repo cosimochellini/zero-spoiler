@@ -22747,6 +22747,525 @@ const dorne4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Brienne, Pod and Jaime's road (#1767): stage 4's cards for Jaime,
+ * Podrick and Hot Pie. The show: "Two Swords" (episode 31) to "The
+ * Children" (40). The books: Jaime VII (chapter 206), VIII (211) and IX
+ * (216), Tyrion X (214) and XI (221). Joffrey dies at 32 / 204, Oberyn at
+ * 38 / 214 and Tywin at 40 / 221: from there each card that names them
+ * tells it. Jaime frees Tyrion at 40 / 221, the one pair both media share;
+ * the two cards marked "both" read the same in each. A card without a
+ * medium in its comment belongs to the medium of the entry that uses it.
+ */
+const road4 = {
+  // Jaime, the show: "Two Swords" (31).
+  jaiCersei31: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin, who has a golden hand made for him. When he tries to kiss her she turns away: he was gone too long.',
+      it: 'La sua gemella, che gli fa fare una mano d’oro. Quando Jaime prova a baciarla, Cersei si volta dall’altra parte: lui è rimasto lontano troppo a lungo.',
+    },
+  },
+  jaiTywin31: {
+    character: 'tywin-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who gives him a Valyrian steel sword and wants him to leave the Kingsguard and rule Casterly Rock. Jaime refuses, and Tywin tells him he no longer counts him as family.',
+      it: 'Suo padre, che gli regala una spada d’acciaio di Valyria e vorrebbe che lasciasse la Guardia reale per governare Castel Granito. Jaime rifiuta, e Tywin gli dice che non lo considera più parte della famiglia.',
+    },
+  },
+  jaiBrienne31: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he saved', it: 'Donna che ha salvato' },
+    summary: {
+      en: 'Back in King’s Landing, she presses him in the godswood to keep his oath to Catelyn and get Sansa out of the city. He says nowhere is safer, but cannot look Brienne in the eye and say that Sansa is safe there.',
+      it: 'Tornata con lui ad Approdo del Re, nel parco degli dei gli chiede di mantenere il giuramento fatto a Catelyn e di portare Sansa fuori dalla città. Jaime risponde che non c’è posto più sicuro, ma non riesce a guardare Brienne negli occhi e dirle che lì Sansa è al sicuro.',
+    },
+  },
+  jaiQyburn31: {
+    character: 'qyburn',
+    type: { en: 'Healer', it: 'Guaritore' },
+    summary: {
+      en: 'The healer who came with him from Harrenhal. He fits the golden hand Cersei had made.',
+      it: 'Il guaritore arrivato con lui da Harrenhal. Gli applica la mano d’oro fatta fare da Cersei.',
+    },
+  },
+  jaiJoffrey31: {
+    character: 'joffrey-baratheon',
+    type: { en: 'King and son', it: 'Re e figlio' },
+    summary: {
+      en: 'The king he guards, his son by Cersei. Joffrey pays no heed when Jaime warns him that the war is not over while Stannis lives.',
+      it: 'Il re che protegge, suo figlio avuto da Cersei. Joffrey non dà retta a Jaime quando lo avverte che la guerra non è finita finché Stannis è vivo.',
+    },
+  },
+  // Jaime, the show: "The Lion and the Rose" (32).
+  jaiJoffrey32: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Late king and son', it: 'Defunto re e figlio' },
+    summary: {
+      en: 'His son by Cersei, the late king. Poisoned at his own wedding feast, Joffrey dies with Jaime beside him, and Cersei has Tyrion seized.',
+      it: 'Suo figlio avuto da Cersei, il re defunto. Avvelenato al proprio banchetto di nozze, Joffrey muore con Jaime accanto, e Cersei fa arrestare Tyrion.',
+    },
+  },
+  jaiTyrion32: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who finds him a teacher in Bronn to learn to fight with his left hand. At the wedding feast Cersei has Tyrion seized for the king’s death.',
+      it: 'Suo fratello, che gli trova in Bronn un maestro per imparare a combattere con la sinistra. Al banchetto di nozze Cersei fa arrestare Tyrion per la morte del re.',
+    },
+  },
+  jaiBronn32: {
+    character: 'bronn',
+    type: { en: 'Sparring partner', it: 'Compagno di allenamento' },
+    summary: {
+      en: 'Tyrion’s sellsword, who trains him in secret to fight with his left hand.',
+      it: 'Il mercenario di Tyrion, che lo allena in segreto a combattere con la sinistra.',
+    },
+  },
+  // Jaime, the show: "Breaker of Chains" (33).
+  jaiCersei33: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. In the sept, beside their dead son, she asks him to kill Tyrion. He refuses, and takes her there despite her protests.',
+      it: 'La sua gemella. Nel tempio, accanto al figlio morto, gli chiede di uccidere Tyrion. Lui rifiuta, e la prende lì nonostante le proteste di lei.',
+    },
+  },
+  // Jaime, the show: "Oathkeeper" (34) and "First of His Name" (35).
+  jaiBrienne34: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he sends out', it: 'Donna che manda in missione' },
+    summary: {
+      en: 'He gives her his Valyrian steel sword, new armour and Podrick, and sends her to find Sansa and keep her far from Cersei. She names the sword Oathkeeper.',
+      it: 'Le dà la spada d’acciaio di Valyria che il padre gli ha regalato, un’armatura nuova e Podrick, e la manda a trovare Sansa e a tenerla lontana da Cersei. Brienne chiama la spada Giuramento.',
+    },
+  },
+  jaiPodrick34: {
+    character: 'podrick-payne',
+    type: { en: 'Squire he sends away', it: 'Scudiero che manda via' },
+    summary: {
+      en: 'Tyrion’s squire, whom he sends with Brienne to serve her: the city is not safe for him, and it is a favour to Tyrion.',
+      it: 'Lo scudiero di Tyrion, che manda con Brienne perché la serva: in città non è al sicuro, ed è un favore a Tyrion.',
+    },
+  },
+  jaiBronn34: {
+    character: 'bronn',
+    type: { en: 'Sparring partner', it: 'Compagno di allenamento' },
+    summary: {
+      en: 'Tyrion’s sellsword, who trains him to fight with his left hand, and to fight dirty. Bronn tells him that Tyrion is innocent and shames him into visiting his brother.',
+      it: 'Il mercenario di Tyrion, che lo allena a combattere con la sinistra, e a combattere sporco. Bronn gli dice che Tyrion è innocente e gli rinfaccia di non essere ancora andato a trovare il fratello.',
+    },
+  },
+  jaiTyrion34: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, in a cell for the king’s murder. Tyrion convinces him he did not kill Joffrey, and Jaime tells him that Cersei offers a knighthood to whoever catches Sansa.',
+      it: 'Suo fratello, in cella per l’omicidio del re. Tyrion lo convince di non aver ucciso Joffrey, e Jaime gli racconta che Cersei promette il titolo di cavaliere a chi catturerà Sansa.',
+    },
+  },
+  jaiCersei34: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. She wants more guards around Tommen and asks whether he would hunt Sansa down. When Jaime says that Tyrion is innocent, she sends him away.',
+      it: 'La sua gemella. Vuole più guardie intorno a Tommen e gli chiede se darebbe la caccia a Sansa. Quando Jaime dice che Tyrion è innocente, lo manda via.',
+    },
+  },
+  jaiTommen35: {
+    character: 'tommen-baratheon',
+    type: { en: 'King and son', it: 'Re e figlio' },
+    summary: {
+      en: 'His younger son by Cersei, crowned king after Joffrey. Jaime stands with the Kingsguard at the coronation.',
+      it: 'Il figlio minore avuto da Cersei, incoronato re dopo Joffrey. Jaime è con la Guardia reale all’incoronazione.',
+    },
+  },
+  // Jaime, the show: "The Laws of Gods and Men" (36) and "Mockingbird"
+  // (37).
+  jaiTywin36: {
+    character: 'tywin-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father. To spare Tyrion, Jaime offered to leave the Kingsguard and be his heir, and Tywin agreed at once to send Tyrion to the Night’s Watch, as if he had planned it. Tyrion’s demand for a trial by combat ends the deal.',
+      it: 'Suo padre. Per salvare Tyrion, Jaime si è offerto di lasciare la Guardia reale e diventare l’erede di Tywin, e Tywin ha accettato subito di mandare Tyrion nei Guardiani della notte, come se lo avesse previsto. La richiesta di Tyrion di un processo per combattimento manda all’aria l’accordo.',
+    },
+  },
+  jaiTyrion36: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, on trial for the king’s murder. Jaime tells him of the deal with their father, but after Shae’s testimony Tyrion demands a trial by combat.',
+      it: 'Suo fratello, processato per l’omicidio del re. Jaime gli parla dell’accordo con il padre, ma dopo la testimonianza di Shae Tyrion chiede un processo per combattimento.',
+    },
+  },
+  jaiTyrion37: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother. Jaime reproaches him for throwing away the deal, says that with his left hand he cannot fight for him, and tells him that Cersei’s champion is Gregor Clegane.',
+      it: 'Suo fratello. Jaime gli rimprovera di aver buttato via l’accordo, gli dice che con la sinistra non può combattere per lui e gli rivela che il campione di Cersei è Gregor Clegane.',
+    },
+  },
+  // Jaime, the show: "The Mountain and the Viper" (38).
+  jaiTyrion38: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother. They talk one last time in the cell before the combat, and from the royal box Jaime watches Tyrion’s champion fall and Tyrion condemned to death.',
+      it: 'Suo fratello. Parlano un’ultima volta in cella prima del duello, e dal palco reale Jaime vede cadere il campione di Tyrion e Tyrion condannato a morte.',
+    },
+  },
+  jaiOberyn38: {
+    character: 'oberyn-martell',
+    type: { en: 'Tyrion’s champion', it: 'Campione di Tyrion' },
+    summary: {
+      en: 'The Dornish prince who fights for Tyrion. He is killed by the Mountain, who crushes his skull.',
+      it: 'Il principe dorniano che combatte per Tyrion. Viene ucciso dalla Montagna, che gli schiaccia il cranio.',
+    },
+  },
+  jaiGregor38: {
+    character: 'gregor-clegane',
+    type: { en: 'Cersei’s champion', it: 'Campione di Cersei' },
+    summary: {
+      en: 'The Mountain, Cersei’s champion, who kills Oberyn and so condemns Tyrion.',
+      it: 'La Montagna, campione di Cersei, che uccide Oberyn e così condanna Tyrion.',
+    },
+  },
+  // Jaime, the show: "The Children" (40).
+  jaiCersei40: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. She tells him she chooses him over everyone, and that she has told their father the truth about them.',
+      it: 'La sua gemella. Gli dice che sceglie lui sopra chiunque altro, e che ha rivelato al padre la verità su di loro.',
+    },
+  },
+  jaiTyrion40: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, condemned to die. Jaime lets him out of his cell and sends him to Varys, who has a ship waiting, and they part with an embrace. That night Tyrion kills their father.',
+      it: 'Suo fratello, condannato a morte. Jaime lo fa uscire di cella e lo manda da Varys, che lo aspetta con una nave, e i due si separano con un abbraccio. Quella notte Tyrion uccide il loro padre.',
+    },
+  },
+  // Jaime, both: Tyrion's escape, at 40 / 221.
+  jaiTywinKilled: {
+    character: 'tywin-lannister',
+    type: { en: 'Late father', it: 'Defunto padre' },
+    summary: {
+      en: 'His father. The night Jaime frees Tyrion, Tyrion kills him with a crossbow.',
+      it: 'Suo padre. La notte in cui Jaime libera Tyrion, Tyrion uccide Tywin con una balestra.',
+    },
+  },
+  jaiVarysEscape: {
+    character: 'varys',
+    type: { en: 'Accomplice', it: 'Complice' },
+    summary: {
+      en: 'The master of whisperers, who helps him get Tyrion out of the city on a ship.',
+      it: 'Il maestro dei sussurri, che lo aiuta a far partire Tyrion su una nave.',
+    },
+  },
+  // Jaime, the books: Jaime VII (206).
+  jaiCersei206: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin, whom he finds by Joffrey’s bier in the sept and lies with there. He says they should stop hiding and marry, and she sends him away in anger.',
+      it: 'La sua gemella, che trova accanto al feretro di Joffrey nel tempio e con cui giace lì. Le dice che dovrebbero smettere di nascondersi e sposarsi, e lei lo manda via furiosa.',
+    },
+  },
+  jaiTywin206: {
+    character: 'tywin-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, furious that Vargo Hoat maimed him. Tywin would have him freed from his vows and perhaps wed to Margaery. Jaime refuses, and Tywin tells him he is not his son.',
+      it: 'Suo padre, furioso perché Vargo Hoat lo ha mutilato. Tywin vorrebbe farlo sciogliere dai voti e forse dargli in sposa Margaery. Jaime rifiuta, e Tywin gli dice che non è suo figlio.',
+    },
+  },
+  jaiTyrion206: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, accused of poisoning the king. Cersei asks Jaime to kill him, but Jaime wants to learn more first.',
+      it: 'Suo fratello, accusato di aver avvelenato il re. Cersei chiede a Jaime di ucciderlo, ma Jaime prima vuole saperne di più.',
+    },
+  },
+  jaiJoffrey206: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Late king and son', it: 'Defunto re e figlio' },
+    summary: {
+      en: 'His firstborn son by Cersei, the late king. On the road Jaime hears that he died at his wedding feast, and finds him lying in state in the sept.',
+      it: 'Il suo primogenito avuto da Cersei, il re defunto. Lungo la strada Jaime viene a sapere che è morto al banchetto di nozze, e lo trova esposto nel tempio.',
+    },
+  },
+  jaiBrienne206: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he saved', it: 'Donna che ha salvato' },
+    summary: {
+      en: 'The woman he rides back to King’s Landing with. When Loras accuses her of killing Renly, Jaime has her taken to a tower cell.',
+      it: 'La donna con cui torna ad Approdo del Re. Quando Loras la accusa di aver ucciso Renly, Jaime la fa rinchiudere in una cella della torre.',
+    },
+  },
+  // Jaime, the books: Jaime VIII (211).
+  jaiLoras211: {
+    character: 'loras-tyrell',
+    type: { en: 'Sworn brother', it: 'Confratello' },
+    summary: {
+      en: 'A knight of his Kingsguard. Questioned, Loras admits it was Garlan in Renly’s armour on the Blackwater. Jaime bids him judge Brienne fairly, and absolves him of the two guards of Renly he killed in his rage.',
+      it: 'Un cavaliere della sua Guardia reale. Interrogato, ammette che sulle Acque Nere nell’armatura di Renly c’era Garlan. Jaime gli chiede di giudicare Brienne con onestà, e lo assolve per le due guardie di Renly che ha ucciso nella sua furia.',
+    },
+  },
+  jaiBrienne211: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The woman held in a tower cell for Renly’s death. Jaime bids Loras judge her fairly, on Loras’s own honour as a knight.',
+      it: 'La donna rinchiusa in una cella della torre per la morte di Renly. Jaime chiede a Loras di giudicarla con onestà, sull’onore di cavaliere di Loras.',
+    },
+  },
+  jaiBoros211: {
+    character: 'boros-blount',
+    type: { en: 'Sworn brother', it: 'Confratello' },
+    summary: {
+      en: 'A knight of his Kingsguard, whom Jaime mocks for failing to protect Tommen and makes the king’s food taster.',
+      it: 'Un cavaliere della sua Guardia reale, che Jaime deride per non aver saputo proteggere Tommen e nomina assaggiatore del re.',
+    },
+  },
+  jaiMeryn211: {
+    character: 'meryn-trant',
+    type: { en: 'Sworn brother', it: 'Confratello' },
+    summary: {
+      en: 'A knight of his Kingsguard, who beat Sansa on Joffrey’s orders. While the king is a boy, Jaime tells him, he is to obey the queen regent, the Hand and the Lord Commander.',
+      it: 'Un cavaliere della sua Guardia reale, che ha picchiato Sansa per ordine di Joffrey. Finché il re è un bambino, gli dice Jaime, dovrà obbedire alla regina reggente, al Primo Cavaliere e al lord comandante.',
+    },
+  },
+  jaiOsmund211: {
+    character: 'osmund-kettleblack',
+    type: { en: 'Sworn brother', it: 'Confratello' },
+    summary: {
+      en: 'A sellsword with no name to speak of, made a knight of the Kingsguard, to Jaime’s disgust. Jaime grants that he can likely fight.',
+      it: 'Un mercenario senza alcuna fama, nominato cavaliere della Guardia reale, con disgusto di Jaime. Jaime ammette che probabilmente sa combattere.',
+    },
+  },
+  // Jaime, the books: Tyrion X (214), a chapter he is not in.
+  jaiTyrion214: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, condemned to death for the king’s murder when his champion, Oberyn Martell, falls to the Mountain.',
+      it: 'Suo fratello, condannato a morte per l’omicidio del re quando il suo campione, Oberyn Martell, cade per mano della Montagna.',
+    },
+  },
+  // Jaime, the books: Jaime IX (216).
+  jaiBrienne216: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he sends out', it: 'Donna che manda in missione' },
+    summary: {
+      en: 'He has her brought from her cell and sends her to find and protect Catelyn’s daughters, as they both swore. He gives her the Valyrian sword forged from Eddard Stark’s Ice, and asks her to call it Oathkeeper.',
+      it: 'La fa portare fuori dalla cella e la manda a trovare e proteggere le figlie di Catelyn, come avevano giurato entrambi. Le dà la spada di Valyria forgiata da Ghiaccio, lo spadone di Eddard Stark, e le chiede di chiamarla Giuramento.',
+    },
+  },
+  jaiCersei216: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. Their father means to send her back to Casterly Rock, and Jaime will not plead for her. When she tries to seduce him, he sends her away.',
+      it: 'La sua gemella. Il padre vuole rimandarla a Castel Granito, e Jaime non intercederà per lei. Quando lei cerca di sedurlo, lui la manda via.',
+    },
+  },
+  jaiTywin216: {
+    character: 'tywin-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who gave him a new Valyrian steel sword. Jaime is sure that the girl Tywin is sending north as Arya Stark is not her.',
+      it: 'Suo padre, che gli ha regalato una nuova spada d’acciaio di Valyria. Jaime è certo che la ragazza che Tywin manda al Nord come Arya Stark non sia la vera Arya.',
+    },
+  },
+  jaiTyrion216: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, condemned to death for the king’s murder. Jaime believes him innocent.',
+      it: 'Suo fratello, condannato a morte per l’omicidio del re. Jaime lo crede innocente.',
+    },
+  },
+  jaiJoffrey216: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Late king and son', it: 'Defunto re e figlio' },
+    summary: {
+      en: 'His firstborn son by Cersei, who died at his wedding feast. Jaime works out that it was Joffrey who sent the assassin after Bran Stark.',
+      it: 'Il suo primogenito avuto da Cersei, morto al banchetto di nozze. Jaime capisce che è stato Joffrey a mandare il sicario contro Bran Stark.',
+    },
+  },
+  // Jaime, the books: Tyrion XI (221).
+  jaiCersei221: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. He would not plead for her when their father meant to send her back to Casterly Rock. Freeing Tyrion, he hears from him that Cersei has taken other lovers.',
+      it: 'La sua gemella. Jaime non ha voluto intercedere per lei quando il padre voleva rimandarla a Castel Granito. Mentre libera Tyrion, sente da lui che Cersei ha avuto altri amanti.',
+    },
+  },
+  jaiTyrion221: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, condemned to die. Jaime frees him from the black cells, makes Varys find him a ship and tells him the truth about Tyrion’s first wife. Tyrion strikes him, claims in his anger that he did poison Joffrey, and that night kills their father.',
+      it: 'Suo fratello, condannato a morte. Jaime lo libera dalle celle nere, costringe Varys a trovargli una nave e gli racconta la verità sulla prima moglie di Tyrion. Tyrion lo colpisce, per rabbia sostiene di aver davvero avvelenato Joffrey, e quella notte uccide il loro padre.',
+    },
+  },
+  // Podrick, the show: "Two Swords" (31) and "Breaker of Chains" (33).
+  podTyrion31: {
+    character: 'tyrion-lannister',
+    type: { en: 'Lord he squires for', it: 'Signore di cui è scudiero' },
+    summary: {
+      en: 'The lord he serves as squire. While they wait for the Dornish, Pod names every house by its sigil.',
+      it: 'Il signore di cui è scudiero. Mentre aspettano i dorniani, Pod riconosce ogni casata dal suo stemma.',
+    },
+  },
+  podBronn31: {
+    character: 'bronn',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Tyrion’s sellsword, who knows none of the Dornish sigils that Pod names.',
+      it: 'Il mercenario di Tyrion, che non conosce nessuno degli stemmi dorniani che Pod sa riconoscere.',
+    },
+  },
+  podTyrion33: {
+    character: 'tyrion-lannister',
+    type: { en: 'Lord he squires for', it: 'Signore di cui è scudiero' },
+    summary: {
+      en: 'The lord he serves, held for the king’s murder. Pod brings food to his cell and has turned down a knighthood for testifying against him. Tyrion orders him to leave the city, and calls him the most loyal of squires.',
+      it: 'Il signore di cui è scudiero, in cella per l’omicidio del re. Pod gli porta da mangiare e ha rifiutato il titolo di cavaliere in cambio di una testimonianza contro di lui. Tyrion gli ordina di lasciare la città, e lo chiama il più leale degli scudieri.',
+    },
+  },
+  // Podrick, the show: "Oathkeeper" (34) to "The Children" (40).
+  podTyrion34: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former lord', it: 'Ex signore' },
+    summary: {
+      en: 'The lord he served as squire. Accused of the king’s murder, Tyrion sent Pod away from the city.',
+      it: 'Il signore di cui era scudiero. Accusato dell’omicidio del re, Tyrion ha mandato Pod via dalla città.',
+    },
+  },
+  podBrienne34: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    summary: {
+      en: 'The woman Jaime sends to find Sansa, with Pod as her squire. She thinks he will slow her down.',
+      it: 'La donna che Jaime manda a cercare Sansa, con Pod come scudiero. Lei pensa che lui la rallenterà.',
+    },
+  },
+  podJaime34: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord comandante' },
+    summary: {
+      en: 'Tyrion’s brother, who sends him away with Brienne: King’s Landing is not safe for him, and it is a favour to Tyrion.',
+      it: 'Il fratello di Tyrion, che lo manda via con Brienne: Approdo del Re non è sicura per lui, ed è un favore a Tyrion.',
+    },
+  },
+  podBronn34: {
+    character: 'bronn',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'Tyrion’s sellsword, who hands him Tyrion’s parting gift: the axe Tyrion fought with on the Blackwater.',
+      it: 'Il mercenario di Tyrion, che gli consegna il dono d’addio di Tyrion: l’ascia con cui Tyrion ha combattuto sulle Acque Nere.',
+    },
+  },
+  podBrienne35: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for. She tries to release him from his vow, but he stays; when he tells her he killed Ser Mandon Moore to save Tyrion, she lets him help with her armour.',
+      it: 'La donna di cui è scudiero. Lei cerca di scioglierlo dal giuramento, ma Pod resta; quando le racconta di aver ucciso ser Mandon Moore per salvare Tyrion, Brienne gli permette di aiutarla con l’armatura.',
+    },
+  },
+  podMandon35: {
+    character: 'mandon-moore',
+    type: { en: 'Knight he killed', it: 'Cavaliere che ha ucciso' },
+    summary: {
+      en: 'The knight of the Kingsguard who tried to kill Tyrion on the Blackwater. Pod killed him with a spear through the head.',
+      it: 'Il cavaliere della Guardia reale che ha cercato di uccidere Tyrion sulle Acque Nere. Pod lo ha ucciso trapassandogli la testa con una lancia.',
+    },
+  },
+  podHotPie37: {
+    character: 'hot-pie',
+    type: { en: 'Baker', it: 'Fornaio' },
+    summary: {
+      en: 'The baker at an inn, who serves them a kidney pie and says he has seen Arya alive, with the Hound.',
+      it: 'Il fornaio di una locanda, che serve loro un pasticcio di rognone e dice di aver visto Arya viva, insieme al Mastino.',
+    },
+  },
+  podArya37: {
+    character: 'arya-stark',
+    type: { en: 'Girl they seek', it: 'Ragazza che cercano' },
+    summary: {
+      en: 'Sansa’s sister, seen alive with the Hound. Pod knows the great houses’ family trees, and works out that the Hound will take her to the Eyrie for a ransom; they set out for it.',
+      it: 'La sorella di Sansa, vista viva con il Mastino. Pod conosce gli alberi genealogici delle grandi casate, e capisce che il Mastino la porterà al Nido dell’Aquila per un riscatto; i due partono per il Nido.',
+    },
+  },
+  podArya40: {
+    character: 'arya-stark',
+    type: { en: 'Girl they seek', it: 'Ragazza che cercano' },
+    summary: {
+      en: 'Sansa’s sister, met near the Bloody Gate. While Brienne fights the Hound, Pod watches the fight instead of Arya, and she slips away.',
+      it: 'La sorella di Sansa, incontrata vicino alla Porta Insanguinata. Mentre Brienne combatte con il Mastino, Pod guarda il duello invece di badare ad Arya, e la ragazza si dilegua.',
+    },
+  },
+  podSandor40: {
+    character: 'sandor-clegane',
+    type: { en: 'Man he recognises', it: 'Uomo che riconosce' },
+    summary: {
+      en: 'The Hound, whom Pod knows on sight. Brienne beats him in a fight and sends him over a ledge.',
+      it: 'Il Mastino, che Pod riconosce subito. Brienne lo sconfigge in duello e lo fa precipitare da una sporgenza.',
+    },
+  },
+  // Podrick, the books: Tyrion X (214) and XI (221).
+  podTyrion214: {
+    character: 'tyrion-lannister',
+    type: { en: 'Lord he squires for', it: 'Signore di cui è scudiero' },
+    summary: {
+      en: 'The lord he serves as squire, on trial for the king’s death. When Tyrion asks whether he thinks him guilty, Pod hesitates and stammers.',
+      it: 'Il signore di cui è scudiero, processato per la morte del re. Quando Tyrion gli chiede se lo crede colpevole, Pod esita e balbetta.',
+    },
+  },
+  podTyrion221: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former lord', it: 'Ex signore' },
+    summary: {
+      en: 'The lord he served as squire, condemned for the king’s death. Tyrion has fled the city, after killing Lord Tywin.',
+      it: 'Il signore di cui era scudiero, condannato per la morte del re. Tyrion è fuggito dalla città, dopo aver ucciso lord Tywin.',
+    },
+  },
+  // Hot Pie, the show: "Mockingbird" (37).
+  hotBrienne37: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Customer', it: 'Cliente' },
+    summary: {
+      en: 'A woman in armour he serves a kidney pie at the inn. When she says she seeks Sansa for Catelyn Stark, he calls the Starks traitors; then he gives her a wolf-shaped loaf and tells her he has seen Arya alive.',
+      it: 'Una donna in armatura a cui serve un pasticcio di rognone alla locanda. Quando lei dice di cercare Sansa per conto di Catelyn Stark, lui chiama traditori gli Stark; poi le regala una pagnotta a forma di lupo e le dice di aver visto Arya viva.',
+    },
+  },
+  hotPodrick37: {
+    character: 'podrick-payne',
+    type: { en: 'Customer', it: 'Cliente' },
+    summary: {
+      en: 'The squire travelling with Brienne.',
+      it: 'Lo scudiero che viaggia con Brienne.',
+    },
+  },
+  hotArya37: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he fled Harrenhal with. He tells Brienne he last saw her alive, with the Hound.',
+      it: 'La ragazza con cui è fuggito da Harrenhal. Dice a Brienne di averla vista viva l’ultima volta insieme al Mastino.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 4 (#1766), Arya and the Hound: their road from the Twins to the
  * Vale's edge in the show ("Two Swords" 31 to "The Children" 40) and to the
  * Saltpans in the books (Arya XII, chapter 209, and Arya XIII, 218). The two
@@ -31725,6 +32244,177 @@ export const season1Relationships = {
         harrenhal3.jaiCatelyn195,
       ],
     },
+    // Stage 4 (#1767). The show: "Two Swords" (31) to "The Children" (40).
+    // The books: Jaime VII to IX (206, 211, 216), Tyrion X (214), where
+    // Oberyn falls, and Tyrion XI (221), the escape.
+    {
+      episode: 31,
+      chapter: 206,
+      source: 'episode',
+      value: [
+        road4.jaiCersei31,
+        road4.jaiTywin31,
+        road4.jaiBrienne31,
+        road4.jaiJoffrey31,
+        road4.jaiQyburn31,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 206,
+      source: 'episode',
+      value: [
+        road4.jaiJoffrey32,
+        road4.jaiTyrion32,
+        road4.jaiCersei31,
+        road4.jaiTywin31,
+        road4.jaiBronn32,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 206,
+      source: 'episode',
+      value: [
+        road4.jaiCersei33,
+        road4.jaiJoffrey32,
+        road4.jaiTyrion32,
+        road4.jaiTywin31,
+        road4.jaiBronn32,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 211,
+      source: 'episode',
+      value: [
+        road4.jaiBrienne34,
+        road4.jaiPodrick34,
+        road4.jaiTyrion34,
+        road4.jaiCersei34,
+        road4.jaiBronn34,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 211,
+      source: 'episode',
+      value: [
+        road4.jaiTommen35,
+        road4.jaiBrienne34,
+        road4.jaiTyrion34,
+        road4.jaiCersei34,
+        road4.jaiBronn34,
+      ],
+    },
+    {
+      episode: 36,
+      chapter: 214,
+      source: 'episode',
+      value: [
+        road4.jaiTywin36,
+        road4.jaiTyrion36,
+        road4.jaiCersei34,
+        road4.jaiTommen35,
+        road4.jaiBrienne34,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 214,
+      source: 'episode',
+      value: [
+        road4.jaiTyrion37,
+        road4.jaiTywin36,
+        road4.jaiCersei34,
+        road4.jaiTommen35,
+        road4.jaiBrienne34,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 214,
+      source: 'episode',
+      value: [
+        road4.jaiTyrion38,
+        road4.jaiOberyn38,
+        road4.jaiGregor38,
+        road4.jaiTywin36,
+        road4.jaiCersei34,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'episode',
+      value: [
+        road4.jaiTyrion40,
+        road4.jaiTywinKilled,
+        road4.jaiVarysEscape,
+        road4.jaiCersei40,
+        road4.jaiBrienne34,
+      ],
+    },
+    {
+      episode: 33,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        road4.jaiCersei206,
+        road4.jaiTywin206,
+        road4.jaiTyrion206,
+        road4.jaiJoffrey206,
+        road4.jaiBrienne206,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 211,
+      source: 'chapter',
+      value: [
+        road4.jaiLoras211,
+        road4.jaiBrienne211,
+        road4.jaiBoros211,
+        road4.jaiMeryn211,
+        road4.jaiOsmund211,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 214,
+      source: 'chapter',
+      value: [
+        road4.jaiTyrion214,
+        road4.jaiLoras211,
+        road4.jaiBrienne211,
+        road4.jaiBoros211,
+        road4.jaiMeryn211,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        road4.jaiBrienne216,
+        road4.jaiCersei216,
+        road4.jaiTywin216,
+        road4.jaiTyrion216,
+        road4.jaiJoffrey216,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'chapter',
+      value: [
+        road4.jaiTyrion221,
+        road4.jaiTywinKilled,
+        road4.jaiVarysEscape,
+        road4.jaiCersei221,
+        road4.jaiBrienne216,
+      ],
+    },
   ],
   'tywin-lannister': [
     {
@@ -34931,6 +35621,81 @@ export const season1Relationships = {
       source: 'chapter',
       value: [crown.podTyrion, crown.podKevan],
     },
+    // Stage 4 (#1767): his first show cards, "Two Swords" (31) to "The
+    // Children" (40). The books keep him at Tyrion's side through Tyrion X
+    // (214); Tyrion flees at Tyrion XI (221). His road with Brienne begins
+    // in A Feast for Crows.
+    {
+      episode: 31,
+      chapter: 197,
+      source: 'episode',
+      value: [road4.podTyrion31, road4.podBronn31],
+    },
+    {
+      episode: 33,
+      chapter: 205,
+      source: 'episode',
+      value: [road4.podTyrion33, road4.podBronn31],
+    },
+    {
+      episode: 34,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.podBrienne34,
+        road4.podJaime34,
+        road4.podBronn34,
+        road4.podTyrion34,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.podBrienne35,
+        road4.podMandon35,
+        road4.podJaime34,
+        road4.podBronn34,
+        road4.podTyrion34,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.podArya37,
+        road4.podHotPie37,
+        road4.podBrienne35,
+        road4.podJaime34,
+        road4.podTyrion34,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.podArya40,
+        road4.podSandor40,
+        road4.podBrienne35,
+        road4.podJaime34,
+        road4.podTyrion34,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 214,
+      source: 'chapter',
+      value: [road4.podTyrion214, crown.podKevan],
+    },
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'chapter',
+      value: [road4.podTyrion221, crown.podKevan],
+    },
   ],
   'stevron-frey': [
     { episode: 9, chapter: 60, value: [crown.steWalder, crown.steCatelyn] },
@@ -35330,6 +36095,21 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         brotherhood3.hotArya23,
+        brotherhood3.hotGendry23,
+        brotherhood3.hotThoros23,
+      ],
+    },
+    // Stage 4 (#1767), the show alone: "Mockingbird" (37), where Brienne
+    // and Podrick stop at his inn. The books' Brienne does not reach him
+    // inside the stage.
+    {
+      episode: 37,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.hotBrienne37,
+        road4.hotPodrick37,
+        road4.hotArya37,
         brotherhood3.hotGendry23,
         brotherhood3.hotThoros23,
       ],

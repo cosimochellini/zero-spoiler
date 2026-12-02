@@ -3,14 +3,13 @@ import { type ReactElement, useId, useState } from 'react'
 
 import {
   type Box,
-  cropAround,
   placeOf,
   type Point,
   type Rect,
 } from '~/components/chartGeometry'
-import { spacedAlong } from '~/components/chartRoute'
 import { tintOf } from '~/components/drawing'
 import { drawnRegionsOf, type MapWorld } from '~/components/mapWorld'
+import { isIn, stretchOf } from '~/components/placeMapStretch'
 import { styles as chart } from '~/components/SeaChart.styles'
 import {
   type IsleMark,
@@ -20,20 +19,18 @@ import {
 } from '~/components/SeaChartDrawing'
 import { StopNames } from '~/components/SeaChartLabels'
 import {
-  isOnRoute,
   nameSideOf,
   sagaTintOf,
   type StopName,
 } from '~/components/seaChartNames'
-import { Spot } from '~/components/SeaChartPins'
+import { RegionNames, Spot } from '~/components/SeaChartPins'
 import { ASSUMED_PHONE, useFrameWidth } from '~/components/useFrameWidth'
 import { useMapWorld } from '~/components/useMapWorld'
+import type { MapRegionView } from '~/lib/view/map'
 import type { PlaceChartView } from '~/lib/view/places'
 import { color, radius, rule } from '~/styles/tokens.stylex'
 
 const PERCENT = 100
-/** Past the stop after this one, as a slice's end. */
-const NEXT_END = 2
 
 /** A share of a length, as a CSS percentage. */
 function percent(value: number, of: number): string {
@@ -52,6 +49,12 @@ export interface PlaceMapProps {
  * line of the ship that sailed to it, and the seas the reader has entered
  * are the only ones drawn.
  *
+ * A world with no route (Game of Thrones) frames the place and its
+ * region's name instead: the stops before and after it in the story can lie
+ * anywhere on the map. The regions in the stretch are named as on the places
+ * page, from the names the server sent with the page: those of the regions
+ * the reader has reached, and no other.
+ *
  * Every reached stop in the stretch is named as on the places page, this
  * one in gold. Past the reader's last stop the route goes on dashed into
  * fog, its dots spaced evenly as on the places page, so the stop after the
@@ -62,7 +65,12 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
   const id = useId()
   const world = useMapWorld()
   const { box } = world
-  const { crop, from, tail } = stretchOf(map, world)
+  const regions = drawnRegionsOf(
+    world,
+    map.route.flatMap(({ sea }) => sea ?? []),
+    { sent: map.regions },
+  )
+  const { crop, from, tail } = stretchOf(map, { regions, world })
 
   return (
     <div
@@ -84,6 +92,7 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
           from={from}
           id={id}
           map={map}
+          regions={regions}
           tail={tail}
           world={world}
         />
@@ -91,6 +100,7 @@ export function PlaceMap({ label, map }: PlaceMapProps): ReactElement {
           box={box}
           crop={crop}
           map={map}
+          regions={regions}
         />
         <Stops
           map={map}
@@ -108,12 +118,21 @@ interface DrawingProps {
   /** Unique to this drawing, so its patterns are its own. */
   id: string
   map: PlaceChartView
+  /** The regions the reader has reached, as `drawnRegionsOf` gives them. */
+  regions: MapRegionView[]
   tail: Point[]
   world: MapWorld
 }
 
 /** The world drawn whole: the regions reached, the route and the islands. */
-function Drawing({ from, id, map, tail, world }: DrawingProps): ReactElement {
+function Drawing({
+  from,
+  id,
+  map,
+  regions,
+  tail,
+  world,
+}: DrawingProps): ReactElement {
   const { box, route } = world
 
   return (
@@ -125,11 +144,7 @@ function Drawing({ from, id, map, tail, world }: DrawingProps): ReactElement {
       <SeaWorld
         id={id}
         orientation="across"
-        regions={drawnRegionsOf(
-          world,
-          map.route.flatMap(({ sea }) => sea ?? []),
-          { sent: map.regions },
-        )}
+        regions={regions}
         world={world}
       />
       {route === undefined ? null : (
@@ -173,13 +188,15 @@ interface NamesProps {
   box: Box
   crop: Rect
   map: PlaceChartView
+  regions: MapRegionView[]
 }
 
 /**
- * The names of the reached stops inside the stretch, kept inside it, this
- * one's in gold. For the eye only: the frame's label speaks for the map.
+ * The names of the regions and of the reached stops inside the stretch,
+ * kept inside it, this one's in gold. For the eye only: the frame's label
+ * speaks for the map.
  */
-function Names({ box, crop, map }: NamesProps): ReactElement {
+function Names({ box, crop, map, regions }: NamesProps): ReactElement {
   // The layer spans the whole chart, so its width over the chart's is the
   // scale; a phone's frame is assumed until the browser measures it.
   const [layer, setLayer] = useState<HTMLDivElement | null>(null)
@@ -191,6 +208,15 @@ function Names({ box, crop, map }: NamesProps): ReactElement {
       ref={setLayer}
       {...stylex.props(chart.layer)}
     >
+      <RegionNames
+        box={box}
+        orientation="across"
+        regions={regions.filter(
+          ({ label, name }) =>
+            name !== undefined && label !== undefined && isIn(label.at, crop),
+        )}
+        view={crop}
+      />
       <StopNames
         bounds={crop}
         box={box}
@@ -222,12 +248,7 @@ function namesIn(
   const own = route[here]
   const order = own === undefined ? route : [own, ...route.toSpliced(here, 1)]
   for (const { at, id, name } of order) {
-    if (
-      at.x >= crop.x
-      && at.x <= crop.x + crop.width
-      && at.y >= crop.y
-      && at.y <= crop.y + crop.height
-    ) {
+    if (isIn(at, crop)) {
       names.push({
         port: { chart: at, id, name },
         side: {
@@ -239,38 +260,6 @@ function namesIn(
   }
 
   return names
-}
-
-interface StretchOfResult {
-  crop: Rect
-  from: Point
-  tail: Point[]
-}
-
-/**
- * The stretch to frame, and the fog tail: from the reader's last stop, as on
- * the places page. The frame holds this stop and the ones either side; the
- * one before the first stop is the route's origin, and the one after the
- * reader's is the first dot of the tail. Without a route there is neither.
- */
-function stretchOf(
-  { fogged, here, route }: PlaceChartView,
-  world: MapWorld,
-): StretchOfResult {
-  const { route: way } = world
-  const origin = way === undefined ? [] : [way.origin]
-  // From the last stop the ship sails to, as on the places page: not
-  // Luffy's own way, not a place only shown.
-  const from =
-    route.findLast(({ at }) => isOnRoute(at))?.at ?? origin[0] ?? world.fogEnd
-  const tail = way === undefined ? [] : spacedAlong(way.tailLine(from), fogged)
-  const near = [
-    ...(here === 0 ? origin : []),
-    ...route.slice(Math.max(here - 1, 0), here + NEXT_END).map(({ at }) => at),
-    ...(here === route.length - 1 ? tail.slice(0, 1) : []),
-  ]
-
-  return { crop: cropAround(near, world.box), from, tail }
 }
 
 interface StopsProps {

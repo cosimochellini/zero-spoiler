@@ -23,6 +23,11 @@ export const gameOfThronesEn = {
   'places.saga': 'Season',
   // The map's zoom back to the reader's own season (#1736).
   'chart.seeSaga': 'Your season',
+  // A place's page: a world with no route has places, not stops, and its
+  // map frames the place with what lies around it (#1737).
+  'place.order': 'Place {index} of {total}',
+  'place.mapAround':
+    'Where this place lies, with the regions and places around it up to your bookmark.',
   'characters.count':
     '{count} characters, in the order they appear in the show. Characters under fog do not show up in search.',
   'characters.featuredLede': 'The key characters of the story.',

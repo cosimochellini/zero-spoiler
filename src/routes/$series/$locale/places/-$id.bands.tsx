@@ -53,13 +53,38 @@ function mapOf(detail: PlaceDetail): null | PlaceMap {
     : { chart: detail.chart, name: detail.slot.record.name }
 }
 
+/** What the map band says: the place's number, and the line on the map. */
+interface BandWords {
+  lede: string
+  stage: string
+}
+
+/**
+ * The band's words. Game of Thrones has no route: its places are numbered
+ * as places, not stops, and its map frames what lies around the place, so
+ * it says so in its own words (#1737).
+ */
+function useBandWords({ index, total }: PlaceDetail): BandWords {
+  const t = useT()
+  const thrones = useSeriesT('game-of-thrones')
+  const position = { index: index + 1, total }
+
+  return thrones === undefined ?
+      { lede: t('place.mapLede'), stage: t('places.stage', position) }
+    : {
+        lede: thrones('place.mapAround'),
+        stage: thrones('place.order', position),
+      }
+}
+
 /** A place's page. */
 export interface MapBandProps {
   detail: PlaceDetail
 }
 
 /**
- * Where the place is: its stop number and a line on what the map shows,
+ * Where the place is: its stop number (its place number on a world with no
+ * route) and a line on what the map shows,
  * beside the stretch of the sea chart around it, then the times the story
  * comes back to it. Under fog there is no map, nor the line about it: where
  * a place lies is what the fog is for, so only the number stays. A series
@@ -70,10 +95,7 @@ export function MapBand({ detail }: MapBandProps): ReactElement {
   const t = useT()
   const titleId = useId()
   const worldMap = useWorldMap()
-  const stage = t('places.stage', {
-    index: detail.index + 1,
-    total: detail.total,
-  })
+  const { lede, stage } = useBandWords(detail)
   const map = mapOf(detail)
 
   return (
@@ -91,9 +113,7 @@ export function MapBand({ detail }: MapBandProps): ReactElement {
         {worldMap ?
           <p {...stylex.props(styles.position)}>{stage}</p>
         : null}
-        {map === null ? null : (
-          <p {...stylex.props(page.lede)}>{t('place.mapLede')}</p>
-        )}
+        {map === null ? null : <p {...stylex.props(page.lede)}>{lede}</p>}
         <Visits visits={detail.visits} />
       </div>
       {map === null ? null : (

@@ -2,7 +2,12 @@ import { screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 
-import { HUNTER_X_HUNTER_SERIES, ONE_PIECE_SERIES } from '~/lib/progress/series'
+import {
+  GAME_OF_THRONES_SERIES,
+  HUNTER_X_HUNTER_SERIES,
+  ONE_PIECE_SERIES,
+} from '~/lib/progress/series'
+import type { MapRegionView } from '~/lib/view/map'
 import type { PlaceChartView, PlaceDetail } from '~/lib/view/places'
 import type { PortView, RecordView, ShipView } from '~/lib/view/records'
 import {
@@ -350,6 +355,141 @@ describe('a place on the map', () => {
     expect(
       screen.queryByText(/stops just before and after/u),
     ).not.toBeInTheDocument()
+  })
+})
+
+/** Two Game of Thrones regions as the server sends them, less their names. */
+const NORTH: MapRegionView = {
+  id: 'the-north',
+  kind: 'land',
+  shapes: [
+    {
+      points: [
+        { x: 100, y: 150 },
+        { x: 330, y: 150 },
+        { x: 300, y: 330 },
+      ],
+    },
+  ],
+  label: { at: { x: 204, y: 238 } },
+}
+const ESSOS: MapRegionView = {
+  id: 'essos',
+  kind: 'land',
+  shapes: [
+    {
+      points: [
+        { x: 800, y: 300 },
+        { x: 1500, y: 300 },
+        { x: 1200, y: 700 },
+      ],
+    },
+  ],
+  label: { at: { x: 1100, y: 450 } },
+}
+
+/**
+ * A Game of Thrones place's map: no route, the regions the server sent with
+ * their names, and a region far off. Winterfell lies in the North, whose
+ * name stands near it; Pentos and Essos lie across the sea.
+ */
+const thronesMap: PlaceChartView = {
+  fogged: 3,
+  here: 0,
+  regions: [
+    { ...NORTH, name: 'The North' },
+    { ...ESSOS, name: 'Essos' },
+  ],
+  route: [
+    {
+      at: { x: 220, y: 260 },
+      id: 'winterfell',
+      name: 'Winterfell',
+      sea: 'the-north',
+      saga: 1,
+      ship: null,
+    },
+    {
+      at: { x: 900, y: 420 },
+      id: 'pentos',
+      name: 'Pentos',
+      sea: 'essos',
+      saga: 1,
+      ship: null,
+    },
+  ],
+}
+
+const winterfellPort = port({ id: 'winterfell', name: 'Winterfell', ...at(1) })
+const winterfell = detailOf({
+  chart: thronesMap,
+  slot: openSlot(winterfellPort),
+})
+
+describe('a Game of Thrones place on the map', () => {
+  it.each([
+    {
+      locale: 'en',
+      stage: 'Place 5 of 39',
+      lede: 'Where this place lies, with the regions and places around it up to your bookmark.',
+      map: 'Map of the places. Place 5 of 39. Winterfell',
+    },
+    {
+      locale: 'it',
+      stage: 'Luogo 5 di 39',
+      lede: 'Dove si trova questo luogo, con le regioni e i luoghi intorno fino al tuo segnalibro.',
+      map: 'Mappa dei luoghi. Luogo 5 di 39. Winterfell',
+    },
+  ] as const)(
+    'numbers it as a place, with no stop, in $locale',
+    async ({ lede, locale, map: label, stage }) => {
+      await renderUnderSeries(<MapBand detail={winterfell} />, {
+        locale,
+        path: `/game-of-thrones/${locale}/places/winterfell`,
+        series: GAME_OF_THRONES_SERIES,
+      })
+
+      expect(screen.getByText(stage)).toBeVisible()
+      expect(screen.getByText(lede)).toBeVisible()
+      expect(screen.getByRole('img', { name: label })).toBeInTheDocument()
+      expect(document.body).not.toHaveTextContent(/stop|tappa/iu)
+    },
+  )
+
+  it('names its region and the regions sent near it, and none far off', async () => {
+    const { container } = await renderUnderSeries(
+      <MapBand detail={winterfell} />,
+      {
+        path: '/game-of-thrones/en/places/winterfell',
+        series: GAME_OF_THRONES_SERIES,
+      },
+    )
+    const names = container.querySelectorAll('[data-chart-name]')
+
+    expect(screen.getByText('The North')).toBeInTheDocument()
+    // Essos and Pentos are sent, but lie outside the stretch.
+    expect(screen.queryByText('Essos')).not.toBeInTheDocument()
+    expect([...names].map((name) => name.textContent)).toStrictEqual([
+      'Winterfell',
+    ])
+  })
+
+  it('names no region the server sent without a name', async () => {
+    await renderUnderSeries(
+      <MapBand
+        detail={detailOf({
+          ...winterfell,
+          chart: { ...thronesMap, regions: [NORTH, ESSOS] },
+        })}
+      />,
+      {
+        path: '/game-of-thrones/en/places/winterfell',
+        series: GAME_OF_THRONES_SERIES,
+      },
+    )
+
+    expect(screen.queryByText('The North')).not.toBeInTheDocument()
+    expect(screen.getByText('Winterfell')).toBeInTheDocument()
   })
 })
 
