@@ -5148,6 +5148,18 @@ export const season1: ThronesSaga = {
             en: 'Castellan of Harrenhal',
           },
         },
+        // Stage 4 (#1748): the queen names him her champion when Tyrion
+        // demands a trial by combat, "Mockingbird" (episode 37) and Tyrion X
+        // (chapter 214). In Tyrion IX (210) Kevan only foretells it (owner
+        // check).
+        {
+          episode: 37,
+          chapter: 214,
+          value: {
+            it: 'Campione della regina Cersei nel processo per combattimento',
+            en: 'Queen Cersei’s champion in the trial by combat',
+          },
+        },
       ],
       log: {
         it: 'Giostra al torneo in onore del nuovo Primo Cavaliere e uccide con la lancia un giovane cavaliere. Da ragazzi, spinse il viso del fratello minore nel fuoco per un giocattolo, e le cicatrici si vedono ancora.',

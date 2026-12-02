@@ -1560,13 +1560,22 @@
       "https://gameofthrones.fandom.com/wiki/A_Man_Without_Honor",
       "https://gameofthrones.fandom.com/wiki/Tywin_Lannister",
       "https://gameofthrones.fandom.com/it/wiki/Polliver",
-      "https://gameofthrones.fandom.com/it/wiki/Willem_Lannister"
+      "https://gameofthrones.fandom.com/it/wiki/Willem_Lannister",
+      "https://gameofthrones.fandom.com/wiki/Mockingbird",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://iceandfire.fandom.com/wiki/Gregor_Clegane",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
     ],
     "unverified": [
       "Show step at episode 6 ('A Golden Crown'): Fandom's Gregor page cites GOT106 for Eddard's sentence; the episode page itself was not read.",
       "Death (#1287): show in \"The Bells\" (episode 72, GOT805); books at Cersei IV of A Feast for Crows (AFFC 17, site chapter 243), where Qyburn prepares his skull (coordinator lead; AWOIAF not read: unverified). One status entry, 72/243, spans the two different deaths and is not a true episode-chapter anchor.",
       "Return as the white-armoured knight (#1287): \"Mother's Mercy\" (episode 50, GOT510), show only.",
-      "Stage 2 (#1465): castellan of Harrenhal in \"The Prince of Winterfell\" (episode 18), show only; the books leave Harrenhal to Amory Lorch (Arya VIII, 112). Episode not viewed."
+      "Stage 2 (#1465): castellan of Harrenhal in \"The Prince of Winterfell\" (episode 18), show only; the books leave Harrenhal to Amory Lorch (Arya VIII, 112). Episode not viewed.",
+      "Stage 4 (#1748): Queen Cersei's champion in the trial by combat at 37 / 214. \"Mockingbird\" (episode 37): Cersei appoints him the Crown's champion when Tyrion demands a trial by combat (Gregor page, GOT407). Tyrion X (A Wiki of Ice and Fire, Chapter 70, site 214): Tyrion demands the trial by battle and Cersei's champion is Ser Gregor. Owner check, the later pin taken: in Tyrion IX (Chapter 66, site 210) Kevan only tells Tyrion that Cersei will name Gregor. Neither the episodes nor the books were viewed.",
+      "Stage 4 (#1748), not stepped: his poisoned wounds after the duel. The show has Pycelle give him up and Qyburn take him on in \"The Children\" (40, GOT410); Jaime IX (Chapter 72, site 216) has Pycelle try to heal him so he can be executed. No status in the vocabulary says wounded, and his death stays where #1287 filed it."
     ]
   },
   "loras-tyrell": {
@@ -5585,7 +5594,13 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_38",
       "https://it.wikipedia.org/wiki/Casa_Martell",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
-      "https://gameofthrones.fandom.com/wiki/Two_Swords"
+      "https://gameofthrones.fandom.com/wiki/Two_Swords",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/Mockingbird",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66"
     ],
     "unverified": [
       "Book gate 182 (Tyrion V): Chapter 38 has Tyrion ride out to greet the Dornishmen and find them led by Prince Oberyn, not Prince Doran; the line that says his name is not quoted. Tyrion III (163) only tells that three hundred Dornishmen ride for the city. Neither the episodes nor the books were viewed.",
@@ -5594,7 +5609,10 @@
       "Drawing (#1642): his spear, \"a light spear with a heavy blade\" in the duel of \"The Mountain and the Viper\" (episode 38, Game of Thrones Wiki, Oberyn Martell); A Wiki of Ice and Fire's Chapter 70 (Tyrion X, site 214, shared cache) has him fight with a spear in light armour. The season and the book that bring him to King's Landing. The blade's shape and the grip's wrapping are drawn by eye; neither viewed.",
       "Death stage and status (#1642), 38 / 214: the Mountain kills him in the trial by combat in \"The Mountain and the Viper\" (episode 38) and in Tyrion X (Chapter 70, site 214). The spear lies fallen, nothing of how he dies. Neither viewed.",
       "Chronicles (#1660): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
-      "Naming (#1741): \"Two Swords\" has Lord Blackmont tell Tyrion that Doran's brother, Prince Oberyn, attends in his place, in the synopsis's paraphrase; the episode's quotes have no line with his name (owner check)."
+      "Naming (#1741): \"Two Swords\" has Lord Blackmont tell Tyrion that Doran's brother, Prince Oberyn, attends in his place, in the synopsis's paraphrase; the episode's quotes have no line with his name (owner check).",
+      "Stage 4 (#1748): judge at Tyrion Lannister's trial at 36 / 210. \"The Laws of Gods and Men\" (episode 36): Tommen recuses himself and names Tywin, Mace Tyrell and Oberyn the judges (Oberyn page, GOT406). Tyrion IX (A Wiki of Ice and Fire, Chapter 66, site 210): Kevan tells Tyrion that Tywin, Mace Tyrell and Oberyn will stand in judgment of him. Owner check: in \"Breaker of Chains\" (33) Tywin asks him to be the third judge and he agrees for a seat on the small council (GOT403); the step is pinned where he sits as judge.",
+      "Stage 4 (#1748): Tyrion Lannister's champion in the trial by combat at 37 / 214. \"Mockingbird\" (episode 37): he offers himself as Tyrion's champion in the cell (Oberyn page, GOT407). Tyrion X (Chapter 70, site 214): Tyrion names him his champion before the court. Owner check, the later pin taken: Tyrion IX (Chapter 66, site 210) ends with him speaking in the cell 'of saving Tyrion, not as his judge, but as his champion'; a step at 210 would share the chapter of the judge step and hide it from a book reader.",
+      "Stage 4 (#1748), not stepped: the show's seat on the small council, offered in \"Breaker of Chains\" (33) and taken in \"The Laws of Gods and Men\" (36, GOT406). A role is one value at a time, the judge step holds episode 36, and the books give him no seat inside the stage. Neither the episodes nor the books were viewed."
     ]
   },
   "ellaria-sand": {
@@ -6752,7 +6770,9 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Qyburn",
       "https://awoiaf.westeros.org/index.php/Qyburn",
-      "https://gameofthrones.fandom.com/wiki/The_Bells"
+      "https://gameofthrones.fandom.com/wiki/The_Bells",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords",
+      "https://gameofthrones.fandom.com/wiki/The_Children"
     ],
     "unverified": [
       "Show gate 21 (#1637): \"Valar Dohaeris\", the northmen find him alive among the slain prisoners at Harrenhal and he gives Robb his name while Talisa tends his wound (Qyburn page, GOT301: \"he identifies himself to Robb Stark\"). The episode synopsis's \"a maester named Qyburn\" is narration. Neither the episodes nor the books were viewed; book scenes come from A Wiki of Ice and Fire's cached chapter synopses and character lists, show scenes from the Game of Thrones Wiki.",
@@ -6763,7 +6783,8 @@
       "Drawing (#1645): a grey robe hung from a peg with nothing at its collar. A Wiki of Ice and Fire (Qyburn, through Firecrawl) gives his torn robes as frayed and poorly sewn (A Feast for Crows, Cersei II) and has him lack a maester's chain (A Clash of Kings, Arya X); the show's Jaime asks \"Where's your chain?\" in \"Kissed by Fire\" (episode 25; Game of Thrones Wiki, Qyburn, quoted dialogue). The robe's cut, its colour, the frayed hem in season 3 and the peg are drawn by eye; the episodes were not viewed. Talisa's saw and bandage and Pycelle's chain already stand for the season's other healers, so the healer's tools are not used. Owner check: whether the robe is a recognisable enough object for him (graded B).",
       "Status and stage (#1645), dead at 72, the show's alone: the Mountain kills him in \"The Bells\" (Game of Thrones Wiki, Qyburn: DeathEp \"The Bells\"). The robe lies fallen from its peg, nothing of how. The books leave him alive; chapter 344 only orders it. His later roles (master of whisperers, Hand of the Queen) and his work on Gregor Clegane change no object of his and have no stage. Episode not viewed.",
       "Chronicles (#1663): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses and character pages; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages and on the Ice and Fire Wiki; the chapters’ own text was not read.",
-      "Chronicles (#1663): his book stories keep out that he was a maester, as his role steps do; A Wiki of Ice and Fire’s Qyburn page has Roose speak of his chain in Jaime VI (188), which the cached synopsis does not show."
+      "Chronicles (#1663): his book stories keep out that he was a maester, as his role steps do; A Wiki of Ice and Fire’s Qyburn page has Roose speak of his chain in Jaime VI (188), which the cached synopsis does not show.",
+      "Stage 4 (#1748): in Queen Cersei's service at 40 / 233. \"The Children\" (episode 40): Cersei dismisses Pycelle and gives Qyburn leave to do anything he can to save Ser Gregor (Qyburn page, GOT410). The books tell it past the stage, so that pin is kept (#852): A Wiki of Ice and Fire's Qyburn page (shared cache) has Cersei command him to examine the dying Gregor and give him gold in Cersei II, A Feast for Crows chapter 7 (site 226 + 7 = 233), and the cached chapter page's synopsis has Cersei agree to his request about Gregor; Cersei I (chapter 3, site 229), where he is brought to her to examine Tywin's corpse, is a lower candidate. Owner check: \"Two Swords\" (31) already has him fit Jaime's golden hand for Cersei and 'ingratiate himself' with her (GOT401). Neither the episodes nor the books were viewed."
     ]
   },
   "steelshanks-walton": {

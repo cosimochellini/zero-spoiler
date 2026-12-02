@@ -437,6 +437,11 @@ the stage's steps of Tyrion Lannister (accused, condemned and fled), Tommen
 (king), Margaery Tyrell and Bronn; Joffrey's, Tywin's and Shae's deaths were
 filed with their season-1 records.
 
+Dorne's visitors (#1748) file no record of their own: they step Oberyn Martell
+(judge at Tyrion's trial, then his champion) and Ser Gregor Clegane (the queen's
+champion), and give Qyburn the queen's service at episode 40, which the books
+tell only in Cersei II of _A Feast for Crows_ (site chapter 233, #852).
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -681,8 +686,8 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 4                                                                                       |
 | Line drawings          | 373, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1299                                                                                    |
-| Affiliation steps      | 308                                                                                     |
+| Dated timelines        | 1300                                                                                    |
+| Affiliation steps      | 309                                                                                     |
 | Status steps           | 475                                                                                     |
 | Later visits to places | 16                                                                                      |
 

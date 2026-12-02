@@ -40341,6 +40341,26 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27051",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27051",
       "contentSha256": "acacb6a3870e3a510effaf04ef5dcf0123c941179e6545ac3b31c9a23b9f99c4"
+    },
+    "got-en-Lord_Blackmont-739859.json": {
+      "locale": "en",
+      "title": "Lord Blackmont",
+      "revision": 739859,
+      "revisionDate": "2026-06-26T12:36:07Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Lord_Blackmont",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=739859",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=739859",
+      "contentSha256": "ccdcc3c41d3f71afa9bd054abf4b5342e9b24b99e56bdbe765356bd11da1a2e5"
+    },
+    "got-en-Morgan_(Two_Swords)-728292.json": {
+      "locale": "en",
+      "title": "Morgan (Two Swords)",
+      "revision": 728292,
+      "revisionDate": "2026-02-05T07:18:38Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Morgan_%28Two_Swords%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728292",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728292",
+      "contentSha256": "b812f2284deccad4f3455d2bec65101a9f00c3a0a988186139e74ca72608441f"
     }
   }
 }

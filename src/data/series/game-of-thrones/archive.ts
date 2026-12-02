@@ -92,7 +92,14 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   // The fourth stage's cast row (#1739): its filing children (#1742) add
   // each lead as they file it. King's Landing (#1747): the accused, his
   // accuser and the judge who presides at his trial.
-  'season-4': ['tyrion-lannister', 'cersei-lannister', 'tywin-lannister'],
+  'season-4': [
+    'tyrion-lannister',
+    'cersei-lannister',
+    'tywin-lannister',
+    // Dorne's visitors (#1748).
+    'oberyn-martell',
+    'gregor-clegane',
+  ],
 }
 
 const { core } = sagaArchive({
