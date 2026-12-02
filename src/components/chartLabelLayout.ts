@@ -7,6 +7,12 @@ import {
   type Rect,
 } from '~/components/chartGeometry'
 import {
+  clearOf,
+  GAP,
+  HALVES,
+  Obstacles,
+} from '~/components/chartLabelObstacles'
+import {
   type LabelBox,
   labelBoxAt,
   type NameSpot,
@@ -28,8 +34,6 @@ export interface LabelFrame {
 const MARGIN = 8
 const WIDTH = 144
 const STEP = 24
-const GAP = 6
-const HALVES = 2
 const CURRENT_SHIFT = 30
 
 /** Whether two boxes touch, including a small reading gap. */
@@ -53,7 +57,7 @@ function clamp(
 }
 
 /** Keep the complete label inside the room, including names at its edges. */
-function inside(label: LabelBox, room: Rect): LabelBox {
+export function inside(label: LabelBox, room: Rect): LabelBox {
   return {
     ...label,
     x: clamp(label.x, label.width, [room.x, room.width]),
@@ -94,110 +98,6 @@ function preferredBox(spot: NameSpot, frame: LabelFrame, room: Rect): LabelBox {
   return { ...raw, width, height: Math.ceil(raw.width / width) * raw.height }
 }
 
-/** How tall a band of the obstacles' index is, in rendered pixels. */
-const BAND = 48
-/** How far past its edges an obstacle is filed, so rounding loses none. */
-const FILED_SLACK = 1
-
-/** A box's left edge: the order a band keeps its boxes in. */
-function leftOf(box: LabelBox): number {
-  return box.x - box.width / HALVES
-}
-
-/** Where a box goes in a band kept in order of left edges. */
-function slotIn(filed: LabelBox[], box: LabelBox): number {
-  const left = leftOf(box)
-  let low = 0
-  let high = filed.length
-  while (low < high) {
-    const middle = (low + high) >> 1
-    if (leftOf(filed[middle] ?? box) <= left) {
-      low = middle + 1
-    } else {
-      high = middle
-    }
-  }
-
-  return low
-}
-
-/** Two runs of boxes, each in order of left edges, as one. */
-function merged(a: LabelBox[], b: LabelBox[]): LabelBox[] {
-  const out: LabelBox[] = []
-  let fromA = 0
-  let fromB = 0
-  while (fromA < a.length && fromB < b.length) {
-    const first = a[fromA]
-    const second = b[fromB]
-    if (first === undefined || second === undefined) {
-      break
-    }
-    if (leftOf(first) <= leftOf(second)) {
-      out.push(first)
-      fromA += 1
-    } else {
-      out.push(second)
-      fromB += 1
-    }
-  }
-
-  return [...out, ...a.slice(fromA), ...b.slice(fromB)]
-}
-
-/**
- * The boxes labels must stand clear of, filed by the bands of rows they
- * cover, reading gap included, each band in order of left edges (#1736).
- * Every candidate of one row of the search stands at the same height, so
- * the boxes it can touch are found once a row, from its own bands, and
- * only their columns are then checked for each candidate. The two halves
- * are `labelsOverlap`'s own, so a label lands exactly where checking every
- * box would put it.
- */
-class Obstacles {
-  private bands = new Map<number, LabelBox[]>()
-
-  /** Files a box under every band it, and its reading gap, covers. */
-  add(box: LabelBox): void {
-    const reach = box.height / HALVES + GAP + FILED_SLACK
-    const top = Math.floor((box.y - reach) / BAND)
-    const bottom = Math.floor((box.y + reach) / BAND)
-    for (let band = top; band <= bottom; band++) {
-      const filed = this.bands.get(band)
-      if (filed === undefined) {
-        this.bands.set(band, [box])
-      } else {
-        filed.splice(slotIn(filed, box), 0, box)
-      }
-    }
-  }
-
-  /** The boxes a label `height` tall, centred at `y`, overlaps in height. */
-  across(y: number, height: number): LabelBox[] {
-    const top = Math.floor((y - height / HALVES) / BAND)
-    const bottom = Math.floor((y + height / HALVES) / BAND)
-    // In order of left edges; a box filed under two bands may come twice,
-    // and blocks the same.
-    let near: LabelBox[] = []
-    for (let band = top; band <= bottom; band++) {
-      const level = (this.bands.get(band) ?? []).filter(
-        (box) => Math.abs(y - box.y) < (height + box.height) / HALVES + GAP,
-      )
-      near = near.length === 0 ? level : merged(near, level)
-    }
-
-    return near
-  }
-}
-
-/** Whether a candidate stands clear, across, of boxes level with it. */
-function clearOf(candidate: LabelBox, level: LabelBox[]): boolean {
-  return level.every(
-    (other) =>
-      Math.abs(candidate.x - other.x)
-      >= (candidate.width + other.width) / HALVES + GAP,
-  )
-}
-
 /**
  * What one label's search has learnt of each row, by the height `inside`
  * clamps it to: the boxes level with it, or `null` for a row they block
@@ -213,9 +113,29 @@ interface ScanRowsOptions {
   rows: Rows
 }
 
-/** How far the scan's step-th row sits from the wanted one: 0, −1, +1… */
-const rowOffset = (step: number): number =>
+/**
+ * How far the scan's step-th row or column sits from the wanted one: 0,
+ * then one step each way, then two…
+ */
+export const rowOffset = (step: number): number =>
   Math.ceil(step / HALVES) * STEP * (step % HALVES === 0 ? 1 : -1)
+
+/** How many rows past the first the scan tries: the room's height each way. */
+export function rowsIn(room: Rect): number {
+  return Math.ceil(room.height / STEP) * HALVES
+}
+
+/**
+ * The shifts across a label tries, in order: beside its point and one
+ * label-width either side, then every column of the room, nearest first.
+ */
+export function shiftsOf(wanted: LabelBox, room: Rect): number[][] {
+  const columns = Math.ceil(room.width / STEP) * HALVES
+  const wide = Array.from({ length: columns + 1 }, (_, step) => rowOffset(step))
+  const nearby = [0, wanted.width + GAP, -wanted.width - GAP]
+
+  return [nearby, wide]
+}
 
 /** Search nearby rows and columns instead of suppressing a crowded label. */
 function scanRows(
@@ -223,7 +143,7 @@ function scanRows(
   shifts: number[],
   { obstacles, room, rows }: ScanRowsOptions,
 ): LabelBox | undefined {
-  const count = Math.ceil(room.height / STEP) * HALVES
+  const count = rowsIn(room)
   // Rows past the room's edge clamp to the same height and offer the same
   // options: one that failed fails again, so each height is tried once.
   const tried = new Set<number>()
@@ -339,16 +259,9 @@ function firstClear(
 
 /** Prefer short leaders; use the whole world if adjacent columns are full. */
 function freeBox(wanted: LabelBox, obstacles: Obstacles, room: Rect): LabelBox {
-  const columns = Math.ceil(room.width / STEP) * HALVES
-  const wide = Array.from(
-    { length: columns + 1 },
-    (_, step) =>
-      Math.ceil(step / HALVES) * STEP * (step % HALVES === 0 ? 1 : -1),
-  )
-  const nearby = [0, wanted.width + GAP, -wanted.width - GAP]
   const rows: Rows = new Map()
   // Keep leaders near their island before looking across the whole world.
-  for (const shifts of [nearby, wide]) {
+  for (const shifts of shiftsOf(wanted, room)) {
     const found = scanRows(wanted, shifts, { obstacles, room, rows })
     if (found !== undefined) {
       return found
@@ -371,6 +284,53 @@ function currentBox(spot: NameSpot, frame: LabelFrame): LabelBox {
 }
 
 /**
+ * How a layout finds room for its labels: it files each box placed, and
+ * finds the first free place for the next one.
+ */
+export interface LabelSearch {
+  add: (box: LabelBox) => void
+  place: (wanted: LabelBox, room: Rect) => LabelBox
+}
+
+/** Where the names go, the reader's own label, and how room is found. */
+export interface LayoutOptions {
+  frame: LabelFrame
+  here: NameSpot | null
+  search: LabelSearch
+}
+
+/**
+ * Every name's box, in order, each found room by the search after the
+ * dots, the reader's own label and the names before it.
+ */
+export function layoutWith(
+  spots: NameSpot[],
+  { frame, here, search }: LayoutOptions,
+): LabelBox[] {
+  const room = roomOf(frame)
+  for (const { at } of spots) {
+    const point = project(at, frame.orientation, frame.box)
+    search.add({
+      x: point.x * frame.scale,
+      y: point.y * frame.scale,
+      width: 14,
+      height: 14,
+    })
+  }
+  if (here !== null) {
+    search.add(currentBox(here, frame))
+  }
+  const labels: LabelBox[] = []
+  for (const spot of spots) {
+    const label = search.place(preferredBox(spot, frame, room), room)
+    labels.push(label)
+    search.add(label)
+  }
+
+  return labels
+}
+
+/**
  * All reached names get a position, using reached points alone. Nearby labels
  * move with a leader to their island; covered stops cannot influence placement.
  */
@@ -379,26 +339,16 @@ export function layoutLabels(
   frame: LabelFrame,
   here: NameSpot | null = null,
 ): LabelBox[] {
-  const room = roomOf(frame)
   const obstacles = new Obstacles()
-  for (const { at } of spots) {
-    const point = project(at, frame.orientation, frame.box)
-    obstacles.add({
-      x: point.x * frame.scale,
-      y: point.y * frame.scale,
-      width: 14,
-      height: 14,
-    })
-  }
-  if (here !== null) {
-    obstacles.add(currentBox(here, frame))
-  }
-  const labels: LabelBox[] = []
-  for (const spot of spots) {
-    const label = freeBox(preferredBox(spot, frame, room), obstacles, room)
-    labels.push(label)
-    obstacles.add(label)
-  }
 
-  return labels
+  return layoutWith(spots, {
+    frame,
+    here,
+    search: {
+      add: (box) => {
+        obstacles.add(box)
+      },
+      place: (wanted, room) => freeBox(wanted, obstacles, room),
+    },
+  })
 }
