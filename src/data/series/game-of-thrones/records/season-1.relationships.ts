@@ -20642,6 +20642,15 @@ const brotherhood3 = {
  * `season-4.relationships.ts`.
  */
 const kingsLanding4 = {
+  // Tyrion VIII (204): Sansa slips away during the feast (#1795 review).
+  tywSansaVanished: {
+    character: 'sansa-stark',
+    type: { en: 'Key to the North', it: 'Chiave del Nord' },
+    summary: {
+      en: 'The Stark girl he gave to Tyrion. She vanished on the night of the wedding feast.',
+      it: 'La ragazza Stark che ha dato a Tyrion. È sparita la notte del banchetto di nozze.',
+    },
+  },
   // "The Lion and the Rose" (32): the arrest at the wedding feast, and
   // Sansa gone that night (#1795 review).
   brnTyrionArrested: {
@@ -28483,8 +28492,20 @@ export const season1Relationships = {
         kingsLanding4.tywTommenCrowned,
       ],
     },
-    // The books: Jaime VII (206), Jaime IX (216) and Tyrion XI (221, his
-    // death).
+    // The books: Tyrion VIII (204, the wedding feast), Jaime VII (206),
+    // Jaime IX (216) and Tyrion XI (221, his death).
+    {
+      episode: 32,
+      chapter: 204,
+      source: 'chapter',
+      value: [
+        kingsLanding4.tywJoffreyDead,
+        kingsLanding4.tywTyrionAccused,
+        kingsLanding4.tywSansaVanished,
+        kingsLanding3.tywMace,
+        kingsLanding3.tywCerseiWillas,
+      ],
+    },
     {
       episode: 33,
       chapter: 206,

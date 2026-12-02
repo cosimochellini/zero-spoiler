@@ -2508,6 +2508,16 @@ const brotherhood = {
  * to 225. The new characters' own cards are in `season-4.relationships.ts`.
  */
 const kingsLanding4 = {
+  // "The Lion and the Rose" (32): the show's meeting was in the gardens, so
+  // the books' supper card stays in the books (#1795 review).
+  oleSansaGoneShow: {
+    character: 'sansa-stark',
+    type: { en: 'Guest', it: 'Ospite' },
+    summary: {
+      en: 'The Stark girl she walked with in the gardens, now Tyrion’s wife. She vanished on the night of the wedding feast.',
+      it: 'La ragazza Stark con cui ha passeggiato nei giardini, ora moglie di Tyrion. È sparita la notte del banchetto di nozze.',
+    },
+  },
   // "The Children" (40): Cersei refuses Tywin the match, and Tyrion kills
   // Tywin the same night (#1795 review).
   oleLorasSpared: {
@@ -3118,7 +3128,7 @@ export const season3Relationships = {
         kingsLanding.oleCerseiBride,
         kingsLanding.oleLorasBetrothed,
         kingsLanding.oleTyrion,
-        kingsLanding4.oleSansaGone,
+        kingsLanding4.oleSansaGoneShow,
       ],
     },
     // Stage 4 (#1763). The show: "Oathkeeper" (34), the new match. The

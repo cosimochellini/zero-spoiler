@@ -5350,6 +5350,22 @@ describe.each(LOCALES)(
       },
     )
 
+    it.each([
+      // Sansa's vanishing, told in the medium's own scenes (#1795 review).
+      {
+        owner: 'olenna-tyrell',
+        at: ep(32),
+        en: 'The Stark girl she walked with in the gardens, now Tyrion’s wife. She vanished on the night of the wedding feast.',
+      },
+      {
+        owner: 'tywin-lannister',
+        at: ch(204),
+        en: 'The Stark girl he gave to Tyrion. She vanished on the night of the wedding feast.',
+      },
+    ])('tells Sansa vanished on $owner’s card', ({ owner, at, en }) => {
+      expect(wordsOf([owner, 'sansa-stark'], at, 'en')?.summary).toBe(en)
+    })
+
     it('opens Cersei’s books 206 card on Jaime with his return, not his capture', () => {
       const card = wordsOf(
         ['cersei-lannister', 'jaime-lannister'],
