@@ -4135,5 +4135,9 @@
     }
   },
   "omitted": {},
-  "pending": { "taena-merryweather": "#1763" }
+  "pending": {
+    "taena-merryweather": "#1763",
+    "lothor-brune": "#1765",
+    "oswell-kettleblack": "#1765"
+  }
 }

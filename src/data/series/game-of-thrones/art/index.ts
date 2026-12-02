@@ -195,9 +195,9 @@ const PERSON: Stroke[] = [
  * Wall and beyond cast, the brothers of Chett's plot in `wall.ts` and the
  * wildlings in `wildlings.ts` (#1646), its Dragonstone cast in `stormlands.ts`
  * (#1648) and its Bran's road and Theon cast, Myranda, in `north.ts` (#1649).
- * The fourth stage's King's Landing cast (#1747) shows `PERSON` until its
- * drawing child draws it. `satisfies` rather than an annotation, so `ArtId`
- * below stays the literal keys.
+ * The fourth stage's King's Landing (#1747) and Eyrie (#1749) casts show
+ * `PERSON` until their drawing children draw them. `satisfies` rather than an
+ * annotation, so `ArtId` below stays the literal keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -220,6 +220,9 @@ export const DRAWINGS = {
   'daenerys-targaryen': DRAGON_EGG,
   // #1747: the fourth stage's King's Landing cast.
   'taena-merryweather': PERSON,
+  // #1749: the fourth stage's Eyrie cast.
+  'lothor-brune': PERSON,
+  'oswell-kettleblack': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

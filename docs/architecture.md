@@ -435,7 +435,11 @@ archive until the season files a record. King's Landing (#1747) adds Taena
 Merryweather, the books' alone and the stage's first record in the books, with
 the stage's steps of Tyrion Lannister (accused, condemned and fled), Tommen
 (king), Margaery Tyrell and Bronn; Joffrey's, Tywin's and Shae's deaths were
-filed with their season-1 records.
+filed with their season-1 records. The Eyrie (#1749) adds Lothor Brune and
+Oswell Kettleblack, both the books' alone, with the stage's steps of Sansa Stark
+(fled and hidden in the Vale as Alayne, by medium), Petyr Baelish and Lysa Arryn
+(wed), and Marillion (accused, in the books); Lysa's death was filed with her
+season-1 record.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -675,15 +679,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 369                                                                                     |
-| Characters             | 262                                                                                     |
+| Records                | 371                                                                                     |
+| Characters             | 264                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 373, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 375, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1299                                                                                    |
-| Affiliation steps      | 308                                                                                     |
-| Status steps           | 475                                                                                     |
+| Dated timelines        | 1305                                                                                    |
+| Affiliation steps      | 310                                                                                     |
+| Status steps           | 478                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->

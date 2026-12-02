@@ -5829,9 +5829,9 @@ held to: every story below has a row, and every row below has a story.
 
 ## Robar Royce (`robar-royce`, threshold ep 4)
 
-| Entry (en title)                | Episode / chapter | Fandom page that settles it                    | Note                                                                                                                                                                                                                                               |
-| ------------------------------- | ----------------: | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Beaten by the Knight of Flowers |      4 / 30 books | https://iceandfire.fandom.com/wiki/Robar_Royce | Robar comes with his father and brother to the Hand’s tourney, beats Ser Lothor Brune and loses to Loras, who so reaches the last four. The Sansa II synopsis (site 30) has the loss to Loras; the brother’s name Andar is on the Yohn Royce page. |
+| Entry (en title)                | Episode / chapter | Fandom page that settles it                    | Note                                                                                                                                                                                                                                                                                                                                    |
+| ------------------------------- | ----------------: | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Beaten by the Knight of Flowers |      4 / 30 books | https://iceandfire.fandom.com/wiki/Robar_Royce | Robar comes with his father and brother to the Hand’s tourney, beats a freerider and loses to Loras, who so reaches the last four. The freerider, Lothor Brune, goes unnamed: his record opens at Sansa V (site 205, #1749). The Sansa II synopsis (site 30) has the loss to Loras; the brother’s name Andar is on the Yohn Royce page. |
 
 ## Bronn (`bronn`, threshold ep 4)
 

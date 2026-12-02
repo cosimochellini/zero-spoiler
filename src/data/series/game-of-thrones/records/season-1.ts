@@ -3221,6 +3221,39 @@ export const season1: ThronesSaga = {
             en: 'Tyrion Lannister’s wife',
           },
         },
+        // Stage 4 (#1749): Dontos gets her out of the city as the king dies,
+        // and Petyr Baelish waits for her on his ship: "Breaker of Chains"
+        // (episode 33) and Sansa V (chapter 205).
+        {
+          episode: 33,
+          chapter: 205,
+          value: {
+            it: 'Fuggiasca sotto la protezione di Petyr Baelish',
+            en: 'Fugitive under Petyr Baelish’s protection',
+          },
+        },
+        // Petyr hides her under another name, split by medium. "First of
+        // His Name" (episode 35): at the Bloody Gate he passes her off as his
+        // niece, Alayne. Sansa VI (chapter 212): landed in the Fingers, he
+        // names her Alayne Stone, his bastard daughter.
+        {
+          episode: 35,
+          chapter: 212,
+          source: 'episode',
+          value: {
+            it: 'Nascosta nella Valle come Alayne, nipote di Petyr Baelish',
+            en: 'Hidden in the Vale as Alayne, Petyr Baelish’s niece',
+          },
+        },
+        {
+          episode: 35,
+          chapter: 212,
+          source: 'chapter',
+          value: {
+            it: 'Nascosta nella Valle come Alayne Stone, figlia bastarda di Petyr Baelish',
+            en: 'Hidden in the Vale as Alayne Stone, Petyr Baelish’s bastard daughter',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Il re propone a suo padre di darla in sposa al principe ereditario.',
@@ -3229,6 +3262,10 @@ export const season1: ThronesSaga = {
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
         { episode: 8, chapter: 52, value: 'captured' },
+        // Stage 4 (#1749): out of the queen's hands once she is aboard
+        // Petyr's ship, "Breaker of Chains" (episode 33) and Sansa V
+        // (chapter 205).
+        { episode: 33, chapter: 205, value: 'alive' },
       ],
       affiliation: [
         {
@@ -4445,7 +4482,24 @@ export const season1: ThronesSaga = {
         it: 'È la sorella di Catelyn e la vedova dell’ultimo Primo Cavaliere del Re. Vive nel Nido dell’Aquila con il figlio e lo protegge da tutto.',
         en: 'She is Catelyn’s sister and the widow of the last Hand of the King. She lives in the Eyrie with her son and shields him from everything.',
       },
-      role: { it: 'Lady del Nido dell’Aquila', en: 'Lady of the Eyrie' },
+      role: [
+        {
+          episode: 5,
+          chapter: 35,
+          value: { it: 'Lady del Nido dell’Aquila', en: 'Lady of the Eyrie' },
+        },
+        // Stage 4 (#1749): she weds Petyr Baelish the day he comes, at the
+        // Eyrie in "First of His Name" (episode 35) and at his tower in the
+        // Fingers in Sansa VI (chapter 212).
+        {
+          episode: 35,
+          chapter: 212,
+          value: {
+            it: 'Lady del Nido dell’Aquila, moglie di Petyr Baelish',
+            en: 'Lady of the Eyrie, wife of Petyr Baelish',
+          },
+        },
+      ],
       status: [
         { episode: 5, chapter: 35, value: 'alive' },
         { episode: 37, chapter: 224, value: 'deceased' },
@@ -4832,6 +4886,28 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord di Harrenhal e pretendente di Lysa Arryn',
             en: 'Lord of Harrenhal and suitor to Lysa Arryn',
+          },
+        },
+        // Stage 4 (#1749): Lysa weds him the day he comes, "First of His
+        // Name" (episode 35) and Sansa VI (chapter 212).
+        {
+          episode: 35,
+          chapter: 212,
+          value: {
+            it: 'Lord di Harrenhal e marito di Lysa Arryn',
+            en: 'Lord of Harrenhal and husband of Lysa Arryn',
+          },
+        },
+        // She falls through the Moon Door, "Mockingbird" (episode 37) and
+        // Sansa VII (chapter 224). Lord Protector of the Vale is not filed:
+        // neither medium gives him the title inside the stage in the pages
+        // read.
+        {
+          episode: 37,
+          chapter: 224,
+          value: {
+            it: 'Lord di Harrenhal e vedovo di Lysa Arryn',
+            en: 'Lord of Harrenhal and widower of Lysa Arryn',
           },
         },
       ],
@@ -5964,7 +6040,23 @@ export const season1: ThronesSaga = {
     'marillion': {
       relationships: season1Relationships.marillion,
       chronicle: season1Chronicles.marillion,
-      role: { it: 'Cantastorie', en: 'Singer' },
+      role: [
+        { episode: 4, chapter: 29, value: { it: 'Cantastorie', en: 'Singer' } },
+        // Stage 4 (#1749), the books' alone: Petyr calls the guards and
+        // names him Lysa's killer in Sansa VII (chapter 224). The show's
+        // Marillion lost his tongue in King's Landing in "Fire and Blood"
+        // (episode 10) and has no part in season 4; episode 37, where Lysa
+        // dies, only orders it.
+        {
+          episode: 37,
+          chapter: 224,
+          source: 'chapter',
+          value: {
+            it: 'Cantastorie accusato della morte di lady Lysa',
+            en: 'Singer accused of Lady Lysa’s death',
+          },
+        },
+      ],
       log: {
         it: 'Canta alla locanda e cerca di ingraziarsi Catelyn. Quando lei fa prigioniero Tyrion, segue il suo gruppo sperando di ricavarne una canzone.',
         en: 'He sings at the inn and tries to win Catelyn’s favour. When she takes Tyrion prisoner, he follows her party in the hope of making a song of it.',
