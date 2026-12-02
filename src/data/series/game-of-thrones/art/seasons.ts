@@ -136,7 +136,7 @@ export const SEASON_DRAWINGS = {
    * reforged, with its wolf-pelt scabbard burning on that fire; in A Storm of
    * Swords Tywin shows Tyrion the two new blades, black and red, in Tyrion IV
    * (chapter 176), before the stage's first chapter; the books tell where the
-   * steel came from only later (chapter 204), so the drawing shows two new
+   * steel came from only later (chapter 216), so the drawing shows two new
    * blades and nothing of their origin. The far sword is hidden
    * where the near one crosses it. The accent is the ripple in the near
    * blade's steel, which is dark, so both blades are hatched.
