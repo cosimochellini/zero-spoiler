@@ -1,9 +1,15 @@
 import { describe, expect, it } from 'vitest'
 
+import {
+  type ArtId,
+  DRAWINGS,
+  REDRAWINGS,
+} from '~/data/series/game-of-thrones/art'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { recordIn } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -64,8 +70,10 @@ const STATUS_STEPS: { chapter: number; id: string; value: CharacterStatus }[] =
     { id: 'brienne-of-tarth', chapter: 216, value: 'alive' },
   ]
 
-/** The fourth stage's last episode and chapter (#1739). */
+/** The fourth stage's episodes and site chapters (#1739). */
+const FIRST_EPISODE = 31
 const LAST_EPISODE = 40
+const FIRST_CHAPTER = 197
 const LAST_CHAPTER = 225
 
 function at(unit: Unit, count: number): Bookmark {
@@ -179,4 +187,55 @@ describe('the season’s leads', () => {
       ]),
     )
   })
+})
+
+/**
+ * Every drawing stage of the group's records that the fourth stage reaches,
+ * in the medium the engine reads it (#1759). Each one was already filed,
+ * with its gate rows in the table of the season that filed the record:
+ * Brienne's empty stand (31/216, the show's alone) and Oathkeeper (34/216)
+ * in `thronesSeason2Stormlands.test.ts`, Pod's axe (34/235, the show's
+ * alone) and Jaime's golden hand (31/253) in `thronesSeason1.test.ts`.
+ * Brienne's books-only cell (206) and release (216), and Steelshanks's
+ * escort (216), change no object, so the drawing child added no stage. A
+ * stage-4 stage added to one of these records fails here until it is
+ * listed, with its gate rows in the table of the season that filed it.
+ */
+const STAGE_FOUR = {
+  'brienne-of-tarth': [
+    { episode: 31, chapter: 216 },
+    { episode: 34, chapter: 216 },
+  ],
+  'podrick-payne': [{ episode: 34, chapter: 235 }],
+  'jaime-lannister': [{ episode: 31, chapter: 253 }],
+  'steelshanks-walton': [],
+} satisfies Partial<Record<ArtId, { chapter: number; episode: number }[]>>
+
+describe('the group’s drawing stages in the fourth stage', () => {
+  it.each(Object.entries(STAGE_FOUR))(
+    'lists every one of %s’s',
+    (id, listed) => {
+      expect(DRAWINGS).toHaveProperty([id])
+
+      const owner = recordIn(archive, id)
+      const reached = (REDRAWINGS[id] ?? [])
+        .filter((stage) => {
+          const medium = owner.source ?? stage.source
+          // `index.test.ts` holds every stage of the series to a chapter.
+          const { episode, chapter = 0 } = stage
+          const byEpisode = episode >= FIRST_EPISODE && episode <= LAST_EPISODE
+          const byChapter = chapter >= FIRST_CHAPTER && chapter <= LAST_CHAPTER
+          if (medium === 'chapter') {
+            return byChapter
+          }
+          if (medium === 'episode') {
+            return byEpisode
+          }
+          return byEpisode || byChapter
+        })
+        .map(({ episode, chapter }) => ({ episode, chapter }))
+
+      expect(reached).toStrictEqual(listed)
+    },
+  )
 })
