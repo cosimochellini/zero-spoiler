@@ -7805,7 +7805,6 @@ export const season2Relationships = {
         dreadfort4.raRoose38,
         dreadfort4.raAsha36,
         dreadfort4.raMyranda36,
-        bran3.raBalon30,
       ],
     },
     {
