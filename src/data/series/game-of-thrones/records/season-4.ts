@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { season4Relationships } from './season-4.relationships'
 
 /**
  * Season 4 of the show and the rest of *A Storm of Swords*: the fourth stage
@@ -35,6 +36,7 @@ export const season4: ThronesSaga = {
     // drop something into the king's wine (A Wiki of Ice and Fire,
     // Chapter 66; Ice and Fire Wiki, Taena Merryweather).
     'taena-merryweather': {
+      relationships: season4Relationships['taena-merryweather'],
       role: {
         it: 'Moglie di lord Merryweather',
         en: 'Wife of Lord Merryweather',
