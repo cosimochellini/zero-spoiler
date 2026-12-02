@@ -16,6 +16,7 @@ import { REGIONS } from './regions'
  */
 const PINS = [
   { id: 'beyond-the-wall', kind: 'land' },
+  { id: 'dorne', kind: 'land' },
   { id: 'essos', kind: 'land' },
   { id: 'the-crownlands', kind: 'land' },
   { id: 'the-iron-islands', kind: 'land' },
@@ -63,7 +64,7 @@ describe('Game of Thrones’ map regions', () => {
   it('opens each region a dossier uses, and no other word', () => {
     const used = filedRegions()
 
-    expect(thronesRegionsFor([...used, 'dorne', 'east-blue'])).toStrictEqual(
+    expect(thronesRegionsFor([...used, 'yi-ti', 'east-blue'])).toStrictEqual(
       used,
     )
     expect(ARCHIVE.regionsFor(used)).toStrictEqual(used)

@@ -16,8 +16,8 @@ import type { MapPoint, MapRegion, RegionLabelView } from '~/lib/view/map'
  * and its fill stays upright (#1734). Neighbours share their border: each
  * border below is one run of points, read forwards by one region and
  * backwards by the other, so two open regions meet with no gap and no
- * overlap. Westeros sits on the left, Essos on the right; Dorne has no
- * region yet, so it stays fog until a place is filed there.
+ * overlap. Westeros sits on the left, with Dorne its own region below the
+ * Reach and the Stormlands; Essos on the right.
  */
 
 type Run = MapPoint[]
@@ -590,13 +590,15 @@ export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
       '1329 773, 1329 768, 1327 763',
     ),
   ),
+  // Dorne behind the Red Mountains, with the Broken Arm reaching east and
+  // the Stepstones off it.
+  'dorne': land(
+    { x: 306, y: 698 },
+    ring(REACH_SOUTH, back(STORM_SOUTH), DORNE_NORTH, back(DORNE_SOUTH)),
+    run(
+      '492 691, 497 689, 500 686, 503 690, 504 694, 500 697, 495 700',
+      '494 695',
+    ),
+    run('504 676, 511 672, 514 679, 507 683'),
+  ),
 }
-
-/*
- * Dorne has no region word yet (#1792 adds it). Its land is the ring
- *   ring(REACH_SOUTH, back(STORM_SOUTH), DORNE_NORTH, back(DORNE_SOUTH))
- * and lies inside no other region; the Stepstones off the Broken Arm go
- * with it:
- *   run('492 691, 497 689, 500 686, 503 690, 504 694, 500 697, 495 700', '494 695')
- *   run('504 676, 511 672, 514 679, 507 683')
- */
