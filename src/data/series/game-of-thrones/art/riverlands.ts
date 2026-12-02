@@ -275,6 +275,20 @@ const DYE_VAT: Stroke[] = [
   shadow(80, 154, 46),
 ]
 
+/**
+ * The vat on its side and the dye run out across the ground (the accent),
+ * with nothing of how: Lommy's death, in both media.
+ */
+const SPILLED_VAT: Stroke[] = [
+  ...moved(DYE_VAT.slice(0, 2), 'rotate(-90 80 110)'),
+  ...moved(DYE_VAT.slice(3, 4), 'rotate(-90 80 110)'),
+  {
+    d: 'M48 120 Q36 134 40 146 Q26 150 14 152 Q10 158 30 158 Q56 158 52 148 Q50 136 54 126',
+    role: 'accent',
+  },
+  { d: 'M10 158 H150', role: 'ambient', dashed: true },
+]
+
 /** The box of the cage on Yoren's wagon, seen from the front. */
 const CAGE_BOX: Stroke = {
   d: 'M30 40 H130 V150 H30 Z M30 40 L40 30 H140 L130 40 M130 150 L140 140 V30',
@@ -545,6 +559,14 @@ const MANTICORE_SHIELD: Stroke[] = [
   ...HEATER_SHIELD,
   ...MANTICORE,
   shadow(80, 156, 38),
+]
+/**
+ * The same shield fallen flat on its back, the manticore still on it, with
+ * nothing of how: Amory Lorch's death, in both media.
+ */
+const FALLEN_MANTICORE: Stroke[] = [
+  ...moved([...HEATER_SHIELD.slice(0, 1), ...MANTICORE], HEATER_FLAT),
+  ...HEATER_FLAT_RIM,
 ]
 
 /** A man-at-arms' sword belt, the buckle in front and the holes along it. */
@@ -1047,25 +1069,14 @@ export const RIVERLANDS_DRAWINGS = {
 /** The Riverlands cast drawn again later in the story. */
 export const riverlandsRedrawn: Redrawings = {
   'lommy': [
-    // The vat on its side and the dye run out across the ground: Raff the
-    // Sweetling kills him in Arya V of A Clash of Kings (chapter 93). The show
-    // kills him (Polliver) in "What Is Dead May Never Die" (episode 13),
-    // before it names him at episode 31, where his record opens dead and no
-    // stage can sit, so the stage is the book's (#1457, as Mandon Moore's).
-    {
-      episode: 31,
-      chapter: 93,
-      source: 'chapter',
-      value: [
-        ...moved(DYE_VAT.slice(0, 2), 'rotate(-90 80 110)'),
-        ...moved(DYE_VAT.slice(3, 4), 'rotate(-90 80 110)'),
-        {
-          d: 'M48 120 Q36 134 40 146 Q26 150 14 152 Q10 158 30 158 Q56 158 52 148 Q50 136 54 126',
-          role: 'accent',
-        },
-        { d: 'M10 158 H150', role: 'ambient', dashed: true },
-      ],
-    },
+    // The show's: Polliver kills him in "What Is Dead May Never Die"
+    // (episode 13), before the show names him at episode 31 ("What the
+    // fuck's a Lommy?"), so a viewer meets him dead, and the stage sits at
+    // his gate (#1683, #1779). Chapter 93, the books' death, orders it.
+    { episode: 31, chapter: 93, source: 'episode', value: SPILLED_VAT },
+    // The books': Raff the Sweetling kills him in Arya V of A Clash of
+    // Kings (chapter 93).
+    { episode: 31, chapter: 93, source: 'chapter', value: SPILLED_VAT },
   ],
   'stevron-frey': [
     // The shield dropped, leaning on its point, a crack across it: he dies of a wound after Oxcross,
@@ -1301,20 +1312,14 @@ export const riverlandsRedrawn: Redrawings = {
     },
   ],
   'amory-lorch': [
-    // The shield fallen flat on its back, the manticore still on it: he is
-    // thrown to the bear in Harrenhal's pit after the castle falls, in Arya
-    // IX of A Clash of Kings (chapter 121). The show kills him in the
-    // episode that names him, so his show record opens dead and this stage
-    // is the book's; episode 16 only orders it (as Lommy's, #1457).
-    {
-      episode: 16,
-      chapter: 121,
-      source: 'chapter',
-      value: [
-        ...moved([...HEATER_SHIELD.slice(0, 1), ...MANTICORE], HEATER_FLAT),
-        ...HEATER_FLAT_RIM,
-      ],
-    },
+    // The shield fallen flat on its back, the manticore still on it. The
+    // show's: Jaqen kills him with a poisoned dart in "The Old Gods and the
+    // New" (episode 16), the episode that names him, so the stage sits at
+    // his gate (#1683, #1779), ordered by the books' death.
+    { episode: 16, chapter: 121, source: 'episode', value: FALLEN_MANTICORE },
+    // The books': he is thrown to the bear in Harrenhal's pit after the
+    // castle falls, in Arya IX of A Clash of Kings (chapter 121).
+    { episode: 16, chapter: 121, source: 'chapter', value: FALLEN_MANTICORE },
   ],
   'polliver': [
     // The belt fallen on the ground with his own scabbard still on it, and

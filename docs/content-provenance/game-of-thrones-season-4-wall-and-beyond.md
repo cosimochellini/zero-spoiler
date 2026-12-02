@@ -239,7 +239,9 @@ Each replaces its `PERSON` placeholder.
   a dagger beside it. He drinks from the skull in "Oathkeeper" (34) and fights
   Jon with daggers in "First of His Name" (35; Game of Thrones Wiki, Karl
   Tanner). The wine is the accent. Stage at 35 / 276 (show only, as the record):
-  the cup on its side and the wine spilled.
+  the cup on its side and the wine spilled. The drawing audit (#1779) draws the
+  cup plainly as a skull, its brow ridge and its two eye sockets hatched as
+  empty hollows, because the bare cranium read as a bowl.
 - **Coldhands** (`art/north.ts`): the great elk he rides. At his gate Gilly says
   he brought her and Sam there on it (Bran IV, 200). No stage: that he is dead
   is told in _A Dance with Dragons_, past the stage, and so is his elk's end.
@@ -247,7 +249,9 @@ Each replaces its `PERSON` placeholder.
   foot (Samwell V, 222; A Wiki of Ice and Fire, Cotter Pyke). No stage.
 - **The three-eyed crow** (`art/north.ts`): an empty seat woven of weirwood
   roots. Neither the old man nor a bird is drawn, so the drawing tells nothing
-  of who he is in either medium. No stage.
+  of who he is in either medium. No stage. The drawing audit (#1779) redraws it
+  as a throne of roots in 3/4, with a back, two arms and a seat, because the
+  hanging roots did not read as a seat and came close to a face.
 - **Mag the Mighty** (`art/wildlings.ts`): the mammoth he rides, as the books
   open him alive at 159 (Jon II). His death draws the tunnel's iron gate shut,
   the gate he went into and never came out of. It is two stages with the same
@@ -255,6 +259,12 @@ Each replaces its `PERSON` placeholder.
   - the show's, at 40 / 208 with source episode, at his gate, since the show
     opens him dead (#1683);
   - the books', at 40 / 208 with source chapter (Jon VIII).
+
+  The drawing audit (#1779) splits them: the books' stage shows two bars of the
+  gate wrenched apart and a snapped chain, as Mag wrenches it in Jon VIII, and
+  the show's keeps the gate shut and whole, its accent on one bar. They share
+  only the arch.
+
 - **Returning characters, no stage added.** The captures (Mance at 40 / 217,
   Tormund at 39 in the show, Val at 219 and the Lord of Bones at 213 in the
   books, Bran's party at Craster's Keep at 34 in the show) are states, not

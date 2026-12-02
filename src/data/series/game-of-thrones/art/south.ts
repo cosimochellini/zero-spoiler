@@ -878,15 +878,17 @@ const LITTLE_CROWN =
   'M48 58 L49 46 L54 52 L59 42 L64 52 L69 46 L70 58 Q59 62 48 58'
 
 /**
- * Tommen Baratheon's crown in 3/4, sitting on the dome of his applecake: a
- * plain gold band, its far rim and five points, the near end of the band
- * hatched. The points are the accent.
+ * Tommen Baratheon's crown in 3/4, seated on the dome of his applecake: a
+ * plain gold band whose lower edge follows the dome's curve, its far rim
+ * and three points, each with a ridge that gives it a second face. The
+ * near end of the band is hatched. The points are the accent.
  */
 const TOMMEN_CROWN: Stroke[] = [
-  { d: 'M46 82 V91 Q64 97 82 91 V82 Q64 88 46 82' },
-  { d: 'M46 82 Q64 76 82 82', role: 'soft' },
-  { d: 'M46 82 L48 66 L56 84.5 L64 62 L72 84.5 L80 66 L82 82', role: 'accent' },
-  { d: 'M74 88 l4 -3 M78 87 l3 -3', role: 'ambient' },
+  { d: 'M44 83 V92 Q64 103 84 92 V83 Q64 93 44 83' },
+  { d: 'M44 83 Q64 75 84 83', role: 'soft' },
+  { d: 'M44 83 L46 66 L54 86.8 L64 61 L74 86.8 L82 66 L84 83', role: 'accent' },
+  { d: 'M46 66 L49 84.6 M64 61 L66 88 M82 66 L80 85.6', role: 'soft' },
+  { d: 'M76 93 l4 -3 M80 91 l3 -3', role: 'ambient' },
 ]
 
 /**
@@ -1164,7 +1166,7 @@ export const southRedrawn: Redrawings = {
       source: 'episode',
       value: [
         { d: 'M62 152 Q66 138 92 136 Q118 138 122 152 Z' },
-        ...moved(softened(TOMMEN_CROWN.slice(0, 3)), 'translate(28 43)'),
+        ...moved(softened(TOMMEN_CROWN.slice(0, 4)), 'translate(28 39)'),
         ...moved(
           [
             { ...APPLECAKE_TOP, role: 'accent' },
@@ -1378,6 +1380,12 @@ export const southRedrawn: Redrawings = {
         shadow(58, 158, 18),
       ],
     },
+    // The show alone: his sword back on its rack, his first drawing again,
+    // as the books' return at chapter 215 has it. The show leaves it where
+    // he threw it until he enters Daenerys's service in "Walk of Punishment"
+    // (episode 23), the pair of his show role step; chapter 201, where the
+    // books name him, orders it (#1779).
+    { episode: 23, chapter: 201, source: 'episode', value: RACKED_SWORD },
     // The books alone: the staff put away and his sword back on its rack,
     // his first drawing again. Daenerys forgives him and he swears his
     // sword to her in Daenerys VI (chapter 215), the chapter of his books

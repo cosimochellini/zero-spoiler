@@ -440,10 +440,11 @@ describe('the new records’ drawings', () => {
 /**
  * Every stage the group's new drawings take after their first, pinned in
  * both media (#1760): Karl Tanner's death, the show's alone as his record
- * is, and Mag the Mighty's, one stage in each medium with the same
- * drawing: the show's at his gate, where it already tells what the books
- * tell at chapter 208 (#1683). `source` is the medium the engine reads
- * for the stage; `stage` counts a record's stages from 0.
+ * is, and Mag the Mighty's, one stage in each medium: the show's shut
+ * gate at his gate, where it already tells what the books tell at chapter
+ * 208 (#1683), and the books' wrenched gate (#1779). `source` is the
+ * medium the engine reads for the stage; `stage` counts a record's stages
+ * from 0.
  */
 const STAGES: {
   chapter: number

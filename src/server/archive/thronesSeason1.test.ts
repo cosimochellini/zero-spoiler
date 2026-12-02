@@ -1454,7 +1454,9 @@ const STAGES: {
   },
   { id: 'eastwatch', episode: 67, chapter: 344, source: 'episode' },
   // Later deaths (#1242).
-  { id: 'lommy', episode: 31, chapter: 93, source: 'chapter' },
+  // The show's at his gate, where it opens him dead (#1683, #1779).
+  { id: 'lommy', episode: 31, chapter: 93, source: 'episode' },
+  { id: 'lommy', episode: 31, chapter: 93, source: 'chapter', stage: 1 },
   { id: 'stevron-frey', episode: 14, chapter: 109, source: 'chapter' },
   { id: 'hoster-tully', episode: 23, chapter: 179, source: 'chapter' },
   { id: 'rorge', episode: 37, chapter: 263, source: 'chapter' },
@@ -1548,7 +1550,15 @@ const STAGES: {
   { id: 'arya-stark', episode: 56, chapter: 344, source: 'episode', stage: 5 },
   // The King's Landing court redrawn from the drawing audit (#1289).
   { id: 'meryn-trant', episode: 50, chapter: 344, source: 'episode' },
-  { id: 'mandon-moore', episode: 19, chapter: 141, source: 'chapter' },
+  // The show's at his gate, where it kills him (#1683, #1779).
+  { id: 'mandon-moore', episode: 19, chapter: 141, source: 'episode' },
+  {
+    id: 'mandon-moore',
+    episode: 19,
+    chapter: 141,
+    source: 'chapter',
+    stage: 1,
+  },
   { id: 'arys-oakheart', episode: 8, chapter: 247, source: 'chapter' },
   { id: 'lancel-lannister', episode: 44, chapter: 256 },
   {
@@ -1591,20 +1601,29 @@ const STAGES: {
     source: 'chapter',
     stage: 1,
   },
+  // His sword back on its rack in the show, from his show role step
+  // (#1779).
+  {
+    id: 'barristan-selmy',
+    episode: 23,
+    chapter: 201,
+    source: 'episode',
+    stage: 2,
+  },
   // His sword back on its rack in the books, stage 4 (#1762).
   {
     id: 'barristan-selmy',
     episode: 38,
     chapter: 215,
     source: 'chapter',
-    stage: 2,
+    stage: 3,
   },
   {
     id: 'barristan-selmy',
     episode: 44,
     chapter: 344,
     source: 'episode',
-    stage: 3,
+    stage: 4,
   },
   { id: 'petyr-baelish', episode: 38, chapter: 224 },
   {
@@ -1827,7 +1846,10 @@ describe('the stages one medium alone tells', () => {
   // stage their medium tells (Lancel's Sparrow star, before the show alone
   // kills him), or the first drawing when it tells none, both read off the
   // table: a stage that lost its `source` is drawn for them and fails here.
-  it.each(STAGES.filter(({ source }) => source !== undefined))(
+  // Lommy's two stages share one drawing, walked below instead.
+  it.each(
+    STAGES.filter(({ id, source }) => source !== undefined && id !== 'lommy'),
+  )(
     'never redraws $id for a reader of the other medium',
     ({ id, source, stage: index = 0 }) => {
       const other: Unit = source === 'chapter' ? 'episode' : 'chapter'
@@ -1837,4 +1859,24 @@ describe('the stages one medium alone tells', () => {
       expect(drawn).toStrictEqual(drawnIn(STAGES, ART, { id, unit: other }))
     },
   )
+})
+
+describe('Lommy’s death in each medium', () => {
+  it.each([
+    { unit: 'episode', stage: 0 },
+    { unit: 'chapter', stage: 1 },
+  ] as const)('is the $unit’s own stage at its end', ({ unit, stage }) => {
+    const drawn = drawingOf(recordIn(archive, 'lommy'), atTheEnd(unit)).strokes
+
+    expect(drawn).toStrictEqual(REDRAWINGS['lommy']?.at(stage)?.value)
+  })
+
+  it('stays the first drawing for a book reader before chapter 93', () => {
+    const drawn = drawingOf(
+      recordIn(archive, 'lommy'),
+      reader('chapter', 92),
+    ).strokes
+
+    expect(drawn).toStrictEqual(DRAWINGS.lommy)
+  })
 })
