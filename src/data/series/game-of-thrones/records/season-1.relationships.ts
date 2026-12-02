@@ -21976,8 +21976,8 @@ const dorne4 = {
     character: 'oberyn-martell',
     type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
     summary: {
-      en: 'The Dornish prince who fought him as Tyrion’s champion. The Mountain killed him, and now lies screaming from the wounds Oberyn gave him.',
-      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, e ora urla per le ferite che Oberyn gli ha inferto.',
+      en: 'The Dornish prince who fought him as Tyrion’s champion. The Mountain killed him, and now lies screaming from the wounds of Oberyn’s poisoned spear.',
+      it: 'Il principe dorniano che lo ha affrontato come campione di Tyrion. La Montagna lo ha ucciso, e ora urla per le ferite della lancia avvelenata di Oberyn.',
     },
   },
   grePycelle221: {

@@ -5937,7 +5937,7 @@ describe.each(LOCALES)(
       )
     })
 
-    it('keeps the poisoned spear in the show until a book chapter tells it', () => {
+    it('tells the poisoned spear where each medium does: show 40, Jaime IX (216)', () => {
       const poison = locale === 'en' ? /poison/u : /avvelenat/u
 
       expect(said('gregor-clegane', 'oberyn-martell', ep(39))).not.toMatch(
@@ -5945,10 +5945,14 @@ describe.each(LOCALES)(
       )
       expect(said('gregor-clegane', 'oberyn-martell', ep(40))).toMatch(poison)
 
-      for (const chapter of [214, 216, 221, 225]) {
-        expect(
-          said('gregor-clegane', 'oberyn-martell', ch(chapter)),
-        ).not.toMatch(poison)
+      expect(said('gregor-clegane', 'oberyn-martell', ch(214))).not.toMatch(
+        poison,
+      )
+
+      for (const chapter of [216, 221, 225]) {
+        expect(said('gregor-clegane', 'oberyn-martell', ch(chapter))).toMatch(
+          poison,
+        )
       }
     })
 

@@ -2863,6 +2863,15 @@ const dorne4 = {
       it: 'Il re alle cui nozze partecipa con Oberyn. Joffrey muore al banchetto.',
     },
   },
+  // After the feast (33): the late king (#1805 review).
+  ellJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Late king', it: 'Re defunto' },
+    summary: {
+      en: 'The king whose wedding she attended with Oberyn. Joffrey died at the feast.',
+      it: 'Il re alle cui nozze ha partecipato con Oberyn. Joffrey è morto al banchetto.',
+    },
+  },
   ellTywin33: {
     character: 'tywin-lannister',
     type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
@@ -3685,7 +3694,7 @@ export const season3Relationships = {
         dorne4.ellOberynShow,
         dorne4.ellTywin33,
         dorne4.ellCersei32,
-        dorne4.ellJoffrey32,
+        dorne4.ellJoffreyDead,
       ],
     },
     // The books: Tyrion VI (197), Olenna's insult in the yard.
