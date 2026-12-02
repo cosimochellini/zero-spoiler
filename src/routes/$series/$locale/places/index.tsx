@@ -4,30 +4,22 @@ import { getRequestHeader } from '@tanstack/react-start/server'
 import type { ReactElement } from 'react'
 
 import type { Orientation } from '~/components/chartGeometry'
-import { loadMapWorld, loadMapWorldOrReload } from '~/components/maps'
 import { measuredOrientation } from '~/components/useChartOrientation'
 import { parsePlaceParams } from '~/lib/search/placeParams'
 import { seriesPageHead } from '~/routes/$locale/-head'
-import { requirePage } from '~/routes/$series/$locale/-found'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import { liftPort, loadPlaces } from '~/server/api'
 
 import { PlacesBody } from './-page'
-import { withWorldPreload } from './-worldHead'
+import { beforePlacesLoad, withWorldPreload } from './-world'
 
 export const Route = createFileRoute('/$series/$locale/places/')({
   // The index's picks and its query live in the address, so a
   // filtered index can be shared and Back steps through the picks. An
   // unknown value falls back to its default.
   validateSearch: parsePlaceParams,
-  // The series' world map, before the chart draws with it.
-  beforeLoad: async ({ abortController, context, preload }) => {
-    requirePage(context.series, 'places')
-    // A hovered link's preload must not reload the page into it.
-    await (preload ?
-      loadMapWorld(context.series.slug)
-    : loadMapWorldOrReload(context.series.slug, abortController.signal))
-  },
+  // A 404 for a series without the page, then its world map.
+  beforeLoad: beforePlacesLoad,
   // Awaited, not streamed: the chart, or the index without one, is the
   // page. Only a series with the world map has an orientation to serve it in.
   loader: async ({ context }) => ({

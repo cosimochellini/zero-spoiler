@@ -3,18 +3,13 @@ import { createFileRoute } from '@tanstack/react-router'
 import type { ReactElement, ReactNode } from 'react'
 
 import { ArchivePage } from '~/components/ArchivePage'
-import { loadMapWorld, loadMapWorldOrReload } from '~/components/maps'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useT } from '~/i18n/LocaleContext'
 import { PageUnitContext } from '~/lib/progress/BookmarkContext'
 import type { PageUnit } from '~/lib/view/records'
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
-import {
-  orNotFound,
-  recordArgs,
-  requirePage,
-} from '~/routes/$series/$locale/-found'
+import { orNotFound, recordArgs } from '~/routes/$series/$locale/-found'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { liftPort, liftRecord, liftShip, loadPlace } from '~/server/api'
@@ -22,7 +17,7 @@ import { settleStyles } from '~/styles/settle'
 
 import { DrawingsBand, MapBand } from './-$id.bands'
 import { PlaceDiptych, ShipDiptych } from './-$id.entry'
-import { withWorldPreload } from './-worldHead'
+import { beforePlacesLoad, withWorldPreload } from './-world'
 
 // The bands under the first in DOM order. The back link and the first band
 // are the page's header, there from the first frame. Named rather than
@@ -31,14 +26,8 @@ import { withWorldPreload } from './-worldHead'
 const BAND = { map: 0, drawings: 1 } as const
 
 export const Route = createFileRoute('/$series/$locale/places/$id')({
-  // The series' world map, before the place's map draws with it.
-  beforeLoad: async ({ abortController, context, preload }) => {
-    requirePage(context.series, 'places')
-    // A hovered link's preload must not reload the page into it.
-    await (preload ?
-      loadMapWorld(context.series.slug)
-    : loadMapWorldOrReload(context.series.slug, abortController.signal))
-  },
+  // A 404 for a series without the page, then its world map.
+  beforeLoad: beforePlacesLoad,
   // The one decision the page turns on is made on the server, from the
   // bookmark in the request: the document title must not carry a name the
   // reader has not reached, and a title is set before any component runs.

@@ -84,7 +84,7 @@ export interface StaticRegions {
 }
 
 /** What every world map has, whoever draws its regions. */
-interface WorldBase {
+export interface WorldBase {
   /** The world's box across. */
   box: Box
   /**
@@ -106,7 +106,7 @@ interface WorldBase {
 }
 
 /** A world that draws its own regions, every one in the browser. */
-interface StaticWorld extends WorldBase {
+export interface StaticWorld extends WorldBase {
   /** Drawn on the world once its region is open, in this order. */
   decor: DecorGroup[]
   /** The world's own regions. */
@@ -119,7 +119,7 @@ interface StaticWorld extends WorldBase {
  * list would name every region to every reader; it would come with the
  * server's regions instead.
  */
-interface ServerRegionWorld extends WorldBase {
+export interface ServerRegionWorld extends WorldBase {
   decor?: never
   regions?: never
 }
