@@ -2917,6 +2917,124 @@ const dorne4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Brienne, Pod and Jaime's road (#1767): stage 4's cards for Qyburn and
+ * Steelshanks Walton. The show: "Two Swords" (31), where Qyburn fits
+ * Jaime's golden hand, and "The Children" (40), where Cersei gives him the
+ * Mountain. The books: Jaime VII (206), where the escort reaches King's
+ * Landing (A Wiki of Ice and Fire's Qyburn page, cited to Chapter 62), and
+ * Jaime IX (216), where Walton leaves for the Dreadfort.
+ */
+const road4 = {
+  // Qyburn, the show
+  qybJaime31: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, back in King’s Landing. Qyburn fits the golden hand Cersei had made for him.',
+      it: 'Lo Sterminatore di re, tornato ad Approdo del Re. Qyburn gli applica la mano d’oro fatta fare da Cersei.',
+    },
+  },
+  qybCersei31: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen, who had the golden hand made for Jaime. Qyburn asks after her health, and makes himself useful to her.',
+      it: 'La regina, che ha fatto fare la mano d’oro per Jaime. Qyburn le chiede come sta, e si rende utile alla regina.',
+    },
+  },
+  qybGregor40: {
+    character: 'gregor-clegane',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Mountain, his wounds festering from Oberyn’s poisoned spear. Pycelle gives him up for lost, but Qyburn says he can save him, though the cure may change him.',
+      it: 'La Montagna, con le ferite in cancrena per la lancia avvelenata di Oberyn. Pycelle lo dà per spacciato, ma Qyburn dice di poterlo salvare, anche se la cura potrebbe cambiarlo.',
+    },
+  },
+  qybPycelle40: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Grand Maester, who scorns him as no maester at all. Cersei dismisses Pycelle and gives Qyburn his laboratory.',
+      it: 'Il Gran Maestro, che lo disprezza perché non è nemmeno un maestro. Cersei congeda Pycelle e affida a Qyburn il laboratorio del Gran Maestro.',
+    },
+  },
+  qybCersei40: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen, who trusts him with the Mountain’s life and tells him to come to her for anything he needs.',
+      it: 'La regina, che gli affida la vita della Montagna e gli dice di rivolgersi a lei per qualunque cosa gli serva.',
+    },
+  },
+  // Qyburn, the books: Jaime VII (206).
+  qybJaime206: {
+    character: 'jaime-lannister',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The Kingslayer, whose stump he tends on the road to King’s Landing. Qyburn keeps trying to win his favour, to Jaime’s irritation.',
+      it: 'Lo Sterminatore di re, di cui cura il moncherino lungo la strada per Approdo del Re. Qyburn cerca di continuo di ingraziarselo, con fastidio di Jaime.',
+    },
+  },
+  qybBrienne206: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow traveller', it: 'Compagna di viaggio' },
+    summary: {
+      en: 'The woman Jaime pulled from the bear pit, who rides to King’s Landing with them.',
+      it: 'La donna che Jaime ha tirato fuori dalla fossa dell’orso, e che viaggia con loro fino ad Approdo del Re.',
+    },
+  },
+  qybWalton206: {
+    character: 'steelshanks-walton',
+    type: { en: 'Escort captain', it: 'Capitano della scorta' },
+    summary: {
+      en: 'The captain of Jaime’s escort, who brings them all to King’s Landing.',
+      it: 'Il capitano della scorta di Jaime, che li porta tutti ad Approdo del Re.',
+    },
+  },
+  qybRoose206: {
+    character: 'roose-bolton',
+    type: { en: 'Lord he served', it: 'Lord che ha servito' },
+    summary: {
+      en: 'The northern lord who set him to tend Jaime’s stump at Harrenhal, then sent him with Jaime’s escort.',
+      it: 'Il lord del Nord che a Harrenhal gli ha affidato le cure del moncherino di Jaime, e poi lo ha mandato con la scorta di Jaime.',
+    },
+  },
+  // Steelshanks Walton, the books: Jaime VII (206) and IX (216).
+  walJaime206: {
+    character: 'jaime-lannister',
+    type: { en: 'Man he escorted', it: 'Uomo che ha scortato' },
+    summary: {
+      en: 'The Kingslayer, whom he brings to King’s Landing with the Dreadfort men, after turning back to Harrenhal at Jaime’s threat.',
+      it: 'Lo Sterminatore di re, che porta ad Approdo del Re con gli uomini di Forte Terrore, dopo essere tornato a Harrenhal sotto la minaccia di Jaime.',
+    },
+  },
+  walBrienne206: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman his men saved', it: 'Donna salvata dai suoi uomini' },
+    summary: {
+      en: 'The woman his men saved from the bear, who reaches King’s Landing with them. At the Red Keep, Jaime has her taken to a tower cell.',
+      it: 'La donna che i suoi uomini hanno salvato dall’orso, e che arriva con loro ad Approdo del Re. Alla Fortezza Rossa Jaime la fa rinchiudere in una cella della torre.',
+    },
+  },
+  walQyburn206: {
+    character: 'qyburn',
+    type: { en: 'Healer of the column', it: 'Guaritore della colonna' },
+    summary: {
+      en: 'The healer who rode with the escort to King’s Landing.',
+      it: 'Il guaritore che ha viaggiato con la scorta fino ad Approdo del Re.',
+    },
+  },
+  walRoose216: {
+    character: 'roose-bolton',
+    type: { en: 'Lord', it: 'Signore' },
+    summary: {
+      en: 'The lord he serves, now Warden of the North. Walton makes ready to leave King’s Landing and take him a girl the court presents as Arya Stark.',
+      it: 'Il lord che serve, ora Protettore del Nord. Walton si prepara a lasciare Approdo del Re per portargli una ragazza che la corte presenta come Arya Stark.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Megga's and Alla's snapshots before the wedding, the same in both: Margaery
  * and Sansa from Sansa I (150), and Elinor from Sansa II (160), where the
  * cousins' ranks are told. Books only; the episodes only order them.
@@ -4067,6 +4185,36 @@ export const season3Relationships = {
         harrenhal.qybRoose175,
       ],
     },
+    // Stage 4 (#1767). The show: "Two Swords" (31) and "The Children"
+    // (40). The books: Jaime VII (206), the road's end.
+    {
+      episode: 31,
+      chapter: 206,
+      source: 'episode',
+      value: [road4.qybJaime31, road4.qybCersei31],
+    },
+    {
+      episode: 40,
+      chapter: 221,
+      source: 'episode',
+      value: [
+        road4.qybGregor40,
+        road4.qybPycelle40,
+        road4.qybCersei40,
+        road4.qybJaime31,
+      ],
+    },
+    {
+      episode: 31,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        road4.qybJaime206,
+        road4.qybBrienne206,
+        road4.qybWalton206,
+        road4.qybRoose206,
+      ],
+    },
   ],
   // Books only: Jaime V (181), his gate, and VI (188). Episode 27 only
   // orders the entries.
@@ -4087,6 +4235,25 @@ export const season3Relationships = {
         harrenhal.walQyburn188,
         harrenhal.walBrienne188,
       ],
+    },
+    // Stage 4 (#1767), books only: Jaime VII (206) and IX (216). Episodes
+    // 31 and 34 only order the entries.
+    {
+      episode: 31,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        road4.walJaime206,
+        road4.walBrienne206,
+        road4.walQyburn206,
+        harrenhal.walRoose188,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 216,
+      source: 'chapter',
+      value: [road4.walRoose216, road4.walJaime206, road4.walQyburn206],
     },
   ],
   // Arya, the Brotherhood Without Banners and the Hound (#1654), all

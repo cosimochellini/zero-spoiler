@@ -5945,6 +5945,184 @@ const kingsLanding4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Brienne, Pod and Jaime's road (#1767): Brienne's stage-4 cards. The
+ * show: "Two Swords" (31), "The Lion and the Rose" (32), "Oathkeeper"
+ * (34), "First of His Name" (35), "Mockingbird" (37) and "The Children"
+ * (40), where she meets Arya and the Hound. The books: Jaime VII (206),
+ * where Jaime has her held, and Jaime IX (216), where he sends her out; her
+ * search is told in A Feast for Crows, past the stage. Joffrey dies at
+ * 32 / 204. The show sends Podrick with her; the books' Podrick joins her
+ * only in A Feast for Crows.
+ */
+const road4 = {
+  // The show: "Two Swords" (31) and "The Lion and the Rose" (32).
+  briJaime31: {
+    character: 'jaime-lannister',
+    type: { en: 'Man who saved her', it: 'Uomo che l’ha salvata' },
+    summary: {
+      en: 'Back in King’s Landing, she presses him in the godswood to keep his oath to Catelyn and get Sansa out of the city. He says nowhere is safer, but cannot look Brienne in the eye and say that Sansa is safe there.',
+      it: 'Tornati ad Approdo del Re, nel parco degli dei Brienne gli chiede di mantenere il giuramento fatto a Catelyn e di portare Sansa fuori dalla città. Jaime risponde che non c’è posto più sicuro, ma non riesce a guardare Brienne negli occhi e dirle che lì Sansa è al sicuro.',
+    },
+  },
+  briMargaery31: {
+    character: 'margaery-tyrell',
+    type: { en: 'Renly’s widow', it: 'Vedova di Renly' },
+    summary: {
+      en: 'Renly’s widow. Brienne tells her that a shadow with Stannis’s face killed him, and swears to avenge their king.',
+      it: 'La vedova di Renly. Brienne le racconta che a uccidere Renly è stata un’ombra con il volto di Stannis, e giura di vendicare il loro re.',
+    },
+  },
+  briCersei32: {
+    character: 'cersei-lannister',
+    type: { en: 'Jaime’s sister', it: 'Sorella di Jaime' },
+    summary: {
+      en: 'Jaime’s sister. At the wedding feast she thanks Brienne for bringing Jaime back, then asks whether she loves him. Brienne leaves without answering.',
+      it: 'La sorella di Jaime. Al banchetto di nozze ringrazia Brienne per aver riportato Jaime a casa, poi le chiede se ama Jaime. Brienne se ne va senza rispondere.',
+    },
+  },
+  briJoffrey32: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Late king', it: 'Defunto re' },
+    summary: {
+      en: 'The king, who takes her for Renly’s killer when she bows at his wedding. He dies at the feast, poisoned.',
+      it: 'Il re, che quando Brienne si inchina alle sue nozze la scambia per l’assassina di Renly. Muore al banchetto, avvelenato.',
+    },
+  },
+  // The show: "Oathkeeper" (34) and "First of His Name" (35).
+  briJaime34: {
+    character: 'jaime-lannister',
+    type: { en: 'Man who sends her', it: 'Uomo che la manda' },
+    summary: {
+      en: 'He sends her to find Sansa and keep her far from Cersei, with new armour, a squire and his Valyrian steel sword, which she names Oathkeeper.',
+      it: 'La manda a trovare Sansa e a tenerla lontana da Cersei, con un’armatura nuova, uno scudiero e la spada d’acciaio di Valyria di Jaime, che Brienne chiama Giuramento.',
+    },
+  },
+  briPodrick34: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Tyrion’s former squire, whom Jaime gives her. She thinks he will slow her down, but takes him.',
+      it: 'L’ex scudiero di Tyrion, che Jaime le affida. Brienne pensa che la rallenterà, ma lo porta con sé.',
+    },
+  },
+  briSansa34: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, who vanished from the city when the king died. Brienne swears to find her and keep her safe.',
+      it: 'La figlia maggiore di Catelyn, sparita dalla città alla morte del re. Brienne giura di trovarla e di proteggerla.',
+    },
+  },
+  briPodrick35: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, clumsy on the road. She tries to release him from his vow, but he stays; when he tells her he killed Ser Mandon Moore to save Tyrion, she lets him help with her armour.',
+      it: 'Il suo scudiero, maldestro lungo la strada. Brienne cerca di scioglierlo dal giuramento, ma Pod resta; quando le racconta di aver ucciso ser Mandon Moore per salvare Tyrion, lei gli permette di aiutarla con l’armatura.',
+    },
+  },
+  briJon35: {
+    character: 'jon-snow',
+    type: { en: 'Sansa’s half-brother', it: 'Fratellastro di Sansa' },
+    summary: {
+      en: 'Sansa’s half-brother at Castle Black, where Brienne thinks Sansa may have gone.',
+      it: 'Il fratellastro di Sansa al Castello Nero, dove Brienne pensa che Sansa possa essersi rifugiata.',
+    },
+  },
+  // The show: "Mockingbird" (37).
+  briHotPie37: {
+    character: 'hot-pie',
+    type: { en: 'Baker', it: 'Fornaio' },
+    summary: {
+      en: 'The baker at an inn on her road. When she says she seeks Sansa for Catelyn, he calls the Starks traitors; then he gives her a wolf-shaped loaf and says he has seen Arya alive, with the Hound.',
+      it: 'Il fornaio di una locanda lungo la strada. Quando Brienne dice di cercare Sansa per conto di Catelyn, lui chiama traditori gli Stark; poi le regala una pagnotta a forma di lupo e le dice di aver visto Arya viva, insieme al Mastino.',
+    },
+  },
+  briArya37: {
+    character: 'arya-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s younger daughter, long thought dead. Told she was seen alive with the Hound, Brienne sets out for the Eyrie, where Pod reckons the Hound will take her for a ransom.',
+      it: 'La figlia minore di Catelyn, creduta morta da tempo. Saputo che è stata vista viva con il Mastino, Brienne parte per il Nido dell’Aquila, dove secondo Pod il Mastino la porterà per un riscatto.',
+    },
+  },
+  // The show: "The Children" (40).
+  briArya40: {
+    character: 'arya-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s younger daughter, met with the Hound near the Bloody Gate. Brienne offers to take her to safety, but when she says Jaime gave her the sword, Arya takes her for a Lannister servant and slips away during the fight.',
+      it: 'La figlia minore di Catelyn, incontrata con il Mastino vicino alla Porta Insanguinata. Brienne le offre di portarla al sicuro, ma quando dice che la spada gliel’ha data Jaime, Arya la crede al servizio dei Lannister e durante il duello si dilegua.',
+    },
+  },
+  briSandor40: {
+    character: 'sandor-clegane',
+    type: { en: 'Opponent', it: 'Avversario' },
+    summary: {
+      en: 'The Hound. He tells her Arya’s aunt in the Eyrie is dead, refuses to give Arya up and fights her. Brienne beats him and sends him over a ledge.',
+      it: 'Il Mastino. Le dice che la zia di Arya al Nido dell’Aquila è morta, si rifiuta di consegnarle Arya e si batte con lei. Brienne lo sconfigge e lo fa precipitare da una sporgenza.',
+    },
+  },
+  briPodrick40: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who knows the Hound on sight, then watches the fight instead of Arya.',
+      it: 'Il suo scudiero, che riconosce subito il Mastino e poi guarda il duello invece di badare ad Arya.',
+    },
+  },
+  // The books: Jaime VII (206) and IX (216).
+  briJaime206: {
+    character: 'jaime-lannister',
+    type: { en: 'Man who saved her', it: 'Uomo che l’ha salvata' },
+    summary: {
+      en: 'He brings her to King’s Landing, but when Loras accuses her of Renly’s murder in the yard, Jaime has her taken to a tower cell.',
+      it: 'La porta ad Approdo del Re, ma quando Loras la accusa dell’omicidio di Renly nel cortile, Jaime la fa rinchiudere in una cella della torre.',
+    },
+  },
+  briLoras206: {
+    character: 'loras-tyrell',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The knight of the Kingsguard who confronts her in the Red Keep’s yard and accuses her of killing Renly.',
+      it: 'Il cavaliere della Guardia reale che la affronta nel cortile della Fortezza Rossa e la accusa di aver ucciso Renly.',
+    },
+  },
+  briJaime216: {
+    character: 'jaime-lannister',
+    type: { en: 'Man who sends her', it: 'Uomo che la manda' },
+    summary: {
+      en: 'He has her brought from her cell and sends her to find and protect Catelyn’s daughters, as they both swore. He gives her his Valyrian sword, forged from Eddard Stark’s Ice, to be called Oathkeeper.',
+      it: 'La fa portare fuori dalla cella e la manda a trovare e proteggere le figlie di Catelyn, come avevano giurato entrambi. Le dà la spada di Valyria di Jaime, forgiata da Ghiaccio, lo spadone di Eddard Stark, perché la chiami Giuramento.',
+    },
+  },
+  briLoras216: {
+    character: 'loras-tyrell',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The knight who accused her of killing Renly. After talking with her, he comes to think she may be innocent.',
+      it: 'Il cavaliere che l’ha accusata di aver ucciso Renly. Dopo averle parlato, comincia a pensare che possa essere innocente.',
+    },
+  },
+  briSansa216: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, gone from King’s Landing since the king’s death. Jaime sends Brienne to find her.',
+      it: 'La figlia maggiore di Catelyn, scomparsa da Approdo del Re dalla morte del re. Jaime manda Brienne a cercarla.',
+    },
+  },
+  briArya216: {
+    character: 'arya-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s younger daughter. Jaime tells Brienne that the girl the court is sending north under Arya’s name is not the real Arya.',
+      it: 'La figlia minore di Catelyn. Jaime dice a Brienne che la ragazza che la corte manda al Nord con il nome di Arya non è la vera Arya.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -8512,6 +8690,103 @@ export const season2Relationships = {
         harrenhal3.briWalton188,
         harrenhal3.briCatelyn195,
         stormlands.briRenlyDeadBook,
+      ],
+    },
+    // Stage 4 (#1767). The show: "Two Swords" (31) to "The Children" (40).
+    // The books: Jaime VII (206), where Jaime has her held, and Jaime IX
+    // (216), where he sends her to find Catelyn's daughters.
+    {
+      episode: 31,
+      chapter: 206,
+      source: 'episode',
+      value: [
+        road4.briJaime31,
+        road4.briMargaery31,
+        harrenhal3.briCatelyn29,
+        stormlands.briRenlyDeadShow,
+      ],
+    },
+    {
+      episode: 32,
+      chapter: 206,
+      source: 'episode',
+      value: [
+        road4.briCersei32,
+        road4.briJoffrey32,
+        road4.briJaime31,
+        harrenhal3.briCatelyn29,
+        stormlands.briRenlyDeadShow,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.briJaime34,
+        road4.briPodrick34,
+        road4.briSansa34,
+        road4.briJoffrey32,
+        harrenhal3.briCatelyn29,
+      ],
+    },
+    {
+      episode: 35,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.briPodrick35,
+        road4.briJon35,
+        road4.briJaime34,
+        road4.briSansa34,
+        harrenhal3.briCatelyn29,
+      ],
+    },
+    {
+      episode: 37,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.briHotPie37,
+        road4.briArya37,
+        road4.briPodrick35,
+        road4.briJaime34,
+        road4.briSansa34,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 216,
+      source: 'episode',
+      value: [
+        road4.briArya40,
+        road4.briSandor40,
+        road4.briPodrick40,
+        road4.briJaime34,
+        road4.briSansa34,
+      ],
+    },
+    {
+      episode: 31,
+      chapter: 206,
+      source: 'chapter',
+      value: [
+        road4.briJaime206,
+        road4.briLoras206,
+        harrenhal3.briCatelyn195,
+        stormlands.briRenlyDeadBook,
+      ],
+    },
+    {
+      episode: 34,
+      chapter: 216,
+      source: 'chapter',
+      value: [
+        road4.briJaime216,
+        road4.briLoras216,
+        road4.briSansa216,
+        road4.briArya216,
+        harrenhal3.briCatelyn195,
       ],
     },
   ],
