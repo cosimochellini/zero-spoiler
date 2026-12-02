@@ -5939,7 +5939,7 @@ describe.each(LOCALES)(
 
     it('calls Joffrey the late king on Ellaria’s show page after the feast', () => {
       expect(said('ellaria-sand', 'joffrey-baratheon', ep(33))).toMatch(
-        locale === 'en' ? /\bdied\b/u : /\bè morto\b/u,
+        locale === 'en' ? /\bdied\b/u : / è morto /u,
       )
       expect(said('ellaria-sand', 'joffrey-baratheon', ep(37))).toBe(
         said('ellaria-sand', 'joffrey-baratheon', ep(33)),
