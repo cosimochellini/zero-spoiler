@@ -92,7 +92,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   // The fourth stage's cast row (#1739): its filing children (#1742) add
   // each lead as they file it. King's Landing (#1747): the accused, his
   // accuser and the judge who presides at his trial. The Eyrie (#1749): the
-  // girl who flees the capital and the man who hides her in the Vale.
+  // girl who flees the capital and the man who hides her in the Vale. The
+  // Wall and beyond (#1752): the brother who holds the Wall, the king who
+  // attacks it, and the boy who reaches the cave beyond it.
   'season-4': [
     'tyrion-lannister',
     'cersei-lannister',
@@ -110,6 +112,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jaime-lannister',
     'brienne-of-tarth',
     'podrick-payne',
+    // The Wall and beyond (#1752).
+    'jon-snow',
+    'mance-rayder',
+    'bran-stark',
   ],
 }
 

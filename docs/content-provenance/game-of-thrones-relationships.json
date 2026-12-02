@@ -4135,5 +4135,13 @@
     }
   },
   "omitted": {},
-  "pending": { "taena-merryweather": "#1763", "oswell-kettleblack": "#1765" }
+  "pending": {
+    "taena-merryweather": "#1763",
+    "oswell-kettleblack": "#1765",
+    "karl-tanner": "#1768",
+    "coldhands": "#1768",
+    "cotter-pyke": "#1768",
+    "three-eyed-crow": "#1768",
+    "mag-the-mighty": "#1768"
+  }
 }

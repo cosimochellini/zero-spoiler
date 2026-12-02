@@ -6,7 +6,7 @@
  * `./verify-names.thrones.mjs` as the third stage's module does.
  */
 
-import { characters } from './verify-names.thrones.mjs'
+import { characters, watch } from './verify-names.thrones.mjs'
 
 /**
  * Each fourth-stage character's Italian Wikipedia page, as `Page#Section` for
@@ -16,6 +16,8 @@ import { characters } from './verify-names.thrones.mjs'
 export const THRONES_STAGE_4_TITLES = {
   // #1749, the fourth stage's Eyrie cast.
   'oswell-kettleblack': characters('Oswell Kettleblack'),
+  // #1752, the fourth stage's Wall and beyond cast.
+  'cotter-pyke': watch('Cotter Pyke'),
 }
 
 /**
@@ -27,4 +29,14 @@ export const THRONES_STAGE_4_KEPT = {
   // #1747, the fourth stage's King's Landing cast. No Italian Wikipedia
   // entry: the name stays as it is until the Mondadori form is checked.
   'taena-merryweather': 'Taena Merryweather',
+  // #1752, the fourth stage's Wall and beyond cast, Mag the Mighty included
+  // (filed in season 3 for his book gate). No Italian Wikipedia entry: the
+  // forms are the Italian Game of Thrones Wiki's (the show's Karl Tanner,
+  // Mag il Possente, the dub's Corvo con Tre Occhi written as the books'
+  // lower-case form) and its Manifredde for the books' Coldhands, until the
+  // Mondadori forms are checked.
+  'karl-tanner': 'Karl Tanner',
+  'mag-the-mighty': 'Mag il Possente',
+  'coldhands': 'Manifredde',
+  'three-eyed-crow': 'Corvo con tre occhi',
 }

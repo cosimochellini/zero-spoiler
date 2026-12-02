@@ -3380,6 +3380,19 @@ export const season1: ThronesSaga = {
             en: 'Beyond the Wall with the Reeds',
           },
         },
+        // Stage 4 (#1752): a child of the forest leads him into the cave
+        // beneath the great weirwood, to the old man rooted in it: "The
+        // Children" (episode 40) and Bran II of A Dance with Dragons
+        // (chapter 285), past the book's stage, which keeps its later
+        // chapter (#852).
+        {
+          episode: 40,
+          chapter: 285,
+          value: {
+            it: 'Nella grotta sotto il grande albero-diga, oltre la Barriera',
+            en: 'In the cave beneath the great weirwood, beyond the Wall',
+          },
+        },
       ],
       log: {
         it: 'Per la prima volta il padre lo porta a vedere un’esecuzione, quella di un disertore. Sulla via del ritorno prende uno dei cuccioli di meta-lupo trovati dai fratelli.',
@@ -3393,6 +3406,15 @@ export const season1: ThronesSaga = {
         // and 17 only order the changes.
         { episode: 16, chapter: 120, source: 'chapter', value: 'captured' },
         { episode: 17, chapter: 124, source: 'chapter', value: 'alive' },
+        // Stage 4 (#1752), the show's alone: the mutineers at Craster's
+        // Keep take him, Hodor and the Reeds prisoner in "Oathkeeper"
+        // (episode 34), and he gets away the night Jon's party storms the
+        // keep in "First of His Name" (episode 35). The books never take
+        // him there; Bran I of A Dance with Dragons (chapter 276), the
+        // chapter those episodes adapt for the mutineers' end, only orders
+        // the changes.
+        { episode: 34, chapter: 276, source: 'episode', value: 'captured' },
+        { episode: 35, chapter: 276, source: 'episode', value: 'alive' },
       ],
       affiliation: [
         {
@@ -3494,6 +3516,19 @@ export const season1: ThronesSaga = {
             en: 'Sworn brother of the Night’s Watch, back at Castle Black',
           },
         },
+        // Stage 4 (#1752): the brothers choose him to lead the Watch after
+        // Mormont, in Jon XII (chapter 223), where Mormont's raven settles
+        // on his shoulder and he wins the vote. The show's choosing is "The
+        // House of Black and White" (episode 42), past its stage, which
+        // keeps its later episode (#852).
+        {
+          episode: 42,
+          chapter: 223,
+          value: {
+            it: 'Lord Comandante dei Guardiani della notte',
+            en: 'Lord Commander of the Night’s Watch',
+          },
+        },
       ],
       log: {
         it: 'All’esecuzione di un disertore dice a Bran di non distogliere lo sguardo. Quando trovano i cuccioli di meta-lupo convince il padre a risparmiarli, uno per ciascuno dei figli legittimi. Poi trova un sesto cucciolo, bianco, e lo tiene per sé.',
@@ -3508,6 +3543,15 @@ export const season1: ThronesSaga = {
         // the changes.
         { episode: 17, chapter: 127, source: 'episode', value: 'captured' },
         { episode: 20, chapter: 142, source: 'episode', value: 'alive' },
+        // Stage 4 (#1752), the books' alone: Janos Slynt and Alliser Thorne
+        // reach Castle Black, call him a turncloak and have him thrown into
+        // an ice cell in Jon IX (chapter 213); Slynt has him brought out to
+        // treat with Mance Rayder, and kill him, in Jon X (chapter 217).
+        // The show holds a hearing in "Two Swords" and lets him go, so
+        // episodes 39 and 40, the battle and the parley, only order the
+        // changes.
+        { episode: 39, chapter: 213, source: 'chapter', value: 'imprisoned' },
+        { episode: 40, chapter: 217, source: 'chapter', value: 'alive' },
         // Stabbed at Castle Black: dead in "Mother's Mercy" (episode 50), left
         // for dead in Jon XIII of A Dance with Dragons (owner, #1292). The
         // show alone brings him back, in "Home" (episode 52).
@@ -3841,6 +3885,12 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 4, chapter: 25, value: 'alive' },
+        // Stage 4 (#1752), the show's alone: held with Bran by the
+        // mutineers at Craster's Keep from "Oathkeeper" (episode 34) to
+        // "First of His Name" (episode 35), as Bran's steps; Bran I of A
+        // Dance with Dragons (chapter 276) only orders them.
+        { episode: 34, chapter: 276, source: 'episode', value: 'captured' },
+        { episode: 35, chapter: 276, source: 'episode', value: 'alive' },
         { episode: 55, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -4072,10 +4122,32 @@ export const season1: ThronesSaga = {
     'alliser-thorne': {
       relationships: season1Relationships['alliser-thorne'],
       chronicle: season1Chronicles['alliser-thorne'],
-      role: {
-        it: 'Maestro d’armi di Castello Nero',
-        en: 'Master-at-arms of Castle Black',
-      },
+      role: [
+        {
+          episode: 3,
+          chapter: 20,
+          value: {
+            it: 'Maestro d’armi di Castello Nero',
+            en: 'Master-at-arms of Castle Black',
+          },
+        },
+        // Stage 4 (#1752), the show's alone: back at the Wall, he leads
+        // the Watch until a new Lord Commander is chosen. "Two Swords"
+        // (episode 31) has him preside over Jon's hearing as acting Lord
+        // Commander (synopsis), and in "Oathkeeper" (episode 34) Janos
+        // Slynt tells him he "can't be acting Lord Commander forever". In
+        // the books he comes back with Slynt in Jon IX (chapter 213) and
+        // holds no such post; that chapter only orders the step.
+        {
+          episode: 31,
+          chapter: 213,
+          source: 'episode',
+          value: {
+            it: 'Lord Comandante facente funzione dei Guardiani della notte',
+            en: 'Acting Lord Commander of the Night’s Watch',
+          },
+        },
+      ],
       log: {
         it: 'Addestra le reclute dei Guardiani della notte con disprezzo. Jon è il più abile di loro, e lui lo chiama “Lord Snow” per deriderlo.',
         en: 'He trains the recruits of the Night’s Watch with contempt. Jon is the most skilled of them, and he calls him “Lord Snow” to mock him.',
@@ -5099,6 +5171,20 @@ export const season1: ThronesSaga = {
           chapter: 82,
           value: { it: 'Esiliato alla Barriera', en: 'Exiled to the Wall' },
         },
+        // Stage 4 (#1752): a black brother at Castle Black, where he sits
+        // in judgment of Jon. "Two Swords" (episode 31) has him on the
+        // panel of five sworn brothers at Jon's hearing; in Jon IX (chapter
+        // 213) he comes to Castle Black with Alliser Thorne and has Jon
+        // thrown into an ice cell. His black cloak is drawn at the same
+        // pair.
+        {
+          episode: 31,
+          chapter: 213,
+          value: {
+            it: 'Confratello dei Guardiani della notte a Castello Nero',
+            en: 'Brother of the Night’s Watch at Castle Black',
+          },
+        },
       ],
       log: {
         it: 'Comanda la Guardia cittadina di Approdo del Re. Con la città piena di gente venuta per il torneo, dice al Concilio ristretto che i suoi uomini non bastano. Eddard Stark gli presta venti guardie della sua casa e ordina di assumere altre cinquanta guardie cittadine.',
@@ -5113,6 +5199,13 @@ export const season1: ThronesSaga = {
           episode: 4,
           chapter: 28,
           value: { it: 'Guardia cittadina', en: 'City Watch' },
+        },
+        // Stage 4 (#1752): a sworn brother of the Watch, as the role step
+        // above.
+        {
+          episode: 31,
+          chapter: 213,
+          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
         },
       ],
     },

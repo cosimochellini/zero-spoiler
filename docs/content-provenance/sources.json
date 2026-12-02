@@ -40451,6 +40451,86 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16288",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16288",
       "contentSha256": "b66d3548ce4a1f6d35741007adff8e6d9e33c8340b4b8a62fbf3c44e4aab7be1"
+    },
+    "got-en-Olly-728341.json": {
+      "locale": "en",
+      "title": "Olly",
+      "revision": 728341,
+      "revisionDate": "2026-02-05T07:30:00Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Olly",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728341",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728341",
+      "contentSha256": "ea7b3b7986af0c9d71d47deae1e8fc06d851fe7cc86a728a6e1052f5b50c3ad9"
+    },
+    "got-en-Mag_Mar_Tun_Doh_Weg-728536.json": {
+      "locale": "en",
+      "title": "Mag Mar Tun Doh Weg",
+      "revision": 728536,
+      "revisionDate": "2026-02-05T09:04:18Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Mag_Mar_Tun_Doh_Weg",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728536",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728536",
+      "contentSha256": "4ffb6b7b447a893404d13bd285b91ee65b9152ddd4322c460b21b9bcfe8efb2f"
+    },
+    "got-en-Alliser_Thorne-728488.json": {
+      "locale": "en",
+      "title": "Alliser Thorne",
+      "revision": 728488,
+      "revisionDate": "2026-02-05T08:54:02Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Alliser_Thorne",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728488",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728488",
+      "contentSha256": "c79a973cb6897e5c753d327ffc54d9aec48a8a9ada018873ed1224d710926a73"
+    },
+    "got-en-Leaf-749165.json": {
+      "locale": "en",
+      "title": "Leaf",
+      "revision": 749165,
+      "revisionDate": "2026-10-26T17:41:47Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Leaf",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749165",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749165",
+      "contentSha256": "98a20894ae48eb493a5fe83baf33667c8d2d8dbffa1b2cc1120087b12dd3997a"
+    },
+    "got-en-Three-Eyed_Raven-748437.json": {
+      "locale": "en",
+      "title": "Three-Eyed Raven",
+      "revision": 748437,
+      "revisionDate": "2026-08-26T03:04:46Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Three-Eyed_Raven",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748437",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748437",
+      "contentSha256": "cd5ea9e026dff41304bce5490ae2063087cf507b7d8eea06c35a23a74128a00a"
+    },
+    "iaf-en-Brynden_Rivers-27247.json": {
+      "locale": "en",
+      "title": "Brynden Rivers",
+      "revision": 27247,
+      "revisionDate": "2025-02-13T10:48:45Z",
+      "url": "https://iceandfire.fandom.com/wiki/Brynden_Rivers",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27247",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27247",
+      "contentSha256": "d6883d28771e9de3dee21dd5e085dcbeb329b76646e9f2c3a96698909cc2a5c6"
+    },
+    "iaf-en-Alliser_Thorne-27025.json": {
+      "locale": "en",
+      "title": "Alliser Thorne",
+      "revision": 27025,
+      "revisionDate": "2025-01-28T09:24:03Z",
+      "url": "https://iceandfire.fandom.com/wiki/Alliser_Thorne",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27025",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27025",
+      "contentSha256": "50aece803a80a7df6ee8ea307e4283418e69fc34d37db749ab5f7a034522f827"
+    },
+    "iaf-en-Satin-23868.json": {
+      "locale": "en",
+      "title": "Satin",
+      "revision": 23868,
+      "revisionDate": "2020-06-24T15:37:32Z",
+      "url": "https://iceandfire.fandom.com/wiki/Satin",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23868",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23868",
+      "contentSha256": "cd053c4854323225e52f4b09a31db8aed0d978a7faf88d380eca2cdbe12d5f52"
     }
   }
 }

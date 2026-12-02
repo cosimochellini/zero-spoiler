@@ -662,6 +662,11 @@ export const season3: ThronesSaga = {
       },
       status: [
         { episode: 21, chapter: 151, value: 'alive' },
+        // Stage 4 (#1752): Stannis's knights fall on his host and take him
+        // in his camp. In "The Children" (episode 40) he throws down his
+        // arms before Stannis; in Jon X (chapter 217) he is surrounded and
+        // captured while Jon is in his camp to parley.
+        { episode: 40, chapter: 217, value: 'captured' },
         // Burned at Castle Black in "The Wars to Come" (episode 41) and in
         // Jon III of A Dance with Dragons (site chapter 282), filed with his
         // drawing's stages (#1646).
@@ -686,7 +691,16 @@ export const season3: ThronesSaga = {
         it: 'È nella tenda di Mance Rayder quando Jon Snow viene portato davanti al Re oltre la Barriera.',
         en: 'He is in Mance Rayder’s tent when Jon Snow is brought before the King-Beyond-the-Wall.',
       },
-      status: [{ episode: 23, chapter: 151, value: 'alive' }],
+      status: [
+        { episode: 23, chapter: 151, value: 'alive' },
+        // Stage 4 (#1752), the show's alone: the last wildling standing in
+        // Castle Black, he is brought down by Jon's crossbow bolts and
+        // taken prisoner in "The Watchers on the Wall" (episode 39), and is
+        // still held there in "The Children" (episode 40). In the books he
+        // escapes Stannis's charge in Jon X; Jon VIII (chapter 208), the
+        // battle at the Wall, only orders it.
+        { episode: 39, chapter: 208, source: 'episode', value: 'captured' },
+      ],
       affiliation: [
         { episode: 23, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },
       ],
@@ -772,6 +786,13 @@ export const season3: ThronesSaga = {
       },
       status: [
         { episode: 21, chapter: 151, source: 'chapter', value: 'alive' },
+        // Stage 4 (#1752): she delivers Dalla's son in Mance's tent as
+        // Stannis's knights break the host, in Jon X (chapter 217), and
+        // the rangers take her and the baby prisoner. Samwell IV (chapter
+        // 219) is the first chapter that has her held at Castle Black,
+        // where she asks to bring the boy to Mance, so the safe later pin
+        // is there. Episode 40 only orders it.
+        { episode: 40, chapter: 219, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {
@@ -1427,6 +1448,35 @@ export const season3: ThronesSaga = {
         },
       ],
     },
+    // #1752, the fourth stage's Wall and beyond. His log holds what both
+    // media tell at their gates: in Jon II (chapter 159) he rides into
+    // Mance's camp at the head of the giants and Tormund names him to Jon;
+    // in "The Children" (episode 40) Mance names him to Jon after the
+    // battle, where he rode a mammoth to the gate.
+    'mag-the-mighty': {
+      role: {
+        it: 'Gigante dell’esercito di Mance Rayder',
+        en: 'Giant in Mance Rayder’s host',
+      },
+      log: {
+        it: 'Cavalca un mammut alla testa dei giganti che seguono Mance Rayder. Jon Snow sente il suo nome da uno dei capi dei bruti.',
+        en: 'He rides a mammoth at the head of the giants who follow Mance Rayder. Jon Snow hears his name from one of the wildling leaders.',
+      },
+      status: [
+        // The books' alone: alive at his gate, Jon II (chapter 159).
+        // Episode 40 only orders it.
+        { episode: 40, chapter: 159, source: 'chapter', value: 'alive' },
+        // He breaks into the tunnel beneath the Wall and dies there. In the
+        // show he is dead from his gate: he dies fighting Grenn's men at
+        // the inner gate in "The Watchers on the Wall" (episode 39), the
+        // night before Mance names him. In Jon VIII (chapter 208) Jon finds
+        // him dead beside Donal Noye, each killed by the other.
+        { episode: 40, chapter: 208, value: 'deceased' },
+      ],
+      affiliation: [
+        { episode: 40, chapter: 159, value: { it: 'Bruti', en: 'Wildlings' } },
+      ],
+    },
   },
   entries: [
     // #1639: Essos, Daenerys at Astapor and Yunkai.
@@ -1890,6 +1940,13 @@ export const season3: ThronesSaga = {
     // Magnar of Thenn, whom Jon has taken for the king. The show's Styr
     // comes in season 4, and no page read has his name said there (an owner
     // check), so the record is the books'; episode 21 only orders it.
+    // Stage 4 (#1752) checked the four episodes he is in ("Two Swords",
+    // "Breaker of Chains", "The Mountain and the Viper", "The Watchers on
+    // the Wall"): the Game of Thrones Wiki names him in its synopses, Firsts
+    // and credits ("Styr, the Magnar of Thenn"), and none of his quoted
+    // lines or anyone else's says "Styr" or "Magnar". The show side stays
+    // closed; if a line not read says the name, the record takes that
+    // episode (31 at the earliest) and his death becomes a pair at 39.
     {
       id: 'styr',
       kind: 'character',
@@ -2013,6 +2070,30 @@ export const season3: ThronesSaga = {
         en: 'A steward of the Night’s Watch with a club foot.',
       },
       visual: { art: 'clubfoot-karl', tint: 'violet' },
+    },
+    // #1752, the fourth stage's Wall and beyond: the giants. He is filed
+    // here, not in season 4, because his book gate is this stage's: in Jon
+    // II (site chapter 159) Jon asks if the giant on the mammoth is their
+    // king and Tormund answers, "That was Mag Mar Tun Doh Weg. Mag the
+    // Mighty" (A Wiki of Ice and Fire, Mag Mar Tun Doh Weg, quotes cited to
+    // Chapter 15). #1638 left him out as a bit part; stage 4 gives him the
+    // gate of the castle and his death, so he is filed now. Show: "The
+    // Children" (episode 40), after the battle, Mance tells Jon that the
+    // giant who never came out of the tunnel was Mag the Mighty, their king
+    // (Game of Thrones Wiki, synopsis; no quote of the line read, an owner
+    // check). "The Watchers on the Wall" (episode 39), where he breaks the
+    // outer gate and dies in the tunnel, names him only in the credits.
+    {
+      id: 'mag-the-mighty',
+      kind: 'character',
+      revealedAtEpisode: 40,
+      revealedAtChapter: 159,
+      name: { it: 'Mag il Possente', en: 'Mag the Mighty' },
+      summary: {
+        it: 'Un gigante dell’esercito di Mance Rayder, che i bruti trattano da capo dei giganti.',
+        en: 'A giant of Mance Rayder’s host, whom the wildlings treat as the giants’ leader.',
+      },
+      visual: { art: 'mag-the-mighty', tint: 'sand' },
     },
     // #1636: Arya, the Brotherhood Without Banners and the Hound. Every
     // record here is the books' alone: the show's outlaws are Thoros, Beric

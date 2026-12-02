@@ -460,6 +460,18 @@ books' arrest between Jaime VII and IX, start Podrick Payne's road with her,
 which the books tell in Brienne II of _A Feast for Crows_ (site chapter 235,
 #852), and turn Steelshanks Walton's escort back to the Dreadfort.
 
+The Wall and beyond (#1752) adds Karl Tanner, the show's alone and the stage's
+first record in the show; Coldhands and Cotter Pyke, the books' alone; the
+Three-Eyed Raven, filed under the books' "three-eyed crow" with his show name
+for an episode reader and his book gate in _A Dance with Dragons_ (#852); and
+Mag the Mighty, filed in `records/season-3.ts` because his book gate is stage
+3's. It steps Mance Rayder (captured), Tormund (captured, in the show), Val and
+the Lord of Bones (captured, in the books), Jon Snow (held in an ice cell in the
+books, Lord Commander at site chapter 223 and episode 42), Alliser Thorne
+(acting Lord Commander, in the show), Janos Slynt (a brother at Castle Black),
+Gilly, and Bran's party at Craster's Keep and in the cave. Styr stays the books'
+alone: no line read says his name on screen.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -698,15 +710,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 370                                                                                     |
-| Characters             | 263                                                                                     |
+| Records                | 375                                                                                     |
+| Characters             | 268                                                                                     |
 | Places                 | 107                                                                                     |
 | Saga modules           | 4                                                                                       |
-| Line drawings          | 374, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
+| Line drawings          | 379, one per record and 4 for the seasons' headings, plus 257 redrawings of 187 records |
 | Chronicle stories      | 1744, for 261 characters                                                                |
-| Dated timelines        | 1306                                                                                    |
-| Affiliation steps      | 310                                                                                     |
-| Status steps           | 480                                                                                     |
+| Dated timelines        | 1317                                                                                    |
+| Affiliation steps      | 316                                                                                     |
+| Status steps           | 501                                                                                     |
 | Later visits to places | 16                                                                                      |
 
 <!-- End of the generated counts. -->

@@ -81,6 +81,110 @@ export const season4: ThronesSaga = {
         },
       ],
     },
+    // #1752: the Wall and beyond.
+    // Show only: his log is "Oathkeeper"'s (episode 34), where he drinks
+    // from Mormont's skull at Craster's Keep, has Craster's last son left in
+    // the woods and takes Bran's party prisoner. The mutiny of "And Now His
+    // Watch Is Ended" (episode 24), where he kills Craster, is behind it
+    // (Game of Thrones Wiki, Karl Tanner and the episode pages).
+    'karl-tanner': {
+      role: {
+        it: 'Capo degli ammutinati alla Fortezza di Craster',
+        en: 'Leader of the mutineers at Craster’s Keep',
+      },
+      log: {
+        it: 'Un tagliagole di Gin Alley, ad Approdo del Re, finito nei Guardiani della notte. Nell’ammutinamento alla Fortezza di Craster uccide Craster. Ora tiene la fortezza con gli altri ammutinati, beve vino dal teschio del Lord Comandante Mormont e fa lasciare nel bosco l’ultimo figlio maschio di Craster. Quando i suoi uomini catturano Bran Stark e i suoi compagni, scopre che Bran è il fratello di Jon Snow.',
+        en: 'A cutthroat from Gin Alley in King’s Landing who ended up in the Night’s Watch. In the mutiny at Craster’s Keep he kills Craster. Now he holds the keep with the other mutineers, drinks wine from Lord Commander Mormont’s skull and has Craster’s last son left in the woods. When his men take Bran Stark and his companions, he learns that Bran is Jon Snow’s brother.',
+      },
+      status: [
+        { episode: 34, chapter: 276, source: 'episode', value: 'alive' },
+        // Jon kills him with Longclaw when Jon's party storms the keep in
+        // "First of His Name" (episode 35), after one of Craster's wives
+        // stabs him in the back.
+        { episode: 35, chapter: 276, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 34,
+          chapter: 276,
+          source: 'episode',
+          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+      ],
+    },
+    // Books only: his log is Bran IV's (chapter 200), where Gilly and Sam
+    // tell Bran's party of the rider who saved them; Samwell III (chapter
+    // 190) shows the rescue with the rider unnamed (A Wiki of Ice and Fire,
+    // Chapter 56 and Coldhands).
+    'coldhands': {
+      role: {
+        it: 'Cavaliere vestito di nero oltre la Barriera',
+        en: 'Rider in black beyond the Wall',
+      },
+      log: {
+        it: 'Salva Samwell Tarly, Gilly e il suo bambino dai morti nel bosco, con i suoi corvi, e li porta sul suo alce fino alla Porta Nera sotto il Forte della Notte, che lui non può attraversare. Sam e Gilly lo chiamano così perché ha le mani fredde come il ghiaccio. Veste di nero come un confratello dei Guardiani della notte ed è pallido come un non-morto, ma parla e non ha gli occhi azzurri. Jojen Reed dice a Sam che è Bran Stark la persona che lui cerca.',
+        en: 'He saves Samwell Tarly, Gilly and her baby from the dead in the woods, with his ravens, and brings them on his elk to the Black Gate beneath the Nightfort, which he cannot pass. Sam and Gilly call him that because his hands are cold as ice. He dresses in black like a brother of the Night’s Watch and is pale as a wight, but he speaks and his eyes are not blue. Jojen Reed tells Sam that Bran Stark is the one he is looking for.',
+      },
+      status: [
+        { episode: 30, chapter: 200, source: 'chapter', value: 'alive' },
+      ],
+      // He dresses like a brother of the Watch, but Bran IV says no more
+      // of whom he serves.
+      affiliation: [
+        {
+          episode: 30,
+          chapter: 200,
+          source: 'chapter',
+          value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
+        },
+      ],
+    },
+    // Books only: his log is Samwell V's (chapter 222), where Sam meets him
+    // in the Shieldhall during the choosing (A Wiki of Ice and Fire,
+    // Chapter 78 and Cotter Pyke).
+    'cotter-pyke': {
+      role: {
+        it: 'Comandante del Forte Orientale',
+        en: 'Commander of Eastwatch-by-the-Sea',
+      },
+      log: {
+        it: 'Comanda il Forte Orientale, all’estremità est della Barriera, ed è venuto a Castello Nero per la scelta del nuovo Lord Comandante, dove è uno dei due candidati con più voti. Disprezza l’altro, il comandante della Torre delle Ombre, e non vuole lasciargli i Guardiani della notte. Samwell Tarly lo convince a sostenere Jon Snow.',
+        en: 'He commands Eastwatch-by-the-Sea, at the eastern end of the Wall, and has come to Castle Black for the choosing of the new Lord Commander, where he is one of the two candidates with the most votes. He despises the other, the commander of the Shadow Tower, and will not hand him the Night’s Watch. Samwell Tarly talks him into backing Jon Snow.',
+      },
+      status: [
+        { episode: 40, chapter: 222, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 40,
+          chapter: 222,
+          source: 'chapter',
+          value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+      ],
+    },
+    // Both media: his log is what "The Children" (episode 40) shows and Bran
+    // II of A Dance with Dragons (chapter 285) tells, both past the book's
+    // stage for the record's book gate (#852): a child of the forest leads
+    // Bran's party down through the roots to him.
+    'three-eyed-crow': {
+      role: {
+        it: 'Veggente verde nella grotta oltre la Barriera',
+        en: 'Greenseer in the cave beyond the Wall',
+      },
+      log: {
+        it: 'Un vecchio seduto tra le radici di un albero-diga, che gli sono cresciute attorno e dentro il corpo, in fondo a una grotta oltre la Barriera. I figli della foresta vivono con lui. Bran Stark lo ha visto nei suoi sogni, e lui gli dice di averlo osservato per tutta la vita.',
+        en: 'An old man seated among the roots of a weirwood, which have grown around and through his body, deep in a cave beyond the Wall. The children of the forest live with him. Bran Stark has seen him in his dreams, and he tells Bran he has watched him all his life.',
+      },
+      status: [{ episode: 40, chapter: 306, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 40,
+          chapter: 306,
+          value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
+        },
+      ],
+    },
   },
   entries: [
     // #1747: King's Landing.
@@ -120,6 +224,97 @@ export const season4: ThronesSaga = {
         en: 'An old man in Petyr Baelish’s service, the father of the three Kettleblack brothers.',
       },
       visual: { art: 'oswell-kettleblack', tint: 'ocher' },
+    },
+    // #1752: the Wall and beyond.
+    // Show: "Oathkeeper" (episode 34), drunk at Craster's Keep, he says,
+    // "Karl Tanner from Gin Alley drinking wine from the skull of Jeor
+    // fuckin' Mormont" (Game of Thrones Wiki, Karl Tanner, quotes). Lower
+    // points, owner checks: "Walk of Punishment" (23) and "And Now His Watch
+    // Is Ended" (24) name him in narration only, and in "Breaker of
+    // Chains" (33) the synopsis has Jon name "Rast and Karl Tanner" as the
+    // mutineers who would betray the Watch, reported, not quoted. The books'
+    // Karl is Clubfoot Karl, a record of his own (#1638); A Dance with
+    // Dragons' Bran I (chapter 276), the chapter these episodes adapt for
+    // the mutineers' end, only orders him.
+    {
+      id: 'karl-tanner',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 34,
+      revealedAtChapter: 276,
+      name: { it: 'Karl Tanner', en: 'Karl Tanner' },
+      summary: {
+        it: 'Un confratello dei Guardiani della notte venuto dai bassifondi di Approdo del Re, a capo degli ammutinati che tengono la Fortezza di Craster.',
+        en: 'A brother of the Night’s Watch from the slums of King’s Landing, at the head of the mutineers who hold Craster’s Keep.',
+      },
+      visual: { art: 'karl-tanner', tint: 'red' },
+    },
+    // Books: Bran IV (site chapter 200), Jojen asks, "This ... Coldhands?",
+    // and Gilly answers that it was not his true name, only what she and
+    // Sam called him (A Wiki of Ice and Fire, Coldhands, quotes cited to
+    // Chapter 56). He saves Sam and Gilly unnamed in Samwell III (190), a
+    // floor. The show has no Coldhands; episode 30, which adapts Bran IV,
+    // only orders him.
+    {
+      id: 'coldhands',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 30,
+      revealedAtChapter: 200,
+      name: { it: 'Manifredde', en: 'Coldhands' },
+      summary: {
+        it: 'Un cavaliere vestito di nero, dalle mani gelide, che salva Samwell Tarly e Gilly oltre la Barriera.',
+        en: 'A rider in black with ice-cold hands who saves Samwell Tarly and Gilly beyond the Wall.',
+      },
+      visual: { art: 'coldhands', tint: 'ice' },
+    },
+    // Books: Samwell V (site chapter 222), Ser Denys Mallister tells Sam
+    // that "Cotter Pyke was raping and murdering when he was still half a
+    // boy" (A Wiki of Ice and Fire, Cotter Pyke, quotes cited to Chapter
+    // 78). Owner check: he first appears in Samwell IV (219), where the
+    // synopsis has Pyp suggest Sam win over "Ser Denys or Cotter Pyke",
+    // reported, not quoted; Jon X (217) has Mance say his name with him off
+    // the page. The show has no Cotter Pyke in season 4; episode 40 only
+    // orders him.
+    {
+      id: 'cotter-pyke',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 40,
+      revealedAtChapter: 222,
+      name: { it: 'Cotter Pyke', en: 'Cotter Pyke' },
+      summary: {
+        it: 'Il comandante del Forte Orientale, all’estremità est della Barriera.',
+        en: 'The commander of Eastwatch-by-the-Sea, at the eastern end of the Wall.',
+      },
+      visual: { art: 'cotter-pyke', tint: 'teal' },
+    },
+    // Show: "The Children" (episode 40), Bran crawls to the old man in the
+    // roots and asks if he is the Three-Eyed Raven of his visions, and he
+    // says he is (Game of Thrones Wiki, synopsis; reported, an owner check).
+    // Books: the three-eyed crow of Bran's dreams is met in the flesh only
+    // in A Dance with Dragons, past the stage (#852). Bran II (chapter 285)
+    // takes Bran to him, naming him in narration; no quote read says the
+    // name there, so the gate takes the safe later Bran III (chapter 306),
+    // where he teaches Bran (unverified). The books never call him a raven
+    // and the show never a crow, so the record keeps the books' name and an
+    // episode reader gets the show's (`episodeName`, past the last
+    // chapter).
+    {
+      id: 'three-eyed-crow',
+      kind: 'character',
+      episodeName: {
+        name: { it: 'Corvo con tre occhi', en: 'Three-Eyed Raven' },
+        chapter: 345,
+      },
+      revealedAtEpisode: 40,
+      revealedAtChapter: 306,
+      name: { it: 'Corvo con tre occhi', en: 'Three-Eyed Crow' },
+      summary: {
+        it: 'Un vecchio che vive tra le radici di un albero-diga, in una grotta oltre la Barriera.',
+        en: 'An old man who lives among the roots of a weirwood, in a cave beyond the Wall.',
+      },
+      visual: { art: 'three-eyed-crow', tint: 'ivory' },
     },
   ],
 }
