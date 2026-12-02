@@ -399,8 +399,10 @@ function land(at: MapPoint, ...pieces: Run[]): RegionDrawing {
  * typecheck. The sea first, so the land is drawn over its edges.
  */
 export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
-  // The Shivering Sea, the Narrow Sea with the Stepstones, the Sea of Dorne,
-  // and the Summer Sea south of Dorne to Valyria.
+  // Every sea in the box, coast to coast and out to its edges: the Sunset
+  // Sea, the Shivering Sea, the Narrow Sea with the Stepstones, the Sea of
+  // Dorne and the Summer Sea. It follows the coasts all round, so no seam
+  // of it runs through open water.
   'the-seas': {
     kind: 'sea',
     shapes: [
@@ -409,7 +411,13 @@ export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
           run('357 0, 1600 0, 1600 203'),
           back(ESSOS_NORTH),
           ESSOS_WEST,
-          run('691 800, 136 800'),
+          ESSOS_SOUTH,
+          run('1600 800, 0 800, 0 0'),
+          BEYOND_WEST,
+          NORTH_WEST,
+          RIVER_COAST,
+          WEST_COAST,
+          REACH_COAST,
           DORNE_SOUTH,
           back(DORNE_NORTH),
           back(STORM_COAST),
