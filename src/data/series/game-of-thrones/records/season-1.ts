@@ -4380,8 +4380,10 @@ export const season1: ThronesSaga = {
         { episode: 6, chapter: 41, value: 'alive' },
         // Stage 4 (#1747): held in a cell of the Red Keep from his arrest at
         // the wedding feast (episode 32, chapter 204) until Jaime frees him
-        // (episode 40, chapter 221).
-        { episode: 32, chapter: 204, value: 'imprisoned' },
+        // (episode 40, chapter 221). He is held for trial and then for his
+        // execution, never serving a sentence of prison, so the step is
+        // `captured` throughout (#1771, `CharacterStatus`).
+        { episode: 32, chapter: 204, value: 'captured' },
         { episode: 40, chapter: 221, value: 'alive' },
       ],
     },
