@@ -22136,7 +22136,7 @@ const eyrie4 = {
     type: { en: 'Stark girl', it: 'Ragazza Stark' },
     summary: {
       en: 'The Stark girl he took from the city. He tells her Tyrion is innocent, that her necklace carried the poison, and that the king’s death was a gift to his new friends.',
-      it: 'La ragazza Stark che ha portato via dalla città. Le dice che Tyrion è innocente, che il veleno era nella sua collana e che la morte del re è stata un dono ai suoi nuovi amici.',
+      it: 'La ragazza Stark che ha portato via dalla città. Le dice che Tyrion è innocente, che il veleno era nella collana di lei e che la morte del re è stata un dono ai suoi nuovi amici.',
     },
   },
   // Petyr, the show: "First of His Name" (35).
@@ -22145,7 +22145,7 @@ const eyrie4 = {
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
       en: 'The lady of the Eyrie, who weds him at once. She reminds him that she poisoned her husband, Jon Arryn, at his word, and wrote to Catelyn to blame the Lannisters.',
-      it: 'La signora del Nido dell’Aquila, che lo sposa subito. Gli ricorda di aver avvelenato il marito, Jon Arryn, su sua richiesta, e di aver scritto a Catelyn per dare la colpa ai Lannister.',
+      it: 'La signora del Nido dell’Aquila, che lo sposa subito. Gli ricorda di aver avvelenato il marito, Jon Arryn, su richiesta di Petyr, e di aver scritto a Catelyn per dare la colpa ai Lannister.',
     },
   },
   petSansaAlayne: {
@@ -22170,7 +22170,7 @@ const eyrie4 = {
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
       en: 'The lady of the Eyrie, who comes to his tower in the Fingers and insists on marrying him there. She wants another child by him.',
-      it: 'La signora del Nido dell’Aquila, che raggiunge la sua torre alle Dita e pretende di sposarlo lì. Vuole un altro figlio da lui.',
+      it: 'La signora del Nido dell’Aquila, che raggiunge la torre di Petyr alle Dita e pretende di sposarlo lì. Vuole un altro figlio da lui.',
     },
   },
   petSansaStone: {
@@ -22203,7 +22203,7 @@ const eyrie4 = {
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
       en: 'His wife, who threatens Sansa at the Moon Door. He tells her he has only ever loved her sister, Catelyn, then pushes Lysa through it, and she dies.',
-      it: 'Sua moglie, che minaccia Sansa alla Porta della Luna. Lui le dice di aver amato una sola donna, sua sorella Catelyn, e spinge di sotto Lysa, che muore.',
+      it: 'Sua moglie, che minaccia Sansa alla Porta della Luna. Lui le dice di aver amato una sola donna, la sorella di lei, Catelyn, e spinge di sotto Lysa, che muore.',
     },
   },
   petSansaKiss: {
@@ -22279,7 +22279,7 @@ const eyrie4 = {
     type: { en: 'Husband', it: 'Marito' },
     summary: {
       en: 'The man she has loved since they were young. She weds him at once, reminding him that she poisoned Jon Arryn at his word and wrote to Catelyn to blame the Lannisters.',
-      it: 'L’uomo che ama da quando erano ragazzi. Lo sposa subito, ricordandogli di aver avvelenato Jon Arryn su sua richiesta e di aver scritto a Catelyn per dare la colpa ai Lannister.',
+      it: 'L’uomo che ama da quando erano ragazzi. Lo sposa subito, ricordandogli di aver avvelenato Jon Arryn su richiesta di lui e di aver scritto a Catelyn per dare la colpa ai Lannister.',
     },
   },
   lysSansaJealous: {
@@ -22305,7 +22305,7 @@ const eyrie4 = {
     type: { en: 'Husband', it: 'Marito' },
     summary: {
       en: 'The man she has loved since they were young. She comes to his tower and insists they wed there, and wants another child by him.',
-      it: 'L’uomo che ama da quando erano ragazzi. Raggiunge la sua torre e pretende che si sposino lì, e vuole un altro figlio da lui.',
+      it: 'L’uomo che ama da quando erano ragazzi. Raggiunge la torre di Petyr e pretende che si sposino lì, e vuole un altro figlio da lui.',
     },
   },
   lysSansaHidden: {
