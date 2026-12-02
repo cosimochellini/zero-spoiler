@@ -1,7 +1,7 @@
 import { isDeepStrictEqual } from 'node:util'
 import { describe, expect, it } from 'vitest'
 
-import { MAP as THRONES_MAP } from '~/components/maps/game-of-thrones'
+import { THRONES_MAP } from '~/components/maps/game-of-thrones'
 import { drawnRegionsOf } from '~/components/mapWorld'
 import { sourceOf } from '~/data/reveal'
 import { descriptionOf } from '~/data/series'
