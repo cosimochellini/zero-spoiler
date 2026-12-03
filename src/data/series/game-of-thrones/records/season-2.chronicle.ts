@@ -2776,8 +2776,8 @@ export const season2Chronicles = {
       [40, 219],
       { it: 'Due bambini', en: 'Two boys' },
       {
-        it: 'Gilly è tornata a Castello Nero con [[samwell-tarly|Sam]]. [[dalla|Dalla]] è morta di parto durante l’attacco di [[stannis-baratheon|Stannis]] ai bruti, e ora Gilly allatta il figlio di Dalla insieme al proprio. [[val|Val]], sorella di Dalla, vorrebbe portare il neonato da [[mance-rayder|Mance]], ma solo maestro [[aemon|Aemon]] può vedere il re prigioniero. Sam pensa di mandare Gilly e il bambino di lei a Collina del Corno, con una lettera in cui Sam si dichiara padre del bambino.',
-        en: 'Gilly is back at Castle Black with [[samwell-tarly|Sam]]. [[dalla|Dalla]] died giving birth during [[stannis-baratheon|Stannis]]’s attack on the wildlings, and Gilly now nurses Dalla’s son as well as her own. [[val|Val]], Dalla’s sister, wants to take the baby to [[mance-rayder|Mance]], but only Maester [[aemon|Aemon]] may see the captive king. Sam thinks of sending Gilly and her son to Horn Hill, with a letter claiming that Sam fathered the boy.',
+        it: 'Gilly è tornata a Castello Nero con [[samwell-tarly|Sam]]. [[dalla|Dalla]] è morta di parto durante l’attacco di [[stannis-baratheon|Stannis]] ai bruti, e ora Gilly allatta il figlio di Dalla insieme al proprio. [[val|Val]], sorella di Dalla, vorrebbe portare il neonato da [[mance-rayder|Mance]], ma solo maestro [[aemon|Aemon]] può vedere il re prigioniero. Sam pensa di mandare Gilly e il bambino di lei a Collina del Corno, con una lettera in cui Sam si dichiara padre del figlio di Gilly.',
+        en: 'Gilly is back at Castle Black with [[samwell-tarly|Sam]]. [[dalla|Dalla]] died giving birth during [[stannis-baratheon|Stannis]]’s attack on the wildlings, and Gilly now nurses Dalla’s son as well as her own. [[val|Val]], Dalla’s sister, wants to take the baby to [[mance-rayder|Mance]], but only Maester [[aemon|Aemon]] may see the captive king. Sam thinks of sending Gilly and her son to Horn Hill, with a letter claiming that Sam fathered her son.',
       },
     ),
   ],
