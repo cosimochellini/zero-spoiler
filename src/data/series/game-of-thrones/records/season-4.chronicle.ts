@@ -133,8 +133,8 @@ export const season4Chronicles = {
       [34, 276],
       { it: 'Il teschio di Mormont', en: 'Mormont’s skull' },
       {
-        it: 'Alla Fortezza di Craster gli ammutinati mangiano le scorte di Craster e abusano delle sue mogli. Karl, un sicario di Approdo del Re prima di prendere il nero, beve vino dal teschio del Lord Comandante [[jeor-mormont|Jeor Mormont]] e si vanta del proprio passato. Una delle mogli di Craster porta l’ultimo figlio maschio come dono agli dèi, e Karl fa lasciare il neonato nella neve da [[rast|Rast]]. Poi gli ammutinati catturano [[bran-stark|Bran]] e i suoi compagni. Karl minaccia di uccidere i Reed finché Bran non rivela chi è.',
-        en: 'At Craster’s Keep the mutineers eat Craster’s stores and abuse his wives. Karl, a hired killer in King’s Landing before he took the black, drinks wine from the skull of Lord Commander [[jeor-mormont|Jeor Mormont]] and boasts of his past. One of Craster’s wives brings the last son as a gift to the gods, and Karl has [[rast|Rast]] leave the baby in the snow. Then the mutineers catch [[bran-stark|Bran]] and his companions. Karl threatens to kill the Reeds until Bran says who he is.',
+        it: 'Alla Fortezza di Craster gli ammutinati mangiano le scorte di Craster e abusano delle sue mogli. Karl, un sicario di Approdo del Re prima di prendere il nero, beve vino dal teschio del Lord Comandante [[jeor-mormont|Jeor Mormont]] e si vanta del proprio passato. Una delle mogli di Craster porta l’ultimo figlio maschio come dono agli dèi, e Karl fa lasciare il neonato all’aperto da [[rast|Rast]]. Poi gli ammutinati catturano [[bran-stark|Bran]] e i suoi compagni. Karl minaccia di uccidere i Reed finché Bran non rivela chi è.',
+        en: 'At Craster’s Keep the mutineers eat Craster’s stores and abuse his wives. Karl, a hired killer in King’s Landing before he took the black, drinks wine from the skull of Lord Commander [[jeor-mormont|Jeor Mormont]] and boasts of his past. One of Craster’s wives brings the last son as a gift to the gods, and Karl has [[rast|Rast]] leave the baby out on open ground. Then the mutineers catch [[bran-stark|Bran]] and his companions. Karl threatens to kill the Reeds until Bran says who he is.',
       },
     ),
     onScreen(
@@ -164,7 +164,7 @@ export const season4Chronicles = {
         en: 'The commander of Eastwatch',
       },
       {
-        it: 'Cotter Pyke comanda il Forte Orientale. Nell’elezione del nuovo Lord Comandante è uno dei due candidati più votati, insieme a un rivale della Torre delle Ombre che detesta, e la loro divisione fa guadagnare voti a [[janos-slynt|Janos Slynt]]. [[samwell-tarly|Sam]] incontra Cotter, che sa di non poter vincere e dice di candidarsi solo per sbarrare la strada al rivale. Cotter è d’accordo che Janos sarebbe una pessima scelta. Facendo leva sull’odio di Cotter per il rivale, Sam lo convince a sostenere [[jon-snow|Jon]].',
+        it: 'Cotter Pyke comanda il Forte Orientale. Nell’elezione del nuovo Lord Comandante è uno dei due candidati più votati, insieme a un rivale della Torre delle Ombre, che Cotter detesta, e la loro divisione fa guadagnare voti a [[janos-slynt|Janos Slynt]]. [[samwell-tarly|Sam]] incontra Cotter, che sa di non poter vincere e dice di candidarsi solo per sbarrare la strada al rivale. Cotter è d’accordo che Janos sarebbe una pessima scelta. Facendo leva sull’odio di Cotter per il rivale, Sam lo convince a sostenere [[jon-snow|Jon]].',
         en: 'Cotter Pyke commands Eastwatch-by-the-Sea. In the choosing of a new Lord Commander he is one of the two leading candidates, with a rival from the Shadow Tower whom he hates, and their split lets [[janos-slynt|Janos Slynt]] gain votes. [[samwell-tarly|Sam]] meets Cotter, who knows he will not be chosen and says he stands only to keep his rival out. Cotter agrees that Janos would be a bad choice. Playing on Cotter’s hatred of the rival, Sam persuades Cotter to back [[jon-snow|Jon]].',
       },
     ),

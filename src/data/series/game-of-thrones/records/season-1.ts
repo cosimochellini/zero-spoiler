@@ -3709,7 +3709,15 @@ export const season1: ThronesSaga = {
         it: 'È il sesto cucciolo della cucciolata, tutto bianco, trovato da Jon in disparte dagli altri. Jon lo tiene per sé.',
         en: 'He is the sixth pup of the litter, all white, found by Jon apart from the others. Jon keeps him for himself.',
       },
-      status: [{ episode: 4, chapter: 6, value: 'alive' }],
+      status: [
+        { episode: 4, chapter: 6, value: 'alive' },
+        // The mutineers at Craster's Keep cage him in "Oathkeeper"
+        // (episode 34), and he gets free and kills Rast in "First of His
+        // Name" (episode 35). The show's alone; Jon XII (chapter 223), which
+        // episode 35 lists for his return to Jon, only orders them.
+        { episode: 34, chapter: 223, source: 'episode', value: 'captured' },
+        { episode: 35, chapter: 223, source: 'episode', value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 4,

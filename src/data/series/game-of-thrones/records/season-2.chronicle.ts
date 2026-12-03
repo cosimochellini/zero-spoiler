@@ -612,8 +612,8 @@ export const season2Chronicles = {
       [32, 207],
       { it: 'Roghi sulla spiaggia', en: 'Fires on the beach' },
       {
-        it: 'Sulla spiaggia di Roccia del Drago Melisandre brucia vive tre persone come offerta al Signore della Luce, tra loro il fratello della regina [[selyse-baratheon|Selyse]], messo a morte per la sua mancanza di fede. [[davos-seaworth|Davos]] guarda disgustato. A cena Selyse suggerisce che Melisandre parli alla principessa [[shireen-baratheon|Shireen]]. Melisandre dice a Shireen che la Fede dei Sette è una menzogna: esistono solo due dèi, il Signore della Luce e il Grande Altro, e l’unico inferno è quello in cui vivono.',
-        en: 'On the beach of Dragonstone, Melisandre burns three people alive as an offering to the Lord of Light, among them the brother of Queen [[selyse-baratheon|Selyse]], put to death for his lack of faith. [[davos-seaworth|Davos]] watches in disgust. At dinner Selyse suggests that Melisandre speak to Princess [[shireen-baratheon|Shireen]]. Melisandre tells Shireen that the Faith of the Seven is a lie: there are only two gods, the Lord of Light and the Great Other, and the only hell is the one they live in.',
+        it: 'Sulla spiaggia di Roccia del Drago Melisandre brucia vive tre persone come offerta al Signore della Luce, tra loro il fratello della regina [[selyse-baratheon|Selyse]], messo a morte per la sua mancanza di fede. [[davos-seaworth|Davos]] guarda disgustato. A cena Selyse suggerisce che Melisandre parli alla principessa [[shireen-baratheon|Shireen]]. Melisandre dice a Shireen che la Fede dei Sette è una menzogna: esistono solo due dèi, il Signore della Luce e il Grande Altro, e l’unico inferno è questo mondo, quello in cui vivono i vivi, adesso.',
+        en: 'On the beach of Dragonstone, Melisandre burns three people alive as an offering to the Lord of Light, among them the brother of Queen [[selyse-baratheon|Selyse]], put to death for his lack of faith. [[davos-seaworth|Davos]] watches in disgust. At dinner Selyse suggests that Melisandre speak to Princess [[shireen-baratheon|Shireen]]. Melisandre tells Shireen that the Faith of the Seven is a lie: there are only two gods, the Lord of Light and the Great Other, and the only hell is this world, the one the living are in now.',
       },
     ),
     inBooks(
@@ -2768,8 +2768,8 @@ export const season2Chronicles = {
       [39, 208],
       { it: 'Di nuovo da Sam', en: 'Back to Sam' },
       {
-        it: 'Gilly passa inosservata accanto all’accampamento dei bruti e arriva a Castello Nero, dove supplica di essere fatta entrare. [[pypar|Pyp]] rifiuta finché [[samwell-tarly|Sam]] non gli urla di aprire. Sam promette che la seguirà ovunque andrà. Quando i bruti attaccano, Sam nasconde Gilly e il bambino in un magazzino; Gilly gli fa promettere che non morirà, e i due si baciano. Durante la battaglia [[janos-slynt|Janos Slynt]] si nasconde nello stesso magazzino. Al mattino Sam torna da Gilly, come aveva promesso.',
-        en: 'Gilly slips past the wildlings’ camp to Castle Black and begs at the gate to be let in. [[pypar|Pyp]] refuses until [[samwell-tarly|Sam]] shouts at him to open it. Sam promises to go wherever she goes. When the wildlings attack, Sam hides Gilly and the baby in a storeroom; she makes Sam promise not to die, and they kiss. During the battle [[janos-slynt|Janos Slynt]] hides in the same storeroom. In the morning Sam comes back to Gilly, as he promised.',
+        it: 'Gilly passa inosservata accanto all’accampamento dei bruti e arriva a Castello Nero, dove supplica di essere fatta entrare. [[pypar|Pyp]] rifiuta finché [[samwell-tarly|Sam]] non gli urla di aprire. Sam promette che la seguirà ovunque andrà. Quando i bruti attaccano, Sam nasconde Gilly e il bambino in un magazzino; Gilly gli fa promettere che non morirà, e i due si baciano. Durante la battaglia [[janos-slynt|Janos Slynt]] si nasconde nello stesso magazzino. Finita la battaglia Sam torna da Gilly, come aveva promesso.',
+        en: 'Gilly slips past the wildlings’ camp to Castle Black and begs at the gate to be let in. [[pypar|Pyp]] refuses until [[samwell-tarly|Sam]] shouts at him to open it. Sam promises to go wherever she goes. When the wildlings attack, Sam hides Gilly and the baby in a storeroom; she makes Sam promise not to die, and they kiss. During the battle [[janos-slynt|Janos Slynt]] hides in the same storeroom. After the battle Sam comes back to Gilly, as he promised.',
       },
     ),
     inBooks(
@@ -3014,7 +3014,7 @@ export const season2Chronicles = {
       { it: 'Città della Talpa', en: 'Mole’s Town' },
       {
         it: 'A sud della Barriera [[tormund|Tormund]] rimprovera Ygritte di non aver finito [[jon-snow|Jon]]. Li raggiunge una banda di Thenn che arrostisce carne umana. I predoni di Tormund e i Thenn massacrano un villaggio e mandano un ragazzo a Castello Nero a raccontarlo. Poi piombano su Città della Talpa e uccidono chiunque incontrino. Ygritte trova [[gilly|Gilly]] nascosta con il bambino, le fa cenno di stare zitta e risparmia entrambi.',
-        en: 'South of the Wall, [[tormund|Tormund]] chides Ygritte for not finishing off [[jon-snow|Jon]]. A band of Thenns joins them, roasting human flesh. Tormund’s raiders and the Thenns massacre a village and send a boy to Castle Black to tell of it. Then they fall on Mole’s Town and kill everyone in their path. Ygritte finds [[gilly|Gilly]] hiding with her baby, tells Gilly to keep quiet, and leaves them both alive.',
+        en: 'South of the Wall, [[tormund|Tormund]] chides Ygritte for not finishing off [[jon-snow|Jon]]. A band of Thenns joins them, roasting human flesh. Tormund’s raiders and the Thenns massacre a village and send a boy to Castle Black to tell of it. Then they fall on Mole’s Town and kill everyone in their path. Ygritte finds [[gilly|Gilly]] hiding with her baby, urges Gilly to keep quiet, and leaves them both alive.',
       },
     ),
     onScreen(
@@ -3029,7 +3029,7 @@ export const season2Chronicles = {
       [39, 199],
       { it: 'Fuoco sulla scala', en: 'Fire on the stair' },
       {
-        it: 'Ygritte è con i predoni di [[styr|Styr]] quando attaccano Castello Nero da sud. [[jon-snow|Jon]], che tira da un tetto, la tiene sotto tiro ma non riesce a scoccare. [[donal-noye|Donal Noye]] fa saltare i barili sistemati lungo la parte bassa della scala, e la scala e un pezzo della Barriera seppelliscono il Magnar e i suoi uomini. Tra le macerie Jon trova Ygritte, trafitta al petto dal dardo di una balestra che non era la sua. Ygritte muore tra le braccia di Jon.',
+        it: 'Ygritte è con i predoni di [[styr|Styr]] quando attaccano Castello Nero da sud. [[jon-snow|Jon]], che tira da un tetto, la tiene sotto tiro ma non riesce a scoccare. [[donal-noye|Donal Noye]] fa saltare i barili sistemati lungo la parte bassa della scala, e la scala e un pezzo della Barriera seppelliscono il Magnar e i suoi uomini. Tra le macerie Jon trova Ygritte, trafitta al petto da un dardo di balestra scoccato da qualcun altro. Ygritte muore tra le braccia di Jon.',
         en: 'Ygritte is with [[styr|Styr]]’s raiders when they attack Castle Black from the south. [[jon-snow|Jon]], shooting from a rooftop, has her in his sights but cannot loose. [[donal-noye|Donal Noye]] sets off the kegs placed along the lower stair, and the stair and a slab of the Wall bury the Magnar and his men. Amid the wreckage Jon finds Ygritte, shot through the chest with a crossbow by someone else. Ygritte dies in Jon’s arms.',
       },
     ),

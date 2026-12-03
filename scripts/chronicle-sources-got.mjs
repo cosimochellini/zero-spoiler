@@ -8614,7 +8614,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '40:217': {
       source: TORMUND_AWOIAF,
-      note: 'Books only: A Wiki of Ice and Fire’s Tormund page (cached), A Storm of Swords section: the first to greet Jon, bringing him to Mance’s tent and defending his right to speak, the threat to have Tormund blow the Horn of Winter, the triple line of spearmen broken on the flank by Stannis’s knights, his escape. Jon X (site 217), cached synopsis, agrees on the parley and the attack. Episode 40, which adapts Jon X, orders it.',
+      note: 'Books only: A Wiki of Ice and Fire’s Tormund page (cached), A Storm of Swords section: the first to greet Jon, bringing him to Mance’s tent and defending his right to speak, the threat to have Tormund blow the Horn of Winter, the triple line of spearmen broken on the flank by Stannis’s knights. His escape is left out: the page cites it to Jon XI (site 220), past the pin. Jon X (site 217), cached synopsis, agrees on the parley and the attack. Episode 40, which adapts Jon X, orders it.',
     },
   },
   'orell': {

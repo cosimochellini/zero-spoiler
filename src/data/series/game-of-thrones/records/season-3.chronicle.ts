@@ -1130,8 +1130,8 @@ export const season3Chronicles = {
       [40, 217],
       { it: 'Tre file di lance', en: 'Three lines of spears' },
       {
-        it: 'Quando [[jon-snow|Jon]] arriva a trattare con [[mance-rayder|Mance]], Tormund è il primo ad accoglierlo. Tormund porta Jon alla tenda di Mance e difende il diritto di Jon a parlare. Mance minaccia di far suonare a Tormund il Corno dell’Inverno e di far crollare la Barriera. Poi i cavalieri di [[stannis-baratheon|Stannis]] piombano sull’accampamento. Tormund guida contro di loro tre file di lancieri, ma i cavalieri li prendono sul fianco e le file si spezzano. Tormund sfugge alla cattura.',
-        en: 'When [[jon-snow|Jon]] comes to treat with [[mance-rayder|Mance]], Tormund is the first to greet him. Tormund brings Jon to Mance’s tent and stands up for Jon’s right to speak. Mance threatens to have Tormund blow the Horn of Winter and bring down the Wall. Then [[stannis-baratheon|Stannis]]’s knights fall on the camp. Tormund leads three lines of spearmen against them, but the knights strike their flank and the lines break. Tormund escapes capture.',
+        it: 'Quando [[jon-snow|Jon]] arriva a trattare con [[mance-rayder|Mance]], Tormund è il primo ad accoglierlo. Tormund porta Jon alla tenda di Mance e difende il diritto di Jon a parlare. Mance minaccia di far suonare a Tormund il Corno dell’Inverno e di far crollare la Barriera. Poi i cavalieri di [[stannis-baratheon|Stannis]] piombano sull’accampamento. Tormund guida contro di loro tre file di lancieri, ma i cavalieri li prendono sul fianco e le file si spezzano.',
+        en: 'When [[jon-snow|Jon]] comes to treat with [[mance-rayder|Mance]], Tormund is the first to greet him. Tormund brings Jon to Mance’s tent and stands up for Jon’s right to speak. Mance threatens to have Tormund blow the Horn of Winter and bring down the Wall. Then [[stannis-baratheon|Stannis]]’s knights fall on the camp. Tormund leads three lines of spearmen against them, but the knights strike their flank and the lines break.',
       },
     ),
   ],
@@ -1214,8 +1214,8 @@ export const season3Chronicles = {
       [39, 199],
       { it: 'La parte bassa della scala', en: 'The lower stair' },
       {
-        it: 'Styr guida i suoi Thenn e gli altri predoni contro Castello Nero da sud. [[donal-noye|Donal Noye]] e [[jon-snow|Jon]] lo hanno fortificato come potevano. Durante lo scontro Jon vede il Magnar scalare la barricata. I difensori intrappolano Styr e i Thenn tra due fuochi sulla scala, e un pezzo della Barriera crolla sulla parte bassa, seppellendo Styr e i suoi uomini. Nello stesso attacco [[ygritte|Ygritte]] muore, colpita da un dardo.',
-        en: 'Styr leads his Thenns and the other raiders against Castle Black from the south. [[donal-noye|Donal Noye]] and [[jon-snow|Jon]] have fortified it as well as they could. In the fighting Jon sees the Magnar climbing the barricade. The defenders trap Styr and his Thenns between fires on the stair, and part of the Wall comes down on its lower third, burying Styr and his men. In the same attack [[ygritte|Ygritte]] is killed by a crossbow bolt.',
+        it: 'Styr guida i suoi Thenn e gli altri predoni contro Castello Nero da sud. [[donal-noye|Donal Noye]] e [[jon-snow|Jon]] lo hanno fortificato come potevano. Durante lo scontro Jon vede il Magnar scalare la barricata. I difensori intrappolano Styr e i Thenn tra due fuochi sulla scala, e un pezzo della Barriera crolla sul terzo inferiore della scala, seppellendo Styr e i suoi uomini. Nello stesso attacco [[ygritte|Ygritte]] muore, colpita da un dardo.',
+        en: 'Styr leads his Thenns and the other raiders against Castle Black from the south. [[donal-noye|Donal Noye]] and [[jon-snow|Jon]] have fortified it as well as they could. In the fighting Jon sees the Magnar climbing the barricade. The defenders trap Styr and his Thenns between fires on the stair, and part of the Wall comes down on the lower third of the stair, burying Styr and his men. In the same attack [[ygritte|Ygritte]] is killed by a crossbow bolt.',
       },
     ),
   ],
@@ -1362,8 +1362,8 @@ export const season3Chronicles = {
       [40, 217],
       { it: 'Re dei giganti', en: 'King of the giants' },
       {
-        it: 'Durante l’attacco a Castello Nero un gigante sfonda il cancello esterno e comincia a sollevarlo. [[grenn|Grenn]] e pochi confratelli tengono contro di lui il cancello interno, e nessuno sopravvive. Il giorno dopo [[mance-rayder|Mance]] chiede a [[jon-snow|Jon]] del gigante che non è più tornato, e dice che si chiamava Mag il Possente, re dei giganti, l’ultimo di una stirpe più antica dei Primi Uomini. Jon risponde che Grenn, che ha fermato Mag, veniva da una fattoria, e i due brindano a entrambi.',
-        en: 'During the attack on Castle Black a giant smashes through the outer gate and begins to lift it. [[grenn|Grenn]] and a few brothers hold the inner gate against him, and none of them survives. The next day [[mance-rayder|Mance]] asks [[jon-snow|Jon]] about the giant who never came back, and says the giant was Mag the Mighty, king of the giants, the last of a line older than the First Men. Jon answers that Grenn, who stopped Mag, came from a farm, and they drink to both.',
+        it: 'Durante l’attacco a Castello Nero un gigante tempesta di pugni il cancello esterno e comincia a sollevarlo. [[grenn|Grenn]] e pochi confratelli tengono contro di lui il cancello interno, e nessuno sopravvive. Il giorno dopo [[mance-rayder|Mance]] chiede a [[jon-snow|Jon]] del gigante che non è più tornato, e dice che si chiamava Mag il Possente, re dei giganti, l’ultimo di una stirpe più antica dei Primi Uomini. Jon risponde che Grenn, che ha fermato Mag, veniva da una fattoria, e i due brindano a entrambi.',
+        en: 'During the attack on Castle Black a giant pounds the outer gate with his fists and begins to lift it. [[grenn|Grenn]] and a few brothers hold the inner gate against him, and none of them survives. The next day [[mance-rayder|Mance]] asks [[jon-snow|Jon]] about the giant who never came back, and says the giant was Mag the Mighty, king of the giants, the last of a line older than the First Men. Jon answers that Grenn, who stopped Mag, came from a farm, and they drink to both.',
       },
     ),
   ],
