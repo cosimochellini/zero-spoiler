@@ -147,8 +147,8 @@ export const season3Chronicles = {
         en: 'A goatherd in the throne room',
       },
       {
-        it: 'Missandei traduce per un capraio che non parla la lingua comune. Davanti a [[daenerys-targaryen|Daenerys]] l’uomo apre un fagotto e mostra le ossa bruciate della figlia di tre anni, uccisa da [[drogon|Drogon]]. Missandei e [[grey-worm|Verme Grigio]] si riuniscono in privato con la regina; Verme Grigio riferisce che Drogon non si vede più da tre giorni. Missandei è presente quando Daenerys porta gli altri due draghi nelle catacombe sotto la città e li incatena.',
-        en: 'Missandei translates for a goatherd who cannot speak the Common Tongue. Before [[daenerys-targaryen|Daenerys]] the man opens a bundle and shows the burned bones of his three-year-old daughter, killed by [[drogon|Drogon]]. Missandei and [[grey-worm|Grey Worm]] meet the queen in private; Grey Worm reports that Drogon has not been seen for three days. Missandei is there when Daenerys leads her other two dragons into the catacombs beneath the city and chains them.',
+        it: 'Missandei traduce per un capraio che non parla la lingua comune. Davanti a [[daenerys-targaryen|Daenerys]] l’uomo apre un fagotto e mostra le ossa bruciate della figlia di tre anni, uccisa da [[drogon|Drogon]]. Missandei e [[grey-worm|Verme Grigio]] si riuniscono in privato con la regina; Verme Grigio riferisce che Drogon non si vede più da tre giorni. Daenerys dice a Missandei e a [[grey-worm|Verme Grigio]] di raggiungerla nelle catacombe sotto la città, dove incatena gli altri due draghi.',
+        en: 'Missandei translates for a goatherd who cannot speak the Common Tongue. Before [[daenerys-targaryen|Daenerys]] the man opens a bundle and shows the burned bones of his three-year-old daughter, killed by [[drogon|Drogon]]. Missandei and [[grey-worm|Grey Worm]] meet the queen in private; Grey Worm reports that Drogon has not been seen for three days. Daenerys tells Missandei and [[grey-worm|Grey Worm]] to make for the catacombs beneath the city, where she chains her other two dragons.',
       },
     ),
     inBooks(
