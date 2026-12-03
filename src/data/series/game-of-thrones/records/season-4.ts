@@ -120,6 +120,7 @@ export const season4: ThronesSaga = {
     // (Game of Thrones Wiki, Karl Tanner and the episode pages).
     'karl-tanner': {
       relationships: season4Relationships['karl-tanner'],
+      chronicle: season4Chronicles['karl-tanner'],
       role: {
         it: 'Capo degli ammutinati alla Fortezza di Craster',
         en: 'Leader of the mutineers at Craster’s Keep',
@@ -150,6 +151,7 @@ export const season4: ThronesSaga = {
     // Chapter 56 and Coldhands).
     'coldhands': {
       relationships: season4Relationships.coldhands,
+      chronicle: season4Chronicles.coldhands,
       role: {
         it: 'Cavaliere vestito di nero oltre la Barriera',
         en: 'Rider in black beyond the Wall',
@@ -177,6 +179,7 @@ export const season4: ThronesSaga = {
     // Chapter 78 and Cotter Pyke).
     'cotter-pyke': {
       relationships: season4Relationships['cotter-pyke'],
+      chronicle: season4Chronicles['cotter-pyke'],
       role: {
         it: 'Comandante del Forte Orientale',
         en: 'Commander of Eastwatch-by-the-Sea',
@@ -203,6 +206,7 @@ export const season4: ThronesSaga = {
     // Bran's party down through the roots to him.
     'three-eyed-crow': {
       relationships: season4Relationships['three-eyed-crow'],
+      chronicle: season4Chronicles['three-eyed-crow'],
       role: {
         it: 'Veggente verde nella grotta oltre la Barriera',
         en: 'Greenseer in the cave beyond the Wall',

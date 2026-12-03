@@ -435,6 +435,46 @@ export const season2Chronicles = {
         en: '[[axell-florent|Axell Florent]] brings [[davos-seaworth|Davos]] up from the dungeon, and before Davos Stannis proclaims that [[alester-florent|Alester Florent]], the Hand he named after the Blackwater, will die for treason. At his bidding, Axell lays out his own plan to attack the island of a lord who has bent the knee to Joffrey. Davos calls it a folly, and Stannis sends the angry Axell out. Then he makes Davos a lord, admiral of the narrow sea and his Hand. [[melisandre|Melisandre]] speaks of the great battle against the cold and the night that never ends, and Stannis has seen men in black on a snowy hill in the flames. She asks him to burn [[edric-storm|Edric Storm]] for the power in a king’s blood. Stannis refuses, and throws three leeches full of the boy’s blood into a brazier, naming Joffrey, Balon Greyjoy and Robb Stark.',
       },
     ),
+    onScreen(
+      [33, 207],
+      { it: 'Il tempo stringe', en: 'Time running out' },
+      {
+        it: 'A Roccia del Drago Stannis viene a sapere che re [[joffrey-baratheon|Joffrey]] è morto. Avverte [[davos-seaworth|Davos]] che il tempo per reclamare il Trono di Spade sta per scadere, se non troveranno un esercito. Davos comincia a prendere lezioni di lettura dalla principessa [[shireen-baratheon|Shireen]], e leggendo pensa a un alleato al di là del Mare Stretto: la Banca di Ferro di Braavos.',
+        en: 'On Dragonstone, Stannis learns that King [[joffrey-baratheon|Joffrey]] is dead. Stannis warns [[davos-seaworth|Davos]] that their time to claim the Iron Throne is running out unless they find an army. Davos begins reading lessons with Princess [[shireen-baratheon|Shireen]], and while reading he thinks of an ally across the Narrow Sea: the Iron Bank of Braavos.',
+      },
+    ),
+    onScreen(
+      [36, 281],
+      { it: 'La Banca di Ferro', en: 'The Iron Bank' },
+      {
+        it: 'Stannis e [[davos-seaworth|Davos]] vanno a Braavos a chiedere alla Banca di Ferro l’oro per la guerra. Il rappresentante della banca li respinge. Davos sostiene che appoggiare Stannis è il modo migliore per la banca di riavere l’oro prestato a [[tywin-lannister|Tywin Lannister]], e la banca accetta di fare il prestito. Con quell’oro Davos riporta [[salladhor-saan|Salladhor Saan]] dalla parte di Stannis.',
+        en: 'Stannis and [[davos-seaworth|Davos]] go to Braavos to ask the Iron Bank for gold to pay for the war. The bank’s representative turns them down. Davos argues that backing Stannis is the bank’s best chance of getting back the gold it lent to [[tywin-lannister|Tywin Lannister]], and the bank agrees to lend. Davos uses the gold to bring [[salladhor-saan|Salladhor Saan]] back to Stannis’s side.',
+      },
+    ),
+    onScreen(
+      [40, 220],
+      { it: 'La carica oltre la Barriera', en: 'The charge beyond the Wall' },
+      {
+        it: 'Stannis e [[davos-seaworth|Davos]] guidano centinaia di cavalieri alla carica contro l’accampamento dei bruti a nord della Barriera, e i bruti, che riposano dopo la battaglia della notte, cedono. [[mance-rayder|Mance]] si arrende ma non si inginocchia. [[jon-snow|Jon]], trovato nell’accampamento, si presenta a Stannis come figlio di [[eddard-stark|Eddard Stark]]. Stannis dice che Eddard era un uomo d’onore e chiede che cosa avrebbe fatto Eddard di Mance. Jon risponde che Eddard lo avrebbe fatto prigioniero e lo avrebbe ascoltato, e insiste perché Stannis bruci i morti.',
+        en: 'Stannis and [[davos-seaworth|Davos]] lead hundreds of knights in a charge on the wildling camp north of the Wall, and the wildlings, resting after the night’s battle, break. [[mance-rayder|Mance]] surrenders but will not kneel. [[jon-snow|Jon]], found in the camp, introduces himself to Stannis as the son of [[eddard-stark|Eddard Stark]]. Stannis calls Eddard an honourable man and asks what Eddard would have done with Mance. Jon answers that Eddard would have taken Mance prisoner and heard him out, and urges Stannis to burn the dead.',
+      },
+    ),
+    inBooks(
+      [33, 207],
+      { it: 'La nave di Edric', en: 'Edric’s ship' },
+      {
+        it: '[[salladhor-saan|Salladhor Saan]] porta notizia delle Nozze Rosse. [[melisandre|Melisandre]] vuole la vita di [[edric-storm|Edric Storm]] per risvegliare il drago di pietra, ma [[davos-seaworth|Davos]] la incalza di domande, e Stannis non decide. Poi Davos annuncia a Stannis che [[joffrey-baratheon|Joffrey]] è morto. Quando Melisandre chiede di nuovo il ragazzo, Davos rivela di aver mandato via Edric su una nave. Quando Stannis sguaina la spada contro Davos, Davos comincia a leggere ad alta voce una lettera dei Guardiani della notte.',
+        en: '[[salladhor-saan|Salladhor Saan]] brings word of the Red Wedding. [[melisandre|Melisandre]] wants [[edric-storm|Edric Storm]]’s life to wake the stone dragon, but [[davos-seaworth|Davos]] questions her, and Stannis does not decide. Then Davos tells Stannis that [[joffrey-baratheon|Joffrey]] is dead. When Melisandre asks again for the boy, Davos reveals that he has sent Edric away on a ship. When Stannis draws his sword on Davos, Davos begins to read out a letter from the Night’s Watch.',
+      },
+    ),
+    inBooks(
+      [40, 220],
+      { it: 'Un’offerta per Jon', en: 'An offer for Jon' },
+      {
+        it: 'I cavalieri di Stannis piombano sui bruti da est e da nord, e [[mance-rayder|Mance]] viene catturato. A Castello Nero [[melisandre|Melisandre]] conduce [[jon-snow|Jon]] da Stannis. Stannis non crede che Jon sia un traditore: conosceva sia [[janos-slynt|Janos Slynt]] sia [[eddard-stark|Ned Stark]]. Offre di legittimare Jon e di farlo lord di Grande Inverno, se Jon accetterà il Signore della Luce come suo dio e brucerà il parco degli dèi di Grande Inverno. Stannis intende insediare i bruti nel Dono e dare in sposa [[val|Val]] a Jon. Jon chiede tempo.',
+        en: 'Stannis’s knights fall on the wildling host from the east and the north, and [[mance-rayder|Mance]] is captured. At Castle Black, [[melisandre|Melisandre]] brings [[jon-snow|Jon]] before Stannis. Stannis does not believe Jon a traitor, for he knew both [[janos-slynt|Janos Slynt]] and [[eddard-stark|Ned Stark]]. Stannis offers to legitimize Jon and make him Lord of Winterfell, if Jon will take the Lord of Light as his god and burn the godswood of Winterfell. Stannis means to settle the wildlings in the Gift and to marry Jon to [[val|Val]]. Jon asks for time.',
+      },
+    ),
   ],
   'melisandre': [
     inBooks(
@@ -566,6 +606,22 @@ export const season2Chronicles = {
       {
         it: '[[stannis-baratheon|Stannis]] ha appena nominato [[davos-seaworth|Davos]] suo Primo Cavaliere e parla di battaglia, quando Melisandre, entrata nella stanza, dice che è la grande battaglia: presto verranno il freddo e la notte senza fine. Westeros deve unirsi sotto Stannis contro colui il cui nome non si può pronunciare. Stannis ha in mano tre sanguisughe gonfie del sangue di [[edric-storm|Edric Storm]]. Melisandre gli dice che quel modo funzionerà e insieme non funzionerà: è meglio dare il ragazzo al fuoco, perché nel sangue di un re c’è potere, e la sua morte risveglierebbe il drago di pietra. Una vita per salvarne migliaia. Stannis non vuole sentirne parlare, e getta le sanguisughe in un braciere una alla volta, nominando Joffrey, Balon Greyjoy e Robb Stark.',
         en: '[[stannis-baratheon|Stannis]] has just named [[davos-seaworth|Davos]] his Hand and speaks of battle when Melisandre, who has come into the room, says it is the great battle: soon comes the cold, and the night that never ends. Westeros must unite under Stannis against the one whose name may not be spoken. Stannis holds three leeches fat with the blood of [[edric-storm|Edric Storm]]. Melisandre tells him this way both will and will not work: the better way is to give the boy to the fire, for there is power in a king’s blood, and his death would wake the stone dragon. One life to save thousands. Stannis will not hear of it, and throws the leeches into a brazier one at a time, naming Joffrey, Balon Greyjoy and Robb Stark.',
+      },
+    ),
+    onScreen(
+      [32, 207],
+      { it: 'Roghi sulla spiaggia', en: 'Fires on the beach' },
+      {
+        it: 'Sulla spiaggia di Roccia del Drago Melisandre brucia vive tre persone come offerta al Signore della Luce, tra loro il fratello della regina [[selyse-baratheon|Selyse]], messo a morte per la sua mancanza di fede. [[davos-seaworth|Davos]] guarda disgustato. A cena Selyse suggerisce che Melisandre parli alla principessa [[shireen-baratheon|Shireen]]. Melisandre dice a Shireen che la Fede dei Sette è una menzogna: esistono solo due dèi, il Signore della Luce e il Grande Altro, e l’unico inferno è questo mondo, quello in cui vivono i vivi, adesso.',
+        en: 'On the beach of Dragonstone, Melisandre burns three people alive as an offering to the Lord of Light, among them the brother of Queen [[selyse-baratheon|Selyse]], put to death for his lack of faith. [[davos-seaworth|Davos]] watches in disgust. At dinner Selyse suggests that Melisandre speak to Princess [[shireen-baratheon|Shireen]]. Melisandre tells Shireen that the Faith of the Seven is a lie: there are only two gods, the Lord of Light and the Great Other, and the only hell is this world, the one the living are in now.',
+      },
+    ),
+    inBooks(
+      [40, 220],
+      { it: 'Davanti al re', en: 'Before the king' },
+      {
+        it: 'Quando [[davos-seaworth|Davos]] annuncia a [[stannis-baratheon|Stannis]] che [[joffrey-baratheon|Joffrey]] è morto, Melisandre dice che sarà incoronato [[tommen-baratheon|Tommen]] e chiede di nuovo a Stannis [[edric-storm|Edric Storm]]. Stannis la avverte che, se si sbaglia, pagherà con la vita. Melisandre è certa che Stannis sia l’eroe di una profezia vecchia di cinquemila anni, ma Edric è partito, e dal volto di Melisandre Davos capisce che le fiamme non lo avevano previsto. A Castello Nero Melisandre va a prendere [[jon-snow|Jon]] nel cortile d’addestramento e lo porta da Stannis, che parla della guerra che Melisandre ha visto nelle fiamme.',
+        en: 'When [[davos-seaworth|Davos]] tells [[stannis-baratheon|Stannis]] that [[joffrey-baratheon|Joffrey]] is dead, Melisandre says that [[tommen-baratheon|Tommen]] will be named king, and asks Stannis again for [[edric-storm|Edric Storm]]. Stannis warns that she will pay with her life if she is wrong. Melisandre is sure that Stannis is the hero of a prophecy five thousand years old, but Edric is gone, and her face shows Davos that her flames did not foresee it. At Castle Black, Melisandre fetches [[jon-snow|Jon]] from the training yard and brings him before Stannis, who speaks of the war Melisandre has seen in her flames.',
       },
     ),
   ],
@@ -715,6 +771,22 @@ export const season2Chronicles = {
       {
         it: '[[axell-florent|Axell Florent]] porta Davos su dalle segrete, prendendo la torcia e lasciando il fratello [[alester-florent|Alester]] al buio. In privato gli dice di aver visto nelle fiamme la vittoria di [[stannis-baratheon|Stannis]], e che farà uccidere Davos se questi non lo aiuterà a diventare Primo Cavaliere. Stannis proclama che Alester morirà per tradimento, e su suo ordine Axell espone il proprio piano per attaccare l’isola di un lord che si è piegato a Joffrey. Davos lo definisce una follia, e Stannis congeda Axell. Poi nomina Davos lord, ammiraglio del Mare Stretto e Primo Cavaliere del re. [[melisandre|Melisandre]] parla della grande battaglia contro il freddo e la notte senza fine, e chiede a Stannis di bruciare [[edric-storm|Edric Storm]]. Lui rifiuta, e brucia invece tre sanguisughe piene del sangue del ragazzo.',
         en: '[[axell-florent|Axell Florent]] brings Davos up from the dungeon, taking the torch and leaving his brother [[alester-florent|Alester]] in the dark. In private he tells Davos he has seen [[stannis-baratheon|Stannis]]’s victory in the flames, and that Axell will have Davos killed if he does not help Axell become Hand. Stannis proclaims that Alester will die for treason, and at his bidding Axell lays out his own plan to attack the island of a lord who has bent the knee to Joffrey. Davos calls it a folly, and Stannis sends Axell out. Then he makes Davos a lord, admiral of the narrow sea and Hand of the King. [[melisandre|Melisandre]] speaks of the great battle against the cold and the night that never ends, and asks Stannis to burn [[edric-storm|Edric Storm]]. He refuses, and burns three leeches full of the boy’s blood instead.',
+      },
+    ),
+    onScreen(
+      [36, 281],
+      { it: 'L’oro di Braavos', en: 'Gold from Braavos' },
+      {
+        it: 'Mentre impara a leggere con la principessa [[shireen-baratheon|Shireen]], Davos ha pensato alla Banca di Ferro di Braavos. Lui e [[stannis-baratheon|Stannis]] vanno a Braavos a chiedere oro. Quando il rappresentante della banca rifiuta, Davos insiste e fa notare che appoggiare Stannis è per la banca la speranza migliore di riavere l’oro prestato a [[tywin-lannister|Tywin Lannister]]. La banca accetta di fare il prestito. Con quell’oro Davos riconquista alla causa di Stannis il proprio vecchio amico [[salladhor-saan|Salladhor Saan]], il pirata.',
+        en: 'Learning to read with Princess [[shireen-baratheon|Shireen]], Davos has thought of the Iron Bank of Braavos. Davos and [[stannis-baratheon|Stannis]] go to Braavos to ask for gold. When the bank’s representative refuses, Davos pleads with him and points out that backing Stannis is the bank’s best hope of recovering the gold it lent to [[tywin-lannister|Tywin Lannister]]. The bank agrees to lend. Davos uses the gold to win back his old friend [[salladhor-saan|Salladhor Saan]], the pirate, for Stannis’s cause.',
+      },
+    ),
+    inBooks(
+      [33, 207],
+      { it: 'Una lettera letta ad alta voce', en: 'A letter read aloud' },
+      {
+        it: 'Davanti a [[stannis-baratheon|Stannis]], Davos chiede a [[melisandre|Melisandre]] perché le serva la vita di [[edric-storm|Edric Storm]] per risvegliare un drago di pietra, e le fa notare che i re maledetti dalle sue sanguisughe sono morti per altre mani. Maestro Pylos, che insegna a Davos a leggere, gli mostra una lettera della Barriera che avverte che i bruti potrebbero conquistarla; Stannis non l’ha mai vista. Da Primo Cavaliere, Davos fa partire Edric su una delle navi di [[salladhor-saan|Salladhor]]. Poi annuncia a Stannis che [[joffrey-baratheon|Joffrey]] è morto e che Edric è partito. Quando Stannis sguaina la spada contro Davos, Davos comincia a leggere la lettera ad alta voce.',
+        en: 'Before [[stannis-baratheon|Stannis]], Davos asks [[melisandre|Melisandre]] why she needs [[edric-storm|Edric Storm]]’s life to wake a stone dragon, and points out that the kings her leeches cursed died by other hands. Maester Pylos, who is teaching Davos to read, shows him a letter from the Wall, warning that the wildlings may take it; Stannis has never seen it. As the King’s Hand, Davos sends Edric away on one of [[salladhor-saan|Salladhor]]’s ships. Then Davos tells Stannis that [[joffrey-baratheon|Joffrey]] is dead and that Edric has been sent away. When Stannis draws his sword on Davos, Davos begins to read out the letter.',
       },
     ),
   ],
@@ -2201,6 +2273,14 @@ export const season2Chronicles = {
         en: 'On the way north through the mountains, Meera tells [[bran-stark|Bran]] a tale of the year of the false spring, naming no names. A little crannogman, on his way home, stopped at a great tourney, where three squires mocked him and knocked him down until a she-wolf rescued him. He refused a pup’s offer of armour, but the next day a mystery knight, the Knight of the Laughing Tree, beat the three knights whose squires had wronged him, asked them only to teach their squires honour, and vanished. What came next, Meera says, is a sadder tale. Bran has never heard it, and the Reeds are surprised.',
       },
     ),
+    onScreen(
+      [40, 344],
+      { it: 'La bambina della grotta', en: 'The girl at the cave' },
+      {
+        it: 'Meera implora [[jojen-reed|Jojen]], malato e allo stremo, di andare avanti, mentre [[bran-stark|Bran]] trova l’albero del cuore che ha visto nelle visioni. I morti sbucano dalla neve, e Meera li combatte mentre [[hodor|Hodor]] è troppo spaventato per farlo. Jojen viene trafitto più volte. Una bambina all’ingresso della grotta dice a Meera di lasciare Jojen, se vuole vivere. Piangendo, Meera taglia la gola al fratello. Nella grotta Meera rimprovera al [[three-eyed-crow|Corvo con tre occhi]] la morte del fratello, e il vecchio risponde che Jojen sapeva che sarebbe morto ed è venuto lo stesso.',
+        en: 'Meera begs [[jojen-reed|Jojen]], sick and failing, to keep going, as [[bran-stark|Bran]] finds the heart tree of his visions. The dead burst from the snow, and Meera fights them while [[hodor|Hodor]] is too frightened to fight. Jojen is stabbed again and again. A girl at the cave mouth tells Meera to leave Jojen if she wants to live. Weeping, Meera cuts her brother’s throat. In the cave Meera reproaches the [[three-eyed-crow|Three-Eyed Raven]] for her brother’s death, and the old man answers that Jojen knew he would die and came anyway.',
+      },
+    ),
   ],
   'jojen-reed': [
     inBooks(
@@ -2292,6 +2372,14 @@ export const season2Chronicles = {
       {
         it: 'Jojen, la sorella [[meera-reed|Meera]], [[bran-stark|Bran]] e [[hodor|Hodor]] si riposano in una vecchia torre di guardia, lontano dagli uomini di ferro e da quelli dei Bolton. Bran dovrebbe esercitarsi nei panni di [[summer-direwolf|Estate]], ma si limita a godersi il lupo. Jojen gli ricorda che lui ed Estate sono due creature diverse, e lo avverte di non trascurare il proprio corpo. Poi dice che è ora di partire per la Barriera: Bran deve trovare il corvo con tre occhi al di là, perché Jojen non ha più niente da insegnargli. Meera preferirebbe restare, ma Bran chiede loro di portarlo dal corvo.',
         en: 'Jojen, his sister [[meera-reed|Meera]], [[bran-stark|Bran]] and [[hodor|Hodor]] are resting in an old watchtower, away from ironmen and Bolton men. Bran is meant to practise tasks in [[summer-direwolf|Summer]]’s skin, but he only enjoys being the wolf. Jojen reminds him that he and Summer are different beings, and warns him not to neglect his own body. Then he says it is time to leave for the Wall: Bran must find the three-eyed crow beyond it, because Jojen can teach him no more. Meera would rather stay, but Bran asks them to take him to the crow.',
+      },
+    ),
+    onScreen(
+      [40, 344],
+      { it: 'Sotto l’albero del cuore', en: 'Beneath the heart tree' },
+      {
+        it: 'Malato e sfinito, Jojen crolla nella neve proprio mentre [[bran-stark|Bran]] scorge l’albero del cuore che ha visto nelle visioni. I morti escono dal ghiaccio e afferrano Jojen per le caviglie. Un non morto trafigge Jojen più volte prima che [[meera-reed|Meera]] riesca a respingerlo. Una bambina all’ingresso della grotta dice a Meera che Jojen è perduto, e Jojen implora la sorella di salvarsi. Meera taglia la gola a Jojen, e la bambina brucia il corpo del ragazzo. Nella grotta il [[three-eyed-crow|Corvo con tre occhi]] dice a Meera che Jojen ha sempre saputo che sarebbe morto per portare lì Bran.',
+        en: 'Sick and exhausted, Jojen collapses in the snow just as [[bran-stark|Bran]] sees the heart tree of his visions. The dead rise from the ice and grab Jojen’s ankles. A wight stabs Jojen again and again before [[meera-reed|Meera]] can drive it off. A girl at the cave mouth tells Meera that Jojen is lost, and Jojen urges his sister to save herself. Meera cuts Jojen’s throat, and the girl burns the body. In the cave the [[three-eyed-crow|Three-Eyed Raven]] tells Meera that Jojen always knew he would die bringing Bran there.',
       },
     ),
   ],
@@ -2522,6 +2610,14 @@ export const season2Chronicles = {
         en: 'Dolorous Edd is among the forty-four survivors of the Fist of the First Men who reach Craster’s Keep. Food is short, and the brothers accuse [[craster|Craster]] of hiding his stores. When Craster goes for [[clubfoot-karl|Clubfoot Karl]], [[dirk|Dirk]] slits Craster’s throat, and [[ollo-lophand|Ollo Lophand]] stabs Lord Commander [[jeor-mormont|Mormont]]. The deserters turn on Craster’s wives. The few still loyal are outnumbered, and Edd gets away with [[grenn|Grenn]] and a few others.',
       },
     ),
+    onScreen(
+      [39, 208],
+      { it: 'La falce', en: 'The scythe' },
+      {
+        it: 'Edd chiede ai suoi amici che l’ultimo di loro a restare vivo bruci gli altri, perché non vuole tornare dopo la morte. La notte dell’attacco [[jon-snow|Jon]] scende a combattere e lascia Edd al comando in cima alla Barriera. Edd fa calare la falce: un’enorme lama appesa a una catena spazza la parete della Barriera e falcia i bruti che si arrampicano. Quando i bruti si ritirano nella foresta, Edd dice che [[mance-rayder|Mance]] stava solo saggiando le difese.',
+        en: 'Edd asks his friends that whichever of them is the last alive burn the others, since he does not want to come back after death. On the night of the attack, [[jon-snow|Jon]] goes down into the fight and leaves Edd in command on top of the Wall. Edd has the scythe dropped: a huge blade on a chain swings along the face of the Wall and mows down the climbing wildlings. As the wildlings pull back into the forest, Edd says that [[mance-rayder|Mance]] was only testing the defences.',
+      },
+    ),
   ],
   'jarman-buckwell': [
     inBooks(
@@ -2704,6 +2800,33 @@ export const season2Chronicles = {
       {
         it: 'Gilly e [[samwell-tarly|Sam]] passano sotto la Barriera al Forte della Notte, dove incontrano [[bran-stark|Bran]] e i suoi compagni, diretti a nord. A Castello Nero maestro [[aemon|Aemon]] è furioso con Sam, che sembra aver infranto i voti portando con sé una donna. Quando Aemon sente che Gilly era una delle mogli di [[craster|Craster]], si addolcisce: ora è una profuga, e deve avere riparo. Gilly resta a Castello Nero con il figlio, mentre Aemon fa mandare tutti i corvi del castello.',
         en: 'Gilly and [[samwell-tarly|Sam]] pass under the Wall at the Nightfort, where they meet [[bran-stark|Bran]] and his companions, bound north. At Castle Black, Maester [[aemon|Aemon]] is furious with Sam, who seems to have broken his vows by bringing a woman. When Aemon hears that Gilly was one of [[craster|Craster]]’s wives, he softens: she is a refugee now, and must be given shelter. Gilly stays at Castle Black with her son, while Aemon has every raven in the castle sent out.',
+      },
+    ),
+    onScreen(
+      [38, 199],
+      {
+        it: 'Il saccheggio di Città della Talpa',
+        en: 'The sack of Mole’s Town',
+      },
+      {
+        it: '[[samwell-tarly|Sam]] ha lasciato Gilly e il suo bambino in una locanda di Città della Talpa, per tenerla al sicuro. Una notte una prostituta litiga con Gilly perché il bambino l’ha svegliata. I bruti piombano sul villaggio, tra loro [[tormund|Tormund]] e [[ygritte|Ygritte]], e uccidono chiunque incontrino. Ygritte trova Gilly nascosta con il bambino e le fa cenno di restare in silenzio, risparmiando entrambi.',
+        en: '[[samwell-tarly|Sam]] has left Gilly and her baby at an inn in Mole’s Town to keep her safe. One night a prostitute quarrels with Gilly because the baby woke her. Wildlings fall on the town, [[tormund|Tormund]] and [[ygritte|Ygritte]] among them, and kill everyone in their path. Ygritte finds Gilly hiding with the baby, urges Gilly to keep quiet, and spares them both.',
+      },
+    ),
+    onScreen(
+      [39, 208],
+      { it: 'Di nuovo da Sam', en: 'Back to Sam' },
+      {
+        it: 'Gilly passa inosservata accanto all’accampamento dei bruti e arriva a Castello Nero, dove supplica di essere fatta entrare. [[pypar|Pyp]] rifiuta finché [[samwell-tarly|Sam]] non gli urla di aprire. Sam promette che la seguirà ovunque andrà. Quando i bruti attaccano, Sam nasconde Gilly e il bambino in un magazzino; Gilly gli fa promettere che non morirà, e i due si baciano. Durante la battaglia [[janos-slynt|Janos Slynt]] si nasconde nello stesso magazzino. Finita la battaglia Sam torna da Gilly, come aveva promesso.',
+        en: 'Gilly slips past the wildlings’ camp to Castle Black and begs at the gate to be let in. [[pypar|Pyp]] refuses until [[samwell-tarly|Sam]] shouts at him to open it. Sam promises to go wherever she goes. When the wildlings attack, Sam hides Gilly and the baby in a storeroom; she makes Sam promise not to die, and they kiss. During the battle [[janos-slynt|Janos Slynt]] hides in the same storeroom. After the battle Sam comes back to Gilly, as he promised.',
+      },
+    ),
+    inBooks(
+      [40, 219],
+      { it: 'Due bambini', en: 'Two boys' },
+      {
+        it: 'Gilly è tornata a Castello Nero con [[samwell-tarly|Sam]]. [[dalla|Dalla]] è morta di parto durante l’attacco di [[stannis-baratheon|Stannis]] ai bruti, e ora Gilly allatta il figlio di Dalla insieme al proprio. [[val|Val]], sorella di Dalla, vorrebbe portare il neonato da [[mance-rayder|Mance]], ma solo maestro [[aemon|Aemon]] può vedere il re prigioniero. Sam pensa di mandare Gilly e il bambino di lei a Collina del Corno, con una lettera in cui Sam si dichiara padre del figlio di Gilly.',
+        en: 'Gilly is back at Castle Black with [[samwell-tarly|Sam]]. [[dalla|Dalla]] died giving birth during [[stannis-baratheon|Stannis]]’s attack on the wildlings, and Gilly now nurses Dalla’s son as well as her own. [[val|Val]], Dalla’s sister, wants to take the baby to [[mance-rayder|Mance]], but only Maester [[aemon|Aemon]] may see the captive king. Sam thinks of sending Gilly and her son to Horn Hill, with a letter claiming that Sam fathered her son.',
       },
     ),
   ],
@@ -2933,6 +3056,30 @@ export const season2Chronicles = {
       {
         it: 'Ygritte raggiunge [[jon-snow|Jon]] mentre lui si ferma a curarsi le ferite, e lo affronta furiosa, con una freccia incoccata. Jon le dice che la ama ancora, ma che lei doveva sapere che non aveva mai smesso di essere leale ai Guardiani della notte. Anche lei lo ama, ma è troppo arrabbiata per il tradimento di lui: mentre Jon fugge a cavallo lo colpisce con tre frecce, e lo guarda andare via con le lacrime agli occhi.',
         en: 'Ygritte catches up with [[jon-snow|Jon]] as he stops to tend his wounds, and confronts him in fury, an arrow nocked. Jon tells her he still loves her, but that she should have known his loyalty to the Night’s Watch was never gone. She loves him too, but she is too angry at his betrayal: as Jon flees on his horse she shoots him three times, and watches him go with tears in her eyes.',
+      },
+    ),
+    onScreen(
+      [38, 199],
+      { it: 'Città della Talpa', en: 'Mole’s Town' },
+      {
+        it: 'A sud della Barriera [[tormund|Tormund]] rimprovera Ygritte di non aver finito [[jon-snow|Jon]]. Li raggiunge una banda di Thenn che arrostisce carne umana. I predoni di Tormund e i Thenn massacrano un villaggio e mandano un ragazzo a Castello Nero a raccontarlo. Poi piombano su Città della Talpa e uccidono chiunque incontrino. Ygritte trova [[gilly|Gilly]] nascosta con il bambino, le fa cenno di stare zitta e risparmia entrambi.',
+        en: 'South of the Wall, [[tormund|Tormund]] chides Ygritte for not finishing off [[jon-snow|Jon]]. A band of Thenns joins them, roasting human flesh. Tormund’s raiders and the Thenns massacre a village and send a boy to Castle Black to tell of it. Then they fall on Mole’s Town and kill everyone in their path. Ygritte finds [[gilly|Gilly]] hiding with her baby, urges Gilly to keep quiet, and leaves them both alive.',
+      },
+    ),
+    onScreen(
+      [39, 199],
+      { it: 'Una freccia pronta', en: 'An arrow ready' },
+      {
+        it: 'Accampata a sud di Castello Nero, Ygritte vuole uccidere [[jon-snow|Jon]] con le proprie mani, e avverte che ha una freccia pronta per chiunque altro ci provi. Quando comincia l’attacco tira sui difensori restando al riparo, e uccide [[pypar|Pyp]] con una freccia nel collo. Nel cortile trova Jon, che ha appena ucciso il Magnar dei Thenn, e gli punta contro l’arco. Jon sorride, e Ygritte esita. Un ragazzo del castello la colpisce vicino al cuore. Ygritte muore tra le braccia di Jon, dicendogli che non avrebbero mai dovuto lasciare la grotta.',
+        en: 'Camped south of Castle Black, Ygritte wants to kill [[jon-snow|Jon]] herself, and warns that she has an arrow ready for anyone else who tries. When the attack begins she shoots defenders from cover, and kills [[pypar|Pyp]] with an arrow through the neck. In the courtyard she finds Jon, who has just killed the Magnar of the Thenns, and draws on him. Jon smiles, and Ygritte hesitates. A boy of the castle shoots her near the heart. Ygritte dies in Jon’s arms, telling him that they should never have left the cave.',
+      },
+    ),
+    inBooks(
+      [39, 199],
+      { it: 'Fuoco sulla scala', en: 'Fire on the stair' },
+      {
+        it: 'Ygritte è con i predoni di [[styr|Styr]] quando attaccano Castello Nero da sud. [[jon-snow|Jon]], che tira da un tetto, la tiene sotto tiro ma non riesce a scoccare. [[donal-noye|Donal Noye]] fa saltare i barili sistemati lungo la parte bassa della scala, e la scala e un pezzo della Barriera seppelliscono il Magnar e i suoi uomini. Tra le macerie Jon trova Ygritte, trafitta al petto da un dardo di balestra scoccato da qualcun altro. Ygritte muore tra le braccia di Jon.',
+        en: 'Ygritte is with [[styr|Styr]]’s raiders when they attack Castle Black from the south. [[jon-snow|Jon]], shooting from a rooftop, has her in his sights but cannot loose. [[donal-noye|Donal Noye]] sets off the kegs placed along the lower stair, and the stair and a slab of the Wall bury the Magnar and his men. Amid the wreckage Jon finds Ygritte, shot through the chest with a crossbow by someone else. Ygritte dies in Jon’s arms.',
       },
     ),
   ],

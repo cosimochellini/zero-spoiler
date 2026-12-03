@@ -153,6 +153,14 @@ const STATUS_STEPS: {
     source: 'episode' as const,
     value: 'captured' as const,
   })),
+  // Ghost, caged at Craster's Keep (#1776).
+  {
+    id: 'ghost-direwolf',
+    episode: 34,
+    chapter: 223,
+    source: 'episode',
+    value: 'captured',
+  },
   {
     id: 'karl-tanner',
     episode: 35,
@@ -186,6 +194,7 @@ const RELEASES: {
     chapter: 276,
     source: 'episode' as const,
   })),
+  { id: 'ghost-direwolf', episode: 35, chapter: 223, source: 'episode' },
 ]
 
 function at(unit: Unit, count: number): Bookmark {
