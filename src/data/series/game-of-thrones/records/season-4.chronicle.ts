@@ -85,6 +85,23 @@ import { inBooks } from './chronicle'
  * after it. Rorge and Biter have no show record (#1490), so the show's 37
  * leaves them unnamed, and the harbour and the Braavosi captain stay
  * unnamed in both media.
+ *
+ * The Dreadfort (#1777) files no new character either: Theon's and Roose's
+ * stories go in `season-1.chronicle.ts`, Ramsay's and Yara's in
+ * `season-2.chronicle.ts`, Myranda's in `season-3.chronicle.ts`. The books
+ * tell the Dreadfort, Theon as Reek and Moat Cailin in A Dance with Dragons,
+ * past the stage (#852), and the raid and Myranda belong to the show alone,
+ * so every show story sits at the Reek chapter that orders it, as the
+ * group's relationships do: Reek I, 284, for the hunt of 32 (Roose's 32 at
+ * Reek II, 292, where the books bring him north); Reek II, 292, for the
+ * bath of 36 and Moat Cailin of 38; The Wayward Bride, 298, for Yara's raid
+ * of 36. Inside the stage the books reach only Jaime IX (216), where the
+ * crown legitimises Ramsay and names Roose Warden of the North, so Roose's
+ * and Ramsay's book stories sit there, at episode 38, the show's
+ * legitimisation (#1788). Moat Cailin opens at 38 (#1741), so the 32 and 36
+ * stories call it the ironborn's stronghold that bars the road north. The
+ * hunted girl, Roose's wife, the man he sends after the Stark boys and
+ * Moat Cailin's commander and his killer stay unnamed (#1788).
  */
 export const season4Chronicles = {
   // King’s Landing (#1771).

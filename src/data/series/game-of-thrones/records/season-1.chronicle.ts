@@ -10298,6 +10298,34 @@ export const season1Chronicles = {
         en: 'Theon wakes on the cross, his trousers bloodied and sewn up. His tormentor eats a sausage and laughs about what he took from him. Theon begs to be killed. He is worth more alive, the young man answers, and gives him a new name: Reek, because he smells. Twice Theon says that his name is Theon Greyjoy, and twice he is beaten. At last he gives in: his name is Reek. His tormentor is [[roose-bolton|Lord Bolton]]’s bastard, [[ramsay-snow|Ramsay Snow]], who sends what he took to Theon’s family at Pyke.',
       },
     ),
+    // Stage 4 (#1777), the show's: "The Lion and the Rose" (32), "The Laws
+    // of Gods and Men" (36) and "The Mountain and the Viper" (38). The books
+    // tell the Dreadfort in A Dance with Dragons, past the stage (#852):
+    // Reek I (284) and Reek II (292) only order them.
+    onScreen(
+      [32, 284],
+      { it: 'Il rasoio', en: 'The razor' },
+      {
+        it: 'Theon, che ora si chiama Reek, serve [[ramsay-snow|Ramsay Snow]] a Forte Terrore. Reek arranca dietro a Ramsay e a [[myranda|Myranda]] mentre danno la caccia a una ragazza nei boschi, e guarda inorridito i cani di Ramsay sbranare la ragazza. Quando [[roose-bolton|Roose Bolton]] torna a casa, Ramsay si fa radere da Reek davanti a Roose, per mostrare che Reek non tradirà mai i Bolton. Reek ammette che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono vivi. Ramsay racconta a Reek che è stato Roose a pugnalare al cuore [[robb-stark|Robb]]. Per un attimo Reek tiene il rasoio alla gola di Ramsay, poi continua a radere Ramsay. Quando Roose manda uno dei propri uomini a cercare i ragazzi, Reek dice che forse sono dal loro fratellastro [[jon-snow|Jon Snow]], al Castello Nero.',
+        en: 'Theon, now called Reek, serves [[ramsay-snow|Ramsay Snow]] at the Dreadfort. Reek limps behind Ramsay and [[myranda|Myranda]] as they hunt a girl through the woods, and watches in horror as Ramsay’s dogs tear the girl apart. When [[roose-bolton|Roose Bolton]] comes home, Ramsay has Reek shave Ramsay in front of Roose, to show that Reek will never betray the Boltons. Reek admits that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are alive. Ramsay tells Reek that it was Roose who stabbed [[robb-stark|Robb]] through the heart. For a moment Reek holds the razor at Ramsay’s throat, then goes on shaving Ramsay. When Roose sends one of his men after the boys, Reek says that they may be with their half-brother [[jon-snow|Jon Snow]] at Castle Black.',
+      },
+    ),
+    onScreen(
+      [36, 292],
+      { it: 'Nel canile', en: 'In the kennels' },
+      {
+        it: 'Theon, ridotto a Reek, dorme nei canili di Forte Terrore quando la sorella [[asha-greyjoy|Yara]] entra nel castello con un gruppo di uomini di ferro per riportare a casa il fratello. Reek non vuole andare: crede che sia un altro tranello di [[ramsay-snow|Ramsay]], e grida di essere Reek, non Theon Greyjoy. Arriva Ramsay con i soldati dei Bolton, e nello scontro Reek morde la mano di Yara e torna a rintanarsi nella gabbia. Ramsay sguinzaglia i cani, e Yara e gli uomini di ferro fuggono senza Theon. Come premio, Ramsay prepara un bagno per Reek e lava Reek di persona. Ramsay ha bisogno di Reek per riprendere agli uomini di ferro la roccaforte che sbarra la strada verso il Nord: Reek dovrà fingersi Theon Greyjoy.',
+        en: 'Theon, as Reek, is sleeping in the kennels of the Dreadfort when his sister [[asha-greyjoy|Yara]] breaks into the castle with a band of ironborn to take her brother home. Reek will not go: he thinks it is another of [[ramsay-snow|Ramsay]]’s tricks, and screams that he is Reek, not Theon Greyjoy. Ramsay arrives with Bolton soldiers, and in the fight Reek bites Yara’s hand and crawls back into his cage. Ramsay looses the dogs, and Yara and the ironborn flee without Theon. As a reward, Ramsay gives Reek a bath and washes Reek in person. Ramsay needs Reek to win back the ironborn’s stronghold that bars the road north: Reek must pretend to be Theon Greyjoy.',
+      },
+    ),
+    onScreen(
+      [38, 292],
+      { it: 'Il principe Theon', en: 'Prince Theon' },
+      {
+        it: '[[ramsay-snow|Ramsay]] assedia Moat Cailin e manda Reek a trattare con la guarnigione degli uomini di ferro, nei panni di Theon Greyjoy, principe delle Isole di Ferro. Al cancello Reek per poco non si tradisce, ma riesce a entrare. Dentro trova cadaveri e uomini malati e sfiniti. Theon dice la verità, che i Bolton lo hanno tenuto prigioniero, e legge le condizioni di Ramsay: chi si arrende potrà tornare a casa sano e salvo. Il comandante chiama Theon un cane bastonato, non un vero uomo di ferro, finché un altro uomo di ferro non uccide il comandante con un’ascia e accetta. Appena la guarnigione si arrende, Ramsay fa scuoiare tutti gli uomini di ferro. Poi Theon segue Ramsay e l’esercito di [[roose-bolton|Roose Bolton]] verso Grande Inverno.',
+        en: '[[ramsay-snow|Ramsay]] lays siege to Moat Cailin and sends Reek in to treat with the ironborn garrison as Theon Greyjoy, Prince of the Iron Islands. Reek nearly gives himself away at the gate, but gets in. Inside are corpses, and sick, exhausted men. Theon truthfully tells them that the Boltons have held him prisoner, and reads Ramsay’s terms: safe passage home for those who surrender. The commander calls Theon a whipped dog, no true ironborn, until another of the ironborn kills the commander with an axe and accepts. Once the garrison surrenders, Ramsay has every man flayed. Then Theon rides with Ramsay and [[roose-bolton|Roose Bolton]]’s army toward Winterfell.',
+      },
+    ),
   ],
   'luwin': [
     inBoth(
@@ -12033,6 +12061,28 @@ export const season1Chronicles = {
         en: 'From a tower of the Twins, Roose watches the Frey men massacre the northern army in its camp. The next morning he and [[walder-frey|Walder Frey]] gloat over their reward: Roose is the new Warden of the North. He worries that [[brynden-tully|Brynden Tully]] escaped, and says that [[robb-stark|Robb]] never once took his advice. Walder asks how Winterfell came to ruin. Roose explains that his own bastard son, [[ramsay-snow|Ramsay Snow]], offered the ironborn Robb’s terms, mercy in exchange for [[theon-greyjoy|Theon Greyjoy]], and that once they handed Theon over, Ramsay showed he has his own way of doing things.',
       },
     ),
+    // Stage 4 (#1777), the show's: "The Lion and the Rose" (32) and "The
+    // Mountain and the Viper" (38). The books bring him north only in Reek II
+    // of A Dance with Dragons (292), past the stage (#852), which orders them.
+    onScreen(
+      [32, 292],
+      { it: 'Un ostaggio prezioso', en: 'A valuable hostage' },
+      {
+        it: 'Roose torna a Forte Terrore con la nuova moglie e una parte dell’esercito. È stato nominato Protettore del Nord, ma [[tywin-lannister|Tywin Lannister]] non dà a Roose alcun aiuto per riprendere il Nord agli uomini di ferro, e Roose contava di scambiare [[theon-greyjoy|Theon Greyjoy]] con la roccaforte che gli uomini di ferro tengono sulla strada verso il Nord. Roose è furioso quando scopre che il figlio bastardo [[ramsay-snow|Ramsay]] ha torturato e mutilato un ostaggio così prezioso. Ramsay dimostra che Theon, ora chiamato Reek, obbedisce a Ramsay in tutto, e Reek ammette che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono vivi. Roose manda uno dei propri uomini a trovare e uccidere i ragazzi, e ordina a Ramsay di prendere la roccaforte: se Ramsay ci riuscirà, Roose riconsidererà la posizione del figlio.',
+        en: 'Roose comes home to the Dreadfort with his new wife and part of his army. Roose has been named Warden of the North, but [[tywin-lannister|Tywin Lannister]] gives Roose no help to take the North back from the ironborn, and Roose meant to trade [[theon-greyjoy|Theon Greyjoy]] for the stronghold the ironborn hold on the road north. Roose is furious to find that his bastard son [[ramsay-snow|Ramsay]] has tortured and maimed so valuable a hostage. Ramsay shows that Theon, now called Reek, obeys Ramsay in everything, and Reek admits that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are alive. Roose sends one of his own men to find and kill the boys, and orders Ramsay to take the stronghold: if Ramsay succeeds, Roose will think again about Ramsay’s place.',
+      },
+    ),
+    onScreen(
+      [38, 292],
+      {
+        it: 'Più grande degli altri regni',
+        en: 'Larger than the other kingdoms',
+      },
+      {
+        it: 'L’esercito di Roose incontra [[ramsay-snow|Ramsay]] vicino a Moat Cailin, e Ramsay consegna al padre lo stendardo dei Greyjoy che sventolava sulla fortezza. Roose chiede se ci sono notizie dell’uomo che Roose ha mandato a cercare i ragazzi Stark; non ce ne sono, e Roose pensa che i ragazzi siano quasi certamente morti. Dalla cima di una collina Roose dice a Ramsay che il Nord è più grande di tutti gli altri regni messi insieme, e che grazie a Ramsay ora è di Roose. Poi Roose consegna a Ramsay un documento che rende Ramsay figlio legittimo, Ramsay Bolton. Ramsay giura di onorare il padre, e Roose guida l’esercito verso Grande Inverno.',
+        en: 'Roose’s army meets [[ramsay-snow|Ramsay]] near Moat Cailin, and Ramsay hands his father the Greyjoy banner that flew over the fortress. Roose asks whether there is word from the man Roose sent after the Stark boys; there is none, and Roose thinks the boys are most likely dead. From a hilltop Roose tells Ramsay that the North is larger than all the other kingdoms together, and that thanks to Ramsay it is now Roose’s. Then Roose gives Ramsay a document that makes Ramsay a legitimate son, Ramsay Bolton. Ramsay swears to honour his father, and Roose leads the army toward Winterfell.',
+      },
+    ),
     inBooks(
       [25, 175],
       { it: 'Il prigioniero mutilato', en: 'The maimed prisoner' },
@@ -12055,6 +12105,17 @@ export const season1Chronicles = {
       {
         it: 'Roose lascia Harrenhal a [[vargo-hoat|Vargo Hoat]] e marcia verso le Torri Gemelle. Prima di partire manda [[jaime-lannister|Jaime Lannister]] ad Approdo del Re sotto la protezione di [[steelshanks-walton|Steelshanks Walton]] e di duecento uomini di Forte Terrore, con [[qyburn|Qyburn]] a curare il braccio di Jaime. Dice a Jaime di portare i suoi calorosi saluti a lord Tywin. Jaime risponde: purché Roose porti i suoi a [[robb-stark|Robb Stark]]. Partito Roose, Jaime fa tornare indietro la scorta per [[brienne-of-tarth|Brienne]], e i duecento di Walton superano gli uomini di Vargo due a uno.',
         en: 'Roose leaves Harrenhal to [[vargo-hoat|Vargo Hoat]] and marches for the Twins. Before going he sends [[jaime-lannister|Jaime Lannister]] to King’s Landing under the protection of [[steelshanks-walton|Steelshanks Walton]] and two hundred Dreadfort men, with [[qyburn|Qyburn]] to tend Jaime’s arm. He tells Jaime to give his warm regards to Lord Tywin. Jaime answers: so long as Roose gives his to [[robb-stark|Robb Stark]]. With Roose gone, Jaime turns the escort back for [[brienne-of-tarth|Brienne]], and Walton’s two hundred outnumber Vargo’s men two to one.',
+      },
+    ),
+    // Stage 4 (#1777), the books': Jaime IX (site chapter 216), where the
+    // crown legitimises Ramsay; episode 38, the show's legitimisation, orders
+    // it, as it orders Ramsay's role step.
+    inBooks(
+      [38, 216],
+      { it: 'I documenti del re', en: 'The king’s papers' },
+      {
+        it: 'Ad Approdo del Re, re [[tommen-baratheon|Tommen]] firma i documenti che [[kevan-lannister|ser Kevan]] porta davanti al Concilio ristretto. Con questi la corona nomina Roose Bolton Protettore del Nord e legittima il figlio bastardo di Roose, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Steelshanks Walton]], uomo di Roose, si prepara a lasciare la città con i propri soldati e con una ragazza che dice di essere [[arya-stark|Arya Stark]], da presentare a Roose e a Ramsay a Forte Terrore. [[jaime-lannister|Jaime]] è quasi certo che non sia la vera Arya, ma una ragazza del Nord trovata da [[tywin-lannister|lord Tywin]].',
+        en: 'In King’s Landing, King [[tommen-baratheon|Tommen]] signs the papers that [[kevan-lannister|Ser Kevan]] brings before the small council. With them the crown names Roose Bolton Warden of the North and legitimises Roose’s bastard son, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Steelshanks Walton]], Roose’s man, makes ready to leave the city with his soldiers and a girl who claims to be [[arya-stark|Arya Stark]], to be presented to Roose and Ramsay at the Dreadfort. [[jaime-lannister|Jaime]] is fairly sure she is not the real Arya, but a northern girl [[tywin-lannister|Lord Tywin]] has found.',
       },
     ),
   ],
