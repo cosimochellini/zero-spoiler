@@ -305,6 +305,19 @@ const WALTON_AWOIAF = `${AWOIAF}Steelshanks_Walton`
 // Storm of Swords, by site chapter.
 const ARYA_209 = `${ASOS_AWOIAF}65`
 const ARYA_218 = `${ASOS_AWOIAF}74`
+// Essos and Meereen of the fourth stage (#1778): Daenerys V and VI of A
+// Storm of Swords, by site chapter, A Wiki of Ice and Fire’s cached Oznak zo
+// Pahl, Daario Naharis and Grey Worm pages, and the Game of Thrones Wiki’s
+// character pages for the show’s scenes.
+const ESSOS_201 = `${ASOS_AWOIAF}57`
+const ESSOS_215 = `${ASOS_AWOIAF}71`
+const OZNAK_AWOIAF = `${AWOIAF}Oznak_zo_Pahl`
+const DAARIO_AWOIAF = `${AWOIAF}Daario_Naharis`
+const GREY_WORM_AWOIAF = `${AWOIAF}Grey_Worm`
+const SHOW_MISSANDEI = `${SHOW}Missandei`
+const SHOW_GREY_WORM = `${SHOW}Grey_Worm`
+const SHOW_DAARIO = `${SHOW}Daario_Naharis`
+const SHOW_DROGON = `${SHOW}Drogon`
 // The Wall and beyond of the fourth stage (#1776): Jon VII to XII, Bran IV,
 // Davos VI and Samwell IV and V of A Storm of Swords, by site chapter; A
 // Wiki of Ice and Fire’s Tormund, Styr, Dalla, Cotter Pyke and Mag Mar Tun
@@ -487,6 +500,46 @@ export const GAME_OF_THRONES_SOURCES = {
     '30:chapter': {
       source: ESSOS_186,
       note: 'Daenerys IV (site 186), cached synopsis: two sellsword companies, the three Stormcrow captains refusing and Daario smiling, the Second Sons’ captain laughing but taking a wagonload of wine, the slaver sent off with his gold and a warning of three days, the commanders told they attack that night, Daario returning before the attack with the heads of the other two captains and swearing his company, the Second Sons too drunk to fight, those who yield spared, the slaves freed and calling her “Mother”. The envoy is Grazdan mo Eraz on the Game of Thrones Wiki’s Razdal mo Eraz page (In the books). Episode 30 adapts the last scene.',
+    },
+    '31:201': {
+      source: EPISODE_31,
+      note: 'Show: the Slaver’s Bay synopsis (GOT401): Drogon snapping at her over the dead lamb, left unnamed here as his record opens on screen at 40; Jorah on dragons never tamed; Grey Worm and Daario contesting since midnight for the place in the vanguard, sent to the rear with the livestock, the honor given to Jorah and Barristan; Daario’s flowers as a lesson on the land; the crucified slave girl pointing the way, one for each mile, 163 in all; Barristan’s outriders refused, every child buried after she has seen each face. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '33:episode': {
+      source: EPISODE_33,
+      note: 'Show: the Meereen synopsis (GOT403): the city’s champion challenging her, Grey Worm, Jorah and Barristan refused as too valuable, Daario, commander of the Second Sons, accepted, the champion’s horse brought down and the champion killed, her words of freedom to the slaves and the broken chains catapulted over the walls, the Great Masters looking on. The champion is Oznak zo Pahl in the books only, so he stays unnamed. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '34:201': {
+      source: EPISODE_34,
+      note: 'Show: the Meereen synopsis (GOT404): Grey Worm and several Unsullied sent into the city disguised as slaves, the slave pen, only they can free themselves, the weapons, the uprising, 163 Great Masters crucified for the 163 children, Barristan’s advice to answer injustice with mercy and her choice of justice (paraphrased, not quoted), the cries heard atop the Great Pyramid, the golden harpy draped in the Targaryen banner, all three cities taken. The episode page lists Daenerys V (site 201) for the sewers, which orders it.',
+    },
+    '35:288': {
+      source: EPISODE_35,
+      note: 'Show: the Meereen synopsis (GOT405): Joffrey’s death and Tommen’s coronation, the fleet taken by Daario without orders, sailing for King’s Landing with eight thousand Unsullied and two thousand Second Sons, Barristan’s hope that the old houses will flock to her, Jorah on the rest of the continent, Yunkai re-enslaved by the Wise Masters, Astapor’s council deposed by a butcher, alone with Jorah, three cities and seven kingdoms, and her resolve to stay and rule. The butcher stays unnamed. The episode page lists Daenerys III of A Dance with Dragons (site 288) for the council’s talk of the fleet, the latest chapter it lists for these scenes, so the story is ordered there (#852).',
+    },
+    '36:274': {
+      source: EPISODE_36,
+      note: 'Show: the Meereen synopsis (GOT406): the goatherd’s burned flock, her apology and three times its value; a Meereenese noble asking to bury his father, one of the crucified masters, her answer, his reply that his father spoke against crucifying the children and was overruled, her leave; over two hundred more supplicants, from Missandei. The noble and the dragon stay unnamed: Hizdahr’s name is pending, and Drogon opens on screen at 40. The episode page lists Daenerys I of A Dance with Dragons (site 274), so the story is ordered there (#852).',
+    },
+    '37:308': {
+      source: EPISODE_37,
+      note: 'Show: the Daario Naharis page (GOT407): flowers in her chambers, his two talents, war and women, his request to kill her enemies, the order to take off his clothes, the morning meeting with Jorah and the very good mood; the synopsis (GOT407): Daario and the Second Sons sent to retake Yunkai and kill the masters, Jorah persuading her to spare them, an ambassador offering the masters life in her new world or death in the old, Jorah to tell Daario who changed her mind. The ambassador, Hizdahr, stays unnamed. The episode page lists Daenerys I and VI of A Dance with Dragons (sites 274 and 308); the story is ordered at the later (#852).',
+    },
+    '38:episode': {
+      source: EPISODE_38,
+      note: 'Show: the Meereen synopsis (GOT408): Missandei on Grey Worm watching her bathe, Daenerys asking what the masters take and Missandei admitting she has wondered; the pardon signed by Robert brought by Barristan; Jorah calling it Tywin’s ploy, the year they met, not forged, the reports to Varys, the pregnancy and the wine merchant, his plea refused, his life spared and a day to leave; the Jorah Mormont page (GOT408) for the head thrown into the bay. The episode page lists Daenerys VI (site 215), which orders it.',
+    },
+    '40:283': {
+      source: EPISODE_40,
+      note: 'Show: the Meereen synopsis (GOT410): the old freedman, once a teacher in a master’s house, asking to sell himself back, the young preying on the old, a contract of no more than a year, Barristan’s warning about contracts; the goatherd, through Missandei, with the bones of his three-year-old daughter, burned by Drogon; Grey Worm on Drogon last seen over the Black Cliffs three days before; the two other dragons led into the catacombs and chained, weeping. Fennesz and Zalla stay unnamed, and Rhaegal and Viserion, whose show records open at 41. The episode page lists Daenerys I and II of A Dance with Dragons (sites 274 and 283); the story is ordered at the later (#852).',
+    },
+    '33:chapter': {
+      source: ESSOS_201,
+      note: 'Books only: Daenerys V (site 201), A Wiki of Ice and Fire’s cached synopsis: the freedmen eating up the lands, Belwas sent against the hero of Meereen, Oznak killed, the city still standing, a way in through the sewers (from Brown Ben Plumm, whose name is pending, so he is the new commander of the Second Sons; Ben Plumm page, cached, for his election after Mero vanished), Daario and his blue eyes, the camps with Arstan and Missandei, Mero’s attack, Arstan killing him with his staff alone, the knight revealed, Jorah knowing Barristan, the warning about Robert, the spying for Varys, both dismissed. Episode 33, Oznak’s gate, orders it.',
+    },
+    '38:chapter': {
+      source: ESSOS_215,
+      note: 'Books only: Daenerys VI (site 215), A Wiki of Ice and Fire’s cached synopsis: the city conquered after the men she sent into the sewers opened the gates, the envoy from Astapor for a former butcher who rules as king in her name, wishes to marry her and trains new Unsullied, Jorah and Barristan sent for and back from the sewers, her father mad and Viserys like him rather than like Rhaegar, Barristan absolved and his sword sworn, Jorah not begging and exiled on pain of death, Daario on keeping him near or killing him, her choice to stay and rule. The butcher, Cleon, is left unnamed. Episode 38, the show’s banishment, orders it.',
     },
   },
   'viserys-targaryen': {
@@ -673,6 +726,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:chapter': {
       source: ESSOS_186,
       note: 'Daenerys IV (site 186), cached synopsis: the commanders, Daario’s return with the heads of the other two Stormcrow captains, Jorah warning her not to trust the Tyroshi, the battle as planned and won. Grey Worm placed under Jorah’s tutelage is A Wiki of Ice and Fire’s Grey Worm page (cached), citing Chapter 42. Episode 29, which shows the night attack, orders it.',
+    },
+    '31:201': {
+      source: EPISODE_31,
+      note: 'Show: the Jorah Mormont page (GOT401): the warning that dragons are not tamable, his word that Daario and Grey Worm are gambling, the crucified child, one of 163 on the way to Meereen, greatest of the cities of Slaver’s Bay; the Barristan Selmy page and the synopsis (GOT401): the honor of riding beside her given to the two knights who did not keep her waiting. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '35:288': {
+      source: EPISODE_35,
+      note: 'Show: the Jorah Mormont page (GOT405): Joffrey poisoned at his wedding, the disasters in Yunkai and Astapor, the debate on invading Westeros, Jorah against it for want of allies; the synopsis (GOT405): ten thousand enough for King’s Landing but not the rest of the continent, alone with Jorah, the last Targaryen and Mother of Dragons, more than that, three cities and seven kingdoms, and the resolve to stay. Ordered at Daenerys III of A Dance with Dragons (site 288), as her story of 35 is (#852).',
+    },
+    '37:308': {
+      source: EPISODE_37,
+      note: 'Show: the Jorah Mormont page (GOT407): Daario half dressed leaving her chambers, the very good mood, Jorah not amused, his distrust of Daario as one who murdered his superiors and joined her out of lust, Yunkai to be retaken and the masters killed, Jorah persuading her to an ultimatum instead, Hizdahr (unnamed here) as ambassador, and the message for Daario; the synopsis (GOT407): catch Daario before he leaves. Ordered at Daenerys VI of A Dance with Dragons (site 308), as her story of 37 is (#852).',
+    },
+    '38:episode': {
+      source: EPISODE_38,
+      note: 'Show: the synopsis and the Jorah Mormont page (GOT408): the pardon under the Hand’s seal signed by Robert, Barristan’s confrontation and refusal to let him be alone with her again, Tywin’s ploy, the year they met, the pardon not forged, the reports to Varys, the pregnancy and the wine merchant, the plea for forgiveness refused, his life spared, a day to leave or his head thrown into the bay. The episode page lists Daenerys VI (site 215), which orders it.',
+    },
+    '33:201': {
+      source: ESSOS_201,
+      note: 'Books only: Daenerys V (site 201), A Wiki of Ice and Fire’s cached synopsis: Jorah shocked that a squire with a staff could defeat Mero with such ease, Arstan revealed a knight, Jorah recognizing Barristan the Bold, the apology and the sword sworn, Jorah’s warning that Barristan went over to Robert after the Trident, Barristan revealing that Jorah spied for Varys and the small council in hope of a royal pardon, Jorah’s plea that he did so only at first and has been loyal since the dragons’ birth, both dismissed in disgust. Episode 33 orders it.',
+    },
+    '38:chapter': {
+      source: ESSOS_215,
+      note: 'Books only: Daenerys VI (site 215), A Wiki of Ice and Fire’s cached synopsis: the men sent into the sewers opened the gates, the two knights sent for and Daenerys wishing they had died in the sewers, Barristan absolved, Jorah not begging forgiveness, defensive, insisting he did nothing wrong, exiled as the knight once her closest friend and protector, on pain of death; Daario’s warning about keeping him near or having him killed. Episode 38, the show’s banishment, orders it.',
     },
   },
   'illyrio-mopatis': {
@@ -2896,6 +2973,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '25:201': {
       source: EPISODE_25,
       note: 'Show only: the Slaver’s Bay synopsis and the Barristan Selmy page: Robert a good man and warrior but a terrible king, vows kept to a drunk and a lunatic, the wish to serve someone he believes in, the warning about Jorah’s taint of slaving, and Robert never trusting him on the small council (GOT305). Ordered at 201, as above.',
+    },
+    '34:201': {
+      source: EPISODE_34,
+      note: 'Show: the Barristan Selmy page and the synopsis (GOT404): the Great Masters rounded up to be crucified like the slave children, his advice that sometimes it is best to answer injustice with mercy, her choice of justice (paraphrased), the Targaryen banner over the golden harpy of the Great Pyramid; the Grey Worm page (GOT404) for the slaves raised from within. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '35:288': {
+      source: EPISODE_35,
+      note: 'Show: the Barristan Selmy page (GOT405): in favor of the invasion, the Lannister armies dispersed and tired after many battles, their king dead, surprise, King’s Landing to be taken, the old houses to flock to her, Jorah countering that they side with whoever they think will win; the synopsis (GOT405): the fleet taken by Daario, Yunkai and Astapor lost, her choice to stay. Ordered at Daenerys III of A Dance with Dragons (site 288), as her story of 35 is (#852).',
+    },
+    '38:episode': {
+      source: EPISODE_38,
+      note: 'Show: the Barristan Selmy page (GOT408): the Unsullied taking down the crucified masters, the small boy and the scroll under the seal of the Hand, the royal pardon signed by Robert Baratheon, the spying surmised, telling Jorah first man to man, Jorah never to be alone with her again, present at the banishment. The episode page lists Daenerys VI (site 215), which orders it.',
+    },
+    '40:283': {
+      source: EPISODE_40,
+      note: 'Show: the synopsis and the Barristan Selmy page (GOT410): beside her as she hears supplicants, the old freedman who taught a master’s children and his contract of no more than a year, Barristan’s warning that the masters will make contracts until the freed are slaves in all but name, present for the goatherd’s daughter burned by Drogon. Fennesz and Zalla stay unnamed. Ordered at Daenerys II of A Dance with Dragons (site 283), as her story of 40 is (#852).',
+    },
+    '33:201': {
+      source: ESSOS_201,
+      note: 'Books only: Daenerys V (site 201), A Wiki of Ice and Fire’s cached synopsis: Arstan, squire to Belwas since Qarth (stage 2), killing Mero with his staff alone, revealing that he is a knight, Jorah recognizing Barristan the Bold, the apology and the sword sworn, Jorah’s warning about Robert and the Trident, the spying for Varys and the small council for a royal pardon, both dismissed. His first book story as Barristan since his dismissal at 58, after the reveal on Arstan’s record at 201 (#1619). Episode 33 orders it.',
+    },
+    '38:chapter': {
+      source: ESSOS_215,
+      note: 'Books only: Daenerys VI (site 215), A Wiki of Ice and Fire’s cached synopsis: the men sent into the sewers opened the gates, the two knights sent for, greater warriors than that suicide quest, Barristan on things she never knew, her father mad and Viserys even as a boy more like his father than Rhaegar, Barristan absolved and his sword sworn to her cause, Jorah not begging and exiled on pain of death. The quotation on the Targaryens and madness is not used. Episode 38 orders it.',
     },
   },
   'syrio-forel': {
@@ -6628,6 +6729,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ESSOS_186,
       note: 'Daenerys IV (site 186) and the Game of Thrones Wiki’s Drogon and Razdal mo Eraz pages (In the books): Grazdan’s threat to sell her as a bedslave, Drogon burning his tokar at “dracarys”, the safe conduct, the arrows, and “Harder than to kill a slaver.” Ordered at episode 40.',
     },
+    '40:283': {
+      source: SHOW_DROGON,
+      note: 'Show: the Drogon page (GOT401): Drogon and his brothers the size of small horses, the fight over the dead lamb, his hiss at his mother; (GOT406): the goatherd’s goats killed and one carried off, three times their worth paid; (GOT410): the young daughter of another goatherd killed, last seen over the Black Cliffs, his two brothers confined to the catacombs. The synopsis (GOT410): the three-year-old girl, the charred bones. His show gate is 40, so the story at 40 tells the earlier scenes too; Rhaegal and Viserion open at 41 and stay unnamed. Ordered at Daenerys II of A Dance with Dragons (site 283), as Daenerys’s story of 40 is (#852).',
+    },
   },
   'rhaegal': {
     '41:86': {
@@ -6654,6 +6759,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ACOK_63,
       note: 'Daenerys V (site 137): the big scarred man following them, his squire knocking away the manticore, the huge scarred eunuch and pit fighter Strong Belwas, sent by Illyrio with three ships to bring her back to Pentos.',
     },
+    '33:201': {
+      source: OZNAK_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s cached Oznak zo Pahl page, cited to Chapter 57 (Daenerys V, site 201): Oznak on a white charger with a fourteen-foot lance, an hour of insults, Belwas sent, three charges sidestepped, the horse wounded on the fourth, Oznak leaping clear, one cut allowed, Oznak killed and beheaded, Belwas defecating toward the city and wiping himself with Oznak’s cloak. The cached chapter synopsis: Belwas kills Oznak but the city still stands strong. Episode 33 orders it.',
+    },
   },
   'arstan-whitebeard': {
     '20:137': {
@@ -6671,6 +6780,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:186': {
       source: ESSOS_186,
       note: 'Daenerys IV (site 186), cached synopsis: during the fight she asks Arstan about Rhaegar, the melancholy and sense of doom, born in grief with that shadow over him all his days, Summerhall, and word of the easy victory with the Stormcrows and the drunk Second Sons. Italian “Sala dell’Estate” assumed from the Mondadori edition, unverified. Episode 29, the night attack, orders it.',
+    },
+    '33:201': {
+      source: ESSOS_201,
+      note: 'Books only: Daenerys V (site 201), A Wiki of Ice and Fire’s cached synopsis: Daenerys going off with Arstan and Missandei to visit the camps, Mero of Braavos attacking her, Arstan killing the Titan’s Bastard with his staff alone, Jorah shocked at the pavilion, Arstan revealing that he is a knight, Jorah recognizing Barristan the Bold, the apology, the sword sworn, the spying for Varys revealed, both dismissed. The record stays his own and the reveal is his dated step at 201 (#1619); from here his book stories are Barristan’s. Episode 33 orders it.',
     },
   },
   // Robb’s war, the riverlands and Harrenhal (#1486): A Clash of Kings chapters
@@ -8129,6 +8242,26 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ESSOS_171,
       note: 'Daenerys II and III (sites 167 and 171), cached synopses, and A Wiki of Ice and Fire’s Kraznys mo Nakloz page (cached): the slave girl translating for Kraznys, Daenerys pretending not to know High Valyrian, Missandei freed and taken into service as Daenerys reveals she speaks it, and “valar morghulis”, all men must die, as her answer to the dangers ahead (her log, from A Wiki of Ice and Fire’s Missandei page as #1674 read it, citing Chapter 27). Ordered at episode 24, Kraznys’s show gate.',
     },
+    '33:episode': {
+      source: SHOW_MISSANDEI,
+      note: 'Show: the Missandei page (GOT403): interpreting the words of Meereen’s champion, reluctant to translate accurately and cleaning up the language, complimentary remarks about Daario once he is chosen, brushed off by Daenerys; the synopsis (GOT403): the champion killed, her words of freedom and the broken chains catapulted over the walls. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '34:201': {
+      source: EPISODE_34,
+      note: 'Show: the synopsis (GOT404): the lessons in the Common Tongue, Grey Worm remembering only that he was born in the Summer Isles, Missandei seeing Naath burn when taken as a slave for Slaver’s Bay, Grey Worm sent into the city; the Missandei page (GOT404): his life meaningless before he became Unsullied, his eagerness to kill the masters, Missandei taking residence in the Great Pyramid. Naath opens at 34. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '38:215': {
+      source: EPISODE_38,
+      note: 'Show: the synopsis and the Missandei page (GOT408): bathing in a stream with other women, Grey Worm gazing, her standing up slowly before covering herself, Daenerys on Unsullied not desiring women, Missandei saying he was interested and admitting she has wondered, the apology, precious lessons and the word taught by Jorah, sorry for what was done to him, his answer that without it he would not have met her, glad he saw her; present at the banishment. The episode page lists Daenerys VI (site 215), which orders it.',
+    },
+    '40:283': {
+      source: EPISODE_40,
+      note: 'Show: the synopsis (GOT410): the goatherd who cannot speak the Common Tongue and needs Missandei to translate, the bundle opened on the bones of his three-year-old daughter burned by Drogon, the private meeting with Missandei and Grey Worm, Drogon unseen for three days, the catacombs and the chains; the Missandei page (GOT410): present when the two dragons are moved there. Zalla stays unnamed. Ordered at Daenerys II of A Dance with Dragons (site 283), as Daenerys’s story of 40 is (#852).',
+    },
+    '33:chapter': {
+      source: ESSOS_201,
+      note: 'Books only: Daenerys V (site 201), A Wiki of Ice and Fire’s cached synopsis: the freedmen eating up the surrounding lands, Daenerys going off with Arstan and Missandei to visit the camps, Mero of Braavos attacking her, Arstan killing him with his staff alone, and at the pavilion Arstan revealing that he is a knight and Jorah recognizing Barristan. The synopsis does not say Missandei was at the pavilion, so the story does not put her there. Episode 33 orders it.',
+    },
   },
   'kraznys-mo-nakloz': {
     '24:171': {
@@ -8148,6 +8281,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '25:chapter': {
       source: ESSOS_186,
       note: 'Daenerys IV (site 186): A Wiki of Ice and Fire’s Grey Worm page (cached), citing Chapter 42: chosen by the Unsullied as one of the most able for an officer, placed under Jorah to learn to command, Daenerys abolishing the daily names, and his choice to keep the one he had when freed. The names drawn by lot each day are the Game of Thrones Wiki’s Grey Worm page (In the books). Episode 25 adapts his choice.',
+    },
+    '31:201': {
+      source: SHOW_GREY_WORM,
+      note: 'Show: the Grey Worm page (GOT401): Barristan and Missandei on the gambling since midnight and the missed meeting, the sword balanced for the honor of riding at her side, the livestock, the winner to find a new queen and both dropping their weapons, Grey Worm’s gaze on Missandei, Daario on the problem for a eunuch, and Grey Worm’s answer that he is not a smart man for saying such things. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '34:201': {
+      source: SHOW_GREY_WORM,
+      note: 'Show: the Grey Worm page (GOT404): the lessons with Missandei and his homeland, the mission of subterfuge, slipping in through the sewers, arming the slaves, the city taken from within; the synopsis (GOT404): born in the Summer Isles, disguised as slaves, the slave pen where a young slave urges the others to fight and the older ones speak of every rebellion crushed, only they can free themselves, the weapons. The young slave, Mossador, stays unnamed. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '38:215': {
+      source: EPISODE_38,
+      note: 'Show: the synopsis (GOT408): swimming with other Unsullied, Missandei bathing downstream, her standing up slowly, the apology, the lessons precious in the Common Tongue, the word taught by Jorah, no memory of his birth name nor of being cut, his answer that otherwise he would not have become Unsullied, been freed, been chosen to lead them or met her, both glad; the Grey Worm page (GOT408): present at the banishment. The episode page lists Daenerys VI (site 215), which orders it.',
+    },
+    '40:283': {
+      source: SHOW_GREY_WORM,
+      note: 'Show: the Grey Worm page (GOT410): on hand when Daenerys learns that Drogon killed a three-year-old girl, his report that Drogon is not in Meereen; the synopsis (GOT410): last seen over the Black Cliffs three days ago, the dragons beyond her control, Missandei and Grey Worm told to come with her to the catacombs, the two other dragons chained. Zalla stays unnamed. Ordered at Daenerys II of A Dance with Dragons (site 283), as Daenerys’s story of 40 is (#852).',
+    },
+    '33:201': {
+      source: GREY_WORM_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s cached Grey Worm page, cited to Chapter 57 (Daenerys V, site 201): the planning for the siege, Daario on axes and boiling oil as a warm bath, Grey Worm calling it false, the oil blinding and killing, a ram to batter down the gate or die, Daenerys refusing to throw away Unsullied lives, and the Unsullied left out of those she would send through the sewers. Episode 33 orders it.',
     },
   },
   'grazdan-mo-eraz': {
@@ -8169,6 +8322,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ESSOS_186,
       note: 'Daenerys IV (site 186), cached synopsis: the captain of the Second Sons laughs at her offer but accepts a wagonload of wine for his men, the attack that night when Yunkai’s defenders will not expect it, the Stormcrows’ help and the Second Sons too drunk to fight. The Second Sons are one of two companies (the same synopsis). The books keep him alive through the stage. Episode 28 orders it, his show gate.',
     },
+    '33:201': {
+      source: ESSOS_201,
+      note: 'Books only: Daenerys V (site 201), A Wiki of Ice and Fire’s cached synopsis: Daenerys with Arstan and Missandei visiting the camps, attacked by Mero of Braavos, Arstan killing the Titan’s Bastard with his staff alone, Jorah shocked that a squire with a staff could defeat Mero with such ease. The cached Ben Plumm page (Chapter 57): Ben elected commander after Mero disappeared at Yunkai. His status comment (#1647) has the freedmen end him; the story says only that Arstan strikes him down and he dies in the camp. Episode 33 orders it.',
+    },
   },
   'daario-naharis': {
     '28:episode': {
@@ -8182,6 +8339,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '28:chapter': {
       source: ESSOS_186,
       note: 'Daenerys IV (site 186): A Wiki of Ice and Fire’s Daario Naharis page (cached), citing Chapter 42: one of the Stormcrow captains at the parley, gold and plunder offered, Prendahl’s refusal, the smile (the cached synopsis), the vote put to each man, Prendahl and Sallor the Bald killed, their heads as proof, Jorah’s distrust and the Stormcrows’ part in the victory. Episode 28 orders it, his show gate.',
+    },
+    '31:201': {
+      source: SHOW_DAARIO,
+      note: 'Show: the Daario Naharis page (GOT401): the contest with Grey Worm for the honor of riding at her side, the livestock, the warning that the winner must find a new queen, the remark on Grey Worm’s gaze at Missandei, slipping away from his post, the flowers as a lesson in the botany of Slaver’s Bay, knowing the land she is to rule. His quip on brains is not used. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '33:episode': {
+      source: SHOW_DAARIO,
+      note: 'Show: the Daario Naharis page (GOT403): volunteering after the rest of her circle is refused, declining a horse as less intelligent than men, the horse struck down with his stiletto, the dazed champion beheaded with his arakh, the volley of arrows and his urinating in defiance; the synopsis (GOT403): Grey Worm, Jorah and Barristan refused, Daario commander of the Second Sons. The champion stays unnamed on screen. The episode page lists Daenerys V (site 201), which orders it.',
+    },
+    '35:288': {
+      source: SHOW_DAARIO,
+      note: 'Show: the Daario Naharis page (GOT405): the ninety-three ships of the Meereenese navy captured on his orders, his answer that he heard she liked ships, Joffrey’s death, Yunkai retaken by the Wise Masters and a butcher dominant in Astapor; the synopsis (GOT405): her choice to stay and rule. The butcher stays unnamed. The episode page lists Daenerys III of A Dance with Dragons (site 288) for the fleet, so the story is ordered there (#852).',
+    },
+    '37:308': {
+      source: SHOW_DAARIO,
+      note: 'Show: the Daario Naharis page (GOT407): flowers in her private quarters of the Great Pyramid, refused, his two talents, war and women, his sword and life sworn to her, sent to kill her enemies, the other talent and the order to take off his clothes, the morning meeting with Jorah and the very good mood, Yunkai to be retaken with the Second Sons, Jorah’s ultimatum for the masters. Hizdahr, the ambassador, stays unnamed. Ordered at Daenerys VI of A Dance with Dragons (site 308), the episode page’s chapter for her bed (#852).',
+    },
+    '33:chapter': {
+      source: DAARIO_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s cached Daario Naharis page, cited to Chapter 57 (Daenerys V, site 201): the van on the march, flowers and plants each day, sparing her the sight of the slave children killed by the Great Masters, and a quote on his bright blue eyes and the city to take; its Grey Worm page for the war council’s axes and boiling oil. The cached chapter synopsis: drawn to Daario and his blue eyes. Episode 33 orders it.',
+    },
+    '38:215': {
+      source: DAARIO_AWOIAF,
+      note: 'Books only: A Wiki of Ice and Fire’s cached Daario Naharis page, cited to Chapter 71 (Daenerys VI, site 215): after the siege the Stormcrows collect a tenth whenever someone sells themselves into slavery. The cached chapter synopsis: Jorah exiled, Daario’s warning that she should not have banished him and may regret not keeping him near or having him killed, and her choice to learn to rule before the throne of Westeros. Episode 38 orders it.',
     },
   },
   'prendahl-na-ghezn': {
@@ -8793,6 +8974,12 @@ export const GAME_OF_THRONES_SOURCES = {
     '35:212': {
       source: OSWELL,
       note: 'Books only, his gate: A Wiki of Ice and Fire’s Oswell Kettleblack page (cached), A Storm of Swords section: he waits in a skiff on the shore and rows Sansa and Dontos to Petyr’s ship (Chapter 61); he helps row Sansa and Petyr ashore in the Fingers, Sansa examines him and knows a Kettleblack, and Petyr advised him to send his sons Osmund, Osfryd and Osney to King’s Landing when Bronn sought swords (Chapter 68). Sansa VI (site 212) cached synopsis agrees. Episode 35 orders it.',
+    },
+  },
+  'oznak-zo-pahl': {
+    '33:201': {
+      source: OZNAK_AWOIAF,
+      note: 'Books only, his gate: A Wiki of Ice and Fire’s cached Oznak zo Pahl page, cited to Chapter 57 (Daenerys V, site 201): scion of the House of Pahl, an ancient slaving family; his father commanding the city guard and his uncle the richest man in Meereen (from a quote cited to the chapter); the white charger and fourteen-foot lance, the challenge, an hour of insults, the defenders pissing toward her host, Belwas sent, the charges sidestepped, the horse wounded, one cut taken, Oznak killed and beheaded. He opens dead at 201. Episode 33 orders it.',
     },
   },
   'karl-tanner': {
