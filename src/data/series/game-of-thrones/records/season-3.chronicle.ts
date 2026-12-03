@@ -993,6 +993,24 @@ export const season3Chronicles = {
         en: 'Myranda and another young woman come into the cellar where [[theon-greyjoy|Theon]] is chained to a cross. They free him, lay him on a bed and fondle him. They have heard, they say, that the heir to Pyke is well endowed, and they want to see for themselves. Theon fears another of his tormentor’s tricks, but when Myranda, stripped by her companion, straddles him, he gives in. Then a horn sounds and the young man who tortures him walks in. Theon tries to run and is knocked to the floor. Two men hold him down while the young man gelds him, and Myranda watches, amused.',
       },
     ),
+    // Stage 4 (#1777), the show's: "The Lion and the Rose" (32) and "The Laws
+    // of Gods and Men" (36). Reek I and II (284 and 292) only order them.
+    onScreen(
+      [32, 284],
+      { it: 'Gelosia', en: 'Jealousy' },
+      {
+        it: 'Myranda dà la caccia a una ragazza nei boschi vicino a Forte Terrore, insieme a [[ramsay-snow|Ramsay Snow]], ai cani di Ramsay e a [[theon-greyjoy|Theon]], che ora serve Ramsay con il nome di Reek. La ragazza è un’altra delle amanti di Ramsay, e Myranda è gelosa. Myranda e Ramsay inseguono la ragazza con gli archi, e Myranda si gode il terrore della fuggitiva. Alla fine Myranda abbatte la ragazza con una freccia nella gamba, e Reek loda il tiro. Poi Ramsay aizza i cani contro la ragazza, e Myranda guarda i cani sbranare la ragazza.',
+        en: 'Myranda hunts a girl through the woods near the Dreadfort with [[ramsay-snow|Ramsay Snow]], Ramsay’s dogs and [[theon-greyjoy|Theon]], who now serves Ramsay as Reek. The girl is another of Ramsay’s bedwarmers, and Myranda is jealous of her. Myranda and Ramsay chase the girl with bows, and Myranda enjoys the girl’s terror. At last Myranda brings the girl down with an arrow through the leg, and Reek praises the shot. Then Ramsay sets the dogs on the girl, and Myranda watches the dogs tear the girl apart.',
+      },
+    ),
+    onScreen(
+      [36, 292],
+      { it: 'Una notte a Forte Terrore', en: 'A night at the Dreadfort' },
+      {
+        it: 'Myranda passa la notte a letto con [[ramsay-snow|Ramsay Snow]], e i gemiti di Myranda risuonano in tutto il castello. Intanto [[asha-greyjoy|Yara]] e un gruppo di uomini di ferro scalano le mura per liberare il fratello di Yara, [[theon-greyjoy|Theon]]. Trovano Theon nei canili, ma Theon, ormai Reek, il servo di Ramsay, rifiuta di andare con loro. Ramsay arriva con i soldati e scaccia gli uomini di ferro con i cani.',
+        en: 'Myranda spends the night in bed with [[ramsay-snow|Ramsay Snow]], and Myranda’s moans echo through the Dreadfort. Meanwhile [[asha-greyjoy|Yara]] and a band of ironborn climb the castle walls to free Yara’s brother, [[theon-greyjoy|Theon]]. They find Theon in the kennels, but Theon, now Ramsay’s servant Reek, refuses to go with them. Ramsay arrives with his soldiers and drives the ironborn out with his dogs.',
+      },
+    ),
   ],
   // The Wall and beyond (#1664).
   'mance-rayder': [

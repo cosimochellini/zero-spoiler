@@ -5566,6 +5566,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_30,
       note: 'At the Dreadfort: the sausage and the sewn-up trousers, the plea for death, worth more alive, the name Reek, twice Theon Greyjoy and beaten, then Reek. The Iron Islands scene names Lord Bolton’s bastard as the sender of the box; Ramsay’s show gate is this episode. The Theon Greyjoy page (GOT310) has the waking on the cross.',
     },
+    '32:284': {
+      source: EPISODE_32,
+      note: 'Show: the At the Dreadfort synopsis (GOT402): Ramsay addressing Theon as Reek, the hunt with Myranda and the dogs, the girl torn apart to Reek’s horror, Roose’s return, the razor, the boys alive, Robb’s death at the Twins taunted. The Theon Greyjoy page (GOT402) has him limping behind the hunt, Roose stabbing Robb through the heart, the razor held at Ramsay’s neck before he goes on shaving, and, when Roose sends his man after the boys, Reek’s answer that they may be with Jon at Castle Black. The girl, Roose’s wife and the man sent after the boys stay unnamed (pending, #1788). Reek I (site 284), past the stage (#852), orders it.',
+    },
+    '36:292': {
+      source: `${SHOW}Theon_Greyjoy`,
+      note: 'Show: the Theon Greyjoy page, Season 4 (GOT406): Yara and the ironborn in the Dreadfort, Theon in the kennels, his fear of another of Ramsay’s tricks, his refusal and insisting he is Reek, Ramsay’s men, the bite on Yara’s hand and the return to the cage, the hounds, the bath as a reward, Ramsay washing him himself, the castle to win back by posing as Theon Greyjoy. The Laws of Gods and Men synopsis (GOT406) agrees. Moat Cailin opens at 38 (#1741), so the story calls it the ironborn’s stronghold that bars the road north. Reek II (site 292), past the stage, orders it.',
+    },
+    '38:292': {
+      source: `${SHOW}Theon_Greyjoy`,
+      note: 'Show: the Theon Greyjoy page, Season 4 (GOT408): the mission as Theon Greyjoy, prince of the Iron Islands, the slip at the gate, corpses and sick, exhausted men, the truth that he has been the Boltons’ prisoner, the terms of safe passage home, the commander calling him a whipped dog and no true ironborn, the axe in the commander’s head, the surrender, the flaying, and the ride with Roose’s army toward Winterfell. The commander and his killer stay unnamed (pending, #1788). Reek II (site 292), past the stage, orders it.',
+    },
   },
   'luwin': {
     '1:7': {
@@ -6453,6 +6465,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '27:chapter': {
       source: HAR_188,
       note: 'Books only: Jaime VI (site 188), cached synopsis: Harrenhal left to Vargo Hoat, the march for the Twins, Steelshanks Walton and two hundred Dreadfort men, the warm regards for Tywin and “So long as you give mine to Robb Stark”, the return for Brienne, and the escort outnumbering the Mummers two to one. Qyburn monitoring Jaime’s wounds is A Wiki of Ice and Fire’s Qyburn page (cached). Episode 27, which adapts the chapter, orders it.',
+    },
+    '32:292': {
+      source: `${SHOW}Roose_Bolton`,
+      note: 'Show: the Roose Bolton page, Season 4 (GOT402): home at the Dreadfort with his new bride, Warden of the North with no help from Tywin, his fury at the torture of a valuable hostage, the plan to trade Theon for the stronghold, Ramsay’s demonstration with the razor, the boys alive, the man sent to hunt them down and kill them, and Ramsay sent to retake the stronghold, his position to be reconsidered. The Lion and the Rose synopsis (GOT402) has the detachment of his army. Roose’s wife and the man he sends stay unnamed (pending, #1788), and Moat Cailin, which opens at 38 (#1741), is the stronghold the ironborn hold on the road north. Reek II (site 292), where the books bring him north, past the stage (#852), orders it.',
+    },
+    '38:292': {
+      source: `${SHOW}Roose_Bolton`,
+      note: 'Show: the Roose Bolton page, Season 4 (GOT408): the meeting near Moat Cailin, the fortress’s flag, the walk up the hill, no word from the man he sent after the boys and his guess that they are most likely dead, the North larger than all the other kingdoms combined and his through Ramsay, the document legitimising Ramsay Bolton, Ramsay’s oath to honour him, and the march toward Winterfell. The Mountain and the Viper synopsis (GOT408) has the Greyjoy banner. Reek II (site 292), past the stage, orders it.',
+    },
+    '38:216': {
+      source: KL_216,
+      note: 'Books only: Jaime IX (site 216), cached synopsis: Tommen signing the papers Ser Kevan brings before the small council, Ramsay Snow legitimised and Roose Bolton named Warden of the North, Steelshanks Walton and his men preparing to leave King’s Landing with a girl who claims to be Arya Stark, to be presented to Roose and Ramsay at the Dreadfort, Jaime pretty sure she is not the real Arya, and the northern girl his father has found. That Steelshanks is Roose’s man is Roose’s story at 27 / 188 (Jaime VI). The girl stays unnamed: Jeyne Poole’s step waits for Reek II (292). Episode 38, the show’s legitimisation, orders it, as it orders Ramsay’s role step (#1788).',
     },
   },
   'galbart-glover': {
@@ -7525,6 +7549,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_30,
       note: 'On the Iron Islands: Yara opens the box carved with the kraken, the letter from Lord Bolton’s bastard and its full moon, Balon’s refusal, and her plan to take her fastest ship and fifty best men to the Dreadfort. The Yara Greyjoy page (GOT310) has the fifty best killers of the isles. The chapter is The Wayward Bride (298).',
     },
+    '36:298': {
+      source: EPISODE_36,
+      note: 'Show: the At the Dreadfort synopsis (GOT406): Yara preparing the assault, the letter threatening to flay every ironborn who does not leave the North, the walls scaled and the guards taken out, the guard questioned and killed, Theon in a cage in the kennels refusing to go, the fight, the bite, the hounds, the retreat to her ship, and Theon called dead to one of her men. The Yara Greyjoy page (GOT406) has the boats upriver. Her show name is Yara on stories, as in her stage-3 show stories (episodeName); the episode’s notes say the books have no equivalent. The Wayward Bride (site 298), which orders her stage-3 show story and her stage-4 relationships, orders it.',
+    },
   },
   'aeron-greyjoy': {
     '55:85': {
@@ -7714,6 +7742,22 @@ export const GAME_OF_THRONES_SOURCES = {
     '30:284': {
       source: EPISODE_30,
       note: 'At the Dreadfort: Ramsay Snow and the sausage, Theon begging for death, worth more alive, Reek and the beating. On the Iron Islands: the letter and the box, the full moon, the flaying threat and the twenty ironborn flayed at Winterfell. The Theon Greyjoy page (GOT310) names the torturer of the earlier episodes as Ramsay. The chapter is Reek I (284).',
+    },
+    '32:284': {
+      source: `${SHOW}Ramsay_Bolton`,
+      note: 'Show: the Ramsay Bolton page, Season 4 (GOT402): the hunt with bows, hounds, Myranda and Reek, the girl who made Myranda jealous and has to go, Myranda’s arrow in the leg, the dogs killing her, Roose’s return with his new wife, Roose’s fury at the mutilated hostage, the shave proving Reek will never betray them, the boys alive, and Moat Cailin to take, after which Roose will reconsider his position. The Lion and the Rose synopsis (GOT402) has Reek ordered along and the legitimisation to be considered. The girl, Roose’s wife and the man Ramsay greets stay unnamed (pending, #1788); Moat Cailin, which opens at 38 (#1741), is the ironborn’s stronghold that bars the road north. Reek I (site 284), past the stage (#852), orders it.',
+    },
+    '36:292': {
+      source: `${SHOW}Ramsay_Bolton`,
+      note: 'Show: the Ramsay Bolton page, Season 4 (GOT406): Ramsay in bed with Myranda, Yara’s ironborn in the castle, Theon in the kennels refusing to go, Ramsay driving them out with his soldiers, the bath as a reward, Ramsay washing Reek, asking whether Reek loves him, and the order to pretend to be Theon Greyjoy. The Yara Greyjoy page (GOT406) has her offer of his life for Theon, the hounds released and both sides’ losses. Reek II (site 292), past the stage, orders it.',
+    },
+    '38:292': {
+      source: `${SHOW}Ramsay_Bolton`,
+      note: 'Show: the Ramsay Bolton page, Season 4 (GOT408): the siege of Moat Cailin, Reek sent to treat as Theon Greyjoy with the promise of safe passage, the surrender, every man flayed alive, the meeting with Roose on an open field, the document legitimising him as a Bolton, and the road toward Winterfell. The Theon Greyjoy page (GOT408) has Ramsay never meaning to let them go; the Roose Bolton page (GOT408) the hill and Ramsay’s oath to honour him; the Mountain and the Viper synopsis (GOT408) the Greyjoy banner. Reek II (site 292), past the stage, orders it.',
+    },
+    '38:216': {
+      source: KL_216,
+      note: 'Books only: Jaime IX (site 216), cached synopsis: Tommen signing the papers Ser Kevan brings before the small council, the crown legitimising Ramsay Snow and naming Roose Bolton Warden of the North, Steelshanks Walton and his men preparing to leave with a girl who claims to be Arya Stark, to be presented to Roose and Ramsay at the Dreadfort, and Jaime pretty sure she is not the real Arya. The girl stays unnamed: Jeyne Poole’s step waits for Reek II (292). Episode 38 orders it, as it orders his role step (#1788).',
     },
   },
   'big-walder-frey': {
@@ -8542,6 +8586,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '27:284': {
       source: EPISODE_27,
       note: 'At his prison: two young women free Theon and seduce him, the heir to Pyke, the horn, the blow. The Myranda page (GOT307) names her and Violet, has Violet stripping her before she straddles him, and has her watching with amusement as Theon is held down and castrated. Show only; the chapter is Reek I (284), her gate.',
+    },
+    '32:284': {
+      source: `${SHOW}Myranda`,
+      note: 'Show: the Myranda page, Season 4 (GOT402): the hunt for another bedwarmer she is jealous of, through a forest near the Dreadfort, enjoying the terrified girl’s flight, her arrow through the leg, and watching the dogs maul the girl to death. The Theon Greyjoy page (GOT402) has Reek praising the shot. The girl stays unnamed (Tansy, pending, #1788). Reek I (site 284) orders it, as it orders her gate.',
+    },
+    '36:292': {
+      source: `${SHOW}Myranda`,
+      note: 'Show: the Myranda page, Season 4 (GOT406): violent sex with Ramsay, her moans echoing around the Dreadfort, Yara and the ironborn climbing the walls to rescue Theon, who refuses to leave. The Laws of Gods and Men synopsis (GOT406) has Ramsay and his troops driving them out with the hounds. Reek II (site 292) orders it, as it orders her relationships.',
     },
   },
   // The Wall and beyond (#1664).
