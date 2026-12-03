@@ -1729,6 +1729,73 @@ export const season1Chronicles = {
         en: 'Jon reaches Mole’s Town and warns its people to leave. At Castle Black he learns that the wildlings have been feinting all along the Wall, and that the brothers have been scattered to meet them. Maester [[aemon|Aemon]] cleans and binds his wound, and tells him that [[jeor-mormont|Jeor Mormont]] was betrayed and killed: only twelve men made it back from Craster’s Keep, [[grenn|Grenn]] and [[eddison-tollett|Edd]] among them. Grenn tells him that Winterfell has been burned, and that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are dead at [[theon-greyjoy|Theon Greyjoy]]’s hands. Jon thinks there is some mistake: he saw a grey direwolf at Queenscrown. Perhaps Bran lives on in his wolf.',
       },
     ),
+    onScreen(
+      [31, 213],
+      { it: 'Davanti a cinque confratelli', en: 'Before five brothers' },
+      {
+        it: 'Jon è guarito dalle frecce di [[ygritte|Ygritte]]. Confida a [[samwell-tarly|Sam]] di aver sempre invidiato [[robb-stark|Robb]], ora morto, senza mai riuscire a odiarlo. Sam accompagna Jon davanti a cinque confratelli, tra cui maestro [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], Lord Comandante facente funzione, [[othell-yarwyck|Othell Yarwyck]] e [[janos-slynt|Janos Slynt]]. Jon ammette di aver ucciso [[qhorin-halfhand|Qhorin]], come Qhorin stesso voleva, di aver vissuto con i bruti e di essere andato a letto con una di loro. Janos chiede la sua testa, e Alliser non crede a una parola di Jon. Jon li avverte che [[mance-rayder|Mance Rayder]] sta arrivando con centomila bruti. Aemon invece crede a Jon, che salva la testa.',
+        en: 'Jon has recovered from [[ygritte|Ygritte]]’s arrows. He tells [[samwell-tarly|Sam]] that he always envied [[robb-stark|Robb]], now dead, but could never hate him. Sam brings Jon before a panel of five brothers, among them Maester [[aemon|Aemon]], [[alliser-thorne|Alliser Thorne]], the acting Lord Commander, [[othell-yarwyck|Othell Yarwyck]] and [[janos-slynt|Janos Slynt]]. Jon admits that he killed [[qhorin-halfhand|Qhorin]], at Qhorin’s own wish, and that he lived with the wildlings and lay with one of them. Janos calls for Jon’s head, and Alliser does not believe a word Jon says. Jon warns them that [[mance-rayder|Mance Rayder]] is coming with a hundred thousand wildlings. Aemon believes Jon, and Jon keeps his head.',
+      },
+    ),
+    onScreen(
+      [35, 276],
+      {
+        it: 'L’assalto alla Fortezza di Craster',
+        en: 'The raid on Craster’s Keep',
+      },
+      {
+        it: 'Con [[grenn|Grenn]], [[eddison-tollett|Edd]] e altri volontari, Jon va alla Fortezza di Craster, dove si nascondono gli ammutinati che hanno ucciso il Lord Comandante [[jeor-mormont|Mormont]]. Una recluta mandata in avanscoperta trova [[bran-stark|Bran]] prigioniero in una capanna, ma mente a Jon dicendo che lì dentro ci sono solo cani. Al calar della notte i confratelli attaccano. Bran vede Jon nella mischia e se ne va senza raggiungerlo. Jon si batte con [[karl-tanner|Karl Tanner]], che ha la meglio finché una delle mogli di Craster non pugnala Karl alle spalle; allora Jon pianta Lungo Artiglio nella nuca di Karl. [[ghost-direwolf|Spettro]] torna da Jon. Le mogli di Craster rifiutano di venire a sud, e Jon fa bruciare la fortezza.',
+        en: 'With [[grenn|Grenn]], [[eddison-tollett|Edd]] and other volunteers, Jon goes to Craster’s Keep, where the mutineers who killed Lord Commander [[jeor-mormont|Mormont]] are hiding. A recruit sent to scout the keep finds [[bran-stark|Bran]] held in a hut, but lies to Jon that only dogs are kept there. At nightfall the brothers attack. Bran sees Jon in the fighting and leaves without reaching him. Jon fights [[karl-tanner|Karl Tanner]], who has the upper hand until one of Craster’s wives stabs Karl from behind; then Jon drives Longclaw through the back of Karl’s skull. [[ghost-direwolf|Ghost]] comes back to Jon. Craster’s wives refuse to come south, and Jon has the keep burned.',
+      },
+    ),
+    onScreen(
+      [39, 208],
+      { it: 'La notte dell’attacco', en: 'The night of the attack' },
+      {
+        it: 'L’esercito di [[mance-rayder|Mance]] attacca la Barriera da nord, mentre la banda di [[tormund|Tormund]] assalta Castello Nero da sud. [[alliser-thorne|Alliser]] scende a combattere e lascia il comando della Barriera a [[janos-slynt|Janos]]; quando Janos crolla, il comando passa a Jon. Jon manda [[grenn|Grenn]] a tenere il cancello interno contro un gigante, poi scende anche lui. Nel cortile uccide il Magnar dei Thenn con un martello da fabbro. [[ygritte|Ygritte]] punta l’arco contro Jon ma esita, e un ragazzo del castello la colpisce con una freccia; Ygritte muore tra le braccia di Jon. Jon fa prigioniero Tormund. Al mattino Grenn viene trovato morto al cancello. Jon lascia Lungo Artiglio a [[samwell-tarly|Sam]] e va a nord per uccidere Mance.',
+        en: '[[mance-rayder|Mance]]’s army attacks the Wall from the north while [[tormund|Tormund]]’s band storms Castle Black from the south. [[alliser-thorne|Alliser]] goes down to fight and leaves [[janos-slynt|Janos]] in command on the Wall; when Janos falters, Jon takes command. Jon sends [[grenn|Grenn]] to hold the inner gate against a giant, then goes down himself. In the courtyard he kills the Magnar of the Thenns with a blacksmith’s hammer. [[ygritte|Ygritte]] aims at Jon but hesitates, and a boy of the castle shoots her; she dies in Jon’s arms. Jon takes Tormund prisoner. In the morning Grenn is found dead at the gate. Jon leaves Longclaw with [[samwell-tarly|Sam]] and walks north to kill Mance.',
+      },
+    ),
+    onScreen(
+      [40, 220],
+      { it: 'Un brindisi nella tenda di Mance', en: 'A drink in Mance’s tent' },
+      {
+        it: 'Jon raggiunge l’accampamento di [[mance-rayder|Mance]]. Mance chiede a Jon di [[ygritte|Ygritte]], e i due brindano a lei, poi a [[mag-the-mighty|Mag il Possente]], il gigante morto al cancello interno, e a [[grenn|Grenn]], che quel cancello lo ha tenuto. Mance offre la pace se i Guardiani lasceranno passare i bruti oltre la Barriera, e capisce che Jon è venuto per ucciderlo. Prima che Jon possa agire, i cavalieri di [[stannis-baratheon|Stannis]] piombano sull’accampamento, e Mance si arrende. Jon si presenta a Stannis come figlio di [[eddard-stark|Eddard Stark]], e consiglia a Stannis di tenere Mance prigioniero e di ascoltarlo. Al rogo dei confratelli caduti [[melisandre|Melisandre]] fissa Jon. Su richiesta di [[tormund|Tormund]], Jon brucia Ygritte oltre la Barriera.',
+        en: 'Jon reaches [[mance-rayder|Mance]]’s camp. Mance asks Jon about [[ygritte|Ygritte]], and they drink to her, then to [[mag-the-mighty|Mag the Mighty]], the giant who died at the inner gate, and to [[grenn|Grenn]], who held it. Mance offers peace if the Watch lets the wildlings through the Wall, and sees that Jon came to kill him. Before Jon can act, [[stannis-baratheon|Stannis]]’s knights fall on the camp, and Mance surrenders. Jon introduces himself to Stannis as the son of [[eddard-stark|Eddard Stark]], and advises Stannis to keep Mance prisoner and hear Mance out. At the pyre of the fallen brothers [[melisandre|Melisandre]] stares at Jon. At [[tormund|Tormund]]’s request, Jon burns Ygritte beyond the Wall.',
+      },
+    ),
+    inBooks(
+      [39, 199],
+      { it: 'La scala', en: 'The stair' },
+      {
+        it: '[[donal-noye|Donal Noye]] e Jon fortificano Castello Nero come possono contro i predoni di [[styr|Styr]], che arrivano da sud. Quando i Thenn attaccano molti difensori muoiono, e Jon tira frecce da un tetto. Ha [[ygritte|Ygritte]] sotto tiro, ma non riesce a scoccare. Noye fa saltare i barili che aveva sistemato lungo la parte bassa della scala, e la scala e un pezzo della Barriera crollano sul Magnar e sui suoi uomini. Dopo, Jon trova Ygritte trafitta al petto da un dardo di balestra scoccato da qualcun altro, e Ygritte gli muore tra le braccia.',
+        en: '[[donal-noye|Donal Noye]] and Jon fortify Castle Black as well as they can against [[styr|Styr]]’s raiders, coming from the south. When the Thenns attack, many defenders die, and Jon shoots arrows from a rooftop. He has [[ygritte|Ygritte]] in his sights but cannot loose. Noye sets off the kegs he placed along the lower stair, and the stair and a slab of the Wall come down on the Magnar and his men. Afterwards Jon finds Ygritte, shot through the chest with a crossbow by someone else, and she dies in his arms.',
+      },
+    ),
+    inBooks(
+      [39, 213],
+      { it: 'La cella di ghiaccio', en: 'The ice cell' },
+      {
+        it: 'I confratelli distruggono la grande testuggine sotto cui avanzano i predoni di [[mance-rayder|Mance]]. Jon viene tirato giù dal letto da alcuni uomini del Forte Orientale e portato davanti ad [[alliser-thorne|Alliser Thorne]] e a [[janos-slynt|Janos Slynt]]. I due accusano Jon di essere un voltagabbana e uno spergiuro, e usano il prigioniero [[lord-of-bones|Lord delle Ossa]] a sostegno dell’accusa. Maestro [[aemon|Aemon]] non riesce a far cambiare idea a Janos. Janos, contento di punire un figlio di [[eddard-stark|Ned Stark]], fa gettare Jon in una cella di ghiaccio.',
+        en: 'The brothers destroy the great turtle under which [[mance-rayder|Mance]]’s raiders advance. Jon is pulled from his bed by men from Eastwatch and brought before [[alliser-thorne|Alliser Thorne]] and [[janos-slynt|Janos Slynt]]. The two call Jon a turncloak and an oathbreaker, and use the captive [[lord-of-bones|Lord of Bones]] to back the charge. Maester [[aemon|Aemon]] cannot change Janos’s mind. Janos, glad to punish a son of [[eddard-stark|Ned Stark]], has Jon thrown into an ice cell.',
+      },
+    ),
+    inBooks(
+      [40, 217],
+      { it: 'Inviato da Mance', en: 'Sent to Mance' },
+      {
+        it: '[[janos-slynt|Janos]] fa uscire Jon dalla cella e lo manda a trattare con [[mance-rayder|Mance]], con l’ordine di uccidere il re dei bruti. [[tormund|Tormund]] accoglie Jon quasi da amico. Mance mostra a Jon il Corno dell’Inverno e dice che preferirebbe non suonarlo: i bruti fuggono dagli Estranei, e senza la Barriera nessun luogo sarebbe sicuro. Offre il Corno se i Guardiani lasceranno passare la sua gente. Poi dei cavalieri attaccano l’accampamento da est e da nord, gridando il nome di [[stannis-baratheon|Stannis]], e Mance viene catturato. Nella tenda di Mance Jon trova [[dalla|Dalla]] che sta partorendo, aiutata da [[val|Val]].',
+        en: '[[janos-slynt|Janos]] takes Jon out of the cell and sends him to treat with [[mance-rayder|Mance]], with orders to kill the wildling king. [[tormund|Tormund]] greets Jon almost as a friend. Mance shows Jon the Horn of Winter and says he would rather not blow it: the wildlings are fleeing the Others, and without the Wall nowhere would be safe. Mance offers the Horn if the Watch lets his people through. Then knights attack the camp from the east and the north, shouting for [[stannis-baratheon|Stannis]], and Mance is taken. In Mance’s tent Jon finds [[dalla|Dalla]] giving birth, with [[val|Val]] helping her.',
+      },
+    ),
+    inBooks(
+      [42, 223],
+      { it: 'L’elezione', en: 'The choosing' },
+      {
+        it: '[[stannis-baratheon|Stannis]] ha offerto a Jon di legittimarlo e di farlo lord di Grande Inverno. Jon sente [[alliser-thorne|Alliser]] e [[bowen-marsh|Bowen Marsh]] parlare di una lettera in cui lord [[tywin-lannister|Tywin]] appoggiava [[janos-slynt|Janos]] come Lord Comandante. Combattuto, Jon esce oltre la Barriera, dove [[ghost-direwolf|Spettro]] torna da lui. Gli occhi rossi di Spettro sono quelli di un albero-diga, e Jon sceglie gli antichi dèi. All’elezione scopre che è stato proposto anche il suo nome. [[othell-yarwyck|Othell Yarwyck]] si ritira in favore di Jon, il corvo di Mormont si posa sulla spalla di Jon chiamandolo per nome, e i confratelli eleggono Jon novecentonovantottesimo Lord Comandante dei Guardiani della notte.',
+        en: '[[stannis-baratheon|Stannis]] has offered to legitimize Jon and make him Lord of Winterfell. Jon overhears [[alliser-thorne|Alliser]] and [[bowen-marsh|Bowen Marsh]] speak of a letter in which Lord [[tywin-lannister|Tywin]] backed [[janos-slynt|Janos]] as Lord Commander. Torn, Jon walks out beyond the Wall, where [[ghost-direwolf|Ghost]] comes back to him. Ghost’s red eyes are a weirwood’s, and Jon chooses the old gods. At the choosing he finds his own name put forward. [[othell-yarwyck|Othell Yarwyck]] withdraws in Jon’s favour, Mormont’s raven lands on Jon’s shoulder calling his name, and the brothers elect Jon the 998th Lord Commander of the Night’s Watch.',
+      },
+    ),
   ],
   'jeor-mormont': [
     inBooks(
@@ -1970,6 +2037,14 @@ export const season1Chronicles = {
         en: '[[jon-snow|Jon Snow]] comes back to Castle Black from the south, his leg wounded by an arrow. Aemon cleans and binds the wound. He tells Jon that Lord Commander [[jeor-mormont|Jeor Mormont]] was betrayed and killed by his own men at Craster’s Keep, and that of the men who were there only twelve made it back to the Wall. [[grenn|Grenn]] and [[eddison-tollett|Edd]] are among them.',
       },
     ),
+    onScreen(
+      [40, 220],
+      { it: 'Il rogo nel cortile', en: 'The pyre in the courtyard' },
+      {
+        it: 'La notte dell’attacco Aemon sorprende [[samwell-tarly|Sam]] a leggere dei bruti, intuisce che Sam ama [[gilly|Gilly]] e ricorda la ragazza che lui stesso aveva amato. Dopo la battaglia Aemon parla davanti al rogo dei confratelli caduti: sono morti per gente che non conoscerà mai i loro nomi, e i vivi devono custodirne la memoria. Sam aiuta Aemon ad accendere il rogo, sotto gli occhi di [[stannis-baratheon|Stannis]] e [[davos-seaworth|Davos]]. Aemon cura anche le ferite di freccia di [[tormund|Tormund]], prigioniero, perché un maestro giura di curare amici e nemici.',
+        en: 'On the night of the attack, Aemon finds [[samwell-tarly|Sam]] reading about the wildlings, guesses that Sam loves [[gilly|Gilly]], and remembers the girl he once loved himself. After the battle Aemon speaks over the pyre of the fallen brothers: they died for people who will never know who they were, and the living must keep their memory. Sam helps Aemon light the pyre as [[stannis-baratheon|Stannis]] and [[davos-seaworth|Davos]] look on. Aemon also tends the arrow wounds of the captive [[tormund|Tormund]], since a maester is sworn to heal friend and foe.',
+      },
+    ),
   ],
   'samwell-tarly': [
     inBoth(
@@ -2184,6 +2259,38 @@ export const season1Chronicles = {
         en: 'Sam brings [[gilly|Gilly]] through the Wall by the well of the Nightfort. As he climbs out, [[meera-reed|Meera Reed]] overpowers him. He knows [[bran-stark|Bran]] by his direwolf and by [[hodor|Hodor]], and after protesting he agrees to lead Bran’s party north of the Wall, giving them all his dragonglass. At Castle Black, Maester [[aemon|Aemon]] is furious with him, until Sam recites his oath and says that Gilly was one of [[craster|Craster]]’s wives. Aemon gives her shelter and orders Sam to send every raven: the White Walkers have returned. Then Sam sees [[jon-snow|Jon]] again, wounded, and is overjoyed that he is alive.',
       },
     ),
+    onScreen(
+      [33, 199],
+      { it: 'Una stanza a Città della Talpa', en: 'A room in Mole’s Town' },
+      {
+        it: 'Temendo per la sicurezza di [[gilly|Gilly]], Sam porta lei e il suo bambino a Città della Talpa, il villaggio dove i confratelli vanno a sfogare i loro vizi. La lascia in una locanda e avverte i gestori che nessuno deve toccare Gilly, e promette di andarla a trovare più spesso che può. A Castello Nero tornano [[grenn|Grenn]] ed [[eddison-tollett|Edd]], fuggiti dalla Fortezza di Craster, e [[jon-snow|Jon]] insiste perché i confratelli si occupino degli ammutinati prima che li raggiunga [[mance-rayder|Mance]].',
+        en: 'Fearing for [[gilly|Gilly]]’s safety, Sam takes her and her baby to Mole’s Town, the village where the brothers go for their vices. He leaves her at an inn, tells the people there that she is not to be touched, and promises to visit as often as he can. At Castle Black, [[grenn|Grenn]] and [[eddison-tollett|Edd]] return after escaping Craster’s Keep, and [[jon-snow|Jon]] urges the brothers to deal with the mutineers before [[mance-rayder|Mance]] reaches them.',
+      },
+    ),
+    onScreen(
+      [39, 208],
+      { it: 'Gilly al cancello', en: 'Gilly at the gate' },
+      {
+        it: 'Di guardia in cima alla Barriera, Sam tempesta [[jon-snow|Jon]] di domande su [[ygritte|Ygritte]]. Più tardi maestro [[aemon|Aemon]] intuisce che Sam ama [[gilly|Gilly]]. Gilly, sopravvissuta al saccheggio di Città della Talpa, arriva al cancello, e Sam costringe [[pypar|Pyp]] a farla entrare. Quando comincia l’attacco Sam nasconde Gilly in un magazzino, e i due si baciano. Pyp viene colpito al collo da una freccia, e Sam resta accanto all’amico finché Pyp non muore. Sam uccide un Thenn con un dardo di balestra e libera [[ghost-direwolf|Spettro]] perché combatta. Al mattino Jon lascia Lungo Artiglio a Sam prima di partire verso nord.',
+        en: 'On watch atop the Wall, Sam presses [[jon-snow|Jon]] about [[ygritte|Ygritte]]. Later Maester [[aemon|Aemon]] guesses that Sam loves [[gilly|Gilly]]. Gilly, alive after the sack of Mole’s Town, reaches the gate, and Sam makes [[pypar|Pyp]] let her in. As the attack begins, Sam hides Gilly in a storeroom, and they kiss. Pyp is shot through the neck, and Sam stays with his friend until Pyp dies. Sam kills a Thenn with a crossbow bolt and frees [[ghost-direwolf|Ghost]] for the fight. In the morning Jon leaves Longclaw with Sam before going north.',
+      },
+    ),
+    inBooks(
+      [30, 200],
+      { it: 'La Porta Nera', en: 'The Black Gate' },
+      {
+        it: 'Sam e [[gilly|Gilly]], con il bambino di Gilly, risalgono un pozzo fino al Forte della Notte e vi trovano [[bran-stark|Bran]], [[hodor|Hodor]], [[meera-reed|Meera]] e [[jojen-reed|Jojen Reed]]. Un cavaliere vestito di nero dalle mani gelide, che loro chiamano [[coldhands|Manifredde]], li ha guidati fino alla Porta Nera e li ha mandati a cercare Bran, ma la Barriera non lascia passare Manifredde. Jojen dice che è Bran quello che Manifredde cerca. Sam riconosce Bran e giura, sulla sua amicizia con [[jon-snow|Jon]], di mantenere il segreto di Bran. Sam li accompagna alla Porta Nera, pronuncia il giuramento davanti al volto dell’albero-diga, e la porta si apre per loro.',
+        en: 'Sam and [[gilly|Gilly]] climb up a well into the Nightfort, carrying Gilly’s baby, and find [[bran-stark|Bran]], [[hodor|Hodor]], [[meera-reed|Meera]] and [[jojen-reed|Jojen Reed]] there. A rider in black with ice-cold hands, whom they call [[coldhands|Coldhands]], led them to the Black Gate and sent them to find Bran, but the Wall would not let Coldhands through. Jojen says Bran is the one Coldhands seeks. Sam recognises Bran and swears on his friendship with [[jon-snow|Jon]] to keep Bran’s secret. Sam leads them to the Black Gate, says his vows to its weirwood face, and the gate opens for them.',
+      },
+    ),
+    inBooks(
+      [40, 222],
+      { it: 'Due candidati', en: 'Two candidates' },
+      {
+        it: 'A Castello Nero [[gilly|Gilly]] allatta suo figlio e quello di [[dalla|Dalla]], morta di parto. Fedele al giuramento fatto a [[coldhands|Manifredde]], Sam non rivela a nessuno, neppure a [[jon-snow|Jon]], che [[bran-stark|Bran]] è vivo. L’elezione del Lord Comandante si trascina, e [[janos-slynt|Janos Slynt]] guadagna voti. Maestro [[aemon|Aemon]] lascia intendere che Sam potrebbe aiutare. Sam parla con [[cotter-pyke|Cotter Pyke]] e con il rivale di Cotter della Torre delle Ombre, mettendo l’uno contro l’altro, finché ciascuno dei due accetta di sostenere Jon.',
+        en: 'At Castle Black, [[gilly|Gilly]] nurses her own son and the son of [[dalla|Dalla]], who died giving birth. True to the oath he swore to [[coldhands|Coldhands]], Sam tells no one, not even [[jon-snow|Jon]], that [[bran-stark|Bran]] is alive. The choosing of a new Lord Commander drags on, and [[janos-slynt|Janos Slynt]] gains votes. Maester [[aemon|Aemon]] hints that Sam could help. Sam speaks to [[cotter-pyke|Cotter Pyke]] and to Cotter’s rival of the Shadow Tower, playing one against the other, until each agrees to back Jon.',
+      },
+    ),
   ],
   'alliser-thorne': [
     inBoth(
@@ -2224,6 +2331,14 @@ export const season1Chronicles = {
       {
         it: 'Dopo che i ranger morti si sono rianimati a Castello Nero e [[jon-snow|Jon Snow]] ha salvato il lord comandante, [[jeor-mormont|Jeor Mormont]] allontana Alliser dalla Barriera. Alliser dovrà andare ad Approdo del Re con la mano mozzata di uno dei morti, deporla davanti al re e chiedere aiuto per i Guardiani della notte.',
         en: 'After the dead rangers rise at Castle Black and [[jon-snow|Jon Snow]] saves the Lord Commander, [[jeor-mormont|Jeor Mormont]] sends Alliser away from the Wall. Alliser is to ride to King’s Landing with the severed hand of one of the dead men, lay it before the king and ask for help for the Night’s Watch.',
+      },
+    ),
+    onScreen(
+      [39, 208],
+      { it: 'Giù nel cortile', en: 'Down into the courtyard' },
+      {
+        it: 'Mentre i fuochi dei bruti illuminano il nord, Alliser ammette con [[jon-snow|Jon]] che avrebbero dovuto bloccare il cancello, come Jon aveva consigliato. Quando la banda di [[tormund|Tormund]] attacca Castello Nero da sud, Alliser lascia [[janos-slynt|Janos Slynt]] al comando sulla Barriera e scende a combattere. Con un discorso rianima i confratelli e guida la carica nel cortile. Affronta Tormund sulle passerelle, viene ferito gravemente e trascinato al sicuro, mentre continua a dare ordini.',
+        en: 'As the wildlings’ fires light up the north, Alliser admits to [[jon-snow|Jon]] that they should have sealed the gate, as Jon advised. When [[tormund|Tormund]]’s band attacks Castle Black from the south, Alliser leaves [[janos-slynt|Janos Slynt]] in command on the Wall and goes down to fight. Alliser rallies the brothers with a speech and leads the charge in the courtyard. He duels Tormund on the catwalks, is badly wounded, and is dragged to safety, still shouting orders.',
       },
     ),
   ],
@@ -2481,6 +2596,14 @@ export const season1Chronicles = {
         en: 'Grenn is one of only twelve men back at the Wall from Craster’s Keep, where Lord Commander [[jeor-mormont|Jeor Mormont]] was betrayed and killed. When [[jon-snow|Jon]] comes back to Castle Black from the south with a wounded leg, Grenn gives him the news the castle has heard: Winterfell has been burned, and [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are dead at [[theon-greyjoy|Theon Greyjoy]]’s hands. Jon answers that there must be some mistake, because he saw a grey direwolf at Queenscrown.',
       },
     ),
+    onScreen(
+      [39, 199],
+      { it: 'Il cancello interno', en: 'The inner gate' },
+      {
+        it: 'Grenn ed [[eddison-tollett|Edd]] sono fuggiti dalla Fortezza di Craster e sono tornati a Castello Nero. Quando l’esercito di [[mance-rayder|Mance]] attacca la Barriera, Grenn convince con l’inganno [[janos-slynt|Janos Slynt]] a lasciare il posto, così che il comando passi a [[jon-snow|Jon]]. Un gigante sfonda il cancello esterno, e Jon manda Grenn con pochi confratelli a tenere il cancello interno a ogni costo. Quando uno di loro si tira indietro, Grenn rincuora tutti recitando il giuramento dei Guardiani della notte. Il gigante si scaglia contro il cancello. Al mattino Grenn giace morto tra i confratelli che lo hanno tenuto.',
+        en: 'Grenn and [[eddison-tollett|Edd]] have escaped Craster’s Keep and are back at Castle Black. When [[mance-rayder|Mance]]’s army attacks the Wall, Grenn tricks [[janos-slynt|Janos Slynt]] into leaving his post so that [[jon-snow|Jon]] can take command. A giant breaks through the outer gate, and Jon sends Grenn with a few brothers to hold the inner gate at any cost. When one of them cowers, Grenn steadies them all by reciting the oath of the Night’s Watch. The giant hurls himself at the gate. In the morning Grenn lies dead among the brothers who held it.',
+      },
+    ),
   ],
   'pypar': [
     inBoth(
@@ -2531,6 +2654,14 @@ export const season1Chronicles = {
       {
         it: 'A Castello Nero Pyp è con [[samwell-tarly|Sam]], tornato da oltre la Barriera, quando le guardie portano dentro [[jon-snow|Jon]]. Jon è arrivato a cavallo da sud, gravemente ferito da tre frecce e mezzo svenuto, dopo essere fuggito dai bruti. Pyp e Sam sono felicissimi di rivederlo vivo, e insistono perché le sue ferite vengano curate subito.',
         en: 'At Castle Black, Pyp is with [[samwell-tarly|Sam]], back from beyond the Wall, when the guards bring [[jon-snow|Jon]] inside. Jon has ridden in from the south, badly wounded by three arrows and drifting in and out of consciousness, after fleeing the wildlings. Pyp and Sam are overjoyed to see him alive, and insist that his wounds be seen to at once.',
+      },
+    ),
+    onScreen(
+      [39, 199],
+      { it: 'Una balestra al cancello', en: 'A crossbow at the gate' },
+      {
+        it: 'Pyp è di guardia al cancello quando [[gilly|Gilly]] supplica di entrare. Pyp rifiuta, perché il cancello non va aperto per nessun motivo, finché [[samwell-tarly|Sam]] non gli urla contro. Quando i bruti attaccano, Pyp confessa a Sam di non aver mai visto una vera battaglia. Tira con la balestra sugli assalitori, sbagliando un colpo dopo l’altro, poi ne uccide uno. [[ygritte|Ygritte]] colpisce Pyp al collo con una freccia, e Pyp muore con Sam accanto.',
+        en: 'Pyp is at the gate when [[gilly|Gilly]] begs to be let in. Pyp refuses, since the gate is not to be opened for anyone, until [[samwell-tarly|Sam]] shouts at him. When the wildlings attack, Pyp admits to Sam that he has never seen a real battle. He fires a crossbow at the attackers, missing again and again, then kills one. [[ygritte|Ygritte]] shoots Pyp through the neck, and Pyp dies with Sam beside him.',
       },
     ),
   ],
@@ -2584,6 +2715,22 @@ export const season1Chronicles = {
       {
         it: 'Alla Fortezza di Craster Rast avverte [[grenn|Grenn]] ed [[eddison-tollett|Edd]] che [[craster|Craster]] potrebbe consegnarli agli Estranei. Nella sala accusa Craster di nascondere le scorte e lo chiama bastardo. Craster lo minaccia con l’ascia, e il lord comandante [[jeor-mormont|Mormont]] trattiene Rast. Quando un altro confratello uccide Craster e Mormont sguaina la spada, Rast pugnala Mormont alla schiena. Mormont lo afferra per la gola e quasi lo strozza, poi crolla sputando sangue. Rast lo finisce a coltellate alla gola. Coperto di sangue, grida a [[samwell-tarly|Sam]], in fuga, che presto taglierà la gola anche a lui.',
         en: 'At Craster’s Keep, Rast warns [[grenn|Grenn]] and [[eddison-tollett|Edd]] that [[craster|Craster]] could hand them over to the White Walkers. In the hall he accuses Craster of hiding his stores and calls him a bastard. Craster threatens him with his axe, and Lord Commander [[jeor-mormont|Mormont]] holds Rast back. When another brother kills Craster and Mormont draws his sword, Rast stabs Mormont in the back. Mormont grabs him by the throat and nearly chokes him, then sinks down coughing blood. Rast finishes him with a knife to the throat. Covered in blood, he shouts after the fleeing [[samwell-tarly|Sam]] that he will soon cut Sam’s throat too.',
+      },
+    ),
+    onScreen(
+      [35, 276],
+      { it: 'La gabbia della bestia', en: 'The beast’s cage' },
+      {
+        it: 'Alla Fortezza di Craster Rast è agli ordini di [[karl-tanner|Karl Tanner]]. Su ordine di Karl lascia all’aperto l’ultimo figlio di Craster come dono agli dèi, e tormenta [[ghost-direwolf|Spettro]], chiuso in gabbia dagli ammutinati, negandogli l’acqua. Quando i confratelli guidati da [[jon-snow|Jon]] attaccano la fortezza, Rast avverte Karl, poi fugge nella foresta. Arriva alla gabbia, la trova aperta, e Spettro gli balza addosso e lo uccide.',
+        en: 'At Craster’s Keep, Rast takes his orders from [[karl-tanner|Karl Tanner]]. At Karl’s word Rast leaves Craster’s last son out on open ground as a gift to the gods, and taunts [[ghost-direwolf|Ghost]], caged by the mutineers, by holding back water. When brothers of the Watch led by [[jon-snow|Jon]] attack the keep, Rast warns Karl, then runs into the forest. He reaches the cage and finds it open, and Ghost leaps out and kills Rast.',
+      },
+    ),
+    inBooks(
+      [35, 199],
+      { it: 'Rimasto a Castello Nero', en: 'Left at Castle Black' },
+      {
+        it: 'Rast è tra gli uomini rimasti a Castello Nero quando altri confratelli partono verso ovest, dove si segnalano bruti. [[donal-noye|Donal Noye]] e [[jon-snow|Jon]] fortificano il castello come possono contro i predoni che arrivano da sud. Quando i Thenn attaccano, molti difensori muoiono. Rast è uno di loro: un Thenn lo trafigge con una lancia.',
+        en: 'Rast is among the men left behind at Castle Black when other brothers ride west after reports of wildlings. [[donal-noye|Donal Noye]] and [[jon-snow|Jon]] fortify the castle as well as they can against the raiders coming from the south. When the Thenns attack, many of the defenders die. Rast is one of them: a Thenn drives a spear into him.',
       },
     ),
   ],
@@ -2797,6 +2944,14 @@ export const season1Chronicles = {
       {
         it: 'Donal Noye è l’armaiolo e fabbro di Castello Nero, con un braccio solo; si dice che sia stato lui a forgiare il martello da guerra di re [[robert-baratheon|Robert]]. Quando [[grenn|Grenn]], Todder e altre due reclute mettono alle strette [[jon-snow|Jon Snow]] nell’armeria, Noye interrompe la rissa e manda via gli altri. Spiega a Jon che Jon è cresciuto in un castello, addestrato da un maestro d’armi, mentre gli altri non avevano mai preso in mano una spada, e che umiliandoli Jon si fa dei nemici. Jon finisce per dargli ragione.',
         en: 'Donal Noye is the one-armed armorer and smith of Castle Black, and it is said that he forged the warhammer of King [[robert-baratheon|Robert]]. When [[grenn|Grenn]], Todder and two other recruits corner [[jon-snow|Jon Snow]] in the armory, Noye breaks up the fight and sends the others away. He tells Jon that Jon was raised in a castle and trained by a master-at-arms, while the others never held a sword before, and that Jon is making enemies by shaming them. Jon comes to see that Noye is right.',
+      },
+    ),
+    inBooks(
+      [39, 208],
+      { it: 'Il tunnel del cancello', en: 'The gate tunnel' },
+      {
+        it: 'Donal Noye e [[jon-snow|Jon]] fortificano Castello Nero contro i predoni che arrivano da sud. Quando i Thenn attaccano, Noye fa saltare i barili sistemati lungo la parte bassa della scala, e la scala e un pezzo della Barriera crollano su [[styr|Styr]] e sui suoi uomini. Quando l’esercito di [[mance-rayder|Mance]] arriva alla Barriera, Noye lascia il comando a Jon e scende a difendere il cancello. Finita la battaglia, Jon trova Noye morto nel tunnel del cancello, accanto al gigante che ha guidato l’assalto.',
+        en: 'Donal Noye and [[jon-snow|Jon]] fortify Castle Black against the raiders coming from the south. When the Thenns attack, Noye sets off the kegs placed along the lower stair, and the stair and a slab of the Wall come down on [[styr|Styr]] and his men. When [[mance-rayder|Mance]]’s army reaches the Wall, Noye leaves Jon in command and goes down to defend the gate. After the fighting, Jon finds Noye dead in the gate tunnel, beside the giant who led the assault.',
       },
     ),
   ],
@@ -6166,6 +6321,22 @@ export const season1Chronicles = {
       {
         it: 'Al Concilio Janos dice a [[tyrion-lannister|Tyrion]] che c’è bisogno di lui, con le rivolte nelle strade. Giorni dopo, ubriaco alla tavola di Tyrion, raccomanda come successore Allar Deem, l’uomo che per lui ha ucciso una prostituta e la sua bambina, ma non dice chi l’abbia ordinato. Tyrion deride la lancia insanguinata del suo nuovo stemma e gli dice che non ha onore. Il figlio maggiore terrà un titolo e delle terre ma non Harrenhal, e una caracca porterà Janos alla Barriera. Sulla porta incontra il suo successore, [[jacelyn-bywater|ser Jacelyn Bywater]], e viene portato via.',
         en: 'At the council Janos tells [[tyrion-lannister|Tyrion]] he is needed, with rioting in the streets. Days later, drunk at Tyrion’s table, he urges Allar Deem as his successor, the man who killed a whore and her baby girl for him, though he will not say who ordered it. Tyrion mocks the bloody spear on his new arms and tells him he has no honour. His eldest son will keep a title and lands but not Harrenhal, and the carrack Summer’s Dream will take Janos to the Wall. At the door he meets his successor, [[jacelyn-bywater|Ser Jacelyn Bywater]], and is led away.',
+      },
+    ),
+    onScreen(
+      [39, 208],
+      { it: 'Nel magazzino', en: 'In the storeroom' },
+      {
+        it: 'Quando [[alliser-thorne|Alliser Thorne]] scende a combattere, lascia Janos al comando sulla Barriera. Davanti all’esercito dei bruti e ai suoi giganti, Janos, che non ha mai comandato davvero, sbaglia gli ordini. [[grenn|Grenn]] gli dice, mentendo, che Alliser lo vuole di sotto, e Janos se ne va, lasciando il comando a [[jon-snow|Jon]]. Janos si nasconde in un magazzino, dove trova [[gilly|Gilly]] e il suo bambino, e ci resta per tutta la battaglia finché [[samwell-tarly|Sam]] non lo trova.',
+        en: 'When [[alliser-thorne|Alliser Thorne]] goes down to fight, he leaves Janos in command on the Wall. Faced with the wildling army and its giants, Janos, who has never truly led, fumbles his orders. [[grenn|Grenn]] falsely tells Janos that Alliser needs Janos below, and Janos leaves, letting [[jon-snow|Jon]] take command. Janos hides in a storeroom, where he finds [[gilly|Gilly]] and her baby, and stays there through the battle until [[samwell-tarly|Sam]] finds him.',
+      },
+    ),
+    inBooks(
+      [39, 213],
+      { it: 'L’accusa contro Jon', en: 'The charge against Jon' },
+      {
+        it: 'Janos Slynt è arrivato alla Barriera e ha trovato un amico in [[alliser-thorne|Alliser Thorne]]. Alcuni uomini del Forte Orientale trascinano [[jon-snow|Jon]] davanti a loro due, che accusano Jon di essere un voltagabbana e uno spergiuro e usano il prigioniero [[lord-of-bones|Lord delle Ossa]] a sostegno dell’accusa. Maestro [[aemon|Aemon]] non riesce a smuovere Janos. Janos, un tempo comandante della Guardia cittadina di Approdo del Re, si gode l’occasione di punire un figlio di [[eddard-stark|Ned Stark]], e fa gettare Jon in una cella di ghiaccio.',
+        en: 'Janos Slynt has come to the Wall and found a friend in [[alliser-thorne|Alliser Thorne]]. Men from Eastwatch drag [[jon-snow|Jon]] before the two of them, and they accuse Jon of being a turncloak and an oathbreaker, using the captive [[lord-of-bones|Lord of Bones]] to back the charge. Maester [[aemon|Aemon]] cannot sway Janos. Janos, once commander of the City Watch of King’s Landing, relishes the chance to punish a son of [[eddard-stark|Ned Stark]], and has Jon thrown into an ice cell.',
       },
     ),
   ],
@@ -10171,6 +10342,49 @@ export const season1Chronicles = {
         en: 'Bran and the others reach an empty village on a lake, with a tower on an island where, Bran says, Good Queen Alysanne once stayed. He knows of a walkway hidden just beneath the water that leads to it. They spend the night in the tower while a terrible storm rages, and Bran explains that the gates through the Wall were sealed when its castles were abandoned. When [[hodor|Hodor]] starts to scream in fear of the thunder, Bran reaches out to him the way he does to [[summer-direwolf|Summer]], and calms him.',
       },
     ),
+    onScreen(
+      [32, 276],
+      { it: 'Un volto nell’albero-diga', en: 'A face in the weirwood' },
+      {
+        it: 'Dentro [[summer-direwolf|Estate]], Bran caccia un cervo e resta nel lupo per ore. [[meera-reed|Meera]] riporta indietro Bran, e [[jojen-reed|Jojen]] lo avverte che potrebbe dimenticare se stesso e restare intrappolato nel lupo. Più avanti trovano un albero-diga, e Bran si fa portare da [[hodor|Hodor]] fino al tronco. Toccandolo, Bran vede corvi, i morti, la propria caduta, suo padre [[eddard-stark|Eddard]] prima dell’esecuzione e un albero-diga solitario in cima a una montagna spoglia. Una voce dice a Bran di cercare chi parla sotto l’albero, a nord. Bran dice di sapere dove devono andare.',
+        en: 'Warging into [[summer-direwolf|Summer]], Bran hunts a deer and stays inside the wolf for hours. [[meera-reed|Meera]] pulls Bran out, and [[jojen-reed|Jojen]] warns Bran that he could forget himself and stay trapped in the wolf. Farther on they find a weirwood, and Bran has [[hodor|Hodor]] carry him to it. Touching the tree, Bran sees crows, the dead, his own fall, his father [[eddard-stark|Eddard]] before the execution, and a lone weirwood on top of a barren mountain. A voice tells Bran to look for the one speaking beneath the tree, to the north. Bran says he knows where they must go.',
+      },
+    ),
+    onScreen(
+      [34, 276],
+      {
+        it: 'Prigionieri alla Fortezza di Craster',
+        en: 'Prisoners at Craster’s Keep',
+      },
+      {
+        it: 'Vicino alla Fortezza di Craster Bran sente piangere un neonato. Entra in [[summer-direwolf|Estate]] per vedere, ed Estate finisce in una trappola. Bran insiste per liberare Estate e [[ghost-direwolf|Spettro]], che gli ammutinati tengono in gabbia, ma gli ammutinati catturano lui, [[hodor|Hodor]], [[meera-reed|Meera]] e [[jojen-reed|Jojen]]. [[karl-tanner|Karl Tanner]] minaccia di uccidere i Reed se non dicono chi sono. Jojen ha una crisi, e Bran rivela di essere Bran Stark.',
+        en: 'Near Craster’s Keep, Bran hears a baby crying. He wargs into [[summer-direwolf|Summer]] to look, and Summer is caught in a trap. Bran insists on freeing Summer and [[ghost-direwolf|Ghost]], whom the mutineers have caged, but the mutineers take Bran, [[hodor|Hodor]], [[meera-reed|Meera]] and [[jojen-reed|Jojen]] prisoner. [[karl-tanner|Karl Tanner]] threatens to kill the Reeds unless they say who they are. Jojen falls into a fit, and Bran reveals that he is Bran Stark.',
+      },
+    ),
+    onScreen(
+      [35, 276],
+      { it: 'A un passo da Jon', en: 'So close to Jon' },
+      {
+        it: 'Quella notte [[karl-tanner|Karl Tanner]] tenta di violentare [[meera-reed|Meera]], finché [[jojen-reed|Jojen]] non dice di aver visto Karl morto prima della fine della notte. Alcuni confratelli guidati da [[jon-snow|Jon]] attaccano la fortezza. Nella confusione uno degli uomini di Jon entra nella capanna e tenta di portare via Bran, e Bran entra in [[hodor|Hodor]], che uccide l’uomo. Bran vede Jon combattere e vuole raggiungerlo, ma Jojen gli ricorda che Jon li fermerebbe. Bran riparte verso nord con Hodor e i Reed.',
+        en: 'That night [[karl-tanner|Karl Tanner]] tries to rape [[meera-reed|Meera]], until [[jojen-reed|Jojen]] claims a vision of Karl dead before the night is out. Brothers of the Watch led by [[jon-snow|Jon]] attack the keep. In the confusion one of Jon’s men slips into the hut and tries to carry Bran off, and Bran wargs into [[hodor|Hodor]], who kills the man. Bran sees Jon fighting and wants to go to him, but Jojen reminds Bran that Jon would stop them. Bran leaves with Hodor and the Reeds and goes on north.',
+      },
+    ),
+    onScreen(
+      [40, 285],
+      { it: 'La grotta sotto l’albero', en: 'The cave beneath the tree' },
+      {
+        it: 'Bran e i Reed arrivano al grande albero del cuore delle visioni di Bran mentre [[jojen-reed|Jojen]], malato, crolla. I morti sbucano dalla neve. Bran entra in [[hodor|Hodor]] e combatte accanto a [[summer-direwolf|Estate]], ma i morti continuano ad arrivare, e Jojen viene trafitto più volte. Una bambina all’ingresso di una grotta brucia i morti con il fuoco delle sue mani. [[meera-reed|Meera]] taglia la gola al fratello morente, e la bambina brucia il corpo di Jojen. Nella grotta, tra le radici dell’albero-diga, un vecchio dice a Bran di averlo osservato per tutta la vita, e che Bran non camminerà mai più, ma volerà.',
+        en: 'Bran and the Reeds reach the great heart tree of Bran’s visions as [[jojen-reed|Jojen]] collapses, sick. The dead burst from the snow. Bran wargs into [[hodor|Hodor]] and fights beside [[summer-direwolf|Summer]], but more of the dead keep coming, and Jojen is stabbed again and again. A girl at a cave mouth burns the dead with fire from her hands. [[meera-reed|Meera]] cuts her dying brother’s throat, and the girl burns Jojen’s body. In the cave, among the weirwood roots, an old man tells Bran that he has watched Bran all his life, and that Bran will never walk again, but will fly.',
+      },
+    ),
+    inBooks(
+      [30, 200],
+      { it: 'Passi nel pozzo', en: 'Footsteps in the well' },
+      {
+        it: 'Bran ricorda le storie dell’orrore sul Forte della Notte, ma [[meera-reed|Meera]] e [[jojen-reed|Jojen]] non hanno paura. Di notte si sentono passi risalire il pozzo. Bran entra in [[hodor|Hodor]] e gli fa impugnare una spada, ma dal pozzo escono solo [[samwell-tarly|Sam]] e [[gilly|Gilly]], con il bambino di Gilly. Raccontano che [[coldhands|Manifredde]] li ha portati alla Porta Nera e li ha mandati a cercare Bran. Sam riconosce Bran e giura di mantenere il segreto di Bran. Sam apre per loro la Porta Nera, e Bran prosegue oltre la Barriera.',
+        en: 'Bran remembers the horror tales of the Nightfort, but [[meera-reed|Meera]] and [[jojen-reed|Jojen]] are not afraid. At night footsteps come up the well. Bran wargs into [[hodor|Hodor]] and makes Hodor take up a sword, but only [[samwell-tarly|Sam]] and [[gilly|Gilly]] climb out, with Gilly’s baby. [[coldhands|Coldhands]], they say, brought them to the Black Gate and sent them to find Bran. Sam recognises Bran and swears to keep Bran’s secret. Sam opens the Black Gate for them, and Bran goes on north of the Wall.',
+      },
+    ),
   ],
   'rickon-stark': [
     inBoth(
@@ -10474,6 +10688,34 @@ export const season1Chronicles = {
         en: 'Theon wakes on the cross, his trousers bloodied and sewn up. His tormentor eats a sausage and laughs about what he took from him. Theon begs to be killed. He is worth more alive, the young man answers, and gives him a new name: Reek, because he smells. Twice Theon says that his name is Theon Greyjoy, and twice he is beaten. At last he gives in: his name is Reek. His tormentor is [[roose-bolton|Lord Bolton]]’s bastard, [[ramsay-snow|Ramsay Snow]], who sends what he took to Theon’s family at Pyke.',
       },
     ),
+    // Stage 4 (#1777), the show's: "The Lion and the Rose" (32), "The Laws
+    // of Gods and Men" (36) and "The Mountain and the Viper" (38). The books
+    // tell the Dreadfort in A Dance with Dragons, past the stage (#852):
+    // Reek I (284) and Reek II (292) only order them.
+    onScreen(
+      [32, 284],
+      { it: 'Il rasoio', en: 'The razor' },
+      {
+        it: 'Theon, che ora si chiama Reek, serve [[ramsay-snow|Ramsay Snow]] a Forte Terrore. Reek arranca dietro a Ramsay e a [[myranda|Myranda]] mentre danno la caccia a una ragazza nei boschi, e guarda inorridito i cani di Ramsay sbranare la ragazza. Quando [[roose-bolton|Roose Bolton]] torna a casa, Ramsay si fa radere da Reek davanti a Roose, per mostrare che Reek non tradirà mai i Bolton. Reek ammette che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono vivi. Ramsay racconta a Reek che è stato Roose a pugnalare al cuore [[robb-stark|Robb]]. Per un attimo Reek tiene il rasoio alla gola di Ramsay, poi continua a radere Ramsay. Quando Roose manda uno dei propri uomini a cercare i ragazzi, Reek dice che forse sono dal loro fratellastro [[jon-snow|Jon Snow]], al Castello Nero.',
+        en: 'Theon, now called Reek, serves [[ramsay-snow|Ramsay Snow]] at the Dreadfort. Reek limps behind Ramsay and [[myranda|Myranda]] as they hunt a girl through the woods, and watches in horror as Ramsay’s dogs tear the girl apart. When [[roose-bolton|Roose Bolton]] comes home, Ramsay has Reek shave Ramsay in front of Roose, to show that Reek will never betray the Boltons. Reek admits that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are alive. Ramsay tells Reek that it was Roose who stabbed [[robb-stark|Robb]] through the heart. For a moment Reek holds the razor at Ramsay’s throat, then goes on shaving Ramsay. When Roose sends one of his men after the boys, Reek says that they may be with their half-brother [[jon-snow|Jon Snow]] at Castle Black.',
+      },
+    ),
+    onScreen(
+      [36, 292],
+      { it: 'Nel canile', en: 'In the kennels' },
+      {
+        it: 'Theon, ridotto a Reek, dorme nei canili di Forte Terrore quando la sorella [[asha-greyjoy|Yara]] entra nel castello con un gruppo di uomini di ferro per riportare a casa il fratello. Reek non vuole andare: crede che sia un altro tranello di [[ramsay-snow|Ramsay]], e grida di essere Reek, non Theon Greyjoy. Arriva Ramsay con i soldati dei Bolton, e nello scontro Reek morde la mano di Yara e torna a rintanarsi nella gabbia. Ramsay sguinzaglia i cani, e Yara e gli uomini di ferro fuggono senza Theon. Come premio, Ramsay prepara un bagno per Reek e lava Reek di persona. Ramsay ha bisogno di Reek per riprendere agli uomini di ferro la roccaforte che sbarra la strada verso il Nord: Reek dovrà fingersi Theon Greyjoy.',
+        en: 'Theon, as Reek, is sleeping in the kennels of the Dreadfort when his sister [[asha-greyjoy|Yara]] breaks into the castle with a band of ironborn to take her brother home. Reek will not go: he thinks it is another of [[ramsay-snow|Ramsay]]’s tricks, and screams that he is Reek, not Theon Greyjoy. Ramsay arrives with Bolton soldiers, and in the fight Reek bites Yara’s hand and crawls back into his cage. Ramsay looses the dogs, and Yara and the ironborn flee without Theon. As a reward, Ramsay gives Reek a bath and washes Reek in person. Ramsay needs Reek to win back the ironborn’s stronghold that bars the road north: Reek must pretend to be Theon Greyjoy.',
+      },
+    ),
+    onScreen(
+      [38, 292],
+      { it: 'Il principe Theon', en: 'Prince Theon' },
+      {
+        it: '[[ramsay-snow|Ramsay]] assedia Moat Cailin e manda Reek a trattare con la guarnigione degli uomini di ferro, nei panni di Theon Greyjoy, principe delle Isole di Ferro. Al cancello Reek per poco non si tradisce, ma riesce a entrare. Dentro trova cadaveri e uomini malati e sfiniti. Theon dice la verità, che i Bolton lo hanno tenuto prigioniero, e legge le condizioni di Ramsay: chi si arrende potrà tornare a casa sano e salvo. Il comandante chiama Theon un cane bastonato, non un vero uomo di ferro, finché un altro uomo di ferro non uccide il comandante con un’ascia e accetta. Appena la guarnigione si arrende, Ramsay fa scuoiare tutti gli uomini di ferro. Poi Theon segue Ramsay e l’esercito di [[roose-bolton|Roose Bolton]] verso Grande Inverno.',
+        en: '[[ramsay-snow|Ramsay]] lays siege to Moat Cailin and sends Reek in to treat with the ironborn garrison as Theon Greyjoy, Prince of the Iron Islands. Reek nearly gives himself away at the gate, but gets in. Inside are corpses, and sick, exhausted men. Theon truthfully tells them that the Boltons have held him prisoner, and reads Ramsay’s terms: safe passage home for those who surrender. The commander calls Theon a whipped dog, no true ironborn, until another of the ironborn kills the commander with an axe and accepts. Once the garrison surrenders, Ramsay has every man flayed. Then Theon rides with Ramsay and [[roose-bolton|Roose Bolton]]’s army toward Winterfell.',
+      },
+    ),
   ],
   'luwin': [
     inBoth(
@@ -10694,6 +10936,14 @@ export const season1Chronicles = {
       {
         it: 'Hodor e i suoi compagni raggiungono un villaggio deserto su un lago, e per una passerella nascosta sotto il pelo dell’acqua arrivano a una torre su un’isola. Lì passano la notte mentre infuria un temporale terribile. Quando arrivano i tuoni, Hodor comincia a urlare di paura. [[bran-stark|Bran]] lo raggiunge con la mente come fa con [[summer-direwolf|Estate]], e calma il gigante.',
         en: 'Hodor and his companions reach an empty village on a lake, and by a walkway hidden just beneath the water they come to a tower on an island. There they spend the night while a terrible storm rages. When the thunder comes, Hodor starts to scream in fear. [[bran-stark|Bran]] reaches out to him the way he does to [[summer-direwolf|Summer]], and calms the big man.',
+      },
+    ),
+    onScreen(
+      [35, 276],
+      { it: 'Un uomo nella capanna', en: 'A man in the hut' },
+      {
+        it: 'Prigioniero alla Fortezza di Craster con [[bran-stark|Bran]] e i Reed, Hodor viene tormentato dagli ammutinati. Quando i confratelli guidati da [[jon-snow|Jon]] attaccano la fortezza, uno degli uomini di Jon entra nella capanna e tenta di portare via Bran. Bran entra in Hodor, e Hodor uccide l’uomo. Poi Hodor porta via Bran dalla fortezza e riprende la strada verso nord con [[meera-reed|Meera]] e [[jojen-reed|Jojen]].',
+        en: 'Taken prisoner at Craster’s Keep with [[bran-stark|Bran]] and the Reeds, Hodor is tormented by the mutineers. When brothers of the Watch led by [[jon-snow|Jon]] attack the keep, one of Jon’s men slips into the hut and tries to carry Bran off. Bran wargs into Hodor, and Hodor kills the man. Then Hodor carries Bran away from the keep and back onto the road north with [[meera-reed|Meera]] and [[jojen-reed|Jojen]].',
       },
     ),
   ],
@@ -11124,6 +11374,14 @@ export const season1Chronicles = {
       {
         it: 'Spettro ha seguito [[jon-snow|Jon]] tra i bruti. La notte prima della scalata la banda di [[styr|Styr]] e [[jarl|Jarl]] si ferma in una grotta vicino al muro di ghiaccio. Jon dice a Spettro che non può venire con lui sulla Barriera, e che si rivedranno a Castello Nero.',
         en: 'Ghost has followed [[jon-snow|Jon]] among the wildlings. On the night before the climb, [[styr|Styr]] and [[jarl|Jarl]]’s band stops in a cave near the Wall. Jon tells Ghost that he cannot come with him over the Wall, and that they will meet again at Castle Black.',
+      },
+    ),
+    onScreen(
+      [35, 223],
+      { it: 'Fuori dalla gabbia', en: 'Out of the cage' },
+      {
+        it: 'Gli ammutinati della Fortezza di Craster tengono Spettro in gabbia, e [[rast|Rast]] tormenta il meta-lupo negandogli cibo e acqua. Quando i confratelli attaccano la fortezza, qualcuno apre la gabbia. Rast, l’ultimo ammutinato rimasto vivo, corre nella foresta fino alla gabbia, e Spettro gli salta addosso e lo uccide. Poi Spettro ritrova la strada fino a [[jon-snow|Jon]], felicissimo di rivedere il suo lupo.',
+        en: 'The mutineers at Craster’s Keep hold Ghost in a cage, and [[rast|Rast]] taunts the direwolf by holding back food and water. When the brothers of the Watch attack the keep, someone opens the cage. Rast, the last mutineer alive, runs through the forest to the cage, and Ghost leaps out and kills Rast. Then Ghost finds his way back to [[jon-snow|Jon]], who is overjoyed to see his wolf again.',
       },
     ),
   ],
@@ -12209,6 +12467,28 @@ export const season1Chronicles = {
         en: 'From a tower of the Twins, Roose watches the Frey men massacre the northern army in its camp. The next morning he and [[walder-frey|Walder Frey]] gloat over their reward: Roose is the new Warden of the North. He worries that [[brynden-tully|Brynden Tully]] escaped, and says that [[robb-stark|Robb]] never once took his advice. Walder asks how Winterfell came to ruin. Roose explains that his own bastard son, [[ramsay-snow|Ramsay Snow]], offered the ironborn Robb’s terms, mercy in exchange for [[theon-greyjoy|Theon Greyjoy]], and that once they handed Theon over, Ramsay showed he has his own way of doing things.',
       },
     ),
+    // Stage 4 (#1777), the show's: "The Lion and the Rose" (32) and "The
+    // Mountain and the Viper" (38). The books bring him north only in Reek II
+    // of A Dance with Dragons (292), past the stage (#852), which orders them.
+    onScreen(
+      [32, 292],
+      { it: 'Un ostaggio prezioso', en: 'A valuable hostage' },
+      {
+        it: 'Roose torna a Forte Terrore con la nuova moglie e una parte dell’esercito. È stato nominato Protettore del Nord, ma [[tywin-lannister|Tywin Lannister]] non dà a Roose alcun aiuto per riprendere il Nord agli uomini di ferro, e Roose contava di scambiare [[theon-greyjoy|Theon Greyjoy]] con la roccaforte che gli uomini di ferro tengono sulla strada verso il Nord. Roose è furioso quando scopre che il figlio bastardo [[ramsay-snow|Ramsay]] ha torturato e mutilato un ostaggio così prezioso. Ramsay dimostra che Theon, ora chiamato Reek, obbedisce a Ramsay in tutto, e Reek ammette che [[bran-stark|Bran]] e [[rickon-stark|Rickon]] sono vivi. Roose manda uno dei propri uomini a trovare e uccidere i ragazzi, e ordina a Ramsay di prendere la roccaforte: se Ramsay ci riuscirà, Roose riconsidererà la posizione del figlio.',
+        en: 'Roose comes home to the Dreadfort with his new wife and part of his army. Roose has been named Warden of the North, but [[tywin-lannister|Tywin Lannister]] gives Roose no help to take the North back from the ironborn, and Roose meant to trade [[theon-greyjoy|Theon Greyjoy]] for the stronghold the ironborn hold on the road north. Roose is furious to find that his bastard son [[ramsay-snow|Ramsay]] has tortured and maimed so valuable a hostage. Ramsay shows that Theon, now called Reek, obeys Ramsay in everything, and Reek admits that [[bran-stark|Bran]] and [[rickon-stark|Rickon]] are alive. Roose sends one of his own men to find and kill the boys, and orders Ramsay to take the stronghold: if Ramsay succeeds, Roose will think again about Ramsay’s place.',
+      },
+    ),
+    onScreen(
+      [38, 292],
+      {
+        it: 'Più grande degli altri regni',
+        en: 'Larger than the other kingdoms',
+      },
+      {
+        it: 'L’esercito di Roose incontra [[ramsay-snow|Ramsay]] vicino a Moat Cailin, e Ramsay consegna al padre lo stendardo dei Greyjoy che sventolava sulla fortezza. Roose chiede se ci sono notizie dell’uomo che Roose ha mandato a cercare i ragazzi Stark; non ce ne sono, e Roose pensa che i ragazzi siano quasi certamente morti. Dalla cima di una collina Roose dice a Ramsay che il Nord è più grande di tutti gli altri regni messi insieme, e che grazie a Ramsay ora è di Roose. Poi Roose consegna a Ramsay un documento che rende Ramsay figlio legittimo, Ramsay Bolton. Ramsay giura di onorare il padre, e Roose guida l’esercito verso Grande Inverno.',
+        en: 'Roose’s army meets [[ramsay-snow|Ramsay]] near Moat Cailin, and Ramsay hands his father the Greyjoy banner that flew over the fortress. Roose asks whether there is word from the man Roose sent after the Stark boys; there is none, and Roose thinks the boys are most likely dead. From a hilltop Roose tells Ramsay that the North is larger than all the other kingdoms together, and that thanks to Ramsay it is now Roose’s. Then Roose gives Ramsay a document that makes Ramsay a legitimate son, Ramsay Bolton. Ramsay swears to honour his father, and Roose leads the army toward Winterfell.',
+      },
+    ),
     inBooks(
       [25, 175],
       { it: 'Il prigioniero mutilato', en: 'The maimed prisoner' },
@@ -12231,6 +12511,17 @@ export const season1Chronicles = {
       {
         it: 'Roose lascia Harrenhal a [[vargo-hoat|Vargo Hoat]] e marcia verso le Torri Gemelle. Prima di partire manda [[jaime-lannister|Jaime Lannister]] ad Approdo del Re sotto la protezione di [[steelshanks-walton|Steelshanks Walton]] e di duecento uomini di Forte Terrore, con [[qyburn|Qyburn]] a curare il braccio di Jaime. Dice a Jaime di portare i suoi calorosi saluti a lord Tywin. Jaime risponde: purché Roose porti i suoi a [[robb-stark|Robb Stark]]. Partito Roose, Jaime fa tornare indietro la scorta per [[brienne-of-tarth|Brienne]], e i duecento di Walton superano gli uomini di Vargo due a uno.',
         en: 'Roose leaves Harrenhal to [[vargo-hoat|Vargo Hoat]] and marches for the Twins. Before going he sends [[jaime-lannister|Jaime Lannister]] to King’s Landing under the protection of [[steelshanks-walton|Steelshanks Walton]] and two hundred Dreadfort men, with [[qyburn|Qyburn]] to tend Jaime’s arm. He tells Jaime to give his warm regards to Lord Tywin. Jaime answers: so long as Roose gives his to [[robb-stark|Robb Stark]]. With Roose gone, Jaime turns the escort back for [[brienne-of-tarth|Brienne]], and Walton’s two hundred outnumber Vargo’s men two to one.',
+      },
+    ),
+    // Stage 4 (#1777), the books': Jaime IX (site chapter 216), where the
+    // crown legitimises Ramsay; episode 38, the show's legitimisation, orders
+    // it, as it orders Ramsay's role step.
+    inBooks(
+      [38, 216],
+      { it: 'I documenti del re', en: 'The king’s papers' },
+      {
+        it: 'Ad Approdo del Re, re [[tommen-baratheon|Tommen]] firma i documenti che [[kevan-lannister|ser Kevan]] porta davanti al Concilio ristretto. Con questi la corona nomina Roose Bolton Protettore del Nord e legittima il figlio bastardo di Roose, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Steelshanks Walton]], uomo di Roose, si prepara a lasciare la città con i propri soldati e con una ragazza che dice di essere [[arya-stark|Arya Stark]], da presentare a Roose e a Ramsay a Forte Terrore. [[jaime-lannister|Jaime]] è quasi certo che non sia la vera Arya, ma una ragazza del Nord trovata da [[tywin-lannister|lord Tywin]].',
+        en: 'In King’s Landing, King [[tommen-baratheon|Tommen]] signs the papers that [[kevan-lannister|Ser Kevan]] brings before the small council. With them the crown names Roose Bolton Warden of the North and legitimises Roose’s bastard son, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Steelshanks Walton]], Roose’s man, makes ready to leave the city with his soldiers and a girl who claims to be [[arya-stark|Arya Stark]], to be presented to Roose and Ramsay at the Dreadfort. [[jaime-lannister|Jaime]] is fairly sure she is not the real Arya, but a northern girl [[tywin-lannister|Lord Tywin]] has found.',
       },
     ),
   ],

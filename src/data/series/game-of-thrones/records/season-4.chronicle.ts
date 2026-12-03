@@ -1,6 +1,6 @@
 import type { Story, Timeline } from '~/data/types'
 
-import { inBooks } from './chronicle'
+import { inBooks, onScreen } from './chronicle'
 
 /**
  * Season 4 and the rest of *A Storm of Swords*: the stories of the characters
@@ -101,6 +101,41 @@ import { inBooks } from './chronicle'
  * A book story sits at 33 for Daenerys V (Oznak's gate) and at 38 for
  * Daenerys VI. Hizdahr, Fennesz, Zalla, Ben Plumm and the butcher of Astapor
  * stay unnamed, and Rhaegal and Viserion, whose show records open at 41.
+ *
+ * The Wall and beyond (#1776) files four new characters here: Karl Tanner,
+ * the show's, Coldhands and Cotter Pyke, the books', and the three-eyed
+ * crow, who opens on screen at 40 and in the books only at 306; Mag the
+ * Mighty's stories go in `season-3.chronicle.ts` and the returning cast's
+ * in the module that first filed each. The media tell the stage in
+ * different scenes: Craster's Keep, Karl and the show's battle and deaths
+ * are the show's; Coldhands, Cotter Pyke, Jon's trial and the choosing at
+ * 223 are the books'. So every story is one medium's. A show story sits at
+ * the chapter its episode adapts: Bran I of A Dance with Dragons, 276, for
+ * the road north and Craster's Keep (32, 34, 35), Jon VII, 199, for the
+ * raids (33, 38) and the deaths of 39, Jon VIII, 208, for the rest of the
+ * battle, Jon X and XI, 217 and 220, for 40, Davos I of A Dance with
+ * Dragons, 281, for Braavos (36), Bran II, 285, and Bran III, 306, for the
+ * cave (#852), and Jojen's show death at its pair, 40 / 344. A book story sits at the episode that
+ * adapts its chapter, or at the step it tells. The show's Thenn leader stays
+ * unnamed (the record named Styr is the books'), and so do Locke, Olly and
+ * the child of the forest; Mag is named only from episode 40.
+ *
+ * The Dreadfort (#1777) files no new character either: Theon's and Roose's
+ * stories go in `season-1.chronicle.ts`, Ramsay's and Yara's in
+ * `season-2.chronicle.ts`, Myranda's in `season-3.chronicle.ts`. The books
+ * tell the Dreadfort, Theon as Reek and Moat Cailin in A Dance with Dragons,
+ * past the stage (#852), and the raid and Myranda belong to the show alone,
+ * so every show story sits at the Reek chapter that orders it, as the
+ * group's relationships do: Reek I, 284, for the hunt of 32 (Roose's 32 at
+ * Reek II, 292, where the books bring him north); Reek II, 292, for the
+ * bath of 36 and Moat Cailin of 38; The Wayward Bride, 298, for Yara's raid
+ * of 36. Inside the stage the books reach only Jaime IX (216), where the
+ * crown legitimises Ramsay and names Roose Warden of the North, so Roose's
+ * and Ramsay's book stories sit there, at episode 38, the show's
+ * legitimisation (#1788). Moat Cailin opens at 38 (#1741), so the 32 and 36
+ * stories call it the ironborn's stronghold that bars the road north. The
+ * hunted girl, Roose's wife, the man he sends after the Stark boys and
+ * Moat Cailin's commander and his killer stay unnamed (#1788).
  */
 export const season4Chronicles = {
   // King’s Landing (#1771).
@@ -133,6 +168,58 @@ export const season4Chronicles = {
       {
         it: 'Oznak appartiene alla casata Pahl, un’antica famiglia di schiavisti di Meereen: suo padre comanda la guardia cittadina e suo zio è l’uomo più ricco della città. Quando [[daenerys-targaryen|Daenerys]] assedia Meereen, Oznak esce su un destriero bianco, armato di una lancia di quattordici piedi, e la sfida a mandargli contro un campione. Per un’ora insulta gli uomini della regina, e guida i difensori sulle mura a orinare verso l’esercito di Daenerys. Daenerys manda [[strong-belwas|Belwas il Forte]]. Belwas schiva le cariche di Oznak, ne ferisce il cavallo e si lascia colpire una volta dalla spada di Oznak, poi uccide Oznak e gli taglia la testa.',
         en: 'Oznak is a scion of the House of Pahl, an old slaving family of Meereen: his father commands the city guard and his uncle is the richest man in the city. When [[daenerys-targaryen|Daenerys]] lays siege to Meereen, Oznak rides out on a white charger with a fourteen-foot lance and challenges her to send a champion. For an hour he insults her men, and leads the defenders on the walls in urinating toward her host. Daenerys sends [[strong-belwas|Strong Belwas]]. Belwas sidesteps Oznak’s charges, wounds Oznak’s horse and takes one cut from Oznak’s sword, then kills Oznak and cuts off his head.',
+      },
+    ),
+  ],
+  // The Wall and beyond (#1776).
+  'karl-tanner': [
+    onScreen(
+      [34, 276],
+      { it: 'Il teschio di Mormont', en: 'Mormont’s skull' },
+      {
+        it: 'Alla Fortezza di Craster gli ammutinati mangiano le scorte di Craster e abusano delle sue mogli. Karl, un sicario di Approdo del Re prima di prendere il nero, beve vino dal teschio del Lord Comandante [[jeor-mormont|Jeor Mormont]] e si vanta del proprio passato. Una delle mogli di Craster porta l’ultimo figlio maschio come dono agli dèi, e Karl fa lasciare il neonato all’aperto da [[rast|Rast]]. Poi gli ammutinati catturano [[bran-stark|Bran]] e i suoi compagni. Karl minaccia di uccidere i Reed finché Bran non rivela chi è.',
+        en: 'At Craster’s Keep the mutineers eat Craster’s stores and abuse his wives. Karl, a hired killer in King’s Landing before he took the black, drinks wine from the skull of Lord Commander [[jeor-mormont|Jeor Mormont]] and boasts of his past. One of Craster’s wives brings the last son as a gift to the gods, and Karl has [[rast|Rast]] leave the baby out on open ground. Then the mutineers catch [[bran-stark|Bran]] and his companions. Karl threatens to kill the Reeds until Bran says who he is.',
+      },
+    ),
+    onScreen(
+      [35, 276],
+      { it: 'Lo scontro alla fortezza', en: 'The fight at the keep' },
+      {
+        it: 'Quella notte Karl tenta di violentare [[meera-reed|Meera]], finché [[jojen-reed|Jojen]] non dice di aver visto Karl morto prima della fine della notte. Poi arriva di corsa [[rast|Rast]]: la fortezza è sotto attacco. I confratelli guidati da [[jon-snow|Jon]] abbattono gli ammutinati, e Karl affronta Jon in duello. Karl combatte sporco e ha la meglio, finché una delle mogli di Craster non pugnala Karl alle spalle. Quando Karl si volta contro di lei, Jon gli pianta Lungo Artiglio nella nuca.',
+        en: 'That night Karl tries to rape [[meera-reed|Meera]], until [[jojen-reed|Jojen]] claims a vision of Karl dead before the night is out. Then [[rast|Rast]] rushes in: the keep is under attack. Brothers of the Watch led by [[jon-snow|Jon]] cut down the mutineers, and Karl meets Jon in single combat. Karl fights dirty and gets the upper hand, until one of Craster’s wives stabs Karl from behind. When Karl turns on her, Jon drives Longclaw through the back of Karl’s skull.',
+      },
+    ),
+  ],
+  'coldhands': [
+    inBooks(
+      [30, 200],
+      { it: 'Il cavaliere in nero', en: 'The rider in black' },
+      {
+        it: 'Manifredde è vestito di nero come un confratello giurato, ma la sua pelle e il gelo del suo corpo ricordano a [[samwell-tarly|Sam]] un non morto. Eppure Manifredde parla, i suoi occhi non ardono di azzurro, e Manifredde e i suoi corvi hanno salvato Sam e [[gilly|Gilly]] dai non morti. Manifredde li guida fino alla Porta Nera, sotto il Forte della Notte, ma gli antichi incantesimi della Barriera non lo lasciano passare. Affida a Sam e a Gilly il compito di portare [[bran-stark|Bran]] alla Porta Nera, e [[jojen-reed|Jojen]] dice a Sam che è Bran quello che Manifredde cerca.',
+        en: 'Coldhands is dressed all in black like a sworn brother, but his skin and the cold of his body remind [[samwell-tarly|Sam]] of a wight. Yet Coldhands speaks, his eyes do not burn blue, and he and his ravens saved Sam and [[gilly|Gilly]] from the wights. Coldhands leads them to the Black Gate beneath the Nightfort, but the old spells of the Wall will not let him pass. He charges Sam and Gilly with bringing [[bran-stark|Bran]] to the gate, and [[jojen-reed|Jojen]] tells Sam that Bran is the one Coldhands seeks.',
+      },
+    ),
+  ],
+  'cotter-pyke': [
+    inBooks(
+      [40, 222],
+      {
+        it: 'Il comandante del Forte Orientale',
+        en: 'The commander of Eastwatch',
+      },
+      {
+        it: 'Cotter Pyke comanda il Forte Orientale. Nell’elezione del nuovo Lord Comandante è uno dei due candidati più votati, insieme a un rivale della Torre delle Ombre, che Cotter detesta, e la loro divisione fa guadagnare voti a [[janos-slynt|Janos Slynt]]. [[samwell-tarly|Sam]] incontra Cotter, che sa di non poter vincere e dice di candidarsi solo per sbarrare la strada al rivale. Cotter è d’accordo che Janos sarebbe una pessima scelta. Facendo leva sull’odio di Cotter per il rivale, Sam lo convince a sostenere [[jon-snow|Jon]].',
+        en: 'Cotter Pyke commands Eastwatch-by-the-Sea. In the choosing of a new Lord Commander he is one of the two leading candidates, with a rival from the Shadow Tower whom he hates, and their split lets [[janos-slynt|Janos Slynt]] gain votes. [[samwell-tarly|Sam]] meets Cotter, who knows he will not be chosen and says he stands only to keep his rival out. Cotter agrees that Janos would be a bad choice. Playing on Cotter’s hatred of the rival, Sam persuades Cotter to back [[jon-snow|Jon]].',
+      },
+    ),
+  ],
+  'three-eyed-crow': [
+    onScreen(
+      [40, 306],
+      { it: 'Tra le radici', en: 'Among the roots' },
+      {
+        it: 'Il Corvo con tre occhi è apparso a [[bran-stark|Bran]] nelle visioni. Quando Bran, [[meera-reed|Meera]] e [[hodor|Hodor]] raggiungono la grotta sotto il grande albero del cuore, una bambina dei Figli della Foresta li conduce da lui: un vecchio seduto tra le radici dell’albero-diga, che gli sono cresciute intorno e attraverso il corpo. Dice di averli osservati per tutta la vita. Dice a Meera che [[jojen-reed|Jojen]] sapeva che sarebbe morto per portare lì Bran, e dice a Bran che Bran non camminerà mai più, ma volerà.',
+        en: 'The Three-Eyed Raven has appeared to [[bran-stark|Bran]] in visions. When Bran, [[meera-reed|Meera]] and [[hodor|Hodor]] reach the cave beneath the great heart tree, a girl of the Children of the Forest leads them to him: an old man seated among the weirwood roots, which have grown around and through his body. He says he has watched them all their lives. He tells Meera that [[jojen-reed|Jojen]] knew he would die to bring Bran there, and tells Bran that Bran will never walk again, but will fly.',
       },
     ),
   ],

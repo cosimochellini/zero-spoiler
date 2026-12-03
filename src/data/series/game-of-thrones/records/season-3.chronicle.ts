@@ -1132,6 +1132,24 @@ export const season3Chronicles = {
         en: 'Myranda and another young woman come into the cellar where [[theon-greyjoy|Theon]] is chained to a cross. They free him, lay him on a bed and fondle him. They have heard, they say, that the heir to Pyke is well endowed, and they want to see for themselves. Theon fears another of his tormentor’s tricks, but when Myranda, stripped by her companion, straddles him, he gives in. Then a horn sounds and the young man who tortures him walks in. Theon tries to run and is knocked to the floor. Two men hold him down while the young man gelds him, and Myranda watches, amused.',
       },
     ),
+    // Stage 4 (#1777), the show's: "The Lion and the Rose" (32) and "The Laws
+    // of Gods and Men" (36). Reek I and II (284 and 292) only order them.
+    onScreen(
+      [32, 284],
+      { it: 'Gelosia', en: 'Jealousy' },
+      {
+        it: 'Myranda dà la caccia a una ragazza nei boschi vicino a Forte Terrore, insieme a [[ramsay-snow|Ramsay Snow]], ai cani di Ramsay e a [[theon-greyjoy|Theon]], che ora serve Ramsay con il nome di Reek. La ragazza è un’altra delle amanti di Ramsay, e Myranda è gelosa. Myranda e Ramsay inseguono la ragazza con gli archi, e Myranda si gode il terrore della fuggitiva. Alla fine Myranda abbatte la ragazza con una freccia nella gamba, e Reek loda il tiro. Poi Ramsay aizza i cani contro la ragazza, e Myranda guarda i cani sbranare la ragazza.',
+        en: 'Myranda hunts a girl through the woods near the Dreadfort with [[ramsay-snow|Ramsay Snow]], Ramsay’s dogs and [[theon-greyjoy|Theon]], who now serves Ramsay as Reek. The girl is another of Ramsay’s bedwarmers, and Myranda is jealous of her. Myranda and Ramsay chase the girl with bows, and Myranda enjoys the girl’s terror. At last Myranda brings the girl down with an arrow through the leg, and Reek praises the shot. Then Ramsay sets the dogs on the girl, and Myranda watches the dogs tear the girl apart.',
+      },
+    ),
+    onScreen(
+      [36, 292],
+      { it: 'Una notte a Forte Terrore', en: 'A night at the Dreadfort' },
+      {
+        it: 'Myranda passa la notte a letto con [[ramsay-snow|Ramsay Snow]], e i gemiti di Myranda risuonano in tutto il castello. Intanto [[asha-greyjoy|Yara]] e un gruppo di uomini di ferro scalano le mura per liberare il fratello di Yara, [[theon-greyjoy|Theon]]. Trovano Theon nei canili, ma Theon, ormai Reek, il servo di Ramsay, rifiuta di andare con loro. Ramsay arriva con i soldati e scaccia gli uomini di ferro con i cani.',
+        en: 'Myranda spends the night in bed with [[ramsay-snow|Ramsay Snow]], and Myranda’s moans echo through the Dreadfort. Meanwhile [[asha-greyjoy|Yara]] and a band of ironborn climb the castle walls to free Yara’s brother, [[theon-greyjoy|Theon]]. They find Theon in the kennels, but Theon, now Ramsay’s servant Reek, refuses to go with them. Ramsay arrives with his soldiers and drives the ironborn out with his dogs.',
+      },
+    ),
   ],
   // The Wall and beyond (#1664).
   'mance-rayder': [
@@ -1173,6 +1191,22 @@ export const season3Chronicles = {
       {
         it: 'Mance fa portare di nuovo [[jon-snow|Jon]] davanti a sé, questa volta al Pugno dei Primi Uomini, tra cavalli morti e sangue gelato ma senza un corpo umano. Gli chiede quanti uomini erano lì e chi li guidava. Jon teme che una bugia gli costi la vita e dice la verità: trecento, sotto [[jeor-mormont|Jeor Mormont]]. [[styr|Styr]] e il [[lord-of-bones|Lord delle Ossa]] non si fidano di Jon, ma [[ygritte|Ygritte]] lo salva dicendo che sono amanti. Mance manda Jon e Ygritte con Styr e [[jarl|Jarl]] a scalare la Barriera, perché Styr si serva di quello che Jon sa dei Guardiani. Mance guiderà il resto dell’esercito verso sud.',
         en: 'Mance has [[jon-snow|Jon]] brought before him again, this time at the Fist of the First Men, among dead horses and frozen blood but no human bodies. He asks how many men were there and who led them. Jon fears that a lie will cost him his life and tells the truth: three hundred, under [[jeor-mormont|Jeor Mormont]]. [[styr|Styr]] and the [[lord-of-bones|Lord of Bones]] do not trust him, but [[ygritte|Ygritte]] saves him by saying they are lovers. Mance sends Jon and Ygritte with Styr and [[jarl|Jarl]] to climb the Wall, so that Styr can use what Jon knows of the Watch. Mance will lead the rest of the host south.',
+      },
+    ),
+    onScreen(
+      [40, 217],
+      { it: 'Patti per i Guardiani', en: 'Terms for the Watch' },
+      {
+        it: '[[jon-snow|Jon]] arriva all’accampamento di Mance di nuovo vestito di nero. Mance viene a sapere che [[ygritte|Ygritte]] è morta, e i due brindano a lei, poi a [[mag-the-mighty|Mag il Possente]], re dei giganti, e a [[grenn|Grenn]], che ha fermato Mag al cancello. Mance rivela che quattrocento dei suoi uomini sono pronti a scalare la Barriera e a prendere Castello Nero da sud. Offre di risparmiare i Guardiani se apriranno i cancelli: la sua gente fugge dagli Estranei. Capisce che Jon vuole ucciderlo. Poi [[stannis-baratheon|Stannis]] e [[davos-seaworth|Davos]] caricano nell’accampamento, e Mance si arrende, ma non si inginocchia.',
+        en: '[[jon-snow|Jon]] comes to Mance’s camp wearing black again. Mance hears that [[ygritte|Ygritte]] is dead, and they drink to her, then to [[mag-the-mighty|Mag the Mighty]], king of the giants, and to [[grenn|Grenn]], who stopped Mag at the gate. Mance reveals that four hundred of his men are ready to climb the Wall and take Castle Black from the south. He offers to spare the Watch if it opens the gates: his people are fleeing the White Walkers. Mance sees that Jon means to kill him. Then [[stannis-baratheon|Stannis]] and [[davos-seaworth|Davos]] charge into the camp, and Mance surrenders, but will not kneel.',
+      },
+    ),
+    inBooks(
+      [40, 217],
+      { it: 'Il Corno dell’Inverno', en: 'The Horn of Winter' },
+      {
+        it: '[[jon-snow|Jon]] viene a trattare con Mance per conto dei Guardiani, con l’ordine segreto di ucciderlo. Mance sa che i Guardiani hanno quasi finito le provviste. Mostra a Jon il Corno dell’Inverno e dice che non lo suonerà: senza la Barriera la sua gente, in fuga dagli Estranei, non troverebbe rifugio. Offre il Corno in cambio del passaggio a sud, e minaccia, in caso di rifiuto, di far suonare a [[tormund|Tormund]] il Corno dell’Inverno entro tre giorni. Dei cavalieri attaccano da est e da nord gridando il nome di [[stannis-baratheon|Stannis]], e Mance viene circondato e catturato. Nella tenda di Mance [[dalla|Dalla]] partorisce, con [[val|Val]] accanto.',
+        en: '[[jon-snow|Jon]] comes from the Watch to treat with Mance, under secret orders to kill him. Mance knows the Watch is nearly out of supplies. He shows Jon the Horn of Winter and says he will not blow it: without the Wall his people, fleeing the Others, would find no refuge. He offers the Horn for passage south, and threatens to have [[tormund|Tormund]] blow the Horn of Winter in three days if refused. Knights attack from the east and the north, shouting for [[stannis-baratheon|Stannis]], and Mance is surrounded and taken. In Mance’s tent [[dalla|Dalla]] gives birth, with [[val|Val]] at her side.',
       },
     ),
   ],
@@ -1223,6 +1257,38 @@ export const season3Chronicles = {
       {
         it: 'A sud della Barriera la banda trova un vecchio che alleva cavalli per i Guardiani della notte. Tormund e [[orell|Orell]] vogliono ucciderlo perché non dia l’allarme. [[jon-snow|Jon]] lo avverte e il vecchio scappa, ma viene ripreso. Tormund sta per ucciderlo, quando Orell gli dice di farlo fare a Jon, per metterlo alla prova. Jon non ci riesce, e [[ygritte|Ygritte]] uccide il vecchio con una freccia. Ora Tormund sa da che parte sta Jon e ordina ai suoi di ucciderlo, tenendo ferma Ygritte che vuole aiutarlo. Jon uccide Orell e fugge a cavallo.',
         en: 'South of the Wall the band finds an old man who breeds horses for the Night’s Watch. Tormund and [[orell|Orell]] want to kill him so that he cannot raise the alarm. [[jon-snow|Jon]] warns him and the old man runs, but he is caught. Tormund moves to kill him, until Orell tells him to make Jon do it, as a test. Jon cannot, and [[ygritte|Ygritte]] kills the old man with an arrow. Now sure where Jon’s loyalty lies, Tormund orders his men to kill him, holding back Ygritte when she tries to help. Jon kills Orell and escapes on a horse.',
+      },
+    ),
+    onScreen(
+      [33, 199],
+      { it: 'I Thenn', en: 'The Thenns' },
+      {
+        it: 'A sud della Barriera Tormund rimprovera [[ygritte|Ygritte]] per aver lasciato vivere [[jon-snow|Jon]]. Da una gola arriva una banda di Thenn guidata dal loro Magnar. Tormund detesta i Thenn, ma il Magnar si vanta di un villaggio che hanno razziato e prende in giro Tormund per essersi fatto sfuggire Jon. Più tardi i predoni di Tormund e i Thenn massacrano un altro villaggio, e lasciano in vita un solo ragazzo perché porti l’avvertimento a Castello Nero.',
+        en: 'South of the Wall, Tormund chides [[ygritte|Ygritte]] for letting [[jon-snow|Jon]] live. A band of Thenns comes through a ravine, led by their Magnar. Tormund hates Thenns, but the Magnar boasts of a village his men have raided and mocks Tormund for losing Jon. Later Tormund’s raiders and the Thenns massacre another village, leaving one boy alive to carry a warning to Castle Black.',
+      },
+    ),
+    onScreen(
+      [39, 208],
+      { it: 'Sulle passerelle', en: 'On the catwalks' },
+      {
+        it: 'La banda di Tormund si accampa fuori dal cancello sud di Castello Nero, e Tormund si vanta di essere andato a letto con un’orsa. Al segnale assaltano il castello. Sulle passerelle Tormund affronta [[alliser-thorne|Alliser Thorne]] e lo ferisce gravemente. Alla fine della notte Tormund è l’ultimo bruto vivo nel castello e combatte ancora, coperto di ferite, finché [[jon-snow|Jon]] non lo abbatte con una balestra e i Guardiani lo fanno prigioniero.',
+        en: 'Tormund’s band camps outside the southern gate of Castle Black, and Tormund boasts of a bear he once lay with. When the signal comes they storm the castle. On the catwalks Tormund duels [[alliser-thorne|Alliser Thorne]] and wounds Alliser badly. By the end of the night Tormund is the last wildling alive in the castle and still fighting, covered in wounds, until [[jon-snow|Jon]] brings him down with a crossbow and the Watch takes him prisoner.',
+      },
+    ),
+    onScreen(
+      [40, 220],
+      { it: 'Il vero Nord', en: 'The real north' },
+      {
+        it: 'Prigioniero a Castello Nero, Tormund chiede perché maestro [[aemon|Aemon]] gli abbia curato le ferite di freccia, e [[jon-snow|Jon]] risponde che Aemon ha giurato di curare qualunque ferito. Tormund dice a Jon che [[ygritte|Ygritte]] amava Jon: non parlava d’altro che di ucciderlo. Tormund chiede a Jon di dare a Ygritte riposo nel vero Nord. Jon porta il corpo di Ygritte oltre la Barriera e lo brucia accanto a un albero del cuore.',
+        en: 'Held at Castle Black, Tormund asks why Maester [[aemon|Aemon]] tended his arrow wounds, and [[jon-snow|Jon]] answers that Aemon is sworn to heal any wounded man. Tormund tells Jon that [[ygritte|Ygritte]] loved Jon: all she ever talked about was killing him. Tormund asks Jon to give Ygritte her rest in the real north. Jon carries Ygritte’s body beyond the Wall and burns it beside a heart tree.',
+      },
+    ),
+    inBooks(
+      [40, 217],
+      { it: 'Tre file di lance', en: 'Three lines of spears' },
+      {
+        it: 'Quando [[jon-snow|Jon]] arriva a trattare con [[mance-rayder|Mance]], Tormund è il primo ad accoglierlo. Tormund porta Jon alla tenda di Mance e difende il diritto di Jon a parlare. Mance minaccia di far suonare a Tormund il Corno dell’Inverno e di far crollare la Barriera. Poi i cavalieri di [[stannis-baratheon|Stannis]] piombano sull’accampamento. Tormund guida contro di loro tre file di lancieri, ma i cavalieri li prendono sul fianco e le file si spezzano.',
+        en: 'When [[jon-snow|Jon]] comes to treat with [[mance-rayder|Mance]], Tormund is the first to greet him. Tormund brings Jon to Mance’s tent and stands up for Jon’s right to speak. Mance threatens to have Tormund blow the Horn of Winter and bring down the Wall. Then [[stannis-baratheon|Stannis]]’s knights fall on the camp. Tormund leads three lines of spearmen against them, but the knights strike their flank and the lines break.',
       },
     ),
   ],
@@ -1301,6 +1367,14 @@ export const season3Chronicles = {
         en: 'After the climb, in which [[jarl|Jarl]] fell, Styr leads the surviving wildlings south of the Wall, distrusting [[ygritte|Ygritte]] for standing up for Jon. At Queenscrown, a village by a lake, the Thenns capture an old man camped among the ruined houses. Styr orders [[jon-snow|Jon]] to kill him. Jon balks, and Ygritte slits the old man’s throat with her dagger. As Styr gives orders to his men in the Old Tongue, a direwolf falls on the Thenns and kills several of them. In the confusion Jon flees on the old man’s horse.',
       },
     ),
+    inBooks(
+      [39, 199],
+      { it: 'La parte bassa della scala', en: 'The lower stair' },
+      {
+        it: 'Styr guida i suoi Thenn e gli altri predoni contro Castello Nero da sud. [[donal-noye|Donal Noye]] e [[jon-snow|Jon]] lo hanno fortificato come potevano. Durante lo scontro Jon vede il Magnar scalare la barricata. I difensori intrappolano Styr e i Thenn tra due fuochi sulla scala, e un pezzo della Barriera crolla sul terzo inferiore della scala, seppellendo Styr e i suoi uomini. Nello stesso attacco [[ygritte|Ygritte]] muore, colpita da un dardo.',
+        en: 'Styr leads his Thenns and the other raiders against Castle Black from the south. [[donal-noye|Donal Noye]] and [[jon-snow|Jon]] have fortified it as well as they could. In the fighting Jon sees the Magnar climbing the barricade. The defenders trap Styr and his Thenns between fires on the stair, and part of the Wall comes down on the lower third of the stair, burying Styr and his men. In the same attack [[ygritte|Ygritte]] is killed by a crossbow bolt.',
+      },
+    ),
   ],
   'dalla': [
     inBooks(
@@ -1309,6 +1383,14 @@ export const season3Chronicles = {
       {
         it: 'Dalla, incinta, sta cucinando un paio di galline nella tenda di [[mance-rayder|Mance Rayder]] quando la banda del [[lord-of-bones|Lord delle Ossa]] vi porta [[jon-snow|Jon Snow]]. Mance la presenta a Jon insieme alla sorella di lei, [[val|Val]], e agli altri suoi compagni. Jon si chiede se Mance abbia lasciato i Guardiani della notte per lei. Mance spiega di averla conosciuta solo dopo il suo ritorno oltre la Barriera, dopo essere stato di nascosto alla visita di re [[robert-baratheon|Robert]] a Grande Inverno.',
         en: 'The pregnant Dalla is cooking a brace of hens in [[mance-rayder|Mance Rayder]]’s tent when the [[lord-of-bones|Lord of Bones]]’s band brings in [[jon-snow|Jon Snow]]. Mance introduces her to Jon, along with her sister [[val|Val]] and his other companions. Jon wonders whether Mance left the Night’s Watch for her. Mance explains that he met her only after his return beyond the Wall, after secretly attending King [[robert-baratheon|Robert]]’s visit to Winterfell.',
+      },
+    ),
+    inBooks(
+      [40, 219],
+      { it: 'Il figlio di Mance', en: 'Mance’s son' },
+      {
+        it: 'Dalla è all’ultimo mese di gravidanza nell’accampamento di [[mance-rayder|Mance]] quando i cavalieri di [[stannis-baratheon|Stannis]] lo attaccano. [[jon-snow|Jon]] sorveglia la tenda di Mance durante lo scontro, e [[val|Val]], sorella di Dalla, le fa da levatrice. Dalla dà alla luce un maschio, ma muore di parto. A Castello Nero il neonato viene nutrito con latte di capra e con le pozioni di maestro [[aemon|Aemon]], poi viene affidato a [[gilly|Gilly]], che lo allatta insieme al proprio figlio.',
+        en: 'Dalla is near her time in [[mance-rayder|Mance]]’s camp when [[stannis-baratheon|Stannis]]’s knights attack it. [[jon-snow|Jon]] guards Mance’s tent during the fighting, and [[val|Val]], Dalla’s sister, acts as midwife. Dalla gives birth to a son, but dies in childbirth. At Castle Black the baby is fed goat’s milk and Maester [[aemon|Aemon]]’s potions, and then given to [[gilly|Gilly]], who nurses him alongside her own son.',
       },
     ),
   ],
@@ -1420,6 +1502,25 @@ export const season3Chronicles = {
       {
         it: 'Karl Piededuro sopravvive al Pugno dei Primi Uomini e raggiunge la Fortezza di Craster con gli altri. Si lamenta del cibo che [[craster|Craster]] e le sue mogli danno ai confratelli, e gli altri accusano Craster di nascondere le scorte. Quando la lite si fa più accesa, Craster si scaglia contro Karl, e la rivolta comincia: [[dirk|Dirk]] taglia la gola a Craster, e [[ollo-lophand|Ollo Lophand]] pugnala il lord comandante [[jeor-mormont|Jeor Mormont]]. Nella confusione Karl sta dalla parte di Dirk.',
         en: 'Clubfoot Karl survives the Fist of the First Men and reaches Craster’s Keep with the others. He complains about the food [[craster|Craster]] and his wives give the brothers, and others accuse their host of hiding his stores. As the quarrel grows, Craster goes for Karl, and the mutiny begins: [[dirk|Dirk]] slits Craster’s throat, and [[ollo-lophand|Ollo Lophand]] stabs Lord Commander [[jeor-mormont|Jeor Mormont]]. In the chaos Karl sides with Dirk.',
+      },
+    ),
+  ],
+  // The Wall and beyond (#1776): Mag’s first stories.
+  'mag-the-mighty': [
+    inBooks(
+      [40, 208],
+      { it: 'Il cancello di Castello Nero', en: 'The gate of Castle Black' },
+      {
+        it: 'Mag il Possente guida i giganti che marciano con l’esercito di [[mance-rayder|Mance]]. Nell’attacco alla Barriera guida l’assalto al cancello di Castello Nero e strappa la porta esterna di quercia borchiata. Nel tunnel viene colpito da una dozzina di dardi di balestra e trafitto dalle lance, eppure forza la grata di ferro e uccide un confratello. Spezza la schiena all’ultimo difensore, [[donal-noye|Donal Noye]], ma Noye gli pianta la spada in gola. [[jon-snow|Jon]] li trova morti insieme nel tunnel.',
+        en: 'Mag the Mighty leads the giants who march with [[mance-rayder|Mance]]’s host. In the attack on the Wall he leads the assault on the gate of Castle Black and tears off its outer door of studded oak. In the tunnel he is struck by a dozen crossbow bolts and stabbed with spears, yet he wrenches at the iron gate and kills a brother. He crushes the spine of the last defender, [[donal-noye|Donal Noye]], but Noye drives his sword into Mag’s throat. [[jon-snow|Jon]] finds the two of them dead together in the tunnel.',
+      },
+    ),
+    onScreen(
+      [40, 217],
+      { it: 'Re dei giganti', en: 'King of the giants' },
+      {
+        it: 'Durante l’attacco a Castello Nero un gigante tempesta di pugni il cancello esterno e comincia a sollevarlo. [[grenn|Grenn]] e pochi confratelli tengono contro di lui il cancello interno, e nessuno sopravvive. Il giorno dopo [[mance-rayder|Mance]] chiede a [[jon-snow|Jon]] del gigante che non è più tornato, e dice che si chiamava Mag il Possente, re dei giganti, l’ultimo di una stirpe più antica dei Primi Uomini. Jon risponde che Grenn, che ha fermato Mag, veniva da una fattoria, e i due brindano a entrambi.',
+        en: 'During the attack on Castle Black a giant pounds the outer gate with his fists and begins to lift it. [[grenn|Grenn]] and a few brothers hold the inner gate against him, and none of them survives. The next day [[mance-rayder|Mance]] asks [[jon-snow|Jon]] about the giant who never came back, and says the giant was Mag the Mighty, king of the giants, the last of a line older than the First Men. Jon answers that Grenn, who stopped Mag, came from a farm, and they drink to both.',
       },
     ),
   ],
