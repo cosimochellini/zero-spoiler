@@ -351,6 +351,86 @@ export const season1Chronicles = {
         en: 'Yunkai is defended by two sellsword companies. Daenerys invites their captains: the three of the Stormcrows refuse her, though [[daario-naharis|Daario Naharis]] smiles at her, and [[mero|Mero]] laughs but takes a wagon of wine. She sends [[grazdan-mo-eraz|Grazdan mo Eraz]] away with his gold and a warning that she will attack in three days, then tells her commanders they will attack that night. Before the attack, Daario comes back with the heads of the other two captains and swears his company to her. With the Second Sons drunk, her army wins. She spares those who yield and frees the slaves, who call her “Mother”.',
       },
     ),
+    onScreen(
+      [31, 201],
+      { it: 'Un bambino a ogni miglio', en: 'A child at every mile' },
+      {
+        it: 'Sulla riva uno dei draghi di Daenerys le soffia contro mentre lei cerca di calmarlo durante una lite per un agnello morto, e [[jorah-mormont|ser Jorah]] le dice che i draghi non si possono domare, nemmeno dalla loro madre. [[daario-naharis|Daario]] e [[grey-worm|Verme Grigio]] la fanno aspettare tutta la mattina, per vedere chi tiene più a lungo la spada in equilibrio e cavalcherà al suo fianco. Daenerys li manda entrambi in coda, con il bestiame, e concede l’onore a Jorah e a [[barristan-selmy|ser Barristan]]. Sulla strada per Meereen l’esercito trova una bambina schiava crocifissa, con la mano tesa verso la città. Lungo la strada c’è un bambino crocifisso a ogni miglio, centosessantatré in tutto. Daenerys rifiuta l’offerta di Barristan di mandare avanti dei cavalieri a seppellirli: li faranno seppellire tutti, ma solo dopo che lei avrà visto ogni volto.',
+        en: 'On the shore one of Daenerys’s dragons snaps at her as she tries to calm it during a fight over a dead lamb, and [[jorah-mormont|Ser Jorah]] tells her that dragons can never be tamed, not even by their mother. [[daario-naharis|Daario]] and [[grey-worm|Grey Worm]] keep her waiting all morning, seeing who can balance his sword longer and ride beside her. Daenerys sends them both to the rear with the livestock, and gives the honor to Jorah and [[barristan-selmy|Ser Barristan]]. On the road to Meereen the army finds a slave girl nailed to a cross, her hand pointing to the city. There is a crucified child at every mile, 163 in all. Daenerys refuses Barristan’s offer to send riders ahead to bury them: every child will be buried, but only after she has looked at each face.',
+      },
+    ),
+    onScreen(
+      [33, 201],
+      { it: 'Catene spezzate', en: 'Broken chains' },
+      {
+        it: 'Alle porte di Meereen un cavaliere esce come campione della città e sfida Daenerys a mandargli contro uno dei suoi. [[grey-worm|Verme Grigio]], [[jorah-mormont|ser Jorah]] e [[barristan-selmy|ser Barristan]] si offrono di combattere, ma Daenerys li rifiuta tutti: le sono troppo preziosi. Si fa avanti [[daario-naharis|Daario Naharis]], il comandante dei Secondi Figli, e lei accetta. Daario abbatte il cavallo del campione e poi uccide il campione. Daenerys parla allora di libertà agli schiavi della città, e le sue catapulte lanciano oltre le mura le catene spezzate degli schiavi che ha già liberato. Dall’alto delle mura i Grandi Padroni guardano.',
+        en: 'At the gates of Meereen a rider comes out as the city’s champion and challenges Daenerys to send one of her own against him. [[grey-worm|Grey Worm]], [[jorah-mormont|Ser Jorah]] and [[barristan-selmy|Ser Barristan]] each offer to fight, but she refuses them all: they are too valuable to her. [[daario-naharis|Daario Naharis]], the commander of the Second Sons, steps forward next, and she accepts. Daario brings down the champion’s horse, then kills the champion. Daenerys speaks of freedom to the slaves of the city, and her catapults throw over the walls the broken chains of the slaves she has already freed. From the walls the Great Masters look on.',
+      },
+    ),
+    onScreen(
+      [34, 201],
+      { it: 'La Grande Piramide', en: 'The Great Pyramid' },
+      {
+        it: 'Daenerys manda [[grey-worm|Verme Grigio]] e alcuni Immacolati dentro Meereen travestiti da schiavi, per convincere gli schiavi della città a ribellarsi ai padroni. Portano armi in un recinto di schiavi e dicono loro che solo loro stessi possono liberarsi. La rivolta riesce, e la città è sua. Daenerys fa crocifiggere centosessantatré Grandi Padroni, uno per ogni bambino schiavo inchiodato lungo la strada. [[barristan-selmy|Ser Barristan]] le consiglia di rispondere a volte all’ingiustizia con la pietà, ma lei sceglie la giustizia. Dalla cima della Grande Piramide sente le grida dei padroni, mentre l’arpia d’oro della città è coperta dallo stendardo dei Targaryen. Ora ha preso tutte e tre le città della Baia degli Schiavisti.',
+        en: 'Daenerys sends [[grey-worm|Grey Worm]] and a few Unsullied into Meereen disguised as slaves, to persuade the city’s slaves to rise against their masters. They bring weapons into a slave pen and tell the slaves that only they can free themselves. The uprising succeeds, and the city is hers. Daenerys has 163 of the Great Masters crucified, one for every slave child nailed up along the road. [[barristan-selmy|Ser Barristan]] advises her that sometimes it is better to answer injustice with mercy, but she chooses justice. From the top of the Great Pyramid she hears the masters’ cries, while the city’s golden harpy is draped in the Targaryen banner. Now she holds all three cities of Slaver’s Bay.',
+      },
+    ),
+    onScreen(
+      [35, 288],
+      { it: 'Restare a Meereen', en: 'Staying in Meereen' },
+      {
+        it: 'Nella Grande Piramide Daenerys viene a sapere che re [[joffrey-baratheon|Joffrey]] è morto e che è stato incoronato [[tommen-baratheon|Tommen]]. [[daario-naharis|Daario]] ha preso la flotta di Meereen senza un suo ordine, e lei pensa di salpare per Approdo del Re con ottomila Immacolati e duemila Secondi Figli. [[barristan-selmy|Ser Barristan]] crede che le antiche casate si schiereranno con lei; [[jorah-mormont|ser Jorah]] avverte che diecimila uomini possono prendere Approdo del Re, ma resta il resto del continente. Poi i consiglieri le dicono che i Saggi Padroni hanno ripreso Yunkai e rimesso in catene i liberti, e che ad Astapor un macellaio ha rovesciato il consiglio che lei aveva lasciato. Rimasta sola con Jorah, Daenerys dice che se non sa tenere tre città non potrà governare sette regni. Resterà a Meereen, e governerà.',
+        en: 'In the Great Pyramid Daenerys learns that King [[joffrey-baratheon|Joffrey]] is dead and [[tommen-baratheon|Tommen]] has been crowned. [[daario-naharis|Daario]] has taken Meereen’s fleet without her orders, and she weighs sailing for King’s Landing with eight thousand Unsullied and two thousand Second Sons. [[barristan-selmy|Ser Barristan]] believes the old houses will rally to her; [[jorah-mormont|Ser Jorah]] warns that ten thousand men could take King’s Landing, but there is still the rest of the continent. Then her advisers tell her that the Wise Masters have retaken Yunkai and enslaved its freedmen again, and that in Astapor a butcher has overthrown the council she left. Alone with Jorah, Daenerys says that if she cannot hold three cities she cannot rule seven kingdoms. She will stay in Meereen and rule.',
+      },
+    ),
+    onScreen(
+      [36, 274],
+      { it: 'Le suppliche', en: 'Petitions' },
+      {
+        it: 'A Meereen Daenerys ascolta le suppliche. Un capraio depone davanti a lei le ossa bruciate del suo gregge, ucciso da uno dei suoi draghi: lei si scusa e gli paga tre volte il loro valore. Poi un nobile di Meereen chiede il permesso di seppellire il padre, uno dei padroni che lei ha fatto crocifiggere. Daenerys risponde che quel padre ha contribuito a crocifiggere i bambini schiavi. Il nobile replica che suo padre si era opposto e che era stato messo in minoranza, ma che è morto lo stesso per il giudizio di lei. Daenerys gli permette di seppellirlo. Quando chiede quanti altri aspettano, [[missandei|Missandei]] le risponde che sono più di duecento.',
+        en: 'Daenerys hears petitions in Meereen. A goatherd lays before her the burned bones of his flock, killed by one of her dragons; she apologizes and pays him three times their worth. Then a Meereenese nobleman asks leave to bury his father, one of the masters she had crucified. Daenerys answers that his father helped crucify the slave children. The nobleman replies that his father spoke against it and was overruled, and died by her judgment all the same. Daenerys lets him bury his father. When she asks how many more are waiting, [[missandei|Missandei]] tells her there are more than two hundred.',
+      },
+    ),
+    onScreen(
+      [37, 308],
+      { it: 'Una scelta per i padroni', en: 'A choice for the masters' },
+      {
+        it: '[[daario-naharis|Daario]] va negli appartamenti di Daenerys con dei fiori. Dice di avere due soli talenti, la guerra e le donne, e le chiede di mandarlo a uccidere i suoi nemici. Lei gli ordina di togliersi i vestiti. La mattina dopo, uscendo, Daario incontra [[jorah-mormont|ser Jorah]] e gli dice che è un buon momento per parlare con la regina, perché è di ottimo umore. Daenerys ha mandato Daario con i Secondi Figli a riprendere Yunkai e a uccidere i padroni. Jorah la convince a non farli giustiziare: un nobile di Meereen andrà a Yunkai con i Secondi Figli come suo ambasciatore, e offrirà ai padroni di vivere nel nuovo mondo di lei o di morire aggrappati al vecchio. Daenerys dice a Jorah di far sapere a Daario che è stato Jorah a farle cambiare idea.',
+        en: '[[daario-naharis|Daario]] comes to Daenerys’s chambers with flowers. He says he has only two talents, war and women, and asks her to send him to kill her enemies. She orders him to take off his clothes. The next morning, on his way out, Daario meets [[jorah-mormont|Ser Jorah]] and tells him that it is a good time to see the queen, as she is in a very good mood. Daenerys has sent Daario with the Second Sons to retake Yunkai and kill the masters. Jorah persuades her not to have them executed: a Meereenese nobleman will go to Yunkai with the Second Sons as her envoy, and offer the masters the choice to live in her new world or die clinging to the old one. Daenerys tells Jorah to let Daario know that it was Jorah who changed her mind.',
+      },
+    ),
+    onScreen(
+      [38, 215],
+      { it: 'Segreti venduti', en: 'Sold secrets' },
+      {
+        it: '[[missandei|Missandei]] racconta a Daenerys che [[grey-worm|Verme Grigio]] l’ha guardata mentre faceva il bagno nel fiume; Daenerys le chiede se i padroni tolgano agli Immacolati proprio tutto, e Missandei ammette di esserselo chiesto anche lei. Poi [[barristan-selmy|ser Barristan]] porta un perdono reale per [[jorah-mormont|ser Jorah]], firmato da re [[robert-baratheon|Robert]]. Davanti al trono Jorah lo chiama un inganno di [[tywin-lannister|Tywin Lannister]] per dividerli, ma Daenerys fa notare che è stato firmato l’anno in cui si sono conosciuti. Jorah ammette che è autentico, e che ha mandato a [[varys|Varys]] notizie su di lei, compresa la gravidanza di Daenerys, che hanno portato il mercante di vino a tentare di avvelenarla. Daenerys non perdona Jorah: gli risparmia la vita, ma gli dà un giorno per lasciare Meereen, altrimenti farà gettare nella baia la testa di Jorah.',
+        en: '[[missandei|Missandei]] tells Daenerys that [[grey-worm|Grey Worm]] watched her bathing in the river; Daenerys asks whether the masters take everything from the Unsullied, and Missandei admits she has wondered too. Then [[barristan-selmy|Ser Barristan]] brings a royal pardon for [[jorah-mormont|Ser Jorah]], signed by King [[robert-baratheon|Robert]]. Before the throne Jorah calls it a ploy of [[tywin-lannister|Tywin Lannister]] to divide them, but Daenerys points out that it was signed in the year they met. Jorah admits that it is real, and that he sent [[varys|Varys]] word of her, her pregnancy included, which led the wine merchant to try to poison her. Daenerys does not forgive Jorah: she spares his life, but gives him a day to leave Meereen, or she will have his head thrown into the bay.',
+      },
+    ),
+    onScreen(
+      [40, 283],
+      { it: 'Le catacombe', en: 'The catacombs' },
+      {
+        it: 'Un vecchio liberto, un tempo maestro nella casa di un padrone, chiede a Daenerys il permesso di vendersi di nuovo al suo padrone: fuori i giovani depredano i vecchi, e lui è troppo vecchio per ricominciare. Lei gli concede un contratto di non più di un anno, e [[barristan-selmy|ser Barristan]] avverte che i padroni useranno questi contratti per rendere di nuovo schiavi tutti i liberti, in tutto fuorché nel nome. Poi un capraio, tramite [[missandei|Missandei]], le mostra le ossa bruciate della figlia di tre anni, uccisa da [[drogon|Drogon]]. [[grey-worm|Verme Grigio]] riferisce che Drogon è stato visto l’ultima volta tre giorni prima sopra le Scogliere Nere, e che non lo si trova più. Daenerys porta gli altri due draghi nelle catacombe sotto la città e, piangendo, li incatena.',
+        en: 'An old freedman, once a teacher in a master’s house, asks Daenerys for leave to sell himself back to his old master: outside, the young prey on the old, and he is too old to start again. She allows him a contract of no more than a year, and [[barristan-selmy|Ser Barristan]] warns that the masters will use such contracts to make every freedman a slave again in all but name. Then a goatherd, through [[missandei|Missandei]], shows her the burned bones of his three-year-old daughter, killed by [[drogon|Drogon]]. [[grey-worm|Grey Worm]] reports that Drogon was last seen over the Black Cliffs three days ago and can no longer be found. Daenerys leads her other two dragons into the catacombs beneath the city and, weeping, chains them there.',
+      },
+    ),
+    inBooks(
+      [33, 201],
+      { it: 'L’assedio di Meereen', en: 'The siege of Meereen' },
+      {
+        it: 'I liberti di Daenerys stanno consumando le terre intorno a Meereen, e lei deve prendere la città prima che muoiano di fame. Manda [[strong-belwas|Belwas il Forte]] contro il campione della città, [[oznak-zo-pahl|Oznak zo Pahl]], e Belwas lo uccide, ma le mura restano in piedi. Il nuovo comandante dei Secondi Figli conosce una via d’accesso attraverso le fogne. [[daario-naharis|Daario Naharis]] le porta dei fiori, e lei continua a pensare agli occhi azzurri di Daario. Mentre visita gli accampamenti con [[arstan-whitebeard|Arstan]] e [[missandei|Missandei]], [[mero|Mero]] la attacca, e Arstan lo abbatte con il solo bastone. Nel padiglione Arstan dice di essere un cavaliere, e [[jorah-mormont|ser Jorah]] lo riconosce: è ser [[barristan-selmy|Barristan Selmy]]. Jorah avverte che Barristan è passato con Robert; Barristan rivela che Jorah l’ha spiata per conto di [[varys|Varys]]. Daenerys li allontana entrambi.',
+        en: 'Daenerys’s freedmen are eating bare the lands around Meereen, and she must take the city before they starve. She sends [[strong-belwas|Strong Belwas]] against the city’s champion, [[oznak-zo-pahl|Oznak zo Pahl]], and Belwas kills him, but the walls still stand. The new commander of the Second Sons knows a way in through the sewers. [[daario-naharis|Daario Naharis]] brings her flowers, and she keeps thinking of his blue eyes. As she visits the camps with [[arstan-whitebeard|Arstan]] and [[missandei|Missandei]], [[mero|Mero]] attacks her, and Arstan strikes him down with his staff alone. In her pavilion Arstan says that he is a knight, and [[jorah-mormont|Ser Jorah]] knows him: he is Ser [[barristan-selmy|Barristan Selmy]]. Jorah warns that Barristan went over to Robert; Barristan reveals that Jorah spied on her for [[varys|Varys]]. Daenerys sends them both away.',
+      },
+    ),
+    inBooks(
+      [38, 215],
+      { it: 'L’inviato di Astapor', en: 'The envoy from Astapor' },
+      {
+        it: 'Meereen è di Daenerys: gli uomini che ha mandato nelle fogne hanno aperto le porte. Un inviato di Astapor le dice che là ora regna un ex macellaio, che si dice re in nome di lei, vuole sposarla e addestra nuovi schiavi come Immacolati. Daenerys manda a chiamare [[jorah-mormont|ser Jorah]] e [[barristan-selmy|ser Barristan]], tornati vivi dalle fogne. Barristan le rivela che il padre di lei era pazzo, e che [[viserys-targaryen|Viserys]], già da bambino, somigliava al padre più che a Rhaegar. Daenerys perdona Barristan, che le giura la propria spada. Jorah non chiede perdono, così lei lo esilia, minacciando di farlo uccidere se lo rivedrà. [[daario-naharis|Daario]] le dice che avrebbe dovuto tenere Jorah vicino o farlo uccidere. Daenerys decide di restare a Meereen e governare come regina.',
+        en: 'Meereen is Daenerys’s: the men she sent into the sewers opened the gates. An envoy from Astapor tells her that a former butcher now rules there as king in her name, wants to marry her, and is training new slaves as Unsullied. Daenerys sends for [[jorah-mormont|Ser Jorah]] and [[barristan-selmy|Ser Barristan]], who came back alive from the sewers. Barristan tells her that her father was mad, and that her brother [[viserys-targaryen|Viserys]], even as a boy, seemed more like their father than like Rhaegar. Daenerys forgives Barristan, and he swears his sword to her. Jorah does not beg forgiveness, so she exiles him, threatening to have him killed if she ever sees him again. [[daario-naharis|Daario]] tells her she should have kept Jorah near or had him killed. Daenerys decides to stay in Meereen and rule as queen.',
+      },
+    ),
   ],
   'viserys-targaryen': [
     inBoth(
@@ -719,6 +799,54 @@ export const season1Chronicles = {
       {
         it: 'A Yunkai Jorah è uno dei comandanti di [[daenerys-targaryen|Daenerys]], e [[grey-worm|Verme Grigio]], scelto come ufficiale dagli Immacolati, gli viene affidato perché impari a comandare. Quando [[daario-naharis|Daario Naharis]] torna con le teste degli altri capitani dei Corvi della Tempesta e giura la sua compagnia a Daenerys, Jorah la avverte di non fidarsi del tyroshi. Daenerys ordina che l’attacco notturno vada avanti come previsto, e la battaglia è vinta.',
         en: 'At Yunkai Jorah is one of [[daenerys-targaryen|Daenerys]]’s commanders, and [[grey-worm|Grey Worm]], chosen as an officer by the Unsullied, is placed under him to learn to command. When [[daario-naharis|Daario Naharis]] comes back with the heads of the other Stormcrow captains and swears his company to Daenerys, Jorah warns her not to trust the Tyroshi. She orders the night attack to go ahead as planned, and the battle is won.',
+      },
+    ),
+    onScreen(
+      [31, 201],
+      { it: 'Indomabili', en: 'Never tamed' },
+      {
+        it: 'Quando uno dei draghi soffia contro [[daenerys-targaryen|Daenerys]] per una preda, Jorah le dice che i draghi non si possono domare, nemmeno dalla loro madre. Jorah e [[barristan-selmy|ser Barristan]] le riferiscono che [[daario-naharis|Daario]] e [[grey-worm|Verme Grigio]] stanno giocando d’azzardo. Daenerys manda in coda quei due e dà a Jorah e a Barristan l’onore di cavalcare al suo fianco, perché non l’hanno fatta aspettare. Quando l’esercito si ferma davanti a una bambina schiava crocifissa, Jorah le dice che fino a Meereen, la più grande delle città della Baia degli Schiavisti, c’è un bambino crocifisso a ogni miglio: centosessantatré in tutto.',
+        en: 'When one of the dragons snaps at [[daenerys-targaryen|Daenerys]] over a kill, Jorah tells her that dragons can never be tamed, not even by their mother. Jorah and [[barristan-selmy|Ser Barristan]] tell her that [[daario-naharis|Daario]] and [[grey-worm|Grey Worm]] are gambling. Daenerys sends those two to the rear and gives Jorah and Barristan the honor of riding beside her, since they did not keep her waiting. When the army halts before a crucified slave girl, Jorah tells Daenerys that there is a crucified child at every mile to Meereen, the greatest of the cities of Slaver’s Bay: 163 in all.',
+      },
+    ),
+    onScreen(
+      [35, 288],
+      { it: 'Sette regni', en: 'Seven kingdoms' },
+      {
+        it: 'Jorah porta a [[daenerys-targaryen|Daenerys]] la notizia che re Joffrey è stato avvelenato al suo matrimonio, e quella dei disastri di Yunkai e Astapor, le due città che lei ha liberato. Al consiglio si discute di invadere Westeros. [[barristan-selmy|Ser Barristan]] è favorevole; Jorah no: diecimila uomini possono prendere Approdo del Re, ma non tutto il continente, e lì non hanno veri alleati. Daenerys congeda gli altri e resta sola con Jorah. Jorah le ricorda che è l’ultima dei Targaryen e la Madre dei Draghi, ma lei dice di dover essere qualcosa di più. Se non sa tenere tre città, non potrà governare sette regni: resterà a Meereen.',
+        en: 'Jorah brings [[daenerys-targaryen|Daenerys]] word that King Joffrey has been poisoned at his wedding, and of the disasters in Yunkai and Astapor, the two cities she freed. The council debates an invasion of Westeros. [[barristan-selmy|Ser Barristan]] is for it; Jorah is not: ten thousand men could take King’s Landing, but not the whole continent, and they have no real allies there. Daenerys dismisses the others and stays alone with Jorah. Jorah reminds her that she is the last Targaryen and the Mother of Dragons, but she says she needs to be more than that. If she cannot hold three cities, she cannot rule seven kingdoms: she will stay in Meereen.',
+      },
+    ),
+    onScreen(
+      [37, 308],
+      { it: 'Un ambasciatore a Yunkai', en: 'An envoy to Yunkai' },
+      {
+        it: 'Una mattina presto Jorah trova [[daario-naharis|Daario]], mezzo vestito, che esce dagli appartamenti di [[daenerys-targaryen|Daenerys]]. Daario gli dice che è un buon momento per parlare con la regina, perché è di ottimo umore. Jorah non è divertito, e avverte Daenerys che Daario ha ucciso i capitani dei Secondi Figli e si è unito a lei per desiderio, e non è un alleato di cui fidarsi. Lei ha mandato Daario con i Secondi Figli a riprendere Yunkai e a uccidere i padroni. Jorah la convince a non farli giustiziare: un ambasciatore offrirà ai padroni di vivere nel suo nuovo mondo o di morire nel vecchio. Daenerys manda Jorah a raggiungere Daario prima che parta: Daario deve sapere che è stato Jorah a farle cambiare idea.',
+        en: 'Early one morning Jorah finds [[daario-naharis|Daario]], half dressed, leaving [[daenerys-targaryen|Daenerys]]’s chambers. Daario tells him that it is a good time to see the queen, as she is in a very good mood. Jorah is not amused, and warns Daenerys that Daario killed the captains of the Second Sons and joined her out of lust, and is not an ally to trust. She has sent Daario with the Second Sons to retake Yunkai and kill the masters. Jorah persuades her not to have them executed: an envoy will offer the masters the choice to live in her new world or die in the old one. Daenerys sends Jorah to catch Daario before the sellsword leaves, with word that it was Jorah who changed her mind.',
+      },
+    ),
+    onScreen(
+      [38, 215],
+      { it: 'Il sigillo del Primo Cavaliere', en: 'The Hand’s seal' },
+      {
+        it: '[[barristan-selmy|Ser Barristan]] affronta Jorah con un perdono reale firmato da [[robert-baratheon|Robert Baratheon]], arrivato a Meereen con il sigillo del Primo Cavaliere, e capisce che Jorah ha spiato [[daenerys-targaryen|Daenerys]]. Jorah chiede di parlarle da solo; Barristan risponde che Jorah non resterà mai più solo con lei. Davanti al trono Jorah dice che il perdono è un inganno di [[tywin-lannister|Tywin Lannister]] per dividerli, ma Daenerys fa notare che è stato firmato l’anno in cui si sono conosciuti. Jorah ammette che è autentico e confessa di aver mandato a [[varys|Varys]] notizie su di lei, compresa la gravidanza di Daenerys, che hanno portato il mercante di vino a tentare di avvelenarla. Jorah implora il perdono della regina. Daenerys rifiuta, gli risparmia la vita e gli dà un giorno per lasciare Meereen, altrimenti farà gettare nella baia la testa di Jorah.',
+        en: '[[barristan-selmy|Ser Barristan]] confronts Jorah with a royal pardon signed by [[robert-baratheon|Robert Baratheon]], which came to Meereen under the Hand’s seal, and understands that Jorah spied on [[daenerys-targaryen|Daenerys]]. Jorah asks to speak to her alone; Barristan answers that Jorah will never be alone with her again. Before the throne Jorah calls the pardon a ploy of [[tywin-lannister|Tywin Lannister]] to divide them, but Daenerys points out that it was signed in the year they met. Jorah admits that it is real and confesses that he sent [[varys|Varys]] word of her, her pregnancy included, which led the wine merchant to try to poison her. Jorah begs her forgiveness. Daenerys refuses, spares his life and gives him a day to leave Meereen, or she will have his head thrown into the bay.',
+      },
+    ),
+    inBooks(
+      [33, 201],
+      { it: 'Nel padiglione', en: 'In the pavilion' },
+      {
+        it: 'Quando [[daenerys-targaryen|Daenerys]] torna al suo padiglione, Jorah resta sconvolto nel sapere che uno scudiero con un bastone ha abbattuto [[mero|Mero]] con tanta facilità. [[arstan-whitebeard|Arstan]] dice di essere un cavaliere, e Jorah finalmente lo riconosce: è ser [[barristan-selmy|Barristan Selmy]]. Barristan chiede perdono a Daenerys per l’inganno e le giura la sua spada. Jorah la avverte di non accettarlo, perché dopo il Tridente Barristan è passato dalla parte di [[robert-baratheon|Robert]]. Barristan rivela allora che Jorah l’ha spiata per conto di [[varys|Varys]] e del concilio ristretto, sperando in un perdono reale. Jorah supplica: l’ha fatto solo all’inizio, e le è stato fedele dalla nascita dei draghi. Disgustata, Daenerys li allontana entrambi.',
+        en: 'When [[daenerys-targaryen|Daenerys]] reaches her pavilion, Jorah is shocked to learn that a squire with a staff has struck down [[mero|Mero]] so easily. [[arstan-whitebeard|Arstan]] says that he is a knight, and Jorah knows him at last: he is Ser [[barristan-selmy|Barristan Selmy]]. Barristan begs Daenerys’s pardon for the deceit and swears his sword to her. Jorah warns her not to accept him, because Barristan went over to [[robert-baratheon|Robert]] after the Trident. Barristan then reveals that Jorah has spied on her for [[varys|Varys]] and the small council, hoping for a royal pardon. Jorah pleads that he did so only at first, and has been loyal to her since the birth of the dragons. Disgusted, Daenerys sends them both away.',
+      },
+    ),
+    inBooks(
+      [38, 215],
+      { it: 'Davanti alla regina', en: 'Before the queen' },
+      {
+        it: 'Meereen è caduta dopo che gli uomini mandati nelle fogne hanno aperto le porte. [[daenerys-targaryen|Daenerys]] manda a chiamare Jorah e [[barristan-selmy|ser Barristan]], e quasi vorrebbe che fossero morti là sotto. Dopo aver ascoltato Barristan, la regina lo perdona. Jorah invece non chiede perdono e resta sulla difensiva, insistendo di non aver fatto nulla di male. Daenerys esilia il cavaliere che un tempo era il suo amico e protettore più vicino, e minaccia di farlo uccidere se lo rivedrà. Più tardi [[daario-naharis|Daario]] le dice che non avrebbe dovuto lasciar andare Jorah, e che potrebbe pentirsi di non averlo tenuto vicino o di non averlo fatto uccidere.',
+        en: 'Meereen has fallen after the men sent into the sewers opened the gates. [[daenerys-targaryen|Daenerys]] sends for Jorah and [[barristan-selmy|Ser Barristan]], and almost wishes they had died down there. After hearing Barristan out, the queen forgives him. Jorah does not beg forgiveness and stays on the defensive, insisting that he has done nothing wrong. Daenerys exiles the knight who was once her closest friend and protector, and threatens to have him killed if she ever sees him again. Later [[daario-naharis|Daario]] tells her that she should not have let Jorah go, and that she may come to regret not keeping him near or having him killed.',
       },
     ),
   ],
@@ -5019,6 +5147,54 @@ export const season1Chronicles = {
       {
         it: 'In marcia verso nord da Astapor, Barristan dice a [[jorah-mormont|ser Jorah]] che Robert era un brav’uomo e un buon guerriero, ma un pessimo re. Ha mantenuto i suoi voti con un ubriaco e con un pazzo, e prima di morire vuole servire qualcuno in cui crede. Avverte Jorah che un uomo che ha venduto schiavi potrebbe nuocere a [[daenerys-targaryen|Daenerys]] nei Sette Regni. Quando Jorah gli chiede del consiglio di Robert, Barristan risponde che Robert non si fidava abbastanza di lui da ammetterlo alle riunioni.',
         en: 'On the road north from Astapor, Barristan tells [[jorah-mormont|Ser Jorah]] that Robert was a good man and a good warrior, but a terrible king. He has kept his vows to a drunk and to a madman, and before he dies he wants to serve someone he believes in. He warns Jorah that a man who sold slaves may harm [[daenerys-targaryen|Daenerys]] in Westeros. Asked about Robert’s council, he says Robert never trusted him enough to let him sit in on its meetings.',
+      },
+    ),
+    onScreen(
+      [34, 201],
+      { it: 'Pietà o giustizia', en: 'Mercy or justice' },
+      {
+        it: 'Dopo che gli uomini di [[grey-worm|Verme Grigio]] hanno sollevato gli schiavi di Meereen e la città è caduta, [[daenerys-targaryen|Daenerys]] fa radunare centosessantatré Grandi Padroni per crocifiggerli, come i bambini schiavi lungo la strada. Barristan le consiglia di rispondere a volte all’ingiustizia con la pietà. Daenerys sceglie invece la giustizia, e i padroni vengono crocifissi mentre lo stendardo dei Targaryen copre l’arpia d’oro sulla Grande Piramide.',
+        en: 'After [[grey-worm|Grey Worm]]’s men raise the slaves of Meereen and the city falls, [[daenerys-targaryen|Daenerys]] has 163 of the Great Masters rounded up to be crucified, as the slave children were along the road. Barristan advises her that sometimes it is better to answer injustice with mercy. Daenerys chooses justice instead, and the masters are crucified while the Targaryen banner covers the golden harpy on the Great Pyramid.',
+      },
+    ),
+    onScreen(
+      [35, 288],
+      { it: 'Diecimila uomini', en: 'Ten thousand men' },
+      {
+        it: 'A Meereen [[daenerys-targaryen|Daenerys]] pensa di salpare per Westeros con gli Immacolati e i Secondi Figli, ora che [[daario-naharis|Daario]] ha preso la flotta della città. Barristan è favorevole: dopo tante battaglie gli eserciti dei Lannister sono dispersi e stanchi, il loro re è morto, e con la sorpresa potrebbero prendere Approdo del Re. Crede che le antiche casate si schiereranno con lei. [[jorah-mormont|Ser Jorah]] risponde che le casate staranno con chi credono vincerà. Quando arriva la notizia che Yunkai e Astapor sono perdute, Daenerys decide di restare a governare.',
+        en: 'In Meereen [[daenerys-targaryen|Daenerys]] weighs sailing for Westeros with the Unsullied and the Second Sons, now that [[daario-naharis|Daario]] has taken the city’s fleet. Barristan is for it: after so many battles the Lannister armies are scattered and tired, their king is dead, and with surprise on their side they could take King’s Landing. He believes the old houses will rally to her. [[jorah-mormont|Ser Jorah]] answers that the houses will side with whoever they think will win. When word comes that Yunkai and Astapor are lost, Daenerys decides to stay and rule.',
+      },
+    ),
+    onScreen(
+      [38, 215],
+      { it: 'La pergamena di un bambino', en: 'A scroll from a boy' },
+      {
+        it: 'Fuori Meereen, mentre gli Immacolati tirano giù i corpi dei padroni crocifissi, un bambino consegna a Barristan una pergamena con il sigillo del Primo Cavaliere. È un perdono reale per [[jorah-mormont|ser Jorah]], firmato da [[robert-baratheon|Robert Baratheon]]. Barristan capisce che Jorah ha spiato [[daenerys-targaryen|Daenerys]], e glielo dice da uomo a uomo prima di dirlo a lei. Quando Jorah chiede di parlarle da solo, Barristan risponde che Jorah non resterà mai più solo con lei. Barristan è presente quando Daenerys bandisce Jorah da Meereen.',
+        en: 'Outside Meereen, as the Unsullied take down the bodies of the crucified masters, a small boy hands Barristan a scroll under the seal of the Hand. It is a royal pardon for [[jorah-mormont|Ser Jorah]], signed by [[robert-baratheon|Robert Baratheon]]. Barristan understands that Jorah spied on [[daenerys-targaryen|Daenerys]], and tells Jorah so, man to man, before he tells her. When Jorah asks to speak with her alone, Barristan answers that Jorah will never be alone with her again. Barristan is there when Daenerys banishes Jorah from Meereen.',
+      },
+    ),
+    onScreen(
+      [40, 283],
+      { it: 'Contratti', en: 'Contracts' },
+      {
+        it: 'Barristan è accanto a [[daenerys-targaryen|Daenerys]] mentre ascolta le suppliche. Un vecchio liberto chiede di vendersi di nuovo al padrone per cui faceva da maestro ai figli, e lei gli concede un contratto di non più di un anno. Barristan la avverte che i padroni faranno contratti simili con tutti gli schiavi liberati, finché saranno di nuovo schiavi in tutto fuorché nel nome. È presente anche quando un capraio porta le ossa bruciate della figlia piccola, uccisa da [[drogon|Drogon]].',
+        en: 'Barristan stands beside [[daenerys-targaryen|Daenerys]] as she hears petitions. An old freedman asks to sell himself back to the master whose children he once taught, and she allows him a contract of no more than a year. Barristan warns her that the masters will make such contracts with every freed slave, until they are all slaves again in all but name. He is there too when a goatherd brings the burned bones of his small daughter, killed by [[drogon|Drogon]].',
+      },
+    ),
+    inBooks(
+      [33, 201],
+      { it: 'Una spada per la regina', en: 'A sword for the queen' },
+      {
+        it: 'Da Qarth Barristan serve [[daenerys-targaryen|Daenerys]] sotto il nome di [[arstan-whitebeard|Arstan Barbabianca]], scudiero di [[strong-belwas|Belwas il Forte]]. Fuori Meereen abbatte [[mero|Mero]] con il solo bastone, poi dice alla regina di essere un cavaliere, e [[jorah-mormont|ser Jorah]] lo riconosce: è ser Barristan Selmy, un tempo della Guardia Reale. Barristan chiede perdono a Daenerys per averla ingannata e le giura la sua spada. Jorah la avverte che Barristan è passato dalla parte di [[robert-baratheon|Robert]] dopo il Tridente; Barristan rivela che Jorah l’ha spiata per conto di [[varys|Varys]] e del concilio ristretto, sperando in un perdono. Daenerys li allontana entrambi dal suo servizio.',
+        en: 'Since Qarth Barristan has served [[daenerys-targaryen|Daenerys]] under the name of [[arstan-whitebeard|Arstan Whitebeard]], squire to [[strong-belwas|Strong Belwas]]. Outside Meereen he strikes down [[mero|Mero]] with his staff alone, then tells the queen that he is a knight, and [[jorah-mormont|Ser Jorah]] knows him: he is Ser Barristan Selmy, once of the Kingsguard. Barristan begs Daenerys’s pardon for deceiving her and swears his sword to her. Jorah warns her that Barristan went over to [[robert-baratheon|Robert]] after the Trident; Barristan reveals that Jorah has spied on her for [[varys|Varys]] and the small council, hoping for a pardon. Daenerys dismisses them both from her service.',
+      },
+    ),
+    inBooks(
+      [38, 215],
+      { it: 'Di ritorno dalle fogne', en: 'Back from the sewers' },
+      {
+        it: 'Barristan e [[jorah-mormont|ser Jorah]] tornano vivi dalle fogne di Meereen, e gli uomini mandati là sotto hanno aperto le porte. [[daenerys-targaryen|Daenerys]] manda a chiamare i due cavalieri. Barristan le racconta cose che lei non ha mai saputo: il padre di lei era pazzo, e [[viserys-targaryen|Viserys]], già da bambino, somigliava al padre più che a Rhaegar. Daenerys perdona Barristan, che giura la propria spada alla causa della regina. Jorah non chiede perdono, e la regina lo esilia, minacciando di farlo uccidere se lo rivedrà.',
+        en: 'Barristan and [[jorah-mormont|Ser Jorah]] come back alive from the sewers of Meereen, and the men sent down there have opened the gates. [[daenerys-targaryen|Daenerys]] sends for the two knights. Barristan tells her things she never knew: her father was mad, and her brother [[viserys-targaryen|Viserys]], even as a boy, seemed more like their father than like Rhaegar. Daenerys forgives Barristan, and he swears his sword to her cause. Jorah does not beg forgiveness, and the queen exiles him, threatening to have him killed if she ever sees him again.',
       },
     ),
   ],

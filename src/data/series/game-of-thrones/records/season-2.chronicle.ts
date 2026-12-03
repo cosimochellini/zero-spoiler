@@ -197,6 +197,14 @@ export const season2Chronicles = {
         en: 'Outside Yunkai, [[grazdan-mo-eraz|Grazdan mo Eraz]] threatens [[daenerys-targaryen|Daenerys]]: if Yunkai wins, she will be sold as a bedslave. At her word, “dracarys”, Drogon sets Grazdan’s tokar alight. Grazdan protests that he was promised safe conduct, and warns that Yunkai will fill the air with arrows if the dragons come near the city: killing a dragon is not so hard. Harder than killing a slaver, Daenerys answers.',
       },
     ),
+    onScreen(
+      [40, 283],
+      { it: 'Il drago nero', en: 'The black dragon' },
+      {
+        it: 'Drogon e i suoi due fratelli sono cresciuti fino a diventare grandi come piccoli cavalli. Quando litigano per un agnello morto in riva al mare, Drogon soffia contro [[daenerys-targaryen|Daenerys]], che cerca di calmarlo. Dopo la presa di Meereen Drogon brucia il gregge di un capraio e si porta via una capra, e Daenerys paga al capraio tre volte il valore degli animali. Poi un altro capraio le porta le ossa bruciate della figlia di tre anni, uccisa da Drogon. Drogon è stato visto l’ultima volta sopra le Scogliere Nere e non si trova più, e Daenerys incatena i suoi due fratelli nelle catacombe sotto la città.',
+        en: 'Drogon and his two brothers have grown to the size of small horses. When they fight over a dead lamb by the sea, Drogon snaps at [[daenerys-targaryen|Daenerys]] as she tries to calm him. After she takes Meereen, Drogon burns a goatherd’s flock and carries off a goat, and Daenerys pays the goatherd three times the worth of his animals. Then another goatherd brings her the charred bones of his three-year-old daughter, killed by Drogon. Drogon was last seen over the Black Cliffs and cannot be found, and Daenerys chains his two brothers in the catacombs beneath the city.',
+      },
+    ),
   ],
   'rhaegal': [
     inBooks(
@@ -245,6 +253,14 @@ export const season2Chronicles = {
         en: 'At the port of Qarth a huge, scarred man follows [[daenerys-targaryen|Daenerys]] and [[jorah-mormont|Ser Jorah]]. After his squire, [[arstan-whitebeard|Arstan Whitebeard]], saves her from a manticore, she learns that he is Strong Belwas, a eunuch and former pit fighter. He says Magister [[illyrio-mopatis|Illyrio]] has sent him with three ships to bring her back to Pentos.',
       },
     ),
+    inBooks(
+      [33, 201],
+      { it: 'Davanti alle porte', en: 'Before the gates' },
+      {
+        it: '[[daenerys-targaryen|Daenerys]] manda Belwas contro il campione di Meereen, [[oznak-zo-pahl|Oznak zo Pahl]], che è uscito su un destriero bianco con una lunga lancia e ha insultato per un’ora l’esercito della regina. Belwas schiva tre volte la carica di Oznak; alla quarta ferisce il cavallo. Quando Oznak salta giù e i due incrociano le lame, Belwas si lascia colpire una volta, poi uccide Oznak e gli taglia la testa. Poi Belwas fa i bisogni verso la città e si pulisce con il mantello di Oznak. Le mura di Meereen però restano in piedi.',
+        en: '[[daenerys-targaryen|Daenerys]] sends Belwas against the champion of Meereen, [[oznak-zo-pahl|Oznak zo Pahl]], who has ridden out on a white charger with a long lance and insulted her army for an hour. Belwas sidesteps Oznak’s charge three times; on the fourth he wounds the horse. When Oznak leaps clear and the two cross blades, Belwas lets himself be cut once, then kills Oznak and cuts off his head. Then Belwas relieves himself toward the city and wipes himself with Oznak’s cloak. The walls of Meereen still stand.',
+      },
+    ),
   ],
   'arstan-whitebeard': [
     inBooks(
@@ -278,6 +294,14 @@ export const season2Chronicles = {
       {
         it: 'Mentre nella notte si combatte per Yunkai, [[daenerys-targaryen|Daenerys]] chiede ad Arstan di parlarle ancora del fratello Rhaegar. Arstan dice che il principe era sempre malinconico, con un senso di sventura addosso: era nato nel dolore, e quell’ombra lo accompagnò per tutta la vita. Daenerys capisce che Arstan parla del dolore di Sala dell’Estate. Arriva la notizia che il suo esercito ha vinto facilmente, con l’aiuto dei Corvi della Tempesta e dei Secondi Figli, troppo ubriachi per combattere.',
         en: 'While the battle for Yunkai is fought in the night, [[daenerys-targaryen|Daenerys]] asks Arstan to tell her more of her brother Rhaegar. Arstan says the prince was always melancholy, with a sense of doom about him: he was born in grief, and that shadow stayed with him all his life. Daenerys knows he means the grief of Summerhall. Word comes that her army has won easily, helped by the Stormcrows and by the Second Sons, too drunk to fight.',
+      },
+    ),
+    inBooks(
+      [33, 201],
+      { it: 'Il bastone dello scudiero', en: 'The squire’s staff' },
+      {
+        it: 'Fuori Meereen Arstan accompagna [[daenerys-targaryen|Daenerys]] e [[missandei|Missandei]] a visitare gli accampamenti dei liberti. Lì [[mero|Mero]], il Bastardo del Titano, attacca la regina, e Arstan lo abbatte con il solo bastone. Al padiglione [[jorah-mormont|ser Jorah]] resta sconvolto nel sapere che uno scudiero con un bastone ha battuto Mero con tanta facilità, e Arstan ammette di essere un cavaliere. Jorah lo riconosce: è ser [[barristan-selmy|Barristan Selmy]]. Il vecchio chiede perdono a Daenerys per l’inganno e le giura la propria spada, ma poi rivela che Jorah l’ha spiata, e la regina li allontana entrambi.',
+        en: 'Outside Meereen Arstan goes with [[daenerys-targaryen|Daenerys]] and [[missandei|Missandei]] to visit the camps of the freedmen. There [[mero|Mero]], the Titan’s Bastard, attacks the queen, and Arstan strikes him down with his staff alone. At the pavilion [[jorah-mormont|Ser Jorah]] is shocked that a squire with a staff could beat Mero so easily, and Arstan admits that he is a knight. Jorah knows him: he is Ser [[barristan-selmy|Barristan Selmy]]. The old man begs Daenerys’s pardon for the deceit and swears his sword to her, but then reveals that Jorah has spied on her, and the queen sends them both away.',
       },
     ),
   ],

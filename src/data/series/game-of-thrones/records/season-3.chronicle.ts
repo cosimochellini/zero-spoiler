@@ -116,6 +116,49 @@ export const season3Chronicles = {
         en: 'Missandei is the young slave who interprets for [[kraznys-mo-nakloz|Kraznys mo Nakloz]] when he shows [[daenerys-targaryen|Daenerys]] the Unsullied. Daenerys pretends not to know High Valyrian and understands every word, insults included. When she buys every Unsullied in the city, Daenerys frees Missandei and takes her into her service, speaking to her in High Valyrian and so revealing that she knows the language. Warned of the dangers ahead, Missandei answers “valar morghulis”: all men must die.',
       },
     ),
+    onScreen(
+      [33, 201],
+      { it: 'Insulti in valyriano', en: 'Insults in Valyrian' },
+      {
+        it: 'Alle porte di Meereen Missandei traduce per [[daenerys-targaryen|Daenerys]] le parole del campione della città. È restia a ripeterle come sono, e ne addolcisce il linguaggio. Quando [[daario-naharis|Daario Naharis]] viene scelto come campione della regina, Missandei gli fa dei complimenti, che Daenerys lascia cadere. Daario uccide il campione, e Daenerys parla di libertà agli schiavi della città prima che le catapulte lancino oltre le mura le catene spezzate degli schiavi liberati.',
+        en: 'At the gates of Meereen, Missandei translates for [[daenerys-targaryen|Daenerys]] the words of the city’s champion. She is reluctant to repeat them as they are, and softens the language. When [[daario-naharis|Daario Naharis]] is chosen as the queen’s champion, Missandei pays him compliments, which Daenerys brushes off. Daario kills the champion, and Daenerys speaks of freedom to the slaves of the city before her catapults throw the broken chains of freed slaves over the walls.',
+      },
+    ),
+    onScreen(
+      [34, 201],
+      { it: 'Lezioni di lingua comune', en: 'Lessons in the Common Tongue' },
+      {
+        it: 'Missandei insegna la lingua comune a [[grey-worm|Verme Grigio]]. Verme Grigio ricorda solo di essere nato nelle Isole dell’Estate; lei ricorda di aver visto bruciare Naath quando l’hanno presa come schiava per la Baia degli Schiavisti. Verme Grigio dice che la sua vita non aveva senso prima di diventare un Immacolato, e parla della sua voglia di uccidere i padroni. Poi [[daenerys-targaryen|Daenerys]] lo chiama: deve entrare di nascosto a Meereen e armarne gli schiavi. La città cade dall’interno, e Missandei si stabilisce nella Grande Piramide con il resto della corte della regina.',
+        en: 'Missandei teaches [[grey-worm|Grey Worm]] the Common Tongue. Grey Worm remembers only that he was born in the Summer Isles; she remembers seeing Naath burn when she was taken as a slave for Slaver’s Bay. Grey Worm says that his life had no meaning before he became Unsullied, and speaks of his eagerness to kill the masters. Then [[daenerys-targaryen|Daenerys]] calls him away: he is to slip into Meereen and arm its slaves. The city falls from within, and Missandei takes up residence in the Great Pyramid with the rest of the queen’s household.',
+      },
+    ),
+    onScreen(
+      [38, 215],
+      { it: 'Al fiume', en: 'By the river' },
+      {
+        it: 'Mentre fa il bagno in un torrente fuori Meereen con altre donne, Missandei si accorge che [[grey-worm|Verme Grigio]] la guarda dall’acqua. Si alza lentamente per farsi vedere, poi si copre. [[daenerys-targaryen|Daenerys]] dice che gli Immacolati non si interessano alle donne; Missandei risponde che Verme Grigio invece era interessato, e ammette di essersi chiesta che cosa abbiano tolto loro i padroni. Verme Grigio viene a scusarsi, e le dice che le sue lezioni sono preziose per lui, una parola che gli ha insegnato [[jorah-mormont|ser Jorah]]. Missandei gli dice che le dispiace per ciò che gli hanno fatto; Verme Grigio risponde che senza quello non l’avrebbe mai conosciuta. Missandei è contenta che Verme Grigio l’abbia vista. Più tardi Missandei è presente quando Jorah viene bandito.',
+        en: 'Bathing in a stream outside Meereen with other women, Missandei notices [[grey-worm|Grey Worm]] watching her from the water. She stands up slowly to let him see her, then covers herself. [[daenerys-targaryen|Daenerys]] says the Unsullied have no interest in women; Missandei answers that Grey Worm was interested all the same, and admits she has wondered what the masters took from them. Grey Worm comes to apologize, and tells her that her lessons are precious to him, a word [[jorah-mormont|Ser Jorah]] taught him. Missandei tells Grey Worm that she is sorry for what was done to him; Grey Worm answers that without it he would never have met her. She is glad Grey Worm saw her. Later Missandei is there when Jorah is banished.',
+      },
+    ),
+    onScreen(
+      [40, 283],
+      {
+        it: 'Un capraio nella sala del trono',
+        en: 'A goatherd in the throne room',
+      },
+      {
+        it: 'Missandei traduce per un capraio che non parla la lingua comune. Davanti a [[daenerys-targaryen|Daenerys]] l’uomo apre un fagotto e mostra le ossa bruciate della figlia di tre anni, uccisa da [[drogon|Drogon]]. Missandei e [[grey-worm|Verme Grigio]] si riuniscono in privato con la regina; Verme Grigio riferisce che Drogon non si vede più da tre giorni. Missandei è presente quando Daenerys porta gli altri due draghi nelle catacombe sotto la città e li incatena.',
+        en: 'Missandei translates for a goatherd who cannot speak the Common Tongue. Before [[daenerys-targaryen|Daenerys]] the man opens a bundle and shows the burned bones of his three-year-old daughter, killed by [[drogon|Drogon]]. Missandei and [[grey-worm|Grey Worm]] meet the queen in private; Grey Worm reports that Drogon has not been seen for three days. Missandei is there when Daenerys leads her other two dragons into the catacombs beneath the city and chains them.',
+      },
+    ),
+    inBooks(
+      [33, 201],
+      { it: 'Visita agli accampamenti', en: 'A visit to the camps' },
+      {
+        it: 'Fuori Meereen i liberti di [[daenerys-targaryen|Daenerys]] stanno consumando le terre intorno alla città. Missandei accompagna la regina e il vecchio scudiero [[arstan-whitebeard|Arstan]] a visitare gli accampamenti. Lì [[mero|Mero]] di Braavos attacca Daenerys, e Arstan lo abbatte con il solo bastone. Quando la regina torna al suo padiglione, Arstan dice di essere un cavaliere, e [[jorah-mormont|ser Jorah]] lo riconosce: è ser [[barristan-selmy|Barristan Selmy]].',
+        en: 'Outside Meereen, [[daenerys-targaryen|Daenerys]]’s freedmen are eating bare the lands around the city. Missandei goes with the queen and the old squire [[arstan-whitebeard|Arstan]] to visit the camps. There [[mero|Mero]] of Braavos attacks Daenerys, and Arstan strikes him down with his staff alone. When the queen reaches her pavilion, Arstan says that he is a knight, and [[jorah-mormont|Ser Jorah]] knows him: he is Ser [[barristan-selmy|Barristan Selmy]].',
+      },
+    ),
   ],
   'kraznys-mo-nakloz': [
     inBooks(
@@ -150,6 +193,46 @@ export const season3Chronicles = {
       {
         it: 'Liberati da [[daenerys-targaryen|Daenerys]], gli Immacolati scelgono i propri ufficiali, e Verme Grigio è tra i più capaci. Viene affidato a [[jorah-mormont|ser Jorah]] perché impari a comandare. Gli Immacolati non hanno un nome proprio: ogni giorno ne ricevevano uno nuovo, estratto a sorte. Daenerys abolisce l’usanza, e Verme Grigio sceglie di tenere il nome che aveva il giorno in cui lei lo ha liberato.',
         en: 'Once [[daenerys-targaryen|Daenerys]] has freed the Unsullied, they choose their own officers, and Grey Worm is among the most able. He is placed under [[jorah-mormont|Ser Jorah]] to learn how to command. The Unsullied have no names of their own: each day they were given a new one, drawn by lot. Daenerys ends the custom, and Grey Worm chooses to keep the name he had the day she set him free.',
+      },
+    ),
+    onScreen(
+      [31, 201],
+      { it: 'Spade in equilibrio', en: 'Balanced swords' },
+      {
+        it: 'Verme Grigio e [[daario-naharis|Daario Naharis]] saltano la riunione del mattino con la regina: da mezzanotte gareggiano a chi tiene più a lungo la spada in equilibrio, e il premio è cavalcare al suo fianco. [[daenerys-targaryen|Daenerys]] li manda entrambi a sorvegliare il bestiame in coda, e dice che il vincitore dovrà trovarsi un’altra regina: i due lasciano subito cadere le spade. Quando lo sguardo di Verme Grigio indugia su [[missandei|Missandei]], Daario gli fa notare che per un eunuco è un problema. Verme Grigio risponde a Daario che dire certe cose non è da uomo intelligente.',
+        en: 'Grey Worm and [[daario-naharis|Daario Naharis]] miss the queen’s morning meeting: since midnight they have been seeing who can balance his sword longer, and the prize is riding beside her. [[daenerys-targaryen|Daenerys]] sends them both to guard the livestock at the rear, and says the winner will have to find a new queen: both drop their swords at once. When Grey Worm’s gaze lingers on [[missandei|Missandei]], Daario points out that this is a problem for a eunuch. Grey Worm tells Daario that he is not a smart man for saying such things.',
+      },
+    ),
+    onScreen(
+      [34, 201],
+      { it: 'Attraverso le fogne', en: 'Through the sewers' },
+      {
+        it: 'Mentre [[missandei|Missandei]] gli insegna la lingua comune, Verme Grigio dice di ricordare solo di essere nato nelle Isole dell’Estate. [[daenerys-targaryen|Daenerys]] gli affida una missione segreta: con alcuni Immacolati entra a Meereen attraverso le fogne, travestito da schiavo. In un recinto di schiavi un giovane cerca di convincere gli altri a combattere, mentre i più vecchi dicono che i padroni hanno schiacciato ogni rivolta. Verme Grigio dice loro che solo loro stessi possono liberarsi, e distribuisce le armi. Gli schiavi si ribellano, e la città cade dall’interno.',
+        en: 'While [[missandei|Missandei]] teaches him the Common Tongue, Grey Worm says that he remembers only being born in the Summer Isles. [[daenerys-targaryen|Daenerys]] gives him a secret mission: with a few Unsullied he slips into Meereen through the sewers, disguised as a slave. In a slave pen a young slave is urging the others to fight, while the older ones say that the masters have crushed every revolt. Grey Worm tells them that only they can free themselves, and hands out weapons. The slaves rise, and the city falls from within.',
+      },
+    ),
+    onScreen(
+      [38, 215],
+      { it: 'Prezioso', en: 'Precious' },
+      {
+        it: 'Mentre nuota con altri Immacolati fuori Meereen, Verme Grigio vede [[missandei|Missandei]] fare il bagno più a valle e la guarda; lei si alza lentamente per farsi vedere. Più tardi va a scusarsi. Nella lingua comune le dice che le lezioni di Missandei sono preziose per lui, una parola che ha imparato da [[jorah-mormont|ser Jorah]]. Non ricorda il suo nome di nascita, né quando l’hanno castrato. Quando Missandei dice che le dispiace per ciò che gli hanno fatto, Verme Grigio risponde che senza quello non sarebbe diventato un Immacolato, non sarebbe stato liberato e scelto per guidarli, e non l’avrebbe conosciuta. Missandei è contenta che l’abbia vista, e Verme Grigio è contento a sua volta. È presente quando [[daenerys-targaryen|Daenerys]] bandisce Jorah.',
+        en: 'Swimming with other Unsullied outside Meereen, Grey Worm sees [[missandei|Missandei]] bathing downstream and watches her; she stands up slowly to let him see her. Later he comes to apologize. In the Common Tongue he tells her that her lessons are precious to him, a word he learned from [[jorah-mormont|Ser Jorah]]. He remembers neither his birth name nor when he was cut. When Missandei says she is sorry for what was done to him, Grey Worm answers that without it he would never have become Unsullied, been freed and chosen to lead them, or met her. She is glad he saw her, and so is he. He is there when [[daenerys-targaryen|Daenerys]] banishes Jorah.',
+      },
+    ),
+    onScreen(
+      [40, 283],
+      { it: 'Sopra le Scogliere Nere', en: 'Over the Black Cliffs' },
+      {
+        it: 'Verme Grigio è presente quando un capraio depone davanti a [[daenerys-targaryen|Daenerys]] le ossa bruciate della figlia piccola, uccisa da [[drogon|Drogon]]. In privato con la regina e [[missandei|Missandei]], Verme Grigio riferisce che Drogon è stato visto l’ultima volta in volo sopra le Scogliere Nere tre giorni prima, e che non lo si trova più. Daenerys, che non riesce più a controllare i suoi draghi, porta Verme Grigio e Missandei nelle catacombe sotto la città, dove incatena gli altri due draghi.',
+        en: 'Grey Worm is there when a goatherd lays before [[daenerys-targaryen|Daenerys]] the burned bones of his small daughter, killed by [[drogon|Drogon]]. In private with the queen and [[missandei|Missandei]], Grey Worm reports that Drogon was last seen flying over the Black Cliffs three days ago, and can no longer be found. Daenerys, who can no longer control her dragons, takes Grey Worm and Missandei down to the catacombs beneath the city, where she chains her other two dragons.',
+      },
+    ),
+    inBooks(
+      [33, 201],
+      { it: 'Olio bollente', en: 'Boiling oil' },
+      {
+        it: 'Al consiglio di guerra di [[daenerys-targaryen|Daenerys]] davanti a Meereen, [[daario-naharis|Daario Naharis]] dice che gli Immacolati potrebbero abbattere le porte con le asce, perché per loro l’olio bollente non è che un bagno caldo. Verme Grigio risponde che non è vero: gli Immacolati non sentono le ustioni come gli altri uomini, ma l’olio li accecherebbe e li ucciderebbe. Che diano loro un ariete, dice, e abbatteranno la porta o moriranno. Daenerys non vuole sprecare le vite degli Immacolati. Quando si propone di entrare in città attraverso le fogne, non li conta tra quelli da mandare.',
+        en: 'At [[daenerys-targaryen|Daenerys]]’s war council before Meereen, [[daario-naharis|Daario Naharis]] says that the Unsullied could hack down the gates with axes, since boiling oil is no more than a warm bath to them. Grey Worm says that is false: the Unsullied do not feel burns as other men do, but the oil would blind and kill them. Give them a ram, he says, and they will batter down the gate or die. Daenerys will not throw away Unsullied lives. When a way into the city through the sewers is put forward, she does not count them among those to send.',
       },
     ),
   ],
@@ -188,6 +271,14 @@ export const season3Chronicles = {
         en: 'Mero is the captain of the Second Sons, one of the two sellsword companies Yunkai has hired against [[daenerys-targaryen|Daenerys]]. At her camp he laughs at her offer to join her, but accepts a wagonload of wine to take back to his men. Once he has gone, she tells her commanders that they will attack that very night, when none of Yunkai’s defenders expect it. With the Stormcrows on her side and the Second Sons too drunk to fight, her army wins easily.',
       },
     ),
+    inBooks(
+      [33, 201],
+      { it: 'Fuori Meereen', en: 'Outside Meereen' },
+      {
+        it: 'Mero, il Bastardo del Titano, è scomparso durante la battaglia di Yunkai, e i Secondi Figli hanno scelto un nuovo comandante. Fuori Meereen trova [[daenerys-targaryen|Daenerys]] che visita gli accampamenti dei liberti con [[missandei|Missandei]] e il vecchio scudiero [[arstan-whitebeard|Arstan]], e la attacca. Arstan lo abbatte con il solo bastone, e Mero muore lì, nell’accampamento. Al padiglione della regina [[jorah-mormont|ser Jorah]] resta sconvolto nel sapere che uno scudiero con un bastone ha battuto Mero con tanta facilità.',
+        en: 'Mero, the Titan’s Bastard, vanished during the fight at Yunkai, and the Second Sons have chosen a new commander. Outside Meereen he finds [[daenerys-targaryen|Daenerys]] visiting the camps of her freedmen with [[missandei|Missandei]] and the old squire [[arstan-whitebeard|Arstan]], and attacks her. Arstan strikes him down with his staff alone, and Mero dies there in the camp. At the queen’s pavilion [[jorah-mormont|Ser Jorah]] is shocked to learn that a squire with a staff could beat Mero so easily.',
+      },
+    ),
   ],
   'daario-naharis': [
     onScreen(
@@ -212,6 +303,54 @@ export const season3Chronicles = {
       {
         it: 'Daario Naharis è uno dei tre capitani dei Corvi della Tempesta, una compagnia di mercenari assoldata per difendere Yunkai. Alla trattativa [[daenerys-targaryen|Daenerys]] offre loro oro e bottino perché cambino parte; [[prendahl-na-ghezn|Prendahl na Ghezn]] rifiuta, ma Daario le sorride mentre se ne vanno. Mentre la compagnia discute l’offerta, Daario uccide Prendahl e Sallor il Calvo e porta le loro teste a Daenerys, come prova che i Corvi della Tempesta passano con lei. [[jorah-mormont|Ser Jorah]] la avverte di non fidarsi di Daario, ma i Corvi della Tempesta la aiutano a vincere la battaglia.',
         en: 'Daario Naharis is one of the three captains of the Stormcrows, a sellsword company hired to defend Yunkai. At the parley [[daenerys-targaryen|Daenerys]] offers them gold and plunder to change sides; [[prendahl-na-ghezn|Prendahl na Ghezn]] refuses, but Daario smiles at her as they leave. While the company argues over the offer, Daario kills Prendahl and Sallor the Bald, and brings their heads to Daenerys as proof that the Stormcrows are hers. [[jorah-mormont|Ser Jorah]] warns her not to trust Daario, but the Stormcrows help her win the battle.',
+      },
+    ),
+    onScreen(
+      [31, 201],
+      { it: 'Una lezione di botanica', en: 'A lesson in botany' },
+      {
+        it: 'Daario e [[grey-worm|Verme Grigio]] passano la notte a vedere chi tiene più a lungo la spada in equilibrio, per l’onore di cavalcare accanto a [[daenerys-targaryen|Daenerys]]. Lei li manda entrambi in coda con il bestiame, ed entrambi lasciano cadere le spade quando dice che il vincitore dovrà trovarsi un’altra regina. Daario prende in giro Verme Grigio per come guarda [[missandei|Missandei]]. Più tardi lascia il suo posto per portare dei fiori a Daenerys, e ne fa una lezione sulle piante della Baia degli Schiavisti: Daenerys deve conoscere la terra che vuole governare.',
+        en: 'Daario and [[grey-worm|Grey Worm]] spend the night seeing who can balance his sword longer, for the honor of riding beside [[daenerys-targaryen|Daenerys]]. She sends them both to the rear with the livestock, and both drop their swords when she says the winner will need a new queen. Daario teases Grey Worm about the way he looks at [[missandei|Missandei]]. Later Daario slips away from his post to bring Daenerys flowers, and makes them a lesson in the plants of Slaver’s Bay: she must know the land she means to rule.',
+      },
+    ),
+    onScreen(
+      [33, 201],
+      { it: 'Un campione a piedi', en: 'A champion on foot' },
+      {
+        it: 'Alle porte di Meereen la città manda fuori un campione a cavallo. [[daenerys-targaryen|Daenerys]] rifiuta [[grey-worm|Verme Grigio]], [[jorah-mormont|ser Jorah]] e [[barristan-selmy|ser Barristan]], e accetta Daario, il comandante dei Secondi Figli. Daario rinuncia al cavallo, dicendo che i cavalli non sono intelligenti come gli uomini. Quando il campione carica, Daario abbatte il cavallo con il suo stiletto e taglia con l’arakh la testa del cavaliere stordito. Quando quelli di Meereen rispondono con una raffica di frecce, Daario orina in segno di sfida.',
+        en: 'At the gates of Meereen the city sends out a mounted champion. [[daenerys-targaryen|Daenerys]] refuses [[grey-worm|Grey Worm]], [[jorah-mormont|Ser Jorah]] and [[barristan-selmy|Ser Barristan]], and accepts Daario, the commander of the Second Sons. Daario declines a horse, saying that horses are not as clever as men. When the champion charges, Daario brings the horse down with his stiletto and cuts off the dazed rider’s head with his arakh. When the Meereenese answer with a volley of arrows, Daario urinates in defiance.',
+      },
+    ),
+    onScreen(
+      [35, 288],
+      { it: 'Novantatré navi', en: 'Ninety-three ships' },
+      {
+        it: 'A un consiglio nella Grande Piramide Daario annuncia che i Secondi Figli hanno preso, per suo ordine, le novantatré navi della flotta di Meereen. Quando [[daenerys-targaryen|Daenerys]] gli chiede perché l’abbia fatto senza che nessuno glielo ordinasse, Daario risponde di aver sentito che a lei piacciono le navi. Con Joffrey morto, la regina pensa di salpare per Westeros, ma arriva la notizia che i Saggi Padroni hanno ripreso Yunkai e che ad Astapor comanda un macellaio. Daenerys decide di restare a Meereen e governare.',
+        en: 'At a council in the Great Pyramid, Daario announces that the Second Sons have taken the ninety-three ships of Meereen’s fleet on his orders. When [[daenerys-targaryen|Daenerys]] asks why he did so without being told, Daario answers that he heard she liked ships. With Joffrey dead, the queen weighs sailing for Westeros, but word comes that the Wise Masters have retaken Yunkai and that a butcher rules in Astapor. Daenerys decides to stay in Meereen and rule.',
+      },
+    ),
+    onScreen(
+      [37, 308],
+      { it: 'La guerra e le donne', en: 'War and women' },
+      {
+        it: 'Daario va con dei fiori negli appartamenti di [[daenerys-targaryen|Daenerys]] nella Grande Piramide. Quando lei lo respinge, dice di avere solo due talenti, la guerra e le donne, giura che la propria spada e la propria vita sono di lei, e le chiede di mandarlo a uccidere i suoi nemici. Daenerys sceglie l’altro talento e gli ordina di togliersi i vestiti. La mattina dopo, uscendo dalla camera della regina, Daario incontra [[jorah-mormont|ser Jorah]] e gli dice che è un buon momento per parlarle, perché è di ottimo umore. Daenerys manda Daario e i Secondi Figli a riprendere Yunkai; su consiglio di Jorah, ai padroni della città verrà offerta una scelta invece della morte.',
+        en: 'Daario comes to [[daenerys-targaryen|Daenerys]]’s chambers in the Great Pyramid with flowers. When she refuses him, he says he has only two talents, war and women, swears that his sword and his life are hers, and asks to be sent to kill her enemies. Daenerys chooses the other talent and orders him to take off his clothes. The next morning, leaving the queen’s bedchamber, Daario meets [[jorah-mormont|Ser Jorah]] and tells him that it is a good time to see her, as she is in a very good mood. Daenerys sends Daario and the Second Sons to retake Yunkai; at Jorah’s urging, the masters there will be offered a choice instead of death.',
+      },
+    ),
+    inBooks(
+      [33, 201],
+      { it: 'Occhi azzurri', en: 'Blue eyes' },
+      {
+        it: 'Nella marcia verso Meereen Daario guida l’avanguardia di [[daenerys-targaryen|Daenerys]]. Ogni giorno le porta fiori e piante, e cerca di risparmiarle la vista dei bambini schiavi che i Grandi Padroni hanno ucciso lungo la strada. Al consiglio di guerra dice che gli Immacolati potrebbero prendere le porte con le asce, perché per loro l’olio bollente è un bagno caldo; [[grey-worm|Verme Grigio]] risponde che l’olio li accecherebbe e li ucciderebbe. Daenerys continua a pensare agli occhi azzurri di Daario, ma ha una città da prendere.',
+        en: 'On the march to Meereen Daario leads [[daenerys-targaryen|Daenerys]]’s van. Each day he brings her flowers and plants, and he tries to spare her the sight of the slave children the Great Masters have killed along the road. At the war council he says the Unsullied could take the gates with axes, since to them boiling oil is a warm bath; [[grey-worm|Grey Worm]] answers that the oil would blind and kill them. Daenerys keeps thinking of Daario’s blue eyes, but she has a city to take.',
+      },
+    ),
+    inBooks(
+      [38, 215],
+      { it: 'Un decimo di ogni vendita', en: 'A tenth of every sale' },
+      {
+        it: 'Meereen è caduta, e i Corvi della Tempesta di Daario riscuotono un decimo ogni volta che qualcuno si vende come schiavo. Quando [[daenerys-targaryen|Daenerys]] esilia [[jorah-mormont|ser Jorah]], Daario la avverte che non avrebbe dovuto lasciar andare Jorah: potrebbe pentirsi di non averlo tenuto vicino, o di non averlo fatto uccidere. Poi la regina decide di restare a Meereen e di imparare a governare, prima di pensare al trono di Westeros.',
+        en: 'Meereen has fallen, and Daario’s Stormcrows collect a tenth whenever someone sells themselves into slavery. When [[daenerys-targaryen|Daenerys]] exiles [[jorah-mormont|Ser Jorah]], Daario warns her that she should not have let Jorah go: she may come to regret not keeping him near, or not having him killed. Then the queen decides to stay in Meereen and learn to rule, before she thinks of the throne of Westeros.',
       },
     ),
   ],

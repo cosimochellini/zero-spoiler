@@ -85,6 +85,22 @@ import { inBooks } from './chronicle'
  * after it. Rorge and Biter have no show record (#1490), so the show's 37
  * leaves them unnamed, and the harbour and the Braavosi captain stay
  * unnamed in both media.
+ *
+ * Essos and Meereen (#1778) file one new character, Oznak zo Pahl, the
+ * books' alone, whose one story is a book story at his gate, 33 / 201.
+ * Daenerys's, Jorah's and Barristan's stories go in `season-1.chronicle.ts`, Arstan's, Belwas's and Drogon's in
+ * `season-2.chronicle.ts`, Missandei's, Grey Worm's, Daario's and Mero's in
+ * `season-3.chronicle.ts`. The show takes Meereen through Grey Worm's
+ * uprising and Daario's champion and unmasks Jorah with Robert's pardon;
+ * the books take it through the sewers after Belwas's duel, and unmask Arstan
+ * and Jorah together in Daenerys V. So every story is one medium's. A show
+ * story sits at the latest chapter its episode page lists for its scenes:
+ * Daenerys V, 201, for 31, 33 and 34; Daenerys VI, 215, for 38; and, past
+ * the stage (#852), A Dance with Dragons' Daenerys I, 274, for 36, Daenerys
+ * II, 283, for 40, Daenerys III, 288, for 35 and Daenerys VI, 308, for 37.
+ * A book story sits at 33 for Daenerys V (Oznak's gate) and at 38 for
+ * Daenerys VI. Hizdahr, Fennesz, Zalla, Ben Plumm and the butcher of Astapor
+ * stay unnamed, and Rhaegal and Viserion, whose show records open at 41.
  */
 export const season4Chronicles = {
   // King’s Landing (#1771).
@@ -106,6 +122,17 @@ export const season4Chronicles = {
       {
         it: 'La notte in cui muore re [[joffrey-baratheon|Joffrey]], Oswell aspetta su una piccola barca alla riva del fiume e porta [[sansa-stark|Sansa Stark]] e ser [[dontos-hollard|Dontos]] fino alla nave di [[petyr-baelish|Petyr Baelish]]. Nelle Dita aiuta a portare a terra Sansa e Petyr. Alla torre Petyr lo fa avvicinare perché Sansa lo guardi bene, e lei lo riconosce come un Kettleblack. Petyr le racconta che, quando [[bronn|Bronn]], l’uomo di [[tyrion-lannister|Tyrion]], cercava spade da assoldare, è stato Petyr stesso a consigliare a Oswell di mandare i tre figli ad Approdo del Re, tra cui [[osmund-kettleblack|Osmund]].',
         en: 'On the night King [[joffrey-baratheon|Joffrey]] dies, Oswell waits in a skiff on the riverbank and rows [[sansa-stark|Sansa Stark]] and Ser [[dontos-hollard|Dontos]] out to [[petyr-baelish|Petyr Baelish]]’s ship. In the Fingers he helps row Sansa and Petyr ashore. At the tower Petyr calls him up so that Sansa can take a good look at him, and she knows him for a Kettleblack. Petyr tells her that when [[bronn|Bronn]], [[tyrion-lannister|Tyrion]]’s man, was hiring swords, it was Petyr who advised Oswell to send his three sons to King’s Landing, [[osmund-kettleblack|Osmund]] among them.',
+      },
+    ),
+  ],
+  // Essos and Meereen (#1778).
+  'oznak-zo-pahl': [
+    inBooks(
+      [33, 201],
+      { it: 'L’eroe di Meereen', en: 'The hero of Meereen' },
+      {
+        it: 'Oznak appartiene alla casata Pahl, un’antica famiglia di schiavisti di Meereen: suo padre comanda la guardia cittadina e suo zio è l’uomo più ricco della città. Quando [[daenerys-targaryen|Daenerys]] assedia Meereen, Oznak esce su un destriero bianco, armato di una lancia di quattordici piedi, e la sfida a mandargli contro un campione. Per un’ora insulta gli uomini della regina, e guida i difensori sulle mura a orinare verso l’esercito di Daenerys. Daenerys manda [[strong-belwas|Belwas il Forte]]. Belwas schiva le cariche di Oznak, ne ferisce il cavallo e si lascia colpire una volta dalla spada di Oznak, poi uccide Oznak e gli taglia la testa.',
+        en: 'Oznak is a scion of the House of Pahl, an old slaving family of Meereen: his father commands the city guard and his uncle is the richest man in the city. When [[daenerys-targaryen|Daenerys]] lays siege to Meereen, Oznak rides out on a white charger with a fourteen-foot lance and challenges her to send a champion. For an hour he insults her men, and leads the defenders on the walls in urinating toward her host. Daenerys sends [[strong-belwas|Strong Belwas]]. Belwas sidesteps Oznak’s charges, wounds Oznak’s horse and takes one cut from Oznak’s sword, then kills Oznak and cuts off his head.',
       },
     ),
   ],

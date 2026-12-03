@@ -1416,7 +1416,11 @@
       "https://gameofthrones.fandom.com/wiki/Kissed_by_Fire",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
-      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper"
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://gameofthrones.fandom.com/wiki/Grey_Worm"
     ],
     "unverified": [
       "Episode 3: that he is named aloud and identified as Lord Commander in the war-stories scene.",
@@ -1426,7 +1430,8 @@
       "Chronicles (#1659): his three show stories (episodes 21, 23, 25) are ordered at site 201, Daenerys V, where the books reveal him, as his show steps are (#852).",
       "Books-only steps (#1754): role \"Knight in Daenerys's service\" and affiliation \"Daenerys Targaryen's service\" at site 215, Daenerys VI (Chapter 71 synopsis: she absolves him and he swears his sword to her cause). Daenerys V (201) has him swear and her dismiss him with Jorah, so 201 is not the pin. Episode 38, where the show's Daenerys keeps him and banishes Jorah, only orders them.",
       "Drawing stage at 38 / 215 (#1762), books only: his first drawing again, the sword back on its rack, for the end of the Arstan disguise drawn at 201: in Daenerys VI (Chapter 71 synopsis) Daenerys absolves him and he swears his sword to her cause. Episode 38 only orders it. Owner check: the show keeps his thrown sword (episode 8) through his service to Daenerys from episode 21 to his death at 44; that show-side stage, if wanted, falls in stage 3. The book was not viewed.",
-      "Drawing stage at 23 / 201 (#1779, owner ruling, M2), show only: his first drawing again, the sword back on its rack, at the pair of his show role step \"Knight in Daenerys's service\": the show has him in her service from \"Walk of Punishment\" (episode 23) and leaves the sword where he threw it in episode 8 until then. Chapter 201, where the books name him, orders it; the books' own return stays at 215 (Q8). Episode not viewed."
+      "Drawing stage at 23 / 201 (#1779, owner ruling, M2), show only: his first drawing again, the sword back on its rack, at the pair of his show role step \"Knight in Daenerys's service\": the show has him in her service from \"Walk of Punishment\" (episode 23) and leaves the sword where he threw it in episode 8 until then. Chapter 201, where the books name him, orders it; the books' own return stays at 215 (Q8). Episode not viewed.",
+      "Chronicles (#1778): the show stories rest on the Game of Thrones Wiki’s season-4 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. His book stories at 201 and 215 are his first in Essos, after the reveal on Arstan’s record at 201 (#1619). Show stories past Daenerys VI are ordered at the A Dance with Dragons chapters their episode pages list (#852): 274 for 36, 283 for 40, 288 for 35 and 308 for 37."
     ]
   },
   "syrio-forel": {
@@ -1820,7 +1825,16 @@
       "https://gameofthrones.fandom.com/wiki/Daario_Naharis",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
       "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
-      "https://gameofthrones.fandom.com/wiki/First_of_His_Name"
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/Mockingbird",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://gameofthrones.fandom.com/wiki/Jorah_Mormont",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/Ben_Plumm"
     ],
     "unverified": [
       "Show wedding is in episode 1 (her gate); the khaleesi step is dated episode 2 only because episodes must strictly increase.",
@@ -1829,7 +1843,8 @@
       "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
       "Chronicles (#1659): Quaithe’s night visit at 171 and the three ships rest on the Daenerys III synopsis and the Ice and Fire Wiki’s Daenerys page.",
       "Role step at 35 / 215 (#1754): \"Queen ruling Meereen\". Show: \"First of His Name\", told that Astapor and Yunkai have fallen back into slavery, she decides to stay and rule Meereen (episode synopsis). Books: Daenerys VI (Chapter 71 synopsis), Meereen taken, the news from Astapor's King Cleon, and her choice to stay and rule as queen. The city falls in \"Oathkeeper\" (episode 34) and between Daenerys V and VI in the books; the role pins her choice to rule, not the fall.",
-      "Italian role text \"Regina al governo di Meereen\" is mine."
+      "Italian role text \"Regina al governo di Meereen\" is mine.",
+      "Chronicles (#1778): the show stories rest on the Game of Thrones Wiki’s season-4 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. Show stories past Daenerys VI are ordered at the A Dance with Dragons chapters their episode pages list (#852): 274 for 36, 283 for 40, 288 for 35 and 308 for 37. Hizdahr, Fennesz, Zalla, Ben Plumm and Cleon stay unnamed; the dragon of 31 and 36 stays unnamed until Drogon opens on screen at 40."
     ]
   },
   "viserys-targaryen": {
@@ -1889,14 +1904,19 @@
       "https://awoiaf.westeros.org/index.php/Grey_Worm",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
-      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper"
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/Mockingbird",
+      "https://gameofthrones.fandom.com/wiki/Barristan_Selmy"
     ],
     "unverified": [
       "That the show’s episode 1 makes clear he knows the Dothraki well (summary). The books say so at site chapter 4.",
       "Stage and status (#1292): dies at Winterfell in episode 70 (Fandom DeathEp, GOT803), the show's alone, ordered at chapter 344. Episode not viewed.",
       "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
       "Role step at 38 / 215 (#1754): \"Knight banished by Daenerys\". Show: \"The Mountain and the Viper\", Barristan brings Robert's pardon, Jorah admits informing on her, and she banishes him from Meereen (episode synopsis and its quoted dialogue). Books: Daenerys VI (Chapter 71 synopsis), he does not beg forgiveness and she exiles him on pain of death. Daenerys V (201), where Arstan reveals his spying and she dismisses him with Arstan, is not the pin: she sends both into the sewers and banishes him only in 215.",
-      "Owner check: his single role read \"Exiled knight\" through stages 1 to 3, with no step for his service to Daenerys; this PR turns it into a timeline and adds only the banishment."
+      "Owner check: his single role read \"Exiled knight\" through stages 1 to 3, with no step for his service to Daenerys; this PR turns it into a timeline and adds only the banishment.",
+      "Chronicles (#1778): the show stories rest on the Game of Thrones Wiki’s season-4 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. Show stories past Daenerys VI are ordered at the A Dance with Dragons chapters their episode pages list (#852): 274 for 36, 283 for 40, 288 for 35 and 308 for 37."
     ]
   },
   "illyrio-mopatis": {
@@ -5701,13 +5721,17 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_27",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
       "https://gameofthrones.fandom.com/wiki/Razdal_mo_Eraz",
-      "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz"
+      "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz",
+      "https://gameofthrones.fandom.com/wiki/Two_Swords",
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
+      "https://gameofthrones.fandom.com/wiki/The_Children"
     ],
     "unverified": [
       "Book gate 86: A Wiki of Ice and Fire's Chapter 12 synopsis has Daenerys name all three dragons, each by its colours.",
       "Show gate 40: the Game of Thrones Wiki says the name is first said on screen in \"The Children\" (episode 40). The season-2 synopses name the dragons in narration only (owner check). The later show gate stands past the stage (#852).",
       "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
-      "Chronicles (#1659): the tokar at 186 rests on the Game of Thrones Wiki’s Drogon and Razdal mo Eraz pages (In the books); the book stories are ordered at episode 40, his show gate."
+      "Chronicles (#1659): the tokar at 186 rests on the Game of Thrones Wiki’s Drogon and Razdal mo Eraz pages (In the books); the book stories are ordered at episode 40, his show gate.",
+      "Chronicles (#1778): the show story rests on the Game of Thrones Wiki’s Drogon page and the synopses of episodes 31, 36 and 40; the episodes were not viewed. At his show gate, 40, it tells the earlier scenes too, and is ordered at Daenerys II of A Dance with Dragons (283, #852). Rhaegal and Viserion, whose show records open at 41, stay unnamed."
     ]
   },
   "rhaegal": {
@@ -5749,11 +5773,14 @@
       "https://iceandfire.fandom.com/wiki/Template:A_Clash_of_Kings",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Barristan_Selmy",
       "https://it.wikipedia.org/wiki/Daenerys_Targaryen",
-      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63"
+      "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_63",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/Oznak_zo_Pahl"
     ],
     "unverified": [
       "Books only: A Wiki of Ice and Fire's Chapter 63 synopsis, has Daenerys learn that the eunuch who saved her is the pit fighter Strong Belwas, sent by Illyrio (site chapter 137). The show has no such character; episode 20 only orders him.",
-      "Italian: \"Belwas il Forte\", from Italian Wikipedia (Barristan Selmy's section and the Daenerys Targaryen page); the Mondadori form is assumed to match."
+      "Italian: \"Belwas il Forte\", from Italian Wikipedia (Barristan Selmy's section and the Daenerys Targaryen page); the Mondadori form is assumed to match.",
+      "Chronicles (#1778): The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. His duel rests on the cached Oznak zo Pahl page, cited to Chapter 57."
     ]
   },
   "arstan-whitebeard": {
@@ -5776,7 +5803,8 @@
       "Identity step at 201 (#1754), books only: role \"Ser Barristan Selmy, who came to Daenerys under a false name\". A Wiki of Ice and Fire's Chapter 57 synopsis: Arstan kills Mero with his staff, says he is a knight, Jorah recognizes him as Barristan the Bold, and he apologizes for deceiving her and swears his sword to her. The chapter's own text was not read. Episode 21, where the show's Barristan gives his name in the scene the reveal becomes, only orders the step. The show has no Arstan.",
       "Italian role text \"Ser Barristan Selmy, giunto da Daenerys sotto falso nome\" is mine.",
       "Drawing stage at 21 / 201 (#1762, #1619), books only as the record: the same staff, its accent off, with Barristan Selmy's own white-gripped sword in its scabbard (his drawing in art/south.ts) leaning on it, the grip the accent. Chapter 57 synopsis: Arstan kills Mero with his staff alone, Jorah knows him for Barristan the Bold, and he swears his sword to Daenerys. The sword stands for who he is, as Barristan's drawing does; the synopsis does not say whether he carries one in the chapter. Episode 21 only orders the stage. The book was not viewed.",
-      "Identity stage (#1779, owner ruling): Barristan's scabbarded sword now leans on the staff by its pommel alone, its guard clear of the staff, because at 56 px the guard tangled with it. The sword stays (Q7). Drawn by eye."
+      "Identity stage (#1779, owner ruling): Barristan's scabbarded sword now leans on the staff by its pommel alone, its guard clear of the staff, because at 56 px the guard tangled with it. The sword stays (Q7). Drawn by eye.",
+      "Chronicles (#1778): The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. His last story is at 201, where his disguise ends (#1619)."
     ]
   },
   "olenna-tyrell": {
@@ -6305,7 +6333,12 @@
       "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)",
       "https://gameofthrones.fandom.com/wiki/Mhysa",
       "https://awoiaf.westeros.org/index.php/Kraznys_mo_Nakloz",
-      "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks"
+      "https://gameofthrones.fandom.com/wiki/The_Last_of_the_Starks",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
     ],
     "unverified": [
       "Show gate 23: the Game of Thrones Wiki's Missandei page has Daenerys ask her name after taking her in \"Walk of Punishment\" (GOT303). Owner check: \"Valar Dohaeris\" (episode 21), where she translates for the slaver, names her in narration only. Neither the episodes nor the books were viewed.",
@@ -6315,7 +6348,8 @@
       "Chronicles (#1659): her book answer “valar morghulis” rests on A Wiki of Ice and Fire’s Missandei page as #1674 read it; the cached Chapter 27 synopsis gives only the meaning.",
       "Drawing (#1647): her slave collar, which she wears as Kraznys's interpreter in \"Valar Dohaeris\" (episode 21) and which Daenerys holds after her death as \"the only thing she brought with her when they crossed the sea\" (Game of Thrones Wiki, Missandei, behind the scenes and GOT805). No page describes its make, so it is a plain band drawn by eye. Owner check: the collar is the one object the wiki ties to her, but a viewer may not know her by it within season 3. Episodes not viewed.",
       "Death stage and status (#1647), 71, the show's alone: the Mountain executes her in \"The Last of the Starks\" (episode 71, Missandei page, GOT804). The books leave her alive (\"By the point the books reached, Missandei is still alive\"), so chapter 344 only orders it. The drawing shows the collar fallen on its side, nothing of how she dies. Episode not viewed.",
-      "Drawing and stage (#1667, owner ruling): the collar now lies shut on a low block in 3/4, its hinge and clasp drawn, because the upright band read as a ring. Freed at 24/171: Daenerys frees her in \"And Now His Watch Is Ended\" (episode 24) and in Daenerys III (cached synopsis: \"Daenerys frees Missandei\"); the Game of Thrones Wiki has her wear her \"obligatory slave collar\" in her first appearance. The collar opens, its clasp undone; the death stage tips the open collar off its block. That she stops wearing it from episode 24 was not checked on a frame (owner check). The block, the hinge and the clasp are drawn by eye."
+      "Drawing and stage (#1667, owner ruling): the collar now lies shut on a low block in 3/4, its hinge and clasp drawn, because the upright band read as a ring. Freed at 24/171: Daenerys frees her in \"And Now His Watch Is Ended\" (episode 24) and in Daenerys III (cached synopsis: \"Daenerys frees Missandei\"); the Game of Thrones Wiki has her wear her \"obligatory slave collar\" in her first appearance. The collar opens, its clasp undone; the death stage tips the open collar off its block. That she stops wearing it from episode 24 was not checked on a frame (owner check). The block, the hinge and the clasp are drawn by eye.",
+      "Chronicles (#1778): the show stories rest on the Game of Thrones Wiki’s season-4 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. Ordered at 283 for 40 (#852)."
     ]
   },
   "kraznys-mo-nakloz": {
@@ -6353,7 +6387,11 @@
       "https://gameofthrones.fandom.com/wiki/The_Bear_and_the_Maiden_Fair_(episode)",
       "https://gameofthrones.fandom.com/wiki/Second_Sons_(episode)",
       "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)",
-      "https://gameofthrones.fandom.com/wiki/Unsullied"
+      "https://gameofthrones.fandom.com/wiki/Unsullied",
+      "https://gameofthrones.fandom.com/wiki/Oathkeeper_(episode)",
+      "https://gameofthrones.fandom.com/wiki/The_Mountain_and_the_Viper",
+      "https://gameofthrones.fandom.com/wiki/The_Children",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
     ],
     "unverified": [
       "Show gate 25: \"Kissed by Fire\", Daenerys asks the leader the Unsullied chose for his name and he introduces himself as Grey Worm (episode synopsis; his quoted line on his page). Neither the episodes nor the books were viewed.",
@@ -6361,7 +6399,8 @@
       "Role \"Unsullied officer\": the show makes him the one commander, the books one of the officers the Unsullied choose; the role says only what both tell.",
       "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
       "Chronicles (#1659): the daily names drawn by lot rest on the Game of Thrones Wiki’s Grey Worm page (In the books).",
-      "Drawing (#1647): an Unsullied helm with its spike and his spear. The Unsullied fight with spear and shield (Game of Thrones Wiki, Unsullied), he \"proves himself an artist with his spear\" in \"The Rains of Castamere\" (episode 29, Grey Worm page), and the books give the Unsullied \"the spiked cap which is the symbol of their rank\" (Unsullied page, \"In the books\"). The helm's shape and the spear's blade are drawn by eye. Neither viewed."
+      "Drawing (#1647): an Unsullied helm with its spike and his spear. The Unsullied fight with spear and shield (Game of Thrones Wiki, Unsullied), he \"proves himself an artist with his spear\" in \"The Rains of Castamere\" (episode 29, Grey Worm page), and the books give the Unsullied \"the spiked cap which is the symbol of their rank\" (Unsullied page, \"In the books\"). The helm's shape and the spear's blade are drawn by eye. Neither viewed.",
+      "Chronicles (#1778): the show stories rest on the Game of Thrones Wiki’s season-4 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. Ordered at 283 for 40 (#852); Mossador stays unnamed."
     ]
   },
   "grazdan-mo-eraz": {
@@ -6395,7 +6434,8 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
       "https://iceandfire.fandom.com/wiki/Template:A_Storm_of_Swords",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/Ben_Plumm"
     ],
     "unverified": [
       "Show gate 28: \"come sit on Mero's lap\", quoted on the Game of Thrones Wiki's Mero page (\"Second Sons\"). Neither the episodes nor the books were viewed.",
@@ -6405,7 +6445,8 @@
       "Summary: \"a sellsword, captain of the Second Sons\" only; Braavosi and the Titan's Bastard are confirmed for the books only in Daenerys V (site 201), past the stage.",
       "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
       "Drawing (#1647): the barrel of wine Daenerys gives him, which he takes from her tent to his men in \"Second Sons\" (episode 28, Mero page, GOT308); the books give him \"a wagonload of wine\" (A Wiki of Ice and Fire, Chapter 42 synopsis). The barrel is drawn by eye. Neither viewed.",
-      "Death (#1647), 28 / 201: the show's Daario kills him in \"Second Sons\" (episode 28); in the books Arstan kills the Titan's Bastard with his staff in Daenerys V (Chapter 57 synopsis, site 201), and the Game of Thrones Wiki adds that a mob of freedmen end him. The status is now one entry for both media, and the drawing has two stages with the same fallen barrel: the show's at his gate (#1683) and the books' at 201. Neither viewed."
+      "Death (#1647), 28 / 201: the show's Daario kills him in \"Second Sons\" (episode 28); in the books Arstan kills the Titan's Bastard with his staff in Daenerys V (Chapter 57 synopsis, site 201), and the Game of Thrones Wiki adds that a mob of freedmen end him. The status is now one entry for both media, and the drawing has two stages with the same fallen barrel: the show's at his gate (#1683) and the books' at 201. Neither viewed.",
+      "Chronicles (#1778): The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. The synopsis has Arstan kill him with his staff, his status comment (#1647) the freedmen; the story says only that Arstan strikes him down and he dies in the camp."
     ]
   },
   "daario-naharis": {
@@ -6419,7 +6460,13 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_42",
       "https://iceandfire.fandom.com/wiki/Template:A_Storm_of_Swords",
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco#Daario_Naharis",
-      "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)"
+      "https://gameofthrones.fandom.com/wiki/The_Rains_of_Castamere_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Breaker_of_Chains",
+      "https://gameofthrones.fandom.com/wiki/First_of_His_Name",
+      "https://gameofthrones.fandom.com/wiki/Mockingbird",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_57",
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_71",
+      "https://awoiaf.westeros.org/index.php/Grey_Worm"
     ],
     "unverified": [
       "Show gate 28: \"The Second Sons are yours, and so is Daario Naharis\", quoted on his Game of Thrones Wiki page (\"Second Sons\"). Neither the episodes nor the books were viewed.",
@@ -6429,7 +6476,8 @@
       "Chronicles (#1659): the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read (Firecrawl credits exhausted).",
       "Chronicles (#1659): Italian “Sallor il Calvo” for Sallor the Bald is assumed, not checked against the Mondadori edition.",
       "Drawing (#1647): his Dothraki arakh and Myrish stiletto with golden hilts in the shape of naked women, in both media: A Wiki of Ice and Fire's Daario page (citing Chapter 42, site 186) and the Game of Thrones Wiki's (\"gold-plated custom-made hilts in the shape of beautiful, naked women\", citing GOT509). Owner check: no page read says the season-3 Daario (Ed Skrein) already carries them. The hilts are drawn by eye with no faces. Neither viewed.",
-      "Stages (#1647), none filed: he lives to the end of the show, and the books leave him a hostage in Yunkai."
+      "Stages (#1647), none filed: he lives to the end of the show, and the books leave him a hostage in Yunkai.",
+      "Chronicles (#1778): the show stories rest on the Game of Thrones Wiki’s season-4 episode synopses and character pages; the episodes were not viewed. The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. Ordered at 288 for 35 and 308 for 37 (#852). The show calls him the commander of the Second Sons, the books a captain of the Stormcrows."
     ]
   },
   "prendahl-na-ghezn": {
@@ -7526,7 +7574,8 @@
       "Status deceased from his gate: Strong Belwas kills him in the chapter that names him (Chapter 57 synopsis; Ice and Fire Wiki). Affiliation Great Masters (Game of Thrones Wiki infobox; A Wiki of Ice and Fire's categories); the House of Pahl is left out.",
       "Italian: \"Oznak zo Pahl\", named in the prose of Barristan Selmy's section of Personaggi; \"Grandi Padroni\" not checked against Mondadori.",
       "Drawing (#1762): his armour of copper and jet scales standing empty, the scales as the accent, with his fourteen-foot lance lying at its foot. A Wiki of Ice and Fire's Oznak zo Pahl page gives the armour (Appearance, cited to Chapter 57) and has him ride out with the lance in Daenerys V, his gate. He dies in that chapter, so the record opens on what he left, with nothing of how; no stage. His ram's-horn hair and his pink and white are left out (no head, one tint). The cut of the cuirass and the lance's vamplate are drawn by eye. The book was not viewed.",
-      "Drawing (#1779, owner ruling): his scales are now rows of small overlapping scale arcs instead of waves, which read as water, and the lance has no vamplate: neither the cached A Wiki of Ice and Fire page nor the Ice and Fire Wiki gives him one (the #1804 review's P3). The armour stays upright (Q6). Drawn by eye."
+      "Drawing (#1779, owner ruling): his scales are now rows of small overlapping scale arcs instead of waves, which read as water, and the lance has no vamplate: neither the cached A Wiki of Ice and Fire page nor the Ice and Fire Wiki gives him one (the #1804 review's P3). The armour stays upright (Q6). Drawn by eye.",
+      "Chronicles (#1778): The book stories rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords chapters 57 and 71 (sites 201 and 215) and its cached character pages; the chapters’ own text was not read. His one story, at his gate, rests on the cached Oznak zo Pahl page, cited to Chapter 57; his father and uncle come from a quote on that page."
     ]
   },
   "karl-tanner": {
