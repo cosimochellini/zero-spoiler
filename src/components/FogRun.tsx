@@ -67,12 +67,14 @@ export function FogRun(props: FogRunProps): null | ReactElement {
         <span {...stylex.props(fog.layer, fog.far)} />
       </span>
       <p {...stylex.props(styles.line)}>
-        {fogRun(t, {
-          count: run.count,
-          mode,
-          series,
-          thresholds: run.thresholds,
-        })}
+        <span {...stylex.props(styles.chip)}>
+          {fogRun(t, {
+            count: run.count,
+            mode,
+            series,
+            thresholds: run.thresholds,
+          })}
+        </span>
       </p>
     </div>
   )
@@ -102,5 +104,13 @@ const styles = stylex.create({
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
     textWrap: 'pretty',
+  },
+  // The words sit on the page's paper, as a covered tile's did, so the fog
+  // drifting behind never lowers their contrast: Ink 2 on Paper at every
+  // phase, every wrapped line its own chip.
+  chip: {
+    paddingInline: space.xs2,
+    backgroundColor: color.paper,
+    boxDecorationBreak: 'clone',
   },
 })
