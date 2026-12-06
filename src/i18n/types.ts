@@ -25,6 +25,7 @@ export type CommonKey =
   | 'credits.wikiEn'
   | 'credits.wikiIt'
   | 'credits.wikiTerms'
+  | 'debut.also'
   | 'dialog.saga'
   | 'faq.animeA'
   | 'faq.animeQ'

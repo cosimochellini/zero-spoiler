@@ -11,8 +11,9 @@ const NAMED = 8
 /**
  * A record page's context at the record's first appearance (#1828): the arc
  * it first appears in, the places that file it, the seats it holds and the
- * characters open there, each only once a reader at that point has reached
- * it (`debutReader`), spread into the page's payload. A covered page has
+ * characters who first appear in the same arc before it, each only once a
+ * reader at that point has reached it (`debutReader`), spread into the
+ * page's payload, with the unit all of it is counted in. A covered page has
  * none. A place that files the record, a seat it holds and the arc before it
  * may each open later than the record: each is gated on its own.
  */
@@ -32,9 +33,15 @@ export function debutOf(entity: Entity, r: Reader): Debuted {
     .findLast(
       (candidate) => at.sees(candidate) && at.threshold(candidate) <= here,
     )
-  const met = r.archive.characters.filter(
-    (character) => character.id !== entity.id && at.sees(character),
-  )
+  const met =
+    arc === undefined ?
+      []
+    : r.archive.characters.filter(
+        (character) =>
+          character.id !== entity.id
+          && at.sees(character)
+          && at.threshold(character) >= at.threshold(arc),
+      )
   const also = at.nearest(entity, met, NAMED)
   const places = at
     .order(r.archive.places)
@@ -54,6 +61,7 @@ export function debutOf(entity: Entity, r: Reader): Debuted {
       more: met.length - also.length,
       places: places.map((place) => link(place)),
       seats: entity.kind === 'character' ? seatsHeldBy(entity, at) : [],
+      ...(at.mode === 'chapter' && { unit: 'chapter' as const }),
     },
   }
 }

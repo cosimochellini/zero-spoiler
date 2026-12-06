@@ -9,8 +9,13 @@ import {
   SeatLinks,
 } from '~/components/CharacterFacts'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
-import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
+import {
+  useBookmarkSeries,
+  useReaderMode,
+  useSeriesParams,
+} from '~/lib/progress/BookmarkContext'
 import type { Gated } from '~/lib/progress/spoiler'
+import { describeThreshold } from '~/lib/progress/threshold'
 import {
   arcAnchor,
   type DebutArc,
@@ -39,14 +44,17 @@ export interface DebutBandProps {
 
 /**
  * Where the record first appears (#1828): the arc, the places that file it,
- * the seats it holds and the characters already open there. The server
- * derives it at the record's first appearance in the reader's unit, so
- * nothing in it is past the page's own point. Nothing on a covered page.
+ * the seats it holds and the characters who first appear in the same arc.
+ * The server derives it at the record's first appearance, so nothing in it
+ * is past the page's own point. The lede names that point in the unit the
+ * server counted in: the reader's, or with no bookmark the earlier medium's
+ * (`debut.unit`), the one the arc is named in. Nothing on a covered page.
  */
 export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
-  const t = useT()
+  const t = useSeriesT()
   const ranks = useRanks()
-  const threshold = useThreshold()
+  const series = useBookmarkSeries()
+  const mode = useReaderMode()
   const titleId = useId()
   const { debut, slot } = detail
 
@@ -54,11 +62,18 @@ export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
     return null
   }
 
-  const { arc, places, seats } = debut
+  const { arc, places, seats, unit } = debut
+  const lede = describeThreshold({
+    gated: slot.record,
+    mode: unit ?? mode,
+    sentence: 'debut.lede',
+    series,
+    t,
+  })
   const rows: [string, ReactNode][] = [
     [t('debut.place'), linksRow(places, PLACE_PAGE)],
     [ranks, seatsRow(seats)],
-    [threshold('debut.also', slot.record), alsoRow(debut)],
+    [t('debut.also'), alsoRow(debut)],
   ]
 
   return (
@@ -73,7 +88,7 @@ export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
         >
           {t('debut.title')}
         </h2>
-        <p {...stylex.props(page.lede)}>{t('debut.lede')}</p>
+        <p {...stylex.props(page.lede)}>{lede}</p>
       </div>
       <div {...stylex.props(styles.split)}>
         {arc === undefined ? null : <ArcEntry arc={arc} />}
@@ -115,7 +130,7 @@ function linksRow(links: RecordLink[], to: RecordPage): ReactNode {
       />
 }
 
-/** The characters open at the debut, and how many more. */
+/** The characters who first appear in the same arc, and how many more. */
 function alsoRow({ also, more }: DebutView): ReactNode {
   return also.length === 0 ?
       undefined

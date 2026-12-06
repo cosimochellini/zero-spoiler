@@ -14,7 +14,7 @@ import { pageReader, type Reader } from './reader.server'
  * Pins for a record page's debut (#1828), a snapshot of the data checked
  * against each record's threshold in `records/`: the page at its record's
  * first appearance lists the arc, the places, the seats and the characters
- * open there, and nothing that opens later. Moving any of them one point
+ * who first appear in the same arc, and nothing that opens later. Moving any of them one point
  * past the page turns its row red. The sweep over every record is in
  * `./payloads.test.ts`.
  */
@@ -57,6 +57,7 @@ function idsOf(debut: DebutView | undefined): unknown {
         more: debut.more,
         places: debut.places.map(({ id }) => id),
         seats: debut.seats.map(({ id, title }) => `${id} ${title}`),
+        unit: debut.unit ?? 'episode',
       }
     )
 }
@@ -64,6 +65,10 @@ function idsOf(debut: DebutView | undefined): unknown {
 /** Zoro's debut by ids, at a bookmark. */
 const zoroAt = (bookmark: Bookmark): unknown =>
   idsOf(debutOf('one-piece', 'character', { bookmark, id: 'roronoa-zoro' }))
+
+/** Kite's debut by ids, at a bookmark. */
+const kiteAt = (bookmark: Bookmark): unknown =>
+  idsOf(debutOf('hunter-x-hunter', 'character', { bookmark, id: 'kite' }))
 
 const episode = (at: number): Bookmark => ({ mode: 'episode', episode: at })
 const chapter = (at: number): Bookmark => ({ mode: 'chapter', chapter: at })
@@ -86,6 +91,7 @@ describe('Zoro’s page, at episode 2 and chapter 3', () => {
       more: 0,
       places: ['shells-town'],
       seats: [],
+      unit: 'episode',
     })
   })
 
@@ -104,6 +110,7 @@ describe('Zoro’s page, at episode 2 and chapter 3', () => {
       more: 0,
       places: ['shells-town'],
       seats: [],
+      unit: 'episode',
     })
     expect(zoroAt(episode(2))).toStrictEqual(zoroAt(episode(500)))
     // One episode short, the page is covered, and has no debut.
@@ -127,6 +134,7 @@ describe('Zoro’s page, at episode 2 and chapter 3', () => {
       more: 2,
       places: ['shells-town'],
       seats: [],
+      unit: 'chapter',
     })
   })
 
@@ -180,7 +188,9 @@ describe('a seat held at the first appearance', () => {
 
 describe('a Hunter x Hunter ability’s page', () => {
   // Battle Waltz is at episode 29 / chapter 49, in Heavens Arena (29 / 49).
-  it('lists its arc and the characters open there', () => {
+  // Gido, Zushi and Wing are the arc's only characters before it. Gotoh, at
+  // 25 / 43, is open there but first appears before the arc (27 / 44).
+  it('lists its arc and the characters first seen in it', () => {
     expect(
       idsOf(
         debutOf('hunter-x-hunter', 'ability', {
@@ -190,19 +200,11 @@ describe('a Hunter x Hunter ability’s page', () => {
       ),
     ).toStrictEqual({
       arc: 'heavens-arena-arc',
-      also: [
-        'gido',
-        'zushi',
-        'wing',
-        'gotoh',
-        'canary',
-        'zeno',
-        'kalluto',
-        'seaquant',
-      ],
-      more: 38,
+      also: ['gido', 'zushi', 'wing'],
+      more: 0,
       places: [],
       seats: [],
+      unit: 'episode',
     })
   })
 })
@@ -235,17 +237,122 @@ describe('a Game of Thrones character’s page', () => {
       more: 0,
       places: ['winterfell'],
       seats: [],
+      unit: 'episode',
     })
   })
 })
 
 describe('a place’s page', () => {
-  // Syrup Village is at episode 9 / chapter 22, where its arc starts.
+  // Syrup Village is at episode 9 / chapter 23, in its arc (9 / 22), with
+  // Usopp and the Usopp Pirates' three boys at the same point.
   it('lists its arc and no place', () => {
     expect(
       idsOf(
         debutOf('one-piece', 'place', { bookmark: null, id: 'syrup-village' }),
       ),
-    ).toMatchObject({ arc: 'syrup-village-arc', places: [], more: 14 })
+    ).toMatchObject({
+      arc: 'syrup-village-arc',
+      also: ['usopp', 'ninjin-piiman-and-tamanegi'],
+      more: 0,
+      places: [],
+    })
+  })
+})
+
+describe('a record the two media first show in different arcs', () => {
+  // Kite and Kon are at episode 76 / chapter 1: the Chimera Ant arc (76 /
+  // 186) in the anime, the Hunter Exam (1 / 1) in the manga. With no
+  // bookmark the page counts in chapters, the medium whose arc both media
+  // have reached, and never names the Chimera Ant arc.
+  it('with no bookmark, names the arc of the earlier medium', () => {
+    expect(
+      idsOf(
+        debutOf('hunter-x-hunter', 'character', { bookmark: null, id: 'kite' }),
+      ),
+    ).toStrictEqual({
+      arc: 'hunter-exam-arc',
+      also: ['gon-freecss', 'mito-freecss', 'kon'],
+      more: 0,
+      places: [],
+      seats: [],
+      unit: 'chapter',
+    })
+    expect(
+      idsOf(
+        debutOf('hunter-x-hunter', 'character', { bookmark: null, id: 'kon' }),
+      ),
+    ).toMatchObject({
+      arc: 'hunter-exam-arc',
+      also: ['gon-freecss', 'mito-freecss', 'kite'],
+      unit: 'chapter',
+    })
+  })
+
+  it('with a bookmark, names the arc of the bookmark’s own unit', () => {
+    expect(kiteAt(episode(76))).toMatchObject({
+      arc: 'chimera-ant-arc',
+      unit: 'episode',
+    })
+    expect(kiteAt(chapter(1))).toMatchObject({
+      arc: 'hunter-exam-arc',
+      unit: 'chapter',
+    })
+  })
+
+  // Roose Bolton is at episode 14 / chapter 54: Season 2 (11 / 74) on the
+  // show, book 1 (Season 1, 1 / 1) in the books. Mikken is at 2 / 54,
+  // Rickard Karstark at 17 / 54, past Roose's episode.
+  it('in Game of Thrones, names the season of the earlier medium', () => {
+    expect(
+      idsOf(
+        debutOf('game-of-thrones', 'character', {
+          bookmark: null,
+          id: 'roose-bolton',
+        }),
+      ),
+    ).toStrictEqual({
+      arc: 'season-1',
+      also: [
+        'mikken',
+        'greatjon-umber',
+        'maege-mormont',
+        'othor',
+        'jafer-flowers',
+        'othell-yarwyck',
+        'shagga',
+        'mord',
+      ],
+      more: 83,
+      places: [],
+      seats: [],
+      unit: 'chapter',
+    })
+  })
+
+  // Boros Blount is at episode 19 / chapter 34: Season 2 on the show, book 1
+  // in the books. Bronn is at 4 / 32, Lancel Lannister at 3 / 31.
+  it('names the season of the earlier medium for Boros Blount too', () => {
+    expect(
+      idsOf(
+        debutOf('game-of-thrones', 'character', {
+          bookmark: null,
+          id: 'boros-blount',
+        }),
+      ),
+    ).toMatchObject({
+      arc: 'season-1',
+      also: [
+        'bronn',
+        'lancel-lannister',
+        'gregor-clegane',
+        'hugh-of-the-vale',
+        'loras-tyrell',
+        'meryn-trant',
+        'marillion',
+        'willis-wode',
+      ],
+      more: 69,
+      unit: 'chapter',
+    })
   })
 })

@@ -307,14 +307,16 @@ export const itDictionary: Dictionary = {
     'Caricamento delle altre storie non riuscito. Riprova.',
 
   'debut.title': 'Prima apparizione',
-  'debut.lede':
-    'La storia al punto in cui questa voce compare per la prima volta.',
+  'debut.lede.episode':
+    'La storia fino all’episodio {threshold}, in cui questa voce compare per la prima volta.',
+  'debut.lede.season':
+    'La storia fino a {threshold}, in cui questa voce compare per la prima volta.',
+  'debut.lede.chapter':
+    'La storia fino al capitolo {threshold}, in cui questa voce compare per la prima volta.',
+  'debut.lede.book':
+    'La storia fino al libro {book}, capitolo {chapter}, in cui questa voce compare per la prima volta.',
   'debut.label': 'Dati della prima apparizione',
   'debut.place': 'Luogo',
-  'debut.also.episode': 'Anche nell’episodio {threshold}',
-  'debut.also.season': 'Anche in {threshold}',
-  'debut.also.chapter': 'Anche nel capitolo {threshold}',
-  'debut.also.book': 'Anche nel libro {book}, capitolo {chapter}',
   'debut.more': 'e altri {count}',
   'debut.moreOne': 'e un altro',
 

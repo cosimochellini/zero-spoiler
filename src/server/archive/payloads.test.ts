@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { THRONES_MAP } from '~/components/maps/game-of-thrones'
 import { drawnRegionsOf } from '~/components/mapWorld'
 import { withFeatures } from '~/data/features'
+import { orderByMode } from '~/data/order'
 import { sourceOf, toldIn } from '~/data/reveal'
 import { descriptionOf } from '~/data/series'
 import { archiveIn } from '~/data/source'
@@ -1036,6 +1037,58 @@ function pastPoint(
     .map((gated) => JSON.stringify(gated))
 }
 
+/** A debut, and the unit it must count in. */
+interface ArcFailuresOptions {
+  debut: DebutView
+  source: Source
+}
+
+/** The arc a record's point falls in, counted in one source. */
+function arcOf(
+  { archive }: ListedSeries,
+  record: Entity,
+  source: Source,
+): Entity | undefined {
+  return orderByMode(archive.arcs, source).findLast(
+    (candidate) =>
+      thresholdIn(candidate, source) <= thresholdIn(record, source),
+  )
+}
+
+/**
+ * What is wrong with a debut's arc and its characters, counted in `source`:
+ * the unit the debut says it counts in must be `source`, its arc must be the
+ * one the record's point falls in, counted in `source`, and every character
+ * it names must first appear in that arc. Held with `pastPoint`, which keeps
+ * the arc open in every unit the debut is held to.
+ */
+function arcFailures(
+  series: ListedSeries,
+  record: Entity,
+  { debut, source }: ArcFailuresOptions,
+): string[] {
+  const unit = debut.unit ?? 'episode'
+  const arc = arcOf(series, record, source)
+  const named = debut.arc?.id ?? 'no arc'
+  const expected = arc?.id ?? 'no arc'
+  const outside = debut.also.filter(({ id }) => {
+    const character = series.archive.getEntity(id) ?? NOWHERE
+    return thresholdIn(character, source) < thresholdIn(arc ?? NOWHERE, source)
+  })
+
+  return [
+    ...(unit === source ?
+      []
+    : [`${record.id} counts in ${unit}, not ${source}`]),
+    ...(named === expected ?
+      []
+    : [`${record.id} names ${named} in ${source}, not ${expected}`]),
+    ...outside.map(
+      ({ id }) => `${record.id} names ${id}, not first in its arc`,
+    ),
+  ]
+}
+
 /** A record page's debut at a bookmark, as the page's reader draws it. */
 function debutAt(
   { archive }: ListedSeries,
@@ -1066,10 +1119,13 @@ function visitorFailures(series: ListedSeries, record: Entity): string[] {
     return [`${record.id} has no debut with no bookmark`]
   }
 
-  return pastPoint(linkedBy(debut, series.archive), {
-    point: record,
-    sources: sourcesOf(record),
-  }).map((past) => `${record.id} with no bookmark names ${past}`)
+  return [
+    ...pastPoint(linkedBy(debut, series.archive), {
+      point: record,
+      sources: sourcesOf(record),
+    }).map((past) => `${record.id} with no bookmark names ${past}`),
+    ...arcFailures(series, record, { debut, source: debut.unit ?? 'episode' }),
+  ]
 }
 
 /** What is wrong with a record's debut around its gate in one unit. */
@@ -1097,6 +1153,7 @@ function gateFailures(
       point: record,
       sources: [source],
     }).map((past) => `${record.id} at its ${source} names ${past}`),
+    ...arcFailures(series, record, { debut: at, source }),
     ...(isDeepStrictEqual(debutAt(series, record, ceiling).debut, at) ?
       []
     : [`${record.id} moves with the ${source} bookmark`]),
@@ -1123,7 +1180,10 @@ function debutFailures(series: ListedSeries, record: Entity): string[] {
 // in each unit: covered below, open at it with nothing past it, and the
 // same at the unit's last bookmark, since a page's debut does not follow the
 // bookmark. With no bookmark it is held to both of the record's points, or
-// to its own source's. Pins beside it: `./debut.test.ts`.
+// to its own source's. In each case its arc is the one the record's point
+// falls in, in the unit the debut counts in (the bookmark's, or with none the
+// one it says), and each character it names first appears in that arc.
+// Pins beside it: `./debut.test.ts`.
 describe.each(SERIES)('the debut on every $slug record page', (series) => {
   it(
     'opens with the record, names nothing past it, and reads no bookmark',

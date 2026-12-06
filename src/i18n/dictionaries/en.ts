@@ -308,13 +308,16 @@ export const enDictionary = {
     'Could not load the other stories. Try again.',
 
   'debut.title': 'First appearance',
-  'debut.lede': 'The story as it stands where this entry first appears.',
+  'debut.lede.episode':
+    'The story up to episode {threshold}, where this entry first appears.',
+  'debut.lede.season':
+    'The story up to {threshold}, where this entry first appears.',
+  'debut.lede.chapter':
+    'The story up to chapter {threshold}, where this entry first appears.',
+  'debut.lede.book':
+    'The story up to book {book}, chapter {chapter}, where this entry first appears.',
   'debut.label': 'First appearance facts',
   'debut.place': 'Place',
-  'debut.also.episode': 'Also in episode {threshold}',
-  'debut.also.season': 'Also in {threshold}',
-  'debut.also.chapter': 'Also in chapter {threshold}',
-  'debut.also.book': 'Also in book {book}, chapter {chapter}',
   'debut.more': 'and {count} more',
   'debut.moreOne': 'and one more',
 

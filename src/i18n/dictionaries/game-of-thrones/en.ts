@@ -18,6 +18,7 @@ export const gameOfThronesEn = {
   'onboarding.arcs': 'Seasons',
   'characters.sectionFogged': 'Season under fog',
   'kind.arc': 'Season',
+  'debut.also': 'Also first seen in this season',
   'places.allSagas': 'All seasons',
   'places.arc': 'Season',
   'places.saga': 'Season',
