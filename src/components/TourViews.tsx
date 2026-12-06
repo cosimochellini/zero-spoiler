@@ -108,7 +108,13 @@ export function AnywayView({
     >
       <span {...stylex.props(styles.focusCrest, styles.crest)}>
         {open ?
-          <Crest visual={latestStep(card.drawings, at)} />
+          // Opened by hand, as its page draws it: at its first appearance.
+          <Crest
+            visual={latestStep(card.drawings, {
+              mode: 'episode',
+              value: card.revealedAtEpisode,
+            })}
+          />
         : <Reveal
             onOpen={() => {
               onOpen(card.id)

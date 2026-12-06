@@ -90,7 +90,6 @@ const styles = stylex.create({
     paddingBlock: space.lg,
     paddingInline: space.md,
     backgroundColor: color.paper2,
-    contentVisibility: 'auto',
     isolation: 'isolate',
     position: 'relative',
   },
@@ -102,7 +101,6 @@ const styles = stylex.create({
     fontWeight: 800,
     letterSpacing: '-0.02em',
     lineHeight: leading.heading,
-    textWrap: 'balance',
-    maxWidth: '40ch',
+    textWrap: 'pretty',
   },
 })
