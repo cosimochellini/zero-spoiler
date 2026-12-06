@@ -1,4 +1,5 @@
 import { fireEvent, screen, within } from '@testing-library/react'
+import { type ReactElement, useState } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 
 import type { Step } from '~/lib/view/records'
@@ -99,6 +100,31 @@ function renderAt(
   )
 }
 
+/** Show anyway from episode 1, its slider wired to the point as the tour's. */
+function LiveAnyway(): ReactElement {
+  const [point, setPoint] = useState(1)
+
+  return (
+    <TourScreen
+      load={loadTOUR}
+      onPoint={setPoint}
+      point={point}
+      series={SERIES}
+      step={step('anyway')}
+    />
+  )
+}
+
+function renderAnyway(): void {
+  renderWithProviders(<LiveAnyway />, { path: '/en' })
+}
+
+function slide(episode: number): void {
+  fireEvent.change(screen.getByRole('slider', { name: 'Episode' }), {
+    target: { value: String(episode) },
+  })
+}
+
 async function showAt(
   key: TourStep['key'],
   point: number,
@@ -135,6 +161,31 @@ describe('TourScreen', () => {
     expect(screen.getByText('BEA')).toBeInTheDocument()
     expect(screen.getByText('Opened by hand')).toBeInTheDocument()
     expect(screen.queryByText('CLEO')).not.toBeInTheDocument()
+    expect(
+      screen.queryByRole('button', { name: 'Show' }),
+    ).not.toBeInTheDocument()
+  })
+
+  it('keeps the entry opened by hand while the slider moves past it', async () => {
+    renderAnyway()
+    fireEvent.click(await screen.findByRole('button', { name: 'Show' }))
+
+    slide(5)
+
+    expect(screen.getByText('BEA')).toBeInTheDocument()
+    expect(screen.getByText('Opened by hand')).toBeInTheDocument()
+    expect(screen.queryByText('CLEO')).not.toBeInTheDocument()
+  })
+
+  it('stands the last entry open once the slider has reached them all', async () => {
+    renderAnyway()
+    await screen.findByRole('button', { name: 'Show' })
+
+    slide(10)
+
+    expect(screen.getByText('CLEO')).toBeInTheDocument()
+    expect(screen.getByText('EP 9')).toBeInTheDocument()
+    expect(screen.queryByText('Opened by hand')).not.toBeInTheDocument()
     expect(
       screen.queryByRole('button', { name: 'Show' }),
     ).not.toBeInTheDocument()

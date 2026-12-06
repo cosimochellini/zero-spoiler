@@ -84,7 +84,9 @@ function OpenCard({ at, card, dim }: OpenCardProps): ReactElement {
 /**
  * Show anyway, where it is: on an entry's own page. The first card the point
  * has not reached, large, as its page draws it under fog, with the button
- * that opens it by hand; once opened, its drawing, its name and so.
+ * that opens it by hand; once opened, its drawing, its name and so. The card
+ * opened by hand stays while the slider moves; with every card reached, the
+ * last one stands open, as the point draws it.
  */
 export function AnywayView({
   at,
@@ -93,11 +95,12 @@ export function AnywayView({
   tour,
 }: ViewProps): null | ReactElement {
   const t = useT()
-  const card = tour.cast.find((each) => !dialSees(at, each))
+  const card = anywayCard(tour, at, opened)
   if (card === undefined) {
     return null
   }
   const open = opened === card.id
+  const named = open || dialSees(at, card)
 
   return (
     <div
@@ -107,25 +110,17 @@ export function AnywayView({
       {...stylex.props(styles.focus)}
     >
       <span {...stylex.props(styles.focusCrest, styles.crest)}>
-        {open ?
-          // Opened by hand, as its page draws it: at its first appearance.
-          <Crest
-            visual={latestStep(card.drawings, {
-              mode: 'episode',
-              value: card.revealedAtEpisode,
-            })}
-          />
-        : <Reveal
-            onOpen={() => {
-              onOpen(card.id)
-              focusOpened(card.id)
-            }}
-          />
-        }
+        <AnywayCrest
+          at={at}
+          card={card}
+          named={named}
+          onOpen={onOpen}
+          open={open}
+        />
       </span>
       <div {...stylex.props(styles.facts)}>
         <p {...stylex.props(styles.focusName)}>
-          {open ? card.name : t('character.foggedName')}
+          {named ? card.name : t('character.foggedName')}
         </p>
         <p
           {...stylex.props(
@@ -139,6 +134,55 @@ export function AnywayView({
         </p>
       </div>
     </div>
+  )
+}
+
+interface AnywayCrestProps extends Pick<ViewProps, 'at' | 'onOpen'> {
+  card: TourCard
+  named: boolean
+  open: boolean
+}
+
+/**
+ * The card's seal: opened by hand, its drawing as its page draws it, at its
+ * first appearance; reached, at the point; else the Show button.
+ */
+function AnywayCrest({
+  at,
+  card,
+  named,
+  onOpen,
+  open,
+}: AnywayCrestProps): ReactElement {
+  if (!named) {
+    return (
+      <Reveal
+        onOpen={() => {
+          onOpen(card.id)
+          focusOpened(card.id)
+        }}
+      />
+    )
+  }
+  const point: DialPoint =
+    open ? { mode: 'episode', value: card.revealedAtEpisode } : at
+
+  return <Crest visual={latestStep(card.drawings, point)} />
+}
+
+/**
+ * The card Show anyway stands on: the one opened by hand while it is, else
+ * the first the point has not reached, else the last of the cast.
+ */
+function anywayCard(
+  tour: TourView,
+  at: DialPoint,
+  opened: null | string,
+): TourCard | undefined {
+  return (
+    tour.cast.find(({ id }) => id === opened)
+    ?? tour.cast.find((each) => !dialSees(at, each))
+    ?? tour.cast.at(-1)
   )
 }
 
