@@ -274,9 +274,8 @@ and a listing's controls and sticky heads pin under it (`src/styles/sticky.ts`).
 Where the control bar folds to one row (`CONTROLS.whole`), the places index's
 group heads scroll instead, and the row names the group in view (#1380). A run
 of covered entries on a list, the landing's shelves or the hub's tour is one
-block at every width (`FogRun`, #1827): a dashed band of the fog tile's drift
-that says how many and the next thresholds. It replaced the phone fold of #1381
-and #1592.
+block at every width (`FogRun`, #1827): a dashed band of drifting fog that says
+how many and the next thresholds. It replaced the phone fold of #1381 and #1592.
 
 Breakpoints are `min-width` queries in rem, written where they are used; there
 is no named scale. Three exceptions: `max-width: 39.99rem` for the bottom
