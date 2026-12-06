@@ -23,6 +23,13 @@ function addShelf(): HTMLElement {
   return shelf
 }
 
+/** One turn of the event loop, for the observer to have seen a change. */
+async function aTurn(): Promise<void> {
+  await new Promise((resolve) => {
+    setTimeout(resolve, 0)
+  })
+}
+
 describe('useScrollToHashOnce', () => {
   afterEach(() => {
     document.body.replaceChildren()
@@ -43,9 +50,7 @@ describe('useScrollToHashOnce', () => {
 
     // Shelves read again after the bookmark moved are new elements.
     const again = addShelf()
-    await new Promise((resolve) => {
-      setTimeout(resolve, 0)
-    })
+    await aTurn()
 
     expect(again.scrollIntoView).not.toHaveBeenCalled()
   })
@@ -61,9 +66,40 @@ describe('useScrollToHashOnce', () => {
     })
 
     const shelf = addShelf()
-    await new Promise((resolve) => {
-      setTimeout(resolve, 0)
+    await aTurn()
+
+    expect(shelf.scrollIntoView).not.toHaveBeenCalled()
+  })
+
+  it.each(['keydown', 'pointerdown', 'wheel'])(
+    'leaves the page alone after the reader moves: %s',
+    async (move) => {
+      history.replaceState(null, '', `/characters#${ANCHOR}`)
+      renderHook(() => {
+        useScrollToHashOnce()
+      })
+
+      dispatchEvent(new Event(move))
+      const shelf = addShelf()
+      await aTurn()
+
+      expect(shelf.scrollIntoView).not.toHaveBeenCalled()
+    },
+  )
+
+  it('stops watching when a restore entry turns up on a later render', async () => {
+    history.replaceState(null, '', `/characters#${ANCHOR}`)
+    const { rerender } = renderHook(() => {
+      useScrollToHashOnce()
     })
+
+    vi.mocked(useElementScrollRestoration).mockReturnValue({
+      scrollX: 0,
+      scrollY: 4000,
+    })
+    rerender()
+    const shelf = addShelf()
+    await aTurn()
 
     expect(shelf.scrollIntoView).not.toHaveBeenCalled()
   })
