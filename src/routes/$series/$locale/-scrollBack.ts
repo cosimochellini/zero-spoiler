@@ -21,7 +21,6 @@ export function useScrollBackOnceTall(served: boolean): void {
       return
     }
 
-    const stop = new AbortController()
     const observer = new ResizeObserver(() => {
       if (document.documentElement.scrollHeight - innerHeight < saved) {
         return
@@ -31,20 +30,23 @@ export function useScrollBackOnceTall(served: boolean): void {
         scrollTo(scrollX, saved)
       }
     })
+    const moved = new AbortController()
     function stopWatching(): void {
       observer.disconnect()
-      stop.abort()
+      moved.abort()
     }
-    for (const moved of ['keydown', 'pointerdown', 'touchstart', 'wheel']) {
-      addEventListener(moved, stopWatching, {
-        passive: true,
-        signal: stop.signal,
-      })
-    }
+    whenTheReaderMoves(stopWatching, moved.signal)
     observer.observe(document.body)
 
     return stopWatching
   }, [saved, served])
+}
+
+/** Calls `stop` at the reader's first move of their own, until `signal`. */
+function whenTheReaderMoves(stop: () => void, signal: AbortSignal): void {
+  for (const moved of ['keydown', 'pointerdown', 'touchstart', 'wheel']) {
+    addEventListener(moved, stop, { passive: true, signal })
+  }
 }
 
 /**
@@ -81,8 +83,13 @@ export function useScrollToHashOnce(): void {
       return
     }
 
-    const stop = new AbortController()
     const observer = new MutationObserver(scrollWhenThere)
+    const moved = new AbortController()
+    function stopWatching(): void {
+      observer.disconnect()
+      moved.abort()
+    }
+    whenTheReaderMoves(stopWatching, moved.signal)
     function scrollWhenThere(): void {
       const target = document.querySelector(`#${CSS.escape(id)}`)
       if (target === null) {
@@ -90,16 +97,6 @@ export function useScrollToHashOnce(): void {
       }
       stopWatching()
       target.scrollIntoView()
-    }
-    function stopWatching(): void {
-      observer.disconnect()
-      stop.abort()
-    }
-    for (const moved of ['keydown', 'pointerdown', 'touchstart', 'wheel']) {
-      addEventListener(moved, stopWatching, {
-        passive: true,
-        signal: stop.signal,
-      })
     }
     observer.observe(document.body, { childList: true, subtree: true })
     scrollWhenThere()

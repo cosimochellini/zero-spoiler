@@ -53,8 +53,6 @@ export interface DebutBandProps {
 export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
   const t = useSeriesT()
   const ranks = useRanks()
-  const series = useBookmarkSeries()
-  const mode = useReaderMode()
   const titleId = useId()
   const { debut, slot } = detail
 
@@ -62,14 +60,7 @@ export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
     return null
   }
 
-  const { arc, places, seats, unit } = debut
-  const lede = describeThreshold({
-    gated: slot.record,
-    mode: unit ?? mode,
-    sentence: 'debut.lede',
-    series,
-    t,
-  })
+  const { arc, places, seats } = debut
   const rows: [string, ReactNode][] = [
     [t('debut.place'), linksRow(places, PLACE_PAGE)],
     [ranks, seatsRow(seats)],
@@ -88,7 +79,12 @@ export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
         >
           {t('debut.title')}
         </h2>
-        <p {...stylex.props(page.lede)}>{lede}</p>
+        <p {...stylex.props(page.lede)}>
+          <Lede
+            debut={debut}
+            gated={slot.record}
+          />
+        </p>
       </div>
       <div {...stylex.props(styles.split)}>
         {arc === undefined ? null : <ArcEntry arc={arc} />}
@@ -99,6 +95,30 @@ export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
       </div>
     </section>
   )
+}
+
+/** The debut, and the record whose point the lede names. */
+interface LedeProps {
+  debut: DebutView
+  gated: Gated
+}
+
+/**
+ * The record's point, in the unit the server counted the debut in: the
+ * reader's, or with no bookmark the earlier medium's (`debut.unit`).
+ */
+function Lede({ debut, gated }: LedeProps): string {
+  const t = useSeriesT()
+  const series = useBookmarkSeries()
+  const mode = useReaderMode()
+
+  return describeThreshold({
+    gated,
+    mode: debut.unit ?? mode,
+    sentence: 'debut.lede',
+    series,
+    t,
+  })
 }
 
 const PLACE_PAGE: RecordPage = '/$series/$locale/places/$id'
