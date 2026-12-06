@@ -316,6 +316,15 @@ export const enDictionary = {
     'The story up to chapter {threshold}, where this entry first appears.',
   'debut.lede.book':
     'The story up to book {book}, chapter {chapter}, where this entry first appears.',
+  'debut.namedTitle': 'First named',
+  'debut.namedLede.episode':
+    'The story up to episode {threshold}, where this fruit is first named.',
+  'debut.namedLede.season':
+    'The story up to {threshold}, where this fruit is first named.',
+  'debut.namedLede.chapter':
+    'The story up to chapter {threshold}, where this fruit is first named.',
+  'debut.namedLede.book':
+    'The story up to book {book}, chapter {chapter}, where this fruit is first named.',
   'debut.label': 'First appearance facts',
   'debut.place': 'Place',
   'debut.more': 'and {count} more',

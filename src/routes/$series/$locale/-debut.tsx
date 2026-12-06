@@ -40,6 +40,11 @@ import {
 /** A record page's payload: its slot, and its debut once it is open. */
 export interface DebutBandProps {
   detail: Debuted & { slot: Slot<Gated> }
+  /**
+   * A fruit's band: a fruit is first named, not first seen, as its stage
+   * says (`fruit.opensAt`).
+   */
+  named?: boolean
 }
 
 /**
@@ -50,7 +55,10 @@ export interface DebutBandProps {
  * server counted in: the reader's, or with no bookmark the earlier medium's
  * (`debut.unit`), the one the arc is named in. Nothing on a covered page.
  */
-export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
+export function DebutBand({
+  detail,
+  named = false,
+}: DebutBandProps): null | ReactElement {
   const t = useSeriesT()
   const ranks = useRanks()
   const titleId = useId()
@@ -77,12 +85,13 @@ export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
           id={titleId}
           {...stylex.props(page.sectionTitle)}
         >
-          {t('debut.title')}
+          {t(named ? 'debut.namedTitle' : 'debut.title')}
         </h2>
         <p {...stylex.props(page.lede)}>
           <Lede
             debut={debut}
             gated={slot.record}
+            named={named}
           />
         </p>
       </div>
@@ -97,17 +106,18 @@ export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
   )
 }
 
-/** The debut, and the record whose point the lede names. */
+/** The debut, the record whose point the lede names, and whether it is named. */
 interface LedeProps {
   debut: DebutView
   gated: Gated
+  named: boolean
 }
 
 /**
  * The record's point, in the unit the server counted the debut in: the
  * reader's, or with no bookmark the earlier medium's (`debut.unit`).
  */
-function Lede({ debut, gated }: LedeProps): string {
+function Lede({ debut, gated, named }: LedeProps): string {
   const t = useSeriesT()
   const series = useBookmarkSeries()
   const mode = useReaderMode()
@@ -115,7 +125,7 @@ function Lede({ debut, gated }: LedeProps): string {
   return describeThreshold({
     gated,
     mode: debut.unit ?? mode,
-    sentence: 'debut.lede',
+    sentence: named ? 'debut.namedLede' : 'debut.lede',
     series,
     t,
   })
