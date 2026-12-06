@@ -24,12 +24,8 @@ import {
 // column, and the page with it, wider than a phone.
 const ONE_COLUMN = 'minmax(0, 1fr)'
 
-/**
- * How many tiles the grid's first row holds on a phone: two across, then
- * three from 37.5rem. A folded fog grid (`FoldedFog`, `AlbumTile`) keeps that
- * row, so it reads the same numbers the grid is drawn with.
- */
-export const FIRST_ROW = { narrow: 2, wide: 3 } as const
+/** How many tiles the grid's first row holds on a phone: two, then three. */
+const FIRST_ROW = { narrow: 2, wide: 3 } as const
 
 // The small-caps tracking every label on the sheet is set in.
 const LABEL_TRACKING = '0.12em'

@@ -272,11 +272,10 @@ to #1383) fix them.
 The site bar is pinned at every width, at the height the `pin.bar` token gives,
 and a listing's controls and sticky heads pin under it (`src/styles/sticky.ts`).
 Where the control bar folds to one row (`CONTROLS.whole`), the places index's
-group heads scroll instead, and the row names the group in view (#1380). Below
-40rem the fruits page draws the first row of each group's fog tiles, and the
-abilities page of its fog band (#1592), and folds the rest behind a count and an
-Expand button; from 40rem the wall is whole, and Back and Forward bring each
-fold back as it was left (#1381).
+group heads scroll instead, and the row names the group in view (#1380). A run
+of covered entries on a list, the landing's shelves or the hub's tour is one
+block at every width (`FogRun`, #1827): a dashed band of drifting fog that says
+how many and the next thresholds. It replaced the phone fold of #1381 and #1592.
 
 Breakpoints are `min-width` queries in rem, written where they are used; there
 is no named scale. Three exceptions: `max-width: 39.99rem` for the bottom

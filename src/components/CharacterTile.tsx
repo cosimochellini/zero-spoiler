@@ -4,11 +4,9 @@ import type { ReactElement } from 'react'
 
 import { NameAndRole } from '~/components/CharacterCard'
 import { ChartArt } from '~/components/ChartArt'
-import { SpoilerVeil } from '~/components/SpoilerVeil'
-import { useT } from '~/i18n/LocaleContext'
 import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
 import { useDrawing } from '~/lib/view/drawings'
-import type { CharacterView, Slot } from '~/lib/view/records'
+import type { CharacterView } from '~/lib/view/records'
 import { morphPart, travelWith, useTravels } from '~/styles/morph'
 import {
   color,
@@ -22,10 +20,9 @@ import {
   text,
 } from '~/styles/tokens.stylex'
 
-/** One line of a shelf: the slot it fills, and what a search matched. */
+/** One line of a shelf: the open record, and what a search matched. */
 export interface CharacterTileProps {
-  peek: (handle: string) => Promise<CharacterView>
-  slot: Slot<CharacterView>
+  record: CharacterView
   /** A span of the name to mark, from a search match. */
   highlight?: [number, number] | null
   /**
@@ -43,46 +40,25 @@ export interface CharacterTileProps {
  * crest is for the featured few; a shelf holds hundreds, so a tile is the
  * drawing alone in a plain frame.
  *
- * Under fog the tile has no link, no name and no drawing in the DOM, for the
- * same reason a card does not: the slug would spell the name and the drawing
- * would say as much. The episode stays, because it is the promise.
+ * Only an open character has a tile: the covered ones of a shelf are one
+ * block of fog under the tiles (#1827).
  */
 export function CharacterTile({
-  slot,
-  peek,
+  record,
   highlight = null,
   morph = true,
 }: CharacterTileProps): ReactElement {
-  const t = useT()
   const threshold = useThreshold()
 
   return (
     <li {...stylex.props(styles.tile)}>
-      <SpoilerVeil
-        density="compact"
-        peek={peek}
-        placeholder={
-          <span {...stylex.props(styles.row)}>
-            <span {...stylex.props(styles.frame)} />
-            <span {...stylex.props(styles.words)}>
-              <span {...stylex.props(styles.name)}>{t('veil.entry')}</span>
-            </span>
-          </span>
-        }
-        slot={slot}
-      >
-        {(record) => {
-          return (
-            <TileLink
-              highlight={highlight}
-              morph={morph}
-              record={record}
-            />
-          )
-        }}
-      </SpoilerVeil>
+      <TileLink
+        highlight={highlight}
+        morph={morph}
+        record={record}
+      />
       <p {...stylex.props(styles.episode)}>
-        {threshold('chart.opensAt', slot.open ? slot.record : slot.covered)}
+        {threshold('chart.opensAt', record)}
       </p>
     </li>
   )

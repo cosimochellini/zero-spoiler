@@ -137,7 +137,6 @@ export const onePieceEn = {
   'filler.cell.special': 'Special',
   'filler.entries': '{count} entries',
   'filler.entriesOne': '1 entry',
-  'filler.foggedRows': '{count} entries under fog',
 
   'ships.title': 'Ships',
   'ships.builder': 'Designed by',
@@ -181,7 +180,6 @@ export const onePieceEn = {
   'fruits.shown': 'Showing {count} of {total} open fruits',
   'fruits.noMatch': 'No open fruit matches “{query}”.',
   'fruits.plate': 'Group {index}',
-  'fruits.specimen': 'Fruit {index}',
   'fruits.bandCount': '{count} fruits',
   'fruits.bandCountOne': '1 fruit',
   'fruits.lede.paramecia': 'Fruits that give the user a specific power.',
@@ -194,9 +192,6 @@ export const onePieceEn = {
   'fruits.foggedHintUnset':
     'Their names are hidden, so search does not find them. Set your bookmark to see them.',
   'fruits.allOpen': 'Nothing of this type is under fog.',
-  'fruits.foldMore': 'And {count} more under fog',
-  'fruits.foldMoreOne': 'And 1 more under fog',
-  'fruits.unfold': 'Expand',
   'fruits.albumFailed': 'The devil fruits could not be loaded.',
   'fruits.albumRetry': 'Try again',
   'fruits.marquee': '{saga}: {count} fruits so far',

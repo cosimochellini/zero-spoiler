@@ -32,9 +32,9 @@ Look up one character on a normal wiki and the sidebar tells you who dies and
 who betrays whom. Here you set a bookmark, and every entry after it is under
 fog, with its name, drawing and text left out.
 
-| Bookmark at episode 45                                                                                                                                        | Bookmark at episode 650                                                                                                                                                           |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <img src="docs/media/fog-before.png" alt="One Piece's main characters at episode 45: six are drawn and named, the ones after them are under fog" width="420"> | <img src="docs/media/fog-after.png" alt="The same crop at episode 650: the entries under fog are open, named and drawn, and the first six show their later drawings" width="420"> |
+| Bookmark at episode 45                                                                                                                                                  | Bookmark at episode 650                                                                                                                                                                   |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="docs/media/fog-before.png" alt="One Piece's main characters at episode 45: nine are drawn and named, and the 27 after them are one block of fog" width="420"> | <img src="docs/media/fog-after.png" alt="The same crop at episode 650: the entries under fog are open, named and drawn, and six of the first nine show their later drawings" width="420"> |
 
 The fog is not a blur in the browser. The server leaves entries under fog out of
 the page you receive. The

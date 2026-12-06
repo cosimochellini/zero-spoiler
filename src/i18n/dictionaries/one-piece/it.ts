@@ -135,7 +135,6 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'filler.cell.special': 'Speciale',
   'filler.entries': '{count} voci',
   'filler.entriesOne': '1 voce',
-  'filler.foggedRows': '{count} voci nella nebbia',
 
   'ships.title': 'Navi',
   'ships.builder': 'Progettata da',
@@ -180,7 +179,6 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'fruits.shown': 'Risultati: {count} su {total} frutti visibili',
   'fruits.noMatch': 'Nessun frutto visibile corrisponde a “{query}”.',
   'fruits.plate': 'Gruppo {index}',
-  'fruits.specimen': 'Frutto {index}',
   'fruits.bandCount': '{count} frutti',
   'fruits.bandCountOne': '1 frutto',
   'fruits.lede.paramecia':
@@ -194,9 +192,6 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'fruits.foggedHintUnset':
     'I loro nomi sono nascosti, quindi la ricerca non li trova. Imposta il segnalibro per vederli.',
   'fruits.allOpen': 'Nessun frutto di questo tipo è nella nebbia.',
-  'fruits.foldMore': 'E altri {count} nella nebbia',
-  'fruits.foldMoreOne': 'E un altro nella nebbia',
-  'fruits.unfold': 'Espandi',
   'fruits.albumFailed': 'Caricamento dei frutti del diavolo non riuscito.',
   'fruits.albumRetry': 'Riprova',
   'fruits.marquee': '{saga}: {count} frutti finora',

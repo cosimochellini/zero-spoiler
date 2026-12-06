@@ -42,6 +42,9 @@ const nami = searchable({
 })
 const robinCovered = coveredRecord({ ...at(130) })
 
+/** The block one covered character at episode 130 collapses into. */
+const ONE_AT_130 = '1 more entry later in the story · next at episode 130'
+
 const eastBlueArc = record({
   id: 'east-blue',
   kind: 'arc',
@@ -216,15 +219,18 @@ describe('CharacterGrid', () => {
     }
 
     expect(screen.getAllByRole('link', { name: /Nami/u })).toHaveLength(2)
-    // Robin is under fog: no link a keyboard can reach, one card in the band.
+    // Robin is under fog: no link a keyboard can reach, and no card of her
+    // own, only the band's one block (#1827).
     expect(
       screen.queryByRole('link', { name: /Nico Robin/u }),
     ).not.toBeInTheDocument()
     expect(fogBand()).toHaveTextContent('1 under fog')
-    // The covered name never reached the browser, so there is nothing to hide.
-    expect(within(fogBand()).getByText('Entry under fog')).toBeInTheDocument()
+    expect(within(fogBand()).getByText(ONE_AT_130)).toBeVisible()
+    expect(fogBand()).not.toHaveTextContent('Entry under fog')
     expect(fogBand().querySelectorAll(':scope svg svg')).toHaveLength(0)
-    expect(within(fogBand()).getByText('Episode 130')).toBeVisible()
+    expect(
+      within(fogBand()).queryByRole('button', { name: /Show/u }),
+    ).not.toBeInTheDocument()
   })
 
   it('shelves the tiles by arc and veils the heading of a covered shelf', () => {
@@ -237,13 +243,14 @@ describe('CharacterGrid', () => {
     expect(within(open).getAllByRole('link')).toHaveLength(2)
 
     // The Alabasta shelf is covered with everyone on it: no arc name, no
-    // link, no drawing, and its one tile says only the episode.
+    // link, no drawing, and one block that says how many and from when.
     const covered = shelf(/Arc under fog/u)
 
     expect(screen.queryByText('Alabasta Saga')).not.toBeInTheDocument()
     expect(within(covered).queryByRole('link')).not.toBeInTheDocument()
     expect(covered.querySelectorAll('path')).toHaveLength(0)
-    expect(within(covered).getByText('Episode 130')).toBeVisible()
+    expect(within(covered).getByText(ONE_AT_130)).toBeVisible()
+    expect(covered).not.toHaveTextContent('Entry under fog')
   })
 
   it('draws a shelf under fog past the next one as its head alone', () => {
@@ -255,21 +262,29 @@ describe('CharacterGrid', () => {
       name: /Arc under fog/u,
     })
 
-    // The next arc keeps its covered tile; the one past it says how many and
-    // from when, and draws none.
-    expect(within(next!).getByText('Episode 130')).toBeVisible()
+    // The next arc keeps its block of fog; the one past it says how many and
+    // from when in its head, and draws nothing more.
+    expect(within(next!).getByText(ONE_AT_130)).toBeVisible()
     expect(within(past!).getByText('2 characters')).toBeVisible()
     expect(within(past!).getByText('From episode 300')).toBeVisible()
     expect(within(past!).queryByRole('list')).not.toBeInTheDocument()
-    // A shelf with an open character is drawn whole, fog and all.
+    // A shelf with an open character is drawn whole, its block of fog too.
     expect(within(cameo!).getByRole('link', { name: /Nami/u })).toBeVisible()
-    expect(within(cameo!).getAllByText('Episode 400')).toHaveLength(2)
+    expect(
+      within(cameo!).getByText(
+        '2 more entries later in the story · next at episode 400',
+      ),
+    ).toBeVisible()
   })
 
   it('starts the fog at the first shelf with nothing open when every heading is open', () => {
     book({ shelves: [eastBlue, season(11), season(21)] })
 
-    expect(within(shelf(/Season 11/u)).getByText('Episode 11')).toBeVisible()
+    expect(
+      within(shelf(/Season 11/u)).getByText(
+        '1 more entry later in the story · next at episode 11',
+      ),
+    ).toBeVisible()
     expect(
       within(shelf(/Season 21/u)).queryByRole('list'),
     ).not.toBeInTheDocument()
@@ -290,7 +305,11 @@ describe('CharacterGrid', () => {
     })
     book({ shelves: [eastBlue, later] })
 
-    expect(within(shelf(/Later/u)).getByText('Episode 9')).toBeVisible()
+    expect(
+      within(shelf(/Later/u)).getByText(
+        '1 more entry later in the story · next at episode 9',
+      ),
+    ).toBeVisible()
   })
 
   it('keeps a folded shelf as its head alone while a query has a match', async () => {
@@ -329,9 +348,7 @@ describe('CharacterGrid', () => {
     book()
 
     const open = shelf(/East Blue Saga/u)
-    const covered = shelf(/Arc under fog/u)
     const openList = within(open).getByRole('list')
-    const coveredList = within(covered).getByRole('list')
 
     expect(
       openList.querySelectorAll(':scope > [aria-hidden="true"]'),
@@ -341,27 +358,35 @@ describe('CharacterGrid', () => {
     enter(openList)
 
     await expect(within(open).findAllByRole('link')).resolves.toHaveLength(2)
-    expect(
-      coveredList.querySelectorAll(':scope > [aria-hidden="true"]'),
-    ).toHaveLength(1)
-    expect(within(covered).queryByText('Episode 130')).not.toBeInTheDocument()
   })
 
-  it('mounts the next shelf as scrolling brings it near', async () => {
-    const enter = observeShelves()
+  it('draws a shelf with nobody open as its block at once, with no tile to wait for', () => {
+    observeShelves()
     book()
 
     const covered = shelf(/Arc under fog/u)
-    const list = within(covered).getByRole('list')
 
-    expect(within(covered).queryByText('Episode 130')).not.toBeInTheDocument()
+    expect(within(covered).queryByRole('list')).not.toBeInTheDocument()
+    expect(within(covered).getByText(ONE_AT_130)).toBeVisible()
+  })
 
-    enter(list)
+  it('still mounts a shelf’s tiles near the viewport after a query that emptied it is cleared', async () => {
+    const enter = observeShelves()
+    const user = userEvent.setup()
+    book({
+      shelves: [{ ...eastBlue, total: 3, covered: [robinCovered] }, alabasta],
+    })
 
-    const episode = await within(covered).findByText('Episode 130')
+    const open = shelf(/East Blue Saga/u)
+    await user.type(screen.getByRole('searchbox'), 'zoro')
 
-    expect(episode).toBeVisible()
-    expect(within(covered).queryByRole('link')).not.toBeInTheDocument()
+    // No open match: the list leaves, the shelf's block of fog stays.
+    expect(within(open).queryByRole('list')).not.toBeInTheDocument()
+
+    await user.clear(screen.getByRole('searchbox'))
+    enter(within(open).getByRole('list'))
+
+    await expect(within(open).findAllByRole('link')).resolves.toHaveLength(2)
   })
 
   it('shows internal search results immediately in a distant shelf', async () => {
@@ -386,9 +411,7 @@ describe('CharacterGrid', () => {
     expect(within(shelf(/East Blue Saga/u)).getAllByRole('link')).toHaveLength(
       2,
     )
-    expect(
-      within(shelf(/Arc under fog/u)).getByText('Episode 130'),
-    ).toBeVisible()
+    expect(within(shelf(/Arc under fog/u)).getByText(ONE_AT_130)).toBeVisible()
   })
 
   it('keeps the covered arc’s slug out of the shelf’s own id', () => {

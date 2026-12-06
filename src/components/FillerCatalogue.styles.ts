@@ -64,25 +64,6 @@ export const styles = stylex.create({
     transitionTimingFunction: ease.out,
   },
   groupBody: { gap: space.md, paddingBlock: space.md, display: 'grid' },
-  // The covered rows of one stretch, folded into a line that opens, a
-  // whole tap target tall.
-  fold: {
-    gap: space.xs,
-    alignItems: 'center',
-    color: color.muted,
-    cursor: 'pointer',
-    display: 'flex',
-    fontFamily: font.mono,
-    fontSize: text.xs,
-    letterSpacing: '0.04em',
-    listStyleType: 'none',
-    outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
-    outlineStyle: 'solid',
-    outlineWidth: rule.fine,
-    textTransform: 'uppercase',
-    minHeight: '44px',
-  },
-  foldRows: { marginBlockStart: space.md },
   // A filler arc: a gold rule down the side, because every row in it can
   // be skipped together.
   run: {
@@ -112,10 +93,8 @@ export const styles = stylex.create({
     paddingInlineStart: 0,
   },
   // The place and kind in a narrow first column on a wide screen, above the
-  // words on a phone. While the row is covered (its words `inert` under the
-  // veil) the place sits level with the 44px curtain's verb, centred in it.
+  // words on a phone.
   row: {
-    alignItems: { 'default': null, ':has([inert])': 'center' },
     columnGap: space.lg,
     display: 'grid',
     gridTemplateColumns: {
@@ -159,10 +138,6 @@ export const styles = stylex.create({
     overflowWrap: 'anywhere',
     minWidth: 0,
   },
-  // A covered row's line: the curtain over it is the row's control, and it
-  // is as tall as what it covers, so the line is a whole tap target tall,
-  // centred under the curtain's verb.
-  placeholder: { alignItems: 'center', display: 'flex', minHeight: '44px' },
   year: { color: color.muted, fontWeight: 400 },
   summary: {
     margin: 0,

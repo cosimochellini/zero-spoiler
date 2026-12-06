@@ -8,24 +8,14 @@ import { dialBookmark, type DialPoint, latestStep } from '~/components/dial'
 import { styles } from '~/components/Onboarding.styles'
 import { PortPlate } from '~/components/PortPlate'
 import { formatBounty } from '~/i18n/bounty'
-import { useLocale, useSeriesT, useT } from '~/i18n/LocaleContext'
-import {
-  useBookmark,
-  useBookmarkSeries,
-  useSeriesParams,
-} from '~/lib/progress/BookmarkContext'
-import { describeThreshold } from '~/lib/progress/threshold'
-import type {
-  CoveredRecord,
-  DemoEntry,
-  Drawing,
-  Step,
-} from '~/lib/view/records'
+import { useLocale, useSeriesT } from '~/i18n/LocaleContext'
+import { useBookmark, useSeriesParams } from '~/lib/progress/BookmarkContext'
+import type { DemoEntry, Drawing, Step } from '~/lib/view/records'
 import { settleStyles } from '~/styles/settle'
 
 /**
- * The onboarding's cards: a record the dial has reached, open, or one it has
- * not, under fog.
+ * The onboarding's cards: a record the dial has reached. The ones it has not
+ * are one block of fog under the grid (`FogRun`).
  */
 
 /** A reached record, its drawings, the dial's point, and whether it is here. */
@@ -216,40 +206,4 @@ function Drawn({ drawing, kind }: DrawnProps): null | ReactElement {
   }
 
   return <PortPlate visual={drawing} />
-}
-
-/** A covered record, and the dial's point. */
-export interface FogCardProps {
-  entry: CoveredRecord | DemoEntry
-  point: DialPoint
-}
-
-/**
- * A record under fog: the bare seal or the bare plate, "Entry under fog" in
- * the glossary's words, and where it opens. The name and the drawing are not
- * drawn, though for a demo record its name is in the dial's data.
- */
-export function FogCard({ entry, point }: FogCardProps): ReactElement {
-  const t = useT()
-  const series = useBookmarkSeries()
-
-  return (
-    <div {...stylex.props(styles.card, styles.fogged)}>
-      <div {...stylex.props(styles.frame)}>
-        {entry.kind === 'character' ?
-          <CharacterCrest />
-        : <PortPlate />}
-      </div>
-      <p {...stylex.props(styles.name, styles.fogName)}>{t('veil.entry')}</p>
-      <p {...stylex.props(styles.threshold)}>
-        {describeThreshold({
-          gated: entry,
-          mode: point.mode,
-          sentence: 'veil.locked',
-          series,
-          t,
-        })}
-      </p>
-    </div>
-  )
 }

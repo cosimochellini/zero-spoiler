@@ -1,34 +1,30 @@
+import * as stylex from '@stylexjs/stylex'
 import type { ComponentProps, ReactElement } from 'react'
 
-import {
-  type AlbumGroup,
-  type AlbumGrouping,
-  fruitFoldWords,
-} from '~/components/albumGrouping'
+import type { AlbumGroup, AlbumGrouping } from '~/components/albumGrouping'
 import { CatalogueSection } from '~/components/CatalogueSection'
 import { FogBand } from '~/components/FogBand'
-import { FoldedFog } from '~/components/FoldedFog'
-import { FruitTile, OpenTiles } from '~/components/FruitTile'
+import { FogRun } from '~/components/FogRun'
+import { OpenTiles } from '~/components/FruitTile'
 import {
   type EaterMatch,
   groupEaterMatch,
   type Match,
   matchesIn,
 } from '~/components/recordMatches'
+import { styles as album } from '~/components/SpecimenBands.styles'
 import { useSeriesOnlyT } from '~/i18n/LocaleContext'
 import type {
   CoveredRecord,
   FruitBandView,
   FruitForm,
-  FruitView,
   SpecimenView,
 } from '~/lib/view/records'
 
-/** A covered fruit as its plate holds it: the record, its kind, its number. */
+/** A covered fruit as its plate holds it: the record and its kind. */
 interface CoveredTile {
   covered: CoveredRecord
   form: FruitForm
-  index: number
 }
 
 /** What a grouped view is built from: the plates, the groups, the picks. */
@@ -39,7 +35,6 @@ export interface AlbumGroupsProps extends AlbumGrouping {
   form: FruitForm | undefined
   /** The query, already folded. Empty matches everything. */
   needle: string
-  peek: (handle: string) => Promise<FruitView>
 }
 
 /** The plates' fruits by ref, and the picked kind, as every group reads them. */
@@ -69,15 +64,13 @@ function pickedOf<T extends { form: FruitForm }>(
 /**
  * A grouped view of the album: the saga view (one group per saga reached, in
  * route order, each its fruits in the order the story names them, the covered
- * ones as fog tiles after the open, then one band for every covered fruit of
+ * ones as one block of fog after the open, then one band for every covered fruit of
  * the sagas past the bookmark, counted once and never by saga) or the
  * faction view (one group per faction an open eater stands in, then one band
  * for every covered fruit).
  *
  * The server grouped them, by id and by handle: the records are the plates'.
- * The kind chip filters both runs; the search filters the open tiles only. A
- * covered tile keeps its plate number, so a fruit is the same number in every
- * view.
+ * The kind chip filters both runs; the search filters the open tiles only.
  */
 export function AlbumGroups({
   bands,
@@ -86,7 +79,6 @@ export function AlbumGroups({
   groups,
   later,
   needle,
-  peek,
   words,
 }: AlbumGroupsProps): ReactElement {
   const t = useSeriesOnlyT('one-piece')
@@ -112,7 +104,6 @@ export function AlbumGroups({
             lookup={lookup}
             matches={matches}
             needle={needle}
-            peek={peek}
           />
         )
       })}
@@ -124,16 +115,7 @@ export function AlbumGroups({
         t={t}
         words={words}
       >
-        <FoldedFog
-          count={laterTiles.length}
-          id="fold-later"
-          words={fruitFoldWords(t)}
-        >
-          <CoveredTiles
-            peek={peek}
-            tiles={laterTiles}
-          />
-        </FoldedFog>
+        <FogRun covered={laterTiles.map((tile) => tile.covered)} />
       </FogBand>
     </>
   )
@@ -171,7 +153,7 @@ function matchesOf(
 }
 
 /** A group, the plates' lookup, and the open tiles the picks found in it. */
-interface GroupProps extends Pick<AlbumGroupsProps, 'needle' | 'peek'> {
+interface GroupProps extends Pick<AlbumGroupsProps, 'needle'> {
   group: AlbumGroup
   lookup: Lookup
   matches: ComponentProps<typeof OpenTiles>['matches']
@@ -179,7 +161,7 @@ interface GroupProps extends Pick<AlbumGroupsProps, 'needle' | 'peek'> {
 
 /**
  * One group: its title pinned over the open tiles the search finds, then its
- * fog tiles. With nothing left to show it leaves the page, as a character's
+ * covered fruits as one block of fog. With nothing left to show it leaves the page, as a character's
  * shelf does. The count is the group's tiles before any pick.
  */
 function Group({
@@ -187,7 +169,6 @@ function Group({
   lookup,
   matches,
   needle,
-  peek,
 }: GroupProps): null | ReactElement {
   const t = useSeriesOnlyT('one-piece')
   const fog = pickedOf(lookup.form, lookup.covered, group.covered)
@@ -206,53 +187,21 @@ function Group({
       sticky
       title={group.title}
     >
-      <FoldedFog
-        count={fog.length}
-        id={`fold-${group.anchor}`}
-        words={fruitFoldWords(t)}
-      >
-        <OpenTiles
-          matches={matches}
-          needle={needle}
-          peek={peek}
-        />
-        <CoveredTiles
-          peek={peek}
-          tiles={fog}
-        />
-      </FoldedFog>
+      {matches.length === 0 ? null : (
+        <ul {...stylex.props(album.grid)}>
+          <OpenTiles
+            matches={matches}
+            needle={needle}
+          />
+        </ul>
+      )}
+      <FogRun covered={fog.map((tile) => tile.covered)} />
     </CatalogueSection>
   )
 }
 
-/** The covered tiles to draw, and how to peek at one. */
-interface CoveredTilesProps extends Pick<AlbumGroupsProps, 'peek'> {
-  tiles: CoveredTile[]
-}
-
-/** Covered tiles, each with its plate's kind and number. */
-function CoveredTiles({ peek, tiles }: CoveredTilesProps): ReactElement {
-  return (
-    <>
-      {tiles.map((tile, rank) => {
-        return (
-          <FruitTile
-            key={`fog-${tile.covered.handle}`}
-            form={tile.form}
-            index={tile.index}
-            peek={peek}
-            rank={rank}
-            slot={{ open: false, covered: tile.covered }}
-          />
-        )
-      })}
-    </>
-  )
-}
-
 /**
- * Every fruit of the plates, open by id and covered by handle. A covered
- * fruit's number carries on from its plate's open ones, as on the plate.
+ * Every fruit of the plates, open by id and covered by handle.
  */
 function byRef(bands: FruitBandView[]): Omit<Lookup, 'form'> {
   const open = new Map<string, SpecimenView>()
@@ -261,12 +210,8 @@ function byRef(bands: FruitBandView[]): Omit<Lookup, 'form'> {
     for (const fruit of band.open) {
       open.set(fruit.id, fruit)
     }
-    for (const [at, entry] of band.covered.entries()) {
-      covered.set(entry.handle, {
-        covered: entry,
-        form: band.form,
-        index: band.open.length + at,
-      })
+    for (const entry of band.covered) {
+      covered.set(entry.handle, { covered: entry, form: band.form })
     }
   }
 

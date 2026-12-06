@@ -9,12 +9,12 @@ import {
 import { useOpenEntries } from '~/lib/progress/openEntries'
 import { sagaAnchor } from '~/lib/search/fruitParams'
 import type { FruitPlateCount } from '~/lib/view/fruits'
-import type { FruitMarqueeView, FruitView } from '~/lib/view/records'
+import type { FruitMarqueeView } from '~/lib/view/records'
 import { space } from '~/styles/tokens.stylex'
 
 /**
  * What the fruits page is built from: the album once it is here, the
- * marquee, the peek, and the picks the album reads from the address.
+ * marquee, and the picks the album reads from the address.
  */
 export interface FruitsAlbumProps {
   album: SpecimenBandsProps['album']
@@ -22,7 +22,6 @@ export interface FruitsAlbumProps {
   onParams: SpecimenBandsProps['onParams']
   onRetry?: SpecimenBandsProps['onRetry']
   params: SpecimenBandsProps['params']
-  peek: (handle: string) => Promise<FruitView>
   plates: FruitPlateCount[]
 }
 

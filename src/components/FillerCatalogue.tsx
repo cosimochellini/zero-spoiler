@@ -2,8 +2,8 @@ import * as stylex from '@stylexjs/stylex'
 import { type ReactElement, useEffect } from 'react'
 
 import { styles } from '~/components/FillerCatalogue.styles'
-import { followHash, placeLabel } from '~/components/fillerLabels'
-import { SpoilerVeil } from '~/components/SpoilerVeil'
+import { entryOf, followHash, placeLabel } from '~/components/fillerLabels'
+import { FogRun } from '~/components/FogRun'
 import { useSeriesOnlyT } from '~/i18n/LocaleContext'
 import { useBookmarkSeries } from '~/lib/progress/BookmarkContext'
 import type { BookmarkMode } from '~/lib/progress/episode'
@@ -19,26 +19,23 @@ import { stickyStyles } from '~/styles/sticky'
 // `YYYY-MM-DD`: the year is all a row needs.
 const YEAR_LENGTH = 4
 
-/** What the catalogue draws, and how it lifts a covered row. */
+/** What the catalogue draws, and the unit it counts in. */
 export interface FillerCatalogueProps {
   groups: FillerGroup[]
   mode: BookmarkMode
-  peek: (handle: string) => Promise<FillerRowView>
 }
 
 /**
  * Every entry, grouped by the canon arc it airs in, a filler arc as a run
  * with its own name inside it. Each arc is a native `<details>`: only the
  * reader's own arc is open at first, and the open one's heading stays pinned
- * to the top of the screen while its rows scroll. A row the reader has not
- * reached keeps its number and its kind in the clear, because the ranges
- * above already print both, and puts its title and its sentence under the
- * veil; two or more of those in a row fold into one.
+ * to the top of the screen while its rows scroll. The rows the reader has not
+ * reached are one block of fog for each stretch of them (#1827): how many,
+ * and the next few episodes among them.
  */
 export function FillerCatalogue({
   groups,
   mode,
-  peek,
 }: FillerCatalogueProps): ReactElement {
   // A row's saga may be folded, and the browser cannot scroll into a closed
   // `<details>`: open the way to `#ep-N` on arrival and on every hash change.
@@ -82,7 +79,6 @@ export function FillerCatalogue({
                   <Run
                     key={head === undefined ? 'empty' : keyOf(head)}
                     mode={mode}
-                    peek={peek}
                     run={run}
                   />
                 )
@@ -111,12 +107,12 @@ function stretches(rows: FillerSlot[]): FillerSlot[][] {
   return out
 }
 
-interface RunProps extends Pick<FillerCatalogueProps, 'mode' | 'peek'> {
+interface RunProps extends Pick<FillerCatalogueProps, 'mode'> {
   run: FillerRun
 }
 
 /** A filler arc, named; or a stretch of rows that belong to none. */
-function Run({ mode, peek, run }: RunProps): ReactElement {
+function Run({ mode, run }: RunProps): ReactElement {
   const rows = (
     <ol {...stylex.props(styles.rows)}>
       {stretches(run.rows).map((stretch) => {
@@ -125,23 +121,21 @@ function Run({ mode, peek, run }: RunProps): ReactElement {
           return null
         }
 
-        return stretch.length > 1 && !head.open ?
-            <FogFold
+        return head.open ?
+            stretch.map((slot) => {
+              return slot.open ?
+                  <Row
+                    key={keyOf(slot)}
+                    mode={mode}
+                    record={slot.record}
+                  />
+                : null
+            })
+          : <FogStretch
               key={keyOf(head)}
               mode={mode}
-              peek={peek}
               rows={stretch}
             />
-          : stretch.map((slot) => {
-              return (
-                <Row
-                  key={keyOf(slot)}
-                  mode={mode}
-                  peek={peek}
-                  slot={slot}
-                />
-              )
-            })
       })}
     </ol>
   )
@@ -158,92 +152,75 @@ function Run({ mode, peek, run }: RunProps): ReactElement {
   )
 }
 
-interface FogFoldProps extends Pick<FillerCatalogueProps, 'mode' | 'peek'> {
+interface FogStretchProps extends Pick<FillerCatalogueProps, 'mode'> {
   rows: FillerSlot[]
 }
 
-/** Two or more covered rows in a row, folded into one that opens. */
-function FogFold({ mode, peek, rows }: FogFoldProps): ReactElement {
-  const t = useSeriesOnlyT('one-piece')
+/**
+ * A stretch of covered rows as one block. Each numbered row keeps its
+ * `#ep-N` anchor, empty, so a skip range above still lands where its row
+ * stood. A season reader reads codes; everyone else, a chapter reader too,
+ * the absolute episode the rows printed.
+ */
+function FogStretch({ mode, rows }: FogStretchProps): ReactElement {
+  const episodes: number[] = []
+  for (const slot of rows) {
+    const entry = entryOf(slot)
+    if ('episode' in entry) {
+      episodes.push(entry.episode)
+    }
+  }
 
   return (
     <li>
-      <details>
-        <summary {...stylex.props(styles.fold)}>
-          <span
-            aria-hidden
-            {...stylex.props(styles.chevron)}
-          >
-            ▸
-          </span>
-          {t('filler.foggedRows', { count: rows.length })}
-        </summary>
-        <ol {...stylex.props(styles.rows, styles.foldRows)}>
-          {rows.map((slot) => {
-            return (
-              <Row
-                key={keyOf(slot)}
-                mode={mode}
-                peek={peek}
-                slot={slot}
-              />
-            )
-          })}
-        </ol>
-      </details>
+      {episodes.map((episode) => (
+        <span
+          key={episode}
+          id={`ep-${String(episode)}`}
+        />
+      ))}
+      <FogRun
+        count={rows.length}
+        mode={mode === 'season' ? 'season' : 'episode'}
+        thresholds={episodes}
+      />
     </li>
   )
 }
 
-interface RowProps extends Pick<FillerCatalogueProps, 'mode' | 'peek'> {
-  slot: FillerSlot
+interface RowProps extends Pick<FillerCatalogueProps, 'mode'> {
+  record: FillerRowView
 }
 
-/** One entry: its place and kind in the clear, the rest behind the veil. */
-function Row({ mode, peek, slot }: RowProps): ReactElement {
+/** One open entry: its place and kind, its title and its sentence. */
+function Row({ mode, record }: RowProps): ReactElement {
   const t = useSeriesOnlyT('one-piece')
   const series = useBookmarkSeries()
-  const entry = slot.open ? slot.record : slot.covered
 
   return (
     <li
-      id={'episode' in entry ? `ep-${String(entry.episode)}` : undefined}
+      id={'episode' in record ? `ep-${String(record.episode)}` : undefined}
       {...stylex.props(styles.row)}
     >
       <p {...stylex.props(styles.meta)}>
         <span {...stylex.props(styles.place)}>
-          {placeLabel(t, { mode, series }, entry)}
+          {placeLabel(t, { mode, series }, record)}
         </span>
-        <span {...stylex.props(styles.kind, kindStyle(entry.kind))}>
-          {t(`filler.kind.${entry.kind}`)}
+        <span {...stylex.props(styles.kind, kindStyle(record.kind))}>
+          {t(`filler.kind.${record.kind}`)}
         </span>
       </p>
-      <SpoilerVeil
-        density="inline"
-        peek={peek}
-        placeholder={
-          <p {...stylex.props(styles.title, styles.placeholder)}>
-            {t('veil.entry')}
-          </p>
-        }
-        slot={slot}
-      >
-        {(record) => {
-          return (
-            <div {...stylex.props(styles.words)}>
-              <p {...stylex.props(styles.title)}>
-                {record.title}
-                {record.released === undefined ? null : (
-                  <span {...stylex.props(styles.year)}>
-                    {` · ${record.released.slice(0, YEAR_LENGTH)}`}
-                  </span>
-                )}
-              </p>
-              <p {...stylex.props(styles.summary)}>{record.summary}</p>
-            </div>
-          )
-        }}
-      </SpoilerVeil>
+      <div {...stylex.props(styles.words)}>
+        <p {...stylex.props(styles.title)}>
+          {record.title}
+          {record.released === undefined ? null : (
+            <span {...stylex.props(styles.year)}>
+              {` · ${record.released.slice(0, YEAR_LENGTH)}`}
+            </span>
+          )}
+        </p>
+        <p {...stylex.props(styles.summary)}>{record.summary}</p>
+      </div>
     </li>
   )
 }

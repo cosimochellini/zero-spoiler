@@ -25,7 +25,7 @@ has told about them so far.
 - A covered shelf puts no arc id in the markup (`CharacterShelves.tsx`).
 - The fog starts at the first shelf whose arc is covered or, where every
   heading is sent open (Game of Thrones' seasons), at the first shelf with
-  nothing open. That shelf keeps its covered tiles; every later shelf with
+  nothing open. That shelf keeps its block of fog (`FogRun`, #1827); every later shelf with
   nothing open is its head alone: name, count and threshold. The search pins
   in the listing's `ControlBar`, and a query typed deep in the list scrolls
   back to the top of the results (#1379).

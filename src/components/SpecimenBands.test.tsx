@@ -10,8 +10,6 @@ import {
   coveredRecord,
   drawing,
   fruitBand,
-  peekPending,
-  peekTo,
   platesOf,
   specimen,
 } from '~/test/fixtures'
@@ -24,8 +22,7 @@ import {
 } from './SpecimenBands'
 
 type AlbumProps = Partial<Omit<AlbumView, 'bands'>>
-  & Pick<AlbumView, 'bands'>
-  & Pick<SpecimenBandsProps, 'peek'> & {
+  & Pick<AlbumView, 'bands'> & {
     initial?: FruitParams
     onParams?: SpecimenBandsProps['onParams']
   }
@@ -42,7 +39,6 @@ function Album({
   initial = NO_PARAMS,
   later = NONE,
   onParams,
-  peek,
   sagas = NO_SAGAS,
 }: AlbumProps): ReactElement {
   const [params, setParams] = useState(initial)
@@ -55,7 +51,6 @@ function Album({
         onParams?.(next, replace)
       }}
       params={params}
-      peek={peek}
       plates={platesOf(bands)}
     />
   )
@@ -110,7 +105,6 @@ function Late({ initial }: LateProps): ReactElement {
         album={album}
         onParams={setParams}
         params={params}
-        peek={peekPending()}
         plates={platesOf(BANDS)}
       />
     </>
@@ -119,13 +113,7 @@ function Late({ initial }: LateProps): ReactElement {
 
 describe('SpecimenBands', () => {
   it('sets out one plate per kind, each labelled and counted', () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekTo(GUM)}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     expect(
       screen.getByRole('region', { name: 'Paramecia' }),
@@ -151,13 +139,7 @@ describe('SpecimenBands', () => {
   })
 
   it('counts every open fruit across the three plates', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekTo(GUM)}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     const status = await screen.findByText('Showing 3 of 3 open fruits')
 
@@ -165,13 +147,7 @@ describe('SpecimenBands', () => {
   })
 
   it('filters the open tiles and leaves the fog exactly where it was', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     await userEvent.type(screen.getByRole('searchbox'), 'flame')
 
@@ -181,13 +157,17 @@ describe('SpecimenBands', () => {
     expect(
       screen.queryByRole('link', { name: /^Gum-Gum Fruit/u }),
     ).not.toBeInTheDocument()
-    // The covered tile is not a search result and never moves out of its band.
+    // The covered fruit is not a search result and never leaves its band,
+    // where it is one block with no tile of its own (#1827).
     expect(screen.getByText('1 under fog')).toBeInTheDocument()
     expect(
-      screen.getByRole('button', {
-        name: 'Fruit 02 · Logia. Under fog until episode 1089. Show anyway',
-      }),
+      screen.getByText(
+        '1 more entry later in the story · next at episode 1089',
+      ),
     ).toBeInTheDocument()
+    expect(
+      screen.queryByRole('button', { name: /Show anyway/u }),
+    ).not.toBeInTheDocument()
   })
 
   it('draws the bar from the counts before the album is here, and keeps it when the plates come', async () => {
@@ -213,13 +193,7 @@ describe('SpecimenBands', () => {
   })
 
   it('finds a fruit by an eater’s name and shows that eater, marked', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(700) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(700) })
 
     expect(screen.getByRole('link', { name: 'Portgas D. Ace' })).toBeVisible()
 
@@ -238,13 +212,7 @@ describe('SpecimenBands', () => {
   })
 
   it('keeps the first eater, unmarked, for a name only the other locale uses', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(700) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(700) })
 
     await userEvent.type(screen.getByRole('searchbox'), 'portuguese')
 
@@ -256,47 +224,8 @@ describe('SpecimenBands', () => {
     expect(ace.querySelector('mark')).toBeNull()
   })
 
-  it('numbers a covered tile on from the open ones above it', () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekTo(GUM)}
-      />,
-      { bookmark: ep(650) },
-    )
-
-    // The Logia plate holds one open fruit and one covered one. The covered
-    // tile is the plate's second fruit, not a second "Fruit 01".
-    expect(screen.getByText('Fruit 02 · Logia')).toBeInTheDocument()
-    expect(screen.queryByText(/Fruit 01/u)).not.toBeInTheDocument()
-  })
-
-  it('keeps a covered tile’s number while the reader types', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(650) },
-    )
-
-    // Filtering the open Logia fruit out must not promote the covered one.
-    await userEvent.type(screen.getByRole('searchbox'), 'gum')
-
-    expect(
-      screen.queryByRole('link', { name: /Flame-Flame Fruit/u }),
-    ).not.toBeInTheDocument()
-    expect(screen.getByText('Fruit 02 · Logia')).toBeInTheDocument()
-  })
-
   it('says so when a plate has nothing under fog', () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekTo(GUM)}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     expect(
       screen.getAllByText('Nothing of this type is under fog.'),
@@ -312,7 +241,6 @@ describe('SpecimenBands', () => {
     renderWithProviders(
       <Album
         bands={[fruitBand({ form: 'paramecia', open: [GUM, later], total: 2 })]}
-        peek={peekTo(GUM)}
       />,
       { bookmark: ep(650) },
     )
@@ -342,7 +270,6 @@ describe('SpecimenBands', () => {
       <Album
         bands={BANDS}
         onParams={onParams}
-        peek={peekTo(GUM)}
       />,
       { bookmark: ep(650) },
     )
@@ -396,7 +323,6 @@ describe('SpecimenBands', () => {
       <Album
         bands={BANDS}
         initial={{ form: 'logia' }}
-        peek={peekTo(GUM)}
       />,
       { bookmark: ep(650) },
     )
@@ -414,7 +340,6 @@ describe('SpecimenBands', () => {
       <Album
         bands={BANDS}
         initial={{ view: 'saga', form: 'zoan', q: 'gum' }}
-        peek={peekTo(GUM)}
       />,
       { bookmark: ep(650) },
     )
@@ -440,7 +365,6 @@ describe('SpecimenBands', () => {
         bands={BANDS}
         initial={{ form: 'paramecia', q: 'gum' }}
         onParams={onParams}
-        peek={peekTo(GUM)}
         sagas={[
           { saga: 'East Blue Saga', open: [{ id: GUM.id }], covered: [] },
         ]}
@@ -486,7 +410,6 @@ describe('SpecimenBands with nothing open', () => {
           }),
         ]}
         initial={{ q: 'gum' }}
-        peek={peekPending()}
       />,
       { bookmark: ep(1) },
     )
@@ -502,13 +425,7 @@ describe('SpecimenBands with nothing open', () => {
 
 describe('SpecimenBands with a query that matches nothing', () => {
   it('folds the plates behind one line and a way back', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     await userEvent.type(screen.getByRole('searchbox'), 'zzz')
 
@@ -535,7 +452,6 @@ describe('SpecimenBands with a query that matches nothing', () => {
         bands={BANDS}
         initial={{ form: 'logia', view: 'saga' }}
         onParams={onParams}
-        peek={peekPending()}
       />,
       { bookmark: ep(650) },
     )
@@ -585,7 +501,6 @@ describe('the saga view', () => {
         bands={PLATES}
         initial={initial}
         later={[FAR.handle]}
-        peek={peekTo(GUM)}
         sagas={SAGAS}
       />,
       { bookmark: ep(650) },
@@ -610,16 +525,24 @@ describe('the saga view', () => {
     ).toStrictEqual([
       expect.stringMatching(/^Chop-Chop Fruit/u),
       expect.stringMatching(/^Flame-Flame Fruit/u),
-      // A fog tile keeps its plate's number: the Logia plate's second.
-      expect.stringMatching(/Fruit 02 · Logia/u),
     ])
+    // The group's covered fruit is one block after its open tiles.
+    expect(
+      within(dressrosa).getByText(
+        '1 more entry later in the story · next at episode 700',
+      ),
+    ).toBeInTheDocument()
 
     const later = screen.getByRole('region', {
       name: '1 fruit from a later saga, under fog',
     })
 
     expect(within(later).getByRole('heading', { level: 2 })).toBeInTheDocument()
-    expect(within(later).getByText(/Fruit 01 · Zoan/u)).toBeInTheDocument()
+    expect(
+      within(later).getByText(
+        '1 more entry later in the story · next at episode 900',
+      ),
+    ).toBeInTheDocument()
     expect(later).not.toHaveTextContent(/Saga/u)
   })
 
@@ -629,14 +552,15 @@ describe('the saga view', () => {
     expect(
       screen.queryByRole('region', { name: 'East Blue Saga' }),
     ).not.toBeInTheDocument()
+
+    const dressrosa = screen.getByRole('region', { name: 'Dressrosa Saga' })
+
     expect(
-      within(screen.getByRole('region', { name: 'Dressrosa Saga' }))
+      within(dressrosa)
         .getAllByRole('listitem')
         .map((item) => item.textContent),
-    ).toStrictEqual([
-      expect.stringMatching(/^Flame-Flame Fruit/u),
-      expect.stringMatching(/Fruit 02 · Logia/u),
-    ])
+    ).toStrictEqual([expect.stringMatching(/^Flame-Flame Fruit/u)])
+    expect(dressrosa).toHaveTextContent('1 more entry later in the story')
     expect(
       screen.getByRole('region', {
         name: 'Nothing from a later saga is under fog here.',
@@ -644,7 +568,7 @@ describe('the saga view', () => {
     ).toBeInTheDocument()
   })
 
-  it('filters the open tiles by the search and keeps every fog tile', () => {
+  it('filters the open tiles by the search and keeps the block of fog', () => {
     renderSagas({ view: 'saga', q: 'gum' })
 
     expect(
@@ -656,8 +580,11 @@ describe('the saga view', () => {
 
     const dressrosa = screen.getByRole('region', { name: 'Dressrosa Saga' })
 
-    expect(within(dressrosa).getAllByRole('listitem')).toHaveLength(1)
+    expect(within(dressrosa).queryByRole('listitem')).not.toBeInTheDocument()
     expect(within(dressrosa).queryByRole('link')).not.toBeInTheDocument()
+    expect(dressrosa).toHaveTextContent(
+      '1 more entry later in the story · next at episode 700',
+    )
   })
 })
 
@@ -702,7 +629,6 @@ describe('the faction view', () => {
         factions={FACTIONS}
         initial={initial}
         later={[FAR.handle]}
-        peek={peekTo(GUM)}
         sagas={[{ saga: 'Dressrosa Saga', open: [], covered: [NEAR.handle] }]}
       />,
       { bookmark: ep(650) },
@@ -734,12 +660,12 @@ describe('the faction view', () => {
     expect(tilesOf('Revolutionary Army')).toStrictEqual([
       expect.stringMatching(/^Flame-Flame FruitSabo/u),
     ])
-    // The band reads the covered fruits in the reader's order, each with
-    // its plate's number.
-    expect(tilesOf('2 under fog')).toStrictEqual([
-      expect.stringMatching(/Fruit 02 · Logia/u),
-      expect.stringMatching(/Fruit 01 · Zoan/u),
-    ])
+    // The band is every covered fruit as one block, the nearest first.
+    expect(
+      screen.getByRole('region', { name: '2 under fog' }),
+    ).toHaveTextContent(
+      '2 more entries later in the story · next at episodes 700, 900',
+    )
   })
 
   it('keeps a fruit only under the eater the search found', () => {
@@ -770,9 +696,9 @@ describe('the faction view', () => {
     renderFactions({ view: 'faction', form: 'zoan' })
 
     expect(screen.getAllByRole('heading', { level: 2 })).toHaveLength(1)
-    expect(tilesOf('1 under fog')).toStrictEqual([
-      expect.stringMatching(/Fruit 01 · Zoan/u),
-    ])
+    expect(
+      screen.getByRole('region', { name: '1 under fog' }),
+    ).toHaveTextContent('1 more entry later in the story · next at episode 900')
   })
 
   it('names only the first tile of a fruit shown twice for the move to its page', () => {

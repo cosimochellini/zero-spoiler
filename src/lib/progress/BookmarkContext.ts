@@ -4,7 +4,7 @@ import { useLocale, useSeriesT } from '~/i18n/LocaleContext'
 import type { Locale } from '~/i18n/locales'
 import type { SeriesSlug } from '~/i18n/types'
 
-import { type Bookmark, modeOf } from './episode'
+import { type Bookmark, type BookmarkMode, modeOf } from './episode'
 import type { BookmarkSeries } from './series'
 import type { Gated } from './spoiler'
 import { describeThreshold, type ThresholdSentence } from './threshold'
@@ -102,6 +102,18 @@ export function useSeriesParams(): SeriesParams {
   return { locale, series: slug }
 }
 
+/**
+ * The unit the reader counts in: their bookmark's, or with none the page's
+ * (`PageUnitContext`), which is episodes everywhere but a page only the
+ * manga or the books tell.
+ */
+export function useReaderMode(): BookmarkMode {
+  const { bookmark } = useBookmark()
+  const unit = use(PageUnitContext)
+
+  return (bookmark === null ? unit : undefined) ?? modeOf(bookmark)
+}
+
 /** A record's threshold in the reader's unit, by sentence. */
 export type Threshold<S extends SeriesSlug = never> = (
   sentence: ThresholdSentence<S>,
@@ -124,10 +136,8 @@ export function useThreshold(
 ): Threshold | Threshold<SeriesSlug> | undefined {
   const shared = useSeriesT()
   const own = useSeriesT(slug ?? 'one-piece')
-  const { bookmark } = useBookmark()
   const series = useBookmarkSeries()
-  const unit = use(PageUnitContext)
-  const mode = (bookmark === null ? unit : undefined) ?? modeOf(bookmark)
+  const mode = useReaderMode()
 
   return useMemo(() => {
     if (slug === undefined) {

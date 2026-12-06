@@ -4,15 +4,8 @@ import { describe, expect, it, vi } from 'vitest'
 
 import { DrawingsContext } from '~/lib/view/drawings'
 import type { Stroke } from '~/lib/view/records'
-import {
-  at,
-  coveredSlot,
-  openSlot,
-  peekPending,
-  searchable,
-  spyPeek,
-} from '~/test/fixtures'
-import { ep, renderWithProviders, settle } from '~/test/providers'
+import { at, searchable } from '~/test/fixtures'
+import { ep, renderWithProviders } from '~/test/providers'
 
 import { CharacterTile } from './CharacterTile'
 
@@ -24,8 +17,7 @@ describe('CharacterTile', () => {
       <ul>
         <CharacterTile
           highlight={[0, 3]}
-          peek={peekPending()}
-          slot={openSlot(nami)}
+          record={nami}
         />
       </ul>,
       { bookmark: ep(10) },
@@ -40,61 +32,11 @@ describe('CharacterTile', () => {
     expect(container.querySelectorAll('path').length).toBeGreaterThan(3)
   })
 
-  it('keeps a covered character out of the DOM but for the episode', () => {
-    const { container } = renderWithProviders(
-      <ul>
-        <CharacterTile
-          peek={peekPending()}
-          slot={coveredSlot({ ...at(5) })}
-        />
-      </ul>,
-      { bookmark: ep(1) },
-    )
-
-    expect(screen.queryByRole('link')).not.toBeInTheDocument()
-    expect(screen.queryByText('Nami')).not.toBeInTheDocument()
-    expect(container.querySelectorAll('path')).toHaveLength(0)
-    expect(screen.getByText('Entry under fog')).toBeInTheDocument()
-    expect(screen.getByText('Episode 5')).toBeVisible()
-  })
-
-  it('asks before it lifts a covered character, then focuses their link', async () => {
-    const user = userEvent.setup()
-    const { asked, peek } = spyPeek(nami)
-    renderWithProviders(
-      <ul>
-        <CharacterTile
-          peek={peek}
-          slot={coveredSlot({ handle: 'zz', ...at(5) })}
-        />
-      </ul>,
-      { bookmark: ep(1) },
-    )
-
-    // One tap on a tile-sized target is a slip of the thumb (#1376).
-    await user.click(screen.getByRole('button'))
-
-    expect(screen.getByRole('button')).toHaveAccessibleName(
-      'Show it anyway? Yes, show',
-    )
-    expect(asked).toStrictEqual([])
-    expect(screen.queryByRole('link')).not.toBeInTheDocument()
-
-    await user.click(screen.getByRole('button'))
-    await settle()
-
-    expect(asked).toStrictEqual(['zz'])
-    expect(screen.getByRole('link', { name: /Nami/u })).toHaveFocus()
-  })
-
   it('names the drawing and the name once clicked, and only then', async () => {
     const user = userEvent.setup()
     const { container } = renderWithProviders(
       <ul>
-        <CharacterTile
-          peek={peekPending()}
-          slot={openSlot(nami)}
-        />
+        <CharacterTile record={nami} />
       </ul>,
       { bookmark: ep(10) },
     )
@@ -118,8 +60,7 @@ describe('CharacterTile', () => {
       <ul>
         <CharacterTile
           morph={false}
-          peek={peekPending()}
-          slot={openSlot(nami)}
+          record={nami}
         />
       </ul>,
       { bookmark: ep(10) },
@@ -139,11 +80,10 @@ describe('CharacterTile', () => {
       <DrawingsContext value={load}>
         <ul>
           <CharacterTile
-            peek={peekPending()}
-            slot={openSlot({
+            record={{
               ...later,
               visual: { strokes: [], tint: later.visual.tint, deferred: true },
-            })}
+            }}
           />
         </ul>
       </DrawingsContext>,
@@ -193,11 +133,10 @@ describe('CharacterTile', () => {
       <DrawingsContext value={load}>
         <ul>
           <CharacterTile
-            peek={peekPending()}
-            slot={openSlot({
+            record={{
               ...later,
               visual: { strokes: [], tint: later.visual.tint, deferred: true },
-            })}
+            }}
           />
         </ul>
       </DrawingsContext>,
@@ -221,21 +160,5 @@ describe('CharacterTile', () => {
     expect(load).toHaveBeenCalledTimes(2)
 
     vi.unstubAllGlobals()
-  })
-
-  it('puts no transition name on a covered tile, which would spell its id', () => {
-    const { container } = renderWithProviders(
-      <ul>
-        <CharacterTile
-          peek={peekPending()}
-          slot={coveredSlot({ ...at(5) })}
-        />
-      </ul>,
-      { bookmark: ep(1) },
-    )
-
-    expect(
-      container.querySelector('[style*="character-"]'),
-    ).not.toBeInTheDocument()
   })
 })

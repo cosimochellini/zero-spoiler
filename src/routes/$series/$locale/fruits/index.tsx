@@ -10,12 +10,11 @@ import { type AlbumView, parseFruitParams } from '~/lib/search/fruitParams'
 import { seriesPageHead } from '~/routes/$locale/-head'
 import { requirePage } from '~/routes/$series/$locale/-found'
 import { useAddressParams } from '~/routes/$series/$locale/-params'
-import { usePeek } from '~/routes/$series/$locale/-peek'
 import {
   primeAlbum,
   useFruitAlbum,
 } from '~/routes/$series/$locale/fruits/-album'
-import { liftFruit, loadFruits } from '~/server/api'
+import { loadFruits } from '~/server/api'
 
 export const Route = createFileRoute('/$series/$locale/fruits/')({
   // The view, the kind and the query live in the address, so a filtered
@@ -67,8 +66,8 @@ const COUNT_KEY: Record<AlbumView, TranslationKey<'one-piece'>> = {
  *
  * The search filters the open tiles only, and the covered ones keep their own
  * band at the foot of every plate, which is the spoiler rule applied to a
- * text field. A covered tile is a `FogTile`: the same drifting fog for every
- * fruit, lifted by hand in two presses.
+ * text field. The covered fruits are one block of fog (`FogRun`), with no
+ * tile to lift: a fruit is peeked at on its own page (#1827).
  *
  * With no bookmark the server draws the page at the end of the demo, under
  * the visitor banner (#1432).
@@ -78,7 +77,6 @@ function FruitsPage(): ReactElement {
   const { filed, marquee, plates } = Route.useLoaderData()
   const { album, retry } = useFruitAlbum()
 
-  const peek = usePeek(liftFruit)
   const [params, onParams] = useAddressParams(parseFruitParams)
   const countKey = COUNT_KEY[params.view ?? 'type']
 
@@ -94,7 +92,6 @@ function FruitsPage(): ReactElement {
         onParams={onParams}
         onRetry={retry}
         params={params}
-        peek={peek}
         plates={plates}
       />
     </ArchivePage>

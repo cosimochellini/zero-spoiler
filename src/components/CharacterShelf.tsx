@@ -1,14 +1,9 @@
 import * as stylex from '@stylexjs/stylex'
-import {
-  type ReactElement,
-  type RefObject,
-  useEffect,
-  useRef,
-  useState,
-} from 'react'
+import { type ReactElement, useEffect, useState } from 'react'
 
 import { styles } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
+import { FogRun } from '~/components/FogRun'
 import { type Match, matchesIn } from '~/components/recordMatches'
 import { SpoilerVeil } from '~/components/SpoilerVeil'
 import { useSeriesT } from '~/i18n/LocaleContext'
@@ -34,8 +29,8 @@ export interface CharacterShelfProps {
 }
 
 /**
- * One shelf: its head, then the open tiles and every covered one; folded, the
- * head alone.
+ * One shelf: its head, then the open tiles and the covered ones as one block
+ * of fog (#1827); folded, the head alone.
  */
 export function CharacterShelf({
   featured,
@@ -67,7 +62,6 @@ export function CharacterShelf({
           covered={section.covered}
           featured={featured}
           needle={needle}
-          peek={peek}
           shown={shown}
         />
       )}
@@ -144,7 +138,7 @@ function ShelfHead({
 
 interface ShelfTilesProps extends Pick<
   CharacterShelfProps,
-  'featured' | 'needle' | 'peek'
+  'featured' | 'needle'
 > {
   covered: CoveredRecord[]
   shown: Match<SearchableCharacter>[]
@@ -156,37 +150,40 @@ function ShelfTiles({
   covered,
   featured,
   needle,
-  peek,
 }: ShelfTilesProps): ReactElement {
-  const listRef = useRef<HTMLUListElement>(null)
-  const near = useNearViewport(listRef)
+  // A callback ref: the list unmounts while a query empties the shelf, and the
+  // observer has to follow the list that comes back.
+  const [list, setList] = useState<HTMLUListElement | null>(null)
+  const near = useNearViewport(list)
   const renderTiles = near || needle !== ''
 
   return (
-    <ul
-      ref={listRef}
-      {...stylex.props(styles.tiles)}
-    >
-      {renderTiles ?
-        <ShelfTileEntries
-          covered={covered}
-          featured={featured}
-          peek={peek}
-          shown={shown}
-        />
-      : <ShelfTilePlaceholders count={shown.length + covered.length} />}
-    </ul>
+    <>
+      {shown.length === 0 ? null : (
+        <ul
+          ref={setList}
+          {...stylex.props(styles.tiles)}
+        >
+          {renderTiles ?
+            <ShelfTileEntries
+              featured={featured}
+              shown={shown}
+            />
+          : <ShelfTilePlaceholders count={shown.length} />}
+        </ul>
+      )}
+      <FogRun covered={covered} />
+    </>
   )
 }
 
-function useNearViewport(listRef: RefObject<HTMLUListElement | null>): boolean {
+function useNearViewport(target: HTMLUListElement | null): boolean {
   const [near, setNear] = useState(
     () => typeof IntersectionObserver === 'undefined',
   )
 
   // eslint-disable-next-line no-restricted-syntax -- an IntersectionObserver on the shelf
   useEffect(() => {
-    const target = listRef.current
     if (near || target === null) {
       return
     }
@@ -203,18 +200,16 @@ function useNearViewport(listRef: RefObject<HTMLUListElement | null>): boolean {
     return () => {
       observer.disconnect()
     }
-  }, [listRef, near])
+  }, [target, near])
 
   return near
 }
 
-type ShelfTileEntriesProps = Omit<ShelfTilesProps, 'needle'>
+type ShelfTileEntriesProps = Omit<ShelfTilesProps, 'covered' | 'needle'>
 
 function ShelfTileEntries({
   shown,
-  covered,
   featured,
-  peek,
 }: ShelfTileEntriesProps): ReactElement {
   return (
     <>
@@ -224,18 +219,7 @@ function ShelfTileEntries({
             key={`open-${entry.id}`}
             highlight={match.highlight}
             morph={!featured.has(entry.id)}
-            peek={peek}
-            slot={{ open: true, record: entry }}
-          />
-        )
-      })}
-      {covered.map((entry) => {
-        return (
-          // A covered tile has no id until peeked, so it keeps its names.
-          <CharacterTile
-            key={`fog-${entry.handle}`}
-            peek={peek}
-            slot={{ open: false, covered: entry }}
+            record={entry}
           />
         )
       })}

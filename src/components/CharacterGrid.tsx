@@ -19,6 +19,7 @@ import {
   type ShelvesSource,
 } from '~/components/CharacterShelves'
 import { FogBand, type FogTitles } from '~/components/FogBand'
+import { FogRun } from '~/components/FogRun'
 import { fogNote } from '~/components/fogWords'
 import { matchesIn } from '~/components/recordMatches'
 import {
@@ -298,7 +299,7 @@ interface FeaturedCrestsProps extends Pick<CharacterGridProps, 'peek'> {
 
 /**
  * The crests: the featured characters the reader has reached, filtered by the
- * query, and below them a band of the ones they have not. The two never trade
+ * query, and below them a band of the ones they have not, as one block. The two never trade
  * places, which is the whole reason they are kept in separate lists.
  */
 function FeaturedCrests({
@@ -338,17 +339,7 @@ function FeaturedCrests({
         t={t}
         words={CHARACTER_FOG}
       >
-        <CharacterCardList>
-          {covered.map((entry) => {
-            return (
-              <CharacterCard
-                key={`fog-${entry.handle}`}
-                peek={peek}
-                slot={{ open: false, covered: entry }}
-              />
-            )
-          })}
-        </CharacterCardList>
+        <FogRun covered={covered} />
       </FogBand>
     </CatalogueSection>
   )

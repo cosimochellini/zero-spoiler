@@ -45,7 +45,6 @@ export const hunterXHunterEn = {
     'Abilities the story shows before it tells their Nen type.',
   'abilities.bandCount': '{count} abilities',
   'abilities.bandCountOne': '1 ability',
-  'abilities.specimen': 'Ability {index}',
   'abilities.foggedTitle': '{count} under fog',
   'abilities.foggedTitleOne': '1 under fog',
   'abilities.foggedHint':
@@ -53,9 +52,6 @@ export const hunterXHunterEn = {
   'abilities.foggedHintUnset':
     'Their names and Nen types are hidden, so search does not find them. Set your bookmark to see them.',
   'abilities.allOpen': 'No ability is under fog.',
-  'abilities.foldMore': 'And {count} more under fog',
-  'abilities.foldMoreOne': 'And 1 more under fog',
-  'abilities.unfold': 'Expand',
   'abilities.moreUsers': 'and {count} more characters who use it',
   'abilities.moreUsersOne': 'and 1 more character who uses it',
   // The ranks page (#1441), worded as One Piece's. No group's name is here:

@@ -95,10 +95,8 @@ export const styles = stylex.create({
     transitionProperty: 'border-color, color',
     transitionTimingFunction: ease.out,
   },
-  // On the fog step the open cards step back, and the covered ones carry it.
+  // On the fog step the open cards step back, and the block of fog carries it.
   quiet: { borderColor: 'transparent', color: color.muted },
-  lifted: { borderColor: color.accent },
-  fogged: { borderStyle: 'dashed', color: color.muted },
   crest: {
     aspectRatio: '1',
     display: 'block',
@@ -218,21 +216,5 @@ export const styles = stylex.create({
     borderBottomColor: color.rule,
     borderBottomStyle: 'solid',
     borderBottomWidth: rule.hair,
-  },
-  covered: {
-    gap: space.xs,
-    listStyle: 'none',
-    display: 'grid',
-    gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
-    paddingInlineStart: 0,
-  },
-  chip: {
-    padding: space.xs,
-    borderColor: color.rule2,
-    borderRadius: radius.card,
-    borderStyle: 'dashed',
-    borderWidth: rule.hair,
-    display: 'grid',
-    rowGap: space.xs3,
   },
 })

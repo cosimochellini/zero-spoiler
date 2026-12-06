@@ -2,7 +2,7 @@
 version: 1
 slug: "src-components-spoilerveil-tsx"
 primary_target: "src/components/SpoilerVeil.tsx"
-related_targets: ["src/components/FogTile.tsx","src/components/FogBand.tsx"]
+related_targets: ["src/components/FogRun.tsx","src/components/FogBand.tsx"]
 ---
 
 # Fog and covered content
@@ -13,18 +13,21 @@ related_targets: ["src/components/FogTile.tsx","src/components/FogBand.tsx"]
 it on purpose.
 
 **Where:** the listings and record pages of a series, in three components:
-`SpoilerVeil`, `FogTile` and `FogBand`.
+`SpoilerVeil`, `FogRun` and `FogBand`.
 
 **Must not break:**
 
 - A covered record is not in the page until the reader asks for it
-  (`SpoilerVeil.tsx`, `FogTile.tsx`).
+  (`SpoilerVeil.tsx`, `FogRun.tsx`).
 - Covered content is `inert` and hidden from assistive technology
   (`SpoilerVeil.tsx`).
-- A fog tile is the same for every record, with no tint and no outline of what
-  it covers (`FogTile.tsx`).
+- The fog is the same for every record, with no tint and no outline of what
+  it covers (`FogRun.tsx`).
 - A fog band stays on the page when nothing is covered, and says so
   (`FogBand.tsx`).
+- A run of covered entries in a list is one block, `FogRun`, with no tile in
+  the HTML: its count and next thresholds only (#1827). Show anyway is on a
+  record's own page and on single covered entries such as a map stop.
 - The blur under a veil is not animated (`SpoilerVeil.tsx`).
 
 **Open points:**
