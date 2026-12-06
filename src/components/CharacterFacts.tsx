@@ -202,7 +202,8 @@ export function RecordLinks({ links, to }: RecordLinksProps): ReactElement {
           <Fragment key={link.id}>
             {at === 0 ? null : ' '}
             {/* The comma stays with its name, so a long row breaks after
-                it and never starts a line with one. */}
+                it and never starts a line with one, and a long name still
+                wraps inside its link. */}
             <span {...stylex.props(styles.listed)}>
               <Link
                 params={{ series, locale, id: link.id }}
@@ -306,7 +307,9 @@ const styles = stylex.create({
     minWidth: 0,
   },
   seats: { margin: 0, padding: 0, listStyle: 'none' },
-  listed: { whiteSpace: 'nowrap' },
+  // A link and its comma as one box the line cannot split. The link shrinks
+  // to the line and wraps, and the comma sits on its last line.
+  listed: { alignItems: 'last baseline', display: 'inline-flex' },
   // The same link voice as a record tile: colour on hover, the rule under it
   // reserved at rest so nothing shifts when the pointer arrives. At least a
   // finger tall, the line centred in it (#1379).
