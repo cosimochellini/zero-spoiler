@@ -253,6 +253,15 @@ describe('CharacterGrid', () => {
     expect(covered).not.toHaveTextContent('Entry under fog')
   })
 
+  it('anchors an open shelf by its arc, and a covered one not at all', () => {
+    book()
+
+    // A record's debut links its arc here (#1828). A covered shelf's id
+    // would name the arc the fog hides.
+    expect(shelf(/East Blue Saga/u)).toHaveAttribute('id', 'arc-east-blue')
+    expect(shelf(/Arc under fog/u)).not.toHaveAttribute('id')
+  })
+
   it('draws a shelf under fog past the next one as its head alone', () => {
     book({
       shelves: [eastBlue, alabasta, laterArc(300), laterArc(400, [nami])],
