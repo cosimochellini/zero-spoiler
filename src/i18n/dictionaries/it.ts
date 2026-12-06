@@ -306,6 +306,29 @@ export const itDictionary: Dictionary = {
   'character.chronicleMoreError':
     'Caricamento delle altre storie non riuscito. Riprova.',
 
+  'debut.title': 'Prima apparizione',
+  'debut.lede.episode':
+    'La storia fino all’episodio {threshold}, in cui questa voce compare per la prima volta.',
+  'debut.lede.season':
+    'La storia fino a {threshold}, in cui questa voce compare per la prima volta.',
+  'debut.lede.chapter':
+    'La storia fino al capitolo {threshold}, in cui questa voce compare per la prima volta.',
+  'debut.lede.book':
+    'La storia fino al libro {book}, capitolo {chapter}, in cui questa voce compare per la prima volta.',
+  'debut.namedTitle': 'Nominato per la prima volta',
+  'debut.namedLede.episode':
+    'La storia fino all’episodio {threshold}, in cui questo frutto viene nominato per la prima volta.',
+  'debut.namedLede.season':
+    'La storia fino a {threshold}, in cui questo frutto viene nominato per la prima volta.',
+  'debut.namedLede.chapter':
+    'La storia fino al capitolo {threshold}, in cui questo frutto viene nominato per la prima volta.',
+  'debut.namedLede.book':
+    'La storia fino al libro {book}, capitolo {chapter}, in cui questo frutto viene nominato per la prima volta.',
+  'debut.label': 'Dati della prima apparizione',
+  'debut.place': 'Luogo',
+  'debut.more': 'e altri {count}',
+  'debut.moreOne': 'e un altro',
+
   'notFound.title': 'Pagina non trovata',
   'notFound.body': 'A questo indirizzo non c’è nessuna pagina.',
   'notFound.pageTitle': 'Pagina non trovata | Zero Spoiler',

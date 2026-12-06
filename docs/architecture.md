@@ -73,6 +73,16 @@ gates.
   locales, held to both of its points, or, for a record of one source only, to
   the one bookmark of its source at its threshold (`heldTo` in
   `src/test/visitor.ts`, with pins beside it in `visitor.test.ts`).
+- An open record page ends with its first appearance (#1828, `debutOf` in
+  `src/server/archive/debut.server.ts`): the arc (a season in Game of Thrones)
+  and its summary, the places that file the record, the seats it holds and up to
+  eight characters first seen in the same arc, each as it stands at the record's
+  own threshold in the reader's unit (`debutReader`), whatever the bookmark.
+  With no bookmark it is the page's own point, counted in the earlier medium:
+  the one whose arc at the record's point both media have reached, which the
+  band's lede names. A covered page sends none. `payloads.test.ts` holds every
+  record's at its gate, one point earlier and at the unit's last bookmark, and
+  checks its arc; `debut.test.ts` pins a page per series.
 - Drawings, search aliases, relationships, place labels and source credits use
   the same gates as prose. Later information belongs in dated entries.
 - A record's social pictures (`public/og/`, [Social pictures](#social-pictures))

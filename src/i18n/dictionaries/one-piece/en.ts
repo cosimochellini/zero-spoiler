@@ -14,6 +14,7 @@ export const onePieceEn = {
   'onboarding.arcs': 'Arcs',
   'characters.sectionFogged': 'Arc under fog',
   'kind.arc': 'Arc',
+  'debut.also': 'Also first seen in this arc',
   'places.allSagas': 'All sagas',
   'places.arc': 'Arc',
   'places.saga': 'Saga',

@@ -8,6 +8,7 @@ import type {
   Slot,
 } from '~/lib/view/records'
 
+import { debutOf } from './debut.server'
 import { gatedOf, SIBLING_COUNT } from './fruits.server'
 import { headFor, type HeadKeys } from './head.server'
 import { fruitOf } from './project.server'
@@ -51,6 +52,7 @@ export function fruitPage(id: string, r: Reader): FruitPage | undefined {
       ...pageUnit(r),
       slot: r.slot(entity, (seen) => fruitOf(seen, form, r)),
       ...storyOf(entity, r),
+      ...debutOf(entity, r),
     },
   }
 }

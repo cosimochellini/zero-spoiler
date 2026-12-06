@@ -7,7 +7,7 @@ import { archiveIn } from '~/data/source'
 import type { Entity, SeriesArchive } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { Gated, Source } from '~/lib/progress/spoiler'
+import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import type { CoveredRecord, PageUnit, Slot } from '~/lib/view/records'
 
 import { handleOf, markedCopy, markOf } from './handle.server'
@@ -86,10 +86,11 @@ export function readerFor(
   bookmark: Bookmark,
   locale: Locale,
 ): Reader {
-  return readerSeeing(archive, {
+  return readerSeeing({
     at: reveal(bookmark, archive.series),
     bookmark,
     locale,
+    told: archiveIn(archive, sourceOf(bookmark)),
   })
 }
 
@@ -102,7 +103,7 @@ interface ReaderSight {
 /** A reader's sight, bookmark and copy of the archive. */
 interface ReaderSeeingOptions extends ReaderSight {
   bookmark: Bookmark
-  told?: ReaderArchive
+  told: ReaderArchive
 }
 
 /**
@@ -110,15 +111,12 @@ interface ReaderSeeingOptions extends ReaderSight {
  * draws a page for a reader with none. `told` is the bookmark's own copy
  * unless the page is about a record of one source only (`toldBy`).
  */
-function readerSeeing(
-  archive: SeriesArchive,
-  {
-    at,
-    bookmark,
-    locale,
-    told = archiveIn(archive, sourceOf(bookmark)),
-  }: ReaderSeeingOptions,
-): Reader {
+function readerSeeing({
+  at,
+  bookmark,
+  locale,
+  told,
+}: ReaderSeeingOptions): Reader {
   const order = (entries: Entity[]): Entity[] => orderByMode(entries, at.mode)
 
   const reader: Reader = {
@@ -205,15 +203,71 @@ export function pageReader(
   }
 
   return point.source === undefined ?
-      readerSeeing(archive, {
+      readerSeeing({
         at: revealAt(point, archive.series),
         bookmark: null,
         locale,
+        told: archiveIn(archive, null),
       })
     : toldBy(archive, point.source, {
         at: reveal(ownBookmark(point, point.source), archive.series),
         locale,
       })
+}
+
+/**
+ * The reader at a record's own first appearance, in `r`'s copy (#1828):
+ * what a record page says of its debut, the same for every reader. With a
+ * bookmark, a reader of the bookmark's source at the record's threshold in
+ * it, which a page the bookmark opens never passes.
+ *
+ * With no bookmark `r` is `pageReader`'s for this record, already there, and
+ * sees what both media have reached. It counts in the earlier medium: the
+ * first of the record's sources (episodes, then chapters) whose own arc at
+ * the record's point `r` sees. The arc open in both media is that medium's,
+ * so the page never names the arc the later medium has reached.
+ */
+export function debutReader(entity: Entity, r: Reader): Reader {
+  const source = sourceOf(r.bookmark)
+  if (source !== null) {
+    return readerSeeing({
+      at: reveal(ownBookmark(entity, source), r.archive.series),
+      bookmark: r.bookmark,
+      locale: r.locale,
+      told: r.archive,
+    })
+  }
+
+  const sources: [Source, ...Source[]] =
+    entity.source === undefined ? ['episode', 'chapter'] : [entity.source]
+  const unit =
+    sources.find((candidate) => {
+      const own = arcIn(r.archive.arcs, entity, candidate)
+      return own === undefined || r.sees(own)
+    }) ?? sources[0]
+
+  return readerSeeing({
+    at: {
+      has: r.has,
+      mode: unit,
+      sees: r.sees,
+      threshold: (gated) => thresholdIn(gated, unit),
+    },
+    bookmark: null,
+    locale: r.locale,
+    told: r.archive,
+  })
+}
+
+/** The last arc that starts at or before a record's point in one source. */
+function arcIn(
+  arcs: Entity[],
+  entity: Entity,
+  source: Source,
+): Entity | undefined {
+  return orderByMode(arcs, source).findLast(
+    (arc) => thresholdIn(arc, source) <= thresholdIn(entity, source),
+  )
 }
 
 /** The handle a reader lifts, and their language. */
@@ -253,7 +307,7 @@ function toldBy(
   source: Source,
   { at, locale }: ReaderSight,
 ): Reader {
-  return readerSeeing(archive, {
+  return readerSeeing({
     at,
     bookmark: null,
     locale,

@@ -4,6 +4,7 @@
  * beside the record shapes they build on (`./records`).
  */
 
+import type { Debuted } from '~/lib/view/debut'
 import type { AbilityNen } from '~/lib/view/facts'
 import type {
   CoveredRecord,
@@ -49,6 +50,6 @@ export interface AbilitySheetView {
 }
 
 /** An ability's own page: the record, and its users inside it. */
-export interface AbilityDetail extends PageUnit {
+export interface AbilityDetail extends Debuted, PageUnit {
   slot: Slot<AbilityView>
 }

@@ -7,6 +7,7 @@ import { useSeriesT } from '~/i18n/LocaleContext'
 import { PageUnitContext } from '~/lib/progress/BookmarkContext'
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink, SectionNotFound } from '~/routes/$series/$locale/-back'
+import { DebutBand } from '~/routes/$series/$locale/-debut'
 import {
   orNotFound,
   recordArgs,
@@ -62,6 +63,11 @@ function AbilityPage(): ReactElement {
         <div {...stylex.props(settleStyles.band, settleStyles.at(0))}>
           <UsersBand slot={detail.slot} />
         </div>
+
+        <DebutBand
+          band={1}
+          detail={detail}
+        />
       </main>
     </PageUnitContext>
   )

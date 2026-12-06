@@ -16,6 +16,7 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'onboarding.arcs': 'Stagioni',
   'characters.sectionFogged': 'Stagione nella nebbia',
   'kind.arc': 'Stagione',
+  'debut.also': 'Altre prime apparizioni di questa stagione',
   'places.allSagas': 'Tutte le stagioni',
   'places.arc': 'Stagione',
   'places.saga': 'Stagione',

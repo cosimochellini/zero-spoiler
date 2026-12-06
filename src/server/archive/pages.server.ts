@@ -12,6 +12,7 @@ import type {
 import type { RelationshipView } from '~/lib/view/relationships'
 
 import { chronicleOf } from './chronicle.server'
+import { debutOf } from './debut.server'
 import { headFor, type HeadKeys } from './head.server'
 import { seatsHeldBy } from './power.server'
 import {
@@ -174,6 +175,7 @@ export function characterPage(
       log: dossier !== undefined && r.sees(entity) ? dossier.log[locale] : null,
       facts: { ...factsOf(entity, r), ...(seats.length > 0 && { seats }) },
       chronicle: chronicleOf(entity, r),
+      ...debutOf(entity, r),
     },
   }
 }

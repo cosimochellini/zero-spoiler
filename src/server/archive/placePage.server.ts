@@ -10,6 +10,7 @@ import type {
 } from '~/lib/view/places'
 import type { DocumentHead, RecordView } from '~/lib/view/records'
 
+import { debutOf } from './debut.server'
 import { headFor, type HeadKeys } from './head.server'
 import {
   namedRegionsOf,
@@ -104,6 +105,7 @@ export function placePage(
       drawings: open ? drawingsOf(entity, r) : [],
       visits: open ? visitsOf(entity, r) : [],
       natives: open ? nativesFor(entity, r) : [],
+      ...debutOf(entity, r),
     },
   }
 }
@@ -124,6 +126,7 @@ function shipPage(entity: Entity, r: Reader): ShipPage {
       ...pageUnit(r),
       slot: r.slot(entity, shipOf),
       drawings: r.sees(entity) ? drawingsOf(entity, r) : [],
+      ...debutOf(entity, r),
     },
   }
 }

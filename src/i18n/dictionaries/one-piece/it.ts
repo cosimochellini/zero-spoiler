@@ -11,6 +11,7 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'onboarding.arcs': 'Saghe',
   'characters.sectionFogged': 'Saga nella nebbia',
   'kind.arc': 'Saga',
+  'debut.also': 'Altre prime apparizioni di questa saga',
   'places.allSagas': 'Tutte le saghe',
   'places.arc': 'Saga',
   'places.saga': 'Saga',
