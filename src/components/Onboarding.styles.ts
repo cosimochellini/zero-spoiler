@@ -284,9 +284,6 @@ export const styles = stylex.create({
     transitionTimingFunction: ease.out,
   },
   here: { borderColor: color.accent, borderWidth: rule.fine },
-  // Dimmed by the dashed border and the bare frame, not by opacity: the
-  // threshold under it is text the visitor needs to read.
-  fogged: { borderStyle: 'dashed', backgroundColor: 'transparent' },
   frame: { aspectRatio: '1', width: '100%' },
   arcFrame: { aspectRatio: '4 / 5', width: '100%' },
   name: {
@@ -298,7 +295,6 @@ export const styles = stylex.create({
     lineHeight: leading.heading,
     overflowWrap: 'anywhere',
   },
-  fogName: { color: color.muted },
   fact: {
     color: color.ink2,
     fontSize: text.xs,
@@ -312,12 +308,6 @@ export const styles = stylex.create({
     fontWeight: 700,
     lineHeight: leading.heading,
     overflowWrap: 'anywhere',
-  },
-  threshold: {
-    color: color.muted,
-    fontFamily: font.mono,
-    fontSize: text.xs,
-    lineHeight: leading.heading,
   },
 
   tail: {

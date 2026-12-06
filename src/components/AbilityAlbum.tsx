@@ -2,10 +2,10 @@ import * as stylex from '@stylexjs/stylex'
 import { type ReactElement, useDeferredValue, useId } from 'react'
 
 import { AbilityControls } from '~/components/AbilityControls'
-import { AbilityTile, FoggedAbilityTile } from '~/components/AbilityTile'
+import { AbilityTile } from '~/components/AbilityTile'
 import { FogBand, type FogTitles } from '~/components/FogBand'
+import { FogRun } from '~/components/FogRun'
 import { fogNote } from '~/components/fogWords'
-import { FoldedFog, type FoldWords } from '~/components/FoldedFog'
 import { PlateHead } from '~/components/PlateHead'
 import { matchesIn } from '~/components/recordMatches'
 import { SearchNoMatch, SearchResults } from '~/components/SearchField'
@@ -22,11 +22,7 @@ import {
   typeOf,
 } from '~/lib/search/abilityParams'
 import { foldName } from '~/lib/search/fold'
-import type {
-  AbilityBandView,
-  AbilitySheetView,
-  AbilityView,
-} from '~/lib/view/abilities'
+import type { AbilityBandView, AbilitySheetView } from '~/lib/view/abilities'
 
 const SERIES = 'hunter-x-hunter'
 
@@ -39,13 +35,12 @@ const ABILITY_FOG: FogTitles<typeof SERIES> = {
   one: 'abilities.foggedTitleOne',
 }
 
-/** What the page is built from: the sheet, the picks, the peek. */
+/** What the page is built from: the sheet and the picks. */
 export interface AbilityAlbumProps {
   /** `replace` for the query, so typing leaves no history entry per letter. */
   onParams: (next: AbilityParams, replace: boolean) => void
   /** The picks and the query, read from the address. */
   params: AbilityParams
-  peek: (handle: string) => Promise<AbilityView>
   sheet: AbilitySheetView
 }
 
@@ -67,7 +62,6 @@ export interface AbilityAlbumProps {
 export function AbilityAlbum({
   onParams,
   params: address,
-  peek,
   sheet: { bands, covered },
 }: AbilityAlbumProps): ReactElement {
   const fieldId = useId()
@@ -103,7 +97,6 @@ export function AbilityAlbum({
         onClear={() => {
           onParams(parseAbilityParams({ ...params, q: '' }), true)
         }}
-        peek={peek}
         shown={shown}
       />
     </div>
@@ -126,9 +119,7 @@ interface AbilityResultsProps extends Omit<AbilityFoldedProps, 'folded'> {
 
 /**
  * The plates and the fog band. While the query has no match they are folded
- * away behind the button that clears it and a line on what is under fog:
- * hidden rather than unmounted, so a lifted tile is still lifted once the
- * query is cleared.
+ * away behind the button that clears it and a line on what is under fog.
  */
 function AbilityResults({
   covered,
@@ -136,7 +127,6 @@ function AbilityResults({
   needle,
   noMatch,
   onClear,
-  peek,
   shown,
 }: AbilityResultsProps): ReactElement {
   const t = useSeriesOnlyT(SERIES)
@@ -157,7 +147,6 @@ function AbilityResults({
         fieldId={fieldId}
         folded={noMatch}
         needle={needle}
-        peek={peek}
         shown={shown}
       />
     </>
@@ -165,7 +154,7 @@ function AbilityResults({
 }
 
 /** The open plates, the covered abilities, and whether they fold away. */
-interface AbilityFoldedProps extends Pick<AbilityAlbumProps, 'peek'> {
+interface AbilityFoldedProps {
   covered: AbilitySheetView['covered']
   fieldId: string
   folded: boolean
@@ -174,15 +163,14 @@ interface AbilityFoldedProps extends Pick<AbilityAlbumProps, 'peek'> {
 }
 
 /**
- * The plates and the fog band themselves. On a phone the band folds to its
- * first row (`FoldedFog`, #1592).
+ * The plates and the fog band themselves, the covered abilities in it as one
+ * block (#1827).
  */
 function AbilityFolded({
   covered,
   fieldId,
   folded,
   needle,
-  peek,
   shown,
 }: AbilityFoldedProps): ReactElement {
   const t = useSeriesOnlyT(SERIES)
@@ -207,22 +195,7 @@ function AbilityFolded({
         t={t}
         words={ABILITY_FOG}
       >
-        <FoldedFog
-          count={covered.length}
-          id="fold-abilities"
-          words={foldWords(t)}
-        >
-          {covered.map((entry, at) => {
-            return (
-              <FoggedAbilityTile
-                key={`fog-${entry.handle}`}
-                covered={entry}
-                index={at}
-                peek={peek}
-              />
-            )
-          })}
-        </FoldedFog>
+        <FogRun covered={covered} />
       </FogBand>
     </SearchResults>
   )
@@ -272,17 +245,6 @@ function AbilityPlate({
       )}
     </section>
   )
-}
-
-/** What the fog band's fold says on a phone (#1592). */
-function foldWords(t: Translate<typeof SERIES>): FoldWords {
-  return {
-    more: (count) =>
-      count === 1 ?
-        t('abilities.foldMoreOne')
-      : t('abilities.foldMore', { count }),
-    open: t('abilities.unfold'),
-  }
 }
 
 /** How many abilities a plate holds. One and many are two sentences. */

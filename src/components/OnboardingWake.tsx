@@ -6,11 +6,13 @@ import {
   useState,
 } from 'react'
 
-import { FogCard, OpenCard } from '~/components/DemoCards'
+import { OpenCard } from '~/components/DemoCards'
 import { type DialPoint, dialSees } from '~/components/dial'
+import { FogRun } from '~/components/FogRun'
 import { styles } from '~/components/Onboarding.styles'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import { useBookmarkSeries } from '~/lib/progress/BookmarkContext'
+import { thresholdIn } from '~/lib/progress/spoiler'
 import type {
   CoveredRecord,
   DemoDrawings,
@@ -105,7 +107,10 @@ interface ShelfProps {
   wide?: boolean
 }
 
-/** One shelf of the preview: a title and a grid of cards. */
+/**
+ * One shelf of the preview: a title, a grid of the cards the dial has
+ * reached, and the rest as one block of fog (#1827).
+ */
 function Shelf({
   entries,
   drawings,
@@ -115,6 +120,8 @@ function Shelf({
   title,
   wide = false,
 }: ShelfProps): ReactElement {
+  const fogged = entries.filter((entry) => !dialSees(point, entry))
+
   return (
     <section {...stylex.props(styles.shelf)}>
       <h2 {...stylex.props(styles.shelfTitle)}>{title}</h2>
@@ -123,24 +130,22 @@ function Shelf({
         {...stylex.props(styles.grid, wide && styles.wideGrid)}
       >
         {entries.map((entry) => {
-          return (
-            <li key={entry.id}>
-              {dialSees(point, entry) ?
+          return dialSees(point, entry) ?
+              <li key={entry.id}>
                 <OpenCard
                   drawings={drawings[entry.id] ?? []}
                   entry={entry}
                   here={entry.id === here}
                   point={point}
                 />
-              : <FogCard
-                  entry={entry}
-                  point={point}
-                />
-              }
-            </li>
-          )
+              </li>
+            : null
         })}
       </ul>
+      <FogRun
+        covered={fogged}
+        mode={point.mode}
+      />
     </section>
   )
 }
@@ -151,7 +156,10 @@ interface TailProps {
   tail: CoveredRecord[]
 }
 
-/** The covered records past the demo, and how many there are; none, nothing. */
+/**
+ * The covered records past the demo: how many there are, and the first few
+ * thresholds among those the server sent. None, nothing.
+ */
 function Tail({ fogged, point, tail }: TailProps): null | ReactElement {
   const t = useSeriesT()
 
@@ -170,21 +178,11 @@ function Tail({ fogged, point, tail }: TailProps): null | ReactElement {
       >
         {t('onboarding.tailTitle')}
       </h2>
-      <p {...stylex.props(styles.hint)}>
-        {t('onboarding.tail', { count: fogged })}
-      </p>
-      <ul {...stylex.props(styles.grid)}>
-        {tail.map((covered) => {
-          return (
-            <li key={covered.handle}>
-              <FogCard
-                entry={covered}
-                point={point}
-              />
-            </li>
-          )
-        })}
-      </ul>
+      <FogRun
+        count={fogged}
+        mode={point.mode}
+        thresholds={tail.map((covered) => thresholdIn(covered, point.mode))}
+      />
     </section>
   )
 }

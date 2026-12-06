@@ -36,7 +36,7 @@ export const itDictionary: Dictionary = {
     'Di una voce nella nebbia vedi solo da quale episodio diventa visibile. Oltre il segnalibro, le pagine della serie non ne contengono né il nome, né il disegno, né il testo.',
   'hub.tour.anyway.title': 'Mostra comunque',
   'hub.tour.anyway.body':
-    'Puoi aprire a mano una sola voce. Le altre restano nella nebbia e il segnalibro non si sposta.',
+    'Nella pagina di una voce puoi aprirla a mano. Le altre restano nella nebbia e il segnalibro non si sposta.',
   'hub.tour.grows.title': 'Ogni voce segue il segnalibro',
   'hub.tour.grows.body':
     'Ruolo, affiliazione, taglia e disegno cambiano quando arrivi al cambiamento. Prima vedi la versione che conosci.',
@@ -76,8 +76,6 @@ export const itDictionary: Dictionary = {
   'onboarding.cast': 'Personaggi',
   'onboarding.tryHint':
     'Apri una voce per vederne la pagina a questo punto. Il segnalibro non viene salvato.',
-  'onboarding.tail':
-    'Altre {count} voci restano nella nebbia finché il segnalibro non le raggiunge.',
 
   'trial.episode':
     'Stai provando l’episodio {threshold}. Non viene salvato niente.',
@@ -180,6 +178,18 @@ export const itDictionary: Dictionary = {
   'veil.peekFailed': 'Caricamento non riuscito. Riprova.',
   'veil.entry': 'Voce nella nebbia',
 
+  'fog.run': 'Altre {count} voci più avanti nella storia',
+  'fog.runOne': 'Un’altra voce più avanti nella storia',
+  'fog.next.episode': 'le prossime agli episodi {list}',
+  'fog.next.season': 'le prossime a {list}',
+  'fog.next.chapter': 'le prossime ai capitoli {list}',
+  'fog.next.book': 'le prossime {list}',
+  'fog.nextOne.episode': 'la prossima all’episodio {list}',
+  'fog.nextOne.season': 'la prossima a {list}',
+  'fog.nextOne.chapter': 'la prossima al capitolo {list}',
+  'fog.nextOne.book': 'la prossima {list}',
+  'fog.at.book': 'al libro {book}, capitolo {chapter}',
+
   'chart.opensAt.episode': 'Episodio {threshold}',
   'chart.opensAt.season': '{threshold}',
   'chart.opensAt.chapter': 'Capitolo {threshold}',
@@ -204,7 +214,7 @@ export const itDictionary: Dictionary = {
   'faq.bookmarkQ': 'Dove viene salvato il segnalibro?',
   'faq.peekQ': 'Posso vedere una voce nascosta?',
   'faq.peekA':
-    'Sì. Nelle altre pagine della wiki premi “Mostra comunque”. La scelta non viene salvata e le altre voci restano nella nebbia.',
+    'Sì. Nella pagina della voce premi “Mostra comunque”. Gli elenchi raccolgono le voci nella nebbia in un solo blocco, senza un pulsante per ciascuna. La scelta non viene salvata e le altre voci restano nella nebbia.',
 
   'legal.title': 'Note legali',
   'legal.pageTitle': 'Note legali | Zero Spoiler',

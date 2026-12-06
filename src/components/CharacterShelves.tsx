@@ -131,7 +131,7 @@ function Shelves({
     )
   }
 
-  // The next arc under fog keeps its covered tiles. Every shelf after it
+  // The next arc under fog keeps its block of fog. Every shelf after it
   // with nothing open is drawn as its head alone, which already says how
   // many it holds and from when (#1379): a phone was scrolling eighty screens
   // of fog at an early bookmark. A shelf with an open character is always

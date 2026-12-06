@@ -75,7 +75,6 @@ export function FillerGuide({ page, peek }: FillerGuideProps): ReactElement {
           <FillerCatalogue
             groups={groups}
             mode={mode}
-            peek={peek}
           />
         </CatalogueSection>
       </div>

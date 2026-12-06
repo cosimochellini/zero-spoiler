@@ -13,9 +13,9 @@ import type { AbilityParams } from '~/lib/search/abilityParams'
 import type { AbilitySheetView } from '~/lib/view/abilities'
 import {
   ability,
+  at,
   coveredRecord,
   openEntryLinks,
-  peekPending,
   untypedAbility,
 } from '~/test/fixtures'
 import { renderUnderSeries, seriesRouter } from '~/test/providers'
@@ -63,7 +63,6 @@ async function renderAlbum(
     <AbilityAlbum
       onParams={onParams}
       params={params}
-      peek={peekPending()}
       sheet={SHEET}
     />,
     {
@@ -88,7 +87,6 @@ function Held({ sheet }: HeldProps): ReactElement {
     <AbilityAlbum
       onParams={setParams}
       params={params}
-      peek={peekPending()}
       sheet={sheet}
     />
   )
@@ -128,14 +126,19 @@ describe('AbilityAlbum', () => {
     )
   })
 
-  it('says only a number and a threshold under the fog, never a type', async () => {
+  it('says the covered abilities as one block: a count and a threshold, never a type', async () => {
     await renderAlbum()
     const fog = screen.getByRole('region', { name: '2 under fog' })
 
-    expect(within(fog).getByText('Ability 01')).toBeInTheDocument()
-    expect(within(fog).getByText('Ability 02')).toBeInTheDocument()
+    expect(
+      within(fog).getByText(
+        '2 more entries later in the story · next at episode 1089',
+      ),
+    ).toBeInTheDocument()
     expect(fog).not.toHaveTextContent('Enhancer')
+    expect(fog).not.toHaveTextContent('Entry under fog')
     expect(within(fog).queryAllByRole('link')).toStrictEqual([])
+    expect(within(fog).queryAllByRole('listitem')).toStrictEqual([])
   })
 
   it('finds an ability by a user, and shows that user', async () => {
@@ -205,15 +208,18 @@ describe('AbilityAlbum', () => {
 
 /** The album with nothing open and `count` abilities under fog. */
 function fogAlbum(count: number): ReactElement {
-  const covered = Array.from({ length: count }, (_, at) =>
-    coveredRecord({ handle: `hxh-${String(at)}`, kind: 'ability' }),
+  const covered = Array.from({ length: count }, (_, index) =>
+    coveredRecord({
+      handle: `hxh-${String(index)}`,
+      kind: 'ability',
+      ...at(100 + index),
+    }),
   )
 
   return (
     <AbilityAlbum
       onParams={vi.fn<(next: AbilityParams, replace: boolean) => void>()}
       params={{}}
-      peek={peekPending()}
       sheet={{ bands: [], covered, filed: count }}
     />
   )
@@ -228,59 +234,29 @@ async function renderFog(count: number, locale: Locale = 'en'): Promise<void> {
   })
 }
 
-describe('AbilityAlbum on a phone', () => {
-  it('folds the fog band to its first row, saying how many are left for two and for three across', async () => {
+describe('AbilityAlbum under a long fog', () => {
+  it('draws no tile for a covered ability, only how many and the next three thresholds', async () => {
     await renderFog(28)
 
     const band = screen.getByRole('region', { name: '28 under fog' })
-    const list = within(band).getByRole('list')
-    const expand = within(band).getByRole('button', { name: 'Expand' })
 
-    // Every tile stays on the page: the fold is CSS, and below 40rem only.
-    expect(within(list).getAllByRole('listitem')).toHaveLength(28)
-    expect(expand).toHaveAttribute('aria-controls', list.id)
-    expect(expand).toHaveAccessibleDescription(
-      /^And 26 more under fog\s*And 25 more under fog$/u,
+    expect(band).toHaveTextContent(
+      '28 more entries later in the story · next at episodes 100, 101, 102',
     )
+    expect(within(band).queryAllByRole('listitem')).toStrictEqual([])
+    expect(
+      within(band).queryAllByRole('button', { name: /Show/u }),
+    ).toStrictEqual([])
   })
 
-  it('says one more in the feminine in Italian', async () => {
+  it('says it in Italian', async () => {
     await renderFog(3, 'it')
 
-    expect(screen.getByText('E un’altra nella nebbia')).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Espandi' })).toBeInTheDocument()
-  })
-
-  it('says "E altre" for many in Italian', async () => {
-    await renderFog(5, 'it')
-
-    expect(screen.getByText('E altre 3 nella nebbia')).toBeInTheDocument()
-  })
-
-  it('leaves a band alone when its first row holds it all', async () => {
-    await renderFog(2)
-
     expect(
-      screen.queryByRole('button', { name: 'Expand' }),
-    ).not.toBeInTheDocument()
-  })
-
-  it('unfolds the band when Expand is pressed', async () => {
-    const user = userEvent.setup()
-    await renderFog(5)
-
-    const tiles = within(screen.getByRole('list')).getAllByRole('listitem')
-
-    // Folded, a tile past the first row hides itself by its rank.
-    expect(tiles[2]?.className).not.toBe(tiles[1]?.className)
-
-    await user.click(screen.getByRole('button', { name: 'Expand' }))
-
-    expect(tiles[2]?.className).toBe(tiles[1]?.className)
-    expect(
-      screen.queryByRole('button', { name: 'Expand' }),
-    ).not.toBeInTheDocument()
-    expect(screen.queryByText(/more under fog/u)).not.toBeInTheDocument()
+      screen.getByText(
+        'Altre 3 voci più avanti nella storia · le prossime agli episodi 100, 101, 102',
+      ),
+    ).toBeInTheDocument()
   })
 })
 
@@ -290,8 +266,7 @@ describe('AbilityAlbum from the server', () => {
     series: HUNTER_X_HUNTER_SERIES,
   }
 
-  it('draws the band folded and hydrates it as drawn', async () => {
-    // The server's page: the band comes folded, as a fresh visit finds it.
+  it('sends the block and no covered tile, and hydrates it as drawn', async () => {
     const markup = serverMarkup(
       <RouterProvider router={await seriesRouter(fogAlbum(5), AT)} />,
     )
@@ -305,15 +280,11 @@ describe('AbilityAlbum from the server', () => {
       container.remove()
     })
 
-    const tiles = within(container).getAllByRole('listitem')
+    expect(container).toHaveTextContent(
+      '5 more entries later in the story · next at episodes 100, 101, 102',
+    )
+    expect(container).not.toHaveTextContent('Entry under fog')
 
-    expect(
-      within(container).getByRole('button', { name: 'Expand' }),
-    ).toBeInTheDocument()
-    expect(tiles[2]?.className).not.toBe(tiles[1]?.className)
-
-    // Hydrated with the fold memory as a page load leaves it (empty), the
-    // browser draws the same: no mismatch, so nothing is drawn again.
     const errors = vi.spyOn(console, 'error').mockImplementation(() => {
       // Silenced: the test reads it.
     })
@@ -331,9 +302,6 @@ describe('AbilityAlbum from the server', () => {
 
     expect(recovered).not.toHaveBeenCalled()
     expect(errors).not.toHaveBeenCalled()
-    expect(
-      within(container).getByRole('button', { name: 'Expand' }),
-    ).toBeInTheDocument()
   })
 })
 
@@ -360,7 +328,6 @@ describe('AbilityAlbum with nothing open', () => {
       <AbilityAlbum
         onParams={vi.fn<(next: AbilityParams, replace: boolean) => void>()}
         params={{ q: 'rock' }}
-        peek={peekPending()}
         sheet={NONE_OPEN}
       />,
       { path: '/hunter-x-hunter/en/abilities', series: HUNTER_X_HUNTER_SERIES },

@@ -27,10 +27,8 @@ Hunter) the reader has reached, and reading one in full.
   (`AbilityAlbum.tsx`).
 - A fruit's eater has its own fog: knowing the fruit is not knowing who ate it
   (`fruits/$id.tsx`).
-- Below 40rem each group's fog tiles fold to their first row, and so does the
-  abilities page's fog band (#1592); the fold hides tiles already on the page
-  and says only how many (`FoldedFog.tsx`). Back and Forward bring each fold
-  back as it was left (`foldMemory.ts`), so the page keeps its height and Back
-  lands on the same tile.
+- A group's covered fruits, and the abilities page's fog band, are one block
+  each with no tile in the HTML: how many and the next thresholds
+  (`FogRun.tsx`, #1827). It replaced the phone fold of #1592.
 
 **Open points:** none recorded.

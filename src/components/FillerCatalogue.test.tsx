@@ -3,8 +3,8 @@ import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
 import type { FillerGroup, FillerRowView, FillerSlot } from '~/lib/view/filler'
-import { at, peekPending, spyPeek } from '~/test/fixtures'
-import { ep, renderWithProviders, settle } from '~/test/providers'
+import { at } from '~/test/fixtures'
+import { ep, renderWithProviders } from '~/test/providers'
 
 import { FillerCatalogue } from './FillerCatalogue'
 import { FillerRanges } from './FillerRanges'
@@ -65,61 +65,49 @@ const groups: FillerGroup[] = [
 ]
 
 describe('FillerCatalogue', () => {
-  it('prints an open row, and a covered one by its number and kind only', () => {
+  it('prints an open row, and each stretch of covered rows as one block', () => {
     renderWithProviders(
       <FillerCatalogue
         groups={groups}
         mode="episode"
-        peek={peekPending()}
       />,
       { bookmark: ep(60) },
     )
 
     expect(screen.getByText(apis.title)).toBeInTheDocument()
     expect(screen.getByText('Warship Island')).toBeInTheDocument()
-    expect(screen.getByText('EP 61')).toBeInTheDocument()
-    expect(screen.getByText('Mixed')).toBeInTheDocument()
-    // The covered row's title is the one label every covered entry shares.
-    expect(screen.getAllByText('Entry under fog')).toHaveLength(3)
+    // A covered row is no row of its own: its stretch is one block (#1827).
+    expect(
+      screen.getByText('1 more entry later in the story · next at episode 61'),
+    ).toBeInTheDocument()
+    expect(screen.queryByText('EP 61')).not.toBeInTheDocument()
+    expect(screen.queryByText('Entry under fog')).not.toBeInTheDocument()
     expect(screen.getByText('After EP 60')).toBeInTheDocument()
     expect(screen.getByText('· 2001', { exact: false })).toBeInTheDocument()
     expect(document.querySelector('#ep-54')).not.toBeNull()
+    // The block keeps each covered row's anchor, for the skip ranges' links.
+    expect(document.querySelector('#ep-61')).not.toBeNull()
   })
 
-  it('asks before it lifts a covered row, and sends for that row alone', async () => {
-    const user = userEvent.setup()
-    const { asked, peek } = spyPeek({ ...film, title: 'A later film' })
+  it('has no button to lift a covered row', () => {
     renderWithProviders(
       <FillerCatalogue
         groups={groups}
         mode="episode"
-        peek={peek}
       />,
       { bookmark: ep(60) },
     )
-    const row = screen.getByRole('button', {
-      name: 'Under fog until episode 61. Show anyway',
-    })
 
-    await user.click(row)
-
-    expect(row).toHaveAccessibleName('Show it anyway? Yes, show')
-    expect(asked).toStrictEqual([])
-    expect(screen.queryByText('A later film')).not.toBeInTheDocument()
-
-    await user.click(row)
-    await settle()
-
-    expect(asked).toStrictEqual(['1'])
-    expect(screen.getByText('A later film', { exact: false })).toBeVisible()
+    expect(
+      screen.queryByRole('button', { name: /Show/u }),
+    ).not.toBeInTheDocument()
   })
 
-  it('opens the reader’s saga only, and folds covered rows in a row', () => {
+  it('opens the reader’s saga only, and says covered rows in a row as one block', () => {
     renderWithProviders(
       <FillerCatalogue
         groups={groups}
         mode="episode"
-        peek={peekPending()}
       />,
       { bookmark: ep(60) },
     )
@@ -130,13 +118,17 @@ describe('FillerCatalogue', () => {
       false,
     ])
     expect(screen.getByText('3 entries')).toBeInTheDocument()
-    expect(screen.getByText('2 entries under fog')).toBeInTheDocument()
+    expect(
+      screen.getByText(
+        '2 more entries later in the story · next at episodes 196, 197',
+      ),
+    ).toBeInTheDocument()
     expect(screen.getByText('Skypiea')).toBeInTheDocument()
   })
 })
 
 describe('FillerCatalogue, reached at a row', () => {
-  it('opens the folded saga and fog a `#ep-N` address points into', () => {
+  it('opens the folded saga a `#ep-N` address points into', () => {
     location.hash = '#ep-197'
     // jsdom does not lay out, so it has no scrollIntoView to call.
     Object.defineProperty(Element.prototype, 'scrollIntoView', {
@@ -147,7 +139,6 @@ describe('FillerCatalogue, reached at a row', () => {
       <FillerCatalogue
         groups={groups}
         mode="episode"
-        peek={peekPending()}
       />,
       { bookmark: ep(60) },
     )
@@ -164,7 +155,7 @@ describe('FillerCatalogue, reached at a row', () => {
     }
     location.hash = ''
 
-    expect(folds).toStrictEqual([true, true])
+    expect(folds).toStrictEqual([true])
   })
 })
 

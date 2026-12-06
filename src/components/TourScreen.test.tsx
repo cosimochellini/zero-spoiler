@@ -82,11 +82,11 @@ const SERIES = [
   },
 ]
 
-async function showAt(
+function renderAt(
   key: TourStep['key'],
   point: number,
   onPoint = vi.fn<(value: number) => void>(),
-): Promise<HTMLElement> {
+): void {
   renderWithProviders(
     <TourScreen
       load={loadTOUR}
@@ -97,28 +97,55 @@ async function showAt(
     />,
     { path: '/en' },
   )
+}
+
+async function showAt(
+  key: TourStep['key'],
+  point: number,
+  onPoint = vi.fn<(value: number) => void>(),
+): Promise<HTMLElement> {
+  renderAt(key, point, onPoint)
   return screen.findByRole('list')
 }
 
 describe('TourScreen', () => {
-  it('opens what the point has reached and covers the rest by its episode', async () => {
+  it('opens what the point has reached and covers the rest as one block', async () => {
     const grid = within(await showAt('bookmark', 5))
 
     expect(grid.getByText('ADA')).toBeInTheDocument()
     expect(grid.getByText('BEA')).toBeInTheDocument()
-    expect(grid.queryByText('CLEO')).not.toBeInTheDocument()
-    expect(grid.getByText('EP 9')).toBeInTheDocument()
+    expect(grid.getAllByRole('listitem')).toHaveLength(2)
+    expect(screen.queryByText('CLEO')).not.toBeInTheDocument()
+    expect(
+      screen.getByText('1 more entry later in the story · next at episode 9'),
+    ).toBeInTheDocument()
   })
 
-  it('opens one covered card by hand, and only that one', async () => {
-    const grid = within(await showAt('anyway', 1))
+  it('opens the next entry by hand on its own page, and only that one', async () => {
+    renderAt('anyway', 1)
 
-    fireEvent.click(grid.getByRole('button', { name: 'Show' }))
+    const show = await screen.findByRole('button', { name: 'Show' })
 
-    expect(grid.getByText('BEA')).toBeInTheDocument()
-    expect(grid.getByText('Opened by hand')).toBeInTheDocument()
-    expect(grid.queryByText('CLEO')).not.toBeInTheDocument()
-    expect(grid.queryByRole('button')).not.toBeInTheDocument()
+    expect(screen.getByText('A character under fog')).toBeInTheDocument()
+    expect(screen.getByText('EP 5')).toBeInTheDocument()
+    expect(screen.queryByText('BEA')).not.toBeInTheDocument()
+
+    fireEvent.click(show)
+
+    expect(screen.getByText('BEA')).toBeInTheDocument()
+    expect(screen.getByText('Opened by hand')).toBeInTheDocument()
+    expect(screen.queryByText('CLEO')).not.toBeInTheDocument()
+    expect(
+      screen.queryByRole('button', { name: 'Show' }),
+    ).not.toBeInTheDocument()
+  })
+
+  it('says the Nen abilities under fog as one block', async () => {
+    await showAt('bonds', 1)
+
+    expect(
+      screen.getByText('1 more entry later in the story · next at episode 30'),
+    ).toBeInTheDocument()
   })
 
   it('hands the slider’s episode to the tour', async () => {

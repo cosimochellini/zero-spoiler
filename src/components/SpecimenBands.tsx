@@ -10,7 +10,8 @@ import { AlbumGroups } from '~/components/AlbumGroups'
 import { AlbumNoMatch } from '~/components/AlbumNoMatch'
 import { LoadFailed } from '~/components/BookmarkSkeleton'
 import { FogBand } from '~/components/FogBand'
-import { OpenTiles, PlateFog } from '~/components/FruitTile'
+import { FogRun } from '~/components/FogRun'
+import { OpenTiles } from '~/components/FruitTile'
 import { PlateHead } from '~/components/PlateHead'
 import { matchesIn } from '~/components/recordMatches'
 import { SearchResults } from '~/components/SearchField'
@@ -312,10 +313,7 @@ function Plate({
         t={t}
         words={FRUIT_FOG}
       >
-        <PlateFog
-          band={band}
-          peek={peek}
-        />
+        <FogRun covered={band.covered} />
       </FogBand>
     </section>
   )

@@ -3,9 +3,10 @@ import type { ReactElement } from 'react'
 
 import { CharacterCrest } from '~/components/CharacterCrest'
 import { type DialPoint, dialSees, latestStep } from '~/components/dial'
+import { FogRun } from '~/components/FogRun'
 import { styles } from '~/components/TourScreen.styles'
 import { useT } from '~/i18n/LocaleContext'
-import type { CoveredRecord, Drawing } from '~/lib/view/records'
+import type { Drawing } from '~/lib/view/records'
 import type { TourCard, TourView } from '~/lib/view/tour'
 import type { TourStep } from '~/lib/view/tourSteps'
 import { settleStyles } from '~/styles/settle'
@@ -27,45 +28,32 @@ export interface ViewProps {
 
 /**
  * The cards of the demo at the point: the bookmark step opens them as it
- * scrolls, the fog step sets the covered ones forward, and the Show anyway
- * step offers to open the first covered one by hand.
+ * scrolls, and the fog step sets the covered ones, one block under the open
+ * cards as on every list (#1827), forward.
  */
-export function GridView({
-  at,
-  onOpen,
-  opened,
-  step,
-  tour,
-}: ViewProps): ReactElement {
+export function GridView({ at, step, tour }: ViewProps): ReactElement {
   const t = useT()
-  // Show anyway offers the first card the point has not reached, once.
-  const offered =
-    opened === null && step.key === 'anyway' ?
-      tour.cast.find((card) => !dialSees(at, card))?.id
-    : undefined
+  const fogged = tour.cast.filter((card) => !dialSees(at, card))
 
   return (
     <>
       <ul {...stylex.props(styles.grid)}>
-        {tour.cast.map((card) => (
-          <li key={card.id}>
-            <GridCard
-              at={at}
-              card={card}
-              dim={step.key === 'fog'}
-              onOpen={
-                card.id === offered ?
-                  () => {
-                    onOpen(card.id)
-                    focusOpened(card.id)
-                  }
-                : null
-              }
-              opened={step.key === 'anyway' && card.id === opened}
-            />
-          </li>
-        ))}
+        {tour.cast.map((card) =>
+          dialSees(at, card) ?
+            <li key={card.id}>
+              <OpenCard
+                at={at}
+                card={card}
+                dim={step.key === 'fog'}
+              />
+            </li>
+          : null,
+        )}
       </ul>
+      <FogRun
+        covered={fogged}
+        mode="episode"
+      />
       {step.key === 'fog' && (
         <p {...stylex.props(styles.note)}>
           {t('hub.tour.past', { count: tour.fogged, last: tour.lastEpisode })}
@@ -75,81 +63,75 @@ export function GridView({
   )
 }
 
-interface GridCardProps {
+interface OpenCardProps {
   at: DialPoint
   card: TourCard
   dim: boolean
-  onOpen: (() => void) | null
-  opened: boolean
 }
 
-/** A card in the grid: open with its drawing and name, or under fog. */
-function GridCard({
-  at,
-  card,
-  dim,
-  onOpen,
-  opened,
-}: GridCardProps): ReactElement {
-  const t = useT()
-  if (opened || dialSees(at, card)) {
-    return (
-      <OpenCard
-        at={at}
-        card={card}
-        dim={dim}
-        opened={opened}
-      />
-    )
-  }
+/** An open card: its drawing at the point and its name. */
+function OpenCard({ at, card, dim }: OpenCardProps): ReactElement {
   return (
-    <div {...stylex.props(styles.card, styles.fogged)}>
-      <span {...stylex.props(styles.crest)}>
-        <CharacterCrest />
-        {onOpen !== null && (
-          <button
-            onClick={onOpen}
-            type="button"
-            {...stylex.props(styles.reveal)}
-          >
-            {t('veil.revealShort')}
-          </button>
-        )}
-      </span>
-      <span {...stylex.props(styles.mono, styles.threshold)}>
-        {t(EPISODE, { threshold: card.revealedAtEpisode })}
-      </span>
-    </div>
-  )
-}
-
-type OpenCardProps = Omit<GridCardProps, 'onOpen'>
-
-/** An open card: its drawing at the point, its name, and if opened by hand, so. */
-function OpenCard({ at, card, dim, opened }: OpenCardProps): ReactElement {
-  const t = useT()
-
-  return (
-    <div
-      // The card opened by hand can take the focus its button had.
-      id={opened ? openedId(card.id) : undefined}
-      tabIndex={opened ? -1 : undefined}
-      {...stylex.props(
-        styles.card,
-        settleStyles.band,
-        dim && styles.quiet,
-        opened && styles.lifted,
-      )}
-    >
+    <div {...stylex.props(styles.card, settleStyles.band, dim && styles.quiet)}>
       <span {...stylex.props(styles.crest)}>
         <Crest visual={latestStep(card.drawings, at)} />
       </span>
       <span {...stylex.props(styles.cardName)}>{card.name}</span>
-      {opened && (
-        <span {...stylex.props(styles.mono, styles.accent)}>
-          {t('hub.tour.anywayDone')}
-        </span>
-      )}
+    </div>
+  )
+}
+
+/**
+ * Show anyway, where it is: on an entry's own page. The first card the point
+ * has not reached, large, as its page draws it under fog, with the button
+ * that opens it by hand; once opened, its drawing, its name and so.
+ */
+export function AnywayView({
+  at,
+  onOpen,
+  opened,
+  tour,
+}: ViewProps): null | ReactElement {
+  const t = useT()
+  const card = tour.cast.find((each) => !dialSees(at, each))
+  if (card === undefined) {
+    return null
+  }
+  const open = opened === card.id
+
+  return (
+    <div
+      // The card opened by hand takes the focus its button had.
+      id={open ? openedId(card.id) : undefined}
+      tabIndex={open ? -1 : undefined}
+      {...stylex.props(styles.focus)}
+    >
+      <span {...stylex.props(styles.focusCrest, styles.crest)}>
+        {open ?
+          <Crest visual={latestStep(card.drawings, at)} />
+        : <Reveal
+            onOpen={() => {
+              onOpen(card.id)
+              focusOpened(card.id)
+            }}
+          />
+        }
+      </span>
+      <div {...stylex.props(styles.facts)}>
+        <p {...stylex.props(styles.focusName)}>
+          {open ? card.name : t('character.foggedName')}
+        </p>
+        <p
+          {...stylex.props(
+            styles.mono,
+            open ? styles.accent : styles.threshold,
+          )}
+        >
+          {open ?
+            t('hub.tour.anywayDone')
+          : t(EPISODE, { threshold: card.revealedAtEpisode })}
+        </p>
+      </div>
     </div>
   )
 }
@@ -253,18 +235,15 @@ export function BondsView({ at, tour }: ViewProps): ReactElement {
       <h3 {...stylex.props(styles.mono, styles.groupName)}>
         {t('hub.tour.nen')}
       </h3>
-      <ul {...stylex.props(styles.covered)}>
-        {tour.covered.map((covered) => (
-          <li key={covered.handle}>
-            <CoveredChip covered={covered} />
-          </li>
-        ))}
-      </ul>
+      <FogRun
+        covered={tour.covered}
+        mode="episode"
+      />
     </div>
   )
 }
 
-type OwnerProps = Pick<GridCardProps, 'at' | 'card'>
+type OwnerProps = Pick<OpenCardProps, 'at' | 'card'>
 
 /** Whose list it is: named once the point reaches them, under fog before. */
 function Owner({ at, card }: OwnerProps): ReactElement {
@@ -285,21 +264,25 @@ function Owner({ at, card }: OwnerProps): ReactElement {
   )
 }
 
-interface CoveredChipProps {
-  covered: CoveredRecord
+interface RevealProps {
+  onOpen: () => void
 }
 
-/** A record past the demo: "Entry under fog" and where it opens. */
-function CoveredChip({ covered }: CoveredChipProps): ReactElement {
+/** The bare seal and the Show button over it, which hands its focus on. */
+function Reveal({ onOpen }: RevealProps): ReactElement {
   const t = useT()
 
   return (
-    <div {...stylex.props(styles.chip)}>
-      <span {...stylex.props(styles.fact)}>{t('veil.entry')}</span>
-      <span {...stylex.props(styles.mono, styles.threshold)}>
-        {t(EPISODE, { threshold: covered.revealedAtEpisode })}
-      </span>
-    </div>
+    <>
+      <CharacterCrest />
+      <button
+        onClick={onOpen}
+        type="button"
+        {...stylex.props(styles.reveal)}
+      >
+        {t('veil.revealShort')}
+      </button>
+    </>
   )
 }
 

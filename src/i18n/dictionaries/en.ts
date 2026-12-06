@@ -49,7 +49,7 @@ export const enDictionary = {
     'Of an entry under fog you see only where it opens. Past your bookmark, a series’ pages do not even contain its name, drawing or text.',
   'hub.tour.anyway.title': 'Show anyway',
   'hub.tour.anyway.body':
-    'You can open a single entry by hand. The others stay under fog, and your bookmark does not move.',
+    'On an entry’s own page you can open it by hand. The others stay under fog, and your bookmark does not move.',
   'hub.tour.grows.title': 'Each entry follows your bookmark',
   'hub.tour.grows.body':
     'Role, affiliation, bounty and drawing change when you reach the change. Until then you see the version you know.',
@@ -88,8 +88,6 @@ export const enDictionary = {
   'onboarding.cast': 'Characters',
   'onboarding.tryHint':
     'Open an entry to see its page at this point. Your bookmark is not saved.',
-  'onboarding.tail':
-    '{count} more entries stay under fog until your bookmark reaches them.',
 
   'trial.episode': 'Trying episode {threshold}. Nothing is saved.',
   'trial.chapter': 'Trying chapter {threshold}. Nothing is saved.',
@@ -188,6 +186,18 @@ export const enDictionary = {
   'veil.peekFailed': 'Could not load it. Try again.',
   'veil.entry': 'Entry under fog',
 
+  'fog.run': '{count} more entries later in the story',
+  'fog.runOne': '1 more entry later in the story',
+  'fog.next.episode': 'next at episodes {list}',
+  'fog.next.season': 'next at {list}',
+  'fog.next.chapter': 'next at chapters {list}',
+  'fog.next.book': 'next at {list}',
+  'fog.nextOne.episode': 'next at episode {list}',
+  'fog.nextOne.season': 'next at {list}',
+  'fog.nextOne.chapter': 'next at chapter {list}',
+  'fog.nextOne.book': 'next at {list}',
+  'fog.at.book': 'book {book}, chapter {chapter}',
+
   'chart.opensAt.episode': 'Episode {threshold}',
   'chart.opensAt.season': '{threshold}',
   'chart.opensAt.chapter': 'Chapter {threshold}',
@@ -211,7 +221,7 @@ export const enDictionary = {
   'faq.bookmarkQ': 'Where is my bookmark stored?',
   'faq.peekQ': 'Can I see a hidden entry?',
   'faq.peekA':
-    'Yes. On the other pages of the wiki, press “Show anyway” on it. The choice is not saved, and every other entry stays under fog.',
+    'Yes. On the entry’s own page, press “Show anyway”. Lists gather the entries under fog in one block, with no button for each. The choice is not saved, and every other entry stays under fog.',
 
   'legal.title': 'Legal notice',
   'legal.pageTitle': 'Legal notice | Zero Spoiler',

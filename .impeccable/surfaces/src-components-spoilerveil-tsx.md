@@ -25,6 +25,9 @@ it on purpose.
   it covers (`FogTile.tsx`).
 - A fog band stays on the page when nothing is covered, and says so
   (`FogBand.tsx`).
+- A run of covered entries in a list is one block, `FogRun`, with no tile in
+  the HTML: its count and next thresholds only (#1827). Show anyway is on a
+  record's own page and on single covered entries such as a map stop.
 - The blur under a veil is not animated (`SpoilerVeil.tsx`).
 
 **Open points:**

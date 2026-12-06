@@ -171,8 +171,16 @@ describe('LandingPage', () => {
     ).toBeInTheDocument()
     expect(screen.getAllByText('Romance Dawn')).toHaveLength(2)
     expect(screen.queryByText('Roronoa Zoro')).not.toBeInTheDocument()
-    expect(screen.getByText('Under fog until episode 2')).toBeInTheDocument()
-    expect(screen.getAllByText('Entry under fog').length).toBeGreaterThan(0)
+    // What the dial has not reached is one block per shelf (#1827).
+    expect(
+      screen.getByText('1 more entry later in the story · next at episode 2'),
+    ).toBeInTheDocument()
+    expect(
+      screen.getByText(
+        '900 more entries later in the story · next at episode 1089',
+      ),
+    ).toBeInTheDocument()
+    expect(screen.queryByText('Entry under fog')).not.toBeInTheDocument()
     expect(screen.queryByText('Spoiler')).not.toBeInTheDocument()
 
     const dial = screen.getByRole('slider', { name: 'Point in the story' })
@@ -186,7 +194,9 @@ describe('LandingPage', () => {
     fireEvent.change(dial, { target: { value: '3' } })
 
     expect(screen.getByText('Straw Hat Pirates')).toBeInTheDocument()
-    expect(screen.getByText('900 more entries', { exact: false })).toBeVisible()
+    expect(
+      screen.queryByText('1 more entry later in the story', { exact: false }),
+    ).not.toBeInTheDocument()
     expect(screen.getByText('Anime or manga?')).toBeInTheDocument()
   })
 

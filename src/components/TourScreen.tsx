@@ -3,6 +3,7 @@ import { type ReactElement, useState } from 'react'
 
 import { styles } from '~/components/TourScreen.styles'
 import {
+  AnywayView,
   BondsView,
   FocusView,
   GridView,
@@ -17,7 +18,7 @@ import { settleStyles } from '~/styles/settle'
 
 /** What each step draws on the screen. */
 const VIEWS: Record<TourStepKey, (props: ViewProps) => null | ReactElement> = {
-  anyway: GridView,
+  anyway: AnywayView,
   bonds: BondsView,
   bookmark: GridView,
   fog: GridView,

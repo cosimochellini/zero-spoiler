@@ -9,8 +9,7 @@ import { parseAbilityParams } from '~/lib/search/abilityParams'
 import { seriesPageHead } from '~/routes/$locale/-head'
 import { requirePage } from '~/routes/$series/$locale/-found'
 import { useAddressParams } from '~/routes/$series/$locale/-params'
-import { usePeek } from '~/routes/$series/$locale/-peek'
-import { liftAbility, loadAbilities } from '~/server/api'
+import { loadAbilities } from '~/server/api'
 
 export const Route = createFileRoute('/$series/$locale/abilities/')({
   // The type picked and the query live in the address, so a filtered page
@@ -48,7 +47,6 @@ function AbilitiesPage(): ReactElement {
       <AbilityAlbum
         onParams={onParams}
         params={params}
-        peek={usePeek(liftAbility)}
         sheet={sheet}
       />
     </ArchivePage>

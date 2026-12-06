@@ -1,8 +1,6 @@
 import type { ReactElement } from 'react'
 
-import { fruitFoldWords } from '~/components/albumGrouping'
 import { CoveredTile, UsedTile } from '~/components/AlbumTile'
-import { FoldedFog } from '~/components/FoldedFog'
 import {
   type EaterMatch,
   eaterMatch,
@@ -13,7 +11,6 @@ import type { TranslationKey } from '~/i18n/types'
 import { useThreshold } from '~/lib/progress/BookmarkContext'
 import type {
   EaterView,
-  FruitBandView,
   FruitForm,
   FruitView,
   Slot,
@@ -53,8 +50,6 @@ export interface FruitTileProps {
    */
   morph?: boolean
   peek: (handle: string) => Promise<FruitView>
-  /** A covered tile's place among the covered tiles of a folded grid. */
-  rank?: number
   slot: Slot<FruitView>
 }
 
@@ -78,7 +73,6 @@ export function FruitTile({
   index,
   morph = true,
   peek,
-  rank,
   slot,
 }: FruitTileProps): ReactElement {
   const t = useSeriesOnlyT('one-piece')
@@ -117,7 +111,6 @@ export function FruitTile({
       ]}
       peek={peek}
       phase={index}
-      rank={rank}
     />
   )
 }
@@ -162,43 +155,5 @@ export function OpenTiles({
         )
       })}
     </>
-  )
-}
-
-export interface PlateFogProps {
-  band: FruitBandView
-  peek: (handle: string) => Promise<FruitView>
-}
-
-/**
- * A plate's covered tiles, folded on a phone: a number, a kind and a
- * threshold, and no more.
- *
- * The numbers carry on from the open tiles above rather than starting again.
- * The server orders a plate by threshold and the open ones are a prefix of
- * it, so the count is the plate's own order and a fruit keeps its number when
- * the reader's bookmark passes it.
- */
-export function PlateFog({ band, peek }: PlateFogProps): ReactElement {
-  const t = useSeriesOnlyT('one-piece')
-  return (
-    <FoldedFog
-      count={band.covered.length}
-      id={`fold-${band.form}`}
-      words={fruitFoldWords(t)}
-    >
-      {band.covered.map((entry, at) => {
-        return (
-          <FruitTile
-            key={`fog-${entry.handle}`}
-            form={band.form}
-            index={band.open.length + at}
-            peek={peek}
-            rank={at}
-            slot={{ open: false, covered: entry }}
-          />
-        )
-      })}
-    </FoldedFog>
   )
 }

@@ -58,8 +58,9 @@ describe('FruitsAlbum', () => {
     expect(screen.getByRole('searchbox')).toBeInTheDocument()
     expect(screen.getByText('Gum-Gum Fruit')).toBeInTheDocument()
     expect(
-      screen.getByRole('button', { name: /Show anyway/u }),
-    ).toBeInTheDocument()
+      screen.getAllByText(/more entr(?:y|ies) later in the story/u).length,
+    ).toBeGreaterThan(0)
+    expect(screen.queryByText('Entry under fog')).not.toBeInTheDocument()
   })
 
   it('shows the album at a trial point', () => {

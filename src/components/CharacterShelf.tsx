@@ -9,6 +9,7 @@ import {
 
 import { styles } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
+import { FogRun } from '~/components/FogRun'
 import { type Match, matchesIn } from '~/components/recordMatches'
 import { SpoilerVeil } from '~/components/SpoilerVeil'
 import { useSeriesT } from '~/i18n/LocaleContext'
@@ -34,8 +35,8 @@ export interface CharacterShelfProps {
 }
 
 /**
- * One shelf: its head, then the open tiles and every covered one; folded, the
- * head alone.
+ * One shelf: its head, then the open tiles and the covered ones as one block
+ * of fog (#1827); folded, the head alone.
  */
 export function CharacterShelf({
   featured,
@@ -163,19 +164,23 @@ function ShelfTiles({
   const renderTiles = near || needle !== ''
 
   return (
-    <ul
-      ref={listRef}
-      {...stylex.props(styles.tiles)}
-    >
-      {renderTiles ?
-        <ShelfTileEntries
-          covered={covered}
-          featured={featured}
-          peek={peek}
-          shown={shown}
-        />
-      : <ShelfTilePlaceholders count={shown.length + covered.length} />}
-    </ul>
+    <>
+      {shown.length === 0 ? null : (
+        <ul
+          ref={listRef}
+          {...stylex.props(styles.tiles)}
+        >
+          {renderTiles ?
+            <ShelfTileEntries
+              featured={featured}
+              peek={peek}
+              shown={shown}
+            />
+          : <ShelfTilePlaceholders count={shown.length} />}
+        </ul>
+      )}
+      <FogRun covered={covered} />
+    </>
   )
 }
 
@@ -208,11 +213,10 @@ function useNearViewport(listRef: RefObject<HTMLUListElement | null>): boolean {
   return near
 }
 
-type ShelfTileEntriesProps = Omit<ShelfTilesProps, 'needle'>
+type ShelfTileEntriesProps = Omit<ShelfTilesProps, 'covered' | 'needle'>
 
 function ShelfTileEntries({
   shown,
-  covered,
   featured,
   peek,
 }: ShelfTileEntriesProps): ReactElement {
@@ -226,16 +230,6 @@ function ShelfTileEntries({
             morph={!featured.has(entry.id)}
             peek={peek}
             slot={{ open: true, record: entry }}
-          />
-        )
-      })}
-      {covered.map((entry) => {
-        return (
-          // A covered tile has no id until peeked, so it keeps its names.
-          <CharacterTile
-            key={`fog-${entry.handle}`}
-            peek={peek}
-            slot={{ open: false, covered: entry }}
           />
         )
       })}
