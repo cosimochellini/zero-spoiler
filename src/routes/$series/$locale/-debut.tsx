@@ -1,0 +1,214 @@
+import * as stylex from '@stylexjs/stylex'
+import { Link } from '@tanstack/react-router'
+import { type ReactElement, type ReactNode, useId } from 'react'
+
+import {
+  FactLedger,
+  RecordLinks,
+  type RecordPage,
+  SeatLinks,
+} from '~/components/CharacterFacts'
+import { useSeriesT, useT } from '~/i18n/LocaleContext'
+import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
+import type { Gated } from '~/lib/progress/spoiler'
+import {
+  arcAnchor,
+  type DebutArc,
+  type Debuted,
+  type DebutView,
+} from '~/lib/view/debut'
+import type { RecordLink } from '~/lib/view/facts'
+import type { SeatLink } from '~/lib/view/power'
+import type { Slot } from '~/lib/view/records'
+import { styles as page } from '~/routes/$series/$locale/characters/-$id.styles'
+import {
+  color,
+  dur,
+  ease,
+  font,
+  leading,
+  rule,
+  space,
+  text,
+} from '~/styles/tokens.stylex'
+
+/** A record page's payload: its slot, and its debut once it is open. */
+export interface DebutBandProps {
+  detail: Debuted & { slot: Slot<Gated> }
+}
+
+/**
+ * Where the record first appears (#1828): the arc, the places that file it,
+ * the seats it holds and the characters already open there. The server
+ * derives it at the record's first appearance in the reader's unit, so
+ * nothing in it is past the page's own point. Nothing on a covered page.
+ */
+export function DebutBand({ detail }: DebutBandProps): null | ReactElement {
+  const t = useT()
+  const ranks = useRanks()
+  const threshold = useThreshold()
+  const titleId = useId()
+  const { debut, slot } = detail
+
+  if (debut === undefined || !slot.open) {
+    return null
+  }
+
+  const { arc, places, seats } = debut
+  const rows: [string, ReactNode][] = [
+    [t('debut.place'), linksRow(places, PLACE_PAGE)],
+    [ranks, seatsRow(seats)],
+    [threshold('debut.also', slot.record), alsoRow(debut)],
+  ]
+
+  return (
+    <section
+      aria-labelledby={titleId}
+      {...stylex.props(page.chronicle)}
+    >
+      <div {...stylex.props(page.bandHead)}>
+        <h2
+          id={titleId}
+          {...stylex.props(page.sectionTitle)}
+        >
+          {t('debut.title')}
+        </h2>
+        <p {...stylex.props(page.lede)}>{t('debut.lede')}</p>
+      </div>
+      <div {...stylex.props(styles.split)}>
+        {arc === undefined ? null : <ArcEntry arc={arc} />}
+        <FactLedger
+          label={t('debut.label')}
+          rows={rows}
+        />
+      </div>
+    </section>
+  )
+}
+
+const PLACE_PAGE: RecordPage = '/$series/$locale/places/$id'
+const CHARACTER_PAGE: RecordPage = '/$series/$locale/characters/$id'
+
+/**
+ * The seats row's label, in the words of a series with ranks. Game of
+ * Thrones has none, and sends no seat to label.
+ */
+function useRanks(): string {
+  const onePiece = useSeriesT('one-piece')
+  const hunter = useSeriesT('hunter-x-hunter')
+
+  return onePiece?.('character.ranks') ?? hunter?.('character.ranks') ?? ''
+}
+
+/** The seats row, or none when the character held no seat there. */
+function seatsRow(seats: SeatLink[]): ReactNode {
+  return seats.length === 0 ? undefined : <SeatLinks seats={seats} />
+}
+
+/** A row of links, or none when there is nothing to link. */
+function linksRow(links: RecordLink[], to: RecordPage): ReactNode {
+  return links.length === 0 ?
+      undefined
+    : <RecordLinks
+        links={links}
+        to={to}
+      />
+}
+
+/** The characters open at the debut, and how many more. */
+function alsoRow({ also, more }: DebutView): ReactNode {
+  return also.length === 0 ?
+      undefined
+    : <>
+        {linksRow(also, CHARACTER_PAGE)}
+        <More count={more} />
+      </>
+}
+
+/** How many more characters. */
+interface MoreProps {
+  count: number
+}
+
+/** "and N more", or nothing. */
+function More({ count }: MoreProps): null | string {
+  const t = useT()
+
+  if (count === 0) {
+    return null
+  }
+
+  return ` ${count === 1 ? t('debut.moreOne') : t('debut.more', { count })}`
+}
+
+/** The debut's arc. */
+interface ArcEntryProps {
+  arc: DebutArc
+}
+
+/**
+ * The arc's name, leading to its shelf on the characters page, and its own
+ * summary under it.
+ */
+function ArcEntry({ arc }: ArcEntryProps): ReactElement {
+  const params = useSeriesParams()
+
+  return (
+    <div {...stylex.props(styles.arc)}>
+      <h3 {...stylex.props(styles.arcName)}>
+        <Link
+          hash={arcAnchor(arc.id)}
+          params={params}
+          to="/$series/$locale/characters"
+          {...stylex.props(styles.arcLink)}
+        >
+          {arc.name}
+        </Link>
+      </h3>
+      <p {...stylex.props(styles.arcSummary)}>{arc.summary}</p>
+    </div>
+  )
+}
+
+const styles = stylex.create({
+  // The arc beside the ledger on a wide screen, above it on a narrow one.
+  split: {
+    alignItems: 'start',
+    columnGap: space.xl2,
+    display: 'grid',
+    gridTemplateColumns: {
+      'default': 'minmax(0, 1fr)',
+      '@media (min-width: 60rem)': 'minmax(0, 5fr) minmax(0, 7fr)',
+    },
+    rowGap: space.lg,
+  },
+  arc: { gap: space.xs, display: 'grid', minWidth: 0 },
+  arcName: {
+    fontFamily: font.display,
+    fontSize: text.lg,
+    fontWeight: 800,
+    letterSpacing: '-0.02em',
+    lineHeight: leading.heading,
+    overflowWrap: 'anywhere',
+  },
+  arcLink: {
+    color: { 'default': color.ink, ':hover': color.accent },
+    outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
+    outlineOffset: space.xs3,
+    outlineStyle: 'solid',
+    outlineWidth: rule.fine,
+    textDecorationColor: { 'default': color.rule2, ':hover': color.accent },
+    textDecorationLine: 'underline',
+    textDecorationThickness: rule.hair,
+    textUnderlineOffset: '4px',
+    transitionDuration: dur.micro,
+    transitionProperty: 'color, text-decoration-color',
+    transitionTimingFunction: ease.out,
+  },
+  arcSummary: {
+    color: color.ink2,
+    fontSize: text.base,
+    lineHeight: leading.body,
+    maxWidth: '52ch',
+  },
+})

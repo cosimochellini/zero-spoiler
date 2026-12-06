@@ -14,6 +14,7 @@ import {
 import type { RelationshipView } from '~/lib/view/relationships'
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
+import { DebutBand } from '~/routes/$series/$locale/-debut'
 import {
   orNotFound,
   recordArgs,
@@ -27,6 +28,7 @@ import {
   loadChronicleRest,
   loadRelationships,
 } from '~/server/api'
+import { settleStyles } from '~/styles/settle'
 
 import { ChronicleBand } from './-$id.chronicle'
 import { DossierDiptych } from './-$id.dossier'
@@ -35,7 +37,7 @@ import { DossierDiptych } from './-$id.dossier'
 // are the page's header, there from the first frame. Named rather than
 // counted at the call, so a band inserted in the middle is one edit here and
 // not three down the page.
-const BAND = { chronicle: 0, relationships: 1 } as const
+const BAND = { chronicle: 0, debut: 1, relationships: 2 } as const
 
 // Its own chunk: the band streams in after the page, so its code need not
 // ride in the first load.
@@ -100,6 +102,10 @@ function CharacterPage(): ReactElement {
           detail={detail}
           loadRest={loadRest}
         />
+
+        <div {...stylex.props(settleStyles.band, settleStyles.at(BAND.debut))}>
+          <DebutBand detail={detail} />
+        </div>
 
         <Suspense fallback={null}>
           <RelationshipsBand relationships={relationships} />

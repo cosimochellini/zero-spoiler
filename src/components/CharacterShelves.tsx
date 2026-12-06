@@ -1,5 +1,5 @@
 import * as stylex from '@stylexjs/stylex'
-import { type ReactElement, Suspense, use } from 'react'
+import { type ReactElement, Suspense, use, useEffect } from 'react'
 
 import { CatalogueSection } from '~/components/CatalogueSection'
 import { styles } from '~/components/CharacterGrid.styles'
@@ -116,6 +116,17 @@ function Shelves({
 }: ShelvesProps): ReactElement {
   const t = useT()
   const sections = useShelves(shelves)
+
+  // The shelves arrive after the page, past the browser's own jump to the
+  // address's hash: a record's debut links its arc's shelf (`arcAnchor`).
+  // eslint-disable-next-line no-restricted-syntax -- window scroll once the shelves arrive from the network
+  useEffect(() => {
+    const { hash } = globalThis.location
+    // eslint-disable-next-line react-you-might-not-need-an-effect/no-event-handler -- the shelves arrive from the network, not from an event, and the scroll has to follow them.
+    if (sections !== 'failed' && hash.length > 1) {
+      document.querySelector(`#${CSS.escape(hash.slice(1))}`)?.scrollIntoView()
+    }
+  }, [sections])
 
   if (sections === 'failed') {
     return (

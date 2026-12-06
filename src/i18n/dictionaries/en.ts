@@ -307,6 +307,17 @@ export const enDictionary = {
   'character.chronicleMoreError':
     'Could not load the other stories. Try again.',
 
+  'debut.title': 'First appearance',
+  'debut.lede': 'The story as it stands where this entry first appears.',
+  'debut.label': 'First appearance facts',
+  'debut.place': 'Place',
+  'debut.also.episode': 'Also in episode {threshold}',
+  'debut.also.season': 'Also in {threshold}',
+  'debut.also.chapter': 'Also in chapter {threshold}',
+  'debut.also.book': 'Also in book {book}, chapter {chapter}',
+  'debut.more': 'and {count} more',
+  'debut.moreOne': 'and one more',
+
   'notFound.title': 'Page not found',
   'notFound.body': 'There is no page at this address.',
   'notFound.pageTitle': 'Page not found | Zero Spoiler',

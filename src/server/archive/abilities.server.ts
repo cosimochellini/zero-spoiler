@@ -8,6 +8,7 @@ import type {
 import type { AbilityNen } from '~/lib/view/facts'
 import type { DocumentHead } from '~/lib/view/records'
 
+import { debutOf } from './debut.server'
 import { openUsersOf } from './fruits.server'
 import { headFor, type HeadKeys } from './head.server'
 import { abilityOf, deferredOf } from './project.server'
@@ -107,6 +108,7 @@ export function abilityPage(id: string, r: Reader): AbilityPage | undefined {
     detail: {
       ...pageUnit(r),
       slot: r.slot(entity, (seen) => openAbilityOf(seen, r)),
+      ...debutOf(entity, r),
     },
   }
 }

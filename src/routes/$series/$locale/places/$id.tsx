@@ -9,6 +9,7 @@ import { PageUnitContext } from '~/lib/progress/BookmarkContext'
 import type { PageUnit } from '~/lib/view/records'
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink } from '~/routes/$series/$locale/-back'
+import { DebutBand } from '~/routes/$series/$locale/-debut'
 import { orNotFound, recordArgs } from '~/routes/$series/$locale/-found'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
@@ -23,7 +24,7 @@ import { beforePlacesLoad, withWorldPreload } from './-world'
 // are the page's header, there from the first frame. Named rather than
 // counted at the call, so a band inserted in the middle is one edit here and
 // not three down the page.
-const BAND = { map: 0, drawings: 1 } as const
+const BAND = { map: 0, drawings: 1, debut: 2 } as const
 
 export const Route = createFileRoute('/$series/$locale/places/$id')({
   // A 404 for a series without the page, then its world map.
@@ -117,6 +118,10 @@ function PlacePage(): ReactElement {
 
         <Band at={BAND.drawings}>
           <DrawingsBand detail={'ship' in page ? page.ship : page.detail} />
+        </Band>
+
+        <Band at={BAND.debut}>
+          <DebutBand detail={'ship' in page ? page.ship : page.detail} />
         </Band>
       </main>
     </PageUnitContext>

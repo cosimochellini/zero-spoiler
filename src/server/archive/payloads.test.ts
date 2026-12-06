@@ -3,15 +3,18 @@ import { describe, expect, it } from 'vitest'
 
 import { THRONES_MAP } from '~/components/maps/game-of-thrones'
 import { drawnRegionsOf } from '~/components/mapWorld'
-import { sourceOf } from '~/data/reveal'
+import { withFeatures } from '~/data/features'
+import { sourceOf, toldIn } from '~/data/reveal'
 import { descriptionOf } from '~/data/series'
 import { archiveIn } from '~/data/source'
-import type { Entity } from '~/data/types'
+import type { Entity, SeriesArchive } from '~/data/types'
 import { FACTION_LABELS } from '~/i18n/dictionaries/one-piece/factions'
 import { SEA_LABELS } from '~/i18n/dictionaries/one-piece/seas'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import { type Bookmark, serialiseBookmark } from '~/lib/progress/episode'
+import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import { regionsFor } from '~/lib/view/chart'
+import type { Debuted, DebutView } from '~/lib/view/debut'
 import type { MapRegionView } from '~/lib/view/map'
 import type { SeatLink } from '~/lib/view/power'
 import * as api from '~/server/api'
@@ -29,6 +32,7 @@ import {
 } from '~/test/series'
 import { heldTo, sweptInFull } from '~/test/visitor'
 
+import { debutOf } from './debut.server'
 import { fruitAlbum } from './fruits.server'
 import { entityForHandle } from './handle.server'
 import { hubPageFor } from './hub.server'
@@ -36,7 +40,7 @@ import { characterPage } from './pages.server'
 import { type Payload, payloadsFor } from './payloads.server'
 import { placesPage as thronesPlacesPage } from './places.server'
 import { powerPage } from './power.server'
-import { pageReader, readerFor } from './reader.server'
+import { ownBookmark, pageReader, readerFor } from './reader.server'
 
 const PAYLOADS = payloadsFor(ONE_PIECE_LOADED.archive)
 
@@ -543,6 +547,8 @@ const groupedOf = (series: ListedSeries): Grouped[] =>
   )
 
 interface WithoutSeatsResult {
+  /** The seats the character held at its first appearance (#1828). */
+  debutSeats: SeatLink[]
   page: unknown
   seats: SeatLink[]
 }
@@ -561,11 +567,36 @@ function withoutSeats(
     pageReader(series.archive, bookmark, { id, locale }),
   )
   if (page === undefined) {
-    return { page: null, seats: [] }
+    return { debutSeats: [], page: null, seats: [] }
   }
-  const { seats = [], ...facts } = page.detail.facts
+  const { debut, ...detail } = page.detail
+  const { seats = [], ...facts } = detail.facts
+  const { seats: debutSeats = [], ...rest } = debut ?? {}
 
-  return { page: { ...page, detail: { ...page.detail, facts } }, seats }
+  return {
+    debutSeats,
+    page: {
+      ...page,
+      detail: { ...detail, facts, ...(debut !== undefined && { debut: rest }) },
+    },
+    seats,
+  }
+}
+
+/**
+ * The groups a character's debut seats are read against: those at the
+ * character's own first appearance in the ask's unit, where the debut is
+ * drawn (`debutReader`). A page drawn with no bookmark is already there.
+ */
+function debutHeld({ asked, held }: GroupedPair, key: string): Grouped {
+  const { bookmark, locale, series } = asked
+  const source = sourceOf(bookmark)
+  const entity = series.archive.getCharacter(key)
+  if (source === null || entity === undefined) {
+    return held
+  }
+
+  return groupedAt(series, ownBookmark(entity, source), locale)
 }
 
 /**
@@ -606,11 +637,12 @@ function earlyAgainst(
     })
   }
 
-  const { page, seats } = withoutSeats(asked, key)
+  const { debutSeats, page, seats } = withoutSeats(asked, key)
 
   return [
     ...earlyLabels(page, { groups, locale, name, slug }),
     ...unseatedLabels(seats, held, key),
+    ...unseatedLabels(debutSeats, debutHeld({ asked, held }, key), key),
   ]
 }
 
@@ -946,4 +978,162 @@ describe('a Game of Thrones region name', { timeout: 15_000 }, () => {
     // The sweep meets every land in both units and both locales.
     expect(met.size).toBe(THRONES_LANDS * 2 * LOCALES.length)
   })
+})
+
+/** Every record with a page of its own, of every kind a series files. */
+function pagedOf({ archive }: ListedSeries): Entity[] {
+  const { abilities, fruits, ships } = withFeatures(archive)
+  return [
+    ...archive.characters,
+    ...archive.places,
+    ...ships,
+    ...fruits,
+    ...abilities,
+  ]
+}
+
+/** Every record or heading a debut links, by its id. */
+function linkedBy(debut: DebutView, archive: SeriesArchive): Gated[] {
+  const ids = [
+    ...debut.also,
+    ...debut.places,
+    ...(debut.arc === undefined ? [] : [debut.arc]),
+  ].map(({ id }) => id)
+
+  return ids.map(
+    (id) =>
+      archive.getEntity(id)
+      ?? archive.arcs.find((arc) => arc.id === id)
+      ?? NOWHERE,
+  )
+}
+
+/** What no reader has reached, for an id that names nothing. */
+const NOWHERE: Gated = {
+  revealedAtEpisode: Infinity,
+  revealedAtChapter: Infinity,
+}
+
+/** The point a debut is held to, and the units it is held in. */
+interface PastPointOptions {
+  point: Gated
+  sources: Source[]
+}
+
+/** What a debut links past a point, in any of the units. */
+function pastPoint(
+  linked: Gated[],
+  { point, sources }: PastPointOptions,
+): string[] {
+  return linked
+    .filter((gated) =>
+      sources.some(
+        (source) =>
+          !toldIn(gated, source)
+          || thresholdIn(gated, source) > thresholdIn(point, source),
+      ),
+    )
+    .map((gated) => JSON.stringify(gated))
+}
+
+/** A record page's debut at a bookmark, as the page's reader draws it. */
+function debutAt(
+  { archive }: ListedSeries,
+  record: Entity,
+  bookmark: Bookmark,
+): Debuted {
+  return debutOf(
+    record,
+    pageReader(archive, bookmark, { id: record.id, locale: 'en' }),
+  )
+}
+
+/** A record's point one unit earlier in this source. */
+function minusOne(record: Gated, source: Source): Gated {
+  return source === 'episode' ?
+      { ...record, revealedAtEpisode: record.revealedAtEpisode - 1 }
+    : { ...record, revealedAtChapter: record.revealedAtChapter - 1 }
+}
+
+/** The units a record is told in. */
+const sourcesOf = (record: Gated): Source[] =>
+  record.source === undefined ? ['episode', 'chapter'] : [record.source]
+
+/** What is wrong with a record's debut with no bookmark. */
+function visitorFailures(series: ListedSeries, record: Entity): string[] {
+  const debut = debutAt(series, record, null).debut
+  if (debut === undefined) {
+    return [`${record.id} has no debut with no bookmark`]
+  }
+
+  return pastPoint(linkedBy(debut, series.archive), {
+    point: record,
+    sources: sourcesOf(record),
+  }).map((past) => `${record.id} with no bookmark names ${past}`)
+}
+
+/** What is wrong with a record's debut around its gate in one unit. */
+function gateFailures(
+  series: ListedSeries,
+  record: Entity,
+  source: Source,
+): string[] {
+  const { series: description } = series.archive
+  const at = debutAt(series, record, ownBookmark(record, source)).debut
+  if (at === undefined) {
+    return [`${record.id} has no debut at its ${source}`]
+  }
+  const ceiling = ownBookmark(
+    {
+      revealedAtEpisode: description.episodeCeiling,
+      revealedAtChapter: description.chapterCeiling,
+    },
+    source,
+  )
+  const early = minusOne(record, source)
+
+  return [
+    ...pastPoint(linkedBy(at, series.archive), {
+      point: record,
+      sources: [source],
+    }).map((past) => `${record.id} at its ${source} names ${past}`),
+    ...(isDeepStrictEqual(debutAt(series, record, ceiling).debut, at) ?
+      []
+    : [`${record.id} moves with the ${source} bookmark`]),
+    ...((
+      thresholdIn(early, source) > 0
+      && debutAt(series, record, ownBookmark(early, source)).debut !== undefined
+    ) ?
+      [`${record.id} has a debut one ${source} early`]
+    : []),
+  ]
+}
+
+/** What is wrong with a record's debut, with no bookmark and at its gates. */
+function debutFailures(series: ListedSeries, record: Entity): string[] {
+  return [
+    ...visitorFailures(series, record),
+    ...sourcesOf(record).flatMap((source) =>
+      gateFailures(series, record, source),
+    ),
+  ]
+}
+
+// Every record page's debut (#1828), at each gate−1 and gate of the record
+// in each unit: covered below, open at it with nothing past it, and the
+// same at the unit's last bookmark, since a page's debut does not follow the
+// bookmark. With no bookmark it is held to both of the record's points, or
+// to its own source's. Pins beside it: `./debut.test.ts`.
+describe.each(SERIES)('the debut on every $slug record page', (series) => {
+  it(
+    'opens with the record, names nothing past it, and reads no bookmark',
+    () => {
+      const failures = pagedOf(series).flatMap((record) =>
+        debutFailures(series, record),
+      )
+
+      expect(failures).toStrictEqual([])
+    },
+    SWEEP_TIMEOUT,
+  )
 })

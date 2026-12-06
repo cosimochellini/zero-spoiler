@@ -8,6 +8,7 @@ import { type Match, matchesIn } from '~/components/recordMatches'
 import { SpoilerVeil } from '~/components/SpoilerVeil'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import { useThreshold } from '~/lib/progress/BookmarkContext'
+import { arcAnchor } from '~/lib/view/debut'
 import type {
   CharacterView,
   CoveredRecord,
@@ -49,6 +50,9 @@ export function CharacterShelf({
   return (
     <section
       aria-labelledby={headingId}
+      // An open arc's shelf is where a record's debut links its arc
+      // (`arcAnchor`); a covered one keeps no id, which would name it.
+      id={section.arc.open ? arcAnchor(section.arc.record.id) : undefined}
       {...stylex.props(styles.shelf)}
     >
       <ShelfHead

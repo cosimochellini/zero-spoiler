@@ -86,10 +86,11 @@ export function readerFor(
   bookmark: Bookmark,
   locale: Locale,
 ): Reader {
-  return readerSeeing(archive, {
+  return readerSeeing({
     at: reveal(bookmark, archive.series),
     bookmark,
     locale,
+    told: archiveIn(archive, sourceOf(bookmark)),
   })
 }
 
@@ -102,7 +103,7 @@ interface ReaderSight {
 /** A reader's sight, bookmark and copy of the archive. */
 interface ReaderSeeingOptions extends ReaderSight {
   bookmark: Bookmark
-  told?: ReaderArchive
+  told: ReaderArchive
 }
 
 /**
@@ -110,15 +111,12 @@ interface ReaderSeeingOptions extends ReaderSight {
  * draws a page for a reader with none. `told` is the bookmark's own copy
  * unless the page is about a record of one source only (`toldBy`).
  */
-function readerSeeing(
-  archive: SeriesArchive,
-  {
-    at,
-    bookmark,
-    locale,
-    told = archiveIn(archive, sourceOf(bookmark)),
-  }: ReaderSeeingOptions,
-): Reader {
+function readerSeeing({
+  at,
+  bookmark,
+  locale,
+  told,
+}: ReaderSeeingOptions): Reader {
   const order = (entries: Entity[]): Entity[] => orderByMode(entries, at.mode)
 
   const reader: Reader = {
@@ -205,15 +203,36 @@ export function pageReader(
   }
 
   return point.source === undefined ?
-      readerSeeing(archive, {
+      readerSeeing({
         at: revealAt(point, archive.series),
         bookmark: null,
         locale,
+        told: archiveIn(archive, null),
       })
     : toldBy(archive, point.source, {
         at: reveal(ownBookmark(point, point.source), archive.series),
         locale,
       })
+}
+
+/**
+ * The reader at a record's own first appearance, in `r`'s unit and copy
+ * (#1828): what a record page says of its debut, the same for every reader.
+ * With no bookmark `r` is `pageReader`'s for this record, already there.
+ * With one, a reader of the bookmark's source at the record's threshold in
+ * it, which a page the bookmark opens never passes.
+ */
+export function debutReader(entity: Entity, r: Reader): Reader {
+  const source = sourceOf(r.bookmark)
+
+  return source === null ? r : (
+      readerSeeing({
+        at: reveal(ownBookmark(entity, source), r.archive.series),
+        bookmark: r.bookmark,
+        locale: r.locale,
+        told: r.archive,
+      })
+    )
 }
 
 /** The handle a reader lifts, and their language. */
@@ -253,7 +272,7 @@ function toldBy(
   source: Source,
   { at, locale }: ReaderSight,
 ): Reader {
-  return readerSeeing(archive, {
+  return readerSeeing({
     at,
     bookmark: null,
     locale,

@@ -61,6 +61,28 @@ export function CharacterFacts({
     ...(onePiece === undefined ? [] : onePieceRows(facts, locale, onePiece)),
     ...(hunter === undefined ? [] : hunterRows(facts, hunter)),
   ]
+  return (
+    <FactLedger
+      label={t('character.factsLabel')}
+      rows={rows}
+    />
+  )
+}
+
+/** A ledger's name, and its rows: a label and a value each. */
+export interface FactLedgerProps {
+  label: string
+  rows: [string, ReactNode][]
+}
+
+/**
+ * The rows as a definition list, a row with no value left out, or nothing
+ * when none has one.
+ */
+export function FactLedger({
+  label,
+  rows,
+}: FactLedgerProps): null | ReactElement {
   const shown = rows.filter(([, value]) => value !== undefined)
 
   if (shown.length === 0) {
@@ -69,16 +91,16 @@ export function CharacterFacts({
 
   return (
     <dl
-      aria-label={t('character.factsLabel')}
+      aria-label={label}
       {...stylex.props(styles.facts)}
     >
-      {shown.map(([label, value]) => {
+      {shown.map(([term, value]) => {
         return (
           <div
-            key={label}
+            key={term}
             {...stylex.props(styles.fact)}
           >
-            <dt {...stylex.props(styles.label)}>{label}</dt>
+            <dt {...stylex.props(styles.label)}>{term}</dt>
             <dd {...stylex.props(styles.value)}>{value}</dd>
           </div>
         )
@@ -135,9 +157,12 @@ function statusRow(
   return status === undefined ? undefined : t(`status.${status}`)
 }
 
-/** The page a row's records lead to: a fruit's, or an ability's. */
-type RecordPage =
-  '/$series/$locale/abilities/$id' | '/$series/$locale/fruits/$id'
+/** The page a row's records lead to. */
+export type RecordPage =
+  | '/$series/$locale/abilities/$id'
+  | '/$series/$locale/characters/$id'
+  | '/$series/$locale/fruits/$id'
+  | '/$series/$locale/places/$id'
 
 const FRUIT_PAGE: RecordPage = '/$series/$locale/fruits/$id'
 const ABILITY_PAGE: RecordPage = '/$series/$locale/abilities/$id'
@@ -161,13 +186,13 @@ function linkRow(links: RecordLink[] | undefined, to: RecordPage): ReactNode {
 }
 
 /** The records a row names, and the page they lead to. */
-interface RecordLinksProps {
+export interface RecordLinksProps {
   links: RecordLink[]
   to: RecordPage
 }
 
 /** One link per record, comma-separated: an entry may name more than one. */
-function RecordLinks({ links, to }: RecordLinksProps): ReactElement {
+export function RecordLinks({ links, to }: RecordLinksProps): ReactElement {
   const { series, locale } = useSeriesParams()
 
   return (
@@ -196,7 +221,7 @@ function seatRow(seats: SeatLink[] | undefined): ReactNode {
 }
 
 /** The seats a row names. */
-interface SeatLinksProps {
+export interface SeatLinksProps {
   seats: SeatLink[]
 }
 
@@ -205,7 +230,7 @@ interface SeatLinksProps {
  * sends only the seats that page shows the character in, so a link here
  * opens nothing the reader has not reached.
  */
-function SeatLinks({ seats }: SeatLinksProps): ReactElement {
+export function SeatLinks({ seats }: SeatLinksProps): ReactElement {
   const { series, locale } = useSeriesParams()
 
   return (

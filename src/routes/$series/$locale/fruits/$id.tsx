@@ -7,6 +7,7 @@ import { useSeriesT } from '~/i18n/LocaleContext'
 import { PageUnitContext } from '~/lib/progress/BookmarkContext'
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink, SectionNotFound } from '~/routes/$series/$locale/-back'
+import { DebutBand } from '~/routes/$series/$locale/-debut'
 import {
   orNotFound,
   recordArgs,
@@ -31,7 +32,7 @@ import { StageBand } from './-$id.stage'
 // are the page's header, there from the first frame. Named rather than
 // counted at the call, so a band inserted in the middle is one edit here and
 // not three down the page.
-const BAND = { history: 0, eaters: 1, kin: 2, saga: 3 } as const
+const BAND = { history: 0, eaters: 1, kin: 2, saga: 3, debut: 4 } as const
 
 export const Route = createFileRoute('/$series/$locale/fruits/$id')({
   beforeLoad: ({ context }) => {
@@ -115,6 +116,10 @@ function FruitPage(): ReactElement {
             peek={peekFruit}
             rail={detail.sagaRail}
           />
+        </div>
+
+        <div {...stylex.props(settleStyles.band, settleStyles.at(BAND.debut))}>
+          <DebutBand detail={detail} />
         </div>
       </main>
     </PageUnitContext>

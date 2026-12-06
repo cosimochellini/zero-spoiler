@@ -306,6 +306,18 @@ export const itDictionary: Dictionary = {
   'character.chronicleMoreError':
     'Caricamento delle altre storie non riuscito. Riprova.',
 
+  'debut.title': 'Prima apparizione',
+  'debut.lede':
+    'La storia al punto in cui questa voce compare per la prima volta.',
+  'debut.label': 'Dati della prima apparizione',
+  'debut.place': 'Luogo',
+  'debut.also.episode': 'Anche nell’episodio {threshold}',
+  'debut.also.season': 'Anche in {threshold}',
+  'debut.also.chapter': 'Anche nel capitolo {threshold}',
+  'debut.also.book': 'Anche nel libro {book}, capitolo {chapter}',
+  'debut.more': 'e altri {count}',
+  'debut.moreOne': 'e un altro',
+
   'notFound.title': 'Pagina non trovata',
   'notFound.body': 'A questo indirizzo non c’è nessuna pagina.',
   'notFound.pageTitle': 'Pagina non trovata | Zero Spoiler',

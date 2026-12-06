@@ -19,6 +19,7 @@
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RecordImages } from '~/lib/seo/socialImage'
 import type { ChartPoint } from '~/lib/view/chart'
+import type { Debuted } from '~/lib/view/debut'
 import type { CharacterFacts } from '~/lib/view/facts'
 import type { FillerAhead } from '~/lib/view/filler'
 
@@ -397,7 +398,7 @@ export interface FruitDrawing {
 }
 
 /** A devil fruit's own page. */
-export interface FruitDetail extends PageUnit {
+export interface FruitDetail extends Debuted, PageUnit {
   /**
    * Every drawing of the fruit the reader has reached, oldest first; the
    * last is the one the stage draws. Empty under fog and while only one is
@@ -663,7 +664,7 @@ export interface PageUnit {
 }
 
 /** A character's own page. */
-export interface CharacterDetail extends PageUnit {
+export interface CharacterDetail extends Debuted, PageUnit {
   chronicle: CharacterChronicle
   facts: CharacterFacts
   log: null | string

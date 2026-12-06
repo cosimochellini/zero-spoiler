@@ -28,6 +28,7 @@ export type ThresholdSentence<S extends SeriesSlug = never> =
   | 'character.relationshipAt'
   | 'characters.sectionOpensAt'
   | 'chart.opensAt'
+  | 'debut.also'
   | 'home.storyAt'
   | 'places.firstSeen'
   | 'places.foggedDescription'
