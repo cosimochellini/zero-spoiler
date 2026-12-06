@@ -8,7 +8,10 @@ import { useSeriesT } from '~/i18n/LocaleContext'
 import { seriesPageHead } from '~/routes/$locale/-head'
 import { requirePage } from '~/routes/$series/$locale/-found'
 import { usePeek } from '~/routes/$series/$locale/-peek'
-import { useScrollBackOnceTall } from '~/routes/$series/$locale/-scrollBack'
+import {
+  useScrollBackOnceTall,
+  useScrollToHashOnce,
+} from '~/routes/$series/$locale/-scrollBack'
 import { liftCharacter, loadCharacters } from '~/server/api'
 
 import { seen, shelvesShown } from './-seen'
@@ -62,6 +65,7 @@ function CharactersPage(): ReactElement {
   const { page, shelves } = Route.useLoaderData()
   const source = useShelvesSource(page, shelves)
   useScrollBackOnceTall(shelves === null)
+  useScrollToHashOnce()
 
   const peek = usePeek(liftCharacter)
 

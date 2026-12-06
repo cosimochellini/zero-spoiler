@@ -9,12 +9,7 @@ import { useEffect } from 'react'
  * finish the job: once, and not after the reader has moved on their own.
  */
 export function useScrollBackOnceTall(served: boolean): void {
-  // Where the router put the page back to. It keeps that until the reader
-  // leaves, whatever they scroll in between.
-  const saved = useElementScrollRestoration({
-    // eslint-disable-next-line unicorn/prefer-global-this -- the router files the page's own scroll under `window` itself, and `globalThis` is not typed as a Window.
-    getElement: () => window,
-  })?.scrollY
+  const saved = useSavedScroll()
 
   // eslint-disable-next-line no-restricted-syntax -- a ResizeObserver on the body and window input listeners
   useEffect(() => {
@@ -50,4 +45,66 @@ export function useScrollBackOnceTall(served: boolean): void {
 
     return stopWatching
   }, [saved, served])
+}
+
+/**
+ * Where the router put the page back to, or `undefined` on a fresh visit. It
+ * keeps that until the reader leaves, whatever they scroll in between.
+ */
+function useSavedScroll(): number | undefined {
+  return useElementScrollRestoration({
+    // eslint-disable-next-line unicorn/prefer-global-this -- the router files the page's own scroll under `window` itself, and `globalThis` is not typed as a Window.
+    getElement: () => window,
+  })?.scrollY
+}
+
+/**
+ * A link to a part of a list the served page leaves out: a record's debut
+ * links its arc's shelf (`arcAnchor`), which arrives after the browser's
+ * own jump to the hash. Once the element is on the page, scroll to it: once,
+ * on a fresh visit only, so Back and a reload keep the position the router
+ * restores (`useScrollBackOnceTall`), and shelves read again later stay put.
+ * Not after the reader has moved on their own.
+ */
+export function useScrollToHashOnce(): void {
+  const saved = useSavedScroll()
+
+  // eslint-disable-next-line no-restricted-syntax -- a MutationObserver on the body and window input listeners
+  useEffect(() => {
+    const id = decodeURIComponent(location.hash.slice(1))
+    if (
+      saved !== undefined
+      || id === ''
+      || typeof MutationObserver === 'undefined'
+    ) {
+      return
+    }
+
+    const stop = new AbortController()
+    const observer = new MutationObserver(scrollWhenThere)
+    function scrollWhenThere(): void {
+      const target = document.querySelector(`#${CSS.escape(id)}`)
+      if (target === null) {
+        return
+      }
+      stopWatching()
+      target.scrollIntoView()
+    }
+    function stopWatching(): void {
+      observer.disconnect()
+      stop.abort()
+    }
+    for (const moved of ['keydown', 'pointerdown', 'touchstart', 'wheel']) {
+      addEventListener(moved, stopWatching, {
+        passive: true,
+        signal: stop.signal,
+      })
+    }
+    observer.observe(document.body, { childList: true, subtree: true })
+    scrollWhenThere()
+
+    return stopWatching
+    // Once per visit: a later restore entry is the reader's own scroll.
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- the first answer decides
+  }, [])
 }
