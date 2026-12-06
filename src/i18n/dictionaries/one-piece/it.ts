@@ -179,7 +179,6 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'fruits.shown': 'Risultati: {count} su {total} frutti visibili',
   'fruits.noMatch': 'Nessun frutto visibile corrisponde a “{query}”.',
   'fruits.plate': 'Gruppo {index}',
-  'fruits.specimen': 'Frutto {index}',
   'fruits.bandCount': '{count} frutti',
   'fruits.bandCountOne': '1 frutto',
   'fruits.lede.paramecia':

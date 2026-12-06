@@ -7,7 +7,6 @@ import {
   coveredRecord,
   fruitBand,
   openEntryLinks,
-  peekTo,
   platesOf,
   specimen,
 } from '~/test/fixtures'
@@ -44,7 +43,6 @@ function renderAlbum(
       marquee={null}
       onParams={vi.fn<SpecimenBandsProps['onParams']>()}
       params={{}}
-      peek={peekTo(GUM)}
       plates={platesOf(OPEN)}
     />,
     options,

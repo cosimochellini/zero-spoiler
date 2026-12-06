@@ -180,7 +180,6 @@ export const onePieceEn = {
   'fruits.shown': 'Showing {count} of {total} open fruits',
   'fruits.noMatch': 'No open fruit matches “{query}”.',
   'fruits.plate': 'Group {index}',
-  'fruits.specimen': 'Fruit {index}',
   'fruits.bandCount': '{count} fruits',
   'fruits.bandCountOne': '1 fruit',
   'fruits.lede.paramecia': 'Fruits that give the user a specific power.',

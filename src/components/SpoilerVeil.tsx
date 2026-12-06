@@ -1,7 +1,7 @@
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement, ReactNode } from 'react'
 
-import { Words } from '~/components/FogTile'
+import { styles as fog } from '~/components/FogTile.styles'
 import { veilStyles as styles } from '~/components/SpoilerVeil.styles'
 import {
   followFocus,
@@ -367,4 +367,37 @@ function curtainFor(density: CurtainDensity): stylex.StyleXStyles {
     return styles.curtainCompact
   }
   return null
+}
+
+/** The lift's state, and whether the words keep to one line. */
+interface WordsProps {
+  /** Set on one line, where a second would break the row it sits in. */
+  line?: boolean
+  state: LiftState
+}
+
+/**
+ * What a pressed fog control says: the question and its answer, or the
+ * state. Resting, nothing. A verb-only `SpoilerVeil` says the same words.
+ */
+function Words({ line = false, state }: WordsProps): null | ReactElement {
+  const t = useT()
+
+  if (state === 'resting') {
+    return null
+  }
+
+  return (
+    <>
+      <span {...stylex.props(fog.question, line && fog.questionLine)}>
+        {t(SAYS[state])}
+      </span>
+      {/* A space, so the name reads "Show it anyway? Yes, show". */}{' '}
+      {state === 'confirming' ?
+        <span {...stylex.props(fog.confirm, line && fog.confirmLine)}>
+          {t('veil.confirm')}
+        </span>
+      : null}
+    </>
+  )
 }

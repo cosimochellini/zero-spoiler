@@ -3,12 +3,11 @@ import { Link } from '@tanstack/react-router'
 import type { ReactElement } from 'react'
 
 import { Marked } from '~/components/CharacterCard'
-import { FogTile } from '~/components/FogTile'
 import { OpenArt } from '~/components/FruitArt'
 import { FruitEater } from '~/components/FruitEater'
 import type { EaterMatch } from '~/components/recordMatches'
 import { useSeriesParams } from '~/lib/progress/BookmarkContext'
-import type { CoveredRecord, EaterView, RecordView } from '~/lib/view/records'
+import type { EaterView, RecordView } from '~/lib/view/records'
 import { morphPart, travelWith, useTravels } from '~/styles/morph'
 import {
   color,
@@ -24,9 +23,9 @@ import {
 
 /**
  * The tiles of an album of records with users: the devil fruits' and the
- * Nen abilities'. Open, a tile is the drawing and the name as one link, the
- * user the search or the archive picked, and a foot line; covered, the same
- * drifting fog for every record (`FogTile`).
+ * Nen abilities'. A tile is the drawing and the name as one link, the user
+ * the search or the archive picked, and a foot line. Covered records have no
+ * tile: their run is one `FogRun` (#1827).
  */
 
 /** The kinds of record an album tile is, and the page each leads to. */
@@ -37,50 +36,6 @@ const TILE_PAGE = {
 
 /** The kind of record an album tile is: a devil fruit, or a Nen ability. */
 export type TileKind = keyof typeof TILE_PAGE
-
-/** A covered record, how to peek at it, and the public lines under it. */
-export interface CoveredTileProps<T extends RecordView> {
-  covered: CoveredRecord
-  kind: TileKind
-  lines: string[]
-  peek: (handle: string) => Promise<T>
-  phase: number
-}
-
-/**
- * A covered album tile: a `FogTile`, the same drifting fog for every record,
- * and under it only the `lines` already public. Lifted by hand, the fog
- * clears and the record's link draws itself in.
- */
-export function CoveredTile<T extends RecordView>({
-  covered,
-  kind,
-  lines,
-  peek,
-  phase,
-}: CoveredTileProps<T>): ReactElement {
-  return (
-    <li {...stylex.props(styles.tile)}>
-      <FogTile
-        covered={covered}
-        lines={lines}
-        peek={peek}
-        phase={phase}
-      >
-        {(record) => {
-          return (
-            <TileLink
-              highlight={null}
-              kind={kind}
-              morph
-              record={record}
-            />
-          )
-        }}
-      </FogTile>
-    </li>
-  )
-}
 
 /** What an open album tile shows: its record, who uses it, and its foot. */
 export interface UsedTileProps {
@@ -144,8 +99,8 @@ type TileLinkProps = Pick<
 
 /**
  * An open tile's link: the drawing and the name, which lead to the record's
- * page, and travel there for a fruit. The kind is printed under the tile
- * rather than in the link, so a covered tile lifted by hand reads the same.
+ * page, and travel there for a fruit. The kind is printed under the tile,
+ * not in the link.
  */
 function TileLink({
   highlight,

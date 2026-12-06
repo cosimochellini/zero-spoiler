@@ -54,7 +54,7 @@ export function tintOf(hue: TintId): string {
 }
 
 /**
- * Set by whatever has just lifted a drawing out of the fog (`FogTile`): every
+ * Set by whatever has just lifted a drawing out of the fog: every
  * drawing under it draws itself in once, stroke by stroke, instead of
  * appearing whole. A context rather than a prop, because the drawing sits
  * several components below the tile that knows it was just lifted.

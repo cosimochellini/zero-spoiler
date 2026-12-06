@@ -10,8 +10,6 @@ import {
   coveredRecord,
   drawing,
   fruitBand,
-  peekPending,
-  peekTo,
   platesOf,
   specimen,
 } from '~/test/fixtures'
@@ -24,8 +22,7 @@ import {
 } from './SpecimenBands'
 
 type AlbumProps = Partial<Omit<AlbumView, 'bands'>>
-  & Pick<AlbumView, 'bands'>
-  & Pick<SpecimenBandsProps, 'peek'> & {
+  & Pick<AlbumView, 'bands'> & {
     initial?: FruitParams
     onParams?: SpecimenBandsProps['onParams']
   }
@@ -42,7 +39,6 @@ function Album({
   initial = NO_PARAMS,
   later = NONE,
   onParams,
-  peek,
   sagas = NO_SAGAS,
 }: AlbumProps): ReactElement {
   const [params, setParams] = useState(initial)
@@ -55,7 +51,6 @@ function Album({
         onParams?.(next, replace)
       }}
       params={params}
-      peek={peek}
       plates={platesOf(bands)}
     />
   )
@@ -110,7 +105,6 @@ function Late({ initial }: LateProps): ReactElement {
         album={album}
         onParams={setParams}
         params={params}
-        peek={peekPending()}
         plates={platesOf(BANDS)}
       />
     </>
@@ -119,13 +113,7 @@ function Late({ initial }: LateProps): ReactElement {
 
 describe('SpecimenBands', () => {
   it('sets out one plate per kind, each labelled and counted', () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekTo(GUM)}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     expect(
       screen.getByRole('region', { name: 'Paramecia' }),
@@ -151,13 +139,7 @@ describe('SpecimenBands', () => {
   })
 
   it('counts every open fruit across the three plates', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekTo(GUM)}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     const status = await screen.findByText('Showing 3 of 3 open fruits')
 
@@ -165,13 +147,7 @@ describe('SpecimenBands', () => {
   })
 
   it('filters the open tiles and leaves the fog exactly where it was', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     await userEvent.type(screen.getByRole('searchbox'), 'flame')
 
@@ -217,13 +193,7 @@ describe('SpecimenBands', () => {
   })
 
   it('finds a fruit by an eater’s name and shows that eater, marked', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(700) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(700) })
 
     expect(screen.getByRole('link', { name: 'Portgas D. Ace' })).toBeVisible()
 
@@ -242,13 +212,7 @@ describe('SpecimenBands', () => {
   })
 
   it('keeps the first eater, unmarked, for a name only the other locale uses', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(700) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(700) })
 
     await userEvent.type(screen.getByRole('searchbox'), 'portuguese')
 
@@ -261,13 +225,7 @@ describe('SpecimenBands', () => {
   })
 
   it('says so when a plate has nothing under fog', () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekTo(GUM)}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     expect(
       screen.getAllByText('Nothing of this type is under fog.'),
@@ -283,7 +241,6 @@ describe('SpecimenBands', () => {
     renderWithProviders(
       <Album
         bands={[fruitBand({ form: 'paramecia', open: [GUM, later], total: 2 })]}
-        peek={peekTo(GUM)}
       />,
       { bookmark: ep(650) },
     )
@@ -313,7 +270,6 @@ describe('SpecimenBands', () => {
       <Album
         bands={BANDS}
         onParams={onParams}
-        peek={peekTo(GUM)}
       />,
       { bookmark: ep(650) },
     )
@@ -367,7 +323,6 @@ describe('SpecimenBands', () => {
       <Album
         bands={BANDS}
         initial={{ form: 'logia' }}
-        peek={peekTo(GUM)}
       />,
       { bookmark: ep(650) },
     )
@@ -385,7 +340,6 @@ describe('SpecimenBands', () => {
       <Album
         bands={BANDS}
         initial={{ view: 'saga', form: 'zoan', q: 'gum' }}
-        peek={peekTo(GUM)}
       />,
       { bookmark: ep(650) },
     )
@@ -411,7 +365,6 @@ describe('SpecimenBands', () => {
         bands={BANDS}
         initial={{ form: 'paramecia', q: 'gum' }}
         onParams={onParams}
-        peek={peekTo(GUM)}
         sagas={[
           { saga: 'East Blue Saga', open: [{ id: GUM.id }], covered: [] },
         ]}
@@ -457,7 +410,6 @@ describe('SpecimenBands with nothing open', () => {
           }),
         ]}
         initial={{ q: 'gum' }}
-        peek={peekPending()}
       />,
       { bookmark: ep(1) },
     )
@@ -473,13 +425,7 @@ describe('SpecimenBands with nothing open', () => {
 
 describe('SpecimenBands with a query that matches nothing', () => {
   it('folds the plates behind one line and a way back', async () => {
-    renderWithProviders(
-      <Album
-        bands={BANDS}
-        peek={peekPending()}
-      />,
-      { bookmark: ep(650) },
-    )
+    renderWithProviders(<Album bands={BANDS} />, { bookmark: ep(650) })
 
     await userEvent.type(screen.getByRole('searchbox'), 'zzz')
 
@@ -506,7 +452,6 @@ describe('SpecimenBands with a query that matches nothing', () => {
         bands={BANDS}
         initial={{ form: 'logia', view: 'saga' }}
         onParams={onParams}
-        peek={peekPending()}
       />,
       { bookmark: ep(650) },
     )
@@ -556,7 +501,6 @@ describe('the saga view', () => {
         bands={PLATES}
         initial={initial}
         later={[FAR.handle]}
-        peek={peekTo(GUM)}
         sagas={SAGAS}
       />,
       { bookmark: ep(650) },
@@ -685,7 +629,6 @@ describe('the faction view', () => {
         factions={FACTIONS}
         initial={initial}
         later={[FAR.handle]}
-        peek={peekTo(GUM)}
         sagas={[{ saga: 'Dressrosa Saga', open: [], covered: [NEAR.handle] }]}
       />,
       { bookmark: ep(650) },

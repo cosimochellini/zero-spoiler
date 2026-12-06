@@ -45,7 +45,6 @@ export const hunterXHunterEn = {
     'Abilities the story shows before it tells their Nen type.',
   'abilities.bandCount': '{count} abilities',
   'abilities.bandCountOne': '1 ability',
-  'abilities.specimen': 'Ability {index}',
   'abilities.foggedTitle': '{count} under fog',
   'abilities.foggedTitleOne': '1 under fog',
   'abilities.foggedHint':

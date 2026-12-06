@@ -41,7 +41,6 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
     'Abilità che la storia mostra prima di dirne il tipo di Nen.',
   'abilities.bandCount': '{count} abilità',
   'abilities.bandCountOne': '1 abilità',
-  'abilities.specimen': 'Abilità {index}',
   'abilities.foggedTitle': '{count} nella nebbia',
   'abilities.foggedTitleOne': '1 nella nebbia',
   'abilities.foggedHint':

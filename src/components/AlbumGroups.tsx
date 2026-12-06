@@ -18,7 +18,6 @@ import type {
   CoveredRecord,
   FruitBandView,
   FruitForm,
-  FruitView,
   SpecimenView,
 } from '~/lib/view/records'
 
@@ -36,7 +35,6 @@ export interface AlbumGroupsProps extends AlbumGrouping {
   form: FruitForm | undefined
   /** The query, already folded. Empty matches everything. */
   needle: string
-  peek: (handle: string) => Promise<FruitView>
 }
 
 /** The plates' fruits by ref, and the picked kind, as every group reads them. */
@@ -81,7 +79,6 @@ export function AlbumGroups({
   groups,
   later,
   needle,
-  peek,
   words,
 }: AlbumGroupsProps): ReactElement {
   const t = useSeriesOnlyT('one-piece')
@@ -107,7 +104,6 @@ export function AlbumGroups({
             lookup={lookup}
             matches={matches}
             needle={needle}
-            peek={peek}
           />
         )
       })}
@@ -157,7 +153,7 @@ function matchesOf(
 }
 
 /** A group, the plates' lookup, and the open tiles the picks found in it. */
-interface GroupProps extends Pick<AlbumGroupsProps, 'needle' | 'peek'> {
+interface GroupProps extends Pick<AlbumGroupsProps, 'needle'> {
   group: AlbumGroup
   lookup: Lookup
   matches: ComponentProps<typeof OpenTiles>['matches']
@@ -173,7 +169,6 @@ function Group({
   lookup,
   matches,
   needle,
-  peek,
 }: GroupProps): null | ReactElement {
   const t = useSeriesOnlyT('one-piece')
   const fog = pickedOf(lookup.form, lookup.covered, group.covered)
@@ -197,7 +192,6 @@ function Group({
           <OpenTiles
             matches={matches}
             needle={needle}
-            peek={peek}
           />
         </ul>
       )}

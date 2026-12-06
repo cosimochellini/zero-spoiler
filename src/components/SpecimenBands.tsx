@@ -21,7 +21,7 @@ import type { Translate, TranslationKey } from '~/i18n/types'
 import { foldName } from '~/lib/search/fold'
 import type { FruitParams } from '~/lib/search/fruitParams'
 import type { FruitAlbumView, FruitPlateCount } from '~/lib/view/fruits'
-import type { FruitBandView, FruitForm, FruitView } from '~/lib/view/records'
+import type { FruitBandView, FruitForm } from '~/lib/view/records'
 
 /** How wide a plate number is printed. `01`, never `1`. */
 const NUMBER_WIDTH = 2
@@ -42,13 +42,12 @@ const LEDE_KEY: Record<FruitForm, TranslationKey<'one-piece'>> = {
 /** The plates and the groups of the saga and faction views. */
 export type Album = Omit<FruitAlbumView, 'at'>
 
-/** What the sheet is built from: the counts, the album, the picks, the peek. */
+/** What the sheet is built from: the counts, the album and the picks. */
 export interface SpecimenBandsProps {
   /** The plates and the groups, `null` until the page has them. */
   album: Album | null
   onParams: AlbumControlsProps['onParams']
   params: FruitParams
-  peek: (handle: string) => Promise<FruitView>
   /** Asks for the album again; set only when it could not be fetched. */
   onRetry?: (() => void) | undefined
   /** Every plate's counts, which the bar prints before the album is here. */
@@ -81,7 +80,6 @@ export function SpecimenBands({
   onParams,
   onRetry,
   params,
-  peek,
   plates,
 }: SpecimenBandsProps): ReactElement {
   const fieldId = useId()
@@ -111,7 +109,6 @@ export function SpecimenBands({
           needle={needle}
           onParams={onParams}
           params={params}
-          peek={peek}
           searchable={searchable}
         />
       }
@@ -140,7 +137,7 @@ function foundIn(
 
 interface AlbumResultsProps extends Pick<
   SpecimenBandsProps,
-  'onParams' | 'params' | 'peek'
+  'onParams' | 'params'
 > {
   album: Album
   fieldId: string
@@ -153,7 +150,7 @@ interface AlbumResultsProps extends Pick<
 
 /**
  * The plates or the groups, folded away while the query has no match. Hidden
- * rather than unmounted, so a lifted tile is still lifted once it is cleared.
+ * rather than unmounted, so the tiles are not drawn again once it is cleared.
  */
 function AlbumResults({
   found,
@@ -215,7 +212,7 @@ function openIn(
     .reduce((sum, plate) => sum + plate.opened, 0)
 }
 
-interface PlatesProps extends Pick<SpecimenBandsProps, 'params' | 'peek'> {
+interface PlatesProps extends Pick<SpecimenBandsProps, 'params'> {
   album: Album
   fieldId: string
   needle: string
@@ -227,7 +224,6 @@ function Plates({
   fieldId,
   needle,
   params,
-  peek,
 }: PlatesProps): ReactElement {
   const t = useSeriesOnlyT('one-piece')
   const grouping = groupingOf(t, { ...sent, fieldId, view: params.view })
@@ -239,7 +235,6 @@ function Plates({
         fieldId={fieldId}
         form={params.form}
         needle={needle}
-        peek={peek}
         {...grouping}
       />
     )
@@ -255,7 +250,6 @@ function Plates({
             fieldId={fieldId}
             index={bands.indexOf(band)}
             needle={needle}
-            peek={peek}
           />
         )
       })}
@@ -268,17 +262,10 @@ interface PlateProps {
   fieldId: string
   index: number
   needle: string
-  peek: (handle: string) => Promise<FruitView>
 }
 
 /** One plate: its label, its heading, its open tiles and its fog band. */
-function Plate({
-  band,
-  fieldId,
-  index,
-  needle,
-  peek,
-}: PlateProps): ReactElement {
+function Plate({ band, fieldId, index, needle }: PlateProps): ReactElement {
   const t = useSeriesOnlyT('one-piece')
   const headingId = `${fieldId}-${band.form}`
   const matches = matchesIn(band.open, needle)
@@ -302,7 +289,6 @@ function Plate({
           <OpenTiles
             matches={matches}
             needle={needle}
-            peek={peek}
           />
         </ul>
       )}
