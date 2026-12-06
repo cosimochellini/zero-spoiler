@@ -200,14 +200,19 @@ export function RecordLinks({ links, to }: RecordLinksProps): ReactElement {
       {links.map((link, at) => {
         return (
           <Fragment key={link.id}>
-            {at === 0 ? null : ', '}
-            <Link
-              params={{ series, locale, id: link.id }}
-              to={to}
-              {...stylex.props(styles.link)}
-            >
-              {link.name}
-            </Link>
+            {at === 0 ? null : ' '}
+            {/* The comma stays with its name, so a long row breaks after
+                it and never starts a line with one. */}
+            <span {...stylex.props(styles.listed)}>
+              <Link
+                params={{ series, locale, id: link.id }}
+                to={to}
+                {...stylex.props(styles.link)}
+              >
+                {link.name}
+              </Link>
+              {at === links.length - 1 ? null : ','}
+            </span>
           </Fragment>
         )
       })}
@@ -301,6 +306,7 @@ const styles = stylex.create({
     minWidth: 0,
   },
   seats: { margin: 0, padding: 0, listStyle: 'none' },
+  listed: { whiteSpace: 'nowrap' },
   // The same link voice as a record tile: colour on hover, the rule under it
   // reserved at rest so nothing shifts when the pointer arrives. At least a
   // finger tall, the line centred in it (#1379).
