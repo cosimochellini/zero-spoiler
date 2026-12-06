@@ -81,6 +81,7 @@ function PlacePage(): ReactElement {
   const peekShip = usePeek(liftShip)
   const peekRecord = usePeek(liftRecord)
   const place = 'detail' in page ? page.detail : null
+  const record = 'ship' in page ? page.ship : page.detail
   const { unit } = unitOf(page)
 
   return (
@@ -93,9 +94,7 @@ function PlacePage(): ReactElement {
           <RecordBackLink section="places" />
         </p>
 
-        <VisitorBanner
-          slot={'ship' in page ? page.ship.slot : page.detail.slot}
-        />
+        <VisitorBanner slot={record.slot} />
 
         {'ship' in page ?
           <ShipDiptych
@@ -117,11 +116,11 @@ function PlacePage(): ReactElement {
         )}
 
         <Band at={BAND.drawings}>
-          <DrawingsBand detail={'ship' in page ? page.ship : page.detail} />
+          <DrawingsBand detail={record} />
         </Band>
 
         <Band at={BAND.debut}>
-          <DebutBand detail={'ship' in page ? page.ship : page.detail} />
+          <DebutBand detail={record} />
         </Band>
       </main>
     </PageUnitContext>
