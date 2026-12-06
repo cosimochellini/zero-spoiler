@@ -127,6 +127,36 @@ describe('FillerCatalogue', () => {
   })
 })
 
+describe('FillerCatalogue, a block’s unit', () => {
+  it('says a season reader’s block in codes', () => {
+    renderWithProviders(
+      <FillerCatalogue
+        groups={groups}
+        mode="season"
+      />,
+      { bookmark: { episode: 60, mode: 'season', season: 1 } },
+    )
+
+    expect(
+      screen.getByText('1 more entry later in the story · next at S01E61'),
+    ).toBeInTheDocument()
+  })
+
+  it('says a chapter reader’s block in the episodes its rows printed', () => {
+    renderWithProviders(
+      <FillerCatalogue
+        groups={groups}
+        mode="chapter"
+      />,
+      { bookmark: { chapter: 1, mode: 'chapter' } },
+    )
+
+    expect(
+      screen.getByText('1 more entry later in the story · next at episode 61'),
+    ).toBeInTheDocument()
+  })
+})
+
 describe('FillerCatalogue, reached at a row', () => {
   it('opens the folded saga a `#ep-N` address points into', () => {
     location.hash = '#ep-197'
