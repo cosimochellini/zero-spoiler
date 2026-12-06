@@ -1,7 +1,7 @@
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement, ReactNode } from 'react'
 
-import { styles as fog } from '~/components/FogTile.styles'
+import { styles as fog } from '~/components/fog.styles'
 import { veilStyles as styles } from '~/components/SpoilerVeil.styles'
 import {
   followFocus,

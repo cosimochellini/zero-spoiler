@@ -1,7 +1,7 @@
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement } from 'react'
 
-import { styles as fog } from '~/components/FogTile.styles'
+import { styles as fog } from '~/components/fog.styles'
 import { fogRun } from '~/components/fogWords'
 import { useT } from '~/i18n/LocaleContext'
 import { useBookmark, useReaderMode } from '~/lib/progress/BookmarkContext'
@@ -34,11 +34,11 @@ export type FogRunProps =
 
 /**
  * A run of covered entries as one block (#1827): how many there are and the
- * next few thresholds, in a band of the same drifting fog a covered tile has.
- * It stands where the run's tiles stood, for every reader, with or without a
- * bookmark, so a page of fog is one line of it rather than a hundred repeats
- * of "Entry under fog". Nothing of an entry is in it but its threshold, which
- * its tile printed already. Nothing at all for an empty run.
+ * next few thresholds, in a band of drifting fog. It stands where the run's
+ * tiles stood, for every reader, with or without a bookmark, so a page of fog
+ * is one line of it rather than a hundred repeats of "Entry under fog".
+ * Nothing of an entry is in it but its threshold, which its tile printed
+ * already. Nothing at all for an empty run.
  */
 export function FogRun(props: FogRunProps): null | ReactElement {
   const t = useT()

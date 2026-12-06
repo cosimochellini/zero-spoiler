@@ -4,8 +4,9 @@ import { type ReactElement, useSyncExternalStore } from 'react'
 import { hearSaid, saying } from '~/components/announce'
 
 // Out of sight and still read: the live region a screen reader hears. Its own
-// rule, not `FogTile.styles`: that file holds every fog tile style, and the
-// announcer is in the entry of every page, veil or none (#1570).
+// rule, not `fog.styles`: that file holds the fog's drift and the veil's
+// words, and the announcer is in the entry of every page, veil or none
+// (#1570).
 const styles = stylex.create({
   hidden: {
     overflow: 'hidden',

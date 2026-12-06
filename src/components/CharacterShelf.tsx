@@ -62,7 +62,6 @@ export function CharacterShelf({
           covered={section.covered}
           featured={featured}
           needle={needle}
-          peek={peek}
           shown={shown}
         />
       )}
@@ -139,7 +138,7 @@ function ShelfHead({
 
 interface ShelfTilesProps extends Pick<
   CharacterShelfProps,
-  'featured' | 'needle' | 'peek'
+  'featured' | 'needle'
 > {
   covered: CoveredRecord[]
   shown: Match<SearchableCharacter>[]
@@ -151,7 +150,6 @@ function ShelfTiles({
   covered,
   featured,
   needle,
-  peek,
 }: ShelfTilesProps): ReactElement {
   // A callback ref: the list unmounts while a query empties the shelf, and the
   // observer has to follow the list that comes back.
@@ -169,7 +167,6 @@ function ShelfTiles({
           {renderTiles ?
             <ShelfTileEntries
               featured={featured}
-              peek={peek}
               shown={shown}
             />
           : <ShelfTilePlaceholders count={shown.length} />}
@@ -213,7 +210,6 @@ type ShelfTileEntriesProps = Omit<ShelfTilesProps, 'covered' | 'needle'>
 function ShelfTileEntries({
   shown,
   featured,
-  peek,
 }: ShelfTileEntriesProps): ReactElement {
   return (
     <>
@@ -223,8 +219,7 @@ function ShelfTileEntries({
             key={`open-${entry.id}`}
             highlight={match.highlight}
             morph={!featured.has(entry.id)}
-            peek={peek}
-            slot={{ open: true, record: entry }}
+            record={entry}
           />
         )
       })}
