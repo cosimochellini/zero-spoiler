@@ -370,6 +370,25 @@ describe('CharacterGrid', () => {
     expect(within(covered).getByText(ONE_AT_130)).toBeVisible()
   })
 
+  it('still mounts a shelf’s tiles near the viewport after a query that emptied it is cleared', async () => {
+    const enter = observeShelves()
+    const user = userEvent.setup()
+    book({
+      shelves: [{ ...eastBlue, total: 3, covered: [robinCovered] }, alabasta],
+    })
+
+    const open = shelf(/East Blue Saga/u)
+    await user.type(screen.getByRole('searchbox'), 'zoro')
+
+    // No open match: the list leaves, the shelf's block of fog stays.
+    expect(within(open).queryByRole('list')).not.toBeInTheDocument()
+
+    await user.clear(screen.getByRole('searchbox'))
+    enter(within(open).getByRole('list'))
+
+    await expect(within(open).findAllByRole('link')).resolves.toHaveLength(2)
+  })
+
   it('shows internal search results immediately in a distant shelf', async () => {
     observeShelves()
     const user = userEvent.setup()

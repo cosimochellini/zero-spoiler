@@ -1,11 +1,5 @@
 import * as stylex from '@stylexjs/stylex'
-import {
-  type ReactElement,
-  type RefObject,
-  useEffect,
-  useRef,
-  useState,
-} from 'react'
+import { type ReactElement, useEffect, useState } from 'react'
 
 import { styles } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
@@ -159,15 +153,17 @@ function ShelfTiles({
   needle,
   peek,
 }: ShelfTilesProps): ReactElement {
-  const listRef = useRef<HTMLUListElement>(null)
-  const near = useNearViewport(listRef)
+  // A callback ref: the list unmounts while a query empties the shelf, and the
+  // observer has to follow the list that comes back.
+  const [list, setList] = useState<HTMLUListElement | null>(null)
+  const near = useNearViewport(list)
   const renderTiles = near || needle !== ''
 
   return (
     <>
       {shown.length === 0 ? null : (
         <ul
-          ref={listRef}
+          ref={setList}
           {...stylex.props(styles.tiles)}
         >
           {renderTiles ?
@@ -184,14 +180,13 @@ function ShelfTiles({
   )
 }
 
-function useNearViewport(listRef: RefObject<HTMLUListElement | null>): boolean {
+function useNearViewport(target: HTMLUListElement | null): boolean {
   const [near, setNear] = useState(
     () => typeof IntersectionObserver === 'undefined',
   )
 
   // eslint-disable-next-line no-restricted-syntax -- an IntersectionObserver on the shelf
   useEffect(() => {
-    const target = listRef.current
     if (near || target === null) {
       return
     }
@@ -208,7 +203,7 @@ function useNearViewport(listRef: RefObject<HTMLUListElement | null>): boolean {
     return () => {
       observer.disconnect()
     }
-  }, [listRef, near])
+  }, [target, near])
 
   return near
 }
