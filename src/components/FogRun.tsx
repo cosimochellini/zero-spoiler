@@ -95,7 +95,16 @@ const styles = stylex.create({
     isolation: 'isolate',
     position: 'relative',
   },
-  fog: { inset: 0, pointerEvents: 'none', position: 'absolute', zIndex: -1 },
+  // Off the screen the browser skips the fog, and with it the drift, so the
+  // filler guide's fifty blocks animate the few in view. Its box is the
+  // block's, set by the insets, so skipping its content moves nothing.
+  fog: {
+    inset: 0,
+    contentVisibility: 'auto',
+    pointerEvents: 'none',
+    position: 'absolute',
+    zIndex: -1,
+  },
   line: {
     color: color.ink2,
     fontFamily: font.display,
