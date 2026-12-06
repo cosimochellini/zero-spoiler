@@ -71,7 +71,8 @@ export function useScrollToHashOnce(): void {
 
   // eslint-disable-next-line no-restricted-syntax -- a MutationObserver on the body and window input listeners
   useEffect(() => {
-    const id = decodeURIComponent(location.hash.slice(1))
+    // An arc's anchor is its id, a plain slug: nothing to decode.
+    const id = location.hash.slice(1)
     if (
       saved !== undefined
       || id === ''
@@ -103,8 +104,8 @@ export function useScrollToHashOnce(): void {
     observer.observe(document.body, { childList: true, subtree: true })
     scrollWhenThere()
 
+    // A restore entry that turns up later is the reader's own scroll: it
+    // stops the watch, and the next run returns at once.
     return stopWatching
-    // Once per visit: a later restore entry is the reader's own scroll.
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- the first answer decides
-  }, [])
+  }, [saved])
 }
