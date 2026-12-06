@@ -118,12 +118,11 @@ function FruitPage(): ReactElement {
           />
         </div>
 
-        <div {...stylex.props(settleStyles.band, settleStyles.at(BAND.debut))}>
-          <DebutBand
-            detail={detail}
-            named
-          />
-        </div>
+        <DebutBand
+          band={BAND.debut}
+          detail={detail}
+          named
+        />
       </main>
     </PageUnitContext>
   )

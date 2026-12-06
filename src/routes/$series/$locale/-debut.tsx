@@ -26,6 +26,7 @@ import type { RecordLink } from '~/lib/view/facts'
 import type { SeatLink } from '~/lib/view/power'
 import type { Slot } from '~/lib/view/records'
 import { styles as page } from '~/routes/$series/$locale/characters/-$id.styles'
+import { settleStyles } from '~/styles/settle'
 import {
   color,
   dur,
@@ -39,6 +40,8 @@ import {
 
 /** A record page's payload: its slot, and its debut once it is open. */
 export interface DebutBandProps {
+  /** Which band down the page this is, for the settle delay. */
+  band: number
   detail: Debuted & { slot: Slot<Gated> }
   /**
    * A fruit's band: a fruit is first named, not first seen, as its stage
@@ -53,9 +56,11 @@ export interface DebutBandProps {
  * The server derives it at the record's first appearance, so nothing in it
  * is past the page's own point. The lede names that point in the unit the
  * server counted in: the reader's, or with no bookmark the earlier medium's
- * (`debut.unit`), the one the arc is named in. Nothing on a covered page.
+ * (`debut.unit`), the one the arc is named in. Nothing on a covered page,
+ * not even the band's own box, so the page keeps no gap for it.
  */
 export function DebutBand({
+  band,
   detail,
   named = false,
 }: DebutBandProps): null | ReactElement {
@@ -78,7 +83,11 @@ export function DebutBand({
   return (
     <section
       aria-labelledby={titleId}
-      {...stylex.props(page.chronicle)}
+      {...stylex.props(
+        page.chronicle,
+        settleStyles.band,
+        settleStyles.at(band),
+      )}
     >
       <div {...stylex.props(page.bandHead)}>
         <h2

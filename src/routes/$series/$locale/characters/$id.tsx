@@ -28,7 +28,6 @@ import {
   loadChronicleRest,
   loadRelationships,
 } from '~/server/api'
-import { settleStyles } from '~/styles/settle'
 
 import { ChronicleBand } from './-$id.chronicle'
 import { DossierDiptych } from './-$id.dossier'
@@ -103,9 +102,10 @@ function CharacterPage(): ReactElement {
           loadRest={loadRest}
         />
 
-        <div {...stylex.props(settleStyles.band, settleStyles.at(BAND.debut))}>
-          <DebutBand detail={detail} />
-        </div>
+        <DebutBand
+          band={BAND.debut}
+          detail={detail}
+        />
 
         <Suspense fallback={null}>
           <RelationshipsBand relationships={relationships} />

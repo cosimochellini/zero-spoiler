@@ -64,9 +64,10 @@ function AbilityPage(): ReactElement {
           <UsersBand slot={detail.slot} />
         </div>
 
-        <div {...stylex.props(settleStyles.band, settleStyles.at(1))}>
-          <DebutBand detail={detail} />
-        </div>
+        <DebutBand
+          band={1}
+          detail={detail}
+        />
       </main>
     </PageUnitContext>
   )

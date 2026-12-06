@@ -119,9 +119,10 @@ function PlacePage(): ReactElement {
           <DrawingsBand detail={record} />
         </Band>
 
-        <Band at={BAND.debut}>
-          <DebutBand detail={record} />
-        </Band>
+        <DebutBand
+          band={BAND.debut}
+          detail={record}
+        />
       </main>
     </PageUnitContext>
   )

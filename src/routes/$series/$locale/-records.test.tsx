@@ -32,6 +32,7 @@ import {
   settle,
 } from '~/test/providers'
 
+import { DebutBand } from './-debut'
 import { LandingPage } from './-landing'
 import { preloadLanding } from './-landing.branches'
 import { Route as CharacterRoute } from './characters/$id'
@@ -296,6 +297,40 @@ describe.each(LOADED)('every record page of $series.slug', (archive) => {
       unmount()
     }
   })
+
+  // The band is its own box: on a covered page nothing of it is drawn, so
+  // the page keeps no grid gap for an empty wrapper.
+  it.skipIf(archive.characters.length === 0)(
+    'draws the debut band as its own box, and nothing on a covered page',
+    async () => {
+      const ids = sample(archive.characters.map((entity) => entity.id))
+      const drawn = { covered: new Set<string>(), open: new Set<string>() }
+      for (const bookmark of [null, ...bookmarksOf(archive)]) {
+        const r = readerFor(archive, bookmark, 'en')
+        for (const id of ids) {
+          const page = characterPage(id, r)
+          if (page === undefined) {
+            continue
+          }
+          const { container, unmount } = renderWithProviders(
+            <DebutBand
+              band={0}
+              detail={page.detail}
+            />,
+            optionsFor(archive, 'en', { path: `characters/${id}`, bookmark }),
+          )
+          await settle()
+          const box = container.firstElementChild?.tagName ?? 'nothing'
+          drawn[page.detail.slot.open ? 'open' : 'covered'].add(box)
+          unmount()
+        }
+      }
+
+      expect([...drawn.covered]).toStrictEqual(['nothing'])
+      expect(drawn.open).not.toContain('DIV')
+      expect(drawn.open).toContain('SECTION')
+    },
+  )
 
   it.each(LOCALES)('draws each place’s page in %s', async (locale) => {
     const ids = sample(archive.places.map((entity) => entity.id))
