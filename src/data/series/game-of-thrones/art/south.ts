@@ -1505,11 +1505,11 @@ export const southRedrawn: Redrawings = {
   'varys': [
     // The show alone: a three-headed dragon carved in a disc on the post,
     // the sigil of House Targaryen, whom he tells Tyrion he serves in "The
-    // Wars to Come" (episode 41). Chapter 274, where the book brings Tyrion
-    // to Pentos, only orders it.
+    // Wars to Come" (episode 41). Tyrion I of A Dance with Dragons (chapter
+    // 273), where the book brings Tyrion to Pentos, only orders it.
     {
       episode: 41,
-      chapter: 274,
+      chapter: 273,
       source: 'episode',
       value: [
         ...LITTLE_BIRD,
@@ -1693,8 +1693,9 @@ export const southRedrawn: Redrawings = {
   ],
   'gregor-clegane': [
     // The books alone: the lance down on the ground in two pieces. The
-    // manticore venom on Oberyn's spear kills him slowly, and Qyburn
-    // prepares his skull for Dorne in Cersei IV (chapter 243, unverified).
+    // manticore venom on Oberyn's spear kills him slowly: Cersei tells the
+    // small council he has died, and that his skull goes to Dorne, in
+    // Cersei IV of A Feast for Crows (chapter 243).
     // The show keeps him alive after the duel; episode 38 only orders the
     // stage.
     { episode: 38, chapter: 243, source: 'chapter', value: [...FALLEN_LANCE] },

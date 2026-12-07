@@ -40971,6 +40971,126 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25052",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25052",
       "contentSha256": "ab02a07cd597145aa3591523d29474f7ad8d03ffe07f479afd56f6fe5934e629"
+    },
+    "got-en-The_Wars_To_Come-740202.json": {
+      "locale": "en",
+      "title": "The Wars To Come",
+      "revision": 740202,
+      "revisionDate": "2026-06-27T12:27:11Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Wars_To_Come",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740202",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740202",
+      "contentSha256": "3b68fdb4e1fca86f734f6088f4e885221abb2731d33e8c4cdc7cf6a491659679"
+    },
+    "got-en-The_House_of_Black_and_White-748570.json": {
+      "locale": "en",
+      "title": "The House of Black and White",
+      "revision": 748570,
+      "revisionDate": "2026-09-04T09:36:19Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748570",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748570",
+      "contentSha256": "a72d660841b7a9f96adf64102d6354c5f6fe7048b105feabdc4d050c7db7dadf"
+    },
+    "got-en-High_Sparrow-749217.json": {
+      "locale": "en",
+      "title": "High Sparrow",
+      "revision": 749217,
+      "revisionDate": "2026-10-30T04:01:48Z",
+      "url": "https://gameofthrones.fandom.com/wiki/High_Sparrow",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749217",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749217",
+      "contentSha256": "0bc657b8d5d1ea526edcaad3d017044714011764d7aca79b27970aed3356bd46"
+    },
+    "got-en-Sons_of_the_Harpy-740208.json": {
+      "locale": "en",
+      "title": "Sons of the Harpy",
+      "revision": 740208,
+      "revisionDate": "2026-06-27T12:29:19Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740208",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740208",
+      "contentSha256": "33fef0996ebde80c6e251bc1e918e8ea4af04d4f4b6853643c1c1b588096f7e6"
+    },
+    "got-en-Kill_the_Boy-740307.json": {
+      "locale": "en",
+      "title": "Kill the Boy",
+      "revision": 740307,
+      "revisionDate": "2026-06-27T13:06:21Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740307",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740307",
+      "contentSha256": "d0a5b516c8deb9188bc1a28458bd5043bd743088a2ec4716042d9b5a2237e04a"
+    },
+    "got-en-Unbowed,_Unbent,_Unbroken-744721.json": {
+      "locale": "en",
+      "title": "Unbowed, Unbent, Unbroken",
+      "revision": 744721,
+      "revisionDate": "2026-07-23T08:51:18Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Unbowed%2C_Unbent%2C_Unbroken",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=744721",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744721",
+      "contentSha256": "f7a6dcc4626d2c968ffdab24c35e28abec5ee08010dd43a4322b5cdd22dfd357"
+    },
+    "got-en-The_Gift-740212.json": {
+      "locale": "en",
+      "title": "The Gift",
+      "revision": 740212,
+      "revisionDate": "2026-06-27T12:30:35Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Gift",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740212",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740212",
+      "contentSha256": "dcc13a2f11ee074b992086853688453a9cb4b1f7904322a8ef20e308337dec47"
+    },
+    "got-en-Hardhome_(episode)-734023.json": {
+      "locale": "en",
+      "title": "Hardhome (episode)",
+      "revision": 734023,
+      "revisionDate": "2026-04-22T16:58:37Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Hardhome_%28episode%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=734023",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=734023",
+      "contentSha256": "79e6d84633e7db913ce35f6342244de361701d0324befb24f85a57abe017cf1b"
+    },
+    "got-en-The_Dance_of_Dragons-748980.json": {
+      "locale": "en",
+      "title": "The Dance of Dragons",
+      "revision": 748980,
+      "revisionDate": "2026-10-05T15:16:32Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748980",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748980",
+      "contentSha256": "f54f8a8f638c5c0a3a16153d124b6fb56ae33bcec9ff837ccba42fdac9d7278d"
+    },
+    "got-en-Bowen_Marsh-728267.json": {
+      "locale": "en",
+      "title": "Bowen Marsh",
+      "revision": 728267,
+      "revisionDate": "2026-02-05T07:14:59Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Bowen_Marsh",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728267",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728267",
+      "contentSha256": "e2dcf8caa1551d5c7d9e775fbcfca12d9f5bbe7ea6e9bc6cafaefcc1fb2f2dc7"
+    },
+    "iaf-en-Samwell_I_-_A_Feast_for_Crows-16913.json": {
+      "locale": "en",
+      "title": "Samwell I - A Feast for Crows",
+      "revision": 16913,
+      "revisionDate": "2016-07-21T00:23:30Z",
+      "url": "https://iceandfire.fandom.com/wiki/Samwell_I_-_A_Feast_for_Crows",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16913",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16913",
+      "contentSha256": "b082de93fb4ff262b441ec12f7880e9dcbfa21a34a27cd6c090a6e99c6a1294b"
+    },
+    "iaf-en-Castle_Black-13668.json": {
+      "locale": "en",
+      "title": "Castle Black",
+      "revision": 13668,
+      "revisionDate": "2015-06-07T15:13:28Z",
+      "url": "https://iceandfire.fandom.com/wiki/Castle_Black",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=13668",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=13668",
+      "contentSha256": "cdddc476e9e860c329d3d73de008c30b279686bca210bc655b256fcf9fdfbd48"
     }
   }
 }

@@ -5416,8 +5416,8 @@ export const season1: ThronesSaga = {
         en: 'He jousts in the tourney for the new Hand and kills a young knight with his lance. When they were boys, he pushed his younger brother’s face into a fire over a toy, and the scars still show.',
       },
       // Both media kill him, years apart: the show in "The Bells" (episode
-      // 72), the books by the venom, Qyburn preparing his skull in Cersei IV
-      // (chapter 243, unverified; #1287).
+      // 72), the books by the venom: Cersei tells the small council he has
+      // died in Cersei IV (chapter 243; #1287, checked in #1836).
       status: [
         { episode: 4, chapter: 30, value: 'alive' },
         // Deliberately one entry for two different deaths, one per medium,

@@ -3313,6 +3313,10 @@ export const placesRedrawn: Redrawings = {
       source: 'chapter',
       value: CASTLE_BLACK_BURNED,
     },
+    // Rebuilding: the builders start a new switchback stair in Samwell I of
+    // A Feast for Crows (AFFC 5, site 231; A Wiki of Ice and Fire, Castle
+    // Black). The books' alone (the show damages neither); episode 41
+    // orders it.
     {
       episode: 41,
       chapter: 231,
