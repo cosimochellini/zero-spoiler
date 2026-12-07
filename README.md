@@ -51,9 +51,9 @@ site.
 - **Hunter x Hunter**, from the Hunter Exam to Kakin, up to its latest chapter:
   about 330 characters, 30 Nen abilities and 40 places. The abilities page
   groups the Nen abilities by Nen type.
-- **Game of Thrones**, the first three seasons and the books up to chapter 52 of
-  the third, with the fourth season and the rest of the third book being filed:
-  about 260 characters and 110 places.
+- **Game of Thrones**, the first four seasons and the first three books, with
+  the fifth season and the fourth book being filed: about 270 characters and 110
+  places.
 
 Every entry has its own line drawing, made for this project, except the newest
 Game of Thrones characters, which show a placeholder until theirs is drawn;
