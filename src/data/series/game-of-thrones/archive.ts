@@ -133,7 +133,14 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   ],
   // The fifth stage's cast row (#1834): its filing children (#1837) add
   // each lead as they file it.
-  'season-5': [],
+  'season-5': [
+    // Dorne (#1843): the prince who will not go to war, his daughter who
+    // plots in the books, and his brother's paramour who seeks vengeance in
+    // the show.
+    'doran-martell',
+    'arianne-martell',
+    'ellaria-sand',
+  ],
 }
 
 const { core } = sagaArchive({

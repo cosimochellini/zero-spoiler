@@ -4754,5 +4754,14 @@
     }
   },
   "omitted": {},
-  "pending": {}
+  "pending": {
+    "doran-martell": "#1859",
+    "areo-hotah": "#1859",
+    "trystane-martell": "#1859",
+    "obara-sand": "#1859",
+    "nymeria-sand": "#1859",
+    "tyene-sand": "#1859",
+    "arianne-martell": "#1859",
+    "gerold-dayne": "#1859"
+  }
 }

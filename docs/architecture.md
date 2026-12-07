@@ -518,6 +518,12 @@ chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
 Braavos, is in `art/seasons.ts` and stays out of the archive until the season
 files a record (#1835).
 
+The Dorne group (#1843) files Doran Martell and Obara Sand in both media
+(episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
+alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
+(247) in the books alone. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-dorne.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -823,15 +829,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 380                                                                                     |
-| Characters             | 269                                                                                     |
+| Records                | 388                                                                                     |
+| Characters             | 277                                                                                     |
 | Places                 | 111                                                                                     |
-| Saga modules           | 4                                                                                       |
-| Line drawings          | 384, one per record and 4 for the seasons' headings, plus 268 redrawings of 191 records |
+| Saga modules           | 5                                                                                       |
+| Line drawings          | 393, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1344                                                                                    |
-| Affiliation steps      | 319                                                                                     |
-| Status steps           | 504                                                                                     |
+| Dated timelines        | 1365                                                                                    |
+| Affiliation steps      | 327                                                                                     |
+| Status steps           | 522                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->
