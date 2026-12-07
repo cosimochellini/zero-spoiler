@@ -36174,6 +36174,14 @@ export const season1Relationships = {
       source: 'chapter',
       value: [kingsLanding2.janTyrionBook, kingsLanding2.janJacelyn],
     },
+    // #1825: Tyrion as the former Hand from Tyrion XV (141), where the books
+    // end his post. Episode 20 only orders it.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [harrenhal3.janTyrion148, kingsLanding2.janJacelyn],
+    },
     // Stage 3 (#1655): Jacelyn in the past tense from Tyrion I (148), where
     // the books tell his death. Episode 20, his death pair, only orders it.
     {

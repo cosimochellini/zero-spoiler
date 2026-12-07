@@ -9426,7 +9426,7 @@ const FORMER_HAND: { at: number; owner: string; through: number }[] = [
   { owner: 'alayaya', at: 141, through: 225 },
   { owner: 'osmund-kettleblack', at: 141, through: 225 },
   { owner: 'lollys-stokeworth', at: 141, through: 225 },
-  { owner: 'janos-slynt', at: 148, through: 203 },
+  { owner: 'janos-slynt', at: 141, through: 203 },
 ]
 
 describe.each(LOCALES)(
