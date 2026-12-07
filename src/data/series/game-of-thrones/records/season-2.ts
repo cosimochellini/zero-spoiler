@@ -1639,10 +1639,29 @@ export const season2: ThronesSaga = {
     'osmund-kettleblack': {
       relationships: season2Relationships['osmund-kettleblack'],
       chronicle: season2Chronicles['osmund-kettleblack'],
-      role: {
-        it: 'Cavaliere della Guardia reale',
-        en: 'Knight of the Kingsguard',
-      },
+      role: [
+        {
+          episode: 18,
+          chapter: 123,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia reale',
+            en: 'Knight of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1842): Cersei tells Jaime that Ser Osmund will command
+        // the Kingsguard while Jaime is at Riverrun, Jaime III of A Feast
+        // for Crows (site chapter 253). Episode 44 only orders it.
+        {
+          episode: 44,
+          chapter: 253,
+          source: 'chapter',
+          value: {
+            it: 'Al comando della Guardia reale',
+            en: 'In command of the Kingsguard',
+          },
+        },
+      ],
       log: {
         it: 'Lui e i suoi fratelli servono la regina, che lo nomina nella Guardia reale insieme a Balon Swann.',
         en: 'He and his brothers serve the queen, who names him to the Kingsguard alongside Balon Swann.',
@@ -2079,6 +2098,17 @@ export const season2: ThronesSaga = {
             en: 'Betrothed to King Tommen',
           },
         },
+        // Stage 5 (#1842): she weds Tommen at the Great Sept, "High Sparrow"
+        // (episode 43) and Cersei III of A Feast for Crows (site chapter
+        // 238).
+        {
+          episode: 43,
+          chapter: 238,
+          value: {
+            it: 'Regina, moglie di re Tommen',
+            en: 'Queen, wife of King Tommen',
+          },
+        },
       ],
       log: {
         it: 'È la giovane moglie di re Renly, e il loro matrimonio lega Casa Tyrell alla sua causa. Renly la presenta a Catelyn Stark.',
@@ -2086,6 +2116,12 @@ export const season2: ThronesSaga = {
       },
       status: [
         { episode: 13, chapter: 96, value: 'alive' },
+        // Stage 5 (#1842): the Faith holds her in the Great Sept's cells.
+        // The show's High Sparrow has her taken after her brother's inquest
+        // for bearing false witness, "Unbowed, Unbent, Unbroken" (episode
+        // 46); the books' Faith takes her and her cousins on the charges
+        // Cersei arranged, Cersei X (site chapter 269).
+        { episode: 46, chapter: 269, value: 'imprisoned' },
         // The show alone: she dies in the wildfire under the Great Sept in
         // "The Winds of Winter" (episode 60); the books leave her alive, so
         // chapter 344 only orders it (#1471).
@@ -2102,7 +2138,26 @@ export const season2: ThronesSaga = {
     'mace-tyrell': {
       relationships: season2Relationships['mace-tyrell'],
       chronicle: season2Chronicles['mace-tyrell'],
-      role: { it: 'Lord di Alto Giardino', en: 'Lord of Highgarden' },
+      role: [
+        {
+          episode: 32,
+          chapter: 139,
+          value: { it: 'Lord di Alto Giardino', en: 'Lord of Highgarden' },
+        },
+        // Stage 5 (#1842), show only: at the small council of "The House of
+        // Black and White" (episode 42) the king makes him master of coin.
+        // The books give the post to Gyles Rosby; chapter 243, the council
+        // of Cersei IV that the episode adapts, only orders it.
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'episode',
+          value: {
+            it: 'Lord di Alto Giardino e maestro del conio',
+            en: 'Lord of Highgarden and master of coin',
+          },
+        },
+      ],
       log: {
         it: 'È il padre di Margaery e Loras Tyrell, e ha portato la sua casata dalla parte di re Joffrey.',
         en: 'He is the father of Margaery and Loras Tyrell, and has brought his house over to King Joffrey’s side.',

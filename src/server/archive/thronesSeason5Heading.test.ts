@@ -58,10 +58,11 @@ describe('the fifth season’s heading', () => {
 
   it.each([
     // Each medium's frame turns to season 5 with that medium's first season-5
-    // record: the filing child that files it moves its row to `season-5` and
-    // `teal`, the other row staying until that medium has one too.
-    { unit: 'episode', count: LAST_EPISODE, season: 'season-4', tint: 'wine' },
-    { unit: 'chapter', count: LAST_CHAPTER, season: 'season-4', tint: 'wine' },
+    // record. King's Landing (#1842) files the first in both: the High
+    // Sparrow at episode 43, Gyles Rosby and Falyse Stokeworth at chapter
+    // 233.
+    { unit: 'episode', count: LAST_EPISODE, season: 'season-5', tint: 'teal' },
+    { unit: 'chapter', count: LAST_CHAPTER, season: 'season-5', tint: 'teal' },
   ] as const)(
     'frames a reader at $unit $count in $season',
     ({ unit, count, season, tint }) => {

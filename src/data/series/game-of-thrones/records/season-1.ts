@@ -4250,9 +4250,31 @@ export const season1: ThronesSaga = {
             en: 'Queen, mother of the new king',
           },
         },
+        // Stage 5 (#1842), books only: in Cersei I of A Feast for Crows
+        // (site chapter 229) Jaime refuses to be Hand and she tells him she
+        // will rule as queen regent until Tommen comes of age. The show never
+        // makes her regent; episode 41 only orders it.
+        {
+          episode: 41,
+          chapter: 229,
+          source: 'chapter',
+          value: {
+            it: 'Regina reggente per re Tommen',
+            en: 'Queen regent for King Tommen',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
+        // Stage 5 (#1842): the Faith takes her at the Great Sept and the
+        // septas lock her in a cell: "The Gift" (episode 47) and Cersei X
+        // (site chapter 269).
+        { episode: 47, chapter: 269, value: 'imprisoned' },
+        // Back in the Red Keep after her walk of atonement, awaiting trial:
+        // "Mother's Mercy" (episode 50). The books tell the walk in Cersei II
+        // of A Dance with Dragons (site chapter 337), so that later pin
+        // stands (#852) and nothing of it is told before then.
+        { episode: 50, chapter: 337, value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -5478,6 +5500,12 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 5, chapter: 30, value: 'alive' },
+        // Stage 5 (#1842), show only: Lancel's Faith Militant drag him from
+        // the practice yard to the Great Sept's cells in "Sons of the Harpy"
+        // (episode 44). The books never arrest him (he leads the assault on
+        // Dragonstone instead); chapter 258, Cersei VII, the chapter the
+        // episode adapts for him, only orders it.
+        { episode: 44, chapter: 258, source: 'episode', value: 'imprisoned' },
         { episode: 60, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -6677,6 +6705,31 @@ export const season1: ThronesSaga = {
             en: 'Knight in the queen’s service',
           },
         },
+        // Stage 5 (#1842): at Lord Tywin's wake he begs Cersei's
+        // forgiveness and speaks of his new faith: "The Wars To Come"
+        // (episode 41) and Cersei II of A Feast for Crows (site chapter 233).
+        {
+          episode: 41,
+          chapter: 233,
+          value: {
+            it: 'Penitente, devoto alla Fede',
+            en: 'Penitent, devoted to the Faith',
+          },
+        },
+        // He serves the Faith in arms: the show's Faith Militant, the star
+        // carved on his brow, in "Sons of the Harpy" (episode 44); the
+        // books' Warrior's Sons, whose vows he means to take in Jaime IV
+        // (256) and is in King's Landing for by Cersei VIII (site chapter
+        // 262), the later pin (A Wiki of Ice and Fire, High Sparrow, cites
+        // both).
+        {
+          episode: 44,
+          chapter: 262,
+          value: {
+            it: 'Votato al Credo Militante',
+            en: 'Sworn to the Faith Militant',
+          },
+        },
       ],
       log: {
         it: 'È uno degli scudieri di re Robert Baratheon e lo serve da vicino. Il re lo tratta con poca pazienza.',
@@ -6694,6 +6747,12 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 31,
           value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
+        // Stage 5 (#1842): with his role step above, 44 / 262.
+        {
+          episode: 44,
+          chapter: 262,
+          value: { it: 'Credo Militante', en: 'Faith Militant' },
         },
       ],
     },
@@ -7145,10 +7204,40 @@ export const season1: ThronesSaga = {
     'kevan-lannister': {
       relationships: season1Relationships['kevan-lannister'],
       chronicle: season1Chronicles['kevan-lannister'],
-      role: {
-        it: 'Fratello e capitano di lord Tywin',
-        en: 'Lord Tywin’s brother and captain',
-      },
+      role: [
+        {
+          episode: 8,
+          chapter: 57,
+          value: {
+            it: 'Fratello e capitano di lord Tywin',
+            en: 'Lord Tywin’s brother and captain',
+          },
+        },
+        // Stage 5 (#1842): he refuses the queen's offer and leaves court.
+        // The show's "The House of Black and White" (episode 42) has him
+        // turn down her council and go to Casterly Rock; the books have him
+        // refuse to be Hand unless she leaves the city, in Cersei II (233),
+        // and ride west with Lord Tywin's body in Jaime II (site chapter
+        // 242), the pin.
+        {
+          episode: 42,
+          chapter: 242,
+          value: {
+            it: 'Fratello di lord Tywin, lontano dalla corte',
+            en: 'Lord Tywin’s brother, gone from court',
+          },
+        },
+        // Show only: Pycelle summons him back as Hand and he has arrived by
+        // "Hardhome" (episode 48). The books bring him back in A Dance with
+        // Dragons as Lord Regent, not Hand; Cersei I there (site chapter
+        // 326), the chapter the episode adapts for him, only orders it.
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'episode',
+          value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
+        },
+      ],
       log: {
         it: 'Combatte al fianco del fratello Tywin nell’esercito Lannister. È con lui quando Tyrion raggiunge l’esercito con i clan delle montagne.',
         en: 'He fights beside his brother Tywin in the Lannister army. He is with him when Tyrion reaches the army with the mountain clans.',

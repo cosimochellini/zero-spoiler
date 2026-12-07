@@ -1234,6 +1234,14 @@ export const season3: ThronesSaga = {
             en: 'Healer stripped of his maester’s chain',
           },
         },
+        // Stage 5 (#1842): master of whisperers on the queen's small
+        // council, in Varys's place: "The House of Black and White" (episode
+        // 42) and Cersei IV of A Feast for Crows (site chapter 243).
+        {
+          episode: 42,
+          chapter: 243,
+          value: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
+        },
       ],
       log: {
         it: 'Si trova a Harrenhal mentre il castello è in mano agli uomini del Nord.',

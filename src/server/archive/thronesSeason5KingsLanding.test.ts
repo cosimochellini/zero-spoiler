@@ -1,0 +1,397 @@
+import { describe, expect, it } from 'vitest'
+
+import { season5 } from '~/data/series/game-of-thrones/records/season-5'
+import type { Entity } from '~/data/types'
+import { type Locale, LOCALES } from '~/i18n/locales'
+import type { Bookmark } from '~/lib/progress/episode'
+import type { CharacterStatus } from '~/lib/view/records'
+import { LOADED_SERIES } from '~/test/series'
+
+import { characterPage } from './pages.server'
+import { type Reader, readerFor } from './reader.server'
+
+const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
+if (series === undefined) {
+  throw new Error('Season 5 tests require Game of Thrones')
+}
+const { archive } = series
+
+type Unit = 'chapter' | 'episode'
+
+/**
+ * Each season-5 King's Landing record's gate in each medium, as filed
+ * (#1842); `source` for one medium, whose other number only orders the
+ * record; `opens` for a status other than alive at the gate.
+ */
+const RECORDS: {
+  chapter: number
+  episode: number
+  id: string
+  opens?: CharacterStatus
+  source?: Unit
+}[] = [
+  { id: 'high-sparrow', episode: 43, chapter: 262 },
+  { id: 'osney-kettleblack', episode: 42, chapter: 243, source: 'chapter' },
+  { id: 'aurane-waters', episode: 42, chapter: 243, source: 'chapter' },
+  { id: 'orton-merryweather', episode: 42, chapter: 243, source: 'chapter' },
+  { id: 'harys-swyft', episode: 42, chapter: 243, source: 'chapter' },
+  { id: 'gyles-rosby', episode: 41, chapter: 233, source: 'chapter' },
+  { id: 'falyse-stokeworth', episode: 41, chapter: 233, source: 'chapter' },
+  { id: 'balman-byrch', episode: 43, chapter: 250, source: 'chapter' },
+  {
+    id: 'blue-bard',
+    episode: 46,
+    chapter: 265,
+    source: 'chapter',
+    opens: 'imprisoned',
+  },
+]
+
+/**
+ * Every role step the group adds after a record's gate, new records' and
+ * earlier stages' alike, by its English text; `source` for a step one medium
+ * alone tells.
+ */
+const STEPS: {
+  chapter: number
+  en: string
+  episode: number
+  id: string
+  source?: Unit
+}[] = [
+  { id: 'high-sparrow', en: 'High Septon', episode: 44, chapter: 262 },
+  {
+    id: 'aurane-waters',
+    en: 'Fled with the royal fleet',
+    episode: 47,
+    chapter: 269,
+    source: 'chapter',
+  },
+  {
+    id: 'orton-merryweather',
+    en: 'Hand of the King',
+    episode: 46,
+    chapter: 265,
+    source: 'chapter',
+  },
+  {
+    id: 'orton-merryweather',
+    en: 'Former Hand, fled from court',
+    episode: 47,
+    chapter: 269,
+    source: 'chapter',
+  },
+  {
+    id: 'harys-swyft',
+    en: 'Lord treasurer',
+    episode: 46,
+    chapter: 265,
+    source: 'chapter',
+  },
+  {
+    id: 'harys-swyft',
+    en: 'Governing the realm with Pycelle',
+    episode: 47,
+    chapter: 269,
+    source: 'chapter',
+  },
+  {
+    id: 'cersei-lannister',
+    en: 'Queen regent for King Tommen',
+    episode: 41,
+    chapter: 229,
+    source: 'chapter',
+  },
+  {
+    id: 'margaery-tyrell',
+    en: 'Queen, wife of King Tommen',
+    episode: 43,
+    chapter: 238,
+  },
+  {
+    id: 'lancel-lannister',
+    en: 'Penitent, devoted to the Faith',
+    episode: 41,
+    chapter: 233,
+  },
+  {
+    id: 'lancel-lannister',
+    en: 'Sworn to the Faith Militant',
+    episode: 44,
+    chapter: 262,
+  },
+  {
+    id: 'kevan-lannister',
+    en: 'Lord Tywin’s brother, gone from court',
+    episode: 42,
+    chapter: 242,
+  },
+  {
+    id: 'kevan-lannister',
+    en: 'Hand of the King',
+    episode: 48,
+    chapter: 326,
+    source: 'episode',
+  },
+  { id: 'qyburn', en: 'Master of whisperers', episode: 42, chapter: 243 },
+  {
+    id: 'mace-tyrell',
+    en: 'Lord of Highgarden and master of coin',
+    episode: 42,
+    chapter: 243,
+    source: 'episode',
+  },
+  {
+    id: 'osmund-kettleblack',
+    en: 'In command of the Kingsguard',
+    episode: 44,
+    chapter: 253,
+    source: 'chapter',
+  },
+  {
+    id: 'taena-merryweather',
+    en: 'Queen Cersei’s confidante',
+    episode: 43,
+    chapter: 238,
+    source: 'chapter',
+  },
+  {
+    id: 'taena-merryweather',
+    en: 'Fled from court with her husband',
+    episode: 47,
+    chapter: 269,
+    source: 'chapter',
+  },
+]
+
+/** Every status step the group adds after a record's gate. */
+const STATUS_STEPS: {
+  chapter: number
+  episode: number
+  id: string
+  source?: Unit
+  value: CharacterStatus
+}[] = [
+  { id: 'cersei-lannister', episode: 47, chapter: 269, value: 'imprisoned' },
+  // The show's release after the walk; the books' walk keeps its later
+  // threshold in A Dance with Dragons (#852).
+  { id: 'cersei-lannister', episode: 50, chapter: 337, value: 'alive' },
+  { id: 'margaery-tyrell', episode: 46, chapter: 269, value: 'imprisoned' },
+  {
+    id: 'loras-tyrell',
+    episode: 44,
+    chapter: 258,
+    source: 'episode',
+    value: 'imprisoned',
+  },
+  {
+    id: 'osney-kettleblack',
+    episode: 47,
+    chapter: 269,
+    source: 'chapter',
+    value: 'imprisoned',
+  },
+  {
+    id: 'gyles-rosby',
+    episode: 46,
+    chapter: 265,
+    source: 'chapter',
+    value: 'deceased',
+  },
+  {
+    id: 'falyse-stokeworth',
+    episode: 44,
+    chapter: 258,
+    source: 'chapter',
+    value: 'imprisoned',
+  },
+  {
+    id: 'balman-byrch',
+    episode: 44,
+    chapter: 258,
+    source: 'chapter',
+    value: 'deceased',
+  },
+]
+
+const UNITS: Unit[] = ['episode', 'chapter']
+
+/** The fifth stage's last episode and chapter (#1834). */
+const EDGE = { episode: 50, chapter: 271 }
+
+function at(unit: Unit, count: number): Bookmark {
+  return unit === 'chapter' ?
+      { mode: 'chapter', chapter: count }
+    : { mode: 'episode', episode: count }
+}
+
+/** A reader at this count of this unit, in this locale. */
+function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
+  return readerFor(archive, at(unit, count), locale)
+}
+
+/** The reader of the other medium at its last count. */
+function otherAtTheEnd(source: Unit): Reader {
+  return source === 'episode' ?
+      reader('chapter', archive.series.chapterCeiling)
+    : reader('episode', archive.series.episodeCeiling)
+}
+
+/** A row with its medium named. */
+type ByUnitResult<T> = T & { unit: Unit }
+
+/** Each row in each unit that tells it. */
+function byUnit<T extends { source?: Unit }>(rows: T[]): ByUnitResult<T>[] {
+  return rows.flatMap((row) =>
+    UNITS.filter((unit) => (row.source ?? unit) === unit).map((unit) => ({
+      ...row,
+      unit,
+    })),
+  )
+}
+
+/** Each record in each locale and in each unit that tells it, at its gate. */
+const GATES = byUnit(RECORDS).flatMap((record) =>
+  LOCALES.map((locale) => ({
+    id: record.id,
+    gate: record.unit === 'chapter' ? record.chapter : record.episode,
+    locale,
+    unit: record.unit,
+  })),
+)
+
+const byText = (a: string, b: string): number => a.localeCompare(b)
+
+function opened(id: string, view: Reader): boolean {
+  const page = characterPage(id, view)
+  return page !== undefined && 'detail' in page && page.detail.slot.open
+}
+
+function character(id: string): Entity {
+  const record = archive.getCharacter(id)
+  if (record === undefined) {
+    throw new Error(`Missing ${id} fixture`)
+  }
+  return record
+}
+
+describe('the fifth season’s King’s Landing cast', () => {
+  it('files these records', () => {
+    // Each cast group's test lists its own records; the season holds them
+    // all.
+    expect(season5.entries.map(({ id }) => id).toSorted(byText)).toStrictEqual(
+      expect.arrayContaining(RECORDS.map(({ id }) => id).toSorted(byText)),
+    )
+  })
+
+  it.each(GATES)(
+    'opens $id at its named scene by $unit in $locale',
+    ({ id, gate, locale, unit }) => {
+      expect(opened(id, reader(unit, gate, locale))).toBe(true)
+    },
+  )
+
+  it.each(GATES)(
+    'keeps $id closed one $unit before it in $locale',
+    ({ id, gate, locale, unit }) => {
+      expect(opened(id, reader(unit, gate - 1, locale))).toBe(false)
+    },
+  )
+
+  it.each(RECORDS.filter(({ source }) => source !== undefined))(
+    'never opens the one-medium $id to a reader of the other',
+    ({ id, source = 'episode' }) => {
+      expect(opened(id, otherAtTheEnd(source))).toBe(false)
+    },
+  )
+
+  it.each(byUnit(RECORDS))(
+    'opens $id by $unit by the stage’s edge',
+    ({ id, unit }) => {
+      expect(opened(id, reader(unit, EDGE[unit]))).toBe(true)
+    },
+  )
+})
+
+describe('the new records’ status', () => {
+  it.each(byUnit(RECORDS))(
+    '$id has its opening status at its $unit gate',
+    ({ id, episode, chapter, unit, opens = 'alive' }) => {
+      const gate = unit === 'chapter' ? chapter : episode
+
+      expect(
+        archive.latestOf(reader(unit, gate), character(id), 'status'),
+      ).toBe(opens)
+    },
+  )
+})
+
+describe.each(byUnit(STEPS))(
+  '$id: “$en” by $unit',
+  ({ id, en, episode, chapter, unit }) => {
+    // A page names a role as a whole string of its own.
+    const shown = (count: number): boolean =>
+      JSON.stringify(characterPage(id, reader(unit, count)) ?? null).includes(
+        JSON.stringify(en),
+      )
+
+    it('at its pin, not one before', () => {
+      const pin = unit === 'chapter' ? chapter : episode
+
+      expect(shown(pin - 1)).toBe(false)
+      expect(shown(pin)).toBe(true)
+    })
+  },
+)
+
+describe('the steps one medium alone tells', () => {
+  it.each(STEPS.filter(({ source }) => source !== undefined))(
+    'never shows “$en” on $id to a reader of the other medium',
+    ({ id, en, source = 'episode' }) => {
+      const page = JSON.stringify(
+        characterPage(id, otherAtTheEnd(source)) ?? null,
+      )
+
+      expect(page).not.toContain(JSON.stringify(en))
+    },
+  )
+})
+
+describe.each(byUnit(STATUS_STEPS))(
+  '$id: $value by $unit',
+  ({ id, value, episode, chapter, unit }) => {
+    it('at its pin, not one before', () => {
+      const pin = unit === 'chapter' ? chapter : episode
+      const status = (count: number): unknown =>
+        archive.latestOf(reader(unit, count), character(id), 'status')
+
+      expect(status(pin - 1)).not.toBe(value)
+      expect(status(pin)).toBe(value)
+    })
+  },
+)
+
+describe('the stage’s edge', () => {
+  it('keeps Cersei held by the Faith for a reader of the books at 271', () => {
+    // Her walk and release are A Dance with Dragons' (337), past the stage.
+    expect(
+      archive.latestOf(
+        reader('chapter', EDGE.chapter),
+        character('cersei-lannister'),
+        'status',
+      ),
+    ).toBe('imprisoned')
+  })
+})
+
+describe('the season’s leads', () => {
+  it('lists the King’s Landing leads', () => {
+    expect(archive.leads['season-5']).toStrictEqual(
+      expect.arrayContaining([
+        'cersei-lannister',
+        'high-sparrow',
+        'margaery-tyrell',
+      ]),
+    )
+  })
+})

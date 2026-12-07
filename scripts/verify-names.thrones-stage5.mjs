@@ -6,16 +6,33 @@
  * `./verify-names.thrones-stage4.mjs` does.
  */
 
+import { characters } from './verify-names.thrones.mjs'
+
 /**
  * Each fifth-stage character's Italian Wikipedia page, as `Page#Section` for
  * a section.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_5_TITLES = {}
+export const THRONES_STAGE_5_TITLES = {
+  // #1842, the fifth stage's King's Landing cast.
+  'high-sparrow': characters('Alto Passero'),
+  'osney-kettleblack': characters('Osney Kettleblack'),
+  'orton-merryweather': characters('Orton Merryweather'),
+  'harys-swyft': characters('Harys Swift'),
+  'falyse-stokeworth': characters('Falyse Stokeworth'),
+}
 
 /**
  * Fifth-stage names kept after a hand check found no Italian page; see
  * `NAMES_KEPT`.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_5_KEPT = {}
+export const THRONES_STAGE_5_KEPT = {
+  // #1842, the fifth stage's King's Landing cast. No Italian Wikipedia
+  // section: the names stay as they are until the Mondadori forms are
+  // checked; "Bardo Blu" is a rendering of the epithet, not checked.
+  'aurane-waters': 'Aurane Waters',
+  'gyles-rosby': 'Gyles Rosby',
+  'balman-byrch': 'Balman Byrch',
+  'blue-bard': 'Bardo Blu',
+}
