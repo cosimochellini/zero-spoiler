@@ -1,5 +1,5 @@
 import type { Drawings } from '~/data/art/stroke'
-import { circle, dots, shadow } from '~/lib/svg/primitives'
+import { circle, dots, SEA, shadow } from '~/lib/svg/primitives'
 
 /**
  * A longsword standing point down at x 80, its grip and its crossguard, as
@@ -179,5 +179,41 @@ export const SEASON_DRAWINGS = {
     },
     { d: 'M78 150 Q76 144 80 138 Q84 144 82 150', role: 'soft' },
     { d: 'M30 150 H130', role: 'ambient', dashed: true },
+  ],
+  /**
+   * The Titan of Braavos astride the mouth of the harbour, one fist raised,
+   * its feet on the two stone ridges, with a galley passing under it between
+   * its legs. Arya sails under it in "The House of Black and White"
+   * (episode 42) and in Arya I of A Feast for Crows (chapter 232). Both media
+   * put her aboard a Braavosi ship bound for the city at the end of the
+   * season before (episode 40; Arya XIII, chapter 218), the show sailed under
+   * the Titan in season 4, and the city's drawing has been the Titan since it
+   * was named, so the landmark shows nothing past the season's start. The
+   * ridges' far faces and the Titan's far side are hatched; the accent is
+   * the helm.
+   */
+  'season-5': [
+    {
+      d: 'M22 152 L26 132 L38 122 H60 L68 132 L70 152 M90 152 L92 132 L100 122 H122 L134 132 L138 152',
+    },
+    { d: 'M46 122 L68 80 M58 122 L80 90 L102 122 M114 122 L92 80' },
+    { d: 'M66 80 H94 L97 90 H63 Z' },
+    { d: 'M68 80 L66 54 M92 80 L94 54 M64 54 H96' },
+    {
+      d: 'M80 56 V78 M71 90 L70 86 M80 90 V86 M89 90 L90 86 M50 106 L60 108 M110 106 L100 108',
+      role: 'soft',
+    },
+    { d: 'M74 54 V42 Q80 32 86 42 V54 M74 47 H86 M80 34 V26', role: 'accent' },
+    {
+      d: 'M96 54 L110 40 L112 24 M92 62 L104 44 L105 24 M103 24 H115 L116 16 Q109 10 102 16 Z',
+    },
+    { d: 'M64 54 L56 80 M68 62 L62 82' },
+    {
+      d: 'M86 62 l4 -2 M86 70 l4 -2 M122 132 l4 -2 M125 141 l4 -2 M58 132 l4 -2 M60 141 l4 -2',
+      role: 'ambient',
+    },
+    { d: 'M68 146 H92 L88 152 H72 Z M80 146 V140 M80 122 V116' },
+    { d: 'M72 122 H88 Q91 131 88 140 H72 Q69 131 72 122 Z', role: 'soft' },
+    ...SEA,
   ],
 } satisfies Drawings

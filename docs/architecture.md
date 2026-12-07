@@ -437,7 +437,7 @@ Castamere as a ruin and Meereen as its Great Pyramid, and adds Meereen's taking
 and the show's bombardment of it, Last Hearth overrun in the show, Missandei
 freed, Brienne's empty stand in the show, Theon's escape, and Steelshanks
 Walton's book gate at 181. The fourth stage, season 4 and the book's chapters
-53–81, Tyrion VI to the epilogue (episodes 31–40, site chapters 197–225), is
+53–81, Tyrion VI to the epilogue (episodes 31–40, site chapters 197–225), was
 filed under #1739 in `records/season-4.ts` and its `SEASON_4_PLACES`. The
 heading's drawing, the two swords made from Ice, is in `art/seasons.ts`, and
 `game-of-thrones/archive.ts` leaves a season's heading drawing out of the
@@ -510,6 +510,13 @@ barrow, Tommen's crown and Arstan's sword. It splits Mag the Mighty's death into
 the show's shut gate and the books' wrenched one, and adds show-only deaths at
 their gates for Lommy, Mandon Moore and Amory Lorch, and Barristan Selmy's sword
 back on its rack in the show at episode 23.
+
+The fifth stage, season 5 and the whole of _A Feast for Crows_, prologue to
+chapter 45 (episodes 41–50, site chapters 226–271), is filed under #1834 in
+`records/season-5.ts` and its `SEASON_5_PLACES`; _A Dance with Dragons_ (site
+chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
+Braavos, is in `art/seasons.ts` and stays out of the archive until the season
+files a record (#1835).
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to

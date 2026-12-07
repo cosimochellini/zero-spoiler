@@ -11,7 +11,8 @@
  * a few chapter pages (the prologue, Arya I and Sansa I among them, #1456);
  * the rest are A Wiki of Ice and Fire's, read only through the Firecrawl tool.
  * Of *A Storm of Swords* it has none (#1627): every chapter page is A Wiki of
- * Ice and Fire's, cached in the main checkout's `.gate/firecrawl/`.
+ * Ice and Fire's, cached in the main checkout's `.gate/firecrawl/`, and so is
+ * every chapter page of *A Feast for Crows* (#1835).
  */
 
 const SHOW = 'https://gameofthrones.fandom.com/wiki/'
@@ -64,6 +65,21 @@ const EPISODE_37 = `${SHOW}Mockingbird`
 const EPISODE_38 = `${SHOW}The_Mountain_and_the_Viper`
 const EPISODE_39 = `${SHOW}The_Watchers_on_the_Wall`
 const EPISODE_40 = `${SHOW}The_Children`
+// Season 5 (#1835). Episodes 43, 44, 48 and 49 carry "(episode)": their bare
+// titles are a character, a group, a village and a war. Episode 41's page
+// capitalises "To"; its lower-case title redirects to the soundtrack.
+/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-5 chronicles of #1841 */
+const EPISODE_41 = `${SHOW}The_Wars_To_Come`
+const EPISODE_42 = `${SHOW}The_House_of_Black_and_White`
+const EPISODE_43 = `${SHOW}High_Sparrow_(episode)`
+const EPISODE_44 = `${SHOW}Sons_of_the_Harpy_(episode)`
+const EPISODE_45 = `${SHOW}Kill_the_Boy`
+const EPISODE_46 = `${SHOW}Unbowed,_Unbent,_Unbroken`
+const EPISODE_47 = `${SHOW}The_Gift`
+const EPISODE_48 = `${SHOW}Hardhome_(episode)`
+const EPISODE_49 = `${SHOW}The_Dance_of_Dragons_(episode)`
+const EPISODE_50 = `${SHOW}Mother's_Mercy`
+/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the season-5 episodes */
 const DANY_I = `${BOOKS}Daenerys_I_-_A_Game_of_Thrones`
 const DANY_II = `${BOOKS}Daenerys_II_-_A_Game_of_Thrones`
 const DANY_III = `${BOOKS}Daenerys_III_-_A_Game_of_Thrones`
@@ -126,6 +142,14 @@ const ASOS_AWOIAF = `${AWOIAF}A_Storm_of_Swords-Chapter_`
 /* eslint-enable @typescript-eslint/no-unused-vars -- back on after the A Storm of Swords pattern */
 /* eslint-disable-next-line @typescript-eslint/no-unused-vars -- cited by the season-4 chronicles of #1746 */
 const ASOS_EPILOGUE = `${AWOIAF}A_Storm_of_Swords-Epilogue`
+// A Feast for Crows (#1835). A Wiki of Ice and Fire's page is
+// `${AFFC_AWOIAF}N`, N counting from the chapter after the prologue, so the
+// site chapter is 226 + N; the prologue is site chapter 226. The fifth stage
+// is the whole book, to chapter 45 (site 271).
+/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-5 chronicles of #1841 */
+const AFFC_PROLOGUE = `${AWOIAF}A_Feast_for_Crows-Prologue`
+const AFFC_AWOIAF = `${AWOIAF}A_Feast_for_Crows-Chapter_`
+/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the A Feast for Crows pattern */
 // The Essos and Qarth cast of the second stage (#1478): Daenerys I to V of
 // A Clash of Kings, site chapters 86, 101, 114, 122 and 137.
 const ACOK_12 = `${ACOK_AWOIAF}12`

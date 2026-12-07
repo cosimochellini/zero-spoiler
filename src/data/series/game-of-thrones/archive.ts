@@ -13,6 +13,7 @@ import { SEASON_1_PLACES } from './records/season-1'
 import { SEASON_2_PLACES } from './records/season-2'
 import { SEASON_3_PLACES } from './records/season-3'
 import { SEASON_4_PLACES } from './records/season-4'
+import { SEASON_5_PLACES } from './records/season-5'
 import { sagas as seasons } from './sagas'
 
 /**
@@ -24,9 +25,9 @@ const sagas = seasons.filter((season) => season.entries.length > 0)
 
 /**
  * The drawings, less the heading drawing of a season with no record yet.
- * Season 4's landmark is drawn before its first record (#1740); no reader
- * can reach a heading the archive does not hold, so it stays out until the
- * season files one.
+ * Seasons 4 and 5 drew their landmarks before their first records (#1740,
+ * #1835); no reader can reach a heading the archive does not hold, so each
+ * stays out until its season files one.
  */
 const unfiled = new Set<string>()
 for (const { entries, heading } of seasons) {
@@ -130,6 +131,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'daenerys-targaryen',
     'jorah-mormont',
   ],
+  // The fifth stage's cast row (#1834): its filing children (#1837) add
+  // each lead as they file it.
+  'season-5': [],
 }
 
 const { core } = sagaArchive({
@@ -139,6 +143,7 @@ const { core } = sagaArchive({
     ...SEASON_2_PLACES,
     ...SEASON_3_PLACES,
     ...SEASON_4_PLACES,
+    ...SEASON_5_PLACES,
   },
   redrawings: REDRAWINGS,
   sagas,
