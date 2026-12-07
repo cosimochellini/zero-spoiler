@@ -7168,6 +7168,128 @@ const dreadfort4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stale cards outside the stage-4 groups (#1825), as in
+ * `season-1.relationships.ts`: Jorah banished in "The Mountain and the
+ * Viper" (38) and Daenerys VI (215); Tyrion no longer Hand in Tyrion XV
+ * (141); Rast killed by Ghost in "First of His Name" (35); Selyse and
+ * Shireen at the Castle Black pyre in "The Children" (40).
+ */
+const followUp4 = {
+  xarJorahBanishedShow: {
+    character: 'jorah-mormont',
+    type: { en: 'Her former adviser', it: 'Il suo ex consigliere' },
+    summary: {
+      en: 'Daenerys’s knight, who had the Dothraki seize Xaro’s gold and jewels. Daenerys later banished Jorah.',
+      it: 'Il cavaliere di Daenerys, che ha fatto prendere ai dothraki l’oro e i gioielli di Xaro. Più tardi Daenerys ha bandito Jorah.',
+    },
+  },
+  xarJorahBanishedBook: {
+    character: 'jorah-mormont',
+    type: { en: 'Her former adviser', it: 'Il suo ex consigliere' },
+    summary: {
+      en: 'Daenerys’s knight, who warned her that Xaro meant to win one of her dragons through the marriage. Daenerys later banished Jorah.',
+      it: 'Il cavaliere di Daenerys, che l’ha avvertita che Xaro voleva sposarla per avere uno dei draghi. Più tardi Daenerys ha bandito Jorah.',
+    },
+  },
+  quaJorahBanished: {
+    character: 'jorah-mormont',
+    type: { en: 'Her former knight', it: 'Il suo ex cavaliere' },
+    summary: {
+      en: 'Daenerys’s knight, who said Quaithe’s warning was right but did not trust Quaithe. Daenerys later banished Jorah.',
+      it: 'Il cavaliere di Daenerys, che ha detto che l’avvertimento di Quaithe era giusto, ma non si fidava di Quaithe. Più tardi Daenerys ha bandito Jorah.',
+    },
+  },
+  kovJorahBanished: {
+    character: 'jorah-mormont',
+    type: { en: 'Exiled knight', it: 'Cavaliere in esilio' },
+    summary: {
+      en: 'The khaleesi’s knight, who went with Kovarro and her to the House of the Undying. Daenerys later banished Jorah.',
+      it: 'Il cavaliere della khaleesi, che con Kovarro l’ha accompagnata alla Casa degli Eterni. Più tardi Daenerys ha bandito Jorah.',
+    },
+  },
+  jacTyrionFormer: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand he served', it: 'Ex Primo Cavaliere che serviva' },
+    summary: {
+      en: 'The former Hand, whom Jacelyn served as commander of the City Watch. Jacelyn sent for Tyrion when Cleos Frey came with peace terms, and Jacelyn’s men overtook the party taking Tommen out of the city.',
+      it: 'L’ex Primo Cavaliere, che Jacelyn ha servito come comandante della Guardia cittadina. Jacelyn ha mandato a chiamare Tyrion quando è arrivato Cleos Frey con le condizioni di pace, e gli uomini di Jacelyn hanno raggiunto il gruppo che portava Tommen fuori città.',
+    },
+  },
+  alaTyrionFormer: {
+    character: 'tyrion-lannister',
+    type: { en: 'Client', it: 'Cliente' },
+    summary: {
+      en: 'The former Hand, who came to her at Chataya’s brothel and slipped away down a hidden shaft. Alayaya kept Tyrion’s secret when the queen had her seized.',
+      it: 'L’ex Primo Cavaliere, che veniva da lei al bordello di Chataya e poi spariva lungo un cunicolo nascosto. Alayaya ha mantenuto il segreto di Tyrion quando la regina l’ha fatta prendere.',
+    },
+  },
+  osmTyrionFormer: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former Hand', it: 'Ex Primo Cavaliere' },
+    summary: {
+      en: 'The former Hand, who set the Kingsguard to guard the king on the walls. Tywin holds the office now.',
+      it: 'L’ex Primo Cavaliere, che ha messo la Guardia reale a proteggere il re sulle mura. Ora la carica è di Tywin.',
+    },
+  },
+  lolTyrionFormer: {
+    character: 'tyrion-lannister',
+    type: { en: 'Match her mother wanted', it: 'Marito voluto dalla madre' },
+    summary: {
+      en: 'The former Hand, whose father Tywin holds the office now. Lady Tanda kept asking Tyrion to supper, wanting him as a husband for Lollys.',
+      it: 'L’ex Primo Cavaliere: ora la carica è del padre, Tywin. Lady Tanda continuava a invitare Tyrion a cena, perché lo voleva come marito per Lollys.',
+    },
+  },
+  crRast35: {
+    character: 'rast',
+    type: { en: 'Guest who insulted him', it: 'Ospite che lo ha insultato' },
+    summary: {
+      en: 'A brother who demanded Craster’s hidden stores and called Craster a bastard. Craster threatened Rast with an axe. Rast later held the keep with the mutineers, and was killed by Ghost as he fled the fight there.',
+      it: 'Un confratello che pretendeva le provviste nascoste di Craster e gli ha dato del bastardo. Craster ha minacciato Rast con l’ascia. In seguito Rast ha occupato la fortezza con gli ammutinati, ed è stato ucciso da Spettro mentre fuggiva dallo scontro.',
+    },
+  },
+  selStannis40: {
+    character: 'stannis-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband the king, who breaks Mance’s host beyond the Wall. Selyse comes north with Stannis to Castle Black and watches the Watch burn its dead.',
+      it: 'Suo marito, il re, che sbaraglia l’esercito di Mance oltre la Barriera. Selyse accompagna Stannis a nord fino a Castello Nero e assiste al rogo dei caduti dei Guardiani della notte.',
+    },
+  },
+  selShireen40: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter, who also comes north to Castle Black.',
+      it: 'Sua figlia, che arriva anche lei a nord fino a Castello Nero.',
+    },
+  },
+  shiStannis40: {
+    character: 'stannis-baratheon',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, who breaks Mance’s host beyond the Wall. Shireen comes north with Stannis to Castle Black and watches the Watch burn its dead.',
+      it: 'Suo padre, che sbaraglia l’esercito di Mance oltre la Barriera. Shireen accompagna Stannis a nord fino a Castello Nero e assiste al rogo dei caduti dei Guardiani della notte.',
+    },
+  },
+  shiDavos40: {
+    character: 'davos-seaworth',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Her friend, whom she taught to read. Davos rides beside Stannis against Mance’s host.',
+      it: 'Il suo amico, a cui ha insegnato a leggere. Davos cavalca al fianco di Stannis contro l’esercito di Mance.',
+    },
+  },
+  shiSelyse40: {
+    character: 'selyse-baratheon',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother, who also comes north to Castle Black.',
+      it: 'Sua madre, che arriva anche lei a nord fino a Castello Nero.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -7242,6 +7364,18 @@ export const season2Relationships = {
         kingsLanding.jacTommen,
       ],
     },
+    // Stage 4 follow-up (#1825): Tyrion XV (141), where Tyrion wakes to his
+    // father as Hand.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [
+        followUp4.jacTyrionFormer,
+        kingsLanding.jacBoros,
+        kingsLanding.jacTommen,
+      ],
+    },
   ],
   // Books only: Tyrion V (chapter 94) and the court of rewards in Sansa VIII
   // (139).
@@ -7274,6 +7408,14 @@ export const season2Relationships = {
       chapter: 118,
       source: 'chapter',
       value: [kingsLanding.lolShae, kingsLanding.lolTyrion],
+    },
+    // Stage 4 follow-up (#1825): Tyrion XV (141), where Tyrion wakes to his
+    // father as Hand.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [kingsLanding.lolShae, followUp4.lolTyrionFormer],
     },
     // Stage 4 (#1763, round 2): Tyrion's arrest, Tyrion VIII (204).
     {
@@ -7315,6 +7457,18 @@ export const season2Relationships = {
         kingsLanding.osmCersei,
       ],
     },
+    // Stage 4 follow-up (#1825): Tyrion XV (141), where Tyrion wakes to his
+    // father as Hand.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [
+        followUp4.osmTyrionFormer,
+        kingsLanding.osmJoffreyGuard,
+        kingsLanding.osmCersei,
+      ],
+    },
     // Stage 4 (#1763, round 1): Tyrion VIII (204), the king's death.
     {
       episode: 32,
@@ -7334,6 +7488,14 @@ export const season2Relationships = {
       chapter: 128,
       source: 'chapter',
       value: [kingsLanding.alaCersei, kingsLanding.alaTyrion],
+    },
+    // Stage 4 follow-up (#1825): Tyrion XV (141), where Tyrion wakes to his
+    // father as Hand.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [kingsLanding.alaCersei, followUp4.alaTyrionFormer],
     },
   ],
   // Books only: Sansa VIII (chapter 139), the court of rewards. The show
@@ -7412,6 +7574,20 @@ export const season2Relationships = {
         essos.kovRakharoDead,
       ],
     },
+    // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
+    // and the Viper" (38) and Daenerys VI (215).
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos.kovDaenerysHouse,
+        essos.kovXaroVault,
+        followUp4.kovJorahBanished,
+        essos.kovMalakho,
+        essos.kovRakharoDead,
+      ],
+    },
   ],
   'malakho': [
     {
@@ -7480,6 +7656,30 @@ export const season2Relationships = {
         essos.xarJorahChapter,
       ],
     },
+    // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
+    // and the Viper" (38) and Daenerys VI (215).
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        essos.xarDaenerysVault,
+        essos.xarDoreah,
+        followUp4.xarJorahBanishedShow,
+        essos.xarMalakho,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        essos.xarDaenerysShips,
+        essos.xarPyatPree,
+        essos.xarQuaithe,
+        followUp4.xarJorahBanishedBook,
+      ],
+    },
   ],
   'pyat-pree': [
     {
@@ -7527,6 +7727,20 @@ export const season2Relationships = {
         essos.quaXaro,
         essos.quaPyatPree,
         essos.quaJorah,
+      ],
+    },
+    // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
+    // and the Viper" (38) and Daenerys VI (215).
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        essos.quaDaenerysAsshai,
+        essos.quaJhogoWary,
+        essos.quaXaro,
+        essos.quaPyatPree,
+        followUp4.quaJorahBanished,
       ],
     },
   ],
@@ -7922,6 +8136,18 @@ export const season2Relationships = {
         wall3.crKarl177,
         wall3.crDirk177,
         wall3.crGillySon,
+      ],
+    },
+    // Stage 4 follow-up (#1825): Ghost kills Rast in "First of His Name" (35).
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'episode',
+      value: [
+        wall3.crJeor24,
+        followUp4.crRast35,
+        wall3.crGillySon,
+        wall3.crSam24,
       ],
     },
   ],
@@ -10071,6 +10297,18 @@ export const season2Relationships = {
         dragonstone3.selShireenShow25,
       ],
     },
+    // Stage 4 follow-up (#1825): the Castle Black pyre in "The Children"
+    // (40).
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'episode',
+      value: [
+        followUp4.selStannis40,
+        dragonstone3.selMelisandreShow25,
+        followUp4.selShireen40,
+      ],
+    },
   ],
   'shireen-baratheon': [
     {
@@ -10117,6 +10355,18 @@ export const season2Relationships = {
         stormlands.shiMelisandre,
         stormlands.shiStannis,
         dragonstone3.shiCressenDead180,
+      ],
+    },
+    // Stage 4 follow-up (#1825): the Castle Black pyre in "The Children"
+    // (40).
+    {
+      episode: 40,
+      chapter: 217,
+      source: 'episode',
+      value: [
+        followUp4.shiStannis40,
+        followUp4.shiDavos40,
+        followUp4.shiSelyse40,
       ],
     },
   ],
