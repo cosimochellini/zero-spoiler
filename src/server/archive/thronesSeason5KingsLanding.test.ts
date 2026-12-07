@@ -8,6 +8,7 @@ import type { CharacterStatus } from '~/lib/view/records'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
+import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
@@ -32,11 +33,11 @@ const RECORDS: {
 }[] = [
   { id: 'high-sparrow', episode: 43, chapter: 262 },
   { id: 'osney-kettleblack', episode: 42, chapter: 243, source: 'chapter' },
-  { id: 'aurane-waters', episode: 42, chapter: 243, source: 'chapter' },
+  { id: 'aurane-waters', episode: 42, chapter: 242, source: 'chapter' },
   { id: 'orton-merryweather', episode: 42, chapter: 243, source: 'chapter' },
   { id: 'harys-swyft', episode: 42, chapter: 243, source: 'chapter' },
   { id: 'gyles-rosby', episode: 41, chapter: 233, source: 'chapter' },
-  { id: 'falyse-stokeworth', episode: 41, chapter: 233, source: 'chapter' },
+  { id: 'falyse-stokeworth', episode: 43, chapter: 250, source: 'chapter' },
   { id: 'balman-byrch', episode: 43, chapter: 250, source: 'chapter' },
   {
     id: 'blue-bard',
@@ -49,20 +50,36 @@ const RECORDS: {
 
 /**
  * Every role step the group adds after a record's gate, new records' and
- * earlier stages' alike, by its English text; `source` for a step one medium
- * alone tells.
+ * earlier stages' alike, by its English and Italian text; `source` for a step
+ * one medium alone tells.
  */
 const STEPS: {
   chapter: number
   en: string
   episode: number
   id: string
+  it: string
   source?: Unit
 }[] = [
-  { id: 'high-sparrow', en: 'High Septon', episode: 44, chapter: 262 },
+  {
+    id: 'high-sparrow',
+    en: 'High Septon',
+    it: 'Alto Septon',
+    episode: 44,
+    chapter: 262,
+  },
+  {
+    id: 'aurane-waters',
+    en: 'Grand admiral',
+    it: 'Grande ammiraglio',
+    episode: 42,
+    chapter: 243,
+    source: 'chapter',
+  },
   {
     id: 'aurane-waters',
     en: 'Fled with the royal fleet',
+    it: 'Fuggito con la flotta reale',
     episode: 47,
     chapter: 269,
     source: 'chapter',
@@ -70,6 +87,7 @@ const STEPS: {
   {
     id: 'orton-merryweather',
     en: 'Hand of the King',
+    it: 'Primo Cavaliere del re',
     episode: 46,
     chapter: 265,
     source: 'chapter',
@@ -77,6 +95,7 @@ const STEPS: {
   {
     id: 'orton-merryweather',
     en: 'Former Hand, fled from court',
+    it: 'Ex Primo Cavaliere, fuggito dalla corte',
     episode: 47,
     chapter: 269,
     source: 'chapter',
@@ -84,6 +103,7 @@ const STEPS: {
   {
     id: 'harys-swyft',
     en: 'Lord treasurer',
+    it: 'Tesoriere',
     episode: 46,
     chapter: 265,
     source: 'chapter',
@@ -91,6 +111,7 @@ const STEPS: {
   {
     id: 'harys-swyft',
     en: 'Governing the realm with Pycelle',
+    it: 'Al governo del regno con Pycelle',
     episode: 47,
     chapter: 269,
     source: 'chapter',
@@ -98,6 +119,7 @@ const STEPS: {
   {
     id: 'cersei-lannister',
     en: 'Queen regent for King Tommen',
+    it: 'Regina reggente per re Tommen',
     episode: 41,
     chapter: 229,
     source: 'chapter',
@@ -105,38 +127,50 @@ const STEPS: {
   {
     id: 'margaery-tyrell',
     en: 'Queen, wife of King Tommen',
+    it: 'Regina, moglie di re Tommen',
     episode: 43,
     chapter: 238,
   },
   {
     id: 'lancel-lannister',
     en: 'Penitent, devoted to the Faith',
+    it: 'Penitente, devoto alla Fede',
     episode: 41,
     chapter: 233,
   },
   {
     id: 'lancel-lannister',
     en: 'Sworn to the Faith Militant',
+    it: 'Votato al Credo Militante',
     episode: 44,
     chapter: 262,
   },
   {
     id: 'kevan-lannister',
     en: 'Lord Tywin’s brother, gone from court',
+    it: 'Fratello di lord Tywin, lontano dalla corte',
     episode: 42,
     chapter: 242,
   },
   {
     id: 'kevan-lannister',
     en: 'Hand of the King',
+    it: 'Primo Cavaliere del re',
     episode: 48,
     chapter: 326,
     source: 'episode',
   },
-  { id: 'qyburn', en: 'Master of whisperers', episode: 42, chapter: 243 },
+  {
+    id: 'qyburn',
+    en: 'Master of whisperers',
+    it: 'Maestro dei sussurri',
+    episode: 42,
+    chapter: 243,
+  },
   {
     id: 'mace-tyrell',
     en: 'Lord of Highgarden and master of coin',
+    it: 'Lord di Alto Giardino e maestro del conio',
     episode: 42,
     chapter: 243,
     source: 'episode',
@@ -144,6 +178,7 @@ const STEPS: {
   {
     id: 'osmund-kettleblack',
     en: 'In command of the Kingsguard',
+    it: 'Al comando della Guardia reale',
     episode: 44,
     chapter: 253,
     source: 'chapter',
@@ -151,6 +186,7 @@ const STEPS: {
   {
     id: 'taena-merryweather',
     en: 'Queen Cersei’s confidante',
+    it: 'Confidente della regina Cersei',
     episode: 43,
     chapter: 238,
     source: 'chapter',
@@ -158,6 +194,7 @@ const STEPS: {
   {
     id: 'taena-merryweather',
     en: 'Fled from court with her husband',
+    it: 'Fuggita dalla corte con il marito',
     episode: 47,
     chapter: 269,
     source: 'chapter',
@@ -298,6 +335,20 @@ describe('the fifth season’s King’s Landing cast', () => {
     },
   )
 
+  it.each(GATES)(
+    'draws $id at its gate by $unit in $locale, and not one before',
+    ({ id, gate, locale, unit }) => {
+      const strokes = JSON.stringify(
+        drawingOf(character(id), reader(unit, gate, locale)).strokes,
+      )
+      const page = (count: number): string =>
+        JSON.stringify(characterPage(id, reader(unit, count, locale)) ?? null)
+
+      expect(page(gate - 1)).not.toContain(strokes)
+      expect(page(gate)).toContain(strokes)
+    },
+  )
+
   it.each(RECORDS.filter(({ source }) => source !== undefined))(
     'never opens the one-medium $id to a reader of the other',
     ({ id, source = 'episode' }) => {
@@ -326,23 +377,61 @@ describe('the new records’ status', () => {
   )
 })
 
+/** Where and in what a page is read: its record, unit, count and locale. */
+interface Spot {
+  count: number
+  id: string
+  locale: Locale
+  unit: Unit
+}
+
+/** Whether this record's page at this count names this whole string. */
+function shows({ count, id, locale, unit }: Spot, text: string): boolean {
+  // A page names a role as a whole string of its own.
+  return JSON.stringify(
+    characterPage(id, reader(unit, count, locale)) ?? null,
+  ).includes(JSON.stringify(text))
+}
+
 describe.each(byUnit(STEPS))(
   '$id: “$en” by $unit',
-  ({ id, en, episode, chapter, unit }) => {
-    // A page names a role as a whole string of its own.
-    const shown = (count: number): boolean =>
-      JSON.stringify(characterPage(id, reader(unit, count)) ?? null).includes(
-        JSON.stringify(en),
-      )
+  ({ id, en, it: italian, episode, chapter, unit }) => {
+    const pin = unit === 'chapter' ? chapter : episode
 
-    it('at its pin, not one before', () => {
-      const pin = unit === 'chapter' ? chapter : episode
-
-      expect(shown(pin - 1)).toBe(false)
-      expect(shown(pin)).toBe(true)
+    it.each([
+      { locale: 'en' as const, text: en },
+      { locale: 'it' as const, text: italian },
+    ])('at its pin, not one before, in $locale', ({ locale, text }) => {
+      expect(shows({ id, unit, count: pin - 1, locale }, text)).toBe(false)
+      expect(shows({ id, unit, count: pin, locale }, text)).toBe(true)
     })
   },
 )
+
+describe('Lancel’s Faith Militant', () => {
+  // Both media: the show's Faith Militant in "Sons of the Harpy" (44), the
+  // books' Warrior's Sons by Cersei VIII (262).
+  const PIN = { episode: 44, chapter: 262 }
+  const AFFILIATION = { en: 'Faith Militant', it: 'Credo Militante' }
+
+  it.each(UNITS.flatMap((unit) => LOCALES.map((locale) => ({ unit, locale }))))(
+    'joins it by $unit at its pin, not one before, in $locale',
+    ({ unit, locale }) => {
+      const record = character('lancel-lannister')
+      const joined = (count: number): unknown =>
+        archive.latestOf(reader(unit, count, locale), record, 'affiliation')
+
+      expect(joined(PIN[unit] - 1)).not.toStrictEqual(AFFILIATION)
+      expect(joined(PIN[unit])).toStrictEqual(AFFILIATION)
+      expect(
+        shows(
+          { id: 'lancel-lannister', unit, count: PIN[unit], locale },
+          AFFILIATION[locale],
+        ),
+      ).toBe(true)
+    },
+  )
+})
 
 describe('the steps one medium alone tells', () => {
   it.each(STEPS.filter(({ source }) => source !== undefined))(

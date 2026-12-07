@@ -19,9 +19,9 @@ import type { ThronesSaga, ThronesVocabulary } from './saga'
  *
  * A book-only record's episode only orders it: it is the episode that
  * adapts the record's gate chapter (the Game of Thrones Wiki's "In the
- * books" lists), so 41 for Cersei II (233), 42 for Cersei IV (243), 43 for
- * Cersei III and V (238, 250), 44 for Cersei VI and VII (254, 258), 46 for
- * Cersei IX (265) and 47 for Cersei X (269).
+ * books" lists), so 41 for Cersei II (233), 42 for Jaime II and Cersei IV
+ * (242, 243), 43 for Cersei III and V (238, 250), 44 for Cersei VI and VII
+ * (254, 258), 46 for Cersei IX (265) and 47 for Cersei X (269).
  */
 export const season5: ThronesSaga = {
   name: { it: 'Stagione 5', en: 'Season 5' },
@@ -104,12 +104,23 @@ export const season5: ThronesSaga = {
         },
       ],
     },
-    // Books only: his log is Cersei IV's (chapter 243), where Cersei seats
-    // him on her small council as grand admiral and grants him his
-    // dromonds (A Wiki of Ice and Fire, Chapter 17; Ice and Fire Wiki,
-    // Aurane Waters, for the Blackwater).
+    // Books only: his log is Jaime II's (chapter 242), where Jaime asks
+    // Cersei about the rumour that she will name him master of ships and
+    // urges Paxter Redwyne instead (A Wiki of Ice and Fire, Chapter 16), and
+    // Cersei III's (238), where she notices him at the wedding feast and
+    // his silver hair marks him a Velaryon (Chapter 12). Cersei IV (243)
+    // seats him on her small council as grand admiral (Chapter 17).
     'aurane-waters': {
       role: [
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: {
+            it: 'Bastardo di Casa Velaryon, a corte',
+            en: 'Bastard of House Velaryon, at court',
+          },
+        },
         {
           episode: 42,
           chapter: 243,
@@ -129,11 +140,11 @@ export const season5: ThronesSaga = {
         },
       ],
       log: {
-        it: 'È un bastardo di Casa Velaryon. Ha combattuto per Stannis sulle Acque Nere, poi si è inginocchiato a re Joffrey. La regina Cersei lo nomina grande ammiraglio nel suo concilio ristretto e gli dà il denaro per costruire una nuova flotta di dromoni.',
-        en: 'He is a bastard of House Velaryon. He fought for Stannis on the Blackwater, then bent the knee to King Joffrey. Queen Cersei names him grand admiral on her small council and gives him the coin to build a new fleet of dromonds.',
+        it: 'È un bastardo di Casa Velaryon, e i capelli d’argento lo fanno somigliare al principe Rhaegar. A corte si dice che la regina Cersei voglia nominarlo maestro delle navi. Jaime gliene chiede conto e le consiglia piuttosto lord Paxter Redwyne.',
+        en: 'He is a bastard of House Velaryon, and his silver hair makes him look like Prince Rhaegar. At court the rumour is that Queen Cersei means to name him master of ships. Jaime asks her about it and tells her she would do better with Lord Paxter Redwyne.',
       },
       status: [
-        { episode: 42, chapter: 243, source: 'chapter', value: 'alive' },
+        { episode: 42, chapter: 242, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -241,12 +252,13 @@ export const season5: ThronesSaga = {
     // Books only: his log is Cersei II's (chapter 233), where Cersei tells
     // Mace Tyrell that Lord Gyles has already accepted the post of master
     // of coin, then rides back to the Red Keep with him and asks him (A Wiki
-    // of Ice and Fire, Chapter 7; Ice and Fire Wiki, Gyles Rosby).
+    // of Ice and Fire, Chapter 7; Ice and Fire Wiki, Gyles Rosby). The log
+    // names Gyles in both sentences, so neither reads as Mace.
     'gyles-rosby': {
       role: { it: 'Maestro del conio', en: 'Master of coin' },
       log: {
-        it: 'È un vecchio lord malato. Ai funerali di lord Tywin la regina Cersei dice a Mace Tyrell che lui ha già accettato il posto di maestro del conio, prima ancora di averglielo chiesto. Sulla via del ritorno alla Fortezza Rossa glielo chiede, e lui accetta.',
-        en: 'He is an old and sickly lord. At Lord Tywin’s funeral Queen Cersei tells Mace Tyrell that he has already accepted the post of master of coin, before she has even asked him. On the way back to the Red Keep she asks him, and he accepts.',
+        it: 'È un vecchio lord malato. Ai funerali di lord Tywin la regina Cersei dice a Mace Tyrell che lord Gyles ha già accettato il posto di maestro del conio, prima ancora di averlo chiesto a Gyles. Sulla via del ritorno alla Fortezza Rossa la regina lo chiede a Gyles, e Gyles accetta.',
+        en: 'He is an old and sickly lord. At Lord Tywin’s funeral Queen Cersei tells Mace Tyrell that Lord Gyles has already accepted the post of master of coin, before she has even asked Gyles. On the way back to the Red Keep the queen asks Gyles, and Gyles accepts.',
       },
       status: [
         { episode: 41, chapter: 233, source: 'chapter', value: 'alive' },
@@ -264,19 +276,21 @@ export const season5: ThronesSaga = {
         },
       ],
     },
-    // Books only: her log is Cersei II's (chapter 233), where she is the
-    // first mourner at Tywin's funeral (A Wiki of Ice and Fire, Chapter 7).
+    // Books only: her log is Cersei V's (chapter 250), where she and her
+    // husband, Balman Byrch, are Cersei's dinner guests (A Wiki of Ice and
+    // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
+    // funeral, but its synopsis only narrates her (owner check).
     'falyse-stokeworth': {
       role: {
         it: 'Figlia maggiore di lady Tanda Stokeworth',
         en: 'Elder daughter of Lady Tanda Stokeworth',
       },
       log: {
-        it: 'È a corte per i funerali di lord Tywin. Dice alla regina Cersei che sua sorella Lollys sta per partorire e che la famiglia vorrebbe chiamare il bambino Tywin. La regina glielo proibisce.',
-        en: 'She is at court for Lord Tywin’s funeral. She tells Queen Cersei that her sister Lollys is about to give birth and that the family would like to name the child Tywin. The queen forbids it.',
+        it: 'Cena dalla regina Cersei con il marito, Balman Byrch, e porta la notizia che sua madre, lady Tanda, è caduta da cavallo e si è rotta l’anca. Racconta che lungo la strada il pupillo di lord Gyles Rosby ha negato loro ospitalità e che hanno incontrato dei briganti. La regina lascia capire di temere che Bronn nasconda Tyrion o raduni spade per lui.',
+        en: 'She dines at Queen Cersei’s table with her husband, Balman Byrch, and brings word that her mother, Lady Tanda, has fallen from her horse and broken her hip. She tells how Lord Gyles Rosby’s ward refused them hospitality on the road and how ruffians met them. The queen lets them see that she fears Bronn is hiding Tyrion or gathering swords for him.',
       },
       status: [
-        { episode: 41, chapter: 233, source: 'chapter', value: 'alive' },
+        { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
         // She flees to Cersei after her husband's death, and Cersei hands her
         // to Qyburn for the black cells, in Cersei VII (chapter 258,
         // Chapter 32). Her death is told only in an appendix of A Dance with
@@ -285,8 +299,8 @@ export const season5: ThronesSaga = {
       ],
       affiliation: [
         {
-          episode: 41,
-          chapter: 233,
+          episode: 43,
+          chapter: 250,
           source: 'chapter',
           value: { it: 'Casa Stokeworth', en: 'House Stokeworth' },
         },
@@ -341,9 +355,9 @@ export const season5: ThronesSaga = {
   },
   entries: [
     // #1842: King's Landing.
-    // Show: "High Sparrow" (episode 43), its title card, and the High
-    // Septon's demand that the small council execute the sparrows' leader,
-    // the High Sparrow (Game of Thrones Wiki, the episode and High Sparrow,
+    // Show: "High Sparrow" (episode 43), where the High Septon names him
+    // aloud as "the High Sparrow" when he demands that the small council
+    // execute the sparrows' leader (Game of Thrones Wiki, the episode and High Sparrow,
     // where he finds the name humorous). Books: A Wiki of Ice and Fire cites
     // Cersei VIII (Chapter 36, site 262) for the name, given him by the fool
     // Moon Boy; he first appears as the new High Septon in Cersei VI (254),
@@ -380,21 +394,22 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'osney-kettleblack', tint: 'ocher' },
     },
-    // Books: Cersei IV (site chapter 243), the small council where Cersei
-    // seats him as grand admiral (A Wiki of Ice and Fire, Chapter 17). Jaime
-    // II (242) has Jaime ask about the rumour that she will make him master
-    // of ships, and Cersei III (238) has her notice him at the wedding feast
-    // (owner checks). The show has no Aurane; episode 42 only orders him.
+    // Books: Jaime II (site chapter 242), Jaime asks Cersei about the
+    // rumour that she plans to name Aurane Waters her master of ships (A
+    // Wiki of Ice and Fire, Chapter 16). Cersei III (238) names him only in
+    // Cersei's thoughts at the wedding feast (owner check). Cersei IV (243)
+    // seats him as grand admiral, a role step. The show has no Aurane;
+    // episode 42 only orders him.
     {
       id: 'aurane-waters',
       kind: 'character',
       source: 'chapter',
       revealedAtEpisode: 42,
-      revealedAtChapter: 243,
+      revealedAtChapter: 242,
       name: { it: 'Aurane Waters', en: 'Aurane Waters' },
       summary: {
-        it: 'Un bastardo di Casa Velaryon a cui la regina affida la flotta reale.',
-        en: 'A bastard of House Velaryon whom the queen puts in charge of the royal fleet.',
+        it: 'Un bastardo di Casa Velaryon a cui, si dice, la regina vuole affidare le navi.',
+        en: 'A bastard of House Velaryon to whom, the rumour goes, the queen means to give her ships.',
       },
       visual: { art: 'aurane-waters', tint: 'azure' },
     },
@@ -450,16 +465,18 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'gyles-rosby', tint: 'lavender' },
     },
-    // Books: Cersei II (site chapter 233), the first mourner to speak to
-    // Cersei at Tywin's funeral (A Wiki of Ice and Fire, Chapter 7). Stage 2
-    // omitted her as background. The show has no Falyse; episode 41 only
-    // orders her.
+    // Books: Cersei V (site chapter 250), Cersei's dinner guests are
+    // "Falyse Stokeworth and her husband, Balman Byrch" (A Wiki of Ice and
+    // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
+    // funeral, but its synopsis only narrates her (owner check: whether the
+    // chapter names her in speech). Stage 2 omitted her as background. The
+    // show has no Falyse; episode 43 only orders her.
     {
       id: 'falyse-stokeworth',
       kind: 'character',
       source: 'chapter',
-      revealedAtEpisode: 41,
-      revealedAtChapter: 233,
+      revealedAtEpisode: 43,
+      revealedAtChapter: 250,
       name: { it: 'Falyse Stokeworth', en: 'Falyse Stokeworth' },
       summary: {
         it: 'La figlia maggiore di lady Tanda Stokeworth.',

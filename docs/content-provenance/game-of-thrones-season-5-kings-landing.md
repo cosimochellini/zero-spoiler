@@ -50,17 +50,17 @@ Gates as episode / site chapter. A `source` record gives the other number only
 to order it. Every new record shows the placeholder bust until the drawing child
 (#1850), and is `pending` → #1858 in the relationship registry.
 
-| Record                            | Show                                                                                                                                                                    | Books                                                                                                                      |
-| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| `high-sparrow`                    | 43, "High Sparrow": the title card, and the High Septon demands that the small council execute the sparrows' leader, the High Sparrow (episode page; High Sparrow page) | 262, Cersei VIII: the chapter A Wiki of Ice and Fire cites for the name, the fool Moon Boy's jape (owner check below)      |
-| `osney-kettleblack` (books only)  | none; 42 orders him                                                                                                                                                     | 243, Cersei IV: Taena tells Cersei that Dorcas fancies Osney Kettleblack, and Cersei sends for him                         |
-| `aurane-waters` (books only)      | none; 42 orders him                                                                                                                                                     | 243, Cersei IV: Cersei seats him on her small council as grand admiral                                                     |
-| `orton-merryweather` (books only) | none; 42 orders him                                                                                                                                                     | 243, Cersei IV: Cersei seats him as justiciar, her master of laws                                                          |
-| `harys-swyft` (books only)        | none; 42 orders him                                                                                                                                                     | 243, Cersei IV: he sits as Cersei's Hand                                                                                   |
-| `gyles-rosby` (books only)        | none; 41 orders him                                                                                                                                                     | 233, Cersei II: Cersei tells Mace that Gyles Rosby has accepted the post of master of coin, then asks him on the ride back |
-| `falyse-stokeworth` (books only)  | none; 41 orders her                                                                                                                                                     | 233, Cersei II: the first mourner to speak to Cersei at Tywin's funeral                                                    |
-| `balman-byrch` (books only)       | none; 43 orders him                                                                                                                                                     | 250, Cersei V: Cersei's dinner guests are Falyse and her husband, Balman Byrch                                             |
-| `blue-bard` (books only)          | none; 46 orders him                                                                                                                                                     | 265, Cersei IX: Cersei asks Taena and her husband to bring the Blue Bard to dinner                                         |
+| Record                            | Show                                                                                                                                                                          | Books                                                                                                                      |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `high-sparrow`                    | 43, "High Sparrow": the High Septon names him aloud as the High Sparrow when he demands that the small council execute the sparrows' leader (episode page; High Sparrow page) | 262, Cersei VIII: the chapter A Wiki of Ice and Fire cites for the name, the fool Moon Boy's jape (owner check below)      |
+| `osney-kettleblack` (books only)  | none; 42 orders him                                                                                                                                                           | 243, Cersei IV: Taena tells Cersei that Dorcas fancies Osney Kettleblack, and Cersei sends for him                         |
+| `aurane-waters` (books only)      | none; 42 orders him                                                                                                                                                           | 242, Jaime II: Jaime asks Cersei about the rumour that she plans to name Aurane Waters her master of ships                 |
+| `orton-merryweather` (books only) | none; 42 orders him                                                                                                                                                           | 243, Cersei IV: Cersei seats him as justiciar, her master of laws                                                          |
+| `harys-swyft` (books only)        | none; 42 orders him                                                                                                                                                           | 243, Cersei IV: he sits as Cersei's Hand                                                                                   |
+| `gyles-rosby` (books only)        | none; 41 orders him                                                                                                                                                           | 233, Cersei II: Cersei tells Mace that Gyles Rosby has accepted the post of master of coin, then asks him on the ride back |
+| `falyse-stokeworth` (books only)  | none; 43 orders her                                                                                                                                                           | 250, Cersei V: Cersei's dinner guests are Falyse Stokeworth and her husband, Balman Byrch                                  |
+| `balman-byrch` (books only)       | none; 43 orders him                                                                                                                                                           | 250, Cersei V: Cersei's dinner guests are Falyse and her husband, Balman Byrch                                             |
+| `blue-bard` (books only)          | none; 46 orders him                                                                                                                                                           | 265, Cersei IX: Cersei asks Taena and her husband to bring the Blue Bard to dinner                                         |
 
 No line that names a book-only record is quoted on the page read: each gate
 rests on the synopsis scene, as Taena's did in stage 4, and is on the unverified
@@ -72,8 +72,9 @@ list.
   the Seven, alive. Italian "Alto Passero" (Italian Wikipedia).
 - **Osney Kettleblack**: knight in the queen's service, House Kettleblack;
   imprisoned at 269 (Cersei X: chained and scourged below the Great Sept).
-- **Aurane Waters**: grand admiral, small council; fled with the royal fleet at
-  269 (Cersei X, from Qyburn). His Blackwater past is the Ice and Fire Wiki's.
+- **Aurane Waters**: bastard of House Velaryon, at court; grand admiral, small
+  council, at 243 (Cersei IV); fled with the royal fleet at 269 (Cersei X, from
+  Qyburn). Owner check: Cersei III (238) names him only in Cersei's thoughts.
 - **Orton Merryweather**: master of laws, House Merryweather; Hand of the King
   at 265 (Cersei IX); former Hand, fled from court at 269 (Cersei X).
 - **Harys Swyft**: Hand of the King, small council; lord treasurer at 265
@@ -81,9 +82,11 @@ list.
   "Harys Swift", Italian Wikipedia's section heading.
 - **Gyles Rosby**: master of coin, small council; dies at 265 (Cersei IX opens
   with Cersei blaming Pycelle for his death).
-- **Falyse Stokeworth**: elder daughter of Lady Tanda, House Stokeworth;
-  imprisoned at 258 (Cersei VII: Cersei hands her to Qyburn). Her death is told
-  only in _A Dance with Dragons_' appendix, so no step tells it.
+- **Falyse Stokeworth**: elder daughter of Lady Tanda, House Stokeworth. Owner
+  check: Cersei II (233) has her speak first at Tywin's funeral, but its
+  synopsis only narrates her, so the gate is Cersei V (250), where she is named
+  as a guest; imprisoned at 258 (Cersei VII: Cersei hands her to Qyburn). Her
+  death is told only in _A Dance with Dragons_' appendix, so no step tells it.
 - **Balman Byrch**: knight, House Byrch; dies at 258 (Falyse tells Cersei that
   Bronn killed him in single combat).
 - **Blue Bard**: singer, opens imprisoned at his gate (Qyburn breaks him in the
