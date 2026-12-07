@@ -1548,7 +1548,7 @@
     ],
     "unverified": [
       "Italian title 'Maestro dei sussurri' is it.wikipedia's form; the Mondadori books may say otherwise, but the dub governs.",
-      "Drawing stages (#1287): the Targaryen loyalty in \"The Wars to Come\" (episode 41, GOT501), show only, chapter 274 only orders it; the death in \"The Bells\" (episode 72, GOT805), show only.",
+      "Drawing stages (#1287): the Targaryen loyalty in \"The Wars to Come\" (episode 41, GOT501), show only, chapter 273 (Tyrion I of A Dance with Dragons, where the book brings Tyrion to Pentos) only orders it (#1836: was 274, Daenerys I); the death in \"The Bells\" (episode 72, GOT805), show only.",
       "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
       "Chronicles (#1771): the show stories rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Storm of Swords chapters 53 to 77; the chapters’ own text was not read."
     ]
@@ -1759,11 +1759,15 @@
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72",
       "https://gameofthrones.fandom.com/wiki/Oberyn_Martell",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
-      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62"
+      "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62",
+      "https://awoiaf.westeros.org/index.php/Gregor_Clegane",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_2",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_7",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_17"
     ],
     "unverified": [
       "Show step at episode 6 ('A Golden Crown'): Fandom's Gregor page cites GOT106 for Eddard's sentence; the episode page itself was not read.",
-      "Death (#1287): show in \"The Bells\" (episode 72, GOT805); books at Cersei IV of A Feast for Crows (AFFC 17, site chapter 243), where Qyburn prepares his skull (coordinator lead; AWOIAF not read: unverified). One status entry, 72/243, spans the two different deaths and is not a true episode-chapter anchor.",
+      "Death (#1287): show in \"The Bells\" (episode 72, GOT805); books at Cersei IV of A Feast for Crows (AFFC 17, site chapter 243), where his head goes to Dorne as promised (#1836: A Wiki of Ice and Fire's Gregor Clegane page, read through Firecrawl and not cached, cites Chapter 17 for his death; the cached chapter synopsis says only that the head is sent; Cersei II, site 233, still has him dying, and The Captain of the Guards, site 228, only has the head promised). One status entry, 72/243, spans the two different deaths and is not a true episode-chapter anchor.",
       "Return as the white-armoured knight (#1287): \"Mother's Mercy\" (episode 50, GOT510), show only.",
       "Stage 2 (#1465): castellan of Harrenhal in \"The Prince of Winterfell\" (episode 18), show only; the books leave Harrenhal to Amory Lorch (Arya VIII, 112). Episode not viewed.",
       "Stage 4 (#1748): Queen Cersei's champion in the trial by combat at 37 / 214. \"Mockingbird\" (episode 37): Cersei appoints him the Crown's champion when Tyrion demands a trial by combat (Gregor page, GOT407). Tyrion X (A Wiki of Ice and Fire, Chapter 70, site 214): Tyrion demands the trial by battle and Cersei's champion is Ser Gregor. Owner check, the later pin taken: in Tyrion IX (Chapter 66, site 210) Kevan only tells Tyrion that Cersei will name Gregor. Neither the episodes nor the books were viewed.",
@@ -2175,11 +2179,12 @@
       "https://it.wikipedia.org/wiki/Episodi_de_Il_Trono_di_Spade_(prima_stagione)",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
-      "https://gameofthrones.fandom.com/wiki/The_Watchers_on_the_Wall"
+      "https://gameofthrones.fandom.com/wiki/The_Watchers_on_the_Wall",
+      "https://awoiaf.westeros.org/index.php/Castle_Black"
     ],
     "unverified": [
       "Show gate: the arrival at the end of episode 2 is taken to be at Castle Black (Fandom first names it there); the first scene the synopsis sets \"At Castle Black\" is episode 3.",
-      "Stages (#1236): the stair's lower third breaks off and the common hall burns in Jon VII of ASOS (site 199); a new stair is being built in Samwell I of AFFC (site 231). The book's alone (the show damages neither); episodes 39 and 41 order them.",
+      "Stages (#1236): the stair's lower third breaks off and the common hall burns in Jon VII of ASOS (site 199); a new stair is being built in Samwell I of AFFC (site 231; #1836: A Wiki of Ice and Fire's Castle Black page, read through Firecrawl and not cached, cites Chapter 5; the cached chapter synopsis does not mention the stair). The book's alone (the show damages neither); episodes 39 and 41 order them.",
       "Visit 39 / 199 (#1743): the raiders who climbed the Wall attack from the south, in \"The Watchers on the Wall\" and Jon VII (the Thenns' attack). Neither the episodes nor the books were viewed."
     ]
   },
