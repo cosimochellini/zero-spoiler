@@ -5779,7 +5779,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'hodor': {
     '4:25': {
       source: EPISODE_4,
-      note: 'The synopsis: the stableboy who can only say “Hodor” carries Bran down to Robb’s meeting with Tyrion, who brings the saddle design. Book side: Bran IV (Ice and Fire Wiki chapter page, chapter 25): Hodor carries him downstairs to the hall where Tyrion shares the design. Lengthened for #1831: Bran’s fall, the visitor who asks for him, Robb in his father’s place with Theon, and Tyrion turning down Robb’s hospitality (“Cripples, Bastards, and Broken Things”, GOT104; the Ice and Fire Wiki’s Bran IV).',
+      note: 'The synopsis: the stableboy who can only say “Hodor” carries Bran down to Robb’s meeting with Tyrion, who brings the saddle design. Book side: Bran IV (Ice and Fire Wiki chapter page, chapter 25): Hodor carries him downstairs to the hall where Tyrion shares the design. Lengthened for #1831: Bran’s fall and Robb in his father’s place with Theon (GOT104 synopsis; the Ice and Fire Wiki’s Bran IV). Robb’s offer of hospitality is left out: Bran IV has Tyrion refuse it, while in GOT104 the offer goes to the men of the Watch.',
     },
     '11:90': {
       source: WF_BRAN_II,
