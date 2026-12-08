@@ -1606,8 +1606,8 @@ export const wano: OnePieceSaga = {
       relationships: wanoRelationships.yamato,
       role: { it: 'Figlio di Kaido', en: 'Kaido’s child' },
       log: {
-        it: 'È il figlio di Kaido, sparito da Onigashima quella mattina. Kaido manda i suoi sei ufficiali di punta a cercarlo, promette a chi lo riporterà il diritto di sfidare uno degli All-Star, e dice che un annuncio che sta per fare riguarda lui. Yamato porta una maschera da demone con una lunga criniera blu e una mazza chiodata.',
-        en: 'He is Kaido’s son, missing from Onigashima since that morning. Kaido sends his six leading officers to find him, promises whoever brings him back the right to challenge one of the All-Stars, and says that an announcement he is about to make concerns him. Yamato wears a demon mask with a long blue mane and carries a studded club.',
+        it: 'È il figlio di Kaido, sparito da Onigashima quel giorno. Kaido manda i suoi sei ufficiali di punta a cercarlo, promette a chi lo riporterà il diritto di sfidare uno degli All-Star, e dice che un annuncio che sta per fare riguarda lui. Yamato porta una maschera da demone con una lunga criniera blu e una mazza chiodata.',
+        en: 'He is Kaido’s son, missing from Onigashima since earlier that day. Kaido sends his six leading officers to find him, promises whoever brings him back the right to challenge one of the All-Stars, and says that an announcement he is about to make concerns him. Yamato wears a demon mask with a long blue mane and carries a studded club.',
       },
       status: [{ episode: 990, value: 'alive' }],
       affiliation: [

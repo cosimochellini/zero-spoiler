@@ -137,8 +137,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 233,
       name: { it: 'Orso Bartholomew', en: 'Bartholomew Kuma' },
       summary: {
-        it: 'Un uomo gigantesco della Flotta dei Sette, che risponde alla convocazione del Governo Mondiale a Marijoa prima di quasi tutti gli altri.',
-        en: 'A towering man among the Seven Warlords, who answers the World Government’s summons to Mary Geoise ahead of almost all the others.',
+        it: 'Un uomo gigantesco della Flotta dei Sette, che risponde alla convocazione del Governo Mondiale a Marijoa prima di quasi tutti gli altri, con una bibbia in mano.',
+        en: 'A towering man among the Seven Warlords, who answers the World Government’s summons to Mary Geoise ahead of almost all the others, a Bible in his hand.',
       },
       visual: { art: 'bartholomew-kuma', tint: 'sand' },
     },

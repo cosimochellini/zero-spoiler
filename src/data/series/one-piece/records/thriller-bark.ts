@@ -561,8 +561,8 @@ export const thrillerBark: OnePieceSaga = {
       relationships: thrillerBarkRelationships.ryuma,
       role: { it: 'Generale zombie', en: 'Zombie general' },
       log: {
-        it: 'È un Generale Zombie, di un altro livello, dice Hogback, rispetto agli zombie che la ciurma ha incontrato finora: il corpo di un samurai del Paese di Wano, rimesso in piedi con un’ombra rubata a qualcun altro. Una leggenda tramandata da secoli racconta che abbatté un drago volante. Porta una lama nera al fianco, e ride e si comporta proprio come lo scheletro che la ciurma ha incontrato in mare.',
-        en: 'He is a General Zombie, on another level, Hogback says, from the zombies the crew has met so far: the body of a samurai from Wano Country, set back on his feet with a shadow stolen from someone else. A legend handed down for centuries says that he cut down a flying dragon. He carries a black blade at his hip, and he laughs and behaves very much like the skeleton the crew met at sea.',
+        it: 'È un Generale Zombie, di un altro livello, dice Hogback, rispetto agli zombie che la ciurma ha incontrato finora: il corpo di un samurai del Paese di Wano, riportato in piedi dopo la morte. Una leggenda tramandata da secoli racconta che abbatté un drago volante. Porta una lama nera al fianco, e ride e si comporta proprio come lo scheletro che la ciurma ha incontrato in mare.',
+        en: 'He is a General Zombie, on another level, Hogback says, from the zombies the crew has met so far: the body of a samurai from Wano Country, brought back to his feet after death. A legend handed down for centuries says that he cut down a flying dragon. He carries a black blade at his hip, and he laughs and behaves very much like the skeleton the crew met at sea.',
       },
       status: [{ episode: 345, value: 'deceased' }],
       affiliation: [

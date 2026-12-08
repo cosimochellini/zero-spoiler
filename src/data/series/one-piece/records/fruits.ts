@@ -32,8 +32,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Gom Gom', en: 'Gum-Gum Fruit' },
     summary: {
-      it: 'Un frutto del diavolo che rende di gomma il corpo di chi lo mangia. Braccia e gambe si allungano ben oltre la loro misura e tornano indietro di scatto, così un pugno tirato da abbastanza lontano arriva con tutta la lunghezza del braccio dietro; il ragazzo che l’ha mangiato chiama quel pugno Gom Gom Pistol. I colpi più pesanti non servono a niente: una mazza, un pugno o un calcio affondano nella gomma e rimbalzano via.',
-      en: 'A Devil Fruit that turns the body of whoever eats it to rubber. Arms and legs stretch far beyond their length and snap back, so a fist thrown from far enough away arrives with the whole length of the arm behind it; the boy who ate it calls that punch the Gum-Gum Pistol. Heavy blows do nothing: a club, a fist or a kick sinks into the rubber and bounces off.',
+      it: 'Un frutto del diavolo che rende di gomma il corpo di chi lo mangia. Il corpo si allunga ben oltre la sua misura e torna indietro di scatto, così un pugno tirato da abbastanza lontano arriva con tutta la lunghezza del braccio dietro; il ragazzo che l’ha mangiato chiama quel pugno Gom Gom Pistol. Le botte non gli fanno niente.',
+      en: 'A Devil Fruit that turns the body of whoever eats it to rubber. The body stretches far beyond its length and snaps back, so a fist thrown from far enough away arrives with the whole length of the arm behind it; the boy who ate it calls that punch the Gum-Gum Pistol. Blows do it no harm.',
     },
     visual: { art: 'gum-gum-fruit', tint: 'red' },
   },
@@ -171,8 +171,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Foco Foco', en: 'Flame-Flame Fruit' },
     summary: {
-      it: 'Un frutto del diavolo che trasforma in fiamma il corpo di chi lo mangia. I colpi lo attraversano senza toccarlo, e un attacco di fumo viene fermato da un muro di fuoco. Chi l’ha mangiato può scagliare un pugno di fuoco che si gonfia mentre vola e brucia una fila di navi una dopo l’altra; lui lo chiama Pugno di Fuoco.',
-      en: 'A Devil Fruit that turns the body of whoever eats it to flame. Blows pass through without touching it, and an attack of smoke is stopped by a wall of fire. Its eater can throw a fist of fire that swells as it flies and burns a line of ships one after another; he calls it Fire Fist.',
+      it: 'Un frutto del diavolo che trasforma in fiamma il corpo di chi lo mangia. Un attacco di fumo viene fermato da un muro di fuoco. Chi l’ha mangiato può scagliare un pugno di fuoco che si gonfia mentre vola e brucia una fila di navi una dopo l’altra; lui lo chiama Pugno di Fuoco.',
+      en: 'A Devil Fruit that turns the body of whoever eats it to flame. An attack of smoke is stopped by a wall of fire. Its eater can throw a fist of fire that swells as it flies and burns a line of ships one after another; he calls it Fire Fist.',
     },
     visual: { art: 'flame-flame-fruit', tint: 'vermilion' },
   },
@@ -694,8 +694,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Zushi Zushi', en: 'Press-Press Fruit' },
     summary: {
-      it: 'Un frutto del diavolo che piega il peso delle cose. Gli uomini che si lanciano contro chi l’ha mangiato vengono schiacciati dove si trovano, così forte che sprofondano nel pavimento dentro un cratere, e il buco resta lì. Non ha bisogno di colpire: mentre rinfodera la spada, il peso cade su di loro.',
-      en: 'A Devil Fruit that bends the weight of things. Men rushing at its eater are pressed down where they stand, so hard that they sink through the floor into a crater, and the hole stays behind them. He does not need to strike: as he slides his sword back into its sheath, the weight comes down on them.',
+      it: 'Un frutto del diavolo che piega il peso delle cose. Quando i teppisti che lo imbrogliavano alla roulette diventano violenti, chi l’ha mangiato rinfodera la spada e un peso schiacciante li spinge giù, così forte che il pavimento cede e sprofondano in una buca profonda.',
+      en: 'A Devil Fruit that bends the weight of things. When the thugs who cheated its eater at roulette turn violent, he slides his sword back into its sheath and a crushing weight drives them down, so hard that the floor gives way and they sink into a deep hole.',
     },
     visual: { art: 'press-press-fruit', tint: 'sand' },
   },

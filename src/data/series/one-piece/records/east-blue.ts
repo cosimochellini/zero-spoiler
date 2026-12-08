@@ -588,8 +588,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 43,
       name: { it: 'Sanji', en: 'Sanji' },
       summary: {
-        it: 'Il vice-cuoco di un ristorante galleggiante, con una sigaretta accesa e un sopracciglio a spirale, che dà da mangiare a chiunque abbia fame e combatte solo con le gambe.',
-        en: 'The sous-chef of a floating restaurant, a cigarette lit and one eyebrow curled, who feeds anyone who is hungry and fights only with his legs.',
+        it: 'Il vice-cuoco di un ristorante galleggiante, con una sigaretta accesa e un sopracciglio a spirale, che non permette a nessuno di sprecare il cibo che cucina.',
+        en: 'The sous-chef of a floating restaurant, a cigarette lit and one eyebrow curled, who lets nobody waste the food he cooks.',
       },
       visual: { art: 'sanji', tint: 'blue' },
     },
@@ -1444,8 +1444,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Captain of the Buggy Pirates',
       },
       log: {
-        it: 'La sua ciurma tiene il Villaggio di Orange, e gli abitanti si sono chiusi in un rifugio fuori dalle case. Odia ogni parola che assomigli a «naso», e la sua ciurma ha imparato a non pronunciarla: quando crede che uno dei suoi uomini l’abbia nominato, lo solleva in aria con il potere del suo frutto del diavolo e gli fa sparare contro un colpo di cannone. Usa volentieri il cannone: si dice che una volta abbia raso al suolo un’intera città perché un bambino aveva riso del suo naso. Una ladra ha rubato alla ciurma la mappa della Rotta Maggiore. Quando lei si presenta con un ragazzo dal cappello di paglia legato con una corda, dice di aver litigato con il suo capo e gli restituisce la mappa, lui la prende nella ciurma e chiude il ragazzo in una gabbia.',
-        en: 'His crew holds Orange Town, and its people are hiding in a shelter away from their houses. He hates any word that sounds like “nose”, and his crew has learned not to say it: when he thinks one of his men has mentioned it, he lifts the man into the air with his Devil Fruit power and has the crew fire a cannon at him. He is quick with his cannon: they say he once levelled a whole town because a boy laughed at his nose. A thief has stolen his crew’s map of the Grand Line. When she walks in with a boy in a straw hat tied up in rope, says she quarrelled with her boss and hands the map back, he takes her into the crew and locks the boy in a cage.',
+        it: 'La sua ciurma tiene il Villaggio di Orange, e gli abitanti si sono chiusi in un rifugio fuori dalle case. Odia ogni parola che assomigli a «naso», e la sua ciurma ha imparato a non pronunciarla. Usa volentieri il cannone: si dice che una volta abbia raso al suolo un’intera città perché un bambino aveva riso del suo naso. Una ladra ha rubato alla ciurma la mappa della Rotta Maggiore. Quando lei si presenta con un ragazzo dal cappello di paglia legato con una corda, dice di aver litigato con il suo capo e gli restituisce la mappa, lui la prende nella ciurma e chiude il ragazzo in una gabbia.',
+        en: 'His crew holds Orange Town, and its people are hiding in a shelter away from their houses. He hates any word that sounds like “nose”, and his crew has learned not to say it. He is quick with his cannon: they say he once levelled a whole town because a boy laughed at his nose. A thief has stolen his crew’s map of the Grand Line. When she walks in with a boy in a straw hat tied up in rope, says she quarrelled with her boss and hands the map back, he takes her into the crew and locks the boy in a cage.',
       },
       status: [
         { episode: 5, value: 'alive' },
