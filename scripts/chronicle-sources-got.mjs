@@ -2456,7 +2456,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'kevan-lannister': {
     '8:57': {
       source: `${SHOW}Kevan_Lannister`,
-      note: `Episode 8 (GOT108, Kevan page): with Tywin in the command tent when Tyrion arrives with the hill tribesmen. Chapter 57 (Tyrion VII): the record’s gate note puts him with Tywin at the inn at the crossroads. The relationship pins at 8/57 (Kevan, Tywin, Shagga, Timett, Chella) hold the arrival, Bronn and the clans’ promise of weapons and wealth in both media. ${PAST_CHAPTER_PAGES} Lengthened for #1831: the war in the riverlands, Tyrion free again after Catelyn’s capture, Tywin showing no relief, the clans fighting only with Tyrion beside them and Robb’s army coming south (“The Pointy End”, GOT108; A Wiki of Ice and Fire, Chapter 56).`,
+      note: `Episode 8 (GOT108, Kevan page): with Tywin in the command tent when Tyrion arrives with the hill tribesmen. Chapter 57 (Tyrion VII): the record’s gate note puts him with Tywin at the inn at the crossroads. The relationship pins at 8/57 (Kevan, Tywin, Shagga, Timett, Chella) hold the arrival, Bronn and the clans’ promise of weapons and wealth in both media. ${PAST_CHAPTER_PAGES} Lengthened for #1831: the war in the riverlands, Tyrion free again after Catelyn’s capture, and Robb’s army coming south (GOT108; book side from the Ice and Fire Wiki’s Tywin Lannister and Robb Stark pages, as no page for Tyrion VII, site 57, is cached or on that wiki). Tywin’s lack of relief and the clans’ condition came out in review: GOT108 has them, no book page read does.`,
     },
     '10:70': {
       source: EPISODE_10,

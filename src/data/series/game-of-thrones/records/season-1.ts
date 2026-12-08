@@ -4478,14 +4478,15 @@ export const season1: ThronesSaga = {
       // punish Catelyn’s capture of Tyrion, Jaime sent against Riverrun, Tyrion
       // the least worthy of the family but any affront to a Lannister punished;
       // “A Golden Crown” (GOT106): Eddard summoning Tywin to court to answer for
-      // his bannerman’s raids. Books: A Wiki of Ice and Fire, Chapter 56 (Tyrion
-      // VII, site 57): Lord Tywin of Casterly Rock, Lannister honour demanding
-      // war after Tyrion’s capture, Jaime’s army against the Tullys at Riverrun,
-      // the burned land, and his scorn for Tyrion against Jaime; the summons is
-      // Eddard’s, earlier in the book.
+      // his bannerman’s raids. Books (no page for Tyrion VII, site 57, is cached
+      // or on the Ice and Fire Wiki): its Tywin Lannister page (lord of Casterly
+      // Rock, the assault on the riverlands after Tyrion’s arrest), Edmure Tully
+      // page (Jaime against the Tullys at Riverrun) and Tyrion Lannister page
+      // (Tywin resents him). The affront, the summons and Tywin’s regard for
+      // Jaime came out in review: no book page read confirms them.
       log: {
-        it: 'Lord Tywin Lannister di Castel Granito è il capo di casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin entra in guerra, perché un affronto a un Lannister non può restare senza risposta. Uomini dei Lannister saccheggiano e bruciano le terre dei fiumi, ed Eddard Stark, come Primo Cavaliere del Re, convoca Tywin a corte perché risponda dei loro crimini. Tywin raduna un grande esercito, mentre Jaime guida un altro esercito dei Lannister contro i Tully, la famiglia di Catelyn. Tywin ha poca stima di Tyrion, e molta di più di Jaime.',
-        en: 'Lord Tywin Lannister of Casterly Rock is the head of House Lannister and the father of Queen Cersei, Ser Jaime and Tyrion. When Catelyn Stark seizes Tyrion and takes him away as her prisoner, Tywin goes to war, because an affront to a Lannister must be answered. Lannister men raid and burn their way across the riverlands, and Eddard Stark, as Hand of the King, summons Tywin to court to answer for their crimes. Tywin gathers a great army, while Jaime leads another Lannister army against the Tullys, Catelyn’s family. Tywin thinks little of Tyrion, and much more of Jaime.',
+        it: 'Lord Tywin Lannister di Castel Granito è il capo di casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin entra in guerra e manda i suoi eserciti nelle terre dei fiumi. Tywin raduna un esercito, mentre Jaime ne guida un altro contro i Tully, la famiglia di Catelyn. Tywin ha poca stima di Tyrion.',
+        en: 'Lord Tywin Lannister of Casterly Rock is the head of House Lannister and the father of Queen Cersei, Ser Jaime and Tyrion. When Catelyn Stark seizes Tyrion and takes him away as her prisoner, Tywin goes to war and sends his armies into the riverlands. Tywin raises an army, while Jaime leads another against the Tullys, Catelyn’s family. Tywin thinks little of Tyrion.',
       },
       role: [
         {
@@ -4904,16 +4905,18 @@ export const season1: ThronesSaga = {
       // was winning, the Tully army defeated, the castle too perilous for Robb,
       // Catelyn’s bargain, the soldiers, Robb and Arya each to marry one of
       // Walder’s children and Olyvar as squire; season 1 episode 8 (GOT108) has
-      // the Twins as the only crossing. Books: A Wiki of Ice and Fire, Chapter
-      // 59 (Catelyn IX, site 60): the two castles and the bridge, the only way
-      // across, Edmure’s host defeated, the lords fearing for Robb, the old
-      // lord’s many sons and grandsons, the crossing and his men for two
-      // marriages, his grandsons as wards and Olyvar as squire. After the
-      // verifier the log says only that he was slow to answer the call (the Ice
-      // and Fire Wiki's Walder Frey page) and leaves out his soldiers.
+      // the Twins as the only crossing. Books (no page for Catelyn IX, site 60,
+      // is cached or on the Ice and Fire Wiki): its Walder Frey page (ninety-one
+      // name days, at least 28 children, slow to answer Edmure’s call, the deal
+      // Catelyn negotiates, two marriages, Olyvar as squire), The Twins page
+      // (twin castles and the bridge everyone going in or out of the North
+      // must cross), Edmure Tully page (Jaime takes him after the Battle of
+      // Riverrun) and Robb Stark page (Robb marching south). His soldiers, the
+      // waiting and the danger to Robb came out in review: no book page read
+      // confirms them.
       log: {
-        it: 'Walder Frey è il vecchissimo signore delle Torri Gemelle, due castelli che si fronteggiano sulle due rive del fiume, uniti da un ponte. Ha moltissimi figli e nipoti. Quando Robb Stark marcia verso sud con il suo esercito, il ponte delle Torri Gemelle è l’unico passaggio che può usare. Walder ha giurato fedeltà ai Tully, la famiglia della madre di Robb, Catelyn, ma è stato lento a rispondere alla loro chiamata alle armi. Intanto l’esercito dei Tully è stato sconfitto dai Lannister. Entrare sarebbe troppo pericoloso per Robb, così Catelyn va di persona a trattare. Walder lascia passare l’esercito in cambio di matrimoni: Robb sposerà una ragazza di casa Frey, e sua sorella Arya uno dei figli di Walder. Inoltre Olyvar, figlio di Walder, diventerà lo scudiero di Robb. Robb accetta.',
-        en: 'Walder Frey is the very old lord of the Twins, two castles facing each other across the river, with a bridge between them. He has a great many children and grandchildren. When Robb Stark marches south with his army, the bridge at the Twins is the only crossing he can use. Walder is sworn to the Tullys, the family of Robb’s mother, Catelyn, but he has been slow to answer their call to arms. Now the Tully army has been defeated by the Lannisters. Going inside would be too dangerous for Robb, so Catelyn goes in herself to bargain. Walder lets the army cross in exchange for marriages: Robb is to wed a girl of House Frey, and Robb’s sister Arya one of Walder’s sons. Walder’s son Olyvar is also to become Robb’s squire. Robb agrees.',
+        it: 'Walder Frey è il vecchissimo signore delle Torri Gemelle, due castelli che si fronteggiano sulle due rive del fiume, uniti da un ponte. Ha moltissimi figli e nipoti. Quando Robb Stark marcia verso sud con il suo esercito, il ponte delle Torri Gemelle è l’unico passaggio che può usare. Walder ha giurato fedeltà ai Tully, la famiglia della madre di Robb, Catelyn, ma è stato lento a rispondere alla loro chiamata alle armi. Intanto l’esercito dei Tully è stato sconfitto dai Lannister. Catelyn tratta con Walder per conto di Robb. Walder lascia passare l’esercito in cambio di matrimoni: Robb sposerà una ragazza di casa Frey, e sua sorella Arya uno dei figli di Walder. Inoltre Olyvar, figlio di Walder, diventerà lo scudiero di Robb. Robb accetta.',
+        en: 'Walder Frey is the very old lord of the Twins, two castles facing each other across the river, with a bridge between them. He has a great many children and grandchildren. When Robb Stark marches south with his army, the bridge at the Twins is the only crossing he can use. Walder is sworn to the Tullys, the family of Robb’s mother, Catelyn, but he has been slow to answer their call to arms. Now the Tully army has been defeated by the Lannisters. Catelyn bargains with Walder on Robb’s behalf. Walder lets the army cross in exchange for marriages: Robb is to wed a girl of House Frey, and Robb’s sister Arya one of Walder’s sons. Walder’s son Olyvar is also to become Robb’s squire. Robb agrees.',
       },
       role: [
         {
@@ -5677,14 +5680,15 @@ export const season1: ThronesSaga = {
       // exile with Illyrio, the father’s throne to retake, the marriage to
       // Drogo’s forty thousand for an army, the bath, Viserys looking her over,
       // Jorah as an exiled knight among the wedding guests, her refusal and the
-      // threat about the men and their horses. Books: A Wiki of Ice and Fire,
-      // Chapter 3 (Daenerys I, site 4): the Iron Throne of his father, the bath
-      // by Illyrio’s servants, Viserys finding her too thin, Jorah pointed out
-      // as a knight who fled the Seven Kingdoms, her asking to go home and the
-      // threat about the whole khalasar and their horses.
+      // threat about the men and their horses. Books: the Ice and Fire Wiki’s
+      // Daenerys I page (site 4): the usurped throne, the bath by Illyrio’s
+      // servants, Viserys finding her too thin, Jorah pointed out as a knight
+      // who fled Robert’s punishment, her refusal and the threat about the
+      // whole khalasar and their horses. “She wants to go home” came out in
+      // review: that page does not say it.
       log: {
-        it: 'Daenerys Targaryen e il fratello Viserys vivono in esilio a Pentos, ospiti del magistro Illyrio. Un tempo il loro padre sedeva sul Trono di Spade dei Sette Regni, e Viserys vuole riprenderselo. Per farlo gli serve un esercito, così ha promesso Daenerys in sposa a khal Drogo, un signore della guerra dothraki che guida quarantamila cavalieri. Prima di essere presentata al khal, Daenerys fa il bagno, e Viserys la squadra da capo a piedi. Ser Jorah Mormont, un cavaliere esiliato dai Sette Regni, è tra gli ospiti di Drogo a Pentos. Daenerys dice al fratello che non vuole sposare Drogo, e che vuole tornare a casa. Viserys risponde che la lascerebbe a tutti i quarantamila uomini di Drogo, e anche ai loro cavalli, pur di avere il suo esercito.',
-        en: 'Daenerys Targaryen and her brother Viserys live in exile in Pentos, as guests of Magister Illyrio. Their father once sat on the Iron Throne of the Seven Kingdoms, and Viserys means to take it back. For that he needs an army, so he has arranged to marry Daenerys to Khal Drogo, a Dothraki warlord who leads forty thousand riders. Before she is presented to the khal, Daenerys is bathed, and Viserys looks her over. Ser Jorah Mormont, a knight exiled from the Seven Kingdoms, is one of Drogo’s guests in Pentos. Daenerys tells her brother that she does not want to marry Drogo, and that she wants to go home. Viserys answers that he would let all forty thousand of Drogo’s men have her, and their horses too, if that is what it takes to get his army.',
+        it: 'Daenerys Targaryen e il fratello Viserys vivono in esilio a Pentos, ospiti del magistro Illyrio. Un tempo il loro padre sedeva sul Trono di Spade dei Sette Regni, e Viserys vuole riprenderselo. Per farlo gli serve un esercito, così ha promesso Daenerys in sposa a khal Drogo, un signore della guerra dothraki che guida quarantamila cavalieri. Prima di essere presentata al khal, Daenerys fa il bagno, e Viserys la squadra da capo a piedi. Ser Jorah Mormont, un cavaliere esiliato dai Sette Regni, è tra gli ospiti di Drogo a Pentos. Daenerys dice al fratello che non vuole sposare Drogo. Viserys risponde che la lascerebbe a tutti i quarantamila uomini di Drogo, e anche ai loro cavalli, pur di avere il suo esercito.',
+        en: 'Daenerys Targaryen and her brother Viserys live in exile in Pentos, as guests of Magister Illyrio. Their father once sat on the Iron Throne of the Seven Kingdoms, and Viserys means to take it back. For that he needs an army, so he has arranged to marry Daenerys to Khal Drogo, a Dothraki warlord who leads forty thousand riders. Before she is presented to the khal, Daenerys is bathed, and Viserys looks her over. Ser Jorah Mormont, a knight exiled from the Seven Kingdoms, is one of Drogo’s guests in Pentos. Daenerys tells her brother that she does not want to marry Drogo. Viserys answers that he would let all forty thousand of Drogo’s men have her, and their horses too, if that is what it takes to get his army.',
       },
       status: [
         { episode: 1, chapter: 4, value: 'alive' },
@@ -5758,8 +5762,8 @@ export const season1: ThronesSaga = {
       // chapter 4. Show: the Pentos synopsis of “Winter Is Coming” (GOT101): the
       // Free City of Pentos, the khalasar of forty thousand, the marriage
       // arranged for an army, Drogo riding to Illyrio’s estate to look at her,
-      // her refusal and Viserys’s threat. Books: A Wiki of Ice and Fire, Chapter
-      // 3 (Daenerys I, site 4): Viserys hosted by Illyrio, a magister of the
+      // her refusal and Viserys’s threat. Books: the Ice and Fire Wiki’s
+      // Daenerys I page (site 4): Viserys hosted by Illyrio, a magister of the
       // Free City, the marriage alliance for the khal’s army, Illyrio leading
       // Drogo over to meet her at his manse, her refusal and the threat about
       // the forty thousand and their horses.
