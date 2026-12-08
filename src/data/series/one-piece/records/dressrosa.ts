@@ -1624,8 +1624,8 @@ export const dressrosa: OnePieceSaga = {
         en: 'Leader of the Chinjao family',
       },
       log: {
-        it: 'Arriva al colosseo con Sai e Boo della famiglia Chinjao, e i combattenti nella sala d’attesa conoscono il suo nome e lo chiamano una leggenda.',
-        en: 'He comes to the colosseum with Sai and Boo of the Chinjao family, and the fighters in the waiting room know his name and call him a legend.',
+        it: 'Arriva al colosseo con Sai e Boo della famiglia Chinjao.',
+        en: 'He comes to the colosseum with Sai and Boo of the Chinjao family.',
       },
       status: [
         { episode: 633, value: 'alive' },
