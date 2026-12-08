@@ -4,9 +4,9 @@ Research for #1848, the road group of the fifth stage (#1834, #1837): HBO season
 5 (episodes 41–50) and _A Feast for Crows_, prologue to chapter 45 (site
 chapters 226–271). The group is Tyrion and Varys from Pentos to Volantis, the
 Long Bridge, Jorah, the stone men, the slavers and the slave market, up to
-Tyrion and Jorah reaching Daenerys in Meereen in "The Gift" (47). Daenerys, her
-court and Daznak's pit, from episode 48 on, are the Meereen group's (#1847).
-Places are the places child's (#1838).
+Tyrion and Jorah in Meereen to the end of the season: #1847, which files
+Daenerys, her court and Daznak's pit, left their steps from episode 48 to this
+group. Places are the places child's (#1838).
 
 - **Gates.** A character opens at the first explicit naming signal in each
   medium: the name said aloud, in quoted or reported speech, a letter or a
@@ -22,7 +22,8 @@ Places are the places child's (#1838).
   Cersei IV (243).
 - **Episodes.** The road is in "The Wars To Come" (41), "The House of Black and
   White" (42), "High Sparrow" (43), "Sons of the Harpy" (44), "Kill the Boy"
-  (45), "Unbowed, Unbent, Unbroken" (46) and "The Gift" (47).
+  (45), "Unbowed, Unbent, Unbroken" (46) and "The Gift" (47); Meereen follows in
+  "Hardhome" (48), "The Dance of Dragons" (49) and "Mother's Mercy" (50).
 - **Dated steps** pin both numbers and stop at episode 50 / chapter 271. A step
   one medium alone tells carries `source`; its other number is a chapter the
   episode adapts, as the episode page's "In the books" lists it, and only orders
@@ -39,7 +40,8 @@ road synopses, cast lists, quotes and In the books) and its character pages for
 Malko, Yezzan zo Qaggaz, Clea, the red priestess of "High Sparrow", Kinvara,
 Varys and Jorah Mormont; and A Wiki of Ice and Fire's synopses and Appearing
 lists of _A Feast for Crows_ Chapters 3 and 17 and _A Dance with Dragons_
-Chapters 1, 5, 22, 27, 33, 40 and 47.
+Chapters 1, 5, 22, 27, 33, 40 and 47 (and the episode pages' lists for Chapters
+55, 57 and 66, which only order the show's steps).
 
 Counts: 0 filed, 3 earlier records stepped, 4 pending or owner checks, the rest
 omitted.
@@ -95,12 +97,28 @@ chapter.
   - "Former member of the small council" at 243, books only, ordered at 42: _A
     Feast for Crows_ tells nothing of whom he serves.
 
-Nothing past "The Gift" (47) is stepped here. Episode 48 on is Daenerys's court
-(#1847): Tyrion's audience and his place as her adviser (48), Jorah's second
-banishment and Daznak's pit (48, 49), Tyrion left to rule Meereen and Jorah's
-search for Daenerys (50), and Varys's arrival in Meereen (50). Until those steps
-land, a show reader from 48 on sees both still `captured`, with the slave roles
-of 47.
+- **Episodes 48–50, the show's alone** (#1847 left them to this group). The
+  books' Tyrion and Jorah stay slaves of the Yunkai'i past the stage, and Tyrion
+  never meets Daenerys in _A Dance with Dragons_, so every step carries
+  `source: 'episode'`, ordered at a chapter the episode page lists: Tyrion XII
+  (338) for "Hardhome" (48), Tyrion XI (329) for "The Dance of Dragons" (49) and
+  The Queensguard (327) for "Mother's Mercy" (50), as #1847 orders its own steps
+  of that episode.
+  - Tyrion: role "Adviser to Daenerys Targaryen", affiliation "Daenerys
+    Targaryen's service" and status `alive` at 48 (Daenerys spares him and keeps
+    him as her adviser); role "Adviser to Daenerys Targaryen, helping run
+    Meereen in the queen's absence" at 50 (Daario leaves him with Grey Worm and
+    Missandei to keep the city).
+  - Jorah: role "Knight banished again by Daenerys, back in the fighting pits by
+    choice" and status `alive` at 48 (exiled from the city, he goes back to
+    Yezzan and offers to fight; the Yezzan page has Yezzan note that he is now
+    free); "Knight banished by Daenerys, winner of the melee in the great pit"
+    at 49 (the last fighter standing before the Sons of the Harpy attack);
+    "Banished knight, gone with Daario Naharis in search of Daenerys" at 50,
+    beside #1847's Daario step "Sellsword captain, gone in search of Daenerys".
+  - Varys: role "Former master of whisperers, come to Meereen to join Tyrion
+    Lannister" at 50 (he walks up to Tyrion on the walls and offers his little
+    birds).
 
 Checked, not stepped:
 

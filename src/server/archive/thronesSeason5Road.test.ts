@@ -66,6 +66,22 @@ const STEPS: (Text & {
     chapter: 319,
   },
   {
+    id: 'tyrion-lannister',
+    en: 'Adviser to Daenerys Targaryen',
+    it: 'Consigliere di Daenerys Targaryen',
+    episode: 48,
+    chapter: 338,
+    source: 'episode',
+  },
+  {
+    id: 'tyrion-lannister',
+    en: 'Adviser to Daenerys Targaryen, helping run Meereen in the queen’s absence',
+    it: 'Consigliere di Daenerys Targaryen, aiuta a governare Meereen in assenza della regina',
+    episode: 50,
+    chapter: 327,
+    source: 'episode',
+  },
+  {
     id: 'jorah-mormont',
     en: 'Knight banished by Daenerys, Tyrion Lannister’s captor',
     it: 'Cavaliere bandito da Daenerys, rapitore di Tyrion Lannister',
@@ -88,6 +104,30 @@ const STEPS: (Text & {
     chapter: 319,
   },
   {
+    id: 'jorah-mormont',
+    en: 'Knight banished again by Daenerys, back in the fighting pits by choice',
+    it: 'Cavaliere bandito di nuovo da Daenerys, tornato per scelta nelle fosse da combattimento',
+    episode: 48,
+    chapter: 338,
+    source: 'episode',
+  },
+  {
+    id: 'jorah-mormont',
+    en: 'Knight banished by Daenerys, winner of the melee in the great pit',
+    it: 'Cavaliere bandito da Daenerys, vincitore della mischia nella grande fossa',
+    episode: 49,
+    chapter: 329,
+    source: 'episode',
+  },
+  {
+    id: 'jorah-mormont',
+    en: 'Banished knight, gone with Daario Naharis in search of Daenerys',
+    it: 'Cavaliere bandito, partito con Daario Naharis in cerca di Daenerys',
+    episode: 50,
+    chapter: 327,
+    source: 'episode',
+  },
+  {
     id: 'varys',
     en: 'Master of whisperers, vanished from the Red Keep',
     it: 'Maestro dei sussurri, sparito dalla Fortezza Rossa',
@@ -101,6 +141,14 @@ const STEPS: (Text & {
     episode: 42,
     chapter: 243,
   },
+  {
+    id: 'varys',
+    en: 'Former master of whisperers, come to Meereen to join Tyrion Lannister',
+    it: 'Ex maestro dei sussurri, giunto a Meereen per affiancare Tyrion Lannister',
+    episode: 50,
+    chapter: 327,
+    source: 'episode',
+  },
 ]
 
 /** Every status step the group adds, pinned by hand. */
@@ -113,6 +161,20 @@ const STATUSES: {
 }[] = [
   { id: 'tyrion-lannister', episode: 43, chapter: 294, value: 'captured' },
   { id: 'jorah-mormont', episode: 46, chapter: 319, value: 'captured' },
+  {
+    id: 'tyrion-lannister',
+    episode: 48,
+    chapter: 338,
+    source: 'episode',
+    value: 'alive',
+  },
+  {
+    id: 'jorah-mormont',
+    episode: 48,
+    chapter: 338,
+    source: 'episode',
+    value: 'alive',
+  },
 ]
 
 /** Every affiliation step the group adds, pinned by hand. */
@@ -123,6 +185,16 @@ const AFFILIATIONS: {
   source?: Unit
   value: Text
 }[] = [
+  {
+    id: 'tyrion-lannister',
+    episode: 48,
+    chapter: 338,
+    source: 'episode',
+    value: {
+      en: 'Daenerys Targaryen’s service',
+      it: 'Al servizio di Daenerys Targaryen',
+    },
+  },
   {
     id: 'varys',
     episode: 41,
@@ -293,6 +365,20 @@ describe('the steps one medium alone tells', () => {
     },
   )
 
+  it.each(STATUSES.filter(({ source }) => source !== undefined))(
+    'never gives $id $value at $chapter to a reader of the other medium',
+    ({ id, value, source = 'episode', ...step }) => {
+      const other = otherOf(source)
+      const status = (count: number): unknown =>
+        archive.latestOf(reader(other, count), character(id), 'status')
+
+      // A release to `alive` matches the books' own state, so the step is
+      // read where the other medium has the character held: its own
+      // ordering number, inside the captivity that medium tells.
+      expect(status(countIn(step, other))).not.toBe(value)
+    },
+  )
+
   it.each(AFFILIATIONS.filter(({ source }) => source !== undefined))(
     'never gives $id “$value.en” to a reader of the other medium',
     ({ id, value, source = 'episode', ...step }) => {
@@ -381,12 +467,49 @@ describe('the stage’s edge', () => {
   it.each(LOCALES)(
     'keeps both captives held for a reader of the show at 47, in %s',
     (locale) => {
-      // The road ends as Tyrion and Jorah reach Daenerys in "The Gift"
-      // (47); what Meereen makes of them from episode 48 is #1847's.
       for (const id of ['tyrion-lannister', 'jorah-mormont']) {
         const view = reader('episode', 47, locale)
 
         expect(archive.latestOf(view, character(id), 'status')).toBe('captured')
+      }
+    },
+  )
+
+  /** What a reader of the show sees at the stage's last episode and the next. */
+  const SHOWN: (Text & { id: string })[] = [
+    {
+      id: 'tyrion-lannister',
+      en: 'Adviser to Daenerys Targaryen, helping run Meereen in the queen’s absence',
+      it: 'Consigliere di Daenerys Targaryen, aiuta a governare Meereen in assenza della regina',
+    },
+    {
+      id: 'jorah-mormont',
+      en: 'Banished knight, gone with Daario Naharis in search of Daenerys',
+      it: 'Cavaliere bandito, partito con Daario Naharis in cerca di Daenerys',
+    },
+    {
+      id: 'varys',
+      en: 'Former master of whisperers, come to Meereen to join Tyrion Lannister',
+      it: 'Ex maestro dei sussurri, giunto a Meereen per affiancare Tyrion Lannister',
+    },
+  ]
+
+  it.each(
+    [50, 51].flatMap((count) => LOCALES.map((locale) => ({ count, locale }))),
+  )(
+    'leaves the road in Meereen, free, for a reader of the show at $count, in $locale',
+    ({ count, locale }) => {
+      for (const row of SHOWN) {
+        const spot = { id: row.id, unit: 'episode' as const, count, locale }
+
+        expect(shows(spot, row[locale])).toBe(true)
+        expect(
+          archive.latestOf(
+            reader('episode', count, locale),
+            character(row.id),
+            'status',
+          ),
+        ).toBe('alive')
       }
     },
   )

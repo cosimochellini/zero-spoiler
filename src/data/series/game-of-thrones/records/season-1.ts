@@ -4453,6 +4453,17 @@ export const season1: ThronesSaga = {
           chapter: 5,
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
+        // #1848, the show's alone: in Daenerys's service from "Hardhome"
+        // (episode 48), ordered at Tyrion XII (338), as his role step is.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Al servizio di Daenerys Targaryen',
+            en: 'Daenerys Targaryen’s service',
+          },
+        },
       ],
       log: {
         it: 'È un nano, il più giovane dei fratelli della regina. Viaggia verso Grande Inverno con la corte.',
@@ -4573,14 +4584,41 @@ export const season1: ThronesSaga = {
         // X (Chapter 47, site 319), where Yezzan buys Tyrion and Penny and
         // then Jorah (Game of Thrones Wiki, the episode and Malko; A Wiki of
         // Ice and Fire, Chapter 47). Yezzan is not filed, so the text does
-        // not name him. What follows in Meereen, from episode 48, is the
-        // Meereen group's (#1847).
+        // not name him.
         {
           episode: 47,
           chapter: 319,
           value: {
             it: 'Schiavo, comprato dallo stesso padrone di Jorah Mormont',
             en: 'Slave, bought by the same master as Jorah Mormont',
+          },
+        },
+        // The show's alone from here: the books' Tyrion stays a slave of the
+        // Yunkai'i outside Meereen and never meets Daenerys in A Dance with
+        // Dragons. Brought before her, he is spared and kept as her adviser
+        // in "Hardhome" (episode 48; Game of Thrones Wiki, the episode),
+        // ordered at Tyrion XII (Chapter 66, site 338), the one Tyrion
+        // chapter the episode page lists.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Consigliere di Daenerys Targaryen',
+            en: 'Adviser to Daenerys Targaryen',
+          },
+        },
+        // Left with Grey Worm and Missandei to keep Meereen while Jorah and
+        // Daario search for Daenerys, in "Mother's Mercy" (episode 50),
+        // ordered at The Queensguard (Chapter 55, site 327), as #1847 orders
+        // Grey Worm's and Missandei's steps of the same scene.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Consigliere di Daenerys Targaryen, aiuta a governare Meereen in assenza della regina',
+            en: 'Adviser to Daenerys Targaryen, helping run Meereen in the queen’s absence',
           },
         },
       ],
@@ -4600,6 +4638,10 @@ export const season1: ThronesSaga = {
         // 294), where a Westerosi man takes him prisoner in Selhorys to be
         // delivered to the queen (A Wiki of Ice and Fire, Chapter 22).
         { episode: 43, chapter: 294, value: 'captured' },
+        // The show's alone: Daenerys spares him and takes him into her
+        // service, "Hardhome" (episode 48), ordered at Tyrion XII (338). The
+        // books keep him a slave past the stage.
+        { episode: 48, chapter: 338, source: 'episode', value: 'alive' },
       ],
     },
     'tywin-lannister': {
@@ -5432,6 +5474,19 @@ export const season1: ThronesSaga = {
             en: 'Former master of whisperers, vanished from the Red Keep',
           },
         },
+        // The show's alone: he walks up to Tyrion on the walls of Meereen
+        // and offers his little birds to help run the city, "Mother's Mercy"
+        // (episode 50; Game of Thrones Wiki, the episode and Varys), ordered
+        // at The Queensguard (327), as Tyrion's step of the same episode.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Ex maestro dei sussurri, giunto a Meereen per affiancare Tyrion Lannister',
+            en: 'Former master of whisperers, come to Meereen to join Tyrion Lannister',
+          },
+        },
       ],
       log: {
         it: 'Siede nel Concilio ristretto come maestro dei sussurri, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
@@ -6069,14 +6124,53 @@ export const season1: ThronesSaga = {
         },
         // Sold with Tyrion to one master, Yezzan zo Qaggaz: "The Gift"
         // (episode 47) and Tyrion X (Chapter 47, site 319), as Tyrion's
-        // step is. What follows in Meereen, from his fight before Daenerys in
-        // the same episode, is the Meereen group's (#1847).
+        // step is.
         {
           episode: 47,
           chapter: 319,
           value: {
             it: 'Schiavo, comprato dallo stesso padrone di Tyrion Lannister',
             en: 'Slave, bought by the same master as Tyrion Lannister',
+          },
+        },
+        // The show's alone from here: the books' Jorah stays a slave of the
+        // Yunkai'i past the stage. Daenerys banishes him from the city again,
+        // and he goes back to Yezzan of his own will to fight in the pits,
+        // in "Hardhome" (episode 48; Game of Thrones Wiki, the episode,
+        // Jorah Mormont and Yezzan zo Qaggaz, where Yezzan notes he is now
+        // free), ordered at Tyrion XII (338), as Tyrion's step is.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito di nuovo da Daenerys, tornato per scelta nelle fosse da combattimento',
+            en: 'Knight banished again by Daenerys, back in the fighting pits by choice',
+          },
+        },
+        // Last fighter standing in the melee of the great pit, before the
+        // Sons of the Harpy attack, in "The Dance of Dragons" (episode 49),
+        // ordered at Tyrion XI (Chapter 57, site 329), which the episode
+        // page lists for the games.
+        {
+          episode: 49,
+          chapter: 329,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito da Daenerys, vincitore della mischia nella grande fossa',
+            en: 'Knight banished by Daenerys, winner of the melee in the great pit',
+          },
+        },
+        // He rides out of Meereen with Daario to find Daenerys, in
+        // "Mother's Mercy" (episode 50), ordered at The Queensguard (327),
+        // as #1847 orders Daario's "gone in search of Daenerys".
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito, partito con Daario Naharis in cerca di Daenerys',
+            en: 'Banished knight, gone with Daario Naharis in search of Daenerys',
           },
         },
       ],
@@ -6092,6 +6186,10 @@ export const season1: ThronesSaga = {
         // fighting the slavers who took the ship (A Wiki of Ice and Fire,
         // Chapter 47; the capture itself is off-page).
         { episode: 46, chapter: 319, value: 'captured' },
+        // The show's alone: banished from the city, he is free and goes back
+        // to the pits by his own choice, "Hardhome" (episode 48), ordered at
+        // Tyrion XII (338).
+        { episode: 48, chapter: 338, source: 'episode', value: 'alive' },
         // Dies at Winterfell in "The Long Night" (episode 70), the show's alone.
         { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
