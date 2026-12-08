@@ -169,6 +169,12 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'tyrion-lannister',
     'varys',
     'jorah-mormont',
+    // The Riverlands and the Iron Islands (#1849): the knight who searches
+    // the riverlands for Sansa, the Lord Commander the books send to end the
+    // siege of Riverrun, and the captain the kingsmoot chooses.
+    'brienne-of-tarth',
+    'jaime-lannister',
+    'euron-greyjoy',
   ],
 }
 
