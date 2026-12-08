@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { vouches } from '~/data/chapterTable'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
@@ -54,8 +55,8 @@ const STEPS: {
   },
   {
     id: 'arya-stark',
-    en: 'Sent to live on the streets of Braavos under another name',
-    it: 'Mandata a vivere per le strade di Braavos sotto falso nome',
+    en: 'Sent out of the temple under another name',
+    it: 'Mandata fuori dal tempio sotto falso nome',
     episode: 48,
     chapter: 248,
   },
@@ -264,6 +265,27 @@ const OPENING_ROWS = OPENINGS.flatMap((opening) => {
   return gates.flatMap(({ unit, gate }) =>
     LOCALES.map((locale) => ({ ...opening, unit, gate, locale })),
   )
+})
+
+describe('Brusco’s two gates', () => {
+  // Episode 49 adapts A Dance with Dragons' chapters for Arya, far from
+  // Cat of the Canals (260): the pair must not tell the chapter table that
+  // chapter 260 reaches episode 49.
+  it('is unanchored, so its pair vouches for no chapter table row', () => {
+    const record = character('brusco')
+
+    expect(record.unanchored).toBe(true)
+    expect(vouches(record)).toBe(false)
+  })
+
+  it('keeps each medium’s gate, not the other’s, in both locales', () => {
+    for (const locale of LOCALES) {
+      expect(opened('brusco', reader('chapter', 259, locale))).toBe(false)
+      expect(opened('brusco', reader('chapter', 260, locale))).toBe(true)
+      expect(opened('brusco', reader('episode', 48, locale))).toBe(false)
+      expect(opened('brusco', reader('episode', 49, locale))).toBe(true)
+    }
+  })
 })
 
 describe('the new records at their gates', () => {

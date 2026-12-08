@@ -54,11 +54,11 @@ Gates as episode / site chapter. A `source` record gives the other number only
 to order it. Every new record shows the placeholder bust until the drawing child
 (#1852), and is `pending` → #1860 in the relationship registry.
 
-| Record                        | Show                                                                                                     | Books                                                                                                                                                                                    |
-| ----------------------------- | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `waif` (books only)           | none; 43 orders her (owner check below)                                                                  | 248, Arya II: the old priest tells Arya "The one you call waif is a woman grown who has spent her life serving Him of Many Faces" (A Wiki of Ice and Fire, Waif, quoted)                 |
-| `ternesio-terys` (books only) | none; 42 orders him (owner check below)                                                                  | 232, Arya I: the captain makes sure Arya knows his name before she goes ashore (Ice and Fire Wiki; A Wiki of Ice and Fire's synopsis has the crew and the captain teach her their names) |
-| `brusco` (`unanchored`)       | 49, "The Dance of Dragons": Lhara, "Oh, let her in, Brusco, I'm hungry" (Lhara and Brusco pages, quoted) | 260, Cat of the Canals: his first appearance, after Arya II (248) has the old priest tell Arya to find a fishmonger named Brusco (owner check below)                                     |
+| Record                        | Show                                                                                         | Books                                                                                                                                                                                    |
+| ----------------------------- | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `waif` (books only)           | none; 43 orders her (owner check below)                                                      | 248, Arya II: the old priest speaks to Arya of "The one you call waif" (A Wiki of Ice and Fire, Waif, quoted)                                                                            |
+| `ternesio-terys` (books only) | none; 42 orders him (owner check below)                                                      | 232, Arya I: the captain makes sure Arya knows his name before she goes ashore (Ice and Fire Wiki; A Wiki of Ice and Fire's synopsis has the crew and the captain teach her their names) |
+| `brusco` (`unanchored`)       | 49, "The Dance of Dragons": Lhara, "Oh, let her in, Brusco, I'm hungry" (Lhara page, quoted) | 260, Cat of the Canals: his first appearance, after Arya II (248) has the old priest tell Arya to find a fishmonger named Brusco (owner check below)                                     |
 
 - **Waif**: servant of the Many-Faced God, Faceless Men, alive. Her log holds
   Arya II: the temple where Arya is taken in, the pale child's look and the
@@ -85,9 +85,9 @@ Steps in the module that first filed each, as episode / site chapter.
 - Arya Stark (`season-1.ts`), role:
   - "Taken in by a temple in Braavos" at 42 / 232 (Jaqen lets her in, "The House
     of Black and White"; the old priest asks if she is hungry, Arya I).
-  - "Sent to live on the streets of Braavos under another name" at 48 / 248
-    (selling shellfish as Lanna, "Hardhome"; sent to the fishmonger and choosing
-    the name Cat, Arya II).
+  - "Sent out of the temple under another name" at 48 / 248 (selling shellfish
+    as Lanna, "Hardhome"; sent to the fishmonger and choosing the name Cat, Arya
+    II).
   - "Struck blind in the temple in Braavos" at 50 / 260 ("Mother's Mercy"; Cat
     of the Canals, the morning after the waif's warm milk). It holds for a book
     reader at 271.

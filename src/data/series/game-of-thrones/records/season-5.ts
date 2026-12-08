@@ -40,8 +40,8 @@ export const season5: ThronesSaga = {
         en: 'Servant of the Many-Faced God',
       },
       log: {
-        it: 'Serve nel tempio di Braavos dove Arya viene accolta. Sembra una bambina pallida, ma il vecchio sacerdote del tempio dice ad Arya che è una donna adulta, che ha dato al dio tutta la sua vita. L’Orfana e Arya si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
-        en: 'She serves in the temple in Braavos where Arya is taken in. She looks like a pale little girl, but the temple’s old priest tells Arya that she is a grown woman who has given her whole life to the god. The waif and Arya teach each other their languages, and the waif teaches Arya to read a lie on a face.',
+        it: 'Serve nel tempio di Braavos dove Arya viene accolta. Sembra una bambina pallida, ma il vecchio sacerdote del tempio dice ad Arya che l’Orfana è una donna adulta, che ha dato al dio tutta la propria vita. L’Orfana e Arya si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
+        en: 'She serves in the temple in Braavos where Arya is taken in. She looks like a pale little girl, but the temple’s old priest tells Arya that the waif is a grown woman who has given her whole life to the god. The waif and Arya teach each other their languages, and the waif teaches Arya to read a lie on a face.',
       },
       status: [
         { episode: 43, chapter: 248, source: 'chapter', value: 'alive' },
@@ -66,7 +66,7 @@ export const season5: ThronesSaga = {
         en: 'Captain of a Braavosi trading ship',
       },
       log: {
-        it: 'Comanda la nave che porta Arya a Braavos, la città da cui viene. Lui e i suoi marinai vogliono che Arya impari i loro nomi. Prima che salgano a bordo gli uomini della dogana, il capitano fa portare Arya a terra in barca dal figlio maggiore.',
+        it: 'Comanda la nave che porta Arya a Braavos, la città da cui viene il capitano. Il capitano e i suoi marinai vogliono che Arya impari i loro nomi. Prima che salgano a bordo gli uomini della dogana, il capitano fa portare Arya a terra in barca dal proprio figlio maggiore.',
         en: 'He commands the ship that carries Arya to Braavos, his home city. He and his sailors want Arya to learn their names. Before the customs men come aboard, the captain has his elder son row Arya ashore.',
       },
       status: [
@@ -107,9 +107,9 @@ export const season5: ThronesSaga = {
   },
   entries: [
     // #1844: Braavos.
-    // Books: Arya II (site chapter 248), the old priest tells Arya "The one
-    // you call waif is a woman grown who has spent her life serving Him of
-    // Many Faces" (A Wiki of Ice and Fire, Waif, quotes, citing Chapter 22).
+    // Books: Arya II (site chapter 248), the old priest tells Arya of "The
+    // one you call waif" (A Wiki of Ice and Fire, Waif, quotes, citing
+    // Chapter 22).
     // Arya I (232) has her appear, named only in Arya's narration (owner
     // check). The show's acolyte (from "High Sparrow", episode 43) is never
     // called the waif aloud on the pages read, so the record is the books'
@@ -146,13 +146,13 @@ export const season5: ThronesSaga = {
       revealedAtChapter: 232,
       name: { it: 'Ternesio Terys', en: 'Ternesio Terys' },
       summary: {
-        it: 'Il capitano di Braavos che porta Arya nella sua città.',
+        it: 'Il capitano braavosiano che porta Arya a Braavos.',
         en: 'The Braavosi captain who carries Arya to his home city.',
       },
       visual: { art: 'ternesio-terys', tint: 'azure' },
     },
     // Show: "The Dance of Dragons" (episode 49), Lhara: "Oh, let her in,
-    // Brusco, I'm hungry" (Game of Thrones Wiki, Lhara and Brusco, quoted).
+    // Brusco, I'm hungry" (Game of Thrones Wiki, Lhara, quoted).
     // Books: Cat of the Canals (site chapter 260), his first appearance: Arya
     // sells his shellfish and sleeps with his daughters (A Wiki of Ice and
     // Fire, Chapter 34). Arya II (248) names him aloud before he appears,

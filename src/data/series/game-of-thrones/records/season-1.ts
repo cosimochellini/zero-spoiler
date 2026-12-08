@@ -3310,16 +3310,16 @@ export const season1: ThronesSaga = {
             en: 'Taken in by a temple in Braavos',
           },
         },
-        // Sent out to live in the city under another name: "Hardhome"
-        // (episode 48), where she sells shellfish as a girl of Braavos, and
-        // Arya II (chapter 248), where the priest sends her to the
-        // fishmonger and she chooses the name Cat.
+        // Sent out of the temple under another name: "Hardhome" (episode
+        // 48), where she sells shellfish as Lanna and reports back to the
+        // temple, and Arya II (chapter 248), where the priest sends her to
+        // the fishmonger's household and she chooses the name Cat.
         {
           episode: 48,
           chapter: 248,
           value: {
-            it: 'Mandata a vivere per le strade di Braavos sotto falso nome',
-            en: 'Sent to live on the streets of Braavos under another name',
+            it: 'Mandata fuori dal tempio sotto falso nome',
+            en: 'Sent out of the temple under another name',
           },
         },
         // Struck blind in the temple: "Mother's Mercy" (episode 50) and Cat
