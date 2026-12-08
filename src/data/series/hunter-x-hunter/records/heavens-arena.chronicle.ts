@@ -46,16 +46,28 @@ export const heavensArenaChronicles = {
     },
   ],
   wing: [
-    // He introduces himself in chapter 45; the four principles and his offer
-    // close episode 27 and open chapter 46.
+    // Chapter 45 and episode 27, his record's own pair: the meeting on the
+    // 50th floor, the shout and the apology for Ren.
+    {
+      episode: 27,
+      chapter: 45,
+      value: {
+        title: { it: 'Il maestro di Zooci', en: 'Zushi’s teacher' },
+        body: {
+          it: 'Wing insegna il kung fu Shingen-ryu a [[zushi|Zooci]] e lo ha accompagnato all’Arena Celeste. Lo raggiunge al 50º piano, dove il ragazzo ha appena conosciuto [[gon-freecss|Gon]] e [[killua|Killua]], e loda il suo allievo. Si presenta, sorpreso di trovare lì altri ragazzi. Killua gli dice che vogliono diventare più forti e guadagnare. Wing risponde che, bravi come sono, da ora in poi devono stare attenti. Durante l’incontro di Zooci con Killua grida dagli spalti il nome del suo allievo così forte che chi gli sta intorno si tappa le orecchie, poi torna a sedersi. Dopo, Zooci si inchina davanti a lui e si scusa per aver usato il Ren, che non doveva ancora usare. Wing risponde che voler vincere va bene, ma il suo obiettivo è l’ultimo piano, e deve abituarsi a perdere.',
+          en: 'Wing teaches Shingen-ryu kung fu to [[zushi|Zushi]] and has come with him to Heavens Arena. He joins Zushi on the 50th floor, where the boy has just met [[gon-freecss|Gon]] and [[killua|Killua]], and praises his pupil. He introduces himself, surprised to find other boys there. Killua tells him they want to get stronger and make money. Wing says that, skilled as they are, they must be careful from now on. In Zushi’s match with Killua he shouts his pupil’s name from the stands so loudly that the people around him cover their ears, then sits back down. Afterwards Zushi bows before him and apologizes for using Ren, which he was told not to use yet. Wing answers that wanting to win is fine, but his goal is the top floor, and he must get used to losing.',
+        },
+      },
+    },
+    // The four principles and his offer close episode 27 and open chapter 46.
     {
       episode: 27,
       chapter: 46,
       value: {
-        title: { it: 'Il maestro di Zooci', en: 'Zushi’s teacher' },
+        title: { it: 'I quattro principi', en: 'The four principles' },
         body: {
-          it: 'Wing raggiunge [[zushi|Zooci]] insieme a [[gon-freecss|Gon]] e [[killua|Killua]] e loda il suo allievo. Si presenta, sorpreso di trovare lì altri ragazzi, e dice ai due che, bravi come sono, da ora in poi devono stare attenti. Durante l’incontro di Zooci con Killua grida dagli spalti il nome del suo allievo così forte che chi gli sta intorno si tappa le orecchie, poi torna a sedersi. Più tardi i due ragazzi chiedono a Zooci del Ren, e mentre Zooci elenca i quattro principi del Nen compare Wing. Killua vuole imparare, convinto che sia il segreto della forza di suo fratello, e Wing li invita a seguirlo.',
-          en: 'Wing joins [[zushi|Zushi]] with [[gon-freecss|Gon]] and [[killua|Killua]] and praises his pupil. He introduces himself, surprised to find other boys there, and tells the two that, skilled as they are, they must be careful from now on. In Zushi’s match with Killua he shouts his pupil’s name from the stands so loudly that the people around him cover their ears, then sits back down. Later the two boys ask Zushi about Ren, and Wing appears while Zushi lists the four principles of Nen. Killua wants to learn, sure that it is the secret of his brother’s power, and Wing invites them to come with him.',
+          it: 'Qualche giorno dopo [[gon-freecss|Gon]] e [[killua|Killua]] chiedono a [[zushi|Zooci]] del Ren, e Zooci elenca i quattro principi del Nen, lasciandoli più confusi di prima. Compare Wing e dice a Zooci che non tocca a lui insegnare. Killua vuole imparare, convinto che sia il segreto della forza di suo fratello, e Wing li invita a seguirlo.',
+          en: 'Days later [[gon-freecss|Gon]] and [[killua|Killua]] ask [[zushi|Zushi]] about Ren, and Zushi lists the four principles of Nen, leaving them more confused than before. Wing appears and tells Zushi he is not the one who should be teaching. Killua wants to learn, sure that it is the secret of his brother’s power, and Wing invites them to come with him.',
         },
       },
     },

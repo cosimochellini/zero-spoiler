@@ -1308,8 +1308,8 @@ const earlyExam: HunterSaga = {
       chronicle: hunterExamChronicles.geretta,
       role: { it: 'Aspirante Hunter', en: 'Hunter Exam applicant' },
       log: {
-        it: 'Tonpa lo indica a Gon tra gli aspiranti che si ripresentano all’esame.',
-        en: 'Tonpa points him out to Gon among the applicants who keep coming back to the exam.',
+        it: 'Tonpa lo indica a Gon tra gli aspiranti che si ripresentano all’esame anno dopo anno senza riuscire a superarlo.',
+        en: 'Tonpa points him out to Gon among the applicants who keep coming back to the exam year after year without passing it.',
       },
       status: [
         { episode: 3, chapter: 5, value: 'alive' },

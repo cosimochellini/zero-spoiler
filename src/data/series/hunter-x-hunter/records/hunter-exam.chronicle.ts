@@ -537,8 +537,8 @@ export const hunterExamChronicles = {
       value: {
         title: { it: 'L’aspirante da evitare', en: 'The applicant to avoid' },
         body: {
-          it: 'Mentre [[tonpa|Tonpa]] indica a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] gli aspiranti da tenere d’occhio, Hisoka è quello più pericoloso: l’anno prima ha quasi ucciso un esaminatore. Un altro aspirante gli va addosso senza scusarsi. Hisoka gli fa sparire le braccia in un attimo.',
-          en: 'While [[tonpa|Tonpa]] points out the applicants to watch to [[gon-freecss|Gon]], [[kurapika|Kurapika]] and [[leorio-paradinight|Leorio]], Hisoka is the most dangerous: the year before, he nearly killed an examiner. Another applicant bumps into him without apologizing. Hisoka makes the man’s arms disappear in an instant.',
+          it: 'Nel tunnel sotto Zapan centinaia di aspiranti aspettano l’inizio dell’esame. [[tonpa|Tonpa]], che lo ha già sostenuto molte volte, indica a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] quelli da tenere d’occhio. Un altro aspirante va addosso a Hisoka senza scusarsi, e Hisoka gli fa sparire le braccia in un attimo. Tonpa dice che Hisoka è l’aspirante più pericoloso di tutti: c’era anche all’esame dell’anno prima, e ha aggredito un esaminatore. Avverte i tre nuovi arrivati di stargli lontano. Poi offre loro una lattina di succo.',
+          en: 'In the tunnel beneath Zaban City, hundreds of applicants wait for the exam to begin. [[tonpa|Tonpa]], who has taken it many times, points out to [[gon-freecss|Gon]], [[kurapika|Kurapika]] and [[leorio-paradinight|Leorio]] the ones worth watching. Another applicant bumps into Hisoka without apologizing, and Hisoka makes the man’s arms disappear in an instant. Tonpa says that Hisoka is the most dangerous applicant of all: he was at the exam the year before too, and he attacked an examiner. He warns the three newcomers to keep away from him. Then he offers them a can of juice.',
         },
       },
     },
@@ -703,8 +703,8 @@ export const hunterExamChronicles = {
       value: {
         title: { it: 'Non abbocca al succo', en: 'He does not take the bait' },
         body: {
-          it: 'Dopo che [[gon-freecss|Gon]] e [[leorio-paradinight|Leorio]] hanno capito che nel succo c’è qualcosa che non va e [[kurapika|Kurapika]] l’ha versato via, [[tonpa|Tonpa]] si scusa e se ne va in fretta. Mentre si allontana ricorda gli altri aspiranti che non hanno abboccato alla sua esca, come Hanzo e [[nicholas|Nicole]]. Il succo era corretto con un lassativo.',
-          en: 'After [[gon-freecss|Gon]] and [[leorio-paradinight|Leorio]] realize something is wrong with the juice and [[kurapika|Kurapika]] pours it out, [[tonpa|Tonpa]] apologizes and hurries off. As he goes he remembers the other applicants who did not take his bait, like Hanzo and [[nicholas|Nicholas]]. The juice was laced with laxatives.',
+          it: 'Centinaia di aspiranti aspettano nel tunnel sotto Zapan l’inizio dell’Esame Hunter. [[tonpa|Tonpa]], un veterano noto per mettere in difficoltà i nuovi arrivati, offre una lattina di succo a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]]. Gon si accorge che c’è qualcosa che non va e Kurapika versa via il suo. Tonpa si scusa e se ne va in fretta: il succo era corretto con un lassativo. Mentre si allontana ricorda gli altri aspiranti che non hanno abboccato alla sua esca, come Hanzo e [[nicholas|Nicole]]. Poco dopo l’esaminatore della prima prova, [[satotz|Satoshi]], dice a tutti di seguirlo lungo il tunnel, e l’esame comincia.',
+          en: 'Hundreds of applicants wait in the tunnel beneath Zaban City for the Hunter Exam to begin. [[tonpa|Tonpa]], a veteran known for tripping up newcomers, offers a can of juice to [[gon-freecss|Gon]], [[kurapika|Kurapika]] and [[leorio-paradinight|Leorio]]. Gon notices that something is wrong with it, and Kurapika pours his away. Tonpa apologizes and hurries off: the juice was laced with a laxative. As he goes, he remembers the other applicants who did not take his bait, like Hanzo and [[nicholas|Nicholas]]. Soon after, the examiner of the First Phase, [[satotz|Satotz]], tells everyone to follow him through the tunnel, and the exam begins.',
         },
       },
     },
@@ -746,8 +746,8 @@ export const hunterExamChronicles = {
       value: {
         title: { it: 'Seguire l’esaminatore', en: 'Follow the examiner' },
         body: {
-          it: 'Nel tunnel, dopo che agli aspiranti sono stati consegnati i numeri e che [[tonpa|Tonpa]] ha offerto il suo succo a [[gon-freecss|Gon]], [[leorio-paradinight|Leorio]] e [[kurapika|Kurapika]], si presenta Satoshi. È il primo esaminatore e dice a tutti di seguirlo lungo il tunnel: comincia la prima fase dell’esame.',
-          en: 'In the tunnel, after the applicants have been handed their numbers and [[tonpa|Tonpa]] has offered his juice to [[gon-freecss|Gon]], [[leorio-paradinight|Leorio]] and [[kurapika|Kurapika]], Satotz steps forward. He introduces himself as the first examiner and tells everyone to follow him through the tunnel: the first phase of the exam begins.',
+          it: 'Centinaia di aspiranti aspettano nel tunnel sotto Zapan. Hanno ricevuto i loro numeri, e [[tonpa|Tonpa]] ha offerto il suo succo a [[gon-freecss|Gon]], [[leorio-paradinight|Leorio]] e [[kurapika|Kurapika]], che si sono accorti del trucco. Un ragazzino che l’ha bevuto gliene chiede un’altra lattina e dice che nessun veleno ha effetto su di lui. Allora un uomo si fa avanti. Si presenta come Satoshi, l’esaminatore della prima prova, e dice a tutti di seguirlo lungo il tunnel. Gli aspiranti si mettono in marcia dietro di lui: la prima prova è cominciata.',
+          en: 'Hundreds of applicants wait in the tunnel beneath Zaban City. They have been handed their numbers, and [[tonpa|Tonpa]] has offered his juice to [[gon-freecss|Gon]], [[leorio-paradinight|Leorio]] and [[kurapika|Kurapika]], who saw through it. A boy who has drunk it asks him for another can and says that no poison has any effect on him. Then a man steps forward. He introduces himself as Satotz, the examiner of the First Phase, and tells everyone to follow him through the tunnel. The applicants set off behind him: the First Phase has begun.',
         },
       },
     },
@@ -775,17 +775,31 @@ export const hunterExamChronicles = {
     },
   ],
   'killua': [
+    // Chapter 6 (the juice on pages 1-8, adapted by episode 3; the run on
+    // pages 9-19, by episode 4): his record's own pair.
     {
       episode: 4,
-      chapter: 8,
+      chapter: 6,
       value: {
         title: {
           it: 'Il ragazzo con lo skateboard',
           en: 'The boy with the skateboard',
         },
         body: {
-          it: 'Già nel tunnel Killua aveva bevuto senza effetti un succo avvelenato offerto da [[tonpa|Tonpa]]. Ora segue l’esaminatore sullo skateboard e si avvicina a [[gon-freecss|Gon]] quando scopre che hanno la stessa età. Prende la tavola in mano e corre al suo fianco. Quando Gon si ferma ad aspettare [[leorio-paradinight|Leorio]], gli dice di lasciarlo perdere, ma Gon non si muove. Dice di fare l’esame per divertimento, perché lo trova una sfida. Poi concordano una gara fino all’uscita: arrivano insieme e [[satotz|Satoshi]] dichiara il pareggio.',
-          en: 'Back in the tunnel Killua had drunk a poisoned juice offered by [[tonpa|Tonpa]] without any effect. Now he follows the examiner on his skateboard and comes over to [[gon-freecss|Gon]] when he learns they are the same age. He picks the board up and runs at his side. When Gon stops to wait for [[leorio-paradinight|Leorio]], Killua tells him to forget him, but Gon does not move. He says he is taking the exam for fun, because he finds it a challenge. Then they agree to a race to the exit: they arrive together and [[satotz|Satotz]] calls it a tie.',
+          it: 'Killua è un ragazzino che partecipa all’Esame Hunter. Nel tunnel ha bevuto una lattina del succo di [[tonpa|Tonpa]], corretto con un lassativo. Torna a chiedergliene un’altra, la svuota e gli dice che il veleno non ha effetto su di lui. Quando comincia la prima prova, segue l’esaminatore sullo skateboard. [[leorio-paradinight|Leorio]] dice che è un imbroglio, ma [[gon-freecss|Gon]] fa notare che devono solo seguire l’esaminatore. Killua chiede a Gon quanti anni ha, scopre che hanno la stessa età, fa saltare la tavola in mano e gli corre accanto. I due si dicono i loro nomi. Quando Leorio, sfinito, resta indietro, Killua dice a Gon di lasciarlo perdere.',
+          en: 'Killua is a boy taking the Hunter Exam. In the tunnel he drank a can of [[tonpa|Tonpa]]’s juice, laced with a laxative. He comes back to ask Tonpa for another, empties it and tells him that poison has no effect on him. When the First Phase begins, he follows the examiner on a skateboard. [[leorio-paradinight|Leorio]] calls it cheating, but [[gon-freecss|Gon]] points out that they only have to follow the examiner. Killua asks Gon how old he is, learns that they are the same age, flips the board up into his hand and runs beside him. The two tell each other their names. When Leorio falls behind, exhausted, Killua tells Gon to leave him.',
+        },
+      },
+    },
+    // Chapters 7-8 and episode 4.
+    {
+      episode: 4,
+      chapter: 8,
+      value: {
+        title: { it: 'La gara fino all’uscita', en: 'A race to the exit' },
+        body: {
+          it: '[[gon-freecss|Gon]] aspetta [[leorio-paradinight|Leorio]], che trova la forza di ripartire. Sulla lunga scalinata i due ragazzi corrono in testa. Killua dice che non vuole diventare Hunter: fa l’esame per divertimento, perché lo trova una sfida. Gon vuole diventare Hunter come suo padre, ma quando Killua gli chiede com’è suo padre, Gon non sa rispondere, e Killua lo trova strano. Poi concordano una gara fino all’uscita: arrivano insieme e [[satotz|Satoshi]] dichiara il pareggio.',
+          en: '[[gon-freecss|Gon]] waits for [[leorio-paradinight|Leorio]], who finds the strength to run again. On the long staircase the two boys run at the front. Killua says he does not want to be a Hunter: he is taking the exam for fun, because he finds it a challenge. Gon wants to be a Hunter like his father, but when Killua asks what his father is like, Gon cannot say, and Killua finds him odd. Then they agree to a race to the exit: they arrive together and [[satotz|Satotz]] calls it a tie.',
         },
       },
     },
@@ -1032,8 +1046,8 @@ export const hunterExamChronicles = {
       value: {
         title: { it: 'Uno dei veterani', en: 'One of the regulars' },
         body: {
-          it: '[[tonpa|Tonpa]], al suo trentacinquesimo tentativo, si offre di parlare a [[gon-freecss|Gon]] degli altri aspiranti. Gli indica quelli che si ripresentano ogni volta, e Ghereta è uno di loro. I tre nuovi arrivati ascoltano mentre Tonpa passa da un veterano all’altro. Poi li avverte di stare lontani da [[hisoka|Hisoka]], l’aspirante più pericoloso di tutti.',
-          en: '[[tonpa|Tonpa]], on his thirty-fifth attempt at the exam, offers to tell [[gon-freecss|Gon]] about the other applicants. He points out the ones who keep coming back, and Geretta is one of them. The three newcomers listen as Tonpa goes from one veteran to the next. Then he warns them to keep away from [[hisoka|Hisoka]], the most dangerous applicant of all.',
+          it: 'Nel tunnel sotto Zapan un piccolo funzionario ha appena dato ai tre nuovi arrivati i loro numeri, e [[gon-freecss|Gon]] è il 405. [[tonpa|Tonpa]], numero 16 e al suo trentacinquesimo tentativo, si offre di parlare a Gon degli altri aspiranti, mentre [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] ascoltano. Gli indica i veterani che si ripresentano all’esame ogni volta: tra loro [[bourbon|Burbon]], un incantatore di serpenti, [[todo|Todo]], un lottatore, e Ghereta. Tonpa passa da un veterano all’altro. Poi un aspirante che è andato addosso a [[hisoka|Hisoka]] senza scusarsi perde le braccia in un attimo. Tonpa avverte i tre di stare lontani da Hisoka, l’aspirante più pericoloso di tutti, e offre loro una lattina di succo.',
+          en: 'In the tunnel beneath Zaban City, a small official has just handed the three newcomers their badges, and [[gon-freecss|Gon]] is number 405. [[tonpa|Tonpa]], number 16 and on his thirty-fifth attempt at the exam, offers to tell Gon about the other applicants, while [[kurapika|Kurapika]] and [[leorio-paradinight|Leorio]] listen. He points out the regulars who come back to the exam again and again: among them [[bourbon|Bourbon]], a snake charmer, [[todo|Todo]], a wrestler, and Geretta. Tonpa goes from one veteran to the next. Then an applicant who has bumped into [[hisoka|Hisoka]] without apologizing loses both his arms in an instant. Tonpa warns the three to keep away from Hisoka, the most dangerous applicant of all, and offers them a can of juice.',
         },
       },
     },

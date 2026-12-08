@@ -169,6 +169,18 @@ export const zevilChronicles = {
     },
   ],
   pokkle: [
+    // Chapter 23 names him on the roster and episode 18 at the Fourth Phase results (unanchored): the draw and the rules of chapter 23 are in the episodes before 18.
+    {
+      episode: 18,
+      chapter: 23,
+      value: {
+        title: { it: 'Il sorteggio', en: 'The draw' },
+        body: {
+          it: 'Pockul è un arciere e uno dei ventiquattro aspiranti che arrivano in tempo in fondo alla Torre di Lotta. Prima della quarta prova ognuno pesca una carta da una scatola, nell’ordine in cui ha finito la terza prova. Il numero sulla carta è quello della targhetta del suo bersaglio. [[lippo|Rippo]] spiega il punteggio: la targhetta del bersaglio vale tre punti, e altrettanti la propria, se si riesce a tenerla, mentre ogni altra targhetta ne vale uno. Per arrivare all’ultima prova ne servono sei. Gli aspiranti vengono portati in barca all’Isola di Zebir e sbarcano uno alla volta, a due minuti di distanza. Sull’isola hanno una settimana di tempo.',
+          en: 'Pokkle is an archer and one of the twenty-four applicants who reach the bottom of Trick Tower in time. Before the Fourth Phase, each of them draws a card from a box, in the order in which they finished the Third Phase. The number on the card is the badge of their target. [[lippo|Lippo]] explains the scoring: the target’s badge is worth three points, and so is an applicant’s own badge if they keep it, while any other badge is worth one. Six points are needed to reach the final phase. The applicants are taken by boat to Zevil Island and set ashore one at a time, two minutes apart. They have one week on the island.',
+        },
+      },
+    },
     {
       episode: 18,
       chapter: 24,
