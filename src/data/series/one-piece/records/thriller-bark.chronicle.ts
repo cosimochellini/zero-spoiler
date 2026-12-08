@@ -546,4 +546,30 @@ export const thrillerBarkChronicles = {
       },
     },
   ],
+  'ryuma': [
+    {
+      episode: 345,
+      chapter: 462,
+      value: {
+        title: { it: 'Un taglio che arriva dopo', en: 'A cut that lands late' },
+        body: {
+          it: 'Nella villa di [[hogback|Hogback]], un samurai zombie insegue [[nami|Nami]], [[usopp|Usop]] e [[tony-tony-chopper|Chopper]] per i corridoi e con un solo fendente li sbatte dentro il laboratorio del dottore. Nami ha appena trovato il necrologio della cameriera, [[victoria-cindry|Cindry]], e Hogback ordina a Cindry e al samurai di sbarazzarsi dei tre. Ryuma ride con la risata di [[brook|Brook]] e vuole vedere le mutandine di Nami, proprio come Brook. Hogback spiega che è un Generale Zombie con il corpo di un guerriero del Paese di Wano, e che una leggenda tramandata da secoli racconta che abbatté un drago volante. Ryuma sguaina la spada ed è già oltre i tre prima che possano muoversi. Chiede a Cindry qualcosa da mangiare; i tre corrono verso la porta, poi crollano a terra. Li ha colpiti con il dorso della lama, e sono soltanto svenuti.',
+          en: 'In [[hogback|Hogback]]’s mansion, a zombie samurai chases [[nami|Nami]], [[usopp|Usopp]] and [[tony-tony-chopper|Chopper]] through the corridors and knocks them into the doctor’s laboratory with one slash. Nami has just found the obituary of the maid, [[victoria-cindry|Cindry]], and Hogback orders Cindry and the samurai to get rid of the three. Ryuma laughs [[brook|Brook]]’s laugh and wants to see Nami’s panties, just as Brook did. Hogback explains that he is a General Zombie with the body of a warrior from Wano Country, and that a legend handed down for centuries says he cut down a flying dragon. Ryuma draws his sword and is past them before they can move. He asks Cindry for something to eat; the three run for the door, then drop. He struck them with the back of the blade, and they are only knocked out.',
+        },
+      },
+    },
+  ],
+  'perona': [
+    {
+      episode: 343,
+      chapter: 449,
+      value: {
+        title: { it: 'I fantasmi tornano a casa', en: 'The ghosts come home' },
+        body: {
+          it: 'Un fantasma compare alle spalle di [[roronoa-zoro|Zoro]] e [[tony-tony-chopper|Chopper]] sulla Thousand Sunny, e più tardi un altro si presenta davanti a tutta la ciurma; [[brook|Brook]] li avverte che la nave è sorvegliata. Su Thriller Bark, nella foresta, dei fantasmi attraversano [[monkey-d-luffy|Rufy]], [[franky|Franky]] e Zoro, e ognuno cade in ginocchio, dispiaciuto di essere al mondo. Un fantasma riferisce al dottore della villa e ad [[absalom|Absalom]] che tutti i nuovi arrivati hanno una taglia. Quando comincia l’attacco notturno, i fantasmi tornano in volo in una stanza della villa e ridiventano una ragazza. Un grosso orso rattoppato la accoglie, e lei gli dice di stare zitto: chi non è carino non merita di lavorare per lei. Si chiama Perona, e raduna i suoi zombie.',
+          en: 'A ghost floats up behind [[roronoa-zoro|Zoro]] and [[tony-tony-chopper|Chopper]] on the Thousand Sunny, and later another appears before the whole crew; [[brook|Brook]] warns them that the ship is being watched. On Thriller Bark, ghosts pass through [[monkey-d-luffy|Luffy]], [[franky|Franky]] and Zoro in the forest, and each of them drops to his knees, sorry to be alive. One ghost reports to the doctor of the mansion and [[absalom|Absalom]] that every newcomer has a bounty. When the night attack begins, the ghosts fly home to a room in the mansion and become a girl again. A big patchwork bear greets her, and she tells him to keep quiet: whoever is not cute does not deserve to work for her. Her name is Perona, and she rallies her zombies.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

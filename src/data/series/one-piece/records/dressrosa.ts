@@ -1617,6 +1617,7 @@ export const dressrosa: OnePieceSaga = {
       ],
     },
     'don-chinjao': {
+      chronicle: dressrosaChronicles['don-chinjao'],
       relationships: dressrosaRelationships['don-chinjao'],
       role: {
         it: 'Capo della famiglia Chinjao',

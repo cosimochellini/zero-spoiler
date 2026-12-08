@@ -229,11 +229,12 @@ export const alabastaChronicles = {
   'portgas-d-ace': [
     {
       episode: 95,
+      chapter: 159,
       value: {
         title: { it: 'Il fratello maggiore', en: 'The older brother' },
         body: {
-          it: 'Nel porto di Nanohana, ad Alabasta, [[monkey-d-luffy|Rufy]] incontra un uomo col cappello arancione che dorme nel piatto e poi incendia le navi di Baroque Works con il pugno. È Ace, suo fratello maggiore, capitano della seconda divisione di Barbabianca. I due mangiano, ridono e raccontano alla ciurma di essere cresciuti insieme. Ace è sulle tracce di un uomo chiamato Barbanera.',
-          en: 'In the port town of Nanohana, in Alabasta, [[monkey-d-luffy|Luffy]] meets a man in an orange hat who falls asleep in his food and then burns the Baroque Works ships with his fist. He is Ace, Luffy’s older brother and captain of Whitebeard’s second division. The two eat, laugh and tell the crew that they grew up together. Ace is hunting a man called Blackbeard.',
+          it: 'In un ristorante di Nanohana, un ragazzo si addormenta con la faccia nel piatto, poi si sveglia e continua a mangiare. [[smoker|Smoker]], arrivato ad Alabasta sulle tracce dei Cappello di Paglia, lo riconosce: è Portuguese D. Ace, comandante della seconda divisione dei pirati di Barbabianca, venuto a cercare il fratello minore. Poi [[monkey-d-luffy|Rufy]] piomba nel ristorante e li manda entrambi attraverso i muri. Quando Smoker insegue Rufy, Ace lo ferma con il suo fuoco: il suo corpo è fiamma. A bordo della Going Merry, Rufy racconta alla ciurma che Ace è suo fratello maggiore. Ace li invita a unirsi a Barbabianca, e Rufy dice di no. Lui sta inseguendo un uomo chiamato Barbanera, che ha ucciso un suo compagno. Quando le navi di Baroque Works si avvicinano, le brucia tutte con un solo pugno di fuoco.',
+          en: 'In a restaurant in Nanohana, a young man falls asleep face down in his food, then wakes up and goes on eating. [[smoker|Smoker]], in Alabasta on the trail of the Straw Hats, knows him: Portgas D. Ace, commander of the second division of the Whitebeard Pirates, here looking for his little brother. Then [[monkey-d-luffy|Luffy]] crashes into the restaurant and sends them both through the walls. When Smoker goes after Luffy, Ace stops him with his fire: his body is flame. Aboard the Going Merry, Luffy tells his crew that Ace is his older brother. Ace asks them to join Whitebeard, and Luffy says no. He is chasing a man called Blackbeard, who killed one of his crewmates. When the Baroque Works ships close in, he burns them all with one fist of fire.',
         },
       },
     },
@@ -677,14 +678,12 @@ export const alabastaChronicles = {
   'crocodile': [
     {
       episode: 92,
+      chapter: 155,
       value: {
-        title: {
-          it: 'Una commissione di un pomeriggio',
-          en: 'An afternoon errand',
-        },
+        title: { it: 'Sabbia a Nanohana', en: 'Sand at Nanohana' },
         body: {
-          it: "Un capitano pirata ha attraccato a Nanohana e lascia che la sua ciurma saccheggi la città in pace, sicuro che nessuno nei paraggi possa toccarlo. Crocodile lo smentisce senza alzare la voce: arriva a piedi, dice a chi tiene alla vita di stendersi a terra, e lascia che i pirati lo pugnalino inutilmente prima di rispondere con un ciclone di sabbia. Quando si dirada, l'intera ciurma giace morta, prosciugata fino alle ossa e mezza sepolta dove si trovava. Se ne sta già andando quando la guardia reale arriva sulla scena, la commissione di un pomeriggio per un membro della Flotta contro pirati che non hanno mai avuto scampo.",
-          en: 'A pirate captain has made port at Nanohana and let his crew loot the town in peace, confident that nobody nearby can touch him. Crocodile proves him wrong without raising his voice: he walks in on foot, tells anyone who values his life to lie down, and lets the pirates stab him uselessly before answering with a spinning cyclone of sand. When it clears, the whole crew lies dead, drained bone-dry and half-buried where they stood. He is already leaving by the time the royal guard reaches the scene, one Warlord’s afternoon errand against pirates who never stood a chance.',
+          it: 'Dei pirati sono sbarcati a Nanohana, un porto di Alabasta, e saccheggiano la città. Poi arriva Crocodile, uno della Flotta dei Sette, e la gente grida il suo nome. Il capitano dei pirati lo deride e lo chiama il cane del Governo Mondiale. I pirati gli piantano le spade nel corpo e non riescono più a estrarle. Crocodile alza un braccio, e la sabbia si solleva in una tempesta che gira su sé stessa. Quando si posa, i pirati sono tutti morti, prosciugati e mezzi sepolti. Il popolo di Alabasta lo acclama come il suo eroe. Poco prima, nella sua base nascosta, aveva detto alla sua socia che dei pirati si sarebbe occupato lui, come uno della Flotta dei Sette.',
+          en: 'Pirates have landed at Nanohana, a port of Alabasta, and are looting the town. Then Crocodile, one of the Seven Warlords, is there, and the people call out his name. The pirate captain mocks him as the World Government’s dog. The pirates drive their swords into him and cannot pull them out again. Crocodile raises his arm, and sand rises in a twisting storm. When it settles, every one of the pirates is dead, dried out and half buried. The people of Alabasta cheer him as their hero. Earlier, at his hidden base, he told his partner that he would see to the pirates himself, as a Warlord.',
         },
       },
     },

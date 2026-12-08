@@ -1536,6 +1536,7 @@ export const wano: OnePieceSaga = {
       ],
     },
     'whos-who': {
+      chronicle: wanoChronicles['whos-who'],
       relationships: wanoRelationships['whos-who'],
       role: TOBIROPPO_ROLE,
       log: {
@@ -1601,11 +1602,12 @@ export const wano: OnePieceSaga = {
       ],
     },
     'yamato': {
+      chronicle: wanoChronicles.yamato,
       relationships: wanoRelationships.yamato,
       role: { it: 'Figlio di Kaido', en: 'Kaido’s child' },
       log: {
-        it: 'Kaido racconta ai suoi ufficiali che quel giorno suo figlio è sparito, e li manda a riportarglielo. Lui compare mascherato nel mezzo dello scontro di Rufy con Ulti e Page One, mette fuori combattimento Ulti con la stessa mossa con cui Kaido aveva abbattuto Rufy e porta via Rufy ai Pirati delle Cento Bestie che lo inseguono. Gli dice che lo stava aspettando, e si presenta: si chiama Yamato ed è il figlio di Kaido.',
-        en: 'Kaido tells his officers that his son disappeared that day, and sends them to bring him back. He turns up masked in the middle of Luffy’s fight with Ulti and Page One, knocks Ulti out with the same move Kaido once used to bring Luffy down, and carries Luffy away from the Beasts Pirates chasing them. He tells Luffy he has been waiting for him, and introduces himself: his name is Yamato, and he is Kaido’s son.',
+        it: 'È il figlio di Kaido, sparito da Onigashima quella mattina. Kaido manda i suoi sei ufficiali di punta a cercarlo, promette a chi lo riporterà il diritto di sfidare uno degli All-Star, e dice che un annuncio che sta per fare riguarda lui. Yamato porta una maschera da demone con una lunga criniera blu e una mazza chiodata.',
+        en: 'He is Kaido’s son, missing from Onigashima since that morning. Kaido sends his six leading officers to find him, promises whoever brings him back the right to challenge one of the All-Stars, and says that an announcement he is about to make concerns him. Yamato wears a demon mask with a long blue mane and carries a studded club.',
       },
       status: [{ episode: 990, value: 'alive' }],
       affiliation: [

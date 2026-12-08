@@ -348,11 +348,12 @@ export const thrillerBark: OnePieceSaga = {
       ],
     },
     'perona': {
+      chronicle: thrillerBarkChronicles.perona,
       relationships: thrillerBarkRelationships.perona,
       role: { it: 'Principessa fantasma', en: 'Ghost princess' },
       log: {
-        it: 'I suoi fantasmi attraversano i muri e le persone, e chi ne viene attraversato si accascia a terra, dispiaciuto di essere al mondo. Uno di loro riferisce al dottore della villa che ognuno dei nuovi arrivati ha una taglia sulla testa. Quando tornano nelle sue stanze, il grosso orso rattoppato che la accoglie si sente dire di stare zitto: chi non è carino non è degno di lavorare per lei.',
-        en: 'Her ghosts drift through walls and through people, and whoever they pass through drops to the floor, sorry to be alive. One of them tells the doctor of the mansion that every one of the newcomers has a bounty on their head. When they float back to her rooms, the big patchwork bear who greets her is told to keep quiet: whoever is not cute is not fit to work for her.',
+        it: 'I fantasmi che vagano per Thriller Bark, attraverso i muri e le persone, sono suoi, e grazie a loro vede quello che succede sull’isola: chi viene attraversato da un fantasma si accascia a terra, dispiaciuto di essere al mondo. Quando loro sono in giro, anche lei è in giro con loro. Comanda un reparto di zombie dell’isola, e nelle sue stanze la serve un grosso orso rattoppato.',
+        en: 'The ghosts that drift through Thriller Bark, through walls and through people, are hers, and she sees through them what goes on across the island: whoever a ghost passes through drops to the floor, sorry to be alive. While they are out, she is out with them. She commands a unit of the island’s zombies, and a big patchwork bear waits on her in her rooms.',
       },
       status: [{ episode: 343, value: 'alive' }],
       affiliation: [
@@ -556,11 +557,12 @@ export const thrillerBark: OnePieceSaga = {
       ],
     },
     'ryuma': {
+      chronicle: thrillerBarkChronicles.ryuma,
       relationships: thrillerBarkRelationships.ryuma,
       role: { it: 'Generale zombie', en: 'Zombie general' },
       log: {
-        it: 'È il più forte dei cadaveri cuciti nella villa, un samurai rimesso in piedi con dentro l’ombra rubata a qualcun altro. Al fianco porta una lama nera e con quella taglia perfino il fuoco, come se le fiamme fossero corda. In vita veniva dal Paese di Wano, e di lui si racconta che abbia fatto a pezzi un drago sopra una città.',
-        en: 'He is the strongest of the stitched corpses in the mansion, a samurai set back on his feet with a shadow stolen from someone else inside him. He carries a black blade and cuts through fire itself with it, as though the flames were rope. In life he came from Wano Country, and the story goes that he cut a dragon to pieces above a town.',
+        it: 'È un Generale Zombie, di un altro livello, dice Hogback, rispetto agli zombie che la ciurma ha incontrato finora: il corpo di un samurai del Paese di Wano, rimesso in piedi con un’ombra rubata a qualcun altro. Una leggenda tramandata da secoli racconta che abbatté un drago volante. Porta una lama nera al fianco, e ride e si comporta proprio come lo scheletro che la ciurma ha incontrato in mare.',
+        en: 'He is a General Zombie, on another level, Hogback says, from the zombies the crew has met so far: the body of a samurai from Wano Country, set back on his feet with a shadow stolen from someone else. A legend handed down for centuries says that he cut down a flying dragon. He carries a black blade at his hip, and he laughs and behaves very much like the skeleton the crew met at sea.',
       },
       status: [{ episode: 345, value: 'deceased' }],
       affiliation: [

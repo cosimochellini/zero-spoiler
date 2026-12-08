@@ -320,4 +320,20 @@ export const fishManIslandChronicles = {
       },
     },
   ],
+  'otohime': [
+    {
+      episode: 540,
+      chapter: 626,
+      value: {
+        title: {
+          it: 'La regina con la petizione',
+          en: 'The queen with the petition',
+        },
+        body: {
+          it: 'Sedici anni fa, sull’Isola degli Uomini-Pesce, un rapinatore prende un ostaggio e spara alla regina. Otohime schiva i colpi e lo schiaffeggia, rompendosi la mano. Lui dice di avere dieci figli affamati; lei lo schiaffeggia di nuovo, poi piange e gli chiede scusa per non aver capito quanto fosse dura per lui, e lui promette di cambiare. Scende spesso dal palazzo a parlare alla sua gente: il Regno di Ryugu, dice, deve trasferirsi in superficie, e chiede a tutti di firmare una petizione per il vertice mondiale. Quasi tutti rifiutano. A palazzo riposa insieme ai figli, fra cui [[shirahoshi|Shirahoshi]]. Quando [[fisher-tiger|Fisher Tiger]] annuncia a [[neptune|Nettuno]] che libererà gli schiavi, e dice di aver visto gli umani nei suoi viaggi, lei piange.',
+          en: 'Sixteen years ago, a robber on Fish-Man Island grabs a hostage and fires at the queen. Otohime dodges the shots and slaps him, breaking her own hand. He says he has ten hungry children; she slaps him again, then weeps and apologises for not knowing how hard things were for him, and he promises to change. She often comes down from the palace to speak to her people: the Ryugu Kingdom, she says, should move to the surface, and she asks them to sign a petition for the World Summit. Most refuse. Back at the palace she rests with her children, [[shirahoshi|Shirahoshi]] among them. When [[fisher-tiger|Fisher Tiger]] tells [[neptune|Neptune]] that he will free the slaves, and says that on his travels he saw humans, she cries.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

@@ -424,7 +424,7 @@ export const CHRONICLE_SOURCES = {
   'sanji': {
     20: {
       source: 'https://onepiece.fandom.com/wiki/Episode_20',
-      note: 'Threshold entry. Fullbody beaten, Luffy the chore boy. Second pass: the closing line presumed the recruitment (ep 21) and was softened.',
+      note: 'Threshold entry, rewritten and pinned to chapter 43 by #1829 so it shows at Sanji’s own first appearance. Chapter_43 / Episode_20: Fullbody and his date, the wine he names wrong, the fly in the soup, the table smashed, the cooks begging Sanji not to react, Fullbody beaten bloody for wasting food, and the line that picking a fight with a cook at sea is suicide. Zeff (chapter 46) and Luffy’s chore-boy work are left out, since both come after chapter 43.',
     },
     26: {
       source: 'https://onepiece.fandom.com/wiki/Episode_26',
@@ -1064,7 +1064,7 @@ export const CHRONICLE_SOURCES = {
   'portgas-d-ace': {
     95: {
       source: 'https://onepiece.fandom.com/wiki/Episode_95',
-      note: 'Threshold entry. Second pass: Nanohana (a port, not the desert), the ships (plural), and the epithet Blackbeard alone — the name Teach is first heard in 151. #310: the paper he leaves Luffy is dropped, because the anime moves the handover to the filler episode 101 (Episode_101: Ace leaves Luffy a mysterious paper).',
+      note: 'Threshold entry, rewritten and pinned to chapter 159 by #1829 so it shows at Ace’s own first appearance. Chapter_157 / Episode_94: asleep in his food at the Spice Bean, Smoker names him Whitebeard’s second division commander, looking for his brother. Chapter_158 / Episode_94: Luffy rams them through the walls, Ace stops Smoker with his fire. Chapter_159 page 16-19 / Episode_95: Luffy calls him his older brother, the invitation to the Whitebeard Pirates refused, Blackbeard killed a crewmate, the Billions ships burned with one fist of fire. Second pass (2026-09): Nanohana (a port, not the desert), the ships (plural), and the epithet Blackbeard alone; the name Teach is first heard in 151. #310: the paper he leaves Luffy is dropped, because the anime moves the handover to the filler episode 101. Whitebeard stays unlinked: his record opens at 151.',
     },
     145: {
       source: 'https://onepiece.fandom.com/wiki/Portgas_D._Ace/History',
@@ -1386,7 +1386,7 @@ export const CHRONICLE_SOURCES = {
   'crocodile': {
     92: {
       source: 'https://onepiece.fandom.com/wiki/Episode_92',
-      note: "Threshold entry. Crocodile dries out Puppu's crew at Nanohana in a single scene; Puppu himself is not a filed character, so he is described generically.",
+      note: 'Threshold entry, pinned to chapter 155 by #1829 so it shows at Crocodile’s own first appearance. Episode_92: Puppu’s crew loots Nanohana, the townspeople call Crocodile’s name, Puppu calls him the World Government’s dog, the pirates’ swords stick in him and an upside-down twister leaves them dead, dried out and covered in sand. Chapter_155: Crocodile fights the pirates and is adored as Alabasta’s hero, with intangibility and a sandstorm; he carries off the dried-out crew (Crocodile Qref chap=155 page=8-9 ep=92). The talk with his partner is Chapter_154 page 19 / Episode_91. Puppu is not a filed character, so he is described generically; Miss All Sunday is not named, since Nico Robin opens at chapter 218.',
     },
     108: {
       source: 'https://onepiece.fandom.com/wiki/Episode_108',
@@ -3665,6 +3665,60 @@ export const CHRONICLE_SOURCES = {
     1180: {
       source: 'https://onepiece.fandom.com/wiki/Episode_1180',
       note: 'Episode_1180 short summary: Im (spelled Imu on the wiki), noting that Elbaph has had no king since Harald died, decides to turn Dorry and Brogy into demons, the nearby members of the Giant Warrior Pirates are transformed too and all are ordered to kill Jarul, who refuses to flee. Chapter_1150 (pages 2 to 15): the magic circle, Brogy grabbing Gunko’s body, Im shooting off his hand, the magic circle binding him to a pact that trades lifespan for immortality and strength, and Im speaking through Gunko’s body. The Brogy page says his left hand; the chapter says hand, and the story follows the chapter. Dorry has no chronicle of his own: his transformation is told in this story.',
+    },
+  },
+  'ryuma': {
+    '345:462': {
+      source: 'https://onepiece.fandom.com/wiki/Ryuma_(Zombie)',
+      note: 'Added by #1829. Chapter_449 page 8 / Episode_342-343: the slash that knocks Nami, Usopp and Chopper into the lab. Chapter_450 page 3-7 / Episode_344: Cindry’s obituary, Hogback’s order, the Brook laugh and the panties, the General Zombie from Wano and the dragon legend (Qref name=Intro chap=450 page=4-5 ep=344), the sword drawn, the night meal (a sandwich in the anime, so the story says something to eat), the three falling. Chapter_451 page 9 / Episode_345: the back of the blade. Shusui and Brook’s shadow are left out: the sword is named at 462/357 and the shadow at 456/350.',
+    },
+  },
+  'boa-hancock': {
+    '410:516': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_516',
+      note: 'Added by #1829. Chapter_516 and Episode_410 both: the warship kept off by the treaty after killing a Sea King, the summons for Ace’s execution in a week or the loss of her title, the refusal, the demand for the cargo, forgiven because she is beautiful, the crew turned to stone, the vice admiral alone holding out with a knife in his hand, two days. Momonga stays unnamed, since his record opens at chapter 523.',
+    },
+  },
+  'arlong': {
+    '31:71': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_31',
+      note: 'Added by #1829. Chapter_69 page 7-19 / Episode_31: Yosaku’s warning, the twenty-million bounty (Arlong Qref name=c69 chap=69 page=10 ep=31), stronger than Don Krieg (chap=69 page=8 ep=31), the Marine officer paid off. Chapter_71 / Episode_31: Zoro captured and questioned, fish-men superior to humans, Nami the crew’s cartographer. Nezumi (chapter 84) and Jinbe (chapter 528) are not named. The visit to Genzo (chapter 71) is left out, since the anime tells it in episode 32.',
+    },
+  },
+  'otohime': {
+    '540:626': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_540',
+      note: 'Added by #1829. Chapter_621 / Episode_540: the robber, the dodged shots and the broken hand, the ten children, the apology, the petition for the World Summit refused, the children at the palace. Chapter_622 / Episode_540: Fisher Tiger tells Neptune he will free the slaves and that he saw humans, and Otohime weeps. Her death (chapter 626) is not told here: the anime tells it in a later episode.',
+    },
+  },
+  'don-chinjao': {
+    '633:708': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_704',
+      note: 'Added by #1829. Chapter_704 page 5-6 / Episode_633: Spartan knocked out, the referee, the Chinjao family speaking up, one of them refusing the thanks and held back, Chinjao sitting in silence (Chinjao Qref name=debut chap=704 page=5-6 ep=633). The prize is the Flame-Flame Fruit (chap=704 ep=633). The Garp grudge and the fight with Cavendish (chapters 707-708) wait: the anime tells them after episode 633.',
+    },
+  },
+  'bellamy': {
+    '146:224': {
+      source: 'https://onepiece.fandom.com/wiki/Episode_146',
+      note: 'Added by #1829. Chapter_224 and Episode_146 both: the thirty-million question, the drink and the head smashed into the counter, Nami’s question about the sky island and the bar’s laughter, the speech on dreams (Bellamy Qref chap=224 page=16 ep=146), Luffy telling Zoro not to fight (Qref name=c224 chap=224 ep=146). Zoro’s sword at Bellamy’s neck is manga-only, so the story says both were ready to fight.',
+    },
+  },
+  'perona': {
+    '343:449': {
+      source: 'https://onepiece.fandom.com/wiki/Perona',
+      note: 'Added by #1829. The ghost behind Zoro and Chopper (Perona Qref name=debut chap=442 page=11 ep=337), before the crew and Brook’s warning (chap=443 page=15-16 ep=338), the Negative Hollows on Luffy, Franky and Zoro (chap=448 page=8-10 ep=342), the bounties reported (chap=447 page=7 ep=341), the return to her body, the bear told to keep quiet, the zombies rallied (chap=449 page=12, 18 ep=343). Hogback (chapter 452) and Kumashi (episode 345) stay unnamed.',
+    },
+  },
+  'yamato': {
+    '990:983': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_983',
+      note: 'Added by #1829. Chapter_983 / Episode_990: Ulti and Page One in dinosaur form, Ulti knocked out with Raimei Hakke, the Beasts Pirates scrambling after him, Luffy carried off, no ill intent, waiting for him, Kaido’s son. The masked run through the halls is anime-only and left out.',
+    },
+  },
+  'whos-who': {
+    '982:980': {
+      source: 'https://onepiece.fandom.com/wiki/Chapter_978',
+      note: 'Added by #1829. Chapter_977-978 / Episode_982: Queen’s concert and the Tobiroppo not answering his call, the six introduced apart, Ulti and Page One, who would replace Queen, Drake asked, Who’s-Who telling the two to be quiet, why all six were summoned, an order from Kaido. The meeting with Kaido (chapter 979) is left out.',
     },
   },
 }

@@ -912,4 +912,17 @@ export const skypieaChronicles = {
       },
     },
   ],
+  'bellamy': [
+    {
+      episode: 146,
+      chapter: 224,
+      value: {
+        title: { it: 'La nuova era', en: 'The new age' },
+        body: {
+          it: 'Bellamy entra nel bar di Mock Town dove [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[nami|Nami]] cercano notizie, e chiede se Rufy è il Cappello di Paglia con una taglia di trenta milioni di berry. Gli si siede accanto e gli offre da bere; Rufy decide che è un tipo a posto, e Bellamy gli sbatte la testa sul bancone. Zoro e Rufy sono pronti a combattere, ma Nami li ferma: hanno ancora bisogno di informazioni. Quando lei chiede di un’isola nel cielo, tutto il bar scoppia a ridere. Bellamy dice che l’epoca in cui i pirati inseguivano i sogni è finita, e che chi sogna viene ucciso dalla propria immaginazione. Rufy apre il pugno e dice a Zoro che non combatteranno.',
+          en: 'Bellamy walks into the Mock Town bar where [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[nami|Nami]] are looking for news, and asks if Luffy is the Straw Hat with a bounty of thirty million berries. He sits beside him and buys him a drink; Luffy decides he is a good guy, and Bellamy smashes his head into the counter. Zoro and Luffy are ready to fight, but Nami stops them: they still need information. When she asks about an island in the sky, the whole bar bursts out laughing. Bellamy says that the age when pirates chased dreams is over, and that dreamers are killed by their own imaginations. Luffy unclenches his fist and tells Zoro they will not fight.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

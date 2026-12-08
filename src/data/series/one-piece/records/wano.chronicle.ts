@@ -680,4 +680,33 @@ export const wanoChronicles = {
       },
     },
   ],
+  'yamato': [
+    {
+      episode: 990,
+      chapter: 983,
+      value: {
+        title: { it: 'Aspettando Rufy', en: 'Waiting for Luffy' },
+        body: {
+          it: 'Nella fortezza di Kaido, [[monkey-d-luffy|Rufy]] sta combattendo contro [[ulti|Ulti]] e [[page-one|Page One]], che si sono trasformati entrambi in dinosauri. Ulti sta per sferrare un’altra testata quando un nuovo arrivato mascherato la mette fuori combattimento con la stessa mossa con cui [[kaido|Kaido]] aveva abbattuto Rufy. I Pirati delle Cento Bestie lo riconoscono e si affannano per catturarlo e portarlo a Kaido. Lui chiede a Rufy se è chi pensa che sia, lo afferra e scappa. Promette che non gli farà del male, e Rufy gli crede. Dice che lo stava aspettando, e si presenta: è Yamato, il figlio di Kaido.',
+          en: 'In Kaido’s keep, [[monkey-d-luffy|Luffy]] is fighting [[ulti|Ulti]] and [[page-one|Page One]], who have both turned into dinosaurs. Ulti is about to land another headbutt when a masked newcomer knocks her out with the same move [[kaido|Kaido]] once used to bring Luffy down. The Beasts Pirates know him and scramble to catch him for Kaido. He asks Luffy if he is who he thinks he is, grabs him and runs. He promises he will not hurt him, and Luffy believes him. He says he has been waiting for Luffy, and introduces himself: he is Yamato, Kaido’s son.',
+        },
+      },
+    },
+  ],
+  'whos-who': [
+    {
+      episode: 982,
+      chapter: 980,
+      value: {
+        title: {
+          it: 'I sei che non hanno risposto',
+          en: 'Six who did not answer',
+        },
+        body: {
+          it: 'A Onigashima i Pirati delle Cento Bestie si radunano per il concerto di [[queen|Queen]], che chiama uno dopo l’altro tutti i gradi della ciurma. Sei ufficiali non rispondono: i Tobiroppo, che guardano da un posto tutto loro. [[ulti|Ulti]] dice che Queen farebbe meglio a morire per averli chiamati buffoni, e comincia a litigare con [[page-one|Page One]]. Who’s Who, un uomo alto con una maschera rossa con le corna, chiede chi prenderebbe il posto di Queen se morisse; [[black-maria|Black Maria]] chiede a [[x-drake|X Drake]] se toccherebbe a lui. Quando Ulti e Page One ricominciano a urlarsi contro, Who’s Who dice a tutti e due di stare zitti. Drake chiede perché siano stati convocati tutti e sei, e [[sasaki|Sasaki]] risponde che è un ordine di [[kaido|Kaido]].',
+          en: 'On Onigashima the Beasts Pirates gather for [[queen|Queen]]’s concert, and he calls on each rank of the crew in turn. Six officers do not answer: the Tobiroppo, watching from a place of their own. [[ulti|Ulti]] says Queen would be better off dead for calling them jokers, and starts arguing with [[page-one|Page One]]. Who’s-Who, a tall man in a red horned mask, asks who would replace Queen if he died; [[black-maria|Black Maria]] asks [[x-drake|X Drake]] if it would be him. When Ulti and Page One start shouting at each other again, Who’s-Who tells them both to be quiet. Drake asks why all six have been called together, and [[sasaki|Sasaki]] says it is an order from [[kaido|Kaido]].',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>
