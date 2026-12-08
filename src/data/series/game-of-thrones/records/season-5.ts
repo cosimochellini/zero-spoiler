@@ -31,11 +31,11 @@ export const season5: ThronesSaga = {
     // #1845: the Wall, and Sam's road to Oldtown.
     // Show only: his log is what episodes 41 to 43 show. The boy from the
     // Gift whose parents the wildlings killed ("Breaker of Chains", 33) is
-    // tied to Olly only in "Kill the Boy" (45), so the log leaves it out; he
-    // trains in the yard of Castle Black ("The Wars To
-    // Come", 41), and in "High Sparrow" (43) Jon has him bring his sword for
-    // Janos Slynt's execution, and Davos has him recite the Night's Watch
-    // oath (Game of Thrones Wiki, Olly and "High Sparrow").
+    // tied to Olly only in "Kill the Boy" (45), so the log leaves it out.
+    // He trains in the yard of Castle Black ("The Wars To Come", 41), and
+    // in "High Sparrow" (43) Jon has him bring his sword for Janos Slynt's
+    // execution, and Davos has him recite the Night's Watch oath (Game of
+    // Thrones Wiki, Olly and "High Sparrow").
     'olly': {
       role: [
         {
@@ -276,9 +276,10 @@ export const season5: ThronesSaga = {
     // Books: the prologue (site chapter 226), his own point of view; the
     // white ravens he tends call "Pate, Pate, Pate" whenever they see him
     // (A Wiki of Ice and Fire, Pate (novice): a paraphrase, not a quote
-    // block, and not tied to the theft). No quote read has a person say his name in the chapter
-    // (owner check). The show has no Pate; no season-5 episode adapts the
-    // prologue, so the season's first episode, 41, only orders him.
+    // block, and not tied to the theft). No quote read has a person say
+    // his name in the chapter (owner check). The show has no Pate; no
+    // season-5 episode adapts the prologue, so the season's first episode,
+    // 41, only orders him.
     // Italian: Italian Wikipedia's Pate section.
     {
       id: 'pate',
