@@ -4285,9 +4285,31 @@ export const season1: ThronesSaga = {
             en: 'Queen, mother of the new king',
           },
         },
+        // Stage 5 (#1842), books only: in Cersei I of A Feast for Crows
+        // (site chapter 229) Jaime refuses to be Hand and she tells him she
+        // will rule as queen regent until Tommen comes of age. The show never
+        // makes her regent; episode 41 only orders it.
+        {
+          episode: 41,
+          chapter: 229,
+          source: 'chapter',
+          value: {
+            it: 'Regina reggente per re Tommen',
+            en: 'Queen regent for King Tommen',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
+        // Stage 5 (#1842): the Faith takes her at the Great Sept and the
+        // septas lock her in a cell: "The Gift" (episode 47) and Cersei X
+        // (site chapter 269).
+        { episode: 47, chapter: 269, value: 'imprisoned' },
+        // Back in the Red Keep after her walk of atonement, awaiting trial:
+        // "Mother's Mercy" (episode 50). The books tell the walk in Cersei II
+        // of A Dance with Dragons (site chapter 337), so that later pin
+        // stands (#852) and nothing of it is told before then.
+        { episode: 50, chapter: 337, value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -4333,6 +4355,13 @@ export const season1: ThronesSaga = {
         // (episode 27) and Jaime VI of A Storm of Swords (chapter 188,
         // #1637).
         { episode: 27, chapter: 188, value: 'alive' },
+        // Stage 5 (#1843), the show alone: Areo Hotah's guards take him in
+        // the Water Gardens, "Unbowed, Unbent, Unbroken" (episode 46), and
+        // Prince Doran receives him and agrees to send Myrcella home with
+        // him, "The Dance of Dragons" (episode 49). The books' Jaime never
+        // goes to Dorne; chapters 247 and 266 only order them.
+        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -4524,6 +4553,41 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Principessa mandata a Dorne',
             en: 'Princess sent to Dorne',
+          },
+        },
+        // Stage 5 (#1843), books only: Princess Arianne's plot to crown her
+        // ends on the Greenblood, where Myrcella is left bleeding, The
+        // Queenmaker of A Feast for Crows (site chapter 247). The Princess in
+        // the Tower (266) tells that Gerold Dayne's stroke has scarred her
+        // face. Episodes 46 and 49, which adapt them, only order them.
+        {
+          episode: 46,
+          chapter: 247,
+          source: 'chapter',
+          value: {
+            it: 'Principessa ferita in un complotto per incoronarla',
+            en: 'Princess wounded in a plot to crown her',
+          },
+        },
+        {
+          episode: 49,
+          chapter: 266,
+          source: 'chapter',
+          value: {
+            it: 'Principessa sfregiata in un complotto per incoronarla',
+            en: 'Princess scarred in a plot to crown her',
+          },
+        },
+        // Prince Doran agrees to send her home to King's Landing, with his
+        // son as her escort: "The Dance of Dragons" (episode 49). The books
+        // tell it in The Watcher of A Dance with Dragons (site chapter 310),
+        // so that later pin stands (#852).
+        {
+          episode: 49,
+          chapter: 310,
+          value: {
+            it: 'Principessa rimandata ad Approdo del Re',
+            en: 'Princess sent home to King’s Landing',
           },
         },
       ],
@@ -4767,8 +4831,51 @@ export const season1: ThronesSaga = {
             en: 'Knight betrothed to Lollys Stokeworth',
           },
         },
+        // Stage 5 (#1843), split by medium. The show: at Castle Stokeworth
+        // Jaime tells him that the queen has given Lollys to Ser Wyllis
+        // Bracken, and takes him to Dorne to bring Myrcella home, "The House
+        // of Black and White" (episode 42); chapter 242, which the episode
+        // adapts for him, only orders it. The books: he has wed Lollys and
+        // lives at Stokeworth, where he names her son Tyrion Tanner, Jaime
+        // II of A Feast for Crows (site chapter 242).
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere al seguito di Jaime nella missione a Dorne',
+            en: 'Knight on Jaime’s mission to Dorne',
+          },
+        },
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere sposato con Lollys Stokeworth',
+            en: 'Knight wed to Lollys Stokeworth',
+          },
+        },
+        // Books only: Lady Tanda dies and he calls himself Lord Stokeworth,
+        // Cersei VIII (site chapter 262). Episode 44 only orders it.
+        {
+          episode: 44,
+          chapter: 262,
+          source: 'chapter',
+          value: { it: 'Lord di Stokeworth', en: 'Lord of Stokeworth' },
+        },
       ],
-      status: [{ episode: 4, chapter: 32, value: 'alive' }],
+      status: [
+        { episode: 4, chapter: 32, value: 'alive' },
+        // Stage 5 (#1843), the show alone: Areo Hotah's guards take him
+        // after the fight in the Water Gardens, "Unbowed, Unbent, Unbroken"
+        // (episode 46), and Prince Doran lets him go with Jaime, "The Dance
+        // of Dragons" (episode 49). The books' Bronn never goes to Dorne;
+        // chapters 247 and 266, which the episodes adapt for the plot in the
+        // Water Gardens, only order them.
+        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
+      ],
     },
     'shae': {
       relationships: season1Relationships.shae,
@@ -5515,6 +5622,12 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 5, chapter: 30, value: 'alive' },
+        // Stage 5 (#1842), show only: Lancel's Faith Militant drag him from
+        // the practice yard to the Great Sept's cells in "Sons of the Harpy"
+        // (episode 44). The books never arrest him (he leads the assault on
+        // Dragonstone instead); chapter 258, Cersei VII, the chapter the
+        // episode adapts for him, only orders it.
+        { episode: 44, chapter: 258, source: 'episode', value: 'imprisoned' },
         { episode: 60, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -6692,10 +6805,28 @@ export const season1: ThronesSaga = {
     'arys-oakheart': {
       relationships: season1Relationships['arys-oakheart'],
       chronicle: season1Chronicles['arys-oakheart'],
-      role: {
-        it: 'Cavaliere della Guardia reale',
-        en: 'Knight of the Kingsguard',
-      },
+      role: [
+        {
+          episode: 8,
+          chapter: 58,
+          value: {
+            it: 'Cavaliere della Guardia reale',
+            en: 'Knight of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1843): Princess Myrcella's sworn shield at Sunspear, The
+        // Soiled Knight of A Feast for Crows (site chapter 239). Episode 42,
+        // which adapts it, only orders it.
+        {
+          episode: 42,
+          chapter: 239,
+          source: 'chapter',
+          value: {
+            it: 'Scudo giurato della principessa Myrcella a Dorne',
+            en: 'Princess Myrcella’s sworn shield in Dorne',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei cavalieri della Guardia reale. È presente nella sala del trono quando Barristan Selmy viene congedato dalla Guardia reale.',
         en: 'He is one of the knights of the Kingsguard. He is in the throne room when Barristan Selmy is dismissed from the Kingsguard.',
@@ -6734,6 +6865,31 @@ export const season1: ThronesSaga = {
             en: 'Knight in the queen’s service',
           },
         },
+        // Stage 5 (#1842): at Lord Tywin's wake he begs Cersei's
+        // forgiveness and speaks of his new faith: "The Wars To Come"
+        // (episode 41) and Cersei II of A Feast for Crows (site chapter 233).
+        {
+          episode: 41,
+          chapter: 233,
+          value: {
+            it: 'Penitente, devoto alla Fede',
+            en: 'Penitent, devoted to the Faith',
+          },
+        },
+        // He serves the Faith in arms: the show's Faith Militant, the star
+        // carved on his brow, in "Sons of the Harpy" (episode 44); the
+        // books' Warrior's Sons, whose vows he means to take in Jaime IV
+        // (256) and is in King's Landing for by Cersei VIII (site chapter
+        // 262), the later pin (A Wiki of Ice and Fire, High Sparrow, cites
+        // both).
+        {
+          episode: 44,
+          chapter: 262,
+          value: {
+            it: 'Votato al Credo Militante',
+            en: 'Sworn to the Faith Militant',
+          },
+        },
       ],
       log: {
         it: 'È uno degli scudieri di re Robert Baratheon e lo serve da vicino. Il re lo tratta con poca pazienza.',
@@ -6751,6 +6907,12 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 31,
           value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
+        // Stage 5 (#1842): with his role step above, 44 / 262.
+        {
+          episode: 44,
+          chapter: 262,
+          value: { it: 'Credo Militante', en: 'Faith Militant' },
         },
       ],
     },
@@ -7100,6 +7262,18 @@ export const season1: ThronesSaga = {
             en: 'Knight of the Kingsguard',
           },
         },
+        // Stage 5 (#1843): the queen's council sends him to Dorne with Ser
+        // Gregor's head, Cersei IV of A Feast for Crows (site chapter 243).
+        // Episode 42, which adapts it, only orders it.
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia reale mandato a Dorne',
+            en: 'Knight of the Kingsguard sent to Dorne',
+          },
+        },
       ],
       log: {
         it: 'È un cavaliere di Casa Swann, nelle Terre della Tempesta. Partecipa alla giostra nel torneo del Primo Cavaliere ad Approdo del Re.',
@@ -7202,10 +7376,40 @@ export const season1: ThronesSaga = {
     'kevan-lannister': {
       relationships: season1Relationships['kevan-lannister'],
       chronicle: season1Chronicles['kevan-lannister'],
-      role: {
-        it: 'Fratello e capitano di lord Tywin',
-        en: 'Lord Tywin’s brother and captain',
-      },
+      role: [
+        {
+          episode: 8,
+          chapter: 57,
+          value: {
+            it: 'Fratello e capitano di lord Tywin',
+            en: 'Lord Tywin’s brother and captain',
+          },
+        },
+        // Stage 5 (#1842): he refuses the queen's offer and leaves court.
+        // The show's "The House of Black and White" (episode 42) has him
+        // turn down her council and go to Casterly Rock; the books have him
+        // refuse to be Hand unless she leaves the city, in Cersei II (233),
+        // and ride west with Lord Tywin's body in Jaime II (site chapter
+        // 242), the pin.
+        {
+          episode: 42,
+          chapter: 242,
+          value: {
+            it: 'Fratello di lord Tywin, lontano dalla corte',
+            en: 'Lord Tywin’s brother, gone from court',
+          },
+        },
+        // Show only: Pycelle summons him back as Hand and he has arrived by
+        // "Hardhome" (episode 48). The books bring him back in A Dance with
+        // Dragons as Lord Regent, not Hand; Cersei I there (site chapter
+        // 326), the chapter the episode adapts for him, only orders it.
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'episode',
+          value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
+        },
+      ],
       log: {
         it: 'Combatte al fianco del fratello Tywin nell’esercito Lannister. È con lui quando Tyrion raggiunge l’esercito con i clan delle montagne.',
         en: 'He fights beside his brother Tywin in the Lannister army. He is with him when Tyrion reaches the army with the mountain clans.',

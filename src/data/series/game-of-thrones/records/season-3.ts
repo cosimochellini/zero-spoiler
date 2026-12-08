@@ -358,12 +358,44 @@ export const season3: ThronesSaga = {
     },
     'ellaria-sand': {
       relationships: season3Relationships['ellaria-sand'],
-      role: { it: 'Amante di Oberyn Martell', en: 'Oberyn Martell’s paramour' },
+      role: [
+        {
+          episode: 32,
+          chapter: 182,
+          value: {
+            it: 'Amante di Oberyn Martell',
+            en: 'Oberyn Martell’s paramour',
+          },
+        },
+        // Stage 5 (#1843), show only: back in Dorne she demands war on the
+        // Lannisters and Myrcella's life from Prince Doran, "The House of
+        // Black and White" (episode 42). The books give that scene to Obara
+        // and keep Ellaria offstage in A Feast for Crows; chapter 228, which
+        // the episode adapts, only orders it.
+        {
+          episode: 42,
+          chapter: 228,
+          source: 'episode',
+          value: {
+            it: 'Amante di Oberyn Martell, decisa a vendicarlo',
+            en: 'Oberyn Martell’s paramour, bent on avenging him',
+          },
+        },
+      ],
       log: {
         it: 'Segue il principe Oberyn ad Approdo del Re per le nozze del re.',
         en: 'She comes with Prince Oberyn to King’s Landing for the king’s wedding.',
       },
-      status: [{ episode: 32, chapter: 182, value: 'alive' }],
+      status: [
+        { episode: 32, chapter: 182, value: 'alive' },
+        // Stage 5 (#1843), the show alone: Areo Hotah's guards arrest her
+        // with the Sand Snakes, "Unbowed, Unbent, Unbroken" (episode 46), and
+        // she goes free once she swears allegiance to Prince Doran, "The
+        // Dance of Dragons" (episode 49). Chapters 247 and 266, which the
+        // episodes adapt for the plot, only order them.
+        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 32,
@@ -1232,6 +1264,27 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Guaritore privato della catena di maestro',
             en: 'Healer stripped of his maester’s chain',
+          },
+        },
+        // Stage 5 (#1842): master of whisperers on the queen's small
+        // council, in Varys's place: "The House of Black and White" (episode
+        // 42) and Cersei IV of A Feast for Crows (site chapter 243).
+        {
+          episode: 42,
+          chapter: 243,
+          value: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
+        },
+        // The council that governs after Cersei's fall drops him, though he
+        // still runs Varys's whisperers for it: Qyburn tells Cersei in
+        // Cersei X of A Feast for Crows (site chapter 269, Chapter 43). The
+        // show keeps him at Cersei's side; episode 47 only orders it.
+        {
+          episode: 47,
+          chapter: 269,
+          source: 'chapter',
+          value: {
+            it: 'Fuori dal concilio ristretto, ancora a capo dei sussurratori',
+            en: 'Off the small council, still running the whisperers',
           },
         },
       ],
