@@ -833,7 +833,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'lippo': {
     8: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_8_(2011)',
-      note: 'Lengthened (#1830). Chapters 15-17 and episode 8: the monitors (chapter 17), the room with five watches and their two buttons, majority rule and the fifth member, the prisoners sent to their positions, the three-win, no-draw and year-per-hour rules. Blacklist Hunter is already in his summary at this gate.',
+      note: 'Lengthened (#1830). Chapters 15-17 and episode 8: the monitors (chapter 17), the room with five watches and their two buttons, majority rule and the fifth member, the prisoners sent to their positions, the three-win, no-draw and year-per-hour rules. Blacklist Hunter is already in his summary at this gate. Corrected in review (#1830): in the chapters the route rules come from a voice over the intercom and the match rules from a prisoner, in episode 8 from the warden, so the rules are stated without a speaker; only the order to the prisoners is his in both.',
     },
   },
   'bendot': {
