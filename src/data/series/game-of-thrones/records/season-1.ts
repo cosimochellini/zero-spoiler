@@ -4482,9 +4482,12 @@ export const season1: ThronesSaga = {
       // Lannister page (Tywin resents him). The affront, the summons, Tywin’s
       // regard for Jaime and Jaime’s army against the Tullys came out in
       // review: no book page read confirms them, or dates them before chapter 57.
+      // The log says only that Tywin brings his army to the riverlands: GOT107
+      // has him poised to invade them, and at chapter 57 his host is at the
+      // crossroads inn (the record’s gate; the tywJaimeWar pin at 7/57).
       log: {
-        it: 'Lord Tywin Lannister di Castel Granito è il capo di Casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin raduna un esercito ed entra in guerra nelle terre dei fiumi. Tywin ha poca stima di Tyrion.',
-        en: 'Lord Tywin Lannister of Casterly Rock is the head of House Lannister and the father of Queen Cersei, Ser Jaime and Tyrion. When Catelyn Stark seizes Tyrion and takes him away as her prisoner, Tywin raises an army and goes to war in the riverlands. Tywin thinks little of Tyrion.',
+        it: 'Lord Tywin Lannister di Castel Granito è il capo di Casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin raduna un esercito e lo porta nelle Terre dei Fiumi. Tywin ha poca stima di Tyrion.',
+        en: 'Lord Tywin Lannister of Casterly Rock is the head of House Lannister and the father of Queen Cersei, Ser Jaime and Tyrion. When Catelyn Stark seizes Tyrion and takes him away as her prisoner, Tywin raises an army and brings it to the riverlands. Tywin thinks little of Tyrion.',
       },
       role: [
         {
