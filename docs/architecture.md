@@ -535,6 +535,15 @@ steps Arya through the temple to her blindness (42 / 232 to 50 / 260), and gives
 Jaqen, Meryn Trant and Mace Tyrell their show-only steps in Braavos. Its
 inventory is `docs/content-provenance/game-of-thrones-season-5-braavos.md`.
 
+The road group (#1848) files no new record: the show's slaver and buyer are
+named only in the credits and the synopses, and the books' road is _A Dance with
+Dragons_'. It steps Tyrion and Jorah from Pentos to the slave market (41 to 47),
+each step whose book side is in _A Dance with Dragons_ kept at that chapter (277
+to 319), so a book reader at 271 still sees Tyrion a fugitive. Varys leaves the
+council in both media (41 / 229, 42 / 243). Steps from episode 48 on, in
+Meereen, are the Meereen group's (#1847). Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-tyrion-and-varyss-road.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -846,9 +855,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 5                                                                                       |
 | Line drawings          | 405, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1399                                                                                    |
-| Affiliation steps      | 341                                                                                     |
-| Status steps           | 544                                                                                     |
+| Dated timelines        | 1400                                                                                    |
+| Affiliation steps      | 343                                                                                     |
+| Status steps           | 546                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->
