@@ -238,8 +238,8 @@ export const TRICK_TOWER_PLACES: Record<
       en: 'The cylindrical tower with trapdoors in its roof',
     },
     log: {
-      it: 'Alla fine del viaggio in dirigibile gli aspiranti vedono in lontananza un’enorme torre. Il dirigibile li lascia sul tetto della prigione, e un piccolo funzionario spiega la terza prova. Gli esaminatori della prova li aspettano dentro la torre. Per superare la terza prova devono trovare un percorso fino alla base e arrivarci vivi entro settantadue ore. Scendere lungo le pareti esterne è pericoloso.',
-      en: 'At the end of the airship journey the applicants see an enormous tower in the distance. The airship leaves them on the prison roof, and a small official explains the Third Phase. Its examiners are waiting inside the tower. To pass the Third Phase they must find a route to the bottom and arrive alive within seventy-two hours. Climbing down the outside walls is dangerous.',
+      it: 'Alla fine del viaggio in dirigibile gli aspiranti vedono in lontananza un’enorme torre. Il dirigibile li lascia sul tetto della prigione, e un piccolo funzionario spiega la terza prova. Per superare la terza prova devono trovare un percorso fino alla base e arrivarci vivi entro settantadue ore. Scendere lungo le pareti esterne è pericoloso.',
+      en: 'At the end of the airship journey the applicants see an enormous tower in the distance. The airship leaves them on the prison roof, and a small official explains the Third Phase. To pass the Third Phase they must find a route to the bottom and arrive alive within seventy-two hours. Climbing down the outside walls is dangerous.',
     },
     filedHere: [
       'lippo',

@@ -865,7 +865,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'leroute': {
     10: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_10_(2011)',
-      note: 'Lengthened (#1830). Chapter 20 (pages 1-14) and episode 10: the deathmatch not over, Lippo’s 112 years, the wager in hours, ten hours won on Majtani alive, the bet on his being unconscious raised from twenty to forty hours that he is awake when Leorio threatens to push him off, the eye movements Leorio reads as a medical student, eighty hours to twenty and the 2-1 lead. Corrected after an earlier review: Majtani is linked.',
+      note: 'Lengthened (#1830). Chapter 20 (pages 1-14) and episode 10: the deathmatch not over, the wager in hours, then Lippo’s 112 years, ten hours won on Majtani alive, the bet on his being unconscious raised from twenty to forty hours that he is awake when Leorio threatens to push him off, the eye movements Leorio reads as a medical student, eighty hours to twenty, and Majtani’s surrender as the team’s second win for a 2-1 lead. Corrected after an earlier review: Majtani is linked. Corrected after the #1830 verifier: the bet comes before the sentence, and the 2-1 lead is from Majtani’s surrender.',
     },
     11: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_11_(2011)',
@@ -1037,7 +1037,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'canary': {
     24: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_24_(2011)',
-      note: 'Lengthened (#1830). Episodes 23-24 and chapters 41-42: the line, the blows, the punched block, her tears, the apple and friendship flashback, the shot from Killua’s mother, and on waking the butlers’ quarters with the phone to the mansion (chapter 42, episode 24). Corrected after an earlier review: dropped the claim that she refused friendship because she served him.',
+      note: 'Lengthened (#1830). Episodes 23-24 and chapters 41-42: the line, the blows, the punched block, her tears, the apple and friendship as background (the memory comes after the shot in both media, so it is told in the past perfect after the #1830 verifier), the shot from Killua’s mother, and on waking the butlers’ quarters with the phone to the mansion (chapter 42, episode 24). Corrected after an earlier review: dropped the claim that she refused friendship because she served him.',
     },
     140: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_140_(2011)',
@@ -1073,7 +1073,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'zeno': {
     24: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_24_(2011)',
-      note: 'Lengthened (#1830). Chapter 42 and episode 24: Milluki whipping the chained Killua, Zeno ending it because the father wants Killua, the chains, Milluki’s protest, Killua’s talent (erratic in chapter 42, mentally weak in episode 24, so “unsteady”), the mosquito bomb and the remark that Killua is bright but foolish. Silva opens only at chapter 95, so he stays “his father”.',
+      note: 'Lengthened (#1830). Chapter 42 and episode 24: Milluki whipping the chained Killua, Zeno telling Killua he is free to go and that his father wants to see him (no causal link, and Zeno no longer tells Milluki to stop, after the #1830 verifier: episode 24 ends the whipping with the mother’s call), the chains, Milluki’s protest, Killua’s talent (erratic in chapter 42, mentally weak in episode 24, so “unsteady”), the mosquito bomb and the remark that Killua is bright but foolish. Silva opens only at chapter 95, so he stays “his father”.',
     },
     52: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_52_(2011)',
@@ -1121,7 +1121,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'kalluto': {
     24: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_24_(2011)',
-      note: 'Rewritten (#1830). Episode 23 has him entering the cell room and in the bushes, chapter 41 only shows him with his mother in the distance, and asking Gon who he is is episode 24’s alone, so those are out. Both media: he is with his mother when she knocks Canary out (chapter 41, episodes 23-24), she introduces herself and him, says Killua is in confinement and came back of his own will, Gon’s message, and Kalluto staring before following her (chapter 42, episode 24).',
+      note: 'Rewritten (#1830). Episode 23 has him entering the cell room and in the bushes, chapter 41 only shows him with his mother in the distance, and asking Gon who he is is episode 24’s alone, so those are out. Both media: he is with his mother when she knocks Canary out (chapter 41, episodes 23-24), she introduces herself and him, says Killua is in solitary confinement by his own choice (coming back of his own will is chapter 42 only, dropped after the #1830 verifier), Gon’s message, and Kalluto staring before following her (chapter 42, episode 24).',
     },
     72: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_72_(2011)',
