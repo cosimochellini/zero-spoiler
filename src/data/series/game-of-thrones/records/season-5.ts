@@ -1177,8 +1177,8 @@ export const season5: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Comanda l’accampamento dei Lannister davanti a Delta delle Acque. Al cugino Jaime Lannister si lamenta dei Frey: ogni mattina Ryman Frey minaccia di impiccare Edmure Tully se il castello non si arrende. Daven ha giurato di non tagliarsi i capelli finché il padre non sarà vendicato.',
-        en: 'He commands the Lannister camps before Riverrun. To his cousin Jaime Lannister he complains about the Freys: every morning Ryman Frey threatens to hang Edmure Tully unless the castle yields. Daven has sworn not to cut his hair until his father is avenged.',
+        it: 'Comanda l’accampamento dei Lannister davanti a Delta delle Acque. Al cugino Jaime Lannister si lamenta dei Frey: ogni mattina Ryman Frey minaccia di impiccare Edmure Tully se il castello non si arrende. Daven porta ancora i capelli lunghi, che aveva giurato di non tagliare finché il padre non fosse stato vendicato.',
+        en: 'He commands the Lannister camps before Riverrun. To his cousin Jaime Lannister he complains about the Freys: every morning Ryman Frey threatens to hang Edmure Tully unless the castle yields. Daven still wears the long hair he had vowed not to cut until his father was avenged.',
       },
       status: [
         { episode: 57, chapter: 259, source: 'chapter', value: 'alive' },
@@ -1837,9 +1837,9 @@ export const season5: ThronesSaga = {
     // Blacktyde at the feast: "Euron is maddest of them all" (A Wiki of Ice
     // and Fire, Chapter 18, quoted in the synopsis). Earlier lines name him
     // before he appears, as Doran's and Brusco's were: Theon II of A Clash
-    // of Kings (98), Theon to Esgred, "My uncle Euron…", and Catelyn V of A
-    // Storm of Swords (189), Robb to his bannermen (A Wiki of Ice and Fire,
-    // Euron Greyjoy, quotes); the gate is his first appearance after them
+    // of Kings (98), Theon to Esgred, and Catelyn V of A Storm of Swords
+    // (189), Robb to his bannermen (A Wiki of Ice and Fire, Euron Greyjoy,
+    // quotes); the gate is his first appearance after them
     // (owner check). The two gates are far out of step, so the pair vouches
     // for no chapter table row. Italian: Italian Wikipedia's Euron Greyjoy
     // section (Casa Greyjoy).

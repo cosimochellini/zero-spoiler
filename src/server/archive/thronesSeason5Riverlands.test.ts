@@ -725,6 +725,26 @@ describe('the stage’s edge', () => {
     expect(shows(id, reader('chapter', NEXT.chapter), text)).toBe(true)
   })
 
+  it.each(LOCALES)(
+    'keeps the name Lady Stoneheart off Catelyn’s page before chapter 268 and for every show reader (%s)',
+    (locale) => {
+      const catelyn = 'catelyn-stark'
+
+      expect(pageOf(catelyn, reader('chapter', 267, locale))).not.toContain(
+        'Stoneheart',
+      )
+      expect(pageOf(catelyn, reader('chapter', 268, locale))).toContain(
+        'Stoneheart',
+      )
+      expect(
+        pageOf(catelyn, reader('episode', EDGE.episode, locale)),
+      ).not.toContain('Stoneheart')
+      expect(pageOf(catelyn, otherAtTheEnd('chapter', locale))).not.toContain(
+        'Stoneheart',
+      )
+    },
+  )
+
   it.each(['brienne-of-tarth', 'podrick-payne', 'hyle-hunt'])(
     'keeps %s captured, not dead, for a book reader at chapter 271',
     (id) => {
