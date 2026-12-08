@@ -10,9 +10,8 @@ const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
  * wheelchair at the Water Gardens, where he first appears in "The House of
  * Black and White" (episode 42), before his name is said; in the books his
  * wheeled chair carries him in The Captain of Guards (chapter 228). The
- * far wheel shows behind
- * the near one and the far side of the backrest is hatched; the accent is
- * the near wheel's rim.
+ * far wheel shows behind the near one and the far side of the backrest is
+ * hatched; the accent is the near wheel's rim.
  */
 const WHEELED_CHAIR: Stroke[] = [
   { d: 'M40 100 H100 L112 92 H52 Z' },
@@ -36,10 +35,10 @@ const WHEELED_CHAIR: Stroke[] = [
 /**
  * Areo Hotah: his longaxe stood upright on the butt of its long ash shaft,
  * as he brings it down on the floor before Tyene in The Captain of Guards
- * (chapter 228); the show's captain carries it at Prince Doran's side from
- * "The House of Black and White" (episode 42) and is asked in "Unbowed,
- * Unbent, Unbroken" (episode 46) whether he still knows how to use it. The
- * lower half of the head is hatched; the accent is the blade's edge.
+ * (chapter 228); the show's captain is asked in "Unbowed, Unbent,
+ * Unbroken" (episode 46) whether he still knows how to use it, and puts
+ * its blade to Jaime's neck in the Water Gardens. The lower half of the
+ * head is hatched; the accent is the blade's edge.
  */
 const LONGAXE: Stroke[] = [
   { d: 'M78 150 V30 Q80 26 82 30 V150 Z' },
@@ -61,7 +60,7 @@ const TILT = 'rotate(32 60 150)'
  * dust. Both media tell her choice of it at her gate: Oberyn tossed his
  * spear at her feet and she took it over her mother's tears, as she tells
  * it in "Sons of the Harpy" (episode 44) and as The Captain of Guards
- * (chapter 228) tells it, where she rides in with a spear too. Oberyn's
+ * (chapter 228) tells it, where she carries a spear too. Oberyn's
  * own spear stands straight up; this one leans. The far edge of the shaft
  * and of the blade is hatched; the accent is the blade.
  */
@@ -180,10 +179,10 @@ function sun(x: number, y: number, r: number): string {
 
 /**
  * Arianne Martell: her headband of copper suns, in 3/4, five suns along
- * the front of the band. She wears it when she greets her father at the
- * Old Palace of Sunspear, in The Captain of Guards (chapter 228). The
- * books' alone, as her record is. The inside of the band's back is
- * hatched; the accent is the middle sun.
+ * the front of the band, which The Captain of Guards (chapter 228) gives
+ * her, the chapter where she greets her father at the Old Palace of
+ * Sunspear. The books' alone, as her record is. The inside of the band's
+ * back is hatched; the accent is the middle sun.
  */
 const SUN_HEADBAND: Stroke[] = [
   { d: ellipse(80, 100, 54, 18) },
@@ -205,10 +204,10 @@ const SUN_HEADBAND: Stroke[] = [
 /**
  * Gerold Dayne: his bare longsword lying on the ground with the oilstone
  * he hones it with resting on the blade, for the Darkstar who waits with
- * Princess Arianne at Shandystone and draws it to tell her how a war is
- * really started, in The Queenmaker (chapter 247). The books' alone, as
- * his record is. The stone's near side is hatched; the accent is the
- * oilstone's top.
+ * Princess Arianne at Shandystone and unsheathes it as he tells her that
+ * her plan will not go as she hopes, in The Queenmaker (chapter 247). The
+ * books' alone, as his record is. The stone's near side is hatched; the
+ * accent is the oilstone's top.
  */
 const OILSTONE_SWORD: Stroke[] = [
   { d: 'M16 142 L22 136 H112 V142 H22 Z' },
