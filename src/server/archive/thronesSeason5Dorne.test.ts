@@ -362,6 +362,10 @@ describe('Areo Hotah’s weapon in each medium', () => {
     ).toStrictEqual(DRAWINGS['areo-hotah'])
   })
 
+  it('gives Areo the one stage this test pins, and no other', () => {
+    expect(REDRAWINGS['areo-hotah']).toHaveLength(1)
+  })
+
   it('gives a viewer of the show only its own blade, from the show’s gate', () => {
     const areo = character('areo-hotah')
     const blade = REDRAWINGS['areo-hotah']?.[0]?.value
