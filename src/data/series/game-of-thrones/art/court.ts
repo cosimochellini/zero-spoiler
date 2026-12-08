@@ -5,7 +5,7 @@ import {
   softened,
   type Stroke,
 } from '~/data/art/stroke'
-import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, dots, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 
 import { GLOVE, STAG } from './south'
 
@@ -844,6 +844,256 @@ const HORN_OF_PLENTY: Stroke[] = [
   shadow(80, 160, 58),
 ]
 
+/**
+ * The High Sparrow: a wooden bowl of soup in 3/4 with a ladle resting in
+ * it and a round loaf beside it, for the barefoot man of the Faith Cersei
+ * finds serving soup and bread to the poor in "High Sparrow" (episode 43).
+ * The books' sparrow wears the same frayed robes and has the Faith sell
+ * the High Septon's crown to feed the poor, in Cersei VI of A Feast for
+ * Crows (chapter 254). He keeps no finery as High Septon in either medium,
+ * so the office leaves the drawing as it is. The far side of the bowl and
+ * of the loaf is hatched; the accent is the ladle.
+ */
+const SOUP_BOWL: Stroke[] = [
+  { d: ellipse(92, 108, 40, 10) },
+  { d: 'M52 108 Q54 142 92 144 Q130 142 132 108' },
+  { d: 'M80 143.6 L79 150 H105 L104 143.6' },
+  { d: 'M58 111 Q92 120 126 111', role: 'soft' },
+  {
+    d: 'M104 108 L134 54 Q138 48 143 52 Q143 56 139 57 L110 109',
+    role: 'accent',
+  },
+  { d: 'M122 122 l6 -3 M118 132 l6 -3 M110 140 l5 -3', role: 'ambient' },
+  { d: 'M8 150 Q6 126 27 124 Q48 126 46 150 Z' },
+  { d: 'M16 136 l8 6 M26 131 l9 6 M36 132 l6 5', role: 'soft' },
+  { d: 'M40 146 l4 -3 M42 138 l3 -2', role: 'ambient' },
+  { d: 'M4 150 H150', role: 'ambient', dashed: true },
+  shadow(92, 156, 44),
+]
+
+/**
+ * Osney Kettleblack: the sigil of House Kettleblack, a black kettle on
+ * three short feet with its bail raised, for the youngest of the brothers,
+ * whom Cersei sends for in Cersei IV of A Feast for Crows (chapter 243).
+ * The books give him nothing of his own to carry, so his house stands in,
+ * as Taena's does. The kettle is black, so its body is hatched; the accent
+ * is the bail.
+ */
+const BLACK_KETTLE: Stroke[] = [
+  { d: ellipse(80, 90, 40, 9) },
+  { d: ellipse(80, 90, 33, 5.5), role: 'soft' },
+  { d: 'M40 90 Q30 138 80 144 Q130 138 120 90' },
+  { d: 'M42 92 Q42 50 80 46 Q118 50 118 92', role: 'accent' },
+  { d: `${circle(40, 94, 3.5)} ${circle(120, 94, 3.5)}`, role: 'soft' },
+  { d: 'M54 138 l-5 12 M106 138 l5 12 M80 144 V150' },
+  { d: 'M44 112 Q80 124 116 112', role: 'soft' },
+  {
+    d: 'M98 104 l16 -8 M96 116 l21 -11 M96 128 l20 -11 M94 140 l14 -8 M70 104 l10 -5 M66 132 l12 -6',
+    role: 'ambient',
+  },
+  shadow(80, 156, 44),
+]
+
+/**
+ * Aurane Waters: a plain ship under a square sail, side on, for the
+ * Velaryon bastard whom, the rumour goes, Cersei means to make her master
+ * of ships, as Jaime asks her in Jaime II of A Feast for Crows (chapter
+ * 242). The ship is no particular one: the fleet he builds is told only
+ * from the next chapter. The far side of the hull is hatched; the accent
+ * is the pennant at the masthead.
+ */
+const SHIP_UNDER_SAIL: Stroke[] = [
+  { d: 'M28 128 H136 Q134 144 114 146 H48 Q34 144 28 128 Z' },
+  { d: 'M136 128 Q148 116 144 102 Q140 96 134 102' },
+  { d: 'M34 134 H132', role: 'soft' },
+  { d: 'M84 128 V30' },
+  { d: 'M84 30 l14 4 l-14 4', role: 'accent' },
+  { d: 'M52 42 H116' },
+  { d: 'M54 42 Q48 76 56 110 H112 Q120 76 114 42' },
+  { d: 'M70 44 Q66 76 72 108 M98 44 Q102 76 96 108', role: 'soft' },
+  { d: 'M118 136 l5 -4 M126 134 l5 -4', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * Orton Merryweather: the standard of his house, its horn of plenty on a
+ * banner hung from the crossbar, for the lord Cersei seats as her master
+ * of laws in Cersei IV of A Feast for Crows (chapter 243). The books give
+ * him nothing of his own to carry; his wife's drawing is the same horn
+ * lying on the ground. The accent is the rim of the horn's mouth.
+ */
+const HORN_STANDARD: Stroke[] = [
+  ...HANGING_BANNER,
+  ...moved(
+    HORN_OF_PLENTY.slice(0, 9),
+    'translate(81 72) scale(0.4) translate(-70 -92)',
+  ),
+  shadow(80, 154, 20),
+]
+
+/**
+ * Harys Swyft: the bantam rooster of House Swyft, standing side on with its
+ * tail raised, no face, for the knight Cersei names her Hand in Cersei IV
+ * of A Feast for Crows (chapter 243). The books give him nothing of his own
+ * to carry, so his house stands in. The rooster is blue, so its belly is
+ * hatched; the accent is the comb.
+ */
+const BANTAM_ROOSTER: Stroke[] = [
+  {
+    d: 'M47 60 L38 57 L46 52 Q46 44 54 42 Q64 42 66 52 Q70 66 84 74 Q98 78 110 72 Q116 42 138 34 Q150 50 142 76 Q134 102 102 114 Q80 124 58 116 Q38 106 42 84 Q46 74 47 60',
+  },
+  { d: 'M48 44 q-3 -8 4 -9 q2 -7 9 -3 q5 -5 9 1 q5 2 0 9', role: 'accent' },
+  { d: 'M46 60 q-3 9 3 10 q5 -1 3 -9', role: 'soft' },
+  {
+    d: 'M114 78 Q124 52 138 46 M116 88 Q132 70 142 66 M112 98 Q128 88 138 88',
+    role: 'soft',
+  },
+  { d: 'M64 86 Q84 80 102 92 Q94 106 74 104 Q62 98 64 86', role: 'soft' },
+  { d: 'M74 92 Q86 92 94 98 M72 98 Q82 100 90 102', role: 'soft' },
+  { d: 'M66 119 L64 140 l-11 8 M64 140 l7 9 M64 140 l-2 10' },
+  { d: 'M86 120 L88 140 l-8 9 M88 140 l9 8 M88 140 l1 10', role: 'soft' },
+  { d: 'M70 112 l5 -4 M80 115 l6 -5 M92 113 l6 -5', role: 'ambient' },
+  { d: 'M30 150 H130', role: 'ambient', dashed: true },
+  shadow(78, 155, 40),
+]
+
+/** A short stack of coins, its top under a cloth, its far side hatched. */
+const COIN_STACK: Stroke[] = [
+  { d: 'M68 104 V142 Q88 150 108 142 V104' },
+  {
+    d: 'M68 114 Q88 121 108 114 M68 124 Q88 131 108 124 M68 134 Q88 141 108 134',
+    role: 'soft',
+  },
+  {
+    d: 'M102 112 l5 -3 M102 122 l5 -3 M102 132 l5 -3 M100 143 l5 -3',
+    role: 'ambient',
+  },
+]
+
+/** Gyles Rosby's square of silk, laid over the stack, a corner hanging. */
+const SILK_SQUARE =
+  'M60 96 Q74 82 96 82 Q114 86 122 98 Q112 106 98 106 Q82 106 72 104 L58 132 Q52 114 60 96 Z'
+
+/**
+ * Gyles Rosby: the square of red silk he coughs into, laid over a stack of
+ * coins with one coin beside it, for the sickly old lord who coughs into
+ * it at Tywin's funeral and takes the post of master of coin from Cersei
+ * on the ride back, in Cersei II of A Feast for Crows (chapter 233). The
+ * accent is the silk.
+ */
+const COUGHING_SILK: Stroke[] = [
+  ...COIN_STACK,
+  { d: SILK_SQUARE, role: 'accent' },
+  { d: 'M74 92 Q90 90 108 94 M66 104 L60 120', role: 'soft' },
+  { d: `${ellipse(128, 146, 11, 3.2)} M117 146 v3 Q128 153 139 149 v-3` },
+  shadow(90, 154, 38),
+]
+
+/**
+ * Falyse Stokeworth: the sigil of House Stokeworth, a white lamb holding a
+ * golden goblet in its raised foreleg, no face, for Lady Tanda's elder
+ * daughter at Cersei's table in Cersei V of A Feast for Crows (chapter
+ * 250). The books give her nothing of her own to carry, so her house
+ * stands in. The lamb is white, so nothing is hatched; the accent is the
+ * goblet's cup.
+ */
+const LAMB_GOBLET: Stroke[] = [
+  {
+    d: 'M84 86 q6 -12 18 -8 q8 -8 18 -2 q10 -2 14 8 q8 6 4 14 q4 10 -6 14 q-4 8 -16 6 q-8 6 -18 0 q-12 2 -16 -6 q-8 -4 -6 -12',
+  },
+  { d: 'M84 86 Q78 74 66 76 Q56 80 58 92 Q62 100 74 100 Q80 100 86 96' },
+  { d: 'M70 77 q-6 -8 -12 -4 q2 6 10 6', role: 'soft' },
+  { d: 'M86 104 Q72 108 58 104 M86 110 Q72 116 58 110 M58 104 Q54 107 58 110' },
+  { d: 'M96 114 V148 M126 114 V148' },
+  { d: 'M134 110 V146', role: 'soft' },
+  { d: 'M140 90 q8 2 6 10', role: 'soft' },
+  {
+    d: `${ellipse(40, 84, 14, 4)} M26 84 Q28 104 40 106 Q52 104 54 84`,
+    role: 'accent',
+  },
+  { d: 'M40 106 V138 M28 146 Q40 136 52 146 Z' },
+  { d: 'M36 120 H44', role: 'soft' },
+  { d: 'M14 150 H150', role: 'ambient', dashed: true },
+  shadow(90, 155, 56),
+]
+
+/** The silver axe of House Byrch, as its arms carry it in a quarter. */
+const BYRCH_AXE = 'M88 90 L104 58 M98 60 Q110 56 110 72 Q104 72 100 66'
+
+/** The outline of Balman Byrch's heater shield. */
+const BYRCH_OUTLINE = 'M40 50 H112 V94 Q112 132 76 150 Q40 132 40 94 Z'
+
+/** The arms of House Byrch on a heater shield, without its shadow. */
+const BYRCH_ARMS: Stroke[] = [
+  { d: BYRCH_OUTLINE },
+  { d: 'M112 50 L118 54 V96 Q118 134 80 152 L76 150', role: 'soft' },
+  { d: 'M76 50 V150 M40 96 H112' },
+  { d: 'M40 50 L76 96 M76 50 L40 96 M58 50 V96 M40 73 H76', role: 'soft' },
+  {
+    d: 'M76 96 L104 126 M112 96 L84 142 M94 96 V142 M76 116 H112',
+    role: 'soft',
+  },
+  {
+    d: 'M44 54 l4 4 M66 54 l-4 4 M44 92 l4 -4 M66 92 l-4 -4 M84 100 l3 4 M108 100 l-3 4',
+    role: 'ambient',
+  },
+  { d: BYRCH_AXE, role: 'accent' },
+  { d: BYRCH_AXE, role: 'soft', transform: 'translate(-36 48)' },
+]
+
+/**
+ * Balman Byrch: the arms of House Byrch on a heater shield standing on its
+ * point, quarterly, gyronny white and black, and a silver axe on green,
+ * for Falyse's husband at Cersei's table in Cersei V of A Feast for Crows
+ * (chapter 250). The books give him nothing of his own to carry, so his
+ * house stands in. The black gyrons and the shield's edge are hatched; the
+ * accent is the first axe.
+ */
+const BYRCH_SHIELD: Stroke[] = [
+  ...BYRCH_ARMS,
+  { d: 'M114 70 l4 -3 M114 90 l4 -3 M112 110 l4 -3', role: 'ambient' },
+  shadow(80, 156, 40),
+]
+
+/** The round back of the Blue Bard's lute. */
+const LUTE_BACK: Stroke = {
+  d: 'M50 150 Q26 150 26 122 Q26 98 50 92 Q74 98 74 122 Q74 150 50 150 Z',
+}
+
+/** A lute standing upright: its round back, neck, pegbox and strings. */
+const LUTE_UPRIGHT: Stroke[] = [
+  LUTE_BACK,
+  { d: 'M46 93 V40 M54 93 V40' },
+  { d: 'M45 40 L42 22 L51 20 L55 40' },
+  { d: circle(50, 118, 7), role: 'soft' },
+  { d: 'M42 138 H58' },
+  { d: 'M48 40 V138 M52 40 V138', role: 'soft' },
+]
+
+/**
+ * The Blue Bard: his lute leaning beside a pair of plain boots, for the
+ * singer dressed all in blue down to his "supple blue calfskin" boots,
+ * whom Cersei has brought to dinner in Cersei IX of A Feast for Crows
+ * (chapter 265). The boots' turning sides are hatched; the accent is the
+ * lute's round back, the instrument he plays.
+ */
+const LUTE_AND_BOOTS: Stroke[] = [
+  ...moved(
+    [{ ...LUTE_BACK, role: 'accent' }, ...LUTE_UPRIGHT.slice(1)],
+    'rotate(-14 50 150)',
+  ),
+  { d: 'M84 98 V150 H134 V146 Q132 138 116 136 Q104 134 104 124 V98' },
+  { d: ellipse(94, 98, 10, 3) },
+  { d: 'M108 96 Q118 92 128 96 V128 M108 96 V100', role: 'soft' },
+  {
+    d: 'M98 110 l4 -3 M98 122 l4 -3 M122 106 l4 -3 M122 118 l4 -3',
+    role: 'ambient',
+  },
+  { d: 'M84 142 H104', role: 'soft' },
+  { d: 'M10 150 H150', role: 'ambient', dashed: true },
+  shadow(84, 156, 60),
+]
+
 /** The first season's King's Landing guard and tourney cast (#1056), keyed by record id. */
 export const COURT_DRAWINGS = {
   'meryn-trant': WHITE_HELM,
@@ -877,6 +1127,16 @@ export const COURT_DRAWINGS = {
   'ellaria-sand': SUN_BANNER,
   // #1755: the fourth stage's King's Landing cast.
   'taena-merryweather': HORN_OF_PLENTY,
+  // #1850: the fifth stage's King's Landing cast.
+  'high-sparrow': SOUP_BOWL,
+  'osney-kettleblack': BLACK_KETTLE,
+  'aurane-waters': SHIP_UNDER_SAIL,
+  'orton-merryweather': HORN_STANDARD,
+  'harys-swyft': BANTAM_ROOSTER,
+  'gyles-rosby': COUGHING_SILK,
+  'falyse-stokeworth': LAMB_GOBLET,
+  'balman-byrch': BYRCH_SHIELD,
+  'blue-bard': LUTE_AND_BOOTS,
 } satisfies Drawings
 
 /** The King's Landing cast drawn again later in the story. */
@@ -1279,6 +1539,53 @@ export const courtRedrawn: Redrawings = {
       episode: 38,
       chapter: 214,
       value: [...moved(SPEAR, 'translate(0 62) rotate(-90 80 80)'), GROUND],
+    },
+  ],
+  'gyles-rosby': [
+    // The stack fallen, the coins lying loose on the floor and the silk
+    // dropped flat among them, still the accent: Cersei IX of A Feast for
+    // Crows (chapter 265) opens on Cersei blaming Pycelle for his death.
+    // The record is the books' alone; episode 46 only orders it.
+    {
+      episode: 46,
+      chapter: 265,
+      value: [
+        {
+          d: `${ellipse(40, 144, 14, 4)} ${ellipse(66, 150, 13, 3.6)} ${ellipse(120, 146, 14, 4)}`,
+        },
+        {
+          d: 'M26 144 v4 Q40 152 54 148 v-4 M106 146 v4 Q120 154 134 150 v-4',
+          role: 'soft',
+        },
+        { d: 'M140 136 a4 9 0 1 0 0.1 0', role: 'soft' },
+        {
+          d: 'M72 132 Q92 122 112 130 L104 142 Q90 150 76 146 Q64 150 60 142 Z',
+          role: 'accent',
+        },
+        { d: 'M80 134 L84 144 M94 130 L92 144', role: 'soft' },
+        GROUND,
+      ],
+    },
+  ],
+  'balman-byrch': [
+    // The shield fallen over on its side on the ground, the axes gone soft
+    // and its rim taking the accent: Bronn kills him in single combat, as
+    // Falyse tells Cersei in Cersei VII of A Feast for Crows (chapter 258).
+    // How the fight went is not drawn. The record is the books' alone;
+    // episode 44 only orders it.
+    {
+      episode: 44,
+      chapter: 258,
+      value: [
+        ...moved(
+          [
+            { d: BYRCH_OUTLINE, role: 'accent' },
+            ...softened(BYRCH_ARMS.slice(1)),
+          ],
+          'translate(4 16) rotate(-96 76 100)',
+        ),
+        GROUND,
+      ],
     },
   ],
 }

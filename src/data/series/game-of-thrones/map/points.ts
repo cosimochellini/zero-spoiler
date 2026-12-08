@@ -22,6 +22,8 @@ export const POINTS: Record<string, MapPoint> = {
   'whitetree': { x: 136, y: 72 },
   'crasters-keep': { x: 214, y: 66 },
   'haunted-forest': { x: 178, y: 90 },
+  // #1838
+  'hardhome': { x: 290, y: 58 },
 
   // The North
   'the-wall': { x: 200, y: 111 },
@@ -71,6 +73,8 @@ export const POINTS: Record<string, MapPoint> = {
   'hollow-hill': { x: 196, y: 450 },
   'inn-of-the-kneeling-man': { x: 224, y: 479 },
   'mummers-ford': { x: 207, y: 495 },
+  // #1838
+  'quiet-isle': { x: 252, y: 468 },
 
   // The Vale
   'mountains-of-the-moon': { x: 276, y: 400 },
@@ -79,9 +83,14 @@ export const POINTS: Record<string, MapPoint> = {
   'the-eyrie': { x: 304, y: 420 },
   'gates-of-the-moon': { x: 300, y: 438 },
 
-  // The Iron Islands, both on Pyke
+  // The Iron Islands: Pyke, and (#1838) Great Wyk, Old Wyk and Harlaw
   'pyke': { x: 98, y: 456 },
   'lordsport': { x: 105, y: 448 },
+  // #1838
+  'pebbleton': { x: 94, y: 420 },
+  'hammerhorn': { x: 80, y: 414 },
+  'old-wyk': { x: 116, y: 419 },
+  'ten-towers': { x: 134, y: 463 },
 
   // The Westerlands
   'the-crag': { x: 126, y: 514 },
@@ -104,6 +113,12 @@ export const POINTS: Record<string, MapPoint> = {
   'blackwater-bay': { x: 350, y: 568 },
   'kingswood': { x: 300, y: 568 },
   'dragonstone': { x: 417, y: 521 },
+  // #1838
+  'castle-stokeworth': { x: 338, y: 510 },
+  'duskendale': { x: 354, y: 504 },
+  'hayford': { x: 276, y: 514 },
+  'sows-horn': { x: 266, y: 506 },
+  'the-whispers': { x: 364, y: 494 },
 
   // The Stormlands
   'storms-end': { x: 362, y: 640 },
@@ -116,13 +131,22 @@ export const POINTS: Record<string, MapPoint> = {
   'oldtown': { x: 96, y: 664 },
   'the-citadel': { x: 106, y: 678 },
   'the-arbor': { x: 69, y: 692 },
+  // #1838
+  'shield-islands': { x: 74, y: 610 },
 
   // Dorne
   'sunspear': { x: 440, y: 703 },
+  // #1838
+  'water-gardens': { x: 420, y: 704 },
+  'shandystone': { x: 320, y: 700 },
+  'greenblood': { x: 380, y: 700 },
 
   // Essos: the Free Cities in the west
   'lorath': { x: 554, y: 286 },
   'braavos': { x: 530, y: 318 },
+  // #1838
+  'house-of-black-and-white': { x: 540, y: 324 },
+  'rhoyne': { x: 620, y: 600 },
   'pentos': { x: 524, y: 414 },
   'qohor': { x: 648, y: 420 },
   'myr': { x: 546, y: 548 },

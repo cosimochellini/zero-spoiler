@@ -1938,15 +1938,626 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'daven-lannister', tint: 'yellow' },
     },
+    // #1838: the fifth stage's places. Each is a place a scene of the stage
+    // is set in for the first time, gated at its first naming in each
+    // medium inside the stage, even before the visit. A place both media
+    // name is one record, whichever visits it; a place only one medium
+    // names in the stage carries that medium's `source`, and its other
+    // number only orders it: the season 5 Appearances pages name none of
+    // the books-only places below, and no chapter page of A Feast for
+    // Crows names Hardhome (the inventory is
+    // `docs/content-provenance/game-of-thrones-season-5-places.md`).
+    //
+    // Show: "The House of Black and White" (episode 42), Ternesio Terys to
+    // Arya at the temple's steps: "The House of Black and White." (Game of
+    // Thrones Wiki, House of Black and White, quote). Books: Arya I (site
+    // chapter 232), Yorko rows Arya to the quay before it, and the kindly
+    // man tells her the House of Black and White is a place of peace (A
+    // Wiki of Ice and Fire, Chapter 6, synopsis: a paraphrase of his line,
+    // owner check).
+    {
+      id: 'house-of-black-and-white',
+      kind: 'place',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 232,
+      name: {
+        it: 'Casa del Bianco e del Nero',
+        en: 'the House of Black and White',
+      },
+      summary: {
+        it: 'Un tempio di Braavos, a cui si arriva in barca attraverso le acque della città.',
+        en: 'A temple in Braavos, reached by boat across the city’s waters.',
+      },
+      visual: { art: 'house-of-black-and-white', tint: 'ivory' },
+    },
+    // Show: "The House of Black and White" (episode 42), Ellaria to the
+    // prince: "you sit here in the Water Gardens" (Game of Thrones Wiki,
+    // Water Gardens, quote). Books: The Captain of the Guards (site chapter
+    // 228), Areo Hotah's chapter, set there (A Wiki of Ice and Fire,
+    // Chapter 2, Place row and synopsis: the name in his narration, owner
+    // check). The show named it first in "First of His Name" (35); no
+    // chapter of the fourth stage did. `nameSaidAt: 35` lets Oberyn's
+    // story of that episode name it.
+    {
+      id: 'water-gardens',
+      kind: 'place',
+      nameSaidAt: 35,
+      revealedAtEpisode: 42,
+      revealedAtChapter: 228,
+      name: { it: 'Giardini dell’Acqua', en: 'the Water Gardens' },
+      summary: {
+        it: 'Un palazzo dei Martell, con giardini e vasche d’acqua.',
+        en: 'A palace of the Martells, with gardens and pools.',
+      },
+      visual: { art: 'water-gardens', tint: 'teal' },
+    },
+    // Show only. "Hardhome" (episode 48), Jon and Tormund land at the
+    // village. "Kill the Boy" (45) has Tormund tell Jon that most of the
+    // free folk are at Hardhome (Game of Thrones Wiki, episode synopsis: a
+    // paraphrase, no quoted line names it), so the gate takes the safe
+    // later episode, the visit; 45 is an owner check. The books neither
+    // visit nor name it in the stage (no chapter page of A Feast for Crows
+    // lists it); Jon XIII of A Dance with Dragons (site chapter 341), which
+    // episode 48 adapts, only orders it.
+    {
+      id: 'hardhome',
+      kind: 'place',
+      source: 'episode',
+      revealedAtEpisode: 48,
+      revealedAtChapter: 341,
+      name: { it: 'Aspra Dimora', en: 'Hardhome' },
+      summary: {
+        it: 'Un villaggio di pescatori dei bruti sulla costa oltre la Barriera.',
+        en: 'A wildling fishing village on the coast beyond the Wall.',
+      },
+      visual: { art: 'hardhome', tint: 'ice' },
+    },
+    // Show only. "The House of Black and White" (episode 42), the first
+    // scene there, Lollys to Bronn: "We won't get to live at Stokeworth"
+    // (Game of Thrones Wiki, Tanda Stokeworth, quote). The books set no
+    // scene there, and no synopsis of the stage names it: A Wiki of Ice and
+    // Fire's pages list Stokeworth only under the places mentioned in
+    // Cersei II (233) and Cersei V (250), which is not a naming (owner
+    // check: the chapter text may name it). Cersei V, whose talk of Bronn
+    // and the Stokeworths episode 42 adapts, only orders it.
+    {
+      id: 'castle-stokeworth',
+      kind: 'place',
+      source: 'episode',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 250,
+      name: { it: 'Castel Stokeworth', en: 'Castle Stokeworth' },
+      summary: {
+        it: 'Un castello delle Terre della Corona, sede degli Stokeworth.',
+        en: 'A castle in the Crownlands, the seat of the Stokeworths.',
+      },
+      visual: { art: 'castle-stokeworth', tint: 'green' },
+    },
+    // Books only. The Prophet (site chapter 227), Aeron Greyjoy preaches on
+    // the shore at Pebbleton (A Wiki of Ice and Fire, Chapter 1, Place row
+    // and synopsis: his narration, owner check). The show never goes
+    // there; no season-5 episode adapts the chapter, so the season's first
+    // episode, 41, only orders it, as it does Pate's prologue.
+    {
+      id: 'pebbleton',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 41,
+      revealedAtChapter: 227,
+      name: { it: 'Pebbleton', en: 'Pebbleton' },
+      summary: {
+        it: 'Un borgo sulla costa di Grande Wyk, nelle Isole di Ferro.',
+        en: 'A town on the coast of Great Wyk, in the Iron Islands.',
+      },
+      visual: { art: 'pebbleton', tint: 'sand' },
+    },
+    // Books only. The Prophet (site chapter 227), Aeron is brought to Lord
+    // Goodbrother's hall at Hammerhorn (A Wiki of Ice and Fire, Chapter 1,
+    // Place row and synopsis: his narration, owner check). Episode 41 only
+    // orders it.
+    {
+      id: 'hammerhorn',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 41,
+      revealedAtChapter: 227,
+      name: { it: 'Hammerhorn', en: 'Hammerhorn' },
+      summary: {
+        it: 'Il castello dei Buonfratello su Grande Wyk, nelle Isole di Ferro.',
+        en: 'The Goodbrothers’ castle on Great Wyk, in the Iron Islands.',
+      },
+      visual: { art: 'hammerhorn', tint: 'ocher' },
+    },
+    // Books only. The Prophet (site chapter 227), Aeron's sermon calls every
+    // captain to Nagga's Hill on Old Wyk, where the old kings were chosen
+    // (A Wiki of Ice and Fire, Chapter 1, synopsis: a paraphrase of his
+    // call, owner check). The kingsmoot is held there in The Drowned Man
+    // (245). The show holds it in season 6, past the stage, and names no
+    // Old Wyk in season 5; episode 41 only orders it.
+    {
+      id: 'old-wyk',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 41,
+      revealedAtChapter: 227,
+      name: { it: 'Vecchia Wyk', en: 'Old Wyk' },
+      summary: {
+        it: 'Un’isola delle Isole di Ferro, dove un tempo si sceglievano i re.',
+        en: 'An island of the Iron Islands, where the kings were chosen of old.',
+      },
+      visual: { art: 'old-wyk', tint: 'azure' },
+    },
+    // Books only. The Kraken's Daughter (site chapter 237), Asha at Ten
+    // Towers, where Rodrik Harlaw offers to give her the castle (A Wiki of
+    // Ice and Fire, Chapter 11, synopsis: a paraphrase of his offer). The
+    // Prophet (227) lists it among the places mentioned only (owner
+    // check). The show never goes there; episode 42 only orders it.
+    {
+      id: 'ten-towers',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 237,
+      name: { it: 'Dieci Torri', en: 'Ten Towers' },
+      summary: {
+        it: 'Il castello degli Harlaw sull’isola di Harlaw, nelle Isole di Ferro.',
+        en: 'The Harlaws’ castle on the island of Harlaw, in the Iron Islands.',
+      },
+      visual: { art: 'ten-towers', tint: 'violet' },
+    },
+    // Books only. Brienne I (site chapter 230), the hedge knights agree to
+    // ride with Brienne to Duskendale (A Wiki of Ice and Fire, Chapter 4,
+    // synopsis: a paraphrase; owner check). She reaches it in Brienne II
+    // (235). The show never goes there; episode 43, which adapts Brienne
+    // I, only orders it. The stories of Robett Glover's capture near
+    // Duskendale, ordered at 26, name it before it opens (`nameSaidAt`).
+    {
+      id: 'duskendale',
+      kind: 'place',
+      source: 'chapter',
+      nameSaidAt: 26,
+      revealedAtEpisode: 43,
+      revealedAtChapter: 230,
+      name: { it: 'Duskendale', en: 'Duskendale' },
+      summary: {
+        it: 'Una città portuale delle Terre della Corona, sulla strada da Approdo del Re.',
+        en: 'A port town in the Crownlands, on the road from King’s Landing.',
+      },
+      visual: { art: 'duskendale', tint: 'blue' },
+    },
+    // Books only. Brienne III (site chapter 240), Nimble Dick offers to lead
+    // Brienne to a smugglers' cove past Crackclaw Point and warns her of
+    // the Whispers (A Wiki of Ice and Fire, Chapter 14, synopsis: a
+    // paraphrase of his warning, owner check). She reaches the ruin in
+    // Brienne IV (246). Episode 43, which adapts Brienne III, only orders
+    // it. `commonWord`: the Italian "Sussurri" is an ordinary word, and the
+    // Whispering Wood's "Bosco dei Sussurri" holds it.
+    {
+      id: 'the-whispers',
+      kind: 'place',
+      source: 'chapter',
+      commonWord: true,
+      revealedAtEpisode: 43,
+      revealedAtChapter: 240,
+      name: { it: 'Sussurri', en: 'the Whispers' },
+      summary: {
+        it: 'Un’antica rocca sulla costa, oltre Punta della Chela Spezzata.',
+        en: 'An old keep on the coast, past Crackclaw Point.',
+      },
+      visual: { art: 'the-whispers', tint: 'ocher' },
+    },
+    // Books only. The Queenmaker (site chapter 247), Arianne's party waits
+    // at the hidden well of Shandystone (A Wiki of Ice and Fire, Chapter
+    // 21, Place row and synopsis: her narration, owner check). The show
+    // never goes there; episode 42, which adapts the chapter, only orders
+    // it.
+    {
+      id: 'shandystone',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 247,
+      name: { it: 'Shandystone', en: 'Shandystone' },
+      summary: {
+        it: 'Un pozzo nascosto nel deserto di Dorne.',
+        en: 'A hidden well in the desert of Dorne.',
+      },
+      visual: { art: 'shandystone', tint: 'orange' },
+    },
+    // Books only. The Queenmaker (site chapter 247), Myrcella asks Garin why
+    // they call him "an orphan of the Greenblood" (A Wiki of Ice and Fire,
+    // Chapter 21, synopsis), on the ride to the river. The Captain of the
+    // Guards (228) lists it among the places mentioned only (owner check).
+    // Episode 42 only orders it.
+    {
+      id: 'greenblood',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 247,
+      name: { it: 'Sangue Verde', en: 'the Greenblood' },
+      summary: {
+        it: 'Un fiume di Dorne, percorso dalle chiatte degli orfani.',
+        en: 'A river of Dorne, worked by the orphans’ barges.',
+      },
+      visual: { art: 'greenblood', tint: 'green' },
+    },
+    // Books only. Jaime III (site chapter 253), Jaime's host guests at
+    // Castle Hayford on its first night out of King's Landing (A Wiki of
+    // Ice and Fire, Chapter 27, Place row and synopsis: his narration,
+    // owner check). The show never goes there; episode 42, which adapts
+    // Jaime III, only orders it.
+    {
+      id: 'hayford',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 253,
+      name: { it: 'Hayford', en: 'Hayford' },
+      summary: {
+        it: 'Un castello delle Terre della Corona, a una giornata da Approdo del Re.',
+        en: 'A castle in the Crownlands, a day’s ride from King’s Landing.',
+      },
+      visual: { art: 'hayford', tint: 'sand' },
+    },
+    // Books only. Jaime III (site chapter 253): the chapter's Place row
+    // lists Sow's Horn, and its synopsis has the company visit it and meet
+    // Ser Roger Hogg (A Wiki of Ice and Fire, Chapter 27: Jaime's
+    // narration, owner check). The show names it in no season-5 episode
+    // (a season-4 map marks it, which is not a naming); episode 42, which
+    // adapts Jaime III, only orders it.
+    {
+      id: 'sows-horn',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 253,
+      name: { it: 'Corno di Scrofa', en: 'Sow’s Horn' },
+      summary: {
+        it: 'Un piccolo seggio nelle Terre della Corona.',
+        en: 'A small seat in the Crownlands.',
+      },
+      visual: { art: 'sows-horn', tint: 'ocher' },
+    },
+    // Books only. The Reaver (site chapter 255), the ironborn fleet takes
+    // the Shield Islands (A Wiki of Ice and Fire, Chapter 29, Place row and
+    // synopsis: Victarion's narration, owner check). The show never goes
+    // there; no season-5 episode adapts the chapter, so episode 44, which
+    // adapts the chapters on either side of it (28 and 32), only orders
+    // it.
+    {
+      id: 'shield-islands',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 44,
+      revealedAtChapter: 255,
+      name: { it: 'Isole Scudo', en: 'the Shield Islands' },
+      summary: {
+        it: 'Quattro isole alla foce del Mander, al largo dell’Altopiano.',
+        en: 'Four islands at the mouth of the Mander, off the Reach.',
+      },
+      visual: { art: 'shield-islands', tint: 'green' },
+    },
+    // Books only. Brienne V (site chapter 251), Septon Meribald tells the
+    // party of the broken men they may meet on their way to the Quiet Isle
+    // (A Wiki of Ice and Fire, Chapter 25, synopsis: a paraphrase, owner
+    // check). Cersei III (238) lists it among the places mentioned only
+    // (owner check). Brienne reaches it in Brienne VI (257). The show
+    // first goes there in season 6, past the stage; episode 43, which
+    // adapts the chapters before and after Brienne V (24 and 28), only
+    // orders it.
+    {
+      id: 'quiet-isle',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 43,
+      revealedAtChapter: 251,
+      name: { it: 'Isola Silenziosa', en: 'the Quiet Isle' },
+      summary: {
+        it: 'Un’isola al largo della costa della Baia dei Granchi.',
+        en: 'An island off the shore of the Bay of Crabs.',
+      },
+      visual: { art: 'quiet-isle', tint: 'blue' },
+    },
+    // #1838: a place both media name in the stage and neither visits
+    // (#1035, #1476), at its first naming in each medium.
+    //
+    // Show: "Kill the Boy" (episode 45), Tyrion asks Jorah, "Not the
+    // Rhoyne?" (Game of Thrones Wiki, Kill the Boy, quoted in its notes).
+    // Books: The Queenmaker (site chapter 247), Garin tells Myrcella of
+    // the "mother" river his people mourn, the Rhoyne (A Wiki of Ice and
+    // Fire, Chapter 21, synopsis: a paraphrase, owner check).
+    {
+      id: 'rhoyne',
+      kind: 'place',
+      revealedAtEpisode: 45,
+      revealedAtChapter: 247,
+      name: { it: 'Rhoyne', en: 'the Rhoyne' },
+      summary: {
+        it: 'Un grande fiume di Essos.',
+        en: 'A great river of Essos.',
+      },
+      visual: { art: 'rhoyne', tint: 'teal' },
+    },
+    // #1838 end.
   ],
 }
 
 /**
  * The log entry of every season-5 place, by the place's id, in its own words
- * (`../placeWords`), as `SEASON_4_PLACES` has season 4's. Empty until the
- * stage's places are filed.
+ * (`../placeWords`), as `SEASON_4_PLACES` has season 4's (#1838). A cast
+ * group filed later adds its own characters to `filedHere`.
  */
 export const SEASON_5_PLACES: Record<
   string,
   PlaceDossier<ThronesVocabulary>
-> = {}
+> = {
+  // #1838: the fifth stage's places.
+  'house-of-black-and-white': {
+    form: 'order',
+    region: 'essos',
+    landmark: {
+      it: 'Un tempio di pietra con una scalinata che scende all’acqua',
+      en: 'A stone temple with steps down to the water',
+    },
+    log: {
+      it: 'Arya Stark ci arriva in barca appena giunta a Braavos, e alla fine le viene permesso di entrare e di restare.',
+      en: 'Arya Stark is brought here by boat when she reaches Braavos, and in the end she is let in to stay.',
+    },
+    filedHere: ['waif'],
+  },
+  'water-gardens': {
+    form: 'castle',
+    region: 'dorne',
+    landmark: {
+      it: 'Archi di pietra rosa sopra una fila di vasche',
+      en: 'Pink stone arches above a row of pools',
+    },
+    log: {
+      it: 'Una delle persone più vicine a Oberyn Martell viene qui dal principe di Dorne a chiedere vendetta, e il principe la nega.',
+      en: 'One of those closest to Oberyn Martell comes here to the prince of Dorne to demand vengeance, and the prince refuses.',
+    },
+    filedHere: ['doran-martell', 'areo-hotah'],
+  },
+  'hardhome': {
+    form: 'town',
+    region: 'beyond-the-wall',
+    landmark: {
+      it: 'Capanne dietro una palizzata di tronchi, su una spiaggia di sassi',
+      en: 'Huts behind a log palisade on a stony beach',
+    },
+    log: {
+      it: 'Jon Snow ci arriva per mare con Tormund per portare i bruti a sud della Barriera. Un esercito di morti si abbatte sul villaggio mentre si caricano le barche, e si salva solo chi raggiunge le navi.',
+      en: 'Jon Snow sails here with Tormund to bring the wildlings south of the Wall. An army of the dead falls on the village while the boats are loading, and only those who reach the ships get away.',
+    },
+    filedHere: [],
+  },
+  'castle-stokeworth': {
+    form: 'castle',
+    region: 'the-crownlands',
+    landmark: {
+      it: 'Un castello oltre i suoi prati',
+      en: 'A castle beyond its grassy grounds',
+    },
+    log: {
+      it: 'È il castello degli Stokeworth; la figlia minore della castellana era stata promessa a Bronn.',
+      en: 'It is the castle of the Stokeworths, whose lady’s younger daughter was promised to Bronn.',
+    },
+    filedHere: [],
+  },
+  'pebbleton': {
+    form: 'town',
+    region: 'the-iron-islands',
+    landmark: {
+      it: 'Una torre di pietra sopra le case e le barche sulla spiaggia',
+      en: 'A stone tower above houses and boats on the beach',
+    },
+    log: {
+      it: 'Aeron Greyjoy predica qui dopo la morte di re Balon, e chiama tutti i capitani delle Isole di Ferro a scegliere il nuovo re.',
+      en: 'Aeron Greyjoy preaches here after King Balon’s death, and calls every captain of the Iron Islands to choose the next king.',
+    },
+    filedHere: [],
+  },
+  'hammerhorn': {
+    form: 'castle',
+    region: 'the-iron-islands',
+    landmark: {
+      it: 'Un castello tozzo e squadrato in cima a una scogliera',
+      en: 'A squat, square castle on top of a cliff',
+    },
+    log: {
+      it: 'Lord Gorold Buonfratello manda a chiamare qui Aeron Greyjoy, e Aeron viene a sapere che un altro dei fratelli Greyjoy si è preso il trono delle Isole di Ferro.',
+      en: 'Lord Gorold Goodbrother sends for Aeron Greyjoy here, and Aeron learns that another of the Greyjoy brothers has taken the throne of the Iron Islands.',
+    },
+    filedHere: [],
+  },
+  'old-wyk': {
+    form: 'island',
+    region: 'the-iron-islands',
+    landmark: {
+      it: 'Enormi costole bianche che spuntano da una collina sopra il mare',
+      en: 'Huge white ribs rising from a hill above the sea',
+    },
+    log: {
+      it: 'Aeron Greyjoy chiama tutti i capitani delle Isole di Ferro su quest’isola, alla collina dove gli uomini di ferro sceglievano i loro re.',
+      en: 'Aeron Greyjoy calls every captain of the Iron Islands to this island, to the hill where the ironborn once chose their kings.',
+    },
+    filedHere: [],
+    // The Drowned Man (site chapter 245): the kingsmoot on Nagga's Hill.
+    // The books' alone (the record's `source`); episode 42 only orders it.
+    visits: [
+      {
+        episode: 42,
+        chapter: 245,
+        value: {
+          it: 'I capitani si radunano qui per l’Acclamazione di Re. I pretendenti fanno le loro promesse, e i capitani scelgono il nuovo re delle Isole di Ferro.',
+          en: 'The captains gather here for the kingsmoot. The claimants make their offers, and the captains choose the new king of the Iron Islands.',
+        },
+      },
+    ],
+  },
+  'ten-towers': {
+    form: 'castle',
+    region: 'the-iron-islands',
+    landmark: {
+      it: 'Un castello con molte torri, sulla costa',
+      en: 'A castle with many towers, on the coast',
+    },
+    log: {
+      it: 'Asha Greyjoy aspetta qui i capitani che dovrebbero sostenere la sua pretesa al trono. Lo zio Rodrik Harlaw le dice che saranno pochi, e le offre invece il castello.',
+      en: 'Asha Greyjoy waits here for captains to back her claim to the throne. Her uncle Rodrik Harlaw tells her that few will come, and offers her the castle instead.',
+    },
+    filedHere: [],
+  },
+  'duskendale': {
+    form: 'town',
+    region: 'the-crownlands',
+    landmark: {
+      it: 'Un castello tozzo sopra un porto e i tetti della città',
+      en: 'A squat castle above a harbour and the town’s roofs',
+    },
+    log: {
+      it: 'Brienne di Tarth parte da Approdo del Re per questa città in cerca di Sansa Stark.',
+      en: 'Brienne of Tarth sets out for the town from King’s Landing in search of Sansa Stark.',
+    },
+    filedHere: [],
+    // Brienne II (site chapter 235): the books' alone; episode 44, the
+    // one after the record's own, only orders it.
+    visits: [
+      {
+        episode: 44,
+        chapter: 235,
+        value: {
+          it: 'Brienne arriva in città e chiede al castello di Dontos Hollard e di Sansa Stark. Le dicono che molti, prima di lei, hanno fatto le stesse domande.',
+          en: 'Brienne reaches the town and asks at the castle after Dontos Hollard and Sansa Stark. She is told that many have asked the same before her.',
+        },
+      },
+    ],
+  },
+  'the-whispers': {
+    form: 'ruin',
+    region: 'the-crownlands',
+    landmark: {
+      it: 'Mura e torri crollate sull’orlo di una scogliera',
+      en: 'Fallen walls and towers on the edge of a cliff',
+    },
+    log: {
+      it: 'Nimble Dick si offre di guidare Brienne di Tarth fino a una vecchia caletta di contrabbandieri oltre Punta della Chela Spezzata, e la mette in guardia dalla rocca.',
+      en: 'Nimble Dick offers to guide Brienne of Tarth to an old smugglers’ cove past Crackclaw Point, and warns her about the keep.',
+    },
+    filedHere: [],
+    // Brienne IV (site chapter 246): the books' alone; episode 44, the
+    // one after the record's own, only orders it.
+    visits: [
+      {
+        episode: 44,
+        chapter: 246,
+        value: {
+          it: 'Brienne raggiunge le rovine con Nimble Dick. Ad aspettarli ci sono tre dei Bravi Camerati: uno di loro uccide Dick, e Brienne li uccide tutti e tre.',
+          en: 'Brienne reaches the ruins with Nimble Dick. Three of the Brave Companions are waiting there: one of them kills Dick, and Brienne kills all three.',
+        },
+      },
+    ],
+  },
+  'shandystone': {
+    form: 'desert',
+    region: 'dorne',
+    landmark: {
+      it: 'Un pozzo di pietra tra le dune e le rocce',
+      en: 'A stone well among dunes and rocks',
+    },
+    log: {
+      it: 'Arianne Martell e i suoi compagni aspettano qui Myrcella Baratheon, per portare la principessa a farsi incoronare regina.',
+      en: 'Arianne Martell waits here with her companions for Myrcella Baratheon, to take the princess away to be crowned queen.',
+    },
+    filedHere: ['gerold-dayne'],
+  },
+  'greenblood': {
+    form: 'river',
+    region: 'dorne',
+    landmark: {
+      it: 'Un fiume lento con una chiatta ormeggiata alla riva',
+      en: 'A slow river with a barge moored at the bank',
+    },
+    log: {
+      it: 'Arianne Martell porta Myrcella Baratheon al fiume per salire su una chiatta. Sulla chiatta li aspetta Areo Hotah con i balestrieri, e ser Arys Oakheart muore caricando la barca.',
+      en: 'Arianne Martell brings Myrcella Baratheon to the river to board a barge. Areo Hotah is waiting on the barge with crossbowmen, and Ser Arys Oakheart dies charging it.',
+    },
+    filedHere: [],
+  },
+  'hayford': {
+    form: 'castle',
+    region: 'the-crownlands',
+    landmark: { it: 'Un castello lungo la strada', en: 'A castle by the road' },
+    log: {
+      it: 'L’esercito di Jaime Lannister si ferma qui la prima notte fuori da Approdo del Re. Tyrek Lannister ne sarebbe signore per matrimonio, se non fosse scomparso dai tempi della rivolta in città.',
+      en: 'Jaime Lannister’s host stops here on its first night out of King’s Landing. Tyrek Lannister would be its lord by marriage, were he not missing since the riot in the city.',
+    },
+    filedHere: [],
+  },
+  'sows-horn': {
+    form: 'town',
+    region: 'the-crownlands',
+    landmark: {
+      it: 'Una torre dalle mura spesse sopra un piccolo villaggio',
+      en: 'A thick-walled tower over a small village',
+    },
+    log: {
+      it: 'L’esercito di Jaime Lannister passa di qui, uscito da Approdo del Re, e incontra ser Roger Hogg.',
+      en: 'Jaime Lannister’s host passes through on its way from King’s Landing and meets Ser Roger Hogg here.',
+    },
+    filedHere: [],
+  },
+  'shield-islands': {
+    form: 'island',
+    region: 'the-reach',
+    landmark: {
+      it: 'Isole basse con torri di guardia e fuochi di segnalazione',
+      en: 'Low islands with watchtowers and beacon fires',
+    },
+    log: {
+      it: 'La flotta degli uomini di ferro conquista le isole in battaglia, e il nuovo re delle Isole di Ferro ne fa signori quattro dei suoi capitani.',
+      en: 'The ironborn fleet takes the islands in battle, and the new king of the Iron Islands makes four of the ironborn captains their lords.',
+    },
+    filedHere: [],
+  },
+  'quiet-isle': {
+    form: 'island',
+    region: 'the-riverlands',
+    landmark: {
+      it: 'Un’isola con un tempio in cima e terrazze coltivate',
+      en: 'An island with a sept on top and terraced fields',
+    },
+    log: {
+      it: 'Septon Meribald guida Brienne di Tarth e i suoi compagni verso l’isola, lungo la costa.',
+      en: 'Septon Meribald leads Brienne of Tarth and her companions towards the island, along the shore.',
+    },
+    filedHere: [],
+    // Brienne VI (site chapter 257): the books' alone; episode 44 only
+    // orders it.
+    visits: [
+      {
+        episode: 44,
+        chapter: 257,
+        value: {
+          it: 'Brienne arriva sull’isola con septon Meribald e parla in privato con il Confratello Anziano, che guida i confratelli dell’isola.',
+          en: 'Brienne reaches the island with Septon Meribald and talks in private with the Elder Brother, who leads the island’s brothers.',
+        },
+      },
+    ],
+  },
+  'rhoyne': {
+    form: 'river',
+    region: 'essos',
+    landmark: {
+      it: 'Un fiume largo e lento tra rive basse',
+      en: 'A wide, slow river between low banks',
+    },
+    log: {
+      it: 'È un grande fiume di Essos.',
+      en: 'It is a great river of Essos.',
+    },
+    filedHere: [],
+  },
+  // #1838 end.
+}

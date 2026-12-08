@@ -1672,7 +1672,15 @@ const STAGES: {
   },
   { id: 'loras-tyrell', episode: 60, chapter: 344, source: 'episode' },
   // The southern cast's later looks and deaths (#1286).
-  { id: 'cersei-lannister', episode: 72, chapter: 344, source: 'episode' },
+  // Cersei's walk of atonement, stage 5 (#1850).
+  { id: 'cersei-lannister', episode: 50, chapter: 337 },
+  {
+    id: 'cersei-lannister',
+    episode: 72,
+    chapter: 344,
+    source: 'episode',
+    stage: 1,
+  },
   // Jaime's golden hand, stage 3's drawing child (#1645).
   { id: 'jaime-lannister', episode: 31, chapter: 253 },
   {

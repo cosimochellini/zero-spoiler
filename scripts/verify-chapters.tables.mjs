@@ -160,6 +160,8 @@ export const SHOW_TITLES = {
   'three-eyed-crow': 'Brynden Rivers',
   // #1846: the wiki titles her by her married name.
   'walda-frey': 'Walda Bolton',
+  // #1838: `The House of Black and White` is the episode's page.
+  'house-of-black-and-white': 'House of Black and White',
 }
 
 // The reviewed first-use pins. See the scene evidence in the Nen inventory.

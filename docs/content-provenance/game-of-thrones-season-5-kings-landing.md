@@ -47,8 +47,8 @@ checks left unfiled, the rest omitted; 9 earlier records stepped.
 ## Filed
 
 Gates as episode / site chapter. A `source` record gives the other number only
-to order it. Every new record shows the placeholder bust until the drawing child
-(#1850), and is `pending` → #1858 in the relationship registry.
+to order it. Every new record is drawn by #1850 (see "Drawings (#1850)"), and is
+`pending` → #1858 in the relationship registry.
 
 | Record                            | Show                                                                                                                                                                          | Books                                                                                                                      |
 | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -157,6 +157,41 @@ Not stepped:
   Riverlands, #1849).
 - Gregor Clegane: Qyburn's experiments and the giant knight of "Mother's Mercy"
   (50), left unnamed in the season, change no field here.
+
+## Drawings (#1850)
+
+First drawings, in `art/court.ts`:
+
+- High Sparrow: a wooden bowl of soup with a ladle and a round loaf; the show
+  has him serve soup and bread to the poor, barefoot (43). He keeps no finery as
+  High Septon in either medium, so the 44 / 262 step is no stage.
+- Osney Kettleblack: the black kettle of House Kettleblack.
+- Aurane Waters: a dromond under sail, for the fleet he builds as grand admiral
+  (243).
+- Orton Merryweather: the Merryweather standard, its horn of plenty on a banner
+  (his wife's drawing is the same horn lying on the ground).
+- Harys Swyft: the blue bantam rooster of House Swyft.
+- Gyles Rosby: the square of red silk he coughs into (Cersei II, 233), over a
+  stack of coins for his post.
+- Falyse Stokeworth: the Stokeworth lamb holding a golden goblet.
+- Balman Byrch: the arms of House Byrch on a heater shield.
+- Blue Bard: his lute beside his blue calfskin boots (Cersei IX, 265).
+
+Stages:
+
+- Gyles Rosby, 46 / 265, books only: his death; the stack fallen, the silk flat
+  among loose coins.
+- Balman Byrch, 44 / 258, books only: his death; the shield fallen flat.
+- Cersei Lannister, 50 / 337 (in `art/south.ts`): the walk of atonement; her
+  crown set down beside a cut lock of hair and the shears. The book pin is
+  Dance's walk, kept as her release step keeps it, so a book reader at 271 sees
+  the crown alone.
+
+Checked, no stage: Cersei's and Margaery's imprisonments, Osney's, Falyse's and
+the Blue Bard's (states of the body); every role step (the Hands, the master of
+coin, Qyburn, Kevan, Mace, Osmund, Taena, Aurane's flight, the High Septon);
+Lancel's star (already drawn at 44 / 256); Margaery's book queenship at 238 (no
+crown on the pages read, as at her first wedding).
 
 ## Pending or owner check, with a later naming scene
 

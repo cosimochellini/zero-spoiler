@@ -977,7 +977,8 @@
       "Chronicles (#1660): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
       "Chronicles (#1771): the show stories rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses of A Storm of Swords chapters 53 to 77; the chapters’ own text was not read.",
       "Stage 5 (#1842): queen regent at 229, books only (Cersei I, Chapter 3: she tells Jaime she will rule as queen regent until Tommen comes of age; episode 41 orders it). Imprisoned at 47 / 269: the septas take her at the Great Sept in \"The Gift\" and in Cersei X (Chapter 43). Free again at 50 / 337: \"Mother's Mercy\" brings her back to the Red Keep after the walk of atonement; the books' walk is Cersei II of A Dance with Dragons (site 337, the episode page's 'In the books' list), a later book threshold kept (#852). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
-      "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read."
+      "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
+      "Stage 5 drawing (#1850): the walk of atonement at 50/337, the pair of her release step. The show's septas cut her hair short with shears before the walk in \"Mother's Mercy\" (episode 50; Game of Thrones Wiki, Mother's Mercy, whose notes say the septas produce a razor but crop her hair with shears); the books shave her head in Cersei II of A Dance with Dragons (site 337), which stage 5 does not reach, so a book reader meets the stage only there. The show's cut lock and shears are drawn beside the crown. Her imprisonment at 47/269 is a state of the body and no stage. Owner check: whether the walk counts as a change of look (line-drawings: a new visible feature, for good or only for a while). No frame viewed."
     ]
   },
   "jaime-lannister": {
@@ -2804,12 +2805,14 @@
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_3",
       "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Braavos",
       "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men",
-      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men/Appearances"
+      "https://gameofthrones.fandom.com/wiki/The_Laws_of_Gods_and_Men/Appearances",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_6"
     ],
     "unverified": [
       "Show gate: Syrio's line on the Sealord of Braavos in episode 3 (Fandom ref GOT103); not viewed.",
       "Book gate: Daenerys I, \"from Braavos to Myr\"; checked against the text, the city's name and not only a demonym.",
-      "Visit 36 / 210, the show alone (#1743): Stannis and Davos at the Iron Bank, \"The Laws of Gods and Men\". The books' Stannis never goes; their first visit is Arya's, in A Feast for Crows, past the stage. Chapter 210 (Tyrion IX, the trial the episode also tells) only orders it. Not viewed."
+      "Visit 36 / 210, the show alone (#1743): Stannis and Davos at the Iron Bank, \"The Laws of Gods and Men\". The books' Stannis never goes; their first visit is Arya's, in A Feast for Crows, past the stage. Chapter 210 (Tyrion IX, the trial the episode also tells) only orders it. Not viewed.",
+      "Visit 42 / 232 (#1838): Arya's arrival by ship, a boat taking her to the temple, in \"The House of Black and White\" and Arya I (the books' first visit)."
     ]
   },
   "qohor": {
@@ -2841,11 +2844,14 @@
       "https://gameofthrones.fandom.com/wiki/Valyria",
       "https://gameofthrones.fandom.com/wiki/Cripples,_Bastards,_and_Broken_Things",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_2",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Valyria"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Valyria",
+      "https://gameofthrones.fandom.com/wiki/Smoking_Sea",
+      "https://gameofthrones.fandom.com/wiki/Kill_the_Boy"
     ],
     "unverified": [
       "Show gate: Viserys's line on the dragons of Valyria in episode 4 (Fandom ref GOT104); not viewed.",
-      "Book gate: Catelyn I, Ice \"forged in Valyria, before the Doom\"; checked against the text."
+      "Book gate: Catelyn I, Ice \"forged in Valyria, before the Doom\"; checked against the text.",
+      "Visit 45 / 290 (#1838), the show's alone: Jorah sails through the ruins with Tyrion, the stone men attack. The books never take that route; Tyrion V of A Dance with Dragons (site 290), which the episode adapts, only orders it."
     ]
   },
   "tyrosh": {
@@ -2865,11 +2871,15 @@
       "https://gameofthrones.fandom.com/wiki/Volantis",
       "https://gameofthrones.fandom.com/wiki/You_Win_or_You_Die",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_3",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Volantis"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Volantis",
+      "https://gameofthrones.fandom.com/wiki/Long_Bridge",
+      "https://gameofthrones.fandom.com/wiki/High_Sparrow_(episode)",
+      "https://gameofthrones.fandom.com/it/wiki/Volantis"
     ],
     "unverified": [
       "Show gate: the wine seller's line in episode 7 (Fandom ref GOT107); not viewed.",
-      "Book gate: Daenerys I, \"Qohor and Volantis and Lys\"; checked against the text, the city's name and not only a demonym."
+      "Book gate: Daenerys I, \"Qohor and Volantis and Lys\"; checked against the text, the city's name and not only a demonym.",
+      "Visit 43 / 299 (#1838), the show's alone: Tyrion and Varys on the Long Bridge, Jorah seizes Tyrion. The books' crossing is Tyrion VII of A Dance with Dragons (site 299), which the episode adapts, only ordering it; nothing of that book is told. Italian \"Ponte Lungo\" from the Italian Game of Thrones Wiki's Volantis page."
     ]
   },
   "mother-of-mountains": {
@@ -2901,12 +2911,14 @@
       "https://gameofthrones.fandom.com/wiki/Citadel",
       "https://gameofthrones.fandom.com/wiki/Lord_Snow",
       "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_21",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Cittadella"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#La_Cittadella",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45"
     ],
     "unverified": [
       "Show gate: Aemon's line in episode 3 (Fandom ref GOT103); not viewed.",
       "Book gate: Tyrion III, Mormont tells Tyrion that Aemon has had letters from the Citadel; checked against the text.",
-      "Form: the seat of an order, the Order of Maesters (owner, #1250); Oldtown, where it stands, is not named in season 1."
+      "Form: the seat of an order, the Order of Maesters (owner, #1250); Oldtown, where it stands, is not named in season 1.",
+      "Visit 50 / 271 (#1838), the books' alone: Samwell V, Sam arrives and Alleras takes him to Marwyn. The show's Sam arrives in season 6; episode 50 only orders it."
     ]
   },
   "horn-hill": {
@@ -6712,12 +6724,14 @@
       "https://gameofthrones.fandom.com/wiki/The_North_Remembers/Appearances",
       "https://iceandfire.fandom.com/wiki/Prologue_-_A_Clash_of_Kings",
       "https://iceandfire.fandom.com/wiki/Oldtown",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Vecchia_Citt%C3%A0"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Vecchia_Citt%C3%A0",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Prologue"
     ],
     "unverified": [
       "Show gate 11: \"The North Remembers\"'s Appearances page lists Oldtown among the places mentioned; the line is not quoted. Neither the episodes nor the books were viewed.",
       "Book gate 74 (the prologue): the Ice and Fire Wiki's chapter page lists Oldtown among the places mentioned.",
-      "Italian: \"Vecchia Città\", Italian Wikipedia's places page."
+      "Italian: \"Vecchia Città\", Italian Wikipedia's places page.",
+      "Visit 41 / 226 (#1838), the books' alone: the prologue, Pate at the Quill and Tankard and the alchemist in the alley. The show reaches the city in season 6; episode 41 only orders it. The inn folds into the city."
     ]
   },
   "missandei": {
@@ -8108,14 +8122,16 @@
       "https://gameofthrones.fandom.com/wiki/Two_Swords/Appearances",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_53",
       "https://iceandfire.fandom.com/wiki/Sunspear",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Lancia_del_Sole"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Lancia_del_Sole",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_2"
     ],
     "unverified": [
       "Show gate 31 (#1743): Lord Blackmont tells Tyrion that Prince Doran stays at Sunspear for his health (\"Two Swords\", quoted on the place page). Neither the episodes nor the books were viewed.",
       "Book gate 197 (Tyrion VI): Tywin recounts Jon Arryn's talks with Prince Doran in Sunspear (the chapter page's synopsis, reported speech). The books name it from A Clash of Kings (site 115) on; a named-only place opens at the stage's own naming.",
       "nameSaidAt 16: the order of Myrcella's books-only story at 16 / 115 in season-1.chronicle.ts, which says Sunspear.",
       "New region \"Dorne\" (Dorne / Dorne).",
-      "Drawing: a castle on the sea, the Spear Tower topped by a steel spear and a domed tower beside it, from the Game of Thrones Wiki's description; the show first shows Sunspear in season 5. Drawn by eye."
+      "Drawing: a castle on the sea, the Spear Tower topped by a steel spear and a domed tower beside it, from the Game of Thrones Wiki's description; the show first shows Sunspear in season 5. Drawn by eye.",
+      "Visit 42 / 228 (#1838), the books' alone: Doran returns from the Water Gardens and has the Sand Snakes shut in a tower (Chapter 2, synopsis). The show's Doran stays at the Water Gardens."
     ]
   },
   "naath": {
@@ -8162,7 +8178,8 @@
       "Books only (#1743): Arya XIII (218), Sandor says they will make for the Saltpans to find a ship, and Arya rides on there alone and finds passage on the Titan's Daughter. The Game of Thrones Wiki gives the show's harbour in \"The Children\" this name only as a book conjecture, so the record is the books' and episode 40 only orders it. Neither the episodes nor the books were viewed.",
       "Log: the harbour's shops partly plundered when Arya arrives (the Game of Thrones Wiki's In the books note, the Ice and Fire Wiki's Saltpans page). The sack by Rorge's band is A Feast for Crows', past the stage.",
       "Italian \"Saltpans\" assumed: no Italian page names it; the Mondadori form is unchecked.",
-      "Drawing: the small castle over the harbour from the Game of Thrones Wiki's In the books note; the ship at the quay is the galley Arya boards. Drawn by eye."
+      "Drawing: the small castle over the harbour from the Game of Thrones Wiki's In the books note; the ship at the quay is the galley Arya boards. Drawn by eye.",
+      "No step in the fifth stage (#1838, review round 1): the raid on the town is reported from Cersei III (238) on, and Brienne VII (263) is set at the inn at the crossroads; no chapter of the stage sets a scene in the town, so it takes no visit and no drawing stage."
     ]
   },
   "high-sparrow": {
@@ -8180,7 +8197,9 @@
       "Show gate 43: in \"High Sparrow\" the High Septon names him aloud as the High Sparrow when he demands that the small council execute the sparrows' leader (Game of Thrones Wiki, the episode page; the High Sparrow page has him find the name humorous). The lines are not quoted. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Book gate 262 (Cersei VIII, Chapter 36): A Wiki of Ice and Fire cites that chapter for the alias, a jape of the fool Moon Boy. Owner check: whether 262 says the name in speech rather than in Cersei's thoughts; Jaime IV (256, Chapter 30), Cersei VII (258, Chapter 32) and Jaime V (259, Chapter 33) already list him as mentioned, and he first appears, as the new High Septon, in Cersei VI (254, Chapter 28). If 262 is narration only, the book gate moves to the first chapter that says the name aloud, past the stage if need be.",
       "Role: leader of the sparrows at both gates; High Septon from \"Sons of the Harpy\" (episode 44, Cersei's influence) and, in the books, since Cersei VI (254), so the shared step opens at 44 / 262.",
-      "Italian: \"Alto Passero\", Italian Wikipedia's section heading. Drawing: the shared placeholder bust until the drawing child (#1850)."
+      "Italian: \"Alto Passero\", Italian Wikipedia's section heading. Drawing: the shared placeholder bust until the drawing child (#1850).",
+      "Italian: \"Alto Passero\", Italian Wikipedia's section heading.",
+      "Drawing (#1850): a wooden bowl of soup with a ladle and a round loaf. The show has Cersei find him serving soup and bread to the poor, barefoot, in episode 43 (Game of Thrones Wiki, High Sparrow); the books' Cersei VI (Chapter 28, site 254) has him in frayed robes and barefoot, the Faith having sold the High Septon's crown to feed the poor. He keeps no finery as High Septon in either medium, so his High Septon step (44/262) is no drawing stage. The bowl, ladle and loaf are drawn by eye; no frame viewed."
     ]
   },
   "osney-kettleblack": {
@@ -8189,13 +8208,16 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_17",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_39",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_43",
-      "https://iceandfire.fandom.com/wiki/Osney_Kettleblack"
+      "https://iceandfire.fandom.com/wiki/Osney_Kettleblack",
+      "https://iceandfire.fandom.com/wiki/House_Kettleblack"
     ],
     "unverified": [
       "Book gate 243: Cersei IV (Chapter 17): Taena tells Cersei that Dorcas fancies Osney Kettleblack; Cersei sends for him and offers him a white cloak and a lordship for seducing Margaery and killing Jon Snow. The line that names him is not quoted on the page (no scene-level quote seen). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Owner check: Cersei I (229, Chapter 3) has him with his brothers in the Tower of the Hand, and Cersei orders them to dispose of Shae's body; the synopsis names him in narration. If Cersei names him aloud there, the gate is 229.",
       "Imprisoned at 269: Cersei X (Chapter 43), chained and scourged in a cell below the Great Sept. That he is the youngest brother is from Cersei IX (Chapter 39). The show has no Osney; episode 42 only orders the record.",
-      "Italian: Italian Wikipedia's section \"Osney Kettleblack\". Drawing: the shared placeholder bust until #1850."
+      "Italian: Italian Wikipedia's section \"Osney Kettleblack\". Drawing: the shared placeholder bust until #1850.",
+      "Italian: Italian Wikipedia's section \"Osney Kettleblack\".",
+      "Drawing (#1850): the sigil of House Kettleblack, a black kettle (Ice and Fire Wiki, House Kettleblack: \"a black kettle on a red background\"). No page read gives him an object of his own (the Ice and Fire Wiki gives only his looks), so his house stands in, as Taena's does. His imprisonment at 269 is a state of the body and no stage. The kettle's shape is drawn by eye."
     ]
   },
   "aurane-waters": {
@@ -8205,13 +8227,16 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_17",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_36",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_43",
-      "https://iceandfire.fandom.com/wiki/Aurane_Waters"
+      "https://iceandfire.fandom.com/wiki/Aurane_Waters",
+      "https://iceandfire.fandom.com/wiki/House_Velaryon"
     ],
     "unverified": [
       "Book gate 242 (review round 1, moved from 243): Jaime II (Chapter 16): Jaime asks Cersei about the rumour that she plans to name Aurane Waters her master of ships, a spoken question in the synopsis. The line itself is not quoted on the page. Grand admiral at 243: Cersei IV (Chapter 17) seats him on her small council and grants him his dromonds. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Owner check: Cersei III (238, Chapter 12) names him only in Cersei's thoughts at the wedding feast (narration).",
       "Log: a bastard of House Velaryon whose silver hair recalls Prince Rhaegar (Cersei III, 238, Chapter 12), and the master-of-ships rumour with Jaime's advice to name Paxter Redwyne (Jaime II, 242, Chapter 16). His Blackwater past (Ice and Fire Wiki) was dropped in review round 1: no chapter at or before the gate read here tells it. Fled with the royal fleet at 269: Qyburn tells Cersei in Cersei X (Chapter 43).",
-      "Italian: no Italian Wikipedia section; the name stays until the Mondadori form is checked. Drawing: placeholder until #1850."
+      "Italian: no Italian Wikipedia section; the name stays until the Mondadori form is checked. Drawing: placeholder until #1850.",
+      "Italian: no Italian Wikipedia section; the name stays until the Mondadori form is checked.",
+      "Drawing (#1850): a dromond under sail, for the grand admiral Cersei has build a fleet of dromonds (Ice and Fire Wiki, Aurane Waters; Cersei IV, Chapter 17, site 243, the chapter after his gate). His flight with the fleet at 269 is a role and no stage. The ship's lines are drawn by eye."
     ]
   },
   "orton-merryweather": {
@@ -8220,13 +8245,17 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_17",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_39",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_43",
-      "https://iceandfire.fandom.com/wiki/Orton_Merryweather"
+      "https://iceandfire.fandom.com/wiki/Orton_Merryweather",
+      "https://iceandfire.fandom.com/wiki/House_Merryweather",
+      "https://awoiaf.westeros.org/index.php/Orton_Merryweather"
     ],
     "unverified": [
       "Book gate 243: Cersei IV (Chapter 17): the small council where Cersei seats him as justiciar, her master of laws. The line that names him is not quoted on the page (no scene-level quote seen). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Owner check: Jaime II (242, Chapter 16) has Cersei tell Jaime she may make Taena's husband Hand, without his name in the synopsis.",
       "Steps: Hand of the King at 265 (Cersei IX, Chapter 39, the dinner with the Blue Bard); former Hand, fled from court at 269 (Cersei X, Chapter 43: Qyburn says Lord Orton and Taena have fled to Longtable). That he came with the Tyrells is from the Ice and Fire Wiki's Taena page.",
-      "Italian: Italian Wikipedia's section \"Orton Merryweather\". Drawing: placeholder until #1850."
+      "Italian: Italian Wikipedia's section \"Orton Merryweather\". Drawing: placeholder until #1850.",
+      "Italian: Italian Wikipedia's section \"Orton Merryweather\".",
+      "Drawing (#1850): the standard of House Merryweather, its horn of plenty on a hanging banner (Ice and Fire Wiki, House Merryweather). No page read gives him an object of his own (A Wiki of Ice and Fire's Orton Merryweather page gives only his nose and hair), so his house stands in; his wife's drawing is the same horn lying on the ground. His Hand step (265) and his flight (269) are roles and no stage."
     ]
   },
   "harys-swyft": {
@@ -8235,12 +8264,15 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_32",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_39",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_43",
-      "https://iceandfire.fandom.com/wiki/Harys_Swyft"
+      "https://iceandfire.fandom.com/wiki/Harys_Swyft",
+      "https://iceandfire.fandom.com/wiki/House_Swyft"
     ],
     "unverified": [
       "Book gate 243: Cersei IV (Chapter 17): the small council where he sits as Cersei's Hand, chosen as her uncle Kevan's father-in-law. The line that names him is not quoted on the page (no scene-level quote seen). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Steps: lord treasurer at 265 (Cersei IX, Chapter 39); governing the realm with Pycelle at 269 (Cersei X, Chapter 43, from Qyburn).",
-      "Italian: \"Harys Swift\", Italian Wikipedia's section heading (its prose spells Swyft); the Mondadori form is not checked. Drawing: placeholder until #1850."
+      "Italian: \"Harys Swift\", Italian Wikipedia's section heading (its prose spells Swyft); the Mondadori form is not checked. Drawing: placeholder until #1850.",
+      "Italian: \"Harys Swift\", Italian Wikipedia's section heading (its prose spells Swyft); the Mondadori form is not checked.",
+      "Drawing (#1850): the bantam rooster of House Swyft (Ice and Fire Wiki, House Swyft: \"a blue bantam rooster on a yellow field\"), standing, no face. No page read gives him an object of his own, so his house stands in. His later roles (265, 269) are no stage."
     ]
   },
   "gyles-rosby": {
@@ -8248,12 +8280,17 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_7",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_36",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_39",
-      "https://iceandfire.fandom.com/wiki/Gyles_Rosby"
+      "https://iceandfire.fandom.com/wiki/Gyles_Rosby",
+      "https://awoiaf.westeros.org/index.php/Gyles_Rosby",
+      "https://iceandfire.fandom.com/wiki/House_Rosby"
     ],
     "unverified": [
       "Book gate 233: Cersei II (Chapter 7): Cersei tells Mace Tyrell that Gyles Rosby has already accepted the post of master of coin, then rides back to the Red Keep with him and asks him. The line that names him is not quoted on the page (no scene-level quote seen). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Death at 265: Pycelle warns he may not live long in Cersei VIII (262, Chapter 36); Cersei IX (Chapter 39) opens with Cersei blaming Pycelle for his death. 'Sickly' is from the Ice and Fire Wiki (alias the Cougher).",
-      "Italian: no Italian Wikipedia section. Drawing: placeholder until #1850."
+      "Italian: no Italian Wikipedia section. Drawing: placeholder until #1850.",
+      "Italian: no Italian Wikipedia section.",
+      "Drawing (#1850): the square of red silk he coughs into, laid over a stack of coins for his post of master of coin, with one coin beside it. A Wiki of Ice and Fire's Gyles Rosby page cites A Feast for Crows Chapter 7 (Cersei II, his gate chapter) for \"a square of red silk\". Stage at 46/265, his death, books only: the stack fallen and the silk dropped flat among loose coins. How he dies is not drawn. Books not viewed.",
+      "Drawing (#1850): the square of red silk he coughs into is taken from A Wiki of Ice and Fire’s Gyles Rosby page as citing Cersei II (Chapter 7); that page is not in the cache, and neither the cached Chapter 7 synopsis nor the Ice and Fire Wiki’s Gyles Rosby page names the silk. Owner check: confirm the silk against the book."
     ]
   },
   "falyse-stokeworth": {
@@ -8263,12 +8300,15 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_32",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_36",
       "https://awoiaf.westeros.org/index.php/Lollys_Stokeworth",
-      "https://iceandfire.fandom.com/wiki/Falyse_Stokeworth"
+      "https://iceandfire.fandom.com/wiki/Falyse_Stokeworth",
+      "https://iceandfire.fandom.com/wiki/House_Stokeworth"
     ],
     "unverified": [
       "Book gate 250 (review round 1, moved from 233): Cersei V (Chapter 24): Cersei's dinner guests are \"Falyse Stokeworth and her husband, Balman Byrch\"; she brings word of Lady Tanda's broken hip and tells of Rosby's refused hospitality and the ruffians on the road. The line that names her is not quoted on the page. Owner check: Cersei II (233, Chapter 7) has her speak first at Tywin's funeral, asking that Lollys's child be named Tywin, but its synopsis only narrates her. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Imprisoned at 258: Cersei VII (Chapter 32), Cersei hands her to Qyburn for the black cells. Her death is told only in A Dance with Dragons' appendix (A Wiki of Ice and Fire, Lollys Stokeworth), so no step tells it.",
-      "Italian: Italian Wikipedia's section \"Falyse Stokeworth\". Drawing: placeholder until #1850."
+      "Italian: Italian Wikipedia's section \"Falyse Stokeworth\". Drawing: placeholder until #1850.",
+      "Italian: Italian Wikipedia's section \"Falyse Stokeworth\".",
+      "Drawing (#1850): the sigil of House Stokeworth, a white lamb holding a golden goblet (Ice and Fire Wiki, House Stokeworth), standing, no face. No page read gives her an object of her own, so her house stands in. Her imprisonment at 258 is a state of the body and no stage; her death is told only in an appendix of A Dance with Dragons and is not drawn."
     ]
   },
   "balman-byrch": {
@@ -8276,13 +8316,16 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_7",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_24",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_32",
-      "https://iceandfire.fandom.com/wiki/Balman_Byrch"
+      "https://iceandfire.fandom.com/wiki/Balman_Byrch",
+      "https://iceandfire.fandom.com/wiki/House_Byrch"
     ],
     "unverified": [
       "Book gate 250: Cersei V (Chapter 24): Cersei's dinner guests are Falyse Stokeworth and her husband, Balman Byrch; he takes her hint that Bronn should be dealt with. The line that names him is not quoted on the page (no scene-level quote seen). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Owner check: Cersei II (233, Chapter 7) lists him as appearing, with no scene of his own in the synopsis.",
       "Death at 258: Falyse tells Cersei that Bronn killed him in single combat (Cersei VII, Chapter 32). Bronn as Lollys's husband: A Wiki of Ice and Fire, Lollys Stokeworth.",
-      "Italian: no Italian Wikipedia section. Drawing: placeholder until #1850."
+      "Italian: no Italian Wikipedia section. Drawing: placeholder until #1850.",
+      "Italian: no Italian Wikipedia section.",
+      "Drawing (#1850): the arms of House Byrch on a heater shield, \"quarterly, gyronny white and black, a silver axe on green\" (Ice and Fire Wiki, House Byrch). No page read gives him an object of his own, so his house stands in. Stage at 44/258, his death, books only: the shield fallen flat on its back. Falyse tells Cersei that Bronn beat him in single combat (Cersei VII, Chapter 32); how the fight went is not drawn."
     ]
   },
   "blue-bard": {
@@ -8290,12 +8333,15 @@
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_12",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_28",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_39",
-      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_43"
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_43",
+      "https://awoiaf.westeros.org/index.php/Blue_Bard"
     ],
     "unverified": [
       "Book gate 265: Cersei IX (Chapter 39): Cersei asks Taena and her husband to bring the Blue Bard to dinner, accuses him of bedding Margaery and has Qyburn break him in the black cells. The line that names him is not quoted on the page (no scene-level quote seen). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and Appearing lists, show facts from the Game of Thrones Wiki.",
       "Owner checks: Cersei III (238, Chapter 12) and Cersei VI (254, Chapter 28) list him as appearing, with no scene of his own.",
-      "Italian: \"Bardo Blu\" renders the epithet; no Italian Wikipedia section, Mondadori form not checked. Drawing: placeholder until #1850."
+      "Italian: \"Bardo Blu\" renders the epithet; no Italian Wikipedia section, Mondadori form not checked. Drawing: placeholder until #1850.",
+      "Italian: \"Bardo Blu\" renders the epithet; no Italian Wikipedia section, Mondadori form not checked.",
+      "Drawing (#1850): his lute leaning beside a pair of tall calfskin boots. A Wiki of Ice and Fire's Blue Bard page, citing Cersei IX (Chapter 39, his gate chapter): he dresses all in blue, \"blue calfskin boots\" among it, and plays a lute; Cersei smashes him in the face with it in the same chapter (the chapter synopsis), which the drawing leaves whole. He opens imprisoned, a state of the body."
     ]
   },
   "doran-martell": {
@@ -8746,6 +8792,239 @@
       "Italian: Daven Lannister (Italian Wikipedia, Casa Lannister). Drawing: placeholder until #1857.",
       "His log’s hair line paraphrases Chapter 33, quoted on A Wiki of Ice and Fire’s Daven Lannister page: the vow was made, and the Young Wolf robbed him of the vengeance; Daven keeps the hair by choice. The Italian log text is mine.",
       "Stage 5 (#1849): the Italian texts (the summary, roles and affiliation) are mine, unchecked against the dub or the Mondadori edition."
+    ]
+  },
+  "house-of-black-and-white": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/House_of_Black_and_White",
+      "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White",
+      "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White/Appearances",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_6",
+      "https://gameofthrones.fandom.com/it/wiki/Casa_del_Bianco_e_del_Nero"
+    ],
+    "unverified": [
+      "Show gate 42 (#1838): Ternesio Terys to Arya, \"The House of Black and White.\" (Game of Thrones Wiki, House of Black and White, quote attributed to the episode). Neither the episodes nor the books were viewed.",
+      "Book gate 232 (Arya I): Yorko rows Arya to the quay before the temple, and the kindly man tells her the House of Black and White is a place of peace (A Wiki of Ice and Fire, Chapter 6, synopsis: a paraphrase of his line, owner check).",
+      "Italian \"Casa del Bianco e del Nero\": the Italian Game of Thrones Wiki page; the dub form is unchecked.",
+      "Form \"order\": the temple is the Faceless Men's house; no form \"temple\" exists, and \"sept\" is the Faith's word. Drawing: a stone temple under a pitched roof with steps to the water, drawn by eye from the wikis' descriptions; the door's colours are not drawn. Grade B."
+    ]
+  },
+  "water-gardens": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Water_Gardens",
+      "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_2",
+      "https://gameofthrones.fandom.com/it/wiki/Giardini_dell%27Acqua"
+    ],
+    "unverified": [
+      "Show gate 42 (#1838): Ellaria to the prince, \"you sit here in the Water Gardens\" (Game of Thrones Wiki, Water Gardens, quote). The show named it first in \"First of His Name\" (35); no chapter of the fourth stage did. Neither the episodes nor the books were viewed.",
+      "Book gate 228 (The Captain of the Guards): the chapter is set there, the name in Areo Hotah's narration (A Wiki of Ice and Fire, Chapter 2, Place row and synopsis; owner check).",
+      "Log: the show's visitor is Ellaria, the books' Obara; the log names neither, and names no Doran, whose show gate is 44.",
+      "nameSaidAt 35: Oberyn's story at 35 in season-3.chronicle.ts names the gardens.",
+      "Italian \"Giardini dell'Acqua\": the Italian Game of Thrones Wiki page. Drawing: arches over pools, drawn by eye; grade B.",
+      "Log (review round 1): says only that the visitor comes here to the prince, not that he spends his days here, so Sunspear's log (\"where Prince Doran Martell lives\") holds beside it in both media."
+    ]
+  },
+  "hardhome": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Hardhome",
+      "https://gameofthrones.fandom.com/wiki/Hardhome_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Hardhome_(episode)/Appearances",
+      "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
+      "https://gameofthrones.fandom.com/wiki/Tormund",
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Aspra_Dimora"
+    ],
+    "unverified": [
+      "Show only (#1838): the visit in \"Hardhome\" (48). \"Kill the Boy\" (45) has Tormund tell Jon the free folk are at Hardhome (episode synopsis, a paraphrase; no quote found names it in 45 or 48), so the gate takes the safe later episode; 45 is an owner check. Neither the episodes nor the books were viewed.",
+      "The books never visit it in the stage; Jon XIII of A Dance with Dragons (site 341), which episode 48 adapts, only orders it, and nothing from that book is told.",
+      "Italian \"Aspra Dimora\": Italian Wikipedia's section; the dub form is unchecked. Drawing: huts behind a log palisade on a beach, drawn by eye from the episode page; grade B."
+    ]
+  },
+  "castle-stokeworth": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Castle_Stokeworth",
+      "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White",
+      "https://gameofthrones.fandom.com/it/wiki/Stokeworth",
+      "https://gameofthrones.fandom.com/wiki/Tanda_Stokeworth",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_7",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_24"
+    ],
+    "unverified": [
+      "Show gate 42 (#1838): the first scene there, in \"The House of Black and White\", Lollys to Bronn: \"We won't get to live at Stokeworth\" (Game of Thrones Wiki, Tanda Stokeworth, quote). The show named the castle in \"Mockingbird\" (37), before the stage. Neither the episodes nor the books were viewed.",
+      "Show only: the books set no scene there, and no synopsis of the stage names it. A Wiki of Ice and Fire lists Stokeworth only under the places mentioned in Cersei II (233) and Cersei V (250), which is not a naming. Owner check: the chapter text may name it. Cersei V (250), whose talk of Bronn and the Stokeworths episode 42 adapts, only orders it.",
+      "Log: true at the end of the episode's scene, where Jaime tells Bronn the match is off: it says only that the lady's younger daughter was promised to Bronn, and names no Lollys, whose record is the books' alone.",
+      "Italian \"Castel Stokeworth\": the Italian Game of Thrones Wiki (\"detto anche Castel Stokeworth\"); the dub form is unchecked. Drawing: a keep with corner towers, drawn by eye; grade B."
+    ]
+  },
+  "pebbleton": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_1",
+      "https://gameofthrones.fandom.com/it/wiki/Pebbleton"
+    ],
+    "unverified": [
+      "Book gate 227 (The Prophet, #1838): Aeron preaches there (A Wiki of Ice and Fire, Chapter 1, Place row and synopsis: his narration, owner check). Neither the episodes nor the books were viewed.",
+      "Books only: the show sets no scene there in season 5; episode 41 only orders the record.",
+      "Italian \"Pebbleton\": the Italian Game of Thrones Wiki keeps the English name; the Mondadori form is unchecked. Drawing by eye; grade B.",
+      "Italian \"Grande Wyk\" in the summary: chosen, the form of the Italian Game of Thrones Wiki and Italian Wikipedia's Iron Islands section; the Mondadori form is unchecked."
+    ]
+  },
+  "hammerhorn": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_1",
+      "https://gameofthrones.fandom.com/wiki/Hammerhorn",
+      "https://gameofthrones.fandom.com/it/wiki/Hammerhorn"
+    ],
+    "unverified": [
+      "Book gate 227 (The Prophet, #1838): Aeron is brought to Lord Goodbrother's hall (A Wiki of Ice and Fire, Chapter 1, Place row and synopsis: his narration, owner check). Neither the episodes nor the books were viewed.",
+      "Books only: the show sets no scene there in season 5; episode 41 only orders the record.",
+      "Log: names no Euron, whose record is not filed; \"Buonfratello\" is the Italian Game of Thrones Wiki's form. Italian \"Hammerhorn\" kept there; the Mondadori form is unchecked. Drawing by eye from the Italian wiki's description (a squat square castle on a cliff, mine mouths below); grade B.",
+      "Italian \"Grande Wyk\" in the summary: chosen, as for Pebbleton; the Mondadori form is unchecked."
+    ]
+  },
+  "old-wyk": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_1",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_18",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_19",
+      "https://gameofthrones.fandom.com/wiki/Old_Wyk",
+      "https://gameofthrones.fandom.com/it/wiki/Vecchia_Wyk",
+      "https://gameofthrones.fandom.com/it/wiki/Collina_di_Nagga"
+    ],
+    "unverified": [
+      "Book gate 227 (The Prophet, #1838): Aeron's sermon calls every captain to Nagga's Hill on Old Wyk (A Wiki of Ice and Fire, Chapter 1, synopsis: a paraphrase of the call, owner check). The kingsmoot visit is The Drowned Man (245). Neither the episodes nor the books were viewed.",
+      "Books only in the stage: the show holds the kingsmoot in season 6, past the stage, and its later threshold waits for stage 6. Episode 41 orders the record, 42 the visit.",
+      "Italian \"Vecchia Wyk\" (the Italian Game of Thrones Wiki and Italian Wikipedia's Iron Islands section) and \"Acclamazione di Re\" (the Italian Game of Thrones Wiki); the Mondadori forms are unchecked. Drawing: the sea dragon's ribs on the hill, from the Italian wiki's Collina di Nagga page; grade B."
+    ]
+  },
+  "ten-towers": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_1",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_11",
+      "https://gameofthrones.fandom.com/wiki/Ten_Towers",
+      "https://gameofthrones.fandom.com/it/wiki/Dieci_Torri"
+    ],
+    "unverified": [
+      "Book gate 237 (The Kraken's Daughter, #1838): Asha at Ten Towers, Rodrik offers to give her the castle (A Wiki of Ice and Fire, Chapter 11, synopsis: a paraphrase). Owner check: The Prophet (227) lists it among the places mentioned only. Neither the episodes nor the books were viewed.",
+      "Books only: the show sets no scene there in season 5; episode 42 only orders the record.",
+      "Italian \"Dieci Torri\": the Italian Game of Thrones Wiki. Drawing by eye; grade B."
+    ]
+  },
+  "duskendale": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_4",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_9",
+      "https://gameofthrones.fandom.com/wiki/Duskendale",
+      "https://gameofthrones.fandom.com/it/wiki/Duskendale"
+    ],
+    "unverified": [
+      "Book gate 230 (Brienne I, #1838): the hedge knights agree to ride with Brienne to Duskendale (A Wiki of Ice and Fire, Chapter 4, synopsis: a paraphrase; owner check). Visit: Brienne II (235). Neither the episodes nor the books were viewed.",
+      "Books only: the show sets no scene there in season 5; episode 43 only orders the record. The visit is ordered at 44.",
+      "nameSaidAt 26: the stories of Robett Glover's capture near Duskendale ordered at 26 (season-1 and season-3 chronicles) name it.",
+      "Italian \"Duskendale\": the Italian Game of Thrones Wiki and Italian Wikipedia keep the name. Drawing: the Dun Fort over the harbour, by eye; grade B."
+    ]
+  },
+  "the-whispers": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_14",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_20",
+      "https://gameofthrones.fandom.com/wiki/Whispers",
+      "https://gameofthrones.fandom.com/it/wiki/Sussurri"
+    ],
+    "unverified": [
+      "Book gate 240 (Brienne III, #1838): Nimble Dick warns Brienne of the Whispers (A Wiki of Ice and Fire, Chapter 14, synopsis: a paraphrase of his warning, owner check). Visit: Brienne IV (246). Neither the episodes nor the books were viewed.",
+      "Books only: the show sets no scene there in season 5; episode 43 only orders the record. The visit is ordered at 44.",
+      "Visit: \"Brave Companions\" / \"Bravi Camerati\" for the Bloody Mummers, as the series already writes them.",
+      "commonWord: the Italian \"Sussurri\" is an ordinary word and part of \"Bosco dei Sussurri\".",
+      "Italian \"Sussurri\" and \"Punta della Chela Spezzata\": the Italian Game of Thrones Wiki. Drawing by eye; grade B."
+    ]
+  },
+  "shandystone": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_21",
+      "https://gameofthrones.fandom.com/wiki/Shandystone",
+      "https://gameofthrones.fandom.com/it/wiki/Arianne_Martell"
+    ],
+    "unverified": [
+      "Book gate 247 (The Queenmaker, #1838): Arianne's party waits at the well (A Wiki of Ice and Fire, Chapter 21, Place row and synopsis: her narration, owner check). Neither the episodes nor the books were viewed.",
+      "Books only: the show sets no scene there in season 5; episode 42 only orders the record.",
+      "Italian \"Shandystone\": the Italian Game of Thrones Wiki's Arianne Martell page keeps it; the Mondadori form is unchecked. Drawing by eye; grade B."
+    ]
+  },
+  "greenblood": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_2",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_21"
+    ],
+    "unverified": [
+      "Book gate 247 (The Queenmaker, #1838): Myrcella asks Garin why they call him \"an orphan of the Greenblood\" (A Wiki of Ice and Fire, Chapter 21, synopsis). Owner check: The Captain of the Guards (228) lists it among the places mentioned only. Neither the episodes nor the books were viewed.",
+      "Books only: the show sets no scene there in season 5; episode 42 only orders the record.",
+      "Italian \"Sangue Verde\": the form of Italian Wikipedia's Personaggi page (its Dalt entry), as the Dorne group used it. Drawing by eye; grade B."
+    ]
+  },
+  "hayford": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_27",
+      "https://gameofthrones.fandom.com/wiki/Hayford",
+      "https://gameofthrones.fandom.com/it/wiki/Hayford"
+    ],
+    "unverified": [
+      "Book gate 253 (Jaime III, #1838): the host guests at Castle Hayford on its first night (A Wiki of Ice and Fire, Chapter 27, Place row and synopsis: his narration, owner check). Neither the episodes nor the books were viewed.",
+      "Books only: the show sets no scene there in season 5; episode 42 only orders the record.",
+      "Italian \"Hayford\": the Italian Game of Thrones Wiki. Drawing: a generic keep, by eye; grade B."
+    ]
+  },
+  "shield-islands": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_29",
+      "https://gameofthrones.fandom.com/wiki/Shield_Islands",
+      "https://gameofthrones.fandom.com/it/wiki/Isole_Scudo"
+    ],
+    "unverified": [
+      "Book gate 255 (The Reaver, #1838): the fleet takes the islands (A Wiki of Ice and Fire, Chapter 29, Place row and synopsis: Victarion's narration, owner check). Neither the episodes nor the books were viewed.",
+      "Books only: no season-5 episode adapts the chapter; episode 44, which adapts chapters 28 and 32, only orders the record.",
+      "Italian \"Isole Scudo\": the Italian Game of Thrones Wiki. Drawing: watchtowers and beacon fires from its description; grade B."
+    ]
+  },
+  "quiet-isle": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_12",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_25",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_31",
+      "https://gameofthrones.fandom.com/wiki/Quiet_Isle",
+      "https://gameofthrones.fandom.com/it/wiki/Confratello_Anziano"
+    ],
+    "unverified": [
+      "Book gate 251 (Brienne V, #1838): Septon Meribald speaks of the broken men on their way to the Quiet Isle (A Wiki of Ice and Fire, Chapter 25, synopsis: a paraphrase; owner check). Owner check: Cersei III (238) lists it among the places mentioned only. Visit: Brienne VI (257). Neither the episodes nor the books were viewed.",
+      "Books only in the stage: the show reaches it in season 6, past the stage. Episode 43 orders the record, 44 the visit.",
+      "Italian \"Isola Silenziosa\" and \"Confratello Anziano\": the Italian Game of Thrones Wiki. Drawing: terraced fields, a sept and a windmill, by eye; grade B.",
+      "Italian \"Baia dei Granchi\" in the summary: chosen, the books' usual Italian form, not read on a cited page; unchecked."
+    ]
+  },
+  "rhoyne": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Rhoyne",
+      "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_21",
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Rhoyne"
+    ],
+    "unverified": [
+      "Show gate 45 (#1838): Tyrion asks Jorah, \"Not the Rhoyne?\" (Game of Thrones Wiki, Kill the Boy, quoted in its notes; the Rhoyne page says he names it). In \"High Sparrow\" (43) Tyrion relieves himself into the river from the Long Bridge, unnamed. Neither the episodes nor the books were viewed.",
+      "Book gate 247 (The Queenmaker): Garin tells Myrcella of the \"mother\" river his people mourn, the Rhoyne (A Wiki of Ice and Fire, Chapter 21, synopsis: a paraphrase, owner check).",
+      "Named only; filedHere empty.",
+      "Italian \"Rhoyne\": Italian Wikipedia's section; the dub form is unchecked. Drawing: a wide river with a boat, by eye; grade B."
+    ]
+  },
+  "sows-horn": {
+    "sources": [
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_27",
+      "https://gameofthrones.fandom.com/wiki/Sow%27s_Horn",
+      "https://gameofthrones.fandom.com/it/wiki/Casa_Hogg"
+    ],
+    "unverified": [
+      "Book gate 253 (Jaime III, #1838, review round 1): the chapter's Place row lists Sow's Horn, and its synopsis has the company visit it and meet Ser Roger Hogg (A Wiki of Ice and Fire, Chapter 27: Jaime's narration, owner check). Neither the episodes nor the books were viewed.",
+      "Books only: no season-5 episode names it; the Game of Thrones Wiki has it only marked on a map in \"The Mountain and the Viper\" (season 4), not a naming. Episode 42, which adapts Jaime III, only orders it.",
+      "Region: the chapter page files it under the Crownlands, as do the Game of Thrones Wiki and the Italian Game of Thrones Wiki (near the Riverlands border), so its point is in the western Crownlands. Summary and landmark: a small seat, a thick-walled tower over a village (the Game of Thrones Wiki's In the books note).",
+      "Italian \"Corno di Scrofa\": the Italian Game of Thrones Wiki's Casa Hogg page; the Mondadori form is unchecked. Drawing by eye; grade B."
     ]
   }
 }

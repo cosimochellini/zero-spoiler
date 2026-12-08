@@ -504,6 +504,20 @@ export const SEASON_4_PLACES: Record<
       en: 'It is the seat of the princes of Dorne, where Prince Doran Martell lives.',
     },
     filedHere: [],
+    // #1838: the first visit, the books' alone, The Captain of the Guards
+    // (site chapter 228). The show's Doran stays at the Water Gardens in
+    // season 5; episode 42, which adapts the chapter, only orders it.
+    visits: [
+      {
+        episode: 42,
+        chapter: 228,
+        source: 'chapter',
+        value: {
+          it: 'Il principe Doran torna qui dai Giardini dell’Acqua e fa rinchiudere le Serpi delle Sabbie in una torre.',
+          en: 'Prince Doran comes back here from the Water Gardens and has the Sand Snakes locked up in a tower.',
+        },
+      },
+    ],
   },
   naath: {
     form: 'island',
