@@ -41951,6 +41951,66 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26993",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26993",
       "contentSha256": "57c320e21677fdb0cee659e7f01febfe96105cc5c93960829861022a07ddc2c0"
+    },
+    "iaf-en-House_Kettleblack-27434.json": {
+      "locale": "en",
+      "title": "House Kettleblack",
+      "revision": 27434,
+      "revisionDate": "2025-05-15T19:11:38Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Kettleblack",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27434",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27434",
+      "contentSha256": "6e4de37b95327093167837576982bbcc8ea85694a5fc43bfd25d79f8a1430c8f"
+    },
+    "iaf-en-House_Velaryon-21850.json": {
+      "locale": "en",
+      "title": "House Velaryon",
+      "revision": 21850,
+      "revisionDate": "2018-03-14T22:55:21Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Velaryon",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=21850",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=21850",
+      "contentSha256": "484f50cd86790af54af43bc5bb5ba5d872492cd60c287eebc1237f4fdb9846fd"
+    },
+    "iaf-en-House_Swyft-19516.json": {
+      "locale": "en",
+      "title": "House Swyft",
+      "revision": 19516,
+      "revisionDate": "2017-09-07T09:24:34Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Swyft",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=19516",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=19516",
+      "contentSha256": "def67e33e50915e1e40e554032d4fa73ef2e2cb61c223a56f4c15c0a5cc1583d"
+    },
+    "iaf-en-House_Rosby-21482.json": {
+      "locale": "en",
+      "title": "House Rosby",
+      "revision": 21482,
+      "revisionDate": "2018-03-02T11:06:59Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Rosby",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=21482",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=21482",
+      "contentSha256": "394f00a5bfe112b44e18060cfc96b9d0d863779c7cbc89793233c50556496647"
+    },
+    "iaf-en-House_Stokeworth-26130.json": {
+      "locale": "en",
+      "title": "House Stokeworth",
+      "revision": 26130,
+      "revisionDate": "2022-10-21T22:51:20Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Stokeworth",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26130",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26130",
+      "contentSha256": "1c7e9ae2747a762f3fa7bbf9b7b5375015e9ae34bb5b9c9c800d1d302fc5d209"
+    },
+    "iaf-en-House_Byrch-22151.json": {
+      "locale": "en",
+      "title": "House Byrch",
+      "revision": 22151,
+      "revisionDate": "2018-07-09T18:59:34Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Byrch",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=22151",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=22151",
+      "contentSha256": "2254c11efa0d5497f469cc0dfc477d621e94feb4b88c5f83a30c22dd7ef12a51"
     }
   }
 }

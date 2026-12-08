@@ -956,6 +956,35 @@ export const southRedrawn: Redrawings = {
     },
   ],
   'cersei-lannister': [
+    // The crown set down on the floor, its lions gone soft, a long lock of
+    // her golden hair cut and lying before it with the shears that cut it,
+    // the accent moved to the lock: the septas crop her hair before her
+    // walk of atonement in "Mother's Mercy" (episode 50), where a septa
+    // cuts it with shears. The books shave her head for the walk in Cersei
+    // II of A Dance with Dragons (chapter 337), the pair her release step
+    // keeps; the show's shears and cropped hair are drawn. Her captivity
+    // from 47/269 is a state of the body and changes nothing (#1850).
+    {
+      episode: 50,
+      chapter: 337,
+      value: [
+        ...moved(softened(CROWN), 'translate(50 45) scale(0.72)'),
+        {
+          d: 'M6 146 Q14 124 32 128 Q46 132 52 120 Q56 112 64 110',
+          role: 'accent',
+        },
+        {
+          d: 'M10 148 Q20 132 34 136 Q50 140 58 126 M16 150 Q28 140 40 142 Q54 144 62 134',
+          role: 'soft',
+        },
+        { d: 'M6 146 Q10 150 16 150', role: 'soft' },
+        {
+          d: `${circle(30, 160, 4)} ${circle(44, 162, 4)} M33 157 L70 140 M47 159 L72 148`,
+        },
+        { d: 'M4 150 H156', role: 'ambient', dashed: true },
+        shadow(108, 156, 36),
+      ],
+    },
     // The crown fallen on its side among stones, the lions gone out and the
     // band taking the accent: she dies under the Red Keep as it falls, in
     // "The Bells" (episode 72). The show's alone (the books leave her

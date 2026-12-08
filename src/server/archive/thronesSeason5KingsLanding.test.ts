@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { recordIn, sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -27,7 +29,7 @@ type Unit = 'chapter' | 'episode'
 const RECORDS: {
   chapter: number
   episode: number
-  id: string
+  id: keyof typeof DRAWINGS
   opens?: CharacterStatus
   source?: Unit
 }[] = [
@@ -506,3 +508,113 @@ describe('the season’s leads', () => {
     )
   })
 })
+
+/**
+ * Every stage the group's drawing child adds (#1850), with the medium the
+ * engine reads it in; `stage` is its index among the record's stages.
+ * Gyles's and Balman's deaths are the books' alone, as their records are.
+ * Cersei's walk keeps the pair of her release step, so a book reader meets
+ * it only in A Dance with Dragons; the season-1 table, which filed her,
+ * walks every stage of hers (`thronesSeason1.test.ts`).
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  source?: Unit
+  stage?: number
+}[] = [
+  { id: 'gyles-rosby', episode: 46, chapter: 265, source: 'chapter' },
+  { id: 'balman-byrch', episode: 44, chapter: 258, source: 'chapter' },
+  { id: 'cersei-lannister', episode: 50, chapter: 337 },
+]
+
+/** The records with a stage in `STAGES`. */
+const STAGED = new Set(STAGES.map(({ id }) => id))
+
+interface StageOfResult {
+  previous: unknown
+  stage: (typeof REDRAWINGS)[string][number] | undefined
+}
+
+/** A record's stage by its index, and the drawing just before it. */
+function stageOf(id: keyof typeof DRAWINGS, index: number): StageOfResult {
+  const stages = REDRAWINGS[id] ?? []
+
+  return {
+    previous: stages[index - 1]?.value ?? DRAWINGS[id],
+    stage: stages[index],
+  }
+}
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1850).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([other, strokes]) => other !== id && strokes === DRAWINGS[id])
+      .map(([other]) => other)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  it.each(RECORDS.filter(({ id }) => !STAGED.has(id)))(
+    'keeps $id’s drawing to the end of the books',
+    ({ id }) => {
+      const reached = reader('chapter', archive.series.chapterCeiling)
+
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(recordIn(archive, id), reached).strokes).toStrictEqual(
+        DRAWINGS[id],
+      )
+    },
+  )
+
+  it('keeps Cersei’s walk from a book reader at the stage’s edge', () => {
+    const cersei = recordIn(archive, 'cersei-lannister')
+
+    expect(
+      drawingOf(cersei, reader('chapter', EDGE.chapter)).strokes,
+    ).toStrictEqual(DRAWINGS['cersei-lannister'])
+  })
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({
+      ...stage,
+      ...side,
+      index: stage.stage ?? 0,
+    })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, index, before, reached }) => {
+    it('at its pin, not one before', () => {
+      const owner = recordIn(archive, id)
+      const { previous, stage } = stageOf(id, index)
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, before, 'en')).strokes,
+      ).toStrictEqual(previous)
+      expect(
+        drawingOf(owner, readerFor(archive, reached, 'en')).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)
+
+describe.each(STAGES.filter(({ source }) => source !== undefined))(
+  '$id’s stage at $episode/$chapter',
+  ({ id }) => {
+    it('never reaches a reader of the other medium', () => {
+      // A books-only record has no page for a show reader at all.
+      expect(
+        characterPage(id, reader('episode', archive.series.episodeCeiling)),
+      ).toBeUndefined()
+    })
+  },
+)
