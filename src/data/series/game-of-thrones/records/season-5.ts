@@ -65,8 +65,8 @@ export const season5: ThronesSaga = {
         en: 'Knight in Petyr Baelish’s service',
       },
       log: {
-        it: 'Serve Petyr Baelish. Alle Dita allontana da Sansa il cantastorie Marillion, ubriaco. Al Nido dell’Aquila Petyr dice a Sansa che ser Lothor sa chi è lei davvero, e che Lothor e Oswell Kettleblack si sorvegliano a vicenda per conto di Petyr. Su richiesta di Sansa, Lothor chiude il giovane lord Robert nella stanza del ragazzo per la notte.',
-        en: 'He serves Petyr Baelish. In the Fingers he drives the drunken singer Marillion away from Sansa. At the Eyrie Petyr tells Sansa that Ser Lothor knows who she really is, and that Lothor and Oswell Kettleblack watch each other for Petyr. At Sansa’s request, Lothor shuts young Lord Robert in the boy’s own room for the night.',
+        it: 'Serve Petyr Baelish. Alle Dita, Lothor allontana da Sansa il cantastorie Marillion, ubriaco. Al Nido dell’Aquila Petyr dice a Sansa che ser Lothor sa chi è lei davvero, e che Lothor e Oswell Kettleblack si sorvegliano a vicenda per conto di Petyr. Su richiesta di Sansa, Lothor chiude il giovane lord Robert nella stanza del ragazzo per la notte.',
+        en: 'He serves Petyr Baelish. In the Fingers, Lothor drives the drunken singer Marillion away from Sansa. At the Eyrie Petyr tells Sansa that Ser Lothor knows who she really is, and that Lothor and Oswell Kettleblack watch each other for Petyr. At Sansa’s request, Lothor shuts young Lord Robert in the boy’s own room for the night.',
       },
       status: [
         { episode: 41, chapter: 236, source: 'chapter', value: 'alive' },
