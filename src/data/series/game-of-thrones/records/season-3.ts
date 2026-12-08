@@ -39,7 +39,27 @@ export const season3: ThronesSaga = {
     // citing Chapter 27).
     'missandei': {
       relationships: season3Relationships.missandei,
-      role: { it: 'Interprete di Daenerys', en: 'Daenerys’s interpreter' },
+      role: [
+        {
+          episode: 23,
+          chapter: 171,
+          value: { it: 'Interprete di Daenerys', en: 'Daenerys’s interpreter' },
+        },
+        // #1847, show only: Daario leaves her to help run Meereen while he
+        // and Jorah search for Daenerys, in "Mother's Mercy" (episode 50;
+        // Game of Thrones Wiki, the episode and Missandei). The Queensguard
+        // of A Dance with Dragons (site chapter 327), which the episode
+        // adapts, only orders it.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Interprete di Daenerys, aiuta a governare Meereen in assenza della regina',
+            en: 'Daenerys’s interpreter, helping run Meereen in the queen’s absence',
+          },
+        },
+      ],
       log: {
         it: 'Traduce per lo schiavista che vende gli Immacolati a Daenerys, e ne addolcisce gli insulti. Daenerys la ottiene dal suo padrone nell’accordo e la prende al suo servizio. Quando le chiede il nome e la avverte dei pericoli che correrà, lei risponde “Valar morghulis”.',
         en: 'She translates for the slaver who sells the Unsullied to Daenerys, and softens his insults. Daenerys gets her from her master as part of the deal and takes her into her service. When Daenerys asks her name and warns her of the dangers ahead, she answers “Valar morghulis”.',
@@ -82,7 +102,28 @@ export const season3: ThronesSaga = {
     },
     'grey-worm': {
       relationships: season3Relationships['grey-worm'],
-      role: { it: 'Ufficiale degli Immacolati', en: 'Unsullied officer' },
+      role: [
+        {
+          episode: 25,
+          chapter: 186,
+          value: { it: 'Ufficiale degli Immacolati', en: 'Unsullied officer' },
+        },
+        // #1847, show only: with Daenerys gone on Drogon, Daario leaves him
+        // to command the Unsullied and keep the peace in Meereen, in
+        // "Mother's Mercy" (episode 50; Game of Thrones Wiki, the episode and
+        // Grey Worm). The books give him no such charge; The Queensguard of
+        // A Dance with Dragons (site chapter 327), which the episode adapts,
+        // only orders it.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Comandante degli Immacolati, mantiene l’ordine a Meereen in assenza della regina',
+            en: 'Commander of the Unsullied, keeping order in Meereen in the queen’s absence',
+          },
+        },
+      ],
       log: {
         it: 'Quando Daenerys libera gli Immacolati, loro scelgono i propri ufficiali, e lui è tra questi. Gli schiavisti davano agli Immacolati nomi da schiavi; Daenerys li lascia scegliere, e lui tiene il nome che aveva il giorno in cui lei lo ha liberato.',
         en: 'When Daenerys frees the Unsullied, they choose their own officers, and he is one of them. Their masters gave the Unsullied slave names; Daenerys lets them choose, and he keeps the name he had the day she set him free.',
@@ -159,7 +200,28 @@ export const season3: ThronesSaga = {
     },
     'daario-naharis': {
       relationships: season3Relationships['daario-naharis'],
-      role: { it: 'Capitano mercenario', en: 'Sellsword captain' },
+      role: [
+        {
+          episode: 28,
+          chapter: 186,
+          value: { it: 'Capitano mercenario', en: 'Sellsword captain' },
+        },
+        // #1847, show only: he rides out of Meereen with Jorah to find
+        // Daenerys, in "Mother's Mercy" (episode 50; Game of Thrones Wiki,
+        // the episode and Daario Naharis). The books' Daario is a hostage of
+        // the Yunkai'i in The Queensguard of A Dance with Dragons (site
+        // chapter 327, A Wiki of Ice and Fire, Chapter 55), which the episode
+        // adapts and which only orders it.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Capitano mercenario, partito in cerca di Daenerys',
+            en: 'Sellsword captain, gone in search of Daenerys',
+          },
+        },
+      ],
       log: {
         it: 'La sua compagnia è al soldo di Yunkai, contro Daenerys. Va al suo accampamento con gli altri capi della compagnia, poi li uccide e le porta le loro teste. Le giura fedeltà con la sua spada, e i suoi uomini con lui.',
         en: 'His company is paid by Yunkai to fight Daenerys. He comes to her camp with the company’s other leaders, then kills them and brings her their heads. He swears his sword to her, and his men with it.',
@@ -358,12 +420,44 @@ export const season3: ThronesSaga = {
     },
     'ellaria-sand': {
       relationships: season3Relationships['ellaria-sand'],
-      role: { it: 'Amante di Oberyn Martell', en: 'Oberyn Martell’s paramour' },
+      role: [
+        {
+          episode: 32,
+          chapter: 182,
+          value: {
+            it: 'Amante di Oberyn Martell',
+            en: 'Oberyn Martell’s paramour',
+          },
+        },
+        // Stage 5 (#1843), show only: back in Dorne she demands war on the
+        // Lannisters and Myrcella's life from Prince Doran, "The House of
+        // Black and White" (episode 42). The books give that scene to Obara
+        // and keep Ellaria offstage in A Feast for Crows; chapter 228, which
+        // the episode adapts, only orders it.
+        {
+          episode: 42,
+          chapter: 228,
+          source: 'episode',
+          value: {
+            it: 'Amante di Oberyn Martell, decisa a vendicarlo',
+            en: 'Oberyn Martell’s paramour, bent on avenging him',
+          },
+        },
+      ],
       log: {
         it: 'Segue il principe Oberyn ad Approdo del Re per le nozze del re.',
         en: 'She comes with Prince Oberyn to King’s Landing for the king’s wedding.',
       },
-      status: [{ episode: 32, chapter: 182, value: 'alive' }],
+      status: [
+        { episode: 32, chapter: 182, value: 'alive' },
+        // Stage 5 (#1843), the show alone: Areo Hotah's guards arrest her
+        // with the Sand Snakes, "Unbowed, Unbent, Unbroken" (episode 46), and
+        // she goes free once she swears allegiance to Prince Doran, "The
+        // Dance of Dragons" (episode 49). Chapters 247 and 266, which the
+        // episodes adapt for the plot, only order them.
+        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
+      ],
       affiliation: [
         {
           episode: 32,
@@ -1270,6 +1364,27 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Guaritore privato della catena di maestro',
             en: 'Healer stripped of his maester’s chain',
+          },
+        },
+        // Stage 5 (#1842): master of whisperers on the queen's small
+        // council, in Varys's place: "The House of Black and White" (episode
+        // 42) and Cersei IV of A Feast for Crows (site chapter 243).
+        {
+          episode: 42,
+          chapter: 243,
+          value: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
+        },
+        // The council that governs after Cersei's fall drops him, though he
+        // still runs Varys's whisperers for it: Qyburn tells Cersei in
+        // Cersei X of A Feast for Crows (site chapter 269, Chapter 43). The
+        // show keeps him at Cersei's side; episode 47 only orders it.
+        {
+          episode: 47,
+          chapter: 269,
+          source: 'chapter',
+          value: {
+            it: 'Fuori dal concilio ristretto, ancora a capo dei sussurratori',
+            en: 'Off the small council, still running the whisperers',
           },
         },
       ],

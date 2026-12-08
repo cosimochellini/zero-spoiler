@@ -516,7 +516,41 @@ chapter 45 (episodes 41–50, site chapters 226–271), is filed under #1834 in
 `records/season-5.ts` and its `SEASON_5_PLACES`; _A Dance with Dragons_ (site
 chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
 Braavos, is in `art/seasons.ts` and stays out of the archive until the season
-files a record (#1835).
+files a record (#1835). The King's Landing group (#1842) files records in both
+media: the High Sparrow at episode 43 and chapter 262, and eight book-only
+members of Cersei's court from chapter 233, so the heading opens in both. Its
+inventory is
+`docs/content-provenance/game-of-thrones-season-5-kings-landing.md`.
+
+The Dorne group (#1843) files Doran Martell and Obara Sand in both media
+(episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
+alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
+(247) in the books alone. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-dorne.md`.
+
+The Braavos group (#1844) files Arya's people in the city: the waif (book-only,
+chapter 248), the captain Ternesio Terys (book-only, chapter 232) and Brusco
+(episode 49, chapter 260, `unanchored`, a different man in each medium). It
+steps Arya through the temple to her blindness (42 / 232 to 50 / 260), and gives
+Jaqen, Meryn Trant and Mace Tyrell their show-only steps in Braavos. Its
+inventory is `docs/content-provenance/game-of-thrones-season-5-braavos.md`.
+
+The Winterfell group (#1846) files Walda Frey (episode 45; book chapter 304,
+Reek III of _A Dance with Dragons_, a later threshold kept) and Lothor Brune
+(book-only, chapter 236). It steps Sansa through Petyr's plan by medium: the
+books' match with Harrold Hardyng at 267, the show's wedding to Ramsay at 46,
+ordered at The Prince of Winterfell (309). Theon (43 / 309, 50 / 323) and
+Stannis's march (45 / 314) keep their book pins past the stage, and the Vale
+lords get their book steps of Alayne I. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-winterfell.md`.
+
+The Meereen group (#1847) files Hizdahr zo Loraq in both media, at episode 44
+and at chapter 274, _A Dance with Dragons_' Daenerys I, a later book threshold
+kept (#852). Daenerys's season-5 story is _A Dance with Dragons_' in the books,
+so its shared steps on Daenerys, Hizdahr and Drogon keep their book pins there
+(302, 324), and the show-only steps of episodes 49 and 50 are ordered by the
+chapters those episodes adapt. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-meereen.md`.
 
 The Wall group (#1845) files Olly (episode 43) and Denys Mallister (episode 42)
 for the show, and for the books Xhondo (chapter 252), the novice Pate (chapter
@@ -831,15 +865,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 386                                                                                     |
-| Characters             | 275                                                                                     |
+| Records                | 409                                                                                     |
+| Characters             | 298                                                                                     |
 | Places                 | 111                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 391, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
+| Line drawings          | 414, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1359                                                                                    |
-| Affiliation steps      | 326                                                                                     |
-| Status steps           | 511                                                                                     |
+| Dated timelines        | 1431                                                                                    |
+| Affiliation steps      | 351                                                                                     |
+| Status steps           | 557                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->

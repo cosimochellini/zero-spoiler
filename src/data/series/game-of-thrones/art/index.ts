@@ -201,8 +201,10 @@ const PERSON: Stroke[] = [
  * Tanner and Cotter Pyke in `wall.ts`; Mag the Mighty, filed in
  * `season-3.ts` for his book gate, in `wildlings.ts`; and Coldhands and the
  * three-eyed crow, Bran's road, in `north.ts`. Its Essos and Meereen cast,
- * Oznak zo Pahl, is drawn in `essos.ts` (#1762). `satisfies` rather than
- * an annotation, so `ArtId` below stays the literal keys.
+ * Oznak zo Pahl, is drawn in `essos.ts` (#1762). The fifth stage's King's
+ * Landing cast (#1842) shows `PERSON` until its drawing child (#1850) draws
+ * it. `satisfies` rather than an annotation, so `ArtId` below stays the
+ * literal keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -223,6 +225,38 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
+  // #1842: the fifth stage's King's Landing cast.
+  'high-sparrow': PERSON,
+  'osney-kettleblack': PERSON,
+  'aurane-waters': PERSON,
+  'orton-merryweather': PERSON,
+  'harys-swyft': PERSON,
+  'gyles-rosby': PERSON,
+  'falyse-stokeworth': PERSON,
+  'balman-byrch': PERSON,
+  'blue-bard': PERSON,
+  // #1843: the fifth stage's Dorne cast, `PERSON` until its drawing child
+  // (#1851) draws it.
+  'doran-martell': PERSON,
+  'areo-hotah': PERSON,
+  'trystane-martell': PERSON,
+  'obara-sand': PERSON,
+  'nymeria-sand': PERSON,
+  'tyene-sand': PERSON,
+  'arianne-martell': PERSON,
+  'gerold-dayne': PERSON,
+  // #1844: the fifth stage's Braavos cast, `PERSON` until its drawing child
+  // (#1852) draws it.
+  'waif': PERSON,
+  'ternesio-terys': PERSON,
+  'brusco': PERSON,
+  // #1846: the fifth stage's Winterfell cast, `PERSON` until its drawing
+  // child (#1854) draws it.
+  'walda-frey': PERSON,
+  'lothor-brune': PERSON,
+  // #1847: the fifth stage's Meereen cast, `PERSON` until its drawing child
+  // (#1855) draws it.
+  'hizdahr-zo-loraq': PERSON,
   // #1845: the fifth stage's Wall cast, `PERSON` until its drawing child
   // (#1853) draws it.
   'olly': PERSON,

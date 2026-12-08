@@ -1616,10 +1616,35 @@ export const season2: ThronesSaga = {
     'lollys-stokeworth': {
       relationships: season2Relationships['lollys-stokeworth'],
       chronicle: season2Chronicles['lollys-stokeworth'],
-      role: {
-        it: 'Figlia di lady Tanda Stokeworth',
-        en: 'Daughter of Lady Tanda Stokeworth',
-      },
+      role: [
+        {
+          episode: 13,
+          chapter: 118,
+          source: 'chapter',
+          value: {
+            it: 'Figlia di lady Tanda Stokeworth',
+            en: 'Daughter of Lady Tanda Stokeworth',
+          },
+        },
+        // Stage 5 (#1843): she is Ser Bronn's wife and has borne a son,
+        // Jaime II of A Feast for Crows (site chapter 242); she becomes Lady
+        // of Stokeworth when her mother dies, Cersei VIII (site chapter
+        // 262). Episodes 42 and 44 only order them. The show first shows and
+        // names her in "The House of Black and White" (episode 42), but the
+        // record stays the books' alone: see the stage-5 Dorne inventory.
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: { it: 'Moglie di ser Bronn', en: 'Ser Bronn’s wife' },
+        },
+        {
+          episode: 44,
+          chapter: 262,
+          source: 'chapter',
+          value: { it: 'Lady di Stokeworth', en: 'Lady of Stokeworth' },
+        },
+      ],
       log: {
         it: 'Vive a corte con la madre. Varys dice a Tyrion Lannister che la sua cameriera le ruba dei gioielli, e propone che sia Shae a prenderne il posto.',
         en: 'She lives at court with her mother. Varys tells Tyrion Lannister that her maid has been stealing her jewels, and suggests Shae take the place.',
@@ -1639,10 +1664,30 @@ export const season2: ThronesSaga = {
     'osmund-kettleblack': {
       relationships: season2Relationships['osmund-kettleblack'],
       chronicle: season2Chronicles['osmund-kettleblack'],
-      role: {
-        it: 'Cavaliere della Guardia reale',
-        en: 'Knight of the Kingsguard',
-      },
+      role: [
+        {
+          episode: 18,
+          chapter: 123,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia reale',
+            en: 'Knight of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1842): Cersei tells Jaime that Ser Osmund will command
+        // the Kingsguard while Jaime is at Riverrun, Jaime III of A Feast
+        // for Crows (site chapter 253). Episode 42, which the Game of Thrones
+        // Wiki's "In the books" lists for Jaime III, only orders it.
+        {
+          episode: 42,
+          chapter: 253,
+          source: 'chapter',
+          value: {
+            it: 'Al comando della Guardia reale',
+            en: 'In command of the Kingsguard',
+          },
+        },
+      ],
       log: {
         it: 'Lui e i suoi fratelli servono la regina, che lo nomina nella Guardia reale insieme a Balon Swann.',
         en: 'He and his brothers serve the queen, who names him to the Kingsguard alongside Balon Swann.',
@@ -1707,10 +1752,41 @@ export const season2: ThronesSaga = {
     'stannis-baratheon': {
       relationships: season2Relationships['stannis-baratheon'],
       chronicle: season2Chronicles['stannis-baratheon'],
-      role: {
-        it: 'Pretendente al Trono di Spade',
-        en: 'Claimant to the Iron Throne',
-      },
+      role: [
+        {
+          episode: 11,
+          chapter: 74,
+          value: {
+            it: 'Pretendente al Trono di Spade',
+            en: 'Claimant to the Iron Throne',
+          },
+        },
+        // Stage 5 (#1846): his march on Winterfell. He leaves Castle Black
+        // for Winterfell at the end of "Kill the Boy" (episode 45). The
+        // books march him on Winterfell from Deepwood Motte in The King's
+        // Prize of A Dance with Dragons (chapter 314), a later threshold
+        // kept (#852): a book reader at 271 never sees it.
+        {
+          episode: 45,
+          chapter: 314,
+          value: {
+            it: 'Pretendente al Trono di Spade, in marcia su Grande Inverno',
+            en: 'Claimant to the Iron Throne, marching on Winterfell',
+          },
+        },
+        // The show's alone: the Boltons rout his host before Winterfell in
+        // "Mother's Mercy" (episode 50), as his death there is; the books
+        // leave the battle untold, so chapter 344, the last, only orders it.
+        {
+          episode: 50,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Pretendente al Trono di Spade, sconfitto dai Bolton davanti a Grande Inverno',
+            en: 'Claimant to the Iron Throne, defeated by the Boltons before Winterfell',
+          },
+        },
+      ],
       log: {
         it: 'Da Roccia del Drago rivendica il Trono di Spade come erede di Robert, ma pochi lord si schierano con lui. La sacerdotessa rossa Melisandre ha la sua fiducia.',
         en: 'From Dragonstone he claims the Iron Throne as Robert’s heir, but few lords stand with him. The red priestess Melisandre has his ear.',
@@ -1994,6 +2070,34 @@ export const season2: ThronesSaga = {
             en: 'Sent by Jaime Lannister to find Sansa Stark',
           },
         },
+        // Stage 5 (#1846), the show's alone: turned away by Sansa at the inn
+        // in "The House of Black and White" (episode 42), she follows Sansa
+        // and Petyr Baelish north past Moat Cailin in "High Sparrow" (43).
+        // The books keep her in the Riverlands; Brienne IV of A Feast for
+        // Crows (chapter 246), which the episode adapts, only orders it.
+        {
+          episode: 43,
+          chapter: 246,
+          source: 'episode',
+          value: {
+            it: 'Sulle tracce di Sansa Stark nel Nord',
+            en: 'Following Sansa Stark into the North',
+          },
+        },
+        // At an inn near Winterfell she sends Sansa word through an old
+        // servant: a candle in the Broken Tower will bring help ("Kill the
+        // Boy", 45). The Prince of Winterfell of A Dance with Dragons
+        // (chapter 309), the chapter the episode page lists for its
+        // Winterfell story, only orders it.
+        {
+          episode: 45,
+          chapter: 309,
+          source: 'episode',
+          value: {
+            it: 'In attesa, vicino a Grande Inverno, di un segnale di Sansa Stark',
+            en: 'Waiting near Winterfell for a signal from Sansa Stark',
+          },
+        },
       ],
       log: {
         it: 'Vince il torneo di re Renly battendo Loras Tyrell, e come ricompensa chiede un posto nella sua guardia.',
@@ -2079,6 +2183,17 @@ export const season2: ThronesSaga = {
             en: 'Betrothed to King Tommen',
           },
         },
+        // Stage 5 (#1842): she weds Tommen at the Great Sept, "High Sparrow"
+        // (episode 43) and Cersei III of A Feast for Crows (site chapter
+        // 238).
+        {
+          episode: 43,
+          chapter: 238,
+          value: {
+            it: 'Regina, moglie di re Tommen',
+            en: 'Queen, wife of King Tommen',
+          },
+        },
       ],
       log: {
         it: 'È la giovane moglie di re Renly, e il loro matrimonio lega Casa Tyrell alla sua causa. Renly la presenta a Catelyn Stark.',
@@ -2086,6 +2201,12 @@ export const season2: ThronesSaga = {
       },
       status: [
         { episode: 13, chapter: 96, value: 'alive' },
+        // Stage 5 (#1842): the Faith holds her in the Great Sept's cells.
+        // The show's High Sparrow has her taken after her brother's inquest
+        // for bearing false witness, "Unbowed, Unbent, Unbroken" (episode
+        // 46); the books' Faith takes her and her cousins on the charges
+        // Cersei arranged, Cersei X (site chapter 269).
+        { episode: 46, chapter: 269, value: 'imprisoned' },
         // The show alone: she dies in the wildfire under the Great Sept in
         // "The Winds of Winter" (episode 60); the books leave her alive, so
         // chapter 344 only orders it (#1471).
@@ -2102,7 +2223,41 @@ export const season2: ThronesSaga = {
     'mace-tyrell': {
       relationships: season2Relationships['mace-tyrell'],
       chronicle: season2Chronicles['mace-tyrell'],
-      role: { it: 'Lord di Alto Giardino', en: 'Lord of Highgarden' },
+      role: [
+        {
+          episode: 32,
+          chapter: 139,
+          value: { it: 'Lord di Alto Giardino', en: 'Lord of Highgarden' },
+        },
+        // Stage 5 (#1842), show only: at the small council of "The House of
+        // Black and White" (episode 42) the king makes him master of coin.
+        // The books give the post to Gyles Rosby; chapter 243, the council
+        // of Cersei IV that the episode adapts, only orders it.
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'episode',
+          value: {
+            it: 'Lord di Alto Giardino e maestro del conio',
+            en: 'Lord of Highgarden and master of coin',
+          },
+        },
+        // Stage 5 (#1844), the show's alone: Cersei sends her master of coin
+        // to the Iron Bank, with Ser Meryn Trant to guard him, in "Sons of
+        // the Harpy" (episode 44). The books send Mace away from the
+        // capital in Cersei III (238), and a new master of coin to Braavos
+        // in A Dance with Dragons' epilogue (chapter 344), the chapter the
+        // episode page lists for the trip, which only orders it.
+        {
+          episode: 44,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Maestro del conio, inviato alla Banca di Ferro di Braavos',
+            en: 'Master of coin, sent to the Iron Bank in Braavos',
+          },
+        },
+      ],
       log: {
         it: 'È il padre di Margaery e Loras Tyrell, e ha portato la sua casata dalla parte di re Joffrey.',
         en: 'He is the father of Margaery and Loras Tyrell, and has brought his house over to King Joffrey’s side.',
@@ -2721,6 +2876,21 @@ export const season2: ThronesSaga = {
             en: 'Ramsay Bolton, Roose Bolton’s legitimised son',
           },
         },
+        // Stage 5 (#1846), the show's alone: he weds Sansa Stark in the
+        // godswood of Winterfell in "Unbowed, Unbent, Unbroken" (episode
+        // 46). The books' bride is another girl, in The Prince of
+        // Winterfell of A Dance with Dragons (chapter 309), the chapter the
+        // episode page lists for the wedding, which only orders it; the
+        // books' own step waits for stage 6.
+        {
+          episode: 46,
+          chapter: 309,
+          source: 'episode',
+          value: {
+            it: 'Ramsay Bolton, marito di Sansa Stark',
+            en: 'Ramsay Bolton, Sansa Stark’s husband',
+          },
+        },
       ],
       log: {
         it: 'I suoi uomini tolgono Grande Inverno agli uomini di ferro e la danno alle fiamme.',
@@ -3329,7 +3499,25 @@ export const season2: ThronesSaga = {
     'drogon': {
       relationships: season2Relationships.drogon,
       chronicle: season2Chronicles.drogon,
-      role: { it: 'Drago di Daenerys', en: 'Daenerys’s dragon' },
+      role: [
+        {
+          episode: 40,
+          chapter: 86,
+          value: { it: 'Drago di Daenerys', en: 'Daenerys’s dragon' },
+        },
+        // #1847: Daenerys rides him out of the great fighting pit of Meereen,
+        // in "The Dance of Dragons" (episode 49) and Daenerys IX of A Dance
+        // with Dragons (site chapter 324; A Wiki of Ice and Fire, Chapter
+        // 52), a later book threshold kept (#852).
+        {
+          episode: 49,
+          chapter: 324,
+          value: {
+            it: 'Drago e cavalcatura di Daenerys',
+            en: 'Daenerys’s dragon and mount',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei tre draghi nati dalle uova di Daenerys nella pira funeraria di Drogo.',
         en: 'He is one of the three dragons hatched from Daenerys’s eggs in Drogo’s funeral pyre.',
