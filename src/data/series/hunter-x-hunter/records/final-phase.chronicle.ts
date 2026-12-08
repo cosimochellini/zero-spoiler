@@ -18,18 +18,6 @@ export const finalPhaseChronicles = {
     },
   ],
   illumi: [
-    // Chapter 35 and episode 20, his record's own pair: Satotz's account up to the reveal. The Fourth Phase is Gittarackur's 19/33 story.
-    {
-      episode: 20,
-      chapter: 35,
-      value: {
-        title: { it: 'Dietro gli aghi', en: 'Behind the needles' },
-        body: {
-          it: 'Illumi ha partecipato all’Esame Hunter come Ghitarakur, un aspirante con il viso trafitto da aghi. Nella quarta prova ha consegnato a [[hisoka|Hisoka]] la targhetta di un altro aspirante, poi ha scavato una buca e ci ha dormito fino all’ultimo giorno. Quando [[gon-freecss|Gon]] si sveglia dopo l’incontro con [[hanzo|Hanzo]], [[satotz|Satoshi]] gli dice che [[killua|Killua]] è l’unico aspirante bocciato e gli racconta gli incontri che si è perso. [[kurapika|Kurapika]] ha battuto Hisoka, che si è arreso dopo avergli sussurrato qualcosa. Hanzo ha battuto [[pokkle|Pockul]], e Hisoka ha battuto [[bodoro|Bodoro]]. Killua ha rinunciato contro Pockul. Nel settimo incontro Killua ha affrontato Ghitarakur. Quando Ghitarakur si è tolto uno dei suoi aghi, il suo volto è cambiato, e Killua lo ha riconosciuto: era Illumi.',
-          en: 'Illumi has been taking the Hunter Exam as Gittarackur, an applicant with needles stuck in his face. In the Fourth Phase he handed [[hisoka|Hisoka]] another applicant’s badge, then dug a hole and slept in it until the last day. When [[gon-freecss|Gon]] wakes up after his match with [[hanzo|Hanzo]], [[satotz|Satotz]] tells him that [[killua|Killua]] is the only applicant who failed, and goes through the matches Gon missed. [[kurapika|Kurapika]] beat Hisoka, who gave up after whispering something to him. Hanzo beat [[pokkle|Pokkle]], and Hisoka beat [[bodoro|Bodoro]]. Killua forfeited against Pokkle. In the seventh match Killua faced Gittarackur. When Gittarackur pulled out one of his needles, his face changed, and Killua recognized him: it was Illumi.',
-        },
-      },
-    },
     {
       episode: 20,
       chapter: 36,

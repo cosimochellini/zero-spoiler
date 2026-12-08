@@ -579,191 +579,187 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'killua': {
-    '4:6': {
-      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_6',
-      note: 'Debut at his record’s own pair (#1830). Chapter 6: the juice and his resistance to poison are pages 1-8 (episode 3), the skateboard, Leorio’s complaint, the same age, the names and his telling Gon to leave Leorio pages 9-19 (episode 4). Checked on both episode pages and the chapter page.',
-    },
-    '4': {
+    4: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_4_(2011)',
-      note: 'Trimmed for the 4 / 6 debut (#1830), which now holds the juice and the skateboard. Chapters 7-8 and episode 4: Gon waiting for Leorio, the stairs, Killua taking the exam for fun, Gon not knowing what his father is like, and the race to the exit that Satotz calls a tie. Corrected after an earlier review: it was not stated who proposed the race, so it says they agree on it.',
+      note: 'Corrected after review: it was not stated who proposed the race, so it now says they agree on it. Skateboard, same age, waiting for Leorio, reasons, the tie called by Satotz and the juice from episode 3 are here.',
     },
-    '7': {
+    7: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_7_(2011)',
       note: 'The page has the assassin family, the attack on his mother and brother, the ball game with Netero, hitting the leg and hurting himself, and killing the two examinees.',
     },
-    '11': {
+    11: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_11_(2011)',
       note: 'Johness removes his face cover, Leorio is alarmed, Killua tears out his heart, the score goes to 3-2 and a path opens.',
     },
-    '20': {
+    20: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_20_(2011)',
       note: 'Corrected after review: it was ambiguous who Illumi threatens; the page says he decides to kill Gon and Killua surrenders. Pokkle forfeit, Illumi revealed as his brother and the Bodoro kill are all here.',
     },
-    '25': {
+    25: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_25_(2011)',
       note: "Episode 23 shows Killua chained and whipped by Milluki; episode 24 has Zeno freeing him and Silva's promise deal; episode 25 has him rejoining Gon, Kurapika and Leorio, so the story completes in 25 (chapter 43).",
     },
-    '27': {
+    27: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_27_(2011)',
       note: 'Episode 27 and chapters 44 and 45 have the empty wallet, his father leaving him there at six, the two years, the 180th-floor offer, the two neck strikes, the stance that makes him leap back, the win without a knockout, the brother comparison, the name Ren and the new goal of the top floor.',
     },
-    '29': {
+    29: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_29_(2011)',
       note: 'Wing’s Ren and Killua’s claim that he lied are in episode 28 and chapter 46; the barrier and the clerk’s midnight rule for his second chance in episode 28 and chapter 47; the opened nodes, the comparison with Illumi’s Nen, Ten and the walk through the barrier in episode 29 and chapter 48.',
     },
-    '34': {
+    34: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_34_(2011)',
       note: 'Corrected after review: Zushi knocked out, Killua behind Sadaso in the locker room and Riehlvelt fainting are chapter-only, reworded. The aura hand on Zushi, the free wins, the shoe at Gon’s door, the warning to Sadaso and the default win are in episode 33 and chapter 57; the warning to Gido and Riehlvelt and the main event (whips caught, the shock he is trained for, Riehlvelt thrown from the chair and caught) are in episode 34 and chapters 58 and 59.',
     },
-    '37': {
+    37: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_37_(2011)',
       note: 'Corrected after review: the episode and the chapter place the information-gathering differently, so Gon only goes to Yorknew City to start looking for his father. Episode 37 and chapter 64: the fire in the forest, Gon’s plan for Yorknew, Killua with no goal, the offer to travel together, and Gon’s answer about his mother. The family business and the mother like Mito are chapter-only. Also read: Chapter 64.',
     },
-    '49': {
+    49: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_49_(2011)',
       note: 'Corrected after review: in Italian, “per un lavoro” added, as in the English. His father’s words are chapter 80 (pages 17-18) and episode 49; the tail and the capture are chapters 89-91 and episode 49. Silva is linked only from chapter 95. Checked on the episode page and the chapter pages.',
     },
-    '50': {
+    50: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_50_(2011)',
       note: 'Corrected after review: Illumi’s voice now says he cannot win, as both media have it (“do not fight anyone stronger” is episode-only), and the two escape “both” rather than together. Chapters 92-94 and episode 50. Checked on the episode page and the chapter pages.',
     },
-    '55': {
+    55: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_55_(2011)',
       note: 'Chapters 107-108 and episode 55. Checked on the episode page and the chapter pages.',
     },
-    '57': {
+    57: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_57_(2011)',
       note: 'Chapters 112-114 and episode 57. Checked on the episode page and the chapter pages.',
     },
-    '60': {
+    60: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_60_(2011)',
       note: 'Episode 60 and Chapters 125–126: electrical demonstration and both boys passing. Independent verifier corrected chapter 125 to 126 to include Gon’s successful test.',
     },
-    '63': {
+    63: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_63_(2011)',
       note: 'Episode 63 and Chapter 140: Chapters 138–140 cover Binolt and Shu.',
     },
-    '66': {
+    66: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_66_(2011)',
       note: 'Episode 66 and Chapter 148: Chapter 148 and episode 66 complete the exam, with all named participants already filed.',
     },
-    '67': {
+    67: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_67_(2011)',
       note: 'Episode 67 and Chapter 153: necklace dispels curse on villagers’ cards and yields reward. Corrected during authoring: removed later alliance meeting, which belongs to chapter 154.',
     },
-    '71': {
+    71: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_71_(2011)',
       note: 'Episode 71 and Chapter 169: Chapters 165–169 include hands, refusal of substitute, formation and victory.',
     },
-    '73': {
+    73: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_73_(2011)',
       note: 'Episode 73 and Chapter 178: Chapter 178 completes Killua’s fight; opponent excluded from filed cast, not named. Personal name of the Bomber is omitted because his record is manga-only.',
     },
-    '75': {
+    75: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_75_(2011)',
       note: 'Episode 75 and Chapter 185: Chapters 183–185: travel preparation, selected cards and departure; arrival identity omitted.',
     },
-    '77': {
+    77: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_77_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 77 (2011), Chapter 186. Independent verifier correction: narrowed to introductions and biological research supported by both Chapter 186 and Episode 77; omitted the manga-only night survey and observations of animal skills.',
     },
-    '81': {
+    81: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_81_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 81 (2011), Chapter 191.',
     },
-    '82': {
+    82: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_82_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 82 (2011), Chapter 193. Independent verifier correction: one arm is cut off, as Chapter 193 states; no claim of multiple severed limbs.',
     },
-    '83': {
+    83: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_83_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 83 (2011), Chapter 196.',
     },
-    '85': {
+    85: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_85_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 85 (2011), Chapter 198, Chapter 199.',
     },
-    '86': {
+    86: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_86_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 86 (2011), Chapter 201.',
     },
-    '89': {
+    89: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_89_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 89 (2011), Chapter 209, Chapter 210.',
     },
-    '91': {
+    91: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_90_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 90 (2011), Episode 91 (2011), Chapter 212, Chapter 214.',
     },
-    '94': {
+    94: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_94_(2011)',
       note: 'Read the MediaWiki API synopses: Episode 94 (2011), Chapter 219.',
     },
-    '98': {
+    98: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_98_(2011)',
       note: 'Checked Chapter 230, Episode 98 (2011).',
     },
-    '101': {
+    101: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_101_(2011)',
       note: 'Checked Chapter 238, Chapter 239, Chapter 240, Chapter 241, Episode 101 (2011).',
     },
-    '107': {
+    107: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_107_(2011)',
       note: 'Checked Chapter 255, Episode 107 (2011).',
     },
-    '113': {
+    113: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_113_(2011)',
       note: 'Authoring correction: checked Chapter 269, Episode 113 (2011). Anime/chapter order differs here.',
     },
-    '116': {
+    116: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_116_(2011)',
       note: 'Checked Chapter 274, Chapter 275, Episode 116 (2011).',
     },
-    '119': {
+    119: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_119_(2011)',
       note: 'Checked Chapter 280, Chapter 281, Episode 119 (2011).',
     },
-    '124': {
+    124: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_124_(2011)',
       note: 'Checked Chapter 293, Chapter 294, Episode 124 (2011).',
     },
-    '129': {
+    129: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_129_(2011)',
       note: 'Chapters 302–303 and Episode 129: Godspeed escape, Komugi struggles, electrical damage to Pouf clone.',
     },
-    '131': {
+    131: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_131_(2011)',
       note: 'Chapters 305–307 and Episode 131: clone destroyed, rush to Gon, postmortem attack and Killua’s warning.',
     },
-    '136': {
+    136: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_136_(2011)',
       note: 'Chapter 316 and Episode 136: Killua’s reflections, refusal of Knov’s invitation and departure. No later rescue method named.',
     },
-    '138': {
+    138: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_138_(2011)',
       note: 'Chapter 322; Episode 138 (2011). Chapters 321–322 and episode 138.',
     },
-    '139': {
+    139: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_139_(2011)',
       note: 'Chapter 324; Episode 139 (2011). Chapter 324 and episode 139; avoids Nanika’s name before chapter 332.',
     },
-    '142': {
+    142: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_142_(2011)',
       note: 'Chapter 328; Episode 142 (2011). Chapter 328 and episode 142.',
     },
-    '143': {
+    143: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_143_(2011)',
       note: 'Chapter 330; Episode 143 (2011). Chapter 330 and episode 143; Nanika unnamed before chapter 332.',
     },
-    '145': {
+    145: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_145_(2011)',
       note: 'Chapter 333; Episode 145 (2011). Chapters 332–333 and episode 145.',
     },
-    '146': {
+    146: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_146_(2011)',
       note: 'Chapter 336; Episode 146 (2011). Chapter 336 and episode 146.',
     },
-    '147': {
+    147: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_147_(2011)',
       note: 'Chapter 338; Episode 147 (2011). Chapter 338 and episode 147.',
     },
@@ -971,10 +967,6 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'pokkle': {
-    '18:23': {
-      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_23',
-      note: 'Debut at his record’s own pair (#1830, unanchored: the chapter-23 roster names him, the anime first at episode 18). Chapter 23: the 24 who passed the Third Phase draw their targets in finishing order, Lippo gives the scoring (three for the target, three for your own badge, one for any other, six to pass), and the boat sets them ashore two minutes apart for a week. The episodes before 18 adapt the same pages. Checked on the chapter page and episode 18’s page.',
-    },
     '18': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_14_(2011)',
       note: 'Checked: Pokkle stalks an applicant in tall grass with Gon watching, the arrow only cuts him, the tranquilizer drops him, the water remark and the badge taken (episode 14, chapter 24); Gon resolves to stalk Hisoka the same way. Dated 18 / 24: his name is first said in the episode 18 roll call.',
@@ -1161,10 +1153,6 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'illumi': {
-    '20:35': {
-      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_35',
-      note: 'Debut at his record’s own pair (#1830). Chapter 35 and episode 20, which adapts it: Gon wakes, Satotz says Killua alone failed and recounts the matches (Kurapika over Hisoka after a whisper, Hanzo over Pokkle, Hisoka over Bodoro, Killua forfeiting to Pokkle) up to the seventh match, where Gittarackur changes his face and Killua knows him as Illumi. The needles and the Fourth Phase (the badge for Hisoka, the hole) are Gittarackur’s 19 / 33 story. Checked on the episode page and the chapter page.',
-    },
     '20': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_20_(2011)',
       note: "Satotz recounts the match, Illumi's reveal, threat, blockade at the door, Killua's forfeit.",
@@ -1413,23 +1401,19 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'wing': {
-    '27:45': {
-      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_45',
-      note: 'Debut at his record’s own pair (#1830), split from the 27 / 46 story. Chapter 45 and episode 27: he joins Zushi on the 50th floor and praises him, introduces himself surprised to see other boys, Killua says they want to get stronger and make money, the advice to be careful, the shout from the stands, and Zushi’s apology for Ren with Wing’s answer about the top floor and losing. The reason for the praise differs between the pages and is left out, as an earlier review ruled. Checked on the episode page and the chapter page.',
-    },
-    '27': {
+    27: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_27_(2011)',
-      note: 'Trimmed for the 27 / 45 debut (#1830). The four principles from Zushi, Wing telling him he is not the one to teach, Killua linking Ren to his brother and the invitation close episode 27 and open chapter 46.',
+      note: 'Corrected after review: the reason for the praise differs between the pages, so it is left out. Episode 27 and Chapter 45 both have Wing praising Zushi, introducing himself surprised to see other boys, the advice to be careful and the shout from the stands; the four principles, Killua linking Ren to his brother and the invitation close Episode 27 and open Chapter 46.',
     },
-    '29': {
+    29: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_29_(2011)',
       note: 'The false lesson, Hisoka’s barrier, the offer and the damaged wall are Episode 28 and Chapters 46–47; the reason about the 200th-floor initiation, the forced opening, the instant Ten, the hostile-aura test and the walk through the barrier are Episode 29 and Chapter 48.',
     },
-    '35': {
+    35: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_35_(2011)',
       note: 'Episode 35 and Chapter 60 both have the six types with Hisoka, Gido and Kastro as examples, Water Divination with the three results, the secret Hunter Exam, Netero heading Shingen-ryu and the advice to Killua. Wing’s own type and Gon’s cracked glass are only on the chapter page and are left out.',
     },
-    '59': {
+    59: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_59_(2011)',
       note: 'Episode 59 and Chapter 123: Chapter 123 phone call; no unsupported later ability interpretation.',
     },
@@ -1991,13 +1975,9 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'pakunoda': {
-    '49:90': {
-      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_90',
-      note: 'Debut at her record’s own pair (#1830). Chapter 90 and episode 49: the boys tail Machi and Nobunaga with Zetsu to a deserted area, Phinks calls and Nobunaga looks straight at them, Phinks stops Killua and catches his legs after the stones and the kick, Pakunoda waits for Gon, Killua twists free into Nobunaga and realizes they were tailed too, Machi joins Pakunoda around Gon. Chrollo, named by Nobunaga in chapter 90, opens only at episode 54. Checked on the episode page and the chapter page.',
-    },
     '49': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_49_(2011)',
-      note: 'Trimmed for the 49 / 90 debut (#1830). Chapter 91 (pages 1-11) and episode 49: the question about the chain user, Gon’s denial, Machi stopping him, the call about Killua and the drive to the hideout. Corrected after an earlier review: the escape attempt and the call come in a different order in the two media, so neither is put first. Her arm around Killua waits for her 50 / 92 story. Checked on the episode page and the chapter pages.',
+      note: 'Corrected after review: the escape attempt and the call come in a different order in the two media, so neither is put first. Chapters 90-91 and episode 49. Her arm around Killua waits for her 50/92 story, since the chapters show it in 92. Checked on the episode page and the chapter pages.',
     },
     '50': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_50_(2011)',
@@ -2053,10 +2033,6 @@ export const HUNTER_X_HUNTER_SOURCES = {
     },
   },
   'chrollo': {
-    '54:71': {
-      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_71',
-      note: 'Debut at his record’s own pair (#1830). Chapter 71 (pages 8-20, which episode 41 adapts): four members walking into the city talk about the three years since the whole Troupe last met and about Hisoka, a newer member; once all have arrived, Hisoka included, he orders the theft of everything at the Underground Auction, one member asks whether he is sure since the whole Mafia will be their enemy, answers that he is thrilled, and the order to kill anyone in the way. Episode 41’s page has the gathering, Hisoka arriving last and the order; the exchange with the large member is on the adapted pages, not in the episode summary. Feitan, Uvogin, Nobunaga and Franklin open after chapter 71, so the members stay unnamed. Checked on the episode page and the chapter page.',
-    },
     '54': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_54_(2011)',
       note: 'Corrected after review: in Italian, “ingaggiato da lui”; the fortune is what it says, not a fact. His record opens at episode 54 (unanchored), so his chronicle opens here and looks back over episodes 41-53: the order (chapter 71), Neon and the requiem (chapters 95-97), the Zoldycks and Illumi (chapters 98-100), the fake bodies (chapter 104). The fortunes are chapters 102-104 and episode 54. His book, the Indoor Fish and the copies he ordered are told differently by the two media and are left out. Checked on the episode page and the chapter pages.',

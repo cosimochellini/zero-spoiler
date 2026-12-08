@@ -845,27 +845,15 @@ export const yorknewCityChronicles = {
     },
   ],
   'pakunoda': [
-    // Chapter 90 and episode 49, her record's own pair: the tail, the call, the escape and the trap. Chrollo, named by Nobunaga in chapter 90, opens only at episode 54.
-    {
-      episode: 49,
-      chapter: 90,
-      value: {
-        title: { it: 'Chi pedina chi', en: 'Who is tailing whom' },
-        body: {
-          it: 'Pakunoda è un membro della Brigata Fantasma. [[gon-freecss|Gon]] e [[killua|Killua]] nascondono la propria presenza e pedinano [[machi|Machi]] e [[nobunaga|Nobunaga]] per la città, ma i due li portano in una zona deserta. Quando Nobunaga riceve una telefonata di [[phinks|Phinks]], all’improvviso guarda dritto verso il nascondiglio dei ragazzi. I ragazzi scappano. Phinks ferma Killua, e Pakunoda aspetta Gon all’uscita. Killua lancia dei sassi contro Phinks per distrarlo e tira un calcio, ma Phinks gli blocca le gambe. Killua si libera dalla presa, ma si ritrova Nobunaga alle spalle: anche i ragazzi erano pedinati, da Phinks e Pakunoda, fin dall’inizio. Machi raggiunge Pakunoda, e le due mettono Gon alle strette.',
-          en: 'Pakunoda is a member of the Phantom Troupe. [[gon-freecss|Gon]] and [[killua|Killua]] hide their presence and tail [[machi|Machi]] and [[nobunaga|Nobunaga]] through the city, but the two lead them to a deserted area. When Nobunaga takes a call from [[phinks|Phinks]], he suddenly looks straight at the boys’ hiding place. The boys run. Phinks stops Killua, and Pakunoda is waiting at Gon’s way out. Killua throws stones at Phinks as a decoy and kicks, but Phinks catches his legs. Killua twists free of his grip, only to find Nobunaga behind him: the boys were being tailed too, by Phinks and Pakunoda, all along. Machi joins Pakunoda, and the two corner Gon.',
-        },
-      },
-    },
-    // Chapter 91 (pages 1-11) and episode 49. Her arm around Killua waits for her 50/92 story, since the chapters show it in 92.
+    // Chapters 90-91 and episode 49. Her arm around Killua waits for her 50/92 story, since the chapters show it in 92.
     {
       episode: 49,
       chapter: 91,
       value: {
         title: { it: 'La trappola si chiude', en: 'Closing the trap' },
         body: {
-          it: 'Con [[machi|Machi]] accanto, Pakunoda chiede a [[gon-freecss|Gon]] se conosce l’utilizzatore di catene. Gon risponde di no. Machi ferma Gon quando prova a scappare, e una telefonata avverte Pakunoda che [[killua|Killua]], interrogato dagli altri, si è arreso. I membri della Brigata portano i due ragazzi al loro covo.',
-          en: 'With [[machi|Machi]] beside her, Pakunoda asks [[gon-freecss|Gon]] whether he knows the chain user. Gon says he does not. Machi stops Gon when he tries to slip away, and a call tells Pakunoda that [[killua|Killua]], questioned by the others, has given himself up. The Troupe members take both boys to their hideout.',
+          it: 'Pakunoda segue [[gon-freecss|Gon]] e [[killua|Killua]] mentre pedinano [[machi|Machi]] e [[nobunaga|Nobunaga]]. Quando i ragazzi scappano, sbarra la strada a Gon e con Machi gli chiede se conosce l’utilizzatore di catene. Gon risponde di no. Machi ferma Gon quando prova a scappare, e una telefonata avverte Pakunoda che Killua si è arreso. I membri della Brigata portano i due ragazzi al loro covo.',
+          en: 'Pakunoda follows [[gon-freecss|Gon]] and [[killua|Killua]] while they tail [[machi|Machi]] and [[nobunaga|Nobunaga]]. When the boys run, she blocks Gon’s way out, and with Machi she asks him whether he knows the chain user. Gon says he does not. Machi stops Gon when he tries to slip away, and a call tells Pakunoda that Killua has given himself up. The Troupe members take both boys to their hideout.',
         },
       },
     },
@@ -974,24 +962,7 @@ export const yorknewCityChronicles = {
     },
   ],
   'chrollo': [
-    // His debut at his record's own pair: chapter 71 (pages 8-20, adapted by
-    // episode 41) holds by episode 54 too. Feitan, Uvogin, Nobunaga and
-    // Franklin open after chapter 71, so the members stay unnamed.
-    {
-      episode: 54,
-      chapter: 71,
-      value: {
-        title: {
-          it: 'Tutto quello che c’è all’asta',
-          en: 'Everything at the auction',
-        },
-        body: {
-          it: 'Quoll è il capo della Brigata Fantasma, una banda di ladri, e ha chiamato tutti i suoi membri a York Shin City: non si riunivano al completo da più di tre anni. Quattro di loro arrivano in città a piedi, parlando degli anni passati e di [[hisoka|Hisoka]], uno dei membri più recenti. Quoll li aspetta. Quando sono arrivati tutti, Hisoka compreso, dà i suoi ordini: la Brigata ruberà tutto quello che c’è all’asta sotterranea. Uno dei membri gli chiede se ne è sicuro, perché così si metteranno contro tutta la mafia. Quoll gli chiede se ha paura, e lui risponde che non sta più nella pelle. Quoll dà loro il permesso di uccidere chiunque si metta in mezzo.',
-          en: 'Chrollo is the leader of the Phantom Troupe, a band of thieves, and he has called all its members to Yorknew City: the whole Troupe has not met in more than three years. Four of them walk into the city together, talking about the years apart and about [[hisoka|Hisoka]], one of the newer members. Chrollo waits for them. Once everyone has arrived, Hisoka included, he gives his orders: the Troupe will steal everything at the Underground Auction. One member asks whether he is sure, since it will make enemies of the whole Mafia. Chrollo asks if he is afraid, and the man answers that he is thrilled. Chrollo gives them leave to kill anyone who gets in the way.',
-        },
-      },
-    },
-    // Episode 54 looks back over episodes 41-53: the order (chapter 71), Neon and the requiem (chapters 95-97), the Zoldycks and Illumi (chapters 98-100), the fake bodies (chapter 104). The fortunes are chapters 102-104 and episode 54. His book, the Indoor Fish and the copies he ordered are told differently by the two media and are left out.
+    // His record opens at episode 54 (unanchored), so his chronicle opens here and looks back over episodes 41-53: the order (chapter 71), Neon and the requiem (chapters 95-97), the Zoldycks and Illumi (chapters 98-100), the fake bodies (chapter 104). The fortunes are chapters 102-104 and episode 54. His book, the Indoor Fish and the copies he ordered are told differently by the two media and are left out.
     {
       episode: 54,
       chapter: 104,

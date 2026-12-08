@@ -775,31 +775,17 @@ export const hunterExamChronicles = {
     },
   ],
   'killua': [
-    // Chapter 6 (the juice on pages 1-8, adapted by episode 3; the run on
-    // pages 9-19, by episode 4): his record's own pair.
     {
       episode: 4,
-      chapter: 6,
+      chapter: 8,
       value: {
         title: {
           it: 'Il ragazzo con lo skateboard',
           en: 'The boy with the skateboard',
         },
         body: {
-          it: 'Killua è un ragazzino che partecipa all’Esame Hunter. Nel tunnel ha bevuto una lattina del succo di [[tonpa|Tonpa]], corretto con un lassativo. Torna a chiedergliene un’altra, la svuota e gli dice che il veleno non ha effetto su di lui. Quando comincia la prima prova, segue l’esaminatore sullo skateboard. [[leorio-paradinight|Leorio]] dice che è un imbroglio, ma [[gon-freecss|Gon]] fa notare che devono solo seguire l’esaminatore. Killua chiede a Gon quanti anni ha, scopre che hanno la stessa età, fa saltare la tavola in mano e gli corre accanto. I due si dicono i loro nomi. Quando Leorio, sfinito, resta indietro, Killua dice a Gon di lasciarlo perdere.',
-          en: 'Killua is a boy taking the Hunter Exam. In the tunnel he drank a can of [[tonpa|Tonpa]]’s juice, laced with a laxative. He comes back to ask Tonpa for another, empties it and tells him that poison has no effect on him. When the First Phase begins, he follows the examiner on a skateboard. [[leorio-paradinight|Leorio]] calls it cheating, but [[gon-freecss|Gon]] points out that they only have to follow the examiner. Killua asks Gon how old he is, learns that they are the same age, flips the board up into his hand and runs beside him. The two tell each other their names. When Leorio falls behind, exhausted, Killua tells Gon to leave him.',
-        },
-      },
-    },
-    // Chapters 7-8 and episode 4.
-    {
-      episode: 4,
-      chapter: 8,
-      value: {
-        title: { it: 'La gara fino all’uscita', en: 'A race to the exit' },
-        body: {
-          it: '[[gon-freecss|Gon]] aspetta [[leorio-paradinight|Leorio]], che trova la forza di ripartire. Sulla lunga scalinata i due ragazzi corrono in testa. Killua dice che non vuole diventare Hunter: fa l’esame per divertimento, perché lo trova una sfida. Gon vuole diventare Hunter come suo padre, ma quando Killua gli chiede com’è suo padre, Gon non sa rispondere, e Killua lo trova strano. Poi concordano una gara fino all’uscita: arrivano insieme e [[satotz|Satoshi]] dichiara il pareggio.',
-          en: '[[gon-freecss|Gon]] waits for [[leorio-paradinight|Leorio]], who finds the strength to run again. On the long staircase the two boys run at the front. Killua says he does not want to be a Hunter: he is taking the exam for fun, because he finds it a challenge. Gon wants to be a Hunter like his father, but when Killua asks what his father is like, Gon cannot say, and Killua finds him odd. Then they agree to a race to the exit: they arrive together and [[satotz|Satotz]] calls it a tie.',
+          it: 'Già nel tunnel Killua aveva bevuto senza effetti un succo avvelenato offerto da [[tonpa|Tonpa]]. Ora segue l’esaminatore sullo skateboard e si avvicina a [[gon-freecss|Gon]] quando scopre che hanno la stessa età. Prende la tavola in mano e corre al suo fianco. Quando Gon si ferma ad aspettare [[leorio-paradinight|Leorio]], gli dice di lasciarlo perdere, ma Gon non si muove. Dice di fare l’esame per divertimento, perché lo trova una sfida. Poi concordano una gara fino all’uscita: arrivano insieme e [[satotz|Satoshi]] dichiara il pareggio.',
+          en: 'Back in the tunnel Killua had drunk a poisoned juice offered by [[tonpa|Tonpa]] without any effect. Now he follows the examiner on his skateboard and comes over to [[gon-freecss|Gon]] when he learns they are the same age. He picks the board up and runs at his side. When Gon stops to wait for [[leorio-paradinight|Leorio]], Killua tells him to forget him, but Gon does not move. He says he is taking the exam for fun, because he finds it a challenge. Then they agree to a race to the exit: they arrive together and [[satotz|Satotz]] calls it a tie.',
         },
       },
     },
