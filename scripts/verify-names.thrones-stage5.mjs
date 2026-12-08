@@ -18,4 +18,12 @@ export const THRONES_STAGE_5_TITLES = {}
  * `NAMES_KEPT`.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_5_KEPT = {}
+export const THRONES_STAGE_5_KEPT = {
+  // #1844, the fifth stage's Braavos cast. No Italian Wikipedia section:
+  // "Orfana" is the show's Italian name in Italian Wikipedia's cast table
+  // (the record is the books', whose Mondadori form is not checked); the
+  // other two names stay as they are.
+  'waif': 'Orfana',
+  'ternesio-terys': 'Ternesio Terys',
+  'brusco': 'Brusco',
+}

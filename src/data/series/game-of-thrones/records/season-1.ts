@@ -3298,6 +3298,41 @@ export const season1: ThronesSaga = {
             en: 'On a ship bound for Braavos',
           },
         },
+        // Stage 5 (#1844): the temple of the Many-Faced God takes her in:
+        // "The House of Black and White" (episode 42), where Jaqen lets her
+        // in, and Arya I of A Feast for Crows (chapter 232), where the old
+        // priest asks if she is hungry.
+        {
+          episode: 42,
+          chapter: 232,
+          value: {
+            it: 'Accolta in un tempio di Braavos',
+            en: 'Taken in by a temple in Braavos',
+          },
+        },
+        // Sent out to live in the city under another name: "Hardhome"
+        // (episode 48), where she sells shellfish as a girl of Braavos, and
+        // Arya II (chapter 248), where the priest sends her to the
+        // fishmonger and she chooses the name Cat.
+        {
+          episode: 48,
+          chapter: 248,
+          value: {
+            it: 'Mandata a vivere per le strade di Braavos sotto falso nome',
+            en: 'Sent to live on the streets of Braavos under another name',
+          },
+        },
+        // Struck blind in the temple: "Mother's Mercy" (episode 50) and Cat
+        // of the Canals (chapter 260), the morning after the waif's warm
+        // milk.
+        {
+          episode: 50,
+          chapter: 260,
+          value: {
+            it: 'Resa cieca nel tempio di Braavos',
+            en: 'Struck blind in the temple in Braavos',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Come i suoi fratelli, tiene uno dei cuccioli di meta-lupo.',
@@ -6523,10 +6558,30 @@ export const season1: ThronesSaga = {
     'meryn-trant': {
       relationships: season1Relationships['meryn-trant'],
       chronicle: season1Chronicles['meryn-trant'],
-      role: {
-        it: 'Cavaliere della Guardia reale',
-        en: 'Knight of the Kingsguard',
-      },
+      role: [
+        {
+          episode: 8,
+          chapter: 30,
+          value: {
+            it: 'Cavaliere della Guardia reale',
+            en: 'Knight of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1844), the show's alone: Cersei sends him with Mace
+        // Tyrell to the Iron Bank in "Sons of the Harpy" (episode 44). In
+        // the books an unnamed Kingsguard escorts the new master of coin to
+        // Braavos in A Dance with Dragons' epilogue (chapter 344), the
+        // chapter the episode page lists, which only orders it.
+        {
+          episode: 44,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere della Guardia reale, di scorta a Mace Tyrell a Braavos',
+            en: 'Knight of the Kingsguard, escorting Mace Tyrell to Braavos',
+          },
+        },
+      ],
       log: {
         it: 'Porta il mantello bianco della Guardia reale, i cavalieri giurati a proteggere il re. Presta servizio alla corte di Approdo del Re.',
         en: 'He wears the white cloak of the Kingsguard, the knights sworn to protect the king. He serves at the court in King’s Landing.',
@@ -7446,10 +7501,30 @@ export const season1: ThronesSaga = {
     'jaqen-hghar': {
       relationships: season1Relationships['jaqen-hghar'],
       chronicle: season1Chronicles['jaqen-hghar'],
-      role: {
-        it: 'Prigioniero, recluta dei Guardiani della notte',
-        en: 'Prisoner, Night’s Watch recruit',
-      },
+      role: [
+        {
+          episode: 12,
+          chapter: 79,
+          value: {
+            it: 'Prigioniero, recluta dei Guardiani della notte',
+            en: 'Prisoner, Night’s Watch recruit',
+          },
+        },
+        // Stage 5 (#1844), the show's alone: he turns Arya away from the
+        // temple's door, then takes her in, wearing Jaqen's face, in "The
+        // House of Black and White" (episode 42). The books' priest there
+        // is another man, who does not know the name; Arya I (chapter 232),
+        // which the episode adapts, only orders it.
+        {
+          episode: 42,
+          chapter: 232,
+          source: 'episode',
+          value: {
+            it: 'Al servizio di un tempio di Braavos',
+            en: 'Serving a temple in Braavos',
+          },
+        },
+      ],
       log: {
         it: 'Viaggia verso nord in catene con altri due prigionieri, destinati ai Guardiani della notte. Parla di sé come di “un uomo”.',
         en: 'He travels north in chains with two other prisoners, bound for the Night’s Watch. He speaks of himself as “a man”.',
@@ -7468,6 +7543,17 @@ export const season1: ThronesSaga = {
           episode: 15,
           chapter: 104,
           value: { it: 'Uomini d’arme Lannister', en: 'Lannister men-at-arms' },
+        },
+        // Stage 5 (#1844), the show's alone: in "High Sparrow" (episode 43)
+        // he tells Arya, who asks to be taught to be a Faceless Man, that
+        // all men must serve, "Faceless Men most of all" (Game of Thrones
+        // Wiki, Jaqen H'ghar, quoted). Arya II (chapter 248), which the
+        // episode adapts, only orders it.
+        {
+          episode: 43,
+          chapter: 248,
+          source: 'episode',
+          value: { it: 'Uomini senza volto', en: 'Faceless Men' },
         },
       ],
     },

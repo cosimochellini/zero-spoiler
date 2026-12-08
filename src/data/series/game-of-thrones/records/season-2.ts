@@ -2102,7 +2102,28 @@ export const season2: ThronesSaga = {
     'mace-tyrell': {
       relationships: season2Relationships['mace-tyrell'],
       chronicle: season2Chronicles['mace-tyrell'],
-      role: { it: 'Lord di Alto Giardino', en: 'Lord of Highgarden' },
+      role: [
+        {
+          episode: 32,
+          chapter: 139,
+          value: { it: 'Lord di Alto Giardino', en: 'Lord of Highgarden' },
+        },
+        // Stage 5 (#1844), the show's alone: Cersei sends her master of coin
+        // to the Iron Bank, with Ser Meryn Trant to guard him, in "Sons of
+        // the Harpy" (episode 44). The books send Mace away from the
+        // capital in Cersei III (238), and a new master of coin to Braavos
+        // in A Dance with Dragons' epilogue (chapter 344), the chapter the
+        // episode page lists for the trip, which only orders it.
+        {
+          episode: 44,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Maestro del conio, inviato alla Banca di Ferro di Braavos',
+            en: 'Master of coin, sent to the Iron Bank in Braavos',
+          },
+        },
+      ],
       log: {
         it: 'È il padre di Margaery e Loras Tyrell, e ha portato la sua casata dalla parte di re Joffrey.',
         en: 'He is the father of Margaery and Loras Tyrell, and has brought his house over to King Joffrey’s side.',

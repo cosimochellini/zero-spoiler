@@ -132,8 +132,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jorah-mormont',
   ],
   // The fifth stage's cast row (#1834): its filing children (#1837) add
-  // each lead as they file it.
-  'season-5': [],
+  // each lead as they file it. Braavos (#1844): Arya at the temple, the
+  // man who wears Jaqen's face there, and the girl who serves beside her.
+  'season-5': ['arya-stark', 'jaqen-hghar', 'waif'],
 }
 
 const { core } = sagaArchive({
