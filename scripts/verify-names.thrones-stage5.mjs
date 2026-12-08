@@ -29,6 +29,8 @@ export const THRONES_STAGE_5_TITLES = {
   'tyene-sand': 'Casa Martell#Tyene Sand',
   'arianne-martell': 'Casa Martell#Arianne Martell',
   'gerold-dayne': characters('Gerold Dayne'),
+  // #1846, the fifth stage's Winterfell cast.
+  'walda-frey': characters('Walda Frey'),
   // #1847, the fifth stage's Meereen cast.
   'hizdahr-zo-loraq': characters('Hizdahr zo Loraq'),
 }
@@ -46,4 +48,15 @@ export const THRONES_STAGE_5_KEPT = {
   'gyles-rosby': 'Gyles Rosby',
   'balman-byrch': 'Balman Byrch',
   'blue-bard': 'Bardo Blu',
+  // #1844, the fifth stage's Braavos cast. No Italian Wikipedia section:
+  // "Orfana" is the show's Italian name in Italian Wikipedia's cast table
+  // (the record is the books', whose Mondadori form is not checked); the
+  // other two names stay as they are.
+  'waif': 'Orfana',
+  'ternesio-terys': 'Ternesio Terys',
+  'brusco': 'Brusco',
+  // #1846, the fifth stage's Winterfell cast. No Italian Wikipedia section:
+  // the name is as the Dontos Hollard section writes it; the Mondadori form
+  // is not checked.
+  'lothor-brune': 'Lothor Brune',
 }

@@ -136,7 +136,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   // the septon who turns the Faith against her, and the young queen she
   // schemes against. Dorne (#1843): the prince who will not go to war, his
   // daughter who plots in the books, and his brother's paramour who seeks
-  // vengeance in the show.
+  // vengeance in the show. Braavos (#1844): Arya at the temple, the man who
+  // wears Jaqen's face there, and the girl who serves beside her.
+  // Winterfell (#1846): Sansa brought there to wed the Bolton heir, the
+  // bridegroom, and the servant who gives her away.
   'season-5': [
     'cersei-lannister',
     'high-sparrow',
@@ -144,6 +147,12 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'doran-martell',
     'arianne-martell',
     'ellaria-sand',
+    'arya-stark',
+    'jaqen-hghar',
+    'waif',
+    'sansa-stark',
+    'ramsay-snow',
+    'theon-greyjoy',
     // Meereen (#1847): the queen ruling the city, the nobleman she agrees
     // to marry, and the commander of her Unsullied.
     'daenerys-targaryen',

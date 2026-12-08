@@ -584,6 +584,137 @@ export const season5: ThronesSaga = {
         },
       ],
     },
+    // #1844: Braavos, Arya at the temple of the Many-Faced God.
+    // Books only: her log is Arya II's (chapter 248), where the old priest
+    // makes Arya a novice and tells her and the waif to teach each other
+    // their languages; the waif teaches Arya to read a lie on a face, and
+    // the priest tells Arya that the girl is a grown woman who has given
+    // her life to the god (A Wiki of Ice and Fire, Chapter 22 and Waif).
+    'waif': {
+      role: {
+        it: 'Serva del Dio dei Mille Volti',
+        en: 'Servant of the Many-Faced God',
+      },
+      log: {
+        it: 'Serve nel tempio di Braavos dove Arya viene accolta. L’Orfana sembra una bambina pallida, ma il vecchio sacerdote del tempio dice ad Arya che l’Orfana è una donna adulta, che ha dato al dio tutta la propria vita. L’Orfana e Arya si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
+        en: 'She serves in the temple in Braavos where Arya is taken in. The waif looks like a pale little girl, but the temple’s old priest tells Arya that the waif is a grown woman who has spent a lifetime serving the god. The waif and Arya teach each other their languages, and the waif teaches Arya to read a lie on a face.',
+      },
+      status: [
+        { episode: 43, chapter: 248, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 43,
+          chapter: 248,
+          source: 'chapter',
+          value: { it: 'Uomini senza volto', en: 'Faceless Men' },
+        },
+      ],
+    },
+    // Books only: his log is Arya I's (chapter 232), where his ship brings
+    // Arya under the Titan into Braavos, the captain and his crew have her
+    // learn their names, and he has his elder son, Yorko, row her ashore
+    // before the customs men come aboard (A Wiki of Ice and Fire, Chapter 6;
+    // Ice and Fire Wiki, Ternesio Terys).
+    'ternesio-terys': {
+      role: {
+        it: 'Capitano di una nave mercantile di Braavos',
+        en: 'Captain of a Braavosi trading ship',
+      },
+      log: {
+        it: 'Comanda la nave che porta Arya a Braavos, la città da cui viene il capitano. Il capitano e i suoi marinai vogliono che Arya impari i loro nomi. Prima che salgano a bordo gli uomini della dogana, il capitano fa portare Arya a terra in barca dal proprio figlio maggiore.',
+        en: 'He commands the ship that carries Arya to Braavos, his home city. He and his sailors want Arya to learn their names. Before the customs men come aboard, the captain has his elder son row Arya ashore.',
+      },
+      status: [
+        { episode: 42, chapter: 232, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 232,
+          source: 'chapter',
+          value: { it: 'Nessuna casata', en: 'No house' },
+        },
+      ],
+    },
+    // Both media, different men under one name, so every text says only
+    // what both tell: Arya, under another name, meets him while she sells
+    // shellfish. The show's is a brothel's doorman who tries to send her
+    // away ("The Dance of Dragons", episode 49; Game of Thrones Wiki,
+    // Brusco); the books' a fishmonger she sells for and lodges with (Cat
+    // of the Canals, chapter 260; A Wiki of Ice and Fire, Chapter 34 and
+    // Brusco). A card's first role is shared by both media, so the role
+    // names neither trade.
+    'brusco': {
+      role: { it: 'Uomo di Braavos', en: 'Man of Braavos' },
+      log: {
+        it: 'Vive a Braavos. Arya, che in città si fa chiamare con un altro nome, lo incontra mentre vende molluschi per le strade.',
+        en: 'He lives in Braavos. Arya, who goes by another name in the city, meets him while she sells shellfish in the streets.',
+      },
+      status: [{ episode: 49, chapter: 260, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 49,
+          chapter: 260,
+          value: { it: 'Nessuna casata', en: 'No house' },
+        },
+      ],
+    },
+    // #1846: Winterfell, the Boltons' household and Sansa as Alayne.
+    // Both media. Every text says only what both tell at their gates: she is
+    // Lord Walder Frey's granddaughter, and Roose chose her because Lord
+    // Walder offered her weight in silver ("The Rains of Castamere", episode
+    // 29, Roose to Catelyn; Jaime V, chapter 181, Roose to Jaime and
+    // Brienne). Her show pregnancy ("Kill the Boy", 45) is the show's alone
+    // at the gate: the books tell it in A Dance with Dragons' Theon I
+    // (chapter 323), so it waits for stage 6.
+    'walda-frey': {
+      role: { it: 'Moglie di Roose Bolton', en: 'Roose Bolton’s wife' },
+      log: {
+        it: 'È una nipote di lord Walder Frey. Roose Bolton l’ha scelta in sposa perché lord Walder ha offerto a Roose in dote il peso della ragazza in argento.',
+        en: 'She is a granddaughter of Lord Walder Frey. Roose Bolton chose her as his bride because Lord Walder offered Roose her weight in silver as a dowry.',
+      },
+      status: [{ episode: 45, chapter: 304, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 45,
+          chapter: 304,
+          value: { it: 'Casa Bolton', en: 'House Bolton' },
+        },
+      ],
+    },
+    // Books only: his log holds what Sansa VI of A Storm of Swords (chapter
+    // 212) and Sansa I of A Feast for Crows (chapter 236) tell. In the
+    // Fingers he drives the drunken singer Marillion away from Sansa; at the
+    // Eyrie Petyr tells Sansa that Ser Lothor knows who she is, and that
+    // Lothor and Oswell Kettleblack watch each other for him; Sansa has
+    // Lothor lock young Lord Robert in the boy's room at night (A Wiki of Ice and
+    // Fire, Lothor Brune, citing Chapters 68 of A Storm of Swords and 10 of
+    // A Feast for Crows).
+    'lothor-brune': {
+      role: {
+        it: 'Cavaliere al servizio di Petyr Baelish',
+        en: 'Knight in Petyr Baelish’s service',
+      },
+      log: {
+        it: 'Serve Petyr Baelish. Alle Dita, Lothor allontana da Sansa il cantastorie Marillion, ubriaco. Al Nido dell’Aquila Petyr dice a Sansa che ser Lothor sa chi è lei davvero, e che Lothor e Oswell Kettleblack si sorvegliano a vicenda per conto di Petyr. Su richiesta di Sansa, Lothor chiude il giovane lord Robert nella stanza del ragazzo per la notte.',
+        en: 'He serves Petyr Baelish. In the Fingers, Lothor drives the drunken singer Marillion away from Sansa. At the Eyrie Petyr tells Sansa that Ser Lothor knows who she really is, and that Lothor and Oswell Kettleblack watch each other for Petyr. At Sansa’s request, Lothor shuts young Lord Robert in the boy’s own room for the night.',
+      },
+      status: [
+        { episode: 41, chapter: 236, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 41,
+          chapter: 236,
+          source: 'chapter',
+          value: {
+            it: 'Al servizio di Petyr Baelish',
+            en: 'In Petyr Baelish’s service',
+          },
+        },
+      ],
+    },
     // #1847: Meereen. Daenerys's season-5 story is A Dance with Dragons' in
     // the books (site 272 + chapter N), so a book threshold there is kept as
     // a later one (#852) and nothing of it is told before it; a show-only
@@ -957,6 +1088,130 @@ export const season5: ThronesSaga = {
         en: 'A knight of House Dayne of High Hermitage called Darkstar, one of Princess Arianne’s companions.',
       },
       visual: { art: 'gerold-dayne', tint: 'blue' },
+    },
+    // #1844: Braavos.
+    // Books: Arya II (site chapter 248), the old priest tells Arya of "The
+    // one you call waif" (A Wiki of Ice and Fire, Waif, quotes, citing
+    // Chapter 22).
+    // Arya I (232) has her appear, named only in Arya's narration (owner
+    // check). The show's acolyte (from "High Sparrow", episode 43) is never
+    // called the waif aloud on the pages read, so the record is the books'
+    // alone; episode 43, which adapts Arya II, only orders it. Italian:
+    // "L'Orfana", Italian Wikipedia's cast table for the show; the Mondadori
+    // form is not checked.
+    {
+      id: 'waif',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 43,
+      revealedAtChapter: 248,
+      name: { it: 'Orfana', en: 'Waif' },
+      summary: {
+        it: 'Una ragazza pallida che serve nel tempio di Braavos dove Arya viene accolta.',
+        en: 'A pale girl who serves in the temple in Braavos where Arya is taken in.',
+      },
+      visual: { art: 'waif', tint: 'ivory' },
+    },
+    // Books: Arya I (site chapter 232), the captain makes sure Arya knows
+    // his name before she goes ashore (Ice and Fire Wiki, Ternesio Terys; A
+    // Wiki of Ice and Fire, Chapter 6: the sailors and the captain try to
+    // get her to learn their names). The line is not quoted (owner check).
+    // Stage 4 left him pending from Arya XIII (218), where the synopsis calls
+    // him the captain. The show's captain ("The Children", 40; "The House of
+    // Black and White", 42) is never named aloud on the pages read, so the
+    // record is the books' alone; episode 42, which adapts Arya I, only
+    // orders it.
+    {
+      id: 'ternesio-terys',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 232,
+      name: { it: 'Ternesio Terys', en: 'Ternesio Terys' },
+      summary: {
+        it: 'Il capitano braavosiano che porta Arya a Braavos.',
+        en: 'The Braavosi captain who carries Arya to his home city.',
+      },
+      visual: { art: 'ternesio-terys', tint: 'azure' },
+    },
+    // Show: "The Dance of Dragons" (episode 49), Lhara: "Oh, let her in,
+    // Brusco, I'm hungry" (Game of Thrones Wiki, Lhara, quoted).
+    // Books: Cat of the Canals (site chapter 260), his first appearance: Arya
+    // sells his shellfish and sleeps with his daughters (A Wiki of Ice and
+    // Fire, Chapter 34). Arya II (248) names him aloud before he appears,
+    // when the old priest tells Arya to find a fishmonger named Brusco; the
+    // gate is his first appearance after it, as Doran's is after his name is
+    // said in season 4 (owner check: whether 260 says the name aloud, or
+    // 248 should be the gate). Episode 49 adapts A Dance with Dragons'
+    // chapters for Arya, far from 260, so the pair vouches for no chapter
+    // table row.
+    {
+      id: 'brusco',
+      kind: 'character',
+      revealedAtEpisode: 49,
+      revealedAtChapter: 260,
+      unanchored: true,
+      name: { it: 'Brusco', en: 'Brusco' },
+      summary: {
+        it: 'Un uomo di Braavos che Arya incontra mentre vende molluschi per la città.',
+        en: 'A man of Braavos whom Arya meets while she sells shellfish in the city.',
+      },
+      visual: { art: 'brusco', tint: 'sand' },
+    },
+    // #1846: Winterfell.
+    // Show: "Kill the Boy" (episode 45), Roose at dinner: "Walda and I have
+    // some good news as well" (Game of Thrones Wiki, the episode's quotes).
+    // She is on screen from "The Lion and the Rose" (32) and greets Sansa in
+    // "High Sparrow" (43), named only in the synopses there.
+    // Books: Reek III of A Dance with Dragons (site chapter 304), Roose to
+    // Theon: "Lady Walda is a Frey" (Ice and Fire Wiki, Walda Frey, quoted).
+    // That is past the stage, a later threshold kept (#852): a book reader
+    // at 271 never sees her. Lower book points (owner check): Arya X of A
+    // Clash of Kings (138), where Qyburn reads Roose a letter from her;
+    // Jaime V (181), where Roose tells Jaime and Brienne he chose to wed
+    // Walda Frey (synopsis, not quoted); Catelyn VII (195), where she speaks
+    // at the wedding feast, named in narration. Roose's book chronicle at 181
+    // and his relationship notes, the first ordered at episode 20, say the
+    // name before the record opens (`nameSaidAt`). Italian: Italian
+    // Wikipedia's section "Walda Frey".
+    {
+      id: 'walda-frey',
+      kind: 'character',
+      revealedAtEpisode: 45,
+      revealedAtChapter: 304,
+      nameSaidAt: 20,
+      name: { it: 'Walda Frey', en: 'Walda Frey' },
+      summary: {
+        it: 'La giovane moglie di Roose Bolton, una nipote di lord Walder Frey.',
+        en: 'Roose Bolton’s young wife, a granddaughter of Lord Walder Frey.',
+      },
+      visual: { art: 'walda-frey', tint: 'pink' },
+    },
+    // Books: Sansa I of A Feast for Crows (site chapter 236), Petyr to
+    // Sansa: "Ser Lothor knows as well" (A Wiki of Ice and Fire, Lothor
+    // Brune and Oswell Kettleblack, quoted, citing Chapter 10). Lower
+    // points (owner check): Sansa VI of A Storm of Swords (212), where
+    // Sansa's thoughts name him, and the tourneys of the first two books,
+    // where narration names him among the jousters. Robar Royce's chronicle
+    // names him at the Hand's tourney, ordered at episode 4 (`nameSaidAt`).
+    // The show's Lothor is a bit part of "The North Remembers" (episode 11)
+    // with no season-5 scene, so the record is the books' alone; no season-5
+    // episode lists Sansa I, and episode 41, the season's first Vale
+    // episode, only orders it. Italian: the name as Italian Wikipedia's
+    // Dontos Hollard section writes it; no section of its own.
+    {
+      id: 'lothor-brune',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 41,
+      revealedAtChapter: 236,
+      nameSaidAt: 4,
+      name: { it: 'Lothor Brune', en: 'Lothor Brune' },
+      summary: {
+        it: 'Un cavaliere al servizio di Petyr Baelish al Nido dell’Aquila.',
+        en: 'A knight in Petyr Baelish’s service at the Eyrie.',
+      },
+      visual: { art: 'lothor-brune', tint: 'ocher' },
     },
     // #1847: Meereen.
     // Show: "Sons of the Harpy" (episode 44), where Daario tells Daenerys

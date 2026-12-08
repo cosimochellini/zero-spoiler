@@ -245,6 +245,15 @@ export const DRAWINGS = {
   'tyene-sand': PERSON,
   'arianne-martell': PERSON,
   'gerold-dayne': PERSON,
+  // #1844: the fifth stage's Braavos cast, `PERSON` until its drawing child
+  // (#1852) draws it.
+  'waif': PERSON,
+  'ternesio-terys': PERSON,
+  'brusco': PERSON,
+  // #1846: the fifth stage's Winterfell cast, `PERSON` until its drawing
+  // child (#1854) draws it.
+  'walda-frey': PERSON,
+  'lothor-brune': PERSON,
   // #1847: the fifth stage's Meereen cast, `PERSON` until its drawing child
   // (#1855) draws it.
   'hizdahr-zo-loraq': PERSON,
