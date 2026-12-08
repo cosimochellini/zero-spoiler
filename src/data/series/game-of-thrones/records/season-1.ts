@@ -2214,8 +2214,8 @@ export const season1: ThronesSaga = {
       revealedAtChapter: 2,
       name: { it: 'Grande Inverno', en: 'Winterfell' },
       summary: {
-        it: 'La sede della Casa Stark, un castello grigio del Nord con un antico parco degli dèi al centro.',
-        en: 'The seat of House Stark, a grey castle in the North with an old godswood at its heart.',
+        it: 'La sede di casa Stark, un castello grigio del Nord.',
+        en: 'The seat of House Stark, a grey castle in the North.',
       },
       visual: { art: 'winterfell', tint: 'ice' },
     },
