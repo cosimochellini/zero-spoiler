@@ -3157,6 +3157,32 @@ export const season2: ThronesSaga = {
             en: 'Craster’s daughter, under Samwell Tarly’s protection at the Wall',
           },
         },
+        // Stage 5 (#1845): she leaves the Wall with Sam and her baby,
+        // bound for Oldtown. "Mother's Mercy" (episode 50), where Sam asks
+        // to take her and Jon lets them go, and Samwell I of A Feast for
+        // Crows (chapter 231), where Jon sends her and "the boy" south with
+        // Sam.
+        {
+          episode: 50,
+          chapter: 231,
+          value: {
+            it: 'Figlia di Craster, in partenza dalla Barriera con Samwell Tarly',
+            en: 'Craster’s daughter, leaving the Wall with Samwell Tarly',
+          },
+        },
+        // Stage 5 (#1845), the books' alone: in Samwell V (chapter 271)
+        // the Cinnamon Wind reaches Oldtown, and Sam leaves her aboard while
+        // he goes to the Citadel. Episode 50 only orders it, as it does
+        // Sam's step there.
+        {
+          episode: 50,
+          chapter: 271,
+          source: 'chapter',
+          value: {
+            it: 'Figlia di Craster, giunta a Vecchia Città con Samwell Tarly',
+            en: 'Craster’s daughter, come to Oldtown with Samwell Tarly',
+          },
+        },
       ],
       log: {
         it: 'È incinta e ha paura di cosa farà Craster se nascerà un maschio. Chiede ai Guardiani della notte di portarla via, ma la spedizione riparte senza di lei.',

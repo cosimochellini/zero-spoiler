@@ -41671,6 +41671,126 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728433",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728433",
       "contentSha256": "8b18b342b26ac68a86e622f3b771b933431ec680790c664bce98c2b599b8d922"
+    },
+    "got-en-Karsi-728200.json": {
+      "locale": "en",
+      "title": "Karsi",
+      "revision": 728200,
+      "revisionDate": "2026-02-05T06:56:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Karsi",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728200",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728200",
+      "contentSha256": "4a7a2656767b5ad2f4e23d410ce22c3bec118b6bb5d101d60d7a2a376a2f61d7"
+    },
+    "got-en-Loboda-728241.json": {
+      "locale": "en",
+      "title": "Loboda",
+      "revision": 728241,
+      "revisionDate": "2026-02-05T07:08:06Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Loboda",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728241",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728241",
+      "contentSha256": "ef31e22dd9139f62c7c22da6f3e90cc90223392c9a384e5f3e0adb552a35c8d2"
+    },
+    "got-en-Wun_Weg_Wun_Dar_Wun-728547.json": {
+      "locale": "en",
+      "title": "Wun Weg Wun Dar Wun",
+      "revision": 728547,
+      "revisionDate": "2026-02-05T09:07:10Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Wun_Weg_Wun_Dar_Wun",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728547",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728547",
+      "contentSha256": "68121565106fd2e92d864910d8b2eaee038315639021e799a08d162a6fda8a0d"
+    },
+    "got-en-Night_King-728334.json": {
+      "locale": "en",
+      "title": "Night King",
+      "revision": 728334,
+      "revisionDate": "2026-02-05T07:28:24Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Night_King",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728334",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728334",
+      "contentSha256": "2d05718d8806310ed2eb1f989d3e63cfc211224a954b08ce42d15ceeb4337af7"
+    },
+    "got-en-Denys_Mallister-728259.json": {
+      "locale": "en",
+      "title": "Denys Mallister",
+      "revision": 728259,
+      "revisionDate": "2026-02-05T07:12:55Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Denys_Mallister",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728259",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728259",
+      "contentSha256": "c92c81a9aef1577ebc26856ff67dda4033deb7019de3f93fbbf799b08e35399f"
+    },
+    "got-en-Johnna-721160.json": {
+      "locale": "en",
+      "title": "Johnna",
+      "revision": 721160,
+      "revisionDate": "2026-01-07T23:58:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Johnna",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=721160",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=721160",
+      "contentSha256": "177ed3a0b85f2866df2165de1d91bf6f5909672e821d53460f3d391b8f7f4558"
+    },
+    "got-en-Dim_Dalba-742950.json": {
+      "locale": "en",
+      "title": "Dim Dalba",
+      "revision": 742950,
+      "revisionDate": "2026-07-08T22:20:40Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Dim_Dalba",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742950",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742950",
+      "contentSha256": "c7c8be2aa2e9974ec169930b5c1a6000e22153286bf3afef2294431824347268"
+    },
+    "iaf-en-Pate-25048.json": {
+      "locale": "en",
+      "title": "Pate",
+      "revision": 25048,
+      "revisionDate": "2021-09-07T10:05:21Z",
+      "url": "https://iceandfire.fandom.com/wiki/Pate",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25048",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25048",
+      "contentSha256": "58f1a945e754a6c85a021326f7e33c4337daa30a39afd5d7a80e12184e519b6b"
+    },
+    "iaf-en-Alleras-16889.json": {
+      "locale": "en",
+      "title": "Alleras",
+      "revision": 16889,
+      "revisionDate": "2016-07-20T13:37:46Z",
+      "url": "https://iceandfire.fandom.com/wiki/Alleras",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16889",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16889",
+      "contentSha256": "4824a4c5701130df50dec0a96cb9f5e34cc2bf8166e90cd58cc387945ec7dde1"
+    },
+    "iaf-en-Dareon-27241.json": {
+      "locale": "en",
+      "title": "Dareon",
+      "revision": 27241,
+      "revisionDate": "2025-02-12T06:50:41Z",
+      "url": "https://iceandfire.fandom.com/wiki/Dareon",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27241",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27241",
+      "contentSha256": "a54d44250a528f93239b3f71b78dd05bf9fd3a758eefc72e76c584f3e6bb1b84"
+    },
+    "iaf-en-Prologue_-_A_Feast_for_Crows-23174.json": {
+      "locale": "en",
+      "title": "Prologue - A Feast for Crows",
+      "revision": 23174,
+      "revisionDate": "2019-05-09T11:09:15Z",
+      "url": "https://iceandfire.fandom.com/wiki/Prologue_-_A_Feast_for_Crows",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23174",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23174",
+      "contentSha256": "54534d4206c135ae11a37bd778efc7187216d9b54e11921c737c888b4b41e444"
+    },
+    "iaf-en-Leo_Tyrell_(son_of_Moryn)-27075.json": {
+      "locale": "en",
+      "title": "Leo Tyrell (son of Moryn)",
+      "revision": 27075,
+      "revisionDate": "2025-01-28T15:46:52Z",
+      "url": "https://iceandfire.fandom.com/wiki/Leo_Tyrell_%28son_of_Moryn%29",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27075",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27075",
+      "contentSha256": "1b43d68c05d41048aa4eec5c9df7fae72ef10fa0d323f1b3190afecbb26e1374"
     }
   }
 }

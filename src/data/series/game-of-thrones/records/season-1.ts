@@ -4186,7 +4186,30 @@ export const season1: ThronesSaga = {
     'aemon': {
       relationships: season1Relationships.aemon,
       chronicle: season1Chronicles.aemon,
-      role: { it: 'Maestro di Castello Nero', en: 'Maester of Castle Black' },
+      role: [
+        {
+          episode: 3,
+          chapter: 22,
+          value: {
+            it: 'Maestro di Castello Nero',
+            en: 'Maester of Castle Black',
+          },
+        },
+        // Stage 5 (#1845), the books' alone: Jon sends him to Oldtown by sea
+        // with Sam and Gilly in Samwell I of A Feast for Crows (chapter
+        // 231). The show keeps him at Castle Black until he dies there in
+        // "The Gift" (episode 47); episode 42, the first whose "In the
+        // books" lists Samwell I, only orders it.
+        {
+          episode: 42,
+          chapter: 231,
+          source: 'chapter',
+          value: {
+            it: 'Maestro dei Guardiani della notte, mandato per mare a Vecchia Città',
+            en: 'Maester of the Night’s Watch, sent to Oldtown by sea',
+          },
+        },
+      ],
       log: {
         it: 'È molto anziano e cieco. Siede con il lord comandante quando a Tyrion Lannister viene chiesto di far sapere a corte che la Barriera ha bisogno di uomini.',
         en: 'He is very old and blind. He sits with the Lord Commander when Tyrion Lannister is asked to tell the court that the Wall needs men.',
@@ -4247,6 +4270,34 @@ export const season1: ThronesSaga = {
             en: 'Steward to the Lord Commander',
           },
         },
+        // Stage 5 (#1845): bound for the Citadel to train as a maester.
+        // "Mother's Mercy" (episode 50), where Sam asks Jon to send him to
+        // Oldtown in Aemon's place and Jon lets him go with Gilly, and
+        // Samwell I of A Feast for Crows (chapter 231), where Jon sends him
+        // to the Citadel to replace Aemon, by sea with Gilly and the old
+        // maester. He reaches the Citadel in Samwell V (271), the next step.
+        {
+          episode: 50,
+          chapter: 231,
+          value: {
+            it: 'Confratello dei Guardiani della notte, diretto alla Cittadella per diventare maestro',
+            en: 'Brother of the Night’s Watch, bound for the Citadel to train as a maester',
+          },
+        },
+        // Stage 5 (#1845), the books' alone: he reaches the Citadel in
+        // Samwell V (chapter 271), where Alleras takes him to Archmaester
+        // Marwyn. No season-5 episode adapts the chapter, so the season's
+        // last episode, 50, only orders it, as it does Alleras and Marwyn.
+        // The show brings him to the Citadel in season 6.
+        {
+          episode: 50,
+          chapter: 271,
+          source: 'chapter',
+          value: {
+            it: 'Confratello dei Guardiani della notte, alla Cittadella per diventare maestro',
+            en: 'Brother of the Night’s Watch, at the Citadel to train as a maester',
+          },
+        },
       ],
       log: {
         it: 'Arriva a Castello Nero grasso, impacciato e incapace di combattere. Alliser Thorne lo umilia nel cortile, e Jon prende le sue difese. Racconta che è stato suo padre a mandarlo alla Barriera.',
@@ -4287,6 +4338,45 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord Comandante facente funzione dei Guardiani della notte',
             en: 'Acting Lord Commander of the Night’s Watch',
+          },
+        },
+        // Stage 5 (#1845), the show's alone: the acting post ends when the
+        // brothers choose Jon Lord Commander over him in "The House of Black
+        // and White" (episode 42). Samwell V of A Storm of Swords (chapter
+        // 222), whose choosing Jon's own step pins at 223, only orders it.
+        {
+          episode: 42,
+          chapter: 223,
+          source: 'episode',
+          value: {
+            it: 'Confratello dei Guardiani della notte',
+            en: 'Brother of the Night’s Watch',
+          },
+        },
+        // Stage 5 (#1845), the show's alone: Jon names him First Ranger in
+        // "High Sparrow" (episode 43). Jon II of A Dance with Dragons
+        // (chapter 279), which the episode adapts for that scene, only
+        // orders it; the books never make him First Ranger.
+        {
+          episode: 43,
+          chapter: 279,
+          source: 'episode',
+          value: {
+            it: 'Primo Ranger dei Guardiani della notte',
+            en: 'First Ranger of the Night’s Watch',
+          },
+        },
+        // The show's alone: he leads the brothers who stab Jon in
+        // "Mother's Mercy" (episode 50). In the books another brother leads
+        // the attack in Jon XIII of A Dance with Dragons (chapter 341),
+        // which only orders it.
+        {
+          episode: 50,
+          chapter: 341,
+          source: 'episode',
+          value: {
+            it: 'Capo dell’ammutinamento contro il Lord Comandante Jon Snow',
+            en: 'Leader of the mutiny against Lord Commander Jon Snow',
           },
         },
       ],
@@ -8294,6 +8384,33 @@ export const season1: ThronesSaga = {
             en: 'Sworn brother of the Night’s Watch, steward',
           },
         },
+        // Stage 5 (#1845), the books' alone: aboard the Blackbird with Sam,
+        // Gilly and Aemon, bound for Braavos and a recruiter's post in the
+        // south (Samwell II of A Feast for Crows, chapter 241). Episode 43,
+        // the first whose "In the books" lists Samwell II, only orders it.
+        {
+          episode: 43,
+          chapter: 241,
+          source: 'chapter',
+          value: {
+            it: 'Confratello giurato dei Guardiani della notte, in viaggio per mare con Samwell Tarly',
+            en: 'Sworn brother of the Night’s Watch, at sea with Samwell Tarly',
+          },
+        },
+        // In Braavos he leaves Sam and the others for the brothels and tells
+        // Sam he wants nothing more to do with the black (Samwell III,
+        // chapter 252). Episode 42, which adapts Samwell III for Arya's
+        // bravos, only orders it. His death in Cat of the Canals (260) was
+        // filed before.
+        {
+          episode: 42,
+          chapter: 252,
+          source: 'chapter',
+          value: {
+            it: 'Disertore dei Guardiani della notte, a Braavos',
+            en: 'Deserter from the Night’s Watch, in Braavos',
+          },
+        },
       ],
       log: {
         it: 'Fa parte dello stesso gruppo di reclute di Jon Snow a Castello Nero.',
@@ -8308,6 +8425,14 @@ export const season1: ThronesSaga = {
           episode: 7,
           chapter: 20,
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // Stage 5 (#1845), the books' alone: he forsakes the black in
+        // Braavos (Samwell III, chapter 252), ordered as his role step is.
+        {
+          episode: 42,
+          chapter: 252,
+          source: 'chapter',
+          value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
         },
       ],
     },

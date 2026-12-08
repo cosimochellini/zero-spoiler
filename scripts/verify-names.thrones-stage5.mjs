@@ -33,6 +33,9 @@ export const THRONES_STAGE_5_TITLES = {
   'walda-frey': characters('Walda Frey'),
   // #1847, the fifth stage's Meereen cast.
   'hizdahr-zo-loraq': characters('Hizdahr zo Loraq'),
+  // #1845, the fifth stage's Wall cast.
+  'olly': characters('Olly'),
+  'pate': characters('Pate'),
 }
 
 /**
@@ -59,4 +62,12 @@ export const THRONES_STAGE_5_KEPT = {
   // the name is as the Dontos Hollard section writes it; the Mondadori form
   // is not checked.
   'lothor-brune': 'Lothor Brune',
+  // #1845, the fifth stage's Wall cast. No Italian Wikipedia section:
+  // Denys Mallister's name is the one its cast list gives for the show; the
+  // books' three names stay as they are until the Mondadori forms are
+  // checked.
+  'denys-mallister': 'Denys Mallister',
+  'xhondo': 'Xhondo',
+  'marwyn': 'Marwyn',
+  'alleras': 'Alleras',
 }

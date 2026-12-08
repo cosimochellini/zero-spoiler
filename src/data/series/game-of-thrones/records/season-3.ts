@@ -777,10 +777,42 @@ export const season3: ThronesSaga = {
     },
     'tormund': {
       relationships: season3Relationships.tormund,
-      role: {
-        it: 'Capo dei bruti nell’esercito di Mance Rayder',
-        en: 'Wildling chief in Mance Rayder’s host',
-      },
+      role: [
+        {
+          episode: 23,
+          chapter: 151,
+          value: {
+            it: 'Capo dei bruti nell’esercito di Mance Rayder',
+            en: 'Wildling chief in Mance Rayder’s host',
+          },
+        },
+        // Stage 5 (#1845), the show's alone: Mance burns in "The Wars To
+        // Come" (episode 41) while Tormund is held at Castle Black, captured
+        // in episode 39. Mance's death at 41 / 282 orders it.
+        {
+          episode: 41,
+          chapter: 282,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, prigioniero a Castello Nero',
+            en: 'Wildling chief, prisoner at Castle Black',
+          },
+        },
+        // Stage 5 (#1845), the show's alone: in "Kill the Boy" (episode 45)
+        // Jon unlocks his chains and sends him north to bring the wildlings
+        // south of the Wall (Game of Thrones Wiki, episode synopsis). Jon XI
+        // of A Dance with Dragons (chapter 325), which the episode page
+        // lists for the alliance, only orders it, as it does his status.
+        {
+          episode: 45,
+          chapter: 325,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, liberato da Jon Snow per portare i bruti a sud',
+            en: 'Wildling chief, freed by Jon Snow to bring the free folk south',
+          },
+        },
+      ],
       log: {
         it: 'È nella tenda di Mance Rayder quando Jon Snow viene portato davanti al Re oltre la Barriera.',
         en: 'He is in Mance Rayder’s tent when Jon Snow is brought before the King-Beyond-the-Wall.',
@@ -794,6 +826,12 @@ export const season3: ThronesSaga = {
         // escapes Stannis's charge in Jon X; Jon VIII (chapter 208), the
         // battle at the Wall, only orders it.
         { episode: 39, chapter: 208, source: 'episode', value: 'captured' },
+        // Stage 5 (#1845), the show's alone: Jon unlocks his chains to win
+        // the wildlings' alliance in "Kill the Boy" (episode 45). Jon XI of
+        // A Dance with Dragons (chapter 325), where Jon treats with
+        // Tormund, which the episode page lists for the alliance, only
+        // orders it.
+        { episode: 45, chapter: 325, source: 'episode', value: 'alive' },
       ],
       affiliation: [
         { episode: 23, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },
