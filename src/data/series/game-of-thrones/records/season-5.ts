@@ -273,9 +273,9 @@ export const season5: ThronesSaga = {
       visual: { art: 'xhondo', tint: 'orange' },
     },
     // Books: the prologue (site chapter 226), his own point of view; the
-    // white ravens he tends call his name aloud, "Pate, Pate, Pate", as he
-    // steals the key (A Wiki of Ice and Fire, Pate (novice), citing the
-    // prologue). No quote read has a person say his name in the chapter
+    // white ravens he tends call "Pate, Pate, Pate" whenever they see him
+    // (A Wiki of Ice and Fire, Pate (novice): a paraphrase, not a quote
+    // block, and not tied to the theft). No quote read has a person say his name in the chapter
     // (owner check). The show has no Pate; no season-5 episode adapts the
     // prologue, so the season's first episode, 41, only orders him.
     // Italian: Italian Wikipedia's Pate section.

@@ -3000,6 +3000,19 @@ export const season2: ThronesSaga = {
             en: 'Craster’s daughter, leaving the Wall with Samwell Tarly',
           },
         },
+        // Stage 5 (#1845), the books' alone: in Samwell V (chapter 271)
+        // the Cinnamon Wind reaches Oldtown, and Sam leaves her aboard while
+        // he goes to the Citadel. Episode 50 only orders it, as it does
+        // Sam's step there.
+        {
+          episode: 50,
+          chapter: 271,
+          source: 'chapter',
+          value: {
+            it: 'Figlia di Craster, giunta alla Vecchia Città con Samwell Tarly',
+            en: 'Craster’s daughter, come to Oldtown with Samwell Tarly',
+          },
+        },
       ],
       log: {
         it: 'È incinta e ha paura di cosa farà Craster se nascerà un maschio. Chiede ai Guardiani della notte di portarla via, ma la spedizione riparte senza di lei.',

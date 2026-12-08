@@ -140,6 +140,14 @@ const STEPS: (Text & {
     chapter: 231,
   },
   {
+    id: 'gilly',
+    en: 'Craster’s daughter, come to Oldtown with Samwell Tarly',
+    it: 'Figlia di Craster, giunta alla Vecchia Città con Samwell Tarly',
+    episode: 50,
+    chapter: 271,
+    source: 'chapter',
+  },
+  {
     id: 'aemon',
     en: 'Maester of the Night’s Watch, sent to Oldtown by sea',
     it: 'Maestro dei Guardiani della notte, mandato per mare a Vecchia Città',
