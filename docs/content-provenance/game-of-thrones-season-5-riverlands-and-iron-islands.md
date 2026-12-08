@@ -76,8 +76,9 @@ Opening texts:
   itself, where a second shared step cannot sit.
 - **Hyle**: "Knight in Lord Randyll Tarly's service", House Hunt in House
   Tarly's service; "Knight sent by Lord Randyll Tarly to follow Brienne of
-  Tarth" at 246 (Brienne IV, ordered 43); `captured` at 268 (Brienne VIII,
-  ordered 58).
+  Tarth" at 246 (Brienne IV, ordered 43); "Knight no longer in Lord Randyll
+  Tarly's service, riding with Brienne of Tarth" and House Hunt at 251 (Brienne
+  V, ordered 57); `captured` at 268 (Brienne VIII, ordered 58).
 - **Nimble Dick**: "Guide hired by Brienne of Tarth", no house; `deceased` at
   246 (Brienne IV: Shagwell kills him at the Whispers, ordered 43).
 - **Genna**: "Tywin Lannister's sister, Emmon Frey's wife", House Lannister.

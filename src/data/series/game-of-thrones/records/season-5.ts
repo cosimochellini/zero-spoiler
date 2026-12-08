@@ -982,6 +982,18 @@ export const season5: ThronesSaga = {
             en: 'Knight sent by Lord Randyll Tarly to follow Brienne of Tarth',
           },
         },
+        // Brienne V (251): Hyle tells Brienne he is no longer in Lord
+        // Tarly's service and rides on with her (Chapter 25). "The Broken
+        // Man" (57) lists the chapter and orders it.
+        {
+          episode: 57,
+          chapter: 251,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere non più al servizio di lord Randyll Tarly, in viaggio con Brienne di Tarth',
+            en: 'Knight no longer in Lord Randyll Tarly’s service, riding with Brienne of Tarth',
+          },
+        },
       ],
       log: {
         it: 'Alle porte di Maidenpool salva Brienne di Tarth da uno scontro con le guardie e porta Brienne da lord Randyll Tarly. Ad Alto Giardino Hyle era stato uno dei giovani cavalieri che avevano corteggiato Brienne per una scommessa.',
@@ -1004,6 +1016,12 @@ export const season5: ThronesSaga = {
             it: 'Casa Hunt, al servizio di Casa Tarly',
             en: 'House Hunt, in House Tarly’s service',
           },
+        },
+        {
+          episode: 57,
+          chapter: 251,
+          source: 'chapter',
+          value: { it: 'Casa Hunt', en: 'House Hunt' },
         },
       ],
     },
@@ -1151,8 +1169,8 @@ export const season5: ThronesSaga = {
     },
     // Books only: his log is what Jaime V (259) tells. He commands the
     // camps before Riverrun, complains of the Freys and of Ryman's daily
-    // noose for Edmure, and has sworn not to cut his hair until his father
-    // is avenged (A Wiki of Ice and Fire, Chapter 33 and Daven Lannister).
+    // noose for Edmure, and keeps the hair he had vowed not to cut until his
+    // father was avenged, a vengeance Robb Stark took from him (A Wiki of Ice and Fire, Chapter 33 and Daven Lannister).
     'daven-lannister': {
       role: [
         {

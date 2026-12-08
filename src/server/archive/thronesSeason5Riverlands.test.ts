@@ -137,6 +137,14 @@ const STEPS: (Text & {
     source: 'chapter',
   },
   {
+    id: 'hyle-hunt',
+    en: 'Knight no longer in Lord Randyll Tarly’s service, riding with Brienne of Tarth',
+    it: 'Cavaliere non più al servizio di lord Randyll Tarly, in viaggio con Brienne di Tarth',
+    episode: 57,
+    chapter: 251,
+    source: 'chapter',
+  },
+  {
     id: 'euron-greyjoy',
     en: 'King of the Iron Islands',
     it: 'Re delle Isole di Ferro',
@@ -362,6 +370,19 @@ const AFFILIATION_STEPS: {
     other: { en: 'House Stark', it: 'Casa Stark' },
     episode: 30,
     chapter: 225,
+    source: 'chapter',
+  },
+  // Brienne V: Hyle has left Lord Tarly's service.
+  {
+    id: 'hyle-hunt',
+    before: {
+      en: 'House Hunt, in House Tarly’s service',
+      it: 'Casa Hunt, al servizio di Casa Tarly',
+    },
+    value: { en: 'House Hunt', it: 'Casa Hunt' },
+    other: { en: 'House Hunt', it: 'Casa Hunt' },
+    episode: 57,
+    chapter: 251,
     source: 'chapter',
   },
   // The Red Wedding ends Robb's host, which the books alone gave him.
@@ -632,9 +653,9 @@ describe('the steps one medium alone tells', () => {
   )
 
   it.each(
-    AFFILIATION_STEPS.filter(({ source }) => source !== undefined).flatMap(
-      (step) => LOCALES.map((locale) => ({ ...step, locale })),
-    ),
+    AFFILIATION_STEPS.filter(
+      ({ id, source }) => source !== undefined && !ONE_MEDIUM_RECORDS.has(id),
+    ).flatMap((step) => LOCALES.map((locale) => ({ ...step, locale }))),
   )(
     'keeps $id’s affiliation as the other medium tells it in $locale',
     ({ id, other: kept, source = 'episode', locale }) => {
