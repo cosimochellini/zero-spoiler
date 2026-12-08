@@ -37,8 +37,8 @@ and Fire's synopses and Character Lists of _A Dance with Dragons_' Chapters 2,
 11, 23, 30, 36, 52 and 55, and its Hizdahr zo Loraq page; and the Ice and Fire
 Wiki's pages for Hizdahr zo Loraq and Barristan Selmy.
 
-Counts: 1 filed (in both media), 6 earlier records stepped, 3 pending, 3 owner
-checks on a gate, the rest omitted.
+Counts: 1 filed (in both media), 5 earlier records stepped (6 steps), 3 pending,
+3 owner checks on a gate, the rest omitted.
 
 ## Filed
 
