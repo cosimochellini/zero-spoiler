@@ -2567,8 +2567,8 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'È il capitano della Marina al comando della base di Loguetown, la città dove il Re dei Pirati nacque e fu giustiziato e da cui ogni pirata dell’East Blue parte per la Rotta Maggiore. Nessuno dei pirati che ha inseguito è arrivato al mare aperto: per strada, due di loro si lamentano che ha arrestato il loro capitano e messo fine al loro viaggio. Il mercante di spade della città dice che i criminali erano i suoi clienti migliori finché non è arrivato Smoker, e lo chiama un mostro, uno che ha mangiato un frutto del diavolo. Alla base viene a sapere che in città sono stati avvistati dei pirati.',
-        en: 'He is the Marine captain who commands the base at Loguetown, the town where the Pirate King was born and executed and from which every East Blue pirate sets out for the Grand Line. None of the pirates he has chased has reached open water: in the street, two of them complain that he has arrested their captain and ended their voyage. The town’s sword dealer says criminals were his best customers until Smoker took charge, and calls him a monster, a man who has eaten a Devil Fruit. At the base he hears that pirates have been sighted in the town.',
+        it: 'È il capitano della Marina al comando della base di Loguetown, la città dove il Re dei Pirati nacque e fu giustiziato e da cui ogni pirata dell’East Blue parte per la Rotta Maggiore. Nessuno dei pirati che ha inseguito è arrivato al mare aperto: per strada, due di loro si lamentano che ha arrestato il loro capitano e messo fine al loro viaggio.',
+        en: 'He is the Marine captain who commands the base at Loguetown, the town where the Pirate King was born and executed and from which every East Blue pirate sets out for the Grand Line. None of the pirates he has chased has reached open water: in the street, two of them complain that he has arrested their captain and ended their voyage.',
       },
       status: [{ episode: 49, value: 'alive' }],
       affiliation: [
