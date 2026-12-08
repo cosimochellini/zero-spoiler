@@ -692,6 +692,18 @@ export const season3: ThronesSaga = {
             en: 'Wildling chief in Mance Rayder’s host',
           },
         },
+        // Stage 5 (#1845), the show's alone: Mance burns in "The Wars To
+        // Come" (episode 41) while Tormund is held at Castle Black, captured
+        // in episode 39. Mance's death at 41 / 282 orders it.
+        {
+          episode: 41,
+          chapter: 282,
+          source: 'episode',
+          value: {
+            it: 'Capo dei bruti, prigioniero a Castello Nero',
+            en: 'Wildling chief, prisoner at Castle Black',
+          },
+        },
         // Stage 5 (#1845), the show's alone: in "Kill the Boy" (episode 45)
         // Jon unlocks his chains and sends him north to bring the wildlings
         // south of the Wall (Game of Thrones Wiki, episode synopsis). Jon XI

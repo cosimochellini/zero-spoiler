@@ -142,7 +142,7 @@ const STEPS: (Text & {
   {
     id: 'gilly',
     en: 'Craster’s daughter, come to Oldtown with Samwell Tarly',
-    it: 'Figlia di Craster, giunta alla Vecchia Città con Samwell Tarly',
+    it: 'Figlia di Craster, giunta a Vecchia Città con Samwell Tarly',
     episode: 50,
     chapter: 271,
     source: 'chapter',
@@ -193,6 +193,14 @@ const STEPS: (Text & {
     it: 'Capo dell’ammutinamento contro il Lord Comandante Jon Snow',
     episode: 50,
     chapter: 341,
+    source: 'episode',
+  },
+  {
+    id: 'tormund',
+    en: 'Wildling chief, prisoner at Castle Black',
+    it: 'Capo dei bruti, prigioniero a Castello Nero',
+    episode: 41,
+    chapter: 282,
     source: 'episode',
   },
   {
@@ -439,9 +447,12 @@ describe('the steps one medium alone tells', () => {
   // A step on a record both media hold never reaches the other medium's
   // reader: not at the number that only orders it, not at the stage's
   // edge, not at that medium's last count.
+  // The one-medium records are the test's own pins (RECORDS), not the data.
+  const ONE_MEDIUM_RECORDS = new Set(
+    RECORDS.filter(({ source }) => source !== undefined).map(({ id }) => id),
+  )
   const ONE_MEDIUM = STEPS.filter(
-    ({ id, source }) =>
-      source !== undefined && character(id).source === undefined,
+    ({ id, source }) => source !== undefined && !ONE_MEDIUM_RECORDS.has(id),
   ).flatMap((step) => LOCALES.map((locale) => ({ ...step, locale })))
 
   it.each(ONE_MEDIUM)(

@@ -70,12 +70,12 @@ to order it. Every new record shows the placeholder bust until the drawing child
 | `alleras` (books only)        | none: the show has no Alleras; 50 orders him                                                                                                                                     | 271, Samwell V: "An acolyte. Alleras, by some called Sphinx." (A Wiki of Ice and Fire, Alleras, quotes)                                                                               |
 
 - **Olly**: steward to Lord Commander Jon Snow, Night's Watch, alive. His log
-  holds episodes 33 to 43: the boy from the Gift whose parents wildlings killed,
-  training in the yard, Jon's steward who brings the sword for Janos Slynt's
-  execution. Role step at 50, "Steward among the mutineers against Jon Snow"
-  ("Mother's Mercy", ordered at 341, Jon XIII). His hanging in season 6 is past
-  the stage and not filed (Alliser, Othell and Bowen's deaths at 53 were filed
-  by earlier stages). Italian: Italian Wikipedia's Olly section.
+  holds episodes 41 to 43: training in the yard, Jon's steward who brings the
+  sword for Janos Slynt's execution. Role step at 50, "Steward among the
+  mutineers against Jon Snow" ("Mother's Mercy", ordered at 341, Jon XIII). His
+  hanging in season 6 is past the stage and not filed (Alliser, Othell and
+  Bowen's deaths at 53 were filed by earlier stages). Italian: Italian
+  Wikipedia's Olly section.
 - **Denys Mallister**: Commander of the Shadow Tower, Night's Watch, alive. His
   log holds episodes 41 and 42: Sam tells Gilly that Denys is a good man
   standing against Alliser; at the choosing a brother puts him forward, Jon

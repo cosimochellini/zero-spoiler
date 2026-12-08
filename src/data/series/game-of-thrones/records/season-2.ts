@@ -3009,7 +3009,7 @@ export const season2: ThronesSaga = {
           chapter: 271,
           source: 'chapter',
           value: {
-            it: 'Figlia di Craster, giunta alla Vecchia Città con Samwell Tarly',
+            it: 'Figlia di Craster, giunta a Vecchia Città con Samwell Tarly',
             en: 'Craster’s daughter, come to Oldtown with Samwell Tarly',
           },
         },

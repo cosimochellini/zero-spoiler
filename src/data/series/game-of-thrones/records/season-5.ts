@@ -29,9 +29,10 @@ export const season5: ThronesSaga = {
   },
   dossiers: {
     // #1845: the Wall, and Sam's road to Oldtown.
-    // Show only: his log is what episodes 33 to 43 show. He is the boy from
-    // a village in the Gift whose parents the wildlings killed ("Breaker of
-    // Chains", 33); he trains in the yard of Castle Black ("The Wars To
+    // Show only: his log is what episodes 41 to 43 show. The boy from the
+    // Gift whose parents the wildlings killed ("Breaker of Chains", 33) is
+    // tied to Olly only in "Kill the Boy" (45), so the log leaves it out; he
+    // trains in the yard of Castle Black ("The Wars To
     // Come", 41), and in "High Sparrow" (43) Jon has him bring his sword for
     // Janos Slynt's execution, and Davos has him recite the Night's Watch
     // oath (Game of Thrones Wiki, Olly and "High Sparrow").
@@ -61,8 +62,8 @@ export const season5: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Viene da un villaggio del Dono, e i bruti hanno ucciso i suoi genitori. A Castello Nero si allena nel cortile con Jon Snow. Quando Jon diventa Lord Comandante, Olly è l’attendente di Jon: è Olly a portare a Jon la spada per l’esecuzione di Janos Slynt.',
-        en: 'He comes from a village in the Gift, and wildlings killed his parents. At Castle Black he trains in the yard with Jon Snow. Once Jon is Lord Commander, Olly is Jon’s steward: Olly brings Jon the sword for Janos Slynt’s execution.',
+        it: 'A Castello Nero si allena nel cortile con Jon Snow. Quando Jon diventa Lord Comandante, Olly è l’attendente di Jon: è Olly a portare a Jon la spada per l’esecuzione di Janos Slynt.',
+        en: 'At Castle Black he trains in the yard with Jon Snow. Once Jon is Lord Commander, Olly is Jon’s steward: Olly brings Jon the sword for Janos Slynt’s execution.',
       },
       status: [
         { episode: 43, chapter: 279, source: 'episode', value: 'alive' },
