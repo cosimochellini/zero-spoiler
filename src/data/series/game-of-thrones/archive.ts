@@ -163,6 +163,12 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jon-snow',
     'samwell-tarly',
     'olly',
+    // Tyrion and Varys's road (#1848): the fugitive bound for Daenerys, the
+    // former master of whisperers who sets him on the way, and the banished
+    // knight who takes him captive.
+    'tyrion-lannister',
+    'varys',
+    'jorah-mormont',
   ],
 }
 

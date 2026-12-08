@@ -4543,6 +4543,17 @@ export const season1: ThronesSaga = {
           chapter: 5,
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
+        // #1848, the show's alone: in Daenerys's service from "Hardhome"
+        // (episode 48), ordered at Tyrion XII (338), as his role step is.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Al servizio di Daenerys Targaryen',
+            en: 'Daenerys Targaryen’s service',
+          },
+        },
       ],
       log: {
         it: 'È un nano, il più giovane dei fratelli della regina. Viaggia verso Grande Inverno con la corte.',
@@ -4614,6 +4625,92 @@ export const season1: ThronesSaga = {
           chapter: 221,
           value: { it: 'Fuggiasco', en: 'Fugitive' },
         },
+        // #1848, stage 5: Tyrion and Varys's road. Every book side is A
+        // Dance with Dragons (site 272 + its chapter N), a later threshold
+        // kept (#852): nothing of it is told at 271. A Feast for Crows has no
+        // Tyrion chapter.
+        // He sets out east to Daenerys: "The Wars To Come" (episode 41),
+        // where he agrees to ride with Varys to Meereen to meet her, and
+        // Tyrion II (Chapter 5, site 277), where Illyrio sends him on to meet
+        // her (Game of Thrones Wiki, the episode; A Wiki of Ice and Fire,
+        // Chapter 5). Tyrion I (273) has Illyrio only propose her.
+        {
+          episode: 41,
+          chapter: 277,
+          value: {
+            it: 'Fuggiasco, in viaggio verso est per raggiungere Daenerys Targaryen',
+            en: 'Fugitive, on his way east to Daenerys Targaryen',
+          },
+        },
+        // Jorah's captive: "High Sparrow" (episode 43), where Jorah seizes
+        // him on the Long Bridge of Volantis, and Tyrion VII (Chapter 27,
+        // site 299), where Tyrion tells his captor he knows him for Ser Jorah
+        // Mormont. Tyrion VI (294) has an unnamed man seize him in Selhorys,
+        // so the role names Jorah only from 299; the status opens at 294.
+        {
+          episode: 43,
+          chapter: 299,
+          value: {
+            it: 'Prigioniero di Jorah Mormont',
+            en: 'Jorah Mormont’s captive',
+          },
+        },
+        // The show's alone: Malko's slavers take him and Jorah on the shore
+        // of Slaver's Bay in "Unbowed, Unbent, Unbroken" (episode 46),
+        // ordered at Tyrion IX (Chapter 40, site 312), which the episode
+        // page lists for the slavers sighting them. The books' slavers take
+        // the ship off-page, and Tyrion X (319) opens at the auction.
+        {
+          episode: 46,
+          chapter: 312,
+          source: 'episode',
+          value: {
+            it: 'Prigioniero di schiavisti, insieme a Jorah Mormont',
+            en: 'Captive of slavers, with Jorah Mormont',
+          },
+        },
+        // Sold with Jorah to one master, Yezzan zo Qaggaz: "The Gift"
+        // (episode 47), where Yezzan buys Jorah and then Tyrion, and Tyrion
+        // X (Chapter 47, site 319), where Yezzan buys Tyrion and Penny and
+        // then Jorah (Game of Thrones Wiki, the episode and Malko; A Wiki of
+        // Ice and Fire, Chapter 47). Yezzan is not filed, so the text does
+        // not name him.
+        {
+          episode: 47,
+          chapter: 319,
+          value: {
+            it: 'Schiavo, comprato dallo stesso padrone di Jorah Mormont',
+            en: 'Slave, bought by the same master as Jorah Mormont',
+          },
+        },
+        // The show's alone from here: the books' Tyrion stays a slave of the
+        // Yunkai'i outside Meereen and never meets Daenerys in A Dance with
+        // Dragons. Brought before her, he is spared and kept as her adviser
+        // in "Hardhome" (episode 48; Game of Thrones Wiki, the episode),
+        // ordered at Tyrion XII (Chapter 66, site 338), the one Tyrion
+        // chapter the episode page lists.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Consigliere di Daenerys Targaryen',
+            en: 'Adviser to Daenerys Targaryen',
+          },
+        },
+        // Left with Grey Worm and Missandei to keep Meereen while Jorah and
+        // Daario search for Daenerys, in "Mother's Mercy" (episode 50),
+        // ordered at The Queensguard (Chapter 55, site 327), as #1847 orders
+        // Grey Worm's and Missandei's steps of the same scene.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Consigliere di Daenerys Targaryen, aiuta a governare Meereen in assenza della regina',
+            en: 'Adviser to Daenerys Targaryen, helping run Meereen in the queen’s absence',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
@@ -4626,6 +4723,15 @@ export const season1: ThronesSaga = {
         // `captured` throughout (#1771, `CharacterStatus`).
         { episode: 32, chapter: 204, value: 'captured' },
         { episode: 40, chapter: 221, value: 'alive' },
+        // #1848: seized and held, by Jorah, then by slavers, then as a
+        // slave: "High Sparrow" (episode 43) and Tyrion VI (Chapter 22, site
+        // 294), where a Westerosi man takes him prisoner in Selhorys to be
+        // delivered to the queen (A Wiki of Ice and Fire, Chapter 22).
+        { episode: 43, chapter: 294, value: 'captured' },
+        // The show's alone: Daenerys spares him and takes him into her
+        // service, "Hardhome" (episode 48), ordered at Tyrion XII (338). The
+        // books keep him a slave past the stage.
+        { episode: 48, chapter: 338, source: 'episode', value: 'alive' },
       ],
     },
     'tywin-lannister': {
@@ -5426,7 +5532,52 @@ export const season1: ThronesSaga = {
     'varys': {
       relationships: season1Relationships.varys,
       chronicle: season1Chronicles.varys,
-      role: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
+      role: [
+        {
+          episode: 3,
+          chapter: 19,
+          value: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
+        },
+        // #1848, stage 5: gone from the court since he got Tyrion out of the
+        // city. "The Wars To Come" (episode 41) has him in Pentos with
+        // Tyrion, unable to go back to King's Landing; Cersei I of A Feast
+        // for Crows (site chapter 229, Chapter 3) has Cersei find him absent
+        // from the Red Keep and send Ser Meryn to find him (Game of Thrones
+        // Wiki, the episode; A Wiki of Ice and Fire, Chapter 3).
+        {
+          episode: 41,
+          chapter: 229,
+          value: {
+            it: 'Maestro dei sussurri, sparito dalla Fortezza Rossa',
+            en: 'Master of whisperers, vanished from the Red Keep',
+          },
+        },
+        // Qyburn takes his place on the small council at the pair of
+        // Qyburn's own step in `season-3.ts`: "The House of Black and White"
+        // (episode 42) and Cersei IV (site chapter 243, Chapter 17), where
+        // Qyburn "has replaced Varys on the council" (A Wiki of Ice and Fire).
+        {
+          episode: 42,
+          chapter: 243,
+          value: {
+            it: 'Ex maestro dei sussurri, sparito dalla Fortezza Rossa',
+            en: 'Former master of whisperers, vanished from the Red Keep',
+          },
+        },
+        // The show's alone: he walks up to Tyrion on the walls of Meereen
+        // and offers his little birds to help run the city, "Mother's Mercy"
+        // (episode 50; Game of Thrones Wiki, the episode and Varys), ordered
+        // at The Queensguard (327), as Tyrion's step of the same episode.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Ex maestro dei sussurri, giunto a Meereen per affiancare Tyrion Lannister',
+            en: 'Former master of whisperers, come to Meereen to join Tyrion Lannister',
+          },
+        },
+      ],
       log: {
         it: 'Siede nel Concilio ristretto come maestro dei sussurri, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
         en: 'He sits on the small council as master of whisperers, and his informers tell him what happens in the city. He knows Catelyn has arrived in secret and joins her meeting with Littlefinger to look at the dagger.',
@@ -5440,6 +5591,33 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 19,
           value: { it: 'Concilio ristretto', en: 'Small council' },
+        },
+        // #1848, the show's alone: in Pentos he tells Tyrion that he and
+        // Illyrio have worked in secret to restore House Targaryen, "The Wars
+        // To Come" (episode 41; Game of Thrones Wiki, the episode and Varys).
+        // Cersei II of A Feast for Crows (233), which the episode adapts,
+        // only orders it, before the books' own step at 243, so that a
+        // reader of the books could never reach it in their place.
+        {
+          episode: 41,
+          chapter: 233,
+          source: 'episode',
+          value: {
+            it: 'Sostenitore di Casa Targaryen',
+            en: 'Supporter of House Targaryen',
+          },
+        },
+        // The books' alone: off the council once Qyburn has his seat, at the
+        // pair of his role step above; A Feast for Crows tells nothing of
+        // whom he serves. Episode 42 only orders it.
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: {
+            it: 'Ex membro del concilio ristretto',
+            en: 'Former member of the small council',
+          },
         },
       ],
     },
@@ -6034,6 +6212,84 @@ export const season1: ThronesSaga = {
             en: 'Knight banished by Daenerys',
           },
         },
+        // #1848, stage 5: Tyrion and Varys's road. Every book side is A
+        // Dance with Dragons (site 272 + its chapter N), a later threshold
+        // kept (#852): nothing of it is told at 271.
+        // He seizes Tyrion: "High Sparrow" (episode 43), on the Long Bridge
+        // of Volantis, and Tyrion VII (Chapter 27, site 299), the first
+        // chapter that names him as the captor; Tyrion VI (294) has the
+        // seizure by an unnamed man. Tyrion's role steps at the same pair.
+        {
+          episode: 43,
+          chapter: 299,
+          value: {
+            it: 'Cavaliere bandito da Daenerys, rapitore di Tyrion Lannister',
+            en: 'Knight banished by Daenerys, Tyrion Lannister’s captor',
+          },
+        },
+        // The show's alone: Malko's slavers take him and Tyrion in
+        // "Unbowed, Unbent, Unbroken" (episode 46), ordered at Tyrion IX
+        // (Chapter 40, site 312), as Tyrion's step is.
+        {
+          episode: 46,
+          chapter: 312,
+          source: 'episode',
+          value: {
+            it: 'Prigioniero di schiavisti, insieme a Tyrion Lannister',
+            en: 'Captive of slavers, with Tyrion Lannister',
+          },
+        },
+        // Sold with Tyrion to one master, Yezzan zo Qaggaz: "The Gift"
+        // (episode 47) and Tyrion X (Chapter 47, site 319), as Tyrion's
+        // step is.
+        {
+          episode: 47,
+          chapter: 319,
+          value: {
+            it: 'Schiavo, comprato dallo stesso padrone di Tyrion Lannister',
+            en: 'Slave, bought by the same master as Tyrion Lannister',
+          },
+        },
+        // The show's alone from here: the books' Jorah stays a slave of the
+        // Yunkai'i past the stage. Daenerys banishes him from the city again,
+        // and he goes back to Yezzan of his own will to fight in the pits,
+        // in "Hardhome" (episode 48; Game of Thrones Wiki, the episode,
+        // Jorah Mormont and Yezzan zo Qaggaz, where Yezzan notes he is now
+        // free), ordered at Tyrion XII (338), as Tyrion's step is.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito di nuovo da Daenerys, tornato per scelta nelle fosse da combattimento',
+            en: 'Knight banished again by Daenerys, back in the fighting pits by choice',
+          },
+        },
+        // Last fighter standing in the melee of the great pit, before the
+        // Sons of the Harpy attack, in "The Dance of Dragons" (episode 49),
+        // ordered at Tyrion XI (Chapter 57, site 329), which the episode
+        // page lists for the games.
+        {
+          episode: 49,
+          chapter: 329,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito da Daenerys, vincitore della mischia nella grande fossa',
+            en: 'Knight banished by Daenerys, winner of the melee in the great pit',
+          },
+        },
+        // He rides out of Meereen with Daario to find Daenerys, in
+        // "Mother's Mercy" (episode 50), ordered at The Queensguard (327),
+        // as #1847 orders Daario's "gone in search of Daenerys".
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito, partito con Daario Naharis in cerca di Daenerys',
+            en: 'Banished knight, gone with Daario Naharis in search of Daenerys',
+          },
+        },
       ],
       log: {
         it: 'Ha lasciato i Sette Regni e vive in esilio a Essos. Conosce i Dothraki e le loro usanze. A Pentos è tra gli ospiti riuniti intorno a khal Drogo e ai Targaryen.',
@@ -6041,6 +6297,16 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 1, chapter: 4, value: 'alive' },
+        // #1848: held by slavers, then as a slave: "Unbowed, Unbent,
+        // Unbroken" (episode 46), where Malko's slavers take him, and Tyrion
+        // X (Chapter 47, site 319), where he is sold at the auction after
+        // fighting the slavers who took the ship (A Wiki of Ice and Fire,
+        // Chapter 47; the capture itself is off-page).
+        { episode: 46, chapter: 319, value: 'captured' },
+        // The show's alone: banished from the city, he is free and goes back
+        // to the pits by his own choice, "Hardhome" (episode 48), ordered at
+        // Tyrion XII (338).
+        { episode: 48, chapter: 338, source: 'episode', value: 'alive' },
         // Dies at Winterfell in "The Long Night" (episode 70), the show's alone.
         { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],

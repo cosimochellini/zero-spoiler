@@ -41582,6 +41582,56 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27392",
       "contentSha256": "ae84cbc8b6a9e08998faf59dce073677e7ce990e122dec3bea2c840b442bc0ea"
     },
+    "got-en-Malko-728258.json": {
+      "locale": "en",
+      "title": "Malko",
+      "revision": 728258,
+      "revisionDate": "2026-02-05T07:12:40Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Malko",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728258",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728258",
+      "contentSha256": "02c0d9e788624b28aca6b6be9dc383e62c75b00753e718146cbe40caa8119742"
+    },
+    "got-en-Yezzan_zo_Qaggaz-728365.json": {
+      "locale": "en",
+      "title": "Yezzan zo Qaggaz",
+      "revision": 728365,
+      "revisionDate": "2026-02-05T07:34:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Yezzan_zo_Qaggaz",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728365",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728365",
+      "contentSha256": "689c905402a29f5eca9f2b1d749df1415b0fb10ebbb2c0e709d22404ba6f0a9d"
+    },
+    "got-en-Clea-728001.json": {
+      "locale": "en",
+      "title": "Clea",
+      "revision": 728001,
+      "revisionDate": "2026-02-05T04:45:29Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Clea",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728001",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728001",
+      "contentSha256": "376e0e78b34d00f344fcf4abe345ed2419e5ff3a9113ac3486b8c727a0aff239"
+    },
+    "got-en-Red_priestess_(High_Sparrow)-728388.json": {
+      "locale": "en",
+      "title": "Red priestess (High Sparrow)",
+      "revision": 728388,
+      "revisionDate": "2026-02-05T08:31:53Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Red_priestess_%28High_Sparrow%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728388",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728388",
+      "contentSha256": "a56cb2993ff41d9370de4a977264fbaaa66269dc50c4f7b100df95314c0f668e"
+    },
+    "got-en-Kinvara-728215.json": {
+      "locale": "en",
+      "title": "Kinvara",
+      "revision": 728215,
+      "revisionDate": "2026-02-05T07:01:52Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Kinvara",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728215",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728215",
+      "contentSha256": "d5917a21b4f2e757d7861ea5e6a7c309abbf60397ca720df81c1334869c08f42"
+    },
     "iaf-en-Harrold_Hardyng-27089.json": {
       "locale": "en",
       "title": "Harrold Hardyng",
