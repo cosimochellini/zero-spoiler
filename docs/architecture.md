@@ -558,9 +558,10 @@ Dragons_'. It steps Tyrion and Jorah from Pentos to the slave market (41 to 47),
 each step whose book side is in _A Dance with Dragons_ kept at that chapter (277
 to 319), so a book reader at 271 still sees Tyrion a fugitive. From episode 48
 the show's alone: Tyrion becomes Daenerys's adviser and helps run Meereen, Jorah
-fights in the great pit and rides out with Daario, and Varys joins Tyrion (48 to
-50). Varys leaves the council in both media (41 / 229, 42 / 243). Its inventory
-is `docs/content-provenance/game-of-thrones-season-5-tyrion-and-varyss-road.md`.
+fights in the great pit and rides out with Daario, and Varys joins Tyrion at 50
+(48 to 50). Varys leaves the council in both media (41 / 229, 42 / 243). Its
+inventory is
+`docs/content-provenance/game-of-thrones-season-5-tyrion-and-varyss-road.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
