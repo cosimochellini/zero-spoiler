@@ -1223,14 +1223,15 @@ export const fishManIsland: OnePieceSaga = {
       ],
     },
     'otohime': {
+      chronicle: fishManIslandChronicles.otohime,
       relationships: fishManIslandRelationships.otohime,
       role: {
         it: 'Regina del Regno di Ryugu',
         en: 'Queen of the Ryugu Kingdom',
       },
       log: {
-        it: 'Quando un ladro le spara, schiva il colpo e lo schiaffeggia rompendosi la mano, poi piange e gli chiede scusa per non aver saputo quanto fosse dura per lui. Quasi tutti quelli a cui chiede una firma si scusano e rifiutano. Preferisce parlare alla gente di persona piuttosto che in video dal palazzo, e il re dice che nemmeno lui può fermarla. Quando Fisher Tiger annuncia al re e alla regina che libererà gli schiavi, e dice di aver visto gli umani nei suoi viaggi, lei piange.',
-        en: 'When a thief fires at her, she dodges and slaps him, breaking her own hand, then cries and apologises for not knowing how hard things were for him. Most of the people she asks to sign apologise and refuse. She would rather face people than speak by video from the palace, and the king says not even he can stop her. When Fisher Tiger tells the king and queen he will free the slaves, and says that on his travels he saw humans, she weeps.',
+        it: 'È la regina del Regno di Ryugu e la moglie di re Nettuno, una sirena pesce rosso con tre figli piccoli e una figlia appena nata. Il suo corpo è più fragile di quello degli altri, eppure ha l’Haki dell’osservazione fin dalla nascita e sa schivare un proiettile. Preferisce parlare alla gente di persona piuttosto che in video dal palazzo, e il re dice che nemmeno lui può fermarla.',
+        en: 'She is the queen of the Ryugu Kingdom and the wife of King Neptune, a goldfish mermaid with three young sons and a baby daughter. Her body is frailer than most, yet she has had Observation Haki since birth and can dodge a bullet. She would rather face people than speak to them by video from the palace, and the king says not even he can stop her.',
       },
       status: [{ episode: 540, value: 'deceased' }],
       affiliation: [

@@ -137,8 +137,8 @@ export const skypiea: OnePieceSaga = {
       revealedAtChapter: 233,
       name: { it: 'Orso Bartholomew', en: 'Bartholomew Kuma' },
       summary: {
-        it: 'Un gigante silenzioso della Flotta dei Sette, seduto alla riunione con una bibbia aperta in mano mentre tutti gli altri si punzecchiano.',
-        en: 'A silent giant among the Seven Warlords, who sits through the meeting with an open Bible in his hands while the others needle each other.',
+        it: 'Un uomo gigantesco della Flotta dei Sette, che risponde alla convocazione del Governo Mondiale a Marijoa prima di quasi tutti gli altri, con una bibbia in mano.',
+        en: 'A towering man among the Seven Warlords, who answers the World Government’s summons to Mary Geoise ahead of almost all the others, a Bible in his hand.',
       },
       visual: { art: 'bartholomew-kuma', tint: 'sand' },
     },
@@ -619,6 +619,7 @@ export const skypiea: OnePieceSaga = {
       ],
     },
     'bellamy': {
+      chronicle: skypieaChronicles.bellamy,
       relationships: skypieaRelationships.bellamy,
       role: [
         {
@@ -640,8 +641,8 @@ export const skypiea: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'A Mock Town nessuno osa contraddire lui o la sua ciurma. Chiama nuova era quella in cui i pirati non sognano più. Offre da bere a Rufy, gli sbatte la testa sul bancone e poi dice che è solo una prova, e Rufy dice a Zoro di non reagire.',
-        en: 'Nobody in Mock Town dares contradict him or his crew. He calls it the new age, the one where pirates no longer dream. He buys Luffy a drink, smashes his head into the counter and then says it is only a test, and Luffy tells Zoro not to fight back.',
+        it: 'Comanda una ciurma pirata e ha una taglia di cinquantacinque milioni di berry, e a Mock Town nessuno osa contraddire lui o i suoi uomini. La sua ciurma ha preso in affitto l’intero albergo della città. A una partita a carte ha accusato di barare l’uomo che lo aveva battuto, e lo ha steso in strada.',
+        en: 'He captains a pirate crew with a bounty of fifty-five million berries on his head, and nobody in Mock Town dares contradict him or his men. His crew has rented the whole of the town’s hotel. Over a game of cards he accused the man who beat him of cheating, and beat him down in the street.',
       },
       status: [
         { episode: 146, value: 'alive' },
@@ -842,8 +843,8 @@ export const skypiea: OnePieceSaga = {
         { episode: 957, chapter: 956, value: FORMER_WARLORD_ROLE },
       ],
       log: {
-        it: 'Alla convocazione del Governo Mondiale è l’unico a non alzare mai la voce: resta seduto con un libro aperto in mano mentre gli altri si punzecchiano su una poltrona rimasta vuota. In piedi supera di una testa abbondante chiunque altro nella stanza. Della sua vita prima dell’accordo con il Governo non si dice una parola.',
-        en: 'At the World Government’s summons he is the only one who never raises his voice: he sits with a book open in his hands while the others trade jabs about a chair left empty. Standing, he is a full head and more above anyone else in the room. Of his life before the deal with the Government, not a word is said.',
+        it: 'È uno della Flotta dei Sette, i pirati che il Governo Mondiale ha autorizzato e preso al proprio servizio. Al Governo serve un nuovo membro della Flotta al posto che Crocodile ha perso, per mantenere l’equilibrio delle forze, ora che Shanks ha mandato un messaggero a Barbabianca e il ragazzo che ha battuto Crocodile non può restare senza risposta. Quando convoca la Flotta dei Sette a Marijoa, nessuno sa quanti verranno; lui è uno dei primi due ad arrivare, insieme a Donquijote Do Flamingo.',
+        en: 'He is one of the Seven Warlords, the pirates the World Government has authorised and taken into its service. The Government needs a new Warlord in the seat Crocodile lost, to keep the balance of power, now that Shanks has sent a messenger to Whitebeard and the boy who beat Crocodile cannot go unchecked. When it summons the Warlords to Mary Geoise, nobody knows how many will come; he is one of the first two to arrive, together with Donquixote Doflamingo.',
       },
       status: [{ episode: 151, value: 'alive' }],
       affiliation: [

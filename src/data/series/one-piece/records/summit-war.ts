@@ -1156,11 +1156,12 @@ export const summitWar: OnePieceSaga = {
       ],
     },
     'boa-hancock': {
+      chronicle: summitWarChronicles['boa-hancock'],
       relationships: summitWarRelationships['boa-hancock'],
       role: { it: 'Imperatrice di Amazon Lily', en: 'Empress of Amazon Lily' },
       log: {
-        it: 'Governa un’isola dove nessun uomo ha mai messo piede, e comanda le Pirate Kuja come membro della Flotta dei Sette. Sputa sui suoi sudditi e si china per farsi perdonare, e le viene perdonato. Ha un ragazzo di gomma rinchiuso in gabbia nell’arena, e non riesce a trasformarlo in pietra.',
-        en: 'She rules an island where no man has ever set foot, and captains the Kuja Pirates as one of the Seven Warlords. She spits on her subjects and bows to be forgiven, and is forgiven. She has a rubber boy caged in her arena, and cannot turn him to stone.',
+        it: 'Governa un’isola di sole donne nella Fascia di Bonaccia, dove agli uomini non è permesso stare, e comanda le Pirate Kuja come membro della Flotta dei Sette. La sua è l’unica nave che può lasciare l’isola: la tirano due serpenti giganti. La sua ciurma dice che qualunque cosa faccia le viene perdonata, perché è bella.',
+        en: 'She rules an island of women in the Calm Belt, where men are not allowed, and captains the Kuja Pirates as one of the Seven Warlords. Hers is the only ship that can leave the island: two giant snakes pull it. Her crew says that whatever she does, she is forgiven, because she is beautiful.',
       },
       status: [{ episode: 410, value: 'alive' }],
       affiliation: [
