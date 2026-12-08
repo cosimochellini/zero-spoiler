@@ -1651,9 +1651,10 @@ export const season2: ThronesSaga = {
         },
         // Stage 5 (#1842): Cersei tells Jaime that Ser Osmund will command
         // the Kingsguard while Jaime is at Riverrun, Jaime III of A Feast
-        // for Crows (site chapter 253). Episode 44 only orders it.
+        // for Crows (site chapter 253). Episode 42, which the Game of Thrones
+        // Wiki's "In the books" lists for Jaime III, only orders it.
         {
-          episode: 44,
+          episode: 42,
           chapter: 253,
           source: 'chapter',
           value: {

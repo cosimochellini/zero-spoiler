@@ -9,8 +9,8 @@ it.
 
 - **Gates.** A character opens at the first explicit naming signal in each
   medium: an introduction, the name in quoted speech, a caption or a title card
-  (owner, 2026-11-21). Narration and the credits never count. Each gate cites
-  its naming scene (#1425). A name only a transcript gives stays pending.
+  (owner, 2026-11-26, #1145). Narration and the credits never count. Each gate
+  cites its naming scene (#1425). A name only a transcript gives stays pending.
 - **Chapters.** Site chapter = 226 + the book's chapter N, prologue 0 (A Wiki of
   Ice and Fire's `A_Feast_for_Crows-Chapter_N`). The group's chapters are Cersei
   I (229), Cersei II (233), Jaime I (234), Cersei III (238), Jaime II (242),
@@ -69,7 +69,9 @@ list.
 - **High Sparrow**: role leader of the sparrows at both gates, then High Septon
   at 44 / 262 (the show elects him through Cersei in "Sons of the Harpy"; the
   books' sparrows force the vote before his gate, in Cersei VI, 254). Faith of
-  the Seven, alive. Italian "Alto Passero" (Italian Wikipedia).
+  the Seven, alive. Italian "Alto Passero" (Italian Wikipedia). Owner check on
+  the book pin, 262, which stays unverified: Jaime IV (256), Cersei VII (258)
+  and Jaime V (259) list him as mentioned, and may name him aloud first.
 - **Osney Kettleblack**: knight in the queen's service, House Kettleblack;
   imprisoned at 269 (Cersei X: chained and scourged below the Great Sept).
 - **Aurane Waters**: bastard of House Velaryon, at court; grand admiral, small
@@ -123,12 +125,15 @@ Steps in the module that first filed each, as episode / site chapter.
   King at 48, show only ("Hardhome"), ordered at 326, _A Dance with Dragons_'
   Cersei I, where the books make him Lord Regent instead.
 - Qyburn (`season-3.ts`): master of whisperers at 42 / 243 ("The House of Black
-  and White"; Cersei IV).
+  and White"; Cersei IV); off the small council, still running the whisperers,
+  at 269, books only (Cersei X; the show keeps him at Cersei's side, episode 47
+  orders it).
 - Mace Tyrell (`season-2.ts`): his role becomes a timeline. Lord of Highgarden
   and master of coin at 42, show only, ordered at 243 (the books give the post
   to Gyles Rosby).
 - Osmund Kettleblack (`season-2.ts`): in command of the Kingsguard at 253, books
-  only (Jaime III: Cersei says he will command it while Jaime is away).
+  only (Jaime III: Cersei says he will command it while Jaime is away; episode
+  42, which adapts Jaime III, orders it).
 - Taena Merryweather (`season-4.ts`): Queen Cersei's confidante at 238 (Cersei
   III); fled from court with her husband at 269 (Cersei X).
 

@@ -168,6 +168,14 @@ const STEPS: {
     chapter: 243,
   },
   {
+    id: 'qyburn',
+    en: 'Off the small council, still running the whisperers',
+    it: 'Fuori dal concilio ristretto, ancora a capo dei sussurratori',
+    episode: 47,
+    chapter: 269,
+    source: 'chapter',
+  },
+  {
     id: 'mace-tyrell',
     en: 'Lord of Highgarden and master of coin',
     it: 'Lord di Alto Giardino e maestro del conio',
@@ -179,7 +187,7 @@ const STEPS: {
     id: 'osmund-kettleblack',
     en: 'In command of the Kingsguard',
     it: 'Al comando della Guardia reale',
-    episode: 44,
+    episode: 42,
     chapter: 253,
     source: 'chapter',
   },

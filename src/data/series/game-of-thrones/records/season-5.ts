@@ -140,8 +140,8 @@ export const season5: ThronesSaga = {
         },
       ],
       log: {
-        it: 'È un bastardo di Casa Velaryon, e i capelli d’argento lo fanno somigliare al principe Rhaegar. A corte si dice che la regina Cersei voglia nominarlo maestro delle navi. Jaime gliene chiede conto e le consiglia piuttosto lord Paxter Redwyne.',
-        en: 'He is a bastard of House Velaryon, and his silver hair makes him look like Prince Rhaegar. At court the rumour is that Queen Cersei means to name him master of ships. Jaime asks her about it and tells her she would do better with Lord Paxter Redwyne.',
+        it: 'È un bastardo di Casa Velaryon, e i capelli d’argento lo fanno somigliare al principe Rhaegar. A corte si dice che la regina Cersei voglia nominarlo maestro delle navi. Jaime ne chiede conto a Cersei e le consiglia piuttosto lord Paxter Redwyne.',
+        en: 'He is a bastard of House Velaryon, and his silver hair makes him look like Prince Rhaegar. At court the rumour is that Queen Cersei means to name him master of ships. Jaime asks Cersei about it and tells her she would do better with Lord Paxter Redwyne.',
       },
       status: [
         { episode: 42, chapter: 242, source: 'chapter', value: 'alive' },
@@ -234,8 +234,8 @@ export const season5: ThronesSaga = {
         },
       ],
       log: {
-        it: 'È un cavaliere, padre della moglie di ser Kevan Lannister. La regina Cersei lo nomina Primo Cavaliere del re nel suo nuovo concilio ristretto.',
-        en: 'He is a knight, the father of Ser Kevan Lannister’s wife. Queen Cersei names him Hand of the King on her new small council.',
+        it: 'È un cavaliere, padre della moglie di ser Kevan Lannister. La regina Cersei nomina ser Harys Primo Cavaliere del re nel suo nuovo concilio ristretto.',
+        en: 'He is a knight, the father of Ser Kevan Lannister’s wife. Queen Cersei names Ser Harys Hand of the King on her new small council.',
       },
       status: [
         { episode: 42, chapter: 243, source: 'chapter', value: 'alive' },
@@ -257,8 +257,8 @@ export const season5: ThronesSaga = {
     'gyles-rosby': {
       role: { it: 'Maestro del conio', en: 'Master of coin' },
       log: {
-        it: 'È un vecchio lord malato. Ai funerali di lord Tywin la regina Cersei dice a Mace Tyrell che lord Gyles ha già accettato il posto di maestro del conio, prima ancora di averlo chiesto a Gyles. Sulla via del ritorno alla Fortezza Rossa la regina lo chiede a Gyles, e Gyles accetta.',
-        en: 'He is an old and sickly lord. At Lord Tywin’s funeral Queen Cersei tells Mace Tyrell that Lord Gyles has already accepted the post of master of coin, before she has even asked Gyles. On the way back to the Red Keep the queen asks Gyles, and Gyles accepts.',
+        it: 'È un vecchio lord malato. Ai funerali di lord Tywin la regina Cersei dice a Mace Tyrell che lord Gyles ha già accettato il posto di maestro del conio, prima ancora di avergli offerto il posto. Sulla via del ritorno alla Fortezza Rossa la regina offre il posto a Gyles, e Gyles accetta.',
+        en: 'He is an old and sickly lord. At Lord Tywin’s funeral Queen Cersei tells Mace Tyrell that Lord Gyles has already accepted the post of master of coin, before she has even offered Gyles the post. On the way back to the Red Keep the queen offers Gyles the post, and Gyles accepts.',
       },
       status: [
         { episode: 41, chapter: 233, source: 'chapter', value: 'alive' },
@@ -286,8 +286,8 @@ export const season5: ThronesSaga = {
         en: 'Elder daughter of Lady Tanda Stokeworth',
       },
       log: {
-        it: 'Cena dalla regina Cersei con il marito, Balman Byrch, e porta la notizia che sua madre, lady Tanda, è caduta da cavallo e si è rotta l’anca. Racconta che lungo la strada il pupillo di lord Gyles Rosby ha negato loro ospitalità e che hanno incontrato dei briganti. La regina lascia capire di temere che Bronn nasconda Tyrion o raduni spade per lui.',
-        en: 'She dines at Queen Cersei’s table with her husband, Balman Byrch, and brings word that her mother, Lady Tanda, has fallen from her horse and broken her hip. She tells how Lord Gyles Rosby’s ward refused them hospitality on the road and how ruffians met them. The queen lets them see that she fears Bronn is hiding Tyrion or gathering swords for him.',
+        it: 'Cena dalla regina Cersei con il marito, Balman Byrch, e porta la notizia che sua madre, lady Tanda, è caduta da cavallo e si è rotta l’anca. Racconta che lungo la strada il pupillo di lord Gyles Rosby ha negato loro ospitalità e che hanno incontrato dei briganti. La regina lascia capire di temere che Bronn nasconda Tyrion o raduni spade per Tyrion.',
+        en: 'She dines at Queen Cersei’s table with her husband, Balman Byrch, and brings word that her mother, Lady Tanda, has fallen from her horse and broken her hip. She tells how Lord Gyles Rosby’s ward refused them hospitality on the road and how ruffians met them. The queen lets them see that she fears Bronn is hiding Tyrion or gathering swords for Tyrion.',
       },
       status: [
         { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
@@ -312,8 +312,8 @@ export const season5: ThronesSaga = {
     'balman-byrch': {
       role: { it: 'Cavaliere', en: 'Knight' },
       log: {
-        it: 'È il marito di Falyse Stokeworth. Cena con la moglie dalla regina Cersei, che lascia capire di temere che Bronn, marito della sorella di Falyse, nasconda Tyrion o raduni spade per lui. Balman le dice di non preoccuparsi: a Bronn penserà lui.',
-        en: 'He is Falyse Stokeworth’s husband. He dines with his wife at Queen Cersei’s table, and the queen lets them see that she fears Bronn, the husband of Falyse’s sister, is hiding Tyrion or gathering swords for him. Balman tells her not to worry: he will deal with Bronn.',
+        it: 'È il marito di Falyse Stokeworth. Cena con la moglie dalla regina Cersei, che lascia capire di temere che Bronn, marito della sorella di Falyse, nasconda Tyrion o raduni spade per Tyrion. Balman le dice di non preoccuparsi: a Bronn penserà lui.',
+        en: 'He is Falyse Stokeworth’s husband. He dines with his wife at Queen Cersei’s table, and the queen lets them see that she fears Bronn, the husband of Falyse’s sister, is hiding Tyrion or gathering swords for Tyrion. Balman tells her not to worry: he will deal with Bronn.',
       },
       status: [
         { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
@@ -361,8 +361,9 @@ export const season5: ThronesSaga = {
     // where he finds the name humorous). Books: A Wiki of Ice and Fire cites
     // Cersei VIII (Chapter 36, site 262) for the name, given him by the fool
     // Moon Boy; he first appears as the new High Septon in Cersei VI (254),
-    // and Cersei VII (258) lists him as mentioned (owner checks: whether
-    // 262 says the name in speech, and whether 258 already does). Brienne I
+    // and Jaime IV (256), Cersei VII (258) and Jaime V (259) list him as
+    // mentioned (owner checks: whether 262 says the name in speech, and
+    // whether 256, 258 or 259 already does). Brienne I
     // (230) has an unnamed septon of the sparrows on the Rosby road.
     {
       id: 'high-sparrow',

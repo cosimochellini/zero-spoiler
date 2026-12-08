@@ -1242,6 +1242,19 @@ export const season3: ThronesSaga = {
           chapter: 243,
           value: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
         },
+        // The council that governs after Cersei's fall drops him, though he
+        // still runs Varys's whisperers for it: Qyburn tells Cersei in
+        // Cersei X of A Feast for Crows (site chapter 269, Chapter 43). The
+        // show keeps him at Cersei's side; episode 47 only orders it.
+        {
+          episode: 47,
+          chapter: 269,
+          source: 'chapter',
+          value: {
+            it: 'Fuori dal concilio ristretto, ancora a capo dei sussurratori',
+            en: 'Off the small council, still running the whisperers',
+          },
+        },
       ],
       log: {
         it: 'Si trova a Harrenhal mentre il castello è in mano agli uomini del Nord.',
