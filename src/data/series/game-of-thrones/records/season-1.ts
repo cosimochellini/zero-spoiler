@@ -2214,7 +2214,7 @@ export const season1: ThronesSaga = {
       revealedAtChapter: 2,
       name: { it: 'Grande Inverno', en: 'Winterfell' },
       summary: {
-        it: 'La sede di casa Stark, un castello grigio del Nord.',
+        it: 'La sede di Casa Stark, un castello grigio del Nord.',
         en: 'The seat of House Stark, a grey castle in the North.',
       },
       visual: { art: 'winterfell', tint: 'ice' },
@@ -3572,7 +3572,7 @@ export const season1: ThronesSaga = {
       // them would be best, the sigil of House Stark, the sixth pup, an albino,
       // and Theon claiming it will die quicker.
       log: {
-        it: 'Jon Snow è il figlio bastardo di lord Eddard Stark, cresciuto a Grande Inverno con i figli legittimi del padre. Parte a cavallo con il padre, i fratellastri Robb e Bran e il pupillo Theon Greyjoy per assistere alla decapitazione di un disertore dei Guardiani della notte. È la prima esecuzione di Bran, e Jon gli dice di non distogliere lo sguardo. Poi lo loda per aver guardato. Sulla via del ritorno il gruppo trova una meta-lupa morta con i suoi cuccioli. Eddard pensa che sia meglio ucciderli, ma Jon fa notare che sono cinque, uno per ciascuno dei figli legittimi di Eddard, e che il meta-lupo è il simbolo di casa Stark. Eddard si lascia convincere. Mentre il gruppo riparte, Jon trova un sesto cucciolo, bianco. Theon lo deride, e Jon lo tiene per sé.',
+        it: 'Jon Snow è il figlio bastardo di lord Eddard Stark, cresciuto a Grande Inverno con i figli legittimi del padre. Parte a cavallo con il padre, i fratellastri Robb e Bran e il pupillo Theon Greyjoy per assistere alla decapitazione di un disertore dei Guardiani della notte. È la prima esecuzione di Bran, e Jon gli dice di non distogliere lo sguardo. Poi lo loda per aver guardato. Sulla via del ritorno il gruppo trova una meta-lupa morta con i suoi cuccioli. Eddard pensa che sia meglio ucciderli, ma Jon fa notare che sono cinque, uno per ciascuno dei figli legittimi di Eddard, e che il meta-lupo è il simbolo di Casa Stark. Eddard si lascia convincere. Mentre il gruppo riparte, Jon trova un sesto cucciolo, bianco. Theon lo deride, e Jon lo tiene per sé.',
         en: 'Jon Snow is the bastard son of Lord Eddard Stark, raised at Winterfell with his father’s trueborn children. He rides out with his father, his half-brothers Robb and Bran and the ward Theon Greyjoy to see a deserter from the Night’s Watch beheaded. It is Bran’s first execution, and Jon tells him not to look away. Afterwards he praises Bran for watching. On the way back the party finds a dead direwolf and her pups. Eddard thinks it best to kill them, but Jon points out that there are five pups, one for each of Eddard’s trueborn children, and that the direwolf is the sigil of House Stark. Eddard gives in. As the party is leaving, Jon finds a sixth pup, a white one. Theon mocks it, and Jon keeps it for himself.',
       },
       status: [
@@ -4483,7 +4483,7 @@ export const season1: ThronesSaga = {
       // (Tywin resents him). The affront, the summons and Tywin’s regard for
       // Jaime came out in review: no book page read confirms them.
       log: {
-        it: 'Lord Tywin Lannister di Castel Granito è il capo di casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin entra in guerra e manda i suoi eserciti nelle terre dei fiumi. Tywin raduna un esercito, mentre Jaime ne guida un altro contro i Tully, la famiglia di Catelyn. Tywin ha poca stima di Tyrion.',
+        it: 'Lord Tywin Lannister di Castel Granito è il capo di Casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin entra in guerra e manda i suoi eserciti nelle terre dei fiumi. Tywin raduna un esercito, mentre Jaime ne guida un altro contro i Tully, la famiglia di Catelyn. Tywin ha poca stima di Tyrion.',
         en: 'Lord Tywin Lannister of Casterly Rock is the head of House Lannister and the father of Queen Cersei, Ser Jaime and Tyrion. When Catelyn Stark seizes Tyrion and takes him away as her prisoner, Tywin goes to war and sends his armies into the riverlands. Tywin raises an army, while Jaime leads another against the Tullys, Catelyn’s family. Tywin thinks little of Tyrion.',
       },
       role: [
@@ -4913,7 +4913,7 @@ export const season1: ThronesSaga = {
       // waiting and the danger to Robb came out in review: no book page read
       // confirms them.
       log: {
-        it: 'Walder Frey è il vecchissimo signore delle Torri Gemelle, due castelli che si fronteggiano sulle due rive del fiume, uniti da un ponte. Ha moltissimi figli e nipoti. Quando Robb Stark marcia verso sud con il suo esercito, il ponte delle Torri Gemelle è l’unico passaggio che può usare. Walder ha giurato fedeltà ai Tully, la famiglia della madre di Robb, Catelyn, ma è stato lento a rispondere alla loro chiamata alle armi. Intanto l’esercito dei Tully è stato sconfitto dai Lannister. Catelyn tratta con Walder per conto di Robb. Walder lascia passare l’esercito in cambio di matrimoni: Robb sposerà una ragazza di casa Frey, e sua sorella Arya uno dei figli di Walder. Inoltre Olyvar, figlio di Walder, diventerà lo scudiero di Robb. Robb accetta.',
+        it: 'Walder Frey è il vecchissimo signore delle Torri Gemelle, due castelli che si fronteggiano sulle due rive del fiume, uniti da un ponte. Ha moltissimi figli e nipoti. Quando Robb Stark marcia verso sud con il suo esercito, il ponte delle Torri Gemelle è l’unico passaggio che può usare. Walder ha giurato fedeltà ai Tully, la famiglia della madre di Robb, Catelyn, ma è stato lento a rispondere alla loro chiamata alle armi. Intanto l’esercito dei Tully è stato sconfitto dai Lannister. Catelyn tratta con Walder per conto di Robb. Walder lascia passare l’esercito in cambio di matrimoni: Robb sposerà una ragazza di Casa Frey, e sua sorella Arya uno dei figli di Walder. Inoltre Olyvar, figlio di Walder, diventerà lo scudiero di Robb. Robb accetta.',
         en: 'Walder Frey is the very old lord of the Twins, two castles facing each other across the river, with a bridge between them. He has a great many children and grandchildren. When Robb Stark marches south with his army, the bridge at the Twins is the only crossing he can use. Walder is sworn to the Tullys, the family of Robb’s mother, Catelyn, but he has been slow to answer their call to arms. Now the Tully army has been defeated by the Lannisters. Catelyn bargains with Walder on Robb’s behalf. Walder lets the army cross in exchange for marriages: Robb is to wed a girl of House Frey, and Robb’s sister Arya one of Walder’s sons. Walder’s son Olyvar is also to become Robb’s squire. Robb agrees.',
       },
       role: [
@@ -5601,7 +5601,7 @@ export const season1: ThronesSaga = {
       // Royce and the favour Sansa takes from the Knight of Flowers; the roses
       // are the 5/30 book story’s.
       log: {
-        it: 'Ser Loras Tyrell è un giovane cavaliere di casa Tyrell, detto il Cavaliere di Fiori, molto ammirato nelle giostre. Partecipa al torneo indetto ad Approdo del Re in onore del nuovo Primo Cavaliere del Re, Eddard Stark. Davanti alla folla regala una rosa alla figlia maggiore di Eddard, Sansa, promessa sposa del principe Joffrey. Loras vince nella lizza. È lo stesso torneo in cui ser Gregor Clegane, detto la Montagna, uccide con la sua lancia il giovane cavaliere Hugh della Valle, davanti alla folla.',
+        it: 'Ser Loras Tyrell è un giovane cavaliere di Casa Tyrell, detto il Cavaliere dei Fiori, molto ammirato nelle giostre. Partecipa al torneo indetto ad Approdo del Re in onore del nuovo Primo Cavaliere del Re, Eddard Stark. Davanti alla folla regala una rosa alla figlia maggiore di Eddard, Sansa, promessa sposa del principe Joffrey. Loras vince nella lizza. È lo stesso torneo in cui ser Gregor Clegane, detto la Montagna, uccide con la sua lancia il giovane cavaliere Hugh della Valle, davanti alla folla.',
         en: 'Ser Loras Tyrell is a young knight of House Tyrell, known as the Knight of Flowers, and much admired in the lists. He rides in the tourney held in King’s Landing in honour of the new Hand of the King, Eddard Stark. Before the crowd he gives a rose to Eddard’s elder daughter, Sansa, who is betrothed to Prince Joffrey. Loras wins in the lists. It is the same tourney in which Ser Gregor Clegane, called the Mountain, kills the young knight Hugh of the Vale with his lance, in front of the crowd.',
       },
       status: [
@@ -8455,7 +8455,7 @@ export const SEASON_1_PLACES: Record<
       en: 'The pale heart tree with a carved face in the godswood',
     },
     log: {
-      it: 'Grande Inverno è il castello di casa Stark, che ha per simbolo il meta-lupo. Da qui lord Eddard Stark governa il Nord, e qui cresce i figli legittimi insieme al figlio bastardo, Jon Snow, e al pupillo, Theon Greyjoy. Quando viene catturato un disertore dei Guardiani della notte, Eddard parte da Grande Inverno con i figli per decapitarlo di persona, perché chi pronuncia la sentenza deve anche brandire la spada. Sulla via del ritorno al castello il gruppo trova una meta-lupa morta con i suoi cuccioli, ed Eddard permette ai figli di portarli a casa, a patto che li allevino da sé. Jon trova un sesto cucciolo, bianco, e lo tiene per sé.',
+      it: 'Grande Inverno è il castello di Casa Stark, che ha per simbolo il meta-lupo. Da qui lord Eddard Stark governa il Nord, e qui cresce i figli legittimi insieme al figlio bastardo, Jon Snow, e al pupillo, Theon Greyjoy. Quando viene catturato un disertore dei Guardiani della notte, Eddard parte da Grande Inverno con i figli per decapitarlo di persona, perché chi pronuncia la sentenza deve anche brandire la spada. Sulla via del ritorno al castello il gruppo trova una meta-lupa morta con i suoi cuccioli, ed Eddard permette ai figli di portarli a casa, a patto che li allevino da sé. Jon trova un sesto cucciolo, bianco, e lo tiene per sé.',
       en: 'Winterfell is the castle of House Stark, whose sigil is the direwolf. Lord Eddard Stark rules the North from here, and here he raises his trueborn children together with his bastard son, Jon Snow, and his ward, Theon Greyjoy. When a deserter from the Night’s Watch is caught, Eddard rides out from Winterfell with his sons to behead the man himself, because the man who passes the sentence should swing the sword. On the way back to the castle the party finds a dead direwolf and her pups, and Eddard lets his children take the pups home, as long as they raise them themselves. Jon finds a sixth pup, a white one, and keeps it.',
     },
     filedHere: [
