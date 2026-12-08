@@ -132,8 +132,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jorah-mormont',
   ],
   // The fifth stage's cast row (#1834): its filing children (#1837) add
-  // each lead as they file it.
-  'season-5': [],
+  // each lead as they file it. The Wall (#1845): the Lord Commander, the
+  // brother he sends to the Citadel, and the steward who turns on him.
+  'season-5': ['jon-snow', 'samwell-tarly', 'olly'],
 }
 
 const { core } = sagaArchive({

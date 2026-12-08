@@ -518,6 +518,13 @@ chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
 Braavos, is in `art/seasons.ts` and stays out of the archive until the season
 files a record (#1835).
 
+The Wall group (#1845) files Olly (episode 43) and Denys Mallister (episode 42)
+for the show, and for the books Xhondo (chapter 252), the novice Pate (chapter
+226), Archmaester Marwyn and Alleras (chapter 271). It steps Sam and Gilly south
+toward Oldtown (50 / 231), gives Aemon and Dareon their book-only steps on the
+voyage, and Alliser Thorne and Tormund their show-only ones. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-wall.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -823,15 +830,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 380                                                                                     |
-| Characters             | 269                                                                                     |
+| Records                | 386                                                                                     |
+| Characters             | 275                                                                                     |
 | Places                 | 111                                                                                     |
-| Saga modules           | 4                                                                                       |
-| Line drawings          | 384, one per record and 4 for the seasons' headings, plus 268 redrawings of 191 records |
+| Saga modules           | 5                                                                                       |
+| Line drawings          | 391, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1344                                                                                    |
-| Affiliation steps      | 319                                                                                     |
-| Status steps           | 504                                                                                     |
+| Dated timelines        | 1358                                                                                    |
+| Affiliation steps      | 326                                                                                     |
+| Status steps           | 511                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->

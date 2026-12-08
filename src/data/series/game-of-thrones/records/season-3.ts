@@ -700,6 +700,12 @@ export const season3: ThronesSaga = {
         // escapes Stannis's charge in Jon X; Jon VIII (chapter 208), the
         // battle at the Wall, only orders it.
         { episode: 39, chapter: 208, source: 'episode', value: 'captured' },
+        // Stage 5 (#1845), the show's alone: Jon unlocks his chains to win
+        // the wildlings' alliance in "Kill the Boy" (episode 45). Jon XI of
+        // A Dance with Dragons (chapter 325), where Jon treats with
+        // Tormund, which the episode page lists for the alliance, only
+        // orders it.
+        { episode: 45, chapter: 325, source: 'episode', value: 'alive' },
       ],
       affiliation: [
         { episode: 23, chapter: 151, value: { it: 'Bruti', en: 'Wildlings' } },

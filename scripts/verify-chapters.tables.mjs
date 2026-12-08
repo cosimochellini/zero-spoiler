@@ -93,6 +93,10 @@ export const TITLES = {
     // wiki's lower-case page.
     'mag-the-mighty': 'Mag Mar Tun Doh Weg',
     'three-eyed-crow': 'Three-eyed crow',
+    // #1845: the mate's page is his full name, the novice's is
+    // disambiguated.
+    'xhondo': 'Xhondo Dhoru',
+    'pate': 'Pate (novice)',
   },
 }
 
