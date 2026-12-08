@@ -1379,7 +1379,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'samwell-tarly': {
     '4:27': {
       source: EPISODE_4,
-      note: 'Both media: the arrival, Alliser’s mockery and the others set on him, Jon in the way, the confession of cowardice, Lord Randyll’s choice of the black or a hunting accident, the plan to go easy and Rast frightened with Ghost (episode 4 synopsis; Jon IV, site 27, and the Samwell Tarly page on the Ice and Fire Wiki).',
+      note: 'Both media: the arrival, Alliser’s mockery and the others set on him, Jon in the way, the confession of cowardice, Lord Randyll’s choice of the black or a hunting accident, the plan to go easy and Rast frightened with Ghost (episode 4 synopsis; Jon IV, site 27, and the Samwell Tarly page on the Ice and Fire Wiki). Lengthened for #1831: his father not wanting him as heir, Jon’s night visit to Rast, and the friendship that follows (“Cripples, Bastards, and Broken Things”, GOT104; the Ice and Fire Wiki’s Jon IV).',
     },
     '7:49': {
       source: EPISODE_7,
@@ -2456,7 +2456,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'kevan-lannister': {
     '8:57': {
       source: `${SHOW}Kevan_Lannister`,
-      note: `Episode 8 (GOT108, Kevan page): with Tywin in the command tent when Tyrion arrives with the hill tribesmen. Chapter 57 (Tyrion VII): the record’s gate note puts him with Tywin at the inn at the crossroads. The relationship pins at 8/57 (Kevan, Tywin, Shagga, Timett, Chella) hold the arrival, Bronn and the clans’ promise of weapons and wealth in both media. ${PAST_CHAPTER_PAGES}`,
+      note: `Episode 8 (GOT108, Kevan page): with Tywin in the command tent when Tyrion arrives with the hill tribesmen. Chapter 57 (Tyrion VII): the record’s gate note puts him with Tywin at the inn at the crossroads. The relationship pins at 8/57 (Kevan, Tywin, Shagga, Timett, Chella) hold the arrival, Bronn and the clans’ promise of weapons and wealth in both media. ${PAST_CHAPTER_PAGES} Lengthened for #1831: the Lannister army in the riverlands (at the crossroads inn at chapter 57, as Tywin’s gate note has it) and Tyrion free again after Catelyn’s capture (GOT108; book side from the Ice and Fire Wiki’s Tywin Lannister page, as no page for Tyrion VII, site 57, is cached or on that wiki). Tywin’s lack of relief, the clans’ condition and Robb’s army coming south came out in review: GOT108 has them, no book page read dates them before chapter 57.`,
     },
     '10:70': {
       source: EPISODE_10,
@@ -2794,7 +2794,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'robert-baratheon': {
     '1:5': {
       source: EDDARD_I,
-      note: 'Chapter 5 and episode 1: the arrival, the embrace, the crypts and Lyanna to the queen’s impatience, the nightly dream of killing Rhaegar, the offer of the Hand, the betrothal of Sansa and Joffrey, Ned asking for time.',
+      note: 'Chapter 5 and episode 1: the arrival, the embrace, the crypts and Lyanna to the queen’s impatience, the nightly dream of killing Rhaegar, the offer of the Hand, the betrothal of Sansa and Joffrey, Ned asking for time. Lengthened for #1831: the queen’s brothers in the party, the welcome in the yard, Jon Arryn’s death and the match that joins the two houses (“Winter Is Coming”, GOT101; A Wiki of Ice and Fire, Chapter 4).',
     },
     '2:17': {
       source: EDDARD_III,
@@ -2896,7 +2896,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'tommen-baratheon': {
     '1:6': {
       source: JON_I,
-      note: 'Chapter 6 (the feast, the royal family entering) and episode 1 (GOT101, the arrival and the feast). Reviewed relationship pin at 1/6.',
+      note: 'Chapter 6 (the feast, the royal family entering) and episode 1 (GOT101, the arrival and the feast). Reviewed relationship pin at 1/6. Lengthened for #1831: the queen’s brothers, the welcome in the yard, the crypts and the match for Joffrey (“Winter Is Coming”, GOT101; A Wiki of Ice and Fire, Chapters 4 and 5).',
     },
     '1:8': {
       source: ARYA_I,
@@ -3026,7 +3026,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'syrio-forel': {
     '3:23': {
       source: ARYA_II,
-      note: 'Arya II: Syrio, once First Sword of Braavos, becomes her dancing master and starts with a wooden stick. Episode 3 (GOT103 on the Syrio page): hired by Eddard, the water dance, lessons hidden as dancing lessons. Needle from Jon in both.',
+      note: 'Arya II: Syrio, once First Sword of Braavos, becomes her dancing master and starts with a wooden stick. Episode 3 (GOT103 on the Syrio page): hired by Eddard, the water dance, lessons hidden as dancing lessons. Needle from Jon in both. Lengthened for #1831: Eddard finding Arya with Needle and letting her keep it before he hires Syrio (“Lord Snow”, GOT103; the Ice and Fire Wiki’s Arya II).',
     },
     '6:44': {
       source: `${SHOW}Syrio_Forel`,
@@ -3480,7 +3480,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'janos-slynt': {
     '4:28': {
       source: EPISODE_4,
-      note: `Episode 4 (GOT104 on the Janos page): the tourney trouble, too few men, twenty of Ned’s guards and fifty more watchmen. The Ice and Fire Wiki’s Janos page tells the same council; the record’s gate puts it in Eddard VI, whose page has no synopsis.`,
+      note: `Episode 4 (GOT104 on the Janos page): the tourney trouble, too few men, twenty of Ned’s guards and fifty more watchmen. The Ice and Fire Wiki’s Janos page tells the same council; the record’s gate puts it in Eddard VI, whose page has no synopsis. Lengthened for #1831 with the king’s tourney for his Hand and the crowds it draws, the same council scene.`,
     },
     '7:50': {
       source: EPISODE_7,
@@ -3592,7 +3592,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'ilyn-payne': {
     '2:16': {
       source: SANSA_I,
-      note: 'Sansa I: Sansa is frightened when she comes upon Ser Ilyn Payne at the inn. Episode 2 (GOT102 on the Ilyn page): the same meeting, his tongue removed by the Mad King, the king’s executioner. The record’s log holds the tongue at the gate in both media.',
+      note: 'Sansa I: Sansa is frightened when she comes upon Ser Ilyn Payne at the inn. Episode 2 (GOT102 on the Ilyn page): the same meeting, his tongue removed by the Mad King, the king’s executioner. The record’s log holds the tongue at the gate in both media. Lengthened for #1831: the road south from Winterfell, the inn at the crossroads, and Joffrey taking Sansa away along the river (“The Kingsroad”, GOT102; the Ice and Fire Wiki’s Sansa I).',
     },
     '9:66': {
       source: EPISODE_9,
@@ -3842,7 +3842,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'gregor-clegane': {
     '4:30': {
       source: SANSA_II,
-      note: 'Chapter 30: Gregor kills Hugh of the Vale in the Hand’s tourney, and the brazier story of Sandor’s face. Episode 4 (Gregor Clegane page, GOT104): the lance kills Hugh, and the face pushed into a fire over a toy. The story leaves out who tells the burn story, Sandor in the book and Littlefinger on screen. The toy is in the dossier log at 4/30.',
+      note: 'Chapter 30: Gregor kills Hugh of the Vale in the Hand’s tourney, and the brazier story of Sandor’s face. Episode 4 (Gregor Clegane page, GOT104): the lance kills Hugh, and the face pushed into a fire over a toy. The story leaves out who tells the burn story, Sandor in the book and Littlefinger on screen. The toy is in the dossier log at 4/30. Lengthened for #1831: the tourney in Eddard’s honour, Sansa watching from the stands and the Hound guarding Joffrey (“Cripples, Bastards, and Broken Things”, GOT104; the Ice and Fire Wiki’s Sansa II).',
     },
     '5:31': {
       source: EDDARD_VII,
@@ -5023,7 +5023,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'arya-stark': {
     '1:5': {
       source: `${BOOKS}Eddard_I_-_A_Game_of_Thrones`,
-      note: 'Chapter 5: the children are introduced to the royal party in the yard; Bran I gives the five trueborn children one pup each. Episode 1 has the same greeting and her pup.',
+      note: 'Chapter 5: the children are introduced to the royal party in the yard; Bran I gives the five trueborn children one pup each. Episode 1 has the same greeting and her pup. Lengthened for #1831: her siblings, the king’s purpose and the match proposed for Sansa (“Winter Is Coming”, GOT101; the Ice and Fire Wiki’s Bran I and Eddard I).',
     },
     '1:8': {
       source: `${BOOKS}Arya_I_-_A_Game_of_Thrones`,
@@ -5593,7 +5593,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'theon-greyjoy': {
     '1:2': {
       source: `${BOOKS}Bran_I_-_A_Game_of_Thrones`,
-      note: 'Chapter 2: Eddard’s ward at the execution, the litter, and Theon claiming the albino will die quicker. Show side: episode 1 and the Theon page (GOT101): he rides to the execution and calls the albino the runt that belongs to Jon. The two versions of his remark differ, so the story says only that he is scornful of the pup.',
+      note: 'Chapter 2: Eddard’s ward at the execution, the litter, and Theon claiming the albino will die quicker. Show side: episode 1 and the Theon page (GOT101): he rides to the execution and calls the albino the runt that belongs to Jon. The two versions of his remark differ, so the story says only that he is scornful of the pup. Lengthened for #1831: Bran’s first execution, the antler, Eddard first meaning to kill the pups and Jon’s count of the trueborn children (“Winter Is Coming”, GOT101; A Wiki of Ice and Fire, Chapter 1).',
     },
     '4:25': {
       source: `${SHOW}Theon_Greyjoy`,
@@ -5779,7 +5779,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'hodor': {
     '4:25': {
       source: EPISODE_4,
-      note: 'The synopsis: the stableboy who can only say “Hodor” carries Bran down to Robb’s meeting with Tyrion, who brings the saddle design. Book side: Bran IV (Ice and Fire Wiki chapter page, chapter 25): Hodor carries him downstairs to the hall where Tyrion shares the design.',
+      note: 'The synopsis: the stableboy who can only say “Hodor” carries Bran down to Robb’s meeting with Tyrion, who brings the saddle design. Book side: Bran IV (Ice and Fire Wiki chapter page, chapter 25): Hodor carries him downstairs to the hall where Tyrion shares the design. Lengthened for #1831: Bran’s fall and Robb in his father’s place with Theon (GOT104 synopsis; the Ice and Fire Wiki’s Bran IV). Robb’s offer of hospitality is left out: Bran IV has Tyrion refuse it, while in GOT104 the offer goes to the men of the Watch.',
     },
     '11:90': {
       source: WF_BRAN_II,
@@ -5895,7 +5895,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'mikken': {
     '2:54': {
       source: `${SHOW}Mikken`,
-      note: 'Season 1, citing episode 2: Mikken forges Needle for Arya. The episode synopsis has Jon’s gift, the name Needle and “Stick them with the pointy end.” Book side: the Ice and Fire Wiki’s Mikken page (the bravo’s blade made for Jon, given to Arya) and Jon II. Filed at chapter 54, his book gate.',
+      note: 'Season 1, citing episode 2: Mikken forges Needle for Arya. The episode synopsis has Jon’s gift, the name Needle and “Stick them with the pointy end.” Book side: the Ice and Fire Wiki’s Mikken page (the bravo’s blade made for Jon, given to Arya) and Jon II. Filed at chapter 54, his book gate. Lengthened for #1831 with the castle forge, Eddard leaving for King’s Landing with Arya, Jon leaving to join the Night’s Watch, and Arya’s poor needlework (Mikken page and the GOT101 and GOT102 synopses; the Ice and Fire Wiki’s Arya I and Jon II).',
     },
     '15:109': {
       source: WF_BRAN_V,
@@ -6241,7 +6241,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'robb-stark': {
     '1:2': {
       source: `${BOOKS}Bran_I_-_A_Game_of_Thrones`,
-      note: 'Both media: the execution, the party with Bran, Jon and Theon, the dead direwolf and pups, Jon’s argument about the trueborn children and Eddard’s condition that they raise the pups themselves (chapter 2; GOT101 on the Robb page). The pup’s name is left out until its gate.',
+      note: 'Both media: the execution, the party with Bran, Jon and Theon, the dead direwolf and pups, Jon’s argument about the trueborn children and Eddard’s condition that they raise the pups themselves (chapter 2; GOT101 on the Robb page). The pup’s name is left out until its gate. Lengthened for #1831 with facts both media hold at the gate: Bran’s first execution, the antler in the direwolf’s throat, Eddard first meaning to kill the pups, the sigil of House Stark and the sixth, white pup Jon keeps (“Winter Is Coming”, GOT101; A Wiki of Ice and Fire, Chapter 1).',
     },
     '2:15': {
       source: `${SHOW}Robb_Stark`,
