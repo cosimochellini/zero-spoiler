@@ -54,16 +54,16 @@ Gates as episode / site chapter. Every new record shows the placeholder bust
 until the drawing child (#1851), and is `pending` → #1859 in the relationship
 registry.
 
-| Record                         | Show                                                                                                                                                                                   | Books                                                                                                                                                                     |
-| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `doran-martell`                | **44**, "Sons of the Harpy": Ellaria tells the Sand Snakes "Prince Doran will weep for your father, but nothing else" (quoted on the episode page)                                     | **228**, The Captain of Guards: Obara, Nym and Tyene each confront him (synopsis; the line is not quoted)                                                                 |
-| `areo-hotah`                   | **46**, "Unbowed, Unbent, Unbroken": Doran asks Areo whether he still remembers how to use his longaxe (synopsis; not quoted)                                                          | **228**, The Captain of Guards, his own chapter: he bars Obara from the prince (synopsis; not quoted)                                                                     |
-| `trystane-martell` (show only) | **46**, "Unbowed, Unbent, Unbroken": he introduces himself to Jaime and Bronn (Trystane Martell page; not quoted); "The Dance of Dragons" (49) has Doran say "my son, Prince Trystane" | none; 247 orders him                                                                                                                                                      |
-| `obara-sand`                   | **44**, "Sons of the Harpy": Ellaria asks "Obara?" whether she is with her (quoted); "Unbowed, Unbent, Unbroken" (46) has "I am Obara Sand, daughter of Oberyn Martell" (quoted)       | **228**, The Captain of Guards: Nymeria tells Doran "Obara would make Oldtown our father's funeral pyre" (A Wiki of Ice and Fire, Nymeria Sand, quotes, citing Chapter 2) |
-| `nymeria-sand` (books only)    | none; 42 orders her (owner check below)                                                                                                                                                | **228**, The Captain of Guards: she meets Doran on the road to Sunspear (synopsis; owner check below)                                                                     |
-| `tyene-sand` (books only)      | none; 42 orders her (owner check below)                                                                                                                                                | **228**, The Captain of Guards: Arianne tells her father that Tyene Sand awaits him in the throne room (synopsis; not quoted)                                             |
-| `arianne-martell` (books only) | none; 42 orders her                                                                                                                                                                    | **228**, The Captain of Guards: Princess Arianne greets her father at the Old Palace (synopsis; not quoted)                                                               |
-| `gerold-dayne` (books only)    | none; 46 orders him                                                                                                                                                                    | **247**, The Queenmaker: Arianne introduces Myrcella to her companions, and Myrcella thinks of Arthur Dayne on meeting him (synopsis; not quoted)                         |
+| Record                         | Show                                                                                                                                                                                   | Books                                                                                                                                                                                                  |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `doran-martell`                | **44**, "Sons of the Harpy": Ellaria tells the Sand Snakes "Prince Doran will weep for your father, but nothing else" (quoted on the episode page)                                     | **228**, The Captain of Guards: Obara, Nym and Tyene each confront him (synopsis; the line is not quoted)                                                                                              |
+| `areo-hotah`                   | **46**, "Unbowed, Unbent, Unbroken": Doran asks Areo whether he still remembers how to use his longaxe (synopsis; not quoted)                                                          | **228**, The Captain of Guards, his own chapter: he bars Obara from the prince (synopsis; not quoted)                                                                                                  |
+| `trystane-martell` (show only) | **46**, "Unbowed, Unbent, Unbroken": he introduces himself to Jaime and Bronn (Trystane Martell page; not quoted); "The Dance of Dragons" (49) has Doran say "my son, Prince Trystane" | none; 247 orders him                                                                                                                                                                                   |
+| `obara-sand`                   | **44**, "Sons of the Harpy": Ellaria asks "Obara?" whether she is with her (quoted on the episode page)                                                                                | **228**, The Captain of Guards: Nymeria tells Doran "Obara would make Oldtown our father's funeral pyre" (A Wiki of Ice and Fire, Nymeria Sand, quotes, citing Chapter 2; page in the Firecrawl cache) |
+| `nymeria-sand` (books only)    | none; 42 orders her (owner check below)                                                                                                                                                | **228**, The Captain of Guards: she meets Doran on the road to Sunspear (synopsis; owner check below)                                                                                                  |
+| `tyene-sand` (books only)      | none; 42 orders her (owner check below)                                                                                                                                                | **228**, The Captain of Guards: Arianne tells her father that Tyene Sand awaits him in the throne room (synopsis; not quoted)                                                                          |
+| `arianne-martell` (books only) | none; 42 orders her                                                                                                                                                                    | **228**, The Captain of Guards: Princess Arianne greets her father at the Old Palace (synopsis; not quoted)                                                                                            |
+| `gerold-dayne` (books only)    | none; 46 orders him                                                                                                                                                                    | **247**, The Queenmaker: Arianne introduces Myrcella to her companions, and Myrcella thinks of Arthur Dayne on meeting him (synopsis; not quoted)                                                      |
 
 - **Doran Martell**: Prince of Dorne, House Martell, alive. `nameSaidAt: 31`,
   because Oberyn's summary and Sunspear's log name him from season 4. Italian
@@ -75,29 +75,35 @@ registry.
   Watcher, which the episode adapts).
 - **Obara Sand**: Oberyn's eldest bastard daughter. Status: alive at 44 / 228,
   `imprisoned` at 46 / 228 (the show's arrest after the fight in the Water
-  Gardens; the books' Spear Tower at the end of her gate chapter), `alive` at 50
-  / 310 (on the docks in "Mother's Mercy"; the books' release in The Watcher, a
-  later threshold kept).
+  Gardens; the books' Spear Tower at the end of her gate chapter), `alive` at 49
+  / 310 (brought before Doran with Ellaria in the courtyard in "The Dance of
+  Dragons", where Ellaria swears allegiance and is forgiven; the books' release
+  in The Watcher, a later threshold kept).
 - **Nymeria Sand** and **Tyene Sand**: bastard daughters of Oberyn, opened
   `imprisoned` at 228, the Spear Tower at the end of their gate chapter, as the
   Blue Bard opens (#1842). Their release is _A Dance with Dragons_' and waits.
 - **Arianne Martell**: Princess of Dorne at 228; `captured` at 247 (Areo's men
-  on the Greenblood); `alive` and Prince Doran's heir at 266 (her father tells
-  her Dorne will be hers; the "In the books" list of "The Dance of Dragons" has
-  him release her).
+  on the Greenblood); Prince Doran's heir at 266 (her father tells her Dorne
+  will be hers). `alive` at 266 is unverified: the chapter's synopsis does not
+  say he frees her; only the "In the books" list of "The Dance of Dragons" has
+  him release her.
 - **Gerold Dayne**: knight of High Hermitage, called Darkstar, House Dayne. His
-  log tells his strike at Myrcella and his escape, both inside his gate chapter.
-  "Stella Oscura" and "Eremo Alto" are renderings, the Mondadori forms not
-  checked.
+  log tells his warning to Arianne and his escape, both inside his gate chapter;
+  his blow to Myrcella is named only in The Princess in the Tower (266), so the
+  log leaves it out. "Stella Oscura" and "Eremo Alto" are renderings, the
+  Mondadori forms not checked.
 
 ## Earlier records stepped
 
 Steps in the module that first filed each, as episode / site chapter.
 
-- Myrcella Baratheon (`season-1.ts`): "Princess scarred in a plot to crown her"
-  at 247, books only (The Queenmaker; 46 orders it); "Princess sent home to
-  King's Landing" at 49 / 310 ("The Dance of Dragons"; the books' The Watcher, a
-  later threshold kept). Her show death at 50 / 344 was filed earlier.
+- Myrcella Baratheon (`season-1.ts`): "Princess wounded in a plot to crown her"
+  at 247, books only (The Queenmaker: blood streams down her arms; 46 orders
+  it); "Princess scarred in a plot to crown her" at 266, books only (The
+  Princess in the Tower: Gerold Dayne's blow has left a scar on her face; 49
+  orders it); "Princess sent home to King's Landing" at 49 / 310 ("The Dance of
+  Dragons"; the books' The Watcher, a later threshold kept). Her show death at
+  50 / 344 was filed earlier.
 - Arys Oakheart (`season-1.ts`, books only): his role becomes a timeline;
   "Princess Myrcella's sworn shield in Dorne" at 239 (The Soiled Knight; 42
   orders it). His death at 247 was filed earlier.

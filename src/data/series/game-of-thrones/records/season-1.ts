@@ -4499,12 +4499,22 @@ export const season1: ThronesSaga = {
           },
         },
         // Stage 5 (#1843), books only: Princess Arianne's plot to crown her
-        // ends on the Greenblood, where Gerold Dayne's blade scars her face,
-        // The Queenmaker of A Feast for Crows (site chapter 247). Episode
-        // 46, which adapts it, only orders it.
+        // ends on the Greenblood, where Myrcella is left bleeding, The
+        // Queenmaker of A Feast for Crows (site chapter 247). The Princess in
+        // the Tower (266) tells that Gerold Dayne's stroke has scarred her
+        // face. Episodes 46 and 49, which adapt them, only order them.
         {
           episode: 46,
           chapter: 247,
+          source: 'chapter',
+          value: {
+            it: 'Principessa ferita in un complotto per incoronarla',
+            en: 'Princess wounded in a plot to crown her',
+          },
+        },
+        {
+          episode: 49,
+          chapter: 266,
           source: 'chapter',
           value: {
             it: 'Principessa sfregiata in un complotto per incoronarla',

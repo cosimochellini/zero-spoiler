@@ -83,9 +83,16 @@ const STEPS: {
   },
   {
     id: 'myrcella-baratheon',
-    en: 'Princess scarred in a plot to crown her',
+    en: 'Princess wounded in a plot to crown her',
     episode: 46,
     chapter: 247,
+    source: 'chapter',
+  },
+  {
+    id: 'myrcella-baratheon',
+    en: 'Princess scarred in a plot to crown her',
+    episode: 49,
+    chapter: 266,
     source: 'chapter',
   },
   {
@@ -161,9 +168,9 @@ const STATUS_STEPS: {
   value: CharacterStatus
 }[] = [
   { id: 'obara-sand', episode: 46, chapter: 228, value: 'imprisoned' },
-  // The show's release on the docks; the books' keeps its later threshold
-  // in A Dance with Dragons (#852).
-  { id: 'obara-sand', episode: 50, chapter: 310, value: 'alive' },
+  // The show's release in Doran's courtyard, with Ellaria; the books' keeps
+  // its later threshold in A Dance with Dragons (#852).
+  { id: 'obara-sand', episode: 49, chapter: 310, value: 'alive' },
   {
     id: 'arianne-martell',
     episode: 46,
@@ -335,6 +342,26 @@ describe('the steps one medium alone tells', () => {
       )
 
       expect(page).not.toContain(JSON.stringify(en))
+    },
+  )
+})
+
+describe('the status steps one medium alone tells', () => {
+  // A release to `alive` matches the status a record opens with, so only the
+  // steps away from it can be told apart.
+  it.each(
+    STATUS_STEPS.filter(
+      ({ source, value }) => source !== undefined && value !== 'alive',
+    ),
+  )(
+    'never gives $id $value to a reader of the other medium',
+    ({ id, value, episode, chapter, source = 'episode' }) => {
+      const other: Unit = source === 'episode' ? 'chapter' : 'episode'
+      const count = other === 'chapter' ? chapter : episode
+
+      for (const view of [reader(other, count), otherAtTheEnd(source)]) {
+        expect(archive.latestOf(view, character(id), 'status')).not.toBe(value)
+      }
     },
   )
 })

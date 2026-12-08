@@ -37,8 +37,8 @@ export const season5: ThronesSaga = {
     'doran-martell': {
       role: { it: 'Principe di Dorne', en: 'Prince of Dorne' },
       log: {
-        it: 'La gotta gli ha tolto l’uso delle gambe. Non vuole la guerra per la morte del fratello Oberyn, ucciso in un processo per singolar tenzone: per la legge non è un omicidio. Le figlie di Oberyn chiedono vendetta contro i Lannister, e lui gliela nega.',
-        en: 'Gout has taken the use of his legs. He will not go to war over the death of his brother Oberyn, who was killed in a trial by combat: by law, that is no murder. Oberyn’s daughters want vengeance on the Lannisters, and he refuses them.',
+        it: 'La gotta gli ha tolto l’uso delle gambe. Non vuole la guerra per la morte del fratello Oberyn, ucciso in un processo per singolar tenzone: per la legge non è un omicidio. Le figlie di Oberyn chiedono vendetta contro i Lannister, e Doran gliela nega.',
+        en: 'Gout has taken the use of his legs. He will not go to war over the death of his brother Oberyn, who was killed in a trial by combat: by law, that is no murder. Oberyn’s daughters want vengeance on the Lannisters, and Doran refuses them.',
       },
       status: [{ episode: 44, chapter: 228, value: 'alive' }],
       affiliation: [
@@ -94,8 +94,8 @@ export const season5: ThronesSaga = {
         },
       ],
       log: {
-        it: 'Passeggia nei Giardini dell’Acqua con la principessa Myrcella, la sua promessa sposa. Quando Jaime Lannister e Bronn arrivano a prenderla, vestiti da soldati dorniani e con le vesti macchiate di sangue, mette mano alla spada, e Bronn lo stende.',
-        en: 'He walks the Water Gardens with Princess Myrcella, his betrothed. When Jaime Lannister and Bronn come for her, dressed as Dornish soldiers in bloodstained robes, he reaches for his sword, and Bronn knocks him down.',
+        it: 'Passeggia nei Giardini dell’Acqua con la principessa Myrcella, la sua promessa sposa. Jaime Lannister e Bronn arrivano a prenderla vestiti da soldati dorniani, con le vesti macchiate di sangue. Trystane mette mano alla spada, e Bronn stende il principe.',
+        en: 'He walks the Water Gardens with Princess Myrcella, his betrothed. Jaime Lannister and Bronn come for her dressed as Dornish soldiers, in bloodstained robes. Trystane reaches for his sword, and Bronn knocks the prince down.',
       },
       status: [
         { episode: 46, chapter: 247, source: 'episode', value: 'alive' },
@@ -126,11 +126,12 @@ export const season5: ThronesSaga = {
         // eldest Sand Snakes shut in the Spear Tower at the end of her own
         // gate chapter, The Captain of Guards (228).
         { episode: 46, chapter: 228, value: 'imprisoned' },
-        // Free again: on the docks of Dorne to see Myrcella off in
-        // "Mother's Mercy" (episode 50). The books release the Sand Snakes
+        // Free again: brought before Prince Doran in the courtyard with
+        // Ellaria, who swears allegiance to him, and pardoned with her, "The
+        // Dance of Dragons" (episode 49). The books release the Sand Snakes
         // in The Watcher of A Dance with Dragons (site chapter 310), so that
         // later pin stands (#852) and nothing of it is told before then.
-        { episode: 50, chapter: 310, value: 'alive' },
+        { episode: 49, chapter: 310, value: 'alive' },
       ],
       affiliation: [
         {
@@ -171,7 +172,7 @@ export const season5: ThronesSaga = {
         en: 'Bastard daughter of Oberyn Martell',
       },
       log: {
-        it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella a suo figlio Trystane e di incoronarla regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
+        it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al principe Trystane, figlio di Doran, e di incoronarla regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
         en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son Trystane and crown her queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
       },
       status: [
@@ -207,14 +208,16 @@ export const season5: ThronesSaga = {
         },
       ],
       log: {
-        it: 'È la figlia maggiore del principe Doran Martell. Accoglie il padre nel Palazzo Vecchio di Lancia del Sole, al suo ritorno dai Giardini dell’Acqua, e gli dice che la cugina Tyene lo sta aspettando.',
+        it: 'È la figlia maggiore del principe Doran Martell. Accoglie il padre nel Palazzo Vecchio di Lancia del Sole quando Doran torna dai Giardini dell’Acqua, e gli dice che la cugina Tyene aspetta il principe.',
         en: 'She is Prince Doran Martell’s eldest child. She greets her father at the Old Palace of Sunspear on his return from the Water Gardens, and tells him that her cousin Tyene is waiting for him.',
       },
       status: [
         { episode: 42, chapter: 228, source: 'chapter', value: 'alive' },
         // Areo Hotah's men take her on the Greenblood, The Queenmaker
-        // (247); her father has her brought to him from the Spear Tower and
-        // lets her go, The Princess in the Tower (266).
+        // (247). Her father has her brought to him from the Spear Tower, The
+        // Princess in the Tower (266); the chapter's synopsis does not say
+        // he frees her, but the Game of Thrones Wiki's "In the books" list
+        // for "The Dance of Dragons" has him release her there (unverified).
         { episode: 46, chapter: 247, source: 'chapter', value: 'captured' },
         { episode: 49, chapter: 266, source: 'chapter', value: 'alive' },
       ],
@@ -234,8 +237,8 @@ export const season5: ThronesSaga = {
         en: 'Knight of High Hermitage, called Darkstar',
       },
       log: {
-        it: 'È un cavaliere di Casa Dayne, cugino del celebre ser Arthur Dayne. Si unisce al piano della principessa Arianne per incoronare la principessa Myrcella, ma le dice che non andrà come lei spera. Quando gli uomini di Areo Hotah tendono la trappola sulla Vena Verde, colpisce Myrcella e fugge.',
-        en: 'He is a knight of House Dayne, a cousin of the famous Ser Arthur Dayne. He joins Princess Arianne’s plan to crown Princess Myrcella, but tells her it will not go as she hopes. When Areo Hotah’s men spring their trap on the Greenblood, he strikes at Myrcella and escapes.',
+        it: 'È un cavaliere di Casa Dayne, cugino del celebre ser Arthur Dayne. Gerold si unisce al piano della principessa Arianne per incoronare la principessa Myrcella, ma dice ad Arianne che non andrà come lei spera. Quando gli uomini di Areo Hotah tendono la trappola sulla Vena Verde, Gerold fugge.',
+        en: 'He is a knight of House Dayne, a cousin of the famous Ser Arthur Dayne. Gerold joins Princess Arianne’s plan to crown Princess Myrcella, but tells Arianne it will not go as she hopes. When Areo Hotah’s men spring their trap on the Greenblood, Gerold escapes.',
       },
       status: [
         { episode: 46, chapter: 247, source: 'chapter', value: 'alive' },
@@ -311,11 +314,12 @@ export const season5: ThronesSaga = {
       visual: { art: 'trystane-martell', tint: 'yellow' },
     },
     // Show: "Sons of the Harpy" (episode 44), where Ellaria asks "Obara?"
-    // whether she is with her (the episode page's quotes); "Unbowed,
-    // Unbent, Unbroken" (46) has "I am Obara Sand, daughter of Oberyn
-    // Martell". Books: The Captain of Guards (228), where Nymeria tells
-    // Doran that "Obara would make Oldtown our father's funeral pyre" (A
-    // Wiki of Ice and Fire, Nymeria Sand, quotes, citing Chapter 2).
+    // whether she is with her (the episode page's quotes). Books: The
+    // Captain of Guards (228), where Nymeria tells Doran that "Obara would
+    // make Oldtown our father's funeral pyre" (A Wiki of Ice and Fire,
+    // Nymeria Sand, quotes, citing Chapter 2; the page is in the shared
+    // Firecrawl cache). The chapter's own synopsis quotes no line that
+    // names her.
     {
       id: 'obara-sand',
       kind: 'character',
