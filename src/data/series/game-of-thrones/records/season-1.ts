@@ -6403,7 +6403,7 @@ export const season1: ThronesSaga = {
           chapter: 236,
           source: 'chapter',
           value: {
-            it: 'Cantastorie reo confesso della morte di lady Lysa',
+            it: 'Cantastorie che ha confessato la morte di lady Lysa',
             en: 'Singer who confessed to Lady Lysa’s death',
           },
         },

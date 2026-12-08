@@ -51,7 +51,7 @@ Redfort, Symond Templeton, Mya Stone and the Lords Declarant; and Italian
 Wikipedia's "Personaggi delle Cronache del ghiaccio e del fuoco" (revision
 152678659).
 
-Counts: 2 filed (1 in both media, 1 books only), 12 earlier records stepped, 6
+Counts: 2 filed (1 in both media, 1 books only), 12 earlier records stepped, 8
 pending or owner checks, the rest omitted.
 
 ## Filed
@@ -167,12 +167,18 @@ Checked, not stepped:
   VII (195), where her quoted line names Fair Walda, not herself, and the
   narration names her. If the owner accepts 181, the record needs a book gate in
   stage 3 and a home in an earlier module, which would also move the season-5
-  heading; the gate is the safe later chapter, 304, on the unverified list.
+  heading; the gate is the safe later chapter, 304, on the unverified list. Also
+  Reek II of _A Dance with Dragons_ (292), which lists her as appearing and
+  where, per the Game of Thrones Wiki's "The Lion and the Rose" page, Roose
+  introduces his new wife to Ramsay; whether her name is said there is not
+  checked.
 - **Walda Frey, show, lower point.** On screen from "The Lion and the Rose" (32)
   and greeting Sansa in "High Sparrow" (43), named in the synopses only.
 - **Lothor Brune, lower points.** Sansa VI of _A Storm of Swords_ (212), where
   Sansa's thoughts name him; the tourneys of the first two books, where
-  narration names him among the jousters.
+  narration names him among the jousters; Sansa V (205), where Petyr has him
+  kill Dontos, and Sansa VII (224), where Petyr names him captain of the Eyrie's
+  guard. Whether Petyr says his name aloud in either is not checked.
 - **Myranda Royce** (books, 267). She comes up the mountain with Mya Stone and
   gossips with Alayne in Alayne II, but the synopsis names her in narration
   only, and none of the quotes on her A Wiki of Ice and Fire page says her name.

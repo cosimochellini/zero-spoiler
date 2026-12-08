@@ -175,7 +175,7 @@ const STEPS: (Text & {
   {
     id: 'marillion',
     en: 'Singer who confessed to Lady Lysa’s death',
-    it: 'Cantastorie reo confesso della morte di lady Lysa',
+    it: 'Cantastorie che ha confessato la morte di lady Lysa',
     episode: 41,
     chapter: 236,
     source: 'chapter',
