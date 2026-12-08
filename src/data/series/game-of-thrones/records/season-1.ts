@@ -9859,6 +9859,21 @@ export const SEASON_1_PLACES: Record<
       en: 'It is an old land of Essos, spoken of as a thing of the past.',
     },
     filedHere: [],
+    // #1838: the first visit, the show's alone, "Kill the Boy" (episode
+    // 45). The books' Tyrion never sails through the ruins; Tyrion V of A
+    // Dance with Dragons (site chapter 290), the stone men on the Rhoyne,
+    // which the episode adapts, only orders it.
+    visits: [
+      {
+        episode: 45,
+        chapter: 290,
+        source: 'episode',
+        value: {
+          it: 'Jorah Mormont attraversa in barca le rovine con Tyrion Lannister prigioniero. Gli uomini di pietra, malati di morbo grigio, assaltano la barca.',
+          en: 'Jorah Mormont sails through the ruins with Tyrion Lannister as his prisoner. Stone men, sick with greyscale, attack the boat.',
+        },
+      },
+    ],
   },
   'braavos': {
     form: 'city',
@@ -9870,9 +9885,9 @@ export const SEASON_1_PLACES: Record<
     },
     filedHere: [],
     // The show's first visit (#1743): "The Laws of Gods and Men" (episode
-    // 36). The books' Stannis never goes; Arya reaches the city in A Feast
-    // for Crows, past the stage. Chapter 210, the trial the episode also
-    // tells, only orders it.
+    // 36). The books' Stannis never goes; their first visit is Arya's, at
+    // 232 (#1838). Chapter 210, the trial the episode also tells, only
+    // orders it.
     visits: [
       {
         episode: 36,
@@ -9881,6 +9896,16 @@ export const SEASON_1_PLACES: Record<
         value: {
           it: 'Stannis Baratheon e Davos Seaworth vengono qui a chiedere un prestito alla Banca di Ferro. I banchieri respingono Stannis, finché Davos non li convince.',
           en: 'Stannis Baratheon and Davos Seaworth come here to ask the Iron Bank for a loan. The bankers turn Stannis down until Davos talks them round.',
+        },
+      },
+      // #1838: Arya's arrival, "The House of Black and White" (episode 42)
+      // and Arya I (site chapter 232), the books' first visit.
+      {
+        episode: 42,
+        chapter: 232,
+        value: {
+          it: 'Arya Stark arriva in nave, e una barca la porta attraverso la città fino a un tempio.',
+          en: 'Arya Stark arrives by ship, and a boat takes her across the city to a temple.',
         },
       },
     ],
@@ -9930,6 +9955,21 @@ export const SEASON_1_PLACES: Record<
       en: 'It is one of the Free Cities, across the Narrow Sea.',
     },
     filedHere: [],
+    // #1838: the first visit, the show's alone, "High Sparrow" (episode
+    // 43). The books' Tyrion crosses the Long Bridge in Tyrion VII of A
+    // Dance with Dragons (site chapter 299), past the stage; that chapter,
+    // which the episode adapts, only orders it.
+    visits: [
+      {
+        episode: 43,
+        chapter: 299,
+        source: 'episode',
+        value: {
+          it: 'Tyrion Lannister e Varys si fermano qui sulla strada per Meereen e attraversano i mercati del Ponte Lungo. In un bordello, Jorah Mormont cattura Tyrion.',
+          en: 'Tyrion Lannister and Varys stop here on the road to Meereen and walk the markets of the Long Bridge. In a brothel, Jorah Mormont seizes Tyrion.',
+        },
+      },
+    ],
   },
   'lys': {
     form: 'city',
@@ -10013,6 +10053,20 @@ export const SEASON_1_PLACES: Record<
       en: 'It is the seat of the maesters, who serve the castles of the realm. Letters and findings come from it, such as those on the coming winter.',
     },
     filedHere: [],
+    // #1838: the first visit, the books' alone, Samwell V (site chapter
+    // 271). The show's Sam reaches it in season 6, past the stage; episode
+    // 50, which orders Alleras and Marwyn, only orders it.
+    visits: [
+      {
+        episode: 50,
+        chapter: 271,
+        source: 'chapter',
+        value: {
+          it: 'Samwell Tarly arriva per diventare maestro, e un accolito lo porta dall’arcimaestro Marwyn.',
+          en: 'Samwell Tarly arrives to train as a maester, and an acolyte takes him to Archmaester Marwyn.',
+        },
+      },
+    ],
   },
   'horn-hill': {
     form: 'castle',

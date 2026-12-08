@@ -93,6 +93,8 @@ export const PLACE_ITALIAN_TITLES = {
     'last-hearth': `${PLACES}#Ultimo Focolare`,
     // The fourth stage's places (#1743).
     'sunspear': `${PLACES}#Lancia del Sole`,
+    // #1838: the fifth stage's places.
+    'hardhome': `${PLACES}#Aspra Dimora`,
   },
 }
 
@@ -250,4 +252,23 @@ export const PLACE_NAMES_KEPT = {
   'naath': 'Naath',
   'barrowton': 'Città delle Tombe',
   'saltpans': 'Saltpans',
+  // #1838: the fifth stage's places with no section of their own: each is
+  // the Italian Game of Thrones Wiki's page (Castel Stokeworth its
+  // Stokeworth page's "detto anche", Shandystone its Arianne Martell page),
+  // the Greenblood Italian Wikipedia's Personaggi page (its Dalt entry).
+  // The dub's and Mondadori's forms are unchecked.
+  'house-of-black-and-white': 'Casa del Bianco e del Nero',
+  'water-gardens': 'Giardini dell’Acqua',
+  'castle-stokeworth': 'Castel Stokeworth',
+  'pebbleton': 'Pebbleton',
+  'hammerhorn': 'Hammerhorn',
+  'old-wyk': 'Vecchia Wyk',
+  'ten-towers': 'Dieci Torri',
+  'duskendale': 'Duskendale',
+  'the-whispers': 'Sussurri',
+  'shandystone': 'Shandystone',
+  'greenblood': 'Sangue Verde',
+  'hayford': 'Hayford',
+  'shield-islands': 'Isole Scudo',
+  'quiet-isle': 'Isola Silenziosa',
 }

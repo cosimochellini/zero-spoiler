@@ -504,6 +504,20 @@ export const SEASON_4_PLACES: Record<
       en: 'It is the seat of the princes of Dorne, where Prince Doran Martell lives.',
     },
     filedHere: [],
+    // #1838: the first visit, the books' alone, The Captain of the Guards
+    // (site chapter 228). The show's Doran stays at the Water Gardens in
+    // season 5; episode 42, which adapts the chapter, only orders it.
+    visits: [
+      {
+        episode: 42,
+        chapter: 228,
+        source: 'chapter',
+        value: {
+          it: 'Il principe Doran torna qui dai Giardini dell’Acqua e fa rinchiudere le Serpi delle Sabbie in una torre.',
+          en: 'Prince Doran comes back here from the Water Gardens and has the Sand Snakes locked up in a tower.',
+        },
+      },
+    ],
   },
   naath: {
     form: 'island',
@@ -540,5 +554,21 @@ export const SEASON_4_PLACES: Record<
       en: 'Arya Stark rides in alone and finds the harbour’s shops partly plundered by the war. She looks for a ship to the North and finds passage to Braavos instead, by showing the captain an iron coin.',
     },
     filedHere: [],
+    // #1838: sacked. Brienne's party sees what the raid left in Brienne VII
+    // (site chapter 263; A Wiki of Ice and Fire, Hyle Hunt, citing Chapter
+    // 37), after Brienne V (251) and Brienne VI (257) report it; the
+    // drawing stage shares the pin. The record is the
+    // books' alone; episode 46, which adapts the Feast chapters around it
+    // (34 and 39), only orders it.
+    visits: [
+      {
+        episode: 46,
+        chapter: 263,
+        value: {
+          it: 'Il gruppo di Brienne di Tarth passa di qui dopo che una banda di fuorilegge ha saccheggiato il borgo. Il signore del castello è rimasto chiuso dietro le mura senza fare nulla per la gente del borgo.',
+          en: 'Brienne of Tarth’s party passes through after a band of outlaws has sacked the town. The lord of the castle stayed behind his walls and did nothing for the townsfolk.',
+        },
+      },
+    ],
   },
 }

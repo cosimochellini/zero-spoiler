@@ -4074,5 +4074,19 @@ export const SEASON_2_PLACES: Record<
       en: 'It is a city in the Reach.',
     },
     filedHere: [],
+    // #1838: the first visit, the books' alone, the prologue of A Feast for
+    // Crows (site chapter 226). The show reaches the city in season 6,
+    // past the stage; episode 41, which orders Pate, only orders it.
+    visits: [
+      {
+        episode: 41,
+        chapter: 226,
+        source: 'chapter',
+        value: {
+          it: 'Pate, un novizio della Cittadella, aspetta tutta la notte un alchimista in una locanda. All’alba, in un vicolo, Pate consegna all’alchimista una chiave rubata in cambio di una moneta d’oro.',
+          en: 'Pate, a novice of the Citadel, waits all night at an inn for an alchemist. At dawn, in an alley, Pate hands the alchemist a stolen key for a gold coin.',
+        },
+      },
+    ],
   },
 }
