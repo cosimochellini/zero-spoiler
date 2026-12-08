@@ -1037,7 +1037,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'canary': {
     24: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_24_(2011)',
-      note: 'Lengthened (#1830). Episodes 23-24 and chapters 41-42: the line, the blows, the punched block, her tears, the apple and friendship as background (the memory comes after the shot in both media, so it is told in the past perfect after the #1830 verifier), the shot from Killua’s mother, and on waking the butlers’ quarters with the phone to the mansion (chapter 42, episode 24). Corrected after an earlier review: dropped the claim that she refused friendship because she served him.',
+      note: 'Lengthened (#1830). Episodes 23-24 and chapters 41-42: the line, the blows, the punched block, her tears, the friendship offer and her refusal as background (the memory comes after the shot in both media, so it is told in the past perfect after the #1830 verifier; the apple is episode 24 only and was dropped in review), the shot from Killua’s mother, and on waking the butlers’ quarters with the phone to the mansion (chapter 42, episode 24). Corrected after an earlier review: dropped the claim that she refused friendship because she served him.',
     },
     140: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_140_(2011)',
