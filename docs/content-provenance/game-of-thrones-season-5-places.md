@@ -10,21 +10,21 @@ copied from the sources.
 
 ## Rules
 
-The stage-4 rules (`game-of-thrones-season-4-places.md`), with the owner's
-ruling for this stage:
+The stage-4 rules (`game-of-thrones-season-4-places.md`), restated:
 
-- **What is filed.** Only a place a scene of the stage is set in, in either
-  medium. A place the stage only mentions is omitted, with its reason, even when
-  both media name it (the orchestrator's ruling for #1838; the issue body and
-  #1035 / #1476 file named-only places too, an owner check below). Roads and
+- **What is filed.** A place a scene of the stage is set in, in either medium,
+  and a place both media name in the stage and neither visits (#1035, #1476),
+  with `filedHere: []`. A place only one medium names is omitted. Roads and
   camps are not filed; rooms, buildings and gates inside a filed place fold into
   it; regions stay regions. Places filed in earlier stages are not filed again.
 - **Gates.** A place opens in each medium at its first explicit naming signal
-  inside the stage, a name said aloud or a caption, even before the visit. A
-  place one medium alone visits in the stage is a `source` record; its other
-  number only orders it, and a chapter of _A Dance with Dragons_ (272 on) may
-  order a show-only place but is never told as reached. A gate that rests on a
-  POV character's narration or on a synopsis's paraphrase is an owner check
+  inside the stage, even before the visit: a name said aloud or a caption, and
+  for places a POV character's close-third narration (the 2026-11-13 rule). A
+  place both media name is one record, whichever visits it (the Mandai City
+  precedent). A place only one medium names in the stage is a `source` record;
+  its other number only orders it, and a chapter of _A Dance with Dragons_ (272
+  on) may order a show-only place but is never told as reached. A gate that
+  rests on a synopsis's paraphrase or on a Mentions list is an owner check
   below.
 - **Dated steps.** A place filed earlier that the stage visits for the first
   time, or that the stage takes, sacks, burns or attacks, gets a dated `visits`
@@ -44,14 +44,14 @@ The candidates come from the Place row and Mentions list of every chapter from
 the prologue to Samwell V, crossed with the Locations of every season 5
 Appearances page and the place links of every season 5 episode page.
 
-## Places filed (15)
+## Places visited (15)
 
 | Place                      | Episode | Chapter | Source  | Naming                                                |
 | -------------------------- | ------- | ------- | ------- | ----------------------------------------------------- |
 | `house-of-black-and-white` | 42      | 232     | both    | Ternesio Terys to Arya; Arya I, the kindly man        |
 | `water-gardens`            | 42      | 228     | both    | Ellaria to the prince; Captain of the Guards, setting |
 | `hardhome`                 | 48      | 341     | episode | the visit in "Hardhome"                               |
-| `castle-stokeworth`        | 42      | 250     | episode | Tyrion in "Mockingbird" (37); first visit at 42       |
+| `castle-stokeworth`        | 42      | 250     | both    | first scene at 42 (named 37); Cersei V (Mentions)     |
 | `pebbleton`                | 41      | 227     | chapter | The Prophet, Aeron preaches there                     |
 | `hammerhorn`               | 41      | 227     | chapter | The Prophet, Aeron at Lord Goodbrother's hall         |
 | `old-wyk`                  | 41      | 227     | chapter | The Prophet, the call to Nagga's Hill on Old Wyk      |
@@ -64,7 +64,29 @@ Appearances page and the place links of every season 5 episode page.
 | `shield-islands`           | 44      | 255     | chapter | The Reaver, the fleet takes the islands               |
 | `quiet-isle`               | 43      | 251     | chapter | Brienne V, Meribald on the broken men                 |
 
-Two shared, two the show's alone, eleven the books' alone.
+Three shared, one the show's alone, eleven the books' alone. Which medium names
+each in the stage:
+
+- Shared: the House of Black and White and the Water Gardens are named and
+  visited in both; Castle Stokeworth is visited by the show (42) and named by
+  the books (Cersei V, 250, Mentions; lower point Cersei II, 233), so its text
+  tells no scene of either.
+- Hardhome: the show names it (45, paraphrase) and visits it (48); no chapter
+  page of _A Feast for Crows_ lists it.
+- The eleven books-only places: no season 5 Appearances page (Locations or
+  Mentions) and no season 5 episode page names any of them; the books name and
+  visit each at the chapters above.
+
+## Named only (4)
+
+| Place           | Episode | Chapter | Show naming                               | Book naming                        |
+| --------------- | ------- | ------- | ----------------------------------------- | ---------------------------------- |
+| `planky-town`   | 44      | 239     | Obara: "found me in Planky Town"          | The Soiled Knight (Mentions)       |
+| `estermont`     | 44      | 250     | Jaime: "Is that Estermont?"               | Cersei V (Mentions)                |
+| `rhoyne`        | 45      | 247     | Tyrion: "Not the Rhoyne?"                 | The Queenmaker, Garin (paraphrase) |
+| `shivering-sea` | 48      | 241     | Loboda: "the bottom of the Shivering Sea" | Samwell II (Mentions)              |
+
+Each has its own drawing, a point on the map and `filedHere: []`.
 
 ## Dated steps (11)
 
@@ -85,7 +107,7 @@ Two shared, two the show's alone, eleven the books' alone.
 The only new drawing stage is the Saltpans sacked (46 / 263, the books'): the
 houses roofless under smoke, the ship gone.
 
-## Map points (15)
+## Map points (19)
 
 | Place                      | Region           | x   | y   |
 | -------------------------- | ---------------- | --- | --- |
@@ -104,9 +126,14 @@ houses roofless under smoke, the ship gone.
 | `shandystone`              | dorne            | 320 | 700 |
 | `greenblood`               | dorne            | 380 | 700 |
 | `quiet-isle`               | the-riverlands   | 252 | 468 |
+| `planky-town`              | dorne            | 436 | 708 |
+| `estermont`                | the-stormlands   | 384 | 652 |
+| `rhoyne`                   | essos            | 620 | 600 |
+| `shivering-sea`            | the-seas         | 440 | 200 |
 
 Each point is placed by eye from the wikis' descriptions, inside its region's
-polygon (`points.test.ts`).
+polygon, the Shivering Sea's off every land (`points.test.ts`). The map draws no
+island for Estermont, so its point sits on the coast at Cape Wrath.
 
 ## Open points
 
@@ -123,8 +150,11 @@ polygon (`points.test.ts`).
 - **Hardhome 48**: "Kill the Boy" (45) has Tormund tell Jon the free folk are at
   Hardhome (a synopsis paraphrase, no quote found), so the gate takes the safe
   later episode of the visit.
-- **Castle Stokeworth** opens at its first visit, 42; the show named it in 37,
-  before the stage.
+- **Castle Stokeworth**: the show opens it at its first scene in the stage, 42
+  (named in 37, before it); the books at Cersei V, 250, on a Mentions list (the
+  lower Mentions point is Cersei II, 233; no synopsis of the stage names it).
+- **Named only, on Mentions lists**: Planky Town 239, Estermont 250, the
+  Shivering Sea 241; the Rhoyne 247 on a paraphrase of Garin's words.
 
 ### Ordering numbers
 
@@ -153,7 +183,9 @@ polygon (`points.test.ts`).
   Cradle (Old Wyk).
 - **Runestone**: the name is confirmed on the wiki only by _House of the
   Dragon_; no Game of Thrones quote names it. Pending.
-- **Seas**: the Smoking Sea and the Shivering Sea; Valyria is filed.
+- **Smoking Sea**: the show sails it in "Kill the Boy" (45) but no quote read
+  names it on screen; the books name it in The Reaver (255, Mentions). Valyria
+  is filed.
 - **Waypoints** with no scene of their own: Rosby, the Sow's Horn, the ruins of
   Hollard castle (no proper name).
 - **Regions and islands holding filed places**: Crackclaw Point, Great Wyk,
@@ -162,5 +194,20 @@ polygon (`points.test.ts`).
   Darry, the Eyrie, Maidenpool, Riverrun (the siege and surrender, books 259 /
   264 / 270; the show's in season 6, past the stage), Winterfell, Castle Black,
   Meereen, King's Landing, Dragonstone.
-- **Named only**: every place the stage names without a scene (Hellholt, Ghaston
-  Grey, Starfall and the rest), omitted by the orchestrator's ruling.
+- **Named by one medium only** in the stage:
+  - The show alone: Norvos (41 and 49 say only "Norvoshi" and "Norvosi", a
+    demonym), Tolos, Greyguard, Storrold's Point, the Street of Seeds, the Hook,
+    Moonsinger and Ragman lanes (inside Braavos). No chapter page of the stage
+    names them.
+  - Sandstone: the season 5 Appearances page lists it for "The Wars to Come"
+    (41), but the episode page says only that a birthmark is drawn like Dorne's
+    map, so no line names it; the books name it in The Queenmaker (247). Omitted
+    (owner check).
+  - The books alone: Hellholt (247, 266), Starfall (247), Ghaston Grey (266) and
+    the stage's other book-only names. The Game of Thrones Wiki lists Hellholt
+    and Starfall only on a map in season 7 ("Dragonstone"), Starfall also in a
+    text in season 8, never in dialogue, and Ghaston Grey on no episode; none is
+    pending.
+  - Runestone: see above.
+- **Regions and lands named by both**: Sothoryos (41; 244), the Free Cities,
+  Slaver's Bay, the Stormlands, the Iron Islands, the Gift.

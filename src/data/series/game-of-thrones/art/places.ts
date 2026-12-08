@@ -2981,6 +2981,75 @@ const QUIET_ISLE: Stroke[] = [
 ]
 
 /**
+ * Planky Town: wooden houses on barges lashed together at a river's
+ * mouth, named in "Sons of the Harpy" (episode 44) and in The Soiled
+ * Knight (chapter 239); no scene is set there. The far bank is hatched;
+ * the accent is the roofs.
+ */
+const PLANKY_TOWN: Stroke[] = [
+  { d: 'M20 120 H140 L134 130 H26 Z' },
+  { d: 'M32 120 V100 H62 V120 M70 120 V96 H100 V120 M108 120 V102 H132 V120' },
+  {
+    d: 'M30 100 L47 88 L64 100 M68 96 L85 82 L102 96 M106 102 L120 90 L134 102',
+    role: 'accent',
+  },
+  { d: 'M66 120 V112 M104 120 V112', role: 'soft' },
+  { d: 'M10 84 Q40 78 70 82', role: 'soft' },
+  { d: 'M14 82 l4 -4 M30 80 l4 -4 M46 80 l4 -4', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * Estermont: an island of green hills out at sea, named in "Sons of the
+ * Harpy" (episode 44), where Jaime takes Tarth for it, and in Cersei V
+ * (chapter 250). The far slopes are hatched; the accent is the highest
+ * hill.
+ */
+const ESTERMONT: Stroke[] = [
+  { d: 'M14 136 Q30 116 48 112 Q60 104 70 108 Q100 120 146 136' },
+  { d: 'M54 106 Q70 70 92 84 Q108 94 114 122', role: 'accent' },
+  { d: 'M94 88 l5 6 M100 96 l5 6 M106 106 l5 5', role: 'ambient' },
+  { d: 'M28 124 Q40 118 52 122', role: 'soft' },
+  { d: 'M124 128 Q132 124 140 130', role: 'soft' },
+  ...SEA,
+]
+
+/**
+ * The Rhoyne: a wide, slow river between low banks, a single boat on it,
+ * named in "Kill the Boy" (episode 45) and in The Queenmaker (chapter
+ * 247); no scene of the stage is set on it by name. The far bank is
+ * hatched; the accent is the boat.
+ */
+const RHOYNE: Stroke[] = [
+  { d: 'M10 92 Q60 84 150 94' },
+  { d: 'M10 150 Q80 138 150 150' },
+  { d: 'M60 124 H100 L94 132 H66 Z M80 124 V108', role: 'accent' },
+  {
+    d: 'M24 112 q8 -3 16 0 M112 114 q8 -3 16 0 M40 140 q8 -3 16 0',
+    role: 'soft',
+  },
+  {
+    d: 'M20 90 l4 -4 M48 88 l4 -4 M100 90 l4 -4 M130 92 l4 -4',
+    role: 'ambient',
+  },
+]
+
+/**
+ * The Shivering Sea: cold open water with floes of ice, named in
+ * "Hardhome" (episode 48) and in Samwell II (chapter 241); no scene is
+ * set on it by name. The floes' far sides are hatched; the accent is the
+ * largest floe.
+ */
+const SHIVERING_SEA: Stroke[] = [
+  { d: 'M50 112 L70 102 H104 L116 114 L98 122 H60 Z', role: 'accent' },
+  { d: 'M20 98 L32 92 H44 L48 100 L36 104 Z' },
+  { d: 'M120 92 L132 88 L146 94 L138 100 H124 Z' },
+  { d: 'M104 102 l4 6 M110 106 l4 6', role: 'ambient' },
+  { d: 'M16 132 q10 -4 20 0 M100 136 q10 -4 20 0', role: 'soft' },
+  ...SEA,
+]
+
+/**
  * The first season's places (#1053), the ones it only names (#1035), the
  * second stage's visited places (#1469) and named ones (#1476), the third
  * stage's places (#1630) and the fourth's (#1743), keyed by record id.
@@ -3113,6 +3182,10 @@ export const PLACE_DRAWINGS = {
   'hayford': HAYFORD,
   'shield-islands': SHIELD_ISLANDS,
   'quiet-isle': QUIET_ISLE,
+  'planky-town': PLANKY_TOWN,
+  'estermont': ESTERMONT,
+  'rhoyne': RHOYNE,
+  'shivering-sea': SHIVERING_SEA,
 } satisfies Drawings
 
 /** Smoke rising from a ruin: two curls. */

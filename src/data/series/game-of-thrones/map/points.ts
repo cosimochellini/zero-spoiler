@@ -122,6 +122,8 @@ export const POINTS: Record<string, MapPoint> = {
   // The Stormlands
   'storms-end': { x: 362, y: 640 },
   'tarth': { x: 410, y: 616 },
+  // #1838: off Cape Wrath; no island of its own is drawn
+  'estermont': { x: 384, y: 652 },
 
   // The Reach
   'bitterbridge': { x: 216, y: 600 },
@@ -139,12 +141,14 @@ export const POINTS: Record<string, MapPoint> = {
   'water-gardens': { x: 420, y: 704 },
   'shandystone': { x: 320, y: 700 },
   'greenblood': { x: 380, y: 700 },
+  'planky-town': { x: 436, y: 708 },
 
   // Essos: the Free Cities in the west
   'lorath': { x: 554, y: 286 },
   'braavos': { x: 530, y: 318 },
   // #1838
   'house-of-black-and-white': { x: 540, y: 324 },
+  'rhoyne': { x: 620, y: 600 },
   'pentos': { x: 524, y: 414 },
   'qohor': { x: 648, y: 420 },
   'myr': { x: 546, y: 548 },
@@ -180,6 +184,8 @@ export const POINTS: Record<string, MapPoint> = {
   'narrow-sea': { x: 450, y: 430 },
   'summer-isles': { x: 230, y: 770 },
   'naath': { x: 600, y: 782 },
+  // #1838
+  'shivering-sea': { x: 440, y: 200 },
 }
 
 /**

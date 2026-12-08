@@ -92,6 +92,8 @@ export const TITLES = {
     // #1752: the giant's page is his full name; the books' crow is the
     // wiki's lower-case page.
     'mag-the-mighty': 'Mag Mar Tun Doh Weg',
+    // #1838: the books call the castle Stokeworth.
+    'castle-stokeworth': 'Stokeworth',
     'three-eyed-crow': 'Three-eyed crow',
     // #1845: the mate's page is his full name, the novice's is
     // disambiguated.

@@ -95,6 +95,7 @@ export const PLACE_ITALIAN_TITLES = {
     'sunspear': `${PLACES}#Lancia del Sole`,
     // #1838: the fifth stage's places.
     'hardhome': `${PLACES}#Aspra Dimora`,
+    'rhoyne': `${PLACES}#Rhoyne`,
   },
 }
 
@@ -271,4 +272,10 @@ export const PLACE_NAMES_KEPT = {
   'hayford': 'Hayford',
   'shield-islands': 'Isole Scudo',
   'quiet-isle': 'Isola Silenziosa',
+  // #1838, named only: Planky Town and the Mare dei Brividi are the Italian
+  // Game of Thrones Wiki's pages (the sea also in the places page's prose);
+  // no Italian page read names Estermont, kept as is.
+  'planky-town': 'Planky Town',
+  'estermont': 'Estermont',
+  'shivering-sea': 'Mare dei Brividi',
 }

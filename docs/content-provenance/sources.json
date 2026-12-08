@@ -41991,6 +41991,36 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723088",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723088",
       "contentSha256": "a0fff3e1e60bc1175d9ea6faccb78c3a41722bbb7f825ac1a74377205fe17da1"
+    },
+    "got-en-Planky_Town-684349.json": {
+      "locale": "en",
+      "title": "Planky Town",
+      "revision": 684349,
+      "revisionDate": "2024-06-05T03:59:41Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Planky_Town",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=684349",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=684349",
+      "contentSha256": "5f1dca2db9b923fc14165221072554401818fe03587a8655b100b8eb49652da6"
+    },
+    "got-en-Estermont-720349.json": {
+      "locale": "en",
+      "title": "Estermont",
+      "revision": 720349,
+      "revisionDate": "2026-01-06T11:49:13Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Estermont",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720349",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720349",
+      "contentSha256": "1802921276af2fe4dc17e639ad6192275b48469cb3ba82263819dcb43439eae1"
+    },
+    "got-en-Shivering_Sea-743771.json": {
+      "locale": "en",
+      "title": "Shivering Sea",
+      "revision": 743771,
+      "revisionDate": "2026-07-15T01:17:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Shivering_Sea",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=743771",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=743771",
+      "contentSha256": "37f65958b06f4c2d4432c871fa255c036f64d988068d194936efc7531f3625d4"
     }
   }
 }

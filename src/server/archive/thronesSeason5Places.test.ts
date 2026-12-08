@@ -25,10 +25,11 @@ import { type Reader, readerFor } from './reader.server'
 const { archive } = loadedSeries('game-of-thrones')
 
 /**
- * Each place a scene of the fifth stage is set in for the first time
- * (#1838), as `game-of-thrones-season-5-places.md` lists it, at its first
- * naming in each medium inside the stage; `source` for one medium, whose
- * other number only orders the place.
+ * Each place of the fifth stage (#1838), as
+ * `game-of-thrones-season-5-places.md` lists it: a place a scene of the
+ * stage is set in for the first time, or one both media name and neither
+ * visits, at its first naming in each medium inside the stage; `source`
+ * for a place only one medium names, whose other number only orders it.
  */
 const PLACES: {
   chapter: number
@@ -39,7 +40,7 @@ const PLACES: {
   { id: 'house-of-black-and-white', episode: 42, chapter: 232 },
   { id: 'water-gardens', episode: 42, chapter: 228 },
   { id: 'hardhome', episode: 48, chapter: 341, source: 'episode' },
-  { id: 'castle-stokeworth', episode: 42, chapter: 250, source: 'episode' },
+  { id: 'castle-stokeworth', episode: 42, chapter: 250 },
   { id: 'pebbleton', episode: 41, chapter: 227, source: 'chapter' },
   { id: 'hammerhorn', episode: 41, chapter: 227, source: 'chapter' },
   { id: 'old-wyk', episode: 41, chapter: 227, source: 'chapter' },
@@ -51,6 +52,11 @@ const PLACES: {
   { id: 'hayford', episode: 42, chapter: 253, source: 'chapter' },
   { id: 'shield-islands', episode: 44, chapter: 255, source: 'chapter' },
   { id: 'quiet-isle', episode: 43, chapter: 251, source: 'chapter' },
+  // Named in both media, visited in neither (#1035, #1476).
+  { id: 'planky-town', episode: 44, chapter: 239 },
+  { id: 'estermont', episode: 44, chapter: 250 },
+  { id: 'rhoyne', episode: 45, chapter: 247 },
+  { id: 'shivering-sea', episode: 48, chapter: 241 },
 ]
 
 /**

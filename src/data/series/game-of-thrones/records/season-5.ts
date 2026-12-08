@@ -1544,9 +1544,12 @@ export const season5: ThronesSaga = {
     },
     // #1838: the fifth stage's places. Each is a place a scene of the stage
     // is set in for the first time, gated at its first naming in each
-    // medium inside the stage, even before the visit; a place one medium
-    // alone visits in the stage carries that medium's `source`, and its
-    // other number only orders it (the inventory is
+    // medium inside the stage, even before the visit. A place both media
+    // name is one record, whichever visits it; a place only one medium
+    // names in the stage carries that medium's `source`, and its other
+    // number only orders it: the season 5 Appearances pages name none of
+    // the books-only places below, and no chapter page of A Feast for
+    // Crows names Hardhome (the inventory is
     // `docs/content-provenance/game-of-thrones-season-5-places.md`).
     //
     // Show: "The House of Black and White" (episode 42), Ternesio Terys to
@@ -1596,8 +1599,9 @@ export const season5: ThronesSaga = {
     // village. "Kill the Boy" (45) has Tormund tell Jon that most of the
     // free folk are at Hardhome (Game of Thrones Wiki, episode synopsis: a
     // paraphrase, no quoted line names it), so the gate takes the safe
-    // later episode, the visit; 45 is an owner check. The books never visit
-    // it; Jon XIII of A Dance with Dragons (site chapter 341), which
+    // later episode, the visit; 45 is an owner check. The books neither
+    // visit nor name it in the stage (no chapter page of A Feast for Crows
+    // lists it); Jon XIII of A Dance with Dragons (site chapter 341), which
     // episode 48 adapts, only orders it.
     {
       id: 'hardhome',
@@ -1612,16 +1616,19 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'hardhome', tint: 'ice' },
     },
-    // Show only. "The House of Black and White" (episode 42), Bronn and
-    // Lollys on the castle's grounds. The show named it in "Mockingbird"
-    // (37), Tyrion: "She still gets Castle Stokeworth" (Game of Thrones
-    // Wiki, Castle Stokeworth, quote), so it opens at its first visit. The
-    // books never set a scene there; Cersei V (site chapter 250), whose
-    // talk of Bronn at Stokeworth episode 42 adapts, only orders it.
+    // Show: "The House of Black and White" (episode 42), the first scene
+    // there; the show named it in "Mockingbird" (37), Tyrion: "She still
+    // gets Castle Stokeworth" (Game of Thrones Wiki, Castle Stokeworth,
+    // quote), before the stage, so it opens at the stage's own scene.
+    // Books: Cersei V (site chapter 250), Cersei's dinner with Falyse
+    // Stokeworth over Bronn, A Wiki of Ice and Fire's chapter page listing
+    // Stokeworth among the places mentioned (the line not read; owner
+    // check, as is the lower Mentions point of Cersei II, 233). The books
+    // set no scene there, so the record is shared and the show's scene is
+    // told in no text of it.
     {
       id: 'castle-stokeworth',
       kind: 'place',
-      source: 'episode',
       revealedAtEpisode: 42,
       revealedAtChapter: 250,
       name: { it: 'Castel Stokeworth', en: 'Castle Stokeworth' },
@@ -1838,6 +1845,72 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'quiet-isle', tint: 'blue' },
     },
+    // #1838: places both media name in the stage and neither visits
+    // (#1035, #1476), each at its first naming in each medium.
+    //
+    // Show: "Sons of the Harpy" (episode 44), Obara Sand: "A ship's captain
+    // who found me in Planky Town" (Game of Thrones Wiki, Planky Town,
+    // quote). Books: The Soiled Knight (site chapter 239), A Wiki of Ice
+    // and Fire's chapter page listing it among the places mentioned (the
+    // line not read; owner check).
+    {
+      id: 'planky-town',
+      kind: 'place',
+      revealedAtEpisode: 44,
+      revealedAtChapter: 239,
+      name: { it: 'Planky Town', en: 'Planky Town' },
+      summary: { it: 'Una città di Dorne.', en: 'A town in Dorne.' },
+      visual: { art: 'planky-town', tint: 'orange' },
+    },
+    // Show: "Sons of the Harpy" (episode 44), Jaime, sailing past Tarth:
+    // "Is that Estermont?" (Game of Thrones Wiki, Estermont, dialogue).
+    // Books: Cersei V (site chapter 250), A Wiki of Ice and Fire's chapter
+    // page listing the island among the places mentioned (the line not
+    // read; owner check).
+    {
+      id: 'estermont',
+      kind: 'place',
+      revealedAtEpisode: 44,
+      revealedAtChapter: 250,
+      name: { it: 'Estermont', en: 'Estermont' },
+      summary: {
+        it: 'Un’isola delle Terre della Tempesta.',
+        en: 'An island of the Stormlands.',
+      },
+      visual: { art: 'estermont', tint: 'green' },
+    },
+    // Show: "Kill the Boy" (episode 45), Tyrion asks Jorah, "Not the
+    // Rhoyne?" (Game of Thrones Wiki, Kill the Boy, quoted in its notes).
+    // Books: The Queenmaker (site chapter 247), Garin tells Myrcella of
+    // the "mother" river his people mourn, the Rhoyne (A Wiki of Ice and
+    // Fire, Chapter 21, synopsis: a paraphrase, owner check).
+    {
+      id: 'rhoyne',
+      kind: 'place',
+      revealedAtEpisode: 45,
+      revealedAtChapter: 247,
+      name: { it: 'Rhoyne', en: 'the Rhoyne' },
+      summary: {
+        it: 'Un grande fiume di Essos.',
+        en: 'A great river of Essos.',
+      },
+      visual: { art: 'rhoyne', tint: 'teal' },
+    },
+    // Show: "Hardhome" (episode 48), Loboda warns the free folk that the
+    // crows will dump their bodies "to the bottom of the Shivering Sea"
+    // (Game of Thrones Wiki, Shivering Sea, quote). Books: Samwell II
+    // (site chapter 241), on the voyage from Eastwatch to Braavos, A Wiki
+    // of Ice and Fire's chapter page listing it among the places
+    // mentioned (the line not read; owner check).
+    {
+      id: 'shivering-sea',
+      kind: 'place',
+      revealedAtEpisode: 48,
+      revealedAtChapter: 241,
+      name: { it: 'Mare dei Brividi', en: 'the Shivering Sea' },
+      summary: { it: 'Un mare freddo del nord.', en: 'A cold northern sea.' },
+      visual: { art: 'shivering-sea', tint: 'ice' },
+    },
     // #1838 end.
   ],
 }
@@ -1899,8 +1972,8 @@ export const SEASON_5_PLACES: Record<
       en: 'A castle beyond its grassy grounds',
     },
     log: {
-      it: 'Bronn passeggia qui con la promessa sposa, la figlia minore della casa, finché arriva Jaime Lannister a portare Bronn con sé a Dorne.',
-      en: 'Bronn walks the grounds here with his betrothed, the younger daughter of the house, until Jaime Lannister comes to take Bronn with him to Dorne.',
+      it: 'È il castello degli Stokeworth. Bronn è legato alla casa tramite la figlia minore della castellana.',
+      en: 'It is the Stokeworths’ castle. Bronn is tied to the house through its lady’s younger daughter.',
     },
     filedHere: [],
   },
@@ -2091,6 +2164,52 @@ export const SEASON_5_PLACES: Record<
         },
       },
     ],
+  },
+  'planky-town': {
+    form: 'town',
+    region: 'dorne',
+    landmark: {
+      it: 'Case di legno su barconi legati alla foce di un fiume',
+      en: 'Wooden houses on barges tied up at a river’s mouth',
+    },
+    log: { it: 'È una città di Dorne.', en: 'It is a town in Dorne.' },
+    filedHere: [],
+  },
+  'estermont': {
+    form: 'island',
+    region: 'the-stormlands',
+    landmark: {
+      it: 'Un’isola di colline verdi in mezzo al mare',
+      en: 'An island of green hills out at sea',
+    },
+    log: {
+      it: 'È un’isola al largo delle Terre della Tempesta.',
+      en: 'It is an island off the Stormlands.',
+    },
+    filedHere: [],
+  },
+  'rhoyne': {
+    form: 'river',
+    region: 'essos',
+    landmark: {
+      it: 'Un fiume largo e lento tra rive basse',
+      en: 'A wide, slow river between low banks',
+    },
+    log: {
+      it: 'È un grande fiume di Essos.',
+      en: 'It is a great river of Essos.',
+    },
+    filedHere: [],
+  },
+  'shivering-sea': {
+    form: 'open-sea',
+    region: 'the-seas',
+    landmark: {
+      it: 'Acqua grigia e fredda con lastre di ghiaccio',
+      en: 'Cold grey water with floes of ice',
+    },
+    log: { it: 'È un mare freddo del nord.', en: 'It is a cold northern sea.' },
+    filedHere: [],
   },
   // #1838 end.
 }

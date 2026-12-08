@@ -8585,12 +8585,14 @@
     "sources": [
       "https://gameofthrones.fandom.com/wiki/Castle_Stokeworth",
       "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White",
-      "https://gameofthrones.fandom.com/it/wiki/Stokeworth"
+      "https://gameofthrones.fandom.com/it/wiki/Stokeworth",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_7",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_24"
     ],
     "unverified": [
-      "Show only (#1838): first visit in \"The House of Black and White\" (42); named in \"Mockingbird\" (37), Tyrion: \"She still gets Castle Stokeworth\" (Game of Thrones Wiki, Castle Stokeworth, quote), so it opens at its visit. Neither the episodes nor the books were viewed.",
-      "The books set no scene there in the stage; Cersei V (250), whose talk of Bronn at Stokeworth the episode adapts, only orders it.",
-      "Log: names no Lollys, whose record is the books' alone.",
+      "Show gate 42 (#1838): the first scene there, in \"The House of Black and White\"; the show named it in \"Mockingbird\" (37), Tyrion: \"She still gets Castle Stokeworth\" (Game of Thrones Wiki, Castle Stokeworth, quote), before the stage. Neither the episodes nor the books were viewed.",
+      "Book gate 250 (Cersei V): A Wiki of Ice and Fire's chapter page lists Stokeworth among the places mentioned, in the chapter of Cersei's dinner with Falyse Stokeworth over Bronn (the line not read; owner check). The lower Mentions point is Cersei II (233). No chapter synopsis of the stage names the castle.",
+      "Shared record (owner ruling relayed for #1838: a place both media name is one record, whichever visits it). The show's scene, Bronn on the grounds until Jaime takes him to Dorne, is told in no text of the place. The log says only that Bronn is tied to the house through its lady's younger daughter: betrothed in the show, married in the books. It names no Lollys, whose record is the books' alone.",
       "Italian \"Castel Stokeworth\": the Italian Game of Thrones Wiki (\"detto anche Castel Stokeworth\"); the dub form is unchecked. Drawing: a keep with corner towers, drawn by eye; grade B."
     ]
   },
@@ -8733,6 +8735,62 @@
       "Book gate 251 (Brienne V, #1838): Septon Meribald speaks of the broken men on their way to the Quiet Isle (A Wiki of Ice and Fire, Chapter 25, synopsis: a paraphrase; owner check). Owner check: Cersei III (238) lists it among the places mentioned only. Visit: Brienne VI (257). Neither the episodes nor the books were viewed.",
       "Books only in the stage: the show reaches it in season 6, past the stage. Episode 43 orders the record, 44 the visit.",
       "Italian \"Isola Silenziosa\" and \"Confratello Anziano\": the Italian Game of Thrones Wiki. Drawing: terraced fields, a sept and a windmill, by eye; grade B."
+    ]
+  },
+  "planky-town": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Planky_Town",
+      "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_13",
+      "https://gameofthrones.fandom.com/it/wiki/Planky_Town"
+    ],
+    "unverified": [
+      "Show gate 44 (#1838): Obara Sand to Ellaria, \"A ship's captain who found me in Planky Town\" (Game of Thrones Wiki, Planky Town, quote attributed to \"Sons of the Harpy\"). Neither the episodes nor the books were viewed.",
+      "Book gate 239 (The Soiled Knight): A Wiki of Ice and Fire's chapter page lists it among the places mentioned (the line not read; owner check).",
+      "Named only: neither medium sets a scene there in the stage; filedHere empty.",
+      "Italian \"Planky Town\": the Italian Game of Thrones Wiki keeps the name; the Mondadori form is unchecked. Drawing: houses on barges at a river mouth, by eye from the wikis' descriptions; grade B."
+    ]
+  },
+  "estermont": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Estermont",
+      "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_24"
+    ],
+    "unverified": [
+      "Show gate 44 (#1838): Jaime, sailing past Tarth, \"Is that Estermont?\" (Game of Thrones Wiki, Estermont, dialogue attributed to \"Sons of the Harpy\"). Neither the episodes nor the books were viewed.",
+      "Book gate 250 (Cersei V): A Wiki of Ice and Fire's chapter page lists the island among the places mentioned, under the Stormlands (the line not read; owner check).",
+      "Named only; filedHere empty. Map: the map draws no island for it, so its point sits on the coast at Cape Wrath, inside the Stormlands.",
+      "Italian \"Estermont\" assumed: no Italian page read names the island; the Mondadori form is unchecked. Drawing by eye; grade B."
+    ]
+  },
+  "rhoyne": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Rhoyne",
+      "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_21",
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Rhoyne"
+    ],
+    "unverified": [
+      "Show gate 45 (#1838): Tyrion asks Jorah, \"Not the Rhoyne?\" (Game of Thrones Wiki, Kill the Boy, quoted in its notes; the Rhoyne page says he names it). In \"High Sparrow\" (43) Tyrion relieves himself into the river from the Long Bridge, unnamed. Neither the episodes nor the books were viewed.",
+      "Book gate 247 (The Queenmaker): Garin tells Myrcella of the \"mother\" river his people mourn, the Rhoyne (A Wiki of Ice and Fire, Chapter 21, synopsis: a paraphrase, owner check).",
+      "Named only; filedHere empty.",
+      "Italian \"Rhoyne\": Italian Wikipedia's section; the dub form is unchecked. Drawing: a wide river with a boat, by eye; grade B."
+    ]
+  },
+  "shivering-sea": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Shivering_Sea",
+      "https://gameofthrones.fandom.com/wiki/Hardhome_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_15",
+      "https://gameofthrones.fandom.com/it/wiki/Mare_dei_Brividi",
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco"
+    ],
+    "unverified": [
+      "Show gate 48 (#1838): Loboda warns that the crows will dump their bodies \"to the bottom of the Shivering Sea\" (Game of Thrones Wiki, Shivering Sea, quote attributed to \"Hardhome\"). Neither the episodes nor the books were viewed.",
+      "Book gate 241 (Samwell II): A Wiki of Ice and Fire's chapter page, on the voyage from Eastwatch to Braavos, lists it among the places mentioned (the line not read; owner check).",
+      "Named only; filedHere empty. Map: a point in open water, off every land.",
+      "Italian \"Mare dei Brividi\": the Italian Game of Thrones Wiki and Italian Wikipedia's places page (prose). Drawing: ice floes on open water, by eye; grade B."
     ]
   }
 }
