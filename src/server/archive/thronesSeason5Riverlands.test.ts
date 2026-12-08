@@ -209,6 +209,14 @@ const STEPS: (Text & {
   },
   {
     id: 'edmure-tully',
+    en: 'Son of Lord Hoster Tully, Jaime Lannister’s prisoner',
+    it: 'Figlio di lord Hoster Tully, prigioniero di Jaime Lannister',
+    episode: 58,
+    chapter: 264,
+    source: 'chapter',
+  },
+  {
+    id: 'edmure-tully',
     en: 'Son of Lord Hoster Tully, sent as a prisoner to Casterly Rock',
     it: 'Figlio di lord Hoster Tully, mandato prigioniero a Castel Granito',
     episode: 58,

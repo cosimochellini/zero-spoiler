@@ -112,7 +112,9 @@ Episode / chapter; `ch` marks a step the books alone tell.
   Freys" at 30 / 197, both media, at the pins of his capture: his "Lord of
   Riverrun" went stale there (Walder Frey calls himself lord of Riverrun in
   "Mhysa"; Riverrun goes to Emmon in Tyrion VI), and would contradict Emmon's
-  role. "…sent as a prisoner to Casterly Rock" at 58 / 270 ch (Jaime VII).
+  role. "…Jaime Lannister's prisoner" at 58 / 264 ch (Jaime VI: Jaime takes him
+  from the Frey camp); "…sent as a prisoner to Casterly Rock" at 58 / 270 ch
+  (Jaime VII).
 - **Brynden Tully** (`season-1.ts`): "Knight of House Tully, holding Riverrun
   against a siege" at 57 / 259, both media ("The Broken Man", which lists Jaime
   V; the show's threshold is past the stage and kept, #852); "…escaped from

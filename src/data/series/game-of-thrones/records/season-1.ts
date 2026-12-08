@@ -8253,6 +8253,20 @@ export const season1: ThronesSaga = {
             en: 'Son of Lord Hoster Tully, a prisoner of the Freys',
           },
         },
+        // The books' alone: Jaime VI of A Feast for Crows (chapter 264),
+        // Jaime has him cut loose in the Frey camp, sends Ryman Frey back to
+        // the Twins and keeps Edmure in his own pavilion (A Wiki of Ice and
+        // Fire, Chapter 38). "No One" (58), which lists the chapter, only
+        // orders it; the show keeps him the Freys' prisoner through 50.
+        {
+          episode: 58,
+          chapter: 264,
+          source: 'chapter',
+          value: {
+            it: 'Figlio di lord Hoster Tully, prigioniero di Jaime Lannister',
+            en: 'Son of Lord Hoster Tully, Jaime Lannister’s prisoner',
+          },
+        },
         // The books' alone: Jaime VII of A Feast for Crows (chapter 270),
         // Riverrun yields and he is escorted west to Casterly Rock as a
         // noble prisoner (A Wiki of Ice and Fire, Chapter 44). "No One"
