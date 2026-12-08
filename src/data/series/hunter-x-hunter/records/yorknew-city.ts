@@ -1312,8 +1312,8 @@ export const yorknewCity: HunterSaga = {
       ],
       role: TROUPE_MEMBER,
       log: {
-        it: 'Con Phinks mette alle strette Gon e Killua, che stavano pedinando Machi e Nobunaga. Quando i ragazzi cercano di scappare, lei sbarra la strada a Gon.',
-        en: 'With Phinks she corners Gon and Killua, who were tailing Machi and Nobunaga. When the boys try to escape, she blocks Gon’s way out.',
+        it: 'È un membro della Brigata Fantasma. Gon e Killua nascondono la propria presenza e pedinano Machi e Nobunaga per la città, pronti a rinunciare se vengono scoperti e a seguire la donna se i due si separano, ma i due li portano in una zona deserta. Lì si fermano e discutono se chi li segue abbia qualche legame con l’utilizzatore di catene che ha combattuto contro Uborghin. Quando Nobunaga riceve una telefonata di Phinks, all’improvviso guarda dritto verso il nascondiglio dei ragazzi. I ragazzi scappano. Phinks ferma Killua, e Pakunoda aspetta Gon all’uscita. Killua lancia dei sassi contro Phinks per distrarlo e tira un calcio, ma Phinks gli blocca le gambe. Killua si libera dalla presa, ma si ritrova Nobunaga alle spalle: anche i ragazzi erano pedinati, da Phinks e Pakunoda, fin dall’inizio. Machi raggiunge Pakunoda, e le due mettono Gon alle strette.',
+        en: 'She is a member of the Phantom Troupe. Gon and Killua hide their presence and tail Machi and Nobunaga through the city, ready to give up if they are spotted and to follow the woman if the two split up, but the two lead them to a deserted area. There they stop and argue over whether the people following them have some connection with the chain user who fought Uvogin. When Nobunaga takes a call from Phinks, he suddenly looks straight at the boys’ hiding place. The boys run. Phinks stops Killua, and Pakunoda is waiting at Gon’s way out. Killua throws stones at Phinks as a decoy and kicks, but Phinks catches his legs. Killua twists free of his grip, only to find Nobunaga behind him: the boys were being tailed too, by Phinks and Pakunoda, all along. Machi joins Pakunoda, and the two corner Gon.',
       },
       status: [
         { episode: 49, chapter: 90, value: 'alive' },
@@ -1464,8 +1464,8 @@ export const yorknewCity: HunterSaga = {
         },
       ],
       log: {
-        it: 'Riunisce i membri della Brigata a York Shin City e ordina di rubare tutto all’asta sotterranea, dando il permesso di uccidere chiunque si metta in mezzo.',
-        en: 'He gathers the Troupe’s members in Yorknew City and orders them to steal everything at the Underground Auction, giving them leave to kill anyone in the way.',
+        it: 'La Brigata è una banda di ladri, e lui ne ha chiamato tutti i membri a York Shin City: non si riunivano al completo da più di tre anni. Quattro di loro camminano insieme verso la città, parlando degli anni passati e di Hisoka, uno dei membri più recenti. Quando sono arrivati tutti, Hisoka compreso, Quoll dà i suoi ordini: la Brigata ruberà tutto quello che c’è all’asta sotterranea. Uno dei membri gli chiede se ne è sicuro, perché così si metteranno contro tutta la mafia. Quoll gli chiede se ha paura, e lui risponde che non sta più nella pelle. Quoll dà loro il permesso di uccidere chiunque si metta in mezzo.',
+        en: 'The Troupe is a band of thieves, and he has called all its members to Yorknew City: the whole Troupe has not met in more than three years. Four of them walk toward the city together, talking about the years apart and about Hisoka, one of the newer members. Once everyone has arrived, Hisoka included, Chrollo gives his orders: the Troupe will steal everything at the Underground Auction. One member asks whether he is sure, since it will make enemies of the whole Mafia. Chrollo asks if the man is afraid, and the man answers that he is thrilled. Chrollo gives them leave to kill anyone who gets in the way.',
       },
       status: [
         { episode: 54, chapter: 71, value: 'alive' },
