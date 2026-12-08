@@ -1308,8 +1308,8 @@ const earlyExam: HunterSaga = {
       chronicle: hunterExamChronicles.geretta,
       role: { it: 'Aspirante Hunter', en: 'Hunter Exam applicant' },
       log: {
-        it: 'Tonpa lo indica a Gon tra gli aspiranti che si ripresentano all’esame.',
-        en: 'Tonpa points him out to Gon among the applicants who keep coming back to the exam.',
+        it: 'Tonpa lo indica a Gon tra gli aspiranti che si ripresentano all’esame anno dopo anno senza riuscire a superarlo.',
+        en: 'Tonpa points him out to Gon among the applicants who keep coming back to the exam year after year without passing it.',
       },
       status: [
         { episode: 3, chapter: 5, value: 'alive' },
@@ -1477,8 +1477,8 @@ const earlyExam: HunterSaga = {
         { episode: 66, chapter: 148, value: { it: 'Hunter', en: 'Hunter' } },
       ],
       log: {
-        it: 'Segue l’esaminatore sullo skateboard. Gon lo raggiunge e scopre che hanno quasi la stessa età. Killua prende la tavola in mano e continua a corrergli accanto.',
-        en: 'He follows the examiner on his skateboard. Gon catches up with him and learns that they are nearly the same age. Killua picks up his board and keeps running beside him.',
+        it: 'È un ragazzino che partecipa all’Esame Hunter. Nel tunnel beve una lattina del succo di Tonpa, corretto con un lassativo, poi torna a chiedergliene un’altra, la svuota e gli dice che il veleno non ha effetto su di lui. Quando comincia la prima prova, segue l’esaminatore sullo skateboard. Leorio dice che è un imbroglio, ma Gon fa notare che devono solo seguire l’esaminatore. Killua chiede a Gon quanti anni ha, scopre che hanno la stessa età, fa saltare la tavola in mano e gli corre accanto. I due si dicono i loro nomi. Quando Leorio, sfinito, resta indietro, Killua dice a Gon di lasciarlo perdere. Ma Leorio trova la forza di ripartire, e Gon recupera con la canna da pesca la valigetta che ha lasciato indietro.',
+        en: 'He is a boy taking the Hunter Exam. In the tunnel he drinks a can of Tonpa’s juice, laced with a laxative, then comes back to ask Tonpa for another, empties it and tells him that poison has no effect on him. When the First Phase begins, he follows the examiner on a skateboard. Leorio calls it cheating, but Gon points out that they only have to follow the examiner. Killua asks Gon how old he is, learns that they are the same age, flips the board up into his hand and runs beside him. The two tell each other their names. When Leorio falls behind, exhausted, Killua tells Gon to leave him. But Leorio finds the strength to run ahead again, and Gon fishes up the briefcase he left behind with his fishing rod.',
       },
       status: [
         { episode: 4, chapter: 6, value: 'alive' },

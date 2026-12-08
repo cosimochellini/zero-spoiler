@@ -73,8 +73,8 @@ export const finalPhase: HunterSaga = {
       ],
       role: { en: 'Killua’s older brother', it: 'Fratello maggiore di Killua' },
       log: {
-        en: 'He faces Killua in the Final Phase. Removing a needle from his ear changes the appearance he used as Gittarackur. Killua recognizes him and calls him Illumi.',
-        it: 'Affronta Killua nella prova finale. Togliendosi un ago dall’orecchio cambia l’aspetto usato come Ghitarakur. Killua lo riconosce e lo chiama Illumi.',
+        en: 'He takes the Hunter Exam as Gittarackur, an applicant with needles stuck in his face. In the Fourth Phase he hands Hisoka another applicant’s badge, then digs a hole and waits in it until the deadline. When Gon wakes up after his match with Hanzo, Satotz tells him that Killua is the only applicant who failed, and goes through the matches Gon missed. Kurapika beats Hisoka, who gives up after whispering something to him. Hanzo beats Pokkle, and Hisoka beats Bodoro. Killua forfeits against Pokkle. The Final Phase is a tournament in which a single win is enough to pass. In the seventh match Killua faces Gittarackur. When Gittarackur pulls out one of his needles, his face changes, and Killua recognizes him and calls him Illumi.',
+        it: 'Partecipa all’Esame Hunter come Ghitarakur, un aspirante con il viso trafitto da aghi. Nella quarta prova consegna a Hisoka la targhetta di un altro aspirante, poi scava una buca e ci aspetta dentro fino alla scadenza. Quando Gon si sveglia dopo l’incontro con Hanzo, Satoshi gli dice che Killua è l’unico aspirante bocciato e gli racconta gli incontri che si è perso. Kurapika batte Hisoka, che si arrende dopo avergli sussurrato qualcosa. Hanzo batte Pockul, e Hisoka batte Bodoro. Killua rinuncia contro Pockul. La prova finale è un torneo in cui basta una sola vittoria per passare. Nel settimo incontro Killua affronta Ghitarakur. Quando Ghitarakur si toglie uno dei suoi aghi, il suo volto cambia, e Killua lo riconosce e lo chiama Illumi.',
       },
       origin: [
         {

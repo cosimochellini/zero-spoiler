@@ -1617,14 +1617,15 @@ export const dressrosa: OnePieceSaga = {
       ],
     },
     'don-chinjao': {
+      chronicle: dressrosaChronicles['don-chinjao'],
       relationships: dressrosaRelationships['don-chinjao'],
       role: {
         it: 'Capo della famiglia Chinjao',
         en: 'Leader of the Chinjao family',
       },
       log: {
-        it: 'Arriva al colosseo con Sai e Boo della famiglia Chinjao, e i combattenti nella sala d’attesa conoscono il suo nome e lo chiamano una leggenda. Non dice una parola mentre Sai difende Lucy davanti allo staff del colosseo.',
-        en: 'He comes to the colosseum with Sai and Boo of the Chinjao family, and the fighters in the waiting room know his name and call him a legend. He says nothing while Sai stands up for Lucy against the colosseum staff.',
+        it: 'Arriva al colosseo con Sai e Boo della famiglia Chinjao.',
+        en: 'He comes to the colosseum with Sai and Boo of the Chinjao family.',
       },
       status: [
         { episode: 633, value: 'alive' },

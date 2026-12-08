@@ -842,8 +842,8 @@ export const greedIsland: HunterSaga = {
       relationships: greedIslandRelationships.battera,
       role: { it: 'Miliardario', en: 'Billionaire' },
       log: {
-        it: 'Arriva all’asta dove vengono vendute le copie di Greed Island. Vuole raccogliere questo raro videogioco.',
-        en: 'He arrives at the auction where copies of Greed Island are being sold. He wants to collect this rare video game.',
+        it: 'Arriva all’asta di Sazan Piece, a York Shin City, dove vengono vendute le copie di Greed Island. Vuole aggiungere questo raro videogioco alla sua collezione. Le copie in vendita sono sette, e l’offerta minima è di 8,9 miliardi di Jenny. Il gioco è stato creato da utilizzatori di Nen, e solo chi usa il Nen può giocarci: chi lo avvia viene trascinato dentro, e chi muore nel gioco muore davvero. Gon e Killua sono alla stessa asta, perché Gon spera che il gioco lo porti da suo padre, Ging.',
+        en: 'He arrives at the Southernpiece auction in Yorknew City, where copies of Greed Island are being sold. He wants to collect this rare video game. Seven copies are up for sale, and the minimum bid is 8.9 billion Jenny. The game was made by Nen users, and only a Nen user can play it: whoever starts it is pulled inside, and a player who dies in the game dies for real. Gon and Killua are at the same auction, because Gon hopes the game will lead him to his father, Ging.',
       },
       status: [{ episode: 59, chapter: 120, value: 'alive' }],
       affiliation: [

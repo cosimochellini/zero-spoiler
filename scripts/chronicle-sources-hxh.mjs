@@ -441,7 +441,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'hisoka': {
     '3': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_3_(2011)',
-      note: "Tonpa's warning about the examiner Hisoka nearly killed, and the applicant whose arms disappear after bumping into him, are on the page.",
+      note: 'Lengthened (#1830). Chapter 5 and episode 3: the tunnel, Tonpa pointing out the applicants, the arms that vanish after the man bumps into Hisoka without apologizing, the warning, then the juice. The earlier wording “nearly killed an examiner” is episode 3’s; chapter 5 says he attacked an examiner and was disqualified, so the story now says he attacked one.',
     },
     '5': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_5_(2011)',
@@ -539,7 +539,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'hanzo': {
     '3': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_3_(2011)',
-      note: 'The juice scene: Gon and Leorio sense something wrong, Kurapika pours it out, Tonpa apologizes, leaves and remembers the applicants who did not take his bait, Hanzo and Nicholas. Corrected after the PR review: the ninja and scroll details, which the episode page does not show, were cut.',
+      note: 'Lengthened (#1830) with the frame only. Chapter 6 (pages 1-8) and episode 3: the tunnel, Tonpa known as the Rookie Crusher, Gon noticing the juice, Kurapika pouring his away, the laxative, Hanzo and Nicholas remembered, then Satotz telling everyone to follow him. Corrected after an earlier review: the ninja and scroll details, which the episode page does not show, stay out.',
     },
     '19': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_19_(2011)',
@@ -567,7 +567,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'satotz': {
     3: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_3_(2011)',
-      note: 'The episode page has the numbers handed out, Tonpa offering the juice, then Satotz introducing himself as the first examiner and telling them to follow him through the tunnel. Corrected after the PR review: closing registration, the life warning and the quickened pace were cut.',
+      note: 'Lengthened (#1830) with the frame only. Chapters 5-6 and episode 3: the tunnel under Zaban City, the numbers, Tonpa’s juice seen through, the boy (Killua, not named before 4 / 6) asking for another can and saying no poison works on him (chapter 6 pages 1-8, episode 3), then Satotz introducing himself as the First Phase examiner and telling them to follow him. Corrected after an earlier review: closing registration, the life warning and the quickened pace stay out.',
     },
     4: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_4_(2011)',
@@ -833,7 +833,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'lippo': {
     8: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_8_(2011)',
-      note: 'Checked against the episode page: the warden explains majority rule and the fifth member, sends the prisoners to their positions, then states the three-win, no-draw and year-per-hour rules before the first match.',
+      note: 'Lengthened (#1830). Chapters 15-17 and episode 8: the monitors (chapter 17), the room with five watches and their two buttons, majority rule and the fifth member, the prisoners sent to their positions, the three-win, no-draw and year-per-hour rules. Blacklist Hunter is already in his summary at this gate. Corrected in review (#1830): in the chapters the route rules come from a voice over the intercom and the match rules from a prisoner, in episode 8 from the warden, so the rules are stated without a speaker; only the order to the prisoners is his in both.',
     },
   },
   'bendot': {
@@ -865,7 +865,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'leroute': {
     10: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_10_(2011)',
-      note: 'Checked: she objects that the match is unfinished, Lippo gives her 112 years for animal trafficking and gambling, 10-hour bet lost, 20 then 40-hour bet won, Leorio leads 2-1. Corrected after review: Majtani is now linked.',
+      note: 'Lengthened (#1830). Chapter 20 (pages 1-14) and episode 10: the deathmatch not over, the wager in hours, then Lippo’s 112 years, ten hours won on Majtani alive, the bet on his being unconscious raised from twenty to forty hours that he is awake when Leorio threatens to push him off, the eye movements Leorio reads as a medical student, eighty hours to twenty, and Majtani’s surrender as the team’s second win for a 2-1 lead. Corrected after an earlier review: Majtani is linked. Corrected after the #1830 verifier: the bet comes before the sentence, and the 2-1 lead is from Majtani’s surrender.',
     },
     11: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_11_(2011)',
@@ -1037,7 +1037,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'canary': {
     24: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_24_(2011)',
-      note: 'Ep 23 wiki page covers the line, the blows, the punched block and her tears; the apple and friendship flashback is on ep 24. Corrected after review: dropped the claim that she refused friendship because she served him.',
+      note: 'Lengthened (#1830). Episodes 23-24 and chapters 41-42: the line, the blows, the punched block, her tears, the friendship offer and her refusal as background (the memory comes after the shot in both media, so it is told in the past perfect after the #1830 verifier; the apple is episode 24 only and was dropped in review), the shot from Killua’s mother, and on waking the butlers’ quarters with the phone to the mansion (chapter 42, episode 24). Corrected after an earlier review: dropped the claim that she refused friendship because she served him.',
     },
     140: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_140_(2011)',
@@ -1073,7 +1073,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'zeno': {
     24: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_24_(2011)',
-      note: 'Zeno enters the cell, frees Killua, exchange with Milluki about talent.',
+      note: 'Lengthened (#1830). Chapter 42 and episode 24: Milluki whipping the chained Killua, Zeno telling Killua he is free to go and that his father wants to see him (no causal link, and Zeno no longer tells Milluki to stop, after the #1830 verifier: episode 24 ends the whipping with the mother’s call), the chains, Milluki’s protest, Killua’s talent (erratic in chapter 42, mentally weak in episode 24, so “unsteady”), the mosquito bomb and the remark that Killua is bright but foolish. Silva opens only at chapter 95, so he stays “his father”.',
     },
     52: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_52_(2011)',
@@ -1121,7 +1121,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'kalluto': {
     24: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_24_(2011)',
-      note: 'Ep 23 shows him entering the cell room and watching from the bushes; ep 24 has his mother introduce him and him asking Gon who he is before leaving. Filed at the later episode.',
+      note: 'Rewritten (#1830). Episode 23 has him entering the cell room and in the bushes, chapter 41 only shows him with his mother in the distance, and asking Gon who he is is episode 24’s alone, so those are out. Both media: he is with his mother when she knocks Canary out (chapter 41, episodes 23-24), she introduces herself and him, says Killua is in solitary confinement by his own choice (coming back of his own will is chapter 42 only, dropped after the #1830 verifier), Gon’s message, and Kalluto staring before following her (chapter 42, episode 24).',
     },
     72: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_72_(2011)',
@@ -1288,8 +1288,8 @@ export const HUNTER_X_HUNTER_SOURCES = {
   },
   'geretta': {
     3: {
-      source: 'https://hunterxhunter.fandom.com/wiki/Chapter_5',
-      note: 'Checked: Tonpa, on his 35th attempt, names Geretta among the regulars and warns the trio about Hisoka. The blowdart and club description is left out of the story and the dossier, being chapter 5’s alone.',
+      source: 'https://hunterxhunter.fandom.com/wiki/Episode_3_(2011)',
+      note: 'Lengthened (#1830). Chapter 5 and episode 3: the badges from a small official (Gon 405), Tonpa, number 16 on his 35th attempt, names the regulars, among them Bourbon the snake charmer and Todo the wrestler (their own gates, #833) and Geretta, then the arms that vanish after the bump into Hisoka, the warning and the juice. The blowdart and club description is left out of the story and the dossier, being chapter 5’s alone.',
     },
     16: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_16_(2011)',
@@ -1521,7 +1521,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'baise': {
     40: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_40_(2011)',
-      note: 'Corrected after review: “reveals the plan” is episode 40 only; chapter 68 has him reveal how he used his Nen, so he only talks, as Squala’s record log says. Episode 40 and chapter 68: Squala refusing to give his orders even under torture, and the kiss that makes him her servant. Also read: Chapter 68.',
+      note: 'Lengthened (#1830). Chapter 68 and episode 40: the attack by figures in black (the Melody 40 / 68 story), Kurapika’s chain still before Baise and swaying before Squala, Basho’s haiku and everyone passing until Squala admits, his refusal even under torture, and the kiss. Corrected after an earlier review: “reveals the plan” is episode 40 only, so Squala only talks. Also read: Chapter 68.',
     },
     43: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_43_(2011)',
@@ -1679,7 +1679,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'feitan': {
     '43': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_43_(2011)',
-      note: 'The stage is chapter 73 and episode 43, the balloon chapter 74, the ledge above the canyon chapter 75 (pages 1-16), all in episode 43. Franklin is named only from chapter 76. His torture of the auctioneer is chapter-only, and of Owl left out. Checked on the episode page and the chapter pages.',
+      note: 'Moved from chapter 75 to his record’s own pair, 43 / 74 (#1830): the stage, Baise and Ivlenkov killed by Shizuku and the cleared hall are chapter 73 (pages 10-19) and episode 43; the empty vault, the balloon and Uvogin’s call to the leader chapter 74 and episode 43. Franklin is named only from chapter 76 and the leader only from episode 54. His torture of the auctioneer is chapter-only, and of Owl left out; the ledge of chapter 75 is a bare appearance and is dropped. Checked on the episode page and the chapter pages.',
     },
     '50': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_50_(2011)',
@@ -1761,7 +1761,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'leech': {
     44: {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_44_(2011)',
-      note: 'Chapter 76 and episode 44. Checked on the episode page and the chapter pages.',
+      note: 'Lengthened (#1830). Chapter 76 and episode 44: the Shadow Beasts as the Ten Dons’ fighters (chapter 74, episode 43), Porcupine’s hairs, Rabid Dog’s poison, the leeches, the bite, the skull fragment, and Shizuku able to take the poison but not the living leeches. Checked on the episode page and the chapter page.',
     },
   },
   'franklin': {
@@ -2013,7 +2013,7 @@ export const HUNTER_X_HUNTER_SOURCES = {
   'kortopi': {
     '53': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_53_(2011)',
-      note: 'Chapter 100 and episode 53. The copies of the members’ bodies are told in episode 53 but explained in the chapters only later, so they are left out. Italian: La Mano Sinistra di Dio e la Mano Destra del Diavolo (Italian Wikipedia, Brigata Fantasma). Checked on the episode page and the chapter pages.',
+      note: 'Lengthened (#1830). Chapter 100 and episode 53: the reopened auction run from backstage, the Mafia man relieved that the danger has passed killed by Machi after Hisoka offers a light, Shalnark controlling the auctioneer, Pakunoda with the gold sword, the vase found among the stolen goods and copied with Gallery Fake, the copy sold. The copies of the members’ bodies are told in episode 53 but explained in the chapters only later, so they are left out. Italian: La Mano Sinistra di Dio e la Mano Destra del Diavolo (Italian Wikipedia, Brigata Fantasma). Checked on the episode page and the chapter page.',
     },
     '55': {
       source: 'https://hunterxhunter.fandom.com/wiki/Episode_55_(2011)',

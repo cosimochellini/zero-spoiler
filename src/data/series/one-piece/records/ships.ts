@@ -15,8 +15,8 @@ export const SHIP_DOSSIERS: Record<string, ShipDossier> = {
     launched: 'syrup-village',
     // All told in episode 17, the episode before her threshold.
     log: {
-      it: 'La nave che Kaya regala alla ciurma quando la ciurma lascia il Villaggio di Shirop, carica di provviste. L’ha progettata il suo maggiordomo Merry, che spiega a Nami come si governa. È la prima vera nave della ciurma: fino a quel momento il mare l’ha attraversato su piccole barche.',
-      en: 'The ship Kaya gives the crew as it leaves Syrup Village, loaded with supplies. Kaya’s butler Merry designed her himself, and he shows Nami how she handles. She is the crew’s first real ship: until then it had crossed the sea in small boats.',
+      it: 'La nave che Kaya regala alla ciurma quando la ciurma lascia il Villaggio di Shirop, carica di cibo e provviste. Nami la riconosce come una caravella, e la sua polena è una testa di pecora. L’ha progettata il maggiordomo di Kaya, Merry, che comincia a spiegare come funziona il timone finché Nami gli dice di spiegarlo soltanto a lei. È la prima vera nave della ciurma: fino a quel momento il mare l’ha attraversato su piccole barche. Usop, che aveva detto che sarebbe partito da solo, rotola giù per il pendio verso di lei; Rufy e Zoro lo fermano con i piedi e gli dicono di salire a bordo, e lui parte con loro.',
+      en: 'The ship Kaya gives the crew as it leaves Syrup Village, loaded with food and supplies. Nami recognises her as a caravel, and her figurehead is a sheep’s head. Kaya’s butler Merry designed her himself, and he starts to explain how her rudder works until Nami tells him to explain it to her alone. She is the crew’s first real ship: until then it had crossed the sea in small boats. Usopp, who said he would put to sea on his own, comes rolling down the slope towards her; Luffy and Zoro stop him with their feet and tell him to get aboard, and he sails with them.',
     },
     fate: [
       {

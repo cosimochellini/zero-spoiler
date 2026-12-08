@@ -588,8 +588,8 @@ export const eastBlue: OnePieceSaga = {
       revealedAtChapter: 43,
       name: { it: 'Sanji', en: 'Sanji' },
       summary: {
-        it: 'Il vice-cuoco di un ristorante galleggiante, con una sigaretta accesa e un sopracciglio a spirale, che dà da mangiare a chiunque abbia fame e combatte solo con le gambe.',
-        en: 'The sous-chef of a floating restaurant, a cigarette lit and one eyebrow curled, who feeds anyone who is hungry and fights only with his legs.',
+        it: 'Il vice-cuoco di un ristorante galleggiante, con una sigaretta accesa e un sopracciglio a spirale, che non permette a nessuno di sprecare il cibo che cucina.',
+        en: 'The sous-chef of a floating restaurant, a cigarette lit and one eyebrow curled, who lets nobody waste the food he cooks.',
       },
       visual: { art: 'sanji', tint: 'blue' },
     },
@@ -1444,8 +1444,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'Captain of the Buggy Pirates',
       },
       log: {
-        it: 'La sua ciurma tiene il Villaggio di Orange, e gli abitanti si sono chiusi in un rifugio fuori dalle case. Odia ogni parola che assomigli a «naso», e la sua ciurma ha imparato a non pronunciarla. Usa volentieri il cannone: si dice che una volta abbia raso al suolo un’intera città perché un bambino aveva riso del suo naso.',
-        en: 'His crew holds Orange Town, and its people are hiding in a shelter away from their houses. He hates any word that sounds like “nose”, and his crew has learned not to say it. He is quick with his cannon: they say he once levelled a whole town because a boy laughed at his nose.',
+        it: 'La sua ciurma tiene il Villaggio di Orange, e gli abitanti si sono chiusi in un rifugio fuori dalle case. Odia ogni parola che assomigli a «naso», e la sua ciurma ha imparato a non pronunciarla. Usa volentieri il cannone: si dice che una volta abbia raso al suolo un’intera città perché un bambino aveva riso del suo naso. Una ladra ha rubato alla ciurma la mappa della Rotta Maggiore. Quando lei si presenta con un ragazzo dal cappello di paglia legato con una corda, dice di aver litigato con il suo capo e gli restituisce la mappa, lui la prende nella ciurma e chiude il ragazzo in una gabbia.',
+        en: 'His crew holds Orange Town, and its people are hiding in a shelter away from their houses. He hates any word that sounds like “nose”, and his crew has learned not to say it. He is quick with his cannon: they say he once levelled a whole town because a boy laughed at his nose. A thief has stolen his crew’s map of the Grand Line. When she walks in with a boy in a straw hat tied up in rope, says she quarrelled with her boss and hands the map back, he takes her into the crew and locks the boy in a cage.',
       },
       status: [
         { episode: 5, value: 'alive' },
@@ -1670,8 +1670,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.usopp,
       role: { it: 'Tiratore', en: 'Marksman' },
       log: {
-        it: 'Comanda una ciurma pirata di tre bambini con una bandiera. Quando avvistano dei pirati veri cerca una scusa per non andare, finché non sente che sono soltanto tre. Si vanta di un esercito di seguaci che non esiste, e si tradisce da solo. Agli stranieri consiglia di chiedere una nave alla villa sulla collina, dove vive una ragazza malata con il patrimonio lasciato dai genitori. Il coraggio è ancora in lavorazione.',
-        en: 'He captains a pirate crew of three children with a flag. When real pirates are sighted he looks for an excuse to stay away, until he hears there are only three of them. He boasts of an army of followers that does not exist, and gives the lie away himself. He tells the strangers to ask the mansion on the hill for a ship: a sick girl lives there with the fortune her parents left her. The bravery is still a work in progress.',
+        it: 'È il bugiardo del villaggio. Ogni mattina attraversa il villaggio gridando che arrivano i pirati, poi ammette che era una bugia, e gli abitanti lo cacciano via. Comanda una ciurma pirata per gioco di tre bambini con una bandiera tutta loro. Quando uno di loro avvista una vera nave pirata cerca una scusa per non andare, finché non sente che i pirati sono soltanto tre. Agli stranieri dice di essere il pirata più temibile del villaggio, con un esercito di seguaci, e si tradisce da solo. Mentre mangiano consiglia loro di chiedere una nave alla villa sulla collina, dove vive una ragazza malata con il patrimonio lasciato dai genitori. Il coraggio è ancora in lavorazione.',
+        en: 'He is the village liar. Every morning he runs through the village shouting that pirates are coming, then admits it was a lie, and the villagers chase him off. He captains a pretend pirate crew of three children with a flag of their own. When one of them sees a real pirate ship he looks for an excuse to stay away, until he hears there are only three pirates. To the strangers he claims to be the toughest pirate in the village, with an army of followers, and gives the lie away himself. Over a meal he tells them to ask for a ship at the mansion on the hill, where a sick girl lives with the fortune her parents left her. The bravery is still a work in progress.',
       },
       status: [
         { episode: 9, value: 'alive' },
@@ -1993,8 +1993,8 @@ export const eastBlue: OnePieceSaga = {
       relationships: eastBlueRelationships.sanji,
       role: { it: 'Cuoco', en: 'Cook' },
       log: {
-        it: 'Cucina al Baratie sotto un vecchio con una gamba di legno che lo chiama moccioso, e prende a calci chiunque sprechi il cibo. Non usa mai le mani in combattimento: le mani di un cuoco sono per la cucina. Sogna un mare leggendario dove si trovano tutti i pesci del mondo, e non lo dice a nessuno che possa riderne.',
-        en: 'He cooks at the Baratie under an old man with a peg leg who calls him a brat, and kicks anyone who wastes food. He never uses his hands in a fight: a cook’s hands are for the kitchen. He dreams of a legendary sea where every fish in the world can be found, and tells nobody who might laugh.',
+        it: 'È il vice-cuoco del Baratie, un ristorante in mezzo al mare, e oltre a cucinare serve ai tavoli. Fa il galante con le donne che ci cenano. Chi spreca il cibo che ha cucinato non trova in lui nessuna pazienza.',
+        en: 'He is the sous-chef of the Baratie, a restaurant in the middle of the sea, and he waits at its tables as well as cooking. He flirts with the women who dine there. Whoever wastes the food he has cooked gets no patience from him at all.',
       },
       status: [{ episode: 20, value: 'alive' }],
       affiliation: [
@@ -2239,8 +2239,8 @@ export const eastBlue: OnePieceSaga = {
         en: 'The strongest swordsman in the world',
       },
       log: {
-        it: 'Ha inseguito una flotta pirata dall’altra parte del mondo fin nell’East Blue per noia, e l’ha ridotta a relitti. Accetta il duello di uno sconosciuto con tre spade e lo affronta con un coltellino, perché una spada vera sarebbe uno spreco. Quando quello sconosciuto rifiuta di arretrare, gli lascia una ferita e un invito a superarlo.',
-        en: 'He chased a pirate fleet from the other side of the world into East Blue out of boredom, and left it in splinters. He accepts a duel from a stranger with three swords and fights him with a paring knife, because a real blade would be a waste. When that stranger refuses to step back, he leaves him a scar and an invitation to surpass him.',
+        it: 'Si dice che sia lo spadaccino più forte del mondo. Ha distrutto una flotta pirata di cinquanta navi nella Rotta Maggiore, poi ha seguito il suo ultimo galeone fin nell’East Blue solo per ammazzare il tempo e l’ha tagliato in due accanto al Baratie. Arriva su una piccola barca e porta un’enorme spada nera; quando uno dei pirati gli spara, con quella devia i proiettili. A uno sconosciuto con tre spade che gli chiede se è stato lui a tagliare la nave e lo sfida, risponde che un vero spadaccino vedrebbe la differenza fra loro due senza bisogno di incrociare le lame, e gli chiede se la sfida nasce dalla convinzione o dall’ignoranza.',
+        en: 'He is said to be the greatest swordsman in the world. He wrecked a pirate fleet of fifty ships in the Grand Line, then followed its last galleon into the East Blue only to kill time and cut it in two beside the Baratie. He arrives in a small boat and carries a huge black sword; when one of the pirates fires at him, he turns the bullets aside with it. To a stranger with three swords who asks whether he cut the ship and challenges him, he answers that a true swordsman would see the difference between them without crossing blades, and asks whether the challenge comes from conviction or from ignorance.',
       },
       status: [{ episode: 24, value: 'alive' }],
       affiliation: [
@@ -2272,6 +2272,7 @@ export const eastBlue: OnePieceSaga = {
       bounty: [{ episode: 1086, value: 3_590_000_000 }],
     },
     'arlong': {
+      chronicle: eastBlueChronicles.arlong,
       relationships: eastBlueRelationships.arlong,
       role: {
         it: 'Capitano dei Pirati di Arlong',
@@ -2566,8 +2567,8 @@ export const eastBlue: OnePieceSaga = {
         },
       ],
       log: {
-        it: 'Comanda la base di Loguetown, la città dove il Re dei Pirati fu eseguito e da cui ogni pirata dell’East Blue parte per la Rotta Maggiore. Nessuno dei pirati che ha inseguito è arrivato al mare aperto. Non fa eccezioni per i ragazzi di gomma.',
-        en: 'He commands the base at Loguetown, the town where the Pirate King was executed and from which every East Blue pirate sets out for the Grand Line. None of the pirates he has chased has reached open water. He makes no exceptions for rubber boys.',
+        it: 'È il capitano della Marina al comando della base di Loguetown, la città dove il Re dei Pirati nacque e fu giustiziato e da cui ogni pirata dell’East Blue parte per la Rotta Maggiore. Nessuno dei pirati che ha inseguito è arrivato al mare aperto: per strada, due di loro si lamentano che ha arrestato il loro capitano e messo fine al loro viaggio.',
+        en: 'He is the Marine captain who commands the base at Loguetown, the town where the Pirate King was born and executed and from which every East Blue pirate sets out for the Grand Line. None of the pirates he has chased has reached open water: in the street, two of them complain that he has arrested their captain and ended their voyage.',
       },
       status: [{ episode: 49, value: 'alive' }],
       affiliation: [

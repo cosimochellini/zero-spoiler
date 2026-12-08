@@ -1124,14 +1124,15 @@ export const eastBlueChronicles = {
   'sanji': [
     {
       episode: 20,
+      chapter: 43,
       value: {
         title: {
           it: 'Il vice-cuoco del Baratie',
           en: 'The Baratie’s sous-chef',
         },
         body: {
-          it: 'Il Baratie è un ristorante in mezzo al mare, e Sanji ne è il vice-cuoco. Serve ai tavoli con la sigaretta accesa, si inchina davanti a ogni cliente donna e, quando [[fullbody|un tenente della Marina]] rovescia per terra la zuppa che ha preparato, lo pesta con le sole gambe fino a lasciarlo sanguinante sul pavimento: il cibo non si spreca, davanti a lui. Nello stesso momento [[monkey-d-luffy|Rufy]] sta scontando come sguattero il buco che ha aperto a cannonate nel tetto, sotto gli ordini di [[zeff|Zef]], il vecchio con la gamba di legno che comanda la cucina. La ciurma è arrivata qui in cerca di un cuoco.',
-          en: 'The Baratie is a restaurant in the middle of the sea, and Sanji is its sous-chef. He waits tables with a cigarette lit, bows to every woman who walks in and, when [[fullbody|a Marine lieutenant]] tips the soup he cooked onto the floor, beats him with his legs alone until the man lies bleeding on the boards: nobody wastes food in front of him. At the same time [[monkey-d-luffy|Luffy]] is working off the hole he blew in the roof as a chore boy, under the orders of [[zeff|Zeff]], the old man with the peg leg who runs the kitchen. The crew came here looking for a cook.',
+          it: 'Il Baratie è un ristorante in mezzo al mare, e Sanji è il suo vice-cuoco: serve ai tavoli con una sigaretta accesa. [[fullbody|Fullbody]], un ufficiale della Marina che cena lì con una donna, cerca di far colpo su di lei riconoscendo il vino che Sanji gli ha versato, e sbaglia; lei gli ride in faccia. Per vendicarsi, lui fa cadere una mosca nella zuppa cucinata da Sanji. Sanji fa il galante con la donna e dice di non essere un esperto di insetti. Fullbody sfascia il tavolo, e la zuppa finisce sul pavimento. Gli altri cuochi pregano Sanji di stare calmo. Lui riduce Fullbody in un bagno di sangue, perché nessuno spreca il cibo che prepara, e gli dice che attaccar briga con un cuoco in mezzo al mare è un suicidio.',
+          en: 'The Baratie is a restaurant in the middle of the sea, and Sanji is its sous-chef, waiting tables with a cigarette lit. [[fullbody|Fullbody]], a Marine officer dining there with a woman, tries to impress her by naming the wine Sanji poured him, and gets it wrong; she laughs at him. To get back at Sanji, he drops a fly into the soup Sanji cooked. Sanji flirts with the woman and says he is no expert on insects. Fullbody smashes the table, and the soup ends up on the floor. The other cooks beg Sanji to keep calm. He beats Fullbody bloody, because nobody wastes the food he makes, and tells him that picking a fight with a cook in the middle of the sea is suicide.',
         },
       },
     },
@@ -2428,6 +2429,22 @@ export const eastBlueChronicles = {
         body: {
           it: 'Dieci anni prima era emerso alle spalle di [[higuma|Higuma]] mentre il bandito remava al largo, lo aveva inghiottito con tutta la barca in un boccone e si era voltato verso il bambino che quello aveva gettato in mare. [[shanks|Shanks]] era arrivato prima da [[monkey-d-luffy|Rufy]] e aveva lasciato il braccio sinistro fra le sue fauci, poi lo aveva messo in fuga con un solo sguardo. Ora Rufy ha diciassette anni e parte da solo dal Villaggio di Foosha per il suo viaggio, e il Re del mare riemerge dalla stessa acqua per attaccarlo. Questa volta Rufy è pronto: carica il braccio, lo allunga e stende il mostro con un solo Gomu Gomu no Pistol.',
           en: 'Ten years earlier it rose behind [[higuma|Higuma]] as the bandit rowed out to sea, swallowed him and his boat in one bite, and turned on the boy he had thrown overboard. [[shanks|Shanks]] reached [[monkey-d-luffy|Luffy]] first and lost his left arm between its jaws, then drove it off with nothing but a look. Now Luffy is seventeen and rows out alone from Foosha Village to start his voyage, and the Sea King rises from the same water to attack him. This time Luffy is ready: he draws back his arm, stretches it and knocks the monster out with a single Gomu Gomu no Pistol.',
+        },
+      },
+    },
+  ],
+  'arlong': [
+    {
+      episode: 31,
+      chapter: 71,
+      value: {
+        title: {
+          it: 'La cartografa di Arlong Park',
+          en: 'The cartographer of Arlong Park',
+        },
+        body: {
+          it: '[[yosaku|Yosaku]] spiega a [[monkey-d-luffy|Rufy]] e a [[sanji|Sanji]] dove sta andando [[nami|Nami]]: ad Arlong Park, la base di Arlong. È un pirata uomo-pesce con una taglia di venti milioni di berry, più forte, dice Yosaku, di [[don-krieg|Don Creek]]. Nel parco Arlong sta pagando un ufficiale della Marina, che prende i soldi e se ne va in fretta prima che qualcuno riconosca la sua nave. Poi i suoi uomini gli portano [[roronoa-zoro|Zoro]], catturato al largo della costa. Arlong gli spiega che gli uomini-pesce sono una razza superiore agli umani. Nami entra, e Zoro scopre che è una degli ufficiali di Arlong: la cartografa della sua ciurma.',
+          en: '[[yosaku|Yosaku]] tells [[monkey-d-luffy|Luffy]] and [[sanji|Sanji]] where [[nami|Nami]] is going: Arlong Park, the base of Arlong. He is a fish-man pirate with a bounty of twenty million berries, stronger, Yosaku says, than [[don-krieg|Don Krieg]]. In the park, Arlong is paying off a Marine officer, who takes the money and hurries away before anyone recognises his ship. Then his men bring him [[roronoa-zoro|Zoro]], captured off the coast. Arlong tells him that fish-men are a race superior to humans. Nami walks in, and Zoro learns that she is one of Arlong’s officers: the cartographer of his crew.',
         },
       },
     },

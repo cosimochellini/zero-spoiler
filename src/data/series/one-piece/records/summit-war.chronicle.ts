@@ -607,4 +607,20 @@ export const summitWarChronicles = {
       },
     },
   ],
+  'boa-hancock': [
+    {
+      episode: 410,
+      chapter: 516,
+      value: {
+        title: {
+          it: 'Perdonata perché è bella',
+          en: 'Forgiven because she is beautiful',
+        },
+        body: {
+          it: 'Una nave da guerra della Marina aspetta al largo dell’isola delle donne, tenuta a distanza da un trattato, dopo aver ucciso un Re del Mare lungo la strada. Il suo viceammiraglio è venuto per l’Imperatrice Pirata: come membro della Flotta dei Sette deve rispondere alla chiamata per l’esecuzione di [[portgas-d-ace|Ace]], comandante della seconda divisione di [[edward-newgate|Barbabianca]], fra una settimana, o perderà il titolo. Boa Hancock esce sul ponte. Non vuole perdere il titolo e non vuole nemmeno andare, e pretende tutto il carico della nave della Marina. I marinai cominciano a consegnarlo. La sua ciurma dice che qualunque cosa faccia le viene perdonata, perché è bella. Lei trasforma in pietra gli uomini della nave; resiste soltanto il viceammiraglio, con un coltello piantato nella propria mano. Le concede due giorni.',
+          en: 'A Marine warship waits off the island of women, kept at a distance by a treaty, after killing a Sea King on the way. Its vice admiral has come for the Pirate Empress: as one of the Seven Warlords she must answer the call for the execution of [[portgas-d-ace|Ace]], [[edward-newgate|Whitebeard]]’s second division commander, a week from now, or lose her title. Boa Hancock comes out on deck. She does not want to lose the title and will not go either, and she asks for all the cargo on the Marine ship. The sailors start to hand it over. Her crew says that whatever she does, she is forgiven, because she is beautiful. She turns the men on the ship to stone; the vice admiral alone holds out, a knife driven into his own hand. He gives her two days.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

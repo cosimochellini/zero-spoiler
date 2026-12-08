@@ -233,8 +233,8 @@ export const skypieaChronicles = {
       value: {
         title: { it: 'Una lettera strappata', en: 'A torn-up letter' },
         body: {
-          it: 'Una lettera arriva per il capitano disteso, collegato a flebo e ossigeno, a bordo della sua stessa nave: una richiesta di [[shanks|Shanks]] di parlargli. Barbabianca la strappa senza leggerla davanti al messaggero e dice che se Capelli Rossi vuole parlare, venga di persona, e porti del buon rum. Intorno a lui, le infermiere assistono un vecchio che la sua ciurma chiama ancora il più forte del mondo, nonostante i fili che lo tengono in vita: un uomo che ha appena accettato, senza saperlo ancora, un incontro che spaccherà il cielo.',
-          en: 'A letter arrives for the captain lying connected to tubes and oxygen aboard his own ship: a request from [[shanks|Shanks]] to talk. Whitebeard tears it up unread in front of the messenger and says that if Red-Hair wants to talk, he should come himself, and bring good rum. Around him, nurses tend an old man his crew still calls the strongest in the world despite the wires keeping him alive, a man who has just, without knowing it yet, agreed to a meeting that will split the sky.',
+          it: 'Una lettera arriva per il capitano disteso, collegato a flebo e ossigeno, a bordo della sua stessa nave: una richiesta di [[shanks|Shanks]] di parlargli. Barbabianca la strappa senza leggerla davanti al messaggero e dice che se Capelli Rossi vuole parlare, venga di persona, e porti del buon rum. Intorno a lui, le infermiere assistono un vecchio che la sua ciurma chiama ancora il più forte del mondo, nonostante i fili che lo tengono in vita.',
+          en: 'A letter arrives for the captain lying connected to tubes and oxygen aboard his own ship: a request from [[shanks|Shanks]] to talk. Whitebeard tears it up unread in front of the messenger and says that if Red-Hair wants to talk, he should come himself, and bring good rum. Around him, nurses tend an old man his crew still calls the strongest in the world despite the wires keeping him alive.',
         },
       },
     },
@@ -908,6 +908,19 @@ export const skypieaChronicles = {
         body: {
           it: 'Quando la campana d’oro suona finalmente sopra l’isola, il serpente che l’ha aspettata per quattrocento anni lancia un grido di gioia. Nola balla con gli Shandia e con la gente del cielo per tutta la festa, e il giorno dopo dorme come un sasso mentre una parte della ciurma si infila nella sua pancia a ripescare il tesoro che ha inghiottito negli anni. A [[usopp|Usop]] sembra innocuo; [[roronoa-zoro|Zoro]], che durante la battaglia se l’è trovato alle calcagna, gli risponde che non ha idea di quanto sia feroce da sveglio.',
           en: 'When the golden bell finally rings out over the island, the snake that waited four hundred years to hear it cries out for joy. Nola dances with the Shandia and the sky people through the whole celebration, and the next day it sleeps like a stone while part of the crew climbs into its belly to fish out the treasure it has swallowed over the years. [[usopp|Usopp]] thinks it looks harmless; [[roronoa-zoro|Zoro]], who spent the battle with it on his heels, tells him he has no idea how vicious it is awake.',
+        },
+      },
+    },
+  ],
+  'bellamy': [
+    {
+      episode: 146,
+      chapter: 224,
+      value: {
+        title: { it: 'La nuova era', en: 'The new age' },
+        body: {
+          it: 'Bellamy entra nel bar di Mock Town dove [[monkey-d-luffy|Rufy]], [[roronoa-zoro|Zoro]] e [[nami|Nami]] cercano notizie, e chiede se Rufy è il Cappello di Paglia con una taglia di trenta milioni di berry. Gli si siede accanto e gli offre da bere; Rufy decide che è un tipo a posto, e Bellamy gli sbatte la testa sul bancone. Zoro e Rufy sono pronti a combattere, ma Nami li ferma: hanno ancora bisogno di informazioni. Quando lei chiede di un’isola nel cielo, tutto il bar scoppia a ridere. Bellamy dice che l’epoca in cui i pirati inseguivano i sogni è finita, e che chi sogna viene ucciso dalla propria immaginazione. Rufy apre il pugno e dice a Zoro che non combatteranno.',
+          en: 'Bellamy walks into the Mock Town bar where [[monkey-d-luffy|Luffy]], [[roronoa-zoro|Zoro]] and [[nami|Nami]] are looking for news, and asks if Luffy is the Straw Hat with a bounty of thirty million berries. He sits beside him and buys him a drink; Luffy decides he is a good guy, and Bellamy smashes his head into the counter. Zoro and Luffy are ready to fight, but Nami stops them: they still need information. When she asks about an island in the sky, the whole bar bursts out laughing. Bellamy says that the age when pirates chased dreams is over, and that dreamers are killed by their own imaginations. Luffy unclenches his fist and tells Zoro they will not fight.',
         },
       },
     },
