@@ -1386,7 +1386,7 @@ export const CHRONICLE_SOURCES = {
   'crocodile': {
     92: {
       source: 'https://onepiece.fandom.com/wiki/Episode_92',
-      note: 'Threshold entry, pinned to chapter 155 by #1829 so it shows at Crocodile’s own first appearance. Episode_92: Puppu’s crew loots Nanohana, the townspeople call Crocodile’s name, Puppu calls him the World Government’s dog, the pirates’ swords stick in him and an upside-down twister leaves them dead, dried out and covered in sand. Chapter_155: Crocodile fights the pirates and is adored as Alabasta’s hero, with intangibility and a sandstorm; he carries off the dried-out crew (Crocodile Qref chap=155 page=8-9 ep=92). The talk with his partner is Chapter_154 page 19 / Episode_91. Puppu is not a filed character, so he is described generically; Miss All Sunday is not named, since Nico Robin opens at chapter 218.',
+      note: 'Threshold entry, pinned to chapter 155 by #1829 so it shows at Crocodile’s own first appearance. Episode_92: Puppu’s crew loots Nanohana, the townspeople call Crocodile’s name, Puppu calls him the World Government’s dog, the pirates’ swords stick in him and an upside-down twister leaves them dead, dried out and covered in sand. Chapter_155: Crocodile fights the pirates with intangibility and a sandstorm (the crowd hailing him as a hero is chapter-only, so the story keeps only the people calling his name); he carries off the dried-out crew (Crocodile Qref chap=155 page=8-9 ep=92). The talk with his partner is Chapter_154 page 19 / Episode_91. Puppu is not a filed character, so he is described generically; Miss All Sunday is not named, since Nico Robin opens at chapter 218.',
     },
     108: {
       source: 'https://onepiece.fandom.com/wiki/Episode_108',
