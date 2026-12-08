@@ -518,6 +518,15 @@ chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
 Braavos, is in `art/seasons.ts` and stays out of the archive until the season
 files a record (#1835).
 
+The Winterfell group (#1846) files Walda Frey (episode 45; book chapter 304,
+Reek III of _A Dance with Dragons_, a later threshold kept) and Lothor Brune
+(book-only, chapter 236). It steps Sansa through Petyr's plan by medium: the
+books' match with Harrold Hardyng at 267, the show's wedding to Ramsay at 46,
+ordered at The Prince of Winterfell (309). Theon (43 / 309, 50 / 323) and
+Stannis's march (45 / 314) keep their book pins past the stage, and the Vale
+lords get their book steps of Alayne I. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-winterfell.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -823,15 +832,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 380                                                                                     |
-| Characters             | 269                                                                                     |
+| Records                | 382                                                                                     |
+| Characters             | 271                                                                                     |
 | Places                 | 111                                                                                     |
-| Saga modules           | 4                                                                                       |
-| Line drawings          | 384, one per record and 4 for the seasons' headings, plus 268 redrawings of 191 records |
+| Saga modules           | 5                                                                                       |
+| Line drawings          | 387, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1344                                                                                    |
-| Affiliation steps      | 319                                                                                     |
-| Status steps           | 504                                                                                     |
+| Dated timelines        | 1354                                                                                    |
+| Affiliation steps      | 321                                                                                     |
+| Status steps           | 508                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->

@@ -1707,10 +1707,41 @@ export const season2: ThronesSaga = {
     'stannis-baratheon': {
       relationships: season2Relationships['stannis-baratheon'],
       chronicle: season2Chronicles['stannis-baratheon'],
-      role: {
-        it: 'Pretendente al Trono di Spade',
-        en: 'Claimant to the Iron Throne',
-      },
+      role: [
+        {
+          episode: 11,
+          chapter: 74,
+          value: {
+            it: 'Pretendente al Trono di Spade',
+            en: 'Claimant to the Iron Throne',
+          },
+        },
+        // Stage 5 (#1846): his march on Winterfell. He leaves Castle Black
+        // for Winterfell at the end of "Kill the Boy" (episode 45). The
+        // books march him on Winterfell from Deepwood Motte in The King's
+        // Prize of A Dance with Dragons (chapter 314), a later threshold
+        // kept (#852): a book reader at 271 never sees it.
+        {
+          episode: 45,
+          chapter: 314,
+          value: {
+            it: 'Pretendente al Trono di Spade, in marcia su Grande Inverno',
+            en: 'Claimant to the Iron Throne, marching on Winterfell',
+          },
+        },
+        // The show's alone: the Boltons rout his host before Winterfell in
+        // "Mother's Mercy" (episode 50), as his death there is; the books
+        // leave the battle untold, so chapter 344, the last, only orders it.
+        {
+          episode: 50,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Pretendente al Trono di Spade, sconfitto dai Bolton davanti a Grande Inverno',
+            en: 'Claimant to the Iron Throne, defeated by the Boltons before Winterfell',
+          },
+        },
+      ],
       log: {
         it: 'Da Roccia del Drago rivendica il Trono di Spade come erede di Robert, ma pochi lord si schierano con lui. La sacerdotessa rossa Melisandre ha la sua fiducia.',
         en: 'From Dragonstone he claims the Iron Throne as Robert’s heir, but few lords stand with him. The red priestess Melisandre has his ear.',
@@ -1992,6 +2023,34 @@ export const season2: ThronesSaga = {
           value: {
             it: 'Mandata da Jaime Lannister a cercare Sansa Stark',
             en: 'Sent by Jaime Lannister to find Sansa Stark',
+          },
+        },
+        // Stage 5 (#1846), the show's alone: turned away by Sansa at the inn
+        // in "The House of Black and White" (episode 42), she follows Sansa
+        // and Petyr Baelish north past Moat Cailin in "High Sparrow" (43).
+        // The books keep her in the Riverlands; Brienne IV of A Feast for
+        // Crows (chapter 246), which the episode adapts, only orders it.
+        {
+          episode: 43,
+          chapter: 246,
+          source: 'episode',
+          value: {
+            it: 'Sulle tracce di Sansa Stark nel Nord',
+            en: 'Following Sansa Stark into the North',
+          },
+        },
+        // At an inn near Winterfell she sends Sansa word through an old
+        // servant: a candle in the Broken Tower will bring help ("Kill the
+        // Boy", 45). The Prince of Winterfell of A Dance with Dragons
+        // (chapter 309), the chapter the episode page lists for its
+        // Winterfell story, only orders it.
+        {
+          episode: 45,
+          chapter: 309,
+          source: 'episode',
+          value: {
+            it: 'In attesa, vicino a Grande Inverno, di un segnale di Sansa Stark',
+            en: 'Waiting near Winterfell for a signal from Sansa Stark',
           },
         },
       ],
@@ -2719,6 +2778,21 @@ export const season2: ThronesSaga = {
           value: {
             it: 'Ramsay Bolton, figlio legittimato di Roose Bolton',
             en: 'Ramsay Bolton, Roose Bolton’s legitimised son',
+          },
+        },
+        // Stage 5 (#1846), the show's alone: he weds Sansa Stark in the
+        // godswood of Winterfell in "Unbowed, Unbent, Unbroken" (episode
+        // 46). The books' bride is another girl, in The Prince of
+        // Winterfell of A Dance with Dragons (chapter 309), the chapter the
+        // episode page lists for the wedding, which only orders it; the
+        // books' own step waits for stage 6.
+        {
+          episode: 46,
+          chapter: 309,
+          source: 'episode',
+          value: {
+            it: 'Ramsay Bolton, marito di Sansa Stark',
+            en: 'Ramsay Bolton, Sansa Stark’s husband',
           },
         },
       ],

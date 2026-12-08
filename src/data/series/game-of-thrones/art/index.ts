@@ -158,6 +158,21 @@ const GOBLET: Stroke[] = [
 ]
 
 /**
+ * What a fifth-stage person shows until its drawing child draws it (#1850):
+ * a bust with a blank head and no face, the collar in the record's tint. It
+ * stands for nobody, so it tells a reader nothing.
+ */
+const PERSON: Stroke[] = [
+  { d: circle(80, 58, 19) },
+  { d: 'M72 76 V88 M88 76 V88', role: 'soft' },
+  { d: 'M72 88 Q44 92 38 118 L36 150 M88 88 Q116 92 122 118 L124 150' },
+  { d: 'M64 90 Q80 104 96 90', role: 'accent' },
+  { d: 'M56 112 Q60 130 58 148 M104 112 Q100 130 102 148', role: 'soft' },
+  { d: 'M30 150 H130', role: 'ambient' },
+  shadow(80, 154, 46),
+]
+
+/**
  * Game of Thrones' drawings, keyed by the id of the record each was drawn
  * for. The Winterfell household's are in `winterfell.ts` (#854), the
  * southern cast's in `south.ts` (#1051), the Night's Watch's in `wall.ts`
@@ -208,6 +223,10 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
+  // #1846: the fifth stage's Winterfell cast, `PERSON` until its drawing
+  // child (#1854) draws it.
+  'walda-frey': PERSON,
+  'lothor-brune': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

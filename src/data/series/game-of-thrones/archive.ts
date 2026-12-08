@@ -132,8 +132,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jorah-mormont',
   ],
   // The fifth stage's cast row (#1834): its filing children (#1837) add
-  // each lead as they file it.
-  'season-5': [],
+  // each lead as they file it. Winterfell (#1846): Sansa brought there to
+  // wed the Bolton heir, the bridegroom, and the servant who gives her away.
+  'season-5': ['sansa-stark', 'ramsay-snow', 'theon-greyjoy'],
 }
 
 const { core } = sagaArchive({
