@@ -105,12 +105,12 @@ to order it. Every new record shows the placeholder bust until the drawing child
 
 Steps in the module that first filed each, as episode / site chapter.
 
-- Samwell Tarly (`season-1.ts`), role "Brother of the Night's Watch, sent to the
-  Citadel to train as a maester" at 50 / 231 ("Mother's Mercy": Sam asks Jon to
-  send him to Oldtown in Aemon's place; Samwell I: Jon sends him by sea with
-  Gilly and Aemon). It holds at 271, where he reaches the Citadel, and at 51
-  and 272.
-- Gilly (`season-2.ts`), role "Craster's daughter, sent south with Samwell
+- Samwell Tarly (`season-1.ts`), role "Brother of the Night's Watch, bound for
+  the Citadel to train as a maester" at 50 / 231 ("Mother's Mercy": Sam asks Jon
+  to let him go to Oldtown in Aemon's place; Samwell I: Jon sends him by sea
+  with Gilly and Aemon). It holds at 271, where he reaches the Citadel, and at
+  51 and 272.
+- Gilly (`season-2.ts`), role "Craster's daughter, gone south with Samwell
   Tarly" at 50 / 231 (the same scenes).
 - Aemon (`season-1.ts`), the books' alone: his single role becomes a timeline,
   "Maester of the Night's Watch, sent to Oldtown by sea" at 231 (Samwell I),
@@ -122,10 +122,12 @@ Steps in the module that first filed each, as episode / site chapter.
   ordered at 43; role "Deserter from the Night's Watch, in Braavos" and
   affiliation "No allegiance" at 252 (Samwell III), ordered at 42. His death at
   260 (Cat of the Canals) was filed before.
-- Alliser Thorne (`season-1.ts`), the show's alone: role "First Ranger of the
-  Night's Watch" at 43 ("High Sparrow"), ordered at 279 (Jon II); role "Leader
-  of the mutiny against Lord Commander Jon Snow" at 50 ("Mother's Mercy"),
-  ordered at 341 (Jon XIII).
+- Alliser Thorne (`season-1.ts`), the show's alone: role "Brother of the Night's
+  Watch" at 42 ("The House of Black and White": the brothers choose Jon over
+  him, ending the acting command filed at 31), ordered at 223 like Jon's own
+  step; role "First Ranger of the Night's Watch" at 43 ("High Sparrow"), ordered
+  at 279 (Jon II); role "Leader of the mutiny against Lord Commander Jon Snow"
+  at 50 ("Mother's Mercy"), ordered at 341 (Jon XIII).
 - Tormund (`season-3.ts`), the show's alone: status `alive` at 45 ("Kill the
   Boy": Jon unlocks his chains), ending the show's captivity filed at 39;
   ordered at 325 (Jon XI, which the episode lists for the alliance).

@@ -119,15 +119,15 @@ const STEPS: (Text & {
 })[] = [
   {
     id: 'samwell-tarly',
-    en: 'Brother of the Night’s Watch, sent to the Citadel to train as a maester',
-    it: 'Confratello dei Guardiani della notte, mandato alla Cittadella per diventare maestro',
+    en: 'Brother of the Night’s Watch, bound for the Citadel to train as a maester',
+    it: 'Confratello dei Guardiani della notte, diretto alla Cittadella per diventare maestro',
     episode: 50,
     chapter: 231,
   },
   {
     id: 'gilly',
-    en: 'Craster’s daughter, sent south with Samwell Tarly',
-    it: 'Figlia di Craster, mandata a sud con Samwell Tarly',
+    en: 'Craster’s daughter, gone south with Samwell Tarly',
+    it: 'Figlia di Craster, partita verso sud con Samwell Tarly',
     episode: 50,
     chapter: 231,
   },
@@ -154,6 +154,14 @@ const STEPS: (Text & {
     episode: 42,
     chapter: 252,
     source: 'chapter',
+  },
+  {
+    id: 'alliser-thorne',
+    en: 'Brother of the Night’s Watch',
+    it: 'Confratello dei Guardiani della notte',
+    episode: 42,
+    chapter: 223,
+    source: 'episode',
   },
   {
     id: 'alliser-thorne',
@@ -510,10 +518,10 @@ describe('the stage’s edge', () => {
   })
 
   it.each(UNITS)(
-    'keeps Sam sent to the Citadel at the stage’s edge and after it by %s',
+    'keeps Sam bound for the Citadel at the stage’s edge and after it by %s',
     (unit) => {
       const text =
-        'Brother of the Night’s Watch, sent to the Citadel to train as a maester'
+        'Brother of the Night’s Watch, bound for the Citadel to train as a maester'
 
       expect(shows('samwell-tarly', reader(unit, EDGE[unit]), text)).toBe(true)
       expect(shows('samwell-tarly', reader(unit, NEXT[unit]), text)).toBe(true)

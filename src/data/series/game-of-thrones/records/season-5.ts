@@ -112,7 +112,7 @@ export const season5: ThronesSaga = {
         en: 'Mate on a ship from the Summer Isles',
       },
       log: {
-        it: 'È il secondo di una nave delle Isole dell’Estate. In un bordello di Braavos assiste alla rissa tra Samwell Tarly e Dareon, e quando Samwell viene gettato nel canale Xhondo si tuffa e tira fuori Samwell. Poi Xhondo dice a Samwell di conoscere i draghi di cui Samwell va chiedendo.',
+        it: 'È il secondo di una nave delle Isole dell’Estate. In un bordello di Braavos assiste alla rissa tra Samwell Tarly e Dareon, e quando Samwell viene gettato nel canale Xhondo si tuffa e tira fuori Samwell. Xhondo conosce i draghi di cui Samwell va chiedendo, e ne parla a Samwell.',
         en: 'He is the mate of a ship from the Summer Isles. In a Braavos brothel he watches Samwell Tarly fight Dareon, and when Samwell is thrown into the canal Xhondo dives in and pulls Samwell out. Xhondo knows of the dragons Samwell has been asking about, and tells Samwell so.',
       },
       status: [
@@ -137,8 +137,8 @@ export const season5: ThronesSaga = {
     'pate': {
       role: { it: 'Novizio della Cittadella', en: 'Novice of the Citadel' },
       log: {
-        it: 'È arrivato alla Cittadella di Vecchia Città dalle terre dell’ovest, e in cinque anni non ha forgiato nemmeno un anello della sua catena. Si occupa di un vecchio arcimaestro e dei corvi dell’arcimaestro. Uno sconosciuto che si fa chiamare alchimista offre a Pate un dragone d’oro in cambio della chiave dell’arcimaestro. Pate ruba la chiave, la consegna in un vicolo, prende la moneta e cade morto sul selciato.',
-        en: 'He came to the Citadel in Oldtown from the westerlands, and in five years he has not forged a single link of his chain. He looks after an old archmaester and the archmaester’s ravens. A stranger who calls himself an alchemist offers Pate a gold dragon for the archmaester’s key. Pate steals the key, hands it over in an alley, takes the coin and falls dead on the cobbles.',
+        it: 'È arrivato alla Cittadella di Vecchia Città dalle Terre dell’Ovest, e in cinque anni non ha forgiato nemmeno un anello della sua catena. Si occupa di un vecchio arcimaestro e dei corvi dell’arcimaestro. Uno sconosciuto che si fa chiamare alchimista offre a Pate un dragone d’oro in cambio della chiave dell’arcimaestro. Pate ruba la chiave e in un vicolo riceve la moneta dall’alchimista. Pate consegna la chiave e cade morto sul selciato.',
+        en: 'He came to the Citadel in Oldtown from the westerlands, and in five years he has not forged a single link of his chain. He looks after an old archmaester and the archmaester’s ravens. A stranger who calls himself an alchemist offers Pate a gold dragon for the archmaester’s key. Pate steals the key, and in an alley the alchemist gives Pate the coin. Pate hands over the key and falls dead on the cobbles.',
       },
       status: [
         { episode: 41, chapter: 226, source: 'chapter', value: 'deceased' },
@@ -165,8 +165,8 @@ export const season5: ThronesSaga = {
         en: 'Archmaester of the Citadel',
       },
       log: {
-        it: 'Lo chiamano il Mago, e gli altri arcimaestri lo considerano inaffidabile. Si dice che nelle sue stanze bruci una candela di vetro. Ascolta Samwell Tarly riferire che maestro Aemon vedeva in Daenerys Targaryen la persona di cui parla la profezia, e dice che gli altri arcimaestri avrebbero potuto uccidere Aemon per questo. Poi Marwyn parte per raggiungere Daenerys, e raccomanda a Samwell di forgiare in fretta la catena da maestro e di non parlare mai di draghi.',
-        en: 'He is called the Mage, and the other archmaesters think him unsound. A glass candle is said to burn in his rooms. He hears Samwell Tarly tell how Maester Aemon believed Daenerys Targaryen to be the one the prophecy speaks of, and says that the other archmaesters might have killed Aemon for it. Then Marwyn leaves to find Daenerys, telling Samwell to forge a maester’s chain quickly and never speak of dragons.',
+        it: 'Lo chiamano il Mago, e gli altri arcimaestri lo considerano inaffidabile. Si dice che nelle sue stanze bruci una candela di vetro. Ascolta Samwell Tarly riferire che maestro Aemon vedeva in Daenerys Targaryen la persona di cui parla la profezia, e Marwyn dice che gli altri arcimaestri avrebbero potuto uccidere Aemon per questo. Poi Marwyn parte per raggiungere Daenerys, e raccomanda a Samwell di forgiare in fretta la catena da maestro e di non parlare mai di draghi.',
+        en: 'He is called the Mage, and the other archmaesters think him unsound. A glass candle is said to burn in his rooms. He hears Samwell Tarly tell how Maester Aemon believed Daenerys Targaryen to be the one the prophecy speaks of, and Marwyn says that the other archmaesters might have killed Aemon for it. Then Marwyn leaves to find Daenerys, telling Samwell to forge a maester’s chain quickly and never speak of dragons.',
       },
       status: [
         { episode: 50, chapter: 271, source: 'chapter', value: 'alive' },

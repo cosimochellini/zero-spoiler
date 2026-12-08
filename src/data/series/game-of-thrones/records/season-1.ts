@@ -4156,7 +4156,7 @@ export const season1: ThronesSaga = {
             en: 'Steward to the Lord Commander',
           },
         },
-        // Stage 5 (#1845): sent to the Citadel to train as a maester.
+        // Stage 5 (#1845): bound for the Citadel to train as a maester.
         // "Mother's Mercy" (episode 50), where Sam asks Jon to send him to
         // Oldtown in Aemon's place and Jon lets him go with Gilly, and
         // Samwell I of A Feast for Crows (chapter 231), where Jon sends him
@@ -4167,8 +4167,8 @@ export const season1: ThronesSaga = {
           episode: 50,
           chapter: 231,
           value: {
-            it: 'Confratello dei Guardiani della notte, mandato alla Cittadella per diventare maestro',
-            en: 'Brother of the Night’s Watch, sent to the Citadel to train as a maester',
+            it: 'Confratello dei Guardiani della notte, diretto alla Cittadella per diventare maestro',
+            en: 'Brother of the Night’s Watch, bound for the Citadel to train as a maester',
           },
         },
       ],
@@ -4211,6 +4211,19 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord Comandante facente funzione dei Guardiani della notte',
             en: 'Acting Lord Commander of the Night’s Watch',
+          },
+        },
+        // Stage 5 (#1845), the show's alone: the acting post ends when the
+        // brothers choose Jon Lord Commander over him in "The House of Black
+        // and White" (episode 42). Samwell V of A Storm of Swords (chapter
+        // 222), whose choosing Jon's own step pins at 223, only orders it.
+        {
+          episode: 42,
+          chapter: 223,
+          source: 'episode',
+          value: {
+            it: 'Confratello dei Guardiani della notte',
+            en: 'Brother of the Night’s Watch',
           },
         },
         // Stage 5 (#1845), the show's alone: Jon names him First Ranger in
