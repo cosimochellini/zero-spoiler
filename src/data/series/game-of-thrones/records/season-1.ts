@@ -3254,6 +3254,59 @@ export const season1: ThronesSaga = {
             en: 'Hidden in the Vale as Alayne Stone, Petyr Baelish’s bastard daughter',
           },
         },
+        // Stage 5 (#1846): Petyr's plan for her, split by medium. The books':
+        // in Alayne II of A Feast for Crows (chapter 267), at the Gates of
+        // the Moon, Petyr gives her a marriage contract with Harrold
+        // Hardyng, Lord Robert's heir, whose approval she must win before
+        // they are betrothed (A Wiki of Ice and Fire, Chapter 41). "The Wars
+        // To Come" (episode 41), the first episode that lists the chapter,
+        // only orders it.
+        {
+          episode: 41,
+          chapter: 267,
+          source: 'chapter',
+          value: {
+            it: 'Nascosta nella Valle come Alayne Stone, destinata da Petyr Baelish a Harrold Hardyng',
+            en: 'Hidden in the Vale as Alayne Stone, meant by Petyr Baelish for Harrold Hardyng',
+          },
+        },
+        // The show's: past Moat Cailin he tells her she will marry Ramsay
+        // Bolton, and the Boltons greet her at Winterfell in "High Sparrow"
+        // (episode 43). The books' Boltons wed another girl in A Dance with
+        // Dragons: Reek II (chapter 292), where Ramsay meets her, is the
+        // chapter the episode page lists, and only orders this step.
+        {
+          episode: 43,
+          chapter: 292,
+          source: 'episode',
+          value: {
+            it: 'Portata a Grande Inverno per sposare Ramsay Bolton',
+            en: 'Brought to Winterfell to marry Ramsay Bolton',
+          },
+        },
+        // The show's alone: she weds Ramsay in the godswood of Winterfell in
+        // "Unbowed, Unbent, Unbroken" (episode 46). The books' wedding is
+        // another girl's, in The Prince of Winterfell (chapter 309), which
+        // only orders it (#852).
+        {
+          episode: 46,
+          chapter: 309,
+          source: 'episode',
+          value: { it: 'Moglie di Ramsay Bolton', en: 'Ramsay Bolton’s wife' },
+        },
+        // The show's alone: she and Theon jump from the walls of Winterfell
+        // in "Mother's Mercy" (episode 50). The books' Theon jumps with
+        // another girl in Theon I of A Dance with Dragons (chapter 323),
+        // which only orders it.
+        {
+          episode: 50,
+          chapter: 323,
+          source: 'episode',
+          value: {
+            it: 'Saltata dalle mura di Grande Inverno con Theon Greyjoy',
+            en: 'Leapt from the walls of Winterfell with Theon Greyjoy',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Il re propone a suo padre di darla in sposa al principe ereditario.',
@@ -3816,6 +3869,32 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Inviato di Ramsay agli uomini di ferro di Moat Cailin',
             en: 'Ramsay’s envoy to the ironborn at Moat Cailin',
+          },
+        },
+        // Stage 5 (#1846): Ramsay's servant at Winterfell. In "High Sparrow"
+        // (episode 43) he serves the Boltons' table there; the books bring
+        // him to Winterfell for Ramsay's wedding in The Prince of Winterfell
+        // of A Dance with Dragons (chapter 309), a later threshold kept
+        // (#852).
+        {
+          episode: 43,
+          chapter: 309,
+          value: {
+            it: 'Servo di Ramsay a Grande Inverno',
+            en: 'Ramsay’s servant at Winterfell',
+          },
+        },
+        // He jumps from the walls of Winterfell with Ramsay's wife: Sansa in
+        // "Mother's Mercy" (episode 50), another girl in Theon I of A Dance
+        // with Dragons (chapter 323), a later threshold kept (#852). Where
+        // they land is the next season's and the next book's, so his status
+        // stays as it is.
+        {
+          episode: 50,
+          chapter: 323,
+          value: {
+            it: 'Saltato dalle mura di Grande Inverno con la moglie di Ramsay',
+            en: 'Leapt from the walls of Winterfell with Ramsay’s wife',
           },
         },
       ],
@@ -4806,7 +4885,27 @@ export const season1: ThronesSaga = {
         it: 'È l’unico figlio di Lysa e il giovane lord del Nido dell’Aquila. Sua madre governa la Valle in suo nome.',
         en: 'He is Lysa’s only son and the young lord of the Eyrie. His mother rules the Vale in his name.',
       },
-      role: { it: 'Lord del Nido dell’Aquila', en: 'Lord of the Eyrie' },
+      role: [
+        {
+          episode: 5,
+          chapter: 35,
+          value: { it: 'Lord del Nido dell’Aquila', en: 'Lord of the Eyrie' },
+        },
+        // Stage 5 (#1846), the show's alone: Lord Yohn Royce takes him as his
+        // ward at Runestone to train him to fight in "The Wars To Come"
+        // (episode 41). The books' Lords Declarant ask for the same and are
+        // refused; Alayne II of A Feast for Crows (chapter 267), the Vale
+        // chapter the episode page lists, only orders it.
+        {
+          episode: 41,
+          chapter: 267,
+          source: 'episode',
+          value: {
+            it: 'Lord del Nido dell’Aquila, pupillo di lord Yohn Royce',
+            en: 'Lord of the Eyrie, Lord Yohn Royce’s ward',
+          },
+        },
+      ],
       status: [{ episode: 5, chapter: 35, value: 'alive' }],
     },
     'bronn': {
@@ -5263,6 +5362,22 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord di Harrenhal e vedovo di Lysa Arryn',
             en: 'Lord of Harrenhal and widower of Lysa Arryn',
+          },
+        },
+        // Stage 5 (#1846), the books' alone: in Sansa I of A Feast for Crows
+        // (chapter 236) Lord Nestor Royce tells him that Yohn Royce is
+        // gathering lords to remove him as Lord Protector of the Vale (A
+        // Wiki of Ice and Fire, Chapter 10). The show names the title later
+        // (the Game of Thrones Wiki cites it to episode 67; owner check), so
+        // this step is the books' for now; episode 41, the season's first
+        // Vale episode, only orders it.
+        {
+          episode: 41,
+          chapter: 236,
+          source: 'chapter',
+          value: {
+            it: 'Lord Protettore della Valle e lord di Harrenhal',
+            en: 'Lord Protector of the Vale and Lord of Harrenhal',
           },
         },
       ],
@@ -6595,12 +6710,34 @@ export const season1: ThronesSaga = {
             en: 'Singer accused of Lady Lysa’s death',
           },
         },
+        // Stage 5 (#1846), the books' alone: in Sansa I of A Feast for Crows
+        // (chapter 236) he confesses to Lady Lysa's murder before Lord
+        // Nestor Royce and is confined to a sky cell (A Wiki of Ice and
+        // Fire, Chapter 10 and Marillion). Episode 41 only orders it.
+        {
+          episode: 41,
+          chapter: 236,
+          source: 'chapter',
+          value: {
+            it: 'Cantastorie che ha confessato la morte di lady Lysa',
+            en: 'Singer who confessed to Lady Lysa’s death',
+          },
+        },
       ],
       log: {
         it: 'Canta alla locanda e cerca di ingraziarsi Catelyn. Quando lei fa prigioniero Tyrion, segue il suo gruppo sperando di ricavarne una canzone.',
         en: 'He sings at the inn and tries to win Catelyn’s favour. When she takes Tyrion prisoner, he follows her party in the hope of making a song of it.',
       },
-      status: [{ episode: 4, chapter: 29, value: 'alive' }],
+      status: [
+        { episode: 4, chapter: 29, value: 'alive' },
+        // Stage 5 (#1846), the books' alone: held in a sky cell from Sansa I
+        // (chapter 236); in Alayne I (chapter 249) Sansa tells Lord Robert,
+        // on Petyr's word, that the singer is dead, gone out of the sky
+        // cell (A Wiki of Ice and Fire, Chapter 23 and Marillion). Episodes
+        // 41 and 43 only order them.
+        { episode: 41, chapter: 236, source: 'chapter', value: 'imprisoned' },
+        { episode: 43, chapter: 249, source: 'chapter', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 4,
@@ -6656,10 +6793,29 @@ export const season1: ThronesSaga = {
     'nestor-royce': {
       relationships: season1Relationships['nestor-royce'],
       chronicle: season1Chronicles['nestor-royce'],
-      role: {
-        it: 'Alto attendente della Valle',
-        en: 'High Steward of the Vale',
-      },
+      role: [
+        {
+          episode: 5,
+          chapter: 35,
+          value: {
+            it: 'Alto attendente della Valle',
+            en: 'High Steward of the Vale',
+          },
+        },
+        // Stage 5 (#1846): in Sansa I of A Feast for Crows (chapter 236)
+        // Petyr Baelish grants him and his heirs the Gates of the Moon, which
+        // he held as castellan (A Wiki of Ice and Fire, Chapter 10). Episode
+        // 41 only orders it.
+        {
+          episode: 41,
+          chapter: 236,
+          source: 'chapter',
+          value: {
+            it: 'Alto attendente della Valle e lord delle Porte della Luna',
+            en: 'High Steward of the Vale and Lord of the Gates of the Moon',
+          },
+        },
+      ],
       log: {
         it: 'Tiene per lady Lysa le Porte della Luna, il castello ai piedi della montagna. È lui ad accogliere Catelyn quando arriva con il suo prigioniero.',
         en: 'He holds the Gates of the Moon, the castle at the foot of the mountain, for Lady Lysa. He receives Catelyn there when she arrives with her prisoner.',
@@ -6742,7 +6898,26 @@ export const season1: ThronesSaga = {
     'lyn-corbray': {
       relationships: season1Relationships['lyn-corbray'],
       chronicle: season1Chronicles['lyn-corbray'],
-      role: { it: 'Cavaliere della Valle', en: 'Knight of the Vale' },
+      role: [
+        {
+          episode: 6,
+          chapter: 39,
+          value: { it: 'Cavaliere della Valle', en: 'Knight of the Vale' },
+        },
+        // Stage 5 (#1846): he has taken up with the Lords Declarant, and
+        // draws his sword at their parley with Petyr Baelish, in Alayne I of
+        // A Feast for Crows (chapter 249; A Wiki of Ice and Fire, Chapter
+        // 23). Episode 43 only orders it.
+        {
+          episode: 43,
+          chapter: 249,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Valle, schierato con i lord dichiaranti',
+            en: 'Knight of the Vale, sided with the Lords Declarant',
+          },
+        },
+      ],
       log: {
         it: 'Assiste all’udienza in cui Tyrion chiede un processo per combattimento. È tra i cavalieri che si offrono di battersi come campioni di lady Lysa.',
         en: 'He attends the hearing at which Tyrion demands a trial by combat. He is among the knights who offer to fight as Lady Lysa’s champion.',
@@ -6759,7 +6934,25 @@ export const season1: ThronesSaga = {
     'anya-waynwood': {
       relationships: season1Relationships['anya-waynwood'],
       chronicle: season1Chronicles['anya-waynwood'],
-      role: { it: 'Lady di Ironoaks', en: 'Lady of Ironoaks' },
+      role: [
+        {
+          episode: 38,
+          chapter: 39,
+          value: { it: 'Lady di Ironoaks', en: 'Lady of Ironoaks' },
+        },
+        // Stage 5 (#1846), the books' alone: she comes up to the Eyrie with
+        // the Lords Declarant in Alayne I of A Feast for Crows (chapter 249;
+        // A Wiki of Ice and Fire, Chapter 23). Episode 43 only orders it.
+        {
+          episode: 43,
+          chapter: 249,
+          source: 'chapter',
+          value: {
+            it: 'Lady di Ironoaks, una dei lord dichiaranti',
+            en: 'Lady of Ironoaks, one of the Lords Declarant',
+          },
+        },
+      ],
       log: {
         it: 'Guida Casa Waynwood da Ironoaks. Siede tra i signori della Valle al Nido dell’Aquila.',
         en: 'She heads House Waynwood from Ironoaks. She sits among the lords of the Vale at the Eyrie.',
@@ -7487,7 +7680,28 @@ export const season1: ThronesSaga = {
     'yohn-royce': {
       relationships: season1Relationships['yohn-royce'],
       chronicle: season1Chronicles['yohn-royce'],
-      role: { it: 'Lord di Runestone', en: 'Lord of Runestone' },
+      role: [
+        {
+          episode: 38,
+          chapter: 30,
+          value: { it: 'Lord di Runestone', en: 'Lord of Runestone' },
+        },
+        // Stage 5 (#1846), the books' alone: he leads the Lords Declarant up
+        // to the Eyrie to remove Petyr Baelish and foster Lord Robert at
+        // Runestone, in Alayne I of A Feast for Crows (chapter 249; A Wiki of
+        // Ice and Fire, Chapter 23). No season-5 episode lists the chapter;
+        // episode 43 only orders it. His show part, taking Robin as his ward
+        // ("The Wars To Come", 41), is told on Robin's role.
+        {
+          episode: 43,
+          chapter: 249,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Runestone, uno dei lord dichiaranti',
+            en: 'Lord of Runestone, one of the Lords Declarant',
+          },
+        },
+      ],
       log: {
         it: 'È il capo di Casa Royce. È uno dei grandi lord della Valle di Arryn, vassalli di Casa Arryn.',
         en: 'He heads House Royce. He is one of the great lords of the Vale, sworn to House Arryn.',

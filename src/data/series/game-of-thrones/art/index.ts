@@ -250,6 +250,10 @@ export const DRAWINGS = {
   'waif': PERSON,
   'ternesio-terys': PERSON,
   'brusco': PERSON,
+  // #1846: the fifth stage's Winterfell cast, `PERSON` until its drawing
+  // child (#1854) draws it.
+  'walda-frey': PERSON,
+  'lothor-brune': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */
