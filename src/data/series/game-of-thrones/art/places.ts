@@ -2951,15 +2951,16 @@ const HAYFORD: Stroke[] = [
  * tower's far face is hatched; the accent is its door.
  */
 const SOWS_HORN: Stroke[] = [
-  { d: 'M62 130 V70 H98 V130' },
-  { d: 'M62 70 V62 H70 V70 M76 70 V62 H84 V70 M90 70 V62 H98 V70' },
-  { d: 'M74 130 V112 Q80 104 86 112 V130', role: 'accent' },
-  { d: 'M90 76 l6 6 M90 88 l6 6 M90 100 l6 6', role: 'ambient' },
+  { d: 'M62 150 V90 H98 V150' },
+  { d: 'M62 90 V82 H70 V90 M76 90 V82 H84 V90 M90 90 V82 H98 V90' },
+  { d: 'M74 150 V132 Q80 124 86 132 V150', role: 'accent' },
+  { d: 'M90 96 l6 6 M90 108 l6 6 M90 120 l6 6', role: 'ambient' },
   {
-    d: 'M24 130 V116 L34 106 L44 116 V130 M116 130 V114 L127 104 L138 114 V130',
+    d: 'M24 150 V136 L34 126 L44 136 V150 M116 150 V134 L127 124 L138 134 V150',
   },
-  { d: 'M76 88 H84', role: 'soft' },
-  shadow(80, 136, 66),
+  { d: 'M76 108 H84', role: 'soft' },
+  GROUND,
+  shadow(80, 158, 66),
 ]
 
 /**
