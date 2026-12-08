@@ -41091,6 +41091,56 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=13668",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=13668",
       "contentSha256": "cdddc476e9e860c329d3d73de008c30b279686bca210bc655b256fcf9fdfbd48"
+    },
+    "iaf-en-The_Twins-27284.json": {
+      "locale": "en",
+      "title": "The Twins",
+      "revision": 27284,
+      "revisionDate": "2025-02-16T18:54:55Z",
+      "url": "https://iceandfire.fandom.com/wiki/The_Twins",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27284",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27284",
+      "contentSha256": "2600b125d959dae394fea01178586006cae7b1904ff9489ed4d5109cb64acf94"
+    },
+    "iaf-en-Arya_I_-_A_Game_of_Thrones-24323.json": {
+      "locale": "en",
+      "title": "Arya I - A Game of Thrones",
+      "revision": 24323,
+      "revisionDate": "2020-10-17T17:46:38Z",
+      "url": "https://iceandfire.fandom.com/wiki/Arya_I_-_A_Game_of_Thrones",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24323",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24323",
+      "contentSha256": "925768523360a3ded64bf6216613cd44414da9ec9bd9404c4ebae7d0f4470847"
+    },
+    "iaf-en-Bran_IV_-_A_Game_of_Thrones-24794.json": {
+      "locale": "en",
+      "title": "Bran IV - A Game of Thrones",
+      "revision": 24794,
+      "revisionDate": "2021-04-11T10:54:06Z",
+      "url": "https://iceandfire.fandom.com/wiki/Bran_IV_-_A_Game_of_Thrones",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24794",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24794",
+      "contentSha256": "42d111b57fe43190f818d526a6831089e32857fd9c096ddb09b50f8565e2015f"
+    },
+    "iaf-en-Eddard_VI_-_A_Game_of_Thrones-25461.json": {
+      "locale": "en",
+      "title": "Eddard VI - A Game of Thrones",
+      "revision": 25461,
+      "revisionDate": "2022-08-26T12:04:30Z",
+      "url": "https://iceandfire.fandom.com/wiki/Eddard_VI_-_A_Game_of_Thrones",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25461",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25461",
+      "contentSha256": "8d55986f8f64b03523e01eb11afcc33961ad73c6ac7b3b3135e60ea124ce24fb"
+    },
+    "iaf-en-Jon_IV_-_A_Game_of_Thrones-24823.json": {
+      "locale": "en",
+      "title": "Jon IV - A Game of Thrones",
+      "revision": 24823,
+      "revisionDate": "2021-04-15T18:22:24Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jon_IV_-_A_Game_of_Thrones",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24823",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24823",
+      "contentSha256": "b6c091ea34f5a4193e69dd93e1b7d1d6e2f7d1b4fd9c4e0d1cfd685be36155ec"
     }
   }
 }
