@@ -158,6 +158,11 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'daenerys-targaryen',
     'hizdahr-zo-loraq',
     'grey-worm',
+    // The Wall (#1845): the Lord Commander, the brother he sends to the
+    // Citadel, and the steward who turns on him.
+    'jon-snow',
+    'samwell-tarly',
+    'olly',
     // Tyrion and Varys's road (#1848): the fugitive bound for Daenerys, the
     // former master of whisperers who sets him on the way, and the banished
     // knight who takes him captive.

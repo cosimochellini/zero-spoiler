@@ -552,6 +552,14 @@ so its shared steps on Daenerys, Hizdahr and Drogon keep their book pins there
 chapters those episodes adapt. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-meereen.md`.
 
+The Wall group (#1845) files Olly (episode 43) and Denys Mallister (episode 42)
+for the show, and for the books Xhondo (chapter 252), the novice Pate (chapter
+226), Archmaester Marwyn and Alleras (chapter 271). It steps Sam and Gilly as
+they leave the Wall for Oldtown (50 / 231) and Sam at the Citadel in the books
+(271), gives Aemon and Dareon their book-only steps on the voyage, and Alliser
+Thorne and Tormund their show-only ones. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-wall.md`.
+
 The road group (#1848) files no new record: the show's slaver and buyer are
 named only in the credits and the synopses, and the books' road is _A Dance with
 Dragons_'. It steps Tyrion and Jorah from Pentos to the slave market (41 to 47),
@@ -868,15 +876,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 403                                                                                     |
-| Characters             | 292                                                                                     |
+| Records                | 409                                                                                     |
+| Characters             | 298                                                                                     |
 | Places                 | 111                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 408, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
+| Line drawings          | 414, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1417                                                                                    |
-| Affiliation steps      | 347                                                                                     |
-| Status steps           | 554                                                                                     |
+| Dated timelines        | 1432                                                                                    |
+| Affiliation steps      | 354                                                                                     |
+| Status steps           | 561                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->
