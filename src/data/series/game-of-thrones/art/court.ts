@@ -895,22 +895,19 @@ const BLACK_KETTLE: Stroke[] = [
 ]
 
 /**
- * Aurane Waters: a dromond under sail, side on, its beak at the waterline
- * and its oars out, for the Velaryon bastard Cersei makes grand admiral to
- * build her new fleet of dromonds, in Cersei IV of A Feast for Crows
- * (chapter 243), the chapter after his gate. The far side of the hull is
- * hatched; the accent is the beak it rams with.
+ * Aurane Waters: a plain ship under a square sail, side on, for the
+ * Velaryon bastard whom, the rumour goes, Cersei means to make her master
+ * of ships, as Jaime asks her in Jaime II of A Feast for Crows (chapter
+ * 242). The ship is no particular one: the fleet he builds is told only
+ * from the next chapter. The far side of the hull is hatched; the accent
+ * is the pennant at the masthead.
  */
-const DROMOND: Stroke[] = [
+const SHIP_UNDER_SAIL: Stroke[] = [
   { d: 'M28 128 H136 Q134 144 114 146 H48 Q34 144 28 128 Z' },
-  { d: 'M36 140 L12 147 L44 146', role: 'accent' },
   { d: 'M136 128 Q148 116 144 102 Q140 96 134 102' },
   { d: 'M34 134 H132', role: 'soft' },
-  {
-    d: 'M54 140 l-8 14 M68 141 l-8 14 M82 141 l-8 14 M96 141 l-8 14 M110 140 l-8 14',
-    role: 'soft',
-  },
-  { d: 'M84 128 V30 M84 30 l14 4 l-14 4' },
+  { d: 'M84 128 V30' },
+  { d: 'M84 30 l14 4 l-14 4', role: 'accent' },
   { d: 'M52 42 H116' },
   { d: 'M54 42 Q48 76 56 110 H112 Q120 76 114 42' },
   { d: 'M70 44 Q66 76 72 108 M98 44 Q102 76 96 108', role: 'soft' },
@@ -1011,10 +1008,6 @@ const LAMB_GOBLET: Stroke[] = [
   { d: 'M134 110 V146', role: 'soft' },
   { d: 'M140 90 q8 2 6 10', role: 'soft' },
   {
-    d: 'M100 92 q4 -4 8 0 M114 100 q4 -4 8 0 M106 106 q4 -4 8 0 M122 90 q4 -4 8 0',
-    role: 'soft',
-  },
-  {
     d: `${ellipse(40, 84, 14, 4)} M26 84 Q28 104 40 106 Q52 104 54 84`,
     role: 'accent',
   },
@@ -1062,9 +1055,14 @@ const BYRCH_SHIELD: Stroke[] = [
   shadow(80, 156, 40),
 ]
 
+/** The round back of the Blue Bard's lute. */
+const LUTE_BACK: Stroke = {
+  d: 'M50 150 Q26 150 26 122 Q26 98 50 92 Q74 98 74 122 Q74 150 50 150 Z',
+}
+
 /** A lute standing upright: its round back, neck, pegbox and strings. */
 const LUTE_UPRIGHT: Stroke[] = [
-  { d: 'M50 150 Q26 150 26 122 Q26 98 50 92 Q74 98 74 122 Q74 150 50 150 Z' },
+  LUTE_BACK,
   { d: 'M46 93 V40 M54 93 V40' },
   { d: 'M45 40 L42 22 L51 20 L55 40' },
   { d: circle(50, 118, 7), role: 'soft' },
@@ -1073,18 +1071,22 @@ const LUTE_UPRIGHT: Stroke[] = [
 ]
 
 /**
- * The Blue Bard: his lute leaning beside a pair of tall calfskin boots,
- * for the singer dressed all in blue down to his boots whom Cersei has
- * brought to dinner in Cersei IX of A Feast for Crows (chapter 265). The
- * boots' turning sides are hatched; the accent is the near boot's cuff.
+ * The Blue Bard: his lute leaning beside a pair of plain boots, for the
+ * singer dressed all in blue down to his "supple blue calfskin" boots,
+ * whom Cersei has brought to dinner in Cersei IX of A Feast for Crows
+ * (chapter 265). The boots' turning sides are hatched; the accent is the
+ * lute's round back, the instrument he plays.
  */
 const LUTE_AND_BOOTS: Stroke[] = [
-  ...moved(LUTE_UPRIGHT, 'rotate(-14 50 150)'),
-  { d: 'M84 66 V150 H134 V146 Q132 138 116 136 Q104 134 104 124 V66' },
-  { d: 'M82 58 Q94 54 106 58 V68 Q94 64 82 68 Z', role: 'accent' },
-  { d: 'M110 62 V56 Q118 52 128 56 V128 M128 66 Q118 62 110 66', role: 'soft' },
+  ...moved(
+    [{ ...LUTE_BACK, role: 'accent' }, ...LUTE_UPRIGHT.slice(1)],
+    'rotate(-14 50 150)',
+  ),
+  { d: 'M84 98 V150 H134 V146 Q132 138 116 136 Q104 134 104 124 V98' },
+  { d: ellipse(94, 98, 10, 3) },
+  { d: 'M108 96 Q118 92 128 96 V128 M108 96 V100', role: 'soft' },
   {
-    d: 'M98 82 l4 -3 M98 96 l4 -3 M98 110 l4 -3 M120 80 l4 -3 M120 96 l4 -3',
+    d: 'M98 110 l4 -3 M98 122 l4 -3 M122 106 l4 -3 M122 118 l4 -3',
     role: 'ambient',
   },
   { d: 'M84 142 H104', role: 'soft' },
@@ -1128,7 +1130,7 @@ export const COURT_DRAWINGS = {
   // #1850: the fifth stage's King's Landing cast.
   'high-sparrow': SOUP_BOWL,
   'osney-kettleblack': BLACK_KETTLE,
-  'aurane-waters': DROMOND,
+  'aurane-waters': SHIP_UNDER_SAIL,
   'orton-merryweather': HORN_STANDARD,
   'harys-swyft': BANTAM_ROOSTER,
   'gyles-rosby': COUGHING_SILK,
@@ -1566,7 +1568,7 @@ export const courtRedrawn: Redrawings = {
     },
   ],
   'balman-byrch': [
-    // The shield fallen flat on its back on the ground, the axes gone soft
+    // The shield fallen over on its side on the ground, the axes gone soft
     // and its rim taking the accent: Bronn kills him in single combat, as
     // Falyse tells Cersei in Cersei VII of A Feast for Crows (chapter 258).
     // How the fight went is not drawn. The record is the books' alone;
@@ -1580,9 +1582,9 @@ export const courtRedrawn: Redrawings = {
             { d: BYRCH_OUTLINE, role: 'accent' },
             ...softened(BYRCH_ARMS.slice(1)),
           ],
-          'translate(4 98) scale(1 0.4)',
+          'translate(4 16) rotate(-96 76 100)',
         ),
-        { d: 'M10 160 H150', role: 'ambient', dashed: true },
+        GROUND,
       ],
     },
   ],
