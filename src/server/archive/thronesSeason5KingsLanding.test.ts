@@ -454,6 +454,20 @@ describe('the steps one medium alone tells', () => {
   )
 })
 
+describe('the status steps one medium alone tells', () => {
+  it.each(STATUS_STEPS.filter(({ source }) => source !== undefined))(
+    'never makes $id $value for a reader of the other medium',
+    ({ id, value, source = 'episode' }) => {
+      const other: Unit = source === 'episode' ? 'chapter' : 'episode'
+      const end = other === 'chapter' ? EDGE.chapter : EDGE.episode
+
+      expect(
+        archive.latestOf(reader(other, end), character(id), 'status'),
+      ).not.toBe(value)
+    },
+  )
+})
+
 describe.each(byUnit(STATUS_STEPS))(
   '$id: $value by $unit',
   ({ id, value, episode, chapter, unit }) => {

@@ -257,7 +257,7 @@ export const season5: ThronesSaga = {
     'gyles-rosby': {
       role: { it: 'Maestro del conio', en: 'Master of coin' },
       log: {
-        it: 'È un vecchio lord malato. Ai funerali di lord Tywin la regina Cersei dice a Mace Tyrell che lord Gyles ha già accettato il posto di maestro del conio, prima ancora di avergli offerto il posto. Sulla via del ritorno alla Fortezza Rossa la regina offre il posto a Gyles, e Gyles accetta.',
+        it: 'È un vecchio lord malato. Ai funerali di lord Tywin la regina Cersei dice a Mace Tyrell che lord Gyles ha già accettato il posto di maestro del conio, prima ancora di aver offerto il posto a Gyles. Sulla via del ritorno alla Fortezza Rossa la regina offre il posto a Gyles, e Gyles accetta.',
         en: 'He is an old and sickly lord. At Lord Tywin’s funeral Queen Cersei tells Mace Tyrell that Lord Gyles has already accepted the post of master of coin, before she has even offered Gyles the post. On the way back to the Red Keep the queen offers Gyles the post, and Gyles accepts.',
       },
       status: [
@@ -286,8 +286,8 @@ export const season5: ThronesSaga = {
         en: 'Elder daughter of Lady Tanda Stokeworth',
       },
       log: {
-        it: 'Cena dalla regina Cersei con il marito, Balman Byrch, e porta la notizia che sua madre, lady Tanda, è caduta da cavallo e si è rotta l’anca. Racconta che lungo la strada il pupillo di lord Gyles Rosby ha negato loro ospitalità e che hanno incontrato dei briganti. La regina lascia capire di temere che Bronn nasconda Tyrion o raduni spade per Tyrion.',
-        en: 'She dines at Queen Cersei’s table with her husband, Balman Byrch, and brings word that her mother, Lady Tanda, has fallen from her horse and broken her hip. She tells how Lord Gyles Rosby’s ward refused them hospitality on the road and how ruffians met them. The queen lets them see that she fears Bronn is hiding Tyrion or gathering swords for Tyrion.',
+        it: 'Cena dalla regina Cersei con il marito, Balman Byrch, e porta la notizia che la madre di Falyse, lady Tanda, è caduta da cavallo e si è rotta l’anca. Racconta che lungo la strada il pupillo di lord Gyles Rosby ha negato loro ospitalità e che hanno incontrato dei briganti. La regina lascia capire di temere che Bronn nasconda Tyrion o raduni spade per Tyrion.',
+        en: 'She dines at Queen Cersei’s table with her husband, Balman Byrch, and brings word that Falyse’s mother, Lady Tanda, has fallen from her horse and broken her hip. She tells how Lord Gyles Rosby’s ward refused them hospitality on the road and how ruffians met them. The queen lets them see that she fears Bronn is hiding Tyrion or gathering swords for Tyrion.',
       },
       status: [
         { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
@@ -426,7 +426,7 @@ export const season5: ThronesSaga = {
       revealedAtChapter: 243,
       name: { it: 'Orton Merryweather', en: 'Orton Merryweather' },
       summary: {
-        it: 'Un lord dell’Altopiano, marito di Taena Merryweather, che la regina mette nel suo concilio.',
+        it: 'Un lord dell’Altopiano, marito di Taena Merryweather. La regina lo mette nel suo concilio.',
         en: 'A lord of the Reach, Taena Merryweather’s husband, whom the queen seats on her council.',
       },
       visual: { art: 'orton-merryweather', tint: 'yellow' },
@@ -444,7 +444,7 @@ export const season5: ThronesSaga = {
       revealedAtChapter: 243,
       name: { it: 'Harys Swift', en: 'Harys Swyft' },
       summary: {
-        it: 'Un cavaliere, suocero di Kevan Lannister, che la regina nomina Primo Cavaliere del re.',
+        it: 'Un cavaliere, suocero di Kevan Lannister. La regina nomina ser Harys Primo Cavaliere del re.',
         en: 'A knight, Kevan Lannister’s father-in-law, whom the queen names Hand of the King.',
       },
       visual: { art: 'harys-swyft', tint: 'sand' },
