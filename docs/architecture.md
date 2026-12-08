@@ -516,7 +516,11 @@ chapter 45 (episodes 41–50, site chapters 226–271), is filed under #1834 in
 `records/season-5.ts` and its `SEASON_5_PLACES`; _A Dance with Dragons_ (site
 chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
 Braavos, is in `art/seasons.ts` and stays out of the archive until the season
-files a record (#1835).
+files a record (#1835). The King's Landing group (#1842) files the first records
+in both media: the High Sparrow at episode 43 and chapter 262, and eight
+book-only members of Cersei's court from chapter 233, so the heading opens in
+both. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-kings-landing.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -823,15 +827,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 380                                                                                     |
-| Characters             | 269                                                                                     |
+| Records                | 389                                                                                     |
+| Characters             | 278                                                                                     |
 | Places                 | 111                                                                                     |
-| Saga modules           | 4                                                                                       |
-| Line drawings          | 384, one per record and 4 for the seasons' headings, plus 268 redrawings of 191 records |
+| Saga modules           | 5                                                                                       |
+| Line drawings          | 394, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1344                                                                                    |
-| Affiliation steps      | 319                                                                                     |
-| Status steps           | 504                                                                                     |
+| Dated timelines        | 1370                                                                                    |
+| Affiliation steps      | 329                                                                                     |
+| Status steps           | 521                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->

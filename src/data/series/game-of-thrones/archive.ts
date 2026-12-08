@@ -132,8 +132,10 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jorah-mormont',
   ],
   // The fifth stage's cast row (#1834): its filing children (#1837) add
-  // each lead as they file it.
-  'season-5': [],
+  // each lead as they file it. King's Landing (#1842): the queen regent,
+  // the septon who turns the Faith against her, and the young queen she
+  // schemes against.
+  'season-5': ['cersei-lannister', 'high-sparrow', 'margaery-tyrell'],
 }
 
 const { core } = sagaArchive({
