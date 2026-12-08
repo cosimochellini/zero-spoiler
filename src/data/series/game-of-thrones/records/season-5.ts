@@ -16,6 +16,12 @@ import type { ThronesSaga, ThronesVocabulary } from './saga'
  * Its `visual.art` names the season's own drawing in `../art/seasons.ts`,
  * which the home page's frame draws (#1601); the archive keeps it out until
  * the season files its first record.
+ *
+ * A book-only record's episode only orders it: it is the episode that
+ * adapts the record's gate chapter (the Game of Thrones Wiki's "In the
+ * books" lists), so 41 for Cersei II (233), 42 for Jaime II and Cersei IV
+ * (242, 243), 43 for Cersei III and V (238, 250), 44 for Cersei VI and VII
+ * (254, 258), 46 for Cersei IX (265) and 47 for Cersei X (269).
  */
 export const season5: ThronesSaga = {
   name: { it: 'Stagione 5', en: 'Season 5' },
@@ -28,6 +34,632 @@ export const season5: ThronesSaga = {
     visual: { art: 'season-5', tint: 'teal' },
   },
   dossiers: {
+    // #1842: King's Landing, Cersei's regency and the Faith.
+    // The gate texts hold what both media tell at his gates: the show's 43
+    // has Cersei meet him as the sparrows' leader, serving food to the poor;
+    // the books' 262 has him High Septon since Cersei VI (254), where she
+    // meets him and agrees to restore the Faith Militant. What he is comes as
+    // dated steps, by medium (Game of Thrones Wiki, High Sparrow and the
+    // episode pages; A Wiki of Ice and Fire, Chapters 28 and 36 and High
+    // Sparrow).
+    'high-sparrow': {
+      role: [
+        // The sparrows' leader at both gates: "High Sparrow" (episode 43),
+        // before he is High Septon, and Cersei VIII (262), where the
+        // sparrows still follow him.
+        {
+          episode: 43,
+          chapter: 262,
+          value: { it: 'Capo dei passeri', en: 'Leader of the sparrows' },
+        },
+        // Elected High Septon: the show in "Sons of the Harpy" (episode
+        // 44), through Cersei's influence; the books before his gate, in
+        // Cersei VI (254), when the sparrows force the vote. The books'
+        // step opens at the gate, 262.
+        {
+          episode: 44,
+          chapter: 262,
+          value: { it: 'Alto Septon', en: 'High Septon' },
+        },
+      ],
+      log: {
+        it: 'Guida i passeri, uomini e donne della Fede, poveri come lui, arrivati in massa ad Approdo del Re. Va scalzo e porta una veste semplice. La regina Cersei va a incontrarlo di persona.',
+        en: 'He leads the sparrows, men and women of the Faith as poor as he is, who have crowded into King’s Landing. He goes barefoot in a plain robe. Queen Cersei goes to meet him in person.',
+      },
+      status: [{ episode: 43, chapter: 262, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 43,
+          chapter: 262,
+          value: { it: 'Fede dei Sette', en: 'Faith of the Seven' },
+        },
+      ],
+    },
+    // Books only: his log is Cersei IV's (chapter 243), where Taena tells
+    // Cersei that her maid Dorcas fancies Osney Kettleblack, and Cersei
+    // promises him a white cloak and a lordship for seducing Margaery and
+    // killing Jon Snow at the Wall (A Wiki of Ice and Fire, Chapter 17).
+    'osney-kettleblack': {
+      role: {
+        it: 'Cavaliere al servizio della regina',
+        en: 'Knight in the queen’s service',
+      },
+      log: {
+        it: 'È il più giovane dei tre fratelli Kettleblack, che servono la regina Cersei a corte. La regina gli promette un posto nella Guardia reale e un titolo di lord se seduce la regina Margaery e poi va alla Barriera per uccidere Jon Snow.',
+        en: 'He is the youngest of the three Kettleblack brothers, who serve Queen Cersei at court. The queen promises him a place in the Kingsguard and a lordship if he seduces Queen Margaery and then goes to the Wall to kill Jon Snow.',
+      },
+      status: [
+        { episode: 42, chapter: 243, source: 'chapter', value: 'alive' },
+        // The Faith holds him: in Cersei X (chapter 269) the High Septon
+        // shows Cersei Osney chained and scourged in a cell below the Great
+        // Sept (Chapter 43).
+        { episode: 47, chapter: 269, source: 'chapter', value: 'imprisoned' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: { it: 'Casa Kettleblack', en: 'House Kettleblack' },
+        },
+      ],
+    },
+    // Books only: his log is Jaime II's (chapter 242), where Jaime asks
+    // Cersei about the rumour that she will name him master of ships and
+    // urges Paxter Redwyne instead (A Wiki of Ice and Fire, Chapter 16), and
+    // Cersei III's (238), where she notices him at the wedding feast and
+    // his silver hair marks him a Velaryon (Chapter 12). Cersei IV (243)
+    // seats him on her small council as grand admiral (Chapter 17).
+    'aurane-waters': {
+      role: [
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: {
+            it: 'Bastardo di Casa Velaryon, a corte',
+            en: 'Bastard of House Velaryon, at court',
+          },
+        },
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: { it: 'Grande ammiraglio', en: 'Grand admiral' },
+        },
+        // Qyburn tells the imprisoned Cersei that he has sailed off with
+        // the new dromonds, in Cersei X (chapter 269, Chapter 43).
+        {
+          episode: 47,
+          chapter: 269,
+          source: 'chapter',
+          value: {
+            it: 'Fuggito con la flotta reale',
+            en: 'Fled with the royal fleet',
+          },
+        },
+      ],
+      log: {
+        it: 'È un bastardo di Casa Velaryon, e i capelli d’argento lo fanno somigliare al principe Rhaegar. A corte si dice che la regina Cersei voglia nominarlo maestro delle navi. Jaime ne chiede conto a Cersei e le consiglia piuttosto lord Paxter Redwyne.',
+        en: 'He is a bastard of House Velaryon, and his silver hair makes him look like Prince Rhaegar. At court the rumour is that Queen Cersei means to name him master of ships. Jaime asks Cersei about it and tells her she would do better with Lord Paxter Redwyne.',
+      },
+      status: [
+        { episode: 42, chapter: 242, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: { it: 'Concilio ristretto', en: 'Small council' },
+        },
+      ],
+    },
+    // Books only: his log is Cersei IV's (chapter 243), where Cersei seats
+    // him on her small council as justiciar, her master of laws (A Wiki of
+    // Ice and Fire, Chapter 17).
+    'orton-merryweather': {
+      role: [
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: { it: 'Maestro delle leggi', en: 'Master of laws' },
+        },
+        // Cersei makes him Hand at the dinner where she breaks the Blue
+        // Bard, in Cersei IX (chapter 265, Chapter 39).
+        {
+          episode: 46,
+          chapter: 265,
+          source: 'chapter',
+          value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
+        },
+        // Qyburn tells the imprisoned Cersei that Lord Orton and Taena have
+        // fled the city, in Cersei X (chapter 269, Chapter 43).
+        {
+          episode: 47,
+          chapter: 269,
+          source: 'chapter',
+          value: {
+            it: 'Ex Primo Cavaliere, fuggito dalla corte',
+            en: 'Former Hand, fled from court',
+          },
+        },
+      ],
+      log: {
+        it: 'È un lord dell’Altopiano arrivato ad Approdo del Re con i Tyrell, e il marito di Taena Merryweather. La regina Cersei lo nomina maestro delle leggi nel nuovo concilio ristretto, dove mette uomini che crede fedeli e docili.',
+        en: 'He is a lord of the Reach who came to King’s Landing with the Tyrells, and Taena Merryweather’s husband. Queen Cersei names him master of laws on her new small council, which she fills with men she believes loyal and meek.',
+      },
+      status: [
+        { episode: 42, chapter: 243, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: { it: 'Casa Merryweather', en: 'House Merryweather' },
+        },
+      ],
+    },
+    // Books only: his log is Cersei IV's (chapter 243), where Cersei names
+    // her uncle Kevan's father-in-law her Hand (A Wiki of Ice and Fire,
+    // Chapter 17).
+    'harys-swyft': {
+      role: [
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
+        },
+        // Cersei demotes him to lord treasurer after the master of coin
+        // dies, in Cersei IX (chapter 265, Chapter 39).
+        {
+          episode: 46,
+          chapter: 265,
+          source: 'chapter',
+          value: { it: 'Tesoriere', en: 'Lord treasurer' },
+        },
+        // Qyburn tells the imprisoned Cersei that the realm is governed by
+        // Ser Harys and Pycelle, in Cersei X (chapter 269, Chapter 43).
+        {
+          episode: 47,
+          chapter: 269,
+          source: 'chapter',
+          value: {
+            it: 'Al governo del regno con Pycelle',
+            en: 'Governing the realm with Pycelle',
+          },
+        },
+      ],
+      log: {
+        it: 'È un cavaliere, padre della moglie di ser Kevan Lannister. La regina Cersei nomina ser Harys Primo Cavaliere del re nel suo nuovo concilio ristretto.',
+        en: 'He is a knight, the father of Ser Kevan Lannister’s wife. Queen Cersei names Ser Harys Hand of the King on her new small council.',
+      },
+      status: [
+        { episode: 42, chapter: 243, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: { it: 'Concilio ristretto', en: 'Small council' },
+        },
+      ],
+    },
+    // Books only: his log is Cersei II's (chapter 233), where Cersei tells
+    // Mace Tyrell that Lord Gyles has already accepted the post of master
+    // of coin, then rides back to the Red Keep with him and asks him (A Wiki
+    // of Ice and Fire, Chapter 7; Ice and Fire Wiki, Gyles Rosby). The log
+    // names Gyles in both sentences, so neither reads as Mace.
+    'gyles-rosby': {
+      role: { it: 'Maestro del conio', en: 'Master of coin' },
+      log: {
+        it: 'È un vecchio lord malato. Ai funerali di lord Tywin la regina Cersei dice a Mace Tyrell che lord Gyles ha già accettato il posto di maestro del conio, prima ancora di aver offerto il posto a Gyles. Sulla via del ritorno alla Fortezza Rossa la regina offre il posto a Gyles, e Gyles accetta.',
+        en: 'He is an old and sickly lord. At Lord Tywin’s funeral Queen Cersei tells Mace Tyrell that Lord Gyles has already accepted the post of master of coin, before she has even offered Gyles the post. On the way back to the Red Keep the queen offers Gyles the post, and Gyles accepts.',
+      },
+      status: [
+        { episode: 41, chapter: 233, source: 'chapter', value: 'alive' },
+        // Pycelle warns that he may not live long in Cersei VIII (262);
+        // Cersei IX (chapter 265) opens with Cersei blaming Pycelle for his
+        // death (Chapters 36 and 39).
+        { episode: 46, chapter: 265, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 41,
+          chapter: 233,
+          source: 'chapter',
+          value: { it: 'Concilio ristretto', en: 'Small council' },
+        },
+      ],
+    },
+    // Books only: her log is Cersei V's (chapter 250), where she and her
+    // husband, Balman Byrch, are Cersei's dinner guests (A Wiki of Ice and
+    // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
+    // funeral, but its synopsis only narrates her (owner check).
+    'falyse-stokeworth': {
+      role: {
+        it: 'Figlia maggiore di lady Tanda Stokeworth',
+        en: 'Elder daughter of Lady Tanda Stokeworth',
+      },
+      log: {
+        it: 'Cena dalla regina Cersei con il marito, Balman Byrch, e porta la notizia che la madre di Falyse, lady Tanda, è caduta da cavallo e si è rotta l’anca. Racconta che lungo la strada il pupillo di lord Gyles Rosby ha negato loro ospitalità e che hanno incontrato dei briganti. La regina lascia capire di temere che Bronn nasconda Tyrion o raduni spade per Tyrion.',
+        en: 'Falyse dines at Queen Cersei’s table with Balman Byrch, her husband, and brings word that Falyse’s mother, Lady Tanda, has fallen from a horse and broken a hip. Falyse tells how Lord Gyles Rosby’s ward refused them hospitality on the road and how ruffians met them. The queen lets the couple see that the queen fears Bronn is hiding Tyrion or gathering swords for Tyrion.',
+      },
+      status: [
+        { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
+        // She flees to Cersei after her husband's death, and Cersei hands her
+        // to Qyburn for the black cells, in Cersei VII (chapter 258,
+        // Chapter 32). Her death is told only in an appendix of A Dance with
+        // Dragons, so no step tells it.
+        { episode: 44, chapter: 258, source: 'chapter', value: 'imprisoned' },
+      ],
+      affiliation: [
+        {
+          episode: 43,
+          chapter: 250,
+          source: 'chapter',
+          value: { it: 'Casa Stokeworth', en: 'House Stokeworth' },
+        },
+      ],
+    },
+    // Books only: his log is Cersei V's (chapter 250), where he and Falyse
+    // dine with Cersei and he takes her hint about Bronn (A Wiki of Ice and
+    // Fire, Chapter 24; Lollys Stokeworth, for Bronn's marriage).
+    'balman-byrch': {
+      role: { it: 'Cavaliere', en: 'Knight' },
+      log: {
+        it: 'È il marito di Falyse Stokeworth. Cena con la moglie dalla regina Cersei. La regina lascia capire di temere che Bronn, marito della sorella di Falyse, nasconda Tyrion o raduni spade per Tyrion. Balman dice a Cersei di non preoccuparsi: a Bronn penserà Balman stesso.',
+        en: 'He is Falyse Stokeworth’s husband. Balman dines with Falyse at Queen Cersei’s table, and the queen lets the couple see that the queen fears Bronn, the husband of Falyse’s sister, is hiding Tyrion or gathering swords for Tyrion. Balman tells Cersei not to worry: Balman will deal with Bronn.',
+      },
+      status: [
+        { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
+        // Bronn kills him in single combat, as Falyse tells Cersei in
+        // Cersei VII (chapter 258, Chapter 32).
+        { episode: 44, chapter: 258, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 43,
+          chapter: 250,
+          source: 'chapter',
+          value: { it: 'Casa Byrch', en: 'House Byrch' },
+        },
+      ],
+    },
+    // Books only: his log is Cersei IX's (chapter 265), where Cersei has the
+    // Merryweathers bring him to dinner, accuses him of bedding Margaery and
+    // has Qyburn break him in the black cells (A Wiki of Ice and Fire,
+    // Chapter 39). He opens a prisoner, taken at his gate.
+    'blue-bard': {
+      role: { it: 'Cantore', en: 'Singer' },
+      log: {
+        it: 'Suona per la regina Margaery e le sue dame, che lo preferiscono agli altri cantori. La regina Cersei lo fa venire a cena e lo accusa di essere andato a letto con Margaery. Lui nega, finché Qyburn, nelle celle nere, non lo costringe a dire quello che Cersei vuole.',
+        en: 'He plays for Queen Margaery and her ladies, who prefer him to the other singers. Queen Cersei has him brought to dinner and accuses him of lying with Margaery. He denies it until Qyburn, in the black cells, makes him say what Cersei wants.',
+      },
+      status: [
+        { episode: 46, chapter: 265, source: 'chapter', value: 'imprisoned' },
+      ],
+      affiliation: [
+        {
+          episode: 46,
+          chapter: 265,
+          source: 'chapter',
+          value: { it: 'Nessuna casata', en: 'No house' },
+        },
+      ],
+    },
+    // #1843: Dorne. A books-only record's episode only orders it: the one
+    // that adapts its gate chapter (the Game of Thrones Wiki's "In the
+    // books" lists), so 42 for The Captain of Guards (228) and 46 for The
+    // Queenmaker (247). The show-only Trystane's chapter orders him the same
+    // way, by The Queenmaker, which "Unbowed, Unbent, Unbroken" adapts.
+    'doran-martell': {
+      role: { it: 'Principe di Dorne', en: 'Prince of Dorne' },
+      log: {
+        it: 'La gotta gli ha tolto l’uso delle gambe. Non vuole la guerra per la morte del fratello Oberyn, ucciso in un processo per singolar tenzone: per la legge non è un omicidio. Chi era più vicino a Oberyn vuole vendetta sui Lannister, e Doran la nega.',
+        en: 'Gout has taken the use of his legs. He will not go to war over the death of his brother Oberyn, who was killed in a trial by combat: by law, that is no murder. Those closest to Oberyn want vengeance on the Lannisters, and Doran refuses them.',
+      },
+      status: [{ episode: 44, chapter: 228, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 44,
+          chapter: 228,
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    'areo-hotah': {
+      role: {
+        it: 'Capitano delle guardie del principe Doran',
+        en: 'Captain of Prince Doran’s guards',
+      },
+      log: {
+        it: 'Areo sta sempre accanto al principe Doran Martell e porta un’ascia dal lungo manico. Sbarra la strada a chi il principe non vuole vedere, finché il principe non gli dice di lasciarlo passare.',
+        en: 'He stands at Prince Doran Martell’s side, armed with a longaxe. He bars the way to anyone the prince does not wish to see, until the prince tells him to let them pass.',
+      },
+      status: [{ episode: 46, chapter: 228, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 46,
+          chapter: 228,
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    // Show only: his log is "Unbowed, Unbent, Unbroken"'s (episode 46).
+    'trystane-martell': {
+      role: [
+        {
+          episode: 46,
+          chapter: 247,
+          source: 'episode',
+          value: {
+            it: 'Figlio del principe Doran, promesso sposo di Myrcella',
+            en: 'Prince Doran’s son, betrothed to Myrcella',
+          },
+        },
+        // Prince Doran sends him to King's Landing with Myrcella, to take
+        // his uncle Oberyn's seat on the small council: "The Dance of
+        // Dragons" (episode 49). The books' scene is The Watcher of A Dance
+        // with Dragons (site chapter 310), which only orders it.
+        {
+          episode: 49,
+          chapter: 310,
+          source: 'episode',
+          value: {
+            it: 'In viaggio verso Approdo del Re, atteso nel concilio ristretto',
+            en: 'Bound for King’s Landing and a seat on the small council',
+          },
+        },
+      ],
+      log: {
+        it: 'Passeggia nei Giardini dell’Acqua con la principessa Myrcella, la sua promessa sposa. Jaime Lannister e Bronn arrivano a prenderla vestiti da soldati dorniani, con le vesti macchiate di sangue. Trystane mette mano alla spada, e Bronn stende il principe.',
+        en: 'He walks the Water Gardens with Princess Myrcella, his betrothed. Jaime Lannister and Bronn come for her dressed as Dornish soldiers, in bloodstained robes. Trystane reaches for his sword, and Bronn knocks the prince down.',
+      },
+      status: [
+        { episode: 46, chapter: 247, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 46,
+          chapter: 247,
+          source: 'episode',
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    'obara-sand': {
+      role: {
+        it: 'Figlia bastarda maggiore di Oberyn Martell',
+        en: 'Oberyn Martell’s eldest bastard daughter',
+      },
+      log: {
+        it: 'È la prima delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Vuole la guerra contro i Lannister per vendicare il padre, e non ha pazienza per la prudenza dello zio, il principe Doran.',
+        en: 'She is the first of Oberyn Martell’s bastard daughters, the Sand Snakes. She wants war on the Lannisters to avenge her father, and has no patience for the caution of her uncle, Prince Doran.',
+      },
+      status: [
+        { episode: 44, chapter: 228, value: 'alive' },
+        // Prince Doran has her locked up. The show's Areo Hotah takes her
+        // into custody after the fight in the Water Gardens, "Unbowed,
+        // Unbent, Unbroken" (episode 46); the books' Doran has the three
+        // eldest Sand Snakes shut in the Spear Tower at the end of her own
+        // gate chapter, The Captain of Guards (228).
+        { episode: 46, chapter: 228, value: 'imprisoned' },
+        // Free again: brought before Prince Doran in the courtyard with
+        // Ellaria, who swears allegiance to him, and pardoned with her, "The
+        // Dance of Dragons" (episode 49). The books release the Sand Snakes
+        // in The Watcher of A Dance with Dragons (site chapter 310), so that
+        // later pin stands (#852) and nothing of it is told before then.
+        { episode: 49, chapter: 310, value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 44,
+          chapter: 228,
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    // Books only: The Captain of Guards (228). The Spear Tower holds her
+    // from the end of that chapter, so her status opens there. Doran has
+    // her released with Obara, Tyene and Arianne in The Watcher of A Dance
+    // with Dragons (site chapter 310; A Wiki of Ice and Fire, Nymeria
+    // Sand), a later threshold kept (#852); episode 49 only orders it.
+    'nymeria-sand': {
+      role: {
+        it: 'Figlia bastarda di Oberyn Martell',
+        en: 'Bastard daughter of Oberyn Martell',
+      },
+      log: {
+        it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie, e la chiamano lady Nym. Per vendicare il padre non vuole eserciti: le bastano quattro vite, lord Tywin, la regina Cersei, ser Jaime e re Tommen.',
+        en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes, and is called Lady Nym. To avenge her father she wants no armies: four lives will do, Lord Tywin, Queen Cersei, Ser Jaime and King Tommen.',
+      },
+      status: [
+        { episode: 42, chapter: 228, source: 'chapter', value: 'imprisoned' },
+        { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 228,
+          source: 'chapter',
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    // Books only, as Nymeria above, released with her at 310.
+    'tyene-sand': {
+      role: {
+        it: 'Figlia bastarda di Oberyn Martell',
+        en: 'Bastard daughter of Oberyn Martell',
+      },
+      log: {
+        it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al principe Trystane, figlio di Doran, e di incoronare Myrcella regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
+        en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son Trystane and crown Myrcella queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
+      },
+      status: [
+        { episode: 42, chapter: 228, source: 'chapter', value: 'imprisoned' },
+        { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 228,
+          source: 'chapter',
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    // Books only: The Captain of Guards (228), then her plot in The Soiled
+    // Knight (239), The Queenmaker (247) and The Princess in the Tower
+    // (266).
+    'arianne-martell': {
+      role: [
+        {
+          episode: 42,
+          chapter: 228,
+          source: 'chapter',
+          value: { it: 'Principessa di Dorne', en: 'Princess of Dorne' },
+        },
+        // Her father tells her that Dorne will be hers when he dies, The
+        // Princess in the Tower (266). Episode 49 only orders it.
+        {
+          episode: 49,
+          chapter: 266,
+          source: 'chapter',
+          value: { it: 'Erede del principe Doran', en: 'Prince Doran’s heir' },
+        },
+      ],
+      log: {
+        it: 'È la figlia maggiore del principe Doran Martell. Accoglie il padre nel Palazzo Vecchio di Lancia del Sole quando Doran torna dai Giardini dell’Acqua, e gli dice che la cugina Tyene aspetta il principe.',
+        en: 'She is Prince Doran Martell’s eldest child. She greets her father at the Old Palace of Sunspear on his return from the Water Gardens, and tells him that her cousin Tyene is waiting for him.',
+      },
+      status: [
+        { episode: 42, chapter: 228, source: 'chapter', value: 'alive' },
+        // Areo Hotah's men take her on the Greenblood, The Queenmaker
+        // (247), and her father keeps her in the Spear Tower through The
+        // Princess in the Tower (266). Doran has her released with Obara,
+        // Nym and Tyene in The Watcher of A Dance with Dragons (site chapter
+        // 310; A Wiki of Ice and Fire, Nymeria Sand, citing ADWD 38), so that
+        // later pin stands (#852). Episode 49, which adapts it, only orders
+        // it.
+        { episode: 46, chapter: 247, source: 'chapter', value: 'captured' },
+        { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 228,
+          source: 'chapter',
+          value: { it: 'Casa Martell', en: 'House Martell' },
+        },
+      ],
+    },
+    // Books only: The Queenmaker (247).
+    'gerold-dayne': {
+      role: {
+        it: 'Cavaliere di Alto Eremo, detto Stella Nera',
+        en: 'Knight of High Hermitage, called Darkstar',
+      },
+      log: {
+        it: 'È un cavaliere di Casa Dayne, cugino del celebre ser Arthur Dayne. Gerold si unisce al piano della principessa Arianne per incoronare la principessa Myrcella, ma dice ad Arianne che non andrà come Arianne spera. Quando gli uomini di Areo Hotah tendono la trappola sul Sangue Verde, Gerold fugge.',
+        en: 'He is a knight of House Dayne, a cousin of the famous Ser Arthur Dayne. Gerold joins Princess Arianne’s plan to crown Princess Myrcella, but tells Arianne it will not go as Arianne hopes. When Areo Hotah’s men spring their trap on the Greenblood, Gerold escapes.',
+      },
+      status: [
+        { episode: 46, chapter: 247, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 46,
+          chapter: 247,
+          source: 'chapter',
+          value: {
+            it: 'Casa Dayne di Alto Eremo',
+            en: 'House Dayne of High Hermitage',
+          },
+        },
+      ],
+    },
+    // #1844: Braavos, Arya at the temple of the Many-Faced God.
+    // Books only: her log is Arya II's (chapter 248), where the old priest
+    // makes Arya a novice and tells her and the waif to teach each other
+    // their languages; the waif teaches Arya to read a lie on a face, and
+    // the priest tells Arya that the girl is a grown woman who has given
+    // her life to the god (A Wiki of Ice and Fire, Chapter 22 and Waif).
+    'waif': {
+      role: {
+        it: 'Serva del Dio dei Mille Volti',
+        en: 'Servant of the Many-Faced God',
+      },
+      log: {
+        it: 'Serve nel tempio di Braavos dove Arya viene accolta. L’Orfana sembra una bambina pallida, ma il vecchio sacerdote del tempio dice ad Arya che l’Orfana è una donna adulta, che ha dato al dio tutta la propria vita. L’Orfana e Arya si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
+        en: 'She serves in the temple in Braavos where Arya is taken in. The waif looks like a pale little girl, but the temple’s old priest tells Arya that the waif is a grown woman who has spent a lifetime serving the god. The waif and Arya teach each other their languages, and the waif teaches Arya to read a lie on a face.',
+      },
+      status: [
+        { episode: 43, chapter: 248, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 43,
+          chapter: 248,
+          source: 'chapter',
+          value: { it: 'Uomini senza volto', en: 'Faceless Men' },
+        },
+      ],
+    },
+    // Books only: his log is Arya I's (chapter 232), where his ship brings
+    // Arya under the Titan into Braavos, the captain and his crew have her
+    // learn their names, and he has his elder son, Yorko, row her ashore
+    // before the customs men come aboard (A Wiki of Ice and Fire, Chapter 6;
+    // Ice and Fire Wiki, Ternesio Terys).
+    'ternesio-terys': {
+      role: {
+        it: 'Capitano di una nave mercantile di Braavos',
+        en: 'Captain of a Braavosi trading ship',
+      },
+      log: {
+        it: 'Comanda la nave che porta Arya a Braavos, la città da cui viene il capitano. Il capitano e i suoi marinai vogliono che Arya impari i loro nomi. Prima che salgano a bordo gli uomini della dogana, il capitano fa portare Arya a terra in barca dal proprio figlio maggiore.',
+        en: 'He commands the ship that carries Arya to Braavos, his home city. He and his sailors want Arya to learn their names. Before the customs men come aboard, the captain has his elder son row Arya ashore.',
+      },
+      status: [
+        { episode: 42, chapter: 232, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 232,
+          source: 'chapter',
+          value: { it: 'Nessuna casata', en: 'No house' },
+        },
+      ],
+    },
+    // Both media, different men under one name, so every text says only
+    // what both tell: Arya, under another name, meets him while she sells
+    // shellfish. The show's is a brothel's doorman who tries to send her
+    // away ("The Dance of Dragons", episode 49; Game of Thrones Wiki,
+    // Brusco); the books' a fishmonger she sells for and lodges with (Cat
+    // of the Canals, chapter 260; A Wiki of Ice and Fire, Chapter 34 and
+    // Brusco). A card's first role is shared by both media, so the role
+    // names neither trade.
+    'brusco': {
+      role: { it: 'Uomo di Braavos', en: 'Man of Braavos' },
+      log: {
+        it: 'Vive a Braavos. Arya, che in città si fa chiamare con un altro nome, lo incontra mentre vende molluschi per le strade.',
+        en: 'He lives in Braavos. Arya, who goes by another name in the city, meets him while she sells shellfish in the streets.',
+      },
+      status: [{ episode: 49, chapter: 260, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 49,
+          chapter: 260,
+          value: { it: 'Nessuna casata', en: 'No house' },
+        },
+      ],
+    },
     // #1846: Winterfell, the Boltons' household and Sansa as Alayne.
     // Both media. Every text says only what both tell at their gates: she is
     // Lord Walder Frey's granddaughter, and Roose chose her because Lord
@@ -85,6 +717,392 @@ export const season5: ThronesSaga = {
     },
   },
   entries: [
+    // #1842: King's Landing.
+    // Show: "High Sparrow" (episode 43), where the High Septon names him
+    // aloud as "the High Sparrow" when he demands that the small council
+    // execute the sparrows' leader (Game of Thrones Wiki, the episode and High Sparrow,
+    // where he finds the name humorous). Books: A Wiki of Ice and Fire cites
+    // Cersei VIII (Chapter 36, site 262) for the name, given him by the fool
+    // Moon Boy; he first appears as the new High Septon in Cersei VI (254),
+    // and Jaime IV (256), Cersei VII (258) and Jaime V (259) list him as
+    // mentioned (owner checks: whether 262 says the name in speech, and
+    // whether 256, 258 or 259 already does). Brienne I
+    // (230) has an unnamed septon of the sparrows on the Rosby road.
+    {
+      id: 'high-sparrow',
+      kind: 'character',
+      revealedAtEpisode: 43,
+      revealedAtChapter: 262,
+      name: { it: 'Alto Passero', en: 'High Sparrow' },
+      summary: {
+        it: 'Un uomo di fede scalzo a capo dei passeri, i fedeli poveri arrivati in massa ad Approdo del Re.',
+        en: 'A barefoot man of the Faith who leads the sparrows, the poor faithful who have crowded into King’s Landing.',
+      },
+      visual: { art: 'high-sparrow', tint: 'ivory' },
+    },
+    // Books: Cersei IV (site chapter 243), Taena tells Cersei that Dorcas
+    // fancies Osney Kettleblack, and Cersei sends for him (A Wiki of Ice and
+    // Fire, Chapter 17). Cersei I (229) has him with his brothers in the
+    // Tower of the Hand, named in the synopsis only (owner check). The show
+    // has no Osney; episode 42 only orders him.
+    {
+      id: 'osney-kettleblack',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 243,
+      name: { it: 'Osney Kettleblack', en: 'Osney Kettleblack' },
+      summary: {
+        it: 'Il più giovane dei fratelli Kettleblack, cavaliere al servizio della regina.',
+        en: 'The youngest of the Kettleblack brothers, a knight in the queen’s service.',
+      },
+      visual: { art: 'osney-kettleblack', tint: 'ocher' },
+    },
+    // Books: Jaime II (site chapter 242), Jaime asks Cersei about the
+    // rumour that she plans to name Aurane Waters her master of ships (A
+    // Wiki of Ice and Fire, Chapter 16). Cersei III (238) names him only in
+    // Cersei's thoughts at the wedding feast (owner check). Cersei IV (243)
+    // seats him as grand admiral, a role step. The show has no Aurane;
+    // episode 42 only orders him.
+    {
+      id: 'aurane-waters',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 242,
+      name: { it: 'Aurane Waters', en: 'Aurane Waters' },
+      summary: {
+        it: 'Un bastardo di Casa Velaryon a cui, si dice, la regina vuole affidare le navi.',
+        en: 'A bastard of House Velaryon to whom, the rumour goes, the queen means to give her ships.',
+      },
+      visual: { art: 'aurane-waters', tint: 'azure' },
+    },
+    // Books: Cersei IV (site chapter 243), the small council where Cersei
+    // seats him as justiciar (A Wiki of Ice and Fire, Chapter 17). Jaime II
+    // (242) has Cersei say she may make Taena's husband Hand (owner check).
+    // The show has no Orton; episode 42 only orders him.
+    {
+      id: 'orton-merryweather',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 243,
+      name: { it: 'Orton Merryweather', en: 'Orton Merryweather' },
+      summary: {
+        it: 'Un lord dell’Altopiano, marito di Taena Merryweather. La regina lo mette nel concilio ristretto.',
+        en: 'A lord of the Reach, Taena Merryweather’s husband, whom the queen seats on the small council.',
+      },
+      visual: { art: 'orton-merryweather', tint: 'yellow' },
+    },
+    // Books: Cersei IV (site chapter 243), the small council where he sits
+    // as Cersei's Hand (A Wiki of Ice and Fire, Chapter 17). Stage 2 omitted
+    // him as background at Harrenhal. The show has no Harys; episode 42 only
+    // orders him. Italian: the heading of Italian Wikipedia's section,
+    // "Harys Swift".
+    {
+      id: 'harys-swyft',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 243,
+      name: { it: 'Harys Swift', en: 'Harys Swyft' },
+      summary: {
+        it: 'Un cavaliere, suocero di Kevan Lannister. La regina nomina ser Harys Primo Cavaliere del re.',
+        en: 'A knight, Kevan Lannister’s father-in-law, whom the queen names Hand of the King.',
+      },
+      visual: { art: 'harys-swyft', tint: 'sand' },
+    },
+    // Books: Cersei II (site chapter 233), Cersei tells Mace that Gyles
+    // Rosby has accepted the post, then asks him on the ride back (A Wiki of
+    // Ice and Fire, Chapter 7). Stages 2 to 4 omitted him as background. The
+    // show has no Gyles; episode 41 only orders him.
+    {
+      id: 'gyles-rosby',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 41,
+      revealedAtChapter: 233,
+      name: { it: 'Gyles Rosby', en: 'Gyles Rosby' },
+      summary: {
+        it: 'Un vecchio lord malato che la regina nomina maestro del conio.',
+        en: 'An old and sickly lord whom the queen names master of coin.',
+      },
+      visual: { art: 'gyles-rosby', tint: 'lavender' },
+    },
+    // Books: Cersei V (site chapter 250), Cersei's dinner guests are
+    // "Falyse Stokeworth and her husband, Balman Byrch" (A Wiki of Ice and
+    // Fire, Chapter 24). Cersei II (233) has her speak first at Tywin's
+    // funeral, but its synopsis only narrates her (owner check: whether the
+    // chapter names her in speech). Stage 2 omitted her as background. The
+    // show has no Falyse; episode 43 only orders her.
+    {
+      id: 'falyse-stokeworth',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 43,
+      revealedAtChapter: 250,
+      name: { it: 'Falyse Stokeworth', en: 'Falyse Stokeworth' },
+      summary: {
+        it: 'La figlia maggiore di lady Tanda Stokeworth.',
+        en: 'Lady Tanda Stokeworth’s elder daughter.',
+      },
+      visual: { art: 'falyse-stokeworth', tint: 'green' },
+    },
+    // Books: Cersei V (site chapter 250), Cersei's dinner guests are
+    // Falyse and her husband, Balman Byrch (A Wiki of Ice and Fire,
+    // Chapter 24). Cersei II (233) lists him as appearing with no scene of
+    // his own (owner check). The show has no Balman; episode 43 only orders
+    // him.
+    {
+      id: 'balman-byrch',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 43,
+      revealedAtChapter: 250,
+      name: { it: 'Balman Byrch', en: 'Balman Byrch' },
+      summary: {
+        it: 'Un cavaliere, marito di Falyse Stokeworth.',
+        en: 'A knight, Falyse Stokeworth’s husband.',
+      },
+      visual: { art: 'balman-byrch', tint: 'orange' },
+    },
+    // Books: Cersei IX (site chapter 265), Cersei asks Taena and her husband
+    // to bring the Blue Bard to dinner (A Wiki of Ice and Fire, Chapter 39).
+    // Cersei III (238) and VI (254) list him as appearing with no scene of
+    // his own (owner checks). The show's singer stand-in, as the episode page
+    // has it, is Olyvar; episode 46 only orders him.
+    {
+      id: 'blue-bard',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 46,
+      revealedAtChapter: 265,
+      name: { it: 'Bardo Blu', en: 'Blue Bard' },
+      summary: {
+        it: 'Un cantore di corte, tra i preferiti della regina Margaery.',
+        en: 'A singer at court, one of Queen Margaery’s favourites.',
+      },
+      visual: { art: 'blue-bard', tint: 'blue' },
+    },
+    // #1843: Dorne.
+    // Show: "Sons of the Harpy" (episode 44), where Ellaria tells the Sand
+    // Snakes that "Prince Doran will weep for your father, but nothing else"
+    // (the episode page's quotes). He first appears in "The House of Black
+    // and White" (42), where the lines quoted call him only "the Prince"
+    // (owner check). Books: The Captain of Guards (site chapter 228), where
+    // Obara, Nym and Tyene each confront him (A Wiki of Ice and Fire,
+    // Chapter 2); the line that names him is not quoted on the page.
+    {
+      id: 'doran-martell',
+      kind: 'character',
+      revealedAtEpisode: 44,
+      revealedAtChapter: 228,
+      nameSaidAt: 31,
+      name: { it: 'Doran Martell', en: 'Doran Martell' },
+      summary: {
+        it: 'Il principe di Dorne, fratello maggiore di Oberyn Martell, costretto dalla gotta a non camminare.',
+        en: 'The Prince of Dorne, Oberyn Martell’s elder brother, whom gout keeps from walking.',
+      },
+      visual: { art: 'doran-martell', tint: 'orange' },
+    },
+    // Show: "Unbowed, Unbent, Unbroken" (episode 46), where Prince Doran
+    // asks Areo whether he still remembers how to use his longaxe (the
+    // episode page's synopsis; the line is not quoted). He first appears in
+    // "The House of Black and White" (42), barring Ellaria's way (owner
+    // check). Books: The Captain of Guards (228), his own chapter, where he
+    // bars Obara from the prince (A Wiki of Ice and Fire, Chapter 2).
+    {
+      id: 'areo-hotah',
+      kind: 'character',
+      revealedAtEpisode: 46,
+      revealedAtChapter: 228,
+      name: { it: 'Areo Hotah', en: 'Areo Hotah' },
+      summary: {
+        it: 'Il capitano delle guardie del principe Doran Martell. Porta un’ascia dal lungo manico.',
+        en: 'The captain of Prince Doran Martell’s guards, armed with a longaxe.',
+      },
+      visual: { art: 'areo-hotah', tint: 'ocher' },
+    },
+    // Show only: "Unbowed, Unbent, Unbroken" (episode 46), where he
+    // introduces himself to Jaime and Bronn in the Water Gardens (Game of
+    // Thrones Wiki, Trystane Martell); "The Dance of Dragons" (49) has
+    // Doran say "my son, Prince Trystane" (quoted). He walks with Myrcella
+    // in "The House of Black and White" (42), unnamed in the lines quoted
+    // (owner check). A Feast for Crows only mentions him; chapter 247 only
+    // orders him.
+    {
+      id: 'trystane-martell',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 46,
+      revealedAtChapter: 247,
+      name: { it: 'Trystane Martell', en: 'Trystane Martell' },
+      summary: {
+        it: 'Il figlio del principe Doran Martell, promesso sposo della principessa Myrcella.',
+        en: 'Prince Doran Martell’s son, betrothed to Princess Myrcella.',
+      },
+      visual: { art: 'trystane-martell', tint: 'yellow' },
+    },
+    // Show: "Sons of the Harpy" (episode 44), where Ellaria asks "Obara?"
+    // whether she is with her (the episode page's quotes). Books: The
+    // Captain of Guards (228), where Nymeria tells Doran that "Obara would
+    // make Oldtown our father's funeral pyre" (A Wiki of Ice and Fire,
+    // Nymeria Sand, quotes, citing Chapter 2; the page is in the shared
+    // Firecrawl cache). The chapter's own synopsis quotes no line that
+    // names her.
+    {
+      id: 'obara-sand',
+      kind: 'character',
+      revealedAtEpisode: 44,
+      revealedAtChapter: 228,
+      name: { it: 'Obara Sand', en: 'Obara Sand' },
+      summary: {
+        it: 'La prima delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie.',
+        en: 'The first of Oberyn Martell’s bastard daughters, the Sand Snakes.',
+      },
+      visual: { art: 'obara-sand', tint: 'vermilion' },
+    },
+    // Books only: The Captain of Guards (228), where she meets Doran on the
+    // road to Sunspear; the synopsis calls her Lady Nym, and the lines
+    // quoted on the pages read do not say her name (owner check). The show
+    // calls her "Nym" in "Sons of the Harpy" (44) and later; a short name
+    // is not the record's name, so the show side waits (owner check).
+    // Episode 42, which adapts the chapter, only orders her.
+    {
+      id: 'nymeria-sand',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 228,
+      name: { it: 'Nymeria Sand', en: 'Nymeria Sand' },
+      summary: {
+        it: 'Una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie, detta lady Nym.',
+        en: 'One of Oberyn Martell’s bastard daughters, the Sand Snakes, called Lady Nym.',
+      },
+      visual: { art: 'nymeria-sand', tint: 'violet' },
+    },
+    // Books only: The Captain of Guards (228), where Arianne tells her
+    // father that Tyene Sand awaits him in the throne room (A Wiki of Ice
+    // and Fire, Chapter 2; the line is not quoted). The show has her from
+    // "Sons of the Harpy" (44), but no line read says her name in season 5
+    // (owner check). Episode 42 only orders her.
+    {
+      id: 'tyene-sand',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 228,
+      name: { it: 'Tyene Sand', en: 'Tyene Sand' },
+      summary: {
+        it: 'Una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie.',
+        en: 'One of Oberyn Martell’s bastard daughters, the Sand Snakes.',
+      },
+      visual: { art: 'tyene-sand', tint: 'pink' },
+    },
+    // Books only: The Captain of Guards (228), where Princess Arianne
+    // greets her father at the Old Palace (A Wiki of Ice and Fire, Chapter
+    // 2; the line that names her is not quoted). The Soiled Knight (239)
+    // has her with Arys Oakheart. The show has no Arianne; episode 42 only
+    // orders her.
+    {
+      id: 'arianne-martell',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 228,
+      name: { it: 'Arianne Martell', en: 'Arianne Martell' },
+      summary: {
+        it: 'La figlia maggiore del principe Doran Martell, principessa di Dorne.',
+        en: 'Prince Doran Martell’s eldest child, a princess of Dorne.',
+      },
+      visual: { art: 'arianne-martell', tint: 'magenta' },
+    },
+    // Books only: The Queenmaker (247), where Arianne introduces Myrcella
+    // to her companions and Myrcella thinks of Arthur Dayne on meeting him
+    // (A Wiki of Ice and Fire, Chapter 21; the line is not quoted). The
+    // show has no Darkstar; episode 46 only orders him.
+    {
+      id: 'gerold-dayne',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 46,
+      revealedAtChapter: 247,
+      name: { it: 'Gerold Dayne', en: 'Gerold Dayne' },
+      summary: {
+        it: 'Un cavaliere di Casa Dayne di Alto Eremo detto Stella Nera, tra i compagni della principessa Arianne.',
+        en: 'A knight of House Dayne of High Hermitage called Darkstar, one of Princess Arianne’s companions.',
+      },
+      visual: { art: 'gerold-dayne', tint: 'blue' },
+    },
+    // #1844: Braavos.
+    // Books: Arya II (site chapter 248), the old priest tells Arya of "The
+    // one you call waif" (A Wiki of Ice and Fire, Waif, quotes, citing
+    // Chapter 22).
+    // Arya I (232) has her appear, named only in Arya's narration (owner
+    // check). The show's acolyte (from "High Sparrow", episode 43) is never
+    // called the waif aloud on the pages read, so the record is the books'
+    // alone; episode 43, which adapts Arya II, only orders it. Italian:
+    // "L'Orfana", Italian Wikipedia's cast table for the show; the Mondadori
+    // form is not checked.
+    {
+      id: 'waif',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 43,
+      revealedAtChapter: 248,
+      name: { it: 'Orfana', en: 'Waif' },
+      summary: {
+        it: 'Una ragazza pallida che serve nel tempio di Braavos dove Arya viene accolta.',
+        en: 'A pale girl who serves in the temple in Braavos where Arya is taken in.',
+      },
+      visual: { art: 'waif', tint: 'ivory' },
+    },
+    // Books: Arya I (site chapter 232), the captain makes sure Arya knows
+    // his name before she goes ashore (Ice and Fire Wiki, Ternesio Terys; A
+    // Wiki of Ice and Fire, Chapter 6: the sailors and the captain try to
+    // get her to learn their names). The line is not quoted (owner check).
+    // Stage 4 left him pending from Arya XIII (218), where the synopsis calls
+    // him the captain. The show's captain ("The Children", 40; "The House of
+    // Black and White", 42) is never named aloud on the pages read, so the
+    // record is the books' alone; episode 42, which adapts Arya I, only
+    // orders it.
+    {
+      id: 'ternesio-terys',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 232,
+      name: { it: 'Ternesio Terys', en: 'Ternesio Terys' },
+      summary: {
+        it: 'Il capitano braavosiano che porta Arya a Braavos.',
+        en: 'The Braavosi captain who carries Arya to his home city.',
+      },
+      visual: { art: 'ternesio-terys', tint: 'azure' },
+    },
+    // Show: "The Dance of Dragons" (episode 49), Lhara: "Oh, let her in,
+    // Brusco, I'm hungry" (Game of Thrones Wiki, Lhara, quoted).
+    // Books: Cat of the Canals (site chapter 260), his first appearance: Arya
+    // sells his shellfish and sleeps with his daughters (A Wiki of Ice and
+    // Fire, Chapter 34). Arya II (248) names him aloud before he appears,
+    // when the old priest tells Arya to find a fishmonger named Brusco; the
+    // gate is his first appearance after it, as Doran's is after his name is
+    // said in season 4 (owner check: whether 260 says the name aloud, or
+    // 248 should be the gate). Episode 49 adapts A Dance with Dragons'
+    // chapters for Arya, far from 260, so the pair vouches for no chapter
+    // table row.
+    {
+      id: 'brusco',
+      kind: 'character',
+      revealedAtEpisode: 49,
+      revealedAtChapter: 260,
+      unanchored: true,
+      name: { it: 'Brusco', en: 'Brusco' },
+      summary: {
+        it: 'Un uomo di Braavos che Arya incontra mentre vende molluschi per la città.',
+        en: 'A man of Braavos whom Arya meets while she sells shellfish in the city.',
+      },
+      visual: { art: 'brusco', tint: 'sand' },
+    },
     // #1846: Winterfell.
     // Show: "Kill the Boy" (episode 45), Roose at dinner: "Walda and I have
     // some good news as well" (Game of Thrones Wiki, the episode's quotes).

@@ -4754,5 +4754,28 @@
     }
   },
   "omitted": {},
-  "pending": { "walda-frey": "#1862", "lothor-brune": "#1862" }
+  "pending": {
+    "high-sparrow": "#1858",
+    "osney-kettleblack": "#1858",
+    "aurane-waters": "#1858",
+    "orton-merryweather": "#1858",
+    "harys-swyft": "#1858",
+    "gyles-rosby": "#1858",
+    "falyse-stokeworth": "#1858",
+    "balman-byrch": "#1858",
+    "blue-bard": "#1858",
+    "doran-martell": "#1859",
+    "areo-hotah": "#1859",
+    "trystane-martell": "#1859",
+    "obara-sand": "#1859",
+    "nymeria-sand": "#1859",
+    "tyene-sand": "#1859",
+    "arianne-martell": "#1859",
+    "gerold-dayne": "#1859",
+    "waif": "#1860",
+    "ternesio-terys": "#1860",
+    "brusco": "#1860",
+    "walda-frey": "#1862",
+    "lothor-brune": "#1862"
+  }
 }

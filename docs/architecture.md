@@ -516,7 +516,24 @@ chapter 45 (episodes 41–50, site chapters 226–271), is filed under #1834 in
 `records/season-5.ts` and its `SEASON_5_PLACES`; _A Dance with Dragons_ (site
 chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
 Braavos, is in `art/seasons.ts` and stays out of the archive until the season
-files a record (#1835).
+files a record (#1835). The King's Landing group (#1842) files records in both
+media: the High Sparrow at episode 43 and chapter 262, and eight book-only
+members of Cersei's court from chapter 233, so the heading opens in both. Its
+inventory is
+`docs/content-provenance/game-of-thrones-season-5-kings-landing.md`.
+
+The Dorne group (#1843) files Doran Martell and Obara Sand in both media
+(episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
+alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
+(247) in the books alone. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-dorne.md`.
+
+The Braavos group (#1844) files Arya's people in the city: the waif (book-only,
+chapter 248), the captain Ternesio Terys (book-only, chapter 232) and Brusco
+(episode 49, chapter 260, `unanchored`, a different man in each medium). It
+steps Arya through the temple to her blindness (42 / 232 to 50 / 260), and gives
+Jaqen, Meryn Trant and Mace Tyrell their show-only steps in Braavos. Its
+inventory is `docs/content-provenance/game-of-thrones-season-5-braavos.md`.
 
 The Winterfell group (#1846) files Walda Frey (episode 45; book chapter 304,
 Reek III of _A Dance with Dragons_, a later threshold kept) and Lothor Brune
@@ -832,15 +849,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 382                                                                                     |
-| Characters             | 271                                                                                     |
+| Records                | 402                                                                                     |
+| Characters             | 291                                                                                     |
 | Places                 | 111                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 387, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
+| Line drawings          | 407, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1354                                                                                    |
-| Affiliation steps      | 321                                                                                     |
-| Status steps           | 508                                                                                     |
+| Dated timelines        | 1409                                                                                    |
+| Affiliation steps      | 343                                                                                     |
+| Status steps           | 548                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->
