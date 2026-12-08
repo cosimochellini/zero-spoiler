@@ -287,7 +287,7 @@ export const season5: ThronesSaga = {
       },
       log: {
         it: 'Cena dalla regina Cersei con il marito, Balman Byrch, e porta la notizia che la madre di Falyse, lady Tanda, è caduta da cavallo e si è rotta l’anca. Racconta che lungo la strada il pupillo di lord Gyles Rosby ha negato loro ospitalità e che hanno incontrato dei briganti. La regina lascia capire di temere che Bronn nasconda Tyrion o raduni spade per Tyrion.',
-        en: 'She dines at Queen Cersei’s table with her husband, Balman Byrch, and brings word that Falyse’s mother, Lady Tanda, has fallen from her horse and broken her hip. She tells how Lord Gyles Rosby’s ward refused them hospitality on the road and how ruffians met them. The queen lets them see that she fears Bronn is hiding Tyrion or gathering swords for Tyrion.',
+        en: 'Falyse dines at Queen Cersei’s table with Balman Byrch, her husband, and brings word that Falyse’s mother, Lady Tanda, has fallen from a horse and broken a hip. Falyse tells how Lord Gyles Rosby’s ward refused them hospitality on the road and how ruffians met them. The queen lets the couple see that the queen fears Bronn is hiding Tyrion or gathering swords for Tyrion.',
       },
       status: [
         { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
@@ -312,8 +312,8 @@ export const season5: ThronesSaga = {
     'balman-byrch': {
       role: { it: 'Cavaliere', en: 'Knight' },
       log: {
-        it: 'È il marito di Falyse Stokeworth. Cena con la moglie dalla regina Cersei. La regina lascia capire di temere che Bronn, marito della sorella di Falyse, nasconda Tyrion o raduni spade per Tyrion. Balman dice a Cersei di non preoccuparsi: a Bronn penserà lui.',
-        en: 'He is Falyse Stokeworth’s husband. He dines with his wife at Queen Cersei’s table, and the queen lets them see that she fears Bronn, the husband of Falyse’s sister, is hiding Tyrion or gathering swords for Tyrion. Balman tells Cersei not to worry: he will deal with Bronn.',
+        it: 'È il marito di Falyse Stokeworth. Cena con la moglie dalla regina Cersei. La regina lascia capire di temere che Bronn, marito della sorella di Falyse, nasconda Tyrion o raduni spade per Tyrion. Balman dice a Cersei di non preoccuparsi: a Bronn penserà Balman stesso.',
+        en: 'He is Falyse Stokeworth’s husband. Balman dines with Falyse at Queen Cersei’s table, and the queen lets the couple see that the queen fears Bronn, the husband of Falyse’s sister, is hiding Tyrion or gathering swords for Tyrion. Balman tells Cersei not to worry: Balman will deal with Bronn.',
       },
       status: [
         { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
@@ -426,8 +426,8 @@ export const season5: ThronesSaga = {
       revealedAtChapter: 243,
       name: { it: 'Orton Merryweather', en: 'Orton Merryweather' },
       summary: {
-        it: 'Un lord dell’Altopiano, marito di Taena Merryweather. La regina lo mette nel suo concilio.',
-        en: 'A lord of the Reach, Taena Merryweather’s husband, whom the queen seats on her council.',
+        it: 'Un lord dell’Altopiano, marito di Taena Merryweather. La regina lo mette nel concilio ristretto.',
+        en: 'A lord of the Reach, Taena Merryweather’s husband, whom the queen seats on the small council.',
       },
       visual: { art: 'orton-merryweather', tint: 'yellow' },
     },
