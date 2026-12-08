@@ -2996,8 +2996,8 @@ export const season2: ThronesSaga = {
           episode: 50,
           chapter: 231,
           value: {
-            it: 'Figlia di Craster, partita verso sud con Samwell Tarly',
-            en: 'Craster’s daughter, gone south with Samwell Tarly',
+            it: 'Figlia di Craster, in partenza dalla Barriera con Samwell Tarly',
+            en: 'Craster’s daughter, leaving the Wall with Samwell Tarly',
           },
         },
       ],

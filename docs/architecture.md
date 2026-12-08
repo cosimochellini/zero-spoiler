@@ -520,9 +520,10 @@ files a record (#1835).
 
 The Wall group (#1845) files Olly (episode 43) and Denys Mallister (episode 42)
 for the show, and for the books Xhondo (chapter 252), the novice Pate (chapter
-226), Archmaester Marwyn and Alleras (chapter 271). It steps Sam and Gilly south
-toward Oldtown (50 / 231), gives Aemon and Dareon their book-only steps on the
-voyage, and Alliser Thorne and Tormund their show-only ones. Its inventory is
+226), Archmaester Marwyn and Alleras (chapter 271). It steps Sam and Gilly as
+they leave the Wall for Oldtown (50 / 231) and Sam at the Citadel in the books
+(271), gives Aemon and Dareon their book-only steps on the voyage, and Alliser
+Thorne and Tormund their show-only ones. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-wall.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
@@ -836,7 +837,7 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Saga modules           | 5                                                                                       |
 | Line drawings          | 391, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1358                                                                                    |
+| Dated timelines        | 1359                                                                                    |
 | Affiliation steps      | 326                                                                                     |
 | Status steps           | 511                                                                                     |
 | Later visits to places | 24                                                                                      |

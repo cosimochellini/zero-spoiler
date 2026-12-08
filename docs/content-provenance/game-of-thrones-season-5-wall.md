@@ -51,7 +51,7 @@ synopses and Appearing and Mentioned lists of the chapters above; and the Ice
 and Fire Wiki's pages for Pate, Alleras, Leo Tyrell (son of Moryn), Dareon,
 Samwell Tarly, Gilly, Aemon and the Feast prologue.
 
-Counts: 6 filed (2 show only, 4 books only), 6 earlier records stepped, 13
+Counts: 6 filed (2 show only, 4 books only), 6 earlier records stepped, 14
 pending or owner checks, the rest omitted.
 
 ## Filed
@@ -112,7 +112,7 @@ Steps in the module that first filed each, as episode / site chapter.
   the Citadel to train as a maester" at 271 (Samwell V, where Alleras takes him
   to Marwyn), ordered at 50 as Alleras and Marwyn are; the show reaches the
   Citadel in season 6.
-- Gilly (`season-2.ts`), role "Craster's daughter, gone south with Samwell
+- Gilly (`season-2.ts`), role "Craster's daughter, leaving the Wall with Samwell
   Tarly" at 50 / 231 (the same scenes).
 - Aemon (`season-1.ts`), the books' alone: his single role becomes a timeline,
   "Maester of the Night's Watch, sent to Oldtown by sea" at 231 (Samwell I),
@@ -130,9 +130,11 @@ Steps in the module that first filed each, as episode / site chapter.
   step; role "First Ranger of the Night's Watch" at 43 ("High Sparrow"), ordered
   at 279 (Jon II); role "Leader of the mutiny against Lord Commander Jon Snow"
   at 50 ("Mother's Mercy"), ordered at 341 (Jon XIII).
-- Tormund (`season-3.ts`), the show's alone: status `alive` at 45 ("Kill the
-  Boy": Jon unlocks his chains), ending the show's captivity filed at 39;
-  ordered at 325 (Jon XI, which the episode lists for the alliance).
+- Tormund (`season-3.ts`), the show's alone: role "Wildling chief, freed by Jon
+  Snow to bring the free folk south" (his role becomes a timeline) and status
+  `alive` at 45 ("Kill the Boy": Jon unlocks his chains), ending the show's
+  captivity filed at 39; ordered at 325 (Jon XI, which the episode lists for the
+  alliance).
 
 Checked, not stepped (filed before, or no field changes inside the stage):
 
@@ -188,6 +190,10 @@ Checked, not stepped (filed before, or no field changes inside the stage):
   moves to 261, Samwell IV.
 - **Alleras, prologue.** He appears at 226, named in Pate's narration only on
   the pages read.
+- **Olly's death, show.** He is hanged in season 6 (episode 53), past the stage,
+  so it waits for stage 6. Alliser, Othell and Bowen already carry deaths at 53
+  / 344 from an earlier stage, so a show reader past 50 sees Olly alive beside
+  them until stage 6 files his.
 - **Kojja Mo** (books, 261 and 271). The captain's daughter who translates for
   Sam; her quoted lines on A Wiki of Ice and Fire do not say her name. Not
   filed.

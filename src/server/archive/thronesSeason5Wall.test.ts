@@ -134,8 +134,8 @@ const STEPS: (Text & {
   },
   {
     id: 'gilly',
-    en: 'Craster’s daughter, gone south with Samwell Tarly',
-    it: 'Figlia di Craster, partita verso sud con Samwell Tarly',
+    en: 'Craster’s daughter, leaving the Wall with Samwell Tarly',
+    it: 'Figlia di Craster, in partenza dalla Barriera con Samwell Tarly',
     episode: 50,
     chapter: 231,
   },
@@ -185,6 +185,14 @@ const STEPS: (Text & {
     it: 'Capo dell’ammutinamento contro il Lord Comandante Jon Snow',
     episode: 50,
     chapter: 341,
+    source: 'episode',
+  },
+  {
+    id: 'tormund',
+    en: 'Wildling chief, freed by Jon Snow to bring the free folk south',
+    it: 'Capo dei bruti, liberato da Jon Snow per portare i bruti a sud',
+    episode: 45,
+    chapter: 325,
     source: 'episode',
   },
   {

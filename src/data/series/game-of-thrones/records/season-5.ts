@@ -234,10 +234,11 @@ export const season5: ThronesSaga = {
     // before he is seen, Sam to Gilly: "Ser Denys Mallister has commanded
     // the Shadow Tower for 20 years" (Game of Thrones Wiki, Denys
     // Mallister, quoted). The gate stays at his first appearance, as
-    // Brusco's does; whether that line moves it to 41 is an owner check. Books: no quote read says his name in Samwell IV (219),
-    // Samwell V (222) or Jon XII (223), as stage 4 found (#1752), so the
-    // record is the show's alone; Samwell V, which the episode adapts for
-    // the choosing, only orders it. Italian: the name is kept; Italian
+    // Brusco's does; whether that line moves it to 41 is an owner check.
+    // Books: no quote read says his name in Samwell IV (219), Samwell V
+    // (222) or Jon XII (223), as stage 4 found (#1752), so the record is
+    // the show's alone; Samwell V, which the episode adapts for the
+    // choosing, only orders it. Italian: the name is kept; Italian
     // Wikipedia has no section for him.
     {
       id: 'denys-mallister',
