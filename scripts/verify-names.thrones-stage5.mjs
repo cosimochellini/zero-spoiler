@@ -36,6 +36,11 @@ export const THRONES_STAGE_5_TITLES = {
   // #1845, the fifth stage's Wall cast.
   'olly': characters('Olly'),
   'pate': characters('Pate'),
+  // #1849, the fifth stage's Riverlands and Iron Islands cast.
+  'euron-greyjoy': 'Casa Greyjoy#Euron Greyjoy',
+  'genna-lannister': 'Casa Lannister#Genna Lannister',
+  'emmon-frey': characters('Emmon Frey'),
+  'daven-lannister': 'Casa Lannister#Daven Lannister',
 }
 
 /**
@@ -70,4 +75,10 @@ export const THRONES_STAGE_5_KEPT = {
   'xhondo': 'Xhondo',
   'marwyn': 'Marwyn',
   'alleras': 'Alleras',
+  // #1849, the fifth stage's Riverlands and Iron Islands cast. No Italian
+  // Wikipedia section: Hyle Hunt's name is as the Brienne di Tarth section
+  // writes it; Nimble Dick's stays as it is. Neither Mondadori form is
+  // checked.
+  'hyle-hunt': 'Hyle Hunt',
+  'nimble-dick': 'Nimble Dick',
 }

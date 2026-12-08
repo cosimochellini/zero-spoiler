@@ -3146,7 +3146,42 @@ export const season1: ThronesSaga = {
     'catelyn-stark': {
       relationships: season1Relationships['catelyn-stark'],
       chronicle: season1Chronicles['catelyn-stark'],
-      role: { it: 'Signora di Grande Inverno', en: 'Lady of Winterfell' },
+      role: [
+        {
+          episode: 1,
+          chapter: 3,
+          value: { it: 'Signora di Grande Inverno', en: 'Lady of Winterfell' },
+        },
+        // Stage 5 (#1849), the books' alone. A Storm of Swords' epilogue
+        // (chapter 225), where her status turns back to alive: the outlaws
+        // of the Brotherhood hang Merrett Frey before her, and she nods to
+        // condemn him (A Wiki of Ice and Fire, Epilogue). Episode 30, which
+        // orders her return, only orders it.
+        {
+          episode: 30,
+          chapter: 225,
+          source: 'chapter',
+          value: {
+            it: 'Con i fuorilegge della Fratellanza senza vessilli',
+            en: 'With the outlaws of the Brotherhood Without Banners',
+          },
+        },
+        // Brienne VIII of A Feast for Crows (chapter 268): the outlaws bring
+        // Brienne before Lady Stoneheart, who unhoods, speaks with a hand to
+        // her throat and sentences her; Thoros tells Brienne that Lord Beric
+        // gave his life for her and the Brotherhood is hers now (A Wiki of
+        // Ice and Fire, Chapter 42). "No One" (58), which lists the
+        // chapter, only orders it.
+        {
+          episode: 58,
+          chapter: 268,
+          source: 'chapter',
+          value: {
+            it: 'Chiamata Lady Stoneheart, a capo della Fratellanza senza vessilli',
+            en: 'Called Lady Stoneheart, leader of the Brotherhood Without Banners',
+          },
+        },
+      ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 3. Show: season 1 episode 1 (GOT101): the execution and the
       // pups, the godswood scene (Catelyn Stark page: “All these years and I
@@ -3187,6 +3222,17 @@ export const season1: ThronesSaga = {
           episode: 1,
           chapter: 3,
           value: { it: 'Casa Stark', en: 'House Stark' },
+        },
+        // Stage 5 (#1849), the books' alone: with the Brotherhood from the
+        // epilogue (chapter 225), as her role.
+        {
+          episode: 30,
+          chapter: 225,
+          source: 'chapter',
+          value: {
+            it: 'Fratellanza senza vessilli',
+            en: 'Brotherhood Without Banners',
+          },
         },
       ],
     },
@@ -4569,6 +4615,32 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord Comandante della Guardia reale',
             en: 'Lord Commander of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1849), the books' alone. Jaime III of A Feast for Crows
+        // (chapter 253): Cersei sends him to end the siege of Riverrun (A
+        // Wiki of Ice and Fire, Chapter 27). The show sends him to Dorne
+        // instead; "The House of Black and White" (42), which lists the
+        // chapter, only orders it.
+        {
+          episode: 42,
+          chapter: 253,
+          source: 'chapter',
+          value: {
+            it: 'Lord Comandante della Guardia reale, mandato a porre fine all’assedio di Delta delle Acque',
+            en: 'Lord Commander of the Kingsguard, sent to end the siege of Riverrun',
+          },
+        },
+        // Jaime VII (chapter 270): Riverrun yields without a battle
+        // (Chapter 44). "No One" (58) lists the chapter and orders it, as
+        // Ryman Frey's death.
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'chapter',
+          value: {
+            it: 'Lord Comandante della Guardia reale, a Delta delle Acque dopo la resa del castello',
+            en: 'Lord Commander of the Kingsguard, at Riverrun after its surrender',
           },
         },
       ],
@@ -8197,6 +8269,19 @@ export const season1: ThronesSaga = {
             en: 'Commander of the City Watch',
           },
         },
+        // Stage 5 (#1849), the books' alone: Jaime takes him from Cersei to
+        // ride with him to Riverrun, in Jaime III of A Feast for Crows
+        // (chapter 253; A Wiki of Ice and Fire, Chapter 27). "The House of
+        // Black and White" (42), which lists the chapter, only orders it.
+        {
+          episode: 42,
+          chapter: 253,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere al seguito di Jaime Lannister nelle Terre dei Fiumi',
+            en: 'Knight riding with Jaime Lannister in the riverlands',
+          },
+        },
       ],
       log: {
         it: 'Serve nell’esercito di Tywin Lannister, dove guida gli esploratori a cavallo. È tra i comandanti che lord Tywin ascolta in consiglio.',
@@ -8249,7 +8334,15 @@ export const season1: ThronesSaga = {
         it: 'Podrick Payne è un ragazzo timido e di poche parole, che fa da scudiero a Tyrion Lannister. Tyrion è il figlio di lord Tywin Lannister, e i Lannister sono in guerra con gli Stark. Prima di una battaglia Podrick aiuta Tyrion a indossare l’armatura, e Tyrion va a combattere.',
         en: 'Podrick Payne is a shy boy of few words, who serves Tyrion Lannister as his squire. Tyrion is the son of Lord Tywin Lannister, and the Lannisters are at war with the Starks. Before a battle Podrick helps Tyrion into his armour, and Tyrion goes out to fight.',
       },
-      status: [{ episode: 19, chapter: 63, value: 'alive' }],
+      status: [
+        { episode: 19, chapter: 63, value: 'alive' },
+        // Stage 5 (#1849), the books' alone: the outlaws take him with
+        // Brienne and Hyle Hunt and their leader sentences them to hang, in
+        // Brienne VIII of A Feast for Crows (chapter 268); the chapter ends
+        // with the nooses tightening (A Wiki of Ice and Fire, Chapter 42).
+        // "No One" (58), which lists the chapter, only orders it.
+        { episode: 58, chapter: 268, source: 'chapter', value: 'captured' },
+      ],
       affiliation: [
         {
           episode: 19,
@@ -8305,6 +8398,45 @@ export const season1: ThronesSaga = {
           chapter: 179,
           value: { it: 'Lord di Delta delle Acque', en: 'Lord of Riverrun' },
         },
+        // Stage 5 (#1849): no longer lord once the Freys hold him. Lord
+        // Walder calls himself lord of Riverrun in "Mhysa" (episode 30), and
+        // Tywin gives Riverrun to Emmon Frey in Tyrion VI of A Storm of
+        // Swords (chapter 197), the pins of his capture (#1635).
+        {
+          episode: 30,
+          chapter: 197,
+          value: {
+            it: 'Figlio di lord Hoster Tully, prigioniero dei Frey',
+            en: 'Son of Lord Hoster Tully, a prisoner of the Freys',
+          },
+        },
+        // The books' alone: Jaime VI of A Feast for Crows (chapter 264),
+        // Jaime has him cut loose in the Frey camp, sends Ryman Frey back to
+        // the Twins and keeps Edmure in his own pavilion (A Wiki of Ice and
+        // Fire, Chapter 38). "No One" (58), which lists the chapter, only
+        // orders it; the show keeps him the Freys' prisoner through 50.
+        {
+          episode: 58,
+          chapter: 264,
+          source: 'chapter',
+          value: {
+            it: 'Figlio di lord Hoster Tully, prigioniero di Jaime Lannister',
+            en: 'Son of Lord Hoster Tully, Jaime Lannister’s prisoner',
+          },
+        },
+        // The books' alone: Jaime VII of A Feast for Crows (chapter 270),
+        // Riverrun yields and he is escorted west to Casterly Rock as a
+        // noble prisoner (A Wiki of Ice and Fire, Chapter 44). "No One"
+        // (58), which lists the chapter, only orders it.
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'chapter',
+          value: {
+            it: 'Figlio di lord Hoster Tully, mandato prigioniero a Castel Granito',
+            en: 'Son of Lord Hoster Tully, sent as a prisoner to Casterly Rock',
+          },
+        },
       ],
       log: {
         it: 'È il figlio di Hoster Tully e il fratello di Catelyn Stark e Lysa Arryn. Si trova a Delta delle Acque, il seggio della sua famiglia, insieme a Robb Stark e ai suoi alleati.',
@@ -8351,7 +8483,38 @@ export const season1: ThronesSaga = {
     'brynden-tully': {
       relationships: season1Relationships['brynden-tully'],
       chronicle: season1Chronicles['brynden-tully'],
-      role: { it: 'Cavaliere di Casa Tully', en: 'Knight of House Tully' },
+      role: [
+        {
+          episode: 23,
+          chapter: 35,
+          value: { it: 'Cavaliere di Casa Tully', en: 'Knight of House Tully' },
+        },
+        // Stage 5 (#1849): he holds Riverrun against the Lannister and Frey
+        // siege, in Jaime V of A Feast for Crows (chapter 259) and "The
+        // Broken Man" (episode 57), which lists the chapter; the show's
+        // threshold is later than the stage and kept (#852) (A Wiki of Ice
+        // and Fire, Chapter 33; Game of Thrones Wiki, Brynden Tully).
+        {
+          episode: 57,
+          chapter: 259,
+          value: {
+            it: 'Cavaliere di Casa Tully, asserragliato a Delta delle Acque sotto assedio',
+            en: 'Knight of House Tully, holding Riverrun against a siege',
+          },
+        },
+        // The books' alone: Jaime VII (chapter 270), he slips out of
+        // Riverrun as it yields and is not found (Chapter 44). "No One"
+        // (58), which lists the chapter, only orders it.
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere di Casa Tully, fuggito da Delta delle Acque',
+            en: 'Knight of House Tully, escaped from Riverrun',
+          },
+        },
+      ],
       log: {
         it: 'È il fratello del padre di Catelyn Stark e un cavaliere di Casa Tully. Lo chiamano il Pesce Nero.',
         en: 'He is the brother of Catelyn Stark’s father and a knight of House Tully. He is known as the Blackfish.',
@@ -8374,6 +8537,15 @@ export const season1: ThronesSaga = {
             it: 'Casa Tully, esercito di Robb Stark',
             en: 'House Tully, Robb Stark’s host',
           },
+        },
+        // Stage 5 (#1849), the books' alone: Robb's host ends with the Red
+        // Wedding, in Catelyn VII of A Storm of Swords (chapter 195), while
+        // he holds Riverrun; episode 29 only orders it.
+        {
+          episode: 29,
+          chapter: 195,
+          source: 'chapter',
+          value: { it: 'Casa Tully', en: 'House Tully' },
         },
       ],
     },

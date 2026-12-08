@@ -265,6 +265,14 @@ export const DRAWINGS = {
   'pate': PERSON,
   'marwyn': PERSON,
   'alleras': PERSON,
+  // #1849: the fifth stage's Riverlands and Iron Islands cast, `PERSON`
+  // until its drawing child (#1857) draws it.
+  'hyle-hunt': PERSON,
+  'nimble-dick': PERSON,
+  'euron-greyjoy': PERSON,
+  'genna-lannister': PERSON,
+  'emmon-frey': PERSON,
+  'daven-lannister': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */
