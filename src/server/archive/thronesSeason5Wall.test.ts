@@ -125,6 +125,14 @@ const STEPS: (Text & {
     chapter: 231,
   },
   {
+    id: 'samwell-tarly',
+    en: 'Brother of the Night’s Watch, at the Citadel to train as a maester',
+    it: 'Confratello dei Guardiani della notte, alla Cittadella per diventare maestro',
+    episode: 50,
+    chapter: 271,
+    source: 'chapter',
+  },
+  {
     id: 'gilly',
     en: 'Craster’s daughter, gone south with Samwell Tarly',
     it: 'Figlia di Craster, partita verso sud con Samwell Tarly',
@@ -517,12 +525,18 @@ describe('the stage’s edge', () => {
     ).toBe('deceased')
   })
 
-  it.each(UNITS)(
-    'keeps Sam bound for the Citadel at the stage’s edge and after it by %s',
-    (unit) => {
-      const text =
-        'Brother of the Night’s Watch, bound for the Citadel to train as a maester'
-
+  it.each([
+    {
+      unit: 'episode',
+      text: 'Brother of the Night’s Watch, bound for the Citadel to train as a maester',
+    },
+    {
+      unit: 'chapter',
+      text: 'Brother of the Night’s Watch, at the Citadel to train as a maester',
+    },
+  ] as const)(
+    'holds Sam’s last $unit role at the stage’s edge and after it',
+    ({ unit, text }) => {
       expect(shows('samwell-tarly', reader(unit, EDGE[unit]), text)).toBe(true)
       expect(shows('samwell-tarly', reader(unit, NEXT[unit]), text)).toBe(true)
     },

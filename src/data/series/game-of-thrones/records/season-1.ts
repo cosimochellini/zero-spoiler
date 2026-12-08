@@ -4161,14 +4161,27 @@ export const season1: ThronesSaga = {
         // Oldtown in Aemon's place and Jon lets him go with Gilly, and
         // Samwell I of A Feast for Crows (chapter 231), where Jon sends him
         // to the Citadel to replace Aemon, by sea with Gilly and the old
-        // maester. He reaches the Citadel in Samwell V (271); the role holds
-        // there.
+        // maester. He reaches the Citadel in Samwell V (271), the next step.
         {
           episode: 50,
           chapter: 231,
           value: {
             it: 'Confratello dei Guardiani della notte, diretto alla Cittadella per diventare maestro',
             en: 'Brother of the Night’s Watch, bound for the Citadel to train as a maester',
+          },
+        },
+        // Stage 5 (#1845), the books' alone: he reaches the Citadel in
+        // Samwell V (chapter 271), where Alleras takes him to Archmaester
+        // Marwyn. No season-5 episode adapts the chapter, so the season's
+        // last episode, 50, only orders it, as it does Alleras and Marwyn.
+        // The show brings him to the Citadel in season 6.
+        {
+          episode: 50,
+          chapter: 271,
+          source: 'chapter',
+          value: {
+            it: 'Confratello dei Guardiani della notte, alla Cittadella per diventare maestro',
+            en: 'Brother of the Night’s Watch, at the Citadel to train as a maester',
           },
         },
       ],

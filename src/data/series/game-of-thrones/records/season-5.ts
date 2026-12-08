@@ -87,7 +87,7 @@ export const season5: ThronesSaga = {
         en: 'Commander of the Shadow Tower',
       },
       log: {
-        it: 'Comanda la Torre delle Ombre, uno dei castelli dei Guardiani della notte. Samwell Tarly dice a Gilly che Denys è un brav’uomo e che si contende con Alliser Thorne il comando dei Guardiani. Alla scelta del nuovo Lord Comandante un confratello propone Denys, ma vince Jon Snow, e Denys saluta Jon.',
+        it: 'Comanda la Torre delle Ombre, uno dei castelli dei Guardiani della notte. Samwell Tarly dice a Gilly che Denys è un brav’uomo e che Denys contende ad Alliser Thorne il comando dei Guardiani. Alla scelta del nuovo Lord Comandante un confratello propone Denys, ma vince Jon Snow, e Denys saluta Jon.',
         en: 'He commands the Shadow Tower, one of the Night’s Watch’s castles. Samwell Tarly tells Gilly that Denys is a good man who stands against Alliser Thorne to lead the Watch. At the choosing of the new Lord Commander a brother puts Denys forward, but Jon Snow wins, and Denys salutes Jon.',
       },
       status: [
@@ -230,9 +230,11 @@ export const season5: ThronesSaga = {
     // Show: "The House of Black and White" (episode 42), his first
     // appearance: at the choosing, a brother names Denys Mallister,
     // Commander of the Shadow Tower, as a candidate (Game of Thrones Wiki,
-    // episode synopsis, reported). "The Wars To Come" (41) has Sam tell
-    // Gilly that Denys Mallister is running, before he is seen (owner
-    // check). Books: no quote read says his name in Samwell IV (219),
+    // episode synopsis, reported). "The Wars To Come" (41) names him
+    // before he is seen, Sam to Gilly: "Ser Denys Mallister has commanded
+    // the Shadow Tower for 20 years" (Game of Thrones Wiki, Denys
+    // Mallister, quoted). The gate stays at his first appearance, as
+    // Brusco's does; whether that line moves it to 41 is an owner check. Books: no quote read says his name in Samwell IV (219),
     // Samwell V (222) or Jon XII (223), as stage 4 found (#1752), so the
     // record is the show's alone; Samwell V, which the episode adapts for
     // the choosing, only orders it. Italian: the name is kept; Italian
@@ -251,8 +253,7 @@ export const season5: ThronesSaga = {
       visual: { art: 'denys-mallister', tint: 'blue' },
     },
     // Books: Samwell III (site chapter 252), Xhondo to Sam after pulling him
-    // from the canal: "Xhondo mates on Cinnamon Wind. Many tongues he
-    // speaks, a little. ... Xhondo knows these dragons." (A Wiki of Ice and
+    // from the canal: "Xhondo knows these dragons." (A Wiki of Ice and
     // Fire, Xhondo, quotes, citing Chapter 26). The show has no Xhondo;
     // episode 42, which adapts Samwell III for Arya's bravos, only orders
     // him. Italian: the name is kept; no Italian Wikipedia section, and the

@@ -51,7 +51,7 @@ synopses and Appearing and Mentioned lists of the chapters above; and the Ice
 and Fire Wiki's pages for Pate, Alleras, Leo Tyrell (son of Moryn), Dareon,
 Samwell Tarly, Gilly, Aemon and the Feast prologue.
 
-Counts: 6 filed (2 show only, 4 books only), 6 earlier records stepped, 9
+Counts: 6 filed (2 show only, 4 books only), 6 earlier records stepped, 13
 pending or owner checks, the rest omitted.
 
 ## Filed
@@ -64,7 +64,7 @@ to order it. Every new record shows the placeholder bust until the drawing child
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `olly` (show only)            | 43, "High Sparrow": Jon, "Take Lord Janos outside. Olly, bring me my sword." (episode page, quotes)                                                                              | none: the books have no Olly; 279, Jon II of _A Dance with Dragons_, which the episode adapts for the execution, orders him                                                           |
 | `denys-mallister` (show only) | 42, "The House of Black and White": his first appearance; at the choosing a brother names Denys Mallister, Commander of the Shadow Tower (synopsis, reported; owner check below) | none read: no quote says his name in Samwell IV, Samwell V or Jon XII (#1752); 222, Samwell V, which the episode adapts for the choosing, orders him                                  |
-| `xhondo` (books only)         | none: the show has no Xhondo; 42, which adapts Samwell III, orders him                                                                                                           | 252, Samwell III: Xhondo to Sam, "Xhondo mates on Cinnamon Wind. … Xhondo knows these dragons." (A Wiki of Ice and Fire, Xhondo, quotes)                                              |
+| `xhondo` (books only)         | none: the show has no Xhondo; 42, which adapts Samwell III, orders him                                                                                                           | 252, Samwell III: Xhondo to Sam, "Xhondo knows these dragons." (A Wiki of Ice and Fire, Xhondo, quotes)                                                                               |
 | `pate` (books only)           | none: the show has no novice Pate; 41 orders him                                                                                                                                 | 226, the prologue: the white ravens he tends call "Pate, Pate, Pate" as he steals the key (A Wiki of Ice and Fire, Pate (novice)); no person's line read (owner check below)          |
 | `marwyn` (books only)         | none: the show has no Marwyn; 50 orders him                                                                                                                                      | 271, Samwell V: his first appearance; Alleras tells Sam one archmaester will believe him, Archmaester Marwyn (synopsis, reported). The prologue names him aloud earlier (owner check) |
 | `alleras` (books only)        | none: the show has no Alleras; 50 orders him                                                                                                                                     | 271, Samwell V: "An acolyte. Alleras, by some called Sphinx." (A Wiki of Ice and Fire, Alleras, quotes)                                                                               |
@@ -108,8 +108,10 @@ Steps in the module that first filed each, as episode / site chapter.
 - Samwell Tarly (`season-1.ts`), role "Brother of the Night's Watch, bound for
   the Citadel to train as a maester" at 50 / 231 ("Mother's Mercy": Sam asks Jon
   to let him go to Oldtown in Aemon's place; Samwell I: Jon sends him by sea
-  with Gilly and Aemon). It holds at 271, where he reaches the Citadel, and at
-  51 and 272.
+  with Gilly and Aemon). The books alone add "Brother of the Night's Watch, at
+  the Citadel to train as a maester" at 271 (Samwell V, where Alleras takes him
+  to Marwyn), ordered at 50 as Alleras and Marwyn are; the show reaches the
+  Citadel in season 6.
 - Gilly (`season-2.ts`), role "Craster's daughter, gone south with Samwell
   Tarly" at 50 / 231 (the same scenes).
 - Aemon (`season-1.ts`), the books' alone: his single role becomes a timeline,
@@ -164,10 +166,12 @@ Checked, not stepped (filed before, or no field changes inside the stage):
 - **The Lord of Bones, show side.** The record is the books' (`season-2.ts`).
   "Hardhome" (48) has Tormund beat him to death, but no page read has his name
   said aloud; the show side stays closed and his show death is not filed.
-- **Denys Mallister, show lower point.** "The Wars To Come" (41) has Sam tell
-  Gilly that Denys Mallister is running (reported) before Denys appears; the
-  gate is his first appearance, as Brusco's is. Books: a line naming him in
-  Samwell IV or V would open the book side at 219 or 222.
+- **Denys Mallister, show lower point.** "The Wars To Come" (41) names him aloud
+  before he appears, Sam to Gilly: "Ser Denys Mallister has commanded the Shadow
+  Tower for 20 years" (Game of Thrones Wiki, Denys Mallister, quoted). The gate
+  stays at his first appearance (42), as Brusco's does; the owner check is
+  whether this line moves it to 41. Books: a line naming him in Samwell IV or V
+  would open the book side at 219 or 222.
 - **Olly, lower points.** Seen from "Breaker of Chains" (33) and in 41 and 42,
   with no spoken naming on the pages read.
 - **Pate's gate.** The ravens' call is the only naming read in the prologue; if
