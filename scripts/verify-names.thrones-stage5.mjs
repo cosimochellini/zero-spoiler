@@ -20,6 +20,15 @@ export const THRONES_STAGE_5_TITLES = {
   'orton-merryweather': characters('Orton Merryweather'),
   'harys-swyft': characters('Harys Swift'),
   'falyse-stokeworth': characters('Falyse Stokeworth'),
+  // #1843, the fifth stage's Dorne cast.
+  'doran-martell': 'Casa Martell#Doran Martell',
+  'areo-hotah': characters('Areo Hotah'),
+  'trystane-martell': 'Casa Martell#Trystane Martell',
+  'obara-sand': 'Casa Martell#Obara Sand',
+  'nymeria-sand': 'Casa Martell#Nymeria Sand',
+  'tyene-sand': 'Casa Martell#Tyene Sand',
+  'arianne-martell': 'Casa Martell#Arianne Martell',
+  'gerold-dayne': characters('Gerold Dayne'),
 }
 
 /**

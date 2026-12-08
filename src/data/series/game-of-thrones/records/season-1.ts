@@ -4320,6 +4320,13 @@ export const season1: ThronesSaga = {
         // (episode 27) and Jaime VI of A Storm of Swords (chapter 188,
         // #1637).
         { episode: 27, chapter: 188, value: 'alive' },
+        // Stage 5 (#1843), the show alone: Areo Hotah's guards take him in
+        // the Water Gardens, "Unbowed, Unbent, Unbroken" (episode 46), and
+        // Prince Doran receives him and agrees to send Myrcella home with
+        // him, "The Dance of Dragons" (episode 49). The books' Jaime never
+        // goes to Dorne; chapters 247 and 266 only order them.
+        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -4511,6 +4518,41 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Principessa mandata a Dorne',
             en: 'Princess sent to Dorne',
+          },
+        },
+        // Stage 5 (#1843), books only: Princess Arianne's plot to crown her
+        // ends on the Greenblood, where Myrcella is left bleeding, The
+        // Queenmaker of A Feast for Crows (site chapter 247). The Princess in
+        // the Tower (266) tells that Gerold Dayne's stroke has scarred her
+        // face. Episodes 46 and 49, which adapt them, only order them.
+        {
+          episode: 46,
+          chapter: 247,
+          source: 'chapter',
+          value: {
+            it: 'Principessa ferita in un complotto per incoronarla',
+            en: 'Princess wounded in a plot to crown her',
+          },
+        },
+        {
+          episode: 49,
+          chapter: 266,
+          source: 'chapter',
+          value: {
+            it: 'Principessa sfregiata in un complotto per incoronarla',
+            en: 'Princess scarred in a plot to crown her',
+          },
+        },
+        // Prince Doran agrees to send her home to King's Landing, with his
+        // son as her escort: "The Dance of Dragons" (episode 49). The books
+        // tell it in The Watcher of A Dance with Dragons (site chapter 310),
+        // so that later pin stands (#852).
+        {
+          episode: 49,
+          chapter: 310,
+          value: {
+            it: 'Principessa rimandata ad Approdo del Re',
+            en: 'Princess sent home to King’s Landing',
           },
         },
       ],
@@ -4754,8 +4796,51 @@ export const season1: ThronesSaga = {
             en: 'Knight betrothed to Lollys Stokeworth',
           },
         },
+        // Stage 5 (#1843), split by medium. The show: at Castle Stokeworth
+        // Jaime tells him that the queen has given Lollys to Ser Wyllis
+        // Bracken, and takes him to Dorne to bring Myrcella home, "The House
+        // of Black and White" (episode 42); chapter 242, which the episode
+        // adapts for him, only orders it. The books: he has wed Lollys and
+        // lives at Stokeworth, where he names her son Tyrion Tanner, Jaime
+        // II of A Feast for Crows (site chapter 242).
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere al seguito di Jaime nella missione a Dorne',
+            en: 'Knight on Jaime’s mission to Dorne',
+          },
+        },
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere sposato con Lollys Stokeworth',
+            en: 'Knight wed to Lollys Stokeworth',
+          },
+        },
+        // Books only: Lady Tanda dies and he calls himself Lord Stokeworth,
+        // Cersei VIII (site chapter 262). Episode 44 only orders it.
+        {
+          episode: 44,
+          chapter: 262,
+          source: 'chapter',
+          value: { it: 'Lord di Stokeworth', en: 'Lord of Stokeworth' },
+        },
       ],
-      status: [{ episode: 4, chapter: 32, value: 'alive' }],
+      status: [
+        { episode: 4, chapter: 32, value: 'alive' },
+        // Stage 5 (#1843), the show alone: Areo Hotah's guards take him
+        // after the fight in the Water Gardens, "Unbowed, Unbent, Unbroken"
+        // (episode 46), and Prince Doran lets him go with Jaime, "The Dance
+        // of Dragons" (episode 49). The books' Bronn never goes to Dorne;
+        // chapters 247 and 266, which the episodes adapt for the plot in the
+        // Water Gardens, only order them.
+        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
+      ],
     },
     'shae': {
       relationships: season1Relationships.shae,
@@ -6665,10 +6750,28 @@ export const season1: ThronesSaga = {
     'arys-oakheart': {
       relationships: season1Relationships['arys-oakheart'],
       chronicle: season1Chronicles['arys-oakheart'],
-      role: {
-        it: 'Cavaliere della Guardia reale',
-        en: 'Knight of the Kingsguard',
-      },
+      role: [
+        {
+          episode: 8,
+          chapter: 58,
+          value: {
+            it: 'Cavaliere della Guardia reale',
+            en: 'Knight of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1843): Princess Myrcella's sworn shield at Sunspear, The
+        // Soiled Knight of A Feast for Crows (site chapter 239). Episode 42,
+        // which adapts it, only orders it.
+        {
+          episode: 42,
+          chapter: 239,
+          source: 'chapter',
+          value: {
+            it: 'Scudo giurato della principessa Myrcella a Dorne',
+            en: 'Princess Myrcella’s sworn shield in Dorne',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei cavalieri della Guardia reale. È presente nella sala del trono quando Barristan Selmy viene congedato dalla Guardia reale.',
         en: 'He is one of the knights of the Kingsguard. He is in the throne room when Barristan Selmy is dismissed from the Kingsguard.',
@@ -7102,6 +7205,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere della Guardia reale',
             en: 'Knight of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1843): the queen's council sends him to Dorne with Ser
+        // Gregor's head, Cersei IV of A Feast for Crows (site chapter 243).
+        // Episode 42, which adapts it, only orders it.
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia reale mandato a Dorne',
+            en: 'Knight of the Kingsguard sent to Dorne',
           },
         },
       ],

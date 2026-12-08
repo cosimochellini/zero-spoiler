@@ -134,8 +134,17 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   // The fifth stage's cast row (#1834): its filing children (#1837) add
   // each lead as they file it. King's Landing (#1842): the queen regent,
   // the septon who turns the Faith against her, and the young queen she
-  // schemes against.
-  'season-5': ['cersei-lannister', 'high-sparrow', 'margaery-tyrell'],
+  // schemes against. Dorne (#1843): the prince who will not go to war, his
+  // daughter who plots in the books, and his brother's paramour who seeks
+  // vengeance in the show.
+  'season-5': [
+    'cersei-lannister',
+    'high-sparrow',
+    'margaery-tyrell',
+    'doran-martell',
+    'arianne-martell',
+    'ellaria-sand',
+  ],
 }
 
 const { core } = sagaArchive({

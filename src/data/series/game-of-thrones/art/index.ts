@@ -235,6 +235,16 @@ export const DRAWINGS = {
   'falyse-stokeworth': PERSON,
   'balman-byrch': PERSON,
   'blue-bard': PERSON,
+  // #1843: the fifth stage's Dorne cast, `PERSON` until its drawing child
+  // (#1851) draws it.
+  'doran-martell': PERSON,
+  'areo-hotah': PERSON,
+  'trystane-martell': PERSON,
+  'obara-sand': PERSON,
+  'nymeria-sand': PERSON,
+  'tyene-sand': PERSON,
+  'arianne-martell': PERSON,
+  'gerold-dayne': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

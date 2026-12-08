@@ -1616,10 +1616,35 @@ export const season2: ThronesSaga = {
     'lollys-stokeworth': {
       relationships: season2Relationships['lollys-stokeworth'],
       chronicle: season2Chronicles['lollys-stokeworth'],
-      role: {
-        it: 'Figlia di lady Tanda Stokeworth',
-        en: 'Daughter of Lady Tanda Stokeworth',
-      },
+      role: [
+        {
+          episode: 13,
+          chapter: 118,
+          source: 'chapter',
+          value: {
+            it: 'Figlia di lady Tanda Stokeworth',
+            en: 'Daughter of Lady Tanda Stokeworth',
+          },
+        },
+        // Stage 5 (#1843): she is Ser Bronn's wife and has borne a son,
+        // Jaime II of A Feast for Crows (site chapter 242); she becomes Lady
+        // of Stokeworth when her mother dies, Cersei VIII (site chapter
+        // 262). Episodes 42 and 44 only order them. The show first shows and
+        // names her in "The House of Black and White" (episode 42), but the
+        // record stays the books' alone: see the stage-5 Dorne inventory.
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: { it: 'Moglie di ser Bronn', en: 'Ser Bronn’s wife' },
+        },
+        {
+          episode: 44,
+          chapter: 262,
+          source: 'chapter',
+          value: { it: 'Lady di Stokeworth', en: 'Lady of Stokeworth' },
+        },
+      ],
       log: {
         it: 'Vive a corte con la madre. Varys dice a Tyrion Lannister che la sua cameriera le ruba dei gioielli, e propone che sia Shae a prenderne il posto.',
         en: 'She lives at court with her mother. Varys tells Tyrion Lannister that her maid has been stealing her jewels, and suggests Shae take the place.',
