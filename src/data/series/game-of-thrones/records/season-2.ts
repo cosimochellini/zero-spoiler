@@ -3384,7 +3384,25 @@ export const season2: ThronesSaga = {
     'drogon': {
       relationships: season2Relationships.drogon,
       chronicle: season2Chronicles.drogon,
-      role: { it: 'Drago di Daenerys', en: 'Daenerys’s dragon' },
+      role: [
+        {
+          episode: 40,
+          chapter: 86,
+          value: { it: 'Drago di Daenerys', en: 'Daenerys’s dragon' },
+        },
+        // #1847: Daenerys rides him out of the great fighting pit of Meereen,
+        // in "The Dance of Dragons" (episode 49) and Daenerys IX of A Dance
+        // with Dragons (site chapter 324; A Wiki of Ice and Fire, Chapter
+        // 52), a later book threshold kept (#852).
+        {
+          episode: 49,
+          chapter: 324,
+          value: {
+            it: 'Drago e cavalcatura di Daenerys',
+            en: 'Daenerys’s dragon and mount',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei tre draghi nati dalle uova di Daenerys nella pira funeraria di Drogo.',
         en: 'He is one of the three dragons hatched from Daenerys’s eggs in Drogo’s funeral pyre.',

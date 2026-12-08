@@ -144,6 +144,11 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'doran-martell',
     'arianne-martell',
     'ellaria-sand',
+    // Meereen (#1847): the queen ruling the city, the nobleman she agrees
+    // to marry, and the commander of her Unsullied.
+    'daenerys-targaryen',
+    'hizdahr-zo-loraq',
+    'grey-worm',
   ],
 }
 

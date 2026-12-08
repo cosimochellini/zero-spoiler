@@ -29,6 +29,8 @@ export const THRONES_STAGE_5_TITLES = {
   'tyene-sand': 'Casa Martell#Tyene Sand',
   'arianne-martell': 'Casa Martell#Arianne Martell',
   'gerold-dayne': characters('Gerold Dayne'),
+  // #1847, the fifth stage's Meereen cast.
+  'hizdahr-zo-loraq': characters('Hizdahr zo Loraq'),
 }
 
 /**

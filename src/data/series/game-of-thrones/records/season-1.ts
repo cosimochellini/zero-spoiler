@@ -5659,6 +5659,33 @@ export const season1: ThronesSaga = {
             en: 'Queen ruling Meereen',
           },
         },
+        // #1847: betrothed to Hizdahr zo Loraq. "Kill the Boy" (episode
+        // 45): she tells him in his cell that she will marry him (Game of
+        // Thrones Wiki, the episode). Books: Daenerys V of A Dance with
+        // Dragons (site chapter 302), where he is "her betrothed" and she
+        // resolves to marry him (A Wiki of Ice and Fire, Chapter 30), a
+        // later book threshold kept (#852).
+        {
+          episode: 45,
+          chapter: 302,
+          value: {
+            it: 'Regina al governo di Meereen, promessa sposa di Hizdahr zo Loraq',
+            en: 'Queen ruling Meereen, betrothed to Hizdahr zo Loraq',
+          },
+        },
+        // #1847: Drogon comes down into the great fighting pit, and she
+        // climbs on his back and flies out of Meereen: "The Dance of
+        // Dragons" (episode 49) and Daenerys IX of A Dance with Dragons
+        // (site chapter 324; A Wiki of Ice and Fire, Chapter 52), a later
+        // book threshold kept (#852).
+        {
+          episode: 49,
+          chapter: 324,
+          value: {
+            it: 'Regina di Meereen, volata via dalla città in groppa a Drogon',
+            en: 'Queen of Meereen, flown out of the city on Drogon’s back',
+          },
+        },
       ],
       log: {
         it: 'Vive a Pentos con il fratello Viserys, ospite del magistro Illyrio. Viserys vuole darla in sposa a khal Drogo per avere l’esercito con cui riprendersi il Trono di Spade. Lei gli dice che vuole tornare a casa, e lui non la ascolta.',
