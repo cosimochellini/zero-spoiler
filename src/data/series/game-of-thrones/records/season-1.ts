@@ -3107,9 +3107,20 @@ export const season1: ThronesSaga = {
           value: { it: 'Primo Cavaliere del Re', en: 'Hand of the King' },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 1 and site
+      // chapter 2. Show: season 1 episode 1 (GOT101): the deserter brought to
+      // Eddard, his sons and ward with him, Bran’s first execution, the
+      // beheading, “the man who passes the sentence should swing the sword”, the
+      // direwolf with the stag antler in her throat, the pups he would kill out
+      // of mercy, Jon’s five pups and the sigil, and “You will train them
+      // yourselves”. Books: A Wiki of Ice and Fire, Chapter 1 (Bran I, site 2):
+      // the deserter, Robb, Bran, Jon and Theon in the party, Bran’s first time,
+      // the single stroke, the First Men’s custom, the shattered antler, killing
+      // them first said to be best, and the pups to be raised by the children
+      // themselves.
       log: {
-        it: 'Decapita con la sua spada un disertore dei Guardiani della notte, davanti ai figli. Sulla via del ritorno i ragazzi trovano una meta-lupa morta e i suoi cuccioli, e lui permette loro di tenerli.',
-        en: 'He beheads a deserter of the Night’s Watch with his own sword while his sons watch. On the way home the boys find a dead direwolf and her pups, and he lets them keep the pups.',
+        it: 'Eddard Stark è il signore di Grande Inverno. È stato catturato un disertore dei Guardiani della notte, ed Eddard parte per eseguire la sentenza di persona. Porta con sé i figli Robb e Bran, il figlio bastardo Jon Snow e il pupillo Theon Greyjoy. È la prima volta che Bran può assistere. Eddard decapita l’uomo con un solo colpo di spada. Poi spiega a Bran che chi pronuncia la sentenza deve anche brandire la spada. Sulla via del ritorno il gruppo trova una meta-lupa morta, con un pezzo di corno di cervo nella gola, e i suoi cuccioli. Sulle prime Eddard pensa che sia meglio ucciderli. Jon fa notare che sono cinque, uno per ciascuno dei figli legittimi di Eddard, e che il meta-lupo è il simbolo della loro casa. Eddard permette loro di tenerli, a condizione che siano i ragazzi ad allevarli.',
+        en: 'Eddard Stark is the lord of Winterfell. A deserter from the Night’s Watch has been caught, and Eddard rides out to carry out the sentence himself. He takes his sons Robb and Bran, his bastard son Jon Snow and his ward Theon Greyjoy. It is the first time Bran is allowed to watch. Eddard beheads the man with a single stroke of his sword. Then he explains to Bran that the man who passes the sentence should swing the sword. On the way back the party finds a dead direwolf with a piece of antler in her throat, and her pups. At first Eddard thinks it better to kill them. Jon points out that there are five pups, one for each of Eddard’s trueborn children, and that the direwolf is the sigil of their house. Eddard lets them keep the pups, on condition that the children raise them themselves.',
       },
       status: [
         { episode: 1, chapter: 2, value: 'alive' },
@@ -3136,9 +3147,20 @@ export const season1: ThronesSaga = {
       relationships: season1Relationships['catelyn-stark'],
       chronicle: season1Chronicles['catelyn-stark'],
       role: { it: 'Signora di Grande Inverno', en: 'Lady of Winterfell' },
+      // Log lengthened for #1831 with what both media hold by episode 1 and site
+      // chapter 3. Show: season 1 episode 1 (GOT101): the execution and the
+      // pups, the godswood scene (Catelyn Stark page: “All these years and I
+      // still feel like an outsider when I come here”), Jon Arryn’s death, his
+      // place as a father to Eddard, Lysa his widow and Catelyn’s sister, and
+      // the king riding north with the court. Books: A Wiki of Ice and Fire,
+      // Chapter 2 (Catelyn I, site 3): Ned polishing Ice under the heart tree
+      // after the execution, the godswood dark and unsettling to her, the
+      // wolves’ names, Jon Arryn his foster father and her sister’s husband, and
+      // the king coming with the queen and her Lannister brothers. Lysa and the
+      // king are left unnamed: their gates are 5/35 and 1/5.
       log: {
-        it: 'Raggiunge il marito nel parco degli dei con una notizia. Il Primo Cavaliere del Re è morto e il re sta venendo a Grande Inverno.',
-        en: 'She finds her husband in the godswood with news. The Hand of the King is dead, and the king is riding to Winterfell.',
+        it: 'Catelyn è la moglie di lord Eddard Stark, la signora di Grande Inverno e la madre dei suoi cinque figli legittimi. Un giorno Eddard va a decapitare un disertore dei Guardiani della notte, e porta con sé il loro figlio Bran perché assista per la prima volta a un’esecuzione. I ragazzi tornano a casa con i cuccioli di una meta-lupa morta. Catelyn trova il marito nel parco degli dèi, mentre pulisce la spada sotto l’albero del cuore. Il parco degli dèi le sembra ancora un luogo estraneo. Gli porta una notizia: Jon Arryn, il Primo Cavaliere del Re, è morto. Per Eddard Jon Arryn era come un padre, e la sua vedova è la sorella di Catelyn. Il re sta venendo a nord, a Grande Inverno, e con lui vengono anche la regina e i suoi fratelli.',
+        en: 'Catelyn is the wife of Lord Eddard Stark, the lady of Winterfell and the mother of his five trueborn children. One day Eddard rides out to behead a deserter from the Night’s Watch, and takes their son Bran to see a man executed for the first time. The children come home with the pups of a dead direwolf. Catelyn finds her husband in the godswood, where he is cleaning his sword beneath the heart tree. The godswood still feels foreign to her. She brings him news: Jon Arryn, the Hand of the King, has died. Jon Arryn was like a father to Eddard, and his widow is Catelyn’s sister. The king is riding north to Winterfell, and the queen and her brothers are coming with him.',
       },
       status: [
         { episode: 1, chapter: 3, value: 'alive' },
@@ -3394,9 +3416,20 @@ export const season1: ThronesSaga = {
           },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 1 and site
+      // chapter 2. Show: season 1 episode 1 (GOT101): Bran’s first execution,
+      // Jon’s “don’t look away”, his praise, “the man who passes the sentence
+      // should swing the sword”, the dead direwolf, Eddard meaning to kill the
+      // pups out of mercy, Jon’s five pups for five trueborn children and the
+      // condition that they raise them themselves. Books: A Wiki of Ice and
+      // Fire, Chapter 1 (Bran I, site 2): the first time he may join, Jon
+      // reminding him not to look away and complimenting him, the First Men’s
+      // custom, the direwolf, Eddard first saying killing them would be best,
+      // Jon’s count of the legitimate children, and the pups to be raised by the
+      // children themselves.
       log: {
-        it: 'Per la prima volta il padre lo porta a vedere un’esecuzione, quella di un disertore. Sulla via del ritorno prende uno dei cuccioli di meta-lupo trovati dai fratelli.',
-        en: 'For the first time his father takes him to see an execution, that of a deserter. On the way home he takes one of the direwolf pups his brothers find.',
+        it: 'Bran è uno dei figli minori di lord Eddard Stark di Grande Inverno. Un disertore dei Guardiani della notte deve essere decapitato, e per la prima volta il padre gli permette di andare a vedere l’esecuzione. Bran parte a cavallo con il padre, il fratello maggiore Robb, il fratellastro bastardo Jon Snow e il pupillo del padre, Theon Greyjoy. Jon gli dice di non distogliere lo sguardo, e Bran guarda il padre tagliare la testa all’uomo. Poi Jon lo loda, e il padre gli spiega che chi pronuncia la sentenza deve anche brandire la spada. Sulla via di casa il gruppo trova una meta-lupa morta con i suoi cuccioli. Eddard pensa che sia meglio ucciderli, ma Jon gli ricorda che c’è un cucciolo per ciascuno dei suoi figli legittimi. Eddard permette loro di tenerli, a patto che li allevino da sé, e anche Bran ne ha uno.',
+        en: 'Bran is one of the younger sons of Lord Eddard Stark of Winterfell. A deserter from the Night’s Watch is to be beheaded, and for the first time his father lets him come along to see the sentence carried out. Bran rides out with his father, his elder brother Robb, his bastard half-brother Jon Snow and his father’s ward Theon Greyjoy. Jon tells him not to look away, and Bran watches as his father takes the man’s head. Afterwards Jon praises him for it, and his father explains that the man who passes the sentence should swing the sword. On the way home the party finds a dead direwolf and her pups. Eddard thinks it better to kill them, but Jon reminds him that there is one pup for each of his trueborn children. Eddard lets them keep the pups, as long as they raise them themselves, and Bran gets one.',
       },
       status: [
         { episode: 1, chapter: 2, value: 'alive' },
@@ -3530,9 +3563,17 @@ export const season1: ThronesSaga = {
           },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 1 and site
+      // chapter 2. Show: season 1 episode 1 (GOT101): Jon’s praise for Bran, the
+      // five pups for the five Stark children and the sigil (Quotes), the albino
+      // runt Jon finds as they leave and Theon’s “That one’s yours, Snow”.
+      // Books: A Wiki of Ice and Fire, Chapter 1 (Bran I, site 2): Jon reminding
+      // Bran not to look away and complimenting him, Eddard first saying killing
+      // them would be best, the sigil of House Stark, the sixth pup, an albino,
+      // and Theon claiming it will die quicker.
       log: {
-        it: 'All’esecuzione di un disertore dice a Bran di non distogliere lo sguardo. Quando trovano i cuccioli di meta-lupo convince il padre a risparmiarli, uno per ciascuno dei figli legittimi. Poi trova un sesto cucciolo, bianco, e lo tiene per sé.',
-        en: 'At a deserter’s execution he tells Bran not to look away. When the direwolf pups are found he talks his father into sparing them, one for each trueborn child. Then he finds a sixth pup, a white one, and keeps it for himself.',
+        it: 'Jon Snow è il figlio bastardo di lord Eddard Stark, cresciuto a Grande Inverno con i figli legittimi del padre. Parte a cavallo con il padre, i fratellastri Robb e Bran e il pupillo Theon Greyjoy per assistere alla decapitazione di un disertore dei Guardiani della notte. È la prima esecuzione di Bran, e Jon gli dice di non distogliere lo sguardo. Poi lo loda per aver guardato. Sulla via del ritorno il gruppo trova una meta-lupa morta con i suoi cuccioli. Eddard pensa che sia meglio ucciderli, ma Jon fa notare che sono cinque, uno per ciascuno dei figli legittimi di Eddard, e che il meta-lupo è il simbolo di casa Stark. Eddard si lascia convincere. Mentre il gruppo riparte, Jon trova un sesto cucciolo, bianco. Theon lo deride, e Jon lo tiene per sé.',
+        en: 'Jon Snow is the bastard son of Lord Eddard Stark, raised at Winterfell with his father’s trueborn children. He rides out with his father, his half-brothers Robb and Bran and the ward Theon Greyjoy to see a deserter from the Night’s Watch beheaded. It is Bran’s first execution, and Jon tells him not to look away. Afterwards he praises Bran for watching. On the way back the party finds a dead direwolf and her pups. Eddard thinks it best to kill them, but Jon points out that there are five pups, one for each of Eddard’s trueborn children, and that the direwolf is the sigil of House Stark. Eddard gives in. As the party is leaving, Jon finds a sixth pup, a white one. Theon mocks it, and Jon keeps it for himself.',
       },
       status: [
         { episode: 1, chapter: 2, value: 'alive' },
@@ -4053,9 +4094,18 @@ export const season1: ThronesSaga = {
         it: 'Lord comandante dei Guardiani della notte',
         en: 'Lord Commander of the Night’s Watch',
       },
+      // Log lengthened for #1831 with what both media hold by episode 3 and site
+      // chapter 20. Show: “Lord Snow” (GOT103), At the Wall: Jeor watching the
+      // recruits train under Thorne, the “thieves and runaways”, Benjen leaving
+      // on a ranging, Tyrion at Castle Black and the Watch dangerously
+      // undermanned. Books: the Ice and Fire Wiki’s Jon III (site 20): training
+      // under Alliser Thorne, the recruits who rode up with Jon, Benjen gone on
+      // a ranging a few days after Jon arrived, Tyrion at Castle Black, and the
+      // Lord Commander sending for Jon; Catelyn I (site 3) has the Watch below a
+      // thousand men.
       log: {
-        it: 'Guida i Guardiani della notte da Castello Nero. È un uomo anziano e burbero. Jon Snow è tra le reclute che si addestrano sotto il suo comando.',
-        en: 'He leads the Night’s Watch from Castle Black. He is a gruff old man. Jon Snow is among the recruits training under his command.',
+        it: 'Jeor Mormont è il Lord Comandante dei Guardiani della notte, l’ordine che sorveglia la Barriera, e lo guida da Castello Nero. È un uomo anziano e burbero. I Guardiani sono a corto di uomini, e molte delle nuove reclute sono criminali mandati alla Barriera. Le reclute si addestrano nel cortile del castello sotto ser Alliser Thorne. Tra loro c’è Jon Snow, il figlio bastardo di lord Eddard Stark di Grande Inverno, arrivato alla Barriera con lo zio Benjen Stark, un ranger dei Guardiani. Da allora Benjen ha lasciato Castello Nero per una perlustrazione. Con loro è venuto anche Tyrion Lannister, il fratello della regina, che voleva vedere la Barriera ed è ospite a Castello Nero.',
+        en: 'Jeor Mormont is the Lord Commander of the Night’s Watch, the order that guards the Wall, and he commands it from Castle Black. He is a gruff old man. The Watch is short of men, and many of its new recruits are criminals sent to the Wall. They train in the castle yard under Ser Alliser Thorne. Among them is Jon Snow, the bastard son of Lord Eddard Stark of Winterfell, who came to the Wall with his uncle Benjen Stark, a ranger of the Watch. Benjen has since left Castle Black on a ranging. Tyrion Lannister, the queen’s brother, came north with them to see the Wall, and he is staying at Castle Black as a guest.',
       },
       status: [
         { episode: 3, chapter: 20, value: 'alive' },
@@ -4229,9 +4279,17 @@ export const season1: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 1 and site
+      // chapter 5. Show: “Winter Is Coming” (GOT101): Cersei in a large
+      // wheelhouse, the welcome in the yard, Robert demanding the crypts to
+      // Cersei’s impatience, Jon Arryn’s death, the offer of the Hand and the
+      // match for Joffrey; her twin is on the synopsis. Books: A Wiki of Ice and
+      // Fire, Chapter 4 (Eddard I, site 5): the queen and the younger children
+      // leaving the wheelhouse, Cersei objecting to the crypts and led away by
+      // her twin, the offer and the betrothal.
       log: {
-        it: 'È la moglie di re Robert e viaggia verso nord con lui e con i loro figli. I suoi fratelli Jaime e Tyrion sono al seguito.',
-        en: 'She is King Robert’s wife and travels north with him and their children. Her brothers Jaime and Tyrion ride with them.',
+        it: 'Cersei Lannister è la regina dei Sette Regni, la moglie di re Robert. Viaggia verso nord in una grande carrozza con il re, i loro figli e i suoi fratelli, il gemello ser Jaime e Tyrion, quando Robert va a Grande Inverno a trovare il suo vecchio amico Eddard Stark. Appena finiti i saluti nel cortile del castello, Robert chiede di scendere nelle cripte per rendere omaggio a Lyanna, la sorella defunta di Eddard, che un tempo era stata promessa a lui. Cersei protesta, ma il re non la ascolta. Jon Arryn, il Primo Cavaliere del Re, è morto, e nelle cripte Robert chiede a Eddard di prenderne il posto. Propone anche che il loro figlio Joffrey sposi Sansa, la figlia di Eddard.',
+        en: 'Cersei Lannister is the queen of the Seven Kingdoms, the wife of King Robert. She travels north in a large wheelhouse with the king, their children and her brothers, her twin Ser Jaime and Tyrion, when Robert goes to Winterfell to see his old friend Eddard Stark. As soon as the greetings in the castle yard are over, Robert asks to go down to the crypts to pay his respects to Eddard’s dead sister, Lyanna, who was once promised to him. Cersei objects, but the king does not listen. Jon Arryn, the Hand of the King, has died, and in the crypts Robert asks Eddard to take his place. He also proposes that their son Joffrey marry Eddard’s daughter Sansa.',
       },
       role: [
         {
@@ -4311,9 +4369,19 @@ export const season1: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 1 and site
+      // chapter 5. The book gate chapter shows Tyrion only riding in with the
+      // court, so the story tells the visit he comes with, and nothing he does
+      // on screen alone (the brothel, the talk with Jon). Show: “Winter Is
+      // Coming” (GOT101): the court riding to Winterfell, Tyrion the queen’s
+      // dwarf brother, Jon Arryn’s death, the welcome, the crypts against
+      // Cersei’s impatience, the offer and the match. Books: A Wiki of Ice and
+      // Fire, Chapter 4 (Eddard I, site 5): Tyrion following Jaime and Joffrey
+      // into the yard, Cersei led away by her twin, the crypts and Lyanna, Jon
+      // Arryn’s death, the offer of the Hand and the betrothal.
       log: {
-        it: 'È un nano, il più giovane dei fratelli della regina. Viaggia verso Grande Inverno con la corte.',
-        en: 'He is a dwarf, the youngest of the queen’s brothers. He travels to Winterfell with the court.',
+        it: 'Tyrion Lannister è un nano, il fratello minore della regina Cersei e del suo gemello, ser Jaime. Viaggia verso nord con re Robert, la regina, i loro figli e il resto della corte, quando il re va a Grande Inverno a trovare il suo vecchio amico Eddard Stark. Jon Arryn, il Primo Cavaliere del Re, è morto, e Robert vuole che Eddard prenda il suo posto. Gli Stark accolgono il seguito reale nel cortile del castello. Appena finiti i saluti, il re chiede di scendere nelle cripte, contro il volere della regina, per rendere omaggio a Lyanna, la sorella defunta di Eddard, che un tempo era stata promessa a lui. Lì Robert offre a Eddard il posto di Primo Cavaliere e propone che Sansa, la figlia di Eddard, sposi suo figlio, il principe Joffrey.',
+        en: 'Tyrion Lannister is a dwarf, the younger brother of Queen Cersei and of her twin, Ser Jaime. He travels north with King Robert, the queen, their children and the rest of the court, when the king goes to Winterfell to see his old friend Eddard Stark. Jon Arryn, the Hand of the King, has died, and Robert wants Eddard to take his place. The Starks receive the royal party in the castle yard. As soon as the greetings are over, the king asks to go down to the crypts, against the queen’s wishes, to pay his respects to Eddard’s dead sister, Lyanna, who was once promised to him. There Robert offers Eddard the post of Hand, and proposes that Eddard’s daughter Sansa marry his son, Prince Joffrey.',
       },
       role: [
         {
@@ -4405,9 +4473,19 @@ export const season1: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 7 and site
+      // chapter 57. Show: “You Win or You Die” (GOT107): Tywin’s army raised to
+      // punish Catelyn’s capture of Tyrion, Jaime sent against Riverrun, Tyrion
+      // the least worthy of the family but any affront to a Lannister punished;
+      // “A Golden Crown” (GOT106): Eddard summoning Tywin to court to answer for
+      // his bannerman’s raids. Books: A Wiki of Ice and Fire, Chapter 56 (Tyrion
+      // VII, site 57): Lord Tywin of Casterly Rock, Lannister honour demanding
+      // war after Tyrion’s capture, Jaime’s army against the Tullys at Riverrun,
+      // the burned land, and his scorn for Tyrion against Jaime; the summons is
+      // Eddard’s, earlier in the book.
       log: {
-        it: 'È il signore di Castel Granito e capo della sua casata. Ha radunato un esercito dopo che suo figlio Tyrion è stato preso prigioniero.',
-        en: 'He is the lord of Casterly Rock and the head of his house. He has raised an army after his son Tyrion was taken prisoner.',
+        it: 'Lord Tywin Lannister di Castel Granito è il capo di casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin entra in guerra, perché un affronto a un Lannister non può restare senza risposta. Uomini dei Lannister saccheggiano e bruciano le terre dei fiumi, ed Eddard Stark, come Primo Cavaliere del Re, convoca Tywin a corte perché risponda dei loro crimini. Tywin raduna un grande esercito, mentre Jaime guida un altro esercito dei Lannister contro i Tully, la famiglia di Catelyn. Tywin ha poca stima di Tyrion, e molta di più di Jaime.',
+        en: 'Lord Tywin Lannister of Casterly Rock is the head of House Lannister and the father of Queen Cersei, Ser Jaime and Tyrion. When Catelyn Stark seizes Tyrion and takes him away as her prisoner, Tywin goes to war, because an affront to a Lannister must be answered. Lannister men raid and burn their way across the riverlands, and Eddard Stark, as Hand of the King, summons Tywin to court to answer for their crimes. Tywin gathers a great army, while Jaime leads another Lannister army against the Tullys, Catelyn’s family. Tywin thinks little of Tyrion, and much more of Jaime.',
       },
       role: [
         {
@@ -4661,9 +4739,20 @@ export const season1: ThronesSaga = {
           value: { it: 'Casa Lannister', en: 'House Lannister' },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 4 and site
+      // chapter 32. Show: season 1 episode 4 (GOT104): the sellsword Bronn at
+      // the Crossroads Inn, Tyrion arriving from the Wall, Catelyn travelling in
+      // secret to Winterfell, Tyrion ending her anonymity, her call on the men
+      // owing her father fealty, the charge of trying to murder Bran, and the
+      // swords around Tyrion. Books: the Ice and Fire Wiki’s Catelyn V (site
+      // 29): the inn, Tyrion recognising her, her call on her father’s sworn men
+      // and the charge, and Bronn among those who answer, as the 4/32 book story
+      // has it. For #1831: Yoren of the Night’s Watch travelling south with
+      // Tyrion, the full inn and the room Tyrion buys from a guest, and Ser
+      // Rodrik Cassel with Catelyn, in both the episode synopsis and Catelyn V.
       log: {
-        it: 'È un mercenario che si vende a chi paga. Si trova alla locanda all’incrocio quando Catelyn chiede aiuto per arrestare Tyrion.',
-        en: 'He is a sellsword who fights for whoever pays. He is at the inn at the crossroads when Catelyn calls for help to arrest Tyrion.',
+        it: 'Bronn è un mercenario che combatte per chiunque lo paghi. Si trova alla locanda all’incrocio quando Tyrion Lannister vi si ferma nel suo viaggio verso sud dalla Barriera, insieme a Yoren dei Guardiani della notte. La locanda è piena, e Tyrion compra una stanza da uno degli uomini che vi alloggiano. Alla locanda c’è anche Catelyn Stark, la moglie del Primo Cavaliere del Re, che sta tornando a casa in segreto con ser Rodrik Cassel. Tyrion la riconosce. Catelyn chiede agli uomini nella sala che hanno giurato fedeltà a suo padre di aiutarla a catturarlo, e accusa Tyrion di aver cercato di far uccidere suo figlio Bran. Gli uomini sguainano le spade, e Tyrion viene fatto prigioniero.',
+        en: 'Bronn is a sellsword who fights for whoever pays him. He is at the inn at the crossroads when Tyrion Lannister stops there on his way south from the Wall, with Yoren of the Night’s Watch. The inn is full, and Tyrion buys a room from one of the men staying there. Catelyn Stark, the wife of the Hand of the King, is at the inn too, travelling home in secret with Ser Rodrik Cassel. Tyrion recognises her. Catelyn calls on the men in the room who are sworn to her father to help her seize him, and accuses Tyrion of trying to have her son Bran murdered. The men draw their swords, and Tyrion is taken prisoner.',
       },
       role: [
         {
@@ -4809,9 +4898,20 @@ export const season1: ThronesSaga = {
           },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 9 and site
+      // chapter 60. Show: season 1 episode 9 (GOT109): the fortified crossing of
+      // the Green Fork, Walder sworn to Catelyn’s father but waiting to see who
+      // was winning, the Tully army defeated, the castle too perilous for Robb,
+      // Catelyn’s bargain, the soldiers, Robb and Arya each to marry one of
+      // Walder’s children and Olyvar as squire; season 1 episode 8 (GOT108) has
+      // the Twins as the only crossing. Books: A Wiki of Ice and Fire, Chapter
+      // 59 (Catelyn IX, site 60): the two castles and the bridge, the only way
+      // across, Edmure’s host defeated, the lords fearing for Robb, the old
+      // lord’s many sons and grandsons, the crossing and his men for two
+      // marriages, his grandsons as wards and Olyvar as squire.
       log: {
-        it: 'È un lord molto anziano, con una prole numerosissima, che tiene il ponte delle Torri Gemelle. Lascia passare l’esercito di Robb in cambio di matrimoni con la sua famiglia.',
-        en: 'He is a very old lord with a great many children, and he holds the bridge at the Twins. He lets Robb’s army cross in exchange for marriages into his family.',
+        it: 'Walder Frey è il vecchissimo signore delle Torri Gemelle, due castelli che si fronteggiano sulle due rive del fiume, uniti da un ponte. Ha moltissimi figli e nipoti. Quando Robb Stark marcia verso sud con il suo esercito, il ponte delle Torri Gemelle è l’unico passaggio che può usare. Walder ha giurato fedeltà ai Tully, la famiglia della madre di Robb, Catelyn, ma ha tenuto indietro i suoi uomini, in attesa di vedere quale parte avrebbe vinto. Intanto l’esercito dei Tully è stato sconfitto dai Lannister. Entrare sarebbe troppo pericoloso per Robb, così Catelyn va di persona a trattare. Walder lascia passare l’esercito, e vi aggiunge i suoi soldati, in cambio di matrimoni: Robb sposerà una ragazza di casa Frey, e sua sorella Arya uno dei figli di Walder. Inoltre Olyvar, figlio di Walder, diventerà lo scudiero di Robb. Robb accetta.',
+        en: 'Walder Frey is the very old lord of the Twins, two castles facing each other across the river, with a bridge between them. He has a great many children and grandchildren. When Robb Stark marches south with his army, the bridge at the Twins is the only crossing he can use. Walder is sworn to the Tullys, the family of Robb’s mother, Catelyn, but he has held his men back, waiting to see which side would win. Now the Tully army has been defeated by the Lannisters. Going inside would be too dangerous for Robb, so Catelyn goes in herself to bargain. Walder lets the army cross, and adds his soldiers to it, in exchange for marriages: Robb is to wed a girl of House Frey, and Robb’s sister Arya one of Walder’s sons. Walder’s son Olyvar is also to become Robb’s squire. Robb agrees.',
       },
       role: [
         {
@@ -4939,9 +5039,17 @@ export const season1: ThronesSaga = {
           },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 3 and site
+      // chapter 16, which meet him in different scenes (the Red Keep on screen,
+      // the road south in the books), so the story keeps what both establish.
+      // Show: “Lord Snow” (GOT103): the Lord Commander of the Kingsguard with
+      // Robert and Jaime. Books: the Ice and Fire Wiki’s Sansa I (site 16): Ser
+      // Barristan Selmy riding out to escort the king back to King’s Landing;
+      // the Kingsguard and its white cloaks, and Jaime among them, come earlier
+      // in the book.
       log: {
-        it: 'Guida la Guardia Reale, i cavalieri che hanno giurato di proteggere il re. È anziano ma ancora forte, e veste di bianco come tutti i suoi confratelli.',
-        en: 'He leads the Kingsguard, the knights sworn to protect the king. He is old but still strong, and wears white like the rest of his brothers.',
+        it: 'Ser Barristan Selmy è il Lord Comandante della Guardia reale, i cavalieri che hanno giurato di proteggere il re, e come i suoi confratelli veste di bianco. È un cavaliere anziano, ma ancora forte. Serve re Robert, che è andato a Grande Inverno per fare del suo vecchio amico Eddard Stark il suo nuovo Primo Cavaliere. Tra i cavalieri al comando di Barristan c’è il fratello della regina, ser Jaime Lannister.',
+        en: 'Ser Barristan Selmy is the Lord Commander of the Kingsguard, the knights sworn to protect the king, and like his brothers he wears white. He is an old knight, but still strong. He serves King Robert, who has travelled to Winterfell to make his old friend Eddard Stark his new Hand. Among the knights under Barristan’s command is the queen’s brother, Ser Jaime Lannister.',
       },
       status: [
         { episode: 3, chapter: 16, value: 'alive' },
@@ -5060,9 +5168,16 @@ export const season1: ThronesSaga = {
           },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 3 and site
+      // chapter 19. Show: season 1 episode 3 (GOT103): master of coin, his man
+      // spotting Catelyn, the brothel he owns where Varys waits, the dagger lost
+      // in a wager to Tyrion and his promise of help. Books: the Ice and Fire
+      // Wiki’s Catelyn IV (site 19) and the 3/19 book story: the City Watch
+      // bringing her to him, their youth together, Varys joining them, the
+      // dagger lost to Tyrion at a tourney, and the move to one of his brothels.
       log: {
-        it: 'Siede nel Concilio ristretto come maestro del conio, ed è chiamato Ditocorto. Quando Catelyn arriva in segreto ad Approdo del Re, i suoi uomini la portano da lui. Le dice che il pugnale usato contro suo figlio era suo e che lo perse in una scommessa con Tyrion Lannister, poi le offre il suo aiuto.',
-        en: 'He sits on the small council as master of coin, and is called Littlefinger. When Catelyn comes to King’s Landing in secret, his men bring her to him. He tells her the dagger used against her son was his, lost in a wager to Tyrion Lannister, and offers her his help.',
+        it: 'Petyr Baelish, detto Ditocorto, siede nel Concilio ristretto del re come maestro del conio. Conosce Catelyn Stark fin da quando erano ragazzi. Catelyn arriva in segreto ad Approdo del Re con il pugnale usato contro suo figlio Bran. La notizia del suo arrivo giunge a Petyr, e lei viene condotta da lui. Petyr la nasconde in uno dei suoi bordelli, dove nessuno la cercherà. Anche Varys, il maestro dei sussurri del re, viene a sapere di lei. Petyr riconosce il pugnale: era suo, finché non lo ha perso in una scommessa con Tyrion Lannister, il fratello della regina. Poi offre a Catelyn il suo aiuto.',
+        en: 'Petyr Baelish, called Littlefinger, sits on the king’s small council as master of coin. He has known Catelyn Stark since they were young. Catelyn comes to King’s Landing in secret, carrying the dagger that was used against her son Bran. Word of her arrival reaches Petyr, and she is brought to him. He hides her in one of his brothels, where no one will look for her. Varys, the king’s master of whisperers, learns of her too. Petyr recognises the dagger: it used to be his, until he lost it in a wager to Tyrion Lannister, the queen’s brother. He offers Catelyn his help.',
       },
       status: [
         { episode: 3, chapter: 19, value: 'alive' },
@@ -5474,9 +5589,17 @@ export const season1: ThronesSaga = {
           },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 5 and site
+      // chapter 30. Show: “The Wolf and the Lion” (GOT105) has the Knight of
+      // Flowers giving Sansa a flower before his joust and winning it;
+      // “Cripples, Bastards, and Broken Things” (GOT104) has Gregor killing Ser
+      // Hugh in the Hand’s tourney. Books: the Ice and Fire Wiki’s Sansa II
+      // (site 30): Hugh’s death at Gregor’s hands, Loras’s victory over Robar
+      // Royce and the favour Sansa takes from the Knight of Flowers; the roses
+      // are the 5/30 book story’s.
       log: {
-        it: 'È un giovane giostratore molto ammirato, detto il Cavaliere dei Fiori. Al torneo in onore del nuovo Primo Cavaliere regala una rosa a Sansa Stark davanti alla folla.',
-        en: 'He is a young and much admired jouster, called the Knight of Flowers. At the tourney for the new Hand, he gives Sansa Stark a rose in front of the crowd.',
+        it: 'Ser Loras Tyrell è un giovane cavaliere di casa Tyrell, detto il Cavaliere di Fiori, molto ammirato nelle giostre. Partecipa al torneo indetto ad Approdo del Re in onore del nuovo Primo Cavaliere del Re, Eddard Stark. Davanti alla folla regala una rosa alla figlia maggiore di Eddard, Sansa, promessa sposa del principe Joffrey. Loras vince nella lizza. È lo stesso torneo in cui ser Gregor Clegane, detto la Montagna, uccide con la sua lancia il giovane cavaliere Hugh della Valle, davanti alla folla.',
+        en: 'Ser Loras Tyrell is a young knight of House Tyrell, known as the Knight of Flowers, and much admired in the lists. He rides in the tourney held in King’s Landing in honour of the new Hand of the King, Eddard Stark. Before the crowd he gives a rose to Eddard’s elder daughter, Sansa, who is betrothed to Prince Joffrey. Loras wins in the lists. It is the same tourney in which Ser Gregor Clegane, called the Mountain, kills the young knight Hugh of the Vale with his lance, in front of the crowd.',
       },
       status: [
         { episode: 5, chapter: 30, value: 'alive' },
@@ -5547,9 +5670,19 @@ export const season1: ThronesSaga = {
           },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 1 and site
+      // chapter 4. Show: the Pentos synopsis of season 1 episode 1 (GOT101):
+      // exile with Illyrio, the father’s throne to retake, the marriage to
+      // Drogo’s forty thousand for an army, the bath, Viserys looking her over,
+      // Jorah as an exiled knight among the wedding guests, her refusal and the
+      // threat about the men and their horses. Books: A Wiki of Ice and Fire,
+      // Chapter 3 (Daenerys I, site 4): the Iron Throne of his father, the bath
+      // by Illyrio’s servants, Viserys finding her too thin, Jorah pointed out
+      // as a knight who fled the Seven Kingdoms, her asking to go home and the
+      // threat about the whole khalasar and their horses.
       log: {
-        it: 'Vive a Pentos con il fratello Viserys, ospite del magistro Illyrio. Viserys vuole darla in sposa a khal Drogo per avere l’esercito con cui riprendersi il Trono di Spade. Lei gli dice che vuole tornare a casa, e lui non la ascolta.',
-        en: 'She lives in Pentos with her brother Viserys, a guest of Magister Illyrio. Viserys means to marry her to Khal Drogo for the army he needs to take back the Iron Throne. She tells him she wants to go home, and he does not listen.',
+        it: 'Daenerys Targaryen e il fratello Viserys vivono in esilio a Pentos, ospiti del magistro Illyrio. Un tempo il loro padre sedeva sul Trono di Spade dei Sette Regni, e Viserys vuole riprenderselo. Per farlo gli serve un esercito, così ha promesso Daenerys in sposa a khal Drogo, un signore della guerra dothraki che guida quarantamila cavalieri. Prima di essere presentata al khal, Daenerys fa il bagno, e Viserys la squadra da capo a piedi. Tra gli ospiti c’è ser Jorah Mormont, un cavaliere esiliato dai Sette Regni. Daenerys dice al fratello che non vuole sposare Drogo, e che vuole tornare a casa. Viserys risponde che la lascerebbe a tutti i quarantamila uomini di Drogo, e anche ai loro cavalli, pur di avere il suo esercito.',
+        en: 'Daenerys Targaryen and her brother Viserys live in exile in Pentos, as guests of Magister Illyrio. Their father once sat on the Iron Throne of the Seven Kingdoms, and Viserys means to take it back. For that he needs an army, so he has arranged to marry Daenerys to Khal Drogo, a Dothraki warlord who leads forty thousand riders. Before she is presented to the khal, Daenerys is bathed, and Viserys looks her over. Among the guests is Ser Jorah Mormont, a knight exiled from the Seven Kingdoms. Daenerys tells her brother that she does not want to marry Drogo, and that she wants to go home. Viserys answers that he would let all forty thousand of Drogo’s men have her, and their horses too, if that is what it takes to get his army.',
       },
       status: [
         { episode: 1, chapter: 4, value: 'alive' },
@@ -5619,9 +5752,18 @@ export const season1: ThronesSaga = {
         it: 'Khal, a capo di un khalasar dothraki',
         en: 'Khal, leader of a Dothraki khalasar',
       },
+      // Log lengthened for #1831 with what both media hold by episode 1 and site
+      // chapter 4. Show: the Pentos synopsis of “Winter Is Coming” (GOT101): the
+      // Free City of Pentos, the khalasar of forty thousand, the marriage
+      // arranged for an army, Drogo riding to Illyrio’s estate to look at her,
+      // her refusal and Viserys’s threat. Books: A Wiki of Ice and Fire, Chapter
+      // 3 (Daenerys I, site 4): Viserys hosted by Illyrio, a magister of the
+      // Free City, the marriage alliance for the khal’s army, Illyrio leading
+      // Drogo over to meet her at his manse, her refusal and the threat about
+      // the forty thousand and their horses.
       log: {
-        it: 'Guida uno dei grandi khalasar dothraki ed è arrivato a Pentos. Il magistro Illyrio combina le sue nozze con Daenerys. In cambio, il fratello di lei si aspetta un esercito.',
-        en: 'He leads one of the great Dothraki khalasars and has come to Pentos. Magister Illyrio arranges his marriage to Daenerys. In return, her brother expects an army.',
+        it: 'Drogo è un khal dothraki, a capo di un khalasar di quarantamila cavalieri, ed è arrivato nella Città Libera di Pentos. Con l’aiuto del magistro Illyrio, che li ospita, l’esule Viserys Targaryen ha combinato le nozze tra Drogo e sua sorella Daenerys. In cambio Viserys si aspetta da Drogo un esercito, per riprendersi il Trono di Spade che un tempo era di suo padre. Drogo va a vedere la sposa che gli viene offerta. Daenerys dice al fratello che non vuole sposare il khal. Viserys risponde che la lascerebbe a tutti i quarantamila uomini di Drogo, e anche ai loro cavalli, pur di avere il suo esercito.',
+        en: 'Drogo is a Dothraki khal, the leader of a khalasar of forty thousand riders, and he has come to the Free City of Pentos. With the help of Magister Illyrio, who has taken them in, the exiled Viserys Targaryen has arranged for Drogo to marry his sister, Daenerys. In exchange, Viserys expects Drogo to give him an army, to take back the Iron Throne that once belonged to his father. Drogo comes to see the bride he is offered. Daenerys tells her brother that she does not want to marry the khal. Viserys answers that he would let all forty thousand of Drogo’s men have her, and their horses too, if that is what it takes to get his army.',
       },
       status: [
         { episode: 1, chapter: 4, value: 'alive' },
@@ -7232,9 +7374,17 @@ export const season1: ThronesSaga = {
           },
         },
       ],
+      // Log lengthened for #1831 with what both media hold by episode 19 and
+      // site chapter 63, which tell different battles, so the story keeps only
+      // what both show. Show: the Podrick Payne page, season 2 (GOT209):
+      // Tyrion’s squire, dressing him in his armour before the Battle of the
+      // Blackwater. Books: A Wiki of Ice and Fire, Chapter 62 (Tyrion VIII, site
+      // 63): his new squire Podrick Payne helping him into ill-fitting armour
+      // before the battle on the Green Fork. What Podrick does in the battle on
+      // screen is past the book gate.
       log: {
-        it: 'È un ragazzo timido e di poche parole, assegnato a Tyrion Lannister come scudiero.',
-        en: 'He is a shy boy of few words, given to Tyrion Lannister as his squire.',
+        it: 'Podrick Payne è un ragazzo timido e di poche parole, che fa da scudiero a Tyrion Lannister. Tyrion è il figlio di lord Tywin Lannister, e i Lannister sono in guerra con gli Stark. Prima di una battaglia Podrick aiuta Tyrion a indossare l’armatura, e Tyrion va a combattere.',
+        en: 'Podrick Payne is a shy boy of few words, who serves Tyrion Lannister as his squire. Tyrion is the son of Lord Tywin Lannister, and the Lannisters are at war with the Starks. Before a battle Podrick helps Tyrion into his armour, and Tyrion goes out to fight.',
       },
       status: [{ episode: 19, chapter: 63, value: 'alive' }],
       affiliation: [
@@ -8301,8 +8451,8 @@ export const SEASON_1_PLACES: Record<
       en: 'The pale heart tree with a carved face in the godswood',
     },
     log: {
-      it: 'Gli Stark governano il Nord da questo castello. Dentro le mura c’è il parco degli dèi, un antico bosco sacro agli antichi dèi, con un albero del cuore al centro.',
-      en: 'The Starks rule the North from this castle. Inside its walls lies the godswood, an old grove sacred to the old gods, with a heart tree at its centre.',
+      it: 'Grande Inverno è il castello di casa Stark, che ha per simbolo il meta-lupo. Da qui lord Eddard Stark governa il Nord, e qui cresce i figli legittimi insieme al figlio bastardo, Jon Snow, e al pupillo, Theon Greyjoy. Quando viene catturato un disertore dei Guardiani della notte, Eddard parte da Grande Inverno con i figli per decapitarlo di persona, perché chi pronuncia la sentenza deve anche brandire la spada. Sulla via del ritorno al castello il gruppo trova una meta-lupa morta con i suoi cuccioli, ed Eddard permette ai figli di portarli a casa, a patto che li allevino da sé. Jon trova un sesto cucciolo, bianco, e lo tiene per sé.',
+      en: 'Winterfell is the castle of House Stark, whose sigil is the direwolf. Lord Eddard Stark rules the North from here, and here he raises his trueborn children together with his bastard son, Jon Snow, and his ward, Theon Greyjoy. When a deserter from the Night’s Watch is caught, Eddard rides out from Winterfell with his sons to behead the man himself, because the man who passes the sentence should swing the sword. On the way back to the castle the party finds a dead direwolf and her pups, and Eddard lets his children take the pups home, as long as they raise them themselves. Jon finds a sixth pup, a white one, and keeps it.',
     },
     filedHere: [
       'eddard-stark',
