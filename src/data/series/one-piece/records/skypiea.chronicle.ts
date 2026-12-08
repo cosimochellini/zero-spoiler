@@ -233,8 +233,8 @@ export const skypieaChronicles = {
       value: {
         title: { it: 'Una lettera strappata', en: 'A torn-up letter' },
         body: {
-          it: 'Una lettera arriva per il capitano disteso, collegato a flebo e ossigeno, a bordo della sua stessa nave: una richiesta di [[shanks|Shanks]] di parlargli. Barbabianca la strappa senza leggerla davanti al messaggero e dice che se Capelli Rossi vuole parlare, venga di persona, e porti del buon rum. Intorno a lui, le infermiere assistono un vecchio che la sua ciurma chiama ancora il più forte del mondo, nonostante i fili che lo tengono in vita: un uomo che ha appena accettato, senza saperlo ancora, un incontro che spaccherà il cielo.',
-          en: 'A letter arrives for the captain lying connected to tubes and oxygen aboard his own ship: a request from [[shanks|Shanks]] to talk. Whitebeard tears it up unread in front of the messenger and says that if Red-Hair wants to talk, he should come himself, and bring good rum. Around him, nurses tend an old man his crew still calls the strongest in the world despite the wires keeping him alive, a man who has just, without knowing it yet, agreed to a meeting that will split the sky.',
+          it: 'Una lettera arriva per il capitano disteso, collegato a flebo e ossigeno, a bordo della sua stessa nave: una richiesta di [[shanks|Shanks]] di parlargli. Barbabianca la strappa senza leggerla davanti al messaggero e dice che se Capelli Rossi vuole parlare, venga di persona, e porti del buon rum. Intorno a lui, le infermiere assistono un vecchio che la sua ciurma chiama ancora il più forte del mondo, nonostante i fili che lo tengono in vita.',
+          en: 'A letter arrives for the captain lying connected to tubes and oxygen aboard his own ship: a request from [[shanks|Shanks]] to talk. Whitebeard tears it up unread in front of the messenger and says that if Red-Hair wants to talk, he should come himself, and bring good rum. Around him, nurses tend an old man his crew still calls the strongest in the world despite the wires keeping him alive.',
         },
       },
     },
