@@ -1616,19 +1616,18 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'hardhome', tint: 'ice' },
     },
-    // Show: "The House of Black and White" (episode 42), the first scene
-    // there; the show named it in "Mockingbird" (37), Tyrion: "She still
-    // gets Castle Stokeworth" (Game of Thrones Wiki, Castle Stokeworth,
-    // quote), before the stage, so it opens at the stage's own scene.
-    // Books: Cersei V (site chapter 250), Cersei's dinner with Falyse
-    // Stokeworth over Bronn, A Wiki of Ice and Fire's chapter page listing
-    // Stokeworth among the places mentioned (the line not read; owner
-    // check, as is the lower Mentions point of Cersei II, 233). The books
-    // set no scene there, so the record is shared and the show's scene is
-    // told in no text of it.
+    // Show only. "The House of Black and White" (episode 42), the first
+    // scene there, Lollys to Bronn: "We won't get to live at Stokeworth"
+    // (Game of Thrones Wiki, Tanda Stokeworth, quote). The books set no
+    // scene there, and no synopsis of the stage names it: A Wiki of Ice and
+    // Fire's pages list Stokeworth only under the places mentioned in
+    // Cersei II (233) and Cersei V (250), which is not a naming (owner
+    // check: the chapter text may name it). Cersei V, whose talk of Bronn
+    // and the Stokeworths episode 42 adapts, only orders it.
     {
       id: 'castle-stokeworth',
       kind: 'place',
+      source: 'episode',
       revealedAtEpisode: 42,
       revealedAtChapter: 250,
       name: { it: 'Castel Stokeworth', en: 'Castle Stokeworth' },
@@ -1805,6 +1804,25 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'hayford', tint: 'sand' },
     },
+    // Books only. Jaime III (site chapter 253): the chapter's Place row
+    // lists Sow's Horn, and its synopsis has the company visit it and meet
+    // Ser Roger Hogg (A Wiki of Ice and Fire, Chapter 27: Jaime's
+    // narration, owner check). The show names it in no season-5 episode
+    // (a season-4 map marks it, which is not a naming); episode 42, which
+    // adapts Jaime III, only orders it.
+    {
+      id: 'sows-horn',
+      kind: 'place',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 253,
+      name: { it: 'Corno di Scrofa', en: 'Sow’s Horn' },
+      summary: {
+        it: 'Un piccolo seggio nelle Terre della Corona.',
+        en: 'A small seat in the Crownlands.',
+      },
+      visual: { art: 'sows-horn', tint: 'ocher' },
+    },
     // Books only. The Reaver (site chapter 255), the ironborn fleet takes
     // the Shield Islands (A Wiki of Ice and Fire, Chapter 29, Place row and
     // synopsis: Victarion's narration, owner check). The show never goes
@@ -1845,40 +1863,9 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'quiet-isle', tint: 'blue' },
     },
-    // #1838: places both media name in the stage and neither visits
-    // (#1035, #1476), each at its first naming in each medium.
+    // #1838: a place both media name in the stage and neither visits
+    // (#1035, #1476), at its first naming in each medium.
     //
-    // Show: "Sons of the Harpy" (episode 44), Obara Sand: "A ship's captain
-    // who found me in Planky Town" (Game of Thrones Wiki, Planky Town,
-    // quote). Books: The Soiled Knight (site chapter 239), A Wiki of Ice
-    // and Fire's chapter page listing it among the places mentioned (the
-    // line not read; owner check).
-    {
-      id: 'planky-town',
-      kind: 'place',
-      revealedAtEpisode: 44,
-      revealedAtChapter: 239,
-      name: { it: 'Planky Town', en: 'Planky Town' },
-      summary: { it: 'Una città di Dorne.', en: 'A town in Dorne.' },
-      visual: { art: 'planky-town', tint: 'orange' },
-    },
-    // Show: "Sons of the Harpy" (episode 44), Jaime, sailing past Tarth:
-    // "Is that Estermont?" (Game of Thrones Wiki, Estermont, dialogue).
-    // Books: Cersei V (site chapter 250), A Wiki of Ice and Fire's chapter
-    // page listing the island among the places mentioned (the line not
-    // read; owner check).
-    {
-      id: 'estermont',
-      kind: 'place',
-      revealedAtEpisode: 44,
-      revealedAtChapter: 250,
-      name: { it: 'Estermont', en: 'Estermont' },
-      summary: {
-        it: 'Un’isola delle Terre della Tempesta.',
-        en: 'An island of the Stormlands.',
-      },
-      visual: { art: 'estermont', tint: 'green' },
-    },
     // Show: "Kill the Boy" (episode 45), Tyrion asks Jorah, "Not the
     // Rhoyne?" (Game of Thrones Wiki, Kill the Boy, quoted in its notes).
     // Books: The Queenmaker (site chapter 247), Garin tells Myrcella of
@@ -1895,21 +1882,6 @@ export const season5: ThronesSaga = {
         en: 'A great river of Essos.',
       },
       visual: { art: 'rhoyne', tint: 'teal' },
-    },
-    // Show: "Hardhome" (episode 48), Loboda warns the free folk that the
-    // crows will dump their bodies "to the bottom of the Shivering Sea"
-    // (Game of Thrones Wiki, Shivering Sea, quote). Books: Samwell II
-    // (site chapter 241), on the voyage from Eastwatch to Braavos, A Wiki
-    // of Ice and Fire's chapter page listing it among the places
-    // mentioned (the line not read; owner check).
-    {
-      id: 'shivering-sea',
-      kind: 'place',
-      revealedAtEpisode: 48,
-      revealedAtChapter: 241,
-      name: { it: 'Mare dei Brividi', en: 'the Shivering Sea' },
-      summary: { it: 'Un mare freddo del nord.', en: 'A cold northern sea.' },
-      visual: { art: 'shivering-sea', tint: 'ice' },
     },
     // #1838 end.
   ],
@@ -1946,8 +1918,8 @@ export const SEASON_5_PLACES: Record<
       en: 'Pink stone arches above a row of pools',
     },
     log: {
-      it: 'Il principe di Dorne passa qui le giornate. Una delle persone più vicine a Oberyn Martell viene a chiedere vendetta, e il principe la nega.',
-      en: 'The prince of Dorne spends his days here. One of those closest to Oberyn Martell comes to demand vengeance, and the prince refuses.',
+      it: 'Una delle persone più vicine a Oberyn Martell viene qui dal principe di Dorne a chiedere vendetta, e il principe la nega.',
+      en: 'One of those closest to Oberyn Martell comes here to the prince of Dorne to demand vengeance, and the prince refuses.',
     },
     filedHere: ['doran-martell', 'areo-hotah'],
   },
@@ -1972,8 +1944,8 @@ export const SEASON_5_PLACES: Record<
       en: 'A castle beyond its grassy grounds',
     },
     log: {
-      it: 'È il castello degli Stokeworth. Bronn è legato alla casa tramite la figlia minore della castellana.',
-      en: 'It is the Stokeworths’ castle. Bronn is tied to the house through its lady’s younger daughter.',
+      it: 'È il castello degli Stokeworth; la figlia minore della castellana era stata promessa a Bronn.',
+      en: 'It is the castle of the Stokeworths, whose lady’s younger daughter was promised to Bronn.',
     },
     filedHere: [],
   },
@@ -2099,7 +2071,7 @@ export const SEASON_5_PLACES: Record<
       en: 'A stone well among dunes and rocks',
     },
     log: {
-      it: 'Arianne Martell aspetta qui con i suoi compagni Myrcella Baratheon, per portare la principessa a farsi incoronare regina.',
+      it: 'Arianne Martell e i suoi compagni aspettano qui Myrcella Baratheon, per portare la principessa a farsi incoronare regina.',
       en: 'Arianne Martell waits here with her companions for Myrcella Baratheon, to take the princess away to be crowned queen.',
     },
     filedHere: ['gerold-dayne'],
@@ -2122,8 +2094,21 @@ export const SEASON_5_PLACES: Record<
     region: 'the-crownlands',
     landmark: { it: 'Un castello lungo la strada', en: 'A castle by the road' },
     log: {
-      it: 'L’esercito di Jaime Lannister si ferma qui la prima notte fuori da Approdo del Re. L’erede del castello è Tyrek Lannister, scomparso dai tempi della rivolta in città.',
-      en: 'Jaime Lannister’s host stops here on its first night out of King’s Landing. The castle’s heir is Tyrek Lannister, missing since the riot in the city.',
+      it: 'L’esercito di Jaime Lannister si ferma qui la prima notte fuori da Approdo del Re. Tyrek Lannister ne sarebbe signore per matrimonio, se non fosse scomparso dai tempi della rivolta in città.',
+      en: 'Jaime Lannister’s host stops here on its first night out of King’s Landing. Tyrek Lannister would be its lord by marriage, were he not missing since the riot in the city.',
+    },
+    filedHere: [],
+  },
+  'sows-horn': {
+    form: 'town',
+    region: 'the-crownlands',
+    landmark: {
+      it: 'Una torre dalle mura spesse sopra un piccolo villaggio',
+      en: 'A thick-walled tower over a small village',
+    },
+    log: {
+      it: 'L’esercito di Jaime Lannister passa di qui, uscito da Approdo del Re, e incontra ser Roger Hogg.',
+      en: 'Jaime Lannister’s host passes through on its way from King’s Landing and meets Ser Roger Hogg here.',
     },
     filedHere: [],
   },
@@ -2165,29 +2150,6 @@ export const SEASON_5_PLACES: Record<
       },
     ],
   },
-  'planky-town': {
-    form: 'town',
-    region: 'dorne',
-    landmark: {
-      it: 'Case di legno su barconi legati alla foce di un fiume',
-      en: 'Wooden houses on barges tied up at a river’s mouth',
-    },
-    log: { it: 'È una città di Dorne.', en: 'It is a town in Dorne.' },
-    filedHere: [],
-  },
-  'estermont': {
-    form: 'island',
-    region: 'the-stormlands',
-    landmark: {
-      it: 'Un’isola di colline verdi in mezzo al mare',
-      en: 'An island of green hills out at sea',
-    },
-    log: {
-      it: 'È un’isola al largo delle Terre della Tempesta.',
-      en: 'It is an island off the Stormlands.',
-    },
-    filedHere: [],
-  },
   'rhoyne': {
     form: 'river',
     region: 'essos',
@@ -2199,16 +2161,6 @@ export const SEASON_5_PLACES: Record<
       it: 'È un grande fiume di Essos.',
       en: 'It is a great river of Essos.',
     },
-    filedHere: [],
-  },
-  'shivering-sea': {
-    form: 'open-sea',
-    region: 'the-seas',
-    landmark: {
-      it: 'Acqua grigia e fredda con lastre di ghiaccio',
-      en: 'Cold grey water with floes of ice',
-    },
-    log: { it: 'È un mare freddo del nord.', en: 'It is a cold northern sea.' },
     filedHere: [],
   },
   // #1838 end.

@@ -272,10 +272,7 @@ export const PLACE_NAMES_KEPT = {
   'hayford': 'Hayford',
   'shield-islands': 'Isole Scudo',
   'quiet-isle': 'Isola Silenziosa',
-  // #1838, named only: Planky Town and the Mare dei Brividi are the Italian
-  // Game of Thrones Wiki's pages (the sea also in the places page's prose);
-  // no Italian page read names Estermont, kept as is.
-  'planky-town': 'Planky Town',
-  'estermont': 'Estermont',
-  'shivering-sea': 'Mare dei Brividi',
+  // #1838: Sow's Horn is the Italian Game of Thrones Wiki's Casa Hogg page's
+  // form.
+  'sows-horn': 'Corno di Scrofa',
 }

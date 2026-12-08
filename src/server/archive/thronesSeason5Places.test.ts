@@ -1,20 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
-import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { POINTS } from '~/data/series/game-of-thrones/map/points'
 import {
   season5,
   SEASON_5_PLACES,
 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Bookmark } from '~/lib/progress/episode'
-import {
-  drawnIn,
-  gateCases,
-  opened,
-  recordIn,
-  sidesOf,
-  unlisted,
-} from '~/test/gates'
+import { gateCases, opened, recordIn, sidesOf } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { placePage } from './placePage.server'
@@ -40,7 +32,7 @@ const PLACES: {
   { id: 'house-of-black-and-white', episode: 42, chapter: 232 },
   { id: 'water-gardens', episode: 42, chapter: 228 },
   { id: 'hardhome', episode: 48, chapter: 341, source: 'episode' },
-  { id: 'castle-stokeworth', episode: 42, chapter: 250 },
+  { id: 'castle-stokeworth', episode: 42, chapter: 250, source: 'episode' },
   { id: 'pebbleton', episode: 41, chapter: 227, source: 'chapter' },
   { id: 'hammerhorn', episode: 41, chapter: 227, source: 'chapter' },
   { id: 'old-wyk', episode: 41, chapter: 227, source: 'chapter' },
@@ -50,17 +42,15 @@ const PLACES: {
   { id: 'shandystone', episode: 42, chapter: 247, source: 'chapter' },
   { id: 'greenblood', episode: 42, chapter: 247, source: 'chapter' },
   { id: 'hayford', episode: 42, chapter: 253, source: 'chapter' },
+  { id: 'sows-horn', episode: 42, chapter: 253, source: 'chapter' },
   { id: 'shield-islands', episode: 44, chapter: 255, source: 'chapter' },
   { id: 'quiet-isle', episode: 43, chapter: 251, source: 'chapter' },
   // Named in both media, visited in neither (#1035, #1476).
-  { id: 'planky-town', episode: 44, chapter: 239 },
-  { id: 'estermont', episode: 44, chapter: 250 },
   { id: 'rhoyne', episode: 45, chapter: 247 },
-  { id: 'shivering-sea', episode: 48, chapter: 241 },
 ]
 
 /**
- * Each dated step the stage adds: a first visit or a sacked place, on a
+ * Each dated step the stage adds, a first visit, on a
  * place filed earlier or on one of this stage's places named before its
  * visit, at the episode and chapter that show it; `source` for one medium.
  */
@@ -76,21 +66,11 @@ const VISITS: {
   { id: 'the-citadel', episode: 50, chapter: 271, source: 'chapter' },
   { id: 'oldtown', episode: 41, chapter: 226, source: 'chapter' },
   { id: 'sunspear', episode: 42, chapter: 228, source: 'chapter' },
-  { id: 'saltpans', episode: 46, chapter: 263, source: 'chapter' },
   { id: 'old-wyk', episode: 42, chapter: 245, source: 'chapter' },
   { id: 'duskendale', episode: 44, chapter: 235, source: 'chapter' },
   { id: 'the-whispers', episode: 44, chapter: 246, source: 'chapter' },
   { id: 'quiet-isle', episode: 44, chapter: 257, source: 'chapter' },
 ]
-
-/** Each later drawing of a place this stage adds, at its pin. */
-const STAGES: {
-  chapter: number
-  episode: number
-  id: keyof typeof DRAWINGS
-  source?: 'chapter' | 'episode'
-  stage?: number
-}[] = [{ id: 'saltpans', episode: 46, chapter: 263, source: 'chapter' }]
 
 /** The bookmark of the other medium at the stage's last count. */
 function otherBookmark(source: 'chapter' | 'episode'): Bookmark {
@@ -239,45 +219,3 @@ describe('the visits one medium alone tells', () => {
     },
   )
 })
-
-describe('the table of stages', () => {
-  it('lists every stage of each record it redraws', () => {
-    expect(unlisted(STAGES, REDRAWINGS)).toStrictEqual([])
-  })
-})
-
-/** The drawings the table's stages are read against. */
-const ART = { drawings: DRAWINGS, redrawings: REDRAWINGS }
-
-describe.each(
-  STAGES.flatMap((stage) =>
-    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
-  ),
-)(
-  '$id is redrawn by $unit at $episode/$chapter',
-  ({
-    before,
-    chapter,
-    episode,
-    id,
-    reached,
-    source,
-    stage: index = 0,
-    unit,
-  }) => {
-    it('at its pin, not one before', () => {
-      const place = recordIn(archive, id)
-      const stage = REDRAWINGS[id]?.[index]
-
-      expect(stage?.episode).toBe(episode)
-      expect(stage?.chapter).toBe(chapter)
-      expect(place.source ?? stage?.source).toBe(source)
-      expect(
-        drawingOf(place, readerFor(archive, before, 'en')).strokes,
-      ).toStrictEqual(drawnIn(STAGES, ART, { id, unit, below: index }))
-      expect(
-        drawingOf(place, readerFor(archive, reached, 'en')).strokes,
-      ).toStrictEqual(stage?.value)
-    })
-  },
-)

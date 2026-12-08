@@ -2946,6 +2946,23 @@ const HAYFORD: Stroke[] = [
 ]
 
 /**
+ * Sow's Horn: a squat, thick-walled tower over a few village roofs, which
+ * Jaime's host visits in Jaime III (chapter 253), the books' alone. The
+ * tower's far face is hatched; the accent is its door.
+ */
+const SOWS_HORN: Stroke[] = [
+  { d: 'M62 130 V70 H98 V130' },
+  { d: 'M62 70 V62 H70 V70 M76 70 V62 H84 V70 M90 70 V62 H98 V70' },
+  { d: 'M74 130 V112 Q80 104 86 112 V130', role: 'accent' },
+  { d: 'M90 76 l6 6 M90 88 l6 6 M90 100 l6 6', role: 'ambient' },
+  {
+    d: 'M24 130 V116 L34 106 L44 116 V130 M116 130 V114 L127 104 L138 114 V130',
+  },
+  { d: 'M76 88 H84', role: 'soft' },
+  shadow(80, 136, 66),
+]
+
+/**
  * The Shield Islands: two low islands at a river's mouth, each with a
  * watchtower and a beacon fire on top, which the ironborn fleet takes in
  * The Reaver (chapter 255), the books' alone. The towers' far faces are
@@ -2981,40 +2998,6 @@ const QUIET_ISLE: Stroke[] = [
 ]
 
 /**
- * Planky Town: wooden houses on barges lashed together at a river's
- * mouth, named in "Sons of the Harpy" (episode 44) and in The Soiled
- * Knight (chapter 239); no scene is set there. The far bank is hatched;
- * the accent is the roofs.
- */
-const PLANKY_TOWN: Stroke[] = [
-  { d: 'M20 120 H140 L134 130 H26 Z' },
-  { d: 'M32 120 V100 H62 V120 M70 120 V96 H100 V120 M108 120 V102 H132 V120' },
-  {
-    d: 'M30 100 L47 88 L64 100 M68 96 L85 82 L102 96 M106 102 L120 90 L134 102',
-    role: 'accent',
-  },
-  { d: 'M66 120 V112 M104 120 V112', role: 'soft' },
-  { d: 'M10 84 Q40 78 70 82', role: 'soft' },
-  { d: 'M14 82 l4 -4 M30 80 l4 -4 M46 80 l4 -4', role: 'ambient' },
-  ...SEA,
-]
-
-/**
- * Estermont: an island of green hills out at sea, named in "Sons of the
- * Harpy" (episode 44), where Jaime takes Tarth for it, and in Cersei V
- * (chapter 250). The far slopes are hatched; the accent is the highest
- * hill.
- */
-const ESTERMONT: Stroke[] = [
-  { d: 'M14 136 Q30 116 48 112 Q60 104 70 108 Q100 120 146 136' },
-  { d: 'M54 106 Q70 70 92 84 Q108 94 114 122', role: 'accent' },
-  { d: 'M94 88 l5 6 M100 96 l5 6 M106 106 l5 5', role: 'ambient' },
-  { d: 'M28 124 Q40 118 52 122', role: 'soft' },
-  { d: 'M124 128 Q132 124 140 130', role: 'soft' },
-  ...SEA,
-]
-
-/**
  * The Rhoyne: a wide, slow river between low banks, a single boat on it,
  * named in "Kill the Boy" (episode 45) and in The Queenmaker (chapter
  * 247); no scene of the stage is set on it by name. The far bank is
@@ -3032,21 +3015,6 @@ const RHOYNE: Stroke[] = [
     d: 'M20 90 l4 -4 M48 88 l4 -4 M100 90 l4 -4 M130 92 l4 -4',
     role: 'ambient',
   },
-]
-
-/**
- * The Shivering Sea: cold open water with floes of ice, named in
- * "Hardhome" (episode 48) and in Samwell II (chapter 241); no scene is
- * set on it by name. The floes' far sides are hatched; the accent is the
- * largest floe.
- */
-const SHIVERING_SEA: Stroke[] = [
-  { d: 'M50 112 L70 102 H104 L116 114 L98 122 H60 Z', role: 'accent' },
-  { d: 'M20 98 L32 92 H44 L48 100 L36 104 Z' },
-  { d: 'M120 92 L132 88 L146 94 L138 100 H124 Z' },
-  { d: 'M104 102 l4 6 M110 106 l4 6', role: 'ambient' },
-  { d: 'M16 132 q10 -4 20 0 M100 136 q10 -4 20 0', role: 'soft' },
-  ...SEA,
 ]
 
 /**
@@ -3180,12 +3148,10 @@ export const PLACE_DRAWINGS = {
   'shandystone': SHANDYSTONE,
   'greenblood': GREENBLOOD,
   'hayford': HAYFORD,
+  'sows-horn': SOWS_HORN,
   'shield-islands': SHIELD_ISLANDS,
   'quiet-isle': QUIET_ISLE,
-  'planky-town': PLANKY_TOWN,
-  'estermont': ESTERMONT,
   'rhoyne': RHOYNE,
-  'shivering-sea': SHIVERING_SEA,
 } satisfies Drawings
 
 /** Smoke rising from a ruin: two curls. */
@@ -3589,25 +3555,6 @@ const LAST_HEARTH_OVERRUN: Stroke[] = [
 ]
 
 /**
- * The Saltpans after the raid: the same castle on its rise and the ship
- * gone from the quay, the houses roofless and smoke over them, as
- * Brienne's party sees what the raid left in Brienne VII (chapter 263),
- * the books' alone. The accent moves to the smoke.
- */
-const SALTPANS_SACKED: Stroke[] = [
-  ...SALTPANS.slice(0, 3),
-  {
-    d: 'M66 150 V136 L70 132 M78 132 L82 136 V150 M86 150 V138 L90 134 M98 134 L102 138 V150',
-    role: 'soft',
-  },
-  { d: 'M104 150 V146 H150', role: 'ambient' },
-  { d: 'M70 146 l8 -6 M90 146 l8 -6', role: 'ambient' },
-  { d: `${smokeAt(70, 124)} ${smokeAt(92, 128)}`, role: 'accent' },
-  { d: 'M44 100 l4 -3 M44 114 l4 -3', role: 'ambient' },
-  ...SEA,
-]
-
-/**
  * The places later seasons and books destroy, badly damage or rebuild
  * (#1236), each stage pinned in the units that tell it. A show-only stage
  * past the books takes chapter 344, the last, only to order it.
@@ -3754,10 +3701,6 @@ export const placesRedrawn: Redrawings = {
       value: CASTLE_BLACK_REBUILDING,
     },
   ],
-  // #1838: sacked, the books alone (the record's `source`): Brienne's
-  // party sees what the raid left in Brienne VII (AFFC 37, site 263);
-  // episode 46 only orders it.
-  'saltpans': [{ episode: 46, chapter: 263, value: SALTPANS_SACKED }],
   'eastwatch': [
     {
       episode: 67,
