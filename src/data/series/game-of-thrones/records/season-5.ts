@@ -37,8 +37,8 @@ export const season5: ThronesSaga = {
     'doran-martell': {
       role: { it: 'Principe di Dorne', en: 'Prince of Dorne' },
       log: {
-        it: 'La gotta gli ha tolto l’uso delle gambe. Non vuole la guerra per la morte del fratello Oberyn, ucciso in un processo per singolar tenzone: per la legge non è un omicidio. Le figlie di Oberyn chiedono vendetta contro i Lannister, e Doran gliela nega.',
-        en: 'Gout has taken the use of his legs. He will not go to war over the death of his brother Oberyn, who was killed in a trial by combat: by law, that is no murder. Oberyn’s daughters want vengeance on the Lannisters, and Doran refuses them.',
+        it: 'La gotta gli ha tolto l’uso delle gambe. Non vuole la guerra per la morte del fratello Oberyn, ucciso in un processo per singolar tenzone: per la legge non è un omicidio. Chi era più vicino a Oberyn vuole vendetta sui Lannister, e Doran la nega.',
+        en: 'Gout has taken the use of his legs. He will not go to war over the death of his brother Oberyn, who was killed in a trial by combat: by law, that is no murder. Those closest to Oberyn want vengeance on the Lannisters, and Doran refuses them.',
       },
       status: [{ episode: 44, chapter: 228, value: 'alive' }],
       affiliation: [
@@ -55,7 +55,7 @@ export const season5: ThronesSaga = {
         en: 'Captain of Prince Doran’s guards',
       },
       log: {
-        it: 'Sta sempre accanto al principe Doran Martell, armato di un’ascia dal lungo manico. Sbarra la strada a chi il principe non vuole vedere, finché il principe non gli dice di lasciarlo passare.',
+        it: 'Areo sta sempre accanto al principe Doran Martell e porta un’ascia dal lungo manico. Sbarra la strada a chi il principe non vuole vedere, finché il principe non gli dice di lasciarlo passare.',
         en: 'He stands at Prince Doran Martell’s side, armed with a longaxe. He bars the way to anyone the prince does not wish to see, until the prince tells him to let them pass.',
       },
       status: [{ episode: 46, chapter: 228, value: 'alive' }],
@@ -172,8 +172,8 @@ export const season5: ThronesSaga = {
         en: 'Bastard daughter of Oberyn Martell',
       },
       log: {
-        it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al principe Trystane, figlio di Doran, e di incoronarla regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
-        en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son Trystane and crown her queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
+        it: 'È una delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie. Consiglia allo zio Doran di dare in sposa la principessa Myrcella al principe Trystane, figlio di Doran, e di incoronare Myrcella regina, come vuole la legge di Dorne: i Lannister marcerebbero su Dorne e si dissanguerebbero nei suoi passi.',
+        en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son Trystane and crown Myrcella queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
       },
       status: [
         { episode: 42, chapter: 228, source: 'chapter', value: 'imprisoned' },
@@ -214,12 +214,14 @@ export const season5: ThronesSaga = {
       status: [
         { episode: 42, chapter: 228, source: 'chapter', value: 'alive' },
         // Areo Hotah's men take her on the Greenblood, The Queenmaker
-        // (247). Her father has her brought to him from the Spear Tower, The
-        // Princess in the Tower (266); the chapter's synopsis does not say
-        // he frees her, but the Game of Thrones Wiki's "In the books" list
-        // for "The Dance of Dragons" has him release her there (unverified).
+        // (247), and her father keeps her in the Spear Tower through The
+        // Princess in the Tower (266). Doran has her released with Obara,
+        // Nym and Tyene in The Watcher of A Dance with Dragons (site chapter
+        // 310; A Wiki of Ice and Fire, Nymeria Sand, citing ADWD 38), so that
+        // later pin stands (#852). Episode 49, which adapts it, only orders
+        // it.
         { episode: 46, chapter: 247, source: 'chapter', value: 'captured' },
-        { episode: 49, chapter: 266, source: 'chapter', value: 'alive' },
+        { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -233,12 +235,12 @@ export const season5: ThronesSaga = {
     // Books only: The Queenmaker (247).
     'gerold-dayne': {
       role: {
-        it: 'Cavaliere di Eremo Alto, detto Stella Oscura',
+        it: 'Cavaliere di Alto Eremo, detto Stella Nera',
         en: 'Knight of High Hermitage, called Darkstar',
       },
       log: {
-        it: 'È un cavaliere di Casa Dayne, cugino del celebre ser Arthur Dayne. Gerold si unisce al piano della principessa Arianne per incoronare la principessa Myrcella, ma dice ad Arianne che non andrà come lei spera. Quando gli uomini di Areo Hotah tendono la trappola sulla Vena Verde, Gerold fugge.',
-        en: 'He is a knight of House Dayne, a cousin of the famous Ser Arthur Dayne. Gerold joins Princess Arianne’s plan to crown Princess Myrcella, but tells Arianne it will not go as she hopes. When Areo Hotah’s men spring their trap on the Greenblood, Gerold escapes.',
+        it: 'È un cavaliere di Casa Dayne, cugino del celebre ser Arthur Dayne. Gerold si unisce al piano della principessa Arianne per incoronare la principessa Myrcella, ma dice ad Arianne che non andrà come Arianne spera. Quando gli uomini di Areo Hotah tendono la trappola sulla Vena Verde, Gerold fugge.',
+        en: 'He is a knight of House Dayne, a cousin of the famous Ser Arthur Dayne. Gerold joins Princess Arianne’s plan to crown Princess Myrcella, but tells Arianne it will not go as Arianne hopes. When Areo Hotah’s men spring their trap on the Greenblood, Gerold escapes.',
       },
       status: [
         { episode: 46, chapter: 247, source: 'chapter', value: 'alive' },
@@ -248,7 +250,10 @@ export const season5: ThronesSaga = {
           episode: 46,
           chapter: 247,
           source: 'chapter',
-          value: { it: 'Casa Dayne', en: 'House Dayne' },
+          value: {
+            it: 'Casa Dayne di Alto Eremo',
+            en: 'House Dayne of High Hermitage',
+          },
         },
       ],
     },
@@ -288,7 +293,7 @@ export const season5: ThronesSaga = {
       revealedAtChapter: 228,
       name: { it: 'Areo Hotah', en: 'Areo Hotah' },
       summary: {
-        it: 'Il capitano delle guardie del principe Doran Martell, armato di un’ascia dal lungo manico.',
+        it: 'Il capitano delle guardie del principe Doran Martell. Porta un’ascia dal lungo manico.',
         en: 'The captain of Prince Doran Martell’s guards, armed with a longaxe.',
       },
       visual: { art: 'areo-hotah', tint: 'ocher' },
@@ -399,8 +404,8 @@ export const season5: ThronesSaga = {
       revealedAtChapter: 247,
       name: { it: 'Gerold Dayne', en: 'Gerold Dayne' },
       summary: {
-        it: 'Un cavaliere di Casa Dayne detto Stella Oscura, tra i compagni della principessa Arianne.',
-        en: 'A knight of House Dayne called Darkstar, one of Princess Arianne’s companions.',
+        it: 'Un cavaliere di Casa Dayne di Alto Eremo detto Stella Nera, tra i compagni della principessa Arianne.',
+        en: 'A knight of House Dayne of High Hermitage called Darkstar, one of Princess Arianne’s companions.',
       },
       visual: { art: 'gerold-dayne', tint: 'blue' },
     },

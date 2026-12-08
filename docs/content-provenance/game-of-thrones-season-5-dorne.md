@@ -46,7 +46,7 @@ and the Ice and Fire Wiki's pages for the same characters, Arianne Martell,
 Andrey Dalt, Caleotte, Manfrey Martell, Ricasso and Quentyn Martell.
 
 Counts: 8 filed (3 in both media, 1 show only, 4 books only), 7 earlier records
-stepped, 6 owner checks on a gate or a medium, the rest omitted.
+stepped, 7 owner checks on a gate or a medium, the rest omitted.
 
 ## Filed
 
@@ -67,7 +67,9 @@ registry.
 
 - **Doran Martell**: Prince of Dorne, House Martell, alive. `nameSaidAt: 31`,
   because Oberyn's summary and Sunspear's log name him from season 4. Italian
-  Wikipedia, Casa Martell.
+  Wikipedia, Casa Martell. His log tells only what both media tell: those
+  closest to Oberyn want vengeance (in the show Ellaria, in the books the Sand
+  Snakes), and he refuses them.
 - **Areo Hotah**: captain of Prince Doran's guards, House Martell. Italian
   Wikipedia, Personaggi.
 - **Trystane Martell**: Prince Doran's son, betrothed to Myrcella; bound for
@@ -82,16 +84,21 @@ registry.
 - **Nymeria Sand** and **Tyene Sand**: bastard daughters of Oberyn, opened
   `imprisoned` at 228, the Spear Tower at the end of their gate chapter, as the
   Blue Bard opens (#1842). Their release is _A Dance with Dragons_' and waits.
+  Italian: the Casa Martell section has no "Nym" form, so "lady Nym" is not
+  checked.
 - **Arianne Martell**: Princess of Dorne at 228; `captured` at 247 (Areo's men
   on the Greenblood); Prince Doran's heir at 266 (her father tells her Dorne
-  will be hers). `alive` at 266 is unverified: the chapter's synopsis does not
-  say he frees her; only the "In the books" list of "The Dance of Dragons" has
-  him release her.
-- **Gerold Dayne**: knight of High Hermitage, called Darkstar, House Dayne. His
-  log tells his warning to Arianne and his escape, both inside his gate chapter;
-  his blow to Myrcella is named only in The Princess in the Tower (266), so the
-  log leaves it out. "Stella Oscura" and "Eremo Alto" are renderings, the
-  Mondadori forms not checked.
+  will be hers, and keeps her in the Spear Tower); `alive` at 310, ordered at
+  49: Doran has her released with Obara, Nym and Tyene in The Watcher of _A
+  Dance with Dragons_ (A Wiki of Ice and Fire, Nymeria Sand, citing ADWD 38), a
+  later threshold kept (#852). Italian: "Palazzo Vecchio" has no form in the
+  cited section and is not checked.
+- **Gerold Dayne**: knight of High Hermitage, called Darkstar, House Dayne of
+  High Hermitage. His log tells his warning to Arianne and his escape, both
+  inside his gate chapter; his blow to Myrcella is named only in The Princess in
+  the Tower (266), so the log leaves it out. "Stella Nera", "Alto Eremo" and
+  "Casa Dayne di Alto Eremo" are the cited Italian Wikipedia section's forms;
+  "Vena Verde" has no form there and is not checked.
 
 ## Earlier records stepped
 

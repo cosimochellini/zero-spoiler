@@ -515,8 +515,8 @@ The fifth stage, season 5 and the whole of _A Feast for Crows_, prologue to
 chapter 45 (episodes 41–50, site chapters 226–271), is filed under #1834 in
 `records/season-5.ts` and its `SEASON_5_PLACES`; _A Dance with Dragons_ (site
 chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
-Braavos, is in `art/seasons.ts` and stays out of the archive until the season
-files a record (#1835).
+Braavos, is in `art/seasons.ts` and enters the archive with the season's first
+records (#1835), which the Dorne group files.
 
 The Dorne group (#1843) files Doran Martell and Obara Sand in both media
 (episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show

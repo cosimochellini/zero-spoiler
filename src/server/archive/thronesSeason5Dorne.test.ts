@@ -178,10 +178,11 @@ const STATUS_STEPS: {
     source: 'chapter',
     value: 'captured',
   },
+  // Released with the Sand Snakes in A Dance with Dragons (#852).
   {
     id: 'arianne-martell',
     episode: 49,
-    chapter: 266,
+    chapter: 310,
     source: 'chapter',
     value: 'alive',
   },
@@ -390,6 +391,17 @@ describe('the stage’s edge', () => {
         'status',
       ),
     ).toBe('imprisoned')
+  })
+
+  it('keeps Arianne in the Spear Tower for a reader of the books at 271', () => {
+    // Her release is A Dance with Dragons' (310), past the stage.
+    expect(
+      archive.latestOf(
+        reader('chapter', EDGE.chapter),
+        character('arianne-martell'),
+        'status',
+      ),
+    ).toBe('captured')
   })
 
   it('keeps Princess Myrcella in Dorne for a reader of the books at 271', () => {
