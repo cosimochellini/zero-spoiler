@@ -860,4 +860,17 @@ export const dressrosaChronicles = {
       },
     },
   ],
+  'don-chinjao': [
+    {
+      episode: 633,
+      chapter: 708,
+      value: {
+        title: { it: 'La famiglia Chinjao', en: 'The Chinjao family' },
+        body: {
+          it: 'Al Colosseo Corrida si radunano i combattenti di un torneo che ha in palio il Frutto Foco Foco. Nella sala d’attesa [[monkey-d-luffy|Rufy]], che combatte travestito da Lucy, mette al tappeto [[spartan|Spartan]], e un arbitro cerca di buttare Lucy fuori dal torneo. Alcuni membri della famiglia Chinjao intervengono: è stato Spartan a cominciare. Quando Lucy li ringrazia, uno di loro rifiuta il ringraziamento e cerca di attaccarlo, e un altro lo trattiene. Con loro c’è il loro capo, un vecchio calvo con la testa ammaccata: Don Chinjao.',
+          en: 'At the Corrida Colosseum, fighters gather for a tournament whose prize is the Flame-Flame Fruit. In the waiting room, [[monkey-d-luffy|Luffy]], fighting in disguise as Lucy, knocks out [[spartan|Spartan]], and a referee tries to throw Lucy out of the tournament. Members of the Chinjao family speak up: Spartan started the fight. When Lucy thanks them, one of them refuses the thanks and tries to attack him, and another holds him back. Their leader is with them, an old man with a dented bald head: Don Chinjao.',
+        },
+      },
+    },
+  ],
 } satisfies Record<string, Timeline<Story>>

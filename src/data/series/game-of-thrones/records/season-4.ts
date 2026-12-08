@@ -38,10 +38,41 @@ export const season4: ThronesSaga = {
     // Chapter 66; Ice and Fire Wiki, Taena Merryweather).
     'taena-merryweather': {
       relationships: season4Relationships['taena-merryweather'],
-      role: {
-        it: 'Moglie di lord Merryweather',
-        en: 'Wife of Lord Merryweather',
-      },
+      role: [
+        {
+          episode: 36,
+          chapter: 210,
+          source: 'chapter',
+          value: {
+            it: 'Moglie di lord Merryweather',
+            en: 'Wife of Lord Merryweather',
+          },
+        },
+        // Stage 5 (#1842): Jaime asks Cersei why she keeps Lady Taena around
+        // all the time, Jaime II of A Feast for Crows (site chapter 242); in
+        // Cersei III (238) she only warns of a spy and asks advancement.
+        // Episode 42, which adapts Jaime II, only orders it.
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: {
+            it: 'Confidente della regina Cersei',
+            en: 'Queen Cersei’s confidante',
+          },
+        },
+        // Qyburn tells the imprisoned Cersei that Lord Orton and Taena have
+        // fled the city, Cersei X (site chapter 269).
+        {
+          episode: 47,
+          chapter: 269,
+          source: 'chapter',
+          value: {
+            it: 'Fuggita dalla corte con il marito',
+            en: 'Fled from court with her husband',
+          },
+        },
+      ],
       log: {
         it: 'È a corte con il marito, che arriva ad Approdo del Re con i Tyrell. Siede al banchetto di nozze del re. Al processo di Tyrion Lannister giura di averlo visto versare qualcosa nella coppa del re.',
         en: 'She is at court with her husband, who comes to King’s Landing with the Tyrells. She sits at the king’s wedding feast. At Tyrion Lannister’s trial she swears she saw him drop something into the king’s cup.',

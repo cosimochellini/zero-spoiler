@@ -69,8 +69,8 @@ export const zoldyckChronicles = {
       value: {
         title: { it: 'La linea sul sentiero', en: 'The line on the path' },
         body: {
-          it: 'Sulla strada verso [[killua|Killua]], Canaria sbarra il passo a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] e traccia una linea: chi la supera se la vedrà con lei. Gon la oltrepassa e viene colpito col bastone, di nuovo e di nuovo, finché ha un occhio gonfio. Canaria ricorda quando Killua le offrì una mela e la sua amicizia, e lei rifiutò. Quando Gon spezza un blocco di pietra con un pugno e le dice che ha un cuore, piange e chiede aiuto per Killua.',
-          en: 'On the way to [[killua|Killua]], Canary blocks [[gon-freecss|Gon]], [[kurapika|Kurapika]] and [[leorio-paradinight|Leorio]] and draws a line: whoever crosses it answers to her. Gon steps over and is struck with her staff, again and again, until one eye is swollen shut. Canary remembers when Killua offered her an apple and his friendship, and she refused. When Gon shatters a block of stone with his fist and tells her she has a heart, she cries and asks them to help Killua.',
+          it: 'Sulla strada verso [[killua|Killua]], Canaria sbarra il passo a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] e traccia una linea: chi la supera se la vedrà con lei. Gon la oltrepassa e viene colpito col bastone, di nuovo e di nuovo, finché ha un occhio gonfio. Anni prima Killua le aveva offerto la sua amicizia, e lei aveva rifiutato. Quando Gon spezza un blocco di pietra con un pugno e le dice che ha un cuore, piange e chiede aiuto per Killua. Prima che finisca, la madre di Killua la stende con un proiettile. Quando rinviene, dice loro che gli alloggi dei maggiordomi sono vicini e che lì c’è un telefono collegato alla villa.',
+          en: 'On the way to [[killua|Killua]], Canary blocks [[gon-freecss|Gon]], [[kurapika|Kurapika]] and [[leorio-paradinight|Leorio]] and draws a line: whoever crosses it answers to her. Gon steps over and is struck with her staff, again and again, until one eye is swollen shut. Years before, Killua had offered her his friendship, and she had refused. When Gon shatters a block of stone with his fist and tells her she has a heart, she cries and asks them to help Killua. Before she can finish, Killua’s mother knocks her out with a shot. When she comes to, she tells them that the butlers’ quarters are close by, with a phone that connects to the mansion.',
         },
       },
     },
@@ -121,8 +121,8 @@ export const zoldyckChronicles = {
           en: 'The end of the punishment',
         },
         body: {
-          it: 'Zeno entra nella cella di [[killua|Killua]] e gli dice che può uscire: suo padre vuole vederlo. Killua spezza le catene senza fatica. [[milluki|Milki]] protesta e accusa il nonno di viziarlo. Zeno risponde che Killua è speciale e chiede a Milki quanto sia dotato. Milki lo chiama il più talentuoso della storia della famiglia, ma debole di mente, e poi si vanta delle sue invenzioni. Zeno lo giudica un ragazzo sveglio, ma un po’ sciocco.',
-          en: 'Zeno walks into [[killua|Killua]]’s cell and tells him he is free to leave, because his father wants to see him. Killua breaks the chains with ease. [[milluki|Milluki]] protests and accuses Zeno of spoiling him. Zeno answers that Killua is special and asks Milluki how talented he is. Milluki calls him the most gifted in the family’s history but weak in the mind, then boasts about his inventions. Zeno calls him a bright boy with a foolish streak.',
+          it: 'Sotto il Monte Kucruu [[killua|Killua]] è appeso in catene mentre suo fratello [[milluki|Milki]] lo frusta. Zeno, il loro nonno, entra nella cella e dice a Killua che può uscire e che suo padre vuole vederlo. Killua spezza le catene senza fatica e se ne va. Milki protesta e accusa il nonno di viziarlo. Zeno risponde che Killua è speciale e chiede a Milki quanto lo ritenga dotato. Milki lo chiama il più talentuoso della storia della famiglia, ma instabile, e poi si vanta della sua ultima invenzione, una bomba portata da una zanzara che esplode quando punge. Zeno lo giudica un ragazzo sveglio, ma un po’ sciocco.',
+          en: 'Under Kukuroo Mountain, [[killua|Killua]] hangs in chains while his brother [[milluki|Milluki]] whips him. Zeno, their grandfather, walks into the cell and tells Killua that he is free to leave, and his father wants to see him. Killua breaks the chains with ease and goes. Milluki protests and accuses Zeno of spoiling him. Zeno answers that Killua is special and asks Milluki how talented he thinks his brother is. Milluki calls him the most gifted in the family’s history but unsteady, then boasts about his newest invention, a bomb carried by a mosquito that explodes when it bites. Zeno calls him a bright boy with a foolish streak.',
         },
       },
     },
@@ -197,13 +197,10 @@ export const zoldyckChronicles = {
     {
       episode: 24,
       value: {
-        title: {
-          it: 'Lo sguardo dal cespuglio',
-          en: 'The watcher in the bushes',
-        },
+        title: { it: 'Il fratello minore', en: 'The younger brother' },
         body: {
-          it: 'Carte segue la madre nella stanza dove [[killua|Killua]] è incatenato. Poi si nasconde tra i cespugli e osserva in silenzio [[gon-freecss|Gon]] che si scontra con Canaria. Quando la madre si presenta a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]], presenta anche lui. Gon le chiede di dire a Killua che resteranno. Carte, rimasto a fissarli, domanda a Gon chi sia e poi segue la madre dentro il monte.',
-          en: 'Kalluto follows his mother into the room where [[killua|Killua]] is chained. He later hides in the bushes and silently watches [[gon-freecss|Gon]] clash with Canary. When his mother introduces herself to [[gon-freecss|Gon]], [[kurapika|Kurapika]] and [[leorio-paradinight|Leorio]], she introduces him too. Gon asks her to tell Killua they will stay. Kalluto, still staring at them, asks Gon who he is and then follows his mother back into the mountain.',
+          it: 'Carte è il fratello minore di [[killua|Killua]]. È con la madre quando lei stende [[canary|Canaria]], l’apprendista maggiordoma che ha impedito a [[gon-freecss|Gon]], [[kurapika|Kurapika]] e [[leorio-paradinight|Leorio]] di andare oltre. La madre si presenta ai tre come la madre di Killua, e presenta anche lui. Gon chiede perché non possono vedere Killua. Lei risponde che è in isolamento per sua scelta. Poi dice che deve andare. Gon le chiede di dire a Killua che resteranno nei paraggi. Carte rimane indietro a fissare i tre, poi segue la madre dentro il monte.',
+          en: 'Kalluto is [[killua|Killua]]’s younger brother. He is with his mother when she knocks out [[canary|Canary]], the apprentice butler who has kept [[gon-freecss|Gon]], [[kurapika|Kurapika]] and [[leorio-paradinight|Leorio]] from going any farther. His mother introduces herself to the three as Killua’s mother, and introduces Kalluto too. Gon asks why they cannot see Killua. She answers that he is in solitary confinement by his own choice. Then she says she has to go. Gon asks her to tell Killua that they will stay in the area. Kalluto stays behind, staring at the three, then follows his mother back into the mountain.',
         },
       },
     },

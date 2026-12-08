@@ -93,6 +93,10 @@ export const TITLES = {
     // wiki's lower-case page.
     'mag-the-mighty': 'Mag Mar Tun Doh Weg',
     'three-eyed-crow': 'Three-eyed crow',
+    // #1845: the mate's page is his full name, the novice's is
+    // disambiguated.
+    'xhondo': 'Xhondo Dhoru',
+    'pate': 'Pate (novice)',
   },
 }
 
@@ -152,6 +156,8 @@ export const SHOW_TITLES = {
   // later, past the stage.
   'mag-the-mighty': 'Mag Mar Tun Doh Weg',
   'three-eyed-crow': 'Brynden Rivers',
+  // #1846: the wiki titles her by her married name.
+  'walda-frey': 'Walda Bolton',
 }
 
 // The reviewed first-use pins. See the scene evidence in the Nen inventory.

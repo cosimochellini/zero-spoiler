@@ -105,8 +105,8 @@ export const yorknewCityChronicles = {
       value: {
         title: { it: 'Il bacio', en: 'The kiss' },
         body: {
-          it: 'Versé è tra i candidati chiusi nella stanza con [[kurapika|Kurapika]]. Quando [[squala|Squala]] ammette di essere un infiltrato, dice di aver già dato i suoi ordini e che non li rivelerà, nemmeno sotto tortura. Versé gli si avvicina e lo bacia. Il suo Nen rende suo servitore chiunque lei baci, e Squala parla.',
-          en: 'Baise is one of the applicants locked in the room with [[kurapika|Kurapika]]. When [[squala|Squala]] admits to being a plant, he says he has already given his orders and will not reveal them, even under torture. Baise walks up to him and kisses him. Her Nen makes anyone she kisses her servant, and Squala talks.',
+          it: 'Versé è tra i candidati a un lavoro da guardia del corpo, chiusi in una stanza con [[kurapika|Kurapika]] mentre figure vestite di nero li attaccano. Kurapika passa la sua catena davanti a ciascuno per scoprire chi è un infiltrato: davanti a lei resta ferma, ma davanti a [[squala|Squala]] reagisce. [[basho|Basho]] scrive un haiku che brucerà chi mente, poi chiede a ognuno se è un infiltrato, e Versé supera la prova. Squala ammette di esserlo. Dice di aver già dato i suoi ordini e che non li rivelerà, nemmeno sotto tortura. Versé gli si avvicina e lo bacia. Il suo Nen rende suo servitore chiunque lei baci, e Squala parla.',
+          en: 'Baise is one of the applicants for a bodyguard job, locked in a room with [[kurapika|Kurapika]] while figures in black attack them. Kurapika holds his chain in front of each applicant to find out who is a plant: it stays still in front of her, but it reacts in front of [[squala|Squala]]. [[basho|Basho]] writes a haiku that will burn anyone who lies, then asks each of them whether they are a plant, and Baise passes. Squala admits he is one. He says he has already given his orders and will not reveal them, even under torture. Baise walks up to him and kisses him. Her Nen makes anyone she kisses her servant, and Squala talks.',
         },
       },
     },
@@ -413,15 +413,15 @@ export const yorknewCityChronicles = {
     },
   ],
   'feitan': [
-    // The stage is chapter 73 and episode 43, the balloon chapter 74, the ledge above the canyon chapter 75 (pages 1-16), all in episode 43. Franklin is named only from chapter 76. His torture of the auctioneer is chapter-only, and of Owl left out.
+    // The stage is chapter 73 and episode 43, the balloon and the call chapter 74, both in episode 43: filed at his record's own pair. Franklin is named only from chapter 76, the leader only from episode 54. His torture of the auctioneer is chapter-only, and of Owl left out; the ledge of chapter 75 is a bare appearance.
     {
       episode: 43,
-      chapter: 75,
+      chapter: 74,
       value: {
         title: { it: 'Il benvenuto', en: 'The welcome' },
         body: {
-          it: 'Feitan sale sul palco dell’asta sotterranea con un altro membro della Brigata Fantasma e dà il benvenuto agli ospiti. Poi l’altro spara proiettili di aura che uccidono quasi tutti i presenti. Feitan è tra i membri che fuggono in mongolfiera con [[uvogin|Uborghin]], che ha trovato il caveau già vuoto. Quando la mafia abbatte la mongolfiera, Feitan guarda dall’alto di una parete di roccia con gli altri, mentre Uborghin affronta la mafia da solo.',
-          en: 'Feitan walks onto the stage of the Underground Auction with another member of the Phantom Troupe and welcomes the guests. Then the other member fires bullets of aura that kill nearly everyone in the hall. Feitan is among the members who flee in a hot-air balloon with [[uvogin|Uvogin]], who found the vault already empty. When the Mafia shoots the balloon down, Feitan watches from a ledge with the others while Uvogin takes on the Mafia alone.',
+          it: 'Feitan è un membro della Brigata Fantasma. All’asta sotterranea, quando gli ospiti della mafia hanno preso posto, sale sul palco con un altro membro, dà il benvenuto ai presenti e taglia corto con le formalità. L’altro spara proiettili di aura che uccidono quasi tutti in sala. [[baise|Versé]] e [[ivlenkov|Ivlenkov]] scappano fuori, ma [[shizuku|Shizuku]] li aspetta all’uscita e li uccide, poi ripulisce la sala da corpi e sangue con il suo aspirapolvere. Il caveau però è già vuoto: la merce è stata spostata prima che arrivasse la Brigata. Feitan se ne va in mongolfiera con [[uvogin|Uborghin]] e altri membri, mentre Uborghin fa rapporto al loro capo per telefono.',
+          en: 'Feitan is a member of the Phantom Troupe. At the Underground Auction, once the Mafia’s guests have taken their seats, he walks onto the stage with another member, welcomes them and cuts the formalities short. The other member fires bullets of aura that kill nearly everyone in the hall. [[baise|Baise]] and [[ivlenkov|Ivlenkov]] run out, but [[shizuku|Shizuku]] is waiting outside and kills them, then clears the hall of bodies and blood with her vacuum cleaner. The vault, though, is already empty: the goods were moved before the Troupe arrived. Feitan leaves in a hot-air balloon with [[uvogin|Uvogin]] and other members, while Uvogin reports to their leader by phone.',
         },
       },
     },
@@ -574,8 +574,8 @@ export const yorknewCityChronicles = {
       value: {
         title: { it: 'Le sanguisughe', en: 'Leeches' },
         body: {
-          it: 'Sanguisuga è una delle Bestie dell’Ombra mandate contro [[uvogin|Uborghin]]. Quando i peli di [[porcupine|Porcospino]] trattengono il pugno di Uborghin e il veleno di [[rabid-dog|Cane selvatico]] lo fa crollare, Sanguisuga si avvicina e gli riempie il corpo di sanguisughe. Uborghin si gira e gli affonda i denti nella testa, uccidendolo. Poi sputa un pezzo del cranio di Sanguisuga contro Cane selvatico, trapassandogli la testa.',
-          en: 'Leech is one of the Shadow Beasts sent after [[uvogin|Uvogin]]. Once [[porcupine|Porcupine]]’s hairs hold Uvogin’s fist and [[rabid-dog|Rabid Dog]]’s poison brings him down, Leech moves in and fills Uvogin’s body with leeches. Uvogin turns and bites into Leech’s head, killing him. Then he spits a piece of Leech’s skull at Rabid Dog, and it goes through his head.',
+          it: 'Sanguisuga è una delle Bestie dell’Ombra, scelte dai Dieci Anziani, i capi della mafia. Quando [[uvogin|Uborghin]] affronta la mafia da solo, le Bestie dell’Ombra scendono a combatterlo. I peli di [[porcupine|Porcospino]] trattengono il pugno di Uborghin, e i morsi di [[rabid-dog|Cane selvatico]] portano un veleno che lo fa crollare. Sanguisuga si avvicina e gli riempie il corpo di sanguisughe. Uborghin si gira e gli affonda i denti nella testa, uccidendolo. Poi sputa un pezzo del cranio di Sanguisuga contro Cane selvatico, trapassandogli la testa. Dopo, [[shizuku|Shizuku]] riesce ad aspirare il veleno dal corpo di Uborghin con il suo aspirapolvere, ma non le sanguisughe, perché sono vive.',
+          en: 'Leech is one of the Shadow Beasts, chosen by the Ten Dons, the leaders of the Mafia. When [[uvogin|Uvogin]] takes on the Mafia alone, the Shadow Beasts go down to face him. [[porcupine|Porcupine]]’s hairs hold Uvogin’s fist, and [[rabid-dog|Rabid Dog]]’s bites carry a poison that brings him down. Leech moves in and fills Uvogin’s body with leeches. Uvogin turns and bites into Leech’s head, killing him. Then he spits a piece of Leech’s skull at Rabid Dog, and it goes through his head. Afterwards [[shizuku|Shizuku]] can suck the poison out of Uvogin with her vacuum cleaner, but not the leeches, because they are alive.',
         },
       },
     },
@@ -936,15 +936,15 @@ export const yorknewCityChronicles = {
     },
   ],
   'kortopi': [
-    // Chapter 100 and episode 53. The copies of the members’ bodies are told in episode 53 but explained in the chapters only later, so they are left out. Italian: La Mano Sinistra di Dio e la Mano Destra del Diavolo (Italian Wikipedia, Brigata Fantasma).
+    // Chapter 100 and episode 53: the man backstage, the gold sword and the vase are on both pages. The copies of the members’ bodies are told in episode 53 but explained in the chapters only later, so they are left out. Italian: La Mano Sinistra di Dio e la Mano Destra del Diavolo (Italian Wikipedia, Brigata Fantasma).
     {
       episode: 53,
       chapter: 100,
       value: {
         title: { it: 'Copie', en: 'Copies' },
         body: {
-          it: 'Kortopi è uno dei membri della Brigata Fantasma. Quando la Brigata manda avanti di nascosto l’asta riaperta, lui crea copie esatte degli oggetti rubati con la sua abilità, La Mano Sinistra di Dio e la Mano Destra del Diavolo. [[pakunoda|Pakunoda]] porta le copie sul palco, e le offerte vanno avanti senza che nessuno se ne accorga. Intanto [[shalnark|Shalnark]] controlla il banditore con il suo Nen.',
-          en: 'Kortopi is one of the members of the Phantom Troupe. When the Troupe runs the reopened auction from backstage, he makes exact copies of the stolen items with his ability, Gallery Fake. [[pakunoda|Pakunoda]] brings the copies onto the stage, and the bidding goes on without anyone noticing. Meanwhile [[shalnark|Shalnark]] controls the auctioneer with his Nen.',
+          it: 'Kortopi è uno dei membri della Brigata Fantasma. L’asta sotterranea riapre, ma dietro le quinte la manda avanti di nascosto la Brigata. Quando un uomo della mafia, sollevato che il pericolo sia passato, cerca da accendere, [[hisoka|Hisoka]] gli porge il fuoco e [[machi|Machi]] lo uccide. [[shalnark|Shalnark]] controlla il banditore con il suo Nen, e [[pakunoda|Pakunoda]] porta sul palco il primo lotto, una spada d’oro. Quando tocca a un vaso di porcellana, i membri ne trovano l’originale tra la merce rubata, e Kortopi ne crea una copia esatta con la sua abilità, La Mano Sinistra di Dio e la Mano Destra del Diavolo. Pakunoda porta la copia sul palco, e le offerte vanno avanti senza che nessuno se ne accorga.',
+          en: 'Kortopi is one of the members of the Phantom Troupe. The Underground Auction reopens, but the Troupe is secretly running it from backstage. When a Mafia man there, relieved that the danger has passed, looks for a light, [[hisoka|Hisoka]] offers him one and [[machi|Machi]] kills him. [[shalnark|Shalnark]] controls the auctioneer with his Nen, and [[pakunoda|Pakunoda]] brings out the first item, a gold sword. When a porcelain vase comes up next, the members find the original among the stolen goods, and Kortopi makes an exact copy of it with his ability, Gallery Fake. Pakunoda brings the copy onto the stage, and the bidding goes on without anyone noticing.',
         },
       },
     },

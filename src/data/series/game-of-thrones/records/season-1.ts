@@ -3276,6 +3276,59 @@ export const season1: ThronesSaga = {
             en: 'Hidden in the Vale as Alayne Stone, Petyr Baelish’s bastard daughter',
           },
         },
+        // Stage 5 (#1846): Petyr's plan for her, split by medium. The books':
+        // in Alayne II of A Feast for Crows (chapter 267), at the Gates of
+        // the Moon, Petyr gives her a marriage contract with Harrold
+        // Hardyng, Lord Robert's heir, whose approval she must win before
+        // they are betrothed (A Wiki of Ice and Fire, Chapter 41). "The Wars
+        // To Come" (episode 41), the first episode that lists the chapter,
+        // only orders it.
+        {
+          episode: 41,
+          chapter: 267,
+          source: 'chapter',
+          value: {
+            it: 'Nascosta nella Valle come Alayne Stone, destinata da Petyr Baelish a Harrold Hardyng',
+            en: 'Hidden in the Vale as Alayne Stone, meant by Petyr Baelish for Harrold Hardyng',
+          },
+        },
+        // The show's: past Moat Cailin he tells her she will marry Ramsay
+        // Bolton, and the Boltons greet her at Winterfell in "High Sparrow"
+        // (episode 43). The books' Boltons wed another girl in A Dance with
+        // Dragons: Reek II (chapter 292), where Ramsay meets her, is the
+        // chapter the episode page lists, and only orders this step.
+        {
+          episode: 43,
+          chapter: 292,
+          source: 'episode',
+          value: {
+            it: 'Portata a Grande Inverno per sposare Ramsay Bolton',
+            en: 'Brought to Winterfell to marry Ramsay Bolton',
+          },
+        },
+        // The show's alone: she weds Ramsay in the godswood of Winterfell in
+        // "Unbowed, Unbent, Unbroken" (episode 46). The books' wedding is
+        // another girl's, in The Prince of Winterfell (chapter 309), which
+        // only orders it (#852).
+        {
+          episode: 46,
+          chapter: 309,
+          source: 'episode',
+          value: { it: 'Moglie di Ramsay Bolton', en: 'Ramsay Bolton’s wife' },
+        },
+        // The show's alone: she and Theon jump from the walls of Winterfell
+        // in "Mother's Mercy" (episode 50). The books' Theon jumps with
+        // another girl in Theon I of A Dance with Dragons (chapter 323),
+        // which only orders it.
+        {
+          episode: 50,
+          chapter: 323,
+          source: 'episode',
+          value: {
+            it: 'Saltata dalle mura di Grande Inverno con Theon Greyjoy',
+            en: 'Leapt from the walls of Winterfell with Theon Greyjoy',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Il re propone a suo padre di darla in sposa al principe ereditario.',
@@ -3318,6 +3371,41 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Su una nave diretta a Braavos',
             en: 'On a ship bound for Braavos',
+          },
+        },
+        // Stage 5 (#1844): the temple of the Many-Faced God takes her in:
+        // "The House of Black and White" (episode 42), where Jaqen lets her
+        // in, and Arya I of A Feast for Crows (chapter 232), where the old
+        // priest asks if she is hungry.
+        {
+          episode: 42,
+          chapter: 232,
+          value: {
+            it: 'Accolta in un tempio di Braavos',
+            en: 'Taken in by a temple in Braavos',
+          },
+        },
+        // Sent out of the temple under another name: "Hardhome" (episode
+        // 48), where she sells shellfish as Lanna and reports back to the
+        // temple, and Arya II (chapter 248), where the priest sends her to
+        // the fishmonger's household and she chooses the name Cat.
+        {
+          episode: 48,
+          chapter: 248,
+          value: {
+            it: 'Mandata fuori dal tempio sotto falso nome',
+            en: 'Sent out of the temple under another name',
+          },
+        },
+        // Struck blind in the temple: "Mother's Mercy" (episode 50) and Cat
+        // of the Canals (chapter 260), the morning after the waif's warm
+        // milk.
+        {
+          episode: 50,
+          chapter: 260,
+          value: {
+            it: 'Resa cieca nel tempio di Braavos',
+            en: 'Struck blind in the temple in Braavos',
           },
         },
       ],
@@ -3824,6 +3912,32 @@ export const season1: ThronesSaga = {
             en: 'Ramsay’s envoy to the ironborn at Moat Cailin',
           },
         },
+        // Stage 5 (#1846): Ramsay's servant at Winterfell. In "High Sparrow"
+        // (episode 43) he serves the Boltons' table there; the books bring
+        // him to Winterfell for Ramsay's wedding in The Prince of Winterfell
+        // of A Dance with Dragons (chapter 309), a later threshold kept
+        // (#852).
+        {
+          episode: 43,
+          chapter: 309,
+          value: {
+            it: 'Servo di Ramsay a Grande Inverno',
+            en: 'Ramsay’s servant at Winterfell',
+          },
+        },
+        // He jumps from the walls of Winterfell with Ramsay's wife: Sansa in
+        // "Mother's Mercy" (episode 50), another girl in Theon I of A Dance
+        // with Dragons (chapter 323), a later threshold kept (#852). Where
+        // they land is the next season's and the next book's, so his status
+        // stays as it is.
+        {
+          episode: 50,
+          chapter: 323,
+          value: {
+            it: 'Saltato dalle mura di Grande Inverno con la moglie di Ramsay',
+            en: 'Leapt from the walls of Winterfell with Ramsay’s wife',
+          },
+        },
       ],
       // Stage 4 (#1753): the name his captor gives him. In "Mhysa" (episode
       // 30) Ramsay tells him he smells and gives him the name, and beats him
@@ -4122,7 +4236,30 @@ export const season1: ThronesSaga = {
     'aemon': {
       relationships: season1Relationships.aemon,
       chronicle: season1Chronicles.aemon,
-      role: { it: 'Maestro di Castello Nero', en: 'Maester of Castle Black' },
+      role: [
+        {
+          episode: 3,
+          chapter: 22,
+          value: {
+            it: 'Maestro di Castello Nero',
+            en: 'Maester of Castle Black',
+          },
+        },
+        // Stage 5 (#1845), the books' alone: Jon sends him to Oldtown by sea
+        // with Sam and Gilly in Samwell I of A Feast for Crows (chapter
+        // 231). The show keeps him at Castle Black until he dies there in
+        // "The Gift" (episode 47); episode 42, the first whose "In the
+        // books" lists Samwell I, only orders it.
+        {
+          episode: 42,
+          chapter: 231,
+          source: 'chapter',
+          value: {
+            it: 'Maestro dei Guardiani della notte, mandato per mare a Vecchia Città',
+            en: 'Maester of the Night’s Watch, sent to Oldtown by sea',
+          },
+        },
+      ],
       log: {
         it: 'È molto anziano e cieco. Siede con il lord comandante quando a Tyrion Lannister viene chiesto di far sapere a corte che la Barriera ha bisogno di uomini.',
         en: 'He is very old and blind. He sits with the Lord Commander when Tyrion Lannister is asked to tell the court that the Wall needs men.',
@@ -4183,6 +4320,34 @@ export const season1: ThronesSaga = {
             en: 'Steward to the Lord Commander',
           },
         },
+        // Stage 5 (#1845): bound for the Citadel to train as a maester.
+        // "Mother's Mercy" (episode 50), where Sam asks Jon to send him to
+        // Oldtown in Aemon's place and Jon lets him go with Gilly, and
+        // Samwell I of A Feast for Crows (chapter 231), where Jon sends him
+        // to the Citadel to replace Aemon, by sea with Gilly and the old
+        // maester. He reaches the Citadel in Samwell V (271), the next step.
+        {
+          episode: 50,
+          chapter: 231,
+          value: {
+            it: 'Confratello dei Guardiani della notte, diretto alla Cittadella per diventare maestro',
+            en: 'Brother of the Night’s Watch, bound for the Citadel to train as a maester',
+          },
+        },
+        // Stage 5 (#1845), the books' alone: he reaches the Citadel in
+        // Samwell V (chapter 271), where Alleras takes him to Archmaester
+        // Marwyn. No season-5 episode adapts the chapter, so the season's
+        // last episode, 50, only orders it, as it does Alleras and Marwyn.
+        // The show brings him to the Citadel in season 6.
+        {
+          episode: 50,
+          chapter: 271,
+          source: 'chapter',
+          value: {
+            it: 'Confratello dei Guardiani della notte, alla Cittadella per diventare maestro',
+            en: 'Brother of the Night’s Watch, at the Citadel to train as a maester',
+          },
+        },
       ],
       log: {
         it: 'Arriva a Castello Nero grasso, impacciato e incapace di combattere. Alliser Thorne lo umilia nel cortile, e Jon prende le sue difese. Racconta che è stato suo padre a mandarlo alla Barriera.',
@@ -4223,6 +4388,45 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord Comandante facente funzione dei Guardiani della notte',
             en: 'Acting Lord Commander of the Night’s Watch',
+          },
+        },
+        // Stage 5 (#1845), the show's alone: the acting post ends when the
+        // brothers choose Jon Lord Commander over him in "The House of Black
+        // and White" (episode 42). Samwell V of A Storm of Swords (chapter
+        // 222), whose choosing Jon's own step pins at 223, only orders it.
+        {
+          episode: 42,
+          chapter: 223,
+          source: 'episode',
+          value: {
+            it: 'Confratello dei Guardiani della notte',
+            en: 'Brother of the Night’s Watch',
+          },
+        },
+        // Stage 5 (#1845), the show's alone: Jon names him First Ranger in
+        // "High Sparrow" (episode 43). Jon II of A Dance with Dragons
+        // (chapter 279), which the episode adapts for that scene, only
+        // orders it; the books never make him First Ranger.
+        {
+          episode: 43,
+          chapter: 279,
+          source: 'episode',
+          value: {
+            it: 'Primo Ranger dei Guardiani della notte',
+            en: 'First Ranger of the Night’s Watch',
+          },
+        },
+        // The show's alone: he leads the brothers who stab Jon in
+        // "Mother's Mercy" (episode 50). In the books another brother leads
+        // the attack in Jon XIII of A Dance with Dragons (chapter 341),
+        // which only orders it.
+        {
+          episode: 50,
+          chapter: 341,
+          source: 'episode',
+          value: {
+            it: 'Capo dell’ammutinamento contro il Lord Comandante Jon Snow',
+            en: 'Leader of the mutiny against Lord Commander Jon Snow',
           },
         },
       ],
@@ -4308,9 +4512,31 @@ export const season1: ThronesSaga = {
             en: 'Queen, mother of the new king',
           },
         },
+        // Stage 5 (#1842), books only: in Cersei I of A Feast for Crows
+        // (site chapter 229) Jaime refuses to be Hand and she tells him she
+        // will rule as queen regent until Tommen comes of age. The show never
+        // makes her regent; episode 41 only orders it.
+        {
+          episode: 41,
+          chapter: 229,
+          source: 'chapter',
+          value: {
+            it: 'Regina reggente per re Tommen',
+            en: 'Queen regent for King Tommen',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
+        // Stage 5 (#1842): the Faith takes her at the Great Sept and the
+        // septas lock her in a cell: "The Gift" (episode 47) and Cersei X
+        // (site chapter 269).
+        { episode: 47, chapter: 269, value: 'imprisoned' },
+        // Back in the Red Keep after her walk of atonement, awaiting trial:
+        // "Mother's Mercy" (episode 50). The books tell the walk in Cersei II
+        // of A Dance with Dragons (site chapter 337), so that later pin
+        // stands (#852) and nothing of it is told before then.
+        { episode: 50, chapter: 337, value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -4356,6 +4582,13 @@ export const season1: ThronesSaga = {
         // (episode 27) and Jaime VI of A Storm of Swords (chapter 188,
         // #1637).
         { episode: 27, chapter: 188, value: 'alive' },
+        // Stage 5 (#1843), the show alone: Areo Hotah's guards take him in
+        // the Water Gardens, "Unbowed, Unbent, Unbroken" (episode 46), and
+        // Prince Doran receives him and agrees to send Myrcella home with
+        // him, "The Dance of Dragons" (episode 49). The books' Jaime never
+        // goes to Dorne; chapters 247 and 266 only order them.
+        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -4367,6 +4600,17 @@ export const season1: ThronesSaga = {
           episode: 1,
           chapter: 5,
           value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
+        // #1848, the show's alone: in Daenerys's service from "Hardhome"
+        // (episode 48), ordered at Tyrion XII (338), as his role step is.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Al servizio di Daenerys Targaryen',
+            en: 'Daenerys Targaryen’s service',
+          },
         },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
@@ -4447,6 +4691,92 @@ export const season1: ThronesSaga = {
           chapter: 221,
           value: { it: 'Fuggiasco', en: 'Fugitive' },
         },
+        // #1848, stage 5: Tyrion and Varys's road. Every book side is A
+        // Dance with Dragons (site 272 + its chapter N), a later threshold
+        // kept (#852): nothing of it is told at 271. A Feast for Crows has no
+        // Tyrion chapter.
+        // He sets out east to Daenerys: "The Wars To Come" (episode 41),
+        // where he agrees to ride with Varys to Meereen to meet her, and
+        // Tyrion II (Chapter 5, site 277), where Illyrio sends him on to meet
+        // her (Game of Thrones Wiki, the episode; A Wiki of Ice and Fire,
+        // Chapter 5). Tyrion I (273) has Illyrio only propose her.
+        {
+          episode: 41,
+          chapter: 277,
+          value: {
+            it: 'Fuggiasco, in viaggio verso est per raggiungere Daenerys Targaryen',
+            en: 'Fugitive, on his way east to Daenerys Targaryen',
+          },
+        },
+        // Jorah's captive: "High Sparrow" (episode 43), where Jorah seizes
+        // him on the Long Bridge of Volantis, and Tyrion VII (Chapter 27,
+        // site 299), where Tyrion tells his captor he knows him for Ser Jorah
+        // Mormont. Tyrion VI (294) has an unnamed man seize him in Selhorys,
+        // so the role names Jorah only from 299; the status opens at 294.
+        {
+          episode: 43,
+          chapter: 299,
+          value: {
+            it: 'Prigioniero di Jorah Mormont',
+            en: 'Jorah Mormont’s captive',
+          },
+        },
+        // The show's alone: Malko's slavers take him and Jorah on the shore
+        // of Slaver's Bay in "Unbowed, Unbent, Unbroken" (episode 46),
+        // ordered at Tyrion IX (Chapter 40, site 312), which the episode
+        // page lists for the slavers sighting them. The books' slavers take
+        // the ship off-page, and Tyrion X (319) opens at the auction.
+        {
+          episode: 46,
+          chapter: 312,
+          source: 'episode',
+          value: {
+            it: 'Prigioniero di schiavisti, insieme a Jorah Mormont',
+            en: 'Captive of slavers, with Jorah Mormont',
+          },
+        },
+        // Sold with Jorah to one master, Yezzan zo Qaggaz: "The Gift"
+        // (episode 47), where Yezzan buys Jorah and then Tyrion, and Tyrion
+        // X (Chapter 47, site 319), where Yezzan buys Tyrion and Penny and
+        // then Jorah (Game of Thrones Wiki, the episode and Malko; A Wiki of
+        // Ice and Fire, Chapter 47). Yezzan is not filed, so the text does
+        // not name him.
+        {
+          episode: 47,
+          chapter: 319,
+          value: {
+            it: 'Schiavo, comprato dallo stesso padrone di Jorah Mormont',
+            en: 'Slave, bought by the same master as Jorah Mormont',
+          },
+        },
+        // The show's alone from here: the books' Tyrion stays a slave of the
+        // Yunkai'i outside Meereen and never meets Daenerys in A Dance with
+        // Dragons. Brought before her, he is spared and kept as her adviser
+        // in "Hardhome" (episode 48; Game of Thrones Wiki, the episode),
+        // ordered at Tyrion XII (Chapter 66, site 338), the one Tyrion
+        // chapter the episode page lists.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Consigliere di Daenerys Targaryen',
+            en: 'Adviser to Daenerys Targaryen',
+          },
+        },
+        // Left with Grey Worm and Missandei to keep Meereen while Jorah and
+        // Daario search for Daenerys, in "Mother's Mercy" (episode 50),
+        // ordered at The Queensguard (Chapter 55, site 327), as #1847 orders
+        // Grey Worm's and Missandei's steps of the same scene.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Consigliere di Daenerys Targaryen, aiuta a governare Meereen in assenza della regina',
+            en: 'Adviser to Daenerys Targaryen, helping run Meereen in the queen’s absence',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
@@ -4459,6 +4789,15 @@ export const season1: ThronesSaga = {
         // `captured` throughout (#1771, `CharacterStatus`).
         { episode: 32, chapter: 204, value: 'captured' },
         { episode: 40, chapter: 221, value: 'alive' },
+        // #1848: seized and held, by Jorah, then by slavers, then as a
+        // slave: "High Sparrow" (episode 43) and Tyrion VI (Chapter 22, site
+        // 294), where a Westerosi man takes him prisoner in Selhorys to be
+        // delivered to the queen (A Wiki of Ice and Fire, Chapter 22).
+        { episode: 43, chapter: 294, value: 'captured' },
+        // The show's alone: Daenerys spares him and takes him into her
+        // service, "Hardhome" (episode 48), ordered at Tyrion XII (338). The
+        // books keep him a slave past the stage.
+        { episode: 48, chapter: 338, source: 'episode', value: 'alive' },
       ],
     },
     'tywin-lannister': {
@@ -4569,6 +4908,41 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Principessa mandata a Dorne',
             en: 'Princess sent to Dorne',
+          },
+        },
+        // Stage 5 (#1843), books only: Princess Arianne's plot to crown her
+        // ends on the Greenblood, where Myrcella is left bleeding, The
+        // Queenmaker of A Feast for Crows (site chapter 247). The Princess in
+        // the Tower (266) tells that Gerold Dayne's stroke has scarred her
+        // face. Episodes 46 and 49, which adapt them, only order them.
+        {
+          episode: 46,
+          chapter: 247,
+          source: 'chapter',
+          value: {
+            it: 'Principessa ferita in un complotto per incoronarla',
+            en: 'Princess wounded in a plot to crown her',
+          },
+        },
+        {
+          episode: 49,
+          chapter: 266,
+          source: 'chapter',
+          value: {
+            it: 'Principessa sfregiata in un complotto per incoronarla',
+            en: 'Princess scarred in a plot to crown her',
+          },
+        },
+        // Prince Doran agrees to send her home to King's Landing, with his
+        // son as her escort: "The Dance of Dragons" (episode 49). The books
+        // tell it in The Watcher of A Dance with Dragons (site chapter 310),
+        // so that later pin stands (#852).
+        {
+          episode: 49,
+          chapter: 310,
+          value: {
+            it: 'Principessa rimandata ad Approdo del Re',
+            en: 'Princess sent home to King’s Landing',
           },
         },
       ],
@@ -4723,7 +5097,27 @@ export const season1: ThronesSaga = {
         it: 'È l’unico figlio di Lysa e il giovane lord del Nido dell’Aquila. Sua madre governa la Valle in suo nome.',
         en: 'He is Lysa’s only son and the young lord of the Eyrie. His mother rules the Vale in his name.',
       },
-      role: { it: 'Lord del Nido dell’Aquila', en: 'Lord of the Eyrie' },
+      role: [
+        {
+          episode: 5,
+          chapter: 35,
+          value: { it: 'Lord del Nido dell’Aquila', en: 'Lord of the Eyrie' },
+        },
+        // Stage 5 (#1846), the show's alone: Lord Yohn Royce takes him as his
+        // ward at Runestone to train him to fight in "The Wars To Come"
+        // (episode 41). The books' Lords Declarant ask for the same and are
+        // refused; Alayne II of A Feast for Crows (chapter 267), the Vale
+        // chapter the episode page lists, only orders it.
+        {
+          episode: 41,
+          chapter: 267,
+          source: 'episode',
+          value: {
+            it: 'Lord del Nido dell’Aquila, pupillo di lord Yohn Royce',
+            en: 'Lord of the Eyrie, Lord Yohn Royce’s ward',
+          },
+        },
+      ],
       status: [{ episode: 5, chapter: 35, value: 'alive' }],
     },
     'bronn': {
@@ -4823,8 +5217,51 @@ export const season1: ThronesSaga = {
             en: 'Knight betrothed to Lollys Stokeworth',
           },
         },
+        // Stage 5 (#1843), split by medium. The show: at Castle Stokeworth
+        // Jaime tells him that the queen has given Lollys to Ser Wyllis
+        // Bracken, and takes him to Dorne to bring Myrcella home, "The House
+        // of Black and White" (episode 42); chapter 242, which the episode
+        // adapts for him, only orders it. The books: he has wed Lollys and
+        // lives at Stokeworth, where he names her son Tyrion Tanner, Jaime
+        // II of A Feast for Crows (site chapter 242).
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere al seguito di Jaime nella missione a Dorne',
+            en: 'Knight on Jaime’s mission to Dorne',
+          },
+        },
+        {
+          episode: 42,
+          chapter: 242,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere sposato con Lollys Stokeworth',
+            en: 'Knight wed to Lollys Stokeworth',
+          },
+        },
+        // Books only: Lady Tanda dies and he calls himself Lord Stokeworth,
+        // Cersei VIII (site chapter 262). Episode 44 only orders it.
+        {
+          episode: 44,
+          chapter: 262,
+          source: 'chapter',
+          value: { it: 'Lord di Stokeworth', en: 'Lord of Stokeworth' },
+        },
       ],
-      status: [{ episode: 4, chapter: 32, value: 'alive' }],
+      status: [
+        { episode: 4, chapter: 32, value: 'alive' },
+        // Stage 5 (#1843), the show alone: Areo Hotah's guards take him
+        // after the fight in the Water Gardens, "Unbowed, Unbent, Unbroken"
+        // (episode 46), and Prince Doran lets him go with Jaime, "The Dance
+        // of Dragons" (episode 49). The books' Bronn never goes to Dorne;
+        // chapters 247 and 266, which the episodes adapt for the plot in the
+        // Water Gardens, only order them.
+        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
+      ],
     },
     'shae': {
       relationships: season1Relationships.shae,
@@ -5173,6 +5610,22 @@ export const season1: ThronesSaga = {
             en: 'Lord of Harrenhal and widower of Lysa Arryn',
           },
         },
+        // Stage 5 (#1846), the books' alone: in Sansa I of A Feast for Crows
+        // (chapter 236) Lord Nestor Royce tells him that Yohn Royce is
+        // gathering lords to remove him as Lord Protector of the Vale (A
+        // Wiki of Ice and Fire, Chapter 10). The show names the title later
+        // (the Game of Thrones Wiki cites it to episode 67; owner check), so
+        // this step is the books' for now; episode 41, the season's first
+        // Vale episode, only orders it.
+        {
+          episode: 41,
+          chapter: 236,
+          source: 'chapter',
+          value: {
+            it: 'Lord Protettore della Valle e lord di Harrenhal',
+            en: 'Lord Protector of the Vale and Lord of Harrenhal',
+          },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 3 and site
       // chapter 19. Show: season 1 episode 3 (GOT103): master of coin, his man
@@ -5200,7 +5653,52 @@ export const season1: ThronesSaga = {
     'varys': {
       relationships: season1Relationships.varys,
       chronicle: season1Chronicles.varys,
-      role: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
+      role: [
+        {
+          episode: 3,
+          chapter: 19,
+          value: { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
+        },
+        // #1848, stage 5: gone from the court since he got Tyrion out of the
+        // city. "The Wars To Come" (episode 41) has him in Pentos with
+        // Tyrion, unable to go back to King's Landing; Cersei I of A Feast
+        // for Crows (site chapter 229, Chapter 3) has Cersei find him absent
+        // from the Red Keep and send Ser Meryn to find him (Game of Thrones
+        // Wiki, the episode; A Wiki of Ice and Fire, Chapter 3).
+        {
+          episode: 41,
+          chapter: 229,
+          value: {
+            it: 'Maestro dei sussurri, sparito dalla Fortezza Rossa',
+            en: 'Master of whisperers, vanished from the Red Keep',
+          },
+        },
+        // Qyburn takes his place on the small council at the pair of
+        // Qyburn's own step in `season-3.ts`: "The House of Black and White"
+        // (episode 42) and Cersei IV (site chapter 243, Chapter 17), where
+        // Qyburn "has replaced Varys on the council" (A Wiki of Ice and Fire).
+        {
+          episode: 42,
+          chapter: 243,
+          value: {
+            it: 'Ex maestro dei sussurri, sparito dalla Fortezza Rossa',
+            en: 'Former master of whisperers, vanished from the Red Keep',
+          },
+        },
+        // The show's alone: he walks up to Tyrion on the walls of Meereen
+        // and offers his little birds to help run the city, "Mother's Mercy"
+        // (episode 50; Game of Thrones Wiki, the episode and Varys), ordered
+        // at The Queensguard (327), as Tyrion's step of the same episode.
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Ex maestro dei sussurri, giunto a Meereen per affiancare Tyrion Lannister',
+            en: 'Former master of whisperers, come to Meereen to join Tyrion Lannister',
+          },
+        },
+      ],
       log: {
         it: 'Siede nel Concilio ristretto come maestro dei sussurri, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
         en: 'He sits on the small council as master of whisperers, and his informers tell him what happens in the city. He knows Catelyn has arrived in secret and joins her meeting with Littlefinger to look at the dagger.',
@@ -5214,6 +5712,33 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 19,
           value: { it: 'Concilio ristretto', en: 'Small council' },
+        },
+        // #1848, the show's alone: in Pentos he tells Tyrion that he and
+        // Illyrio have worked in secret to restore House Targaryen, "The Wars
+        // To Come" (episode 41; Game of Thrones Wiki, the episode and Varys).
+        // Cersei II of A Feast for Crows (233), which the episode adapts,
+        // only orders it, before the books' own step at 243, so that a
+        // reader of the books could never reach it in their place.
+        {
+          episode: 41,
+          chapter: 233,
+          source: 'episode',
+          value: {
+            it: 'Sostenitore di Casa Targaryen',
+            en: 'Supporter of House Targaryen',
+          },
+        },
+        // The books' alone: off the council once Qyburn has his seat, at the
+        // pair of his role step above; A Feast for Crows tells nothing of
+        // whom he serves. Episode 42 only orders it.
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: {
+            it: 'Ex membro del concilio ristretto',
+            en: 'Former member of the small council',
+          },
         },
       ],
     },
@@ -5609,6 +6134,12 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 5, chapter: 30, value: 'alive' },
+        // Stage 5 (#1842), show only: Lancel's Faith Militant drag him from
+        // the practice yard to the Great Sept's cells in "Sons of the Harpy"
+        // (episode 44). The books never arrest him (he leads the assault on
+        // Dragonstone instead); chapter 258, Cersei VII, the chapter the
+        // episode adapts for him, only orders it.
+        { episode: 44, chapter: 258, source: 'episode', value: 'imprisoned' },
         { episode: 60, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -5673,6 +6204,33 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Regina al governo di Meereen',
             en: 'Queen ruling Meereen',
+          },
+        },
+        // #1847: betrothed to Hizdahr zo Loraq. "Kill the Boy" (episode
+        // 45): she tells him in his cell that she will marry him (Game of
+        // Thrones Wiki, the episode). Books: Daenerys V of A Dance with
+        // Dragons (site chapter 302), where he is "her betrothed" and she
+        // resolves to marry him (A Wiki of Ice and Fire, Chapter 30), a
+        // later book threshold kept (#852).
+        {
+          episode: 45,
+          chapter: 302,
+          value: {
+            it: 'Regina al governo di Meereen, promessa sposa di Hizdahr zo Loraq',
+            en: 'Queen ruling Meereen, betrothed to Hizdahr zo Loraq',
+          },
+        },
+        // #1847: Drogon comes down into the great fighting pit, and she
+        // climbs on his back and flies out of Meereen: "The Dance of
+        // Dragons" (episode 49) and Daenerys IX of A Dance with Dragons
+        // (site chapter 324; A Wiki of Ice and Fire, Chapter 52), a later
+        // book threshold kept (#852).
+        {
+          episode: 49,
+          chapter: 324,
+          value: {
+            it: 'Regina di Meereen, volata via dalla città in groppa a Drogon',
+            en: 'Queen of Meereen, flown out of the city on Drogon’s back',
           },
         },
       ],
@@ -5803,6 +6361,84 @@ export const season1: ThronesSaga = {
             en: 'Knight banished by Daenerys',
           },
         },
+        // #1848, stage 5: Tyrion and Varys's road. Every book side is A
+        // Dance with Dragons (site 272 + its chapter N), a later threshold
+        // kept (#852): nothing of it is told at 271.
+        // He seizes Tyrion: "High Sparrow" (episode 43), on the Long Bridge
+        // of Volantis, and Tyrion VII (Chapter 27, site 299), the first
+        // chapter that names him as the captor; Tyrion VI (294) has the
+        // seizure by an unnamed man. Tyrion's role steps at the same pair.
+        {
+          episode: 43,
+          chapter: 299,
+          value: {
+            it: 'Cavaliere bandito da Daenerys, rapitore di Tyrion Lannister',
+            en: 'Knight banished by Daenerys, Tyrion Lannister’s captor',
+          },
+        },
+        // The show's alone: Malko's slavers take him and Tyrion in
+        // "Unbowed, Unbent, Unbroken" (episode 46), ordered at Tyrion IX
+        // (Chapter 40, site 312), as Tyrion's step is.
+        {
+          episode: 46,
+          chapter: 312,
+          source: 'episode',
+          value: {
+            it: 'Prigioniero di schiavisti, insieme a Tyrion Lannister',
+            en: 'Captive of slavers, with Tyrion Lannister',
+          },
+        },
+        // Sold with Tyrion to one master, Yezzan zo Qaggaz: "The Gift"
+        // (episode 47) and Tyrion X (Chapter 47, site 319), as Tyrion's
+        // step is.
+        {
+          episode: 47,
+          chapter: 319,
+          value: {
+            it: 'Schiavo, comprato dallo stesso padrone di Tyrion Lannister',
+            en: 'Slave, bought by the same master as Tyrion Lannister',
+          },
+        },
+        // The show's alone from here: the books' Jorah stays a slave of the
+        // Yunkai'i past the stage. Daenerys banishes him from the city again,
+        // and he goes back to Yezzan of his own will to fight in the pits,
+        // in "Hardhome" (episode 48; Game of Thrones Wiki, the episode,
+        // Jorah Mormont and Yezzan zo Qaggaz, where Yezzan notes he is now
+        // free), ordered at Tyrion XII (338), as Tyrion's step is.
+        {
+          episode: 48,
+          chapter: 338,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito di nuovo da Daenerys, tornato per scelta nelle fosse da combattimento',
+            en: 'Knight banished again by Daenerys, back in the fighting pits by choice',
+          },
+        },
+        // Last fighter standing in the melee of the great pit, before the
+        // Sons of the Harpy attack, in "The Dance of Dragons" (episode 49),
+        // ordered at Tyrion XI (Chapter 57, site 329), which the episode
+        // page lists for the games.
+        {
+          episode: 49,
+          chapter: 329,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito da Daenerys, vincitore della mischia nella grande fossa',
+            en: 'Knight banished by Daenerys, winner of the melee in the great pit',
+          },
+        },
+        // He rides out of Meereen with Daario to find Daenerys, in
+        // "Mother's Mercy" (episode 50), ordered at The Queensguard (327),
+        // as #1847 orders Daario's "gone in search of Daenerys".
+        {
+          episode: 50,
+          chapter: 327,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito, partito con Daario Naharis in cerca di Daenerys',
+            en: 'Banished knight, gone with Daario Naharis in search of Daenerys',
+          },
+        },
       ],
       log: {
         it: 'Ha lasciato i Sette Regni e vive in esilio a Essos. Conosce i Dothraki e le loro usanze. A Pentos è tra gli ospiti riuniti intorno a khal Drogo e ai Targaryen.',
@@ -5810,6 +6446,16 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 1, chapter: 4, value: 'alive' },
+        // #1848: held by slavers, then as a slave: "Unbowed, Unbent,
+        // Unbroken" (episode 46), where Malko's slavers take him, and Tyrion
+        // X (Chapter 47, site 319), where he is sold at the auction after
+        // fighting the slavers who took the ship (A Wiki of Ice and Fire,
+        // Chapter 47; the capture itself is off-page).
+        { episode: 46, chapter: 319, value: 'captured' },
+        // The show's alone: banished from the city, he is free and goes back
+        // to the pits by his own choice, "Hardhome" (episode 48), ordered at
+        // Tyrion XII (338).
+        { episode: 48, chapter: 338, source: 'episode', value: 'alive' },
         // Dies at Winterfell in "The Long Night" (episode 70), the show's alone.
         { episode: 70, chapter: 344, source: 'episode', value: 'deceased' },
       ],
@@ -6428,12 +7074,34 @@ export const season1: ThronesSaga = {
             en: 'Singer accused of Lady Lysa’s death',
           },
         },
+        // Stage 5 (#1846), the books' alone: in Sansa I of A Feast for Crows
+        // (chapter 236) he confesses to Lady Lysa's murder before Lord
+        // Nestor Royce and is confined to a sky cell (A Wiki of Ice and
+        // Fire, Chapter 10 and Marillion). Episode 41 only orders it.
+        {
+          episode: 41,
+          chapter: 236,
+          source: 'chapter',
+          value: {
+            it: 'Cantastorie che ha confessato la morte di lady Lysa',
+            en: 'Singer who confessed to Lady Lysa’s death',
+          },
+        },
       ],
       log: {
         it: 'Canta alla locanda e cerca di ingraziarsi Catelyn. Quando lei fa prigioniero Tyrion, segue il suo gruppo sperando di ricavarne una canzone.',
         en: 'He sings at the inn and tries to win Catelyn’s favour. When she takes Tyrion prisoner, he follows her party in the hope of making a song of it.',
       },
-      status: [{ episode: 4, chapter: 29, value: 'alive' }],
+      status: [
+        { episode: 4, chapter: 29, value: 'alive' },
+        // Stage 5 (#1846), the books' alone: held in a sky cell from Sansa I
+        // (chapter 236); in Alayne I (chapter 249) Sansa tells Lord Robert,
+        // on Petyr's word, that the singer is dead, gone out of the sky
+        // cell (A Wiki of Ice and Fire, Chapter 23 and Marillion). Episodes
+        // 41 and 43 only order them.
+        { episode: 41, chapter: 236, source: 'chapter', value: 'imprisoned' },
+        { episode: 43, chapter: 249, source: 'chapter', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 4,
@@ -6489,10 +7157,29 @@ export const season1: ThronesSaga = {
     'nestor-royce': {
       relationships: season1Relationships['nestor-royce'],
       chronicle: season1Chronicles['nestor-royce'],
-      role: {
-        it: 'Alto attendente della Valle',
-        en: 'High Steward of the Vale',
-      },
+      role: [
+        {
+          episode: 5,
+          chapter: 35,
+          value: {
+            it: 'Alto attendente della Valle',
+            en: 'High Steward of the Vale',
+          },
+        },
+        // Stage 5 (#1846): in Sansa I of A Feast for Crows (chapter 236)
+        // Petyr Baelish grants him and his heirs the Gates of the Moon, which
+        // he held as castellan (A Wiki of Ice and Fire, Chapter 10). Episode
+        // 41 only orders it.
+        {
+          episode: 41,
+          chapter: 236,
+          source: 'chapter',
+          value: {
+            it: 'Alto attendente della Valle e lord delle Porte della Luna',
+            en: 'High Steward of the Vale and Lord of the Gates of the Moon',
+          },
+        },
+      ],
       log: {
         it: 'Tiene per lady Lysa le Porte della Luna, il castello ai piedi della montagna. È lui ad accogliere Catelyn quando arriva con il suo prigioniero.',
         en: 'He holds the Gates of the Moon, the castle at the foot of the mountain, for Lady Lysa. He receives Catelyn there when she arrives with her prisoner.',
@@ -6575,7 +7262,26 @@ export const season1: ThronesSaga = {
     'lyn-corbray': {
       relationships: season1Relationships['lyn-corbray'],
       chronicle: season1Chronicles['lyn-corbray'],
-      role: { it: 'Cavaliere della Valle', en: 'Knight of the Vale' },
+      role: [
+        {
+          episode: 6,
+          chapter: 39,
+          value: { it: 'Cavaliere della Valle', en: 'Knight of the Vale' },
+        },
+        // Stage 5 (#1846): he has taken up with the Lords Declarant, and
+        // draws his sword at their parley with Petyr Baelish, in Alayne I of
+        // A Feast for Crows (chapter 249; A Wiki of Ice and Fire, Chapter
+        // 23). Episode 43 only orders it.
+        {
+          episode: 43,
+          chapter: 249,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Valle, schierato con i lord dichiaranti',
+            en: 'Knight of the Vale, sided with the Lords Declarant',
+          },
+        },
+      ],
       log: {
         it: 'Assiste all’udienza in cui Tyrion chiede un processo per combattimento. È tra i cavalieri che si offrono di battersi come campioni di lady Lysa.',
         en: 'He attends the hearing at which Tyrion demands a trial by combat. He is among the knights who offer to fight as Lady Lysa’s champion.',
@@ -6592,7 +7298,25 @@ export const season1: ThronesSaga = {
     'anya-waynwood': {
       relationships: season1Relationships['anya-waynwood'],
       chronicle: season1Chronicles['anya-waynwood'],
-      role: { it: 'Lady di Ironoaks', en: 'Lady of Ironoaks' },
+      role: [
+        {
+          episode: 38,
+          chapter: 39,
+          value: { it: 'Lady di Ironoaks', en: 'Lady of Ironoaks' },
+        },
+        // Stage 5 (#1846), the books' alone: she comes up to the Eyrie with
+        // the Lords Declarant in Alayne I of A Feast for Crows (chapter 249;
+        // A Wiki of Ice and Fire, Chapter 23). Episode 43 only orders it.
+        {
+          episode: 43,
+          chapter: 249,
+          source: 'chapter',
+          value: {
+            it: 'Lady di Ironoaks, una dei lord dichiaranti',
+            en: 'Lady of Ironoaks, one of the Lords Declarant',
+          },
+        },
+      ],
       log: {
         it: 'Guida Casa Waynwood da Ironoaks. Siede tra i signori della Valle al Nido dell’Aquila.',
         en: 'She heads House Waynwood from Ironoaks. She sits among the lords of the Vale at the Eyrie.',
@@ -6672,10 +7396,30 @@ export const season1: ThronesSaga = {
     'meryn-trant': {
       relationships: season1Relationships['meryn-trant'],
       chronicle: season1Chronicles['meryn-trant'],
-      role: {
-        it: 'Cavaliere della Guardia reale',
-        en: 'Knight of the Kingsguard',
-      },
+      role: [
+        {
+          episode: 8,
+          chapter: 30,
+          value: {
+            it: 'Cavaliere della Guardia reale',
+            en: 'Knight of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1844), the show's alone: Cersei sends him with Mace
+        // Tyrell to the Iron Bank in "Sons of the Harpy" (episode 44). In
+        // the books an unnamed Kingsguard escorts the new master of coin to
+        // Braavos in A Dance with Dragons' epilogue (chapter 344), the
+        // chapter the episode page lists, which only orders it.
+        {
+          episode: 44,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere della Guardia reale, di scorta a Mace Tyrell a Braavos',
+            en: 'Knight of the Kingsguard, escorting Mace Tyrell to Braavos',
+          },
+        },
+      ],
       log: {
         it: 'Porta il mantello bianco della Guardia reale, i cavalieri giurati a proteggere il re. Presta servizio alla corte di Approdo del Re.',
         en: 'He wears the white cloak of the Kingsguard, the knights sworn to protect the king. He serves at the court in King’s Landing.',
@@ -6786,10 +7530,28 @@ export const season1: ThronesSaga = {
     'arys-oakheart': {
       relationships: season1Relationships['arys-oakheart'],
       chronicle: season1Chronicles['arys-oakheart'],
-      role: {
-        it: 'Cavaliere della Guardia reale',
-        en: 'Knight of the Kingsguard',
-      },
+      role: [
+        {
+          episode: 8,
+          chapter: 58,
+          value: {
+            it: 'Cavaliere della Guardia reale',
+            en: 'Knight of the Kingsguard',
+          },
+        },
+        // Stage 5 (#1843): Princess Myrcella's sworn shield at Sunspear, The
+        // Soiled Knight of A Feast for Crows (site chapter 239). Episode 42,
+        // which adapts it, only orders it.
+        {
+          episode: 42,
+          chapter: 239,
+          source: 'chapter',
+          value: {
+            it: 'Scudo giurato della principessa Myrcella a Dorne',
+            en: 'Princess Myrcella’s sworn shield in Dorne',
+          },
+        },
+      ],
       log: {
         it: 'È uno dei cavalieri della Guardia reale. È presente nella sala del trono quando Barristan Selmy viene congedato dalla Guardia reale.',
         en: 'He is one of the knights of the Kingsguard. He is in the throne room when Barristan Selmy is dismissed from the Kingsguard.',
@@ -6828,6 +7590,31 @@ export const season1: ThronesSaga = {
             en: 'Knight in the queen’s service',
           },
         },
+        // Stage 5 (#1842): at Lord Tywin's wake he begs Cersei's
+        // forgiveness and speaks of his new faith: "The Wars To Come"
+        // (episode 41) and Cersei II of A Feast for Crows (site chapter 233).
+        {
+          episode: 41,
+          chapter: 233,
+          value: {
+            it: 'Penitente, devoto alla Fede',
+            en: 'Penitent, devoted to the Faith',
+          },
+        },
+        // He serves the Faith in arms: the show's Faith Militant, the star
+        // carved on his brow, in "Sons of the Harpy" (episode 44); the
+        // books' Warrior's Sons, whose vows he means to take in Jaime IV
+        // (256) and is in King's Landing for by Cersei VIII (site chapter
+        // 262), the later pin (A Wiki of Ice and Fire, High Sparrow, cites
+        // both).
+        {
+          episode: 44,
+          chapter: 262,
+          value: {
+            it: 'Votato al Credo Militante',
+            en: 'Sworn to the Faith Militant',
+          },
+        },
       ],
       log: {
         it: 'È uno degli scudieri di re Robert Baratheon e lo serve da vicino. Il re lo tratta con poca pazienza.',
@@ -6845,6 +7632,12 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 31,
           value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
+        // Stage 5 (#1842): with his role step above, 44 / 262.
+        {
+          episode: 44,
+          chapter: 262,
+          value: { it: 'Credo Militante', en: 'Faith Militant' },
         },
       ],
     },
@@ -7194,6 +7987,18 @@ export const season1: ThronesSaga = {
             en: 'Knight of the Kingsguard',
           },
         },
+        // Stage 5 (#1843): the queen's council sends him to Dorne with Ser
+        // Gregor's head, Cersei IV of A Feast for Crows (site chapter 243).
+        // Episode 42, which adapts it, only orders it.
+        {
+          episode: 42,
+          chapter: 243,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere della Guardia reale mandato a Dorne',
+            en: 'Knight of the Kingsguard sent to Dorne',
+          },
+        },
       ],
       log: {
         it: 'È un cavaliere di Casa Swann, nelle Terre della Tempesta. Partecipa alla giostra nel torneo del Primo Cavaliere ad Approdo del Re.',
@@ -7239,7 +8044,28 @@ export const season1: ThronesSaga = {
     'yohn-royce': {
       relationships: season1Relationships['yohn-royce'],
       chronicle: season1Chronicles['yohn-royce'],
-      role: { it: 'Lord di Runestone', en: 'Lord of Runestone' },
+      role: [
+        {
+          episode: 38,
+          chapter: 30,
+          value: { it: 'Lord di Runestone', en: 'Lord of Runestone' },
+        },
+        // Stage 5 (#1846), the books' alone: he leads the Lords Declarant up
+        // to the Eyrie to remove Petyr Baelish and foster Lord Robert at
+        // Runestone, in Alayne I of A Feast for Crows (chapter 249; A Wiki of
+        // Ice and Fire, Chapter 23). No season-5 episode lists the chapter;
+        // episode 43 only orders it. His show part, taking Robin as his ward
+        // ("The Wars To Come", 41), is told on Robin's role.
+        {
+          episode: 43,
+          chapter: 249,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Runestone, uno dei lord dichiaranti',
+            en: 'Lord of Runestone, one of the Lords Declarant',
+          },
+        },
+      ],
       log: {
         it: 'È il capo di Casa Royce. È uno dei grandi lord della Valle di Arryn, vassalli di Casa Arryn.',
         en: 'He heads House Royce. He is one of the great lords of the Vale, sworn to House Arryn.',
@@ -7296,10 +8122,40 @@ export const season1: ThronesSaga = {
     'kevan-lannister': {
       relationships: season1Relationships['kevan-lannister'],
       chronicle: season1Chronicles['kevan-lannister'],
-      role: {
-        it: 'Fratello e capitano di lord Tywin',
-        en: 'Lord Tywin’s brother and captain',
-      },
+      role: [
+        {
+          episode: 8,
+          chapter: 57,
+          value: {
+            it: 'Fratello e capitano di lord Tywin',
+            en: 'Lord Tywin’s brother and captain',
+          },
+        },
+        // Stage 5 (#1842): he refuses the queen's offer and leaves court.
+        // The show's "The House of Black and White" (episode 42) has him
+        // turn down her council and go to Casterly Rock; the books have him
+        // refuse to be Hand unless she leaves the city, in Cersei II (233),
+        // and ride west with Lord Tywin's body in Jaime II (site chapter
+        // 242), the pin.
+        {
+          episode: 42,
+          chapter: 242,
+          value: {
+            it: 'Fratello di lord Tywin, lontano dalla corte',
+            en: 'Lord Tywin’s brother, gone from court',
+          },
+        },
+        // Show only: Pycelle summons him back as Hand and he has arrived by
+        // "Hardhome" (episode 48). The books bring him back in A Dance with
+        // Dragons as Lord Regent, not Hand; Cersei I there (site chapter
+        // 326), the chapter the episode adapts for him, only orders it.
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'episode',
+          value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
+        },
+      ],
       log: {
         it: 'Combatte al fianco del fratello Tywin nell’esercito Lannister. È con lui quando Tyrion raggiunge l’esercito con i clan delle montagne.',
         en: 'He fights beside his brother Tywin in the Lannister army. He is with him when Tyrion reaches the army with the mountain clans.',
@@ -7603,10 +8459,30 @@ export const season1: ThronesSaga = {
     'jaqen-hghar': {
       relationships: season1Relationships['jaqen-hghar'],
       chronicle: season1Chronicles['jaqen-hghar'],
-      role: {
-        it: 'Prigioniero, recluta dei Guardiani della notte',
-        en: 'Prisoner, Night’s Watch recruit',
-      },
+      role: [
+        {
+          episode: 12,
+          chapter: 79,
+          value: {
+            it: 'Prigioniero, recluta dei Guardiani della notte',
+            en: 'Prisoner, Night’s Watch recruit',
+          },
+        },
+        // Stage 5 (#1844), the show's alone: he turns Arya away from the
+        // temple's door, then takes her in, wearing Jaqen's face, in "The
+        // House of Black and White" (episode 42). The books' priest there
+        // is another man, who does not know the name; Arya I (chapter 232),
+        // which the episode adapts, only orders it.
+        {
+          episode: 42,
+          chapter: 232,
+          source: 'episode',
+          value: {
+            it: 'Al servizio di un tempio di Braavos',
+            en: 'Serving a temple in Braavos',
+          },
+        },
+      ],
       log: {
         it: 'Viaggia verso nord in catene con altri due prigionieri, destinati ai Guardiani della notte. Parla di sé come di “un uomo”.',
         en: 'He travels north in chains with two other prisoners, bound for the Night’s Watch. He speaks of himself as “a man”.',
@@ -7625,6 +8501,17 @@ export const season1: ThronesSaga = {
           episode: 15,
           chapter: 104,
           value: { it: 'Uomini d’arme Lannister', en: 'Lannister men-at-arms' },
+        },
+        // Stage 5 (#1844), the show's alone: in "High Sparrow" (episode 43)
+        // he tells Arya, who asks to be taught to be a Faceless Man, that
+        // all men must serve, "Faceless Men most of all" (Game of Thrones
+        // Wiki, Jaqen H'ghar, quoted). Arya II (chapter 248), which the
+        // episode adapts, only orders it.
+        {
+          episode: 43,
+          chapter: 248,
+          source: 'episode',
+          value: { it: 'Uomini senza volto', en: 'Faceless Men' },
         },
       ],
     },
@@ -7920,6 +8807,33 @@ export const season1: ThronesSaga = {
             en: 'Sworn brother of the Night’s Watch, steward',
           },
         },
+        // Stage 5 (#1845), the books' alone: aboard the Blackbird with Sam,
+        // Gilly and Aemon, bound for Braavos and a recruiter's post in the
+        // south (Samwell II of A Feast for Crows, chapter 241). Episode 43,
+        // the first whose "In the books" lists Samwell II, only orders it.
+        {
+          episode: 43,
+          chapter: 241,
+          source: 'chapter',
+          value: {
+            it: 'Confratello giurato dei Guardiani della notte, in viaggio per mare con Samwell Tarly',
+            en: 'Sworn brother of the Night’s Watch, at sea with Samwell Tarly',
+          },
+        },
+        // In Braavos he leaves Sam and the others for the brothels and tells
+        // Sam he wants nothing more to do with the black (Samwell III,
+        // chapter 252). Episode 42, which adapts Samwell III for Arya's
+        // bravos, only orders it. His death in Cat of the Canals (260) was
+        // filed before.
+        {
+          episode: 42,
+          chapter: 252,
+          source: 'chapter',
+          value: {
+            it: 'Disertore dei Guardiani della notte, a Braavos',
+            en: 'Deserter from the Night’s Watch, in Braavos',
+          },
+        },
       ],
       log: {
         it: 'Fa parte dello stesso gruppo di reclute di Jon Snow a Castello Nero.',
@@ -7934,6 +8848,14 @@ export const season1: ThronesSaga = {
           episode: 7,
           chapter: 20,
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // Stage 5 (#1845), the books' alone: he forsakes the black in
+        // Braavos (Samwell III, chapter 252), ordered as his role step is.
+        {
+          episode: 42,
+          chapter: 252,
+          source: 'chapter',
+          value: { it: 'Nessuna fedeltà', en: 'No allegiance' },
         },
       ],
     },

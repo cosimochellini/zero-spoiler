@@ -32,8 +32,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Gom Gom', en: 'Gum-Gum Fruit' },
     summary: {
-      it: 'Rende di gomma il corpo di chi l’ha mangiato: si allunga, torna indietro di scatto, e un pugno tirato da abbastanza lontano arriva con tutta la lunghezza del braccio dietro.',
-      en: 'Turns the body of whoever ate it to rubber: it stretches, it bounces back, and a fist thrown from far enough away arrives with the whole length of the arm behind it.',
+      it: 'Un frutto del diavolo che rende di gomma il corpo di chi lo mangia. Il corpo si allunga ben oltre la sua misura e torna indietro di scatto, così un pugno tirato da abbastanza lontano arriva con tutta la lunghezza del braccio dietro; il ragazzo che l’ha mangiato chiama quel pugno Gom Gom Pistol. Le botte non gli fanno niente.',
+      en: 'A Devil Fruit that turns the body of whoever eats it to rubber. The body stretches far beyond its length and snaps back, so a fist thrown from far enough away arrives with the whole length of the arm behind it; the boy who ate it calls that punch the Gum-Gum Pistol. Blows do it no harm.',
     },
     visual: { art: 'gum-gum-fruit', tint: 'red' },
   },
@@ -171,8 +171,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Foco Foco', en: 'Flame-Flame Fruit' },
     summary: {
-      it: 'Trasforma il corpo in fiamma: i colpi lo attraversano senza toccarlo, e il fuoco che lascia dietro di sé si porta via una nave intera.',
-      en: 'Turns the body to flame: blows pass through without touching it, and the fire it leaves behind carries off an entire ship.',
+      it: 'Un frutto del diavolo che trasforma in fiamma il corpo di chi lo mangia. Un attacco di fumo viene fermato da un muro di fuoco. Chi l’ha mangiato può scagliare un pugno di fuoco che si gonfia mentre vola e brucia una fila di navi una dopo l’altra; lui lo chiama Pugno di Fuoco.',
+      en: 'A Devil Fruit that turns the body of whoever eats it to flame. An attack of smoke is stopped by a wall of fire. Its eater can throw a fist of fire that swells as it flies and burns a line of ships one after another; he calls it Fire Fist.',
     },
     visual: { art: 'flame-flame-fruit', tint: 'vermilion' },
   },
@@ -694,8 +694,8 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Zushi Zushi', en: 'Press-Press Fruit' },
     summary: {
-      it: 'Piega il peso delle cose: chi sta in piedi viene schiacciato a terra così forte da lasciare un buco nel pavimento.',
-      en: 'Bends the weight of things: whoever is standing is pressed flat into the floor, hard enough to leave a hole.',
+      it: 'Un frutto del diavolo che piega il peso delle cose. Quando i teppisti che lo imbrogliavano alla roulette diventano violenti, chi l’ha mangiato rinfodera la spada e un peso schiacciante li spinge giù, così forte che il pavimento cede e sprofondano in una buca profonda.',
+      en: 'A Devil Fruit that bends the weight of things. When the thugs who cheated its eater at roulette turn violent, he slides his sword back into its sheath and a crushing weight drives them down, so hard that the floor gives way and they sink into a deep hole.',
     },
     visual: { art: 'press-press-fruit', tint: 'sand' },
   },

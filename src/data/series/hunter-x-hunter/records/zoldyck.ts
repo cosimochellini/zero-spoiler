@@ -290,8 +290,8 @@ export const zoldyck: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       chronicle: [...zoldyckChronicles.gotoh, ...electionChronicles.gotoh],
       role: { it: 'Maggiordomo', en: 'Butler' },
       log: {
-        it: 'Accoglie i tre amici negli alloggi dei maggiordomi in attesa di Killua. Chiede loro di indovinare in quale mano tiene una moneta e aumenta la velocità fino a renderla difficile da seguire. Gon supera la prova. Quando Killua arriva, gli chiede di non seguirlo.',
-        en: 'He welcomes the three friends to the butlers’ quarters while they wait for Killua. He asks them to guess which hand holds a coin and moves faster until it becomes difficult to follow. Gon passes the test. When Killua arrives, he tells Gotoh not to follow him.',
+        it: 'Accoglie i tre amici negli alloggi dei maggiordomi in attesa di Killua. Chiede loro di indovinare in quale mano tiene una moneta e aumenta la velocità fino a renderla difficile da seguire. Gon supera la prova. Quando Killua arriva, gli chiede di non seguirlo. Prima che Gon se ne vada, Goto lo avverte di stare attento, perché il mondo è pieno di gente pronta a ingannarlo.',
+        en: 'He welcomes the three friends to the butlers’ quarters while they wait for Killua. He asks them to guess which hand holds a coin and moves faster until it becomes difficult to follow. Gon passes the test. When Killua arrives, he tells Gotoh not to follow him. Before Gon leaves, Gotoh warns him to be careful, because the world is full of people who will deceive him.',
       },
       status: [
         { episode: 25, chapter: 43, value: 'alive' },

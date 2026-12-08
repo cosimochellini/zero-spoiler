@@ -642,8 +642,8 @@ export const zevil: Pick<HunterSaga, 'dossiers' | 'entries'> = {
       ],
       role: passedExam(18, 23),
       log: {
-        it: 'È tra gli aspiranti che superano la Torre di Lotta e affrontano la quarta prova sull’Isola di Zebir, armato di arco e frecce.',
-        en: 'He is among the applicants who clear Trick Tower and face the Fourth Phase on Zevil Island, armed with a bow and arrows.',
+        it: 'È un arciere, armato di arco e frecce, e uno dei ventiquattro aspiranti che escono vivi dalla Torre di Lotta e partecipano al sorteggio. Prima della quarta prova ognuno pesca una carta da una scatola, nell’ordine in cui ha finito la terza prova. Il numero sulla carta è quello della targhetta del suo bersaglio. Rippo, l’esaminatore della terza prova, spiega il punteggio: la targhetta del bersaglio vale tre punti, e altrettanti la propria, se si riesce a tenerla, mentre ogni altra targhetta ne vale uno. Per arrivare all’ultima prova ne servono sei. Gli aspiranti vengono portati in barca all’Isola di Zebir e sbarcano uno alla volta, a due minuti di distanza. Sull’isola hanno una settimana di tempo.',
+        en: 'He is an archer, armed with a bow and arrows, and one of the twenty-four applicants who come out of Trick Tower alive and draw lots. Before the Fourth Phase each of them draws a card from a box, in the order in which they finished the Third Phase. The number on the card is the badge of their target. Lippo, the examiner of the Third Phase, explains the scoring: the target’s badge is worth three points, and so is an applicant’s own badge if they keep it, while any other badge is worth one. Six points are needed to reach the final phase. The applicants are taken by boat to Zevil Island and set ashore one at a time, two minutes apart. They have one week on the island.',
       },
       affiliation: [
         {

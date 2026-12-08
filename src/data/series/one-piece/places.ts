@@ -331,8 +331,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
     arc: 'enies-lobby-arc',
     landmark: { it: 'Le Porte della Giustizia', en: 'The Gates of Justice' },
     log: {
-      it: 'Le sue luci si vedono da lontano, perché sull’isola giudiziaria la notte non scende mai. Sta sopra un buco nel mare, con una cascata che si rovescia da ogni lato, e dietro si alzano le Porte della Giustizia: quando i prigionieri le hanno passate, è troppo tardi per riprenderli. Il piano è sfondare il cancello principale e arrivare ai prigionieri prima.',
-      en: 'Its lights show from far off, because night never falls on the judicial island. It sits over a hole in the sea with a waterfall pouring off every side, and behind it rise the Gates of Justice: once the prisoners are through them, there is no bringing them back. The plan is to break open the main gate and reach the prisoners first.',
+      it: 'Le sue luci si vedono da lontano, perché sull’isola giudiziaria del Governo Mondiale la notte non scende mai. Sta sopra un buco nel mare, con una cascata che si rovescia da ogni lato. Pauly, che ci è venuto a lavorare sui binari, ne ha disegnato una mappa: in fondo all’isola si alzano le Porte della Giustizia, che si aprono soltanto quanto basta per far passare i prigionieri. Quando le hanno passate, è troppo tardi per riprenderli. Il piano è che la Franky Family e la Galley-La sfondino il cancello principale mentre i Cappello di Paglia vanno dritti dal CP9, ma Rufy si lancia da solo prima di tutti.',
+      en: 'Its lights show from far off, because night never falls on the World Government’s judicial island. It sits over a hole in the sea with a waterfall pouring off every side. Paulie, who once came to work on its railway, has drawn a map of it: at the far end of the island rise the Gates of Justice, opened only wide enough to let prisoners through. Once they are through, there is no bringing them back. The plan is for the Franky Family and Galley-La to break open the main gate while the Straw Hats go after CP9, but Luffy charges in alone before anyone else.',
     },
     filedHere: [
       'jabra',
@@ -500,8 +500,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'The Headquarters building',
     },
     log: {
-      it: 'La città delle famiglie dei marine è stata evacuata a Sabaody, dove tutti guardano l’esecuzione sugli schermi. Nella baia aspettano quasi centomila soldati scelti, circondati da navi da guerra e cannoni, con la Flotta dei Sette schierata davanti alle truppe e i tre ammiragli seduti sotto il patibolo. Nessuna delle navi mandate in avanscoperta è tornata indietro.',
-      en: 'The town where the Marines’ families live has been evacuated to Sabaody, where everyone watches the execution on screens. Nearly a hundred thousand elite soldiers wait in the bay, ringed by warships and cannons, with the Warlords lined up in front of the troops and the three admirals seated below the scaffold. None of the lookout ships sent out has come back.',
+      it: 'Su quest’isola sorge il Quartier Generale della Marina. La città delle famiglie dei marine è stata evacuata a Sabaody, dove folle e giornalisti aspettano di guardare l’esecuzione su schermi giganti, e in tutto il mondo si parla della guerra che sta per cominciare. Nella baia aspettano quasi centomila soldati scelti, circondati da navi da guerra e cannoni, con la Flotta dei Sette schierata davanti alle truppe e i tre ammiragli seduti sotto il patibolo. Sul patibolo Ace è in ginocchio fra due boia, tre ore prima dell’esecuzione. Nessuna delle navi mandate a cercare Barbabianca è tornata indietro.',
+      en: 'Marine Headquarters stands on this island. The town where the Marines’ families live has been evacuated to Sabaody, where crowds and reporters wait to watch the execution on giant screens, and around the world people talk of the war to come. Nearly a hundred thousand elite soldiers wait in the bay, ringed by warships and cannons, with the Warlords lined up in front of the troops and the three admirals seated below the scaffold. On the scaffold Ace kneels between two executioners, three hours before the execution. None of the lookout ships sent out to find Whitebeard has come back.',
     },
     filedHere: [
       'doma',
@@ -860,8 +860,8 @@ const PLACE_DOSSIERS: Record<string, OnePiecePlace> = {
       en: 'A rock dome with two horns',
     },
     log: {
-      it: 'La base dei Pirati delle Cento Bestie, un’isola al largo di Wano così vicina che per arrivarci non serve una grande nave. Nel paese Kaido è venerato come la divinità che lo protegge, e la notte della Festa del Fuoco lo shogun guida fin qui una processione per rendergli omaggio. Qui arrivano anche le offerte di Kuri, e chi comanda si lamenta che sono troppo poche.',
-      en: 'The Beasts Pirates’ base, an island off Wano so close that no big ship is needed to reach it. In the country Kaido is worshipped as the deity who protects it, and on the night of the Fire Festival the shogun leads a procession here to pay him homage. The offerings from Kuri come here too, and those in charge complain that they are too few.',
+      it: 'La base dei Pirati delle Cento Bestie, un’isola al largo di Wano così vicina che per arrivarci non serve una grande nave. Qui vive Kaido, in una residenza costruita per lui da un carpentiere di Wano; qui beve, passa dalle lacrime alla rabbia, e una volta ha scaraventato i suoi uomini attraverso il tetto. Nel paese Kaido è venerato come la divinità che lo protegge, e la notte della Festa del Fuoco lo shogun guida fin qui una processione per rendergli omaggio. Qui arrivano anche le offerte di Kuri, e chi comanda si lamenta che sono troppo poche.',
+      en: 'The Beasts Pirates’ base, an island off Wano so close that no big ship is needed to reach it. Kaido lives here, in a residence a Wano carpenter built for him; it is where he drinks, swings from tears to rage, and once sent his own men flying through the roof. In the country Kaido is worshipped as the deity who protects it, and on the night of the Fire Festival the shogun leads a procession here to pay him homage. The offerings from Kuri come here too, and those in charge complain that they are too few.',
     },
     filedHere: [
       'king',
