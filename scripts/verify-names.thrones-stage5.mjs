@@ -29,6 +29,8 @@ export const THRONES_STAGE_5_TITLES = {
   'tyene-sand': 'Casa Martell#Tyene Sand',
   'arianne-martell': 'Casa Martell#Arianne Martell',
   'gerold-dayne': characters('Gerold Dayne'),
+  // #1846, the fifth stage's Winterfell cast.
+  'walda-frey': characters('Walda Frey'),
 }
 
 /**
@@ -51,4 +53,8 @@ export const THRONES_STAGE_5_KEPT = {
   'waif': 'Orfana',
   'ternesio-terys': 'Ternesio Terys',
   'brusco': 'Brusco',
+  // #1846, the fifth stage's Winterfell cast. No Italian Wikipedia section:
+  // the name is as the Dontos Hollard section writes it; the Mondadori form
+  // is not checked.
+  'lothor-brune': 'Lothor Brune',
 }

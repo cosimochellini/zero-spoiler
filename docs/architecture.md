@@ -535,6 +535,15 @@ steps Arya through the temple to her blindness (42 / 232 to 50 / 260), and gives
 Jaqen, Meryn Trant and Mace Tyrell their show-only steps in Braavos. Its
 inventory is `docs/content-provenance/game-of-thrones-season-5-braavos.md`.
 
+The Winterfell group (#1846) files Walda Frey (episode 45; book chapter 304,
+Reek III of _A Dance with Dragons_, a later threshold kept) and Lothor Brune
+(book-only, chapter 236). It steps Sansa through Petyr's plan by medium: the
+books' match with Harrold Hardyng at 267, the show's wedding to Ramsay at 46,
+ordered at The Prince of Winterfell (309). Theon (43 / 309, 50 / 323) and
+Stannis's march (45 / 314) keep their book pins past the stage, and the Vale
+lords get their book steps of Alayne I. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-winterfell.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -840,15 +849,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 400                                                                                     |
-| Characters             | 289                                                                                     |
+| Records                | 402                                                                                     |
+| Characters             | 291                                                                                     |
 | Places                 | 111                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 405, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
+| Line drawings          | 407, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1399                                                                                    |
-| Affiliation steps      | 341                                                                                     |
-| Status steps           | 544                                                                                     |
+| Dated timelines        | 1409                                                                                    |
+| Affiliation steps      | 343                                                                                     |
+| Status steps           | 548                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->

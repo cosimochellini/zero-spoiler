@@ -41581,6 +41581,56 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27392",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27392",
       "contentSha256": "ae84cbc8b6a9e08998faf59dce073677e7ce990e122dec3bea2c840b442bc0ea"
+    },
+    "iaf-en-Harrold_Hardyng-27089.json": {
+      "locale": "en",
+      "title": "Harrold Hardyng",
+      "revision": 27089,
+      "revisionDate": "2025-01-28T16:11:58Z",
+      "url": "https://iceandfire.fandom.com/wiki/Harrold_Hardyng",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27089",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27089",
+      "contentSha256": "29c50569ccc5dd734c76aa71b7fe73b376d24bd7e726c8e2d8330a5ae90627c4"
+    },
+    "iaf-en-Albar_Royce-22025.json": {
+      "locale": "en",
+      "title": "Albar Royce",
+      "revision": 22025,
+      "revisionDate": "2018-05-12T14:35:02Z",
+      "url": "https://iceandfire.fandom.com/wiki/Albar_Royce",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=22025",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=22025",
+      "contentSha256": "a953cb30f4d8cfe217ac9cd81896215d4a4afd25115e48f1db0278d81d6f82d1"
+    },
+    "iaf-en-Horton_Redfort-27087.json": {
+      "locale": "en",
+      "title": "Horton Redfort",
+      "revision": 27087,
+      "revisionDate": "2025-01-28T16:10:08Z",
+      "url": "https://iceandfire.fandom.com/wiki/Horton_Redfort",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27087",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27087",
+      "contentSha256": "35e94709f9180bb865b7e277300dc1f8ab2181f4d6f9cd70cb6caeeb251a4540"
+    },
+    "iaf-en-Symond_Templeton-21966.json": {
+      "locale": "en",
+      "title": "Symond Templeton",
+      "revision": 21966,
+      "revisionDate": "2018-04-18T11:32:54Z",
+      "url": "https://iceandfire.fandom.com/wiki/Symond_Templeton",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=21966",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=21966",
+      "contentSha256": "9eae438a4d7a1458f308df3a4021cea06e3a5cc3cadc9fe8002f1c56ac1324c5"
+    },
+    "iaf-en-Lords_Declarant-20461.json": {
+      "locale": "en",
+      "title": "Lords Declarant",
+      "revision": 20461,
+      "revisionDate": "2018-01-25T12:04:59Z",
+      "url": "https://iceandfire.fandom.com/wiki/Lords_Declarant",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=20461",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=20461",
+      "contentSha256": "fa0bcd76500a49fe9f688621af803605d635b24ecb1e971792b8dcfe1e2b1043"
     }
   }
 }
