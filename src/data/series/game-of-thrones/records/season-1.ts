@@ -4478,13 +4478,13 @@ export const season1: ThronesSaga = {
       // “A Golden Crown” (GOT106): Eddard summoning Tywin to court to answer for
       // his bannerman’s raids. Books (no page for Tyrion VII, site 57, is cached
       // or on the Ice and Fire Wiki): its Tywin Lannister page (lord of Casterly
-      // Rock, the assault on the riverlands after Tyrion’s arrest), Edmure Tully
-      // page (Jaime against the Tullys at Riverrun) and Tyrion Lannister page
-      // (Tywin resents him). The affront, the summons and Tywin’s regard for
-      // Jaime came out in review: no book page read confirms them.
+      // Rock, the assault on the riverlands after Tyrion’s arrest) and Tyrion
+      // Lannister page (Tywin resents him). The affront, the summons, Tywin’s
+      // regard for Jaime and Jaime’s army against the Tullys came out in
+      // review: no book page read confirms them, or dates them before chapter 57.
       log: {
-        it: 'Lord Tywin Lannister di Castel Granito è il capo di Casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin entra in guerra e manda i suoi eserciti nelle terre dei fiumi. Tywin raduna un esercito, mentre Jaime ne guida un altro contro i Tully, la famiglia di Catelyn. Tywin ha poca stima di Tyrion.',
-        en: 'Lord Tywin Lannister of Casterly Rock is the head of House Lannister and the father of Queen Cersei, Ser Jaime and Tyrion. When Catelyn Stark seizes Tyrion and takes him away as her prisoner, Tywin goes to war and sends his armies into the riverlands. Tywin raises an army, while Jaime leads another against the Tullys, Catelyn’s family. Tywin thinks little of Tyrion.',
+        it: 'Lord Tywin Lannister di Castel Granito è il capo di Casa Lannister e il padre della regina Cersei, di ser Jaime e di Tyrion. Quando Catelyn Stark cattura Tyrion e lo porta via come suo prigioniero, Tywin raduna un esercito ed entra in guerra nelle terre dei fiumi. Tywin ha poca stima di Tyrion.',
+        en: 'Lord Tywin Lannister of Casterly Rock is the head of House Lannister and the father of Queen Cersei, Ser Jaime and Tyrion. When Catelyn Stark seizes Tyrion and takes him away as her prisoner, Tywin raises an army and goes to war in the riverlands. Tywin thinks little of Tyrion.',
       },
       role: [
         {
@@ -4908,13 +4908,13 @@ export const season1: ThronesSaga = {
       // name days, at least 28 children, slow to answer Edmure’s call, the deal
       // Catelyn negotiates, two marriages, Olyvar as squire), The Twins page
       // (twin castles and the bridge everyone going in or out of the North
-      // must cross), Edmure Tully page (Jaime takes him after the Battle of
-      // Riverrun) and Robb Stark page (Robb marching south). His soldiers, the
-      // waiting and the danger to Robb came out in review: no book page read
-      // confirms them.
+      // must cross) and Robb Stark page (the deal struck as Robb marches south).
+      // His soldiers, the waiting, the danger to Robb and the Tully defeat came
+      // out in review: no book page read confirms them, or dates them before
+      // chapter 60.
       log: {
-        it: 'Walder Frey è il vecchissimo signore delle Torri Gemelle, due castelli che si fronteggiano sulle due rive del fiume, uniti da un ponte. Ha moltissimi figli e nipoti. Quando Robb Stark marcia verso sud con il suo esercito, il ponte delle Torri Gemelle è l’unico passaggio che può usare. Walder ha giurato fedeltà ai Tully, la famiglia della madre di Robb, Catelyn, ma è stato lento a rispondere alla loro chiamata alle armi. Intanto l’esercito dei Tully è stato sconfitto dai Lannister. Catelyn tratta con Walder per conto di Robb. Walder lascia passare l’esercito in cambio di matrimoni: Robb sposerà una ragazza di Casa Frey, e sua sorella Arya uno dei figli di Walder. Inoltre Olyvar, figlio di Walder, diventerà lo scudiero di Robb. Robb accetta.',
-        en: 'Walder Frey is the very old lord of the Twins, two castles facing each other across the river, with a bridge between them. He has a great many children and grandchildren. When Robb Stark marches south with his army, the bridge at the Twins is the only crossing he can use. Walder is sworn to the Tullys, the family of Robb’s mother, Catelyn, but he has been slow to answer their call to arms. Now the Tully army has been defeated by the Lannisters. Catelyn bargains with Walder on Robb’s behalf. Walder lets the army cross in exchange for marriages: Robb is to wed a girl of House Frey, and Robb’s sister Arya one of Walder’s sons. Walder’s son Olyvar is also to become Robb’s squire. Robb agrees.',
+        it: 'Walder Frey è il vecchissimo signore delle Torri Gemelle, due castelli che si fronteggiano sulle due rive del fiume, uniti da un ponte. Ha moltissimi figli e nipoti. Quando Robb Stark marcia verso sud con il suo esercito, il ponte delle Torri Gemelle è l’unico passaggio che può usare. Walder ha giurato fedeltà ai Tully, la famiglia della madre di Robb, Catelyn, ma è stato lento a rispondere alla loro chiamata alle armi. Catelyn tratta con Walder per conto di Robb. Walder lascia passare l’esercito in cambio di matrimoni: Robb sposerà una ragazza di Casa Frey, e sua sorella Arya uno dei figli di Walder. Inoltre Olyvar, figlio di Walder, diventerà lo scudiero di Robb. Robb accetta.',
+        en: 'Walder Frey is the very old lord of the Twins, two castles facing each other across the river, with a bridge between them. He has a great many children and grandchildren. When Robb Stark marches south with his army, the bridge at the Twins is the only crossing he can use. Walder is sworn to the Tullys, the family of Robb’s mother, Catelyn, but he has been slow to answer their call to arms. Catelyn bargains with Walder on Robb’s behalf. Walder lets the army cross in exchange for marriages: Robb is to wed a girl of House Frey, and Robb’s sister Arya one of Walder’s sons. Walder’s son Olyvar is also to become Robb’s squire. Robb agrees.',
       },
       role: [
         {
