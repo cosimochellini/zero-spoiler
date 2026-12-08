@@ -173,6 +173,56 @@ const FLAGON_CUP: Stroke[] = [
 ]
 
 /**
+ * Needle hidden under the stones, only its hilt standing out of the pile:
+ * Arya cannot throw it away and hides it outside the temple before she
+ * serves the House of Black and White. Her costume as a shellfish seller
+ * comes and goes over it.
+ */
+const NEEDLE_UNDER_STONES: Stroke[] = [
+  ...moved(NEEDLE_HILT, 'translate(0 52)'),
+  { d: 'M82 110 L84 120 L86 110', role: 'accent' },
+  {
+    d: 'M42 150 L46 132 L60 122 L76 126 L82 150 M82 150 L88 130 L102 122 L118 128 L124 150',
+  },
+  { d: 'M62 124 L70 112 L96 110 L104 122', role: 'soft' },
+  { d: 'M60 134 l6 -3 M104 136 l6 -3 M70 142 l5 -3', role: 'ambient' },
+  { d: 'M30 152 H134', role: 'ambient', dashed: true },
+]
+
+/**
+ * A handcart heaped with shellfish, two long handles and a leg at one end
+ * and a spoked wheel under the bed: Arya selling oysters, clams and cockles
+ * on the canals from her cart under a name not her own. The far side of
+ * the bed is hatched; the accent is the handles she pushes it by, the mark
+ * of the costume while Needle is hidden.
+ */
+const SHELLFISH_CART: Stroke[] = [
+  { d: 'M50 92 H126 L120 120 H56 Z' },
+  { d: 'M50 92 L60 84 H134 L126 92 M134 84 L128 112 L120 120' },
+  { d: 'M50 98 L8 90 M53 108 L10 100', role: 'accent' },
+  { d: 'M22 102 V148' },
+  { d: circle(96, 132, 17) },
+  {
+    d: `${circle(96, 132, 3)} M96 117 V129 M96 135 V147 M81 132 H93 M99 132 H111`,
+    role: 'soft',
+  },
+  {
+    d: 'M58 92 Q56 78 68 74 Q80 74 82 90 M64 90 L67 78 M70 90 V76 M76 90 L75 78',
+  },
+  {
+    d: 'M80 90 Q78 76 90 68 Q98 64 106 70 Q114 78 112 88 Q106 84 100 88 Q92 84 86 90 Z',
+  },
+  { d: 'M88 82 Q96 74 106 78', role: 'soft' },
+  {
+    d: 'M110 90 Q110 78 120 76 Q130 78 130 90 M115 88 L117 79 M120 88 V78 M125 88 L123 79',
+    role: 'soft',
+  },
+  { d: 'M128 92 l3 -3 M127 100 l3 -3 M125 108 l3 -3', role: 'ambient' },
+  { d: 'M4 150 H156', role: 'ambient', dashed: true },
+  shadow(80, 156, 60),
+]
+
+/**
  * Bran Stark: the broken tower he climbs, its corner seen in 3/4 with the
  * stone courses, the handholds and the high window in the accent. He climbs
  * Winterfell's walls in episode 1 and falls from the tower at its end, and
@@ -1116,20 +1166,20 @@ export const winterfellRedrawn: Redrawings = {
     // them: she cannot throw it away and hides it before she serves the
     // House of Black and White, in "High Sparrow" (episode 43) and in Arya II
     // of A Feast for Crows (chapter 248).
-    {
-      episode: 43,
-      chapter: 248,
-      value: [
-        ...moved(NEEDLE_HILT, 'translate(0 52)'),
-        { d: 'M82 110 L84 120 L86 110', role: 'accent' },
-        {
-          d: 'M42 150 L46 132 L60 122 L76 126 L82 150 M82 150 L88 130 L102 122 L118 128 L124 150',
-        },
-        { d: 'M62 124 L70 112 L96 110 L104 122', role: 'soft' },
-        { d: 'M60 134 l6 -3 M104 136 l6 -3 M70 142 l5 -3', role: 'ambient' },
-        { d: 'M30 152 H134', role: 'ambient', dashed: true },
-      ],
-    },
+    { episode: 43, chapter: 248, value: NEEDLE_UNDER_STONES },
+    // The shellfish cart, a temporary costume: as Lanna she sells oysters,
+    // clams and cockles from a cart on the canals in "Hardhome" (episode
+    // 48), Game of Thrones Wiki, the episode. The show's alone in the
+    // engine: the books' Arya, sent out as Cat in Arya II (248), is first
+    // shown selling from her cart in Cat of the Canals (chapter 260), the
+    // same chapter that ends with her back in the temple, so no bookmark
+    // of the books ever sees the cart; chapter 260 orders it (#1852).
+    { episode: 48, chapter: 260, source: 'episode', value: SHELLFISH_CART },
+    // Needle under the stones again, the costume gone: she is back in the
+    // temple, struck blind, in "Mother's Mercy" (episode 50) and at the end
+    // of Cat of the Canals (chapter 260). The blindness is a state of the
+    // body and is not drawn.
+    { episode: 50, chapter: 260, value: NEEDLE_UNDER_STONES },
     // Needle on its point again: she takes it back from the stones in
     // "Blood of My Blood" (episode 56). In the books it is still hidden, so
     // the stage is the show's alone and chapter 344 only orders it.

@@ -7,6 +7,7 @@ import {
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 import type { Stroke } from '~/lib/view/records'
 
+import { BRAAVOS_DRAWINGS } from './braavos'
 import { BROTHERHOOD_DRAWINGS, brotherhoodRedrawn } from './brotherhood'
 import { COURT_DRAWINGS, courtRedrawn } from './court'
 import { DRAGON_SIGIL, ESSOS_DRAWINGS, essosRedrawn } from './essos'
@@ -202,8 +203,10 @@ const PERSON: Stroke[] = [
  * `season-3.ts` for his book gate, in `wildlings.ts`; and Coldhands and the
  * three-eyed crow, Bran's road, in `north.ts`. Its Essos and Meereen cast,
  * Oznak zo Pahl, is drawn in `essos.ts` (#1762). The fifth stage's King's
- * Landing cast (#1842) is drawn in `court.ts` (#1850). `satisfies` rather
- * than an annotation, so `ArtId` below stays the literal keys.
+ * Landing cast (#1842) is drawn in `court.ts` (#1850) and its Braavos cast
+ * (#1844) in `braavos.ts` (#1852), with Arya's costume as a shellfish seller
+ * among her stages in `winterfell.ts`. `satisfies` rather than an
+ * annotation, so `ArtId` below stays the literal keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -220,6 +223,7 @@ export const DRAWINGS = {
   ...WILDLING_DRAWINGS,
   ...SEASON_DRAWINGS,
   ...BROTHERHOOD_DRAWINGS,
+  ...BRAAVOS_DRAWINGS,
   'eddard-stark': ICE_STANDING,
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
@@ -234,11 +238,6 @@ export const DRAWINGS = {
   'tyene-sand': PERSON,
   'arianne-martell': PERSON,
   'gerold-dayne': PERSON,
-  // #1844: the fifth stage's Braavos cast, `PERSON` until its drawing child
-  // (#1852) draws it.
-  'waif': PERSON,
-  'ternesio-terys': PERSON,
-  'brusco': PERSON,
   // #1846: the fifth stage's Winterfell cast, `PERSON` until its drawing
   // child (#1854) draws it.
   'walda-frey': PERSON,
