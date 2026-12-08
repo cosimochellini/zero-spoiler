@@ -40,8 +40,8 @@ export const season5: ThronesSaga = {
         en: 'Servant of the Many-Faced God',
       },
       log: {
-        it: 'Serve nel tempio di Braavos dove Arya viene accolta. Sembra una bambina pallida, ma il vecchio sacerdote del tempio dice ad Arya che l’Orfana è una donna adulta, che ha dato al dio tutta la propria vita. L’Orfana e Arya si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
-        en: 'She serves in the temple in Braavos where Arya is taken in. She looks like a pale little girl, but the temple’s old priest tells Arya that the waif is a grown woman who has given her whole life to the god. The waif and Arya teach each other their languages, and the waif teaches Arya to read a lie on a face.',
+        it: 'Serve nel tempio di Braavos dove Arya viene accolta. L’Orfana sembra una bambina pallida, ma il vecchio sacerdote del tempio dice ad Arya che l’Orfana è una donna adulta, che ha dato al dio tutta la propria vita. L’Orfana e Arya si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
+        en: 'She serves in the temple in Braavos where Arya is taken in. The waif looks like a pale little girl, but the temple’s old priest tells Arya that the waif is a grown woman who has spent a lifetime serving the god. The waif and Arya teach each other their languages, and the waif teaches Arya to read a lie on a face.',
       },
       status: [
         { episode: 43, chapter: 248, source: 'chapter', value: 'alive' },
