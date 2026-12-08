@@ -151,13 +151,17 @@ Not stepped:
 First drawings, in `art/dorne.ts`:
 
 - Doran Martell: his wheeled chair, side on with the seat in 3/4.
-- Areo Hotah: his longaxe stood upright on the butt of its shaft.
+- Areo Hotah: his longaxe stood upright on the butt of its shaft, double-headed
+  as the books' Norvoshi axes are; the show's glaive-like blade is a stage at
+  the show's gate, 46 / 228, `source: 'episode'`, so each medium sees only its
+  own weapon.
 - Trystane Martell (show only): his sword in its scabbard, the belt buckled
   round it.
 - Obara Sand: a spear stuck slanting in the ground, for the spear Oberyn tossed
   at her feet, which both media tell at her gates.
-- Nymeria Sand (books only): a dagger thrust into her silk cape of cream and
-  copper, for her hidden blades (The Captain of Guards).
+- Nymeria Sand (books only): her silk cape of cream and copper hung by its
+  clasp, a dagger's hilt showing from a fold, for her hidden blades (The Captain
+  of Guards).
 - Tyene Sand (books only): a square of embroidery and its needle (The Captain of
   Guards).
 - Arianne Martell (books only): her headband of copper suns (The Captain of
@@ -165,8 +169,8 @@ First drawings, in `art/dorne.ts`:
 - Gerold Dayne (books only): his longsword with the oilstone he hones it with
   (The Queenmaker).
 
-No stage: the captivities of Obara, Nym, Tyene and Arianne are states of the
-body; every role step (Trystane at 49, Arianne's heir at 266, Myrcella's,
+No other stage: the captivities of Obara, Nym, Tyene and Arianne are states of
+the body; every role step (Trystane at 49, Arianne's heir at 266, Myrcella's,
 Arys's, Balon Swann's, Bronn's and Lollys's) leaves the drawing as it is;
 Myrcella's wound and scar (247, 266) are a state of the body, her ribbon
 untouched; Arys's death (247) and Myrcella's show death (50) are already drawn;

@@ -6,6 +6,7 @@ import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
+import { sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -208,6 +209,9 @@ const STATUS_STEPS: {
 
 const UNITS: Unit[] = ['episode', 'chapter']
 
+/** The records with a stage, Areo alone (`STAGES` below). */
+const STAGED = new Set<string>(['areo-hotah'])
+
 /** The fifth stage's last episode and chapter (#1834). */
 const EDGE = { episode: 50, chapter: 271 }
 
@@ -331,8 +335,9 @@ describe('the new records’ drawings', () => {
 
   // No step of the group changes how any of them looks within the stage:
   // the captivities of Obara, Nym, Tyene and Arianne are states of the body,
-  // and every role step leaves the drawing as it is (#1851).
-  it.each(byUnit(RECORDS))(
+  // and every role step leaves the drawing as it is (#1851). Areo's one
+  // stage is the show's own weapon, in `STAGES` below.
+  it.each(byUnit(RECORDS.filter(({ id }) => !STAGED.has(id))))(
     'keeps $id’s first drawing by $unit to the end of that medium',
     ({ id, unit }) => {
       const end =
@@ -347,6 +352,76 @@ describe('the new records’ drawings', () => {
     },
   )
 })
+
+describe('Areo Hotah’s weapon in each medium', () => {
+  it('gives a reader of the books the double head to the end of the books', () => {
+    const areo = character('areo-hotah')
+
+    expect(
+      drawingOf(areo, reader('chapter', archive.series.chapterCeiling)).strokes,
+    ).toStrictEqual(DRAWINGS['areo-hotah'])
+  })
+
+  it('gives a viewer of the show only its own blade, from the show’s gate', () => {
+    const areo = character('areo-hotah')
+    const blade = REDRAWINGS['areo-hotah']?.[0]?.value
+
+    expect(drawingOf(areo, reader('episode', 46)).strokes).toStrictEqual(blade)
+    expect(
+      drawingOf(areo, reader('episode', archive.series.episodeCeiling)).strokes,
+    ).toStrictEqual(blade)
+  })
+})
+
+/**
+ * Every stage the group's drawing child adds (#1851), with the medium the
+ * engine reads it in, pinned by hand. Areo's show blade sits at the show's
+ * gate (#1683): the books draw a double-headed Norvoshi longaxe, the show
+ * a glaive-like blade, so each medium sees only its own.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  source?: Unit
+}[] = [{ id: 'areo-hotah', episode: 46, chapter: 228, source: 'episode' }]
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, before, reached }) => {
+    it('at its pin, not one before', () => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[0]
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(
+        drawingOf(owner, readerFor(archive, before, 'en')).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+      expect(
+        drawingOf(owner, readerFor(archive, reached, 'en')).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+
+    it('never reaches a reader of the other medium', () => {
+      const other = source === 'episode' ? 'chapter' : 'episode'
+      const end =
+        other === 'chapter' ?
+          archive.series.chapterCeiling
+        : archive.series.episodeCeiling
+
+      expect(
+        drawingOf(character(id), reader(other, end)).strokes,
+      ).toStrictEqual(DRAWINGS[id])
+    })
+  },
+)
 
 describe('the new records’ status', () => {
   it.each(byUnit(RECORDS))(

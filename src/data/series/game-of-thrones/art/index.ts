@@ -9,7 +9,7 @@ import type { Stroke } from '~/lib/view/records'
 
 import { BROTHERHOOD_DRAWINGS, brotherhoodRedrawn } from './brotherhood'
 import { COURT_DRAWINGS, courtRedrawn } from './court'
-import { DORNE_DRAWINGS } from './dorne'
+import { DORNE_DRAWINGS, dorneRedrawn } from './dorne'
 import { DRAGON_SIGIL, ESSOS_DRAWINGS, essosRedrawn } from './essos'
 import { IRONBORN_DRAWINGS, ironbornRedrawn } from './ironborn'
 import { NORTH_DRAWINGS, northRedrawn } from './north'
@@ -287,6 +287,7 @@ export const REDRAWINGS: Redrawings = {
   ...wildlingsRedrawn,
   ...placesRedrawn,
   ...brotherhoodRedrawn,
+  ...dorneRedrawn,
   'eddard-stark': [
     {
       episode: 9,
