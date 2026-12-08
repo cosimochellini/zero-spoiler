@@ -201,8 +201,10 @@ const PERSON: Stroke[] = [
  * Tanner and Cotter Pyke in `wall.ts`; Mag the Mighty, filed in
  * `season-3.ts` for his book gate, in `wildlings.ts`; and Coldhands and the
  * three-eyed crow, Bran's road, in `north.ts`. Its Essos and Meereen cast,
- * Oznak zo Pahl, is drawn in `essos.ts` (#1762). `satisfies` rather than
- * an annotation, so `ArtId` below stays the literal keys.
+ * Oznak zo Pahl, is drawn in `essos.ts` (#1762). The fifth stage's King's
+ * Landing cast (#1842) shows `PERSON` until its drawing child (#1850) draws
+ * it. `satisfies` rather than an annotation, so `ArtId` below stays the
+ * literal keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -223,6 +225,16 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
+  // #1842: the fifth stage's King's Landing cast.
+  'high-sparrow': PERSON,
+  'osney-kettleblack': PERSON,
+  'aurane-waters': PERSON,
+  'orton-merryweather': PERSON,
+  'harys-swyft': PERSON,
+  'gyles-rosby': PERSON,
+  'falyse-stokeworth': PERSON,
+  'balman-byrch': PERSON,
+  'blue-bard': PERSON,
   // #1843: the fifth stage's Dorne cast, `PERSON` until its drawing child
   // (#1851) draws it.
   'doran-martell': PERSON,

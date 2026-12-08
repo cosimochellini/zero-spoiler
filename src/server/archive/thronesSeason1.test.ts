@@ -1633,7 +1633,7 @@ const STAGES: {
     source: 'episode',
     stage: 1,
   },
-  { id: 'varys', episode: 41, chapter: 274, source: 'episode' },
+  { id: 'varys', episode: 41, chapter: 273, source: 'episode' },
   { id: 'varys', episode: 72, chapter: 344, source: 'episode', stage: 1 },
   { id: 'pycelle', episode: 13, chapter: 99 },
   { id: 'pycelle', episode: 60, chapter: 344, source: 'episode', stage: 1 },
