@@ -312,8 +312,8 @@ export const season5: ThronesSaga = {
     'balman-byrch': {
       role: { it: 'Cavaliere', en: 'Knight' },
       log: {
-        it: 'È il marito di Falyse Stokeworth. Cena con la moglie dalla regina Cersei, che lascia capire di temere che Bronn, marito della sorella di Falyse, nasconda Tyrion o raduni spade per Tyrion. Balman le dice di non preoccuparsi: a Bronn penserà lui.',
-        en: 'He is Falyse Stokeworth’s husband. He dines with his wife at Queen Cersei’s table, and the queen lets them see that she fears Bronn, the husband of Falyse’s sister, is hiding Tyrion or gathering swords for Tyrion. Balman tells her not to worry: he will deal with Bronn.',
+        it: 'È il marito di Falyse Stokeworth. Cena con la moglie dalla regina Cersei. La regina lascia capire di temere che Bronn, marito della sorella di Falyse, nasconda Tyrion o raduni spade per Tyrion. Balman dice a Cersei di non preoccuparsi: a Bronn penserà lui.',
+        en: 'He is Falyse Stokeworth’s husband. He dines with his wife at Queen Cersei’s table, and the queen lets them see that she fears Bronn, the husband of Falyse’s sister, is hiding Tyrion or gathering swords for Tyrion. Balman tells Cersei not to worry: he will deal with Bronn.',
       },
       status: [
         { episode: 43, chapter: 250, source: 'chapter', value: 'alive' },
@@ -372,8 +372,8 @@ export const season5: ThronesSaga = {
       revealedAtChapter: 262,
       name: { it: 'Alto Passero', en: 'High Sparrow' },
       summary: {
-        it: 'Un septon scalzo a capo dei passeri, i fedeli poveri arrivati in massa ad Approdo del Re.',
-        en: 'A barefoot septon who leads the sparrows, the poor faithful who have crowded into King’s Landing.',
+        it: 'Un uomo di fede scalzo a capo dei passeri, i fedeli poveri arrivati in massa ad Approdo del Re.',
+        en: 'A barefoot man of the Faith who leads the sparrows, the poor faithful who have crowded into King’s Landing.',
       },
       visual: { art: 'high-sparrow', tint: 'ivory' },
     },

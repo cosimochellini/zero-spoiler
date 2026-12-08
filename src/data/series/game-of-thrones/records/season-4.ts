@@ -48,13 +48,13 @@ export const season4: ThronesSaga = {
             en: 'Wife of Lord Merryweather',
           },
         },
-        // Stage 5 (#1842): she warns Cersei of a spy among her maids and
-        // asks advancement for her family, Cersei III of A Feast for Crows
-        // (site chapter 238), and stays at the queen's side from then on.
-        // Episode 43 only orders it.
+        // Stage 5 (#1842): Jaime asks Cersei why she keeps Lady Taena around
+        // all the time, Jaime II of A Feast for Crows (site chapter 242); in
+        // Cersei III (238) she only warns of a spy and asks advancement.
+        // Episode 42, which adapts Jaime II, only orders it.
         {
-          episode: 43,
-          chapter: 238,
+          episode: 42,
+          chapter: 242,
           source: 'chapter',
           value: {
             it: 'Confidente della regina Cersei',

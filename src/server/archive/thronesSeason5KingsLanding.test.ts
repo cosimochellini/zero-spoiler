@@ -195,8 +195,8 @@ const STEPS: {
     id: 'taena-merryweather',
     en: 'Queen Cersei’s confidante',
     it: 'Confidente della regina Cersei',
-    episode: 43,
-    chapter: 238,
+    episode: 42,
+    chapter: 242,
     source: 'chapter',
   },
   {

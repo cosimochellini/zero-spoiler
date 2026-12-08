@@ -134,8 +134,8 @@ Steps in the module that first filed each, as episode / site chapter.
 - Osmund Kettleblack (`season-2.ts`): in command of the Kingsguard at 253, books
   only (Jaime III: Cersei says he will command it while Jaime is away; episode
   42, which adapts Jaime III, orders it).
-- Taena Merryweather (`season-4.ts`): Queen Cersei's confidante at 238 (Cersei
-  III); fled from court with her husband at 269 (Cersei X).
+- Taena Merryweather (`season-4.ts`): Queen Cersei's confidante at 242 (Jaime
+  II); fled from court with her husband at 269 (Cersei X).
 
 Not stepped:
 
