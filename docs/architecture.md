@@ -525,7 +525,8 @@ inventory is
 The Dorne group (#1843) files Doran Martell and Obara Sand in both media
 (episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
 alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
-(247) in the books alone. Its inventory is
+(247) in the books alone. Its drawings are in `art/dorne.ts` (#1851), with no
+stage inside the season. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-dorne.md`.
 
 The Braavos group (#1844) files Arya's people in the city: the waif (book-only,

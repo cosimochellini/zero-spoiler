@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
@@ -8,6 +9,7 @@ import type { CharacterStatus } from '~/lib/view/records'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
+import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
@@ -27,7 +29,7 @@ type Unit = 'chapter' | 'episode'
 const RECORDS: {
   chapter: number
   episode: number
-  id: string
+  id: keyof typeof DRAWINGS
   opens?: CharacterStatus
   opensInBooks?: CharacterStatus
   source?: Unit
@@ -288,6 +290,20 @@ describe('the fifth season’s Dorne cast', () => {
     },
   )
 
+  it.each(GATES)(
+    'draws $id at its gate by $unit in $locale, and not one before',
+    ({ id, gate, locale, unit }) => {
+      const strokes = JSON.stringify(
+        drawingOf(character(id), reader(unit, gate, locale)).strokes,
+      )
+      const page = (count: number): string =>
+        JSON.stringify(characterPage(id, reader(unit, count, locale)) ?? null)
+
+      expect(page(gate - 1)).not.toContain(strokes)
+      expect(page(gate)).toContain(strokes)
+    },
+  )
+
   it.each(RECORDS.filter(({ source }) => source !== undefined))(
     'never opens the one-medium $id to a reader of the other',
     ({ id, source = 'episode' }) => {
@@ -299,6 +315,35 @@ describe('the fifth season’s Dorne cast', () => {
     'opens $id by $unit by the stage’s edge',
     ({ id, unit }) => {
       expect(opened(id, reader(unit, EDGE[unit]))).toBe(true)
+    },
+  )
+})
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1851).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([other, strokes]) => other !== id && strokes === DRAWINGS[id])
+      .map(([other]) => other)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // No step of the group changes how any of them looks within the stage:
+  // the captivities of Obara, Nym, Tyene and Arianne are states of the body,
+  // and every role step leaves the drawing as it is (#1851).
+  it.each(byUnit(RECORDS))(
+    'keeps $id’s first drawing by $unit to the end of that medium',
+    ({ id, unit }) => {
+      const end =
+        unit === 'chapter' ?
+          archive.series.chapterCeiling
+        : archive.series.episodeCeiling
+
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(character(id), reader(unit, end)).strokes).toStrictEqual(
+        DRAWINGS[id],
+      )
     },
   )
 })
