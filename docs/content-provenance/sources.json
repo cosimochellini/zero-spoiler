@@ -40992,25 +40992,35 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748570",
       "contentSha256": "a72d660841b7a9f96adf64102d6354c5f6fe7048b105feabdc4d050c7db7dadf"
     },
-    "got-en-High_Sparrow_(episode)-742038.json": {
+    "got-en-High_Sparrow-749217.json": {
       "locale": "en",
-      "title": "High Sparrow (episode)",
-      "revision": 742038,
-      "revisionDate": "2026-07-04T13:15:31Z",
-      "url": "https://gameofthrones.fandom.com/wiki/High_Sparrow_%28episode%29",
-      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742038",
-      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742038",
-      "contentSha256": "780efd163cab1bfdefb4baa8ef9a3e4542bd260985b92d240e0217f29b96179f"
+      "title": "High Sparrow",
+      "revision": 749217,
+      "revisionDate": "2026-10-30T04:01:48Z",
+      "url": "https://gameofthrones.fandom.com/wiki/High_Sparrow",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749217",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749217",
+      "contentSha256": "0bc657b8d5d1ea526edcaad3d017044714011764d7aca79b27970aed3356bd46"
     },
-    "got-en-Sons_of_the_Harpy_(episode)-742046.json": {
+    "got-en-Sons_of_the_Harpy-740208.json": {
       "locale": "en",
-      "title": "Sons of the Harpy (episode)",
-      "revision": 742046,
-      "revisionDate": "2026-07-04T16:44:18Z",
-      "url": "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy_%28episode%29",
-      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742046",
-      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742046",
-      "contentSha256": "57a8266c662e754fda6bac39c13bc2ba2e5717a546070c1c483f58536c4d0f27"
+      "title": "Sons of the Harpy",
+      "revision": 740208,
+      "revisionDate": "2026-06-27T12:29:19Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740208",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740208",
+      "contentSha256": "33fef0996ebde80c6e251bc1e918e8ea4af04d4f4b6853643c1c1b588096f7e6"
+    },
+    "got-en-Kill_the_Boy-740307.json": {
+      "locale": "en",
+      "title": "Kill the Boy",
+      "revision": 740307,
+      "revisionDate": "2026-06-27T13:06:21Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740307",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740307",
+      "contentSha256": "d0a5b516c8deb9188bc1a28458bd5043bd743088a2ec4716042d9b5a2237e04a"
     },
     "got-en-Unbowed,_Unbent,_Unbroken-744721.json": {
       "locale": "en",
@@ -41042,15 +41052,65 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=734023",
       "contentSha256": "79e6d84633e7db913ce35f6342244de361701d0324befb24f85a57abe017cf1b"
     },
-    "got-en-High_Sparrow-749217.json": {
+    "got-en-The_Dance_of_Dragons-748980.json": {
       "locale": "en",
-      "title": "High Sparrow",
-      "revision": 749217,
-      "revisionDate": "2026-10-30T04:01:48Z",
-      "url": "https://gameofthrones.fandom.com/wiki/High_Sparrow",
-      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749217",
-      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749217",
-      "contentSha256": "0bc657b8d5d1ea526edcaad3d017044714011764d7aca79b27970aed3356bd46"
+      "title": "The Dance of Dragons",
+      "revision": 748980,
+      "revisionDate": "2026-10-05T15:16:32Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748980",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748980",
+      "contentSha256": "f54f8a8f638c5c0a3a16153d124b6fb56ae33bcec9ff837ccba42fdac9d7278d"
+    },
+    "got-en-Bowen_Marsh-728267.json": {
+      "locale": "en",
+      "title": "Bowen Marsh",
+      "revision": 728267,
+      "revisionDate": "2026-02-05T07:14:59Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Bowen_Marsh",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728267",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728267",
+      "contentSha256": "e2dcf8caa1551d5c7d9e775fbcfca12d9f5bbe7ea6e9bc6cafaefcc1fb2f2dc7"
+    },
+    "iaf-en-Samwell_I_-_A_Feast_for_Crows-16913.json": {
+      "locale": "en",
+      "title": "Samwell I - A Feast for Crows",
+      "revision": 16913,
+      "revisionDate": "2016-07-21T00:23:30Z",
+      "url": "https://iceandfire.fandom.com/wiki/Samwell_I_-_A_Feast_for_Crows",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=16913",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16913",
+      "contentSha256": "b082de93fb4ff262b441ec12f7880e9dcbfa21a34a27cd6c090a6e99c6a1294b"
+    },
+    "iaf-en-Castle_Black-13668.json": {
+      "locale": "en",
+      "title": "Castle Black",
+      "revision": 13668,
+      "revisionDate": "2015-06-07T15:13:28Z",
+      "url": "https://iceandfire.fandom.com/wiki/Castle_Black",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=13668",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=13668",
+      "contentSha256": "cdddc476e9e860c329d3d73de008c30b279686bca210bc655b256fcf9fdfbd48"
+    },
+    "got-en-High_Sparrow_(episode)-742038.json": {
+      "locale": "en",
+      "title": "High Sparrow (episode)",
+      "revision": 742038,
+      "revisionDate": "2026-07-04T13:15:31Z",
+      "url": "https://gameofthrones.fandom.com/wiki/High_Sparrow_%28episode%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742038",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742038",
+      "contentSha256": "780efd163cab1bfdefb4baa8ef9a3e4542bd260985b92d240e0217f29b96179f"
+    },
+    "got-en-Sons_of_the_Harpy_(episode)-742046.json": {
+      "locale": "en",
+      "title": "Sons of the Harpy (episode)",
+      "revision": 742046,
+      "revisionDate": "2026-07-04T16:44:18Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy_%28episode%29",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742046",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742046",
+      "contentSha256": "57a8266c662e754fda6bac39c13bc2ba2e5717a546070c1c483f58536c4d0f27"
     },
     "got-en-Unella-748023.json": {
       "locale": "en",

@@ -666,6 +666,29 @@ const STAGE_4_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'illyrio-mopatis',
     ],
   },
+  {
+    group: 'Stale cards outside the groups',
+    issue: '#1825',
+    owners: [
+      'jaqen-hghar',
+      'xaro-xhoan-daxos',
+      'quaithe',
+      'kovarro',
+      'drogo',
+      'qotho',
+      'mirri-maz-duur',
+      'viserys-targaryen',
+      'jhogo',
+      'rakharo',
+      'aggo',
+      'irri',
+      'jhiqui',
+      'robert-baratheon',
+      'craster',
+      'selyse-baratheon',
+      'shireen-baratheon',
+    ],
+  },
 ]
 
 /**
@@ -9113,5 +9136,366 @@ describe.each(LOCALES)(
         )
       },
     )
+  },
+)
+
+// Stale cards outside the stage-4 groups (#1825). Each row pins the snapshot
+// that ends a plan, a post or a life a card kept current: the words are not
+// on the card one number before the pin, and are on it at the pin and
+// through `through`, the last number the snapshot holds to.
+const FOLLOW_UP_WORDS = {
+  ransom: { en: /\bran from\b/u, it: /è scappata/u },
+  coin: { en: /Braavosi captain/u, it: /capitano braavosiano/u },
+  banish: { en: /\bbanished\b/u, it: /\bbandito\b/u },
+  sword: {
+    en: /sworn his sword to Daenerys/u,
+    it: /giurato la sua spada a Daenerys/u,
+  },
+  meereen: { en: /\bto Meereen\b/u, it: /fino a Meereen/u },
+  feast: { en: /died at his own wedding feast/u, it: /morto al banchetto/u },
+  wed: { en: /married Lysa Arryn/u, it: /ha sposato Lysa Arryn/u },
+  restored: { en: /restored to the office/u, it: /ha reintegrato/u },
+  rast: { en: /killed by Ghost/u, it: /ucciso da Spettro/u },
+  castleBlack: { en: /Castle Black/u, it: /Castello Nero/u },
+} satisfies Record<string, Record<Locale, RegExp>>
+
+const FOLLOW_UPS: {
+  at: number
+  owner: string
+  person: string
+  through: number
+  unit: Source
+  words: keyof typeof FOLLOW_UP_WORDS
+}[] = [
+  // The outlaws' plan to ransom Arya ends when she runs (27 / 187).
+  {
+    owner: 'gendry',
+    person: 'arya-stark',
+    unit: 'chapter',
+    at: 187,
+    through: 225,
+    words: 'ransom',
+  },
+  {
+    owner: 'harwin',
+    person: 'arya-stark',
+    unit: 'chapter',
+    at: 187,
+    through: 225,
+    words: 'ransom',
+  },
+  {
+    owner: 'thoros-of-myr',
+    person: 'arya-stark',
+    unit: 'episode',
+    at: 27,
+    through: 40,
+    words: 'ransom',
+  },
+  // Arya uses Jaqen's coin (40 / 218).
+  {
+    owner: 'jaqen-hghar',
+    person: 'arya-stark',
+    unit: 'episode',
+    at: 40,
+    through: 40,
+    words: 'coin',
+  },
+  {
+    owner: 'jaqen-hghar',
+    person: 'arya-stark',
+    unit: 'chapter',
+    at: 218,
+    through: 225,
+    words: 'coin',
+  },
+  // Daenerys banishes Jorah (38 / 215).
+  {
+    owner: 'xaro-xhoan-daxos',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 38,
+    through: 40,
+    words: 'banish',
+  },
+  {
+    owner: 'xaro-xhoan-daxos',
+    person: 'jorah-mormont',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'banish',
+  },
+  {
+    owner: 'quaithe',
+    person: 'jorah-mormont',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'banish',
+  },
+  {
+    owner: 'kovarro',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 38,
+    through: 40,
+    words: 'banish',
+  },
+  {
+    owner: 'drogo',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 38,
+    through: 40,
+    words: 'banish',
+  },
+  {
+    owner: 'drogo',
+    person: 'jorah-mormont',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'banish',
+  },
+  {
+    owner: 'qotho',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 38,
+    through: 40,
+    words: 'banish',
+  },
+  {
+    owner: 'qotho',
+    person: 'jorah-mormont',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'banish',
+  },
+  {
+    owner: 'mirri-maz-duur',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 38,
+    through: 40,
+    words: 'banish',
+  },
+  {
+    owner: 'mirri-maz-duur',
+    person: 'jorah-mormont',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'banish',
+  },
+  {
+    owner: 'viserys-targaryen',
+    person: 'jorah-mormont',
+    unit: 'episode',
+    at: 38,
+    through: 40,
+    words: 'banish',
+  },
+  {
+    owner: 'viserys-targaryen',
+    person: 'jorah-mormont',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'banish',
+  },
+  // Barristan swears his sword to Daenerys (201).
+  {
+    owner: 'boros-blount',
+    person: 'barristan-selmy',
+    unit: 'chapter',
+    at: 201,
+    through: 225,
+    words: 'sword',
+  },
+  {
+    owner: 'mandon-moore',
+    person: 'barristan-selmy',
+    unit: 'chapter',
+    at: 201,
+    through: 225,
+    words: 'sword',
+  },
+  {
+    owner: 'arys-oakheart',
+    person: 'barristan-selmy',
+    unit: 'chapter',
+    at: 201,
+    through: 225,
+    words: 'sword',
+  },
+  // Daenerys stays in Meereen to rule (215).
+  {
+    owner: 'jhogo',
+    person: 'daenerys-targaryen',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'meereen',
+  },
+  {
+    owner: 'rakharo',
+    person: 'daenerys-targaryen',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'meereen',
+  },
+  {
+    owner: 'aggo',
+    person: 'daenerys-targaryen',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'meereen',
+  },
+  {
+    owner: 'irri',
+    person: 'daenerys-targaryen',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'meereen',
+  },
+  {
+    owner: 'jhiqui',
+    person: 'daenerys-targaryen',
+    unit: 'chapter',
+    at: 215,
+    through: 225,
+    words: 'meereen',
+  },
+  // Joffrey dies at his wedding feast (32 / 204).
+  {
+    owner: 'robert-baratheon',
+    person: 'joffrey-baratheon',
+    unit: 'episode',
+    at: 32,
+    through: 40,
+    words: 'feast',
+  },
+  {
+    owner: 'robert-baratheon',
+    person: 'joffrey-baratheon',
+    unit: 'chapter',
+    at: 204,
+    through: 225,
+    words: 'feast',
+  },
+  // Petyr weds Lysa (35); Pycelle's 40 snapshot names neither.
+  {
+    owner: 'pycelle',
+    person: 'petyr-baelish',
+    unit: 'episode',
+    at: 35,
+    through: 39,
+    words: 'wed',
+  },
+  // Pycelle sits on the council again (163), until Varys's 221 snapshot.
+  {
+    owner: 'varys',
+    person: 'pycelle',
+    unit: 'chapter',
+    at: 163,
+    through: 220,
+    words: 'restored',
+  },
+  // Ghost kills Rast (35).
+  {
+    owner: 'craster',
+    person: 'rast',
+    unit: 'episode',
+    at: 35,
+    through: 40,
+    words: 'rast',
+  },
+  // Selyse and Shireen at the Castle Black pyre (40).
+  {
+    owner: 'selyse-baratheon',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 40,
+    through: 40,
+    words: 'castleBlack',
+  },
+  {
+    owner: 'shireen-baratheon',
+    person: 'stannis-baratheon',
+    unit: 'episode',
+    at: 40,
+    through: 40,
+    words: 'castleBlack',
+  },
+]
+
+/**
+ * The owners whose book cards called Tyrion the Hand after Tyrion XV (141),
+ * where he wakes to his father in the post, with the chapter of the
+ * snapshot that names him the former Hand and the last chapter with a card
+ * on him (Janos's 223 snapshot on the Wall leaves Tyrion out).
+ */
+const FORMER_HAND: { at: number; owner: string; through: number }[] = [
+  { owner: 'lancel-lannister', at: 141, through: 225 },
+  { owner: 'jacelyn-bywater', at: 141, through: 225 },
+  { owner: 'alayaya', at: 141, through: 225 },
+  { owner: 'osmund-kettleblack', at: 141, through: 225 },
+  { owner: 'lollys-stokeworth', at: 141, through: 225 },
+  { owner: 'janos-slynt', at: 141, through: 203 },
+]
+
+describe.each(LOCALES)(
+  'Game of Thrones stage-4 follow-up revelations in %s',
+  (locale) => {
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+
+    it.each(FOLLOW_UPS)(
+      'tells it on $owner’s $unit card for $person from $at',
+      ({ owner, person, unit, at, through, words }) => {
+        const pattern = FOLLOW_UP_WORDS[words][locale]
+
+        expect(said(owner, person, markIn(unit, at - 1)) ?? '').not.toMatch(
+          pattern,
+        )
+        expect(said(owner, person, markIn(unit, at))).toMatch(pattern)
+        expect(said(owner, person, markIn(unit, through))).toMatch(pattern)
+      },
+    )
+
+    it.each(FORMER_HAND)(
+      'names Tyrion the former Hand on $owner’s books card from $at',
+      ({ owner, at, through }) => {
+        const card = (chapter: number): RelationshipView | undefined =>
+          wordsOf([owner, 'tyrion-lannister'], ch(chapter), locale)
+
+        expect(callsHand(card(at - 1), locale)).toBe(true)
+
+        for (const chapter of [at, 197, 203, through]) {
+          expect(card(chapter), `${owner} ${String(chapter)}`).toBeDefined()
+          expect(callsHand(card(chapter), locale)).toBe(false)
+        }
+      },
+    )
+
+    it('drops Davos’s cell from Shireen’s show card on Stannis at 40', () => {
+      const cell = { en: /dungeon/u, it: /cella/u }
+
+      expect(said('shireen-baratheon', 'stannis-baratheon', ep(39))).toMatch(
+        cell[locale],
+      )
+      expect(
+        said('shireen-baratheon', 'stannis-baratheon', ep(40)),
+      ).not.toMatch(cell[locale])
+    })
   },
 )

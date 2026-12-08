@@ -19476,12 +19476,12 @@ const harrenhal3 = {
   janTyrion148: {
     character: 'tyrion-lannister',
     type: {
-      en: 'Hand who exiled him',
-      it: 'Primo Cavaliere che lo ha esiliato',
+      en: 'Former Hand who exiled him',
+      it: 'Ex Primo Cavaliere che lo ha esiliato',
     },
     summary: {
-      en: 'The Hand at the time, who dined him, questioned him about Eddard’s death and the murder of Robert’s baby daughter, then sent him to the Wall.',
-      it: 'Il Primo Cavaliere di allora, che lo ha invitato a cena, lo ha interrogato sulla morte di Eddard e sulla figlia neonata di Robert uccisa, poi lo ha mandato alla Barriera.',
+      en: 'The former Hand. While in office, Tyrion dined Janos and questioned him about Eddard’s death and the murder of Robert’s baby daughter, then sent Janos to the Wall.',
+      it: 'L’ex Primo Cavaliere. Quando era in carica, Tyrion ha invitato Janos a cena e lo ha interrogato sulla morte di Eddard e sulla figlia neonata di Robert uccisa, poi ha mandato Janos alla Barriera.',
     },
   },
   janJacelyn148: {
@@ -20621,8 +20621,8 @@ const brotherhood3 = {
     character: 'arya-stark',
     type: { en: 'Lord Eddard’s daughter', it: 'Figlia di lord Eddard' },
     summary: {
-      en: 'Lord Eddard’s daughter, whom the outlaws mean to ransom. She asks him whether her father loved Ashara; he allows it may have been so at Harrenhal, and tells her to let the dead lie.',
-      it: 'La figlia di lord Eddard, per cui i fuorilegge vogliono un riscatto. Gli chiede se suo padre amasse Ashara; lui ammette che a Harrenhal potrebbe essere andata così, e le dice di lasciare in pace i morti.',
+      en: 'Lord Eddard’s daughter, whom the outlaws meant to ransom. She asked Harwin whether her father loved Ashara; Harwin allowed it may have been so at Harrenhal, and told her to let the dead lie. That night she ran from their camp.',
+      it: 'La figlia di lord Eddard, per cui i fuorilegge volevano un riscatto. Ha chiesto a Harwin se suo padre amasse Ashara; Harwin ha ammesso che a Harrenhal poteva essere andata così, e le ha detto di lasciare in pace i morti. Quella notte è scappata dal loro accampamento.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -25919,6 +25919,179 @@ const dreadfort4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stale cards outside the stage-4 groups (#1825), for owners no stage-4
+ * group took: each snapshot sits at the episode or chapter that ends a plan,
+ * a post or a life the owner's cards still kept current. The outlaws' plan
+ * to ransom Arya ends when she runs and the Hound takes her ("The Bear and
+ * the Maiden Fair", 27; Arya VIII, 187). Arya uses Jaqen's coin in "The
+ * Children" (40) and Arya XIII (218). Daenerys banishes Jorah in "The
+ * Mountain and the Viper" (38) and Daenerys VI (215), where she stays in
+ * Meereen to rule, her bloodriders and handmaidens beside her. Barristan
+ * swears his sword to her in Daenerys V (201). Tyrion wakes to his father
+ * as Hand in Tyrion XV (141), the post's end on his role. Joffrey dies in
+ * "The Lion and the Rose" (32) and Tyrion VIII (204). Petyr weds Lysa in
+ * "First of His Name" (35). Pycelle sits on the council again in Tyrion
+ * III (163).
+ */
+const followUp4 = {
+  genArya187: {
+    character: 'arya-stark',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The girl he fled Harrenhal with. The outlaws he stays with meant to ransom her to her family, until she ran from their camp and the Hound caught her.',
+      it: 'La ragazza con cui è fuggito da Harrenhal. I fuorilegge con cui lui resta volevano restituirla agli Stark in cambio di un riscatto, finché Arya non è scappata dal loro accampamento ed è stata catturata dal Mastino.',
+    },
+  },
+  thoArya27: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard Stark’s daughter, whom the Brotherhood meant to ransom. Angry with the Brotherhood for selling Gendry, she ran from its camp, and the Hound caught her.',
+      it: 'La figlia di Eddard Stark, per cui la Fratellanza voleva un riscatto. Arrabbiata con la Fratellanza perché ha venduto Gendry, è scappata dall’accampamento ed è stata catturata dal Mastino.',
+    },
+  },
+  jaqAryaCoin40: {
+    character: 'arya-stark',
+    type: { en: 'Girl he helped', it: 'Ragazza che ha aiutato' },
+    summary: {
+      en: 'The girl he got out of Harrenhal. On the road he offered to take her to Braavos; she said no, and he left her a coin and the words to find him. She shows the coin to a Braavosi captain, and the captain gives her passage to Braavos.',
+      it: 'La ragazza che ha fatto uscire da Harrenhal. Per strada le ha offerto di portarla a Braavos; lei ha rifiutato, e lui le ha lasciato una moneta e le parole per ritrovarlo. Arya mostra la moneta a un capitano braavosiano, e il capitano le dà un passaggio per Braavos.',
+    },
+  },
+  jaqAryaCoin218: {
+    character: 'arya-stark',
+    type: { en: 'Girl he helped', it: 'Ragazza che ha aiutato' },
+    summary: {
+      en: 'The girl who named him as her last death. He repaid the debt the night Harrenhal fell and left her a coin. She shows it to a Braavosi captain with the words Jaqen taught her, and the captain gives her a cabin and passage to Braavos.',
+      it: 'La ragazza che lo ha nominato come ultima morte. Lui ha saldato il debito la notte in cui Harrenhal è caduta e le ha lasciato una moneta. Arya la mostra a un capitano braavosiano con le parole che Jaqen le ha insegnato, e il capitano le dà una cabina e un passaggio per Braavos.',
+    },
+  },
+  droJorahBanished: {
+    character: 'jorah-mormont',
+    type: { en: 'Wife’s former knight', it: 'Ex cavaliere della moglie' },
+    summary: {
+      en: 'The exiled knight who served Drogo’s wife. For saving her from poison, Drogo let Jorah choose a horse. Daenerys later banished Jorah.',
+      it: 'Il cavaliere in esilio che serviva la moglie di Drogo. Per averla salvata dal veleno, Drogo gli ha lasciato scegliere un cavallo. Più tardi Daenerys ha bandito Jorah.',
+    },
+  },
+  qotJorahBanished: {
+    character: 'jorah-mormont',
+    type: { en: 'Knight who killed him', it: 'Cavaliere che lo ha ucciso' },
+    summary: {
+      en: 'The khaleesi’s exiled knight, who killed Qotho in a fight outside Drogo’s tent. Daenerys later banished Jorah.',
+      it: 'Il cavaliere in esilio della khaleesi, che ha ucciso Qotho in un duello fuori dalla tenda di Drogo. Più tardi Daenerys ha bandito Jorah.',
+    },
+  },
+  mirJorahBanished: {
+    character: 'jorah-mormont',
+    type: { en: 'Knight who bound her', it: 'Cavaliere che l’ha legata' },
+    summary: {
+      en: 'The khaleesi’s exiled knight. At Daenerys’s order Jorah bound Mirri to Drogo’s pyre. Daenerys later banished Jorah.',
+      it: 'Il cavaliere in esilio della khaleesi. Per ordine di Daenerys ha legato Mirri alla pira di Drogo. Più tardi Daenerys ha bandito Jorah.',
+    },
+  },
+  visJorahBanished: {
+    character: 'jorah-mormont',
+    type: { en: 'Sworn knight', it: 'Cavaliere giurato' },
+    summary: {
+      en: 'The exiled knight who swore to serve Viserys. Jorah stopped Viserys from taking Daenerys’s dragon eggs, and served Daenerys until she banished Jorah.',
+      it: 'Il cavaliere in esilio che aveva giurato di servire Viserys. Jorah ha impedito a Viserys di prendere le uova di drago di Daenerys, e ha servito Daenerys finché lei non ha bandito Jorah.',
+    },
+  },
+  kgBarristanLaughEast: {
+    character: 'barristan-selmy',
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
+    summary: {
+      en: 'The former Lord Commander of the Kingsguard, dismissed by Joffrey before the court while Barristan’s sworn brothers laughed. Barristan has since sworn his sword to Daenerys Targaryen.',
+      it: 'L’ex Lord Comandante della Guardia reale, congedato da Joffrey davanti alla corte tra le risate dei confratelli. Da allora Barristan ha giurato la sua spada a Daenerys Targaryen.',
+    },
+  },
+  kgBarristanEast: {
+    character: 'barristan-selmy',
+    type: { en: 'Former Lord Commander', it: 'Ex Lord Comandante' },
+    summary: {
+      en: 'The former Lord Commander of the Kingsguard, dismissed by Joffrey before the court. Barristan has since sworn his sword to Daenerys Targaryen.',
+      it: 'L’ex Lord Comandante della Guardia reale, congedato da Joffrey davanti alla corte. Da allora Barristan ha giurato la sua spada a Daenerys Targaryen.',
+    },
+  },
+  jhoDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Khaleesi', it: 'Khaleesi' },
+    summary: {
+      en: 'The khaleesi he rides for as a bloodrider. In Qarth he guarded her outside the House of the Undying. Jhogo followed Daenerys from Qarth to Meereen, where she stays to rule as queen.',
+      it: 'La khaleesi per cui cavalca come cavaliere di sangue. A Qarth l’ha protetta fuori dalla Casa degli Eterni. Jhogo ha seguito Daenerys da Qarth fino a Meereen, dove lei resta a governare come regina.',
+    },
+  },
+  rakDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Khaleesi', it: 'Khaleesi' },
+    summary: {
+      en: 'The khaleesi he rides for. In Qarth he guarded her outside the House of the Undying. Rakharo followed Daenerys from Qarth to Meereen, where she stays to rule as queen.',
+      it: 'La khaleesi per cui cavalca. A Qarth l’ha protetta fuori dalla Casa degli Eterni. Rakharo ha seguito Daenerys da Qarth fino a Meereen, dove lei resta a governare come regina.',
+    },
+  },
+  aggDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Khaleesi', it: 'Khaleesi' },
+    summary: {
+      en: 'The khaleesi he rides for as a bloodrider. Aggo followed Daenerys from the Red Waste to Meereen, where she stays to rule as queen.',
+      it: 'La khaleesi per cui cavalca come cavaliere di sangue. Aggo ha seguito Daenerys dal Deserto Rosso fino a Meereen, dove lei resta a governare come regina.',
+    },
+  },
+  irrDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Khaleesi', it: 'Khaleesi' },
+    summary: {
+      en: 'The khaleesi she serves as a handmaiden. Irri followed Daenerys from the Red Waste to Meereen, where Daenerys stays to rule as queen.',
+      it: 'La khaleesi che serve come ancella. Irri ha seguito Daenerys dal Deserto Rosso fino a Meereen, dove Daenerys resta a governare come regina.',
+    },
+  },
+  jhiDaenerys215: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Khaleesi', it: 'Khaleesi' },
+    summary: {
+      en: 'The khaleesi she serves as a handmaiden. Jhiqui followed Daenerys from the Red Waste to Meereen, where Daenerys stays to rule as queen.',
+      it: 'La khaleesi che serve come ancella. Jhiqui ha seguito Daenerys dal Deserto Rosso fino a Meereen, dove Daenerys resta a governare come regina.',
+    },
+  },
+  lanTyrionFormer: {
+    character: 'tyrion-lannister',
+    type: {
+      en: 'Former Hand who turned him',
+      it: 'Ex Primo Cavaliere che lo ha piegato',
+    },
+    summary: {
+      en: 'The former Hand, replaced by his father Tywin. While in office, Tyrion stood up to Lancel’s threats and had Lancel spy on the queen in secret.',
+      it: 'L’ex Primo Cavaliere, sostituito dal padre Tywin. Quando era in carica, Tyrion non si è fatto intimidire dalle minacce di Lancel e ha costretto Lancel a spiare la regina in segreto.',
+    },
+  },
+  robJoffreyDead: {
+    character: 'joffrey-baratheon',
+    type: { en: 'Heir', it: 'Erede' },
+    summary: {
+      en: 'His heir, the queen’s eldest son, who took the throne after Robert and died at his own wedding feast.',
+      it: 'Il suo erede, primogenito della regina, salito al trono dopo Robert e morto al banchetto delle proprie nozze.',
+    },
+  },
+  pycPetyrWed: {
+    character: 'petyr-baelish',
+    type: { en: 'Former councillor', it: 'Ex collega del concilio' },
+    summary: {
+      en: 'Littlefinger, who left the council for the Vale and married Lysa Arryn there.',
+      it: 'Ditocorto, che ha lasciato il concilio per andare nella Valle, dove ha sposato Lysa Arryn.',
+    },
+  },
+  varPycelleRestored: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran maestro' },
+    summary: {
+      en: 'The old Grand Maester, restored to the office by Tywin.',
+      it: 'Il vecchio gran maestro, che Tywin ha reintegrato nella carica.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -26385,6 +26558,30 @@ export const season1Relationships = {
         links.visRobertDead,
       ],
     },
+    // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
+    // and the Viper" (38) and Daenerys VI (215).
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        links.visDaenerysDead,
+        links.visDrogoDead,
+        followUp4.visJorahBanished,
+        links.visRobertDead,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        links.visDaenerysDead,
+        links.visDrogoDead,
+        followUp4.visJorahBanished,
+        links.visRobertDead,
+      ],
+    },
   ],
   'drogo': [
     {
@@ -26453,6 +26650,32 @@ export const season1Relationships = {
         links.droMirriEnd,
         links.droQothoDead,
         links.droJorah,
+        links.droViserysDead,
+      ],
+    },
+    // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
+    // and the Viper" (38) and Daenerys VI (215).
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        links.droDaenerysEnd,
+        links.droMirriEnd,
+        links.droQothoDead,
+        followUp4.droJorahBanished,
+        links.droViserysDead,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        links.droDaenerysEnd,
+        links.droMirriEnd,
+        links.droQothoDead,
+        followUp4.droJorahBanished,
         links.droViserysDead,
       ],
     },
@@ -26925,6 +27148,14 @@ export const season1Relationships = {
       source: 'chapter',
       value: [essos2.irrDaenerysDragons, links.irrJhiqui, essos2.irrDoreahDead],
     },
+    // Stage 4 follow-up (#1825): Daenerys VI (215), where Daenerys stays in
+    // Meereen to rule.
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [followUp4.irrDaenerys215, links.irrJhiqui, essos2.irrDoreahDead],
+    },
   ],
   'jhiqui': [
     {
@@ -26956,6 +27187,14 @@ export const season1Relationships = {
       chapter: 86,
       source: 'chapter',
       value: [essos2.jhiDaenerysDragons, links.jhiIrri, essos2.jhiDoreahDead],
+    },
+    // Stage 4 follow-up (#1825): Daenerys VI (215), where Daenerys stays in
+    // Meereen to rule.
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [followUp4.jhiDaenerys215, links.jhiIrri, essos2.jhiDoreahDead],
     },
   ],
   'doreah': [
@@ -27146,6 +27385,19 @@ export const season1Relationships = {
         essos2.rakAggoChapter,
       ],
     },
+    // Stage 4 follow-up (#1825): Daenerys VI (215), where Daenerys stays in
+    // Meereen to rule.
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        followUp4.rakDaenerys215,
+        essos2.rakPyatPree,
+        essos2.rakJhogoChapter,
+        essos2.rakAggoChapter,
+      ],
+    },
   ],
   // Show: he breaks Viserys's arm at his gate. Books: the synopsis names him
   // at the wedding in Daenerys II (#1355).
@@ -27182,6 +27434,30 @@ export const season1Relationships = {
         links.qotDaenerys,
         links.qotMirriRite,
         links.qotJorah,
+      ],
+    },
+    // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
+    // and the Viper" (38) and Daenerys VI (215).
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        links.qotDrogo,
+        links.qotDaenerys,
+        links.qotMirriRite,
+        followUp4.qotJorahBanished,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        links.qotDrogo,
+        links.qotDaenerys,
+        links.qotMirriRite,
+        followUp4.qotJorahBanished,
       ],
     },
   ],
@@ -27302,6 +27578,20 @@ export const season1Relationships = {
         essos2.jhoAggo,
       ],
     },
+    // Stage 4 follow-up (#1825): Daenerys VI (215), where Daenerys stays in
+    // Meereen to rule.
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        followUp4.jhoDaenerys215,
+        essos2.jhoPyatPree,
+        essos2.jhoQuaitheWary,
+        essos2.jhoRakharo,
+        essos2.jhoAggo,
+      ],
+    },
   ],
   'quaro': [
     {
@@ -27359,6 +27649,20 @@ export const season1Relationships = {
         links.aggCoholloDead,
       ],
     },
+    // Stage 4 follow-up (#1825): Daenerys VI (215), where Daenerys stays in
+    // Meereen to rule.
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        followUp4.aggDaenerys215,
+        essos2.aggDrogon,
+        essos2.jhoRakharo,
+        essos2.rakJhogoChapter,
+        links.aggCoholloDead,
+      ],
+    },
   ],
   // The show's Mago dies at his gate; the book's lives to kill Eroeh.
   'mago': [
@@ -27409,6 +27713,30 @@ export const season1Relationships = {
         links.mirDaenerysPyre,
         links.mirDrogoDead,
         links.mirJorah,
+        links.mirQothoDead,
+      ],
+    },
+    // Stage 4 follow-up (#1825): Daenerys banishes Jorah in "The Mountain
+    // and the Viper" (38) and Daenerys VI (215).
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'episode',
+      value: [
+        links.mirDaenerysPyre,
+        links.mirDrogoDead,
+        followUp4.mirJorahBanished,
+        links.mirQothoDead,
+      ],
+    },
+    {
+      episode: 38,
+      chapter: 215,
+      source: 'chapter',
+      value: [
+        links.mirDaenerysPyre,
+        links.mirDrogoDead,
+        followUp4.mirJorahBanished,
         links.mirQothoDead,
       ],
     },
@@ -34243,6 +34571,19 @@ export const season1Relationships = {
         crown.robDaenerysRecall,
       ],
     },
+    // Stage 4 follow-up (#1825): Joffrey dies at his wedding feast, "The Lion
+    // and the Rose" (32) and Tyrion VIII (204).
+    {
+      episode: 32,
+      chapter: 204,
+      value: [
+        crown.robNedProtector,
+        crown.robLancel,
+        followUp4.robJoffreyDead,
+        crown.robCersei,
+        crown.robDaenerysRecall,
+      ],
+    },
   ],
   'renly-baratheon': [
     { episode: 3, chapter: 21, value: [crown.renRobert, crown.renNed] },
@@ -35410,6 +35751,20 @@ export const season1Relationships = {
         kingsLanding3.varTywinBook,
       ],
     },
+    // Stage 4 follow-up (#1825): Tyrion III (163), where Pycelle sits on the
+    // council again.
+    {
+      episode: 23,
+      chapter: 163,
+      source: 'chapter',
+      value: [
+        kingsLanding3.varTyrionBook,
+        kingsLanding3.varShaeBook,
+        followUp4.varPycelleRestored,
+        kingsLanding3.varCerseiOsmund,
+        kingsLanding3.varTywinBook,
+      ],
+    },
     // Stage 4 (#1763, round 2): the show's wedding, "The Lion and the
     // Rose" (32).
     {
@@ -35536,6 +35891,18 @@ export const season1Relationships = {
       value: [
         kingsLanding3.pycTywinShow,
         eyrie4.pycPetyrGone,
+        eyrie4.pycTyrionSeized,
+        kingsLanding3.pycCerseiChair,
+      ],
+    },
+    // Stage 4 follow-up (#1825): Petyr weds Lysa in "First of His Name" (35).
+    {
+      episode: 35,
+      chapter: 212,
+      source: 'episode',
+      value: [
+        kingsLanding3.pycTywinShow,
+        followUp4.pycPetyrWed,
         eyrie4.pycTyrionSeized,
         kingsLanding3.pycCerseiChair,
       ],
@@ -35806,6 +36173,14 @@ export const season1Relationships = {
       chapter: 82,
       source: 'chapter',
       value: [kingsLanding2.janTyrionBook, kingsLanding2.janJacelyn],
+    },
+    // #1825: Tyrion as the former Hand from Tyrion XV (141), where the books
+    // end his post. Episode 20 only orders it.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [harrenhal3.janTyrion148, kingsLanding2.janJacelyn],
     },
     // Stage 3 (#1655): Jacelyn in the past tense from Tyrion I (148), where
     // the books tell his death. Episode 20, his death pair, only orders it.
@@ -36090,6 +36465,19 @@ export const season1Relationships = {
       value: [
         brotherhood3.genBeric183,
         brotherhood3.genArya183,
+        brotherhood3.genThoros166,
+        brotherhood3.genHotPie166,
+      ],
+    },
+    // Stage 4 follow-up (#1825): Arya VIII (187), where Arya runs from the
+    // outlaws and the Hound takes her.
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'chapter',
+      value: [
+        brotherhood3.genBeric183,
+        followUp4.genArya187,
         brotherhood3.genThoros166,
         brotherhood3.genHotPie166,
       ],
@@ -36494,6 +36882,19 @@ export const season1Relationships = {
         crown.kgRobertDead,
       ],
     },
+    // Stage 4 follow-up (#1825): Barristan swears his sword to Daenerys in
+    // Daenerys V (201).
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        crown.kgJoffrey,
+        followUp4.kgBarristanLaughEast,
+        crown.kgJaime,
+        crown.kgRobertDead,
+      ],
+    },
     // Stage 4 (#1763, round 1): Tyrion VIII (204), the king's death.
     {
       episode: 32,
@@ -36501,7 +36902,7 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         kingsLanding4.kgJoffreyDead,
-        crown.kgBarristanLaugh,
+        followUp4.kgBarristanLaughEast,
         crown.kgJaime,
         crown.kgRobertDead,
       ],
@@ -36520,6 +36921,19 @@ export const season1Relationships = {
         crown.manSansa,
       ],
     },
+    // Stage 4 follow-up (#1825): Barristan swears his sword to Daenerys in
+    // Daenerys V (201).
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [
+        crown.kgJoffrey,
+        followUp4.kgBarristanLaughEast,
+        crown.kgJaime,
+        crown.manSansa,
+      ],
+    },
     // Stage 4 (#1763, round 2): Tyrion VIII (204), the king's death.
     {
       episode: 32,
@@ -36527,7 +36941,7 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         kingsLanding4.kgJoffreyDead,
-        crown.kgBarristanLaugh,
+        followUp4.kgBarristanLaughEast,
         crown.kgJaime,
         crown.manSansa,
       ],
@@ -36540,12 +36954,24 @@ export const season1Relationships = {
       source: 'chapter',
       value: [crown.kgJoffrey, crown.kgBarristan, crown.kgJaime],
     },
+    // Stage 4 follow-up (#1825): Barristan swears his sword to Daenerys in
+    // Daenerys V (201).
+    {
+      episode: 33,
+      chapter: 201,
+      source: 'chapter',
+      value: [crown.kgJoffrey, followUp4.kgBarristanEast, crown.kgJaime],
+    },
     // Stage 4 (#1763, round 1): Tyrion VIII (204), the king's death.
     {
       episode: 32,
       chapter: 204,
       source: 'chapter',
-      value: [kingsLanding4.kgJoffreyDead, crown.kgBarristan, crown.kgJaime],
+      value: [
+        kingsLanding4.kgJoffreyDead,
+        followUp4.kgBarristanEast,
+        crown.kgJaime,
+      ],
     },
   ],
   'lancel-lannister': [
@@ -36563,6 +36989,14 @@ export const season1Relationships = {
       chapter: 103,
       source: 'chapter',
       value: [kingsLanding2.lanTyrionSpy],
+    },
+    // Stage 4 follow-up (#1825): Tyrion XV (141), where Tyrion wakes to his
+    // father as Hand.
+    {
+      episode: 20,
+      chapter: 141,
+      source: 'chapter',
+      value: [followUp4.lanTyrionFormer],
     },
   ],
   // At his book gate, Sansa V (chapter 58), he is only drunk at court; Sansa
@@ -36797,6 +37231,19 @@ export const season1Relationships = {
         brotherhood3.thoSandor183,
         brotherhood3.thoArya178,
         crown.thoGregor,
+      ],
+    },
+    // Stage 4 follow-up (#1825): "The Bear and the Maiden Fair" (27), where
+    // Arya runs from the Brotherhood and the Hound takes her.
+    {
+      episode: 27,
+      chapter: 187,
+      source: 'episode',
+      value: [
+        brotherhood3.thoMelisandre26,
+        brotherhood3.thoGendry26,
+        brotherhood3.thoBeric25,
+        followUp4.thoArya27,
       ],
     },
   ],
@@ -37720,6 +38167,29 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         riverlands2.jaqAryaFarewell,
+        riverlands2.jaqRobett,
+        riverlands2.jaqRorgeFree,
+        riverlands2.jaqBiterFree,
+      ],
+    },
+    // Stage 4 follow-up (#1825): Arya uses his coin in "The Children" (40)
+    // and Arya XIII (218).
+    {
+      episode: 40,
+      chapter: 218,
+      source: 'episode',
+      value: [
+        followUp4.jaqAryaCoin40,
+        riverlands2.jaqGendry,
+        riverlands2.jaqHotPie,
+      ],
+    },
+    {
+      episode: 40,
+      chapter: 218,
+      source: 'chapter',
+      value: [
+        followUp4.jaqAryaCoin218,
         riverlands2.jaqRobett,
         riverlands2.jaqRorgeFree,
         riverlands2.jaqBiterFree,
