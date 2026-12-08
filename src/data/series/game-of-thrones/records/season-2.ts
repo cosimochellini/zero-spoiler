@@ -2124,6 +2124,13 @@ export const season2: ThronesSaga = {
         // adapts Jaime IX, only order the two entries.
         { episode: 31, chapter: 206, source: 'chapter', value: 'captured' },
         { episode: 34, chapter: 216, source: 'chapter', value: 'alive' },
+        // Stage 5 (#1849), the books' alone: the outlaws take her, wounded,
+        // and their leader sentences her, Podrick and Hyle Hunt to hang, in
+        // Brienne VIII of A Feast for Crows (chapter 268); the chapter ends
+        // with the nooses tightening, so she stays `captured` (A Wiki of
+        // Ice and Fire, Chapter 42). "No One" (58), which lists the chapter,
+        // only orders it.
+        { episode: 58, chapter: 268, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {
@@ -2653,7 +2660,53 @@ export const season2: ThronesSaga = {
     'asha-greyjoy': {
       relationships: season2Relationships['asha-greyjoy'],
       chronicle: season2Chronicles['asha-greyjoy'],
-      role: { it: 'Capitana degli uomini di ferro', en: 'Ironborn captain' },
+      role: [
+        {
+          episode: 12,
+          chapter: 98,
+          value: {
+            it: 'Capitana degli uomini di ferro',
+            en: 'Ironborn captain',
+          },
+        },
+        // Stage 5 (#1849), the books' alone. The Kraken's Daughter of A
+        // Feast for Crows (chapter 237): at Ten Towers she gathers captains
+        // to back her claim at the kingsmoot (A Wiki of Ice and Fire,
+        // Chapter 11). No episode lists the chapter; 43, the episode of
+        // Cersei III (238), orders it.
+        {
+          episode: 43,
+          chapter: 237,
+          source: 'chapter',
+          value: {
+            it: 'Capitana degli uomini di ferro, pretendente al trono del padre',
+            en: 'Ironborn captain, claimant to her father’s throne',
+          },
+        },
+        // The Drowned Man (chapter 245): the captains choose Euron over
+        // her (Chapter 19). "The Door" (55), which lists the chapter, only
+        // orders it.
+        {
+          episode: 55,
+          chapter: 245,
+          source: 'chapter',
+          value: {
+            it: 'Capitana degli uomini di ferro, sconfitta all’acclamazione di re',
+            en: 'Ironborn captain, passed over at the kingsmoot',
+          },
+        },
+        // The Reaver (chapter 255): she has escaped the Iron Islands with
+        // those loyal to her (Chapter 29). Ordered at 55, which lists it.
+        {
+          episode: 55,
+          chapter: 255,
+          source: 'chapter',
+          value: {
+            it: 'Capitana degli uomini di ferro, fuggita dalle Isole di Ferro',
+            en: 'Ironborn captain, fled from the Iron Islands',
+          },
+        },
+      ],
       log: {
         it: 'Incontra Theon al suo ritorno senza dirgli chi è, e cavalca con lui fino a Pyke. Lì il padre mostra di fidarsi più di lei che del figlio.',
         en: 'She meets Theon when he comes home without telling him who she is, and rides with him to Pyke. There their father shows he trusts her more than his son.',
@@ -2690,7 +2743,30 @@ export const season2: ThronesSaga = {
     'victarion-greyjoy': {
       relationships: season2Relationships['victarion-greyjoy'],
       chronicle: season2Chronicles['victarion-greyjoy'],
-      role: { it: 'Capitano degli uomini di ferro', en: 'Ironborn captain' },
+      role: [
+        {
+          episode: 13,
+          chapter: 98,
+          source: 'chapter',
+          value: {
+            it: 'Capitano degli uomini di ferro',
+            en: 'Ironborn captain',
+          },
+        },
+        // Stage 5 (#1849): King Euron sends him with the Iron Fleet to
+        // Slaver's Bay, in The Reaver of A Feast for Crows (chapter 255; A
+        // Wiki of Ice and Fire, Chapter 29). "The Door" (55), which lists
+        // the chapter, only orders it.
+        {
+          episode: 55,
+          chapter: 255,
+          source: 'chapter',
+          value: {
+            it: 'Lord Capitano della Flotta di Ferro, mandato da re Euron nella Baia degli Schiavisti',
+            en: 'Lord Captain of the Iron Fleet, sent by King Euron to Slaver’s Bay',
+          },
+        },
+      ],
       log: {
         it: 'È a Pyke quando Balon espone a Theon e ad Asha il suo piano per attaccare il Nord.',
         en: 'He is at Pyke when Balon lays out to Theon and Asha his plan to attack the North.',

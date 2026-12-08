@@ -470,13 +470,45 @@ export const season3: ThronesSaga = {
     // #1635: Robb's war and the Riverlands.
     'jeyne-westerling': {
       relationships: season3Relationships['jeyne-westerling'],
-      role: { it: 'Moglie di Robb Stark', en: 'Robb Stark’s wife' },
+      role: [
+        {
+          episode: 23,
+          chapter: 158,
+          source: 'chapter',
+          value: { it: 'Moglie di Robb Stark', en: 'Robb Stark’s wife' },
+        },
+        // Stage 5 (#1849): a widow from Robb's death in Catelyn VII of A
+        // Storm of Swords (chapter 195), which episode 29 only orders.
+        {
+          episode: 29,
+          chapter: 195,
+          source: 'chapter',
+          value: { it: 'Vedova di Robb Stark', en: 'Robb Stark’s widow' },
+        },
+        // Jaime VII of A Feast for Crows (chapter 270): once Riverrun
+        // yields, Jaime sends her west with Edmure Tully under Ser Forley
+        // Prester's guard, with orders to kill her if she tries to escape
+        // (A Wiki of Ice and Fire, Chapter 44). "No One" (58), which lists
+        // the chapter, only orders it.
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'chapter',
+          value: {
+            it: 'Vedova di Robb Stark, mandata a ovest sotto scorta',
+            en: 'Robb Stark’s widow, sent west under guard',
+          },
+        },
+      ],
       log: {
         it: 'Ha curato Robb Stark dalla ferita che lui ha preso espugnando il Crag, il castello della sua famiglia, e lo ha consolato la notte in cui lui ha saputo della morte dei fratelli. Robb l’ha sposata il mattino dopo, rompendo la promessa di sposare una Frey.',
         en: 'She nursed Robb Stark through the wound he took storming the Crag, her family’s castle, and comforted him the night he heard his brothers were dead. Robb married her the next morning, breaking his promise to marry a Frey.',
       },
       status: [
         { episode: 23, chapter: 158, source: 'chapter', value: 'alive' },
+        // Stage 5 (#1849): held under guard on the road west, as her role
+        // step at chapter 270.
+        { episode: 58, chapter: 270, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {
