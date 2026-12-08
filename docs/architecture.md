@@ -562,13 +562,14 @@ Thorne and Tormund their show-only ones. Its inventory is
 
 The road group (#1848) files no new record: the show's slaver and buyer are
 named only in the credits and the synopses, and the books' road is _A Dance with
-Dragons_'. It steps Tyrion and Jorah from Pentos to the slave market (41 to 47),
-each step whose book side is in _A Dance with Dragons_ kept at that chapter (277
-to 319), so a book reader at 271 still sees Tyrion a fugitive. From episode 48
-the show's alone: Tyrion becomes Daenerys's adviser and helps run Meereen, Jorah
-fights in the great pit and rides out with Daario, and Varys joins Tyrion at 50
-(48 to 50). Varys leaves the council in both media (41 / 229, 42 / 243). Its
-inventory is
+Dragons_'. It steps Tyrion from Pentos to the slave market (41 to 47), and Jorah
+from the day he seizes Tyrion (43), each step whose book side is in _A Dance
+with Dragons_ kept at that chapter (277 to 319), so a book reader at 271 still
+sees Tyrion a fugitive. From episode 48 the show's alone: Tyrion becomes
+Daenerys's adviser and helps run Meereen, Jorah fights in the great pit and
+rides out with Daario, and Varys joins Tyrion at 50 (48 to 50). Varys vanishes
+from the Red Keep (41 / 229), and in both media he is off the council once
+Qyburn replaces him (42 / 243). Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-tyrion-and-varyss-road.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
