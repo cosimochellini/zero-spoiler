@@ -97,6 +97,8 @@ export const TITLES = {
     // disambiguated.
     'xhondo': 'Xhondo Dhoru',
     'pate': 'Pate (novice)',
+    // #1849: the guide's page is his house name.
+    'nimble-dick': 'Dick Crabb',
   },
 }
 

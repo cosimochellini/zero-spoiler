@@ -947,6 +947,269 @@ export const season5: ThronesSaga = {
         },
       ],
     },
+    // #1849: the Riverlands and the Iron Islands, Brienne's search, Jaime at
+    // Riverrun and the kingsmoot. A books-only record's episode only orders
+    // it: the one whose "In the books" list names its gate chapter (57 for
+    // Jaime V, 259), or, where no episode lists it, the season-5 episode the
+    // header gives the first Cersei chapter after it (42 for Brienne III,
+    // 240, before Cersei IV's 243).
+    // Books only: his log is what Brienne III (240) tells. At the gates of
+    // Maidenpool he stops the guards from taking a farmer's eggs and wife,
+    // and takes Brienne to Lord Randyll Tarly; Brienne remembers the wager he
+    // and other young knights made on her at Highgarden (A Wiki of Ice and
+    // Fire, Chapter 14 and Hyle Hunt).
+    'hyle-hunt': {
+      role: [
+        {
+          episode: 42,
+          chapter: 240,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere al servizio di lord Randyll Tarly',
+            en: 'Knight in Lord Randyll Tarly’s service',
+          },
+        },
+        // Brienne IV (246): he has followed Brienne to the Whispers, sent by
+        // Lord Randyll to stay at her side in case she finds Sansa (Chapter
+        // 20). No episode lists the chapter; 43, the episode of Cersei V
+        // (250), orders it.
+        {
+          episode: 43,
+          chapter: 246,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere mandato da lord Randyll Tarly a seguire Brienne di Tarth',
+            en: 'Knight sent by Lord Randyll Tarly to follow Brienne of Tarth',
+          },
+        },
+        // Brienne V (251): Hyle tells Brienne he is no longer in Lord
+        // Tarly's service and rides on with her (Chapter 25). "The Broken
+        // Man" (57) lists the chapter and orders it.
+        {
+          episode: 57,
+          chapter: 251,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere non più al servizio di lord Randyll Tarly, in viaggio con Brienne di Tarth',
+            en: 'Knight no longer in Lord Randyll Tarly’s service, riding with Brienne of Tarth',
+          },
+        },
+      ],
+      log: {
+        it: 'Alle porte di Maidenpool salva Brienne di Tarth da uno scontro con le guardie e porta Brienne da lord Randyll Tarly. Ad Alto Giardino Hyle era stato uno dei giovani cavalieri che avevano corteggiato Brienne per una scommessa.',
+        en: 'At the gates of Maidenpool he saves Brienne of Tarth from a fight with the guards and takes Brienne to Lord Randyll Tarly. At Highgarden, Hyle was one of the young knights who courted Brienne for a wager.',
+      },
+      status: [
+        { episode: 42, chapter: 240, source: 'chapter', value: 'alive' },
+        // Brienne VIII (268): the outlaws take Brienne, Podrick and Hyle to
+        // their leader, who sentences them to hang; the chapter ends with
+        // the nooses tightening, so the status stays `captured`. "No One"
+        // (58) lists the chapter and orders it.
+        { episode: 58, chapter: 268, source: 'chapter', value: 'captured' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 240,
+          source: 'chapter',
+          value: {
+            it: 'Casa Hunt, al servizio di Casa Tarly',
+            en: 'House Hunt, in House Tarly’s service',
+          },
+        },
+        {
+          episode: 57,
+          chapter: 251,
+          source: 'chapter',
+          value: { it: 'Casa Hunt', en: 'House Hunt' },
+        },
+      ],
+    },
+    // Books only: his log is what Brienne III (240) tells. At the Stinking
+    // Goose he tells Brienne of a fool who paid him to find a ship for
+    // himself and two girls, whom he sent to an old smugglers' cove past
+    // Crackclaw Point, and agrees to take her there for a price (A Wiki of
+    // Ice and Fire, Chapter 14 and Dick Crabb).
+    'nimble-dick': {
+      role: {
+        it: 'Guida assoldata da Brienne di Tarth',
+        en: 'Guide hired by Brienne of Tarth',
+      },
+      log: {
+        it: 'In una taverna di Maidenpool racconta a Brienne di Tarth di un giullare: il giullare aveva pagato Dick per una nave per sé e per due ragazze. Dick aveva mandato il giullare a una vecchia cala di contrabbandieri, e per una bella somma Dick si offre di portarci Brienne.',
+        en: 'At an inn in Maidenpool he tells Brienne of Tarth about a fool: the fool paid Dick for a ship for himself and two girls. Dick sent the fool to an old smugglers’ cove, and for a good sum Dick offers to take Brienne there.',
+      },
+      status: [
+        { episode: 42, chapter: 240, source: 'chapter', value: 'alive' },
+        // Brienne IV (246): at the Whispers the fool, Shagwell, kills him
+        // with a morningstar (Chapter 20). Ordered at 43, as Hyle's step.
+        { episode: 43, chapter: 246, source: 'chapter', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 42,
+          chapter: 240,
+          source: 'chapter',
+          value: { it: 'Nessuna casata', en: 'No house' },
+        },
+      ],
+    },
+    // Both media; the gate texts hold what both tell at his gates. The
+    // show's "The Door" (55) has him claim the Salt Throne at the kingsmoot
+    // after years away; the books' The Iron Captain (244) has him come to Old
+    // Wyk for the kingsmoot, almost three years after Balon banished him
+    // (Game of Thrones Wiki, Euron Greyjoy and "The Door"; A Wiki of Ice and
+    // Fire, Chapter 18). His opening role is a captain's in both, since the
+    // show crowns him in the gate episode itself; the books' crown is a
+    // dated step.
+    'euron-greyjoy': {
+      role: [
+        {
+          episode: 55,
+          chapter: 244,
+          value: {
+            it: 'Capitano degli uomini di ferro',
+            en: 'Ironborn captain',
+          },
+        },
+        // The Drowned Man (245): the captains acclaim him king (A Wiki of
+        // Ice and Fire, Chapter 19). The show's crowning in "The Door" (55)
+        // falls on his gate, where a second shared step cannot sit, so the
+        // step is the books' and episode 55, which lists the chapter, only
+        // orders it.
+        {
+          episode: 55,
+          chapter: 245,
+          source: 'chapter',
+          value: {
+            it: 'Re delle Isole di Ferro',
+            en: 'King of the Iron Islands',
+          },
+        },
+      ],
+      log: {
+        it: 'Dopo anni passati per mare è tornato alle Isole di Ferro per reclamare il trono del defunto fratello Balon.',
+        en: 'After years at sea, he is back in the Iron Islands to claim the throne of his late brother Balon.',
+      },
+      status: [{ episode: 55, chapter: 244, value: 'alive' }],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 244,
+          value: { it: 'Casa Greyjoy', en: 'House Greyjoy' },
+        },
+      ],
+    },
+    // Books only: her log is what Jaime V (259) tells. She comes to Jaime's
+    // tent before Riverrun with Emmon, tells him he would do better to
+    // behead Edmure than parley, and that Tyrion, not Jaime, is Tywin's son
+    // (A Wiki of Ice and Fire, Chapter 33 and Genna Lannister).
+    'genna-lannister': {
+      role: {
+        it: 'Sorella di Tywin Lannister, moglie di Emmon Frey',
+        en: 'Tywin Lannister’s sister, Emmon Frey’s wife',
+      },
+      log: {
+        it: 'Va a trovare il nipote Jaime Lannister davanti a Delta delle Acque con il marito, Emmon Frey. Rimasta sola con Jaime, Genna sostiene che Jaime farebbe meglio a decapitare Edmure Tully che a trattare, e che il figlio di Tywin è Tyrion, non Jaime.',
+        en: 'She visits her nephew Jaime Lannister outside Riverrun with her husband, Emmon Frey. Alone with Jaime, Genna says that Jaime would do better to behead Edmure Tully than to parley, and that Tyrion, not Jaime, is Tywin’s son.',
+      },
+      status: [
+        { episode: 57, chapter: 259, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'chapter',
+          value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
+      ],
+    },
+    // Books only: his log is what Jaime V (259) tells. Named Lord of
+    // Riverrun while the castle still holds out, he complains to Jaime that
+    // a siege will damage his seat, and is outraged to hear that Petyr
+    // Baelish is Lord Paramount of the Trident (A Wiki of Ice and Fire,
+    // Chapter 33 and Emmon Frey).
+    'emmon-frey': {
+      role: [
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'chapter',
+          value: {
+            it: 'Figlio di lord Walder Frey, nominato lord di Delta delle Acque',
+            en: 'Lord Walder Frey’s son, named Lord of Riverrun',
+          },
+        },
+        // Jaime VII (270): Riverrun yields, and he is "Lord of Riverrun in
+        // fact as well as name" (A Wiki of Ice and Fire, Chapter 44).
+        // Ordered at 58, which lists the chapter, as Ryman Frey's death is.
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'chapter',
+          value: { it: 'Lord di Delta delle Acque', en: 'Lord of Riverrun' },
+        },
+      ],
+      log: {
+        it: 'La Corona lo ha nominato lord di Delta delle Acque, ma il castello resiste ancora all’assedio. Emmon si lamenta con Jaime Lannister che l’assedio rovinerà il castello, e si indigna quando Jaime spiega a Emmon che il lord di Delta delle Acque è vassallo di Petyr Baelish.',
+        en: 'The Crown has named him Lord of Riverrun, but the castle still holds out against a siege. Emmon complains to Jaime Lannister that the siege will damage the castle, and is outraged when Jaime tells Emmon that Riverrun’s lord is Petyr Baelish’s vassal.',
+      },
+      status: [
+        { episode: 57, chapter: 259, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'chapter',
+          value: { it: 'Casa Frey', en: 'House Frey' },
+        },
+      ],
+    },
+    // Books only: his log is what Jaime V (259) tells. He commands the
+    // camps before Riverrun, complains of the Freys and of Ryman's daily
+    // noose for Edmure, and keeps the hair he had vowed not to cut until his
+    // father was avenged, a vengeance Robb Stark took from him (A Wiki of Ice and Fire, Chapter 33 and Daven Lannister).
+    'daven-lannister': {
+      role: [
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'chapter',
+          value: {
+            it: 'Comandante dei Lannister all’assedio di Delta delle Acque',
+            en: 'Lannister commander at the siege of Riverrun',
+          },
+        },
+        // Jaime VII (270): Riverrun yields and the siege ends (Chapter 44).
+        // Ordered at 58, as Emmon's step.
+        {
+          episode: 58,
+          chapter: 270,
+          source: 'chapter',
+          value: {
+            it: 'Comandante dei Lannister nelle Terre dei Fiumi',
+            en: 'Lannister commander in the riverlands',
+          },
+        },
+      ],
+      log: {
+        it: 'Comanda l’accampamento dei Lannister davanti a Delta delle Acque. Al cugino Jaime Lannister si lamenta dei Frey: ogni mattina Ryman Frey minaccia di impiccare Edmure Tully se il castello non si arrende. Daven porta ancora i capelli lunghi, che aveva giurato di non tagliare finché il padre non fosse stato vendicato.',
+        en: 'He commands the Lannister camps before Riverrun. To his cousin Jaime Lannister he complains about the Freys: every morning Ryman Frey threatens to hang Edmure Tully unless the castle yields. Daven still wears the long hair he had vowed not to cut until his father was avenged.',
+      },
+      status: [
+        { episode: 57, chapter: 259, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 57,
+          chapter: 259,
+          source: 'chapter',
+          value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
+      ],
+    },
   },
   entries: [
     // #1842: King's Landing.
@@ -1541,6 +1804,139 @@ export const season5: ThronesSaga = {
         en: 'An acolyte of the Citadel and a fine archer, called the Sphinx.',
       },
       visual: { art: 'alleras', tint: 'green' },
+    },
+    // #1849: the Riverlands and the Iron Islands.
+    // Books: Brienne III (site chapter 240), his first appearance, Brienne
+    // to Podrick: "Ser Hyle was one of them." (A Wiki of Ice and Fire, Hyle
+    // Hunt, quotes, citing Chapter 14). Samwell II (241) only mentions him,
+    // after the gate. The show has no Hyle; 42, the season-5 episode the
+    // header gives the chapters before Cersei IV (243), only orders him.
+    // Italian: Italian Wikipedia's Brienne section writes "ser Hyle Hunt";
+    // he has no section of his own, and the Mondadori form is not checked.
+    {
+      id: 'hyle-hunt',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 240,
+      name: { it: 'Hyle Hunt', en: 'Hyle Hunt' },
+      summary: {
+        it: 'Un cavaliere al servizio di lord Randyll Tarly a Maidenpool.',
+        en: 'A knight in Lord Randyll Tarly’s service at Maidenpool.',
+      },
+      visual: { art: 'hyle-hunt', tint: 'ocher' },
+    },
+    // Books: Brienne III (site chapter 240), his first appearance, to
+    // Brienne: "Nimble Dick will say it." (A Wiki of Ice and Fire, Dick
+    // Crabb, quotes, citing Chapter 14). Brienne II (235) has a dwarf
+    // brother send Brienne to find him, a line the pages read report and
+    // do not quote (owner check). The record takes the name he gives
+    // himself; "Crabb" is first said in Brienne IV (246). The show has no
+    // Dick; 42 only orders him, as Hyle. Italian: the name is kept; no
+    // Italian Wikipedia section, and the Mondadori form is not checked.
+    {
+      id: 'nimble-dick',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 42,
+      revealedAtChapter: 240,
+      name: { it: 'Nimble Dick', en: 'Nimble Dick' },
+      summary: {
+        it: 'Una guida che si offre di portare Brienne di Tarth a una vecchia cala di contrabbandieri.',
+        en: 'A guide who offers to take Brienne of Tarth to an old smugglers’ cove.',
+      },
+      visual: { art: 'nimble-dick', tint: 'sand' },
+    },
+    // Show: "The Door" (episode 55), the safe later pin, as Aeron's: the
+    // Game of Thrones Wiki gives "Home" (52) as his first appearance, where
+    // he reveals himself to Balon in the synopsis's words, and quotes no
+    // line that says his name in either episode (owner check). Books: The
+    // Iron Captain (site chapter 244), his first appearance, Baelor
+    // Blacktyde at the feast: "Euron is maddest of them all" (A Wiki of Ice
+    // and Fire, Chapter 18, quoted in the synopsis). Earlier lines name him
+    // before he appears, as Doran's and Brusco's were: Theon II of A Clash
+    // of Kings (98), Theon to Esgred, and Catelyn V of A Storm of Swords
+    // (189), Robb to his bannermen (A Wiki of Ice and Fire, Euron Greyjoy,
+    // quotes); the gate is his first appearance after them
+    // (owner check). The two gates are far out of step, so the pair vouches
+    // for no chapter table row. Italian: Italian Wikipedia's Euron Greyjoy
+    // section (Casa Greyjoy).
+    {
+      id: 'euron-greyjoy',
+      kind: 'character',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 244,
+      unanchored: true,
+      name: { it: 'Euron Greyjoy', en: 'Euron Greyjoy' },
+      summary: {
+        it: 'Il fratello di Balon Greyjoy, tornato alle Isole di Ferro dopo anni per mare.',
+        en: 'Balon Greyjoy’s brother, back in the Iron Islands after years at sea.',
+      },
+      visual: { art: 'euron-greyjoy', tint: 'azure' },
+    },
+    // Books: Jaime V (site chapter 259), her first appearance; Daven, to
+    // Jaime: "Aunt Genna always said I had a brick for a chin" (A Wiki of
+    // Ice and Fire, Daven Lannister, quotes, citing Chapter 33). The show
+    // has no Genna; "The Broken Man" (57), which lists the chapter, only
+    // orders her. Italian: Italian Wikipedia's Genna Lannister section
+    // (Casa Lannister).
+    {
+      id: 'genna-lannister',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 57,
+      revealedAtChapter: 259,
+      name: { it: 'Genna Lannister', en: 'Genna Lannister' },
+      summary: {
+        it: 'La sorella di Tywin Lannister, sposata con Emmon Frey.',
+        en: 'Tywin Lannister’s sister, married to Emmon Frey.',
+      },
+      visual: { art: 'genna-lannister', tint: 'red' },
+    },
+    // Books: Jaime V (site chapter 259), to Jaime: "a just overlord in
+    // Emmon Frey" (A Wiki of Ice and Fire, Emmon Frey, quotes, citing
+    // Chapter 33). The wiki lists him in a narrated crowd at the Hand's
+    // tourney in A Game of Thrones (site 30), and a cousin asks after him by
+    // name in A Clash of Kings; the gate is the first chapter where he is
+    // seen and his name said (owner check). The show has no Emmon; 57 only
+    // orders him, as Genna. `nameSaidAt`: Tommen's book story at 35 / 216
+    // (stage 4) has the council grant him Riverrun, a text the book alone
+    // shows. Italian: Italian Wikipedia's Emmon Frey section.
+    {
+      id: 'emmon-frey',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 57,
+      revealedAtChapter: 259,
+      nameSaidAt: 35,
+      name: { it: 'Emmon Frey', en: 'Emmon Frey' },
+      summary: {
+        it: 'Un figlio di lord Walder Frey, marito di Genna Lannister e nominato lord di Delta delle Acque.',
+        en: 'Lord Walder Frey’s son and Genna Lannister’s husband, named Lord of Riverrun.',
+      },
+      visual: { art: 'emmon-frey', tint: 'teal' },
+    },
+    // Books: Jaime V (site chapter 259), his first appearance, where he
+    // meets Jaime in the camps before Riverrun (A Wiki of Ice and Fire,
+    // Chapter 33). The pages read quote no line of the chapter that says
+    // his name; A Clash of Kings' Chapter 7 (81) has the Blackfish name him
+    // aloud before he appears, "a son, Ser Daven" (Daven Lannister,
+    // quotes), so the gate is his first appearance after it, as
+    // Brusco's (owner check). The show has no Daven; 57 only orders him.
+    // Italian: Italian Wikipedia's Daven Lannister section (Casa
+    // Lannister).
+    {
+      id: 'daven-lannister',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 57,
+      revealedAtChapter: 259,
+      name: { it: 'Daven Lannister', en: 'Daven Lannister' },
+      summary: {
+        it: 'Un cugino di Jaime Lannister, al comando dei Lannister che assediano Delta delle Acque.',
+        en: 'Jaime Lannister’s cousin, commanding the Lannisters besieging Riverrun.',
+      },
+      visual: { art: 'daven-lannister', tint: 'yellow' },
     },
     // #1838: the fifth stage's places. Each is a place a scene of the stage
     // is set in for the first time, gated at its first naming in each

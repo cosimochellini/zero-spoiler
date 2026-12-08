@@ -42061,6 +42061,66 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24823",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24823",
       "contentSha256": "b6c091ea34f5a4193e69dd93e1b7d1d6e2f7d1b4fd9c4e0d1cfd685be36155ec"
+    },
+    "got-en-Euron_Greyjoy-748954.json": {
+      "locale": "en",
+      "title": "Euron Greyjoy",
+      "revision": 748954,
+      "revisionDate": "2026-10-03T15:53:19Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Euron_Greyjoy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748954",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748954",
+      "contentSha256": "cca0429c052442c77bef03116c9747d703217ba52dc9b22471dbd362a9a526a0"
+    },
+    "got-en-Home-740218.json": {
+      "locale": "en",
+      "title": "Home",
+      "revision": 740218,
+      "revisionDate": "2026-06-27T12:33:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Home",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740218",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740218",
+      "contentSha256": "16e434a31afe9094835c02afec8b10eae59e53aa481e879e1504d314a0f67951"
+    },
+    "got-en-The_Door-740221.json": {
+      "locale": "en",
+      "title": "The Door",
+      "revision": 740221,
+      "revisionDate": "2026-06-27T12:35:23Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Door",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740221",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740221",
+      "contentSha256": "339357b053bd2a509870791049278328ed3d5fdb5947796698452493b551784e"
+    },
+    "iaf-en-Genna_Lannister-27137.json": {
+      "locale": "en",
+      "title": "Genna Lannister",
+      "revision": 27137,
+      "revisionDate": "2025-02-11T15:14:09Z",
+      "url": "https://iceandfire.fandom.com/wiki/Genna_Lannister",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27137",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27137",
+      "contentSha256": "33d96aff8376c51d76875f9a6a1abe1877ca323b029aba6bdc899bc5d2f98d8e"
+    },
+    "iaf-en-Emmon_Frey-24884.json": {
+      "locale": "en",
+      "title": "Emmon Frey",
+      "revision": 24884,
+      "revisionDate": "2021-04-26T11:03:58Z",
+      "url": "https://iceandfire.fandom.com/wiki/Emmon_Frey",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24884",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24884",
+      "contentSha256": "9d930da6e46dbec9112448457e0c4aca1c7b3aba7e98f7c6a786aaf3ffc7e30c"
+    },
+    "iaf-en-Daven_Lannister-26993.json": {
+      "locale": "en",
+      "title": "Daven Lannister",
+      "revision": 26993,
+      "revisionDate": "2025-01-27T23:06:53Z",
+      "url": "https://iceandfire.fandom.com/wiki/Daven_Lannister",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26993",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26993",
+      "contentSha256": "57c320e21677fdb0cee659e7f01febfe96105cc5c93960829861022a07ddc2c0"
     }
   }
 }

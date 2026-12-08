@@ -572,6 +572,17 @@ from the Red Keep (41 / 229), and in both media he is off the council once
 Qyburn replaces him (42 / 243). Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-tyrion-and-varyss-road.md`.
 
+The Riverlands and Iron Islands group (#1849) files Euron Greyjoy in both media
+(episode 55, chapter 244, `unanchored`; the show's later threshold kept, #852),
+and for the books Hyle Hunt and Nimble Dick (chapter 240) and Genna Lannister,
+Emmon Frey and Daven Lannister (chapter 259). It steps Brienne, Podrick and
+Catelyn through the Brotherhood's capture by medium, Jaime, Edmure, Brynden,
+Jeyne Westerling and Addam Marbrand through the siege of Riverrun, and Asha and
+Victarion through the kingsmoot; every book step past the stage's episodes is
+ordered by the episode whose "In the books" list names its chapter. Its
+inventory is
+`docs/content-provenance/game-of-thrones-season-5-riverlands-and-iron-islands.md`.
+
 The stage's places (#1838) add the places a scene is set in and one that both
 media name and neither visits, each with its own drawing and a point on the map:
 the House of Black and White and the Water Gardens in both media; Hardhome and
@@ -888,15 +899,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 426                                                                                     |
-| Characters             | 298                                                                                     |
+| Records                | 432                                                                                     |
+| Characters             | 304                                                                                     |
 | Places                 | 128                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 431, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
+| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1432                                                                                    |
-| Affiliation steps      | 354                                                                                     |
-| Status steps           | 561                                                                                     |
+| Dated timelines        | 1453                                                                                    |
+| Affiliation steps      | 363                                                                                     |
+| Status steps           | 572                                                                                     |
 | Later visits to places | 34                                                                                      |
 
 <!-- End of the generated counts. -->
