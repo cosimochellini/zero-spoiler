@@ -3,8 +3,8 @@
 Research for #1848, the road group of the fifth stage (#1834, #1837): HBO season
 5 (episodes 41–50) and _A Feast for Crows_, prologue to chapter 45 (site
 chapters 226–271). The group is Tyrion and Varys from Pentos to Volantis, the
-Long Bridge, Jorah, the stone men, the slavers and the slave market, up to
-Tyrion and Jorah in Meereen to the end of the season: #1847, which files
+Long Bridge, Jorah, the stone men, the slavers and the slave market, and then
+Tyrion, Jorah and Varys in Meereen to the end of the season: #1847, which files
 Daenerys, her court and Daznak's pit, left their steps from episode 48 to this
 group. Places are the places child's (#1838).
 

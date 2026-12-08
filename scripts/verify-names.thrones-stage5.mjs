@@ -31,6 +31,8 @@ export const THRONES_STAGE_5_TITLES = {
   'gerold-dayne': characters('Gerold Dayne'),
   // #1846, the fifth stage's Winterfell cast.
   'walda-frey': characters('Walda Frey'),
+  // #1847, the fifth stage's Meereen cast.
+  'hizdahr-zo-loraq': characters('Hizdahr zo Loraq'),
 }
 
 /**
