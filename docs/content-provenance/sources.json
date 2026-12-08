@@ -41842,6 +41842,176 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27075",
       "contentSha256": "1b43d68c05d41048aa4eec5c9df7fae72ef10fa0d323f1b3190afecbb26e1374"
     },
+    "got-en-House_of_Black_and_White-740205.json": {
+      "locale": "en",
+      "title": "House of Black and White",
+      "revision": 740205,
+      "revisionDate": "2026-06-27T12:28:06Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_of_Black_and_White",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740205",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740205",
+      "contentSha256": "faba2fe56841d56db83f661ee3338e5914b11581e5e6a23aa95d572db8d2f52b"
+    },
+    "got-en-The_House_of_Black_and_White/Appearances-742029.json": {
+      "locale": "en",
+      "title": "The House of Black and White/Appearances",
+      "revision": 742029,
+      "revisionDate": "2026-07-04T08:54:35Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742029",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742029",
+      "contentSha256": "ab31d1d2dbcfe6c9730e14a258b6cd0f30b5a41cab4584361a839115274b506c"
+    },
+    "got-en-Hardhome-740213.json": {
+      "locale": "en",
+      "title": "Hardhome",
+      "revision": 740213,
+      "revisionDate": "2026-06-27T12:31:02Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Hardhome",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740213",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740213",
+      "contentSha256": "3a8b92faf22e78434815c405a6b08077e7bf2aa6d231b5dc2ae398016189f4c9"
+    },
+    "got-en-Hardhome_(episode)/Appearances-742944.json": {
+      "locale": "en",
+      "title": "Hardhome (episode)/Appearances",
+      "revision": 742944,
+      "revisionDate": "2026-07-08T20:12:02Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Hardhome_%28episode%29/Appearances",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=742944",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=742944",
+      "contentSha256": "1fe4e646e2fa4ce620c7f8619aa75b13b2428c4b8e721ebc498914687a336215"
+    },
+    "got-en-Castle_Stokeworth-719845.json": {
+      "locale": "en",
+      "title": "Castle Stokeworth",
+      "revision": 719845,
+      "revisionDate": "2026-01-05T09:17:12Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Castle_Stokeworth",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=719845",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=719845",
+      "contentSha256": "9fbb66856fbd133681de78ac20f412133fb88c60afaa9c153b7f48a50bbbb468"
+    },
+    "got-en-Hammerhorn-735718.json": {
+      "locale": "en",
+      "title": "Hammerhorn",
+      "revision": 735718,
+      "revisionDate": "2026-05-14T11:09:50Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Hammerhorn",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735718",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735718",
+      "contentSha256": "31439b92ed5441640f9f76b67d5c174c94ab88187c23b5038f83d68c220a9fba"
+    },
+    "got-en-Old_Wyk-720278.json": {
+      "locale": "en",
+      "title": "Old Wyk",
+      "revision": 720278,
+      "revisionDate": "2026-01-06T00:39:27Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Old_Wyk",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720278",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720278",
+      "contentSha256": "54b650436b48e94082a8408a150c82a8adf38278f1dd56edd8cb2309880b36d6"
+    },
+    "got-en-Ten_Towers-722900.json": {
+      "locale": "en",
+      "title": "Ten Towers",
+      "revision": 722900,
+      "revisionDate": "2026-01-12T05:29:20Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Ten_Towers",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=722900",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=722900",
+      "contentSha256": "05957ab98ee0ed4bd97293b52e371ade56620d4ebebdb8db48ced925f37a3326"
+    },
+    "got-en-Duskendale-722968.json": {
+      "locale": "en",
+      "title": "Duskendale",
+      "revision": 722968,
+      "revisionDate": "2026-01-12T05:52:37Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Duskendale",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=722968",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=722968",
+      "contentSha256": "dd31f4fd32cd4c00fa33c06eb6216830e6b64494c81f29db0dcedbe53bb74661"
+    },
+    "got-en-Whispers-719848.json": {
+      "locale": "en",
+      "title": "Whispers",
+      "revision": 719848,
+      "revisionDate": "2026-01-05T09:17:21Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Whispers",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=719848",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=719848",
+      "contentSha256": "7f1960d4b8d191d7c10638b0a9dbafbeee775586efb9b15c8050ed2705a56498"
+    },
+    "got-en-Shandystone-687141.json": {
+      "locale": "en",
+      "title": "Shandystone",
+      "revision": 687141,
+      "revisionDate": "2024-06-17T10:44:56Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Shandystone",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=687141",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=687141",
+      "contentSha256": "ed3c4f629db494c08c7c0b55165eafc79d815b187cbc0ad8dc95e2da5396c2e0"
+    },
+    "got-en-Hayford-737687.json": {
+      "locale": "en",
+      "title": "Hayford",
+      "revision": 737687,
+      "revisionDate": "2026-06-21T21:01:11Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Hayford",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=737687",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=737687",
+      "contentSha256": "1fcfb31dd37f7ab335075a17a2581779af3f22eb39a56b453306c5de97b53346"
+    },
+    "got-en-Shield_Islands-720323.json": {
+      "locale": "en",
+      "title": "Shield Islands",
+      "revision": 720323,
+      "revisionDate": "2026-01-06T01:12:14Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Shield_Islands",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720323",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720323",
+      "contentSha256": "afdb283ab28b9a6eff2a7bf68b2f8d1cf215cf7d5ad0989cacb4d0d55beb3f15"
+    },
+    "got-en-Quiet_Isle-720374.json": {
+      "locale": "en",
+      "title": "Quiet Isle",
+      "revision": 720374,
+      "revisionDate": "2026-01-06T12:25:08Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Quiet_Isle",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=720374",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=720374",
+      "contentSha256": "0259fd5824856ee8d36d7cea5fe0b0ec35e4ac28ff075c864446468a402e8ab2"
+    },
+    "got-en-Long_Bridge-723088.json": {
+      "locale": "en",
+      "title": "Long Bridge",
+      "revision": 723088,
+      "revisionDate": "2026-01-12T06:36:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Long_Bridge",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=723088",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=723088",
+      "contentSha256": "a0fff3e1e60bc1175d9ea6faccb78c3a41722bbb7f825ac1a74377205fe17da1"
+    },
+    "got-en-Tanda_Stokeworth-728816.json": {
+      "locale": "en",
+      "title": "Tanda Stokeworth",
+      "revision": 728816,
+      "revisionDate": "2026-02-06T05:26:53Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Tanda_Stokeworth",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728816",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728816",
+      "contentSha256": "11d8dc35e6bc196bac3e74b183252ae37f43f58585438b71bb86f5716f4ac32a"
+    },
+    "got-en-Sow's_Horn-719814.json": {
+      "locale": "en",
+      "title": "Sow's Horn",
+      "revision": 719814,
+      "revisionDate": "2026-01-05T09:05:23Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Sow's_Horn",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=719814",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=719814",
+      "contentSha256": "9ec04ee2543ae2938decd1ad5ef71646657c5e783a10db9e680d920523b3b47d"
+    },
     "iaf-en-The_Twins-27284.json": {
       "locale": "en",
       "title": "The Twins",

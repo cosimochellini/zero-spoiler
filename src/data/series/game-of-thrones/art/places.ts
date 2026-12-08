@@ -2660,6 +2660,364 @@ const SALTPANS: Stroke[] = [
   ...SEA,
 ]
 
+// #1838: the fifth stage's places.
+
+/**
+ * The House of Black and White: a stone temple under a pitched roof,
+ * with steps down to the water, as Arya is
+ * brought to it by boat in "The House of Black and White" (episode 42)
+ * and in Arya I (chapter 232). The temple's far face is hatched; the
+ * accent is its door.
+ */
+const HOUSE_OF_BLACK_AND_WHITE: Stroke[] = [
+  { d: 'M36 136 V78 H124 V136' },
+  { d: 'M30 78 L80 50 L130 78 Z' },
+  { d: 'M66 70 H94', role: 'soft' },
+  { d: 'M70 136 V104 Q80 92 90 104 V136', role: 'accent' },
+  { d: 'M80 98 V136', role: 'soft' },
+  { d: 'M28 136 H132 M22 144 H138 M16 152 H144' },
+  { d: 'M50 88 V128 M110 88 V128', role: 'soft' },
+  {
+    d: 'M124 86 l-6 3 M124 100 l-6 3 M124 114 l-6 3 M124 128 l-6 3',
+    role: 'ambient',
+  },
+  ...SEA,
+]
+
+/**
+ * The Water Gardens: a row of pink stone arches over a line of shallow
+ * pools, as "The House of Black and White" (episode
+ * 42) shows the prince's palace and The Captain of the Guards (chapter
+ * 228) has the children playing in its pools. The arches' far side is
+ * hatched; the accent is the water in the pools.
+ */
+const WATER_GARDENS: Stroke[] = [
+  { d: 'M20 120 V70 H140 V120' },
+  {
+    d: 'M20 120 V96 Q30 80 40 96 V120 M60 120 V96 Q70 80 80 96 V120 M100 120 V96 Q110 80 120 96 V120',
+  },
+  { d: 'M40 96 Q50 80 60 96 M80 96 Q90 80 100 96 M120 96 Q130 80 140 96' },
+  { d: 'M20 78 H140', role: 'soft' },
+  { d: 'M14 132 H146 M20 132 L14 146 H146 L140 132' },
+  {
+    d: 'M28 139 q8 -3 16 0 q8 3 16 0 M84 139 q8 -3 16 0 q8 3 16 0',
+    role: 'accent',
+  },
+  { d: 'M140 78 l-6 3 M140 92 l-6 3 M140 106 l-6 3', role: 'ambient' },
+  shadow(80, 156, 66),
+]
+
+/**
+ * Hardhome: wildling huts behind a palisade of logs on a stony beach, a
+ * longboat drawn up at the water, as Jon and Tormund land there in
+ * "Hardhome" (episode 48), the show's alone. The huts' far slopes are
+ * hatched; the accent is the palisade.
+ */
+const HARDHOME: Stroke[] = [
+  {
+    d: 'M20 132 V92 L24 86 L28 92 V132 M36 132 V90 L40 84 L44 90 V132 M52 132 V92 L56 86 L60 92 V132 M68 132 V90 L72 84 L76 90 V132 M84 132 V92 L88 86 L92 92 V132',
+    role: 'accent',
+  },
+  { d: 'M100 132 V112 L116 96 L132 112 V132' },
+  { d: 'M108 132 V120 H118 V132', role: 'soft' },
+  { d: 'M44 84 L56 70 L68 84', role: 'soft' },
+  { d: 'M124 104 l4 4 M128 110 l2 2', role: 'ambient' },
+  { d: 'M10 140 H150', role: 'ambient', dashed: true },
+  { d: 'M104 146 Q120 154 140 150 L146 142 H100 Z' },
+  { d: 'M30 144 l3 -2 M54 146 l3 -2 M76 143 l3 -2', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * Castle Stokeworth: a square keep with corner towers seen across its
+ * grounds, as Bronn and Lollys walk outside it in "The House of Black and
+ * White" (episode 42), the show's alone. The towers' far faces are
+ * hatched; the accent is the banner on the keep.
+ */
+const CASTLE_STOKEWORTH: Stroke[] = [
+  { d: 'M30 140 V88 H48 V140 M112 140 V88 H130 V140' },
+  {
+    d: 'M30 88 V82 H36 V88 M42 88 V82 H48 V88 M112 88 V82 H118 V88 M124 88 V82 H130 V88',
+    role: 'soft',
+  },
+  { d: 'M48 140 V100 H112 V140' },
+  { d: 'M66 100 V66 H94 V100' },
+  { d: 'M80 66 V44 M80 46 H96 L92 52 L96 58 H80', role: 'accent' },
+  { d: 'M72 140 V124 Q80 116 88 124 V140', role: 'soft' },
+  {
+    d: 'M48 96 l-5 3 M48 112 l-5 3 M130 96 l-5 3 M130 112 l-5 3',
+    role: 'ambient',
+  },
+  {
+    d: 'M14 150 Q40 144 66 150 T118 150 T146 148',
+    role: 'ambient',
+    dashed: true,
+  },
+  shadow(80, 158, 60),
+]
+
+/**
+ * Pebbleton: a stone towerhouse above a few fishermen's houses and a boat
+ * drawn up on the shingle, where Aeron preaches in The Prophet (chapter
+ * 227), the books' alone. The tower's far face is hatched; the accent is
+ * the boat.
+ */
+const PEBBLETON: Stroke[] = [
+  { d: 'M24 134 V64 H50 V134' },
+  {
+    d: 'M24 64 V58 H30 V64 M37 64 V58 H43 V64 M44 64 V58 H50 V64',
+    role: 'soft',
+  },
+  { d: 'M37 80 V88 M37 104 V112', role: 'soft' },
+  { d: 'M56 134 V112 L66 102 L76 112 V134 M80 134 V114 L90 104 L100 114 V134' },
+  { d: 'M64 134 V124 H70 V134', role: 'soft' },
+  { d: 'M108 140 Q122 148 140 144 L146 136 H104 Z', role: 'accent' },
+  { d: 'M50 74 l-5 3 M50 94 l-5 3 M50 114 l-5 3', role: 'ambient' },
+  { d: 'M10 136 H150', role: 'ambient', dashed: true },
+  ...SEA,
+]
+
+/**
+ * Hammerhorn: a squat square castle of grey stone on a cliff, cave mouths
+ * of old mines in the rock beneath it, where Lord Goodbrother receives
+ * Aeron in The Prophet (chapter 227), the books' alone. The cliff's far
+ * side is hatched; the accent is the castle's iron gate.
+ */
+const HAMMERHORN: Stroke[] = [
+  { d: 'M14 150 L28 104 H132 L146 150' },
+  { d: 'M40 104 V64 H120 V104' },
+  {
+    d: 'M40 64 V58 H48 V64 M56 64 V58 H64 V64 M72 64 V58 H80 V64 M88 64 V58 H96 V64 M104 64 V58 H112 V64',
+    role: 'soft',
+  },
+  {
+    d: 'M72 104 V84 H88 V104 M76 84 V104 M80 84 V104 M84 84 V104',
+    role: 'accent',
+  },
+  { d: 'M46 132 Q52 122 58 132 M96 140 Q104 128 112 140', role: 'soft' },
+  {
+    d: 'M120 72 l-6 3 M120 88 l-6 3 M136 118 l-6 3 M140 134 l-6 3',
+    role: 'ambient',
+  },
+  shadow(80, 158, 66),
+]
+
+/**
+ * Old Wyk: a bare hill above a bay, the great white ribs of a sea dragon's
+ * skeleton rising from its top, where Aeron calls the captains in The
+ * Prophet (chapter 227) and the kingsmoot is held in The Drowned Man
+ * (chapter 245), the books' alone. The hill's far slope is hatched; the
+ * accent is the ribs.
+ */
+const OLD_WYK: Stroke[] = [
+  { d: 'M10 150 Q40 120 80 112 Q120 120 150 150' },
+  {
+    d: 'M50 116 Q46 80 66 60 M66 116 Q64 86 78 64 M94 116 Q96 86 82 64 M110 116 Q114 80 94 60',
+    role: 'accent',
+  },
+  { d: 'M60 116 Q80 104 100 116', role: 'soft' },
+  { d: 'M118 128 l5 -3 M128 136 l5 -3 M136 144 l5 -3', role: 'ambient' },
+  { d: 'M30 140 l4 -2 M46 132 l4 -2', role: 'soft' },
+  ...SEA,
+]
+
+/**
+ * Ten Towers: a castle of many towers of different heights along a sea
+ * wall, where Asha waits for her captains in The Kraken's Daughter
+ * (chapter 237), the books' alone. The towers' far faces are hatched; the
+ * accent is the tallest tower's roof.
+ */
+const TEN_TOWERS: Stroke[] = [
+  { d: 'M14 140 V112 H146 V140' },
+  {
+    d: 'M20 112 V78 H34 V112 M42 112 V88 H54 V112 M106 112 V84 H118 V112 M126 112 V72 H140 V112',
+  },
+  { d: 'M62 112 V54 H82 V112 M90 112 V70 H100 V112' },
+  { d: 'M62 54 L72 36 L82 54', role: 'accent' },
+  { d: 'M20 78 L27 66 L34 78 M126 72 L133 60 L140 72', role: 'soft' },
+  { d: 'M72 70 V78 M72 90 V98', role: 'soft' },
+  {
+    d: 'M82 64 l-5 3 M82 84 l-5 3 M140 84 l-5 3 M34 90 l-5 3',
+    role: 'ambient',
+  },
+  ...SEA,
+]
+
+/**
+ * Duskendale: a squat grey castle with heavy towers over a harbour and
+ * the town's roofs, which Brienne reaches in Brienne II (chapter 235),
+ * the books' alone. The castle's far face is hatched; the accent is a
+ * ship's mast at the quay.
+ */
+const DUSKENDALE: Stroke[] = [
+  { d: 'M28 100 V60 H44 V100 M84 100 V60 H100 V100 M44 100 V72 H84 V100' },
+  {
+    d: 'M28 60 V54 H34 V60 M38 60 V54 H44 V60 M84 60 V54 H90 V60 M94 60 V54 H100 V60',
+    role: 'soft',
+  },
+  {
+    d: 'M16 132 V114 L26 104 L36 114 V132 M42 132 V116 L52 106 L62 116 V132 M68 132 V112 L80 100 L92 112 V132',
+  },
+  { d: 'M100 74 l-5 3 M100 88 l-5 3 M44 80 l-5 3', role: 'ambient' },
+  { d: 'M98 140 V136 H150', role: 'ambient' },
+  { d: 'M106 146 Q120 154 138 150 L144 140 H102 Z' },
+  { d: 'M122 140 V100 M122 104 Q136 116 122 130', role: 'accent' },
+  ...SEA,
+]
+
+/**
+ * The Whispers: a ruined castle on a cliff's edge, its walls broken and a
+ * leaning tower overgrown with pines, as Brienne finds it in Brienne IV
+ * (chapter 246), the books' alone. The cliff's far side is hatched; the
+ * accent is the broken tower.
+ */
+const THE_WHISPERS: Stroke[] = [
+  { d: 'M10 150 L22 108 H120 L128 150' },
+  { d: 'M40 108 V84 L46 78 L52 86 V108 M86 108 V90 L92 84 L100 92 V108' },
+  { d: 'M60 108 V56 L66 50 L72 60 L78 52 V108', role: 'accent' },
+  { d: 'M52 96 H60 M78 100 H86', role: 'soft' },
+  { d: 'M108 108 L104 92 L112 96 L110 84 L118 90 L120 108', role: 'soft' },
+  { d: 'M122 120 l-5 3 M124 134 l-5 3 M126 146 l-5 3', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * Shandystone: a round stone well among dunes and rocks in the Dornish
+ * desert, where Arianne waits for Myrcella in The Queenmaker (chapter
+ * 247), the books' alone. The rocks' far sides are hatched; the accent is
+ * the well's mouth.
+ */
+const SHANDYSTONE: Stroke[] = [
+  { d: 'M10 150 Q40 128 70 140 Q100 124 150 150' },
+  { d: 'M60 136 V112 M100 136 V112' },
+  { d: ellipse(80, 112, 20, 6), role: 'accent' },
+  { d: 'M60 136 Q80 144 100 136', role: 'soft' },
+  { d: 'M66 124 H94 M64 130 H96', role: 'soft' },
+  { d: 'M116 140 L122 120 L134 116 L142 132' },
+  { d: 'M134 120 l4 4 M138 126 l3 3', role: 'ambient' },
+  { d: 'M20 130 Q34 122 44 132', role: 'soft' },
+  shadow(80, 156, 66),
+]
+
+/**
+ * The Greenblood: a slow river between low banks, a flat orphans' barge
+ * with a cabin moored at the bank, where Areo Hotah waits in The
+ * Queenmaker (chapter 247), the books' alone. The far bank is hatched;
+ * the accent is the barge's cabin.
+ */
+const GREENBLOOD: Stroke[] = [
+  { d: 'M10 100 Q60 92 150 102' },
+  { d: 'M10 150 Q70 140 150 152' },
+  { d: 'M36 132 H124 L116 142 H44 Z' },
+  { d: 'M64 132 V116 H96 V132 M64 116 L80 106 L96 116', role: 'accent' },
+  {
+    d: 'M26 120 q8 -3 16 0 M110 122 q8 -3 16 0 M60 148 q8 -3 16 0',
+    role: 'ambient',
+  },
+  {
+    d: 'M20 98 l4 -4 M44 96 l4 -4 M96 98 l4 -4 M128 100 l4 -4',
+    role: 'ambient',
+  },
+  { d: 'M124 132 L140 150', role: 'soft' },
+]
+
+/**
+ * Hayford: a castle keep behind a curtain wall on open ground, where
+ * Jaime's host guests on its first night out of King's Landing in Jaime
+ * III (chapter 253), the books' alone. The keep's far face is hatched;
+ * the accent is the banner.
+ */
+const HAYFORD: Stroke[] = [
+  { d: 'M22 150 V110 H138 V150' },
+  {
+    d: 'M22 110 V104 H30 V110 M38 110 V104 H46 V110 M114 110 V104 H122 V110 M130 110 V104 H138 V110',
+    role: 'soft',
+  },
+  { d: 'M58 110 V62 H102 V110' },
+  {
+    d: 'M58 62 V56 H66 V62 M76 62 V56 H84 V62 M94 62 V56 H102 V62',
+    role: 'soft',
+  },
+  { d: 'M80 56 V36 M80 38 H96 L92 44 L96 50 H80', role: 'accent' },
+  { d: 'M70 150 V132 Q80 122 90 132 V150', role: 'soft' },
+  { d: 'M102 70 l-5 3 M102 86 l-5 3 M102 102 l-5 3', role: 'ambient' },
+  GROUND,
+  shadow(80, 158, 62),
+]
+
+/**
+ * Sow's Horn: a squat, thick-walled tower over a few village roofs, which
+ * Jaime's host visits in Jaime III (chapter 253), the books' alone. The
+ * tower's far face is hatched; the accent is its door.
+ */
+const SOWS_HORN: Stroke[] = [
+  { d: 'M62 150 V90 H98 V150' },
+  { d: 'M62 90 V82 H70 V90 M76 90 V82 H84 V90 M90 90 V82 H98 V90' },
+  { d: 'M74 150 V132 Q80 124 86 132 V150', role: 'accent' },
+  { d: 'M90 96 l6 6 M90 108 l6 6 M90 120 l6 6', role: 'ambient' },
+  {
+    d: 'M24 150 V136 L34 126 L44 136 V150 M116 150 V134 L127 124 L138 134 V150',
+  },
+  { d: 'M76 108 H84', role: 'soft' },
+  GROUND,
+  shadow(80, 158, 66),
+]
+
+/**
+ * The Shield Islands: two low islands at a river's mouth, each with a
+ * watchtower and a beacon fire on top, which the ironborn fleet takes in
+ * The Reaver (chapter 255), the books' alone. The towers' far faces are
+ * hatched; the accent is the beacon fire.
+ */
+const SHIELD_ISLANDS: Stroke[] = [
+  { d: 'M10 150 Q34 128 66 134 Q78 140 82 150' },
+  { d: 'M90 150 Q110 132 132 134 Q146 138 150 150' },
+  { d: 'M34 132 V96 H48 V132 M114 134 V104 H126 V134' },
+  { d: 'M34 96 V90 H48 V96 M114 104 V98 H126 V104', role: 'soft' },
+  { d: 'M41 90 q-7 -8 -1 -16 q2 6 5 3 q5 8 -4 13', role: 'accent' },
+  { d: 'M120 98 q-4 -5 0 -10 q4 5 0 10', role: 'soft' },
+  { d: 'M48 104 l-5 3 M48 118 l-5 3 M126 112 l-4 3', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * The Quiet Isle: an island of terraced fields with a sept on its top and
+ * a windmill beside it, where Brienne meets the Elder Brother in Brienne
+ * VI (chapter 257), the books' alone. The island's far slope is hatched;
+ * the accent is the sept.
+ */
+const QUIET_ISLE: Stroke[] = [
+  { d: 'M10 150 Q44 100 80 96 Q118 100 150 150' },
+  { d: 'M28 132 Q80 120 132 132 M40 116 Q80 106 120 116', role: 'soft' },
+  { d: 'M66 96 V72 H94 V96 M64 72 L80 58 L96 72 M80 58 V50', role: 'accent' },
+  {
+    d: 'M114 112 V96 M114 96 l-8 -8 M114 96 l8 -8 M114 96 l-8 8 M114 96 l8 8',
+    role: 'soft',
+  },
+  { d: 'M128 128 l5 -3 M136 138 l5 -3 M140 146 l5 -3', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * The Rhoyne: a wide, slow river between low banks, a single boat on it,
+ * named in "Kill the Boy" (episode 45) and in The Queenmaker (chapter
+ * 247); no scene of the stage is set on it by name. The far bank is
+ * hatched; the accent is the boat.
+ */
+const RHOYNE: Stroke[] = [
+  { d: 'M10 92 Q60 84 150 94' },
+  { d: 'M10 150 Q80 138 150 150' },
+  { d: 'M60 124 H100 L94 132 H66 Z M80 124 V108', role: 'accent' },
+  {
+    d: 'M24 112 q8 -3 16 0 M112 114 q8 -3 16 0 M40 140 q8 -3 16 0',
+    role: 'soft',
+  },
+  {
+    d: 'M20 90 l4 -4 M48 88 l4 -4 M100 90 l4 -4 M130 92 l4 -4',
+    role: 'ambient',
+  },
+]
+
 /**
  * The first season's places (#1053), the ones it only names (#1035), the
  * second stage's visited places (#1469) and named ones (#1476), the third
@@ -2777,6 +3135,24 @@ export const PLACE_DRAWINGS = {
   'naath': NAATH,
   'barrowton': BARROWTON,
   'saltpans': SALTPANS,
+  // #1838: the fifth stage's places.
+  'house-of-black-and-white': HOUSE_OF_BLACK_AND_WHITE,
+  'water-gardens': WATER_GARDENS,
+  'hardhome': HARDHOME,
+  'castle-stokeworth': CASTLE_STOKEWORTH,
+  'pebbleton': PEBBLETON,
+  'hammerhorn': HAMMERHORN,
+  'old-wyk': OLD_WYK,
+  'ten-towers': TEN_TOWERS,
+  'duskendale': DUSKENDALE,
+  'the-whispers': THE_WHISPERS,
+  'shandystone': SHANDYSTONE,
+  'greenblood': GREENBLOOD,
+  'hayford': HAYFORD,
+  'sows-horn': SOWS_HORN,
+  'shield-islands': SHIELD_ISLANDS,
+  'quiet-isle': QUIET_ISLE,
+  'rhoyne': RHOYNE,
 } satisfies Drawings
 
 /** Smoke rising from a ruin: two curls. */

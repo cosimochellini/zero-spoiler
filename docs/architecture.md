@@ -583,6 +583,17 @@ ordered by the episode whose "In the books" list names its chapter. Its
 inventory is
 `docs/content-provenance/game-of-thrones-season-5-riverlands-and-iron-islands.md`.
 
+The stage's places (#1838) add the places a scene is set in and one that both
+media name and neither visits, each with its own drawing and a point on the map:
+the House of Black and White and the Water Gardens in both media; Hardhome and
+Castle Stokeworth in the show alone; in the books alone Pebbleton, Hammerhorn,
+Old Wyk and Ten Towers in the Iron Islands, Duskendale, Hayford, Sow's Horn and
+the Whispers in the Crownlands, Shandystone and the Greenblood in Dorne, the
+Shield Islands and the Quiet Isle; and, named only, the Rhoyne. Braavos takes a
+shared visit, Volantis and Valyria show-only ones, and Oldtown, the Citadel and
+Sunspear books-only ones. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-places.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -888,15 +899,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 415                                                                                     |
+| Records                | 432                                                                                     |
 | Characters             | 304                                                                                     |
-| Places                 | 111                                                                                     |
+| Places                 | 128                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 420, one per record and 5 for the seasons' headings, plus 271 redrawings of 193 records |
+| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 271 redrawings of 193 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
 | Dated timelines        | 1455                                                                                    |
 | Affiliation steps      | 363                                                                                     |
 | Status steps           | 572                                                                                     |
-| Later visits to places | 24                                                                                      |
+| Later visits to places | 34                                                                                      |
 
 <!-- End of the generated counts. -->
