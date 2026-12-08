@@ -44,4 +44,11 @@ export const THRONES_STAGE_5_KEPT = {
   'gyles-rosby': 'Gyles Rosby',
   'balman-byrch': 'Balman Byrch',
   'blue-bard': 'Bardo Blu',
+  // #1844, the fifth stage's Braavos cast. No Italian Wikipedia section:
+  // "Orfana" is the show's Italian name in Italian Wikipedia's cast table
+  // (the record is the books', whose Mondadori form is not checked); the
+  // other two names stay as they are.
+  'waif': 'Orfana',
+  'ternesio-terys': 'Ternesio Terys',
+  'brusco': 'Brusco',
 }

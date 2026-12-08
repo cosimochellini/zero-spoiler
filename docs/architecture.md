@@ -528,6 +528,13 @@ alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
 (247) in the books alone. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-dorne.md`.
 
+The Braavos group (#1844) files Arya's people in the city: the waif (book-only,
+chapter 248), the captain Ternesio Terys (book-only, chapter 232) and Brusco
+(episode 49, chapter 260, `unanchored`, a different man in each medium). It
+steps Arya through the temple to her blindness (42 / 232 to 50 / 260), and gives
+Jaqen, Meryn Trant and Mace Tyrell their show-only steps in Braavos. Its
+inventory is `docs/content-provenance/game-of-thrones-season-5-braavos.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -833,15 +840,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 397                                                                                     |
-| Characters             | 286                                                                                     |
+| Records                | 400                                                                                     |
+| Characters             | 289                                                                                     |
 | Places                 | 111                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 402, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
+| Line drawings          | 405, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1391                                                                                    |
-| Affiliation steps      | 337                                                                                     |
-| Status steps           | 541                                                                                     |
+| Dated timelines        | 1399                                                                                    |
+| Affiliation steps      | 341                                                                                     |
+| Status steps           | 544                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->
