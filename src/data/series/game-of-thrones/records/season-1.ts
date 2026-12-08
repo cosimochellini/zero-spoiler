@@ -4371,17 +4371,15 @@ export const season1: ThronesSaga = {
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 5. The book gate chapter shows Tyrion only riding in with the
-      // court, so the story tells the visit he comes with, and nothing he does
-      // on screen alone (the brothel, the talk with Jon). Show: “Winter Is
-      // Coming” (GOT101): the court riding to Winterfell, Tyrion the queen’s
-      // dwarf brother, Jon Arryn’s death, the welcome, the crypts against
-      // Cersei’s impatience, the offer and the match. Books: A Wiki of Ice and
+      // court, and nothing he does on screen alone (the brothel, the talk with
+      // Jon) holds there, so the log stays short; the crypts and the offer are
+      // Cersei’s log. Show: “Winter Is Coming” (GOT101): the court riding to
+      // Winterfell, Tyrion the queen’s dwarf brother. Books: A Wiki of Ice and
       // Fire, Chapter 4 (Eddard I, site 5): Tyrion following Jaime and Joffrey
-      // into the yard, Cersei led away by her twin, the crypts and Lyanna, Jon
-      // Arryn’s death, the offer of the Hand and the betrothal.
+      // into the yard.
       log: {
-        it: 'Tyrion Lannister è un nano, il fratello minore della regina Cersei e del suo gemello, ser Jaime. Viaggia verso nord con re Robert, la regina, i loro figli e il resto della corte, quando il re va a Grande Inverno a trovare il suo vecchio amico Eddard Stark. Jon Arryn, il Primo Cavaliere del Re, è morto, e Robert vuole che Eddard prenda il suo posto. Gli Stark accolgono il seguito reale nel cortile del castello. Appena finiti i saluti, il re chiede di scendere nelle cripte, contro il volere della regina, per rendere omaggio a Lyanna, la sorella defunta di Eddard, che un tempo era stata promessa a lui. Lì Robert offre a Eddard il posto di Primo Cavaliere e propone che Sansa, la figlia di Eddard, sposi suo figlio, il principe Joffrey.',
-        en: 'Tyrion Lannister is a dwarf, the younger brother of Queen Cersei and of her twin, Ser Jaime. He travels north with King Robert, the queen, their children and the rest of the court, when the king goes to Winterfell to see his old friend Eddard Stark. Jon Arryn, the Hand of the King, has died, and Robert wants Eddard to take his place. The Starks receive the royal party in the castle yard. As soon as the greetings are over, the king asks to go down to the crypts, against the queen’s wishes, to pay his respects to Eddard’s dead sister, Lyanna, who was once promised to him. There Robert offers Eddard the post of Hand, and proposes that Eddard’s daughter Sansa marry his son, Prince Joffrey.',
+        it: 'Tyrion Lannister è un nano, il fratello minore della regina Cersei e del suo gemello, ser Jaime. Viaggia verso nord con re Robert, la regina, i loro figli e il resto della corte, quando il re va a Grande Inverno a trovare il suo vecchio amico Eddard Stark. Gli Stark accolgono il seguito reale nel cortile del castello.',
+        en: 'Tyrion Lannister is a dwarf, the younger brother of Queen Cersei and of her twin, Ser Jaime. He travels north with King Robert, the queen, their children and the rest of the court, when the king goes to Winterfell to see his old friend Eddard Stark. The Starks receive the royal party in the castle yard.',
       },
       role: [
         {
