@@ -544,6 +544,14 @@ Stannis's march (45 / 314) keep their book pins past the stage, and the Vale
 lords get their book steps of Alayne I. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-winterfell.md`.
 
+The Meereen group (#1847) files Hizdahr zo Loraq in both media, at episode 44
+and at chapter 274, _A Dance with Dragons_' Daenerys I, a later book threshold
+kept (#852). Daenerys's season-5 story is _A Dance with Dragons_' in the books,
+so its shared steps on Daenerys, Hizdahr and Drogon keep their book pins there
+(302, 324), and the show-only steps of episodes 49 and 50 are ordered by the
+chapters those episodes adapt. Its inventory is
+`docs/content-provenance/game-of-thrones-season-5-meereen.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -849,15 +857,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 402                                                                                     |
-| Characters             | 291                                                                                     |
+| Records                | 403                                                                                     |
+| Characters             | 292                                                                                     |
 | Places                 | 111                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 407, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
+| Line drawings          | 408, one per record and 5 for the seasons' headings, plus 268 redrawings of 191 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1409                                                                                    |
-| Affiliation steps      | 343                                                                                     |
-| Status steps           | 548                                                                                     |
+| Dated timelines        | 1416                                                                                    |
+| Affiliation steps      | 344                                                                                     |
+| Status steps           | 550                                                                                     |
 | Later visits to places | 24                                                                                      |
 
 <!-- End of the generated counts. -->

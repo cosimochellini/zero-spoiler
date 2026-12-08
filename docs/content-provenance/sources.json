@@ -41631,6 +41631,46 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=20461",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=20461",
       "contentSha256": "fa0bcd76500a49fe9f688621af803605d635b24ecb1e971792b8dcfe1e2b1043"
+    },
+    "got-en-Mossador-728301.json": {
+      "locale": "en",
+      "title": "Mossador",
+      "revision": 728301,
+      "revisionDate": "2026-02-05T07:20:35Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Mossador",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728301",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728301",
+      "contentSha256": "f96854ba9ff85c56e7608f6c1794402d5257067f0289eb17641ed4b36ce63014"
+    },
+    "got-en-White_Rat-728538.json": {
+      "locale": "en",
+      "title": "White Rat",
+      "revision": 728538,
+      "revisionDate": "2026-02-05T09:04:38Z",
+      "url": "https://gameofthrones.fandom.com/wiki/White_Rat",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728538",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728538",
+      "contentSha256": "1bcad07d045a911c0023084c97003bc2befe75bf93f3e945163bc241471052ac"
+    },
+    "got-en-Vala-728523.json": {
+      "locale": "en",
+      "title": "Vala",
+      "revision": 728523,
+      "revisionDate": "2026-02-05T09:02:12Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Vala",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728523",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728523",
+      "contentSha256": "f36cd5fb03527cfa34ee512b1a8fca7274824ca46e588c8dc562ed8bb5a1f83c"
+    },
+    "got-en-Son_of_the_Harpy-728433.json": {
+      "locale": "en",
+      "title": "Son of the Harpy",
+      "revision": 728433,
+      "revisionDate": "2026-02-05T08:42:28Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Son_of_the_Harpy",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728433",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728433",
+      "contentSha256": "8b18b342b26ac68a86e622f3b771b933431ec680790c664bce98c2b599b8d922"
     }
   }
 }

@@ -715,6 +715,61 @@ export const season5: ThronesSaga = {
         },
       ],
     },
+    // #1847: Meereen. Daenerys's season-5 story is A Dance with Dragons' in
+    // the books (site 272 + chapter N), so a book threshold there is kept as
+    // a later one (#852) and nothing of it is told before it; a show-only
+    // step is ordered by the Dance chapter its episode adapts (the Game of
+    // Thrones Wiki's "In the books" lists). A Feast for Crows has no
+    // Daenerys chapter.
+    // His texts hold what both media tell at his gates: the show's 44, where
+    // he presses Daenerys once more to reopen the fighting pits ("Sons of the
+    // Harpy"; he asked first in "The Wars To Come", 41), and the books' 274,
+    // where she refuses him for the sixth time (A Wiki of Ice and Fire,
+    // Chapter 2 and Hizdahr zo Loraq). The show's Yunkai embassy and the
+    // books' purchase of the pits are each one medium's and stay out.
+    'hizdahr-zo-loraq': {
+      role: [
+        {
+          episode: 44,
+          chapter: 274,
+          value: { it: 'Nobile di Meereen', en: 'Nobleman of Meereen' },
+        },
+        // Betrothed: in "Kill the Boy" (episode 45) Daenerys tells him in
+        // his cell that she will marry him (Game of Thrones Wiki, the
+        // episode and Hizdahr zo Loraq); in Daenerys V (site 302) the peace
+        // he promised holds, he is "her betrothed", and she resolves to
+        // marry him (A Wiki of Ice and Fire, Chapter 30). Daenerys IV (295)
+        // only makes the match hang on ninety days of peace. The books'
+        // wedding is past this step and waits for stage 6.
+        {
+          episode: 45,
+          chapter: 302,
+          value: {
+            it: 'Promesso sposo della regina Daenerys',
+            en: 'Queen Daenerys’s betrothed',
+          },
+        },
+      ],
+      log: {
+        it: 'Più volte Hizdahr chiede alla regina Daenerys la riapertura delle fosse da combattimento di Meereen. Ogni volta Daenerys rifiuta.',
+        en: 'Hizdahr asks Queen Daenerys more than once to reopen the fighting pits of Meereen. Each time Daenerys refuses.',
+      },
+      status: [
+        { episode: 44, chapter: 274, value: 'alive' },
+        // Show only: the Sons of the Harpy stab him to death at the great
+        // pit in "The Dance of Dragons" (episode 49). The books' Hizdahr
+        // lives through Daenerys IX (site 324), the chapter the episode
+        // adapts, which only orders it.
+        { episode: 49, chapter: 324, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 44,
+          chapter: 274,
+          value: { it: 'Grandi Padroni', en: 'Great Masters' },
+        },
+      ],
+    },
   },
   entries: [
     // #1842: King's Landing.
@@ -1157,6 +1212,29 @@ export const season5: ThronesSaga = {
         en: 'A knight in Petyr Baelish’s service at the Eyrie.',
       },
       visual: { art: 'lothor-brune', tint: 'ocher' },
+    },
+    // #1847: Meereen.
+    // Show: "Sons of the Harpy" (episode 44), where Daario tells Daenerys
+    // that the day's supplicants are waiting, Hizdahr zo Loraq first among
+    // them (Game of Thrones Wiki, the episode, Daario Naharis and Barristan
+    // Selmy; reported speech, not quoted: owner check). He is seen from
+    // "Breaker of Chains" (33) and petitions in "The Laws of Gods and Men"
+    // (36), "The Wars To Come" (41) and "The House of Black and White" (42),
+    // named there in narration only (owner checks). Books: Daenerys I (site
+    // chapter 274), where Daenerys says "Hizdahr, if you could marshal
+    // armies as you marshal arguments" (A Wiki of Ice and Fire, Hizdahr zo
+    // Loraq, quotes, citing Chapter 2), a later book threshold kept (#852).
+    {
+      id: 'hizdahr-zo-loraq',
+      kind: 'character',
+      revealedAtEpisode: 44,
+      revealedAtChapter: 274,
+      name: { it: 'Hizdahr zo Loraq', en: 'Hizdahr zo Loraq' },
+      summary: {
+        it: 'Un nobile di Meereen. Chiede con insistenza alla regina Daenerys la riapertura delle fosse da combattimento della città.',
+        en: 'A nobleman of Meereen who presses Queen Daenerys to reopen the city’s fighting pits.',
+      },
+      visual: { art: 'hizdahr-zo-loraq', tint: 'violet' },
     },
   ],
 }
