@@ -83,9 +83,10 @@ registry.
   in The Watcher, a later threshold kept).
 - **Nymeria Sand** and **Tyene Sand**: bastard daughters of Oberyn, opened
   `imprisoned` at 228, the Spear Tower at the end of their gate chapter, as the
-  Blue Bard opens (#1842). Their release is _A Dance with Dragons_' and waits.
-  Italian: the Casa Martell section has no "Nym" form, so "lady Nym" is not
-  checked.
+  Blue Bard opens (#1842). Both are `alive` again at 49 / 310, released with
+  Obara and Arianne in The Watcher (_A Dance with Dragons_, Chapter 38), a later
+  threshold kept (#852). Italian: the Casa Martell section has no "Nym" form, so
+  "lady Nym" is not checked.
 - **Arianne Martell**: Princess of Dorne at 228; `captured` at 247 (Areo's men
   on the Greenblood); Prince Doran's heir at 266 (her father tells her Dorne
   will be hers, and keeps her in the Spear Tower); `alive` at 310, ordered at
@@ -98,7 +99,8 @@ registry.
   inside his gate chapter; his blow to Myrcella is named only in The Princess in
   the Tower (266), so the log leaves it out. "Stella Nera", "Alto Eremo" and
   "Casa Dayne di Alto Eremo" are the cited Italian Wikipedia section's forms;
-  "Vena Verde" has no form there and is not checked.
+  "Sangue Verde" for the Greenblood is the cited Personaggi page's form (its
+  Dalt entry).
 
 ## Earlier records stepped
 

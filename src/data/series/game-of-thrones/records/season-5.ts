@@ -142,8 +142,10 @@ export const season5: ThronesSaga = {
       ],
     },
     // Books only: The Captain of Guards (228). The Spear Tower holds her
-    // from the end of that chapter, so her status opens there; her release
-    // is A Dance with Dragons' and waits for stage 6.
+    // from the end of that chapter, so her status opens there. Doran has
+    // her released with Obara, Tyene and Arianne in The Watcher of A Dance
+    // with Dragons (site chapter 310; A Wiki of Ice and Fire, Nymeria
+    // Sand), a later threshold kept (#852); episode 49 only orders it.
     'nymeria-sand': {
       role: {
         it: 'Figlia bastarda di Oberyn Martell',
@@ -155,6 +157,7 @@ export const season5: ThronesSaga = {
       },
       status: [
         { episode: 42, chapter: 228, source: 'chapter', value: 'imprisoned' },
+        { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -165,7 +168,7 @@ export const season5: ThronesSaga = {
         },
       ],
     },
-    // Books only, as Nymeria above.
+    // Books only, as Nymeria above, released with her at 310.
     'tyene-sand': {
       role: {
         it: 'Figlia bastarda di Oberyn Martell',
@@ -177,6 +180,7 @@ export const season5: ThronesSaga = {
       },
       status: [
         { episode: 42, chapter: 228, source: 'chapter', value: 'imprisoned' },
+        { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -239,7 +243,7 @@ export const season5: ThronesSaga = {
         en: 'Knight of High Hermitage, called Darkstar',
       },
       log: {
-        it: 'È un cavaliere di Casa Dayne, cugino del celebre ser Arthur Dayne. Gerold si unisce al piano della principessa Arianne per incoronare la principessa Myrcella, ma dice ad Arianne che non andrà come Arianne spera. Quando gli uomini di Areo Hotah tendono la trappola sulla Vena Verde, Gerold fugge.',
+        it: 'È un cavaliere di Casa Dayne, cugino del celebre ser Arthur Dayne. Gerold si unisce al piano della principessa Arianne per incoronare la principessa Myrcella, ma dice ad Arianne che non andrà come Arianne spera. Quando gli uomini di Areo Hotah tendono la trappola sul Sangue Verde, Gerold fugge.',
         en: 'He is a knight of House Dayne, a cousin of the famous Ser Arthur Dayne. Gerold joins Princess Arianne’s plan to crown Princess Myrcella, but tells Arianne it will not go as Arianne hopes. When Areo Hotah’s men spring their trap on the Greenblood, Gerold escapes.',
       },
       status: [
