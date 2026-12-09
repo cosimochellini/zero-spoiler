@@ -544,7 +544,9 @@ Reek III of _A Dance with Dragons_, a later threshold kept) and Lothor Brune
 books' match with Harrold Hardyng at 267, the show's wedding to Ramsay at 46,
 ordered at The Prince of Winterfell (309). Theon (43 / 309, 50 / 323) and
 Stannis's march (45 / 314) keep their book pins past the stage, and the Vale
-lords get their book steps of Alayne I. Its inventory is
+lords get their book steps of Alayne I. Its drawings (#1854) are Walda's in
+`art/north.ts` and Lothor's in `art/vale.ts`, with Marillion's end in the books
+(chapter 249) among the Vale's stages. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-winterfell.md`.
 
 The Meereen group (#1847) files Hizdahr zo Loraq in both media, at episode 44
@@ -909,9 +911,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 304                                                                                     |
 | Places                 | 128                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 277 redrawings of 196 records |
+| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 278 redrawings of 197 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1467                                                                                    |
+| Dated timelines        | 1468                                                                                    |
 | Affiliation steps      | 363                                                                                     |
 | Status steps           | 572                                                                                     |
 | Later visits to places | 34                                                                                      |

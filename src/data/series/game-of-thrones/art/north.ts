@@ -699,10 +699,43 @@ const ROOT_SEAT: Stroke[] = [
 ]
 
 /**
+ * Walda Frey: a merchant's balance, the pan heaped with silver coins sunk
+ * low and the empty pan raised, for the bride Lord Walder offered Roose
+ * Bolton with her weight in silver as a dowry: Roose tells Catelyn so in
+ * "The Rains of Castamere" (episode 29), and Walda tells Ser Wendel so at
+ * the wedding feast in Catelyn VII of A Storm of Swords (chapter 195). The
+ * balance stands for the weighing; neither medium shows one. The post's
+ * far side is hatched; the accent is the silver.
+ */
+const SILVER_BALANCE: Stroke[] = [
+  { d: ellipse(80, 146, 24, 6) },
+  { d: 'M76 144 V62 M84 144 V62' },
+  {
+    d: 'M84 80 l4 -3 M84 96 l4 -3 M84 112 l4 -3 M84 128 l4 -3',
+    role: 'ambient',
+  },
+  { d: 'M30 72 L130 46' },
+  { d: circle(80, 59, 4), role: 'soft' },
+  { d: 'M80 55 V44' },
+  { d: 'M34 71 L18 100 M34 71 L50 100', role: 'soft' },
+  { d: ellipse(34, 100, 16, 4) },
+  { d: 'M18 100 Q34 118 50 100' },
+  {
+    d: `${ellipse(26, 98, 6, 2)} ${ellipse(38, 98, 6, 2)} ${ellipse(32, 94, 6, 2)} ${ellipse(28, 90, 5, 1.8)} ${ellipse(38, 91, 5, 1.8)} ${ellipse(33, 86, 5, 1.8)}`,
+    role: 'accent',
+  },
+  { d: 'M128 46 L114 78 M128 46 L142 78', role: 'soft' },
+  { d: ellipse(128, 78, 15, 3.6) },
+  { d: 'M113 78 Q128 94 143 78' },
+  { d: 'M10 152 H150', role: 'ambient', dashed: true },
+]
+
+/**
  * The first season's northern household and bannermen (#1054), the second
  * stage's Winterfell and northern cast (#1473), the third stage's Myranda
- * (#1649) and the fourth stage's Coldhands and three-eyed crow, Bran's
- * road beyond the Wall (#1760), keyed by record id.
+ * (#1649), the fourth stage's Coldhands and three-eyed crow, Bran's road
+ * beyond the Wall (#1760), and the fifth stage's Walda Frey (#1846, drawn
+ * by #1854), keyed by record id.
  */
 export const NORTH_DRAWINGS = {
   'hullen': HULLEN,
@@ -737,6 +770,7 @@ export const NORTH_DRAWINGS = {
   'myranda': PRISON_BED,
   'coldhands': GREAT_ELK,
   'three-eyed-crow': ROOT_SEAT,
+  'walda-frey': SILVER_BALANCE,
 } satisfies Drawings
 
 /** The northern household drawn again later in the story. */

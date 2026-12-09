@@ -6,6 +6,21 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, SEA, shadow } from '~/lib/svg/primitives'
 
+/** The lute's round back, rose, neck and pegbox, shared by its stages. */
+const LUTE_BODY: Stroke[] = [
+  {
+    d: 'M34 148 Q16 132 28 110 Q44 86 70 92 Q86 102 80 124 Q72 146 50 152 Q40 154 34 148 Z',
+  },
+  { d: circle(54, 122, 7), role: 'accent' },
+  { d: 'M76 96 L116 52 M84 104 L122 58' },
+  { d: 'M116 52 L126 44 L134 52 L122 58' },
+  { d: 'M120 48 l-3 -4 M126 46 l2 -4 M128 54 l4 -2', role: 'soft' },
+]
+/** The lute's bridge and the hatching on its back's far side. */
+const LUTE_BACK: Stroke[] = [
+  { d: 'M42 132 L54 140', role: 'soft' },
+  { d: 'M78 112 l6 -3 M74 124 l6 -3 M66 136 l6 -3', role: 'ambient' },
+]
 /**
  * Marillion: a round-backed lute lying aslant, its rose, neck and bent-back
  * pegbox, for the singer at the inn who sings for Catelyn and follows her
@@ -14,17 +29,70 @@ import { circle, dots, SEA, shadow } from '~/lib/svg/primitives'
  * is hatched; the accent is the rose.
  */
 const LUTE: Stroke[] = [
-  {
-    d: 'M34 148 Q16 132 28 110 Q44 86 70 92 Q86 102 80 124 Q72 146 50 152 Q40 154 34 148 Z',
-  },
-  { d: circle(54, 122, 7), role: 'accent' },
-  { d: 'M76 96 L116 52 M84 104 L122 58' },
-  { d: 'M116 52 L126 44 L134 52 L122 58' },
-  { d: 'M120 48 l-3 -4 M126 46 l2 -4 M128 54 l4 -2', role: 'soft' },
+  ...LUTE_BODY,
   { d: 'M46 132 L119 54 M50 136 L121 57', role: 'soft' },
-  { d: 'M42 132 L54 140', role: 'soft' },
-  { d: 'M78 112 l6 -3 M74 124 l6 -3 M66 136 l6 -3', role: 'ambient' },
+  ...LUTE_BACK,
   shadow(70, 154, 46),
+]
+
+/** How Marillion's lute lies on its back once he is gone. */
+const LAID_FLAT = 'translate(0 28) rotate(48 80 100)'
+
+/**
+ * Marillion gone: the same lute laid flat on the ground, its strings
+ * snapped and curling loose from the bridge and the pegbox, with no one to
+ * play it. The rose keeps the accent. How he dies is not drawn.
+ */
+const LUTE_SILENT: Stroke[] = [
+  ...moved(
+    [
+      ...LUTE_BODY,
+      {
+        d: 'M46 132 L72 104 Q80 96 74 90 M50 136 L78 106 Q86 100 84 92',
+        role: 'soft',
+      },
+      {
+        d: 'M119 54 L104 70 Q96 80 102 86 M121 57 L108 72 Q104 80 110 84',
+        role: 'soft',
+      },
+      ...LUTE_BACK,
+    ],
+    LAID_FLAT,
+  ),
+  { d: 'M6 150 H154', role: 'ambient', dashed: true },
+]
+
+/**
+ * Lothor Brune: a plain breastplate without a device, dented on its
+ * breast and scraped, standing on the floor with his knife lying before
+ * it. The freerider's "dented plate without device" is the armour of
+ * Joffrey's name-day tourney in Sansa I of A Clash of Kings (chapter 76),
+ * his "drab armor" that of the Hand's tourney in Sansa II (chapter 30); the
+ * knife is the one he cuts Marillion with when he drives the singer away
+ * from Sansa in Sansa VI of A Storm of Swords (chapter 212). The books'
+ * alone, as his record is. The plate's far side is hatched; the accent is
+ * the dent.
+ */
+const PLAIN_PLATE: Stroke[] = [
+  ...moved(
+    [
+      {
+        d: 'M58 44 Q78 54 98 44 L116 50 Q104 62 108 80 Q118 106 110 132 Q78 144 46 132 Q38 106 48 80 Q52 62 40 50 Z',
+      },
+      { d: 'M44 54 Q55 62 51 78 M112 54 Q101 62 105 78', role: 'soft' },
+      { d: 'M60 49 Q78 60 96 49', role: 'soft' },
+      { d: 'M76 57 Q80 96 76 138', role: 'soft' },
+      { d: 'M48 122 Q78 134 108 122', role: 'soft' },
+      { d: 'M102 92 l6 -4 M104 106 l6 -4 M102 120 l6 -4', role: 'ambient' },
+      { d: 'M86 78 Q88 90 98 96 M90 82 l3 -2 M92 88 l3 -2', role: 'accent' },
+      { d: 'M54 112 L64 104', role: 'soft' },
+    ],
+    'translate(0 10)',
+  ),
+  { d: 'M96 152 L134 146 Q140 147 136 150 L96 156 Z' },
+  { d: 'M95 149 L97 159' },
+  { d: 'M78 157 L95 154', role: 'soft' },
+  { d: 'M8 158 H152', role: 'ambient', dashed: true },
 ]
 
 /**
@@ -293,7 +361,8 @@ const OAR: Stroke[] = [
 
 /**
  * The first season's Vale cast and mountain clans (#1055), with the fourth
- * stage's Eyrie cast (#1757), keyed by record id.
+ * stage's Eyrie cast (#1757) and the fifth stage's Lothor Brune (#1854),
+ * keyed by record id.
  */
 export const VALE_DRAWINGS = {
   'marillion': LUTE,
@@ -310,10 +379,23 @@ export const VALE_DRAWINGS = {
   'chella': NECKLACE,
   // #1757: the fourth stage's Eyrie cast.
   'oswell-kettleblack': OAR,
+  // #1846: the fifth stage's Eyrie knight, drawn by #1854.
+  'lothor-brune': PLAIN_PLATE,
 } satisfies Drawings
 
 /** The Vale cast drawn again later in the story. */
 export const valeRedrawn: Redrawings = {
+  'marillion': [
+    // The lute laid flat, its strings snapped: in Alayne I of A Feast for
+    // Crows (chapter 249) Sansa assures Lord Robert that the singer is
+    // dead, though she has not seen the body, and Robert says he still
+    // hears him singing at night (A Wiki of Ice and Fire, Chapter 23). The
+    // end rests on Petyr's word, as his status step does; "walking from
+    // the sky cells" is the wiki's Marillion page's paraphrase. The books'
+    // alone (the show's Marillion has no part after season 1); episode 43
+    // only orders it (#1854).
+    { episode: 43, chapter: 249, source: 'chapter', value: LUTE_SILENT },
+  ],
   'willis-wode': [
     // The shield fallen on its side on the road, split down its face: the
     // hill tribesmen kill him on the high road in "The Wolf and the Lion"
