@@ -15872,6 +15872,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728057",
       "contentSha256": "5911baf140c152732c1989805bd9ba714d32bdd21265cced113772299ba04c87"
     },
+    "got-en-Fighting_pit-670986.json": {
+      "locale": "en",
+      "title": "Fighting pit",
+      "revision": 670986,
+      "revisionDate": "2024-03-18T03:17:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Fighting_pit",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=670986",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=670986",
+      "contentSha256": "13c63211d5609701176a0083c539f9053fbec32b0aed42ed20194acfba305b1e"
+    },
     "got-en-Fire_and_Blood-723065.json": {
       "locale": "en",
       "title": "Fire and Blood",
@@ -42311,16 +42321,6 @@
       "revisionUrl": "https://onepiece.fandom.com/it/index.php?oldid=371833",
       "apiUrl": "https://onepiece.fandom.com/it/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=371833",
       "contentSha256": "1b35c7637b5e163b164a9fa5a5a93f8d8fdfce9df6813ab7b3c7e28a9a6030c0"
-    },
-    "got-en-Fighting_pit-670986.json": {
-      "locale": "en",
-      "title": "Fighting pit",
-      "revision": 670986,
-      "revisionDate": "2024-03-18T03:17:44Z",
-      "url": "https://gameofthrones.fandom.com/wiki/Fighting_pit",
-      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=670986",
-      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=670986",
-      "contentSha256": "13c63211d5609701176a0083c539f9053fbec32b0aed42ed20194acfba305b1e"
     }
   }
 }
