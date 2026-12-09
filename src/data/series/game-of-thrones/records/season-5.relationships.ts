@@ -1874,6 +1874,76 @@ const wall = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Meereen (#1863): Hizdahr zo Loraq, the record season 5 files for the
+ * group. His show gate is "Sons of the Harpy" (44); his book gate, Daenerys
+ * I of A Dance with Dragons (274), is past the stage (#852), and A Feast for
+ * Crows tells nothing of him. Every entry is the show's (`source:
+ * 'episode'`), ordered by the chapter of A Dance with Dragons its episode
+ * adapts (the Game of Thrones Wiki's "In the books" lists): 283 (Daenerys
+ * II) for 44, 295 (Daenerys IV) for 45, 315 (Daenerys VII) for 47 and 324
+ * (Daenerys IX) for 49, where the Sons of the Harpy kill him. He keeps the
+ * cards he dies with; the books' Hizdahr lives.
+ */
+const meereen = {
+  hizDaenerys44: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who rules Meereen. On the first day of the fighting season he asks her once more to reopen the pits, saying they would bring the city together. She refuses.',
+      it: 'La regina che governa Meereen. Nel primo giorno della stagione dei combattimenti le chiede ancora una volta di riaprire le fosse, che secondo lui riunirebbero la città. Lei rifiuta.',
+    },
+  },
+  hizDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen. She has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in his cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
+      it: 'La regina. Fa portare Hizdahr e i capi delle altre grandi famiglie davanti ai suoi draghi, che bruciano e divorano uno degli uomini. Poi, nella cella di Hizdahr, gli dice che riaprirà le fosse agli uomini liberi e che lo sposerà.',
+    },
+  },
+  hizBarristan45: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s old knight, killed by the Sons of the Harpy. Hizdahr offers his condolences over the body.',
+      it: 'Il vecchio cavaliere della regina, ucciso dai Figli dell’Arpia. Hizdahr porge le sue condoglianze davanti al corpo.',
+    },
+  },
+  hizRhaegal45: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of the queen’s dragons, chained under the pyramid. Before Hizdahr and the other nobles, Rhaegal sets one of the men alight, and the dragons devour the man.',
+      it: 'Uno dei draghi della regina, incatenato sotto la piramide. Davanti a Hizdahr e agli altri nobili, Rhaegal dà fuoco a uno degli uomini, e i draghi divorano l’uomo.',
+    },
+  },
+  hizDaenerys47: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen he is to marry. He persuades her to visit the lesser pits, where the fighters for the great pit are tested.',
+      it: 'La regina che sposerà. La convince a visitare le fosse minori, dove si mettono alla prova i combattenti per la grande fossa.',
+    },
+  },
+  hizDaenerys49: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen he was to marry. He came late to the great pit and had her start the games with a clap. There the Sons of the Harpy killed him.',
+      it: 'La regina che doveva sposare. È arrivato in ritardo alla grande fossa e le ha fatto dare inizio ai giochi con un battito di mani. Lì i Figli dell’Arpia lo hanno ucciso.',
+    },
+  },
+  hizDaario49: {
+    character: 'daario-naharis',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The queen’s sellsword captain and lover, who needled Hizdahr through the first fight at the great pit.',
+      it: 'Il capitano mercenario e amante della regina, che ha punzecchiato Hizdahr per tutto il primo scontro nella grande fossa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -2663,6 +2733,48 @@ export const season5Relationships = {
       chapter: 271,
       source: 'chapter',
       value: [wall.alrSam271, wall.alrMarwyn271, wall.alrPate271],
+    },
+  ],
+  // Meereen (#1863). Show only: "Sons of the Harpy" (44), his gate, "Kill
+  // the Boy" (45), "The Gift" (47) and "The Dance of Dragons" (49), where he
+  // dies. Their chapters only order them.
+  'hizdahr-zo-loraq': [
+    {
+      episode: 44,
+      chapter: 283,
+      source: 'episode',
+      value: [meereen.hizDaenerys44],
+    },
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen.hizDaenerys45,
+        meereen.hizBarristan45,
+        meereen.hizRhaegal45,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 315,
+      source: 'episode',
+      value: [
+        meereen.hizDaenerys47,
+        meereen.hizBarristan45,
+        meereen.hizRhaegal45,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 324,
+      source: 'episode',
+      value: [
+        meereen.hizDaenerys49,
+        meereen.hizDaario49,
+        meereen.hizBarristan45,
+        meereen.hizRhaegal45,
+      ],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>
