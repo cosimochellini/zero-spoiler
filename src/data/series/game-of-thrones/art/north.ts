@@ -174,7 +174,7 @@ const LANCE: Stroke[] = [
 ]
 
 /** The running direwolf of House Stark, with no eye, as its banner shows it. */
-const DIREWOLF =
+export const DIREWOLF =
   'M58 70 L64 66 L66 58 L71 64 Q84 60 98 66 Q106 66 114 60 Q112 70 104 72 L110 86 H104 L96 76 Q86 78 78 76 L72 88 H66 L70 76 Q62 74 58 70 Z'
 
 /**
