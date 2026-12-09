@@ -19169,8 +19169,8 @@ describe.each(LOCALES)(
         owner: 'rorge',
         at: 263,
         person: 'brienne-of-tarth',
-        en: 'Woman who kills him',
-        it: 'Donna che lo uccide',
+        en: 'Woman who killed him',
+        it: 'Donna che lo ha ucciso',
       },
       {
         owner: 'brynden-tully',
@@ -19487,8 +19487,11 @@ describe.each(LOCALES)(
     })
 
     it('labels the hanged Ryman on Daven’s page as late at 270', () => {
-      expect(typeOf('daven-lannister', 'ryman-frey', ch(269))).toBe(
+      expect(typeOf('daven-lannister', 'ryman-frey', ch(263))).toBe(
         locale === 'it' ? 'Alleato molesto' : 'Troublesome ally',
+      )
+      expect(typeOf('daven-lannister', 'ryman-frey', ch(269))).toBe(
+        locale === 'it' ? 'Ex alleato' : 'Former ally',
       )
       expect(typeOf('daven-lannister', 'ryman-frey', ch(270))).toBe(
         locale === 'it' ? 'Alleato defunto' : 'Late ally',

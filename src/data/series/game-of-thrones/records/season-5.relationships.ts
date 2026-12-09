@@ -2078,7 +2078,7 @@ const riverlands = {
     },
     summary: {
       en: 'The woman Hyle and other young knights courted at Highgarden for a wager on her maidenhead. At the Maidenpool gate Hyle stops a fight between Brienne and the guards and takes her to Lord Randyll Tarly. When Hyle tries to apologize, Brienne sends Hyle away.',
-      it: 'La donna che ad Alto Giardino Hyle e altri giovani cavalieri corteggiavano per una scommessa sulla verginità di Brienne. Alla porta di Maidenpool Hyle ferma uno scontro tra Brienne e le guardie e la porta da lord Randyll Tarly. Quando Hyle prova a scusarsi, Brienne manda via Hyle.',
+      it: 'La donna che ad Alto Giardino Hyle e altri giovani cavalieri corteggiavano per una scommessa sulla verginità di Brienne. Alla porta di Maidenpool Hyle ferma uno scontro tra Brienne e le guardie e accompagna Brienne da lord Randyll Tarly. Quando Hyle prova a scusarsi, Brienne manda via Hyle.',
     },
   },
   hylBrienne246: {
@@ -2348,7 +2348,7 @@ const riverlands = {
   },
   davRyman264: {
     character: 'ryman-frey',
-    type: { en: 'Troublesome ally', it: 'Alleato molesto' },
+    type: { en: 'Former ally', it: 'Ex alleato' },
     summary: {
       en: 'The Frey knight who tied a noose round Edmure’s neck every morning, threatening to hang Edmure unless Riverrun yielded, until Jaime sent Ryman back to the Twins.',
       it: 'Il cavaliere Frey che ogni mattina metteva un cappio al collo di Edmure, minacciando di impiccare Edmure se Delta delle Acque non si arrendeva, finché Jaime non ha rimandato Ryman alle Torri Gemelle.',

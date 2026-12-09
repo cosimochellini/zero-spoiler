@@ -31368,7 +31368,7 @@ const riverlands5 = {
   // cards he dies with.
   rorBrienne263: {
     character: 'brienne-of-tarth',
-    type: { en: 'Woman who kills him', it: 'Donna che lo uccide' },
+    type: { en: 'Woman who killed him', it: 'Donna che lo ha ucciso' },
     summary: {
       en: 'The woman who bit off Vargo Hoat’s ear. At the Inn at the Crossroads Rorge, in Sandor Clegane’s helm, charged her, and Brienne ran Rorge through.',
       it: 'La donna che ha staccato a morsi l’orecchio di Vargo Hoat. Alla Locanda all’Incrocio Rorge, con l’elmo di Sandor Clegane, la caricò, e Brienne trafisse Rorge con la spada.',
