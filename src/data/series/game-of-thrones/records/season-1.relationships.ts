@@ -26145,8 +26145,8 @@ const winterfell5 = {
       it: 'Spada giurata che respinge',
     },
     summary: {
-      en: 'Catelyn’s sworn sword, who finds Sansa at an inn and swears to serve her. Sansa turns Brienne away, and Brienne escapes Petyr’s men.',
-      it: 'La spada giurata di Catelyn, che trova Sansa in una locanda e giura di servirla. Sansa respinge Brienne, che sfugge agli uomini di Petyr.',
+      en: 'Catelyn’s sworn sword, who finds Sansa at an inn and swears to serve Sansa. Sansa turns Brienne away, and Brienne escapes Petyr’s men.',
+      it: 'La spada giurata di Catelyn, che trova Sansa in una locanda e giura di servire Sansa. Sansa respinge Brienne, che sfugge agli uomini di Petyr.',
     },
   },
   sanPetyr43: {
@@ -26321,8 +26321,8 @@ const winterfell5 = {
     character: 'ramsay-snow',
     type: { en: 'Husband', it: 'Marito' },
     summary: {
-      en: 'Her husband, who rides out against Stannis. While the armies fight, she escapes her room and lights the candle; Ramsay is riding back as she leaps from the walls.',
-      it: 'Suo marito, che esce a combattere contro Stannis. Mentre gli eserciti si scontrano, lei fugge dalla stanza e accende la candela; Ramsay sta tornando quando lei salta dalle mura.',
+      en: 'Her husband, who rides out against Stannis. She escapes her room and lights the candle, and the armies meet; Ramsay is riding back as she leaps from the walls.',
+      it: 'Suo marito, che esce a combattere contro Stannis. Lei fugge dalla stanza e accende la candela, e gli eserciti si scontrano; Ramsay sta tornando quando lei salta dalle mura.',
     },
   },
   sanStannis50: {
@@ -26561,8 +26561,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Stark girl', it: 'Ragazza Stark' },
     summary: {
-      en: 'The Stark girl he left at Winterfell. In King’s Landing he tells Cersei the Boltons mean to wed her to Ramsay.',
-      it: 'La ragazza Stark che ha lasciato a Grande Inverno. Ad Approdo del Re dice a Cersei che i Bolton vogliono darla in sposa a Ramsay.',
+      en: 'The Stark girl he left at Winterfell. In King’s Landing he tells Cersei the Boltons mean to wed Sansa to Ramsay.',
+      it: 'La ragazza Stark che ha lasciato a Grande Inverno. Ad Approdo del Re dice a Cersei che i Bolton vogliono dare Sansa in sposa a Ramsay.',
     },
   },
   petOlenna47: {
@@ -26673,7 +26673,7 @@ const winterfell5 = {
     character: 'anya-waynwood',
     type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
     summary: {
-      en: 'The lady of Ironoaks, who agrees to a marriage contract between Harrold Hardyng and Petyr’s daughter Alayne. Her house is deep in debt, much of it now owed to Petyr.',
+      en: 'The lady of Ironoaks, who agrees to a marriage contract between Harrold Hardyng and Petyr’s daughter Alayne. House Waynwood is deep in debt, much of it now owed to Petyr.',
       it: 'La lady di Ironoaks, che accetta un contratto di matrimonio tra Harrold Hardyng e Alayne, la figlia di Petyr. La casata Waynwood è piena di debiti, molti dei quali ora con Petyr.',
     },
   },
@@ -26931,6 +26931,14 @@ const winterfell5 = {
     summary: {
       en: 'Catelyn’s elder daughter, whom Pod spots at an inn with Littlefinger. She turns Brienne away.',
       it: 'La figlia maggiore di Catelyn, che Pod nota in una locanda con Ditocorto. Respinge Brienne.',
+    },
+  },
+  podPetyr45: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who took Sansa north to Winterfell. His men chased Pod and Brienne from the inn.',
+      it: 'Ditocorto, che ha portato Sansa a nord, a Grande Inverno. I suoi uomini hanno inseguito Pod e Brienne fuori dalla locanda.',
     },
   },
   podPetyr42: {
@@ -27225,8 +27233,8 @@ const winterfell5 = {
     character: 'yohn-royce',
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
-      en: 'His cousin, who is gathering lords to remove Petyr as Lord Protector.',
-      it: 'Suo cugino, che sta radunando dei lord per deporre Petyr da Lord Protettore.',
+      en: 'His cousin, who was gathering lords to remove Petyr as Lord Protector.',
+      it: 'Suo cugino, che radunava dei lord per deporre Petyr da Lord Protettore.',
     },
   },
   marPetyr236: {
@@ -41726,7 +41734,7 @@ export const season1Relationships = {
       value: [
         winterfell5.podBrienne45,
         winterfell5.podSansa45,
-        winterfell5.podPetyr42,
+        winterfell5.podPetyr45,
         road4.podJaime34,
         road4.podTyrion34,
       ],

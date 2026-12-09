@@ -7471,8 +7471,16 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
     summary: {
-      en: 'Catelyn’s elder daughter, found at an inn with Littlefinger. Brienne swears to serve her, and Sansa refuses.',
-      it: 'La figlia maggiore di Catelyn, trovata in una locanda con Ditocorto. Brienne giura di servirla, e Sansa rifiuta.',
+      en: 'Catelyn’s elder daughter, found at an inn with Littlefinger. Brienne swears to serve Sansa, and Sansa refuses.',
+      it: 'La figlia maggiore di Catelyn, trovata in una locanda con Ditocorto. Brienne giura di servire Sansa, e Sansa rifiuta.',
+    },
+  },
+  briPetyr45: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who took Sansa north to Winterfell. He pointed out that Brienne was accused of Renly’s murder, and his men chased her from the inn.',
+      it: 'Ditocorto, che ha portato Sansa a nord, a Grande Inverno. Ha fatto notare che Brienne era stata accusata dell’omicidio di Renly, e gli uomini di Petyr l’hanno inseguita fuori dalla locanda.',
     },
   },
   briPetyr42: {
@@ -11505,7 +11513,7 @@ export const season2Relationships = {
         winterfell5.briSansa45,
         winterfell5.briPodrick45,
         winterfell5.briStannis43,
-        winterfell5.briPetyr42,
+        winterfell5.briPetyr45,
         road4.briJaime34,
       ],
     },
@@ -11517,7 +11525,7 @@ export const season2Relationships = {
         winterfell5.briStannis50,
         winterfell5.briSansa50,
         winterfell5.briPodrick50,
-        winterfell5.briPetyr42,
+        winterfell5.briPetyr45,
         road4.briJaime34,
       ],
     },

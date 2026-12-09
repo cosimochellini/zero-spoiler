@@ -13111,6 +13111,21 @@ describe.each(LOCALES)(
       it: /(?:mort[aoie]|muor[ei]|uccis[aoie]|uccid)/u,
     }
 
+    it('stops telling Petyr travelling with Sansa once he leaves at 44', () => {
+      const travels = { en: /travels with Sansa/u, it: /viaggia con Sansa/u }[
+        locale
+      ]
+
+      for (const owner of ['brienne-of-tarth', 'podrick-payne']) {
+        expect(said(owner, 'petyr-baelish', ep(43))).toMatch(travels)
+        expect(said(owner, 'petyr-baelish', ep(45))).not.toMatch(travels)
+      }
+
+      expect(said('brienne-of-tarth', 'petyr-baelish', ep(50))).not.toMatch(
+        travels,
+      )
+    })
+
     it.each([
       {
         owner: 'sansa-stark',
