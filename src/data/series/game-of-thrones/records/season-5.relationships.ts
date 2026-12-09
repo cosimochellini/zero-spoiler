@@ -95,8 +95,8 @@ const kingsLanding = {
     character: 'lancel-lannister',
     type: { en: 'Witness', it: 'Testimone' },
     summary: {
-      en: 'A brother of the Faith Militant, who has confessed to lying with the king’s mother. Lancel’s confession is enough to have her taken.',
-      it: 'Un confratello del Credo Militante, che ha confessato di essere stato l’amante della madre del re. La confessione di Lancel basta per farla arrestare.',
+      en: 'A brother of the Faith Militant, who has confessed his sins to the High Sparrow and has much to tell about the king’s mother. Lancel’s word is enough to have her taken.',
+      it: 'Un confratello del Credo Militante, che ha confessato i propri peccati all’Alto Passero e ha molto da raccontare sulla madre del re. La parola di Lancel basta per farla arrestare.',
     },
   },
   hsCersei50: {
@@ -701,6 +701,14 @@ const kingsLanding = {
       it: 'Lady Merryweather, che lo porta a cena dalla regina insieme al marito.',
     },
   },
+  bbQyburn269: {
+    character: 'qyburn',
+    type: { en: 'Torturer', it: 'Torturatore' },
+    summary: {
+      en: 'The queen’s man, who tortured the Blue Bard in the black cells into learning a tale, then handed the singer over to the High Septon.',
+      it: 'L’uomo della regina, che nelle celle nere ha torturato il Bardo Blu fino a fargli imparare una storia, poi ha consegnato il cantore all’Alto Septon.',
+    },
+  },
   bbHighSparrow269: {
     character: 'high-sparrow',
     type: { en: 'High Septon', it: 'Alto Septon' },
@@ -1082,7 +1090,7 @@ export const season5Relationships = {
         kingsLanding.bbHighSparrow269,
         kingsLanding.bbCersei269,
         kingsLanding.bbMargaery269,
-        kingsLanding.bbQyburn265,
+        kingsLanding.bbQyburn269,
       ],
     },
   ],

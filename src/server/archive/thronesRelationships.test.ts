@@ -1300,6 +1300,23 @@ describe.each(LOCALES)(
 )
 
 /** The current card one owner shows for one person at a bookmark. */
+/**
+ * A card's label and summary in English, empty when there is no card.
+ * @param owner The page's owner.
+ * @param person The card's person.
+ * @param bookmark The reader's bookmark.
+ * @returns The label and summary.
+ */
+function labelAndWords(
+  owner: string,
+  person: string,
+  bookmark: Bookmark,
+): string {
+  const card = wordsOf([owner, person], bookmark, 'en')
+
+  return `${card?.type ?? ''} ${card?.summary ?? ''}`
+}
+
 function wordsOf(
   [owner, person]: [string, string],
   bookmark: Bookmark,
@@ -1663,6 +1680,21 @@ describe.each(LOCALES)(
 
       expect(people('cersei-lannister', ch(233))).toContain('lancel-lannister')
       expect(people('lancel-lannister', ch(233))).toContain('cersei-lannister')
+
+      // The books tell the bedding only at Darry, Jaime IV (256).
+      const affair = /affair|lover|bedd|lay with|lain with/u
+
+      for (const chapter of [233, 255]) {
+        for (const [owner, person] of [
+          ['cersei-lannister', 'lancel-lannister'],
+          ['lancel-lannister', 'cersei-lannister'],
+        ] as const) {
+          const words = labelAndWords(owner, person, ch(chapter))
+
+          expect(words).not.toMatch(affair)
+          expect(words).not.toBe(labelAndWords(owner, person, ep(41)))
+        }
+      }
     })
 
     it('has Robb kill Wallen in the show and Grey Wind in the books', () => {
@@ -10815,6 +10847,7 @@ describe.each(LOCALES)(
         at: 269,
         person: 'margaery-tyrell',
       },
+      { owner: 'blue-bard', unit: 'chapter', at: 269, person: 'qyburn' },
       {
         owner: 'high-sparrow',
         unit: 'chapter',
@@ -11233,6 +11266,252 @@ describe.each(LOCALES)(
       'keeps $owner’s books card for $person out of the show at $at',
       ({ owner, unit, at, person }) => {
         expect(people(owner, markIn(unit, at))).not.toContain(person)
+      },
+    )
+
+    // A one-medium card read at its snapshot's own ordering number in the
+    // other medium, inside the window before that medium's next snapshot:
+    // a reader there sees no card for the person, or other words.
+    // Snapshots whose ordering number is shared with an entry the other
+    // medium tells are held by relationshipSelections' strictly ascending
+    // dates, and show snapshots ordered past chapter 271 by the stage's
+    // late-entry check.
+    it.each([
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 43,
+        other: 250,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 46,
+        other: 258,
+        person: 'olenna-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 46,
+        other: 258,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 41,
+        other: 233,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'lancel-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'episode',
+        at: 46,
+        other: 258,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 42,
+        other: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 233,
+        other: 41,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'pycelle',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'pycelle',
+        unit: 'chapter',
+        at: 265,
+        other: 46,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'pycelle',
+        unit: 'chapter',
+        at: 269,
+        other: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 43,
+        other: 250,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 43,
+        other: 250,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 42,
+        other: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 46,
+        other: 258,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 233,
+        other: 41,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 238,
+        other: 43,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 43,
+        other: 250,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 44,
+        other: 254,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 46,
+        other: 258,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 233,
+        other: 41,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'qyburn',
+        unit: 'chapter',
+        at: 258,
+        other: 44,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'qyburn',
+        unit: 'chapter',
+        at: 265,
+        other: 46,
+        person: 'pycelle',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 46,
+        other: 265,
+        person: 'loras-tyrell',
+      },
+    ] as const)(
+      'keeps $owner’s $unit $at card for $person out of the other medium at $other',
+      ({ owner, unit, at, other, person }) => {
+        const otherMark = unit === 'episode' ? ch(other) : ep(other)
+        const card = wordsOf([owner, person], markIn(unit, at), locale)
+
+        expect(card).toBeDefined()
+        expect(wordsOf([owner, person], otherMark, locale)?.summary).not.toBe(
+          card?.summary,
+        )
+      },
+    )
+
+    // The High Sparrow's books snapshot at Cersei VIII (262) shares episode
+    // 44 with the show's: the show reader keeps the show's words.
+    it.each(['cersei-lannister', 'tommen-baratheon'])(
+      'keeps the High Sparrow’s books card for %s off the show at 44',
+      (person) => {
+        const books = wordsOf(['high-sparrow', person], ch(262), locale)
+
+        for (const episode of [44, 46]) {
+          expect(
+            wordsOf(['high-sparrow', person], ep(episode), locale)?.summary,
+          ).not.toBe(books?.summary)
+        }
       },
     )
 

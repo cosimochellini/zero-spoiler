@@ -26259,8 +26259,8 @@ const kingsLanding5 = {
     character: 'lancel-lannister',
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
-      en: 'Her cousin, of the Faith Militant. Lancel’s confession to the High Sparrow brings about her arrest.',
-      it: 'Il cugino, del Credo Militante. La confessione di Lancel all’Alto Passero fa arrestare Cersei.',
+      en: 'Her cousin, of the Faith Militant. Lancel has confessed his sins to the High Sparrow, who says Lancel has much to tell about her, and has her arrested.',
+      it: 'Il cugino, del Credo Militante. Lancel ha confessato i propri peccati all’Alto Passero, che dice che Lancel ha molto da raccontare su Cersei e la fa arrestare.',
     },
   },
   cerMargaery47: {
@@ -26736,7 +26736,7 @@ const kingsLanding5 = {
   },
   lorLancel44: {
     character: 'lancel-lannister',
-    type: { en: 'Captor', it: 'Chi lo arresta' },
+    type: { en: 'Arresting knight', it: 'Cavaliere che lo arresta' },
     summary: {
       en: 'A Lannister knight of the Faith Militant, who leads the men who seize Loras in the practice yard.',
       it: 'Un cavaliere Lannister del Credo Militante, che guida gli uomini che arrestano Loras nel cortile d’addestramento.',
@@ -26836,8 +26836,8 @@ const kingsLanding5 = {
     character: 'cersei-lannister',
     type: { en: 'Cousin', it: 'Cugina' },
     summary: {
-      en: 'His cousin, the queen mother. Lancel’s confession to the High Sparrow has her taken by the Faith.',
-      it: 'La cugina, la regina madre. La confessione di Lancel all’Alto Passero la fa arrestare dalla Fede.',
+      en: 'His cousin, the queen mother. Lancel has confessed his sins to the High Sparrow, and the Faith takes her.',
+      it: 'La cugina, la regina madre. Lancel ha confessato i propri peccati all’Alto Passero, e la Fede la arresta.',
     },
   },
   lanHighSparrow47: {
