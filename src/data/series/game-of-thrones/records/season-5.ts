@@ -609,6 +609,7 @@ export const season5: ThronesSaga = {
     // the priest tells Arya that the girl is a grown woman who has given
     // her life to the god (A Wiki of Ice and Fire, Chapter 22 and Waif).
     'waif': {
+      relationships: season5Relationships.waif,
       role: {
         it: 'Serva del Dio dei Mille Volti',
         en: 'Servant of the Many-Faced God',
@@ -635,6 +636,7 @@ export const season5: ThronesSaga = {
     // before the customs men come aboard (A Wiki of Ice and Fire, Chapter 6;
     // Ice and Fire Wiki, Ternesio Terys).
     'ternesio-terys': {
+      relationships: season5Relationships['ternesio-terys'],
       role: {
         it: 'Capitano di una nave mercantile di Braavos',
         en: 'Captain of a Braavosi trading ship',
@@ -664,6 +666,7 @@ export const season5: ThronesSaga = {
     // Brusco). A card's first role is shared by both media, so the role
     // names neither trade.
     'brusco': {
+      relationships: season5Relationships.brusco,
       role: { it: 'Uomo di Braavos', en: 'Man of Braavos' },
       log: {
         it: 'Vive a Braavos. Arya, che in città si fa chiamare con un altro nome, lo incontra mentre vende molluschi per le strade.',

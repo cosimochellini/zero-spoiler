@@ -1874,6 +1874,64 @@ const wall = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Braavos (#1860): the people of Arya's Braavos chapters. The waif and
+ * Ternesio Terys are the books' records alone; the show's Brusco is a
+ * brothel's doorman and the books' a fishmonger, so each medium has its
+ * own entry for him. A book entry is ordered by the episode that adapts its
+ * chapter, or by the record's own show gate when that is later (Brusco's
+ * 49); a show entry by the chapter its episode adapts for Arya (336 for
+ * "The Dance of Dragons"). Facts from A Wiki of Ice and Fire's Feast
+ * chapters 6, 22 and 34 and the Game of Thrones Wiki's episode 49.
+ */
+const braavos = {
+  // The waif, the books: Arya II (248), her gate, and Cat of the Canals
+  // (260).
+  waifArya248: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The girl the old priest takes in as a novice. The waif and Arya teach each other their languages, and the waif teaches Arya to read a lie on a face.',
+      it: 'La ragazza che il vecchio sacerdote accoglie come novizia. L’Orfana e Arya si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
+    },
+  },
+  waifArya260: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The novice, back at the temple for the black moon. The waif teaches Arya poisons and tells a story with a lie in it. At the old priest’s word the waif brings Arya warm milk, and the next morning Arya wakes blind.',
+      it: 'La novizia, tornata al tempio per la luna nera. L’Orfana insegna ad Arya i veleni e racconta una storia con dentro una bugia. Su ordine del vecchio sacerdote l’Orfana porta ad Arya del latte caldo, e la mattina dopo Arya si sveglia cieca.',
+    },
+  },
+  // Ternesio Terys, the books: Arya I (232), his gate.
+  terArya232: {
+    character: 'arya-stark',
+    type: { en: 'Passenger', it: 'Passeggera' },
+    summary: {
+      en: 'The girl who came aboard with an iron coin and the right words. On the way to Braavos his crew try to teach her their names, and before the customs men come aboard he has his elder son row her to the House of Black and White.',
+      it: 'La ragazza salita a bordo con una moneta di ferro e le parole giuste. Durante il viaggio per Braavos i marinai cercano di insegnarle i loro nomi, e prima che salgano a bordo gli uomini della dogana il capitano la fa portare in barca dal figlio maggiore fino alla Casa del Bianco e del Nero.',
+    },
+  },
+  // Brusco, the show: "The Dance of Dragons" (49), his gate.
+  bruArya49: {
+    character: 'arya-stark',
+    type: { en: 'Shellfish seller', it: 'Venditrice di molluschi' },
+    summary: {
+      en: 'A girl selling oysters at the brothel’s door. Brusco would send the girl away, until one of the women tells Brusco to let the girl in.',
+      it: 'Una ragazza che vende ostriche alla porta del bordello. Brusco vorrebbe mandare via la ragazza, finché una delle donne non gli dice di far entrare la ragazza.',
+    },
+  },
+  // Brusco, the books: Cat of the Canals (260), his gate.
+  bruArya260: {
+    character: 'arya-stark',
+    type: { en: 'Girl he takes in', it: 'Ragazza che accoglie' },
+    summary: {
+      en: 'The girl who sells his clams as Cat of the Canals. She sleeps in a bed with his daughters, and goes back to the House of Black and White at each black moon.',
+      it: 'La ragazza che vende vongole per Brusco come Cat dei Canali. Dorme in un letto con le figlie di Brusco, e a ogni luna nera torna alla Casa del Bianco e del Nero.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -2565,6 +2623,47 @@ export const season5Relationships = {
         dorne.gerArys247,
         dorne.gerAreo266,
       ],
+    },
+  ],
+  // Braavos (#1860). Books only: Arya II (248), her gate, and Cat of the
+  // Canals (260).
+  'waif': [
+    {
+      episode: 43,
+      chapter: 248,
+      source: 'chapter',
+      value: [braavos.waifArya248],
+    },
+    {
+      episode: 50,
+      chapter: 260,
+      source: 'chapter',
+      value: [braavos.waifArya260],
+    },
+  ],
+  // Books only: Arya I (232), his gate.
+  'ternesio-terys': [
+    {
+      episode: 42,
+      chapter: 232,
+      source: 'chapter',
+      value: [braavos.terArya232],
+    },
+  ],
+  // Two men under one name: the show's doorman at 49 and the books'
+  // fishmonger at 260, each in an entry of its own.
+  'brusco': [
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'episode',
+      value: [braavos.bruArya49],
+    },
+    {
+      episode: 49,
+      chapter: 260,
+      source: 'chapter',
+      value: [braavos.bruArya260],
     },
   ],
   // The Wall (#1861): Olly and Denys Mallister in the show; Xhondo, Pate,

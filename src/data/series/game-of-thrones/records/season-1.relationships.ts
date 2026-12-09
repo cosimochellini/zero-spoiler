@@ -28629,6 +28629,278 @@ const wall5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Braavos (#1860), stage 5: Arya at the House of Black and White, Jaqen in
+ * the show and Meryn Trant's journey there in the show, through season 5
+ * (episodes 41–50) and A Feast for Crows (chapters 226–271). The two media
+ * tell different stories: the show's kindly man is Jaqen, the books' is a
+ * priest with no name, who says he does not know Jaqen's name; the show's
+ * Brusco is a brothel's doorman, the books' a fishmonger; the show's
+ * Meryn comes to Braavos and dies there, the books' stays at court; the
+ * books' Arya kills Dareon. So almost every card belongs to one medium. A
+ * show entry is ordered by the chapter its episode adapts for Arya (the
+ * Game of Thrones Wiki's "In the books" lists): 232 for "The House of
+ * Black and White" (42), 248 for "High Sparrow" (43), 260 for "Unbowed,
+ * Unbent, Unbroken" (46), "Hardhome" (48) and "Mother's Mercy" (50), 336
+ * for "The Dance of Dragons" (49), and Meryn's 344, as his steps are. A
+ * book entry is ordered by the episode that adapts its chapter: 42 for
+ * Arya I (232), 43 for Arya II (248) and 50 for Cat of the Canals (260).
+ * Nothing from A Dance with Dragons is told: Arya is still blind for a
+ * book reader at 271. Facts from the Game of Thrones Wiki's season-5
+ * episode pages and A Wiki of Ice and Fire's Feast chapters 6, 22 and 34.
+ */
+const braavos5 = {
+  // Arya Stark, the show: "The House of Black and White" (42) to
+  // "Mother's Mercy" (50).
+  aryJaqen42: {
+    character: 'jaqen-hghar',
+    type: { en: 'Man who takes her in', it: 'Uomo che la accoglie' },
+    summary: {
+      en: 'The man who gave her the coin. At the temple an old man turns her away. Days later he gives back the coin she threw in the water, takes off his face to show Jaqen’s, and lets her in.',
+      it: 'L’uomo che le ha dato la moneta. Al tempio un vecchio la respinge. Giorni dopo il vecchio le restituisce la moneta che lei aveva gettato in acqua, si toglie il volto mostrando quello di Jaqen e la fa entrare.',
+    },
+  },
+  aryJaqen43: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen sets her to cleaning the temple. To become no one she throws her clothes and silver into the water, but hides Needle. Then Jaqen lets her wash the dead.',
+      it: 'Jaqen la mette a pulire il tempio. Per diventare nessuno Arya getta in acqua i vestiti e l’argento, ma nasconde Ago. Poi Jaqen le fa lavare i morti.',
+    },
+  },
+  aryJaqen46: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'In the game of faces Jaqen strikes her each time she lies. Once Arya has got a sick girl to drink from the temple’s well, Jaqen takes Arya to the Hall of Faces and tells Arya she is ready to be someone else.',
+      it: 'Nel gioco dei volti Jaqen la colpisce ogni volta che mente. Arya convince una ragazzina malata a bere dalla fonte del tempio; poi Jaqen porta Arya nella Sala dei Volti e le dice che lei è pronta a essere qualcun altro.',
+    },
+  },
+  aryJaqen48: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'As Lanna, selling shellfish in the streets, she shows Jaqen she can be someone else. Jaqen sends her to kill a man who insures ships and does not pay, and gives her a vial of poison.',
+      it: 'Nei panni di Lanna, che vende molluschi per le strade, Arya dimostra a Jaqen di saper essere qualcun altro. Jaqen la manda a uccidere un uomo che assicura le navi e non paga, e le dà una fiala di veleno.',
+    },
+  },
+  aryJaqen49: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen sent her to kill a man who insures ships. She lets that man be to follow Meryn, and lies to Jaqen that the man did not want her oysters.',
+      it: 'Jaqen l’ha mandata a uccidere un uomo che assicura le navi. Arya lascia stare quell’uomo per seguire Meryn, e a Jaqen racconta la bugia che l’uomo non voleva ostriche.',
+    },
+  },
+  aryJaqen50: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen tells her that Meryn’s life was not hers to take, drinks poison and collapses. Then Arya sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body Arya finds her own, and loses her sight.',
+      it: 'Jaqen le dice che la vita di Meryn non spettava a lei, beve un veleno e crolla a terra. Poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra trova il proprio, e perde la vista.',
+    },
+  },
+  aryMeryn49: {
+    character: 'meryn-trant',
+    type: { en: 'Name on her list', it: 'Nome nella lista' },
+    summary: {
+      en: 'A knight of the Kingsguard, one of the names she recites every day. She sees Meryn step off a boat in Braavos as Mace Tyrell’s guard, and follows Meryn to a brothel.',
+      it: 'Un cavaliere della Guardia reale, uno dei nomi che Arya ripete ogni giorno. Vede Meryn scendere da una barca a Braavos come guardia di Mace Tyrell, e segue Meryn fino a un bordello.',
+    },
+  },
+  aryBrusco49: {
+    character: 'brusco',
+    type: { en: 'Doorman', it: 'Buttafuori' },
+    summary: {
+      en: 'The doorman of the brothel Meryn visits. Brusco would turn her and her oysters away, until one of the women tells Brusco to let Arya in.',
+      it: 'Il buttafuori del bordello dove va Meryn. Brusco vorrebbe mandare via Arya e le ostriche, finché una delle donne non dice a Brusco di far entrare Arya.',
+    },
+  },
+  aryMeryn50: {
+    character: 'meryn-trant',
+    type: { en: 'Man she kills', it: 'Uomo che uccide' },
+    summary: {
+      en: 'A name on her list. Wearing the face of the sick girl who drank the temple’s water, Arya waits for Meryn in the brothel, then shows her own face, names Syrio and cuts Meryn’s throat.',
+      it: 'Un nome della lista di Arya. Con il volto della ragazzina malata a cui ha dato l’acqua del tempio, Arya aspetta Meryn nel bordello, poi mostra il proprio volto, nomina Syrio e taglia la gola a Meryn.',
+    },
+  },
+  arySyrio50: {
+    character: 'syrio-forel',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'Her sword master. Before she kills Meryn Trant, Arya reminds Meryn that he killed Syrio.',
+      it: 'Il maestro di spada di Arya. Prima di uccidere Meryn Trant, Arya rinfaccia a Meryn la morte di Syrio.',
+    },
+  },
+  // Arya Stark, the books: Arya I (232), Arya II (248) and Cat of the
+  // Canals (260).
+  aryTernesio232: {
+    character: 'ternesio-terys',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'The captain of the ship that carries her to Braavos. She wanted him to sail for the Wall. Before the customs men come aboard, Ternesio has his elder son row her to the House of Black and White.',
+      it: 'Il capitano della nave che la porta a Braavos. Arya voleva che la portasse alla Barriera. Prima che salgano a bordo gli uomini della dogana, Ternesio la fa portare in barca dal figlio maggiore fino alla Casa del Bianco e del Nero.',
+    },
+  },
+  aryJaqen232: {
+    character: 'jaqen-hghar',
+    type: { en: 'Helper', it: 'Alleato' },
+    summary: {
+      en: 'The man who gave her the coin. She came to Braavos thinking Jaqen might be from there, as Syrio was.',
+      it: 'L’uomo che le ha dato la moneta. Arya è venuta a Braavos pensando che Jaqen potesse essere di lì, come Syrio.',
+    },
+  },
+  arySyrio232: {
+    character: 'syrio-forel',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The sword master her father hired for her, who came from Braavos. She thinks of Syrio as she reaches the city.',
+      it: 'Il maestro di spada che il padre le aveva trovato, venuto da Braavos. Arya pensa a Syrio mentre arriva in città.',
+    },
+  },
+  aryWaif248: {
+    character: 'waif',
+    type: { en: 'Teacher', it: 'Maestra' },
+    summary: {
+      en: 'A girl of the temple who looks like a child but is a grown woman. They teach each other their languages, and the waif teaches Arya to read a lie on a face.',
+      it: 'Una ragazza del tempio che sembra una bambina ma è una donna adulta. Si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
+    },
+  },
+  aryJaqen248: {
+    character: 'jaqen-hghar',
+    type: { en: 'Helper', it: 'Alleato' },
+    summary: {
+      en: 'The man who gave her the coin. When she asks the old priest how to change her face as Jaqen did, the priest says that name is unknown to him, and says it takes years of prayer and study.',
+      it: 'L’uomo che le ha dato la moneta. Quando Arya chiede al vecchio sacerdote come cambiare volto come faceva Jaqen, il sacerdote dice di non conoscere quel nome, e che servono anni di preghiera e di studio.',
+    },
+  },
+  aryDareon260: {
+    character: 'dareon',
+    type: { en: 'Deserter she kills', it: 'Disertore che uccide' },
+    summary: {
+      en: 'A black brother who has deserted, singing in Braavos. At the black moon she tells the old priest that Dareon’s throat has been cut, and that Arya of House Stark killed Dareon.',
+      it: 'Un confratello dei Guardiani della notte che ha disertato e canta a Braavos. Alla luna nera Arya dice al vecchio sacerdote che Dareon è morto con la gola tagliata, e che a uccidere Dareon è stata Arya della Casa Stark.',
+    },
+  },
+  aryBrusco260: {
+    character: 'brusco',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'The fishmonger she sells clams for as Cat of the Canals. She sleeps in a bed with his daughters, and brings him the coin she earns.',
+      it: 'Il pescivendolo per cui vende vongole come Cat dei Canali. Dorme in un letto con le figlie di Brusco, e gli porta le monete che guadagna.',
+    },
+  },
+  aryWaif260: {
+    character: 'waif',
+    type: { en: 'Teacher', it: 'Maestra' },
+    summary: {
+      en: 'At the black moon Arya learns poisons from the waif and hears the waif’s story, a part of it a lie. At the old priest’s word the waif brings Arya warm milk, and the next morning Arya wakes blind.',
+      it: 'Alla luna nera Arya impara i veleni dall’Orfana e ascolta la storia dell’Orfana, in parte una bugia. Su ordine del vecchio sacerdote l’Orfana porta ad Arya del latte caldo, e la mattina dopo Arya si sveglia cieca.',
+    },
+  },
+  // Jaqen H'ghar, the show: the books' priest at the temple is not Jaqen,
+  // so his book page keeps the cards stage 4 left.
+  jaqArya42: {
+    character: 'arya-stark',
+    type: { en: 'Girl he takes in', it: 'Ragazza che accoglie' },
+    summary: {
+      en: 'The girl he got out of Harrenhal, at the temple’s door with his coin. Wearing an old man’s face he turns her away. Days later he shows her Jaqen’s face and lets her in, to become no one.',
+      it: 'La ragazza che ha fatto uscire da Harrenhal, alla porta del tempio con la moneta di Jaqen. Con il volto di un vecchio la respinge. Giorni dopo le mostra il volto di Jaqen e la fa entrare, perché diventi nessuno.',
+    },
+  },
+  jaqArya43: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The girl he sets to cleaning the temple. She cannot be no one in Arya Stark’s clothes, so she throws them and her silver into the water, but hides Needle. Then he lets her wash the dead.',
+      it: 'La ragazza che mette a pulire il tempio. Non può essere nessuno con i vestiti di Arya Stark, così li getta in acqua con l’argento, ma nasconde Ago. Poi le fa lavare i morti.',
+    },
+  },
+  jaqArya46: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'In the game of faces he strikes her each time she lies. Once Arya has got a sick girl to drink from the temple’s well, he takes Arya to the Hall of Faces: Arya is not ready to be no one, but ready to be someone else.',
+      it: 'Nel gioco dei volti la colpisce ogni volta che mente. Arya convince una ragazzina malata a bere dalla fonte del tempio; poi lui porta Arya nella Sala dei Volti: Arya non è pronta a essere nessuno, ma è pronta a essere qualcun altro.',
+    },
+  },
+  jaqArya48: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'As Lanna, selling shellfish, she shows him she can be someone else. He sends her to kill a man who insures ships and does not pay, and gives her a vial of poison.',
+      it: 'Nei panni di Lanna, che vende molluschi, Arya gli dimostra di saper essere qualcun altro. Jaqen la manda a uccidere un uomo che assicura le navi e non paga, e le dà una fiala di veleno.',
+    },
+  },
+  jaqArya49: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'She comes back without killing the man who insures ships, and says that man did not want her oysters. She promises to do it the next day.',
+      it: 'Torna senza aver ucciso l’uomo che assicura le navi, e dice che quell’uomo non voleva ostriche. Promette di farlo il giorno dopo.',
+    },
+  },
+  jaqArya50: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'She kills Meryn Trant, a life that was not hers to take. Jaqen drinks poison and collapses, then Arya sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body Arya finds her own, and loses her sight.',
+      it: 'Uccide Meryn Trant, una vita che non spettava a lei. Jaqen beve un veleno e crolla a terra, poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra trova il proprio, e perde la vista.',
+    },
+  },
+  // Meryn Trant, the show: "Sons of the Harpy" (44) and "Mother's Mercy"
+  // (50). In the books he stays at court in King's Landing, so his book
+  // page keeps its stage-4 cards.
+  merMace44: {
+    character: 'mace-tyrell',
+    type: { en: 'Lord he guards', it: 'Lord che scorta' },
+    summary: {
+      en: 'The master of coin. Cersei sends Meryn with Mace to Braavos, to guard Mace on the way to the Iron Bank.',
+      it: 'Il maestro del conio. Cersei manda Meryn a Braavos con Mace, come scorta di Mace fino alla Banca di Ferro.',
+    },
+  },
+  merCersei44: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who sends Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'La regina madre, che manda Meryn a Braavos come scorta di Mace Tyrell.',
+    },
+  },
+  merCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who sent Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'La regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
+    },
+  },
+  merArya50: {
+    character: 'arya-stark',
+    type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
+    summary: {
+      en: 'Eddard Stark’s younger daughter. In a Braavos brothel, wearing another girl’s face, Arya stabs Meryn, names Syrio and cuts Meryn’s throat.',
+      it: 'La figlia minore di Eddard Stark. In un bordello di Braavos, con il volto di un’altra ragazza, Arya pugnala Meryn, nomina Syrio e taglia la gola a Meryn.',
+    },
+  },
+  merSyrio50: {
+    character: 'syrio-forel',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Arya’s sword master, who stood in Meryn’s way with a wooden sword. Before she kills Meryn, Arya reminds Meryn that he killed Syrio.',
+      it: 'Il maestro di spada di Arya, che ha sbarrato la strada a Meryn con una spada di legno. Prima di uccidere Meryn, Arya rinfaccia a Meryn la morte di Syrio.',
+    },
+  },
+  merMace50: {
+    character: 'mace-tyrell',
+    type: { en: 'Lord he guarded', it: 'Lord che scortava' },
+    summary: {
+      en: 'The master of coin, whom Meryn guarded on the way to the Iron Bank in Braavos.',
+      it: 'Il maestro del conio, che Meryn ha scortato fino alla Banca di Ferro a Braavos.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -31898,6 +32170,120 @@ export const season1Relationships = {
         arya4.aryPolliver218,
         arya4.aryTickler218,
         arya4.aryJaqenCoin,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
+    // Stage 5 (#1860). The show: the temple (42), the cleaning (43), the
+    // game of faces (46), Lanna's task (48), Meryn in Braavos (49), and
+    // Meryn's death and her blinding (50).
+    {
+      episode: 42,
+      chapter: 232,
+      source: 'episode',
+      value: [
+        braavos5.aryJaqen42,
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 248,
+      source: 'episode',
+      value: [
+        braavos5.aryJaqen43,
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 260,
+      source: 'episode',
+      value: [
+        braavos5.aryJaqen46,
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'episode',
+      value: [
+        braavos5.aryJaqen48,
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'episode',
+      value: [
+        braavos5.aryMeryn49,
+        braavos5.aryBrusco49,
+        braavos5.aryJaqen49,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 260,
+      source: 'episode',
+      value: [
+        braavos5.aryMeryn50,
+        braavos5.aryJaqen50,
+        braavos5.arySyrio50,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    // The books: Arya I (232), the ship and the temple; Arya II (248), the
+    // waif and the old priest; Cat of the Canals (260), Brusco, Dareon and
+    // the warm milk.
+    {
+      episode: 42,
+      chapter: 232,
+      source: 'chapter',
+      value: [
+        braavos5.aryTernesio232,
+        braavos5.aryJaqen232,
+        braavos5.arySyrio232,
+        arya4.arySandor218,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 248,
+      source: 'chapter',
+      value: [
+        braavos5.aryWaif248,
+        braavos5.aryJaqen248,
+        braavos5.aryTernesio232,
+        braavos5.arySyrio232,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 260,
+      source: 'chapter',
+      value: [
+        braavos5.aryDareon260,
+        braavos5.aryBrusco260,
+        braavos5.aryWaif260,
+        braavos5.aryJaqen248,
         brotherhood3.aryCatelyn196,
       ],
     },
@@ -40636,6 +41022,33 @@ export const season1Relationships = {
         crown.merSyrio,
       ],
     },
+    // Stage 5 (#1860), the show's alone: sent to Braavos with Mace
+    // ("Sons of the Harpy", 44) and killed there ("Mother's Mercy", 50),
+    // ordered at 344 as his steps are. His last cards stay.
+    {
+      episode: 44,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos5.merMace44,
+        braavos5.merCersei44,
+        kingsLanding4.merJoffreyDead,
+        crown.merSansa,
+        crown.merArya,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos5.merArya50,
+        braavos5.merSyrio50,
+        braavos5.merMace50,
+        braavos5.merCersei50,
+        kingsLanding4.merJoffreyDead,
+      ],
+    },
   ],
   // Boros and Mandon open in the show at episode 19, Arys never: their
   // stage-1 links are the books'.
@@ -42181,6 +42594,44 @@ export const season1Relationships = {
         riverlands2.jaqRorgeFree,
         riverlands2.jaqBiterFree,
       ],
+    },
+    // Stage 5 (#1860), the show's alone: the kindly man at the temple is
+    // Jaqen in the show, a nameless priest in the books.
+    {
+      episode: 42,
+      chapter: 232,
+      source: 'episode',
+      value: [braavos5.jaqArya42, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 43,
+      chapter: 248,
+      source: 'episode',
+      value: [braavos5.jaqArya43, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 46,
+      chapter: 260,
+      source: 'episode',
+      value: [braavos5.jaqArya46, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'episode',
+      value: [braavos5.jaqArya48, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'episode',
+      value: [braavos5.jaqArya49, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 50,
+      chapter: 260,
+      source: 'episode',
+      value: [braavos5.jaqArya50, riverlands2.jaqGendry, riverlands2.jaqHotPie],
     },
   ],
   // Books only (#1457).
