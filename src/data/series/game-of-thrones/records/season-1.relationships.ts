@@ -27252,7 +27252,7 @@ const braavos5 = {
     character: 'syrio-forel',
     type: { en: 'Teacher', it: 'Maestro' },
     summary: {
-      en: 'The swordmaster her father hired for her, who came from Braavos. She thinks of Syrio as she reaches the city.',
+      en: 'The sword master her father hired for her, who came from Braavos. She thinks of Syrio as she reaches the city.',
       it: 'Il maestro di spada che il padre le aveva trovato, venuto da Braavos. Arya pensa a Syrio mentre arriva in città.',
     },
   },
@@ -27297,7 +27297,7 @@ const braavos5 = {
     },
   },
   // Jaqen H'ghar, the show: the books' priest at the temple is not Jaqen,
-  // so his book page keeps its stage-2 cards.
+  // so his book page keeps the cards stage 4 left.
   jaqArya42: {
     character: 'arya-stark',
     type: { en: 'Girl he takes in', it: 'Ragazza che accoglie' },
