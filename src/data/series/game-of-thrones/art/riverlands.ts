@@ -1025,25 +1025,31 @@ const STEEL_GREAVES: Stroke[] = [
 
 /**
  * Hyle Hunt: the arms his white surcoat bears, a brown deer bound and slung
- * on a pole, hanging by its four legs with its head down. He wears the
- * surcoat at the gates of Maidenpool in Brienne III (chapter 240), where he
- * opens, and A Wiki of Ice and Fire gives the arms of House Hunt from the
- * same chapter. The books' alone. The deer is the accent; its far flank is
- * hatched. The white field is not drawn.
+ * on a pole: its four slender legs bent at the knee and hock and tied at
+ * the hooves to the pole, its body hanging belly up, its neck hanging down
+ * at the left with the head at the bottom and the ears spread from it, and
+ * a short tail up from the rump. No antlers: the arms give "a brown deer".
+ * He wears the surcoat at the gates of Maidenpool in Brienne III (chapter
+ * 240), where he opens, and A Wiki of Ice and Fire gives the arms of House
+ * Hunt from the same chapter. The books' alone. The deer is the accent; its
+ * far flank is hatched. The white field is not drawn.
  */
 const SLUNG_DEER: Stroke[] = [
-  { d: `M18 54 H142 ${circle(16, 54, 2)} ${circle(144, 54, 2)}` },
+  { d: `M16 54 H144 ${circle(14, 54, 2)} ${circle(146, 54, 2)}` },
   {
-    d: 'M58 92 Q80 86 106 90 Q118 92 116 104 Q112 112 104 112 L104 134 L100 134 L98 114 L92 114 L90 134 L86 134 L84 114 Q72 116 64 112 L62 134 L58 134 L56 110 L52 134 L48 134 L50 106 Q48 100 50 94 L44 76 L34 74 Q30 70 36 66 L44 64 L42 54 L47 62 L50 52 L51 64 Z',
+    d: 'M62 84 Q84 90 104 82 L110 80 Q120 82 116 88 Q104 116 80 116 Q66 114 62 98 Q58 108 58 128 Q60 138 56 148 Q54 152 50 150 Q42 140 44 128 Q46 104 54 88 Z',
     role: 'accent',
-    transform: 'translate(0 188) scale(1 -1)',
   },
   {
-    d: 'M47 52 L51 57 M55 52 L59 57 M84 52 L88 57 M100 52 L104 57',
+    d: 'M56 87 L50 70 L52 58 M63 86 L58 70 L58 58 M104 82 L110 70 L106 58 M110 81 L116 68 L112 58',
+  },
+  {
+    d: 'M50 58 h4 l-2 -3 Z M56 58 h4 l-2 -3 Z M104 58 h4 l-2 -3 Z M110 58 h4 l-2 -3 Z',
     role: 'soft',
   },
-  { d: 'M74 80 Q78 90 76 98', role: 'soft' },
-  { d: 'M98 82 l6 -3 M104 90 l6 -3', role: 'ambient' },
+  { d: 'M46 130 L32 122 L42 136 M56 130 L70 122 L60 136' },
+  { d: 'M117 84 l5 -6', role: 'soft' },
+  { d: 'M88 104 l6 -3 M96 98 l6 -3', role: 'ambient' },
   shadow(80, 160, 36),
 ]
 
@@ -1105,31 +1111,31 @@ const LION_STANDARD: Stroke[] = [
 ]
 
 /**
- * Daven Lannister: his gilded ringmail laid out on his fox-fur cloak, the
- * fur along the cloak's near edge. A Wiki of Ice and Fire gives him the
- * gilded ringmail, a helm and the fox-fur cloak in Jaime V (chapter 259),
- * where he opens in the camps before Riverrun. The books' alone. The helm
- * is left out: a plain helm says nobody. The mail's hem is the accent, for
- * the gilt; its rings are hatched on the side that turns away, and so is
- * the cloak's far edge.
+ * Daven Lannister: his gilded ringmail, a long-sleeved hauberk with a split
+ * skirt, laid out on his fox-fur cloak, the fur in tufts along the cloak's
+ * near edge. A Wiki of Ice and Fire gives him the gilded ringmail, a helm
+ * and the fox-fur cloak in Jaime V (chapter 259), where he opens in the
+ * camps before Riverrun. The books' alone. The helm is left out: a plain
+ * helm says nobody. The rings are drawn as rows of links across the body
+ * and the sleeves; the hem is the accent, for the gilt.
  */
 const MAIL_ON_FUR: Stroke[] = [
-  { d: 'M14 140 L40 100 H146 L128 144 Z' },
+  { d: 'M10 150 Q16 132 36 130 H124 Q144 132 150 150 Z' },
   {
-    d: 'M14 140 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4',
+    d: 'M12 154 q2 -6 6 -4 M22 155 q2 -6 6 -4 M32 156 q2 -6 6 -4 M42 156 q2 -6 6 -4 M110 156 q2 -6 6 -4 M120 156 q2 -6 6 -4 M130 155 q2 -6 6 -4 M140 154 q2 -6 6 -4',
     role: 'soft',
   },
+  { d: 'M136 138 l5 -3', role: 'ambient' },
   {
-    d: 'M60 104 Q84 98 108 104 L132 116 L126 126 L108 118 L104 136 Q82 142 58 136 L52 118 L32 124 L36 114 Z',
+    d: 'M64 62 Q80 56 96 62 L136 82 L130 98 L104 86 L106 140 L82 144 L82 130 L78 130 L78 144 L54 140 L56 86 L30 98 L24 82 Z',
   },
-  { d: 'M58 136 Q82 142 104 136', role: 'accent' },
-  { d: 'M72 104 Q84 110 96 104', role: 'soft' },
+  { d: 'M68 62 Q80 72 92 62', role: 'soft' },
   {
-    d: 'M84 114 q4 3 8 0 t8 0 M76 124 q4 3 8 0 t8 0 t8 0 M70 132 q4 3 8 0 t8 0',
+    d: 'M56 92 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M61 104 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M56 116 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M61 128 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M30 90 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M110 90 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0',
     role: 'ambient',
   },
-  { d: 'M134 108 l5 -3 M130 120 l5 -3 M126 132 l5 -3', role: 'ambient' },
-  shadow(80, 152, 64),
+  { d: 'M54 140 L78 144 M82 144 L106 140', role: 'accent' },
+  shadow(80, 162, 70),
 ]
 
 /** The first season's Riverlands and kingsroad cast (#1057), keyed by record id. */

@@ -855,12 +855,11 @@ const LOOKS = {
     strokes: 12,
     accent: { d: 'M50 40 L126 30 Q140 68 124 106 L62 114 Q44 80 50 40 Z' },
   },
-  // The Hunt deer, slung on its pole, drawn standing and turned over.
+  // The Hunt deer, slung on its pole by its four legs, head down.
   'slung deer': {
-    strokes: 6,
+    strokes: 8,
     accent: {
-      d: 'M58 92 Q80 86 106 90 Q118 92 116 104 Q112 112 104 112 L104 134 L100 134 L98 114 L92 114 L90 134 L86 134 L84 114 Q72 116 64 112 L62 134 L58 134 L56 110 L52 134 L48 134 L50 106 Q48 100 50 94 L44 76 L34 74 Q30 70 36 66 L44 64 L42 54 L47 62 L50 52 L51 64 Z',
-      transform: 'translate(0 188) scale(1 -1)',
+      d: 'M62 84 Q84 90 104 82 L110 80 Q120 82 116 88 Q104 116 80 116 Q66 114 62 98 Q58 108 58 128 Q60 138 56 148 Q54 152 50 150 Q42 140 44 128 Q46 104 54 88 Z',
     },
   },
   // Nimble Dick's doublet, the torn patch of the badge in the accent.
@@ -891,7 +890,10 @@ const LOOKS = {
     accent: { d: 'M79 150 a9 9 0 1 0 18 0 a9 9 0 1 0 -18 0 M88 141 V159' },
   },
   // Daven's gilded ringmail on his fox-fur cloak, the mail's hem in the accent.
-  'mail on fur': { strokes: 8, accent: { d: 'M58 136 Q82 142 104 136' } },
+  'mail on fur': {
+    strokes: 8,
+    accent: { d: 'M54 140 L78 144 M82 144 L106 140' },
+  },
 }
 
 type Look = keyof typeof LOOKS
