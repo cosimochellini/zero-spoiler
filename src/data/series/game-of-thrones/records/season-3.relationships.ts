@@ -3885,7 +3885,7 @@ const winterfell5 = {
     character: 'theon-greyjoy',
     type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
     summary: {
-      en: 'Reek, whom she shows Sansa asleep in a kennel.',
+      en: 'Reek, whom Myranda shows Sansa asleep in a kennel.',
       it: 'Reek, che Myranda mostra a Sansa mentre dorme in un canile.',
     },
   },
@@ -3909,8 +3909,8 @@ const winterfell5 = {
     character: 'theon-greyjoy',
     type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
     summary: {
-      en: 'Reek, who spoils her shot at Sansa and throws Myranda from the walls to her death.',
-      it: 'Reek, che le fa mancare il tiro contro Sansa e getta Myranda dalle mura, uccidendola.',
+      en: 'Reek, who spoils Myranda’s shot at Sansa and throws Myranda from the walls to her death.',
+      it: 'Reek, che fa mancare a Myranda il tiro contro Sansa e getta Myranda dalle mura, uccidendola.',
     },
   },
 } satisfies Record<string, Relationship>

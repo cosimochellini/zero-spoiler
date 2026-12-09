@@ -7311,7 +7311,7 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Betrothed', it: 'Promessa sposa' },
     summary: {
-      en: 'The Stark girl Petyr brings to Winterfell for him to marry.',
+      en: 'The Stark girl Petyr brings to Winterfell for Ramsay to marry.',
       it: 'La ragazza Stark che Petyr porta a Grande Inverno perché Ramsay la sposi.',
     },
   },
@@ -7343,8 +7343,8 @@ const winterfell5 = {
     character: 'myranda',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'His lover, jealous of Sansa: he once promised to marry Myranda. When she says she might marry too, he tells her she is his and warns her not to bore him.',
-      it: 'La sua amante, gelosa di Sansa: lui un tempo aveva promesso di sposare Myranda. Quando lei dice che potrebbe sposarsi anche lei, lui le dice che gli appartiene e la avverte di non annoiarlo.',
+      en: 'His lover, jealous of Sansa: Ramsay once promised to marry Myranda. When Myranda says she might marry too, Ramsay tells her she is his and warns her not to bore him.',
+      it: 'La sua amante, gelosa di Sansa: Ramsay un tempo aveva promesso di sposare Myranda. Quando Myranda dice che potrebbe sposarsi anche lei, Ramsay le dice che gli appartiene e la avverte di non annoiarlo.',
     },
   },
   ramTheon45: {
@@ -7367,8 +7367,8 @@ const winterfell5 = {
     character: 'roose-bolton',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'His father, who tells him how he was born, and asks Ramsay’s help against Stannis.',
-      it: 'Suo padre, che gli racconta come è nato e gli chiede aiuto contro Stannis.',
+      en: 'His father, who tells Ramsay how Ramsay was born, and asks for Ramsay’s help against Stannis.',
+      it: 'Suo padre, che racconta a Ramsay come è nato Ramsay e gli chiede aiuto contro Stannis.',
     },
   },
   ramSansa45: {
@@ -7399,8 +7399,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'His wife, kept locked in her room. On the walls he shows her the flayed old woman who promised her help, and tells her Reek told him everything. She reminds him of Walda’s child.',
-      it: 'Sua moglie, tenuta chiusa in camera. Sulle mura le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto, e le dice che Reek gli ha raccontato tutto. Lei gli ricorda il bambino di Walda.',
+      en: 'His wife, kept locked in her room. On the walls he shows her the flayed old woman who promised her help, and tells her Reek told him everything. She reminds Ramsay of Walda’s child.',
+      it: 'Sua moglie, tenuta chiusa in camera. Sulle mura le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto, e le dice che Reek gli ha raccontato tutto. Lei ricorda a Ramsay il bambino di Walda.',
     },
   },
   ramTheon47: {
@@ -7519,8 +7519,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
     summary: {
-      en: 'Catelyn’s elder daughter, held by the Boltons. Through an old servant loyal to the Starks, Brienne tells Sansa to light a candle in a tower if she needs help.',
-      it: 'La figlia maggiore di Catelyn, nelle mani dei Bolton. Tramite una vecchia serva fedele agli Stark, Brienne fa sapere a Sansa di accendere una candela in una torre se avrà bisogno di aiuto.',
+      en: 'Catelyn’s elder daughter, held by the Boltons. Through an old servant loyal to the Starks, Brienne tells Sansa to light a candle in a tower if Sansa needs help.',
+      it: 'La figlia maggiore di Catelyn, nelle mani dei Bolton. Tramite una vecchia serva fedele agli Stark, Brienne fa sapere a Sansa di accendere una candela in una torre in caso di bisogno.',
     },
   },
   briPodrick45: {

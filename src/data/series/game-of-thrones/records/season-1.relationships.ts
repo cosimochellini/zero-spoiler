@@ -26145,8 +26145,8 @@ const winterfell5 = {
       it: 'Spada giurata che respinge',
     },
     summary: {
-      en: 'Her mother’s sworn sword, who finds her at an inn and swears to serve her. Sansa turns Brienne away, and Brienne escapes Petyr’s men.',
-      it: 'La spada giurata di sua madre, che la trova in una locanda e giura di servirla. Sansa respinge Brienne, che sfugge agli uomini di Petyr.',
+      en: 'Catelyn’s sworn sword, who finds Sansa at an inn and swears to serve her. Sansa turns Brienne away, and Brienne escapes Petyr’s men.',
+      it: 'La spada giurata di Catelyn, che trova Sansa in una locanda e giura di servirla. Sansa respinge Brienne, che sfugge agli uomini di Petyr.',
     },
   },
   sanPetyr43: {
@@ -26177,8 +26177,8 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Protector', it: 'Protettore' },
     summary: {
-      en: 'Her protector, who finds her in the crypts and leaves for King’s Landing at Cersei’s summons. He tells her Stannis will likely take Winterfell and make her ruler of the North; if not, as Ramsay’s wife she can work against the Boltons from within. He kisses her before he goes.',
-      it: 'Il suo protettore, che la trova nelle cripte e parte per Approdo del Re su convocazione di Cersei. Le dice che probabilmente Stannis prenderà Grande Inverno e farà di lei la signora del Nord; altrimenti, come moglie di Ramsay, potrà lavorare contro i Bolton dall’interno. Prima di partire la bacia.',
+      en: 'Her protector, who finds her in the crypts and leaves for King’s Landing at Cersei’s summons. He tells her Stannis will likely take Winterfell and make her ruler of the North; if not, as Ramsay’s wife she can work against the Boltons from within. Petyr kisses her before he leaves.',
+      it: 'Il suo protettore, che la trova nelle cripte e parte per Approdo del Re su convocazione di Cersei. Le dice che probabilmente Stannis prenderà Grande Inverno e farà di lei la signora del Nord; altrimenti, come moglie di Ramsay, potrà lavorare contro i Bolton dall’interno. Prima di partire Petyr la bacia.',
     },
   },
   sanStannis44: {
@@ -26201,8 +26201,8 @@ const winterfell5 = {
     character: 'theon-greyjoy',
     type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
     summary: {
-      en: 'Theon, who grew up at Winterfell, now Ramsay’s servant Reek. Myranda leads her to the kennels, where he will not answer to his name.',
-      it: 'Theon, cresciuto a Grande Inverno, ora Reek, il servo di Ramsay. Myranda la porta ai canili, dove lui non risponde al proprio nome.',
+      en: 'Theon, who grew up at Winterfell, now Ramsay’s servant Reek. Myranda leads her to the kennels, where Theon will not answer to his name.',
+      it: 'Theon, cresciuto a Grande Inverno, ora Reek, il servo di Ramsay. Myranda la porta ai canili, dove Theon non risponde al proprio nome.',
     },
   },
   sanMyranda45: {
@@ -26241,8 +26241,8 @@ const winterfell5 = {
     character: 'theon-greyjoy',
     type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
     summary: {
-      en: 'Ramsay’s servant Reek. She refuses his arm, but he gives her away at the wedding, and Ramsay makes him stay on the wedding night.',
-      it: 'Reek, il servo di Ramsay. Lei rifiuta di prendergli il braccio, ma è lui ad accompagnarla all’altare, e Ramsay lo costringe a restare la prima notte di nozze.',
+      en: 'Ramsay’s servant Reek. She refuses Reek’s arm, but Reek gives her away at the wedding, and Ramsay makes him stay on the wedding night.',
+      it: 'Reek, il servo di Ramsay. Lei rifiuta il braccio di Reek, ma è Reek ad accompagnarla all’altare, e Ramsay lo costringe a restare la prima notte di nozze.',
     },
   },
   sanMyranda46: {
@@ -26273,8 +26273,8 @@ const winterfell5 = {
     character: 'theon-greyjoy',
     type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
     summary: {
-      en: 'Ramsay’s servant Reek, who brings her food. She calls him by his true name and makes him promise to light a candle in a tower, the signal for her allies; he takes the candle to Ramsay instead.',
-      it: 'Reek, il servo di Ramsay, che le porta da mangiare. Lei lo chiama con il suo vero nome e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; lui invece porta la candela a Ramsay.',
+      en: 'Ramsay’s servant Reek, who brings her food. She calls Reek by his true name and makes him promise to light a candle in a tower, the signal for her allies; Reek takes the candle to Ramsay instead.',
+      it: 'Reek, il servo di Ramsay, che le porta da mangiare. Lei chiama Reek con il suo vero nome e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; Reek invece porta la candela a Ramsay.',
     },
   },
   sanWalda47: {
@@ -26289,15 +26289,15 @@ const winterfell5 = {
     character: 'theon-greyjoy',
     type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
     summary: {
-      en: 'Ramsay’s servant Reek. He tells her Ramsay broke him after he tried to escape, and that the boys he killed were two farm boys, not Bran and Rickon.',
-      it: 'Reek, il servo di Ramsay. Le dice che Ramsay lo ha spezzato dopo un tentativo di fuga, e che i ragazzi che ha ucciso erano due figli di contadini, non Bran e Rickon.',
+      en: 'Ramsay’s servant Reek. Reek tells her that Ramsay broke him after a failed escape, and that the boys Reek killed at Winterfell were two farm boys, not Bran and Rickon.',
+      it: 'Reek, il servo di Ramsay. Reek le dice che Ramsay lo ha spezzato dopo un tentativo di fuga, e che i ragazzi uccisi da Reek a Grande Inverno erano due figli di contadini, non Bran e Rickon.',
     },
   },
   sanBran48: {
     character: 'bran-stark',
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
-      en: 'Her younger brother, whom she believed dead. Theon tells her the boys he killed at Winterfell were not Bran and Rickon.',
+      en: 'Her younger brother, whom she believed dead. Theon tells her that the boys killed at Winterfell were not Bran and Rickon.',
       it: 'Il fratello minore, che credeva morto. Theon le dice che i ragazzi uccisi a Grande Inverno non erano Bran e Rickon.',
     },
   },
@@ -26401,8 +26401,8 @@ const winterfell5 = {
     character: 'robin-arryn',
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
-      en: 'Her young cousin, who says he still hears the singer at night. She tells him, on Petyr’s word, that Marillion is dead.',
-      it: 'Il cugino piccolo, che dice di sentire ancora il cantore di notte. Lei gli assicura, sulla parola di Petyr, che Marillion è morto.',
+      en: 'Her young cousin, who says he still hears the singer at night. She tells Robert, on Petyr’s word, that Marillion is dead.',
+      it: 'Il cugino piccolo, che dice di sentire ancora il cantore di notte. Lei assicura a Robert, sulla parola di Petyr, che Marillion è morto.',
     },
   },
   sanMarillion249: {
@@ -26449,8 +26449,8 @@ const winterfell5 = {
     character: 'jon-snow',
     type: { en: 'Half-brother', it: 'Fratellastro' },
     summary: {
-      en: 'Her half-brother, now Lord Commander of the Night’s Watch, as Lord Nestor’s daughter tells her on the way down. She thinks it would be sweet to see him again.',
-      it: 'Il fratellastro, ora Lord Comandante dei Guardiani della notte, come le racconta la figlia di lord Nestor durante la discesa. Pensa che sarebbe bello rivederlo.',
+      en: 'Her half-brother, now Lord Commander of the Night’s Watch, as Lord Nestor’s daughter tells her on the way down. Sansa thinks it would be sweet to see him again.',
+      it: 'Il fratellastro, ora Lord Comandante dei Guardiani della notte, come le racconta la figlia di lord Nestor durante la discesa. Sansa pensa che sarebbe bello rivederlo.',
     },
   },
   petSansa41: {
@@ -26473,8 +26473,8 @@ const winterfell5 = {
     character: 'yohn-royce',
     type: { en: 'Lord of the Vale', it: 'Lord della Valle' },
     summary: {
-      en: 'Lord Royce of Runestone, who takes Robin as his ward. Petyr tells him he is taking Sansa to the Fingers.',
-      it: 'Lord Royce di Runestone, che prende Robin come pupillo. Petyr gli dice che porterà Sansa alle Dita.',
+      en: 'Lord Royce of Runestone, who takes Robin as his ward. Petyr tells Yohn that Sansa is going with Petyr to the Fingers.',
+      it: 'Lord Royce di Runestone, che prende Robin come pupillo. Petyr dice a Yohn che Sansa andrà con Petyr alle Dita.',
     },
   },
   petSansa42: {
@@ -26489,7 +26489,7 @@ const winterfell5 = {
     character: 'brienne-of-tarth',
     type: { en: 'Sworn sword', it: 'Spada giurata' },
     summary: {
-      en: 'Catelyn’s sworn sword, who finds them at an inn and swears to serve Sansa. He points out that Brienne was accused of Renly’s murder.',
+      en: 'Catelyn’s sworn sword, who finds them at an inn and swears to serve Sansa. Petyr points out that Brienne was accused of Renly’s murder.',
       it: 'La spada giurata di Catelyn, che li trova in una locanda e giura di servire Sansa. Petyr fa notare che Brienne è stata accusata dell’omicidio di Renly.',
     },
   },
@@ -26521,8 +26521,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Stark girl', it: 'Ragazza Stark' },
     summary: {
-      en: 'The Stark girl he leaves at Winterfell. In the crypts he tells her Stannis will likely take the castle and make her ruler of the North; if not, as Ramsay’s wife she can work against the Boltons from within. He kisses her and rides for King’s Landing.',
-      it: 'La ragazza Stark che lascia a Grande Inverno. Nelle cripte le dice che probabilmente Stannis prenderà il castello e farà di lei la signora del Nord; altrimenti, come moglie di Ramsay, potrà lavorare contro i Bolton dall’interno. La bacia e parte per Approdo del Re.',
+      en: 'The Stark girl he leaves at Winterfell. In the crypts he tells her Stannis will likely take the castle and make her ruler of the North; if not, as Ramsay’s wife she can work against the Boltons from within. Petyr kisses her and rides for King’s Landing.',
+      it: 'La ragazza Stark che lascia a Grande Inverno. Nelle cripte le dice che probabilmente Stannis prenderà il castello e farà di lei la signora del Nord; altrimenti, come moglie di Ramsay, potrà lavorare contro i Bolton dall’interno. Petyr la bacia e parte per Approdo del Re.',
     },
   },
   petCersei44: {
@@ -26545,16 +26545,16 @@ const winterfell5 = {
     character: 'cersei-lannister',
     type: { en: 'King’s mother', it: 'Madre del re' },
     summary: {
-      en: 'The king’s mother, who summoned him. He tells her the Boltons mean to wed Sansa to Ramsay, without saying he arranged the match, offers the knights of the Vale against the winner in the North, and asks to be named Warden of the North.',
-      it: 'La madre del re, che lo ha convocato. Lui le dice che i Bolton vogliono dare Sansa in sposa a Ramsay, senza dire di aver combinato lui il matrimonio, le offre i cavalieri della Valle contro il vincitore al Nord e chiede di essere nominato Protettore del Nord.',
+      en: 'The king’s mother, who summoned him. Petyr tells her the Boltons mean to wed Sansa to Ramsay, without saying that the match is his own doing, offers the knights of the Vale against the winner in the North, and asks to be named Warden of the North.',
+      it: 'La madre del re, che lo ha convocato. Petyr le dice che i Bolton vogliono dare Sansa in sposa a Ramsay, senza dire di aver combinato lui il matrimonio, le offre i cavalieri della Valle contro il vincitore al Nord e chiede di essere nominato Protettore del Nord.',
     },
   },
   petLancel46: {
     character: 'lancel-lannister',
     type: { en: 'Sparrow', it: 'Passero' },
     summary: {
-      en: 'A Lannister knight of the Faith Militant, who warns him the new King’s Landing will not stand for his brothels.',
-      it: 'Un cavaliere Lannister del Credo Militante, che lo avverte che la nuova Approdo del Re non tollererà i suoi bordelli.',
+      en: 'A Lannister knight of the Faith Militant, who warns him the new King’s Landing will not stand for Petyr’s brothels.',
+      it: 'Un cavaliere Lannister del Credo Militante, che lo avverte che la nuova Approdo del Re non tollererà i bordelli di Petyr.',
     },
   },
   petSansa46: {
@@ -26593,8 +26593,8 @@ const winterfell5 = {
     character: 'nestor-royce',
     type: { en: 'High Steward', it: 'Alto attendente' },
     summary: {
-      en: 'The High Steward of the Vale, who believes the confession and warns Petyr that Yohn Royce is gathering lords against him. Petyr grants Nestor and his heirs the Gates of the Moon.',
-      it: 'L’Alto attendente della Valle, che crede alla confessione e avverte Petyr che Yohn Royce sta radunando dei lord contro di lui. Petyr concede a Nestor e ai suoi eredi le Porte della Luna.',
+      en: 'The High Steward of the Vale, who believes the confession and warns Petyr that Yohn Royce is gathering lords against Petyr. Petyr grants Nestor and his heirs the Gates of the Moon.',
+      it: 'L’Alto attendente della Valle, che crede alla confessione e avverte Petyr che Yohn Royce sta radunando dei lord contro Petyr. Petyr concede a Nestor e ai suoi eredi le Porte della Luna.',
     },
   },
   petLothor236: {
@@ -26641,15 +26641,15 @@ const winterfell5 = {
     character: 'anya-waynwood',
     type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
     summary: {
-      en: 'The lady of Ironoaks, one of the Lords Declarant. Petyr asks her to send him Harrold Hardyng as his ward, and the lords scorn the request; she gives Petyr his year.',
-      it: 'La lady di Ironoaks, una dei lord dichiaranti. Petyr le chiede di mandargli Harrold Hardyng come pupillo, e i lord respingono la richiesta con disprezzo; lei concede a Petyr il suo anno.',
+      en: 'The lady of Ironoaks, one of the Lords Declarant. Petyr asks her to send Harrold Hardyng to the Eyrie as Petyr’s ward, and the lords scorn the request; she gives Petyr his year.',
+      it: 'La lady di Ironoaks, una dei lord dichiaranti. Petyr le chiede di mandare Harrold Hardyng al Nido dell’Aquila come pupillo di Petyr, e i lord respingono la richiesta con disprezzo; lei concede a Petyr il suo anno.',
     },
   },
   petLothor249: {
     character: 'lothor-brune',
     type: { en: 'Knight', it: 'Cavaliere' },
     summary: {
-      en: 'His knight, who stands at the door of Petyr’s solar during the parley and reaches for his sword when Ser Lyn draws.',
+      en: 'His knight, who stands at the door of Petyr’s solar during the parley. When Ser Lyn draws, Lothor reaches for his own sword.',
       it: 'Il suo cavaliere, che durante il colloquio sta alla porta delle stanze di Petyr e mette mano alla spada quando ser Lyn sguaina la sua.',
     },
   },
@@ -26713,8 +26713,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
     summary: {
-      en: 'Eddard’s daughter, who finds him in a kennel and calls him Theon; he tells her she should not be there. At dinner Ramsay makes him apologise to her for killing Bran and Rickon.',
-      it: 'La figlia di Eddard, che lo trova in un canile e lo chiama Theon; lui le dice che non dovrebbe essere lì. A cena Ramsay lo costringe a chiederle scusa per aver ucciso Bran e Rickon.',
+      en: 'Eddard’s daughter, who finds Theon in a kennel and calls him by his name. Theon tells her she should not be there. At dinner Ramsay makes Theon apologise to her for killing Bran and Rickon.',
+      it: 'La figlia di Eddard, che trova Theon in un canile e lo chiama per nome. Theon le dice che non dovrebbe essere lì. A cena Ramsay costringe Theon a chiederle scusa per aver ucciso Bran e Rickon.',
     },
   },
   theRamsay45: {
@@ -26737,8 +26737,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
     summary: {
-      en: 'Eddard’s daughter, who refuses his arm. He gives her away to Ramsay in the godswood, and Ramsay makes him watch their wedding night.',
-      it: 'La figlia di Eddard, che rifiuta di prendergli il braccio. Lui la accompagna all’altare e la consegna a Ramsay nel parco degli dei, e Ramsay lo costringe a guardare la prima notte di nozze.',
+      en: 'Eddard’s daughter, who refuses Theon’s arm. Theon gives her away to Ramsay in the godswood, and Ramsay makes him watch their wedding night.',
+      it: 'La figlia di Eddard, che rifiuta il braccio di Theon. Theon la accompagna all’altare e la consegna a Ramsay nel parco degli dei, e Ramsay lo costringe a guardare la prima notte di nozze.',
     },
   },
   theRamsay46: {
@@ -26753,8 +26753,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
     summary: {
-      en: 'Ramsay’s wife, locked in her room. She calls him by his true name and makes him promise to light a candle in a tower, the signal for her allies; he takes the candle to Ramsay.',
-      it: 'La moglie di Ramsay, rinchiusa in camera. Lo chiama con il suo vero nome e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; lui porta la candela a Ramsay.',
+      en: 'Ramsay’s wife, locked in her room. She calls Theon by his true name and makes him promise to light a candle in a tower, the signal for her allies; Theon takes the candle to Ramsay.',
+      it: 'La moglie di Ramsay, rinchiusa in camera. Chiama Theon con il suo vero nome e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; Theon porta la candela a Ramsay.',
     },
   },
   theRamsay47: {
@@ -26769,8 +26769,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
     summary: {
-      en: 'Ramsay’s wife. He tells her Ramsay broke him after he tried to escape, and that the boys he killed were two farm boys, not Bran and Rickon.',
-      it: 'La moglie di Ramsay. Lui le dice che Ramsay lo ha spezzato dopo un tentativo di fuga, e che i ragazzi che ha ucciso erano due figli di contadini, non Bran e Rickon.',
+      en: 'Ramsay’s wife. Theon tells her that Ramsay broke him after a failed escape, and that the boys Theon killed at Winterfell were two farm boys, not Bran and Rickon.',
+      it: 'La moglie di Ramsay. Theon le dice che Ramsay lo ha spezzato dopo un tentativo di fuga, e che i ragazzi uccisi da Theon a Grande Inverno erano due figli di contadini, non Bran e Rickon.',
     },
   },
   theMyranda50: {
@@ -26785,8 +26785,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
     summary: {
-      en: 'Ramsay’s wife. He saves her from Myranda, and with Ramsay riding back from the battle, they leap from the walls of Winterfell together.',
-      it: 'La moglie di Ramsay. Lui la salva da Myranda e, mentre Ramsay torna dalla battaglia, saltano insieme dalle mura di Grande Inverno.',
+      en: 'Ramsay’s wife. Theon saves her from Myranda, and with Ramsay riding back from the battle, Theon and Sansa leap from the walls of Winterfell together.',
+      it: 'La moglie di Ramsay. Theon la salva da Myranda e, mentre Ramsay torna dalla battaglia, Theon e Sansa saltano insieme dalle mura di Grande Inverno.',
     },
   },
   theRamsay50: {
@@ -26817,8 +26817,8 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Littlefinger, who brings Sansa to Winterfell. Roose doubts his reasons for turning on the Lannisters and demands to read every letter Petyr sends to King’s Landing.',
-      it: 'Ditocorto, che porta Sansa a Grande Inverno. Roose dubita delle ragioni per cui ha voltato le spalle ai Lannister e pretende di leggere ogni lettera che Petyr manda ad Approdo del Re.',
+      en: 'Littlefinger, who brings Sansa to Winterfell. Roose doubts Petyr’s reasons for turning on the Lannisters and demands to read every letter Petyr sends to King’s Landing.',
+      it: 'Ditocorto, che porta Sansa a Grande Inverno. Roose dubita delle ragioni per cui Petyr ha voltato le spalle ai Lannister e pretende di leggere ogni lettera che Petyr manda ad Approdo del Re.',
     },
   },
   rooTheon43: {
@@ -26841,16 +26841,16 @@ const winterfell5 = {
     character: 'ramsay-snow',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'His son, who fears the child will cost him the North. Roose tells him how he was born, and asks his help against Stannis.',
-      it: 'Suo figlio, che teme di perdere il Nord a causa del bambino. Roose gli racconta come è nato e gli chiede aiuto contro Stannis.',
+      en: 'His son, who fears the child will cost him the North. Roose tells Ramsay how Ramsay was born, and asks for Ramsay’s help against Stannis.',
+      it: 'Suo figlio, che teme di perdere il Nord a causa del bambino. Roose racconta a Ramsay come è nato Ramsay e gli chiede aiuto contro Stannis.',
     },
   },
   rooStannis45: {
     character: 'stannis-baratheon',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'The claimant with an army at Castle Black. His road to the Iron Throne runs through Winterfell, Roose tells Ramsay.',
-      it: 'Il pretendente con un esercito a Castello Nero. La sua strada verso il Trono di Spade passa per Grande Inverno, dice Roose a Ramsay.',
+      en: 'The claimant with an army at Castle Black. Stannis’s road to the Iron Throne runs through Winterfell, Roose tells Ramsay.',
+      it: 'Il pretendente con un esercito a Castello Nero. La strada di Stannis verso il Trono di Spade passa per Grande Inverno, dice Roose a Ramsay.',
     },
   },
   rooSansa45: {
@@ -27041,8 +27041,8 @@ const winterfell5 = {
     character: 'marillion',
     type: { en: 'Singer', it: 'Cantore' },
     summary: {
-      en: 'The singer who confessed to Lady Lysa’s murder. Sansa tells him Marillion is dead, but he still hears the singing at night.',
-      it: 'Il cantore che ha confessato l’omicidio di lady Lysa. Sansa gli assicura che Marillion è morto, ma lui di notte sente ancora cantare.',
+      en: 'The singer who confessed to Lady Lysa’s murder. Sansa tells Robert that Marillion is dead, but the boy still hears the singing at night.',
+      it: 'Il cantore che ha confessato l’omicidio di lady Lysa. Sansa assicura a Robert che Marillion è morto, ma il ragazzo di notte sente ancora cantare.',
     },
   },
   rbnYohn249: {
@@ -27097,8 +27097,8 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Questioned', it: 'Interrogato' },
     summary: {
-      en: 'Lysa’s widower, who leaves Robin with him. Petyr says he is taking Sansa to the Fingers.',
-      it: 'Il vedovo di Lysa, che gli affida Robin. Petyr dice che porterà Sansa alle Dita.',
+      en: 'Lysa’s widower, who leaves Robin with Yohn. Petyr tells Yohn that Sansa is going with Petyr to the Fingers.',
+      it: 'Il vedovo di Lysa, che affida Robin a Yohn. Petyr dice a Yohn che Sansa andrà con Petyr alle Dita.',
     },
   },
   yohPetyr249: {
@@ -27233,8 +27233,8 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Accuser', it: 'Accusatore' },
     summary: {
-      en: 'Lysa’s widower, who spares his life and his voice in return for his confession to her murder.',
-      it: 'Il vedovo di Lysa, che gli risparmia la vita e la voce in cambio della confessione dell’omicidio di lei.',
+      en: 'Lysa’s widower, who spares Marillion’s life and voice in return for the singer’s confession to Lysa’s murder.',
+      it: 'Il vedovo di Lysa, che gli risparmia la vita e la voce in cambio della confessione dell’omicidio di Lysa.',
     },
   },
   marSansa236: {
@@ -27249,8 +27249,8 @@ const winterfell5 = {
     character: 'nestor-royce',
     type: { en: 'Judge', it: 'Giudice' },
     summary: {
-      en: 'The High Steward of the Vale, who hears his confession and has him shut in a sky cell.',
-      it: 'L’Alto attendente della Valle, che ascolta la sua confessione e lo fa chiudere in una cella del cielo.',
+      en: 'The High Steward of the Vale, who hears the singer’s confession and has him shut in a sky cell.',
+      it: 'L’Alto attendente della Valle, che ascolta la confessione del cantore e lo fa chiudere in una cella del cielo.',
     },
   },
   marLysa236: {

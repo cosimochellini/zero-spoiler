@@ -793,8 +793,8 @@ const winterfell = {
     character: 'sansa-stark',
     type: { en: 'Girl he guards', it: 'Ragazza che protegge' },
     summary: {
-      en: 'The girl Petyr calls his daughter Alayne, whose true name Lothor knows. At her request he locks young Lord Robert in the boy’s room at night.',
-      it: 'La ragazza che Petyr chiama sua figlia Alayne, di cui Lothor conosce il vero nome. Su richiesta di lei, chiude di notte il giovane lord Robert nella stanza del ragazzo.',
+      en: 'The girl Petyr calls his daughter Alayne, whose true name Lothor knows. At her request Lothor locks young Lord Robert in the boy’s room at night.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne, di cui Lothor conosce il vero nome. Su richiesta di lei, Lothor chiude di notte il giovane lord Robert nella stanza del ragazzo.',
     },
   },
   lotOswell236: {
@@ -817,8 +817,8 @@ const winterfell = {
     character: 'marillion',
     type: { en: 'Singer he drove off', it: 'Cantore che ha scacciato' },
     summary: {
-      en: 'The singer Lothor drove away from Sansa with his knife in the Fingers.',
-      it: 'Il cantore che Lothor ha scacciato da Sansa con il coltello, alle Dita.',
+      en: 'The singer Lothor drove away from Sansa with a knife in the Fingers.',
+      it: 'Il cantore che Lothor ha scacciato da Sansa con un coltello, alle Dita.',
     },
   },
   lotPetyr249: {
