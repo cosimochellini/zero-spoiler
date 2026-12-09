@@ -107,8 +107,12 @@ jobs:
       - name: Set up
         uses: ./.github/actions/setup
 
+      # The Game of Thrones relationship modules are large enough to push a
+      # lint worker past Node's default heap (#1911).
       - name: Lint
         run: npm run lint
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
 
   # The suite is split by test file. Each shard writes a blob report and its
   # coverage data; `coverage` merges them. The default reporter stays on so a
