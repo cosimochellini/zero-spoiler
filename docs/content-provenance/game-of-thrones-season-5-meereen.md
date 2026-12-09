@@ -42,9 +42,8 @@ Counts: 1 filed (in both media), 5 earlier records stepped (6 steps), 3 pending,
 
 ## Filed
 
-Gates as episode / site chapter. The new record shows the placeholder bust until
-the drawing child (#1855), and is `pending` → #1863 in the relationship
-registry.
+Gates as episode / site chapter. The new record is drawn by #1855 (see "Drawings
+(#1855)"), and is `pending` → #1863 in the relationship registry.
 
 | Record             | Show                                                                                                                                                                                                                                       | Books                                                                                                                                                                                                                                  |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -107,6 +106,35 @@ Checked and not stepped:
 - **Missandei and Grey Worm's kiss** (45): #1863's to author.
 - **Jorah and Tyrion** in Meereen (47–50): the Tyrion and Varys's road group
   (#1848) steps them. Yezzan zo Qaggaz and Malko are that group's too.
+
+## Drawings (#1855)
+
+First drawing, in `art/essos.ts`:
+
+- Hizdahr zo Loraq (both, 44 / 274): a fighting pit seen from above in 3/4, with
+  its sand floor in the accent, for the pits both media have him ask Daenerys to
+  reopen at his gates ("Sons of the Harpy"; Daenerys I). No pit is shown or
+  named by either gate, so it is no particular pit: its stands, tiers, gate and
+  two storeys of arches are drawn by eye, and nothing says the pits are shut or
+  open. The books' tokar and winged hair (Chapter 2) are on no show page, and no
+  show page gives him an object of his own, so neither is drawn.
+
+Stage:
+
+- Hizdahr (show only, 49, ordered by 324, as his status step is): the same pit
+  with a dagger struck slanting into its stands, the blade in the accent. The
+  Sons of the Harpy grab him and stab him "repeatedly in the chest" at the Great
+  Pit of Daznak in "The Dance of Dragons" (Game of Thrones Wiki, Hizdahr zo
+  Loraq). No page says which blade; the dagger is drawn by eye. The books'
+  Hizdahr lives, so a book reader keeps the pit to the books' end.
+
+No other stage. Barristan's show death (44 / 344) is already drawn, as are
+Daenerys's, Missandei's, Rhaegal's, Viserion's and Jorah's later deaths. None of
+these changes a drawing: the betrothal (45 / 302), Daenerys's flight on Drogon
+(49 / 324), Drogon's new role, and the show-only roles of Grey Worm, Missandei
+and Daario (50). Grey Worm's and Drogon's wounds (44, 49) are states of the
+body, and so are Rhaegal and Viserion kept in chains (#1755). Jorah's greyscale
+and his pit fights belong to the Tyrion and Varys's road group (#1856).
 
 ## Pending
 

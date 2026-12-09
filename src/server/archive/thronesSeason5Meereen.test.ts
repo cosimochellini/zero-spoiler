@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import type { CharacterStatus } from '~/lib/view/records'
+import type { CharacterStatus, Stroke } from '~/lib/view/records'
+import { sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -469,5 +471,213 @@ describe('the season’s leads', () => {
         'grey-worm',
       ]),
     )
+  })
+})
+
+/** Whether the drawings are keyed by this record id. */
+function isArtId(id: string): id is keyof typeof DRAWINGS {
+  return Object.hasOwn(DRAWINGS, id)
+}
+
+/** A record id the drawings are keyed by, or the table is wrong. */
+function artId(id: string): keyof typeof DRAWINGS {
+  if (!isArtId(id)) {
+    throw new Error(`${id} has no drawing`)
+  }
+  return id
+}
+
+/** The reader at the end of this medium, who has reached all of it. */
+function atTheEnd(unit: Unit): Reader {
+  return reader(unit, endOf(unit))
+}
+
+/** A drawing's one accent stroke, or the drawing is wrong. */
+function accentOf(strokes: Stroke[]): Stroke {
+  const accent = strokes.find(({ role }) => role === 'accent')
+  if (accent === undefined) {
+    throw new Error('A drawing with no accent')
+  }
+  return accent
+}
+
+/**
+ * Hizdahr's drawings as written by hand (#1855), so a test can tell each
+ * from the one before without reading it from the art module: the first,
+ * the fighting pit, is 11 strokes round its sand floor; the stage at his
+ * death is 15, the same pit with a dagger whose blade takes the accent.
+ */
+const HIZDAHR_LOOKS = {
+  pit: {
+    strokes: 11,
+    accent: { d: 'M46 82 a34 11 0 1 0 68 0 a34 11 0 1 0 -68 0' },
+  },
+  dagger: {
+    strokes: 15,
+    accent: {
+      d: 'M75 50 L75 96 L80 108 L85 96 L85 50',
+      transform: 'translate(36 -6) rotate(30 80 100)',
+    },
+  },
+}
+
+/** Each look as the engine would draw it, by its pinned facts. */
+function looksLike(
+  strokes: Stroke[],
+  look: (typeof HIZDAHR_LOOKS)[keyof typeof HIZDAHR_LOOKS],
+): boolean {
+  const { d, transform } = accentOf(strokes)
+
+  return (
+    strokes.length === look.strokes
+    && d === look.accent.d
+    && transform
+      === ('transform' in look.accent ? look.accent.transform : undefined)
+  )
+}
+
+describe('Hizdahr’s drawing', () => {
+  it('is his own drawing', () => {
+    // A drawing no other record shares: not the placeholder bust (#1855).
+    const own = DRAWINGS[artId('hizdahr-zo-loraq')]
+    const sharers = Object.entries(DRAWINGS)
+      .filter(
+        ([sharer, strokes]) => sharer !== 'hizdahr-zo-loraq' && strokes === own,
+      )
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  it('is the fighting pit, its sand floor in the accent', () => {
+    expect(looksLike(DRAWINGS['hizdahr-zo-loraq'], HIZDAHR_LOOKS.pit)).toBe(
+      true,
+    )
+  })
+
+  it.each(LOCALES)(
+    'keeps the pit for a reader of the books, at 324, the stage’s edge and the end, in %s',
+    (locale) => {
+      // His death is the show's alone; Daenerys IX (324) only orders it.
+      const hizdahr = character('hizdahr-zo-loraq')
+
+      for (const count of [324, EDGE.chapter, endOf('chapter')]) {
+        const drawn = drawingOf(hizdahr, reader('chapter', count, locale))
+
+        expect(looksLike(drawn.strokes, HIZDAHR_LOOKS.pit)).toBe(true)
+      }
+    },
+  )
+})
+
+/**
+ * Every stage the group's drawing child adds (#1855), pinned by hand, with
+ * the medium the engine reads it in, its index among the record's stages,
+ * the look it shows and the look it follows (`was`). Hizdahr's death at the great pit in "The Dance of
+ * Dragons" (episode 49) is the show's alone, ordered by Daenerys IX of A
+ * Dance with Dragons (chapter 324), as his status step is.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  index: number
+  look: keyof typeof HIZDAHR_LOOKS
+  source: Unit
+  was: keyof typeof HIZDAHR_LOOKS
+}[] = [
+  {
+    id: 'hizdahr-zo-loraq',
+    episode: 49,
+    chapter: 324,
+    source: 'episode',
+    index: 0,
+    was: 'pit',
+    look: 'dagger',
+  },
+]
+
+/**
+ * The stages of the group's records, by episode and chapter, written by
+ * hand: Hizdahr's one, and the earlier records' stages as they stand, so a
+ * stage added or dropped on any of them fails here. No other step of the
+ * group changes a look in this stage: roles, the betrothal, Daenerys's
+ * flight on Drogon, Grey Worm's wounds and the dragons kept in chains leave
+ * the drawings as they are (#1755, #1855).
+ */
+const GROUP_STAGES: Record<string, [number, number][]> = {
+  'hizdahr-zo-loraq': [[49, 324]],
+  'daenerys-targaryen': [
+    [10, 73],
+    [73, 344],
+  ],
+  'drogon': [],
+  'grey-worm': [],
+  'missandei': [
+    [24, 171],
+    [71, 344],
+  ],
+  'daario-naharis': [],
+  'barristan-selmy': [
+    [8, 58],
+    [21, 201],
+    [23, 201],
+    [38, 215],
+    [44, 344],
+  ],
+}
+
+describe('the group’s stages', () => {
+  it.each(Object.entries(GROUP_STAGES))(
+    'gives %s exactly the stages this test lists',
+    (id, stages) => {
+      expect(
+        (REDRAWINGS[id] ?? []).map(({ episode, chapter }) => [
+          episode,
+          chapter,
+        ]),
+      ).toStrictEqual(stages)
+    },
+  )
+})
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, index, was, look, ...side }) => {
+    it.each(LOCALES)('at its pin, not one before, in %s', (locale) => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[index]
+      const drawnBefore = drawingOf(
+        owner,
+        readerFor(archive, side.before, locale),
+      ).strokes
+      const drawnAt = drawingOf(
+        owner,
+        readerFor(archive, side.reached, locale),
+      ).strokes
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(drawnBefore).toStrictEqual(DRAWINGS[id])
+      expect(drawnAt).toStrictEqual(stage?.value)
+      // Told apart by hand: the look before and the look at the pin.
+      expect(looksLike(drawnBefore, HIZDAHR_LOOKS[was])).toBe(true)
+      expect(looksLike(drawnAt, HIZDAHR_LOOKS[look])).toBe(true)
+      expect(looksLike(drawnAt, HIZDAHR_LOOKS[was])).toBe(false)
+    })
+  },
+)
+
+describe('Hizdahr’s death in each medium', () => {
+  it('shows a reader of the show the dagger to the show’s end', () => {
+    const drawn = drawingOf(character('hizdahr-zo-loraq'), atTheEnd('episode'))
+
+    expect(looksLike(drawn.strokes, HIZDAHR_LOOKS.dagger)).toBe(true)
   })
 })

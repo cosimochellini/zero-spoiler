@@ -552,7 +552,8 @@ and at chapter 274, _A Dance with Dragons_' Daenerys I, a later book threshold
 kept (#852). Daenerys's season-5 story is _A Dance with Dragons_' in the books,
 so its shared steps on Daenerys, Hizdahr and Drogon keep their book pins there
 (302, 324), and the show-only steps of episodes 49 and 50 are ordered by the
-chapters those episodes adapt. Its inventory is
+chapters those episodes adapt. Hizdahr's drawing is in `art/essos.ts` (#1855);
+its one stage is his show-only death at 49, ordered at 324. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-meereen.md`.
 
 The Wall group (#1845) files Olly (episode 43) and Denys Mallister (episode 42)
@@ -909,9 +910,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 304                                                                                     |
 | Places                 | 128                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 277 redrawings of 196 records |
+| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 278 redrawings of 197 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1467                                                                                    |
+| Dated timelines        | 1468                                                                                    |
 | Affiliation steps      | 363                                                                                     |
 | Status steps           | 572                                                                                     |
 | Later visits to places | 34                                                                                      |

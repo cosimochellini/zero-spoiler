@@ -42311,6 +42311,16 @@
       "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2018664",
       "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018664",
       "contentSha256": "8bb815ff3f98d34ec8f63bb4e77fb4b09339388c15184a784beee17541962208"
+    },
+    "got-en-Fighting_pit-670986.json": {
+      "locale": "en",
+      "title": "Fighting pit",
+      "revision": 670986,
+      "revisionDate": "2024-03-18T03:17:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Fighting_pit",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=670986",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=670986",
+      "contentSha256": "13c63211d5609701176a0083c539f9053fbec32b0aed42ed20194acfba305b1e"
     }
   }
 }
