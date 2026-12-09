@@ -28969,7 +28969,7 @@ const meereen5 = {
     character: 'daario-naharis',
     type: { en: 'Lover', it: 'Amante' },
     summary: {
-      en: 'The commander of the Second Sons, who uses his men as spies in the city. With Grey Worm he tracks down a Son of the Harpy hiding behind a false wall.',
+      en: 'The commander of the Second Sons, who uses his men as spies in the city. Daario and Grey Worm track down a Son of the Harpy hiding behind a false wall.',
       it: 'Il comandante dei Secondi Figli, che usa i suoi uomini come spie in città. Con Verme Grigio scova un Figlio dell’Arpia nascosto dietro una parete finta.',
     },
   },
@@ -29009,7 +29009,7 @@ const meereen5 = {
     character: 'hizdahr-zo-loraq',
     type: { en: 'Betrothed', it: 'Promesso sposo' },
     summary: {
-      en: 'A nobleman of Meereen. Daenerys has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in his cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
+      en: 'A nobleman of Meereen. Daenerys has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in Hizdahr’s cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
       it: 'Un nobile di Meereen. Daenerys fa portare Hizdahr e i capi delle altre grandi famiglie davanti ai suoi draghi, che bruciano e divorano uno degli uomini. Poi, nella cella di Hizdahr, gli dice che riaprirà le fosse agli uomini liberi e che lo sposerà.',
     },
   },
@@ -29017,7 +29017,7 @@ const meereen5 = {
     character: 'barristan-selmy',
     type: { en: 'Adviser', it: 'Consigliere' },
     summary: {
-      en: 'Her old knight, killed by the Sons of the Harpy. Daenerys and Daario watch over his body.',
+      en: 'Her old knight, killed by the Sons of the Harpy. Daenerys and Daario watch over Barristan’s body.',
       it: 'Il suo vecchio cavaliere, ucciso dai Figli dell’Arpia. Daenerys e Daario vegliano sul corpo di Barristan.',
     },
   },
@@ -29066,7 +29066,7 @@ const meereen5 = {
     type: { en: 'Banished knight', it: 'Cavaliere bandito' },
     summary: {
       en: 'Her oldest adviser, whom she banished. Sold as a fighter, Jorah wins his bout in a lesser pit before her, and when he shows his face she orders him taken away. Jorah has brought her a gift.',
-      it: 'Il suo più vecchio consigliere, bandito da Daenerys. Venduto come combattente, Jorah vince il suo scontro in una fossa minore davanti a lei, e quando lui si mostra la regina ordina di portarlo via. Jorah le ha portato un dono.',
+      it: 'Il suo più vecchio consigliere, bandito da Daenerys. Venduto come combattente, Jorah vince uno scontro in una fossa minore davanti a lei, e quando lui si mostra la regina ordina di portarlo via. Jorah le ha portato un dono.',
     },
   },
   daeTyrion47: {

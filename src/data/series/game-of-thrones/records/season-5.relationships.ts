@@ -1956,7 +1956,7 @@ const meereen = {
     character: 'daenerys-targaryen',
     type: { en: 'Betrothed', it: 'Promessa sposa' },
     summary: {
-      en: 'The queen. She has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in his cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
+      en: 'The queen. She has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in Hizdahr’s cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
       it: 'La regina. Fa portare Hizdahr e i capi delle altre grandi famiglie davanti ai suoi draghi, che bruciano e divorano uno degli uomini. Poi, nella cella di Hizdahr, gli dice che riaprirà le fosse agli uomini liberi e che lo sposerà.',
     },
   },

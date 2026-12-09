@@ -4368,7 +4368,7 @@ const meereen5 = {
     character: 'grey-worm',
     type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
     summary: {
-      en: 'The Unsullied commander. Daario shows Grey Worm how the Second Sons spy for them in the city, and together they track down a Son of the Harpy behind a false wall.',
+      en: 'The Unsullied commander. Daario shows Grey Worm how the Second Sons spy for the queen in the city, and together they track down a Son of the Harpy behind a false wall.',
       it: 'Il comandante degli Immacolati. Daario mostra a Verme Grigio come i Secondi Figli facciano da spie in città, e insieme scovano un Figlio dell’Arpia dietro una parete finta.',
     },
   },
@@ -4496,7 +4496,7 @@ const meereen5 = {
     character: 'daario-naharis',
     type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
     summary: {
-      en: 'The sellsword captain. Daario shows Grey Worm how the Second Sons spy for them in the city, and together they track down a Son of the Harpy behind a false wall.',
+      en: 'The sellsword captain. Daario shows Grey Worm how the Second Sons spy for the queen in the city, and together they track down a Son of the Harpy behind a false wall.',
       it: 'Il capitano mercenario. Daario mostra a Verme Grigio come i Secondi Figli facciano da spie in città, e insieme scovano un Figlio dell’Arpia dietro una parete finta.',
     },
   },
@@ -4521,7 +4521,7 @@ const meereen5 = {
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
       en: 'The queen’s old knight, who came to the aid of the Unsullied patrol when the Sons of the Harpy ambushed it. When Missandei tells Grey Worm that Barristan did not survive, Grey Worm feels he has failed the old knight.',
-      it: 'Il vecchio cavaliere della regina, accorso in aiuto della pattuglia degli Immacolati assalita dai Figli dell’Arpia. Quando Missandei dice a Verme Grigio che Barristan non è sopravvissuto, lui sente di aver deluso il vecchio cavaliere.',
+      it: 'Il vecchio cavaliere della regina, accorso in aiuto della pattuglia degli Immacolati assalita dai Figli dell’Arpia. Quando Missandei dice a Verme Grigio che Barristan non è sopravvissuto, Verme Grigio sente di aver deluso il vecchio cavaliere.',
     },
   },
   greDaenerys50: {
