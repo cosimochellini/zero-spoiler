@@ -29025,8 +29025,8 @@ const meereen5 = {
     character: 'missandei',
     type: { en: 'Interpreter', it: 'Interprete' },
     summary: {
-      en: 'Her interpreter, who watches over the wounded Grey Worm. Daenerys asks Missandei whether to reopen the pits. Missandei answers that the queen has listened to advice where experience was lacking, and set it aside when the queen judged it wrong.',
-      it: 'La sua interprete, che veglia sul ferito Verme Grigio. Daenerys chiede a Missandei se riaprire le fosse. Missandei risponde che la regina ha ascoltato i consigli quando l’esperienza non bastava, e li ha ignorati quando li riteneva sbagliati.',
+      en: 'Her interpreter, who watches over the wounded Grey Worm. Daenerys asks Missandei whether to reopen the pits. Missandei answers that the queen has sometimes taken advice and sometimes overruled it.',
+      it: 'La sua interprete, che veglia sul ferito Verme Grigio. Daenerys chiede a Missandei se riaprire le fosse. Missandei risponde che la regina a volte ha seguito i consigli e a volte li ha respinti.',
     },
   },
   daeRhaegal45: {

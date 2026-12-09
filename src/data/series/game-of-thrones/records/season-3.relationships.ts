@@ -4472,8 +4472,8 @@ const meereen5 = {
     character: 'tyrion-lannister',
     type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
     summary: {
-      en: 'Tyrion Lannister, the queen’s new adviser. Daario will not take Tyrion along, and leaves him to rule Meereen with Grey Worm and Missandei.',
-      it: 'Tyrion Lannister, il nuovo consigliere della regina. Daario non vuole portare Tyrion con sé, e gli lascia Meereen da governare con Verme Grigio e Missandei.',
+      en: 'Tyrion Lannister, the queen’s new adviser. Daario will not take Tyrion along, and trusts Tyrion and Grey Worm to hold Meereen with Missandei’s help.',
+      it: 'Tyrion Lannister, il nuovo consigliere della regina. Daario non vuole portare Tyrion con sé, e confida che Tyrion e Verme Grigio tengano Meereen con l’aiuto di Missandei.',
     },
   },
   daaGreyWorm50: {
@@ -4544,8 +4544,8 @@ const meereen5 = {
     character: 'tyrion-lannister',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Tyrion Lannister, the queen’s adviser, left to rule Meereen with Grey Worm and Missandei while Daenerys is gone.',
-      it: 'Tyrion Lannister, il consigliere della regina, a cui resta il governo di Meereen con Verme Grigio e Missandei mentre Daenerys è lontana.',
+      en: 'Tyrion Lannister, the queen’s adviser, left to hold Meereen with Grey Worm, helped by Missandei, while Daenerys is gone.',
+      it: 'Tyrion Lannister, il consigliere della regina, a cui resta il compito di tenere Meereen con Verme Grigio, aiutati da Missandei, mentre Daenerys è lontana.',
     },
   },
   greJorah50: {
@@ -4568,8 +4568,8 @@ const meereen5 = {
     character: 'daenerys-targaryen',
     type: { en: 'Queen', it: 'Regina' },
     summary: {
-      en: 'The queen she serves. Daenerys asks her whether to reopen the pits. Missandei answers that the queen has listened to advice where experience was lacking, and set it aside when the queen judged it wrong.',
-      it: 'La regina che serve. Daenerys le chiede se riaprire le fosse. Missandei risponde che la regina ha ascoltato i consigli quando l’esperienza non bastava, e li ha ignorati quando li riteneva sbagliati.',
+      en: 'The queen she serves. Daenerys asks her whether to reopen the pits. Missandei answers that the queen has sometimes taken advice and sometimes overruled it.',
+      it: 'La regina che serve. Daenerys le chiede se riaprire le fosse. Missandei risponde che la regina a volte ha seguito i consigli e a volte li ha respinti.',
     },
   },
   misDaenerys49: {
@@ -4600,8 +4600,8 @@ const meereen5 = {
     character: 'tyrion-lannister',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'Tyrion Lannister, the queen’s adviser, who saved Missandei at the great pit. Tyrion is left to rule Meereen with Grey Worm and Missandei while Daenerys is gone.',
-      it: 'Tyrion Lannister, il consigliere della regina, che ha salvato Missandei nella grande fossa. A Tyrion resta il governo di Meereen con Verme Grigio e Missandei mentre Daenerys è lontana.',
+      en: 'Tyrion Lannister, the queen’s adviser, who saved Missandei at the great pit. Tyrion is left to hold Meereen with Grey Worm, helped by Missandei, while Daenerys is gone.',
+      it: 'Tyrion Lannister, il consigliere della regina, che ha salvato Missandei nella grande fossa. A Tyrion resta il compito di tenere Meereen con Verme Grigio, aiutati da Missandei, mentre Daenerys è lontana.',
     },
   },
 } satisfies Record<string, Relationship>
