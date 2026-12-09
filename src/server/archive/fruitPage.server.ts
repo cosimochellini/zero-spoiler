@@ -60,22 +60,25 @@ export function fruitPage(id: string, r: Reader): FruitPage | undefined {
 /** What a page tells of a fruit beyond its name, empty while it is covered. */
 type FruitStory = Pick<
   FruitDetail,
-  'drawings' | 'history' | 'saga' | 'sagaRail'
+  'drawings' | 'history' | 'log' | 'saga' | 'sagaRail'
 >
 
 /**
- * The saga the fruit is first named in, its drawings, its history and its
- * saga's rail. Under fog all four are empty: a covered fruit's saga is not
- * named, nor anything that would place it.
+ * The saga the fruit is first named in, its drawings, its history, its log
+ * and its saga's rail. Under fog the lists are empty, the saga is `null` and
+ * there is no log: a covered fruit's saga is not named, nor anything that
+ * would place it.
  */
 function storyOf(entity: Entity, r: Reader): FruitStory {
   if (!r.sees(entity)) {
     return { drawings: [], history: [], saga: null, sagaRail: [] }
   }
+  const log = r.archive.fruitLogOf(entity)?.[r.locale]
 
   return {
     drawings: drawingsOf(entity, r),
     history: historyOf(entity, r),
+    ...(log !== undefined && { log }),
     saga: sagaOf(unitOf(r), r.threshold(entity), r)?.name[r.locale] ?? null,
     sagaRail: sagaRailOf(entity, r),
   }

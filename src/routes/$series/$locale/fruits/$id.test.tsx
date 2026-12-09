@@ -141,6 +141,21 @@ describe('the stage', () => {
     expect(screen.getByText('Devil fruit')).toBeInTheDocument()
   })
 
+  it.each([
+    { log: 'A longer entry.', shown: true },
+    { log: undefined, shown: false },
+  ])('prints the log under the sentence when it has one ($shown)', (row) => {
+    renderWithProviders(
+      <StageBand
+        detail={fruitDetail(row.log === undefined ? {} : { log: row.log })}
+        peek={peekTo(fruit())}
+      />,
+      { bookmark: ep(650) },
+    )
+
+    expect(screen.queryByText('A longer entry.') !== null).toBe(row.shown)
+  })
+
   it('keeps the kind and the episode outside the fog, and the rest in', () => {
     const { container } = renderWithProviders(
       <StageBand
