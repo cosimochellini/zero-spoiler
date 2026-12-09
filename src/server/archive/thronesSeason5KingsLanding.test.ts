@@ -46,7 +46,7 @@ const RECORDS: {
     episode: 46,
     chapter: 265,
     source: 'chapter',
-    opens: 'imprisoned',
+    opens: 'captured',
   },
 ]
 
@@ -219,24 +219,24 @@ const STATUS_STEPS: {
   source?: Unit
   value: CharacterStatus
 }[] = [
-  { id: 'cersei-lannister', episode: 47, chapter: 269, value: 'imprisoned' },
+  { id: 'cersei-lannister', episode: 47, chapter: 269, value: 'captured' },
   // The show's release after the walk; the books' walk keeps its later
   // threshold in A Dance with Dragons (#852).
   { id: 'cersei-lannister', episode: 50, chapter: 337, value: 'alive' },
-  { id: 'margaery-tyrell', episode: 46, chapter: 269, value: 'imprisoned' },
+  { id: 'margaery-tyrell', episode: 46, chapter: 269, value: 'captured' },
   {
     id: 'loras-tyrell',
     episode: 44,
     chapter: 258,
     source: 'episode',
-    value: 'imprisoned',
+    value: 'captured',
   },
   {
     id: 'osney-kettleblack',
     episode: 47,
     chapter: 269,
     source: 'chapter',
-    value: 'imprisoned',
+    value: 'captured',
   },
   {
     id: 'gyles-rosby',
@@ -250,7 +250,7 @@ const STATUS_STEPS: {
     episode: 44,
     chapter: 258,
     source: 'chapter',
-    value: 'imprisoned',
+    value: 'captured',
   },
   {
     id: 'balman-byrch',
@@ -493,7 +493,7 @@ describe('the stage’s edge', () => {
         character('cersei-lannister'),
         'status',
       ),
-    ).toBe('imprisoned')
+    ).toBe('captured')
   })
 })
 
