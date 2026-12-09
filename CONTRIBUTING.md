@@ -173,17 +173,24 @@ Entries without `source` are episode↔chapter anchors: run
 ## Recording provenance
 
 Evidence is data, not prose files. `docs/content-provenance/sources.json` pins
-every wiki revision read: append entries, never rewrite earlier ones.
+every wiki revision read: add entries, never rewrite earlier ones. Its keys are
+sorted, and `scripts/provenance-pin.test.mjs` fails on a key out of order. Two
+branches whose pins land far apart in that order touch different lines, and
+GitHub merges them. Two pins that land between the same neighbours, or the same
+page pinned at two revisions, still conflict: keep main's `sources.json` and
+rerun `npm run provenance:pin` for the branch's pages, or keep both sides'
+entries, each at its sorted place.
 
-`npm run provenance:pin -- --series <slug> "Title" ["Title" …]` does the
-appending. A title already pinned from that wiki, or one that redirects to a
-pinned page, keeps its key and revision; any other title is read at its latest
-revision and appended. A title pinned under several keys reuses the plainest
-(`en-Chapter_433.json` over `issue815-en-Chapter_433.json`). The file is re-read
-just before writing, so another session's appends survive. Each title prints its
-key and the cached wikitext under `.gate/wiki/<slug>/revisions/` to read;
-`--dry-run` writes nothing to `sources.json`. New keys are `en-<Title>.json` for
-One Piece (with `-<revision>` when another title already holds that key) and
+`npm run provenance:pin -- --series <slug> "Title" ["Title" …]` does the adding.
+A title already pinned from that wiki, or one that redirects to a pinned page,
+keeps its key and revision; any other title is read at its latest revision and
+inserted at its key's sorted place. A title pinned under several keys reuses the
+plainest (`en-Chapter_433.json` over `issue815-en-Chapter_433.json`), the lowest
+key between equally plain ones. The file is re-read just before writing, so
+another session's pins survive. Each title prints its key and the cached
+wikitext under `.gate/wiki/<slug>/revisions/` to read; `--dry-run` writes
+nothing to `sources.json`. New keys are `en-<Title>.json` for One Piece (with
+`-<revision>` when another title already holds that key) and
 `hxh-en-<Title>-<revision>.json` for Hunter x Hunter. Game of Thrones pins from
 two wikis: the Game of Thrones Wiki (the show, the default) as
 `got-en-<Title>-<revision>.json`, and with `--wiki books` the Ice and Fire Wiki
@@ -231,8 +238,9 @@ revision, under that title when the URL names a page; a language path such as
 `/it/wiki/` stays a plain URL, as Italian Wikipedia does.
 `npm run provenance:pin` pins only a page's latest revision, or keeps one
 already pinned, so an older revision you read needs its `sources.json` entry
-added by hand in the same shape; cite the pinned revision instead only if you
-read that one.
+added by hand in the same shape, at its key's sorted place, since the test fails
+on a key out of order; cite the pinned revision instead only if you read that
+one.
 
 The wiki is read for facts only; no passages, dialogue, frames or scans enter
 the repository. A decision the data cannot show, such as a gate delayed behind
