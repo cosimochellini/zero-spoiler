@@ -73,7 +73,7 @@ list.
   the book pin, 262, which stays unverified: Jaime IV (256), Cersei VII (258)
   and Jaime V (259) list him as mentioned, and may name him aloud first.
 - **Osney Kettleblack**: knight in the queen's service, House Kettleblack;
-  imprisoned at 269 (Cersei X: chained and scourged below the Great Sept).
+  captured at 269 (Cersei X: chained and scourged below the Great Sept).
 - **Aurane Waters**: bastard of House Velaryon, at court; grand admiral, small
   council, at 243 (Cersei IV); fled with the royal fleet at 269 (Cersei X, from
   Qyburn). Owner check: Cersei III (238) names him only in Cersei's thoughts.
@@ -87,11 +87,11 @@ list.
 - **Falyse Stokeworth**: elder daughter of Lady Tanda, House Stokeworth. Owner
   check: Cersei II (233) has her speak first at Tywin's funeral, but its
   synopsis only narrates her, so the gate is Cersei V (250), where she is named
-  as a guest; imprisoned at 258 (Cersei VII: Cersei hands her to Qyburn). Her
+  as a guest; captured at 258 (Cersei VII: Cersei hands her to Qyburn). Her
   death is told only in _A Dance with Dragons_' appendix, so no step tells it.
 - **Balman Byrch**: knight, House Byrch; dies at 258 (Falyse tells Cersei that
   Bronn killed him in single combat).
-- **Blue Bard**: singer, opens imprisoned at his gate (Qyburn breaks him in the
+- **Blue Bard**: singer, opens captured at his gate (Qyburn breaks him in the
   black cells the same night). Italian "Bardo Blu", a rendering of the epithet,
   not checked.
 
@@ -101,15 +101,15 @@ Steps in the module that first filed each, as episode / site chapter.
 
 - Cersei Lannister (`season-1.ts`): queen regent for King Tommen at 229, books
   only (Cersei I: she tells Jaime she will rule as regent; the show never makes
-  her regent, episode 41 orders it); `imprisoned` at 47 / 269 ("The Gift";
-  Cersei X); `alive` at 50 / 337 (back in the Red Keep after the walk in
-  "Mother's Mercy"; the books' walk is _A Dance with Dragons_' Cersei II, a
-  later book threshold kept, #852).
+  her regent, episode 41 orders it); `captured` at 47 / 269 ("The Gift"; Cersei
+  X); `alive` at 50 / 337 (back in the Red Keep after the walk in "Mother's
+  Mercy"; the books' walk is _A Dance with Dragons_' Cersei II, a later book
+  threshold kept, #852).
 - Margaery Tyrell (`season-2.ts`): queen, wife of King Tommen at 43 / 238 (the
-  wedding in "High Sparrow"; Cersei III); `imprisoned` at 46 / 269 (the show's
+  wedding in "High Sparrow"; Cersei III); `captured` at 46 / 269 (the show's
   inquest in "Unbowed, Unbent, Unbroken", for false witness; the books' charges
   of Cersei X).
-- Loras Tyrell (`season-1.ts`): `imprisoned` at 44, show only ("Sons of the
+- Loras Tyrell (`season-1.ts`): `captured` at 44, show only ("Sons of the
   Harpy"), ordered at 258 (Cersei VII, which the episode adapts for him). The
   books send him to Dragonstone and he is badly wounded there (Cersei VII and
   VIII); a wound is no status.
@@ -187,9 +187,9 @@ Stages:
   Dance's walk, kept as her release step keeps it, so a book reader at 271 sees
   the crown alone.
 
-Checked, no stage: Cersei's and Margaery's imprisonments, Osney's, Falyse's and
-the Blue Bard's (states of the body); every role step (the Hands, the master of
-coin, Qyburn, Kevan, Mace, Osmund, Taena, Aurane's flight, the High Septon);
+Checked, no stage: Cersei's and Margaery's holds before trial, Osney's, Falyse's
+and the Blue Bard's (states of the body); every role step (the Hands, the master
+of coin, Qyburn, Kevan, Mace, Osmund, Taena, Aurane's flight, the High Septon);
 Lancel's star (already drawn at 44 / 256); Margaery's book queenship at 238 (no
 crown on the pages read, as at her first wedding).
 

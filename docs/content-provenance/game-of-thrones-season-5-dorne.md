@@ -75,13 +75,13 @@ Gates as episode / site chapter. Every new record is drawn by #1851 (see
   King's Landing and a seat on the small council at 49 (ordered at 310, The
   Watcher, which the episode adapts).
 - **Obara Sand**: Oberyn's eldest bastard daughter. Status: alive at 44 / 228,
-  `imprisoned` at 46 / 228 (the show's arrest after the fight in the Water
+  `captured` at 46 / 228 (the show's arrest after the fight in the Water
   Gardens; the books' Spear Tower at the end of her gate chapter), `alive` at 49
   / 310 (brought before Doran with Ellaria in the courtyard in "The Dance of
   Dragons", where Ellaria swears allegiance and is forgiven; the books' release
   in The Watcher, a later threshold kept).
 - **Nymeria Sand** and **Tyene Sand**: bastard daughters of Oberyn, opened
-  `imprisoned` at 228, the Spear Tower at the end of their gate chapter, as the
+  `captured` at 228, the Spear Tower at the end of their gate chapter, as the
   Blue Bard opens (#1842). Both are `alive` again at 49 / 310, released with
   Obara and Arianne in The Watcher (_A Dance with Dragons_, Chapter 38), a later
   threshold kept (#852). Italian: the Casa Martell section has no "Nym" form, so
@@ -123,15 +123,15 @@ Steps in the module that first filed each, as episode / site chapter.
   Bracken, and Jaime takes him to Dorne). Books: "Knight wed to Lollys
   Stokeworth" (Jaime II: he lives at Stokeworth and names Lollys's son Tyrion
   Tanner). "Lord of Stokeworth" at 262, books only (Cersei VIII; 44 orders it).
-  Show only: `imprisoned` at 46 and `alive` at 49, ordered at 247 and 266.
-- Jaime Lannister (`season-1.ts`): show only, `imprisoned` at 46 and `alive` at
-  49 (Doran receives him), ordered at 247 and 266.
+  Show only: `captured` at 46 and `alive` at 49, ordered at 247 and 266.
+- Jaime Lannister (`season-1.ts`): show only, `captured` at 46 and `alive` at 49
+  (Doran receives him), ordered at 247 and 266.
 - Lollys Stokeworth (`season-2.ts`, books only): her role becomes a timeline;
   "Ser Bronn's wife" at 242 (Jaime II) and "Lady of Stokeworth" at 262 (Cersei
   VIII), ordered at 42 and 44 (A Wiki of Ice and Fire, Lollys Stokeworth).
 - Ellaria Sand (`season-3.ts`): her role becomes a timeline; "Oberyn Martell's
   paramour, bent on avenging him" at 42, show only (ordered at 228, which the
-  episode adapts with Obara in her place); `imprisoned` at 46 and `alive` at 49,
+  episode adapts with Obara in her place); `captured` at 46 and `alive` at 49,
   show only (she swears allegiance to Doran), ordered at 247 and 266.
 
 Not stepped:

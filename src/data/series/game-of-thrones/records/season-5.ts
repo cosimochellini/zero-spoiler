@@ -96,7 +96,7 @@ export const season5: ThronesSaga = {
         // The Faith holds him: in Cersei X (chapter 269) the High Septon
         // shows Cersei Osney chained and scourged in a cell below the Great
         // Sept (Chapter 43).
-        { episode: 47, chapter: 269, source: 'chapter', value: 'imprisoned' },
+        { episode: 47, chapter: 269, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {
@@ -303,7 +303,7 @@ export const season5: ThronesSaga = {
         // to Qyburn for the black cells, in Cersei VII (chapter 258,
         // Chapter 32). Her death is told only in an appendix of A Dance with
         // Dragons, so no step tells it.
-        { episode: 44, chapter: 258, source: 'chapter', value: 'imprisoned' },
+        { episode: 44, chapter: 258, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {
@@ -351,7 +351,7 @@ export const season5: ThronesSaga = {
         en: 'He plays for Queen Margaery and her ladies, who prefer him to the other singers. Queen Cersei has him brought to dinner and accuses him of lying with Margaery. He denies it until Qyburn, in the black cells, makes him say what Cersei wants.',
       },
       status: [
-        { episode: 46, chapter: 265, source: 'chapter', value: 'imprisoned' },
+        { episode: 46, chapter: 265, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {
@@ -462,7 +462,7 @@ export const season5: ThronesSaga = {
         // Unbent, Unbroken" (episode 46); the books' Doran has the three
         // eldest Sand Snakes shut in the Spear Tower at the end of her own
         // gate chapter, The Captain of Guards (228).
-        { episode: 46, chapter: 228, value: 'imprisoned' },
+        { episode: 46, chapter: 228, value: 'captured' },
         // Free again: brought before Prince Doran in the courtyard with
         // Ellaria, who swears allegiance to him, and pardoned with her, "The
         // Dance of Dragons" (episode 49). The books release the Sand Snakes
@@ -494,7 +494,7 @@ export const season5: ThronesSaga = {
         en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes, and is called Lady Nym. To avenge her father she wants no armies: four lives will do, Lord Tywin, Queen Cersei, Ser Jaime and King Tommen.',
       },
       status: [
-        { episode: 42, chapter: 228, source: 'chapter', value: 'imprisoned' },
+        { episode: 42, chapter: 228, source: 'chapter', value: 'captured' },
         { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
@@ -518,7 +518,7 @@ export const season5: ThronesSaga = {
         en: 'She is one of Oberyn Martell’s bastard daughters, the Sand Snakes. She urges her uncle Doran to wed Princess Myrcella to his son Trystane and crown Myrcella queen, as Dornish law allows: the Lannisters would march on Dorne and bleed in its passes.',
       },
       status: [
-        { episode: 42, chapter: 228, source: 'chapter', value: 'imprisoned' },
+        { episode: 42, chapter: 228, source: 'chapter', value: 'captured' },
         { episode: 49, chapter: 310, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
