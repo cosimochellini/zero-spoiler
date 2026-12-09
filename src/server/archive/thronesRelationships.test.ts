@@ -11706,6 +11706,20 @@ describe.each(LOCALES)(
       },
       {
         owner: 'meryn-trant',
+        person: 'mace-tyrell',
+        mark: ep(50),
+        en: 'Lord he guarded',
+        it: 'Lord che scortava',
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'cersei-lannister',
+        mark: ep(50),
+        en: 'Queen mother',
+        it: 'Regina madre',
+      },
+      {
+        owner: 'meryn-trant',
         person: 'arya-stark',
         mark: ep(50),
         en: 'Girl who kills him',

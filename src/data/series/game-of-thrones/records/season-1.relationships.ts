@@ -27170,8 +27170,8 @@ const braavos5 = {
     character: 'jaqen-hghar',
     type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
     summary: {
-      en: 'In the game of faces Jaqen strikes her each time she lies. After she gets a sick girl to drink from the temple’s well, Jaqen takes her to the Hall of Faces and tells her she is ready to be someone else.',
-      it: 'Nel gioco dei volti Jaqen la colpisce ogni volta che mente. Dopo che Arya convince una ragazzina malata a bere dalla fonte del tempio, Jaqen la porta nella Sala dei Volti e le dice che è pronta a essere qualcun altro.',
+      en: 'In the game of faces Jaqen strikes her each time she lies. Once Arya has got a sick girl to drink from the temple’s well, Jaqen takes Arya to the Hall of Faces and tells Arya she is ready to be someone else.',
+      it: 'Nel gioco dei volti Jaqen la colpisce ogni volta che mente. Arya convince una ragazzina malata a bere dalla fonte del tempio; poi Jaqen porta Arya nella Sala dei Volti e le dice che lei è pronta a essere qualcun altro.',
     },
   },
   aryJaqen48: {
@@ -27210,8 +27210,8 @@ const braavos5 = {
     character: 'brusco',
     type: { en: 'Doorman', it: 'Buttafuori' },
     summary: {
-      en: 'The doorman of the brothel Meryn visits. Brusco would turn her and her oysters away, until one of the women tells Brusco to let her in.',
-      it: 'Il buttafuori del bordello dove va Meryn. Brusco vorrebbe mandare via Arya e le ostriche, finché una delle donne non dice a Brusco di farla entrare.',
+      en: 'The doorman of the brothel Meryn visits. Brusco would turn her and her oysters away, until one of the women tells Brusco to let Arya in.',
+      it: 'Il buttafuori del bordello dove va Meryn. Brusco vorrebbe mandare via Arya e le ostriche, finché una delle donne non dice a Brusco di far entrare Arya.',
     },
   },
   aryMeryn50: {
@@ -27318,8 +27318,8 @@ const braavos5 = {
     character: 'arya-stark',
     type: { en: 'Pupil', it: 'Allieva' },
     summary: {
-      en: 'In the game of faces he strikes her each time she lies. After she gets a sick girl to drink from the temple’s well, he takes her to the Hall of Faces: she is not ready to be no one, but ready to be someone else.',
-      it: 'Nel gioco dei volti la colpisce ogni volta che mente. Dopo che Arya convince una ragazzina malata a bere dalla fonte del tempio, la porta nella Sala dei Volti: non è pronta a essere nessuno, ma è pronta a essere qualcun altro.',
+      en: 'In the game of faces he strikes her each time she lies. Once Arya has got a sick girl to drink from the temple’s well, he takes Arya to the Hall of Faces: Arya is not ready to be no one, but ready to be someone else.',
+      it: 'Nel gioco dei volti la colpisce ogni volta che mente. Arya convince una ragazzina malata a bere dalla fonte del tempio; poi lui porta Arya nella Sala dei Volti: Arya non è pronta a essere nessuno, ma è pronta a essere qualcun altro.',
     },
   },
   jaqArya48: {
@@ -27391,7 +27391,7 @@ const braavos5 = {
   },
   merMace50: {
     character: 'mace-tyrell',
-    type: { en: 'Lord he guards', it: 'Lord che scorta' },
+    type: { en: 'Lord he guarded', it: 'Lord che scortava' },
     summary: {
       en: 'The master of coin, whom Meryn guarded on the way to the Iron Bank in Braavos.',
       it: 'Il maestro del conio, che Meryn ha scortato fino alla Banca di Ferro a Braavos.',

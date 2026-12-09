@@ -786,8 +786,8 @@ const braavos = {
     character: 'arya-stark',
     type: { en: 'Shellfish seller', it: 'Venditrice di molluschi' },
     summary: {
-      en: 'A girl selling oysters at the brothel’s door. Brusco would send her away, until one of the women tells Brusco to let her in.',
-      it: 'Una ragazza che vende ostriche alla porta del bordello. Brusco vorrebbe mandarla via, finché una delle donne non gli dice di farla entrare.',
+      en: 'A girl selling oysters at the brothel’s door. Brusco would send the girl away, until one of the women tells Brusco to let the girl in.',
+      it: 'Una ragazza che vende ostriche alla porta del bordello. Brusco vorrebbe mandare via la ragazza, finché una delle donne non gli dice di far entrare la ragazza.',
     },
   },
   // Brusco, the books: Cat of the Canals (260), his gate.
@@ -795,8 +795,8 @@ const braavos = {
     character: 'arya-stark',
     type: { en: 'Girl he takes in', it: 'Ragazza che accoglie' },
     summary: {
-      en: 'The girl who sells his clams and cockles as Cat of the Canals. She sleeps in a bed with his daughters, and goes back to the House of Black and White at each black moon.',
-      it: 'La ragazza che vende per Brusco vongole e cuori di mare come Cat dei Canali. Dorme in un letto con le figlie di Brusco, e a ogni luna nera torna alla Casa del Bianco e del Nero.',
+      en: 'The girl who sells his clams as Cat of the Canals. She sleeps in a bed with his daughters, and goes back to the House of Black and White at each black moon.',
+      it: 'La ragazza che vende vongole per Brusco come Cat dei Canali. Dorme in un letto con le figlie di Brusco, e a ogni luna nera torna alla Casa del Bianco e del Nero.',
     },
   },
 } satisfies Record<string, Relationship>
