@@ -1024,33 +1024,37 @@ const STEEL_GREAVES: Stroke[] = [
 ]
 
 /**
- * Hyle Hunt: the arms his white surcoat bears, a brown deer bound and slung
- * on a pole: its four slender legs bent at the knee and hock and tied at
- * the hooves to the pole, its body hanging belly up, its neck hanging down
- * at the left with the head at the bottom and the ears spread from it, and
- * a short tail up from the rump. No antlers: the arms give "a brown deer".
+ * Hyle Hunt: the arms his white surcoat bears, a brown deer slung on a pole
+ * in the hunter's carry, side-on: its four slender legs straight up, each
+ * with a knee or a hock, crossed in pairs at the pole and bound there with
+ * a cord loop; its barrel slung below, with the rump and a short upturned
+ * tail at the hind end; at the front its neck hangs down to the head, a
+ * narrow muzzle with two ears. No antlers: the arms give "a brown deer".
  * He wears the surcoat at the gates of Maidenpool in Brienne III (chapter
  * 240), where he opens, and A Wiki of Ice and Fire gives the arms of House
- * Hunt from the same chapter. The books' alone. The deer is the accent; its
- * far flank is hatched. The white field is not drawn.
+ * Hunt from the same chapter. The books' alone. The head is the accent, as
+ * the mark that names a deer; the far flank is hatched. The white field is
+ * not drawn.
  */
 const SLUNG_DEER: Stroke[] = [
   { d: `M16 54 H144 ${circle(14, 54, 2)} ${circle(146, 54, 2)}` },
+  // legs, crossed in pairs at the pole
   {
-    d: 'M62 84 Q84 90 104 82 L110 80 Q120 82 116 88 Q104 116 80 116 Q66 114 62 98 Q58 108 58 128 Q60 138 56 148 Q54 152 50 150 Q42 140 44 128 Q46 104 54 88 Z',
+    d: 'M60 98 L57 78 L66 50 M68 98 L67 78 L56 50 M102 95 L109 78 L98 50 M110 95 L101 77 L108 50',
+  },
+  { d: `${ellipse(61, 54, 7, 4)} ${ellipse(103, 54, 7, 4)}`, role: 'soft' },
+  // barrel, rump and neck
+  {
+    d: 'M56 98 Q84 106 114 94 Q128 96 126 110 Q122 126 100 128 Q82 130 70 124 Q62 132 61 146 L49 146 Q46 116 56 98 Z',
+  },
+  { d: 'M124 99 q6 -2 8 -9', role: 'soft' },
+  // head: wedge muzzle down, two ears
+  {
+    d: 'M47 146 L63 146 L58 170 Q55 175 52 170 Z M47 148 Q36 147 33 138 Q42 137 48 145 M63 148 Q74 147 77 138 Q68 137 62 145',
     role: 'accent',
   },
-  {
-    d: 'M56 87 L50 70 L52 58 M63 86 L58 70 L58 58 M104 82 L110 70 L106 58 M110 81 L116 68 L112 58',
-  },
-  {
-    d: 'M50 58 h4 l-2 -3 Z M56 58 h4 l-2 -3 Z M104 58 h4 l-2 -3 Z M110 58 h4 l-2 -3 Z',
-    role: 'soft',
-  },
-  { d: 'M46 130 L32 122 L42 136 M56 130 L70 122 L60 136' },
-  { d: 'M117 84 l5 -6', role: 'soft' },
-  { d: 'M88 104 l6 -3 M96 98 l6 -3', role: 'ambient' },
-  shadow(80, 160, 36),
+  { d: 'M90 116 l6 -3 M98 112 l6 -3', role: 'ambient' },
+  shadow(80, 184, 36),
 ]
 
 /**
@@ -1116,8 +1120,9 @@ const LION_STANDARD: Stroke[] = [
  * near edge. A Wiki of Ice and Fire gives him the gilded ringmail, a helm
  * and the fox-fur cloak in Jaime V (chapter 259), where he opens in the
  * camps before Riverrun. The books' alone. The helm is left out: a plain
- * helm says nobody. The rings are drawn as rows of links across the body
- * and the sleeves; the hem is the accent, for the gilt.
+ * helm says nobody. The rings are drawn as rows of large links across the
+ * body and the sleeves; the hem band and the cuffs are the accent, for the
+ * gilt.
  */
 const MAIL_ON_FUR: Stroke[] = [
   { d: 'M10 150 Q16 132 36 130 H124 Q144 132 150 150 Z' },
@@ -1131,10 +1136,13 @@ const MAIL_ON_FUR: Stroke[] = [
   },
   { d: 'M68 62 Q80 72 92 62', role: 'soft' },
   {
-    d: 'M56 92 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M61 104 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M56 116 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M61 128 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M30 90 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0 M110 90 a5 5 0 0 0 10 0 a5 5 0 0 0 10 0',
+    d: 'M56 94 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 M62 109 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 M56 124 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 M30 90 a6 6 0 0 0 12 0 M118 90 a6 6 0 0 0 12 0',
     role: 'ambient',
   },
-  { d: 'M54 140 L78 144 M82 144 L106 140', role: 'accent' },
+  {
+    d: 'M55 132 L78 135.5 M82 135.5 L105.5 132 M29.4 79.6 L35.4 95.5 M130.6 79.6 L124.6 95.5',
+    role: 'accent',
+  },
   shadow(80, 162, 70),
 ]
 

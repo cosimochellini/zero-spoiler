@@ -859,9 +859,10 @@ const LOOKS = {
   'slung deer': {
     strokes: 8,
     accent: {
-      d: 'M62 84 Q84 90 104 82 L110 80 Q120 82 116 88 Q104 116 80 116 Q66 114 62 98 Q58 108 58 128 Q60 138 56 148 Q54 152 50 150 Q42 140 44 128 Q46 104 54 88 Z',
+      d: 'M47 146 L63 146 L58 170 Q55 175 52 170 Z M47 148 Q36 147 33 138 Q42 137 48 145 M63 148 Q74 147 77 138 Q68 137 62 145',
     },
   },
+
   // Nimble Dick's doublet, the torn patch of the badge in the accent.
   'torn doublet': {
     strokes: 8,
@@ -892,7 +893,9 @@ const LOOKS = {
   // Daven's gilded ringmail on his fox-fur cloak, the mail's hem in the accent.
   'mail on fur': {
     strokes: 8,
-    accent: { d: 'M54 140 L78 144 M82 144 L106 140' },
+    accent: {
+      d: 'M55 132 L78 135.5 M82 135.5 L105.5 132 M29.4 79.6 L35.4 95.5 M130.6 79.6 L124.6 95.5',
+    },
   },
 }
 
