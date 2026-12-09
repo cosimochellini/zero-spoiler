@@ -1,4 +1,9 @@
 // @vitest-environment node
+import { spawnSync } from 'node:child_process'
+import { mkdtempSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import path from 'node:path'
+import process from 'node:process'
 import { describe, expect, it } from 'vitest'
 
 import { failureLines } from './pre-push-test.mjs'
@@ -72,5 +77,23 @@ describe('failureLines', () => {
       'src/d.test.ts: beforeAll threw',
       'src/e.test.ts: Parse failure',
     ])
+  })
+})
+
+describe('the pre-push job', () => {
+  it('says how to fix a Vitest that cannot start', () => {
+    const folder = mkdtempSync(path.join(tmpdir(), 'pre-push-test-'))
+    try {
+      const run = spawnSync(
+        process.execPath,
+        [path.join(import.meta.dirname, 'pre-push-test.mjs')],
+        { cwd: folder, encoding: 'utf8' },
+      )
+      expect(run.status).toBe(1)
+      expect(run.stderr).toContain('pre-push test: could not start Vitest')
+      expect(run.stderr).toContain('run npm ci')
+    } finally {
+      rmSync(folder, { recursive: true, force: true })
+    }
   })
 })
