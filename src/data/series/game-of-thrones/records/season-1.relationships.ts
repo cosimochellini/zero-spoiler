@@ -26524,6 +26524,1217 @@ const road5 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Winterfell (#1862), stage 5: the returning season-1 owners of the group
+ * through season 5 (episodes 41–50) and A Feast for Crows (chapters
+ * 226–271). The show takes Sansa from the Vale to Winterfell and her
+ * wedding to Ramsay, Petyr's plan with it, and Theon as Reek; the books keep
+ * Sansa in the Vale as Alayne (Sansa I, Alayne I and II: 236, 249, 267) and
+ * tell the Boltons at Winterfell only in A Dance with Dragons, past the
+ * stage, so no book card here tells them (#852). A show entry is ordered at
+ * a Dance chapter its episode lists and a book entry at episode 49, as
+ * `season-5.relationships.ts` explains. Facts from the Game of Thrones
+ * Wiki's season-5 episode pages and A Wiki of Ice and Fire's Feast
+ * chapters 10, 23 and 41.
+ */
+const winterfell5 = {
+  sanPetyr41: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector. At Runestone he tells Lord Royce they are going to the Fingers, then heads west with her instead, somewhere the Lannisters will never find her.',
+      it: 'Il suo protettore. A Runestone dice a lord Royce che andranno alle Dita, poi si dirige a ovest con lei, verso un luogo dove i Lannister non la troveranno mai.',
+    },
+  },
+  sanRobin41: {
+    character: 'robin-arryn',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her young cousin, whom Petyr leaves at Runestone as Lord Yohn Royce’s ward, to learn to fight.',
+      it: 'Il cugino piccolo, che Petyr lascia a Runestone come pupillo di lord Yohn Royce, perché impari a combattere.',
+    },
+  },
+  sanYohn41: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of the Vale', it: 'Lord della Valle' },
+    summary: {
+      en: 'Lord Royce of Runestone, who takes her cousin as his ward.',
+      it: 'Lord Royce di Runestone, che prende come pupillo il cugino di Sansa.',
+    },
+  },
+  sanPetyr42: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector, who takes her out of the Vale. At an inn on the road he points out that Brienne was accused of Renly’s murder.',
+      it: 'Il suo protettore, che la porta via dalla Valle. In una locanda lungo la strada fa notare che Brienne è stata accusata dell’omicidio di Renly.',
+    },
+  },
+  sanBrienne42: {
+    character: 'brienne-of-tarth',
+    type: {
+      en: 'Sworn sword she turns away',
+      it: 'Spada giurata che respinge',
+    },
+    summary: {
+      en: 'Catelyn’s sworn sword, who finds Sansa at an inn and swears to serve Sansa. Sansa turns Brienne away, and Brienne escapes Petyr’s men.',
+      it: 'La spada giurata di Catelyn, che trova Sansa in una locanda e giura di servire Sansa. Sansa respinge Brienne, che sfugge agli uomini di Petyr.',
+    },
+  },
+  sanPetyr43: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector, who brings her past Moat Cailin to Winterfell. On the way he tells her she is to marry Ramsay Bolton, and that there she can take her revenge.',
+      it: 'Il suo protettore, che la porta oltre Moat Cailin fino a Grande Inverno. Lungo la strada le dice che sposerà Ramsay Bolton, e che lì potrà vendicarsi.',
+    },
+  },
+  sanRamsay43: {
+    character: 'ramsay-snow',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'Roose Bolton’s son, whom Petyr means her to marry. Ramsay and his father greet her at Winterfell.',
+      it: 'Il figlio di Roose Bolton, che Petyr vuole farle sposare. Ramsay e il padre la accolgono a Grande Inverno.',
+    },
+  },
+  sanRoose43: {
+    character: 'roose-bolton',
+    type: { en: 'Warden of the North', it: 'Protettore del Nord' },
+    summary: {
+      en: 'The Warden of the North, who betrayed her family at the Twins and now holds Winterfell. He welcomes her home, and she answers him politely.',
+      it: 'Il Protettore del Nord, che ha tradito gli Stark alle Torri Gemelle e ora tiene Grande Inverno. Le dà il benvenuto a casa, e lei gli risponde con cortesia.',
+    },
+  },
+  sanPetyr44: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector, who finds her in the crypts and leaves for King’s Landing at Cersei’s summons. He tells her Stannis will likely take Winterfell and make her ruler of the North; if not, as Ramsay’s wife she can work against the Boltons from within. Petyr kisses her before he leaves.',
+      it: 'Il suo protettore, che la trova nelle cripte e parte per Approdo del Re su convocazione di Cersei. Le dice che probabilmente Stannis prenderà Grande Inverno e farà di lei la signora del Nord; altrimenti, come moglie di Ramsay, potrà lavorare contro i Bolton dall’interno. Prima di partire Petyr la bacia.',
+    },
+  },
+  sanStannis44: {
+    character: 'stannis-baratheon',
+    type: { en: 'Claimant', it: 'Pretendente' },
+    summary: {
+      en: 'The claimant Petyr expects to march on Winterfell. Petyr tells her Stannis would make her ruler of the North.',
+      it: 'Il pretendente che secondo Petyr marcerà su Grande Inverno. Petyr le dice che Stannis farebbe di lei la signora del Nord.',
+    },
+  },
+  sanRamsay45: {
+    character: 'ramsay-snow',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'Her betrothed. At dinner he toasts their wedding, makes Reek apologise to her for killing Bran and Rickon, and has Reek chosen to give her away.',
+      it: 'Il suo promesso sposo. A cena brinda alle loro nozze, costringe Reek a scusarsi con lei per aver ucciso Bran e Rickon e fa scegliere Reek per accompagnarla all’altare.',
+    },
+  },
+  sanTheon45: {
+    character: 'theon-greyjoy',
+    type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
+    summary: {
+      en: 'Theon, who grew up at Winterfell, now Ramsay’s servant Reek. Myranda leads her to the kennels, where Theon will not answer to his name.',
+      it: 'Theon, cresciuto a Grande Inverno, ora Reek, il servo di Ramsay. Myranda la porta ai canili, dove Theon non risponde al proprio nome.',
+    },
+  },
+  sanMyranda45: {
+    character: 'myranda',
+    type: { en: 'Ramsay’s lover', it: 'Amante di Ramsay' },
+    summary: {
+      en: 'A woman of Ramsay’s, who talks to her of Catelyn’s death and leads her down to the kennels to see Reek.',
+      it: 'Una donna di Ramsay, che le parla della morte di Catelyn e la porta giù ai canili a vedere Reek.',
+    },
+  },
+  sanWalda45: {
+    character: 'walda-frey',
+    type: { en: 'Roose’s wife', it: 'Moglie di Roose' },
+    summary: {
+      en: 'Roose’s wife, who announces at dinner that she is carrying a son. The news unsettles Ramsay, to Sansa’s pleasure.',
+      it: 'La moglie di Roose, che a cena annuncia di aspettare un maschio. La notizia turba Ramsay, con piacere di Sansa.',
+    },
+  },
+  sanRoose45: {
+    character: 'roose-bolton',
+    type: { en: 'Warden of the North', it: 'Protettore del Nord' },
+    summary: {
+      en: 'The Warden of the North, who betrayed her family at the Twins. At dinner he lets Reek be the one to give her away.',
+      it: 'Il Protettore del Nord, che ha tradito gli Stark alle Torri Gemelle. A cena accetta che sia Reek ad accompagnarla all’altare.',
+    },
+  },
+  sanRamsay46: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, wed to her in the godswood of Winterfell. On their wedding night he rapes her and makes Reek watch.',
+      it: 'Suo marito, che la sposa nel parco degli dei di Grande Inverno. La prima notte di nozze la violenta e costringe Reek a guardare.',
+    },
+  },
+  sanTheon46: {
+    character: 'theon-greyjoy',
+    type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
+    summary: {
+      en: 'Ramsay’s servant Reek. She refuses Reek’s arm, but Reek gives her away at the wedding, and Ramsay makes him stay on the wedding night.',
+      it: 'Reek, il servo di Ramsay. Lei rifiuta il braccio di Reek, ma è Reek ad accompagnarla all’altare, e Ramsay lo costringe a restare la prima notte di nozze.',
+    },
+  },
+  sanMyranda46: {
+    character: 'myranda',
+    type: { en: 'Ramsay’s lover', it: 'Amante di Ramsay' },
+    summary: {
+      en: 'Ramsay’s lover, who bathes her before the wedding and tells her of the girls Ramsay tired of. Sansa asks how long Myranda has loved him and sends her away.',
+      it: 'L’amante di Ramsay, che le fa il bagno prima delle nozze e le racconta delle ragazze di cui Ramsay si è stancato. Sansa le chiede da quanto tempo ami Ramsay e la manda via.',
+    },
+  },
+  sanRoose46: {
+    character: 'roose-bolton',
+    type: { en: 'Father-in-law', it: 'Suocero' },
+    summary: {
+      en: 'Ramsay’s father, the Warden of the North, who officiates at her wedding to Ramsay. Roose betrayed her family at the Twins.',
+      it: 'Il padre di Ramsay, Protettore del Nord, che celebra le nozze di Sansa e Ramsay. Roose ha tradito gli Stark alle Torri Gemelle.',
+    },
+  },
+  sanRamsay47: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who keeps her locked in her room and forces himself on her every night. On the walls he shows her the flayed body of the old woman who promised Sansa help, and tells her Reek told him everything.',
+      it: 'Suo marito, che la tiene rinchiusa in camera e ogni notte la costringe a subirlo. Sulle mura le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto, e le dice che Reek gli ha raccontato tutto.',
+    },
+  },
+  sanTheon47: {
+    character: 'theon-greyjoy',
+    type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
+    summary: {
+      en: 'Ramsay’s servant Reek, who brings her food. She calls Reek by his true name and makes him promise to light a candle in a tower, the signal for her allies; Reek takes the candle to Ramsay instead.',
+      it: 'Reek, il servo di Ramsay, che le porta da mangiare. Lei chiama Reek con il vero nome di lui e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; Reek invece porta la candela a Ramsay.',
+    },
+  },
+  sanWalda47: {
+    character: 'walda-frey',
+    type: { en: 'Roose’s wife', it: 'Moglie di Roose' },
+    summary: {
+      en: 'Roose’s wife, with child. Sansa reminds Ramsay that a trueborn son would have a stronger claim to the North than a legitimised bastard.',
+      it: 'La moglie di Roose, incinta. Sansa ricorda a Ramsay che un figlio legittimo avrebbe sul Nord una pretesa più forte di quella di un bastardo legittimato.',
+    },
+  },
+  sanTheon48: {
+    character: 'theon-greyjoy',
+    type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
+    summary: {
+      en: 'Ramsay’s servant Reek. Reek tells her that Ramsay broke him after a failed escape, and that the boys Theon killed at Winterfell were two farm boys, not Bran and Rickon.',
+      it: 'Reek, il servo di Ramsay. Reek le dice che Ramsay lo ha spezzato dopo un tentativo di fuga, e che i ragazzi uccisi da Theon a Grande Inverno erano due figli di contadini, non Bran e Rickon.',
+    },
+  },
+  sanBran48: {
+    character: 'bran-stark',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her younger brother, whom she believed dead. Theon tells her that the boys killed at Winterfell were not Bran and Rickon.',
+      it: 'Il fratello minore, che credeva morto. Theon le dice che i ragazzi uccisi a Grande Inverno non erano Bran e Rickon.',
+    },
+  },
+  sanMyranda50: {
+    character: 'myranda',
+    type: { en: 'Ramsay’s lover', it: 'Amante di Ramsay' },
+    summary: {
+      en: 'Ramsay’s lover, who stops her on the walls with a bow. Theon throws Myranda to her death from the walls.',
+      it: 'L’amante di Ramsay, che la ferma sulle mura con l’arco. Theon getta Myranda dalle mura, uccidendola.',
+    },
+  },
+  sanTheon50: {
+    character: 'theon-greyjoy',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Theon, who stops Myranda from shooting Sansa. With Ramsay riding back from the battle, Theon and Sansa leap from the walls of Winterfell together.',
+      it: 'Theon, che impedisce a Myranda di colpire Sansa con una freccia. Mentre Ramsay torna dalla battaglia, Theon e Sansa saltano insieme dalle mura di Grande Inverno.',
+    },
+  },
+  sanRamsay50: {
+    character: 'ramsay-snow',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who rides out against Stannis. She escapes her room and lights the candle, and the armies meet; Ramsay is riding back as she leaps from the walls.',
+      it: 'Suo marito, che esce a combattere contro Stannis. Lei fugge dalla stanza e accende la candela, e gli eserciti si scontrano; Ramsay sta tornando quando lei salta dalle mura.',
+    },
+  },
+  sanStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Claimant', it: 'Pretendente' },
+    summary: {
+      en: 'The claimant whose army she sees meet the Boltons before Winterfell after she lights the candle.',
+      it: 'Il pretendente il cui esercito vede scontrarsi con i Bolton davanti a Grande Inverno dopo aver acceso la candela.',
+    },
+  },
+  sanPetyr236: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector, who passes her off as his daughter Alayne. He has her back the singer’s confession to Lysa’s murder before Lord Nestor Royce, and grants Nestor the Gates of the Moon.',
+      it: 'Il suo protettore, che la fa passare per sua figlia Alayne. Le fa confermare davanti a lord Nestor Royce la confessione del cantore sull’omicidio di Lysa, e concede a Nestor le Porte della Luna.',
+    },
+  },
+  sanMarillion236: {
+    character: 'marillion',
+    type: { en: 'Singer', it: 'Cantore' },
+    summary: {
+      en: 'The singer who tried to force himself on her. He confesses to Lysa’s murder, and she backs the lie before Lord Nestor; Marillion is shut in a sky cell.',
+      it: 'Il cantore che ha cercato di approfittare di lei. Confessa l’omicidio di Lysa, e lei conferma la menzogna davanti a lord Nestor; Marillion viene chiuso in una cella del cielo.',
+    },
+  },
+  sanRobin236: {
+    character: 'robin-arryn',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her young cousin, who creeps into her bed at night since his mother died and asks if she is his mother now. She says yes.',
+      it: 'Il cugino piccolo, che dalla morte della madre di Robin si infila di notte nel letto di Sansa e le chiede se ora è lei la mamma di Robin. Sansa risponde di sì.',
+    },
+  },
+  sanNestor236: {
+    character: 'nestor-royce',
+    type: { en: 'High Steward', it: 'Alto attendente' },
+    summary: {
+      en: 'The High Steward of the Vale, who comes up to the Eyrie to look into Lysa’s death. He believes Sansa’s account, and Petyr grants him the Gates of the Moon.',
+      it: 'L’Alto attendente della Valle, che sale al Nido dell’Aquila per indagare sulla morte di Lysa. Crede al racconto di Sansa, e Petyr gli concede le Porte della Luna.',
+    },
+  },
+  sanLothor236: {
+    character: 'lothor-brune',
+    type: { en: 'Petyr’s knight', it: 'Cavaliere di Petyr' },
+    summary: {
+      en: 'Petyr’s knight, who knows who she really is. At her request he locks her young cousin in the boy’s room at night.',
+      it: 'Il cavaliere di Petyr, che sa chi è lei davvero. Su richiesta di Sansa chiude il cugino piccolo nella stanza del ragazzo per la notte.',
+    },
+  },
+  sanPetyr249: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector, who calls her his daughter. At the parley with the Lords Declarant he wins a year as Lord Protector, and afterwards tells her what he expects that year to bring.',
+      it: 'Il suo protettore, che la chiama figlia. Al colloquio con i lord dichiaranti ottiene un anno come Lord Protettore, e poi le spiega cosa si aspetta da quell’anno.',
+    },
+  },
+  sanYohn249: {
+    character: 'yohn-royce',
+    type: { en: 'Lord Declarant', it: 'Lord dichiarante' },
+    summary: {
+      en: 'The lord of Runestone, who met her at Winterfell years ago. He leads the Lords Declarant up to the Eyrie to remove Petyr, and alone refuses Petyr his year.',
+      it: 'Il lord di Runestone, che l’ha conosciuta anni fa a Grande Inverno. Guida i lord dichiaranti al Nido dell’Aquila per deporre Petyr, ed è l’unico a non concedere l’anno a Petyr.',
+    },
+  },
+  sanLyn249: {
+    character: 'lyn-corbray',
+    type: { en: 'Knight of the Vale', it: 'Cavaliere della Valle' },
+    summary: {
+      en: 'A knight who has sided with the Lords Declarant. He draws his sword at the parley, and Petyr tells her Ser Lyn can be bought.',
+      it: 'Un cavaliere schierato con i lord dichiaranti. Al colloquio sguaina la spada, e Petyr le dice che ser Lyn si può comprare.',
+    },
+  },
+  sanRobin249: {
+    character: 'robin-arryn',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her young cousin, who says he still hears the singer at night. She tells Robin, on Petyr’s word, that Marillion is dead.',
+      it: 'Il cugino piccolo, che dice di sentire ancora il cantore di notte. Lei assicura a Robin, sulla parola di Petyr, che Marillion è morto.',
+    },
+  },
+  sanMarillion249: {
+    character: 'marillion',
+    type: { en: 'Singer', it: 'Cantore' },
+    summary: {
+      en: 'The singer whose confession she backed. She tells her cousin, on Petyr’s word, that Marillion is dead.',
+      it: 'Il cantore di cui ha confermato la confessione. Sansa dice a Robin, sulla parola di Petyr, che Marillion è morto.',
+    },
+  },
+  sanPetyr267: {
+    character: 'petyr-baelish',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Her protector, who calls her his daughter. At the Gates of the Moon he gives her a marriage contract with Harrold Hardyng, young Lord Robin’s heir, and tells her that when Robin dies the knights of the Vale will win back Winterfell for her.',
+      it: 'Il suo protettore, che la chiama figlia. Alle Porte della Luna le dà un contratto di matrimonio con Harrold Hardyng, erede del giovane lord Robin, e le dice che quando Robin morirà i cavalieri della Valle riconquisteranno Grande Inverno per lei.',
+    },
+  },
+  sanRobin267: {
+    character: 'robin-arryn',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her young cousin, whom she coaxes out of bed for the descent to the Gates of the Moon and carries across a gorge while he shakes.',
+      it: 'Il cugino piccolo, che convince ad alzarsi per la discesa verso le Porte della Luna e porta in braccio attraverso una gola mentre Robin trema.',
+    },
+  },
+  sanMya267: {
+    character: 'mya-stone',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'King Robert’s bastard daughter, who leads the household down the mountain on mules.',
+      it: 'La figlia bastarda di re Robert, che guida la servitù giù dalla montagna a dorso di mulo.',
+    },
+  },
+  sanLothor267: {
+    character: 'lothor-brune',
+    type: { en: 'Petyr’s knight', it: 'Cavaliere di Petyr' },
+    summary: {
+      en: 'Petyr’s knight, who fetches her to get her cousin out of bed for the descent. She believes Lothor is fond of Mya Stone.',
+      it: 'Il cavaliere di Petyr, che va a chiamarla perché faccia alzare il cugino per la discesa. Lei crede che Lothor abbia un debole per Mya Stone.',
+    },
+  },
+  sanJon267: {
+    character: 'jon-snow',
+    type: { en: 'Half-brother', it: 'Fratellastro' },
+    summary: {
+      en: 'Her half-brother, now Lord Commander of the Night’s Watch, as Lord Nestor’s daughter tells her on the way down. Sansa thinks it would be sweet to see him again.',
+      it: 'Il fratellastro, ora Lord Comandante dei Guardiani della notte, come le racconta la figlia di lord Nestor durante la discesa. Sansa pensa che sarebbe bello rivederlo.',
+    },
+  },
+  petSansa41: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he takes out of the Vale. He tells Lord Royce they are going to the Fingers, and heads west with her instead.',
+      it: 'La ragazza Stark che porta via dalla Valle. Dice a lord Royce che andranno alle Dita, e invece si dirige a ovest con lei.',
+    },
+  },
+  petRobin41: {
+    character: 'robin-arryn',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Lysa’s young son, whom he leaves at Runestone as Lord Yohn Royce’s ward, to learn to fight.',
+      it: 'Il figlio piccolo di Lysa, che lascia a Runestone come pupillo di lord Yohn Royce, perché impari a combattere.',
+    },
+  },
+  petYohn41: {
+    character: 'yohn-royce',
+    type: { en: 'Lord of the Vale', it: 'Lord della Valle' },
+    summary: {
+      en: 'Lord Royce of Runestone, who takes Robin as his ward. Petyr tells Yohn that Sansa is going with Petyr to the Fingers.',
+      it: 'Lord Royce di Runestone, che prende Robin come pupillo. Petyr dice a Yohn che Sansa andrà con Petyr alle Dita.',
+    },
+  },
+  petSansa42: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he takes out of the Vale. At an inn she turns away Brienne, who then escapes his men.',
+      it: 'La ragazza Stark che porta via dalla Valle. In una locanda lei respinge Brienne, che poi sfugge agli uomini di Petyr.',
+    },
+  },
+  petBrienne42: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Sworn sword', it: 'Spada giurata' },
+    summary: {
+      en: 'Catelyn’s sworn sword, who finds them at an inn and swears to serve Sansa. Petyr points out that Brienne was accused of Renly’s murder.',
+      it: 'La spada giurata di Catelyn, che li trova in una locanda e giura di servire Sansa. Petyr fa notare che Brienne è stata accusata dell’omicidio di Renly.',
+    },
+  },
+  petSansa43: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he brings to Winterfell. Past Moat Cailin he tells her she is to marry Ramsay Bolton.',
+      it: 'La ragazza Stark che porta a Grande Inverno. Oltre Moat Cailin le dice che sposerà Ramsay Bolton.',
+    },
+  },
+  petRamsay43: {
+    character: 'ramsay-snow',
+    type: { en: 'Sansa’s betrothed', it: 'Promesso sposo di Sansa' },
+    summary: {
+      en: 'Roose Bolton’s son, whom Sansa is to marry. Petyr warns Ramsay not to harm her.',
+      it: 'Il figlio di Roose Bolton, che Sansa dovrà sposare. Petyr avverte Ramsay di non farle del male.',
+    },
+  },
+  petRoose46: {
+    character: 'roose-bolton',
+    type: { en: 'Warden of the North', it: 'Protettore del Nord' },
+    summary: {
+      en: 'The Warden of the North, who doubted Petyr’s reasons for turning on the Lannisters and demanded to read every letter Petyr sent to King’s Landing.',
+      it: 'Il Protettore del Nord, che ha dubitato delle ragioni per cui Petyr ha voltato le spalle ai Lannister e ha preteso di leggere ogni lettera che Petyr mandava ad Approdo del Re.',
+    },
+  },
+  petRoose43: {
+    character: 'roose-bolton',
+    type: { en: 'Warden of the North', it: 'Protettore del Nord' },
+    summary: {
+      en: 'The Warden of the North, who doubts Petyr’s reasons for turning on the Lannisters and demands to read every letter Petyr sends to King’s Landing.',
+      it: 'Il Protettore del Nord, che dubita delle ragioni per cui Petyr ha voltato le spalle ai Lannister e pretende di leggere ogni lettera che Petyr manda ad Approdo del Re.',
+    },
+  },
+  petSansa44: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he leaves at Winterfell. In the crypts he tells her Stannis will likely take the castle and make her ruler of the North; if not, as Ramsay’s wife she can work against the Boltons from within. Petyr kisses her and rides for King’s Landing.',
+      it: 'La ragazza Stark che lascia a Grande Inverno. Nelle cripte le dice che probabilmente Stannis prenderà il castello e farà di lei la signora del Nord; altrimenti, come moglie di Ramsay, potrà lavorare contro i Bolton dall’interno. Petyr la bacia e parte per Approdo del Re.',
+    },
+  },
+  petCersei44: {
+    character: 'cersei-lannister',
+    type: { en: 'King’s mother', it: 'Madre del re' },
+    summary: {
+      en: 'The king’s mother, who summons him back to King’s Landing.',
+      it: 'La madre del re, che lo convoca ad Approdo del Re.',
+    },
+  },
+  petStannis44: {
+    character: 'stannis-baratheon',
+    type: { en: 'Claimant', it: 'Pretendente' },
+    summary: {
+      en: 'The claimant Petyr, leaving Winterfell, expected to beat the Boltons.',
+      it: 'Il pretendente che Petyr, lasciando Grande Inverno, dava per vincitore contro i Bolton.',
+    },
+  },
+  petCersei46: {
+    character: 'cersei-lannister',
+    type: { en: 'King’s mother', it: 'Madre del re' },
+    summary: {
+      en: 'The king’s mother, who summoned him. Petyr tells her the Boltons mean to wed Sansa to Ramsay, without saying that the match is his own doing, offers the knights of the Vale against the winner in the North, and asks to be named Warden of the North.',
+      it: 'La madre del re, che lo ha convocato. Petyr le dice che i Bolton vogliono dare Sansa in sposa a Ramsay, senza dire di aver combinato lui il matrimonio, le offre i cavalieri della Valle contro il vincitore al Nord e chiede di essere nominato Protettore del Nord.',
+    },
+  },
+  petLancel46: {
+    character: 'lancel-lannister',
+    type: { en: 'Sparrow', it: 'Passero' },
+    summary: {
+      en: 'A Lannister knight of the Faith Militant, who warns him the new King’s Landing will not stand for Petyr’s brothels.',
+      it: 'Un cavaliere Lannister del Credo Militante, che lo avverte che la nuova Approdo del Re non tollererà i bordelli di Petyr.',
+    },
+  },
+  petSansa46: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he left at Winterfell. In King’s Landing he tells Cersei the Boltons mean to wed Sansa to Ramsay.',
+      it: 'La ragazza Stark che ha lasciato a Grande Inverno. Ad Approdo del Re dice a Cersei che i Bolton vogliono dare Sansa in sposa a Ramsay.',
+    },
+  },
+  petOlenna47: {
+    character: 'olenna-tyrell',
+    type: { en: 'Ally', it: 'Alleata' },
+    summary: {
+      en: 'The Queen of Thorns, who meets him in his ransacked brothel. She reminds him of their part in Joffrey’s death and warns him against silencing her; he offers her what he gave Cersei, a handsome young man.',
+      it: 'La Regina di Spine, che lo incontra nel bordello saccheggiato di Petyr. Gli ricorda la parte che hanno avuto nella morte di Joffrey e lo avverte di non provare a farla tacere; lui le offre quello che ha dato a Cersei, un bel giovane.',
+    },
+  },
+  petSansa236: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The Stark girl he passes off as his daughter Alayne. He has her back Marillion’s confession before Lord Nestor.',
+      it: 'La ragazza Stark che fa passare per sua figlia Alayne. Le fa confermare davanti a lord Nestor la confessione di Marillion.',
+    },
+  },
+  petMarillion236: {
+    character: 'marillion',
+    type: { en: 'Scapegoat', it: 'Capro espiatorio' },
+    summary: {
+      en: 'The singer who confesses to Lysa’s murder. In return Petyr spares Marillion’s life and voice, and Marillion is shut in a sky cell.',
+      it: 'Il cantore che confessa l’omicidio di Lysa. In cambio Petyr gli risparmia la vita e la voce, e Marillion viene chiuso in una cella del cielo.',
+    },
+  },
+  petNestor236: {
+    character: 'nestor-royce',
+    type: { en: 'High Steward', it: 'Alto attendente' },
+    summary: {
+      en: 'The High Steward of the Vale, who believes the confession and warns Petyr that Yohn Royce is gathering lords against Petyr. Petyr grants Nestor and his heirs the Gates of the Moon.',
+      it: 'L’Alto attendente della Valle, che crede alla confessione e avverte Petyr che Yohn Royce sta radunando dei lord contro Petyr. Petyr concede a Nestor e ai suoi eredi le Porte della Luna.',
+    },
+  },
+  petLothor236: {
+    character: 'lothor-brune',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'His knight, who knows who Alayne really is. Lothor and Oswell Kettleblack watch each other for Petyr.',
+      it: 'Il suo cavaliere, che sa chi è davvero Alayne. Lothor e Oswell Kettleblack si sorvegliano a vicenda per conto di Petyr.',
+    },
+  },
+  petOswell236: {
+    character: 'oswell-kettleblack',
+    type: { en: 'Man in his service', it: 'Uomo al suo servizio' },
+    summary: {
+      en: 'The man who rowed Sansa away from King’s Landing. Oswell knows who Alayne is, and he and Lothor Brune watch each other for Petyr.',
+      it: 'L’uomo che ha portato Sansa in barca via da Approdo del Re. Oswell sa chi è Alayne, e lui e Lothor Brune si sorvegliano a vicenda per conto di Petyr.',
+    },
+  },
+  petSansa249: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The girl he calls his daughter Alayne. She leads the Lords Declarant to his solar; afterwards he tells her what he expects of the year he has won.',
+      it: 'La ragazza che chiama sua figlia Alayne. Lei guida i lord dichiaranti fino alle stanze di Petyr; dopo, lui le spiega cosa si aspetta dall’anno che ha ottenuto.',
+    },
+  },
+  petYohn249: {
+    character: 'yohn-royce',
+    type: { en: 'Lord Declarant', it: 'Lord dichiarante' },
+    summary: {
+      en: 'The lord of Runestone, who leads the Lords Declarant up to the Eyrie to remove Petyr and foster young Lord Robin at Runestone. Every lord but Yohn gives Petyr a year.',
+      it: 'Il lord di Runestone, che guida i lord dichiaranti al Nido dell’Aquila per deporre Petyr e crescere il giovane lord Robin a Runestone. Tutti i lord tranne Yohn concedono un anno a Petyr.',
+    },
+  },
+  petLyn249: {
+    character: 'lyn-corbray',
+    type: { en: 'Knight of the Vale', it: 'Cavaliere della Valle' },
+    summary: {
+      en: 'A knight who has sided with the Lords Declarant. He draws his sword at the parley and angers the other lords. Petyr tells Sansa that Ser Lyn can be bought.',
+      it: 'Un cavaliere schierato con i lord dichiaranti. Al colloquio sguaina la spada e irrita gli altri lord. Petyr dice a Sansa che ser Lyn si può comprare.',
+    },
+  },
+  petAnya249: {
+    character: 'anya-waynwood',
+    type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
+    summary: {
+      en: 'The lady of Ironoaks, one of the Lords Declarant. Petyr asks her to send Harrold Hardyng to the Eyrie as Petyr’s ward, and the lords scorn the request; she gives Petyr his year.',
+      it: 'La lady di Ironoaks, una dei lord dichiaranti. Petyr le chiede di mandare Harrold Hardyng al Nido dell’Aquila come pupillo di Petyr, e i lord respingono la richiesta con disprezzo; Anya concede a Petyr un anno.',
+    },
+  },
+  petLothor249: {
+    character: 'lothor-brune',
+    type: { en: 'Knight', it: 'Cavaliere' },
+    summary: {
+      en: 'His knight, who stands at the door of Petyr’s solar during the parley. When Ser Lyn draws, Lothor reaches for his own sword.',
+      it: 'Il suo cavaliere, che durante il colloquio sta alla porta delle stanze di Petyr e mette mano alla spada quando ser Lyn sguaina la sua.',
+    },
+  },
+  petSansa267: {
+    character: 'sansa-stark',
+    type: { en: 'Stark girl', it: 'Ragazza Stark' },
+    summary: {
+      en: 'The girl he calls his daughter Alayne. At the Gates of the Moon he gives her a marriage contract with Harrold Hardyng, young Lord Robin’s heir, and tells her that when Robin dies the knights of the Vale will win back Winterfell for her.',
+      it: 'La ragazza che chiama sua figlia Alayne. Alle Porte della Luna le dà un contratto di matrimonio con Harrold Hardyng, erede del giovane lord Robin, e le dice che quando Robin morirà i cavalieri della Valle riconquisteranno Grande Inverno per lei.',
+    },
+  },
+  petRobin267: {
+    character: 'robin-arryn',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Lysa’s young son, the lord of the Eyrie. The boy’s heir, Petyr tells Sansa, is Harrold Hardyng.',
+      it: 'Il figlio piccolo di Lysa, lord del Nido dell’Aquila. L’erede del ragazzo, dice Petyr a Sansa, è Harrold Hardyng.',
+    },
+  },
+  petAnya267: {
+    character: 'anya-waynwood',
+    type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
+    summary: {
+      en: 'The lady of Ironoaks, who agrees to a marriage contract between Harrold Hardyng and Petyr’s daughter Alayne. House Waynwood is deep in debt, much of it now owed to Petyr.',
+      it: 'La lady di Ironoaks, che accetta un contratto di matrimonio tra Harrold Hardyng e Alayne, la figlia di Petyr. La casata Waynwood è piena di debiti, molti dei quali ora con Petyr.',
+    },
+  },
+  petCersei267: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, whose downfall he tells Sansa about at the Gates of the Moon.',
+      it: 'La regina reggente, della cui caduta Petyr parla a Sansa alle Porte della Luna.',
+    },
+  },
+  theSansa43: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, back at Winterfell. Theon serves the Boltons’ table and hides his face from her.',
+      it: 'La figlia di Eddard, tornata a Grande Inverno. Theon serve alla tavola dei Bolton e le nasconde il volto.',
+    },
+  },
+  theRamsay43: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'The master he serves at Winterfell, waiting at the Boltons’ table.',
+      it: 'Il padrone che serve a Grande Inverno, alla tavola dei Bolton.',
+    },
+  },
+  theRoose43: {
+    character: 'roose-bolton',
+    type: { en: 'Ramsay’s father', it: 'Padre di Ramsay' },
+    summary: {
+      en: 'Ramsay’s father, whom Theon serves at table at Winterfell. Roose scolds Ramsay for flaying Lord Cerwyn’s family.',
+      it: 'Il padre di Ramsay, che Theon serve a tavola a Grande Inverno. Roose rimprovera Ramsay per aver scuoiato la famiglia di lord Cerwyn.',
+    },
+  },
+  theSansa45: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, who finds Theon in a kennel and calls him by his name. Theon tells her she should not be there. At dinner Ramsay makes Theon apologise to her for killing Bran and Rickon.',
+      it: 'La figlia di Eddard, che trova Theon in un canile e lo chiama per nome. Theon le dice che non dovrebbe essere lì. A cena Ramsay costringe Theon a chiederle scusa per aver ucciso Bran e Rickon.',
+    },
+  },
+  theRamsay45: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, who pretends to punish him for not telling of Sansa’s visit, then forgives him. At dinner Ramsay makes him apologise to Sansa, and has him chosen to give her away.',
+      it: 'Il padrone, che finge di punirlo per non avergli detto della visita di Sansa, poi lo perdona. A cena Ramsay gli fa chiedere scusa a Sansa e lo fa scegliere per accompagnarla all’altare.',
+    },
+  },
+  theMyranda45: {
+    character: 'myranda',
+    type: { en: 'Ramsay’s lover', it: 'Amante di Ramsay' },
+    summary: {
+      en: 'Ramsay’s lover, who leads Sansa down to the kennels where Theon sleeps.',
+      it: 'L’amante di Ramsay, che porta Sansa giù ai canili dove dorme Theon.',
+    },
+  },
+  theSansa46: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Eddard’s daughter, who refuses Theon’s arm. Theon gives her away to Ramsay in the godswood, and Ramsay makes him watch their wedding night.',
+      it: 'La figlia di Eddard, che rifiuta il braccio di Theon. Theon la accompagna all’altare e la consegna a Ramsay nel parco degli dei, e Ramsay lo costringe a guardare la prima notte di nozze.',
+    },
+  },
+  theRamsay46: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, who lets him call himself Theon Greyjoy at the wedding, then makes him stay in the bedchamber.',
+      it: 'Il padrone, che alle nozze gli permette di presentarsi come Theon Greyjoy, poi lo costringe a restare nella camera nuziale.',
+    },
+  },
+  theSansa47: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Ramsay’s wife, locked in her room. She calls Theon by his true name and makes him promise to light a candle in a tower, the signal for her allies; Theon takes the candle to Ramsay.',
+      it: 'La moglie di Ramsay, rinchiusa in camera. Sansa chiama Theon con il vero nome di Theon e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; Theon porta la candela a Ramsay.',
+    },
+  },
+  theRamsay47: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, to whom he brings the candle meant to signal Sansa’s allies.',
+      it: 'Il padrone, a cui porta la candela che doveva fare da segnale agli alleati di Sansa.',
+    },
+  },
+  theSansa48: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Ramsay’s wife. Theon tells her that Ramsay broke him after a failed escape, and that the boys Theon killed at Winterfell were two farm boys, not Bran and Rickon.',
+      it: 'La moglie di Ramsay. Theon le dice che Ramsay lo ha spezzato dopo un tentativo di fuga, e che i ragazzi uccisi da Theon a Grande Inverno erano due figli di contadini, non Bran e Rickon.',
+    },
+  },
+  theMyranda50: {
+    character: 'myranda',
+    type: { en: 'Ramsay’s lover', it: 'Amante di Ramsay' },
+    summary: {
+      en: 'Ramsay’s lover, who stops Sansa on the walls with a bow. Theon throws Myranda to her death from the walls.',
+      it: 'L’amante di Ramsay, che ferma Sansa sulle mura con l’arco. Theon getta Myranda dalle mura, uccidendola.',
+    },
+  },
+  theSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'Ramsay’s wife. Theon saves her from Myranda, and with Ramsay riding back from the battle, Theon and Sansa leap from the walls of Winterfell together.',
+      it: 'La moglie di Ramsay. Theon la salva da Myranda e, mentre Ramsay torna dalla battaglia, Theon e Sansa saltano insieme dalle mura di Grande Inverno.',
+    },
+  },
+  theRamsay50: {
+    character: 'ramsay-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, riding back to Winterfell from the battle as Theon and Sansa leap from the walls.',
+      it: 'Il padrone, che torna a Grande Inverno dalla battaglia mentre Theon e Sansa saltano dalle mura.',
+    },
+  },
+  rooRamsay43: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, whom he scolds for flaying Lord Cerwyn’s family: terror alone will not hold the North. Roose means to secure it by marrying Ramsay to Sansa Stark.',
+      it: 'Suo figlio, che rimprovera per aver scuoiato la famiglia di lord Cerwyn: il terrore da solo non basta a tenere il Nord. Roose vuole assicurarselo facendo sposare Ramsay con Sansa Stark.',
+    },
+  },
+  rooSansa43: {
+    character: 'sansa-stark',
+    type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
+    summary: {
+      en: 'Catelyn’s daughter, whom Petyr brings to Winterfell to marry Ramsay. Roose welcomes her.',
+      it: 'La figlia di Catelyn, che Petyr porta a Grande Inverno per farle sposare Ramsay. Roose le dà il benvenuto.',
+    },
+  },
+  rooPetyr45: {
+    character: 'petyr-baelish',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Littlefinger, who brought Sansa to Winterfell. Roose doubted Petyr’s reasons for turning on the Lannisters and demanded to read every letter Petyr sent to King’s Landing.',
+      it: 'Ditocorto, che ha portato Sansa a Grande Inverno. Roose ha dubitato delle ragioni per cui Petyr ha voltato le spalle ai Lannister e ha preteso di leggere ogni lettera che Petyr mandava ad Approdo del Re.',
+    },
+  },
+  rooPetyr43: {
+    character: 'petyr-baelish',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Littlefinger, who brings Sansa to Winterfell. Roose doubts Petyr’s reasons for turning on the Lannisters and demands to read every letter Petyr sends to King’s Landing.',
+      it: 'Ditocorto, che porta Sansa a Grande Inverno. Roose dubita delle ragioni per cui Petyr ha voltato le spalle ai Lannister e pretende di leggere ogni lettera che Petyr manda ad Approdo del Re.',
+    },
+  },
+  rooTheon43: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Ramsay’s servant Reek, who waits on Roose and Ramsay at table.',
+      it: 'Reek, il servo di Ramsay, che serve Roose e Ramsay a tavola.',
+    },
+  },
+  rooWalda45: {
+    character: 'walda-frey',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, whom he has announce at dinner that she is carrying a son.',
+      it: 'Sua moglie, a cui a cena fa annunciare di aspettare un maschio.',
+    },
+  },
+  rooRamsay45: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who fears Walda’s child will cost Ramsay the North. Roose tells Ramsay how Ramsay was born, and asks for Ramsay’s help against Stannis.',
+      it: 'Suo figlio, che teme di perdere il Nord a causa del bambino. Roose racconta a Ramsay come è nato Ramsay e gli chiede aiuto contro Stannis.',
+    },
+  },
+  rooStannis45: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant with an army at Castle Black. Stannis’s road to the Iron Throne runs through Winterfell, Roose tells Ramsay.',
+      it: 'Il pretendente con un esercito a Castello Nero. La strada di Stannis verso il Trono di Spade passa per Grande Inverno, dice Roose a Ramsay.',
+    },
+  },
+  rooSansa45: {
+    character: 'sansa-stark',
+    type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
+    summary: {
+      en: 'Ramsay’s betrothed. At dinner Roose lets Reek be the one to give her away.',
+      it: 'La promessa sposa di Ramsay. A cena Roose accetta che sia Reek ad accompagnarla all’altare.',
+    },
+  },
+  rooSansa46: {
+    character: 'sansa-stark',
+    type: { en: 'Daughter-in-law', it: 'Nuora' },
+    summary: {
+      en: 'Ramsay’s wife. Roose officiates at their wedding in the godswood.',
+      it: 'La moglie di Ramsay. Roose celebra le loro nozze nel parco degli dei.',
+    },
+  },
+  rooRamsay48: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who asks for twenty good men to defeat Stannis. Roose would rather wait inside Winterfell and starve Stannis out.',
+      it: 'Suo figlio, che gli chiede venti uomini validi per sconfiggere Stannis. Roose preferirebbe aspettare dentro Grande Inverno e prendere Stannis per fame.',
+    },
+  },
+  rooStannis48: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant marching on Winterfell. Roose means to wait inside the walls until hunger breaks Stannis’s army.',
+      it: 'Il pretendente in marcia su Grande Inverno. Roose intende aspettare dentro le mura finché la fame non avrà spezzato l’esercito di Stannis.',
+    },
+  },
+  rooStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant whose host the Bolton horsemen rout before Winterfell.',
+      it: 'Il pretendente il cui esercito viene travolto dalla cavalleria dei Bolton davanti a Grande Inverno.',
+    },
+  },
+  rooRamsay50: {
+    character: 'ramsay-snow',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, who finishes off the last of Stannis’s men after the battle and rides back to Winterfell.',
+      it: 'Suo figlio, che dopo la battaglia finisce gli ultimi uomini di Stannis e torna a Grande Inverno.',
+    },
+  },
+  rooSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Daughter-in-law', it: 'Nuora' },
+    summary: {
+      en: 'Ramsay’s wife, wed in the godswood with Roose officiating. She leaps from the walls of Winterfell with Reek.',
+      it: 'La moglie di Ramsay, sposata nel parco degli dei con Roose a celebrare il rito. Salta dalle mura di Grande Inverno con Reek.',
+    },
+  },
+  podBrienne41: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for. He reminds her of her oath to Jaime to find the Stark girls; she tells Pod she wants no one following her.',
+      it: 'La donna di cui è scudiero. Le ricorda il giuramento fatto a Jaime di trovare le ragazze Stark; lei risponde a Pod che non vuole nessuno al seguito.',
+    },
+  },
+  podBrienne42: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for. At an inn she swears herself to Sansa and is refused; Pod is thrown from his horse when Petyr’s men give chase.',
+      it: 'La donna di cui è scudiero. In una locanda Brienne giura fedeltà a Sansa e viene respinta; Pod cade da cavallo quando gli uomini di Petyr li inseguono.',
+    },
+  },
+  podSansa42: {
+    character: 'sansa-stark',
+    type: { en: 'Girl they seek', it: 'Ragazza che cercano' },
+    summary: {
+      en: 'Catelyn’s elder daughter, whom Pod spots at an inn with Littlefinger. She turns Brienne away.',
+      it: 'La figlia maggiore di Catelyn, che Pod nota in una locanda con Ditocorto. Sansa respinge Brienne.',
+    },
+  },
+  podPetyr45: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who took Sansa north to Winterfell. His men chased Pod and Brienne from the inn.',
+      it: 'Ditocorto, che ha portato Sansa a nord, a Grande Inverno. I suoi uomini hanno inseguito Pod e Brienne fuori dalla locanda.',
+    },
+  },
+  podPetyr42: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who travels with Sansa. His men chase Pod and Brienne from the inn.',
+      it: 'Ditocorto, che viaggia con Sansa. I suoi uomini inseguono Pod e Brienne fuori dalla locanda.',
+    },
+  },
+  podBrienne43: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for. On the road north she offers to teach him the sword and riding, and tells him how Renly once danced with her.',
+      it: 'La donna di cui è scudiero. Lungo la strada per il Nord si offre di insegnargli a usare la spada e a cavalcare, e gli racconta di quando Renly ballò con lei.',
+    },
+  },
+  podBrienne45: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for. At an inn near Winterfell he suggests Sansa may be safer there, but Brienne does not trust the Boltons.',
+      it: 'La donna di cui è scudiero. In una locanda vicino a Grande Inverno lui suggerisce che lì Sansa potrebbe essere più al sicuro, ma Brienne non si fida dei Bolton.',
+    },
+  },
+  podSansa45: {
+    character: 'sansa-stark',
+    type: { en: 'Girl they seek', it: 'Ragazza che cercano' },
+    summary: {
+      en: 'Catelyn’s elder daughter, held by the Boltons at Winterfell. Brienne sends her word through an old servant.',
+      it: 'La figlia maggiore di Catelyn, nelle mani dei Bolton a Grande Inverno. Brienne le manda un messaggio tramite una vecchia serva.',
+    },
+  },
+  podBrienne50: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Lady he squires for', it: 'Signora di cui è scudiero' },
+    summary: {
+      en: 'The woman he squires for. He warns her that Stannis’s army has come, and she leaves her watch for Sansa’s signal.',
+      it: 'La donna di cui è scudiero. Lui la avverte che è arrivato l’esercito di Stannis, e lei lascia il posto da cui aspettava il segnale di Sansa.',
+    },
+  },
+  podSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Girl they seek', it: 'Ragazza che cercano' },
+    summary: {
+      en: 'Catelyn’s elder daughter, whose signal Brienne watched for near Winterfell. Brienne leaves that watch when Stannis’s army comes.',
+      it: 'La figlia maggiore di Catelyn, di cui Brienne attendeva il segnale vicino a Grande Inverno. Brienne smette di attendere quando arriva l’esercito di Stannis.',
+    },
+  },
+  podStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Claimant', it: 'Pretendente' },
+    summary: {
+      en: 'The claimant whose army reaches Winterfell. Pod brings Brienne word of it.',
+      it: 'Il pretendente il cui esercito arriva a Grande Inverno. Pod ne porta notizia a Brienne.',
+    },
+  },
+  rbnYohn41: {
+    character: 'yohn-royce',
+    type: { en: 'Guardian', it: 'Tutore' },
+    summary: {
+      en: 'The lord of Runestone, who takes him as his ward to train him to fight. Lord Royce doubts the boy will ever be much of a swordsman.',
+      it: 'Il lord di Runestone, che lo prende come pupillo per addestrarlo a combattere. Lord Royce dubita che il ragazzo diventerà mai un buon spadaccino.',
+    },
+  },
+  rbnPetyr41: {
+    character: 'petyr-baelish',
+    type: { en: 'Stepfather', it: 'Patrigno' },
+    summary: {
+      en: 'His mother’s widower, who leaves him with Lord Royce at Runestone.',
+      it: 'Il vedovo di sua madre, che lo lascia a Runestone con lord Royce.',
+    },
+  },
+  rbnSansa41: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, who watches him spar at Runestone, then leaves with Petyr.',
+      it: 'Sua cugina, che lo guarda tirare di scherma a Runestone, poi parte con Petyr.',
+    },
+  },
+  rbnSansa236: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, whose bed he creeps into at night since his mother died. He asks if she is his mother now, and she says yes.',
+      it: 'Sua cugina Sansa, nel cui letto Robin si infila di notte da quando è morta la madre di Robin. Robin chiede a Sansa se ora è lei la sua mamma, e Sansa risponde di sì.',
+    },
+  },
+  rbnLothor236: {
+    character: 'lothor-brune',
+    type: { en: 'Guard', it: 'Guardia' },
+    summary: {
+      en: 'Petyr’s knight, who locks Robin in the boy’s room at night at Sansa’s request.',
+      it: 'Il cavaliere di Petyr, che su richiesta di Sansa chiude Robin di notte nella stanza del ragazzo.',
+    },
+  },
+  rbnMarillion236: {
+    character: 'marillion',
+    type: { en: 'Singer', it: 'Cantore' },
+    summary: {
+      en: 'The singer who confesses to Lady Lysa’s murder. Marillion sings day and night in his sky cell.',
+      it: 'Il cantore che confessa l’omicidio di lady Lysa. Marillion canta giorno e notte nella sua cella del cielo.',
+    },
+  },
+  rbnMarillion249: {
+    character: 'marillion',
+    type: { en: 'Singer', it: 'Cantore' },
+    summary: {
+      en: 'The singer who confessed to Lady Lysa’s murder. Sansa tells Robin that Marillion is dead, but the boy still hears the singing at night.',
+      it: 'Il cantore che ha confessato l’omicidio di lady Lysa. Sansa assicura a Robin che Marillion è morto, ma il ragazzo di notte sente ancora cantare.',
+    },
+  },
+  rbnYohn249: {
+    character: 'yohn-royce',
+    type: { en: 'Lord Declarant', it: 'Lord dichiarante' },
+    summary: {
+      en: 'The lord of Runestone, who comes up to the Eyrie with the Lords Declarant to foster him at Runestone. Petyr refuses to give the boy up.',
+      it: 'Il lord di Runestone, che sale al Nido dell’Aquila con i lord dichiaranti per crescerlo a Runestone. Petyr si rifiuta di consegnare il ragazzo.',
+    },
+  },
+  rbnPetyr249: {
+    character: 'petyr-baelish',
+    type: { en: 'Stepfather', it: 'Patrigno' },
+    summary: {
+      en: 'His stepfather, the Lord Protector, who wins a year from the Lords Declarant and keeps the boy at the Eyrie. Petyr suggests the maester calm the boy’s fits with a sleeping draught.',
+      it: 'Il patrigno, Lord Protettore, che ottiene un anno dai lord dichiaranti e tiene il ragazzo al Nido dell’Aquila. Petyr suggerisce al maestro di calmare le crisi del ragazzo con un sonnifero.',
+    },
+  },
+  rbnSansa267: {
+    character: 'sansa-stark',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, who coaxes him out of bed for the descent to the Gates of the Moon and carries him across a gorge while he shakes.',
+      it: 'Sua cugina, che lo convince ad alzarsi per la discesa verso le Porte della Luna e lo porta in braccio attraverso una gola mentre lui trema.',
+    },
+  },
+  rbnMya267: {
+    character: 'mya-stone',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'King Robert’s bastard daughter, who leads the household down the mountain on mules.',
+      it: 'La figlia bastarda di re Robert, che guida la servitù giù dalla montagna a dorso di mulo.',
+    },
+  },
+  rbnLothor267: {
+    character: 'lothor-brune',
+    type: { en: 'Guard', it: 'Guardia' },
+    summary: {
+      en: 'Petyr’s knight, who fetches Sansa when the boy will not leave his bed for the descent.',
+      it: 'Il cavaliere di Petyr, che va a chiamare Sansa quando il ragazzo non vuole alzarsi per la discesa.',
+    },
+  },
+  yohRobin41: {
+    character: 'robin-arryn',
+    type: { en: 'Ward', it: 'Pupillo' },
+    summary: {
+      en: 'Lord Robin Arryn, whom he takes as his ward at Runestone to train him to fight. Yohn doubts the boy’s skill with a sword.',
+      it: 'Lord Robin Arryn, che prende come pupillo a Runestone per addestrarlo a combattere. Yohn dubita dell’abilità del ragazzo con la spada.',
+    },
+  },
+  yohPetyr41: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    summary: {
+      en: 'Lysa’s widower, who leaves Robin with Yohn. Petyr tells Yohn that Sansa is going with Petyr to the Fingers.',
+      it: 'Il vedovo di Lysa, che affida Robin a Yohn. Petyr dice a Yohn che Sansa andrà con Petyr alle Dita.',
+    },
+  },
+  yohPetyr249: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    summary: {
+      en: 'The Lord Protector, whom Yohn leads the Lords Declarant up to the Eyrie to remove. Every lord but Yohn gives Petyr a year.',
+      it: 'Il Lord Protettore, che Yohn sale a deporre al Nido dell’Aquila alla testa dei lord dichiaranti. Tutti i lord tranne Yohn concedono un anno a Petyr.',
+    },
+  },
+  yohRobin249: {
+    character: 'robin-arryn',
+    type: { en: 'Lord of the Eyrie', it: 'Lord del Nido dell’Aquila' },
+    summary: {
+      en: 'The boy lord, whom the Lords Declarant mean to foster at Runestone. Petyr refuses to give him up.',
+      it: 'Il giovane lord, che i lord dichiaranti vogliono crescere a Runestone. Petyr si rifiuta di consegnarlo.',
+    },
+  },
+  yohLyn249: {
+    character: 'lyn-corbray',
+    type: { en: 'Knight of the Vale', it: 'Cavaliere della Valle' },
+    summary: {
+      en: 'A knight who has sided with the Lords Declarant. When Lyn draws his sword at the parley, Yohn tells him to put it up: they are guests.',
+      it: 'Un cavaliere schierato con i lord dichiaranti. Quando Lyn sguaina la spada al colloquio, Yohn gli ordina di riporla: sono ospiti.',
+    },
+  },
+  yohAnya249: {
+    character: 'anya-waynwood',
+    type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
+    summary: {
+      en: 'Lady Waynwood, one of the Lords Declarant who come up to the Eyrie with him.',
+      it: 'Lady Waynwood, una dei lord dichiaranti che salgono con lui al Nido dell’Aquila.',
+    },
+  },
+  yohSansa249: {
+    character: 'sansa-stark',
+    type: { en: 'Escort', it: 'Accompagnatrice' },
+    summary: {
+      en: 'The girl Petyr calls his daughter Alayne, who leads the Lords Declarant to Petyr’s solar.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne, che guida i lord dichiaranti alle stanze di Petyr.',
+    },
+  },
+  anyPetyr249: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    summary: {
+      en: 'The Lord Protector, whom the Lords Declarant come up to the Eyrie to remove. Petyr asks Anya for Harrold Hardyng as Petyr’s ward; Anya gives Petyr his year.',
+      it: 'Il Lord Protettore, che i lord dichiaranti salgono a deporre al Nido dell’Aquila. Petyr chiede ad Anya Harrold Hardyng come pupillo; Anya concede a Petyr un anno.',
+    },
+  },
+  anyYohn249: {
+    character: 'yohn-royce',
+    type: { en: 'Lord Declarant', it: 'Lord dichiarante' },
+    summary: {
+      en: 'Lord Royce, who leads the Lords Declarant. He alone refuses Petyr his year.',
+      it: 'Lord Royce, che guida i lord dichiaranti. È l’unico a non concedere l’anno a Petyr.',
+    },
+  },
+  anyLyn249: {
+    character: 'lyn-corbray',
+    type: { en: 'Knight of the Vale', it: 'Cavaliere della Valle' },
+    summary: {
+      en: 'A knight who has sided with the Lords Declarant, and draws his sword at the parley.',
+      it: 'Un cavaliere schierato con i lord dichiaranti, che al colloquio sguaina la spada.',
+    },
+  },
+  anyPetyr267: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    summary: {
+      en: 'The Lord Protector, to whom her house owes much. She agrees to a marriage contract between Harrold Hardyng and Petyr’s daughter Alayne.',
+      it: 'Il Lord Protettore, con cui la casata Waynwood è molto indebitata. Lady Anya accetta un contratto di matrimonio tra Harrold Hardyng e Alayne, la figlia di Petyr.',
+    },
+  },
+  anySansa267: {
+    character: 'sansa-stark',
+    type: { en: 'Match for her ward', it: 'Partito per il suo pupillo' },
+    summary: {
+      en: 'The girl Petyr calls his daughter Alayne. Anya agrees to a marriage contract between Alayne and Harrold Hardyng.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne. Anya accetta un contratto di matrimonio tra Alayne e Harrold Hardyng.',
+    },
+  },
+  lynPetyr249: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    summary: {
+      en: 'The Lord Protector, whom the Lords Declarant come to remove. When Petyr dares them to use force, Lyn draws his sword.',
+      it: 'Il Lord Protettore, che i lord dichiaranti vengono a deporre. Quando Petyr li sfida a usare la forza, Lyn sguaina la spada.',
+    },
+  },
+  lynYohn249: {
+    character: 'yohn-royce',
+    type: { en: 'Lord Declarant', it: 'Lord dichiarante' },
+    summary: {
+      en: 'The lord of Runestone, who tells him to put up his sword: they are guests.',
+      it: 'Il lord di Runestone, che gli ordina di rinfoderare la spada: sono ospiti.',
+    },
+  },
+  nesPetyr236: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
+    summary: {
+      en: 'The Lord Protector, who granted Nestor and his heirs the Gates of the Moon. Nestor warned Petyr that Yohn Royce was gathering lords to remove Petyr.',
+      it: 'Il Lord Protettore, che ha concesso a Nestor e ai suoi eredi le Porte della Luna. Nestor ha avvertito Petyr che Yohn Royce radunava dei lord per deporlo.',
+    },
+  },
+  nesSansa236: {
+    character: 'sansa-stark',
+    type: { en: 'Witness', it: 'Testimone' },
+    summary: {
+      en: 'The girl Petyr calls his daughter Alayne, who told Nestor the singer killed Lady Lysa.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne, che ha detto a Nestor che è stato il cantore a uccidere lady Lysa.',
+    },
+  },
+  nesMarillion236: {
+    character: 'marillion',
+    type: { en: 'Confessed killer', it: 'Assassino reo confesso' },
+    summary: {
+      en: 'The singer who confessed before Nestor to Lady Lysa’s murder, and was sent to a sky cell.',
+      it: 'Il cantore che davanti a Nestor ha confessato l’omicidio di lady Lysa, ed è finito in una cella del cielo.',
+    },
+  },
+  nesYohn236: {
+    character: 'yohn-royce',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, who was gathering lords to remove Petyr as Lord Protector.',
+      it: 'Suo cugino, che radunava dei lord per deporre Petyr da Lord Protettore.',
+    },
+  },
+  marPetyr236: {
+    character: 'petyr-baelish',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'Lysa’s widower, who spares Marillion’s life and voice in return for the singer’s confession to Lysa’s murder.',
+      it: 'Il vedovo di Lysa, che gli risparmia la vita e la voce in cambio della confessione dell’omicidio di Lysa.',
+    },
+  },
+  marSansa236: {
+    character: 'sansa-stark',
+    type: { en: 'Girl he pursued', it: 'Ragazza che ha insidiato' },
+    summary: {
+      en: 'The girl Petyr calls his daughter, who backs the singer’s confession before Lord Nestor.',
+      it: 'La ragazza che Petyr chiama sua figlia, che conferma la confessione del cantore davanti a lord Nestor.',
+    },
+  },
+  marNestor236: {
+    character: 'nestor-royce',
+    type: { en: 'Judge', it: 'Giudice' },
+    summary: {
+      en: 'The High Steward of the Vale, who hears the singer’s confession and has him shut in a sky cell.',
+      it: 'L’Alto attendente della Valle, che ascolta la confessione del cantore e lo fa chiudere in una cella del cielo.',
+    },
+  },
+  marLysa236: {
+    character: 'lysa-arryn',
+    type: { en: 'Lady of the Eyrie', it: 'Signora del Nido dell’Aquila' },
+    summary: {
+      en: 'The lady of the Eyrie, whose murder he confesses to.',
+      it: 'La signora del Nido dell’Aquila, di cui confessa l’omicidio.',
+    },
+  },
+  myaSansa267: {
+    character: 'sansa-stark',
+    type: { en: 'Traveller she guides', it: 'Viaggiatrice che guida' },
+    summary: {
+      en: 'The girl Petyr calls his daughter Alayne, whom Mya leads down the mountain with young Lord Robin.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne, che Mya guida giù dalla montagna insieme al giovane lord Robin.',
+    },
+  },
+  myaRobin267: {
+    character: 'robin-arryn',
+    type: { en: 'Young lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The young lord of the Eyrie, whom she brings down the mountain to the Gates of the Moon.',
+      it: 'Il giovane lord del Nido dell’Aquila, che porta giù dalla montagna fino alle Porte della Luna.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * King's Landing (#1858), stage 5: the returning owners' snapshots through
  * season 5 (episodes 41–50) and A Feast for Crows (chapters 226–271). The
  * show's Cersei is the queen mother, never regent; the books' is queen
@@ -29333,6 +30544,280 @@ const braavos5 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 5, Meereen (#1863): Daenerys's rule of the city, the Sons of the
+ * Harpy, Hizdahr, Barristan's death, the great pit and Drogon, all in the
+ * show (episodes 41-50). A Feast for Crows has no Daenerys chapter: the books
+ * tell this Meereen in A Dance with Dragons, past the stage, so no book card
+ * tells it (#852) and every entry here is `source: 'episode'`. Its chapter
+ * only orders it: the chapter of A Dance with Dragons its episode adapts for
+ * the scene (the Game of Thrones Wiki's "In the books" lists): 274
+ * (Daenerys I) for 41, and for 42, whose list names only A Storm of Swords'
+ * Daenerys VI (215, where Daenerys's and Barristan's book entries sit); 283
+ * (Daenerys II) for 44; 295 (Daenerys IV) for 45; 315 (Daenerys VII) for 47;
+ * 338 (Tyrion XII) for 48; 324 (Daenerys IX) for 49; 343 (Daenerys X) for
+ * the Dothraki Sea in 50. Barristan dies in 44 (the episode's deaths list)
+ * and keeps the cards he dies with. The books' Barristan lives.
+ */
+const meereen5 = {
+  daeGreyWorm41: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. When the Sons of the Harpy kill one of the Unsullied in a brothel, Daenerys orders Grey Worm to find the killers, and has the dead man buried in the Temple of the Graces.',
+      it: 'Il comandante dei suoi Immacolati. Quando i Figli dell’Arpia uccidono uno degli Immacolati in un bordello, Daenerys ordina a Verme Grigio di trovare gli assassini, e fa seppellire il morto nel Tempio delle Grazie.',
+    },
+  },
+  daeDaario41: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, back from a mission to Yunkai. Daenerys refuses to reopen the fighting pits; Daario, who learned to fight in them as a boy, urges her to think again.',
+      it: 'Il comandante dei Secondi Figli, di ritorno da una missione a Yunkai. Daenerys rifiuta di riaprire le fosse da combattimento; Daario, che da ragazzo ha imparato a combattere proprio lì, la esorta a ripensarci.',
+    },
+  },
+  daeRhaegal41: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The green dragon, chained with Viserion in the catacombs under the pyramid. When Daenerys goes down to them, the two dragons lunge at her, and she hurries out.',
+      it: 'Il drago verde, incatenato con Viserion nelle catacombe sotto la piramide. Quando Daenerys scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
+    },
+  },
+  daeViserion41: {
+    character: 'viserion',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The cream dragon, chained with Rhaegal in the catacombs under the pyramid. When Daenerys goes down to them, the two dragons lunge at her, and she hurries out.',
+      it: 'Il drago color crema, incatenato con Rhaegal nelle catacombe sotto la piramide. Quando Daenerys scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
+    },
+  },
+  daeBarristan42: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. When her council cannot agree on a captured Son of the Harpy, Barristan tells her that King Aerys, her father, was truly mad, and called his killings justice. She promises the prisoner a trial; when a freedman of her council kills the prisoner first, she has the freedman executed in public.',
+      it: 'Il suo vecchio cavaliere. Quando il consiglio non sa che cosa fare di un Figlio dell’Arpia catturato, Barristan le racconta che re Aerys, il padre di Daenerys, era davvero pazzo, e chiamava giustizia le sue uccisioni. Lei promette un processo al prigioniero; quando un liberto del consiglio uccide il prigioniero prima del processo, Daenerys fa giustiziare il liberto in pubblico.',
+    },
+  },
+  daeDrogon42: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, the largest of her three. He burned a goatherd’s small daughter and flew off. One night he lands above Daenerys’s balcony, sniffs her outstretched hand and flies away again.',
+      it: 'Il drago nero, il più grande dei suoi tre. Ha bruciato la figlioletta di un pastore di capre ed è volato via. Una notte si posa sopra il balcone di Daenerys, le annusa la mano tesa e riparte in volo.',
+    },
+  },
+  daeDaario42: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, who uses his men as spies in the city. Daario and Grey Worm track down a Son of the Harpy hiding behind a false wall.',
+      it: 'Il comandante dei Secondi Figli, che usa i suoi uomini come spie in città. Con Verme Grigio scova un Figlio dell’Arpia nascosto dietro una parete finta.',
+    },
+  },
+  daeBarristan44: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. He tells her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gives Barristan the day off. In the city he comes to Grey Worm’s aid against the Sons of the Harpy, kills seven of them and dies of a wound from the eighth.',
+      it: 'Il suo vecchio cavaliere. Le racconta che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei dà a Barristan il giorno libero. In città corre in aiuto di Verme Grigio contro i Figli dell’Arpia, ne uccide sette e muore per la ferita inferta dall’ottavo.',
+    },
+  },
+  daeHizdahr44: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Petitioner', it: 'Supplice' },
+    summary: {
+      en: 'A nobleman of Meereen. On the first day of the fighting season he asks her once more to reopen the pits, to bring the city together. She refuses.',
+      it: 'Un nobile di Meereen. Nel primo giorno della stagione dei combattimenti le chiede ancora una volta di riaprire le fosse, per riunire la città. Lei rifiuta.',
+    },
+  },
+  daeGreyWorm44: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. The Sons of the Harpy ambush his patrol in the streets. Badly wounded, Grey Worm spears the man who stabbed Barristan, then collapses.',
+      it: 'Il comandante dei suoi Immacolati. Per le strade i Figli dell’Arpia tendono un’imboscata alla pattuglia di Verme Grigio. Gravemente ferito, Verme Grigio trafigge con la lancia l’uomo che ha colpito Barristan, poi crolla.',
+    },
+  },
+  daeDaario44: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. He tells her the day’s petitioners are waiting, Hizdahr zo Loraq first among them, and promises to guard her while Barristan has the day off.',
+      it: 'Il comandante dei Secondi Figli. Le annuncia che i supplici del giorno la aspettano, primo fra tutti Hizdahr zo Loraq, e le promette di proteggerla mentre Barristan ha il giorno libero.',
+    },
+  },
+  daeHizdahr45: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'A nobleman of Meereen. Daenerys has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in Hizdahr’s cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
+      it: 'Un nobile di Meereen. Daenerys fa portare Hizdahr e i capi delle altre grandi famiglie davanti ai suoi draghi, che bruciano e divorano uno degli uomini. Poi, nella cella di Hizdahr, gli dice che riaprirà le fosse agli uomini liberi e che lo sposerà.',
+    },
+  },
+  daeBarristan45: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight, killed by the Sons of the Harpy. Daenerys and Daario watch over Barristan’s body.',
+      it: 'Il suo vecchio cavaliere, ucciso dai Figli dell’Arpia. Daenerys e Daario vegliano sul corpo di Barristan.',
+    },
+  },
+  daeMissandei45: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter, who watches over the wounded Grey Worm. Daenerys asks Missandei whether to reopen the pits. Missandei answers that the queen has sometimes taken advice and sometimes overruled it.',
+      it: 'La sua interprete, che veglia sul ferito Verme Grigio. Daenerys chiede a Missandei se riaprire le fosse. Missandei risponde che la regina a volte ha seguito i consigli e a volte li ha respinti.',
+    },
+  },
+  daeRhaegal45: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The green dragon, chained under the pyramid. Before the heads of Meereen’s great families, Rhaegal sets one of the men alight, and Rhaegal and Viserion tear the body apart.',
+      it: 'Il drago verde, incatenato sotto la piramide. Davanti ai capi delle grandi famiglie di Meereen, Rhaegal dà fuoco a uno degli uomini, e Rhaegal e Viserion ne fanno a pezzi il corpo.',
+    },
+  },
+  daeDaario45: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. He urges her to pull back to the pyramid and hunt the Sons of the Harpy from there. She rounds up the heads of the great families instead, and at her nod Daario pushes one of the men towards her dragons.',
+      it: 'Il comandante dei Secondi Figli. Le consiglia di ritirarsi nella piramide e dare da lì la caccia ai Figli dell’Arpia. Lei invece fa radunare i capi delle grandi famiglie, e a un cenno della regina Daario spinge uno degli uomini verso i draghi.',
+    },
+  },
+  daeHizdahr47: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'The nobleman she is to marry. Hizdahr persuades her to visit the lesser pits, where the fighters for the great pit are tested.',
+      it: 'Il nobile che Daenerys sposerà. Hizdahr la convince a visitare le fosse minori, dove si mettono alla prova i combattenti per la grande fossa.',
+    },
+  },
+  daeDaario47: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. She refuses to marry Daario instead of Hizdahr. Daario advises her to gather the masters on the day the pits reopen and kill them all; she will not be known as a butcher.',
+      it: 'Il comandante dei Secondi Figli. Lei rifiuta di sposare Daario al posto di Hizdahr. Daario le consiglia di radunare i padroni il giorno in cui riapriranno le fosse e di ucciderli tutti; lei non vuole passare per una macellaia.',
+    },
+  },
+  daeJorah47: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser, whom she banished. Sold as a fighter, Jorah wins his bout in a lesser pit before her, and when he shows his face she orders him taken away. Jorah has brought her a gift.',
+      it: 'Il suo più vecchio consigliere, bandito da Daenerys. Venduto come combattente, Jorah vince uno scontro in una fossa minore davanti a lei, e quando lui si mostra la regina ordina di portarlo via. Jorah le ha portato un dono.',
+    },
+  },
+  daeTyrion47: {
+    character: 'tyrion-lannister',
+    type: { en: 'Jorah’s gift', it: 'Dono di Jorah' },
+    summary: {
+      en: 'Tyrion Lannister, whom Jorah brings her as a gift. In the pit Tyrion tells her who he is.',
+      it: 'Tyrion Lannister, che Jorah le porta in dono. Nella fossa Tyrion le dice chi è.',
+    },
+  },
+  daeTyrion48: {
+    character: 'tyrion-lannister',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Tyrion Lannister, who came to her as Jorah’s gift. She spares Tyrion, takes away his wine and makes him her adviser. Tyrion urges her to stay and rule Meereen; she means to go to Westeros and end the great houses’ struggle for power, not win it.',
+      it: 'Tyrion Lannister, arrivato da lei come dono di Jorah. Lei risparmia Tyrion, gli toglie il vino e ne fa il suo consigliere. Tyrion le suggerisce di restare a governare Meereen; Daenerys vuole andare a Westeros e porre fine alla lotta tra le grandi casate, non vincerla.',
+    },
+  },
+  daeJorah48: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser. Tyrion tells her that Jorah is devoted to her but cannot be trusted at her side, and she banishes Jorah from Meereen again.',
+      it: 'Il suo più vecchio consigliere. Tyrion le dice che Jorah le è devoto ma non ci si può fidare di lui al fianco della regina, e lei bandisce di nuovo Jorah da Meereen.',
+    },
+  },
+  daeHizdahr49: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'The nobleman she was to marry. He arrives late at the great pit and has her start the games with a clap. There the Sons of the Harpy kill Hizdahr.',
+      it: 'Il nobile che Daenerys doveva sposare. Arriva in ritardo alla grande fossa e le fa dare inizio ai giochi con un battito di mani. Lì i Figli dell’Arpia uccidono Hizdahr.',
+    },
+  },
+  daeJorah49: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser, banished from the city. Jorah wins the melee in the great pit, then kills a Son of the Harpy behind Daario with a thrown spear, and with Daario gets her out of the royal box.',
+      it: 'Il suo più vecchio consigliere, bandito dalla città. Jorah vince la mischia nella grande fossa, poi uccide con una lancia un Figlio dell’Arpia alle spalle di Daario, e insieme a Daario porta la regina via dal palco reale.',
+    },
+  },
+  daeDrogon49: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, the largest of her three. When the Sons of the Harpy close in on her in the great pit, Drogon comes down and burns them. She tries to pull the spears from his hide, climbs on his back, and Drogon flies off with her.',
+      it: 'Il drago nero, il più grande dei suoi tre. Quando i Figli dell’Arpia accerchiano Daenerys nella grande fossa, Drogon scende e li brucia. Lei cerca di strappargli le lance dal corpo, gli sale in groppa, e Drogon vola via con lei.',
+    },
+  },
+  daeMissandei49: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter, whom Tyrion gets out of the royal box when the Sons of the Harpy attack. Surrounded in the great pit, Daenerys takes Missandei’s hand, then flies off on Drogon.',
+      it: 'La sua interprete, che Tyrion porta via dal palco reale quando attaccano i Figli dell’Arpia. Accerchiata nella grande fossa, Daenerys prende la mano di Missandei, poi vola via su Drogon.',
+    },
+  },
+  daeDaario49: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, who needles Hizdahr through the first fight at the great pit. When the Sons of the Harpy attack, Daario and Jorah get her out of the royal box, and Daario watches her fly off on Drogon.',
+      it: 'Il comandante dei Secondi Figli, che punzecchia Hizdahr per tutto il primo scontro nella grande fossa. Quando attaccano i Figli dell’Arpia, Daario e Jorah portano la regina via dal palco reale, e Daario la guarda volare via su Drogon.',
+    },
+  },
+  daeDrogon50: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, who carried her out of Meereen to a hill in the Dothraki Sea. Wounded, he will neither fly back nor hunt for her. She goes to look for food, and a khalasar surrounds her.',
+      it: 'Il drago nero, che l’ha portata via da Meereen fino a una collina del Mare Dothraki. Ferito, Drogon non vuole né tornare indietro in volo né cacciare per lei. Daenerys va in cerca di cibo, e un khalasar la circonda.',
+    },
+  },
+  barDaenerys42: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When her council cannot agree on a captured Son of the Harpy, he tells her that King Aerys, her father, was truly mad, and called his killings justice. She promises the prisoner a trial.',
+      it: 'La regina che serve. Quando il consiglio non sa che cosa fare di un Figlio dell’Arpia catturato, Barristan le racconta che re Aerys, il padre di Daenerys, era davvero pazzo, e chiamava giustizia le sue uccisioni. Lei promette un processo al prigioniero.',
+    },
+  },
+  barDaenerys44: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he served. He told her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gave Barristan the day off. In the city he died fighting the Sons of the Harpy.',
+      it: 'La regina che serviva. Le ha raccontato che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei ha dato a Barristan il giorno libero. In città è morto combattendo i Figli dell’Arpia.',
+    },
+  },
+  barGreyWorm44: {
+    character: 'grey-worm',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The Unsullied commander. When the Sons of the Harpy ambushed the Unsullied patrol, Barristan came to Grey Worm’s aid and killed seven of the attackers. Grey Worm speared the eighth, who had stabbed Barristan.',
+      it: 'Il comandante degli Immacolati. Barristan è corso in aiuto di Verme Grigio quando i Figli dell’Arpia hanno teso un’imboscata alla pattuglia degli Immacolati, e ne ha uccisi sette. Verme Grigio ha trafitto con la lancia l’ottavo, che aveva colpito Barristan.',
+    },
+  },
+  barDaario44: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword', it: 'Mercenario' },
+    summary: {
+      en: 'The commander of the Second Sons, who promised to guard the queen while Barristan had the day off.',
+      it: 'Il comandante dei Secondi Figli, che ha promesso di proteggere la regina mentre Barristan aveva il giorno libero.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 5, the Riverlands (#1865): Brienne and Podrick's search for Sansa,
  * the Brotherhood under Lady Stoneheart, and Jaime at Riverrun, in A Feast
  * for Crows. Season 5 has none of these scenes, and the show tells Riverrun
@@ -29889,280 +31374,6 @@ const riverlands5 = {
     summary: {
       en: 'The lord Harwin rode with against Gregor Clegane, and who led the outlaws who fought in King Robert’s name. Beric has died, giving Catelyn the kiss of life.',
       it: 'Il lord con cui Harwin cavalcò contro Gregor Clegane, e che guidava i fuorilegge che combattevano nel nome di re Robert. Beric è morto dando a Catelyn il bacio della vita.',
-    },
-  },
-} satisfies Record<string, Relationship>
-
-/**
- * Stage 5, Meereen (#1863): Daenerys's rule of the city, the Sons of the
- * Harpy, Hizdahr, Barristan's death, the great pit and Drogon, all in the
- * show (episodes 41-50). A Feast for Crows has no Daenerys chapter: the books
- * tell this Meereen in A Dance with Dragons, past the stage, so no book card
- * tells it (#852) and every entry here is `source: 'episode'`. Its chapter
- * only orders it: the chapter of A Dance with Dragons its episode adapts for
- * the scene (the Game of Thrones Wiki's "In the books" lists): 274
- * (Daenerys I) for 41, and for 42, whose list names only A Storm of Swords'
- * Daenerys VI (215, where Daenerys's and Barristan's book entries sit); 283
- * (Daenerys II) for 44; 295 (Daenerys IV) for 45; 315 (Daenerys VII) for 47;
- * 338 (Tyrion XII) for 48; 324 (Daenerys IX) for 49; 343 (Daenerys X) for
- * the Dothraki Sea in 50. Barristan dies in 44 (the episode's deaths list)
- * and keeps the cards he dies with. The books' Barristan lives.
- */
-const meereen5 = {
-  daeGreyWorm41: {
-    character: 'grey-worm',
-    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
-    summary: {
-      en: 'The commander of her Unsullied. When the Sons of the Harpy kill one of the Unsullied in a brothel, Daenerys orders Grey Worm to find the killers, and has the dead man buried in the Temple of the Graces.',
-      it: 'Il comandante dei suoi Immacolati. Quando i Figli dell’Arpia uccidono uno degli Immacolati in un bordello, Daenerys ordina a Verme Grigio di trovare gli assassini, e fa seppellire il morto nel Tempio delle Grazie.',
-    },
-  },
-  daeDaario41: {
-    character: 'daario-naharis',
-    type: { en: 'Lover', it: 'Amante' },
-    summary: {
-      en: 'The commander of the Second Sons, back from a mission to Yunkai. Daenerys refuses to reopen the fighting pits; Daario, who learned to fight in them as a boy, urges her to think again.',
-      it: 'Il comandante dei Secondi Figli, di ritorno da una missione a Yunkai. Daenerys rifiuta di riaprire le fosse da combattimento; Daario, che da ragazzo ha imparato a combattere proprio lì, la esorta a ripensarci.',
-    },
-  },
-  daeRhaegal41: {
-    character: 'rhaegal',
-    type: { en: 'Dragon', it: 'Drago' },
-    summary: {
-      en: 'The green dragon, chained with Viserion in the catacombs under the pyramid. When Daenerys goes down to them, the two dragons lunge at her, and she hurries out.',
-      it: 'Il drago verde, incatenato con Viserion nelle catacombe sotto la piramide. Quando Daenerys scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
-    },
-  },
-  daeViserion41: {
-    character: 'viserion',
-    type: { en: 'Dragon', it: 'Drago' },
-    summary: {
-      en: 'The cream dragon, chained with Rhaegal in the catacombs under the pyramid. When Daenerys goes down to them, the two dragons lunge at her, and she hurries out.',
-      it: 'Il drago color crema, incatenato con Rhaegal nelle catacombe sotto la piramide. Quando Daenerys scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
-    },
-  },
-  daeBarristan42: {
-    character: 'barristan-selmy',
-    type: { en: 'Adviser', it: 'Consigliere' },
-    summary: {
-      en: 'Her old knight. When her council cannot agree on a captured Son of the Harpy, Barristan tells her that King Aerys, her father, was truly mad, and called his killings justice. She promises the prisoner a trial; when a freedman of her council kills the prisoner first, she has the freedman executed in public.',
-      it: 'Il suo vecchio cavaliere. Quando il consiglio non sa che cosa fare di un Figlio dell’Arpia catturato, Barristan le racconta che re Aerys, il padre di Daenerys, era davvero pazzo, e chiamava giustizia le sue uccisioni. Lei promette un processo al prigioniero; quando un liberto del consiglio uccide il prigioniero prima del processo, Daenerys fa giustiziare il liberto in pubblico.',
-    },
-  },
-  daeDrogon42: {
-    character: 'drogon',
-    type: { en: 'Dragon', it: 'Drago' },
-    summary: {
-      en: 'The black dragon, the largest of her three. He burned a goatherd’s small daughter and flew off. One night he lands above Daenerys’s balcony, sniffs her outstretched hand and flies away again.',
-      it: 'Il drago nero, il più grande dei suoi tre. Ha bruciato la figlioletta di un pastore di capre ed è volato via. Una notte si posa sopra il balcone di Daenerys, le annusa la mano tesa e riparte in volo.',
-    },
-  },
-  daeDaario42: {
-    character: 'daario-naharis',
-    type: { en: 'Lover', it: 'Amante' },
-    summary: {
-      en: 'The commander of the Second Sons, who uses his men as spies in the city. Daario and Grey Worm track down a Son of the Harpy hiding behind a false wall.',
-      it: 'Il comandante dei Secondi Figli, che usa i suoi uomini come spie in città. Con Verme Grigio scova un Figlio dell’Arpia nascosto dietro una parete finta.',
-    },
-  },
-  daeBarristan44: {
-    character: 'barristan-selmy',
-    type: { en: 'Adviser', it: 'Consigliere' },
-    summary: {
-      en: 'Her old knight. He tells her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gives Barristan the day off. In the city he comes to Grey Worm’s aid against the Sons of the Harpy, kills seven of them and dies of a wound from the eighth.',
-      it: 'Il suo vecchio cavaliere. Le racconta che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei dà a Barristan il giorno libero. In città corre in aiuto di Verme Grigio contro i Figli dell’Arpia, ne uccide sette e muore per la ferita inferta dall’ottavo.',
-    },
-  },
-  daeHizdahr44: {
-    character: 'hizdahr-zo-loraq',
-    type: { en: 'Petitioner', it: 'Supplice' },
-    summary: {
-      en: 'A nobleman of Meereen. On the first day of the fighting season he asks her once more to reopen the pits, to bring the city together. She refuses.',
-      it: 'Un nobile di Meereen. Nel primo giorno della stagione dei combattimenti le chiede ancora una volta di riaprire le fosse, per riunire la città. Lei rifiuta.',
-    },
-  },
-  daeGreyWorm44: {
-    character: 'grey-worm',
-    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
-    summary: {
-      en: 'The commander of her Unsullied. The Sons of the Harpy ambush his patrol in the streets. Badly wounded, Grey Worm spears the man who stabbed Barristan, then collapses.',
-      it: 'Il comandante dei suoi Immacolati. Per le strade i Figli dell’Arpia tendono un’imboscata alla pattuglia di Verme Grigio. Gravemente ferito, Verme Grigio trafigge con la lancia l’uomo che ha colpito Barristan, poi crolla.',
-    },
-  },
-  daeDaario44: {
-    character: 'daario-naharis',
-    type: { en: 'Lover', it: 'Amante' },
-    summary: {
-      en: 'The commander of the Second Sons. He tells her the day’s petitioners are waiting, Hizdahr zo Loraq first among them, and promises to guard her while Barristan has the day off.',
-      it: 'Il comandante dei Secondi Figli. Le annuncia che i supplici del giorno la aspettano, primo fra tutti Hizdahr zo Loraq, e le promette di proteggerla mentre Barristan ha il giorno libero.',
-    },
-  },
-  daeHizdahr45: {
-    character: 'hizdahr-zo-loraq',
-    type: { en: 'Betrothed', it: 'Promesso sposo' },
-    summary: {
-      en: 'A nobleman of Meereen. Daenerys has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in Hizdahr’s cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
-      it: 'Un nobile di Meereen. Daenerys fa portare Hizdahr e i capi delle altre grandi famiglie davanti ai suoi draghi, che bruciano e divorano uno degli uomini. Poi, nella cella di Hizdahr, gli dice che riaprirà le fosse agli uomini liberi e che lo sposerà.',
-    },
-  },
-  daeBarristan45: {
-    character: 'barristan-selmy',
-    type: { en: 'Adviser', it: 'Consigliere' },
-    summary: {
-      en: 'Her old knight, killed by the Sons of the Harpy. Daenerys and Daario watch over Barristan’s body.',
-      it: 'Il suo vecchio cavaliere, ucciso dai Figli dell’Arpia. Daenerys e Daario vegliano sul corpo di Barristan.',
-    },
-  },
-  daeMissandei45: {
-    character: 'missandei',
-    type: { en: 'Interpreter', it: 'Interprete' },
-    summary: {
-      en: 'Her interpreter, who watches over the wounded Grey Worm. Daenerys asks Missandei whether to reopen the pits. Missandei answers that the queen has sometimes taken advice and sometimes overruled it.',
-      it: 'La sua interprete, che veglia sul ferito Verme Grigio. Daenerys chiede a Missandei se riaprire le fosse. Missandei risponde che la regina a volte ha seguito i consigli e a volte li ha respinti.',
-    },
-  },
-  daeRhaegal45: {
-    character: 'rhaegal',
-    type: { en: 'Dragon', it: 'Drago' },
-    summary: {
-      en: 'The green dragon, chained under the pyramid. Before the heads of Meereen’s great families, Rhaegal sets one of the men alight, and Rhaegal and Viserion tear the body apart.',
-      it: 'Il drago verde, incatenato sotto la piramide. Davanti ai capi delle grandi famiglie di Meereen, Rhaegal dà fuoco a uno degli uomini, e Rhaegal e Viserion ne fanno a pezzi il corpo.',
-    },
-  },
-  daeDaario45: {
-    character: 'daario-naharis',
-    type: { en: 'Lover', it: 'Amante' },
-    summary: {
-      en: 'The commander of the Second Sons. He urges her to pull back to the pyramid and hunt the Sons of the Harpy from there. She rounds up the heads of the great families instead, and at her nod Daario pushes one of the men towards her dragons.',
-      it: 'Il comandante dei Secondi Figli. Le consiglia di ritirarsi nella piramide e dare da lì la caccia ai Figli dell’Arpia. Lei invece fa radunare i capi delle grandi famiglie, e a un cenno della regina Daario spinge uno degli uomini verso i draghi.',
-    },
-  },
-  daeHizdahr47: {
-    character: 'hizdahr-zo-loraq',
-    type: { en: 'Betrothed', it: 'Promesso sposo' },
-    summary: {
-      en: 'The nobleman she is to marry. Hizdahr persuades her to visit the lesser pits, where the fighters for the great pit are tested.',
-      it: 'Il nobile che Daenerys sposerà. Hizdahr la convince a visitare le fosse minori, dove si mettono alla prova i combattenti per la grande fossa.',
-    },
-  },
-  daeDaario47: {
-    character: 'daario-naharis',
-    type: { en: 'Lover', it: 'Amante' },
-    summary: {
-      en: 'The commander of the Second Sons. She refuses to marry Daario instead of Hizdahr. Daario advises her to gather the masters on the day the pits reopen and kill them all; she will not be known as a butcher.',
-      it: 'Il comandante dei Secondi Figli. Lei rifiuta di sposare Daario al posto di Hizdahr. Daario le consiglia di radunare i padroni il giorno in cui riapriranno le fosse e di ucciderli tutti; lei non vuole passare per una macellaia.',
-    },
-  },
-  daeJorah47: {
-    character: 'jorah-mormont',
-    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
-    summary: {
-      en: 'Her oldest adviser, whom she banished. Sold as a fighter, Jorah wins his bout in a lesser pit before her, and when he shows his face she orders him taken away. Jorah has brought her a gift.',
-      it: 'Il suo più vecchio consigliere, bandito da Daenerys. Venduto come combattente, Jorah vince uno scontro in una fossa minore davanti a lei, e quando lui si mostra la regina ordina di portarlo via. Jorah le ha portato un dono.',
-    },
-  },
-  daeTyrion47: {
-    character: 'tyrion-lannister',
-    type: { en: 'Jorah’s gift', it: 'Dono di Jorah' },
-    summary: {
-      en: 'Tyrion Lannister, whom Jorah brings her as a gift. In the pit Tyrion tells her who he is.',
-      it: 'Tyrion Lannister, che Jorah le porta in dono. Nella fossa Tyrion le dice chi è.',
-    },
-  },
-  daeTyrion48: {
-    character: 'tyrion-lannister',
-    type: { en: 'Adviser', it: 'Consigliere' },
-    summary: {
-      en: 'Tyrion Lannister, who came to her as Jorah’s gift. She spares Tyrion, takes away his wine and makes him her adviser. Tyrion urges her to stay and rule Meereen; she means to go to Westeros and end the great houses’ struggle for power, not win it.',
-      it: 'Tyrion Lannister, arrivato da lei come dono di Jorah. Lei risparmia Tyrion, gli toglie il vino e ne fa il suo consigliere. Tyrion le suggerisce di restare a governare Meereen; Daenerys vuole andare a Westeros e porre fine alla lotta tra le grandi casate, non vincerla.',
-    },
-  },
-  daeJorah48: {
-    character: 'jorah-mormont',
-    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
-    summary: {
-      en: 'Her oldest adviser. Tyrion tells her that Jorah is devoted to her but cannot be trusted at her side, and she banishes Jorah from Meereen again.',
-      it: 'Il suo più vecchio consigliere. Tyrion le dice che Jorah le è devoto ma non ci si può fidare di lui al fianco della regina, e lei bandisce di nuovo Jorah da Meereen.',
-    },
-  },
-  daeHizdahr49: {
-    character: 'hizdahr-zo-loraq',
-    type: { en: 'Betrothed', it: 'Promesso sposo' },
-    summary: {
-      en: 'The nobleman she was to marry. He arrives late at the great pit and has her start the games with a clap. There the Sons of the Harpy kill Hizdahr.',
-      it: 'Il nobile che Daenerys doveva sposare. Arriva in ritardo alla grande fossa e le fa dare inizio ai giochi con un battito di mani. Lì i Figli dell’Arpia uccidono Hizdahr.',
-    },
-  },
-  daeJorah49: {
-    character: 'jorah-mormont',
-    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
-    summary: {
-      en: 'Her oldest adviser, banished from the city. Jorah wins the melee in the great pit, then kills a Son of the Harpy behind Daario with a thrown spear, and with Daario gets her out of the royal box.',
-      it: 'Il suo più vecchio consigliere, bandito dalla città. Jorah vince la mischia nella grande fossa, poi uccide con una lancia un Figlio dell’Arpia alle spalle di Daario, e insieme a Daario porta la regina via dal palco reale.',
-    },
-  },
-  daeDrogon49: {
-    character: 'drogon',
-    type: { en: 'Dragon', it: 'Drago' },
-    summary: {
-      en: 'The black dragon, the largest of her three. When the Sons of the Harpy close in on her in the great pit, Drogon comes down and burns them. She tries to pull the spears from his hide, climbs on his back, and Drogon flies off with her.',
-      it: 'Il drago nero, il più grande dei suoi tre. Quando i Figli dell’Arpia accerchiano Daenerys nella grande fossa, Drogon scende e li brucia. Lei cerca di strappargli le lance dal corpo, gli sale in groppa, e Drogon vola via con lei.',
-    },
-  },
-  daeMissandei49: {
-    character: 'missandei',
-    type: { en: 'Interpreter', it: 'Interprete' },
-    summary: {
-      en: 'Her interpreter, whom Tyrion gets out of the royal box when the Sons of the Harpy attack. Surrounded in the great pit, Daenerys takes Missandei’s hand, then flies off on Drogon.',
-      it: 'La sua interprete, che Tyrion porta via dal palco reale quando attaccano i Figli dell’Arpia. Accerchiata nella grande fossa, Daenerys prende la mano di Missandei, poi vola via su Drogon.',
-    },
-  },
-  daeDaario49: {
-    character: 'daario-naharis',
-    type: { en: 'Lover', it: 'Amante' },
-    summary: {
-      en: 'The commander of the Second Sons, who needles Hizdahr through the first fight at the great pit. When the Sons of the Harpy attack, Daario and Jorah get her out of the royal box, and Daario watches her fly off on Drogon.',
-      it: 'Il comandante dei Secondi Figli, che punzecchia Hizdahr per tutto il primo scontro nella grande fossa. Quando attaccano i Figli dell’Arpia, Daario e Jorah portano la regina via dal palco reale, e Daario la guarda volare via su Drogon.',
-    },
-  },
-  daeDrogon50: {
-    character: 'drogon',
-    type: { en: 'Dragon', it: 'Drago' },
-    summary: {
-      en: 'The black dragon, who carried her out of Meereen to a hill in the Dothraki Sea. Wounded, he will neither fly back nor hunt for her. She goes to look for food, and a khalasar surrounds her.',
-      it: 'Il drago nero, che l’ha portata via da Meereen fino a una collina del Mare Dothraki. Ferito, Drogon non vuole né tornare indietro in volo né cacciare per lei. Daenerys va in cerca di cibo, e un khalasar la circonda.',
-    },
-  },
-  barDaenerys42: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Queen', it: 'Regina' },
-    summary: {
-      en: 'The queen he serves. When her council cannot agree on a captured Son of the Harpy, he tells her that King Aerys, her father, was truly mad, and called his killings justice. She promises the prisoner a trial.',
-      it: 'La regina che serve. Quando il consiglio non sa che cosa fare di un Figlio dell’Arpia catturato, Barristan le racconta che re Aerys, il padre di Daenerys, era davvero pazzo, e chiamava giustizia le sue uccisioni. Lei promette un processo al prigioniero.',
-    },
-  },
-  barDaenerys44: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Queen', it: 'Regina' },
-    summary: {
-      en: 'The queen he served. He told her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gave Barristan the day off. In the city he died fighting the Sons of the Harpy.',
-      it: 'La regina che serviva. Le ha raccontato che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei ha dato a Barristan il giorno libero. In città è morto combattendo i Figli dell’Arpia.',
-    },
-  },
-  barGreyWorm44: {
-    character: 'grey-worm',
-    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
-    summary: {
-      en: 'The Unsullied commander. When the Sons of the Harpy ambushed the Unsullied patrol, Barristan came to Grey Worm’s aid and killed seven of the attackers. Grey Worm speared the eighth, who had stabbed Barristan.',
-      it: 'Il comandante degli Immacolati. Barristan è corso in aiuto di Verme Grigio quando i Figli dell’Arpia hanno teso un’imboscata alla pattuglia degli Immacolati, e ne ha uccisi sette. Verme Grigio ha trafitto con la lancia l’ottavo, che aveva colpito Barristan.',
-    },
-  },
-  barDaario44: {
-    character: 'daario-naharis',
-    type: { en: 'Sellsword', it: 'Mercenario' },
-    summary: {
-      en: 'The commander of the Second Sons, who promised to guard the queen while Barristan had the day off.',
-      it: 'Il comandante dei Secondi Figli, che ha promesso di proteggere la regina mentre Barristan aveva il giorno libero.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -33233,6 +34444,154 @@ export const season1Relationships = {
         eyrie4.sanOlennaPoison,
       ],
     },
+    // Stage 5 (#1862), the show: the Vale, "The Wars To Come" (41), to the
+    // walls of Winterfell, "Mother's Mercy" (50).
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        winterfell5.sanPetyr41,
+        winterfell5.sanRobin41,
+        winterfell5.sanYohn41,
+        eyrie4.sanLysaMoonDoor,
+        eyrie4.sanAnya,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 275,
+      source: 'episode',
+      value: [
+        winterfell5.sanPetyr42,
+        winterfell5.sanBrienne42,
+        winterfell5.sanRobin41,
+        winterfell5.sanYohn41,
+        eyrie4.sanLysaMoonDoor,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.sanPetyr43,
+        winterfell5.sanRamsay43,
+        winterfell5.sanRoose43,
+        winterfell5.sanBrienne42,
+        kingsLanding3.sanCatelynDead,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 313,
+      source: 'episode',
+      value: [
+        winterfell5.sanPetyr44,
+        winterfell5.sanStannis44,
+        winterfell5.sanRamsay43,
+        winterfell5.sanRoose43,
+        winterfell5.sanBrienne42,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.sanRamsay45,
+        winterfell5.sanTheon45,
+        winterfell5.sanMyranda45,
+        winterfell5.sanWalda45,
+        winterfell5.sanRoose45,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 309,
+      source: 'episode',
+      value: [
+        winterfell5.sanRamsay46,
+        winterfell5.sanTheon46,
+        winterfell5.sanMyranda46,
+        winterfell5.sanRoose46,
+        winterfell5.sanWalda45,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 318,
+      source: 'episode',
+      value: [
+        winterfell5.sanRamsay47,
+        winterfell5.sanTheon47,
+        winterfell5.sanWalda47,
+        winterfell5.sanMyranda46,
+        winterfell5.sanRoose46,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 330,
+      source: 'episode',
+      value: [
+        winterfell5.sanTheon48,
+        winterfell5.sanBran48,
+        winterfell5.sanRamsay47,
+        winterfell5.sanMyranda46,
+        winterfell5.sanRoose46,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.sanMyranda50,
+        winterfell5.sanTheon50,
+        winterfell5.sanRamsay50,
+        winterfell5.sanStannis50,
+        winterfell5.sanBran48,
+      ],
+    },
+    // The books: Sansa I (236), Alayne I (249) and Alayne II (267), in the
+    // Vale as Alayne.
+    {
+      episode: 49,
+      chapter: 236,
+      source: 'chapter',
+      value: [
+        winterfell5.sanPetyr236,
+        winterfell5.sanMarillion236,
+        winterfell5.sanRobin236,
+        winterfell5.sanNestor236,
+        winterfell5.sanLothor236,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 249,
+      source: 'chapter',
+      value: [
+        winterfell5.sanPetyr249,
+        winterfell5.sanYohn249,
+        winterfell5.sanLyn249,
+        winterfell5.sanRobin249,
+        winterfell5.sanMarillion249,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 267,
+      source: 'chapter',
+      value: [
+        winterfell5.sanPetyr267,
+        winterfell5.sanRobin267,
+        winterfell5.sanMya267,
+        winterfell5.sanLothor267,
+        winterfell5.sanJon267,
+      ],
+    },
   ],
   'arya-stark': [
     {
@@ -34520,6 +35879,81 @@ export const season1Relationships = {
         dreadfort4.thBran32,
       ],
     },
+    // Stage 5 (#1862), the show alone: Reek at Winterfell, "High Sparrow"
+    // (43) to "Mother's Mercy" (50). The books bring him to Winterfell only in
+    // A Dance with Dragons, past the stage.
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.theSansa43,
+        winterfell5.theRamsay43,
+        winterfell5.theRoose43,
+        dreadfort4.thAsha36,
+        dreadfort4.thRobb32,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.theSansa45,
+        winterfell5.theRamsay45,
+        winterfell5.theMyranda45,
+        winterfell5.theRoose43,
+        dreadfort4.thAsha36,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 309,
+      source: 'episode',
+      value: [
+        winterfell5.theSansa46,
+        winterfell5.theRamsay46,
+        winterfell5.theMyranda45,
+        winterfell5.theRoose43,
+        dreadfort4.thAsha36,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 318,
+      source: 'episode',
+      value: [
+        winterfell5.theSansa47,
+        winterfell5.theRamsay47,
+        winterfell5.theMyranda45,
+        winterfell5.theRoose43,
+        dreadfort4.thAsha36,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 330,
+      source: 'episode',
+      value: [
+        winterfell5.theSansa48,
+        winterfell5.theRamsay47,
+        winterfell5.theMyranda45,
+        winterfell5.theRoose43,
+        dreadfort4.thBran32,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.theMyranda50,
+        winterfell5.theSansa50,
+        winterfell5.theRamsay50,
+        winterfell5.theRoose43,
+        dreadfort4.thBran32,
+      ],
+    },
   ],
   'luwin': [
     { episode: 1, chapter: 7, value: [north.luwEddard, north.luwCatelyn] },
@@ -35416,6 +36850,68 @@ export const season1Relationships = {
         dreadfort4.rooTommen216,
         dreadfort4.rooJaime206,
         harrenhal3.rooRobb195,
+      ],
+    },
+    // Stage 5 (#1862), the show alone: Winterfell, "High Sparrow" (43) to
+    // "Mother's Mercy" (50).
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.rooRamsay43,
+        winterfell5.rooSansa43,
+        winterfell5.rooPetyr43,
+        winterfell5.rooTheon43,
+        harrenhal3.rooRobb29,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.rooWalda45,
+        winterfell5.rooRamsay45,
+        winterfell5.rooStannis45,
+        winterfell5.rooSansa45,
+        winterfell5.rooPetyr45,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 309,
+      source: 'episode',
+      value: [
+        winterfell5.rooSansa46,
+        winterfell5.rooWalda45,
+        winterfell5.rooRamsay45,
+        winterfell5.rooStannis45,
+        winterfell5.rooPetyr45,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 330,
+      source: 'episode',
+      value: [
+        winterfell5.rooRamsay48,
+        winterfell5.rooStannis48,
+        winterfell5.rooSansa46,
+        winterfell5.rooWalda45,
+        winterfell5.rooPetyr45,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.rooStannis50,
+        winterfell5.rooRamsay50,
+        winterfell5.rooSansa50,
+        winterfell5.rooWalda45,
+        winterfell5.rooPetyr45,
       ],
     },
   ],
@@ -40412,6 +41908,56 @@ export const season1Relationships = {
         crown.rbnTyrionFreed,
       ],
     },
+    // Stage 5 (#1862), the show: Runestone, "The Wars To Come" (41).
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        winterfell5.rbnYohn41,
+        winterfell5.rbnPetyr41,
+        winterfell5.rbnSansa41,
+        eyrie4.rbnLysaDead,
+        riverlands3.rnCatelyn,
+      ],
+    },
+    // The books: Sansa I (236), Alayne I (249) and Alayne II (267).
+    {
+      episode: 49,
+      chapter: 236,
+      source: 'chapter',
+      value: [
+        winterfell5.rbnSansa236,
+        winterfell5.rbnLothor236,
+        winterfell5.rbnMarillion236,
+        eyrie4.rbnPetyrWidower,
+        eyrie4.rbnLysaDead,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 249,
+      source: 'chapter',
+      value: [
+        winterfell5.rbnMarillion249,
+        winterfell5.rbnYohn249,
+        winterfell5.rbnPetyr249,
+        winterfell5.rbnSansa236,
+        winterfell5.rbnLothor236,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 267,
+      source: 'chapter',
+      value: [
+        winterfell5.rbnSansa267,
+        winterfell5.rbnMya267,
+        winterfell5.rbnLothor267,
+        winterfell5.rbnPetyr249,
+        winterfell5.rbnYohn249,
+      ],
+    },
   ],
   // Show: Bronn joins Catelyn's party between "Cripples, Bastards, and
   // Broken Things" and "The Wolf and the Lion"; episode 5 is the first to
@@ -41277,6 +42823,118 @@ export const season1Relationships = {
         eyrie4.petMarillion,
         eyrie4.petRobinMotherless,
         eyrie4.petOlenna,
+      ],
+    },
+    // Stage 5 (#1862), the show: the Vale (41), Sansa's road to Winterfell
+    // (42–44), and King's Landing, "Unbowed, Unbent, Unbroken" (46) and "The
+    // Gift" (47).
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        winterfell5.petSansa41,
+        winterfell5.petRobin41,
+        winterfell5.petYohn41,
+        eyrie4.petLysaDead,
+        eyrie4.petAnya,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 275,
+      source: 'episode',
+      value: [
+        winterfell5.petSansa42,
+        winterfell5.petBrienne42,
+        winterfell5.petRobin41,
+        winterfell5.petYohn41,
+        eyrie4.petLysaDead,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.petSansa43,
+        winterfell5.petRamsay43,
+        winterfell5.petRoose43,
+        winterfell5.petBrienne42,
+        winterfell5.petRobin41,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 313,
+      source: 'episode',
+      value: [
+        winterfell5.petSansa44,
+        winterfell5.petCersei44,
+        winterfell5.petStannis44,
+        winterfell5.petRamsay43,
+        winterfell5.petRoose46,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 309,
+      source: 'episode',
+      value: [
+        winterfell5.petCersei46,
+        winterfell5.petLancel46,
+        winterfell5.petSansa46,
+        winterfell5.petStannis44,
+        winterfell5.petRoose46,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 318,
+      source: 'episode',
+      value: [
+        winterfell5.petOlenna47,
+        winterfell5.petCersei46,
+        winterfell5.petLancel46,
+        winterfell5.petSansa46,
+        winterfell5.petStannis44,
+      ],
+    },
+    // The books: Sansa I (236), Alayne I (249) and Alayne II (267).
+    {
+      episode: 49,
+      chapter: 236,
+      source: 'chapter',
+      value: [
+        winterfell5.petSansa236,
+        winterfell5.petMarillion236,
+        winterfell5.petNestor236,
+        winterfell5.petLothor236,
+        winterfell5.petOswell236,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 249,
+      source: 'chapter',
+      value: [
+        winterfell5.petSansa249,
+        winterfell5.petYohn249,
+        winterfell5.petLyn249,
+        winterfell5.petAnya249,
+        winterfell5.petLothor249,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 267,
+      source: 'chapter',
+      value: [
+        winterfell5.petSansa267,
+        winterfell5.petRobin267,
+        winterfell5.petAnya267,
+        winterfell5.petCersei267,
+        winterfell5.petYohn249,
       ],
     },
   ],
@@ -43388,6 +45046,31 @@ export const season1Relationships = {
       source: 'episode',
       value: [eyrie4.yohPetyr, eyrie4.yohSansa, eyrie4.yohLysa, eyrie4.yohAnya],
     },
+    // Stage 5 (#1862), the show: Runestone (41). The books: Alayne I (249).
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        winterfell5.yohRobin41,
+        winterfell5.yohPetyr41,
+        eyrie4.yohSansa,
+        eyrie4.yohLysa,
+        eyrie4.yohAnya,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 249,
+      source: 'chapter',
+      value: [
+        winterfell5.yohPetyr249,
+        winterfell5.yohRobin249,
+        winterfell5.yohLyn249,
+        winterfell5.yohAnya249,
+        winterfell5.yohSansa249,
+      ],
+    },
   ],
   'stiv': [
     {
@@ -43659,6 +45342,68 @@ export const season1Relationships = {
       chapter: 221,
       source: 'chapter',
       value: [road4.podTyrion221, crown.podKevan],
+    },
+    // Stage 5 (#1862), the show alone: Brienne's road to Winterfell, "The
+    // Wars To Come" (41) to "Mother's Mercy" (50).
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        winterfell5.podBrienne41,
+        road4.podArya40,
+        road4.podSandor40,
+        road4.podJaime34,
+        road4.podTyrion34,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 275,
+      source: 'episode',
+      value: [
+        winterfell5.podBrienne42,
+        winterfell5.podSansa42,
+        winterfell5.podPetyr42,
+        road4.podJaime34,
+        road4.podTyrion34,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.podBrienne43,
+        winterfell5.podSansa42,
+        winterfell5.podPetyr42,
+        road4.podJaime34,
+        road4.podTyrion34,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.podBrienne45,
+        winterfell5.podSansa45,
+        winterfell5.podPetyr45,
+        road4.podJaime34,
+        road4.podTyrion34,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.podBrienne50,
+        winterfell5.podStannis50,
+        winterfell5.podSansa50,
+        road4.podJaime34,
+        road4.podTyrion34,
+      ],
     },
     // Stage 5, the books (#1865): Brienne II (235) to Brienne VIII (268), ordered
     // at 57 and 58 (see the `riverlands5` block).
@@ -44260,6 +46005,19 @@ export const season1Relationships = {
         crown.marTyrion,
       ],
     },
+    // Stage 5 (#1862), the books alone: Sansa I (236). He is dead by Alayne
+    // I (249) and keeps these cards.
+    {
+      episode: 49,
+      chapter: 236,
+      source: 'chapter',
+      value: [
+        winterfell5.marPetyr236,
+        winterfell5.marSansa236,
+        winterfell5.marNestor236,
+        winterfell5.marLysa236,
+      ],
+    },
   ],
   'willis-wode': [
     { episode: 4, chapter: 29, value: [crown.wilCatelyn, crown.wilTyrion] },
@@ -44309,6 +46067,19 @@ export const season1Relationships = {
       source: 'chapter',
       value: [riverlands3.neCatelyn195, eyrie4.nesLysaDead],
     },
+    // Stage 5 (#1862): Sansa I (236).
+    {
+      episode: 49,
+      chapter: 236,
+      source: 'chapter',
+      value: [
+        winterfell5.nesPetyr236,
+        winterfell5.nesSansa236,
+        winterfell5.nesMarillion236,
+        winterfell5.nesYohn236,
+        eyrie4.nesLysaDead,
+      ],
+    },
   ],
   'mya-stone': [
     { episode: 5, chapter: 35, source: 'chapter', value: [crown.myaCatelyn] },
@@ -44318,6 +46089,17 @@ export const season1Relationships = {
       chapter: 195,
       source: 'chapter',
       value: [riverlands3.myCatelyn195],
+    },
+    // Stage 5 (#1862): Alayne II (267).
+    {
+      episode: 49,
+      chapter: 267,
+      source: 'chapter',
+      value: [
+        winterfell5.myaSansa267,
+        winterfell5.myaRobin267,
+        riverlands3.myCatelyn195,
+      ],
     },
   ],
   'vardis-egen': [
@@ -44364,6 +46146,17 @@ export const season1Relationships = {
       source: 'chapter',
       value: [eyrie4.lynLysaDead, crown.lynTyrionEscort, crown.lynBronn],
     },
+    // Stage 5 (#1862): Alayne I (249).
+    {
+      episode: 49,
+      chapter: 249,
+      source: 'chapter',
+      value: [
+        winterfell5.lynPetyr249,
+        winterfell5.lynYohn249,
+        eyrie4.lynLysaDead,
+      ],
+    },
   ],
   'anya-waynwood': [
     { episode: 38, chapter: 39, source: 'chapter', value: [crown.anyTyrion] },
@@ -44373,6 +46166,28 @@ export const season1Relationships = {
       chapter: 224,
       source: 'episode',
       value: [eyrie4.anyPetyr, eyrie4.yohSansa, eyrie4.yohLysa, eyrie4.anyYohn],
+    },
+    // Stage 5 (#1862), the books: Alayne I (249) and Alayne II (267).
+    {
+      episode: 49,
+      chapter: 249,
+      source: 'chapter',
+      value: [
+        winterfell5.anyPetyr249,
+        winterfell5.anyYohn249,
+        winterfell5.anyLyn249,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 267,
+      source: 'chapter',
+      value: [
+        winterfell5.anyPetyr267,
+        winterfell5.anySansa267,
+        winterfell5.anyYohn249,
+        winterfell5.anyLyn249,
+      ],
     },
   ],
   'shagga': [

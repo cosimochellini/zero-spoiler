@@ -744,6 +744,126 @@ const kingsLanding = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Winterfell (#1862). The show brings Sansa from the Vale to Winterfell,
+ * weds her to Ramsay and ends with her leap from the walls with Theon; the
+ * books keep her in the Vale as Alayne through A Feast for Crows (Sansa I,
+ * Alayne I and II: 236, 249, 267) and tell the Boltons at Winterfell, the
+ * wedding and Stannis's march only in A Dance with Dragons, past the stage
+ * (#852). So every entry of the group belongs to one medium. A show entry
+ * is ordered at a chapter of A Dance with Dragons that its episode's page
+ * lists, past the stage, so no book reader reaches it: 273 for "The Wars
+ * To Come" (41), 275 for "The House of Black and White" (42), 292 for
+ * "High Sparrow" (43), 313 for "Sons of the Harpy" (44), 304 for "Kill
+ * the Boy" (45), 309 for "Unbowed, Unbent, Unbroken" (46), 318 for "The
+ * Gift" (47), 330 for "Hardhome" (48), 334 for "The Dance of Dragons"
+ * (49) and 323 for "Mother's Mercy" (50). No episode lists Sansa I or
+ * Alayne I, and the four that list Alayne II (41, 43, 46, 47) hold Sansa's
+ * or Petyr's own show entries, so every book entry of the group is ordered
+ * at episode 49, which none of its owners' show entries holds. Walda's book
+ * gate is A Dance with Dragons' (304), so her cards are the show's alone.
+ * Facts from the Game of Thrones Wiki's season-5 episode pages and A Wiki
+ * of Ice and Fire's Feast chapters 10, 23 and 41.
+ */
+const winterfell = {
+  walRoose45: {
+    character: 'roose-bolton',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, Roose Bolton, who has her announce at dinner that she is carrying a son.',
+      it: 'Suo marito, Roose Bolton, che a cena le fa annunciare di aspettare un maschio.',
+    },
+  },
+  walRamsay45: {
+    character: 'ramsay-snow',
+    type: { en: 'Stepson', it: 'Figliastro' },
+    summary: {
+      en: 'Roose’s son, unsettled by the news of the child she carries.',
+      it: 'Il figlio di Roose, turbato dalla notizia del bambino che lei aspetta.',
+    },
+  },
+  lotPetyr236: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord he serves', it: 'Signore che serve' },
+    summary: {
+      en: 'The Lord Protector he serves. Petyr tells Sansa that Lothor knows who she is, and that Lothor and Oswell Kettleblack watch each other for Petyr.',
+      it: 'Il Lord Protettore che serve. Petyr dice a Sansa che Lothor sa chi è lei, e che Lothor e Oswell Kettleblack si sorvegliano a vicenda per conto di Petyr.',
+    },
+  },
+  lotSansa236: {
+    character: 'sansa-stark',
+    type: { en: 'Girl he guards', it: 'Ragazza che protegge' },
+    summary: {
+      en: 'The girl Petyr calls his daughter Alayne, whose true name Lothor knows. At her request Lothor locks young Lord Robin in the boy’s room at night.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne, di cui Lothor conosce il vero nome. Su richiesta di lei, Lothor chiude di notte il giovane lord Robin nella stanza del ragazzo.',
+    },
+  },
+  lotOswell236: {
+    character: 'oswell-kettleblack',
+    type: { en: 'Man he watches', it: 'Uomo che sorveglia' },
+    summary: {
+      en: 'Petyr’s other man, who knows Alayne’s secret too. Lothor watches Oswell for Petyr, and Oswell watches Lothor.',
+      it: 'L’altro uomo di Petyr, che conosce anche lui il segreto di Alayne. Lothor sorveglia Oswell per conto di Petyr, e Oswell sorveglia Lothor.',
+    },
+  },
+  lotRobin236: {
+    character: 'robin-arryn',
+    type: { en: 'Young lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord of the Eyrie, whom Lothor locks in the boy’s room at night. When Robin falls from his seat in a fit, Lothor catches him and is kicked in the face.',
+      it: 'Il giovane lord del Nido dell’Aquila, che Lothor chiude di notte nella stanza del ragazzo. Quando Robin cade dal seggio in preda a una crisi, Lothor lo afferra e riceve un calcio in faccia.',
+    },
+  },
+  lotMarillion236: {
+    character: 'marillion',
+    type: { en: 'Singer he drove off', it: 'Cantore che ha scacciato' },
+    summary: {
+      en: 'The singer Lothor drove away from Sansa with a knife in the Fingers.',
+      it: 'Il cantore che Lothor ha scacciato da Sansa con un coltello, alle Dita.',
+    },
+  },
+  lotPetyr249: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord he serves', it: 'Signore che serve' },
+    summary: {
+      en: 'The Lord Protector he serves. At the parley with the Lords Declarant, Guarding the door of Petyr’s solar, Lothor reaches for a sword when Ser Lyn draws.',
+      it: 'Il Lord Protettore che serve. Al colloquio con i lord dichiaranti Lothor sta alla porta delle stanze di Petyr e mette mano alla spada quando ser Lyn sguaina la sua.',
+    },
+  },
+  lotLyn249: {
+    character: 'lyn-corbray',
+    type: { en: 'Knight of the Vale', it: 'Cavaliere della Valle' },
+    summary: {
+      en: 'A knight who has sided with the Lords Declarant. When Lyn draws his sword at the parley, Lothor goes for his own.',
+      it: 'Un cavaliere schierato con i lord dichiaranti. Quando Lyn sguaina la spada al colloquio, Lothor mette mano alla sua.',
+    },
+  },
+  lotSansa267: {
+    character: 'sansa-stark',
+    type: { en: 'Girl he guards', it: 'Ragazza che protegge' },
+    summary: {
+      en: 'The girl Petyr calls his daughter Alayne. Lothor fetches her to coax young Lord Robin out of bed for the descent; she believes Lothor is fond of Mya Stone.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne. Lothor va a chiamarla perché convinca il giovane lord Robin ad alzarsi per la discesa; lei crede che Lothor abbia un debole per Mya Stone.',
+    },
+  },
+  lotMya267: {
+    character: 'mya-stone',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'King Robert’s bastard daughter, who leads the household down the mountain. Sansa notes that Lothor smiles whenever he speaks of Mya.',
+      it: 'La figlia bastarda di re Robert, che guida la servitù giù dalla montagna. Sansa nota che Lothor sorride ogni volta che parla di Mya.',
+    },
+  },
+  lotRobin267: {
+    character: 'robin-arryn',
+    type: { en: 'Young lord', it: 'Giovane lord' },
+    summary: {
+      en: 'The boy lord of the Eyrie, who throws his chamber pot at the maester and will not leave his bed for the descent.',
+      it: 'Il giovane lord del Nido dell’Aquila, che tira il vaso da notte al maestro e non vuole alzarsi per la discesa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Dorne (#1859). The show's Dorne story and the books' are told apart, so
  * almost every entry below belongs to one medium. A show entry is ordered
  * by the chapter its episode adapts (the Game of Thrones Wiki's "In the
@@ -2723,6 +2843,56 @@ export const season5Relationships = {
         kingsLanding.bbCersei269,
         kingsLanding.bbMargaery269,
         kingsLanding.bbQyburn269,
+      ],
+    },
+  ],
+  // Winterfell (#1862). The show alone: "Kill the Boy" (45), her gate.
+  // Her book gate, Reek III (304), only orders it.
+  'walda-frey': [
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [winterfell.walRoose45, winterfell.walRamsay45],
+    },
+  ],
+  // Books only: Sansa I (236), his gate, Alayne I (249) and Alayne II (267),
+  // each ordered at episode 49.
+  'lothor-brune': [
+    {
+      episode: 49,
+      chapter: 236,
+      source: 'chapter',
+      value: [
+        winterfell.lotPetyr236,
+        winterfell.lotSansa236,
+        winterfell.lotOswell236,
+        winterfell.lotRobin236,
+        winterfell.lotMarillion236,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 249,
+      source: 'chapter',
+      value: [
+        winterfell.lotPetyr249,
+        winterfell.lotLyn249,
+        winterfell.lotSansa236,
+        winterfell.lotOswell236,
+        winterfell.lotRobin236,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 267,
+      source: 'chapter',
+      value: [
+        winterfell.lotSansa267,
+        winterfell.lotMya267,
+        winterfell.lotRobin267,
+        winterfell.lotPetyr249,
+        winterfell.lotOswell236,
       ],
     },
   ],

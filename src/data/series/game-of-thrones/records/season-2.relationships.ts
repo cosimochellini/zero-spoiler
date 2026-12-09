@@ -7291,6 +7291,281 @@ const followUp4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Winterfell (#1862), stage 5: Ramsay and Brienne through season 5
+ * (episodes 41–50), the show's alone. The books bring Ramsay's wedding to
+ * A Dance with Dragons, past the stage (#852), and keep Brienne in the
+ * Riverlands (#1865). A show entry is ordered at a Dance chapter its
+ * episode lists, as `season-5.relationships.ts` explains. Facts from the
+ * Game of Thrones Wiki's season-5 episode pages.
+ */
+const winterfell5 = {
+  ramRoose43: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who scolds him for flaying Lord Cerwyn’s family: terror alone will not hold the North. Roose means to marry him to Sansa Stark.',
+      it: 'Suo padre, che lo rimprovera per aver scuoiato la famiglia di lord Cerwyn: il terrore da solo non basta a tenere il Nord. Roose vuole fargli sposare Sansa Stark.',
+    },
+  },
+  ramSansa43: {
+    character: 'sansa-stark',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The Stark girl Petyr brings to Winterfell for Ramsay to marry.',
+      it: 'La ragazza Stark che Petyr porta a Grande Inverno perché Ramsay la sposi.',
+    },
+  },
+  ramPetyr43: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who brings Sansa to Winterfell and warns Ramsay not to harm her.',
+      it: 'Ditocorto, che porta Sansa a Grande Inverno e avverte Ramsay di non farle del male.',
+    },
+  },
+  ramTheon43: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who serves the Boltons at table at Winterfell.',
+      it: 'Reek, che serve i Bolton a tavola a Grande Inverno.',
+    },
+  },
+  ramMyranda43: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The young woman in his bed, who watches Sansa arrive at Winterfell with jealousy.',
+      it: 'La ragazza che divide il letto con lui, e che guarda con gelosia l’arrivo di Sansa a Grande Inverno.',
+    },
+  },
+  ramMyranda45: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, jealous of Sansa: Ramsay once promised to marry Myranda. When Myranda says she might marry too, Ramsay tells her she is his and warns her not to bore him.',
+      it: 'La sua amante, gelosa di Sansa: Ramsay un tempo aveva promesso di sposare Myranda. Quando Myranda dice che potrebbe sposarsi anche lei, Ramsay le dice che gli appartiene e la avverte di non annoiarlo.',
+    },
+  },
+  ramTheon45: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who admits Sansa found him in the kennels. Ramsay pretends to punish him and forgives him, then makes him apologise to Sansa at dinner and has him chosen to give her away.',
+      it: 'Reek, che ammette che Sansa lo ha trovato nei canili. Ramsay finge di punirlo e lo perdona, poi a cena lo costringe a chiedere scusa a Sansa e lo fa scegliere per accompagnarla all’altare.',
+    },
+  },
+  ramWalda45: {
+    character: 'walda-frey',
+    type: { en: 'Father’s wife', it: 'Moglie del padre' },
+    summary: {
+      en: 'Roose’s wife, who announces at dinner that she is carrying a son. Ramsay fears losing the North to the child.',
+      it: 'La moglie di Roose, che a cena annuncia di aspettare un maschio. Ramsay teme di perdere il Nord a causa del bambino.',
+    },
+  },
+  ramRoose45: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who tells Ramsay how Ramsay was born, and asks for Ramsay’s help against Stannis.',
+      it: 'Suo padre, che racconta a Ramsay come è nato Ramsay e gli chiede aiuto contro Stannis.',
+    },
+  },
+  ramSansa45: {
+    character: 'sansa-stark',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'His betrothed. At dinner he toasts their wedding and taunts her through Reek.',
+      it: 'La sua promessa sposa. A cena brinda alle nozze e la tormenta servendosi di Reek.',
+    },
+  },
+  ramSansa46: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, wed in the godswood of Winterfell. On their wedding night he rapes her and makes Reek watch.',
+      it: 'Sua moglie, sposata nel parco degli dei di Grande Inverno. La prima notte di nozze la violenta e costringe Reek a guardare.',
+    },
+  },
+  ramTheon46: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, whom Ramsay lets call himself Theon Greyjoy to give Sansa away, then makes stay and watch the wedding night.',
+      it: 'Reek, a cui Ramsay permette di presentarsi come Theon Greyjoy per accompagnare Sansa all’altare, e che poi costringe a restare a guardare la prima notte di nozze.',
+    },
+  },
+  ramSansa47: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, kept locked in her room. On the walls he shows her the flayed old woman who promised Sansa help, and tells her Reek told him everything. She reminds Ramsay of Walda’s child.',
+      it: 'Sua moglie, tenuta chiusa in camera. Sulle mura le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto, e le dice che Reek gli ha raccontato tutto. Lei ricorda a Ramsay il bambino di Walda.',
+    },
+  },
+  ramTheon47: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who brings him the candle Sansa meant as a signal for help.',
+      it: 'Reek, che gli porta la candela con cui Sansa voleva chiamare aiuto.',
+    },
+  },
+  ramRoose48: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who would wait out Stannis inside Winterfell. Ramsay asks him for twenty good men to defeat Stannis instead.',
+      it: 'Suo padre, che vorrebbe aspettare Stannis dentro Grande Inverno. Ramsay gli chiede invece venti uomini validi per sconfiggere Stannis.',
+    },
+  },
+  ramStannis49: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant marching on Winterfell. Ramsay and twenty men raid Stannis’s camp by night, burning food, siege engines and horses.',
+      it: 'Il pretendente in marcia su Grande Inverno. Ramsay e venti uomini assaltano di notte l’accampamento di Stannis, bruciando viveri, macchine d’assedio e cavalli.',
+    },
+  },
+  ramStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant whose host the Boltons rout before Winterfell. Ramsay finishes off the last of Stannis’s men.',
+      it: 'Il pretendente il cui esercito viene travolto dai Bolton davanti a Grande Inverno. Ramsay finisce gli ultimi uomini di Stannis.',
+    },
+  },
+  ramMyranda50: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, who stops Sansa on the walls with a bow. Reek throws Myranda to her death from the walls.',
+      it: 'La sua amante, che ferma Sansa sulle mura con l’arco. Reek getta Myranda dalle mura, uccidendola.',
+    },
+  },
+  ramSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who escapes her room during the battle. As Ramsay rides back, she leaps from the walls with Reek.',
+      it: 'Sua moglie, che durante la battaglia fugge dalla stanza. Mentre Ramsay torna, salta dalle mura con Reek.',
+    },
+  },
+  ramTheon50: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who turns on Myranda and leaps from the walls with Sansa.',
+      it: 'Reek, che si rivolta contro Myranda e salta dalle mura con Sansa.',
+    },
+  },
+  briPodrick41: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who reminds her of her oath to Jaime. She tells Pod she wants no one following her, and that Pod is safe now to go his own way.',
+      it: 'Il suo scudiero, che le ricorda il giuramento fatto a Jaime. Lei risponde a Pod che non vuole nessuno al seguito, e che ora Pod può andarsene per la sua strada.',
+    },
+  },
+  briSansa42: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, found at an inn with Littlefinger. Brienne swears to serve Sansa, and Sansa refuses.',
+      it: 'La figlia maggiore di Catelyn, trovata in una locanda con Ditocorto. Brienne giura di servire Sansa, e Sansa rifiuta.',
+    },
+  },
+  briPetyr45: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who took Sansa north to Winterfell. He pointed out that Brienne was accused of Renly’s murder, and Petyr’s men chased Brienne from the inn.',
+      it: 'Ditocorto, che ha portato Sansa a nord, a Grande Inverno. Ha fatto notare che Brienne era stata accusata dell’omicidio di Renly, e gli uomini di Petyr hanno inseguito Brienne fuori dalla locanda.',
+    },
+  },
+  briPetyr42: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who travels with Sansa. He points out that Brienne was accused of Renly’s murder, and Petyr’s men chase Brienne from the inn.',
+      it: 'Ditocorto, che viaggia con Sansa. Fa notare che Brienne è stata accusata dell’omicidio di Renly, e gli uomini di Petyr inseguono Brienne fuori dalla locanda.',
+    },
+  },
+  briPodrick42: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, thrown from his horse in the chase. They set out after Sansa together.',
+      it: 'Il suo scudiero, sbalzato da cavallo durante l’inseguimento. Partono insieme sulle tracce di Sansa.',
+    },
+  },
+  briSansa43: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, whom Brienne follows north as Littlefinger takes Sansa past Moat Cailin.',
+      it: 'La figlia maggiore di Catelyn, che Brienne segue verso nord mentre Ditocorto porta Sansa oltre Moat Cailin.',
+    },
+  },
+  briPodrick43: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire. She tells him how Renly once danced with her, and offers to teach Pod the sword and riding.',
+      it: 'Il suo scudiero. Lei gli racconta di quando Renly ballò con lei, e si offre di insegnare a Pod a usare la spada e a cavalcare.',
+    },
+  },
+  briStannis43: {
+    character: 'stannis-baratheon',
+    type: { en: 'Renly’s killer', it: 'Assassino di Renly' },
+    summary: {
+      en: 'The king whose shadow, she believes, killed Renly. Brienne means to avenge Renly by killing Stannis.',
+      it: 'Il re la cui ombra, secondo lei, ha ucciso Renly. Brienne vuole vendicare Renly uccidendo Stannis.',
+    },
+  },
+  briSansa45: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, held by the Boltons. Through an old servant loyal to the Starks, Brienne tells Sansa to light a candle in a tower if Sansa needs help.',
+      it: 'La figlia maggiore di Catelyn, nelle mani dei Bolton. Tramite una vecchia serva fedele agli Stark, Brienne fa sapere a Sansa di accendere una candela in una torre in caso di bisogno.',
+    },
+  },
+  briPodrick45: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire. At an inn near Winterfell he suggests Sansa may be safer there; Brienne does not trust the Boltons.',
+      it: 'Il suo scudiero. In una locanda vicino a Grande Inverno suggerisce che lì Sansa potrebbe essere più al sicuro; Brienne non si fida dei Bolton.',
+    },
+  },
+  briStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Renly’s killer', it: 'Assassino di Renly' },
+    summary: {
+      en: 'The king she blames for Renly’s murder. She leaves her watch when his army comes, finds Stannis wounded after the battle and swings her sword.',
+      it: 'Il re che ritiene colpevole dell’omicidio di Renly. Brienne lascia il suo posto di guardia quando arriva l’esercito di Stannis, lo trova ferito dopo la battaglia e cala la spada.',
+    },
+  },
+  briSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, whose signal Brienne watched for near Winterfell. Brienne leaves that watch when Stannis’s army comes.',
+      it: 'La figlia maggiore di Catelyn, di cui Brienne attendeva il segnale vicino a Grande Inverno. Brienne smette di attendere quando arriva l’esercito di Stannis.',
+    },
+  },
+  briPodrick50: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who warns her that Stannis’s army has come.',
+      it: 'Il suo scudiero, che la avverte dell’arrivo dell’esercito di Stannis.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * King's Landing (#1858), stage 5: Margaery, Mace and Osmund through season 5
  * (episodes 41–50) and A Feast for Crows (chapters 226–271). Facts from the
  * Game of Thrones Wiki's season-5 episode pages and A Wiki of Ice and Fire's
@@ -8351,6 +8626,117 @@ const wall5 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 5, Meereen (#1863): the three dragons in the show. Rhaegal and
+ * Viserion are named in "The Wars To Come" (41), chained under the pyramid;
+ * they burn a master in "Kill the Boy" (45). Drogon comes back to Daenerys
+ * in "The House of Black and White" (42), carries her out of the great pit
+ * in "The Dance of Dragons" (49) and lands in the Dothraki Sea in "Mother's
+ * Mercy" (50). The books tell all of it in A Dance with Dragons, past the
+ * stage (#852), so every entry is `source: 'episode'`, ordered by the
+ * chapter its episode adapts for the scene: 274 (Daenerys I) for 41 and 42,
+ * 295 (Daenerys IV) for 45, 324 (Daenerys IX) for 49 and 343 (Daenerys X)
+ * for 50.
+ */
+const meereen5 = {
+  drgDaenerys42: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. Weeks after he flew off, Drogon lands one night above her balcony, sniffs her outstretched hand and flies away again.',
+      it: 'La madre dei draghi. Settimane dopo essere volato via, una notte Drogon si posa sopra il balcone di Daenerys, le annusa la mano tesa e riparte in volo.',
+    },
+  },
+  drgRhaegal42: {
+    character: 'rhaegal',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The green dragon, hatched in the same pyre. Daenerys keeps Rhaegal chained in the catacombs under the pyramid of Meereen.',
+      it: 'Il drago verde, nato nella stessa pira. Daenerys tiene Rhaegal incatenato nelle catacombe sotto la piramide di Meereen.',
+    },
+  },
+  drgViserion42: {
+    character: 'viserion',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The cream dragon, hatched in the same pyre. Daenerys keeps Viserion chained in the catacombs under the pyramid of Meereen.',
+      it: 'Il drago color crema, nato nella stessa pira. Daenerys tiene Viserion incatenato nelle catacombe sotto la piramide di Meereen.',
+    },
+  },
+  drgDaenerys49: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. When the Sons of the Harpy close in on her in the great pit, Drogon comes down and burns them. She tries to pull the spears from his hide, climbs on his back, and Drogon flies off with her.',
+      it: 'La madre dei draghi. Quando i Figli dell’Arpia accerchiano Daenerys nella grande fossa, Drogon scende e li brucia. Lei cerca di strappargli le lance dal corpo, gli sale in groppa, e Drogon vola via con lei.',
+    },
+  },
+  drgDaenerys50: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons, whom Drogon carried to a hill in the Dothraki Sea. Wounded, he will neither fly back nor hunt for her. She goes to look for food, and a khalasar surrounds her.',
+      it: 'La madre dei draghi, che Drogon ha portato su una collina del Mare Dothraki. Ferito, Drogon non vuole né tornare indietro in volo né cacciare per lei. Daenerys va in cerca di cibo, e un khalasar la circonda.',
+    },
+  },
+  bothDaenerys41: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons, who has chained Rhaegal and Viserion in the catacombs under Meereen. When she comes down to them, the two dragons lunge at her, and she hurries out.',
+      it: 'La madre dei draghi, che ha incatenato Rhaegal e Viserion nelle catacombe sotto Meereen. Quando lei scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
+    },
+  },
+  rhgViserion41: {
+    character: 'viserion',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The cream dragon, chained beside Rhaegal under the pyramid.',
+      it: 'Il drago color crema, incatenato accanto a Rhaegal sotto la piramide.',
+    },
+  },
+  visRhaegal41: {
+    character: 'rhaegal',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The green dragon, chained beside Viserion under the pyramid.',
+      it: 'Il drago verde, incatenato accanto a Viserion sotto la piramide.',
+    },
+  },
+  bothDrogon41: {
+    character: 'drogon',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The black dragon, the largest of the three, who has flown away from Meereen.',
+      it: 'Il drago nero, il più grande dei tre, che è volato via da Meereen.',
+    },
+  },
+  rhgDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. She brings the heads of Meereen’s great families before Rhaegal and Viserion. Rhaegal sets one of the men alight, and the two dragons tear the body apart.',
+      it: 'La madre dei draghi. Porta i capi delle grandi famiglie di Meereen davanti a Rhaegal e Viserion. Rhaegal dà fuoco a uno degli uomini, e i due draghi ne fanno a pezzi il corpo.',
+    },
+  },
+  visDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. She brings the heads of Meereen’s great families before Viserion and Rhaegal. Rhaegal sets one of the men alight, and the two dragons tear the body apart.',
+      it: 'La madre dei draghi. Porta i capi delle grandi famiglie di Meereen davanti a Viserion e Rhaegal. Rhaegal dà fuoco a uno degli uomini, e i due draghi ne fanno a pezzi il corpo.',
+    },
+  },
+  bothHizdahr45: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'A nobleman of Meereen, among the heads of the great families brought before the dragons. Daenerys spares Hizdahr.',
+      it: 'Un nobile di Meereen, tra i capi delle grandi famiglie portati davanti ai draghi. Daenerys risparmia Hizdahr.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Stage 5, the Riverlands and the Iron Islands (#1865): Brienne's search
  * for Sansa, and the kingsmoot, in A Feast for Crows. Season 5 has neither,
  * and the show tells the kingsmoot in season 6, so every entry is the
@@ -8748,117 +9134,6 @@ const riverlands5 = {
     summary: {
       en: 'His younger brother, a priest, who vowed after the kingsmoot to find a way to bring Euron down.',
       it: 'Il fratello minore, un sacerdote, che dopo l’acclamazione di re ha giurato di trovare un modo per far cadere Euron.',
-    },
-  },
-} satisfies Record<string, Relationship>
-
-/**
- * Stage 5, Meereen (#1863): the three dragons in the show. Rhaegal and
- * Viserion are named in "The Wars To Come" (41), chained under the pyramid;
- * they burn a master in "Kill the Boy" (45). Drogon comes back to Daenerys
- * in "The House of Black and White" (42), carries her out of the great pit
- * in "The Dance of Dragons" (49) and lands in the Dothraki Sea in "Mother's
- * Mercy" (50). The books tell all of it in A Dance with Dragons, past the
- * stage (#852), so every entry is `source: 'episode'`, ordered by the
- * chapter its episode adapts for the scene: 274 (Daenerys I) for 41 and 42,
- * 295 (Daenerys IV) for 45, 324 (Daenerys IX) for 49 and 343 (Daenerys X)
- * for 50.
- */
-const meereen5 = {
-  drgDaenerys42: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Mother', it: 'Madre' },
-    summary: {
-      en: 'The mother of dragons. Weeks after he flew off, Drogon lands one night above her balcony, sniffs her outstretched hand and flies away again.',
-      it: 'La madre dei draghi. Settimane dopo essere volato via, una notte Drogon si posa sopra il balcone di Daenerys, le annusa la mano tesa e riparte in volo.',
-    },
-  },
-  drgRhaegal42: {
-    character: 'rhaegal',
-    type: { en: 'Brood brother', it: 'Fratello di covata' },
-    summary: {
-      en: 'The green dragon, hatched in the same pyre. Daenerys keeps Rhaegal chained in the catacombs under the pyramid of Meereen.',
-      it: 'Il drago verde, nato nella stessa pira. Daenerys tiene Rhaegal incatenato nelle catacombe sotto la piramide di Meereen.',
-    },
-  },
-  drgViserion42: {
-    character: 'viserion',
-    type: { en: 'Brood brother', it: 'Fratello di covata' },
-    summary: {
-      en: 'The cream dragon, hatched in the same pyre. Daenerys keeps Viserion chained in the catacombs under the pyramid of Meereen.',
-      it: 'Il drago color crema, nato nella stessa pira. Daenerys tiene Viserion incatenato nelle catacombe sotto la piramide di Meereen.',
-    },
-  },
-  drgDaenerys49: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Mother', it: 'Madre' },
-    summary: {
-      en: 'The mother of dragons. When the Sons of the Harpy close in on her in the great pit, Drogon comes down and burns them. She tries to pull the spears from his hide, climbs on his back, and Drogon flies off with her.',
-      it: 'La madre dei draghi. Quando i Figli dell’Arpia accerchiano Daenerys nella grande fossa, Drogon scende e li brucia. Lei cerca di strappargli le lance dal corpo, gli sale in groppa, e Drogon vola via con lei.',
-    },
-  },
-  drgDaenerys50: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Mother', it: 'Madre' },
-    summary: {
-      en: 'The mother of dragons, whom Drogon carried to a hill in the Dothraki Sea. Wounded, he will neither fly back nor hunt for her. She goes to look for food, and a khalasar surrounds her.',
-      it: 'La madre dei draghi, che Drogon ha portato su una collina del Mare Dothraki. Ferito, Drogon non vuole né tornare indietro in volo né cacciare per lei. Daenerys va in cerca di cibo, e un khalasar la circonda.',
-    },
-  },
-  bothDaenerys41: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Mother', it: 'Madre' },
-    summary: {
-      en: 'The mother of dragons, who has chained Rhaegal and Viserion in the catacombs under Meereen. When she comes down to them, the two dragons lunge at her, and she hurries out.',
-      it: 'La madre dei draghi, che ha incatenato Rhaegal e Viserion nelle catacombe sotto Meereen. Quando lei scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
-    },
-  },
-  rhgViserion41: {
-    character: 'viserion',
-    type: { en: 'Brood brother', it: 'Fratello di covata' },
-    summary: {
-      en: 'The cream dragon, chained beside Rhaegal under the pyramid.',
-      it: 'Il drago color crema, incatenato accanto a Rhaegal sotto la piramide.',
-    },
-  },
-  visRhaegal41: {
-    character: 'rhaegal',
-    type: { en: 'Brood brother', it: 'Fratello di covata' },
-    summary: {
-      en: 'The green dragon, chained beside Viserion under the pyramid.',
-      it: 'Il drago verde, incatenato accanto a Viserion sotto la piramide.',
-    },
-  },
-  bothDrogon41: {
-    character: 'drogon',
-    type: { en: 'Brood brother', it: 'Fratello di covata' },
-    summary: {
-      en: 'The black dragon, the largest of the three, who has flown away from Meereen.',
-      it: 'Il drago nero, il più grande dei tre, che è volato via da Meereen.',
-    },
-  },
-  rhgDaenerys45: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Mother', it: 'Madre' },
-    summary: {
-      en: 'The mother of dragons. She brings the heads of Meereen’s great families before Rhaegal and Viserion. Rhaegal sets one of the men alight, and the two dragons tear the body apart.',
-      it: 'La madre dei draghi. Porta i capi delle grandi famiglie di Meereen davanti a Rhaegal e Viserion. Rhaegal dà fuoco a uno degli uomini, e i due draghi ne fanno a pezzi il corpo.',
-    },
-  },
-  visDaenerys45: {
-    character: 'daenerys-targaryen',
-    type: { en: 'Mother', it: 'Madre' },
-    summary: {
-      en: 'The mother of dragons. She brings the heads of Meereen’s great families before Viserion and Rhaegal. Rhaegal sets one of the men alight, and the two dragons tear the body apart.',
-      it: 'La madre dei draghi. Porta i capi delle grandi famiglie di Meereen davanti a Viserion e Rhaegal. Rhaegal dà fuoco a uno degli uomini, e i due draghi ne fanno a pezzi il corpo.',
-    },
-  },
-  bothHizdahr45: {
-    character: 'hizdahr-zo-loraq',
-    type: { en: 'Captive', it: 'Prigioniero' },
-    summary: {
-      en: 'A nobleman of Meereen, among the heads of the great families brought before the dragons. Daenerys spares Hizdahr.',
-      it: 'Un nobile di Meereen, tra i capi delle grandi famiglie portati davanti ai draghi. Daenerys risparmia Hizdahr.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -11073,6 +11348,92 @@ export const season2Relationships = {
         winterfell.ramRodrik,
       ],
     },
+    // Stage 5 (#1862), the show alone: Winterfell, "High Sparrow" (43) to
+    // "Mother's Mercy" (50).
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.ramRoose43,
+        winterfell5.ramSansa43,
+        winterfell5.ramPetyr43,
+        winterfell5.ramTheon43,
+        winterfell5.ramMyranda43,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.ramMyranda45,
+        winterfell5.ramTheon45,
+        winterfell5.ramWalda45,
+        winterfell5.ramRoose45,
+        winterfell5.ramSansa45,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 309,
+      source: 'episode',
+      value: [
+        winterfell5.ramSansa46,
+        winterfell5.ramTheon46,
+        winterfell5.ramMyranda45,
+        winterfell5.ramWalda45,
+        winterfell5.ramRoose45,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 318,
+      source: 'episode',
+      value: [
+        winterfell5.ramSansa47,
+        winterfell5.ramTheon47,
+        winterfell5.ramMyranda45,
+        winterfell5.ramWalda45,
+        winterfell5.ramRoose45,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 330,
+      source: 'episode',
+      value: [
+        winterfell5.ramRoose48,
+        winterfell5.ramSansa47,
+        winterfell5.ramTheon47,
+        winterfell5.ramMyranda45,
+        winterfell5.ramWalda45,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 334,
+      source: 'episode',
+      value: [
+        winterfell5.ramStannis49,
+        winterfell5.ramRoose48,
+        winterfell5.ramSansa47,
+        winterfell5.ramTheon47,
+        winterfell5.ramMyranda45,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.ramStannis50,
+        winterfell5.ramMyranda50,
+        winterfell5.ramSansa50,
+        winterfell5.ramTheon50,
+        winterfell5.ramRoose48,
+      ],
+    },
   ],
   'big-walder-frey': [
     {
@@ -12905,6 +13266,69 @@ export const season2Relationships = {
         road4.briSansa216,
         road4.briArya216,
         harrenhal3.briCatelyn195,
+      ],
+    },
+    // Stage 5 (#1862), the show alone: from "The Wars To Come" (41) to the
+    // watch near Winterfell and Stannis, "Mother's Mercy" (50). Her book
+    // search is the Riverlands group's (#1865).
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        winterfell5.briPodrick41,
+        road4.briArya40,
+        road4.briSandor40,
+        road4.briJaime34,
+        road4.briSansa34,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 275,
+      source: 'episode',
+      value: [
+        winterfell5.briSansa42,
+        winterfell5.briPetyr42,
+        winterfell5.briPodrick42,
+        road4.briJaime34,
+        road4.briArya40,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.briSansa43,
+        winterfell5.briPodrick43,
+        winterfell5.briStannis43,
+        winterfell5.briPetyr42,
+        road4.briJaime34,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.briSansa45,
+        winterfell5.briPodrick45,
+        winterfell5.briStannis43,
+        winterfell5.briPetyr45,
+        road4.briJaime34,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.briStannis50,
+        winterfell5.briSansa50,
+        winterfell5.briPodrick50,
+        winterfell5.briPetyr45,
+        road4.briJaime34,
       ],
     },
     // Stage 5, the books (#1865): Brienne II (235) to Brienne VIII (268),

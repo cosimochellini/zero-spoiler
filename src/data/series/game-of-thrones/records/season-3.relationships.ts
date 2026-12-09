@@ -3842,6 +3842,80 @@ const dreadfort4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Winterfell (#1862), stage 5: Myranda, the show's alone, from "High
+ * Sparrow" (43) to her death in "Mother's Mercy" (50); she keeps the cards
+ * she dies with. A show entry is ordered at a Dance chapter its episode
+ * lists, as `season-5.relationships.ts` explains. Facts from the Game of
+ * Thrones Wiki's season-5 episode pages.
+ */
+const winterfell5 = {
+  myrRamsay43: {
+    character: 'ramsay-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, now at Winterfell, whom the Boltons mean to marry to Sansa Stark.',
+      it: 'Il suo amante, ora a Grande Inverno, che i Bolton vogliono far sposare con Sansa Stark.',
+    },
+  },
+  myrSansa43: {
+    character: 'sansa-stark',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Stark girl brought to Winterfell to marry Ramsay. Myranda watches her arrive with jealousy.',
+      it: 'La ragazza Stark portata a Grande Inverno per sposare Ramsay. Myranda la guarda arrivare con gelosia.',
+    },
+  },
+  myrRamsay45: {
+    character: 'ramsay-snow',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who once promised to marry her. When she says she might marry too, he tells her she is his and warns her not to bore him.',
+      it: 'Il suo amante, che un tempo le aveva promesso di sposarla. Quando lei dice che potrebbe sposarsi anche lei, lui le dice che gli appartiene e la avverte di non annoiarlo.',
+    },
+  },
+  myrSansa45: {
+    character: 'sansa-stark',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Ramsay’s betrothed, whom Myranda draws in with talk of Catelyn’s death and leads to the kennels to see Reek.',
+      it: 'La promessa sposa di Ramsay, che Myranda avvicina parlandole della morte di Catelyn e porta ai canili a vedere Reek.',
+    },
+  },
+  myrTheon45: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+    summary: {
+      en: 'Reek, asleep in a kennel when Myranda shows him to Sansa.',
+      it: 'Reek, che Myranda mostra a Sansa mentre Reek dorme in un canile.',
+    },
+  },
+  myrSansa46: {
+    character: 'sansa-stark',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Ramsay’s bride, whom Myranda bathes for the wedding while telling her of the girls Ramsay tired of. Sansa asks how long Myranda has loved Ramsay, and sends her away.',
+      it: 'La sposa di Ramsay, a cui Myranda fa il bagno prima delle nozze raccontandole delle ragazze di cui Ramsay si è stancato. Sansa le chiede da quanto ami Ramsay e la manda via.',
+    },
+  },
+  myrSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Ramsay’s wife, whom Myranda stops on the walls with a bow and threatens.',
+      it: 'La moglie di Ramsay, che Myranda ferma sulle mura con l’arco e minaccia.',
+    },
+  },
+  myrTheon50: {
+    character: 'theon-greyjoy',
+    type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
+    summary: {
+      en: 'Reek, who spoils Myranda’s shot at Sansa and throws Myranda from the walls to her death.',
+      it: 'Reek, che fa mancare a Myranda il tiro contro Sansa e getta Myranda dalle mura, uccidendola.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * King's Landing (#1858), stage 5: Olenna and Qyburn through season 5
  * (episodes 41–50) and A Feast for Crows (chapters 226–271). The books'
  * Mountain dies in the black cells by Cersei IV (243), where his skull goes
@@ -6087,6 +6161,48 @@ export const season3Relationships = {
       chapter: 292,
       source: 'episode',
       value: [dreadfort4.myRamsay36, dreadfort4.myTheon32],
+    },
+    // Stage 5 (#1862), show only: "High Sparrow" (43) to "Mother's Mercy"
+    // (50), where she dies.
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.myrRamsay43,
+        winterfell5.myrSansa43,
+        dreadfort4.myTheon32,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.myrRamsay45,
+        winterfell5.myrSansa45,
+        winterfell5.myrTheon45,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 309,
+      source: 'episode',
+      value: [
+        winterfell5.myrSansa46,
+        winterfell5.myrRamsay45,
+        winterfell5.myrTheon45,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.myrSansa50,
+        winterfell5.myrTheon50,
+        winterfell5.myrRamsay45,
+      ],
     },
   ],
   // The Wall and beyond (#1656). The show: "Valar Dohaeris" (21) and "Walk

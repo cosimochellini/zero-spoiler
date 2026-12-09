@@ -792,7 +792,30 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'ghost-direwolf',
     ],
   },
-  { group: 'Winterfell', issue: '#1862', owners: [] },
+  {
+    group: 'Winterfell',
+    issue: '#1862',
+    owners: [
+      'walda-frey',
+      'lothor-brune',
+      'sansa-stark',
+      'petyr-baelish',
+      'theon-greyjoy',
+      'roose-bolton',
+      'ramsay-snow',
+      'myranda',
+      'brienne-of-tarth',
+      'podrick-payne',
+      'robin-arryn',
+      'yohn-royce',
+      'anya-waynwood',
+      'lyn-corbray',
+      'nestor-royce',
+      'marillion',
+      'mya-stone',
+      'oswell-kettleblack',
+    ],
+  },
   {
     group: 'Meereen',
     issue: '#1863',
@@ -841,12 +864,6 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'asha-greyjoy',
       'aeron-greyjoy',
       'victarion-greyjoy',
-      // Brienne and Podrick belong to the Winterfell row (#1862, PR #1913),
-      // which authors their show snapshots; this group authors only their
-      // book search (A Feast for Crows). They sit here until #1913 lands,
-      // and the merge moves them, or the duplicate check above fails.
-      'brienne-of-tarth',
-      'podrick-payne',
     ],
   },
 ]
@@ -16843,6 +16860,1703 @@ describe.each(LOCALES)(
           deathWords[locale],
         )
       }
+    })
+  },
+)
+
+// Winterfell (#1862): the fifth stage's Winterfell group. The show takes
+// Sansa from the Vale to Winterfell and Ramsay; the books keep her in the
+// Vale as Alayne and tell the Boltons at Winterfell only past the stage, so
+// every entry belongs to one medium. Each row is pinned by hand from the
+// episode and chapter that tell it.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 Winterfell revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const deathWords = {
+      en: /\b(?:died|dies|dead|death|killed|kills)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|uccis[aoie]|uccid)/u,
+    }
+
+    it('stops telling Petyr travelling with Sansa once he leaves at 44', () => {
+      const travels = { en: /travels with Sansa/u, it: /viaggia con Sansa/u }[
+        locale
+      ]
+
+      for (const owner of ['brienne-of-tarth', 'podrick-payne']) {
+        expect(said(owner, 'petyr-baelish', ep(43))).toMatch(travels)
+        expect(said(owner, 'petyr-baelish', ep(45))).not.toMatch(travels)
+      }
+
+      expect(said('brienne-of-tarth', 'petyr-baelish', ep(50))).not.toMatch(
+        travels,
+      )
+      expect(said('roose-bolton', 'petyr-baelish', ep(43))).toMatch(
+        { en: /who brings Sansa/u, it: /che porta Sansa/u }[locale],
+      )
+      expect(said('roose-bolton', 'petyr-baelish', ep(45))).toMatch(
+        { en: /who brought Sansa/u, it: /che ha portato Sansa/u }[locale],
+      )
+      expect(said('petyr-baelish', 'roose-bolton', ep(43))).toMatch(
+        { en: /who doubts/u, it: /che dubita/u }[locale],
+      )
+      expect(said('petyr-baelish', 'roose-bolton', ep(45))).toMatch(
+        { en: /who doubted/u, it: /che ha dubitato/u }[locale],
+      )
+      expect(said('petyr-baelish', 'roose-bolton', ep(46))).toMatch(
+        { en: /who doubted/u, it: /che ha dubitato/u }[locale],
+      )
+    })
+
+    it.each([
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 42,
+        person: 'brienne-of-tarth',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 43, person: 'ramsay-snow' },
+      { owner: 'sansa-stark', unit: 'episode', at: 43, person: 'roose-bolton' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 44,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 45,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 45, person: 'myranda' },
+      { owner: 'sansa-stark', unit: 'episode', at: 45, person: 'walda-frey' },
+      { owner: 'sansa-stark', unit: 'episode', at: 48, person: 'bran-stark' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 236,
+        person: 'nestor-royce',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 236,
+        person: 'lothor-brune',
+      },
+      { owner: 'sansa-stark', unit: 'chapter', at: 249, person: 'yohn-royce' },
+      { owner: 'sansa-stark', unit: 'chapter', at: 249, person: 'lyn-corbray' },
+      { owner: 'sansa-stark', unit: 'chapter', at: 267, person: 'mya-stone' },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 267,
+        person: 'lothor-brune',
+      },
+      { owner: 'sansa-stark', unit: 'chapter', at: 267, person: 'jon-snow' },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 42,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 43,
+        person: 'ramsay-snow',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 43,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 44,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 44,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 46,
+        person: 'lancel-lannister',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 47,
+        person: 'olenna-tyrell',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 236,
+        person: 'nestor-royce',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 236,
+        person: 'lothor-brune',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 236,
+        person: 'oswell-kettleblack',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 249,
+        person: 'yohn-royce',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 249,
+        person: 'lyn-corbray',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 249,
+        person: 'anya-waynwood',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 267,
+        person: 'robin-arryn',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 267,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 43,
+        person: 'sansa-stark',
+      },
+      { owner: 'theon-greyjoy', unit: 'episode', at: 45, person: 'myranda' },
+      { owner: 'roose-bolton', unit: 'episode', at: 43, person: 'sansa-stark' },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 43,
+        person: 'petyr-baelish',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 45, person: 'walda-frey' },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 45,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 42,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 42,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'robin-arryn', unit: 'episode', at: 41, person: 'yohn-royce' },
+      {
+        owner: 'robin-arryn',
+        unit: 'chapter',
+        at: 236,
+        person: 'lothor-brune',
+      },
+      { owner: 'robin-arryn', unit: 'chapter', at: 236, person: 'marillion' },
+      { owner: 'robin-arryn', unit: 'chapter', at: 249, person: 'yohn-royce' },
+      { owner: 'robin-arryn', unit: 'chapter', at: 267, person: 'mya-stone' },
+      { owner: 'yohn-royce', unit: 'episode', at: 41, person: 'robin-arryn' },
+      {
+        owner: 'yohn-royce',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+      },
+      { owner: 'yohn-royce', unit: 'chapter', at: 249, person: 'robin-arryn' },
+      { owner: 'yohn-royce', unit: 'chapter', at: 249, person: 'lyn-corbray' },
+      {
+        owner: 'yohn-royce',
+        unit: 'chapter',
+        at: 249,
+        person: 'anya-waynwood',
+      },
+      { owner: 'yohn-royce', unit: 'chapter', at: 249, person: 'sansa-stark' },
+      {
+        owner: 'nestor-royce',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'nestor-royce',
+        unit: 'chapter',
+        at: 236,
+        person: 'sansa-stark',
+      },
+      { owner: 'nestor-royce', unit: 'chapter', at: 236, person: 'marillion' },
+      { owner: 'nestor-royce', unit: 'chapter', at: 236, person: 'yohn-royce' },
+      { owner: 'marillion', unit: 'chapter', at: 236, person: 'nestor-royce' },
+      { owner: 'mya-stone', unit: 'chapter', at: 267, person: 'sansa-stark' },
+      { owner: 'mya-stone', unit: 'chapter', at: 267, person: 'robin-arryn' },
+      {
+        owner: 'lyn-corbray',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+      },
+      { owner: 'lyn-corbray', unit: 'chapter', at: 249, person: 'yohn-royce' },
+      {
+        owner: 'anya-waynwood',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'anya-waynwood',
+        unit: 'chapter',
+        at: 249,
+        person: 'yohn-royce',
+      },
+      {
+        owner: 'anya-waynwood',
+        unit: 'chapter',
+        at: 249,
+        person: 'lyn-corbray',
+      },
+      {
+        owner: 'anya-waynwood',
+        unit: 'chapter',
+        at: 267,
+        person: 'sansa-stark',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 43, person: 'sansa-stark' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 43,
+        person: 'petyr-baelish',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 45, person: 'walda-frey' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 49,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 42,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 43,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'myranda', unit: 'episode', at: 43, person: 'sansa-stark' },
+      {
+        owner: 'oswell-kettleblack',
+        unit: 'chapter',
+        at: 236,
+        person: 'lothor-brune',
+      },
+      { owner: 'walda-frey', unit: 'episode', at: 45, person: 'roose-bolton' },
+      { owner: 'walda-frey', unit: 'episode', at: 45, person: 'ramsay-snow' },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 236,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 236,
+        person: 'oswell-kettleblack',
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 236,
+        person: 'robin-arryn',
+      },
+      { owner: 'lothor-brune', unit: 'chapter', at: 236, person: 'marillion' },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 249,
+        person: 'lyn-corbray',
+      },
+      { owner: 'lothor-brune', unit: 'chapter', at: 267, person: 'mya-stone' },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at - 1))).not.toContain(person)
+        expect(people(owner, markIn(unit, at))).toContain(person)
+      },
+    )
+
+    it.each([
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+      },
+      { owner: 'sansa-stark', unit: 'chapter', at: 236, person: 'marillion' },
+      { owner: 'sansa-stark', unit: 'chapter', at: 236, person: 'robin-arryn' },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+      },
+      { owner: 'sansa-stark', unit: 'chapter', at: 249, person: 'robin-arryn' },
+      { owner: 'sansa-stark', unit: 'chapter', at: 249, person: 'marillion' },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 267,
+        person: 'petyr-baelish',
+      },
+      { owner: 'sansa-stark', unit: 'chapter', at: 267, person: 'robin-arryn' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 41,
+        person: 'petyr-baelish',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 41, person: 'robin-arryn' },
+      { owner: 'sansa-stark', unit: 'episode', at: 41, person: 'yohn-royce' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 42,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 43,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 44,
+        person: 'petyr-baelish',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 45, person: 'ramsay-snow' },
+      { owner: 'sansa-stark', unit: 'episode', at: 45, person: 'roose-bolton' },
+      { owner: 'sansa-stark', unit: 'episode', at: 46, person: 'ramsay-snow' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 46,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 46, person: 'myranda' },
+      { owner: 'sansa-stark', unit: 'episode', at: 46, person: 'roose-bolton' },
+      { owner: 'sansa-stark', unit: 'episode', at: 47, person: 'ramsay-snow' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 47,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 47, person: 'walda-frey' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 48,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 50, person: 'myranda' },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'sansa-stark', unit: 'episode', at: 50, person: 'ramsay-snow' },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 236,
+        person: 'sansa-stark',
+      },
+      { owner: 'petyr-baelish', unit: 'chapter', at: 236, person: 'marillion' },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 249,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 249,
+        person: 'lothor-brune',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 267,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 267,
+        person: 'anya-waynwood',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 41,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 41,
+        person: 'robin-arryn',
+      },
+      { owner: 'petyr-baelish', unit: 'episode', at: 41, person: 'yohn-royce' },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 42,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 43,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 44,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 46,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 46,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 43,
+        person: 'ramsay-snow',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 43,
+        person: 'roose-bolton',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 45,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 45,
+        person: 'ramsay-snow',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 46,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 46,
+        person: 'ramsay-snow',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 47,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 47,
+        person: 'ramsay-snow',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 48,
+        person: 'sansa-stark',
+      },
+      { owner: 'theon-greyjoy', unit: 'episode', at: 50, person: 'myranda' },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 50,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 50,
+        person: 'ramsay-snow',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 43, person: 'ramsay-snow' },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 43,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 45, person: 'ramsay-snow' },
+      { owner: 'roose-bolton', unit: 'episode', at: 45, person: 'sansa-stark' },
+      { owner: 'roose-bolton', unit: 'episode', at: 46, person: 'sansa-stark' },
+      { owner: 'roose-bolton', unit: 'episode', at: 48, person: 'ramsay-snow' },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 48,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'roose-bolton', unit: 'episode', at: 50, person: 'ramsay-snow' },
+      { owner: 'roose-bolton', unit: 'episode', at: 50, person: 'sansa-stark' },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 41,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 42,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 43,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 45,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 45,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 50,
+        person: 'brienne-of-tarth',
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 50,
+        person: 'sansa-stark',
+      },
+      { owner: 'robin-arryn', unit: 'chapter', at: 236, person: 'sansa-stark' },
+      { owner: 'robin-arryn', unit: 'chapter', at: 249, person: 'marillion' },
+      {
+        owner: 'robin-arryn',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+      },
+      { owner: 'robin-arryn', unit: 'chapter', at: 267, person: 'sansa-stark' },
+      {
+        owner: 'robin-arryn',
+        unit: 'chapter',
+        at: 267,
+        person: 'lothor-brune',
+      },
+      {
+        owner: 'robin-arryn',
+        unit: 'episode',
+        at: 41,
+        person: 'petyr-baelish',
+      },
+      { owner: 'robin-arryn', unit: 'episode', at: 41, person: 'sansa-stark' },
+      { owner: 'yohn-royce', unit: 'episode', at: 41, person: 'petyr-baelish' },
+      { owner: 'marillion', unit: 'chapter', at: 236, person: 'petyr-baelish' },
+      { owner: 'marillion', unit: 'chapter', at: 236, person: 'sansa-stark' },
+      { owner: 'marillion', unit: 'chapter', at: 236, person: 'lysa-arryn' },
+      {
+        owner: 'anya-waynwood',
+        unit: 'chapter',
+        at: 267,
+        person: 'petyr-baelish',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 43, person: 'roose-bolton' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 43,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 43, person: 'myranda' },
+      { owner: 'ramsay-snow', unit: 'episode', at: 45, person: 'myranda' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 45,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 45, person: 'roose-bolton' },
+      { owner: 'ramsay-snow', unit: 'episode', at: 45, person: 'sansa-stark' },
+      { owner: 'ramsay-snow', unit: 'episode', at: 46, person: 'sansa-stark' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 46,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 47, person: 'sansa-stark' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 47,
+        person: 'theon-greyjoy',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 48, person: 'roose-bolton' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'ramsay-snow', unit: 'episode', at: 50, person: 'myranda' },
+      { owner: 'ramsay-snow', unit: 'episode', at: 50, person: 'sansa-stark' },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 50,
+        person: 'theon-greyjoy',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 41,
+        person: 'podrick-payne',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 42,
+        person: 'podrick-payne',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 42,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 43,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 43,
+        person: 'podrick-payne',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 45,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 45,
+        person: 'podrick-payne',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 50,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 50,
+        person: 'podrick-payne',
+      },
+      { owner: 'myranda', unit: 'episode', at: 43, person: 'ramsay-snow' },
+      { owner: 'myranda', unit: 'episode', at: 45, person: 'ramsay-snow' },
+      { owner: 'myranda', unit: 'episode', at: 45, person: 'sansa-stark' },
+      { owner: 'myranda', unit: 'episode', at: 45, person: 'theon-greyjoy' },
+      { owner: 'myranda', unit: 'episode', at: 46, person: 'sansa-stark' },
+      { owner: 'myranda', unit: 'episode', at: 50, person: 'sansa-stark' },
+      { owner: 'myranda', unit: 'episode', at: 50, person: 'theon-greyjoy' },
+      {
+        owner: 'oswell-kettleblack',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'oswell-kettleblack',
+        unit: 'chapter',
+        at: 236,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 267,
+        person: 'sansa-stark',
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 267,
+        person: 'robin-arryn',
+      },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toBeDefined()
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    it.each([
+      {
+        owner: 'sansa-stark',
+        person: 'ramsay-snow',
+        unit: 'episode',
+        at: 45,
+        en: 'Betrothed',
+        it: 'Promesso sposo',
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'ramsay-snow',
+        unit: 'episode',
+        at: 46,
+        en: 'Husband',
+        it: 'Marito',
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'roose-bolton',
+        unit: 'episode',
+        at: 46,
+        en: 'Father-in-law',
+        it: 'Suocero',
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'theon-greyjoy',
+        unit: 'episode',
+        at: 50,
+        en: 'Rescuer',
+        it: 'Salvatore',
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'myranda',
+        unit: 'episode',
+        at: 45,
+        en: 'Ramsay’s lover',
+        it: 'Amante di Ramsay',
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 42,
+        en: 'Sworn sword she turns away',
+        it: 'Spada giurata che respinge',
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'lothor-brune',
+        unit: 'chapter',
+        at: 236,
+        en: 'Petyr’s knight',
+        it: 'Cavaliere di Petyr',
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'nestor-royce',
+        unit: 'chapter',
+        at: 236,
+        en: 'High Steward',
+        it: 'Alto attendente',
+      },
+      {
+        owner: 'sansa-stark',
+        person: 'yohn-royce',
+        unit: 'chapter',
+        at: 249,
+        en: 'Lord Declarant',
+        it: 'Lord dichiarante',
+      },
+      {
+        owner: 'petyr-baelish',
+        person: 'cersei-lannister',
+        unit: 'episode',
+        at: 44,
+        en: 'King’s mother',
+        it: 'Madre del re',
+      },
+      {
+        owner: 'petyr-baelish',
+        person: 'cersei-lannister',
+        unit: 'chapter',
+        at: 267,
+        en: 'Queen regent',
+        it: 'Regina reggente',
+      },
+      {
+        owner: 'petyr-baelish',
+        person: 'lancel-lannister',
+        unit: 'episode',
+        at: 46,
+        en: 'Sparrow',
+        it: 'Passero',
+      },
+      {
+        owner: 'roose-bolton',
+        person: 'sansa-stark',
+        unit: 'episode',
+        at: 45,
+        en: 'Son’s betrothed',
+        it: 'Promessa sposa del figlio',
+      },
+      {
+        owner: 'roose-bolton',
+        person: 'sansa-stark',
+        unit: 'episode',
+        at: 46,
+        en: 'Daughter-in-law',
+        it: 'Nuora',
+      },
+      {
+        owner: 'ramsay-snow',
+        person: 'sansa-stark',
+        unit: 'episode',
+        at: 46,
+        en: 'Wife',
+        it: 'Moglie',
+      },
+      {
+        owner: 'ramsay-snow',
+        person: 'walda-frey',
+        unit: 'episode',
+        at: 45,
+        en: 'Father’s wife',
+        it: 'Moglie del padre',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        person: 'stannis-baratheon',
+        unit: 'episode',
+        at: 43,
+        en: 'Renly’s killer',
+        it: 'Assassino di Renly',
+      },
+      {
+        owner: 'robin-arryn',
+        person: 'yohn-royce',
+        unit: 'episode',
+        at: 41,
+        en: 'Guardian',
+        it: 'Tutore',
+      },
+      {
+        owner: 'yohn-royce',
+        person: 'robin-arryn',
+        unit: 'episode',
+        at: 41,
+        en: 'Ward',
+        it: 'Pupillo',
+      },
+      {
+        owner: 'yohn-royce',
+        person: 'petyr-baelish',
+        unit: 'chapter',
+        at: 249,
+        en: 'Lord Protector',
+        it: 'Lord Protettore',
+      },
+      {
+        owner: 'walda-frey',
+        person: 'roose-bolton',
+        unit: 'episode',
+        at: 45,
+        en: 'Husband',
+        it: 'Marito',
+      },
+      {
+        owner: 'walda-frey',
+        person: 'ramsay-snow',
+        unit: 'episode',
+        at: 45,
+        en: 'Stepson',
+        it: 'Figliastro',
+      },
+      {
+        owner: 'lothor-brune',
+        person: 'oswell-kettleblack',
+        unit: 'chapter',
+        at: 236,
+        en: 'Man he watches',
+        it: 'Uomo che sorveglia',
+      },
+      {
+        owner: 'myranda',
+        person: 'sansa-stark',
+        unit: 'episode',
+        at: 43,
+        en: 'Rival',
+        it: 'Rivale',
+      },
+    ] as const)(
+      'labels $person on $owner’s $unit $at card',
+      ({ owner, person, unit, at, en, it: italian }) => {
+        expect(wordsOf([owner, person], markIn(unit, at), locale)?.type).toBe(
+          locale === 'it' ? italian : en,
+        )
+      },
+    )
+
+    // Myranda's death at the walls (50) and the singer's in the books (249).
+    it.each([
+      { owner: 'sansa-stark', unit: 'episode', at: 50, person: 'myranda' },
+      { owner: 'theon-greyjoy', unit: 'episode', at: 50, person: 'myranda' },
+      { owner: 'ramsay-snow', unit: 'episode', at: 50, person: 'myranda' },
+      { owner: 'sansa-stark', unit: 'chapter', at: 249, person: 'marillion' },
+      { owner: 'robin-arryn', unit: 'chapter', at: 249, person: 'marillion' },
+    ] as const)(
+      'tells a death on $owner’s $unit card for $person at $at',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toMatch(deathWords[locale])
+        expect(said(owner, person, markIn(unit, at - 1)) ?? '').not.toMatch(
+          deathWords[locale],
+        )
+      },
+    )
+
+    it('keeps the cards Myranda dies with in the show and Marillion in the books', () => {
+      expect(
+        projected('myranda', ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual(projected('myranda', ep(50), locale))
+      expect(
+        projected('marillion', ch(archive.series.chapterCeiling), locale),
+      ).toStrictEqual(projected('marillion', ch(236), locale))
+    })
+
+    it.each([
+      'lothor-brune',
+      'lyn-corbray',
+      'mya-stone',
+      'nestor-royce',
+      'oswell-kettleblack',
+    ])('keeps %s off show pages', (owner) => {
+      expect(
+        projected(owner, ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual([])
+    })
+
+    it.each(['myranda', 'walda-frey'])('keeps %s off book pages', (owner) => {
+      expect(
+        projected(owner, ch(archive.series.chapterCeiling), locale),
+      ).toStrictEqual([])
+    })
+
+    // A one-medium card read at its snapshot's own ordering number in the
+    // other medium: a reader there sees no card for the person, or other
+    // words.
+    it.each([
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 41,
+        person: 'petyr-baelish',
+        other: 273,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 42,
+        person: 'petyr-baelish',
+        other: 275,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 43,
+        person: 'petyr-baelish',
+        other: 292,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 44,
+        person: 'petyr-baelish',
+        other: 313,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 45,
+        person: 'ramsay-snow',
+        other: 304,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 46,
+        person: 'ramsay-snow',
+        other: 309,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 47,
+        person: 'ramsay-snow',
+        other: 318,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 48,
+        person: 'theon-greyjoy',
+        other: 330,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'myranda',
+        other: 323,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'sansa-stark',
+        unit: 'chapter',
+        at: 267,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 41,
+        person: 'sansa-stark',
+        other: 273,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 42,
+        person: 'sansa-stark',
+        other: 275,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 43,
+        person: 'sansa-stark',
+        other: 292,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 44,
+        person: 'sansa-stark',
+        other: 313,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 46,
+        person: 'cersei-lannister',
+        other: 309,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'episode',
+        at: 47,
+        person: 'olenna-tyrell',
+        other: 318,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 236,
+        person: 'sansa-stark',
+        other: 49,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 249,
+        person: 'sansa-stark',
+        other: 49,
+      },
+      {
+        owner: 'petyr-baelish',
+        unit: 'chapter',
+        at: 267,
+        person: 'sansa-stark',
+        other: 49,
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 43,
+        person: 'sansa-stark',
+        other: 292,
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 45,
+        person: 'sansa-stark',
+        other: 304,
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 46,
+        person: 'sansa-stark',
+        other: 309,
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 47,
+        person: 'sansa-stark',
+        other: 318,
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 48,
+        person: 'sansa-stark',
+        other: 330,
+      },
+      {
+        owner: 'theon-greyjoy',
+        unit: 'episode',
+        at: 50,
+        person: 'myranda',
+        other: 323,
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 43,
+        person: 'ramsay-snow',
+        other: 292,
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 45,
+        person: 'walda-frey',
+        other: 304,
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 46,
+        person: 'sansa-stark',
+        other: 309,
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 48,
+        person: 'ramsay-snow',
+        other: 330,
+      },
+      {
+        owner: 'roose-bolton',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+        other: 323,
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 41,
+        person: 'brienne-of-tarth',
+        other: 273,
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 42,
+        person: 'brienne-of-tarth',
+        other: 275,
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 43,
+        person: 'brienne-of-tarth',
+        other: 292,
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 45,
+        person: 'brienne-of-tarth',
+        other: 304,
+      },
+      {
+        owner: 'podrick-payne',
+        unit: 'episode',
+        at: 50,
+        person: 'brienne-of-tarth',
+        other: 323,
+      },
+      {
+        owner: 'robin-arryn',
+        unit: 'episode',
+        at: 41,
+        person: 'yohn-royce',
+        other: 273,
+      },
+      {
+        owner: 'robin-arryn',
+        unit: 'chapter',
+        at: 236,
+        person: 'sansa-stark',
+        other: 49,
+      },
+      {
+        owner: 'robin-arryn',
+        unit: 'chapter',
+        at: 249,
+        person: 'marillion',
+        other: 49,
+      },
+      {
+        owner: 'robin-arryn',
+        unit: 'chapter',
+        at: 267,
+        person: 'sansa-stark',
+        other: 49,
+      },
+      {
+        owner: 'yohn-royce',
+        unit: 'episode',
+        at: 41,
+        person: 'robin-arryn',
+        other: 273,
+      },
+      {
+        owner: 'yohn-royce',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'nestor-royce',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'marillion',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'mya-stone',
+        unit: 'chapter',
+        at: 267,
+        person: 'sansa-stark',
+        other: 49,
+      },
+      {
+        owner: 'lyn-corbray',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'anya-waynwood',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'anya-waynwood',
+        unit: 'chapter',
+        at: 267,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 43,
+        person: 'roose-bolton',
+        other: 292,
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 45,
+        person: 'myranda',
+        other: 304,
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 46,
+        person: 'sansa-stark',
+        other: 309,
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 47,
+        person: 'sansa-stark',
+        other: 318,
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 48,
+        person: 'roose-bolton',
+        other: 330,
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 49,
+        person: 'stannis-baratheon',
+        other: 334,
+      },
+      {
+        owner: 'ramsay-snow',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+        other: 323,
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 41,
+        person: 'podrick-payne',
+        other: 273,
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 42,
+        person: 'sansa-stark',
+        other: 275,
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 43,
+        person: 'sansa-stark',
+        other: 292,
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 45,
+        person: 'sansa-stark',
+        other: 304,
+      },
+      {
+        owner: 'brienne-of-tarth',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+        other: 323,
+      },
+      {
+        owner: 'myranda',
+        unit: 'episode',
+        at: 43,
+        person: 'ramsay-snow',
+        other: 292,
+      },
+      {
+        owner: 'myranda',
+        unit: 'episode',
+        at: 45,
+        person: 'ramsay-snow',
+        other: 304,
+      },
+      {
+        owner: 'myranda',
+        unit: 'episode',
+        at: 46,
+        person: 'sansa-stark',
+        other: 309,
+      },
+      {
+        owner: 'myranda',
+        unit: 'episode',
+        at: 50,
+        person: 'sansa-stark',
+        other: 323,
+      },
+      {
+        owner: 'oswell-kettleblack',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'walda-frey',
+        unit: 'episode',
+        at: 45,
+        person: 'roose-bolton',
+        other: 304,
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 236,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 249,
+        person: 'petyr-baelish',
+        other: 49,
+      },
+      {
+        owner: 'lothor-brune',
+        unit: 'chapter',
+        at: 267,
+        person: 'sansa-stark',
+        other: 49,
+      },
+    ] as const)(
+      'keeps $owner’s $unit $at card for $person out of the other medium at $other',
+      ({ owner, unit, at, other, person }) => {
+        const otherMark = unit === 'episode' ? ch(other) : ep(other)
+        const card = wordsOf([owner, person], markIn(unit, at), locale)
+
+        expect(card).toBeDefined()
+        expect(wordsOf([owner, person], otherMark, locale)?.summary).not.toBe(
+          card?.summary,
+        )
+      },
+    )
+
+    it('weds Sansa to Ramsay in the show at 46, and never in the books', () => {
+      const wife = locale === 'it' ? 'Moglie' : 'Wife'
+      const husband = locale === 'it' ? 'Marito' : 'Husband'
+
+      expect(
+        wordsOf(['ramsay-snow', 'sansa-stark'], ep(45), locale)?.type,
+      ).not.toBe(wife)
+      expect(
+        wordsOf(['ramsay-snow', 'sansa-stark'], ep(46), locale)?.type,
+      ).toBe(wife)
+      expect(
+        wordsOf(['sansa-stark', 'ramsay-snow'], ep(46), locale)?.type,
+      ).toBe(husband)
+      expect(
+        people('sansa-stark', ch(archive.series.chapterCeiling)),
+      ).not.toContain('ramsay-snow')
+      expect(
+        people('ramsay-snow', ch(archive.series.chapterCeiling)),
+      ).not.toContain('sansa-stark')
+    })
+
+    it('tells no book reader at 271 of Reek, Ramsay or the Boltons at Winterfell', () => {
+      for (const owner of [
+        'sansa-stark',
+        'petyr-baelish',
+        'robin-arryn',
+        'yohn-royce',
+        'anya-waynwood',
+        'lyn-corbray',
+        'nestor-royce',
+        'marillion',
+        'mya-stone',
+        'oswell-kettleblack',
+        'lothor-brune',
+      ]) {
+        const cards = projected(owner, ch(271), locale)
+
+        for (const { person, summary } of cards) {
+          expect(summary, `${owner} on ${person.id}`).not.toMatch(
+            /\b(?:Reek|Ramsay|Bolton|Boltons)\b/u,
+          )
+        }
+      }
+
+      expect(people('sansa-stark', ch(271))).not.toContain('theon-greyjoy')
+      expect(people('sansa-stark', ch(271))).not.toContain('roose-bolton')
+    })
+
+    it('leaves Stannis alive on the Winterfell cards at 50', () => {
+      for (const owner of [
+        'sansa-stark',
+        'roose-bolton',
+        'ramsay-snow',
+        'brienne-of-tarth',
+        'podrick-payne',
+      ]) {
+        const card = said(owner, 'stannis-baratheon', ep(50))
+
+        expect(card, owner).toBeDefined()
+        expect(card, owner).not.toMatch(deathWords[locale])
+      }
+    })
+
+    it('tells Theon’s leap with Sansa only at 50', () => {
+      const leap = { en: /\bleap/u, it: /salta/u }
+
+      for (const [owner, person] of [
+        ['sansa-stark', 'theon-greyjoy'],
+        ['theon-greyjoy', 'sansa-stark'],
+        ['ramsay-snow', 'sansa-stark'],
+      ] as const) {
+        expect(said(owner, person, ep(49)) ?? '', owner).not.toMatch(
+          leap[locale],
+        )
+        expect(said(owner, person, ep(50)), owner).toMatch(leap[locale])
+      }
+    })
+
+    it('keeps the Winterfell plan in the past tense on Petyr’s page after he leaves', () => {
+      expect(said('petyr-baelish', 'stannis-baratheon', ep(50))).toMatch(
+        locale === 'it' ? /dava per vincitore/u : /\bexpected\b/u,
+      )
     })
   },
 )

@@ -299,6 +299,38 @@ const wall = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Winterfell (#1862), stage 5: Oswell, the books' alone, in Sansa I of A
+ * Feast for Crows (236; A Wiki of Ice and Fire, Chapter 10). A book entry is
+ * ordered at episode 49, as `season-5.relationships.ts` explains.
+ */
+const winterfell5 = {
+  oswPetyr236: {
+    character: 'petyr-baelish',
+    type: { en: 'Lord he serves', it: 'Signore che serve' },
+    summary: {
+      en: 'The lord he serves. Oswell knows who Alayne really is, and watches Lothor Brune for Petyr.',
+      it: 'Il signore che serve. Oswell sa chi è davvero Alayne, e sorveglia Lothor Brune per conto di Petyr.',
+    },
+  },
+  oswLothor236: {
+    character: 'lothor-brune',
+    type: { en: 'Man he watches', it: 'Uomo che sorveglia' },
+    summary: {
+      en: 'Petyr’s knight. Oswell watches Lothor for Petyr, and Lothor watches Oswell.',
+      it: 'Il cavaliere di Petyr. Oswell sorveglia Lothor per conto di Petyr, e Lothor sorveglia Oswell.',
+    },
+  },
+  oswSansa236: {
+    character: 'sansa-stark',
+    type: { en: 'Passenger', it: 'Passeggera' },
+    summary: {
+      en: 'The girl he rowed away from King’s Landing, now passed off as Petyr’s daughter Alayne. Oswell knows who she is.',
+      it: 'La ragazza che ha portato in barca via da Approdo del Re, che ora passa per Alayne, la figlia di Petyr. Oswell sa chi è.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * King's Landing (#1858), stage 5: Taena, the books' alone, through A Feast
  * for Crows' Cersei II (233) to Cersei X (269) (A Wiki of Ice and Fire,
  * Chapters 7, 12, 17, 39 and 43).
@@ -495,6 +527,19 @@ export const season4Relationships = {
       chapter: 212,
       source: 'chapter',
       value: [eyrie.oswPetyr, eyrie.oswSansa, eyrie.oswDontos, eyrie.oswOsmund],
+    },
+    // Stage 5 (#1862): Sansa I (236).
+    {
+      episode: 49,
+      chapter: 236,
+      source: 'chapter',
+      value: [
+        winterfell5.oswPetyr236,
+        winterfell5.oswLothor236,
+        winterfell5.oswSansa236,
+        eyrie.oswDontos,
+        eyrie.oswOsmund,
+      ],
     },
   ],
   // Essos and Meereen (#1770). Books only: Daenerys V (chapter 201), his
