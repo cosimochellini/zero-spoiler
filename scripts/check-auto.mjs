@@ -15,7 +15,7 @@
  * in a process group of its own, and the lock stays live while any process of
  * that group does, even when this wrapper is killed. A check started under one
  * that holds the lock, `check:auto` running `npm run check`, does not wait on
- * its parent. Outside a Git checkout, or where its directory cannot be
+ * its parent: it adds its own group to the lock. Outside a Git checkout, or where its directory cannot be
  * written, the check runs without the lock. The script exits as the check did.
  */
 import { execFileSync, spawn } from 'node:child_process'
@@ -61,8 +61,10 @@ const SIGNALS = /** @type {const} */ (['SIGINT', 'SIGTERM', 'SIGHUP'])
 
 /**
  * @typedef {object} Lock
- * @property {(group: number) => void} started Records the check's process
- *   group, which keeps the lock live after this wrapper dies.
+ * @property {string} file The lock file, passed to a check started under
+ *   this one so it can record its own group.
+ * @property {(group: number) => void} started Records a check's process group,
+ *   which keeps the lock live after its wrapper dies.
  * @property {() => void} release Releases the lock.
  */
 
@@ -82,11 +84,11 @@ function lockFile() {
 }
 
 /**
- * Who holds the lock: the wrapper's PID and, once the check has started, its
- * process group.
+ * Who holds the lock: the wrapper's PID and the process groups of the checks
+ * it started, its own first and then any check started under it.
  * @param {string} file The lock file.
- * @returns {{ pid: number, group: number } | undefined} 0 for what the file
- *   does not hold; undefined when the file is gone.
+ * @returns {{ pid: number, groups: number[] } | undefined} A PID of 0 when the
+ *   file holds none; undefined when the file is gone.
  */
 function holderOf(file) {
   let text = ''
@@ -97,10 +99,10 @@ function holderOf(file) {
       return
     }
   }
-  const [pid = 0, group = 0] = text
+  const [pid = 0, ...groups] = text
     .split(' ')
     .map((part) => (/^\d+$/u.test(part.trim()) ? Number(part) : 0))
-  return { pid, group }
+  return { pid, groups: groups.filter((group) => group > 0) }
 }
 
 /**
@@ -119,16 +121,16 @@ function isAlive(id) {
 }
 
 /**
- * Whether a lock is left over: its check's process group has ended (a reused
- * wrapper PID does not keep it), its wrapper died before starting a check, or
- * it holds no PID and is older than the grace.
+ * Whether a lock is left over: every process group it records has ended (a
+ * reused wrapper PID does not keep it), its wrapper died before starting a
+ * check, or it holds no PID and is older than the grace.
  * @param {string} file The lock file.
- * @param {{ pid: number, group: number }} holder Who holds it.
+ * @param {{ pid: number, groups: number[] }} holder Who holds it.
  * @returns {boolean} Whether to take it over.
  */
 function isStale(file, holder) {
-  if (holder.group > 0) {
-    return !isAlive(-holder.group)
+  if (holder.groups.length > 0) {
+    return holder.groups.every((group) => !isAlive(-group))
   }
   if (holder.pid > 0) {
     return !isAlive(holder.pid)
@@ -155,6 +157,22 @@ function writeThrough(file, text, place) {
   } finally {
     rmSync(own, { force: true })
   }
+}
+
+/**
+ * Adds a check's process group to the lock.
+ * @param {string} file The lock file.
+ * @param {number} group The group id.
+ */
+function addGroup(file, group) {
+  const holder = holderOf(file)
+  if (!holder) {
+    return
+  }
+  const text = [holder.pid, ...holder.groups, group].map(String).join(' ')
+  writeThrough(file, text, (own) => {
+    renameSync(own, file)
+  })
 }
 
 /**
@@ -202,23 +220,52 @@ export async function acquireLock(file, pollMs = 2000) {
       continue
     }
     if (!waiting) {
+      const groups = holder.groups.join(', ') || 'none yet'
       process.stdout.write(
-        `check lock: waiting for PID ${String(holder.pid)}, which holds ${file}\n`,
+        `check lock: waiting for ${file}, held by PID ${String(holder.pid)}, process group(s) ${groups}; remove it if no check is running\n`,
       )
       waiting = true
     }
     await setTimeout(pollMs)
   }
   return {
+    file,
     started: (group) => {
-      writeThrough(file, `${String(process.pid)} ${String(group)}`, (own) => {
-        renameSync(own, file)
-      })
+      addGroup(file, group)
     },
+    // A nested check whose wrapper was killed can still run in its own group;
+    // its lock then stays for the next check to take over.
     release: () => {
-      if (holderOf(file)?.pid === process.pid) {
+      const holder = holderOf(file)
+      const nested = holder?.groups.slice(1) ?? []
+      if (
+        holder?.pid === process.pid
+        && nested.every((group) => !isAlive(-group))
+      ) {
         rmSync(file, { force: true })
       }
+    },
+  }
+}
+
+/**
+ * The lock a check started under another one shares: it records its group
+ * there and leaves the release to the outer check.
+ * @param {string} file The lock file, empty when the outer check runs
+ *   without one.
+ * @returns {Lock | undefined} The shared lock.
+ */
+function joinLock(file) {
+  if (file === '') {
+    return
+  }
+  return {
+    file,
+    started: (group) => {
+      addGroup(file, group)
+    },
+    release: () => {
+      // The outer check releases it.
     },
   }
 }
@@ -291,7 +338,7 @@ async function runCheck(script, env, lock) {
   const child = spawn('npm', ['run', script], {
     detached: true,
     stdio: ['ignore', 'inherit', 'inherit'],
-    env: { ...process.env, ...env, CHECK_LOCK_HELD: String(process.pid) },
+    env: { ...process.env, ...env, CHECK_LOCK_HELD: lock?.file ?? '' },
   })
   const group = child.pid
   if (group === undefined) {
@@ -299,10 +346,11 @@ async function runCheck(script, env, lock) {
     throw error
   }
   lock?.started(group)
+  // Still passed on while stragglers end, so a second Ctrl-C reaches them.
   const stop = forwardSignals(group)
   const [code, signal] = await once(child, 'exit')
-  stop()
   await groupEnded(group)
+  stop()
   lock?.release()
   // A check killed by a signal has no status.
   const status = typeof code === 'number' ? code : 1
@@ -323,8 +371,8 @@ function exitAs({ status, signal }) {
 async function main() {
   // ponytail: POSIX only. Windows reports a load of 0, has no process groups,
   // and spawning `npm` without a shell fails there.
-  const lock =
-    process.env.CHECK_LOCK_HELD === undefined ? await takeLock() : undefined
+  const held = process.env.CHECK_LOCK_HELD
+  const lock = held === undefined ? await takeLock() : joinLock(held)
   const named = process.argv[2]
   if (named) {
     exitAs(await runCheck(named, {}, lock))
