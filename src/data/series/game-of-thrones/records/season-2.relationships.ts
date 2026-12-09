@@ -8350,6 +8350,408 @@ const wall5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, the Riverlands and the Iron Islands (#1865): Brienne's search
+ * for Sansa, and the kingsmoot, in A Feast for Crows. Season 5 has neither,
+ * and the show tells the kingsmoot in season 6, so every entry is the
+ * books' and carries `source: 'chapter'` (#852). A book entry is ordered by
+ * the season-6 episode that lists its chapter, or a later one: 57 for
+ * Brienne II to VI (235 to 257: "The Broken Man" lists Brienne V), 58 for
+ * Brienne VII and VIII (263, 268: "No One" lists Brienne VIII), and 55,
+ * "The Door", for The Prophet, The Kraken's Daughter, The Iron Captain, The
+ * Drowned Man and The Reaver (227, 237, 244, 245, 255): "The Door" lists The
+ * Drowned Man and The Reaver, and is Aeron's and Euron's own show gate. Brienne's show
+ * snapshots of season 5 are the Winterfell group's (#1862). Facts from A
+ * Wiki of Ice and Fire's Feast chapters 1, 9, 11, 14, 18, 19, 20, 25, 29,
+ * 31, 37 and 42.
+ */
+const riverlands5 = {
+  // Brienne, the books: Brienne II (235) to Brienne VIII (268).
+  briPodrick235: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Tyrion’s squire, who has been trailing Brienne on an old horse. Podrick asks to ride along, hoping that finding Sansa will lead Podrick back to Tyrion.',
+      it: 'Lo scudiero di Tyrion, che segue Brienne da giorni su un vecchio ronzino. Podrick chiede di poter viaggiare insieme, sperando che trovare Sansa riporti Podrick da Tyrion.',
+    },
+  },
+  briSansa235: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter. At Duskendale Brienne learns that others have come asking after Dontos and Sansa, and a dwarf brother tells Brienne of a man in Maidenpool who boasts of fooling a fool.',
+      it: 'La figlia maggiore di Catelyn. A Duskendale Brienne scopre che altri sono venuti a chiedere di Dontos e di Sansa, e un confratello nano racconta a Brienne di un uomo di Maidenpool che si vanta di aver ingannato un giullare.',
+    },
+  },
+  briHyle240: {
+    character: 'hyle-hunt',
+    type: { en: 'Knight she despises', it: 'Cavaliere che disprezza' },
+    summary: {
+      en: 'One of the young knights who courted her at Highgarden for a wager on her maidenhead. At the Maidenpool gate Hyle stops a fight and takes Brienne to Lord Randyll Tarly. When Hyle tries to apologize, Brienne sends Hyle away.',
+      it: 'Uno dei giovani cavalieri che ad Alto Giardino la corteggiavano per una scommessa sulla verginità di Brienne. Alla porta di Maidenpool Hyle ferma uno scontro e porta Brienne da lord Randyll Tarly. Quando Hyle prova a scusarsi, Brienne manda via Hyle.',
+    },
+  },
+  briNimbleDick240: {
+    character: 'nimble-dick',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'A Maidenpool man who sent a fool travelling with two girls to an old smugglers’ cove. For gold, Nimble Dick agrees to take Brienne there.',
+      it: 'Un uomo di Maidenpool che ha mandato un giullare in viaggio con due ragazze a una vecchia baia dei contrabbandieri. Per dell’oro, Nimble Dick accetta di portarci Brienne.',
+    },
+  },
+  briSansa240: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter. Lord Randyll Tarly tells Brienne that Sansa will not be in the Vale either, since Lysa Arryn is dead.',
+      it: 'La figlia maggiore di Catelyn. Lord Randyll Tarly dice a Brienne che Sansa non sarà nemmeno nella Valle, perché Lysa Arryn è morta.',
+    },
+  },
+  briPodrick240: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Tyrion’s squire, who now rides with her. Brienne has taken up Podrick’s training with the sword.',
+      it: 'Lo scudiero di Tyrion, che ora viaggia con lei. Brienne ha ripreso l’addestramento di Podrick con la spada.',
+    },
+  },
+  briNimbleDick246: {
+    character: 'nimble-dick',
+    type: { en: 'Guide', it: 'Guida' },
+    summary: {
+      en: 'The guide who leads her to the Whispers, caught going through her saddlebags. There the fool turns out to be one of the Brave Companions, and kills Nimble Dick. Brienne kills the fool and the fool’s two men, and leaves two gold dragons on Nimble Dick’s grave.',
+      it: 'La guida che la porta ai Sussurri, sorpresa a frugare nelle bisacce di Brienne. Lì il giullare si rivela uno dei Bravi Camerati e uccide Nimble Dick. Brienne uccide il giullare e i due compagni del giullare, e lascia due draghi d’oro sulla tomba di Nimble Dick.',
+    },
+  },
+  briHyle246: {
+    character: 'hyle-hunt',
+    type: { en: 'Knight she despises', it: 'Cavaliere che disprezza' },
+    summary: {
+      en: 'Sent by Lord Randyll Tarly to follow Brienne in case Brienne finds Sansa. Hyle laughs from the ruined wall of the Whispers once the fight is over.',
+      it: 'Mandato da lord Randyll Tarly a seguire Brienne nel caso Brienne trovi Sansa. Hyle ride dal muro in rovina dei Sussurri quando lo scontro è finito.',
+    },
+  },
+  briPodrick246: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Tyrion’s squire, who rides with her. At the Whispers Podrick stuns the fool with a thrown stone.',
+      it: 'Lo scudiero di Tyrion, che viaggia con lei. Ai Sussurri Podrick stordisce il giullare con una pietra.',
+    },
+  },
+  briSansa246: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter. The fool at the Whispers tells Brienne that a daughter of Lord Stark was last seen with Sandor Clegane.',
+      it: 'La figlia maggiore di Catelyn. Il giullare dei Sussurri racconta a Brienne che una figlia di lord Stark è stata vista l’ultima volta con Sandor Clegane.',
+    },
+  },
+  briHyle251: {
+    character: 'hyle-hunt',
+    type: { en: 'Travelling companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'No longer in Lord Randyll Tarly’s service, Hyle rides with her and a septon toward the Saltpans. Hyle tells Brienne that Sandor Clegane has not joined Beric Dondarrion, and that Lord Tarly spread the tale of Beric’s men raiding the Saltpans.',
+      it: 'Non più al servizio di lord Randyll Tarly, Hyle viaggia con lei e con un septon verso Saltpans. Hyle dice a Brienne che Sandor Clegane non si è unito a Beric Dondarrion, e che è stato lord Tarly a mettere in giro la voce del saccheggio di Saltpans da parte degli uomini di Beric.',
+    },
+  },
+  briSandor257: {
+    character: 'sandor-clegane',
+    type: { en: 'Man she hunted', it: 'Uomo a cui dava la caccia' },
+    summary: {
+      en: 'The man Brienne meant to kill at the Saltpans. On the Quiet Isle she is told that Sandor is dead and buried, and that another outlaw took Sandor’s helm from the grave.',
+      it: 'L’uomo che Brienne voleva uccidere a Saltpans. All’Isola Silenziosa le dicono che Sandor è morto e sepolto, e che un altro fuorilegge ha preso l’elmo di Sandor dalla tomba.',
+    },
+  },
+  briArya257: {
+    character: 'arya-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s younger daughter. On the Quiet Isle Brienne learns that Sandor Clegane had taken Arya, not Sansa, so both of Catelyn’s daughters may be alive.',
+      it: 'La figlia minore di Catelyn. All’Isola Silenziosa Brienne scopre che Sandor Clegane aveva preso Arya, non Sansa: entrambe le figlie di Catelyn potrebbero essere vive.',
+    },
+  },
+  briRorge263: {
+    character: 'rorge',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'One of the Brave Companions, wearing Sandor Clegane’s helm. At the Inn at the Crossroads Rorge charges her, and Brienne runs Rorge through.',
+      it: 'Uno dei Bravi Camerati, con l’elmo di Sandor Clegane. Alla Locanda all’Incrocio Rorge la carica, e Brienne trafigge Rorge con la spada.',
+    },
+  },
+  briBiter263: {
+    character: 'biter',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Rorge’s companion, who knocks her down once Rorge falls, breaks the bones of her face and arm, and bites her face.',
+      it: 'Il compagno di Rorge, che dopo la caduta di Rorge la getta a terra, le spezza le ossa del viso e del braccio e le morde la faccia.',
+    },
+  },
+  briGendry263: {
+    character: 'gendry',
+    type: { en: 'Smith', it: 'Fabbro' },
+    summary: {
+      en: 'The smith at the inn, who looks so like Renly that Brienne is shaken. Brienne brings Gendry food and remarks on the likeness to King Robert.',
+      it: 'Il fabbro della locanda, così simile a Renly che Brienne ne resta scossa. Brienne porta da mangiare a Gendry e nota la somiglianza con re Robert.',
+    },
+  },
+  briCatelyn268: {
+    character: 'catelyn-stark',
+    type: { en: 'Judge', it: 'Giudice' },
+    summary: {
+      en: 'The lady Brienne served, back from the grave as Lady Stoneheart, leader of the outlaws. Shown Oathkeeper and King Tommen’s writ, Lady Stoneheart gives Brienne a choice: kill Jaime, or hang. Brienne will not choose, and Lady Stoneheart orders Brienne hanged with Podrick and Hyle.',
+      it: 'La lady che Brienne serviva, tornata dalla tomba come Lady Stoneheart, a capo dei fuorilegge. Vista Giuramento e la lettera di re Tommen, Lady Stoneheart pone Brienne davanti a una scelta: uccidere Jaime o essere impiccata. Brienne non sceglie, e Lady Stoneheart ordina di impiccare Brienne insieme a Podrick e Hyle.',
+    },
+  },
+  briThoros268: {
+    character: 'thoros-of-myr',
+    type: { en: 'Outlaw priest', it: 'Prete fuorilegge' },
+    summary: {
+      en: 'The red priest, a shadow of what he was, who tells Brienne that Lord Beric’s fire has gone out of the world. Thoros says that Beric died giving Catelyn the kiss of life.',
+      it: 'Il prete rosso, l’ombra di ciò che era, che dice a Brienne che il fuoco di lord Beric si è spento. Thoros racconta che Beric è morto dando a Catelyn il bacio della vita.',
+    },
+  },
+  briHyle268: {
+    character: 'hyle-hunt',
+    type: { en: 'Fellow captive', it: 'Compagno di prigionia' },
+    summary: {
+      en: 'Taken with her and Podrick. Hyle begs for mercy as the nooses go round the three captives’ necks.',
+      it: 'Prigioniero con lei e Podrick. Hyle chiede pietà mentre i cappi si stringono al collo dei tre prigionieri.',
+    },
+  },
+  briPodrick268: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Tyrion’s squire, taken with her. Podrick faces the noose without a word.',
+      it: 'Lo scudiero di Tyrion, prigioniero con lei. Podrick affronta il cappio senza una parola.',
+    },
+  },
+  briGendry268: {
+    character: 'gendry',
+    type: { en: 'Smith', it: 'Fabbro' },
+    summary: {
+      en: 'The smith at the inn, who killed Biter with a spear through the head.',
+      it: 'Il fabbro della locanda, che ha ucciso Mordente con un colpo di lancia alla testa.',
+    },
+  },
+  // Asha, the books: The Kraken's Daughter (237), The Iron Captain (244)
+  // and The Drowned Man (245). Euron opens at 244, so no card names him
+  // before.
+  ashAeron237: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, a priest, who has called a kingsmoot on Old Wyk to choose the next king. Few captains have come to Ten Towers for her claim.',
+      it: 'Lo zio, un sacerdote, che ha indetto un’acclamazione di re a Vecchia Wyk per scegliere il nuovo re. A Dieci Torri sono venuti pochi capitani a sostenere la pretesa di lei.',
+    },
+  },
+  ashBalon237: {
+    character: 'balon-greyjoy',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, the king, who wanted her to follow him. Balon is dead, and she claims his throne.',
+      it: 'Il padre, il re, che la voleva come erede. Balon è morto, e lei ne reclama il trono.',
+    },
+  },
+  ashVictarion244: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, who says a woman has no place ruling the ironborn. Victarion turns down her offer to drop her claim if he names her his Hand and ends the war, and tells Asha that Euron was exiled for getting Victarion’s wife with child.',
+      it: 'Lo zio, per cui una donna non può regnare sugli uomini di ferro. Victarion respinge l’offerta di Asha di rinunciare alla pretesa in cambio della carica di Primo Cavaliere e della fine della guerra, e le racconta che Euron fu esiliato per aver messo incinta la moglie di Victarion.',
+    },
+  },
+  ashEuron244: {
+    character: 'euron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, back after nearly three years, whom she accuses of her father’s death. Euron denies it.',
+      it: 'Lo zio, tornato dopo quasi tre anni, che Asha accusa della morte di Balon, padre di lei. Euron nega.',
+    },
+  },
+  ashAeron244: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, a priest, who called the kingsmoot to make Victarion king. Asha tells Victarion that Aeron may have misjudged how many claimants it would draw.',
+      it: 'Lo zio, un sacerdote, che ha indetto l’acclamazione di re per fare re Victarion. Asha dice a Victarion che Aeron potrebbe aver sottovalutato quanti pretendenti si sarebbero fatti avanti.',
+    },
+  },
+  ashEuron245: {
+    character: 'euron-greyjoy',
+    type: { en: 'Rival claimant', it: 'Pretendente rivale' },
+    summary: {
+      en: 'Her uncle, who answers her offer of peace with a dragon horn and the promise of the Seven Kingdoms. When Asha asks how, Euron speaks of dragons, and the captains make Euron king.',
+      it: 'Lo zio, che risponde all’offerta di pace di Asha con un corno di drago e la promessa dei Sette Regni. Quando Asha chiede come, Euron parla di draghi, e i capitani acclamano re Euron.',
+    },
+  },
+  ashVictarion245: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Rival claimant', it: 'Pretendente rivale' },
+    summary: {
+      en: 'Her uncle, a claimant with Aeron’s blessing. Asha cuts across the captains’ shouts for Victarion with her own claim, and wins louder ones with an offer of peace.',
+      it: 'Lo zio, pretendente con la benedizione di Aeron. Asha interrompe le grida dei capitani per Victarion con la propria pretesa, e con un’offerta di pace ne raccoglie di più forti.',
+    },
+  },
+  ashAeron245: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, a priest, who leads the kingsmoot.',
+      it: 'Lo zio, un sacerdote, che guida l’acclamazione di re.',
+    },
+  },
+  // Aeron, the books: The Prophet (227), The Iron Captain (244) and The
+  // Drowned Man (245).
+  aerBalon227: {
+    character: 'balon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother the king, whose death reaches Aeron on Great Wyk. Aeron never agreed with Balon that Asha should rule the isles.',
+      it: 'Il fratello re, la cui morte viene annunciata ad Aeron su Grande Wyk. Aeron non è mai stato d’accordo con Balon sul fatto che Asha dovesse regnare sulle isole.',
+    },
+  },
+  aerVictarion227: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, whom Aeron decides must be king. Aeron calls the captains to a kingsmoot on Old Wyk.',
+      it: 'Il fratello che secondo Aeron deve diventare re. Aeron chiama i capitani a un’acclamazione di re a Vecchia Wyk.',
+    },
+  },
+  aerAsha227: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter, who has claimed the throne. Aeron holds that no woman may rule the ironborn.',
+      it: 'La figlia di Balon, che ha reclamato il trono. Per Aeron nessuna donna può regnare sugli uomini di ferro.',
+    },
+  },
+  aerEuron244: {
+    character: 'euron-greyjoy',
+    type: { en: 'Godless brother', it: 'Fratello senza dio' },
+    summary: {
+      en: 'The eldest of Aeron’s living brothers, back from exile. Aeron tells Euron that no godless man may rule the ironborn, and leaves the hall cowed by Euron.',
+      it: 'Il maggiore dei fratelli ancora vivi, tornato dall’esilio. Aeron dice a Euron che nessun uomo senza dio può regnare sugli uomini di ferro, e lascia la sala intimidito da Euron.',
+    },
+  },
+  aerVictarion244: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, the claimant Aeron wants. Aeron greets Victarion first on the shore of Old Wyk and sits beside Victarion at the feast.',
+      it: 'Il fratello, il pretendente che Aeron vuole. Aeron è il primo ad accogliere Victarion sulla spiaggia di Vecchia Wyk e alla festa siede al fianco di Victarion.',
+    },
+  },
+  aerEuron245: {
+    character: 'euron-greyjoy',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The eldest of Aeron’s living brothers, who wins the kingsmoot with a dragon horn and the promise of dragons. The captains make Euron king.',
+      it: 'Il maggiore dei fratelli ancora vivi, che vince l’acclamazione di re con un corno di drago e la promessa dei draghi. I capitani acclamano re Euron.',
+    },
+  },
+  aerVictarion245: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, whose claim Aeron blesses at the kingsmoot. The captains’ cheers for Victarion fade before Euron’s horn.',
+      it: 'Il fratello, di cui Aeron benedice la pretesa all’acclamazione di re. Le acclamazioni dei capitani per Victarion si spengono davanti al corno di Euron.',
+    },
+  },
+  aerAsha245: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter, whose offer of peace wins loud support, to Aeron’s dismay, until Euron’s horn sounds.',
+      it: 'La figlia di Balon, la cui offerta di pace raccoglie molti consensi, con sgomento di Aeron, finché non suona il corno di Euron.',
+    },
+  },
+  // Victarion, the books: The Iron Captain (244), The Drowned Man (245)
+  // and The Reaver (255).
+  vicEuron244: {
+    character: 'euron-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His elder brother, back after nearly three years. Victarion blockades Euron’s ship and orders Euron from the feast. Euron once got Victarion’s wife with child, and Victarion killed her himself.',
+      it: 'Il fratello maggiore, tornato dopo quasi tre anni. Victarion blocca la nave di Euron e caccia Euron dalla festa. Un tempo Euron aveva messo incinta la moglie di Victarion; poi Victarion l’ha uccisa con le proprie mani.',
+    },
+  },
+  vicAeron244: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His younger brother, a priest, who wants Victarion as king. Aeron greets Victarion on the shore and sits beside Victarion at the feast.',
+      it: 'Il fratello minore, un sacerdote, che vuole Victarion re. Aeron accoglie Victarion sulla spiaggia e alla festa siede al fianco di Victarion.',
+    },
+  },
+  vicAsha244: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter, whom Victarion tells not to claim the throne. Asha offers to give up her claim if Victarion names her his Hand and ends the war, and Victarion refuses.',
+      it: 'La figlia di Balon, a cui Victarion consiglia di non reclamare il trono. Asha si offre di rinunciare alla pretesa se Victarion la nominerà Primo Cavaliere e porrà fine alla guerra, e Victarion rifiuta.',
+    },
+  },
+  vicEuron245: {
+    character: 'euron-greyjoy',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'His elder brother, whose dragon horn and promise of dragons win the kingsmoot. The captains make Euron king.',
+      it: 'Il fratello maggiore, che con un corno di drago e la promessa dei draghi vince l’acclamazione di re. I capitani acclamano re Euron.',
+    },
+  },
+  vicAsha245: {
+    character: 'asha-greyjoy',
+    type: { en: 'Rival claimant', it: 'Pretendente rivale' },
+    summary: {
+      en: 'Balon’s daughter, a rival claimant, whose offer of peace draws louder shouts than Victarion’s.',
+      it: 'La figlia di Balon, pretendente rivale, la cui offerta di pace raccoglie grida più forti di quelle per Victarion.',
+    },
+  },
+  vicAeron245: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His younger brother, a priest, who blesses Victarion’s claim at the kingsmoot.',
+      it: 'Il fratello minore, un sacerdote, che benedice la pretesa di Victarion all’acclamazione di re.',
+    },
+  },
+  vicEuron255: {
+    character: 'euron-greyjoy',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'His elder brother, the king, cheered for the taking of the Shield Islands that Victarion’s command won. Euron sends Victarion with the Iron Fleet to Slaver’s Bay to bring Daenerys back as Euron’s bride, and promises Victarion the throne of the Iron Islands in return.',
+      it: 'Il fratello maggiore, il re, acclamato per la conquista delle Isole Scudo vinta dal comando di Victarion. Euron manda Victarion con la Flotta di Ferro nella Baia degli Schiavisti a riportare Daenerys come sposa di Euron, e in cambio promette a Victarion il trono delle Isole di Ferro.',
+    },
+  },
+  vicDaenerys255: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Euron’s chosen bride', it: 'Sposa scelta da Euron' },
+    summary: {
+      en: 'The dragon queen in Slaver’s Bay, whom Euron means to marry. Victarion agrees to sail and bring Daenerys back.',
+      it: 'La regina dei draghi nella Baia degli Schiavisti, che Euron vuole sposare. Victarion accetta di salpare per riportare Daenerys.',
+    },
+  },
+  vicAsha255: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter, who has fled the Iron Islands with those loyal to her.',
+      it: 'La figlia di Balon, fuggita dalle Isole di Ferro con chi le è rimasto fedele.',
+    },
+  },
+  vicAeron255: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His younger brother, a priest, who vowed after the kingsmoot to find a way to bring Euron down.',
+      it: 'Il fratello minore, un sacerdote, che dopo l’acclamazione di re ha giurato di trovare un modo per far cadere Euron.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -9945,6 +10347,36 @@ export const season2Relationships = {
       source: 'episode',
       value: [dreadfort4.asTheon36, dreadfort4.asRamsay36, bran3.asBalon30],
     },
+    // Stage 5, the books (#1865): The Kraken's Daughter (237), The Iron
+    // Captain (244) and The Drowned Man (245).
+    {
+      episode: 55,
+      chapter: 237,
+      source: 'chapter',
+      value: [riverlands5.ashAeron237, riverlands5.ashBalon237],
+    },
+    {
+      episode: 55,
+      chapter: 244,
+      source: 'chapter',
+      value: [
+        riverlands5.ashVictarion244,
+        riverlands5.ashEuron244,
+        riverlands5.ashAeron244,
+        riverlands5.ashBalon237,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 245,
+      source: 'chapter',
+      value: [
+        riverlands5.ashEuron245,
+        riverlands5.ashVictarion245,
+        riverlands5.ashAeron245,
+        riverlands5.ashBalon237,
+      ],
+    },
   ],
   'aeron-greyjoy': [
     {
@@ -9977,6 +10409,40 @@ export const season2Relationships = {
       source: 'chapter',
       value: [winterfell.aerTheon111, bran3.aeBalon189],
     },
+    // Stage 5, the books (#1865): The Prophet (227), The Iron Captain
+    // (244) and The Drowned Man (245).
+    {
+      episode: 55,
+      chapter: 227,
+      source: 'chapter',
+      value: [
+        riverlands5.aerBalon227,
+        riverlands5.aerVictarion227,
+        riverlands5.aerAsha227,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 244,
+      source: 'chapter',
+      value: [
+        riverlands5.aerEuron244,
+        riverlands5.aerVictarion244,
+        riverlands5.aerAsha227,
+        riverlands5.aerBalon227,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 245,
+      source: 'chapter',
+      value: [
+        riverlands5.aerEuron245,
+        riverlands5.aerVictarion245,
+        riverlands5.aerAsha245,
+        riverlands5.aerBalon227,
+      ],
+    },
   ],
   'victarion-greyjoy': [
     {
@@ -10001,6 +10467,42 @@ export const season2Relationships = {
         winterfell.vicAeron,
         winterfell.vicTheon,
         winterfell.vicAsha,
+      ],
+    },
+    // Stage 5, the books (#1865): The Iron Captain (244), The Drowned
+    // Man (245) and The Reaver (255).
+    {
+      episode: 55,
+      chapter: 244,
+      source: 'chapter',
+      value: [
+        riverlands5.vicEuron244,
+        riverlands5.vicAeron244,
+        riverlands5.vicAsha244,
+        bran3.viBalon189,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 245,
+      source: 'chapter',
+      value: [
+        riverlands5.vicEuron245,
+        riverlands5.vicAsha245,
+        riverlands5.vicAeron245,
+        bran3.viBalon189,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 255,
+      source: 'chapter',
+      value: [
+        riverlands5.vicEuron255,
+        riverlands5.vicDaenerys255,
+        riverlands5.vicAsha255,
+        riverlands5.vicAeron255,
+        bran3.viBalon189,
       ],
     },
   ],
@@ -12213,6 +12715,92 @@ export const season2Relationships = {
         road4.briSansa216,
         road4.briArya216,
         harrenhal3.briCatelyn195,
+      ],
+    },
+    // Stage 5, the books (#1865): Brienne II (235) to Brienne VIII (268),
+    // ordered at 57 and 58 (see the `riverlands5` block).
+    {
+      episode: 57,
+      chapter: 235,
+      source: 'chapter',
+      value: [
+        riverlands5.briPodrick235,
+        riverlands5.briSansa235,
+        road4.briJaime216,
+        road4.briArya216,
+        harrenhal3.briCatelyn195,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 240,
+      source: 'chapter',
+      value: [
+        riverlands5.briHyle240,
+        riverlands5.briNimbleDick240,
+        riverlands5.briSansa240,
+        riverlands5.briPodrick240,
+        road4.briJaime216,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 246,
+      source: 'chapter',
+      value: [
+        riverlands5.briNimbleDick246,
+        riverlands5.briHyle246,
+        riverlands5.briPodrick246,
+        riverlands5.briSansa246,
+        road4.briJaime216,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 251,
+      source: 'chapter',
+      value: [
+        riverlands5.briHyle251,
+        riverlands5.briPodrick246,
+        riverlands5.briSansa246,
+        road4.briJaime216,
+        road4.briArya216,
+      ],
+    },
+    {
+      episode: 57,
+      chapter: 257,
+      source: 'chapter',
+      value: [
+        riverlands5.briSandor257,
+        riverlands5.briArya257,
+        riverlands5.briSansa246,
+        riverlands5.briHyle251,
+        road4.briJaime216,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 263,
+      source: 'chapter',
+      value: [
+        riverlands5.briRorge263,
+        riverlands5.briBiter263,
+        riverlands5.briGendry263,
+        riverlands5.briHyle251,
+        riverlands5.briPodrick246,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 268,
+      source: 'chapter',
+      value: [
+        riverlands5.briCatelyn268,
+        riverlands5.briThoros268,
+        riverlands5.briHyle268,
+        riverlands5.briPodrick268,
+        riverlands5.briGendry268,
       ],
     },
   ],

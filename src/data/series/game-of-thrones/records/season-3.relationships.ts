@@ -842,8 +842,8 @@ const riverlands = {
     character: 'edmure-tully',
     type: { en: 'Bridegroom', it: 'Sposo' },
     summary: {
-      en: 'The lord of Riverrun, who married Roslin at the Twins and was carried off to the bedding.',
-      it: 'Il signore di Delta delle Acque, che ha sposato Roslin alle Torri Gemelle ed è stato portato via per la cerimonia della consumazione.',
+      en: 'Lord Hoster’s son, who married Roslin at the Twins and was carried off to the bedding.',
+      it: 'Il figlio di lord Hoster, che ha sposato Roslin alle Torri Gemelle ed è stato portato via per la cerimonia della consumazione.',
     },
   },
   lotWalderFeast: {
@@ -4345,6 +4345,121 @@ const wall5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, the Riverlands (#1865): the outlaws under Lady Stoneheart, and
+ * the end of the siege of Riverrun, in A Feast for Crows. Season 5 has
+ * neither, and the show tells Riverrun in season 6, so every entry is the
+ * books' and carries `source: 'chapter'` (#852), ordered by "No One" (58),
+ * whose "In the books" list gives Jaime VI, Brienne VIII and Jaime VII
+ * (264, 268, 270). Facts from A Wiki of Ice and Fire's Feast chapters 38,
+ * 42 and 44.
+ */
+const riverlands5 = {
+  // Lem, the books: Brienne VIII (268).
+  lemBrienne268: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'The wounded woman the outlaws carry to Lady Stoneheart. Lem, now wearing Sandor Clegane’s helm, tells Brienne that Lady Stoneheart wants her hanged for her crimes.',
+      it: 'La donna ferita che i fuorilegge portano da Lady Stoneheart. Lem, che ora porta l’elmo di Sandor Clegane, dice a Brienne che Lady Stoneheart la vuole impiccata per i suoi crimini.',
+    },
+  },
+  lemCatelyn268: {
+    character: 'catelyn-stark',
+    type: { en: 'Outlaws’ leader', it: 'Capo dei fuorilegge' },
+    summary: {
+      en: 'Lady Stoneheart, who leads the outlaws now that Beric is dead.',
+      it: 'Lady Stoneheart, che guida i fuorilegge ora che Beric è morto.',
+    },
+  },
+  lemThoros268: {
+    character: 'thoros-of-myr',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The red priest, a shadow of what he was, who rides with Lem under Lady Stoneheart.',
+      it: 'Il prete rosso, l’ombra di ciò che era, che cavalca con Lem agli ordini di Lady Stoneheart.',
+    },
+  },
+  // Tom of Sevenstreams, the books: Jaime VII (270).
+  tomJaime270: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander who took Tom from Ryman Frey’s following. At Riverrun Tom names himself Tom of Sevenstreams, and hopes aloud to play for Genna and Emmon through the winter.',
+      it: 'Il Lord Comandante che ha preso Tom dal seguito di Ryman Frey. A Delta delle Acque Tom si presenta come Tom di Settecorrenti, e dice di sperare di suonare per Genna ed Emmon durante l’inverno.',
+    },
+  },
+  // Jeyne Westerling, the books: Jaime VI (264) and Jaime VII (270).
+  jeyBrynden264: {
+    character: 'brynden-tully',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Robb’s great-uncle, holding Riverrun. Brynden swore to Robb to keep Jeyne safe, and at the parley refuses to trade her for Edmure.',
+      it: 'Il prozio di Robb, che difende Delta delle Acque. Brynden ha giurato a Robb di proteggere Jeyne, e alla trattativa rifiuta di scambiarla con Edmure.',
+    },
+  },
+  jeyJaime270: {
+    character: 'jaime-lannister',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The Lord Commander who takes Riverrun. When Jeyne’s mother moves to slap Jeyne, Jaime steps in and gently sends Jeyne from the room, then sends Jeyne west under guard.',
+      it: 'Il Lord Comandante che prende Delta delle Acque. Quando la madre di Jeyne fa per schiaffeggiarla, Jaime interviene e fa uscire Jeyne con gentilezza, poi la manda a ovest sotto scorta.',
+    },
+  },
+  jeyBrynden270: {
+    character: 'brynden-tully',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'Robb’s great-uncle, who escaped when Edmure yielded the castle.',
+      it: 'Il prozio di Robb, fuggito quando Edmure ha ceduto il castello.',
+    },
+  },
+  jeyEdmure270: {
+    character: 'edmure-tully',
+    type: { en: 'Fellow prisoner', it: 'Compagno di prigionia' },
+    summary: {
+      en: 'Robb’s uncle, who yielded Riverrun to Jaime. Edmure is sent west as a prisoner with Jeyne.',
+      it: 'Lo zio di Robb, che ha ceduto Delta delle Acque a Jaime. Edmure viene mandato prigioniero a ovest insieme a Jeyne.',
+    },
+  },
+  // Ryman Frey, the books: Jaime VI (264). He is hanged by the outlaws
+  // after it, a death told in Jaime VII (270); his page keeps these cards.
+  rymJaime264: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who has Edmure cut loose from Ryman’s noose. When Ryman protests, Jaime strikes Ryman with the golden hand and sends Ryman back to the Twins.',
+      it: 'Il Lord Comandante, che fa liberare Edmure dal cappio di Ryman. Quando Ryman protesta, Jaime colpisce Ryman con la mano d’oro e lo rimanda alle Torri Gemelle.',
+    },
+  },
+  rymEdmure264: {
+    character: 'edmure-tully',
+    type: { en: 'Hostage', it: 'Ostaggio' },
+    summary: {
+      en: 'Lord Hoster’s son, round whose neck Ryman tied a noose each morning before Riverrun, threatening to hang Edmure unless the castle yielded.',
+      it: 'Il figlio di lord Hoster, a cui ogni mattina davanti a Delta delle Acque Ryman metteva un cappio al collo, minacciando di impiccare Edmure se il castello non si fosse arreso.',
+    },
+  },
+  // Edric Dayne and the Ghost of High Heart, the books: Brienne VIII (268)
+  // tells Beric's death, so their cards on Beric turn to the past.
+  ednBeric268: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord he squired for', it: 'Lord di cui era scudiero' },
+    summary: {
+      en: 'The lord Edric squired for, as he did at the Hand’s tourney. Beric was once promised to Edric’s aunt. Beric has died, giving Catelyn the kiss of life.',
+      it: 'Il lord di cui Edric era scudiero, come al torneo del Primo Cavaliere. Un tempo Beric era promesso alla zia di Edric. Beric è morto dando a Catelyn il bacio della vita.',
+    },
+  },
+  ghoBeric268: {
+    character: 'beric-dondarrion',
+    type: { en: 'Lord back from death', it: 'Lord tornato dalla morte' },
+    summary: {
+      en: 'The lord who led the outlaws, on whom she smelled the grave. Beric has died, giving Catelyn the kiss of life.',
+      it: 'Il signore che guidava i fuorilegge, su cui sentiva l’odore della tomba. Beric è morto dando a Catelyn il bacio della vita.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -4712,6 +4827,31 @@ export const season3Relationships = {
         riverlands.jeyGreyWindPast,
       ],
     },
+    // Stage 5, the books (#1865): Jaime VI (264) and Jaime VII (270).
+    {
+      episode: 58,
+      chapter: 264,
+      source: 'chapter',
+      value: [
+        riverlands5.jeyBrynden264,
+        riverlands.jeyRobbDead,
+        riverlands.jeyCatelynDead,
+        riverlands.jeyRaynaldPast,
+        riverlands.jeyRolphPast,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'chapter',
+      value: [
+        riverlands5.jeyJaime270,
+        riverlands5.jeyBrynden270,
+        riverlands5.jeyEdmure270,
+        riverlands.jeyRobbDead,
+        riverlands.jeyCatelynDead,
+      ],
+    },
   ],
   // Books only: Catelyn II (158), V (189) and VII (195).
   'rolph-spicer': [
@@ -4949,6 +5089,18 @@ export const season3Relationships = {
         riverlands.rymCatelynFeast,
         riverlands.rymRobbDead,
         riverlands.rymWalderFeast,
+      ],
+    },
+    // Stage 5, the books (#1865): Jaime VI (264).
+    {
+      episode: 58,
+      chapter: 264,
+      source: 'chapter',
+      value: [
+        riverlands5.rymJaime264,
+        riverlands5.rymEdmure264,
+        riverlands.rymWalderFeast,
+        riverlands.rymCatelynFeast,
       ],
     },
   ],
@@ -6297,6 +6449,19 @@ export const season3Relationships = {
         brotherhood.tomAnguy157,
       ],
     },
+    // Stage 5, the books (#1865): Jaime VII (270).
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'chapter',
+      value: [
+        riverlands5.tomJaime270,
+        brotherhood.tomGhost187,
+        brotherhood.tomArya157,
+        brotherhood.tomLem157,
+        brotherhood.tomAnguy157,
+      ],
+    },
   ],
   // Arya II (chapter 157).
   'lem': [
@@ -6306,6 +6471,19 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         brotherhood.lemArya157,
+        brotherhood.lemTom157,
+        brotherhood.lemAnguy157,
+      ],
+    },
+    // Stage 5, the books (#1865): Brienne VIII (268).
+    {
+      episode: 58,
+      chapter: 268,
+      source: 'chapter',
+      value: [
+        riverlands5.lemBrienne268,
+        riverlands5.lemCatelyn268,
+        riverlands5.lemThoros268,
         brotherhood.lemTom157,
         brotherhood.lemAnguy157,
       ],
@@ -6358,6 +6536,17 @@ export const season3Relationships = {
         brotherhood.ednEddard187,
       ],
     },
+    // Stage 5, the books (#1865): Brienne VIII (268) tells Beric's death.
+    {
+      episode: 58,
+      chapter: 268,
+      source: 'chapter',
+      value: [
+        riverlands5.ednBeric268,
+        brotherhood.ednArya187,
+        brotherhood.ednEddard187,
+      ],
+    },
   ],
   // Arya VIII (chapter 187), with her dreams of Arya IV (166).
   'ghost-of-high-heart': [
@@ -6367,6 +6556,19 @@ export const season3Relationships = {
       source: 'chapter',
       value: [
         brotherhood.ghoBeric187,
+        brotherhood.ghoArya187,
+        brotherhood.ghoTom187,
+        brotherhood.ghoLem187,
+        brotherhood.ghoGreenbeard187,
+      ],
+    },
+    // Stage 5, the books (#1865): Brienne VIII (268) tells Beric's death.
+    {
+      episode: 58,
+      chapter: 268,
+      source: 'chapter',
+      value: [
+        riverlands5.ghoBeric268,
         brotherhood.ghoArya187,
         brotherhood.ghoTom187,
         brotherhood.ghoLem187,

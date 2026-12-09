@@ -986,6 +986,7 @@ export const season5: ThronesSaga = {
     // and other young knights made on her at Highgarden (A Wiki of Ice and
     // Fire, Chapter 14 and Hyle Hunt).
     'hyle-hunt': {
+      relationships: season5Relationships['hyle-hunt'],
       role: [
         {
           episode: 42,
@@ -1058,6 +1059,7 @@ export const season5: ThronesSaga = {
     // Crackclaw Point, and agrees to take her there for a price (A Wiki of
     // Ice and Fire, Chapter 14 and Dick Crabb).
     'nimble-dick': {
+      relationships: season5Relationships['nimble-dick'],
       role: {
         it: 'Guida assoldata da Brienne di Tarth',
         en: 'Guide hired by Brienne of Tarth',
@@ -1090,6 +1092,7 @@ export const season5: ThronesSaga = {
     // show crowns him in the gate episode itself; the books' crown is a
     // dated step.
     'euron-greyjoy': {
+      relationships: season5Relationships['euron-greyjoy'],
       role: [
         {
           episode: 55,
@@ -1132,6 +1135,7 @@ export const season5: ThronesSaga = {
     // behead Edmure than parley, and that Tyrion, not Jaime, is Tywin's son
     // (A Wiki of Ice and Fire, Chapter 33 and Genna Lannister).
     'genna-lannister': {
+      relationships: season5Relationships['genna-lannister'],
       role: {
         it: 'Sorella di Tywin Lannister, moglie di Emmon Frey',
         en: 'Tywin Lannister’s sister, Emmon Frey’s wife',
@@ -1158,6 +1162,7 @@ export const season5: ThronesSaga = {
     // Baelish is Lord Paramount of the Trident (A Wiki of Ice and Fire,
     // Chapter 33 and Emmon Frey).
     'emmon-frey': {
+      relationships: season5Relationships['emmon-frey'],
       role: [
         {
           episode: 57,
@@ -1199,6 +1204,7 @@ export const season5: ThronesSaga = {
     // noose for Edmure, and keeps the hair he had vowed not to cut until his
     // father was avenged, a vengeance Robb Stark took from him (A Wiki of Ice and Fire, Chapter 33 and Daven Lannister).
     'daven-lannister': {
+      relationships: season5Relationships['daven-lannister'],
       role: [
         {
           episode: 57,

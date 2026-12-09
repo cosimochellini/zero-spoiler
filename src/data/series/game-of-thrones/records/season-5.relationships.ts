@@ -1932,6 +1932,355 @@ const braavos = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Riverlands and the Iron Islands (#1865). Season 5 has none of these
+ * scenes, and the show tells the kingsmoot and Riverrun in season 6, so
+ * every entry below is the books' and carries `source: 'chapter'` (#852).
+ * A book entry is ordered by the season-6 episode whose "In the books" list
+ * gives its chapter, or by the record's own show gate when that is later:
+ * 55, "The Door", for The Iron Captain, The Drowned Man and The Reaver
+ * (244, 245, 255; Euron's gate); 57, "The Broken Man", for Brienne V and
+ * Jaime V (251, 259; Genna's, Emmon's and Daven's gate); 58, "No One", for
+ * Jaime VI, Brienne VIII and Jaime VII (264, 268, 270). No episode lists
+ * Brienne III or IV (240, 246), which take 57 with Brienne V, or Brienne
+ * VII (263), which takes 58 with Brienne VIII. Facts from A Wiki of Ice and
+ * Fire's Feast chapters 14, 18, 19, 20, 29, 33, 42 and 44.
+ */
+const riverlands = {
+  // Hyle Hunt, the books: Brienne III (240), his gate, to Brienne VIII
+  // (268), where Lady Stoneheart orders the three captives hanged. The
+  // chapter ends with the nooses drawn up, so no card tells a fate.
+  hylBrienne240: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he mocked', it: 'Donna che ha deriso' },
+    summary: {
+      en: 'The woman Hyle and other young knights courted at Highgarden for a wager on her maidenhead. At the Maidenpool gate Hyle stops a fight between Brienne and the guards and takes her to Lord Randyll Tarly. When Hyle tries to apologize, Brienne sends Hyle away.',
+      it: 'La donna che ad Alto Giardino Hyle e altri giovani cavalieri corteggiavano per una scommessa sulla verginità di Brienne. Alla porta di Maidenpool Hyle ferma uno scontro tra Brienne e le guardie e la porta da lord Randyll Tarly. Quando Hyle prova a scusarsi, Brienne manda via Hyle.',
+    },
+  },
+  hylBrienne246: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he follows', it: 'Donna che segue' },
+    summary: {
+      en: 'The woman Lord Randyll Tarly sends Hyle after, in case Brienne finds Sansa. Hyle follows Brienne to the Whispers, and laughs from the ruined wall once Brienne has killed the three men waiting there.',
+      it: 'La donna che lord Randyll Tarly manda Hyle a seguire, nel caso Brienne trovi Sansa. Hyle segue Brienne fino ai Sussurri, e ride dal muro in rovina dopo che Brienne ha ucciso i tre uomini appostati lì.',
+    },
+  },
+  hylPodrick246: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
+    summary: {
+      en: 'The boy who rides with Brienne, and who spots Hyle riding a long way behind them.',
+      it: 'Il ragazzo che viaggia con Brienne, e che nota Hyle mentre li segue a grande distanza.',
+    },
+  },
+  hylBrienne251: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Travelling companion', it: 'Compagna di viaggio' },
+    summary: {
+      en: 'The woman Hyle rides with once he has left Lord Randyll Tarly’s service. Hyle brings a septon who knows the riverlands, and they set out together for the Saltpans.',
+      it: 'La donna con cui Hyle viaggia dopo aver lasciato il servizio di lord Randyll Tarly. Hyle porta con sé un septon che conosce le Terre dei Fiumi, e partono insieme per Saltpans.',
+    },
+  },
+  hylBrienne263: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Travelling companion', it: 'Compagna di viaggio' },
+    summary: {
+      en: 'The woman Hyle rides with. At the Inn at the Crossroads Brienne kills Rorge, and Biter mauls her.',
+      it: 'La donna con cui Hyle viaggia. Alla Locanda all’Incrocio Brienne uccide Rorge, e Mordente la aggredisce e la sfigura.',
+    },
+  },
+  hylCatelyn268: {
+    character: 'catelyn-stark',
+    type: { en: 'Judge', it: 'Giudice' },
+    summary: {
+      en: 'Catelyn Stark, back from the grave as Lady Stoneheart, who leads the outlaws holding Hyle, Brienne and Podrick. Hyle begs for mercy, but Lady Stoneheart orders all three hanged.',
+      it: 'Catelyn Stark, tornata dalla tomba come Lady Stoneheart, a capo dei fuorilegge che tengono prigionieri Hyle, Brienne e Podrick. Hyle chiede pietà, ma Lady Stoneheart ordina di impiccarli tutti e tre.',
+    },
+  },
+  hylBrienne268: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Fellow captive', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'The woman brought with Hyle before Lady Stoneheart. Brienne will not choose between killing Jaime and the noose, and the nooses go round all three captives’ necks.',
+      it: 'La donna portata insieme a Hyle davanti a Lady Stoneheart. Brienne rifiuta di scegliere tra uccidere Jaime e la forca, e i cappi si stringono al collo di tutti e tre i prigionieri.',
+    },
+  },
+  hylPodrick268: {
+    character: 'podrick-payne',
+    type: { en: 'Fellow captive', it: 'Compagno di prigionia' },
+    summary: {
+      en: 'Brienne’s squire, taken with Hyle and Brienne. Podrick faces the noose without a word.',
+      it: 'Lo scudiero di Brienne, prigioniero con Hyle e Brienne. Podrick affronta il cappio senza una parola.',
+    },
+  },
+  // Nimble Dick, the books: Brienne III (240), his gate, and Brienne IV
+  // (246), where he dies. His page keeps the cards he dies with.
+  nimBrienne240: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman who pays him', it: 'Donna che lo paga' },
+    summary: {
+      en: 'The woman who buys Nimble Dick drinks in a Maidenpool tavern to hear about a fool who sought passage across the narrow sea with two girls. For more gold, Nimble Dick agrees to take Brienne to the smugglers’ cove where Nimble Dick sent the fool.',
+      it: 'La donna che in una taverna di Maidenpool offre da bere a Nimble Dick per sentire di un giullare che cercava un passaggio oltre il Mare Stretto con due ragazze. Per altro oro, Nimble Dick accetta di guidare Brienne alla baia dei contrabbandieri dove Nimble Dick ha mandato il giullare.',
+    },
+  },
+  nimBrienne246: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Woman he guides', it: 'Donna che guida' },
+    summary: {
+      en: 'The woman Nimble Dick leads to the ruins of the Whispers. There the fool turns out to be one of the Brave Companions, and kills Nimble Dick. Brienne has the grave dug and leaves two gold dragons on it.',
+      it: 'La donna che Nimble Dick guida fino alle rovine dei Sussurri. Lì il giullare si rivela uno dei Bravi Camerati e uccide Nimble Dick. Brienne fa scavare la fossa e ci lascia sopra due draghi d’oro.',
+    },
+  },
+  nimPodrick246: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
+    summary: {
+      en: 'The boy who rides with Brienne, and who catches Nimble Dick going through Brienne’s saddlebags.',
+      it: 'Il ragazzo che viaggia con Brienne, e che sorprende Nimble Dick a frugare nelle bisacce di Brienne.',
+    },
+  },
+  // Euron Greyjoy, the books: The Iron Captain (244), his gate; The
+  // Drowned Man (245), the kingsmoot; The Reaver (255).
+  eurVictarion244: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'The younger brother who brings the Iron Fleet to Old Wyk and blockades Euron’s ship. When a fight nearly breaks out at the feast, Victarion orders Euron to leave.',
+      it: 'Il fratello minore, che porta la Flotta di Ferro a Vecchia Wyk e blocca la nave di Euron. Quando alla festa sta per scoppiare una rissa, Victarion ordina a Euron di andarsene.',
+    },
+  },
+  eurAeron244: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'The younger brother, a priest, who called the kingsmoot. Aeron tells Euron that no godless man may rule the ironborn, and leaves the hall cowed by Euron.',
+      it: 'Il fratello minore, un sacerdote, che ha indetto l’acclamazione di re. Aeron dice a Euron che nessun uomo senza dio può regnare sugli uomini di ferro, e lascia la sala intimidito da Euron.',
+    },
+  },
+  eurAsha244: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter, who accuses Euron of her father’s death. Euron denies it.',
+      it: 'La figlia di Balon, che accusa Euron della morte del padre di lei. Euron nega.',
+    },
+  },
+  eurBalon244: {
+    character: 'balon-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'The elder brother, the king who sent Euron into exile. Balon is dead, and Asha blames Euron for it.',
+      it: 'Il fratello maggiore, il re che aveva mandato Euron in esilio. Balon è morto, e Asha ne dà la colpa a Euron.',
+    },
+  },
+  eurAsha245: {
+    character: 'asha-greyjoy',
+    type: { en: 'Rival claimant', it: 'Pretendente rivale' },
+    summary: {
+      en: 'Balon’s daughter, who claims the throne at the kingsmoot and wins loud support with an offer of peace. Euron answers her with a dragon horn and the promise of the Seven Kingdoms, and the captains choose Euron.',
+      it: 'La figlia di Balon, che all’acclamazione di re reclama il trono e raccoglie molti consensi offrendo la pace. Euron le risponde con un corno di drago e la promessa dei Sette Regni, e i capitani scelgono Euron.',
+    },
+  },
+  eurVictarion245: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Rival claimant', it: 'Pretendente rivale' },
+    summary: {
+      en: 'The younger brother, a claimant at the kingsmoot with Aeron’s blessing. The captains’ shouts for Victarion turn to Euron.',
+      it: 'Il fratello minore, pretendente all’acclamazione di re con la benedizione di Aeron. Le grida dei capitani per Victarion passano a Euron.',
+    },
+  },
+  eurAeron245: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'The younger brother, a priest, who leads the kingsmoot hoping for Victarion. The captains make Euron king.',
+      it: 'Il fratello minore, un sacerdote, che guida l’acclamazione di re sperando in Victarion. I capitani acclamano re Euron.',
+    },
+  },
+  eurVictarion255: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Lord Captain', it: 'Lord Capitano' },
+    summary: {
+      en: 'The younger brother, whose command wins the Shield Islands while the ironborn cheer Euron. Euron sends Victarion with the Iron Fleet to Slaver’s Bay to bring Daenerys back as Euron’s bride, and promises Victarion the throne of the Iron Islands in return.',
+      it: 'Il fratello minore, che con il proprio comando conquista le Isole Scudo mentre gli uomini di ferro acclamano Euron. Euron manda Victarion con la Flotta di Ferro nella Baia degli Schiavisti a riportare Daenerys come sposa di Euron, e in cambio promette a Victarion il trono delle Isole di Ferro.',
+    },
+  },
+  eurDaenerys255: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Bride he wants', it: 'Sposa che vuole' },
+    summary: {
+      en: 'The dragon queen in Slaver’s Bay, whom Euron means to marry so as to take the Iron Throne. Euron sends Victarion to bring Daenerys back.',
+      it: 'La regina dei draghi nella Baia degli Schiavisti, che Euron vuole sposare per prendersi il Trono di Spade. Euron manda Victarion a riportare Daenerys.',
+    },
+  },
+  eurAsha255: {
+    character: 'asha-greyjoy',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Balon’s daughter, who has fled the Iron Islands with those loyal to her.',
+      it: 'La figlia di Balon, fuggita dalle Isole di Ferro con chi le è rimasto fedele.',
+    },
+  },
+  // Genna Lannister, the books: Jaime V (259), her gate.
+  genJaime259: {
+    character: 'jaime-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'Her nephew, who tells her that her son Cleos died bravely, which is a lie. Genna advises Jaime to behead Edmure rather than parley with Brynden, and tells Jaime that Tyrion, not Jaime, is Tywin’s son.',
+      it: 'Il nipote, che le racconta che il figlio di lei, Cleos, è morto da valoroso: una bugia. Genna consiglia a Jaime di decapitare Edmure invece di trattare con Brynden, e dice a Jaime che il figlio di Tywin è Tyrion, non Jaime.',
+    },
+  },
+  genEmmon259: {
+    character: 'emmon-frey',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who complains that a siege will damage Riverrun, now granted to Emmon. Genna sends Emmon away to speak with Jaime alone.',
+      it: 'Il marito, che si lamenta perché l’assedio danneggerà Delta delle Acque, ora concessa a Emmon. Genna manda via Emmon per parlare da sola con Jaime.',
+    },
+  },
+  genTywin259: {
+    character: 'tywin-lannister',
+    type: { en: 'Late brother', it: 'Fratello defunto' },
+    summary: {
+      en: 'Her eldest brother, now dead. As a boy of ten, Tywin objected to their father’s choice to wed her, at seven, to Emmon; for that alone Genna loved Tywin.',
+      it: 'Il fratello maggiore, ora morto. A dieci anni Tywin si oppose alla decisione del padre di dare lei, che ne aveva sette, in sposa a Emmon; per questo solo Genna amava Tywin.',
+    },
+  },
+  genCersei259: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'The queen regent, Genna’s niece. Genna calls the arming of the Faith idiotic, and scorns the queen’s choice of councillors and the queen’s refusal of Kevan as Hand.',
+      it: 'La regina reggente, nipote di Genna. Genna giudica idiota aver riarmato la Fede, e disprezza i consiglieri scelti dalla regina e il rifiuto della regina di nominare Primo Cavaliere Kevan.',
+    },
+  },
+  // Emmon Frey, the books: Jaime V (259), his gate, and Jaime VII (270),
+  // where Riverrun is yielded to him.
+  emmJaime259: {
+    character: 'jaime-lannister',
+    type: { en: 'Wife’s nephew', it: 'Nipote della moglie' },
+    summary: {
+      en: 'Genna’s nephew. When Emmon complains that a siege will damage Riverrun, Jaime reminds Emmon that Petyr Baelish is Lord Paramount of the Trident, so Riverrun’s lord answers to Petyr.',
+      it: 'Il nipote di Genna. Quando Emmon si lamenta perché l’assedio danneggerà Delta delle Acque, Jaime ricorda a Emmon che il lord supremo del Tridente è Petyr Baelish, e che il lord di Delta delle Acque risponde a Petyr.',
+    },
+  },
+  emmGenna259: {
+    character: 'genna-lannister',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who sends Emmon away so that Genna can speak with Jaime alone.',
+      it: 'La moglie, che manda via Emmon per parlare da sola con Jaime.',
+    },
+  },
+  emmPetyr259: {
+    character: 'petyr-baelish',
+    type: { en: 'Overlord', it: 'Signore supremo' },
+    summary: {
+      en: 'The Lord Paramount of the Trident. Emmon is outraged to learn that, as Lord of Riverrun, Emmon will be Petyr’s vassal.',
+      it: 'Il lord supremo del Tridente. Emmon scopre con rabbia che, come lord di Delta delle Acque, Emmon sarà vassallo di Petyr.',
+    },
+  },
+  emmJaime270: {
+    character: 'jaime-lannister',
+    type: { en: 'Wife’s nephew', it: 'Nipote della moglie' },
+    summary: {
+      en: 'Genna’s nephew, who has taken Riverrun for Emmon without a battle. Emmon demands Edmure’s head, and Jaime refuses.',
+      it: 'Il nipote di Genna, che ha preso Delta delle Acque per Emmon senza combattere. Emmon pretende la testa di Edmure, e Jaime rifiuta.',
+    },
+  },
+  emmEdmure270: {
+    character: 'edmure-tully',
+    type: { en: 'Former lord of Riverrun', it: 'Ex lord di Delta delle Acque' },
+    summary: {
+      en: 'Lord Hoster’s son, who helped Brynden escape when Riverrun was yielded. Emmon demands Edmure’s head, but Jaime sends Edmure west to Casterly Rock as a prisoner.',
+      it: 'Il figlio di lord Hoster, che alla resa di Delta delle Acque ha aiutato Brynden a fuggire. Emmon pretende la testa di Edmure, ma Jaime manda Edmure prigioniero a Castel Granito.',
+    },
+  },
+  // Daven Lannister, the books: Jaime V (259), his gate, and Jaime VII
+  // (270), when the siege is over.
+  davJaime259: {
+    character: 'jaime-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, the Lord Commander of the Kingsguard, sent to end the siege. Daven complains to Jaime about the Freys, and spits on learning that Vargo Hoat took Jaime’s hand.',
+      it: 'Il cugino, Lord Comandante della Guardia reale, mandato a porre fine all’assedio. Daven si lamenta dei Frey con Jaime, e sputa quando scopre che a tagliare la mano di Jaime è stato Vargo Hoat.',
+    },
+  },
+  davRyman259: {
+    character: 'ryman-frey',
+    type: { en: 'Troublesome ally', it: 'Alleato molesto' },
+    summary: {
+      en: 'The Frey knight who ties a noose round Edmure’s neck every morning, threatening to hang Edmure unless Riverrun yields. Brynden saw long ago that the threat is empty.',
+      it: 'Il cavaliere Frey che ogni mattina mette un cappio al collo di Edmure, minacciando di impiccare Edmure se Delta delle Acque non si arrende. Brynden ha capito da tempo che la minaccia è vuota.',
+    },
+  },
+  davEmmon259: {
+    character: 'emmon-frey',
+    type: { en: 'Riverrun’s new lord', it: 'Nuovo lord di Delta delle Acque' },
+    summary: {
+      en: 'Lord Walder’s son, granted Riverrun, who tries Daven’s patience by complaining that a siege would ruin the castle.',
+      it: 'Il figlio di lord Walder a cui è stata concessa Delta delle Acque, che mette alla prova la pazienza di Daven lamentandosi perché un assedio rovinerebbe il castello.',
+    },
+  },
+  davBrynden259: {
+    character: 'brynden-tully',
+    type: { en: 'Besieged knight', it: 'Cavaliere assediato' },
+    summary: {
+      en: 'Edmure’s uncle, who holds Riverrun against the siege.',
+      it: 'Lo zio di Edmure, che difende Delta delle Acque dall’assedio.',
+    },
+  },
+  davEdmure259: {
+    character: 'edmure-tully',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Lord Hoster’s son, a prisoner in the Frey camp. Daven tells Jaime that Roslin is with child, and fond of Edmure.',
+      it: 'Il figlio di lord Hoster, prigioniero nel campo dei Frey. Daven racconta a Jaime che Roslin aspetta un figlio e si è affezionata a Edmure.',
+    },
+  },
+  davJaime270: {
+    character: 'jaime-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, the Lord Commander, who takes Riverrun without a battle.',
+      it: 'Il cugino, Lord Comandante, che prende Delta delle Acque senza combattere.',
+    },
+  },
+  davBrynden270: {
+    character: 'brynden-tully',
+    type: { en: 'Escaped knight', it: 'Cavaliere fuggito' },
+    summary: {
+      en: 'Edmure’s uncle, who held Riverrun. Brynden escaped when Edmure yielded the castle, and has not been found.',
+      it: 'Lo zio di Edmure, che difendeva Delta delle Acque. Brynden è fuggito quando Edmure ha ceduto il castello, e non è stato ritrovato.',
+    },
+  },
+  davEdmure270: {
+    character: 'edmure-tully',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Lord Hoster’s son, who yielded Riverrun and helped Brynden escape. Jaime sends Edmure west as a prisoner.',
+      it: 'Il figlio di lord Hoster, che ha ceduto Delta delle Acque e ha aiutato Brynden a fuggire. Jaime manda Edmure prigioniero a ovest.',
+    },
+  },
+  davEmmon270: {
+    character: 'emmon-frey',
+    type: { en: 'Lord of Riverrun', it: 'Lord di Delta delle Acque' },
+    summary: {
+      en: 'Lord Walder’s son, now Lord of Riverrun in fact as well as in name.',
+      it: 'Il figlio di lord Walder, ora lord di Delta delle Acque di fatto e non solo di nome.',
+    },
+  },
+  davRyman270: {
+    character: 'ryman-frey',
+    type: { en: 'Troublesome ally', it: 'Alleato molesto' },
+    summary: {
+      en: 'The Frey knight Jaime sent back to the Twins. Ryman has since been hanged near Fairmarket by Lady Stoneheart’s outlaws.',
+      it: 'Il cavaliere Frey che Jaime ha rimandato alle Torri Gemelle. Nel frattempo Ryman è stato impiccato vicino a Fairmarket dai fuorilegge di Lady Stoneheart.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -2762,6 +3111,167 @@ export const season5Relationships = {
       chapter: 271,
       source: 'chapter',
       value: [wall.alrSam271, wall.alrMarwyn271, wall.alrPate271],
+    },
+  ],
+  // The Riverlands and the Iron Islands (#1865). Every entry is the books'
+  // (A Feast for Crows); its episode only orders it, from the record's own
+  // show gate on (see the `riverlands` block).
+  // Books only: Brienne III (240), his gate; Brienne IV (246), the
+  // Whispers; Brienne V (251), Hyle leaves Lord Tarly; Brienne VII (263),
+  // the inn; Brienne VIII (268), Lady Stoneheart.
+  'hyle-hunt': [
+    {
+      episode: 57,
+      chapter: 240,
+      source: 'chapter',
+      value: [riverlands.hylBrienne240],
+    },
+    {
+      episode: 57,
+      chapter: 246,
+      source: 'chapter',
+      value: [riverlands.hylBrienne246, riverlands.hylPodrick246],
+    },
+    {
+      episode: 57,
+      chapter: 251,
+      source: 'chapter',
+      value: [riverlands.hylBrienne251, riverlands.hylPodrick246],
+    },
+    {
+      episode: 58,
+      chapter: 263,
+      source: 'chapter',
+      value: [riverlands.hylBrienne263, riverlands.hylPodrick246],
+    },
+    {
+      episode: 58,
+      chapter: 268,
+      source: 'chapter',
+      value: [
+        riverlands.hylCatelyn268,
+        riverlands.hylBrienne268,
+        riverlands.hylPodrick268,
+      ],
+    },
+  ],
+  // Books only: Brienne III (240), his gate, and Brienne IV (246), where
+  // he is killed. His page keeps the cards he dies with.
+  'nimble-dick': [
+    {
+      episode: 57,
+      chapter: 240,
+      source: 'chapter',
+      value: [riverlands.nimBrienne240],
+    },
+    {
+      episode: 57,
+      chapter: 246,
+      source: 'chapter',
+      value: [riverlands.nimBrienne246, riverlands.nimPodrick246],
+    },
+  ],
+  // The books: The Iron Captain (244), his gate; The Drowned Man (245);
+  // The Reaver (255). His show gate is "The Door" (55), and his show cards
+  // wait for stage 6.
+  'euron-greyjoy': [
+    {
+      episode: 55,
+      chapter: 244,
+      source: 'chapter',
+      value: [
+        riverlands.eurVictarion244,
+        riverlands.eurAeron244,
+        riverlands.eurAsha244,
+        riverlands.eurBalon244,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 245,
+      source: 'chapter',
+      value: [
+        riverlands.eurAsha245,
+        riverlands.eurVictarion245,
+        riverlands.eurAeron245,
+        riverlands.eurBalon244,
+      ],
+    },
+    {
+      episode: 55,
+      chapter: 255,
+      source: 'chapter',
+      value: [
+        riverlands.eurVictarion255,
+        riverlands.eurDaenerys255,
+        riverlands.eurAsha255,
+        riverlands.eurAeron245,
+      ],
+    },
+  ],
+  // Books only: Jaime V (259), her gate.
+  'genna-lannister': [
+    {
+      episode: 57,
+      chapter: 259,
+      source: 'chapter',
+      value: [
+        riverlands.genJaime259,
+        riverlands.genEmmon259,
+        riverlands.genTywin259,
+        riverlands.genCersei259,
+      ],
+    },
+  ],
+  // Books only: Jaime V (259), his gate, and Jaime VII (270).
+  'emmon-frey': [
+    {
+      episode: 57,
+      chapter: 259,
+      source: 'chapter',
+      value: [
+        riverlands.emmJaime259,
+        riverlands.emmGenna259,
+        riverlands.emmPetyr259,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'chapter',
+      value: [
+        riverlands.emmJaime270,
+        riverlands.emmEdmure270,
+        riverlands.emmGenna259,
+        riverlands.emmPetyr259,
+      ],
+    },
+  ],
+  // Books only: Jaime V (259), his gate, and Jaime VII (270).
+  'daven-lannister': [
+    {
+      episode: 57,
+      chapter: 259,
+      source: 'chapter',
+      value: [
+        riverlands.davJaime259,
+        riverlands.davRyman259,
+        riverlands.davEmmon259,
+        riverlands.davBrynden259,
+        riverlands.davEdmure259,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'chapter',
+      value: [
+        riverlands.davJaime270,
+        riverlands.davBrynden270,
+        riverlands.davEdmure270,
+        riverlands.davEmmon270,
+        riverlands.davRyman270,
+      ],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>

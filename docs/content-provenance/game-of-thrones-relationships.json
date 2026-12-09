@@ -995,7 +995,8 @@
         "got-en-Kissed_by_Fire-740183.json",
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
-        "got-en-Robb_Stark-749427.json"
+        "got-en-Robb_Stark-749427.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1012,7 +1013,8 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
@@ -1820,7 +1822,8 @@
         "got-en-Hullen-729431.json",
         "got-en-Tomard-728496.json",
         "iaf-en-Harwin-24767.json",
-        "iaf-en-Hullen-24768.json"
+        "iaf-en-Hullen-24768.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1829,7 +1832,8 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_13",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_17",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_29",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
@@ -1935,7 +1939,10 @@
         "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
         "got-en-The_Gift-740212.json",
         "got-en-The_Dance_of_Dragons_(episode)-736904.json",
-        "got-en-Mother's_Mercy-748545.json"
+        "got-en-Mother's_Mercy-748545.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1952,7 +1959,12 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_67",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_27",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_30",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_33",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44"
         ]
       }
     },
@@ -2340,12 +2352,17 @@
         "got-en-You_Win_or_You_Die-748332.json",
         "iaf-en-Ilyn_Payne-27095.json",
         "iaf-en-Sansa_I_-_A_Game_of_Thrones-24668.json",
-        "got-en-The_Lion_and_the_Rose-740191.json"
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-Blood_of_My_Blood-740222.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_60",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_27",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_30",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38"
         ]
       }
     },
@@ -2587,7 +2604,8 @@
         "got-en-The_Climb-740184.json",
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
         "got-en-Second_Sons_(episode)-740340.json",
-        "got-en-Mhysa-740189.json"
+        "got-en-Mhysa-740189.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2604,7 +2622,9 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_22",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_29",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_39",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
@@ -3011,13 +3031,15 @@
         "got-en-The_Climb-740184.json",
         "got-en-Thoros-744840.json",
         "got-en-Anguy-735803.json",
-        "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json"
+        "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_34",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_39"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_39",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
@@ -3112,13 +3134,21 @@
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-First_of_His_Name-740194.json",
         "got-en-Mockingbird-740196.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_70",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_9",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_14",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_20",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_25",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
@@ -3139,7 +3169,9 @@
         "got-en-Kissed_by_Fire-740183.json",
         "got-en-The_Climb-740184.json",
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
-        "got-en-Robb_Stark-749427.json"
+        "got-en-Robb_Stark-749427.json",
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3151,7 +3183,10 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_33",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44"
         ]
       }
     },
@@ -3176,7 +3211,8 @@
         "got-en-Walk_of_Punishment_(episode)-737648.json",
         "got-en-Kissed_by_Fire-740183.json",
         "got-en-The_Rains_of_Castamere_(episode)-729892.json",
-        "got-en-Brynden_Tully-748924.json"
+        "got-en-Brynden_Tully-748924.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3185,7 +3221,9 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_35",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_80"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_80",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44"
         ]
       }
     },
@@ -3664,35 +3702,45 @@
         "got-en-The_Prince_of_Winterfell-740172.json",
         "got-en-Yara_Greyjoy-732245.json",
         "got-en-Mhysa-740189.json",
-        "got-en-The_Laws_of_Gods_and_Men-748947.json"
+        "got-en-The_Laws_of_Gods_and_Men-748947.json",
+        "got-en-The_Door-740221.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_24",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_56"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_56",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_11",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_18",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_19"
         ]
       }
     },
     "aeron-greyjoy": {
-      "sources": [],
+      "sources": ["got-en-The_Door-740221.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_11",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_24",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_37",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_1",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_18",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_19"
         ]
       }
     },
     "victarion-greyjoy": {
-      "sources": [],
+      "sources": ["got-en-The_Door-740221.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_24",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_18",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_19",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_29"
         ]
       }
     },
@@ -4009,7 +4057,7 @@
       }
     },
     "rorge": {
-      "sources": ["iaf-en-Rorge-20860.json"],
+      "sources": ["iaf-en-Rorge-20860.json", "got-en-No_One-740224.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
@@ -4019,19 +4067,21 @@
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_38",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_21",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_37"
         ]
       }
     },
     "biter": {
-      "sources": ["iaf-en-Biter-15570.json"],
+      "sources": ["iaf-en-Biter-15570.json", "got-en-No_One-740224.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_5",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_14",
           "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_30",
-          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47"
+          "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Chapter_47",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_37"
         ]
       }
     },
@@ -4254,7 +4304,9 @@
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-First_of_His_Name-740194.json",
         "got-en-Mockingbird-740196.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4269,7 +4321,14 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_44",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_62",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_72",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_9",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_14",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_20",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_25",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_31",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
@@ -4552,14 +4611,16 @@
       }
     },
     "jeyne-westerling": {
-      "sources": [],
+      "sources": ["got-en-No_One-740224.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_14",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_20",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_45",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44"
         ]
       }
     },
@@ -4643,12 +4704,13 @@
       }
     },
     "ryman-frey": {
-      "sources": [],
+      "sources": ["got-en-No_One-740224.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_49",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_51",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_38"
         ]
       }
     },
@@ -4913,24 +4975,26 @@
       }
     },
     "tom-of-sevenstreams": {
-      "sources": [],
+      "sources": ["got-en-No_One-740224.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_13",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_22",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44"
         ]
       }
     },
     "lem": {
-      "sources": [],
+      "sources": ["got-en-No_One-740224.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_13",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_22",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
@@ -4967,23 +5031,25 @@
       }
     },
     "edric-dayne": {
-      "sources": [],
+      "sources": ["got-en-No_One-740224.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_34",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_39",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
     "ghost-of-high-heart": {
-      "sources": [],
+      "sources": ["got-en-No_One-740224.json"],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_22",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_43",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
         ]
       }
     },
@@ -5301,18 +5367,84 @@
           "https://awoiaf.westeros.org/index.php/Brusco"
         ]
       }
+    },
+    "hyle-hunt": {
+      "sources": [
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_14",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_20",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_25",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_37",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_42"
+        ]
+      }
+    },
+    "nimble-dick": {
+      "sources": ["got-en-The_Broken_Man-740223.json"],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_14",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_20"
+        ]
+      }
+    },
+    "euron-greyjoy": {
+      "sources": ["got-en-The_Door-740221.json"],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_18",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_19",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_29"
+        ]
+      }
+    },
+    "genna-lannister": {
+      "sources": ["got-en-The_Broken_Man-740223.json"],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_33"
+        ]
+      }
+    },
+    "emmon-frey": {
+      "sources": [
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_33",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44"
+        ]
+      }
+    },
+    "daven-lannister": {
+      "sources": [
+        "got-en-The_Broken_Man-740223.json",
+        "got-en-No_One-740224.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_33",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_44"
+        ]
+      }
     }
   },
   "omitted": {},
   "pending": {
     "walda-frey": "#1862",
     "lothor-brune": "#1862",
-    "hizdahr-zo-loraq": "#1863",
-    "hyle-hunt": "#1865",
-    "nimble-dick": "#1865",
-    "euron-greyjoy": "#1865",
-    "genna-lannister": "#1865",
-    "emmon-frey": "#1865",
-    "daven-lannister": "#1865"
+    "hizdahr-zo-loraq": "#1863"
   }
 }
