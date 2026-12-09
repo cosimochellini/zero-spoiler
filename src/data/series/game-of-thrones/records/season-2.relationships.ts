@@ -7656,6 +7656,46 @@ const kingsLanding5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, Dorne (#1859): Lollys Stokeworth, the books only, in Jaime II
+ * (242), Cersei VII (258) and Cersei VIII (262) of A Feast for Crows, each
+ * ordered by the episode that adapts it (42 and 44).
+ */
+const dorne5 = {
+  lolBronn242: {
+    character: 'bronn',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The sellsword knight she has married. When Lollys gives birth to a son, Bronn names the boy Tyrion.',
+      it: 'Il cavaliere mercenario che ha sposato. Quando Lollys dà alla luce un figlio, Bronn chiama il bambino Tyrion.',
+    },
+  },
+  lolTyrion242: {
+    character: 'tyrion-lannister',
+    type: { en: 'Match her mother wanted', it: 'Marito voluto dalla madre' },
+    summary: {
+      en: 'The dwarf her mother once wanted for her, fled after killing Tywin. Bronn gives Lollys’s son Tyrion’s name.',
+      it: 'Il nano che la madre voleva per lei, fuggito dopo aver ucciso Tywin. Bronn dà il nome di Tyrion al figlio di Lollys.',
+    },
+  },
+  lolFalyse258: {
+    character: 'falyse-stokeworth',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'Her elder sister, whose husband Balman dies fighting Bronn. Bronn drives Falyse from Stokeworth and keeps Falyse’s gowns for Lollys.',
+      it: 'La sorella maggiore, il cui marito Balman muore battendosi con Bronn. Bronn caccia Falyse da Stokeworth e tiene i vestiti di Falyse per Lollys.',
+    },
+  },
+  lolBronn262: {
+    character: 'bronn',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who calls himself Lord Stokeworth since Lady Tanda’s death made Lollys the lady of the castle.',
+      it: 'Il marito, che si fa chiamare lord Stokeworth da quando la morte di lady Tanda ha reso Lollys signora del castello.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -7796,6 +7836,26 @@ export const season2Relationships = {
       chapter: 210,
       source: 'chapter',
       value: [kingsLanding4.lolBronn, kingsLanding4.lolTyrionAccused],
+    },
+    // Stage 5 (#1859): Jaime II (242), wed with a son; Cersei VII (258),
+    // Falyse driven out; Cersei VIII (262), Lady of Stokeworth.
+    {
+      episode: 42,
+      chapter: 242,
+      source: 'chapter',
+      value: [dorne5.lolBronn242, dorne5.lolTyrion242],
+    },
+    {
+      episode: 44,
+      chapter: 258,
+      source: 'chapter',
+      value: [dorne5.lolBronn242, dorne5.lolFalyse258, dorne5.lolTyrion242],
+    },
+    {
+      episode: 44,
+      chapter: 262,
+      source: 'chapter',
+      value: [dorne5.lolBronn262, dorne5.lolFalyse258, dorne5.lolTyrion242],
     },
   ],
   // Books only: Tyrion XI (chapter 123), then Tyrion XIII (133), where

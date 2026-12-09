@@ -743,6 +743,923 @@ const kingsLanding = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Dorne (#1859). The show's Dorne story and the books' are told apart, so
+ * almost every entry below belongs to one medium. A show entry is ordered
+ * by the chapter its episode adapts (the Game of Thrones Wiki's "In the
+ * books" lists): 228 for "The House of Black and White" (42), 239 for
+ * "Sons of the Harpy" (44), 247 for "Unbowed, Unbent, Unbroken" (46), 266
+ * for "The Gift" (47), 310 for "The Dance of Dragons" (49) and 344 for
+ * "Mother's Mercy" (50). The wiki lists both The Princess in the Tower (266)
+ * and The Watcher (310) under "The Gift", and only the first under "The
+ * Dance of Dragons"; 266 and 310 are split between 47 and 49 so the show
+ * entries keep rising, and only order entries no book reader sees. A book entry is
+ * ordered by the episode that adapts its chapter: 42 for The Captain of
+ * Guards (228) and Cersei IV (243), 44 for The Soiled Knight (239), 46 for
+ * The Queenmaker (247) and 49 for The Princess in the Tower (266), or the
+ * owner's own show gate when that is later (Doran's 44, Areo's 46 and
+ * Obara's 44 for The Captain of Guards), since no entry opens before the
+ * record's episode. Facts
+ * from the Game of Thrones Wiki's season-5 episode pages and A Wiki of Ice
+ * and Fire's Feast chapters 2, 13, 16, 17, 21, 32, 36 and 40.
+ */
+const dorne = {
+  // Doran Martell, the show: "Sons of the Harpy" (44), his gate, which
+  // also tells "The House of Black and White" (42), to "Mother's Mercy"
+  // (50).
+  dorEllaria44: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour. She asks Doran for Myrcella, to send Cersei the girl a finger at a time, and Doran refuses. Ellaria says the Sand Snakes are with her.',
+      it: 'L’amante di Oberyn. Chiede a Doran di consegnarle Myrcella, per mandarla a Cersei un dito alla volta, e Doran rifiuta. Ellaria dice che le Serpi delle Sabbie stanno con lei.',
+    },
+  },
+  dorOberyn44: {
+    character: 'oberyn-martell',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His younger brother, slain in a trial by combat in King’s Landing. Doran will bury and mourn Oberyn, but by law the death was no murder.',
+      it: 'Il fratello minore, ucciso in un processo per singolar tenzone ad Approdo del Re. Doran seppellirà Oberyn e lo piangerà, ma per la legge non è stato un omicidio.',
+    },
+  },
+  dorMyrcella44: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess in his care', it: 'Principessa sotto tutela' },
+    summary: {
+      en: 'Cersei’s daughter, who lives at the Water Gardens. While Doran rules, no one will harm the girl for vengeance.',
+      it: 'La figlia di Cersei, che vive ai Giardini dell’Acqua. Finché governa Doran, nessuno farà del male alla ragazza per vendetta.',
+    },
+  },
+  dorTrystane46: {
+    character: 'trystane-martell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, betrothed to Myrcella. Watching the two of them in the Water Gardens, Doran says that their betrothal puts them in danger.',
+      it: 'Il figlio, promesso sposo di Myrcella. Guardandoli insieme nei Giardini dell’Acqua, Doran dice che il fidanzamento li mette in pericolo.',
+    },
+  },
+  dorMyrcella46: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
+    summary: {
+      en: 'Cersei’s daughter, betrothed to Trystane. Jaime and Bronn come to take her from the Water Gardens, and Doran’s guards stop them.',
+      it: 'La figlia di Cersei, promessa sposa di Trystane. Jaime e Bronn vengono a portarla via dai Giardini dell’Acqua, e le guardie di Doran li fermano.',
+    },
+  },
+  dorAreo46: {
+    character: 'areo-hotah',
+    type: { en: 'Captain of his guards', it: 'Capitano delle guardie' },
+    summary: {
+      en: 'The captain of his guards. Asked whether Areo still knows how to use the longaxe, the captain says yes. Areo and the prince’s guards then take everyone fighting over Myrcella.',
+      it: 'Il capitano delle guardie del principe. Alla domanda se sappia ancora usare l’ascia dal lungo manico, Areo risponde di sì. Poi Areo e le guardie del principe arrestano tutti quelli che si contendono Myrcella.',
+    },
+  },
+  dorEllaria46: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour, who sends the Sand Snakes to seize Myrcella. Doran’s guards take Ellaria and the Sand Snakes in the Water Gardens.',
+      it: 'L’amante di Oberyn, che manda le Serpi delle Sabbie a prendere Myrcella. Le guardie di Doran arrestano Ellaria e le Serpi delle Sabbie nei Giardini dell’Acqua.',
+    },
+  },
+  dorJaime46: {
+    character: 'jaime-lannister',
+    type: { en: 'Intruder', it: 'Intruso' },
+    summary: {
+      en: 'Cersei’s brother, who slips into the Water Gardens in Dornish robes to take Myrcella home. Doran’s guards take Jaime.',
+      it: 'Il fratello di Cersei, che entra nei Giardini dell’Acqua in vesti dorniane per riportare Myrcella a casa. Le guardie di Doran arrestano Jaime.',
+    },
+  },
+  dorJaime49: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    summary: {
+      en: 'Cersei’s brother, whom Doran receives instead of having Jaime beheaded. Doran drinks to King Tommen and lets Jaime take Myrcella home, with Trystane.',
+      it: 'Il fratello di Cersei, che Doran riceve invece di far decapitare. Doran brinda a re Tommen e lascia che Jaime riporti a casa Myrcella, insieme a Trystane.',
+    },
+  },
+  dorTrystane49: {
+    character: 'trystane-martell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, sent to King’s Landing with Myrcella to take Oberyn’s seat on the small council. The betrothal stands.',
+      it: 'Il figlio, mandato ad Approdo del Re con Myrcella a prendere il posto di Oberyn nel concilio ristretto. Il fidanzamento resta valido.',
+    },
+  },
+  dorMyrcella49: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
+    summary: {
+      en: 'Cersei’s daughter. Doran will not disobey the king who wants her home, so Myrcella is to go back to King’s Landing, with Trystane beside her.',
+      it: 'La figlia di Cersei. Doran non disobbedisce al re che la rivuole a casa: Myrcella tornerà ad Approdo del Re, con Trystane al fianco.',
+    },
+  },
+  dorEllaria49: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour, who calls Doran spineless. Doran warns her not to speak so again. In the courtyard Ellaria kneels and swears Doran allegiance, and Doran gives her a second chance, not a third.',
+      it: 'L’amante di Oberyn, che accusa Doran di non avere spina dorsale. Doran la avverte di non parlargli mai più così. Nel cortile Ellaria si inginocchia e giura fedeltà, e Doran le concede una seconda possibilità, non una terza.',
+    },
+  },
+  dorObara49: {
+    character: 'obara-sand',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, brought from the cells to the courtyard with Ellaria and the other Sand Snakes. Ellaria swears Doran allegiance and is forgiven.',
+      it: 'La figlia maggiore di Oberyn, portata dalle celle nel cortile con Ellaria e le altre Serpi delle Sabbie. Ellaria giura fedeltà a Doran e viene perdonata.',
+    },
+  },
+  dorMyrcella50: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
+    summary: {
+      en: 'Cersei’s daughter, who bids Doran farewell at the harbour and sails for King’s Landing with Trystane. Myrcella dies on the voyage, poisoned by Ellaria’s kiss.',
+      it: 'La figlia di Cersei, che saluta Doran al porto e salpa per Approdo del Re con Trystane. Myrcella muore durante il viaggio, avvelenata dal bacio di Ellaria.',
+    },
+  },
+  dorEllaria50: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour, who swore Doran allegiance and was forgiven. At the harbour Ellaria kisses Myrcella goodbye with poisoned lips.',
+      it: 'L’amante di Oberyn, che ha giurato fedeltà a Doran ed è stata perdonata. Al porto Ellaria dà a Myrcella un bacio d’addio con le labbra avvelenate.',
+    },
+  },
+  // Doran Martell, the books: The Captain of Guards (228), his gate, The
+  // Queenmaker (247) and The Princess in the Tower (266).
+  dorObara228: {
+    character: 'obara-sand',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, who asks for war. Doran tells Obara that Oberyn died in single combat and that Tywin has promised the Mountain’s head, then has her locked in the Spear Tower.',
+      it: 'La figlia maggiore di Oberyn, che chiede la guerra. Doran le risponde che Oberyn è morto in singolar tenzone e che Tywin ha promesso la testa della Montagna, poi la fa rinchiudere in una torre.',
+    },
+  },
+  dorNymeria228: {
+    character: 'nymeria-sand',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Lady Nym, who meets Doran on the road and says that Tyene and she need only four lives. Doran has Nym locked away with Obara and Tyene.',
+      it: 'Lady Nym, che incontra Doran sulla strada e dice che a Tyene e a lei bastano quattro vite. Doran fa rinchiudere Nym con Obara e Tyene.',
+    },
+  },
+  dorTyene228: {
+    character: 'tyene-sand',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'Oberyn’s daughter, who urges Doran to crown Myrcella and bleed the Lannisters in Dorne’s passes. Doran answers that fear and caution differ, and has Tyene locked away.',
+      it: 'La figlia di Oberyn, che esorta Doran a incoronare Myrcella e a dissanguare i Lannister nei passi di Dorne. Doran risponde che paura e prudenza sono cose diverse, e fa rinchiudere Tyene.',
+    },
+  },
+  dorAreo228: {
+    character: 'areo-hotah',
+    type: { en: 'Captain of his guards', it: 'Capitano delle guardie' },
+    summary: {
+      en: 'The captain of his guards, armed with a longaxe. On Doran’s orders Areo rounds up the Sand Snakes.',
+      it: 'Il capitano delle guardie del principe, armato di un’ascia dal lungo manico. Per ordine di Doran, Areo raduna le Serpi delle Sabbie.',
+    },
+  },
+  dorArianne228: {
+    character: 'arianne-martell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who greets Doran at the Old Palace of Sunspear.',
+      it: 'La figlia, che accoglie Doran nel Palazzo Vecchio di Lancia del Sole.',
+    },
+  },
+  dorArianne247: {
+    character: 'arianne-martell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who plots with Arys Oakheart to crown Myrcella. Doran’s captain takes Arianne on the Greenblood.',
+      it: 'La figlia, che trama con Arys Oakheart per incoronare Myrcella. Il capitano di Doran cattura Arianne sul Sangue Verde.',
+    },
+  },
+  dorAreo247: {
+    character: 'areo-hotah',
+    type: { en: 'Captain of his guards', it: 'Capitano delle guardie' },
+    summary: {
+      en: 'The captain of his guards, who waits for Arianne’s party on the Greenblood, kills Arys Oakheart and takes Arianne.',
+      it: 'Il capitano delle guardie del principe, che aspetta Arianne e i compagni sul Sangue Verde, uccide Arys Oakheart e cattura Arianne.',
+    },
+  },
+  dorMyrcella247: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Ward', it: 'Pupilla' },
+    summary: {
+      en: 'Cersei’s daughter, a ward of House Martell. Taken by Arianne to be crowned, Myrcella is left bleeding on the Greenblood.',
+      it: 'La figlia di Cersei, pupilla di Casa Martell. Portata via da Arianne per essere incoronata, Myrcella resta ferita sul Sangue Verde.',
+    },
+  },
+  dorArianne266: {
+    character: 'arianne-martell',
+    type: { en: 'Daughter and heir', it: 'Figlia ed erede' },
+    summary: {
+      en: 'His daughter, kept in the Spear Tower for weeks after her plot. Doran tells Arianne that Dorne will be hers, and that since Elia’s death Doran has worked at Tywin’s downfall.',
+      it: 'La figlia, tenuta per settimane in una torre dopo il piano fallito. Doran le dice che Dorne passerà a lei, e che lavora alla rovina di Tywin dalla morte di Elia.',
+    },
+  },
+  dorMyrcella266: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Ward', it: 'Pupilla' },
+    summary: {
+      en: 'Cersei’s daughter, a ward of House Martell, scarred by Gerold Dayne’s blow. The harm done to the princess dishonours the Martells.',
+      it: 'La figlia di Cersei, pupilla di Casa Martell, sfregiata dal colpo di Gerold Dayne. Il danno fatto alla principessa disonora i Martell.',
+    },
+  },
+  dorGerold266: {
+    character: 'gerold-dayne',
+    type: { en: 'Fugitive', it: 'Fuggitivo' },
+    summary: {
+      en: 'The Darkstar, who maimed Myrcella and escaped. Doran’s men have not caught Gerold.',
+      it: 'Stella Nera, che ha sfregiato Myrcella ed è fuggito. Gli uomini di Doran non hanno preso Gerold.',
+    },
+  },
+  dorBalon266: {
+    character: 'balon-swann',
+    type: { en: 'Kingsguard envoy', it: 'Inviato della Guardia reale' },
+    summary: {
+      en: 'A knight of the Kingsguard on the road to Sunspear, whom Doran’s bannermen are delaying. Balon will learn that Arys is dead and Myrcella maimed.',
+      it: 'Un cavaliere della Guardia reale diretto a Lancia del Sole, che i vessilliferi di Doran trattengono per strada. Balon scoprirà che Arys è morto e Myrcella sfregiata.',
+    },
+  },
+  // Areo Hotah, the show: "Unbowed, Unbent, Unbroken" (46), his gate, which
+  // also tells "The House of Black and White" (42), and "The Dance of
+  // Dragons" (49).
+  areDoran46: {
+    character: 'doran-martell',
+    type: { en: 'Prince', it: 'Principe' },
+    summary: {
+      en: 'The Prince of Dorne, at whose side Areo stands. Watching Myrcella and Trystane, Doran asks whether Areo still knows how to use the longaxe, and Areo says he does.',
+      it: 'Il principe di Dorne, al cui fianco sta Areo. Guardando Myrcella e Trystane, Doran chiede ad Areo se sappia ancora usare l’ascia dal lungo manico, e Areo risponde di sì.',
+    },
+  },
+  areEllaria46: {
+    character: 'ellaria-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Oberyn’s paramour. Areo barred Ellaria’s way to the prince until Doran let her pass. Now Areo and the guards take her in the Water Gardens with the Sand Snakes.',
+      it: 'L’amante di Oberyn. Areo le ha sbarrato la strada verso il principe finché Doran non l’ha lasciata passare. Ora Areo e le guardie la arrestano nei Giardini dell’Acqua con le Serpi delle Sabbie.',
+    },
+  },
+  areJaime46: {
+    character: 'jaime-lannister',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Cersei’s brother, who comes for Myrcella in Dornish robes. Areo and the guards surround Jaime and make Jaime drop the sword.',
+      it: 'Il fratello di Cersei, venuto a prendere Myrcella in vesti dorniane. Areo e le guardie circondano Jaime e gli fanno gettare la spada.',
+    },
+  },
+  areBronn46: {
+    character: 'bronn',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The sellsword knight who comes with Jaime and knocks Trystane down. Areo and the guards take Bronn.',
+      it: 'Il cavaliere mercenario venuto con Jaime, che stende Trystane. Areo e le guardie arrestano Bronn.',
+    },
+  },
+  areObara46: {
+    character: 'obara-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, who fights Jaime with a spear for Myrcella. Areo and the guards make Obara drop it.',
+      it: 'La figlia maggiore di Oberyn, che combatte contro Jaime con la lancia per prendere Myrcella. Areo e le guardie le fanno gettare la lancia.',
+    },
+  },
+  areDoran49: {
+    character: 'doran-martell',
+    type: { en: 'Prince', it: 'Principe' },
+    summary: {
+      en: 'The Prince of Dorne. Areo brings Jaime before Doran, and later Ellaria and the Sand Snakes, when Ellaria must swear allegiance to Doran or die.',
+      it: 'Il principe di Dorne. Areo porta davanti a Doran prima Jaime, poi Ellaria e le Serpi delle Sabbie, quando Ellaria deve giurare fedeltà a Doran o morire.',
+    },
+  },
+  areBronn49: {
+    character: 'bronn',
+    type: { en: 'Released prisoner', it: 'Prigioniero liberato' },
+    summary: {
+      en: 'The sellsword knight who struck Trystane. Areo leads Bronn from the cells to the prince, then knocks Bronn to the floor with an elbow: the price Trystane asks for letting Bronn go.',
+      it: 'Il cavaliere mercenario che ha colpito Trystane. Areo porta Bronn dalle celle al principe, poi stende Bronn con una gomitata: è il prezzo che Trystane chiede per lasciare andare Bronn.',
+    },
+  },
+  areJaime49: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister guest', it: 'Ospite Lannister' },
+    summary: {
+      en: 'Cersei’s brother, whom Areo escorts to the prince. Doran lets Jaime take Myrcella home.',
+      it: 'Il fratello di Cersei, che Areo accompagna dal principe. Doran lascia che Jaime riporti Myrcella a casa.',
+    },
+  },
+  areEllaria49: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour, whom Areo brings before Doran in the courtyard. Ellaria kneels and swears allegiance.',
+      it: 'L’amante di Oberyn, che Areo porta davanti a Doran nel cortile. Ellaria si inginocchia e giura fedeltà.',
+    },
+  },
+  areObara49: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, whom Areo brings from the cells before Doran with Ellaria.',
+      it: 'La figlia maggiore di Oberyn, che Areo porta dalle celle davanti a Doran insieme a Ellaria.',
+    },
+  },
+  // Areo Hotah, the books: The Captain of Guards (228), his gate, and The
+  // Queenmaker (247).
+  areDoran228: {
+    character: 'doran-martell',
+    type: { en: 'Prince', it: 'Principe' },
+    summary: {
+      en: 'The Prince of Dorne, crippled by gout, whom Areo guards with a longaxe. Doran orders the captain to lock the three eldest Sand Snakes in the Spear Tower.',
+      it: 'Il principe di Dorne, costretto dalla gotta, che Areo protegge con l’ascia dal lungo manico. Doran ordina al capitano di rinchiudere in una torre le tre Serpi delle Sabbie più grandi.',
+    },
+  },
+  areObara228: {
+    character: 'obara-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Oberyn’s eldest bastard daughter. Areo bars Obara’s way to the prince, then locks her in the Spear Tower on Doran’s orders.',
+      it: 'La figlia bastarda maggiore di Oberyn. Areo le sbarra la strada verso il principe, poi la rinchiude in una torre per ordine di Doran.',
+    },
+  },
+  areTyene228: {
+    character: 'tyene-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'One of Oberyn’s daughters. When Tyene reaches out to touch the prince, Areo brings the longaxe down on the floor: “My lady, you presume.” She ends in the Spear Tower.',
+      it: 'Una delle figlie di Oberyn. Quando Tyene allunga la mano verso il principe, Areo batte l’ascia sul pavimento e le ordina di scendere dal palco. Finisce rinchiusa in una torre.',
+    },
+  },
+  areNymeria228: {
+    character: 'nymeria-sand',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Lady Nym, who meets the prince on the road to Sunspear. On Doran’s orders Areo locks her in the Spear Tower with her sisters.',
+      it: 'Lady Nym, che incontra il principe sulla strada per Lancia del Sole. Per ordine di Doran, Areo la rinchiude in una torre con le sorelle.',
+    },
+  },
+  areArys228: {
+    character: 'arys-oakheart',
+    type: { en: 'Kingsguard knight', it: 'Cavaliere della Guardia reale' },
+    summary: {
+      en: 'Myrcella’s Kingsguard knight at Sunspear, who writes letters to Cersei. Areo expects that one day the two will cross swords, and that Areo will kill the knight.',
+      it: 'Il cavaliere della Guardia reale di Myrcella a Lancia del Sole, che scrive lettere a Cersei. Areo pensa che un giorno incroceranno le spade, e che sarà Areo a uccidere il cavaliere.',
+    },
+  },
+  areDoran247: {
+    character: 'doran-martell',
+    type: { en: 'Prince', it: 'Principe' },
+    summary: {
+      en: 'The Prince of Dorne, who has been told of Arianne’s plot. On Doran’s orders Areo waits for the plotters on the Greenblood.',
+      it: 'Il principe di Dorne, a cui qualcuno ha rivelato il piano di Arianne. Per ordine di Doran, Areo aspetta i congiurati sul Sangue Verde.',
+    },
+  },
+  areArys247: {
+    character: 'arys-oakheart',
+    type: { en: 'Knight he killed', it: 'Cavaliere che ha ucciso' },
+    summary: {
+      en: 'Myrcella’s Kingsguard knight. On the Greenblood Arys charges the barge through the crossbow bolts, and Areo’s longaxe kills Arys.',
+      it: 'Il cavaliere della Guardia reale di Myrcella. Sul Sangue Verde Arys carica la chiatta sotto i dardi delle balestre, e l’ascia di Areo uccide Arys.',
+    },
+  },
+  areArianne247: {
+    character: 'arianne-martell',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'Prince Doran’s daughter, who plots to crown Myrcella. Areo takes Arianne on the Greenblood and tells her that someone always tells.',
+      it: 'La figlia del principe Doran, che trama per incoronare Myrcella. Areo la cattura sul Sangue Verde e le dice che qualcuno parla sempre.',
+    },
+  },
+  areGerold247: {
+    character: 'gerold-dayne',
+    type: { en: 'Fugitive', it: 'Fuggitivo' },
+    summary: {
+      en: 'The Darkstar, one of Arianne’s companions. Gerold flees the trap on the Greenblood, and Areo sends riders in pursuit.',
+      it: 'Stella Nera, uno dei compagni di Arianne. Gerold fugge dalla trappola sul Sangue Verde, e Areo manda dei cavalieri all’inseguimento.',
+    },
+  },
+  // Trystane Martell, the show only: "Unbowed, Unbent, Unbroken" (46), his
+  // gate, "The Dance of Dragons" (49) and "Mother's Mercy" (50).
+  tryMyrcella46: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'Cersei’s daughter, his betrothed, whom Trystane walks with and kisses in the Water Gardens.',
+      it: 'La figlia di Cersei, promessa sposa di Trystane, con cui Trystane passeggia e si bacia nei Giardini dell’Acqua.',
+    },
+  },
+  tryDoran46: {
+    character: 'doran-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'The Prince of Dorne, who watches Trystane and Myrcella from above and says that their betrothal is dangerous.',
+      it: 'Il principe di Dorne, che guarda Trystane e Myrcella dall’alto e dice che il loro fidanzamento è pericoloso.',
+    },
+  },
+  tryBronn46: {
+    character: 'bronn',
+    type: { en: 'Attacker', it: 'Aggressore' },
+    summary: {
+      en: 'Jaime’s companion. When Trystane reaches for a sword, Bronn knocks the prince down.',
+      it: 'Il compagno di Jaime. Quando Trystane mette mano alla spada, Bronn stende il principe.',
+    },
+  },
+  tryJaime46: {
+    character: 'jaime-lannister',
+    type: { en: 'Myrcella’s uncle', it: 'Zio di Myrcella' },
+    summary: {
+      en: 'Myrcella’s uncle, who comes for her in bloodstained Dornish robes. The bloodstains make Trystane suspicious.',
+      it: 'Lo zio di Myrcella, venuto a prenderla con vesti dorniane macchiate di sangue. Le macchie insospettiscono Trystane.',
+    },
+  },
+  tryMyrcella49: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'His betrothed. The betrothal stands, and Trystane is to go with Myrcella to King’s Landing.',
+      it: 'La promessa sposa. Il fidanzamento resta valido, e Trystane partirà con Myrcella per Approdo del Re.',
+    },
+  },
+  tryDoran49: {
+    character: 'doran-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'The Prince of Dorne, who sends Trystane to King’s Landing to take Oberyn’s seat on the small council.',
+      it: 'Il principe di Dorne, che manda Trystane ad Approdo del Re a prendere il posto di Oberyn nel concilio ristretto.',
+    },
+  },
+  tryBronn49: {
+    character: 'bronn',
+    type: { en: 'Attacker', it: 'Aggressore' },
+    summary: {
+      en: 'Jaime’s companion, spared on one condition. Bronn apologises for the blow, and then Areo’s elbow sends Bronn to the floor.',
+      it: 'Il compagno di Jaime, risparmiato a una condizione. Bronn chiede scusa per il colpo, poi una gomitata di Areo manda Bronn a terra.',
+    },
+  },
+  tryJaime49: {
+    character: 'jaime-lannister',
+    type: { en: 'Myrcella’s uncle', it: 'Zio di Myrcella' },
+    summary: {
+      en: 'Myrcella’s uncle, who agrees to Doran’s terms: Myrcella goes home, and Trystane goes with her.',
+      it: 'Lo zio di Myrcella, che accetta le condizioni di Doran: Myrcella torna a casa, e Trystane parte con lei.',
+    },
+  },
+  tryMyrcella50: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'His betrothed, who sails with Trystane for King’s Landing. Myrcella dies on the voyage, poisoned by Ellaria’s farewell kiss.',
+      it: 'La promessa sposa, che salpa con Trystane per Approdo del Re. Myrcella muore durante il viaggio, avvelenata dal bacio d’addio di Ellaria.',
+    },
+  },
+  // Obara Sand, the show: "Sons of the Harpy" (44), her gate, to "The Dance
+  // of Dragons" (49).
+  obaEllaria44: {
+    character: 'ellaria-sand',
+    type: { en: 'Father’s paramour', it: 'Amante del padre' },
+    summary: {
+      en: 'Oberyn’s paramour, who asks the Sand Snakes to choose war. Obara answers by throwing a spear: she made her choice long ago.',
+      it: 'L’amante di Oberyn, che chiede alle Serpi delle Sabbie di scegliere la guerra. Obara risponde scagliando la lancia: ha scelto molto tempo fa.',
+    },
+  },
+  obaOberyn44: {
+    character: 'oberyn-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, who came to take Obara from her mother as a child. He threw a spear at Obara’s feet and pointed to it, then to her mother’s tears. Obara chose the spear.',
+      it: 'Il padre, che venne a prenderla quando era bambina. Gettò una lancia ai piedi di Obara e indicò la lancia, poi le lacrime della madre. Obara scelse la lancia.',
+    },
+  },
+  obaJaime44: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister in Dorne', it: 'Lannister a Dorne' },
+    summary: {
+      en: 'Cersei’s brother. A ship’s captain tries to sell Obara the news that Jaime has been smuggled into Dorne, and the Sand Snakes kill the captain.',
+      it: 'Il fratello di Cersei. Un capitano di nave cerca di vendere a Obara la notizia che Jaime è stato portato di nascosto a Dorne, e le Serpi delle Sabbie uccidono il capitano.',
+    },
+  },
+  obaMyrcella44: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Target', it: 'Bersaglio' },
+    summary: {
+      en: 'Cersei’s daughter, in Prince Doran’s keeping. Ellaria means to use Myrcella to start a war, before Jaime reaches the girl.',
+      it: 'La figlia di Cersei, nelle mani del principe Doran. Ellaria vuole servirsi di Myrcella per scatenare una guerra, prima che Jaime arrivi alla ragazza.',
+    },
+  },
+  obaDoran44: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Prince of Dorne. Ellaria tells the Sand Snakes that Doran will weep for Oberyn and do nothing else.',
+      it: 'Lo zio, il principe di Dorne. Ellaria dice alle Serpi delle Sabbie che Doran piangerà Oberyn e non farà altro.',
+    },
+  },
+  obaJaime46: {
+    character: 'jaime-lannister',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Cersei’s brother, who tries to take Myrcella from the Water Gardens. Obara drives Jaime off with a spear until Areo’s guards stop the fight.',
+      it: 'Il fratello di Cersei, che cerca di portare via Myrcella dai Giardini dell’Acqua. Obara respinge Jaime con la lancia finché le guardie di Areo non fermano lo scontro.',
+    },
+  },
+  obaMyrcella46: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Target', it: 'Bersaglio' },
+    summary: {
+      en: 'Cersei’s daughter. Obara sends a sister to seize Myrcella, but Areo’s guards cut them off.',
+      it: 'La figlia di Cersei. Obara manda una sorella a prendere Myrcella, ma le guardie di Areo sbarrano loro la strada.',
+    },
+  },
+  obaEllaria46: {
+    character: 'ellaria-sand',
+    type: { en: 'Father’s paramour', it: 'Amante del padre' },
+    summary: {
+      en: 'Oberyn’s paramour, who sends the Sand Snakes to seize Myrcella for Oberyn’s sake. Areo’s guards take them all.',
+      it: 'L’amante di Oberyn, che manda le Serpi delle Sabbie a prendere Myrcella in nome di Oberyn. Le guardie di Areo arrestano tutte loro.',
+    },
+  },
+  obaAreo46: {
+    character: 'areo-hotah',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Prince Doran’s captain, whose guards surround the fight in the Water Gardens and take Obara prisoner.',
+      it: 'Il capitano del principe Doran, le cui guardie circondano lo scontro nei Giardini dell’Acqua e fanno prigioniera Obara.',
+    },
+  },
+  obaBronn46: {
+    character: 'bronn',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Jaime’s companion, who fights two of the Sand Snakes in the Water Gardens and is taken with them.',
+      it: 'Il compagno di Jaime, che nei Giardini dell’Acqua combatte contro due delle Serpi delle Sabbie e viene arrestato con loro.',
+    },
+  },
+  obaBronn47: {
+    character: 'bronn',
+    type: { en: 'Fellow prisoner', it: 'Compagno di prigionia' },
+    summary: {
+      en: 'Jaime’s companion, held in the cell next to the Sand Snakes. Bronn’s singing annoys Obara. One of the Sand Snakes poisoned Bronn’s arm in the fight, and trades him the antidote for a compliment.',
+      it: 'Il compagno di Jaime, chiuso nella cella accanto alle Serpi delle Sabbie. Il canto di Bronn infastidisce Obara. Nello scontro una delle Serpi ha avvelenato il braccio a Bronn, e ora gli cede l’antidoto in cambio di un complimento.',
+    },
+  },
+  obaDoran49: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, before whom Areo brings Obara and Ellaria in the courtyard. Ellaria swears Doran allegiance and is forgiven.',
+      it: 'Lo zio, davanti al quale Areo porta Obara ed Ellaria nel cortile. Ellaria giura fedeltà a Doran e viene perdonata.',
+    },
+  },
+  obaEllaria49: {
+    character: 'ellaria-sand',
+    type: { en: 'Father’s paramour', it: 'Amante del padre' },
+    summary: {
+      en: 'Oberyn’s paramour, who kneels before Doran and kisses the prince’s hand rather than die.',
+      it: 'L’amante di Oberyn, che pur di non morire si inginocchia davanti a Doran e bacia la mano al principe.',
+    },
+  },
+  obaAreo49: {
+    character: 'areo-hotah',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Prince Doran’s captain, who brings Obara from the cells before the prince.',
+      it: 'Il capitano del principe Doran, che porta Obara dalle celle davanti al principe.',
+    },
+  },
+  obaBronn49: {
+    character: 'bronn',
+    type: { en: 'Fellow prisoner', it: 'Compagno di prigionia' },
+    summary: {
+      en: 'Jaime’s companion, released from the cells while Obara tries to sleep.',
+      it: 'Il compagno di Jaime, liberato dalle celle mentre Obara cerca di dormire.',
+    },
+  },
+  // Obara Sand, the books: The Captain of Guards (228), her gate.
+  obaDoran228: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Prince of Dorne. Obara asks Doran for war, and half of Dorne’s army to burn Oldtown. Doran answers that Oberyn died in single combat, sends her to Sunspear to wait, then has her locked in the Spear Tower.',
+      it: 'Lo zio, il principe di Dorne. Obara chiede a Doran la guerra e metà dell’esercito di Dorne per bruciare Vecchia Città. Doran risponde che Oberyn è morto in singolar tenzone, la manda ad aspettare a Lancia del Sole e poi la fa rinchiudere in una torre.',
+    },
+  },
+  obaAreo228: {
+    character: 'areo-hotah',
+    type: { en: 'Captain of the guards', it: 'Capitano delle guardie' },
+    summary: {
+      en: 'Prince Doran’s captain, who bars Obara’s way at the Water Gardens. Obara is no match for Areo, and the prince calls her in before they fight.',
+      it: 'Il capitano del principe Doran, che sbarra la strada a Obara nei Giardini dell’Acqua. Obara non è all’altezza di Areo, e il principe la fa entrare prima che si battano.',
+    },
+  },
+  obaOberyn228: {
+    character: 'oberyn-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, killed in King’s Landing. Obara demands justice for Oberyn.',
+      it: 'Il padre, ucciso ad Approdo del Re. Obara pretende giustizia per Oberyn.',
+    },
+  },
+  obaNymeria228: {
+    character: 'nymeria-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'Lady Nym, a half-sister. Obara would give Nym half of Dorne’s army to march up the Kingsroad. Both end in the Spear Tower.',
+      it: 'Lady Nym, una sorellastra. Obara darebbe a Nym metà dell’esercito di Dorne per marciare lungo la strada del Re. Finiscono entrambe in una torre.',
+    },
+  },
+  obaTyene228: {
+    character: 'tyene-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'A half-sister, locked in the Spear Tower with Obara and Nym on Doran’s orders.',
+      it: 'Una sorellastra, rinchiusa in una torre con Obara e Nym per ordine di Doran.',
+    },
+  },
+  // Nymeria Sand, the books only: The Captain of Guards (228), her gate.
+  nymDoran228: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, whom Nym meets on the road to Sunspear. Nym needs no army, only Tyene, to take four lives, and will not wait seventeen years for vengeance. Doran has Nym locked in the Spear Tower.',
+      it: 'Lo zio, che Nym incontra sulla strada per Lancia del Sole. Non le serve un esercito, solo Tyene, per prendere quattro vite, e non aspetterà diciassette anni la vendetta. Doran la fa rinchiudere in una torre.',
+    },
+  },
+  nymOberyn228: {
+    character: 'oberyn-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, whose death Nym means to avenge herself.',
+      it: 'Il padre, che Nym vuole vendicare di persona.',
+    },
+  },
+  nymObara228: {
+    character: 'obara-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'Her elder half-sister. Nym scoffs at Obara’s call for war.',
+      it: 'La sorellastra maggiore. Nym si fa beffe della guerra che chiede Obara.',
+    },
+  },
+  nymTyene228: {
+    character: 'tyene-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'A half-sister, the only help Nym says she needs. Both end in the Spear Tower.',
+      it: 'Una sorellastra, l’unico aiuto che secondo Nym le serve. Finiscono entrambe in una torre.',
+    },
+  },
+  nymCersei228: {
+    character: 'cersei-lannister',
+    type: { en: 'Target', it: 'Bersaglio' },
+    summary: {
+      en: 'The queen, one of the four lives Nym would take for Oberyn.',
+      it: 'La regina, una delle quattro vite che Nym prenderebbe per Oberyn.',
+    },
+  },
+  // Tyene Sand, the books only: The Captain of Guards (228), her gate.
+  tyeDoran228: {
+    character: 'doran-martell',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle. Tyene urges Doran to wed Myrcella to his son and crown the princess, so that the Lannisters will bleed in Dorne’s passes. Doran answers that fear and caution differ, and has Tyene locked in the Spear Tower.',
+      it: 'Lo zio. Tyene esorta Doran a dare Myrcella in sposa al figlio di Doran e a incoronare la principessa, perché i Lannister si dissanguino nei passi di Dorne. Doran risponde che paura e prudenza sono cose diverse, e fa rinchiudere Tyene in una torre.',
+    },
+  },
+  tyeAreo228: {
+    character: 'areo-hotah',
+    type: { en: 'Captain of the guards', it: 'Capitano delle guardie' },
+    summary: {
+      en: 'Prince Doran’s captain. When Tyene reaches out to touch the prince, Areo brings the longaxe down: “My lady, you presume.”',
+      it: 'Il capitano del principe Doran. Quando Tyene allunga la mano verso il principe, Areo batte l’ascia sul pavimento e le ordina di scendere dal palco.',
+    },
+  },
+  tyeOberyn228: {
+    character: 'oberyn-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father. Tyene gives Doran an embroidery of Oberyn on a sand steed, so that the prince will not forget Oberyn.',
+      it: 'Il padre. Tyene regala a Doran un ricamo che ritrae Oberyn su un destriero delle sabbie, perché il principe non dimentichi Oberyn.',
+    },
+  },
+  tyeMyrcella228: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess to crown', it: 'Principessa da incoronare' },
+    summary: {
+      en: 'Cersei’s daughter, at Sunspear. Tyene would wed Myrcella to Doran’s son and crown Myrcella queen, as Dornish law allows.',
+      it: 'La figlia di Cersei, a Lancia del Sole. Tyene darebbe Myrcella in sposa al figlio di Doran e farebbe di Myrcella una regina, come vuole la legge di Dorne.',
+    },
+  },
+  tyeNymeria228: {
+    character: 'nymeria-sand',
+    type: { en: 'Half-sister', it: 'Sorellastra' },
+    summary: {
+      en: 'Lady Nym, a half-sister, who tells Doran she needs only Tyene to take four lives. Both end in the Spear Tower.',
+      it: 'Lady Nym, una sorellastra, che dice a Doran che per prendere quattro vite le basta Tyene. Finiscono entrambe in una torre.',
+    },
+  },
+  // Arianne Martell, the books only: The Captain of Guards (228), her gate,
+  // The Soiled Knight (239), The Queenmaker (247) and The Princess in the
+  // Tower (266).
+  ariDoran228: {
+    character: 'doran-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, the Prince of Dorne, whom Arianne greets at the Old Palace on his return from the Water Gardens.',
+      it: 'Il padre, il principe di Dorne, che Arianne accoglie nel Palazzo Vecchio al ritorno dai Giardini dell’Acqua.',
+    },
+  },
+  ariTyene228: {
+    character: 'tyene-sand',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'Her cousin, who waits for Doran in the throne room, as Arianne tells him. Doran has Tyene locked in the Spear Tower.',
+      it: 'La cugina, che aspetta Doran nella sala del trono, come Arianne gli annuncia. Doran fa rinchiudere Tyene in una torre.',
+    },
+  },
+  ariArys239: {
+    character: 'arys-oakheart',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Myrcella’s Kingsguard knight, Arianne’s secret lover. Arianne talks Arys out of his doubts, and Arys swears to defend Myrcella’s right to rule and Arianne’s birthright.',
+      it: 'Il cavaliere della Guardia reale di Myrcella, amante segreto di Arianne. Arianne vince i dubbi di Arys, che giura di difendere il diritto di Myrcella a regnare e quello di Arianne a ereditare.',
+    },
+  },
+  ariDoran239: {
+    character: 'doran-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Arianne’s father, who moves Myrcella to the Water Gardens to keep the princess from anyone who would crown her. Arianne believes Doran means Quentyn, Arianne’s brother, to rule Dorne instead.',
+      it: 'Il padre, che trasferisce Myrcella ai Giardini dell’Acqua per tenere la principessa lontana da chi vorrebbe incoronarla. Arianne è convinta che Doran voglia lasciare Dorne al fratello Quentyn.',
+    },
+  },
+  ariMyrcella239: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess to crown', it: 'Principessa da incoronare' },
+    summary: {
+      en: 'Cersei’s daughter. Under Dornish law the eldest child rules, so Arianne means to crown Myrcella before Tommen.',
+      it: 'La figlia di Cersei. Per la legge di Dorne regna il primogenito, e Arianne vuole incoronare Myrcella al posto di Tommen.',
+    },
+  },
+  ariTyene239: {
+    character: 'tyene-sand',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'Her cousin, from whom Arianne keeps no secrets. Arianne says that Tyene and the others are locked away for wanting Myrcella crowned.',
+      it: 'La cugina, con cui Arianne non ha segreti. Arianne dice che Tyene e le altre sono rinchiuse per aver voluto incoronare Myrcella.',
+    },
+  },
+  ariAreo239: {
+    character: 'areo-hotah',
+    type: { en: 'Father’s captain', it: 'Capitano del padre' },
+    summary: {
+      en: 'Her father’s captain of guards. Arianne warns Arys that Areo will see that Myrcella does not leave the Water Gardens.',
+      it: 'Il capitano delle guardie del padre. Arianne avverte Arys che Areo non lascerà uscire Myrcella dai Giardini dell’Acqua.',
+    },
+  },
+  ariMyrcella247: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess to crown', it: 'Principessa da incoronare' },
+    summary: {
+      en: 'Cersei’s daughter, whom Arianne means to crown queen. Arys brings Myrcella to Shandystone. On the Greenblood the trap is sprung, and Myrcella is left bleeding.',
+      it: 'La figlia di Cersei, che Arianne vuole incoronare regina. Arys porta Myrcella a Shandystone. Sul Sangue Verde scatta la trappola, e Myrcella resta a terra sanguinante.',
+    },
+  },
+  ariArys247: {
+    character: 'arys-oakheart',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who tells Arianne that Tywin is dead. When Areo springs the trap, Arys charges the barge to protect the two princesses, and Areo’s longaxe kills Arys.',
+      it: 'L’amante, che dice ad Arianne che Tywin è morto. Quando Areo fa scattare la trappola, Arys carica la chiatta per difendere le due principesse, e l’ascia di Areo uccide Arys.',
+    },
+  },
+  ariGerold247: {
+    character: 'gerold-dayne',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The Darkstar, whom Arianne does not fully trust. Gerold tells her that the plan will not go as she hopes, and that a war is started with steel. Gerold escapes the trap.',
+      it: 'Stella Nera, di cui Arianne non si fida del tutto. Gerold le dice che il piano non andrà come spera, e che una guerra si comincia con l’acciaio. Gerold sfugge alla trappola.',
+    },
+  },
+  ariAreo247: {
+    character: 'areo-hotah',
+    type: { en: 'Captor', it: 'Chi l’ha catturata' },
+    summary: {
+      en: 'Her father’s captain, waiting on the barge with crossbowmen. Areo takes Arianne and tells her that someone always tells.',
+      it: 'Il capitano del padre, che aspetta sulla chiatta con i balestrieri. Areo cattura Arianne e le dice che qualcuno parla sempre.',
+    },
+  },
+  ariDoran247: {
+    character: 'doran-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, whose men wait for Arianne’s party on the Greenblood. Arianne begs to know how Doran learned of the plot.',
+      it: 'Il padre, i cui uomini aspettano Arianne e i compagni sul Sangue Verde. Arianne vuole sapere come Doran abbia scoperto il piano.',
+    },
+  },
+  ariDoran266: {
+    character: 'doran-martell',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, who keeps Arianne in the Spear Tower for weeks before seeing her. Doran tells Arianne that Dorne will be hers, and that her brother Quentyn has gone overseas to bring back vengeance, justice, fire and blood.',
+      it: 'Il padre, che la tiene per settimane in una torre prima di riceverla. Doran le dice che Dorne passerà a lei, e che il fratello Quentyn è oltremare per riportare vendetta, giustizia, fuoco e sangue.',
+    },
+  },
+  ariMyrcella266: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess to crown', it: 'Principessa da incoronare' },
+    summary: {
+      en: 'Cersei’s daughter, scarred on the face by Gerold Dayne’s blow on the Greenblood. Doran says the harm done to a ward of House Martell dishonours them all.',
+      it: 'La figlia di Cersei, sfregiata in volto dal colpo di Gerold Dayne sul Sangue Verde. Doran dice che il danno fatto a una pupilla di Casa Martell disonora tutta la casata.',
+    },
+  },
+  ariGerold266: {
+    character: 'gerold-dayne',
+    type: { en: 'Fugitive', it: 'Fuggitivo' },
+    summary: {
+      en: 'The Darkstar, who struck at Myrcella without cause and escaped Areo’s men. Doran’s men have not caught Gerold.',
+      it: 'Stella Nera, che ha colpito Myrcella senza motivo ed è sfuggito agli uomini di Areo. Gli uomini di Doran non hanno ancora preso Gerold.',
+    },
+  },
+  ariArys266: {
+    character: 'arys-oakheart',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, killed on the Greenblood. In the tower Arianne thinks of what she lost with Arys.',
+      it: 'L’amante, ucciso sul Sangue Verde. Nella torre Arianne pensa a quello che ha perso con Arys.',
+    },
+  },
+  ariBalon266: {
+    character: 'balon-swann',
+    type: { en: 'Kingsguard envoy', it: 'Inviato della Guardia reale' },
+    summary: {
+      en: 'A knight of the Kingsguard on the road to Sunspear. Doran’s bannermen are delaying Balon, but Balon will learn that Arys is dead and Myrcella maimed.',
+      it: 'Un cavaliere della Guardia reale diretto a Lancia del Sole. I vessilliferi di Doran trattengono Balon, che però scoprirà che Arys è morto e Myrcella sfregiata.',
+    },
+  },
+  // Gerold Dayne, the books only: The Queenmaker (247), his gate, and The
+  // Princess in the Tower (266), which tells his blow.
+  gerArianne247: {
+    character: 'arianne-martell',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Prince Doran’s daughter, who brings Gerold into the plot to crown Myrcella. Gerold tells Arianne it will not go as Arianne plans: a war is started with steel.',
+      it: 'La figlia del principe Doran, che coinvolge Gerold nel piano per incoronare Myrcella. Gerold dice ad Arianne che non andrà come spera: una guerra si comincia con l’acciaio.',
+    },
+  },
+  gerMyrcella247: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess to crown', it: 'Principessa da incoronare' },
+    summary: {
+      en: 'Cersei’s daughter, whom Arianne means to crown. Meeting Gerold, Myrcella is reminded of Arthur Dayne, and that angers Gerold.',
+      it: 'La figlia di Cersei, che Arianne vuole incoronare. Conoscendo Gerold, Myrcella pensa ad Arthur Dayne, e Gerold se ne irrita.',
+    },
+  },
+  gerArys247: {
+    character: 'arys-oakheart',
+    type: { en: 'Rival knight', it: 'Cavaliere rivale' },
+    summary: {
+      en: 'Myrcella’s Kingsguard knight, wary of Gerold. Arys dies on the Greenblood, charging Areo’s barge.',
+      it: 'Il cavaliere della Guardia reale di Myrcella, che diffida di Gerold. Arys muore sul Sangue Verde caricando la chiatta di Areo.',
+    },
+  },
+  gerAreo247: {
+    character: 'areo-hotah',
+    type: { en: 'Pursuer', it: 'Inseguitore' },
+    summary: {
+      en: 'Prince Doran’s captain, who springs the trap on the Greenblood and sends riders after the fleeing Gerold.',
+      it: 'Il capitano del principe Doran, che fa scattare la trappola sul Sangue Verde e manda dei cavalieri dietro a Gerold in fuga.',
+    },
+  },
+  gerMyrcella266: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess he struck', it: 'Principessa che ha colpito' },
+    summary: {
+      en: 'Cersei’s daughter. Gerold’s stroke on the Greenblood barely missed taking her head, and left a terrible scar on her face.',
+      it: 'La figlia di Cersei. Il colpo di Gerold sul Sangue Verde le ha quasi staccato la testa e le ha lasciato una terribile cicatrice sul volto.',
+    },
+  },
+  gerArianne266: {
+    character: 'arianne-martell',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Prince Doran’s daughter, now held in the Spear Tower.',
+      it: 'La figlia del principe Doran, ora rinchiusa in una torre.',
+    },
+  },
+  gerAreo266: {
+    character: 'areo-hotah',
+    type: { en: 'Pursuer', it: 'Inseguitore' },
+    summary: {
+      en: 'Prince Doran’s captain, whose men have not caught Gerold.',
+      it: 'Il capitano del principe Doran, i cui uomini non hanno catturato Gerold.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -1091,6 +2008,348 @@ export const season5Relationships = {
         kingsLanding.bbCersei269,
         kingsLanding.bbMargaery269,
         kingsLanding.bbQyburn269,
+      ],
+    },
+  ],
+  // Dorne (#1859). The show: "Sons of the Harpy" (44), his gate, to
+  // "Mother's Mercy" (50). The books: The Captain of Guards (228), his gate,
+  // The Queenmaker (247) and The Princess in the Tower (266).
+  'doran-martell': [
+    {
+      episode: 44,
+      chapter: 239,
+      source: 'episode',
+      value: [dorne.dorEllaria44, dorne.dorOberyn44, dorne.dorMyrcella44],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'episode',
+      value: [
+        dorne.dorTrystane46,
+        dorne.dorMyrcella46,
+        dorne.dorAreo46,
+        dorne.dorEllaria46,
+        dorne.dorJaime46,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 310,
+      source: 'episode',
+      value: [
+        dorne.dorJaime49,
+        dorne.dorTrystane49,
+        dorne.dorMyrcella49,
+        dorne.dorEllaria49,
+        dorne.dorObara49,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne.dorMyrcella50,
+        dorne.dorEllaria50,
+        dorne.dorTrystane49,
+        dorne.dorJaime49,
+        dorne.dorObara49,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 228,
+      source: 'chapter',
+      value: [
+        dorne.dorObara228,
+        dorne.dorNymeria228,
+        dorne.dorTyene228,
+        dorne.dorAreo228,
+        dorne.dorArianne228,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'chapter',
+      value: [
+        dorne.dorArianne247,
+        dorne.dorAreo247,
+        dorne.dorMyrcella247,
+        dorne.dorObara228,
+        dorne.dorTyene228,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 266,
+      source: 'chapter',
+      value: [
+        dorne.dorArianne266,
+        dorne.dorMyrcella266,
+        dorne.dorGerold266,
+        dorne.dorBalon266,
+        dorne.dorAreo247,
+      ],
+    },
+  ],
+  // The show: "Unbowed, Unbent, Unbroken" (46), his gate, and "The Dance
+  // of Dragons" (49). The books: The Captain of Guards (228), his gate, and
+  // The Queenmaker (247).
+  'areo-hotah': [
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'episode',
+      value: [
+        dorne.areDoran46,
+        dorne.areJaime46,
+        dorne.areBronn46,
+        dorne.areEllaria46,
+        dorne.areObara46,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 310,
+      source: 'episode',
+      value: [
+        dorne.areDoran49,
+        dorne.areJaime49,
+        dorne.areBronn49,
+        dorne.areEllaria49,
+        dorne.areObara49,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 228,
+      source: 'chapter',
+      value: [
+        dorne.areDoran228,
+        dorne.areObara228,
+        dorne.areTyene228,
+        dorne.areNymeria228,
+        dorne.areArys228,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'chapter',
+      value: [
+        dorne.areDoran247,
+        dorne.areArys247,
+        dorne.areArianne247,
+        dorne.areGerold247,
+        dorne.areObara228,
+      ],
+    },
+  ],
+  // Show only: "Unbowed, Unbent, Unbroken" (46), his gate, "The Dance of
+  // Dragons" (49) and "Mother's Mercy" (50).
+  'trystane-martell': [
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'episode',
+      value: [
+        dorne.tryMyrcella46,
+        dorne.tryDoran46,
+        dorne.tryBronn46,
+        dorne.tryJaime46,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 310,
+      source: 'episode',
+      value: [
+        dorne.tryMyrcella49,
+        dorne.tryDoran49,
+        dorne.tryBronn49,
+        dorne.tryJaime49,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne.tryMyrcella50,
+        dorne.tryDoran49,
+        dorne.tryJaime49,
+        dorne.tryBronn49,
+      ],
+    },
+  ],
+  // The show: "Sons of the Harpy" (44), her gate, to "The Dance of Dragons"
+  // (49), where she is freed; she has no card on Myrcella then, so none goes
+  // stale at 50. The books: The Captain of Guards (228), her gate, which
+  // ends with her in the Spear Tower for the rest of the stage.
+  'obara-sand': [
+    {
+      episode: 44,
+      chapter: 239,
+      source: 'episode',
+      value: [
+        dorne.obaEllaria44,
+        dorne.obaOberyn44,
+        dorne.obaJaime44,
+        dorne.obaMyrcella44,
+        dorne.obaDoran44,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'episode',
+      value: [
+        dorne.obaJaime46,
+        dorne.obaMyrcella46,
+        dorne.obaEllaria46,
+        dorne.obaAreo46,
+        dorne.obaBronn46,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 266,
+      source: 'episode',
+      value: [
+        dorne.obaBronn47,
+        dorne.obaJaime46,
+        dorne.obaMyrcella46,
+        dorne.obaEllaria46,
+        dorne.obaAreo46,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 310,
+      source: 'episode',
+      value: [
+        dorne.obaDoran49,
+        dorne.obaEllaria49,
+        dorne.obaAreo49,
+        dorne.obaBronn49,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 228,
+      source: 'chapter',
+      value: [
+        dorne.obaDoran228,
+        dorne.obaAreo228,
+        dorne.obaOberyn228,
+        dorne.obaNymeria228,
+        dorne.obaTyene228,
+      ],
+    },
+  ],
+  // Books only: The Captain of Guards (228), her gate. The Spear Tower holds
+  // her for the rest of the stage.
+  'nymeria-sand': [
+    {
+      episode: 42,
+      chapter: 228,
+      source: 'chapter',
+      value: [
+        dorne.nymDoran228,
+        dorne.nymOberyn228,
+        dorne.nymObara228,
+        dorne.nymTyene228,
+        dorne.nymCersei228,
+      ],
+    },
+  ],
+  // Books only: The Captain of Guards (228), her gate, as Nymeria's.
+  'tyene-sand': [
+    {
+      episode: 42,
+      chapter: 228,
+      source: 'chapter',
+      value: [
+        dorne.tyeDoran228,
+        dorne.tyeAreo228,
+        dorne.tyeOberyn228,
+        dorne.tyeMyrcella228,
+        dorne.tyeNymeria228,
+      ],
+    },
+  ],
+  // Books only: The Captain of Guards (228), her gate, The Soiled Knight
+  // (239), The Queenmaker (247), her capture, and The Princess in the Tower
+  // (266).
+  'arianne-martell': [
+    {
+      episode: 42,
+      chapter: 228,
+      source: 'chapter',
+      value: [dorne.ariDoran228, dorne.ariTyene228],
+    },
+    {
+      episode: 44,
+      chapter: 239,
+      source: 'chapter',
+      value: [
+        dorne.ariArys239,
+        dorne.ariDoran239,
+        dorne.ariMyrcella239,
+        dorne.ariTyene239,
+        dorne.ariAreo239,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'chapter',
+      value: [
+        dorne.ariMyrcella247,
+        dorne.ariArys247,
+        dorne.ariGerold247,
+        dorne.ariAreo247,
+        dorne.ariDoran247,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 266,
+      source: 'chapter',
+      value: [
+        dorne.ariDoran266,
+        dorne.ariMyrcella266,
+        dorne.ariGerold266,
+        dorne.ariArys266,
+        dorne.ariBalon266,
+      ],
+    },
+  ],
+  // Books only: The Queenmaker (247), his gate, and The Princess in the
+  // Tower (266), which tells his blow.
+  'gerold-dayne': [
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'chapter',
+      value: [
+        dorne.gerArianne247,
+        dorne.gerMyrcella247,
+        dorne.gerArys247,
+        dorne.gerAreo247,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 266,
+      source: 'chapter',
+      value: [
+        dorne.gerMyrcella266,
+        dorne.gerArianne266,
+        dorne.gerArys247,
+        dorne.gerAreo266,
       ],
     },
   ],
