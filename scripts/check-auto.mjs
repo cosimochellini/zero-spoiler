@@ -56,6 +56,9 @@ export function pickCheck(load, cores) {
 /** A lock this old with no PID in it was left half written, not being written. */
 const GRACE_MS = 5000
 
+/** How long a live wrapper whose check has ended gets to release the lock. */
+const RELEASE_GRACE_MS = 3000
+
 /** The signals passed on to the check. */
 const SIGNALS = /** @type {const} */ (['SIGINT', 'SIGTERM', 'SIGHUP'])
 
@@ -143,6 +146,28 @@ function isStale(file, holder) {
 }
 
 /**
+ * Whether a lock is left over, giving a wrapper that still runs after its
+ * check ended a grace to release it: it is about to, or its PID was reused.
+ * @param {string} file The lock file.
+ * @param {{ pid: number, groups: number[] }} holder Who holds it.
+ * @returns {Promise<boolean>} Whether to take it over.
+ */
+async function isLeftOver(file, holder) {
+  if (!isStale(file, holder)) {
+    return false
+  }
+  if (holder.pid > 0 && isAlive(holder.pid)) {
+    for (let waited = 0; waited < RELEASE_GRACE_MS; waited += 100) {
+      await setTimeout(100)
+      if (holderOf(file)?.pid !== holder.pid) {
+        return false
+      }
+    }
+  }
+  return true
+}
+
+/**
  * Writes the lock's content to a file of its own first, so no one ever reads
  * it half written.
  * @param {string} file The lock file.
@@ -209,7 +234,7 @@ export async function acquireLock(file, pollMs = 2000) {
     if (!holder) {
       continue
     }
-    if (isStale(file, holder)) {
+    if (await isLeftOver(file, holder)) {
       // ponytail: two waiters that find the same left-over lock can both take
       // over. It needs a check that ended without releasing and two waiters
       // polling in the same instant; a rename-based takeover would close it.

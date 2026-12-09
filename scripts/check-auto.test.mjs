@@ -308,6 +308,31 @@ describe('acquireLock', () => {
     release.release()
   })
 
+  it('gives a live wrapper whose check has ended time to release the lock', async () => {
+    const lock = path.join(folder, 'ending.lock')
+    const dead = spawn(process.execPath, ['-e', ''])
+    await once(dead, 'exit')
+    writeFileSync(lock, `${String(process.pid)} ${String(dead.pid)}`)
+    const waiting = acquireLock(lock, 20)
+    expect(await Promise.race([waiting, setTimeout(500, 'waiting')])).toBe(
+      'waiting',
+    )
+    rmSync(lock)
+    const taken = await waiting
+    expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
+    taken.release()
+  })
+
+  it('takes over from a live wrapper whose check has ended once the grace is over', async () => {
+    const lock = path.join(folder, 'reused.lock')
+    const dead = spawn(process.execPath, ['-e', ''])
+    await once(dead, 'exit')
+    writeFileSync(lock, `${String(process.pid)} ${String(dead.pid)}`)
+    const taken = await acquireLock(lock, 20)
+    expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
+    taken.release()
+  }, 10_000)
+
   it('takes over from a dead holder', async () => {
     const lock = path.join(folder, 'stale.lock')
     const dead = spawn(process.execPath, ['-e', ''])
