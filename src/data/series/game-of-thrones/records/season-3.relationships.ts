@@ -4368,7 +4368,7 @@ const meereen5 = {
     character: 'grey-worm',
     type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
     summary: {
-      en: 'The Unsullied commander. Daario shows Grey Worm how the Second Sons spy for the queen in the city, and together they track down a Son of the Harpy behind a false wall.',
+      en: 'The Unsullied commander. Daario shows Grey Worm how the Second Sons act as spies in the city, and together they track down a Son of the Harpy behind a false wall.',
       it: 'Il comandante degli Immacolati. Daario mostra a Verme Grigio come i Secondi Figli facciano da spie in città, e insieme scovano un Figlio dell’Arpia dietro una parete finta.',
     },
   },
@@ -4496,7 +4496,7 @@ const meereen5 = {
     character: 'daario-naharis',
     type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
     summary: {
-      en: 'The sellsword captain. Daario shows Grey Worm how the Second Sons spy for the queen in the city, and together they track down a Son of the Harpy behind a false wall.',
+      en: 'The sellsword captain. Daario shows Grey Worm how the Second Sons act as spies in the city, and together they track down a Son of the Harpy behind a false wall.',
       it: 'Il capitano mercenario. Daario mostra a Verme Grigio come i Secondi Figli facciano da spie in città, e insieme scovano un Figlio dell’Arpia dietro una parete finta.',
     },
   },
@@ -4504,7 +4504,7 @@ const meereen5 = {
     character: 'barristan-selmy',
     type: { en: 'Rescuer', it: 'Salvatore' },
     summary: {
-      en: 'The queen’s old knight, who comes to Grey Worm’s aid when the Sons of the Harpy ambush the Unsullied patrol. Barristan kills seven of them and dies of a wound from the eighth, whom Grey Worm spears before collapsing.',
+      en: 'The queen’s old knight, who comes to Grey Worm’s aid when the Sons of the Harpy ambush the Unsullied patrol. Barristan kills seven of the attackers and dies of a wound from the eighth, whom Grey Worm spears before collapsing.',
       it: 'Il vecchio cavaliere della regina, che corre in aiuto di Verme Grigio quando i Figli dell’Arpia tendono un’imboscata alla pattuglia degli Immacolati. Barristan ne uccide sette e muore per la ferita inferta dall’ottavo, che Verme Grigio trafigge con la lancia prima di crollare.',
     },
   },

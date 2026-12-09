@@ -1976,6 +1976,22 @@ const meereen = {
       it: 'Uno dei draghi della regina, incatenato sotto la piramide. Davanti a Hizdahr e agli altri nobili, Rhaegal dà fuoco a uno degli uomini, e i draghi divorano l’uomo.',
     },
   },
+  hizBarristan49: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s old knight, killed by the Sons of the Harpy. Hizdahr offered his condolences over the body.',
+      it: 'Il vecchio cavaliere della regina, ucciso dai Figli dell’Arpia. Hizdahr aveva porto le sue condoglianze davanti al corpo.',
+    },
+  },
+  hizRhaegal49: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of the queen’s dragons, chained under the pyramid. Before Hizdahr and the other nobles, Rhaegal set one of the men alight, and the dragons devoured the man.',
+      it: 'Uno dei draghi della regina, incatenato sotto la piramide. Davanti a Hizdahr e agli altri nobili, Rhaegal aveva dato fuoco a uno degli uomini, e i draghi avevano divorato l’uomo.',
+    },
+  },
   hizDaenerys47: {
     character: 'daenerys-targaryen',
     type: { en: 'Betrothed', it: 'Promessa sposa' },
@@ -2871,8 +2887,8 @@ export const season5Relationships = {
       value: [
         meereen.hizDaenerys49,
         meereen.hizDaario49,
-        meereen.hizBarristan45,
-        meereen.hizRhaegal45,
+        meereen.hizBarristan49,
+        meereen.hizRhaegal49,
       ],
     },
   ],

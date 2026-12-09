@@ -28994,7 +28994,7 @@ const meereen5 = {
     type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
     summary: {
       en: 'The commander of her Unsullied. The Sons of the Harpy ambush his patrol in the streets. Badly wounded, Grey Worm spears the man who stabbed Barristan, then collapses.',
-      it: 'Il comandante dei suoi Immacolati. Per le strade i Figli dell’Arpia tendono un’imboscata alla pattuglia di Verme Grigio, che, gravemente ferito, trafigge con la lancia l’uomo che ha colpito Barristan, poi crolla.',
+      it: 'Il comandante dei suoi Immacolati. Per le strade i Figli dell’Arpia tendono un’imboscata alla pattuglia di Verme Grigio. Gravemente ferito, Verme Grigio trafigge con la lancia l’uomo che ha colpito Barristan, poi crolla.',
     },
   },
   daeDaario44: {
@@ -29089,8 +29089,8 @@ const meereen5 = {
     character: 'jorah-mormont',
     type: { en: 'Banished knight', it: 'Cavaliere bandito' },
     summary: {
-      en: 'Her oldest adviser. Tyrion tells her that Jorah is devoted to her but cannot stand at her side, and she banishes Jorah from Meereen again.',
-      it: 'Il suo più vecchio consigliere. Tyrion le dice che Jorah le è devoto ma non può restare al fianco della regina, e lei bandisce di nuovo Jorah da Meereen.',
+      en: 'Her oldest adviser. Tyrion tells her that Jorah is devoted to her but cannot be trusted at her side, and she banishes Jorah from Meereen again.',
+      it: 'Il suo più vecchio consigliere. Tyrion le dice che Jorah le è devoto ma non ci si può fidare di lui al fianco della regina, e lei bandisce di nuovo Jorah da Meereen.',
     },
   },
   daeHizdahr49: {
@@ -29161,7 +29161,7 @@ const meereen5 = {
     character: 'grey-worm',
     type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
     summary: {
-      en: 'The Unsullied commander. Barristan came to Grey Worm’s aid when the Sons of the Harpy ambushed the Unsullied patrol, and killed seven of them. Grey Worm speared the eighth, who had stabbed Barristan.',
+      en: 'The Unsullied commander. When the Sons of the Harpy ambushed the Unsullied patrol, Barristan came to Grey Worm’s aid and killed seven of the attackers. Grey Worm speared the eighth, who had stabbed Barristan.',
       it: 'Il comandante degli Immacolati. Barristan è corso in aiuto di Verme Grigio quando i Figli dell’Arpia hanno teso un’imboscata alla pattuglia degli Immacolati, e ne ha uccisi sette. Verme Grigio ha trafitto con la lancia l’ottavo, che aveva colpito Barristan.',
     },
   },

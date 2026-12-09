@@ -15345,6 +15345,28 @@ describe.each(LOCALES)(
       en: /\b(?:Hizdahr|Harpy|great pit|lesser pits?|Tyrion)\b/u,
       it: /(?:Hizdahr|Arpia|grande fossa|fosse minori|Tyrion)/u,
     }
+
+    it('tells Hizdahr’s scenes in the past once he dies at 49', () => {
+      const offers = { en: /offers his condolences/u, it: /porge le sue/u }[
+        locale
+      ]
+      const offered = { en: /offered his condolences/u, it: /aveva porto/u }[
+        locale
+      ]
+      const sets = { en: /sets one of the men/u, it: /dà fuoco/u }[locale]
+      const set = { en: /set one of the men/u, it: /aveva dato fuoco/u }[locale]
+
+      expect(said('hizdahr-zo-loraq', 'barristan-selmy', ep(48))).toMatch(
+        offers,
+      )
+      expect(said('hizdahr-zo-loraq', 'barristan-selmy', ep(49))).toMatch(
+        offered,
+      )
+      expect(said('hizdahr-zo-loraq', 'rhaegal', ep(48))).toMatch(sets)
+      expect(said('hizdahr-zo-loraq', 'rhaegal', ep(49))).toMatch(set)
+      expect(said('hizdahr-zo-loraq', 'rhaegal', ep(49))).not.toMatch(sets)
+    })
+
     const meereenOwners = [
       'daenerys-targaryen',
       'barristan-selmy',
