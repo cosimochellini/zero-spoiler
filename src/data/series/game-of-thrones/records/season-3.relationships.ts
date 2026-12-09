@@ -3885,8 +3885,8 @@ const winterfell5 = {
     character: 'theon-greyjoy',
     type: { en: 'Ramsay’s servant', it: 'Servo di Ramsay' },
     summary: {
-      en: 'Reek, whom Myranda shows Sansa asleep in a kennel.',
-      it: 'Reek, che Myranda mostra a Sansa mentre dorme in un canile.',
+      en: 'Reek, asleep in a kennel when Myranda shows him to Sansa.',
+      it: 'Reek, che Myranda mostra a Sansa mentre Reek dorme in un canile.',
     },
   },
   myrSansa46: {

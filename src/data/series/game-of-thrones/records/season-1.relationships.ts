@@ -26257,8 +26257,8 @@ const winterfell5 = {
     character: 'roose-bolton',
     type: { en: 'Father-in-law', it: 'Suocero' },
     summary: {
-      en: 'Ramsay’s father, the Warden of the North, who officiates at her wedding to Ramsay. He betrayed her family at the Twins.',
-      it: 'Il padre di Ramsay, Protettore del Nord, che celebra le nozze di Sansa e Ramsay. Ha tradito gli Stark alle Torri Gemelle.',
+      en: 'Ramsay’s father, the Warden of the North, who officiates at her wedding to Ramsay. Roose betrayed her family at the Twins.',
+      it: 'Il padre di Ramsay, Protettore del Nord, che celebra le nozze di Sansa e Ramsay. Roose ha tradito gli Stark alle Torri Gemelle.',
     },
   },
   sanRamsay47: {
@@ -26507,6 +26507,14 @@ const winterfell5 = {
     summary: {
       en: 'Roose Bolton’s son, whom Sansa is to marry. Petyr warns Ramsay not to harm her.',
       it: 'Il figlio di Roose Bolton, che Sansa dovrà sposare. Petyr avverte Ramsay di non farle del male.',
+    },
+  },
+  petRoose46: {
+    character: 'roose-bolton',
+    type: { en: 'Warden of the North', it: 'Protettore del Nord' },
+    summary: {
+      en: 'The Warden of the North, who doubted Petyr’s reasons for turning on the Lannisters and demanded to read every letter Petyr sent to King’s Landing.',
+      it: 'Il Protettore del Nord, che ha dubitato delle ragioni per cui Petyr ha voltato le spalle ai Lannister e ha preteso di leggere ogni lettera che Petyr mandava ad Approdo del Re.',
     },
   },
   petRoose43: {
@@ -27217,8 +27225,8 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Lord Protector', it: 'Lord Protettore' },
     summary: {
-      en: 'The Lord Protector, who grants Nestor and his heirs the Gates of the Moon. Nestor warns him that Yohn Royce is gathering lords to remove Petyr.',
-      it: 'Il Lord Protettore, che concede a Nestor e ai suoi eredi le Porte della Luna. Nestor lo avverte che Yohn Royce sta radunando dei lord per deporlo.',
+      en: 'The Lord Protector, who grants Nestor and his heirs the Gates of the Moon. Nestor warned Petyr that Yohn Royce was gathering lords to remove Petyr.',
+      it: 'Il Lord Protettore, che concede a Nestor e ai suoi eredi le Porte della Luna. Nestor ha avvertito Petyr che Yohn Royce radunava dei lord per deporlo.',
     },
   },
   nesSansa236: {
@@ -39382,7 +39390,7 @@ export const season1Relationships = {
         winterfell5.petLancel46,
         winterfell5.petSansa46,
         winterfell5.petStannis44,
-        winterfell5.petRoose43,
+        winterfell5.petRoose46,
       ],
     },
     {
