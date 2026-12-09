@@ -56,9 +56,10 @@ const WINTERFELL_WALLS: Stroke[] = [
 
 /**
  * Winterfell: the grey keep between its towers, the curtain wall and gate,
- * and the direwolf banner of House Stark hung down the keep, as the castle
- * is dressed for the king in episode 1. Bran I (chapter 2) names the
- * castle and the direwolf as the house's sigil, and nothing inside its
+ * and a banner of House Stark hung down the keep. The direwolf is the
+ * sigil Jon names in "Winter Is Coming" (episode 1) and in Bran I (chapter
+ * 2), drawn whole, as the show has it on Winterfell's tapestries; the
+ * banner on the keep itself is not viewed. Bran I names nothing inside the
  * walls: the godswood waits for Catelyn I (chapter 3). The towers' far
  * faces are hatched; the accent is the wolf.
  */
