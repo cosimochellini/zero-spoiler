@@ -4345,6 +4345,267 @@ const wall5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, Meereen (#1863): Daario, Grey Worm and Missandei in the show
+ * (episodes 41-50). A Feast for Crows has no Meereen chapter: the books tell
+ * this Meereen in A Dance with Dragons, past the stage (#852), so every entry
+ * is `source: 'episode'`, ordered by the chapter its episode adapts for the
+ * scene (the Game of Thrones Wiki's "In the books" lists): 274 (Daenerys I)
+ * for 41 and 42, 283 (Daenerys II) for 44, 295 (Daenerys IV) for 45, 315
+ * (Daenerys VII) for 47, 324 (Daenerys IX) for 49 and 327 (The
+ * Queensguard) for the council of 50.
+ */
+const meereen5 = {
+  daaDaenerys41: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves. Back from Yunkai, he hears her refuse to reopen the fighting pits, and urges her to think again: the pits are where Daario learned to fight.',
+      it: 'La regina che serve. Tornato da Yunkai, la sente rifiutare la riapertura delle fosse da combattimento e la esorta a ripensarci: è nelle fosse che Daario ha imparato a combattere.',
+    },
+  },
+  daaGreyWorm42: {
+    character: 'grey-worm',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The Unsullied commander. Daario shows Grey Worm how the Second Sons act as spies in the city, and together they track down a Son of the Harpy behind a false wall.',
+      it: 'Il comandante degli Immacolati. Daario mostra a Verme Grigio come i Secondi Figli facciano da spie in città, e insieme scovano un Figlio dell’Arpia dietro una parete finta.',
+    },
+  },
+  daaDaenerys44: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves. He tells her the day’s petitioners are waiting, Hizdahr zo Loraq first among them, and promises to guard her while Barristan has the day off.',
+      it: 'La regina che serve. Le annuncia che i supplici del giorno la aspettano, primo fra tutti Hizdahr zo Loraq, e le promette di proteggerla mentre Barristan ha il giorno libero.',
+    },
+  },
+  daaHizdahr44: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Petitioner', it: 'Supplice' },
+    summary: {
+      en: 'A nobleman of Meereen, first among the petitioners Daario announces to the queen. Hizdahr asks her once more to reopen the pits.',
+      it: 'Un nobile di Meereen, il primo dei supplici che Daario annuncia alla regina. Hizdahr le chiede ancora una volta di riaprire le fosse.',
+    },
+  },
+  daaDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves. Over Barristan’s body Daario urges her to pull back to the pyramid and hunt the Sons of the Harpy from there. She rounds up the heads of the great families instead, and at her nod Daario pushes one of the men towards her dragons.',
+      it: 'La regina che serve. Davanti al corpo di Barristan, Daario le consiglia di ritirarsi nella piramide e dare da lì la caccia ai Figli dell’Arpia. Lei invece fa radunare i capi delle grandi famiglie, e a un cenno della regina Daario spinge uno degli uomini verso i draghi.',
+    },
+  },
+  daaBarristan45: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s old knight, who took a day off on Daario’s word that Daario would guard her. The Sons of the Harpy killed Barristan in the streets, and Daario keeps watch over the body with Daenerys.',
+      it: 'Il vecchio cavaliere della regina, che si è preso un giorno libero perché Daario si era impegnato a proteggere la regina. I Figli dell’Arpia hanno ucciso Barristan per le strade, e Daario ne veglia il corpo insieme a Daenerys.',
+    },
+  },
+  daaHizdahr45: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Queen’s betrothed', it: 'Promesso sposo della regina' },
+    summary: {
+      en: 'A nobleman of Meereen, one of the masters Daenerys brings before her dragons. She spares Hizdahr, and chooses him as her husband.',
+      it: 'Un nobile di Meereen, uno dei padroni che Daenerys porta davanti ai suoi draghi. Lei risparmia Hizdahr, e lo sceglie come marito.',
+    },
+  },
+  daaDaenerys47: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves. She refuses to marry Daario instead of Hizdahr. Daario advises her to gather the masters on the day the pits reopen and kill them all; she will not be known as a butcher.',
+      it: 'La regina che serve. Lei rifiuta di sposare Daario al posto di Hizdahr. Daario le consiglia di radunare i padroni il giorno in cui riapriranno le fosse e di ucciderli tutti; lei non vuole passare per una macellaia.',
+    },
+  },
+  daaHizdahr47: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The nobleman the queen is to marry instead of Daario.',
+      it: 'Il nobile che la regina sposerà al posto di Daario.',
+    },
+  },
+  daaDaenerys49: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves. When the Sons of the Harpy attack the great pit, Daario and Jorah get her out of the royal box, and Daario watches her fly away on Drogon.',
+      it: 'La regina che serve. Quando i Figli dell’Arpia attaccano la grande fossa, Daario e Jorah portano la regina via dal palco reale, e Daario la guarda volare via su Drogon.',
+    },
+  },
+  daaHizdahr49: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The nobleman the queen was to marry, whom Daario needles through the first fight at the great pit. The Sons of the Harpy kill Hizdahr there.',
+      it: 'Il nobile che la regina doveva sposare, che Daario punzecchia per tutto il primo scontro nella grande fossa. Lì i Figli dell’Arpia uccidono Hizdahr.',
+    },
+  },
+  daaJorah49: {
+    character: 'jorah-mormont',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'Daenerys’s banished knight. Jorah wins the melee in the great pit, and his thrown spear kills a Son of the Harpy creeping up behind Daario.',
+      it: 'Il cavaliere bandito da Daenerys. Jorah vince la mischia nella grande fossa, e la lancia che scaglia uccide un Figlio dell’Arpia che si avvicina alle spalle di Daario.',
+    },
+  },
+  daaDaenerys50: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen and lover', it: 'Regina e amante' },
+    summary: {
+      en: 'The queen he serves, whom Drogon carried north out of Meereen. Daario rides out with Jorah to find her.',
+      it: 'La regina che serve, che Drogon ha portato a nord, fuori da Meereen. Daario parte con Jorah per ritrovarla.',
+    },
+  },
+  daaJorah50: {
+    character: 'jorah-mormont',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'Daenerys’s banished knight. Daario and Jorah argue over Jorah’s betrayal, then ride out together to look for the queen.',
+      it: 'Il cavaliere bandito da Daenerys. Daario e Jorah discutono del tradimento di Jorah, poi partono insieme a cercare la regina.',
+    },
+  },
+  daaTyrion50: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s new adviser. Daario will not take Tyrion along, and trusts Tyrion and Grey Worm to hold Meereen with Missandei’s help.',
+      it: 'Tyrion Lannister, il nuovo consigliere della regina. Daario non vuole portare Tyrion con sé, e confida che Tyrion e Verme Grigio tengano Meereen con l’aiuto di Missandei.',
+    },
+  },
+  daaGreyWorm50: {
+    character: 'grey-worm',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The Unsullied commander, still recovering from his wounds. Daario turns down Grey Worm’s offer to come: the Unsullied need their commander to hold the city.',
+      it: 'Il comandante degli Immacolati, ancora convalescente. Daario rifiuta di portare con sé Verme Grigio: gli Immacolati hanno bisogno del loro comandante per tenere la città.',
+    },
+  },
+  greDaenerys41: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When the Sons of the Harpy kill one of the Unsullied in a brothel, she orders Grey Worm to find the killers, and has the dead man buried in the Temple of the Graces.',
+      it: 'La regina che serve. Quando i Figli dell’Arpia uccidono uno degli Immacolati in un bordello, ordina a Verme Grigio di trovare gli assassini, e fa seppellire il morto nel Tempio delle Grazie.',
+    },
+  },
+  greDaario42: {
+    character: 'daario-naharis',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The sellsword captain. Daario shows Grey Worm how the Second Sons act as spies in the city, and together they track down a Son of the Harpy behind a false wall.',
+      it: 'Il capitano mercenario. Daario mostra a Verme Grigio come i Secondi Figli facciano da spie in città, e insieme scovano un Figlio dell’Arpia dietro una parete finta.',
+    },
+  },
+  greBarristan44: {
+    character: 'barristan-selmy',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'The queen’s old knight, who comes to Grey Worm’s aid when the Sons of the Harpy ambush the Unsullied patrol. Barristan kills seven of the attackers and dies of a wound from the eighth, whom Grey Worm spears before collapsing.',
+      it: 'Il vecchio cavaliere della regina, che corre in aiuto di Verme Grigio quando i Figli dell’Arpia tendono un’imboscata alla pattuglia degli Immacolati. Barristan ne uccide sette e muore per la ferita inferta dall’ottavo, che Verme Grigio trafigge con la lancia prima di crollare.',
+    },
+  },
+  greMissandei45: {
+    character: 'missandei',
+    type: { en: 'Beloved', it: 'Amata' },
+    summary: {
+      en: 'Daenerys’s interpreter, who watches over him while he lies wounded. When he wakes, Grey Worm tells Missandei he was afraid only of never seeing her again, and she kisses him.',
+      it: 'L’interprete di Daenerys, che veglia su di lui mentre è ferito. Quando si sveglia, Verme Grigio confessa a Missandei di aver avuto paura soltanto di non rivederla più, e lei lo bacia.',
+    },
+  },
+  greBarristan45: {
+    character: 'barristan-selmy',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'The queen’s old knight, who came to the aid of the Unsullied patrol when the Sons of the Harpy ambushed it. When Missandei tells Grey Worm that Barristan did not survive, Grey Worm feels he has failed the old knight.',
+      it: 'Il vecchio cavaliere della regina, accorso in aiuto della pattuglia degli Immacolati assalita dai Figli dell’Arpia. Quando Missandei dice a Verme Grigio che Barristan non è sopravvissuto, Verme Grigio sente di aver deluso il vecchio cavaliere.',
+    },
+  },
+  greDaenerys50: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. Drogon carried her out of Meereen, and Grey Worm stays behind to keep order in the city with the Unsullied.',
+      it: 'La regina che serve. Drogon l’ha portata via da Meereen, e Verme Grigio resta a mantenere l’ordine in città con gli Immacolati.',
+    },
+  },
+  greDaario50: {
+    character: 'daario-naharis',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The sellsword captain, who rides out with Jorah to find the queen. Daario turns down Grey Worm’s offer to come: the Unsullied need their commander to hold the city.',
+      it: 'Il capitano mercenario, che parte con Jorah per ritrovare la regina. Daario rifiuta di portare con sé Verme Grigio: gli Immacolati hanno bisogno del loro comandante per tenere la città.',
+    },
+  },
+  greTyrion50: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, left to hold Meereen with Grey Worm, helped by Missandei, while Daenerys is gone.',
+      it: 'Tyrion Lannister, il consigliere della regina, a cui resta il compito di tenere Meereen con Verme Grigio, aiutati da Missandei, mentre Daenerys è lontana.',
+    },
+  },
+  greJorah50: {
+    character: 'jorah-mormont',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The knight who taught him words of the Common Tongue, banished by Daenerys. Jorah rides out with Daario to find the queen.',
+      it: 'Il cavaliere che gli ha insegnato alcune parole della lingua comune, bandito da Daenerys. Jorah parte con Daario per ritrovare la regina.',
+    },
+  },
+  misGreyWorm45: {
+    character: 'grey-worm',
+    type: { en: 'Beloved', it: 'Amato' },
+    summary: {
+      en: 'The Unsullied commander, wounded by the Sons of the Harpy. Missandei watches over him, and when he wakes he tells her he was afraid only of never seeing her again. She kisses him.',
+      it: 'Il comandante degli Immacolati, ferito dai Figli dell’Arpia. Missandei veglia su di lui, e quando si sveglia lui le confessa di aver avuto paura soltanto di non rivederla più. Lei lo bacia.',
+    },
+  },
+  misDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. Daenerys asks her whether to reopen the pits. Missandei answers that the queen has sometimes taken advice and sometimes overruled it.',
+      it: 'La regina che serve. Daenerys le chiede se riaprire le fosse. Missandei risponde che la regina a volte ha seguito i consigli e a volte li ha respinti.',
+    },
+  },
+  misDaenerys49: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen she serves. Surrounded in the great pit, Daenerys takes Missandei’s hand, then climbs onto Drogon and flies away.',
+      it: 'La regina che serve. Accerchiata nella grande fossa, Daenerys prende la mano di Missandei, poi sale su Drogon e vola via.',
+    },
+  },
+  misTyrion49: {
+    character: 'tyrion-lannister',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s new adviser, who gets Missandei out of the royal box when the Sons of the Harpy attack.',
+      it: 'Tyrion Lannister, il nuovo consigliere della regina, che porta Missandei via dal palco reale quando attaccano i Figli dell’Arpia.',
+    },
+  },
+  misDaario50: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword captain', it: 'Capitano mercenario' },
+    summary: {
+      en: 'The sellsword captain, who rides out with Jorah to find the queen, trusting Tyrion and Grey Worm to hold Meereen with Missandei’s help.',
+      it: 'Il capitano mercenario, che parte con Jorah per ritrovare la regina, sicuro che Tyrion e Verme Grigio terranno Meereen con l’aiuto di Missandei.',
+    },
+  },
+  misTyrion50: {
+    character: 'tyrion-lannister',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, who saved Missandei at the great pit. Tyrion is left to hold Meereen with Grey Worm, helped by Missandei, while Daenerys is gone.',
+      it: 'Tyrion Lannister, il consigliere della regina, che ha salvato Missandei nella grande fossa. A Tyrion resta il compito di tenere Meereen con Verme Grigio, aiutati da Missandei, mentre Daenerys è lontana.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -4438,6 +4699,44 @@ export const season3Relationships = {
         essos.misKraznys,
       ],
     },
+    // Stage 5 (#1863), the show: "Kill the Boy" (45), "The Dance of Dragons"
+    // (49) and "Mother's Mercy" (50). Chapters only order these entries
+    // (see `meereen5`).
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen5.misGreyWorm45,
+        meereen5.misDaenerys45,
+        essos.misDaario,
+        essos.misMero,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 324,
+      source: 'episode',
+      value: [
+        meereen5.misDaenerys49,
+        meereen5.misTyrion49,
+        meereen5.misGreyWorm45,
+        essos.misDaario,
+        essos.misMero,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 327,
+      source: 'episode',
+      value: [
+        meereen5.misDaario50,
+        meereen5.misTyrion50,
+        meereen5.misDaenerys49,
+        meereen5.misGreyWorm45,
+        essos.misMero,
+      ],
+    },
   ],
   // Books only: Daenerys II and III (chapters 167 and 171), told at his
   // gate, where he dies.
@@ -4517,6 +4816,67 @@ export const season3Relationships = {
       chapter: 201,
       source: 'chapter',
       value: [essos4.greDaenerys201, essos4.greDaario201, essos4.greJorah201],
+    },
+    // Stage 5 (#1863), the show: "The Wars To Come" (41) to "Kill the Boy"
+    // (45), and "Mother's Mercy" (50). Chapters only order these entries
+    // (see `meereen5`).
+    {
+      episode: 41,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.greDaenerys41,
+        essos4.greMissandei38,
+        essos4.greJorah38,
+        essos4.greDaario31,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.greDaario42,
+        meereen5.greDaenerys41,
+        essos4.greMissandei38,
+        essos4.greJorah38,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 283,
+      source: 'episode',
+      value: [
+        meereen5.greBarristan44,
+        meereen5.greDaenerys41,
+        meereen5.greDaario42,
+        essos4.greMissandei38,
+        essos4.greJorah38,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen5.greMissandei45,
+        meereen5.greBarristan45,
+        meereen5.greDaenerys41,
+        meereen5.greDaario42,
+        essos4.greJorah38,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 327,
+      source: 'episode',
+      value: [
+        meereen5.greDaario50,
+        meereen5.greTyrion50,
+        meereen5.greDaenerys50,
+        meereen5.greJorah50,
+        meereen5.greMissandei45,
+      ],
     },
   ],
   // The show keeps the gold and gives Drogon no name in this stage; the
@@ -4649,6 +5009,83 @@ export const season3Relationships = {
         essos4.daaJorah215,
         essos4.daaGreyWorm201,
         essos.daaPrendahl,
+      ],
+    },
+    // Stage 5 (#1863), the show: "The Wars To Come" (41) to "Mother's
+    // Mercy" (50). Chapters only order these entries (see `meereen5`).
+    {
+      episode: 41,
+      chapter: 274,
+      source: 'episode',
+      value: [meereen5.daaDaenerys41, essos4.daaJorah38, essos4.daaGreyWorm31],
+    },
+    {
+      episode: 42,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.daaGreyWorm42,
+        meereen5.daaDaenerys41,
+        essos4.daaJorah38,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 283,
+      source: 'episode',
+      value: [
+        meereen5.daaDaenerys44,
+        meereen5.daaHizdahr44,
+        meereen5.daaGreyWorm42,
+        essos4.daaJorah38,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen5.daaDaenerys45,
+        meereen5.daaBarristan45,
+        meereen5.daaHizdahr45,
+        meereen5.daaGreyWorm42,
+        essos4.daaJorah38,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 315,
+      source: 'episode',
+      value: [
+        meereen5.daaDaenerys47,
+        meereen5.daaHizdahr47,
+        meereen5.daaBarristan45,
+        meereen5.daaGreyWorm42,
+        essos4.daaJorah38,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 324,
+      source: 'episode',
+      value: [
+        meereen5.daaDaenerys49,
+        meereen5.daaHizdahr49,
+        meereen5.daaJorah49,
+        meereen5.daaBarristan45,
+        meereen5.daaGreyWorm42,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 327,
+      source: 'episode',
+      value: [
+        meereen5.daaDaenerys50,
+        meereen5.daaJorah50,
+        meereen5.daaTyrion50,
+        meereen5.daaGreyWorm50,
+        meereen5.daaHizdahr49,
       ],
     },
   ],
