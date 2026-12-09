@@ -26115,8 +26115,16 @@ const road5 = {
     character: 'varys',
     type: { en: 'Ally', it: 'Alleato' },
     summary: {
-      en: 'The eunuch who smuggled Tyrion to Pentos in a crate. Varys tells Tyrion that Varys and Illyrio worked in secret to bring House Targaryen back, and asks Tyrion to come with him to Meereen to meet Daenerys. Tyrion agrees.',
-      it: 'L’eunuco che ha portato Tyrion di nascosto a Pentos dentro una cassa. Varys rivela a Tyrion di aver lavorato in segreto con Illyrio per riportare al potere Casa Targaryen, e propone a Tyrion di andare con lui a Meereen a conoscere Daenerys. Tyrion accetta.',
+      en: 'The eunuch who smuggled Tyrion to Pentos in a crate. Varys tells Tyrion that Varys and Illyrio worked in secret to bring House Targaryen back, and asks Tyrion to come with Varys to Meereen to meet Daenerys. Tyrion agrees.',
+      it: 'L’eunuco che ha portato Tyrion di nascosto a Pentos dentro una cassa. Varys rivela a Tyrion di aver lavorato in segreto con Illyrio per riportare al potere Casa Targaryen, e propone a Tyrion di andare con Varys a Meereen a conoscere Daenerys. Tyrion accetta.',
+    },
+  },
+  tyrDaenerys43: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The queen in Meereen whom Varys would put on the Iron Throne. Tyrion set out with Varys to meet her.',
+      it: 'La regina di Meereen che Varys vorrebbe sul Trono di Spade. Tyrion era partito con Varys per andare da lei.',
     },
   },
   tyrDaenerys41: {
@@ -26163,8 +26171,8 @@ const road5 = {
     character: 'jorah-mormont',
     type: { en: 'Captor', it: 'Rapitore' },
     summary: {
-      en: 'Jorah Mormont, who takes Tyrion out of Volantis in a stolen boat. From the bear on Jorah’s armour Tyrion works out who his captor is, and that the queen is Daenerys, who must have banished Jorah for spying on her. Tyrion laughs that the kidnapping is pointless, since Tyrion was already going to her, and Jorah strikes Tyrion.',
-      it: 'Jorah Mormont, che porta Tyrion via da Volantis su una barca rubata. Dall’orso sull’armatura Tyrion capisce chi è il suo rapitore, e che la regina è Daenerys, che deve aver bandito Jorah perché la spiava. Tyrion ride del rapimento, inutile perché Tyrion stava già andando da lei, e Jorah colpisce Tyrion.',
+      en: 'Jorah Mormont, who takes Tyrion out of Volantis in a stolen boat. From the bear on Jorah’s armour Tyrion works out who Jorah is, and that Daenerys must have banished Jorah for spying on her. Jorah admits that the queen he is taking Tyrion to is Daenerys. Tyrion laughs that the kidnapping is pointless, since Tyrion was already going to her, and Jorah strikes Tyrion.',
+      it: 'Jorah Mormont, che porta Tyrion via da Volantis su una barca rubata. Dall’orso sull’armatura Tyrion capisce chi è Jorah, e che Daenerys deve aver bandito Jorah perché la spiava. Jorah ammette che la regina da cui porta Tyrion è Daenerys. Tyrion ride del rapimento, inutile perché Tyrion stava già andando da lei, e Jorah colpisce Tyrion.',
     },
   },
   tyrJorah45: {
@@ -26252,7 +26260,7 @@ const road5 = {
     type: { en: 'Interpreter', it: 'Interprete' },
     summary: {
       en: 'The queen’s interpreter, whom Tyrion gets out of the royal box when the Sons of the Harpy attack the great pit.',
-      it: 'L’interprete della regina, che Tyrion porta via dal palco reale quando i Figli dell’Arpia attaccano la grande fossa.',
+      it: 'L’interprete della regina. Tyrion porta Missandei via dal palco reale quando i Figli dell’Arpia attaccano la grande fossa.',
     },
   },
   tyrDaario49: {
@@ -26333,7 +26341,7 @@ const road5 = {
     type: { en: 'Accuser', it: 'Accusatore' },
     summary: {
       en: 'Daenerys’s other knight, who confronted Jorah with Robert’s pardon. In Meereen Barristan died fighting the Sons of the Harpy.',
-      it: 'L’altro cavaliere di Daenerys, che ha messo Jorah davanti al perdono di Robert. A Meereen Barristan è morto combattendo i Figli dell’Arpia.',
+      it: 'L’altro cavaliere di Daenerys. Barristan ha messo Jorah davanti al perdono di Robert. A Meereen Barristan è morto combattendo i Figli dell’Arpia.',
     },
   },
   jorTyrion45: {
@@ -26356,8 +26364,8 @@ const road5 = {
     character: 'jeor-mormont',
     type: { en: 'Father', it: 'Padre' },
     summary: {
-      en: 'His father, the Lord Commander of the Night’s Watch. Tyrion, who met Jeor at the Wall, tells Jorah that Jeor was killed by sworn brothers in a mutiny beyond the Wall.',
-      it: 'Suo padre, lord comandante dei Guardiani della notte. Tyrion, che ha conosciuto Jeor alla Barriera, racconta a Jorah che Jeor è stato ucciso dai confratelli in un ammutinamento oltre la Barriera.',
+      en: 'His father, who was Lord Commander of the Night’s Watch. Tyrion, who met Jeor at the Wall, tells Jorah that Jeor was killed by sworn brothers in a mutiny beyond the Wall.',
+      it: 'Suo padre, che era lord comandante dei Guardiani della notte. Tyrion, che ha conosciuto Jeor alla Barriera, racconta a Jorah che Jeor è stato ucciso dai confratelli in un ammutinamento oltre la Barriera.',
     },
   },
   jorDaenerys46: {
@@ -26373,7 +26381,7 @@ const road5 = {
     type: { en: 'Queen who banished him', it: 'Regina che lo ha bandito' },
     summary: {
       en: 'The queen who banished him. Jorah fights before her in a lesser pit and wins, but when he shows his face she orders him taken away. Jorah offers her a gift: Tyrion Lannister.',
-      it: 'La regina che lo ha bandito. Jorah combatte e vince davanti a lei in una fossa minore, ma quando si mostra lei ordina di portarlo via. Jorah le offre un dono: Tyrion Lannister.',
+      it: 'La regina che lo ha bandito. Jorah combatte e vince davanti a lei in una fossa minore, ma quando Jorah si mostra, la regina ordina di portarlo via. Jorah le offre un dono: Tyrion Lannister.',
     },
   },
   jorTyrion47: {
@@ -26437,7 +26445,7 @@ const road5 = {
     type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
     summary: {
       en: 'Tyrion Lannister, the queen’s adviser, who stays to help run Meereen while Jorah and Daario search for her.',
-      it: 'Tyrion Lannister, consigliere della regina, che resta ad aiutare a governare Meereen mentre Jorah e Daario la cercano.',
+      it: 'Tyrion Lannister, consigliere della regina. Tyrion resta ad aiutare a governare Meereen mentre Jorah e Daario la cercano.',
     },
   },
   jorGreyWorm50: {
@@ -26461,8 +26469,16 @@ const road5 = {
     character: 'illyrio-mopatis',
     type: { en: 'Fellow conspirator', it: 'Complice' },
     summary: {
-      en: 'The magister of Pentos. Varys tells Tyrion that Varys and Illyrio worked in secret to bring House Targaryen back, and that their mistakes have left them both in Pentos.',
-      it: 'Il magistro di Pentos. Varys rivela a Tyrion di aver lavorato in segreto con Illyrio per riportare al potere Casa Targaryen, e che i loro errori li hanno lasciati entrambi a Pentos.',
+      en: 'The magister of Pentos. Varys tells Tyrion that Varys and Illyrio worked in secret to bring House Targaryen back, and that their mistakes left them both in Pentos.',
+      it: 'Il magistro di Pentos. Varys rivela a Tyrion di aver lavorato in segreto con Illyrio per riportare al potere Casa Targaryen, e che i loro errori li avevano lasciati entrambi a Pentos.',
+    },
+  },
+  varDaenerys43: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The queen in Meereen, whom Varys would put on the Iron Throne. Varys set out to take Tyrion to her.',
+      it: 'La regina di Meereen, che Varys vorrebbe sul Trono di Spade. Varys era partito per portarle Tyrion.',
     },
   },
   varDaenerys41: {
@@ -26494,7 +26510,7 @@ const road5 = {
     type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
     summary: {
       en: 'The dwarf Varys lost sight of in Volantis. Varys finds Tyrion in Meereen, now helping to rule the queen’s city, and offers to help Tyrion run it.',
-      it: 'Il nano che Varys ha perso di vista a Volantis. Varys raggiunge Tyrion a Meereen, dove ora aiuta a governare la città della regina, e si offre di aiutare Tyrion a guidarla.',
+      it: 'Il nano che Varys ha perso di vista a Volantis. Varys raggiunge Tyrion a Meereen, dove ora Tyrion aiuta a governare la città della regina, e si offre di aiutare Tyrion a guidarla.',
     },
   },
   varDaenerys50: {
@@ -37314,7 +37330,7 @@ export const season1Relationships = {
       value: [
         road5.tyrJorah43,
         road5.tyrVarys43,
-        road5.tyrDaenerys41,
+        road5.tyrDaenerys43,
         road5.tyrCersei42,
         kingsLanding4.tyrJaimeFrees,
       ],
@@ -37325,7 +37341,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         road5.tyrJorah44,
-        road5.tyrDaenerys41,
+        road5.tyrDaenerys43,
         road5.tyrVarys43,
         road5.tyrCersei42,
         kingsLanding4.tyrJaimeFrees,
@@ -37337,7 +37353,7 @@ export const season1Relationships = {
       source: 'episode',
       value: [
         road5.tyrJorah45,
-        road5.tyrDaenerys41,
+        road5.tyrDaenerys43,
         road5.tyrVarys43,
         road5.tyrCersei42,
         kingsLanding4.tyrJaimeFrees,
@@ -40420,7 +40436,7 @@ export const season1Relationships = {
       value: [
         road5.varTyrion43,
         road5.varIllyrio41,
-        road5.varDaenerys41,
+        road5.varDaenerys43,
         kingsLanding4.varJaimeEscape,
         kingsLanding4.varTywinKilled,
       ],
