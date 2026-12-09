@@ -203,6 +203,7 @@ export function plant(base: SeriesArchive, source: Source): Planted {
         fruits: filed(all.fruits, twin.fruit),
         getFruit: lookup('fruit', all.getFruit),
         fruitFormOf: (entity) => all.fruitFormOf(real(entity)),
+        fruitLogOf: (entity) => all.fruitLogOf(real(entity)),
         fruitsOfForm: (form) =>
           all.fruitFormOf(real(twin.fruit)) === form ?
             filed(all.fruitsOfForm(form), twin.fruit)
