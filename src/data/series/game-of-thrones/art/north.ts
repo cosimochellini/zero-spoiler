@@ -717,7 +717,7 @@ const SILVER_BALANCE: Stroke[] = [
   { d: 'M30 72 L130 46' },
   { d: circle(80, 59, 4), role: 'soft' },
   { d: 'M80 55 V44' },
-  { d: 'M32 72 L18 100 M32 72 L50 100', role: 'soft' },
+  { d: 'M34 71 L18 100 M34 71 L50 100', role: 'soft' },
   { d: ellipse(34, 100, 16, 4) },
   { d: 'M18 100 Q34 118 50 100' },
   {

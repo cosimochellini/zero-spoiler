@@ -6,13 +6,7 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, SEA, shadow } from '~/lib/svg/primitives'
 
-/**
- * Marillion: a round-backed lute lying aslant, its rose, neck and bent-back
- * pegbox, for the singer at the inn who sings for Catelyn and follows her
- * for a song, in episode 4 and in Catelyn V (chapter 29). The book gives
- * him a woodharp; the show is the reference (owner). The back's far side
- * is hatched; the accent is the rose.
- */
+/** The lute's round back, rose, neck and pegbox, shared by its stages. */
 const LUTE_BODY: Stroke[] = [
   {
     d: 'M34 148 Q16 132 28 110 Q44 86 70 92 Q86 102 80 124 Q72 146 50 152 Q40 154 34 148 Z',
@@ -27,6 +21,13 @@ const LUTE_BACK: Stroke[] = [
   { d: 'M42 132 L54 140', role: 'soft' },
   { d: 'M78 112 l6 -3 M74 124 l6 -3 M66 136 l6 -3', role: 'ambient' },
 ]
+/**
+ * Marillion: a round-backed lute lying aslant, its rose, neck and bent-back
+ * pegbox, for the singer at the inn who sings for Catelyn and follows her
+ * for a song, in episode 4 and in Catelyn V (chapter 29). The book gives
+ * him a woodharp; the show is the reference (owner). The back's far side
+ * is hatched; the accent is the rose.
+ */
 const LUTE: Stroke[] = [
   ...LUTE_BODY,
   { d: 'M46 132 L119 54 M50 136 L121 57', role: 'soft' },
@@ -62,24 +63,36 @@ const LUTE_SILENT: Stroke[] = [
 ]
 
 /**
- * Lothor Brune: a heavy iron key lying on the floor, its round bow, collar,
- * shank and bit, for the knight in Petyr Baelish's service whom Sansa asks
- * to lock young Lord Robert in his own room at night, in Sansa I of A Feast
- * for Crows (chapter 236). The books' alone, as his record is. The key is
- * drawn by eye: the page tells the lock, not the key. The shank's
- * underside is hatched; the accent is the bit.
+ * Lothor Brune: a plain breastplate without a device, dented on its
+ * breast and scraped, standing on the floor with his knife lying before
+ * it. The freerider's "dented plate without device" is the armour of
+ * Joffrey's name-day tourney in Sansa I of A Clash of Kings (chapter 76),
+ * his "drab armor" that of the Hand's tourney in Sansa II (chapter 30); the
+ * knife is the one he cuts Marillion with when he drives the singer away
+ * from Sansa in Sansa VI of A Storm of Swords (chapter 212). The books'
+ * alone, as his record is. The plate's far side is hatched; the accent is
+ * the dent.
  */
-const ROBERTS_KEY: Stroke[] = [
-  { d: circle(42, 120, 16) },
-  {
-    d: 'M32 110 A12 12 0 0 1 54 116 M30 131 A12 12 0 0 0 46 133',
-    role: 'soft',
-  },
-  { d: 'M58 112 V128 M64 112 V128' },
-  { d: 'M64 117 H126 M64 123 H126 M126 117 V123' },
-  { d: 'M106 123 V140 H124 V134 H117 V129 H126 V123', role: 'accent' },
-  { d: 'M70 126 l4 -3 M84 126 l4 -3 M98 126 l4 -3', role: 'ambient' },
-  shadow(80, 152, 56),
+const PLAIN_PLATE: Stroke[] = [
+  ...moved(
+    [
+      {
+        d: 'M58 44 Q78 54 98 44 L116 50 Q104 62 108 80 Q118 106 110 132 Q78 144 46 132 Q38 106 48 80 Q52 62 40 50 Z',
+      },
+      { d: 'M44 54 Q55 62 51 78 M112 54 Q101 62 105 78', role: 'soft' },
+      { d: 'M60 49 Q78 60 96 49', role: 'soft' },
+      { d: 'M76 57 Q80 96 76 138', role: 'soft' },
+      { d: 'M48 122 Q78 134 108 122', role: 'soft' },
+      { d: 'M102 92 l6 -4 M104 106 l6 -4 M102 120 l6 -4', role: 'ambient' },
+      { d: 'M86 78 Q88 90 98 96 M90 82 l3 -2 M92 88 l3 -2', role: 'accent' },
+      { d: 'M54 112 L64 104', role: 'soft' },
+    ],
+    'translate(0 10)',
+  ),
+  { d: 'M96 152 L134 146 Q140 147 136 150 L96 156 Z' },
+  { d: 'M95 149 L97 159' },
+  { d: 'M78 157 L95 154', role: 'soft' },
+  { d: 'M8 158 H152', role: 'ambient', dashed: true },
 ]
 
 /**
@@ -367,17 +380,20 @@ export const VALE_DRAWINGS = {
   // #1757: the fourth stage's Eyrie cast.
   'oswell-kettleblack': OAR,
   // #1846: the fifth stage's Eyrie knight, drawn by #1854.
-  'lothor-brune': ROBERTS_KEY,
+  'lothor-brune': PLAIN_PLATE,
 } satisfies Drawings
 
 /** The Vale cast drawn again later in the story. */
 export const valeRedrawn: Redrawings = {
   'marillion': [
     // The lute laid flat, its strings snapped: in Alayne I of A Feast for
-    // Crows (chapter 249) Sansa tells Lord Robert, on Petyr's word, that
-    // the singer is dead, gone out of his sky cell. The books' alone (the
-    // show's Marillion has no part after season 1); episode 43 only orders
-    // it (#1854).
+    // Crows (chapter 249) Sansa assures Lord Robert that the singer is
+    // dead, though she has not seen the body, and Robert says he still
+    // hears him singing at night (A Wiki of Ice and Fire, Chapter 23). The
+    // end rests on Petyr's word, as his status step does; "walking from
+    // the sky cells" is the wiki's Marillion page's paraphrase. The books'
+    // alone (the show's Marillion has no part after season 1); episode 43
+    // only orders it (#1854).
     { episode: 43, chapter: 249, source: 'chapter', value: LUTE_SILENT },
   ],
   'willis-wode': [

@@ -5,6 +5,7 @@ import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { circle } from '~/lib/svg/primitives'
 import { recordIn, sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
@@ -582,16 +583,21 @@ describe('the new records’ drawings', () => {
 /**
  * The stages the group's drawing child adds (#1854), by hand: `stage` is
  * the index among the record's stages, `previous` the drawing a reader of
- * that unit sees just before it. Marillion's end in the sky cells is the
- * books' alone, so the show never draws it.
+ * that unit sees just before it (read from the art module), and `strokes`
+ * and `accent` facts of the stage pinned by hand: how many strokes it has
+ * and the path of its one accent stroke. Marillion's end in the sky cells
+ * is the books' alone, so the show never draws it; it keeps the rose, now
+ * laid flat with the lute.
  */
 const STAGES: {
+  accent: string
   chapter: number
   episode: number
   id: keyof typeof DRAWINGS
   previous: Partial<Record<Unit, unknown>>
   source?: Unit
   stage: number
+  strokes: number
 }[] = [
   {
     id: 'marillion',
@@ -600,6 +606,10 @@ const STAGES: {
     source: 'chapter',
     stage: 0,
     previous: { chapter: DRAWINGS.marillion },
+    // The lute's body, its two snapped strings, its bridge and back, and
+    // the ground; the accent is the rose.
+    strokes: 10,
+    accent: circle(54, 122, 7),
   },
 ]
 
@@ -639,6 +649,8 @@ describe.each(
       const stage = REDRAWINGS[id]?.[index]
       const before = previous[unit]
 
+      expect(stage?.value).not.toStrictEqual(before)
+
       expect(stage?.episode).toBe(episode)
       expect(stage?.chapter).toBe(chapter)
       // The row's medium is the one the engine reads for this stage.
@@ -653,6 +665,19 @@ describe.each(
     })
   },
 )
+
+describe('the stages’ looks, pinned by hand', () => {
+  it.each(STAGES)(
+    'draws $id’s stage $stage in $strokes strokes around its accent',
+    ({ id, stage: index, strokes, accent }) => {
+      const value = REDRAWINGS[id]?.[index]?.value ?? []
+      const accents = value.filter(({ role }) => role === 'accent')
+
+      expect(value).toHaveLength(strokes)
+      expect(accents.map(({ d }) => d)).toStrictEqual([accent])
+    },
+  )
+})
 
 describe('Marillion’s end', () => {
   it.each([EDGE.episode, endOf('episode')])(

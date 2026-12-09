@@ -171,20 +171,24 @@ First drawings:
   The balance is a composition: neither medium shows a weighing. Her show
   pregnancy (45) and the books' tarts and pink lace are one medium's each, and
   not drawn.
-- Lothor Brune (`art/vale.ts`, books only): a heavy iron key lying on the floor,
-  for the knight Sansa asks to lock young Lord Robert in his room, in Sansa I
-  (236), his gate (A Wiki of Ice and Fire, Lothor Brune). The page tells the
-  lock, not the key. His byname "Apple-Eater" (Sansa VIII of A Clash of
-  Kings, 139) is left out: an apple reads as a pun on it and as House Fossoway's
-  sigil.
+- Lothor Brune (`art/vale.ts`, books only): a plain breastplate without a
+  device, dented and scraped, with his knife lying before it. A Wiki of Ice and
+  Fire's Lothor Brune page gives him "dented plate without device" (Sansa I of A
+  Clash of Kings, 76), "drab armor" (Sansa II, 30) and a knife (Sansa VI of A
+  Storm of Swords, 212, where he wounds Marillion with it), all before his gate
+  (236). His sword is cited to 249, after it, and is not drawn. His byname
+  "Apple-Eater" (Sansa VIII of A Clash of Kings, 139) is left out: an apple
+  reads as a pun on it and as House Fossoway's sigil.
 
 Stage:
 
 - Marillion (`art/vale.ts`), 43 / 249, `source: 'chapter'`: the same lute laid
-  flat, its strings snapped, for his death in the sky cells that Sansa reports
-  on Petyr's word in Alayne I (249; A Wiki of Ice and Fire, Marillion). Episode
-  43 only orders it. His blinding and lost fingers (Sansa I, 236) are states of
-  the body and not drawn.
+  flat, its strings snapped, for his death in the sky cells. In Alayne I (249)
+  Sansa assures Robert that the singer is dead, though she has not seen the
+  body, and Robert still hears him singing (A Wiki of Ice and Fire, Chapter 23):
+  the end rests on Petyr's word, as the status step does. Episode 43 only orders
+  it. His blinding and lost fingers (Sansa I, 236) are states of the body and
+  not drawn.
 
 Checked, with no stage:
 
