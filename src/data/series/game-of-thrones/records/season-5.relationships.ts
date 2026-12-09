@@ -2346,6 +2346,22 @@ const riverlands = {
       it: 'Il cavaliere Frey che ogni mattina mette un cappio al collo di Edmure, minacciando di impiccare Edmure se Delta delle Acque non si arrende. Brynden ha capito da tempo che la minaccia è vuota.',
     },
   },
+  davRyman264: {
+    character: 'ryman-frey',
+    type: { en: 'Troublesome ally', it: 'Alleato molesto' },
+    summary: {
+      en: 'The Frey knight who tied a noose round Edmure’s neck every morning, threatening to hang Edmure unless Riverrun yielded, until Jaime sent Ryman back to the Twins.',
+      it: 'Il cavaliere Frey che ogni mattina metteva un cappio al collo di Edmure, minacciando di impiccare Edmure se Delta delle Acque non si arrendeva, finché Jaime non ha rimandato Ryman alle Torri Gemelle.',
+    },
+  },
+  davEdmure264: {
+    character: 'edmure-tully',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Lord Hoster’s son, held in the Frey camp until Jaime had the noose cut from Edmure’s neck. Daven told Jaime that Roslin is with child, and fond of Edmure.',
+      it: 'Il figlio di lord Hoster, prigioniero nel campo dei Frey finché Jaime non ha fatto togliere il cappio dal collo di Edmure. Daven ha raccontato a Jaime che Roslin aspetta un figlio e si è affezionata a Edmure.',
+    },
+  },
   davEmmon259: {
     character: 'emmon-frey',
     type: { en: 'Riverrun’s new lord', it: 'Nuovo lord di Delta delle Acque' },
@@ -3534,6 +3550,18 @@ export const season5Relationships = {
         riverlands.davEmmon259,
         riverlands.davBrynden259,
         riverlands.davEdmure259,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 264,
+      source: 'chapter',
+      value: [
+        riverlands.davJaime259,
+        riverlands.davRyman264,
+        riverlands.davEmmon259,
+        riverlands.davBrynden259,
+        riverlands.davEdmure264,
       ],
     },
     {

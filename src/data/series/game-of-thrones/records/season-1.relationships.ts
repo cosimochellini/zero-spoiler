@@ -31138,7 +31138,7 @@ const riverlands5 = {
     type: { en: 'Visitor', it: 'Visitatrice' },
     summary: {
       en: 'The woman who brings Gendry food at the forge and remarks on the likeness to King Robert. When riders come, she draws her sword to defend the inn, kills Rorge, and is mauled by Biter.',
-      it: 'La donna che porta da mangiare a Gendry alla forgia e nota la somiglianza con re Robert. Quando arrivano dei cavalieri, sguaina la spada per difendere la locanda, uccide Rorge e viene sfigurata da Mordente.',
+      it: 'La donna che porta da mangiare a Gendry alla forgia e nota la somiglianza con re Robert. Quando arrivano dei cavalieri, Brienne sguaina la spada per difendere la locanda, uccide Rorge e viene sfigurata da Mordente.',
     },
   },
   genRorge263: {
@@ -31256,6 +31256,14 @@ const riverlands5 = {
     summary: {
       en: 'Lord Walder’s heir, who ties a noose round Edmure’s neck each morning before Riverrun, threatening to hang Edmure unless the castle yields.',
       it: 'L’erede di lord Walder, che ogni mattina davanti a Delta delle Acque mette un cappio al collo di Edmure, minacciando di impiccare Edmure se il castello non si arrende.',
+    },
+  },
+  edBrynden264: {
+    character: 'brynden-tully',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'His uncle, holding Riverrun against the siege, who saw long ago that the Freys’ threat to hang Edmure was empty.',
+      it: 'Lo zio, che difende Delta delle Acque dall’assedio e aveva capito da tempo che la minaccia dei Frey di impiccare Edmure era vuota.',
     },
   },
   edBrynden259: {
@@ -45765,7 +45773,7 @@ export const season1Relationships = {
       value: [
         riverlands5.edJaime264,
         riverlands5.edRyman264,
-        riverlands5.edBrynden259,
+        riverlands5.edBrynden264,
         riverlands5.edRoslin259,
         riverlands3.edCatelyn195,
       ],

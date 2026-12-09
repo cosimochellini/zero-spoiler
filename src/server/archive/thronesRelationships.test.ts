@@ -18590,6 +18590,29 @@ describe.each(LOCALES)(
       it: /(?:mort[aoie]|uccis[aoie]|uccide|impiccat[aoie])/u,
     }
 
+    it('ends the noose on Daven’s and Edmure’s pages once Jaime frees Edmure at 264', () => {
+      const ties = {
+        en: /who ties a noose/u,
+        it: /ogni mattina mette un cappio/u,
+      }[locale]
+      const tied = {
+        en: /who tied a noose/u,
+        it: /ogni mattina metteva un cappio/u,
+      }[locale]
+      const empty = { en: /is empty/u, it: /è vuota/u }[locale]
+
+      expect(said('daven-lannister', 'ryman-frey', ch(263))).toMatch(ties)
+      expect(said('daven-lannister', 'ryman-frey', ch(264))).toMatch(tied)
+      expect(said('daven-lannister', 'edmure-tully', ch(264))).toMatch(
+        {
+          en: /until Jaime had the noose cut/u,
+          it: /finché Jaime non ha fatto togliere/u,
+        }[locale],
+      )
+      expect(said('edmure-tully', 'brynden-tully', ch(263))).toMatch(empty)
+      expect(said('edmure-tully', 'brynden-tully', ch(264))).not.toMatch(empty)
+    })
+
     it('tells Rorge’s blow to Jaime in the past once Rorge dies at 263', () => {
       const punches = { en: /Rorge punches/u, it: /gli tira un pugno/u }[locale]
       const punched = { en: /Rorge punched/u, it: /gli tirò un pugno/u }[locale]
