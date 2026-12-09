@@ -3841,6 +3841,292 @@ const dreadfort4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * King's Landing (#1858), stage 5: Olenna and Qyburn through season 5
+ * (episodes 41–50) and A Feast for Crows (chapters 226–271). The books'
+ * Mountain dies in the black cells by Cersei IV (243), where his skull goes
+ * to Dorne. Facts from the Game of Thrones Wiki's season-5 episode pages and
+ * A Wiki of Ice and Fire's Feast chapters 3, 7, 12, 17, 32, 39 and 43.
+ */
+const kingsLanding5 = {
+  // Olenna, the show.
+  oleMargaery43: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, now queen as Tommen’s wife.',
+      it: 'La nipote, ora regina come moglie di Tommen.',
+    },
+  },
+  oleTommen43: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The boy king, now Margaery’s husband.',
+      it: 'Il giovane re, ora marito di Margaery.',
+    },
+  },
+  oleLoras46: {
+    character: 'loras-tyrell',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'Her grandson, held by the Faith. She comes back to the capital to free him, but he is sent to trial.',
+      it: 'Il nipote, prigioniero della Fede. Lei torna nella capitale per farlo liberare, ma lui viene mandato a processo.',
+    },
+  },
+  oleMargaery46: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, taken by the Faith for bearing false witness at Loras’s hearing.',
+      it: 'La nipote, arrestata dalla Fede per falsa testimonianza all’udienza di Loras.',
+    },
+  },
+  oleCersei46: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who denies any part in Loras’s arrest. Olenna warns her that the Tyrells feed the city, and sees Cersei’s barely hidden glee when Margaery is taken.',
+      it: 'La regina madre, che nega ogni ruolo nell’arresto di Loras. Olenna la avverte che sono i Tyrell a sfamare la città, e quando Margaery viene arrestata vede la gioia malcelata di Cersei.',
+    },
+  },
+  oleHighSparrow47: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who will not free her grandchildren. He turns down her gold and does not fear her threat to stop the food from the Reach.',
+      it: 'L’Alto Septon, che non libera i nipoti di Olenna. Rifiuta l’oro che Olenna gli offre e non teme la minaccia di fermare il cibo dell’Altopiano.',
+    },
+  },
+  // Olenna, the books.
+  oleCersei233: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who gives the post of master of coin to Gyles Rosby instead of Garth. At the funeral Olenna remarks on the stench of Tywin’s body, and will not leave until Margaery weds Tommen.',
+      it: 'La regina reggente, che dà il posto di maestro del conio a Gyles Rosby invece che a Garth. Al funerale Olenna commenta il fetore della salma di Tywin, e non partirà finché Margaery non avrà sposato Tommen.',
+    },
+  },
+  oleMargaery233: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, Joffrey’s widow, promised to Tommen.',
+      it: 'La nipote, vedova di Joffrey, promessa a Tommen.',
+    },
+  },
+  oleMargaery238: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, now queen as Tommen’s wife.',
+      it: 'La nipote, ora regina come moglie di Tommen.',
+    },
+  },
+  oleCersei238: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who agreed to let Margaery and Tommen share a bed on the wedding night only.',
+      it: 'La regina reggente, che ha concesso a Margaery e Tommen di dormire insieme solo la prima notte di nozze.',
+    },
+  },
+  oleMargaery269: {
+    character: 'margaery-tyrell',
+    type: { en: 'Granddaughter', it: 'Nipote' },
+    summary: {
+      en: 'Her granddaughter, Tommen’s queen, held by the Faith for adultery and treason.',
+      it: 'La nipote, regina di Tommen, prigioniera della Fede per adulterio e tradimento.',
+    },
+  },
+  // Qyburn, the show.
+  qybCersei42: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen mother, who has the king name him master of whisperers. He asks to keep a dwarf’s head a bounty hunter brought her.',
+      it: 'La regina madre, che lo fa nominare dal re maestro dei sussurri. Lui le chiede di tenere la testa di un nano che un cacciatore di taglie le ha portato.',
+    },
+  },
+  qybPycelle42: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Grand Maester, outraged to see a man thrown out of the Citadel on the small council.',
+      it: 'Il Gran Maestro, indignato nel vedere nel concilio ristretto un uomo cacciato dalla Cittadella.',
+    },
+  },
+  qybCersei48: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen mother, held by the Faith. He visits her cell to tell her the charges, and that the work goes on.',
+      it: 'La regina madre, prigioniera della Fede. Lui va a trovarla in cella per dirle di cosa è accusata, e che il lavoro continua.',
+    },
+  },
+  qybKevan48: {
+    character: 'kevan-lannister',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Cersei’s uncle, summoned back by Pycelle as Hand. Kevan will not visit her cell.',
+      it: 'Lo zio di Cersei, richiamato da Pycelle come Primo Cavaliere. Kevan non va a trovarla in cella.',
+    },
+  },
+  qybTommen48: {
+    character: 'tommen-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The young king, who shuts himself away and will not eat.',
+      it: 'Il giovane re, che si chiude in camera e non mangia.',
+    },
+  },
+  qybCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen mother, whom he waits for at the Red Keep after her walk. He covers her with a cloak and presents a huge new knight of the Kingsguard, sworn to silence, who carries her inside.',
+      it: 'La regina madre, che lui aspetta alla Fortezza Rossa dopo la camminata. La copre con un mantello e le presenta un enorme nuovo cavaliere della Guardia reale, votato al silenzio, che la porta dentro in braccio.',
+    },
+  },
+  // Qyburn, the books.
+  qybCersei229: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen regent, who has him take the quarrel from her father’s body and ready it for the silent sisters.',
+      it: 'La regina reggente, che gli fa estrarre il dardo dal corpo del padre e preparare la salma per le sorelle silenziose.',
+    },
+  },
+  qybCersei233: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen regent, to whom he brings a gold coin of the Reach found in the cell of the missing gaoler.',
+      it: 'La regina reggente, a cui porta una moneta d’oro dell’Altopiano trovata nella cella del carceriere scomparso.',
+    },
+  },
+  qybGregor233: {
+    character: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    summary: {
+      en: 'The Mountain, dying in the black cells. Cersei lets Qyburn work on Gregor, as long as she gets the head when Gregor dies.',
+      it: 'La Montagna, morente nelle celle nere. Cersei permette a Qyburn di fare esperimenti su Gregor, purché alla fine le porti la testa.',
+    },
+  },
+  qybCersei243: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen regent, who makes him a lord and her master of whisperers. He readies a skull in an ebony box for Dorne.',
+      it: 'La regina reggente, che lo nomina lord e maestro dei sussurri. Lui prepara un teschio in una scatola d’ebano per Dorne.',
+    },
+  },
+  qybPycelle243: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Grand Maester, near apoplexy to see Qyburn raised to lord and seated in Varys’s place.',
+      it: 'Il Gran Maestro, furibondo nel vedere Qyburn nominato lord e seduto al posto di Varys.',
+    },
+  },
+  qybGregor243: {
+    character: 'gregor-clegane',
+    type: { en: 'Subject', it: 'Soggetto' },
+    summary: {
+      en: 'The Mountain, who has died in the black cells, where Cersei let Qyburn work on Gregor.',
+      it: 'La Montagna, morto nelle celle nere, dove Cersei ha lasciato che Qyburn facesse esperimenti su Gregor.',
+    },
+  },
+  qybFalyse258: {
+    character: 'falyse-stokeworth',
+    type: { en: 'Prisoner', it: 'Prigioniera' },
+    summary: {
+      en: 'Lady Falyse, whom the queen hands over to Qyburn for the black cells.',
+      it: 'Lady Falyse, che la regina consegna a Qyburn per le celle nere.',
+    },
+  },
+  qybCersei258: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen regent. Qyburn tells her he has a champion ready should Loras fall, though her smiths doubt any man could bear the armour.',
+      it: 'La regina reggente. Qyburn le dice di avere pronto un campione nel caso Loras cada, anche se i fabbri della regina dubitano che un uomo possa portarne l’armatura.',
+    },
+  },
+  qybBlueBard265: {
+    character: 'blue-bard',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Margaery’s singer, whom he tortures in the black cells until the Blue Bard says what the queen wants.',
+      it: 'Il cantore di Margaery, che lui tortura nelle celle nere finché il Bardo Blu non dice ciò che vuole la regina.',
+    },
+  },
+  qybCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen regent, held by the Faith. He visits her cell, tells her who governs now and writes her plea to Jaime.',
+      it: 'La regina reggente, prigioniera della Fede. Lui va a trovarla in cella, le dice chi governa ora e scrive per lei la supplica a Jaime.',
+    },
+  },
+  qybBlueBard269: {
+    character: 'blue-bard',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Margaery’s singer, whom he hands over to the High Septon. Under the Faith’s questioning the Blue Bard keeps to the tale Qyburn taught.',
+      it: 'Il cantore di Margaery, che lui consegna all’Alto Septon. Interrogato dalla Fede, il Bardo Blu ripete la storia imparata da Qyburn.',
+    },
+  },
+  qybPycelle269: {
+    character: 'pycelle',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The Grand Maester, who governs the realm with Harys Swyft after Cersei’s fall. Their council drops Qyburn, though Qyburn still runs the whisperers for them.',
+      it: 'Il Gran Maestro, che governa il regno con Harys Swyft dopo la caduta di Cersei. Il loro concilio estromette Qyburn, che però per loro dirige ancora i sussurratori.',
+    },
+  },
+  oleLoras44: {
+    character: 'loras-tyrell',
+    type: { en: 'Grandson', it: 'Nipote' },
+    summary: {
+      en: 'Her grandson, arrested by the Faith Militant. Margaery sets out to bring Olenna back to the capital.',
+      it: 'Il nipote, arrestato dal Credo Militante. Margaery parte per riportare Olenna nella capitale.',
+    },
+  },
+  oleCersei47: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who denied any part in Loras’s arrest. Now the Faith holds Cersei in a cell too.',
+      it: 'La regina madre, che ha negato ogni ruolo nell’arresto di Loras. Ora anche Cersei è chiusa in una cella dalla Fede.',
+    },
+  },
+  oleCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, back in the Red Keep after her walk of atonement through the city, to await her trial.',
+      it: 'La regina madre, tornata alla Fortezza Rossa dopo la camminata dell’espiazione per la città, in attesa del processo.',
+    },
+  },
+  oleCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, now held by the Faith herself, soon after Margaery.',
+      it: 'La regina reggente, ora anche lei prigioniera della Fede, poco dopo Margaery.',
+    },
+  },
+  qybCersei47: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen he serves', it: 'Regina che serve' },
+    summary: {
+      en: 'The queen mother who made him master of whisperers, now held in a cell of the Great Sept.',
+      it: 'La regina madre che lo ha nominato maestro dei sussurri, ora chiusa in una cella del Grande Tempio.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -4558,6 +4844,102 @@ export const season3Relationships = {
         kingsLanding4.oleMaceHighgarden,
         kingsLanding4.oleJoffreyDead,
         kingsLanding.oleLorasBooks,
+      ],
+    },
+    // Stage 5 (#1858). The show: the wedding (43), her return (46) and the
+    // High Sparrow (47).
+    {
+      episode: 43,
+      chapter: 250,
+      source: 'episode',
+      value: [
+        kingsLanding5.oleMargaery43,
+        kingsLanding5.oleTommen43,
+        kingsLanding4.oleCerseiRefused,
+        kingsLanding4.oleLorasSpared,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 254,
+      source: 'episode',
+      value: [
+        kingsLanding5.oleLoras44,
+        kingsLanding5.oleMargaery43,
+        kingsLanding5.oleTommen43,
+        kingsLanding4.oleCerseiRefused,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 258,
+      source: 'episode',
+      value: [
+        kingsLanding5.oleLoras46,
+        kingsLanding5.oleMargaery46,
+        kingsLanding5.oleCersei46,
+        kingsLanding5.oleTommen43,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.oleHighSparrow47,
+        kingsLanding5.oleLoras46,
+        kingsLanding5.oleMargaery46,
+        kingsLanding5.oleCersei47,
+        kingsLanding5.oleTommen43,
+      ],
+    },
+    // The books: Cersei II (233), III (238) and X (269).
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'chapter',
+      value: [
+        kingsLanding5.oleCersei233,
+        kingsLanding5.oleMargaery233,
+        kingsLanding4.oleMaceHighgarden,
+        kingsLanding4.oleJoffreyDead,
+        kingsLanding.oleLorasBooks,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 238,
+      source: 'chapter',
+      value: [
+        kingsLanding5.oleMargaery238,
+        kingsLanding5.oleCersei238,
+        kingsLanding4.oleMaceHighgarden,
+        kingsLanding4.oleJoffreyDead,
+        kingsLanding.oleLorasBooks,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.oleMargaery269,
+        kingsLanding5.oleCersei269,
+        kingsLanding4.oleMaceHighgarden,
+        kingsLanding4.oleJoffreyDead,
+        kingsLanding.oleLorasBooks,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.oleCersei50,
+        kingsLanding5.oleHighSparrow47,
+        kingsLanding5.oleLoras46,
+        kingsLanding5.oleMargaery46,
+        kingsLanding5.oleTommen43,
       ],
     },
   ],
@@ -5341,6 +5723,125 @@ export const season3Relationships = {
         road4.qybBrienne206,
         road4.qybWalton206,
         road4.qybRoose206,
+      ],
+    },
+    // Stage 5 (#1858). The show: the council (42), the cell (48) and the
+    // walk (50).
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'episode',
+      value: [
+        kingsLanding5.qybCersei42,
+        kingsLanding5.qybPycelle42,
+        road4.qybGregor40,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.qybCersei47,
+        kingsLanding5.qybPycelle42,
+        road4.qybGregor40,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding5.qybCersei48,
+        kingsLanding5.qybKevan48,
+        kingsLanding5.qybTommen48,
+        kingsLanding5.qybPycelle42,
+        road4.qybGregor40,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.qybCersei50,
+        kingsLanding5.qybKevan48,
+        kingsLanding5.qybTommen48,
+        kingsLanding5.qybPycelle42,
+        road4.qybGregor40,
+      ],
+    },
+    // The books: Cersei I (229) to Cersei X (269).
+    {
+      episode: 41,
+      chapter: 229,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybCersei229,
+        road4.qybJaime206,
+        road4.qybBrienne206,
+        road4.qybWalton206,
+        road4.qybRoose206,
+      ],
+    },
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybCersei233,
+        kingsLanding5.qybGregor233,
+        road4.qybJaime206,
+        road4.qybBrienne206,
+        road4.qybRoose206,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybCersei243,
+        kingsLanding5.qybPycelle243,
+        kingsLanding5.qybGregor243,
+        road4.qybJaime206,
+        road4.qybRoose206,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 258,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybFalyse258,
+        kingsLanding5.qybCersei258,
+        kingsLanding5.qybPycelle243,
+        kingsLanding5.qybGregor243,
+        road4.qybJaime206,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 265,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybBlueBard265,
+        kingsLanding5.qybCersei258,
+        kingsLanding5.qybFalyse258,
+        kingsLanding5.qybPycelle243,
+        kingsLanding5.qybGregor243,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.qybCersei269,
+        kingsLanding5.qybBlueBard269,
+        kingsLanding5.qybPycelle269,
+        kingsLanding5.qybFalyse258,
+        kingsLanding5.qybGregor243,
       ],
     },
   ],

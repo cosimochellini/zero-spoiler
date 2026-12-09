@@ -298,6 +298,134 @@ const wall = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * King's Landing (#1858), stage 5: Taena, the books' alone, through A Feast
+ * for Crows' Cersei II (233) to Cersei X (269) (A Wiki of Ice and Fire,
+ * Chapters 7, 12, 17, 39 and 43).
+ */
+const kingsLanding5 = {
+  taeCersei233: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen regent. At Tywin’s funeral Taena is the one mourner who pleases her.',
+      it: 'La regina reggente. Ai funerali di Tywin Taena è l’unica, tra chi porge le condoglianze, a farle piacere.',
+    },
+  },
+  taeTyrion233: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fugitive', it: 'Fuggiasco' },
+    summary: {
+      en: 'The dwarf who fled after Tywin’s death. She promises that her friends in the Free Cities will watch for him.',
+      it: 'Il nano fuggito dopo la morte di Tywin. Taena promette che i propri amici nelle Città Libere lo cercheranno.',
+    },
+  },
+  taeCersei238: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen regent, whom Taena warns that a maid spies for Margaery’s cousins. In return Taena hopes the queen will advance the Merryweathers.',
+      it: 'La regina reggente, che Taena avverte di una cameriera che fa la spia per le cugine di Margaery. In cambio Taena spera che la regina favorisca i Merryweather.',
+    },
+  },
+  taeMargaery238: {
+    character: 'margaery-tyrell',
+    type: { en: 'Young queen', it: 'Giovane regina' },
+    summary: {
+      en: 'Tommen’s new queen, whose cousins have a spy among the queen regent’s maids.',
+      it: 'La nuova regina di Tommen, le cui cugine hanno una spia tra le cameriere della regina reggente.',
+    },
+  },
+  taeCersei243: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen regent, who keeps Taena close. Cersei has Taena hint to Margaery of a secret admirer.',
+      it: 'La regina reggente, che tiene Taena vicina. Cersei incarica Taena di accennare a Margaery a un ammiratore segreto.',
+    },
+  },
+  taeOsney243: {
+    character: 'osney-kettleblack',
+    type: { en: 'Knight at court', it: 'Cavaliere a corte' },
+    summary: {
+      en: 'The youngest Kettleblack. Taena tells the queen that the maid Dorcas fancies him.',
+      it: 'Il più giovane dei Kettleblack. Taena racconta alla regina che la cameriera Dorcas ha un debole per lui.',
+    },
+  },
+  taeOrton243: {
+    character: 'orton-merryweather',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, whom the queen makes master of laws.',
+      it: 'Il marito, che la regina nomina maestro delle leggi.',
+    },
+  },
+  taeMargaery243: {
+    character: 'margaery-tyrell',
+    type: { en: 'Young queen', it: 'Giovane regina' },
+    summary: {
+      en: 'Tommen’s young queen, to whom Taena is to hint of a secret admirer.',
+      it: 'La giovane regina di Tommen, a cui Taena deve accennare a un ammiratore segreto.',
+    },
+  },
+  taeCersei265: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen regent, who means to catch Margaery in treason. At Taena’s urging, Cersei spares Margaery’s cousin Alla to use as a witness.',
+      it: 'La regina reggente, che vuole cogliere Margaery in tradimento. Su consiglio di Taena, Cersei risparmia Alla, cugina di Margaery, per usarla come testimone.',
+    },
+  },
+  taeBlueBard265: {
+    character: 'blue-bard',
+    type: { en: 'Singer', it: 'Cantore' },
+    summary: {
+      en: 'Margaery’s favourite singer, whom Taena and her husband bring to the queen’s dinner. That night the Blue Bard is taken to the black cells.',
+      it: 'Il cantore preferito di Margaery, che Taena e il marito portano a cena dalla regina. Quella notte il Bardo Blu finisce nelle celle nere.',
+    },
+  },
+  taeOrton265: {
+    character: 'orton-merryweather',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, whom the queen makes Hand at dinner.',
+      it: 'Il marito, che la regina nomina Primo Cavaliere durante una cena.',
+    },
+  },
+  taeMargaery265: {
+    character: 'margaery-tyrell',
+    type: { en: 'Young queen', it: 'Giovane regina' },
+    summary: {
+      en: 'Tommen’s young queen, whom Cersei means to have caught in treason.',
+      it: 'La giovane regina di Tommen, che Cersei vuole cogliere in tradimento.',
+    },
+  },
+  taeCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen regent, with whom Taena rides to the Great Sept. Once the Faith holds Cersei, Taena flees the court.',
+      it: 'La regina reggente, con cui Taena va in lettiga al Grande Tempio. Quando la Fede imprigiona Cersei, Taena fugge dalla corte.',
+    },
+  },
+  taeOrton269: {
+    character: 'orton-merryweather',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, with whom she flees the court.',
+      it: 'Il marito, con cui fugge dalla corte.',
+    },
+  },
+  taeMargaery269: {
+    character: 'margaery-tyrell',
+    type: { en: 'Young queen', it: 'Giovane regina' },
+    summary: {
+      en: 'Tommen’s young queen, held by the Faith. Taena goes to speak with Margaery’s cousins.',
+      it: 'La giovane regina di Tommen, prigioniera della Fede. Taena va a parlare con le cugine di Margaery.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season4Relationships = {
   // King's Landing (#1763). Books only: Tyrion IX (chapter 210), the trial.
   // The show has no Taena; episode 36, its trial, only orders the entry.
@@ -307,6 +435,56 @@ export const season4Relationships = {
       chapter: 210,
       source: 'chapter',
       value: [kingsLanding.taeCersei, kingsLanding.taeTyrion],
+    },
+    // Stage 5 (#1858). Books only: Cersei II (233), III (238), IV (243),
+    // IX (265) and X (269). Their episodes only order the entries.
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'chapter',
+      value: [kingsLanding5.taeCersei233, kingsLanding5.taeTyrion233],
+    },
+    {
+      episode: 43,
+      chapter: 238,
+      source: 'chapter',
+      value: [
+        kingsLanding5.taeCersei238,
+        kingsLanding5.taeMargaery238,
+        kingsLanding5.taeTyrion233,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'chapter',
+      value: [
+        kingsLanding5.taeCersei243,
+        kingsLanding5.taeOsney243,
+        kingsLanding5.taeOrton243,
+        kingsLanding5.taeMargaery243,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 265,
+      source: 'chapter',
+      value: [
+        kingsLanding5.taeCersei265,
+        kingsLanding5.taeBlueBard265,
+        kingsLanding5.taeOrton265,
+        kingsLanding5.taeMargaery265,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.taeCersei269,
+        kingsLanding5.taeOrton269,
+        kingsLanding5.taeMargaery269,
+      ],
     },
   ],
   // The Eyrie (#1765). Books only: Sansa VI (chapter 212), his gate. The
