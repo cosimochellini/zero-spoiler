@@ -213,8 +213,9 @@ const PERSON: Stroke[] = [
  * and the Citadel's Pate, Marwyn and Alleras, in `oldtown.ts`. Its
  * Winterfell cast (#1846) is drawn by #1854: Walda Frey in `north.ts` beside
  * the Boltons, and Lothor Brune in `vale.ts` beside the Eyrie's, with
- * Marillion's end. `satisfies` rather than an annotation, so `ArtId` below
- * stays the literal keys.
+ * Marillion's end. Its Meereen cast (#1847), Hizdahr zo Loraq, is drawn in
+ * `essos.ts` (#1855). `satisfies` rather than an annotation, so `ArtId`
+ * below stays the literal keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -238,9 +239,6 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #1847: the fifth stage's Meereen cast, `PERSON` until its drawing child
-  // (#1855) draws it.
-  'hizdahr-zo-loraq': PERSON,
   // #1849: the fifth stage's Riverlands and Iron Islands cast, `PERSON`
   // until its drawing child (#1857) draws it.
   'hyle-hunt': PERSON,
