@@ -4127,6 +4127,128 @@ const kingsLanding5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, Dorne (#1859): Ellaria Sand, the show only, from "The House of
+ * Black and White" (42) to "Mother's Mercy" (50). A Feast for Crows only
+ * mentions her, so her book page keeps its stage-4 cards. Each entry is
+ * ordered by the chapter its episode adapts, as `season-5.relationships.ts`
+ * explains.
+ */
+const dorne5 = {
+  ellMyrcella42: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Cersei’s daughter', it: 'Figlia di Cersei' },
+    summary: {
+      en: 'Cersei’s daughter, living at the Water Gardens. Ellaria asks Prince Doran for the girl, to send Cersei a finger at a time, and Doran refuses.',
+      it: 'La figlia di Cersei, che vive ai Giardini dell’Acqua. Ellaria chiede la ragazza al principe Doran, per mandarla a Cersei un dito alla volta, e Doran rifiuta.',
+    },
+  },
+  ellObara44: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest daughter. Ellaria asks the Sand Snakes to choose war over Doran’s peace, and Obara answers that the choice was made long ago.',
+      it: 'La figlia maggiore di Oberyn. Ellaria chiede alle Serpi delle Sabbie di scegliere la guerra invece della pace di Doran, e Obara risponde di aver scelto molto tempo fa.',
+    },
+  },
+  ellDoran44: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'Oberyn’s brother, who would not give Myrcella to Ellaria. Ellaria tells the Sand Snakes that Doran will weep for Oberyn and do nothing else.',
+      it: 'Il fratello di Oberyn, che ha negato Myrcella a Ellaria. Ellaria dice alle Serpi delle Sabbie che Doran piangerà Oberyn e non farà altro.',
+    },
+  },
+  ellMyrcella44: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Cersei’s daughter', it: 'Figlia di Cersei' },
+    summary: {
+      en: 'Cersei’s daughter, in Doran’s keeping. Ellaria means to use Myrcella to start a war, before Jaime can take the girl home.',
+      it: 'La figlia di Cersei, nelle mani di Doran. Ellaria vuole servirsi di Myrcella per scatenare una guerra, prima che Jaime riporti la ragazza a casa.',
+    },
+  },
+  ellJaime44: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister in Dorne', it: 'Lannister a Dorne' },
+    summary: {
+      en: 'Cersei’s brother, smuggled into Dorne, as a ship’s captain told Obara. Ellaria is sure that Jaime has come for Myrcella.',
+      it: 'Il fratello di Cersei, portato di nascosto a Dorne, come un capitano di nave ha detto a Obara. Ellaria è certa che Jaime sia venuto per Myrcella.',
+    },
+  },
+  ellMyrcella46: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Cersei’s daughter', it: 'Figlia di Cersei' },
+    summary: {
+      en: 'Cersei’s daughter. Ellaria sends the Sand Snakes to seize Myrcella in the Water Gardens, and Areo’s guards stop them.',
+      it: 'La figlia di Cersei. Ellaria manda le Serpi delle Sabbie a prendere Myrcella nei Giardini dell’Acqua, e le guardie di Areo le fermano.',
+    },
+  },
+  ellObara46: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, who fights Jaime for Myrcella. Areo’s guards take Obara and Ellaria.',
+      it: 'La figlia maggiore di Oberyn, che combatte contro Jaime per Myrcella. Le guardie di Areo arrestano Obara ed Ellaria.',
+    },
+  },
+  ellAreo46: {
+    character: 'areo-hotah',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Prince Doran’s captain. Areo barred Ellaria’s way to the prince, and now takes Ellaria and the Sand Snakes in the Water Gardens.',
+      it: 'Il capitano del principe Doran. Areo ha sbarrato la strada a Ellaria verso il principe, e ora arresta Ellaria e le Serpi delle Sabbie nei Giardini dell’Acqua.',
+    },
+  },
+  ellJaime46: {
+    character: 'jaime-lannister',
+    type: { en: 'Lannister in Dorne', it: 'Lannister a Dorne' },
+    summary: {
+      en: 'Cersei’s brother, who reaches Myrcella first and is taken with the Sand Snakes.',
+      it: 'Il fratello di Cersei, che arriva per primo da Myrcella e viene arrestato con le Serpi delle Sabbie.',
+    },
+  },
+  ellDoran49: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'Oberyn’s brother, who drinks to King Tommen and sends Myrcella home. Ellaria calls Doran spineless. In the courtyard she must swear Doran allegiance or die, and kneels.',
+      it: 'Il fratello di Oberyn, che brinda a re Tommen e rimanda a casa Myrcella. Ellaria accusa Doran di non avere spina dorsale. Nel cortile deve giurare fedeltà a Doran o morire, e si inginocchia.',
+    },
+  },
+  ellJaime49: {
+    character: 'jaime-lannister',
+    type: { en: 'Myrcella’s father', it: 'Padre di Myrcella' },
+    summary: {
+      en: 'Myrcella’s father, as Ellaria knows. Ellaria tells Jaime that Myrcella had no part in Oberyn’s death, and perhaps neither did Jaime.',
+      it: 'Il padre di Myrcella, come Ellaria sa. Ellaria dice a Jaime che Myrcella non ha avuto parte nella morte di Oberyn, e forse neanche Jaime.',
+    },
+  },
+  ellMyrcella49: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Cersei’s daughter', it: 'Figlia di Cersei' },
+    summary: {
+      en: 'Cersei’s daughter, whom Doran sends home with Trystane.',
+      it: 'La figlia di Cersei, che Doran rimanda a casa con Trystane.',
+    },
+  },
+  ellObara49: {
+    character: 'obara-sand',
+    type: { en: 'Oberyn’s daughter', it: 'Figlia di Oberyn' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, brought from the cells before Doran with Ellaria.',
+      it: 'La figlia maggiore di Oberyn, portata dalle celle davanti a Doran insieme a Ellaria.',
+    },
+  },
+  ellMyrcella50: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Cersei’s daughter', it: 'Figlia di Cersei' },
+    summary: {
+      en: 'Cersei’s daughter. At the harbour Ellaria kisses Myrcella goodbye with poisoned lips. On the ship the girl dies in Jaime’s arms, and Ellaria takes the antidote.',
+      it: 'La figlia di Cersei. Al porto Ellaria dà a Myrcella un bacio d’addio con le labbra avvelenate. Sulla nave la ragazza muore tra le braccia di Jaime, ed Ellaria prende l’antidoto.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -5158,6 +5280,67 @@ export const season3Relationships = {
       episode: 38,
       chapter: 214,
       value: [dorne4.ellOberynKilled, dorne4.ellGregor, dorne4.ellTyrion],
+    },
+    // Stage 5 (#1859), the show only: "The House of Black and White" (42)
+    // to "Mother's Mercy" (50). A Feast for Crows only mentions her.
+    {
+      episode: 42,
+      chapter: 228,
+      source: 'episode',
+      value: [
+        dorne5.ellMyrcella42,
+        dorne4.ellOberynKilled,
+        dorne4.ellGregor,
+        dorne4.ellTyrion,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 239,
+      source: 'episode',
+      value: [
+        dorne5.ellObara44,
+        dorne5.ellDoran44,
+        dorne5.ellMyrcella44,
+        dorne5.ellJaime44,
+        dorne4.ellOberynKilled,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'episode',
+      value: [
+        dorne5.ellMyrcella46,
+        dorne5.ellObara46,
+        dorne5.ellAreo46,
+        dorne5.ellJaime46,
+        dorne5.ellDoran44,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 310,
+      source: 'episode',
+      value: [
+        dorne5.ellDoran49,
+        dorne5.ellJaime49,
+        dorne5.ellMyrcella49,
+        dorne5.ellObara49,
+        dorne4.ellOberynKilled,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne5.ellMyrcella50,
+        dorne5.ellDoran49,
+        dorne5.ellJaime49,
+        dorne5.ellObara49,
+        dorne4.ellOberynKilled,
+      ],
     },
   ],
   // Dragonstone (#1657). Books only: Davos IV (180), their gate. Episode 28,

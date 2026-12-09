@@ -27127,6 +27127,612 @@ const kingsLanding5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, Dorne (#1859): the stage-5 snapshots of the season-1 characters
+ * in the Dorne group, Myrcella, Arys Oakheart, Balon Swann, Bronn and
+ * Jaime's show trip. A show entry is ordered by the chapter its episode
+ * adapts and a book entry by the episode that adapts its chapter, as
+ * `season-5.relationships.ts` explains. Facts from the Game of Thrones
+ * Wiki's season-5 episode pages and A Wiki of Ice and Fire's Feast
+ * chapters 2, 13, 16, 17, 21, 32, 36 and 40.
+ */
+const dorne5 = {
+  // Myrcella, the show: "Unbowed, Unbent, Unbroken" (46), "The Gift" (47),
+  // "The Dance of Dragons" (49) and "Mother's Mercy" (50), her death.
+  myrTrystane46: {
+    character: 'trystane-martell',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'Prince Doran’s son, her betrothed, with whom Myrcella walks and kisses in the Water Gardens. Bronn knocks Trystane down, to Myrcella’s horror.',
+      it: 'Il figlio del principe Doran, promesso sposo di Myrcella, con cui Myrcella passeggia e si bacia nei Giardini dell’Acqua. Bronn stende Trystane, e Myrcella ne è sconvolta.',
+    },
+  },
+  myrJaime46: {
+    character: 'jaime-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, who comes in bloodstained Dornish robes to take Myrcella home, and is taken by Areo’s guards.',
+      it: 'Lo zio, venuto con vesti dorniane macchiate di sangue a riportare Myrcella a casa, e arrestato dalle guardie di Areo.',
+    },
+  },
+  myrObara46: {
+    character: 'obara-sand',
+    type: { en: 'Attacker', it: 'Aggressore' },
+    summary: {
+      en: 'Oberyn’s eldest daughter, one of the Sand Snakes who try to seize Myrcella in the Water Gardens.',
+      it: 'La figlia maggiore di Oberyn, una delle Serpi delle Sabbie che cercano di prendere Myrcella nei Giardini dell’Acqua.',
+    },
+  },
+  myrBronn46: {
+    character: 'bronn',
+    type: { en: 'Attacker', it: 'Aggressore' },
+    summary: {
+      en: 'Jaime’s companion, who knocks Trystane down in the Water Gardens.',
+      it: 'Il compagno di Jaime, che stende Trystane nei Giardini dell’Acqua.',
+    },
+  },
+  myrJaime47: {
+    character: 'jaime-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, held in the Water Gardens. Brought to Jaime, Myrcella refuses to go home: she means to marry Trystane.',
+      it: 'Lo zio, trattenuto nei Giardini dell’Acqua. Portata da Jaime, Myrcella si rifiuta di tornare a casa: vuole sposare Trystane.',
+    },
+  },
+  myrTrystane49: {
+    character: 'trystane-martell',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'Prince Doran’s son. Their betrothal stands, and Trystane is to sail with Myrcella to King’s Landing.',
+      it: 'Il figlio del principe Doran. Il fidanzamento resta valido, e Trystane partirà con Myrcella per Approdo del Re.',
+    },
+  },
+  myrDoran49: {
+    character: 'doran-martell',
+    type: { en: 'Betrothed’s father', it: 'Padre del promesso sposo' },
+    summary: {
+      en: 'Trystane’s father, who sends Myrcella home at the king’s command, with Trystane at her side.',
+      it: 'Il padre di Trystane, che per ordine del re rimanda Myrcella a casa, con Trystane al fianco.',
+    },
+  },
+  myrJaime49: {
+    character: 'jaime-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, come to bring Myrcella home. Jaime agrees to Doran’s terms.',
+      it: 'Lo zio, venuto a riportare Myrcella a casa. Jaime accetta le condizioni di Doran.',
+    },
+  },
+  myrJaime50: {
+    character: 'jaime-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her real father. On the ship Myrcella tells Jaime that she knows, and that she is glad, then dies in his arms.',
+      it: 'Il vero padre. Sulla nave Myrcella dice a Jaime di saperlo e di esserne felice, poi muore tra le braccia di Jaime.',
+    },
+  },
+  myrEllaria50: {
+    character: 'ellaria-sand',
+    type: { en: 'Killer', it: 'Assassina' },
+    summary: {
+      en: 'Oberyn’s paramour, who kisses Myrcella goodbye at the harbour with poisoned lips.',
+      it: 'L’amante di Oberyn, che al porto dà a Myrcella un bacio d’addio con le labbra avvelenate.',
+    },
+  },
+  myrTrystane50: {
+    character: 'trystane-martell',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'Prince Doran’s son, who sails with Myrcella for King’s Landing.',
+      it: 'Il figlio del principe Doran, che salpa con Myrcella per Approdo del Re.',
+    },
+  },
+  myrDoran50: {
+    character: 'doran-martell',
+    type: { en: 'Betrothed’s father', it: 'Padre del promesso sposo' },
+    summary: {
+      en: 'Trystane’s father, to whom Myrcella says farewell at the harbour.',
+      it: 'Il padre di Trystane, che Myrcella saluta al porto.',
+    },
+  },
+  // Myrcella, the books: The Queenmaker (247) and The Princess in the Tower
+  // (266).
+  myrArianne247: {
+    character: 'arianne-martell',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Prince Doran’s daughter, who takes Myrcella across the desert to crown the princess queen. Arianne’s plot ends in a trap on the Greenblood, where Myrcella is left bleeding.',
+      it: 'La figlia del principe Doran, che porta Myrcella attraverso il deserto per farne una regina. Il piano di Arianne finisce in una trappola sul Sangue Verde, dove Myrcella resta ferita.',
+    },
+  },
+  myrArys247: {
+    character: 'arys-oakheart',
+    type: { en: 'Sworn shield', it: 'Scudo giurato' },
+    summary: {
+      en: 'Her Kingsguard knight, who brings Myrcella to Arianne without a word of the plan. On the Greenblood Arys dies charging Areo’s barge.',
+      it: 'Il cavaliere della Guardia reale di Myrcella, che porta Myrcella da Arianne senza dire nulla del piano. Sul Sangue Verde Arys muore caricando la chiatta di Areo.',
+    },
+  },
+  myrGerold247: {
+    character: 'gerold-dayne',
+    type: { en: 'Arianne’s companion', it: 'Compagno di Arianne' },
+    summary: {
+      en: 'The Darkstar, one of Arianne’s companions. Meeting Gerold, Myrcella thinks of Arthur Dayne.',
+      it: 'Stella Nera, uno dei compagni di Arianne. Conoscendo Gerold, Myrcella pensa ad Arthur Dayne.',
+    },
+  },
+  myrGerold266: {
+    character: 'gerold-dayne',
+    type: { en: 'Attacker', it: 'Aggressore' },
+    summary: {
+      en: 'The Darkstar, whose unprovoked blow on the Greenblood left a terrible scar on Myrcella’s face. Gerold escaped.',
+      it: 'Stella Nera, il cui colpo immotivato sul Sangue Verde ha lasciato a Myrcella una terribile cicatrice sul volto. Gerold è fuggito.',
+    },
+  },
+  myrArianne266: {
+    character: 'arianne-martell',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'Prince Doran’s daughter, held in the Spear Tower for her plot.',
+      it: 'La figlia del principe Doran, rinchiusa in una torre per il piano fallito.',
+    },
+  },
+  myrDoran266: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'The Prince of Dorne, whose ward Myrcella is. Doran says that the harm done to the princess dishonours his house.',
+      it: 'Il principe di Dorne, di cui Myrcella è pupilla. Doran dice che il danno fatto alla principessa disonora la casata.',
+    },
+  },
+  // Arys Oakheart, the books only: The Soiled Knight (239) and The
+  // Queenmaker (247), his death. His page keeps the cards he died with.
+  aryArianne239: {
+    character: 'arianne-martell',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Prince Doran’s daughter, Arys’s secret lover. Arianne says Myrcella should rule, and Arys swears to defend Myrcella’s right and Arianne’s birthright.',
+      it: 'La figlia del principe Doran, amante segreta di Arys. Arianne dice che dovrebbe regnare Myrcella, e Arys giura di difendere il diritto di Myrcella e quello di Arianne a ereditare.',
+    },
+  },
+  aryMyrcella239: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess he guards', it: 'Principessa che protegge' },
+    summary: {
+      en: 'The princess Arys guards in Dorne. Arys leaves Myrcella playing cyvasse with Doran’s son to go to Arianne.',
+      it: 'La principessa che Arys protegge a Dorne. Arys lascia Myrcella a giocare a cyvasse con il figlio di Doran per andare da Arianne.',
+    },
+  },
+  aryDoran239: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'The Prince of Dorne, who moves Myrcella to the Water Gardens and asks Arys not to write of it to King’s Landing.',
+      it: 'Il principe di Dorne, che trasferisce Myrcella ai Giardini dell’Acqua e chiede ad Arys di non scriverne ad Approdo del Re.',
+    },
+  },
+  aryAreo239: {
+    character: 'areo-hotah',
+    type: { en: 'Prince’s captain', it: 'Capitano del principe' },
+    summary: {
+      en: 'Prince Doran’s captain. Arianne warns Arys that Areo will not let Myrcella leave the Water Gardens.',
+      it: 'Il capitano del principe Doran. Arianne avverte Arys che Areo non lascerà uscire Myrcella dai Giardini dell’Acqua.',
+    },
+  },
+  aryArianne247: {
+    character: 'arianne-martell',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, for whose plot Arys brings Myrcella to Shandystone. When the trap is sprung, Arys charges the barge to protect the two princesses.',
+      it: 'L’amante, per il cui piano Arys porta Myrcella a Shandystone. Quando scatta la trappola, Arys carica la chiatta per proteggere le due principesse.',
+    },
+  },
+  aryMyrcella247: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess he guards', it: 'Principessa che protegge' },
+    summary: {
+      en: 'The princess Arys guards, brought to Arianne to be crowned. On the Greenblood Myrcella is left bleeding.',
+      it: 'La principessa che Arys protegge, portata da Arianne per essere incoronata. Sul Sangue Verde Myrcella resta ferita.',
+    },
+  },
+  aryAreo247: {
+    character: 'areo-hotah',
+    type: { en: 'Killer', it: 'Assassino' },
+    summary: {
+      en: 'Prince Doran’s captain, waiting on the barge with crossbowmen. Hit by several bolts, Arys reaches the deck and is killed by Areo’s longaxe.',
+      it: 'Il capitano del principe Doran, che aspetta sulla chiatta con i balestrieri. Colpito da diversi dardi, Arys arriva sul ponte e viene ucciso dall’ascia di Areo.',
+    },
+  },
+  aryGerold247: {
+    character: 'gerold-dayne',
+    type: { en: 'Arianne’s companion', it: 'Compagno di Arianne' },
+    summary: {
+      en: 'The Darkstar, one of Arianne’s companions, whom Arys mistrusts.',
+      it: 'Stella Nera, uno dei compagni di Arianne, di cui Arys diffida.',
+    },
+  },
+  // Balon Swann, the books only: Cersei IV (243) and The Princess in the
+  // Tower (266).
+  balCersei243: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, whose council sends Balon to Dorne with the Mountain’s head, as promised to Prince Doran.',
+      it: 'La regina reggente, il cui concilio manda Balon a Dorne con la testa della Montagna, come promesso al principe Doran.',
+    },
+  },
+  balGregor243: {
+    character: 'gregor-clegane',
+    type: {
+      en: 'Knight who unhorsed him',
+      it: 'Cavaliere che lo ha disarcionato',
+    },
+    summary: {
+      en: 'The Mountain, who once unhorsed Balon in the Hand’s tourney. Balon is to carry the Mountain’s head to Dorne.',
+      it: 'La Montagna, che disarcionò Balon nel torneo del Primo Cavaliere. Balon deve portare a Dorne la testa della Montagna.',
+    },
+  },
+  balDoran243: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'The Prince of Dorne, whose letter tells the council that the Sand Snakes are imprisoned. Balon is to bring Doran the Mountain’s head.',
+      it: 'Il principe di Dorne, che ha scritto al concilio di aver imprigionato le Serpi delle Sabbie. Balon deve portare a Doran la testa della Montagna.',
+    },
+  },
+  balDoran266: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'The Prince of Dorne, whose bannermen slow Balon on the road to Sunspear.',
+      it: 'Il principe di Dorne, i cui vessilliferi trattengono Balon sulla strada per Lancia del Sole.',
+    },
+  },
+  balArys266: {
+    character: 'arys-oakheart',
+    type: { en: 'Sworn brother', it: 'Confratello' },
+    summary: {
+      en: 'His brother in the Kingsguard, killed in Dorne. Balon has yet to learn of it.',
+      it: 'Il confratello della Guardia reale, ucciso a Dorne. Balon non lo sa ancora.',
+    },
+  },
+  balMyrcella266: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess', it: 'Principessa' },
+    summary: {
+      en: 'The princess in Prince Doran’s care, scarred in Arianne’s plot. Balon has yet to learn of it.',
+      it: 'La principessa affidata al principe Doran, sfregiata nel piano di Arianne. Balon non lo sa ancora.',
+    },
+  },
+  // Bronn, the show: "The House of Black and White" (42) to "The Dance of
+  // Dragons" (49).
+  brnJaime42: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who comes to find Bronn. Cersei has given Bronn’s betrothed to another knight, and Jaime offers a better match if Bronn will help bring Myrcella home from Dorne.',
+      it: 'Il Lord Comandante, che viene a cercare Bronn. Cersei ha dato la promessa sposa di Bronn a un altro cavaliere, e Jaime offre a Bronn un partito migliore se aiuterà Jaime a riportare Myrcella da Dorne.',
+    },
+  },
+  brnCersei42: {
+    character: 'cersei-lannister',
+    type: { en: 'King’s mother', it: 'Madre del re' },
+    summary: {
+      en: 'The king’s mother, who breaks her word and gives Bronn’s betrothed to Ser Wyllis Bracken.',
+      it: 'La madre del re, che non mantiene la parola e dà la promessa sposa di Bronn a ser Wyllis Bracken.',
+    },
+  },
+  brnTyrion42: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former employer', it: 'Ex padrone' },
+    summary: {
+      en: 'The man Bronn served, who fled King’s Landing after killing Tywin. Bronn would not be Tyrion’s champion against the Mountain.',
+      it: 'L’uomo che Bronn serviva, fuggito da Approdo del Re dopo aver ucciso Tywin. Bronn non ha voluto essere il campione di Tyrion contro la Montagna.',
+    },
+  },
+  brnMyrcella42: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess to bring home', it: 'Principessa da riportare' },
+    summary: {
+      en: 'Cersei’s daughter in Dorne, whom Jaime means to bring home with Bronn’s help.',
+      it: 'La figlia di Cersei a Dorne, che Jaime vuole riportare a casa con l’aiuto di Bronn.',
+    },
+  },
+  brnJaime46: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, with whom Bronn slips into the Water Gardens in Dornish robes. Areo’s guards take them both.',
+      it: 'Il Lord Comandante, con cui Bronn entra nei Giardini dell’Acqua in vesti dorniane. Le guardie di Areo li arrestano entrambi.',
+    },
+  },
+  brnTrystane46: {
+    character: 'trystane-martell',
+    type: { en: 'Prince he struck', it: 'Principe che ha colpito' },
+    summary: {
+      en: 'Prince Doran’s son, whom Bronn knocks down when Trystane reaches for a sword.',
+      it: 'Il figlio del principe Doran, che Bronn stende quando Trystane mette mano alla spada.',
+    },
+  },
+  brnObara46: {
+    character: 'obara-sand',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'One of the Sand Snakes, who attack Bronn and Jaime in the Water Gardens. Obara fights Jaime with a spear.',
+      it: 'Una delle Serpi delle Sabbie, che attaccano Bronn e Jaime nei Giardini dell’Acqua. Obara affronta Jaime con la lancia.',
+    },
+  },
+  brnAreo46: {
+    character: 'areo-hotah',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Prince Doran’s captain, whose guards surround the fight and take Bronn prisoner.',
+      it: 'Il capitano del principe Doran, le cui guardie circondano lo scontro e fanno prigioniero Bronn.',
+    },
+  },
+  brnMyrcella46: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Princess to bring home', it: 'Principessa da riportare' },
+    summary: {
+      en: 'Cersei’s daughter, horrified when Bronn knocks Trystane down.',
+      it: 'La figlia di Cersei, sconvolta quando Bronn stende Trystane.',
+    },
+  },
+  brnObara47: {
+    character: 'obara-sand',
+    type: { en: 'Fellow prisoner', it: 'Compagna di prigionia' },
+    summary: {
+      en: 'One of the Sand Snakes in the next cell. In the fight a sister of Obara’s cut Bronn with a poisoned blade, and now that sister trades Bronn the antidote for a compliment.',
+      it: 'Una delle Serpi delle Sabbie, nella cella accanto. Nello scontro una sorella di Obara ha ferito Bronn con una lama avvelenata, e ora quella sorella cede a Bronn l’antidoto in cambio di un complimento.',
+    },
+  },
+  brnAreo49: {
+    character: 'areo-hotah',
+    type: { en: 'Prince’s captain', it: 'Capitano del principe' },
+    summary: {
+      en: 'Prince Doran’s captain, who leads Bronn from the cells and then elbows Bronn to the floor, as payback for the blow to Trystane.',
+      it: 'Il capitano del principe Doran, che porta Bronn fuori dalle celle e poi stende Bronn con una gomitata, per ripagare il colpo dato a Trystane.',
+    },
+  },
+  brnTrystane49: {
+    character: 'trystane-martell',
+    type: { en: 'Prince he struck', it: 'Principe che ha colpito' },
+    summary: {
+      en: 'Prince Doran’s son, who spares Bronn on one condition. Bronn apologises for the blow.',
+      it: 'Il figlio del principe Doran, che risparmia Bronn a una condizione. Bronn si scusa per il colpo.',
+    },
+  },
+  brnJaime49: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who argues that Bronn only followed orders. The Martells let Bronn go home with Jaime.',
+      it: 'Il Lord Comandante, che sostiene che Bronn ha solo eseguito gli ordini. I Martell lasciano che Bronn torni a casa con Jaime.',
+    },
+  },
+  // Bronn, the books: Jaime II (242), Cersei VII (258) and Cersei VIII
+  // (262).
+  brnLollys242: {
+    character: 'lollys-stokeworth',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, at Stokeworth. When Lollys gives birth to a son, Bronn names the boy Tyrion.',
+      it: 'La moglie, a Stokeworth. Quando Lollys dà alla luce un figlio, Bronn chiama il bambino Tyrion.',
+    },
+  },
+  brnCersei242: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who arranged Bronn’s marriage. The name Bronn gives Lollys’s son angers Cersei.',
+      it: 'La regina reggente, che ha combinato le nozze di Bronn. Il nome che Bronn dà al figlio di Lollys fa infuriare Cersei.',
+    },
+  },
+  brnTyrion242: {
+    character: 'tyrion-lannister',
+    type: { en: 'Former employer', it: 'Ex padrone' },
+    summary: {
+      en: 'The man Bronn served, now fled after killing Tywin. Bronn names Lollys’s son after Tyrion.',
+      it: 'L’uomo che Bronn serviva, ora fuggito dopo aver ucciso Tywin. Bronn dà il nome di Tyrion al figlio di Lollys.',
+    },
+  },
+  brnBalman258: {
+    character: 'balman-byrch',
+    type: { en: 'Man he killed', it: 'Uomo che ha ucciso' },
+    summary: {
+      en: 'Falyse’s husband, who fights Bronn in single combat. Bronn beats Balman, makes Balman confess who was behind the fight, then kills Balman.',
+      it: 'Il marito di Falyse, che affronta Bronn in singolar tenzone. Bronn batte Balman, gli fa confessare chi c’è dietro lo scontro e poi uccide Balman.',
+    },
+  },
+  brnFalyse258: {
+    character: 'falyse-stokeworth',
+    type: { en: 'Wife’s sister', it: 'Sorella della moglie' },
+    summary: {
+      en: 'Lollys’s elder sister. After killing Balman, Bronn tells Falyse to leave Stokeworth or meet the same end.',
+      it: 'La sorella maggiore di Lollys. Dopo aver ucciso Balman, Bronn ordina a Falyse di lasciare Stokeworth o di fare la stessa fine.',
+    },
+  },
+  brnCersei258: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who plotted Bronn’s death with Falyse and Balman. Cersei now fears that Falyse will spread word of it.',
+      it: 'La regina reggente, che ha tramato la morte di Bronn con Falyse e Balman. Ora Cersei teme che Falyse lo racconti in giro.',
+    },
+  },
+  brnLollys262: {
+    character: 'lollys-stokeworth',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, Lady of Stokeworth since Lady Tanda’s death. Bronn calls himself Lord Stokeworth.',
+      it: 'La moglie, signora di Stokeworth dalla morte di lady Tanda. Bronn si fa chiamare lord Stokeworth.',
+    },
+  },
+  brnCersei262: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, uneasy with Bronn ruling so near King’s Landing. Cersei wonders whether Falyse could be set against Bronn, but it is too late.',
+      it: 'La regina reggente, a disagio con Bronn signore così vicino ad Approdo del Re. Cersei si chiede se si possa usare Falyse contro Bronn, ma è troppo tardi.',
+    },
+  },
+  // Jaime, the show: "The Wars To Come" (41) to "Mother's Mercy" (50). His
+  // book chapters of A Feast for Crows are the King's Landing and
+  // Riverlands groups' (#1865).
+  jaiCersei41: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. Over their father’s body in the Great Sept, Cersei blames Jaime for freeing Tyrion, and so for their father’s death.',
+      it: 'La gemella. Davanti al corpo del padre nel Grande Tempio di Baelor, Cersei accusa Jaime di aver liberato Tyrion, e quindi della morte del padre.',
+    },
+  },
+  jaiCersei42: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister and lover', it: 'Sorella e amante' },
+    summary: {
+      en: 'His twin. Cersei shows Jaime a carved viper sent from Dorne with Myrcella’s necklace in its fangs, and Jaime promises to bring their daughter home.',
+      it: 'La gemella. Cersei mostra a Jaime una vipera intagliata arrivata da Dorne, con la collana di Myrcella tra le zanne, e Jaime promette di riportare a casa la loro figlia.',
+    },
+  },
+  jaiMyrcella42: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter by Cersei, raised as Jaime’s niece and now in Dorne. Jaime sets out to bring Myrcella home.',
+      it: 'La figlia avuta da Cersei, cresciuta come nipote di Jaime e ora a Dorne. Jaime parte per riportare Myrcella a casa.',
+    },
+  },
+  jaiBronn42: {
+    character: 'bronn',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The sellsword knight Jaime takes to Dorne. Cersei has given Bronn’s betrothed to another knight, and Jaime promises Bronn a better match.',
+      it: 'Il cavaliere mercenario che Jaime porta con sé a Dorne. Cersei ha dato la promessa sposa di Bronn a un altro cavaliere, e Jaime promette a Bronn un partito migliore.',
+    },
+  },
+  jaiBronn44: {
+    character: 'bronn',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The sellsword knight with Jaime in Dorne. Bronn rows them ashore and kills most of a Dornish patrol, while Jaime catches a blade on the golden hand.',
+      it: 'Il cavaliere mercenario che accompagna Jaime a Dorne. Bronn li porta a riva a remi e uccide quasi tutta una pattuglia dorniana, mentre Jaime para una lama con la mano d’oro.',
+    },
+  },
+  jaiTyrion44: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who killed their father. Jaime tells Bronn that, should the brothers ever meet again, Jaime will split Tyrion in two.',
+      it: 'Il fratello, che ha ucciso il padre. Jaime dice a Bronn che, se i due fratelli si rivedranno, Jaime taglierà Tyrion in due.',
+    },
+  },
+  jaiMyrcella46: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, whom Jaime finds kissing Trystane in the Water Gardens. As Jaime leads Myrcella away, the Sand Snakes attack.',
+      it: 'La figlia, che Jaime trova a baciare Trystane nei Giardini dell’Acqua. Mentre Jaime cerca di portare via Myrcella, attaccano le Serpi delle Sabbie.',
+    },
+  },
+  jaiTrystane46: {
+    character: 'trystane-martell',
+    type: { en: 'Myrcella’s betrothed', it: 'Promesso sposo di Myrcella' },
+    summary: {
+      en: 'Prince Doran’s son, betrothed to Myrcella. Suspicious of the blood on Jaime’s robes, Trystane reaches for a sword, and Bronn knocks the prince down.',
+      it: 'Il figlio del principe Doran, promesso sposo di Myrcella. Insospettito dal sangue sulle vesti di Jaime, Trystane mette mano alla spada, e Bronn stende il principe.',
+    },
+  },
+  jaiObara46: {
+    character: 'obara-sand',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'One of the Sand Snakes, who drives Jaime away from Myrcella with a spear.',
+      it: 'Una delle Serpi delle Sabbie, che con la lancia allontana Jaime da Myrcella.',
+    },
+  },
+  jaiAreo46: {
+    character: 'areo-hotah',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'Prince Doran’s captain, whose guards make everyone drop their weapons and take Jaime prisoner.',
+      it: 'Il capitano del principe Doran, le cui guardie fanno gettare le armi a tutti e fanno prigioniero Jaime.',
+    },
+  },
+  jaiBronn46: {
+    character: 'bronn',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The sellsword knight who slips into the Water Gardens with Jaime, and is taken prisoner with Jaime.',
+      it: 'Il cavaliere mercenario che entra con Jaime nei Giardini dell’Acqua e finisce prigioniero con Jaime.',
+    },
+  },
+  jaiMyrcella47: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, brought to Jaime’s quarters. Myrcella will not go back to King’s Landing: she means to marry Trystane.',
+      it: 'La figlia, portata negli alloggi di Jaime. Myrcella non vuole tornare ad Approdo del Re: vuole sposare Trystane.',
+    },
+  },
+  jaiDoran49: {
+    character: 'doran-martell',
+    type: { en: 'Prince of Dorne', it: 'Principe di Dorne' },
+    summary: {
+      en: 'The Prince of Dorne, who receives Jaime instead of taking Jaime’s head, and drinks to King Tommen. Myrcella may go home, with Trystane to take Oberyn’s seat on the small council.',
+      it: 'Il principe di Dorne, che riceve Jaime invece di fargli tagliare la testa, e brinda a re Tommen. Myrcella può tornare a casa, con Trystane che prenderà il posto di Oberyn nel concilio ristretto.',
+    },
+  },
+  jaiEllaria49: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour, who pours out the wine at Doran’s toast. Later Ellaria tells Jaime she knows Myrcella is Jaime’s daughter, and that the girl had no part in Oberyn’s death.',
+      it: 'L’amante di Oberyn, che al brindisi di Doran versa il vino a terra. Più tardi Ellaria dice a Jaime di sapere che Myrcella è figlia di Jaime, e che la ragazza non ha avuto parte nella morte di Oberyn.',
+    },
+  },
+  jaiMyrcella49: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who is to go home with Trystane at her side.',
+      it: 'La figlia, che tornerà a casa con Trystane al fianco.',
+    },
+  },
+  jaiTrystane49: {
+    character: 'trystane-martell',
+    type: { en: 'Myrcella’s betrothed', it: 'Promesso sposo di Myrcella' },
+    summary: {
+      en: 'Prince Doran’s son, who will go with Myrcella to King’s Landing. Trystane spares Bronn on one condition.',
+      it: 'Il figlio del principe Doran, che partirà con Myrcella per Approdo del Re. Trystane risparmia Bronn a una condizione.',
+    },
+  },
+  jaiBronn49: {
+    character: 'bronn',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The sellsword knight, freed once Jaime argues that Bronn only followed orders. Areo’s elbow is the price.',
+      it: 'Il cavaliere mercenario, liberato quando Jaime sostiene che Bronn ha solo eseguito gli ordini. Il prezzo è una gomitata di Areo.',
+    },
+  },
+  jaiMyrcella50: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter. On the ship Myrcella tells Jaime she knows he is her father, and is glad of it; then she dies in his arms.',
+      it: 'La figlia. Sulla nave Myrcella dice a Jaime di sapere che il padre è Jaime, e di esserne felice; poi muore tra le braccia di Jaime.',
+    },
+  },
+  jaiEllaria50: {
+    character: 'ellaria-sand',
+    type: { en: 'Oberyn’s paramour', it: 'Amante di Oberyn' },
+    summary: {
+      en: 'Oberyn’s paramour, who kisses Myrcella goodbye at the harbour with poisoned lips.',
+      it: 'L’amante di Oberyn, che al porto dà a Myrcella un bacio d’addio con le labbra avvelenate.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -35202,6 +35808,93 @@ export const season1Relationships = {
         road4.jaiBrienne216,
       ],
     },
+    // Stage 5 (#1859), the show: "The Wars To Come" (41) to "Mother's
+    // Mercy" (50). His book chapters of A Feast for Crows are left to the
+    // Riverlands group (#1865).
+    {
+      episode: 41,
+      chapter: 229,
+      source: 'episode',
+      value: [
+        dorne5.jaiCersei41,
+        road4.jaiTyrion40,
+        road4.jaiTywinKilled,
+        road4.jaiVarysEscape,
+        road4.jaiBrienne34,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 242,
+      source: 'episode',
+      value: [
+        dorne5.jaiCersei42,
+        dorne5.jaiMyrcella42,
+        dorne5.jaiBronn42,
+        road4.jaiTyrion40,
+        road4.jaiTywinKilled,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 239,
+      source: 'episode',
+      value: [
+        dorne5.jaiBronn44,
+        dorne5.jaiTyrion44,
+        dorne5.jaiMyrcella42,
+        dorne5.jaiCersei42,
+        road4.jaiTywinKilled,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'episode',
+      value: [
+        dorne5.jaiMyrcella46,
+        dorne5.jaiTrystane46,
+        dorne5.jaiObara46,
+        dorne5.jaiAreo46,
+        dorne5.jaiBronn46,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 266,
+      source: 'episode',
+      value: [
+        dorne5.jaiMyrcella47,
+        dorne5.jaiTrystane46,
+        dorne5.jaiObara46,
+        dorne5.jaiAreo46,
+        dorne5.jaiBronn46,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 310,
+      source: 'episode',
+      value: [
+        dorne5.jaiDoran49,
+        dorne5.jaiEllaria49,
+        dorne5.jaiMyrcella49,
+        dorne5.jaiTrystane49,
+        dorne5.jaiBronn49,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne5.jaiMyrcella50,
+        dorne5.jaiEllaria50,
+        dorne5.jaiDoran49,
+        dorne5.jaiTrystane49,
+        dorne5.jaiBronn49,
+      ],
+    },
   ],
   'tywin-lannister': [
     {
@@ -35682,6 +36375,81 @@ export const season1Relationships = {
       episode: 16,
       chapter: 115,
       value: [kingsLanding2.myrTyrionDorne, kingsLanding2.myrCerseiStays],
+    },
+    // Stage 5 (#1859). The show: "Unbowed, Unbent, Unbroken" (46) to
+    // "Mother's Mercy" (50), her death; her page keeps the cards she died
+    // with. The books: The Queenmaker (247) and The Princess in the Tower
+    // (266).
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'episode',
+      value: [
+        dorne5.myrTrystane46,
+        dorne5.myrJaime46,
+        dorne5.myrObara46,
+        dorne5.myrBronn46,
+        kingsLanding2.myrCerseiStays,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 266,
+      source: 'episode',
+      value: [
+        dorne5.myrJaime47,
+        dorne5.myrTrystane46,
+        dorne5.myrObara46,
+        dorne5.myrBronn46,
+        kingsLanding2.myrCerseiStays,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 310,
+      source: 'episode',
+      value: [
+        dorne5.myrTrystane49,
+        dorne5.myrDoran49,
+        dorne5.myrJaime49,
+        kingsLanding2.myrCerseiStays,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        dorne5.myrJaime50,
+        dorne5.myrEllaria50,
+        dorne5.myrTrystane50,
+        dorne5.myrDoran50,
+        kingsLanding2.myrCerseiStays,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'chapter',
+      value: [
+        dorne5.myrArianne247,
+        dorne5.myrArys247,
+        dorne5.myrGerold247,
+        kingsLanding2.myrCerseiStays,
+        kingsLanding2.myrTyrionDorne,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 266,
+      source: 'chapter',
+      value: [
+        dorne5.myrGerold266,
+        dorne5.myrArianne266,
+        dorne5.myrDoran266,
+        dorne5.myrArys247,
+        kingsLanding2.myrCerseiStays,
+      ],
     },
   ],
   'tommen-baratheon': [
@@ -36280,6 +37048,85 @@ export const season1Relationships = {
         kingsLanding4.brnLollys,
         kingsLanding4.brnCerseiPay,
         kingsLanding3.brnPodBook,
+      ],
+    },
+    // Stage 5 (#1859). The show: "The House of Black and White" (42) to
+    // "The Dance of Dragons" (49), his release. The books: Jaime II (242),
+    // Cersei VII (258) and Cersei VIII (262).
+    {
+      episode: 42,
+      chapter: 242,
+      source: 'episode',
+      value: [
+        dorne5.brnJaime42,
+        dorne5.brnCersei42,
+        dorne5.brnTyrion42,
+        dorne5.brnMyrcella42,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'episode',
+      value: [
+        dorne5.brnJaime46,
+        dorne5.brnTrystane46,
+        dorne5.brnObara46,
+        dorne5.brnAreo46,
+        dorne5.brnMyrcella46,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 266,
+      source: 'episode',
+      value: [
+        dorne5.brnObara47,
+        dorne5.brnJaime46,
+        dorne5.brnTrystane46,
+        dorne5.brnAreo46,
+        dorne5.brnMyrcella46,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 310,
+      source: 'episode',
+      value: [dorne5.brnAreo49, dorne5.brnTrystane49, dorne5.brnJaime49],
+    },
+    {
+      episode: 42,
+      chapter: 242,
+      source: 'chapter',
+      value: [
+        dorne5.brnLollys242,
+        dorne5.brnCersei242,
+        dorne5.brnTyrion242,
+        kingsLanding3.brnPodBook,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 258,
+      source: 'chapter',
+      value: [
+        dorne5.brnBalman258,
+        dorne5.brnFalyse258,
+        dorne5.brnCersei258,
+        dorne5.brnLollys242,
+        dorne5.brnTyrion242,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 262,
+      source: 'chapter',
+      value: [
+        dorne5.brnLollys262,
+        dorne5.brnCersei262,
+        dorne5.brnBalman258,
+        dorne5.brnFalyse258,
+        dorne5.brnTyrion242,
       ],
     },
   ],
@@ -38474,6 +39321,32 @@ export const season1Relationships = {
         crown.kgJaime,
       ],
     },
+    // Stage 5 (#1859): The Soiled Knight (239) and The Queenmaker (247), his
+    // death. His page keeps the cards he died with.
+    {
+      episode: 44,
+      chapter: 239,
+      source: 'chapter',
+      value: [
+        dorne5.aryArianne239,
+        dorne5.aryMyrcella239,
+        dorne5.aryDoran239,
+        dorne5.aryAreo239,
+        kingsLanding4.kgJoffreyDead,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 247,
+      source: 'chapter',
+      value: [
+        dorne5.aryArianne247,
+        dorne5.aryMyrcella247,
+        dorne5.aryAreo247,
+        dorne5.aryGerold247,
+        dorne5.aryDoran239,
+      ],
+    },
   ],
   'lancel-lannister': [
     { episode: 3, chapter: 31, value: [crown.lanRobert] },
@@ -38839,6 +39712,26 @@ export const season1Relationships = {
   ],
   'balon-swann': [
     { episode: 4, chapter: 30, source: 'chapter', value: [crown.balGregor] },
+    // Stage 5 (#1859): Cersei IV (243), sent to Dorne, and The Princess in
+    // the Tower (266), on the road to Sunspear.
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'chapter',
+      value: [dorne5.balCersei243, dorne5.balGregor243, dorne5.balDoran243],
+    },
+    {
+      episode: 49,
+      chapter: 266,
+      source: 'chapter',
+      value: [
+        dorne5.balDoran266,
+        dorne5.balArys266,
+        dorne5.balMyrcella266,
+        dorne5.balCersei243,
+        dorne5.balGregor243,
+      ],
+    },
   ],
   'robar-royce': [
     {
