@@ -50,9 +50,8 @@ stepped, 7 owner checks on a gate or a medium, the rest omitted.
 
 ## Filed
 
-Gates as episode / site chapter. Every new record shows the placeholder bust
-until the drawing child (#1851), and is `pending` → #1859 in the relationship
-registry.
+Gates as episode / site chapter. Every new record is drawn by #1851 (see
+"Drawings (#1851)"), and is `pending` → #1859 in the relationship registry.
 
 | Record                         | Show                                                                                                                                                                                   | Books                                                                                                                                                                                                  |
 | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -146,6 +145,37 @@ Not stepped:
   scene, the King's Landing group's (#1842).
 - The relationships of Bronn and Lollys still call them betrothed in the show;
   the relationship child (#1859) brings them up to date.
+
+## Drawings (#1851)
+
+First drawings, in `art/dorne.ts`:
+
+- Doran Martell: his wheeled chair, side on with the seat in 3/4.
+- Areo Hotah: his longaxe stood upright on the butt of its shaft, double-headed
+  as the books' Norvoshi axes are; the show's glaive-like blade is a stage at
+  the show's gate, 46 / 228, `source: 'episode'`, so each medium sees only its
+  own weapon.
+- Trystane Martell (show only): his sword in its scabbard, the belt buckled
+  round it.
+- Obara Sand: a spear stuck slanting in the ground, for the spear Oberyn tossed
+  at her feet, which both media tell at her gates.
+- Nymeria Sand (books only): her silk cape of cream and copper hung by its
+  clasp, a dagger's hilt showing from a fold, for her hidden blades (The Captain
+  of Guards).
+- Tyene Sand (books only): a square of embroidery and its needle (The Captain of
+  Guards).
+- Arianne Martell (books only): her headband of copper suns (The Captain of
+  Guards).
+- Gerold Dayne (books only): his longsword with the oilstone he hones it with
+  (The Queenmaker).
+
+No other stage: the captivities of Obara, Nym, Tyene and Arianne are states of
+the body; every role step (Trystane at 49, Arianne's heir at 266, Myrcella's,
+Arys's, Balon Swann's, Bronn's and Lollys's) leaves the drawing as it is;
+Myrcella's wound and scar (247, 266) are a state of the body, her ribbon
+untouched; Arys's death (247) and Myrcella's show death (50) are already drawn;
+Bronn's Stokeworth banner (242) is already drawn; Jaime and Bronn's Dornish
+disguise in the show touches neither drawing's object.
 
 ## Owner checks
 

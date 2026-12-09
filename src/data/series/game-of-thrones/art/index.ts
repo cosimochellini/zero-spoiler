@@ -10,6 +10,7 @@ import type { Stroke } from '~/lib/view/records'
 import { BRAAVOS_DRAWINGS } from './braavos'
 import { BROTHERHOOD_DRAWINGS, brotherhoodRedrawn } from './brotherhood'
 import { COURT_DRAWINGS, courtRedrawn } from './court'
+import { DORNE_DRAWINGS, dorneRedrawn } from './dorne'
 import { DRAGON_SIGIL, ESSOS_DRAWINGS, essosRedrawn } from './essos'
 import { IRONBORN_DRAWINGS, ironbornRedrawn } from './ironborn'
 import { NORTH_DRAWINGS, northRedrawn } from './north'
@@ -203,10 +204,11 @@ const PERSON: Stroke[] = [
  * `season-3.ts` for his book gate, in `wildlings.ts`; and Coldhands and the
  * three-eyed crow, Bran's road, in `north.ts`. Its Essos and Meereen cast,
  * Oznak zo Pahl, is drawn in `essos.ts` (#1762). The fifth stage's King's
- * Landing cast (#1842) is drawn in `court.ts` (#1850) and its Braavos cast
- * (#1844) in `braavos.ts` (#1852), with Arya's costume as a shellfish seller
- * among her stages in `winterfell.ts`. `satisfies` rather than an
- * annotation, so `ArtId` below stays the literal keys.
+ * Landing cast (#1842) is drawn in `court.ts` (#1850), its Dorne cast
+ * (#1843) in `dorne.ts` (#1851) and its Braavos cast (#1844) in `braavos.ts`
+ * (#1852), with Arya's costume as a shellfish seller among her stages in
+ * `winterfell.ts`. `satisfies` rather than an annotation, so `ArtId` below
+ * stays the literal keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -223,21 +225,12 @@ export const DRAWINGS = {
   ...WILDLING_DRAWINGS,
   ...SEASON_DRAWINGS,
   ...BROTHERHOOD_DRAWINGS,
+  ...DORNE_DRAWINGS,
   ...BRAAVOS_DRAWINGS,
   'eddard-stark': ICE_STANDING,
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #1843: the fifth stage's Dorne cast, `PERSON` until its drawing child
-  // (#1851) draws it.
-  'doran-martell': PERSON,
-  'areo-hotah': PERSON,
-  'trystane-martell': PERSON,
-  'obara-sand': PERSON,
-  'nymeria-sand': PERSON,
-  'tyene-sand': PERSON,
-  'arianne-martell': PERSON,
-  'gerold-dayne': PERSON,
   // #1846: the fifth stage's Winterfell cast, `PERSON` until its drawing
   // child (#1854) draws it.
   'walda-frey': PERSON,
@@ -293,6 +286,7 @@ export const REDRAWINGS: Redrawings = {
   ...wildlingsRedrawn,
   ...placesRedrawn,
   ...brotherhoodRedrawn,
+  ...dorneRedrawn,
   'eddard-stark': [
     {
       episode: 9,
