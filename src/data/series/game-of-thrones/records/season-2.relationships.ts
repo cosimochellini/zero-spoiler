@@ -7291,6 +7291,273 @@ const followUp4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Winterfell (#1862), stage 5: Ramsay and Brienne through season 5
+ * (episodes 41–50), the show's alone. The books bring Ramsay's wedding to
+ * A Dance with Dragons, past the stage (#852), and keep Brienne in the
+ * Riverlands (#1865). A show entry is ordered at a Dance chapter its
+ * episode lists, as `season-5.relationships.ts` explains. Facts from the
+ * Game of Thrones Wiki's season-5 episode pages.
+ */
+const winterfell5 = {
+  ramRoose43: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who scolds him for flaying Lord Cerwyn’s family: terror alone will not hold the North. Roose means to marry him to Sansa Stark.',
+      it: 'Suo padre, che lo rimprovera per aver scuoiato la famiglia di lord Cerwyn: il terrore da solo non basta a tenere il Nord. Roose vuole fargli sposare Sansa Stark.',
+    },
+  },
+  ramSansa43: {
+    character: 'sansa-stark',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The Stark girl Petyr brings to Winterfell for him to marry.',
+      it: 'La ragazza Stark che Petyr porta a Grande Inverno perché Ramsay la sposi.',
+    },
+  },
+  ramPetyr43: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who brings Sansa to Winterfell and warns Ramsay not to harm her.',
+      it: 'Ditocorto, che porta Sansa a Grande Inverno e avverte Ramsay di non farle del male.',
+    },
+  },
+  ramTheon43: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who serves the Boltons at table at Winterfell.',
+      it: 'Reek, che serve i Bolton a tavola a Grande Inverno.',
+    },
+  },
+  ramMyranda43: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The young woman in his bed, who watches Sansa arrive at Winterfell with jealousy.',
+      it: 'La ragazza che divide il letto con lui, e che guarda con gelosia l’arrivo di Sansa a Grande Inverno.',
+    },
+  },
+  ramMyranda45: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, jealous of Sansa: he once promised to marry Myranda. When she says she might marry too, he tells her she is his and warns her not to bore him.',
+      it: 'La sua amante, gelosa di Sansa: lui un tempo aveva promesso di sposare Myranda. Quando lei dice che potrebbe sposarsi anche lei, lui le dice che gli appartiene e la avverte di non annoiarlo.',
+    },
+  },
+  ramTheon45: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who admits Sansa found him in the kennels. Ramsay pretends to punish him and forgives him, then makes him apologise to Sansa at dinner and has him chosen to give her away.',
+      it: 'Reek, che ammette che Sansa lo ha trovato nei canili. Ramsay finge di punirlo e lo perdona, poi a cena lo costringe a chiedere scusa a Sansa e lo fa scegliere per accompagnarla all’altare.',
+    },
+  },
+  ramWalda45: {
+    character: 'walda-frey',
+    type: { en: 'Father’s wife', it: 'Moglie del padre' },
+    summary: {
+      en: 'Roose’s wife, who announces at dinner that she is carrying a son. Ramsay fears the child will cost him the North.',
+      it: 'La moglie di Roose, che a cena annuncia di aspettare un maschio. Ramsay teme che il bambino gli costi il Nord.',
+    },
+  },
+  ramRoose45: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who tells him how he was born, and asks Ramsay’s help against Stannis.',
+      it: 'Suo padre, che gli racconta come è nato e gli chiede aiuto contro Stannis.',
+    },
+  },
+  ramSansa45: {
+    character: 'sansa-stark',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'His betrothed. At dinner he toasts their wedding and taunts her through Reek.',
+      it: 'La sua promessa sposa. A cena brinda alle nozze e la tormenta servendosi di Reek.',
+    },
+  },
+  ramSansa46: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, wed in the godswood of Winterfell. On their wedding night he rapes her and makes Reek watch.',
+      it: 'Sua moglie, sposata nel parco degli dei di Grande Inverno. La prima notte di nozze la violenta e costringe Reek a guardare.',
+    },
+  },
+  ramTheon46: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, whom Ramsay lets call himself Theon Greyjoy to give Sansa away, then makes stay and watch the wedding night.',
+      it: 'Reek, a cui Ramsay permette di presentarsi come Theon Greyjoy per accompagnare Sansa all’altare, e che poi costringe a restare a guardare la prima notte di nozze.',
+    },
+  },
+  ramSansa47: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, kept locked in her room. On the walls he shows her the flayed old woman who promised her help, and tells her Reek told him everything. She reminds him of Walda’s child.',
+      it: 'Sua moglie, tenuta chiusa in camera. Sulle mura le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto, e le dice che Reek gli ha raccontato tutto. Lei gli ricorda il bambino di Walda.',
+    },
+  },
+  ramTheon47: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who brings him the candle Sansa meant as a signal for help.',
+      it: 'Reek, che gli porta la candela con cui Sansa voleva chiamare aiuto.',
+    },
+  },
+  ramRoose48: {
+    character: 'roose-bolton',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who would wait out Stannis inside Winterfell. Ramsay asks him for twenty good men to defeat Stannis instead.',
+      it: 'Suo padre, che vorrebbe aspettare Stannis dentro Grande Inverno. Ramsay gli chiede invece venti uomini validi per sconfiggere Stannis.',
+    },
+  },
+  ramStannis49: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant marching on Winterfell. Ramsay and twenty men raid Stannis’s camp by night, burning food, siege engines and horses.',
+      it: 'Il pretendente in marcia su Grande Inverno. Ramsay e venti uomini assaltano di notte l’accampamento di Stannis, bruciando viveri, macchine d’assedio e cavalli.',
+    },
+  },
+  ramStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The claimant whose host the Boltons rout before Winterfell. Ramsay finishes off the last of Stannis’s men.',
+      it: 'Il pretendente il cui esercito viene travolto dai Bolton davanti a Grande Inverno. Ramsay finisce gli ultimi uomini di Stannis.',
+    },
+  },
+  ramMyranda50: {
+    character: 'myranda',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'His lover, who stops Sansa on the walls with a bow. Reek throws Myranda to her death from the walls.',
+      it: 'La sua amante, che ferma Sansa sulle mura con l’arco. Reek getta Myranda dalle mura, uccidendola.',
+    },
+  },
+  ramSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who escapes her room during the battle. As Ramsay rides back, she leaps from the walls with Reek.',
+      it: 'Sua moglie, che durante la battaglia fugge dalla stanza. Mentre Ramsay torna, salta dalle mura con Reek.',
+    },
+  },
+  ramTheon50: {
+    character: 'theon-greyjoy',
+    type: { en: 'Servant', it: 'Servo' },
+    summary: {
+      en: 'Reek, who turns on Myranda and leaps from the walls with Sansa.',
+      it: 'Reek, che si rivolta contro Myranda e salta dalle mura con Sansa.',
+    },
+  },
+  briPodrick41: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who reminds her of her oath to Jaime. She tells Pod she wants no one following her, and that he is safe now to go his own way.',
+      it: 'Il suo scudiero, che le ricorda il giuramento fatto a Jaime. Lei risponde a Pod che non vuole nessuno al seguito, e che ora può andarsene per la sua strada.',
+    },
+  },
+  briSansa42: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, found at an inn with Littlefinger. Brienne swears to serve her, and Sansa refuses.',
+      it: 'La figlia maggiore di Catelyn, trovata in una locanda con Ditocorto. Brienne giura di servirla, e Sansa rifiuta.',
+    },
+  },
+  briPetyr42: {
+    character: 'petyr-baelish',
+    type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
+    summary: {
+      en: 'Littlefinger, who travels with Sansa. He points out that Brienne was accused of Renly’s murder, and his men chase her from the inn.',
+      it: 'Ditocorto, che viaggia con Sansa. Fa notare che Brienne è stata accusata dell’omicidio di Renly, e gli uomini di Petyr la inseguono fuori dalla locanda.',
+    },
+  },
+  briPodrick42: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, thrown from his horse in the chase. They set out after Sansa together.',
+      it: 'Il suo scudiero, sbalzato da cavallo durante l’inseguimento. Partono insieme sulle tracce di Sansa.',
+    },
+  },
+  briSansa43: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, whom Brienne follows north as Littlefinger takes her past Moat Cailin.',
+      it: 'La figlia maggiore di Catelyn, che Brienne segue verso nord mentre Ditocorto la porta oltre Moat Cailin.',
+    },
+  },
+  briPodrick43: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire. She tells him how Renly once danced with her, and offers to teach Pod the sword and riding.',
+      it: 'Il suo scudiero. Lei gli racconta di quando Renly ballò con lei, e si offre di insegnare a Pod a usare la spada e a cavalcare.',
+    },
+  },
+  briStannis43: {
+    character: 'stannis-baratheon',
+    type: { en: 'Renly’s killer', it: 'Assassino di Renly' },
+    summary: {
+      en: 'The king whose shadow, she believes, killed Renly. Brienne means to avenge Renly by killing Stannis.',
+      it: 'Il re la cui ombra, secondo lei, ha ucciso Renly. Brienne vuole vendicare Renly uccidendo Stannis.',
+    },
+  },
+  briSansa45: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, held by the Boltons. Through an old servant loyal to the Starks, Brienne tells Sansa to light a candle in a tower if she needs help.',
+      it: 'La figlia maggiore di Catelyn, nelle mani dei Bolton. Tramite una vecchia serva fedele agli Stark, Brienne fa sapere a Sansa di accendere una candela in una torre se avrà bisogno di aiuto.',
+    },
+  },
+  briPodrick45: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire. At an inn near Winterfell he suggests Sansa may be safer there; Brienne does not trust the Boltons.',
+      it: 'Il suo scudiero. In una locanda vicino a Grande Inverno suggerisce che lì Sansa potrebbe essere più al sicuro; Brienne non si fida dei Bolton.',
+    },
+  },
+  briStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'Renly’s killer', it: 'Assassino di Renly' },
+    summary: {
+      en: 'The king she blames for Renly’s murder. She leaves her watch when his army comes, finds Stannis wounded after the battle and swings her sword.',
+      it: 'Il re che ritiene colpevole dell’omicidio di Renly. Lascia il suo posto di guardia quando arriva l’esercito di Stannis, lo trova ferito dopo la battaglia e cala la spada.',
+    },
+  },
+  briSansa50: {
+    character: 'sansa-stark',
+    type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
+    summary: {
+      en: 'Catelyn’s elder daughter, whose signal Brienne watched for near Winterfell. Brienne leaves that watch when Stannis’s army comes.',
+      it: 'La figlia maggiore di Catelyn, di cui Brienne attendeva il segnale vicino a Grande Inverno. Brienne smette di attendere quando arriva l’esercito di Stannis.',
+    },
+  },
+  briPodrick50: {
+    character: 'podrick-payne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'Her squire, who warns her that Stannis’s army has come.',
+      it: 'Il suo scudiero, che la avverte dell’arrivo dell’esercito di Stannis.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * King's Landing (#1858), stage 5: Margaery, Mace and Osmund through season 5
  * (episodes 41–50) and A Feast for Crows (chapters 226–271). Facts from the
  * Game of Thrones Wiki's season-5 episode pages and A Wiki of Ice and Fire's
@@ -9591,6 +9858,92 @@ export const season2Relationships = {
         winterfell.ramRodrik,
       ],
     },
+    // Stage 5 (#1862), the show alone: Winterfell, "High Sparrow" (43) to
+    // "Mother's Mercy" (50).
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.ramRoose43,
+        winterfell5.ramSansa43,
+        winterfell5.ramPetyr43,
+        winterfell5.ramTheon43,
+        winterfell5.ramMyranda43,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.ramMyranda45,
+        winterfell5.ramTheon45,
+        winterfell5.ramWalda45,
+        winterfell5.ramRoose45,
+        winterfell5.ramSansa45,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 309,
+      source: 'episode',
+      value: [
+        winterfell5.ramSansa46,
+        winterfell5.ramTheon46,
+        winterfell5.ramMyranda45,
+        winterfell5.ramWalda45,
+        winterfell5.ramRoose45,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 318,
+      source: 'episode',
+      value: [
+        winterfell5.ramSansa47,
+        winterfell5.ramTheon47,
+        winterfell5.ramMyranda45,
+        winterfell5.ramWalda45,
+        winterfell5.ramRoose45,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 330,
+      source: 'episode',
+      value: [
+        winterfell5.ramRoose48,
+        winterfell5.ramSansa47,
+        winterfell5.ramTheon47,
+        winterfell5.ramMyranda45,
+        winterfell5.ramWalda45,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 334,
+      source: 'episode',
+      value: [
+        winterfell5.ramStannis49,
+        winterfell5.ramRoose48,
+        winterfell5.ramSansa47,
+        winterfell5.ramTheon47,
+        winterfell5.ramMyranda45,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.ramStannis50,
+        winterfell5.ramMyranda50,
+        winterfell5.ramSansa50,
+        winterfell5.ramTheon50,
+        winterfell5.ramRoose48,
+      ],
+    },
   ],
   'big-walder-frey': [
     {
@@ -11103,6 +11456,69 @@ export const season2Relationships = {
         road4.briSansa216,
         road4.briArya216,
         harrenhal3.briCatelyn195,
+      ],
+    },
+    // Stage 5 (#1862), the show alone: from "The Wars To Come" (41) to the
+    // watch near Winterfell and Stannis, "Mother's Mercy" (50). Her book
+    // search is the Riverlands group's (#1865).
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        winterfell5.briPodrick41,
+        road4.briArya40,
+        road4.briSandor40,
+        road4.briJaime34,
+        road4.briSansa34,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 275,
+      source: 'episode',
+      value: [
+        winterfell5.briSansa42,
+        winterfell5.briPetyr42,
+        winterfell5.briPodrick42,
+        road4.briJaime34,
+        road4.briArya40,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 292,
+      source: 'episode',
+      value: [
+        winterfell5.briSansa43,
+        winterfell5.briPodrick43,
+        winterfell5.briStannis43,
+        winterfell5.briPetyr42,
+        road4.briJaime34,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 304,
+      source: 'episode',
+      value: [
+        winterfell5.briSansa45,
+        winterfell5.briPodrick45,
+        winterfell5.briStannis43,
+        winterfell5.briPetyr42,
+        road4.briJaime34,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 323,
+      source: 'episode',
+      value: [
+        winterfell5.briStannis50,
+        winterfell5.briSansa50,
+        winterfell5.briPodrick50,
+        winterfell5.briPetyr42,
+        road4.briJaime34,
       ],
     },
   ],
