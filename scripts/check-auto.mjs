@@ -2,8 +2,8 @@
  * Runs a heavy local check one at a time, and picks it by machine load so an
  * agent among several parallel sessions does not choose by judgement (#1414).
  *
- * `node scripts/check-auto.mjs` (`npm run check:auto`) picks: below the core
- * count it runs the full `npm run check`; at or above it,
+ * `node scripts/check-auto.mjs` (`npm run check:auto`) picks once it holds the
+ * lock: below the core count it runs the full `npm run check`; at or above it,
  * `npm run check:content` with two Vitest workers. It prints the choice before
  * and after the run, the second line ready for a PR body.
  *
@@ -11,13 +11,23 @@
  * `npm run check` is this with `check:unlocked`.
  *
  * Either way the run holds a lock in the Git directory every worktree of the
- * clone shares, so a second check waits for the first (#1902). A check started
- * under one that holds it, `check:auto` running `npm run check`, does not wait
- * on its parent. The script exits as the check did.
+ * clone shares, so a second check waits for the first (#1902). The check runs
+ * in a process group of its own, and the lock stays live while any process of
+ * that group does, even when this wrapper is killed. A check started under one
+ * that holds the lock, `check:auto` running `npm run check`, does not wait on
+ * its parent. Outside a Git checkout, or where its directory cannot be
+ * written, the check runs without the lock. The script exits as the check did.
  */
 import { execFileSync, spawn } from 'node:child_process'
 import { once } from 'node:events'
-import { linkSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import {
+  linkSync,
+  readFileSync,
+  renameSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import process from 'node:process'
@@ -43,6 +53,19 @@ export function pickCheck(load, cores) {
   return { script, env, line }
 }
 
+/** A lock this old with no PID in it was left half written, not being written. */
+const GRACE_MS = 5000
+
+/** The signals passed on to the check. */
+const SIGNALS = /** @type {const} */ (['SIGINT', 'SIGTERM', 'SIGHUP'])
+
+/**
+ * @typedef {object} Lock
+ * @property {(group: number) => void} started Records the check's process
+ *   group, which keeps the lock live after this wrapper dies.
+ * @property {() => void} release Releases the lock.
+ */
+
 /**
  * The lock file, in the Git directory that every worktree of this clone
  * shares.
@@ -52,33 +75,42 @@ function lockFile() {
   const common = execFileSync(
     'git',
     ['rev-parse', '--path-format=absolute', '--git-common-dir'],
-    { encoding: 'utf8' },
+    { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] },
   )
   // fallow-ignore-next-line security-sink -- Git's own answer for this checkout and a literal file name.
   return path.join(common.trim(), 'check.lock')
 }
 
 /**
- * The process that holds the lock.
+ * Who holds the lock: the wrapper's PID and, once the check has started, its
+ * process group.
  * @param {string} file The lock file.
- * @returns {number} Its PID, or 0 when the file is gone.
+ * @returns {{ pid: number, group: number } | undefined} 0 for what the file
+ *   does not hold; undefined when the file is gone.
  */
 function holderOf(file) {
+  let text = ''
   try {
-    return Number(readFileSync(file, 'utf8'))
-  } catch {
-    return 0
+    text = readFileSync(file, 'utf8')
+  } catch (error) {
+    if (/** @type {NodeJS.ErrnoException} */ (error).code === 'ENOENT') {
+      return
+    }
   }
+  const [pid = 0, group = 0] = text
+    .split(' ')
+    .map((part) => (/^\d+$/u.test(part.trim()) ? Number(part) : 0))
+  return { pid, group }
 }
 
 /**
- * Whether a process is still running. A PID that is no number counts as dead.
- * @param {number} pid The PID.
+ * Whether a process, or with a negative id a process group, still runs.
+ * @param {number} id The PID, or minus the group id.
  * @returns {boolean} Whether it runs.
  */
-function isAlive(pid) {
+function isAlive(id) {
   try {
-    process.kill(pid, 0)
+    process.kill(id, 0)
     return true
   } catch (error) {
     // EPERM: it runs, under another user.
@@ -87,92 +119,183 @@ function isAlive(pid) {
 }
 
 /**
- * Tries once to take the lock. The PID goes into a file of its own first and
- * is then linked to the lock's name, which fails when the lock exists: no one
- * ever reads a lock without its PID.
+ * Whether a lock is left over: its check's process group has ended (a reused
+ * wrapper PID does not keep it), its wrapper died before starting a check, or
+ * it holds no PID and is older than the grace.
  * @param {string} file The lock file.
- * @returns {boolean} Whether this process now holds it.
+ * @param {{ pid: number, group: number }} holder Who holds it.
+ * @returns {boolean} Whether to take it over.
  */
-function tryLock(file) {
-  const own = `${file}.${String(process.pid)}`
-  writeFileSync(own, String(process.pid))
+function isStale(file, holder) {
+  if (holder.group > 0) {
+    return !isAlive(-holder.group)
+  }
+  if (holder.pid > 0) {
+    return !isAlive(holder.pid)
+  }
   try {
-    linkSync(own, file)
-    return true
-  } catch (error) {
-    if (/** @type {NodeJS.ErrnoException} */ (error).code !== 'EEXIST') {
-      throw error
-    }
+    return Date.now() - statSync(file).mtimeMs > GRACE_MS
+  } catch {
     return false
+  }
+}
+
+/**
+ * Writes the lock's content to a file of its own first, so no one ever reads
+ * it half written.
+ * @param {string} file The lock file.
+ * @param {string} text Its content.
+ * @param {(own: string) => void} place Puts the written file in place.
+ */
+function writeThrough(file, text, place) {
+  const own = `${file}.${String(process.pid)}`
+  writeFileSync(own, text)
+  try {
+    place(own)
   } finally {
     rmSync(own, { force: true })
   }
 }
 
 /**
- * Takes the lock, waiting while a running process holds it, and takes over a
- * lock whose process is dead.
+ * Tries once to take the lock: a hard link to the lock's name fails when the
+ * lock exists.
+ * @param {string} file The lock file.
+ * @returns {boolean} Whether this process now holds it.
+ */
+function tryLock(file) {
+  try {
+    writeThrough(file, String(process.pid), (own) => {
+      linkSync(own, file)
+    })
+    return true
+  } catch (error) {
+    if (/** @type {NodeJS.ErrnoException} */ (error).code !== 'EEXIST') {
+      throw error
+    }
+    return false
+  }
+}
+
+/**
+ * Takes the lock, waiting while its check runs, and takes over a lock that is
+ * left over.
  * @param {string} file The lock file.
  * @param {number} [pollMs] How often to look again while waiting.
- * @returns {Promise<() => void>} Releases the lock. A process that dies
- *   without calling it leaves a lock the next check takes over.
+ * @returns {Promise<Lock>} The lock.
  */
 export async function acquireLock(file, pollMs = 2000) {
   let waiting = false
   while (!tryLock(file)) {
     const holder = holderOf(file)
-    if (holder === 0) {
+    if (!holder) {
       continue
     }
-    if (!isAlive(holder)) {
-      // ponytail: two waiters that find the same dead holder can both take
-      // over. It needs a holder killed with SIGKILL and two waiters polling
-      // in the same instant; a rename-based takeover would close it.
+    if (isStale(file, holder)) {
+      // ponytail: two waiters that find the same left-over lock can both take
+      // over. It needs a check that ended without releasing and two waiters
+      // polling in the same instant; a rename-based takeover would close it.
       process.stdout.write(
-        `check lock: taking over from dead PID ${String(holder)}\n`,
+        `check lock: taking over ${file}, whose check has ended\n`,
       )
       rmSync(file, { force: true })
       continue
     }
     if (!waiting) {
       process.stdout.write(
-        `check lock: waiting for PID ${String(holder)}, which holds ${file}\n`,
+        `check lock: waiting for PID ${String(holder.pid)}, which holds ${file}\n`,
       )
       waiting = true
     }
     await setTimeout(pollMs)
   }
+  return {
+    started: (group) => {
+      writeThrough(file, `${String(process.pid)} ${String(group)}`, (own) => {
+        renameSync(own, file)
+      })
+    },
+    release: () => {
+      if (holderOf(file)?.pid === process.pid) {
+        rmSync(file, { force: true })
+      }
+    },
+  }
+}
+
+/**
+ * Takes the lock, or runs without it, with a line, where there is no Git
+ * checkout or its directory cannot be written.
+ * @returns {Promise<Lock | undefined>} The lock, if taken.
+ */
+async function takeLock() {
+  try {
+    return await acquireLock(lockFile())
+  } catch (error) {
+    const reason = String(/** @type {Error} */ (error).message).split(
+      '\n',
+      1,
+    )[0]
+    process.stdout.write(
+      `check lock: not taken (${reason}), running without it\n`,
+    )
+    return
+  }
+}
+
+/**
+ * Passes SIGINT, SIGTERM and SIGHUP on to a process group. The check's group
+ * is not the terminal's foreground one, so Ctrl-C reaches only this wrapper.
+ * @param {number} group The group id.
+ * @returns {() => void} Stops passing them on.
+ */
+function forwardSignals(group) {
+  const forward = (/** @type {NodeJS.Signals} */ signal) => {
+    try {
+      process.kill(-group, signal)
+    } catch {
+      // The group has already ended.
+    }
+  }
+  for (const signal of SIGNALS) {
+    process.on(signal, forward)
+  }
   return () => {
-    if (holderOf(file) === process.pid) {
-      rmSync(file, { force: true })
+    for (const signal of SIGNALS) {
+      process.off(signal, forward)
     }
   }
 }
 
 /**
- * Runs an npm script holding the lock, unless the check that started this one
- * holds it.
+ * Runs an npm script in a process group of its own and waits for the whole
+ * group, so the lock is released only once every step of the check is gone.
  * @param {string} script The npm script.
  * @param {Record<string, string>} env The extra environment it runs with.
+ * @param {Lock | undefined} lock The lock, if this run holds it.
  * @returns {Promise<{ status: number, signal: NodeJS.Signals | null }>}
  *   How it ended.
  */
-async function runLocked(script, env) {
-  const release =
-    process.env.CHECK_LOCK_HELD === undefined ?
-      await acquireLock(lockFile())
-    : undefined
+async function runCheck(script, env, lock) {
   const child = spawn('npm', ['run', script], {
-    stdio: 'inherit',
+    detached: true,
+    stdio: ['ignore', 'inherit', 'inherit'],
     env: { ...process.env, ...env, CHECK_LOCK_HELD: String(process.pid) },
   })
-  // Ctrl-C reaches the check too; a SIGTERM sent to this wrapper alone is
-  // passed on, so the lock is held until the check has stopped.
-  const forward = (/** @type {NodeJS.Signals} */ signal) => child.kill(signal)
-  process.on('SIGINT', forward).on('SIGTERM', forward)
+  const group = child.pid
+  if (group === undefined) {
+    const [error] = await once(child, 'error')
+    throw error
+  }
+  lock?.started(group)
+  const stop = forwardSignals(group)
   const [code, signal] = await once(child, 'exit')
-  process.off('SIGINT', forward).off('SIGTERM', forward)
-  release?.()
+  stop()
+  // A step can outlive npm by a moment; wait up to 10 s for the group.
+  for (let tries = 0; tries < 100 && isAlive(-group); tries += 1) {
+    await setTimeout(100)
+  }
+  lock?.release()
   // A check killed by a signal has no status.
   const status = typeof code === 'number' ? code : 1
   return { status, signal }
@@ -190,19 +313,21 @@ function exitAs({ status, signal }) {
 }
 
 async function main() {
-  // ponytail: POSIX only. Windows reports a load of 0, and spawning `npm`
-  // without a shell fails there. A wrapper killed with SIGKILL leaves the
-  // check running and its lock to the next check.
+  // ponytail: POSIX only. Windows reports a load of 0, has no process groups,
+  // and spawning `npm` without a shell fails there.
+  const lock =
+    process.env.CHECK_LOCK_HELD === undefined ? await takeLock() : undefined
   const named = process.argv[2]
   if (named) {
-    exitAs(await runLocked(named, {}))
+    exitAs(await runCheck(named, {}, lock))
   }
+  // Measured once the lock is taken, not while the previous check runs.
   const { script, env, line } = pickCheck(
     os.loadavg()[0],
     os.availableParallelism(),
   )
   process.stdout.write(`${line}\n`)
-  const result = await runLocked(script, env)
+  const result = await runCheck(script, env, lock)
   const outcome = result.signal ?? `exit ${String(result.status)}`
   process.stdout.write(`${line}, ${outcome}\n`)
   exitAs(result)

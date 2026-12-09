@@ -3,10 +3,12 @@ import { execFileSync, spawn } from 'node:child_process'
 import { once } from 'node:events'
 import {
   existsSync,
+  mkdirSync,
   mkdtempSync,
   readFileSync,
   realpathSync,
   rmSync,
+  utimesSync,
   writeFileSync,
 } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -45,6 +47,29 @@ async function until(condition) {
   }
 }
 
+/**
+ * Whether a process runs.
+ * @param {number} pid The PID.
+ * @returns {boolean} Whether it runs.
+ */
+function runs(pid) {
+  try {
+    process.kill(pid, 0)
+    return true
+  } catch {
+    return false
+  }
+}
+
+/**
+ * Reads a PID a test step wrote.
+ * @param {string} file Its file.
+ * @returns {number} The PID, or 0 before it is written.
+ */
+function pidIn(file) {
+  return existsSync(file) ? Number(readFileSync(file, 'utf8')) : 0
+}
+
 describe('the check lock', () => {
   const script = path.join(import.meta.dirname, 'check-auto.mjs')
   // A Git hook (the pre-push test run) exports GIT_DIR, and `git rev-parse`
@@ -54,39 +79,57 @@ describe('the check lock', () => {
       ([name]) => !name.startsWith('GIT_') && name !== 'CHECK_LOCK_HELD',
     ),
   )
+  let base = ''
   let folder = ''
   let lock = ''
-  const runs = []
+  let inner = ''
+  let linger = ''
+  const started = []
   beforeAll(() => {
-    folder = mkdtempSync(path.join(tmpdir(), 'check-lock-test-'))
+    base = mkdtempSync(path.join(tmpdir(), 'check-lock-test-'))
+    folder = path.join(base, 'repo')
     execFileSync('git', ['init', '--quiet', folder], { env })
     lock = path.join(realpathSync(folder), '.git', 'check.lock')
-    const hold = 'node -e "setInterval(() => {}, 1000)"'
+    inner = path.join(folder, 'inner.pid')
+    linger = path.join(folder, 'linger.pid')
+    // A step under a shell, as in `check:unlocked`: a sleep the shell starts
+    // in the background, which a signal to npm alone would orphan, and one
+    // that ignores SIGTERM and outlives npm by two seconds.
+    const step =
+      'sh -c \'sleep 60 & echo $! > inner.pid; (trap "" TERM; sleep 2) & echo $! > linger.pid; wait\''
     const nested = `node ${JSON.stringify(script)} quick`
-    writeFileSync(
-      path.join(folder, 'package.json'),
-      JSON.stringify({ scripts: { hold, quick: 'node -e ""', nested } }),
-    )
+    const scripts = { step, quick: 'node -e ""', nested }
+    for (const dir of [folder, path.join(base, 'plain')]) {
+      mkdirSync(dir, { recursive: true })
+      writeFileSync(path.join(dir, 'package.json'), JSON.stringify({ scripts }))
+    }
   })
   afterAll(() => {
-    for (const run of runs) {
+    for (const run of started) {
       run.kill('SIGKILL')
     }
-    rmSync(folder, { recursive: true, force: true })
+    for (const file of [inner, linger]) {
+      const pid = pidIn(file)
+      if (pid > 0 && runs(pid)) {
+        process.kill(pid, 'SIGKILL')
+      }
+    }
+    rmSync(base, { recursive: true, force: true })
   })
 
   /**
-   * Starts a locked run of an npm script in the test repository.
+   * Starts a locked run of an npm script.
    * @param {string} name The script.
+   * @param {string} [cwd] Where, the test repository by default.
    * @returns {{ child: import('node:child_process').ChildProcess, out: () => string }} The run and what it printed.
    */
-  const start = (name) => {
+  const start = (name, cwd = folder) => {
     const child = spawn(process.execPath, [script, name], {
-      cwd: folder,
-      env,
+      cwd,
+      env: { ...env, GIT_CEILING_DIRECTORIES: base },
       stdio: ['ignore', 'pipe', 'ignore'],
     })
-    runs.push(child)
+    started.push(child)
     let out = ''
     child.stdout.on('data', (chunk) => {
       out += String(chunk)
@@ -94,20 +137,49 @@ describe('the check lock', () => {
     return { child, out: () => out }
   }
 
-  it('makes a second check wait, and lets it go when the first is stopped', async () => {
-    const first = start('hold')
-    await until(() => existsSync(lock))
+  /**
+   * Starts the step and waits until both its sleeps run.
+   * @returns {Promise<{ run: ReturnType<typeof start>, shell: number, lingering: number }>} The run and the sleeps' PIDs.
+   */
+  const startStep = async () => {
+    rmSync(inner, { force: true })
+    rmSync(linger, { force: true })
+    const run = start('step')
+    await until(() => pidIn(inner) > 0 && pidIn(linger) > 0)
+    return { run, shell: pidIn(inner), lingering: pidIn(linger) }
+  }
+
+  it('makes a second check wait, and on SIGTERM stops the whole check before letting it go', async () => {
+    const { run: first, shell, lingering } = await startStep()
     const second = start('quick')
     await until(() => second.out().includes('check lock: waiting for PID'))
     expect(second.child.exitCode).toBeNull()
     first.child.kill('SIGTERM')
     const [, signal] = await once(first.child, 'exit')
     expect(signal).toBe('SIGTERM')
+    expect(runs(shell)).toBe(false)
+    expect(runs(lingering)).toBe(false)
     const [status] = await once(second.child, 'exit')
     expect(status).toBe(0)
     // Released by the first run, not taken over from it.
     expect(second.out()).not.toContain('taking over')
     expect(existsSync(lock)).toBe(false)
+  }, 30_000)
+
+  it('keeps the lock while the check runs after its wrapper was killed with SIGKILL', async () => {
+    const { run: first, shell } = await startStep()
+    first.child.kill('SIGKILL')
+    await once(first.child, 'exit')
+    const second = start('quick')
+    await until(() => second.out().includes('check lock: waiting for PID'))
+    await setTimeout(500)
+    expect(second.child.exitCode).toBeNull()
+    expect(runs(shell)).toBe(true)
+    const [, group] = readFileSync(lock, 'utf8').split(' ').map(Number)
+    process.kill(-group, 'SIGKILL')
+    const [status] = await once(second.child, 'exit')
+    expect(status).toBe(0)
+    expect(second.out()).toContain('taking over')
   }, 30_000)
 
   it('releases the lock when the check ends, and a nested check does not wait', async () => {
@@ -125,8 +197,15 @@ describe('the check lock', () => {
     const run = start('quick')
     const [status] = await once(run.child, 'exit')
     expect(status).toBe(0)
-    expect(run.out()).toContain(`taking over from dead PID ${String(dead.pid)}`)
+    expect(run.out()).toContain('taking over')
     expect(existsSync(lock)).toBe(false)
+  }, 30_000)
+
+  it('runs without the lock outside a Git checkout', async () => {
+    const run = start('quick', path.join(base, 'plain'))
+    const [status] = await once(run.child, 'exit')
+    expect(status).toBe(0)
+    expect(run.out()).toContain('check lock: not taken')
   }, 30_000)
 })
 
@@ -141,17 +220,27 @@ describe('acquireLock', () => {
 
   it('waits for a running holder and takes the lock once it is released', async () => {
     const lock = path.join(folder, 'held.lock')
-    const release = await acquireLock(lock, 20)
+    const first = await acquireLock(lock, 20)
     expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
     const second = acquireLock(lock, 20)
     expect(await Promise.race([second, setTimeout(100, 'waiting')])).toBe(
       'waiting',
     )
-    release()
-    const releaseSecond = await second
+    first.release()
+    const taken = await second
     expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
-    releaseSecond()
+    taken.release()
     expect(existsSync(lock)).toBe(false)
+  })
+
+  it('takes over a lock left with no PID once it is older than the grace', async () => {
+    const lock = path.join(folder, 'empty.lock')
+    writeFileSync(lock, '')
+    const old = Date.now() / 1000 - 60
+    utimesSync(lock, old, old)
+    const release = await acquireLock(lock, 20)
+    expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
+    release.release()
   })
 
   it('takes over from a dead holder', async () => {
@@ -159,8 +248,8 @@ describe('acquireLock', () => {
     const dead = spawn(process.execPath, ['-e', ''])
     await once(dead, 'exit')
     writeFileSync(lock, String(dead.pid))
-    const release = await acquireLock(lock, 20)
+    const taken = await acquireLock(lock, 20)
     expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
-    release()
+    taken.release()
   })
 })
