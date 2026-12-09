@@ -841,6 +841,12 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'asha-greyjoy',
       'aeron-greyjoy',
       'victarion-greyjoy',
+      // Brienne and Podrick belong to the Winterfell row (#1862, PR #1913),
+      // which authors their show snapshots; this group authors only their
+      // book search (A Feast for Crows). They sit here until #1913 lands,
+      // and the merge moves them, or the duplicate check above fails.
+      'brienne-of-tarth',
+      'podrick-payne',
     ],
   },
 ]
@@ -16974,6 +16980,7 @@ describe.each(LOCALES)(
       { owner: 'euron-greyjoy', at: 245, person: 'aeron-greyjoy' },
       { owner: 'euron-greyjoy', at: 255, person: 'victarion-greyjoy' },
       { owner: 'euron-greyjoy', at: 255, person: 'asha-greyjoy' },
+      { owner: 'euron-greyjoy', at: 255, person: 'aeron-greyjoy' },
       { owner: 'emmon-frey', at: 270, person: 'jaime-lannister' },
       { owner: 'daven-lannister', at: 270, person: 'jaime-lannister' },
       { owner: 'daven-lannister', at: 270, person: 'ryman-frey' },

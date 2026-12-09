@@ -1944,7 +1944,7 @@ const braavos = {
  * Jaime VI, Brienne VIII and Jaime VII (264, 268, 270). No episode lists
  * Brienne III or IV (240, 246), which take 57 with Brienne V, or Brienne
  * VII (263), which takes 58 with Brienne VIII. Facts from A Wiki of Ice and
- * Fire's Feast chapters 14, 18, 19, 20, 29, 33, 42 and 44.
+ * Fire's Feast chapters 14, 18, 19, 20, 25, 29, 33, 37, 42 and 44.
  */
 const riverlands = {
   // Hyle Hunt, the books: Brienne III (240), his gate, to Brienne VIII
@@ -2120,6 +2120,14 @@ const riverlands = {
     summary: {
       en: 'Balon’s daughter, who has fled the Iron Islands with those loyal to her.',
       it: 'La figlia di Balon, fuggita dalle Isole di Ferro con chi le è rimasto fedele.',
+    },
+  },
+  eurAeron255: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'The younger brother, a priest, who led the kingsmoot hoping for Victarion. After the captains made Euron king, Aeron vowed to find a way to bring Euron down.',
+      it: 'Il fratello minore, un sacerdote, che ha guidato l’acclamazione di re sperando in Victarion. Dopo che i capitani hanno acclamato re Euron, Aeron ha giurato di trovare un modo per far cadere Euron.',
     },
   },
   // Genna Lannister, the books: Jaime V (259), her gate.
@@ -3291,7 +3299,7 @@ export const season5Relationships = {
         riverlands.eurVictarion255,
         riverlands.eurDaenerys255,
         riverlands.eurAsha255,
-        riverlands.eurAeron245,
+        riverlands.eurAeron255,
       ],
     },
   ],

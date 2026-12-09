@@ -4360,8 +4360,8 @@ const riverlands5 = {
     character: 'brienne-of-tarth',
     type: { en: 'Prisoner', it: 'Prigioniera' },
     summary: {
-      en: 'The wounded woman the outlaws carry to Lady Stoneheart. Lem, now wearing Sandor Clegane’s helm, tells Brienne that Lady Stoneheart wants her hanged for her crimes.',
-      it: 'La donna ferita che i fuorilegge portano da Lady Stoneheart. Lem, che ora porta l’elmo di Sandor Clegane, dice a Brienne che Lady Stoneheart la vuole impiccata per i suoi crimini.',
+      en: 'The wounded woman the outlaws carry to Lady Stoneheart. Lem, now wearing Sandor Clegane’s helm, tells Brienne that Lady Stoneheart wants Brienne hanged.',
+      it: 'La donna ferita che i fuorilegge portano da Lady Stoneheart. Lem, che ora porta l’elmo di Sandor Clegane, dice a Brienne che Lady Stoneheart vuole Brienne impiccata.',
     },
   },
   lemCatelyn268: {
@@ -4403,7 +4403,7 @@ const riverlands5 = {
     type: { en: 'Captor', it: 'Carceriere' },
     summary: {
       en: 'The Lord Commander who takes Riverrun. When Jeyne’s mother moves to slap Jeyne, Jaime steps in and gently sends Jeyne from the room, then sends Jeyne west under guard.',
-      it: 'Il Lord Comandante che prende Delta delle Acque. Quando la madre di Jeyne fa per schiaffeggiarla, Jaime interviene e fa uscire Jeyne con gentilezza, poi la manda a ovest sotto scorta.',
+      it: 'Il Lord Comandante che prende Delta delle Acque. Quando la madre di Jeyne fa per schiaffeggiare Jeyne, Jaime interviene e fa uscire Jeyne con gentilezza, poi manda Jeyne a ovest sotto scorta.',
     },
   },
   jeyBrynden270: {
@@ -4429,7 +4429,7 @@ const riverlands5 = {
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
       en: 'The Lord Commander, who has Edmure cut loose from Ryman’s noose. When Ryman protests, Jaime strikes Ryman with the golden hand and sends Ryman back to the Twins.',
-      it: 'Il Lord Comandante, che fa liberare Edmure dal cappio di Ryman. Quando Ryman protesta, Jaime colpisce Ryman con la mano d’oro e lo rimanda alle Torri Gemelle.',
+      it: 'Il Lord Comandante, che fa liberare Edmure dal cappio di Ryman. Quando Ryman protesta, Jaime colpisce Ryman con la mano d’oro e rimanda Ryman alle Torri Gemelle.',
     },
   },
   rymEdmure264: {

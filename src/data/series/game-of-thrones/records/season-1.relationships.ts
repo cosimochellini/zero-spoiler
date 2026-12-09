@@ -29368,8 +29368,8 @@ const riverlands5 = {
     character: 'brienne-of-tarth',
     type: { en: 'Woman he sends out', it: 'Donna che manda in missione' },
     summary: {
-      en: 'The woman he sent to find Catelyn’s daughters. When Ronnet Connington mocks Brienne at Harrenhal, Jaime strikes Ronnet with the golden hand and makes Ronnet call her by her name.',
-      it: 'La donna che ha mandato a cercare le figlie di Catelyn. Quando a Harrenhal Ronnet Connington deride Brienne, Jaime colpisce Ronnet con la mano d’oro e pretende che la chiami per nome.',
+      en: 'The woman he sent to find Catelyn’s daughters. When Ronnet Connington mocks Brienne at Harrenhal, Jaime strikes Ronnet with the golden hand and makes Ronnet call Brienne by her name.',
+      it: 'La donna che ha mandato a cercare le figlie di Catelyn. Quando a Harrenhal Ronnet Connington deride Brienne, Jaime colpisce Ronnet con la mano d’oro e pretende che Ronnet chiami Brienne per nome.',
     },
   },
   jaiCersei256: {
