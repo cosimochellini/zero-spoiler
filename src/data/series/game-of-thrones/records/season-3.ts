@@ -455,7 +455,7 @@ export const season3: ThronesSaga = {
         // she goes free once she swears allegiance to Prince Doran, "The
         // Dance of Dragons" (episode 49). Chapters 247 and 266, which the
         // episodes adapt for the plot, only order them.
-        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 46, chapter: 247, source: 'episode', value: 'captured' },
         { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
       ],
       affiliation: [

@@ -39,20 +39,20 @@ const RECORDS: {
   { id: 'areo-hotah', episode: 46, chapter: 228 },
   { id: 'trystane-martell', episode: 46, chapter: 247, source: 'episode' },
   // The Captain of Guards ends with the Sand Snakes in the Spear Tower.
-  { id: 'obara-sand', episode: 44, chapter: 228, opensInBooks: 'imprisoned' },
+  { id: 'obara-sand', episode: 44, chapter: 228, opensInBooks: 'captured' },
   {
     id: 'nymeria-sand',
     episode: 42,
     chapter: 228,
     source: 'chapter',
-    opens: 'imprisoned',
+    opens: 'captured',
   },
   {
     id: 'tyene-sand',
     episode: 42,
     chapter: 228,
     source: 'chapter',
-    opens: 'imprisoned',
+    opens: 'captured',
   },
   { id: 'arianne-martell', episode: 42, chapter: 228, source: 'chapter' },
   { id: 'gerold-dayne', episode: 46, chapter: 247, source: 'chapter' },
@@ -170,7 +170,7 @@ const STATUS_STEPS: {
   source?: Unit
   value: CharacterStatus
 }[] = [
-  { id: 'obara-sand', episode: 46, chapter: 228, value: 'imprisoned' },
+  { id: 'obara-sand', episode: 46, chapter: 228, value: 'captured' },
   // The show's release in Doran's courtyard, with Ellaria; the books' keeps
   // its later threshold in A Dance with Dragons (#852).
   { id: 'obara-sand', episode: 49, chapter: 310, value: 'alive' },
@@ -195,7 +195,7 @@ const STATUS_STEPS: {
       episode: 46,
       chapter: 247,
       source: 'episode' as const,
-      value: 'imprisoned' as const,
+      value: 'captured' as const,
     },
     {
       id,
@@ -514,7 +514,7 @@ describe('the stage’s edge', () => {
         character('obara-sand'),
         'status',
       ),
-    ).toBe('imprisoned')
+    ).toBe('captured')
   })
 
   it('keeps Arianne in the Spear Tower for a reader of the books at 271', () => {

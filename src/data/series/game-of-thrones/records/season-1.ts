@@ -4577,7 +4577,7 @@ export const season1: ThronesSaga = {
         // Stage 5 (#1842): the Faith takes her at the Great Sept and the
         // septas lock her in a cell: "The Gift" (episode 47) and Cersei X
         // (site chapter 269).
-        { episode: 47, chapter: 269, value: 'imprisoned' },
+        { episode: 47, chapter: 269, value: 'captured' },
         // Back in the Red Keep after her walk of atonement, awaiting trial:
         // "Mother's Mercy" (episode 50). The books tell the walk in Cersei II
         // of A Dance with Dragons (site chapter 337), so that later pin
@@ -4659,7 +4659,7 @@ export const season1: ThronesSaga = {
         // Prince Doran receives him and agrees to send Myrcella home with
         // him, "The Dance of Dragons" (episode 49). The books' Jaime never
         // goes to Dorne; chapters 247 and 266 only order them.
-        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 46, chapter: 247, source: 'episode', value: 'captured' },
         { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
@@ -5331,7 +5331,7 @@ export const season1: ThronesSaga = {
         // of Dragons" (episode 49). The books' Bronn never goes to Dorne;
         // chapters 247 and 266, which the episodes adapt for the plot in the
         // Water Gardens, only order them.
-        { episode: 46, chapter: 247, source: 'episode', value: 'imprisoned' },
+        { episode: 46, chapter: 247, source: 'episode', value: 'captured' },
         { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
       ],
     },
@@ -6211,7 +6211,7 @@ export const season1: ThronesSaga = {
         // (episode 44). The books never arrest him (he leads the assault on
         // Dragonstone instead); chapter 258, Cersei VII, the chapter the
         // episode adapts for him, only orders it.
-        { episode: 44, chapter: 258, source: 'episode', value: 'imprisoned' },
+        { episode: 44, chapter: 258, source: 'episode', value: 'captured' },
         { episode: 60, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
