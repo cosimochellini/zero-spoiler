@@ -27733,6 +27733,902 @@ const dorne5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, the Wall (#1861): Jon's command, Stannis's household and the
+ * march, Hardhome and the mutiny in the show (episodes 41-50); Sam's
+ * voyage with Gilly and Aemon to Oldtown in the books (A Feast for Crows,
+ * chapters 231-271). A show entry's chapter only orders it: the chapter its
+ * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
+ * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
+ * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
+ * 271: 50; 252, which episode 42 also lists, is ordered
+ * with 241 at 43). Jon's command,
+ * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
+ * Dragons' in the books, so no book card tells them.
+ */
+const wall5 = {
+  jnMance41: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The captive wildling king. Jon carries Stannis’s offer to Mance: kneel, and the free folk fight for Stannis. Mance refuses, and as he burns at the stake Jon ends it with an arrow.',
+      it: 'Il re dei bruti prigioniero. Jon porta a Mance l’offerta di Stannis: inginocchiarsi, e i bruti combatteranno per Stannis. Mance rifiuta, e mentre brucia sul rogo Jon pone fine all’agonia di Mance con una freccia.',
+    },
+  },
+  jnStannis41: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who wants the free folk to fight for him against the Boltons. When Mance will not kneel, Stannis has Mance burned.',
+      it: 'Il re a Castello Nero, che vuole i bruti al proprio fianco contro i Bolton. Quando Mance rifiuta di inginocchiarsi, Stannis fa bruciare Mance.',
+    },
+  },
+  jnMelisandre41: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who takes Jon to Stannis on top of the Wall and lights Mance’s pyre.',
+      it: 'La sacerdotessa rossa, che accompagna Jon da Stannis in cima alla Barriera e accende il rogo di Mance.',
+    },
+  },
+  jnStannis42: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who offers to make Jon a Stark and Lord of Winterfell if Jon leaves the Watch and rallies the North for Stannis. Jon means to refuse.',
+      it: 'Il re, che offre a Jon il nome degli Stark e Grande Inverno se lascerà i Guardiani della notte e radunerà il Nord per Stannis. Jon intende rifiutare.',
+    },
+  },
+  jnSam42: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who puts Jon’s name forward at the choosing. The vote is tied, and Jon is chosen Lord Commander.',
+      it: 'L’amico che propone il nome di Jon alla scelta. Il voto finisce in parità, e Jon viene eletto Lord Comandante.',
+    },
+  },
+  jnAemon42: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester who oversees the choosing. When the vote is tied, Aemon casts the last vote, for Jon.',
+      it: 'Il maestro che presiede la scelta. Quando i voti sono pari, Aemon dà l’ultimo voto a Jon.',
+    },
+  },
+  jnAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The candidate Janos puts forward at the choosing. Alliser ties with Jon and loses on Aemon’s vote.',
+      it: 'Il candidato che Janos propone alla scelta. Alliser pareggia con Jon e perde per il voto di Aemon.',
+    },
+  },
+  jnJanos43: {
+    character: 'janos-slynt',
+    type: { en: 'Condemned', it: 'Condannato' },
+    summary: {
+      en: 'The brother who refuses an order from Jon three times before the whole hall. Jon beheads Janos in the yard with Longclaw.',
+      it: 'Il confratello che rifiuta per tre volte un ordine di Jon davanti a tutta la sala. Jon decapita Janos nel cortile con Lungo Artiglio.',
+    },
+  },
+  jnOlly43: {
+    character: 'olly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The boy who serves him. Olly brings Jon his sword for Janos’s execution.',
+      it: 'Il ragazzo al suo servizio. Olly porta a Jon la spada per l’esecuzione di Janos.',
+    },
+  },
+  jnAlliser43: {
+    character: 'alliser-thorne',
+    type: { en: 'First Ranger', it: 'Primo Ranger' },
+    summary: {
+      en: 'The rival, a brother of long service, whom Jon names First Ranger. Alliser stands aside when Jon has Janos taken out.',
+      it: 'Il rivale, uomo di lunga esperienza, che Jon nomina Primo Ranger. Alliser si fa da parte quando Jon fa portare fuori Janos.',
+    },
+  },
+  jnStannis43: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, whose offer Jon turns down as Lord Commander. Stannis will march on the Boltons soon, and nods when Jon beheads Janos.',
+      it: 'Il re, di cui da Lord Comandante Jon rifiuta l’offerta. Stannis marcerà presto contro i Bolton, e approva con un cenno quando Jon decapita Janos.',
+    },
+  },
+  jnDavos43: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Stannis’s Hand, who asks Jon to think on one line of the Watch’s oath: the shield that guards the realms of men.',
+      it: 'Il Primo Cavaliere di Stannis, che invita Jon a riflettere su un verso del giuramento dei Guardiani della notte: lo scudo che protegge i regni degli uomini.',
+    },
+  },
+  jnMelisandre44: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who asks Jon to help Stannis take Winterfell and offers herself to Jon. Jon refuses: he still loves Ygritte.',
+      it: 'La sacerdotessa rossa, che chiede a Jon di aiutare Stannis a prendere Grande Inverno e si offre a Jon. Jon rifiuta: ama ancora Ygritte.',
+    },
+  },
+  jnSam44: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who helps Jon with the Watch’s letters and talks him into asking Roose Bolton for recruits. The Watch takes no side.',
+      it: 'L’amico che aiuta Jon con le lettere dei Guardiani e lo convince a chiedere reclute a Roose Bolton. I Guardiani della notte non si schierano.',
+    },
+  },
+  jnAemon45: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, whom Jon asks for counsel before an order half the Watch will hate. Aemon tells Jon to trust his command.',
+      it: 'Il vecchio maestro, a cui Jon chiede consiglio prima di un ordine che metà dei Guardiani odierà. Aemon dice a Jon di fidarsi del proprio comando.',
+    },
+  },
+  jnTormund45: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief Jon frees from his chains. Tormund agrees to bring the free folk south of the Wall, if Jon goes north with him.',
+      it: 'Il capo dei bruti che Jon libera dalle catene. Tormund accetta di portare i bruti a sud della Barriera, se Jon andrà a nord con lui.',
+    },
+  },
+  jnEdd45: {
+    character: 'eddison-tollett',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who will not accept a pact with the wildlings who killed Grenn and Pyp.',
+      it: 'L’amico che non accetta un patto con i bruti che hanno ucciso Grenn e Pyp.',
+    },
+  },
+  jnStannis45: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who leaves Castle Black with his army to march on the Boltons at Winterfell.',
+      it: 'Il re, che lascia Castello Nero con l’esercito per marciare sui Bolton a Grande Inverno.',
+    },
+  },
+  jnSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who gives Jon dragonglass before Jon leaves for the north with Tormund. While Jon is away, Sam lays Aemon to rest.',
+      it: 'L’amico che dà a Jon del vetro di drago prima che Jon parta verso nord con Tormund. In assenza di Jon, Sam dà l’ultimo saluto ad Aemon.',
+    },
+  },
+  jnAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester who counselled him. Aemon dies of old age while Jon is away.',
+      it: 'Il vecchio maestro che lo ha consigliato. Aemon muore di vecchiaia mentre Jon è lontano.',
+    },
+  },
+  jnTormund47: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief Jon freed. Jon goes north with Tormund to bring back the free folk.',
+      it: 'Il capo dei bruti liberato da Jon. Jon parte con Tormund verso nord per riportare indietro i bruti.',
+    },
+  },
+  jnTormund48: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief at his side at Hardhome. Tormund speaks for Jon to the elders, and they escape the dead together by boat.',
+      it: 'Il capo dei bruti al suo fianco ad Aspra Dimora. Tormund difende Jon davanti agli anziani, e insieme sfuggono ai morti su una barca.',
+    },
+  },
+  jnEdd48: {
+    character: 'eddison-tollett',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who goes with Jon to Hardhome and gets away with him when the dead overrun it.',
+      it: 'L’amico che accompagna Jon ad Aspra Dimora e si salva con lui quando i morti la travolgono.',
+    },
+  },
+  jnAlliser49: {
+    character: 'alliser-thorne',
+    type: { en: 'First Ranger', it: 'Primo Ranger' },
+    summary: {
+      en: 'The First Ranger, who opens the gate to the free folk Jon brings back, and warns Jon that a good heart may get them all killed.',
+      it: 'Il Primo Ranger, che apre il cancello ai bruti riportati da Jon e avverte Jon che un buon cuore potrebbe farli uccidere tutti.',
+    },
+  },
+  jnSam49: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who tells Jon that every wildling coming through the gate would be dead without Jon.',
+      it: 'L’amico che ricorda a Jon che ogni bruto passato dal cancello sarebbe morto senza Jon.',
+    },
+  },
+  jnSam50: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who leaves for Oldtown with Gilly and her son, to train as a maester at the Citadel. They drink to Sam’s return.',
+      it: 'L’amico che parte per Vecchia Città con Gilly e il bambino, per diventare maestro alla Cittadella. Brindano al ritorno di Sam.',
+    },
+  },
+  jnOlly50: {
+    character: 'olly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, who brings Jon out with word of Jon’s uncle. Olly is the last of the brothers to stab Jon.',
+      it: 'L’attendente che attira Jon fuori con una notizia sullo zio di Jon. Olly è l’ultimo dei confratelli a pugnalare Jon.',
+    },
+  },
+  jnAlliser50: {
+    character: 'alliser-thorne',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The First Ranger, who stabs Jon first, for the Watch, and leads the brothers who leave Jon bleeding in the snow.',
+      it: 'Il Primo Ranger, che pugnala Jon per primo, per i Guardiani, e guida i confratelli che lasciano Jon sanguinante nella neve.',
+    },
+  },
+  jnDavos50: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Stannis’s Hand, back at Castle Black on the king’s orders. Jon will not ask the wildlings to fight for Stannis.',
+      it: 'Il Primo Cavaliere di Stannis, tornato a Castello Nero per ordine del re. Jon non chiederà ai bruti di combattere per Stannis.',
+    },
+  },
+  jnMelisandre50: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who comes back to Castle Black alone and will not say what happened to Shireen.',
+      it: 'La sacerdotessa rossa, che torna da sola a Castello Nero e non dice cosa sia successo a Shireen.',
+    },
+  },
+  jnSam231: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, whom Jon as Lord Commander sends to the Citadel to train as a maester, by sea from Eastwatch with Aemon and Gilly.',
+      it: 'L’amico che Jon, da Lord Comandante, manda alla Cittadella a diventare maestro, per mare dal Forte Orientale con Aemon e Gilly.',
+    },
+  },
+  jnAemon231: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, whom Jon sends south to Oldtown with Sam.',
+      it: 'Il vecchio maestro, che Jon manda a sud, a Vecchia Città, con Sam.',
+    },
+  },
+  jnGilly231: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, whom Jon sends away from the Wall with a baby. She begs Jon to find a good wet nurse for the other one.',
+      it: 'La figlia di Craster, che Jon allontana dalla Barriera con un bambino. Lei supplica Jon di trovare una buona balia per l’altro.',
+    },
+  },
+  jnStannis231: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who means to use Val to win the free folk and the North. Jon writes to King Tommen that the Watch is not sworn to Stannis.',
+      it: 'Il re a Castello Nero, che vuole servirsi di Val per conquistare i bruti e il Nord. Jon scrive a re Tommen che i Guardiani della notte non sono al servizio di Stannis.',
+    },
+  },
+  jnMelisandre231: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who means to burn Mance for his king’s blood.',
+      it: 'La sacerdotessa rossa, che vuole bruciare Mance per il sangue di re di Mance.',
+    },
+  },
+  jnGilly241: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter. The baby she carries south is Mance and Dalla’s son, not her own: Jon made the swap to keep the boy from Melisandre’s fires.',
+      it: 'La figlia di Craster. Il bambino che porta a sud è il figlio di Mance e Dalla, non il proprio: Jon ha fatto lo scambio per sottrarre il bambino ai fuochi di Melisandre.',
+    },
+  },
+  jnAemon261: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester Jon sent south. Aemon dies at sea on the way to Oldtown.',
+      it: 'Il vecchio maestro che Jon ha mandato a sud. Aemon muore in mare, diretto a Vecchia Città.',
+    },
+  },
+  smJon42: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, whose name Sam puts forward at the choosing. Jon is chosen Lord Commander on Aemon’s vote.',
+      it: 'L’amico di cui Sam propone il nome alla scelta. Jon viene eletto Lord Comandante grazie al voto di Aemon.',
+    },
+  },
+  smShireen42: {
+    character: 'shireen-baratheon',
+    type: { en: 'King’s daughter', it: 'Figlia del re' },
+    summary: {
+      en: 'Stannis’s daughter, who teaches Gilly to read in the library of Castle Black.',
+      it: 'La figlia di Stannis, che insegna a leggere a Gilly nella biblioteca di Castello Nero.',
+    },
+  },
+  smJon44: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The Lord Commander, whom Sam helps with the letters. Sam persuades Jon to ask Roose Bolton for recruits, since the Watch takes no side.',
+      it: 'Il Lord Comandante, che Sam aiuta con le lettere. Sam convince Jon a chiedere reclute a Roose Bolton, perché i Guardiani della notte non si schierano.',
+    },
+  },
+  smAemon45: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester he serves, to whom Sam reads news of Daenerys. Aemon fears for his great-niece, alone in Slaver’s Bay.',
+      it: 'Il maestro che serve, a cui Sam legge le notizie su Daenerys. Aemon teme per la pronipote, sola nella Baia degli Schiavisti.',
+    },
+  },
+  smStannis45: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who knew Sam’s father as a soldier and asks how Sam killed a White Walker. Stannis tells Sam to keep reading about dragonglass.',
+      it: 'Il re, che conosce il padre di Sam come soldato e chiede a Sam come abbia ucciso un Estraneo. Stannis gli dice di continuare a studiare il vetro di drago.',
+    },
+  },
+  smGilly45: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves, to whom Sam speaks of his old wish to train as a maester at the Citadel.',
+      it: 'La donna che ama, a cui Sam parla del vecchio desiderio di diventare maestro alla Cittadella.',
+    },
+  },
+  smAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester he served. Sam sits with Aemon through the night Aemon dies, then speaks at the pyre and lights it.',
+      it: 'Il maestro che serviva. Sam veglia Aemon nella notte in cui Aemon muore, poi parla al rogo e lo accende.',
+    },
+  },
+  smGilly47: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves. Sam is beaten defending her from two brothers, and that night they become lovers.',
+      it: 'La donna che ama. Sam viene picchiato per difenderla da due confratelli, e quella notte diventano amanti.',
+    },
+  },
+  smAlliser47: {
+    character: 'alliser-thorne',
+    type: { en: 'First Ranger', it: 'Primo Ranger' },
+    summary: {
+      en: 'The First Ranger, who warns Sam at Aemon’s pyre that Sam is losing his friends one by one.',
+      it: 'Il Primo Ranger, che al rogo di Aemon avverte Sam che sta perdendo gli amici uno a uno.',
+    },
+  },
+  smJon47: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who leaves for the north with Tormund. Sam gives Jon dragonglass.',
+      it: 'L’amico che parte verso nord con Tormund. Sam dà a Jon del vetro di drago.',
+    },
+  },
+  smOlly48: {
+    character: 'olly',
+    type: { en: 'Jon’s steward', it: 'Attendente di Jon' },
+    summary: {
+      en: 'Jon’s steward, who brings food and fears the pact with Tormund, who led the raid that killed Olly’s parents. Sam tells Olly that Jon knows what he is doing.',
+      it: 'L’attendente di Jon, che porta da mangiare e teme il patto con Tormund, che ha guidato il raid in cui sono morti i genitori di Olly. Sam rassicura Olly: Jon sa quello che fa.',
+    },
+  },
+  smJon49: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, back from the north with the free folk Jon saved. Sam tells Jon that each of them would be dead without Jon.',
+      it: 'L’amico tornato dal nord con i bruti che ha salvato. Sam dice a Jon che ognuno di loro sarebbe morto senza Jon.',
+    },
+  },
+  smJon50: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The Lord Commander, who lets Sam go to Oldtown to train as a maester and take Aemon’s place. After Sam has gone, Jon’s brothers stab Jon and leave him in the snow.',
+      it: 'Il Lord Comandante, che lascia partire Sam per Vecchia Città, a diventare maestro e prendere il posto di Aemon. Dopo la partenza di Sam, i confratelli pugnalano Jon e lo lasciano nella neve.',
+    },
+  },
+  smGilly50: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves, who goes to Oldtown with Sam and her son.',
+      it: 'La donna che ama, che parte per Vecchia Città con Sam e il bambino.',
+    },
+  },
+  smJon231: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'His friend, now Lord Commander, who sends Sam to the Citadel to train as a maester and forbids him to call himself craven.',
+      it: 'L’amico, ora Lord Comandante, che manda Sam alla Cittadella a diventare maestro e gli proibisce di definirsi un codardo.',
+    },
+  },
+  smAemon231: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, who goes with Sam to Oldtown, by sea from Eastwatch.',
+      it: 'Il vecchio maestro, che parte con Sam per Vecchia Città, per mare dal Forte Orientale.',
+    },
+  },
+  smGilly231: {
+    character: 'gilly',
+    type: { en: 'Woman in his care', it: 'Donna affidata a lui' },
+    summary: {
+      en: 'Craster’s daughter, whom Jon sends south with Sam and a baby. She begs Jon to find a wet nurse for the other one.',
+      it: 'La figlia di Craster, che Jon manda a sud con Sam e un bambino. Lei supplica Jon di trovare una balia per l’altro.',
+    },
+  },
+  smDareon231: {
+    character: 'dareon',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'A singer of the Watch, who is to join them at Eastwatch.',
+      it: 'Un cantore dei Guardiani della notte, che si unirà a loro al Forte Orientale.',
+    },
+  },
+  smGilly241: {
+    character: 'gilly',
+    type: { en: 'Woman in his care', it: 'Donna affidata a lui' },
+    summary: {
+      en: 'The wildling woman who grieves all the way across the sea. Aemon shows Sam why: the baby is Mance and Dalla’s son, not Gilly’s.',
+      it: 'La bruta che piange per tutta la traversata. Aemon fa capire a Sam il motivo: il bambino è il figlio di Mance e Dalla, non quello di Gilly.',
+    },
+  },
+  smAemon241: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, failing at sea. Aemon tells Sam to look closely at Gilly’s baby.',
+      it: 'Il vecchio maestro, che in mare si indebolisce. Aemon dice a Sam di guardare bene il bambino di Gilly.',
+    },
+  },
+  smDareon241: {
+    character: 'dareon',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'A singer of the Watch, sailing with them to find recruits, who has only scorn for Gilly.',
+      it: 'Un cantore dei Guardiani della notte in viaggio con loro per cercare reclute, che per Gilly ha solo disprezzo.',
+    },
+  },
+  smJon241: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who swapped Gilly’s son for Mance’s to keep the boy from Melisandre’s fires. Sam cannot believe what Jon has done.',
+      it: 'Il Lord Comandante, che ha scambiato il figlio di Gilly con quello di Mance per sottrarre il bambino ai fuochi di Melisandre. Sam non riesce a credere a ciò che Jon ha fatto.',
+    },
+  },
+  smDareon252: {
+    character: 'dareon',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The singer who leaves them in Braavos for the brothels. When Sam finds him, Dareon is done with the black, and Sam punches him.',
+      it: 'Il cantore che a Braavos li lascia per i bordelli. Quando Sam lo trova, Dareon non vuole più saperne del nero, e Sam gli dà un pugno.',
+    },
+  },
+  smXhondo252: {
+    character: 'xhondo',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'A mate of a ship from the Summer Isles, who pulls Sam out of a canal. Xhondo knows of the dragons Sam has been asking about.',
+      it: 'Un secondo di una nave delle Isole dell’Estate, che ripesca Sam da un canale. Xhondo conosce i draghi di cui Sam va chiedendo.',
+    },
+  },
+  smAemon252: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, sick with fever at an inn in Braavos. Aemon sends Sam back to the docks to learn more of the dragons.',
+      it: 'Il vecchio maestro, febbricitante in una locanda di Braavos. Aemon rimanda Sam al porto a saperne di più sui draghi.',
+    },
+  },
+  smDareon260: {
+    character: 'dareon',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The singer who deserted the Watch in Braavos. He dies there, his throat cut.',
+      it: 'Il cantore che a Braavos ha disertato i Guardiani. Lì muore, con la gola tagliata.',
+    },
+  },
+  smAemon261: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester he served, who dies aboard the Summer Islanders’ ship. Sam leads the prayers for Aemon.',
+      it: 'Il vecchio maestro che serviva, morto a bordo della nave delle Isole dell’Estate. Sam guida le preghiere per Aemon.',
+    },
+  },
+  smGilly261: {
+    character: 'gilly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The wildling woman, who means to name Mance’s son after Aemon. Below decks she and Sam become lovers.',
+      it: 'La bruta, che vuole dare il nome di Aemon al figlio di Mance. Sottocoperta lei e Sam diventano amanti.',
+    },
+  },
+  smXhondo261: {
+    character: 'xhondo',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The mate whose news of three dragons gave Aemon strength for a time.',
+      it: 'Il secondo le cui notizie su tre draghi hanno ridato forza ad Aemon per un po’.',
+    },
+  },
+  smAlleras271: {
+    character: 'alleras',
+    type: { en: 'Acolyte', it: 'Accolito' },
+    summary: {
+      en: 'An acolyte called the Sphinx, who hears Sam’s story at the Citadel and takes him to Marwyn.',
+      it: 'Un accolito detto la Sfinge, che ascolta la storia di Sam alla Cittadella e lo porta da Marwyn.',
+    },
+  },
+  smMarwyn271: {
+    character: 'marwyn',
+    type: { en: 'Archmaester', it: 'Arcimaestro' },
+    summary: {
+      en: 'The archmaester who hears Aemon’s message about Daenerys. Marwyn sets out for Slaver’s Bay and tells Sam to win his chain quickly and keep quiet.',
+      it: 'L’arcimaestro che ascolta il messaggio di Aemon su Daenerys. Marwyn parte per la Baia degli Schiavisti e dice a Sam di guadagnarsi in fretta la catena e di tacere.',
+    },
+  },
+  smGilly271: {
+    character: 'gilly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The wildling woman, whom Sam leaves aboard the ship at Oldtown while he goes to the Citadel.',
+      it: 'La bruta, che Sam lascia a bordo della nave a Vecchia Città mentre va alla Cittadella.',
+    },
+  },
+  aeJon42: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The young steward put forward at the choosing. Aemon breaks the tie with his own vote, and Jon is Lord Commander.',
+      it: 'Il giovane attendente proposto alla scelta. Aemon rompe la parità con il proprio voto, e Jon diventa Lord Comandante.',
+    },
+  },
+  aeAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Candidate', it: 'Candidato' },
+    summary: {
+      en: 'The candidate Janos puts forward, level with Jon until Aemon votes.',
+      it: 'Il candidato proposto da Janos, alla pari con Jon finché non vota Aemon.',
+    },
+  },
+  aeSam42: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, who puts Jon’s name forward at the choosing Aemon oversees.',
+      it: 'Il suo attendente, che propone il nome di Jon alla scelta presieduta da Aemon.',
+    },
+  },
+  aeDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Great-niece', it: 'Pronipote' },
+    summary: {
+      en: 'His great-niece in Slaver’s Bay, alone and under siege. Aemon grieves that he is too old to help her.',
+      it: 'La pronipote nella Baia degli Schiavisti, sola e sotto assedio. Aemon si rammarica di essere troppo vecchio per aiutarla.',
+    },
+  },
+  aeJon45: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who comes to him for counsel before a hard order. Aemon tells Jon to trust his command.',
+      it: 'Il Lord Comandante, che viene a chiedergli consiglio prima di un ordine difficile. Aemon dice a Jon di fidarsi del proprio comando.',
+    },
+  },
+  aeGilly47: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, who brings her son to his bedside. Aemon tells her to leave the Wall with the boy before winter comes.',
+      it: 'La figlia di Craster, che porta il figlio al capezzale di Aemon. Aemon le dice di lasciare la Barriera con il bambino prima dell’inverno.',
+    },
+  },
+  aeSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, who sits with Aemon through the night Aemon dies and speaks at the pyre.',
+      it: 'Il suo attendente, che resta con Aemon nell’ultima notte e parla al rogo.',
+    },
+  },
+  aeJon231: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sends him to Oldtown by sea with Sam.',
+      it: 'Il Lord Comandante, che lo manda per mare a Vecchia Città con Sam.',
+    },
+  },
+  aeSam231: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, sent with him to the Citadel to become a maester in Aemon’s place.',
+      it: 'Il suo attendente, mandato con lui alla Cittadella per diventare maestro al posto di Aemon.',
+    },
+  },
+  aeGilly231: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, who travels south with them and a baby.',
+      it: 'La figlia di Craster, che viaggia verso sud con loro e un bambino.',
+    },
+  },
+  aeGilly241: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, grieving at sea. Aemon has Sam look closely at her baby: it is Mance and Dalla’s son, not Gilly’s.',
+      it: 'La figlia di Craster, in lutto durante la traversata. Aemon fa guardare bene a Sam il bambino: è il figlio di Mance e Dalla, non quello di Gilly.',
+    },
+  },
+  aeSam252: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, whom Aemon, sick with fever in Braavos, sends back to the docks to learn more of the dragons.',
+      it: 'Il suo attendente, che Aemon, febbricitante a Braavos, rimanda al porto a saperne di più sui draghi.',
+    },
+  },
+  aeDaenerys261: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Kinswoman', it: 'Parente' },
+    summary: {
+      en: 'The last of his house, in Slaver’s Bay. At sea Aemon comes to believe she is the one the prophecy foretold, and begs Sam to tell the Citadel.',
+      it: 'L’ultima della sua casata, nella Baia degli Schiavisti. In mare Aemon si convince che sia lei la prescelta della profezia, e supplica Sam di dirlo alla Cittadella.',
+    },
+  },
+  aeXhondo261: {
+    character: 'xhondo',
+    type: { en: 'Bearer of news', it: 'Portatore di notizie' },
+    summary: {
+      en: 'The Summer Islander, whose tale of three dragons gives Aemon strength for a time.',
+      it: 'L’uomo delle Isole dell’Estate, il cui racconto di tre draghi ridà forza ad Aemon per un po’.',
+    },
+  },
+  alJon42: {
+    character: 'jon-snow',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The steward Sam puts forward at the choosing. The vote ties, and Aemon’s vote makes Jon Lord Commander instead of Alliser.',
+      it: 'L’attendente che Sam propone alla scelta. Il voto finisce pari, e quello di Aemon fa eleggere Jon Lord Comandante al posto di Alliser.',
+    },
+  },
+  alJanos42: {
+    character: 'janos-slynt',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The brother who puts Alliser’s name forward at the choosing.',
+      it: 'Il confratello che propone il nome di Alliser alla scelta.',
+    },
+  },
+  alAemon42: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester, whose vote breaks the tie for Jon.',
+      it: 'Il maestro, il cui voto rompe la parità a favore di Jon.',
+    },
+  },
+  alJon43: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The new Lord Commander, who names Alliser First Ranger. Alliser stands aside when Jon has Janos taken out to be beheaded.',
+      it: 'Il nuovo Lord Comandante, che nomina Alliser Primo Ranger. Alliser si fa da parte quando Jon fa portare fuori Janos per decapitarlo.',
+    },
+  },
+  alJanos43: {
+    character: 'janos-slynt',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The brother who backed Alliser, beheaded by Jon for refusing an order. Alliser does not stand in the way.',
+      it: 'Il confratello che ha sostenuto Alliser, decapitato da Jon per aver rifiutato un ordine. Alliser non si mette in mezzo.',
+    },
+  },
+  alSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend, whom Alliser warns at Aemon’s pyre that Sam is losing his friends one by one.',
+      it: 'L’amico di Jon, che Alliser avverte al rogo di Aemon: Sam sta perdendo gli amici uno a uno.',
+    },
+  },
+  alAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, who dies of old age at Castle Black.',
+      it: 'Il vecchio maestro, morto di vecchiaia a Castello Nero.',
+    },
+  },
+  alJon49: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, back with the free folk. Alliser lets them through, and tells Jon that such a good heart may get them all killed.',
+      it: 'Il Lord Comandante, tornato con i bruti. Alliser li fa passare e dice a Jon che un cuore così buono potrebbe farli uccidere tutti.',
+    },
+  },
+  alTormund49: {
+    character: 'tormund',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The wildling who once wounded Alliser, back with the free folk Jon saved. Alliser opens the gate to them.',
+      it: 'Il bruto che un tempo ha ferito Alliser, tornato con i bruti salvati da Jon. Alliser apre loro il cancello.',
+    },
+  },
+  alJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whom Olly brings out to a gathering of brothers. Alliser stabs Jon first, for the Watch, and the others follow.',
+      it: 'Il Lord Comandante, che Olly attira fuori davanti a un gruppo di confratelli. Alliser pugnala Jon per primo, per i Guardiani, e gli altri lo seguono.',
+    },
+  },
+  alOlly50: {
+    character: 'olly',
+    type: { en: 'Fellow mutineer', it: 'Complice' },
+    summary: {
+      en: 'Jon’s steward, who brings Jon out and strikes the last blow.',
+      it: 'L’attendente di Jon, che attira Jon fuori e sferra l’ultimo colpo.',
+    },
+  },
+  jaAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The knight whose name Janos puts forward at the choosing. Alliser loses to Jon on Aemon’s vote.',
+      it: 'Il cavaliere di cui Janos propone il nome alla scelta. Alliser perde contro Jon per il voto di Aemon.',
+    },
+  },
+  jaJon42: {
+    character: 'jon-snow',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The steward chosen Lord Commander instead of Alliser.',
+      it: 'L’attendente eletto Lord Comandante al posto di Alliser.',
+    },
+  },
+  jaJon43: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whose order to man an abandoned castle Janos refuses before the hall. Jon beheads Janos for it in the yard.',
+      it: 'Il Lord Comandante, di cui Janos rifiuta davanti alla sala l’ordine di presidiare un castello abbandonato. Per questo Jon decapita Janos nel cortile.',
+    },
+  },
+  jaOlly43: {
+    character: 'olly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'Jon’s steward, who brings Jon the sword for Janos’s execution.',
+      it: 'L’attendente di Jon, che porta a Jon la spada per l’esecuzione di Janos.',
+    },
+  },
+  jaAlliser43: {
+    character: 'alliser-thorne',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The knight Janos backed, who stands aside when Jon has Janos dragged out.',
+      it: 'Il cavaliere che Janos ha sostenuto, e che si fa da parte quando Jon fa trascinare fuori Janos.',
+    },
+  },
+  jaStannis43: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who watches Jon behead Janos and nods.',
+      it: 'Il re, che guarda Jon decapitare Janos e approva con un cenno.',
+    },
+  },
+  daSam241: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'The brother he sails south with, bound for the Citadel. Dareon is to find recruits for the Watch on the way.',
+      it: 'Il confratello con cui viaggia per mare verso sud, diretto alla Cittadella. Dareon dovrà cercare reclute per i Guardiani lungo la strada.',
+    },
+  },
+  daGilly241: {
+    character: 'gilly',
+    type: { en: 'Wildling', it: 'Bruta' },
+    summary: {
+      en: 'The wildling woman aboard, for whom he has only scorn.',
+      it: 'La bruta a bordo, per cui ha solo disprezzo.',
+    },
+  },
+  daAemon241: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester sailing south with them.',
+      it: 'Il vecchio maestro in viaggio verso sud con loro.',
+    },
+  },
+  daSam252: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'The brother he leaves in Braavos. When Sam finds him in a brothel, Dareon says he is done with the black, and Sam punches him.',
+      it: 'Il confratello che lascia a Braavos. Quando Sam lo trova in un bordello, Dareon dice di non volerne più sapere del nero, e Sam gli dà un pugno.',
+    },
+  },
+  daArya260: {
+    character: 'arya-stark',
+    type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
+    summary: {
+      en: 'A girl selling clams on the canals, who meets him outside a brothel and is angry that he deserted. He is found in a canal with his throat cut, and Arya says she killed him.',
+      it: 'Una ragazza che vende vongole sui canali, arrabbiata con Dareon perché ha disertato, che lo incontra fuori da un bordello. Dareon viene trovato in un canale con la gola tagliata, e Arya dice di averlo ucciso.',
+    },
+  },
+  otJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander who brought the free folk through the Wall. Othell is among the brothers who stab Jon, for the Watch, and leave him in the snow.',
+      it: 'Il Lord Comandante che ha fatto passare i bruti oltre la Barriera. Othell è tra i confratelli che pugnalano Jon, per i Guardiani, e lo lasciano nella neve.',
+    },
+  },
+  otAlliser50: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Complice' },
+    summary: {
+      en: 'The First Ranger, who stabs Jon first.',
+      it: 'Il Primo Ranger, che pugnala Jon per primo.',
+    },
+  },
+  otOlly50: {
+    character: 'olly',
+    type: { en: 'Fellow mutineer', it: 'Complice' },
+    summary: {
+      en: 'Jon’s steward, who brings Jon out to the brothers and strikes last.',
+      it: 'L’attendente di Jon, che lo attira fuori davanti ai confratelli e colpisce per ultimo.',
+    },
+  },
+  ghSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Master’s friend', it: 'Amico del padrone' },
+    summary: {
+      en: 'Jon’s friend. When two brothers beat Sam for defending Gilly, Ghost comes to their rescue.',
+      it: 'L’amico di Jon. Quando due confratelli picchiano Sam che difende Gilly, Ghost accorre in loro aiuto.',
+    },
+  },
+  ghJon50: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, now Lord Commander, whom his own brothers stab and leave in the snow.',
+      it: 'Il suo padrone, ora Lord Comandante, che i confratelli pugnalano e lasciano nella neve.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -31548,6 +32444,19 @@ export const season1Relationships = {
       source: 'chapter',
       value: [wall4.ghJon223, wall4.ghYgritte199],
     },
+    // Stage 5 (#1861), the show: "The Gift" (47) and "Mother's Mercy" (50).
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [wall5.ghSam47, wall4.ghJon35, wall4.ghRast35],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [wall5.ghJon50, wall5.ghSam47, wall4.ghRast35],
+    },
   ],
   'theon-greyjoy': [
     { episode: 1, chapter: 2, value: [north.theEddard, north.theRobb] },
@@ -33369,6 +34278,154 @@ export const season1Relationships = {
         wall4.jnStannis223,
       ],
     },
+    // Stage 5 (#1861). The show: "The Wars To Come" (41) to "Mother's Mercy"
+    // (50); its chapters only order the entries.
+    {
+      episode: 41,
+      chapter: 282,
+      source: 'episode',
+      value: [
+        wall5.jnMance41,
+        wall5.jnStannis41,
+        wall5.jnMelisandre41,
+        wall4.jnTormund40,
+        wall4.jnYgritte40,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.jnStannis42,
+        wall5.jnSam42,
+        wall5.jnAemon42,
+        wall5.jnAlliser42,
+        wall5.jnMance41,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [
+        wall5.jnJanos43,
+        wall5.jnOlly43,
+        wall5.jnAlliser43,
+        wall5.jnStannis43,
+        wall5.jnDavos43,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 231,
+      source: 'episode',
+      value: [
+        wall5.jnMelisandre44,
+        wall5.jnSam44,
+        wall5.jnStannis43,
+        wall5.jnAlliser43,
+        wall5.jnOlly43,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.jnAemon45,
+        wall5.jnTormund45,
+        wall5.jnEdd45,
+        wall5.jnStannis45,
+        wall5.jnSam44,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.jnSam47,
+        wall5.jnAemon47,
+        wall5.jnTormund47,
+        wall5.jnEdd45,
+        wall5.jnAlliser43,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.jnTormund48,
+        wall5.jnEdd48,
+        wall5.jnSam47,
+        wall5.jnAemon47,
+        wall5.jnAlliser43,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.jnAlliser49,
+        wall5.jnSam49,
+        wall5.jnTormund48,
+        wall5.jnEdd48,
+        wall5.jnAemon47,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.jnAlliser50,
+        wall5.jnOlly50,
+        wall5.jnSam50,
+        wall5.jnDavos50,
+        wall5.jnMelisandre50,
+      ],
+    },
+    // The books: Samwell I (231), Samwell II (241), the swap, and Samwell IV
+    // (261), Aemon's death. Jon's own chapters are A Dance with Dragons'.
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall5.jnSam231,
+        wall5.jnAemon231,
+        wall5.jnGilly231,
+        wall5.jnStannis231,
+        wall5.jnMelisandre231,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [
+        wall5.jnGilly241,
+        wall5.jnSam231,
+        wall5.jnAemon231,
+        wall5.jnStannis231,
+        wall5.jnMelisandre231,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [
+        wall5.jnGilly241,
+        wall5.jnSam231,
+        wall5.jnAemon261,
+        wall5.jnStannis231,
+        wall5.jnMelisandre231,
+      ],
+    },
   ],
   // Books: Jon III (chapter 20) has him give Jon word of Bran; the show has
   // no such scene, and its Jeor first deals with Jon at the oath.
@@ -33706,6 +34763,93 @@ export const season1Relationships = {
         wall3.aeJeorPast,
       ],
     },
+    // Stage 5 (#1861). The show: the choosing (42), the news from Slaver's Bay
+    // (45) and his death (47). The books: Samwell I (231) to his death in
+    // Samwell IV (261).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.aeJon42,
+        wall5.aeAlliser42,
+        wall5.aeSam42,
+        wall4.aeTormund40,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.aeDaenerys45,
+        wall5.aeJon45,
+        wall5.aeSam42,
+        wall5.aeAlliser42,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.aeSam47,
+        wall5.aeGilly47,
+        wall5.aeDaenerys45,
+        wall5.aeJon45,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall5.aeJon231,
+        wall5.aeSam231,
+        wall5.aeGilly231,
+        wall4.aeMelisandre222,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [
+        wall5.aeSam231,
+        wall5.aeGilly241,
+        wall5.aeJon231,
+        wall4.aeMelisandre222,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 252,
+      source: 'chapter',
+      value: [
+        wall5.aeSam252,
+        wall5.aeGilly241,
+        wall5.aeJon231,
+        wall4.aeMelisandre222,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [
+        wall5.aeDaenerys261,
+        wall5.aeXhondo261,
+        wall5.aeSam252,
+        wall5.aeGilly241,
+        wall5.aeJon231,
+      ],
+    },
   ],
   'samwell-tarly': [
     {
@@ -33968,6 +35112,165 @@ export const season1Relationships = {
         wall4.smGilly219,
       ],
     },
+    // Stage 5 (#1861). The show: the choosing (42) to Oldtown (50).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.smJon42,
+        wall4.smAemon40,
+        wall4.smGilly39,
+        wall5.smShireen42,
+        wall4.smPyp39,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 231,
+      source: 'episode',
+      value: [
+        wall5.smJon44,
+        wall4.smAemon40,
+        wall4.smGilly39,
+        wall5.smShireen42,
+        wall4.smPyp39,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.smAemon45,
+        wall5.smStannis45,
+        wall5.smGilly45,
+        wall5.smJon44,
+        wall5.smShireen42,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.smAemon47,
+        wall5.smGilly47,
+        wall5.smAlliser47,
+        wall5.smJon47,
+        wall5.smStannis45,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.smOlly48,
+        wall5.smGilly47,
+        wall5.smAemon47,
+        wall5.smJon47,
+        wall5.smAlliser47,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.smJon49,
+        wall5.smOlly48,
+        wall5.smGilly47,
+        wall5.smAemon47,
+        wall5.smAlliser47,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.smJon50,
+        wall5.smGilly50,
+        wall5.smAemon47,
+        wall5.smOlly48,
+        wall5.smAlliser47,
+      ],
+    },
+    // The books: Samwell I (231) to Samwell V (271), with Dareon's death in
+    // Cat of the Canals (260).
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall5.smJon231,
+        wall5.smAemon231,
+        wall5.smGilly231,
+        wall5.smDareon231,
+        wall4.smStannis222,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [
+        wall5.smGilly241,
+        wall5.smAemon241,
+        wall5.smDareon241,
+        wall5.smJon241,
+        wall4.smStannis222,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 252,
+      source: 'chapter',
+      value: [
+        wall5.smAemon252,
+        wall5.smDareon252,
+        wall5.smXhondo252,
+        wall5.smGilly241,
+        wall5.smJon241,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'chapter',
+      value: [
+        wall5.smAemon252,
+        wall5.smDareon260,
+        wall5.smXhondo252,
+        wall5.smGilly241,
+        wall5.smJon241,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [
+        wall5.smAemon261,
+        wall5.smGilly261,
+        wall5.smXhondo261,
+        wall5.smJon241,
+        wall5.smDareon260,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [
+        wall5.smAlleras271,
+        wall5.smMarwyn271,
+        wall5.smGilly271,
+        wall5.smAemon261,
+        wall5.smJon241,
+      ],
+    },
   ],
   // Tyrion mocks him at the officers' table in the book alone.
   'alliser-thorne': [
@@ -34076,6 +35379,67 @@ export const season1Relationships = {
         wall4.alOthell223,
         wall4.alLord213,
         wall3.alJeorPast,
+      ],
+    },
+    // Stage 5 (#1861), the show: the choosing (42) to the mutiny (50).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.alJon42,
+        wall5.alJanos42,
+        wall5.alAemon42,
+        wall4.alTormund39,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [
+        wall5.alJon43,
+        wall5.alJanos43,
+        wall5.alAemon42,
+        wall4.alTormund39,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.alJon43,
+        wall5.alSam47,
+        wall5.alAemon47,
+        wall5.alJanos43,
+        wall4.alTormund39,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.alJon49,
+        wall5.alTormund49,
+        wall5.alSam47,
+        wall5.alAemon47,
+        wall5.alJanos43,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.alJon50,
+        wall5.alOlly50,
+        wall5.alTormund49,
+        wall5.alSam47,
+        wall5.alAemon47,
       ],
     },
   ],
@@ -34360,6 +35724,26 @@ export const season1Relationships = {
     { episode: 7, chapter: 49, value: [links.darJon, links.darJeor] },
     // Stage 3 (#1656): Jeor in the past tense from his death (24 / 177).
     { episode: 24, chapter: 177, value: [links.darJon, wall3.daJeorPast] },
+    // Stage 5 (#1861), the books: the voyage (241), his desertion in Braavos
+    // (252) and his death (260).
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [wall5.daSam241, wall5.daGilly241, wall5.daAemon241, links.darJon],
+    },
+    {
+      episode: 43,
+      chapter: 252,
+      source: 'chapter',
+      value: [wall5.daSam252, wall5.daGilly241, links.darJon],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'chapter',
+      value: [wall5.daArya260, wall5.daSam252, links.darJon],
+    },
   ],
   // The book has him beaten by Jon over Sam and riding after Jon; the show,
   // within the stage, has him only at the assignments.
@@ -34428,6 +35812,18 @@ export const season1Relationships = {
       chapter: 223,
       source: 'chapter',
       value: [wall4.otJon223, wall4.otAlliser223, wall4.otJanos223],
+    },
+    // Stage 5 (#1861), the show: the mutiny in "Mother's Mercy" (50).
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.otJon50,
+        wall5.otAlliser50,
+        wall5.otOlly50,
+        links.othlSamwell,
+      ],
     },
   ],
   // Books only: his show gate (episode 41) is past the stage.
@@ -38556,6 +39952,31 @@ export const season1Relationships = {
         wall4.jnOthell223,
         wall4.jaBowen223,
         wall4.jaAlliser213,
+      ],
+    },
+    // Stage 5 (#1861), the show: the choosing (42) and his death (43).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.jaAlliser42,
+        wall5.jaJon42,
+        wall4.jaGilly39,
+        wall4.jaTyrion31,
+        wall4.jaGrenn39,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [
+        wall5.jaJon43,
+        wall5.jaOlly43,
+        wall5.jaAlliser43,
+        wall5.jaStannis43,
+        wall4.jaTyrion31,
       ],
     },
   ],
