@@ -12677,6 +12677,22 @@ const riverlands2 = {
       it: 'L’uomo senza naso che porta un paiolo di brodo e apre la porta della cella.',
     },
   },
+  jaqRorgeFree263: {
+    character: 'rorge',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The noseless man who carried a kettle of soup and unlocked the cell door.',
+      it: 'L’uomo senza naso che portò un paiolo di brodo e aprì la porta della cella.',
+    },
+  },
+  jaqBiterFree268: {
+    character: 'biter',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'The mute man who carried two kettles of soup at once.',
+      it: 'L’uomo muto che portò due paioli di brodo alla volta.',
+    },
+  },
   jaqBiterFree: {
     character: 'biter',
     type: { en: 'Companion', it: 'Compagno' },
@@ -31205,8 +31221,8 @@ const riverlands5 = {
     character: 'edmure-tully',
     type: { en: 'Nephew', it: 'Nipote' },
     summary: {
-      en: 'His nephew, a prisoner of the Freys, whom Jaime offers in exchange for the Westerlings. Brynden refuses.',
-      it: 'Il nipote, prigioniero dei Frey, che Jaime offre in cambio dei Westerling. Brynden rifiuta.',
+      en: 'His nephew, now Jaime’s prisoner, whom Jaime offers in exchange for the Westerlings. Brynden refuses.',
+      it: 'Il nipote, ora prigioniero di Jaime, che Jaime offre in cambio dei Westerling. Brynden rifiuta.',
     },
   },
   brJeyne264: {
@@ -46465,6 +46481,30 @@ export const season1Relationships = {
         riverlands2.jaqBiterFree,
       ],
     },
+    // Stage 5, the books (#1865): Rorge dies in Brienne VII (263) and Biter
+    // in Brienne VIII (268).
+    {
+      episode: 58,
+      chapter: 263,
+      source: 'chapter',
+      value: [
+        followUp4.jaqAryaCoin218,
+        riverlands2.jaqRobett,
+        riverlands2.jaqRorgeFree263,
+        riverlands2.jaqBiterFree,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 268,
+      source: 'chapter',
+      value: [
+        followUp4.jaqAryaCoin218,
+        riverlands2.jaqRobett,
+        riverlands2.jaqRorgeFree263,
+        riverlands2.jaqBiterFree268,
+      ],
+    },
     // Stage 5 (#1860), the show's alone: the kindly man at the temple is
     // Jaqen in the show, a nameless priest in the books.
     {
@@ -46559,6 +46599,17 @@ export const season1Relationships = {
       value: [
         harrenhal3.rorJaime165,
         arya4.rorVargo206,
+        harrenhal3.rorBrienne165,
+      ],
+    },
+    // Stage 5, the books (#1865): Jaime III (253), where Vargo Hoat dies.
+    {
+      episode: 56,
+      chapter: 253,
+      source: 'chapter',
+      value: [
+        harrenhal3.rorJaime165,
+        riverlands5.rorVargo263,
         harrenhal3.rorBrienne165,
       ],
     },

@@ -15119,9 +15119,10 @@ describe.each(LOCALES)(
     })
 
     // The books' priest at the temple is not Jaqen: his book page keeps
-    // its last stage-4 selection.
-    it('leaves Jaqen’s book page as stage 4 left it', () => {
-      expect(projected('jaqen-hghar', ch(271), locale)).toStrictEqual(
+    // its last stage-4 selection until the Riverlands group (#1865) turns
+    // his cards on Rorge and Biter past at their deaths (263, 268).
+    it('leaves Jaqen’s book page as stage 4 left it until Rorge dies', () => {
+      expect(projected('jaqen-hghar', ch(262), locale)).toStrictEqual(
         projected('jaqen-hghar', ch(225), locale),
       )
     })
@@ -18590,6 +18591,22 @@ describe.each(LOCALES)(
       it: /(?:mort[aoie]|uccis[aoie]|uccide|impiccat[aoie])/u,
     }
 
+    it('tells Hoat’s fate and the soup carriers in the past once each dies', () => {
+      const keeps = { en: /keeps Hoat alive/u, it: /tiene in vita Hoat/u }[
+        locale
+      ]
+      const kept = { en: /kept Hoat alive/u, it: /tenne in vita Hoat/u }[locale]
+      const carries = { en: /who carries/u, it: /che porta /u }[locale]
+      const carried = { en: /who carried/u, it: /che portò/u }[locale]
+
+      expect(said('rorge', 'vargo-hoat', ch(252))).toMatch(keeps)
+      expect(said('rorge', 'vargo-hoat', ch(253))).toMatch(kept)
+      expect(said('jaqen-hghar', 'rorge', ch(262))).toMatch(carries)
+      expect(said('jaqen-hghar', 'rorge', ch(263))).toMatch(carried)
+      expect(said('jaqen-hghar', 'biter', ch(267))).toMatch(carries)
+      expect(said('jaqen-hghar', 'biter', ch(268))).toMatch(carried)
+    })
+
     it('ends the noose on Daven’s and Edmure’s pages once Jaime frees Edmure at 264', () => {
       const ties = {
         en: /who ties a noose/u,
@@ -18771,7 +18788,7 @@ describe.each(LOCALES)(
       { owner: 'edric-dayne', at: 268, person: 'beric-dondarrion' },
       { owner: 'ghost-of-high-heart', at: 268, person: 'beric-dondarrion' },
       { owner: 'rorge', at: 263, person: 'brienne-of-tarth' },
-      { owner: 'rorge', at: 263, person: 'vargo-hoat' },
+      { owner: 'rorge', at: 253, person: 'vargo-hoat' },
       { owner: 'biter', at: 263, person: 'rorge' },
       { owner: 'biter', at: 268, person: 'rorge' },
       { owner: 'biter', at: 268, person: 'brienne-of-tarth' },

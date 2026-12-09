@@ -4508,7 +4508,7 @@ const riverlands5 = {
   },
   rymEdmure264: {
     character: 'edmure-tully',
-    type: { en: 'Hostage', it: 'Ostaggio' },
+    type: { en: 'Former hostage', it: 'Ex ostaggio' },
     summary: {
       en: 'Lord Hoster’s son, round whose neck Ryman tied a noose each morning before Riverrun, threatening to hang Edmure unless the castle yielded.',
       it: 'Il figlio di lord Hoster, a cui ogni mattina davanti a Delta delle Acque Ryman metteva un cappio al collo, minacciando di impiccare Edmure se il castello non si fosse arreso.',
