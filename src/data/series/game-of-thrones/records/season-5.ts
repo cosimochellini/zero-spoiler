@@ -749,6 +749,7 @@ export const season5: ThronesSaga = {
     // Chapter 2 and Hizdahr zo Loraq). The show's Yunkai embassy and the
     // books' purchase of the pits are each one medium's and stay out.
     'hizdahr-zo-loraq': {
+      relationships: season5Relationships['hizdahr-zo-loraq'],
       role: [
         {
           episode: 44,

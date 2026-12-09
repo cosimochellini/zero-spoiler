@@ -8752,6 +8752,117 @@ const riverlands5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, Meereen (#1863): the three dragons in the show. Rhaegal and
+ * Viserion are named in "The Wars To Come" (41), chained under the pyramid;
+ * they burn a master in "Kill the Boy" (45). Drogon comes back to Daenerys
+ * in "The House of Black and White" (42), carries her out of the great pit
+ * in "The Dance of Dragons" (49) and lands in the Dothraki Sea in "Mother's
+ * Mercy" (50). The books tell all of it in A Dance with Dragons, past the
+ * stage (#852), so every entry is `source: 'episode'`, ordered by the
+ * chapter its episode adapts for the scene: 274 (Daenerys I) for 41 and 42,
+ * 295 (Daenerys IV) for 45, 324 (Daenerys IX) for 49 and 343 (Daenerys X)
+ * for 50.
+ */
+const meereen5 = {
+  drgDaenerys42: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. Weeks after he flew off, Drogon lands one night above her balcony, sniffs her outstretched hand and flies away again.',
+      it: 'La madre dei draghi. Settimane dopo essere volato via, una notte Drogon si posa sopra il balcone di Daenerys, le annusa la mano tesa e riparte in volo.',
+    },
+  },
+  drgRhaegal42: {
+    character: 'rhaegal',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The green dragon, hatched in the same pyre. Daenerys keeps Rhaegal chained in the catacombs under the pyramid of Meereen.',
+      it: 'Il drago verde, nato nella stessa pira. Daenerys tiene Rhaegal incatenato nelle catacombe sotto la piramide di Meereen.',
+    },
+  },
+  drgViserion42: {
+    character: 'viserion',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The cream dragon, hatched in the same pyre. Daenerys keeps Viserion chained in the catacombs under the pyramid of Meereen.',
+      it: 'Il drago color crema, nato nella stessa pira. Daenerys tiene Viserion incatenato nelle catacombe sotto la piramide di Meereen.',
+    },
+  },
+  drgDaenerys49: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. When the Sons of the Harpy close in on her in the great pit, Drogon comes down and burns them. She tries to pull the spears from his hide, climbs on his back, and Drogon flies off with her.',
+      it: 'La madre dei draghi. Quando i Figli dell’Arpia accerchiano Daenerys nella grande fossa, Drogon scende e li brucia. Lei cerca di strappargli le lance dal corpo, gli sale in groppa, e Drogon vola via con lei.',
+    },
+  },
+  drgDaenerys50: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons, whom Drogon carried to a hill in the Dothraki Sea. Wounded, he will neither fly back nor hunt for her. She goes to look for food, and a khalasar surrounds her.',
+      it: 'La madre dei draghi, che Drogon ha portato su una collina del Mare Dothraki. Ferito, Drogon non vuole né tornare indietro in volo né cacciare per lei. Daenerys va in cerca di cibo, e un khalasar la circonda.',
+    },
+  },
+  bothDaenerys41: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons, who has chained Rhaegal and Viserion in the catacombs under Meereen. When she comes down to them, the two dragons lunge at her, and she hurries out.',
+      it: 'La madre dei draghi, che ha incatenato Rhaegal e Viserion nelle catacombe sotto Meereen. Quando lei scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
+    },
+  },
+  rhgViserion41: {
+    character: 'viserion',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The cream dragon, chained beside Rhaegal under the pyramid.',
+      it: 'Il drago color crema, incatenato accanto a Rhaegal sotto la piramide.',
+    },
+  },
+  visRhaegal41: {
+    character: 'rhaegal',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The green dragon, chained beside Viserion under the pyramid.',
+      it: 'Il drago verde, incatenato accanto a Viserion sotto la piramide.',
+    },
+  },
+  bothDrogon41: {
+    character: 'drogon',
+    type: { en: 'Brood brother', it: 'Fratello di covata' },
+    summary: {
+      en: 'The black dragon, the largest of the three, who has flown away from Meereen.',
+      it: 'Il drago nero, il più grande dei tre, che è volato via da Meereen.',
+    },
+  },
+  rhgDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. She brings the heads of Meereen’s great families before Rhaegal and Viserion. Rhaegal sets one of the men alight, and the two dragons tear the body apart.',
+      it: 'La madre dei draghi. Porta i capi delle grandi famiglie di Meereen davanti a Rhaegal e Viserion. Rhaegal dà fuoco a uno degli uomini, e i due draghi ne fanno a pezzi il corpo.',
+    },
+  },
+  visDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'The mother of dragons. She brings the heads of Meereen’s great families before Viserion and Rhaegal. Rhaegal sets one of the men alight, and the two dragons tear the body apart.',
+      it: 'La madre dei draghi. Porta i capi delle grandi famiglie di Meereen davanti a Viserion e Rhaegal. Rhaegal dà fuoco a uno degli uomini, e i due draghi ne fanno a pezzi il corpo.',
+    },
+  },
+  bothHizdahr45: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'A nobleman of Meereen, among the heads of the great families brought before the dragons. Daenerys spares Hizdahr.',
+      it: 'Un nobile di Meereen, tra i capi delle grandi famiglie portati davanti ai draghi. Daenerys risparmia Hizdahr.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -9324,6 +9435,39 @@ export const season2Relationships = {
       source: 'episode',
       value: [essos4.drgDaenerys40],
     },
+    // Stage 5 (#1863), the show: "The House of Black and White" (42), "The
+    // Dance of Dragons" (49) and "Mother's Mercy" (50). Chapters only order
+    // these entries (see `meereen5`).
+    {
+      episode: 42,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.drgDaenerys42,
+        meereen5.drgRhaegal42,
+        meereen5.drgViserion42,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 324,
+      source: 'episode',
+      value: [
+        meereen5.drgDaenerys49,
+        meereen5.drgRhaegal42,
+        meereen5.drgViserion42,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 343,
+      source: 'episode',
+      value: [
+        meereen5.drgDaenerys50,
+        meereen5.drgRhaegal42,
+        meereen5.drgViserion42,
+      ],
+    },
   ],
   'rhaegal': [
     {
@@ -9331,6 +9475,29 @@ export const season2Relationships = {
       chapter: 86,
       source: 'chapter',
       value: [essos.rhgDaenerys, essos.rhgDrogon, essos.rhgViserion],
+    },
+    // Stage 5 (#1863), the show: "The Wars To Come" (41), which names him,
+    // and "Kill the Boy" (45). Chapters only order these entries.
+    {
+      episode: 41,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.bothDaenerys41,
+        meereen5.rhgViserion41,
+        meereen5.bothDrogon41,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen5.rhgDaenerys45,
+        meereen5.bothHizdahr45,
+        meereen5.rhgViserion41,
+        meereen5.bothDrogon41,
+      ],
     },
   ],
   'viserion': [
@@ -9343,6 +9510,29 @@ export const season2Relationships = {
         essos.visViserys,
         essos.visDrogon,
         essos.visRhaegal,
+      ],
+    },
+    // Stage 5 (#1863), the show: "The Wars To Come" (41), which names him,
+    // and "Kill the Boy" (45). Chapters only order these entries.
+    {
+      episode: 41,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.bothDaenerys41,
+        meereen5.visRhaegal41,
+        meereen5.bothDrogon41,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen5.visDaenerys45,
+        meereen5.bothHizdahr45,
+        meereen5.visRhaegal41,
+        meereen5.bothDrogon41,
       ],
     },
   ],

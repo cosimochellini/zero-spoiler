@@ -29893,6 +29893,280 @@ const riverlands5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, Meereen (#1863): Daenerys's rule of the city, the Sons of the
+ * Harpy, Hizdahr, Barristan's death, the great pit and Drogon, all in the
+ * show (episodes 41-50). A Feast for Crows has no Daenerys chapter: the books
+ * tell this Meereen in A Dance with Dragons, past the stage, so no book card
+ * tells it (#852) and every entry here is `source: 'episode'`. Its chapter
+ * only orders it: the chapter of A Dance with Dragons its episode adapts for
+ * the scene (the Game of Thrones Wiki's "In the books" lists): 274
+ * (Daenerys I) for 41, and for 42, whose list names only A Storm of Swords'
+ * Daenerys VI (215, where Daenerys's and Barristan's book entries sit); 283
+ * (Daenerys II) for 44; 295 (Daenerys IV) for 45; 315 (Daenerys VII) for 47;
+ * 338 (Tyrion XII) for 48; 324 (Daenerys IX) for 49; 343 (Daenerys X) for
+ * the Dothraki Sea in 50. Barristan dies in 44 (the episode's deaths list)
+ * and keeps the cards he dies with. The books' Barristan lives.
+ */
+const meereen5 = {
+  daeGreyWorm41: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. When the Sons of the Harpy kill one of the Unsullied in a brothel, Daenerys orders Grey Worm to find the killers, and has the dead man buried in the Temple of the Graces.',
+      it: 'Il comandante dei suoi Immacolati. Quando i Figli dell’Arpia uccidono uno degli Immacolati in un bordello, Daenerys ordina a Verme Grigio di trovare gli assassini, e fa seppellire il morto nel Tempio delle Grazie.',
+    },
+  },
+  daeDaario41: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, back from a mission to Yunkai. Daenerys refuses to reopen the fighting pits; Daario, who learned to fight in them as a boy, urges her to think again.',
+      it: 'Il comandante dei Secondi Figli, di ritorno da una missione a Yunkai. Daenerys rifiuta di riaprire le fosse da combattimento; Daario, che da ragazzo ha imparato a combattere proprio lì, la esorta a ripensarci.',
+    },
+  },
+  daeRhaegal41: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The green dragon, chained with Viserion in the catacombs under the pyramid. When Daenerys goes down to them, the two dragons lunge at her, and she hurries out.',
+      it: 'Il drago verde, incatenato con Viserion nelle catacombe sotto la piramide. Quando Daenerys scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
+    },
+  },
+  daeViserion41: {
+    character: 'viserion',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The cream dragon, chained with Rhaegal in the catacombs under the pyramid. When Daenerys goes down to them, the two dragons lunge at her, and she hurries out.',
+      it: 'Il drago color crema, incatenato con Rhaegal nelle catacombe sotto la piramide. Quando Daenerys scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
+    },
+  },
+  daeBarristan42: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. When her council cannot agree on a captured Son of the Harpy, Barristan tells her that King Aerys, her father, was truly mad, and called his killings justice. She promises the prisoner a trial; when a freedman of her council kills the prisoner first, she has the freedman executed in public.',
+      it: 'Il suo vecchio cavaliere. Quando il consiglio non sa che cosa fare di un Figlio dell’Arpia catturato, Barristan le racconta che re Aerys, il padre di Daenerys, era davvero pazzo, e chiamava giustizia le sue uccisioni. Lei promette un processo al prigioniero; quando un liberto del consiglio uccide il prigioniero prima del processo, Daenerys fa giustiziare il liberto in pubblico.',
+    },
+  },
+  daeDrogon42: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, the largest of her three. He burned a goatherd’s small daughter and flew off. One night he lands above Daenerys’s balcony, sniffs her outstretched hand and flies away again.',
+      it: 'Il drago nero, il più grande dei suoi tre. Ha bruciato la figlioletta di un pastore di capre ed è volato via. Una notte si posa sopra il balcone di Daenerys, le annusa la mano tesa e riparte in volo.',
+    },
+  },
+  daeDaario42: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, who uses his men as spies in the city. Daario and Grey Worm track down a Son of the Harpy hiding behind a false wall.',
+      it: 'Il comandante dei Secondi Figli, che usa i suoi uomini come spie in città. Con Verme Grigio scova un Figlio dell’Arpia nascosto dietro una parete finta.',
+    },
+  },
+  daeBarristan44: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. He tells her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gives Barristan the day off. In the city he comes to Grey Worm’s aid against the Sons of the Harpy, kills seven of them and dies of a wound from the eighth.',
+      it: 'Il suo vecchio cavaliere. Le racconta che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei dà a Barristan il giorno libero. In città corre in aiuto di Verme Grigio contro i Figli dell’Arpia, ne uccide sette e muore per la ferita inferta dall’ottavo.',
+    },
+  },
+  daeHizdahr44: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Petitioner', it: 'Supplice' },
+    summary: {
+      en: 'A nobleman of Meereen. On the first day of the fighting season he asks her once more to reopen the pits, to bring the city together. She refuses.',
+      it: 'Un nobile di Meereen. Nel primo giorno della stagione dei combattimenti le chiede ancora una volta di riaprire le fosse, per riunire la città. Lei rifiuta.',
+    },
+  },
+  daeGreyWorm44: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. The Sons of the Harpy ambush his patrol in the streets. Badly wounded, Grey Worm spears the man who stabbed Barristan, then collapses.',
+      it: 'Il comandante dei suoi Immacolati. Per le strade i Figli dell’Arpia tendono un’imboscata alla pattuglia di Verme Grigio. Gravemente ferito, Verme Grigio trafigge con la lancia l’uomo che ha colpito Barristan, poi crolla.',
+    },
+  },
+  daeDaario44: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. He tells her the day’s petitioners are waiting, Hizdahr zo Loraq first among them, and promises to guard her while Barristan has the day off.',
+      it: 'Il comandante dei Secondi Figli. Le annuncia che i supplici del giorno la aspettano, primo fra tutti Hizdahr zo Loraq, e le promette di proteggerla mentre Barristan ha il giorno libero.',
+    },
+  },
+  daeHizdahr45: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'A nobleman of Meereen. Daenerys has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in Hizdahr’s cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
+      it: 'Un nobile di Meereen. Daenerys fa portare Hizdahr e i capi delle altre grandi famiglie davanti ai suoi draghi, che bruciano e divorano uno degli uomini. Poi, nella cella di Hizdahr, gli dice che riaprirà le fosse agli uomini liberi e che lo sposerà.',
+    },
+  },
+  daeBarristan45: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight, killed by the Sons of the Harpy. Daenerys and Daario watch over Barristan’s body.',
+      it: 'Il suo vecchio cavaliere, ucciso dai Figli dell’Arpia. Daenerys e Daario vegliano sul corpo di Barristan.',
+    },
+  },
+  daeMissandei45: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter, who watches over the wounded Grey Worm. Daenerys asks Missandei whether to reopen the pits. Missandei answers that the queen has sometimes taken advice and sometimes overruled it.',
+      it: 'La sua interprete, che veglia sul ferito Verme Grigio. Daenerys chiede a Missandei se riaprire le fosse. Missandei risponde che la regina a volte ha seguito i consigli e a volte li ha respinti.',
+    },
+  },
+  daeRhaegal45: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The green dragon, chained under the pyramid. Before the heads of Meereen’s great families, Rhaegal sets one of the men alight, and Rhaegal and Viserion tear the body apart.',
+      it: 'Il drago verde, incatenato sotto la piramide. Davanti ai capi delle grandi famiglie di Meereen, Rhaegal dà fuoco a uno degli uomini, e Rhaegal e Viserion ne fanno a pezzi il corpo.',
+    },
+  },
+  daeDaario45: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. He urges her to pull back to the pyramid and hunt the Sons of the Harpy from there. She rounds up the heads of the great families instead, and at her nod Daario pushes one of the men towards her dragons.',
+      it: 'Il comandante dei Secondi Figli. Le consiglia di ritirarsi nella piramide e dare da lì la caccia ai Figli dell’Arpia. Lei invece fa radunare i capi delle grandi famiglie, e a un cenno della regina Daario spinge uno degli uomini verso i draghi.',
+    },
+  },
+  daeHizdahr47: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'The nobleman she is to marry. Hizdahr persuades her to visit the lesser pits, where the fighters for the great pit are tested.',
+      it: 'Il nobile che Daenerys sposerà. Hizdahr la convince a visitare le fosse minori, dove si mettono alla prova i combattenti per la grande fossa.',
+    },
+  },
+  daeDaario47: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. She refuses to marry Daario instead of Hizdahr. Daario advises her to gather the masters on the day the pits reopen and kill them all; she will not be known as a butcher.',
+      it: 'Il comandante dei Secondi Figli. Lei rifiuta di sposare Daario al posto di Hizdahr. Daario le consiglia di radunare i padroni il giorno in cui riapriranno le fosse e di ucciderli tutti; lei non vuole passare per una macellaia.',
+    },
+  },
+  daeJorah47: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser, whom she banished. Sold as a fighter, Jorah wins his bout in a lesser pit before her, and when he shows his face she orders him taken away. Jorah has brought her a gift.',
+      it: 'Il suo più vecchio consigliere, bandito da Daenerys. Venduto come combattente, Jorah vince uno scontro in una fossa minore davanti a lei, e quando lui si mostra la regina ordina di portarlo via. Jorah le ha portato un dono.',
+    },
+  },
+  daeTyrion47: {
+    character: 'tyrion-lannister',
+    type: { en: 'Jorah’s gift', it: 'Dono di Jorah' },
+    summary: {
+      en: 'Tyrion Lannister, whom Jorah brings her as a gift. In the pit Tyrion tells her who he is.',
+      it: 'Tyrion Lannister, che Jorah le porta in dono. Nella fossa Tyrion le dice chi è.',
+    },
+  },
+  daeTyrion48: {
+    character: 'tyrion-lannister',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Tyrion Lannister, who came to her as Jorah’s gift. She spares Tyrion, takes away his wine and makes him her adviser. Tyrion urges her to stay and rule Meereen; she means to go to Westeros and end the great houses’ struggle for power, not win it.',
+      it: 'Tyrion Lannister, arrivato da lei come dono di Jorah. Lei risparmia Tyrion, gli toglie il vino e ne fa il suo consigliere. Tyrion le suggerisce di restare a governare Meereen; Daenerys vuole andare a Westeros e porre fine alla lotta tra le grandi casate, non vincerla.',
+    },
+  },
+  daeJorah48: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser. Tyrion tells her that Jorah is devoted to her but cannot be trusted at her side, and she banishes Jorah from Meereen again.',
+      it: 'Il suo più vecchio consigliere. Tyrion le dice che Jorah le è devoto ma non ci si può fidare di lui al fianco della regina, e lei bandisce di nuovo Jorah da Meereen.',
+    },
+  },
+  daeHizdahr49: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'The nobleman she was to marry. He arrives late at the great pit and has her start the games with a clap. There the Sons of the Harpy kill Hizdahr.',
+      it: 'Il nobile che Daenerys doveva sposare. Arriva in ritardo alla grande fossa e le fa dare inizio ai giochi con un battito di mani. Lì i Figli dell’Arpia uccidono Hizdahr.',
+    },
+  },
+  daeJorah49: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser, banished from the city. Jorah wins the melee in the great pit, then kills a Son of the Harpy behind Daario with a thrown spear, and with Daario gets her out of the royal box.',
+      it: 'Il suo più vecchio consigliere, bandito dalla città. Jorah vince la mischia nella grande fossa, poi uccide con una lancia un Figlio dell’Arpia alle spalle di Daario, e insieme a Daario porta la regina via dal palco reale.',
+    },
+  },
+  daeDrogon49: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, the largest of her three. When the Sons of the Harpy close in on her in the great pit, Drogon comes down and burns them. She tries to pull the spears from his hide, climbs on his back, and Drogon flies off with her.',
+      it: 'Il drago nero, il più grande dei suoi tre. Quando i Figli dell’Arpia accerchiano Daenerys nella grande fossa, Drogon scende e li brucia. Lei cerca di strappargli le lance dal corpo, gli sale in groppa, e Drogon vola via con lei.',
+    },
+  },
+  daeMissandei49: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter, whom Tyrion gets out of the royal box when the Sons of the Harpy attack. Surrounded in the great pit, Daenerys takes Missandei’s hand, then flies off on Drogon.',
+      it: 'La sua interprete, che Tyrion porta via dal palco reale quando attaccano i Figli dell’Arpia. Accerchiata nella grande fossa, Daenerys prende la mano di Missandei, poi vola via su Drogon.',
+    },
+  },
+  daeDaario49: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, who needles Hizdahr through the first fight at the great pit. When the Sons of the Harpy attack, Daario and Jorah get her out of the royal box, and Daario watches her fly off on Drogon.',
+      it: 'Il comandante dei Secondi Figli, che punzecchia Hizdahr per tutto il primo scontro nella grande fossa. Quando attaccano i Figli dell’Arpia, Daario e Jorah portano la regina via dal palco reale, e Daario la guarda volare via su Drogon.',
+    },
+  },
+  daeDrogon50: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, who carried her out of Meereen to a hill in the Dothraki Sea. Wounded, he will neither fly back nor hunt for her. She goes to look for food, and a khalasar surrounds her.',
+      it: 'Il drago nero, che l’ha portata via da Meereen fino a una collina del Mare Dothraki. Ferito, Drogon non vuole né tornare indietro in volo né cacciare per lei. Daenerys va in cerca di cibo, e un khalasar la circonda.',
+    },
+  },
+  barDaenerys42: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When her council cannot agree on a captured Son of the Harpy, he tells her that King Aerys, her father, was truly mad, and called his killings justice. She promises the prisoner a trial.',
+      it: 'La regina che serve. Quando il consiglio non sa che cosa fare di un Figlio dell’Arpia catturato, Barristan le racconta che re Aerys, il padre di Daenerys, era davvero pazzo, e chiamava giustizia le sue uccisioni. Lei promette un processo al prigioniero.',
+    },
+  },
+  barDaenerys44: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he served. He told her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gave Barristan the day off. In the city he died fighting the Sons of the Harpy.',
+      it: 'La regina che serviva. Le ha raccontato che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei ha dato a Barristan il giorno libero. In città è morto combattendo i Figli dell’Arpia.',
+    },
+  },
+  barGreyWorm44: {
+    character: 'grey-worm',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The Unsullied commander. When the Sons of the Harpy ambushed the Unsullied patrol, Barristan came to Grey Worm’s aid and killed seven of the attackers. Grey Worm speared the eighth, who had stabbed Barristan.',
+      it: 'Il comandante degli Immacolati. Barristan è corso in aiuto di Verme Grigio quando i Figli dell’Arpia hanno teso un’imboscata alla pattuglia degli Immacolati, e ne ha uccisi sette. Verme Grigio ha trafitto con la lancia l’ottavo, che aveva colpito Barristan.',
+    },
+  },
+  barDaario44: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword', it: 'Mercenario' },
+    summary: {
+      en: 'The commander of the Second Sons, who promised to guard the queen while Barristan had the day off.',
+      it: 'Il comandante dei Secondi Figli, che ha promesso di proteggere la regina mentre Barristan aveva il giorno libero.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -30278,6 +30552,104 @@ export const season1Relationships = {
         essos4.daeDaario215,
         essos4.daeBelwas201,
         essos3.daeGreyWormOfficer,
+      ],
+    },
+    // Stage 5 (#1863), the show: "The Wars To Come" (41) to "Mother's
+    // Mercy" (50). Chapters only order these entries (see `meereen5`).
+    {
+      episode: 41,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.daeDaario41,
+        meereen5.daeGreyWorm41,
+        meereen5.daeRhaegal41,
+        meereen5.daeViserion41,
+        essos4.daeDrogon40,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.daeBarristan42,
+        meereen5.daeDrogon42,
+        meereen5.daeDaario42,
+        meereen5.daeGreyWorm41,
+        essos4.daeMissandei40,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 283,
+      source: 'episode',
+      value: [
+        meereen5.daeBarristan44,
+        meereen5.daeHizdahr44,
+        meereen5.daeGreyWorm44,
+        meereen5.daeDaario44,
+        essos4.daeMissandei40,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen5.daeHizdahr45,
+        meereen5.daeBarristan45,
+        meereen5.daeMissandei45,
+        meereen5.daeRhaegal45,
+        meereen5.daeDaario45,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 315,
+      source: 'episode',
+      value: [
+        meereen5.daeJorah47,
+        meereen5.daeTyrion47,
+        meereen5.daeHizdahr47,
+        meereen5.daeDaario47,
+        meereen5.daeMissandei45,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 338,
+      source: 'episode',
+      value: [
+        meereen5.daeTyrion48,
+        meereen5.daeJorah48,
+        meereen5.daeHizdahr47,
+        meereen5.daeDaario47,
+        meereen5.daeMissandei45,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 324,
+      source: 'episode',
+      value: [
+        meereen5.daeDrogon49,
+        meereen5.daeHizdahr49,
+        meereen5.daeJorah49,
+        meereen5.daeDaario49,
+        meereen5.daeMissandei49,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 343,
+      source: 'episode',
+      value: [
+        meereen5.daeDrogon50,
+        meereen5.daeHizdahr49,
+        meereen5.daeJorah49,
+        meereen5.daeDaario49,
+        meereen5.daeMissandei49,
       ],
     },
   ],
@@ -40658,6 +41030,26 @@ export const season1Relationships = {
         essos4.barJorah215,
         essos4.barMero201,
         essos4.barBelwas201,
+      ],
+    },
+    // Stage 5 (#1863), the show: "The House of Black and White" (42) and
+    // "Sons of the Harpy" (44), where he dies; he keeps these cards. The
+    // books' Barristan lives, and his book page stays at Daenerys VI (215).
+    {
+      episode: 42,
+      chapter: 274,
+      source: 'episode',
+      value: [meereen5.barDaenerys42, essos4.barJorah38, essos4.daarioFleet35],
+    },
+    {
+      episode: 44,
+      chapter: 283,
+      source: 'episode',
+      value: [
+        meereen5.barDaenerys44,
+        meereen5.barGreyWorm44,
+        meereen5.barDaario44,
+        essos4.barJorah38,
       ],
     },
   ],
