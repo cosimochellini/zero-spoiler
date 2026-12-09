@@ -1,9 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import type { Stroke } from '~/lib/view/records'
+import { sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -810,4 +813,320 @@ describe('the season’s leads', () => {
       ]),
     )
   })
+})
+
+/** Whether the drawings are keyed by this record id. */
+function isArtId(id: string): id is keyof typeof DRAWINGS {
+  return Object.hasOwn(DRAWINGS, id)
+}
+
+/** A record id the drawings are keyed by, or the table is wrong. */
+function artId(id: string): keyof typeof DRAWINGS {
+  if (!isArtId(id)) {
+    throw new Error(`${id} has no drawing`)
+  }
+  return id
+}
+
+/** A drawing's one accent stroke, or the drawing is wrong. */
+function accentOf(strokes: Stroke[]): Stroke {
+  const accent = strokes.find(({ role }) => role === 'accent')
+  if (accent === undefined) {
+    throw new Error('A drawing with no accent')
+  }
+  return accent
+}
+
+/** The reader at the end of this medium, who has reached all of it. */
+function atTheEnd(unit: Unit, locale: Locale = 'en'): Reader {
+  return unit === 'chapter' ?
+      reader('chapter', archive.series.chapterCeiling, locale)
+    : reader('episode', archive.series.episodeCeiling, locale)
+}
+
+/**
+ * The group's drawings as written by hand (#1857), so a test can tell each
+ * from the others, and a stage from the drawing before it, without reading
+ * either from the art module: each look's stroke count and its accent.
+ */
+const LOOKS = {
+  // Euron's ship under a full sail, the sail in the accent, on the sea.
+  'sails': {
+    strokes: 12,
+    accent: { d: 'M50 40 L126 30 Q140 68 124 106 L62 114 Q44 80 50 40 Z' },
+  },
+  // The Hunt deer, slung on its pole by its four legs, head down.
+  'slung deer': {
+    strokes: 8,
+    accent: {
+      d: 'M47 146 L63 146 L58 170 Q55 175 52 170 Z M47 148 Q36 147 33 138 Q42 137 48 145 M63 148 Q74 147 77 138 Q68 137 62 145',
+    },
+  },
+
+  // Nimble Dick's doublet, the torn patch of the badge in the accent.
+  'torn doublet': {
+    strokes: 8,
+    accent: {
+      d: 'M88 74 L94 72 L100 75 L99 81 L101 87 L94 86 L88 88 L89 81 Z',
+    },
+  },
+  // His grave beneath the weirwood, the two gold dragons in the accent.
+  'grave': {
+    strokes: 7,
+    accent: {
+      d: 'M56 121 a8 3.5 0 1 0 16 0 a8 3.5 0 1 0 -16 0 M76 122 a7 7 0 1 1 0.1 0',
+    },
+  },
+  // Genna's lion standard, the lion's mane in the accent.
+  'lion standard': {
+    strokes: 10,
+    accent: {
+      d: 'M58 60 A6.5 6.5 0 0 1 69.9 63.5 A6.5 6.5 0 0 1 78 72.9 A6.5 6.5 0 0 1 79.8 85.1 A6.5 6.5 0 0 1 74.6 96.4 A6.5 6.5 0 0 1 64.2 103.1 A6.5 6.5 0 0 1 51.8 103.1 A6.5 6.5 0 0 1 41.4 96.4 A6.5 6.5 0 0 1 36.2 85.1 A6.5 6.5 0 0 1 38 72.9 A6.5 6.5 0 0 1 46.1 63.5 A6.5 6.5 0 0 1 58 60 Z',
+      transform: 'translate(80 74) scale(0.45) translate(-90 -102)',
+    },
+  },
+  // Emmon's decree, the royal seal on its ribbons in the accent.
+  'decree': {
+    strokes: 8,
+    accent: { d: 'M79 150 a9 9 0 1 0 18 0 a9 9 0 1 0 -18 0 M88 141 V159' },
+  },
+  // Daven's gilded ringmail on his fox-fur cloak, the mail's hem in the accent.
+  'mail on fur': {
+    strokes: 8,
+    accent: {
+      d: 'M55 132 L78 135.5 M82 135.5 L105.5 132 M29.4 79.6 L35.4 95.5 M130.6 79.6 L124.6 95.5',
+    },
+  },
+}
+
+type Look = keyof typeof LOOKS
+
+/** Whether these strokes are this look, by its pinned facts. */
+function looksLike(strokes: Stroke[], look: Look): boolean {
+  const { d, transform } = accentOf(strokes)
+  const pinned = LOOKS[look]
+
+  return (
+    strokes.length === pinned.strokes
+    && d === pinned.accent.d
+    && transform
+      === ('transform' in pinned.accent ? pinned.accent.transform : undefined)
+  )
+}
+
+/** Each new record's first drawing, by the look it shows. */
+const FIRST_LOOKS: { id: keyof typeof DRAWINGS; look: Look }[] = [
+  { id: 'euron-greyjoy', look: 'sails' },
+  { id: 'hyle-hunt', look: 'slung deer' },
+  { id: 'nimble-dick', look: 'torn doublet' },
+  { id: 'genna-lannister', look: 'lion standard' },
+  { id: 'emmon-frey', look: 'decree' },
+  { id: 'daven-lannister', look: 'mail on fur' },
+]
+
+describe('the new records’ drawings', () => {
+  it('draws every new record of the group', () => {
+    expect(FIRST_LOOKS.map(({ id }) => id).toSorted(byText)).toStrictEqual(
+      RECORDS.map(({ id }) => artId(id)).toSorted(byText),
+    )
+  })
+
+  it.each(FIRST_LOOKS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1857).
+    const own = DRAWINGS[id]
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([sharer, strokes]) => sharer !== id && strokes === own)
+      .map(([sharer]) => sharer)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  it.each(FIRST_LOOKS)('draws $id as the $look', ({ id, look }) => {
+    expect(looksLike(DRAWINGS[id], look)).toBe(true)
+  })
+
+  it.each(
+    byUnit(
+      RECORDS.filter(({ id }) => id !== 'nimble-dick').flatMap((record) =>
+        LOCALES.map((locale) => ({ ...record, locale })),
+      ),
+    ),
+  )(
+    'keeps $id’s first drawing by $unit to the end of that medium in $locale',
+    ({ id, unit, locale }) => {
+      // No stage: the group's steps on these records are roles, a crown no
+      // page of the stage puts on Euron's head, and a captivity (#1755).
+      expect(
+        drawingOf(character(id), atTheEnd(unit, locale)).strokes,
+      ).toStrictEqual(DRAWINGS[artId(id)])
+    },
+  )
+})
+
+/**
+ * Every stage the group's drawing child adds (#1857), pinned by hand, with
+ * the medium the engine reads it in, its index among the record's stages,
+ * the look it shows and the look it follows (`was`). Nimble Dick dies at
+ * the Whispers in Brienne IV (chapter 246); the record is the books', and
+ * episode 43 only orders it, as it orders his status step.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  index: number
+  look: Look
+  source: Unit
+  was: Look
+}[] = [
+  {
+    id: 'nimble-dick',
+    episode: 43,
+    chapter: 246,
+    source: 'chapter',
+    index: 0,
+    was: 'torn doublet',
+    look: 'grave',
+  },
+]
+
+describe.each(
+  STAGES.flatMap((stage) =>
+    sidesOf(stage, archive.series).map((side) => ({ ...stage, ...side })),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter',
+  ({ id, episode, chapter, source, index, was, look, ...side }) => {
+    it.each(LOCALES)('at its pin, not one before, in %s', (locale) => {
+      const owner = character(id)
+      const stage = REDRAWINGS[id]?.[index]
+      const drawnBefore = drawingOf(
+        owner,
+        readerFor(archive, side.before, locale),
+      ).strokes
+      const drawnAt = drawingOf(
+        owner,
+        readerFor(archive, side.reached, locale),
+      ).strokes
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(drawnBefore).toStrictEqual(DRAWINGS[id])
+      expect(drawnAt).toStrictEqual(stage?.value)
+      // Told apart by hand: the look before and the look at the pin.
+      expect(looksLike(drawnBefore, was)).toBe(true)
+      expect(looksLike(drawnAt, look)).toBe(true)
+      expect(looksLike(drawnAt, was)).toBe(false)
+    })
+  },
+)
+
+/**
+ * The stages of the group's records, by episode and chapter, written by
+ * hand: Nimble Dick's one, and the earlier records' stages as they stand,
+ * so a stage added or dropped on any of them fails here. No other step of
+ * the group changes a look in this stage (#1857):
+ * - Catelyn's return is drawn at 225, the noose of the books' epilogue;
+ *   her name and lead of the outlaws at 268 are a role;
+ * - the captures of Brienne, Podrick, Hyle, Edmure and Jeyne are states of
+ *   the body (#1755);
+ * - Jaime's, Brynden's, Emmon's, Daven's, Addam's, Asha's and Victarion's
+ *   new roles touch no object, and no page read crowns Euron at the
+ *   kingsmoot;
+ * - the deaths of Rorge, Biter, Beric and Ryman Frey are drawn already.
+ */
+const GROUP_STAGES: Record<string, [number, number][]> = {
+  'euron-greyjoy': [],
+  'hyle-hunt': [],
+  'nimble-dick': [[43, 246]],
+  'genna-lannister': [],
+  'emmon-frey': [],
+  'daven-lannister': [],
+  'catelyn-stark': [
+    [29, 195],
+    [30, 225],
+  ],
+  'brienne-of-tarth': [
+    [15, 107],
+    [26, 181],
+    [31, 216],
+    [34, 216],
+  ],
+  'podrick-payne': [[34, 235]],
+  'jaime-lannister': [
+    [31, 253],
+    [56, 344],
+    [72, 344],
+  ],
+  'edmure-tully': [],
+  'brynden-tully': [[58, 264]],
+  'jeyne-westerling': [],
+  'addam-marbrand': [],
+  'ryman-frey': [[58, 270]],
+  'beric-dondarrion': [
+    [25, 178],
+    [70, 268],
+  ],
+  'thoros-of-myr': [
+    [25, 178],
+    [66, 344],
+  ],
+  'lem': [[57, 268]],
+  'rorge': [[37, 263]],
+  'biter': [[37, 268]],
+  'sandor-clegane': [
+    [40, 218],
+    [57, 344],
+    [72, 344],
+  ],
+  'asha-greyjoy': [],
+  'victarion-greyjoy': [],
+  'aeron-greyjoy': [],
+  'balon-greyjoy': [[52, 189]],
+}
+
+describe('the group’s stages', () => {
+  it.each(Object.entries(GROUP_STAGES))(
+    'gives %s exactly the stages this test lists',
+    (id, stages) => {
+      expect(
+        (REDRAWINGS[id] ?? []).map(({ episode, chapter }) => [
+          episode,
+          chapter,
+        ]),
+      ).toStrictEqual(stages)
+    },
+  )
+
+  it.each(LOCALES)(
+    'keeps Catelyn’s noose of chapter 225 when the outlaws name her at 268, in %s',
+    (locale) => {
+      // Her return as Lady Stoneheart is drawn at 225 (owner, 2026-11-15);
+      // the name at 268 changes no look.
+      const catelyn = character('catelyn-stark')
+      const noose = REDRAWINGS['catelyn-stark']?.[1]
+
+      expect(noose?.chapter).toBe(225)
+
+      for (const count of [267, 268, EDGE.chapter]) {
+        expect(
+          drawingOf(catelyn, reader('chapter', count, locale)).strokes,
+        ).toStrictEqual(noose?.value)
+      }
+    },
+  )
+
+  it.each(LOCALES)(
+    'keeps Nimble Dick’s grave to the end of the books, in %s',
+    (locale) => {
+      const drawn = drawingOf(
+        character('nimble-dick'),
+        atTheEnd('chapter', locale),
+      )
+
+      expect(looksLike(drawn.strokes, 'grave')).toBe(true)
+    },
+  )
 })
