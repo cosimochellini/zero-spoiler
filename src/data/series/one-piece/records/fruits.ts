@@ -178,16 +178,18 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Foco Foco', en: 'Flame-Flame Fruit' },
     summary: {
-      it: 'Un frutto del diavolo che trasforma in fiamma il corpo di chi lo mangia. Un attacco di fumo viene fermato da un muro di fuoco. Chi l’ha mangiato può scagliare un pugno di fuoco che si gonfia mentre vola e brucia una fila di navi una dopo l’altra; lui lo chiama Pugno di Fuoco.',
-      en: 'A Devil Fruit that turns the body of whoever eats it to flame. An attack of smoke is stopped by a wall of fire. Its eater can throw a fist of fire that swells as it flies and burns a line of ships one after another; he calls it Fire Fist.',
+      it: 'Un frutto del diavolo che trasforma in fiamma il corpo di chi lo mangia. Un attacco di fumo viene fermato da un getto di fuoco. Chi l’ha mangiato può scagliare un pugno di fuoco che si gonfia mentre vola e brucia una fila di navi una dopo l’altra; lui lo chiama Pugno di Fuoco.',
+      en: 'A Devil Fruit that turns the body of whoever eats it to flame. An attack of smoke is stopped by a stream of fire. Its eater can throw a fist of fire that swells as it flies and burns a line of ships one after another; he calls it Fire Fist.',
     },
-    // Chapter 154 pp. 4-6 / Episode 91 (no snow, ten days); Chapter 158 pp.
-    // 18-19 / Episode 94 (the wall of fire on Smoker's smoke); Chapters 158-159
-    // / Episodes 94-95 (Luffy's surprise, Ace holding Smoker off); Chapter 159
-    // pp. 13-19 / Episode 95 (the boat, the five ships, the dive).
+    // Chapter 154 pp. 4-6 / Episode 91 (no snow, Luffy's poster left with the
+    // villagers, ten days; who Ace is looking for differs, so it is left out);
+    // Chapter 158 pp. 18-19 / Episode 94 (Kagero, a stream of fire from his
+    // palm, stops Smoker's smoke); Chapters 158-159 / Episodes 94-95 (Luffy's
+    // surprise, Ace holding Smoker off); Chapter 159 pp. 13-19 / Episode 95
+    // (the boat, the five ships, the dive).
     log: {
-      it: 'Chi l’ha mangiato è Ace, il fratello maggiore di Rufy. Il giorno in cui passa da un paese dell’Isola di Drum cercando Rufy, lì non nevica. Lascia detto che lo aspetterà ad Alabasta per dieci giorni. In una città di porto di Alabasta, Smoker si lancia su Rufy, e un muro di fuoco ferma il fumo del marine prima che lo raggiunga. Rufy scopre con sorpresa che suo fratello ha mangiato un frutto del diavolo. Ace resta indietro a trattenere Smoker mentre la ciurma scappa. Il suo fuoco spinge anche la sua piccola barca. Quando cinque navi di agenti della Baroque Works si avvicinano alla nave della ciurma, Ace va loro incontro da solo. Un solo pugno di fuoco le distrugge tutte e cinque, mentre la barca si immerge sott’acqua; quando torna a galla, lui ci atterra sopra e se ne va.',
-      en: 'Its eater is Ace, Luffy’s older brother. On the day he passes through a town on Drum Island looking for Luffy, no snow falls there. He leaves word that he will wait in Alabasta for ten days. In a port town there, Smoker goes after Luffy, and a wall of fire stops the Marine’s smoke before it reaches him. Luffy is surprised to find that his brother has eaten a Devil Fruit. Ace stays behind to hold Smoker off while the crew gets away. His fire also drives his small boat. When five ships of Baroque Works agents close in on the crew’s ship, Ace goes out to meet them alone. One punch of fire destroys all five while his boat dives under the water; when it comes back up, he lands on it and sails off.',
+      it: 'Chi l’ha mangiato è Ace, il fratello maggiore di Rufy. Il giorno in cui passa da un paese dell’Isola di Drum, lì non nevica. Lascia ai paesani il manifesto della taglia di Rufy e detto che lo aspetterà ad Alabasta per dieci giorni. In una città di porto di Alabasta, Smoker si lancia su Rufy, e un getto di fuoco dal palmo di Ace ferma il fumo del marine prima che lo raggiunga. Rufy scopre con sorpresa che suo fratello ha mangiato un frutto del diavolo. Ace resta indietro a trattenere Smoker mentre la ciurma scappa. Il suo fuoco spinge anche la sua piccola barca. Quando cinque navi di agenti della Baroque Works si avvicinano alla nave della ciurma, Ace va loro incontro da solo. Un solo pugno di fuoco le distrugge tutte e cinque, mentre la barca si immerge sott’acqua; quando torna a galla, lui ci atterra sopra e se ne va.',
+      en: 'Its eater is Ace, Luffy’s older brother. On the day he passes through a town on Drum Island, no snow falls there. He leaves Luffy’s wanted poster with the villagers and word that he will wait for him in Alabasta for ten days. In a port town there, Smoker goes after Luffy, and a stream of fire from Ace’s palm stops the Marine’s smoke before it reaches him. Luffy is surprised to find that his brother has eaten a Devil Fruit. Ace stays behind to hold Smoker off while the crew gets away. His fire also drives his small boat. When five ships of Baroque Works agents close in on the crew’s ship, Ace goes out to meet them alone. One punch of fire destroys all five while his boat dives under the water; when it comes back up, he lands on it and sails off.',
     },
     visual: { art: 'flame-flame-fruit', tint: 'vermilion' },
   },
@@ -709,15 +711,18 @@ export const devilFruits: OnePieceFruit[] = [
     kind: 'fruit',
     name: { it: 'Frutto Zushi Zushi', en: 'Press-Press Fruit' },
     summary: {
-      it: 'Un frutto del diavolo che piega il peso delle cose. Quando i teppisti che lo imbrogliavano alla roulette diventano violenti, chi l’ha mangiato rinfodera la spada e un peso schiacciante li spinge giù, così forte che il pavimento cede e sprofondano in una buca profonda.',
-      en: 'A Devil Fruit that bends the weight of things. When the thugs who cheated its eater at roulette turn violent, he slides his sword back into its sheath and a crushing weight drives them down, so hard that the floor gives way and they sink into a deep hole.',
+      it: 'Un frutto del diavolo che piega il peso delle cose. Quando i teppisti che lo imbrogliavano alla roulette diventano violenti, un peso schiacciante li spinge giù, così forte che il pavimento cede e sprofondano in una buca profonda.',
+      en: 'A Devil Fruit that bends the weight of things. When the thugs who cheated its eater at roulette turn violent, a crushing weight drives them down, so hard that the floor gives way and they sink into a deep hole.',
     },
-    // Chapter 701 / Episodes 630-631 (the roulette, the hole); Chapter 702 /
-    // Episode 631 (the damages, the till, his answer to Luffy, the colosseum
-    // crowd); Chapter 705 / Episode 634 (the coat, Admiral Fujitora).
+    // Chapter 701 / Episodes 630-631 (the roulette, the hole; the anime shows
+    // him first in the street, so the log does not say where he first
+    // appears, and the sword is left out: the anime sheathes it, the wiki
+    // disagrees on the manga); Chapter 702 / Episode 631 (the damages, the
+    // till, his answer to Luffy, the colosseum crowd); Chapter 705 / Episode
+    // 634 (the coat, Admiral Fujitora).
     log: {
-      it: 'Chi l’ha mangiato compare per la prima volta come un cieco al tavolo della roulette di un ristorante di Dressrosa. Gli uomini di Do Flamingo al tavolo gli mentono su dove si ferma la pallina, e lui continua a perdere. Quando punta tutto quello che ha, Rufy gli dice la verità e gli uomini passano alle mani. Il peso che li schiaccia sfonda il pavimento, e finiscono in fondo a una buca profonda. I clienti si affollano intorno e si chiedono che potere sia. Il cieco si offre di pagare i danni, e quando alla cassa qualcuno sembra riconoscerlo, si congeda. Rufy gli chiede chi è; lui risponde che per tutti e due è meglio non dirlo. Più tardi è tra il pubblico del colosseo, e quando ne esce con un giovane marine indossa un mantello da ammiraglio: il cieco è l’ammiraglio Fujitora.',
-      en: 'Its eater first appears as a blind man at the roulette table of a restaurant in Dressrosa. Doflamingo’s men at the table lie to him about where the ball lands, and he keeps losing. When he bets everything he has, Luffy tells him the truth, and the men turn violent. The weight that drives them down breaks through the floor, and they end up at the bottom of a deep hole. The customers crowd around it and wonder what power that was. The blind man offers to pay for the damage, and when someone at the till seems to recognise him, he excuses himself. Luffy asks who he is; he answers that it is better for both of them not to say. Later he is in the crowd at the colosseum, and when he leaves it with a young Marine he puts on an admiral’s coat: the blind man is Admiral Fujitora.',
+      it: 'Chi l’ha mangiato è un cieco che gioca alla roulette in un ristorante di Dressrosa. Gli uomini di Do Flamingo al tavolo gli mentono su dove si ferma la pallina, e lui continua a perdere. Quando punta tutto quello che ha, Rufy gli dice la verità e gli uomini passano alle mani. Il peso che li schiaccia sfonda il pavimento, e finiscono in fondo a una buca profonda. I clienti si affollano intorno e si chiedono che potere sia. Il cieco si offre di pagare i danni, e quando alla cassa qualcuno sembra riconoscerlo, si congeda. Rufy gli chiede chi è; lui risponde che per tutti e due è meglio non dirlo. Più tardi è tra il pubblico del colosseo, e quando ne esce con un giovane marine indossa un mantello da ammiraglio: il cieco è l’ammiraglio Fujitora.',
+      en: 'Its eater is a blind man playing roulette in a restaurant in Dressrosa. Doflamingo’s men at the table lie to him about where the ball lands, and he keeps losing. When he bets everything he has, Luffy tells him the truth, and the men turn violent. The weight that drives them down breaks through the floor, and they end up at the bottom of a deep hole. The customers crowd around it and wonder what power that was. The blind man offers to pay for the damage, and when someone at the till seems to recognise him, he excuses himself. Luffy asks who he is; he answers that it is better for both of them not to say. Later he is in the crowd at the colosseum, and when he leaves it with a young Marine he puts on an admiral’s coat: the blind man is Admiral Fujitora.',
     },
     visual: { art: 'press-press-fruit', tint: 'sand' },
   },
