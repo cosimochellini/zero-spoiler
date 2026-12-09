@@ -9548,8 +9548,8 @@ export const SEASON_1_PLACES: Record<
     form: 'castle',
     region: 'the-north',
     landmark: {
-      it: 'L’albero del cuore, pallido e con un volto scolpito, nel parco degli dèi',
-      en: 'The pale heart tree with a carved face in the godswood',
+      it: 'Il mastio grigio con lo stendardo del meta-lupo di Casa Stark',
+      en: 'The grey keep hung with the direwolf banner of House Stark',
     },
     log: {
       it: 'Grande Inverno è il castello di Casa Stark, che ha per simbolo il meta-lupo. Da qui lord Eddard Stark governa il Nord, e qui cresce i figli legittimi insieme al figlio bastardo, Jon Snow, e al pupillo, Theon Greyjoy. Quando viene catturato un disertore dei Guardiani della notte, Eddard parte da Grande Inverno con i figli per decapitarlo di persona, perché chi pronuncia la sentenza deve anche brandire la spada. Sulla via del ritorno al castello il gruppo trova una meta-lupa morta con i suoi cuccioli, ed Eddard permette ai figli di portarli a casa, a patto che li allevino da sé. Jon trova un sesto cucciolo, bianco, e lo tiene per sé.',

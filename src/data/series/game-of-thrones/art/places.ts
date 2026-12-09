@@ -6,6 +6,8 @@ import {
 } from '~/data/art/stroke'
 import { circle, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 
+import { DIREWOLF } from './north'
+
 /** A ground line in the rule colour, for a place that stands on open ground. */
 const GROUND: Stroke = { d: 'M14 150 H146', role: 'ambient', dashed: true }
 
@@ -38,13 +40,8 @@ const HAUNTED_FOREST: Stroke[] = [
   },
 ]
 
-/**
- * Winterfell: the grey keep between its towers, the curtain wall and gate,
- * and the godswood's heart tree over the wall, as Bran's archery practice
- * shows it in episode 1 and Bran I (chapter 2) names it. The towers' far
- * faces are hatched; the accent is the heart tree's red leaves.
- */
-const WINTERFELL: Stroke[] = [
+/** Winterfell's two towers, curtain wall, keep and gate, in every whole stage. */
+const WINTERFELL_WALLS: Stroke[] = [
   { d: 'M20 150 V82 H40 V150 M120 150 V82 H140 V150' },
   {
     d: 'M20 82 V76 H25 V82 M30 82 V76 H35 V82 M120 82 V76 H125 V82 M130 82 V76 H135 V82',
@@ -55,6 +52,40 @@ const WINTERFELL: Stroke[] = [
     d: 'M60 104 V58 H96 V104 M60 58 V52 H66 V58 M72 58 V52 H78 V58 M84 58 V52 H90 V58',
   },
   { d: 'M70 150 V130 Q80 120 90 130 V150' },
+]
+
+/**
+ * Winterfell: the grey keep between its towers, the curtain wall and gate,
+ * and the direwolf banner of House Stark hung down the keep, as the castle
+ * is dressed for the king in episode 1. Bran I (chapter 2) names the
+ * castle and the direwolf as the house's sigil, and nothing inside its
+ * walls: the godswood waits for Catelyn I (chapter 3). The towers' far
+ * faces are hatched; the accent is the wolf.
+ */
+const WINTERFELL: Stroke[] = [
+  ...WINTERFELL_WALLS,
+  { d: 'M62 62 H94 M66 62 V100 L78 93 L90 100 V62' },
+  {
+    d: DIREWOLF,
+    role: 'accent',
+    transform: 'translate(78 75) scale(0.38) translate(-86 -73)',
+  },
+  { d: 'M71 84 Q70 90 71 96 M85 84 Q86 90 85 96', role: 'soft' },
+  {
+    d: 'M134 92 l5 -3 M134 106 l5 -3 M134 120 l5 -3 M134 134 l5 -3 M91 72 l4 -3 M91 86 l4 -3',
+    role: 'ambient',
+  },
+  shadow(80, 156, 64),
+]
+
+/**
+ * Winterfell rebuilt: the same keep and towers whole again with no Stark
+ * banner, the Boltons holding it, and the godswood's heart tree over the
+ * wall. The towers' far faces are hatched; the accent is the heart tree's
+ * red leaves.
+ */
+const WINTERFELL_REBUILT: Stroke[] = [
+  ...WINTERFELL_WALLS,
   { d: 'M70 70 V78 M86 84 V92', role: 'soft' },
   { d: 'M108 104 Q106 84 112 70 M110 86 Q118 80 122 74', role: 'soft' },
   {
@@ -3566,7 +3597,7 @@ export const placesRedrawn: Redrawings = {
     { episode: 20, chapter: 140, value: WINTERFELL_BURNED },
     // Rebuilt: the squatters Roose finds raise new gates and a new roof over
     // the Great Hall in "The Prince of Winterfell" (ADWD 37, site 309, Theon).
-    { episode: 43, chapter: 309, value: WINTERFELL },
+    { episode: 43, chapter: 309, value: WINTERFELL_REBUILT },
     {
       episode: 70,
       chapter: 344,
