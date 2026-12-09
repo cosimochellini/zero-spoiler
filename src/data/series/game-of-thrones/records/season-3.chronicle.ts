@@ -426,6 +426,31 @@ export const season3Chronicles = {
         en: 'As the guests enter the ballroom for the wedding feast of King [[joffrey-baratheon|Joffrey]] and her granddaughter [[margaery-tyrell|Margaery]], Olenna comes over to tell [[sansa-stark|Sansa]] how beautiful she looks. During the feast Joffrey makes his uncle [[tyrion-lannister|Tyrion]] serve him wine. When the king begins to choke, Olenna and Margaery cry out for help, but the Kingsguard can do nothing, and Joffrey dies. [[cersei-lannister|Cersei]] has Tyrion arrested.',
       },
     ),
+    // King’s Landing, the fifth stage (#1866).
+    onScreen(
+      [46, 269],
+      { it: 'Chi sfama la città', en: 'Who feeds the city' },
+      {
+        it: 'Olenna torna ad Approdo del Re dopo aver saputo dell’arresto del nipote [[loras-tyrell|Loras]], e cerca di convincere [[cersei-lannister|Cersei]] a farlo liberare. Cersei insiste che ad arrestare Loras è stato il Credo Militante, non lei. Olenna la avverte che sta mettendo in pericolo l’alleanza tra Lannister e Tyrell, la stessa che sfama la capitale. All’udienza della Fede l’[[high-sparrow|Alto Passero]] manda Loras a processo e fa arrestare anche [[margaery-tyrell|Margaery]]. Olenna guarda con disprezzo Cersei, che a stento nasconde la propria soddisfazione.',
+        en: 'Olenna comes back to King’s Landing after hearing of her grandson [[loras-tyrell|Loras]]’s arrest, and tries to talk [[cersei-lannister|Cersei]] into freeing him. Cersei insists that the Faith Militant took Loras, not she. Olenna warns that Cersei is putting at risk the alliance of the Lannisters and the Tyrells, the alliance that feeds the capital. At the Faith’s hearing the [[high-sparrow|High Sparrow]] holds Loras for trial and has [[margaery-tyrell|Margaery]] arrested too. Olenna looks with contempt at Cersei, who can barely hide her satisfaction.',
+      },
+    ),
+    onScreen(
+      [47, 269],
+      { it: 'I molti e i pochi', en: 'The many and the few' },
+      {
+        it: 'Nel Grande Tempio di Baelor Olenna pretende che l’[[high-sparrow|Alto Passero]] liberi i nipoti, [[loras-tyrell|Loras]] e [[margaery-tyrell|Margaery]]. Lui rifiuta: le leggi degli dèi valgono per tutti allo stesso modo. Olenna prova a comprarlo, poi minaccia di fermare le forniture di cibo dei Tyrell alla città. L’Alto Passero le dice di pensare a che cosa accadrà quando i molti smetteranno di temere i pochi. Poi Olenna incontra [[petyr-baelish|Ditocorto]] nel suo bordello devastato e gli ricorda la parte che entrambi hanno avuto nell’omicidio di [[joffrey-baratheon|Joffrey]]. Ditocorto promette a Olenna ciò che ha dato a Cersei: un bel giovane.',
+        en: 'In the Great Sept, Olenna demands that the [[high-sparrow|High Sparrow]] free her grandchildren, [[loras-tyrell|Loras]] and [[margaery-tyrell|Margaery]]. He refuses: the gods’ laws apply to everyone alike. She tries to buy him, then threatens to stop the Tyrells’ shipments of food to the city. The High Sparrow tells her to think about what will happen when the many stop fearing the few. Olenna then meets [[petyr-baelish|Littlefinger]] in his ransacked brothel and reminds him of the part they both played in [[joffrey-baratheon|Joffrey]]’s murder. Littlefinger promises Olenna what he gave Cersei: a handsome young man.',
+      },
+    ),
+    inBooks(
+      [41, 233],
+      { it: 'L’odore nel tempio', en: 'The smell in the sept' },
+      {
+        it: 'Alla veglia di [[tywin-lannister|lord Tywin]] nel Grande Tempio di Baelor, Olenna è accanto al figlio [[mace-tyrell|Mace]] quando [[cersei-lannister|Cersei]] gli dice che la carica di maestro del conio, destinata allo zio Garth, è andata a [[gyles-rosby|Gyles Rosby]]. Olenna fa notare il terribile odore nel tempio. Cersei non desidera altro che liberarsi di quella vecchia astuta, ma Olenna dice che non partirà finché la nipote [[margaery-tyrell|Margaery]] non avrà sposato [[tommen-baratheon|Tommen]].',
+        en: 'At the wake for [[tywin-lannister|Lord Tywin]] in the Great Sept, Olenna stands with her son [[mace-tyrell|Mace]] when [[cersei-lannister|Cersei]] tells him that the post of master of coin, meant for his uncle Garth, has gone to [[gyles-rosby|Gyles Rosby]]. Olenna remarks on the terrible smell in the sept. Cersei would like nothing better than to be rid of the clever old woman, but Olenna says she will not leave until her granddaughter [[margaery-tyrell|Margaery]] is wed to [[tommen-baratheon|Tommen]].',
+      },
+    ),
   ],
   'megga-tyrell': [
     inBooks(
@@ -1052,6 +1077,79 @@ export const season3Chronicles = {
       {
         it: '[[gregor-clegane|Gregor Clegane]] è gravemente ferito dopo il duello con [[oberyn-martell|Oberyn Martell]]. Qyburn e il Gran Maestro [[pycelle|Pycelle]] concordano che la lancia di Oberyn era intinta nel veleno di manticora. Pycelle dice a [[cersei-lannister|Cersei]] che per Gregor probabilmente non c’è speranza, ma Qyburn sostiene di poter salvare Gregor con metodi meno ortodossi. Pycelle ricorda alla regina che Qyburn non è un maestro e che è stato cacciato dalla Cittadella per esperimenti contro natura. Cersei congeda Pycelle e ordina a Qyburn di fare ciò che serve. Qyburn avverte la regina che il trattamento potrebbe cambiare Gregor; quando è sicura che il trattamento non indebolirà Gregor, Cersei dice a Qyburn di procedere.',
         en: '[[gregor-clegane|Gregor Clegane]] lies badly wounded after his fight with [[oberyn-martell|Oberyn Martell]]. Qyburn and Grand Maester [[pycelle|Pycelle]] agree that Oberyn’s spear was coated in manticore venom. Pycelle tells [[cersei-lannister|Cersei]] that Gregor probably cannot be saved, but Qyburn says that he may be able to save Gregor by less orthodox means. Pycelle reminds the queen that Qyburn is no maester and was expelled from the Citadel for unnatural experiments. Cersei dismisses Pycelle and orders Qyburn to do what is necessary. Qyburn warns the queen that the process may change Gregor; once she is sure that it will not weaken him, Cersei tells Qyburn to go ahead.',
+      },
+    ),
+    // King’s Landing, the fifth stage (#1866).
+    onScreen(
+      [42, 243],
+      { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
+      {
+        it: 'Dei cacciatori di taglie portano a [[cersei-lannister|Cersei]] la testa dell’ennesimo nano che non è Tyrion. Cersei vuole che sia buttata via, ma Qyburn chiede con garbo di tenerla, perché potrebbe servirgli per i suoi esperimenti. Al concilio ristretto Cersei annuncia che il re ha nominato Qyburn maestro dei sussurri. Il Gran Maestro [[pycelle|Pycelle]] è indignato: l’ordine dei maestri ha cacciato Qyburn per i suoi esperimenti sugli uomini vivi.',
+        en: 'Bounty hunters bring [[cersei-lannister|Cersei]] the head of another dwarf who is not Tyrion. Cersei wants it disposed of, but Qyburn politely asks to keep it, as it might be of use in his experiments. At the small council Cersei announces that the king has named Qyburn master of whisperers. Grand Maester [[pycelle|Pycelle]] is outraged: the order of maesters threw Qyburn out for experimenting on living men.',
+      },
+    ),
+    onScreen(
+      [43, 233],
+      { it: 'Sotto il lenzuolo', en: 'Under the sheet' },
+      {
+        it: 'Qyburn ora serve [[cersei-lannister|Cersei]] come maestro dei sussurri. Tornata alla Fortezza Rossa dopo aver incontrato il capo dei passeri, Cersei fa scrivere a Qyburn un messaggio per [[petyr-baelish|Petyr Baelish]]. Mentre Qyburn scrive, il corpo di [[gregor-clegane|Gregor Clegane]], steso sotto un lenzuolo alle sue spalle, comincia a tremare. Qyburn lo zittisce con calma e continua a scrivere.',
+        en: 'Qyburn now serves [[cersei-lannister|Cersei]] as master of whisperers. Back in the Red Keep after meeting the leader of the sparrows, Cersei has Qyburn write a message to [[petyr-baelish|Petyr Baelish]]. As Qyburn writes, the body of [[gregor-clegane|Gregor Clegane]], lying under a sheet behind him, begins to shake. Qyburn hushes it calmly and goes on writing.',
+      },
+    ),
+    onScreen(
+      [48, 269],
+      { it: 'Visita in cella', en: 'A visit to the cell' },
+      {
+        it: 'Qyburn va a trovare [[cersei-lannister|Cersei]] nella sua cella sotto il Grande Tempio di Baelor. Le dice che presto comincerà il processo, per fornicazione, tradimento, incesto e l’omicidio di re [[robert-baratheon|Robert]], e Cersei chiama ogni accusa una menzogna. Qyburn le dice che il Gran Maestro [[pycelle|Pycelle]] ha convocato lo zio di lei, [[kevan-lannister|Kevan]], come Primo Cavaliere, e che [[tommen-baratheon|Tommen]] non vede nessuno e non mangia. Prima di andarsene, Qyburn assicura a Cersei che il lavoro sul loro progetto segreto continua.',
+        en: 'Qyburn visits [[cersei-lannister|Cersei]] in her cell beneath the Great Sept. He tells her that her trial will begin soon, for fornication, treason, incest and the murder of King [[robert-baratheon|Robert]], and Cersei calls every charge a lie. Qyburn tells Cersei that Grand Maester [[pycelle|Pycelle]] has summoned her uncle [[kevan-lannister|Kevan]] to serve as Hand, and that [[tommen-baratheon|Tommen]] will see no one and will not eat. Before leaving, Qyburn assures Cersei that the work on their secret project goes on.',
+      },
+    ),
+    onScreen(
+      [50, 337],
+      { it: 'Un mantello ai cancelli', en: 'A cloak at the gates' },
+      {
+        it: '[[cersei-lannister|Cersei]] arriva alla Fortezza Rossa alla fine della sua camminata nuda per la città, con i piedi che sanguinano. Qyburn la aspetta ai cancelli con [[kevan-lannister|Kevan]] e [[pycelle|Pycelle]], e copre Cersei con un mantello. Si sentono passi pesanti. Qyburn presenta il nuovo cavaliere della Guardia reale, un gigante in armatura d’oro, che ha fatto voto di silenzio finché tutti i loro nemici non saranno sconfitti. Qyburn si offre di curare i piedi di Cersei, e l’enorme cavaliere la solleva e la porta dentro.',
+        en: '[[cersei-lannister|Cersei]] reaches the Red Keep at the end of her naked walk through the city, her feet bleeding. Qyburn is waiting at the gates with [[kevan-lannister|Kevan]] and [[pycelle|Pycelle]], and covers Cersei with a cloak. Heavy footsteps approach. Qyburn presents the newest knight of the Kingsguard, a giant in golden armour, who has sworn a vow of silence until all their enemies are defeated. Qyburn offers to tend Cersei’s feet, and the huge knight lifts her and carries her inside.',
+      },
+    ),
+    inBooks(
+      [41, 233],
+      { it: 'La moneta dei re giardinieri', en: 'The Gardener coin' },
+      {
+        it: 'Qyburn porta a [[cersei-lannister|Cersei]] una moneta d’oro dei tempi dei re giardinieri dell’Altopiano, trovata nella cella di un sottocarceriere scomparso, e Cersei torna a sospettare dei Tyrell. Poi Qyburn chiede di poter lavorare sul morente [[gregor-clegane|Gregor Clegane]], nelle celle nere: dice di sapere sulla morte più di qualunque arcimaestro della Cittadella. Cersei acconsente, ma gli dice di portarle la testa di Gregor quando Gregor sarà morto, perché il padre l’ha promessa a Dorne.',
+        en: 'Qyburn brings [[cersei-lannister|Cersei]] a gold coin from the days of the Gardener Kings of the Reach, found in the cell of a missing undergaoler, and Cersei again suspects the Tyrells. Then Qyburn asks leave to work on the dying [[gregor-clegane|Gregor Clegane]] in the black cells: he claims to know more of death than any archmaester of the Citadel. Cersei agrees, but tells him to bring her Gregor’s head when Gregor dies, for her father promised it to Dorne.',
+      },
+    ),
+    inBooks(
+      [42, 243],
+      { it: 'Uno scrigno d’ebano', en: 'An ebony box' },
+      {
+        it: 'Qyburn accompagna [[cersei-lannister|Cersei]] al concilio ristretto, dove prende il posto di Varys come maestro dei sussurri, elevato al rango di lord. Ha preparato un teschio in uno scrigno d’ebano per il principe di Dorne, senza dire di chi sia. [[pycelle|Pycelle]] è quasi fuori di sé per la sua ascesa. Quando il concilio parla dei Guardiani della notte, Qyburn propone di mandare cento uomini alla Barriera, e Cersei coglie il senso della proposta: saranno assassini inviati a eliminare [[jon-snow|Jon Snow]].',
+        en: 'Qyburn walks with [[cersei-lannister|Cersei]] to the small council, where he takes Varys’s place as master of whisperers, raised to a lordship. He has prepared a skull in an ebony box for the prince of Dorne, without saying whose skull it is. [[pycelle|Pycelle]] is nearly apoplectic at his rise. When the council speaks of the Night’s Watch, Qyburn suggests sending a hundred men to the Wall, and Cersei seizes on his meaning: they will be killers sent to remove [[jon-snow|Jon Snow]].',
+      },
+    ),
+    inBooks(
+      [44, 262],
+      { it: 'Maegi', en: 'Maegi' },
+      {
+        it: 'Svegliata da un incubo sulla strega che le predisse il futuro, [[cersei-lannister|Cersei]] manda a chiamare Qyburn. Prima gli chiede se [[falyse-stokeworth|lady Falyse]] possa ancora servire contro [[bronn|Bronn]], e Qyburn le dice che ormai è troppo tardi. Poi Cersei gli chiede se sia possibile vedere il futuro. Qyburn le spiega che il nome della strega, Maggy, era probabilmente una storpiatura di maegi, e che la magia del sangue è molto potente. Le suggerisce che forse Cersei sa già come impedire che la profezia si avveri, e lei si aggrappa a quell’idea.',
+        en: 'Woken by a nightmare of the witch who foretold her future, [[cersei-lannister|Cersei]] sends for Qyburn. First she asks whether [[falyse-stokeworth|Lady Falyse]] could still be used against [[bronn|Bronn]], and Qyburn tells her it is too late for that. Then Cersei asks whether the future can be seen. Qyburn tells her that the witch’s name, Maggy, was likely a mangled maegi, and that blood magic is very powerful. He suggests that Cersei may already know how to forestall the prophecy, and she seizes on the idea.',
+      },
+    ),
+    inBooks(
+      [46, 265],
+      { it: 'La canzone che vogliono', en: 'The song they want' },
+      {
+        it: '[[cersei-lannister|Cersei]] accusa il [[blue-bard|Bardo Blu]], il cantore preferito di [[margaery-tyrell|Margaery]], di essere stato l’amante di Margaery, e il cantore nega. Continua a negare nelle celle nere, interrogato da Qyburn. Qyburn lo tortura finché non cede e non dice ciò che Qyburn e Cersei vogliono sentire, facendo anche i nomi di altri amanti di Margaery. Allora Cersei promette al cantore che, dopo aver confessato davanti alla corte, potrà prendere il nero.',
+        en: '[[cersei-lannister|Cersei]] accuses the [[blue-bard|Blue Bard]], [[margaery-tyrell|Margaery]]’s favourite singer, of lying with Margaery, and the singer denies it. He goes on denying it in the black cells, under Qyburn’s questioning. Qyburn tortures him until he gives in and says what Qyburn and Cersei want him to say, naming others who have known Margaery too. Cersei then promises the singer that once he has confessed before the court, he may take the black.',
+      },
+    ),
+    inBooks(
+      [47, 269],
+      { it: 'Fuori dal concilio', en: 'Off the council' },
+      {
+        it: 'Dopo due giorni in cui a [[cersei-lannister|Cersei]] è stato impedito di dormire, Qyburn va da lei in cella. Non può riportarla a casa: sarà processata per omicidio, tradimento e fornicazione, dallo stesso tribunale di [[margaery-tyrell|Margaery]]. Qyburn ha consegnato il [[blue-bard|Bardo Blu]] alla Fede, e sotto la loro tortura il cantore canta ancora la canzone che gli hanno insegnato. Dalla caduta di Cersei, Qyburn è stato escluso dal concilio ristretto, ma dirige ancora gli informatori. Dice che il suo campione è pronto, e su ordine di Cersei scrive a [[jaime-lannister|Jaime]], supplicandolo di venire a salvarla.',
+        en: 'After two days in which [[cersei-lannister|Cersei]] has been kept from sleep in her cell, Qyburn comes to her. He cannot take her home: she will be tried for murder, treason and fornication, by the same court as [[margaery-tyrell|Margaery]]. Qyburn has handed the [[blue-bard|Blue Bard]] to the Faith, and under their torture the singer still sings the song they taught him. Since her fall, Qyburn has been put off the small council, though he still runs the whisperers. He says his champion is ready, and at Cersei’s bidding he writes to [[jaime-lannister|Jaime]], begging Jaime to come and save her.',
       },
     ),
   ],

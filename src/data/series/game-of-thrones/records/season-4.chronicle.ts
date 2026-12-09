@@ -148,6 +148,39 @@ export const season4Chronicles = {
         en: 'Taena Merryweather is the wife of Lord Merryweather, who came to King’s Landing with the Tyrell host for [[margaery-tyrell|Margaery]]’s betrothal to King [[joffrey-baratheon|Joffrey]]. She is at the wedding feast where the king dies. At [[tyrion-lannister|Tyrion]]’s trial she is one of [[cersei-lannister|Cersei]]’s many witnesses, and swears that she saw Tyrion drop something into the king’s wine.',
       },
     ),
+    // King’s Landing, the fifth stage (#1866).
+    inBooks(
+      [43, 238],
+      { it: 'Una spia tra le ancelle', en: 'A spy among the maids' },
+      {
+        it: 'Durante il banchetto di nozze di [[tommen-baratheon|Tommen]], [[cersei-lannister|Cersei]] esce a prendere aria, e Taena la raggiunge. Taena le dice che una delle ancelle di Cersei spia per le cugine di [[margaery-tyrell|Margaery]]. Cersei intuisce di quale ancella si tratti, e promette a lady Merryweather una ricompensa se sarà vero. Quando la regina le chiede perché glielo racconti, Taena risponde che vuole il meglio per il marito e per il figlio, e che Cersei può far salire la sua famiglia.',
+        en: 'During [[tommen-baratheon|Tommen]]’s wedding feast, [[cersei-lannister|Cersei]] goes out for some air, and Taena meets her there. Taena tells Cersei that one of Cersei’s maids is a spy for [[margaery-tyrell|Margaery]]’s cousins. Cersei guesses which maid it is, and promises Lady Merryweather a reward if it proves true. Asked why she brings this to the queen, Taena answers that she wants what is best for her husband and her son, and that Cersei can help her family rise.',
+      },
+    ),
+    inBooks(
+      [42, 243],
+      { it: 'Un ammiratore segreto', en: 'A secret admirer' },
+      {
+        it: 'Negli appartamenti di [[cersei-lannister|Cersei]] Taena le racconta che Dorcas ha un debole per [[osney-kettleblack|Osney Kettleblack]], e lascia capire che a lei piacciono gli uomini pericolosi e sfregiati. Quando Cersei cerca di sapere il nome di una sua vecchia fiamma, Taena elude la domanda. Quella notte Cersei affida a Taena un compito: far sapere a [[margaery-tyrell|Margaery]] che ha un ammiratore segreto, e fare il nome di Osney solo se Margaery lo chiede.',
+        en: 'In [[cersei-lannister|Cersei]]’s rooms Taena tells her that Dorcas fancies [[osney-kettleblack|Osney Kettleblack]], and hints that she herself likes dangerous, scarred men. When Cersei tries to learn the name of Taena’s old flame, Taena turns the question aside. That night Cersei gives Taena a task: to let [[margaery-tyrell|Margaery]] know that she has a secret admirer, and to name Osney only if Margaery asks.',
+      },
+    ),
+    inBooks(
+      [46, 265],
+      { it: 'Un cantore a cena', en: 'A singer to dinner' },
+      {
+        it: 'Quando [[pycelle|Pycelle]] confessa di preparare il tè della luna per [[margaery-tyrell|Margaery]], Taena si chiede ad alta voce come Margaery possa essere stata così sciocca. [[cersei-lannister|Cersei]] chiede a Taena e al marito, [[orton-merryweather|lord Orton]], di portare a cena quella sera il cantore preferito di Margaery, il [[blue-bard|Bardo Blu]]. Dopo che il cantore è stato piegato, Taena convince Cersei a far dichiarare innocente [[alla-tyrell|Alla]], la cugina di Margaery, perché Alla possa testimoniare contro Margaery e le altre cugine.',
+        en: 'When [[pycelle|Pycelle]] confesses to brewing moon tea for [[margaery-tyrell|Margaery]], Taena wonders aloud how Margaery could be so foolish. [[cersei-lannister|Cersei]] asks Taena and her husband, [[orton-merryweather|Lord Orton]], to bring Margaery’s favourite singer, the [[blue-bard|Blue Bard]], to dinner that night. After the singer has been broken, Taena persuades Cersei to have Margaery’s cousin [[alla-tyrell|Alla]] named innocent, so that Alla may bear witness against Margaery and the other cousins.',
+      },
+    ),
+    inBooks(
+      [47, 269],
+      { it: 'Il giudizio per combattimento', en: 'Trial by battle' },
+      {
+        it: 'Taena va con [[cersei-lannister|Cersei]] in lettiga al Grande Tempio di Baelor, dove è trattenuta [[margaery-tyrell|Margaery]]. Lungo la strada Taena chiede che cosa succederà se Margaery pretenderà un giudizio per combattimento. Cersei sorride: il campione di Margaery deve essere un cavaliere della Guardia reale, ser [[osmund-kettleblack|Osmund]] è fratello di uno dei suoi accusatori, e ser [[meryn-trant|Meryn Trant]], dice Cersei, quel giorno non si sentirà bene. Al tempio Taena va a parlare con le cugine di Margaery. Quando la Fede si rivolta contro Cersei, Cersei teme ciò che Taena potrebbe raccontare ai septon. Poco dopo Taena e il marito [[orton-merryweather|Orton]] fuggono da corte.',
+        en: 'Taena rides with [[cersei-lannister|Cersei]] in a litter to the Great Sept, where [[margaery-tyrell|Margaery]] is held. On the way Taena asks what will happen if Margaery demands a trial by battle. Cersei smiles: Margaery’s champion must be a knight of the Kingsguard, Ser [[osmund-kettleblack|Osmund]] is brother to one of her accusers, and Ser [[meryn-trant|Meryn Trant]], Cersei says, will not be feeling well when the time comes. At the sept Taena goes to speak with Margaery’s cousins. When the Faith turns on Cersei, Cersei fears what Taena might tell the septons. Soon after, Taena and her husband [[orton-merryweather|Orton]] flee the court.',
+      },
+    ),
   ],
   // The Eyrie (#1773).
   'oswell-kettleblack': [

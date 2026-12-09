@@ -362,6 +362,22 @@ const DALLA_AWOIAF = `${AWOIAF}Dalla`
 const COTTER_AWOIAF = `${AWOIAF}Cotter_Pyke`
 const MAG_AWOIAF = `${AWOIAF}Mag_Mar_Tun_Doh_Weg`
 const RAST_BOOKS = `${BOOKS}Rast`
+// The King’s Landing cast of the fifth stage (#1866): Cersei I to X and
+// Jaime I to IV of A Feast for Crows, by site chapter.
+const KL5_229 = `${AFFC_AWOIAF}3`
+const KL5_233 = `${AFFC_AWOIAF}7`
+const KL5_234 = `${AFFC_AWOIAF}8`
+const KL5_238 = `${AFFC_AWOIAF}12`
+const KL5_242 = `${AFFC_AWOIAF}16`
+const KL5_243 = `${AFFC_AWOIAF}17`
+const KL5_250 = `${AFFC_AWOIAF}24`
+const KL5_253 = `${AFFC_AWOIAF}27`
+const KL5_254 = `${AFFC_AWOIAF}28`
+const KL5_256 = `${AFFC_AWOIAF}30`
+const KL5_258 = `${AFFC_AWOIAF}32`
+const KL5_262 = `${AFFC_AWOIAF}36`
+const KL5_265 = `${AFFC_AWOIAF}39`
+const KL5_269 = `${AFFC_AWOIAF}43`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -2470,6 +2486,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_210,
       note: 'Tyrion IX (site 210), cached synopsis: Kevan telling Tyrion in his tower cell that Tywin, Mace and Oberyn will judge him and that Cersei will name Gregor as champion, the offer that night to confess and take the black, Tyrion dismissive, and Kevan’s loyalty to Tywin, who made the Lannisters’ enemies pay for their abuse of Tytos, a peaceful but weak man. Episode 36, the trial, orders it.',
     },
+    '42:243': {
+      source: EPISODE_42,
+      note: 'Show: the Crownlands synopsis (GOT502): the small council with Cersei in the Hand’s seat, Qyburn, Mace and the made-up post of master of war offered to Kevan, Kevan disgusted at the power play, refusing, denouncing her as nothing more than the queen mother filling the council with sycophants, and leaving to await Tommen’s own word at Casterly Rock. Cersei IV (site 243), the council the episode adapts, orders it.',
+    },
+    '48:326': {
+      source: EPISODE_48,
+      note: 'Show: the King’s Landing synopsis (GOT508): Qyburn tells the imprisoned Cersei that Pycelle has summoned Kevan to serve as Hand, that Kevan has already arrived and refuses to visit her, and that Tommen is reclusive and not eating. The episode page gives Kevan’s return to Cersei I of A Dance with Dragons (site 326), which orders it (#852), as his Hand step does.',
+    },
+    '41:233': {
+      source: KL5_233,
+      note: 'Books: Cersei II (site 233), cached synopsis: Kevan at dinner admonishing her for making Mace a fool, preferring to help Lancel take Castle Darry, offering to be Hand only if she goes back to Casterly Rock, the argument and her threat, his counsel of Randyll Tarly or Mathis Rowan, her charge that he abandons Tommen, and his parting word that he knows who Tommen’s father is. Episode 41 adapts the chapter.',
+    },
+    '42:242': {
+      source: KL5_242,
+      note: 'Books: Jaime II (site 242), cached synopsis: the procession taking Tywin’s casket west, Jaime falling in with Kevan, the raid on Saltpans, Jaime’s warning not to take on Sandor Clegane or Beric Dondarrion and his word that Kevan would have made a good Hand, Kevan’s cool rejection and his telling Jaime he knows about the twins. Episode 42 adapts the chapter, as it does his step.',
+    },
   },
   'cersei-lannister': {
     '1:5': {
@@ -2655,6 +2687,70 @@ export const GAME_OF_THRONES_SOURCES = {
     '35:chapter': {
       source: KL_216,
       note: 'Jaime IX (site 216), cached synopsis: Cersei in the White Sword Tower, Tywin’s plan to send her to Casterly Rock for a free hand with Tommen and to marry Tommen to Margaery, Jaime refusing to talk to him, Cersei denying the assassin sent after Bran, Jaime’s realization that it was Joffrey, neither believing the other about Joffrey or about Tyrion, and Jaime sending her off when she unlaces his breeches. Episode 35, Tommen’s king step, orders it.',
+    },
+    '41:262': {
+      source: EPISODE_41,
+      note: 'Show: the prologue and the King’s Landing synopsis (GOT501): young Cersei and Melara at the hut of the woods witch Maggy, the drop of blood, the three questions (the king, not the prince; three children to his twenty; a younger, more beautiful queen); then Tywin’s body in the Great Sept, Cersei blaming Jaime for freeing Tyrion, and Lancel at the wake asking forgiveness for the affair and for getting Robert drunk, mocked and denied. Cersei VIII (site 262), which the episode page lists for the prophecy, orders it.',
+    },
+    '42:episode': {
+      source: EPISODE_42,
+      note: 'Show: the Crownlands synopsis (GOT502): another dwarf’s head, the hunters left unpunished, Qyburn asking to keep it; the carved viper from Dorne with Myrcella’s pendant in its fangs, shown to Jaime, who says he will fix it; the small council from the Hand’s seat: Qyburn master of whisperers, the Hand left vacant, Mace master of coin, Kevan offered master of war, refusing, calling her only the queen mother and leaving for Casterly Rock. Cersei IV (site 243), the council the episode adapts, orders it.',
+    },
+    '43:262': {
+      source: EPISODE_43,
+      note: 'Show: the King’s Landing synopsis (GOT503): the crowd cheering Margaery, the wedding, Tommen suggesting Casterly Rock the next morning, Cersei declining, Margaery gloating over her night, the High Septon dragged naked from the brothel by the Sparrows and asking the council to execute their leader, Cersei meeting the High Sparrow serving food to the poor, telling him he will not be punished and that the High Septon is imprisoned instead. Cersei VI (254) is the meeting in the books; ordered at Cersei VIII (site 262), the High Sparrow’s chapter gate, so the story can link him.',
+    },
+    '44:episode': {
+      source: EPISODE_44,
+      note: 'Show: the King’s Landing synopsis (GOT504): the Iron Bank calling in a tenth of the crown’s debt, Mace offering Tyrell money, Mace sent to Braavos with Meryn Trant, Pycelle on the shrinking council; the High Sparrow elected High Septon by her influence, the devastated septs, the Faith Militant to be re-armed, the great sinner shielded by gold; Loras taken; Tommen demanding his release and Cersei sending him to the High Sparrow. Cersei VI and VII (254, 258) tell the Faith Militant and the Loras plot in the books; ordered at Cersei VIII (site 262), the High Sparrow’s chapter gate, so the story can link him.',
+    },
+    '46:269': {
+      source: EPISODE_46,
+      note: 'Show: the King’s Landing synopsis (GOT506): Baelish summoned, Cersei denying a part in Loras’s arrest, the question of the Vale, Sansa at Winterfell to marry Ramsay, Cersei infuriated, the plan to let the Boltons and Stannis fight, Warden of the North asked and agreed to be raised with the king; Olenna back, the food warning, the preliminary hearing; Margaery arrested and Cersei’s barely contained smug expression. Cersei X (site 269), the Tyrell arrest the episode adapts, orders it.',
+    },
+    '47:episode': {
+      source: EPISODE_47,
+      note: 'Show: the King’s Landing synopsis (GOT507): Tommen wanting war for Margaery, Cersei offering to speak to the High Sparrow; Cersei bringing Margaery food in the Sept’s cells, Margaery accusing her and throwing the stew; the chapel older than the Great Sept, Lancel appearing, Cersei taken by septas, the threat of death to Unella. Cersei X (site 269), which the episode adapts, orders it.',
+    },
+    '48:326': {
+      source: EPISODE_48,
+      note: 'Show: the King’s Landing synopsis (GOT508): Unella demanding a confession, the water drunk from the floor, Qyburn’s visit, the charges (fornication, treason, incest, Robert’s murder) dismissed as lies, Pycelle summoning Kevan as Hand, Kevan arrived and refusing to visit, Tommen reclusive and not eating, the work going on. The episode page gives Kevan’s return to Cersei I of A Dance with Dragons (site 326), which orders it (#852), as Kevan’s Hand step does.',
+    },
+    '50:337': {
+      source: EPISODE_50,
+      note: 'Show: the King’s Landing synopsis (GOT510): the confession before the High Sparrow (Lancel admitted, Jaime denied), the trial still to come for incest and regicide, the hair cut short, the naked walk from the Great Sept to the Red Keep with Unella’s bell and six of the Faith Militant, filth and insults, bloody feet; Kevan, Pycelle and Qyburn at the gates, the cloak, the huge new Kingsguard sworn to silence who carries her in. The episode page gives the confession to Cersei I (326) and the walk to Cersei II of A Dance with Dragons (site 337), which orders it (#852), as her status step does.',
+    },
+    '41:229': {
+      source: KL5_229,
+      note: 'Books: Cersei I (site 229), cached synopsis: woken with news of Tywin’s murder, the secret passage behind the hearth, the body in the privy, the quarrel removed, Qyburn, the dead girl Shae and the Kettleblacks told to dispose of her, Jaime refusing to be Hand, Cersei to rule as Queen Regent until Tommen comes of age, the slap, Boros’s news that Tyrion is gone and the gaolers to be killed. Her regent step is 41/229, which orders it.',
+    },
+    '41:233': {
+      source: KL5_233,
+      note: 'Books: Cersei II (site 233), cached synopsis: the wake in the Great Sept and the smell, Falyse and Lancel turned away, Taena’s promise, Mace’s uncle Garth refused for Gyles Rosby, Olenna staying until the wedding, Gyles asked on the ride back; Qyburn’s Gardener coin and his request to work on the dying Gregor, granted, the head promised to Dorne; Kevan’s dinner, his price of Casterly Rock, the argument, Tarly or Rowan, and Kevan knowing who Tommen’s father is. Episode 41 adapts the chapter.',
+    },
+    '43:238': {
+      source: KL5_238,
+      note: 'Books: Cersei III (site 238), cached synopsis: the bedding concession to the Queen of Thorns, Tommen’s modest wedding, Kevan’s refusal to hunt the Hound, the woods witch’s words recalled (another, younger and more beautiful) and Margaery as the one, Taena’s report of a maid spying for Margaery’s cousins, the Tower of the Hand set on fire with wildfire, arm in arm with Osmund. Episode 43 adapts the chapter.',
+    },
+    '42:chapter': {
+      source: KL5_243,
+      note: 'Books: Cersei IV (site 243), cached synopsis: another wrong dwarf’s head, the new council with Free Cities titles (Orton judiciar, Aurane grand admiral, Harys her Hand as a shield against Kevan), Qyburn in Varys’s place, the debts to the Faith and the Iron Bank deferred against Pycelle’s warning, the hundred men for the Wall; then Osney offered the Kingsguard and her bed to seduce Margaery, then sent to the Wall to kill Jon Snow, for a lordship. Episode 42 adapts the chapter.',
+    },
+    '44:254': {
+      source: KL5_254,
+      note: 'Books: Cersei VI (site 254), cached synopsis: the new High Septon once a sparrow, the bones of septons around Baelor’s statue, armed men barring the Kingsguard, Raynard scrubbing floors, the crown sold to feed the poor, Ned’s beheading on the steps, the blessing withheld, the Faith Militant restored in exchange for Tommen’s blessing and the forgiven debt, the triumph told to Taena, Margaery on sharing the burden. Episode 44 adapts the chapter. The High Sparrow’s book gate is 262, so he stays the new High Septon, unlinked.',
+    },
+    '44:chapter': {
+      source: KL5_262,
+      note: 'Books: Cersei VIII (site 262), cached synopsis: Aurane’s news of Dragonstone and of Loras burned by boiling oil, told to Margaery, who orders her out; the whipping boy lashed by Tommen; the dream of Maggy the Frog at ten, the three questions, sixteen children, the younger queen, the gold crowns and shrouds and the valonqar; Pycelle’s evasion, Qyburn on the maegi and forestalling the prophecy, the plan of treason, Osney against Boros. Episode 44 orders it, as it does Cersei VI and VII.',
+    },
+    '46:265': {
+      source: KL5_265,
+      note: 'Books: Cersei IX (site 265), cached synopsis: Pycelle accused over Gyles’s death and forced to confess the moon tea, Gyles’s lands given to the Crown; Harys made Lord Treasurer and Orton Hand at dinner, the Blue Bard struck with his own lute, tortured by Qyburn and naming others, promised the black; Alla named innocent at Taena’s urging; Osney sent to confess to the High Septon that he bedded Margaery, Elinor and Megga. Episode 46 adapts the chapter.',
+    },
+    '47:chapter': {
+      source: KL5_269,
+      note: 'Books: Cersei X (site 269), cached synopsis: Margaery and her cousins imprisoned for adultery and treason, Pycelle on the moon tea, the visit to Margaery’s cell and the vile, scheming, evil bitch; the High Septon under Visenya’s Hill, Osney whipped and recanting, pointing at her and confessing she ordered the old High Septon killed; Cersei running, stripped and confined by septas; Qyburn’s visit, the charges, the changes at court, the letter to Jaime. Her imprisoned step is 47/269; episode 47 adapts the chapter.',
     },
   },
   'joffrey-baratheon': {
@@ -2918,6 +3014,30 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_216,
       note: 'Jaime IX (site 216), cached synopsis: King Tommen signing every paper Kevan brings, Riverrun granted to Emmon Frey once the Blackfish surrenders, Ramsay legitimized, Roose Bolton named Warden of the North, the Westerlings and other lords pardoned for entering his service, and, as Cersei tells Jaime, Tywin’s plan to send her to Casterly Rock for a free hand in raising Tommen and to marry him to Margaery. Episode 35, his show crowning, orders it; his king step is at 35/216.',
     },
+    '43:238': {
+      source: EPISODE_43,
+      note: 'Show: the King’s Landing synopsis (GOT503): the wedding and the wedding night, the talk of their future, Tommen thinking his mother unhappy, Margaery persuading him that Cersei will keep treating him as a child while she stays, and the next morning’s walk where Tommen suggests Casterly Rock and Cersei declines. Cersei III (site 238), the wedding the episode adapts, orders it.',
+    },
+    '44:episode': {
+      source: EPISODE_44,
+      note: 'Show: the King’s Landing synopsis (GOT504): Margaery furious and weeping over Loras’s arrest, Tommen demanding his release, Cersei sending him to the High Sparrow, five Kingsguard and Lannister guards, the Faith Militant barring the way, the Kingsguard asking to kill them, no blood on holy ground, the mob calling him a bastard born of incest, the retreat, Margaery leaving to bring back Olenna. Cersei VI (254) is the blocked sept in the books; ordered at Cersei VIII (site 262), the High Sparrow’s chapter gate, so the story can link him.',
+    },
+    '47:269': {
+      source: EPISODE_47,
+      note: 'Show: the King’s Landing synopsis (GOT507): Tommen railing at his helplessness over Margaery, wanting to start a war for her, declaring his love to a dumbstruck Cersei, her offer to speak with the High Sparrow for Margaery and Loras, and his suspicious agreement. Cersei X (site 269), which the episode adapts, orders it.',
+    },
+    '41:234': {
+      source: KL5_234,
+      note: 'Books: Jaime I (site 234), cached synopsis: the mourners back the next morning, the smell of the bier making Tommen sick, Jaime taking him outside and advising him to go away inside, which Tommen knows from Joffrey’s torments, then Cersei and Mace joining them. Episode 41 adapts the chapter.',
+    },
+    '43:250': {
+      source: KL5_250,
+      note: 'Books: Cersei V (site 250), cached synopsis: Tommen’s demand to sit the Iron Throne and at council, put up to it by Margaery; riding at the quintain at Margaery’s idea, cheered; Loras teaching him; his demand for his horse the next day so Loras can go on training him, his mother making him wait for a new master-at-arms; the three kittens Margaery gave him. Episode 43 orders it, as it does Cersei III.',
+    },
+    '44:chapter': {
+      source: KL5_262,
+      note: 'Books: Cersei VIII (site 262), cached synopsis: at dinner Tommen says Margaery has been urging him to attend court, Cersei says she would like to see the young queen’s tongue torn out, Tommen yells at her, and as punishment Boros oversees the lashing of the whipping boy by Tommen himself. The whipping boy, Pate, stays unnamed: the record of that name is the novice of the prologue. Episode 44 orders it, as it does Cersei VI and VII.',
+    },
   },
   'lancel-lannister': {
     '3:31': {
@@ -2959,6 +3079,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:139': {
       source: KL_139,
       note: 'Sansa VIII (site 139): Lancel named Lord of Darry with the Darry lands, absent like Tyrion for his wounds, the honours to the lords sworn to Casterly Rock and Highgarden, and Harrenhal for Littlefinger.',
+    },
+    '41:episode': {
+      source: EPISODE_41,
+      note: 'Show: the King’s Landing synopsis (GOT501): at Tywin’s wake Lancel, now a devout member of the Sparrows, asks Cersei’s forgiveness for their adultery and for getting Robert drunk on the day he died; Cersei mocks him, denies any knowledge of the murder and shrugs him off. Cersei II (site 233), the wake the episode adapts, orders it, as it does his penitent step.',
+    },
+    '44:262': {
+      source: EPISODE_44,
+      note: 'Show: the King’s Landing synopsis (GOT504): the new Faith Militant with the Seven-Pointed Star carved into their foreheads, Lancel among them, leading a squad to the practice yard to take Loras, proclaiming his perversions sins against the laws of gods and men, Loras dragged off. His Faith Militant step is 44/262, which orders it.',
+    },
+    '47:269': {
+      source: EPISODE_47,
+      note: 'Show: the King’s Landing synopsis (GOT507): Cersei, gleeful after Margaery’s cell, meeting the High Sparrow in a chapel older than the Great Sept, the talk of Margaery’s and Loras’s trial, the High Sparrow turning the tables, Brother Lancel appearing, Cersei’s smile cracking, the septas taking her. Cersei X (site 269), which the episode adapts, orders it.',
+    },
+    '41:chapter': {
+      source: KL5_233,
+      note: 'Books: Cersei II (site 233), cached synopsis: at Tywin’s wake Lancel, still looking half dead, begins to speak of his love and then of his new-found faith, and Cersei heads him off: atonement is best achieved through silent prayer; at dinner Kevan says he would rather help his son take control of Castle Darry. Episode 41 adapts the chapter, as it does his penitent step.',
+    },
+    '44:256': {
+      source: KL5_256,
+      note: 'Books: Jaime IV (site 256), cached synopsis: at Darry Lancel praying in the sept and sleeping there, fasting since the old High Septon died, three armed sparrows barring Jaime, Lancel letting him in, his father gone after a quarrel, no consummation, the confession of the wine that killed Robert and of sleeping with Cersei, and his plan to give up Darry and swear vows as a Warrior’s Son in King’s Landing. Episode 44 orders it, as it does his Faith Militant step.',
     },
   },
   'barristan-selmy': {
@@ -3309,6 +3449,22 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:216': {
       source: KL_216,
       note: 'Tyrion IX and Jaime IX (sites 210 and 216), cached synopses: Pycelle notes at the trial that Tyrion stole poisons from his solar; after the combat Gregor’s screams from that solar, Tywin’s demand that Pycelle heal him so the King’s Justice can execute him to placate Dorne, and Pycelle thinking Stannis has conceded where Tywin does not. Site 216, the later chapter, holds it all; episode 38, which adapts Jaime IX after the combat, orders it.',
+    },
+    '42:episode': {
+      source: EPISODE_42,
+      note: 'Show: the Crownlands synopsis (GOT502): the small council with Cersei in the Hand’s seat, Qyburn named master of whisperers, Mace master of coin, Kevan master of war; Pycelle outraged at Qyburn’s promotion, since he was thrown out of the order of maesters for human experimentation, and Kevan walking out. Cersei IV (site 243), the council the episode adapts, orders it.',
+    },
+    '42:chapter': {
+      source: KL5_243,
+      note: 'Books: Cersei IV (site 243), cached synopsis: Pycelle near apoplectic that Qyburn has been raised to lord and has replaced Varys, Cersei making plain how unfit she thinks the old Grand Maester, and his warning that deferring the debt to the Iron Bank of Braavos would make a foolish enemy, overruled. Episode 42 adapts the chapter.',
+    },
+    '46:265': {
+      source: KL5_265,
+      note: 'Books: Cersei IX (site 265), cached synopsis: Pycelle prostrate, accused of letting Gyles die on Margaery’s orders, saying he visits the young queen for sleeping potions, forced to confess the moon tea, and commanded to announce that Gyles’s dying wish was to leave his lands and incomes to the Crown. Episode 46 adapts the chapter.',
+    },
+    '47:269': {
+      source: KL5_269,
+      note: 'Books: Cersei X (site 269), cached synopsis: Septa Moelle at court with the news of Margaery’s imprisonment, Pycelle reluctantly disclosing that Margaery has had him mix moon tea many times; after Cersei’s fall, Qyburn’s report that Harys Swyft and Pycelle govern the realm, have removed Osfryd and Qyburn, and have sent for Kevan. Episode 47 adapts the chapter.',
     },
   },
   'sandor-clegane': {
@@ -3803,6 +3959,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '35:216': {
       source: KL_216,
       note: 'Jaime VII and Jaime IX (sites 206 and 216), cached synopses: Loras confronting Brienne at the Red Keep and accusing her of Renly’s death, Jaime ordering him as Lord Commander to sheathe his sword but sending Brienne to a tower cell; later Brienne and Loras brought before Jaime, Loras now believing she may be innocent, and his dismissal. Site 216, the later chapter, holds it all; episode 35 orders it.',
+    },
+    '41:233': {
+      source: EPISODE_41,
+      note: 'Show: the King’s Landing synopsis (GOT501): Loras in bed with Olyvar, the birthmark shaped like Dorne, Margaery walking in and sending Olyvar away, the open secret, Tywin dead so no one will force Cersei to marry him, Cersei left free in King’s Landing to harass Margaery. Cersei II (site 233), the episode’s King’s Landing chapter, orders it.',
+    },
+    '44:episode': {
+      source: EPISODE_44,
+      note: 'Show: the King’s Landing synopsis (GOT504): the Faith Militant with the star carved on their foreheads, Lancel leading a squad to the practice yard, Loras sparring, Lancel proclaiming his perversions sins against the laws of gods and men, Loras dragged off. Cersei VII (site 258), where Cersei plots against Loras, orders it, as it does his show imprisoned step.',
+    },
+    '46:265': {
+      source: EPISODE_46,
+      note: 'Show: the King’s Landing synopsis (GOT506): the High Sparrow’s hearing, Loras denying the accusations, Margaery denying any knowledge, Olyvar called as Loras’s squire and confirming them, the birthmark shaped like Dorne, Loras’s shock and fury, a holy inquest, Loras and Margaery arrested. Cersei IX (site 265), where a singer is made to confess to lying with an accused Tyrell, orders it.',
+    },
+    '42:242': {
+      source: KL5_242,
+      note: 'Books: Jaime II (site 242), cached synopsis: in the White Sword Tower Jaime asks Loras about famous knights of the Kingsguard, Loras well versed but not knowing the lesser ones, Jaime saying they served as well or better, Loras on heroes remembered, Jaime on the infamous remembered too, and Criston Cole the Kingmaker as one not easily classed. Episode 42 adapts the chapter.',
+    },
+    '43:250': {
+      source: KL5_250,
+      note: 'Books: Cersei V (site 250), cached synopsis: Tommen riding at the quintain, Cersei berating Loras for teaching him to ride, Loras answering that there has been no master-at-arms since Aron Santagar was killed, Tommen asking for his horse so Loras can go on training him, Jaime mocking Cersei’s claim that Osmund is thrice the knight Loras is. Episode 43 orders it, as it does Cersei III.',
+    },
+    '44:chapter': {
+      source: KL5_258,
+      note: 'Books: Cersei VII (site 258), cached synopsis: the ironborn on the Shields, Loras saying Willas and Garlan have men but no ships, asking for the Redwyne fleet from the siege of Dragonstone, refused, then asking leave to lead the assault and promising Dragonstone within a fortnight; Cersei granting it, hoping he dies on the walls, over Pycelle’s objection. Episode 44 orders it, as it does Cersei VI.',
     },
   },
   'masha-heddle': {
@@ -7507,6 +7687,42 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_204,
       note: 'Tyrion VIII (site 204), cached synopsis: Joffrey and Margaery wed in the Great Sept of Baelor, the feast, the dwarf jousters, the wine over Tyrion’s head and the cupbearer, the pigeon pie, more wine, Joffrey coughing and clawing at his throat, Olenna and Margaery calling out for help, the Kingsguard powerless, and his death. Episode 32 adapts the chapter; her widow step is at 32/204.',
     },
+    '43:episode': {
+      source: EPISODE_43,
+      note: 'Show: the King’s Landing synopsis (GOT503): the crowd cheering her, the wedding, the consummation, the talk of the future, Margaery persuading Tommen that Cersei will keep treating him as a child while she stays in the city, and Cersei’s visit the next morning, Margaery gloating over her exhausting night and rubbing her queenship in. Cersei III (site 238), the wedding the episode adapts, orders it, as it does her queen step.',
+    },
+    '44:episode': {
+      source: EPISODE_44,
+      note: 'Show: the King’s Landing synopsis (GOT504): Margaery furious at Tommen over Loras’s arrest, weeping to sway him, his failure at the Great Sept, and her departure to bring Olenna back to the capital. Cersei VII (site 258), where Cersei plots against Loras, orders it, as it does Loras’s show arrest.',
+    },
+    '46:269': {
+      source: EPISODE_46,
+      note: 'Show: the King’s Landing synopsis (GOT506): the High Sparrow’s hearing, Loras’s denial, Margaery’s denial, Olyvar as Loras’s squire testifying that Margaery once walked in on them, the birthmark, Loras held for a holy inquest and Margaery arrested for bearing false witness, calling for a paralysed Tommen. Cersei X (site 269), the Tyrell arrest the episode adapts, orders it, as it does her imprisoned step.',
+    },
+    '47:episode': {
+      source: EPISODE_47,
+      note: 'Show: the King’s Landing synopsis (GOT507): Cersei bringing food to her cell, Margaery refusing it and saying she knows who had her and Loras imprisoned, mocking Cersei’s lies, innocence and decency as what Tommen loves in her, Cersei’s word that the trial will soon begin, the stew thrown and Cersei told to get out. Cersei X (site 269), which the episode adapts, orders it.',
+    },
+    '43:chapter': {
+      source: KL5_238,
+      note: 'Books: Cersei III (site 238), cached synopsis: Cersei’s concession to the Queen of Thorns that the newlyweds share a bed on the wedding night only, Tommen’s modest wedding to Margaery in the Great Sept, Cersei wondering whether Margaery is really a maiden and whether she is the younger queen of the witch’s words, Taena’s report of a maid spying for Margaery’s cousins. Episode 43 adapts the chapter, as it does her queen step.',
+    },
+    '43:250': {
+      source: KL5_250,
+      note: 'Books: Cersei V (site 250), cached synopsis: Tommen’s demand to sit the Iron Throne and at council, which Cersei sees as Margaery’s doing; the quintain, Margaery’s idea, and her question about which tourneys King Robert won after Cersei says Tommen will rule the lists as his father did; the three kittens she gave him. Episode 43 orders it, as it does Cersei III.',
+    },
+    '44:chapter': {
+      source: KL5_258,
+      note: 'Books: Cersei VII (site 258), cached synopsis: Margaery fuming at Cersei and her council that the Iron Throne must answer the ironborn taking of the Shields, Cersei saying it falls to Highgarden, Loras asking for the Redwyne fleet, refused, then asking leave to lead the assault on Dragonstone, granted. Episode 44 orders it, as it does Cersei VI.',
+    },
+    '44:262': {
+      source: KL5_262,
+      note: 'Books: Cersei VIII (site 262), cached synopsis: Aurane back from Dragonstone, Loras grievously wounded by boiling oil and lying dying, Cersei delivering the news to Margaery in person, Margaery appalled and commanding her out; at dinner, Tommen says Margaery has been urging him to attend court. Episode 44 orders it, as it does Cersei VI and VII.',
+    },
+    '47:chapter': {
+      source: KL5_269,
+      note: 'Books: Cersei X (site 269), cached synopsis: Septa Moelle’s word that Margaery and her cousins are held for adultery and high treason and that her maidenhead is not intact, Pycelle on the moon tea; Margaery stripped and asked hourly to confess, Cersei’s visit, Margaery demanding Garlan as her champion in place of the injured Loras, and her calling Cersei vile and scheming as she sends her away. Her imprisoned step is 46/269; episode 47 orders it, as it does Cersei X.',
+    },
   },
   'mace-tyrell': {
     '32:139': {
@@ -7524,6 +7740,18 @@ export const GAME_OF_THRONES_SOURCES = {
     '36:214': {
       source: KL_214,
       note: 'Tyrion IX and X (sites 210 and 214), cached synopses: Mace one of the three judges with Tywin and Oberyn; the trial by battle demanded, Cersei insisting it be granted, Mace asking Tyrion who his champion is, Oberyn named to the court’s consternation, and Tywin, angry, granting it. Site 214, the later chapter, holds it all; episode 36 adapts it.',
+    },
+    '42:243': {
+      source: EPISODE_42,
+      note: 'Show: the Crownlands synopsis (GOT502): Cersei announcing that Tommen has made Mace master of coin in addition to master of ships, Mace preening at his new responsibilities, Pycelle outraged at Qyburn, Kevan refusing master of war and leaving. Cersei IV (site 243), the council the episode adapts, orders it, as it does his master of coin step.',
+    },
+    '44:344': {
+      source: EPISODE_44,
+      note: 'Show: the King’s Landing synopsis (GOT504): the Iron Bank calling in a tenth of the debt, the crown able to pay half, Mace offering Tyrell money, Cersei sending him instead to Braavos to negotiate, Mace taking it as an honour and oblivious that it removes him, Meryn Trant along as guard, Pycelle on the shrinking council. No book sends Mace to Braavos; ordered at 344 with his show-only step there.',
+    },
+    '41:233': {
+      source: KL5_233,
+      note: 'Books: Cersei II (site 233), cached synopsis: at Tywin’s wake Mace mentions that his uncle Garth is on the way to take up the duties of master of coin, Cersei says Gyles Rosby has already accepted, and Mace and his mother are upset, since Tywin had wanted Garth; Kevan later rebukes her for making Mace look a fool before half the court. Episode 41 adapts the chapter.',
     },
   },
   'cortnay-penrose': {
@@ -7608,6 +7836,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '20:139': {
       source: KL_139,
       note: 'Sansa VIII (site 139): over six hundred new knights made by Balon Swann, Meryn Trant and Osmund Kettleblack, Loras named to the Kingsguard, and the betrothal to Sansa voided in favour of Margaery.',
+    },
+    '41:229': {
+      source: KL5_229,
+      note: 'Books: Cersei I (site 229), cached synopsis: Osmund among the knights who wake Cersei with the news, telling her the guards were at their post but a secret passage was found behind a hearth in the Hand’s Tower and Jaime went in, Lum finding the body in the privy, escorting her to the tower, and with his two brothers ordered to dispose of the dead girl. Osney’s book gate is 243, so the brothers stay unnamed. Episode 41 orders it, as it does Cersei’s regent step.',
+    },
+    '42:253': {
+      source: KL5_253,
+      note: 'Books: Jaime III (site 253), cached synopsis: Jaime arguing that his place is beside the king, not at Riverrun, Cersei needing him to defeat Brynden Tully, and her statement that Osmund Kettleblack will command the Kingsguard in his absence, which Jaime dislikes; Ilyn Payne and Addam Marbrand go with Jaime. Episode 42 orders it, as it does his command step.',
     },
   },
   'alayaya': {
@@ -8425,6 +8661,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_204,
       note: 'Tyrion VIII (site 204), cached synopsis: Olenna, the Queen of Thorns, coming over in the Queen’s Ballroom to tell Sansa how beautiful she looks, the feast, Tyrion made to serve the king wine, the choking, Olenna and Margaery calling for help, the Kingsguard powerless, the king’s death and Cersei’s order to arrest Tyrion. Episode 32 adapts the chapter.',
     },
+    '46:269': {
+      source: EPISODE_46,
+      note: 'Show: the King’s Landing synopsis (GOT506): Olenna back after learning of her grandson’s arrest, trying to talk Cersei into releasing Loras, Cersei blaming the Faith Militant, Olenna’s warning that the Lannister-Tyrell alliance feeds the capital, the preliminary hearing, Margaery arrested too and Olenna’s contempt at Cersei’s barely hidden smugness. Cersei X (site 269), where a Tyrell lord marches to free Margaery, orders it.',
+    },
+    '47:269': {
+      source: EPISODE_47,
+      note: 'Show: the King’s Landing synopsis (GOT507): Olenna with the High Sparrow, the infirmities of age, the refusal, the bribe, the threat to stop the food shipments, his answer about the many and the few; Baelish’s letter, the ransacked brothel, the part they both played in Joffrey’s murder, her men’s orders, and his promise to give her what he gave Cersei, a handsome young man. Cersei X (site 269), which the episode adapts, orders it.',
+    },
+    '41:233': {
+      source: KL5_233,
+      note: 'Books: Cersei II (site 233), cached synopsis: at Tywin’s wake, after Cersei refuses Garth the post of master of coin for Gyles Rosby and upsets Mace and his mother, the Queen of Thorns brings up the terrible smell in the sept, Cersei wishes the clever old woman gone, and Olenna says she will not depart until Margaery is wed to Tommen. Episode 41 adapts the chapter.',
+    },
   },
   'megga-tyrell': {
     '22:150': {
@@ -8750,6 +8998,42 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Qyburn`,
       note: 'Show: The Children synopsis (GOT410): Gregor badly wounded after the fight with Oberyn, manticore venom on the spear, Pycelle telling Cersei that Gregor is likely doomed, Qyburn insisting he can save Gregor by unorthodox methods, Pycelle on Qyburn’s expulsion from the Citadel for unnatural experiments, Cersei dismissing Pycelle and ordering Qyburn to do whatever is necessary, and Qyburn warning that the process may change Gregor. The Qyburn page (GOT410): Cersei tells Qyburn to carry on. Cersei II of A Feast for Crows (site 233), the chapter the episode page lists for Qyburn and the venom, orders it (#852).',
     },
+    '42:episode': {
+      source: EPISODE_42,
+      note: 'Show: the Crownlands synopsis (GOT502): Qyburn politely asking to keep a dwarf’s head for his experiments, named master of whisperers by the king, Pycelle outraged because he was thrown out of the order for experimenting on people. Cersei IV (site 243), the council the episode adapts, orders it, as it does his master of whisperers step.',
+    },
+    '43:233': {
+      source: EPISODE_43,
+      note: 'Show: the King’s Landing synopsis (GOT503): back in the Red Keep, Cersei has Qyburn send a message to Petyr Baelish; as he writes, the body of Gregor Clegane begins shaking under the sheet behind him, and he shushes it calmly. Cersei II (site 233), which the episode page lists for Qyburn’s work on the Mountain, orders it.',
+    },
+    '48:269': {
+      source: EPISODE_48,
+      note: 'Show: the King’s Landing synopsis (GOT508): Qyburn visiting Cersei in her cell, the trial for fornication, treason, incest and Robert’s murder, dismissed as lies, Pycelle summoning Kevan as Hand, Tommen reclusive and not eating, the work continuing on their secret project. Cersei X (site 269), Qyburn’s visit to the cell and Pycelle’s raven to Casterly Rock, orders it; Kevan’s arrival, Cersei I of A Dance with Dragons, is left to Cersei’s and Kevan’s stories.',
+    },
+    '50:337': {
+      source: EPISODE_50,
+      note: 'Show: the King’s Landing synopsis (GOT510): at the end of the walk Kevan, Pycelle and Qyburn waiting at the gates, Qyburn covering Cersei with a cloak, introducing the huge new member of the Kingsguard in golden armour, sworn to silence until all their foes are defeated, and offering to tend her feet as the knight carries her away. The episode page gives the walk to Cersei II of A Dance with Dragons (site 337), which orders it (#852).',
+    },
+    '41:233': {
+      source: KL5_233,
+      note: 'Books: Cersei II (site 233), cached synopsis: Qyburn’s visit to Cersei’s rooms, the gold coin of the Gardener Kings of the Reach found in the undergaoler’s cell, his request to experiment on the dying Gregor Clegane in the black cells, knowing more of death than the archmaesters, granted on condition that he bring her Gregor’s head, promised to Dorne. Episode 41 adapts the chapter.',
+    },
+    '42:chapter': {
+      source: KL5_243,
+      note: 'Books: Cersei IV (site 243), cached synopsis: Qyburn walking with Cersei to the council, the skull prepared in an ebony box for Prince Doran with no word whose it is (Doran opens on screen only at episode 44, so he stays unnamed), Pycelle near apoplectic that Qyburn has been raised to lord in Varys’s place, and Qyburn’s suggestion to send a hundred men to the Wall, which Cersei takes up as cover for killing Jon Snow. Episode 42 adapts the chapter, as it does his master of whisperers step.',
+    },
+    '44:262': {
+      source: KL5_262,
+      note: 'Books: Cersei VIII (site 262), cached synopsis: after the dream of Maggy, Cersei asking Qyburn whether Falyse can still be used against Bronn (too late), then whether the future can be seen; Maggy from the far east, wed to a merchant, her name a corruption of maegi, blood magic powerful, and his suggestion that Cersei already knew how to forestall the prophecy, which she seizes on to plan Margaery’s death. Episode 44 orders it, as it does Cersei VI and VII.',
+    },
+    '46:265': {
+      source: KL5_265,
+      note: 'Books: Cersei IX (site 265), cached synopsis: the Blue Bard denying any affair with Margaery at dinner and in the black cells under Qyburn’s questioning, Qyburn torturing him into submission until he says what they want and names others, Cersei promising he may take the black after confessing before the court. Episode 46 adapts the chapter.',
+    },
+    '47:269': {
+      source: KL5_269,
+      note: 'Books: Cersei X (site 269), cached synopsis: after two days Qyburn in Cersei’s cell, unable to take her home, the trial for murder, treason and fornication by the same court as Margaery, the Blue Bard handed to the High Septon and still singing their song, the realm governed by Harys and Pycelle, Osfryd and Qyburn removed though he keeps Varys’s whisperers, Orton and Taena fled, Kevan sent for, Aurane gone with the fleet, Mace and Tarly marching, the champion ready, and the letter to Jaime. His off-the-council step is 47/269; episode 47 adapts the chapter.',
+    },
   },
   'steelshanks-walton': {
     '27:181': {
@@ -8993,6 +9277,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_210,
       note: 'Books only: Tyrion IX (site 210), cached synopsis: Taena Merryweather among the queen’s witnesses, claiming to have seen Tyrion drop something into the king’s wine. The Ice and Fire Wiki’s Taena Merryweather page, A Storm of Swords section: wife of Lord Orton Merryweather, at court with the Tyrell host for Margaery’s betrothal, present when the king dies. Her gate is 36/210; episode 36, the show’s trial, orders it.',
     },
+    '43:238': {
+      source: KL5_238,
+      note: 'Books: Cersei III (site 238), cached synopsis: Taena meeting Cersei outside the wedding feast, telling her one of her maids spies for Margaery’s cousins, Cersei guessing Senelle and promising a reward if it is true, and Taena saying she wants what is best for her husband and son, which Cersei can give. Episode 43 adapts the chapter.',
+    },
+    '42:243': {
+      source: KL5_243,
+      note: 'Books: Cersei IV (site 243), cached synopsis: back in her apartments Cersei learns from Taena that Dorcas fancies Osney Kettleblack, Taena hints at her own taste for dangerous scarred men and is evasive about an old flame; that night Cersei asks her to tell Margaery she has a secret admirer, naming Osney only if the girl probes. Episode 42 adapts the chapter.',
+    },
+    '46:265': {
+      source: KL5_265,
+      note: 'Books: Cersei IX (site 265), cached synopsis: Taena wondering how Margaery could be so foolish, Cersei asking Taena and her husband to bring the Blue Bard to dinner, and Taena later persuading Cersei to name Alla innocent so she can bear witness against Margaery and her other cousins. Episode 46 adapts the chapter.',
+    },
+    '47:269': {
+      source: KL5_269,
+      note: 'Books: Cersei X (site 269), cached synopsis: Taena in the litter with Cersei to the Great Sept, asking what if Margaery demands a trial by battle, Cersei’s answer about the Kingsguard (Osmund the brother of an accuser, Meryn not feeling well, Boros), Taena going to speak with Margaery’s cousins, Cersei later fearing what Taena might tell the Faith, and Qyburn’s report that Orton and Taena have fled. Her fled step is 47/269; episode 47 adapts the chapter.',
+    },
   },
   'oswell-kettleblack': {
     '35:212': {
@@ -9042,6 +9342,128 @@ export const GAME_OF_THRONES_SOURCES = {
     '40:217': {
       source: EPISODE_40,
       note: 'Show, his gate: the Wall synopsis (GOT410): Mance asking about the giant who got through the gate and never came out, Jon telling him the giant died at the inner gate at Grenn’s hands, Mag the Mighty named as king of the giants, the last of a line older than the First Men, Grenn from a farm, the toast. Episode 39’s synopsis (GOT409) has the giant lifting the outer gate and the brothers at the inner gate. His death step is 40 / 208; Jon X (site 217), which the episode adapts, orders it.',
+    },
+  },
+  'high-sparrow': {
+    '43:262': {
+      source: EPISODE_43,
+      note: 'Show, his gate: the King’s Landing synopsis (GOT503): the Sparrows attacking the High Septon in the brothel and walking him naked through the streets, the High Septon asking the council to execute their leader, Cersei meeting the High Sparrow, a humble barefoot man serving food to the poor who makes no effort to hide what the Sparrows did, told he will not be punished and that the High Septon is imprisoned instead, to his surprise. Ordered at Cersei VIII (site 262), his chapter gate.',
+    },
+    '44:262': {
+      source: EPISODE_44,
+      note: 'Show: the King’s Landing synopsis (GOT504): elected High Septon by Cersei’s influence, the burned septs and slain holy men, wars making men obey the sword more than the gods, the Faith Militant disbanded by the Targaryens to be re-armed, the great sinner shielded by gold and power, the wish for the Father to judge him justly; the Faith Militant in the streets, Loras taken, the Kingsguard turned back at the Great Sept while the High Sparrow prays. His High Septon step is 44/262, which orders it.',
+    },
+    '46:265': {
+      source: EPISODE_46,
+      note: 'Show: the King’s Landing synopsis (GOT506): the preliminary hearing, Loras questioned first and denying, Margaery questioned and denying, Olyvar called in as Loras’s squire and confirming the charges, Margaery walking in on them, the birthmark shaped like Dorne, a holy inquest, Loras arrested and Margaery arrested for bearing false witness before the gods. Cersei IX (site 265), where a singer is made to confess to an accused Tyrell, orders it.',
+    },
+    '47:episode': {
+      source: EPISODE_47,
+      note: 'Show: the King’s Landing synopsis (GOT507): Olenna in the Great Sept, the infirmities of age, his refusal to free Loras and Margaery, the gods’ laws for everyone, the bribe refused, the threat of the food answered with the many and the few; then Cersei in the old chapel, the trial of Margaery and Loras discussed, the tables turned, Brother Lancel appearing, Cersei taken by septas. Cersei X (site 269), which the episode adapts, orders it.',
+    },
+    '50:326': {
+      source: EPISODE_50,
+      note: 'Show: the King’s Landing synopsis (GOT510): Cersei brought before the High Sparrow to confess, admitting adultery with Lancel and denying the incest with Jaime, begging to go to the Red Keep to see Tommen, the request granted, a trial still to come for the incest and the regicide she denies. The episode page gives the confession to Cersei I of A Dance with Dragons (site 326), which orders it (#852); the walk itself is left to Cersei’s story.',
+    },
+    '47:chapter': {
+      source: KL5_269,
+      note: 'Books: Cersei X (site 269), cached synopsis: the High Septon granting Cersei leave to visit Margaery, then beneath Visenya’s Hill telling her that seven will judge Margaery and her cousins as the Faith did before Jaehaerys stripped it of that power, refusing to release Osney, whipped and chained, whose offenses changed under the scourge, Osney pointing at Cersei and confessing she ordered the old High Septon killed, and the septas who take her. Episode 47 orders it, as it does Cersei X.',
+    },
+  },
+  'osney-kettleblack': {
+    '42:243': {
+      source: KL5_243,
+      note: 'Books only, his gate: Cersei IV (site 243), cached synopsis: Taena’s word that Dorcas fancies Osney, Cersei offering him the Kingsguard and her bed again for two tasks, seducing and bedding Queen Margaery so she can be lawfully executed, then going to the Wall as punishment while leading men to kill Jon Snow, with the promise that they need not stay in the Watch and a lordship. Episode 42 adapts the chapter.',
+    },
+    '46:265': {
+      source: KL5_265,
+      note: 'Books only: Cersei IX (site 265), cached synopsis: Cersei commanding Osney to go before the High Septon and confess to bedding Margaery, Elinor and Megga, his agreement and his remark that the best lies have some truth in them, and Cersei then letting him have his way with her. Episode 46 adapts the chapter.',
+    },
+    '47:269': {
+      source: KL5_269,
+      note: 'Books only: Cersei X (site 269), cached synopsis: the High Septon refusing to release Osney into Cersei’s custody, Osney chained to the ceiling and brutally whipped, his offenses changing under the scourge until he says he never touched Margaery, then pointing at Cersei as the one he knew and confessing that she ordered him to kill the old High Septon. His imprisoned step is 47/269; episode 47 adapts the chapter.',
+    },
+  },
+  'aurane-waters': {
+    '42:243': {
+      source: KL5_243,
+      note: 'Books only: Cersei IV (site 243), cached synopsis: Aurane Waters named grand admiral (master of ships) on Cersei’s new council of Free Cities titles, the refusal of any pact with the ironborn, and Aurane to get his fleet of dromonds, paid for by deferring the crown’s debts to the Faith and the Iron Bank. Jaime II (site 242), his gate, has the rumour of the post. His grand admiral step is 42/243; episode 42 adapts the chapter.',
+    },
+    '44:262': {
+      source: KL5_262,
+      note: 'Books only: Cersei VIII (site 262), cached synopsis: Aurane back from Dragonstone with news of its fall, the ironmen raiding the Arbor, Loras grievously wounded and dying after boiling oil was poured on him from the walls, and Aurane holding Loras responsible for a massacre in which thousands of the crown’s men died storming the keep. Episode 44 orders it, as it does Cersei VI and VII.',
+    },
+    '47:269': {
+      source: KL5_269,
+      note: 'Books only: Cersei X (site 269), cached synopsis: after Margaery’s imprisonment Aurane asks leave to launch his new dromonds in case Mace Tyrell marches on King’s Landing, and Cersei agrees; after Cersei’s fall Qyburn reports that Aurane has unshipped his oars and sailed the fleet, possibly to join Lord Stannis. His fled step is 47/269; episode 47 adapts the chapter.',
+    },
+  },
+  'orton-merryweather': {
+    '42:243': {
+      source: KL5_243,
+      note: 'Books only, his gate: Cersei IV (site 243), cached synopsis: Cersei’s finished council of men she thinks meek and loyal under Free Cities titles, so that no masters sit with her: Orton Merryweather as judiciar (master of laws), Aurane grand admiral, Harys her Hand. His master of laws step is 42/243; episode 42 adapts the chapter.',
+    },
+    '46:265': {
+      source: KL5_265,
+      note: 'Books only: Cersei IX (site 265), cached synopsis: Cersei asking Taena and her husband to bring the Blue Bard to dinner, Harys demoted to Lord Treasurer at the meal and the vacant Hand offered to Lord Orton, who accepts though notably uncomfortable through the dinner, above all at the presence of Margaery’s favourite singer. His Hand step is 46/265; episode 46 adapts the chapter.',
+    },
+    '47:269': {
+      source: KL5_269,
+      note: 'Books only: Cersei X (site 269), cached synopsis: in the throne room after Septa Moelle’s news Lord Orton remarks that the High Septon may want to try Margaery himself, as the Faith used to, and Cersei hopes he is right; after her fall Qyburn reports that Lord Orton and Taena have fled to Longtable. Longtable is left unnamed. His fled step is 47/269; episode 47 adapts the chapter.',
+    },
+  },
+  'harys-swyft': {
+    '42:243': {
+      source: KL5_243,
+      note: 'Books only, his gate: Cersei IV (site 243), cached synopsis: her uncle Kevan’s father-in-law Ser Harys Swyft named her Hand, an appointment she thinks a shield against any threat from Kevan, on a council of meek and loyal men under Free Cities titles; the debts to the Faith and the Iron Bank deferred over Pycelle’s warning. His Hand step is 42/243; episode 42 adapts the chapter.',
+    },
+    '46:265': {
+      source: KL5_265,
+      note: 'Books only: Cersei IX (site 265), cached synopsis: at the dinner with the Merryweathers and the Blue Bard, Cersei demotes Ser Harys Swyft to Lord Treasurer and offers the vacant Hand to Lord Orton, who accepts. The same chapter has Gyles Rosby dead and his lands given to the Crown. His treasurer step is 46/265; episode 46 adapts the chapter.',
+    },
+    '47:269': {
+      source: KL5_269,
+      note: 'Books only: Cersei X (site 269), cached synopsis: Qyburn’s report to the imprisoned Cersei that the realm is now governed by Ser Harys Swyft and Pycelle, who have removed Osfryd as commander of the gold cloaks and Qyburn from the small council and have sent for Ser Kevan to take over the regency. His step is 47/269; episode 47 adapts the chapter.',
+    },
+  },
+  'gyles-rosby': {
+    '41:233': {
+      source: KL5_233,
+      note: 'Books only, his gate: Cersei II (site 233), cached synopsis: at Tywin’s wake Mace mentions his uncle Garth coming to be master of coin, Cersei, wanting no more Tyrells on the council, says Gyles Rosby has already accepted, and on the ride back to the Red Keep she belatedly asks Gyles to be her master of coin, and he accepts. Episode 41 adapts the chapter.',
+    },
+    '46:265': {
+      source: KL5_265,
+      note: 'Books only: Cersei IX (site 265), cached synopsis: Pycelle prostrate, accused of letting Gyles Rosby die on Margaery’s orders, and commanded to announce that Lord Rosby’s dying wish was to leave all his lands and incomes to the Crown; Harys made Lord Treasurer at dinner. Cersei VIII (262) has Pycelle’s warning that Gyles may not live long. His deceased step is 46/265; episode 46 adapts the chapter.',
+    },
+  },
+  'falyse-stokeworth': {
+    '43:250': {
+      source: KL5_250,
+      note: 'Books only, her gate: Cersei V (site 250), cached synopsis: Falyse Stokeworth and her husband Balman Byrch at dinner with Cersei, Lady Tanda thrown from her horse with a broken hip, Falyse refused hospitality by Gyles Rosby’s ward and meeting ruffians on the road, Cersei’s fear that Bronn hides Tyrion or gathers swords for him and may mean to kill Tommen, their assurance that the name of Lollys’s son was Bronn’s doing, and Balman taking the hint. Episode 43 orders it, as it does Cersei III.',
+    },
+    '44:258': {
+      source: KL5_258,
+      note: 'Books only: Cersei VII (site 258), cached synopsis: Falyse begging to see Cersei at night, battered, telling how Bronn defeated Balman in single combat and made him confess who put him up to it before killing him, ordered Falyse to leave, and how her mother’s guards laughed and told her to heed Lord Stokeworth; Cersei, fearing rumours, summons Qyburn to take her to the black cells. Her imprisoned step is 44/258; episode 44 orders it, as it does Cersei VI.',
+    },
+  },
+  'balman-byrch': {
+    '43:250': {
+      source: KL5_250,
+      note: 'Books only, his gate: Cersei V (site 250), cached synopsis: Falyse Stokeworth and her husband Balman Byrch dining with Cersei, Cersei’s fear that Bronn hides Tyrion or gathers swords for him and may mean to kill Tommen, the name of Lollys’s son blamed on Bronn alone, and Balman getting the hint that Cersei would like Bronn disposed of and telling her not to worry. Episode 43 orders it, as it does Cersei III.',
+    },
+    '44:258': {
+      source: KL5_258,
+      note: 'Books only: Cersei VII (site 258), cached synopsis: Falyse, battered, tells Cersei that Bronn defeated Ser Balman Byrch in single combat and, before killing him, forced him to confess who put him up to it. His deceased step is 44/258; episode 44 orders it, as it does Cersei VI.',
+    },
+  },
+  'blue-bard': {
+    '46:265': {
+      source: KL5_265,
+      note: 'Books only, his gate: Cersei IX (site 265), cached synopsis: brought to dinner by Taena and her husband, Margaery’s favourite singer is accused of sleeping with her, denies it though Cersei smashes him in the face with his own lute, denies it again in the black cells until Qyburn tortures him into saying what they want, accuses several others, and is promised he may take the black once he confesses before the court. His imprisoned step is 46/265; episode 46 adapts the chapter.',
+    },
+    '47:269': {
+      source: KL5_269,
+      note: 'Books only: Cersei X (site 269), cached synopsis: Margaery and her cousins imprisoned at the Great Sept; Qyburn tells the imprisoned Cersei that he delivered the Blue Bard to the High Septon and that, despite the Faith’s torture, the singer is still singing the song they taught him, and that Margaery will be tried by the same court as Cersei. Episode 47 adapts the chapter.',
     },
   },
 }

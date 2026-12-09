@@ -258,7 +258,7 @@ function sourceOf(story) {
   )
 }
 
-/** The Game of Thrones Wiki's episode pages, in airing order (seasons 1–4). */
+/** The Game of Thrones Wiki's episode pages, in airing order (seasons 1–5). */
 const THRONES_EPISODE_PAGES = [
   'Winter_Is_Coming',
   'The_Kingsroad',
@@ -300,6 +300,17 @@ const THRONES_EPISODE_PAGES = [
   'The_Mountain_and_the_Viper',
   'The_Watchers_on_the_Wall',
   'The_Children',
+  'The_Wars_To_Come',
+  // eslint-disable-next-line no-secrets/no-secrets -- a public wiki page name
+  'The_House_of_Black_and_White',
+  'High_Sparrow_(episode)',
+  'Sons_of_the_Harpy_(episode)',
+  'Kill_the_Boy',
+  'Unbowed,_Unbent,_Unbroken',
+  'The_Gift',
+  'Hardhome_(episode)',
+  'The_Dance_of_Dragons_(episode)',
+  "Mother's_Mercy",
 ]
 
 /**
