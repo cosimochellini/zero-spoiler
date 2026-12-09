@@ -42181,6 +42181,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=22151",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=22151",
       "contentSha256": "2254c11efa0d5497f469cc0dfc477d621e94feb4b88c5f83a30c22dd7ef12a51"
+    },
+    "got-en-House_Stark-744731.json": {
+      "locale": "en",
+      "title": "House Stark",
+      "revision": 744731,
+      "revisionDate": "2026-07-23T10:26:57Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_Stark",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=744731",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744731",
+      "contentSha256": "611394f51fe3e9cb1df0178e728437241ef0170f782d74574ff76d93c13e400e"
     }
   }
 }
