@@ -7,6 +7,7 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 
+import { HANGING_BANNER } from './court'
 import { NEEDLE_SWORD } from './winterfell'
 
 /** One eagle's wing, the crest of the Mallister helm; the helm wears two. */
@@ -1022,6 +1023,129 @@ const STEEL_GREAVES: Stroke[] = [
   shadow(80, 154, 52),
 ]
 
+/**
+ * Hyle Hunt: the arms his white surcoat bears, a brown deer slung on a pole
+ * in the hunter's carry, side-on: its four slender legs straight up, each
+ * with a knee or a hock, crossed in pairs at the pole and bound there with
+ * a cord loop; its barrel slung below, with the rump and a short upturned
+ * tail at the hind end; at the front its neck hangs down to the head, a
+ * narrow muzzle with two ears. No antlers: the arms give "a brown deer".
+ * He wears the surcoat at the gates of Maidenpool in Brienne III (chapter
+ * 240), where he opens, and A Wiki of Ice and Fire gives the arms of House
+ * Hunt from the same chapter. The books' alone. The head is the accent, as
+ * the mark that names a deer; the far flank is hatched. The white field is
+ * not drawn.
+ */
+const SLUNG_DEER: Stroke[] = [
+  { d: `M16 54 H144 ${circle(14, 54, 2)} ${circle(146, 54, 2)}` },
+  // legs, crossed in pairs at the pole
+  {
+    d: 'M60 98 L57 78 L66 50 M68 98 L67 78 L56 50 M102 95 L109 78 L98 50 M110 95 L101 77 L108 50',
+  },
+  { d: `${ellipse(61, 54, 7, 4)} ${ellipse(103, 54, 7, 4)}`, role: 'soft' },
+  // barrel, rump and neck
+  {
+    d: 'M56 98 Q84 106 114 94 Q128 96 126 110 Q122 126 100 128 Q82 130 70 124 Q62 132 61 146 L49 146 Q46 116 56 98 Z',
+  },
+  { d: 'M124 99 q6 -2 8 -9', role: 'soft' },
+  // head: wedge muzzle down, two ears
+  {
+    d: 'M47 146 L63 146 L58 170 Q55 175 52 170 Z M47 148 Q36 147 33 138 Q42 137 48 145 M63 148 Q74 147 77 138 Q68 137 62 145',
+    role: 'accent',
+  },
+  { d: 'M90 116 l6 -3 M98 112 l6 -3', role: 'ambient' },
+  shadow(80, 184, 36),
+]
+
+/**
+ * Nimble Dick: his faded doublet, its hem torn ragged, with the patch where
+ * some lord's badge was ripped off in the accent. A Wiki of Ice and Fire
+ * gives him the doublet in Brienne III (chapter 240), where he opens at the
+ * Stinking Goose. The books' alone. The front's buttons are a seam, and the
+ * side that turns away is hatched.
+ */
+const TORN_DOUBLET: Stroke[] = [
+  {
+    d: 'M54 60 Q80 52 106 60 L136 96 L124 106 L106 86 L108 140 L100 146 L92 140 L84 147 L76 140 L68 146 L60 140 L52 146 L54 86 L36 108 L24 98 Z',
+  },
+  { d: 'M68 58 Q80 68 92 58', role: 'soft' },
+  { d: 'M80 64 V142', role: 'soft' },
+  {
+    d: 'M88 74 L94 72 L100 75 L99 81 L101 87 L94 86 L88 88 L89 81 Z',
+    role: 'accent',
+  },
+  { d: 'M94 86 l-1 5 M99 75 l3 -3 M89 81 l-3 1', role: 'soft' },
+  { d: 'M120 92 l4 -5 M126 98 l4 -5', role: 'soft' },
+  { d: 'M96 100 l5 -3 M96 112 l5 -3 M96 124 l5 -3', role: 'ambient' },
+  shadow(80, 156, 52),
+]
+
+/**
+ * Emmon Frey: the king's decree that makes him Lord of Riverrun, an open
+ * sheet with both ends rolled and the royal seal hung from it on two
+ * ribbons, the seal halved for the stag and the lion. He holds it up to
+ * Jaime in Jaime V (chapter 259), where he opens: "I have the decree", with
+ * "the royal seal, the stag and lion" (A Wiki of Ice and Fire, Genna
+ * Lannister, quotes, citing Chapter 33). The books' alone. The seal is the
+ * accent; the lines on the sheet are its writing, with no letters, and its
+ * far edge is hatched.
+ */
+const DECREE: Stroke[] = [
+  { d: 'M40 70 L118 62 L124 120 L46 128 Z' },
+  { d: 'M40 70 Q34 64 38 58 Q44 56 46 62 L118 54 Q124 52 124 58 L118 62' },
+  { d: 'M46 128 Q40 134 44 138 Q50 140 52 134 L124 126 Q128 124 124 120' },
+  { d: 'M58 84 L104 79 M60 96 L106 91 M62 108 L92 105', role: 'soft' },
+  { d: 'M84 130 L78 146 M92 129 L98 146', role: 'soft' },
+  { d: `${circle(88, 150, 9)} M88 141 V159`, role: 'accent' },
+  { d: 'M112 72 l5 -2 M114 88 l5 -2 M116 104 l5 -2', role: 'ambient' },
+  shadow(84, 168, 46),
+]
+
+/**
+ * Genna Lannister: the standard of her house, its lion on a banner hung
+ * from the crossbar, for the aunt who comes to Jaime's tent before
+ * Riverrun with her husband in Jaime V (chapter 259), where she opens. The
+ * books' alone. No page gives her an object of her own, so the house's
+ * lion stands in, as for Willem and Martyn. The accent is the mane.
+ */
+const LION_STANDARD: Stroke[] = [
+  ...HANGING_BANNER,
+  ...moved(SMALL_LION, 'translate(80 74) scale(0.45) translate(-90 -102)'),
+  shadow(80, 154, 20),
+]
+
+/**
+ * Daven Lannister: his gilded ringmail, a long-sleeved hauberk with a split
+ * skirt, laid out on his fox-fur cloak, the fur in tufts along the cloak's
+ * near edge. A Wiki of Ice and Fire gives him the gilded ringmail, a helm
+ * and the fox-fur cloak in Jaime V (chapter 259), where he opens in the
+ * camps before Riverrun. The books' alone. The helm is left out: a plain
+ * helm says nobody. The rings are drawn as rows of large links across the
+ * body and the sleeves; the hem band and the cuffs are the accent, for the
+ * gilt.
+ */
+const MAIL_ON_FUR: Stroke[] = [
+  { d: 'M10 150 Q16 132 36 130 H124 Q144 132 150 150 Z' },
+  {
+    d: 'M12 154 q2 -6 6 -4 M22 155 q2 -6 6 -4 M32 156 q2 -6 6 -4 M42 156 q2 -6 6 -4 M110 156 q2 -6 6 -4 M120 156 q2 -6 6 -4 M130 155 q2 -6 6 -4 M140 154 q2 -6 6 -4',
+    role: 'soft',
+  },
+  { d: 'M136 138 l5 -3', role: 'ambient' },
+  {
+    d: 'M64 62 Q80 56 96 62 L136 82 L130 98 L104 86 L106 140 L82 144 L82 130 L78 130 L78 144 L54 140 L56 86 L30 98 L24 82 Z',
+  },
+  { d: 'M68 62 Q80 72 92 62', role: 'soft' },
+  {
+    d: 'M56 94 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 M62 109 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 M56 124 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 a6 6 0 0 0 12 0 M30 90 a6 6 0 0 0 12 0 M118 90 a6 6 0 0 0 12 0',
+    role: 'ambient',
+  },
+  {
+    d: 'M55 132 L78 135.5 M82 135.5 L105.5 132 M29.4 79.6 L35.4 95.5 M130.6 79.6 L124.6 95.5',
+    role: 'accent',
+  },
+  shadow(80, 162, 70),
+]
+
 /** The first season's Riverlands and kingsroad cast (#1057), keyed by record id. */
 export const RIVERLANDS_DRAWINGS = {
   'jason-mallister': EAGLE_HELM,
@@ -1064,6 +1188,13 @@ export const RIVERLANDS_DRAWINGS = {
   // The third season's Jaime, Brienne and Harrenhal cast (#1645).
   'qyburn': BARE_ROBE,
   'steelshanks-walton': STEEL_GREAVES,
+  // The fifth stage's Riverlands cast (#1849, #1857): Brienne's road and
+  // Jaime at Riverrun.
+  'hyle-hunt': SLUNG_DEER,
+  'nimble-dick': TORN_DOUBLET,
+  'genna-lannister': LION_STANDARD,
+  'emmon-frey': DECREE,
+  'daven-lannister': MAIL_ON_FUR,
 } satisfies Drawings
 
 /** The Riverlands cast drawn again later in the story. */
@@ -1615,6 +1746,40 @@ export const riverlandsRedrawn: Redrawings = {
         { d: 'M60 126 Q72 136 86 124', role: 'accent' },
         { d: 'M110 132 l5 -3 M116 142 l5 -3 M126 146 l5 -3', role: 'ambient' },
         { d: 'M8 152 H152', role: 'ambient', dashed: true },
+      ],
+    },
+  ],
+  'nimble-dick': [
+    // A grave mound beneath a weirwood, two gold dragons on the earth:
+    // Shagwell kills him at the Whispers, and Brienne has Shagwell dig his
+    // grave beneath a weirwood and tosses two gold dragons into it, the
+    // reward she promised, in Brienne IV (chapter 246; A Wiki of Ice and
+    // Fire, Dick Crabb, citing Chapter 20). Episode 43 only orders it, as
+    // it orders his status. How he dies is not drawn. The coins are the
+    // accent; the weirwood's pale bark is not hatched.
+    {
+      episode: 43,
+      chapter: 246,
+      value: [
+        { d: 'M18 150 Q34 124 72 122 Q108 124 122 150' },
+        {
+          d: 'M34 140 Q52 132 72 132 M88 134 l6 -3 M100 140 l6 -3',
+          role: 'ambient',
+        },
+        { d: 'M126 150 Q122 104 128 46 M144 150 Q138 104 142 48' },
+        {
+          d: 'M130 74 Q104 58 70 58 M134 56 Q118 38 100 32 M142 58 Q150 44 152 36',
+          role: 'soft',
+        },
+        {
+          d: 'M70 58 q-4 -7 -10 -6 q2 6 10 6 M70 58 q2 -8 -2 -12 q-4 5 2 12 M84 61 q-4 -7 -10 -6 q2 6 10 6 M84 61 q2 -8 -2 -12 q-4 5 2 12 M100 32 q-4 -7 -10 -6 q2 6 10 6 M100 32 q2 -8 -2 -12 q-4 5 2 12 M116 62 q-4 -7 -10 -6 q2 6 10 6 M116 62 q2 -8 -2 -12 q-4 5 2 12 M152 36 q-4 -7 -10 -6 q2 6 10 6 M152 36 q2 -8 -2 -12 q-4 5 2 12',
+          role: 'soft',
+        },
+        {
+          d: `${ellipse(64, 121, 8, 3.5)} M76 122 a7 7 0 1 1 0.1 0`,
+          role: 'accent',
+        },
+        { d: 'M10 150 H156', role: 'ambient', dashed: true },
       ],
     },
   ],

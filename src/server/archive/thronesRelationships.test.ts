@@ -730,7 +730,27 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'taena-merryweather',
     ],
   },
-  { group: 'Dorne', issue: '#1859', owners: [] },
+  {
+    group: 'Dorne',
+    issue: '#1859',
+    owners: [
+      'doran-martell',
+      'areo-hotah',
+      'trystane-martell',
+      'obara-sand',
+      'nymeria-sand',
+      'tyene-sand',
+      'arianne-martell',
+      'gerold-dayne',
+      'myrcella-baratheon',
+      'arys-oakheart',
+      'balon-swann',
+      'ellaria-sand',
+      'jaime-lannister',
+      'bronn',
+      'lollys-stokeworth',
+    ],
+  },
   {
     group: 'Braavos',
     issue: '#1860',
@@ -11538,6 +11558,1523 @@ describe.each(LOCALES)(
 
         expect(said(owner, person, ch(271))).not.toMatch(walkWords[locale])
       }
+    })
+  },
+)
+
+// Dorne (#1859): the fifth stage's Dorne group, whose show story and book
+// story part ways. Each row is pinned by hand from the episode and chapter
+// that tell it.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 Dorne revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const heldWords = {
+      en: /\b(?:takes?|taken|held|cells?|prisoner|locked|locks)\b/u,
+      it: /(?:arrest|prigionier|rinchiu[sd]|cella|cattur)/u,
+    }
+    const freedWords = {
+      en: /\b(?:freed|released|from the cells|forgiven|spared?|go home)\b/u,
+      it: /(?:liberat|dalle celle|perdonat|risparmia|torni a casa)/u,
+    }
+    const deathWords = {
+      en: /\b(?:died|dies|dead|death|killed|kills)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|uccis[aoie]|uccid)/u,
+    }
+
+    it.each([
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 44,
+        person: 'ellaria-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 44,
+        person: 'oberyn-martell',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 44,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'trystane-martell',
+      },
+      { owner: 'doran-martell', unit: 'episode', at: 46, person: 'areo-hotah' },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+      },
+      { owner: 'doran-martell', unit: 'episode', at: 49, person: 'obara-sand' },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'obara-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'nymeria-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'tyene-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'areo-hotah',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'gerold-dayne',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'balon-swann',
+      },
+      { owner: 'areo-hotah', unit: 'episode', at: 46, person: 'doran-martell' },
+      {
+        owner: 'areo-hotah',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+      },
+      { owner: 'areo-hotah', unit: 'episode', at: 46, person: 'bronn' },
+      { owner: 'areo-hotah', unit: 'episode', at: 46, person: 'ellaria-sand' },
+      { owner: 'areo-hotah', unit: 'episode', at: 46, person: 'obara-sand' },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+      },
+      { owner: 'areo-hotah', unit: 'chapter', at: 228, person: 'obara-sand' },
+      { owner: 'areo-hotah', unit: 'chapter', at: 228, person: 'tyene-sand' },
+      { owner: 'areo-hotah', unit: 'chapter', at: 228, person: 'nymeria-sand' },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 228,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 247,
+        person: 'arianne-martell',
+      },
+      { owner: 'areo-hotah', unit: 'chapter', at: 247, person: 'gerold-dayne' },
+      {
+        owner: 'trystane-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'trystane-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'doran-martell',
+      },
+      { owner: 'trystane-martell', unit: 'episode', at: 46, person: 'bronn' },
+      {
+        owner: 'trystane-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+      },
+      { owner: 'obara-sand', unit: 'episode', at: 44, person: 'ellaria-sand' },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 44,
+        person: 'oberyn-martell',
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 44,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 44,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'obara-sand', unit: 'episode', at: 44, person: 'doran-martell' },
+      { owner: 'obara-sand', unit: 'episode', at: 46, person: 'areo-hotah' },
+      { owner: 'obara-sand', unit: 'episode', at: 46, person: 'bronn' },
+      { owner: 'obara-sand', unit: 'episode', at: 49, person: 'doran-martell' },
+      {
+        owner: 'obara-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+      },
+      { owner: 'obara-sand', unit: 'chapter', at: 228, person: 'areo-hotah' },
+      {
+        owner: 'obara-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'oberyn-martell',
+      },
+      { owner: 'obara-sand', unit: 'chapter', at: 228, person: 'nymeria-sand' },
+      { owner: 'obara-sand', unit: 'chapter', at: 228, person: 'tyene-sand' },
+      {
+        owner: 'nymeria-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'nymeria-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'oberyn-martell',
+      },
+      { owner: 'nymeria-sand', unit: 'chapter', at: 228, person: 'obara-sand' },
+      { owner: 'nymeria-sand', unit: 'chapter', at: 228, person: 'tyene-sand' },
+      {
+        owner: 'nymeria-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'tyene-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+      },
+      { owner: 'tyene-sand', unit: 'chapter', at: 228, person: 'areo-hotah' },
+      {
+        owner: 'tyene-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'oberyn-martell',
+      },
+      {
+        owner: 'tyene-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'tyene-sand', unit: 'chapter', at: 228, person: 'nymeria-sand' },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'tyene-sand',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 239,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 239,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 239,
+        person: 'areo-hotah',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'gerold-dayne',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'balon-swann',
+      },
+      {
+        owner: 'gerold-dayne',
+        unit: 'chapter',
+        at: 247,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'gerold-dayne',
+        unit: 'chapter',
+        at: 247,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'gerold-dayne',
+        unit: 'chapter',
+        at: 247,
+        person: 'arys-oakheart',
+      },
+      { owner: 'gerold-dayne', unit: 'chapter', at: 247, person: 'areo-hotah' },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 46,
+        person: 'trystane-martell',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 46,
+        person: 'obara-sand',
+      },
+      { owner: 'myrcella-baratheon', unit: 'episode', at: 46, person: 'bronn' },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'ellaria-sand',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 247,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 247,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 247,
+        person: 'gerold-dayne',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 266,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 239,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 239,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 239,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 239,
+        person: 'areo-hotah',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 247,
+        person: 'gerold-dayne',
+      },
+      {
+        owner: 'balon-swann',
+        unit: 'chapter',
+        at: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'balon-swann',
+        unit: 'chapter',
+        at: 243,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'balon-swann',
+        unit: 'chapter',
+        at: 266,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'balon-swann',
+        unit: 'chapter',
+        at: 266,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 42,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'ellaria-sand', unit: 'episode', at: 44, person: 'obara-sand' },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 44,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 44,
+        person: 'jaime-lannister',
+      },
+      { owner: 'ellaria-sand', unit: 'episode', at: 46, person: 'areo-hotah' },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 49,
+        person: 'oberyn-martell',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 42,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'jaime-lannister', unit: 'episode', at: 42, person: 'bronn' },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 46,
+        person: 'trystane-martell',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 46,
+        person: 'obara-sand',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 46,
+        person: 'areo-hotah',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 49,
+        person: 'ellaria-sand',
+      },
+      { owner: 'bronn', unit: 'episode', at: 42, person: 'myrcella-baratheon' },
+      { owner: 'bronn', unit: 'episode', at: 46, person: 'trystane-martell' },
+      { owner: 'bronn', unit: 'episode', at: 46, person: 'obara-sand' },
+      { owner: 'bronn', unit: 'episode', at: 46, person: 'areo-hotah' },
+      { owner: 'bronn', unit: 'chapter', at: 258, person: 'balman-byrch' },
+      { owner: 'bronn', unit: 'chapter', at: 258, person: 'falyse-stokeworth' },
+      {
+        owner: 'lollys-stokeworth',
+        unit: 'chapter',
+        at: 258,
+        person: 'falyse-stokeworth',
+      },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at - 1))).not.toContain(person)
+        expect(people(owner, markIn(unit, at))).toContain(person)
+      },
+    )
+
+    it.each([
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'ellaria-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 49,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 49,
+        person: 'trystane-martell',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 49,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 49,
+        person: 'ellaria-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 50,
+        person: 'ellaria-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'areo-hotah',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'areo-hotah', unit: 'episode', at: 49, person: 'doran-martell' },
+      {
+        owner: 'areo-hotah',
+        unit: 'episode',
+        at: 49,
+        person: 'jaime-lannister',
+      },
+      { owner: 'areo-hotah', unit: 'episode', at: 49, person: 'bronn' },
+      { owner: 'areo-hotah', unit: 'episode', at: 49, person: 'ellaria-sand' },
+      { owner: 'areo-hotah', unit: 'episode', at: 49, person: 'obara-sand' },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 247,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 247,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'trystane-martell',
+        unit: 'episode',
+        at: 49,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'trystane-martell',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+      },
+      { owner: 'trystane-martell', unit: 'episode', at: 49, person: 'bronn' },
+      {
+        owner: 'trystane-martell',
+        unit: 'episode',
+        at: 49,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'trystane-martell',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 46,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'obara-sand', unit: 'episode', at: 46, person: 'ellaria-sand' },
+      { owner: 'obara-sand', unit: 'episode', at: 47, person: 'bronn' },
+      { owner: 'obara-sand', unit: 'episode', at: 49, person: 'ellaria-sand' },
+      { owner: 'obara-sand', unit: 'episode', at: 49, person: 'areo-hotah' },
+      { owner: 'obara-sand', unit: 'episode', at: 49, person: 'bronn' },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 239,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 239,
+        person: 'tyene-sand',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'areo-hotah',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'gerold-dayne',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'gerold-dayne',
+        unit: 'chapter',
+        at: 266,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'gerold-dayne',
+        unit: 'chapter',
+        at: 266,
+        person: 'arianne-martell',
+      },
+      { owner: 'gerold-dayne', unit: 'chapter', at: 266, person: 'areo-hotah' },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 47,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'trystane-martell',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'trystane-martell',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 266,
+        person: 'gerold-dayne',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 266,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 247,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 247,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 247,
+        person: 'areo-hotah',
+      },
+      {
+        owner: 'balon-swann',
+        unit: 'chapter',
+        at: 243,
+        person: 'gregor-clegane',
+      },
+      {
+        owner: 'balon-swann',
+        unit: 'chapter',
+        at: 266,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 44,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 46,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'ellaria-sand', unit: 'episode', at: 46, person: 'obara-sand' },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 49,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 49,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'ellaria-sand', unit: 'episode', at: 49, person: 'obara-sand' },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 41,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 42,
+        person: 'cersei-lannister',
+      },
+      { owner: 'jaime-lannister', unit: 'episode', at: 44, person: 'bronn' },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 44,
+        person: 'tyrion-lannister',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 46,
+        person: 'myrcella-baratheon',
+      },
+      { owner: 'jaime-lannister', unit: 'episode', at: 46, person: 'bronn' },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 47,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 49,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 49,
+        person: 'trystane-martell',
+      },
+      { owner: 'jaime-lannister', unit: 'episode', at: 49, person: 'bronn' },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'ellaria-sand',
+      },
+      { owner: 'bronn', unit: 'episode', at: 42, person: 'jaime-lannister' },
+      { owner: 'bronn', unit: 'episode', at: 42, person: 'cersei-lannister' },
+      { owner: 'bronn', unit: 'episode', at: 42, person: 'tyrion-lannister' },
+      { owner: 'bronn', unit: 'episode', at: 46, person: 'jaime-lannister' },
+      { owner: 'bronn', unit: 'episode', at: 46, person: 'myrcella-baratheon' },
+      { owner: 'bronn', unit: 'episode', at: 47, person: 'obara-sand' },
+      { owner: 'bronn', unit: 'episode', at: 49, person: 'areo-hotah' },
+      { owner: 'bronn', unit: 'episode', at: 49, person: 'trystane-martell' },
+      { owner: 'bronn', unit: 'episode', at: 49, person: 'jaime-lannister' },
+      { owner: 'bronn', unit: 'chapter', at: 242, person: 'lollys-stokeworth' },
+      { owner: 'bronn', unit: 'chapter', at: 242, person: 'cersei-lannister' },
+      { owner: 'bronn', unit: 'chapter', at: 242, person: 'tyrion-lannister' },
+      { owner: 'bronn', unit: 'chapter', at: 258, person: 'cersei-lannister' },
+      { owner: 'bronn', unit: 'chapter', at: 262, person: 'lollys-stokeworth' },
+      { owner: 'bronn', unit: 'chapter', at: 262, person: 'cersei-lannister' },
+      { owner: 'lollys-stokeworth', unit: 'chapter', at: 242, person: 'bronn' },
+      {
+        owner: 'lollys-stokeworth',
+        unit: 'chapter',
+        at: 242,
+        person: 'tyrion-lannister',
+      },
+      { owner: 'lollys-stokeworth', unit: 'chapter', at: 262, person: 'bronn' },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toBeDefined()
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    // An arrest or a cell, told on a card that changes at its pin: the
+    // show's Water Gardens (46), the books' Spear Tower (228) and the
+    // Greenblood (247).
+    it.each([
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+      },
+      { owner: 'areo-hotah', unit: 'episode', at: 46, person: 'bronn' },
+      { owner: 'areo-hotah', unit: 'episode', at: 46, person: 'ellaria-sand' },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 46,
+        person: 'areo-hotah',
+      },
+      { owner: 'bronn', unit: 'episode', at: 46, person: 'areo-hotah' },
+      { owner: 'bronn', unit: 'episode', at: 46, person: 'jaime-lannister' },
+      { owner: 'ellaria-sand', unit: 'episode', at: 46, person: 'areo-hotah' },
+      { owner: 'obara-sand', unit: 'episode', at: 46, person: 'areo-hotah' },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'obara-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'nymeria-sand',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'tyene-sand',
+      },
+      { owner: 'areo-hotah', unit: 'chapter', at: 228, person: 'obara-sand' },
+      { owner: 'areo-hotah', unit: 'chapter', at: 228, person: 'nymeria-sand' },
+      {
+        owner: 'nymeria-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'tyene-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+      },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 247,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'arianne-martell',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'areo-hotah',
+      },
+    ] as const)(
+      'holds $person on $owner’s $unit card from $at',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toMatch(heldWords[locale])
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    // The show frees Bronn, Ellaria and the Sand Snakes at 49; the books
+    // free the Sand Snakes only in A Dance with Dragons (310).
+    it.each([
+      { owner: 'areo-hotah', unit: 'episode', at: 49, person: 'bronn' },
+      { owner: 'jaime-lannister', unit: 'episode', at: 49, person: 'bronn' },
+      { owner: 'bronn', unit: 'episode', at: 49, person: 'jaime-lannister' },
+      { owner: 'trystane-martell', unit: 'episode', at: 49, person: 'bronn' },
+      { owner: 'obara-sand', unit: 'episode', at: 49, person: 'doran-martell' },
+      { owner: 'doran-martell', unit: 'episode', at: 49, person: 'obara-sand' },
+      { owner: 'obara-sand', unit: 'episode', at: 49, person: 'bronn' },
+    ] as const)(
+      'frees $person on $owner’s $unit card at $at',
+      ({ owner, unit, at, person }) => {
+        expect(said(owner, person, markIn(unit, at - 1)) ?? '').not.toMatch(
+          freedWords[locale],
+        )
+        expect(said(owner, person, markIn(unit, at))).toMatch(
+          freedWords[locale],
+        )
+      },
+    )
+
+    it.each([
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'trystane-martell',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 247,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'gerold-dayne',
+        unit: 'chapter',
+        at: 247,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 247,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'arys-oakheart',
+        unit: 'chapter',
+        at: 247,
+        person: 'areo-hotah',
+      },
+      {
+        owner: 'balon-swann',
+        unit: 'chapter',
+        at: 266,
+        person: 'arys-oakheart',
+      },
+      {
+        owner: 'arianne-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'arys-oakheart',
+      },
+    ] as const)(
+      'tells a death on $owner’s $unit card for $person at $at',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toMatch(deathWords[locale])
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    it('keeps the cards Myrcella dies with in the show and Arys in the books', () => {
+      expect(
+        projected(
+          'myrcella-baratheon',
+          ep(archive.series.episodeCeiling),
+          locale,
+        ),
+      ).toStrictEqual(projected('myrcella-baratheon', ep(50), locale))
+      expect(
+        projected('arys-oakheart', ch(archive.series.chapterCeiling), locale),
+      ).toStrictEqual(projected('arys-oakheart', ch(247), locale))
+    })
+
+    it.each([
+      'arianne-martell',
+      'arys-oakheart',
+      'balon-swann',
+      'gerold-dayne',
+      'lollys-stokeworth',
+      'nymeria-sand',
+      'tyene-sand',
+    ])('keeps %s off show pages', (owner) => {
+      expect(
+        projected(owner, ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual([])
+    })
+
+    it('keeps the show’s Trystane off book pages', () => {
+      expect(
+        projected(
+          'trystane-martell',
+          ch(archive.series.chapterCeiling),
+          locale,
+        ),
+      ).toStrictEqual([])
+    })
+
+    // A one-medium card read at its snapshot's own ordering number in the
+    // other medium, inside the window before that medium's next snapshot:
+    // a reader there sees no card for the person, or other words.
+    it.each([
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 44,
+        person: 'ellaria-sand',
+        other: 239,
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 46,
+        person: 'myrcella-baratheon',
+        other: 247,
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 49,
+        person: 'myrcella-baratheon',
+        other: 310,
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+        other: 344,
+      },
+      {
+        owner: 'areo-hotah',
+        unit: 'episode',
+        at: 46,
+        person: 'doran-martell',
+        other: 247,
+      },
+      {
+        owner: 'areo-hotah',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+        other: 310,
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 44,
+        person: 'doran-martell',
+        other: 239,
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 46,
+        person: 'areo-hotah',
+        other: 247,
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 47,
+        person: 'bronn',
+        other: 266,
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+        other: 310,
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+        other: 247,
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 47,
+        person: 'jaime-lannister',
+        other: 266,
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+        other: 310,
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'jaime-lannister',
+        other: 344,
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 42,
+        person: 'myrcella-baratheon',
+        other: 228,
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 44,
+        person: 'doran-martell',
+        other: 239,
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 46,
+        person: 'areo-hotah',
+        other: 247,
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+        other: 310,
+      },
+      {
+        owner: 'ellaria-sand',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+        other: 344,
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 41,
+        person: 'cersei-lannister',
+        other: 229,
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 42,
+        person: 'myrcella-baratheon',
+        other: 242,
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 44,
+        person: 'bronn',
+        other: 239,
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 46,
+        person: 'myrcella-baratheon',
+        other: 247,
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 47,
+        person: 'myrcella-baratheon',
+        other: 266,
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 49,
+        person: 'doran-martell',
+        other: 310,
+      },
+      {
+        owner: 'jaime-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'myrcella-baratheon',
+        other: 344,
+      },
+      {
+        owner: 'bronn',
+        unit: 'episode',
+        at: 42,
+        person: 'jaime-lannister',
+        other: 242,
+      },
+      {
+        owner: 'bronn',
+        unit: 'episode',
+        at: 46,
+        person: 'jaime-lannister',
+        other: 247,
+      },
+      {
+        owner: 'bronn',
+        unit: 'episode',
+        at: 47,
+        person: 'obara-sand',
+        other: 266,
+      },
+      {
+        owner: 'bronn',
+        unit: 'episode',
+        at: 49,
+        person: 'jaime-lannister',
+        other: 310,
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 228,
+        person: 'obara-sand',
+        other: 44,
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 247,
+        person: 'myrcella-baratheon',
+        other: 46,
+      },
+      {
+        owner: 'doran-martell',
+        unit: 'chapter',
+        at: 266,
+        person: 'myrcella-baratheon',
+        other: 49,
+      },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+        other: 46,
+      },
+      {
+        owner: 'areo-hotah',
+        unit: 'chapter',
+        at: 247,
+        person: 'doran-martell',
+        other: 46,
+      },
+      {
+        owner: 'obara-sand',
+        unit: 'chapter',
+        at: 228,
+        person: 'doran-martell',
+        other: 44,
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 247,
+        person: 'arianne-martell',
+        other: 46,
+      },
+      {
+        owner: 'myrcella-baratheon',
+        unit: 'chapter',
+        at: 266,
+        person: 'doran-martell',
+        other: 49,
+      },
+      {
+        owner: 'bronn',
+        unit: 'chapter',
+        at: 242,
+        person: 'cersei-lannister',
+        other: 42,
+      },
+      {
+        owner: 'bronn',
+        unit: 'chapter',
+        at: 258,
+        person: 'cersei-lannister',
+        other: 44,
+      },
+      {
+        owner: 'bronn',
+        unit: 'chapter',
+        at: 262,
+        person: 'cersei-lannister',
+        other: 44,
+      },
+    ] as const)(
+      'keeps $owner’s $unit $at card for $person out of the other medium at $other',
+      ({ owner, unit, at, other, person }) => {
+        const otherMark = unit === 'episode' ? ch(other) : ep(other)
+        const card = wordsOf([owner, person], markIn(unit, at), locale)
+
+        expect(card).toBeDefined()
+        expect(wordsOf([owner, person], otherMark, locale)?.summary).not.toBe(
+          card?.summary,
+        )
+      },
+    )
+
+    it('leaves the Sand Snakes in the Spear Tower for a book reader at 271', () => {
+      for (const owner of ['obara-sand', 'nymeria-sand', 'tyene-sand']) {
+        const card = said(owner, 'doran-martell', ch(271))
+
+        expect(card, owner).toMatch(heldWords[locale])
+        expect(card, owner).not.toMatch(freedWords[locale])
+      }
+    })
+
+    it('keeps Myrcella in Dorne and alive for a book reader at 271', () => {
+      const home = { en: /\b(?:home|sails?)\b/u, it: /(?:a casa\b|salpa)/u }
+
+      for (const owner of [
+        'doran-martell',
+        'arianne-martell',
+        'gerold-dayne',
+      ]) {
+        const card = said(owner, 'myrcella-baratheon', ch(271))
+
+        expect(card, owner).toBeDefined()
+        expect(card, owner).not.toMatch(home[locale])
+        expect(card, owner).not.toMatch(deathWords[locale])
+      }
+    })
+
+    it('tells the poisoned kiss only in the show', () => {
+      const poison = { en: /\bpoison/u, it: /avvelenat/u }
+
+      expect(said('doran-martell', 'myrcella-baratheon', ep(50))).toMatch(
+        poison[locale],
+      )
+      expect(said('ellaria-sand', 'myrcella-baratheon', ep(50))).toMatch(
+        poison[locale],
+      )
+      expect(people('ellaria-sand', ch(271))).not.toContain(
+        'myrcella-baratheon',
+      )
+    })
+
+    it('calls Cersei the king’s mother in the show and queen regent in the books', () => {
+      const regent = locale === 'it' ? 'Regina reggente' : 'Queen regent'
+      const mother = locale === 'it' ? 'Madre del re' : 'King’s mother'
+      const type = (bookmark: Bookmark): string | undefined =>
+        wordsOf(['bronn', 'cersei-lannister'], bookmark, locale)?.type
+
+      expect(type(ep(42))).toBe(mother)
+      expect(type(ch(242))).toBe(regent)
+      expect(said('nymeria-sand', 'cersei-lannister', ch(228))).not.toMatch(
+        locale === 'it' ? /reggente/u : /\bregent\b/u,
+      )
+    })
+
+    it('marries Bronn to Lollys in the books at 242, not before', () => {
+      const wife = locale === 'it' ? 'Moglie' : 'Wife'
+      const type = (bookmark: Bookmark): string | undefined =>
+        wordsOf(['bronn', 'lollys-stokeworth'], bookmark, locale)?.type
+
+      expect(type(ch(241))).not.toBe(wife)
+      expect(type(ch(242))).toBe(wife)
+      expect(people('bronn', ep(archive.series.episodeCeiling))).not.toContain(
+        'lollys-stokeworth',
+      )
     })
   },
 )
