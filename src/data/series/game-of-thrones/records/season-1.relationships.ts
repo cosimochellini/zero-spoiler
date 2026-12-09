@@ -27741,7 +27741,8 @@ const dorne5 = {
  * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
  * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
  * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
- * 271: 50; 252, which no episode adapts, takes 241's 43). Jon's command,
+ * 271: 50; 252, which episode 42 also lists, is ordered
+ * with 241 at 43). Jon's command,
  * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
  * Dragons' in the books, so no book card tells them.
  */
@@ -28246,8 +28247,8 @@ const wall5 = {
     character: 'dareon',
     type: { en: 'Deserter', it: 'Disertore' },
     summary: {
-      en: 'The singer who deserted the Watch in Braavos. He is found dead in a canal there, his throat cut.',
-      it: 'Il cantore che a Braavos ha disertato i Guardiani. Viene trovato morto in un canale della città, con la gola tagliata.',
+      en: 'The singer who deserted the Watch in Braavos. He dies there, his throat cut.',
+      it: 'Il cantore che a Braavos ha disertato i Guardiani. Lì muore, con la gola tagliata.',
     },
   },
   smAemon261: {

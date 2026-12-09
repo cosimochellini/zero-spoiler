@@ -1668,7 +1668,8 @@ const dorne = {
  * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
  * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
  * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
- * 271: 50; 252, which no episode adapts, takes 241's 43). Jon's command,
+ * 271: 50; 252, which episode 42 also lists, is ordered
+ * with 241 at 43). Jon's command,
  * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
  * Dragons' in the books, so no book card tells them.
  */
@@ -1867,7 +1868,7 @@ const wall = {
     character: 'jon-snow',
     type: { en: 'Lord Commander', it: 'Lord Comandante' },
     summary: {
-      en: 'The steward chosen Lord Commander on Aemon’s vote. At Castle Black his own brothers stab Jon and leave him in the snow.',
+      en: 'The steward chosen Lord Commander on Aemon’s vote. At Castle Black Jon’s own brothers stab him and leave him in the snow.',
       it: 'L’attendente eletto Lord Comandante con il voto di Aemon. A Castello Nero i confratelli pugnalano Jon e lo lasciano nella neve.',
     },
   },

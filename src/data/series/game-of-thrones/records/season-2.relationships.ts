@@ -7704,7 +7704,8 @@ const dorne5 = {
  * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
  * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
  * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
- * 271: 50; 252, which no episode adapts, takes 241's 43). Jon's command,
+ * 271: 50; 252, which episode 42 also lists, is ordered
+ * with 241 at 43). Jon's command,
  * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
  * Dragons' in the books, so no book card tells them.
  */
@@ -7857,8 +7858,8 @@ const wall5 = {
     character: 'brienne-of-tarth',
     type: { en: 'Renly’s avenger', it: 'Vendicatrice di Renly' },
     summary: {
-      en: 'Renly’s former guard, who finds him wounded after the battle. Brienne names him Renly’s killer and swings her sword.',
-      it: 'L’ex guardia di Renly, che lo trova ferito dopo la battaglia. Brienne lo accusa della morte di Renly e cala la spada.',
+      en: 'Renly’s former guard, who finds Stannis wounded after the battle. Brienne names him Renly’s killer and swings her sword.',
+      it: 'L’ex guardia di Renly, che trova Stannis ferito dopo la battaglia. Brienne lo accusa della morte di Renly e cala la spada.',
     },
   },
   selShireen42: {
@@ -8132,8 +8133,8 @@ const wall5 = {
     character: 'shireen-baratheon',
     type: { en: 'Friend', it: 'Amica' },
     summary: {
-      en: 'The king’s daughter, who taught him to read. Before he leaves the camp he gives her a wooden stag he carved. Once Davos is gone, Shireen is burned at the stake.',
-      it: 'La figlia del re, che gli ha insegnato a leggere. Prima di lasciare il campo, le regala un cervo di legno intagliato da lui. Dopo la partenza di Davos, Shireen viene bruciata sul rogo.',
+      en: 'The king’s daughter, who taught Davos to read. Before he leaves the camp he gives her a wooden stag he carved. Once Davos is gone, Shireen is burned at the stake.',
+      it: 'La figlia del re, che ha insegnato a leggere a Davos. Prima di lasciare il campo, le regala un cervo di legno intagliato da lui. Dopo la partenza di Davos, Shireen viene bruciata sul rogo.',
     },
   },
   daStannis49: {
@@ -8279,8 +8280,8 @@ const wall5 = {
     character: 'dareon',
     type: { en: 'Deserter', it: 'Disertore' },
     summary: {
-      en: 'The singer who deserted them in Braavos. He is found dead in a canal there, his throat cut.',
-      it: 'Il cantore che a Braavos li ha abbandonati. Viene trovato morto in un canale della città, con la gola tagliata.',
+      en: 'The singer who deserted them in Braavos. He dies there, his throat cut.',
+      it: 'Il cantore che a Braavos li ha abbandonati. Lì muore, con la gola tagliata.',
     },
   },
   giAemon261: {
