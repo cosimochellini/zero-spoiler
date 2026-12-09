@@ -1435,7 +1435,7 @@ export const season2Chronicles = {
       [44, 254],
       { it: 'Il peso del regno', en: 'The burden of rule' },
       {
-        it: 'Di ritorno da una cavalcata e da un picnic, Margaery e il suo seguito incontrano la lettiga di [[cersei-lannister|Cersei]], che rientra dal Grande Tempio di Baelor. Margaery dice a Cersei che la regina madre dovrebbe condividere una parte del peso del governo del regno. Cersei ride di lei, tanto più quando Margaery dice che nelle sue cavalcate è sempre ben protetta dal fratello [[loras-tyrell|Loras]].',
+        it: 'Di ritorno da una cavalcata e da un picnic, Margaery e il suo seguito incontrano la lettiga di [[cersei-lannister|Cersei]], che rientra dal Grande Tempio di Baelor. Margaery dice a Cersei che Cersei dovrebbe condividere una parte del peso del governo del regno. Cersei ride di lei, tanto più quando Margaery dice che nelle sue cavalcate è sempre ben protetta dal fratello [[loras-tyrell|Loras]].',
         en: 'Coming back from a ride and a picnic, Margaery and her party meet the litter of [[cersei-lannister|Cersei]], who is returning from the Great Sept. Margaery tells Cersei that Cersei should share some of the burden of ruling the realm. Cersei laughs at her, all the more when Margaery says that on her rides she is always well protected by her brother [[loras-tyrell|Loras]].',
       },
     ),
@@ -1999,8 +1999,8 @@ export const season2Chronicles = {
       [41, 229],
       { it: 'La notte della latrina', en: 'The night of the privy' },
       {
-        it: 'Ser Osmund è tra i cavalieri che svegliano [[cersei-lannister|Cersei]] con la notizia che il padre, [[tywin-lannister|lord Tywin]], è stato assassinato. Le dice che le guardie erano al loro posto, ma che dietro un focolare della Torre del Primo Cavaliere è stato trovato un passaggio segreto, e che [[jaime-lannister|Jaime]] vi è entrato a perlustrarlo. Osmund accompagna Cersei alla torre. Lì lei ordina a Osmund e ai suoi due fratelli di far sparire la ragazza morta trovata nel letto del padre, [[shae|Shae]], perché nessuno ne senta mai parlare.',
-        en: 'Ser Osmund is among the knights who wake [[cersei-lannister|Cersei]] with the news that her father [[tywin-lannister|Lord Tywin]] has been murdered. He tells Cersei that the guards were at their posts, but that a secret passage has been found behind a hearth in the Tower of the Hand, and that [[jaime-lannister|Jaime]] has gone in to search it. Osmund escorts Cersei to the tower. There she orders Osmund and his two brothers to get rid of the dead girl found in her father’s bed, [[shae|Shae]], so that no one ever hears of her.',
+        it: 'Ser Osmund è tra i cavalieri che svegliano [[cersei-lannister|Cersei]] con la notizia che il padre, [[tywin-lannister|lord Tywin]], è stato assassinato. Le dice che le guardie erano al loro posto, ma che dietro un focolare della Torre del Primo Cavaliere è stato trovato un passaggio segreto, e che [[jaime-lannister|Jaime]] vi è entrato a perlustrarlo. Osmund accompagna Cersei alla torre. Lì lei ordina a Osmund e ai suoi due fratelli di far sparire la ragazza morta trovata nel letto di lord Tywin, [[shae|Shae]], perché nessuno ne senta mai parlare.',
+        en: 'Ser Osmund is among the knights who wake [[cersei-lannister|Cersei]] with the news that her father [[tywin-lannister|Lord Tywin]] has been murdered. He tells Cersei that the guards were at their posts, but that a secret passage has been found behind a hearth in the Tower of the Hand, and that [[jaime-lannister|Jaime]] has gone in to search it. Osmund escorts Cersei to the tower. There she orders Osmund and his two brothers to get rid of the dead girl found in Lord Tywin’s bed, [[shae|Shae]], so that no one ever hears of her.',
       },
     ),
     inBooks(

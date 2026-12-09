@@ -1116,7 +1116,7 @@ export const season3Chronicles = {
       [41, 233],
       { it: 'La moneta dei re giardinieri', en: 'The Gardener coin' },
       {
-        it: 'Qyburn porta a [[cersei-lannister|Cersei]] una moneta d’oro dei tempi dei re giardinieri dell’Altopiano, trovata nella cella dove dormiva il sottocarceriere, e Cersei torna a sospettare dei Tyrell. Poi Qyburn chiede di poter lavorare sul morente [[gregor-clegane|Gregor Clegane]], nelle celle nere: dice di sapere sulla morte più di qualunque arcimaestro della Cittadella. Cersei acconsente, ma gli dice di portarle la testa di Gregor quando Gregor sarà morto, perché il padre l’ha promessa a Dorne.',
+        it: 'Qyburn porta a [[cersei-lannister|Cersei]] una moneta d’oro dei tempi dei re giardinieri dell’Altopiano, trovata nella cella dove dormiva il sottocarceriere, e Cersei torna a sospettare dei Tyrell. Poi Qyburn chiede di poter lavorare sul morente [[gregor-clegane|Gregor Clegane]], nelle celle nere: dice di sapere sulla morte più di qualunque arcimaestro della Cittadella. Cersei acconsente, ma gli dice di portarle la testa di Gregor quando Gregor sarà morto, perché il padre di Cersei l’ha promessa a Dorne.',
         en: 'Qyburn brings [[cersei-lannister|Cersei]] a gold coin from the days of the Gardener Kings of the Reach, found in the undergaoler’s sleeping cell, and Cersei again suspects the Tyrells. Then Qyburn asks leave to work on the dying [[gregor-clegane|Gregor Clegane]] in the black cells: he claims to know more of death than any archmaester of the Citadel. Cersei agrees, but tells him to bring her Gregor’s head when Gregor dies, for her father promised it to Dorne.',
       },
     ),
