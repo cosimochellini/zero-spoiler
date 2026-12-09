@@ -42182,6 +42182,26 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=22151",
       "contentSha256": "2254c11efa0d5497f469cc0dfc477d621e94feb4b88c5f83a30c22dd7ef12a51"
     },
+    "got-en-House_Mallister-749094.json": {
+      "locale": "en",
+      "title": "House Mallister",
+      "revision": 749094,
+      "revisionDate": "2026-10-16T17:40:38Z",
+      "url": "https://gameofthrones.fandom.com/wiki/House_Mallister",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=749094",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=749094",
+      "contentSha256": "d5d1e9f2c0df7c4ebec0dff61e2a8ca95cb90969b45d98eb00ea4d812f70f189"
+    },
+    "got-en-Mutiny_at_Castle_Black-729863.json": {
+      "locale": "en",
+      "title": "Mutiny at Castle Black",
+      "revision": 729863,
+      "revisionDate": "2026-02-14T20:42:52Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Mutiny_at_Castle_Black",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=729863",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=729863",
+      "contentSha256": "82666f71fea866a1aadceb4c40c381638df8022bae05468ae4011d47e7f56c9f"
+    },
     "got-en-House_Stark-744731.json": {
       "locale": "en",
       "title": "House Stark",
