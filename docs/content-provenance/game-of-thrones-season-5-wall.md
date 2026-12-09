@@ -57,8 +57,8 @@ pending or owner checks, the rest omitted.
 ## Filed
 
 Gates as episode / site chapter. A `source` record gives the other number only
-to order it. Every new record shows the placeholder bust until the drawing child
-(#1853), and is `pending` → #1861 in the relationship registry.
+to order it. Every new record is drawn by #1853 (see "Drawings (#1853)"), and is
+`pending` → #1861 in the relationship registry.
 
 | Record                        | Show                                                                                                                                                                             | Books                                                                                                                                                                                 |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -152,6 +152,44 @@ Checked, not stepped (filed before, or no field changes inside the stage):
 - Eddison Tollett, Bowen Marsh (show gate 41, filed before), Othell Yarwyck: no
   field changes inside the stage.
 - Melisandre's return to Castle Black (50) changes no field.
+
+## Drawings (#1853)
+
+First drawings: Olly's and Denys Mallister's in `art/wall.ts`, the four of Sam's
+road to Oldtown in `art/oldtown.ts`.
+
+- Olly (show only, 43): a round shield stood on its rim with a practice sword
+  beside it, for the sword-and-shield drills in the yard in "The Wars To Come"
+  (41).
+- Denys Mallister (show only, 42): the white eagle displayed on indigo of House
+  Mallister, on a heater shield; the show gives him no object of his own.
+- Xhondo (books only, 252): his feather cloak of black and scarlet, hung by its
+  collar, open down the front, its hem of feather tips (Samwell III).
+- Pate (books only, 226): the bag of silver stags tied shut, with the gold
+  dragon beside it; he opens dead, so it is what he left (the prologue).
+- Marwyn (books only, 271): the black glass candle burning with its steady pale
+  flame, a sheet on the floor by it (Samwell V).
+- Alleras (books only, 271): his goldenheart longbow, with an arrow on the
+  ground (the prologue, before his gate).
+
+Stages:
+
+- Xhondo (books only, 261, ordered by 47): the same cloak ruined, two long
+  feathers gone from the hem and lying under it (Samwell IV).
+
+The mutiny in "Mother's Mercy" (50), the show's alone, ordered by Jon XIII
+(341):
+
+- Olly: the same shield and sword with a dagger struck into the rim.
+- Alliser Thorne: the same dummy with a dagger struck into its side, before his
+  hanging at 53; the books' Alliser is away from Castle Black at the mutiny.
+
+No other stage: Jon's death (50 / 341), Stannis's (50), Selyse's (50), Shireen's
+(49), Aemon's (47 / 261), Dareon's (260), Janos Slynt's (43 / 279) and Mance's
+burning (41 / 282) are already drawn, as are Othell's and Bowen's mutiny
+daggers. Jon's command (42 / 223), Sam's and Gilly's road and Sam at the
+Citadel, Aemon's voyage, Dareon's desertion, Tormund's release (a state of the
+body) and every other role step leave the drawings as they are.
 
 ## Pending or owner check
 

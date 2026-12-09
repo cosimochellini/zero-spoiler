@@ -1136,9 +1136,90 @@ const BRIGANTINE: Stroke[] = [
 ]
 
 /**
+ * A round wooden shield stood on its rim, in 3/4: its planks, the boss, and
+ * the rim's thickness on the far side, hatched where it turns away.
+ */
+const ROUND_SHIELD: Stroke[] = [
+  { d: ellipse(64, 104, 38, 46) },
+  {
+    d: 'M64 58 A38 46 0 0 1 64 150 M64 58 Q108 60 108 104 Q108 146 68 150',
+    role: 'soft',
+  },
+  { d: circle(64, 104, 7) },
+  { d: 'M48 63 V145 M80 63 V145 M64 58 V97 M64 111 V150', role: 'soft' },
+  {
+    d: 'M103 84 l4 -3 M105 100 l4 -3 M104 116 l4 -3 M100 132 l4 -3',
+    role: 'ambient',
+  },
+]
+/**
+ * Olly: a round shield stood on its rim with a practice sword leaning
+ * beside it, for the boy Jon drills with sword and shield in the yard of
+ * Castle Black in "The Wars To Come" (episode 41), who has little
+ * experience with either (Game of Thrones Wiki, Olly, GOT501). He is named
+ * when Jon sends him for his sword in "High Sparrow" (episode 43). The
+ * shield's planks and boss and the wooden blade are drawn by eye. The
+ * accent is the sword's grip, as on Grenn's; the record is the show's.
+ */
+const OLLY_SHIELD: Stroke[] = [
+  ...ROUND_SHIELD,
+  ...moved(
+    PRACTICE_SWORD,
+    'translate(120 152) rotate(14) scale(0.78) translate(-80 -150)',
+  ),
+  { d: 'M16 152 H150', role: 'ambient', dashed: true },
+  shadow(84, 158, 56),
+]
+
+/**
+ * A dagger struck slanting into the shield's top rim, drawn longer than
+ * the mutiny's other daggers so that the blade reads at tile size: the
+ * blade with its ridge, the guard, the grip and the pommel. The accent is
+ * the blade and guard.
+ */
+const OLLY_DAGGER: Stroke[] = [
+  {
+    d: 'M-3 0 V-26 H3 V0 M-10 -26 H10 V-30 H-10 Z',
+    role: 'accent',
+    transform: 'translate(84 58) rotate(22)',
+  },
+  { d: 'M0 -2 V-24', role: 'soft', transform: 'translate(84 58) rotate(22)' },
+  {
+    d: `M-2.5 -30 V-42 H2.5 V-30 ${circle(0, -45, 3)}`,
+    transform: 'translate(84 58) rotate(22)',
+  },
+]
+
+/**
+ * Denys Mallister: the arms of his house, a white eagle displayed on an
+ * indigo field, on a heater shield, for the Commander of the Shadow Tower
+ * at the choosing in "The House of Black and White" (episode 42). The show
+ * gives him no object of his own, so his house's sigil stands in (Game of
+ * Thrones Wiki, House Mallister: "A white eagle with red talons and tongue
+ * on an indigo field"; its banner is seen at the Hand's tourney, episode
+ * 4). The eagle's head is in profile and has no eye. The shield's
+ * far edge is hatched; the accent is the eagle. The record is the show's.
+ */
+const MALLISTER_SHIELD: Stroke[] = [
+  { d: 'M40 40 H120 V80 Q120 126 80 150 Q40 126 40 80 Z' },
+  { d: 'M120 40 L126 44 V82 Q124 128 84 154', role: 'soft' },
+  {
+    d: 'M76 76 Q74 64 80 60 Q86 58 88 63 L95 65 L88 68 Q86 72 85 76 Q100 66 112 50 L111 62 L116 64 L109 71 L113 75 L104 81 L106 85 L90 88 Q92 98 88 106 L96 122 L86 118 L80 124 L74 118 L64 122 L72 106 Q68 98 70 88 L54 85 L56 81 L47 75 L51 71 L44 64 L49 62 L48 50 Q60 66 76 76 Z',
+    role: 'accent',
+  },
+  { d: 'M71 106 L66 110 M89 106 L94 110', role: 'soft' },
+  {
+    d: 'M121 60 l4 -2 M121 80 l4 -2 M118 104 l4 -2 M110 124 l4 -2 M98 140 l4 -2',
+    role: 'ambient',
+  },
+  shadow(82, 162, 34),
+]
+
+/**
  * The first season's Night's Watch (#1052), the second season's rangers
- * (#1474), the third season's brothers of Chett's plot (#1646) and the
- * fourth stage's Karl Tanner and Cotter Pyke (#1760), keyed by record id.
+ * (#1474), the third season's brothers of Chett's plot (#1646), the
+ * fourth stage's Karl Tanner and Cotter Pyke (#1760) and the fifth stage's
+ * Olly and Denys Mallister (#1853), keyed by record id.
  */
 export const WALL_DRAWINGS = {
   'jeor-mormont': BEAR,
@@ -1176,6 +1257,8 @@ export const WALL_DRAWINGS = {
   'clubfoot-karl': KARL_BOOTS,
   'karl-tanner': KARL_CUP,
   'cotter-pyke': BRIGANTINE,
+  'olly': OLLY_SHIELD,
+  'denys-mallister': MALLISTER_SHIELD,
 } satisfies Drawings
 
 /** The Night's Watch drawn again later in the story. */
@@ -1216,6 +1299,23 @@ export const wallRedrawn: Redrawings = {
     },
   ],
   'alliser-thorne': [
+    // The same dummy with a dagger struck into its side, the accent moved
+    // to the dagger: he leads the mutineers and stabs Jon himself, "For the
+    // Watch", in "Mother's Mercy" (episode 50; Game of Thrones Wiki, Mutiny
+    // at Castle Black). The show's alone: the books' Alliser is away on
+    // Jon's errand at the mutiny (the same page), so Jon XIII of A Dance
+    // with Dragons (chapter 341), which the episode adapts for the mutiny,
+    // only orders it, as it orders his role step and Othell's dagger.
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        ...softened(DUMMY_BODY),
+        ...moved(MUTINY_DAGGER, 'translate(-54.5 29) rotate(-90 118.5 59)'),
+        shadow(80, 154, 30),
+      ],
+    },
     // The dummy knocked over on the ground, the sword still struck into it:
     // Jon hangs him for the mutiny in "Oathbreaker" (episode 53). The
     // show's alone: the books leave him alive, so chapter 344, their last,
@@ -1338,6 +1438,19 @@ export const wallRedrawn: Redrawings = {
           role: 'ambient',
         },
       ],
+    },
+  ],
+  'olly': [
+    // The same shield and sword with a dagger struck slanting into the
+    // shield's rim, the accent moved to the dagger: he lures Jon out with
+    // word of his uncle and is the last of the mutineers to stab him, "For
+    // the Watch", in "Mother's Mercy" (episode 50; Game of Thrones Wiki,
+    // Olly, GOT510). The record is the show's; Jon XIII (chapter 341),
+    // which the episode adapts for the mutiny, only orders it.
+    {
+      episode: 50,
+      chapter: 341,
+      value: [...softened(OLLY_SHIELD), ...OLLY_DAGGER],
     },
   ],
   'othell-yarwyck': [
