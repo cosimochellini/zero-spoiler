@@ -174,9 +174,12 @@ Entries without `source` are episode↔chapter anchors: run
 
 Evidence is data, not prose files. `docs/content-provenance/sources.json` pins
 every wiki revision read: add entries, never rewrite earlier ones. Its keys are
-sorted, so two branches that pin different pages touch different lines and
-GitHub merges them; `scripts/provenance-pin.test.mjs` fails on a key out of
-order.
+sorted, and `scripts/provenance-pin.test.mjs` fails on a key out of order. Two
+branches whose pins land far apart in that order touch different lines, and
+GitHub merges them. Two pins that land between the same neighbours, or the same
+page pinned at two revisions, still conflict: keep main's `sources.json` and
+rerun `npm run provenance:pin` for the branch's pages, or keep both sides'
+entries, each at its sorted place.
 
 `npm run provenance:pin -- --series <slug> "Title" ["Title" …]` does the adding.
 A title already pinned from that wiki, or one that redirects to a pinned page,
@@ -235,8 +238,9 @@ revision, under that title when the URL names a page; a language path such as
 `/it/wiki/` stays a plain URL, as Italian Wikipedia does.
 `npm run provenance:pin` pins only a page's latest revision, or keeps one
 already pinned, so an older revision you read needs its `sources.json` entry
-added by hand in the same shape; cite the pinned revision instead only if you
-read that one.
+added by hand in the same shape, at its key's sorted place, since the test fails
+on a key out of order; cite the pinned revision instead only if you read that
+one.
 
 The wiki is read for facts only; no passages, dialogue, frames or scans enter
 the repository. A decision the data cannot show, such as a gate delayed behind

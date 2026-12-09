@@ -173,6 +173,23 @@ describe('key and URL forms', () => {
     )
   })
 
+  it('reuses the lowest key between equally plain ones, as the file is sorted', () => {
+    const episode = sourceOf(OP, page('Episode 621', 1))
+    const written = JSON.parse(
+      manifestText(
+        {},
+        {
+          'issue820-en-Episode_621.json': episode,
+          'issue815-en-Episode_621.json': episode,
+        },
+      ),
+    ).sources
+
+    expect(pinnedTitles(written, OP, '').get('Episode 621')).toBe(
+      'issue815-en-Episode_621.json',
+    )
+  })
+
   it('builds an entry whose hash is over the wikitext', () => {
     const answer = page('Episode 3 (2011)', 416_001)
     expect(sourceOf(HXH, answer)).toStrictEqual({
