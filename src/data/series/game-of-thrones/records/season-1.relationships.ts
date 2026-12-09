@@ -27194,7 +27194,7 @@ const braavos5 = {
     character: 'jaqen-hghar',
     type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
     summary: {
-      en: 'Jaqen tells her that Meryn’s life was not hers to take, drinks poison and collapses. Then she sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body she finds her own, and loses her sight.',
+      en: 'Jaqen tells her that Meryn’s life was not hers to take, drinks poison and collapses. Then Arya sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body Arya finds her own, and loses her sight.',
       it: 'Jaqen le dice che la vita di Meryn non spettava a lei, beve un veleno e crolla a terra. Poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra trova il proprio, e perde la vista.',
     },
   },
@@ -27218,7 +27218,7 @@ const braavos5 = {
     character: 'meryn-trant',
     type: { en: 'Man she kills', it: 'Uomo che uccide' },
     summary: {
-      en: 'A name on her list. Wearing the face of the sick girl she gave the temple’s water, she waits for Meryn in the brothel, then shows her own face, names Syrio and cuts Meryn’s throat.',
+      en: 'A name on her list. Wearing the face of the sick girl who drank the temple’s water, Arya waits for Meryn in the brothel, then shows her own face, names Syrio and cuts Meryn’s throat.',
       it: 'Un nome della lista di Arya. Con il volto della ragazzina malata a cui ha dato l’acqua del tempio, Arya aspetta Meryn nel bordello, poi mostra il proprio volto, nomina Syrio e taglia la gola a Meryn.',
     },
   },
@@ -27226,8 +27226,8 @@ const braavos5 = {
     character: 'syrio-forel',
     type: { en: 'Teacher', it: 'Maestro' },
     summary: {
-      en: 'Her dance master. Before she kills Meryn Trant, she reminds Meryn that he killed Syrio.',
-      it: 'Il maestro di danza di Arya. Prima di uccidere Meryn Trant, Arya rinfaccia a Meryn la morte di Syrio.',
+      en: 'Her sword master. Before she kills Meryn Trant, Arya reminds Meryn that he killed Syrio.',
+      it: 'Il maestro di spada di Arya. Prima di uccidere Meryn Trant, Arya rinfaccia a Meryn la morte di Syrio.',
     },
   },
   // Arya Stark, the books: Arya I (232), Arya II (248) and Cat of the
@@ -27268,7 +27268,7 @@ const braavos5 = {
     character: 'jaqen-hghar',
     type: { en: 'Helper', it: 'Alleato' },
     summary: {
-      en: 'The man who gave her the coin. When she asks the old priest how to change her face as Jaqen did, the priest says he does not know the name, and says it takes years of prayer and study.',
+      en: 'The man who gave her the coin. When she asks the old priest how to change her face as Jaqen did, the priest says that name is unknown to him, and says it takes years of prayer and study.',
       it: 'L’uomo che le ha dato la moneta. Quando Arya chiede al vecchio sacerdote come cambiare volto come faceva Jaqen, il sacerdote dice di non conoscere quel nome, e che servono anni di preghiera e di studio.',
     },
   },
@@ -27276,8 +27276,8 @@ const braavos5 = {
     character: 'dareon',
     type: { en: 'Deserter she kills', it: 'Disertore che uccide' },
     summary: {
-      en: 'A black brother who has deserted, singing in Braavos. At the black moon she tells the old priest that Dareon’s throat has been cut, and that Arya of House Stark killed him.',
-      it: 'Un confratello dei Guardiani della notte che ha disertato e canta a Braavos. Alla luna nera Arya dice al vecchio sacerdote che Dareon è morto con la gola tagliata, e che a ucciderlo è stata Arya della Casa Stark.',
+      en: 'A black brother who has deserted, singing in Braavos. At the black moon she tells the old priest that Dareon’s throat has been cut, and that Arya of House Stark killed Dareon.',
+      it: 'Un confratello dei Guardiani della notte che ha disertato e canta a Braavos. Alla luna nera Arya dice al vecchio sacerdote che Dareon è morto con la gola tagliata, e che a uccidere Dareon è stata Arya della Casa Stark.',
     },
   },
   aryBrusco260: {
@@ -27342,7 +27342,7 @@ const braavos5 = {
     character: 'arya-stark',
     type: { en: 'Pupil', it: 'Allieva' },
     summary: {
-      en: 'She kills Meryn Trant, a life that was not hers to take. Jaqen drinks poison and collapses, then she sees his face on a girl of the temple. Under the faces on the fallen body she finds her own, and loses her sight.',
+      en: 'She kills Meryn Trant, a life that was not hers to take. Jaqen drinks poison and collapses, then Arya sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body Arya finds her own, and loses her sight.',
       it: 'Uccide Meryn Trant, una vita che non spettava a lei. Jaqen beve un veleno e crolla a terra, poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra trova il proprio, e perde la vista.',
     },
   },
@@ -27385,8 +27385,8 @@ const braavos5 = {
     character: 'syrio-forel',
     type: { en: 'Enemy', it: 'Nemico' },
     summary: {
-      en: 'Arya’s dance master, who stood in Meryn’s way with a wooden sword. Before she kills Meryn, Arya reminds Meryn that he killed Syrio.',
-      it: 'Il maestro di danza di Arya, che ha sbarrato la strada a Meryn con una spada di legno. Prima di uccidere Meryn, Arya rinfaccia a Meryn la morte di Syrio.',
+      en: 'Arya’s sword master, who stood in Meryn’s way with a wooden sword. Before she kills Meryn, Arya reminds Meryn that he killed Syrio.',
+      it: 'Il maestro di spada di Arya, che ha sbarrato la strada a Meryn con una spada di legno. Prima di uccidere Meryn, Arya rinfaccia a Meryn la morte di Syrio.',
     },
   },
   merMace50: {
