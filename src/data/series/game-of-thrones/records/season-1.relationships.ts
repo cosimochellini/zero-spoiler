@@ -26410,7 +26410,7 @@ const winterfell5 = {
     type: { en: 'Singer', it: 'Cantore' },
     summary: {
       en: 'The singer whose confession she backed. She tells her cousin, on Petyr’s word, that Marillion is dead.',
-      it: 'Il cantore di cui ha confermato la confessione. Al cugino dice, sulla parola di Petyr, che Marillion è morto.',
+      it: 'Il cantore di cui ha confermato la confessione. Sansa dice a Robin, sulla parola di Petyr, che Marillion è morto.',
     },
   },
   sanPetyr267: {
@@ -26426,7 +26426,7 @@ const winterfell5 = {
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
       en: 'Her young cousin, whom she coaxes out of bed for the descent to the Gates of the Moon and carries across a gorge while he shakes.',
-      it: 'Il cugino piccolo, che convince ad alzarsi per la discesa verso le Porte della Luna e porta in braccio attraverso una gola mentre trema.',
+      it: 'Il cugino piccolo, che convince ad alzarsi per la discesa verso le Porte della Luna e porta in braccio attraverso una gola mentre Robin trema.',
     },
   },
   sanMya267: {
@@ -27119,7 +27119,7 @@ const winterfell5 = {
   },
   yohPetyr41: {
     character: 'petyr-baelish',
-    type: { en: 'Questioned', it: 'Interrogato' },
+    type: { en: 'Lord Protector', it: 'Lord Protettore' },
     summary: {
       en: 'Lysa’s widower, who leaves Robin with Yohn. Petyr tells Yohn that Sansa is going with Petyr to the Fingers.',
       it: 'Il vedovo di Lysa, che affida Robin a Yohn. Petyr dice a Yohn che Sansa andrà con Petyr alle Dita.',
@@ -39378,7 +39378,7 @@ export const season1Relationships = {
         winterfell5.petCersei44,
         winterfell5.petStannis44,
         winterfell5.petRamsay43,
-        winterfell5.petRoose43,
+        winterfell5.petRoose46,
       ],
     },
     {

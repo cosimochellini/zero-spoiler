@@ -7463,8 +7463,8 @@ const winterfell5 = {
     character: 'podrick-payne',
     type: { en: 'Squire', it: 'Scudiero' },
     summary: {
-      en: 'Her squire, who reminds her of her oath to Jaime. She tells Pod she wants no one following her, and that he is safe now to go his own way.',
-      it: 'Il suo scudiero, che le ricorda il giuramento fatto a Jaime. Lei risponde a Pod che non vuole nessuno al seguito, e che ora può andarsene per la sua strada.',
+      en: 'Her squire, who reminds her of her oath to Jaime. She tells Pod she wants no one following her, and that Pod is safe now to go his own way.',
+      it: 'Il suo scudiero, che le ricorda il giuramento fatto a Jaime. Lei risponde a Pod che non vuole nessuno al seguito, e che ora Pod può andarsene per la sua strada.',
     },
   },
   briSansa42: {

@@ -825,7 +825,7 @@ const winterfell = {
     character: 'petyr-baelish',
     type: { en: 'Lord he serves', it: 'Signore che serve' },
     summary: {
-      en: 'The Lord Protector he serves. At the parley with the Lords Declarant, Lothor stands at the door of Petyr’s solar and reaches for his sword when Ser Lyn draws his own.',
+      en: 'The Lord Protector he serves. At the parley with the Lords Declarant, Lothor stands at the door of Petyr’s solar and reaches for Lothor’s sword when Ser Lyn draws his own.',
       it: 'Il Lord Protettore che serve. Al colloquio con i lord dichiaranti Lothor sta alla porta delle stanze di Petyr e mette mano alla spada quando ser Lyn sguaina la sua.',
     },
   },

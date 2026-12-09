@@ -13130,6 +13130,12 @@ describe.each(LOCALES)(
       expect(said('roose-bolton', 'petyr-baelish', ep(45))).toMatch(
         { en: /who brought Sansa/u, it: /che ha portato Sansa/u }[locale],
       )
+      expect(said('petyr-baelish', 'roose-bolton', ep(43))).toMatch(
+        { en: /who doubts/u, it: /che dubita/u }[locale],
+      )
+      expect(said('petyr-baelish', 'roose-bolton', ep(45))).toMatch(
+        { en: /who doubted/u, it: /che ha dubitato/u }[locale],
+      )
       expect(said('petyr-baelish', 'roose-bolton', ep(46))).toMatch(
         { en: /who doubted/u, it: /che ha dubitato/u }[locale],
       )
