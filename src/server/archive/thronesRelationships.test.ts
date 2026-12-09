@@ -703,7 +703,33 @@ const STAGE_4_EARLY: Record<string, string> = {}
  * gives a stage-5 snapshot. Each child fills its own row's `owners`.
  */
 const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
-  { group: 'King’s Landing', issue: '#1858', owners: [] },
+  {
+    group: 'King’s Landing',
+    issue: '#1858',
+    owners: [
+      'high-sparrow',
+      'osney-kettleblack',
+      'aurane-waters',
+      'orton-merryweather',
+      'harys-swyft',
+      'gyles-rosby',
+      'falyse-stokeworth',
+      'balman-byrch',
+      'blue-bard',
+      'cersei-lannister',
+      'tommen-baratheon',
+      'margaery-tyrell',
+      'loras-tyrell',
+      'lancel-lannister',
+      'kevan-lannister',
+      'qyburn',
+      'pycelle',
+      'mace-tyrell',
+      'olenna-tyrell',
+      'osmund-kettleblack',
+      'taena-merryweather',
+    ],
+  },
   { group: 'Dorne', issue: '#1859', owners: [] },
   { group: 'Braavos', issue: '#1860', owners: [] },
   { group: 'The Wall', issue: '#1861', owners: [] },
@@ -1614,9 +1640,9 @@ describe.each(LOCALES)(
       expect(people('sandor-clegane', ch(31))).toContain('gregor-clegane')
     })
 
-    it('keeps Cersei’s and Lancel’s affair to the show', () => {
-      const ceiling = ch(archive.series.chapterCeiling)
-
+    // The books give the two cards on each other only at Tywin's funeral,
+    // Cersei II (233), in stage 5 (#1858).
+    it('keeps Cersei’s and Lancel’s affair to the show until chapter 233', () => {
       expect(people('cersei-lannister', ep(9))).not.toContain(
         'lancel-lannister',
       )
@@ -1625,12 +1651,18 @@ describe.each(LOCALES)(
         'cersei-lannister',
       )
       expect(people('lancel-lannister', ep(10))).toContain('cersei-lannister')
-      expect(people('cersei-lannister', ceiling)).not.toContain(
-        'lancel-lannister',
-      )
-      expect(people('lancel-lannister', ceiling)).not.toContain(
-        'cersei-lannister',
-      )
+
+      for (const chapter of [73, 232]) {
+        expect(people('cersei-lannister', ch(chapter))).not.toContain(
+          'lancel-lannister',
+        )
+        expect(people('lancel-lannister', ch(chapter))).not.toContain(
+          'cersei-lannister',
+        )
+      }
+
+      expect(people('cersei-lannister', ch(233))).toContain('lancel-lannister')
+      expect(people('lancel-lannister', ch(233))).toContain('cersei-lannister')
     })
 
     it('has Robb kill Wallen in the show and Grey Wind in the books', () => {
@@ -9496,6 +9528,1721 @@ describe.each(LOCALES)(
       expect(
         said('shireen-baratheon', 'stannis-baratheon', ep(40)),
       ).not.toMatch(cell[locale])
+    })
+  },
+)
+
+// King's Landing (#1858), stage 5: the High Sparrow and the court around
+// Cersei through season 5 (episodes 41–50) and A Feast for Crows (chapters
+// 226–271). Every row is pinned by hand, each checked one number before
+// and at its pin.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 King’s Landing revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const heldWords = {
+      en: /\b(?:held|holds|cell|prisoner|taken|scourge\w*|seized)\b/u,
+      it: /(?:prigionier|cella|arrestat|imprigionat|rinchius|frust)/u,
+    }
+    const walkWords = { en: /\bwalk/u, it: /(?:[Cc]ammin|attraversare nuda)/u }
+    const deathWords = {
+      en: /\b(?:died|dies|dead|death|killed|kills)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|uccis[aoie]|uccid|corpo)/u,
+    }
+
+    it.each([
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 43,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 44,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 44,
+        person: 'lancel-lannister',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 44,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 46,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 47,
+        person: 'olenna-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 43,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'episode',
+        at: 44,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'episode',
+        at: 44,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 44,
+        person: 'lancel-lannister',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 47,
+        person: 'high-sparrow',
+      },
+      { owner: 'mace-tyrell', unit: 'episode', at: 44, person: 'meryn-trant' },
+      {
+        owner: 'high-sparrow',
+        unit: 'chapter',
+        at: 262,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'chapter',
+        at: 262,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'chapter',
+        at: 269,
+        person: 'osney-kettleblack',
+      },
+      { owner: 'high-sparrow', unit: 'chapter', at: 269, person: 'blue-bard' },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 243,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 243,
+        person: 'jon-snow',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 243,
+        person: 'osmund-kettleblack',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 265,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'aurane-waters',
+        unit: 'chapter',
+        at: 242,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'aurane-waters',
+        unit: 'chapter',
+        at: 242,
+        person: 'jaime-lannister',
+      },
+      { owner: 'aurane-waters', unit: 'chapter', at: 243, person: 'pycelle' },
+      {
+        owner: 'aurane-waters',
+        unit: 'chapter',
+        at: 243,
+        person: 'harys-swyft',
+      },
+      {
+        owner: 'aurane-waters',
+        unit: 'chapter',
+        at: 243,
+        person: 'orton-merryweather',
+      },
+      {
+        owner: 'aurane-waters',
+        unit: 'chapter',
+        at: 262,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'aurane-waters',
+        unit: 'chapter',
+        at: 269,
+        person: 'mace-tyrell',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 243,
+        person: 'taena-merryweather',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 243,
+        person: 'harys-swyft',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 243,
+        person: 'aurane-waters',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 265,
+        person: 'blue-bard',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 243,
+        person: 'kevan-lannister',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 243,
+        person: 'orton-merryweather',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 243,
+        person: 'aurane-waters',
+      },
+      { owner: 'harys-swyft', unit: 'chapter', at: 269, person: 'pycelle' },
+      {
+        owner: 'gyles-rosby',
+        unit: 'chapter',
+        at: 233,
+        person: 'cersei-lannister',
+      },
+      { owner: 'gyles-rosby', unit: 'chapter', at: 233, person: 'mace-tyrell' },
+      { owner: 'gyles-rosby', unit: 'chapter', at: 262, person: 'pycelle' },
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 250,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 250,
+        person: 'balman-byrch',
+      },
+      { owner: 'falyse-stokeworth', unit: 'chapter', at: 250, person: 'bronn' },
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 250,
+        person: 'lollys-stokeworth',
+      },
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 258,
+        person: 'qyburn',
+      },
+      {
+        owner: 'balman-byrch',
+        unit: 'chapter',
+        at: 250,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'balman-byrch',
+        unit: 'chapter',
+        at: 250,
+        person: 'falyse-stokeworth',
+      },
+      { owner: 'balman-byrch', unit: 'chapter', at: 250, person: 'bronn' },
+      {
+        owner: 'blue-bard',
+        unit: 'chapter',
+        at: 265,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'blue-bard',
+        unit: 'chapter',
+        at: 265,
+        person: 'margaery-tyrell',
+      },
+      { owner: 'blue-bard', unit: 'chapter', at: 265, person: 'qyburn' },
+      {
+        owner: 'blue-bard',
+        unit: 'chapter',
+        at: 265,
+        person: 'taena-merryweather',
+      },
+      { owner: 'blue-bard', unit: 'chapter', at: 269, person: 'high-sparrow' },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 233,
+        person: 'gyles-rosby',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 243,
+        person: 'osney-kettleblack',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 243,
+        person: 'harys-swyft',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 265,
+        person: 'orton-merryweather',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 265,
+        person: 'blue-bard',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 269,
+        person: 'high-sparrow',
+      },
+      { owner: 'pycelle', unit: 'chapter', at: 265, person: 'gyles-rosby' },
+      { owner: 'pycelle', unit: 'chapter', at: 269, person: 'harys-swyft' },
+      {
+        owner: 'qyburn',
+        unit: 'chapter',
+        at: 258,
+        person: 'falyse-stokeworth',
+      },
+      { owner: 'qyburn', unit: 'chapter', at: 265, person: 'blue-bard' },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 243,
+        person: 'osney-kettleblack',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 243,
+        person: 'orton-merryweather',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 265,
+        person: 'blue-bard',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 253,
+        person: 'osney-kettleblack',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'osney-kettleblack',
+      },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at - 1))).not.toContain(person)
+        expect(people(owner, markIn(unit, at))).toContain(person)
+      },
+    )
+
+    it.each([
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 41,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 41,
+        person: 'lancel-lannister',
+      },
+      { owner: 'cersei-lannister', unit: 'episode', at: 42, person: 'qyburn' },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 42,
+        person: 'kevan-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 42,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 43,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 43,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 44,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 44,
+        person: 'mace-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 46,
+        person: 'olenna-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 47,
+        person: 'lancel-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 47,
+        person: 'margaery-tyrell',
+      },
+      { owner: 'cersei-lannister', unit: 'episode', at: 48, person: 'qyburn' },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 48,
+        person: 'kevan-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'lancel-lannister',
+      },
+      { owner: 'cersei-lannister', unit: 'episode', at: 50, person: 'qyburn' },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 43,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 43,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 41,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 41,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'episode',
+        at: 41,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 42,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 48,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      { owner: 'pycelle', unit: 'episode', at: 42, person: 'qyburn' },
+      { owner: 'pycelle', unit: 'episode', at: 42, person: 'cersei-lannister' },
+      { owner: 'pycelle', unit: 'episode', at: 48, person: 'kevan-lannister' },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 43,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 44,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 42,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'margaery-tyrell',
+      },
+      { owner: 'mace-tyrell', unit: 'episode', at: 46, person: 'loras-tyrell' },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      { owner: 'mace-tyrell', unit: 'episode', at: 50, person: 'meryn-trant' },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 44,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      { owner: 'qyburn', unit: 'episode', at: 42, person: 'cersei-lannister' },
+      { owner: 'qyburn', unit: 'episode', at: 47, person: 'cersei-lannister' },
+      { owner: 'qyburn', unit: 'episode', at: 48, person: 'cersei-lannister' },
+      { owner: 'qyburn', unit: 'episode', at: 50, person: 'cersei-lannister' },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 229,
+        person: 'tywin-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 229,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 229,
+        person: 'tyrion-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 233,
+        person: 'kevan-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 233,
+        person: 'lancel-lannister',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 238,
+        person: 'margaery-tyrell',
+      },
+      { owner: 'cersei-lannister', unit: 'chapter', at: 243, person: 'qyburn' },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 265,
+        person: 'pycelle',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 265,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 269,
+        person: 'osney-kettleblack',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 269,
+        person: 'jaime-lannister',
+      },
+      { owner: 'cersei-lannister', unit: 'chapter', at: 269, person: 'qyburn' },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 238,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 250,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 250,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 262,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 258,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 258,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'chapter',
+        at: 233,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'chapter',
+        at: 233,
+        person: 'kevan-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'chapter',
+        at: 256,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'chapter',
+        at: 256,
+        person: 'kevan-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 233,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 233,
+        person: 'lancel-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 242,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      { owner: 'pycelle', unit: 'chapter', at: 243, person: 'qyburn' },
+      {
+        owner: 'pycelle',
+        unit: 'chapter',
+        at: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'pycelle',
+        unit: 'chapter',
+        at: 265,
+        person: 'cersei-lannister',
+      },
+      { owner: 'pycelle', unit: 'chapter', at: 265, person: 'margaery-tyrell' },
+      { owner: 'pycelle', unit: 'chapter', at: 269, person: 'margaery-tyrell' },
+      {
+        owner: 'pycelle',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 238,
+        person: 'tommen-baratheon',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 238,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 258,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 262,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 262,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 233,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 233,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 238,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'loras-tyrell',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 238,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 253,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 253,
+        person: 'jaime-lannister',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'osney-kettleblack',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 233,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 233,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 238,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 238,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      { owner: 'qyburn', unit: 'chapter', at: 229, person: 'cersei-lannister' },
+      { owner: 'qyburn', unit: 'chapter', at: 233, person: 'cersei-lannister' },
+      { owner: 'qyburn', unit: 'chapter', at: 233, person: 'gregor-clegane' },
+      { owner: 'qyburn', unit: 'chapter', at: 243, person: 'cersei-lannister' },
+      { owner: 'qyburn', unit: 'chapter', at: 243, person: 'pycelle' },
+      { owner: 'qyburn', unit: 'chapter', at: 243, person: 'gregor-clegane' },
+      { owner: 'qyburn', unit: 'chapter', at: 258, person: 'cersei-lannister' },
+      { owner: 'qyburn', unit: 'chapter', at: 269, person: 'cersei-lannister' },
+      { owner: 'qyburn', unit: 'chapter', at: 269, person: 'blue-bard' },
+      { owner: 'qyburn', unit: 'chapter', at: 269, person: 'pycelle' },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 233,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 238,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 265,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 265,
+        person: 'orton-merryweather',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 265,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 269,
+        person: 'orton-merryweather',
+      },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 258,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 258,
+        person: 'balman-byrch',
+      },
+      { owner: 'falyse-stokeworth', unit: 'chapter', at: 258, person: 'bronn' },
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 265,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 265,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'osney-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'osmund-kettleblack',
+      },
+      {
+        owner: 'aurane-waters',
+        unit: 'chapter',
+        at: 243,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'aurane-waters',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 265,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 265,
+        person: 'taena-merryweather',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 265,
+        person: 'harys-swyft',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'orton-merryweather',
+        unit: 'chapter',
+        at: 269,
+        person: 'taena-merryweather',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 265,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 265,
+        person: 'orton-merryweather',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 269,
+        person: 'kevan-lannister',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 269,
+        person: 'orton-merryweather',
+      },
+      {
+        owner: 'harys-swyft',
+        unit: 'chapter',
+        at: 269,
+        person: 'aurane-waters',
+      },
+      { owner: 'gyles-rosby', unit: 'chapter', at: 265, person: 'pycelle' },
+      {
+        owner: 'gyles-rosby',
+        unit: 'chapter',
+        at: 265,
+        person: 'cersei-lannister',
+      },
+      { owner: 'balman-byrch', unit: 'chapter', at: 258, person: 'bronn' },
+      {
+        owner: 'balman-byrch',
+        unit: 'chapter',
+        at: 258,
+        person: 'falyse-stokeworth',
+      },
+      {
+        owner: 'balman-byrch',
+        unit: 'chapter',
+        at: 258,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'blue-bard',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'blue-bard',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toBeDefined()
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    // An arrest by the Faith, told on a card reworded at its pin.
+    it.each([
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      { owner: 'qyburn', unit: 'episode', at: 47, person: 'cersei-lannister' },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 47,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 46,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 46,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'osney-kettleblack',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'osmund-kettleblack',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'pycelle',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      { owner: 'pycelle', unit: 'chapter', at: 269, person: 'margaery-tyrell' },
+      { owner: 'qyburn', unit: 'chapter', at: 269, person: 'cersei-lannister' },
+      {
+        owner: 'taena-merryweather',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 269,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'chapter',
+        at: 269,
+        person: 'margaery-tyrell',
+      },
+      {
+        owner: 'high-sparrow',
+        unit: 'chapter',
+        at: 269,
+        person: 'osney-kettleblack',
+      },
+    ] as const)(
+      'holds $person on $owner’s $unit card from $at',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toMatch(heldWords[locale])
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    // The show's walk of atonement lets Cersei out of her cell at 50.
+    it.each([
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      { owner: 'qyburn', unit: 'episode', at: 50, person: 'cersei-lannister' },
+      {
+        owner: 'loras-tyrell',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'mace-tyrell',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'margaery-tyrell',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      { owner: 'pycelle', unit: 'episode', at: 50, person: 'cersei-lannister' },
+      {
+        owner: 'high-sparrow',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+    ] as const)(
+      'walks Cersei back on $owner’s $unit card at $at',
+      ({ owner, unit, at, person }) => {
+        expect(said(owner, person, markIn(unit, at - 1)) ?? '').not.toMatch(
+          walkWords[locale],
+        )
+        expect(said(owner, person, markIn(unit, at))).toMatch(walkWords[locale])
+      },
+    )
+
+    it.each([
+      {
+        owner: 'falyse-stokeworth',
+        unit: 'chapter',
+        at: 258,
+        person: 'balman-byrch',
+      },
+      { owner: 'pycelle', unit: 'chapter', at: 265, person: 'gyles-rosby' },
+      { owner: 'qyburn', unit: 'chapter', at: 243, person: 'gregor-clegane' },
+      { owner: 'mace-tyrell', unit: 'episode', at: 50, person: 'meryn-trant' },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 229,
+        person: 'tywin-lannister',
+      },
+    ] as const)(
+      'tells $person’s death on $owner’s $unit card at $at',
+      ({ owner, unit, at, person }) => {
+        expect(said(owner, person, markIn(unit, at))).toMatch(
+          deathWords[locale],
+        )
+      },
+    )
+
+    it('drops the dead Mountain from Pycelle’s books page at 243', () => {
+      expect(people('pycelle', ch(242))).toContain('gregor-clegane')
+      expect(people('pycelle', ch(243))).not.toContain('gregor-clegane')
+    })
+
+    it('keeps the cards Gyles and Balman died with', () => {
+      expect(projected('gyles-rosby', ch(271), locale)).toStrictEqual(
+        projected('gyles-rosby', ch(265), locale),
+      )
+      expect(projected('balman-byrch', ch(271), locale)).toStrictEqual(
+        projected('balman-byrch', ch(258), locale),
+      )
+    })
+
+    it.each([
+      'aurane-waters',
+      'balman-byrch',
+      'blue-bard',
+      'falyse-stokeworth',
+      'gyles-rosby',
+      'harys-swyft',
+      'orton-merryweather',
+      'osmund-kettleblack',
+      'osney-kettleblack',
+      'taena-merryweather',
+    ])('keeps %s off show pages', (owner) => {
+      expect(
+        projected(owner, ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual([])
+    })
+
+    it('opens the High Sparrow at 43 in the show and 262 in the books', () => {
+      expect(projected('high-sparrow', ep(42), locale)).toStrictEqual([])
+      expect(projected('high-sparrow', ch(261), locale)).toStrictEqual([])
+      expect(people('high-sparrow', ch(271))).not.toContain('loras-tyrell')
+      expect(people('high-sparrow', ch(271))).not.toContain('lancel-lannister')
+    })
+
+    it.each([
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 271,
+        person: 'petyr-baelish',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'chapter',
+        at: 271,
+        person: 'myrcella-baratheon',
+      },
+      {
+        owner: 'lancel-lannister',
+        unit: 'chapter',
+        at: 271,
+        person: 'petyr-baelish',
+      },
+      { owner: 'mace-tyrell', unit: 'chapter', at: 271, person: 'meryn-trant' },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 271,
+        person: 'lancel-lannister',
+      },
+      {
+        owner: 'loras-tyrell',
+        unit: 'chapter',
+        at: 271,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'olenna-tyrell',
+        unit: 'chapter',
+        at: 271,
+        person: 'high-sparrow',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'chapter',
+        at: 271,
+        person: 'high-sparrow',
+      },
+      { owner: 'kevan-lannister', unit: 'chapter', at: 271, person: 'pycelle' },
+    ] as const)(
+      'keeps $owner’s show card for $person out of the books at $at',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at))).not.toContain(person)
+      },
+    )
+
+    it.each([
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 41,
+        person: 'gyles-rosby',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 41,
+        person: 'taena-merryweather',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'taena-merryweather',
+      },
+      {
+        owner: 'cersei-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'osney-kettleblack',
+      },
+      {
+        owner: 'tommen-baratheon',
+        unit: 'episode',
+        at: 47,
+        person: 'kevan-lannister',
+      },
+      { owner: 'pycelle', unit: 'episode', at: 50, person: 'margaery-tyrell' },
+      {
+        owner: 'kevan-lannister',
+        unit: 'episode',
+        at: 50,
+        person: 'lancel-lannister',
+      },
+    ] as const)(
+      'keeps $owner’s books card for $person out of the show at $at',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at))).not.toContain(person)
+      },
+    )
+
+    it('leaves the walk of atonement to A Dance with Dragons', () => {
+      for (const owner of ['cersei-lannister', 'high-sparrow']) {
+        const person =
+          owner === 'high-sparrow' ? 'cersei-lannister' : 'high-sparrow'
+
+        expect(said(owner, person, ch(271))).not.toMatch(walkWords[locale])
+      }
     })
   },
 )

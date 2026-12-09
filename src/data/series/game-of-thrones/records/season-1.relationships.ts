@@ -26092,6 +26092,1041 @@ const followUp4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * King's Landing (#1858), stage 5: the returning owners' snapshots through
+ * season 5 (episodes 41–50) and A Feast for Crows (chapters 226–271). The
+ * show's Cersei is the queen mother, never regent; the books' is queen
+ * regent from Cersei I (229). The books' walk of atonement is A Dance with
+ * Dragons' (337), so no book card tells it here (#852). Facts from the Game
+ * of Thrones Wiki's season-5 episode pages and A Wiki of Ice and Fire's
+ * Feast chapters 3, 7, 8, 12, 16, 17, 24, 28, 30, 32, 36, 39 and 43.
+ */
+const kingsLanding5 = {
+  // Cersei, the show: "The Wars To Come" (41) to "Mother's Mercy" (50).
+  cerJaime41: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin. Over their father’s body in the Great Sept she blames Jaime for freeing Tyrion, and so for their father’s death.',
+      it: 'Il gemello. Davanti al corpo del padre nel Grande Tempio di Baelor accusa Jaime di aver liberato Tyrion, e quindi della morte del padre.',
+    },
+  },
+  cerLancel41: {
+    character: 'lancel-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her cousin, now one of the sparrows. At the wake Lancel asks her forgiveness for their affair and for the wine he gave Robert. She mocks him and denies any part in the king’s death.',
+      it: 'Il cugino, ora uno dei passeri. Alla veglia Lancel le chiede perdono per la loro relazione e per il vino dato a Robert. Lei lo deride e nega ogni ruolo nella morte del re.',
+    },
+  },
+  cerTywin41: {
+    character: 'tywin-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, killed by Tyrion. She pays her respects at the body in the Great Sept.',
+      it: 'Il padre, ucciso da Tyrion. Lei rende omaggio alla salma nel Grande Tempio di Baelor.',
+    },
+  },
+  cerQyburn42: {
+    character: 'qyburn',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'The disgraced maester she has the king name master of whisperers. Qyburn asks to keep a dwarf’s severed head for experiments.',
+      it: 'L’ex maestro che fa nominare dal re maestro dei sussurri. Qyburn chiede di tenere la testa mozzata di un nano per i propri esperimenti.',
+    },
+  },
+  cerKevan42: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle. At the small council Kevan refuses the post of master of war she offers him, calls her only the queen mother and leaves for Casterly Rock.',
+      it: 'Lo zio. Al concilio ristretto Kevan rifiuta la carica di maestro della guerra che lei gli offre, la chiama soltanto regina madre e parte per Castel Granito.',
+    },
+  },
+  cerMyrcella42: {
+    character: 'myrcella-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter in Dorne. A carved viper with Myrcella’s necklace in its fangs comes from Dorne as a threat.',
+      it: 'La figlia, a Dorne. Da Dorne arriva una vipera scolpita con la collana di Myrcella tra le zanne, come minaccia.',
+    },
+  },
+  cerJaime42: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, who sets out to bring Myrcella home from Dorne.',
+      it: 'Il gemello, che parte per riportare Myrcella a casa da Dorne.',
+    },
+  },
+  cerMace42: {
+    character: 'mace-tyrell',
+    type: { en: 'Master of coin', it: 'Maestro del conio' },
+    summary: {
+      en: 'Lord Tyrell, whom the king names master of coin as well as master of ships.',
+      it: 'Lord Tyrell, che il re nomina maestro del conio oltre che maestro delle navi.',
+    },
+  },
+  cerMargaery43: {
+    character: 'margaery-tyrell',
+    type: { en: 'Son’s wife', it: 'Moglie del figlio' },
+    summary: {
+      en: 'Tommen’s new queen. The morning after the wedding Margaery lets Cersei see who is queen now, and Cersei walks away.',
+      it: 'La nuova regina di Tommen. Il mattino dopo le nozze Margaery fa capire a Cersei chi è la regina adesso, e Cersei se ne va.',
+    },
+  },
+  cerTommen43: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, now married to Margaery. Tommen suggests she go home to Casterly Rock, and she sees Margaery behind it.',
+      it: 'Il figlio, il re, ora sposato con Margaery. Tommen le suggerisce di tornare a Castel Granito, e lei capisce che dietro c’è Margaery.',
+    },
+  },
+  cerHighSparrow43: {
+    character: 'high-sparrow',
+    type: { en: 'Leader of the sparrows', it: 'Capo dei passeri' },
+    summary: {
+      en: 'The sparrows’ leader, whom she finds serving food to the poor, barefoot. She tells him he will not be punished, and that the High Septon is in a cell instead.',
+      it: 'Il capo dei passeri, che lei trova scalzo a servire cibo ai poveri. Gli dice che non sarà punito, e che in cella è finito invece l’Alto Septon.',
+    },
+  },
+  cerHighSparrow44: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, chosen through her influence. She offers to arm the Faith Militant again, and tells him of a great sinner shielded by gold.',
+      it: 'L’Alto Septon, eletto grazie a lei. Gli offre di riarmare il Credo Militante e gli parla di un grande peccatore protetto dall’oro.',
+    },
+  },
+  cerLoras44: {
+    character: 'loras-tyrell',
+    type: { en: 'Former intended husband', it: 'Ex promesso sposo' },
+    summary: {
+      en: 'The Tyrell knight her father meant her to marry. The Faith Militant seize Loras, and she tells Tommen to take the matter to the High Sparrow.',
+      it: 'Il cavaliere Tyrell che il padre voleva farle sposare. Il Credo Militante arresta Loras, e lei dice a Tommen di rivolgersi all’Alto Passero.',
+    },
+  },
+  cerMace44: {
+    character: 'mace-tyrell',
+    type: { en: 'Master of coin', it: 'Maestro del conio' },
+    summary: {
+      en: 'Lord Tyrell, whom she sends to Braavos to treat with the Iron Bank, with Meryn Trant to guard him.',
+      it: 'Lord Tyrell, che lei manda a Braavos a trattare con la Banca di Ferro, con Meryn Trant di scorta.',
+    },
+  },
+  cerTommen44: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, who demands that she free Loras. She sends Tommen to the High Sparrow, and the Faith Militant turn the king back at the Great Sept.',
+      it: 'Il figlio, il re, che le chiede di liberare Loras. Lei manda Tommen dall’Alto Passero, e il Credo Militante respinge il re davanti al Grande Tempio.',
+    },
+  },
+  cerPetyr46: {
+    character: 'petyr-baelish',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Littlefinger, back at court at her summons. He tells her Sansa is to marry Ramsay Bolton, offers the knights of the Vale against the winner in the north, and asks to be named Warden of the North.',
+      it: 'Ditocorto, tornato a corte perché convocato da lei. Le dice che Sansa sposerà Ramsay Bolton, offre i cavalieri della Valle contro il vincitore al Nord e chiede di essere nominato Protettore del Nord.',
+    },
+  },
+  cerOlenna46: {
+    character: 'olenna-tyrell',
+    type: { en: 'Margaery’s grandmother', it: 'Nonna di Margaery' },
+    summary: {
+      en: 'Margaery’s grandmother, back in the capital to free Loras. Olenna warns Cersei that the Tyrells feed the city.',
+      it: 'La nonna di Margaery, tornata nella capitale per far liberare Loras. Olenna avverte Cersei che sono i Tyrell a sfamare la città.',
+    },
+  },
+  cerMargaery46: {
+    character: 'margaery-tyrell',
+    type: { en: 'Son’s wife', it: 'Moglie del figlio' },
+    summary: {
+      en: 'Tommen’s queen, taken by the Faith for bearing false witness at Loras’s hearing. Cersei barely hides a smile.',
+      it: 'La regina di Tommen, arrestata dalla Fede per falsa testimonianza all’udienza di Loras. Cersei trattiene a stento un sorriso.',
+    },
+  },
+  cerHighSparrow47: {
+    character: 'high-sparrow',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The High Septon. When Lancel appears she sees the trap: the High Sparrow has septas take her and lock her in a cell.',
+      it: 'L’Alto Septon. Quando compare Lancel lei capisce la trappola: l’Alto Passero la fa prendere da alcune septa e chiudere in cella.',
+    },
+  },
+  cerLancel47: {
+    character: 'lancel-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her cousin, of the Faith Militant. Lancel’s confession to the High Sparrow brings about her arrest.',
+      it: 'Il cugino, del Credo Militante. La confessione di Lancel all’Alto Passero fa arrestare Cersei.',
+    },
+  },
+  cerMargaery47: {
+    character: 'margaery-tyrell',
+    type: { en: 'Son’s wife', it: 'Moglie del figlio' },
+    summary: {
+      en: 'Tommen’s queen, held in a cell of the Great Sept. Margaery refuses the food Cersei brings, blames Cersei for the arrest and throws the stew at Cersei.',
+      it: 'La regina di Tommen, chiusa in una cella del Grande Tempio. Margaery rifiuta il cibo portato da Cersei, accusa Cersei dell’arresto e getta lo stufato addosso a Cersei.',
+    },
+  },
+  cerTommen47: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, who wants to go to war for Margaery. Cersei offers to speak to the High Sparrow for Tommen.',
+      it: 'Il figlio, il re, che vuole fare guerra per Margaery. Cersei si offre di parlare all’Alto Passero al posto di Tommen.',
+    },
+  },
+  cerQyburn48: {
+    character: 'qyburn',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'The master of whisperers, who visits her cell. Qyburn tells her she is charged with fornication, treason, incest and Robert’s murder.',
+      it: 'Il maestro dei sussurri, che va a trovarla in cella. Qyburn le dice che è accusata di fornicazione, tradimento, incesto e dell’omicidio di Robert.',
+    },
+  },
+  cerKevan48: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, back at court as Hand of the King at Pycelle’s summons. Kevan refuses to visit her cell.',
+      it: 'Lo zio, tornato a corte come Primo Cavaliere del re su richiesta di Pycelle. Kevan si rifiuta di andarla a trovare in cella.',
+    },
+  },
+  cerTommen48: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, who shuts himself away and will not eat.',
+      it: 'Il figlio, il re, che si chiude in camera e non mangia.',
+    },
+  },
+  cerHighSparrow50: {
+    character: 'high-sparrow',
+    type: { en: 'Confessor', it: 'Confessore' },
+    summary: {
+      en: 'The High Septon. She confesses to the High Sparrow that she lay with Lancel, and denies the rest. She may go back to the Red Keep to await her trial, but first she must walk there naked through the city.',
+      it: 'L’Alto Septon. Cersei confessa all’Alto Passero di essere stata l’amante di Lancel e nega il resto. Può tornare alla Fortezza Rossa in attesa del processo, ma prima deve attraversare nuda la città.',
+    },
+  },
+  cerLancel50: {
+    character: 'lancel-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her cousin, of the Faith Militant. She confesses to having lain with Lancel, and denies the rest.',
+      it: 'Il cugino, del Credo Militante. Cersei confessa di essere stata l’amante di Lancel e nega il resto.',
+    },
+  },
+  cerQyburn50: {
+    character: 'qyburn',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'The master of whisperers, who waits for her at the Red Keep and covers her with a cloak. A huge new knight of the Kingsguard, whom Qyburn presents, carries her inside.',
+      it: 'Il maestro dei sussurri, che la aspetta alla Fortezza Rossa e la copre con un mantello. Un enorme nuovo cavaliere della Guardia reale, presentato da Qyburn, la porta dentro in braccio.',
+    },
+  },
+  cerKevan50: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, the Hand, among those waiting at the Red Keep when she arrives from her walk of atonement.',
+      it: 'Lo zio, Primo Cavaliere, tra quelli che la aspettano alla Fortezza Rossa al termine della camminata dell’espiazione.',
+    },
+  },
+  cerTommen50: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king. She begs the High Sparrow to let her go back to Tommen.',
+      it: 'Il figlio, il re. Cersei implora l’Alto Passero di lasciarla tornare da Tommen.',
+    },
+  },
+  // Cersei, the books: Cersei I (229) to Cersei X (269).
+  cerTywin229: {
+    character: 'tywin-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, killed by Tyrion in the privy. She sees the body and orders the quarrel taken out.',
+      it: 'Il padre, ucciso da Tyrion nella latrina. Lei ne vede il corpo e ordina di estrarre il dardo.',
+    },
+  },
+  cerJaime229: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, the Lord Commander. Over their father’s body she asks him to be Hand. Jaime refuses, and she slaps him.',
+      it: 'Il gemello, Lord Comandante. Davanti al corpo del padre gli chiede di diventare Primo Cavaliere. Jaime rifiuta, e lei lo schiaffeggia.',
+    },
+  },
+  cerTyrion229: {
+    character: 'tyrion-lannister',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, gone from his cell the night their father died. She fears he will come for her next.',
+      it: 'Il fratello, sparito dalla cella la notte in cui è morto il padre. Lei teme che ora venga a cercare lei.',
+    },
+  },
+  cerTommen229: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, for whom she will rule as regent until he comes of age.',
+      it: 'Il figlio, il re, per cui lei governerà come reggente finché non sarà maggiorenne.',
+    },
+  },
+  cerMargaery229: {
+    character: 'margaery-tyrell',
+    type: { en: 'Son’s intended bride', it: 'Promessa sposa del figlio' },
+    summary: {
+      en: 'Tommen’s intended bride. The match still enrages Cersei, who doubts the girl is a maiden.',
+      it: 'La promessa sposa di Tommen. Il fidanzamento fa ancora infuriare Cersei, che dubita che la ragazza sia vergine.',
+    },
+  },
+  cerKevan233: {
+    character: 'kevan-lannister',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle. He will be Hand only if she goes back to Casterly Rock. When she refuses, he leaves her, letting her know he knows who fathered Tommen.',
+      it: 'Lo zio. Accetterebbe di diventare Primo Cavaliere solo se lei tornasse a Castel Granito. Al rifiuto di lei se ne va, facendole capire di sapere chi è il vero padre di Tommen.',
+    },
+  },
+  cerGyles233: {
+    character: 'gyles-rosby',
+    type: { en: 'Master of coin', it: 'Maestro del conio' },
+    summary: {
+      en: 'The sickly old lord she names master of coin, to keep a Tyrell off the small council.',
+      it: 'Il vecchio lord malato che lei nomina maestro del conio, per tenere un Tyrell fuori dal concilio ristretto.',
+    },
+  },
+  cerLancel233: {
+    character: 'lancel-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'Her cousin, half dead and newly devout. At Tywin’s funeral she cuts short his talk of love and faith.',
+      it: 'Il cugino, mezzo morto e da poco devoto. Ai funerali di Tywin lei tronca i discorsi di Lancel sull’amore e sulla fede.',
+    },
+  },
+  cerTaena233: {
+    character: 'taena-merryweather',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'Lady Merryweather, who promises that Taena’s friends in the Free Cities will watch for Tyrion.',
+      it: 'Lady Merryweather, che promette che gli amici di Taena nelle Città Libere daranno la caccia a Tyrion.',
+    },
+  },
+  cerMargaery238: {
+    character: 'margaery-tyrell',
+    type: { en: 'Son’s wife', it: 'Moglie del figlio' },
+    summary: {
+      en: 'Tommen’s queen, now that they are wed. At the feast Cersei wonders if Margaery is the younger queen the witch foretold.',
+      it: 'La regina di Tommen, ora che sono sposati. Al banchetto Cersei si chiede se Margaery sia la regina più giovane predetta dalla strega.',
+    },
+  },
+  cerTommen238: {
+    character: 'tommen-baratheon',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'Her son, the king, married to Margaery.',
+      it: 'Il figlio, il re, sposato con Margaery.',
+    },
+  },
+  cerTaena238: {
+    character: 'taena-merryweather',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'Lady Merryweather, who warns the queen that a maid spies for Margaery’s cousins, and hopes for favour for Taena’s husband and son.',
+      it: 'Lady Merryweather, che avverte la regina che una cameriera fa la spia per le cugine di Margaery, e spera in favori per il marito e il figlio di Taena.',
+    },
+  },
+  cerQyburn243: {
+    character: 'qyburn',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'The disgraced maester she raises to lord and seats on the small council as master of whisperers, in Varys’s place.',
+      it: 'L’ex maestro che lei nomina lord e mette nel concilio ristretto come maestro dei sussurri, al posto di Varys.',
+    },
+  },
+  cerOsney243: {
+    character: 'osney-kettleblack',
+    type: { en: 'Knight she uses', it: 'Cavaliere che usa' },
+    summary: {
+      en: 'The youngest Kettleblack. She promises him a white cloak and her bed again if he seduces Margaery, then kills Jon Snow at the Wall.',
+      it: 'Il più giovane dei Kettleblack. Gli promette il mantello bianco e di tornare a letto con lui se seduce Margaery e poi uccide Jon Snow alla Barriera.',
+    },
+  },
+  cerHarys243: {
+    character: 'harys-swyft',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Kevan’s father-in-law, whom she makes her Hand.',
+      it: 'Il suocero di Kevan, che lei nomina Primo Cavaliere.',
+    },
+  },
+  cerTaena243: {
+    character: 'taena-merryweather',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'Lady Merryweather, who tells the queen that the maid Dorcas fancies Osney. Cersei has Taena hint to Margaery of a secret admirer.',
+      it: 'Lady Merryweather, che racconta alla regina che la cameriera Dorcas ha un debole per Osney. Cersei incarica Taena di accennare a Margaery a un ammiratore segreto.',
+    },
+  },
+  cerOrton265: {
+    character: 'orton-merryweather',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Taena’s husband, whom she makes Hand at dinner in place of Harys Swyft.',
+      it: 'Il marito di Taena, che lei a cena nomina Primo Cavaliere al posto di Harys Swyft.',
+    },
+  },
+  cerBlueBard265: {
+    character: 'blue-bard',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'Margaery’s favourite singer. She accuses him of bedding Margaery and smashes his lute in his face. In the black cells Qyburn makes the singer say what she wants.',
+      it: 'Il cantore preferito di Margaery. Lei lo accusa di essere andato a letto con Margaery e gli spacca il liuto in faccia. Nelle celle nere Qyburn fa dire al cantore ciò che lei vuole.',
+    },
+  },
+  cerOsney265: {
+    character: 'osney-kettleblack',
+    type: { en: 'Knight she uses', it: 'Cavaliere che usa' },
+    summary: {
+      en: 'The youngest Kettleblack, whom she sends to the High Septon to confess to bedding Margaery. Before he goes, she sleeps with him.',
+      it: 'Il più giovane dei Kettleblack, che lei manda dall’Alto Septon a confessare di essere andato a letto con Margaery. Prima che vada, lei va a letto con lui.',
+    },
+  },
+  cerPycelle265: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, whom she blames for Gyles Rosby’s death. She makes Pycelle admit he brings Margaery moon tea.',
+      it: 'Il Gran Maestro, che lei accusa della morte di Gyles Rosby. Costringe Pycelle ad ammettere di portare a Margaery il tè della luna.',
+    },
+  },
+  cerMargaery265: {
+    character: 'margaery-tyrell',
+    type: { en: 'Son’s wife', it: 'Moglie del figlio' },
+    summary: {
+      en: 'Tommen’s queen, whom Cersei means to have caught and put to death for treason.',
+      it: 'La regina di Tommen, che Cersei vuole cogliere in fallo e mettere a morte per tradimento.',
+    },
+  },
+  cerHighSparrow269: {
+    character: 'high-sparrow',
+    type: { en: 'Captor', it: 'Carceriere' },
+    summary: {
+      en: 'The High Septon, who will not give Osney up to her. When Osney names her, septas strip her and lock her in a cell. She is to be tried for murder, treason and fornication.',
+      it: 'L’Alto Septon, che si rifiuta di consegnarle Osney. Quando Osney accusa proprio lei, alcune septa la spogliano e la chiudono in cella. Sarà processata per omicidio, tradimento e fornicazione.',
+    },
+  },
+  cerOsney269: {
+    character: 'osney-kettleblack',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The youngest Kettleblack, chained and scourged by the Faith. Osney takes back his tale about Margaery, names Cersei instead, and says Cersei had him kill the old High Septon.',
+      it: 'Il più giovane dei Kettleblack, incatenato e frustato dalla Fede. Osney ritratta la storia su Margaery, accusa Cersei e dice di aver ucciso il vecchio Alto Septon per ordine di Cersei.',
+    },
+  },
+  cerQyburn269: {
+    character: 'qyburn',
+    type: { en: 'Master of whisperers', it: 'Maestro dei sussurri' },
+    summary: {
+      en: 'The master of whisperers, who visits her cell. Qyburn tells her who rules now and writes down her plea to Jaime.',
+      it: 'Il maestro dei sussurri, che va a trovarla in cella. Qyburn le racconta chi governa ora e scrive per lei la supplica a Jaime.',
+    },
+  },
+  cerMargaery269: {
+    character: 'margaery-tyrell',
+    type: { en: 'Son’s wife', it: 'Moglie del figlio' },
+    summary: {
+      en: 'Tommen’s queen, held by the Faith for adultery and treason on Osney’s word. When Cersei visits, Margaery asks for Garlan as champion and sends Cersei away.',
+      it: 'La regina di Tommen, prigioniera della Fede per adulterio e tradimento sulla parola di Osney. Quando Cersei la visita, Margaery chiede Garlan come campione e caccia Cersei.',
+    },
+  },
+  cerJaime269: {
+    character: 'jaime-lannister',
+    type: { en: 'Brother and lover', it: 'Fratello e amante' },
+    summary: {
+      en: 'Her twin, far from the city. From her cell she has Qyburn write to Jaime to come at once and save her.',
+      it: 'Il gemello, lontano dalla città. Dalla cella fa scrivere da Qyburn a Jaime di venire subito a salvarla.',
+    },
+  },
+  // Tommen, the show.
+  tomMargaery43: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His brother’s widow, now his wife and queen. After their wedding night she tells him his mother treats him like a child.',
+      it: 'La vedova del fratello, ora moglie e regina di Tommen. Dopo la prima notte di nozze gli fa notare che la madre lo tratta ancora come un bambino.',
+    },
+  },
+  tomCersei43: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother. He suggests she go home to Casterly Rock, if it would make her happy. She refuses.',
+      it: 'La madre. Le suggerisce di tornare a Castel Granito, se la rende felice. Lei rifiuta.',
+    },
+  },
+  tomLoras44: {
+    character: 'loras-tyrell',
+    type: { en: 'Wife’s brother', it: 'Fratello della moglie' },
+    summary: {
+      en: 'Margaery’s brother, arrested by the Faith Militant. Tommen demands that Loras be freed, but at the Great Sept the king will not shed blood to pass, and turns back.',
+      it: 'Il fratello di Margaery, arrestato dal Credo Militante. Tommen chiede che Loras sia liberato, ma davanti al Grande Tempio il re non vuole spargere sangue per passare e torna indietro.',
+    },
+  },
+  tomMargaery44: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife and queen, furious that her brother was taken. She weeps until he goes to free Loras, then leaves to bring back her grandmother.',
+      it: 'La moglie e regina, furiosa per l’arresto del fratello. Piange finché lui non va a far liberare Loras, poi parte per riportare in città la nonna.',
+    },
+  },
+  tomHighSparrow44: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The new High Septon, at prayer, whose Faith Militant bar the king’s way into the Great Sept.',
+      it: 'Il nuovo Alto Septon, raccolto in preghiera, il cui Credo Militante sbarra al re la strada per il Grande Tempio.',
+    },
+  },
+  tomCersei44: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, who tells him she did not arrest Loras and sends Tommen to the High Sparrow.',
+      it: 'La madre, che gli dice di non aver arrestato lei Loras e manda Tommen dall’Alto Passero.',
+    },
+  },
+  tomMargaery46: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife and queen. At Loras’s hearing she is taken for false witness. Dragged away, she calls out to Tommen, who does not move.',
+      it: 'La moglie e regina. All’udienza di Loras viene arrestata per falsa testimonianza e, trascinata via, chiama Tommen, che resta immobile.',
+    },
+  },
+  tomLoras46: {
+    character: 'loras-tyrell',
+    type: { en: 'Wife’s brother', it: 'Fratello della moglie' },
+    summary: {
+      en: 'Margaery’s brother, sent to trial by the Faith after a hearing.',
+      it: 'Il fratello di Margaery, mandato a processo dalla Fede dopo un’udienza.',
+    },
+  },
+  tomMargaery47: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife and queen, held by the Faith. He would go to war for Margaery, and tells his mother he loves Margaery.',
+      it: 'La moglie e regina, prigioniera della Fede. Per Margaery farebbe la guerra, e confessa alla madre di amare Margaery.',
+    },
+  },
+  tomCersei47: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, who offers to plead for Margaery with the High Sparrow, then is taken by the Faith herself.',
+      it: 'La madre, che si offre di intercedere per Margaery presso l’Alto Passero e poi viene arrestata a sua volta dalla Fede.',
+    },
+  },
+  tomKevan48: {
+    character: 'kevan-lannister',
+    type: { en: 'Great-uncle', it: 'Prozio' },
+    summary: {
+      en: 'His great-uncle, back at court as Hand.',
+      it: 'Il prozio, tornato a corte come Primo Cavaliere.',
+    },
+  },
+  tomCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, back in the Red Keep after her walk of atonement through the city.',
+      it: 'La madre, tornata alla Fortezza Rossa dopo la camminata dell’espiazione per la città.',
+    },
+  },
+  // Tommen, the books.
+  tomMargaery238: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His brother’s widow, now his wife and queen.',
+      it: 'La vedova del fratello, ora moglie e regina di Tommen.',
+    },
+  },
+  tomMargaery250: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife and queen, who urges him to sit the Iron Throne and the council, and gives him three kittens.',
+      it: 'La moglie e regina, che lo spinge a sedere sul Trono di Spade e al concilio, e gli regala tre gattini.',
+    },
+  },
+  tomCersei250: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, the queen regent, who will give up none of her power to him before he comes of age.',
+      it: 'La madre, la regina reggente, che non vuole cedergli alcun potere prima che sia maggiorenne.',
+    },
+  },
+  tomLoras250: {
+    character: 'loras-tyrell',
+    type: {
+      en: 'Knight of the Kingsguard',
+      it: 'Cavaliere della Guardia reale',
+    },
+    summary: {
+      en: 'The Knight of Flowers, who teaches him to ride at the quintain until Cersei puts a stop to it.',
+      it: 'Il Cavaliere di Fiori, che gli insegna a cavalcare contro la quintana finché Cersei non lo vieta.',
+    },
+  },
+  tomCersei262: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, the queen regent. When he shouts at her over Margaery, she has him lash his whipping boy with his own hand.',
+      it: 'La madre, la regina reggente. Quando lui le urla contro per Margaery, lo costringe a frustare di persona il ragazzo che subisce le punizioni del re.',
+    },
+  },
+  tomMargaery269: {
+    character: 'margaery-tyrell',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife and queen, held by the Faith for adultery and treason.',
+      it: 'La moglie e regina, prigioniera della Fede per adulterio e tradimento.',
+    },
+  },
+  tomCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'His mother, the queen regent. She has him sign blank warrants, then is taken by the Faith herself.',
+      it: 'La madre, la regina reggente. Gli fa firmare mandati in bianco, poi viene arrestata a sua volta dalla Fede.',
+    },
+  },
+  tomKevan269: {
+    character: 'kevan-lannister',
+    type: { en: 'Great-uncle', it: 'Prozio' },
+    summary: {
+      en: 'His great-uncle, sent for to take the regency.',
+      it: 'Il prozio, richiamato per assumere la reggenza.',
+    },
+  },
+  // Loras, the show.
+  lorCersei41: {
+    character: 'cersei-lannister',
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
+    summary: {
+      en: 'The queen mother he was to marry. With Tywin dead, Loras expects no one will make him marry her now.',
+      it: 'La regina madre che doveva sposare. Morto Tywin, Loras pensa che nessuno lo costringerà più a sposarla.',
+    },
+  },
+  lorMargaery41: {
+    character: 'margaery-tyrell',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who walks in on Loras in bed with Olyvar and tells Loras to be discreet.',
+      it: 'La sorella, che sorprende Loras a letto con Olyvar e raccomanda a Loras di essere discreto.',
+    },
+  },
+  lorLancel44: {
+    character: 'lancel-lannister',
+    type: { en: 'Captor', it: 'Chi lo arresta' },
+    summary: {
+      en: 'A Lannister knight of the Faith Militant, who leads the men who seize Loras in the practice yard.',
+      it: 'Un cavaliere Lannister del Credo Militante, che guida gli uomini che arrestano Loras nel cortile d’addestramento.',
+    },
+  },
+  lorHighSparrow46: {
+    character: 'high-sparrow',
+    type: { en: 'Judge', it: 'Giudice' },
+    summary: {
+      en: 'The High Septon, who questions Loras at a hearing. When Olyvar describes a birthmark only a lover could know, the High Sparrow sends Loras to trial.',
+      it: 'L’Alto Septon, che interroga Loras in un’udienza. Quando Olyvar descrive una voglia che solo un amante può conoscere, l’Alto Passero manda Loras a processo.',
+    },
+  },
+  lorMargaery46: {
+    character: 'margaery-tyrell',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, held for false witness after swearing at his hearing that she knew nothing.',
+      it: 'La sorella, arrestata per falsa testimonianza dopo aver giurato all’udienza di Loras di non sapere nulla.',
+    },
+  },
+  lorOlenna46: {
+    character: 'olenna-tyrell',
+    type: { en: 'Grandmother', it: 'Nonna' },
+    summary: {
+      en: 'His grandmother, back in the capital to have him freed.',
+      it: 'La nonna, tornata nella capitale per farlo liberare.',
+    },
+  },
+  // Loras, the books.
+  lorCersei258: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who refuses to pull the Redwyne fleet from Dragonstone. Loras offers to take the castle within a fortnight, and she lets him lead the assault.',
+      it: 'La regina reggente, che rifiuta di ritirare la flotta dei Redwyne da Roccia del Drago. Loras si offre di prendere il castello entro due settimane, e lei gli lascia guidare l’assalto.',
+    },
+  },
+  lorMargaery258: {
+    character: 'margaery-tyrell',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, the young queen, furious that the crown will not answer the ironborn on the Shields.',
+      it: 'La sorella, la giovane regina, furiosa perché la Corona non risponde agli uomini di ferro sulle Isole Scudo.',
+    },
+  },
+  lorMargaery269: {
+    character: 'margaery-tyrell',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, held by the Faith for adultery and treason. With Loras badly hurt, Margaery asks for Garlan as her champion.',
+      it: 'La sorella, prigioniera della Fede per adulterio e tradimento. Con Loras gravemente ferito, Margaery chiede Garlan come campione.',
+    },
+  },
+  lorCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent who sent him to Dragonstone, now held by the Faith herself.',
+      it: 'La regina reggente che lo ha mandato a Roccia del Drago, ora anche lei prigioniera della Fede.',
+    },
+  },
+  // Lancel, the show.
+  lanCersei41: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, the queen mother. Now one of the sparrows, he asks her forgiveness for their affair and for the wine he gave Robert. She mocks him and denies everything.',
+      it: 'La cugina, la regina madre. Ora uno dei passeri, le chiede perdono per la loro relazione e per il vino che ha dato a Robert. Lei lo deride e nega tutto.',
+    },
+  },
+  lanLoras44: {
+    character: 'loras-tyrell',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The Knight of Flowers, whom Lancel arrests in the practice yard for sins against the laws of gods and men.',
+      it: 'Il Cavaliere di Fiori, che Lancel arresta nel cortile d’addestramento per peccati contro le leggi degli dei e degli uomini.',
+    },
+  },
+  lanHighSparrow44: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The sparrows’ leader, now High Septon. Lancel joins the Faith Militant, with the seven-pointed star cut into Lancel’s brow.',
+      it: 'Il capo dei passeri, ora Alto Septon. Lancel entra nel Credo Militante, con la stella a sette punte incisa sulla fronte.',
+    },
+  },
+  lanPetyr46: {
+    character: 'petyr-baelish',
+    type: { en: 'Brothel keeper', it: 'Padrone di bordelli' },
+    summary: {
+      en: 'Littlefinger, whom Lancel warns that the new King’s Landing will not stand for brothels.',
+      it: 'Ditocorto, che Lancel avverte: la nuova Approdo del Re non tollererà i bordelli.',
+    },
+  },
+  lanCersei47: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, the queen mother. Lancel’s confession to the High Sparrow has her taken by the Faith.',
+      it: 'La cugina, la regina madre. La confessione di Lancel all’Alto Passero la fa arrestare dalla Fede.',
+    },
+  },
+  lanHighSparrow47: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, to whom Lancel has confessed.',
+      it: 'L’Alto Septon, a cui Lancel ha confessato i propri peccati.',
+    },
+  },
+  lanCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, the queen mother, who confesses to the High Sparrow that she lay with Lancel. She walks naked from the Great Sept to the Red Keep in atonement.',
+      it: 'La cugina, la regina madre, che confessa all’Alto Passero di essere stata l’amante di Lancel. Cammina nuda dal Grande Tempio alla Fortezza Rossa per espiazione.',
+    },
+  },
+  // Lancel, the books: Cersei II (233) and Jaime IV (256).
+  lanCersei233: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, the queen regent. At Tywin’s funeral Lancel starts to speak of love and of his new faith, and she cuts him short: he should atone in silent prayer.',
+      it: 'La cugina, la regina reggente. Ai funerali di Tywin Lancel comincia a parlarle di amore e della nuova fede, e lei lo interrompe: espii in silenziosa preghiera.',
+    },
+  },
+  lanKevan233: {
+    character: 'kevan-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who turns down the Hand’s post to help Lancel take hold of Darry.',
+      it: 'Il padre, che rifiuta la carica di Primo Cavaliere per aiutare Lancel a prendere possesso di Darry.',
+    },
+  },
+  lanJaime256: {
+    character: 'jaime-lannister',
+    type: { en: 'Cousin', it: 'Cugino' },
+    summary: {
+      en: 'His cousin, who comes to Darry. In the sept Lancel confesses to the wine he gave Robert and to bedding Cersei, and says he will give up Darry and his wife to swear vows as a Warrior’s Son.',
+      it: 'Il cugino, che arriva a Darry. Nel tempio Lancel confessa il vino dato a Robert e di essere stato a letto con Cersei, e dice che rinuncerà a Darry e alla moglie per prendere i voti come Figlio del Guerriero.',
+    },
+  },
+  lanCersei256: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, the queen regent, whom Lancel confesses to having bedded. She has armed the Faith again.',
+      it: 'La cugina, la regina reggente, con cui Lancel confessa di essere stato a letto. Ha riarmato la Fede.',
+    },
+  },
+  lanKevan256: {
+    character: 'kevan-lannister',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who rode away from Darry after a quarrel with Lancel.',
+      it: 'Il padre, ripartito da Darry dopo aver litigato con Lancel.',
+    },
+  },
+  // Kevan, the show.
+  kevCersei42: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, who fills the small council with her own creatures. He refuses the post of master of war, calls her only the queen mother and leaves for Casterly Rock.',
+      it: 'La nipote, che riempie il concilio ristretto di persone a lei fedeli. Lui rifiuta la carica di maestro della guerra, la chiama soltanto regina madre e parte per Castel Granito.',
+    },
+  },
+  kevCersei48: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, held by the Faith. Back in the capital, he refuses to visit her cell.',
+      it: 'La nipote, prigioniera della Fede. Tornato nella capitale, lui si rifiuta di andarla a trovare in cella.',
+    },
+  },
+  kevPycelle48: {
+    character: 'pycelle',
+    type: { en: 'Grand Maester', it: 'Gran Maestro' },
+    summary: {
+      en: 'The Grand Maester, who summons Kevan back to court as Hand of the King.',
+      it: 'Il Gran Maestro, che richiama Kevan a corte come Primo Cavaliere del re.',
+    },
+  },
+  kevTommen48: {
+    character: 'tommen-baratheon',
+    type: { en: 'Great-nephew', it: 'Pronipote' },
+    summary: {
+      en: 'The young king, whom Kevan serves as Hand.',
+      it: 'Il giovane re, che Kevan serve come Primo Cavaliere.',
+    },
+  },
+  kevCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece. He waits at the Red Keep as she arrives from her walk of atonement.',
+      it: 'La nipote. Lui la aspetta alla Fortezza Rossa al termine della camminata dell’espiazione.',
+    },
+  },
+  // Kevan, the books.
+  kevCersei233: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, the queen regent, who asks him to be Hand. He will take the post only if she goes back to Casterly Rock. When she refuses, he leaves, letting her know he knows who fathered Tommen.',
+      it: 'La nipote, la regina reggente, che gli chiede di diventare Primo Cavaliere. Accetterebbe solo se lei tornasse a Castel Granito. Al rifiuto di lei se ne va, facendole capire di sapere chi è il vero padre di Tommen.',
+    },
+  },
+  kevLancel233: {
+    character: 'lancel-lannister',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, whom Kevan means to help take hold of Darry.',
+      it: 'Il figlio, che Kevan vuole aiutare a prendere possesso di Darry.',
+    },
+  },
+  kevJaime242: {
+    character: 'jaime-lannister',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew, the Lord Commander, who rides with Kevan behind Tywin’s body. Jaime says Kevan would have made a good Hand. Kevan coldly lets Jaime know he knows about Jaime and Cersei.',
+      it: 'Il nipote, Lord Comandante, che cavalca accanto a Kevan dietro la salma di Tywin. Jaime dice che Kevan sarebbe stato un buon Primo Cavaliere. Kevan, freddo, fa capire a Jaime di sapere della relazione tra Jaime e Cersei.',
+    },
+  },
+  kevCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, the queen regent, held by the Faith for trial. The new council sends for Kevan to take the regency.',
+      it: 'La nipote, la regina reggente, prigioniera della Fede in attesa del processo. Il nuovo concilio richiama Kevan perché assuma la reggenza.',
+    },
+  },
+  // Pycelle, the show.
+  pycQyburn42: {
+    character: 'qyburn',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'A man thrown out of the Citadel for experiments on the living, whom the king now names master of whisperers. Pycelle is outraged.',
+      it: 'Un uomo cacciato dalla Cittadella per esperimenti sui vivi, che ora il re nomina maestro dei sussurri. Pycelle è indignato.',
+    },
+  },
+  pycCersei42: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who sits in the Hand’s seat at the small council and fills it with her own people.',
+      it: 'La regina madre, che siede al posto del Primo Cavaliere nel concilio ristretto e lo riempie di persone a lei fedeli.',
+    },
+  },
+  pycCersei44: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother. With Mace sent away, Pycelle complains that the small council grows ever smaller. She says it is not small enough yet.',
+      it: 'La regina madre. Partito Mace, Pycelle lamenta che il concilio ristretto si restringe sempre di più. Lei risponde che non è ancora abbastanza ristretto.',
+    },
+  },
+  pycMace44: {
+    character: 'mace-tyrell',
+    type: { en: 'Fellow councillor', it: 'Collega del concilio' },
+    summary: {
+      en: 'Lord Tyrell, master of coin, sent to Braavos to treat with the Iron Bank.',
+      it: 'Lord Tyrell, maestro del conio, mandato a Braavos a trattare con la Banca di Ferro.',
+    },
+  },
+  pycKevan48: {
+    character: 'kevan-lannister',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Tywin’s brother, whom Pycelle summons back to court as Hand.',
+      it: 'Il fratello di Tywin, che Pycelle richiama a corte come Primo Cavaliere.',
+    },
+  },
+  pycCersei48: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, held by the Faith for trial.',
+      it: 'La regina madre, prigioniera della Fede in attesa del processo.',
+    },
+  },
+  pycCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, whom he waits for at the Red Keep after her walk of atonement.',
+      it: 'La regina madre, che lui aspetta alla Fortezza Rossa dopo la camminata dell’espiazione.',
+    },
+  },
+  // Pycelle, the books.
+  pycQyburn243: {
+    character: 'qyburn',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'A man the Citadel stripped of a maester’s chain, now raised to lord and seated in Varys’s place. Pycelle is near apoplexy.',
+      it: 'Un uomo a cui la Cittadella ha tolto la catena di maestro, ora nominato lord e seduto al posto di Varys. Pycelle è furibondo.',
+    },
+  },
+  pycCersei243: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who scorns him as unfit. He warns her not to make an enemy of the Iron Bank by putting off the Crown’s debts.',
+      it: 'La regina reggente, che lo disprezza come inetto. Lui la avverte di non inimicarsi la Banca di Ferro rinviando i debiti della Corona.',
+    },
+  },
+  pycCersei265: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who blames him for Gyles Rosby’s death and makes him admit he brings Margaery moon tea. She has him announce that Gyles left the Rosby lands to the Crown.',
+      it: 'La regina reggente, che lo accusa della morte di Gyles Rosby e lo costringe ad ammettere di portare a Margaery il tè della luna. Gli fa annunciare che Gyles ha lasciato alla Corona le terre dei Rosby.',
+    },
+  },
+  pycMargaery265: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen he visits', it: 'Regina che visita' },
+    summary: {
+      en: 'The young queen, whom he often visits. He brings her sleeping draughts, and moon tea.',
+      it: 'La giovane regina, che va spesso a trovare. Le porta pozioni per dormire, e tè della luna.',
+    },
+  },
+  pycGyles265: {
+    character: 'gyles-rosby',
+    type: { en: 'Patient', it: 'Paziente' },
+    summary: {
+      en: 'The old master of coin he tended. Gyles dies, and Cersei blames Pycelle.',
+      it: 'Il vecchio maestro del conio che aveva in cura. Gyles muore, e Cersei ne dà la colpa a Pycelle.',
+    },
+  },
+  pycHarys269: {
+    character: 'harys-swyft',
+    type: { en: 'Lord treasurer', it: 'Tesoriere' },
+    summary: {
+      en: 'The lord treasurer, with whom Pycelle governs the realm once the Faith holds the queen.',
+      it: 'Il tesoriere, con cui Pycelle governa il regno da quando la Fede tiene prigioniera la regina.',
+    },
+  },
+  pycMargaery269: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen he visits', it: 'Regina che visita' },
+    summary: {
+      en: 'The young queen, held by the Faith. Pressed, Pycelle tells the septa that he often made moon tea for Margaery.',
+      it: 'La giovane regina, prigioniera della Fede. Messo alle strette, Pycelle rivela alla septa di aver preparato spesso il tè della luna per Margaery.',
+    },
+  },
+  pycCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, held by the Faith for trial.',
+      it: 'La regina reggente, prigioniera della Fede in attesa del processo.',
+    },
+  },
+  lorCersei47: {
+    character: 'cersei-lannister',
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
+    summary: {
+      en: 'The queen mother he was to marry, now held in a cell of the Great Sept herself.',
+      it: 'La regina madre che doveva sposare, ora chiusa anche lei in una cella del Grande Tempio.',
+    },
+  },
+  lorCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Former intended bride', it: 'Ex promessa sposa' },
+    summary: {
+      en: 'The queen mother, back in the Red Keep after her walk of atonement through the city, to await her trial.',
+      it: 'La regina madre, tornata alla Fortezza Rossa dopo la camminata dell’espiazione per la città, in attesa del processo.',
+    },
+  },
+  lanCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Cousin', it: 'Cugina' },
+    summary: {
+      en: 'His cousin, the queen regent, whom Lancel confessed to having bedded. The Faith she armed now holds her for trial.',
+      it: 'La cugina, la regina reggente, con cui Lancel ha confessato di essere stato a letto. La Fede che lei ha riarmato ora la tiene prigioniera in attesa del processo.',
+    },
+  },
+  kevCersei47: {
+    character: 'cersei-lannister',
+    type: { en: 'Niece', it: 'Nipote' },
+    summary: {
+      en: 'His niece, who drove him from the small council, now held in a cell of the Great Sept.',
+      it: 'La nipote, che lo ha allontanato dal concilio ristretto, ora chiusa in una cella del Grande Tempio.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -33602,6 +34637,178 @@ export const season1Relationships = {
         kingsLanding4.cerMargaeryMatch,
       ],
     },
+    // Stage 5 (#1858). The show: "The Wars To Come" (41) to "Mother's
+    // Mercy" (50); its chapters only order the entries.
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'episode',
+      value: [
+        kingsLanding5.cerJaime41,
+        kingsLanding5.cerLancel41,
+        kingsLanding5.cerTywin41,
+        kingsLanding4.cerTyrionFled,
+        kingsLanding4.cerTommenLast,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'episode',
+      value: [
+        kingsLanding5.cerQyburn42,
+        kingsLanding5.cerKevan42,
+        kingsLanding5.cerMyrcella42,
+        kingsLanding5.cerJaime42,
+        kingsLanding5.cerMace42,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 250,
+      source: 'episode',
+      value: [
+        kingsLanding5.cerMargaery43,
+        kingsLanding5.cerTommen43,
+        kingsLanding5.cerHighSparrow43,
+        kingsLanding5.cerJaime42,
+        kingsLanding5.cerQyburn42,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 254,
+      source: 'episode',
+      value: [
+        kingsLanding5.cerHighSparrow44,
+        kingsLanding5.cerLoras44,
+        kingsLanding5.cerMace44,
+        kingsLanding5.cerTommen44,
+        kingsLanding5.cerMargaery43,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 258,
+      source: 'episode',
+      value: [
+        kingsLanding5.cerPetyr46,
+        kingsLanding5.cerOlenna46,
+        kingsLanding5.cerMargaery46,
+        kingsLanding5.cerHighSparrow44,
+        kingsLanding5.cerJaime42,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.cerHighSparrow47,
+        kingsLanding5.cerLancel47,
+        kingsLanding5.cerMargaery47,
+        kingsLanding5.cerTommen47,
+        kingsLanding5.cerOlenna46,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding5.cerQyburn48,
+        kingsLanding5.cerKevan48,
+        kingsLanding5.cerTommen48,
+        kingsLanding5.cerHighSparrow47,
+        kingsLanding5.cerLancel47,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.cerHighSparrow50,
+        kingsLanding5.cerLancel50,
+        kingsLanding5.cerQyburn50,
+        kingsLanding5.cerKevan50,
+        kingsLanding5.cerTommen50,
+      ],
+    },
+    // The books: Cersei I (229) to Cersei X (269); their episodes only
+    // order the entries.
+    {
+      episode: 41,
+      chapter: 229,
+      source: 'chapter',
+      value: [
+        kingsLanding5.cerTywin229,
+        kingsLanding5.cerJaime229,
+        kingsLanding5.cerTyrion229,
+        kingsLanding5.cerTommen229,
+        kingsLanding5.cerMargaery229,
+      ],
+    },
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'chapter',
+      value: [
+        kingsLanding5.cerKevan233,
+        kingsLanding5.cerGyles233,
+        kingsLanding5.cerLancel233,
+        kingsLanding5.cerTaena233,
+        kingsLanding5.cerTommen229,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 238,
+      source: 'chapter',
+      value: [
+        kingsLanding5.cerMargaery238,
+        kingsLanding5.cerTommen238,
+        kingsLanding5.cerTaena238,
+        kingsLanding5.cerKevan233,
+        kingsLanding5.cerJaime229,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'chapter',
+      value: [
+        kingsLanding5.cerQyburn243,
+        kingsLanding5.cerOsney243,
+        kingsLanding5.cerHarys243,
+        kingsLanding5.cerTaena243,
+        kingsLanding5.cerMargaery238,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 265,
+      source: 'chapter',
+      value: [
+        kingsLanding5.cerOrton265,
+        kingsLanding5.cerBlueBard265,
+        kingsLanding5.cerOsney265,
+        kingsLanding5.cerPycelle265,
+        kingsLanding5.cerMargaery265,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.cerHighSparrow269,
+        kingsLanding5.cerOsney269,
+        kingsLanding5.cerQyburn269,
+        kingsLanding5.cerMargaery269,
+        kingsLanding5.cerJaime269,
+      ],
+    },
   ],
   'jaime-lannister': [
     {
@@ -34535,6 +35742,125 @@ export const season1Relationships = {
         kingsLanding4.tomMargaeryPlan,
         kingsLanding4.tomKevanPapers,
         kingsLanding4.tomCerseiRegent,
+        kingsLanding4.tomJoffreyDead,
+        crown.tomMyrcella,
+      ],
+    },
+    // Stage 5 (#1858). The show: the wedding (43) to the walk (50).
+    {
+      episode: 43,
+      chapter: 250,
+      source: 'episode',
+      value: [
+        kingsLanding5.tomMargaery43,
+        kingsLanding5.tomCersei43,
+        kingsLanding4.tomJoffreyDead,
+        crown.tomJaime,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 254,
+      source: 'episode',
+      value: [
+        kingsLanding5.tomLoras44,
+        kingsLanding5.tomMargaery44,
+        kingsLanding5.tomHighSparrow44,
+        kingsLanding5.tomCersei44,
+        kingsLanding4.tomJoffreyDead,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 258,
+      source: 'episode',
+      value: [
+        kingsLanding5.tomMargaery46,
+        kingsLanding5.tomLoras46,
+        kingsLanding5.tomHighSparrow44,
+        kingsLanding5.tomCersei44,
+        kingsLanding4.tomJoffreyDead,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.tomMargaery47,
+        kingsLanding5.tomCersei47,
+        kingsLanding5.tomLoras46,
+        kingsLanding5.tomHighSparrow44,
+        kingsLanding4.tomJoffreyDead,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding5.tomKevan48,
+        kingsLanding5.tomCersei47,
+        kingsLanding5.tomMargaery47,
+        kingsLanding5.tomLoras46,
+        kingsLanding5.tomHighSparrow44,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.tomCersei50,
+        kingsLanding5.tomMargaery47,
+        kingsLanding5.tomKevan48,
+        kingsLanding5.tomLoras46,
+        kingsLanding5.tomHighSparrow44,
+      ],
+    },
+    // The books: Cersei III (238), V (250), VIII (262) and X (269).
+    {
+      episode: 43,
+      chapter: 238,
+      source: 'chapter',
+      value: [
+        kingsLanding5.tomMargaery238,
+        kingsLanding4.tomCerseiRegent,
+        kingsLanding4.tomJoffreyDead,
+        crown.tomMyrcella,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 250,
+      source: 'chapter',
+      value: [
+        kingsLanding5.tomMargaery250,
+        kingsLanding5.tomCersei250,
+        kingsLanding5.tomLoras250,
+        kingsLanding4.tomJoffreyDead,
+        crown.tomMyrcella,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 262,
+      source: 'chapter',
+      value: [
+        kingsLanding5.tomCersei262,
+        kingsLanding5.tomMargaery250,
+        kingsLanding4.tomJoffreyDead,
+        crown.tomMyrcella,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.tomMargaery269,
+        kingsLanding5.tomCersei269,
+        kingsLanding5.tomKevan269,
         kingsLanding4.tomJoffreyDead,
         crown.tomMyrcella,
       ],
@@ -35930,6 +37256,94 @@ export const season1Relationships = {
         kingsLanding3.pycMace,
       ],
     },
+    // Stage 5 (#1858). The show: the council (42 and 44), Kevan (48) and
+    // the walk (50).
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'episode',
+      value: [
+        kingsLanding5.pycQyburn42,
+        kingsLanding5.pycCersei42,
+        kingsLanding4.pycGregorLost,
+        kingsLanding4.pycTyrionTrial,
+        kingsLanding4.pycTywinKilled,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 254,
+      source: 'episode',
+      value: [
+        kingsLanding5.pycCersei44,
+        kingsLanding5.pycMace44,
+        kingsLanding5.pycQyburn42,
+        kingsLanding4.pycGregorLost,
+        kingsLanding4.pycTywinKilled,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding5.pycKevan48,
+        kingsLanding5.pycCersei48,
+        kingsLanding5.pycQyburn42,
+        kingsLanding5.pycMace44,
+        kingsLanding4.pycTywinKilled,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.pycCersei50,
+        kingsLanding5.pycKevan48,
+        kingsLanding5.pycQyburn42,
+        kingsLanding5.pycMace44,
+        kingsLanding4.pycTywinKilled,
+      ],
+    },
+    // The books: Cersei IV (243), where the Mountain is dead, IX (265) and
+    // X (269).
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'chapter',
+      value: [
+        kingsLanding5.pycQyburn243,
+        kingsLanding5.pycCersei243,
+        kingsLanding4.pycTywinKilled,
+        kingsLanding4.pycTyrionTrial,
+        kingsLanding3.pycMace,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 265,
+      source: 'chapter',
+      value: [
+        kingsLanding5.pycCersei265,
+        kingsLanding5.pycMargaery265,
+        kingsLanding5.pycGyles265,
+        kingsLanding5.pycQyburn243,
+        kingsLanding4.pycTywinKilled,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.pycHarys269,
+        kingsLanding5.pycMargaery269,
+        kingsLanding5.pycCersei269,
+        kingsLanding5.pycQyburn243,
+        kingsLanding4.pycTywinKilled,
+      ],
+    },
   ],
   // The show names him only in episode 4; the books at Eddard I (chapter 5).
   'sandor-clegane': [
@@ -36838,6 +38252,93 @@ export const season1Relationships = {
         kingsLanding3.lorRenlyDead,
       ],
     },
+    // Stage 5 (#1858). The show: Olyvar (41), the arrest (44) and the
+    // hearing (46).
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'episode',
+      value: [
+        kingsLanding5.lorMargaery41,
+        kingsLanding5.lorCersei41,
+        kingsLanding3.lorOlenna,
+        kingsLanding4.lorJoffreyFeast,
+        kingsLanding3.lorRenlyDead,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 254,
+      source: 'episode',
+      value: [
+        kingsLanding5.lorLancel44,
+        kingsLanding5.lorMargaery41,
+        kingsLanding5.lorCersei41,
+        kingsLanding3.lorOlenna,
+        kingsLanding3.lorRenlyDead,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 258,
+      source: 'episode',
+      value: [
+        kingsLanding5.lorHighSparrow46,
+        kingsLanding5.lorMargaery46,
+        kingsLanding5.lorLancel44,
+        kingsLanding5.lorOlenna46,
+        kingsLanding5.lorCersei41,
+      ],
+    },
+    // The books: Cersei VII (258), Dragonstone, and Cersei X (269).
+    {
+      episode: 44,
+      chapter: 258,
+      source: 'chapter',
+      value: [
+        kingsLanding5.lorCersei258,
+        kingsLanding5.lorMargaery258,
+        stormlands2.lorMace,
+        kingsLanding4.lorBrienneDoubt,
+        stormlands2.lorRenlyDeadBook,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.lorMargaery269,
+        kingsLanding5.lorCersei269,
+        stormlands2.lorMace,
+        kingsLanding4.lorBrienneDoubt,
+        stormlands2.lorRenlyDeadBook,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.lorCersei47,
+        kingsLanding5.lorHighSparrow46,
+        kingsLanding5.lorMargaery46,
+        kingsLanding5.lorLancel44,
+        kingsLanding5.lorOlenna46,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.lorCersei50,
+        kingsLanding5.lorHighSparrow46,
+        kingsLanding5.lorMargaery46,
+        kingsLanding5.lorLancel44,
+        kingsLanding5.lorOlenna46,
+      ],
+    },
   ],
   // The Hound is named in the show only in episode 4.
   'mycah': [
@@ -36997,6 +38498,95 @@ export const season1Relationships = {
       chapter: 141,
       source: 'chapter',
       value: [followUp4.lanTyrionFormer],
+    },
+    // Stage 5 (#1858). The show: the wake (41), the Faith Militant (44),
+    // Petyr (46), the arrest (47) and the confession (50).
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'episode',
+      value: [kingsLanding5.lanCersei41, crown.lanRobertDead],
+    },
+    {
+      episode: 44,
+      chapter: 254,
+      source: 'episode',
+      value: [
+        kingsLanding5.lanLoras44,
+        kingsLanding5.lanHighSparrow44,
+        kingsLanding5.lanCersei41,
+        crown.lanRobertDead,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 258,
+      source: 'episode',
+      value: [
+        kingsLanding5.lanPetyr46,
+        kingsLanding5.lanLoras44,
+        kingsLanding5.lanHighSparrow44,
+        kingsLanding5.lanCersei41,
+        crown.lanRobertDead,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.lanCersei47,
+        kingsLanding5.lanHighSparrow47,
+        kingsLanding5.lanLoras44,
+        kingsLanding5.lanPetyr46,
+        crown.lanRobertDead,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.lanCersei50,
+        kingsLanding5.lanHighSparrow47,
+        kingsLanding5.lanLoras44,
+        kingsLanding5.lanPetyr46,
+        crown.lanRobertDead,
+      ],
+    },
+    // The books: the funeral in Cersei II (233) and Darry in Jaime IV
+    // (256).
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'chapter',
+      value: [
+        kingsLanding5.lanCersei233,
+        kingsLanding5.lanKevan233,
+        followUp4.lanTyrionFormer,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 256,
+      source: 'chapter',
+      value: [
+        kingsLanding5.lanJaime256,
+        kingsLanding5.lanCersei256,
+        kingsLanding5.lanKevan256,
+        followUp4.lanTyrionFormer,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.lanCersei269,
+        kingsLanding5.lanJaime256,
+        kingsLanding5.lanKevan256,
+        followUp4.lanTyrionFormer,
+      ],
     },
   ],
   // At his book gate, Sansa V (chapter 58), he is only drunk at court; Sansa
@@ -37370,6 +38960,89 @@ export const season1Relationships = {
         kingsLanding4.kevTywinKilled,
         kingsLanding4.kevTyrionFled,
         kingsLanding4.kevJaimeBack,
+      ],
+    },
+    // Stage 5 (#1858). The show: the small council (42), the Hand (48) and
+    // the walk (50).
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'episode',
+      value: [
+        kingsLanding5.kevCersei42,
+        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTyrionFled,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.kevCersei47,
+        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTyrionFled,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 326,
+      source: 'episode',
+      value: [
+        kingsLanding5.kevCersei48,
+        kingsLanding5.kevPycelle48,
+        kingsLanding5.kevTommen48,
+        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTyrionFled,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.kevCersei50,
+        kingsLanding5.kevPycelle48,
+        kingsLanding5.kevTommen48,
+        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTyrionFled,
+      ],
+    },
+    // The books: Cersei II (233), Jaime II (242) and Cersei X (269).
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'chapter',
+      value: [
+        kingsLanding5.kevCersei233,
+        kingsLanding5.kevLancel233,
+        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTyrionFled,
+        kingsLanding4.kevJaimeBack,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 242,
+      source: 'chapter',
+      value: [
+        kingsLanding5.kevJaime242,
+        kingsLanding5.kevCersei233,
+        kingsLanding5.kevLancel233,
+        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTyrionFled,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.kevCersei269,
+        kingsLanding5.kevJaime242,
+        kingsLanding5.kevLancel233,
+        kingsLanding4.kevTywinKilled,
+        kingsLanding4.kevTyrionFled,
       ],
     },
   ],
