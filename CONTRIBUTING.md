@@ -173,17 +173,21 @@ Entries without `source` are episode↔chapter anchors: run
 ## Recording provenance
 
 Evidence is data, not prose files. `docs/content-provenance/sources.json` pins
-every wiki revision read: append entries, never rewrite earlier ones.
+every wiki revision read: add entries, never rewrite earlier ones. Its keys are
+sorted, so two branches that pin different pages touch different lines and
+GitHub merges them; `scripts/provenance-pin.test.mjs` fails on a key out of
+order.
 
-`npm run provenance:pin -- --series <slug> "Title" ["Title" …]` does the
-appending. A title already pinned from that wiki, or one that redirects to a
-pinned page, keeps its key and revision; any other title is read at its latest
-revision and appended. A title pinned under several keys reuses the plainest
-(`en-Chapter_433.json` over `issue815-en-Chapter_433.json`). The file is re-read
-just before writing, so another session's appends survive. Each title prints its
-key and the cached wikitext under `.gate/wiki/<slug>/revisions/` to read;
-`--dry-run` writes nothing to `sources.json`. New keys are `en-<Title>.json` for
-One Piece (with `-<revision>` when another title already holds that key) and
+`npm run provenance:pin -- --series <slug> "Title" ["Title" …]` does the adding.
+A title already pinned from that wiki, or one that redirects to a pinned page,
+keeps its key and revision; any other title is read at its latest revision and
+inserted at its key's sorted place. A title pinned under several keys reuses the
+plainest (`en-Chapter_433.json` over `issue815-en-Chapter_433.json`), the lowest
+key between equally plain ones. The file is re-read just before writing, so
+another session's pins survive. Each title prints its key and the cached
+wikitext under `.gate/wiki/<slug>/revisions/` to read; `--dry-run` writes
+nothing to `sources.json`. New keys are `en-<Title>.json` for One Piece (with
+`-<revision>` when another title already holds that key) and
 `hxh-en-<Title>-<revision>.json` for Hunter x Hunter. Game of Thrones pins from
 two wikis: the Game of Thrones Wiki (the show, the default) as
 `got-en-<Title>-<revision>.json`, and with `--wiki books` the Ice and Fire Wiki

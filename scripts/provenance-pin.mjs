@@ -1,8 +1,10 @@
 // Pins wiki revisions into `docs/content-provenance/sources.json`:
 // `npm run provenance:pin -- --series <slug> [--wiki books] "Title" ["Title" …] [--dry-run]`.
 // A title already pinned from the series' wiki keeps its revision; any other
-// is read at its latest revision and appended, never rewriting an entry. Each
-// title prints its key and the cached wikitext to read.
+// is read at its latest revision and inserted at its key's sorted place, never
+// rewriting an entry: two branches pinning different pages then touch different
+// lines and merge cleanly (#1901). Each title prints its key and the cached
+// wikitext to read.
 import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
@@ -149,7 +151,7 @@ function plainness(key, title, prefix) {
 
 /**
  * Each title pinned from a series' English wiki, under its plainest key;
- * between equally plain keys, the first in the file.
+ * between equally plain keys, the first in the file, which is the lowest.
  * @param {Record<string, Source>} sources The pinned sources.
  * @param {string} api The wiki's English `api.php`.
  * @param {string} prefix The wiki's key prefix.
@@ -256,7 +258,7 @@ async function pinnedPage(title, { prefix, wiki, sources }) {
 
 /**
  * Pins one title and caches its wikitext: the pinned key, or a new key and
- * the entry to append. A missing page throws.
+ * the entry to add. A missing page throws.
  * @param {string} asked The title as asked, underscores or spaces.
  * @param {Target & { sources: Record<string, Source> }} pin The key prefix, the wiki and the pinned sources.
  * @returns {Promise<Pin>} The key, the wikitext file and the entry when it is new.
@@ -336,19 +338,28 @@ export async function pinAll(titles, { prefix, wiki }, pinned) {
 }
 
 /**
- * The manifest's text with its sources replaced, formatted as the file is,
- * so earlier entries keep every byte and new ones follow them.
+ * The manifest's text with its sources replaced, formatted as the file is
+ * and sorted by key, so every entry keeps its bytes and a new one lands
+ * between its neighbours, not at the end where every other branch adds too.
  * @param {Record<string, unknown>} manifest The parsed manifest.
  * @param {Record<string, Source>} sources Its sources, with the new entries.
  * @returns {string} The file's new text.
  */
 export function manifestText(manifest, sources) {
-  return `${JSON.stringify({ ...manifest, sources }, undefined, 2)}\n`
+  // By UTF-16 code unit, as `<` compares: the order is the same on every
+  // machine, which a locale’s collation would not promise.
+  const sorted = Object.fromEntries(
+    Object.keys(sources)
+      .toSorted((a, b) => Number(a > b) - Number(a < b))
+      .map((key) => [key, sources[key]]),
+  )
+
+  return `${JSON.stringify({ ...manifest, sources: sorted }, undefined, 2)}\n`
 }
 
 /**
- * Appends the new sources to the manifest file unless this is a dry run,
- * and says how many there were.
+ * Adds the new sources to the manifest file unless this is a dry run, and
+ * says how many there were.
  * @param {string} file The manifest file.
  * @param {Record<string, Source>} pinned The sources as first read.
  * @param {Record<string, Source>} sources The sources with the new entries.
@@ -359,22 +370,22 @@ export function save(file, pinned, sources, dryRun) {
     ([key]) => !Object.hasOwn(pinned, key),
   )
   if (!dryRun && added.length > 0) {
-    append(file, added)
+    add(file, added)
   }
   const done =
-    dryRun ? 'dry run: nothing written' : `appended to ${path.basename(file)}`
+    dryRun ? 'dry run: nothing written' : `added to ${path.basename(file)}`
   console.error(`${String(added.length)} new, ${done}`)
 }
 
 /**
- * Appends entries to the manifest as it is now, not as it was read before a
- * long run of requests: another session may have appended meanwhile. A key
+ * Adds entries to the manifest as it is now, not as it was read before a
+ * long run of requests: another session may have added some meanwhile. A key
  * it already holds for another entry stops the write. The new text replaces
  * the file in one rename, so a reader never sees half of it.
  * @param {string} file The manifest file.
  * @param {[string, Source][]} added The new entries.
  */
-function append(file, added) {
+function add(file, added) {
   const manifest = JSON.parse(readFileSync(file, 'utf8'))
   for (const [key, source] of added) {
     const held = manifest.sources[key]
