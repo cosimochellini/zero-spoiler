@@ -7479,16 +7479,16 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
     summary: {
-      en: 'Littlefinger, who took Sansa north to Winterfell. He pointed out that Brienne was accused of Renly’s murder, and his men chased her from the inn.',
-      it: 'Ditocorto, che ha portato Sansa a nord, a Grande Inverno. Ha fatto notare che Brienne era stata accusata dell’omicidio di Renly, e gli uomini di Petyr l’hanno inseguita fuori dalla locanda.',
+      en: 'Littlefinger, who took Sansa north to Winterfell. He pointed out that Brienne was accused of Renly’s murder, and Petyr’s men chased Brienne from the inn.',
+      it: 'Ditocorto, che ha portato Sansa a nord, a Grande Inverno. Ha fatto notare che Brienne era stata accusata dell’omicidio di Renly, e gli uomini di Petyr hanno inseguito Brienne fuori dalla locanda.',
     },
   },
   briPetyr42: {
     character: 'petyr-baelish',
     type: { en: 'Sansa’s guardian', it: 'Tutore di Sansa' },
     summary: {
-      en: 'Littlefinger, who travels with Sansa. He points out that Brienne was accused of Renly’s murder, and his men chase her from the inn.',
-      it: 'Ditocorto, che viaggia con Sansa. Fa notare che Brienne è stata accusata dell’omicidio di Renly, e gli uomini di Petyr la inseguono fuori dalla locanda.',
+      en: 'Littlefinger, who travels with Sansa. He points out that Brienne was accused of Renly’s murder, and Petyr’s men chase Brienne from the inn.',
+      it: 'Ditocorto, che viaggia con Sansa. Fa notare che Brienne è stata accusata dell’omicidio di Renly, e gli uomini di Petyr inseguono Brienne fuori dalla locanda.',
     },
   },
   briPodrick42: {
@@ -7544,7 +7544,7 @@ const winterfell5 = {
     type: { en: 'Renly’s killer', it: 'Assassino di Renly' },
     summary: {
       en: 'The king she blames for Renly’s murder. She leaves her watch when his army comes, finds Stannis wounded after the battle and swings her sword.',
-      it: 'Il re che ritiene colpevole dell’omicidio di Renly. Lascia il suo posto di guardia quando arriva l’esercito di Stannis, lo trova ferito dopo la battaglia e cala la spada.',
+      it: 'Il re che ritiene colpevole dell’omicidio di Renly. Brienne lascia il suo posto di guardia quando arriva l’esercito di Stannis, lo trova ferito dopo la battaglia e cala la spada.',
     },
   },
   briSansa50: {

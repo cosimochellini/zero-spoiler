@@ -26329,8 +26329,8 @@ const winterfell5 = {
     character: 'stannis-baratheon',
     type: { en: 'Claimant', it: 'Pretendente' },
     summary: {
-      en: 'The claimant whose army she sees meet the Boltons before Winterfell as she lights the candle.',
-      it: 'Il pretendente il cui esercito vede scontrarsi con i Bolton davanti a Grande Inverno mentre accende la candela.',
+      en: 'The claimant whose army she sees meet the Boltons before Winterfell after she lights the candle.',
+      it: 'Il pretendente il cui esercito vede scontrarsi con i Bolton davanti a Grande Inverno dopo aver acceso la candela.',
     },
   },
   sanPetyr236: {
@@ -26946,7 +26946,7 @@ const winterfell5 = {
     type: { en: 'Girl they seek', it: 'Ragazza che cercano' },
     summary: {
       en: 'Catelyn’s elder daughter, whom Pod spots at an inn with Littlefinger. She turns Brienne away.',
-      it: 'La figlia maggiore di Catelyn, che Pod nota in una locanda con Ditocorto. Respinge Brienne.',
+      it: 'La figlia maggiore di Catelyn, che Pod nota in una locanda con Ditocorto. Sansa respinge Brienne.',
     },
   },
   podPetyr45: {
@@ -27225,16 +27225,16 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Lord Protector', it: 'Lord Protettore' },
     summary: {
-      en: 'The Lord Protector, who grants Nestor and his heirs the Gates of the Moon. Nestor warned Petyr that Yohn Royce was gathering lords to remove Petyr.',
-      it: 'Il Lord Protettore, che concede a Nestor e ai suoi eredi le Porte della Luna. Nestor ha avvertito Petyr che Yohn Royce radunava dei lord per deporlo.',
+      en: 'The Lord Protector, who granted Nestor and his heirs the Gates of the Moon. Nestor warned Petyr that Yohn Royce was gathering lords to remove Petyr.',
+      it: 'Il Lord Protettore, che ha concesso a Nestor e ai suoi eredi le Porte della Luna. Nestor ha avvertito Petyr che Yohn Royce radunava dei lord per deporlo.',
     },
   },
   nesSansa236: {
     character: 'sansa-stark',
     type: { en: 'Witness', it: 'Testimone' },
     summary: {
-      en: 'The girl Petyr calls his daughter Alayne, who tells Nestor the singer killed Lady Lysa.',
-      it: 'La ragazza che Petyr chiama sua figlia Alayne, che dice a Nestor che è stato il cantore a uccidere lady Lysa.',
+      en: 'The girl Petyr calls his daughter Alayne, who told Nestor the singer killed Lady Lysa.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne, che ha detto a Nestor che è stato il cantore a uccidere lady Lysa.',
     },
   },
   nesMarillion236: {
