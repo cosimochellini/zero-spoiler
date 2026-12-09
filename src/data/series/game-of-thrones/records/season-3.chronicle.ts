@@ -1084,8 +1084,8 @@ export const season3Chronicles = {
       [42, 243],
       { it: 'Maestro dei sussurri', en: 'Master of whisperers' },
       {
-        it: 'Dei cacciatori di taglie portano a [[cersei-lannister|Cersei]] la testa dell’ennesimo nano che non è Tyrion. Cersei vuole che sia buttata via, ma Qyburn chiede con garbo di tenerla, perché potrebbe servirgli per i suoi esperimenti. Al concilio ristretto Cersei annuncia che il re ha nominato Qyburn maestro dei sussurri. Il Gran Maestro [[pycelle|Pycelle]] è indignato: l’ordine dei maestri ha cacciato Qyburn per i suoi esperimenti sugli uomini vivi.',
-        en: 'Bounty hunters bring [[cersei-lannister|Cersei]] the head of another dwarf who is not Tyrion. Cersei wants it disposed of, but Qyburn politely asks to keep it, as it might be of use in his experiments. At the small council Cersei announces that the king has named Qyburn master of whisperers. Grand Maester [[pycelle|Pycelle]] is outraged: the order of maesters threw Qyburn out for experimenting on living men.',
+        it: 'Dei cacciatori di taglie portano a [[cersei-lannister|Cersei]] la testa dell’ennesimo nano che non è Tyrion. Cersei vuole che sia buttata via, ma Qyburn chiede con garbo di tenerla, perché potrebbe servirgli per i suoi esperimenti. Al concilio ristretto Cersei annuncia che il re ha nominato Qyburn maestro dei sussurri. Il Gran Maestro [[pycelle|Pycelle]] è indignato: l’ordine dei maestri ha cacciato Qyburn per i suoi esperimenti sugli esseri umani.',
+        en: 'Bounty hunters bring [[cersei-lannister|Cersei]] the head of another dwarf who is not Tyrion. Cersei wants it disposed of, but Qyburn politely asks to keep it, as it might be of use in his experiments. At the small council Cersei announces that the king has named Qyburn master of whisperers. Grand Maester [[pycelle|Pycelle]] is outraged: the order of maesters threw Qyburn out for experimenting on people.',
       },
     ),
     onScreen(
@@ -1097,7 +1097,7 @@ export const season3Chronicles = {
       },
     ),
     onScreen(
-      [48, 269],
+      [48, 326],
       { it: 'Visita in cella', en: 'A visit to the cell' },
       {
         it: 'Qyburn va a trovare [[cersei-lannister|Cersei]] nella sua cella sotto il Grande Tempio di Baelor. Le dice che presto comincerà il processo, per fornicazione, tradimento, incesto e l’omicidio di re [[robert-baratheon|Robert]], e Cersei chiama ogni accusa una menzogna. Qyburn le dice che il Gran Maestro [[pycelle|Pycelle]] ha convocato lo zio di lei, [[kevan-lannister|Kevan]], come Primo Cavaliere, e che [[tommen-baratheon|Tommen]] non vede nessuno e non mangia. Prima di andarsene, Qyburn assicura a Cersei che il lavoro sul loro progetto segreto continua.',
@@ -1129,6 +1129,22 @@ export const season3Chronicles = {
       },
     ),
     inBooks(
+      [43, 250],
+      { it: 'I burattinai', en: 'The puppeteers' },
+      {
+        it: 'Qyburn porta a [[cersei-lannister|Cersei]] notizie da Dorne, e la voce di uno spettacolo di burattini sedizioso. Cersei ordina di mettere a morte i quattro burattinai, ma Qyburn chiede le donne per i suoi esperimenti. Cersei gli ha già dato la sua ancella Senelle, e Qyburn dice che Senelle non è durata. Cersei ricorda le urla di Senelle nel buio delle celle nere, e concede le donne a Qyburn.',
+        en: 'Qyburn brings [[cersei-lannister|Cersei]] news from Dorne, and word of a treasonous puppet show. Cersei orders the four puppeteers put to death, but Qyburn asks for the women for his experiments. Cersei has already given him her maid Senelle, and Qyburn says that Senelle did not last. Cersei remembers Senelle screaming in the dark of the black cells, and grants Qyburn the women.',
+      },
+    ),
+    inBooks(
+      [44, 258],
+      { it: 'Un campione pronto', en: 'A champion ready' },
+      {
+        it: 'Qyburn dice a [[cersei-lannister|Cersei]] di avere un campione pronto a prendere il posto di [[loras-tyrell|Loras]], se Loras dovesse cadere a Roccia del Drago. Cersei ne dubita: i fabbri che ha assoldato dicono che nessun uomo potrebbe reggere il peso dell’armatura chiesta da Qyburn. Quella notte [[falyse-stokeworth|Falyse Stokeworth]] arriva malconcia, e Cersei, temendo ciò che Falyse potrebbe dire, chiama Qyburn perché la porti nelle celle nere.',
+        en: 'Qyburn tells [[cersei-lannister|Cersei]] that he has a champion ready to take [[loras-tyrell|Loras]]’s place, should Loras fall at Dragonstone. Cersei doubts it: the smiths she hired say that no man could bear the weight of the armour Qyburn has asked for. That night [[falyse-stokeworth|Falyse Stokeworth]] arrives battered, and Cersei, fearing what Falyse may say, summons Qyburn to take Falyse down to the black cells.',
+      },
+    ),
+    inBooks(
       [44, 262],
       { it: 'Maegi', en: 'Maegi' },
       {
@@ -1148,8 +1164,8 @@ export const season3Chronicles = {
       [47, 269],
       { it: 'Fuori dal concilio', en: 'Off the council' },
       {
-        it: 'Dopo due giorni in cui a [[cersei-lannister|Cersei]] è stato impedito di dormire, Qyburn va da lei in cella. Non può riportarla a casa: sarà processata per omicidio, tradimento e fornicazione, dallo stesso tribunale di [[margaery-tyrell|Margaery]]. Qyburn ha consegnato il [[blue-bard|Bardo Blu]] alla Fede, e sotto la loro tortura il cantore canta ancora la canzone che gli hanno insegnato. Dalla caduta di Cersei, Qyburn è stato escluso dal concilio ristretto, ma dirige ancora gli informatori. Dice che il suo campione è pronto, e su ordine di Cersei scrive a [[jaime-lannister|Jaime]], supplicandolo di venire a salvarla.',
-        en: 'After two days in which [[cersei-lannister|Cersei]] has been kept from sleep in her cell, Qyburn comes to her. He cannot take her home: she will be tried for murder, treason and fornication, by the same court as [[margaery-tyrell|Margaery]]. Qyburn has handed the [[blue-bard|Blue Bard]] to the Faith, and under their torture the singer still sings the song they taught him. Since her fall, Qyburn has been put off the small council, though he still runs the whisperers. He says his champion is ready, and at Cersei’s bidding he writes to [[jaime-lannister|Jaime]], begging Jaime to come and save her.',
+        it: 'Dopo due giorni in cui a [[cersei-lannister|Cersei]] è stato impedito di dormire, Qyburn va da lei in cella. Non può riportarla a casa: sarà processata per omicidio, tradimento e fornicazione, dallo stesso tribunale di [[margaery-tyrell|Margaery]]. Qyburn ha consegnato il [[blue-bard|Bardo Blu]] alla Fede, e sotto la loro tortura il cantore canta ancora la canzone che gli hanno insegnato Qyburn e Cersei. Dalla caduta di Cersei, Qyburn è stato escluso dal concilio ristretto, ma dirige ancora gli informatori. Qyburn dice che il proprio campione è pronto, e su ordine di Cersei scrive a [[jaime-lannister|Jaime]], supplicandolo di venire a salvarla.',
+        en: 'After two days in which [[cersei-lannister|Cersei]] has been kept from sleep in her cell, Qyburn comes to her. He cannot take her home: she will be tried for murder, treason and fornication, by the same court as [[margaery-tyrell|Margaery]]. Qyburn has handed the [[blue-bard|Blue Bard]] to the Faith, and under their torture the singer still sings the song Qyburn and Cersei taught him. Since her fall, Qyburn has been put off the small council, though he still runs the whisperers. Qyburn says his champion is ready, and at Cersei’s bidding he writes to [[jaime-lannister|Jaime]], begging Jaime to come and save her.',
       },
     ),
   ],

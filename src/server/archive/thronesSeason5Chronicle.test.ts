@@ -139,9 +139,23 @@ const STORIES: Row[] = [
   {
     id: 'cersei-lannister',
     medium: 'books',
+    episode: 43,
+    chapter: 250,
+    title: 'No payment',
+  },
+  {
+    id: 'cersei-lannister',
+    medium: 'books',
     episode: 44,
     chapter: 254,
     title: 'The barefoot septon',
+  },
+  {
+    id: 'cersei-lannister',
+    medium: 'books',
+    episode: 44,
+    chapter: 258,
+    title: 'A fortnight for Dragonstone',
   },
   {
     id: 'cersei-lannister',
@@ -191,6 +205,13 @@ const STORIES: Row[] = [
     episode: 41,
     chapter: 234,
     title: 'The smell of the bier',
+  },
+  {
+    id: 'tommen-baratheon',
+    medium: 'books',
+    episode: 43,
+    chapter: 238,
+    title: 'Wine at the feast',
   },
   {
     id: 'tommen-baratheon',
@@ -312,6 +333,13 @@ const STORIES: Row[] = [
     title: 'Dragonstone in a fortnight',
   },
   {
+    id: 'loras-tyrell',
+    medium: 'books',
+    episode: 44,
+    chapter: 262,
+    title: 'The assault on Dragonstone',
+  },
+  {
     id: 'lancel-lannister',
     medium: 'show',
     episode: 41,
@@ -392,7 +420,7 @@ const STORIES: Row[] = [
     id: 'qyburn',
     medium: 'show',
     episode: 48,
-    chapter: 269,
+    chapter: 326,
     title: 'A visit to the cell',
   },
   {
@@ -415,6 +443,20 @@ const STORIES: Row[] = [
     episode: 42,
     chapter: 243,
     title: 'An ebony box',
+  },
+  {
+    id: 'qyburn',
+    medium: 'books',
+    episode: 43,
+    chapter: 250,
+    title: 'The puppeteers',
+  },
+  {
+    id: 'qyburn',
+    medium: 'books',
+    episode: 44,
+    chapter: 258,
+    title: 'A champion ready',
   },
   { id: 'qyburn', medium: 'books', episode: 44, chapter: 262, title: 'Maegi' },
   {
@@ -444,6 +486,13 @@ const STORIES: Row[] = [
     episode: 42,
     chapter: 243,
     title: 'The Iron Bank',
+  },
+  {
+    id: 'pycelle',
+    medium: 'books',
+    episode: 44,
+    chapter: 262,
+    title: 'Doors best left closed',
   },
   {
     id: 'pycelle',
@@ -511,6 +560,13 @@ const STORIES: Row[] = [
   {
     id: 'osmund-kettleblack',
     medium: 'books',
+    episode: 41,
+    chapter: 234,
+    title: 'The two gaolers',
+  },
+  {
+    id: 'osmund-kettleblack',
+    medium: 'books',
     episode: 42,
     chapter: 253,
     title: 'Command of the Kingsguard',
@@ -528,6 +584,13 @@ const STORIES: Row[] = [
     episode: 42,
     chapter: 243,
     title: 'A secret admirer',
+  },
+  {
+    id: 'taena-merryweather',
+    medium: 'books',
+    episode: 44,
+    chapter: 258,
+    title: 'Questions in bed',
   },
   {
     id: 'taena-merryweather',

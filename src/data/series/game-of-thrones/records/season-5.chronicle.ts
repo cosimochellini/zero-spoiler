@@ -15,10 +15,9 @@ import { inBooks, onScreen } from './chronicle'
  * Cersei's regency in different scenes, so every story is one medium's. A
  * show story sits at the King's Landing chapter its episode adapts: Cersei
  * II, 233, for the wake of 41 and Qyburn's Mountain in 43 (Cersei's own 41
- * at Cersei VIII, 262, for the witch); Cersei IV, 243, for the council of
- * 42; Cersei III, 238, for the wedding of 43; Cersei VII, 258, for Loras's
- * arrest of 44; Cersei IX and X, 265 and 269, for the hearing of 46 and the
- * cells of 47 and 48. A story
+ * at Cersei VIII, 262, for the witch); Cersei IV, 243, for the council of 42; Cersei III, 238, for the
+ * wedding of 43; Cersei VII, 258, for Loras's arrest of 44; Cersei IX and
+ * X, 265 and 269, for the hearing of 46 and the cells of 47. A story
  * that links the High Sparrow sits at 262 or later, his chapter gate. The
  * books tell Kevan's return as Hand in Cersei I of A Dance with Dragons
  * (326) and the walk of atonement in Cersei II (337), so the show's 48 and
@@ -64,8 +63,8 @@ export const season5Chronicles = {
       [47, 269],
       { it: 'I molti e i pochi', en: 'The many and the few' },
       {
-        it: '[[olenna-tyrell|Olenna Tyrell]] pretende che l’Alto Passero liberi i nipoti, [[loras-tyrell|Loras]] e [[margaery-tyrell|Margaery]]. Lui rifiuta: le leggi degli dèi devono valere per tutti allo stesso modo. Olenna non riesce a comprarlo, e quando minaccia di fermare il cibo dei Tyrell, l’Alto Passero le dice di pensare a che cosa accade quando i molti smettono di temere i pochi. Poi [[cersei-lannister|Cersei]] lo raggiunge in un’antica cappella sotto il tempio per parlare del processo a Margaery. L’Alto Passero rivolge il discorso contro Cersei, entra fratello [[lancel-lannister|Lancel]], e l’Alto Passero fa prendere in custodia la regina madre da alcune septa.',
-        en: '[[olenna-tyrell|Olenna Tyrell]] demands that the High Sparrow free her grandchildren, [[loras-tyrell|Loras]] and [[margaery-tyrell|Margaery]]. He refuses: the gods’ laws must apply to everyone alike. Olenna cannot buy him, and when she threatens to stop the Tyrells’ food, he tells her to think about what happens when the many stop fearing the few. Then [[cersei-lannister|Cersei]] comes to him in an old chapel beneath the sept to talk about Margaery’s trial. The High Sparrow turns the talk on Cersei, Brother [[lancel-lannister|Lancel]] steps in, and the High Sparrow has septas take the queen mother into custody.',
+        it: '[[olenna-tyrell|Olenna Tyrell]] pretende che l’Alto Passero liberi i nipoti, [[loras-tyrell|Loras]] e [[margaery-tyrell|Margaery]]. Lui rifiuta: le leggi degli dèi devono valere per tutti allo stesso modo. Olenna non riesce a comprarlo, e quando minaccia di fermare il cibo dei Tyrell, l’Alto Passero le dice di pensare a che cosa accade quando i molti smettono di temere i pochi. Poi [[cersei-lannister|Cersei]] lo raggiunge in una cappella più antica del Grande Tempio di Baelor per parlare del processo a Margaery. L’Alto Passero rivolge il discorso contro Cersei, entra fratello [[lancel-lannister|Lancel]], e l’Alto Passero fa prendere in custodia la regina madre da alcune septa.',
+        en: '[[olenna-tyrell|Olenna Tyrell]] demands that the High Sparrow free her grandchildren, [[loras-tyrell|Loras]] and [[margaery-tyrell|Margaery]]. He refuses: the gods’ laws must apply to everyone alike. Olenna cannot buy him, and when she threatens to stop the Tyrells’ food, he tells her to think about what happens when the many stop fearing the few. Then [[cersei-lannister|Cersei]] comes to him in a chapel older than the Great Sept to talk about Margaery’s trial. The High Sparrow turns the talk on Cersei, Brother [[lancel-lannister|Lancel]] steps in, and the High Sparrow has septas take the queen mother into custody.',
       },
     ),
     onScreen(
@@ -171,8 +170,8 @@ export const season5Chronicles = {
       [42, 243],
       { it: 'Uno scudo contro Kevan', en: 'A shield against Kevan' },
       {
-        it: 'Ser Harys Swyft è il suocero di [[kevan-lannister|Kevan]], lo zio di [[cersei-lannister|Cersei]]. Cersei nomina Harys suo Primo Cavaliere nel nuovo concilio ristretto, un concilio di uomini che giudica docili e leali. Considera quella scelta uno scudo contro qualunque minaccia possa venire da Kevan. Al tavolo del concilio Harys siede accanto a [[orton-merryweather|Orton Merryweather]] e ad [[aurane-waters|Aurane Waters]] quando Cersei decide di rinviare i debiti della corona verso la Fede e la Banca di Ferro, nonostante l’avvertimento di [[pycelle|Pycelle]].',
-        en: 'Ser Harys Swyft is the father-in-law of [[cersei-lannister|Cersei]]’s uncle [[kevan-lannister|Kevan]]. Cersei names Harys her Hand on her new small council, a council of men she thinks meek and loyal. She sees the choice as a shield against any threat Kevan might pose. At the council table Harys sits beside [[orton-merryweather|Orton Merryweather]] and [[aurane-waters|Aurane Waters]] when Cersei decides to put off the crown’s debts to the Faith and to the Iron Bank, over [[pycelle|Pycelle]]’s warning.',
+        it: 'Ser Harys Swyft è il suocero di [[kevan-lannister|Kevan]], lo zio di [[cersei-lannister|Cersei]]. Cersei nomina Harys suo Primo Cavaliere nel nuovo concilio ristretto, un concilio di uomini che giudica docili e leali. Considera quella scelta uno scudo contro qualunque minaccia possa venire da Kevan. Harys è nel concilio, con [[orton-merryweather|Orton Merryweather]] e [[aurane-waters|Aurane Waters]], quando Cersei decide di rinviare i debiti della corona verso la Fede e la Banca di Ferro, nonostante l’avvertimento di [[pycelle|Pycelle]].',
+        en: 'Ser Harys Swyft is the father-in-law of [[cersei-lannister|Cersei]]’s uncle [[kevan-lannister|Kevan]]. Cersei names Harys her Hand on her new small council, a council of men she thinks meek and loyal. She sees the choice as a shield against any threat Kevan might pose. Harys is on the council, with [[orton-merryweather|Orton Merryweather]] and [[aurane-waters|Aurane Waters]], when Cersei decides to put off the crown’s debts to the Faith and to the Iron Bank, over [[pycelle|Pycelle]]’s warning.',
       },
     ),
     inBooks(
@@ -215,16 +214,16 @@ export const season5Chronicles = {
       [43, 250],
       { it: 'A cena con la regina', en: 'Dinner with the queen' },
       {
-        it: 'Falyse Stokeworth e il marito, [[balman-byrch|ser Balman Byrch]], cenano con [[cersei-lannister|Cersei]]. Falyse porta la notizia che la madre, lady Tanda, è caduta da cavallo e si è rotta l’anca. Cersei induce i due a credere che tema che [[bronn|Bronn]] nasconda Tyrion o raccolga spade per lui, e che voglia uccidere [[tommen-baratheon|Tommen]]. Falyse e Balman assicurano a Cersei che chiamare Tyrion il figlio della sorella di Falyse, [[lollys-stokeworth|Lollys]], è stata un’idea soltanto di Bronn, e Balman capisce che la regina vorrebbe vedere Bronn tolto di mezzo.',
-        en: 'Falyse Stokeworth and her husband, [[balman-byrch|Ser Balman Byrch]], dine with [[cersei-lannister|Cersei]]. Falyse brings word that her mother, Lady Tanda, has been thrown from her horse and broken her hip. Cersei leads the pair to believe that she fears [[bronn|Bronn]] is hiding Tyrion or gathering swords for him, and may mean to kill [[tommen-baratheon|Tommen]]. Falyse and Balman assure Cersei that naming the son of Falyse’s sister [[lollys-stokeworth|Lollys]] Tyrion was Bronn’s doing alone, and Balman understands that the queen would like Bronn removed.',
+        it: 'Falyse Stokeworth e il marito, [[balman-byrch|ser Balman Byrch]], cenano con [[cersei-lannister|Cersei]]. Falyse porta la notizia che la madre, lady Tanda, è caduta da cavallo e si è rotta l’anca. Cersei induce i due a credere che tema che [[bronn|Bronn]] nasconda Tyrion o raccolga spade per lui, e che Bronn voglia uccidere [[tommen-baratheon|Tommen]]. Falyse e Balman assicurano a Cersei che chiamare Tyrion il figlio della sorella di Falyse, [[lollys-stokeworth|Lollys]], è stata un’idea soltanto di Bronn, e Balman capisce che la regina vorrebbe vedere Bronn tolto di mezzo.',
+        en: 'Falyse Stokeworth and her husband, [[balman-byrch|Ser Balman Byrch]], dine with [[cersei-lannister|Cersei]]. Falyse brings word that her mother, Lady Tanda, has been thrown from her horse and broken her hip. Cersei leads the pair to believe that she fears [[bronn|Bronn]] is hiding Tyrion or gathering swords for him, and that Bronn may mean to kill [[tommen-baratheon|Tommen]]. Falyse and Balman assure Cersei that naming the son of Falyse’s sister [[lollys-stokeworth|Lollys]] Tyrion was Bronn’s doing alone, and Balman understands that the queen would like Bronn removed.',
       },
     ),
     inBooks(
       [44, 258],
       { it: 'Lord Stokeworth', en: 'Lord Stokeworth' },
       {
-        it: 'A notte fonda Falyse si presenta da [[cersei-lannister|Cersei]], malconcia, e implora di essere ascoltata. Il marito, [[balman-byrch|ser Balman]], è morto: [[bronn|Bronn]] lo ha battuto in duello, lo ha costretto a confessare chi lo aveva mandato, poi lo ha ucciso. Bronn ha detto a Falyse di andarsene se non voleva fare la stessa fine, e quando lei ha ordinato alle guardie della madre di arrestarlo, quelle hanno riso e le hanno detto di obbedire a lord Stokeworth. Temendo che Falyse sveli il suo ruolo, Cersei chiama [[qyburn|Qyburn]] perché porti Falyse nelle celle nere.',
-        en: 'Late one night Falyse comes to [[cersei-lannister|Cersei]], battered, and begs to be heard. Her husband, [[balman-byrch|Ser Balman]], is dead: [[bronn|Bronn]] beat him in single combat, made him confess who had put him up to it, then killed him. Bronn told Falyse to leave or share Balman’s fate, and when she ordered her mother’s guards to seize Bronn, they laughed and told her to obey Lord Stokeworth. Fearing that Falyse will spread word of her part in it, Cersei summons [[qyburn|Qyburn]] to take Falyse down to the black cells.',
+        it: 'A notte fonda Falyse si presenta da [[cersei-lannister|Cersei]], malconcia, e implora di essere ascoltata. Il marito, [[balman-byrch|ser Balman]], è morto: [[bronn|Bronn]] lo ha battuto in duello, lo ha costretto a confessare chi lo aveva mandato, poi lo ha ucciso. Bronn ha detto a Falyse di andarsene se non voleva fare la stessa fine, e quando lei ha ordinato alle guardie della madre di arrestarlo, quelle hanno riso e le hanno detto di obbedire a lord Stokeworth. Temendo che Falyse sveli il ruolo della regina, Cersei chiama [[qyburn|Qyburn]] perché porti Falyse nelle celle nere.',
+        en: 'Late one night Falyse comes to [[cersei-lannister|Cersei]], battered, and begs to be heard. Her husband, [[balman-byrch|Ser Balman]], is dead: [[bronn|Bronn]] beat him in single combat, made him confess who had put him up to it, then killed him. Bronn told Falyse to leave or share Balman’s fate, and when she ordered her mother’s guards to seize Bronn, they laughed and told her to obey Lord Stokeworth. Fearing that Falyse will spread word of Cersei’s part in it, Cersei summons [[qyburn|Qyburn]] to take Falyse down to the black cells.',
       },
     ),
   ],
@@ -233,8 +232,8 @@ export const season5Chronicles = {
       [43, 250],
       { it: 'Il messaggio implicito', en: 'The hint' },
       {
-        it: 'Ser Balman Byrch e la moglie, [[falyse-stokeworth|Falyse Stokeworth]], sono ospiti a cena di [[cersei-lannister|Cersei]]. Cersei dice loro di temere che [[bronn|Bronn]] nasconda Tyrion o raccolga spade per lui, e che voglia uccidere [[tommen-baratheon|Tommen]]. I due assicurano a Cersei che il nome dato al figlio della sorella di Falyse, [[lollys-stokeworth|Lollys]], cioè Tyrion, è stato un’idea soltanto di Bronn. Balman coglie il messaggio: la regina vorrebbe vedere Bronn tolto di mezzo. E le dice di non preoccuparsi più.',
-        en: 'Ser Balman Byrch and his wife, [[falyse-stokeworth|Falyse Stokeworth]], are [[cersei-lannister|Cersei]]’s guests at dinner. Cersei tells them she fears that [[bronn|Bronn]] is hiding Tyrion or gathering swords for him, and may mean to kill [[tommen-baratheon|Tommen]]. The couple assure Cersei that the name given to the son of Falyse’s sister [[lollys-stokeworth|Lollys]], Tyrion, was Bronn’s doing alone. Balman takes the hint that the queen would like Bronn disposed of, and tells her not to worry any further.',
+        it: 'Ser Balman Byrch e la moglie, [[falyse-stokeworth|Falyse Stokeworth]], sono ospiti a cena di [[cersei-lannister|Cersei]]. Cersei dice loro di temere che [[bronn|Bronn]] nasconda Tyrion o raccolga spade per lui, e che Bronn voglia uccidere [[tommen-baratheon|Tommen]]. I due assicurano a Cersei che il nome dato al figlio della sorella di Falyse, [[lollys-stokeworth|Lollys]], cioè Tyrion, è stato un’idea soltanto di Bronn. Balman coglie il messaggio: la regina vorrebbe vedere Bronn tolto di mezzo. E le dice di non preoccuparsi più.',
+        en: 'Ser Balman Byrch and his wife, [[falyse-stokeworth|Falyse Stokeworth]], are [[cersei-lannister|Cersei]]’s guests at dinner. Cersei tells them she fears that [[bronn|Bronn]] is hiding Tyrion or gathering swords for him, and that Bronn may mean to kill [[tommen-baratheon|Tommen]]. The couple assure Cersei that the name given to the son of Falyse’s sister [[lollys-stokeworth|Lollys]], Tyrion, was Bronn’s doing alone. Balman takes the hint that the queen would like Bronn disposed of, and tells her not to worry any further.',
       },
     ),
     inBooks(

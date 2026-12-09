@@ -153,16 +153,24 @@ export const season4Chronicles = {
       [43, 238],
       { it: 'Una spia tra le ancelle', en: 'A spy among the maids' },
       {
-        it: 'Durante il banchetto di nozze di [[tommen-baratheon|Tommen]], [[cersei-lannister|Cersei]] esce a prendere aria, e Taena la raggiunge. Taena le dice che una delle ancelle di Cersei spia per le cugine di [[margaery-tyrell|Margaery]]. Cersei intuisce di quale ancella si tratti, e promette a lady Merryweather una ricompensa se sarà vero. Quando la regina le chiede perché glielo racconti, Taena risponde che vuole il meglio per il marito e per il figlio, e che Cersei può far salire la sua famiglia.',
-        en: 'During [[tommen-baratheon|Tommen]]’s wedding feast, [[cersei-lannister|Cersei]] goes out for some air, and Taena meets her there. Taena tells Cersei that one of Cersei’s maids is a spy for [[margaery-tyrell|Margaery]]’s cousins. Cersei guesses which maid it is, and promises Lady Merryweather a reward if it proves true. Asked why she brings this to the queen, Taena answers that she wants what is best for her husband and her son, and that Cersei can help her family rise.',
+        it: 'Durante il banchetto di nozze di [[tommen-baratheon|Tommen]], [[cersei-lannister|Cersei]] esce a prendere aria, e Taena la raggiunge. Taena le dice che una delle ancelle di Cersei spia per le cugine di [[margaery-tyrell|Margaery]]. Cersei intuisce di quale ancella si tratti, e promette a lady Merryweather una ricompensa se sarà vero. Quando la regina le chiede perché glielo racconti, Taena risponde che vuole il meglio per il marito e per il figlio, e che Cersei può far salire la famiglia di Taena.',
+        en: 'During [[tommen-baratheon|Tommen]]’s wedding feast, [[cersei-lannister|Cersei]] goes out for some air, and Taena meets her there. Taena tells Cersei that one of Cersei’s maids is a spy for [[margaery-tyrell|Margaery]]’s cousins. Cersei guesses which maid it is, and promises Lady Merryweather a reward if it proves true. Asked why she brings this to the queen, Taena answers that she wants what is best for her husband and her son, and that Cersei can help Taena’s family rise.',
       },
     ),
     inBooks(
       [42, 243],
       { it: 'Un ammiratore segreto', en: 'A secret admirer' },
       {
-        it: 'Negli appartamenti di [[cersei-lannister|Cersei]] Taena le racconta che Dorcas ha un debole per [[osney-kettleblack|Osney Kettleblack]], e lascia capire che a lei piacciono gli uomini pericolosi e sfregiati. Quando Cersei cerca di sapere il nome di una sua vecchia fiamma, Taena elude la domanda. Quella notte Cersei affida a Taena un compito: far sapere a [[margaery-tyrell|Margaery]] che ha un ammiratore segreto, e fare il nome di Osney solo se Margaery lo chiede.',
+        it: 'Negli appartamenti di [[cersei-lannister|Cersei]] Taena le racconta che Dorcas ha un debole per [[osney-kettleblack|Osney Kettleblack]], e lascia capire che a lei stessa piacciono gli uomini pericolosi e sfregiati. Quando Cersei cerca di sapere il nome di una vecchia fiamma di Taena, Taena elude la domanda. Quella notte Cersei affida a Taena un compito: far sapere a [[margaery-tyrell|Margaery]] che ha un ammiratore segreto, e fare il nome di Osney solo se Margaery lo chiede.',
         en: 'In [[cersei-lannister|Cersei]]’s rooms Taena tells her that Dorcas fancies [[osney-kettleblack|Osney Kettleblack]], and hints that she herself likes dangerous, scarred men. When Cersei tries to learn the name of Taena’s old flame, Taena turns the question aside. That night Cersei gives Taena a task: to let [[margaery-tyrell|Margaery]] know that she has a secret admirer, and to name Osney only if Margaery asks.',
+      },
+    ),
+    inBooks(
+      [44, 258],
+      { it: 'Domande a letto', en: 'Questions in bed' },
+      {
+        it: 'Nel letto di [[cersei-lannister|Cersei]] Taena fa domande, e quando Cersei teme che Taena riferisca le risposte a [[margaery-tyrell|Margaery]], Taena giura che i segreti di Cersei sono al sicuro con lei. Una guardia le interrompe: [[falyse-stokeworth|Falyse Stokeworth]] implora di vedere la regina. Quando Cersei torna a letto, ubriaca, comincia ad accarezzare Taena, reclamando i suoi diritti di regina, come faceva [[robert-baratheon|Robert]] con Cersei quando era ubriaco.',
+        en: 'In [[cersei-lannister|Cersei]]’s bed, Taena asks questions, and when Cersei worries that Taena will carry the answers to [[margaery-tyrell|Margaery]], Taena swears that Cersei’s secrets are safe with her. A guard interrupts them: [[falyse-stokeworth|Falyse Stokeworth]] begs to see the queen. When Cersei comes back to bed, drunk, she begins to fondle Taena, claiming her rights as queen, as [[robert-baratheon|Robert]] used to do with Cersei when he was drunk.',
       },
     ),
     inBooks(

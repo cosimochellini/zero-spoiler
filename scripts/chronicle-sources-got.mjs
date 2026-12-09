@@ -2736,9 +2736,17 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL5_243,
       note: 'Books: Cersei IV (site 243), cached synopsis: another wrong dwarf’s head, the new council with Free Cities titles (Orton judiciar, Aurane grand admiral, Harys her Hand as a shield against Kevan), Qyburn in Varys’s place, the debts to the Faith and the Iron Bank deferred against Pycelle’s warning, the hundred men for the Wall; then Osney offered the Kingsguard and her bed to seduce Margaery, then sent to the Wall to kill Jon Snow, for a lordship. Episode 42 adapts the chapter.',
     },
+    '43:250': {
+      source: KL5_250,
+      note: 'Books: Cersei V (site 250), cached synopsis: Noho Dimittis sent away with no payment until the rebellion ends, Osmund on his brother’s failed efforts with Margaery (never alone), Qyburn’s puppet show and the four puppeteers, the women granted for his experiments, the dinner where Cersei leads Falyse and Balman to fear Bronn, and Balman taking the hint. Episode 43 adapts the chapter. Added on the verifiers’ finding.',
+    },
     '44:254': {
       source: KL5_254,
       note: 'Books: Cersei VI (site 254), cached synopsis: the new High Septon once a sparrow, the bones of septons around Baelor’s statue, armed men barring the Kingsguard, Raynard scrubbing floors, the crown sold to feed the poor, Ned’s beheading on the steps, the blessing withheld, the Faith Militant restored in exchange for Tommen’s blessing and the forgiven debt, the triumph told to Taena, Margaery on sharing the burden. Episode 44 adapts the chapter. The High Sparrow’s book gate is 262, so he stays the new High Septon, unlinked.',
+    },
+    '44:258': {
+      source: KL5_258,
+      note: 'Books: Cersei VII (site 258), cached synopsis: the Shields taken by the ironborn, Loras asking for Redwyne’s fleet, Cersei refusing until Dragonstone falls, Loras asking leave to lead the assault, Cersei granting it, Pycelle objecting and Cersei hoping Loras dies under the walls; Falyse battered at night, Bronn killing Balman after making him confess, and Cersei, fearing rumours of her part, summoning Qyburn to take Falyse to the black cells. Episode 44 adapts the chapter. Added on the verifiers’ finding.',
     },
     '44:chapter': {
       source: KL5_262,
@@ -3014,7 +3022,7 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_216,
       note: 'Jaime IX (site 216), cached synopsis: King Tommen signing every paper Kevan brings, Riverrun granted to Emmon Frey once the Blackfish surrenders, Ramsay legitimized, Roose Bolton named Warden of the North, the Westerlings and other lords pardoned for entering his service, and, as Cersei tells Jaime, Tywin’s plan to send her to Casterly Rock for a free hand in raising Tommen and to marry him to Margaery. Episode 35, his show crowning, orders it; his king step is at 35/216.',
     },
-    '43:238': {
+    '43:episode': {
       source: EPISODE_43,
       note: 'Show: the King’s Landing synopsis (GOT503): the wedding and the wedding night, the talk of their future, Tommen thinking his mother unhappy, Margaery persuading him that Cersei will keep treating him as a child while she stays, and the next morning’s walk where Tommen suggests Casterly Rock and Cersei declines. Cersei III (site 238), the wedding the episode adapts, orders it.',
     },
@@ -3029,6 +3037,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '41:234': {
       source: KL5_234,
       note: 'Books: Jaime I (site 234), cached synopsis: the mourners back the next morning, the smell of the bier making Tommen sick, Jaime taking him outside and advising him to go away inside, which Tommen knows from Joffrey’s torments, then Cersei and Mace joining them. Episode 41 adapts the chapter.',
+    },
+    '43:chapter': {
+      source: KL5_238,
+      note: 'Books: Cersei III (site 238), cached synopsis: the wedding a modest affair beside his brother’s, Cersei’s concession to the Queen of Thorns that Tommen and Margaery share a bed on the wedding night only, and Tommen choking on his wine by accident, which sends Cersei out for air. Episode 43 adapts the chapter. Added on the verifiers’ finding.',
     },
     '43:250': {
       source: KL5_250,
@@ -3457,6 +3469,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '42:chapter': {
       source: KL5_243,
       note: 'Books: Cersei IV (site 243), cached synopsis: Pycelle near apoplectic that Qyburn has been raised to lord and has replaced Varys, Cersei making plain how unfit she thinks the old Grand Maester, and his warning that deferring the debt to the Iron Bank of Braavos would make a foolish enemy, overruled. Episode 42 adapts the chapter.',
+    },
+    '44:262': {
+      source: KL5_262,
+      note: 'Books: Cersei VIII (site 262), cached synopsis: Pycelle warning that Lord Gyles may not live much longer, Cersei demanding he keep the old man alive, and after her nightmare Pycelle sent for to make a potion for dreamless sleep, evading her question whether the future can be seen (some doors best left closed), after which she sends for Qyburn. Episode 44 adapts the chapter. Added on the verifiers’ finding.',
     },
     '46:265': {
       source: KL5_265,
@@ -3983,6 +3999,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '44:chapter': {
       source: KL5_258,
       note: 'Books: Cersei VII (site 258), cached synopsis: the ironborn on the Shields, Loras saying Willas and Garlan have men but no ships, asking for the Redwyne fleet from the siege of Dragonstone, refused, then asking leave to lead the assault and promising Dragonstone within a fortnight; Cersei granting it, hoping he dies on the walls, over Pycelle’s objection. Episode 44 orders it, as it does Cersei VI.',
+    },
+    '44:262': {
+      source: KL5_262,
+      note: 'Books: Cersei VIII (site 262), cached synopsis: Aurane back from Dragonstone with word of its fall, Loras grievously wounded by boiling oil from the walls and lying dying, Aurane blaming him for a massacre in which thousands of the crown’s soldiers died storming the keep, Cersei carrying the news to Margaery herself and Margaery ordering her out. Loras is alive at 271. Episode 44 adapts the chapter. Added on the verifiers’ finding.',
     },
   },
   'masha-heddle': {
@@ -7747,7 +7767,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '44:344': {
       source: EPISODE_44,
-      note: 'Show: the King’s Landing synopsis (GOT504): the Iron Bank calling in a tenth of the debt, the crown able to pay half, Mace offering Tyrell money, Cersei sending him instead to Braavos to negotiate, Mace taking it as an honour and oblivious that it removes him, Meryn Trant along as guard, Pycelle on the shrinking council. No book sends Mace to Braavos; ordered at 344 with his show-only step there.',
+      note: 'Show: the King’s Landing synopsis (GOT504): the Iron Bank calling in a tenth of the debt, the crown able to pay half, Mace offering Tyrell money, Cersei sending him instead to Braavos to negotiate, Mace taking it as an honour and oblivious that it removes him, Meryn Trant along as guard, Pycelle on the shrinking council. The episode page’s In the books list gives the Braavos trip to the Epilogue of A Dance with Dragons (site 344), where Harys Swyft goes in Mace’s place; ordered there, with his show-only step.',
     },
     '41:233': {
       source: KL5_233,
@@ -7840,6 +7860,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '41:229': {
       source: KL5_229,
       note: 'Books: Cersei I (site 229), cached synopsis: Osmund among the knights who wake Cersei with the news, telling her the guards were at their post but a secret passage was found behind a hearth in the Hand’s Tower and Jaime went in, Lum finding the body in the privy, escorting her to the tower, and with his two brothers ordered to dispose of the dead girl. Osney’s book gate is 243, so the brothers stay unnamed. Episode 41 orders it, as it does Cersei’s regent step.',
+    },
+    '41:234': {
+      source: KL5_234,
+      note: 'Books: Jaime I (site 234), cached synopsis: Jaime learning that the two gaolers put to sleep were killed by Boros Blount and Osmund Kettleblack, and reprimanding them, warning them never to act on his sister’s orders to kill anyone without consulting him first. Episode 41 adapts the chapter. Added on the verifiers’ finding.',
     },
     '42:253': {
       source: KL5_253,
@@ -9006,9 +9030,9 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_43,
       note: 'Show: the King’s Landing synopsis (GOT503): back in the Red Keep, Cersei has Qyburn send a message to Petyr Baelish; as he writes, the body of Gregor Clegane begins shaking under the sheet behind him, and he shushes it calmly. Cersei II (site 233), which the episode page lists for Qyburn’s work on the Mountain, orders it.',
     },
-    '48:269': {
+    '48:326': {
       source: EPISODE_48,
-      note: 'Show: the King’s Landing synopsis (GOT508): Qyburn visiting Cersei in her cell, the trial for fornication, treason, incest and Robert’s murder, dismissed as lies, Pycelle summoning Kevan as Hand, Tommen reclusive and not eating, the work continuing on their secret project. Cersei X (site 269), Qyburn’s visit to the cell and Pycelle’s raven to Casterly Rock, orders it; Kevan’s arrival, Cersei I of A Dance with Dragons, is left to Cersei’s and Kevan’s stories.',
+      note: 'Show: the King’s Landing synopsis (GOT508): Qyburn visiting Cersei in her cell, the trial for fornication, treason, incest and Robert’s murder, dismissed as lies, Pycelle summoning Kevan as Hand, Tommen reclusive and not eating, the work continuing on their secret project. The trial for incest and Robert’s murder is told in the books only in Cersei I of A Dance with Dragons (site 326), so the story is ordered there, beside Cersei’s and Kevan’s 48 (#852); Cersei X (269) has only Qyburn’s visit and Pycelle’s raven.',
     },
     '50:337': {
       source: EPISODE_50,
@@ -9021,6 +9045,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '42:chapter': {
       source: KL5_243,
       note: 'Books: Cersei IV (site 243), cached synopsis: Qyburn walking with Cersei to the council, the skull prepared in an ebony box for Prince Doran with no word whose it is (Doran opens on screen only at episode 44, so he stays unnamed), Pycelle near apoplectic that Qyburn has been raised to lord in Varys’s place, and Qyburn’s suggestion to send a hundred men to the Wall, which Cersei takes up as cover for killing Jon Snow. Episode 42 adapts the chapter, as it does his master of whisperers step.',
+    },
+    '43:250': {
+      source: KL5_250,
+      note: 'Books: Cersei V (site 250), cached synopsis: Qyburn’s news from Dorne, the treasonous puppet show, Cersei ordering the four puppeteers killed, Qyburn asking for the women for his experiments, Senelle already given to him and not lasting, Cersei remembering her screams in the black cells and granting the women. Episode 43 adapts the chapter. Added on the verifiers’ finding.',
+    },
+    '44:258': {
+      source: KL5_258,
+      note: 'Books: Cersei VII (site 258), cached synopsis: Qyburn’s champion to replace Loras should he fall, Cersei’s doubt because the smiths she hired say no man could bear the armour he asked for, and Cersei summoning Qyburn at night to take the battered Falyse to the black cells. Episode 44 adapts the chapter. Added on the verifiers’ finding.',
     },
     '44:262': {
       source: KL5_262,
@@ -9284,6 +9316,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '42:243': {
       source: KL5_243,
       note: 'Books: Cersei IV (site 243), cached synopsis: back in her apartments Cersei learns from Taena that Dorcas fancies Osney Kettleblack, Taena hints at her own taste for dangerous scarred men and is evasive about an old flame; that night Cersei asks her to tell Margaery she has a secret admirer, naming Osney only if the girl probes. Episode 42 adapts the chapter.',
+    },
+    '44:258': {
+      source: KL5_258,
+      note: 'Books: Cersei VII (site 258), cached synopsis: Taena in Cersei’s bed asking questions, Cersei worried she will report the answers to Margaery, Taena assuring her the secrets are safe, the guard announcing Falyse, and the drunken Cersei returning to fondle Taena as Robert did to her when drunk. Episode 44 adapts the chapter. Added on the verifiers’ finding.',
     },
     '46:265': {
       source: KL5_265,

@@ -1387,8 +1387,8 @@ export const season2Chronicles = {
       [43, 238],
       { it: 'La nuova regina', en: 'The new queen' },
       {
-        it: 'La folla acclama Margaery lungo la strada per il Grande Tempio di Baelor, dove sposa [[tommen-baratheon|Tommen]]. Quella notte consumano il matrimonio. Quando Tommen dice che la madre sembra infelice ad Approdo del Re, Margaery gli fa credere che finché [[cersei-lannister|Cersei]] resterà, continuerà a trattarlo come un bambino. Il mattino dopo Tommen suggerisce a Cersei di tornare a Castel Granito. Cersei intuisce chi c’è dietro e va negli appartamenti di Margaery, che si sta vantando della notte faticosa passata con il re. Margaery accoglie Cersei con dolcezza e le fa capire chi è la regina adesso.',
-        en: 'Crowds cheer Margaery on her way to the Great Sept, where she marries [[tommen-baratheon|Tommen]]. That night they consummate the marriage. When Tommen says his mother seems unhappy in King’s Landing, Margaery leads him to believe that while [[cersei-lannister|Cersei]] stays, Cersei will keep treating him like a child. The next morning Tommen suggests to Cersei that she go back to Casterly Rock. Cersei guesses who is behind it and comes to Margaery’s rooms, where Margaery is boasting of her tiring night with the king. Margaery greets Cersei sweetly and lets her feel who is queen now.',
+        it: 'Mentre [[cersei-lannister|Cersei]] passa diretta al Grande Tempio di Baelor, la folla acclama Margaery e ignora Cersei. Nel tempio Margaery sposa [[tommen-baratheon|Tommen]]. Quella notte consumano il matrimonio. Quando Tommen dice che la madre sembra infelice ad Approdo del Re, Margaery gli fa credere che finché Cersei resterà, Cersei continuerà a trattarlo come un bambino. Il mattino dopo Tommen suggerisce a Cersei di tornare a Castel Granito. Cersei intuisce chi c’è dietro e va negli appartamenti di Margaery, che si sta vantando della notte faticosa passata con il re. Margaery accoglie Cersei con dolcezza e le fa capire chi è la regina adesso.',
+        en: 'As [[cersei-lannister|Cersei]] passes on her way to the Great Sept, the crowds cheer Margaery and ignore Cersei. In the sept Margaery marries [[tommen-baratheon|Tommen]]. That night they consummate the marriage. When Tommen says his mother seems unhappy in King’s Landing, Margaery leads him to believe that while Cersei stays, Cersei will keep treating him like a child. The next morning Tommen suggests to Cersei that she go back to Casterly Rock. Cersei guesses who is behind it and comes to Margaery’s rooms, where Margaery is boasting of her tiring night with the king. Margaery greets Cersei sweetly and lets her feel who is queen now.',
       },
     ),
     onScreen(
@@ -1993,6 +1993,14 @@ export const season2Chronicles = {
       {
         it: 'Ser Osmund è tra i cavalieri che svegliano [[cersei-lannister|Cersei]] con la notizia che il padre, [[tywin-lannister|lord Tywin]], è stato assassinato. Le dice che le guardie erano al loro posto, ma che dietro un focolare della Torre del Primo Cavaliere è stato trovato un passaggio segreto, e che [[jaime-lannister|Jaime]] vi è entrato a perlustrarlo. Osmund accompagna Cersei alla torre. Lì lei ordina a Osmund e ai suoi due fratelli di far sparire la ragazza morta trovata nel letto del padre, [[shae|Shae]], perché nessuno ne senta mai parlare.',
         en: 'Ser Osmund is among the knights who wake [[cersei-lannister|Cersei]] with the news that her father [[tywin-lannister|Lord Tywin]] has been murdered. He tells Cersei that the guards were at their posts, but that a secret passage has been found behind a hearth in the Tower of the Hand, and that [[jaime-lannister|Jaime]] has gone in to search it. Osmund escorts Cersei to the tower. There she orders Osmund and his two brothers to get rid of the dead girl found in her father’s bed, [[shae|Shae]], so that no one ever hears of her.',
+      },
+    ),
+    inBooks(
+      [41, 234],
+      { it: 'I due carcerieri', en: 'The two gaolers' },
+      {
+        it: 'Su ordine di [[cersei-lannister|Cersei]], ser Osmund e ser [[boros-blount|Boros Blount]] hanno ucciso i due carcerieri che dormivano durante la fuga di [[tyrion-lannister|Tyrion]]. [[jaime-lannister|Jaime]], lord comandante della Guardia reale, rimprovera i due cavalieri. Avverte Osmund e Boros di non uccidere mai più nessuno su ordine di Cersei senza prima chiederlo a lui.',
+        en: 'On [[cersei-lannister|Cersei]]’s orders, Ser Osmund and Ser [[boros-blount|Boros Blount]] have killed the two gaolers who slept through [[tyrion-lannister|Tyrion]]’s escape. [[jaime-lannister|Jaime]], the Lord Commander of the Kingsguard, rebukes the two knights for it. He warns Osmund and Boros never again to kill anyone on Cersei’s orders without asking him first.',
       },
     ),
     inBooks(
