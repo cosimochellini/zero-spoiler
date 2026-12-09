@@ -525,7 +525,8 @@ inventory is
 The Dorne group (#1843) files Doran Martell and Obara Sand in both media
 (episode 44, chapter 228) and Areo Hotah (46, 228); Trystane Martell in the show
 alone (46); and Arianne Martell, Nymeria and Tyene Sand (228) and Gerold Dayne
-(247) in the books alone. Its inventory is
+(247) in the books alone. Its drawings are in `art/dorne.ts` (#1851); its one
+stage is Areo Hotah's show weapon at the show's gate. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-dorne.md`.
 
 The Braavos group (#1844) files Arya's people in the city: the waif (book-only,
@@ -903,9 +904,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 304                                                                                     |
 | Places                 | 128                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 271 redrawings of 193 records |
+| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 272 redrawings of 194 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1464                                                                                    |
+| Dated timelines        | 1465                                                                                    |
 | Affiliation steps      | 363                                                                                     |
 | Status steps           | 572                                                                                     |
 | Later visits to places | 34                                                                                      |
