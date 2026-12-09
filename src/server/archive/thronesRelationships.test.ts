@@ -808,7 +808,11 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'viserion',
     ],
   },
-  { group: 'Tyrion and Varys’s road', issue: '#1864', owners: [] },
+  {
+    group: 'Tyrion and Varys’s road',
+    issue: '#1864',
+    owners: ['tyrion-lannister', 'varys', 'jorah-mormont'],
+  },
   { group: 'The Riverlands and the Iron Islands', issue: '#1865', owners: [] },
 ]
 
@@ -15316,6 +15320,649 @@ describe.each(LOCALES)(
         )
       },
     )
+  },
+)
+
+// Stage 5, Tyrion and Varys's road (#1864): every snapshot is the show's
+// (episodes 41-50), ordered at a chapter of A Dance with Dragons past the
+// stage. A Feast for Crows has no Tyrion, Varys or Jorah scene, so a book
+// reader keeps the three pages as stage 4 left them.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 road revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const typeOf = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.type
+    const deathWords = {
+      en: /\b(?:died|dies|dead|killed)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|uccis[aoie])/u,
+    }
+    const roadWords = {
+      en: /\b(?:Volantis|Long Bridge|Valyria|stone men|greyscale|slavers?|crate)\b/u,
+      it: /(?:Volantis|Ponte Lungo|Valyria|uomini di pietra|morbo grigio|schiavist|cassa)/u,
+    }
+    const roadOwners = ['tyrion-lannister', 'varys', 'jorah-mormont']
+
+    it.each([
+      { owner: 'tyrion-lannister', at: 41, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 43, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 49, person: 'missandei' },
+      { owner: 'tyrion-lannister', at: 49, person: 'daario-naharis' },
+      { owner: 'tyrion-lannister', at: 50, person: 'grey-worm' },
+      { owner: 'jorah-mormont', at: 43, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 46, person: 'jeor-mormont' },
+      { owner: 'jorah-mormont', at: 50, person: 'grey-worm' },
+      { owner: 'varys', at: 41, person: 'illyrio-mopatis' },
+      { owner: 'varys', at: 41, person: 'daenerys-targaryen' },
+    ] as const)(
+      'opens $owner’s episode $at snapshot with $person',
+      ({ owner, at, person }) => {
+        expect(people(owner, ep(at - 1))).not.toContain(person)
+        expect(people(owner, ep(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      { owner: 'tyrion-lannister', at: 41, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 42, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 42, person: 'cersei-lannister' },
+      { owner: 'tyrion-lannister', at: 43, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 44, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 45, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 46, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 46, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 47, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 47, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 48, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 48, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 48, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 49, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 49, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 50, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 50, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 50, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 50, person: 'daario-naharis' },
+      { owner: 'jorah-mormont', at: 44, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 44, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 44, person: 'barristan-selmy' },
+      { owner: 'jorah-mormont', at: 45, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 46, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 46, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 47, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 47, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 48, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 48, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 49, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 49, person: 'daario-naharis' },
+      { owner: 'jorah-mormont', at: 50, person: 'daario-naharis' },
+      { owner: 'jorah-mormont', at: 50, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 50, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 41, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 42, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 43, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 50, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 50, person: 'daenerys-targaryen' },
+    ] as const)(
+      'rewords $owner’s card in its episode $at snapshot for $person',
+      ({ owner, at, person }) => {
+        const card = said(owner, person, ep(at))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ep(at - 1))).toBeDefined()
+        expect(card).not.toBe(said(owner, person, ep(at - 1)))
+      },
+    )
+
+    // A show card read at its snapshot's ordering chapter: a book reader
+    // there sees no card for the person, or other words.
+    it.each([
+      { owner: 'tyrion-lannister', at: 41, person: 'varys', other: 273 },
+      {
+        owner: 'tyrion-lannister',
+        at: 41,
+        person: 'daenerys-targaryen',
+        other: 273,
+      },
+      { owner: 'tyrion-lannister', at: 42, person: 'varys', other: 277 },
+      {
+        owner: 'tyrion-lannister',
+        at: 42,
+        person: 'cersei-lannister',
+        other: 277,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 43,
+        person: 'jorah-mormont',
+        other: 294,
+      },
+      { owner: 'tyrion-lannister', at: 43, person: 'varys', other: 294 },
+      {
+        owner: 'tyrion-lannister',
+        at: 44,
+        person: 'jorah-mormont',
+        other: 299,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 45,
+        person: 'jorah-mormont',
+        other: 305,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 46,
+        person: 'jorah-mormont',
+        other: 312,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 46,
+        person: 'daenerys-targaryen',
+        other: 312,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 47,
+        person: 'daenerys-targaryen',
+        other: 319,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 47,
+        person: 'jorah-mormont',
+        other: 319,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 48,
+        person: 'daenerys-targaryen',
+        other: 338,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 48,
+        person: 'jorah-mormont',
+        other: 338,
+      },
+      { owner: 'tyrion-lannister', at: 48, person: 'varys', other: 338 },
+      {
+        owner: 'tyrion-lannister',
+        at: 49,
+        person: 'daenerys-targaryen',
+        other: 329,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 49,
+        person: 'jorah-mormont',
+        other: 329,
+      },
+      { owner: 'tyrion-lannister', at: 49, person: 'missandei', other: 329 },
+      {
+        owner: 'tyrion-lannister',
+        at: 49,
+        person: 'daario-naharis',
+        other: 329,
+      },
+      { owner: 'tyrion-lannister', at: 50, person: 'varys', other: 327 },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'daenerys-targaryen',
+        other: 327,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'jorah-mormont',
+        other: 327,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'daario-naharis',
+        other: 327,
+      },
+      { owner: 'tyrion-lannister', at: 50, person: 'grey-worm', other: 327 },
+      {
+        owner: 'jorah-mormont',
+        at: 43,
+        person: 'tyrion-lannister',
+        other: 294,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 44,
+        person: 'tyrion-lannister',
+        other: 299,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 44,
+        person: 'daenerys-targaryen',
+        other: 299,
+      },
+      { owner: 'jorah-mormont', at: 44, person: 'barristan-selmy', other: 299 },
+      {
+        owner: 'jorah-mormont',
+        at: 45,
+        person: 'tyrion-lannister',
+        other: 305,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 46,
+        person: 'tyrion-lannister',
+        other: 312,
+      },
+      { owner: 'jorah-mormont', at: 46, person: 'jeor-mormont', other: 312 },
+      {
+        owner: 'jorah-mormont',
+        at: 46,
+        person: 'daenerys-targaryen',
+        other: 312,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 47,
+        person: 'daenerys-targaryen',
+        other: 319,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 47,
+        person: 'tyrion-lannister',
+        other: 319,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 48,
+        person: 'daenerys-targaryen',
+        other: 338,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 48,
+        person: 'tyrion-lannister',
+        other: 338,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 49,
+        person: 'daenerys-targaryen',
+        other: 329,
+      },
+      { owner: 'jorah-mormont', at: 49, person: 'daario-naharis', other: 329 },
+      { owner: 'jorah-mormont', at: 50, person: 'daario-naharis', other: 327 },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'daenerys-targaryen',
+        other: 327,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'tyrion-lannister',
+        other: 327,
+      },
+      { owner: 'jorah-mormont', at: 50, person: 'grey-worm', other: 327 },
+      { owner: 'varys', at: 41, person: 'tyrion-lannister', other: 273 },
+      { owner: 'varys', at: 41, person: 'illyrio-mopatis', other: 273 },
+      { owner: 'varys', at: 41, person: 'daenerys-targaryen', other: 273 },
+      { owner: 'varys', at: 42, person: 'tyrion-lannister', other: 277 },
+      { owner: 'varys', at: 43, person: 'tyrion-lannister', other: 299 },
+      { owner: 'varys', at: 50, person: 'tyrion-lannister', other: 327 },
+      { owner: 'varys', at: 50, person: 'daenerys-targaryen', other: 327 },
+    ] as const)(
+      'keeps $owner’s episode $at card for $person from a book reader at $other',
+      ({ owner, at, person, other }) => {
+        const card = said(owner, person, ep(at))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ch(other))).not.toBe(card)
+      },
+    )
+
+    it.each([
+      {
+        owner: 'tyrion-lannister',
+        at: 41,
+        person: 'varys',
+        en: 'Ally',
+        it: 'Alleato',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 41,
+        person: 'daenerys-targaryen',
+        en: 'Targaryen queen',
+        it: 'Regina Targaryen',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 43,
+        person: 'jorah-mormont',
+        en: 'Captor',
+        it: 'Rapitore',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 46,
+        person: 'jorah-mormont',
+        en: 'Captor',
+        it: 'Rapitore',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 47,
+        person: 'jorah-mormont',
+        en: 'Fellow slave',
+        it: 'Compagno di schiavitù',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 47,
+        person: 'daenerys-targaryen',
+        en: 'Queen',
+        it: 'Regina',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 48,
+        person: 'daenerys-targaryen',
+        en: 'Queen he advises',
+        it: 'Regina di cui è consigliere',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 48,
+        person: 'jorah-mormont',
+        en: 'Banished knight',
+        it: 'Cavaliere bandito',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 49,
+        person: 'missandei',
+        en: 'Interpreter',
+        it: 'Interprete',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'daario-naharis',
+        en: 'Sellsword captain',
+        it: 'Capitano mercenario',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'grey-worm',
+        en: 'Unsullied commander',
+        it: 'Comandante degli Immacolati',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 43,
+        person: 'tyrion-lannister',
+        en: 'Captive',
+        it: 'Prigioniero',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 44,
+        person: 'barristan-selmy',
+        en: 'Accuser',
+        it: 'Accusatore',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 46,
+        person: 'jeor-mormont',
+        en: 'Father',
+        it: 'Padre',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 47,
+        person: 'tyrion-lannister',
+        en: 'Fellow slave',
+        it: 'Compagno di schiavitù',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 48,
+        person: 'tyrion-lannister',
+        en: 'Queen’s adviser',
+        it: 'Consigliere della regina',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'daenerys-targaryen',
+        en: 'Queen who banished him',
+        it: 'Regina che lo ha bandito',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'daario-naharis',
+        en: 'Companion',
+        it: 'Compagno di viaggio',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'grey-worm',
+        en: 'Pupil',
+        it: 'Allievo',
+      },
+      {
+        owner: 'varys',
+        at: 41,
+        person: 'tyrion-lannister',
+        en: 'Fugitive',
+        it: 'Fuggiasco',
+      },
+      {
+        owner: 'varys',
+        at: 41,
+        person: 'illyrio-mopatis',
+        en: 'Fellow conspirator',
+        it: 'Complice',
+      },
+      {
+        owner: 'varys',
+        at: 41,
+        person: 'daenerys-targaryen',
+        en: 'Targaryen queen',
+        it: 'Regina Targaryen',
+      },
+      {
+        owner: 'varys',
+        at: 50,
+        person: 'tyrion-lannister',
+        en: 'Queen’s adviser',
+        it: 'Consigliere della regina',
+      },
+    ] as const)(
+      'labels $owner’s card for $person at $at',
+      ({ owner, at, person, en, it: italian }) => {
+        expect(typeOf(owner, person, ep(at))).toBe(
+          locale === 'it' ? italian : en,
+        )
+      },
+    )
+
+    // Barristan dies in "Sons of the Harpy" (44): Jorah's card on him tells
+    // it from then on, in the past tense, and never before.
+    it('tells Barristan’s death on Jorah’s card from 44, in the past', () => {
+      expect(said('jorah-mormont', 'barristan-selmy', ep(43))).not.toMatch(
+        deathWords[locale],
+      )
+
+      for (const at of [44, 45, 46, 47, 48, 49]) {
+        const card = said('jorah-mormont', 'barristan-selmy', ep(at))
+
+        expect(card).toMatch(deathWords[locale])
+        expect(card).toMatch(
+          locale === 'it' ? /Barristan è morto/u : /Barristan died/u,
+        )
+      }
+    })
+
+    it('ends Jorah’s card on Daenerys past the banishment of 38 from 44', () => {
+      const banished = said('jorah-mormont', 'daenerys-targaryen', ep(38))
+
+      expect(said('jorah-mormont', 'daenerys-targaryen', ep(43))).toBe(banished)
+
+      for (const at of [44, 46, 47, 48, 49, 50]) {
+        expect(said('jorah-mormont', 'daenerys-targaryen', ep(at))).not.toBe(
+          banished,
+        )
+      }
+    })
+
+    it('tells Jeor’s death on Jorah’s page at 46, not before', () => {
+      expect(people('jorah-mormont', ep(45))).not.toContain('jeor-mormont')
+      expect(said('jorah-mormont', 'jeor-mormont', ep(46))).toMatch(
+        deathWords[locale],
+      )
+    })
+
+    it('hides Jorah’s greyscale until 45', () => {
+      const greyscale = locale === 'it' ? /morbo grigio/u : /greyscale/u
+
+      expect(said('jorah-mormont', 'tyrion-lannister', ep(44))).not.toMatch(
+        greyscale,
+      )
+      expect(said('jorah-mormont', 'tyrion-lannister', ep(45))).toMatch(
+        greyscale,
+      )
+      expect(said('jorah-mormont', 'daenerys-targaryen', ep(48))).toMatch(
+        greyscale,
+      )
+    })
+
+    it('takes Tyrion captive at 43, sells him at 47 and makes him an adviser at 48', () => {
+      expect(
+        typeOf('tyrion-lannister', 'jorah-mormont', ep(42)),
+      ).toBeUndefined()
+      expect(typeOf('jorah-mormont', 'tyrion-lannister', ep(46))).toBe(
+        locale === 'it' ? 'Prigioniero' : 'Captive',
+      )
+      expect(typeOf('tyrion-lannister', 'daenerys-targaryen', ep(47))).toBe(
+        locale === 'it' ? 'Regina' : 'Queen',
+      )
+      expect(typeOf('varys', 'tyrion-lannister', ep(49))).toBe(
+        locale === 'it' ? 'Fuggiasco' : 'Fugitive',
+      )
+    })
+
+    it('brings Varys to Meereen at 50, not before', () => {
+      const meereen = /Meereen/u
+
+      expect(said('tyrion-lannister', 'varys', ep(49))).not.toMatch(meereen)
+      expect(said('tyrion-lannister', 'varys', ep(50))).toMatch(meereen)
+      expect(said('varys', 'tyrion-lannister', ep(49))).toMatch(/Volantis/u)
+      expect(said('varys', 'tyrion-lannister', ep(50))).toMatch(meereen)
+    })
+
+    it('sends Jorah out with Daario at 50, not before', () => {
+      const leaves = locale === 'it' ? /\bpart(?:e|ono)\b/u : /\brides? out\b/u
+
+      for (const [owner, person] of [
+        ['tyrion-lannister', 'jorah-mormont'],
+        ['tyrion-lannister', 'daario-naharis'],
+        ['jorah-mormont', 'daario-naharis'],
+        ['jorah-mormont', 'daenerys-targaryen'],
+      ] as const) {
+        expect(said(owner, person, ep(50))).toMatch(leaves)
+        expect(said(owner, person, ep(49)) ?? '').not.toMatch(leaves)
+      }
+    })
+
+    // Hizdahr dies at 49: no road card names him, so none keeps him alive.
+    it('names Hizdahr on no road card', () => {
+      for (const owner of roadOwners) {
+        for (const at of [47, 48, 49, 50]) {
+          const cards = projected(owner, ep(at), locale)
+
+          for (const { summary } of cards) {
+            expect(summary).not.toMatch(/Hizdahr/u)
+          }
+        }
+      }
+    })
+
+    it('flies Daenerys off on Drogon at 49 on Tyrion’s and Jorah’s pages', () => {
+      for (const owner of ['tyrion-lannister', 'jorah-mormont']) {
+        expect(said(owner, 'daenerys-targaryen', ep(48))).not.toMatch(/Drogon/u)
+        expect(said(owner, 'daenerys-targaryen', ep(49))).toMatch(/Drogon/u)
+        expect(said(owner, 'daenerys-targaryen', ep(50))).toMatch(/Drogon/u)
+      }
+    })
+
+    // A Feast for Crows tells no scene of the three, and their book pins of
+    // the road are A Dance with Dragons' (272 on): a book reader keeps stage
+    // 4's pages through the stage and past it.
+    it.each(roadOwners)('keeps %s’s book page as stage 4 left it', (owner) => {
+      const stage4 = projected(owner, ch(225), locale)
+
+      for (const at of [
+        226,
+        229,
+        243,
+        271,
+        272,
+        273,
+        277,
+        294,
+        299,
+        305,
+        312,
+        319,
+        327,
+        329,
+        338,
+        archive.series.chapterCeiling,
+      ]) {
+        expect(projected(owner, ch(at), locale)).toStrictEqual(stage4)
+      }
+      const cards = projected(owner, ch(271), locale)
+
+      for (const { summary } of cards) {
+        expect(summary).not.toMatch(roadWords[locale])
+      }
+    })
+
+    it('keeps the books’ Barristan alive on Jorah’s page at 271', () => {
+      expect(
+        said('jorah-mormont', 'barristan-selmy', ch(271)) ?? '',
+      ).not.toMatch(deathWords[locale])
+    })
+
+    // Illyrio has no stage-5 scene: Varys names him in Pentos at 41, and
+    // A Feast for Crows does not show him.
+    it('gives Illyrio no stage-5 snapshot', () => {
+      expect(projected('illyrio-mopatis', ep(50), locale)).toStrictEqual(
+        projected('illyrio-mopatis', ep(40), locale),
+      )
+      expect(projected('illyrio-mopatis', ch(271), locale)).toStrictEqual(
+        projected('illyrio-mopatis', ch(225), locale),
+      )
+    })
   },
 )
 

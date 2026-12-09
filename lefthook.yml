@@ -54,7 +54,10 @@ pre-push:
       # that is the gate.
       # The diff starts at the merge base, so a stale origin/main needs no
       # fetch; a missing one stops the push with git's error.
-      run: ./node_modules/.bin/vitest run --changed origin/main
+      # The script runs it on two workers when the one-minute load reaches the
+      # core count, as `check:auto` does, and lists the failed tests last. It
+      # does not take the check lock: a push would wait out a whole check.
+      run: node scripts/pre-push-test.mjs
 
     - name: prettier
       glob: '*.{ts,tsx,js,mjs,cjs,json,jsonc,yml,yaml,md,css,html}'
