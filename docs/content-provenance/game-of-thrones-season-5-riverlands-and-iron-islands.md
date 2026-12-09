@@ -55,8 +55,8 @@ pending or owner checks, the rest omitted.
 ## Filed
 
 Gates as episode / site chapter. A `source` record gives the other number only
-to order it. Every new record shows the placeholder bust until the drawing child
-(#1857), and is `pending` → #1865 in the relationship registry.
+to order it. Every new record is drawn by the drawing child (#1857; see
+Drawings), and is `pending` → #1865 in the relationship registry.
 
 | Record                         | Show                                                                                                                                     | Books                                                                                                                                                            |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -187,6 +187,47 @@ Payne (no change of role the stage tells).
   "Flotta di Ferro" (Italian Wikipedia, Casa Greyjoy).
 - **Unverified ordering.** Every ordering number of a one-medium step, as listed
   above.
+
+## Drawings (#1857)
+
+First drawings: Euron's in `art/ironborn.ts`, the other five in
+`art/riverlands.ts`. Each shows only what its gate tells, in each medium that
+sees the record.
+
+- Euron Greyjoy (55 / 244): his ship under a full sail, bow on in 3/4. Both
+  media give him his sails before his gates: "when men see my sails...they pray"
+  ("Home", 52) and the same boast in The Iron Captain (244). The books' eyepatch
+  and the Silence's black sails are not drawn; neither is a crown.
+- Hyle Hunt (books only, 240): the arms on his white surcoat, a brown deer bound
+  and slung on a pole (Brienne III).
+- Nimble Dick (books only, 240): his faded doublet, torn, with the patch where a
+  lord's badge was ripped off (Brienne III).
+- Genna Lannister (books only, 259): the lion standard of her house; no page
+  gives her an object of her own.
+- Emmon Frey (books only, 259): the king's decree with the royal seal, "the stag
+  and lion", that he shows Jaime (Jaime V).
+- Daven Lannister (books only, 259): his gilded ringmail laid out on his fox-fur
+  cloak (Jaime V).
+
+Stages:
+
+- Nimble Dick (books only, 246, ordered by 43): a grave mound beneath a
+  weirwood, two gold dragons on it (Brienne IV). How he dies is not drawn.
+
+Group steps checked, with no stage added:
+
+- **Catelyn at 268.** Her return is drawn at 225, the noose of A Storm of
+  Swords' epilogue (owner, 2026-11-15); the name Lady Stoneheart and her lead of
+  the outlaws at 268 are a role (owner check).
+- **Captures:** Brienne, Podrick and Hyle (268), Edmure (197, 264, 270) and
+  Jeyne (270) are states of the body (#1755).
+- **Roles:** Jaime at Riverrun (253, 270), Brynden's escape (270), Emmon as lord
+  (270), Daven (270), Addam (253), Asha at the kingsmoot and in flight (237,
+  245, 255), Victarion sent east (255) and Euron as king (245). No page read
+  crowns Euron in A Feast for Crows, and the show's crowning at 55 waits for
+  stage 6.
+- **Already drawn:** Rorge's death (263), Biter's (268), Beric's (268), Ryman
+  Frey's (270), Lem's helm (268).
 
 ## Omitted
 
