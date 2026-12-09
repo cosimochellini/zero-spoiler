@@ -9192,8 +9192,8 @@ const riverlands5 = {
     character: 'jaime-lannister',
     type: { en: 'Captive he lost', it: 'Prigioniero perduto' },
     summary: {
-      en: 'The Kingslayer, who came back with two hundred Bolton men to take Brienne. Outnumbered, Vargo asked Jaime to tell Lord Tywin he had been merciful, and Jaime promised Vargo his ransom.',
-      it: 'Lo Sterminatore di re, tornato con duecento uomini di Bolton per prendere Brienne. In inferiorità numerica, Vargo chiese a Jaime di dire a lord Tywin che era stato misericordioso, e Jaime promise a Vargo il riscatto.',
+      en: 'The Kingslayer, who came back with two hundred Bolton men to take Brienne. Outnumbered, Vargo asked Jaime to tell Lord Tywin that Vargo had been merciful, and Jaime promised Vargo the ransom for Jaime.',
+      it: 'Lo Sterminatore di re, tornato con duecento uomini di Bolton per prendere Brienne. In inferiorità numerica, Vargo chiese a Jaime di dire a lord Tywin che Vargo era stato misericordioso, e Jaime promise a Vargo il riscatto.',
     },
   },
 } satisfies Record<string, Relationship>

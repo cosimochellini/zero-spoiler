@@ -15644,8 +15644,8 @@ const riverlands3 = {
     character: 'edmure-tully',
     type: { en: 'Son-in-law', it: 'Genero' },
     summary: {
-      en: 'Lord Hoster’s son, married to his daughter and carried off to the bedding.',
-      it: 'Il figlio di lord Hoster, sposato con sua figlia e portato via per la cerimonia della consumazione.',
+      en: 'Lord Hoster’s son, married to Walder’s daughter Roslin and carried off to the bedding.',
+      it: 'Il figlio di lord Hoster, sposato con Roslin, la figlia di Walder, e portato via per la cerimonia della consumazione.',
     },
   },
   wfRoslin195: {
@@ -19432,6 +19432,14 @@ const harrenhal3 = {
     },
   },
   // Rorge, the books
+  rorJaime263: {
+    character: 'jaime-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'The Kingslayer, whom the Brave Companions took on the road. Rorge punched him in the stomach.',
+      it: 'Lo Sterminatore di re, che i Bravi Camerati catturarono lungo la strada. Rorge gli tirò un pugno allo stomaco.',
+    },
+  },
   rorJaime165: {
     character: 'jaime-lannister',
     type: { en: 'Captive', it: 'Prigioniero' },
@@ -46554,7 +46562,7 @@ export const season1Relationships = {
       value: [
         riverlands5.rorBrienne263,
         riverlands5.rorBiter263,
-        harrenhal3.rorJaime165,
+        harrenhal3.rorJaime263,
         riverlands5.rorVargo263,
       ],
     },

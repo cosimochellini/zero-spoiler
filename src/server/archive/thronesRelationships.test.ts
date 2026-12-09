@@ -18590,6 +18590,15 @@ describe.each(LOCALES)(
       it: /(?:mort[aoie]|uccis[aoie]|uccide|impiccat[aoie])/u,
     }
 
+    it('tells Rorge’s blow to Jaime in the past once Rorge dies at 263', () => {
+      const punches = { en: /Rorge punches/u, it: /gli tira un pugno/u }[locale]
+      const punched = { en: /Rorge punched/u, it: /gli tirò un pugno/u }[locale]
+
+      expect(said('rorge', 'jaime-lannister', ch(262))).toMatch(punches)
+      expect(said('rorge', 'jaime-lannister', ch(263))).toMatch(punched)
+      expect(said('rorge', 'jaime-lannister', ch(271))).toMatch(punched)
+    })
+
     it.each([
       { owner: 'hyle-hunt', at: 240, person: 'brienne-of-tarth' },
       { owner: 'hyle-hunt', at: 246, person: 'podrick-payne' },
