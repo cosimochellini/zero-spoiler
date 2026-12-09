@@ -7359,8 +7359,8 @@ const winterfell5 = {
     character: 'walda-frey',
     type: { en: 'Father’s wife', it: 'Moglie del padre' },
     summary: {
-      en: 'Roose’s wife, who announces at dinner that she is carrying a son. Ramsay fears the child will cost him the North.',
-      it: 'La moglie di Roose, che a cena annuncia di aspettare un maschio. Ramsay teme che il bambino gli costi il Nord.',
+      en: 'Roose’s wife, who announces at dinner that she is carrying a son. Ramsay fears losing the North to the child.',
+      it: 'La moglie di Roose, che a cena annuncia di aspettare un maschio. Ramsay teme di perdere il Nord a causa del bambino.',
     },
   },
   ramRoose45: {
@@ -7495,8 +7495,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Girl she seeks', it: 'Ragazza che cerca' },
     summary: {
-      en: 'Catelyn’s elder daughter, whom Brienne follows north as Littlefinger takes her past Moat Cailin.',
-      it: 'La figlia maggiore di Catelyn, che Brienne segue verso nord mentre Ditocorto la porta oltre Moat Cailin.',
+      en: 'Catelyn’s elder daughter, whom Brienne follows north as Littlefinger takes Sansa past Moat Cailin.',
+      it: 'La figlia maggiore di Catelyn, che Brienne segue verso nord mentre Ditocorto porta Sansa oltre Moat Cailin.',
     },
   },
   briPodrick43: {

@@ -26841,7 +26841,7 @@ const winterfell5 = {
     character: 'ramsay-snow',
     type: { en: 'Son', it: 'Figlio' },
     summary: {
-      en: 'His son, who fears the child will cost him the North. Roose tells Ramsay how Ramsay was born, and asks for Ramsay’s help against Stannis.',
+      en: 'His son, who fears Walda’s child will cost Ramsay the North. Roose tells Ramsay how Ramsay was born, and asks for Ramsay’s help against Stannis.',
       it: 'Suo figlio, che teme di perdere il Nord a causa del bambino. Roose racconta a Ramsay come è nato Ramsay e gli chiede aiuto contro Stannis.',
     },
   },
@@ -27025,8 +27025,8 @@ const winterfell5 = {
     character: 'lothor-brune',
     type: { en: 'Guard', it: 'Guardia' },
     summary: {
-      en: 'Petyr’s knight, who locks him in his room at night at Sansa’s request.',
-      it: 'Il cavaliere di Petyr, che su richiesta di Sansa lo chiude nella sua stanza per la notte.',
+      en: 'Petyr’s knight, who locks Robin in the boy’s room at night at Sansa’s request.',
+      it: 'Il cavaliere di Petyr, che su richiesta di Sansa chiude Robin di notte nella stanza del ragazzo.',
     },
   },
   rbnMarillion236: {
@@ -27145,8 +27145,8 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Lord Protector', it: 'Lord Protettore' },
     summary: {
-      en: 'The Lord Protector, whom the Lords Declarant come up to the Eyrie to remove. He asks her for Harrold Hardyng as his ward; she gives Petyr his year.',
-      it: 'Il Lord Protettore, che i lord dichiaranti salgono a deporre al Nido dell’Aquila. Le chiede Harrold Hardyng come pupillo; lei concede a Petyr il suo anno.',
+      en: 'The Lord Protector, whom the Lords Declarant come up to the Eyrie to remove. Petyr asks Anya for Harrold Hardyng as Petyr’s ward; Anya gives Petyr his year.',
+      it: 'Il Lord Protettore, che i lord dichiaranti salgono a deporre al Nido dell’Aquila. Petyr chiede ad Anya Harrold Hardyng come pupillo; Anya concede a Petyr un anno.',
     },
   },
   anyYohn249: {
@@ -27177,8 +27177,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Match for her ward', it: 'Partito per il suo pupillo' },
     summary: {
-      en: 'The girl Petyr calls his daughter Alayne. Anya agrees to a marriage contract between her and Harrold Hardyng.',
-      it: 'La ragazza che Petyr chiama sua figlia Alayne. Anya accetta un contratto di matrimonio tra lei e Harrold Hardyng.',
+      en: 'The girl Petyr calls his daughter Alayne. Anya agrees to a marriage contract between Alayne and Harrold Hardyng.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne. Anya accetta un contratto di matrimonio tra Alayne e Harrold Hardyng.',
     },
   },
   lynPetyr249: {
