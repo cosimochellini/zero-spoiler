@@ -1660,6 +1660,219 @@ const dorne = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Wall (#1861), the records season 5 files: Jon's command, Stannis's household and the
+ * march, Hardhome and the mutiny in the show (episodes 41-50); Sam's
+ * voyage with Gilly and Aemon to Oldtown in the books (A Feast for Crows,
+ * chapters 231-271). A show entry's chapter only orders it: the chapter its
+ * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
+ * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
+ * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
+ * 271: 50; 252, which no episode adapts, takes 241's 43). Jon's command,
+ * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
+ * Dragons' in the books, so no book card tells them.
+ */
+const wall = {
+  olJon43: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he serves, who sends Olly for his sword and beheads Janos Slynt in the yard.',
+      it: 'Il Lord Comandante che serve, che manda Olly a prendere la spada e decapita Janos Slynt nel cortile.',
+    },
+  },
+  olJanos43: {
+    character: 'janos-slynt',
+    type: { en: 'Condemned', it: 'Condannato' },
+    summary: {
+      en: 'The brother who refuses an order from Jon. Olly brings the sword to Jon, who beheads Janos.',
+      it: 'Il confratello che rifiuta un ordine di Jon. Olly porta la spada a Jon, che decapita Janos.',
+    },
+  },
+  olSam48: {
+    character: 'samwell-tarly',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend, who tells Olly that Jon knows what he is doing and always comes back.',
+      it: 'L’amico di Jon, che rassicura Olly: Jon sa quello che fa e torna sempre.',
+    },
+  },
+  olTormund48: {
+    character: 'tormund',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The wildling who led the raid that killed Olly’s parents, and whom Jon has made an ally.',
+      it: 'Il bruto che ha guidato il raid in cui sono morti i genitori di Olly, e che Jon ha reso un alleato.',
+    },
+  },
+  olJon48: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he serves, who has allied the Watch with the wildlings, to Olly’s dismay.',
+      it: 'Il Lord Comandante che serve, che ha alleato i Guardiani con i bruti, con sgomento di Olly.',
+    },
+  },
+  olJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he serves. Olly brings Jon out with word of Jon’s uncle, and is the last to stab him.',
+      it: 'Il Lord Comandante che serve. Olly attira Jon fuori con una notizia sullo zio di Jon, ed è l’ultimo a pugnalarlo.',
+    },
+  },
+  olAlliser50: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Complice' },
+    summary: {
+      en: 'The First Ranger, who stabs Jon first, for the Watch. Olly strikes after the others.',
+      it: 'Il Primo Ranger, che pugnala Jon per primo, per i Guardiani. Olly colpisce dopo gli altri.',
+    },
+  },
+  dnJon42: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward Sam puts forward at the choosing. On Aemon’s vote, Jon is chosen Lord Commander.',
+      it: 'L’attendente che Sam propone alla scelta. Con il voto di Aemon, Jon viene eletto Lord Comandante.',
+    },
+  },
+  dnAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Candidate', it: 'Candidato' },
+    summary: {
+      en: 'The knight Janos puts forward at the choosing, where a brother names Denys too.',
+      it: 'Il cavaliere che Janos propone alla scelta, dove un confratello propone anche Denys.',
+    },
+  },
+  dnAemon42: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester who oversees the choosing and casts the deciding vote.',
+      it: 'Il maestro che presiede la scelta e dà il voto decisivo.',
+    },
+  },
+  xhSam252: {
+    character: 'samwell-tarly',
+    type: { en: 'Man he rescues', it: 'Uomo che salva' },
+    summary: {
+      en: 'A brother of the Night’s Watch, whom he pulls out of a canal in Braavos. Xhondo knows of the dragons Sam has been asking about.',
+      it: 'Un confratello dei Guardiani della notte, che ripesca da un canale di Braavos. Xhondo conosce i draghi di cui Sam va chiedendo.',
+    },
+  },
+  xhAemon261: {
+    character: 'aemon',
+    type: { en: 'Passenger', it: 'Passeggero' },
+    summary: {
+      en: 'The old maester aboard the ship, given strength for a time by Xhondo’s tale of three dragons. Aemon dies at sea.',
+      it: 'Il vecchio maestro a bordo della nave, a cui il racconto di Xhondo su tre draghi ridà forza per un po’. Aemon muore in mare.',
+    },
+  },
+  xhGilly261: {
+    character: 'gilly',
+    type: { en: 'Passenger', it: 'Passeggera' },
+    summary: {
+      en: 'The wildling woman travelling south with Sam aboard the ship.',
+      it: 'La bruta che viaggia verso sud con Sam a bordo della nave.',
+    },
+  },
+  xhSam261: {
+    character: 'samwell-tarly',
+    type: { en: 'Passenger', it: 'Passeggero' },
+    summary: {
+      en: 'The brother bound for the Citadel, who leads the prayers for Aemon aboard the ship.',
+      it: 'Il confratello diretto alla Cittadella, che a bordo guida le preghiere per Aemon.',
+    },
+  },
+  paAlleras271: {
+    character: 'alleras',
+    type: { en: 'Fellow student', it: 'Compagno di studi' },
+    summary: {
+      en: 'An acolyte who drank with Pate at an Oldtown inn the night before Pate died, splitting apples with arrows.',
+      it: 'Un accolito che ha bevuto con Pate in una locanda di Vecchia Città la notte prima che Pate morisse, spaccando mele con le frecce.',
+    },
+  },
+  mwSam271: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Brother of the Night’s Watch',
+      it: 'Confratello dei Guardiani della notte',
+    },
+    summary: {
+      en: 'The brother from the Wall who brings Aemon’s word about Daenerys. Marwyn tells Sam to win his chain quickly and say nothing of dragons.',
+      it: 'Il confratello venuto dalla Barriera con il messaggio di Aemon su Daenerys. Marwyn dice a Sam di guadagnarsi in fretta la catena e di non parlare di draghi.',
+    },
+  },
+  mwAlleras271: {
+    character: 'alleras',
+    type: { en: 'Acolyte', it: 'Accolito' },
+    summary: {
+      en: 'The acolyte called the Sphinx, who brings Sam to Marwyn, and to whom Marwyn leaves Sam’s care.',
+      it: 'L’accolito detto la Sfinge, che conduce Sam da Marwyn, e a cui Marwyn affida Sam.',
+    },
+  },
+  mwAemon271: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester of the Wall, dead at sea. Marwyn says the archmaesters might have killed Aemon had he spoken his mind to them.',
+      it: 'Il maestro della Barriera, morto in mare. Secondo Marwyn, gli arcimaestri avrebbero potuto uccidere Aemon se avesse detto loro ciò che pensava.',
+    },
+  },
+  mwDaenerys271: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he seeks', it: 'Regina che cerca' },
+    summary: {
+      en: 'The young queen in Slaver’s Bay. Marwyn sets out to reach her before the other archmaesters do.',
+      it: 'La giovane regina nella Baia degli Schiavisti. Marwyn parte per raggiungerla prima degli altri arcimaestri.',
+    },
+  },
+  alrSam271: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Brother of the Night’s Watch',
+      it: 'Confratello dei Guardiani della notte',
+    },
+    summary: {
+      en: 'The brother waiting at the Citadel, whose story Alleras hears. Alleras takes Sam to Marwyn, who leaves Sam in Alleras’s care.',
+      it: 'Il confratello in attesa alla Cittadella, di cui Alleras ascolta la storia. Alleras porta Sam da Marwyn, che gli affida Sam.',
+    },
+  },
+  alrMarwyn271: {
+    character: 'marwyn',
+    type: { en: 'Archmaester', it: 'Arcimaestro' },
+    summary: {
+      en: 'The archmaester he takes Sam to, who knew that Sam was coming.',
+      it: 'L’arcimaestro da cui porta Sam, e che sapeva che Sam sarebbe arrivato.',
+    },
+  },
+  alrPate271: {
+    character: 'pate',
+    type: { en: 'Fellow student', it: 'Compagno di studi' },
+    summary: {
+      en: 'A novice he drank with at an Oldtown inn, the night before Pate fell dead in an alley.',
+      it: 'Un novizio con cui ha bevuto in una locanda di Vecchia Città, la notte prima che Pate cadesse morto in un vicolo.',
+    },
+  },
+  dnAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester who oversaw the choosing and cast the deciding vote. Aemon dies of old age at Castle Black.',
+      it: 'Il maestro che ha presieduto la scelta e dato il voto decisivo. Aemon muore di vecchiaia a Castello Nero.',
+    },
+  },
+  dnJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander on Aemon’s vote. At Castle Black his own brothers stab Jon and leave him in the snow.',
+      it: 'L’attendente eletto Lord Comandante con il voto di Aemon. A Castello Nero i confratelli pugnalano Jon e lo lasciano nella neve.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -2351,6 +2564,104 @@ export const season5Relationships = {
         dorne.gerArys247,
         dorne.gerAreo266,
       ],
+    },
+  ],
+  // The Wall (#1861): Olly and Denys Mallister in the show; Xhondo, Pate,
+  // Marwyn and Alleras in the books.
+  // Show only: "High Sparrow" (43), his gate, "Hardhome" (48) and "Mother's
+  // Mercy" (50). Their chapters only order them, from his own 279.
+  'olly': [
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [wall.olJon43, wall.olJanos43],
+    },
+    {
+      episode: 48,
+      chapter: 341,
+      source: 'episode',
+      value: [wall.olSam48, wall.olTormund48, wall.olJon48, wall.olJanos43],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall.olJon50,
+        wall.olAlliser50,
+        wall.olTormund48,
+        wall.olSam48,
+        wall.olJanos43,
+      ],
+    },
+  ],
+  // Show only: the choosing in "The House of Black and White" (42), his gate.
+  'denys-mallister': [
+    {
+      episode: 42,
+      chapter: 222,
+      source: 'episode',
+      value: [wall.dnJon42, wall.dnAlliser42, wall.dnAemon42],
+    },
+    // Aemon's death (47) and the mutiny (50) reach the card from afar: Denys
+    // is in neither episode.
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [wall.dnJon42, wall.dnAlliser42, wall.dnAemon47],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [wall.dnJon50, wall.dnAlliser42, wall.dnAemon47],
+    },
+  ],
+  // Books only: Samwell III (252), his gate, and Samwell IV (261). Their
+  // episodes only order them, from his own 42.
+  'xhondo': [
+    { episode: 43, chapter: 252, source: 'chapter', value: [wall.xhSam252] },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [wall.xhSam261, wall.xhAemon261, wall.xhGilly261],
+    },
+  ],
+  // Books only. The prologue (226) names no other filed character; Samwell V
+  // (271), where Alleras opens, gives Pate the acolyte he drank with on his
+  // last night.
+  'pate': [
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [wall.paAlleras271],
+    },
+  ],
+  // Books only: Samwell V (271), his gate.
+  'marwyn': [
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [
+        wall.mwSam271,
+        wall.mwAlleras271,
+        wall.mwAemon271,
+        wall.mwDaenerys271,
+      ],
+    },
+  ],
+  // Books only: Samwell V (271), his gate.
+  'alleras': [
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [wall.alrSam271, wall.alrMarwyn271, wall.alrPate271],
     },
   ],
 } satisfies Record<string, Timeline<Relationship[]>>
