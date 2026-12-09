@@ -173,6 +173,23 @@ describe('key and URL forms', () => {
     )
   })
 
+  it('reuses the lowest key between equally plain ones, as the file is sorted', () => {
+    const episode = sourceOf(OP, page('Episode 621', 1))
+    const written = JSON.parse(
+      manifestText(
+        {},
+        {
+          'issue820-en-Episode_621.json': episode,
+          'issue815-en-Episode_621.json': episode,
+        },
+      ),
+    ).sources
+
+    expect(pinnedTitles(written, OP, '').get('Episode 621')).toBe(
+      'issue815-en-Episode_621.json',
+    )
+  })
+
   it('builds an entry whose hash is over the wikitext', () => {
     const answer = page('Episode 3 (2011)', 416_001)
     expect(sourceOf(HXH, answer)).toStrictEqual({
@@ -338,7 +355,7 @@ describe('pinning a title', () => {
     expect(readdirSync(directory)).toStrictEqual(['sources.json'])
   })
 
-  it('keeps what another session appended while this one ran', () => {
+  it('keeps what another session added while this one ran', () => {
     vi.spyOn(console, 'error').mockReturnValue()
     const file = path.join(directory, 'sources.json')
     const gem = sourceOf(OP, page('Gem', 2))
@@ -382,24 +399,37 @@ describe('pinning a title', () => {
 })
 
 describe('the manifest', () => {
-  it('keeps every earlier byte and appends after them', () => {
+  it('keeps its keys sorted, so parallel pins touch different lines', () => {
     const file = path.resolve(
       import.meta.dirname,
       '../docs/content-provenance/sources.json',
     )
     const text = readFileSync(file, 'utf8')
     const manifest = JSON.parse(text)
-    const entry = sourceOf(HXH, page('Heavens Arena', 1))
+    const keys = Object.keys(manifest.sources)
 
+    expect(
+      keys.find((key, index) => key < (keys[index - 1] ?? '')),
+    ).toBeUndefined()
     expect(manifestText(manifest, manifest.sources)).toBe(text)
+  })
+
+  it('inserts a new entry between its neighbours, every other byte kept', () => {
+    const file = path.resolve(
+      import.meta.dirname,
+      '../docs/content-provenance/sources.json',
+    )
+    const text = readFileSync(file, 'utf8')
+    const manifest = JSON.parse(text)
+    const key = 'hxh-en-Heavens_Arena-1.json'
     const next = manifestText(manifest, {
       ...manifest.sources,
-      'hxh-en-Heavens_Arena-1.json': entry,
+      [key]: sourceOf(HXH, page('Heavens Arena', 1)),
     })
-    const end = text.lastIndexOf('    }\n')
-    expect(next.slice(0, end)).toBe(text.slice(0, end))
-    expect(Object.keys(JSON.parse(next).sources).at(-1)).toBe(
-      'hxh-en-Heavens_Arena-1.json',
-    )
+
+    const start = next.indexOf(`    "${key}": {`)
+    const end = next.indexOf('\n    "', start) + 1
+    expect(end).toBeGreaterThan(start)
+    expect(next.slice(0, start) + next.slice(end)).toBe(text)
   })
 })
