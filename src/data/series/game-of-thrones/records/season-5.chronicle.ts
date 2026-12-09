@@ -45,7 +45,7 @@ export const season5Chronicles = {
       { it: 'Pane per i poveri', en: 'Bread for the poor' },
       {
         it: 'L’Alto Passero guida i passeri. I suoi seguaci irrompono in un bordello, trovano l’Alto Septon con delle prostitute vestite come i Sette e lo fanno sfilare nudo per le strade, proclamandolo peccatore. L’Alto Septon vuole che il concilio ristretto faccia arrestare i passeri e giustiziare il loro capo. Invece la regina madre, [[cersei-lannister|Cersei]], va a incontrare l’Alto Passero, e trova un uomo umile e scalzo che serve cibo ai poveri. Lui non nasconde ciò che hanno fatto i passeri. Cersei gli dice che non sarà punito, e che in cella è finito l’Alto Septon, cosa che sorprende l’Alto Passero.',
-        en: 'The High Sparrow leads the sparrows. His followers burst into a brothel, find the High Septon with whores dressed as the Seven and march him naked through the streets, proclaiming him a sinner. The High Septon wants the small council to arrest the sparrows and execute their leader. Instead the queen mother, [[cersei-lannister|Cersei]], comes to meet the High Sparrow, and finds a humble, barefoot man serving food to the poor. He does not hide what the sparrows did. Cersei tells him that he will not be punished, and that it is the High Septon who has been locked up, which surprises the High Sparrow.',
+        en: 'The High Sparrow leads the sparrows. His followers burst into a brothel, find the High Septon with prostitutes dressed as the Seven and march him naked through the streets, proclaiming him a sinner. The High Septon wants the small council to arrest the sparrows and execute their leader. Instead the queen mother, [[cersei-lannister|Cersei]], comes to meet the High Sparrow, and finds a humble, barefoot man serving food to the poor. He does not hide what the sparrows did. Cersei tells him that he will not be punished, and that it is the High Septon who has been locked up, which surprises the High Sparrow.',
       },
     ),
     onScreen(
@@ -60,8 +60,8 @@ export const season5Chronicles = {
       [46, 269],
       { it: 'Un’inchiesta sacra', en: 'A holy inquest' },
       {
-        it: 'L’Alto Passero tiene un’udienza sulle accuse contro [[loras-tyrell|Loras Tyrell]]. Interroga prima Loras, che le nega, poi la sorella [[margaery-tyrell|Margaery]], che dice di non saperne nulla. Poi chiama Olyvar, che conferma le accuse, racconta che una volta Margaery lo sorprese con Loras e descrive una voglia a forma di Dorne sul corpo di Loras. L’Alto Passero lo giudica sufficiente per un’inchiesta sacra e ordina che Loras resti in attesa del processo. Poiché Margaery ha testimoniato il falso davanti agli dèi, fa arrestare anche lei.',
-        en: 'The High Sparrow holds a hearing on the charges against [[loras-tyrell|Loras Tyrell]]. He questions Loras first, who denies them, then Loras’s sister [[margaery-tyrell|Margaery]], who says she knows nothing. Then he calls in Olyvar, who confirms the charges, says Margaery once walked in on Loras and him, and describes a birthmark on Loras shaped like Dorne. The High Sparrow judges this enough for a holy inquest and orders Loras held for trial. Because Margaery bore false witness before the gods, he has her arrested too.',
+        it: 'L’Alto Passero tiene un’udienza sulle accuse contro [[loras-tyrell|Loras Tyrell]]. Interroga prima Loras, che le nega, poi la sorella [[margaery-tyrell|Margaery]], che dice di non saperne nulla. Poi chiama Olyvar, che conferma le accuse, racconta che una volta Margaery lo sorprese con Loras e descrive una voglia a forma di Dorne sul corpo di Loras. L’Alto Passero lo giudica sufficiente per un’inchiesta sacra e fa arrestare Loras in vista dell’inchiesta. Poiché Margaery ha testimoniato il falso davanti agli dèi, fa arrestare anche lei.',
+        en: 'The High Sparrow holds a hearing on the charges against [[loras-tyrell|Loras Tyrell]]. He questions Loras first, who denies them, then Loras’s sister [[margaery-tyrell|Margaery]], who says she knows nothing. Then he calls in Olyvar, who confirms the charges, says Margaery once walked in on Loras and him, and describes a birthmark on Loras shaped like Dorne. The High Sparrow judges this enough for a holy inquest and orders Loras held for the inquest. Because Margaery bore false witness before the gods, he has her arrested too.',
       },
     ),
     onScreen(
@@ -76,8 +76,8 @@ export const season5Chronicles = {
       [50, 326],
       { it: 'La confessione', en: 'The confession' },
       {
-        it: 'Dopo i giorni in cella, [[cersei-lannister|Cersei]] viene portata davanti all’Alto Passero a confessare i suoi peccati. Confessa di essere stata l’amante del cugino [[lancel-lannister|Lancel]], ma nega di esserlo stata del fratello [[jaime-lannister|Jaime]]. Cersei implora di poter tornare alla Fortezza Rossa a vedere il figlio, [[tommen-baratheon|Tommen]]. L’Alto Passero glielo concede, ma le dice che ci sarà comunque un processo per accertare la verità sulle accuse che nega: incesto e assassinio di un re.',
-        en: 'After her days in the cell, [[cersei-lannister|Cersei]] is brought before the High Sparrow to confess her sins. She confesses that she lay with her cousin [[lancel-lannister|Lancel]], but denies lying with her brother [[jaime-lannister|Jaime]]. Cersei begs to be allowed to go back to the Red Keep to see her son, [[tommen-baratheon|Tommen]]. The High Sparrow grants it, but tells her there will still be a trial to find the truth of the charges she denies: incest and the murder of a king.',
+        it: 'Dalla cella, [[cersei-lannister|Cersei]] viene portata davanti all’Alto Passero a confessare i suoi peccati. Confessa di essere stata l’amante del cugino [[lancel-lannister|Lancel]], ma nega di esserlo stata del fratello [[jaime-lannister|Jaime]]. Cersei implora di poter tornare alla Fortezza Rossa a vedere il figlio, [[tommen-baratheon|Tommen]]. L’Alto Passero glielo concede, ma le dice che ci sarà comunque un processo per accertare la verità sulle accuse che nega: incesto e assassinio di un re.',
+        en: 'From her cell, [[cersei-lannister|Cersei]] is brought before the High Sparrow to confess her sins. She confesses that she lay with her cousin [[lancel-lannister|Lancel]], but denies lying with her brother [[jaime-lannister|Jaime]]. Cersei begs to be allowed to go back to the Red Keep to see her son, [[tommen-baratheon|Tommen]]. The High Sparrow grants it, but tells her there will still be a trial to find the truth of the charges she denies: incest and the murder of a king.',
       },
     ),
     inBooks(
@@ -149,7 +149,7 @@ export const season5Chronicles = {
       [42, 243],
       { it: 'Il giustiziere', en: 'The justiciar' },
       {
-        it: 'Lord Orton Merryweather, marito di [[taena-merryweather|Taena]], è uno degli uomini che [[cersei-lannister|Cersei]] sceglie per il suo nuovo concilio ristretto. Lei vuole uomini che giudica docili e leali, e dà a ogni carica un titolo preso dalle Città Libere, perché nessuno sieda accanto a lei come maestro. Orton diventa il suo giustiziere, il maestro delle leggi, accanto ad [[aurane-waters|Aurane Waters]] grande ammiraglio e a [[harys-swyft|Harys Swyft]] Primo Cavaliere.',
+        it: 'Lord Orton Merryweather, marito di [[taena-merryweather|Taena]], è uno degli uomini che [[cersei-lannister|Cersei]] sceglie per il suo nuovo concilio ristretto. Lei vuole uomini che giudica docili e leali, e dà a ogni carica un titolo preso dalle Città Libere, perché nessuno sieda accanto a lei come maestro. Orton diventa il suo giustiziere, il maestro delle leggi, accanto ad [[aurane-waters|Aurane Waters]] grande ammiraglio e a [[harys-swyft|Harys Swift]] Primo Cavaliere.',
         en: 'Lord Orton Merryweather, husband of [[taena-merryweather|Taena]], is one of the men [[cersei-lannister|Cersei]] chooses for her new small council. She wants men she thinks meek and loyal, and gives each post a title from the Free Cities, so that no one sits with her as a master. Orton becomes her justiciar, the master of laws, beside [[aurane-waters|Aurane Waters]] as grand admiral and [[harys-swyft|Harys Swyft]] as Hand.',
       },
     ),
@@ -157,7 +157,7 @@ export const season5Chronicles = {
       [46, 265],
       { it: 'Primo Cavaliere a cena', en: 'Hand at dinner' },
       {
-        it: 'Su richiesta di [[cersei-lannister|Cersei]], Orton e la moglie [[taena-merryweather|Taena]] portano a cena il [[blue-bard|Bardo Blu]], il cantore preferito di [[margaery-tyrell|Margaery]]. Durante il pasto Cersei nomina [[harys-swyft|Harys Swyft]] lord tesoriere e offre a Orton la carica di Primo Cavaliere, rimasta vacante. Orton accetta, ma per tutta la cena è visibilmente a disagio, soprattutto con il cantore a tavola.',
+        it: 'Su richiesta di [[cersei-lannister|Cersei]], Orton e la moglie [[taena-merryweather|Taena]] portano a cena il [[blue-bard|Bardo Blu]], il cantore preferito di [[margaery-tyrell|Margaery]]. Durante il pasto Cersei nomina [[harys-swyft|Harys Swift]] lord tesoriere e offre a Orton la carica di Primo Cavaliere, rimasta vacante. Orton accetta, ma per tutta la cena è visibilmente a disagio, soprattutto con il cantore a tavola.',
         en: 'At [[cersei-lannister|Cersei]]’s request, Orton and his wife [[taena-merryweather|Taena]] bring the [[blue-bard|Blue Bard]], [[margaery-tyrell|Margaery]]’s favourite singer, to dinner. During the meal Cersei makes [[harys-swyft|Harys Swyft]] lord treasurer, and offers the Hand, now empty, to Orton. Orton accepts, but he is plainly uneasy through the dinner, above all with the singer at the table.',
       },
     ),
@@ -175,7 +175,7 @@ export const season5Chronicles = {
       [42, 243],
       { it: 'Uno scudo contro Kevan', en: 'A shield against Kevan' },
       {
-        it: 'Ser Harys Swyft è il suocero di [[kevan-lannister|Kevan]], lo zio di [[cersei-lannister|Cersei]]. Cersei nomina Harys suo Primo Cavaliere nel nuovo concilio ristretto, un concilio di uomini che giudica docili e leali. Considera quella scelta uno scudo contro qualunque minaccia possa venire da Kevan. Harys è nel concilio, con [[orton-merryweather|Orton Merryweather]] e [[aurane-waters|Aurane Waters]], quando Cersei decide di rinviare i debiti della corona verso la Fede e la Banca di Ferro, nonostante l’avvertimento di [[pycelle|Pycelle]].',
+        it: 'Ser Harys Swift è il suocero di [[kevan-lannister|Kevan]], lo zio di [[cersei-lannister|Cersei]]. Cersei nomina Harys suo Primo Cavaliere nel nuovo concilio ristretto, un concilio di uomini che giudica docili e leali. Considera quella scelta uno scudo contro qualunque minaccia possa venire da Kevan. Harys è nel concilio, con [[orton-merryweather|Orton Merryweather]] e [[aurane-waters|Aurane Waters]], quando Cersei decide di rinviare i debiti della corona verso la Fede e la Banca di Ferro, nonostante l’avvertimento di [[pycelle|Pycelle]].',
         en: 'Ser Harys Swyft is the father-in-law of [[cersei-lannister|Cersei]]’s uncle [[kevan-lannister|Kevan]]. Cersei names Harys her Hand on her new small council, a council of men she thinks meek and loyal. She sees the choice as a shield against any threat Kevan might pose. Harys is on the council, with [[orton-merryweather|Orton Merryweather]] and [[aurane-waters|Aurane Waters]], when Cersei decides to put off the crown’s debts to the Faith and to the Iron Bank, over [[pycelle|Pycelle]]’s warning.',
       },
     ),
@@ -209,7 +209,7 @@ export const season5Chronicles = {
       [46, 265],
       { it: 'Le ultime volontà', en: 'A dying wish' },
       {
-        it: 'Lord Gyles è morto. [[cersei-lannister|Cersei]] accusa il Gran Maestro [[pycelle|Pycelle]] di averlo lasciato morire perché ora Pycelle prende ordini da [[margaery-tyrell|Margaery]], e lo costringe a confessare di preparare il tè della luna per la giovane regina. Poi Cersei ordina a Pycelle di annunciare che l’ultimo desiderio di lord Rosby è stato lasciare alla Corona tutte le sue terre e le sue rendite. A cena nomina [[harys-swyft|Harys Swyft]] lord tesoriere.',
+        it: 'Lord Gyles è morto. [[cersei-lannister|Cersei]] accusa il Gran Maestro [[pycelle|Pycelle]] di averlo lasciato morire perché ora Pycelle prende ordini da [[margaery-tyrell|Margaery]], e lo costringe a confessare di preparare il tè della luna per la giovane regina. Poi Cersei ordina a Pycelle di annunciare che l’ultimo desiderio di lord Rosby è stato lasciare alla Corona tutte le sue terre e le sue rendite. A cena nomina [[harys-swyft|Harys Swift]] lord tesoriere.',
         en: 'Lord Gyles has died. [[cersei-lannister|Cersei]] accuses Grand Maester [[pycelle|Pycelle]] of letting him die because Pycelle now takes his orders from [[margaery-tyrell|Margaery]], and forces Pycelle to confess that he brews moon tea for the young queen. Then Cersei commands Pycelle to announce that Lord Rosby’s dying wish was to leave all his lands and incomes to the Crown. At dinner she makes [[harys-swyft|Harys Swyft]] lord treasurer.',
       },
     ),
