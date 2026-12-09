@@ -13,22 +13,27 @@ import { inBooks, onScreen } from './chronicle'
  *
  * The King's Landing cast (#1866) comes first. The show and the books tell
  * Cersei's regency in different scenes, so every story is one medium's. A
- * show story sits at the King's Landing chapter its episode adapts: Cersei
- * II, 233, for the wake of 41 and Qyburn's Mountain in 43 (Cersei's own 41
- * at Cersei VIII, 262, for the witch); Cersei IV, 243, for the council of 42; Cersei III, 238, for the
- * wedding of 43; Cersei VII, 258, for Loras's arrest of 44; Cersei IX and
- * X, 265 and 269, for the hearing of 46 and the cells of 47. A story
- * that links the High Sparrow sits at 262 or later, his chapter gate. The
- * books tell Kevan's return as Hand in Cersei I of A Dance with Dragons
- * (326) and the walk of atonement in Cersei II (337), so the show's 48 and
- * 50 are ordered there (#852); Mace's mission to Braavos, which no book
- * tells, sits at 344 with his step. A book story sits at the episode that
- * adapts its chapter: 41 for Cersei I, Cersei II and Jaime I (229, 233,
+ * show story sits at the King's Landing chapter its episode adapts:
+ *
+ * - Cersei II, 233, for the wake of 41 and Qyburn's Mountain in 43; Cersei's
+ *   own 41 sits at Cersei VIII, 262, for the witch;
+ * - Cersei IV, 243, for the council of 42;
+ * - Cersei III, 238, for the wedding of 43;
+ * - Cersei VII, 258, for Loras's arrest of 44;
+ * - Cersei X, 269, for the hearing and Margaery's arrest of 46 (the chapter
+ *   the episode page's "In the books" list names) and the cells of 47.
+ *
+ * A story that links the High Sparrow sits at 262 or later, his chapter
+ * gate. The books tell Kevan's return as Hand in Cersei I of A Dance with
+ * Dragons (326) and the walk of atonement in Cersei II (337), so the show's
+ * 48 and 50 are ordered there (#852); Mace's mission to Braavos, which no
+ * book tells, sits at 344 with his step. A book story sits at the episode
+ * that adapts its chapter: 41 for Cersei I, Cersei II and Jaime I (229, 233,
  * 234), 42 for Jaime II, Cersei IV and Jaime III (242, 243, 253), 43 for
  * Cersei III and V (238, 250), 44 for Cersei VI to VIII and Jaime IV (254,
- * 256, 258, 262), 46 for Cersei IX (265) and 47 for Cersei X (269). The
- * High Sparrow is told by both media; the other eight are the books' alone,
- * so their stories are book stories, the first at the gate. Before 262 the
+ * 256, 258, 262), 46 for Cersei IX (265) and 47 for Cersei X (269). The High
+ * Sparrow is told by both media; the other eight are the books' alone, so
+ * their stories are book stories, the first at the gate. Before 262 the
  * books' High Sparrow is the new High Septon, unnamed and unlinked, and the
  * show's knight in golden armour stays unnamed.
  */
@@ -39,8 +44,8 @@ export const season5Chronicles = {
       [43, 262],
       { it: 'Pane per i poveri', en: 'Bread for the poor' },
       {
-        it: 'L’Alto Passero guida i passeri. I suoi seguaci irrompono in un bordello, trovano l’Alto Septon con delle prostitute vestite come i Sette e lo fanno sfilare nudo per le strade, proclamandolo peccatore. L’Alto Septon vuole che il concilio ristretto faccia arrestare i passeri e giustiziare il loro capo. Invece la [[cersei-lannister|regina Cersei]] va a incontrare l’Alto Passero, e trova un uomo umile e scalzo che serve cibo ai poveri. Lui non nasconde ciò che hanno fatto i passeri. Cersei gli dice che non sarà punito, e che in cella è finito l’Alto Septon, cosa che lo sorprende.',
-        en: 'The High Sparrow leads the sparrows. His followers burst into a brothel, find the High Septon with whores dressed as the Seven and march him naked through the streets, proclaiming him a sinner. The High Septon wants the small council to arrest the sparrows and execute their leader. Instead [[cersei-lannister|Queen Cersei]] comes to meet the High Sparrow, and finds a humble, barefoot man serving food to the poor. He does not hide what the sparrows did. Cersei tells him that he will not be punished, and that it is the High Septon who has been locked up, which surprises him.',
+        it: 'L’Alto Passero guida i passeri. I suoi seguaci irrompono in un bordello, trovano l’Alto Septon con delle prostitute vestite come i Sette e lo fanno sfilare nudo per le strade, proclamandolo peccatore. L’Alto Septon vuole che il concilio ristretto faccia arrestare i passeri e giustiziare il loro capo. Invece la regina madre, [[cersei-lannister|Cersei]], va a incontrare l’Alto Passero, e trova un uomo umile e scalzo che serve cibo ai poveri. Lui non nasconde ciò che hanno fatto i passeri. Cersei gli dice che non sarà punito, e che in cella è finito l’Alto Septon, cosa che lo sorprende.',
+        en: 'The High Sparrow leads the sparrows. His followers burst into a brothel, find the High Septon with whores dressed as the Seven and march him naked through the streets, proclaiming him a sinner. The High Septon wants the small council to arrest the sparrows and execute their leader. Instead the queen mother, [[cersei-lannister|Cersei]], comes to meet the High Sparrow, and finds a humble, barefoot man serving food to the poor. He does not hide what the sparrows did. Cersei tells him that he will not be punished, and that it is the High Septon who has been locked up, which surprises him.',
       },
     ),
     onScreen(
@@ -52,7 +57,7 @@ export const season5Chronicles = {
       },
     ),
     onScreen(
-      [46, 265],
+      [46, 269],
       { it: 'Un’inchiesta sacra', en: 'A holy inquest' },
       {
         it: 'L’Alto Passero tiene un’udienza sulle accuse contro [[loras-tyrell|Loras Tyrell]]. Interroga prima Loras, che le nega, poi la sorella [[margaery-tyrell|Margaery]], che dice di non saperne nulla. Poi chiama Olyvar, che conferma le accuse, racconta che una volta Margaery lo sorprese con Loras e descrive una voglia a forma di Dorne sul corpo di Loras. L’Alto Passero lo giudica sufficiente per un’inchiesta sacra e fa arrestare Loras. Poiché Margaery ha testimoniato il falso davanti agli dèi, fa arrestare anche lei.',
@@ -79,8 +84,8 @@ export const season5Chronicles = {
       [47, 269],
       { it: 'Sette giudici', en: 'Seven judges' },
       {
-        it: 'L’Alto Passero, ora Alto Septon, permette a [[cersei-lannister|Cersei]] di far visita a [[margaery-tyrell|Margaery]] in cella. Poi, nelle profondità sotto il tempio, le dice che sette giudici processeranno Margaery e le sue cugine, come faceva la Fede prima che un re Targaryen le togliesse quel potere. Si rifiuta di consegnarle [[osney-kettleblack|Osney Kettleblack]], incatenato e frustato: più usavano la frusta, dice l’Alto Passero, più la storia di Osney cambiava. Quando gli chiedono con chi sia stato, Osney indica Cersei, e confessa che è stata lei a ordinargli di uccidere il vecchio Alto Septon. Cersei fugge, ma alcune septa la raggiungono.',
-        en: 'The High Sparrow, now High Septon, lets [[cersei-lannister|Cersei]] visit [[margaery-tyrell|Margaery]] in her cell. Then, deep beneath the sept, he tells Cersei that seven judges will try Margaery and her cousins, as the Faith did before a Targaryen king took that power away. He refuses to hand over [[osney-kettleblack|Osney Kettleblack]], chained and whipped: the more the scourge was used, the High Sparrow says, the more Osney’s story changed. Asked now whom he lay with, Osney points at Cersei, and confesses that she ordered him to kill the old High Septon. When Cersei runs, septas catch her.',
+        it: 'L’Alto Passero, ora Alto Septon, permette a [[cersei-lannister|Cersei]] di far visita a [[margaery-tyrell|Margaery]] in cella. Poi, nelle profondità sotto il tempio, le dice che sette giudici processeranno Margaery e le sue cugine, come faceva la Fede prima che un re Targaryen le togliesse quel potere. Si rifiuta di consegnarle [[osney-kettleblack|Osney Kettleblack]], incatenato e frustato: più usavano la frusta, dice l’Alto Passero, più la storia di Osney cambiava. Quando gli chiedono se abbia conosciuto la regina, Osney indica Cersei, e confessa che è stata lei a ordinargli di uccidere il vecchio Alto Septon. Cersei fugge, ma alcune septa la raggiungono.',
+        en: 'The High Sparrow, now High Septon, lets [[cersei-lannister|Cersei]] visit [[margaery-tyrell|Margaery]] in her cell. Then, deep beneath the sept, he tells Cersei that seven judges will try Margaery and her cousins, as the Faith did before a Targaryen king took that power away. He refuses to hand over [[osney-kettleblack|Osney Kettleblack]], chained and whipped: the more the scourge was used, the High Sparrow says, the more Osney’s story changed. Asked now whether he has known the queen, Osney points at Cersei, and confesses that she ordered him to kill the old High Septon. When Cersei runs, septas catch her.',
       },
     ),
   ],

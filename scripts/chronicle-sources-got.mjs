@@ -3984,9 +3984,9 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_44,
       note: 'Show: the King’s Landing synopsis (GOT504): the Faith Militant with the star carved on their foreheads, Lancel leading a squad to the practice yard, Loras sparring, Lancel proclaiming his perversions sins against the laws of gods and men, Loras dragged off. Cersei VII (site 258), where Cersei plots against Loras, orders it, as it does his show imprisoned step.',
     },
-    '46:265': {
+    '46:269': {
       source: EPISODE_46,
-      note: 'Show: the King’s Landing synopsis (GOT506): the High Sparrow’s hearing, Loras denying the accusations, Margaery denying any knowledge, Olyvar called as Loras’s squire and confirming them, the birthmark shaped like Dorne, Loras’s shock and fury, a holy inquest, Loras and Margaery arrested. Cersei IX (site 265), where a singer is made to confess to lying with an accused Tyrell, orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT506): the High Sparrow’s hearing, Loras denying the accusations, Margaery denying any knowledge, Olyvar called as Loras’s squire and confirming them, the birthmark shaped like Dorne, Loras’s shock and fury, a holy inquest, Loras and Margaery arrested. Cersei X (site 269), Margaery’s arrest, which the episode page’s In the books list names, orders it, as it does the other hearing stories of episode 46.',
     },
     '42:242': {
       source: KL5_242,
@@ -7731,6 +7731,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL5_250,
       note: 'Books: Cersei V (site 250), cached synopsis: Tommen’s demand to sit the Iron Throne and at council, which Cersei sees as Margaery’s doing; the quintain, Margaery’s idea, and her question about which tourneys King Robert won after Cersei says Tommen will rule the lists as his father did; the three kittens she gave him. Episode 43 orders it, as it does Cersei III.',
     },
+    '44:254': {
+      source: KL5_254,
+      note: 'Books: Cersei VI (site 254), cached synopsis: on the way back from the Great Sept Cersei’s litter meets Margaery’s party returning from a ride and a picnic; Margaery says Cersei should share some of the burden of ruling, and Cersei laughs, all the more when Margaery says her brother Loras always protects her on her rides. Episode 44 adapts the chapter. Added on review round 1.',
+    },
     '44:chapter': {
       source: KL5_258,
       note: 'Books: Cersei VII (site 258), cached synopsis: Margaery fuming at Cersei and her council that the Iron Throne must answer the ironborn taking of the Shields, Cersei saying it falls to Highgarden, Loras asking for the Redwyne fleet, refused, then asking leave to lead the assault on Dragonstone, granted. Episode 44 orders it, as it does Cersei VI.',
@@ -9389,9 +9393,9 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_44,
       note: 'Show: the King’s Landing synopsis (GOT504): elected High Septon by Cersei’s influence, the burned septs and slain holy men, wars making men obey the sword more than the gods, the Faith Militant disbanded by the Targaryens to be re-armed, the great sinner shielded by gold and power, the wish for the Father to judge him justly; the Faith Militant in the streets, Loras taken, the Kingsguard turned back at the Great Sept while the High Sparrow prays. His High Septon step is 44/262, which orders it.',
     },
-    '46:265': {
+    '46:269': {
       source: EPISODE_46,
-      note: 'Show: the King’s Landing synopsis (GOT506): the preliminary hearing, Loras questioned first and denying, Margaery questioned and denying, Olyvar called in as Loras’s squire and confirming the charges, Margaery walking in on them, the birthmark shaped like Dorne, a holy inquest, Loras arrested and Margaery arrested for bearing false witness before the gods. Cersei IX (site 265), where a singer is made to confess to an accused Tyrell, orders it.',
+      note: 'Show: the King’s Landing synopsis (GOT506): the preliminary hearing, Loras questioned first and denying, Margaery questioned and denying, Olyvar called in as Loras’s squire and confirming the charges, Margaery walking in on them, the birthmark shaped like Dorne, a holy inquest, Loras arrested and Margaery arrested for bearing false witness before the gods. Cersei X (site 269), Margaery’s arrest, which the episode page’s In the books list names, orders it, as it does the other hearing stories of episode 46.',
     },
     '47:episode': {
       source: EPISODE_47,

@@ -273,6 +273,13 @@ const STORIES: Row[] = [
     id: 'margaery-tyrell',
     medium: 'books',
     episode: 44,
+    chapter: 254,
+    title: 'The burden of rule',
+  },
+  {
+    id: 'margaery-tyrell',
+    medium: 'books',
+    episode: 44,
     chapter: 258,
     title: 'The Shields',
   },
@@ -308,7 +315,7 @@ const STORIES: Row[] = [
     id: 'loras-tyrell',
     medium: 'show',
     episode: 46,
-    chapter: 265,
+    chapter: 269,
     title: 'The birthmark',
   },
   {
@@ -624,7 +631,7 @@ const STORIES: Row[] = [
     id: 'high-sparrow',
     medium: 'show',
     episode: 46,
-    chapter: 265,
+    chapter: 269,
     title: 'A holy inquest',
   },
   {

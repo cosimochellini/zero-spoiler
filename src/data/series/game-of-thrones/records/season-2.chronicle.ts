@@ -1411,8 +1411,8 @@ export const season2Chronicles = {
       [47, 269],
       { it: 'Lo stufato', en: 'The stew' },
       {
-        it: 'Nella sua cella sotto il Grande Tempio di Baelor, Margaery rifiuta il cibo che le porta [[cersei-lannister|Cersei]]. Margaery dice di sapere che è stata Cersei a far rinchiudere lei e il fratello [[loras-tyrell|Loras]], e si fa beffe delle sue bugie maldestre: Cersei sa mentire e tramare, dice Margaery, ma non sa fingere innocenza e onestà, e forse per questo [[tommen-baratheon|Tommen]] ama Margaery e non la madre. Cersei risponde che il processo comincerà presto, e che il figlio ha bisogno della madre più che mai. Margaery le getta addosso lo stufato e le urla di andarsene.',
-        en: 'In her cell beneath the Great Sept, Margaery refuses the food [[cersei-lannister|Cersei]] brings her. Margaery says she knows Cersei had her and her brother [[loras-tyrell|Loras]] locked up, and mocks Cersei’s clumsy lies: Cersei can lie and scheme, Margaery says, but cannot fake innocence and decency, which may be why [[tommen-baratheon|Tommen]] loves Margaery instead. Cersei answers that the trial will begin soon, and that her son needs his mother more than ever. Margaery throws the stew at Cersei and shouts at her to get out.',
+        it: 'Nella sua cella nel Grande Tempio di Baelor, Margaery rifiuta il cibo che le porta [[cersei-lannister|Cersei]]. Margaery dice di sapere che è stata Cersei a far rinchiudere lei e il fratello [[loras-tyrell|Loras]], e si fa beffe delle bugie maldestre di Cersei: Cersei sa mentire e tramare, dice Margaery, ma non sa fingere innocenza e onestà, e forse per questo [[tommen-baratheon|Tommen]] ama Margaery e non la madre. Cersei risponde che il processo comincerà presto, e che il figlio ha bisogno della madre più che mai. Margaery le getta addosso lo stufato e le urla di andarsene.',
+        en: 'In her cell in the Great Sept, Margaery refuses the food [[cersei-lannister|Cersei]] brings her. Margaery says she knows Cersei had her and her brother [[loras-tyrell|Loras]] locked up, and mocks Cersei’s clumsy lies: Cersei can lie and scheme, Margaery says, but cannot fake innocence and decency, which may be why [[tommen-baratheon|Tommen]] loves Margaery instead. Cersei answers that the trial will begin soon, and that her son needs his mother more than ever. Margaery throws the stew at Cersei and shouts at her to get out.',
       },
     ),
     inBooks(
@@ -1432,6 +1432,14 @@ export const season2Chronicles = {
       },
     ),
     inBooks(
+      [44, 254],
+      { it: 'Il peso del regno', en: 'The burden of rule' },
+      {
+        it: 'Di ritorno da una cavalcata e da un picnic, Margaery e il suo seguito incontrano la lettiga di [[cersei-lannister|Cersei]], che rientra dal Grande Tempio di Baelor. Margaery dice a Cersei che la regina madre dovrebbe condividere una parte del peso del governo del regno. Cersei ride di lei, tanto più quando Margaery dice che nelle sue cavalcate è sempre ben protetta dal fratello [[loras-tyrell|Loras]].',
+        en: 'Coming back from a ride and a picnic, Margaery and her party meet the litter of [[cersei-lannister|Cersei]], who is returning from the Great Sept. Margaery tells Cersei that Cersei should share some of the burden of ruling the realm. Cersei laughs at her, all the more when Margaery says that on her rides she is always well protected by her brother [[loras-tyrell|Loras]].',
+      },
+    ),
+    inBooks(
       [44, 258],
       { it: 'Le Isole Scudo', en: 'The Shields' },
       {
@@ -1443,8 +1451,8 @@ export const season2Chronicles = {
       [44, 262],
       { it: 'Notizie da Roccia del Drago', en: 'Word from Dragonstone' },
       {
-        it: 'Roccia del Drago è caduta, e [[cersei-lannister|Cersei]] porta di persona la notizia a Margaery: durante l’assalto il fratello di Margaery, [[loras-tyrell|Loras]], è stato colpito dall’olio bollente versato dalle mura, e sta morendo. Cersei descrive le sue ferite nei dettagli. Margaery, sconvolta, ordina a Cersei di uscire dai suoi appartamenti. Margaery continua a spingere [[tommen-baratheon|Tommen]] a partecipare alle udienze di corte, come il re racconta alla madre a cena.',
-        en: 'Dragonstone has fallen, and [[cersei-lannister|Cersei]] brings the news to Margaery herself: during the assault Margaery’s brother [[loras-tyrell|Loras]] had boiling oil poured on him from the walls, and he lies dying. Cersei describes his wounds in detail. Margaery, appalled, orders Cersei out of her rooms. Margaery keeps urging [[tommen-baratheon|Tommen]] to attend court, as the king tells his mother at dinner.',
+        it: 'Roccia del Drago è caduta, e [[cersei-lannister|Cersei]] porta di persona la notizia a Margaery: durante l’assalto il fratello di Margaery, [[loras-tyrell|Loras]], è stato colpito dall’olio bollente versato dalle mura, e sta morendo. Cersei descrive a Margaery la sorte di Loras. Margaery, sconvolta, ordina a Cersei di uscire dai suoi appartamenti. Margaery continua a spingere [[tommen-baratheon|Tommen]] a partecipare alle udienze di corte, come il re racconta alla madre a cena.',
+        en: 'Dragonstone has fallen, and [[cersei-lannister|Cersei]] brings the news to Margaery herself: during the assault Margaery’s brother [[loras-tyrell|Loras]] had boiling oil poured on him from the walls, and he lies dying. Cersei describes Loras’s fate to Margaery. Margaery, appalled, orders Cersei out of her rooms. Margaery keeps urging [[tommen-baratheon|Tommen]] to attend court, as the king tells his mother at dinner.',
       },
     ),
     inBooks(
@@ -1498,8 +1506,8 @@ export const season2Chronicles = {
       [42, 243],
       { it: 'Maestro del conio', en: 'Master of coin' },
       {
-        it: 'Al concilio ristretto [[cersei-lannister|Cersei]] annuncia che re [[tommen-baratheon|Tommen]] ha nominato Mace maestro del conio, oltre che maestro delle navi. Mace si pavoneggia per i nuovi incarichi. Nella stessa seduta [[qyburn|Qyburn]] diventa maestro dei sussurri, tra l’indignazione di [[pycelle|Pycelle]], e [[kevan-lannister|Kevan Lannister]] rifiuta la carica di maestro della guerra e parte per Castel Granito.',
-        en: 'At the small council [[cersei-lannister|Cersei]] announces that King [[tommen-baratheon|Tommen]] has made Mace master of coin, on top of his duties as master of ships. Mace preens at his new responsibilities. The same council sees [[qyburn|Qyburn]] named master of whisperers, to [[pycelle|Pycelle]]’s outrage, and [[kevan-lannister|Kevan Lannister]] refuse the post of master of war and leave for Casterly Rock.',
+        it: 'Al concilio ristretto [[cersei-lannister|Cersei]] annuncia che re [[tommen-baratheon|Tommen]] ha nominato Mace maestro del conio, oltre che maestro delle navi. Mace si pavoneggia per i nuovi incarichi. Nella stessa seduta [[qyburn|Qyburn]] diventa maestro dei sussurri, tra l’indignazione di [[pycelle|Pycelle]], e [[kevan-lannister|Kevan Lannister]] rifiuta la carica di maestro della guerra e se ne va: Kevan aspetterà gli ordini del re in persona a Castel Granito.',
+        en: 'At the small council [[cersei-lannister|Cersei]] announces that King [[tommen-baratheon|Tommen]] has made Mace master of coin, on top of his duties as master of ships. Mace preens at his new responsibilities. The same council sees [[qyburn|Qyburn]] named master of whisperers, to [[pycelle|Pycelle]]’s outrage, and [[kevan-lannister|Kevan Lannister]] refuse the post of master of war and walk out: Kevan will wait for the king’s own orders at Casterly Rock.',
       },
     ),
     onScreen(
@@ -1999,8 +2007,8 @@ export const season2Chronicles = {
       [41, 234],
       { it: 'I due carcerieri', en: 'The two gaolers' },
       {
-        it: 'Su ordine di [[cersei-lannister|Cersei]], ser Osmund e ser [[boros-blount|Boros Blount]] hanno ucciso i due carcerieri che dormivano durante la fuga di [[tyrion-lannister|Tyrion]]. [[jaime-lannister|Jaime]], lord comandante della Guardia reale, rimprovera i due cavalieri. Avverte Osmund e Boros di non uccidere mai più nessuno su ordine di Cersei senza prima chiederlo a lui.',
-        en: 'On [[cersei-lannister|Cersei]]’s orders, Ser Osmund and Ser [[boros-blount|Boros Blount]] have killed the two gaolers who slept through [[tyrion-lannister|Tyrion]]’s escape. [[jaime-lannister|Jaime]], the Lord Commander of the Kingsguard, rebukes the two knights for it. He warns Osmund and Boros never again to kill anyone on Cersei’s orders without asking him first.',
+        it: 'Su ordine di [[cersei-lannister|Cersei]], ser Osmund e ser [[boros-blount|Boros Blount]] hanno ucciso i due carcerieri che dormivano durante la fuga di [[tyrion-lannister|Tyrion]]. [[jaime-lannister|Jaime]], lord comandante della Guardia reale, rimprovera i due cavalieri. Avverte Osmund e Boros di non uccidere mai più nessuno su ordine di Cersei senza prima chiederlo a Jaime.',
+        en: 'On [[cersei-lannister|Cersei]]’s orders, Ser Osmund and Ser [[boros-blount|Boros Blount]] have killed the two gaolers who slept through [[tyrion-lannister|Tyrion]]’s escape. [[jaime-lannister|Jaime]], the Lord Commander of the Kingsguard, rebukes the two knights for it. He warns Osmund and Boros never again to kill anyone on Cersei’s orders without asking Jaime first.',
       },
     ),
     inBooks(
