@@ -26289,8 +26289,8 @@ const winterfell5 = {
     character: 'theon-greyjoy',
     type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
     summary: {
-      en: 'Ramsay’s servant Reek. Reek tells her that Ramsay broke him after a failed escape, and that the boys Reek killed at Winterfell were two farm boys, not Bran and Rickon.',
-      it: 'Reek, il servo di Ramsay. Reek le dice che Ramsay lo ha spezzato dopo un tentativo di fuga, e che i ragazzi uccisi da Reek a Grande Inverno erano due figli di contadini, non Bran e Rickon.',
+      en: 'Ramsay’s servant Reek. Reek tells her that Ramsay broke him after a failed escape, and that the boys Theon killed at Winterfell were two farm boys, not Bran and Rickon.',
+      it: 'Reek, il servo di Ramsay. Reek le dice che Ramsay lo ha spezzato dopo un tentativo di fuga, e che i ragazzi uccisi da Theon a Grande Inverno erano due figli di contadini, non Bran e Rickon.',
     },
   },
   sanBran48: {
@@ -26401,8 +26401,8 @@ const winterfell5 = {
     character: 'robin-arryn',
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
-      en: 'Her young cousin, who says he still hears the singer at night. She tells Robert, on Petyr’s word, that Marillion is dead.',
-      it: 'Il cugino piccolo, che dice di sentire ancora il cantore di notte. Lei assicura a Robert, sulla parola di Petyr, che Marillion è morto.',
+      en: 'Her young cousin, who says he still hears the singer at night. She tells Robin, on Petyr’s word, that Marillion is dead.',
+      it: 'Il cugino piccolo, che dice di sentire ancora il cantore di notte. Lei assicura a Robin, sulla parola di Petyr, che Marillion è morto.',
     },
   },
   sanMarillion249: {
@@ -26417,8 +26417,8 @@ const winterfell5 = {
     character: 'petyr-baelish',
     type: { en: 'Protector', it: 'Protettore' },
     summary: {
-      en: 'Her protector, who calls her his daughter. At the Gates of the Moon he gives her a marriage contract with Harrold Hardyng, young Lord Robert’s heir, and tells her that when Robert dies the knights of the Vale will win back Winterfell for her.',
-      it: 'Il suo protettore, che la chiama figlia. Alle Porte della Luna le dà un contratto di matrimonio con Harrold Hardyng, erede del giovane lord Robert, e le dice che quando Robert morirà i cavalieri della Valle riconquisteranno Grande Inverno per lei.',
+      en: 'Her protector, who calls her his daughter. At the Gates of the Moon he gives her a marriage contract with Harrold Hardyng, young Lord Robin’s heir, and tells her that when Robin dies the knights of the Vale will win back Winterfell for her.',
+      it: 'Il suo protettore, che la chiama figlia. Alle Porte della Luna le dà un contratto di matrimonio con Harrold Hardyng, erede del giovane lord Robin, e le dice che quando Robin morirà i cavalieri della Valle riconquisteranno Grande Inverno per lei.',
     },
   },
   sanRobin267: {
@@ -26625,8 +26625,8 @@ const winterfell5 = {
     character: 'yohn-royce',
     type: { en: 'Lord Declarant', it: 'Lord dichiarante' },
     summary: {
-      en: 'The lord of Runestone, who leads the Lords Declarant up to the Eyrie to remove Petyr and foster young Lord Robert at Runestone. Every lord but Yohn gives Petyr a year.',
-      it: 'Il lord di Runestone, che guida i lord dichiaranti al Nido dell’Aquila per deporre Petyr e crescere il giovane lord Robert a Runestone. Tutti i lord tranne Yohn concedono un anno a Petyr.',
+      en: 'The lord of Runestone, who leads the Lords Declarant up to the Eyrie to remove Petyr and foster young Lord Robin at Runestone. Every lord but Yohn gives Petyr a year.',
+      it: 'Il lord di Runestone, che guida i lord dichiaranti al Nido dell’Aquila per deporre Petyr e crescere il giovane lord Robin a Runestone. Tutti i lord tranne Yohn concedono un anno a Petyr.',
     },
   },
   petLyn249: {
@@ -26657,8 +26657,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Stark girl', it: 'Ragazza Stark' },
     summary: {
-      en: 'The girl he calls his daughter Alayne. At the Gates of the Moon he gives her a marriage contract with Harrold Hardyng, young Lord Robert’s heir, and tells her that when Robert dies the knights of the Vale will win back Winterfell for her.',
-      it: 'La ragazza che chiama sua figlia Alayne. Alle Porte della Luna le dà un contratto di matrimonio con Harrold Hardyng, erede del giovane lord Robert, e le dice che quando Robert morirà i cavalieri della Valle riconquisteranno Grande Inverno per lei.',
+      en: 'The girl he calls his daughter Alayne. At the Gates of the Moon he gives her a marriage contract with Harrold Hardyng, young Lord Robin’s heir, and tells her that when Robin dies the knights of the Vale will win back Winterfell for her.',
+      it: 'La ragazza che chiama sua figlia Alayne. Alle Porte della Luna le dà un contratto di matrimonio con Harrold Hardyng, erede del giovane lord Robin, e le dice che quando Robin morirà i cavalieri della Valle riconquisteranno Grande Inverno per lei.',
     },
   },
   petRobin267: {
@@ -27041,8 +27041,8 @@ const winterfell5 = {
     character: 'marillion',
     type: { en: 'Singer', it: 'Cantore' },
     summary: {
-      en: 'The singer who confessed to Lady Lysa’s murder. Sansa tells Robert that Marillion is dead, but the boy still hears the singing at night.',
-      it: 'Il cantore che ha confessato l’omicidio di lady Lysa. Sansa assicura a Robert che Marillion è morto, ma il ragazzo di notte sente ancora cantare.',
+      en: 'The singer who confessed to Lady Lysa’s murder. Sansa tells Robin that Marillion is dead, but the boy still hears the singing at night.',
+      it: 'Il cantore che ha confessato l’omicidio di lady Lysa. Sansa assicura a Robin che Marillion è morto, ma il ragazzo di notte sente ancora cantare.',
     },
   },
   rbnYohn249: {
@@ -27265,8 +27265,8 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Traveller she guides', it: 'Viaggiatrice che guida' },
     summary: {
-      en: 'The girl Petyr calls his daughter Alayne, whom Mya leads down the mountain with young Lord Robert.',
-      it: 'La ragazza che Petyr chiama sua figlia Alayne, che Mya guida giù dalla montagna insieme al giovane lord Robert.',
+      en: 'The girl Petyr calls his daughter Alayne, whom Mya leads down the mountain with young Lord Robin.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne, che Mya guida giù dalla montagna insieme al giovane lord Robin.',
     },
   },
   myaRobin267: {

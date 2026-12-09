@@ -793,8 +793,8 @@ const winterfell = {
     character: 'sansa-stark',
     type: { en: 'Girl he guards', it: 'Ragazza che protegge' },
     summary: {
-      en: 'The girl Petyr calls his daughter Alayne, whose true name Lothor knows. At her request Lothor locks young Lord Robert in the boy’s room at night.',
-      it: 'La ragazza che Petyr chiama sua figlia Alayne, di cui Lothor conosce il vero nome. Su richiesta di lei, Lothor chiude di notte il giovane lord Robert nella stanza del ragazzo.',
+      en: 'The girl Petyr calls his daughter Alayne, whose true name Lothor knows. At her request Lothor locks young Lord Robin in the boy’s room at night.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne, di cui Lothor conosce il vero nome. Su richiesta di lei, Lothor chiude di notte il giovane lord Robin nella stanza del ragazzo.',
     },
   },
   lotOswell236: {
@@ -809,8 +809,8 @@ const winterfell = {
     character: 'robin-arryn',
     type: { en: 'Young lord', it: 'Giovane lord' },
     summary: {
-      en: 'The boy lord of the Eyrie, whom Lothor locks in the boy’s room at night. When Robert falls from his seat in a fit, Lothor catches him and is kicked in the face.',
-      it: 'Il giovane lord del Nido dell’Aquila, che Lothor chiude di notte nella stanza del ragazzo. Quando Robert cade dal seggio in preda a una crisi, Lothor lo afferra e riceve un calcio in faccia.',
+      en: 'The boy lord of the Eyrie, whom Lothor locks in the boy’s room at night. When Robin falls from his seat in a fit, Lothor catches him and is kicked in the face.',
+      it: 'Il giovane lord del Nido dell’Aquila, che Lothor chiude di notte nella stanza del ragazzo. Quando Robin cade dal seggio in preda a una crisi, Lothor lo afferra e riceve un calcio in faccia.',
     },
   },
   lotMarillion236: {
@@ -841,8 +841,8 @@ const winterfell = {
     character: 'sansa-stark',
     type: { en: 'Girl he guards', it: 'Ragazza che protegge' },
     summary: {
-      en: 'The girl Petyr calls his daughter Alayne. Lothor fetches her to coax young Lord Robert out of bed for the descent; she believes Lothor is fond of Mya Stone.',
-      it: 'La ragazza che Petyr chiama sua figlia Alayne. Lothor va a chiamarla perché convinca il giovane lord Robert ad alzarsi per la discesa; lei crede che Lothor abbia un debole per Mya Stone.',
+      en: 'The girl Petyr calls his daughter Alayne. Lothor fetches her to coax young Lord Robin out of bed for the descent; she believes Lothor is fond of Mya Stone.',
+      it: 'La ragazza che Petyr chiama sua figlia Alayne. Lothor va a chiamarla perché convinca il giovane lord Robin ad alzarsi per la discesa; lei crede che Lothor abbia un debole per Mya Stone.',
     },
   },
   lotMya267: {
