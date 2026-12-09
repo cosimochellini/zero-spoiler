@@ -57,8 +57,8 @@ pending or owner checks, the rest omitted.
 ## Filed
 
 Gates as episode / site chapter. A `source` record gives the other number only
-to order it. Every new record shows the placeholder bust until the drawing child
-(#1854), and is `pending` → #1862 in the relationship registry.
+to order it. Every new record is drawn by #1854 (see "Drawings (#1854)"), and is
+`pending` → #1862 in the relationship registry.
 
 | Record                      | Show                                                                                                       | Books                                                                                                                                                                                 |
 | --------------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -158,6 +158,48 @@ Checked, not stepped:
   role, so that Yohn's timeline stays in order in both units.
 - **Shireen and Selyse Baratheon**: their show deaths on the march (49, 50) were
   filed before; their household is the Wall group's.
+
+## Drawings (#1854)
+
+First drawings:
+
+- Walda Frey (`art/north.ts`): a merchant's balance, the pan heaped with silver
+  coins sunk low and the empty pan raised, for the dowry both media tell before
+  her gates, her weight in silver ("The Rains of Castamere", 29, Roose to
+  Catelyn, quoted on the Game of Thrones Wiki's Walda Bolton page; Catelyn VII,
+  195, Walda to Ser Wendel, quoted on the Ice and Fire Wiki's Walda Frey page).
+  The balance is a composition: neither medium shows a weighing. Her show
+  pregnancy (45) and the books' tarts and pink lace are one medium's each, and
+  not drawn.
+- Lothor Brune (`art/vale.ts`, books only): a heavy iron key lying on the floor,
+  for the knight Sansa asks to lock young Lord Robert in his room, in Sansa I
+  (236), his gate (A Wiki of Ice and Fire, Lothor Brune). The page tells the
+  lock, not the key. His byname "Apple-Eater" (Sansa VIII of A Clash of
+  Kings, 139) is left out: an apple reads as a pun on it and as House Fossoway's
+  sigil.
+
+Stage:
+
+- Marillion (`art/vale.ts`), 43 / 249, `source: 'chapter'`: the same lute laid
+  flat, its strings snapped, for his death in the sky cells that Sansa reports
+  on Petyr's word in Alayne I (249; A Wiki of Ice and Fire, Marillion). Episode
+  43 only orders it. His blinding and lost fingers (Sansa I, 236) are states of
+  the body and not drawn.
+
+Checked, with no stage:
+
+- Sansa: her show steps (43, 46, 50) touch nothing of her hoop, and nothing done
+  to her is drawn; the leap at 50 ends unresolved. The books' Alayne dyes her
+  hair (249), which never touches the hoop; #1757's owner check stands.
+- Theon: his servant step (43 / 309) is a role; Reek's chained kraken (30 / 284)
+  and the kraken back in the sea (50 / 323) are already drawn.
+- Ramsay (wife, 46), Roose (Walda's news, 45), Petyr (Lord Protector and Lord of
+  Harrenhal, 236), Robin (Yohn Royce's ward, 41), the Lords Declarant and Nestor
+  Royce (249, 236): roles that touch no object.
+- Stannis: his march (45 / 314) is a role; his show death (50) is already drawn.
+- Brienne (43, 45) and Podrick: Oathkeeper and the spear and jug are unchanged;
+  the execution of Stannis is his stage, not hers.
+- Walda and Lothor: no step after their gates within the stage.
 
 ## Pending or owner check
 

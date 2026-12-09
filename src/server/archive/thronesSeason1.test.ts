@@ -1429,6 +1429,8 @@ const STAGES: {
   { id: 'vayon-poole', episode: 8, chapter: 52, source: 'chapter' },
   { id: 'willis-wode', episode: 5, chapter: 35, source: 'episode' },
   { id: 'vardis-egen', episode: 6, chapter: 41, source: 'chapter' },
+  // Marillion's end in the sky cells, the books' alone (#1854).
+  { id: 'marillion', episode: 43, chapter: 249, source: 'chapter' },
   { id: 'mycah', episode: 2, chapter: 17, source: 'chapter' },
   { id: 'masha-heddle', episode: 8, chapter: 57, source: 'chapter' },
   // Places destroyed, damaged or rebuilt later (#1236).

@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest'
 
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { recordIn, sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -33,7 +35,7 @@ interface Text {
 const RECORDS: {
   chapter: number
   episode: number
-  id: string
+  id: keyof typeof DRAWINGS
   source?: Unit
 }[] = [
   { id: 'walda-frey', episode: 45, chapter: 304 },
@@ -553,4 +555,125 @@ describe('the season’s leads', () => {
       expect.arrayContaining(['sansa-stark', 'ramsay-snow', 'theon-greyjoy']),
     )
   })
+})
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1854).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([other, strokes]) => other !== id && strokes === DRAWINGS[id])
+      .map(([other]) => other)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // No step of the two changes how they look within the stage (#1854).
+  it.each(byUnit(RECORDS))(
+    'keeps $id’s first drawing by $unit to the end of that medium',
+    ({ id, unit }) => {
+      const view = reader(unit, endOf(unit))
+
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(character(id), view).strokes).toStrictEqual(DRAWINGS[id])
+    },
+  )
+})
+
+/**
+ * The stages the group's drawing child adds (#1854), by hand: `stage` is
+ * the index among the record's stages, `previous` the drawing a reader of
+ * that unit sees just before it. Marillion's end in the sky cells is the
+ * books' alone, so the show never draws it.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  previous: Partial<Record<Unit, unknown>>
+  source?: Unit
+  stage: number
+}[] = [
+  {
+    id: 'marillion',
+    episode: 43,
+    chapter: 249,
+    source: 'chapter',
+    stage: 0,
+    previous: { chapter: DRAWINGS.marillion },
+  },
+]
+
+describe('the table of stages', () => {
+  it('lists every stage of the records it redraws', () => {
+    const redrawn = new Set(STAGES.map((row) => row.id))
+
+    for (const id of redrawn) {
+      expect(REDRAWINGS[id]?.length).toBe(
+        STAGES.filter((row) => row.id === id).length,
+      )
+    }
+  })
+})
+
+describe.each(
+  STAGES.flatMap((row) =>
+    sidesOf(row, archive.series).flatMap((side) =>
+      LOCALES.map((locale) => ({ ...row, ...side, locale })),
+    ),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter in $locale',
+  ({
+    id,
+    episode,
+    chapter,
+    source,
+    stage: index,
+    previous,
+    unit,
+    locale,
+    ...side
+  }) => {
+    it('at its pin, not one before', () => {
+      const owner = recordIn(archive, id)
+      const stage = REDRAWINGS[id]?.[index]
+      const before = previous[unit]
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(before).toBeDefined()
+      expect(
+        drawingOf(owner, readerFor(archive, side.before, locale)).strokes,
+      ).toStrictEqual(before)
+      expect(
+        drawingOf(owner, readerFor(archive, side.reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)
+
+describe('Marillion’s end', () => {
+  it.each([EDGE.episode, endOf('episode')])(
+    'never reaches a reader of the show, at episode %i',
+    (count) => {
+      const drawn = drawingOf(character('marillion'), reader('episode', count))
+
+      expect(drawn.strokes).toStrictEqual(DRAWINGS.marillion)
+    },
+  )
+
+  it.each(LOCALES)(
+    'is drawn for a reader of the books at the stage’s edge, in %s',
+    (locale) => {
+      const drawn = drawingOf(
+        character('marillion'),
+        reader('chapter', EDGE.chapter, locale),
+      )
+
+      expect(drawn.strokes).toStrictEqual(REDRAWINGS['marillion']?.[0]?.value)
+      expect(drawn.strokes).not.toStrictEqual(DRAWINGS.marillion)
+    },
+  )
 })

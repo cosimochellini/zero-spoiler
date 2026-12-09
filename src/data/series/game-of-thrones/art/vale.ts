@@ -13,7 +13,7 @@ import { circle, dots, SEA, shadow } from '~/lib/svg/primitives'
  * him a woodharp; the show is the reference (owner). The back's far side
  * is hatched; the accent is the rose.
  */
-const LUTE: Stroke[] = [
+const LUTE_BODY: Stroke[] = [
   {
     d: 'M34 148 Q16 132 28 110 Q44 86 70 92 Q86 102 80 124 Q72 146 50 152 Q40 154 34 148 Z',
   },
@@ -21,10 +21,65 @@ const LUTE: Stroke[] = [
   { d: 'M76 96 L116 52 M84 104 L122 58' },
   { d: 'M116 52 L126 44 L134 52 L122 58' },
   { d: 'M120 48 l-3 -4 M126 46 l2 -4 M128 54 l4 -2', role: 'soft' },
-  { d: 'M46 132 L119 54 M50 136 L121 57', role: 'soft' },
+]
+/** The lute's bridge and the hatching on its back's far side. */
+const LUTE_BACK: Stroke[] = [
   { d: 'M42 132 L54 140', role: 'soft' },
   { d: 'M78 112 l6 -3 M74 124 l6 -3 M66 136 l6 -3', role: 'ambient' },
+]
+const LUTE: Stroke[] = [
+  ...LUTE_BODY,
+  { d: 'M46 132 L119 54 M50 136 L121 57', role: 'soft' },
+  ...LUTE_BACK,
   shadow(70, 154, 46),
+]
+
+/** How Marillion's lute lies on its back once he is gone. */
+const LAID_FLAT = 'translate(0 28) rotate(48 80 100)'
+
+/**
+ * Marillion gone: the same lute laid flat on the ground, its strings
+ * snapped and curling loose from the bridge and the pegbox, with no one to
+ * play it. The rose keeps the accent. How he dies is not drawn.
+ */
+const LUTE_SILENT: Stroke[] = [
+  ...moved(
+    [
+      ...LUTE_BODY,
+      {
+        d: 'M46 132 L72 104 Q80 96 74 90 M50 136 L78 106 Q86 100 84 92',
+        role: 'soft',
+      },
+      {
+        d: 'M119 54 L104 70 Q96 80 102 86 M121 57 L108 72 Q104 80 110 84',
+        role: 'soft',
+      },
+      ...LUTE_BACK,
+    ],
+    LAID_FLAT,
+  ),
+  { d: 'M6 150 H154', role: 'ambient', dashed: true },
+]
+
+/**
+ * Lothor Brune: a heavy iron key lying on the floor, its round bow, collar,
+ * shank and bit, for the knight in Petyr Baelish's service whom Sansa asks
+ * to lock young Lord Robert in his own room at night, in Sansa I of A Feast
+ * for Crows (chapter 236). The books' alone, as his record is. The key is
+ * drawn by eye: the page tells the lock, not the key. The shank's
+ * underside is hatched; the accent is the bit.
+ */
+const ROBERTS_KEY: Stroke[] = [
+  { d: circle(42, 120, 16) },
+  {
+    d: 'M32 110 A12 12 0 0 1 54 116 M30 131 A12 12 0 0 0 46 133',
+    role: 'soft',
+  },
+  { d: 'M58 112 V128 M64 112 V128' },
+  { d: 'M64 117 H126 M64 123 H126 M126 117 V123' },
+  { d: 'M106 123 V140 H124 V134 H117 V129 H126 V123', role: 'accent' },
+  { d: 'M70 126 l4 -3 M84 126 l4 -3 M98 126 l4 -3', role: 'ambient' },
+  shadow(80, 152, 56),
 ]
 
 /**
@@ -293,7 +348,8 @@ const OAR: Stroke[] = [
 
 /**
  * The first season's Vale cast and mountain clans (#1055), with the fourth
- * stage's Eyrie cast (#1757), keyed by record id.
+ * stage's Eyrie cast (#1757) and the fifth stage's Lothor Brune (#1854),
+ * keyed by record id.
  */
 export const VALE_DRAWINGS = {
   'marillion': LUTE,
@@ -310,10 +366,20 @@ export const VALE_DRAWINGS = {
   'chella': NECKLACE,
   // #1757: the fourth stage's Eyrie cast.
   'oswell-kettleblack': OAR,
+  // #1846: the fifth stage's Eyrie knight, drawn by #1854.
+  'lothor-brune': ROBERTS_KEY,
 } satisfies Drawings
 
 /** The Vale cast drawn again later in the story. */
 export const valeRedrawn: Redrawings = {
+  'marillion': [
+    // The lute laid flat, its strings snapped: in Alayne I of A Feast for
+    // Crows (chapter 249) Sansa tells Lord Robert, on Petyr's word, that
+    // the singer is dead, gone out of his sky cell. The books' alone (the
+    // show's Marillion has no part after season 1); episode 43 only orders
+    // it (#1854).
+    { episode: 43, chapter: 249, source: 'chapter', value: LUTE_SILENT },
+  ],
   'willis-wode': [
     // The shield fallen on its side on the road, split down its face: the
     // hill tribesmen kill him on the high road in "The Wolf and the Lion"
