@@ -11,6 +11,7 @@ import { useStageVeil } from '~/components/useStageVeil'
 import type { RecordView, Slot } from '~/lib/view/records'
 import { morphPart } from '~/styles/morph'
 
+import { styles as entryStyles } from './characters/-$id.styles'
 import { styles } from './fruits/-$id.styles'
 
 /** One chip under the name; `accent` sets it in the accent ink. */
@@ -29,6 +30,8 @@ export interface RecordStageProps<T extends RecordView> {
   fogged: { description: string; name: string }
   /** The kind, printed outside the veil. */
   kind: string
+  /** The open record's longer entry, under the sentence, if it has one. */
+  log?: string | undefined
   /** Names the open record's name for the move from its tile (a fruit's). */
   morph?: 'fruit'
   /** The threshold, printed outside the veil: the page's promise. */
@@ -50,6 +53,7 @@ export function RecordStage<T extends RecordView & { summary: string }>({
   chips,
   fogged,
   kind,
+  log,
   morph,
   opensAt,
   peek,
@@ -78,6 +82,7 @@ export function RecordStage<T extends RecordView & { summary: string }>({
             return (
               <StageWords
                 chips={chips(record)}
+                log={log}
                 morph={morph}
                 record={record}
               />
@@ -89,15 +94,24 @@ export function RecordStage<T extends RecordView & { summary: string }>({
   )
 }
 
-/** An open record, its chips, and the morph that names its name. */
+/** An open record, its chips, its log, and the morph that names its name. */
 interface StageWordsProps {
   chips: StageChip[]
+  log: string | undefined
   morph: 'fruit' | undefined
   record: RecordView & { summary: string }
 }
 
-/** An open record's name, its chips and its sentence. */
-function StageWords({ chips, morph, record }: StageWordsProps): ReactElement {
+/**
+ * An open record's name, its chips, its sentence and its log, set as a
+ * character's or a place's log is.
+ */
+function StageWords({
+  chips,
+  log,
+  morph,
+  record,
+}: StageWordsProps): ReactElement {
   return (
     <>
       <h1
@@ -126,6 +140,9 @@ function StageWords({ chips, morph, record }: StageWordsProps): ReactElement {
         </ul>
       )}
       <p {...stylex.props(styles.summary)}>{record.summary}</p>
+      {log === undefined ? null : (
+        <p {...stylex.props(entryStyles.entry)}>{log}</p>
+      )}
     </>
   )
 }

@@ -29,8 +29,9 @@ export interface StageBandProps {
 
 /**
  * The stage: the drawing large in a glow of its own tint, drawing itself in
- * on arrival, then the name at display size, its kind and its saga, and the
- * sentence. Under fog no saga is named.
+ * on arrival, then the name at display size, its kind and its saga, the
+ * sentence and the log, if the fruit has one. Under fog no saga is named and
+ * no log is sent.
  */
 export function StageBand({ detail, peek }: StageBandProps): ReactElement {
   const t = useSeriesOnlyT('one-piece')
@@ -58,6 +59,7 @@ export function StageBand({ detail, peek }: StageBandProps): ReactElement {
         name: t('fruit.foggedName'),
       }}
       kind={t('kind.fruit')}
+      log={detail.log}
       morph="fruit"
       opensAt={threshold('fruit.opensAt', gate)}
       peek={peek}
