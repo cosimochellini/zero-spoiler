@@ -31,8 +31,10 @@
   "includeEntryExports": true,
   // Exports a tool loads by name, so nothing imports them: react-doctor's
   // config, the router and Start instance TanStack Start looks up, and the
-  // Worker entry wrangler.jsonc names.
+  // Worker entry wrangler.jsonc names, and the Vitest reporter the pre-push
+  // job passes to `--reporter`.
   "ignoreExports": [
+    { "file": "scripts/pre-push-test.mjs", "exports": ["default"] },
     { "file": "doctor.config.ts", "exports": ["default"] },
     { "file": "src/router.tsx", "exports": ["getRouter"] },
     { "file": "src/start.ts", "exports": ["startInstance"] },

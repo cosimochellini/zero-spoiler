@@ -116,7 +116,7 @@ function tryLock(file) {
  * @returns {Promise<() => void>} Releases the lock. A process that dies
  *   without calling it leaves a lock the next check takes over.
  */
-async function acquireLock(file, pollMs = 2000) {
+export async function acquireLock(file, pollMs = 2000) {
   let waiting = false
   while (!tryLock(file)) {
     const holder = holderOf(file)

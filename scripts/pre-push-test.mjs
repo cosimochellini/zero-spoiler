@@ -21,25 +21,20 @@ import { isMain } from './is-main.mjs'
  *   unhandled errors.
  */
 export function failureLines(modules, unhandled) {
-  const lines = []
-  for (const module of modules) {
-    if (module.state() !== 'failed') {
-      continue
-    }
-    const tests = [...module.children.allTests('failed')]
-    for (const test of tests) {
-      lines.push(`${module.relativeModuleId} > ${test.fullName}`)
-    }
-    if (tests.length > 0) {
-      continue
-    }
-    const error = module.errors()[0]?.message ?? 'no error recorded'
-    lines.push(`${module.relativeModuleId}: ${error}`)
-  }
-  if (unhandled.length > 0) {
-    lines.push(`${String(unhandled.length)} unhandled error(s), above`)
-  }
-  return lines
+  const lines = modules
+    .filter((module) => module.state() === 'failed')
+    .flatMap((module) => {
+      const tests = [...module.children.allTests('failed')]
+      const error = module.errors()[0]?.message ?? 'no error recorded'
+      return tests.length > 0 ?
+          tests.map((test) => `${module.relativeModuleId} > ${test.fullName}`)
+        : `${module.relativeModuleId}: ${error}`
+    })
+  const extra =
+    unhandled.length > 0 ?
+      [`${String(unhandled.length)} unhandled error(s), above`]
+    : []
+  return [...lines, ...extra]
 }
 
 /** A Vitest reporter that prints the failed tests after everything else. */

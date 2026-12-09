@@ -4,6 +4,7 @@ import { once } from 'node:events'
 import {
   existsSync,
   mkdtempSync,
+  readFileSync,
   realpathSync,
   rmSync,
   writeFileSync,
@@ -14,7 +15,7 @@ import process from 'node:process'
 import { setTimeout } from 'node:timers/promises'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 
-import { pickCheck } from './check-auto.mjs'
+import { acquireLock, pickCheck } from './check-auto.mjs'
 
 describe('pickCheck', () => {
   it('runs the full check below the core count', () => {
@@ -127,4 +128,39 @@ describe('the check lock', () => {
     expect(run.out()).toContain(`taking over from dead PID ${String(dead.pid)}`)
     expect(existsSync(lock)).toBe(false)
   }, 30_000)
+})
+
+describe('acquireLock', () => {
+  let folder = ''
+  beforeAll(() => {
+    folder = mkdtempSync(path.join(tmpdir(), 'acquire-lock-test-'))
+  })
+  afterAll(() => {
+    rmSync(folder, { recursive: true, force: true })
+  })
+
+  it('waits for a running holder and takes the lock once it is released', async () => {
+    const lock = path.join(folder, 'held.lock')
+    const release = await acquireLock(lock, 20)
+    expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
+    const second = acquireLock(lock, 20)
+    expect(await Promise.race([second, setTimeout(100, 'waiting')])).toBe(
+      'waiting',
+    )
+    release()
+    const releaseSecond = await second
+    expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
+    releaseSecond()
+    expect(existsSync(lock)).toBe(false)
+  })
+
+  it('takes over from a dead holder', async () => {
+    const lock = path.join(folder, 'stale.lock')
+    const dead = spawn(process.execPath, ['-e', ''])
+    await once(dead, 'exit')
+    writeFileSync(lock, String(dead.pid))
+    const release = await acquireLock(lock, 20)
+    expect(readFileSync(lock, 'utf8')).toBe(String(process.pid))
+    release()
+  })
 })
