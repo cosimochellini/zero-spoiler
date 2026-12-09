@@ -7,6 +7,7 @@ import {
 } from '~/data/art/stroke'
 import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
 
+import { HANGING_BANNER } from './court'
 import { NEEDLE_SWORD } from './winterfell'
 
 /** One eagle's wing, the crest of the Mallister helm; the helm wears two. */
@@ -1022,6 +1023,115 @@ const STEEL_GREAVES: Stroke[] = [
   shadow(80, 154, 52),
 ]
 
+/**
+ * Hyle Hunt: the arms his white surcoat bears, a brown deer bound and slung
+ * on a pole, hanging by its four legs with its head down. He wears the
+ * surcoat at the gates of Maidenpool in Brienne III (chapter 240), where he
+ * opens, and A Wiki of Ice and Fire gives the arms of House Hunt from the
+ * same chapter. The books' alone. The deer is the accent; its far flank is
+ * hatched. The white field is not drawn.
+ */
+const SLUNG_DEER: Stroke[] = [
+  { d: `M18 54 H142 ${circle(16, 54, 2)} ${circle(144, 54, 2)}` },
+  {
+    d: 'M58 92 Q80 86 106 90 Q118 92 116 104 Q112 112 104 112 L104 134 L100 134 L98 114 L92 114 L90 134 L86 134 L84 114 Q72 116 64 112 L62 134 L58 134 L56 110 L52 134 L48 134 L50 106 Q48 100 50 94 L44 76 L34 74 Q30 70 36 66 L44 64 L42 54 L47 62 L50 52 L51 64 Z',
+    role: 'accent',
+    transform: 'translate(0 188) scale(1 -1)',
+  },
+  {
+    d: 'M47 52 L51 57 M55 52 L59 57 M84 52 L88 57 M100 52 L104 57',
+    role: 'soft',
+  },
+  { d: 'M74 80 Q78 90 76 98', role: 'soft' },
+  { d: 'M98 82 l6 -3 M104 90 l6 -3', role: 'ambient' },
+  shadow(80, 160, 36),
+]
+
+/**
+ * Nimble Dick: his faded doublet, its hem torn ragged, with the patch where
+ * some lord's badge was ripped off in the accent. A Wiki of Ice and Fire
+ * gives him the doublet in Brienne III (chapter 240), where he opens at the
+ * Stinking Goose. The books' alone. The front's buttons are a seam, and the
+ * side that turns away is hatched.
+ */
+const TORN_DOUBLET: Stroke[] = [
+  {
+    d: 'M54 60 Q80 52 106 60 L136 96 L124 106 L106 86 L108 140 L100 146 L92 140 L84 147 L76 140 L68 146 L60 140 L52 146 L54 86 L36 108 L24 98 Z',
+  },
+  { d: 'M68 58 Q80 68 92 58', role: 'soft' },
+  { d: 'M80 64 V142', role: 'soft' },
+  {
+    d: 'M88 74 L94 72 L100 75 L99 81 L101 87 L94 86 L88 88 L89 81 Z',
+    role: 'accent',
+  },
+  { d: 'M94 86 l-1 5 M99 75 l3 -3 M89 81 l-3 1', role: 'soft' },
+  { d: 'M120 92 l4 -5 M126 98 l4 -5', role: 'soft' },
+  { d: 'M96 100 l5 -3 M96 112 l5 -3 M96 124 l5 -3', role: 'ambient' },
+  shadow(80, 156, 52),
+]
+
+/**
+ * Emmon Frey: the king's decree that makes him Lord of Riverrun, an open
+ * sheet with both ends rolled and the royal seal hung from it on two
+ * ribbons, the seal halved for the stag and the lion. He holds it up to
+ * Jaime in Jaime V (chapter 259), where he opens: "I have the decree", with
+ * "the royal seal, the stag and lion" (A Wiki of Ice and Fire, Genna
+ * Lannister, quotes, citing Chapter 33). The books' alone. The seal is the
+ * accent; the lines on the sheet are its writing, with no letters, and its
+ * far edge is hatched.
+ */
+const DECREE: Stroke[] = [
+  { d: 'M40 70 L118 62 L124 120 L46 128 Z' },
+  { d: 'M40 70 Q34 64 38 58 Q44 56 46 62 L118 54 Q124 52 124 58 L118 62' },
+  { d: 'M46 128 Q40 134 44 138 Q50 140 52 134 L124 126 Q128 124 124 120' },
+  { d: 'M58 84 L104 79 M60 96 L106 91 M62 108 L92 105', role: 'soft' },
+  { d: 'M84 130 L78 146 M92 129 L98 146', role: 'soft' },
+  { d: `${circle(88, 150, 9)} M88 141 V159`, role: 'accent' },
+  { d: 'M112 72 l5 -2 M114 88 l5 -2 M116 104 l5 -2', role: 'ambient' },
+  shadow(84, 168, 46),
+]
+
+/**
+ * Genna Lannister: the standard of her house, its lion on a banner hung
+ * from the crossbar, for the aunt who comes to Jaime's tent before
+ * Riverrun with her husband in Jaime V (chapter 259), where she opens. The
+ * books' alone. No page gives her an object of her own, so the house's
+ * lion stands in, as for Willem and Martyn. The accent is the mane.
+ */
+const LION_STANDARD: Stroke[] = [
+  ...HANGING_BANNER,
+  ...moved(SMALL_LION, 'translate(80 74) scale(0.45) translate(-90 -102)'),
+  shadow(80, 154, 20),
+]
+
+/**
+ * Daven Lannister: his gilded ringmail laid out on his fox-fur cloak, the
+ * fur along the cloak's near edge. A Wiki of Ice and Fire gives him the
+ * gilded ringmail, a helm and the fox-fur cloak in Jaime V (chapter 259),
+ * where he opens in the camps before Riverrun. The books' alone. The helm
+ * is left out: a plain helm says nobody. The mail's hem is the accent, for
+ * the gilt; its rings are hatched on the side that turns away, and so is
+ * the cloak's far edge.
+ */
+const MAIL_ON_FUR: Stroke[] = [
+  { d: 'M14 140 L40 100 H146 L128 144 Z' },
+  {
+    d: 'M14 140 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4',
+    role: 'soft',
+  },
+  {
+    d: 'M60 104 Q84 98 108 104 L132 116 L126 126 L108 118 L104 136 Q82 142 58 136 L52 118 L32 124 L36 114 Z',
+  },
+  { d: 'M58 136 Q82 142 104 136', role: 'accent' },
+  { d: 'M72 104 Q84 110 96 104', role: 'soft' },
+  {
+    d: 'M84 114 q4 3 8 0 t8 0 M76 124 q4 3 8 0 t8 0 t8 0 M70 132 q4 3 8 0 t8 0',
+    role: 'ambient',
+  },
+  { d: 'M134 108 l5 -3 M130 120 l5 -3 M126 132 l5 -3', role: 'ambient' },
+  shadow(80, 152, 64),
+]
+
 /** The first season's Riverlands and kingsroad cast (#1057), keyed by record id. */
 export const RIVERLANDS_DRAWINGS = {
   'jason-mallister': EAGLE_HELM,
@@ -1064,6 +1174,13 @@ export const RIVERLANDS_DRAWINGS = {
   // The third season's Jaime, Brienne and Harrenhal cast (#1645).
   'qyburn': BARE_ROBE,
   'steelshanks-walton': STEEL_GREAVES,
+  // The fifth stage's Riverlands cast (#1849, #1857): Brienne's road and
+  // Jaime at Riverrun.
+  'hyle-hunt': SLUNG_DEER,
+  'nimble-dick': TORN_DOUBLET,
+  'genna-lannister': LION_STANDARD,
+  'emmon-frey': DECREE,
+  'daven-lannister': MAIL_ON_FUR,
 } satisfies Drawings
 
 /** The Riverlands cast drawn again later in the story. */
@@ -1615,6 +1732,40 @@ export const riverlandsRedrawn: Redrawings = {
         { d: 'M60 126 Q72 136 86 124', role: 'accent' },
         { d: 'M110 132 l5 -3 M116 142 l5 -3 M126 146 l5 -3', role: 'ambient' },
         { d: 'M8 152 H152', role: 'ambient', dashed: true },
+      ],
+    },
+  ],
+  'nimble-dick': [
+    // A grave mound beneath a weirwood, two gold dragons on the earth:
+    // Shagwell kills him at the Whispers, and Brienne has Shagwell dig his
+    // grave beneath a weirwood and tosses two gold dragons into it, the
+    // reward she promised, in Brienne IV (chapter 246; A Wiki of Ice and
+    // Fire, Dick Crabb, citing Chapter 20). Episode 43 only orders it, as
+    // it orders his status. How he dies is not drawn. The coins are the
+    // accent; the weirwood's pale bark is not hatched.
+    {
+      episode: 43,
+      chapter: 246,
+      value: [
+        { d: 'M18 150 Q34 124 72 122 Q108 124 122 150' },
+        {
+          d: 'M34 140 Q52 132 72 132 M88 134 l6 -3 M100 140 l6 -3',
+          role: 'ambient',
+        },
+        { d: 'M126 150 Q122 104 128 46 M144 150 Q138 104 142 48' },
+        {
+          d: 'M130 74 Q104 58 70 58 M134 56 Q118 38 100 32 M142 58 Q150 44 152 36',
+          role: 'soft',
+        },
+        {
+          d: 'M70 58 q-4 -7 -10 -6 q2 6 10 6 M70 58 q2 -8 -2 -12 q-4 5 2 12 M84 61 q-4 -7 -10 -6 q2 6 10 6 M84 61 q2 -8 -2 -12 q-4 5 2 12 M100 32 q-4 -7 -10 -6 q2 6 10 6 M100 32 q2 -8 -2 -12 q-4 5 2 12 M116 62 q-4 -7 -10 -6 q2 6 10 6 M116 62 q2 -8 -2 -12 q-4 5 2 12 M152 36 q-4 -7 -10 -6 q2 6 10 6 M152 36 q2 -8 -2 -12 q-4 5 2 12',
+          role: 'soft',
+        },
+        {
+          d: `${ellipse(64, 121, 8, 3.5)} M76 122 a7 7 0 1 1 0.1 0`,
+          role: 'accent',
+        },
+        { d: 'M10 150 H156', role: 'ambient', dashed: true },
       ],
     },
   ],

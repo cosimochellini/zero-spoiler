@@ -32172,6 +32172,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24884",
       "contentSha256": "9d930da6e46dbec9112448457e0c4aca1c7b3aba7e98f7c6a786aaf3ffc7e30c"
     },
+    "iaf-en-Euron_III_Greyjoy-24961.json": {
+      "locale": "en",
+      "title": "Euron III Greyjoy",
+      "revision": 24961,
+      "revisionDate": "2021-05-08T09:54:03Z",
+      "url": "https://iceandfire.fandom.com/wiki/Euron_III_Greyjoy",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24961",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24961",
+      "contentSha256": "453211a8133157653269c7f3c8fe4a5cbb00afd89afa1376f69ec6b8c992b639"
+    },
     "iaf-en-Faircastle-19180.json": {
       "locale": "en",
       "title": "Faircastle",
@@ -32441,6 +32451,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=22151",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=22151",
       "contentSha256": "2254c11efa0d5497f469cc0dfc477d621e94feb4b88c5f83a30c22dd7ef12a51"
+    },
+    "iaf-en-House_Crabb-26119.json": {
+      "locale": "en",
+      "title": "House Crabb",
+      "revision": 26119,
+      "revisionDate": "2022-10-18T16:06:48Z",
+      "url": "https://iceandfire.fandom.com/wiki/House_Crabb",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26119",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26119",
+      "contentSha256": "8e80997289cde34eba23f37a072af503b3d561201c4363966032aacd5753853a"
     },
     "iaf-en-House_Dayne-24606.json": {
       "locale": "en",

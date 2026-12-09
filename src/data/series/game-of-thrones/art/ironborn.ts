@@ -4,7 +4,7 @@ import {
   type Redrawings,
   type Stroke,
 } from '~/data/art/stroke'
-import { circle, dots, ellipse, shadow } from '~/lib/svg/primitives'
+import { circle, dots, ellipse, SEA, shadow } from '~/lib/svg/primitives'
 
 /**
  * An iron brazier on its stand, the wide bowl in 3/4 with its far side
@@ -194,6 +194,33 @@ const SMILER: Stroke[] = [
   { d: 'M30 150 H124', role: 'ambient', dashed: true },
 ]
 
+/**
+ * Euron Greyjoy: his ship under a full sail, bow on in 3/4 and heeled, the
+ * sail bellied in the wind with its seams soft, the stern side of the hull
+ * hatched. Both media give him his sails before his gates: "when men see my
+ * sails...they pray", to Balon in "Home" (episode 52), and the same boast
+ * to Aeron in The Iron Captain (chapter 244), where the Iron Fleet
+ * blockades his Silence (A Wiki of Ice and Fire, Euron Greyjoy, citing
+ * Chapter 18). The sail is the accent. Its colour and the ship's name are
+ * not drawn: the show names the Silence and shows its sails only after
+ * his gate.
+ */
+const SAILS: Stroke[] = [
+  { d: 'M36 124 Q84 140 136 120 L132 132 Q86 152 40 136 Z' },
+  { d: 'M36 124 Q28 112 30 98 Q31 90 38 92' },
+  { d: 'M136 120 Q142 112 140 104' },
+  { d: 'M44 128 Q86 142 130 126', role: 'soft' },
+  { d: 'M98 139 l5 -4 M108 136 l5 -4 M118 132 l5 -4', role: 'ambient' },
+  { d: 'M88 132 V24 M48 38 L128 28' },
+  {
+    d: 'M50 40 L126 30 Q140 68 124 106 L62 114 Q44 80 50 40 Z',
+    role: 'accent',
+  },
+  { d: 'M74 37 Q86 74 78 112 M102 34 Q116 70 104 109', role: 'soft' },
+  { d: 'M88 24 L32 94 M62 114 L58 126 M124 106 L130 122', role: 'soft' },
+  ...SEA,
+]
+
 /** The Iron Islands cast of the second stage (#1473), keyed by record id. */
 export const IRONBORN_DRAWINGS = {
   'balon-greyjoy': [...BRAZIER, ...BURNING_LETTER, shadow(80, 156, 40)],
@@ -203,6 +230,8 @@ export const IRONBORN_DRAWINGS = {
   'dagmer': RINGS,
   'black-lorren': LONGAXE,
   'wex-pyke': SMILER,
+  // The fifth stage's kingsmoot (#1849, #1857).
+  'euron-greyjoy': SAILS,
 } satisfies Drawings
 
 /** The Iron Islands cast drawn again later in the story. */

@@ -721,7 +721,7 @@ const EMPTY_SETTING_NECKLACE: Stroke[] = [
  * The tall standard of a house in 3/4: a pole with its finial, a crossbar
  * and the banner hanging from it to a point, its folds given.
  */
-const HANGING_BANNER: Stroke[] = [
+export const HANGING_BANNER: Stroke[] = [
   { d: `${circle(80, 14, 4)} M80 18 V28 M80 128 V150` },
   { d: 'M42 28 H118' },
   { d: 'M48 28 V112 L80 128 L112 112 V28' },
