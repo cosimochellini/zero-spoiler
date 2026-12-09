@@ -1,10 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
 import { vouches } from '~/data/chapterTable'
+import { DRAWINGS, REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { season5 } from '~/data/series/game-of-thrones/records/season-5'
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { recordIn, sidesOf } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -26,7 +28,7 @@ type Unit = 'chapter' | 'episode'
 const RECORDS: {
   chapter: number
   episode: number
-  id: string
+  id: keyof typeof DRAWINGS
   source?: Unit
 }[] = [
   { id: 'waif', episode: 43, chapter: 248, source: 'chapter' },
@@ -398,5 +400,132 @@ describe('the season’s leads', () => {
     expect(archive.leads['season-5']).toStrictEqual(
       expect.arrayContaining(['arya-stark', 'jaqen-hghar', 'waif']),
     )
+  })
+})
+
+describe('the new records’ drawings', () => {
+  it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
+    // A drawing no other record shares: not the placeholder bust (#1852).
+    const sharers = Object.entries(DRAWINGS)
+      .filter(([other, strokes]) => other !== id && strokes === DRAWINGS[id])
+      .map(([other]) => other)
+
+    expect(sharers).toStrictEqual([])
+  })
+
+  // No step of the three changes how they look within the stage (#1852).
+  it.each(byUnit(RECORDS))(
+    'keeps $id’s first drawing by $unit to the end of that medium',
+    ({ id, unit }) => {
+      const end =
+        unit === 'chapter' ?
+          archive.series.chapterCeiling
+        : archive.series.episodeCeiling
+
+      expect(REDRAWINGS[id]).toBeUndefined()
+      expect(drawingOf(character(id), reader(unit, end)).strokes).toStrictEqual(
+        DRAWINGS[id],
+      )
+    },
+  )
+})
+
+/**
+ * Arya's stages the group's drawing child adds (#1852), by hand: `stage` is
+ * the index among her stages, `previous` the index of the stage drawn just
+ * before in each unit. Her shellfish cart is the show's alone in the
+ * engine (the books show it and end it inside Cat of the Canals, 260); its
+ * end draws the hidden Needle again in both media.
+ */
+const STAGES: {
+  chapter: number
+  episode: number
+  id: keyof typeof DRAWINGS
+  previous: Partial<Record<Unit, number>>
+  source?: Unit
+  stage: number
+}[] = [
+  {
+    id: 'arya-stark',
+    episode: 48,
+    chapter: 260,
+    source: 'episode',
+    stage: 5,
+    previous: { episode: 4 },
+  },
+  {
+    id: 'arya-stark',
+    episode: 50,
+    chapter: 260,
+    stage: 6,
+    previous: { episode: 5, chapter: 4 },
+  },
+]
+
+/** Arya's drawing at a stage of hers, by its index; `undefined` for none. */
+function aryaAt(index: number | undefined): unknown {
+  return index === undefined ? undefined : (
+      REDRAWINGS['arya-stark']?.[index]?.value
+    )
+}
+
+describe.each(
+  STAGES.flatMap((row) =>
+    sidesOf(row, archive.series).flatMap((side) =>
+      LOCALES.map((locale) => ({ ...row, ...side, locale })),
+    ),
+  ),
+)(
+  '$id is redrawn by $unit at $episode/$chapter in $locale',
+  ({
+    id,
+    episode,
+    chapter,
+    source,
+    stage: index,
+    previous,
+    unit,
+    locale,
+    ...side
+  }) => {
+    it('at its pin, not one before', () => {
+      const owner = recordIn(archive, id)
+      const stage = REDRAWINGS[id]?.[index]
+      const before = aryaAt(previous[unit])
+
+      expect(stage?.episode).toBe(episode)
+      expect(stage?.chapter).toBe(chapter)
+      // The row's medium is the one the engine reads for this stage.
+      expect(owner.source ?? stage?.source).toBe(source)
+      expect(before).toBeDefined()
+      expect(
+        drawingOf(owner, readerFor(archive, side.before, locale)).strokes,
+      ).toStrictEqual(before)
+      expect(
+        drawingOf(owner, readerFor(archive, side.reached, locale)).strokes,
+      ).toStrictEqual(stage?.value)
+    })
+  },
+)
+
+describe('Arya’s shellfish cart', () => {
+  it.each([260, EDGE.chapter])(
+    'never reaches a reader of the books, at chapter %i',
+    (count) => {
+      const drawn = drawingOf(character('arya-stark'), reader('chapter', count))
+
+      expect(aryaAt(5)).toBeDefined()
+      expect(drawn.strokes).not.toStrictEqual(aryaAt(5))
+    },
+  )
+
+  it('is gone again by the stage’s edge in the show', () => {
+    const drawn = drawingOf(
+      character('arya-stark'),
+      reader('episode', EDGE.episode),
+    )
+
+    expect(drawn.strokes).not.toStrictEqual(aryaAt(5))
+    expect(drawn.strokes).toStrictEqual(aryaAt(4))
   })
 })
