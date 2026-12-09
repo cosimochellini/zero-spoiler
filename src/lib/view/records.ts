@@ -411,6 +411,11 @@ export interface FruitDetail extends Debuted, PageUnit {
    * bookmark, and no count of it. Empty under fog.
    */
   history: FruitHistoryEntry[]
+  /**
+   * The fruit's longer entry, frozen at its gate. Absent under fog and for a
+   * fruit that has none, so a covered page carries no key for it.
+   */
+  log?: string
   /** The saga the story first names it in; `null` under fog. */
   saga: null | string
   /**
