@@ -731,7 +731,18 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     ],
   },
   { group: 'Dorne', issue: '#1859', owners: [] },
-  { group: 'Braavos', issue: '#1860', owners: [] },
+  {
+    group: 'Braavos',
+    issue: '#1860',
+    owners: [
+      'waif',
+      'ternesio-terys',
+      'brusco',
+      'arya-stark',
+      'jaqen-hghar',
+      'meryn-trant',
+    ],
+  },
   { group: 'The Wall', issue: '#1861', owners: [] },
   { group: 'Winterfell', issue: '#1862', owners: [] },
   { group: 'Meereen', issue: '#1863', owners: [] },
@@ -11528,5 +11539,543 @@ describe.each(LOCALES)(
         expect(said(owner, person, ch(271))).not.toMatch(walkWords[locale])
       }
     })
+  },
+)
+
+// Braavos (#1860), stage 5: Arya at the House of Black and White through
+// season 5 (episodes 41–50) and A Feast for Crows (chapters 226–271). The
+// two media tell different stories, so almost every snapshot is one
+// medium's. Every row is pinned by hand, each checked one number before
+// and at its pin.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 Braavos revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const labelOf = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.type
+    const blindWords = { en: /\b(?:blind|sight)\b/u, it: /(?:cieca|vista)/u }
+
+    it.each([
+      { owner: 'arya-stark', unit: 'episode', at: 49, person: 'meryn-trant' },
+      { owner: 'arya-stark', unit: 'episode', at: 49, person: 'brusco' },
+      { owner: 'arya-stark', unit: 'episode', at: 50, person: 'syrio-forel' },
+      { owner: 'meryn-trant', unit: 'episode', at: 44, person: 'mace-tyrell' },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 44,
+        person: 'cersei-lannister',
+      },
+      { owner: 'brusco', unit: 'episode', at: 49, person: 'arya-stark' },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 232,
+        person: 'ternesio-terys',
+      },
+      { owner: 'arya-stark', unit: 'chapter', at: 232, person: 'syrio-forel' },
+      { owner: 'arya-stark', unit: 'chapter', at: 248, person: 'waif' },
+      { owner: 'arya-stark', unit: 'chapter', at: 260, person: 'dareon' },
+      { owner: 'arya-stark', unit: 'chapter', at: 260, person: 'brusco' },
+      {
+        owner: 'ternesio-terys',
+        unit: 'chapter',
+        at: 232,
+        person: 'arya-stark',
+      },
+      { owner: 'waif', unit: 'chapter', at: 248, person: 'arya-stark' },
+      { owner: 'brusco', unit: 'chapter', at: 260, person: 'arya-stark' },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at - 1))).not.toContain(person)
+        expect(people(owner, markIn(unit, at))).toContain(person)
+      },
+    )
+
+    it.each([
+      { owner: 'arya-stark', unit: 'episode', at: 42, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 43, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 46, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 48, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 49, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 50, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 50, person: 'meryn-trant' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 42, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 43, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 46, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 48, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 49, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 50, person: 'arya-stark' },
+      { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'arya-stark' },
+      { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'syrio-forel' },
+      { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'mace-tyrell' },
+      { owner: 'arya-stark', unit: 'chapter', at: 232, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'chapter', at: 248, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'chapter', at: 260, person: 'waif' },
+      { owner: 'waif', unit: 'chapter', at: 260, person: 'arya-stark' },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toBeDefined()
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    // The exact label each new card carries, in both locales.
+    it.each([
+      {
+        owner: 'arya-stark',
+        person: 'jaqen-hghar',
+        mark: ep(42),
+        en: 'Man who takes her in',
+        it: 'Uomo che la accoglie',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'jaqen-hghar',
+        mark: ep(50),
+        en: 'Teacher in the temple',
+        it: 'Maestro del tempio',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'meryn-trant',
+        mark: ep(49),
+        en: 'Name on her list',
+        it: 'Nome nella lista',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'meryn-trant',
+        mark: ep(50),
+        en: 'Man she kills',
+        it: 'Uomo che uccide',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'brusco',
+        mark: ep(49),
+        en: 'Doorman',
+        it: 'Buttafuori',
+      },
+      {
+        owner: 'jaqen-hghar',
+        person: 'arya-stark',
+        mark: ep(42),
+        en: 'Girl he takes in',
+        it: 'Ragazza che accoglie',
+      },
+      {
+        owner: 'jaqen-hghar',
+        person: 'arya-stark',
+        mark: ep(50),
+        en: 'Pupil',
+        it: 'Allieva',
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'mace-tyrell',
+        mark: ep(44),
+        en: 'Lord he guards',
+        it: 'Lord che scorta',
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'arya-stark',
+        mark: ep(50),
+        en: 'Girl who kills him',
+        it: 'Ragazza che lo uccide',
+      },
+      {
+        owner: 'brusco',
+        person: 'arya-stark',
+        mark: ep(49),
+        en: 'Shellfish seller',
+        it: 'Venditrice di molluschi',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'ternesio-terys',
+        mark: ch(232),
+        en: 'Captain',
+        it: 'Capitano',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'jaqen-hghar',
+        mark: ch(271),
+        en: 'Helper',
+        it: 'Alleato',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'waif',
+        mark: ch(248),
+        en: 'Teacher',
+        it: 'Maestra',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'dareon',
+        mark: ch(260),
+        en: 'Deserter she kills',
+        it: 'Disertore che uccide',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'brusco',
+        mark: ch(260),
+        en: 'Employer',
+        it: 'Datore di lavoro',
+      },
+      {
+        owner: 'ternesio-terys',
+        person: 'arya-stark',
+        mark: ch(232),
+        en: 'Passenger',
+        it: 'Passeggera',
+      },
+      {
+        owner: 'waif',
+        person: 'arya-stark',
+        mark: ch(260),
+        en: 'Pupil',
+        it: 'Allieva',
+      },
+      {
+        owner: 'brusco',
+        person: 'arya-stark',
+        mark: ch(260),
+        en: 'Girl he takes in',
+        it: 'Ragazza che accoglie',
+      },
+    ])('labels $owner’s card for $person as $en', (row) => {
+      expect(labelOf(row.owner, row.person, row.mark)).toBe(row[locale])
+    })
+
+    it('opens the waif, Ternesio and Brusco at their gates alone', () => {
+      expect(projected('waif', ch(247), locale)).toStrictEqual([])
+      expect(projected('ternesio-terys', ch(231), locale)).toStrictEqual([])
+      expect(projected('brusco', ch(259), locale)).toStrictEqual([])
+      expect(projected('brusco', ep(48), locale)).toStrictEqual([])
+
+      for (const owner of ['waif', 'ternesio-terys']) {
+        expect(
+          projected(owner, ep(archive.series.episodeCeiling), locale),
+        ).toStrictEqual([])
+      }
+    })
+
+    it('blinds Arya at 50 in the show and 260 in the books, and keeps her blind at 271', () => {
+      expect(said('arya-stark', 'jaqen-hghar', ep(49))).not.toMatch(
+        blindWords[locale],
+      )
+      expect(said('arya-stark', 'jaqen-hghar', ep(50))).toMatch(
+        blindWords[locale],
+      )
+      expect(said('jaqen-hghar', 'arya-stark', ep(50))).toMatch(
+        blindWords[locale],
+      )
+
+      for (const [owner, person] of [
+        ['arya-stark', 'waif'],
+        ['waif', 'arya-stark'],
+      ] as const) {
+        expect(said(owner, person, ch(259)) ?? '').not.toMatch(
+          blindWords[locale],
+        )
+
+        for (const chapter of [260, 271]) {
+          expect(said(owner, person, ch(chapter))).toMatch(blindWords[locale])
+        }
+      }
+    })
+
+    it('keeps the cards Meryn died with in the show', () => {
+      expect(
+        projected('meryn-trant', ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual(projected('meryn-trant', ep(50), locale))
+    })
+
+    // The books' Meryn stays at court, and the books' Arya kills Dareon
+    // instead: neither medium tells the other's death.
+    it('keeps Meryn’s Braavos to the show and Dareon’s death to the books', () => {
+      expect(projected('meryn-trant', ch(271), locale)).toStrictEqual(
+        projected('meryn-trant', ch(225), locale),
+      )
+      expect(people('arya-stark', ch(271))).not.toContain('meryn-trant')
+      expect(people('arya-stark', ep(50))).not.toContain('dareon')
+      expect(people('arya-stark', ch(271))).toContain('dareon')
+    })
+
+    // The books' priest at the temple is not Jaqen: his book page keeps
+    // its last stage-4 selection.
+    it('leaves Jaqen’s book page as stage 4 left it', () => {
+      expect(projected('jaqen-hghar', ch(271), locale)).toStrictEqual(
+        projected('jaqen-hghar', ch(225), locale),
+      )
+    })
+
+    // Arya's names: Lanna in the show from 48, Cat in the books at 260.
+    it('names Lanna on show cards from 48 and Cat on book cards from 260', () => {
+      expect(said('arya-stark', 'jaqen-hghar', ep(46))).not.toMatch(/Lanna/u)
+      expect(said('arya-stark', 'jaqen-hghar', ep(48))).toMatch(/Lanna/u)
+      expect(said('brusco', 'arya-stark', ch(260))).toMatch(/\bCat\b/u)
+
+      const before = [
+        ...projected('arya-stark', ch(259), locale),
+        ...projected('waif', ch(259), locale),
+      ]
+
+      for (const { summary } of before) {
+        expect(summary).not.toMatch(/\bCat\b/u)
+      }
+    })
+
+    // A one-medium card read at its snapshot's own ordering number in the
+    // other medium, inside the window before that medium's next snapshot:
+    // a reader there sees no card for the person, or other words.
+    it.each([
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 42,
+        person: 'jaqen-hghar',
+        other: 232,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 43,
+        person: 'jaqen-hghar',
+        other: 248,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 46,
+        person: 'jaqen-hghar',
+        other: 260,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 48,
+        person: 'jaqen-hghar',
+        other: 260,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 49,
+        person: 'meryn-trant',
+        other: 336,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 49,
+        person: 'brusco',
+        other: 336,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 49,
+        person: 'jaqen-hghar',
+        other: 336,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'meryn-trant',
+        other: 260,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'jaqen-hghar',
+        other: 260,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'syrio-forel',
+        other: 260,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 42,
+        person: 'arya-stark',
+        other: 232,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 43,
+        person: 'arya-stark',
+        other: 248,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 46,
+        person: 'arya-stark',
+        other: 260,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 48,
+        person: 'arya-stark',
+        other: 260,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 49,
+        person: 'arya-stark',
+        other: 336,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 50,
+        person: 'arya-stark',
+        other: 260,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 44,
+        person: 'mace-tyrell',
+        other: 344,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 44,
+        person: 'cersei-lannister',
+        other: 344,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 50,
+        person: 'arya-stark',
+        other: 344,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 50,
+        person: 'syrio-forel',
+        other: 344,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 50,
+        person: 'mace-tyrell',
+        other: 344,
+      },
+      {
+        owner: 'brusco',
+        unit: 'episode',
+        at: 49,
+        person: 'arya-stark',
+        other: 336,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 232,
+        person: 'ternesio-terys',
+        other: 42,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 232,
+        person: 'jaqen-hghar',
+        other: 42,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 232,
+        person: 'syrio-forel',
+        other: 42,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 248,
+        person: 'waif',
+        other: 43,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 248,
+        person: 'jaqen-hghar',
+        other: 43,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 260,
+        person: 'dareon',
+        other: 50,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 260,
+        person: 'brusco',
+        other: 50,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 260,
+        person: 'waif',
+        other: 50,
+      },
+      {
+        owner: 'brusco',
+        unit: 'chapter',
+        at: 260,
+        person: 'arya-stark',
+        other: 49,
+      },
+    ] as const)(
+      'keeps $owner’s $unit $at card for $person out of the other medium at $other',
+      ({ owner, unit, at, other, person }) => {
+        const otherMark = unit === 'episode' ? ch(other) : ep(other)
+        const card = wordsOf([owner, person], markIn(unit, at), locale)
+
+        expect(card).toBeDefined()
+        expect(wordsOf([owner, person], otherMark, locale)?.summary).not.toBe(
+          card?.summary,
+        )
+      },
+    )
   },
 )
