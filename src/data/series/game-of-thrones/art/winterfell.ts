@@ -1168,8 +1168,9 @@ export const winterfellRedrawn: Redrawings = {
     // of A Feast for Crows (chapter 248).
     { episode: 43, chapter: 248, value: NEEDLE_UNDER_STONES },
     // The shellfish cart, a temporary costume: as Lanna she sells oysters,
-    // clams and cockles from a cart on the canals in "Hardhome" (episode
-    // 48), Game of Thrones Wiki, the episode. The show's alone in the
+    // clams and cockles on the canals in "Hardhome" (episode 48), and is
+    // "once again pushing her cart" in "The Dance of Dragons" (49), Game of
+    // Thrones Wiki, the episodes. The show's alone in the
     // engine: the books' Arya, sent out as Cat in Arya II (248), is first
     // shown selling from her cart in Cat of the Canals (chapter 260), the
     // same chapter that ends with her back in the temple, so no bookmark

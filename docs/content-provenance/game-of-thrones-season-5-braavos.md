@@ -139,10 +139,11 @@ First drawings, in `art/braavos.ts`:
 Arya's stages, in `art/winterfell.ts`:
 
 - 48 / 260, `source: 'episode'`: her shellfish cart, a temporary costume, as
-  Lanna sells oysters, clams and cockles from it on the canals ("Hardhome"). The
-  books first show Cat's cart in Cat of the Canals (260), the chapter that also
-  ends with her back in the temple and blind, so no book bookmark sees it;
-  chapter 260 orders it.
+  Lanna sells oysters, clams and cockles on the canals ("Hardhome", 48); the
+  wiki names the cart only at 49 ("once again pushing her cart"). The books
+  first show Cat's cart in Cat of the Canals (260), the chapter that also ends
+  with her back in the temple and blind, so no book bookmark sees it; chapter
+  260 orders it.
 - 50 / 260: the hidden Needle under the stones again, the costume gone
   ("Mother's Mercy"; Cat of the Canals). Her blindness is a state of the body
   and is not drawn.
