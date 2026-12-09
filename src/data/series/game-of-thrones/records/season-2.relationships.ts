@@ -9136,6 +9136,66 @@ const riverlands5 = {
       it: 'Il fratello minore, un sacerdote, che dopo l’acclamazione di re ha giurato di trovare un modo per far cadere Euron.',
     },
   },
+  briHyle257: {
+    character: 'hyle-hunt',
+    type: { en: 'Travelling companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The knight who left Lord Randyll Tarly’s service to ride with her. Hyle told Brienne that Sandor Clegane had not joined Beric Dondarrion.',
+      it: 'Il cavaliere che ha lasciato il servizio di lord Randyll Tarly per viaggiare con lei. Hyle ha detto a Brienne che Sandor Clegane non si era unito a Beric Dondarrion.',
+    },
+  },
+  // Asha, the books: The Reaver (255) tells that she has fled the Iron
+  // Islands, so her kingsmoot cards turn to the past.
+  ashEuron255: {
+    character: 'euron-greyjoy',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'Her uncle, whom the captains made king at the kingsmoot over her claim. Asha has fled the Iron Islands with those loyal to her.',
+      it: 'Lo zio, che all’acclamazione di re i capitani hanno preferito alla pretesa di lei. Asha è fuggita dalle Isole di Ferro con chi le è rimasto fedele.',
+    },
+  },
+  ashVictarion255: {
+    character: 'victarion-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, a claimant at the kingsmoot with Aeron’s blessing, whom the captains passed over for Euron.',
+      it: 'Lo zio, pretendente all’acclamazione di re con la benedizione di Aeron, che i capitani hanno scartato per Euron.',
+    },
+  },
+  ashAeron255: {
+    character: 'aeron-greyjoy',
+    type: { en: 'Uncle', it: 'Zio' },
+    summary: {
+      en: 'Her uncle, a priest, who led the kingsmoot.',
+      it: 'Lo zio, un sacerdote, che ha guidato l’acclamazione di re.',
+    },
+  },
+  ashBalon255: {
+    character: 'balon-greyjoy',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, the king, who wanted her to follow him. After Balon’s death she claimed his throne at the kingsmoot.',
+      it: 'Il padre, il re, che la voleva come erede. Dopo la morte di Balon lei ne ha reclamato il trono all’acclamazione di re.',
+    },
+  },
+  // Vargo Hoat, the books: Jaime III (253) tells his death at Harrenhal,
+  // so the cards he keeps turn to the past.
+  vagBrienne253: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Captive', it: 'Prigioniera' },
+    summary: {
+      en: 'The captive who bit off his ear. He had her thrown into the bear pit, and Jaime, back with Bolton’s men, took her away.',
+      it: 'La prigioniera che gli ha staccato un orecchio a morsi. La fece gettare nella fossa dell’orso, e Jaime, tornato con gli uomini di Bolton, la portò via.',
+    },
+  },
+  vagJaime253: {
+    character: 'jaime-lannister',
+    type: { en: 'Captive he lost', it: 'Prigioniero perduto' },
+    summary: {
+      en: 'The Kingslayer, who came back with two hundred Bolton men to take Brienne. Outnumbered, Vargo asked Jaime to tell Lord Tywin he had been merciful, and Jaime promised Vargo his ransom.',
+      it: 'Lo Sterminatore di re, tornato con duecento uomini di Bolton per prendere Brienne. In inferiorità numerica, Vargo chiese a Jaime di dire a lord Tywin che era stato misericordioso, e Jaime promise a Vargo il riscatto.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 export const season2Relationships = {
@@ -10842,6 +10902,18 @@ export const season2Relationships = {
         riverlands5.ashBalon237,
       ],
     },
+    // The Reaver (255) tells her flight; its episode is free on her page.
+    {
+      episode: 55,
+      chapter: 255,
+      source: 'chapter',
+      value: [
+        riverlands5.ashEuron255,
+        riverlands5.ashVictarion255,
+        riverlands5.ashAeron255,
+        riverlands5.ashBalon255,
+      ],
+    },
   ],
   'aeron-greyjoy': [
     {
@@ -11870,6 +11942,18 @@ export const season2Relationships = {
       value: [
         harrenhal3.vagBrienne188,
         harrenhal3.vagJaime188,
+        harrenhal3.vagRoose188,
+      ],
+    },
+    // Stage 5, the books (#1865): Jaime III (253) tells his death; his cards
+    // turn to the past.
+    {
+      episode: 56,
+      chapter: 253,
+      source: 'chapter',
+      value: [
+        riverlands5.vagBrienne253,
+        riverlands5.vagJaime253,
         harrenhal3.vagRoose188,
       ],
     },
@@ -13389,7 +13473,7 @@ export const season2Relationships = {
         riverlands5.briSandor257,
         riverlands5.briArya257,
         riverlands5.briSansa246,
-        riverlands5.briHyle251,
+        riverlands5.briHyle257,
         road4.briJaime216,
       ],
     },
@@ -13401,7 +13485,7 @@ export const season2Relationships = {
         riverlands5.briRorge263,
         riverlands5.briBiter263,
         riverlands5.briGendry263,
-        riverlands5.briHyle251,
+        riverlands5.briHyle257,
         riverlands5.briPodrick246,
       ],
     },

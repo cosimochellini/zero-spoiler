@@ -31338,16 +31338,16 @@ const riverlands5 = {
     character: 'brienne-of-tarth',
     type: { en: 'Woman who kills him', it: 'Donna che lo uccide' },
     summary: {
-      en: 'The woman who bit off Vargo Hoat’s ear. At the Inn at the Crossroads Rorge, in Sandor Clegane’s helm, charges her, and Brienne runs Rorge through.',
-      it: 'La donna che ha staccato a morsi l’orecchio di Vargo Hoat. Alla Locanda all’Incrocio Rorge, con l’elmo di Sandor Clegane, la carica, e Brienne trafigge Rorge con la spada.',
+      en: 'The woman who bit off Vargo Hoat’s ear. At the Inn at the Crossroads Rorge, in Sandor Clegane’s helm, charged her, and Brienne ran Rorge through.',
+      it: 'La donna che ha staccato a morsi l’orecchio di Vargo Hoat. Alla Locanda all’Incrocio Rorge, con l’elmo di Sandor Clegane, la caricò, e Brienne trafisse Rorge con la spada.',
     },
   },
   rorBiter263: {
     character: 'biter',
     type: { en: 'Companion', it: 'Compagno' },
     summary: {
-      en: 'His companion among the riders, who knocks Brienne down once Rorge falls.',
-      it: 'Il compagno tra i cavalieri, che getta a terra Brienne dopo la caduta di Rorge.',
+      en: 'His companion among the riders, who knocked Brienne down once Rorge fell.',
+      it: 'Il compagno tra i cavalieri, che gettò a terra Brienne dopo la caduta di Rorge.',
     },
   },
   bitBrienne263: {
@@ -31374,6 +31374,96 @@ const riverlands5 = {
     summary: {
       en: 'The lord Harwin rode with against Gregor Clegane, and who led the outlaws who fought in King Robert’s name. Beric has died, giving Catelyn the kiss of life.',
       it: 'Il lord con cui Harwin cavalcò contro Gregor Clegane, e che guidava i fuorilegge che combattevano nel nome di re Robert. Beric è morto dando a Catelyn il bacio della vita.',
+    },
+  },
+  // Beric, the books: Brienne VIII (268) tells his death, so the cards he
+  // keeps turn to the past, as #1914 did for Hizdahr at 49.
+  berThoros268: {
+    character: 'thoros-of-myr',
+    type: {
+      en: 'Priest who revived him',
+      it: 'Prete che lo riportava in vita',
+    },
+    summary: {
+      en: 'The red priest who brought him back six times, and warned that a seventh might be the end of them both.',
+      it: 'Il prete rosso che lo riportò indietro sei volte, e lo avvertì che una settima volta avrebbe potuto essere la fine di entrambi.',
+    },
+  },
+  berEdric268: {
+    character: 'edric-dayne',
+    type: { en: 'Squire', it: 'Scudiero' },
+    summary: {
+      en: 'The young Lord of Starfall, who squired for him at the Hand’s tourney and again among the outlaws.',
+      it: 'Il giovane lord di Stelle al Tramonto, che gli fece da scudiero al torneo del Primo Cavaliere e poi di nuovo tra i fuorilegge.',
+    },
+  },
+  berGhost268: {
+    character: 'ghost-of-high-heart',
+    type: { en: 'Seer', it: 'Veggente' },
+    summary: {
+      en: 'The old dwarf woman of High Heart, who said he smelled of the grave, and traded him her dreams for a song.',
+      it: 'La vecchia nana di Cuore Alto, che diceva che lui sapeva di tomba, e gli cedette i suoi sogni in cambio di una canzone.',
+    },
+  },
+  berArya268: {
+    character: 'arya-stark',
+    type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
+    summary: {
+      en: 'The Stark girl he was taking to Riverrun to ransom. The seer told him to look for Arya’s mother at the Twins instead; that night Arya slipped away.',
+      it: 'La ragazza Stark che stava portando a Delta delle Acque per il riscatto. La veggente gli disse di cercare piuttosto la madre di Arya alle Torri Gemelle; quella notte Arya scappò.',
+    },
+  },
+  berGendry268: {
+    character: 'gendry',
+    type: { en: 'Smith he knighted', it: 'Fabbro che nominò cavaliere' },
+    summary: {
+      en: 'The young smith who joined the outlaws to forge for them, and whom Beric knighted.',
+      it: 'Il giovane fabbro che si unì ai fuorilegge per lavorare alla forgia, e che Beric nominò cavaliere.',
+    },
+  },
+  // Biter, the books: he dies in Brienne VIII (268), so his cards turn to
+  // the past there.
+  bitBrienne268: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Victim', it: 'Vittima' },
+    summary: {
+      en: 'The woman who killed Rorge at the Inn at the Crossroads. Biter knocked her down, broke the bones of her face and arm, and bit her face.',
+      it: 'La donna che uccise Rorge alla Locanda all’Incrocio. Mordente la gettò a terra, le spezzò le ossa del viso e del braccio e le morse la faccia.',
+    },
+  },
+  bitRorge268: {
+    character: 'rorge',
+    type: { en: 'Companion', it: 'Compagno' },
+    summary: {
+      en: 'His companion among the riders, who wore Sandor Clegane’s helm. Brienne ran Rorge through.',
+      it: 'Il compagno tra i cavalieri, che portava l’elmo di Sandor Clegane. Brienne trafisse Rorge con la spada.',
+    },
+  },
+  // Rorge, the books: Vargo Hoat's death is told in Jaime III (253).
+  rorVargo263: {
+    character: 'vargo-hoat',
+    type: { en: 'Former captain', it: 'Ex capitano' },
+    summary: {
+      en: 'The leader of the Brave Companions, the company Rorge rode with. The Mountain routed the company at Harrenhal and kept Hoat alive for sport; Hoat has since died.',
+      it: 'Il capo dei Bravi Camerati, la compagnia con cui Rorge cavalcava. La Montagna sbaragliò la compagnia a Harrenhal e tenne in vita Hoat per divertimento; Hoat è poi morto.',
+    },
+  },
+  // Brynden, the books: Jaime V (259) tells the Frey noose and Brynden's
+  // answer to it.
+  brEdmure259: {
+    character: 'edmure-tully',
+    type: { en: 'Nephew', it: 'Nipote' },
+    summary: {
+      en: 'His nephew, a prisoner of the Freys before Riverrun. Ryman Frey ties a noose round Edmure’s neck each morning, threatening to hang Edmure unless the castle yields, and Brynden saw long ago that the threat is empty.',
+      it: 'Il nipote, prigioniero dei Frey davanti a Delta delle Acque. Ogni mattina Ryman Frey mette un cappio al collo di Edmure, minacciando di impiccarlo se il castello non si arrende, e Brynden ha capito da tempo che la minaccia è vuota.',
+    },
+  },
+  podHyle263: {
+    character: 'hyle-hunt',
+    type: { en: 'Travelling companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The knight who left Lord Randyll Tarly’s service to ride with Brienne and Podrick.',
+      it: 'Il cavaliere che ha lasciato il servizio di lord Randyll Tarly per viaggiare con Brienne e Podrick.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -44914,6 +45004,20 @@ export const season1Relationships = {
         brotherhood3.berGendry183,
       ],
     },
+    // Stage 5, the books (#1865): Brienne VIII (268) tells his death. He keeps
+    // his cards, in the past tense.
+    {
+      episode: 58,
+      chapter: 268,
+      source: 'chapter',
+      value: [
+        riverlands5.berThoros268,
+        riverlands5.berEdric268,
+        riverlands5.berGhost268,
+        riverlands5.berArya268,
+        riverlands5.berGendry268,
+      ],
+    },
   ],
   'thoros-of-myr': [
     {
@@ -45446,7 +45550,7 @@ export const season1Relationships = {
       source: 'chapter',
       value: [
         riverlands5.podBrienne263,
-        riverlands5.podHyle251,
+        riverlands5.podHyle263,
         road4.podTyrion221,
       ],
     },
@@ -45833,7 +45937,20 @@ export const season1Relationships = {
         eyrie4.bryLysaDead,
       ],
     },
-    // Stage 5, the books (#1865): Jaime VI (264) and Jaime VII (270).
+    // Stage 5, the books (#1865): Jaime V (259), Jaime VI (264) and Jaime VII
+    // (270).
+    {
+      episode: 57,
+      chapter: 259,
+      source: 'chapter',
+      value: [
+        riverlands5.brEdmure259,
+        riverlands3.brCatelyn195,
+        riverlands3.brRobb195,
+        riverlands3.brHoster179,
+        eyrie4.bryLysaDead,
+      ],
+    },
     {
       episode: 58,
       chapter: 264,
@@ -46438,7 +46555,7 @@ export const season1Relationships = {
         riverlands5.rorBrienne263,
         riverlands5.rorBiter263,
         harrenhal3.rorJaime165,
-        arya4.rorVargo206,
+        riverlands5.rorVargo263,
       ],
     },
   ],
@@ -46472,6 +46589,13 @@ export const season1Relationships = {
       chapter: 263,
       source: 'chapter',
       value: [riverlands5.bitBrienne263, riverlands5.bitRorge263],
+    },
+    // Brienne VIII (268) tells his death: his cards turn to the past.
+    {
+      episode: 58,
+      chapter: 268,
+      source: 'chapter',
+      value: [riverlands5.bitBrienne268, riverlands5.bitRorge268],
     },
   ],
   // The show names him at episode 31, past the stage and dead; his

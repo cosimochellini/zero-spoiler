@@ -2072,7 +2072,10 @@ const riverlands = {
   // chapter ends with the nooses drawn up, so no card tells a fate.
   hylBrienne240: {
     character: 'brienne-of-tarth',
-    type: { en: 'Woman he mocked', it: 'Donna che ha deriso' },
+    type: {
+      en: 'Woman he courted for a wager',
+      it: 'Donna corteggiata per scommessa',
+    },
     summary: {
       en: 'The woman Hyle and other young knights courted at Highgarden for a wager on her maidenhead. At the Maidenpool gate Hyle stops a fight between Brienne and the guards and takes her to Lord Randyll Tarly. When Hyle tries to apologize, Brienne sends Hyle away.',
       it: 'La donna che ad Alto Giardino Hyle e altri giovani cavalieri corteggiavano per una scommessa sulla verginità di Brienne. Alla porta di Maidenpool Hyle ferma uno scontro tra Brienne e le guardie e la porta da lord Randyll Tarly. Quando Hyle prova a scusarsi, Brienne manda via Hyle.',
@@ -2146,18 +2149,18 @@ const riverlands = {
   },
   nimBrienne246: {
     character: 'brienne-of-tarth',
-    type: { en: 'Woman he guides', it: 'Donna che guida' },
+    type: { en: 'Woman he guided', it: 'Donna che ha guidato' },
     summary: {
-      en: 'The woman Nimble Dick leads to the ruins of the Whispers. There the fool turns out to be one of the Brave Companions, and kills Nimble Dick. Brienne has the grave dug and leaves two gold dragons on it.',
-      it: 'La donna che Nimble Dick guida fino alle rovine dei Sussurri. Lì il giullare si rivela uno dei Bravi Camerati e uccide Nimble Dick. Brienne fa scavare la fossa e ci lascia sopra due draghi d’oro.',
+      en: 'The woman Nimble Dick led to the ruins of the Whispers. There the fool turned out to be one of the Brave Companions, and killed Nimble Dick. Brienne had the grave dug and left two gold dragons on it.',
+      it: 'La donna che Nimble Dick guidò fino alle rovine dei Sussurri. Lì il giullare si rivelò uno dei Bravi Camerati e uccise Nimble Dick. Brienne fece scavare la fossa e ci lasciò sopra due draghi d’oro.',
     },
   },
   nimPodrick246: {
     character: 'podrick-payne',
     type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
     summary: {
-      en: 'The boy who rides with Brienne, and who catches Nimble Dick going through Brienne’s saddlebags.',
-      it: 'Il ragazzo che viaggia con Brienne, e che sorprende Nimble Dick a frugare nelle bisacce di Brienne.',
+      en: 'The boy who rode with Brienne, and who caught Nimble Dick going through Brienne’s saddlebags.',
+      it: 'Il ragazzo che viaggiava con Brienne, e che sorprese Nimble Dick a frugare nelle bisacce di Brienne.',
     },
   },
   // Euron Greyjoy, the books: The Iron Captain (244), his gate; The
@@ -2401,10 +2404,18 @@ const riverlands = {
   },
   davRyman270: {
     character: 'ryman-frey',
-    type: { en: 'Troublesome ally', it: 'Alleato molesto' },
+    type: { en: 'Late ally', it: 'Alleato defunto' },
     summary: {
       en: 'The Frey knight Jaime sent back to the Twins. Ryman has since been hanged near Fairmarket by Lady Stoneheart’s outlaws.',
       it: 'Il cavaliere Frey che Jaime ha rimandato alle Torri Gemelle. Nel frattempo Ryman è stato impiccato vicino a Fairmarket dai fuorilegge di Lady Stoneheart.',
+    },
+  },
+  hylPodrick251: {
+    character: 'podrick-payne',
+    type: { en: 'Brienne’s squire', it: 'Scudiero di Brienne' },
+    summary: {
+      en: 'The boy who rides with Brienne and Hyle. Podrick was the one who spotted Hyle on their trail.',
+      it: 'Il ragazzo che viaggia con Brienne e Hyle. È stato Podrick a notare Hyle sulle loro tracce.',
     },
   },
 } satisfies Record<string, Relationship>
@@ -3400,13 +3411,13 @@ export const season5Relationships = {
       episode: 57,
       chapter: 251,
       source: 'chapter',
-      value: [riverlands.hylBrienne251, riverlands.hylPodrick246],
+      value: [riverlands.hylBrienne251, riverlands.hylPodrick251],
     },
     {
       episode: 58,
       chapter: 263,
       source: 'chapter',
-      value: [riverlands.hylBrienne263, riverlands.hylPodrick246],
+      value: [riverlands.hylBrienne263, riverlands.hylPodrick251],
     },
     {
       episode: 58,

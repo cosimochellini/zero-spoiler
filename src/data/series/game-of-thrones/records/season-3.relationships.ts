@@ -4532,6 +4532,52 @@ const riverlands5 = {
       it: 'Il signore che guidava i fuorilegge, su cui sentiva l’odore della tomba. Beric è morto dando a Catelyn il bacio della vita.',
     },
   },
+  // Ryman, the books: Jaime V (259) tells his noose, and Jaime VII (270)
+  // his death, where his cards turn to the past.
+  rymEdmure259: {
+    character: 'edmure-tully',
+    type: { en: 'Hostage', it: 'Ostaggio' },
+    summary: {
+      en: 'Lord Hoster’s son, round whose neck Ryman ties a noose each morning before Riverrun, threatening to hang Edmure unless the castle yields. Brynden saw long ago that the threat is empty.',
+      it: 'Il figlio di lord Hoster, a cui ogni mattina davanti a Delta delle Acque Ryman mette un cappio al collo, minacciando di impiccare Edmure se il castello non si arrende. Brynden ha capito da tempo che la minaccia è vuota.',
+    },
+  },
+  rymJaime270: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who had Edmure cut loose from Ryman’s noose. When Ryman protested, Jaime struck Ryman with the golden hand and sent Ryman back to the Twins.',
+      it: 'Il Lord Comandante, che fece liberare Edmure dal cappio di Ryman. Quando Ryman protestò, Jaime colpì Ryman con la mano d’oro e rimandò Ryman alle Torri Gemelle.',
+    },
+  },
+  // Tom of Sevenstreams, the books: in Jaime VII (270) he is in Jaime's
+  // following, so his rides with the outlaws turn to the past.
+  tomLem270: {
+    character: 'lem',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The outlaw in the yellow cloak, who rode with Tom and told the children those woods were theirs.',
+      it: 'Il fuorilegge dal mantello giallo, che cavalcava con Tom e disse ai ragazzi che quei boschi erano loro.',
+    },
+  },
+  tomAnguy270: {
+    character: 'anguy',
+    type: { en: 'Fellow outlaw', it: 'Compagno fuorilegge' },
+    summary: {
+      en: 'The archer who rode with Tom and brought down a duck on the way.',
+      it: 'L’arciere che cavalcava con Tom e lungo la strada abbatté un’anatra.',
+    },
+  },
+  // Raynald Westerling, the books: Jaime VII (270) tells him presumed dead,
+  // and his sister sent west.
+  rayJeyne270: {
+    character: 'jeyne-westerling',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, whom he left behind at Riverrun, to the Freys’ anger.',
+      it: 'La sorella, che Raynald aveva lasciato a Delta delle Acque, con disappunto dei Frey.',
+    },
+  },
 } satisfies Record<string, Relationship>
 
 /**
@@ -5430,6 +5476,18 @@ export const season3Relationships = {
         riverlands.rayCatelynDead,
       ],
     },
+    // Stage 5, the books (#1865): Jaime VII (270).
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'chapter',
+      value: [
+        riverlands.rayRobbDead,
+        riverlands.rayGreyWindPast,
+        riverlands5.rayJeyne270,
+        riverlands.rayCatelynDead,
+      ],
+    },
   ],
   // The show: "Walk of Punishment" (23) and "Kissed by Fire" (25), where he
   // dies. The books: Catelyn III (164), where his body is laid before
@@ -5602,13 +5660,37 @@ export const season3Relationships = {
         riverlands.rymWalderFeast,
       ],
     },
-    // Stage 5, the books (#1865): Jaime VI (264).
+    // Stage 5, the books (#1865): Jaime V (259), Jaime VI (264) and Jaime VII
+    // (270), where he is told hanged and his cards turn to the past.
+    {
+      episode: 57,
+      chapter: 259,
+      source: 'chapter',
+      value: [
+        riverlands5.rymEdmure259,
+        riverlands.rymWalderFeast,
+        riverlands.rymCatelynFeast,
+        riverlands.rymRobbDead,
+        riverlands.rymDacey,
+      ],
+    },
     {
       episode: 58,
       chapter: 264,
       source: 'chapter',
       value: [
         riverlands5.rymJaime264,
+        riverlands5.rymEdmure264,
+        riverlands.rymWalderFeast,
+        riverlands.rymCatelynFeast,
+      ],
+    },
+    {
+      episode: 58,
+      chapter: 270,
+      source: 'chapter',
+      value: [
+        riverlands5.rymJaime270,
         riverlands5.rymEdmure264,
         riverlands.rymWalderFeast,
         riverlands.rymCatelynFeast,
@@ -7011,8 +7093,8 @@ export const season3Relationships = {
         riverlands5.tomJaime270,
         brotherhood.tomGhost187,
         brotherhood.tomArya157,
-        brotherhood.tomLem157,
-        brotherhood.tomAnguy157,
+        riverlands5.tomLem270,
+        riverlands5.tomAnguy270,
       ],
     },
   ],
