@@ -51,8 +51,8 @@ pending or owner checks, the rest omitted.
 ## Filed
 
 Gates as episode / site chapter. A `source` record gives the other number only
-to order it. Every new record shows the placeholder bust until the drawing child
-(#1852), and is `pending` → #1860 in the relationship registry.
+to order it. Every new record is drawn by #1852 (see "Drawings (#1852)"), and is
+`pending` → #1860 in the relationship registry.
 
 | Record                        | Show                                                                                         | Books                                                                                                                                                                                    |
 | ----------------------------- | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -119,6 +119,42 @@ Checked, not stepped:
   "Lannister men-at-arms" from 104 to the end of the stage, though he leaves
   Harrenhal in _A Clash of Kings_. No Feast chapter shows him, so no step is
   added here; it is a stage-2 carry-over for #1836.
+
+## Drawings (#1852)
+
+First drawings, in `art/braavos.ts`:
+
+- Waif (books only): a flagon tipped over the temple's pool of dark water, for
+  the flagon of poison she empties into the pool every evening (Arya II, 248; A
+  Wiki of Ice and Fire, Waif). Her black-and-white cowled robe is not drawn,
+  because an empty cowl reads as a face.
+- Ternesio Terys (books only): his ship, the Titan's Daughter, a galleas with
+  three masts under square sails, a gilded prow (Arya XIII, 218) and a double
+  bank of oars (Arya I, 232; A Wiki of Ice and Fire, Titan's Daughter).
+- Brusco: a wicker basket of shellfish with a cockle fallen beside it, the one
+  thing the two media's Bruscos share at their gates (the show's doorman sends
+  "Lanna" and her oysters away, 49; the books' fishmonger has Arya sell his
+  clams, 260). The show's door and the books' fishmarket are not drawn.
+
+Arya's stages, in `art/winterfell.ts`:
+
+- 48 / 260, `source: 'episode'`: her shellfish cart, a temporary costume, as
+  Lanna sells oysters, clams and cockles on the canals ("Hardhome", 48); the
+  wiki names the cart only at 49 ("once again pushing her cart"). The books
+  first show Cat's cart in Cat of the Canals (260), the chapter that also ends
+  with her back in the temple and blind, so no book bookmark sees it; chapter
+  260 orders it.
+- 50 / 260: the hidden Needle under the stones again, the costume gone
+  ("Mother's Mercy"; Cat of the Canals). Her blindness is a state of the body
+  and is not drawn.
+
+No other stage: Arya's temple and "another name" role steps (42 / 232, 48 / 248)
+change no object of hers, and the books' "another name" at 248 tells only the
+fishmonger and the name Cat, not the cart; Jaqen's show steps (temple, 42;
+Faceless Men, 43) leave his stage-2 drawing, the empty cage and the iron coin,
+which already carries the Faceless Men's sign; Meryn Trant's Braavos role (44,
+show) touches nothing, and his death (50, show) is already drawn; Mace Tyrell's
+master-of-coin step (44, show) touches nothing.
 
 ## Pending or owner check
 

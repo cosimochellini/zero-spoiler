@@ -42191,6 +42191,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=744731",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744731",
       "contentSha256": "611394f51fe3e9cb1df0178e728437241ef0170f782d74574ff76d93c13e400e"
+    },
+    "iaf-en-Titan's_Daughter-25941.json": {
+      "locale": "en",
+      "title": "Titan's Daughter",
+      "revision": 25941,
+      "revisionDate": "2022-09-25T12:31:26Z",
+      "url": "https://iceandfire.fandom.com/wiki/Titan's_Daughter",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25941",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25941",
+      "contentSha256": "1e159d11ce3abfba6cfdd113d5aaa36321bf783f3c3c03dcec2baa82334e7eb0"
     }
   }
 }
