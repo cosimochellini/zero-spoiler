@@ -1032,6 +1032,62 @@ const EMPTY_CUIRASS: Stroke[] = [
 ]
 
 /**
+ * A fighting pit, the one thing both media give Hizdahr zo Loraq at his
+ * gates: in "Sons of the Harpy" (episode 44) and in Daenerys I of A Dance
+ * with Dragons (chapter 274) he asks Queen Daenerys once more to reopen
+ * Meereen's fighting pits, and she refuses. The pit is seen from above in
+ * 3/4: the top of the stands, two tiers on the far side, a gate in the far
+ * wall, dark and hatched, and an outer wall of two storeys of arches, its
+ * far side hatched. The sand floor is the accent. No pit is shown by his
+ * gates and none is named, so this is no particular pit: its tiers, gate
+ * and arches are drawn by eye, and nothing in it says the pits are shut or
+ * open. The books' tokar and winged hair (Chapter 2) are on no show page,
+ * and no show page gives him an object of his own, so neither is drawn.
+ */
+const FIGHTING_PIT: Stroke[] = [
+  { d: ellipse(80, 70, 68, 26) },
+  { d: 'M24 76 A56 20 0 0 1 136 76 M36 81 A44 15 0 0 1 124 81', role: 'soft' },
+  { d: 'M74 76 V69 Q80 62 86 69 V76' },
+  { d: 'M78 70 V76 M82 70 V76', role: 'ambient' },
+  { d: 'M12 70 V124 A68 26 0 0 0 148 124 V70' },
+  { d: 'M12 97 A68 26 0 0 0 148 97', role: 'soft' },
+  {
+    d: 'M37 115.6 V109.6 Q41 103.6 45 109.6 V117.8 M56 119.8 V113.8 Q60 107.8 64 113.8 V120.8 M76 121.5 V115.5 Q80 109.5 84 115.5 V121.5 M96 120.8 V113.8 Q100 107.8 104 113.8 V119.8 M115 117.8 V109.6 Q119 103.6 123 109.6 V115.6',
+    role: 'soft',
+  },
+  {
+    d: 'M37 142.6 V136.6 Q41 130.6 45 136.6 V144.8 M56 146.8 V140.8 Q60 134.8 64 140.8 V147.8 M76 148.5 V142.5 Q80 136.5 84 142.5 V148.5 M96 147.8 V140.8 Q100 134.8 104 140.8 V146.8 M115 144.8 V136.6 Q119 130.6 123 136.6 V142.6',
+    role: 'soft',
+  },
+  { d: 'M138 90 l5 -3 M138 116 l5 -3 M138 142 l5 -3', role: 'ambient' },
+  shadow(80, 155, 64),
+]
+
+/** The pit's sand floor, where the fighters meet. */
+const PIT_SAND = ellipse(80, 82, 34, 11)
+
+/**
+ * The same pit with a dagger struck slanting into its stands, the blade in
+ * the accent, and nothing else of how: at the Great Pit of Daznak the Sons
+ * of the Harpy grab Hizdahr and stab him "repeatedly in the chest" in "The
+ * Dance of Dragons" (episode 49), the show's alone. No page says what
+ * blade they use; a dagger is drawn by eye.
+ */
+const PIT_DAGGER: Stroke[] = [
+  ...FIGHTING_PIT,
+  { d: PIT_SAND },
+  ...moved(
+    [
+      { d: 'M75 50 L75 96 L80 108 L85 96 L85 50', role: 'accent' },
+      { d: 'M80 54 V96', role: 'soft' },
+      { d: 'M66 50 H94' },
+      { d: `M77 50 V36 M83 50 V36 ${circle(80, 32, 4)}` },
+    ],
+    'translate(36 -6) rotate(30 80 100)',
+  ),
+]
+
+/**
  * The open collar slid off its block and tipped on the ground, whole,
  * with nothing of how: the show executes her in "The Last of the Starks"
  * (episode 71).
@@ -1062,7 +1118,8 @@ const SPILLED_CHEST: Stroke[] = [
 /**
  * The Essos cast, keyed by record id: the first season's (#1052), the
  * second season's Essos and Qarth cast (#1475), the third season's Essos
- * cast (#1647) and the fourth's Essos and Meereen cast (#1762).
+ * cast (#1647), the fourth's Essos and Meereen cast (#1762) and the
+ * fifth's Meereen cast (#1855).
  */
 export const ESSOS_DRAWINGS = {
   'viserys-targaryen': [...BANNER, shadow(36, 153, 14)],
@@ -1100,6 +1157,8 @@ export const ESSOS_DRAWINGS = {
   'daario-naharis': CROSSED_BLADES,
   'prendahl-na-ghezn': FALLEN_STORMCROWS,
   'oznak-zo-pahl': EMPTY_CUIRASS,
+  // #1855: the fifth stage's Meereen cast.
+  'hizdahr-zo-loraq': [...FIGHTING_PIT, { d: PIT_SAND, role: 'accent' }],
 } satisfies Drawings
 
 /** The Essos cast drawn again later in the story. */
@@ -1473,5 +1532,13 @@ export const essosRedrawn: Redrawings = {
     // (chapter 201). The show brings Barristan to Daenerys under his own
     // name in "Valar Dohaeris" (episode 21), which only orders the stage.
     { episode: 21, chapter: 201, source: 'chapter', value: STAFF_AND_SWORD },
+  ],
+  // #1855: the fifth stage's Meereen cast.
+  'hizdahr-zo-loraq': [
+    // The show alone: the Sons of the Harpy kill him at the great pit in
+    // "The Dance of Dragons" (episode 49), as his status step has it. The
+    // books' Hizdahr lives on past Daenerys IX of A Dance with Dragons
+    // (chapter 324), the chapter the episode adapts, which only orders it.
+    { episode: 49, chapter: 324, source: 'episode', value: PIT_DAGGER },
   ],
 }

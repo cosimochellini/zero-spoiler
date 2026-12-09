@@ -161,21 +161,6 @@ const GOBLET: Stroke[] = [
 ]
 
 /**
- * What a fifth-stage person shows until its group's drawing child draws it:
- * a bust with a blank head and no face, the collar in the record's tint. It
- * stands for nobody, so it tells a reader nothing.
- */
-const PERSON: Stroke[] = [
-  { d: circle(80, 58, 19) },
-  { d: 'M72 76 V88 M88 76 V88', role: 'soft' },
-  { d: 'M72 88 Q44 92 38 118 L36 150 M88 88 Q116 92 122 118 L124 150' },
-  { d: 'M64 90 Q80 104 96 90', role: 'accent' },
-  { d: 'M56 112 Q60 130 58 148 M104 112 Q100 130 102 148', role: 'soft' },
-  { d: 'M30 150 H130', role: 'ambient' },
-  shadow(80, 154, 46),
-]
-
-/**
  * Game of Thrones' drawings, keyed by the id of the record each was drawn
  * for. The Winterfell household's are in `winterfell.ts` (#854), the
  * southern cast's in `south.ts` (#1051), the Night's Watch's in `wall.ts`
@@ -213,7 +198,8 @@ const PERSON: Stroke[] = [
  * and the Citadel's Pate, Marwyn and Alleras, in `oldtown.ts`. Its
  * Winterfell cast (#1846) is drawn by #1854: Walda Frey in `north.ts` beside
  * the Boltons, and Lothor Brune in `vale.ts` beside the Eyrie's, with
- * Marillion's end. Its Riverlands and Iron Islands cast (#1849) is drawn
+ * Marillion's end. Its Meereen cast (#1847), Hizdahr zo Loraq, is drawn in
+ * `essos.ts` (#1855). Its Riverlands and Iron Islands cast (#1849) is drawn
  * by #1857: Hyle Hunt, Nimble Dick, with his grave, Genna Lannister, Emmon
  * Frey and Daven Lannister in `riverlands.ts`, and Euron Greyjoy in
  * `ironborn.ts`. `satisfies` rather than an annotation, so `ArtId` below
@@ -241,9 +227,6 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
-  // #1847: the fifth stage's Meereen cast, `PERSON` until its drawing child
-  // (#1855) draws it.
-  'hizdahr-zo-loraq': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */
