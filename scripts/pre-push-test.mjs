@@ -17,24 +17,36 @@ import { isMain } from './is-main.mjs'
  * @param {ReadonlyArray<import('vitest/node').TestModule>} modules The run's test files.
  * @param {ReadonlyArray<unknown>} unhandled The errors no test owns.
  * @returns {string[]} A file and the full name of each failed test; a file
- *   that failed before its tests ran, with its first error; the number of
- *   unhandled errors.
+ *   that failed before its tests ran, with the first line of its first
+ *   error; the number of unhandled errors.
  */
 export function failureLines(modules, unhandled) {
   const lines = modules
     .filter((module) => module.state() === 'failed')
     .flatMap((module) => {
       const tests = [...module.children.allTests('failed')]
-      const error = module.errors()[0]?.message ?? 'no error recorded'
       return tests.length > 0 ?
           tests.map((test) => `${module.relativeModuleId} > ${test.fullName}`)
-        : `${module.relativeModuleId}: ${error}`
+        : `${module.relativeModuleId}: ${firstError(module)}`
     })
   const extra =
     unhandled.length > 0 ?
       [`${String(unhandled.length)} unhandled error(s), above`]
     : []
   return [...lines, ...extra]
+}
+
+/**
+ * The first line of the first error a test file or one of its suites holds,
+ * such as a parse failure or a `beforeAll` that threw.
+ * @param {import('vitest/node').TestModule} module The test file.
+ * @returns {string} The line.
+ */
+function firstError(module) {
+  const errors = [module, ...module.children.allSuites()].flatMap((task) =>
+    task.errors(),
+  )
+  return errors[0]?.message?.split('\n', 1)[0] ?? 'no error recorded'
 }
 
 /** A Vitest reporter that prints the failed tests after everything else. */
@@ -72,6 +84,11 @@ function main() {
     ],
     { stdio: 'inherit', env: { ...process.env, ...env } },
   )
+  if (result.error) {
+    process.stderr.write(
+      `pre-push test: could not start Vitest (${result.error.message}); run npm ci\n`,
+    )
+  }
   process.exit(result.status ?? 1)
 }
 
