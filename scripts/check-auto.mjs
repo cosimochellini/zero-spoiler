@@ -268,6 +268,17 @@ function forwardSignals(group) {
 }
 
 /**
+ * Waits up to 10 s for a process group to end: a step can outlive npm by a
+ * moment.
+ * @param {number} group The group id.
+ */
+async function groupEnded(group) {
+  for (let tries = 0; tries < 100 && isAlive(-group); tries += 1) {
+    await setTimeout(100)
+  }
+}
+
+/**
  * Runs an npm script in a process group of its own and waits for the whole
  * group, so the lock is released only once every step of the check is gone.
  * @param {string} script The npm script.
@@ -291,10 +302,7 @@ async function runCheck(script, env, lock) {
   const stop = forwardSignals(group)
   const [code, signal] = await once(child, 'exit')
   stop()
-  // A step can outlive npm by a moment; wait up to 10 s for the group.
-  for (let tries = 0; tries < 100 && isAlive(-group); tries += 1) {
-    await setTimeout(100)
-  }
+  await groupEnded(group)
   lock?.release()
   // A check killed by a signal has no status.
   const status = typeof code === 'number' ? code : 1
