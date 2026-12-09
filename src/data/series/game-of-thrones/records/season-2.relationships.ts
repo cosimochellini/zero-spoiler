@@ -7290,6 +7290,372 @@ const followUp4 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * King's Landing (#1858), stage 5: Margaery, Mace and Osmund through season 5
+ * (episodes 41–50) and A Feast for Crows (chapters 226–271). Facts from the
+ * Game of Thrones Wiki's season-5 episode pages and A Wiki of Ice and Fire's
+ * Feast chapters 7, 12, 24, 27, 32, 36 and 43.
+ */
+const kingsLanding5 = {
+  // Margaery, the show.
+  marTommen43: {
+    character: 'tommen-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The boy king, now her husband. After the wedding night she leads him to think his mother should go back to Casterly Rock.',
+      it: 'Il giovane re, ora suo marito. Dopo la prima notte di nozze lo convince che la madre dovrebbe tornare a Castel Granito.',
+    },
+  },
+  marCersei43: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother. The morning after the wedding Margaery lets Cersei see who is queen now.',
+      it: 'La madre di Tommen. Il mattino dopo le nozze Margaery fa capire a Cersei chi è la regina adesso.',
+    },
+  },
+  marOlenna43: {
+    character: 'olenna-tyrell',
+    type: { en: 'Grandmother', it: 'Nonna' },
+    summary: {
+      en: 'Her grandmother, gone home to Highgarden.',
+      it: 'La nonna, tornata ad Alto Giardino.',
+    },
+  },
+  marLoras44: {
+    character: 'loras-tyrell',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, arrested by the Faith Militant.',
+      it: 'Il fratello, arrestato dal Credo Militante.',
+    },
+  },
+  marTommen44: {
+    character: 'tommen-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, the king. She weeps until he goes to the Great Sept to free Loras. When he turns back, she is angrier still.',
+      it: 'Il marito, il re. Lei piange finché lui non va al Grande Tempio a far liberare Loras. Quando lui torna indietro, lei è ancora più furiosa.',
+    },
+  },
+  marOlenna44: {
+    character: 'olenna-tyrell',
+    type: { en: 'Grandmother', it: 'Nonna' },
+    summary: {
+      en: 'Her grandmother, whom Margaery means to bring back to the capital to deal with the Faith.',
+      it: 'La nonna, che Margaery vuole riportare nella capitale perché affronti la Fede.',
+    },
+  },
+  marHighSparrow46: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who questions her at Loras’s hearing. When Olyvar contradicts her, the High Sparrow has her taken for bearing false witness.',
+      it: 'L’Alto Septon, che la interroga all’udienza di Loras. Quando Olyvar la smentisce, l’Alto Passero la fa arrestare per falsa testimonianza.',
+    },
+  },
+  marLoras46: {
+    character: 'loras-tyrell',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, sent to trial by the Faith when Olyvar testifies against Loras.',
+      it: 'Il fratello, mandato a processo dalla Fede quando Olyvar testimonia contro Loras.',
+    },
+  },
+  marTommen46: {
+    character: 'tommen-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, the king, who stands still as she is dragged away calling out to him.',
+      it: 'Il marito, il re, che resta immobile mentre lei viene trascinata via chiamandolo.',
+    },
+  },
+  marOlenna46: {
+    character: 'olenna-tyrell',
+    type: { en: 'Grandmother', it: 'Nonna' },
+    summary: {
+      en: 'Her grandmother, back in the capital to free Loras.',
+      it: 'La nonna, tornata nella capitale per far liberare Loras.',
+    },
+  },
+  marCersei47: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother, who comes to the cell with food. Margaery blames Cersei for the arrest, throws the stew at Cersei and sends Cersei out. Soon after, the Faith jails Cersei too.',
+      it: 'La madre di Tommen, che va in cella con del cibo. Margaery accusa Cersei dell’arresto, getta lo stufato addosso a Cersei e caccia Cersei. Poco dopo anche Cersei viene imprigionata dalla Fede.',
+    },
+  },
+  // Margaery, the books.
+  marTommen238: {
+    character: 'tommen-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'The boy king, now her husband.',
+      it: 'Il giovane re, ora suo marito.',
+    },
+  },
+  marCersei238: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother, the queen regent.',
+      it: 'La madre di Tommen, la regina reggente.',
+    },
+  },
+  marLoras258: {
+    character: 'loras-tyrell',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, who offers to take Dragonstone for the queen regent within a fortnight. Cersei lets Loras go.',
+      it: 'Il fratello, che si offre di prendere Roccia del Drago per la regina reggente entro due settimane. Cersei lascia partire Loras.',
+    },
+  },
+  marCersei258: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother, the queen regent, who will not pull the Redwyne fleet from Dragonstone to retake the Shields.',
+      it: 'La madre di Tommen, la regina reggente, che non vuole ritirare la flotta dei Redwyne da Roccia del Drago per riprendere le Isole Scudo.',
+    },
+  },
+  marLoras262: {
+    character: 'loras-tyrell',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'Her brother, scalded with boiling oil in the storming of Dragonstone and said to be dying.',
+      it: 'Il fratello, ustionato dall’olio bollente nell’assalto a Roccia del Drago e dato in fin di vita.',
+    },
+  },
+  marCersei262: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother, who comes in person to tell Margaery that Loras is dying. Margaery orders Cersei out.',
+      it: 'La madre di Tommen, che viene di persona a dire a Margaery che Loras sta morendo. Margaery ordina a Cersei di uscire.',
+    },
+  },
+  marHighSparrow269: {
+    character: 'high-sparrow',
+    type: { en: 'High Septon', it: 'Alto Septon' },
+    summary: {
+      en: 'The High Septon, who holds her and her cousins at the Great Sept for adultery and treason. Seven judges will try her.',
+      it: 'L’Alto Septon, che la tiene prigioniera con le cugine nel Grande Tempio per adulterio e tradimento. La giudicheranno in sette.',
+    },
+  },
+  marCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother, behind the charges. When Cersei visits the cell, Margaery asks for Garlan as champion and sends Cersei away. Soon after, the Faith holds Cersei too.',
+      it: 'La madre di Tommen, dietro le accuse. Quando Cersei va a trovarla in cella, Margaery chiede Garlan come campione e caccia Cersei. Poco dopo anche Cersei è prigioniera della Fede.',
+    },
+  },
+  marOsney269: {
+    character: 'osney-kettleblack',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'The knight who swore to the High Septon that he had bedded her. Under the scourge Osney takes it back.',
+      it: 'Il cavaliere che ha giurato all’Alto Septon di essere andato a letto con lei. Sotto la frusta Osney ritratta.',
+    },
+  },
+  // Mace, the show.
+  macCersei42: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, through whom the king names him master of coin as well as master of ships.',
+      it: 'La regina madre, tramite la quale il re lo nomina maestro del conio oltre che maestro delle navi.',
+    },
+  },
+  macCersei44: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who sends him to Braavos to treat with the Iron Bank over the Crown’s debts.',
+      it: 'La regina madre, che lo manda a Braavos a trattare con la Banca di Ferro sui debiti della Corona.',
+    },
+  },
+  macMeryn44: {
+    character: 'meryn-trant',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'A knight of the Kingsguard, sent with Mace to Braavos as Mace’s guard.',
+      it: 'Un cavaliere della Guardia reale, mandato a Braavos con Mace come scorta.',
+    },
+  },
+  macMargaery44: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, queen again as Tommen’s wife.',
+      it: 'La figlia, di nuovo regina come moglie di Tommen.',
+    },
+  },
+  macLoras44: {
+    character: 'loras-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, the Knight of Flowers, seized by the Faith Militant.',
+      it: 'Il figlio, il Cavaliere di Fiori, arrestato dal Credo Militante.',
+    },
+  },
+  macMargaery46: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, Tommen’s queen, held by the Faith for bearing false witness.',
+      it: 'La figlia, regina di Tommen, arrestata dalla Fede per falsa testimonianza.',
+    },
+  },
+  macLoras46: {
+    character: 'loras-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, the Knight of Flowers, sent to trial by the Faith.',
+      it: 'Il figlio, il Cavaliere di Fiori, mandato a processo dalla Fede.',
+    },
+  },
+  // Mace, the books.
+  macCersei233: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who tells him the post of master of coin that Tywin meant for Garth Tyrell already belongs to Gyles Rosby.',
+      it: 'La regina reggente, che gli dice che il posto di maestro del conio, destinato da Tywin a Garth Tyrell, è già di Gyles Rosby.',
+    },
+  },
+  macMargaery233: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, Joffrey’s widow, promised to Tommen.',
+      it: 'La figlia, vedova di Joffrey, promessa a Tommen.',
+    },
+  },
+  macCersei238: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who sends him to besiege Storm’s End once Tommen is wed.',
+      it: 'La regina reggente, che dopo le nozze di Tommen lo manda ad assediare Capo Tempesta.',
+    },
+  },
+  macMargaery269: {
+    character: 'margaery-tyrell',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, Tommen’s queen, held by the Faith for adultery and treason. Mace marches on King’s Landing to save her.',
+      it: 'La figlia, regina di Tommen, prigioniera della Fede per adulterio e tradimento. Mace marcia su Approdo del Re per salvarla.',
+    },
+  },
+  macLoras269: {
+    character: 'loras-tyrell',
+    type: { en: 'Son', it: 'Figlio' },
+    summary: {
+      en: 'His son, the Knight of Flowers, scalded with boiling oil in the storming of Dragonstone and said to be dying.',
+      it: 'Il figlio, il Cavaliere di Fiori, ustionato dall’olio bollente nell’assalto a Roccia del Drago e dato in fin di vita.',
+    },
+  },
+  // Osmund, the books.
+  osmCersei238: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent. After Tommen’s wedding Osmund stays at the queen’s side to watch the Tower of the Hand burn.',
+      it: 'La regina reggente. Dopo le nozze di Tommen Osmund resta al fianco della regina a guardare bruciare la Torre del Primo Cavaliere.',
+    },
+  },
+  osmCersei253: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, who puts him in command of the Kingsguard while Jaime is away.',
+      it: 'La regina reggente, che gli affida il comando della Guardia reale mentre Jaime è lontano.',
+    },
+  },
+  osmOsney253: {
+    character: 'osney-kettleblack',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His younger brother, whom Cersei has set to seduce Margaery. Osmund swears the young queen likes Osney, but they are never alone.',
+      it: 'Il fratello minore, che Cersei ha incaricato di sedurre Margaery. Osmund giura che Osney piace alla giovane regina, ma i due non restano mai soli.',
+    },
+  },
+  osmJaime253: {
+    character: 'jaime-lannister',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, sent to Riverrun. Jaime dislikes leaving Osmund in command.',
+      it: 'Il Lord Comandante, mandato a Delta delle Acque. A Jaime non piace lasciare il comando a Osmund.',
+    },
+  },
+  osmOsney269: {
+    character: 'osney-kettleblack',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His younger brother, held and scourged by the Faith after confessing to bedding Margaery.',
+      it: 'Il fratello minore, imprigionato e frustato dalla Fede dopo aver confessato di essere andato a letto con Margaery.',
+    },
+  },
+  osmCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent, held by the Faith after Osney names her.',
+      it: 'La regina reggente, imprigionata dalla Fede dopo che Osney l’ha accusata.',
+    },
+  },
+  osmMargaery269: {
+    character: 'margaery-tyrell',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The young queen, held by the Faith for adultery. As her accuser’s brother, Osmund cannot fight for her.',
+      it: 'La giovane regina, prigioniera della Fede per adulterio. Come fratello dell’accusatore, Osmund non può combattere per lei.',
+    },
+  },
+  marCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Husband’s mother', it: 'Suocera' },
+    summary: {
+      en: 'Tommen’s mother, let out of her cell to walk naked through the city to the Red Keep and await her trial there.',
+      it: 'La madre di Tommen, uscita dalla cella per attraversare nuda la città fino alla Fortezza Rossa e lì attendere il processo.',
+    },
+  },
+  macCersei47: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother who sent him to Braavos, now held in a cell of the Great Sept herself.',
+      it: 'La regina madre che lo ha mandato a Braavos, ora chiusa anche lei in una cella del Grande Tempio.',
+    },
+  },
+  macCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, back in the Red Keep after her walk of atonement through the city, to await her trial.',
+      it: 'La regina madre, tornata alla Fortezza Rossa dopo la camminata dell’espiazione per la città, in attesa del processo.',
+    },
+  },
+  macMeryn50: {
+    character: 'meryn-trant',
+    type: { en: 'Escort', it: 'Scorta' },
+    summary: {
+      en: 'A knight of the Kingsguard, sent with Mace to Braavos as Mace’s guard and killed there.',
+      it: 'Un cavaliere della Guardia reale, mandato a Braavos con Mace come scorta e lì ucciso.',
+    },
+  },
+  macCersei269: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen regent', it: 'Regina reggente' },
+    summary: {
+      en: 'The queen regent who sent him to Storm’s End, now held by the Faith herself.',
+      it: 'La regina reggente che lo ha mandato a Capo Tempesta, ora anche lei prigioniera della Fede.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -7478,6 +7844,42 @@ export const season2Relationships = {
         kingsLanding4.osmTyrionAccused,
         kingsLanding4.osmJoffreyDead,
         kingsLanding.osmCersei,
+      ],
+    },
+    // Stage 5 (#1858), the books: Cersei III (238), Jaime III (253) and
+    // Cersei X (269).
+    {
+      episode: 43,
+      chapter: 238,
+      source: 'chapter',
+      value: [
+        kingsLanding5.osmCersei238,
+        kingsLanding4.osmTyrionAccused,
+        kingsLanding4.osmJoffreyDead,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 253,
+      source: 'chapter',
+      value: [
+        kingsLanding5.osmCersei253,
+        kingsLanding5.osmOsney253,
+        kingsLanding5.osmJaime253,
+        kingsLanding4.osmTyrionAccused,
+        kingsLanding4.osmJoffreyDead,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.osmOsney269,
+        kingsLanding5.osmCersei269,
+        kingsLanding5.osmMargaery269,
+        kingsLanding5.osmJaime253,
+        kingsLanding4.osmJoffreyDead,
       ],
     },
   ],
@@ -10793,6 +11195,117 @@ export const season2Relationships = {
         kingsLanding4.marSansaGone,
       ],
     },
+    // Stage 5 (#1858). The show: the wedding (43), the arrest of Loras
+    // (44), the hearing (46) and the cell (47).
+    {
+      episode: 43,
+      chapter: 250,
+      source: 'episode',
+      value: [
+        kingsLanding5.marTommen43,
+        kingsLanding5.marCersei43,
+        kingsLanding5.marOlenna43,
+        kingsLanding3.marLorasCourt,
+        kingsLanding4.marJoffreyWidow,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 254,
+      source: 'episode',
+      value: [
+        kingsLanding5.marLoras44,
+        kingsLanding5.marTommen44,
+        kingsLanding5.marOlenna44,
+        kingsLanding5.marCersei43,
+        kingsLanding4.marJoffreyWidow,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 258,
+      source: 'episode',
+      value: [
+        kingsLanding5.marHighSparrow46,
+        kingsLanding5.marLoras46,
+        kingsLanding5.marTommen46,
+        kingsLanding5.marOlenna46,
+        kingsLanding5.marCersei43,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.marCersei47,
+        kingsLanding5.marHighSparrow46,
+        kingsLanding5.marLoras46,
+        kingsLanding5.marTommen46,
+        kingsLanding5.marOlenna46,
+      ],
+    },
+    // The books: Cersei III (238), VII (258), VIII (262) and X (269).
+    {
+      episode: 43,
+      chapter: 238,
+      source: 'chapter',
+      value: [
+        kingsLanding5.marTommen238,
+        kingsLanding5.marCersei238,
+        kingsLanding4.marJoffreyWidow,
+        kingsLanding3.marOlennaBook,
+        kingsLanding3.marLorasBook,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 258,
+      source: 'chapter',
+      value: [
+        kingsLanding5.marLoras258,
+        kingsLanding5.marCersei258,
+        kingsLanding5.marTommen238,
+        kingsLanding4.marJoffreyWidow,
+        kingsLanding3.marOlennaBook,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 262,
+      source: 'chapter',
+      value: [
+        kingsLanding5.marLoras262,
+        kingsLanding5.marCersei262,
+        kingsLanding5.marTommen238,
+        kingsLanding4.marJoffreyWidow,
+        kingsLanding3.marOlennaBook,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.marHighSparrow269,
+        kingsLanding5.marCersei269,
+        kingsLanding5.marOsney269,
+        kingsLanding5.marLoras262,
+        kingsLanding5.marTommen238,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.marCersei50,
+        kingsLanding5.marHighSparrow46,
+        kingsLanding5.marLoras46,
+        kingsLanding5.marTommen46,
+        kingsLanding5.marOlenna46,
+      ],
+    },
   ],
   // The show first has him at Joffrey's wedding (episode 32): his cards are
   // the books' in this stage, from Sansa VIII.
@@ -10834,6 +11347,97 @@ export const season2Relationships = {
         kingsLanding4.macTyrionCondemned,
         kingsLanding4.macMargaeryWidow,
         kingsLanding4.macLorasSon,
+      ],
+    },
+    // Stage 5 (#1858). The show: the council (42), Braavos (44) and his
+    // children's arrests (46).
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'episode',
+      value: [
+        kingsLanding5.macCersei42,
+        kingsLanding4.macMargaeryWidow,
+        kingsLanding4.macLorasSon,
+        kingsLanding4.macTyrionCondemned,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 254,
+      source: 'episode',
+      value: [
+        kingsLanding5.macCersei44,
+        kingsLanding5.macMeryn44,
+        kingsLanding5.macMargaery44,
+        kingsLanding5.macLoras44,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 258,
+      source: 'episode',
+      value: [
+        kingsLanding5.macMargaery46,
+        kingsLanding5.macLoras46,
+        kingsLanding5.macCersei44,
+        kingsLanding5.macMeryn44,
+      ],
+    },
+    // The books: Cersei II (233), III (238) and X (269).
+    {
+      episode: 41,
+      chapter: 233,
+      source: 'chapter',
+      value: [
+        kingsLanding5.macCersei233,
+        kingsLanding5.macMargaery233,
+        kingsLanding4.macLorasSon,
+        kingsLanding4.macTyrionCondemned,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 238,
+      source: 'chapter',
+      value: [
+        kingsLanding5.macCersei238,
+        kingsLanding5.macMargaery44,
+        kingsLanding4.macLorasSon,
+        kingsLanding4.macTyrionCondemned,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'chapter',
+      value: [
+        kingsLanding5.macMargaery269,
+        kingsLanding5.macLoras269,
+        kingsLanding5.macCersei269,
+        kingsLanding4.macTyrionCondemned,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 269,
+      source: 'episode',
+      value: [
+        kingsLanding5.macCersei47,
+        kingsLanding5.macMargaery46,
+        kingsLanding5.macLoras46,
+        kingsLanding5.macMeryn44,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 337,
+      source: 'episode',
+      value: [
+        kingsLanding5.macMeryn50,
+        kingsLanding5.macCersei50,
+        kingsLanding5.macMargaery46,
+        kingsLanding5.macLoras46,
       ],
     },
   ],
