@@ -42181,6 +42181,96 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=22151",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=22151",
       "contentSha256": "2254c11efa0d5497f469cc0dfc477d621e94feb4b88c5f83a30c22dd7ef12a51"
+    },
+    "en-Gomu_Gomu_no_Mi.json": {
+      "locale": "en",
+      "title": "Gomu Gomu no Mi",
+      "revision": 2139076,
+      "revisionDate": "2026-11-30T22:01:42Z",
+      "url": "https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2139076",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2139076",
+      "contentSha256": "80d8fa0eec8c8d4787a2a6c4b79c3ba6e1e2acc37cfc3516a307761035391029"
+    },
+    "en-Alvida.json": {
+      "locale": "en",
+      "title": "Alvida",
+      "revision": 2138746,
+      "revisionDate": "2026-11-29T13:53:06Z",
+      "url": "https://onepiece.fandom.com/wiki/Alvida",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2138746",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2138746",
+      "contentSha256": "cce1b9e806310f271e4c9846395a1e2f5d43bd0576af88f40c883f75ca893fed"
+    },
+    "en-Mera_Mera_no_Mi.json": {
+      "locale": "en",
+      "title": "Mera Mera no Mi",
+      "revision": 2122979,
+      "revisionDate": "2026-06-27T20:09:56Z",
+      "url": "https://onepiece.fandom.com/wiki/Mera_Mera_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2122979",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2122979",
+      "contentSha256": "3ec5b623c56bc13167468fe5169e3e47a139c2ca756052bd87f10e3231a973a9"
+    },
+    "en-Chapter_158.json": {
+      "locale": "en",
+      "title": "Chapter 158",
+      "revision": 2068009,
+      "revisionDate": "2025-06-17T02:56:53Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_158",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2068009",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2068009",
+      "contentSha256": "9d0695c48ad12eaf2ea135edc2340951806866e87bddb69f342339c21cbbe6e1"
+    },
+    "en-Striker.json": {
+      "locale": "en",
+      "title": "Striker",
+      "revision": 2072708,
+      "revisionDate": "2025-07-17T02:07:39Z",
+      "url": "https://onepiece.fandom.com/wiki/Striker",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2072708",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2072708",
+      "contentSha256": "79e1860c9fa2ccab093fc0be06634b4cf817e30307bcd2e37e6adc7e34296d24"
+    },
+    "en-Zushi_Zushi_no_Mi.json": {
+      "locale": "en",
+      "title": "Zushi Zushi no Mi",
+      "revision": 2125459,
+      "revisionDate": "2026-07-14T17:46:56Z",
+      "url": "https://onepiece.fandom.com/wiki/Zushi_Zushi_no_Mi",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2125459",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2125459",
+      "contentSha256": "3906cf82fde0ad79e976ec44c929a0591bf4e014470c2fc65d8278c902f9f923"
+    },
+    "en-Chapter_702.json": {
+      "locale": "en",
+      "title": "Chapter 702",
+      "revision": 2051471,
+      "revisionDate": "2025-02-18T13:17:43Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_702",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2051471",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2051471",
+      "contentSha256": "46de3023f47781bf7b810e00ed1ebb217360ddc6afbe945658e7d66120feb886"
+    },
+    "en-Chapter_705.json": {
+      "locale": "en",
+      "title": "Chapter 705",
+      "revision": 2024856,
+      "revisionDate": "2024-09-06T21:06:54Z",
+      "url": "https://onepiece.fandom.com/wiki/Chapter_705",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2024856",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2024856",
+      "contentSha256": "c8aa929be70b103e5eb04f59ca872d5fa03467adc741583580c4089d01cadf9f"
+    },
+    "en-Episode_630.json": {
+      "locale": "en",
+      "title": "Episode 630",
+      "revision": 2018664,
+      "revisionDate": "2024-08-14T04:55:36Z",
+      "url": "https://onepiece.fandom.com/wiki/Episode_630",
+      "revisionUrl": "https://onepiece.fandom.com/index.php?oldid=2018664",
+      "apiUrl": "https://onepiece.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=2018664",
+      "contentSha256": "8bb815ff3f98d34ec8f63bb4e77fb4b09339388c15184a784beee17541962208"
     }
   }
 }
