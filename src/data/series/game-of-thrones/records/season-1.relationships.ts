@@ -26877,8 +26877,8 @@ const kingsLanding5 = {
     character: 'jaime-lannister',
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
-      en: 'His cousin, who comes to Darry. In the sept Lancel confesses to the wine he gave Robert and to bedding Cersei, and says he will give up Darry and his wife to swear vows as a Warrior’s Son.',
-      it: 'Il cugino, che arriva a Darry. Nel tempio Lancel confessa il vino dato a Robert e di essere stato a letto con Cersei, e dice che rinuncerà a Darry e alla moglie per prendere i voti come Figlio del Guerriero.',
+      en: 'His cousin, who comes to Darry. In the sept Lancel confesses to the wine he gave Robert and to bedding Cersei, and says he will give up his lordship of Darry to swear vows as a Warrior’s Son.',
+      it: 'Il cugino, che arriva a Darry. Nel tempio Lancel confessa il vino dato a Robert e di essere stato a letto con Cersei, e dice che rinuncerà alla signoria di Darry per prendere i voti come Figlio del Guerriero.',
     },
   },
   lanCersei256: {

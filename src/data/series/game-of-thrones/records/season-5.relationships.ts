@@ -113,8 +113,8 @@ const kingsLanding = {
     character: 'cersei-lannister',
     type: { en: 'Queen regent', it: 'Regina reggente' },
     summary: {
-      en: 'The queen regent, who came to the Great Sept when he was new to his office. For the Faith Militant he acknowledged Tommen as king and forgave the Crown’s debt to the Faith. She is angry that he sends a septon to court instead of coming himself.',
-      it: 'La regina reggente, venuta al Grande Tempio quando lui era appena stato eletto. In cambio del Credo Militante ha riconosciuto Tommen come re e condonato il debito della Corona con la Fede. Lei si infuria perché a corte lui manda un septon invece di presentarsi di persona.',
+      en: 'The queen regent, who came to the Great Sept when he was new to his office. For the Faith Militant he acknowledged Tommen as king and forgave the Crown’s debt to the Faith. She is angry that the High Septon sends a septon to court instead of coming himself.',
+      it: 'La regina reggente, venuta al Grande Tempio quando lui era appena stato eletto. In cambio del Credo Militante ha riconosciuto Tommen come re e condonato il debito della Corona con la Fede. Lei si infuria perché a corte l’Alto Septon manda un septon invece di presentarsi di persona.',
     },
   },
   hsTommen262: {

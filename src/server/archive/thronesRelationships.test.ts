@@ -1299,24 +1299,24 @@ describe.each(LOCALES)(
   },
 )
 
-/** The current card one owner shows for one person at a bookmark. */
 /**
- * A card's label and summary in English, empty when there is no card.
- * @param owner The page's owner.
- * @param person The card's person.
+ * A card's label and summary, empty when there is no card.
+ * @param pair The page's owner and the card's person.
  * @param bookmark The reader's bookmark.
+ * @param locale The page's locale.
  * @returns The label and summary.
  */
 function labelAndWords(
-  owner: string,
-  person: string,
+  pair: [string, string],
   bookmark: Bookmark,
+  locale: Locale = 'en',
 ): string {
-  const card = wordsOf([owner, person], bookmark, 'en')
+  const card = wordsOf(pair, bookmark, locale)
 
   return `${card?.type ?? ''} ${card?.summary ?? ''}`
 }
 
+/** The current card one owner shows for one person at a bookmark. */
 function wordsOf(
   [owner, person]: [string, string],
   bookmark: Bookmark,
@@ -1682,17 +1682,22 @@ describe.each(LOCALES)(
       expect(people('lancel-lannister', ch(233))).toContain('cersei-lannister')
 
       // The books tell the bedding only at Darry, Jaime IV (256).
-      const affair = /affair|lover|bedd|lay with|lain with/u
+      const affair = {
+        en: /affair|lover|bedd|lay with|lain with/u,
+        it: /relazione|amant|a letto|giaciut/u,
+      } as const
 
       for (const chapter of [233, 255]) {
         for (const [owner, person] of [
           ['cersei-lannister', 'lancel-lannister'],
           ['lancel-lannister', 'cersei-lannister'],
         ] as const) {
-          const words = labelAndWords(owner, person, ch(chapter))
+          for (const lang of ['en', 'it'] as const) {
+            const words = labelAndWords([owner, person], ch(chapter), lang)
 
-          expect(words).not.toMatch(affair)
-          expect(words).not.toBe(labelAndWords(owner, person, ep(41)))
+            expect(words).not.toMatch(affair[lang])
+            expect(words).not.toBe(labelAndWords([owner, person], ep(41), lang))
+          }
         }
       }
     })
