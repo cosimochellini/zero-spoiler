@@ -7399,7 +7399,7 @@ const winterfell5 = {
     character: 'sansa-stark',
     type: { en: 'Wife', it: 'Moglie' },
     summary: {
-      en: 'His wife, kept locked in her room. On the walls he shows her the flayed old woman who promised her help, and tells her Reek told him everything. She reminds Ramsay of Walda’s child.',
+      en: 'His wife, kept locked in her room. On the walls he shows her the flayed old woman who promised Sansa help, and tells her Reek told him everything. She reminds Ramsay of Walda’s child.',
       it: 'Sua moglie, tenuta chiusa in camera. Sulle mura le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto, e le dice che Reek gli ha raccontato tutto. Lei ricorda a Ramsay il bambino di Walda.',
     },
   },

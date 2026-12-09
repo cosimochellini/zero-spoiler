@@ -13124,6 +13124,12 @@ describe.each(LOCALES)(
       expect(said('brienne-of-tarth', 'petyr-baelish', ep(50))).not.toMatch(
         travels,
       )
+      expect(said('roose-bolton', 'petyr-baelish', ep(43))).toMatch(
+        { en: /who brings Sansa/u, it: /che porta Sansa/u }[locale],
+      )
+      expect(said('roose-bolton', 'petyr-baelish', ep(45))).toMatch(
+        { en: /who brought Sansa/u, it: /che ha portato Sansa/u }[locale],
+      )
     })
 
     it.each([

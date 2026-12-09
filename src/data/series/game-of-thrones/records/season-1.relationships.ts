@@ -26265,7 +26265,7 @@ const winterfell5 = {
     character: 'ramsay-snow',
     type: { en: 'Husband', it: 'Marito' },
     summary: {
-      en: 'Her husband, who keeps her locked in her room and forces himself on her every night. On the walls he shows her the flayed body of the old woman who promised her help, and tells her Reek told him everything.',
+      en: 'Her husband, who keeps her locked in her room and forces himself on her every night. On the walls he shows her the flayed body of the old woman who promised Sansa help, and tells her Reek told him everything.',
       it: 'Suo marito, che la tiene rinchiusa in camera e ogni notte la costringe a subirlo. Sulle mura le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto, e le dice che Reek gli ha raccontato tutto.',
     },
   },
@@ -26274,7 +26274,7 @@ const winterfell5 = {
     type: { en: 'Father’s former ward', it: 'Ex pupillo del padre' },
     summary: {
       en: 'Ramsay’s servant Reek, who brings her food. She calls Reek by his true name and makes him promise to light a candle in a tower, the signal for her allies; Reek takes the candle to Ramsay instead.',
-      it: 'Reek, il servo di Ramsay, che le porta da mangiare. Lei chiama Reek con il suo vero nome e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; Reek invece porta la candela a Ramsay.',
+      it: 'Reek, il servo di Ramsay, che le porta da mangiare. Lei chiama Reek con il vero nome di lui e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; Reek invece porta la candela a Ramsay.',
     },
   },
   sanWalda47: {
@@ -26354,7 +26354,7 @@ const winterfell5 = {
     type: { en: 'Cousin', it: 'Cugino' },
     summary: {
       en: 'Her young cousin, who creeps into her bed at night since his mother died and asks if she is his mother now. She says yes.',
-      it: 'Il cugino piccolo, che dalla morte della madre si infila di notte nel letto di lei e le chiede se ora è lei sua madre. Lei risponde di sì.',
+      it: 'Il cugino piccolo, che dalla morte della madre di Robin si infila di notte nel letto di Sansa e le chiede se ora è lei la mamma di Robin. Sansa risponde di sì.',
     },
   },
   sanNestor236: {
@@ -26585,7 +26585,7 @@ const winterfell5 = {
     character: 'marillion',
     type: { en: 'Scapegoat', it: 'Capro espiatorio' },
     summary: {
-      en: 'The singer who confesses to Lysa’s murder. In return Petyr spares his life and his voice, and Marillion is shut in a sky cell.',
+      en: 'The singer who confesses to Lysa’s murder. In return Petyr spares Marillion’s life and voice, and Marillion is shut in a sky cell.',
       it: 'Il cantore che confessa l’omicidio di Lysa. In cambio Petyr gli risparmia la vita e la voce, e Marillion viene chiuso in una cella del cielo.',
     },
   },
@@ -26642,7 +26642,7 @@ const winterfell5 = {
     type: { en: 'Lady of the Vale', it: 'Signora della Valle' },
     summary: {
       en: 'The lady of Ironoaks, one of the Lords Declarant. Petyr asks her to send Harrold Hardyng to the Eyrie as Petyr’s ward, and the lords scorn the request; she gives Petyr his year.',
-      it: 'La lady di Ironoaks, una dei lord dichiaranti. Petyr le chiede di mandare Harrold Hardyng al Nido dell’Aquila come pupillo di Petyr, e i lord respingono la richiesta con disprezzo; lei concede a Petyr il suo anno.',
+      it: 'La lady di Ironoaks, una dei lord dichiaranti. Petyr le chiede di mandare Harrold Hardyng al Nido dell’Aquila come pupillo di Petyr, e i lord respingono la richiesta con disprezzo; Anya concede a Petyr un anno.',
     },
   },
   petLothor249: {
@@ -26754,7 +26754,7 @@ const winterfell5 = {
     type: { en: 'Eddard’s daughter', it: 'Figlia di Eddard' },
     summary: {
       en: 'Ramsay’s wife, locked in her room. She calls Theon by his true name and makes him promise to light a candle in a tower, the signal for her allies; Theon takes the candle to Ramsay.',
-      it: 'La moglie di Ramsay, rinchiusa in camera. Chiama Theon con il suo vero nome e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; Theon porta la candela a Ramsay.',
+      it: 'La moglie di Ramsay, rinchiusa in camera. Sansa chiama Theon con il vero nome di Theon e gli fa promettere di accendere una candela in una torre, il segnale per chi può aiutarla; Theon porta la candela a Ramsay.',
     },
   },
   theRamsay47: {
@@ -26811,6 +26811,14 @@ const winterfell5 = {
     summary: {
       en: 'Catelyn’s daughter, whom Petyr brings to Winterfell to marry Ramsay. Roose welcomes her.',
       it: 'La figlia di Catelyn, che Petyr porta a Grande Inverno per farle sposare Ramsay. Roose le dà il benvenuto.',
+    },
+  },
+  rooPetyr45: {
+    character: 'petyr-baelish',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'Littlefinger, who brought Sansa to Winterfell. Roose doubted Petyr’s reasons for turning on the Lannisters and demanded to read every letter Petyr sent to King’s Landing.',
+      it: 'Ditocorto, che ha portato Sansa a Grande Inverno. Roose ha dubitato delle ragioni per cui Petyr ha voltato le spalle ai Lannister e ha preteso di leggere ogni lettera che Petyr mandava ad Approdo del Re.',
     },
   },
   rooPetyr43: {
@@ -27026,7 +27034,7 @@ const winterfell5 = {
     type: { en: 'Cousin', it: 'Cugina' },
     summary: {
       en: 'His cousin, whose bed he creeps into at night since his mother died. He asks if she is his mother now, and she says yes.',
-      it: 'Sua cugina, nel cui letto si infila di notte da quando sua madre è morta. Le chiede se ora è lei sua madre, e lei risponde di sì.',
+      it: 'Sua cugina Sansa, nel cui letto Robin si infila di notte da quando è morta la madre di Robin. Robin chiede a Sansa se ora è lei la sua mamma, e Sansa risponde di sì.',
     },
   },
   rbnLothor236: {
@@ -34088,7 +34096,7 @@ export const season1Relationships = {
         winterfell5.rooRamsay45,
         winterfell5.rooStannis45,
         winterfell5.rooSansa45,
-        winterfell5.rooPetyr43,
+        winterfell5.rooPetyr45,
       ],
     },
     {
@@ -34100,7 +34108,7 @@ export const season1Relationships = {
         winterfell5.rooWalda45,
         winterfell5.rooRamsay45,
         winterfell5.rooStannis45,
-        winterfell5.rooPetyr43,
+        winterfell5.rooPetyr45,
       ],
     },
     {
@@ -34112,7 +34120,7 @@ export const season1Relationships = {
         winterfell5.rooStannis48,
         winterfell5.rooSansa46,
         winterfell5.rooWalda45,
-        winterfell5.rooPetyr43,
+        winterfell5.rooPetyr45,
       ],
     },
     {
@@ -34124,7 +34132,7 @@ export const season1Relationships = {
         winterfell5.rooRamsay50,
         winterfell5.rooSansa50,
         winterfell5.rooWalda45,
-        winterfell5.rooPetyr43,
+        winterfell5.rooPetyr45,
       ],
     },
   ],
