@@ -7696,6 +7696,660 @@ const dorne5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, the Wall (#1861): Jon's command, Stannis's household and the
+ * march, Hardhome and the mutiny in the show (episodes 41-50); Sam's
+ * voyage with Gilly and Aemon to Oldtown in the books (A Feast for Crows,
+ * chapters 231-271). A show entry's chapter only orders it: the chapter its
+ * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
+ * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
+ * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
+ * 271: 50; 252, which episode 42 also lists, is ordered
+ * with 241 at 43). Jon's command,
+ * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
+ * Dragons' in the books, so no book card tells them.
+ */
+const wall5 = {
+  staMance41: {
+    character: 'mance-rayder',
+    type: { en: 'Condemned', it: 'Condannato' },
+    summary: {
+      en: 'The captive wildling king, who will not kneel and fight for Stannis. Stannis has Mance burned at the stake, and Jon’s arrow kills Mance in the flames.',
+      it: 'Il re dei bruti prigioniero, che non vuole inginocchiarsi e combattere per Stannis. Stannis fa bruciare Mance sul rogo, e la freccia di Jon uccide Mance tra le fiamme.',
+    },
+  },
+  staJon41: {
+    character: 'jon-snow',
+    type: { en: 'Eddard Stark’s son', it: 'Figlio di Eddard Stark' },
+    summary: {
+      en: 'The brother Stannis sends to persuade Mance to kneel. At the burning, Jon shoots Mance with an arrow.',
+      it: 'Il confratello che Stannis manda a convincere Mance a inginocchiarsi. Al rogo, Jon colpisce Mance con una freccia.',
+    },
+  },
+  staMelisandre41: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who fetches Jon for the king and lights Mance’s pyre.',
+      it: 'La sacerdotessa rossa, che va a prendere Jon per conto del re e accende il rogo di Mance.',
+    },
+  },
+  staJon42: {
+    character: 'jon-snow',
+    type: { en: 'Eddard Stark’s son', it: 'Figlio di Eddard Stark' },
+    summary: {
+      en: 'Eddard Stark’s bastard, whom Stannis offers to make Jon Stark, Lord of Winterfell, to win the North. The Watch chooses Jon its Lord Commander instead.',
+      it: 'Il bastardo di Eddard Stark, a cui Stannis offre di diventare Jon Stark, signore di Grande Inverno, per conquistare il Nord. I Guardiani della notte scelgono invece Jon come Lord Comandante.',
+    },
+  },
+  staJon43: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The new Lord Commander, who turns down Stannis’s offer. Stannis watches Jon behead Janos and nods.',
+      it: 'Il nuovo Lord Comandante, che rifiuta l’offerta di Stannis. Stannis guarda Jon decapitare Janos e approva con un cenno.',
+    },
+  },
+  staSelyse44: {
+    character: 'selyse-baratheon',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who fears Stannis would rather have Jon for a son: she gave Stannis only stillbirths. Stannis tells her it was not her fault.',
+      it: 'La moglie, convinta che Stannis vorrebbe un figlio come Jon: lei gli ha dato solo figli nati morti. Stannis le dice che non è colpa di Selyse.',
+    },
+  },
+  staShireen44: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who asks if he is ashamed of her. Stannis tells her how he fought for her life when greyscale struck her as a baby, and would not send her away.',
+      it: 'La figlia, che chiede a Stannis se si vergogna di lei. Stannis le racconta di aver lottato per salvarla quando da neonata si ammalò di morbo grigio, e di essersi rifiutato di mandarla via.',
+    },
+  },
+  staMelisandre44: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who wants to march with him on Winterfell. Stannis promises not to leave her behind, as he did at the Blackwater.',
+      it: 'La sacerdotessa rossa, che vuole marciare con lui su Grande Inverno. Stannis promette di non lasciarla indietro come alle Acque Nere.',
+    },
+  },
+  staSam45: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'Randyll Tarly’s son, who killed a White Walker with dragonglass. Stannis tells Sam to keep searching the books.',
+      it: 'Il figlio di Randyll Tarly, che ha ucciso un Estraneo con il vetro di drago. Stannis dice a Sam di continuare a cercare nei libri.',
+    },
+  },
+  staDavos45: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'His Hand, who would wait for Jon to come back with the wildlings. Stannis marches on Winterfell the next morning, taking Selyse and Shireen with him.',
+      it: 'Il suo Primo Cavaliere, che vorrebbe aspettare il ritorno di Jon con i bruti. Stannis marcia su Grande Inverno il mattino dopo, portando con sé Selyse e Shireen.',
+    },
+  },
+  staDavos47: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'His Hand, who urges him to go back to Castle Black and wait out the snow. Stannis will not be known as the king who ran.',
+      it: 'Il suo Primo Cavaliere, che lo esorta a tornare a Castello Nero e ad aspettare che passi la neve. Stannis non vuole passare per il re che è fuggito.',
+    },
+  },
+  staMelisandre47: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who says that a sacrifice of king’s blood will win Winterfell. Stannis sends her away in anger.',
+      it: 'La sacerdotessa rossa, secondo cui un sacrificio di sangue reale darà loro Grande Inverno. Stannis la caccia infuriato.',
+    },
+  },
+  staShireen49: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'His daughter, who says she will help him in any way she can. Stannis has her burned at the stake as an offering to the Lord of Light.',
+      it: 'La figlia, che si dice pronta ad aiutarlo in ogni modo. Stannis la fa bruciare sul rogo come offerta al Signore della Luce.',
+    },
+  },
+  staSelyse49: {
+    character: 'selyse-baratheon',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, who at the last begs for their daughter at the pyre. Soldiers hold Selyse back.',
+      it: 'La moglie, che all’ultimo implora per la figlia davanti al rogo. I soldati trattengono Selyse.',
+    },
+  },
+  staMelisandre49: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who burns Shireen at the stake before the army.',
+      it: 'La sacerdotessa rossa, che brucia Shireen sul rogo davanti all’esercito.',
+    },
+  },
+  staDavos49: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'His Hand, whom Stannis sends back to Castle Black to ask Jon for supplies, before the burning.',
+      it: 'Il suo Primo Cavaliere, che Stannis rimanda a Castello Nero a chiedere viveri a Jon, prima del rogo.',
+    },
+  },
+  staSelyse50: {
+    character: 'selyse-baratheon',
+    type: { en: 'Wife', it: 'Moglie' },
+    summary: {
+      en: 'His wife, found hanged after their daughter’s burning.',
+      it: 'La moglie, trovata impiccata dopo il rogo della figlia.',
+    },
+  },
+  staMelisandre50: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who flees his camp before the battle.',
+      it: 'La sacerdotessa rossa, che fugge dal campo prima della battaglia.',
+    },
+  },
+  staBrienne50: {
+    character: 'brienne-of-tarth',
+    type: { en: 'Renly’s avenger', it: 'Vendicatrice di Renly' },
+    summary: {
+      en: 'Renly’s former guard, who finds Stannis wounded after the battle. Brienne names him Renly’s killer and swings her sword.',
+      it: 'L’ex guardia di Renly, che trova Stannis ferito dopo la battaglia. Brienne lo accusa della morte di Renly e cala la spada.',
+    },
+  },
+  selShireen42: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter, who teaches Gilly to read. Selyse sends the wildling away and warns Shireen against such company.',
+      it: 'La figlia, che insegna a leggere a Gilly. Selyse manda via la bruta e mette in guardia Shireen da compagnie simili.',
+    },
+  },
+  selGilly42: {
+    character: 'gilly',
+    type: { en: 'Wildling', it: 'Bruta' },
+    summary: {
+      en: 'A wildling woman at Castle Black, whom Shireen teaches to read. Selyse dismisses her.',
+      it: 'Una bruta di Castello Nero, a cui Shireen insegna a leggere. Selyse la congeda.',
+    },
+  },
+  selStannis44: {
+    character: 'stannis-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband the king, who she fears would rather have Jon for a son. Stannis tells her the stillbirths were not her fault.',
+      it: 'Il marito, il re, che secondo Selyse vorrebbe un figlio come Jon. Stannis le dice che i figli nati morti non sono colpa di lei.',
+    },
+  },
+  selMelisandre44: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who reminds Selyse that Shireen, scars and all, has the king’s blood.',
+      it: 'La sacerdotessa rossa, che ricorda a Selyse che Shireen, cicatrici comprese, ha il sangue del re.',
+    },
+  },
+  selShireen49: {
+    character: 'shireen-baratheon',
+    type: { en: 'Daughter', it: 'Figlia' },
+    summary: {
+      en: 'Her daughter, burned at the stake as an offering. Selyse breaks too late and begs for Shireen, but is held back.',
+      it: 'La figlia, bruciata sul rogo come offerta. Selyse cede troppo tardi e implora per Shireen, ma viene trattenuta.',
+    },
+  },
+  selStannis49: {
+    character: 'stannis-baratheon',
+    type: { en: 'Husband', it: 'Marito' },
+    summary: {
+      en: 'Her husband, who has their daughter burned for the Lord of Light.',
+      it: 'Il marito, che fa bruciare la figlia per il Signore della Luce.',
+    },
+  },
+  selMelisandre49: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who lights Shireen’s pyre.',
+      it: 'La sacerdotessa rossa, che accende il rogo di Shireen.',
+    },
+  },
+  shiGilly42: {
+    character: 'gilly',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'A wildling woman she teaches to read in the library of Castle Black, until Selyse sends Gilly away.',
+      it: 'Una bruta a cui insegna a leggere nella biblioteca di Castello Nero, finché Selyse non manda via Gilly.',
+    },
+  },
+  shiSelyse42: {
+    character: 'selyse-baratheon',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother, who warns her that wildlings could use her to harm Stannis. Shireen doubts it.',
+      it: 'La madre, che la avverte che i bruti potrebbero servirsi di lei per colpire Stannis. Shireen ne dubita.',
+    },
+  },
+  shiStannis44: {
+    character: 'stannis-baratheon',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, who tells her how he refused to send her away when she caught greyscale as a baby. Shireen hugs him.',
+      it: 'Il padre, che le racconta di essersi rifiutato di mandarla via quando da neonata prese il morbo grigio. Shireen lo abbraccia.',
+    },
+  },
+  shiDavos49: {
+    character: 'davos-seaworth',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'Her friend, who gives her a wooden stag he carved before he leaves the camp. She helped him learn to read, as his son Matthos had wished.',
+      it: 'L’amico che, prima di lasciare il campo, le regala un cervo di legno intagliato da lui. Lei lo ha aiutato a imparare a leggere, come voleva suo figlio Matthos.',
+    },
+  },
+  shiStannis49: {
+    character: 'stannis-baratheon',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'Her father, who asks for her help and her forgiveness. Then he has her burned at the stake.',
+      it: 'Il padre, che le chiede aiuto e perdono. Poi la fa bruciare sul rogo.',
+    },
+  },
+  shiMelisandre49: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who offers Shireen’s life to the Lord of Light and lights the pyre.',
+      it: 'La sacerdotessa rossa, che offre la vita di Shireen al Signore della Luce e accende il rogo.',
+    },
+  },
+  shiSelyse49: {
+    character: 'selyse-baratheon',
+    type: { en: 'Mother', it: 'Madre' },
+    summary: {
+      en: 'Her mother, who does nothing at first, then begs for her and is held back.',
+      it: 'La madre, che dapprima non fa nulla, poi implora per lei e viene trattenuta.',
+    },
+  },
+  mlJon41: {
+    character: 'jon-snow',
+    type: {
+      en: 'Brother of the Night’s Watch',
+      it: 'Confratello dei Guardiani della notte',
+    },
+    summary: {
+      en: 'The young brother she brings to Stannis on top of the Wall. At Mance’s burning Jon ends it with an arrow.',
+      it: 'Il giovane confratello che porta da Stannis in cima alla Barriera. Al rogo di Mance, Jon mette fine a tutto con una freccia.',
+    },
+  },
+  mlMance41: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The wildling king, who will not kneel. She lights the pyre, and Mance burns at the stake.',
+      it: 'Il re dei bruti, che rifiuta di inginocchiarsi. Melisandre accende il rogo, e Mance brucia tra le fiamme.',
+    },
+  },
+  mlStannis44: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who promises not to leave her behind when he marches on Winterfell.',
+      it: 'Il re, che promette di non lasciarla indietro quando marcerà su Grande Inverno.',
+    },
+  },
+  mlJon44: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whom she asks to help Stannis and tries to seduce. Jon refuses her.',
+      it: 'Il Lord Comandante, a cui chiede di aiutare Stannis e che cerca di sedurre. Jon la respinge.',
+    },
+  },
+  mlSelyse44: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, whom she reminds that Shireen has the king’s blood all the same.',
+      it: 'La regina, a cui ricorda che Shireen ha comunque il sangue del re.',
+    },
+  },
+  mlStannis47: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who doubts what he saw in the flames. When she says a sacrifice of king’s blood is needed, Stannis sends her away in anger.',
+      it: 'Il re, che dubita di ciò che ha visto nelle fiamme. Quando lei dice che serve un sacrificio di sangue reale, Stannis la caccia infuriato.',
+    },
+  },
+  mlShireen49: {
+    character: 'shireen-baratheon',
+    type: { en: 'Sacrifice', it: 'Sacrificio' },
+    summary: {
+      en: 'The king’s daughter, whom she burns at the stake as an offering to the Lord of Light.',
+      it: 'La figlia del re, che brucia sul rogo come offerta al Signore della Luce.',
+    },
+  },
+  mlStannis49: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who gives his daughter to Melisandre’s fire.',
+      it: 'Il re, che consegna la figlia alle fiamme di Melisandre.',
+    },
+  },
+  mlSelyse50: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who hangs herself after Shireen’s burning.',
+      it: 'La regina, che si impicca dopo il rogo di Shireen.',
+    },
+  },
+  mlStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, whose camp she flees before his battle.',
+      it: 'Il re, dal cui campo fugge prima della battaglia.',
+    },
+  },
+  mlDavos50: {
+    character: 'davos-seaworth',
+    type: { en: 'Doubter', it: 'Scettico' },
+    summary: {
+      en: 'Stannis’s Hand, who asks her about Shireen when she comes back to Castle Black alone. She says nothing.',
+      it: 'Il Primo Cavaliere di Stannis, che le chiede di Shireen quando lei torna da sola a Castello Nero. Melisandre non risponde.',
+    },
+  },
+  mlMance231: {
+    character: 'mance-rayder',
+    type: { en: 'Prisoner', it: 'Prigioniero' },
+    summary: {
+      en: 'The captive wildling king, whom she means to burn for his king’s blood.',
+      it: 'Il re dei bruti prigioniero, che vuole bruciare per il suo sangue di re.',
+    },
+  },
+  mlJon231: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The new Lord Commander, who writes to King Tommen that the Watch is not sworn to Stannis.',
+      it: 'Il nuovo Lord Comandante, che scrive a re Tommen che i Guardiani della notte non sono al servizio di Stannis.',
+    },
+  },
+  mlAemon231: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, whom Jon sends away from the Wall to Oldtown.',
+      it: 'Il vecchio maestro, che Jon allontana dalla Barriera mandandolo a Vecchia Città.',
+    },
+  },
+  mlAemon261: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester Jon sent south. Aemon dies at sea, and Gilly thinks Jon sent him away from Melisandre’s fires.',
+      it: 'Il vecchio maestro che Jon ha mandato a sud. Aemon muore in mare, e Gilly pensa che Jon lo abbia allontanato dai fuochi di Melisandre.',
+    },
+  },
+  daMance41: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The King-Beyond-the-Wall, whose host Davos and Stannis rode down. Mance is burned for refusing to kneel.',
+      it: 'Il Re oltre la Barriera, il cui esercito Davos e Stannis hanno travolto. Mance viene bruciato perché rifiuta di inginocchiarsi.',
+    },
+  },
+  daJon43: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The new Lord Commander. Davos asks Jon to think on the oath’s line about the shield that guards the realms of men.',
+      it: 'Il nuovo Lord Comandante. Davos invita Jon a riflettere sul verso del giuramento: lo scudo che protegge i regni degli uomini.',
+    },
+  },
+  daStannis45: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, whom Davos urges to wait for Jon and the wildlings. Stannis marches on Winterfell the next morning.',
+      it: 'Il re, che Davos esorta ad aspettare Jon e i bruti. Stannis marcia su Grande Inverno il mattino dopo.',
+    },
+  },
+  daStannis47: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king he urges to turn back to Castle Black out of the snow. Stannis will not be known as the king who ran.',
+      it: 'Il re che esorta a tornare a Castello Nero per sfuggire alla neve. Stannis non vuole passare per il re che è fuggito.',
+    },
+  },
+  daShireen49: {
+    character: 'shireen-baratheon',
+    type: { en: 'Friend', it: 'Amica' },
+    summary: {
+      en: 'The king’s daughter, who taught Davos to read. Before he leaves the camp he gives her a wooden stag he carved. Once Davos is gone, Shireen is burned at the stake.',
+      it: 'La figlia del re, che ha insegnato a leggere a Davos. Prima di lasciare il campo, le regala un cervo di legno intagliato da lui. Dopo la partenza di Davos, Shireen viene bruciata sul rogo.',
+    },
+  },
+  daStannis49: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who sends Davos back to Castle Black to ask Jon for supplies.',
+      it: 'Il re, che rimanda Davos a Castello Nero a chiedere viveri a Jon.',
+    },
+  },
+  daStannis50: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, whose army the Boltons rout outside Winterfell.',
+      it: 'Il re, il cui esercito viene sbaragliato dai Bolton davanti a Grande Inverno.',
+    },
+  },
+  daJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who will not ask the wildlings to fight for Stannis. That night Jon’s brothers stab him and leave him in the snow.',
+      it: 'Il Lord Comandante, che non chiederà ai bruti di combattere per Stannis. Quella notte i confratelli pugnalano Jon e lo lasciano nella neve.',
+    },
+  },
+  daMelisandre50: {
+    character: 'melisandre',
+    type: { en: 'Enemy', it: 'Nemica' },
+    summary: {
+      en: 'The red priestess, who comes back to Castle Black alone. Davos asks her about Shireen, and she does not answer.',
+      it: 'La sacerdotessa rossa, che torna da sola a Castello Nero. Davos le chiede di Shireen, e lei non risponde.',
+    },
+  },
+  giShireen42: {
+    character: 'shireen-baratheon',
+    type: { en: 'Teacher', it: 'Insegnante' },
+    summary: {
+      en: 'Stannis’s daughter, who teaches her to read. Gilly tells Shireen of the greyscale that drove two of Gilly’s sisters mad.',
+      it: 'La figlia di Stannis, che le insegna a leggere. Gilly le racconta del morbo grigio che ha fatto impazzire due sorelle di Gilly.',
+    },
+  },
+  giSelyse42: {
+    character: 'selyse-baratheon',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, who sends her away from Shireen.',
+      it: 'La regina, che la allontana da Shireen.',
+    },
+  },
+  giAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The dying maester, who holds Gilly’s son and tells her to leave the Wall with the boy before winter. She watches over Aemon until he dies.',
+      it: 'Il maestro morente, che tiene in braccio il figlio di Gilly e le dice di lasciare la Barriera con il bambino prima dell’inverno. Lei veglia Aemon fino alla morte.',
+    },
+  },
+  giSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The brother who brought her to Castle Black. Sam is beaten defending her from two brothers, and she becomes his lover.',
+      it: 'Il confratello che l’ha portata a Castello Nero. Sam viene picchiato per difenderla da due confratelli, e diventano amanti.',
+    },
+  },
+  giSam50: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who takes her and her son to Oldtown, where he will train as a maester.',
+      it: 'Il suo amante, che porta lei e il bambino a Vecchia Città, dove diventerà maestro.',
+    },
+  },
+  giJon231: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sends her away from the Wall with a baby. She begs him to find a good wet nurse for the other one.',
+      it: 'Il Lord Comandante, che la allontana dalla Barriera con un bambino. Lei lo supplica di trovare una buona balia per l’altro.',
+    },
+  },
+  giSam231: {
+    character: 'samwell-tarly',
+    type: { en: 'Protector', it: 'Protettore' },
+    summary: {
+      en: 'The brother who brought her to Castle Black, sent south with her to the Citadel.',
+      it: 'Il confratello che l’ha portata a Castello Nero, mandato a sud con lei, verso la Cittadella.',
+    },
+  },
+  giAemon231: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, who travels south with them.',
+      it: 'Il vecchio maestro, che viaggia verso sud con loro.',
+    },
+  },
+  giJon241: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sent her south with Mance and Dalla’s son in place of her own.',
+      it: 'Il Lord Comandante, che l’ha mandata a sud con il figlio di Mance e Dalla al posto del proprio.',
+    },
+  },
+  giMance241: {
+    character: 'mance-rayder',
+    type: {
+      en: 'Father of the baby she nurses',
+      it: 'Padre del bambino che allatta',
+    },
+    summary: {
+      en: 'The captive wildling king, whose son she carries south in place of her own.',
+      it: 'Il re dei bruti prigioniero, di cui porta a sud il figlio al posto del proprio.',
+    },
+  },
+  giDareon241: {
+    character: 'dareon',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'A singer of the Watch on the ship, who has only scorn for her.',
+      it: 'Un cantore dei Guardiani della notte sulla nave, che ha per lei solo disprezzo.',
+    },
+  },
+  giDareon252: {
+    character: 'dareon',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The singer, who leaves them in Braavos for the brothels and gives up the black.',
+      it: 'Il cantore, che a Braavos li lascia per i bordelli e abbandona il nero.',
+    },
+  },
+  giAemon252: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, wasting with fever at an inn in Braavos.',
+      it: 'Il vecchio maestro, consumato dalla febbre in una locanda di Braavos.',
+    },
+  },
+  giDareon260: {
+    character: 'dareon',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The singer who deserted them in Braavos. He dies there, his throat cut.',
+      it: 'Il cantore che a Braavos li ha abbandonati. Lì muore, con la gola tagliata.',
+    },
+  },
+  giAemon261: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, who dies at sea. Gilly will name Mance’s son after Aemon, and thinks Jon sent Aemon away from Melisandre’s fires.',
+      it: 'Il vecchio maestro, che muore in mare. Gilly darà il nome di Aemon al figlio di Mance, e pensa che Jon abbia allontanato Aemon dai fuochi di Melisandre.',
+    },
+  },
+  giSam261: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The brother sent south with her. Below decks, after Aemon’s death, they become lovers.',
+      it: 'Il confratello mandato a sud con lei. Sottocoperta, dopo la morte di Aemon, diventano amanti.',
+    },
+  },
+  giSam271: {
+    character: 'samwell-tarly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'Her lover, who leaves her aboard the ship at Oldtown while he goes to the Citadel.',
+      it: 'Il suo amante, che la lascia a bordo della nave a Vecchia Città mentre va alla Cittadella.',
+    },
+  },
+  edJon45: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whose pact with the wildlings who killed Grenn and Pyp Edd will not accept.',
+      it: 'Il Lord Comandante, del cui patto con i bruti che hanno ucciso Grenn e Pyp Edd non vuole sapere.',
+    },
+  },
+  edJon48: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whom Edd follows to Hardhome. They get away together by boat when the dead overrun it.',
+      it: 'Il Lord Comandante, che Edd segue ad Aspra Dimora. Si salvano insieme su una barca quando i morti la travolgono.',
+    },
+  },
+  edTormund48: {
+    character: 'tormund',
+    type: { en: 'Wildling ally', it: 'Alleato bruto' },
+    summary: {
+      en: 'The wildling chief who brings them to Hardhome and escapes with them by boat.',
+      it: 'Il capo dei bruti che li porta ad Aspra Dimora e fugge con loro su una barca.',
+    },
+  },
+  edJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he followed to Hardhome, whom brothers of the Watch stab and leave in the snow.',
+      it: 'Il Lord Comandante che ha seguito ad Aspra Dimora, e che alcuni confratelli pugnalano e lasciano nella neve.',
+    },
+  },
+  mlJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who refused her. Soon after she comes back to Castle Black, his own brothers stab Jon and leave him in the snow.',
+      it: 'Il Lord Comandante, che l’ha respinta. Poco dopo il ritorno di Melisandre a Castello Nero, i confratelli pugnalano Jon e lo lasciano nella neve.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season2Relationships = {
   // Daisy, show only: shown round at her gate, in Pycelle’s bed at 13 and
   // sent to the king at 14. Her chapters only order her.
@@ -8545,6 +9199,44 @@ export const season2Relationships = {
         wall3.edJeor24,
       ],
     },
+    // Stage 5 (#1861), the show: the pact (45), Hardhome (48) and the mutiny
+    // (50).
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.edJon45,
+        wall4.edGrenn39,
+        wall4.edPyp39,
+        wall3.edSam24,
+        wall3.edJeor24,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.edJon48,
+        wall5.edTormund48,
+        wall4.edGrenn39,
+        wall4.edPyp39,
+        wall3.edSam24,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.edJon50,
+        wall5.edTormund48,
+        wall4.edGrenn39,
+        wall4.edPyp39,
+        wall3.edSam24,
+      ],
+    },
   ],
   // The show's Craster beats Jon and sends the Watch away in episodes 12–13;
   // those cards wait for Gilly's gate at 15, which they name her in. The
@@ -8744,6 +9436,104 @@ export const season2Relationships = {
         wall4.giVal219,
         wall4.giMance219,
         wall4.giColdhands200,
+      ],
+    },
+    // Stage 5 (#1861). The show: Castle Black (42, 47) and Oldtown (50). The
+    // books: Samwell I (231) to Samwell V (271), with Dareon's death (260).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall4.giSam39,
+        wall5.giShireen42,
+        wall5.giSelyse42,
+        wall3.giAemon30,
+        wall3.giCraster24,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [wall5.giSam47, wall5.giAemon47, wall3.giCraster24],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [wall5.giSam50, wall5.giAemon47, wall3.giCraster24],
+    },
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall5.giJon231,
+        wall5.giSam231,
+        wall5.giAemon231,
+        wall4.giMance219,
+        wall4.giDalla219,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [
+        wall5.giSam231,
+        wall5.giJon241,
+        wall5.giMance241,
+        wall5.giDareon241,
+        wall5.giAemon231,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 252,
+      source: 'chapter',
+      value: [
+        wall5.giSam231,
+        wall5.giJon241,
+        wall5.giMance241,
+        wall5.giDareon252,
+        wall5.giAemon252,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'chapter',
+      value: [
+        wall5.giSam231,
+        wall5.giJon241,
+        wall5.giMance241,
+        wall5.giDareon260,
+        wall5.giAemon252,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [
+        wall5.giSam261,
+        wall5.giAemon261,
+        wall5.giJon241,
+        wall5.giMance241,
+        wall5.giDareon260,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [
+        wall5.giSam271,
+        wall5.giAemon261,
+        wall5.giJon241,
+        wall5.giMance241,
+        wall5.giDareon260,
       ],
     },
   ],
@@ -10260,6 +11050,104 @@ export const season2Relationships = {
         wall4.staMelisandre207,
       ],
     },
+    // Stage 5 (#1861), the show: Castle Black (41 to 45) and the march on
+    // Winterfell (47 to 50).
+    {
+      episode: 41,
+      chapter: 282,
+      source: 'episode',
+      value: [
+        wall5.staMance41,
+        wall5.staJon41,
+        wall5.staMelisandre41,
+        wall4.staDavos40,
+        wall4.staShireen40,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.staJon42,
+        wall5.staMance41,
+        wall5.staMelisandre41,
+        wall4.staDavos40,
+        wall4.staShireen40,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [
+        wall5.staJon43,
+        wall5.staMance41,
+        wall5.staMelisandre41,
+        wall4.staDavos40,
+        wall4.staShireen40,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 231,
+      source: 'episode',
+      value: [
+        wall5.staSelyse44,
+        wall5.staShireen44,
+        wall5.staMelisandre44,
+        wall5.staJon43,
+        wall4.staDavos40,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.staDavos45,
+        wall5.staSam45,
+        wall5.staSelyse44,
+        wall5.staShireen44,
+        wall5.staMelisandre44,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.staDavos47,
+        wall5.staMelisandre47,
+        wall5.staSelyse44,
+        wall5.staShireen44,
+        wall5.staSam45,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.staShireen49,
+        wall5.staSelyse49,
+        wall5.staMelisandre49,
+        wall5.staDavos49,
+        wall5.staJon43,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.staBrienne50,
+        wall5.staSelyse50,
+        wall5.staMelisandre50,
+        wall5.staShireen49,
+        wall5.staDavos49,
+      ],
+    },
   ],
   'melisandre': [
     {
@@ -10431,6 +11319,91 @@ export const season2Relationships = {
         wall4.mlAemon222,
         wall4.mlDavos207,
         wall4.mlEdric207,
+      ],
+    },
+    // Stage 5 (#1861). The show: Mance's burning (41) to her return to Castle
+    // Black (50). The books: Samwell I (231) and Samwell IV (261).
+    {
+      episode: 41,
+      chapter: 282,
+      source: 'episode',
+      value: [
+        wall4.mlStannis40,
+        wall5.mlJon41,
+        wall5.mlMance41,
+        dragonstone3.melDavosSpared30,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 231,
+      source: 'episode',
+      value: [
+        wall5.mlStannis44,
+        wall5.mlJon44,
+        wall5.mlSelyse44,
+        wall5.mlMance41,
+        dragonstone3.melDavosSpared30,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.mlStannis47,
+        wall5.mlJon44,
+        wall5.mlSelyse44,
+        wall5.mlMance41,
+        dragonstone3.melDavosSpared30,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.mlShireen49,
+        wall5.mlStannis49,
+        wall5.mlSelyse44,
+        wall5.mlJon44,
+        dragonstone3.melDavosSpared30,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.mlStannis50,
+        wall5.mlDavos50,
+        wall5.mlShireen49,
+        wall5.mlSelyse50,
+        wall5.mlJon50,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall4.mlStannis207,
+        wall5.mlJon231,
+        wall5.mlMance231,
+        wall5.mlAemon231,
+        wall4.mlDavos207,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [
+        wall4.mlStannis207,
+        wall5.mlJon231,
+        wall5.mlMance231,
+        wall5.mlAemon261,
+        wall4.mlDavos207,
       ],
     },
   ],
@@ -10636,6 +11609,79 @@ export const season2Relationships = {
         wall4.daJoffrey207,
       ],
     },
+    // Stage 5 (#1861), the show: Mance's burning (41) to Castle Black (50).
+    {
+      episode: 41,
+      chapter: 282,
+      source: 'episode',
+      value: [
+        wall4.daStannis40,
+        wall5.daMance41,
+        wall4.daJon40,
+        wall4.daSalladhor36,
+        dragonstone3.davMelisandreSpared30,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [
+        wall4.daStannis40,
+        wall5.daJon43,
+        wall5.daMance41,
+        wall4.daSalladhor36,
+        dragonstone3.davMelisandreSpared30,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.daStannis45,
+        wall5.daJon43,
+        wall5.daMance41,
+        wall4.daSalladhor36,
+        dragonstone3.davMelisandreSpared30,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.daStannis47,
+        wall5.daJon43,
+        wall5.daMance41,
+        wall4.daSalladhor36,
+        dragonstone3.davMelisandreSpared30,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.daShireen49,
+        wall5.daStannis49,
+        wall5.daJon43,
+        wall5.daMance41,
+        dragonstone3.davMelisandreSpared30,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.daJon50,
+        wall5.daMelisandre50,
+        wall5.daStannis50,
+        wall5.daShireen49,
+        wall5.daMance41,
+      ],
+    },
   ],
   // He opens deceased in both media.
   'cressen': [
@@ -10771,6 +11817,35 @@ export const season2Relationships = {
         followUp4.selShireen40,
       ],
     },
+    // Stage 5 (#1861), the show: Castle Black (42, 44) and the burning (49).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        followUp4.selStannis40,
+        dragonstone3.selMelisandreShow25,
+        wall5.selShireen42,
+        wall5.selGilly42,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 231,
+      source: 'episode',
+      value: [
+        wall5.selStannis44,
+        wall5.selMelisandre44,
+        wall5.selShireen42,
+        wall5.selGilly42,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [wall5.selShireen49, wall5.selStannis49, wall5.selMelisandre49],
+    },
   ],
   'shireen-baratheon': [
     {
@@ -10829,6 +11904,41 @@ export const season2Relationships = {
         followUp4.shiStannis40,
         followUp4.shiDavos40,
         followUp4.shiSelyse40,
+      ],
+    },
+    // Stage 5 (#1861), the show: Castle Black (42, 44) and the burning (49).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        followUp4.shiStannis40,
+        followUp4.shiDavos40,
+        wall5.shiSelyse42,
+        wall5.shiGilly42,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 231,
+      source: 'episode',
+      value: [
+        wall5.shiStannis44,
+        followUp4.shiDavos40,
+        wall5.shiSelyse42,
+        wall5.shiGilly42,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.shiStannis49,
+        wall5.shiMelisandre49,
+        wall5.shiSelyse49,
+        wall5.shiDavos49,
+        wall5.shiGilly42,
       ],
     },
   ],

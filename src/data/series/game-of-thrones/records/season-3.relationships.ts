@@ -4249,6 +4249,102 @@ const dorne5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, the Wall (#1861): Jon's command, Stannis's household and the
+ * march, Hardhome and the mutiny in the show (episodes 41-50); Sam's
+ * voyage with Gilly and Aemon to Oldtown in the books (A Feast for Crows,
+ * chapters 231-271). A show entry's chapter only orders it: the chapter its
+ * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
+ * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
+ * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
+ * 271: 50; 252, which episode 42 also lists, is ordered
+ * with 241 at 43). Jon's command,
+ * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
+ * Dragons' in the books, so no book card tells them.
+ */
+const wall5 = {
+  toMance41: {
+    character: 'mance-rayder',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The King-Beyond-the-Wall. Stannis has Mance burned for refusing to kneel, and an arrow from Jon ends it.',
+      it: 'Il Re oltre la Barriera. Stannis fa bruciare Mance perché rifiuta di inginocchiarsi, e una freccia di Jon pone fine a tutto.',
+    },
+  },
+  toJon45: {
+    character: 'jon-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The Lord Commander, who unlocks his chains and asks him to bring the free folk south to fight the White Walkers. Tormund agrees, if Jon comes with him.',
+      it: 'Il Lord Comandante, che gli toglie le catene e gli chiede di portare i bruti a sud per combattere gli Estranei. Tormund accetta, se Jon verrà con lui.',
+    },
+  },
+  toJon48: {
+    character: 'jon-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The crow he brings to Hardhome. Tormund vouches for Jon before the elders, telling how Jon spared Mance the flames, and they escape the dead together.',
+      it: 'Il corvo che porta ad Aspra Dimora. Tormund garantisce per Jon davanti agli anziani, raccontando come Jon abbia risparmiato le fiamme a Mance, e insieme sfuggono ai morti.',
+    },
+  },
+  toAlliser49: {
+    character: 'alliser-thorne',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The knight he once wounded, who opens the gate of Castle Black to the free folk.',
+      it: 'Il cavaliere che un tempo ha ferito, e che apre il cancello di Castello Nero ai bruti.',
+    },
+  },
+  toJon50: {
+    character: 'jon-snow',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The Lord Commander who brought the free folk through the Wall. Jon’s brothers stab him and leave him in the snow.',
+      it: 'Il Lord Comandante che ha fatto passare i bruti oltre la Barriera. I confratelli di Jon lo pugnalano e lo lasciano nella neve.',
+    },
+  },
+  maJon41: {
+    character: 'jon-snow',
+    type: { en: 'Envoy of the Watch', it: 'Inviato dei Guardiani della notte' },
+    summary: {
+      en: 'The crow who brings Stannis’s offer: kneel, and the free folk may settle south of the Wall. When Mance refuses and burns, an arrow from Jon ends Mance’s suffering.',
+      it: 'Il corvo che porta a Mance l’offerta di Stannis: inginocchiarsi, e i bruti potranno stabilirsi a sud della Barriera. Quando Mance rifiuta e brucia, una freccia di Jon pone fine all’agonia di Mance.',
+    },
+  },
+  maStannis41: {
+    character: 'stannis-baratheon',
+    type: { en: 'King who burns him', it: 'Re che lo manda al rogo' },
+    summary: {
+      en: 'The king who offers the free folk land if Mance kneels. Mance will not, and Stannis has him burned.',
+      it: 'Il re che offre terre ai bruti se Mance si inginocchierà. Mance rifiuta, e Stannis lo fa bruciare.',
+    },
+  },
+  maMelisandre41: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who lights Mance’s pyre.',
+      it: 'La sacerdotessa rossa, che accende il rogo di Mance.',
+    },
+  },
+  maMelisandre231: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who means to burn him for his king’s blood.',
+      it: 'La sacerdotessa rossa, che vuole bruciarlo per il suo sangue di re.',
+    },
+  },
+  maGilly241: {
+    character: 'gilly',
+    type: { en: 'Wet nurse', it: 'Balia' },
+    summary: {
+      en: 'The wildling woman who nursed Mance’s son at Castle Black. On Jon’s orders she carries the boy south, in place of her own.',
+      it: 'La bruta che allattava il figlio di Mance a Castello Nero. Per ordine di Jon porta il bambino a sud, al posto del proprio.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season3Relationships = {
   // Essos (#1650). The show: "Walk of Punishment" (episode 23), "Kissed by
   // Fire" (25) and "Second Sons" (28). The books: Daenerys III (chapter
@@ -5510,6 +5606,44 @@ export const season3Relationships = {
         wall4.maStannis217,
       ],
     },
+    // Stage 5 (#1861). The show: his death (41). The books: Samwell I (231)
+    // and the swap in Samwell II (241).
+    {
+      episode: 41,
+      chapter: 282,
+      source: 'episode',
+      value: [
+        wall5.maJon41,
+        wall5.maStannis41,
+        wall5.maMelisandre41,
+        wall4.maTormund39,
+        wall4.maYgritte40,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall5.maMelisandre231,
+        wall4.maDalla219,
+        wall4.maVal219,
+        wall4.maGilly219,
+        wall4.maJon217,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [
+        wall5.maMelisandre231,
+        wall5.maGilly241,
+        wall4.maDalla219,
+        wall4.maVal219,
+        wall4.maJon217,
+      ],
+    },
   ],
   // The show: "Walk of Punishment" (23), where it names him, "The Climb"
   // (26) and "The Rains of Castamere" (29). The books: Jon I (151) and II
@@ -5593,6 +5727,63 @@ export const season3Relationships = {
         wall4.toMance217,
         wall4.toStannis217,
         wall4.toYgritte199,
+      ],
+    },
+    // Stage 5 (#1861), the show: Mance's death (41), his release (45),
+    // Hardhome (48), the gate (49) and the mutiny (50).
+    {
+      episode: 41,
+      chapter: 282,
+      source: 'episode',
+      value: [
+        wall4.toJon40,
+        wall4.toYgritte39,
+        wall5.toMance41,
+        wall4.toAlliser39,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.toJon45,
+        wall5.toMance41,
+        wall4.toYgritte39,
+        wall4.toAlliser39,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.toJon48,
+        wall5.toMance41,
+        wall4.toYgritte39,
+        wall4.toAlliser39,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.toAlliser49,
+        wall5.toJon48,
+        wall5.toMance41,
+        wall4.toYgritte39,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.toJon50,
+        wall5.toAlliser49,
+        wall5.toMance41,
+        wall4.toYgritte39,
       ],
     },
   ],
