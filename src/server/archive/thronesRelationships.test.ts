@@ -13043,10 +13043,11 @@ describe.each(LOCALES)(
 
     it('calls Cersei the king’s mother in the show and queen regent in the books', () => {
       const regent = locale === 'it' ? 'Regina reggente' : 'Queen regent'
+      const mother = locale === 'it' ? 'Madre del re' : 'King’s mother'
       const type = (bookmark: Bookmark): string | undefined =>
         wordsOf(['bronn', 'cersei-lannister'], bookmark, locale)?.type
 
-      expect(type(ep(42))).not.toBe(regent)
+      expect(type(ep(42))).toBe(mother)
       expect(type(ch(242))).toBe(regent)
       expect(said('nymeria-sand', 'cersei-lannister', ch(228))).not.toMatch(
         locale === 'it' ? /reggente/u : /\bregent\b/u,

@@ -749,8 +749,11 @@ const kingsLanding = {
  * by the chapter its episode adapts (the Game of Thrones Wiki's "In the
  * books" lists): 228 for "The House of Black and White" (42), 239 for
  * "Sons of the Harpy" (44), 247 for "Unbowed, Unbent, Unbroken" (46), 266
- * for "The Gift" (47), 310 for "The Dance of Dragons" (49, The Watcher of A
- * Dance with Dragons) and 344 for "Mother's Mercy" (50). A book entry is
+ * for "The Gift" (47), 310 for "The Dance of Dragons" (49) and 344 for
+ * "Mother's Mercy" (50). The wiki lists both The Princess in the Tower (266)
+ * and The Watcher (310) under "The Gift", and only the first under "The
+ * Dance of Dragons"; 266 and 310 are split between 47 and 49 so the show
+ * entries keep rising, and only order entries no book reader sees. A book entry is
  * ordered by the episode that adapts its chapter: 42 for The Captain of
  * Guards (228) and Cersei IV (243), 44 for The Soiled Knight (239), 46 for
  * The Queenmaker (247) and 49 for The Princess in the Tower (266), or the
@@ -872,8 +875,8 @@ const dorne = {
     character: 'myrcella-baratheon',
     type: { en: 'Son’s betrothed', it: 'Promessa sposa del figlio' },
     summary: {
-      en: 'Cersei’s daughter, who bids Doran farewell at the harbour and sails for King’s Landing with Trystane. On the ship Myrcella dies in Jaime’s arms, poisoned by Ellaria’s kiss.',
-      it: 'La figlia di Cersei, che saluta Doran al porto e salpa per Approdo del Re con Trystane. Sulla nave Myrcella muore tra le braccia di Jaime, avvelenata dal bacio di Ellaria.',
+      en: 'Cersei’s daughter, who bids Doran farewell at the harbour and sails for King’s Landing with Trystane. Myrcella dies on the voyage, poisoned by Ellaria’s kiss.',
+      it: 'La figlia di Cersei, che saluta Doran al porto e salpa per Approdo del Re con Trystane. Myrcella muore durante il viaggio, avvelenata dal bacio di Ellaria.',
     },
   },
   dorEllaria50: {
@@ -1209,8 +1212,8 @@ const dorne = {
     character: 'myrcella-baratheon',
     type: { en: 'Betrothed', it: 'Promessa sposa' },
     summary: {
-      en: 'His betrothed, who sails with Trystane for King’s Landing. On the ship Myrcella dies in Jaime’s arms, poisoned by Ellaria’s farewell kiss.',
-      it: 'La promessa sposa, che salpa con Trystane per Approdo del Re. Sulla nave Myrcella muore tra le braccia di Jaime, avvelenata dal bacio d’addio di Ellaria.',
+      en: 'His betrothed, who sails with Trystane for King’s Landing. Myrcella dies on the voyage, poisoned by Ellaria’s farewell kiss.',
+      it: 'La promessa sposa, che salpa con Trystane per Approdo del Re. Myrcella muore durante il viaggio, avvelenata dal bacio d’addio di Ellaria.',
     },
   },
   // Obara Sand, the show: "Sons of the Harpy" (44), her gate, to "The Dance
@@ -1300,7 +1303,7 @@ const dorne = {
     type: { en: 'Fellow prisoner', it: 'Compagno di prigionia' },
     summary: {
       en: 'Jaime’s companion, held in the cell next to the Sand Snakes. Bronn’s singing annoys Obara. One of the Sand Snakes poisoned Bronn’s arm in the fight, and trades him the antidote for a compliment.',
-      it: 'Il compagno di Jaime, chiuso nella cella accanto alle Serpi delle Sabbie. Il canto di Bronn infastidisce Obara. Nello scontro una delle Serpi gli ha avvelenato il braccio, e ora gli cede l’antidoto in cambio di un complimento.',
+      it: 'Il compagno di Jaime, chiuso nella cella accanto alle Serpi delle Sabbie. Il canto di Bronn infastidisce Obara. Nello scontro una delle Serpi ha avvelenato il braccio a Bronn, e ora gli cede l’antidoto in cambio di un complimento.',
     },
   },
   obaDoran49: {
