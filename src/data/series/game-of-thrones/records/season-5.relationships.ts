@@ -1780,6 +1780,364 @@ const dorne = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * The Wall (#1861), the records season 5 files: Jon's command, Stannis's household and the
+ * march, Hardhome and the mutiny in the show (episodes 41-50); Sam's
+ * voyage with Gilly and Aemon to Oldtown in the books (A Feast for Crows,
+ * chapters 231-271). A show entry's chapter only orders it: the chapter its
+ * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
+ * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
+ * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
+ * 271: 50; 252, which episode 42 also lists, is ordered
+ * with 241 at 43). Jon's command,
+ * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
+ * Dragons' in the books, so no book card tells them.
+ */
+const wall = {
+  olJon43: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he serves, who sends Olly for his sword and beheads Janos Slynt in the yard.',
+      it: 'Il Lord Comandante che serve, che manda Olly a prendere la spada e decapita Janos Slynt nel cortile.',
+    },
+  },
+  olJanos43: {
+    character: 'janos-slynt',
+    type: { en: 'Condemned', it: 'Condannato' },
+    summary: {
+      en: 'The brother who refuses an order from Jon. Olly brings the sword to Jon, who beheads Janos.',
+      it: 'Il confratello che rifiuta un ordine di Jon. Olly porta la spada a Jon, che decapita Janos.',
+    },
+  },
+  olSam48: {
+    character: 'samwell-tarly',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend, who tells Olly that Jon knows what he is doing and always comes back.',
+      it: 'L’amico di Jon, che rassicura Olly: Jon sa quello che fa e torna sempre.',
+    },
+  },
+  olTormund48: {
+    character: 'tormund',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The wildling who led the raid that killed Olly’s parents, and whom Jon has made an ally.',
+      it: 'Il bruto che ha guidato il raid in cui sono morti i genitori di Olly, e che Jon ha reso un alleato.',
+    },
+  },
+  olJon48: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he serves, who has allied the Watch with the wildlings, to Olly’s dismay.',
+      it: 'Il Lord Comandante che serve, che ha alleato i Guardiani con i bruti, con sgomento di Olly.',
+    },
+  },
+  olJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander he serves. Olly brings Jon out with word of Jon’s uncle, and is the last to stab him.',
+      it: 'Il Lord Comandante che serve. Olly attira Jon fuori con una notizia sullo zio di Jon, ed è l’ultimo a pugnalarlo.',
+    },
+  },
+  olAlliser50: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Complice' },
+    summary: {
+      en: 'The First Ranger, who stabs Jon first, for the Watch. Olly strikes after the others.',
+      it: 'Il Primo Ranger, che pugnala Jon per primo, per i Guardiani. Olly colpisce dopo gli altri.',
+    },
+  },
+  dnJon42: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward Sam puts forward at the choosing. On Aemon’s vote, Jon is chosen Lord Commander.',
+      it: 'L’attendente che Sam propone alla scelta. Con il voto di Aemon, Jon viene eletto Lord Comandante.',
+    },
+  },
+  dnAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Candidate', it: 'Candidato' },
+    summary: {
+      en: 'The knight Janos puts forward at the choosing, where a brother names Denys too.',
+      it: 'Il cavaliere che Janos propone alla scelta, dove un confratello propone anche Denys.',
+    },
+  },
+  dnAemon42: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester who oversees the choosing and casts the deciding vote.',
+      it: 'Il maestro che presiede la scelta e dà il voto decisivo.',
+    },
+  },
+  xhSam252: {
+    character: 'samwell-tarly',
+    type: { en: 'Man he rescues', it: 'Uomo che salva' },
+    summary: {
+      en: 'A brother of the Night’s Watch, whom he pulls out of a canal in Braavos. Xhondo knows of the dragons Sam has been asking about.',
+      it: 'Un confratello dei Guardiani della notte, che ripesca da un canale di Braavos. Xhondo conosce i draghi di cui Sam va chiedendo.',
+    },
+  },
+  xhAemon261: {
+    character: 'aemon',
+    type: { en: 'Passenger', it: 'Passeggero' },
+    summary: {
+      en: 'The old maester aboard the ship, given strength for a time by Xhondo’s tale of three dragons. Aemon dies at sea.',
+      it: 'Il vecchio maestro a bordo della nave, a cui il racconto di Xhondo su tre draghi ridà forza per un po’. Aemon muore in mare.',
+    },
+  },
+  xhGilly261: {
+    character: 'gilly',
+    type: { en: 'Passenger', it: 'Passeggera' },
+    summary: {
+      en: 'The wildling woman travelling south with Sam aboard the ship.',
+      it: 'La bruta che viaggia verso sud con Sam a bordo della nave.',
+    },
+  },
+  xhSam261: {
+    character: 'samwell-tarly',
+    type: { en: 'Passenger', it: 'Passeggero' },
+    summary: {
+      en: 'The brother bound for the Citadel, who leads the prayers for Aemon aboard the ship.',
+      it: 'Il confratello diretto alla Cittadella, che a bordo guida le preghiere per Aemon.',
+    },
+  },
+  paAlleras271: {
+    character: 'alleras',
+    type: { en: 'Fellow student', it: 'Compagno di studi' },
+    summary: {
+      en: 'An acolyte who drank with Pate at an Oldtown inn the night before Pate died, splitting apples with arrows.',
+      it: 'Un accolito che ha bevuto con Pate in una locanda di Vecchia Città la notte prima che Pate morisse, spaccando mele con le frecce.',
+    },
+  },
+  mwSam271: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Brother of the Night’s Watch',
+      it: 'Confratello dei Guardiani della notte',
+    },
+    summary: {
+      en: 'The brother from the Wall who brings Aemon’s word about Daenerys. Marwyn tells Sam to win his chain quickly and say nothing of dragons.',
+      it: 'Il confratello venuto dalla Barriera con il messaggio di Aemon su Daenerys. Marwyn dice a Sam di guadagnarsi in fretta la catena e di non parlare di draghi.',
+    },
+  },
+  mwAlleras271: {
+    character: 'alleras',
+    type: { en: 'Acolyte', it: 'Accolito' },
+    summary: {
+      en: 'The acolyte called the Sphinx, who brings Sam to Marwyn, and to whom Marwyn leaves Sam’s care.',
+      it: 'L’accolito detto la Sfinge, che conduce Sam da Marwyn, e a cui Marwyn affida Sam.',
+    },
+  },
+  mwAemon271: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester of the Wall, dead at sea. Marwyn says the archmaesters might have killed Aemon had he spoken his mind to them.',
+      it: 'Il maestro della Barriera, morto in mare. Secondo Marwyn, gli arcimaestri avrebbero potuto uccidere Aemon se avesse detto loro ciò che pensava.',
+    },
+  },
+  mwDaenerys271: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he seeks', it: 'Regina che cerca' },
+    summary: {
+      en: 'The young queen in Slaver’s Bay. Marwyn sets out to reach her before the other archmaesters do.',
+      it: 'La giovane regina nella Baia degli Schiavisti. Marwyn parte per raggiungerla prima degli altri arcimaestri.',
+    },
+  },
+  alrSam271: {
+    character: 'samwell-tarly',
+    type: {
+      en: 'Brother of the Night’s Watch',
+      it: 'Confratello dei Guardiani della notte',
+    },
+    summary: {
+      en: 'The brother waiting at the Citadel, whose story Alleras hears. Alleras takes Sam to Marwyn, who leaves Sam in Alleras’s care.',
+      it: 'Il confratello in attesa alla Cittadella, di cui Alleras ascolta la storia. Alleras porta Sam da Marwyn, che gli affida Sam.',
+    },
+  },
+  alrMarwyn271: {
+    character: 'marwyn',
+    type: { en: 'Archmaester', it: 'Arcimaestro' },
+    summary: {
+      en: 'The archmaester he takes Sam to, who knew that Sam was coming.',
+      it: 'L’arcimaestro da cui porta Sam, e che sapeva che Sam sarebbe arrivato.',
+    },
+  },
+  alrPate271: {
+    character: 'pate',
+    type: { en: 'Fellow student', it: 'Compagno di studi' },
+    summary: {
+      en: 'A novice he drank with at an Oldtown inn, the night before Pate fell dead in an alley.',
+      it: 'Un novizio con cui ha bevuto in una locanda di Vecchia Città, la notte prima che Pate cadesse morto in un vicolo.',
+    },
+  },
+  dnAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester who oversaw the choosing and cast the deciding vote. Aemon dies of old age at Castle Black.',
+      it: 'Il maestro che ha presieduto la scelta e dato il voto decisivo. Aemon muore di vecchiaia a Castello Nero.',
+    },
+  },
+  dnJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The steward chosen Lord Commander on Aemon’s vote. At Castle Black Jon’s own brothers stab him and leave him in the snow.',
+      it: 'L’attendente eletto Lord Comandante con il voto di Aemon. A Castello Nero i confratelli pugnalano Jon e lo lasciano nella neve.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Braavos (#1860): the people of Arya's Braavos chapters. The waif and
+ * Ternesio Terys are the books' records alone; the show's Brusco is a
+ * brothel's doorman and the books' a fishmonger, so each medium has its
+ * own entry for him. A book entry is ordered by the episode that adapts its
+ * chapter, or by the record's own show gate when that is later (Brusco's
+ * 49); a show entry by the chapter its episode adapts for Arya (336 for
+ * "The Dance of Dragons"). Facts from A Wiki of Ice and Fire's Feast
+ * chapters 6, 22 and 34 and the Game of Thrones Wiki's episode 49.
+ */
+const braavos = {
+  // The waif, the books: Arya II (248), her gate, and Cat of the Canals
+  // (260).
+  waifArya248: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The girl the old priest takes in as a novice. The waif and Arya teach each other their languages, and the waif teaches Arya to read a lie on a face.',
+      it: 'La ragazza che il vecchio sacerdote accoglie come novizia. L’Orfana e Arya si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
+    },
+  },
+  waifArya260: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The novice, back at the temple for the black moon. The waif teaches Arya poisons and tells a story with a lie in it. At the old priest’s word the waif brings Arya warm milk, and the next morning Arya wakes blind.',
+      it: 'La novizia, tornata al tempio per la luna nera. L’Orfana insegna ad Arya i veleni e racconta una storia con dentro una bugia. Su ordine del vecchio sacerdote l’Orfana porta ad Arya del latte caldo, e la mattina dopo Arya si sveglia cieca.',
+    },
+  },
+  // Ternesio Terys, the books: Arya I (232), his gate.
+  terArya232: {
+    character: 'arya-stark',
+    type: { en: 'Passenger', it: 'Passeggera' },
+    summary: {
+      en: 'The girl who came aboard with an iron coin and the right words. On the way to Braavos his crew try to teach her their names, and before the customs men come aboard he has his elder son row her to the House of Black and White.',
+      it: 'La ragazza salita a bordo con una moneta di ferro e le parole giuste. Durante il viaggio per Braavos i marinai cercano di insegnarle i loro nomi, e prima che salgano a bordo gli uomini della dogana il capitano la fa portare in barca dal figlio maggiore fino alla Casa del Bianco e del Nero.',
+    },
+  },
+  // Brusco, the show: "The Dance of Dragons" (49), his gate.
+  bruArya49: {
+    character: 'arya-stark',
+    type: { en: 'Shellfish seller', it: 'Venditrice di molluschi' },
+    summary: {
+      en: 'A girl selling oysters at the brothel’s door. Brusco would send the girl away, until one of the women tells Brusco to let the girl in.',
+      it: 'Una ragazza che vende ostriche alla porta del bordello. Brusco vorrebbe mandare via la ragazza, finché una delle donne non gli dice di far entrare la ragazza.',
+    },
+  },
+  // Brusco, the books: Cat of the Canals (260), his gate.
+  bruArya260: {
+    character: 'arya-stark',
+    type: { en: 'Girl he takes in', it: 'Ragazza che accoglie' },
+    summary: {
+      en: 'The girl who sells his clams as Cat of the Canals. She sleeps in a bed with his daughters, and goes back to the House of Black and White at each black moon.',
+      it: 'La ragazza che vende vongole per Brusco come Cat dei Canali. Dorme in un letto con le figlie di Brusco, e a ogni luna nera torna alla Casa del Bianco e del Nero.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Meereen (#1863): Hizdahr zo Loraq, the record season 5 files for the
+ * group. His show gate is "Sons of the Harpy" (44); his book gate, Daenerys
+ * I of A Dance with Dragons (274), is past the stage (#852), and A Feast for
+ * Crows tells nothing of him. Every entry is the show's (`source:
+ * 'episode'`), ordered by the chapter of A Dance with Dragons its episode
+ * adapts (the Game of Thrones Wiki's "In the books" lists): 283 (Daenerys
+ * II) for 44, 295 (Daenerys IV) for 45, 315 (Daenerys VII) for 47 and 324
+ * (Daenerys IX) for 49, where the Sons of the Harpy kill him. He keeps the
+ * cards he dies with; the books' Hizdahr lives.
+ */
+const meereen = {
+  hizDaenerys44: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen who rules Meereen. On the first day of the fighting season he asks her once more to reopen the pits, saying they would bring the city together. She refuses.',
+      it: 'La regina che governa Meereen. Nel primo giorno della stagione dei combattimenti le chiede ancora una volta di riaprire le fosse, che secondo lui riunirebbero la città. Lei rifiuta.',
+    },
+  },
+  hizDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen. She has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in Hizdahr’s cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
+      it: 'La regina. Fa portare Hizdahr e i capi delle altre grandi famiglie davanti ai suoi draghi, che bruciano e divorano uno degli uomini. Poi, nella cella di Hizdahr, gli dice che riaprirà le fosse agli uomini liberi e che lo sposerà.',
+    },
+  },
+  hizBarristan45: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s old knight, killed by the Sons of the Harpy. Hizdahr offers his condolences over the body.',
+      it: 'Il vecchio cavaliere della regina, ucciso dai Figli dell’Arpia. Hizdahr porge le sue condoglianze davanti al corpo.',
+    },
+  },
+  hizRhaegal45: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of the queen’s dragons, chained under the pyramid. Before Hizdahr and the other nobles, Rhaegal sets one of the men alight, and the dragons devour the man.',
+      it: 'Uno dei draghi della regina, incatenato sotto la piramide. Davanti a Hizdahr e agli altri nobili, Rhaegal dà fuoco a uno degli uomini, e i draghi divorano l’uomo.',
+    },
+  },
+  hizBarristan49: {
+    character: 'barristan-selmy',
+    type: { en: 'Queen’s knight', it: 'Cavaliere della regina' },
+    summary: {
+      en: 'The queen’s old knight, killed by the Sons of the Harpy. Hizdahr offered his condolences over the body.',
+      it: 'Il vecchio cavaliere della regina, ucciso dai Figli dell’Arpia. Hizdahr aveva porto le sue condoglianze davanti al corpo.',
+    },
+  },
+  hizRhaegal49: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'One of the queen’s dragons, chained under the pyramid. Before Hizdahr and the other nobles, Rhaegal set one of the men alight, and the dragons devoured the man.',
+      it: 'Uno dei draghi della regina, incatenato sotto la piramide. Davanti a Hizdahr e agli altri nobili, Rhaegal aveva dato fuoco a uno degli uomini, e i draghi avevano divorato l’uomo.',
+    },
+  },
+  hizDaenerys47: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen he is to marry. He persuades her to visit the lesser pits, where the fighters for the great pit are tested.',
+      it: 'La regina che sposerà. La convince a visitare le fosse minori, dove si mettono alla prova i combattenti per la grande fossa.',
+    },
+  },
+  hizDaenerys49: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Betrothed', it: 'Promessa sposa' },
+    summary: {
+      en: 'The queen he was to marry. He came late to the great pit and had her start the games with a clap. There the Sons of the Harpy killed him.',
+      it: 'La regina che doveva sposare. È arrivato in ritardo alla grande fossa e le ha fatto dare inizio ai giochi con un battito di mani. Lì i Figli dell’Arpia lo hanno ucciso.',
+    },
+  },
+  hizDaario49: {
+    character: 'daario-naharis',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The queen’s sellsword captain and lover, who needled Hizdahr through the first fight at the great pit.',
+      it: 'Il capitano mercenario e amante della regina, che ha punzecchiato Hizdahr per tutto il primo scontro nella grande fossa.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season5Relationships = {
   // King's Landing (#1858). The show: "High Sparrow" (43), his gate, to
   // "Mother's Mercy" (50). The books: Cersei VIII (262), his gate, and
@@ -2520,6 +2878,187 @@ export const season5Relationships = {
         dorne.gerArianne266,
         dorne.gerArys247,
         dorne.gerAreo266,
+      ],
+    },
+  ],
+  // Braavos (#1860). Books only: Arya II (248), her gate, and Cat of the
+  // Canals (260).
+  'waif': [
+    {
+      episode: 43,
+      chapter: 248,
+      source: 'chapter',
+      value: [braavos.waifArya248],
+    },
+    {
+      episode: 50,
+      chapter: 260,
+      source: 'chapter',
+      value: [braavos.waifArya260],
+    },
+  ],
+  // Books only: Arya I (232), his gate.
+  'ternesio-terys': [
+    {
+      episode: 42,
+      chapter: 232,
+      source: 'chapter',
+      value: [braavos.terArya232],
+    },
+  ],
+  // Two men under one name: the show's doorman at 49 and the books'
+  // fishmonger at 260, each in an entry of its own.
+  'brusco': [
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'episode',
+      value: [braavos.bruArya49],
+    },
+    {
+      episode: 49,
+      chapter: 260,
+      source: 'chapter',
+      value: [braavos.bruArya260],
+    },
+  ],
+  // The Wall (#1861): Olly and Denys Mallister in the show; Xhondo, Pate,
+  // Marwyn and Alleras in the books.
+  // Show only: "High Sparrow" (43), his gate, "Hardhome" (48) and "Mother's
+  // Mercy" (50). Their chapters only order them, from his own 279.
+  'olly': [
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [wall.olJon43, wall.olJanos43],
+    },
+    {
+      episode: 48,
+      chapter: 341,
+      source: 'episode',
+      value: [wall.olSam48, wall.olTormund48, wall.olJon48, wall.olJanos43],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall.olJon50,
+        wall.olAlliser50,
+        wall.olTormund48,
+        wall.olSam48,
+        wall.olJanos43,
+      ],
+    },
+  ],
+  // Show only: the choosing in "The House of Black and White" (42), his gate.
+  'denys-mallister': [
+    {
+      episode: 42,
+      chapter: 222,
+      source: 'episode',
+      value: [wall.dnJon42, wall.dnAlliser42, wall.dnAemon42],
+    },
+    // Aemon's death (47) and the mutiny (50) reach the card from afar: Denys
+    // is in neither episode.
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [wall.dnJon42, wall.dnAlliser42, wall.dnAemon47],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [wall.dnJon50, wall.dnAlliser42, wall.dnAemon47],
+    },
+  ],
+  // Books only: Samwell III (252), his gate, and Samwell IV (261). Their
+  // episodes only order them, from his own 42.
+  'xhondo': [
+    { episode: 43, chapter: 252, source: 'chapter', value: [wall.xhSam252] },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [wall.xhSam261, wall.xhAemon261, wall.xhGilly261],
+    },
+  ],
+  // Books only. The prologue (226) names no other filed character; Samwell V
+  // (271), where Alleras opens, gives Pate the acolyte he drank with on his
+  // last night.
+  'pate': [
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [wall.paAlleras271],
+    },
+  ],
+  // Books only: Samwell V (271), his gate.
+  'marwyn': [
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [
+        wall.mwSam271,
+        wall.mwAlleras271,
+        wall.mwAemon271,
+        wall.mwDaenerys271,
+      ],
+    },
+  ],
+  // Books only: Samwell V (271), his gate.
+  'alleras': [
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [wall.alrSam271, wall.alrMarwyn271, wall.alrPate271],
+    },
+  ],
+  // Meereen (#1863). Show only: "Sons of the Harpy" (44), his gate, "Kill
+  // the Boy" (45), "The Gift" (47) and "The Dance of Dragons" (49), where he
+  // dies. Their chapters only order them.
+  'hizdahr-zo-loraq': [
+    {
+      episode: 44,
+      chapter: 283,
+      source: 'episode',
+      value: [meereen.hizDaenerys44],
+    },
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen.hizDaenerys45,
+        meereen.hizBarristan45,
+        meereen.hizRhaegal45,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 315,
+      source: 'episode',
+      value: [
+        meereen.hizDaenerys47,
+        meereen.hizBarristan45,
+        meereen.hizRhaegal45,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 324,
+      source: 'episode',
+      value: [
+        meereen.hizDaenerys49,
+        meereen.hizDaario49,
+        meereen.hizBarristan49,
+        meereen.hizRhaegal49,
       ],
     },
   ],

@@ -751,8 +751,47 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'lollys-stokeworth',
     ],
   },
-  { group: 'Braavos', issue: '#1860', owners: [] },
-  { group: 'The Wall', issue: '#1861', owners: [] },
+  {
+    group: 'Braavos',
+    issue: '#1860',
+    owners: [
+      'waif',
+      'ternesio-terys',
+      'brusco',
+      'arya-stark',
+      'jaqen-hghar',
+      'meryn-trant',
+    ],
+  },
+  {
+    group: 'The Wall',
+    issue: '#1861',
+    owners: [
+      'olly',
+      'denys-mallister',
+      'xhondo',
+      'pate',
+      'marwyn',
+      'alleras',
+      'jon-snow',
+      'samwell-tarly',
+      'aemon',
+      'alliser-thorne',
+      'janos-slynt',
+      'dareon',
+      'stannis-baratheon',
+      'selyse-baratheon',
+      'shireen-baratheon',
+      'melisandre',
+      'davos-seaworth',
+      'gilly',
+      'tormund',
+      'mance-rayder',
+      'othell-yarwyck',
+      'eddison-tollett',
+      'ghost-direwolf',
+    ],
+  },
   {
     group: 'Winterfell',
     issue: '#1862',
@@ -777,8 +816,26 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'oswell-kettleblack',
     ],
   },
-  { group: 'Meereen', issue: '#1863', owners: [] },
-  { group: 'Tyrion and Varys’s road', issue: '#1864', owners: [] },
+  {
+    group: 'Meereen',
+    issue: '#1863',
+    owners: [
+      'hizdahr-zo-loraq',
+      'daenerys-targaryen',
+      'barristan-selmy',
+      'daario-naharis',
+      'grey-worm',
+      'missandei',
+      'drogon',
+      'rhaegal',
+      'viserion',
+    ],
+  },
+  {
+    group: 'Tyrion and Varys’s road',
+    issue: '#1864',
+    owners: ['tyrion-lannister', 'varys', 'jorah-mormont'],
+  },
   { group: 'The Riverlands and the Iron Islands', issue: '#1865', owners: [] },
 ]
 
@@ -1946,10 +2003,11 @@ describe.each(LOCALES)(
         // before that no dragon has a show card (#1770).
         expect(projected(dragon, ep(39), locale)).toStrictEqual([])
       }
+      // Rhaegal and Viserion's show cards open at "The Wars To Come" (41),
+      // the episode that names them (#1863).
       for (const dragon of ['rhaegal', 'viserion']) {
-        expect(
-          projected(dragon, ep(archive.series.episodeCeiling), locale),
-        ).toStrictEqual([])
+        expect(projected(dragon, ep(40), locale)).toStrictEqual([])
+        expect(projected(dragon, ep(41), locale)).not.toStrictEqual([])
       }
     })
 
@@ -13087,6 +13145,3692 @@ describe.each(LOCALES)(
       expect(people('bronn', ep(archive.series.episodeCeiling))).not.toContain(
         'lollys-stokeworth',
       )
+    })
+  },
+)
+
+// Stage 5's Wall (#1861): Jon's command, Stannis's household and march,
+// Hardhome and the mutiny in the show (41 to 50); Sam's voyage to Oldtown
+// in the books (231 to 271). Jon's command, Hardhome, Shireen and the
+// mutiny are A Dance with Dragons' in the books, so every entry here is
+// one medium's.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 Wall revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const typeOf = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.type
+    const deathWords = {
+      en: /\b(?:died|dies|dead|death|kills|burned|burns|beheads?|beheaded|hanged|hangs)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|uccid|brucia|decapit|impicca)/u,
+    }
+    const stabWords = { en: /\bstab/u, it: /pugnal/u }
+    const deadWords = {
+      en: /\b(?:died|dies|dead|death|killed|kills)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|uccis[aoie]|uccid)/u,
+    }
+    const danceWords = {
+      en: /\b(?:Hardhome|stabs?|stabbed|mutiny|Shireen)\b/u,
+      it: /(?:Aspra Dimora|pugnal|ammutin|Shireen)/u,
+    }
+
+    it.each([
+      { owner: 'olly', unit: 'episode', at: 43, person: 'jon-snow' },
+      { owner: 'olly', unit: 'episode', at: 43, person: 'janos-slynt' },
+      { owner: 'olly', unit: 'episode', at: 48, person: 'samwell-tarly' },
+      { owner: 'olly', unit: 'episode', at: 48, person: 'tormund' },
+      { owner: 'olly', unit: 'episode', at: 50, person: 'alliser-thorne' },
+      { owner: 'denys-mallister', unit: 'episode', at: 42, person: 'jon-snow' },
+      {
+        owner: 'denys-mallister',
+        unit: 'episode',
+        at: 42,
+        person: 'alliser-thorne',
+      },
+      { owner: 'denys-mallister', unit: 'episode', at: 42, person: 'aemon' },
+      { owner: 'xhondo', unit: 'chapter', at: 252, person: 'samwell-tarly' },
+      { owner: 'xhondo', unit: 'chapter', at: 261, person: 'aemon' },
+      { owner: 'xhondo', unit: 'chapter', at: 261, person: 'gilly' },
+      { owner: 'pate', unit: 'chapter', at: 271, person: 'alleras' },
+      { owner: 'marwyn', unit: 'chapter', at: 271, person: 'samwell-tarly' },
+      { owner: 'marwyn', unit: 'chapter', at: 271, person: 'alleras' },
+      { owner: 'marwyn', unit: 'chapter', at: 271, person: 'aemon' },
+      {
+        owner: 'marwyn',
+        unit: 'chapter',
+        at: 271,
+        person: 'daenerys-targaryen',
+      },
+      { owner: 'alleras', unit: 'chapter', at: 271, person: 'samwell-tarly' },
+      { owner: 'alleras', unit: 'chapter', at: 271, person: 'marwyn' },
+      { owner: 'alleras', unit: 'chapter', at: 271, person: 'pate' },
+      { owner: 'jon-snow', unit: 'episode', at: 42, person: 'samwell-tarly' },
+      { owner: 'jon-snow', unit: 'episode', at: 42, person: 'aemon' },
+      { owner: 'jon-snow', unit: 'episode', at: 42, person: 'alliser-thorne' },
+      { owner: 'jon-snow', unit: 'episode', at: 43, person: 'janos-slynt' },
+      { owner: 'jon-snow', unit: 'episode', at: 43, person: 'olly' },
+      { owner: 'jon-snow', unit: 'episode', at: 43, person: 'davos-seaworth' },
+      { owner: 'jon-snow', unit: 'episode', at: 44, person: 'melisandre' },
+      { owner: 'jon-snow', unit: 'episode', at: 44, person: 'samwell-tarly' },
+      { owner: 'jon-snow', unit: 'episode', at: 45, person: 'aemon' },
+      { owner: 'jon-snow', unit: 'episode', at: 45, person: 'tormund' },
+      { owner: 'jon-snow', unit: 'episode', at: 45, person: 'eddison-tollett' },
+      { owner: 'jon-snow', unit: 'episode', at: 47, person: 'alliser-thorne' },
+      { owner: 'jon-snow', unit: 'episode', at: 50, person: 'olly' },
+      { owner: 'jon-snow', unit: 'episode', at: 50, person: 'davos-seaworth' },
+      { owner: 'jon-snow', unit: 'episode', at: 50, person: 'melisandre' },
+      { owner: 'jon-snow', unit: 'chapter', at: 231, person: 'aemon' },
+      { owner: 'jon-snow', unit: 'chapter', at: 231, person: 'gilly' },
+      { owner: 'jon-snow', unit: 'chapter', at: 231, person: 'melisandre' },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 42,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 45,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 47,
+        person: 'alliser-thorne',
+      },
+      { owner: 'samwell-tarly', unit: 'episode', at: 48, person: 'olly' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 231, person: 'dareon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 252, person: 'xhondo' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 271, person: 'alleras' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 271, person: 'marwyn' },
+      { owner: 'aemon', unit: 'episode', at: 45, person: 'daenerys-targaryen' },
+      { owner: 'aemon', unit: 'episode', at: 47, person: 'gilly' },
+      { owner: 'aemon', unit: 'chapter', at: 231, person: 'gilly' },
+      {
+        owner: 'aemon',
+        unit: 'chapter',
+        at: 261,
+        person: 'daenerys-targaryen',
+      },
+      { owner: 'aemon', unit: 'chapter', at: 261, person: 'xhondo' },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 47,
+        person: 'samwell-tarly',
+      },
+      { owner: 'alliser-thorne', unit: 'episode', at: 50, person: 'olly' },
+      { owner: 'janos-slynt', unit: 'episode', at: 43, person: 'olly' },
+      {
+        owner: 'janos-slynt',
+        unit: 'episode',
+        at: 43,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'dareon', unit: 'chapter', at: 241, person: 'samwell-tarly' },
+      { owner: 'dareon', unit: 'chapter', at: 241, person: 'gilly' },
+      { owner: 'dareon', unit: 'chapter', at: 241, person: 'aemon' },
+      { owner: 'dareon', unit: 'chapter', at: 260, person: 'arya-stark' },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'selyse-baratheon',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 45,
+        person: 'samwell-tarly',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'jon-snow',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'brienne-of-tarth',
+      },
+      { owner: 'selyse-baratheon', unit: 'episode', at: 42, person: 'gilly' },
+      { owner: 'shireen-baratheon', unit: 'episode', at: 42, person: 'gilly' },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'melisandre',
+      },
+      { owner: 'melisandre', unit: 'episode', at: 41, person: 'mance-rayder' },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 44,
+        person: 'selyse-baratheon',
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+      },
+      { owner: 'melisandre', unit: 'chapter', at: 231, person: 'mance-rayder' },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+      },
+      { owner: 'gilly', unit: 'episode', at: 42, person: 'shireen-baratheon' },
+      { owner: 'gilly', unit: 'episode', at: 42, person: 'selyse-baratheon' },
+      { owner: 'gilly', unit: 'chapter', at: 231, person: 'jon-snow' },
+      { owner: 'gilly', unit: 'chapter', at: 231, person: 'aemon' },
+      { owner: 'gilly', unit: 'chapter', at: 241, person: 'dareon' },
+      { owner: 'mance-rayder', unit: 'episode', at: 41, person: 'melisandre' },
+      { owner: 'mance-rayder', unit: 'chapter', at: 231, person: 'melisandre' },
+      { owner: 'othell-yarwyck', unit: 'episode', at: 50, person: 'olly' },
+      { owner: 'eddison-tollett', unit: 'episode', at: 48, person: 'tormund' },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at - 1))).not.toContain(person)
+        expect(people(owner, markIn(unit, at))).toContain(person)
+      },
+    )
+
+    it.each([
+      { owner: 'olly', unit: 'episode', at: 48, person: 'jon-snow' },
+      { owner: 'olly', unit: 'episode', at: 50, person: 'jon-snow' },
+      { owner: 'denys-mallister', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'denys-mallister', unit: 'episode', at: 50, person: 'jon-snow' },
+      { owner: 'xhondo', unit: 'chapter', at: 261, person: 'samwell-tarly' },
+      { owner: 'jon-snow', unit: 'episode', at: 41, person: 'mance-rayder' },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 41,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'jon-snow', unit: 'episode', at: 41, person: 'melisandre' },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 42,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'jon-snow', unit: 'episode', at: 43, person: 'alliser-thorne' },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 43,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 45,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'jon-snow', unit: 'episode', at: 47, person: 'samwell-tarly' },
+      { owner: 'jon-snow', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'jon-snow', unit: 'episode', at: 47, person: 'tormund' },
+      { owner: 'jon-snow', unit: 'episode', at: 48, person: 'tormund' },
+      { owner: 'jon-snow', unit: 'episode', at: 48, person: 'eddison-tollett' },
+      { owner: 'jon-snow', unit: 'episode', at: 49, person: 'alliser-thorne' },
+      { owner: 'jon-snow', unit: 'episode', at: 49, person: 'samwell-tarly' },
+      { owner: 'jon-snow', unit: 'episode', at: 50, person: 'alliser-thorne' },
+      { owner: 'jon-snow', unit: 'episode', at: 50, person: 'samwell-tarly' },
+      { owner: 'jon-snow', unit: 'chapter', at: 231, person: 'samwell-tarly' },
+      {
+        owner: 'jon-snow',
+        unit: 'chapter',
+        at: 231,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'jon-snow', unit: 'chapter', at: 241, person: 'gilly' },
+      { owner: 'jon-snow', unit: 'chapter', at: 261, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 42, person: 'jon-snow' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 44, person: 'jon-snow' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 45, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 45, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 47, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 47, person: 'jon-snow' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 49, person: 'jon-snow' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 50, person: 'jon-snow' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 50, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 231, person: 'jon-snow' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 231, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 231, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 241, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 241, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 241, person: 'dareon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 241, person: 'jon-snow' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 252, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 252, person: 'dareon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 260, person: 'dareon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 261, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 261, person: 'gilly' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 261, person: 'xhondo' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 271, person: 'gilly' },
+      { owner: 'aemon', unit: 'episode', at: 42, person: 'jon-snow' },
+      { owner: 'aemon', unit: 'episode', at: 42, person: 'alliser-thorne' },
+      { owner: 'aemon', unit: 'episode', at: 42, person: 'samwell-tarly' },
+      { owner: 'aemon', unit: 'episode', at: 45, person: 'jon-snow' },
+      { owner: 'aemon', unit: 'episode', at: 47, person: 'samwell-tarly' },
+      { owner: 'aemon', unit: 'chapter', at: 231, person: 'jon-snow' },
+      { owner: 'aemon', unit: 'chapter', at: 231, person: 'samwell-tarly' },
+      { owner: 'aemon', unit: 'chapter', at: 241, person: 'gilly' },
+      { owner: 'aemon', unit: 'chapter', at: 252, person: 'samwell-tarly' },
+      { owner: 'alliser-thorne', unit: 'episode', at: 42, person: 'jon-snow' },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 42,
+        person: 'janos-slynt',
+      },
+      { owner: 'alliser-thorne', unit: 'episode', at: 42, person: 'aemon' },
+      { owner: 'alliser-thorne', unit: 'episode', at: 43, person: 'jon-snow' },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 43,
+        person: 'janos-slynt',
+      },
+      { owner: 'alliser-thorne', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'alliser-thorne', unit: 'episode', at: 49, person: 'jon-snow' },
+      { owner: 'alliser-thorne', unit: 'episode', at: 49, person: 'tormund' },
+      { owner: 'alliser-thorne', unit: 'episode', at: 50, person: 'jon-snow' },
+      {
+        owner: 'janos-slynt',
+        unit: 'episode',
+        at: 42,
+        person: 'alliser-thorne',
+      },
+      { owner: 'janos-slynt', unit: 'episode', at: 42, person: 'jon-snow' },
+      { owner: 'janos-slynt', unit: 'episode', at: 43, person: 'jon-snow' },
+      {
+        owner: 'janos-slynt',
+        unit: 'episode',
+        at: 43,
+        person: 'alliser-thorne',
+      },
+      { owner: 'dareon', unit: 'chapter', at: 252, person: 'samwell-tarly' },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 41,
+        person: 'mance-rayder',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 41,
+        person: 'jon-snow',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 41,
+        person: 'melisandre',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 42,
+        person: 'jon-snow',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 43,
+        person: 'jon-snow',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'melisandre',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 45,
+        person: 'davos-seaworth',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 47,
+        person: 'davos-seaworth',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 47,
+        person: 'melisandre',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'selyse-baratheon',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'melisandre',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'davos-seaworth',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'selyse-baratheon',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'melisandre',
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 42,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'melisandre',
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'melisandre',
+      },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 42,
+        person: 'selyse-baratheon',
+      },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'selyse-baratheon',
+      },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'davos-seaworth',
+      },
+      { owner: 'melisandre', unit: 'episode', at: 41, person: 'jon-snow' },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 44,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'melisandre', unit: 'episode', at: 44, person: 'jon-snow' },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 47,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 49,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 50,
+        person: 'davos-seaworth',
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 50,
+        person: 'selyse-baratheon',
+      },
+      { owner: 'melisandre', unit: 'episode', at: 50, person: 'jon-snow' },
+      { owner: 'melisandre', unit: 'chapter', at: 231, person: 'jon-snow' },
+      { owner: 'melisandre', unit: 'chapter', at: 231, person: 'aemon' },
+      { owner: 'melisandre', unit: 'chapter', at: 261, person: 'aemon' },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 41,
+        person: 'mance-rayder',
+      },
+      { owner: 'davos-seaworth', unit: 'episode', at: 43, person: 'jon-snow' },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 45,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 47,
+        person: 'stannis-baratheon',
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 49,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'davos-seaworth', unit: 'episode', at: 50, person: 'jon-snow' },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 50,
+        person: 'melisandre',
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'gilly', unit: 'episode', at: 47, person: 'samwell-tarly' },
+      { owner: 'gilly', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'gilly', unit: 'episode', at: 50, person: 'samwell-tarly' },
+      { owner: 'gilly', unit: 'chapter', at: 231, person: 'samwell-tarly' },
+      { owner: 'gilly', unit: 'chapter', at: 241, person: 'jon-snow' },
+      { owner: 'gilly', unit: 'chapter', at: 241, person: 'mance-rayder' },
+      { owner: 'gilly', unit: 'chapter', at: 252, person: 'dareon' },
+      { owner: 'gilly', unit: 'chapter', at: 252, person: 'aemon' },
+      { owner: 'gilly', unit: 'chapter', at: 260, person: 'dareon' },
+      { owner: 'gilly', unit: 'chapter', at: 261, person: 'samwell-tarly' },
+      { owner: 'gilly', unit: 'chapter', at: 261, person: 'aemon' },
+      { owner: 'gilly', unit: 'chapter', at: 271, person: 'samwell-tarly' },
+      { owner: 'tormund', unit: 'episode', at: 41, person: 'mance-rayder' },
+      { owner: 'tormund', unit: 'episode', at: 45, person: 'jon-snow' },
+      { owner: 'tormund', unit: 'episode', at: 48, person: 'jon-snow' },
+      { owner: 'tormund', unit: 'episode', at: 49, person: 'alliser-thorne' },
+      { owner: 'tormund', unit: 'episode', at: 50, person: 'jon-snow' },
+      { owner: 'mance-rayder', unit: 'episode', at: 41, person: 'jon-snow' },
+      {
+        owner: 'mance-rayder',
+        unit: 'episode',
+        at: 41,
+        person: 'stannis-baratheon',
+      },
+      { owner: 'mance-rayder', unit: 'chapter', at: 241, person: 'gilly' },
+      { owner: 'othell-yarwyck', unit: 'episode', at: 50, person: 'jon-snow' },
+      {
+        owner: 'othell-yarwyck',
+        unit: 'episode',
+        at: 50,
+        person: 'alliser-thorne',
+      },
+      { owner: 'eddison-tollett', unit: 'episode', at: 45, person: 'jon-snow' },
+      { owner: 'eddison-tollett', unit: 'episode', at: 48, person: 'jon-snow' },
+      { owner: 'eddison-tollett', unit: 'episode', at: 50, person: 'jon-snow' },
+      {
+        owner: 'ghost-direwolf',
+        unit: 'episode',
+        at: 47,
+        person: 'samwell-tarly',
+      },
+      { owner: 'ghost-direwolf', unit: 'episode', at: 50, person: 'jon-snow' },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toBeDefined()
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    // Mance burns (41), Janos is beheaded (43), Aemon dies (47 in the show,
+    // 261 in the books), Shireen burns (49), Selyse hangs (50) and Dareon is
+    // found in a canal (260): each told on a card that changes at its pin.
+    it.each([
+      { owner: 'jon-snow', unit: 'episode', at: 41, person: 'mance-rayder' },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 41,
+        person: 'mance-rayder',
+      },
+      { owner: 'melisandre', unit: 'episode', at: 41, person: 'mance-rayder' },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 41,
+        person: 'mance-rayder',
+      },
+      { owner: 'tormund', unit: 'episode', at: 41, person: 'mance-rayder' },
+      { owner: 'jon-snow', unit: 'episode', at: 43, person: 'janos-slynt' },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 43,
+        person: 'janos-slynt',
+      },
+      { owner: 'olly', unit: 'episode', at: 43, person: 'janos-slynt' },
+      { owner: 'jon-snow', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'gilly', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'alliser-thorne', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'denys-mallister', unit: 'episode', at: 47, person: 'aemon' },
+      { owner: 'jon-snow', unit: 'chapter', at: 261, person: 'aemon' },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 261, person: 'aemon' },
+      { owner: 'gilly', unit: 'chapter', at: 261, person: 'aemon' },
+      { owner: 'melisandre', unit: 'chapter', at: 261, person: 'aemon' },
+      { owner: 'xhondo', unit: 'chapter', at: 261, person: 'aemon' },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'selyse-baratheon',
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 50,
+        person: 'selyse-baratheon',
+      },
+      { owner: 'samwell-tarly', unit: 'chapter', at: 260, person: 'dareon' },
+      { owner: 'gilly', unit: 'chapter', at: 260, person: 'dareon' },
+    ] as const)(
+      'tells a death on $owner’s $unit card for $person at $at',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toMatch(deathWords[locale])
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    // "Mother's Mercy" (50) leaves Jon stabbed in the snow and cuts away as
+    // Brienne swings at Stannis: no card tells either dead.
+    it.each([
+      'alliser-thorne',
+      'olly',
+      'samwell-tarly',
+      'davos-seaworth',
+      'tormund',
+      'othell-yarwyck',
+      'eddison-tollett',
+      'ghost-direwolf',
+      'melisandre',
+      'denys-mallister',
+    ])('tells Jon stabbed on %s’s card at 50, and no more', (owner) => {
+      const card = said(owner, 'jon-snow', ep(50))
+
+      expect(card).toMatch(stabWords[locale])
+      expect(card).not.toMatch(deadWords[locale])
+      expect(said(owner, 'jon-snow', ep(49)) ?? '').not.toMatch(
+        stabWords[locale],
+      )
+    })
+
+    it('tells no reader at 50 that Stannis is dead', () => {
+      for (const owner of [
+        'brienne-of-tarth',
+        'davos-seaworth',
+        'melisandre',
+      ]) {
+        expect(said(owner, 'stannis-baratheon', ep(50)) ?? '').not.toMatch(
+          deadWords[locale],
+        )
+      }
+
+      expect(said('stannis-baratheon', 'brienne-of-tarth', ep(50))).toMatch(
+        locale === 'it' ? /cala la spada/u : /swings her sword/u,
+      )
+    })
+
+    it('keeps the cards the Wall’s dead die with', () => {
+      const keeps = [
+        ['mance-rayder', 'episode', 41],
+        ['janos-slynt', 'episode', 43],
+        ['aemon', 'episode', 47],
+        ['aemon', 'chapter', 261],
+        ['shireen-baratheon', 'episode', 49],
+        ['selyse-baratheon', 'episode', 49],
+        ['stannis-baratheon', 'episode', 50],
+        ['dareon', 'chapter', 260],
+        ['pate', 'chapter', 271],
+      ] as const
+      for (const [owner, unit, at] of keeps) {
+        const ceiling =
+          unit === 'episode' ?
+            archive.series.episodeCeiling
+          : archive.series.chapterCeiling
+
+        expect(projected(owner, markIn(unit, ceiling), locale)).toStrictEqual(
+          projected(owner, markIn(unit, at), locale),
+        )
+      }
+    })
+
+    it.each(['xhondo', 'pate', 'marwyn', 'alleras'])(
+      'keeps %s off show pages',
+      (owner) => {
+        expect(
+          projected(owner, ep(archive.series.episodeCeiling), locale),
+        ).toStrictEqual([])
+      },
+    )
+
+    it.each(['olly', 'denys-mallister'])('keeps %s off book pages', (owner) => {
+      expect(
+        projected(owner, ch(archive.series.chapterCeiling), locale),
+      ).toStrictEqual([])
+    })
+
+    // A one-medium card read at its snapshot's own ordering number in the
+    // other medium: a reader there sees no card for the person, or other
+    // words.
+    it.each([
+      {
+        owner: 'olly',
+        unit: 'episode',
+        at: 43,
+        person: 'jon-snow',
+        other: 279,
+      },
+      {
+        owner: 'olly',
+        unit: 'episode',
+        at: 43,
+        person: 'janos-slynt',
+        other: 279,
+      },
+      {
+        owner: 'olly',
+        unit: 'episode',
+        at: 48,
+        person: 'samwell-tarly',
+        other: 341,
+      },
+      { owner: 'olly', unit: 'episode', at: 48, person: 'tormund', other: 341 },
+      {
+        owner: 'olly',
+        unit: 'episode',
+        at: 48,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'olly',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'olly',
+        unit: 'episode',
+        at: 50,
+        person: 'alliser-thorne',
+        other: 341,
+      },
+      {
+        owner: 'denys-mallister',
+        unit: 'episode',
+        at: 42,
+        person: 'jon-snow',
+        other: 222,
+      },
+      {
+        owner: 'denys-mallister',
+        unit: 'episode',
+        at: 42,
+        person: 'alliser-thorne',
+        other: 222,
+      },
+      {
+        owner: 'denys-mallister',
+        unit: 'episode',
+        at: 42,
+        person: 'aemon',
+        other: 222,
+      },
+      {
+        owner: 'denys-mallister',
+        unit: 'episode',
+        at: 47,
+        person: 'aemon',
+        other: 261,
+      },
+      {
+        owner: 'denys-mallister',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'xhondo',
+        unit: 'chapter',
+        at: 252,
+        person: 'samwell-tarly',
+        other: 43,
+      },
+      {
+        owner: 'xhondo',
+        unit: 'chapter',
+        at: 261,
+        person: 'samwell-tarly',
+        other: 47,
+      },
+      { owner: 'xhondo', unit: 'chapter', at: 261, person: 'aemon', other: 47 },
+      { owner: 'xhondo', unit: 'chapter', at: 261, person: 'gilly', other: 47 },
+      { owner: 'pate', unit: 'chapter', at: 271, person: 'alleras', other: 50 },
+      {
+        owner: 'marwyn',
+        unit: 'chapter',
+        at: 271,
+        person: 'samwell-tarly',
+        other: 50,
+      },
+      {
+        owner: 'marwyn',
+        unit: 'chapter',
+        at: 271,
+        person: 'alleras',
+        other: 50,
+      },
+      { owner: 'marwyn', unit: 'chapter', at: 271, person: 'aemon', other: 50 },
+      {
+        owner: 'marwyn',
+        unit: 'chapter',
+        at: 271,
+        person: 'daenerys-targaryen',
+        other: 50,
+      },
+      {
+        owner: 'alleras',
+        unit: 'chapter',
+        at: 271,
+        person: 'samwell-tarly',
+        other: 50,
+      },
+      {
+        owner: 'alleras',
+        unit: 'chapter',
+        at: 271,
+        person: 'marwyn',
+        other: 50,
+      },
+      { owner: 'alleras', unit: 'chapter', at: 271, person: 'pate', other: 50 },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 41,
+        person: 'mance-rayder',
+        other: 282,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 42,
+        person: 'stannis-baratheon',
+        other: 223,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 43,
+        person: 'janos-slynt',
+        other: 279,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 44,
+        person: 'melisandre',
+        other: 231,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 45,
+        person: 'aemon',
+        other: 325,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 47,
+        person: 'samwell-tarly',
+        other: 261,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 48,
+        person: 'tormund',
+        other: 341,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 49,
+        person: 'alliser-thorne',
+        other: 321,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'episode',
+        at: 50,
+        person: 'alliser-thorne',
+        other: 341,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'chapter',
+        at: 231,
+        person: 'samwell-tarly',
+        other: 42,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'chapter',
+        at: 241,
+        person: 'gilly',
+        other: 43,
+      },
+      {
+        owner: 'jon-snow',
+        unit: 'chapter',
+        at: 261,
+        person: 'aemon',
+        other: 47,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 42,
+        person: 'jon-snow',
+        other: 223,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 44,
+        person: 'jon-snow',
+        other: 231,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 45,
+        person: 'aemon',
+        other: 325,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 47,
+        person: 'aemon',
+        other: 261,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 48,
+        person: 'olly',
+        other: 341,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 49,
+        person: 'jon-snow',
+        other: 321,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'chapter',
+        at: 231,
+        person: 'jon-snow',
+        other: 42,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'chapter',
+        at: 241,
+        person: 'gilly',
+        other: 43,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'chapter',
+        at: 252,
+        person: 'aemon',
+        other: 43,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'chapter',
+        at: 260,
+        person: 'dareon',
+        other: 48,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'chapter',
+        at: 261,
+        person: 'aemon',
+        other: 47,
+      },
+      {
+        owner: 'samwell-tarly',
+        unit: 'chapter',
+        at: 271,
+        person: 'alleras',
+        other: 50,
+      },
+      {
+        owner: 'aemon',
+        unit: 'episode',
+        at: 42,
+        person: 'jon-snow',
+        other: 223,
+      },
+      {
+        owner: 'aemon',
+        unit: 'episode',
+        at: 45,
+        person: 'daenerys-targaryen',
+        other: 325,
+      },
+      {
+        owner: 'aemon',
+        unit: 'episode',
+        at: 47,
+        person: 'samwell-tarly',
+        other: 261,
+      },
+      {
+        owner: 'aemon',
+        unit: 'chapter',
+        at: 231,
+        person: 'jon-snow',
+        other: 42,
+      },
+      { owner: 'aemon', unit: 'chapter', at: 241, person: 'gilly', other: 43 },
+      {
+        owner: 'aemon',
+        unit: 'chapter',
+        at: 252,
+        person: 'samwell-tarly',
+        other: 43,
+      },
+      {
+        owner: 'aemon',
+        unit: 'chapter',
+        at: 261,
+        person: 'daenerys-targaryen',
+        other: 47,
+      },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 42,
+        person: 'jon-snow',
+        other: 223,
+      },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 43,
+        person: 'jon-snow',
+        other: 279,
+      },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 47,
+        person: 'samwell-tarly',
+        other: 261,
+      },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 49,
+        person: 'jon-snow',
+        other: 321,
+      },
+      {
+        owner: 'alliser-thorne',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'janos-slynt',
+        unit: 'episode',
+        at: 42,
+        person: 'alliser-thorne',
+        other: 223,
+      },
+      {
+        owner: 'janos-slynt',
+        unit: 'episode',
+        at: 43,
+        person: 'jon-snow',
+        other: 279,
+      },
+      {
+        owner: 'dareon',
+        unit: 'chapter',
+        at: 241,
+        person: 'samwell-tarly',
+        other: 43,
+      },
+      {
+        owner: 'dareon',
+        unit: 'chapter',
+        at: 252,
+        person: 'samwell-tarly',
+        other: 43,
+      },
+      {
+        owner: 'dareon',
+        unit: 'chapter',
+        at: 260,
+        person: 'arya-stark',
+        other: 48,
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 41,
+        person: 'mance-rayder',
+        other: 282,
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 42,
+        person: 'jon-snow',
+        other: 223,
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 43,
+        person: 'jon-snow',
+        other: 279,
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'selyse-baratheon',
+        other: 231,
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 45,
+        person: 'davos-seaworth',
+        other: 325,
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 47,
+        person: 'davos-seaworth',
+        other: 261,
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+        other: 321,
+      },
+      {
+        owner: 'stannis-baratheon',
+        unit: 'episode',
+        at: 50,
+        person: 'brienne-of-tarth',
+        other: 341,
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 42,
+        person: 'shireen-baratheon',
+        other: 223,
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'stannis-baratheon',
+        other: 231,
+      },
+      {
+        owner: 'selyse-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+        other: 321,
+      },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 42,
+        person: 'selyse-baratheon',
+        other: 223,
+      },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 44,
+        person: 'stannis-baratheon',
+        other: 231,
+      },
+      {
+        owner: 'shireen-baratheon',
+        unit: 'episode',
+        at: 49,
+        person: 'stannis-baratheon',
+        other: 321,
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 41,
+        person: 'jon-snow',
+        other: 282,
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 44,
+        person: 'stannis-baratheon',
+        other: 231,
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 47,
+        person: 'stannis-baratheon',
+        other: 261,
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+        other: 321,
+      },
+      {
+        owner: 'melisandre',
+        unit: 'episode',
+        at: 50,
+        person: 'stannis-baratheon',
+        other: 341,
+      },
+      {
+        owner: 'melisandre',
+        unit: 'chapter',
+        at: 231,
+        person: 'jon-snow',
+        other: 42,
+      },
+      {
+        owner: 'melisandre',
+        unit: 'chapter',
+        at: 261,
+        person: 'aemon',
+        other: 47,
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 41,
+        person: 'mance-rayder',
+        other: 282,
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 43,
+        person: 'jon-snow',
+        other: 279,
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 45,
+        person: 'stannis-baratheon',
+        other: 325,
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 47,
+        person: 'stannis-baratheon',
+        other: 261,
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 49,
+        person: 'shireen-baratheon',
+        other: 321,
+      },
+      {
+        owner: 'davos-seaworth',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'gilly',
+        unit: 'episode',
+        at: 42,
+        person: 'shireen-baratheon',
+        other: 223,
+      },
+      {
+        owner: 'gilly',
+        unit: 'episode',
+        at: 47,
+        person: 'samwell-tarly',
+        other: 261,
+      },
+      {
+        owner: 'gilly',
+        unit: 'episode',
+        at: 50,
+        person: 'samwell-tarly',
+        other: 341,
+      },
+      {
+        owner: 'gilly',
+        unit: 'chapter',
+        at: 231,
+        person: 'jon-snow',
+        other: 42,
+      },
+      {
+        owner: 'gilly',
+        unit: 'chapter',
+        at: 241,
+        person: 'jon-snow',
+        other: 43,
+      },
+      { owner: 'gilly', unit: 'chapter', at: 252, person: 'dareon', other: 43 },
+      { owner: 'gilly', unit: 'chapter', at: 260, person: 'dareon', other: 48 },
+      {
+        owner: 'gilly',
+        unit: 'chapter',
+        at: 261,
+        person: 'samwell-tarly',
+        other: 47,
+      },
+      {
+        owner: 'gilly',
+        unit: 'chapter',
+        at: 271,
+        person: 'samwell-tarly',
+        other: 50,
+      },
+      {
+        owner: 'tormund',
+        unit: 'episode',
+        at: 41,
+        person: 'mance-rayder',
+        other: 282,
+      },
+      {
+        owner: 'tormund',
+        unit: 'episode',
+        at: 45,
+        person: 'jon-snow',
+        other: 325,
+      },
+      {
+        owner: 'tormund',
+        unit: 'episode',
+        at: 48,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'tormund',
+        unit: 'episode',
+        at: 49,
+        person: 'alliser-thorne',
+        other: 321,
+      },
+      {
+        owner: 'tormund',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'mance-rayder',
+        unit: 'episode',
+        at: 41,
+        person: 'jon-snow',
+        other: 282,
+      },
+      {
+        owner: 'mance-rayder',
+        unit: 'chapter',
+        at: 231,
+        person: 'melisandre',
+        other: 42,
+      },
+      {
+        owner: 'mance-rayder',
+        unit: 'chapter',
+        at: 241,
+        person: 'gilly',
+        other: 43,
+      },
+      {
+        owner: 'othell-yarwyck',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'eddison-tollett',
+        unit: 'episode',
+        at: 45,
+        person: 'jon-snow',
+        other: 325,
+      },
+      {
+        owner: 'eddison-tollett',
+        unit: 'episode',
+        at: 48,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'eddison-tollett',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+      {
+        owner: 'ghost-direwolf',
+        unit: 'episode',
+        at: 47,
+        person: 'samwell-tarly',
+        other: 261,
+      },
+      {
+        owner: 'ghost-direwolf',
+        unit: 'episode',
+        at: 50,
+        person: 'jon-snow',
+        other: 341,
+      },
+    ] as const)(
+      'keeps $owner’s $unit $at card for $person out of the other medium at $other',
+      ({ owner, unit, at, other, person }) => {
+        const otherMark = unit === 'episode' ? ch(other) : ep(other)
+        const card = wordsOf([owner, person], markIn(unit, at), locale)
+
+        expect(card).toBeDefined()
+        expect(wordsOf([owner, person], otherMark, locale)?.summary).not.toBe(
+          card?.summary,
+        )
+      },
+    )
+
+    it('tells a book reader at 271 nothing A Dance with Dragons tells', () => {
+      const bookOwners = [
+        'jon-snow',
+        'samwell-tarly',
+        'aemon',
+        'gilly',
+        'melisandre',
+        'mance-rayder',
+        'stannis-baratheon',
+        'alliser-thorne',
+        'tormund',
+        'davos-seaworth',
+      ]
+
+      for (const owner of bookOwners) {
+        const cards = projected(owner, ch(271), locale)
+
+        for (const { summary } of cards) {
+          expect(summary).not.toMatch(danceWords[locale])
+        }
+      }
+
+      expect(people('jon-snow', ch(271))).not.toContain('olly')
+    })
+
+    it('makes Jon Lord Commander at the choosing, not before', () => {
+      const commander = locale === 'it' ? 'Lord Comandante' : 'Lord Commander'
+
+      expect(typeOf('aemon', 'jon-snow', ep(41))).not.toBe(commander)
+      expect(typeOf('aemon', 'jon-snow', ep(42))).toBe(commander)
+      expect(typeOf('alliser-thorne', 'jon-snow', ep(42))).toBe(
+        locale === 'it' ? 'Rivale' : 'Rival',
+      )
+      expect(typeOf('alliser-thorne', 'jon-snow', ep(43))).toBe(commander)
+      expect(typeOf('samwell-tarly', 'jon-snow', ch(231))).toBe(commander)
+    })
+
+    it('names Alliser First Ranger at 43 and a mutineer at 50', () => {
+      expect(typeOf('jon-snow', 'alliser-thorne', ep(42))).toBe(
+        locale === 'it' ? 'Rivale' : 'Rival',
+      )
+      expect(typeOf('jon-snow', 'alliser-thorne', ep(43))).toBe(
+        locale === 'it' ? 'Primo Ranger' : 'First Ranger',
+      )
+      expect(typeOf('jon-snow', 'alliser-thorne', ep(50))).toBe(
+        locale === 'it' ? 'Ammutinato' : 'Mutineer',
+      )
+    })
+
+    it('calls Davos the Hand of the King in the show', () => {
+      const hand =
+        locale === 'it' ? 'Primo Cavaliere del re' : 'Hand of the King'
+
+      expect(typeOf('jon-snow', 'davos-seaworth', ep(43))).toBe(hand)
+      expect(typeOf('stannis-baratheon', 'davos-seaworth', ep(45))).toBe(hand)
+    })
+
+    it('makes Sam and Gilly lovers at 47 in the show and 261 in the books', () => {
+      const lover = locale === 'it' ? 'Amante' : 'Lover'
+
+      expect(typeOf('gilly', 'samwell-tarly', ep(46))).not.toBe(lover)
+      expect(typeOf('gilly', 'samwell-tarly', ep(47))).toBe(lover)
+      expect(typeOf('samwell-tarly', 'gilly', ch(260))).not.toBe(lover)
+      expect(typeOf('samwell-tarly', 'gilly', ch(261))).toBe(lover)
+    })
+
+    it('gives the Citadel’s names at 271', () => {
+      expect(typeOf('samwell-tarly', 'alleras', ch(271))).toBe(
+        locale === 'it' ? 'Accolito' : 'Acolyte',
+      )
+      expect(typeOf('samwell-tarly', 'marwyn', ch(271))).toBe(
+        locale === 'it' ? 'Arcimaestro' : 'Archmaester',
+      )
+      expect(typeOf('aemon', 'daenerys-targaryen', ep(45))).toBe(
+        locale === 'it' ? 'Pronipote' : 'Great-niece',
+      )
+    })
+  },
+)
+
+// Braavos (#1860), stage 5: Arya at the House of Black and White through
+// season 5 (episodes 41–50) and A Feast for Crows (chapters 226–271). The
+// two media tell different stories, so almost every snapshot is one
+// medium's. Every row is pinned by hand, each checked one number before
+// and at its pin.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 Braavos revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const labelOf = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.type
+    const blindWords = { en: /\b(?:blind|sight)\b/u, it: /(?:cieca|vista)/u }
+
+    it.each([
+      { owner: 'arya-stark', unit: 'episode', at: 49, person: 'meryn-trant' },
+      { owner: 'arya-stark', unit: 'episode', at: 49, person: 'brusco' },
+      { owner: 'arya-stark', unit: 'episode', at: 50, person: 'syrio-forel' },
+      { owner: 'meryn-trant', unit: 'episode', at: 44, person: 'mace-tyrell' },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 44,
+        person: 'cersei-lannister',
+      },
+      { owner: 'brusco', unit: 'episode', at: 49, person: 'arya-stark' },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 232,
+        person: 'ternesio-terys',
+      },
+      { owner: 'arya-stark', unit: 'chapter', at: 232, person: 'syrio-forel' },
+      { owner: 'arya-stark', unit: 'chapter', at: 248, person: 'waif' },
+      { owner: 'arya-stark', unit: 'chapter', at: 260, person: 'dareon' },
+      { owner: 'arya-stark', unit: 'chapter', at: 260, person: 'brusco' },
+      {
+        owner: 'ternesio-terys',
+        unit: 'chapter',
+        at: 232,
+        person: 'arya-stark',
+      },
+      { owner: 'waif', unit: 'chapter', at: 248, person: 'arya-stark' },
+      { owner: 'brusco', unit: 'chapter', at: 260, person: 'arya-stark' },
+    ] as const)(
+      'opens $owner’s $unit $at snapshot with $person',
+      ({ owner, unit, at, person }) => {
+        expect(people(owner, markIn(unit, at - 1))).not.toContain(person)
+        expect(people(owner, markIn(unit, at))).toContain(person)
+      },
+    )
+
+    it.each([
+      { owner: 'arya-stark', unit: 'episode', at: 42, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 43, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 46, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 48, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 49, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 50, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'episode', at: 50, person: 'meryn-trant' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 42, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 43, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 46, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 48, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 49, person: 'arya-stark' },
+      { owner: 'jaqen-hghar', unit: 'episode', at: 50, person: 'arya-stark' },
+      { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'arya-stark' },
+      { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'syrio-forel' },
+      { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'mace-tyrell' },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
+      { owner: 'arya-stark', unit: 'chapter', at: 232, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'chapter', at: 248, person: 'jaqen-hghar' },
+      { owner: 'arya-stark', unit: 'chapter', at: 260, person: 'waif' },
+      { owner: 'waif', unit: 'chapter', at: 260, person: 'arya-stark' },
+    ] as const)(
+      'rewords $owner’s card in its $unit $at snapshot for $person',
+      ({ owner, unit, at, person }) => {
+        const card = said(owner, person, markIn(unit, at))
+
+        expect(card).toBeDefined()
+        expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
+      },
+    )
+
+    it('tells Cersei’s errand for Meryn in the past once he dies at 50', () => {
+      const sent = { en: /\bsent\b/u, it: /aveva mandato/u }[locale]
+
+      expect(said('meryn-trant', 'cersei-lannister', ep(44))).not.toMatch(sent)
+      expect(said('meryn-trant', 'cersei-lannister', ep(50))).toMatch(sent)
+    })
+
+    // The exact label each new card carries, in both locales.
+    it.each([
+      {
+        owner: 'arya-stark',
+        person: 'jaqen-hghar',
+        mark: ep(42),
+        en: 'Man who takes her in',
+        it: 'Uomo che la accoglie',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'jaqen-hghar',
+        mark: ep(50),
+        en: 'Teacher in the temple',
+        it: 'Maestro del tempio',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'meryn-trant',
+        mark: ep(49),
+        en: 'Name on her list',
+        it: 'Nome nella lista',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'meryn-trant',
+        mark: ep(50),
+        en: 'Man she kills',
+        it: 'Uomo che uccide',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'brusco',
+        mark: ep(49),
+        en: 'Doorman',
+        it: 'Buttafuori',
+      },
+      {
+        owner: 'jaqen-hghar',
+        person: 'arya-stark',
+        mark: ep(42),
+        en: 'Girl he takes in',
+        it: 'Ragazza che accoglie',
+      },
+      {
+        owner: 'jaqen-hghar',
+        person: 'arya-stark',
+        mark: ep(50),
+        en: 'Pupil',
+        it: 'Allieva',
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'mace-tyrell',
+        mark: ep(44),
+        en: 'Lord he guards',
+        it: 'Lord che scorta',
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'mace-tyrell',
+        mark: ep(50),
+        en: 'Lord he guarded',
+        it: 'Lord che scortava',
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'cersei-lannister',
+        mark: ep(50),
+        en: 'Queen mother',
+        it: 'Regina madre',
+      },
+      {
+        owner: 'meryn-trant',
+        person: 'arya-stark',
+        mark: ep(50),
+        en: 'Girl who kills him',
+        it: 'Ragazza che lo uccide',
+      },
+      {
+        owner: 'brusco',
+        person: 'arya-stark',
+        mark: ep(49),
+        en: 'Shellfish seller',
+        it: 'Venditrice di molluschi',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'ternesio-terys',
+        mark: ch(232),
+        en: 'Captain',
+        it: 'Capitano',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'jaqen-hghar',
+        mark: ch(271),
+        en: 'Helper',
+        it: 'Alleato',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'waif',
+        mark: ch(248),
+        en: 'Teacher',
+        it: 'Maestra',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'dareon',
+        mark: ch(260),
+        en: 'Deserter she kills',
+        it: 'Disertore che uccide',
+      },
+      {
+        owner: 'arya-stark',
+        person: 'brusco',
+        mark: ch(260),
+        en: 'Employer',
+        it: 'Datore di lavoro',
+      },
+      {
+        owner: 'ternesio-terys',
+        person: 'arya-stark',
+        mark: ch(232),
+        en: 'Passenger',
+        it: 'Passeggera',
+      },
+      {
+        owner: 'waif',
+        person: 'arya-stark',
+        mark: ch(260),
+        en: 'Pupil',
+        it: 'Allieva',
+      },
+      {
+        owner: 'brusco',
+        person: 'arya-stark',
+        mark: ch(260),
+        en: 'Girl he takes in',
+        it: 'Ragazza che accoglie',
+      },
+    ])('labels $owner’s card for $person as $en', (row) => {
+      expect(labelOf(row.owner, row.person, row.mark)).toBe(row[locale])
+    })
+
+    it('opens the waif, Ternesio and Brusco at their gates alone', () => {
+      expect(projected('waif', ch(247), locale)).toStrictEqual([])
+      expect(projected('ternesio-terys', ch(231), locale)).toStrictEqual([])
+      expect(projected('brusco', ch(259), locale)).toStrictEqual([])
+      expect(projected('brusco', ep(48), locale)).toStrictEqual([])
+
+      for (const owner of ['waif', 'ternesio-terys']) {
+        expect(
+          projected(owner, ep(archive.series.episodeCeiling), locale),
+        ).toStrictEqual([])
+      }
+    })
+
+    it('blinds Arya at 50 in the show and 260 in the books, and keeps her blind at 271', () => {
+      expect(said('arya-stark', 'jaqen-hghar', ep(49))).not.toMatch(
+        blindWords[locale],
+      )
+      expect(said('arya-stark', 'jaqen-hghar', ep(50))).toMatch(
+        blindWords[locale],
+      )
+      expect(said('jaqen-hghar', 'arya-stark', ep(50))).toMatch(
+        blindWords[locale],
+      )
+
+      for (const [owner, person] of [
+        ['arya-stark', 'waif'],
+        ['waif', 'arya-stark'],
+      ] as const) {
+        expect(said(owner, person, ch(259)) ?? '').not.toMatch(
+          blindWords[locale],
+        )
+
+        for (const chapter of [260, 271]) {
+          expect(said(owner, person, ch(chapter))).toMatch(blindWords[locale])
+        }
+      }
+    })
+
+    it('keeps the cards Meryn died with in the show', () => {
+      expect(
+        projected('meryn-trant', ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual(projected('meryn-trant', ep(50), locale))
+    })
+
+    // The books' Meryn stays at court, and the books' Arya kills Dareon
+    // instead: neither medium tells the other's death.
+    it('keeps Meryn’s Braavos to the show and Dareon’s death to the books', () => {
+      expect(projected('meryn-trant', ch(271), locale)).toStrictEqual(
+        projected('meryn-trant', ch(225), locale),
+      )
+      expect(people('arya-stark', ch(271))).not.toContain('meryn-trant')
+      expect(people('arya-stark', ep(50))).not.toContain('dareon')
+      expect(people('arya-stark', ch(271))).toContain('dareon')
+    })
+
+    // The books' priest at the temple is not Jaqen: his book page keeps
+    // its last stage-4 selection.
+    it('leaves Jaqen’s book page as stage 4 left it', () => {
+      expect(projected('jaqen-hghar', ch(271), locale)).toStrictEqual(
+        projected('jaqen-hghar', ch(225), locale),
+      )
+    })
+
+    // Arya's names: Lanna in the show from 48, Cat in the books at 260.
+    it('names Lanna on show cards from 48 and Cat on book cards from 260', () => {
+      expect(said('arya-stark', 'jaqen-hghar', ep(46))).not.toMatch(/Lanna/u)
+      expect(said('arya-stark', 'jaqen-hghar', ep(48))).toMatch(/Lanna/u)
+      expect(said('brusco', 'arya-stark', ch(260))).toMatch(/\bCat\b/u)
+
+      const before = [
+        ...projected('arya-stark', ch(259), locale),
+        ...projected('waif', ch(259), locale),
+      ]
+
+      for (const { summary } of before) {
+        expect(summary).not.toMatch(/\bCat\b/u)
+      }
+    })
+
+    // A one-medium card read at its snapshot's own ordering number in the
+    // other medium, inside the window before that medium's next snapshot:
+    // a reader there sees no card for the person, or other words.
+    it.each([
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 42,
+        person: 'jaqen-hghar',
+        other: 232,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 43,
+        person: 'jaqen-hghar',
+        other: 248,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 46,
+        person: 'jaqen-hghar',
+        other: 260,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 48,
+        person: 'jaqen-hghar',
+        other: 260,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 49,
+        person: 'meryn-trant',
+        other: 336,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 49,
+        person: 'brusco',
+        other: 336,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 49,
+        person: 'jaqen-hghar',
+        other: 336,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'meryn-trant',
+        other: 260,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'jaqen-hghar',
+        other: 260,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'episode',
+        at: 50,
+        person: 'syrio-forel',
+        other: 260,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 42,
+        person: 'arya-stark',
+        other: 232,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 43,
+        person: 'arya-stark',
+        other: 248,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 46,
+        person: 'arya-stark',
+        other: 260,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 48,
+        person: 'arya-stark',
+        other: 260,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 49,
+        person: 'arya-stark',
+        other: 336,
+      },
+      {
+        owner: 'jaqen-hghar',
+        unit: 'episode',
+        at: 50,
+        person: 'arya-stark',
+        other: 260,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 44,
+        person: 'mace-tyrell',
+        other: 344,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 44,
+        person: 'cersei-lannister',
+        other: 344,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 50,
+        person: 'arya-stark',
+        other: 344,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 50,
+        person: 'syrio-forel',
+        other: 344,
+      },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 50,
+        person: 'mace-tyrell',
+        other: 344,
+      },
+      {
+        owner: 'brusco',
+        unit: 'episode',
+        at: 49,
+        person: 'arya-stark',
+        other: 336,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 232,
+        person: 'ternesio-terys',
+        other: 42,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 232,
+        person: 'jaqen-hghar',
+        other: 42,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 232,
+        person: 'syrio-forel',
+        other: 42,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 248,
+        person: 'waif',
+        other: 43,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 248,
+        person: 'jaqen-hghar',
+        other: 43,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 260,
+        person: 'dareon',
+        other: 50,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 260,
+        person: 'brusco',
+        other: 50,
+      },
+      {
+        owner: 'arya-stark',
+        unit: 'chapter',
+        at: 260,
+        person: 'waif',
+        other: 50,
+      },
+      {
+        owner: 'brusco',
+        unit: 'chapter',
+        at: 260,
+        person: 'arya-stark',
+        other: 49,
+      },
+    ] as const)(
+      'keeps $owner’s $unit $at card for $person out of the other medium at $other',
+      ({ owner, unit, at, other, person }) => {
+        const otherMark = unit === 'episode' ? ch(other) : ep(other)
+        const card = wordsOf([owner, person], markIn(unit, at), locale)
+
+        expect(card).toBeDefined()
+        expect(wordsOf([owner, person], otherMark, locale)?.summary).not.toBe(
+          card?.summary,
+        )
+      },
+    )
+  },
+)
+
+// Stage 5, Tyrion and Varys's road (#1864): every snapshot is the show's
+// (episodes 41-50), ordered at a chapter of A Dance with Dragons past the
+// stage. A Feast for Crows has no Tyrion, Varys or Jorah scene, so a book
+// reader keeps the three pages as stage 4 left them.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 road revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const typeOf = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.type
+    const deathWords = {
+      en: /\b(?:died|dies|dead|killed)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|uccis[aoie])/u,
+    }
+    const roadWords = {
+      en: /\b(?:Volantis|Long Bridge|Valyria|stone men|greyscale|slavers?|crate)\b/u,
+      it: /(?:Volantis|Ponte Lungo|Valyria|uomini di pietra|morbo grigio|schiavist|cassa)/u,
+    }
+    const roadOwners = ['tyrion-lannister', 'varys', 'jorah-mormont']
+
+    it.each([
+      { owner: 'tyrion-lannister', at: 41, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 43, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 49, person: 'missandei' },
+      { owner: 'tyrion-lannister', at: 49, person: 'daario-naharis' },
+      { owner: 'tyrion-lannister', at: 50, person: 'grey-worm' },
+      { owner: 'jorah-mormont', at: 43, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 46, person: 'jeor-mormont' },
+      { owner: 'jorah-mormont', at: 50, person: 'grey-worm' },
+      { owner: 'varys', at: 41, person: 'illyrio-mopatis' },
+      { owner: 'varys', at: 41, person: 'daenerys-targaryen' },
+    ] as const)(
+      'opens $owner’s episode $at snapshot with $person',
+      ({ owner, at, person }) => {
+        expect(people(owner, ep(at - 1))).not.toContain(person)
+        expect(people(owner, ep(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      { owner: 'tyrion-lannister', at: 41, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 42, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 42, person: 'cersei-lannister' },
+      { owner: 'tyrion-lannister', at: 43, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 44, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 45, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 46, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 46, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 47, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 47, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 48, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 48, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 48, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 49, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 49, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 50, person: 'varys' },
+      { owner: 'tyrion-lannister', at: 50, person: 'daenerys-targaryen' },
+      { owner: 'tyrion-lannister', at: 50, person: 'jorah-mormont' },
+      { owner: 'tyrion-lannister', at: 50, person: 'daario-naharis' },
+      { owner: 'jorah-mormont', at: 44, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 44, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 44, person: 'barristan-selmy' },
+      { owner: 'jorah-mormont', at: 45, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 46, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 46, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 47, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 47, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 48, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 48, person: 'tyrion-lannister' },
+      { owner: 'jorah-mormont', at: 49, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 49, person: 'daario-naharis' },
+      { owner: 'jorah-mormont', at: 50, person: 'daario-naharis' },
+      { owner: 'jorah-mormont', at: 50, person: 'daenerys-targaryen' },
+      { owner: 'jorah-mormont', at: 50, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 41, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 42, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 43, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 50, person: 'tyrion-lannister' },
+      { owner: 'varys', at: 50, person: 'daenerys-targaryen' },
+    ] as const)(
+      'rewords $owner’s card in its episode $at snapshot for $person',
+      ({ owner, at, person }) => {
+        const card = said(owner, person, ep(at))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ep(at - 1))).toBeDefined()
+        expect(card).not.toBe(said(owner, person, ep(at - 1)))
+      },
+    )
+
+    // A show card read at its snapshot's ordering chapter: a book reader
+    // there sees no card for the person, or other words.
+    it.each([
+      { owner: 'tyrion-lannister', at: 41, person: 'varys', other: 273 },
+      {
+        owner: 'tyrion-lannister',
+        at: 41,
+        person: 'daenerys-targaryen',
+        other: 273,
+      },
+      { owner: 'tyrion-lannister', at: 42, person: 'varys', other: 277 },
+      {
+        owner: 'tyrion-lannister',
+        at: 42,
+        person: 'cersei-lannister',
+        other: 277,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 43,
+        person: 'jorah-mormont',
+        other: 294,
+      },
+      { owner: 'tyrion-lannister', at: 43, person: 'varys', other: 294 },
+      {
+        owner: 'tyrion-lannister',
+        at: 44,
+        person: 'jorah-mormont',
+        other: 299,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 45,
+        person: 'jorah-mormont',
+        other: 305,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 46,
+        person: 'jorah-mormont',
+        other: 312,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 46,
+        person: 'daenerys-targaryen',
+        other: 312,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 47,
+        person: 'daenerys-targaryen',
+        other: 319,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 47,
+        person: 'jorah-mormont',
+        other: 319,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 48,
+        person: 'daenerys-targaryen',
+        other: 338,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 48,
+        person: 'jorah-mormont',
+        other: 338,
+      },
+      { owner: 'tyrion-lannister', at: 48, person: 'varys', other: 338 },
+      {
+        owner: 'tyrion-lannister',
+        at: 49,
+        person: 'daenerys-targaryen',
+        other: 329,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 49,
+        person: 'jorah-mormont',
+        other: 329,
+      },
+      { owner: 'tyrion-lannister', at: 49, person: 'missandei', other: 329 },
+      {
+        owner: 'tyrion-lannister',
+        at: 49,
+        person: 'daario-naharis',
+        other: 329,
+      },
+      { owner: 'tyrion-lannister', at: 50, person: 'varys', other: 327 },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'daenerys-targaryen',
+        other: 327,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'jorah-mormont',
+        other: 327,
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'daario-naharis',
+        other: 327,
+      },
+      { owner: 'tyrion-lannister', at: 50, person: 'grey-worm', other: 327 },
+      {
+        owner: 'jorah-mormont',
+        at: 43,
+        person: 'tyrion-lannister',
+        other: 294,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 44,
+        person: 'tyrion-lannister',
+        other: 299,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 44,
+        person: 'daenerys-targaryen',
+        other: 299,
+      },
+      { owner: 'jorah-mormont', at: 44, person: 'barristan-selmy', other: 299 },
+      {
+        owner: 'jorah-mormont',
+        at: 45,
+        person: 'tyrion-lannister',
+        other: 305,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 46,
+        person: 'tyrion-lannister',
+        other: 312,
+      },
+      { owner: 'jorah-mormont', at: 46, person: 'jeor-mormont', other: 312 },
+      {
+        owner: 'jorah-mormont',
+        at: 46,
+        person: 'daenerys-targaryen',
+        other: 312,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 47,
+        person: 'daenerys-targaryen',
+        other: 319,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 47,
+        person: 'tyrion-lannister',
+        other: 319,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 48,
+        person: 'daenerys-targaryen',
+        other: 338,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 48,
+        person: 'tyrion-lannister',
+        other: 338,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 49,
+        person: 'daenerys-targaryen',
+        other: 329,
+      },
+      { owner: 'jorah-mormont', at: 49, person: 'daario-naharis', other: 329 },
+      { owner: 'jorah-mormont', at: 50, person: 'daario-naharis', other: 327 },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'daenerys-targaryen',
+        other: 327,
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'tyrion-lannister',
+        other: 327,
+      },
+      { owner: 'jorah-mormont', at: 50, person: 'grey-worm', other: 327 },
+      { owner: 'varys', at: 41, person: 'tyrion-lannister', other: 273 },
+      { owner: 'varys', at: 41, person: 'illyrio-mopatis', other: 273 },
+      { owner: 'varys', at: 41, person: 'daenerys-targaryen', other: 273 },
+      { owner: 'varys', at: 42, person: 'tyrion-lannister', other: 277 },
+      { owner: 'varys', at: 43, person: 'tyrion-lannister', other: 299 },
+      { owner: 'varys', at: 50, person: 'tyrion-lannister', other: 327 },
+      { owner: 'varys', at: 50, person: 'daenerys-targaryen', other: 327 },
+    ] as const)(
+      'keeps $owner’s episode $at card for $person from a book reader at $other',
+      ({ owner, at, person, other }) => {
+        const card = said(owner, person, ep(at))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ch(other))).not.toBe(card)
+      },
+    )
+
+    it.each([
+      {
+        owner: 'tyrion-lannister',
+        at: 41,
+        person: 'varys',
+        en: 'Ally',
+        it: 'Alleato',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 41,
+        person: 'daenerys-targaryen',
+        en: 'Targaryen queen',
+        it: 'Regina Targaryen',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 43,
+        person: 'jorah-mormont',
+        en: 'Captor',
+        it: 'Rapitore',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 46,
+        person: 'jorah-mormont',
+        en: 'Captor',
+        it: 'Rapitore',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 47,
+        person: 'jorah-mormont',
+        en: 'Fellow slave',
+        it: 'Compagno di schiavitù',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 47,
+        person: 'daenerys-targaryen',
+        en: 'Queen',
+        it: 'Regina',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 48,
+        person: 'daenerys-targaryen',
+        en: 'Queen he advises',
+        it: 'Regina di cui è consigliere',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 48,
+        person: 'jorah-mormont',
+        en: 'Banished knight',
+        it: 'Cavaliere bandito',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 49,
+        person: 'missandei',
+        en: 'Interpreter',
+        it: 'Interprete',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'daario-naharis',
+        en: 'Sellsword captain',
+        it: 'Capitano mercenario',
+      },
+      {
+        owner: 'tyrion-lannister',
+        at: 50,
+        person: 'grey-worm',
+        en: 'Unsullied commander',
+        it: 'Comandante degli Immacolati',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 43,
+        person: 'tyrion-lannister',
+        en: 'Captive',
+        it: 'Prigioniero',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 44,
+        person: 'barristan-selmy',
+        en: 'Accuser',
+        it: 'Accusatore',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 46,
+        person: 'jeor-mormont',
+        en: 'Father',
+        it: 'Padre',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 47,
+        person: 'tyrion-lannister',
+        en: 'Fellow slave',
+        it: 'Compagno di schiavitù',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 48,
+        person: 'tyrion-lannister',
+        en: 'Queen’s adviser',
+        it: 'Consigliere della regina',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'daenerys-targaryen',
+        en: 'Queen who banished him',
+        it: 'Regina che lo ha bandito',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'daario-naharis',
+        en: 'Companion',
+        it: 'Compagno di viaggio',
+      },
+      {
+        owner: 'jorah-mormont',
+        at: 50,
+        person: 'grey-worm',
+        en: 'Pupil',
+        it: 'Allievo',
+      },
+      {
+        owner: 'varys',
+        at: 41,
+        person: 'tyrion-lannister',
+        en: 'Fugitive',
+        it: 'Fuggiasco',
+      },
+      {
+        owner: 'varys',
+        at: 41,
+        person: 'illyrio-mopatis',
+        en: 'Fellow conspirator',
+        it: 'Complice',
+      },
+      {
+        owner: 'varys',
+        at: 41,
+        person: 'daenerys-targaryen',
+        en: 'Targaryen queen',
+        it: 'Regina Targaryen',
+      },
+      {
+        owner: 'varys',
+        at: 50,
+        person: 'tyrion-lannister',
+        en: 'Queen’s adviser',
+        it: 'Consigliere della regina',
+      },
+    ] as const)(
+      'labels $owner’s card for $person at $at',
+      ({ owner, at, person, en, it: italian }) => {
+        expect(typeOf(owner, person, ep(at))).toBe(
+          locale === 'it' ? italian : en,
+        )
+      },
+    )
+
+    // Barristan dies in "Sons of the Harpy" (44): Jorah's card on him tells
+    // it from then on, in the past tense, and never before.
+    it('tells Barristan’s death on Jorah’s card from 44, in the past', () => {
+      expect(said('jorah-mormont', 'barristan-selmy', ep(43))).not.toMatch(
+        deathWords[locale],
+      )
+
+      for (const at of [44, 45, 46, 47, 48, 49]) {
+        const card = said('jorah-mormont', 'barristan-selmy', ep(at))
+
+        expect(card).toMatch(deathWords[locale])
+        expect(card).toMatch(
+          locale === 'it' ? /Barristan è morto/u : /Barristan died/u,
+        )
+      }
+    })
+
+    it('ends Jorah’s card on Daenerys past the banishment of 38 from 44', () => {
+      const banished = said('jorah-mormont', 'daenerys-targaryen', ep(38))
+
+      expect(said('jorah-mormont', 'daenerys-targaryen', ep(43))).toBe(banished)
+
+      for (const at of [44, 46, 47, 48, 49, 50]) {
+        expect(said('jorah-mormont', 'daenerys-targaryen', ep(at))).not.toBe(
+          banished,
+        )
+      }
+    })
+
+    it('tells Jeor’s death on Jorah’s page at 46, not before', () => {
+      expect(people('jorah-mormont', ep(45))).not.toContain('jeor-mormont')
+      expect(said('jorah-mormont', 'jeor-mormont', ep(46))).toMatch(
+        deathWords[locale],
+      )
+    })
+
+    it('hides Jorah’s greyscale until 45', () => {
+      const greyscale = locale === 'it' ? /morbo grigio/u : /greyscale/u
+
+      expect(said('jorah-mormont', 'tyrion-lannister', ep(44))).not.toMatch(
+        greyscale,
+      )
+      expect(said('jorah-mormont', 'tyrion-lannister', ep(45))).toMatch(
+        greyscale,
+      )
+      expect(said('jorah-mormont', 'daenerys-targaryen', ep(48))).toMatch(
+        greyscale,
+      )
+    })
+
+    it('takes Tyrion captive at 43, sells him at 47 and makes him an adviser at 48', () => {
+      expect(
+        typeOf('tyrion-lannister', 'jorah-mormont', ep(42)),
+      ).toBeUndefined()
+      expect(typeOf('jorah-mormont', 'tyrion-lannister', ep(46))).toBe(
+        locale === 'it' ? 'Prigioniero' : 'Captive',
+      )
+      expect(typeOf('tyrion-lannister', 'daenerys-targaryen', ep(47))).toBe(
+        locale === 'it' ? 'Regina' : 'Queen',
+      )
+      expect(typeOf('varys', 'tyrion-lannister', ep(49))).toBe(
+        locale === 'it' ? 'Fuggiasco' : 'Fugitive',
+      )
+    })
+
+    it('brings Varys to Meereen at 50, not before', () => {
+      const meereen = /Meereen/u
+
+      expect(said('tyrion-lannister', 'varys', ep(49))).not.toMatch(meereen)
+      expect(said('tyrion-lannister', 'varys', ep(50))).toMatch(meereen)
+      expect(said('varys', 'tyrion-lannister', ep(49))).toMatch(/Volantis/u)
+      expect(said('varys', 'tyrion-lannister', ep(50))).toMatch(meereen)
+    })
+
+    it('sends Jorah out with Daario at 50, not before', () => {
+      const leaves = locale === 'it' ? /\bpart(?:e|ono)\b/u : /\brides? out\b/u
+
+      for (const [owner, person] of [
+        ['tyrion-lannister', 'jorah-mormont'],
+        ['tyrion-lannister', 'daario-naharis'],
+        ['jorah-mormont', 'daario-naharis'],
+        ['jorah-mormont', 'daenerys-targaryen'],
+      ] as const) {
+        expect(said(owner, person, ep(50))).toMatch(leaves)
+        expect(said(owner, person, ep(49)) ?? '').not.toMatch(leaves)
+      }
+    })
+
+    // Hizdahr dies at 49: no road card names him, so none keeps him alive.
+    it('names Hizdahr on no road card', () => {
+      for (const owner of roadOwners) {
+        for (const at of [47, 48, 49, 50]) {
+          const cards = projected(owner, ep(at), locale)
+
+          for (const { summary } of cards) {
+            expect(summary).not.toMatch(/Hizdahr/u)
+          }
+        }
+      }
+    })
+
+    it('flies Daenerys off on Drogon at 49 on Tyrion’s and Jorah’s pages', () => {
+      for (const owner of ['tyrion-lannister', 'jorah-mormont']) {
+        expect(said(owner, 'daenerys-targaryen', ep(48))).not.toMatch(/Drogon/u)
+        expect(said(owner, 'daenerys-targaryen', ep(49))).toMatch(/Drogon/u)
+        expect(said(owner, 'daenerys-targaryen', ep(50))).toMatch(/Drogon/u)
+      }
+    })
+
+    // A Feast for Crows tells no scene of the three, and their book pins of
+    // the road are A Dance with Dragons' (272 on): a book reader keeps stage
+    // 4's pages through the stage and past it.
+    it.each(roadOwners)('keeps %s’s book page as stage 4 left it', (owner) => {
+      const stage4 = projected(owner, ch(225), locale)
+
+      for (const at of [
+        226,
+        229,
+        243,
+        271,
+        272,
+        273,
+        277,
+        294,
+        299,
+        305,
+        312,
+        319,
+        327,
+        329,
+        338,
+        archive.series.chapterCeiling,
+      ]) {
+        expect(projected(owner, ch(at), locale)).toStrictEqual(stage4)
+      }
+      const cards = projected(owner, ch(271), locale)
+
+      for (const { summary } of cards) {
+        expect(summary).not.toMatch(roadWords[locale])
+      }
+    })
+
+    it('keeps the books’ Barristan alive on Jorah’s page at 271', () => {
+      expect(
+        said('jorah-mormont', 'barristan-selmy', ch(271)) ?? '',
+      ).not.toMatch(deathWords[locale])
+    })
+
+    // Illyrio has no stage-5 scene: Varys names him in Pentos at 41, and
+    // A Feast for Crows does not show him.
+    it('gives Illyrio no stage-5 snapshot', () => {
+      expect(projected('illyrio-mopatis', ep(50), locale)).toStrictEqual(
+        projected('illyrio-mopatis', ep(40), locale),
+      )
+      expect(projected('illyrio-mopatis', ch(271), locale)).toStrictEqual(
+        projected('illyrio-mopatis', ch(225), locale),
+      )
+    })
+  },
+)
+
+// Stage 5, Meereen (#1863): every snapshot is the show's (episodes 41-50),
+// ordered at a chapter of A Dance with Dragons past the stage, so a book
+// reader at 271 or past it sees the group as stage 4 left it.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 Meereen revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const typeOf = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.type
+    const deathWords = {
+      en: /\b(?:died|dies|dead|killed|kill)\b/u,
+      it: /(?:mort[aoie]|muor[ei]|uccis[aoie]|uccid)/u,
+    }
+    const meereenWords = {
+      en: /\b(?:Hizdahr|Harpy|great pit|lesser pits?|Tyrion)\b/u,
+      it: /(?:Hizdahr|Arpia|grande fossa|fosse minori|Tyrion)/u,
+    }
+
+    it('tells Hizdahr’s scenes in the past once he dies at 49', () => {
+      const offers = { en: /offers his condolences/u, it: /porge le sue/u }[
+        locale
+      ]
+      const offered = { en: /offered his condolences/u, it: /aveva porto/u }[
+        locale
+      ]
+      const sets = { en: /sets one of the men/u, it: /dà fuoco/u }[locale]
+      const set = { en: /set one of the men/u, it: /aveva dato fuoco/u }[locale]
+
+      expect(said('hizdahr-zo-loraq', 'barristan-selmy', ep(48))).toMatch(
+        offers,
+      )
+      expect(said('hizdahr-zo-loraq', 'barristan-selmy', ep(49))).toMatch(
+        offered,
+      )
+      expect(said('hizdahr-zo-loraq', 'rhaegal', ep(48))).toMatch(sets)
+      expect(said('hizdahr-zo-loraq', 'rhaegal', ep(49))).toMatch(set)
+      expect(said('hizdahr-zo-loraq', 'rhaegal', ep(49))).not.toMatch(sets)
+    })
+
+    const meereenOwners = [
+      'daenerys-targaryen',
+      'barristan-selmy',
+      'daario-naharis',
+      'grey-worm',
+      'missandei',
+      'drogon',
+      'rhaegal',
+      'viserion',
+    ]
+
+    it.each([
+      { owner: 'hizdahr-zo-loraq', at: 44, person: 'daenerys-targaryen' },
+      { owner: 'hizdahr-zo-loraq', at: 45, person: 'barristan-selmy' },
+      { owner: 'hizdahr-zo-loraq', at: 45, person: 'rhaegal' },
+      { owner: 'hizdahr-zo-loraq', at: 49, person: 'daario-naharis' },
+      { owner: 'daenerys-targaryen', at: 41, person: 'daario-naharis' },
+      { owner: 'daenerys-targaryen', at: 41, person: 'rhaegal' },
+      { owner: 'daenerys-targaryen', at: 41, person: 'viserion' },
+      { owner: 'daenerys-targaryen', at: 42, person: 'barristan-selmy' },
+      { owner: 'daenerys-targaryen', at: 42, person: 'missandei' },
+      { owner: 'daenerys-targaryen', at: 44, person: 'hizdahr-zo-loraq' },
+      { owner: 'daenerys-targaryen', at: 45, person: 'rhaegal' },
+      { owner: 'daenerys-targaryen', at: 47, person: 'jorah-mormont' },
+      { owner: 'daenerys-targaryen', at: 47, person: 'tyrion-lannister' },
+      { owner: 'daenerys-targaryen', at: 49, person: 'drogon' },
+      { owner: 'barristan-selmy', at: 44, person: 'grey-worm' },
+      { owner: 'daario-naharis', at: 44, person: 'hizdahr-zo-loraq' },
+      { owner: 'daario-naharis', at: 45, person: 'barristan-selmy' },
+      { owner: 'daario-naharis', at: 50, person: 'tyrion-lannister' },
+      { owner: 'grey-worm', at: 44, person: 'barristan-selmy' },
+      { owner: 'grey-worm', at: 50, person: 'tyrion-lannister' },
+      { owner: 'missandei', at: 49, person: 'tyrion-lannister' },
+      { owner: 'drogon', at: 42, person: 'rhaegal' },
+      { owner: 'drogon', at: 42, person: 'viserion' },
+      { owner: 'rhaegal', at: 41, person: 'daenerys-targaryen' },
+      { owner: 'rhaegal', at: 41, person: 'viserion' },
+      { owner: 'rhaegal', at: 41, person: 'drogon' },
+      { owner: 'rhaegal', at: 45, person: 'hizdahr-zo-loraq' },
+      { owner: 'viserion', at: 41, person: 'daenerys-targaryen' },
+      { owner: 'viserion', at: 41, person: 'rhaegal' },
+      { owner: 'viserion', at: 41, person: 'drogon' },
+      { owner: 'viserion', at: 45, person: 'hizdahr-zo-loraq' },
+    ] as const)(
+      'opens $owner’s episode $at snapshot with $person',
+      ({ owner, at, person }) => {
+        expect(people(owner, ep(at - 1))).not.toContain(person)
+        expect(people(owner, ep(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      { owner: 'hizdahr-zo-loraq', at: 45, person: 'daenerys-targaryen' },
+      { owner: 'hizdahr-zo-loraq', at: 47, person: 'daenerys-targaryen' },
+      { owner: 'hizdahr-zo-loraq', at: 49, person: 'daenerys-targaryen' },
+      { owner: 'daenerys-targaryen', at: 41, person: 'grey-worm' },
+      { owner: 'daenerys-targaryen', at: 42, person: 'drogon' },
+      { owner: 'daenerys-targaryen', at: 42, person: 'daario-naharis' },
+      { owner: 'daenerys-targaryen', at: 44, person: 'barristan-selmy' },
+      { owner: 'daenerys-targaryen', at: 44, person: 'grey-worm' },
+      { owner: 'daenerys-targaryen', at: 44, person: 'daario-naharis' },
+      { owner: 'daenerys-targaryen', at: 45, person: 'hizdahr-zo-loraq' },
+      { owner: 'daenerys-targaryen', at: 45, person: 'barristan-selmy' },
+      { owner: 'daenerys-targaryen', at: 45, person: 'missandei' },
+      { owner: 'daenerys-targaryen', at: 45, person: 'daario-naharis' },
+      { owner: 'daenerys-targaryen', at: 47, person: 'hizdahr-zo-loraq' },
+      { owner: 'daenerys-targaryen', at: 47, person: 'daario-naharis' },
+      { owner: 'daenerys-targaryen', at: 48, person: 'tyrion-lannister' },
+      { owner: 'daenerys-targaryen', at: 48, person: 'jorah-mormont' },
+      { owner: 'daenerys-targaryen', at: 49, person: 'hizdahr-zo-loraq' },
+      { owner: 'daenerys-targaryen', at: 49, person: 'jorah-mormont' },
+      { owner: 'daenerys-targaryen', at: 49, person: 'daario-naharis' },
+      { owner: 'daenerys-targaryen', at: 49, person: 'missandei' },
+      { owner: 'daenerys-targaryen', at: 50, person: 'drogon' },
+      { owner: 'barristan-selmy', at: 42, person: 'daenerys-targaryen' },
+      { owner: 'barristan-selmy', at: 44, person: 'daenerys-targaryen' },
+      { owner: 'barristan-selmy', at: 44, person: 'daario-naharis' },
+      { owner: 'daario-naharis', at: 41, person: 'daenerys-targaryen' },
+      { owner: 'daario-naharis', at: 42, person: 'grey-worm' },
+      { owner: 'daario-naharis', at: 44, person: 'daenerys-targaryen' },
+      { owner: 'daario-naharis', at: 45, person: 'daenerys-targaryen' },
+      { owner: 'daario-naharis', at: 45, person: 'hizdahr-zo-loraq' },
+      { owner: 'daario-naharis', at: 47, person: 'daenerys-targaryen' },
+      { owner: 'daario-naharis', at: 47, person: 'hizdahr-zo-loraq' },
+      { owner: 'daario-naharis', at: 49, person: 'daenerys-targaryen' },
+      { owner: 'daario-naharis', at: 49, person: 'hizdahr-zo-loraq' },
+      { owner: 'daario-naharis', at: 49, person: 'jorah-mormont' },
+      { owner: 'daario-naharis', at: 50, person: 'daenerys-targaryen' },
+      { owner: 'daario-naharis', at: 50, person: 'jorah-mormont' },
+      { owner: 'daario-naharis', at: 50, person: 'grey-worm' },
+      { owner: 'grey-worm', at: 41, person: 'daenerys-targaryen' },
+      { owner: 'grey-worm', at: 42, person: 'daario-naharis' },
+      { owner: 'grey-worm', at: 45, person: 'missandei' },
+      { owner: 'grey-worm', at: 45, person: 'barristan-selmy' },
+      { owner: 'grey-worm', at: 50, person: 'daario-naharis' },
+      { owner: 'grey-worm', at: 50, person: 'daenerys-targaryen' },
+      { owner: 'grey-worm', at: 50, person: 'jorah-mormont' },
+      { owner: 'missandei', at: 45, person: 'grey-worm' },
+      { owner: 'missandei', at: 45, person: 'daenerys-targaryen' },
+      { owner: 'missandei', at: 49, person: 'daenerys-targaryen' },
+      { owner: 'missandei', at: 50, person: 'daario-naharis' },
+      { owner: 'missandei', at: 50, person: 'tyrion-lannister' },
+      { owner: 'drogon', at: 42, person: 'daenerys-targaryen' },
+      { owner: 'drogon', at: 49, person: 'daenerys-targaryen' },
+      { owner: 'drogon', at: 50, person: 'daenerys-targaryen' },
+      { owner: 'rhaegal', at: 45, person: 'daenerys-targaryen' },
+      { owner: 'viserion', at: 45, person: 'daenerys-targaryen' },
+    ] as const)(
+      'rewords $owner’s card in its episode $at snapshot for $person',
+      ({ owner, at, person }) => {
+        const card = said(owner, person, ep(at))
+
+        expect(card).toBeDefined()
+        expect(card).not.toBe(said(owner, person, ep(at - 1)))
+      },
+    )
+
+    // A show card read at its snapshot's ordering chapter: a book reader
+    // there sees no card for the person, or other words.
+    it.each([
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 44,
+        person: 'daenerys-targaryen',
+        other: 283,
+      },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 45,
+        person: 'daenerys-targaryen',
+        other: 295,
+      },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 45,
+        person: 'barristan-selmy',
+        other: 295,
+      },
+      { owner: 'hizdahr-zo-loraq', at: 45, person: 'rhaegal', other: 295 },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 47,
+        person: 'daenerys-targaryen',
+        other: 315,
+      },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 49,
+        person: 'daenerys-targaryen',
+        other: 324,
+      },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 49,
+        person: 'daario-naharis',
+        other: 324,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 41,
+        person: 'daario-naharis',
+        other: 274,
+      },
+      { owner: 'daenerys-targaryen', at: 41, person: 'grey-worm', other: 274 },
+      { owner: 'daenerys-targaryen', at: 41, person: 'rhaegal', other: 274 },
+      { owner: 'daenerys-targaryen', at: 41, person: 'viserion', other: 274 },
+      {
+        owner: 'daenerys-targaryen',
+        at: 42,
+        person: 'barristan-selmy',
+        other: 274,
+      },
+      { owner: 'daenerys-targaryen', at: 42, person: 'drogon', other: 274 },
+      {
+        owner: 'daenerys-targaryen',
+        at: 42,
+        person: 'daario-naharis',
+        other: 274,
+      },
+      { owner: 'daenerys-targaryen', at: 42, person: 'missandei', other: 274 },
+      {
+        owner: 'daenerys-targaryen',
+        at: 44,
+        person: 'barristan-selmy',
+        other: 283,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 44,
+        person: 'hizdahr-zo-loraq',
+        other: 283,
+      },
+      { owner: 'daenerys-targaryen', at: 44, person: 'grey-worm', other: 283 },
+      {
+        owner: 'daenerys-targaryen',
+        at: 44,
+        person: 'daario-naharis',
+        other: 283,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 45,
+        person: 'hizdahr-zo-loraq',
+        other: 295,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 45,
+        person: 'barristan-selmy',
+        other: 295,
+      },
+      { owner: 'daenerys-targaryen', at: 45, person: 'missandei', other: 295 },
+      { owner: 'daenerys-targaryen', at: 45, person: 'rhaegal', other: 295 },
+      {
+        owner: 'daenerys-targaryen',
+        at: 45,
+        person: 'daario-naharis',
+        other: 295,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 47,
+        person: 'jorah-mormont',
+        other: 315,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 47,
+        person: 'tyrion-lannister',
+        other: 315,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 47,
+        person: 'hizdahr-zo-loraq',
+        other: 315,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 47,
+        person: 'daario-naharis',
+        other: 315,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 48,
+        person: 'tyrion-lannister',
+        other: 338,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 48,
+        person: 'jorah-mormont',
+        other: 338,
+      },
+      { owner: 'daenerys-targaryen', at: 49, person: 'drogon', other: 324 },
+      {
+        owner: 'daenerys-targaryen',
+        at: 49,
+        person: 'hizdahr-zo-loraq',
+        other: 324,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 49,
+        person: 'jorah-mormont',
+        other: 324,
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 49,
+        person: 'daario-naharis',
+        other: 324,
+      },
+      { owner: 'daenerys-targaryen', at: 49, person: 'missandei', other: 324 },
+      { owner: 'daenerys-targaryen', at: 50, person: 'drogon', other: 343 },
+      {
+        owner: 'barristan-selmy',
+        at: 42,
+        person: 'daenerys-targaryen',
+        other: 274,
+      },
+      {
+        owner: 'barristan-selmy',
+        at: 44,
+        person: 'daenerys-targaryen',
+        other: 283,
+      },
+      { owner: 'barristan-selmy', at: 44, person: 'grey-worm', other: 283 },
+      {
+        owner: 'barristan-selmy',
+        at: 44,
+        person: 'daario-naharis',
+        other: 283,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 41,
+        person: 'daenerys-targaryen',
+        other: 274,
+      },
+      { owner: 'daario-naharis', at: 42, person: 'grey-worm', other: 274 },
+      {
+        owner: 'daario-naharis',
+        at: 44,
+        person: 'daenerys-targaryen',
+        other: 283,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 44,
+        person: 'hizdahr-zo-loraq',
+        other: 283,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 45,
+        person: 'daenerys-targaryen',
+        other: 295,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 45,
+        person: 'barristan-selmy',
+        other: 295,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 45,
+        person: 'hizdahr-zo-loraq',
+        other: 295,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 47,
+        person: 'daenerys-targaryen',
+        other: 315,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 47,
+        person: 'hizdahr-zo-loraq',
+        other: 315,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 49,
+        person: 'daenerys-targaryen',
+        other: 324,
+      },
+      {
+        owner: 'daario-naharis',
+        at: 49,
+        person: 'hizdahr-zo-loraq',
+        other: 324,
+      },
+      { owner: 'daario-naharis', at: 49, person: 'jorah-mormont', other: 324 },
+      {
+        owner: 'daario-naharis',
+        at: 50,
+        person: 'daenerys-targaryen',
+        other: 327,
+      },
+      { owner: 'daario-naharis', at: 50, person: 'jorah-mormont', other: 327 },
+      {
+        owner: 'daario-naharis',
+        at: 50,
+        person: 'tyrion-lannister',
+        other: 327,
+      },
+      { owner: 'daario-naharis', at: 50, person: 'grey-worm', other: 327 },
+      { owner: 'grey-worm', at: 41, person: 'daenerys-targaryen', other: 274 },
+      { owner: 'grey-worm', at: 42, person: 'daario-naharis', other: 274 },
+      { owner: 'grey-worm', at: 44, person: 'barristan-selmy', other: 283 },
+      { owner: 'grey-worm', at: 45, person: 'missandei', other: 295 },
+      { owner: 'grey-worm', at: 45, person: 'barristan-selmy', other: 295 },
+      { owner: 'grey-worm', at: 50, person: 'daario-naharis', other: 327 },
+      { owner: 'grey-worm', at: 50, person: 'tyrion-lannister', other: 327 },
+      { owner: 'grey-worm', at: 50, person: 'daenerys-targaryen', other: 327 },
+      { owner: 'grey-worm', at: 50, person: 'jorah-mormont', other: 327 },
+      { owner: 'missandei', at: 45, person: 'grey-worm', other: 295 },
+      { owner: 'missandei', at: 45, person: 'daenerys-targaryen', other: 295 },
+      { owner: 'missandei', at: 49, person: 'daenerys-targaryen', other: 324 },
+      { owner: 'missandei', at: 49, person: 'tyrion-lannister', other: 324 },
+      { owner: 'missandei', at: 50, person: 'daario-naharis', other: 327 },
+      { owner: 'missandei', at: 50, person: 'tyrion-lannister', other: 327 },
+      { owner: 'drogon', at: 42, person: 'daenerys-targaryen', other: 274 },
+      { owner: 'drogon', at: 42, person: 'rhaegal', other: 274 },
+      { owner: 'drogon', at: 42, person: 'viserion', other: 274 },
+      { owner: 'drogon', at: 49, person: 'daenerys-targaryen', other: 324 },
+      { owner: 'drogon', at: 50, person: 'daenerys-targaryen', other: 343 },
+      { owner: 'rhaegal', at: 41, person: 'daenerys-targaryen', other: 274 },
+      { owner: 'rhaegal', at: 41, person: 'viserion', other: 274 },
+      { owner: 'rhaegal', at: 41, person: 'drogon', other: 274 },
+      { owner: 'rhaegal', at: 45, person: 'daenerys-targaryen', other: 295 },
+      { owner: 'rhaegal', at: 45, person: 'hizdahr-zo-loraq', other: 295 },
+      { owner: 'viserion', at: 41, person: 'daenerys-targaryen', other: 274 },
+      { owner: 'viserion', at: 41, person: 'rhaegal', other: 274 },
+      { owner: 'viserion', at: 41, person: 'drogon', other: 274 },
+      { owner: 'viserion', at: 45, person: 'daenerys-targaryen', other: 295 },
+      { owner: 'viserion', at: 45, person: 'hizdahr-zo-loraq', other: 295 },
+    ] as const)(
+      'keeps $owner’s episode $at card for $person from a book reader at $other',
+      ({ owner, at, person, other }) => {
+        const card = said(owner, person, ep(at))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ch(other))).not.toBe(card)
+      },
+    )
+
+    // Barristan dies in "Sons of the Harpy" (44) and Hizdahr in "The Dance
+    // of Dragons" (49): each told on a card that changes at its episode.
+    it.each([
+      { owner: 'daenerys-targaryen', at: 44, person: 'barristan-selmy' },
+      { owner: 'grey-worm', at: 44, person: 'barristan-selmy' },
+      { owner: 'daario-naharis', at: 45, person: 'barristan-selmy' },
+      { owner: 'hizdahr-zo-loraq', at: 45, person: 'barristan-selmy' },
+      { owner: 'daenerys-targaryen', at: 49, person: 'hizdahr-zo-loraq' },
+      { owner: 'daario-naharis', at: 49, person: 'hizdahr-zo-loraq' },
+    ] as const)(
+      'tells a death on $owner’s card for $person at $at',
+      ({ owner, at, person }) => {
+        const card = said(owner, person, ep(at))
+
+        expect(card).toMatch(deathWords[locale])
+        expect(card).not.toBe(said(owner, person, ep(at - 1)))
+      },
+    )
+
+    it('tells Barristan’s death on his own card for Daenerys at 44, in the past', () => {
+      const card = said('barristan-selmy', 'daenerys-targaryen', ep(44))
+
+      expect(card).toMatch(
+        locale === 'it' ?
+          /^La regina che serviva\./u
+        : /^The queen he served\./u,
+      )
+      expect(card).toMatch(deathWords[locale])
+      expect(said('barristan-selmy', 'daenerys-targaryen', ep(43))).toMatch(
+        locale === 'it' ? /^La regina che serve\./u : /^The queen he serves\./u,
+      )
+    })
+
+    it('tells Hizdahr’s death on his own card for Daenerys at 49, in the past', () => {
+      const card = said('hizdahr-zo-loraq', 'daenerys-targaryen', ep(49))
+
+      expect(card).toMatch(
+        locale === 'it' ?
+          /^La regina che doveva sposare\./u
+        : /^The queen he was to marry\./u,
+      )
+      expect(card).toMatch(deathWords[locale])
+      expect(said('hizdahr-zo-loraq', 'daenerys-targaryen', ep(48))).toMatch(
+        locale === 'it' ?
+          /^La regina che sposerà\./u
+        : /^The queen he is to marry\./u,
+      )
+    })
+
+    it('drops the wedding plan from Daenerys’s card on Hizdahr at 49', () => {
+      expect(said('daenerys-targaryen', 'hizdahr-zo-loraq', ep(48))).toMatch(
+        locale === 'it' ? /che Daenerys sposerà\./u : /she is to marry\./u,
+      )
+      expect(said('daenerys-targaryen', 'hizdahr-zo-loraq', ep(49))).toMatch(
+        locale === 'it' ?
+          /che Daenerys doveva sposare\./u
+        : /she was to marry\./u,
+      )
+      expect(said('daario-naharis', 'hizdahr-zo-loraq', ep(49))).toMatch(
+        locale === 'it' ? /doveva sposare/u : /was to marry/u,
+      )
+    })
+
+    it('keeps the cards Barristan and Hizdahr die with', () => {
+      for (const [owner, at] of [
+        ['barristan-selmy', 44],
+        ['hizdahr-zo-loraq', 49],
+      ] as const) {
+        expect(
+          projected(owner, ep(archive.series.episodeCeiling), locale),
+        ).toStrictEqual(projected(owner, ep(at), locale))
+      }
+    })
+
+    it('leaves Grey Worm wounded, not dead, from 44', () => {
+      const wounded = locale === 'it' ? /ferit[oa]/u : /\bwounded\b/u
+
+      expect(said('daenerys-targaryen', 'grey-worm', ep(44))).toMatch(wounded)
+      expect(said('missandei', 'grey-worm', ep(45))).toMatch(wounded)
+
+      for (const [owner, at] of [
+        ['daenerys-targaryen', 44],
+        ['missandei', 45],
+        ['daario-naharis', 50],
+      ] as const) {
+        expect(said(owner, 'grey-worm', ep(at)) ?? '').not.toMatch(
+          deathWords[locale],
+        )
+      }
+
+      expect(people('daario-naharis', ep(50))).toContain('grey-worm')
+    })
+
+    it('flies Daenerys off on Drogon at 49, not before', () => {
+      const flies =
+        locale === 'it' ? /vola(?:re)? via/u : /\bfl(?:y|ies) (?:off|away)\b/u
+
+      for (const owner of ['missandei', 'daario-naharis']) {
+        expect(said(owner, 'daenerys-targaryen', ep(49))).toMatch(flies)
+        expect(said(owner, 'daenerys-targaryen', ep(48)) ?? '').not.toMatch(
+          flies,
+        )
+      }
+
+      expect(said('drogon', 'daenerys-targaryen', ep(49))).toMatch(
+        locale === 'it' ? /vola via con lei/u : /flies off with her/u,
+      )
+      expect(said('drogon', 'daenerys-targaryen', ep(48))).not.toMatch(
+        locale === 'it' ? /vola via con lei/u : /flies off with her/u,
+      )
+      expect(said('drogon', 'daenerys-targaryen', ep(50))).toMatch(
+        locale === 'it' ? /Mare Dothraki/u : /Dothraki Sea/u,
+      )
+    })
+
+    it('sends Daario and Jorah after the queen at 50, not before', () => {
+      const leaves = locale === 'it' ? /\bpart(?:e|ono)\b/u : /\brides? out\b/u
+
+      for (const [owner, person] of [
+        ['daario-naharis', 'daenerys-targaryen'],
+        ['daario-naharis', 'jorah-mormont'],
+        ['grey-worm', 'daario-naharis'],
+        ['grey-worm', 'jorah-mormont'],
+        ['missandei', 'daario-naharis'],
+      ] as const) {
+        expect(said(owner, person, ep(50))).toMatch(leaves)
+        expect(said(owner, person, ep(49)) ?? '').not.toMatch(leaves)
+      }
+    })
+
+    it('brings Tyrion to Daenerys at 47 and makes him her adviser at 48', () => {
+      expect(people('daenerys-targaryen', ep(46))).not.toContain(
+        'tyrion-lannister',
+      )
+      expect(typeOf('daenerys-targaryen', 'tyrion-lannister', ep(47))).toBe(
+        locale === 'it' ? 'Dono di Jorah' : 'Jorah’s gift',
+      )
+      expect(typeOf('daenerys-targaryen', 'tyrion-lannister', ep(48))).toBe(
+        locale === 'it' ? 'Consigliere' : 'Adviser',
+      )
+    })
+
+    it.each([
+      {
+        owner: 'daenerys-targaryen',
+        at: 44,
+        person: 'hizdahr-zo-loraq',
+        en: 'Petitioner',
+        it: 'Supplice',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 45,
+        person: 'hizdahr-zo-loraq',
+        en: 'Betrothed',
+        it: 'Promesso sposo',
+      },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 44,
+        person: 'daenerys-targaryen',
+        en: 'Queen',
+        it: 'Regina',
+      },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 45,
+        person: 'daenerys-targaryen',
+        en: 'Betrothed',
+        it: 'Promessa sposa',
+      },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 45,
+        person: 'barristan-selmy',
+        en: 'Queen’s knight',
+        it: 'Cavaliere della regina',
+      },
+      {
+        owner: 'hizdahr-zo-loraq',
+        at: 49,
+        person: 'daario-naharis',
+        en: 'Rival',
+        it: 'Rivale',
+      },
+      {
+        owner: 'daenerys-targaryen',
+        at: 41,
+        person: 'rhaegal',
+        en: 'Dragon',
+        it: 'Drago',
+      },
+      {
+        owner: 'barristan-selmy',
+        at: 44,
+        person: 'grey-worm',
+        en: 'Comrade in arms',
+        it: 'Compagno d’armi',
+      },
+      {
+        owner: 'barristan-selmy',
+        at: 44,
+        person: 'daario-naharis',
+        en: 'Sellsword',
+        it: 'Mercenario',
+      },
+      {
+        owner: 'daario-naharis',
+        at: 42,
+        person: 'grey-worm',
+        en: 'Comrade in arms',
+        it: 'Compagno d’armi',
+      },
+      {
+        owner: 'daario-naharis',
+        at: 44,
+        person: 'hizdahr-zo-loraq',
+        en: 'Petitioner',
+        it: 'Supplice',
+      },
+      {
+        owner: 'daario-naharis',
+        at: 45,
+        person: 'hizdahr-zo-loraq',
+        en: 'Queen’s betrothed',
+        it: 'Promesso sposo della regina',
+      },
+      {
+        owner: 'daario-naharis',
+        at: 47,
+        person: 'hizdahr-zo-loraq',
+        en: 'Rival',
+        it: 'Rivale',
+      },
+      {
+        owner: 'daario-naharis',
+        at: 45,
+        person: 'barristan-selmy',
+        en: 'Queen’s knight',
+        it: 'Cavaliere della regina',
+      },
+      {
+        owner: 'daario-naharis',
+        at: 50,
+        person: 'jorah-mormont',
+        en: 'Companion',
+        it: 'Compagno di viaggio',
+      },
+      {
+        owner: 'daario-naharis',
+        at: 50,
+        person: 'tyrion-lannister',
+        en: 'Queen’s adviser',
+        it: 'Consigliere della regina',
+      },
+      {
+        owner: 'grey-worm',
+        at: 44,
+        person: 'barristan-selmy',
+        en: 'Rescuer',
+        it: 'Salvatore',
+      },
+      {
+        owner: 'grey-worm',
+        at: 45,
+        person: 'missandei',
+        en: 'Beloved',
+        it: 'Amata',
+      },
+      {
+        owner: 'grey-worm',
+        at: 50,
+        person: 'tyrion-lannister',
+        en: 'Ally',
+        it: 'Alleato',
+      },
+      {
+        owner: 'grey-worm',
+        at: 50,
+        person: 'jorah-mormont',
+        en: 'Teacher',
+        it: 'Maestro',
+      },
+      {
+        owner: 'missandei',
+        at: 45,
+        person: 'grey-worm',
+        en: 'Beloved',
+        it: 'Amato',
+      },
+      {
+        owner: 'missandei',
+        at: 49,
+        person: 'tyrion-lannister',
+        en: 'Rescuer',
+        it: 'Salvatore',
+      },
+      {
+        owner: 'missandei',
+        at: 50,
+        person: 'tyrion-lannister',
+        en: 'Ally',
+        it: 'Alleato',
+      },
+      {
+        owner: 'missandei',
+        at: 50,
+        person: 'daario-naharis',
+        en: 'Sellsword captain',
+        it: 'Capitano mercenario',
+      },
+      {
+        owner: 'drogon',
+        at: 42,
+        person: 'rhaegal',
+        en: 'Brood brother',
+        it: 'Fratello di covata',
+      },
+      {
+        owner: 'rhaegal',
+        at: 45,
+        person: 'hizdahr-zo-loraq',
+        en: 'Captive',
+        it: 'Prigioniero',
+      },
+    ] as const)(
+      'labels $owner’s card for $person at $at',
+      ({ owner, at, person, en, it: italian }) => {
+        expect(typeOf(owner, person, ep(at))).toBe(
+          locale === 'it' ? italian : en,
+        )
+      },
+    )
+
+    it('keeps Hizdahr off book pages, past the stage too', () => {
+      for (const at of [271, 272, 274, archive.series.chapterCeiling]) {
+        expect(projected('hizdahr-zo-loraq', ch(at), locale)).toStrictEqual([])
+      }
+    })
+
+    it('opens Hizdahr’s show cards at 44, not before', () => {
+      expect(projected('hizdahr-zo-loraq', ep(43), locale)).toStrictEqual([])
+      expect(people('hizdahr-zo-loraq', ep(44))).toStrictEqual([
+        'daenerys-targaryen',
+      ])
+    })
+
+    // A Feast for Crows tells nothing of Meereen, and the group's book pins
+    // are A Dance with Dragons' (272 on): a book reader keeps stage 4's
+    // pages through the stage and past it.
+    it.each(meereenOwners)(
+      'keeps %s’s book page as stage 4 left it',
+      (owner) => {
+        const stage4 = projected(owner, ch(225), locale)
+
+        for (const at of [
+          271,
+          272,
+          283,
+          324,
+          343,
+          archive.series.chapterCeiling,
+        ]) {
+          expect(projected(owner, ch(at), locale)).toStrictEqual(stage4)
+        }
+        const cards = projected(owner, ch(271), locale)
+
+        for (const { summary } of cards) {
+          expect(summary).not.toMatch(meereenWords[locale])
+        }
+      },
+    )
+
+    it('keeps the books’ Barristan alive at 271', () => {
+      for (const owner of [
+        'daenerys-targaryen',
+        'daario-naharis',
+        'missandei',
+      ]) {
+        expect(said(owner, 'barristan-selmy', ch(271)) ?? '').not.toMatch(
+          deathWords[locale],
+        )
+      }
     })
   },
 )

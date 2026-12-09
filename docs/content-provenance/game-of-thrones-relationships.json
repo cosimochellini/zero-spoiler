@@ -30,7 +30,15 @@
         "got-en-Mockingbird-740196.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
         "got-en-The_Children-740200.json",
-        "iaf-en-Daenerys_I_Targaryen-27599.json"
+        "iaf-en-Daenerys_I_Targaryen-27599.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -134,7 +142,15 @@
         "got-en-Mockingbird-740196.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
         "iaf-en-Jorah_Mormont-24790.json",
-        "iaf-en-Daenerys_I_Targaryen-27599.json"
+        "iaf-en-Daenerys_I_Targaryen-27599.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -415,7 +431,16 @@
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-First_of_His_Name-740194.json",
         "got-en-The_Watchers_on_the_Wall-740199.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -451,7 +476,10 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_73",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_76",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_79"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_79",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_15",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_35"
         ]
       }
     },
@@ -502,7 +530,10 @@
         "got-en-Mhysa-740189.json",
         "got-en-Two_Swords-748948.json",
         "got-en-The_Watchers_on_the_Wall-740199.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Gift-740212.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -516,7 +547,11 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_48",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_64",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_69",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_78"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_78",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_15",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_26",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_35"
         ]
       }
     },
@@ -542,7 +577,14 @@
         "got-en-Breaker_of_Chains-749138.json",
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "got-en-The_Watchers_on_the_Wall-740199.json"
+        "got-en-The_Watchers_on_the_Wall-740199.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -564,9 +606,76 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_78",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_79",
-          "https://awoiaf.westeros.org/index.php/Coldhands"
+          "https://awoiaf.westeros.org/index.php/Coldhands",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_15",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_26",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_35",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45"
         ]
       }
+    },
+    "olly": {
+      "sources": [
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-Mother's_Mercy-748545.json"
+      ]
+    },
+    "denys-mallister": {
+      "sources": [
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-Mother's_Mercy-748545.json"
+      ]
+    },
+    "xhondo": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_26",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_35"
+        ]
+      }
+    },
+    "pate": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Prologue",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45"
+        ]
+      }
+    },
+    "marwyn": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45"
+        ]
+      }
+    },
+    "alleras": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Prologue",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45"
+        ]
+      }
+    },
+    "hizdahr-zo-loraq": {
+      "sources": [
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json"
+      ]
     },
     "alliser-thorne": {
       "sources": [
@@ -578,7 +687,12 @@
         "got-en-Two_Swords-748948.json",
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-Mockingbird-740196.json",
-        "got-en-The_Watchers_on_the_Wall-740199.json"
+        "got-en-The_Watchers_on_the_Wall-740199.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -725,7 +839,10 @@
         "urls": [
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_19",
           "https://awoiaf.westeros.org/index.php/A_Game_of_Thrones-Chapter_48",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_33"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_33",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_15",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_26",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34"
         ]
       }
     },
@@ -759,7 +876,8 @@
         "got-en-You_Win_or_You_Die-748332.json",
         "got-en-Othell_Yarwyck-728549.json",
         "got-en-Two_Swords-748948.json",
-        "got-en-Mockingbird-740196.json"
+        "got-en-Mockingbird-740196.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1097,7 +1215,13 @@
         "got-en-Two_Swords-748948.json",
         "got-en-Mockingbird-740196.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1128,7 +1252,10 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_50",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_52",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_65",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_6",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_22",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34"
         ]
       }
     },
@@ -1287,7 +1414,9 @@
         "got-en-The_Ghost_of_Harrenhal-748633.json",
         "got-en-Valar_Dohaeris-746438.json",
         "got-en-Oathkeeper_(episode)-729801.json",
-        "got-en-First_of_His_Name-740194.json"
+        "got-en-First_of_His_Name-740194.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -1901,7 +2030,17 @@
         "got-en-The_Laws_of_Gods_and_Men-748947.json",
         "got-en-Mockingbird-740196.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2272,7 +2411,9 @@
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-First_of_His_Name-740194.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2354,7 +2495,11 @@
         "got-en-Mhysa-740189.json",
         "got-en-The_Laws_of_Gods_and_Men-748947.json",
         "got-en-The_Children-740200.json",
-        "got-en-The_Lion_and_the_Rose-740191.json"
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2364,7 +2509,8 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_4",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_66",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_77",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_19"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_19",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_3"
         ]
       }
     },
@@ -2458,7 +2604,9 @@
         "got-en-The_Night_Lands-740164.json",
         "got-en-Two_Swords-748948.json",
         "got-en-Oathkeeper_(episode)-729801.json",
-        "got-en-The_Watchers_on_the_Wall-740199.json"
+        "got-en-The_Watchers_on_the_Wall-740199.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-High_Sparrow_(episode)-742038.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -2774,7 +2922,10 @@
         "got-en-The_Pointy_End-749071.json",
         "iaf-en-Joffrey_I_Baratheon-27368.json",
         "iaf-en-Meryn_Trant-25362.json",
-        "got-en-The_Lion_and_the_Rose-740191.json"
+        "got-en-The_Lion_and_the_Rose-740191.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3205,7 +3356,10 @@
     "drogon": {
       "sources": [
         "got-en-Razdal_mo_Eraz-728052.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3218,7 +3372,10 @@
       }
     },
     "rhaegal": {
-      "sources": [],
+      "sources": [
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-Kill_the_Boy-740307.json"
+      ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
@@ -3227,7 +3384,10 @@
       }
     },
     "viserion": {
-      "sources": [],
+      "sources": [
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-Kill_the_Boy-740307.json"
+      ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
         "urls": [
@@ -3374,7 +3534,10 @@
         "got-en-Breaker_of_Chains-749138.json",
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "got-en-The_Watchers_on_the_Wall-740199.json"
+        "got-en-The_Watchers_on_the_Wall-740199.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3442,7 +3605,10 @@
         "got-en-Mhysa-740189.json",
         "got-en-Breaker_of_Chains-749138.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "got-en-The_Watchers_on_the_Wall-740199.json"
+        "got-en-The_Watchers_on_the_Wall-740199.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3452,7 +3618,13 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_46",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_56",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75",
-          "https://awoiaf.westeros.org/index.php/Coldhands"
+          "https://awoiaf.westeros.org/index.php/Coldhands",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_15",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_26",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_35",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_45"
         ]
       }
     },
@@ -3909,7 +4081,13 @@
         "got-en-The_Prince_of_Winterfell-740172.json",
         "got-en-Valar_Morghulis-740176.json",
         "iaf-en-Jaqen_H'ghar-22860.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Unbowed,_Unbent,_Unbroken-744721.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -3975,7 +4153,15 @@
         "got-en-Kissed_by_Fire-740183.json",
         "got-en-Second_Sons_(episode)-740340.json",
         "got-en-Mhysa-740189.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4005,7 +4191,12 @@
         "got-en-The_Bear_and_the_Maiden_Fair_(episode)-729794.json",
         "got-en-Second_Sons_(episode)-740340.json",
         "got-en-Mhysa-740189.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4017,7 +4208,9 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_36",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_63",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_76",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_78"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_78",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_35"
         ]
       }
     },
@@ -4036,7 +4229,13 @@
         "got-en-Mhysa-740189.json",
         "got-en-Breaker_of_Chains-749138.json",
         "got-en-The_Laws_of_Gods_and_Men-748947.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-High_Sparrow_(episode)-742038.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4098,7 +4297,11 @@
       "sources": [
         "got-en-Selyse_Baratheon-719683.json",
         "got-en-Kissed_by_Fire-740183.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4112,7 +4315,10 @@
         "got-en-Shireen_Baratheon-734920.json",
         "got-en-Kissed_by_Fire-740183.json",
         "got-en-Mhysa-740189.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4240,7 +4446,10 @@
         "got-en-Two_Swords-748948.json",
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4271,7 +4480,12 @@
         "got-en-Two_Swords-748948.json",
         "got-en-Oathkeeper_(episode)-729801.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4318,7 +4532,14 @@
         "got-en-First_of_His_Name-740194.json",
         "got-en-Mockingbird-740196.json",
         "got-en-The_Mountain_and_the_Viper-741423.json",
-        "iaf-en-Daario_Naharis-21579.json"
+        "iaf-en-Daario_Naharis-21579.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-The_House_of_Black_and_White-748570.json",
+        "got-en-Sons_of_the_Harpy_(episode)-742046.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-The_Gift-740212.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4602,7 +4823,8 @@
         "got-en-Walk_of_Punishment_(episode)-737648.json",
         "got-en-Mance_Rayder-728377.json",
         "got-en-The_Watchers_on_the_Wall-740199.json",
-        "got-en-The_Children-740200.json"
+        "got-en-The_Children-740200.json",
+        "got-en-The_Wars_To_Come-740202.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -4611,7 +4833,9 @@
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_15",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_55",
           "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_73",
-          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75"
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_75",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_5",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_15"
         ]
       }
     },
@@ -4627,7 +4851,12 @@
         "got-en-The_Mountain_and_the_Viper-741423.json",
         "got-en-The_Watchers_on_the_Wall-740199.json",
         "got-en-The_Children-740200.json",
-        "iaf-en-Tormund-20215.json"
+        "iaf-en-Tormund-20215.json",
+        "got-en-The_Wars_To_Come-740202.json",
+        "got-en-Kill_the_Boy-740307.json",
+        "got-en-Hardhome_(episode)-734023.json",
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Mother's_Mercy-748545.json"
       ],
       "unpinned": {
         "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
@@ -5156,6 +5385,41 @@
         ]
       }
     },
+    "waif": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_22",
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34",
+          "https://awoiaf.westeros.org/index.php/Waif"
+        ]
+      }
+    },
+    "ternesio-terys": {
+      "sources": [],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_6",
+          "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_74",
+          "https://awoiaf.westeros.org/index.php/Ternesio_Terys"
+        ]
+      }
+    },
+    "brusco": {
+      "sources": [
+        "got-en-The_Dance_of_Dragons_(episode)-736904.json",
+        "got-en-Brusco-727985.json"
+      ],
+      "unpinned": {
+        "reason": "A Wiki of Ice and Fire refuses scripted requests, so these pages cannot be pinned by revision until #1009 unblocks.",
+        "urls": [
+          "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_34",
+          "https://awoiaf.westeros.org/index.php/Brusco"
+        ]
+      }
+    },
     "walda-frey": { "sources": ["got-en-Kill_the_Boy-740307.json"] },
     "lothor-brune": {
       "sources": [],
@@ -5172,16 +5436,6 @@
   },
   "omitted": {},
   "pending": {
-    "waif": "#1860",
-    "ternesio-terys": "#1860",
-    "brusco": "#1860",
-    "hizdahr-zo-loraq": "#1863",
-    "olly": "#1861",
-    "denys-mallister": "#1861",
-    "xhondo": "#1861",
-    "pate": "#1861",
-    "marwyn": "#1861",
-    "alleras": "#1861",
     "hyle-hunt": "#1865",
     "nimble-dick": "#1865",
     "euron-greyjoy": "#1865",

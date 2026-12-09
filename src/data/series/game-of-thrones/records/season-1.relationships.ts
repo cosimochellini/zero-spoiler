@@ -26093,6 +26093,437 @@ const followUp4 = {
 } satisfies Record<string, Relationship>
 
 /**
+ * Stage 5, Tyrion and Varys's road (#1864): Pentos, the carriage to
+ * Volantis, the Long Bridge, Jorah's boat through Valyria, the slavers, the
+ * lesser pit and Meereen, all in the show (episodes 41-50). A Feast for
+ * Crows has no Tyrion, Varys or Jorah scene: Cersei only finds Varys gone
+ * (Cersei I, 229) and hunts Tyrion, which her own page tells. The books tell
+ * the road in A Dance with Dragons, past the stage, so no book card tells it
+ * (#852) and every entry here is `source: 'episode'`. Its chapter only
+ * orders it: the chapter of A Dance with Dragons its episode adapts for the
+ * scene (the Game of Thrones Wiki's "In the books" lists): 273 (Tyrion I)
+ * for 41; 277 (Tyrion II) for 42; 294 (Tyrion VI, the capture) for 43, and
+ * 299 (Tyrion VII, the Long Bridge) for Varys's 43; 299 for 44; 305
+ * (Tyrion VIII, Valyria) for 45; 312 (Tyrion IX, the slavers) for 46; 319
+ * (Tyrion X, the sale) for 47; 338 (Tyrion XII) for 48; 329 (Tyrion XI) for
+ * 49; 327 (The Queensguard) for 50. Barristan dies in 44 and Hizdahr in 49;
+ * Jorah finds his greyscale in 45.
+ */
+const road5 = {
+  // Tyrion, the show.
+  tyrVarys41: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The eunuch who smuggled Tyrion to Pentos in a crate. Varys tells Tyrion that Varys and Illyrio worked in secret to bring House Targaryen back, and asks Tyrion to come with Varys to Meereen to meet Daenerys. Tyrion agrees.',
+      it: 'L’eunuco che ha portato Tyrion di nascosto a Pentos dentro una cassa. Varys rivela a Tyrion di aver lavorato in segreto con Illyrio per riportare al potere Casa Targaryen, e propone a Tyrion di andare con Varys a Meereen a conoscere Daenerys. Tyrion accetta.',
+    },
+  },
+  tyrDaenerys43: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The queen in Meereen whom Varys would put on the Iron Throne. Tyrion set out with Varys to meet her.',
+      it: 'La regina di Meereen che Varys vorrebbe sul Trono di Spade. Tyrion era partito con Varys per andare da lei.',
+    },
+  },
+  tyrDaenerys41: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The queen in Meereen whom Varys would put on the Iron Throne. Tyrion agrees to travel there with Varys to meet her.',
+      it: 'La regina di Meereen che Varys vorrebbe sul Trono di Spade. Tyrion accetta di andare da lei insieme a Varys.',
+    },
+  },
+  tyrVarys42: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The eunuch who travels with Tyrion in a closed carriage towards Meereen, by way of Volantis. Varys wants Tyrion to stay out of sight.',
+      it: 'L’eunuco che viaggia con Tyrion in una carrozza chiusa verso Meereen, passando per Volantis. Varys vuole che Tyrion resti nascosto.',
+    },
+  },
+  tyrCersei42: {
+    character: 'cersei-lannister',
+    type: { en: 'Sister', it: 'Sorella' },
+    summary: {
+      en: 'His sister, who wanted him executed for her son’s death. Varys warns Tyrion that Cersei has promised a lordship to the man who brings her Tyrion’s head.',
+      it: 'Sua sorella, che lo voleva giustiziato per la morte del figlio. Varys avverte Tyrion che Cersei ha promesso un titolo di lord a chi le porterà la testa di Tyrion.',
+    },
+  },
+  tyrVarys43: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The eunuch who travels with Tyrion to Volantis. On the Long Bridge Tyrion leads Varys to a brothel. Varys loses sight of Tyrion, and outside Jorah Mormont seizes Tyrion.',
+      it: 'L’eunuco con cui Tyrion arriva a Volantis. Sul Ponte Lungo Tyrion porta Varys in un bordello. Varys perde di vista Tyrion, e fuori Jorah Mormont cattura Tyrion.',
+    },
+  },
+  tyrJorah43: {
+    character: 'jorah-mormont',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'Jorah Mormont, who seizes Tyrion on the Long Bridge in Volantis to take Tyrion to the queen.',
+      it: 'Jorah Mormont, che cattura Tyrion sul Ponte Lungo di Volantis per portare Tyrion dalla regina.',
+    },
+  },
+  tyrJorah44: {
+    character: 'jorah-mormont',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'Jorah Mormont, who takes Tyrion out of Volantis in a stolen boat. From the bear on Jorah’s armour Tyrion works out who Jorah is, and that Daenerys must have banished Jorah for spying on her. Jorah admits that the queen he is taking Tyrion to is Daenerys. Tyrion laughs that the kidnapping is pointless, since Tyrion was already going to her, and Jorah strikes Tyrion.',
+      it: 'Jorah Mormont, che porta Tyrion via da Volantis su una barca rubata. Dall’orso sull’armatura Tyrion capisce chi è Jorah, e che Daenerys deve aver bandito Jorah perché la spiava. Jorah ammette che la regina da cui porta Tyrion è Daenerys. Tyrion ride del rapimento, inutile perché Tyrion stava già andando da lei, e Jorah colpisce Tyrion.',
+    },
+  },
+  tyrJorah45: {
+    character: 'jorah-mormont',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'Jorah Mormont, who sails Tyrion through the ruins of Valyria. Stone men attack the boat and drag Tyrion under the water, and Jorah pulls Tyrion out onto the shore.',
+      it: 'Jorah Mormont, che guida la barca di Tyrion tra le rovine di Valyria. Gli uomini di pietra assaltano la barca e trascinano Tyrion sott’acqua, e Jorah porta Tyrion in salvo sulla riva.',
+    },
+  },
+  tyrJorah46: {
+    character: 'jorah-mormont',
+    type: { en: 'Captor', it: 'Rapitore' },
+    summary: {
+      en: 'Jorah Mormont, who walks Tyrion towards Meereen. Tyrion tells Jorah that Jeor Mormont, Jorah’s father, was killed by sworn brothers in a mutiny beyond the Wall. Slavers catch them both, and Tyrion talks the slavers into selling Jorah to Meereen’s fighting pits.',
+      it: 'Jorah Mormont, che porta Tyrion a piedi verso Meereen. Tyrion racconta a Jorah che Jeor Mormont, il padre di Jorah, è stato ucciso dai confratelli in un ammutinamento oltre la Barriera. Alcuni schiavisti catturano entrambi, e Tyrion convince gli schiavisti a vendere Jorah alle fosse da combattimento di Meereen.',
+    },
+  },
+  tyrDaenerys46: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The queen in Meereen. Jorah’s faith in her goes back to the day she walked out of the fire with her dragons. Tyrion doubts that a daughter of the Mad King will rule well.',
+      it: 'La regina di Meereen. Jorah crede in lei dal giorno in cui è uscita dal fuoco con i suoi draghi. Tyrion dubita che una figlia del Re Folle saprà governare bene.',
+    },
+  },
+  tyrJorah47: {
+    character: 'jorah-mormont',
+    type: { en: 'Fellow slave', it: 'Compagno di schiavitù' },
+    summary: {
+      en: 'Jorah Mormont. A master buys Jorah at a slave market outside Meereen, and Tyrion talks the master into buying Tyrion too. In a lesser pit before the queen, Jorah wins the bout and reveals himself. Then Jorah offers the queen a gift, and Tyrion steps forward.',
+      it: 'Jorah Mormont. Al mercato degli schiavi fuori Meereen un padrone compra Jorah, e Tyrion convince il padrone a comprare anche Tyrion. In una fossa minore, davanti alla regina, Jorah vince lo scontro e si mostra. Poi Jorah offre un dono alla regina, e Tyrion si fa avanti.',
+    },
+  },
+  tyrDaenerys47: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen, whom Tyrion sees for the first time at a lesser pit. Brought in as Jorah’s gift, Tyrion tells her who he is.',
+      it: 'La regina, che Tyrion vede per la prima volta in una fossa minore. Portato come dono di Jorah, Tyrion le dice chi è.',
+    },
+  },
+  tyrDaenerys48: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he advises', it: 'Regina di cui è consigliere' },
+    summary: {
+      en: 'The queen, who spares Tyrion and makes him her adviser, taking away his wine. Tyrion warns her that she will find few allies among the great houses of Westeros; she means to end the great houses’ contest for power, not to win it.',
+      it: 'La regina, che risparmia Tyrion e ne fa il suo consigliere, togliendogli il vino. Tyrion la avverte che tra le grandi casate di Westeros troverà pochi alleati; Daenerys vuole porre fine alla contesa tra le grandi casate, non vincerla.',
+    },
+  },
+  tyrJorah48: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Jorah Mormont. Tyrion tells the queen that Jorah is devoted to her but cannot be trusted at her side, and she banishes Jorah from Meereen again rather than have Jorah killed.',
+      it: 'Jorah Mormont. Tyrion dice alla regina che Jorah le è devoto ma non può stare accanto a lei, e la regina, invece di condannare a morte Jorah, bandisce di nuovo Jorah da Meereen.',
+    },
+  },
+  tyrVarys48: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The eunuch left behind in Volantis. Tyrion tells the queen that he trusts Varys, and that Varys convinced Tyrion she was worth serving.',
+      it: 'L’eunuco rimasto a Volantis. Tyrion dice alla regina che si fida di Varys, ed è stato Varys a convincere Tyrion che lei meritava di essere servita.',
+    },
+  },
+  tyrDaenerys49: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he advises', it: 'Regina di cui è consigliere' },
+    summary: {
+      en: 'The queen he advises. At the great pit the Sons of the Harpy attack her. Drogon comes down, and she flies off on Drogon’s back.',
+      it: 'La regina di cui è consigliere. Nella grande fossa i Figli dell’Arpia la attaccano. Scende Drogon, e lei vola via in groppa a Drogon.',
+    },
+  },
+  tyrJorah49: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Jorah Mormont, who wins the melee in the great pit. Jorah kills a Son of the Harpy behind Daario with a thrown spear, then helps Daario get the queen out of the royal box.',
+      it: 'Jorah Mormont, che vince la mischia nella grande fossa. Jorah uccide con una lancia un Figlio dell’Arpia alle spalle di Daario, poi aiuta Daario a portare la regina via dal palco reale.',
+    },
+  },
+  tyrMissandei49: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'The queen’s interpreter, whom Tyrion gets out of the royal box when the Sons of the Harpy attack the great pit.',
+      it: 'L’interprete della regina. Tyrion porta Missandei via dal palco reale quando i Figli dell’Arpia attaccano la grande fossa.',
+    },
+  },
+  tyrDaario49: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword captain', it: 'Capitano mercenario' },
+    summary: {
+      en: 'The commander of the Second Sons, who sits with Tyrion in the royal box at the great pit. When the Sons of the Harpy attack, Daario and Jorah get the queen out.',
+      it: 'Il comandante dei Secondi Figli, che siede con Tyrion nel palco reale della grande fossa. Quando attaccano i Figli dell’Arpia, Daario e Jorah portano via la regina.',
+    },
+  },
+  tyrVarys50: {
+    character: 'varys',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The eunuch Tyrion left behind in Volantis. Varys finds Tyrion in Meereen as Jorah and Daario ride out, and offers to help Tyrion run the city.',
+      it: 'L’eunuco che Tyrion ha lasciato a Volantis. Varys raggiunge Tyrion a Meereen mentre Jorah e Daario partono, e si offre di aiutare Tyrion a governare la città.',
+    },
+  },
+  tyrDaenerys50: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen he advises', it: 'Regina di cui è consigliere' },
+    summary: {
+      en: 'The queen he advises, carried north out of Meereen by Drogon. While others search for her, Tyrion stays to help Grey Worm and Missandei keep the city.',
+      it: 'La regina di cui è consigliere, portata via da Meereen verso nord da Drogon. Mentre altri la cercano, Tyrion resta ad aiutare Verme Grigio e Missandei a tenere la città.',
+    },
+  },
+  tyrJorah50: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Jorah Mormont. Tyrion, Jorah and Daario argue over Jorah’s betrayal of the queen and leave the judgement to her. Jorah rides out with Daario to find her.',
+      it: 'Jorah Mormont. Tyrion, Jorah e Daario discutono del tradimento di Jorah e ne lasciano il giudizio alla regina. Jorah parte con Daario per ritrovarla.',
+    },
+  },
+  tyrDaario50: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword captain', it: 'Capitano mercenario' },
+    summary: {
+      en: 'The commander of the Second Sons. Daario turns down Tyrion’s offer to join the search: Tyrion, the only one of them who has ruled, must stay in Meereen. Daario rides out with Jorah.',
+      it: 'Il comandante dei Secondi Figli. Daario rifiuta l’offerta di Tyrion di unirsi alla ricerca: Tyrion, l’unico di loro ad aver governato, deve restare a Meereen. Daario parte con Jorah.',
+    },
+  },
+  tyrGreyWorm50: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of the Unsullied, wounded and still recovering. Grey Worm stays in Meereen to keep the city in order with Tyrion and Missandei.',
+      it: 'Il comandante degli Immacolati, ancora convalescente. Verme Grigio resta a Meereen per tenere in ordine la città con Tyrion e Missandei.',
+    },
+  },
+  // Jorah, the show.
+  jorTyrion43: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'Tyrion Lannister, whom Jorah seizes outside a brothel on the Long Bridge in Volantis. Jorah means to take Tyrion to the queen.',
+      it: 'Tyrion Lannister, che Jorah cattura fuori da un bordello sul Ponte Lungo di Volantis. Jorah vuole portare Tyrion dalla regina.',
+    },
+  },
+  jorTyrion44: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'Tyrion Lannister, whom Jorah takes out of Volantis in a stolen boat. Tyrion works out who Jorah is and why Jorah wants the queen’s favour back. When Tyrion mocks the plan, Jorah strikes Tyrion.',
+      it: 'Tyrion Lannister, che Jorah porta via da Volantis su una barca rubata. Tyrion capisce chi è Jorah e perché Jorah vuole riconquistare il favore della regina. Quando Tyrion deride il piano, Jorah colpisce Tyrion.',
+    },
+  },
+  jorDaenerys44: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who banished him', it: 'Regina che lo ha bandito' },
+    summary: {
+      en: 'The queen who banished him from Meereen. Jorah admits that Tyrion is going to Daenerys, not to Cersei.',
+      it: 'La regina che lo ha bandito da Meereen. Jorah ammette che sta portando Tyrion da Daenerys, non da Cersei.',
+    },
+  },
+  jorBarristan44: {
+    character: 'barristan-selmy',
+    type: { en: 'Accuser', it: 'Accusatore' },
+    summary: {
+      en: 'Daenerys’s other knight, who confronted Jorah with Robert’s pardon. In Meereen Barristan died fighting the Sons of the Harpy.',
+      it: 'L’altro cavaliere di Daenerys. Barristan ha messo Jorah davanti al perdono di Robert. A Meereen Barristan è morto combattendo i Figli dell’Arpia.',
+    },
+  },
+  jorTyrion45: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'Tyrion Lannister, whom Jorah sails through the ruins of Valyria. Stone men attack the boat; Jorah fights them off and pulls Tyrion out of the water, then finds greyscale on his own wrist and hides it from Tyrion.',
+      it: 'Tyrion Lannister, che Jorah porta in barca tra le rovine di Valyria. Gli uomini di pietra assaltano la barca; Jorah li respinge e tira fuori Tyrion dall’acqua, poi scopre il morbo grigio sul proprio polso e lo nasconde a Tyrion.',
+    },
+  },
+  jorTyrion46: {
+    character: 'tyrion-lannister',
+    type: { en: 'Captive', it: 'Prigioniero' },
+    summary: {
+      en: 'Tyrion Lannister, whom Jorah walks towards Meereen. Tyrion tells Jorah why Tyrion killed Tywin, and asks why Jorah follows Daenerys. Slavers catch them both, and Tyrion talks the slavers into selling Jorah to Meereen’s fighting pits.',
+      it: 'Tyrion Lannister, che Jorah porta a piedi verso Meereen. Tyrion racconta a Jorah perché Tyrion ha ucciso Tywin, e chiede a Jorah perché segue Daenerys. Alcuni schiavisti catturano entrambi, e Tyrion convince gli schiavisti a vendere Jorah alle fosse da combattimento di Meereen.',
+    },
+  },
+  jorJeor46: {
+    character: 'jeor-mormont',
+    type: { en: 'Father', it: 'Padre' },
+    summary: {
+      en: 'His father, who was Lord Commander of the Night’s Watch. Tyrion, who met Jeor at the Wall, tells Jorah that Jeor was killed by sworn brothers in a mutiny beyond the Wall.',
+      it: 'Suo padre, che era lord comandante dei Guardiani della notte. Tyrion, che ha conosciuto Jeor alla Barriera, racconta a Jorah che Jeor è stato ucciso dai confratelli in un ammutinamento oltre la Barriera.',
+    },
+  },
+  jorDaenerys46: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who banished him', it: 'Regina che lo ha bandito' },
+    summary: {
+      en: 'The queen who banished him from Meereen. Jorah explains his faith in her to Tyrion: it began when Jorah saw her walk out of the flames with her dragons.',
+      it: 'La regina che lo ha bandito da Meereen. Jorah spiega a Tyrion la propria fede in lei: è nata quando Jorah l’ha vista uscire dalle fiamme con i suoi draghi.',
+    },
+  },
+  jorDaenerys47: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who banished him', it: 'Regina che lo ha bandito' },
+    summary: {
+      en: 'The queen who banished him. Jorah fights before her in a lesser pit and wins, but when he shows his face she orders him taken away. Jorah offers her a gift: Tyrion Lannister.',
+      it: 'La regina che lo ha bandito. Jorah combatte e vince davanti a lei in una fossa minore, ma quando Jorah si mostra, la regina ordina di portarlo via. Jorah le offre un dono: Tyrion Lannister.',
+    },
+  },
+  jorTyrion47: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fellow slave', it: 'Compagno di schiavitù' },
+    summary: {
+      en: 'Tyrion Lannister. A master buys Jorah at a slave market outside Meereen, and Tyrion talks the master into buying Tyrion too. In the lesser pit Jorah presents Tyrion to the queen as a gift.',
+      it: 'Tyrion Lannister. Al mercato degli schiavi fuori Meereen un padrone compra Jorah, e Tyrion convince il padrone a comprare anche Tyrion. Nella fossa minore Jorah presenta Tyrion alla regina come un dono.',
+    },
+  },
+  jorDaenerys48: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who banished him', it: 'Regina che lo ha bandito' },
+    summary: {
+      en: 'The queen who banished him. On Tyrion’s advice she spares Jorah, but sends Jorah out of Meereen again. Jorah looks at the greyscale on his own arm, then goes back to the master of the pit fighters and offers to fight for her in the great pit.',
+      it: 'La regina che lo ha bandito. Su consiglio di Tyrion lei risparmia Jorah, ma manda di nuovo Jorah via da Meereen. Jorah guarda il morbo grigio sul proprio braccio, poi torna dal padrone dei combattenti e si offre di combattere per lei nella grande fossa.',
+    },
+  },
+  jorTyrion48: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, whom the queen spares and makes her adviser. Tyrion tells her that Jorah is devoted to her but cannot be trusted at her side.',
+      it: 'Tyrion Lannister, che la regina risparmia e fa suo consigliere. Tyrion le dice che Jorah le è devoto ma non può stare accanto a lei.',
+    },
+  },
+  jorDaenerys49: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who banished him', it: 'Regina che lo ha bandito' },
+    summary: {
+      en: 'The queen who banished him. Jorah wins the melee in the great pit and kills a Son of the Harpy behind Daario with a thrown spear. With Daario, Jorah gets her out of the royal box, and she flies off on Drogon.',
+      it: 'La regina che lo ha bandito. Jorah vince la mischia nella grande fossa e uccide con una lancia un Figlio dell’Arpia alle spalle di Daario. Insieme a Daario, Jorah la porta via dal palco reale, e lei vola via su Drogon.',
+    },
+  },
+  jorDaario49: {
+    character: 'daario-naharis',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The commander of the Second Sons. Jorah’s spear kills a Son of the Harpy behind Daario, and together they get the queen out of the royal box.',
+      it: 'Il comandante dei Secondi Figli. La lancia di Jorah uccide un Figlio dell’Arpia alle spalle di Daario, e insieme portano la regina via dal palco reale.',
+    },
+  },
+  jorDaenerys50: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen who banished him', it: 'Regina che lo ha bandito' },
+    summary: {
+      en: 'The queen who banished him, carried north out of Meereen by Drogon. Tyrion, Daario and Jorah leave the judgement of Jorah’s betrayal to her, and Jorah rides out to find her.',
+      it: 'La regina che lo ha bandito, portata via da Meereen verso nord da Drogon. Tyrion, Daario e Jorah lasciano a lei il giudizio sul tradimento di Jorah, e Jorah parte per ritrovarla.',
+    },
+  },
+  jorDaario50: {
+    character: 'daario-naharis',
+    type: { en: 'Companion', it: 'Compagno di viaggio' },
+    summary: {
+      en: 'The commander of the Second Sons. Daario and Jorah ride out of Meereen together to search for the queen.',
+      it: 'Il comandante dei Secondi Figli. Daario e Jorah partono insieme da Meereen per cercare la regina.',
+    },
+  },
+  jorTyrion50: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'Tyrion Lannister, the queen’s adviser, who stays to help run Meereen while Jorah and Daario search for her.',
+      it: 'Tyrion Lannister, consigliere della regina. Tyrion resta ad aiutare a governare Meereen mentre Jorah e Daario la cercano.',
+    },
+  },
+  jorGreyWorm50: {
+    character: 'grey-worm',
+    type: { en: 'Pupil', it: 'Allievo' },
+    summary: {
+      en: 'The Unsullied commander, wounded and still recovering. Grey Worm offers to join the search, but stays in Meereen to command the Unsullied.',
+      it: 'Il comandante degli Immacolati, ancora convalescente. Verme Grigio si offre di unirsi alla ricerca, ma resta a Meereen al comando degli Immacolati.',
+    },
+  },
+  // Varys, the show.
+  varTyrion41: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fugitive', it: 'Fuggiasco' },
+    summary: {
+      en: 'The dwarf Varys smuggled to Pentos in a crate. Varys rouses Tyrion from drink and self-pity and asks Tyrion to come to Meereen to meet Daenerys. Tyrion agrees.',
+      it: 'Il nano che Varys ha portato di nascosto a Pentos dentro una cassa. Varys scuote Tyrion dall’alcol e dall’autocommiserazione e propone a Tyrion di andare a Meereen a conoscere Daenerys. Tyrion accetta.',
+    },
+  },
+  varIllyrio41: {
+    character: 'illyrio-mopatis',
+    type: { en: 'Fellow conspirator', it: 'Complice' },
+    summary: {
+      en: 'The magister of Pentos. Varys tells Tyrion that Varys and Illyrio worked in secret to bring House Targaryen back, and that their mistakes left them both in Pentos.',
+      it: 'Il magistro di Pentos. Varys rivela a Tyrion di aver lavorato in segreto con Illyrio per riportare al potere Casa Targaryen, e che i loro errori li avevano lasciati entrambi a Pentos.',
+    },
+  },
+  varDaenerys43: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The queen in Meereen, whom Varys would put on the Iron Throne. Varys set out to take Tyrion to her.',
+      it: 'La regina di Meereen, che Varys vorrebbe sul Trono di Spade. Varys era partito per portarle Tyrion.',
+    },
+  },
+  varDaenerys41: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The queen in Meereen, whom Varys would put on the Iron Throne. Varys means to go to her with Tyrion.',
+      it: 'La regina di Meereen, che Varys vorrebbe sul Trono di Spade. Varys vuole andare da lei insieme a Tyrion.',
+    },
+  },
+  varTyrion42: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fugitive', it: 'Fuggiasco' },
+    summary: {
+      en: 'The dwarf travelling with Varys towards Meereen, by way of Volantis. Varys tells Tyrion to stay hidden: Cersei has promised a lordship for Tyrion’s head.',
+      it: 'Il nano che viaggia con Varys verso Meereen, passando per Volantis. Varys dice a Tyrion di restare nascosto: Cersei ha promesso un titolo di lord per la testa di Tyrion.',
+    },
+  },
+  varTyrion43: {
+    character: 'tyrion-lannister',
+    type: { en: 'Fugitive', it: 'Fuggiasco' },
+    summary: {
+      en: 'The dwarf travelling with Varys. On the Long Bridge in Volantis Tyrion leads Varys to a brothel. Varys loses sight of Tyrion, and outside Jorah Mormont seizes Tyrion.',
+      it: 'Il nano che viaggia con Varys. Sul Ponte Lungo di Volantis Tyrion porta Varys in un bordello. Varys perde di vista Tyrion, e fuori Jorah Mormont cattura Tyrion.',
+    },
+  },
+  varTyrion50: {
+    character: 'tyrion-lannister',
+    type: { en: 'Queen’s adviser', it: 'Consigliere della regina' },
+    summary: {
+      en: 'The dwarf Varys lost sight of in Volantis. Varys finds Tyrion in Meereen, now helping to rule the queen’s city, and offers to help Tyrion run it.',
+      it: 'Il nano che Varys ha perso di vista a Volantis. Varys raggiunge Tyrion a Meereen, dove ora Tyrion aiuta a governare la città della regina, e si offre di aiutare Tyrion a guidarla.',
+    },
+  },
+  varDaenerys50: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Targaryen queen', it: 'Regina Targaryen' },
+    summary: {
+      en: 'The queen Varys would put on the Iron Throne. Varys reaches Meereen after Drogon has carried her away.',
+      it: 'La regina che Varys vorrebbe sul Trono di Spade. Varys arriva a Meereen dopo che Drogon l’ha portata via.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
  * Winterfell (#1862), stage 5: the returning season-1 owners of the group
  * through season 5 (episodes 41–50) and A Feast for Crows (chapters
  * 226–271). The show takes Sansa from the Vale to Winterfell and her
@@ -28944,6 +29375,1448 @@ const dorne5 = {
   },
 } satisfies Record<string, Relationship>
 
+/**
+ * Stage 5, the Wall (#1861): Jon's command, Stannis's household and the
+ * march, Hardhome and the mutiny in the show (episodes 41-50); Sam's
+ * voyage with Gilly and Aemon to Oldtown in the books (A Feast for Crows,
+ * chapters 231-271). A show entry's chapter only orders it: the chapter its
+ * episode adapts (41: 282, 42: 223, 43: 279, 44: 231, 45: 325, 47: 261,
+ * 48: 341, 49: 321, 50: 341). A book entry's episode only orders it: the
+ * episode that adapts its chapter (231: 42, 241: 43, 260: 48, 261: 47,
+ * 271: 50; 252, which episode 42 also lists, is ordered
+ * with 241 at 43). Jon's command,
+ * Hardhome, Stannis's march, Shireen and the mutiny are A Dance with
+ * Dragons' in the books, so no book card tells them.
+ */
+const wall5 = {
+  jnMance41: {
+    character: 'mance-rayder',
+    type: { en: 'King-Beyond-the-Wall', it: 'Re oltre la Barriera' },
+    summary: {
+      en: 'The captive wildling king. Jon carries Stannis’s offer to Mance: kneel, and the free folk fight for Stannis. Mance refuses, and as he burns at the stake Jon ends it with an arrow.',
+      it: 'Il re dei bruti prigioniero. Jon porta a Mance l’offerta di Stannis: inginocchiarsi, e i bruti combatteranno per Stannis. Mance rifiuta, e mentre brucia sul rogo Jon pone fine all’agonia di Mance con una freccia.',
+    },
+  },
+  jnStannis41: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who wants the free folk to fight for him against the Boltons. When Mance will not kneel, Stannis has Mance burned.',
+      it: 'Il re a Castello Nero, che vuole i bruti al proprio fianco contro i Bolton. Quando Mance rifiuta di inginocchiarsi, Stannis fa bruciare Mance.',
+    },
+  },
+  jnMelisandre41: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who takes Jon to Stannis on top of the Wall and lights Mance’s pyre.',
+      it: 'La sacerdotessa rossa, che accompagna Jon da Stannis in cima alla Barriera e accende il rogo di Mance.',
+    },
+  },
+  jnStannis42: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who offers to make Jon a Stark and Lord of Winterfell if Jon leaves the Watch and rallies the North for Stannis. Jon means to refuse.',
+      it: 'Il re, che offre a Jon il nome degli Stark e Grande Inverno se lascerà i Guardiani della notte e radunerà il Nord per Stannis. Jon intende rifiutare.',
+    },
+  },
+  jnSam42: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who puts Jon’s name forward at the choosing. The vote is tied, and Jon is chosen Lord Commander.',
+      it: 'L’amico che propone il nome di Jon alla scelta. Il voto finisce in parità, e Jon viene eletto Lord Comandante.',
+    },
+  },
+  jnAemon42: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester who oversees the choosing. When the vote is tied, Aemon casts the last vote, for Jon.',
+      it: 'Il maestro che presiede la scelta. Quando i voti sono pari, Aemon dà l’ultimo voto a Jon.',
+    },
+  },
+  jnAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The candidate Janos puts forward at the choosing. Alliser ties with Jon and loses on Aemon’s vote.',
+      it: 'Il candidato che Janos propone alla scelta. Alliser pareggia con Jon e perde per il voto di Aemon.',
+    },
+  },
+  jnJanos43: {
+    character: 'janos-slynt',
+    type: { en: 'Condemned', it: 'Condannato' },
+    summary: {
+      en: 'The brother who refuses an order from Jon three times before the whole hall. Jon beheads Janos in the yard with Longclaw.',
+      it: 'Il confratello che rifiuta per tre volte un ordine di Jon davanti a tutta la sala. Jon decapita Janos nel cortile con Lungo Artiglio.',
+    },
+  },
+  jnOlly43: {
+    character: 'olly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'The boy who serves him. Olly brings Jon his sword for Janos’s execution.',
+      it: 'Il ragazzo al suo servizio. Olly porta a Jon la spada per l’esecuzione di Janos.',
+    },
+  },
+  jnAlliser43: {
+    character: 'alliser-thorne',
+    type: { en: 'First Ranger', it: 'Primo Ranger' },
+    summary: {
+      en: 'The rival, a brother of long service, whom Jon names First Ranger. Alliser stands aside when Jon has Janos taken out.',
+      it: 'Il rivale, uomo di lunga esperienza, che Jon nomina Primo Ranger. Alliser si fa da parte quando Jon fa portare fuori Janos.',
+    },
+  },
+  jnStannis43: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, whose offer Jon turns down as Lord Commander. Stannis will march on the Boltons soon, and nods when Jon beheads Janos.',
+      it: 'Il re, di cui da Lord Comandante Jon rifiuta l’offerta. Stannis marcerà presto contro i Bolton, e approva con un cenno quando Jon decapita Janos.',
+    },
+  },
+  jnDavos43: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Stannis’s Hand, who asks Jon to think on one line of the Watch’s oath: the shield that guards the realms of men.',
+      it: 'Il Primo Cavaliere di Stannis, che invita Jon a riflettere su un verso del giuramento dei Guardiani della notte: lo scudo che protegge i regni degli uomini.',
+    },
+  },
+  jnMelisandre44: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who asks Jon to help Stannis take Winterfell and offers herself to Jon. Jon refuses: he still loves Ygritte.',
+      it: 'La sacerdotessa rossa, che chiede a Jon di aiutare Stannis a prendere Grande Inverno e si offre a Jon. Jon rifiuta: ama ancora Ygritte.',
+    },
+  },
+  jnSam44: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who helps Jon with the Watch’s letters and talks him into asking Roose Bolton for recruits. The Watch takes no side.',
+      it: 'L’amico che aiuta Jon con le lettere dei Guardiani e lo convince a chiedere reclute a Roose Bolton. I Guardiani della notte non si schierano.',
+    },
+  },
+  jnAemon45: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, whom Jon asks for counsel before an order half the Watch will hate. Aemon tells Jon to trust his command.',
+      it: 'Il vecchio maestro, a cui Jon chiede consiglio prima di un ordine che metà dei Guardiani odierà. Aemon dice a Jon di fidarsi del proprio comando.',
+    },
+  },
+  jnTormund45: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief Jon frees from his chains. Tormund agrees to bring the free folk south of the Wall, if Jon goes north with him.',
+      it: 'Il capo dei bruti che Jon libera dalle catene. Tormund accetta di portare i bruti a sud della Barriera, se Jon andrà a nord con lui.',
+    },
+  },
+  jnEdd45: {
+    character: 'eddison-tollett',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who will not accept a pact with the wildlings who killed Grenn and Pyp.',
+      it: 'L’amico che non accetta un patto con i bruti che hanno ucciso Grenn e Pyp.',
+    },
+  },
+  jnStannis45: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who leaves Castle Black with his army to march on the Boltons at Winterfell.',
+      it: 'Il re, che lascia Castello Nero con l’esercito per marciare sui Bolton a Grande Inverno.',
+    },
+  },
+  jnSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who gives Jon dragonglass before Jon leaves for the north with Tormund. While Jon is away, Sam lays Aemon to rest.',
+      it: 'L’amico che dà a Jon del vetro di drago prima che Jon parta verso nord con Tormund. In assenza di Jon, Sam dà l’ultimo saluto ad Aemon.',
+    },
+  },
+  jnAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester who counselled him. Aemon dies of old age while Jon is away.',
+      it: 'Il vecchio maestro che lo ha consigliato. Aemon muore di vecchiaia mentre Jon è lontano.',
+    },
+  },
+  jnTormund47: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief Jon freed. Jon goes north with Tormund to bring back the free folk.',
+      it: 'Il capo dei bruti liberato da Jon. Jon parte con Tormund verso nord per riportare indietro i bruti.',
+    },
+  },
+  jnTormund48: {
+    character: 'tormund',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The wildling chief at his side at Hardhome. Tormund speaks for Jon to the elders, and they escape the dead together by boat.',
+      it: 'Il capo dei bruti al suo fianco ad Aspra Dimora. Tormund difende Jon davanti agli anziani, e insieme sfuggono ai morti su una barca.',
+    },
+  },
+  jnEdd48: {
+    character: 'eddison-tollett',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who goes with Jon to Hardhome and gets away with him when the dead overrun it.',
+      it: 'L’amico che accompagna Jon ad Aspra Dimora e si salva con lui quando i morti la travolgono.',
+    },
+  },
+  jnAlliser49: {
+    character: 'alliser-thorne',
+    type: { en: 'First Ranger', it: 'Primo Ranger' },
+    summary: {
+      en: 'The First Ranger, who opens the gate to the free folk Jon brings back, and warns Jon that a good heart may get them all killed.',
+      it: 'Il Primo Ranger, che apre il cancello ai bruti riportati da Jon e avverte Jon che un buon cuore potrebbe farli uccidere tutti.',
+    },
+  },
+  jnSam49: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who tells Jon that every wildling coming through the gate would be dead without Jon.',
+      it: 'L’amico che ricorda a Jon che ogni bruto passato dal cancello sarebbe morto senza Jon.',
+    },
+  },
+  jnSam50: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who leaves for Oldtown with Gilly and her son, to train as a maester at the Citadel. They drink to Sam’s return.',
+      it: 'L’amico che parte per Vecchia Città con Gilly e il bambino, per diventare maestro alla Cittadella. Brindano al ritorno di Sam.',
+    },
+  },
+  jnOlly50: {
+    character: 'olly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, who brings Jon out with word of Jon’s uncle. Olly is the last of the brothers to stab Jon.',
+      it: 'L’attendente che attira Jon fuori con una notizia sullo zio di Jon. Olly è l’ultimo dei confratelli a pugnalare Jon.',
+    },
+  },
+  jnAlliser50: {
+    character: 'alliser-thorne',
+    type: { en: 'Mutineer', it: 'Ammutinato' },
+    summary: {
+      en: 'The First Ranger, who stabs Jon first, for the Watch, and leads the brothers who leave Jon bleeding in the snow.',
+      it: 'Il Primo Ranger, che pugnala Jon per primo, per i Guardiani, e guida i confratelli che lasciano Jon sanguinante nella neve.',
+    },
+  },
+  jnDavos50: {
+    character: 'davos-seaworth',
+    type: { en: 'Hand of the King', it: 'Primo Cavaliere del re' },
+    summary: {
+      en: 'Stannis’s Hand, back at Castle Black on the king’s orders. Jon will not ask the wildlings to fight for Stannis.',
+      it: 'Il Primo Cavaliere di Stannis, tornato a Castello Nero per ordine del re. Jon non chiederà ai bruti di combattere per Stannis.',
+    },
+  },
+  jnMelisandre50: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who comes back to Castle Black alone and will not say what happened to Shireen.',
+      it: 'La sacerdotessa rossa, che torna da sola a Castello Nero e non dice cosa sia successo a Shireen.',
+    },
+  },
+  jnSam231: {
+    character: 'samwell-tarly',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, whom Jon as Lord Commander sends to the Citadel to train as a maester, by sea from Eastwatch with Aemon and Gilly.',
+      it: 'L’amico che Jon, da Lord Comandante, manda alla Cittadella a diventare maestro, per mare dal Forte Orientale con Aemon e Gilly.',
+    },
+  },
+  jnAemon231: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, whom Jon sends south to Oldtown with Sam.',
+      it: 'Il vecchio maestro, che Jon manda a sud, a Vecchia Città, con Sam.',
+    },
+  },
+  jnGilly231: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, whom Jon sends away from the Wall with a baby. She begs Jon to find a good wet nurse for the other one.',
+      it: 'La figlia di Craster, che Jon allontana dalla Barriera con un bambino. Lei supplica Jon di trovare una buona balia per l’altro.',
+    },
+  },
+  jnStannis231: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king at Castle Black, who means to use Val to win the free folk and the North. Jon writes to King Tommen that the Watch is not sworn to Stannis.',
+      it: 'Il re a Castello Nero, che vuole servirsi di Val per conquistare i bruti e il Nord. Jon scrive a re Tommen che i Guardiani della notte non sono al servizio di Stannis.',
+    },
+  },
+  jnMelisandre231: {
+    character: 'melisandre',
+    type: { en: 'Priestess', it: 'Sacerdotessa' },
+    summary: {
+      en: 'The red priestess, who means to burn Mance for his king’s blood.',
+      it: 'La sacerdotessa rossa, che vuole bruciare Mance per il sangue di re di Mance.',
+    },
+  },
+  jnGilly241: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter. The baby she carries south is Mance and Dalla’s son, not her own: Jon made the swap to keep the boy from Melisandre’s fires.',
+      it: 'La figlia di Craster. Il bambino che porta a sud è il figlio di Mance e Dalla, non il proprio: Jon ha fatto lo scambio per sottrarre il bambino ai fuochi di Melisandre.',
+    },
+  },
+  jnAemon261: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester Jon sent south. Aemon dies at sea on the way to Oldtown.',
+      it: 'Il vecchio maestro che Jon ha mandato a sud. Aemon muore in mare, diretto a Vecchia Città.',
+    },
+  },
+  smJon42: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, whose name Sam puts forward at the choosing. Jon is chosen Lord Commander on Aemon’s vote.',
+      it: 'L’amico di cui Sam propone il nome alla scelta. Jon viene eletto Lord Comandante grazie al voto di Aemon.',
+    },
+  },
+  smShireen42: {
+    character: 'shireen-baratheon',
+    type: { en: 'King’s daughter', it: 'Figlia del re' },
+    summary: {
+      en: 'Stannis’s daughter, who teaches Gilly to read in the library of Castle Black.',
+      it: 'La figlia di Stannis, che insegna a leggere a Gilly nella biblioteca di Castello Nero.',
+    },
+  },
+  smJon44: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The Lord Commander, whom Sam helps with the letters. Sam persuades Jon to ask Roose Bolton for recruits, since the Watch takes no side.',
+      it: 'Il Lord Comandante, che Sam aiuta con le lettere. Sam convince Jon a chiedere reclute a Roose Bolton, perché i Guardiani della notte non si schierano.',
+    },
+  },
+  smAemon45: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester he serves, to whom Sam reads news of Daenerys. Aemon fears for his great-niece, alone in Slaver’s Bay.',
+      it: 'Il maestro che serve, a cui Sam legge le notizie su Daenerys. Aemon teme per la pronipote, sola nella Baia degli Schiavisti.',
+    },
+  },
+  smStannis45: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who knew Sam’s father as a soldier and asks how Sam killed a White Walker. Stannis tells Sam to keep reading about dragonglass.',
+      it: 'Il re, che conosce il padre di Sam come soldato e chiede a Sam come abbia ucciso un Estraneo. Stannis gli dice di continuare a studiare il vetro di drago.',
+    },
+  },
+  smGilly45: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves, to whom Sam speaks of his old wish to train as a maester at the Citadel.',
+      it: 'La donna che ama, a cui Sam parla del vecchio desiderio di diventare maestro alla Cittadella.',
+    },
+  },
+  smAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester he served. Sam sits with Aemon through the night Aemon dies, then speaks at the pyre and lights it.',
+      it: 'Il maestro che serviva. Sam veglia Aemon nella notte in cui Aemon muore, poi parla al rogo e lo accende.',
+    },
+  },
+  smGilly47: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves. Sam is beaten defending her from two brothers, and that night they become lovers.',
+      it: 'La donna che ama. Sam viene picchiato per difenderla da due confratelli, e quella notte diventano amanti.',
+    },
+  },
+  smAlliser47: {
+    character: 'alliser-thorne',
+    type: { en: 'First Ranger', it: 'Primo Ranger' },
+    summary: {
+      en: 'The First Ranger, who warns Sam at Aemon’s pyre that Sam is losing his friends one by one.',
+      it: 'Il Primo Ranger, che al rogo di Aemon avverte Sam che sta perdendo gli amici uno a uno.',
+    },
+  },
+  smJon47: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, who leaves for the north with Tormund. Sam gives Jon dragonglass.',
+      it: 'L’amico che parte verso nord con Tormund. Sam dà a Jon del vetro di drago.',
+    },
+  },
+  smOlly48: {
+    character: 'olly',
+    type: { en: 'Jon’s steward', it: 'Attendente di Jon' },
+    summary: {
+      en: 'Jon’s steward, who brings food and fears the pact with Tormund, who led the raid that killed Olly’s parents. Sam tells Olly that Jon knows what he is doing.',
+      it: 'L’attendente di Jon, che porta da mangiare e teme il patto con Tormund, che ha guidato il raid in cui sono morti i genitori di Olly. Sam rassicura Olly: Jon sa quello che fa.',
+    },
+  },
+  smJon49: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'His friend, back from the north with the free folk Jon saved. Sam tells Jon that each of them would be dead without Jon.',
+      it: 'L’amico tornato dal nord con i bruti che ha salvato. Sam dice a Jon che ognuno di loro sarebbe morto senza Jon.',
+    },
+  },
+  smJon50: {
+    character: 'jon-snow',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The Lord Commander, who lets Sam go to Oldtown to train as a maester and take Aemon’s place. After Sam has gone, Jon’s brothers stab Jon and leave him in the snow.',
+      it: 'Il Lord Comandante, che lascia partire Sam per Vecchia Città, a diventare maestro e prendere il posto di Aemon. Dopo la partenza di Sam, i confratelli pugnalano Jon e lo lasciano nella neve.',
+    },
+  },
+  smGilly50: {
+    character: 'gilly',
+    type: { en: 'Woman he loves', it: 'Donna che ama' },
+    summary: {
+      en: 'The woman he loves, who goes to Oldtown with Sam and her son.',
+      it: 'La donna che ama, che parte per Vecchia Città con Sam e il bambino.',
+    },
+  },
+  smJon231: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'His friend, now Lord Commander, who sends Sam to the Citadel to train as a maester and forbids him to call himself craven.',
+      it: 'L’amico, ora Lord Comandante, che manda Sam alla Cittadella a diventare maestro e gli proibisce di definirsi un codardo.',
+    },
+  },
+  smAemon231: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, who goes with Sam to Oldtown, by sea from Eastwatch.',
+      it: 'Il vecchio maestro, che parte con Sam per Vecchia Città, per mare dal Forte Orientale.',
+    },
+  },
+  smGilly231: {
+    character: 'gilly',
+    type: { en: 'Woman in his care', it: 'Donna affidata a lui' },
+    summary: {
+      en: 'Craster’s daughter, whom Jon sends south with Sam and a baby. She begs Jon to find a wet nurse for the other one.',
+      it: 'La figlia di Craster, che Jon manda a sud con Sam e un bambino. Lei supplica Jon di trovare una balia per l’altro.',
+    },
+  },
+  smDareon231: {
+    character: 'dareon',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'A singer of the Watch, who is to join them at Eastwatch.',
+      it: 'Un cantore dei Guardiani della notte, che si unirà a loro al Forte Orientale.',
+    },
+  },
+  smGilly241: {
+    character: 'gilly',
+    type: { en: 'Woman in his care', it: 'Donna affidata a lui' },
+    summary: {
+      en: 'The wildling woman who grieves all the way across the sea. Aemon shows Sam why: the baby is Mance and Dalla’s son, not Gilly’s.',
+      it: 'La bruta che piange per tutta la traversata. Aemon fa capire a Sam il motivo: il bambino è il figlio di Mance e Dalla, non quello di Gilly.',
+    },
+  },
+  smAemon241: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, failing at sea. Aemon tells Sam to look closely at Gilly’s baby.',
+      it: 'Il vecchio maestro, che in mare si indebolisce. Aemon dice a Sam di guardare bene il bambino di Gilly.',
+    },
+  },
+  smDareon241: {
+    character: 'dareon',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'A singer of the Watch, sailing with them to find recruits, who has only scorn for Gilly.',
+      it: 'Un cantore dei Guardiani della notte in viaggio con loro per cercare reclute, che per Gilly ha solo disprezzo.',
+    },
+  },
+  smJon241: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who swapped Gilly’s son for Mance’s to keep the boy from Melisandre’s fires. Sam cannot believe what Jon has done.',
+      it: 'Il Lord Comandante, che ha scambiato il figlio di Gilly con quello di Mance per sottrarre il bambino ai fuochi di Melisandre. Sam non riesce a credere a ciò che Jon ha fatto.',
+    },
+  },
+  smDareon252: {
+    character: 'dareon',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The singer who leaves them in Braavos for the brothels. When Sam finds him, Dareon is done with the black, and Sam punches him.',
+      it: 'Il cantore che a Braavos li lascia per i bordelli. Quando Sam lo trova, Dareon non vuole più saperne del nero, e Sam gli dà un pugno.',
+    },
+  },
+  smXhondo252: {
+    character: 'xhondo',
+    type: { en: 'Rescuer', it: 'Salvatore' },
+    summary: {
+      en: 'A mate of a ship from the Summer Isles, who pulls Sam out of a canal. Xhondo knows of the dragons Sam has been asking about.',
+      it: 'Un secondo di una nave delle Isole dell’Estate, che ripesca Sam da un canale. Xhondo conosce i draghi di cui Sam va chiedendo.',
+    },
+  },
+  smAemon252: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, sick with fever at an inn in Braavos. Aemon sends Sam back to the docks to learn more of the dragons.',
+      it: 'Il vecchio maestro, febbricitante in una locanda di Braavos. Aemon rimanda Sam al porto a saperne di più sui draghi.',
+    },
+  },
+  smDareon260: {
+    character: 'dareon',
+    type: { en: 'Deserter', it: 'Disertore' },
+    summary: {
+      en: 'The singer who deserted the Watch in Braavos. He dies there, his throat cut.',
+      it: 'Il cantore che a Braavos ha disertato i Guardiani. Lì muore, con la gola tagliata.',
+    },
+  },
+  smAemon261: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester he served, who dies aboard the Summer Islanders’ ship. Sam leads the prayers for Aemon.',
+      it: 'Il vecchio maestro che serviva, morto a bordo della nave delle Isole dell’Estate. Sam guida le preghiere per Aemon.',
+    },
+  },
+  smGilly261: {
+    character: 'gilly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The wildling woman, who means to name Mance’s son after Aemon. Below decks she and Sam become lovers.',
+      it: 'La bruta, che vuole dare il nome di Aemon al figlio di Mance. Sottocoperta lei e Sam diventano amanti.',
+    },
+  },
+  smXhondo261: {
+    character: 'xhondo',
+    type: { en: 'Friend', it: 'Amico' },
+    summary: {
+      en: 'The mate whose news of three dragons gave Aemon strength for a time.',
+      it: 'Il secondo le cui notizie su tre draghi hanno ridato forza ad Aemon per un po’.',
+    },
+  },
+  smAlleras271: {
+    character: 'alleras',
+    type: { en: 'Acolyte', it: 'Accolito' },
+    summary: {
+      en: 'An acolyte called the Sphinx, who hears Sam’s story at the Citadel and takes him to Marwyn.',
+      it: 'Un accolito detto la Sfinge, che ascolta la storia di Sam alla Cittadella e lo porta da Marwyn.',
+    },
+  },
+  smMarwyn271: {
+    character: 'marwyn',
+    type: { en: 'Archmaester', it: 'Arcimaestro' },
+    summary: {
+      en: 'The archmaester who hears Aemon’s message about Daenerys. Marwyn sets out for Slaver’s Bay and tells Sam to win his chain quickly and keep quiet.',
+      it: 'L’arcimaestro che ascolta il messaggio di Aemon su Daenerys. Marwyn parte per la Baia degli Schiavisti e dice a Sam di guadagnarsi in fretta la catena e di tacere.',
+    },
+  },
+  smGilly271: {
+    character: 'gilly',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The wildling woman, whom Sam leaves aboard the ship at Oldtown while he goes to the Citadel.',
+      it: 'La bruta, che Sam lascia a bordo della nave a Vecchia Città mentre va alla Cittadella.',
+    },
+  },
+  aeJon42: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The young steward put forward at the choosing. Aemon breaks the tie with his own vote, and Jon is Lord Commander.',
+      it: 'Il giovane attendente proposto alla scelta. Aemon rompe la parità con il proprio voto, e Jon diventa Lord Comandante.',
+    },
+  },
+  aeAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Candidate', it: 'Candidato' },
+    summary: {
+      en: 'The candidate Janos puts forward, level with Jon until Aemon votes.',
+      it: 'Il candidato proposto da Janos, alla pari con Jon finché non vota Aemon.',
+    },
+  },
+  aeSam42: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, who puts Jon’s name forward at the choosing Aemon oversees.',
+      it: 'Il suo attendente, che propone il nome di Jon alla scelta presieduta da Aemon.',
+    },
+  },
+  aeDaenerys45: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Great-niece', it: 'Pronipote' },
+    summary: {
+      en: 'His great-niece in Slaver’s Bay, alone and under siege. Aemon grieves that he is too old to help her.',
+      it: 'La pronipote nella Baia degli Schiavisti, sola e sotto assedio. Aemon si rammarica di essere troppo vecchio per aiutarla.',
+    },
+  },
+  aeJon45: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who comes to him for counsel before a hard order. Aemon tells Jon to trust his command.',
+      it: 'Il Lord Comandante, che viene a chiedergli consiglio prima di un ordine difficile. Aemon dice a Jon di fidarsi del proprio comando.',
+    },
+  },
+  aeGilly47: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, who brings her son to his bedside. Aemon tells her to leave the Wall with the boy before winter comes.',
+      it: 'La figlia di Craster, che porta il figlio al capezzale di Aemon. Aemon le dice di lasciare la Barriera con il bambino prima dell’inverno.',
+    },
+  },
+  aeSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, who sits with Aemon through the night Aemon dies and speaks at the pyre.',
+      it: 'Il suo attendente, che resta con Aemon nell’ultima notte e parla al rogo.',
+    },
+  },
+  aeJon231: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, who sends him to Oldtown by sea with Sam.',
+      it: 'Il Lord Comandante, che lo manda per mare a Vecchia Città con Sam.',
+    },
+  },
+  aeSam231: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, sent with him to the Citadel to become a maester in Aemon’s place.',
+      it: 'Il suo attendente, mandato con lui alla Cittadella per diventare maestro al posto di Aemon.',
+    },
+  },
+  aeGilly231: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, who travels south with them and a baby.',
+      it: 'La figlia di Craster, che viaggia verso sud con loro e un bambino.',
+    },
+  },
+  aeGilly241: {
+    character: 'gilly',
+    type: { en: 'Craster’s daughter', it: 'Figlia di Craster' },
+    summary: {
+      en: 'Craster’s daughter, grieving at sea. Aemon has Sam look closely at her baby: it is Mance and Dalla’s son, not Gilly’s.',
+      it: 'La figlia di Craster, in lutto durante la traversata. Aemon fa guardare bene a Sam il bambino: è il figlio di Mance e Dalla, non quello di Gilly.',
+    },
+  },
+  aeSam252: {
+    character: 'samwell-tarly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'His steward, whom Aemon, sick with fever in Braavos, sends back to the docks to learn more of the dragons.',
+      it: 'Il suo attendente, che Aemon, febbricitante a Braavos, rimanda al porto a saperne di più sui draghi.',
+    },
+  },
+  aeDaenerys261: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Kinswoman', it: 'Parente' },
+    summary: {
+      en: 'The last of his house, in Slaver’s Bay. At sea Aemon comes to believe she is the one the prophecy foretold, and begs Sam to tell the Citadel.',
+      it: 'L’ultima della sua casata, nella Baia degli Schiavisti. In mare Aemon si convince che sia lei la prescelta della profezia, e supplica Sam di dirlo alla Cittadella.',
+    },
+  },
+  aeXhondo261: {
+    character: 'xhondo',
+    type: { en: 'Bearer of news', it: 'Portatore di notizie' },
+    summary: {
+      en: 'The Summer Islander, whose tale of three dragons gives Aemon strength for a time.',
+      it: 'L’uomo delle Isole dell’Estate, il cui racconto di tre draghi ridà forza ad Aemon per un po’.',
+    },
+  },
+  alJon42: {
+    character: 'jon-snow',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The steward Sam puts forward at the choosing. The vote ties, and Aemon’s vote makes Jon Lord Commander instead of Alliser.',
+      it: 'L’attendente che Sam propone alla scelta. Il voto finisce pari, e quello di Aemon fa eleggere Jon Lord Comandante al posto di Alliser.',
+    },
+  },
+  alJanos42: {
+    character: 'janos-slynt',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The brother who puts Alliser’s name forward at the choosing.',
+      it: 'Il confratello che propone il nome di Alliser alla scelta.',
+    },
+  },
+  alAemon42: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The maester, whose vote breaks the tie for Jon.',
+      it: 'Il maestro, il cui voto rompe la parità a favore di Jon.',
+    },
+  },
+  alJon43: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The new Lord Commander, who names Alliser First Ranger. Alliser stands aside when Jon has Janos taken out to be beheaded.',
+      it: 'Il nuovo Lord Comandante, che nomina Alliser Primo Ranger. Alliser si fa da parte quando Jon fa portare fuori Janos per decapitarlo.',
+    },
+  },
+  alJanos43: {
+    character: 'janos-slynt',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The brother who backed Alliser, beheaded by Jon for refusing an order. Alliser does not stand in the way.',
+      it: 'Il confratello che ha sostenuto Alliser, decapitato da Jon per aver rifiutato un ordine. Alliser non si mette in mezzo.',
+    },
+  },
+  alSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Jon’s friend', it: 'Amico di Jon' },
+    summary: {
+      en: 'Jon’s friend, whom Alliser warns at Aemon’s pyre that Sam is losing his friends one by one.',
+      it: 'L’amico di Jon, che Alliser avverte al rogo di Aemon: Sam sta perdendo gli amici uno a uno.',
+    },
+  },
+  alAemon47: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester, who dies of old age at Castle Black.',
+      it: 'Il vecchio maestro, morto di vecchiaia a Castello Nero.',
+    },
+  },
+  alJon49: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, back with the free folk. Alliser lets them through, and tells Jon that such a good heart may get them all killed.',
+      it: 'Il Lord Comandante, tornato con i bruti. Alliser li fa passare e dice a Jon che un cuore così buono potrebbe farli uccidere tutti.',
+    },
+  },
+  alTormund49: {
+    character: 'tormund',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'The wildling who once wounded Alliser, back with the free folk Jon saved. Alliser opens the gate to them.',
+      it: 'Il bruto che un tempo ha ferito Alliser, tornato con i bruti salvati da Jon. Alliser apre loro il cancello.',
+    },
+  },
+  alJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whom Olly brings out to a gathering of brothers. Alliser stabs Jon first, for the Watch, and the others follow.',
+      it: 'Il Lord Comandante, che Olly attira fuori davanti a un gruppo di confratelli. Alliser pugnala Jon per primo, per i Guardiani, e gli altri lo seguono.',
+    },
+  },
+  alOlly50: {
+    character: 'olly',
+    type: { en: 'Fellow mutineer', it: 'Complice' },
+    summary: {
+      en: 'Jon’s steward, who brings Jon out and strikes the last blow.',
+      it: 'L’attendente di Jon, che attira Jon fuori e sferra l’ultimo colpo.',
+    },
+  },
+  jaAlliser42: {
+    character: 'alliser-thorne',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The knight whose name Janos puts forward at the choosing. Alliser loses to Jon on Aemon’s vote.',
+      it: 'Il cavaliere di cui Janos propone il nome alla scelta. Alliser perde contro Jon per il voto di Aemon.',
+    },
+  },
+  jaJon42: {
+    character: 'jon-snow',
+    type: { en: 'Rival', it: 'Rivale' },
+    summary: {
+      en: 'The steward chosen Lord Commander instead of Alliser.',
+      it: 'L’attendente eletto Lord Comandante al posto di Alliser.',
+    },
+  },
+  jaJon43: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander, whose order to man an abandoned castle Janos refuses before the hall. Jon beheads Janos for it in the yard.',
+      it: 'Il Lord Comandante, di cui Janos rifiuta davanti alla sala l’ordine di presidiare un castello abbandonato. Per questo Jon decapita Janos nel cortile.',
+    },
+  },
+  jaOlly43: {
+    character: 'olly',
+    type: { en: 'Steward', it: 'Attendente' },
+    summary: {
+      en: 'Jon’s steward, who brings Jon the sword for Janos’s execution.',
+      it: 'L’attendente di Jon, che porta a Jon la spada per l’esecuzione di Janos.',
+    },
+  },
+  jaAlliser43: {
+    character: 'alliser-thorne',
+    type: { en: 'Ally', it: 'Alleato' },
+    summary: {
+      en: 'The knight Janos backed, who stands aside when Jon has Janos dragged out.',
+      it: 'Il cavaliere che Janos ha sostenuto, e che si fa da parte quando Jon fa trascinare fuori Janos.',
+    },
+  },
+  jaStannis43: {
+    character: 'stannis-baratheon',
+    type: { en: 'King', it: 'Re' },
+    summary: {
+      en: 'The king, who watches Jon behead Janos and nods.',
+      it: 'Il re, che guarda Jon decapitare Janos e approva con un cenno.',
+    },
+  },
+  daSam241: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'The brother he sails south with, bound for the Citadel. Dareon is to find recruits for the Watch on the way.',
+      it: 'Il confratello con cui viaggia per mare verso sud, diretto alla Cittadella. Dareon dovrà cercare reclute per i Guardiani lungo la strada.',
+    },
+  },
+  daGilly241: {
+    character: 'gilly',
+    type: { en: 'Wildling', it: 'Bruta' },
+    summary: {
+      en: 'The wildling woman aboard, for whom he has only scorn.',
+      it: 'La bruta a bordo, per cui ha solo disprezzo.',
+    },
+  },
+  daAemon241: {
+    character: 'aemon',
+    type: { en: 'Maester', it: 'Maestro' },
+    summary: {
+      en: 'The old maester sailing south with them.',
+      it: 'Il vecchio maestro in viaggio verso sud con loro.',
+    },
+  },
+  daSam252: {
+    character: 'samwell-tarly',
+    type: { en: 'Brother', it: 'Confratello' },
+    summary: {
+      en: 'The brother he leaves in Braavos. When Sam finds him in a brothel, Dareon says he is done with the black, and Sam punches him.',
+      it: 'Il confratello che lascia a Braavos. Quando Sam lo trova in un bordello, Dareon dice di non volerne più sapere del nero, e Sam gli dà un pugno.',
+    },
+  },
+  daArya260: {
+    character: 'arya-stark',
+    type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
+    summary: {
+      en: 'A girl selling clams on the canals, who meets him outside a brothel and is angry that he deserted. He is found in a canal with his throat cut, and Arya says she killed him.',
+      it: 'Una ragazza che vende vongole sui canali, arrabbiata con Dareon perché ha disertato, che lo incontra fuori da un bordello. Dareon viene trovato in un canale con la gola tagliata, e Arya dice di averlo ucciso.',
+    },
+  },
+  otJon50: {
+    character: 'jon-snow',
+    type: { en: 'Lord Commander', it: 'Lord Comandante' },
+    summary: {
+      en: 'The Lord Commander who brought the free folk through the Wall. Othell is among the brothers who stab Jon, for the Watch, and leave him in the snow.',
+      it: 'Il Lord Comandante che ha fatto passare i bruti oltre la Barriera. Othell è tra i confratelli che pugnalano Jon, per i Guardiani, e lo lasciano nella neve.',
+    },
+  },
+  otAlliser50: {
+    character: 'alliser-thorne',
+    type: { en: 'Fellow mutineer', it: 'Complice' },
+    summary: {
+      en: 'The First Ranger, who stabs Jon first.',
+      it: 'Il Primo Ranger, che pugnala Jon per primo.',
+    },
+  },
+  otOlly50: {
+    character: 'olly',
+    type: { en: 'Fellow mutineer', it: 'Complice' },
+    summary: {
+      en: 'Jon’s steward, who brings Jon out to the brothers and strikes last.',
+      it: 'L’attendente di Jon, che lo attira fuori davanti ai confratelli e colpisce per ultimo.',
+    },
+  },
+  ghSam47: {
+    character: 'samwell-tarly',
+    type: { en: 'Master’s friend', it: 'Amico del padrone' },
+    summary: {
+      en: 'Jon’s friend. When two brothers beat Sam for defending Gilly, Ghost comes to their rescue.',
+      it: 'L’amico di Jon. Quando due confratelli picchiano Sam che difende Gilly, Ghost accorre in loro aiuto.',
+    },
+  },
+  ghJon50: {
+    character: 'jon-snow',
+    type: { en: 'Master', it: 'Padrone' },
+    summary: {
+      en: 'His master, now Lord Commander, whom his own brothers stab and leave in the snow.',
+      it: 'Il suo padrone, ora Lord Comandante, che i confratelli pugnalano e lasciano nella neve.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Braavos (#1860), stage 5: Arya at the House of Black and White, Jaqen in
+ * the show and Meryn Trant's journey there in the show, through season 5
+ * (episodes 41–50) and A Feast for Crows (chapters 226–271). The two media
+ * tell different stories: the show's kindly man is Jaqen, the books' is a
+ * priest with no name, who says he does not know Jaqen's name; the show's
+ * Brusco is a brothel's doorman, the books' a fishmonger; the show's
+ * Meryn comes to Braavos and dies there, the books' stays at court; the
+ * books' Arya kills Dareon. So almost every card belongs to one medium. A
+ * show entry is ordered by the chapter its episode adapts for Arya (the
+ * Game of Thrones Wiki's "In the books" lists): 232 for "The House of
+ * Black and White" (42), 248 for "High Sparrow" (43), 260 for "Unbowed,
+ * Unbent, Unbroken" (46), "Hardhome" (48) and "Mother's Mercy" (50), 336
+ * for "The Dance of Dragons" (49), and Meryn's 344, as his steps are. A
+ * book entry is ordered by the episode that adapts its chapter: 42 for
+ * Arya I (232), 43 for Arya II (248) and 50 for Cat of the Canals (260).
+ * Nothing from A Dance with Dragons is told: Arya is still blind for a
+ * book reader at 271. Facts from the Game of Thrones Wiki's season-5
+ * episode pages and A Wiki of Ice and Fire's Feast chapters 6, 22 and 34.
+ */
+const braavos5 = {
+  // Arya Stark, the show: "The House of Black and White" (42) to
+  // "Mother's Mercy" (50).
+  aryJaqen42: {
+    character: 'jaqen-hghar',
+    type: { en: 'Man who takes her in', it: 'Uomo che la accoglie' },
+    summary: {
+      en: 'The man who gave her the coin. At the temple an old man turns her away. Days later he gives back the coin she threw in the water, takes off his face to show Jaqen’s, and lets her in.',
+      it: 'L’uomo che le ha dato la moneta. Al tempio un vecchio la respinge. Giorni dopo il vecchio le restituisce la moneta che lei aveva gettato in acqua, si toglie il volto mostrando quello di Jaqen e la fa entrare.',
+    },
+  },
+  aryJaqen43: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen sets her to cleaning the temple. To become no one she throws her clothes and silver into the water, but hides Needle. Then Jaqen lets her wash the dead.',
+      it: 'Jaqen la mette a pulire il tempio. Per diventare nessuno Arya getta in acqua i vestiti e l’argento, ma nasconde Ago. Poi Jaqen le fa lavare i morti.',
+    },
+  },
+  aryJaqen46: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'In the game of faces Jaqen strikes her each time she lies. Once Arya has got a sick girl to drink from the temple’s well, Jaqen takes Arya to the Hall of Faces and tells Arya she is ready to be someone else.',
+      it: 'Nel gioco dei volti Jaqen la colpisce ogni volta che mente. Arya convince una ragazzina malata a bere dalla fonte del tempio; poi Jaqen porta Arya nella Sala dei Volti e le dice che lei è pronta a essere qualcun altro.',
+    },
+  },
+  aryJaqen48: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'As Lanna, selling shellfish in the streets, she shows Jaqen she can be someone else. Jaqen sends her to kill a man who insures ships and does not pay, and gives her a vial of poison.',
+      it: 'Nei panni di Lanna, che vende molluschi per le strade, Arya dimostra a Jaqen di saper essere qualcun altro. Jaqen la manda a uccidere un uomo che assicura le navi e non paga, e le dà una fiala di veleno.',
+    },
+  },
+  aryJaqen49: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen sent her to kill a man who insures ships. She lets that man be to follow Meryn, and lies to Jaqen that the man did not want her oysters.',
+      it: 'Jaqen l’ha mandata a uccidere un uomo che assicura le navi. Arya lascia stare quell’uomo per seguire Meryn, e a Jaqen racconta la bugia che l’uomo non voleva ostriche.',
+    },
+  },
+  aryJaqen50: {
+    character: 'jaqen-hghar',
+    type: { en: 'Teacher in the temple', it: 'Maestro del tempio' },
+    summary: {
+      en: 'Jaqen tells her that Meryn’s life was not hers to take, drinks poison and collapses. Then Arya sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body Arya finds her own, and loses her sight.',
+      it: 'Jaqen le dice che la vita di Meryn non spettava a lei, beve un veleno e crolla a terra. Poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra trova il proprio, e perde la vista.',
+    },
+  },
+  aryMeryn49: {
+    character: 'meryn-trant',
+    type: { en: 'Name on her list', it: 'Nome nella lista' },
+    summary: {
+      en: 'A knight of the Kingsguard, one of the names she recites every day. She sees Meryn step off a boat in Braavos as Mace Tyrell’s guard, and follows Meryn to a brothel.',
+      it: 'Un cavaliere della Guardia reale, uno dei nomi che Arya ripete ogni giorno. Vede Meryn scendere da una barca a Braavos come guardia di Mace Tyrell, e segue Meryn fino a un bordello.',
+    },
+  },
+  aryBrusco49: {
+    character: 'brusco',
+    type: { en: 'Doorman', it: 'Buttafuori' },
+    summary: {
+      en: 'The doorman of the brothel Meryn visits. Brusco would turn her and her oysters away, until one of the women tells Brusco to let Arya in.',
+      it: 'Il buttafuori del bordello dove va Meryn. Brusco vorrebbe mandare via Arya e le ostriche, finché una delle donne non dice a Brusco di far entrare Arya.',
+    },
+  },
+  aryMeryn50: {
+    character: 'meryn-trant',
+    type: { en: 'Man she kills', it: 'Uomo che uccide' },
+    summary: {
+      en: 'A name on her list. Wearing the face of the sick girl who drank the temple’s water, Arya waits for Meryn in the brothel, then shows her own face, names Syrio and cuts Meryn’s throat.',
+      it: 'Un nome della lista di Arya. Con il volto della ragazzina malata a cui ha dato l’acqua del tempio, Arya aspetta Meryn nel bordello, poi mostra il proprio volto, nomina Syrio e taglia la gola a Meryn.',
+    },
+  },
+  arySyrio50: {
+    character: 'syrio-forel',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'Her sword master. Before she kills Meryn Trant, Arya reminds Meryn that he killed Syrio.',
+      it: 'Il maestro di spada di Arya. Prima di uccidere Meryn Trant, Arya rinfaccia a Meryn la morte di Syrio.',
+    },
+  },
+  // Arya Stark, the books: Arya I (232), Arya II (248) and Cat of the
+  // Canals (260).
+  aryTernesio232: {
+    character: 'ternesio-terys',
+    type: { en: 'Captain', it: 'Capitano' },
+    summary: {
+      en: 'The captain of the ship that carries her to Braavos. She wanted him to sail for the Wall. Before the customs men come aboard, Ternesio has his elder son row her to the House of Black and White.',
+      it: 'Il capitano della nave che la porta a Braavos. Arya voleva che la portasse alla Barriera. Prima che salgano a bordo gli uomini della dogana, Ternesio la fa portare in barca dal figlio maggiore fino alla Casa del Bianco e del Nero.',
+    },
+  },
+  aryJaqen232: {
+    character: 'jaqen-hghar',
+    type: { en: 'Helper', it: 'Alleato' },
+    summary: {
+      en: 'The man who gave her the coin. She came to Braavos thinking Jaqen might be from there, as Syrio was.',
+      it: 'L’uomo che le ha dato la moneta. Arya è venuta a Braavos pensando che Jaqen potesse essere di lì, come Syrio.',
+    },
+  },
+  arySyrio232: {
+    character: 'syrio-forel',
+    type: { en: 'Teacher', it: 'Maestro' },
+    summary: {
+      en: 'The sword master her father hired for her, who came from Braavos. She thinks of Syrio as she reaches the city.',
+      it: 'Il maestro di spada che il padre le aveva trovato, venuto da Braavos. Arya pensa a Syrio mentre arriva in città.',
+    },
+  },
+  aryWaif248: {
+    character: 'waif',
+    type: { en: 'Teacher', it: 'Maestra' },
+    summary: {
+      en: 'A girl of the temple who looks like a child but is a grown woman. They teach each other their languages, and the waif teaches Arya to read a lie on a face.',
+      it: 'Una ragazza del tempio che sembra una bambina ma è una donna adulta. Si insegnano a vicenda le loro lingue, e l’Orfana insegna ad Arya a leggere una bugia su un volto.',
+    },
+  },
+  aryJaqen248: {
+    character: 'jaqen-hghar',
+    type: { en: 'Helper', it: 'Alleato' },
+    summary: {
+      en: 'The man who gave her the coin. When she asks the old priest how to change her face as Jaqen did, the priest says that name is unknown to him, and says it takes years of prayer and study.',
+      it: 'L’uomo che le ha dato la moneta. Quando Arya chiede al vecchio sacerdote come cambiare volto come faceva Jaqen, il sacerdote dice di non conoscere quel nome, e che servono anni di preghiera e di studio.',
+    },
+  },
+  aryDareon260: {
+    character: 'dareon',
+    type: { en: 'Deserter she kills', it: 'Disertore che uccide' },
+    summary: {
+      en: 'A black brother who has deserted, singing in Braavos. At the black moon she tells the old priest that Dareon’s throat has been cut, and that Arya of House Stark killed Dareon.',
+      it: 'Un confratello dei Guardiani della notte che ha disertato e canta a Braavos. Alla luna nera Arya dice al vecchio sacerdote che Dareon è morto con la gola tagliata, e che a uccidere Dareon è stata Arya della Casa Stark.',
+    },
+  },
+  aryBrusco260: {
+    character: 'brusco',
+    type: { en: 'Employer', it: 'Datore di lavoro' },
+    summary: {
+      en: 'The fishmonger she sells clams for as Cat of the Canals. She sleeps in a bed with his daughters, and brings him the coin she earns.',
+      it: 'Il pescivendolo per cui vende vongole come Cat dei Canali. Dorme in un letto con le figlie di Brusco, e gli porta le monete che guadagna.',
+    },
+  },
+  aryWaif260: {
+    character: 'waif',
+    type: { en: 'Teacher', it: 'Maestra' },
+    summary: {
+      en: 'At the black moon Arya learns poisons from the waif and hears the waif’s story, a part of it a lie. At the old priest’s word the waif brings Arya warm milk, and the next morning Arya wakes blind.',
+      it: 'Alla luna nera Arya impara i veleni dall’Orfana e ascolta la storia dell’Orfana, in parte una bugia. Su ordine del vecchio sacerdote l’Orfana porta ad Arya del latte caldo, e la mattina dopo Arya si sveglia cieca.',
+    },
+  },
+  // Jaqen H'ghar, the show: the books' priest at the temple is not Jaqen,
+  // so his book page keeps the cards stage 4 left.
+  jaqArya42: {
+    character: 'arya-stark',
+    type: { en: 'Girl he takes in', it: 'Ragazza che accoglie' },
+    summary: {
+      en: 'The girl he got out of Harrenhal, at the temple’s door with his coin. Wearing an old man’s face he turns her away. Days later he shows her Jaqen’s face and lets her in, to become no one.',
+      it: 'La ragazza che ha fatto uscire da Harrenhal, alla porta del tempio con la moneta di Jaqen. Con il volto di un vecchio la respinge. Giorni dopo le mostra il volto di Jaqen e la fa entrare, perché diventi nessuno.',
+    },
+  },
+  jaqArya43: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'The girl he sets to cleaning the temple. She cannot be no one in Arya Stark’s clothes, so she throws them and her silver into the water, but hides Needle. Then he lets her wash the dead.',
+      it: 'La ragazza che mette a pulire il tempio. Non può essere nessuno con i vestiti di Arya Stark, così li getta in acqua con l’argento, ma nasconde Ago. Poi le fa lavare i morti.',
+    },
+  },
+  jaqArya46: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'In the game of faces he strikes her each time she lies. Once Arya has got a sick girl to drink from the temple’s well, he takes Arya to the Hall of Faces: Arya is not ready to be no one, but ready to be someone else.',
+      it: 'Nel gioco dei volti la colpisce ogni volta che mente. Arya convince una ragazzina malata a bere dalla fonte del tempio; poi lui porta Arya nella Sala dei Volti: Arya non è pronta a essere nessuno, ma è pronta a essere qualcun altro.',
+    },
+  },
+  jaqArya48: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'As Lanna, selling shellfish, she shows him she can be someone else. He sends her to kill a man who insures ships and does not pay, and gives her a vial of poison.',
+      it: 'Nei panni di Lanna, che vende molluschi, Arya gli dimostra di saper essere qualcun altro. Jaqen la manda a uccidere un uomo che assicura le navi e non paga, e le dà una fiala di veleno.',
+    },
+  },
+  jaqArya49: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'She comes back without killing the man who insures ships, and says that man did not want her oysters. She promises to do it the next day.',
+      it: 'Torna senza aver ucciso l’uomo che assicura le navi, e dice che quell’uomo non voleva ostriche. Promette di farlo il giorno dopo.',
+    },
+  },
+  jaqArya50: {
+    character: 'arya-stark',
+    type: { en: 'Pupil', it: 'Allieva' },
+    summary: {
+      en: 'She kills Meryn Trant, a life that was not hers to take. Jaqen drinks poison and collapses, then Arya sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body Arya finds her own, and loses her sight.',
+      it: 'Uccide Meryn Trant, una vita che non spettava a lei. Jaqen beve un veleno e crolla a terra, poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra trova il proprio, e perde la vista.',
+    },
+  },
+  // Meryn Trant, the show: "Sons of the Harpy" (44) and "Mother's Mercy"
+  // (50). In the books he stays at court in King's Landing, so his book
+  // page keeps its stage-4 cards.
+  merMace44: {
+    character: 'mace-tyrell',
+    type: { en: 'Lord he guards', it: 'Lord che scorta' },
+    summary: {
+      en: 'The master of coin. Cersei sends Meryn with Mace to Braavos, to guard Mace on the way to the Iron Bank.',
+      it: 'Il maestro del conio. Cersei manda Meryn a Braavos con Mace, come scorta di Mace fino alla Banca di Ferro.',
+    },
+  },
+  merCersei44: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who sends Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'La regina madre, che manda Meryn a Braavos come scorta di Mace Tyrell.',
+    },
+  },
+  merCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who sent Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'La regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
+    },
+  },
+  merArya50: {
+    character: 'arya-stark',
+    type: { en: 'Girl who kills him', it: 'Ragazza che lo uccide' },
+    summary: {
+      en: 'Eddard Stark’s younger daughter. In a Braavos brothel, wearing another girl’s face, Arya stabs Meryn, names Syrio and cuts Meryn’s throat.',
+      it: 'La figlia minore di Eddard Stark. In un bordello di Braavos, con il volto di un’altra ragazza, Arya pugnala Meryn, nomina Syrio e taglia la gola a Meryn.',
+    },
+  },
+  merSyrio50: {
+    character: 'syrio-forel',
+    type: { en: 'Enemy', it: 'Nemico' },
+    summary: {
+      en: 'Arya’s sword master, who stood in Meryn’s way with a wooden sword. Before she kills Meryn, Arya reminds Meryn that he killed Syrio.',
+      it: 'Il maestro di spada di Arya, che ha sbarrato la strada a Meryn con una spada di legno. Prima di uccidere Meryn, Arya rinfaccia a Meryn la morte di Syrio.',
+    },
+  },
+  merMace50: {
+    character: 'mace-tyrell',
+    type: { en: 'Lord he guarded', it: 'Lord che scortava' },
+    summary: {
+      en: 'The master of coin, whom Meryn guarded on the way to the Iron Bank in Braavos.',
+      it: 'Il maestro del conio, che Meryn ha scortato fino alla Banca di Ferro a Braavos.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
+/**
+ * Stage 5, Meereen (#1863): Daenerys's rule of the city, the Sons of the
+ * Harpy, Hizdahr, Barristan's death, the great pit and Drogon, all in the
+ * show (episodes 41-50). A Feast for Crows has no Daenerys chapter: the books
+ * tell this Meereen in A Dance with Dragons, past the stage, so no book card
+ * tells it (#852) and every entry here is `source: 'episode'`. Its chapter
+ * only orders it: the chapter of A Dance with Dragons its episode adapts for
+ * the scene (the Game of Thrones Wiki's "In the books" lists): 274
+ * (Daenerys I) for 41, and for 42, whose list names only A Storm of Swords'
+ * Daenerys VI (215, where Daenerys's and Barristan's book entries sit); 283
+ * (Daenerys II) for 44; 295 (Daenerys IV) for 45; 315 (Daenerys VII) for 47;
+ * 338 (Tyrion XII) for 48; 324 (Daenerys IX) for 49; 343 (Daenerys X) for
+ * the Dothraki Sea in 50. Barristan dies in 44 (the episode's deaths list)
+ * and keeps the cards he dies with. The books' Barristan lives.
+ */
+const meereen5 = {
+  daeGreyWorm41: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. When the Sons of the Harpy kill one of the Unsullied in a brothel, Daenerys orders Grey Worm to find the killers, and has the dead man buried in the Temple of the Graces.',
+      it: 'Il comandante dei suoi Immacolati. Quando i Figli dell’Arpia uccidono uno degli Immacolati in un bordello, Daenerys ordina a Verme Grigio di trovare gli assassini, e fa seppellire il morto nel Tempio delle Grazie.',
+    },
+  },
+  daeDaario41: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, back from a mission to Yunkai. Daenerys refuses to reopen the fighting pits; Daario, who learned to fight in them as a boy, urges her to think again.',
+      it: 'Il comandante dei Secondi Figli, di ritorno da una missione a Yunkai. Daenerys rifiuta di riaprire le fosse da combattimento; Daario, che da ragazzo ha imparato a combattere proprio lì, la esorta a ripensarci.',
+    },
+  },
+  daeRhaegal41: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The green dragon, chained with Viserion in the catacombs under the pyramid. When Daenerys goes down to them, the two dragons lunge at her, and she hurries out.',
+      it: 'Il drago verde, incatenato con Viserion nelle catacombe sotto la piramide. Quando Daenerys scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
+    },
+  },
+  daeViserion41: {
+    character: 'viserion',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The cream dragon, chained with Rhaegal in the catacombs under the pyramid. When Daenerys goes down to them, the two dragons lunge at her, and she hurries out.',
+      it: 'Il drago color crema, incatenato con Rhaegal nelle catacombe sotto la piramide. Quando Daenerys scende da loro, i due draghi le si avventano contro, e lei esce in fretta.',
+    },
+  },
+  daeBarristan42: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. When her council cannot agree on a captured Son of the Harpy, Barristan tells her that King Aerys, her father, was truly mad, and called his killings justice. She promises the prisoner a trial; when a freedman of her council kills the prisoner first, she has the freedman executed in public.',
+      it: 'Il suo vecchio cavaliere. Quando il consiglio non sa che cosa fare di un Figlio dell’Arpia catturato, Barristan le racconta che re Aerys, il padre di Daenerys, era davvero pazzo, e chiamava giustizia le sue uccisioni. Lei promette un processo al prigioniero; quando un liberto del consiglio uccide il prigioniero prima del processo, Daenerys fa giustiziare il liberto in pubblico.',
+    },
+  },
+  daeDrogon42: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, the largest of her three. He burned a goatherd’s small daughter and flew off. One night he lands above Daenerys’s balcony, sniffs her outstretched hand and flies away again.',
+      it: 'Il drago nero, il più grande dei suoi tre. Ha bruciato la figlioletta di un pastore di capre ed è volato via. Una notte si posa sopra il balcone di Daenerys, le annusa la mano tesa e riparte in volo.',
+    },
+  },
+  daeDaario42: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, who uses his men as spies in the city. Daario and Grey Worm track down a Son of the Harpy hiding behind a false wall.',
+      it: 'Il comandante dei Secondi Figli, che usa i suoi uomini come spie in città. Con Verme Grigio scova un Figlio dell’Arpia nascosto dietro una parete finta.',
+    },
+  },
+  daeBarristan44: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight. He tells her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gives Barristan the day off. In the city he comes to Grey Worm’s aid against the Sons of the Harpy, kills seven of them and dies of a wound from the eighth.',
+      it: 'Il suo vecchio cavaliere. Le racconta che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei dà a Barristan il giorno libero. In città corre in aiuto di Verme Grigio contro i Figli dell’Arpia, ne uccide sette e muore per la ferita inferta dall’ottavo.',
+    },
+  },
+  daeHizdahr44: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Petitioner', it: 'Supplice' },
+    summary: {
+      en: 'A nobleman of Meereen. On the first day of the fighting season he asks her once more to reopen the pits, to bring the city together. She refuses.',
+      it: 'Un nobile di Meereen. Nel primo giorno della stagione dei combattimenti le chiede ancora una volta di riaprire le fosse, per riunire la città. Lei rifiuta.',
+    },
+  },
+  daeGreyWorm44: {
+    character: 'grey-worm',
+    type: { en: 'Unsullied commander', it: 'Comandante degli Immacolati' },
+    summary: {
+      en: 'The commander of her Unsullied. The Sons of the Harpy ambush his patrol in the streets. Badly wounded, Grey Worm spears the man who stabbed Barristan, then collapses.',
+      it: 'Il comandante dei suoi Immacolati. Per le strade i Figli dell’Arpia tendono un’imboscata alla pattuglia di Verme Grigio. Gravemente ferito, Verme Grigio trafigge con la lancia l’uomo che ha colpito Barristan, poi crolla.',
+    },
+  },
+  daeDaario44: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. He tells her the day’s petitioners are waiting, Hizdahr zo Loraq first among them, and promises to guard her while Barristan has the day off.',
+      it: 'Il comandante dei Secondi Figli. Le annuncia che i supplici del giorno la aspettano, primo fra tutti Hizdahr zo Loraq, e le promette di proteggerla mentre Barristan ha il giorno libero.',
+    },
+  },
+  daeHizdahr45: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'A nobleman of Meereen. Daenerys has him and the heads of the other great families taken to her dragons, which burn and devour one of the men. Then, in Hizdahr’s cell, she tells Hizdahr she will reopen the pits for free men, and marry him.',
+      it: 'Un nobile di Meereen. Daenerys fa portare Hizdahr e i capi delle altre grandi famiglie davanti ai suoi draghi, che bruciano e divorano uno degli uomini. Poi, nella cella di Hizdahr, gli dice che riaprirà le fosse agli uomini liberi e che lo sposerà.',
+    },
+  },
+  daeBarristan45: {
+    character: 'barristan-selmy',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Her old knight, killed by the Sons of the Harpy. Daenerys and Daario watch over Barristan’s body.',
+      it: 'Il suo vecchio cavaliere, ucciso dai Figli dell’Arpia. Daenerys e Daario vegliano sul corpo di Barristan.',
+    },
+  },
+  daeMissandei45: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter, who watches over the wounded Grey Worm. Daenerys asks Missandei whether to reopen the pits. Missandei answers that the queen has sometimes taken advice and sometimes overruled it.',
+      it: 'La sua interprete, che veglia sul ferito Verme Grigio. Daenerys chiede a Missandei se riaprire le fosse. Missandei risponde che la regina a volte ha seguito i consigli e a volte li ha respinti.',
+    },
+  },
+  daeRhaegal45: {
+    character: 'rhaegal',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The green dragon, chained under the pyramid. Before the heads of Meereen’s great families, Rhaegal sets one of the men alight, and Rhaegal and Viserion tear the body apart.',
+      it: 'Il drago verde, incatenato sotto la piramide. Davanti ai capi delle grandi famiglie di Meereen, Rhaegal dà fuoco a uno degli uomini, e Rhaegal e Viserion ne fanno a pezzi il corpo.',
+    },
+  },
+  daeDaario45: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. He urges her to pull back to the pyramid and hunt the Sons of the Harpy from there. She rounds up the heads of the great families instead, and at her nod Daario pushes one of the men towards her dragons.',
+      it: 'Il comandante dei Secondi Figli. Le consiglia di ritirarsi nella piramide e dare da lì la caccia ai Figli dell’Arpia. Lei invece fa radunare i capi delle grandi famiglie, e a un cenno della regina Daario spinge uno degli uomini verso i draghi.',
+    },
+  },
+  daeHizdahr47: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'The nobleman she is to marry. Hizdahr persuades her to visit the lesser pits, where the fighters for the great pit are tested.',
+      it: 'Il nobile che Daenerys sposerà. Hizdahr la convince a visitare le fosse minori, dove si mettono alla prova i combattenti per la grande fossa.',
+    },
+  },
+  daeDaario47: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons. She refuses to marry Daario instead of Hizdahr. Daario advises her to gather the masters on the day the pits reopen and kill them all; she will not be known as a butcher.',
+      it: 'Il comandante dei Secondi Figli. Lei rifiuta di sposare Daario al posto di Hizdahr. Daario le consiglia di radunare i padroni il giorno in cui riapriranno le fosse e di ucciderli tutti; lei non vuole passare per una macellaia.',
+    },
+  },
+  daeJorah47: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser, whom she banished. Sold as a fighter, Jorah wins his bout in a lesser pit before her, and when he shows his face she orders him taken away. Jorah has brought her a gift.',
+      it: 'Il suo più vecchio consigliere, bandito da Daenerys. Venduto come combattente, Jorah vince uno scontro in una fossa minore davanti a lei, e quando lui si mostra la regina ordina di portarlo via. Jorah le ha portato un dono.',
+    },
+  },
+  daeTyrion47: {
+    character: 'tyrion-lannister',
+    type: { en: 'Jorah’s gift', it: 'Dono di Jorah' },
+    summary: {
+      en: 'Tyrion Lannister, whom Jorah brings her as a gift. In the pit Tyrion tells her who he is.',
+      it: 'Tyrion Lannister, che Jorah le porta in dono. Nella fossa Tyrion le dice chi è.',
+    },
+  },
+  daeTyrion48: {
+    character: 'tyrion-lannister',
+    type: { en: 'Adviser', it: 'Consigliere' },
+    summary: {
+      en: 'Tyrion Lannister, who came to her as Jorah’s gift. She spares Tyrion, takes away his wine and makes him her adviser. Tyrion urges her to stay and rule Meereen; she means to go to Westeros and end the great houses’ struggle for power, not win it.',
+      it: 'Tyrion Lannister, arrivato da lei come dono di Jorah. Lei risparmia Tyrion, gli toglie il vino e ne fa il suo consigliere. Tyrion le suggerisce di restare a governare Meereen; Daenerys vuole andare a Westeros e porre fine alla lotta tra le grandi casate, non vincerla.',
+    },
+  },
+  daeJorah48: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser. Tyrion tells her that Jorah is devoted to her but cannot be trusted at her side, and she banishes Jorah from Meereen again.',
+      it: 'Il suo più vecchio consigliere. Tyrion le dice che Jorah le è devoto ma non ci si può fidare di lui al fianco della regina, e lei bandisce di nuovo Jorah da Meereen.',
+    },
+  },
+  daeHizdahr49: {
+    character: 'hizdahr-zo-loraq',
+    type: { en: 'Betrothed', it: 'Promesso sposo' },
+    summary: {
+      en: 'The nobleman she was to marry. He arrives late at the great pit and has her start the games with a clap. There the Sons of the Harpy kill Hizdahr.',
+      it: 'Il nobile che Daenerys doveva sposare. Arriva in ritardo alla grande fossa e le fa dare inizio ai giochi con un battito di mani. Lì i Figli dell’Arpia uccidono Hizdahr.',
+    },
+  },
+  daeJorah49: {
+    character: 'jorah-mormont',
+    type: { en: 'Banished knight', it: 'Cavaliere bandito' },
+    summary: {
+      en: 'Her oldest adviser, banished from the city. Jorah wins the melee in the great pit, then kills a Son of the Harpy behind Daario with a thrown spear, and with Daario gets her out of the royal box.',
+      it: 'Il suo più vecchio consigliere, bandito dalla città. Jorah vince la mischia nella grande fossa, poi uccide con una lancia un Figlio dell’Arpia alle spalle di Daario, e insieme a Daario porta la regina via dal palco reale.',
+    },
+  },
+  daeDrogon49: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, the largest of her three. When the Sons of the Harpy close in on her in the great pit, Drogon comes down and burns them. She tries to pull the spears from his hide, climbs on his back, and Drogon flies off with her.',
+      it: 'Il drago nero, il più grande dei suoi tre. Quando i Figli dell’Arpia accerchiano Daenerys nella grande fossa, Drogon scende e li brucia. Lei cerca di strappargli le lance dal corpo, gli sale in groppa, e Drogon vola via con lei.',
+    },
+  },
+  daeMissandei49: {
+    character: 'missandei',
+    type: { en: 'Interpreter', it: 'Interprete' },
+    summary: {
+      en: 'Her interpreter, whom Tyrion gets out of the royal box when the Sons of the Harpy attack. Surrounded in the great pit, Daenerys takes Missandei’s hand, then flies off on Drogon.',
+      it: 'La sua interprete, che Tyrion porta via dal palco reale quando attaccano i Figli dell’Arpia. Accerchiata nella grande fossa, Daenerys prende la mano di Missandei, poi vola via su Drogon.',
+    },
+  },
+  daeDaario49: {
+    character: 'daario-naharis',
+    type: { en: 'Lover', it: 'Amante' },
+    summary: {
+      en: 'The commander of the Second Sons, who needles Hizdahr through the first fight at the great pit. When the Sons of the Harpy attack, Daario and Jorah get her out of the royal box, and Daario watches her fly off on Drogon.',
+      it: 'Il comandante dei Secondi Figli, che punzecchia Hizdahr per tutto il primo scontro nella grande fossa. Quando attaccano i Figli dell’Arpia, Daario e Jorah portano la regina via dal palco reale, e Daario la guarda volare via su Drogon.',
+    },
+  },
+  daeDrogon50: {
+    character: 'drogon',
+    type: { en: 'Dragon', it: 'Drago' },
+    summary: {
+      en: 'The black dragon, who carried her out of Meereen to a hill in the Dothraki Sea. Wounded, he will neither fly back nor hunt for her. She goes to look for food, and a khalasar surrounds her.',
+      it: 'Il drago nero, che l’ha portata via da Meereen fino a una collina del Mare Dothraki. Ferito, Drogon non vuole né tornare indietro in volo né cacciare per lei. Daenerys va in cerca di cibo, e un khalasar la circonda.',
+    },
+  },
+  barDaenerys42: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he serves. When her council cannot agree on a captured Son of the Harpy, he tells her that King Aerys, her father, was truly mad, and called his killings justice. She promises the prisoner a trial.',
+      it: 'La regina che serve. Quando il consiglio non sa che cosa fare di un Figlio dell’Arpia catturato, Barristan le racconta che re Aerys, il padre di Daenerys, era davvero pazzo, e chiamava giustizia le sue uccisioni. Lei promette un processo al prigioniero.',
+    },
+  },
+  barDaenerys44: {
+    character: 'daenerys-targaryen',
+    type: { en: 'Queen', it: 'Regina' },
+    summary: {
+      en: 'The queen he served. He told her that Rhaegar liked to sing for coins in the streets of King’s Landing, and she gave Barristan the day off. In the city he died fighting the Sons of the Harpy.',
+      it: 'La regina che serviva. Le ha raccontato che Rhaegar amava cantare per qualche moneta nelle strade di Approdo del Re, e lei ha dato a Barristan il giorno libero. In città è morto combattendo i Figli dell’Arpia.',
+    },
+  },
+  barGreyWorm44: {
+    character: 'grey-worm',
+    type: { en: 'Comrade in arms', it: 'Compagno d’armi' },
+    summary: {
+      en: 'The Unsullied commander. When the Sons of the Harpy ambushed the Unsullied patrol, Barristan came to Grey Worm’s aid and killed seven of the attackers. Grey Worm speared the eighth, who had stabbed Barristan.',
+      it: 'Il comandante degli Immacolati. Barristan è corso in aiuto di Verme Grigio quando i Figli dell’Arpia hanno teso un’imboscata alla pattuglia degli Immacolati, e ne ha uccisi sette. Verme Grigio ha trafitto con la lancia l’ottavo, che aveva colpito Barristan.',
+    },
+  },
+  barDaario44: {
+    character: 'daario-naharis',
+    type: { en: 'Sellsword', it: 'Mercenario' },
+    summary: {
+      en: 'The commander of the Second Sons, who promised to guard the queen while Barristan had the day off.',
+      it: 'Il comandante dei Secondi Figli, che ha promesso di proteggere la regina mentre Barristan aveva il giorno libero.',
+    },
+  },
+} satisfies Record<string, Relationship>
+
 export const season1Relationships = {
   // The show weds her in episode 1; its wedding entry waits for episode 2,
   // the book's pair, which is later and so safe.
@@ -29329,6 +31202,104 @@ export const season1Relationships = {
         essos4.daeDaario215,
         essos4.daeBelwas201,
         essos3.daeGreyWormOfficer,
+      ],
+    },
+    // Stage 5 (#1863), the show: "The Wars To Come" (41) to "Mother's
+    // Mercy" (50). Chapters only order these entries (see `meereen5`).
+    {
+      episode: 41,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.daeDaario41,
+        meereen5.daeGreyWorm41,
+        meereen5.daeRhaegal41,
+        meereen5.daeViserion41,
+        essos4.daeDrogon40,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 274,
+      source: 'episode',
+      value: [
+        meereen5.daeBarristan42,
+        meereen5.daeDrogon42,
+        meereen5.daeDaario42,
+        meereen5.daeGreyWorm41,
+        essos4.daeMissandei40,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 283,
+      source: 'episode',
+      value: [
+        meereen5.daeBarristan44,
+        meereen5.daeHizdahr44,
+        meereen5.daeGreyWorm44,
+        meereen5.daeDaario44,
+        essos4.daeMissandei40,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 295,
+      source: 'episode',
+      value: [
+        meereen5.daeHizdahr45,
+        meereen5.daeBarristan45,
+        meereen5.daeMissandei45,
+        meereen5.daeRhaegal45,
+        meereen5.daeDaario45,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 315,
+      source: 'episode',
+      value: [
+        meereen5.daeJorah47,
+        meereen5.daeTyrion47,
+        meereen5.daeHizdahr47,
+        meereen5.daeDaario47,
+        meereen5.daeMissandei45,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 338,
+      source: 'episode',
+      value: [
+        meereen5.daeTyrion48,
+        meereen5.daeJorah48,
+        meereen5.daeHizdahr47,
+        meereen5.daeDaario47,
+        meereen5.daeMissandei45,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 324,
+      source: 'episode',
+      value: [
+        meereen5.daeDrogon49,
+        meereen5.daeHizdahr49,
+        meereen5.daeJorah49,
+        meereen5.daeDaario49,
+        meereen5.daeMissandei49,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 343,
+      source: 'episode',
+      value: [
+        meereen5.daeDrogon50,
+        meereen5.daeHizdahr49,
+        meereen5.daeJorah49,
+        meereen5.daeDaario49,
+        meereen5.daeMissandei49,
       ],
     },
   ],
@@ -29856,6 +31827,105 @@ export const season1Relationships = {
         essos4.jorDaario215,
         essos4.jorGreyWorm201,
         essos4.jorBelwas201,
+      ],
+    },
+    // Stage 5 (#1864), the show: "High Sparrow" (43), where he seizes
+    // Tyrion, to "Mother's Mercy" (50). Chapters only order these entries
+    // (see `road5`); the books' page stays at Daenerys VI (215).
+    {
+      episode: 43,
+      chapter: 294,
+      source: 'episode',
+      value: [
+        road5.jorTyrion43,
+        essos4.jorDaenerys38,
+        essos4.jorBarristan38,
+        essos4.jorGreyWorm38,
+        essos4.jorDaario37,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 299,
+      source: 'episode',
+      value: [
+        road5.jorTyrion44,
+        road5.jorDaenerys44,
+        road5.jorBarristan44,
+        essos4.jorGreyWorm38,
+        essos4.jorDaario37,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 305,
+      source: 'episode',
+      value: [
+        road5.jorTyrion45,
+        road5.jorDaenerys44,
+        road5.jorBarristan44,
+        essos4.jorGreyWorm38,
+        essos4.jorDaario37,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 312,
+      source: 'episode',
+      value: [
+        road5.jorTyrion46,
+        road5.jorJeor46,
+        road5.jorDaenerys46,
+        road5.jorBarristan44,
+        essos4.jorDaario37,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 319,
+      source: 'episode',
+      value: [
+        road5.jorDaenerys47,
+        road5.jorTyrion47,
+        road5.jorJeor46,
+        road5.jorBarristan44,
+        essos4.jorDaario37,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 338,
+      source: 'episode',
+      value: [
+        road5.jorDaenerys48,
+        road5.jorTyrion48,
+        road5.jorJeor46,
+        road5.jorBarristan44,
+        essos4.jorDaario37,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 329,
+      source: 'episode',
+      value: [
+        road5.jorDaenerys49,
+        road5.jorDaario49,
+        road5.jorTyrion48,
+        road5.jorJeor46,
+        road5.jorBarristan44,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 327,
+      source: 'episode',
+      value: [
+        road5.jorDaario50,
+        road5.jorDaenerys50,
+        road5.jorTyrion50,
+        road5.jorGreyWorm50,
+        road5.jorJeor46,
       ],
     },
   ],
@@ -32364,6 +34434,120 @@ export const season1Relationships = {
         brotherhood3.aryCatelyn196,
       ],
     },
+    // Stage 5 (#1860). The show: the temple (42), the cleaning (43), the
+    // game of faces (46), Lanna's task (48), Meryn in Braavos (49), and
+    // Meryn's death and her blinding (50).
+    {
+      episode: 42,
+      chapter: 232,
+      source: 'episode',
+      value: [
+        braavos5.aryJaqen42,
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 248,
+      source: 'episode',
+      value: [
+        braavos5.aryJaqen43,
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 260,
+      source: 'episode',
+      value: [
+        braavos5.aryJaqen46,
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'episode',
+      value: [
+        braavos5.aryJaqen48,
+        arya4.arySandor40,
+        arya4.aryBrienne40,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'episode',
+      value: [
+        braavos5.aryMeryn49,
+        braavos5.aryBrusco49,
+        braavos5.aryJaqen49,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 260,
+      source: 'episode',
+      value: [
+        braavos5.aryMeryn50,
+        braavos5.aryJaqen50,
+        braavos5.arySyrio50,
+        brotherhood3.aryRobb30,
+        brotherhood3.aryCatelyn30,
+      ],
+    },
+    // The books: Arya I (232), the ship and the temple; Arya II (248), the
+    // waif and the old priest; Cat of the Canals (260), Brusco, Dareon and
+    // the warm milk.
+    {
+      episode: 42,
+      chapter: 232,
+      source: 'chapter',
+      value: [
+        braavos5.aryTernesio232,
+        braavos5.aryJaqen232,
+        braavos5.arySyrio232,
+        arya4.arySandor218,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 248,
+      source: 'chapter',
+      value: [
+        braavos5.aryWaif248,
+        braavos5.aryJaqen248,
+        braavos5.aryTernesio232,
+        braavos5.arySyrio232,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 260,
+      source: 'chapter',
+      value: [
+        braavos5.aryDareon260,
+        braavos5.aryBrusco260,
+        braavos5.aryWaif260,
+        braavos5.aryJaqen248,
+        brotherhood3.aryCatelyn196,
+      ],
+    },
   ],
   // The show has Jaime push him at the end of episode 1, his gate; the
   // book does it in Bran II (chapter 9).
@@ -32906,6 +35090,19 @@ export const season1Relationships = {
       chapter: 223,
       source: 'chapter',
       value: [wall4.ghJon223, wall4.ghYgritte199],
+    },
+    // Stage 5 (#1861), the show: "The Gift" (47) and "Mother's Mercy" (50).
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [wall5.ghSam47, wall4.ghJon35, wall4.ghRast35],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [wall5.ghJon50, wall5.ghSam47, wall4.ghRast35],
     },
   ],
   'theon-greyjoy': [
@@ -34865,6 +37062,154 @@ export const season1Relationships = {
         wall4.jnStannis223,
       ],
     },
+    // Stage 5 (#1861). The show: "The Wars To Come" (41) to "Mother's Mercy"
+    // (50); its chapters only order the entries.
+    {
+      episode: 41,
+      chapter: 282,
+      source: 'episode',
+      value: [
+        wall5.jnMance41,
+        wall5.jnStannis41,
+        wall5.jnMelisandre41,
+        wall4.jnTormund40,
+        wall4.jnYgritte40,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.jnStannis42,
+        wall5.jnSam42,
+        wall5.jnAemon42,
+        wall5.jnAlliser42,
+        wall5.jnMance41,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [
+        wall5.jnJanos43,
+        wall5.jnOlly43,
+        wall5.jnAlliser43,
+        wall5.jnStannis43,
+        wall5.jnDavos43,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 231,
+      source: 'episode',
+      value: [
+        wall5.jnMelisandre44,
+        wall5.jnSam44,
+        wall5.jnStannis43,
+        wall5.jnAlliser43,
+        wall5.jnOlly43,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.jnAemon45,
+        wall5.jnTormund45,
+        wall5.jnEdd45,
+        wall5.jnStannis45,
+        wall5.jnSam44,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.jnSam47,
+        wall5.jnAemon47,
+        wall5.jnTormund47,
+        wall5.jnEdd45,
+        wall5.jnAlliser43,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.jnTormund48,
+        wall5.jnEdd48,
+        wall5.jnSam47,
+        wall5.jnAemon47,
+        wall5.jnAlliser43,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.jnAlliser49,
+        wall5.jnSam49,
+        wall5.jnTormund48,
+        wall5.jnEdd48,
+        wall5.jnAemon47,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.jnAlliser50,
+        wall5.jnOlly50,
+        wall5.jnSam50,
+        wall5.jnDavos50,
+        wall5.jnMelisandre50,
+      ],
+    },
+    // The books: Samwell I (231), Samwell II (241), the swap, and Samwell IV
+    // (261), Aemon's death. Jon's own chapters are A Dance with Dragons'.
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall5.jnSam231,
+        wall5.jnAemon231,
+        wall5.jnGilly231,
+        wall5.jnStannis231,
+        wall5.jnMelisandre231,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [
+        wall5.jnGilly241,
+        wall5.jnSam231,
+        wall5.jnAemon231,
+        wall5.jnStannis231,
+        wall5.jnMelisandre231,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [
+        wall5.jnGilly241,
+        wall5.jnSam231,
+        wall5.jnAemon261,
+        wall5.jnStannis231,
+        wall5.jnMelisandre231,
+      ],
+    },
   ],
   // Books: Jon III (chapter 20) has him give Jon word of Bran; the show has
   // no such scene, and its Jeor first deals with Jon at the oath.
@@ -35202,6 +37547,93 @@ export const season1Relationships = {
         wall3.aeJeorPast,
       ],
     },
+    // Stage 5 (#1861). The show: the choosing (42), the news from Slaver's Bay
+    // (45) and his death (47). The books: Samwell I (231) to his death in
+    // Samwell IV (261).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.aeJon42,
+        wall5.aeAlliser42,
+        wall5.aeSam42,
+        wall4.aeTormund40,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.aeDaenerys45,
+        wall5.aeJon45,
+        wall5.aeSam42,
+        wall5.aeAlliser42,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.aeSam47,
+        wall5.aeGilly47,
+        wall5.aeDaenerys45,
+        wall5.aeJon45,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall5.aeJon231,
+        wall5.aeSam231,
+        wall5.aeGilly231,
+        wall4.aeMelisandre222,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [
+        wall5.aeSam231,
+        wall5.aeGilly241,
+        wall5.aeJon231,
+        wall4.aeMelisandre222,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 252,
+      source: 'chapter',
+      value: [
+        wall5.aeSam252,
+        wall5.aeGilly241,
+        wall5.aeJon231,
+        wall4.aeMelisandre222,
+        wall3.aeJeorPast,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [
+        wall5.aeDaenerys261,
+        wall5.aeXhondo261,
+        wall5.aeSam252,
+        wall5.aeGilly241,
+        wall5.aeJon231,
+      ],
+    },
   ],
   'samwell-tarly': [
     {
@@ -35464,6 +37896,165 @@ export const season1Relationships = {
         wall4.smGilly219,
       ],
     },
+    // Stage 5 (#1861). The show: the choosing (42) to Oldtown (50).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.smJon42,
+        wall4.smAemon40,
+        wall4.smGilly39,
+        wall5.smShireen42,
+        wall4.smPyp39,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 231,
+      source: 'episode',
+      value: [
+        wall5.smJon44,
+        wall4.smAemon40,
+        wall4.smGilly39,
+        wall5.smShireen42,
+        wall4.smPyp39,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 325,
+      source: 'episode',
+      value: [
+        wall5.smAemon45,
+        wall5.smStannis45,
+        wall5.smGilly45,
+        wall5.smJon44,
+        wall5.smShireen42,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.smAemon47,
+        wall5.smGilly47,
+        wall5.smAlliser47,
+        wall5.smJon47,
+        wall5.smStannis45,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.smOlly48,
+        wall5.smGilly47,
+        wall5.smAemon47,
+        wall5.smJon47,
+        wall5.smAlliser47,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.smJon49,
+        wall5.smOlly48,
+        wall5.smGilly47,
+        wall5.smAemon47,
+        wall5.smAlliser47,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.smJon50,
+        wall5.smGilly50,
+        wall5.smAemon47,
+        wall5.smOlly48,
+        wall5.smAlliser47,
+      ],
+    },
+    // The books: Samwell I (231) to Samwell V (271), with Dareon's death in
+    // Cat of the Canals (260).
+    {
+      episode: 42,
+      chapter: 231,
+      source: 'chapter',
+      value: [
+        wall5.smJon231,
+        wall5.smAemon231,
+        wall5.smGilly231,
+        wall5.smDareon231,
+        wall4.smStannis222,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [
+        wall5.smGilly241,
+        wall5.smAemon241,
+        wall5.smDareon241,
+        wall5.smJon241,
+        wall4.smStannis222,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 252,
+      source: 'chapter',
+      value: [
+        wall5.smAemon252,
+        wall5.smDareon252,
+        wall5.smXhondo252,
+        wall5.smGilly241,
+        wall5.smJon241,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'chapter',
+      value: [
+        wall5.smAemon252,
+        wall5.smDareon260,
+        wall5.smXhondo252,
+        wall5.smGilly241,
+        wall5.smJon241,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'chapter',
+      value: [
+        wall5.smAemon261,
+        wall5.smGilly261,
+        wall5.smXhondo261,
+        wall5.smJon241,
+        wall5.smDareon260,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 271,
+      source: 'chapter',
+      value: [
+        wall5.smAlleras271,
+        wall5.smMarwyn271,
+        wall5.smGilly271,
+        wall5.smAemon261,
+        wall5.smJon241,
+      ],
+    },
   ],
   // Tyrion mocks him at the officers' table in the book alone.
   'alliser-thorne': [
@@ -35572,6 +38163,67 @@ export const season1Relationships = {
         wall4.alOthell223,
         wall4.alLord213,
         wall3.alJeorPast,
+      ],
+    },
+    // Stage 5 (#1861), the show: the choosing (42) to the mutiny (50).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.alJon42,
+        wall5.alJanos42,
+        wall5.alAemon42,
+        wall4.alTormund39,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [
+        wall5.alJon43,
+        wall5.alJanos43,
+        wall5.alAemon42,
+        wall4.alTormund39,
+        wall3.alJeorPast,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 261,
+      source: 'episode',
+      value: [
+        wall5.alJon43,
+        wall5.alSam47,
+        wall5.alAemon47,
+        wall5.alJanos43,
+        wall4.alTormund39,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 321,
+      source: 'episode',
+      value: [
+        wall5.alJon49,
+        wall5.alTormund49,
+        wall5.alSam47,
+        wall5.alAemon47,
+        wall5.alJanos43,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.alJon50,
+        wall5.alOlly50,
+        wall5.alTormund49,
+        wall5.alSam47,
+        wall5.alAemon47,
       ],
     },
   ],
@@ -35856,6 +38508,26 @@ export const season1Relationships = {
     { episode: 7, chapter: 49, value: [links.darJon, links.darJeor] },
     // Stage 3 (#1656): Jeor in the past tense from his death (24 / 177).
     { episode: 24, chapter: 177, value: [links.darJon, wall3.daJeorPast] },
+    // Stage 5 (#1861), the books: the voyage (241), his desertion in Braavos
+    // (252) and his death (260).
+    {
+      episode: 43,
+      chapter: 241,
+      source: 'chapter',
+      value: [wall5.daSam241, wall5.daGilly241, wall5.daAemon241, links.darJon],
+    },
+    {
+      episode: 43,
+      chapter: 252,
+      source: 'chapter',
+      value: [wall5.daSam252, wall5.daGilly241, links.darJon],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'chapter',
+      value: [wall5.daArya260, wall5.daSam252, links.darJon],
+    },
   ],
   // The book has him beaten by Jon over Sam and riding after Jon; the show,
   // within the stage, has him only at the assignments.
@@ -35924,6 +38596,18 @@ export const season1Relationships = {
       chapter: 223,
       source: 'chapter',
       value: [wall4.otJon223, wall4.otAlliser223, wall4.otJanos223],
+    },
+    // Stage 5 (#1861), the show: the mutiny in "Mother's Mercy" (50).
+    {
+      episode: 50,
+      chapter: 341,
+      source: 'episode',
+      value: [
+        wall5.otJon50,
+        wall5.otAlliser50,
+        wall5.otOlly50,
+        links.othlSamwell,
+      ],
     },
   ],
   // Books only: his show gate (episode 41) is past the stage.
@@ -36477,6 +39161,130 @@ export const season1Relationships = {
         kingsLanding4.tyrJaimeFrees,
         kingsLanding4.tyrVarysShip,
         kingsLanding4.tyrCerseiHate,
+      ],
+    },
+    // Stage 5 (#1864), the show: "The Wars To Come" (41) to "Mother's
+    // Mercy" (50). Chapters only order these entries (see `road5`); the
+    // books' page stays at Tyrion XI (221), A Feast for Crows having no
+    // Tyrion scene.
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        road5.tyrVarys41,
+        road5.tyrDaenerys41,
+        kingsLanding4.tyrJaimeFrees,
+        kingsLanding4.tyrTywinShot,
+        kingsLanding4.tyrCerseiHate,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 277,
+      source: 'episode',
+      value: [
+        road5.tyrVarys42,
+        road5.tyrCersei42,
+        road5.tyrDaenerys41,
+        kingsLanding4.tyrJaimeFrees,
+        kingsLanding4.tyrTywinShot,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 294,
+      source: 'episode',
+      value: [
+        road5.tyrJorah43,
+        road5.tyrVarys43,
+        road5.tyrDaenerys43,
+        road5.tyrCersei42,
+        kingsLanding4.tyrJaimeFrees,
+      ],
+    },
+    {
+      episode: 44,
+      chapter: 299,
+      source: 'episode',
+      value: [
+        road5.tyrJorah44,
+        road5.tyrDaenerys43,
+        road5.tyrVarys43,
+        road5.tyrCersei42,
+        kingsLanding4.tyrJaimeFrees,
+      ],
+    },
+    {
+      episode: 45,
+      chapter: 305,
+      source: 'episode',
+      value: [
+        road5.tyrJorah45,
+        road5.tyrDaenerys43,
+        road5.tyrVarys43,
+        road5.tyrCersei42,
+        kingsLanding4.tyrJaimeFrees,
+      ],
+    },
+    {
+      episode: 46,
+      chapter: 312,
+      source: 'episode',
+      value: [
+        road5.tyrJorah46,
+        road5.tyrDaenerys46,
+        road5.tyrVarys43,
+        road5.tyrCersei42,
+        kingsLanding4.tyrJaimeFrees,
+      ],
+    },
+    {
+      episode: 47,
+      chapter: 319,
+      source: 'episode',
+      value: [
+        road5.tyrDaenerys47,
+        road5.tyrJorah47,
+        road5.tyrVarys43,
+        road5.tyrCersei42,
+        kingsLanding4.tyrJaimeFrees,
+      ],
+    },
+    {
+      episode: 48,
+      chapter: 338,
+      source: 'episode',
+      value: [
+        road5.tyrDaenerys48,
+        road5.tyrJorah48,
+        road5.tyrVarys48,
+        road5.tyrCersei42,
+        kingsLanding4.tyrJaimeFrees,
+      ],
+    },
+    {
+      episode: 49,
+      chapter: 329,
+      source: 'episode',
+      value: [
+        road5.tyrDaenerys49,
+        road5.tyrJorah49,
+        road5.tyrMissandei49,
+        road5.tyrDaario49,
+        road5.tyrVarys48,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 327,
+      source: 'episode',
+      value: [
+        road5.tyrVarys50,
+        road5.tyrDaenerys50,
+        road5.tyrJorah50,
+        road5.tyrDaario50,
+        road5.tyrGreyWorm50,
       ],
     },
   ],
@@ -39103,6 +41911,26 @@ export const season1Relationships = {
         essos4.barBelwas201,
       ],
     },
+    // Stage 5 (#1863), the show: "The House of Black and White" (42) and
+    // "Sons of the Harpy" (44), where he dies; he keeps these cards. The
+    // books' Barristan lives, and his book page stays at Daenerys VI (215).
+    {
+      episode: 42,
+      chapter: 274,
+      source: 'episode',
+      value: [meereen5.barDaenerys42, essos4.barJorah38, essos4.daarioFleet35],
+    },
+    {
+      episode: 44,
+      chapter: 283,
+      source: 'episode',
+      value: [
+        meereen5.barDaenerys44,
+        meereen5.barGreyWorm44,
+        meereen5.barDaario44,
+        essos4.barJorah38,
+      ],
+    },
   ],
   'syrio-forel': [
     { episode: 3, chapter: 23, value: [crown.syrArya, crown.syrNed] },
@@ -39620,6 +42448,59 @@ export const season1Relationships = {
         kingsLanding4.varJaimeEscape,
         kingsLanding4.varTywinKilled,
         kingsLanding4.varShaeKilled,
+      ],
+    },
+    // Stage 5 (#1864), the show: "The Wars To Come" (41), "The House of
+    // Black and White" (42), "High Sparrow" (43) and "Mother's Mercy"
+    // (50), where he reaches Meereen. Chapters only order these entries
+    // (see `road5`); the books' page stays at Tyrion XI (221), A Feast for
+    // Crows having no Varys scene.
+    {
+      episode: 41,
+      chapter: 273,
+      source: 'episode',
+      value: [
+        road5.varTyrion41,
+        road5.varIllyrio41,
+        road5.varDaenerys41,
+        kingsLanding4.varJaimeEscape,
+        kingsLanding4.varTywinKilled,
+      ],
+    },
+    {
+      episode: 42,
+      chapter: 277,
+      source: 'episode',
+      value: [
+        road5.varTyrion42,
+        road5.varIllyrio41,
+        road5.varDaenerys41,
+        kingsLanding4.varJaimeEscape,
+        kingsLanding4.varTywinKilled,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 299,
+      source: 'episode',
+      value: [
+        road5.varTyrion43,
+        road5.varIllyrio41,
+        road5.varDaenerys43,
+        kingsLanding4.varJaimeEscape,
+        kingsLanding4.varTywinKilled,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 327,
+      source: 'episode',
+      value: [
+        road5.varTyrion50,
+        road5.varDaenerys50,
+        road5.varIllyrio41,
+        kingsLanding4.varJaimeEscape,
+        kingsLanding4.varTywinKilled,
       ],
     },
   ],
@@ -40214,6 +43095,31 @@ export const season1Relationships = {
         wall4.jnOthell223,
         wall4.jaBowen223,
         wall4.jaAlliser213,
+      ],
+    },
+    // Stage 5 (#1861), the show: the choosing (42) and his death (43).
+    {
+      episode: 42,
+      chapter: 223,
+      source: 'episode',
+      value: [
+        wall5.jaAlliser42,
+        wall5.jaJon42,
+        wall4.jaGilly39,
+        wall4.jaTyrion31,
+        wall4.jaGrenn39,
+      ],
+    },
+    {
+      episode: 43,
+      chapter: 279,
+      source: 'episode',
+      value: [
+        wall5.jaJon43,
+        wall5.jaOlly43,
+        wall5.jaAlliser43,
+        wall5.jaStannis43,
+        wall4.jaTyrion31,
       ],
     },
   ],
@@ -40871,6 +43777,33 @@ export const season1Relationships = {
         kingsLanding4.merJoffreyDead,
         crown.merArya,
         crown.merSyrio,
+      ],
+    },
+    // Stage 5 (#1860), the show's alone: sent to Braavos with Mace
+    // ("Sons of the Harpy", 44) and killed there ("Mother's Mercy", 50),
+    // ordered at 344 as his steps are. His last cards stay.
+    {
+      episode: 44,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos5.merMace44,
+        braavos5.merCersei44,
+        kingsLanding4.merJoffreyDead,
+        crown.merSansa,
+        crown.merArya,
+      ],
+    },
+    {
+      episode: 50,
+      chapter: 344,
+      source: 'episode',
+      value: [
+        braavos5.merArya50,
+        braavos5.merSyrio50,
+        braavos5.merMace50,
+        braavos5.merCersei50,
+        kingsLanding4.merJoffreyDead,
       ],
     },
   ],
@@ -42575,6 +45508,44 @@ export const season1Relationships = {
         riverlands2.jaqRorgeFree,
         riverlands2.jaqBiterFree,
       ],
+    },
+    // Stage 5 (#1860), the show's alone: the kindly man at the temple is
+    // Jaqen in the show, a nameless priest in the books.
+    {
+      episode: 42,
+      chapter: 232,
+      source: 'episode',
+      value: [braavos5.jaqArya42, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 43,
+      chapter: 248,
+      source: 'episode',
+      value: [braavos5.jaqArya43, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 46,
+      chapter: 260,
+      source: 'episode',
+      value: [braavos5.jaqArya46, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 48,
+      chapter: 260,
+      source: 'episode',
+      value: [braavos5.jaqArya48, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 49,
+      chapter: 336,
+      source: 'episode',
+      value: [braavos5.jaqArya49, riverlands2.jaqGendry, riverlands2.jaqHotPie],
+    },
+    {
+      episode: 50,
+      chapter: 260,
+      source: 'episode',
+      value: [braavos5.jaqArya50, riverlands2.jaqGendry, riverlands2.jaqHotPie],
     },
   ],
   // Books only (#1457).
