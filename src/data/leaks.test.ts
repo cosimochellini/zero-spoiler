@@ -27,10 +27,10 @@ import { expectedOf, LOADED_SERIES, ONE_PIECE_LOADED } from '~/test/series'
 
 /**
  * The one scan for a name said too early, over every text an archive
- * prints, run for every series filed: the summaries, roles, logs, landmarks
- * and builders frozen at a record's threshold, and the affiliations with
- * their group labels, origins, epithets, chronicles, ship fates and place
- * visits dated after it, and the filler guide. A text at episode 1 that wrote
+ * prints, run for every series filed: the summaries, roles, logs (a
+ * fruit's too), landmarks and builders frozen at a record's threshold, and
+ * the affiliations with their group labels, origins, epithets, chronicles,
+ * ship fates and place visits dated after it, and the filler guide. A text at episode 1 that wrote
  * "Kaido" or "Marineford" in passing would be a leak the walker in
  * `slices.test.ts` cannot see, because it only reads ids and names.
  *
@@ -376,6 +376,11 @@ function textsOf(archive: ReaderArchive, placeWords: PlaceWords): Text[] {
   return [
     ...entities.map((entity) => frozen(entity, 'summary', entity.summary)),
     ...entities.flatMap((entity) => frozenTexts(archive, entity, gated)),
+    ...archive.fruits.flatMap((fruit) => {
+      const log = archive.fruitLogOf(fruit)
+
+      return log === undefined ? [] : [frozen(fruit, 'log', log)]
+    }),
     ...archive.timelines.flatMap(({ field, owner }) =>
       dated(archive, owner, field),
     ),

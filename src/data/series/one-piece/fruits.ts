@@ -1,9 +1,10 @@
 import { orderByMode } from '~/data/order'
-import type { Entity } from '~/data/types'
+import type { Entity, LocalizedText } from '~/data/types'
 import type { FruitForm } from '~/lib/view/records'
 
 import { entities } from './entities'
 import { FRUIT_FORMS } from './fruit-forms'
+import { devilFruits } from './records/fruits'
 
 /**
  * The specimen sheet: the devil fruit layer of the archive.
@@ -41,4 +42,15 @@ export function fruitFormOf(entity: Entity): FruitForm | undefined {
 /** Every fruit of one kind, in the order the story names them. */
 export function fruitsOfForm(form: FruitForm): Entity[] {
   return fruits.filter((fruit) => FORMS.get(fruit.id) === form)
+}
+
+const LOGS = new Map(
+  devilFruits.flatMap((fruit) =>
+    fruit.log === undefined ? [] : [[fruit.id, fruit.log] as const],
+  ),
+)
+
+/** A fruit's longer entry, frozen at its gate, if it has one. */
+export function fruitLogOf(entity: Entity): LocalizedText | undefined {
+  return LOGS.get(entity.id)
 }

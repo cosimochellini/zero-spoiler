@@ -5,6 +5,7 @@ import type {
   Affiliation,
   CharacterDossier,
   Entity,
+  LocalizedText,
   PlaceDossier,
   Saga,
   Timeline,
@@ -47,6 +48,12 @@ export interface OnePieceFruit extends Omit<
   Entity,
   'revealedAtChapter' | 'revealedAtEpisode' | 'source' | 'visual'
 > {
+  /**
+   * A longer entry under the sentence, frozen at the fruit's gate like the
+   * summary and like a place's log: what both the chapter and the episode of
+   * that gate show, and nothing later in either. Most fruits have none.
+   */
+  log?: LocalizedText
   visual: Visual & { art: ArtId }
 }
 

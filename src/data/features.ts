@@ -127,6 +127,8 @@ export interface FillerArc {
 export interface FruitFeature {
   eatersOf: (id: string) => Eater[]
   fruitFormOf: (entity: Entity) => FruitForm | undefined
+  /** A fruit's longer entry, frozen at its gate like the summary. */
+  fruitLogOf: (entity: Entity) => LocalizedText | undefined
   fruitRedrawn: Record<string, FruitRedrawing[]>
   fruits: Entity[]
   fruitsOfForm: (form: FruitForm) => Entity[]
@@ -263,6 +265,7 @@ export function withFeatures<V extends Vocabulary>(
     ...(features.fruits ?? {
       eatersOf: empty,
       fruitFormOf: none,
+      fruitLogOf: none,
       fruitRedrawn: {},
       fruits: [],
       fruitsOfForm: empty,

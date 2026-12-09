@@ -59,6 +59,7 @@ export const ONE_PIECE_ARCHIVE: SeriesArchive = {
       fruits: Fruits.fruits,
       getFruit: Fruits.getFruit,
       fruitFormOf: Fruits.fruitFormOf,
+      fruitLogOf: Fruits.fruitLogOf,
       fruitsOfForm: Fruits.fruitsOfForm,
       fruitRedrawn: FruitArt.fruitRedrawn,
       eatersOf: DatedArchive.eatersOf,
