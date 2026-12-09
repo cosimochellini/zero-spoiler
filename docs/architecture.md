@@ -558,7 +558,10 @@ for the show, and for the books Xhondo (chapter 252), the novice Pate (chapter
 226), Archmaester Marwyn and Alleras (chapter 271). It steps Sam and Gilly as
 they leave the Wall for Oldtown (50 / 231) and Sam at the Citadel in the books
 (271), gives Aemon and Dareon their book-only steps on the voyage, and Alliser
-Thorne and Tormund their show-only ones. Its inventory is
+Thorne and Tormund their show-only ones. Its drawings are in `art/wall.ts`
+(Olly, Denys Mallister) and `art/oldtown.ts` (Sam's road to Oldtown) (#1853);
+its stages are Olly's and Alliser Thorne's daggers at the mutiny (50), the
+show's alone. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-wall.md`.
 
 The road group (#1848) files no new record: the show's slaver and buyer are
@@ -904,9 +907,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 304                                                                                     |
 | Places                 | 128                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 272 redrawings of 194 records |
+| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 274 redrawings of 195 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1456                                                                                    |
+| Dated timelines        | 1457                                                                                    |
 | Affiliation steps      | 363                                                                                     |
 | Status steps           | 572                                                                                     |
 | Later visits to places | 34                                                                                      |

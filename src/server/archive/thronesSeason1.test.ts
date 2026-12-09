@@ -1471,7 +1471,15 @@ const STAGES: {
   { id: 'jeor-mormont', episode: 24, chapter: 177 },
   { id: 'podrick-payne', episode: 34, chapter: 235, source: 'episode' },
   { id: 'aemon', episode: 47, chapter: 261, stage: 1 },
-  { id: 'alliser-thorne', episode: 53, chapter: 344, source: 'episode' },
+  // The mutiny's dagger, the show's alone (#1853).
+  { id: 'alliser-thorne', episode: 50, chapter: 341, source: 'episode' },
+  {
+    id: 'alliser-thorne',
+    episode: 53,
+    chapter: 344,
+    source: 'episode',
+    stage: 1,
+  },
   { id: 'brynden-tully', episode: 58, chapter: 264, source: 'episode' },
   // The northern lords' deaths and reveals (#1288).
   { id: 'jeyne-poole', episode: 29, chapter: 243, source: 'chapter' },
