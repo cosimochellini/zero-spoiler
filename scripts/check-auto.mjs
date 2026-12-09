@@ -250,19 +250,18 @@ export async function acquireLock(file, pollMs = 2000) {
 
 /**
  * The lock a check started under another one shares: it records its group
- * there and leaves the release to the outer check.
- * @param {string} file The lock file, empty when the outer check runs
- *   without one.
- * @returns {Lock | undefined} The shared lock.
+ * there and leaves the release to the outer check. With no file it does
+ * nothing, for a check that runs without the lock.
+ * @param {string} file The lock file, or empty.
+ * @returns {Lock} The shared lock.
  */
 function joinLock(file) {
-  if (file === '') {
-    return
-  }
   return {
     file,
     started: (group) => {
-      addGroup(file, group)
+      if (file !== '') {
+        addGroup(file, group)
+      }
     },
     release: () => {
       // The outer check releases it.
@@ -273,7 +272,7 @@ function joinLock(file) {
 /**
  * Takes the lock, or runs without it, with a line, where there is no Git
  * checkout or its directory cannot be written.
- * @returns {Promise<Lock | undefined>} The lock, if taken.
+ * @returns {Promise<Lock>} The lock, or one that does nothing.
  */
 async function takeLock() {
   try {
@@ -286,7 +285,7 @@ async function takeLock() {
     process.stdout.write(
       `check lock: not taken (${reason}), running without it\n`,
     )
-    return
+    return joinLock('')
   }
 }
 
@@ -330,7 +329,7 @@ async function groupEnded(group) {
  * group, so the lock is released only once every step of the check is gone.
  * @param {string} script The npm script.
  * @param {Record<string, string>} env The extra environment it runs with.
- * @param {Lock | undefined} lock The lock, if this run holds it.
+ * @param {Lock} lock The lock this run holds or shares.
  * @returns {Promise<{ status: number, signal: NodeJS.Signals | null }>}
  *   How it ended.
  */
@@ -338,20 +337,20 @@ async function runCheck(script, env, lock) {
   const child = spawn('npm', ['run', script], {
     detached: true,
     stdio: ['ignore', 'inherit', 'inherit'],
-    env: { ...process.env, ...env, CHECK_LOCK_HELD: lock?.file ?? '' },
+    env: { ...process.env, ...env, CHECK_LOCK_HELD: lock.file },
   })
   const group = child.pid
   if (group === undefined) {
     const [error] = await once(child, 'error')
     throw error
   }
-  lock?.started(group)
+  lock.started(group)
   // Still passed on while stragglers end, so a second Ctrl-C reaches them.
   const stop = forwardSignals(group)
   const [code, signal] = await once(child, 'exit')
   await groupEnded(group)
   stop()
-  lock?.release()
+  lock.release()
   // A check killed by a signal has no status.
   const status = typeof code === 'number' ? code : 1
   return { status, signal }
