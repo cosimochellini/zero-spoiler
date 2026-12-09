@@ -534,7 +534,9 @@ chapter 248), the captain Ternesio Terys (book-only, chapter 232) and Brusco
 (episode 49, chapter 260, `unanchored`, a different man in each medium). It
 steps Arya through the temple to her blindness (42 / 232 to 50 / 260), and gives
 Jaqen, Meryn Trant and Mace Tyrell their show-only steps in Braavos. Its
-inventory is `docs/content-provenance/game-of-thrones-season-5-braavos.md`.
+drawings are in `art/braavos.ts` (#1852), with Arya's costume as a shellfish
+seller and its end (48 / 260, 50 / 260) among her stages in `art/winterfell.ts`.
+Its inventory is `docs/content-provenance/game-of-thrones-season-5-braavos.md`.
 
 The Winterfell group (#1846) files Walda Frey (episode 45; book chapter 304,
 Reek III of _A Dance with Dragons_, a later threshold kept) and Lothor Brune
@@ -560,8 +562,8 @@ they leave the Wall for Oldtown (50 / 231) and Sam at the Citadel in the books
 (271), gives Aemon and Dareon their book-only steps on the voyage, and Alliser
 Thorne and Tormund their show-only ones. Its drawings are in `art/wall.ts`
 (Olly, Denys Mallister) and `art/oldtown.ts` (Sam's road to Oldtown) (#1853);
-its stages are Olly's and Alliser Thorne's daggers at the mutiny (50), the
-show's alone. Its inventory is
+its stages are Xhondo's ruined cloak (261, the books') and Olly's and Alliser
+Thorne's daggers at the mutiny (50), the show's alone. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-wall.md`.
 
 The road group (#1848) files no new record: the show's slaver and buyer are
@@ -907,9 +909,9 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 | Characters             | 304                                                                                     |
 | Places                 | 128                                                                                     |
 | Saga modules           | 5                                                                                       |
-| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 274 redrawings of 195 records |
+| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 277 redrawings of 196 records |
 | Chronicle stories      | 2031, for 269 characters                                                                |
-| Dated timelines        | 1457                                                                                    |
+| Dated timelines        | 1458                                                                                    |
 | Affiliation steps      | 363                                                                                     |
 | Status steps           | 572                                                                                     |
 | Later visits to places | 34                                                                                      |

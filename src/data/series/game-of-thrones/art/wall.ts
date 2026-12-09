@@ -1172,6 +1172,25 @@ const OLLY_SHIELD: Stroke[] = [
 ]
 
 /**
+ * A dagger struck slanting into the shield's top rim, drawn longer than
+ * the mutiny's other daggers so that the blade reads at tile size: the
+ * blade with its ridge, the guard, the grip and the pommel. The accent is
+ * the blade and guard.
+ */
+const OLLY_DAGGER: Stroke[] = [
+  {
+    d: 'M-3 0 V-26 H3 V0 M-10 -26 H10 V-30 H-10 Z',
+    role: 'accent',
+    transform: 'translate(84 58) rotate(22)',
+  },
+  { d: 'M0 -2 V-24', role: 'soft', transform: 'translate(84 58) rotate(22)' },
+  {
+    d: `M-2.5 -30 V-42 H2.5 V-30 ${circle(0, -45, 3)}`,
+    transform: 'translate(84 58) rotate(22)',
+  },
+]
+
+/**
  * Denys Mallister: the arms of his house, a white eagle displayed on an
  * indigo field, on a heater shield, for the Commander of the Shadow Tower
  * at the choosing in "The House of Black and White" (episode 42). The show
@@ -1422,19 +1441,16 @@ export const wallRedrawn: Redrawings = {
     },
   ],
   'olly': [
-    // The same shield and sword with a dagger struck into the shield's
-    // rim, the accent moved to the dagger: he lures Jon out with word of
-    // his uncle and is the last of the mutineers to stab him, "For the
-    // Watch", in "Mother's Mercy" (episode 50; Game of Thrones Wiki, Olly,
-    // GOT510). The record is the show's; Jon XIII (chapter 341), which the
-    // episode adapts for the mutiny, only orders it.
+    // The same shield and sword with a dagger struck slanting into the
+    // shield's rim, the accent moved to the dagger: he lures Jon out with
+    // word of his uncle and is the last of the mutineers to stab him, "For
+    // the Watch", in "Mother's Mercy" (episode 50; Game of Thrones Wiki,
+    // Olly, GOT510). The record is the show's; Jon XIII (chapter 341),
+    // which the episode adapts for the mutiny, only orders it.
     {
       episode: 50,
       chapter: 341,
-      value: [
-        ...softened(OLLY_SHIELD),
-        ...moved(MUTINY_DAGGER, 'translate(-36 3)'),
-      ],
+      value: [...softened(OLLY_SHIELD), ...OLLY_DAGGER],
     },
   ],
   'othell-yarwyck': [

@@ -602,9 +602,9 @@ function atTheEnd(unit: Unit): Reader {
 
 /**
  * The new records with a stage, by the stages this test pins (`STAGES`
- * below): Olly's dagger at the mutiny.
+ * below): Olly's dagger at the mutiny and Xhondo's ruined cloak.
  */
-const STAGED = new Set<string>(['olly'])
+const STAGED = new Set<string>(['olly', 'xhondo'])
 
 describe('the new records’ drawings', () => {
   it.each(RECORDS)('draws $id with its own drawing', ({ id }) => {
@@ -634,10 +634,10 @@ describe('the new records’ drawings', () => {
 /**
  * Every stage the group's drawing child adds (#1853), pinned by hand, with
  * the medium the engine reads it in and its index among the record's
- * stages. Both are the mutiny in "Mother's Mercy" (episode 50), the show's
- * alone, ordered by Jon XIII of A Dance with Dragons (chapter 341): Olly's
- * record is the show's, and the books' Alliser is not among the men who
- * stab Jon.
+ * stages. Olly's and Alliser's are the mutiny in "Mother's Mercy"
+ * (episode 50), the show's alone, ordered by Jon XIII of A Dance with
+ * Dragons (chapter 341): Olly's record is the show's, and the books'
+ * Alliser is not among the men who stab Jon.
  */
 const STAGES: {
   chapter: number
@@ -647,6 +647,10 @@ const STAGES: {
   source: Unit
 }[] = [
   { id: 'olly', episode: 50, chapter: 341, source: 'episode', index: 0 },
+  // Samwell IV tells the feather cloak ruined in the canal; the record is
+  // the books', and episode 47, which adapts the chapter for Aemon's
+  // death, orders the stage.
+  { id: 'xhondo', episode: 47, chapter: 261, source: 'chapter', index: 0 },
   {
     id: 'alliser-thorne',
     episode: 50,
@@ -659,6 +663,10 @@ const STAGES: {
 describe('the stages this test pins', () => {
   it('gives Olly the one stage this test pins, and no other', () => {
     expect(REDRAWINGS['olly']).toHaveLength(1)
+  })
+
+  it('gives Xhondo the one stage this test pins, and no other', () => {
+    expect(REDRAWINGS['xhondo']).toHaveLength(1)
   })
 
   it('keeps Alliser’s hanging after the mutiny', () => {

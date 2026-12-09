@@ -1555,7 +1555,11 @@ const STAGES: {
   { id: 'arya-stark', episode: 18, chapter: 138, stage: 2 },
   { id: 'arya-stark', episode: 31, chapter: 218, stage: 3 },
   { id: 'arya-stark', episode: 43, chapter: 248, stage: 4 },
-  { id: 'arya-stark', episode: 56, chapter: 344, source: 'episode', stage: 5 },
+  // Her costume as a shellfish seller in Braavos, the show's alone in the
+  // engine, and its end, stage 5 (#1852).
+  { id: 'arya-stark', episode: 48, chapter: 260, source: 'episode', stage: 5 },
+  { id: 'arya-stark', episode: 50, chapter: 260, stage: 6 },
+  { id: 'arya-stark', episode: 56, chapter: 344, source: 'episode', stage: 7 },
   // The King's Landing court redrawn from the drawing audit (#1289).
   { id: 'meryn-trant', episode: 50, chapter: 344, source: 'episode' },
   // The show's at his gate, where it kills him (#1683, #1779).

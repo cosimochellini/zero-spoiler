@@ -164,16 +164,21 @@ road to Oldtown in `art/oldtown.ts`.
 - Denys Mallister (show only, 42): the white eagle displayed on indigo of House
   Mallister, on a heater shield; the show gives him no object of his own.
 - Xhondo (books only, 252): his feather cloak of black and scarlet, hung by its
-  collar (Samwell III).
-- Pate (books only, 226): a purse slumped on the cobbles with silver coins spilt
-  and a gold dragon apart; he opens dead, so it is what he left (the prologue).
+  collar, open down the front, its hem of feather tips (Samwell III).
+- Pate (books only, 226): the bag of silver stags tied shut, with the gold
+  dragon beside it; he opens dead, so it is what he left (the prologue).
 - Marwyn (books only, 271): the black glass candle burning with its steady pale
-  flame, a sheet blown to its foot (Samwell V).
-- Alleras (books only, 271): his goldenheart longbow, with an apple and an arrow
-  on the ground (the prologue, before his gate).
+  flame, a sheet on the floor by it (Samwell V).
+- Alleras (books only, 271): his goldenheart longbow, with an arrow on the
+  ground (the prologue, before his gate).
 
-Stages, both the mutiny in "Mother's Mercy" (50), the show's alone, ordered by
-Jon XIII (341):
+Stages:
+
+- Xhondo (books only, 261, ordered by 47): the same cloak ruined, two long
+  feathers gone from the hem and lying under it (Samwell IV).
+
+The mutiny in "Mother's Mercy" (50), the show's alone, ordered by Jon XIII
+(341):
 
 - Olly: the same shield and sword with a dagger struck into the rim.
 - Alliser Thorne: the same dummy with a dagger struck into its side, before his
