@@ -27268,7 +27268,7 @@ const braavos5 = {
     character: 'jaqen-hghar',
     type: { en: 'Helper', it: 'Alleato' },
     summary: {
-      en: 'The man who gave her the coin. When she asks the old priest how to change her face as Jaqen did, the priest claims not to know the name, and says it takes years of prayer and study.',
+      en: 'The man who gave her the coin. When she asks the old priest how to change her face as Jaqen did, the priest says he does not know the name, and says it takes years of prayer and study.',
       it: 'L’uomo che le ha dato la moneta. Quando Arya chiede al vecchio sacerdote come cambiare volto come faceva Jaqen, il sacerdote dice di non conoscere quel nome, e che servono anni di preghiera e di studio.',
     },
   },
@@ -27276,7 +27276,7 @@ const braavos5 = {
     character: 'dareon',
     type: { en: 'Deserter she kills', it: 'Disertore che uccide' },
     summary: {
-      en: 'A black brother who has deserted, singing in Braavos. At the black moon she tells the old priest that Dareon is dead, his throat cut, and that Arya of House Stark killed him.',
+      en: 'A black brother who has deserted, singing in Braavos. At the black moon she tells the old priest that Dareon’s throat has been cut, and that Arya of House Stark killed him.',
       it: 'Un confratello dei Guardiani della notte che ha disertato e canta a Braavos. Alla luna nera Arya dice al vecchio sacerdote che Dareon è morto con la gola tagliata, e che a ucciderlo è stata Arya della Casa Stark.',
     },
   },
@@ -27363,6 +27363,14 @@ const braavos5 = {
     summary: {
       en: 'The queen mother, who sends Meryn to Braavos as Mace Tyrell’s guard.',
       it: 'La regina madre, che manda Meryn a Braavos come scorta di Mace Tyrell.',
+    },
+  },
+  merCersei50: {
+    character: 'cersei-lannister',
+    type: { en: 'Queen mother', it: 'Regina madre' },
+    summary: {
+      en: 'The queen mother, who sent Meryn to Braavos as Mace Tyrell’s guard.',
+      it: 'La regina madre, che aveva mandato Meryn a Braavos come scorta di Mace Tyrell.',
     },
   },
   merArya50: {
@@ -38769,7 +38777,7 @@ export const season1Relationships = {
         braavos5.merArya50,
         braavos5.merSyrio50,
         braavos5.merMace50,
-        braavos5.merCersei44,
+        braavos5.merCersei50,
         kingsLanding4.merJoffreyDead,
       ],
     },

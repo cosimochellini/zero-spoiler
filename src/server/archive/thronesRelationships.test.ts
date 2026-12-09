@@ -11619,6 +11619,12 @@ describe.each(LOCALES)(
       { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'arya-stark' },
       { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'syrio-forel' },
       { owner: 'meryn-trant', unit: 'episode', at: 50, person: 'mace-tyrell' },
+      {
+        owner: 'meryn-trant',
+        unit: 'episode',
+        at: 50,
+        person: 'cersei-lannister',
+      },
       { owner: 'arya-stark', unit: 'chapter', at: 232, person: 'jaqen-hghar' },
       { owner: 'arya-stark', unit: 'chapter', at: 248, person: 'jaqen-hghar' },
       { owner: 'arya-stark', unit: 'chapter', at: 260, person: 'waif' },
@@ -11632,6 +11638,13 @@ describe.each(LOCALES)(
         expect(card).not.toBe(said(owner, person, markIn(unit, at - 1)))
       },
     )
+
+    it('tells Cersei’s errand for Meryn in the past once he dies at 50', () => {
+      const sent = { en: /\bsent\b/u, it: /aveva mandato/u }[locale]
+
+      expect(said('meryn-trant', 'cersei-lannister', ep(44))).not.toMatch(sent)
+      expect(said('meryn-trant', 'cersei-lannister', ep(50))).toMatch(sent)
+    })
 
     // The exact label each new card carries, in both locales.
     it.each([
