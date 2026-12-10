@@ -728,6 +728,8 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
       'olenna-tyrell',
       'osmund-kettleblack',
       'taena-merryweather',
+      // #1917: his card on Gregor turns past at Cersei IV (243).
+      'sandor-clegane',
     ],
   },
   {
@@ -19589,6 +19591,73 @@ describe.each(LOCALES)(
       }
 
       expect(projected('euron-greyjoy', ep(55), locale)).toStrictEqual([])
+    })
+  },
+)
+
+// Sandor's card on Gregor (#1917). The books tell Gregor's death in Cersei IV
+// (243), where his head is sent to Dorne; Sandor's card on him turns past
+// there. The show kills Gregor in season 8, so its page is untouched.
+describe('Game of Thrones stage-5 Sandor card on Gregor', () => {
+  // A books-only snapshot: its episode only orders it, after Sandor's last
+  // show snapshot (40), at the episode the King's Landing group gives 243.
+  it('orders the 243 snapshot at episode 42, told in the books alone', () => {
+    const told = owners
+      .filter(({ id }) => id === 'sandor-clegane')
+      .flatMap((owner) => archive.datedOf(owner, 'relationships'))
+      .filter(({ chapter }) => chapter === 243)
+      .map(({ episode, source }) => ({ episode, source }))
+
+    expect(told).toStrictEqual([{ episode: 42, source: 'chapter' }])
+  })
+})
+
+/** Sandor's cards on everyone but Gregor, as a reader at the bookmark sees them. */
+function sandorBesidesGregor(
+  bookmark: Bookmark,
+  locale: Locale,
+): RelationshipView[] {
+  return projected('sandor-clegane', bookmark, locale).filter(
+    ({ person }) => person.id !== 'gregor-clegane',
+  )
+}
+
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 Sandor card on Gregor in %s',
+  (locale) => {
+    const said = (bookmark: Bookmark): string | undefined =>
+      wordsOf(['sandor-clegane', 'gregor-clegane'], bookmark, locale)?.summary
+
+    it('turns Sandor’s card on Gregor past at 243', () => {
+      const present = {
+        en: /who has taken Harrenhal and wants him back there/u,
+        it: /che ha preso Harrenhal e lo rivuole lì/u,
+      }[locale]
+      const past = {
+        en: /who had taken Harrenhal and wanted Sandor back there\. Sandor would not go\./u,
+        it: /che aveva preso Harrenhal e rivoleva Sandor lì\. Sandor rifiutò\./u,
+      }[locale]
+
+      expect(said(ch(242))).toMatch(present)
+      expect(said(ch(243))).toMatch(past)
+      expect(said(ch(271))).toMatch(past)
+    })
+
+    it('keeps Sandor’s other book cards as 242 left them', () => {
+      expect(sandorBesidesGregor(ch(243), locale)).toStrictEqual(
+        sandorBesidesGregor(ch(242), locale),
+      )
+      expect(sandorBesidesGregor(ch(271), locale)).toStrictEqual(
+        sandorBesidesGregor(ch(242), locale),
+      )
+    })
+
+    it('leaves Sandor’s show page as stage 4 left it', () => {
+      for (let at = 41; at <= 50; at += 1) {
+        expect(projected('sandor-clegane', ep(at), locale)).toStrictEqual(
+          projected('sandor-clegane', ep(40), locale),
+        )
+      }
     })
   },
 )
