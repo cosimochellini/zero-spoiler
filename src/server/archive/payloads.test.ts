@@ -18,6 +18,7 @@ import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import { regionsFor } from '~/lib/view/chart'
 import type { Debuted, DebutView } from '~/lib/view/debut'
 import type { MapRegionView } from '~/lib/view/map'
+import type { PlacesView } from '~/lib/view/places'
 import type { SeatLink } from '~/lib/view/power'
 import * as api from '~/server/api'
 import * as shared from '~/server/series'
@@ -35,15 +36,16 @@ import {
 import { heldTo, sweptInFull } from '~/test/visitor'
 
 import { debutOf } from './debut.server'
+import { readerAt } from './endpoint.server'
 import { fruitAlbum } from './fruits.server'
 import { entityForHandle } from './handle.server'
 import { hubPageFor } from './hub.server'
 import { characterPage } from './pages.server'
-import { type Payload, payloadsFor } from './payloads.server'
+import { ENDPOINTS, type Payload, payloadsFor } from './payloads.server'
 import { placesPage as thronesPlacesPage } from './places.server'
 import { powerPage } from './power.server'
 import { ownBookmark, pageReader, readerFor } from './reader.server'
-import { regionPage } from './regionPage.server'
+import type { RegionPage } from './regionPage.server'
 
 const PAYLOADS = payloadsFor(ONE_PIECE_LOADED.archive)
 
@@ -985,31 +987,60 @@ describe('a Game of Thrones region name', { timeout: 15_000 }, () => {
 
 // A region's own page (#1921) draws the one region it sends, named as the
 // places page names it at the same ask, and nothing of its own: the browser
-// moves the region into its stretch and adds no other.
+// moves the region into its stretch and adds no other. Both pages are asked
+// through their entries of `ENDPOINTS`, so the reader is the one each is
+// served with: with no bookmark, the places page's list at the demo's end.
 describe('a Game of Thrones region’s page', { timeout: 30_000 }, () => {
-  it('draws the one region it sends, as the places page sends it', () => {
-    const { archive } = THRONES
-    const words = [
-      ...new Set(
-        archive.places.flatMap(
-          (place) => archive.placeDossierOf(place)?.region ?? [],
-        ),
+  const { archive } = THRONES
+  const series = archive.series.slug
+  // As `serve` draws an entry: its own projection, for the reader its
+  // `reads` picks.
+  const placesAt = ({ bookmark, locale }: Ask): PlacesView => {
+    const { page, reads } = ENDPOINTS.loadPlaces
+    const data = { locale, series }
+    return page(data, readerAt(reads, archive, { ...data, bookmark }), null)
+  }
+  const regionAt = (
+    { bookmark, locale }: Ask,
+    id: string,
+  ): null | RegionPage => {
+    const { page, reads } = ENDPOINTS.loadRegion
+    const data = { id, locale, series }
+    return page(data, readerAt(reads, archive, { ...data, bookmark }), null)
+  }
+  const words = [
+    ...new Set(
+      archive.places.flatMap(
+        (place) => archive.placeDossierOf(place)?.region ?? [],
       ),
-    ]
+    ),
+  ]
+
+  it.each(LOCALES)(
+    'opens every region the places page links with no bookmark, in %s',
+    (locale) => {
+      const ask = { bookmark: null, locale }
+      const linked = (placesAt(ask).regions ?? []).map(({ id }) => id)
+
+      expect(linked.length).toBeGreaterThan(0)
+
+      for (const word of linked) {
+        expect(regionAt(ask, word)?.region.region.id, word).toBe(word)
+      }
+    },
+  )
+
+  it('draws the one region it sends, as the places page sends it', () => {
     const met = new Set<string>()
-    for (const { bookmark, locale } of asksOf(THRONES)) {
-      const r = readerFor(archive, bookmark, locale)
+    for (const ask of asksOf(THRONES)) {
       const sent = new Map(
-        (thronesPlacesPage(r).regions ?? []).map((region) => [
-          region.id,
-          region,
-        ]),
+        (placesAt(ask).regions ?? []).map((region) => [region.id, region]),
       )
       for (const word of words) {
-        const page = regionPage(word, r)
-        const at = `${word} ${JSON.stringify(bookmark)} ${locale}`
+        const page = regionAt(ask, word)
+        const at = `${word} ${JSON.stringify(ask.bookmark)} ${ask.locale}`
 
-        // A page only for a region the places page draws.
+        // A page for a region the places page draws, and only for one.
         expect(page === null, at).toBe(!sent.has(word))
 
         if (page === null) {
@@ -1038,7 +1069,7 @@ describe('a Game of Thrones region’s page', { timeout: 30_000 }, () => {
           [word],
         )
 
-        met.add(`${word} ${unitOf(bookmark)} ${locale}`)
+        met.add(`${word} ${unitOf(ask.bookmark)} ${ask.locale}`)
       }
     }
 

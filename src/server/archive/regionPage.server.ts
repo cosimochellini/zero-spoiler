@@ -70,10 +70,13 @@ interface Reached {
  */
 function reachedRegionOf(id: string, r: Reader): null | Reached {
   const { archive } = r
-  const filed = archive.places.filter(
-    (place) => archive.placeDossierOf(place)?.region === id,
-  )
-  const { open } = r.split(filed, stopOf)
+  // The places page's own split, narrowed to the stops whose word the map
+  // draws in this region (`regionsFor`, as the places page opens regions),
+  // so a region the places page links always has its page, with no bookmark
+  // too.
+  const open = r
+    .split(archive.places, stopOf)
+    .open.filter((stop) => archive.regionsFor([stop.sea]).has(id))
   if (!archive.series.features.worldMap || open.length === 0) {
     return null
   }

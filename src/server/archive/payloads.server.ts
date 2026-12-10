@@ -273,12 +273,13 @@ export const ENDPOINTS = {
     plain: true,
     page: (_, r) => tourPage(r),
   }),
-  // A region's own page (#1921). Read by the cookie alone: a region word is
-  // no record, so with no bookmark it is drawn as a list is, at the demo's
-  // end, and never at a record that happens to share the word.
+  // A region's own page (#1921). Drawn as the places page is (`list`): with
+  // no bookmark, at the demo's end, so every region the places page links
+  // opens; a region word is no record, so never at a record that happens to
+  // share the word.
   loadRegion: archivePage({
     input: 'addressed',
-    reads: 'cookie',
+    reads: 'list',
     keys: regionWords,
     page: ({ id }, r) => regionPage(id, r),
   }),

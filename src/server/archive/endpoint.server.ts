@@ -15,11 +15,12 @@ import { liftReader, pageReader, type Reader, readerFor } from './reader.server'
 
 /**
  * The bookmark a page is drawn for: the request's cookie, through `readerFor`
- * (`cookie`; `liftReader` for a handle) or `pageReader` (`page`), the cookie
+ * (`cookie`; `liftReader` for a handle) or `pageReader` (`page`; `list` for
+ * a page with an id that names no record, drawn as a list is), the cookie
  * and the trial (`trial`, the landing alone), or the demo's `null` whatever
  * the cookie (`demo`).
  */
-export type Reads = 'cookie' | 'demo' | 'page' | 'trial'
+export type Reads = 'cookie' | 'demo' | 'list' | 'page' | 'trial'
 
 /** The two kinds of page `pageReader` draws at a point. */
 export type DrawnAt = 'list' | 'record'
@@ -78,6 +79,9 @@ export function readerAt(
     case 'demo': {
       return readerFor(archive, null, ask.locale)
     }
+    case 'list': {
+      return pageReader(archive, ask.bookmark, { locale: ask.locale })
+    }
     case 'page': {
       return pageReader(archive, ask.bookmark, ask)
     }
@@ -114,6 +118,7 @@ export function archivePage<K extends InputKind, R, P extends boolean = false>({
     ...(reads === 'page' && {
       drawnAt: input === 'addressed' ? 'record' : 'list',
     }),
+    ...(reads === 'list' && { drawnAt: 'list' }),
     input,
     ...(keys !== undefined && { keys }),
     page,
