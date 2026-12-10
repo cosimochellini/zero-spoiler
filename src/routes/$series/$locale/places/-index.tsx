@@ -9,6 +9,7 @@ import * as stylex from '@stylexjs/stylex'
 import { Link } from '@tanstack/react-router'
 import {
   type ReactElement,
+  type ReactNode,
   type RefObject,
   useCallback,
   useId,
@@ -160,14 +161,10 @@ interface RegionHeadingProps {
 }
 
 /** A region's heading: a link to the region's own page when it has one (#1921). */
-function RegionHeading({
-  name,
-  pages,
-  region,
-}: RegionHeadingProps): ReactElement {
+function RegionHeading({ name, pages, region }: RegionHeadingProps): ReactNode {
   const { locale, series } = useSeriesParams()
   if (pages?.has(region) !== true) {
-    return <>{name}</>
+    return name
   }
 
   return (
