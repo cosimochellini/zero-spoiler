@@ -1,4 +1,4 @@
-import { fireEvent, screen, within } from '@testing-library/react'
+import { act, fireEvent, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 
@@ -49,6 +49,15 @@ const north: MapRegionView = {
   name: 'The North',
 }
 
+// A second land, its name far from the North's.
+const essos: MapRegionView = {
+  id: 'essos',
+  kind: 'land',
+  shapes: [{ x: 1200, y: 500, width: 300, height: 250 }],
+  label: { at: { x: 1350, y: 620 } },
+  name: 'Essos',
+}
+
 const WORDS = {
   region: 'Region',
   allRegions: 'All regions',
@@ -59,12 +68,15 @@ const WORDS = {
 interface ThronesOptions {
   crop?: MapRect
   locale?: Locale
+  regions?: MapRegionView[]
 }
 
 /** Draws Game of Thrones' map across: the world's, or a region's with a crop. */
-function drawThrones({ crop, locale = 'en' }: ThronesOptions = {}): ReturnType<
-  typeof renderWithProviders
-> {
+function drawThrones({
+  crop,
+  locale = 'en',
+  regions = [north],
+}: ThronesOptions = {}): ReturnType<typeof renderWithProviders> {
   return renderWithProviders(
     <SeaChart
       bookmark={ep(1)}
@@ -72,7 +84,7 @@ function drawThrones({ crop, locale = 'en' }: ThronesOptions = {}): ReturnType<
       crop={crop}
       open={[winterfell, castleBlack]}
       peekPort={peekTo(port())}
-      regions={[north]}
+      regions={regions}
       sagas={[{ number: 1, title: 'Season 1' }]}
       served="across"
       ships={[]}
@@ -117,6 +129,22 @@ function outlineOf(container: HTMLElement): SVGPathElement {
   return outline
 }
 
+/** jsdom has no pointer capture; the frame takes the pointer once it drags. */
+function stubPointerCapture(): void {
+  Object.defineProperty(HTMLElement.prototype, 'setPointerCapture', {
+    configurable: true,
+    value: vi.fn<() => void>(),
+  })
+}
+
+/** A plain mouse press: down, up and its click, with no move between. */
+function pressOn(target: Element): void {
+  const press = { button: 0, pointerId: 1, pointerType: 'mouse' }
+  fireEvent.pointerDown(target, { ...press, clientX: 10, clientY: 10 })
+  fireEvent.pointerUp(target, press)
+  fireEvent.click(target, { detail: 1 })
+}
+
 describe('Game of Thrones’ world map', () => {
   it('writes no place’s name, and keeps every place a link with its peek', async () => {
     const user = userEvent.setup()
@@ -154,11 +182,7 @@ describe('Game of Thrones’ world map', () => {
   })
 
   it('opens a region’s page on a press on its outline, and not after a drag', () => {
-    // jsdom has no pointer capture; the frame takes the pointer once it drags.
-    Object.defineProperty(HTMLElement.prototype, 'setPointerCapture', {
-      configurable: true,
-      value: vi.fn<() => void>(),
-    })
+    stubPointerCapture()
     const { container, router } = drawThrones()
     const press = { button: 0, pointerId: 1, pointerType: 'mouse' }
     const navigate = vi.spyOn(router, 'navigate')
@@ -172,9 +196,7 @@ describe('Game of Thrones’ world map', () => {
 
     expect(navigate).not.toHaveBeenCalled()
 
-    fireEvent.pointerDown(outline, { ...press, clientX: 10, clientY: 10 })
-    fireEvent.pointerUp(outline, press)
-    fireEvent.click(outline, { detail: 1 })
+    pressOn(outline)
 
     expect(navigate).toHaveBeenCalledWith(
       expect.objectContaining({
@@ -252,5 +274,88 @@ describe('One Piece’s map', () => {
     expect(namesOn(container)).toStrictEqual(['Shells Town'])
     expect(container).toHaveTextContent('Baratie')
     expect(container.querySelector('a[href*="/places/regions/"]')).toBeNull()
+  })
+})
+
+describe('Game of Thrones’ region links', () => {
+  it('only closes an open peek on a press on an outline, and opens the region on the next', async () => {
+    stubPointerCapture()
+    const user = userEvent.setup()
+    const { container, router } = drawThrones()
+    const navigate = vi.spyOn(router, 'navigate')
+    const outline = outlineOf(container)
+    within(stops()).getAllByRole('link')[0]?.focus()
+    await user.keyboard('{Home}')
+
+    expect(screen.getByRole('dialog')).toHaveTextContent('Winterfell')
+
+    // The tap that puts the peek away, on the land or beside a place.
+    pressOn(outline)
+
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+    expect(navigate).not.toHaveBeenCalled()
+
+    pressOn(outline)
+
+    expect(navigate).toHaveBeenCalledExactlyOnceWith(
+      expect.objectContaining({
+        params: {
+          locale: 'en',
+          region: 'the-north',
+          series: 'game-of-thrones',
+        },
+      }),
+    )
+  })
+
+  it('puts the region names before the places in Tab order', async () => {
+    const user = userEvent.setup()
+    drawThrones()
+    const region = screen.getByRole('link', {
+      name: 'The North, map of the region',
+    })
+    // The places' roving group: one stop at a time in Tab order.
+    const entry = within(stops())
+      .getAllByRole('link')
+      .find((link) => link.tabIndex === 0)
+
+    region.focus()
+    await user.tab()
+
+    expect(entry).toHaveFocus()
+
+    await user.tab({ shift: true })
+
+    expect(region).toHaveFocus()
+  })
+
+  it('brings a region name the keys reach into the zoomed window', async () => {
+    const user = userEvent.setup()
+    drawThrones({ regions: [north, essos] })
+    const [drawing] = screen.getAllByRole('img', { name: /Map of the places/u })
+    const world = (): null | string =>
+      drawing?.parentElement?.getAttribute('style') ?? null
+    const zoomIn = screen.getByRole('button', { name: 'Zoom in' })
+    for (let times = 0; times < 4; times += 1) {
+      await user.click(zoomIn)
+    }
+    // The window is on the North; Essos's name is far out of it.
+    const opened = world()
+
+    // jsdom never reports a focus as the keyboard's: say that this one is.
+    const visible = vi
+      .spyOn(Element.prototype, 'matches')
+      .mockImplementation(function keyed(this: Element, selector: string) {
+        return selector === ':focus-visible' || this.closest(selector) === this
+      })
+    const essosLink = screen.getByRole('link', {
+      name: 'Essos, map of the region',
+    })
+    act(() => {
+      essosLink.focus()
+    })
+    visible.mockRestore()
+
+    expect(world()).not.toBe(opened)
   })
 })

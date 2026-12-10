@@ -1,6 +1,6 @@
 import * as stylex from '@stylexjs/stylex'
 import { useNavigate } from '@tanstack/react-router'
-import { type ReactElement, useId } from 'react'
+import { type ReactElement, useId, useRef } from 'react'
 
 import { boxOf, type Orientation, type Point } from '~/components/chartGeometry'
 import type { MapWorld } from '~/components/mapWorld'
@@ -8,6 +8,7 @@ import { styles } from '~/components/SeaChart.styles'
 import {
   type IsleMark,
   Isles,
+  type RegionPress,
   SeaRoute,
   SeaWorld,
 } from '~/components/SeaChartDrawing'
@@ -56,11 +57,13 @@ export interface ChartDrawingProps {
   /** Brings a region name the keyboard reaches into the window. */
   onReach: (point: Point) => void
   orientation: Orientation
+  /** Whether a peek is open: a press that closes it opens no region. */
+  peeking: boolean
   scale: number
 }
 
-/** What a layer of words reads: the drawing's props but the keyboard's. */
-type LayerProps = Omit<ChartDrawingProps, 'onReach'>
+/** What a layer of words reads: the drawing's props but the pointer's. */
+type LayerProps = Omit<ChartDrawingProps, 'onReach' | 'peeking'>
 
 /**
  * The world, its route and its islands, and the words written over them at
@@ -71,13 +74,14 @@ export function Drawing({
   model,
   onReach,
   orientation,
+  peeking,
   scale,
 }: ChartDrawingProps): ReactElement {
   const id = useId()
   const { world } = model
   const box = boxOf(orientation, world.box)
   const main = model.open.findLast((port) => isOnRoute(pointOf(port)))
-  const onRegion = useRegionPage(world)
+  const onRegion = useRegionPage(world, peeking)
 
   return (
     <>
@@ -130,23 +134,38 @@ export function Drawing({
 /**
  * What a press on a region's outline does: open the region's page, for a
  * world whose regions have one (`regionPages`); nothing otherwise. A drag
- * that ends on an outline sends no click (`useHands`).
+ * that ends on an outline sends no click (`useHands`), and a press made
+ * while a peek is open only closes the peek (`useChartPeek`'s press
+ * elsewhere), so a tap on the land to put a peek away, or one just beside a
+ * place, never leaves the page. The outline reads the press before the
+ * peek's document listener closes it.
  */
 function useRegionPage(
   world: LayerProps['model']['world'],
-): ((region: string) => () => void) | undefined {
+  peeking: boolean,
+): ((region: string) => RegionPress) | undefined {
   const navigate = useNavigate()
   const { locale, series } = useSeriesParams()
+  const closingRef = useRef(false)
   if (world.regionPages !== true) {
     return undefined
   }
 
-  return (region) => () => {
-    void navigate({
-      params: { series, locale, region },
-      to: '/$series/$locale/places/regions/$region',
-    })
-  }
+  return (region) => ({
+    onClick: () => {
+      if (closingRef.current) {
+        closingRef.current = false
+        return
+      }
+      void navigate({
+        params: { series, locale, region },
+        to: '/$series/$locale/places/regions/$region',
+      })
+    },
+    onPointerDown: () => {
+      closingRef.current = peeking
+    },
+  })
 }
 
 export interface ZoomButtonsProps extends Pick<

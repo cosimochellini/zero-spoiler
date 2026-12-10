@@ -174,6 +174,7 @@ function Chart({ model, orientation, peekPort }: ChartProps): ReactElement {
             model={model}
             onReach={show}
             orientation={orientation}
+            peeking={target !== null}
             scale={scale}
           />
           <SeaChartStops
