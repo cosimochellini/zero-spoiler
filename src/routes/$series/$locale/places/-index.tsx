@@ -104,11 +104,7 @@ function OpenIndex({
       <PlaceControls
         count={shown.length}
         fieldId={fieldId}
-        inView={
-          inView === undefined ? undefined : (
-            `${regionOf(inView.sea)} · ${countOf(t, inView.total)}`
-          )
-        }
+        inView={inViewOf(inView, regionOf, t)}
         {...controls}
       />
 
@@ -143,6 +139,17 @@ function OpenIndex({
       <FogLine count={covered.length} />
     </div>
   )
+}
+
+/** The group under the control bar, named with its count, if any. */
+function inViewOf(
+  group: SeaGroup | undefined,
+  regionOf: (sea: string) => string,
+  t: Translate,
+): string | undefined {
+  return group === undefined ? undefined : (
+      `${regionOf(group.sea)} · ${countOf(t, group.total)}`
+    )
 }
 
 /** A region heading: its name, its word, and the regions with a page. */

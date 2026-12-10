@@ -51,13 +51,13 @@ function islesOf(open: StopView[], world: MapWorld): IsleMark[] {
   return isles
 }
 
-export interface LayerProps {
+interface LayerProps {
   model: ChartModel
   orientation: Orientation
   scale: number
 }
 
-interface ChartDrawingProps extends LayerProps {
+export interface ChartDrawingProps extends LayerProps {
   /** Brings a region name the keyboard reaches into the window. */
   onReach: (point: Point) => void
 }
