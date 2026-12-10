@@ -51,16 +51,16 @@ function islesOf(open: StopView[], world: MapWorld): IsleMark[] {
   return isles
 }
 
-interface LayerProps {
+export interface ChartDrawingProps {
   model: ChartModel
+  /** Brings a region name the keyboard reaches into the window. */
+  onReach: (point: Point) => void
   orientation: Orientation
   scale: number
 }
 
-export interface ChartDrawingProps extends LayerProps {
-  /** Brings a region name the keyboard reaches into the window. */
-  onReach: (point: Point) => void
-}
+/** What a layer of words reads: the drawing's props but the keyboard's. */
+type LayerProps = Omit<ChartDrawingProps, 'onReach'>
 
 /**
  * The world, its route and its islands, and the words written over them at
