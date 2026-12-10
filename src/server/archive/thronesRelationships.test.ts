@@ -19612,6 +19612,16 @@ describe('Game of Thrones stage-5 Sandor card on Gregor', () => {
   })
 })
 
+/** Sandor's cards on everyone but Gregor, as a reader at the bookmark sees them. */
+function sandorBesidesGregor(
+  bookmark: Bookmark,
+  locale: Locale,
+): RelationshipView[] {
+  return projected('sandor-clegane', bookmark, locale).filter(
+    ({ person }) => person.id !== 'gregor-clegane',
+  )
+}
+
 describe.each(LOCALES)(
   'Game of Thrones stage-5 Sandor card on Gregor in %s',
   (locale) => {
@@ -19625,7 +19635,7 @@ describe.each(LOCALES)(
       }[locale]
       const past = {
         en: /who had taken Harrenhal and wanted Sandor back there\. Sandor would not go\./u,
-        it: /che aveva preso Harrenhal e rivoleva Sandor lì\. Sandor non ci andò\./u,
+        it: /che aveva preso Harrenhal e rivoleva Sandor lì\. Sandor rifiutò\./u,
       }[locale]
 
       expect(said(ch(242))).toMatch(present)
@@ -19633,8 +19643,17 @@ describe.each(LOCALES)(
       expect(said(ch(271))).toMatch(past)
     })
 
+    it('keeps Sandor’s other book cards as 242 left them', () => {
+      expect(sandorBesidesGregor(ch(243), locale)).toStrictEqual(
+        sandorBesidesGregor(ch(242), locale),
+      )
+      expect(sandorBesidesGregor(ch(271), locale)).toStrictEqual(
+        sandorBesidesGregor(ch(242), locale),
+      )
+    })
+
     it('leaves Sandor’s show page as stage 4 left it', () => {
-      for (const at of [42, 50]) {
+      for (let at = 41; at <= 50; at += 1) {
         expect(projected('sandor-clegane', ep(at), locale)).toStrictEqual(
           projected('sandor-clegane', ep(40), locale),
         )

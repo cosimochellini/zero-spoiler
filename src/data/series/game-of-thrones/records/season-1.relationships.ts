@@ -23566,7 +23566,7 @@ const arya4 = {
     type: { en: 'Brother', it: 'Fratello' },
     summary: {
       en: 'His brother, who had taken Harrenhal and wanted Sandor back there. Sandor would not go.',
-      it: 'Suo fratello, che aveva preso Harrenhal e rivoleva Sandor lì. Sandor non ci andò.',
+      it: 'Suo fratello, che aveva preso Harrenhal e rivoleva Sandor lì. Sandor rifiutò.',
     },
   },
   // Rorge, the books: Jaime VII (206), the Brave Companions routed
