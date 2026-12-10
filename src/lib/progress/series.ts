@@ -286,8 +286,8 @@ function isSeriesPage(page: string): page is SeriesPage {
 }
 
 /**
- * Only an archive index, a record, the filler guide or the ranks page
- * carries a bookmark.
+ * Only an archive index, a record, a region's page, the filler guide or the
+ * ranks page carries a bookmark.
  */
 function isContentPage(page: string | undefined, rest: string[]): boolean {
   if (page === undefined) {
@@ -299,7 +299,7 @@ function isContentPage(page: string | undefined, rest: string[]): boolean {
   if (page === 'filler' || page === 'ranks') {
     return rest.length === 0
   }
-  return rest.length <= 1 && rest[0] !== ''
+  return isRegionPage(page, rest) || (rest.length <= 1 && rest[0] !== '')
 }
 
 /**
@@ -350,5 +350,28 @@ export function linkedSeries(
   const [page, ...rest] = seriesParts(pathname).slice(PAGE_SEGMENT - 1)
   const series =
     slug === null || !isContentPage(page, rest) ? null : describe(slug)
-  return series !== null && declaresPath(series, pathname) ? series : null
+  return (
+      series !== null
+        && declaresPath(series, pathname)
+        && (!isRegionPage(page, rest) || series.features.worldMap)
+    ) ?
+      series
+    : null
+}
+
+/** `regions/{region}` under the places page. */
+const REGION_PATH = ['regions', 'region'] as const
+
+/**
+ * `places/regions/{region}`: a region's own page (#1921), which a series
+ * with a world map may give. One whose map gives none answers it 404, as it
+ * does a place id it does not file.
+ */
+function isRegionPage(page: string | undefined, rest: string[]): boolean {
+  return (
+    page === 'places'
+    && rest.length === REGION_PATH.length
+    && rest[0] === REGION_PATH[0]
+    && rest[1] !== ''
+  )
 }

@@ -17,6 +17,9 @@ export const worldStyles = stylex.create({
     strokeWidth: 1,
   },
   region: { strokeWidth: rule.hair },
+  // A region whose outline opens its page: the pointer's target, over the
+  // frame's grab (#1921).
+  regionLink: { cursor: 'pointer', pointerEvents: 'auto' },
   sea: { stroke: color.rule },
   band: {
     fill: `color-mix(in oklch, ${tint.azure} 9%, ${color.paper})`,

@@ -27,6 +27,7 @@ import { Route as FruitRoute } from '~/routes/$series/$locale/fruits/$id'
 import { Route as FruitsRoute } from '~/routes/$series/$locale/fruits/index'
 import { Route as PlaceRoute } from '~/routes/$series/$locale/places/$id'
 import { Route as PlacesRoute } from '~/routes/$series/$locale/places/index'
+import { Route as RegionRoute } from '~/routes/$series/$locale/places/regions/$region'
 import { Route as RanksRoute } from '~/routes/$series/$locale/ranks'
 import { seriesCopy, seriesDescription } from '~/routes/-series'
 import { routeTree } from '~/routeTree.gen'
@@ -71,6 +72,8 @@ function isSeriesContext(value: unknown): value is SeriesContext {
  * loader would look it up.
  */
 const PAGE_ROUTES: {
+  /** The series whose world map gives the page, where that narrows it. */
+  only?: string[]
   page: SeriesPage
   path: string
   route: { id: string; options: { beforeLoad?: unknown } }
@@ -79,6 +82,13 @@ const PAGE_ROUTES: {
   { page: 'characters', path: 'characters/$id', route: CharacterRoute },
   { page: 'places', path: 'places', route: PlacesRoute },
   { page: 'places', path: 'places/$id', route: PlaceRoute },
+  // A region's page: only a world map that gives its regions pages (#1921).
+  {
+    only: ['game-of-thrones'],
+    page: 'places',
+    path: 'places/regions/$region',
+    route: RegionRoute,
+  },
   { page: 'fruits', path: 'fruits', route: FruitsRoute },
   { page: 'fruits', path: 'fruits/$id', route: FruitRoute },
   { page: 'filler', path: 'filler', route: FillerRoute },
@@ -139,10 +149,11 @@ async function isNotFound(path: string): Promise<boolean> {
 
 /** Every page route of every filed series, at an address of its own. */
 const CASES = SERIES.flatMap(({ description }) =>
-  PAGE_ROUTES.map(({ page, path }) => ({
+  PAGE_ROUTES.map(({ only, page, path }) => ({
     description,
     page,
-    address: `/${description.slug}/en/${path.replace('$id', 'any-id')}`,
+    narrowed: only !== undefined && !only.includes(description.slug),
+    address: `/${description.slug}/en/${path.replace(/\$\w+/u, 'any-id')}`,
   })),
 )
 
@@ -164,12 +175,12 @@ describe('the pages a series declares', () => {
 
   it.each(CASES)(
     '$address answers by what $description.slug declares',
-    async ({ address, description, page }) => {
+    async ({ address, description, narrowed, page }) => {
       vi.mocked(seriesDescription).mockResolvedValue(description)
       vi.mocked(seriesCopy).mockResolvedValue(copyOf(description, 'en'))
 
       await expect(isNotFound(address)).resolves.toBe(
-        !hasPage(description, page),
+        narrowed || !hasPage(description, page),
       )
     },
   )

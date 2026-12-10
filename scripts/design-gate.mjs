@@ -92,7 +92,8 @@ const MAX_PRINTED = 60
  * Per series: a bookmark in the middle of the story, so a page shows revealed
  * and fogged content together, and the record of each kind to open, which has
  * to be open at that bookmark. `indexes` are its kinds with one page and no
- * record. The sitemap has to list every kind named here, so a page type that
+ * record, and `pages` the pages past the bookmark the sitemap cannot list,
+ * scanned with the bookmark. The sitemap has to list every kind named here, so a page type that
  * leaves it fails the gate; add a kind here when a series gains one. A series
  * or a kind that is not listed is still scanned, the series with no bookmark
  * and the kind on its first record in the sitemap, and the gate says so.
@@ -114,6 +115,8 @@ const SAMPLES = {
   },
   'game-of-thrones': { ep: 35, characters: 'jon-snow', places: 'winterfell' },
 }
+// A region's page (#1921): open at the bookmark, and in no sitemap.
+SAMPLES['game-of-thrones'].pages = ['places/regions/the-north']
 
 const repositoryRoot = path.resolve(import.meta.dirname, '..')
 const reportPath = path.join(repositoryRoot, '.gate', 'design.json')
@@ -381,9 +384,8 @@ async function scan(origin, sitemap) {
   const addresses = served.map(({ address }) => address)
   const landing = addresses.slice(0, pages.landing.length)
   const bookmarked = addresses.slice(pages.landing.length)
-  const thin = pages.thin.map((line) => `  no sample for ${line}\n`)
   process.stdout.write(
-    `design gate: scanning ${landing.length + bookmarked.length} page(s) at ${VIEWPORTS.join(' and ')}, and saved copies of them against DESIGN.md at ${TOKEN_VIEWPORT}\n${thin.join('')}`,
+    `design gate: scanning ${landing.length + bookmarked.length} page(s) at ${VIEWPORTS.join(' and ')}, and saved copies of them against DESIGN.md at ${TOKEN_VIEWPORT}\n${pages.thin.map((line) => '  no sample for '.concat(line, '\n')).join('')}`,
   )
   const runs = await Promise.all([
     ...VIEWPORTS.flatMap((viewport) => [

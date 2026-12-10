@@ -9,6 +9,7 @@ import * as stylex from '@stylexjs/stylex'
 import { Link } from '@tanstack/react-router'
 import {
   type ReactElement,
+  type ReactNode,
   type RefObject,
   useCallback,
   useId,
@@ -49,6 +50,12 @@ export interface PlaceIndexProps extends Omit<
   mapAbove: boolean
   /** The query, already folded. Empty matches everything. */
   needle: string
+  /**
+   * The regions whose heading links to the region's own page: those the
+   * map draws, on a world whose regions have one (`regionPages`, #1921).
+   * Absent or empty, the headings are words.
+   */
+  regionPages?: Set<string> | undefined
   /** The open stops the picks and the query leave, in the reader's order. */
   shown: StopView[]
 }
@@ -78,6 +85,7 @@ function OpenIndex({
   covered,
   needle,
   onParams,
+  regionPages,
   shown,
   ...picks
 }: Omit<PlaceIndexProps, 'mapAbove'>): ReactElement {
@@ -97,11 +105,7 @@ function OpenIndex({
       <PlaceControls
         count={shown.length}
         fieldId={fieldId}
-        inView={
-          inView === undefined ? undefined : (
-            `${regionOf(inView.sea)} · ${countOf(t, inView.total)}`
-          )
-        }
+        inView={inViewOf(inView, regionOf, t)}
         {...controls}
       />
 
@@ -116,7 +120,13 @@ function OpenIndex({
             headingId={`${fieldId}-${sea}`}
             lede={countOf(t, total)}
             sticky="wide"
-            title={regionOf(sea)}
+            title={
+              <RegionHeading
+                name={regionOf(sea)}
+                pages={regionPages}
+                region={sea}
+              />
+            }
           >
             <Stops
               needle={needle}
@@ -129,6 +139,42 @@ function OpenIndex({
 
       <FogLine count={covered.length} />
     </div>
+  )
+}
+
+/** The group under the control bar, named with its count, if any. */
+function inViewOf(
+  group: SeaGroup | undefined,
+  regionOf: (sea: string) => string,
+  t: Translate,
+): string | undefined {
+  return group === undefined ? undefined : (
+      `${regionOf(group.sea)} · ${countOf(t, group.total)}`
+    )
+}
+
+/** A region heading: its name, its word, and the regions with a page. */
+interface RegionHeadingProps {
+  name: string
+  pages: Set<string> | undefined
+  region: string
+}
+
+/** A region's heading: a link to the region's own page when it has one (#1921). */
+function RegionHeading({ name, pages, region }: RegionHeadingProps): ReactNode {
+  const { locale, series } = useSeriesParams()
+  if (pages?.has(region) !== true) {
+    return name
+  }
+
+  return (
+    <Link
+      params={{ series, locale, region }}
+      to="/$series/$locale/places/regions/$region"
+      {...stylex.props(styles.regionLink)}
+    >
+      {name}
+    </Link>
   )
 }
 

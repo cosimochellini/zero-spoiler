@@ -44,6 +44,7 @@ import {
 import { placePage } from './placePage.server'
 import { placesPage } from './places.server'
 import { powerPage } from './power.server'
+import { regionPage } from './regionPage.server'
 import { sagaLabels } from './sagaLabels.server'
 import { tourPage } from './tour.server'
 
@@ -61,6 +62,18 @@ const abilityIds = (archive: SeriesArchive): string[] =>
   withFeatures(archive).abilities.map(({ id }) => id)
 const handles = (archive: SeriesArchive): string[] =>
   archive.entities.map(({ id }) => handleOf(id, archive))
+/**
+ * Every region word a place is filed under, and one no region has: the sea
+ * and a junk word are swept as the not-found page they answer.
+ */
+const regionWords = (archive: SeriesArchive): string[] => [
+  ...new Set(
+    archive.places.flatMap(
+      (place) => archive.placeDossierOf(place)?.region ?? [],
+    ),
+  ),
+  'no-such-region',
+]
 
 /**
  * The table, in the deployed sweep order: One Piece's dump stays byte for
@@ -259,6 +272,16 @@ export const ENDPOINTS = {
     reads: 'demo',
     plain: true,
     page: (_, r) => tourPage(r),
+  }),
+  // A region's own page (#1921). Drawn as the places page is (`list`): with
+  // no bookmark, at the demo's end, so every region the places page links
+  // opens; a region word is no record, so never at a record that happens to
+  // share the word.
+  loadRegion: archivePage({
+    input: 'addressed',
+    reads: 'list',
+    keys: regionWords,
+    page: ({ id }, r) => regionPage(id, r),
   }),
 }
 

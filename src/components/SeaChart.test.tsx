@@ -559,6 +559,8 @@ describe('a map with no route', () => {
           .map((link) => link.getAttribute('aria-label')),
       ).toStrictEqual(links)
 
+      // The region's name comes first, then the places (#1921).
+      await user.tab()
       await user.tab()
       await user.keyboard('{Home}')
 
@@ -598,6 +600,7 @@ describe('a map with no route', () => {
     const user = userEvent.setup()
     drawThrones([])
 
+    await user.tab()
     await user.tab()
     await user.keyboard('{Home}')
 

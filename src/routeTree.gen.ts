@@ -30,6 +30,7 @@ import { Route as SeriesLocaleFruitsIndexRouteImport } from './routes/$series/$l
 import { Route as SeriesLocaleFruitsIdRouteImport } from './routes/$series/$locale/fruits/$id'
 import { Route as SeriesLocalePlacesIndexRouteImport } from './routes/$series/$locale/places/index'
 import { Route as SeriesLocalePlacesIdRouteImport } from './routes/$series/$locale/places/$id'
+import { Route as SeriesLocalePlacesRegionsRegionRouteImport } from './routes/$series/$locale/places/regions/$region'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -139,6 +140,12 @@ const SeriesLocalePlacesIdRoute = SeriesLocalePlacesIdRouteImport.update({
   path: '/places/$id',
   getParentRoute: () => SeriesLocaleRoute,
 } as any)
+const SeriesLocalePlacesRegionsRegionRoute =
+  SeriesLocalePlacesRegionsRegionRouteImport.update({
+    id: '/places/regions/$region',
+    path: '/places/regions/$region',
+    getParentRoute: () => SeriesLocaleRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -162,6 +169,7 @@ export interface FileRoutesByFullPath {
   '/$series/$locale/characters/': typeof SeriesLocaleCharactersIndexRoute
   '/$series/$locale/fruits/': typeof SeriesLocaleFruitsIndexRoute
   '/$series/$locale/places/': typeof SeriesLocalePlacesIndexRoute
+  '/$series/$locale/places/regions/$region': typeof SeriesLocalePlacesRegionsRegionRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -183,6 +191,7 @@ export interface FileRoutesByTo {
   '/$series/$locale/characters': typeof SeriesLocaleCharactersIndexRoute
   '/$series/$locale/fruits': typeof SeriesLocaleFruitsIndexRoute
   '/$series/$locale/places': typeof SeriesLocalePlacesIndexRoute
+  '/$series/$locale/places/regions/$region': typeof SeriesLocalePlacesRegionsRegionRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -207,6 +216,7 @@ export interface FileRoutesById {
   '/$series/$locale/characters/': typeof SeriesLocaleCharactersIndexRoute
   '/$series/$locale/fruits/': typeof SeriesLocaleFruitsIndexRoute
   '/$series/$locale/places/': typeof SeriesLocalePlacesIndexRoute
+  '/$series/$locale/places/regions/$region': typeof SeriesLocalePlacesRegionsRegionRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -232,6 +242,7 @@ export interface FileRouteTypes {
     | '/$series/$locale/characters/'
     | '/$series/$locale/fruits/'
     | '/$series/$locale/places/'
+    | '/$series/$locale/places/regions/$region'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -253,6 +264,7 @@ export interface FileRouteTypes {
     | '/$series/$locale/characters'
     | '/$series/$locale/fruits'
     | '/$series/$locale/places'
+    | '/$series/$locale/places/regions/$region'
   id:
     | '__root__'
     | '/'
@@ -276,6 +288,7 @@ export interface FileRouteTypes {
     | '/$series/$locale/characters/'
     | '/$series/$locale/fruits/'
     | '/$series/$locale/places/'
+    | '/$series/$locale/places/regions/$region'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -435,6 +448,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SeriesLocalePlacesIdRouteImport
       parentRoute: typeof SeriesLocaleRoute
     }
+    '/$series/$locale/places/regions/$region': {
+      id: '/$series/$locale/places/regions/$region'
+      path: '/places/regions/$region'
+      fullPath: '/$series/$locale/places/regions/$region'
+      preLoaderRoute: typeof SeriesLocalePlacesRegionsRegionRouteImport
+      parentRoute: typeof SeriesLocaleRoute
+    }
   }
 }
 
@@ -467,6 +487,7 @@ interface SeriesLocaleRouteChildren {
   SeriesLocaleCharactersIndexRoute: typeof SeriesLocaleCharactersIndexRoute
   SeriesLocaleFruitsIndexRoute: typeof SeriesLocaleFruitsIndexRoute
   SeriesLocalePlacesIndexRoute: typeof SeriesLocalePlacesIndexRoute
+  SeriesLocalePlacesRegionsRegionRoute: typeof SeriesLocalePlacesRegionsRegionRoute
 }
 
 const SeriesLocaleRouteChildren: SeriesLocaleRouteChildren = {
@@ -481,6 +502,7 @@ const SeriesLocaleRouteChildren: SeriesLocaleRouteChildren = {
   SeriesLocaleCharactersIndexRoute: SeriesLocaleCharactersIndexRoute,
   SeriesLocaleFruitsIndexRoute: SeriesLocaleFruitsIndexRoute,
   SeriesLocalePlacesIndexRoute: SeriesLocalePlacesIndexRoute,
+  SeriesLocalePlacesRegionsRegionRoute: SeriesLocalePlacesRegionsRegionRoute,
 }
 
 const SeriesLocaleRouteWithChildren = SeriesLocaleRoute._addFileChildren(

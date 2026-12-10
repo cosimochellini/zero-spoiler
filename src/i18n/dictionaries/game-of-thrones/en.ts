@@ -32,6 +32,12 @@ export const gameOfThronesEn = {
   // The places page's map counts places too (#1810).
   'chart.fogPlaces': '{count} places under fog',
   'chart.fogPlacesOne': '1 place under fog',
+  // The world map names regions alone, each a link to its own page, which
+  // names its places (#1921).
+  'chart.regionOpen': '{name}, map of the region',
+  'region.pageTitle': '{name} | Zero Spoiler',
+  'region.pageDescription':
+    '{name}: the region’s map and its places up to your bookmark.',
   'characters.count':
     '{count} characters, in the order they appear in the show. Characters under fog do not show up in search.',
   'characters.featuredLede': 'The key characters of the story.',

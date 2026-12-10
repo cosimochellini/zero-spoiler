@@ -26,6 +26,12 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
     'Dove si trova questo luogo, con le regioni e i luoghi intorno fino al tuo segnalibro.',
   'chart.fogPlaces': '{count} luoghi nella nebbia',
   'chart.fogPlacesOne': '1 luogo nella nebbia',
+  // The world map names regions alone, each a link to its own page, which
+  // names its places (#1921).
+  'chart.regionOpen': '{name}, mappa della regione',
+  'region.pageTitle': '{name} | Zero Spoiler',
+  'region.pageDescription':
+    '{name}: la mappa della regione e i luoghi fino al tuo segnalibro.',
   'characters.count':
     '{count} personaggi, nell’ordine in cui compaiono nella serie. Quelli nella nebbia non compaiono nei risultati della ricerca.',
   'characters.featuredLede': 'I personaggi chiave della storia.',

@@ -1,4 +1,10 @@
-import { loadMapWorld, loadMapWorldOrReload } from '~/components/maps'
+import { notFound } from '@tanstack/react-router'
+
+import {
+  loadedMapWorld,
+  loadMapWorld,
+  loadMapWorldOrReload,
+} from '~/components/maps'
 import { mapChunk, preloadChunk } from '~/lib/chunks'
 import type { Series } from '~/lib/progress/series'
 import type { HeadTags } from '~/routes/$locale/-head'
@@ -31,6 +37,19 @@ export async function beforePlacesLoad({
   await (preload ?
     loadMapWorld(context.series.slug)
   : loadMapWorldOrReload(context.series.slug, abortController.signal))
+}
+
+/**
+ * A region page's guard (#1921): the places routes' guard, then a 404 for a
+ * series whose world map gives its regions no page of their own, so its
+ * loader never asks the server. One Piece's region addresses answer as any
+ * unknown address does.
+ */
+export async function beforeRegionLoad(match: PlacesBeforeLoad): Promise<void> {
+  await beforePlacesLoad(match)
+  if (loadedMapWorld(match.context.series.slug)?.regionPages !== true) {
+    throw notFound()
+  }
 }
 
 /**

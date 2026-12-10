@@ -83,7 +83,7 @@ export function namedRegionsOf(
 }
 
 /** The sagas these stops are filed under, in route order, named. */
-function sagasOf(open: StopView[], r: Reader): SagaPick[] {
+export function sagasOf(open: StopView[], r: Reader): SagaPick[] {
   const { locale } = r
   const picks: SagaPick[] = []
   for (const saga of sagaPicks(r)) {
@@ -141,7 +141,7 @@ export function sagaNumberOf(id: string, r: Reader): number {
  * One stop the reader has reached, as the chart and the index draw it. A
  * data test holds that every place has a dossier and is filed under a saga.
  */
-function stopOf(entity: Entity, r: Reader): StopView {
+export function stopOf(entity: Entity, r: Reader): StopView {
   const dossier = r.archive.placeDossierOf(entity)
   if (dossier === undefined) {
     throw new Error(`${entity.id} has no dossier`)

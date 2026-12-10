@@ -52,10 +52,10 @@ gates.
   and a person get the same records (#1430). The places map's orientation is the
   one thing the `User-Agent` decides (below). `pageReader`
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
-  own first appearance, and a list (characters, places, fruits, abilities,
-  ranks, the filler guide) at the end of the demo, each with `revealAt`
-  (`src/data/reveal.ts`): what a reader at the point's episode and one at its
-  chapter would both see. The reader keeps the null bookmark and the
+  own first appearance, and a list (characters, places, a region's page, fruits,
+  abilities, ranks, the filler guide) at the end of the demo, each with
+  `revealAt` (`src/data/reveal.ts`): what a reader at the point's episode and
+  one at its chapter would both see. The reader keeps the null bookmark and the
   null-bookmark archive copy, so its handles are the ones “Show anyway”
   resolves. A record of one source only is in no such copy, so its page is drawn
   as a reader of its source sees it at its own threshold in that source (#1431),
@@ -68,7 +68,8 @@ gates.
   manga or the books tell says so (`detail.unit`), and the browser prints its
   thresholds, and opens the bookmark form, in chapters. Lists keep the null
   copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
-  says so (`reads: 'page'` in `src/server/archive/payloads.server.ts`, hence its
+  says so (`reads: 'page'`, or `reads: 'list'` for a list keyed by a word that
+  is no record id, in `src/server/archive/payloads.server.ts`, hence its
   `drawnAt`), and the leak sweep reads every key of it with no bookmark, in both
   locales, held to both of its points, or, for a record of one source only, to
   the one bookmark of its source at its threshold (`heldTo` in
@@ -197,10 +198,12 @@ bookmark, shows it as it stands at its first appearance, or, told by one source
 only, as that source's reader sees it at its own threshold (#1431). No content
 or fog decision reads the `User-Agent`: a crawler and a person with no bookmark
 are sent the same records, because answering a crawler differently is cloaking
-(#1430). The one exception is layout: the places map is drawn upright for a
-phone (`Mobi` in the `User-Agent`, or `Sec-CH-UA-Mobile`, with a `Vary` header;
-`src/routes/$series/$locale/places/index.tsx`), never with more or less open.
-See `src/lib/progress/requestBookmark.ts` and `pageReader` in
+(#1430). The one exception is layout: the places map and a region's map are
+drawn upright for a phone (`Mobi` in the `User-Agent`, or `Sec-CH-UA-Mobile`,
+with a `Vary` header; `servedOrientation` in
+`src/routes/$series/$locale/places/-served.ts`, read by the places route and the
+region route), never with more or less open. See
+`src/lib/progress/requestBookmark.ts` and `pageReader` in
 `src/server/archive/reader.server.ts`.
 
 ## Series and routing
@@ -777,6 +780,35 @@ places in the series' own words: `useChartWords` on the places page (the stop
 labels, the peek, the map's label and the count under it), `useBandWords` on a
 place's page. One Piece keeps the shared "Stop N of M".
 
+**Region pages.** A world may set two flags (`mapWorld.ts`); only Game of
+Thrones' sets them (owner, #1921). `placeNames: 'region-only'` writes no place's
+name on the world map, no "you are here" and no season: only the regions' names,
+while each place keeps its point, its peek and its label for a screen reader.
+`regionPages: true` makes each drawn region's name a link (`RegionLinks`,
+`SeaChartRegions.tsx`) and its outline a pointer's target (`SeaWorld`'s
+`onRegion`), both to `/$series/$locale/places/regions/$region`; places sit above
+both, and a pan that ends on an outline sends no click (`useHands`). The places
+index's region headings link there too. The page (`regions/$region.tsx`,
+`loadRegion`, `regionPage.server.ts`) is read as the places page is
+(`reads: 'list'`, `pageReader` with no id): with no bookmark it is drawn at the
+demo's end, so every region the places page links opens, for a first visit from
+search and a crawler too, and a region word is never taken for a record's id. It
+draws the region alone: the server sends that region's outline
+(`namedRegionsOf`), its reached places (`stopOf`) and the stretch the map frames
+(`crop`, `cropAround` in `src/lib/view/map.ts` over the outline, the label and
+the places), and the browser draws that stretch as a world of its own
+(`regionChartOf`, `src/components/regionChart.ts`) with `placeNames: 'places'`,
+which names every place and leaves out "you are here" and the season. Fog fills
+the rest of the stretch, and the page counts no place under fog: a covered place
+carries no region, and a count per region would say how many places it still
+holds. Under the map is the places index for that region alone. A region the
+reader has not reached in their medium, the sea, which has no outline, and a
+word no region has all answer the same `null`, so the not-found page is byte for
+byte the same; a series whose world sets no `regionPages` answers 404 in the
+route's `beforeLoad`. `regionPage.test.ts` pins each region at its first place's
+gate and one bookmark earlier, in both units and locales, and the #993 sweep
+holds what the page draws to the one region it sends.
+
 **Cost.** Label placement is the map's costliest step. The server places names
 for the orientation it serves only (#781): `namesOf` (`seaChartNames.ts`) reads
 each orientation's scales on demand and keeps a placement by what it reads
@@ -806,7 +838,7 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   Start's compiler needs one per export. The sweep, the dump and the JSON
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
-  byte: `loadTour` (#1703) is the last.
+  byte: `loadRegion` (#1921) is the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.

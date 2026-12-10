@@ -1,8 +1,8 @@
-import { cropAround, type Point, type Rect } from '~/components/chartGeometry'
+import type { Point, Rect } from '~/components/chartGeometry'
 import { spacedAlong } from '~/components/chartRoute'
 import type { MapWorld } from '~/components/mapWorld'
 import { isOnRoute } from '~/components/seaChartNames'
-import type { MapRegionView } from '~/lib/view/map'
+import { cropAround, type MapRegionView } from '~/lib/view/map'
 import type { PlaceChartView, RouteStopView } from '~/lib/view/places'
 
 /**

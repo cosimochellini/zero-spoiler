@@ -1,16 +1,13 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { createIsomorphicFn } from '@tanstack/react-start'
-import { getRequestHeader } from '@tanstack/react-start/server'
 import type { ReactElement } from 'react'
 
-import type { Orientation } from '~/components/chartGeometry'
-import { measuredOrientation } from '~/components/useChartOrientation'
 import { parsePlaceParams } from '~/lib/search/placeParams'
 import { seriesPageHead } from '~/routes/$locale/-head'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import { liftPort, loadPlaces } from '~/server/api'
 
 import { PlacesBody } from './-page'
+import { servedOrientation } from './-served'
 import { beforePlacesLoad, withWorldPreload } from './-world'
 
 export const Route = createFileRoute('/$series/$locale/places/')({
@@ -50,21 +47,3 @@ function PlacesPage(): ReactElement {
     />
   )
 }
-
-/**
- * The orientation the server draws the chart in. It cannot measure the
- * window, so a phone's browser (`Sec-CH-UA-Mobile`, or `Mobi` in the user
- * agent) gets the chart upright and every other one across; the page turns
- * it once it runs if the guess was wrong. Drawing one orientation instead of
- * both halves the chart's render (#781).
- */
-const servedOrientation = createIsomorphicFn()
-  .server((): Orientation =>
-    (
-      getRequestHeader('sec-ch-ua-mobile') === '?1'
-      || (getRequestHeader('user-agent') ?? '').includes('Mobi')
-    ) ?
-      'down'
-    : 'across',
-  )
-  .client(measuredOrientation)

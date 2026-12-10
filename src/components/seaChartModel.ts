@@ -55,6 +55,11 @@ export interface SeaChartProps {
   sagas: SagaPick[]
   /** The names of the seas the open stops open (`seas` on the places page). */
   seas?: Partial<Record<string, string>> | undefined
+  /**
+   * The stretch of the world a region's own page frames (#1921), drawn as a
+   * world of its own (`regionChartOf`); left out on the places page.
+   */
+  crop?: Rect | undefined
   /** The orientation the server drew, kept until the page hydrates. */
   served: Orientation
   /** The ships the reader has reached, in their order. */
@@ -118,14 +123,16 @@ interface Reached {
  * tail.
  */
 export function modelOf(
-  props: Omit<SeaChartProps, 'peekPort' | 'served'>,
+  props: Omit<SeaChartProps, 'crop' | 'peekPort' | 'served'>,
   words: ChartWords,
   world: MapWorld,
 ): ChartModel {
   const { covered, open } = props
   const total = open.length + covered.length
   const reached = reachedOf(props)
-  const here = open.at(-1) ?? null
+  // A region's own map has no "you are here": its last place need not be
+  // the reader's (`placeNames`).
+  const here = world.placeNames === 'places' ? null : (open.at(-1) ?? null)
   const fog = words.fog(covered.length)
   const where =
     here === null ? [] : [words.stage(open.length, total), here.name]
@@ -199,7 +206,7 @@ function reachedOf({
   bookmark,
   open,
   ships,
-}: Omit<SeaChartProps, 'peekPort' | 'served'>): Reached[] {
+}: Omit<SeaChartProps, 'crop' | 'peekPort' | 'served'>): Reached[] {
   const mode = modeOf(bookmark)
 
   return open.map((port) => ({ port, ship: sailedBy(port, ships, mode) }))

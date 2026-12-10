@@ -15,9 +15,10 @@ const EVERY_SERIES = new Set(['characters', 'places'])
  * The home of one series, its indexes and one record of each kind.
  * @param {string} slug The series.
  * @param {string[][]} own Its sitemap paths, split: slug, locale, kind, id.
- * @param {object} sample Its bookmark, the record to open of each kind and
- *   the `indexes` it must also list (kinds with one page and no record);
- *   empty for a series the gate has no sample for.
+ * @param {object} sample Its bookmark, the record to open of each kind, the
+ *   `indexes` it must also list (kinds with one page and no record) and the
+ *   `pages` past the bookmark the sitemap cannot list; empty for a series the
+ *   gate has no sample for.
  * @returns {{pages: {path: string, id?: string}[], thin: string[]}} Pages,
  *   the home first, a record page with its id; and one line for the series or
  *   each of its kinds scanned with no sample.
@@ -25,7 +26,7 @@ const EVERY_SERIES = new Set(['characters', 'places'])
  */
 function seriesPages(slug, own, sample) {
   const home = own.find((parts) => parts.length === 2)
-  const { ep, indexes = [], ...ids } = sample
+  const { ep, indexes = [], pages: extra = [], ...ids } = sample
   const kinds = new Set(own.map((parts) => parts[2]).filter(Boolean))
   const sampled = Object.keys(ids).filter((kind) => !EVERY_SERIES.has(kind))
   const wanted =
@@ -59,7 +60,9 @@ function seriesPages(slug, own, sample) {
         [index, { path: `${root}/${kind}/${id}`, id }]
       )
   })
-  return { pages: [{ path: root }, ...pages], thin }
+  // Pages behind the sample's bookmark the sitemap cannot list (#1921).
+  const more = extra.map((page) => ({ path: `${root}/${page}` }))
+  return { pages: [{ path: root }, ...pages, ...more], thin }
 }
 
 /**

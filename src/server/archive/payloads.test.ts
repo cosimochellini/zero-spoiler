@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest'
 
 import { THRONES_MAP } from '~/components/maps/game-of-thrones'
 import { drawnRegionsOf } from '~/components/mapWorld'
+import { regionChartOf } from '~/components/regionChart'
 import { withFeatures } from '~/data/features'
 import { orderByMode } from '~/data/order'
 import { sourceOf, toldIn } from '~/data/reveal'
@@ -17,6 +18,7 @@ import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import { regionsFor } from '~/lib/view/chart'
 import type { Debuted, DebutView } from '~/lib/view/debut'
 import type { MapRegionView } from '~/lib/view/map'
+import type { PlacesView } from '~/lib/view/places'
 import type { SeatLink } from '~/lib/view/power'
 import * as api from '~/server/api'
 import * as shared from '~/server/series'
@@ -34,14 +36,16 @@ import {
 import { heldTo, sweptInFull } from '~/test/visitor'
 
 import { debutOf } from './debut.server'
+import { readerAt } from './endpoint.server'
 import { fruitAlbum } from './fruits.server'
 import { entityForHandle } from './handle.server'
 import { hubPageFor } from './hub.server'
 import { characterPage } from './pages.server'
-import { type Payload, payloadsFor } from './payloads.server'
+import { ENDPOINTS, type Payload, payloadsFor } from './payloads.server'
 import { placesPage as thronesPlacesPage } from './places.server'
 import { powerPage } from './power.server'
 import { ownBookmark, pageReader, readerFor } from './reader.server'
+import type { RegionPage } from './regionPage.server'
 
 const PAYLOADS = payloadsFor(ONE_PIECE_LOADED.archive)
 
@@ -977,6 +981,99 @@ describe('a Game of Thrones region name', { timeout: 15_000 }, () => {
     }
 
     // The sweep meets every land in both units and both locales.
+    expect(met.size).toBe(THRONES_LANDS * 2 * LOCALES.length)
+  })
+})
+
+// A region's own page (#1921) draws the one region it sends, named as the
+// places page names it at the same ask, and nothing of its own: the browser
+// moves the region into its stretch and adds no other. Both pages are asked
+// through their entries of `ENDPOINTS`, so the reader is the one each is
+// served with: with no bookmark, the places page's list at the demo's end.
+describe('a Game of Thrones region’s page', { timeout: 30_000 }, () => {
+  const { archive } = THRONES
+  const series = archive.series.slug
+  // As `serve` draws an entry: its own projection, for the reader its
+  // `reads` picks.
+  const placesAt = ({ bookmark, locale }: Ask): PlacesView => {
+    const { page, reads } = ENDPOINTS.loadPlaces
+    const data = { locale, series }
+    return page(data, readerAt(reads, archive, { ...data, bookmark }), null)
+  }
+  const regionAt = (
+    { bookmark, locale }: Ask,
+    id: string,
+  ): null | RegionPage => {
+    const { page, reads } = ENDPOINTS.loadRegion
+    const data = { id, locale, series }
+    return page(data, readerAt(reads, archive, { ...data, bookmark }), null)
+  }
+  const words = [
+    ...new Set(
+      archive.places.flatMap(
+        (place) => archive.placeDossierOf(place)?.region ?? [],
+      ),
+    ),
+  ]
+
+  it.each(LOCALES)(
+    'opens every region the places page links with no bookmark, in %s',
+    (locale) => {
+      const ask = { bookmark: null, locale }
+      const linked = (placesAt(ask).regions ?? []).map(({ id }) => id)
+
+      expect(linked.length).toBeGreaterThan(0)
+
+      for (const word of linked) {
+        expect(regionAt(ask, word)?.region.region.id, word).toBe(word)
+      }
+    },
+  )
+
+  it('draws the one region it sends, as the places page sends it', () => {
+    const met = new Set<string>()
+    for (const ask of asksOf(THRONES)) {
+      const sent = new Map(
+        (placesAt(ask).regions ?? []).map((region) => [region.id, region]),
+      )
+      for (const word of words) {
+        const page = regionAt(ask, word)
+        const at = `${word} ${JSON.stringify(ask.bookmark)} ${ask.locale}`
+
+        // A page for a region the places page draws, and only for one.
+        expect(page === null, at).toBe(!sent.has(word))
+
+        if (page === null) {
+          continue
+        }
+        const { crop, open, region } = page.region
+        const drawn = regionChartOf(THRONES_MAP, crop, {
+          open,
+          regions: [region],
+        })
+
+        expect(region, at).toStrictEqual(sent.get(word))
+        expect(
+          drawnRegionsOf(
+            THRONES_MAP,
+            open.map(({ sea }) => sea),
+            { sent: [region] },
+          ),
+          at,
+        ).toStrictEqual([region])
+        expect(
+          drawn.regions.map(({ id, name }) => [id, name]),
+          at,
+        ).toStrictEqual([[word, page.region.words?.regions[word]]])
+        expect(Object.keys(page.region.words?.regions ?? {}), at).toStrictEqual(
+          [word],
+        )
+
+        met.add(`${word} ${unitOf(ask.bookmark)} ${ask.locale}`)
+      }
+    }
+
+    // The sweep meets every land's page in both units and both locales.
     expect(met.size).toBe(THRONES_LANDS * 2 * LOCALES.length)
   })
 })

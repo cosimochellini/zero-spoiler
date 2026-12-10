@@ -434,8 +434,11 @@ export const REGIONS: Record<ThronesVocabulary['region'], RegionDrawing> = {
     // The Wall
     run('95 111, 288 106, 277 111, 95 116'),
   ),
+  // The label sits in the Vale's south, clear of the Eyrie and the Gates of
+  // the Moon: it is a link on the world map, and a place's point drawn over
+  // it would hide half the name (#1921).
   'the-vale': land(
-    { x: 311, y: 426 },
+    { x: 322, y: 462 },
     ring(VALE_COAST, back(VALE_SOUTH), back(VALE_WEST)),
   ),
   'the-riverlands': land(

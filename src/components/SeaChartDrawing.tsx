@@ -31,6 +31,8 @@ export interface DrawingProps {
 }
 
 export interface SeaWorldProps extends DrawingProps {
+  /** What a press on a region's outline does: the pointer's way to its page. */
+  onRegion?: ((region: string) => RegionPress) | undefined
   /** The regions the reader has opened (`drawnRegionsOf`). */
   regions: MapRegionView[]
   world: MapWorld
@@ -44,6 +46,7 @@ export interface SeaWorldProps extends DrawingProps {
  */
 export function SeaWorld({
   id,
+  onRegion,
   orientation,
   regions,
   world,
@@ -66,8 +69,13 @@ export function SeaWorld({
             box={world.box}
             fill={groundOf(region.kind, id)}
             orientation={orientation}
+            press={onRegion?.(region.id)}
             shape={shape}
-            sx={[worldStyles.region, EDGES[region.kind]]}
+            sx={[
+              worldStyles.region,
+              EDGES[region.kind],
+              onRegion !== undefined && worldStyles.regionLink,
+            ]}
           />
         )),
       )}
@@ -81,10 +89,14 @@ export function SeaWorld({
   )
 }
 
+/** A region outline's handlers, on a world whose regions have pages. */
+export type RegionPress = Record<'onClick' | 'onPointerDown', () => void>
+
 interface ShapeProps {
   box: Box
   fill: string | undefined
   orientation: Orientation
+  press?: RegionPress | undefined
   shape: RegionShape
   sx: stylex.StyleXStyles
 }
@@ -97,6 +109,7 @@ function Shape({
   box,
   fill,
   orientation,
+  press,
   shape,
   sx,
 }: ShapeProps): ReactElement {
@@ -105,6 +118,7 @@ function Shape({
       <path
         d={shape.d}
         fill={fill}
+        {...press}
         transform={
           orientation === 'down' ?
             `matrix(0 ${String(-UPRIGHT)} 1 0 0 ${String(box.width * UPRIGHT)})`
@@ -120,6 +134,7 @@ function Shape({
       <path
         d={`${lineOfPoints(shape.points, orientation, box)}Z`}
         fill={fill}
+        {...press}
         vectorEffect="non-scaling-stroke"
         {...stylex.props(sx)}
       />
@@ -131,6 +146,7 @@ function Shape({
     <rect
       fill={fill}
       height={drawn.height}
+      {...press}
       vectorEffect="non-scaling-stroke"
       width={drawn.width}
       x={drawn.x}
