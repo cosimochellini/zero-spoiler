@@ -378,6 +378,13 @@ const KL5_258 = `${AFFC_AWOIAF}32`
 const KL5_262 = `${AFFC_AWOIAF}36`
 const KL5_265 = `${AFFC_AWOIAF}39`
 const KL5_269 = `${AFFC_AWOIAF}43`
+// The Dorne cast of the fifth stage (#1867): The Captain of Guards, The
+// Soiled Knight, The Queenmaker and The Princess in the Tower of A Feast for
+// Crows, by site chapter.
+const DORNE5_228 = `${AFFC_AWOIAF}2`
+const DORNE5_239 = `${AFFC_AWOIAF}13`
+const DORNE5_247 = `${AFFC_AWOIAF}21`
+const DORNE5_266 = `${AFFC_AWOIAF}40`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -2322,6 +2329,34 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_221,
       note: 'Books only: Tyrion XI (site 221), cached synopsis: Jaime frees Tyrion from the black cells, the beheading set for the morrow, Varys coerced into chartering a ship, the debt, Tysha a crofter’s daughter and not a whore, Tywin forcing Jaime to lie, Tyrion’s punch and his warning to Jaime, Tywin and Cersei, the lie that he poisoned Joffrey, Cersei with Lancel, Osmund and perhaps others, and Tyrion stalking off. Episode 40 adapts the chapter.',
     },
+    '41:234': {
+      source: EPISODE_41,
+      note: 'Show: the King’s Landing synopsis (GOT501): Cersei arriving at the Great Sept to pay respect to Tywin and, inside, chastising Jaime for freeing Tyrion and so indirectly causing their father’s death; the episode page’s notes give the painted stones over Tywin’s eyes. The line that Tyrion killed him on purpose is paraphrased from the page, not quoted. The page’s In the books list gives Jaime I (site 234), which orders it.',
+    },
+    '42:242': {
+      source: EPISODE_42,
+      note: 'Show: the Crownlands synopsis (GOT502): Cersei shows Jaime the carved viper with Myrcella’s pendant in its fangs in their late father’s office, takes it as a threat Jaime cannot refute, lashes out at him for never being a father, and he answers that their children would be stoned in the streets and says he will fix it; at Castle Stokeworth he tells Bronn that Cersei has offered Lollys to Wyllis Bracken and promises a better girl with a better castle. Bronn’s Dorne step is 42/242, which orders it.',
+    },
+    '44:239': {
+      source: EPISODE_44,
+      note: 'Show: the Dorne synopsis (GOT504): the Pentoshi merchant ship, Tarth mistaken for Estermont and the captain’s correction recalling Brienne, the bribe for a boat ashore near Sunspear and the Water Gardens, Bronn’s guess about Tyrion and Jaime blaming Varys and vowing to split Tyrion in two, the patrol that does not believe them, Jaime struggling left-handed and catching the sword with his metal hand before killing the sentry. The page’s In the books list gives The Soiled Knight (site 239), which orders it.',
+    },
+    '46:247': {
+      source: EPISODE_46,
+      note: 'Show: the Water Gardens synopsis (GOT506): Martell disguises from the soldiers they killed, Myrcella kissing Trystane, Trystane suspicious of the bloodstains and knocked down by Bronn to Myrcella’s horror, the Sand Snakes’ attack, Obara driving Jaime away with her spear, Areo and Doran’s guards forcing them to drop their weapons, all taken into custody. His captured step is 46/247.',
+    },
+    '47:266': {
+      source: EPISODE_47,
+      note: 'Show: the Water Gardens synopsis (GOT507): Doran has Areo bring Myrcella to the quarters where Jaime is confined, as Jaime is concerned for her safety; Myrcella suspicious of the diplomatic mission, Jaime’s complicated matters, her flat refusal and her intent to marry Trystane. The page’s In the books list gives The Princess in the Tower (site 266), which orders it.',
+    },
+    '49:310': {
+      source: EPISODE_49,
+      note: 'Show: the Water Gardens synopsis (GOT509): escorted by Areo to Doran with Ellaria, Trystane and Myrcella; the pendant in the viper and Doran’s glare at Ellaria; no beheading, no war, the toast to Tommen; Myrcella to return with Trystane, who takes Oberyn’s council seat; Bronn freed after Areo’s elbow; Ellaria finding Jaime writing left-handed and saying his daughter had no part in what befell Oberyn. The episode page gives the return to The Watcher of A Dance with Dragons (site 310), which orders it (#852), as Myrcella’s step does.',
+    },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the Dorne synopsis (GOT510): the farewells at the dock, Ellaria’s kiss on Myrcella’s lips, Jaime awkwardly telling Myrcella that we cannot choose who we love, Myrcella saying she knows he is her father and is glad, the embrace, the nosebleed and her collapse in his arms. Myrcella’s show death step is 50/344, which orders it.',
+    },
   },
   'tywin-lannister': {
     '7:57': {
@@ -2995,6 +3030,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '16:chapter': {
       source: KL_115,
       note: 'Tyrion IX (site 115): the harbour, Arys Oakheart as sworn shield, the Seaswift and the fleet to Braavos, Braavosi ships to Dorne, and Doran’s banners to the high passes once she is at Sunspear; the ward and the marriage to Trystane are Tyrion V (site 94).',
+    },
+    '46:episode': {
+      source: EPISODE_46,
+      note: 'Show: the Water Gardens synopsis (GOT506): the stroll with Trystane, the kiss, Jaime and Bronn in bloodstained Dornish robes, Jaime trying to convince her, Bronn knocking Trystane down to her horror, the Sand Snakes’ attack and the attempt to take her prisoner, Areo and Doran’s guards taking them into custody. The Queenmaker (site 247), which the episode adapts, orders it.',
+    },
+    '47:266': {
+      source: EPISODE_47,
+      note: 'Show: the Water Gardens synopsis (GOT507): brought by Areo on Doran’s orders to the quarters where Jaime is confined, her suspicion of his diplomatic mission, his complicated matters, her flat refusal and her intent to marry Trystane. The Princess in the Tower (site 266), on the page’s In the books list, orders it.',
+    },
+    '49:310': {
+      source: EPISODE_49,
+      note: 'Show: the Water Gardens synopsis (GOT509): the Dornish dress and the warm climate, cuddling with Trystane, the pendant she says was simply stolen from her room, Doran’s ruling that she return to King’s Landing, her upset and then her joy that Trystane goes too, for the small council. Her sent-home step is 49/310 (#852), which orders it.',
+    },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the Dorne synopsis (GOT510): leaving for King’s Landing with Jaime, Bronn and Trystane, Ellaria’s kiss on the lips at the dock, Jaime’s awkward talk of Cersei and of not choosing whom we love, Myrcella knowing he is her real father and glad of it, the embrace, the nosebleed and the collapse in his arms. Her show death step is 50/344, which orders it.',
+    },
+    '46:chapter': {
+      source: DORNE5_247,
+      note: 'Books: The Queenmaker (site 247), cached synopsis: brought by her sworn sword to the hidden well at Shandystone, introduced to Arianne’s companions, recalling Arthur Dayne on meeting Darkstar, told nothing by Arys and called your Grace, told of the plan to crown her because Tommen is controlled by evil councillors, her question to Garin about the orphans of the Greenblood, Areo’s crossbowmen, Arys falling, Myrcella on her hands and knees with blood streaming down her arms. Her wounded step is 46/247. Who struck her is told only at 266, so the story does not say.',
     },
   },
   'tommen-baratheon': {
@@ -3874,6 +3929,14 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${BOOKS}Arys_Oakheart`,
       note: `Book only. The Ice and Fire Wiki’s Arys page: the Hand’s tourney, standing by Robert during the Clegane fight. The reviewed pin at 8/58 puts him in the throne room for Barristan’s dismissal. ${PAST_CHAPTER_PAGES}`,
     },
+    '42:239': {
+      source: DORNE5_239,
+      note: 'Books: The Soiled Knight (site 239), cached synopsis: slipping through Sunspear at night to meet Arianne, Doran’s advice that Myrcella would be safer at the Water Gardens and his request not to write to King’s Landing, meaning to end it but overwhelmed, Arianne’s answers to his guilt, Myrcella a better ruler than Tommen, the eldest child ruling in Dorne, the move to keep her from those who would crown her, Quentyn and the Golden Company, and his oath to defend Myrcella’s right and protect Arianne’s birthright. His sworn-shield step is 42/239.',
+    },
+    '46:247': {
+      source: DORNE5_247,
+      note: 'Books: The Queenmaker (site 247), cached synopsis: Arianne worrying that Arys is wary of Darkstar, Myrcella told nothing by him, Arys drawing Arianne aside to tell her Tywin is dead, the night ride to the Greenblood and the barge, Areo stepping from the cabin with a dozen crossbowmen, Arys charging to protect his two princesses, hit by several bolts, reaching the deck and falling to Areo’s longaxe. His deceased step is 247; episode 46, which adapts the chapter, orders it.',
+    },
   },
   'dontos-hollard': {
     '11:58': {
@@ -4451,6 +4514,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '37:chapter': {
       source: KL_210,
       note: 'Tyrion IX (site 210), cached synopsis: Tyrion, told that Cersei will name Gregor as champion, sends for Bronn and finds a changed man, soon to marry Lollys Stokeworth and paid well by the queen, who leaves Tyrion to fend for himself, unwilling to stand for him against the Mountain. Episode 37, Bronn’s show refusal, adapts that part of the chapter; his betrothed step is at 37/210.',
+    },
+    '42:242': {
+      source: EPISODE_42,
+      note: 'Show: the Crownlands synopsis (GOT502): at Castle Stokeworth with his betrothed, her elder sister to get the castle when their mother dies, mean people getting what is coming to them; Jaime’s news that Cersei has offered her hand to Ser Wyllis Bracken, Bronn’s fury, and the offer of a better girl with rights to a better castle for helping rescue Myrcella from Dorne. Lollys stays unnamed: her record is the books’ alone. His Dorne step is 42/242.',
+    },
+    '44:239': {
+      source: EPISODE_44,
+      note: 'Show: the Dorne synopsis (GOT504): the Pentoshi ship, Bronn’s guess about Tyrion, rowing ashore since Jaime cannot row one-handed, the snake roasted for breakfast, the worry that the captain will talk, the patrol, the sword planted in the sand and the dagger thrown into the lead sentry’s throat, the horse killed so Jaime can fight on foot, the bodies dragged off to bury. The page’s In the books list gives The Soiled Knight (site 239), which orders it.',
+    },
+    '46:247': {
+      source: EPISODE_46,
+      note: 'Show: the Water Gardens synopsis (GOT506): the Martell disguises, Jaime liking to improvise, Myrcella kissing Trystane, Trystane suspicious of the bloodstains and knocked down, Bronn fighting two of the Sand Snakes, Areo and the guards forcing them to drop their weapons, all taken into custody. His show captured step is 46/247.',
+    },
+    '47:266': {
+      source: EPISODE_47,
+      note: 'Show: the Water Gardens synopsis (GOT507): Bronn singing The Dornishman’s Wife, the Sand Snakes in the next cell (Obara annoyed), the barbs, the cut on his arm called a new scar, the undressing, the nosebleed and blurred vision, the slow-acting poison on her daggers hastened by his heart, and the antidote tossed once he agrees she is the most beautiful woman in the world. The youngest of the three is left unnamed: her record is the books’ alone. The page gives The Princess in the Tower (site 266), which orders it.',
+    },
+    '49:310': {
+      source: EPISODE_49,
+      note: 'Show: the Water Gardens synopsis (GOT509): the guards releasing Bronn while two sisters spar and Obara tries to sleep, the youngest mocking him, Areo leading him to the solar, the apology to Trystane, the one condition delivered by Areo’s elbow to his face as payback. The episode page gives the return to The Watcher (site 310), which orders it, as Myrcella’s and Trystane’s steps do.',
     },
   },
   'shae': {
@@ -8799,6 +8882,26 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_214,
       note: 'Books only: Tyrion X (site 214), cached synopsis: the trial by battle demanded, Cersei’s champion Gregor, Oberyn, another judge, named Tyrion’s champion, the combat the next morning in the outer yard, the spear and light armour, the accusations, Gregor wounded, Oberyn dragged down and killed with bare hands while Gregor admits the rape and murders. A Wiki of Ice and Fire’s Ellaria Sand page (cached), citing Tyrion X: she is present and wails in terror at her lover’s death. Episode 38 adapts the combat.',
     },
+    '42:228': {
+      source: EPISODE_42,
+      note: 'Show: the Water Gardens synopsis (GOT502): Ellaria rudely demanding an audience with the ruling Prince of Dorne, his bodyguard blocking her and the prince letting her pass, her wish to send Myrcella to Cersei piece by piece for Oberyn, his refusal (a trial by combat is no murder; no mutilating children while he rules, even if the Sand Snakes side with her), and her question how long he expects to rule. The prince, his bodyguard and Myrcella’s betrothed are left unnamed: their show gates are 44 and 46. Her role step is 42/228, which orders it.',
+    },
+    '44:239': {
+      source: EPISODE_44,
+      note: 'Show: the Dorne synopsis (GOT504): Ellaria meeting three of the Sand Snakes outside Sunspear, Doran refusing to raise Dorne’s armies, Myrcella’s death to start a war, Obara’s news of the Pentoshi captain who tried to sell word of Jaime’s arrival, buried neck-deep under a bucket of scorpions, the race to Myrcella, and all three with her. Nym and Tyene stay unnamed in the show stories: their records are the books’ alone. The page gives The Soiled Knight (site 239), which orders it.',
+    },
+    '46:247': {
+      source: EPISODE_46,
+      note: 'Show: the Water Gardens synopsis (GOT506): Ellaria sending the Sand Snakes to abduct Myrcella for Oberyn, the fight with Jaime and Bronn, Obara driving Jaime off and ordering Nym to take Myrcella, Areo and Doran’s guards cutting them off, and Ellaria, the Sand Snakes, Jaime and Bronn all taken into custody. Her show captured step is 46/247.',
+    },
+    '49:310': {
+      source: EPISODE_49,
+      note: 'Show: the Water Gardens synopsis (GOT509): Doran receiving Jaime with Ellaria present, his glare at her over the viper, the toast and her wine poured on the floor, no spine, his quiet warning, the courtyard ultimatum of allegiance or death, her kneeling and kissing his hand, forgiven with no third chance, and her words to Jaime that Myrcella had no part in what befell Oberyn. Her alive step is 49/266; the return home in the same scene is The Watcher (site 310), which orders it (#852).',
+    },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the Dorne synopsis (GOT510): the farewells at the dock, her kiss on Myrcella’s lips, Myrcella’s nosebleed and collapse aboard ship, and Ellaria on shore wiping blood from her nose and taking the antidote to the poison coated on her lips. Myrcella’s show death step is 50/344, which orders it.',
+    },
   },
   'jeyne-westerling': {
     '23:158': {
@@ -9504,6 +9607,106 @@ export const GAME_OF_THRONES_SOURCES = {
     '47:269': {
       source: KL5_269,
       note: 'Books only: Cersei X (site 269), cached synopsis: Margaery and her cousins imprisoned at the Great Sept; Qyburn tells the imprisoned Cersei that he delivered the Blue Bard to the High Septon and that, despite the Faith’s torture, the singer is still singing the song they taught him, and that Margaery will be tried by the same court as Cersei. Episode 47 adapts the chapter.',
+    },
+  },
+  'doran-martell': {
+    '44:228': {
+      source: DORNE5_228,
+      note: 'Books, his gate: The Captain of Guards (site 228), cached synopsis: nearly two years at the Water Gardens with his gout, Obara’s demand of half the army for Oldtown and half for Lady Nym, single combat and no murder, Gregor’s head promised by Tywin, the return to Sunspear, Nym asking only for Tyene to kill four Lannisters, Tyene urging Myrcella’s crowning, the three locked at the top of the Spear Tower and Ellaria’s young daughters confined to the Water Gardens. Areo is left unlinked: his show gate is 46. Episode 44, his show gate, orders it.',
+    },
+    '46:247': {
+      source: EPISODE_46,
+      note: 'Show: the Water Gardens synopsis (GOT506): Doran and Areo watching Myrcella and Trystane from above, the two lovely together, the dangerous betrothal, Areo asked whether he remembers how to use his longaxe, then Jaime, Bronn, Ellaria and the Sand Snakes taken into custody by Areo and Doran’s guards. The Queenmaker (site 247), which the episode adapts, orders it.',
+    },
+    '49:310': {
+      source: EPISODE_49,
+      note: 'Show: the Water Gardens synopsis (GOT509): Jaime received in a solar with Ellaria, Trystane and Myrcella, the viper and the glare at Ellaria, no beheading, the bodies and orphans of war, the toast to Tommen, Myrcella’s return with Trystane to take Oberyn’s council seat and keep the betrothal, the warning after no spine, and the courtyard ultimatum: Ellaria kneels and is forgiven, with no third chances. Trystane’s and Myrcella’s steps are 49/310 (#852), which orders it.',
+    },
+    '49:266': {
+      source: DORNE5_266,
+      note: 'Books: The Princess in the Tower (site 266), cached synopsis: Areo bringing Arianne before him, Dayne not caught, the damage to Myrcella dishonouring the house, Dorne the least populous kingdom and unable to survive open war, Balon Swann on his way to Sunspear, the companions sent away, the betrayer not named, his work at Tywin’s downfall since he was told of Elia and her children, Dorne to be Arianne’s, the betrothal to Viserys, and Quentyn overseas. Arianne’s heir step is 49/266.',
+    },
+  },
+  'areo-hotah': {
+    '46:228': {
+      source: DORNE5_228,
+      note: 'Books, his gate: The Captain of Guards (site 228), his own chapter, cached synopsis: barring Obara until the prince calls her in, the return to Sunspear, Myrcella there and Arys writing to Cersei, Areo’s thought that he will one day kill the knight, the longaxe butt brought down when Tyene reaches for her uncle and the order off the dais, and the Sand Snakes locked in the Spear Tower on Doran’s command. Episode 46, his show gate, orders it.',
+    },
+    '46:episode': {
+      source: EPISODE_46,
+      note: 'Show, his gate: the Water Gardens synopsis (GOT506): watching Myrcella and Trystane from above with Doran, the dangerous betrothal, asked whether he remembers how to use his longaxe and assuring Doran that he does, then surrounding Jaime, Bronn and the Sand Snakes with Doran’s guards and forcing them to drop their weapons. The Queenmaker (site 247), which the episode adapts, orders it.',
+    },
+    '46:chapter': {
+      source: DORNE5_247,
+      note: 'Books: The Queenmaker (site 247), cached synopsis: the barge on the Greenblood, Areo stepping from the cabin with a dozen crossbowmen, Arys charging, hit by several bolts, reaching the deck and falling to Areo’s longaxe, horsemen sent after Darkstar, Myrcella with blood streaming down her arms, Arianne brought before him and told that someone told. Episode 46, which adapts the chapter, orders it.',
+    },
+    '49:310': {
+      source: EPISODE_49,
+      note: 'Show: the Water Gardens synopsis (GOT509): escorting Jaime to Doran, leading Bronn from the cells, Bronn’s apology to Trystane, the one condition delivered wordlessly by an elbow to Bronn’s face, and Ellaria and the Sand Snakes brought before Doran in the courtyard for the ultimatum. Trystane’s and Myrcella’s steps are 49/310, which orders it.',
+    },
+  },
+  'trystane-martell': {
+    '46:247': {
+      source: EPISODE_46,
+      note: 'Show, his gate: the Water Gardens synopsis (GOT506): the stroll with Myrcella while Doran and Areo watch from above, the kiss, Jaime and Bronn in Dornish robes, his suspicion of the bloodstains, reaching for his sword and knocked down by Bronn, the Sand Snakes’ attack, Areo and the guards taking them into custody. His gate pair is 46/247.',
+    },
+    '49:310': {
+      source: EPISODE_49,
+      note: 'Show: the Water Gardens synopsis (GOT509): with Myrcella when Doran receives Jaime, Myrcella to return as Tommen commands with Trystane taking Oberyn’s seat on the small council and the betrothal standing, Myrcella ecstatic, mercy learned from his father and one condition for Bronn, delivered by Areo’s elbow. His small-council step is 49/310, which orders it.',
+    },
+  },
+  'obara-sand': {
+    '44:228': {
+      source: DORNE5_228,
+      note: 'Books, her gate: The Captain of Guards (site 228), cached synopsis: eldest of the Red Viper’s bastard daughters, barred by Areo until the prince calls her in, half the army for Oldtown and half for Lady Nym up the kingsroad, single combat and no murder, Gregor’s head, her mockery of his meekness, told to await his word in Sunspear, and the cell at the top of the Spear Tower. Areo is left unlinked: his show gate is 46. Episode 44, her show gate, orders it.',
+    },
+    '44:239': {
+      source: EPISODE_44,
+      note: 'Show, her gate: the Dorne synopsis (GOT504): eldest, a peasant’s daughter, meeting Ellaria outside Sunspear with two sisters, the Pentoshi captain who tried to sell her word of Jaime in Planky Town, buried under a bucket of scorpions, Oberyn’s spear thrown at her feet and her mother’s tears, choosing the spear long ago, and the spear through the captain’s head. The words of Oberyn are not quoted. The page gives The Soiled Knight (site 239), which orders it.',
+    },
+    '46:247': {
+      source: EPISODE_46,
+      note: 'Show: the Water Gardens synopsis (GOT506): sent by Ellaria to abduct Myrcella, attacking Jaime with her spear and driving him away, her sisters fighting Bronn, ordering Nym to take Myrcella, cut off by Areo and Doran’s guards and taken into custody. Her captured step is 46.',
+    },
+    '49:310': {
+      source: EPISODE_49,
+      note: 'Show: the Water Gardens synopsis (GOT509): trying to sleep while Nymeria and Tyene spar, Bronn released, then brought by Areo with Ellaria and her sisters before Doran in the courtyard, the choice of allegiance or death, Ellaria kneeling and forgiven with no third chances. Her alive step is 49/310, which orders it.',
+    },
+  },
+  'nymeria-sand': {
+    '42:228': {
+      source: DORNE5_228,
+      note: 'Books only, her gate: The Captain of Guards (site 228), cached synopsis: Lady Nym met on the road to Sunspear, more tactful than Obara and no less resolved, needing only Tyene to kill Cersei, Jaime, Tywin and Tommen, Oberyn sent only to take the measure of Joffrey’s court and not to avenge Elia, her parting answer about seventeen years (paraphrased), and the Spear Tower. Doran, Obara and Areo stay unlinked: their show gates are 44 and 46. Episode 42, which adapts the chapter, orders it.',
+    },
+  },
+  'tyene-sand': {
+    '42:228': {
+      source: DORNE5_228,
+      note: 'Books only, her gate: The Captain of Guards (site 228), cached synopsis: waiting in the throne room embroidering, the cloth of her father on a sand steed, the counsel to wed Trystane to Myrcella and crown her so that the Queen Regent and Highgarden bleed in the passes and deserts, the longaxe butt and the order off the dais, Maester Caleotte checking for her needles, and the Spear Tower. Doran and Areo stay unlinked. Episode 42, which adapts the chapter, orders it.',
+    },
+  },
+  'arianne-martell': {
+    '42:228': {
+      source: DORNE5_228,
+      note: 'Books only, her gate: The Captain of Guards (site 228), cached synopsis: townspeople calling for vengeance for the Red Viper, Arianne greeting her father in the Old Palace and telling him Tyene awaits him in the throne room, Tyene’s counsel to crown Myrcella, and the Sand Snakes locked in the Spear Tower with Ellaria’s daughters confined to the Water Gardens. Doran stays unlinked. Episode 42 orders it.',
+    },
+    '42:239': {
+      source: DORNE5_239,
+      note: 'Books only: The Soiled Knight (site 239), cached synopsis: the secret meeting with Arys, his doubts answered with the Kingsguard who broke their vows and the monsters he served, the eldest child ruling in Dorne, Myrcella moved to keep her from those who would crown her, the Sand Snakes imprisoned for wanting it, Doran’s letter to Quentyn, Quentyn across the narrow sea and the Golden Company, and Arys’s oath. Episode 42, Arys’s step, orders it.',
+    },
+    '46:247': {
+      source: DORNE5_247,
+      note: 'Books only: The Queenmaker (site 247), cached synopsis: the hidden well at Shandystone, her trust in Garin, Drey and Sylva but not Darkstar, his warning that war is begun with steel, the plan to crown Myrcella because Tommen is controlled by evil councillors, the barge on the Greenblood, Areo’s crossbowmen, Arys falling to the longaxe, Darkstar fleeing, Arianne falling from her horse and seeing Myrcella bleeding, and someone told. Her captured step is 46/247.',
+    },
+    '49:266': {
+      source: DORNE5_266,
+      note: 'Books only: The Princess in the Tower (site 266), cached synopsis: imprisoned atop the Spear Tower, Dayne’s attack and the scar on Myrcella’s face, weeks without a word, Cedra and the letter, Areo bringing her to her father, the dishonour, no war with the Iron Throne, Balon Swann on his way, her retort that he has disappointed her for years (paraphrased), Dorne to be hers, the betrothal to Viserys, Quentyn overseas. Her heir step is 49/266.',
+    },
+  },
+  'gerold-dayne': {
+    '46:247': {
+      source: DORNE5_247,
+      note: 'Books only, his gate: The Queenmaker (site 247), cached synopsis: Darkstar at the hidden well, Arianne unsure of him but needing his sword and castle, the scheme that will not work, the sword drawn and war incited with steel, Myrcella recalling Arthur Dayne and upsetting the Knight of High Hermitage, and his flight with Areo’s horsemen sent after him. His blow to Myrcella is told only at 266 and is left out. Episode 46 orders it.',
     },
   },
 }
