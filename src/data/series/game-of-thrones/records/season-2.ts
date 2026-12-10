@@ -2213,7 +2213,7 @@ export const season2: ThronesSaga = {
         // for bearing false witness, "Unbowed, Unbent, Unbroken" (episode
         // 46); the books' Faith takes her and her cousins on the charges
         // Cersei arranged, Cersei X (site chapter 269).
-        { episode: 46, chapter: 269, value: 'imprisoned' },
+        { episode: 46, chapter: 269, value: 'captured' },
         // The show alone: she dies in the wildfire under the Great Sept in
         // "The Winds of Winter" (episode 60); the books leave her alive, so
         // chapter 344 only orders it (#1471).

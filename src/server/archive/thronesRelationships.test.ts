@@ -836,7 +836,39 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
     issue: '#1864',
     owners: ['tyrion-lannister', 'varys', 'jorah-mormont'],
   },
-  { group: 'The Riverlands and the Iron Islands', issue: '#1865', owners: [] },
+  {
+    group: 'The Riverlands and the Iron Islands',
+    issue: '#1865',
+    owners: [
+      'hyle-hunt',
+      'nimble-dick',
+      'euron-greyjoy',
+      'genna-lannister',
+      'emmon-frey',
+      'daven-lannister',
+      'catelyn-stark',
+      'thoros-of-myr',
+      'gendry',
+      'lem',
+      'harwin',
+      'edric-dayne',
+      'ghost-of-high-heart',
+      'tom-of-sevenstreams',
+      'rorge',
+      'biter',
+      'brynden-tully',
+      'edmure-tully',
+      'jeyne-westerling',
+      'ryman-frey',
+      'ilyn-payne',
+      'asha-greyjoy',
+      'aeron-greyjoy',
+      'victarion-greyjoy',
+      'beric-dondarrion',
+      'vargo-hoat',
+      'raynald-westerling',
+    ],
+  },
 ]
 
 /** Ids in alphabetical order. */
@@ -15087,9 +15119,10 @@ describe.each(LOCALES)(
     })
 
     // The books' priest at the temple is not Jaqen: his book page keeps
-    // its last stage-4 selection.
-    it('leaves Jaqen’s book page as stage 4 left it', () => {
-      expect(projected('jaqen-hghar', ch(271), locale)).toStrictEqual(
+    // its last stage-4 selection until the Riverlands group (#1865) turns
+    // his cards on Rorge and Biter past at their deaths (263, 268).
+    it('leaves Jaqen’s book page as stage 4 left it until Rorge dies', () => {
+      expect(projected('jaqen-hghar', ch(262), locale)).toStrictEqual(
         projected('jaqen-hghar', ch(225), locale),
       )
     })
@@ -18528,6 +18561,1034 @@ describe.each(LOCALES)(
       expect(said('petyr-baelish', 'stannis-baratheon', ep(50))).toMatch(
         locale === 'it' ? /dava per vincitore/u : /\bexpected\b/u,
       )
+    })
+  },
+)
+
+// The Riverlands and the Iron Islands (#1865). Every stage-5 snapshot of the
+// group is the books' (A Feast for Crows): the show tells the kingsmoot and
+// Riverrun in season 6, and Brienne's search, Lady Stoneheart and the
+// Saltpans not at all. Each pin below is hand-written from the chapter that
+// tells it, and each book entry's ordering episode from the `riverlands`
+// blocks' doc comments.
+describe.each(LOCALES)(
+  'Game of Thrones stage-5 Riverlands and Iron Islands revelations in %s',
+  (locale) => {
+    const people = (owner: string, bookmark: Bookmark): string[] =>
+      projected(owner, bookmark, locale).map(({ person }) => person.id)
+    const said = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.summary
+    const typeOf = (
+      owner: string,
+      person: string,
+      bookmark: Bookmark,
+    ): string | undefined => wordsOf([owner, person], bookmark, locale)?.type
+    const deathWords = {
+      en: /\b(?:died|dies|dead|killed|kills|hanged)\b/u,
+      it: /(?:mort[aoie]|uccis[aoie]|uccide|impiccat[aoie])/u,
+    }
+
+    it('tells Hoat’s fate and the soup carriers in the past once each dies', () => {
+      const keeps = { en: /keeps Hoat alive/u, it: /tiene in vita Hoat/u }[
+        locale
+      ]
+      const kept = { en: /kept Hoat alive/u, it: /tenne in vita Hoat/u }[locale]
+      const carries = { en: /who carries/u, it: /che porta /u }[locale]
+      const carried = { en: /who carried/u, it: /che portò/u }[locale]
+
+      expect(said('rorge', 'vargo-hoat', ch(252))).toMatch(keeps)
+      expect(said('rorge', 'vargo-hoat', ch(253))).toMatch(kept)
+      expect(said('jaqen-hghar', 'rorge', ch(262))).toMatch(carries)
+      expect(said('jaqen-hghar', 'rorge', ch(263))).toMatch(carried)
+      expect(said('jaqen-hghar', 'biter', ch(267))).toMatch(carries)
+      expect(said('jaqen-hghar', 'biter', ch(268))).toMatch(carried)
+    })
+
+    it('ends the noose on Daven’s and Edmure’s pages once Jaime frees Edmure at 264', () => {
+      const ties = {
+        en: /who ties a noose/u,
+        it: /ogni mattina mette un cappio/u,
+      }[locale]
+      const tied = {
+        en: /who tied a noose/u,
+        it: /ogni mattina metteva un cappio/u,
+      }[locale]
+      const empty = { en: /is empty/u, it: /è vuota/u }[locale]
+
+      expect(said('daven-lannister', 'ryman-frey', ch(263))).toMatch(ties)
+      expect(said('daven-lannister', 'ryman-frey', ch(264))).toMatch(tied)
+      expect(said('daven-lannister', 'edmure-tully', ch(264))).toMatch(
+        {
+          en: /until Jaime had the noose cut/u,
+          it: /finché Jaime non ha fatto togliere/u,
+        }[locale],
+      )
+      expect(said('edmure-tully', 'brynden-tully', ch(263))).toMatch(empty)
+      expect(said('edmure-tully', 'brynden-tully', ch(264))).not.toMatch(empty)
+    })
+
+    it('tells Rorge’s blow to Jaime in the past once Rorge dies at 263', () => {
+      const punches = { en: /Rorge punches/u, it: /gli tira un pugno/u }[locale]
+      const punched = { en: /Rorge punched/u, it: /gli tirò un pugno/u }[locale]
+
+      expect(said('rorge', 'jaime-lannister', ch(262))).toMatch(punches)
+      expect(said('rorge', 'jaime-lannister', ch(263))).toMatch(punched)
+      expect(said('rorge', 'jaime-lannister', ch(271))).toMatch(punched)
+    })
+
+    it.each([
+      { owner: 'hyle-hunt', at: 240, person: 'brienne-of-tarth' },
+      { owner: 'hyle-hunt', at: 246, person: 'podrick-payne' },
+      { owner: 'hyle-hunt', at: 268, person: 'catelyn-stark' },
+      { owner: 'nimble-dick', at: 240, person: 'brienne-of-tarth' },
+      { owner: 'nimble-dick', at: 246, person: 'podrick-payne' },
+      { owner: 'euron-greyjoy', at: 244, person: 'victarion-greyjoy' },
+      { owner: 'euron-greyjoy', at: 244, person: 'aeron-greyjoy' },
+      { owner: 'euron-greyjoy', at: 244, person: 'asha-greyjoy' },
+      { owner: 'euron-greyjoy', at: 244, person: 'balon-greyjoy' },
+      { owner: 'euron-greyjoy', at: 255, person: 'daenerys-targaryen' },
+      { owner: 'genna-lannister', at: 259, person: 'jaime-lannister' },
+      { owner: 'genna-lannister', at: 259, person: 'emmon-frey' },
+      { owner: 'genna-lannister', at: 259, person: 'tywin-lannister' },
+      { owner: 'genna-lannister', at: 259, person: 'cersei-lannister' },
+      { owner: 'emmon-frey', at: 259, person: 'jaime-lannister' },
+      { owner: 'emmon-frey', at: 259, person: 'genna-lannister' },
+      { owner: 'emmon-frey', at: 259, person: 'petyr-baelish' },
+      { owner: 'emmon-frey', at: 270, person: 'edmure-tully' },
+      { owner: 'daven-lannister', at: 259, person: 'jaime-lannister' },
+      { owner: 'daven-lannister', at: 259, person: 'ryman-frey' },
+      { owner: 'daven-lannister', at: 259, person: 'emmon-frey' },
+      { owner: 'daven-lannister', at: 259, person: 'brynden-tully' },
+      { owner: 'daven-lannister', at: 259, person: 'edmure-tully' },
+      { owner: 'brienne-of-tarth', at: 235, person: 'podrick-payne' },
+      { owner: 'brienne-of-tarth', at: 240, person: 'hyle-hunt' },
+      { owner: 'brienne-of-tarth', at: 240, person: 'nimble-dick' },
+      { owner: 'brienne-of-tarth', at: 251, person: 'arya-stark' },
+      { owner: 'brienne-of-tarth', at: 257, person: 'sandor-clegane' },
+      { owner: 'brienne-of-tarth', at: 263, person: 'rorge' },
+      { owner: 'brienne-of-tarth', at: 263, person: 'biter' },
+      { owner: 'brienne-of-tarth', at: 263, person: 'gendry' },
+      { owner: 'brienne-of-tarth', at: 263, person: 'podrick-payne' },
+      { owner: 'brienne-of-tarth', at: 268, person: 'catelyn-stark' },
+      { owner: 'brienne-of-tarth', at: 268, person: 'thoros-of-myr' },
+      { owner: 'podrick-payne', at: 235, person: 'brienne-of-tarth' },
+      { owner: 'podrick-payne', at: 246, person: 'nimble-dick' },
+      { owner: 'podrick-payne', at: 246, person: 'hyle-hunt' },
+      { owner: 'podrick-payne', at: 268, person: 'catelyn-stark' },
+      { owner: 'jaime-lannister', at: 253, person: 'ilyn-payne' },
+      { owner: 'jaime-lannister', at: 256, person: 'lancel-lannister' },
+      { owner: 'jaime-lannister', at: 259, person: 'genna-lannister' },
+      { owner: 'jaime-lannister', at: 259, person: 'daven-lannister' },
+      { owner: 'jaime-lannister', at: 259, person: 'emmon-frey' },
+      { owner: 'jaime-lannister', at: 259, person: 'brynden-tully' },
+      { owner: 'jaime-lannister', at: 259, person: 'edmure-tully' },
+      { owner: 'jaime-lannister', at: 264, person: 'ryman-frey' },
+      { owner: 'jaime-lannister', at: 270, person: 'jeyne-westerling' },
+      { owner: 'jaime-lannister', at: 270, person: 'tom-of-sevenstreams' },
+      { owner: 'jaime-lannister', at: 270, person: 'cersei-lannister' },
+      { owner: 'catelyn-stark', at: 268, person: 'brienne-of-tarth' },
+      { owner: 'catelyn-stark', at: 268, person: 'jaime-lannister' },
+      { owner: 'catelyn-stark', at: 268, person: 'thoros-of-myr' },
+      { owner: 'catelyn-stark', at: 268, person: 'beric-dondarrion' },
+      { owner: 'thoros-of-myr', at: 268, person: 'brienne-of-tarth' },
+      { owner: 'thoros-of-myr', at: 268, person: 'catelyn-stark' },
+      { owner: 'gendry', at: 263, person: 'brienne-of-tarth' },
+      { owner: 'gendry', at: 263, person: 'rorge' },
+      { owner: 'gendry', at: 263, person: 'biter' },
+      { owner: 'gendry', at: 268, person: 'catelyn-stark' },
+      { owner: 'lem', at: 268, person: 'brienne-of-tarth' },
+      { owner: 'lem', at: 268, person: 'catelyn-stark' },
+      { owner: 'lem', at: 268, person: 'thoros-of-myr' },
+      { owner: 'tom-of-sevenstreams', at: 270, person: 'jaime-lannister' },
+      { owner: 'rorge', at: 263, person: 'biter' },
+      { owner: 'biter', at: 263, person: 'brienne-of-tarth' },
+      { owner: 'brynden-tully', at: 264, person: 'jaime-lannister' },
+      { owner: 'brynden-tully', at: 264, person: 'jeyne-westerling' },
+      { owner: 'edmure-tully', at: 259, person: 'ryman-frey' },
+      { owner: 'edmure-tully', at: 259, person: 'brynden-tully' },
+      { owner: 'edmure-tully', at: 264, person: 'jaime-lannister' },
+      { owner: 'edmure-tully', at: 270, person: 'emmon-frey' },
+      { owner: 'jeyne-westerling', at: 264, person: 'brynden-tully' },
+      { owner: 'jeyne-westerling', at: 270, person: 'jaime-lannister' },
+      { owner: 'jeyne-westerling', at: 270, person: 'edmure-tully' },
+      { owner: 'ryman-frey', at: 264, person: 'jaime-lannister' },
+      { owner: 'ryman-frey', at: 259, person: 'edmure-tully' },
+      { owner: 'ilyn-payne', at: 253, person: 'jaime-lannister' },
+      { owner: 'ilyn-payne', at: 264, person: 'edmure-tully' },
+      { owner: 'asha-greyjoy', at: 237, person: 'aeron-greyjoy' },
+      { owner: 'asha-greyjoy', at: 237, person: 'balon-greyjoy' },
+      { owner: 'asha-greyjoy', at: 244, person: 'victarion-greyjoy' },
+      { owner: 'asha-greyjoy', at: 244, person: 'euron-greyjoy' },
+      { owner: 'aeron-greyjoy', at: 227, person: 'victarion-greyjoy' },
+      { owner: 'aeron-greyjoy', at: 227, person: 'asha-greyjoy' },
+      { owner: 'aeron-greyjoy', at: 244, person: 'euron-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 244, person: 'euron-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 255, person: 'daenerys-targaryen' },
+    ] as const)(
+      'opens $owner’s chapter $at snapshot with $person',
+      ({ owner, at, person }) => {
+        expect(people(owner, ch(at - 1))).not.toContain(person)
+        expect(people(owner, ch(at))).toContain(person)
+      },
+    )
+
+    it.each([
+      { owner: 'hyle-hunt', at: 246, person: 'brienne-of-tarth' },
+      { owner: 'hyle-hunt', at: 251, person: 'brienne-of-tarth' },
+      { owner: 'hyle-hunt', at: 263, person: 'brienne-of-tarth' },
+      { owner: 'hyle-hunt', at: 268, person: 'brienne-of-tarth' },
+      { owner: 'hyle-hunt', at: 268, person: 'podrick-payne' },
+      { owner: 'nimble-dick', at: 246, person: 'brienne-of-tarth' },
+      { owner: 'euron-greyjoy', at: 245, person: 'asha-greyjoy' },
+      { owner: 'euron-greyjoy', at: 245, person: 'victarion-greyjoy' },
+      { owner: 'euron-greyjoy', at: 245, person: 'aeron-greyjoy' },
+      { owner: 'euron-greyjoy', at: 255, person: 'victarion-greyjoy' },
+      { owner: 'euron-greyjoy', at: 255, person: 'asha-greyjoy' },
+      { owner: 'euron-greyjoy', at: 255, person: 'aeron-greyjoy' },
+      { owner: 'emmon-frey', at: 270, person: 'jaime-lannister' },
+      { owner: 'daven-lannister', at: 270, person: 'jaime-lannister' },
+      { owner: 'daven-lannister', at: 270, person: 'ryman-frey' },
+      { owner: 'daven-lannister', at: 270, person: 'emmon-frey' },
+      { owner: 'daven-lannister', at: 270, person: 'brynden-tully' },
+      { owner: 'daven-lannister', at: 270, person: 'edmure-tully' },
+      { owner: 'brienne-of-tarth', at: 235, person: 'sansa-stark' },
+      { owner: 'brienne-of-tarth', at: 240, person: 'sansa-stark' },
+      { owner: 'brienne-of-tarth', at: 240, person: 'podrick-payne' },
+      { owner: 'brienne-of-tarth', at: 246, person: 'nimble-dick' },
+      { owner: 'brienne-of-tarth', at: 246, person: 'hyle-hunt' },
+      { owner: 'brienne-of-tarth', at: 246, person: 'podrick-payne' },
+      { owner: 'brienne-of-tarth', at: 246, person: 'sansa-stark' },
+      { owner: 'brienne-of-tarth', at: 251, person: 'hyle-hunt' },
+      { owner: 'brienne-of-tarth', at: 257, person: 'arya-stark' },
+      { owner: 'brienne-of-tarth', at: 268, person: 'hyle-hunt' },
+      { owner: 'brienne-of-tarth', at: 268, person: 'podrick-payne' },
+      { owner: 'brienne-of-tarth', at: 268, person: 'gendry' },
+      { owner: 'podrick-payne', at: 240, person: 'brienne-of-tarth' },
+      { owner: 'podrick-payne', at: 246, person: 'brienne-of-tarth' },
+      { owner: 'podrick-payne', at: 251, person: 'hyle-hunt' },
+      { owner: 'podrick-payne', at: 263, person: 'brienne-of-tarth' },
+      { owner: 'podrick-payne', at: 268, person: 'brienne-of-tarth' },
+      { owner: 'podrick-payne', at: 268, person: 'hyle-hunt' },
+      { owner: 'jaime-lannister', at: 253, person: 'cersei-lannister' },
+      { owner: 'jaime-lannister', at: 253, person: 'brienne-of-tarth' },
+      { owner: 'jaime-lannister', at: 256, person: 'cersei-lannister' },
+      { owner: 'jaime-lannister', at: 256, person: 'ilyn-payne' },
+      { owner: 'jaime-lannister', at: 264, person: 'brynden-tully' },
+      { owner: 'jaime-lannister', at: 264, person: 'edmure-tully' },
+      { owner: 'jaime-lannister', at: 270, person: 'brynden-tully' },
+      { owner: 'jaime-lannister', at: 270, person: 'edmure-tully' },
+      { owner: 'thoros-of-myr', at: 268, person: 'beric-dondarrion' },
+      { owner: 'gendry', at: 268, person: 'brienne-of-tarth' },
+      { owner: 'gendry', at: 268, person: 'biter' },
+      { owner: 'gendry', at: 268, person: 'beric-dondarrion' },
+      { owner: 'harwin', at: 268, person: 'beric-dondarrion' },
+      { owner: 'edric-dayne', at: 268, person: 'beric-dondarrion' },
+      { owner: 'ghost-of-high-heart', at: 268, person: 'beric-dondarrion' },
+      { owner: 'rorge', at: 263, person: 'brienne-of-tarth' },
+      { owner: 'rorge', at: 253, person: 'vargo-hoat' },
+      { owner: 'biter', at: 263, person: 'rorge' },
+      { owner: 'biter', at: 268, person: 'rorge' },
+      { owner: 'biter', at: 268, person: 'brienne-of-tarth' },
+      { owner: 'beric-dondarrion', at: 268, person: 'thoros-of-myr' },
+      { owner: 'beric-dondarrion', at: 268, person: 'edric-dayne' },
+      { owner: 'beric-dondarrion', at: 268, person: 'ghost-of-high-heart' },
+      { owner: 'beric-dondarrion', at: 268, person: 'arya-stark' },
+      { owner: 'beric-dondarrion', at: 268, person: 'gendry' },
+      { owner: 'vargo-hoat', at: 253, person: 'brienne-of-tarth' },
+      { owner: 'vargo-hoat', at: 253, person: 'jaime-lannister' },
+      { owner: 'ryman-frey', at: 264, person: 'edmure-tully' },
+      { owner: 'ryman-frey', at: 270, person: 'jaime-lannister' },
+      { owner: 'tom-of-sevenstreams', at: 270, person: 'lem' },
+      { owner: 'tom-of-sevenstreams', at: 270, person: 'anguy' },
+      { owner: 'raynald-westerling', at: 270, person: 'jeyne-westerling' },
+      { owner: 'brynden-tully', at: 259, person: 'edmure-tully' },
+      { owner: 'asha-greyjoy', at: 255, person: 'euron-greyjoy' },
+      { owner: 'asha-greyjoy', at: 255, person: 'victarion-greyjoy' },
+      { owner: 'asha-greyjoy', at: 255, person: 'aeron-greyjoy' },
+      { owner: 'asha-greyjoy', at: 255, person: 'balon-greyjoy' },
+      { owner: 'hyle-hunt', at: 251, person: 'podrick-payne' },
+      { owner: 'brienne-of-tarth', at: 257, person: 'hyle-hunt' },
+      { owner: 'podrick-payne', at: 263, person: 'hyle-hunt' },
+      { owner: 'brynden-tully', at: 264, person: 'edmure-tully' },
+      { owner: 'brynden-tully', at: 264, person: 'catelyn-stark' },
+      { owner: 'brynden-tully', at: 270, person: 'edmure-tully' },
+      { owner: 'brynden-tully', at: 270, person: 'jaime-lannister' },
+      { owner: 'brynden-tully', at: 270, person: 'jeyne-westerling' },
+      { owner: 'edmure-tully', at: 259, person: 'roslin-frey' },
+      { owner: 'edmure-tully', at: 264, person: 'ryman-frey' },
+      { owner: 'edmure-tully', at: 270, person: 'jaime-lannister' },
+      { owner: 'edmure-tully', at: 270, person: 'brynden-tully' },
+      { owner: 'jeyne-westerling', at: 270, person: 'brynden-tully' },
+      { owner: 'ilyn-payne', at: 256, person: 'jaime-lannister' },
+      { owner: 'asha-greyjoy', at: 244, person: 'aeron-greyjoy' },
+      { owner: 'asha-greyjoy', at: 245, person: 'euron-greyjoy' },
+      { owner: 'asha-greyjoy', at: 245, person: 'victarion-greyjoy' },
+      { owner: 'asha-greyjoy', at: 245, person: 'aeron-greyjoy' },
+      { owner: 'aeron-greyjoy', at: 227, person: 'balon-greyjoy' },
+      { owner: 'aeron-greyjoy', at: 244, person: 'victarion-greyjoy' },
+      { owner: 'aeron-greyjoy', at: 245, person: 'euron-greyjoy' },
+      { owner: 'aeron-greyjoy', at: 245, person: 'victarion-greyjoy' },
+      { owner: 'aeron-greyjoy', at: 245, person: 'asha-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 244, person: 'aeron-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 244, person: 'asha-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 245, person: 'euron-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 245, person: 'asha-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 245, person: 'aeron-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 255, person: 'euron-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 255, person: 'asha-greyjoy' },
+      { owner: 'victarion-greyjoy', at: 255, person: 'aeron-greyjoy' },
+    ] as const)(
+      'rewords $owner’s card in its chapter $at snapshot for $person',
+      ({ owner, at, person }) => {
+        const card = said(owner, person, ch(at))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ch(at - 1))).toBeDefined()
+        expect(card).not.toBe(said(owner, person, ch(at - 1)))
+      },
+    )
+
+    // A book card read at its snapshot's ordering episode, and at the last
+    // episode of the stage: a show reader sees no card for the person, or
+    // other words. Every entry of the group is the books'.
+    it.each([
+      { owner: 'hyle-hunt', at: 240, person: 'brienne-of-tarth', other: 57 },
+      { owner: 'hyle-hunt', at: 268, person: 'catelyn-stark', other: 58 },
+      { owner: 'nimble-dick', at: 246, person: 'brienne-of-tarth', other: 57 },
+      {
+        owner: 'euron-greyjoy',
+        at: 244,
+        person: 'victarion-greyjoy',
+        other: 55,
+      },
+      { owner: 'euron-greyjoy', at: 245, person: 'asha-greyjoy', other: 55 },
+      {
+        owner: 'euron-greyjoy',
+        at: 255,
+        person: 'daenerys-targaryen',
+        other: 55,
+      },
+      {
+        owner: 'genna-lannister',
+        at: 259,
+        person: 'jaime-lannister',
+        other: 57,
+      },
+      { owner: 'emmon-frey', at: 270, person: 'edmure-tully', other: 58 },
+      { owner: 'daven-lannister', at: 270, person: 'ryman-frey', other: 58 },
+      {
+        owner: 'brienne-of-tarth',
+        at: 235,
+        person: 'podrick-payne',
+        other: 57,
+      },
+      { owner: 'brienne-of-tarth', at: 235, person: 'sansa-stark', other: 50 },
+      { owner: 'brienne-of-tarth', at: 240, person: 'sansa-stark', other: 57 },
+      { owner: 'brienne-of-tarth', at: 257, person: 'arya-stark', other: 57 },
+      { owner: 'brienne-of-tarth', at: 263, person: 'gendry', other: 58 },
+      {
+        owner: 'brienne-of-tarth',
+        at: 268,
+        person: 'catelyn-stark',
+        other: 58,
+      },
+      {
+        owner: 'podrick-payne',
+        at: 235,
+        person: 'brienne-of-tarth',
+        other: 50,
+      },
+      {
+        owner: 'podrick-payne',
+        at: 268,
+        person: 'brienne-of-tarth',
+        other: 58,
+      },
+      {
+        owner: 'jaime-lannister',
+        at: 253,
+        person: 'cersei-lannister',
+        other: 56,
+      },
+      {
+        owner: 'jaime-lannister',
+        at: 253,
+        person: 'brienne-of-tarth',
+        other: 50,
+      },
+      {
+        owner: 'jaime-lannister',
+        at: 256,
+        person: 'lancel-lannister',
+        other: 56,
+      },
+      { owner: 'jaime-lannister', at: 259, person: 'edmure-tully', other: 57 },
+      { owner: 'jaime-lannister', at: 264, person: 'brynden-tully', other: 58 },
+      {
+        owner: 'jaime-lannister',
+        at: 270,
+        person: 'cersei-lannister',
+        other: 58,
+      },
+      {
+        owner: 'catelyn-stark',
+        at: 268,
+        person: 'brienne-of-tarth',
+        other: 58,
+      },
+      {
+        owner: 'thoros-of-myr',
+        at: 268,
+        person: 'beric-dondarrion',
+        other: 58,
+      },
+      { owner: 'gendry', at: 263, person: 'brienne-of-tarth', other: 58 },
+      { owner: 'gendry', at: 268, person: 'beric-dondarrion', other: 58 },
+      { owner: 'lem', at: 268, person: 'brienne-of-tarth', other: 58 },
+      { owner: 'harwin', at: 268, person: 'beric-dondarrion', other: 58 },
+      { owner: 'edric-dayne', at: 268, person: 'beric-dondarrion', other: 58 },
+      {
+        owner: 'ghost-of-high-heart',
+        at: 268,
+        person: 'beric-dondarrion',
+        other: 58,
+      },
+      {
+        owner: 'tom-of-sevenstreams',
+        at: 270,
+        person: 'jaime-lannister',
+        other: 58,
+      },
+      { owner: 'rorge', at: 263, person: 'brienne-of-tarth', other: 58 },
+      { owner: 'biter', at: 263, person: 'brienne-of-tarth', other: 58 },
+      { owner: 'brynden-tully', at: 264, person: 'jaime-lannister', other: 58 },
+      { owner: 'edmure-tully', at: 259, person: 'ryman-frey', other: 57 },
+      { owner: 'edmure-tully', at: 270, person: 'jaime-lannister', other: 58 },
+      {
+        owner: 'jeyne-westerling',
+        at: 270,
+        person: 'jaime-lannister',
+        other: 58,
+      },
+      { owner: 'ryman-frey', at: 264, person: 'jaime-lannister', other: 58 },
+      { owner: 'ilyn-payne', at: 253, person: 'jaime-lannister', other: 56 },
+      { owner: 'ilyn-payne', at: 264, person: 'edmure-tully', other: 58 },
+      { owner: 'asha-greyjoy', at: 237, person: 'aeron-greyjoy', other: 55 },
+      { owner: 'asha-greyjoy', at: 245, person: 'euron-greyjoy', other: 55 },
+      { owner: 'aeron-greyjoy', at: 227, person: 'balon-greyjoy', other: 55 },
+      { owner: 'aeron-greyjoy', at: 245, person: 'euron-greyjoy', other: 55 },
+      {
+        owner: 'victarion-greyjoy',
+        at: 255,
+        person: 'daenerys-targaryen',
+        other: 55,
+      },
+    ] as const)(
+      'keeps $owner’s chapter $at card for $person from a show reader at $other',
+      ({ owner, at, person, other }) => {
+        const card = said(owner, person, ch(at))
+
+        expect(card).toBeDefined()
+        expect(said(owner, person, ep(other))).not.toBe(card)
+      },
+    )
+
+    it.each([
+      {
+        owner: 'hyle-hunt',
+        at: 240,
+        person: 'brienne-of-tarth',
+        en: 'Woman he courted for a wager',
+        it: 'Donna corteggiata per scommessa',
+      },
+      {
+        owner: 'hyle-hunt',
+        at: 268,
+        person: 'catelyn-stark',
+        en: 'Judge',
+        it: 'Giudice',
+      },
+      {
+        owner: 'hyle-hunt',
+        at: 268,
+        person: 'brienne-of-tarth',
+        en: 'Fellow captive',
+        it: 'Compagna di prigionia',
+      },
+      {
+        owner: 'nimble-dick',
+        at: 246,
+        person: 'brienne-of-tarth',
+        en: 'Woman he guided',
+        it: 'Donna che ha guidato',
+      },
+      {
+        owner: 'euron-greyjoy',
+        at: 245,
+        person: 'asha-greyjoy',
+        en: 'Rival claimant',
+        it: 'Pretendente rivale',
+      },
+      {
+        owner: 'euron-greyjoy',
+        at: 255,
+        person: 'daenerys-targaryen',
+        en: 'Bride he wants',
+        it: 'Sposa che vuole',
+      },
+      {
+        owner: 'genna-lannister',
+        at: 259,
+        person: 'tywin-lannister',
+        en: 'Late brother',
+        it: 'Fratello defunto',
+      },
+      {
+        owner: 'emmon-frey',
+        at: 259,
+        person: 'petyr-baelish',
+        en: 'Overlord',
+        it: 'Signore supremo',
+      },
+      {
+        owner: 'emmon-frey',
+        at: 270,
+        person: 'edmure-tully',
+        en: 'Former lord of Riverrun',
+        it: 'Ex lord di Delta delle Acque',
+      },
+      {
+        owner: 'daven-lannister',
+        at: 270,
+        person: 'brynden-tully',
+        en: 'Escaped knight',
+        it: 'Cavaliere fuggito',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        at: 240,
+        person: 'hyle-hunt',
+        en: 'Knight she despises',
+        it: 'Cavaliere che disprezza',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        at: 240,
+        person: 'nimble-dick',
+        en: 'Guide',
+        it: 'Guida',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        at: 257,
+        person: 'sandor-clegane',
+        en: 'Man she hunted',
+        it: 'Uomo a cui dava la caccia',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        at: 263,
+        person: 'gendry',
+        en: 'Smith',
+        it: 'Fabbro',
+      },
+      {
+        owner: 'brienne-of-tarth',
+        at: 268,
+        person: 'catelyn-stark',
+        en: 'Judge',
+        it: 'Giudice',
+      },
+      {
+        owner: 'podrick-payne',
+        at: 235,
+        person: 'brienne-of-tarth',
+        en: 'Lady he follows',
+        it: 'Lady che segue',
+      },
+      {
+        owner: 'podrick-payne',
+        at: 246,
+        person: 'hyle-hunt',
+        en: 'Knight on their trail',
+        it: 'Cavaliere sulle loro tracce',
+      },
+      {
+        owner: 'jaime-lannister',
+        at: 253,
+        person: 'ilyn-payne',
+        en: 'Sparring partner',
+        it: 'Compagno di allenamento',
+      },
+      {
+        owner: 'jaime-lannister',
+        at: 259,
+        person: 'emmon-frey',
+        en: 'Uncle by marriage',
+        it: 'Zio acquisito',
+      },
+      {
+        owner: 'jaime-lannister',
+        at: 270,
+        person: 'jeyne-westerling',
+        en: 'Robb’s widow',
+        it: 'Vedova di Robb',
+      },
+      {
+        owner: 'jaime-lannister',
+        at: 270,
+        person: 'tom-of-sevenstreams',
+        en: 'Singer',
+        it: 'Cantore',
+      },
+      {
+        owner: 'catelyn-stark',
+        at: 268,
+        person: 'beric-dondarrion',
+        en: 'Lord who raised her',
+        it: 'Lord che l’ha riportata in vita',
+      },
+      {
+        owner: 'thoros-of-myr',
+        at: 268,
+        person: 'catelyn-stark',
+        en: 'Outlaws’ leader',
+        it: 'Capo dei fuorilegge',
+      },
+      {
+        owner: 'gendry',
+        at: 263,
+        person: 'brienne-of-tarth',
+        en: 'Visitor',
+        it: 'Visitatrice',
+      },
+      {
+        owner: 'rorge',
+        at: 263,
+        person: 'brienne-of-tarth',
+        en: 'Woman who killed him',
+        it: 'Donna che lo ha ucciso',
+      },
+      {
+        owner: 'brynden-tully',
+        at: 264,
+        person: 'jaime-lannister',
+        en: 'Besieger',
+        it: 'Assediante',
+      },
+      {
+        owner: 'edmure-tully',
+        at: 264,
+        person: 'ryman-frey',
+        en: 'Former captor',
+        it: 'Ex carceriere',
+      },
+      {
+        owner: 'jeyne-westerling',
+        at: 270,
+        person: 'edmure-tully',
+        en: 'Fellow prisoner',
+        it: 'Compagno di prigionia',
+      },
+      {
+        owner: 'edric-dayne',
+        at: 268,
+        person: 'beric-dondarrion',
+        en: 'Lord he squired for',
+        it: 'Lord di cui era scudiero',
+      },
+      {
+        owner: 'aeron-greyjoy',
+        at: 244,
+        person: 'euron-greyjoy',
+        en: 'Godless brother',
+        it: 'Fratello senza dio',
+      },
+      {
+        owner: 'victarion-greyjoy',
+        at: 255,
+        person: 'daenerys-targaryen',
+        en: 'Euron’s chosen bride',
+        it: 'Sposa scelta da Euron',
+      },
+    ] as const)(
+      'labels $owner’s card for $person at chapter $at',
+      ({ owner, at, person, en, it: italian }) => {
+        expect(typeOf(owner, person, ch(at))).toBe(
+          locale === 'it' ? italian : en,
+        )
+      },
+    )
+
+    // Nimble Dick dies in Brienne IV (246): Brienne's card on him tells it
+    // from then on, and never before; his own page keeps the cards he dies
+    // with.
+    it('tells Nimble Dick’s death on Brienne’s card from 246, not before', () => {
+      expect(said('brienne-of-tarth', 'nimble-dick', ch(245))).not.toMatch(
+        deathWords[locale],
+      )
+      expect(said('brienne-of-tarth', 'nimble-dick', ch(246))).toMatch(
+        locale === 'it' ? /uccide Nimble Dick/u : /kills Nimble Dick/u,
+      )
+      expect(people('brienne-of-tarth', ch(251))).not.toContain('nimble-dick')
+      expect(projected('nimble-dick', ch(271), locale)).toStrictEqual(
+        projected('nimble-dick', ch(246), locale),
+      )
+    })
+
+    // Brienne runs Rorge through in Brienne VII (263).
+    it('kills Rorge at 263 on Brienne’s, Gendry’s and his own page', () => {
+      const through =
+        locale === 'it' ?
+          /trafi(?:gge|sse) Rorge|uccide Rorge/u
+        : /r[ua]ns? Rorge through|kills Rorge/u
+
+      for (const [owner, person] of [
+        ['brienne-of-tarth', 'rorge'],
+        ['gendry', 'rorge'],
+        ['rorge', 'brienne-of-tarth'],
+        ['biter', 'rorge'],
+      ] as const) {
+        expect(said(owner, person, ch(262)) ?? '').not.toMatch(through)
+        expect(said(owner, person, ch(263))).toMatch(through)
+      }
+
+      expect(people('brienne-of-tarth', ch(268))).not.toContain('rorge')
+    })
+
+    // Gendry kills Biter, told in Brienne VIII (268).
+    it('tells Biter’s death on Gendry’s and Brienne’s pages at 268, in the past', () => {
+      const killed = locale === 'it' ? /ha ucciso Mordente/u : /killed Biter/u
+
+      expect(said('gendry', 'biter', ch(267))).not.toMatch(killed)
+      expect(said('gendry', 'biter', ch(268))).toMatch(killed)
+      expect(said('brienne-of-tarth', 'gendry', ch(267))).not.toMatch(killed)
+      expect(said('brienne-of-tarth', 'gendry', ch(268))).toMatch(killed)
+      expect(people('brienne-of-tarth', ch(268))).not.toContain('biter')
+    })
+
+    // Beric dies giving Catelyn the kiss of life, told in Brienne VIII
+    // (268). From then on no card on him keeps him leading the outlaws.
+    it.each([
+      'catelyn-stark',
+      'thoros-of-myr',
+      'gendry',
+      'harwin',
+      'edric-dayne',
+      'ghost-of-high-heart',
+    ])('tells Beric’s death on %s’s card from 268, not before', (owner) => {
+      const died = locale === 'it' ? /Beric è morto/u : /Beric (?:has )?died/u
+
+      expect(said(owner, 'beric-dondarrion', ch(267)) ?? '').not.toMatch(died)
+
+      for (const at of [268, 271]) {
+        const card = said(owner, 'beric-dondarrion', ch(at))
+
+        expect(card).toMatch(died)
+        expect(card).not.toMatch(
+          locale === 'it' ?
+            /\bguida i fuorilegge\b/u
+          : /\bleads the outlaws\b/u,
+        )
+      }
+    })
+
+    it('leaves Lady Stoneheart’s three captives at the noose, with no fate', () => {
+      for (const [owner, person] of [
+        ['hyle-hunt', 'brienne-of-tarth'],
+        ['podrick-payne', 'brienne-of-tarth'],
+        ['brienne-of-tarth', 'podrick-payne'],
+        ['brienne-of-tarth', 'hyle-hunt'],
+      ] as const) {
+        expect(said(owner, person, ch(268))).not.toMatch(
+          locale === 'it' ?
+            /(?:mort[aoie]|impiccat[aoie])/u
+          : /\b(?:died|dies|dead|hanged)\b/u,
+        )
+      }
+
+      expect(said('brienne-of-tarth', 'catelyn-stark', ch(268))).toMatch(
+        /Lady Stoneheart/u,
+      )
+      expect(said('brienne-of-tarth', 'catelyn-stark', ch(235))).not.toMatch(
+        /Stoneheart/u,
+      )
+    })
+
+    // Lady Stoneheart is first named in Brienne VIII (268); Daven's page
+    // names her outlaws from Jaime VII (270).
+    it.each([
+      { owner: 'brienne-of-tarth', at: 268 },
+      { owner: 'hyle-hunt', at: 268 },
+      { owner: 'podrick-payne', at: 268 },
+      { owner: 'gendry', at: 268 },
+      { owner: 'lem', at: 268 },
+      { owner: 'thoros-of-myr', at: 268 },
+      { owner: 'catelyn-stark', at: 268 },
+      { owner: 'daven-lannister', at: 270 },
+    ])(
+      'names Lady Stoneheart on $owner’s page from $at, not before',
+      ({ owner, at }) => {
+        const named = (bookmark: Bookmark): boolean =>
+          projected(owner, bookmark, locale).some(({ summary }) =>
+            summary.includes('Stoneheart'),
+          )
+
+        expect(named(ch(at - 1))).toBe(false)
+        expect(named(ch(at))).toBe(true)
+      },
+    )
+
+    // The dead keep their cards, in the past tense, from the chapter that
+    // tells the death (#1914's Hizdahr at 49): Beric and Biter at 268, Vargo
+    // Hoat at 253, Ryman at 270.
+    it.each([
+      {
+        owner: 'beric-dondarrion',
+        at: 268,
+        person: 'thoros-of-myr',
+        en: /\bwho brought him back\b/u,
+        it: /\briportò/u,
+      },
+      {
+        owner: 'beric-dondarrion',
+        at: 268,
+        person: 'edric-dayne',
+        en: /\bagain among the outlaws\b/u,
+        it: /\bpoi di nuovo\b/u,
+      },
+      {
+        owner: 'beric-dondarrion',
+        at: 268,
+        person: 'gendry',
+        en: /\bknighted\b/u,
+        it: /\bnominò/u,
+      },
+      {
+        owner: 'beric-dondarrion',
+        at: 268,
+        person: 'arya-stark',
+        en: /\bwas taking\b/u,
+        it: /\bstava portando\b/u,
+      },
+      {
+        owner: 'biter',
+        at: 268,
+        person: 'brienne-of-tarth',
+        en: /\bknocked her down\b/u,
+        it: /\bgettò/u,
+      },
+      {
+        owner: 'vargo-hoat',
+        at: 253,
+        person: 'jaime-lannister',
+        en: /\bcame back\b/u,
+        it: /\bchiese\b/u,
+      },
+      {
+        owner: 'vargo-hoat',
+        at: 253,
+        person: 'brienne-of-tarth',
+        en: /\bhad her thrown\b/u,
+        it: /\bfece gettare\b/u,
+      },
+      {
+        owner: 'ryman-frey',
+        at: 270,
+        person: 'jaime-lannister',
+        en: /\bsent Ryman back\b/u,
+        it: /\brimandò Ryman\b/u,
+      },
+    ] as const)(
+      'turns $owner’s card for $person to the past at $at',
+      ({ owner, at, person, en, it: italian }) => {
+        const past = locale === 'it' ? italian : en
+
+        expect(said(owner, person, ch(at - 1))).not.toMatch(past)
+        expect(said(owner, person, ch(at))).toMatch(past)
+        expect(said(owner, person, ch(271))).toMatch(past)
+      },
+    )
+
+    it('drops the present from Beric’s own page at 268', () => {
+      const present =
+        locale === 'it' ?
+          /\b(?:lo riporta|glielo fa ancora|lo nomina|sta portando)\b/u
+        : /\b(?:revives|has brought|still does|knights|is taking)\b/u
+      const summaries = (bookmark: Bookmark): string =>
+        projected('beric-dondarrion', bookmark, locale)
+          .map(({ summary }) => summary)
+          .join(' ')
+
+      expect(summaries(ch(267))).toMatch(present)
+      expect(summaries(ch(268))).not.toMatch(present)
+      expect(projected('beric-dondarrion', ep(50), locale)).toStrictEqual(
+        projected('beric-dondarrion', ep(27), locale),
+      )
+    })
+
+    // In Jaime VII (270) Tom is in Jaime's following: his rides with Lem and
+    // Anguy turn to the past. Lem's page keeps its 157 card on Tom: Feast
+    // never tells, by Lem's last chapter (268), that Tom has left.
+    it('puts Tom’s rides with the outlaws in the past at 270', () => {
+      const rides =
+        locale === 'it' ? /\bcavalca con lui\b/u : /\brides with him\b/u
+      const rode =
+        locale === 'it' ? /\bcavalcava con Tom\b/u : /\brode with Tom\b/u
+
+      for (const person of ['lem', 'anguy']) {
+        expect(said('tom-of-sevenstreams', person, ch(269))).toMatch(rides)
+        expect(said('tom-of-sevenstreams', person, ch(270))).toMatch(rode)
+      }
+
+      expect(said('lem', 'tom-of-sevenstreams', ch(271))).toBe(
+        said('lem', 'tom-of-sevenstreams', ch(187)),
+      )
+    })
+
+    // The Reaver (255) tells that Asha has fled the Iron Islands: her own
+    // page turns the kingsmoot to the past there, at an episode (55) free
+    // of her show entries (30, 36).
+    it('turns Asha’s kingsmoot to the past on her page at 255', () => {
+      const fled = locale === 'it' ? /è fuggita/u : /has fled/u
+
+      expect(said('asha-greyjoy', 'euron-greyjoy', ch(254))).not.toMatch(fled)
+      expect(said('asha-greyjoy', 'euron-greyjoy', ch(255))).toMatch(fled)
+      expect(said('asha-greyjoy', 'aeron-greyjoy', ch(254))).toMatch(
+        locale === 'it' ? /\bguida\b/u : /\bleads\b/u,
+      )
+      expect(said('asha-greyjoy', 'aeron-greyjoy', ch(255))).toMatch(
+        locale === 'it' ? /\bha guidato\b/u : /\bled\b/u,
+      )
+      expect(said('asha-greyjoy', 'balon-greyjoy', ch(255))).toMatch(
+        locale === 'it' ? /ha reclamato/u : /\bclaimed\b/u,
+      )
+      expect(projected('asha-greyjoy', ep(55), locale)).toStrictEqual(
+        projected('asha-greyjoy', ep(36), locale),
+      )
+    })
+
+    // Jaime V (259) tells Ryman's noose on Edmure's neck: it opens on
+    // Ryman's and Brynden's pages there, as on Edmure's.
+    it('opens the Frey noose on Ryman’s, Brynden’s and Edmure’s pages at 259', () => {
+      const noose = locale === 'it' ? /mette un cappio/u : /ties a noose/u
+
+      for (const [owner, person] of [
+        ['ryman-frey', 'edmure-tully'],
+        ['brynden-tully', 'edmure-tully'],
+        ['edmure-tully', 'ryman-frey'],
+      ] as const) {
+        expect(said(owner, person, ch(258)) ?? '').not.toMatch(noose)
+        expect(said(owner, person, ch(259))).toMatch(noose)
+      }
+    })
+
+    it('labels the hanged Ryman on Daven’s page as late at 270', () => {
+      expect(typeOf('daven-lannister', 'ryman-frey', ch(263))).toBe(
+        locale === 'it' ? 'Alleato molesto' : 'Troublesome ally',
+      )
+      expect(typeOf('daven-lannister', 'ryman-frey', ch(269))).toBe(
+        locale === 'it' ? 'Ex alleato' : 'Former ally',
+      )
+      expect(typeOf('daven-lannister', 'ryman-frey', ch(270))).toBe(
+        locale === 'it' ? 'Alleato defunto' : 'Late ally',
+      )
+    })
+
+    // Hyle rides with Brienne and Podrick from 251: no card from then on
+    // keeps him trailing them, or the three bound for the Saltpans.
+    it('keeps Hyle off the trail and the Saltpans road from 257', () => {
+      const trailing =
+        locale === 'it' ? /li segue a grande distanza/u : /a long way behind/u
+      const saltpans = /Saltpans/u
+
+      expect(said('hyle-hunt', 'podrick-payne', ch(246))).toMatch(trailing)
+      expect(said('hyle-hunt', 'podrick-payne', ch(251))).not.toMatch(trailing)
+      expect(said('brienne-of-tarth', 'hyle-hunt', ch(251))).toMatch(saltpans)
+      expect(said('brienne-of-tarth', 'hyle-hunt', ch(257))).not.toMatch(
+        saltpans,
+      )
+      expect(said('podrick-payne', 'hyle-hunt', ch(263))).not.toMatch(saltpans)
+    })
+
+    // Riverrun is yielded in Jaime VII (270): Brynden escapes, Edmure and
+    // Jeyne are sent west, and Ryman is told hanged.
+    it('ends the siege of Riverrun at 270 on every page that held it', () => {
+      const escaped = locale === 'it' ? /fuggit|fuggire/u : /escape/u
+      const west =
+        locale === 'it' ? /a ovest|Castel Granito/u : /west|Casterly Rock/u
+
+      for (const owner of ['jaime-lannister', 'daven-lannister']) {
+        expect(said(owner, 'brynden-tully', ch(269))).not.toMatch(escaped)
+        expect(said(owner, 'brynden-tully', ch(270))).toMatch(escaped)
+      }
+      for (const owner of [
+        'jaime-lannister',
+        'emmon-frey',
+        'daven-lannister',
+      ]) {
+        expect(said(owner, 'edmure-tully', ch(270))).toMatch(west)
+      }
+
+      expect(said('brynden-tully', 'jeyne-westerling', ch(270))).toMatch(west)
+      expect(said('jeyne-westerling', 'jaime-lannister', ch(270))).toMatch(west)
+      expect(said('daven-lannister', 'ryman-frey', ch(269))).not.toMatch(
+        deathWords[locale],
+      )
+      expect(said('daven-lannister', 'ryman-frey', ch(270))).toMatch(
+        locale === 'it' ? /è stato impiccato/u : /has since been hanged/u,
+      )
+      expect(people('jaime-lannister', ch(270))).not.toContain('ryman-frey')
+      expect(people('edmure-tully', ch(270))).not.toContain('ryman-frey')
+    })
+
+    // Ryman's threat is told in the present in Jaime V (259) and in the
+    // past once Jaime has Edmure cut loose (264).
+    it('turns the Frey noose to the past at 264', () => {
+      expect(said('edmure-tully', 'ryman-frey', ch(259))).toMatch(
+        locale === 'it' ? /mette un cappio/u : /ties a noose/u,
+      )
+      expect(said('ryman-frey', 'edmure-tully', ch(264))).toMatch(
+        locale === 'it' ? /metteva un cappio/u : /tied a noose/u,
+      )
+      expect(said('jaime-lannister', 'ryman-frey', ch(264))).toMatch(
+        locale === 'it' ? /metteva un cappio/u : /tied a noose/u,
+      )
+    })
+
+    // Asha flees the Iron Islands after the kingsmoot, told in The Reaver
+    // (255); Euron is named from The Iron Captain (244) on.
+    it('sends Asha away at 255 and names Euron from 244', () => {
+      const fled = locale === 'it' ? /fuggita/u : /has fled/u
+
+      for (const owner of ['euron-greyjoy', 'victarion-greyjoy']) {
+        expect(said(owner, 'asha-greyjoy', ch(254))).not.toMatch(fled)
+        expect(said(owner, 'asha-greyjoy', ch(255))).toMatch(fled)
+      }
+      for (const owner of ['asha-greyjoy', 'aeron-greyjoy']) {
+        expect(people(owner, ch(243))).not.toContain('euron-greyjoy')
+        expect(people(owner, ch(244))).toContain('euron-greyjoy')
+      }
+    })
+
+    // The edge of stage 5 holds every book snapshot of the group for a
+    // reader past it, and a show reader in stage 5 sees none of them.
+    it('keeps the group’s book-only owners off the show page in stage 5', () => {
+      for (const owner of [
+        'hyle-hunt',
+        'nimble-dick',
+        'genna-lannister',
+        'emmon-frey',
+        'daven-lannister',
+      ]) {
+        expect(projected(owner, ep(50), locale)).toStrictEqual([])
+        expect(projected(owner, ep(58), locale)).toStrictEqual([])
+      }
+
+      expect(projected('euron-greyjoy', ep(55), locale)).toStrictEqual([])
     })
   },
 )
