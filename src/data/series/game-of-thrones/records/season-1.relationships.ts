@@ -23559,6 +23559,16 @@ const arya4 = {
       it: 'Suo fratello, che ha preso Harrenhal e lo rivuole lì. Sandor non ci va.',
     },
   },
+  // The books: Cersei IV (243), where Gregor's head is sent to Dorne. The
+  // 218 card in the past tense (#1917).
+  sanGregor243: {
+    character: 'gregor-clegane',
+    type: { en: 'Brother', it: 'Fratello' },
+    summary: {
+      en: 'His brother, who had taken Harrenhal and wanted Sandor back there. Sandor would not go.',
+      it: 'Suo fratello, che aveva preso Harrenhal e rivoleva Sandor lì. Sandor non ci andò.',
+    },
+  },
   // Rorge, the books: Jaime VII (206), the Brave Companions routed
   rorVargo206: {
     character: 'vargo-hoat',
@@ -43734,6 +43744,21 @@ export const season1Relationships = {
         arya4.sanPolliver218,
         arya4.sanTickler218,
         arya4.sanGregor218,
+        brotherhood3.sanSansa191,
+      ],
+    },
+    // Stage 5, the books (#1917): Cersei IV (243), where Gregor's head is
+    // sent to Dorne. His card turns past; the other cards narrate the inn
+    // at the crossroads and stay as 218 left them.
+    {
+      episode: 42,
+      chapter: 243,
+      source: 'chapter',
+      value: [
+        arya4.sanArya218,
+        arya4.sanPolliver218,
+        arya4.sanTickler218,
+        arya4.sanGregor243,
         brotherhood3.sanSansa191,
       ],
     },
