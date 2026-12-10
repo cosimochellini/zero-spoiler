@@ -7725,7 +7725,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '43:chapter': {
       source: KL5_238,
-      note: 'Books: Cersei III (site 238), cached synopsis: Cersei’s concession to the Queen of Thorns that the newlyweds share a bed on the wedding night only, Tommen’s modest wedding to Margaery in the Great Sept, Cersei wondering whether Margaery is really a maiden and whether she is the younger queen of the witch’s words, Taena’s report of a maid spying for Margaery’s cousins. Episode 43 adapts the chapter, as it does her queen step.',
+      note: 'Books: Cersei III (site 238), cached synopsis: Cersei’s concession to the Queen of Thorns that the newlyweds share a bed on the wedding night only, Tommen’s modest wedding to Margaery (the synopsis names no sept), Cersei wondering whether Margaery is really a maiden and whether she is the younger queen of the witch’s words, Taena’s report of a maid spying for Margaery’s cousins. Episode 43 adapts the chapter, as it does her queen step.',
     },
     '43:250': {
       source: KL5_250,

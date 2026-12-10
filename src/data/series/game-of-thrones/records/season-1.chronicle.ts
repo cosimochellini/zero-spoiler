@@ -4257,7 +4257,7 @@ export const season1Chronicles = {
       [48, 326],
       { it: 'Primo Cavaliere', en: 'Hand of the King' },
       {
-        it: 'Con [[cersei-lannister|Cersei]] prigioniera della Fede, il Gran Maestro [[pycelle|Pycelle]] richiama Kevan ad Approdo del Re come Primo Cavaliere del re. Kevan arriva, ma si rifiuta di andare a trovare la nipote in cella. È [[qyburn|Qyburn]] a portare la notizia a Cersei, insieme a quella che [[tommen-baratheon|Tommen]] si è chiuso in camera, non vede nessuno e non mangia.',
+        it: 'Con [[cersei-lannister|Cersei]] prigioniera della Fede, il Gran Maestro [[pycelle|Pycelle]] richiama Kevan ad Approdo del Re come Primo Cavaliere del re. Kevan arriva, ma si rifiuta di andare a trovare la nipote in cella. È [[qyburn|Qyburn]] a portare la notizia a Cersei, insieme a quella che [[tommen-baratheon|Tommen]] non vede nessuno e non mangia.',
         en: 'With [[cersei-lannister|Cersei]] held by the Faith, Grand Maester [[pycelle|Pycelle]] summons Kevan back to King’s Landing to serve as Hand of the King. Kevan comes, but he refuses to visit his niece in her cell. [[qyburn|Qyburn]] brings Cersei the news, together with word that [[tommen-baratheon|Tommen]] shuts himself away, sees no one and will not eat.',
       },
     ),
@@ -4687,7 +4687,7 @@ export const season1Chronicles = {
       [46, 269],
       { it: 'L’udienza', en: 'The hearing' },
       {
-        it: 'Cersei ha convocato [[petyr-baelish|Ditocorto]], e con lui nega ogni ruolo nell’arresto di Loras. Ditocorto le dice che [[sansa-stark|Sansa]] è a Grande Inverno, promessa a [[ramsay-snow|Ramsay]], il figlio di [[roose-bolton|Roose Bolton]]. Cersei è furiosa. Ditocorto offre i cavalieri della Valle contro chi vincerà al Nord, e chiede di essere nominato Protettore del Nord; Cersei accetta di parlarne al re. [[olenna-tyrell|Olenna Tyrell]] torna in città e avverte Cersei che sono i Tyrell a sfamarla. All’udienza della Fede [[margaery-tyrell|Margaery]] nega ciò che sa del fratello, e l’[[high-sparrow|Alto Passero]] fa arrestare anche lei. Cersei trattiene a stento la soddisfazione.',
+        it: 'Cersei ha convocato [[petyr-baelish|Ditocorto]], e con lui nega ogni ruolo nell’arresto di Loras. Ditocorto le dice che [[sansa-stark|Sansa]] è a Grande Inverno, promessa a [[ramsay-snow|Ramsay]], il figlio di [[roose-bolton|Roose Bolton]]. Cersei è furiosa. Ditocorto offre i cavalieri della Valle contro chi vincerà al Nord, e chiede di essere nominato Protettore del Nord; Cersei accetta di parlarne al re. [[olenna-tyrell|Olenna Tyrell]] torna in città e avverte Cersei che sono i Tyrell a sfamare la città. All’udienza della Fede [[margaery-tyrell|Margaery]] nega ciò che sa del fratello, e l’[[high-sparrow|Alto Passero]] fa arrestare anche lei. Cersei trattiene a stento la soddisfazione.',
         en: 'Cersei has summoned [[petyr-baelish|Littlefinger]], and denies to him any part in Loras’s arrest. Littlefinger tells her that [[sansa-stark|Sansa]] is at Winterfell, to marry [[roose-bolton|Roose Bolton]]’s son [[ramsay-snow|Ramsay]]. Cersei is furious. Petyr offers the knights of the Vale against whoever wins in the North, and asks to be named Warden of the North; Cersei agrees to raise it with the king. [[olenna-tyrell|Olenna Tyrell]] comes back to the city and warns Cersei that the Tyrells feed it. At the Faith’s hearing [[margaery-tyrell|Margaery]] denies what she knows of her brother, and the [[high-sparrow|High Sparrow]] has her arrested too. Cersei barely hides her satisfaction.',
       },
     ),
@@ -5363,8 +5363,8 @@ export const season1Chronicles = {
       [43, 238],
       { it: 'Il vino del banchetto', en: 'Wine at the feast' },
       {
-        it: 'Tommen sposa [[margaery-tyrell|Margaery Tyrell]] nel Grande Tempio di Baelor, in nozze molto più modeste di quelle del fratello [[joffrey-baratheon|Joffrey]]. La madre [[cersei-lannister|Cersei]] ha concesso a [[olenna-tyrell|lady Olenna]] che gli sposi dividano il letto, ma solo per la prima notte. Al banchetto Tommen si strozza per sbaglio con il vino, e Cersei esce dalla sala a prendere aria.',
-        en: 'Tommen marries [[margaery-tyrell|Margaery Tyrell]] in the Great Sept, in a wedding far more modest than that of his brother [[joffrey-baratheon|Joffrey]]. His mother [[cersei-lannister|Cersei]] has agreed, as a concession to [[olenna-tyrell|Lady Olenna]], that the newlyweds may share a bed on their wedding night only. At the feast Tommen chokes on his wine by accident, and Cersei leaves the hall for some air.',
+        it: 'Tommen sposa [[margaery-tyrell|Margaery Tyrell]] in nozze molto più modeste di quelle del fratello [[joffrey-baratheon|Joffrey]]. La madre [[cersei-lannister|Cersei]] ha concesso a [[olenna-tyrell|lady Olenna]] che gli sposi dividano il letto, ma solo per la prima notte. Al banchetto Tommen si strozza per sbaglio con il vino, e Cersei esce dalla sala a prendere aria.',
+        en: 'Tommen marries [[margaery-tyrell|Margaery Tyrell]] in a wedding far more modest than that of his brother [[joffrey-baratheon|Joffrey]]. His mother [[cersei-lannister|Cersei]] has agreed, as a concession to [[olenna-tyrell|Lady Olenna]], that the newlyweds may share a bed on their wedding night only. At the feast Tommen chokes on his wine by accident, and Cersei leaves the hall for some air.',
       },
     ),
     inBooks(
@@ -7262,8 +7262,8 @@ export const season1Chronicles = {
       [46, 269],
       { it: 'La voglia', en: 'The birthmark' },
       {
-        it: 'L’[[high-sparrow|Alto Passero]] tiene un’udienza sulle accuse contro Loras. Loras le nega, e la sorella [[margaery-tyrell|Margaery]] dice di non saperne nulla. Allora l’Alto Passero chiama Olyvar, che conferma le accuse e dice che una volta Margaery lo sorprese con Loras. Per provarlo, Olyvar descrive una voglia a forma di Dorne sul corpo di Loras, che ne resta sconvolto e furioso. L’Alto Passero ordina che Loras sia processato dalla Fede, e fa arrestare anche Margaery.',
-        en: 'The [[high-sparrow|High Sparrow]] holds a hearing on the charges against Loras. Loras denies them, and his sister [[margaery-tyrell|Margaery]] says she knows nothing. Then the High Sparrow calls Olyvar, who says the charges are true and that Margaery once walked in on him and Loras. To prove it, Olyvar describes a birthmark on Loras shaped like Dorne, to Loras’s shock and fury. The High Sparrow orders Loras held for trial before the Faith, and has Margaery arrested too.',
+        it: 'L’[[high-sparrow|Alto Passero]] tiene un’udienza sulle accuse contro Loras. Loras le nega, e la sorella [[margaery-tyrell|Margaery]] dice di non saperne nulla. Allora l’Alto Passero chiama Olyvar, che conferma le accuse e dice che una volta Margaery lo sorprese con Loras. Per provarlo, Olyvar descrive una voglia a forma di Dorne sul corpo di Loras, che ne resta sconvolto e furioso. L’Alto Passero fa arrestare Loras in vista dell’inchiesta della Fede, e fa arrestare anche Margaery.',
+        en: 'The [[high-sparrow|High Sparrow]] holds a hearing on the charges against Loras. Loras denies them, and his sister [[margaery-tyrell|Margaery]] says she knows nothing. Then the High Sparrow calls Olyvar, who says the charges are true and that Margaery once walked in on him and Loras. To prove it, Olyvar describes a birthmark on Loras shaped like Dorne, to Loras’s shock and fury. The High Sparrow orders Loras held for the Faith’s inquest, and has Margaery arrested too.',
       },
     ),
     inBooks(

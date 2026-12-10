@@ -201,7 +201,7 @@ export const season5Chronicles = {
       [41, 233],
       { it: 'Un’offerta tardiva', en: 'A belated offer' },
       {
-        it: 'Alla veglia di [[tywin-lannister|lord Tywin]], [[mace-tyrell|Mace Tyrell]] dice a [[cersei-lannister|Cersei]] che lo zio Garth sta arrivando per assumere la carica di maestro del conio. Cersei non vuole altri Tyrell nel concilio ristretto, e risponde che la carica l’ha già accettata lord Gyles Rosby. In realtà Cersei non l’ha ancora chiesto a Gyles. Tornando a cavallo dal Grande Tempio di Baelor alla Fortezza Rossa insieme a Gyles, Cersei gli chiede di essere il suo maestro del conio, e Gyles accetta.',
+        it: 'Alla veglia di [[tywin-lannister|lord Tywin]], [[mace-tyrell|Mace Tyrell]] dice a [[cersei-lannister|Cersei]] che lo zio Garth sta arrivando per assumere la carica di maestro del conio. Cersei non vuole altri Tyrell nel concilio ristretto, e risponde che la carica l’ha già accettata lord Gyles Rosby. In realtà Cersei non l’ha ancora chiesto a Gyles. Tornando dal Grande Tempio di Baelor alla Fortezza Rossa insieme a Gyles, Cersei gli chiede di essere il suo maestro del conio, e Gyles accetta.',
         en: 'At the wake for [[tywin-lannister|Lord Tywin]], [[mace-tyrell|Mace Tyrell]] tells [[cersei-lannister|Cersei]] that his uncle Garth is coming to take up the post of master of coin. Cersei wants no more Tyrells on the small council, and answers that Lord Gyles Rosby has already accepted it. She has not yet asked him. Riding back from the Great Sept to the Red Keep with Gyles, Cersei asks him to be her master of coin, and Gyles accepts.',
       },
     ),
