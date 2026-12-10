@@ -129,6 +129,8 @@ describe('the series a link parameter sets the bookmark of', () => {
     '/one-piece/en/ranks/anything',
     '/one-piece/it/power',
     '/one-piece/fr',
+    '/one-piece/en/places/regions/east-blue/extra',
+    '/hunter-x-hunter/en/places/regions/yorbia',
   ])('is none on %s', (path) => {
     expect(linkedSeries(path, filed)).toBeNull()
   })
@@ -137,6 +139,9 @@ describe('the series a link parameter sets the bookmark of', () => {
     '/one-piece/en/fruits',
     '/one-piece/en/filler',
     '/one-piece/it/ranks',
+    // A region's page, on a series with a world map (#1921): its route
+    // answers 404 where the map gives regions no page, as for a junk id.
+    '/one-piece/en/places/regions/east-blue',
   ])('is One Piece on %s', (path) => {
     expect(linkedSeries(path, filed)).toBe(ONE_PIECE_SERIES)
   })
