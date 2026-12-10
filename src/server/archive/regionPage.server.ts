@@ -1,5 +1,10 @@
-import { cropAround, type Point } from '~/components/chartGeometry'
-import type { MapRect, MapRegionView, RegionShape } from '~/lib/view/map'
+import {
+  cropAround,
+  type MapPoint,
+  type MapRect,
+  type MapRegionView,
+  type RegionShape,
+} from '~/lib/view/map'
 import type { RegionView, StopView } from '~/lib/view/places'
 import type { DocumentHead, PlaceWordsView } from '~/lib/view/records'
 import { translatorOf } from '~/server/copy.server'
@@ -85,7 +90,7 @@ function reachedRegionOf(id: string, r: Reader): null | Reached {
 }
 
 /** Every corner of a region's piece, in the world's box. */
-function cornersOf(shape: RegionShape): Point[] {
+function cornersOf(shape: RegionShape): MapPoint[] {
   if ('points' in shape) {
     return shape.points
   }
@@ -106,7 +111,7 @@ function cornersOf(shape: RegionShape): Point[] {
  * (`cropAround`), and kept inside the world.
  */
 function cropOf(region: MapRegionView, open: StopView[]): MapRect {
-  const points: Point[] = [
+  const points: MapPoint[] = [
     ...region.shapes.flatMap((shape) => cornersOf(shape)),
     ...(region.label === undefined ? [] : [region.label.at]),
     ...open.flatMap(({ chart }) => (chart === null ? [] : [chart])),

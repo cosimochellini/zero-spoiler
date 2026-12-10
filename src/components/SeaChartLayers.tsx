@@ -57,7 +57,7 @@ export interface LayerProps {
   scale: number
 }
 
-export interface DrawingProps extends LayerProps {
+interface ChartDrawingProps extends LayerProps {
   /** Brings a region name the keyboard reaches into the window. */
   onReach: (point: Point) => void
 }
@@ -72,7 +72,7 @@ export function Drawing({
   onReach,
   orientation,
   scale,
-}: DrawingProps): ReactElement {
+}: ChartDrawingProps): ReactElement {
   const id = useId()
   const { world } = model
   const box = boxOf(orientation, world.box)

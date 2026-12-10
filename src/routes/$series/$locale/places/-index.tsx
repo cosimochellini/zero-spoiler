@@ -126,7 +126,7 @@ function OpenIndex({
             title={
               <RegionHeading
                 name={regionOf(sea)}
-                paged={regionPages?.has(sea) === true}
+                pages={regionPages}
                 region={sea}
               />
             }
@@ -145,21 +145,21 @@ function OpenIndex({
   )
 }
 
-/** A region heading: its name, its word, and whether it has a page. */
+/** A region heading: its name, its word, and the regions with a page. */
 interface RegionHeadingProps {
   name: string
-  paged: boolean
+  pages: Set<string> | undefined
   region: string
 }
 
 /** A region's heading: a link to the region's own page when it has one (#1921). */
 function RegionHeading({
   name,
-  paged,
+  pages,
   region,
 }: RegionHeadingProps): ReactElement {
   const { locale, series } = useSeriesParams()
-  if (!paged) {
+  if (pages?.has(region) !== true) {
     return <>{name}</>
   }
 

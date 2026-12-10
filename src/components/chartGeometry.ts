@@ -8,6 +8,8 @@
  * takes the world's, and the default box when it is left out.
  */
 
+import { WORLD_BOX } from '~/lib/view/map'
+
 /** A point in the chart's box. */
 export interface Point {
   x: number
@@ -33,9 +35,9 @@ export interface Box {
 export type Orientation = 'across' | 'down'
 
 /** The default box: twice as wide as it is tall. */
-export const CHART_WIDTH = 1600
-export const CHART_HEIGHT = 800
-export const DEFAULT_BOX: Box = { width: CHART_WIDTH, height: CHART_HEIGHT }
+export const CHART_WIDTH = WORLD_BOX.width
+export const CHART_HEIGHT = WORLD_BOX.height
+export const DEFAULT_BOX: Box = WORLD_BOX
 
 /**
  * How much longer the chart is upright than across. A phone scrolls, so the
@@ -255,40 +257,5 @@ export function nextOf(
     default: {
       return null
     }
-  }
-}
-
-/** The least of the chart a stretch shows, across: room for a stop each side. */
-const CROP: Point = { x: 360, y: 240 }
-/** The sea left around the points a stretch frames, both sides together. */
-const CROP_MARGINS = 120
-
-/**
- * The part of the chart that frames these points, across: their bounds with
- * a margin of sea, at least `CROP` and in its proportions, and kept inside
- * the chart. A place's own page draws this stretch of the route.
- */
-export function cropAround(points: Point[], box: Box = DEFAULT_BOX): Rect {
-  const xs = points.map(({ x }) => x)
-  const ys = points.map(({ y }) => y)
-  const left = Math.min(...xs)
-  const top = Math.min(...ys)
-  const right = Math.max(...xs)
-  const bottom = Math.max(...ys)
-  const ratio = CROP.x / CROP.y
-  const tall = Math.max(bottom - top + CROP_MARGINS, CROP.y)
-  const width = Math.min(
-    Math.max(right - left + CROP_MARGINS, CROP.x, tall * ratio),
-    box.width,
-  )
-  const height = Math.min(width / ratio, box.height)
-  const inside = (centre: number, size: number, room: number): number =>
-    Math.min(Math.max(centre - size * MIDDLE, 0), room - size)
-
-  return {
-    x: inside((left + right) * MIDDLE, width, box.width),
-    y: inside((top + bottom) * MIDDLE, height, box.height),
-    width,
-    height,
   }
 }
