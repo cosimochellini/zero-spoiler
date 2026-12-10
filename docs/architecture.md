@@ -52,10 +52,10 @@ gates.
   and a person get the same records (#1430). The places map's orientation is the
   one thing the `User-Agent` decides (below). `pageReader`
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
-  own first appearance, and a list (characters, places, fruits, abilities,
-  ranks, the filler guide) at the end of the demo, each with `revealAt`
-  (`src/data/reveal.ts`): what a reader at the point's episode and one at its
-  chapter would both see. The reader keeps the null bookmark and the
+  own first appearance, and a list (characters, places, a region's page, fruits,
+  abilities, ranks, the filler guide) at the end of the demo, each with
+  `revealAt` (`src/data/reveal.ts`): what a reader at the point's episode and
+  one at its chapter would both see. The reader keeps the null bookmark and the
   null-bookmark archive copy, so its handles are the ones “Show anyway”
   resolves. A record of one source only is in no such copy, so its page is drawn
   as a reader of its source sees it at its own threshold in that source (#1431),
@@ -68,7 +68,8 @@ gates.
   manga or the books tell says so (`detail.unit`), and the browser prints its
   thresholds, and opens the bookmark form, in chapters. Lists keep the null
   copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
-  says so (`reads: 'page'` in `src/server/archive/payloads.server.ts`, hence its
+  says so (`reads: 'page'`, or `reads: 'list'` for a list keyed by a word that
+  is no record id, in `src/server/archive/payloads.server.ts`, hence its
   `drawnAt`), and the leak sweep reads every key of it with no bookmark, in both
   locales, held to both of its points, or, for a record of one source only, to
   the one bookmark of its source at its threshold (`heldTo` in
