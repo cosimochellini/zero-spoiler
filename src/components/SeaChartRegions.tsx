@@ -15,7 +15,7 @@ import { byKeys } from '~/components/useChartHands'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import { useSeriesParams } from '~/lib/progress/BookmarkContext'
 import type { MapRegionView } from '~/lib/view/map'
-import { color, rule } from '~/styles/tokens.stylex'
+import { color, rule, text } from '~/styles/tokens.stylex'
 
 /**
  * The region names of a world whose regions have pages of their own
@@ -87,12 +87,13 @@ function pullOf(
 }
 
 /** A thumb's height round a name a line of small capitals tall. */
-const REACH = '-0.8125rem'
+const REACH = '-1rem'
 
 const styles = stylex.create({
   // A link on the map: underlined, as a link in text is, lit on hover, and
-  // ringed when the keyboard is on it. Its target reaches a thumb's height
-  // above and below the name.
+  // ringed when the keyboard is on it. It is written a step above a drawn
+  // region name (`text.xs2`), the floor for text a reader acts on, and its
+  // target reaches a thumb's height above and below the name.
   link: {
     'outline': {
       'default': 'none',
@@ -100,6 +101,7 @@ const styles = stylex.create({
     },
     'color': { 'default': color.muted, ':hover': color.ink },
     'cursor': 'pointer',
+    'fontSize': text.xs,
     'outlineOffset': rule.fine,
     'pointerEvents': 'auto',
     'textDecorationColor': color.rule2,
