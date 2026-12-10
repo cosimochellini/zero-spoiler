@@ -8,7 +8,7 @@
 import type { Gated } from '~/lib/progress/spoiler'
 import type { ChartPoint } from '~/lib/view/chart'
 import type { Debuted } from '~/lib/view/debut'
-import type { MapRegionView } from '~/lib/view/map'
+import type { MapRect, MapRegionView } from '~/lib/view/map'
 import type {
   CoveredRecord,
   PageUnit,
@@ -71,6 +71,29 @@ export interface PlacesView {
    * The labels of the words the open stops use, for a series that labels
    * its words itself; absent for One Piece.
    */
+  words?: PlaceWordsView
+}
+
+/**
+ * A region's own page (#1921): the region alone on the map, its reached
+ * places named there, and the places list under it. Sent only once the
+ * reader has reached a place filed under the region, in their own medium;
+ * before that the page is not found, as for an id no region has.
+ */
+export interface RegionView {
+  /**
+   * The stretch of the world the map frames, in the world's box: the
+   * region's outline and its places with a margin, worked out on the
+   * server from the outline it sends.
+   */
+  crop: MapRect
+  /** The reached places filed under the region, in the reader's order. */
+  open: StopView[]
+  /** The region, named, with its outline: the only one the page draws. */
+  region: MapRegionView
+  /** The sagas its open places are filed under, in route order. */
+  sagas: SagaPick[]
+  /** The labels of its open places' words, as on the places page. */
   words?: PlaceWordsView
 }
 

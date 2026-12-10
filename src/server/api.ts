@@ -160,3 +160,7 @@ export const liftAbility = createServerFn()
 export const loadTour = createServerFn()
   .validator(INPUTS.located)
   .handler(async ({ data }) => serve(ENDPOINTS.loadTour, data))
+
+export const loadRegion = createServerFn()
+  .validator(INPUTS.addressed)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadRegion, data))

@@ -112,6 +112,25 @@ describe('the pages the design gate scans', () => {
     )
   })
 
+  it('scans the pages a sample names past the sitemap, with its bookmark', () => {
+    const samples = {
+      saga: {
+        ...SAMPLES.saga,
+        indexes: ['filler'],
+        pages: ['places/regions/north'],
+      },
+    }
+    const { bookmarked, landing } = pagesOf(sitemapOf(SAGA), samples, 'en')
+
+    expect(bookmarked.at(-1)).toStrictEqual({
+      path: '/saga/en/places/regions/north',
+      slug: 'saga',
+      locale: 'en',
+      ep: 40,
+    })
+    expect(landing).not.toContain('/saga/en/places/regions/north')
+  })
+
   it('names a kind it opens on the first record for want of a sample', () => {
     const { bookmarked, thin } = pagesOf(
       sitemapOf([...SAGA, '/saga/en/crews', '/saga/en/crews/first']),

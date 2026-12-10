@@ -9,6 +9,7 @@ import type { ReactElement } from 'react'
 import { ArchivePage } from '~/components/ArchivePage'
 import type { Orientation } from '~/components/chartGeometry'
 import { SeaChart } from '~/components/SeaChart'
+import { useRegionPages } from '~/components/useMapWorld'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import { useBookmark } from '~/lib/progress/BookmarkContext'
@@ -60,6 +61,7 @@ export function PlacesBody({
   const t = useSeriesT()
   const { bookmark } = useBookmark()
   const { lit, ...picks } = usePlacePicks(open)
+  const regionPages = useRegionPages()
   // Always on: after a client visit the index is drawn at once, the page is
   // already tall, and the hook stops at its first look.
   useScrollBackOnceTall(true)
@@ -70,6 +72,7 @@ export function PlacesBody({
       covered={covered}
       mapAbove={served !== null}
       open={open}
+      regionPages={regionPages ? namedRegions(regions) : undefined}
       sagas={sagas}
       seas={seas}
       words={words}
@@ -104,4 +107,20 @@ export function PlacesBody({
       }
     </ArchivePage>
   )
+}
+
+/**
+ * The regions whose index heading opens the region's page, on a world whose
+ * regions have pages (#1921): those the map draws, named. The sea has no
+ * outline and so no page.
+ */
+function namedRegions(regions: PlacesView['regions'] = []): Set<string> {
+  const named = new Set<string>()
+  for (const { id, name } of regions) {
+    if (name !== undefined) {
+      named.add(id)
+    }
+  }
+
+  return named
 }

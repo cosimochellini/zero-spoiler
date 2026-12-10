@@ -92,6 +92,10 @@ export const THRONES_MAP: MapWorld = {
   box: BOX,
   fogEnd: FOG_END,
   openingOf,
+  // The world map names regions alone, each a link to its own page, where
+  // the places are named (owner, #1921).
+  placeNames: 'region-only',
+  regionPages: true,
   sagaSpotOf,
   sagaTints: SEASON_TINTS,
 }

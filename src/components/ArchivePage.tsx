@@ -11,6 +11,8 @@ import { color, font, leading, space, text } from '~/styles/tokens.stylex'
  * knowing which.
  */
 export interface ArchivePageProps {
+  /** A link back, above the heading: a region's page has one (#1921). */
+  back?: ReactNode
   children: ReactNode
   /** Left out when the page has no number to give. */
   count?: string | undefined
@@ -28,6 +30,7 @@ export interface ArchivePageProps {
  * half-step of padding. One component is what keeps the two pages siblings.
  */
 export function ArchivePage({
+  back,
   title,
   count,
   children,
@@ -41,6 +44,7 @@ export function ArchivePage({
       {...stylex.props(styles.page)}
     >
       <header {...stylex.props(styles.head)}>
+        {back === undefined ? null : <p>{back}</p>}
         <h1 {...stylex.props(styles.title)}>{title}</h1>
         {count === undefined ? null : (
           <p {...stylex.props(styles.count)}>{count}</p>

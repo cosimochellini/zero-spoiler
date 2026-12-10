@@ -23,3 +23,14 @@ export function useMapWorld(): MapWorld {
 
   return world
 }
+
+/**
+ * Whether the series' world map gives each region a page of its own
+ * (`regionPages`, #1921): `false` for a series without a map, or before its
+ * world has loaded, so a page without the map never suspends for it.
+ */
+export function useRegionPages(): boolean {
+  const { series } = useBookmark()
+
+  return series !== null && loadedMapWorld(series.slug)?.regionPages === true
+}

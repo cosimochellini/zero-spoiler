@@ -24,6 +24,19 @@ const META_TRACKING = '0.08em'
 const TABULAR = 'tabular-nums'
 
 export const styles = stylex.create({
+  // A region heading that opens the region's page (#1921): the heading's
+  // own face, underlined as a link is, the accent on hover.
+  regionLink: {
+    color: { 'default': 'inherit', ':hover': color.accent },
+    outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
+    outlineOffset: space.xs3,
+    outlineStyle: 'solid',
+    outlineWidth: rule.fine,
+    textDecorationColor: { 'default': color.rule2, ':hover': color.accent },
+    textDecorationLine: 'underline',
+    textDecorationThickness: rule.fine,
+    textUnderlineOffset: '0.18em',
+  },
   index: {
     gap: { 'default': space.xl, '@media (min-width: 40rem)': space.xl2 },
     display: 'grid',

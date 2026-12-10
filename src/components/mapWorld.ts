@@ -97,6 +97,20 @@ export interface WorldBase {
    * open stops, the reader's stop and the dots under fog, nearest first.
    */
   openingOf: (open: StopView[], here: null | StopView, tail: Point[]) => Rect
+  /**
+   * Which names the map writes. Left out, every one: the regions', the
+   * sagas', each open place's and where the reader is. `region-only` writes
+   * the regions' alone, and each place keeps its name in its peek and its
+   * label (#1921). `places` is a region's own map: the region's and its
+   * places' names, with no saga and no "you are here", since the region's
+   * last place need not be the reader's.
+   */
+  placeNames?: 'places' | 'region-only'
+  /**
+   * Whether each drawn region's name and outline lead to the region's own
+   * page (`/places/regions/$region`, #1921).
+   */
+  regionPages?: true
   /** The route, for a world that has one; without it no leg is drawn. */
   route?: MapRoute
   /** Where a saga's name is written, given its open stops' points. */

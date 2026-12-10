@@ -31,6 +31,8 @@ export interface DrawingProps {
 }
 
 export interface SeaWorldProps extends DrawingProps {
+  /** What a press on a region's outline does: the pointer's way to its page. */
+  onRegion?: ((region: string) => () => void) | undefined
   /** The regions the reader has opened (`drawnRegionsOf`). */
   regions: MapRegionView[]
   world: MapWorld
@@ -44,6 +46,7 @@ export interface SeaWorldProps extends DrawingProps {
  */
 export function SeaWorld({
   id,
+  onRegion,
   orientation,
   regions,
   world,
@@ -65,9 +68,14 @@ export function SeaWorld({
             key={`${region.id}-${String(index)}`}
             box={world.box}
             fill={groundOf(region.kind, id)}
+            onClick={onRegion?.(region.id)}
             orientation={orientation}
             shape={shape}
-            sx={[worldStyles.region, EDGES[region.kind]]}
+            sx={[
+              worldStyles.region,
+              EDGES[region.kind],
+              onRegion !== undefined && worldStyles.regionLink,
+            ]}
           />
         )),
       )}
@@ -84,6 +92,7 @@ export function SeaWorld({
 interface ShapeProps {
   box: Box
   fill: string | undefined
+  onClick?: (() => void) | undefined
   orientation: Orientation
   shape: RegionShape
   sx: stylex.StyleXStyles
@@ -96,6 +105,7 @@ const UPRIGHT = 1.5
 function Shape({
   box,
   fill,
+  onClick,
   orientation,
   shape,
   sx,
@@ -105,6 +115,7 @@ function Shape({
       <path
         d={shape.d}
         fill={fill}
+        onClick={onClick}
         transform={
           orientation === 'down' ?
             `matrix(0 ${String(-UPRIGHT)} 1 0 0 ${String(box.width * UPRIGHT)})`
@@ -120,6 +131,7 @@ function Shape({
       <path
         d={`${lineOfPoints(shape.points, orientation, box)}Z`}
         fill={fill}
+        onClick={onClick}
         vectorEffect="non-scaling-stroke"
         {...stylex.props(sx)}
       />
@@ -131,6 +143,7 @@ function Shape({
     <rect
       fill={fill}
       height={drawn.height}
+      onClick={onClick}
       vectorEffect="non-scaling-stroke"
       width={drawn.width}
       x={drawn.x}

@@ -49,6 +49,12 @@ export interface PlaceIndexProps extends Omit<
   mapAbove: boolean
   /** The query, already folded. Empty matches everything. */
   needle: string
+  /**
+   * The regions whose heading links to the region's own page: those the
+   * map draws, on a world whose regions have one (`regionPages`, #1921).
+   * Absent or empty, the headings are words.
+   */
+  regionPages?: Set<string> | undefined
   /** The open stops the picks and the query leave, in the reader's order. */
   shown: StopView[]
 }
@@ -78,6 +84,7 @@ function OpenIndex({
   covered,
   needle,
   onParams,
+  regionPages,
   shown,
   ...picks
 }: Omit<PlaceIndexProps, 'mapAbove'>): ReactElement {
@@ -116,7 +123,13 @@ function OpenIndex({
             headingId={`${fieldId}-${sea}`}
             lede={countOf(t, total)}
             sticky="wide"
-            title={regionOf(sea)}
+            title={
+              <RegionHeading
+                name={regionOf(sea)}
+                paged={regionPages?.has(sea) === true}
+                region={sea}
+              />
+            }
           >
             <Stops
               needle={needle}
@@ -129,6 +142,35 @@ function OpenIndex({
 
       <FogLine count={covered.length} />
     </div>
+  )
+}
+
+/** A region heading: its name, its word, and whether it has a page. */
+interface RegionHeadingProps {
+  name: string
+  paged: boolean
+  region: string
+}
+
+/** A region's heading: a link to the region's own page when it has one (#1921). */
+function RegionHeading({
+  name,
+  paged,
+  region,
+}: RegionHeadingProps): ReactElement {
+  const { locale, series } = useSeriesParams()
+  if (!paged) {
+    return <>{name}</>
+  }
+
+  return (
+    <Link
+      params={{ series, locale, region }}
+      to="/$series/$locale/places/regions/$region"
+      {...stylex.props(styles.regionLink)}
+    >
+      {name}
+    </Link>
   )
 }
 

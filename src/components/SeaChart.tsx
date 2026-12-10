@@ -8,6 +8,7 @@ import {
   type Rect,
   wholeOf,
 } from '~/components/chartGeometry'
+import { regionChartOf } from '~/components/regionChart'
 import { styles } from '~/components/SeaChart.styles'
 import { Drawing, ZoomButtons } from '~/components/SeaChartLayers'
 import {
@@ -56,10 +57,20 @@ import { useMapWorld } from '~/components/useMapWorld'
  */
 export function SeaChart(props: SeaChartProps): ReactElement {
   const said = useChartWords()
-  const { bookmark, covered, lit, open, regions, sagas, seas, ships, words } =
-    props
+  const { bookmark, covered, crop, lit, sagas, seas, ships, words } = props
   const orientation = useChartOrientation(props.served)
-  const world = useMapWorld()
+  const loaded = useMapWorld()
+  // A region's page draws its stretch as a world of its own (#1921).
+  const { open, regions, world } = useMemo(
+    () =>
+      crop === undefined ?
+        { open: props.open, regions: props.regions, world: loaded }
+      : regionChartOf(loaded, crop, {
+          open: props.open,
+          regions: props.regions ?? [],
+        }),
+    [crop, loaded, props.open, props.regions],
+  )
   // The picks only light stops: a keystroke must not place the names again.
   const drawn = useMemo(
     () =>
@@ -161,6 +172,7 @@ function Chart({ model, orientation, peekPort }: ChartProps): ReactElement {
         <Clip world={world}>
           <Drawing
             model={model}
+            onReach={show}
             orientation={orientation}
             scale={scale}
           />

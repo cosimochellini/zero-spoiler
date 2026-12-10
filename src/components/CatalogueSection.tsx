@@ -15,7 +15,8 @@ export interface CatalogueSectionProps {
    * `'wide'` only where the whole bar pins, never under a phone's folded row.
    */
   sticky?: 'wide' | boolean
-  title: string
+  /** Words, or a link in them: a region heading opens its page (#1921). */
+  title: ReactNode
 }
 
 /**

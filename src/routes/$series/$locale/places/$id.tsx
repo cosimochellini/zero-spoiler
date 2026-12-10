@@ -2,9 +2,7 @@ import * as stylex from '@stylexjs/stylex'
 import { createFileRoute } from '@tanstack/react-router'
 import type { ReactElement, ReactNode } from 'react'
 
-import { ArchivePage } from '~/components/ArchivePage'
 import { VisitorBanner } from '~/components/VisitorBanner'
-import { useT } from '~/i18n/LocaleContext'
 import { PageUnitContext } from '~/lib/progress/BookmarkContext'
 import type { PageUnit } from '~/lib/view/records'
 import { recordHead } from '~/routes/$locale/-head'
@@ -18,6 +16,7 @@ import { settleStyles } from '~/styles/settle'
 
 import { DrawingsBand, MapBand } from './-$id.bands'
 import { PlaceDiptych, ShipDiptych } from './-$id.entry'
+import { PlaceNotFound } from './-notFound'
 import { beforePlacesLoad, withWorldPreload } from './-world'
 
 // The bands under the first in DOM order. The back link and the first band
@@ -140,21 +139,5 @@ function Band({ at, children }: BandProps): ReactElement {
     <div {...stylex.props(settleStyles.band, settleStyles.at(at))}>
       {children}
     </div>
-  )
-}
-
-/** `/places/<not-a-place>`: says so, and points at the places page. */
-function PlaceNotFound(): ReactElement {
-  const t = useT()
-
-  return (
-    <ArchivePage
-      count={t('place.notFoundBody')}
-      title={t('place.notFoundTitle')}
-    >
-      <p>
-        <RecordBackLink section="places" />
-      </p>
-    </ArchivePage>
   )
 }

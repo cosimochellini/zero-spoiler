@@ -1,7 +1,8 @@
 import * as stylex from '@stylexjs/stylex'
+import { useNavigate } from '@tanstack/react-router'
 import { type ReactElement, useId } from 'react'
 
-import { boxOf, type Orientation } from '~/components/chartGeometry'
+import { boxOf, type Orientation, type Point } from '~/components/chartGeometry'
 import type { MapWorld } from '~/components/mapWorld'
 import { styles } from '~/components/SeaChart.styles'
 import {
@@ -18,10 +19,12 @@ import {
   sagaTintOf,
 } from '~/components/seaChartModel'
 import { Here, RegionNames, SagaNames, Spot } from '~/components/SeaChartPins'
+import { RegionLinks } from '~/components/SeaChartRegions'
 import { Button } from '~/components/ui/Button'
 import { useChartWords } from '~/components/useChartWords'
 import type { ChartZoom } from '~/components/useChartZoom'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
+import { useSeriesParams } from '~/lib/progress/BookmarkContext'
 import type { StopView } from '~/lib/view/places'
 
 /**
@@ -54,19 +57,27 @@ export interface LayerProps {
   scale: number
 }
 
+export interface DrawingProps extends LayerProps {
+  /** Brings a region name the keyboard reaches into the window. */
+  onReach: (point: Point) => void
+}
+
 /**
  * The world, its route and its islands, and the words written over them at
- * this scale (`Words`).
+ * this scale (`Words`); on a world whose regions have pages, the regions'
+ * names as links (`RegionLinks`).
  */
 export function Drawing({
   model,
+  onReach,
   orientation,
   scale,
-}: LayerProps): ReactElement {
+}: DrawingProps): ReactElement {
   const id = useId()
   const { world } = model
   const box = boxOf(orientation, world.box)
   const main = model.open.findLast((port) => isOnRoute(pointOf(port)))
+  const onRegion = useRegionPage(world)
 
   return (
     <>
@@ -78,6 +89,7 @@ export function Drawing({
       >
         <SeaWorld
           id={id}
+          onRegion={onRegion}
           orientation={orientation}
           regions={model.regions}
           world={world}
@@ -103,8 +115,38 @@ export function Drawing({
         orientation={orientation}
         scale={scale}
       />
+      {world.regionPages === true ?
+        <RegionLinks
+          box={world.box}
+          onReach={onReach}
+          orientation={orientation}
+          regions={model.regions}
+        />
+      : null}
     </>
   )
+}
+
+/**
+ * What a press on a region's outline does: open the region's page, for a
+ * world whose regions have one (`regionPages`); nothing otherwise. A drag
+ * that ends on an outline sends no click (`useHands`).
+ */
+function useRegionPage(
+  world: LayerProps['model']['world'],
+): ((region: string) => () => void) | undefined {
+  const navigate = useNavigate()
+  const { locale, series } = useSeriesParams()
+  if (world.regionPages !== true) {
+    return undefined
+  }
+
+  return (region) => () => {
+    void navigate({
+      params: { series, locale, region },
+      to: '/$series/$locale/places/regions/$region',
+    })
+  }
 }
 
 export interface ZoomButtonsProps extends Pick<
@@ -195,39 +237,46 @@ function ZoomStep({ direction, limit, zoomBy }: ZoomStepProps): ReactElement {
 
 /**
  * Everything written on the chart: the seas' names, the sagas', the open
- * stops', the origin and where the reader is. For the
- * eye only; the drawing's label and the stops say the same to a screen
- * reader.
+ * stops', the origin and where the reader is, as far as the world writes
+ * them (`placeNames`). For the eye only; the drawing's label and the stops
+ * say the same to a screen reader.
  */
 function Words({ model, orientation, scale }: LayerProps): ReactElement {
   const said = useChartWords()
   const { here, world } = model
-  const { box } = world
+  const { box, placeNames } = world
 
   return (
     <div
       aria-hidden="true"
       {...stylex.props(styles.layer)}
     >
-      <SagaNames
-        box={box}
-        names={model.sagaNames.filter(
-          (name) => scale >= name.from[orientation],
-        )}
-        orientation={orientation}
-      />
-      <RegionNames
-        box={box}
-        orientation={orientation}
-        regions={model.regions}
-      />
-      <StopNames
-        box={box}
-        here={here}
-        names={model.stopNames}
-        orientation={orientation}
-        scale={scale}
-      />
+      {placeNames === undefined ?
+        <SagaNames
+          box={box}
+          names={model.sagaNames.filter(
+            (name) => scale >= name.from[orientation],
+          )}
+          orientation={orientation}
+        />
+      : null}
+      {/* Linked names are drawn apart, for the keyboard (`RegionLinks`). */}
+      {world.regionPages === true ? null : (
+        <RegionNames
+          box={box}
+          orientation={orientation}
+          regions={model.regions}
+        />
+      )}
+      {placeNames === 'region-only' ? null : (
+        <StopNames
+          box={box}
+          here={here}
+          names={model.stopNames}
+          orientation={orientation}
+          scale={scale}
+        />
+      )}
       {world.route === undefined ? null : (
         <Spot
           at={world.route.origin}
@@ -235,7 +284,7 @@ function Words({ model, orientation, scale }: LayerProps): ReactElement {
           orientation={orientation}
         />
       )}
-      {here === null ? null : (
+      {here === null || placeNames !== undefined ? null : (
         <Here
           box={box}
           orientation={orientation}
