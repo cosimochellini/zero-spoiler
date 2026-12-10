@@ -5478,16 +5478,16 @@ export const season1Chronicles = {
       [44, 262],
       { it: 'La stella sulla fronte', en: 'The star on his brow' },
       {
-        it: 'Il Credo Militante è di nuovo armato, e in segno di zelo i suoi uomini si incidono sulla fronte la stella a sette punte della Fede. Anche Lancel porta la stella. Guida un drappello del Credo Militante nel cortile della Fortezza Rossa, dove si sta allenando [[loras-tyrell|Loras Tyrell]]. Lancel proclama che le perversioni di Loras sono peccati contro le leggi degli dèi e degli uomini, e Loras viene trascinato via.',
-        en: 'The Faith Militant are armed again, and as a sign of their zeal they carve the seven-pointed star of the Faith into their foreheads. Lancel bears the star too. He leads a squad of the Faith Militant into the practice yard of the Red Keep, where [[loras-tyrell|Loras Tyrell]] is sparring. Lancel proclaims that Loras’s sexual perversions are sins against the laws of gods and men, and Loras is dragged away.',
+        it: 'Il Credo Militante è di nuovo armato, e in segno di zelo i suoi uomini si incidono sulla fronte la stella a sette punte della Fede. Anche Lancel porta la stella. Guida un drappello del Credo Militante nel cortile d’addestramento, dove si sta allenando [[loras-tyrell|Loras Tyrell]]. Lancel proclama che le perversioni di Loras sono peccati contro le leggi degli dèi e degli uomini, e Loras viene trascinato via.',
+        en: 'The Faith Militant are armed again, and as a sign of their zeal they carve the seven-pointed star of the Faith into their foreheads. Lancel bears the star too. He leads a squad of the Faith Militant into the practice yard, where [[loras-tyrell|Loras Tyrell]] is sparring. Lancel proclaims that Loras’s sexual perversions are sins against the laws of gods and men, and Loras is dragged away.',
       },
     ),
     onScreen(
       [47, 269],
       { it: 'Fratello Lancel', en: 'Brother Lancel' },
       {
-        it: 'Uscita dalla cella di [[margaery-tyrell|Margaery]], [[cersei-lannister|Cersei]] va dall’[[high-sparrow|Alto Passero]], in una cappella più antica del Grande Tempio di Baelor, soddisfatta di sé. Parlano del processo che attende Margaery e il fratello. Poi l’Alto Passero rivolge il discorso a Cersei, ed entra fratello Lancel. Vedendolo, Cersei capisce che cosa sta per succedere, e il suo sorriso si incrina. L’Alto Passero la fa prendere in custodia da un gruppo di septa.',
-        en: '[[cersei-lannister|Cersei]] comes from [[margaery-tyrell|Margaery]]’s cell to the [[high-sparrow|High Sparrow]], in a chapel older than the Great Sept, pleased with herself. They talk about the trial that awaits Margaery and her brother. Then the High Sparrow turns the talk on Cersei, and Brother Lancel steps in. Seeing him, Cersei realises what is about to happen, and her smile breaks. The High Sparrow has a group of septas take her into custody.',
+        it: 'Uscita dalla cella di [[margaery-tyrell|Margaery]], [[cersei-lannister|Cersei]] va dall’[[high-sparrow|Alto Passero]], in una cappella più antica del Grande Tempio di Baelor, soddisfatta di sé. Parlano del procedimento che attende Margaery e il fratello. Poi l’Alto Passero rivolge il discorso a Cersei, ed entra fratello Lancel. Vedendolo, Cersei capisce che cosa sta per succedere, e il suo sorriso si incrina. L’Alto Passero la fa prendere in custodia da un gruppo di septa.',
+        en: '[[cersei-lannister|Cersei]] comes from [[margaery-tyrell|Margaery]]’s cell to the [[high-sparrow|High Sparrow]], in a chapel older than the Great Sept, pleased with herself. They talk about the legal process that awaits Margaery and her brother. Then the High Sparrow turns the talk on Cersei, and Brother Lancel steps in. Seeing him, Cersei realises what is about to happen, and her smile breaks. The High Sparrow has a group of septas take her into custody.',
       },
     ),
     inBooks(
