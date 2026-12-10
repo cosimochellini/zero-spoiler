@@ -378,6 +378,11 @@ const KL5_258 = `${AFFC_AWOIAF}32`
 const KL5_262 = `${AFFC_AWOIAF}36`
 const KL5_265 = `${AFFC_AWOIAF}39`
 const KL5_269 = `${AFFC_AWOIAF}43`
+// The Braavos cast of the fifth stage (#1868): Arya I, Arya II and Cat of
+// the Canals of A Feast for Crows, by site chapter.
+const BRAAVOS5_232 = `${AFFC_AWOIAF}6`
+const BRAAVOS5_248 = `${AFFC_AWOIAF}22`
+const BRAAVOS5_260 = `${AFFC_AWOIAF}34`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -3852,6 +3857,15 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_10,
       note: `Episode 10 (GOT110 on the Meryn page): Joffrey shows Sansa her father’s head, she answers that Robb may bring her his, and Meryn strikes her on his order. The Ice and Fire Wiki’s Meryn page: he beats Sansa on Joffrey’s orders; the reviewed pins at 10/68. ${PAST_CHAPTER_PAGES}`,
     },
+    // Braavos, the fifth stage (#1868), the show's alone.
+    '49:344': {
+      source: EPISODE_49,
+      note: 'Show: the Braavos synopsis (GOT509): Mace sent by Cersei to treat with the Iron Bank, Meryn commander of his guards stepping off the boat; at night Meryn and a few Lannister guards leaving Mace for a brothel, the madam’s girls turned down as too old, the best and most expensive among them, a very young girl accepted and another wanted the next day, the brief look at Arya shrugged off. Sons of the Harpy (GOT504) has Cersei send him with Mace. The episode page gives the escort to the Epilogue of A Dance with Dragons (site 344), which orders it (#852), as his Braavos step does.',
+    },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the Braavos synopsis (GOT510): three young girls looked over and whipped, two crying and sent away, the last punched, Arya beneath the sick girl’s face, stabbed in the eyes and chest again and again, gagged, her name revealed, Syrio recalled, called no one, the throat slit. His deceased step is 50/344; the Epilogue of A Dance with Dragons (site 344) orders it (#852).',
+    },
   },
   'boros-blount': {
     '19:34': {
@@ -4705,6 +4719,31 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Jaqen_H'ghar`,
       note: 'Jaqen H’ghar page: waiting on a cliff, Braavos and the Faceless Men offered, her refusal, the coin and “valar morghulis”, Jaqen H’ghar declared dead, the new face, “Farewell, Arya Stark” (GOT210).',
     },
+    // Braavos, the fifth stage (#1868), the show's alone.
+    '42:232': {
+      source: EPISODE_42,
+      note: 'Show: the Braavos synopsis (GOT502): the elder man at the door refusing Arya despite Jaqen’s coin and her plea, the days outside, the coin thrown away, the young thugs scattering as the man appears, the coin returned, the face peeled off to show Jaqen’s, not Jaqen H’ghar but no one, what she must become, and her entry. Arya I (site 232), which the episode adapts, orders it, as his temple step does.',
+    },
+    '43:248': {
+      source: EPISODE_43,
+      note: 'Show: the Braavos synopsis (GOT503): Jaqen assisting a supplicant at the well, brushing off Arya’s wish to learn, stopping the girl who overstepped her bounds, Arya Stark’s clothes, stolen silver and sword, the clothes and silver thrown into the lagoon, Needle hidden, and the inner chamber where she helps wash the corpses. Arya II (site 248), which the episode adapts, orders it, as his Faceless Men step does.',
+    },
+    '46:260': {
+      source: EPISODE_46,
+      note: 'Show: the Braavos synopsis (GOT506): Jaqen testing Arya as she sleeps, her story with lies slipped in, the switch at each lie and again and again on the Hound, lying to herself as well; the sick girl persuaded to drink the well water and dying in peace, the Hall of Faces, the faces of the corpses washed in the temple, not ready to be no one but ready to be someone else. Cat of the Canals (site 260), which the episode adapts for Arya, orders it, as his relationships (#1860) do.',
+    },
+    '48:260': {
+      source: EPISODE_48,
+      note: 'Show: the Braavos synopsis (GOT508): Lanna the clam-seller and her believable backstory, the harbour, the thin man refusing a man’s boat, Jaqen on the insurer who often does not pay the families when a captain dies at sea, the order to kill him and the vial of poison as a gift. Cat of the Canals (site 260), which the episode adapts for Arya, orders it, as his relationships (#1860) do.',
+    },
+    '49:336': {
+      source: EPISODE_49,
+      note: 'Show: the Braavos synopsis (GOT509): Arya abandoning the thin man to follow Ser Meryn, back at the temple empty-handed, the lie that the thin man was not hungry and ordered no oysters, the promise for tomorrow, Jaqen seeming to suspect the lie but showing nothing. The episode page lists The Ugly Little Girl of A Dance with Dragons (site 336) for Arya, which orders it (#852).',
+    },
+    '50:260': {
+      source: EPISODE_50,
+      note: 'Show: the Braavos synopsis (GOT510): Arya returning the face after killing Meryn, Jaqen and the girl saying Meryn’s life was not hers to take and a debt must be paid, the girl seizing Arya, the vial drunk by Jaqen himself, his collapse, her cry that he was her friend, his voice behind her and his face on the girl, the man on the floor no one, the faces pulled off down to her own, and her sight lost. Cat of the Canals (site 260), which the episode adapts for Arya, orders it, as his relationships (#1860) do.',
+    },
   },
   'rorge': {
     '12:79': {
@@ -5436,6 +5475,43 @@ export const GAME_OF_THRONES_SOURCES = {
     '40:chapter': {
       source: ARYA_218,
       note: 'Books only: Arya XIII (site 218), cached synopsis: the inn at the crossroads, Polliver, the Tickler and a pimply squire, the squire’s insults, the wine gulped, the news of Tyrion’s marriage, Joffrey’s death and Tyrion’s imprisonment, Gregor at Harrenhal, the refusal and the knife, the cup, the Hound drunk, the squire stabbed in the belly, the Tickler stabbed over and over with his own questions, Needle recovered from Polliver, the squire finished at the Hound’s word. That the Hound kills Polliver is the Ice and Fire Wiki’s Polliver and Sandor Clegane pages. Episode 31, which adapts the fight at the inn, orders it; then the Hound seriously wounded, a ship to the Vale, the stop to tend him, the fall from the saddle, the fevered sleep, Arya thinking of killing him, his urging her to give him mercy, her leaving him, a ship bound for Braavos and none north, too little money, the coin from Jaqen, “valar morghulis”, a cabin and passage. The town and the captain stay unnamed (#1807). Neither the synopsis nor the story says he dies. Episode 40, which adapts the parting, orders it.',
+    },
+    // Braavos, the fifth stage (#1868).
+    '42:episode': {
+      source: EPISODE_42,
+      note: 'Show: the Braavos synopsis (GOT502): the arrival with the captain, the boat to the House of Black and White, the old man refusing her despite Jaqen’s coin, the days outside reciting the names, the coin tossed into the water, the young thugs after her food and Needle scattering when the man appears, the coin returned, the face peeled off to show Jaqen’s, no one, and Arya let in. The captain stays unnamed: Ternesio Terys is the books’ record. Arya I (site 232), the chapter the episode page lists first for Arya, orders it, as her temple step does.',
+    },
+    '43:episode': {
+      source: EPISODE_43,
+      note: 'Show: the Braavos synopsis (GOT503): Arya cleaning the sanctuary, Jaqen helping a supplicant drink from the well and brushing her off, the girl striking her each time she says no one, Jaqen stepping in and naming Arya Stark’s clothes, stolen silver and sword, the clothes tied to a rock and thrown into the lagoon with the silver, Needle hidden in a seawall, and the inner chamber where she helps wash the corpses. The girl is unnamed: the waif is the books’ record. Arya II (site 248), which the episode adapts, orders it.',
+    },
+    '46:260': {
+      source: EPISODE_46,
+      note: 'Show: the Braavos synopsis (GOT506): the corpse washed, the door latched by the girl, the game of faces asked for, the girl’s story of a stepmother’s poison and her question whether Arya believed it, Jaqen’s switch at each lie, hardest on the Hound, lying to herself; the grieving father, the sick girl told a false story of a healing well, her peaceful death, and the Hall of Faces: not ready to be no one, ready to be someone else. Cat of the Canals (site 260), which the episode adapts, orders it, as her relationships (#1860) do.',
+    },
+    '48:260': {
+      source: EPISODE_48,
+      note: 'Show: the Braavos synopsis (GOT508): Arya as Lanna the clam-seller with an elaborate backstory, sent to the harbour, the thin man refusing to insure a man’s boat, Jaqen on the insurer who often does not pay the families of captains lost at sea, the order to kill him, the vial of poison as a gift, the girl of the temple sceptical. Cat of the Canals (site 260), which the episode adapts, orders it, as her relationships (#1860) do; her step for the new name is 48/248.',
+    },
+    '49:336': {
+      source: EPISODE_49,
+      note: 'Show: the Braavos synopsis (GOT509): Lanna’s cart and the poisoned oysters for the thin man, Mace and Ser Meryn stepping off the boat, Meryn one of the names on her list, the mission abandoned, Meryn followed to a brothel at night, the doorman Brusco and a regular customer letting her in, the shutters, the girls turned down as too old, a very young girl accepted; then the lie to Jaqen that the thin man did not want oysters, and the promise for tomorrow. The episode page lists The Ugly Little Girl of A Dance with Dragons (site 336) for Arya, which orders it (#852).',
+    },
+    '50:episode': {
+      source: EPISODE_50,
+      note: 'Show: the Braavos synopsis (GOT510): Meryn whipping three girls in the brothel, two sent away, the last punched, Arya wearing Ghita’s face, the stabbing, Syrio recalled, the throat cut; the face returned at the temple, Jaqen and the girl saying Meryn’s life was not hers to take and a debt must be paid, Jaqen drinking the poison and falling, Jaqen’s face on the girl, the faces pulled from the body down to her own, and her sight lost. The sick girl stays unnamed, as she is in the episode 46 story. Cat of the Canals (site 260), which the episode adapts, orders it, as her blind step does.',
+    },
+    '42:chapter': {
+      source: BRAAVOS5_232,
+      note: 'Books only: Arya I (site 232), cached synopsis: the wish that Captain Ternesio Terys sail for the Wall, Syrio and perhaps Jaqen from Braavos, the sailors and the captain trying to make her learn their names, the Titan, the captain’s elder son rowing her ashore before customs, the House of Black and White dark with statues and the dead or dying, the robed man with a kind voice asking her name until she admits it, no fear of death, the decaying face seen through, and his question whether she is hungry. Episode 42 adapts the chapter.',
+    },
+    '43:chapter': {
+      source: BRAAVOS5_248,
+      note: 'Books only: Arya II (site 248), cached synopsis: the daily question and no one, the lie, the chores and the people who come to light candles, die or speak with the priest, the names she whispers, the god who decides who dies, her things given up but Needle hidden under a stone, Arya made a novice with the waif teaching her languages and lies, Jaqen’s name unknown to the priest and years of prayer, sacrifice and study, then sent to a fishmonger to learn Braavosi, the name Cat. The fishmonger stays unnamed until his gate (49 / 260). Episode 43 adapts the chapter.',
+    },
+    '50:chapter': {
+      source: BRAAVOS5_260,
+      note: 'Books only: Cat of the Canals (site 260), cached synopsis: clams sold by day, a bed with Brusco’s daughters by night, three new things each time, three days at each black moon at the temple, Dareon met after the Happy Port and her anger at his broken vows, the coin and a pair of new boots for Brusco, the waif’s poisons, Dareon dead with his throat slit, Arya of House Stark, the warm milk from the waif and her blindness in the morning. Episode 50, which adapts the chapter and comes after Brusco’s gate (49), orders it, as her blind step does.',
     },
   },
   'jory-cassel': {
@@ -9504,6 +9580,33 @@ export const GAME_OF_THRONES_SOURCES = {
     '47:269': {
       source: KL5_269,
       note: 'Books only: Cersei X (site 269), cached synopsis: Margaery and her cousins imprisoned at the Great Sept; Qyburn tells the imprisoned Cersei that he delivered the Blue Bard to the High Septon and that, despite the Faith’s torture, the singer is still singing the song they taught him, and that Margaery will be tried by the same court as Cersei. Episode 47 adapts the chapter.',
+    },
+  },
+  // Braavos (#1868).
+  'waif': {
+    '43:248': {
+      source: BRAAVOS5_248,
+      note: 'Books only, her gate: Arya II (site 248), cached synopsis: Arya a novice, she and the waif teaching each other their languages, the waif teaching her to read a lie on a face, the girl well over thirty, having taken poisons as part of her sacrifice to become Faceless. The old priest is the record’s log (A Wiki of Ice and Fire, Waif). Episode 43 adapts the chapter and orders it.',
+    },
+    '50:260': {
+      source: BRAAVOS5_260,
+      note: 'Books only: Cat of the Canals (site 260), cached synopsis: the waif teaching Arya certain poisons, her story of the eldest child of an ancient house, the stepmother with a true daughter who tried to poison her, the father’s two-thirds of his wealth given to the House of Black and White, the stepmother dead, part of the tale a lie, the kindly man’s visit and the warm milk the waif brings, Arya blind in the morning. Episode 50 orders it, as Arya’s story does.',
+    },
+  },
+  'ternesio-terys': {
+    '42:232': {
+      source: BRAAVOS5_232,
+      note: 'Books only, his gate: Arya I (site 232), cached synopsis: Arya wished Captain Ternesio Terys to sail for the Wall, the sailors and even the captain trying to make her learn their names, many afraid of her, the younger son on Braavos and the Titan that guards its port, the elder son rowing her ashore before customs and leaving her at the quay before the House of Black and White. Episode 42 adapts the chapter and orders it.',
+    },
+  },
+  'brusco': {
+    '49:260': {
+      source: BRAAVOS5_260,
+      note: 'Books only, his gate: Cat of the Canals (site 260), cached synopsis: Arya as Cat selling clams by day, sleeping in a bed with Brusco’s daughters by night, three days at each black moon at the House of Black and White, and the coin from his mollusks and a pair of new boots handed to Brusco as the black moon begins. Episode 49, his gate in the show, orders it; the record is unanchored.',
+    },
+    '49:336': {
+      source: EPISODE_49,
+      note: 'Show, his gate: the Braavos synopsis (GOT509): Meryn and a few Lannister guards at a brothel at night, Arya selling oysters and clams from a basket, the bouncer Brusco not wanting her in, the prostitute Lhara, a regular customer, telling him to let her stay as oysters are held an aphrodisiac, a few sold, the back chambers and the shutters, the madam shooing her out. Lhara stays unnamed: no spoken naming is confirmed. The episode page lists The Ugly Little Girl of A Dance with Dragons (site 336) for Arya, which orders it (#852).',
     },
   },
 }
