@@ -1382,6 +1382,87 @@ export const season2Chronicles = {
         en: 'Margaery weds King [[joffrey-baratheon|Joffrey]] in the Great Sept of Baelor, and that night sits at his side at the wedding feast. Joffrey mocks his uncle [[tyrion-lannister|Tyrion]] with two dwarf jousters, pours wine over his head and makes him his cupbearer. After the pigeon pie, Joffrey calls for more wine, then begins to cough and claw at his throat. Margaery and her grandmother [[olenna-tyrell|Olenna]] cry out for help, but the Kingsguard can do nothing, and the king dies.',
       },
     ),
+    // King’s Landing, the fifth stage (#1866).
+    onScreen(
+      [43, 238],
+      { it: 'La nuova regina', en: 'The new queen' },
+      {
+        it: 'Mentre [[cersei-lannister|Cersei]] passa diretta al Grande Tempio di Baelor, la folla acclama Margaery e ignora Cersei. Nel tempio Margaery sposa [[tommen-baratheon|Tommen]]. Quella notte consumano il matrimonio. Quando Tommen dice che la madre sembra infelice ad Approdo del Re, Margaery gli fa credere che finché Cersei resterà, Cersei continuerà a trattarlo come un bambino. Il mattino dopo Tommen suggerisce a Cersei di tornare a Castel Granito. Cersei intuisce chi c’è dietro e va negli appartamenti di Margaery, che si sta vantando della notte faticosa passata con il re. Margaery accoglie Cersei con dolcezza e le fa capire chi è la regina adesso.',
+        en: 'As [[cersei-lannister|Cersei]] passes on her way to the Great Sept, the crowds cheer Margaery and ignore Cersei. In the sept Margaery marries [[tommen-baratheon|Tommen]]. That night they consummate the marriage. When Tommen says his mother seems unhappy in King’s Landing, Margaery leads him to believe that while Cersei stays, Cersei will keep treating him like a child. The next morning Tommen suggests to Cersei that she go back to Casterly Rock. Cersei guesses who is behind it and comes to Margaery’s rooms, where Margaery is boasting of her tiring night with the king. Margaery greets Cersei sweetly and lets her feel who is queen now.',
+      },
+    ),
+    onScreen(
+      [44, 258],
+      { it: 'Lacrime per Loras', en: 'Tears for Loras' },
+      {
+        it: 'Il Credo Militante porta via il fratello [[loras-tyrell|Loras]]. Margaery è furiosa con [[tommen-baratheon|Tommen]] perché lo ha permesso, poi piange davanti a lui per quanto soffre, per commuoverlo. Tommen va al Grande Tempio di Baelor a far liberare Loras, ma torna indietro senza spargere sangue davanti agli uomini della Fede che gli sbarrano la strada. Margaery è ancora più delusa da quanto poco ha fatto il re. Se ne va, dicendo che riporterà nella capitale la nonna [[olenna-tyrell|Olenna]] perché se ne occupi lei.',
+        en: 'The Faith Militant drag her brother [[loras-tyrell|Loras]] away. Margaery is furious with [[tommen-baratheon|Tommen]] for letting it happen, then weeps to him about how hurt she is, to move him. Tommen goes to the Great Sept to have Loras freed, but turns back without bloodshed before the men of the Faith who bar his way. Margaery is even more upset at how little the king has done. She leaves, saying she will bring her grandmother [[olenna-tyrell|Olenna]] back to the capital to deal with it.',
+      },
+    ),
+    onScreen(
+      [46, 269],
+      { it: 'Falsa testimonianza', en: 'False witness' },
+      {
+        it: 'All’udienza della Fede sulle accuse contro il fratello [[loras-tyrell|Loras]], Margaery dice all’[[high-sparrow|Alto Passero]] di non saperne nulla. Poi Olyvar, l’amante di Loras, testimonia contro Loras, e aggiunge che una volta Margaery entrò mentre i due erano insieme e non sembrò sorpresa. L’Alto Passero fa arrestare Loras in vista dell’inchiesta, e fa arrestare anche Margaery, per aver testimoniato il falso davanti agli dèi. Mentre la trascinano via, Margaery chiama [[tommen-baratheon|Tommen]], che resta immobile.',
+        en: 'At the Faith’s hearing on the charges against her brother [[loras-tyrell|Loras]], Margaery tells the [[high-sparrow|High Sparrow]] that she knows nothing of them. Then Olyvar, Loras’s lover, testifies against Loras, and adds that Margaery once walked in on the two of them and did not seem surprised. The High Sparrow orders Loras held for the inquest, and has Margaery arrested too, for bearing false witness before the gods. As they drag her away, Margaery cries out for [[tommen-baratheon|Tommen]], who does not move.',
+      },
+    ),
+    onScreen(
+      [47, 269],
+      { it: 'Lo stufato', en: 'The stew' },
+      {
+        it: 'Nella sua cella nel Grande Tempio di Baelor, Margaery rifiuta il cibo che le porta [[cersei-lannister|Cersei]]. Margaery dice di sapere che è stata Cersei a far rinchiudere lei e il fratello [[loras-tyrell|Loras]], e si fa beffe delle bugie maldestre di Cersei: Cersei sa mentire e tramare, dice Margaery, ma non sa fingere innocenza e onestà, e Margaery sospetta che sia per questo che [[tommen-baratheon|Tommen]] ama Margaery ed era pronto a rimandare la madre a Castel Granito. Cersei risponde che il processo comincerà presto, e che il figlio ha bisogno della madre più che mai. Margaery le getta addosso lo stufato e le urla di andarsene.',
+        en: 'In her cell in the Great Sept, Margaery refuses the food [[cersei-lannister|Cersei]] brings her. Margaery says she knows Cersei had her and her brother [[loras-tyrell|Loras]] locked up, and mocks Cersei’s clumsy lies: Cersei can lie and scheme, Margaery says, but cannot fake innocence and decency, and Margaery suspects that is why [[tommen-baratheon|Tommen]] loves Margaery and was willing to send his mother back to Casterly Rock. Cersei answers that the trial will begin soon, and that her son needs his mother more than ever. Margaery throws the stew at Cersei and shouts at her to get out.',
+      },
+    ),
+    inBooks(
+      [43, 238],
+      { it: 'Nozze modeste', en: 'A modest wedding' },
+      {
+        it: 'Margaery sposa [[tommen-baratheon|Tommen]] in nozze modeste rispetto a quelle del fratello di lui. I Tyrell hanno insistito perché gli sposi dividano il letto, e [[cersei-lannister|Cersei]] lo ha concesso solo per la prima notte. Al banchetto Cersei beve molto e si chiede se Margaery sia davvero vergine, e se sia Margaery la regina più giovane che, secondo una strega, un giorno avrebbe gettato giù Cersei. [[taena-merryweather|Taena Merryweather]] dice a Cersei che una delle ancelle di Cersei spia per le cugine di Margaery.',
+        en: 'Margaery marries [[tommen-baratheon|Tommen]] in a wedding far more modest than his brother’s. At the Tyrells’ insistence the newlyweds are to share a bed, and [[cersei-lannister|Cersei]] has allowed it for the wedding night only. At the feast Cersei drinks heavily and wonders whether Margaery is truly a maiden, and whether Margaery is the younger queen a witch once foretold would cast Cersei down. [[taena-merryweather|Taena Merryweather]] tells Cersei that one of Cersei’s maids spies for Margaery’s cousins.',
+      },
+    ),
+    inBooks(
+      [43, 250],
+      { it: 'I tornei di Robert', en: 'Robert’s tourneys' },
+      {
+        it: 'Dietro la nuova pretesa di [[tommen-baratheon|Tommen]] di sedere sul Trono di Spade e di partecipare al concilio c’è Margaery, come capisce [[cersei-lannister|Cersei]]. È di Margaery anche l’idea di far cavalcare Tommen contro la quintana. Mentre la corte lo applaude, Cersei dice al figlio che un giorno dominerà le giostre come il padre di Tommen. Margaery coglie la svista e chiede quali tornei abbia vinto re [[robert-baratheon|Robert]], e Cersei risponde ricordando le imprese di Robert al Tridente. Quella notte Cersei trova tre gattini nel letto di Tommen, un dono di Margaery.',
+        en: 'Margaery is behind [[tommen-baratheon|Tommen]]’s new demand to sit the Iron Throne and attend the council, as [[cersei-lannister|Cersei]] sees. It is Margaery’s idea, too, that Tommen ride at the quintain. While the court cheers him, Cersei tells her son that one day he will rule the lists as his father did. Margaery catches the slip and asks which tourneys King [[robert-baratheon|Robert]] won, and Cersei answers with his deeds at the Trident. That night Cersei finds three kittens in Tommen’s bed, a gift from Margaery.',
+      },
+    ),
+    inBooks(
+      [44, 254],
+      { it: 'Il peso del regno', en: 'The burden of rule' },
+      {
+        it: 'Di ritorno da una cavalcata e da un picnic, Margaery e il suo seguito incontrano la lettiga di [[cersei-lannister|Cersei]], che rientra dal Grande Tempio di Baelor. Margaery dice a Cersei che Cersei dovrebbe condividere una parte del peso del governo del regno. Cersei ride di lei, tanto più quando Margaery dice che nelle sue cavalcate è sempre ben protetta dal fratello [[loras-tyrell|Loras]].',
+        en: 'Coming back from a ride and a picnic, Margaery and her party meet the litter of [[cersei-lannister|Cersei]], who is returning from the Great Sept. Margaery tells Cersei that Cersei should share some of the burden of ruling the realm. Cersei laughs at her, all the more when Margaery says that on her rides she is always well protected by her brother [[loras-tyrell|Loras]].',
+      },
+    ),
+    inBooks(
+      [44, 258],
+      { it: 'Le Isole Scudo', en: 'The Shields' },
+      {
+        it: 'Gli uomini di ferro hanno preso le Isole Scudo, e Margaery dice con rabbia a [[cersei-lannister|Cersei]] e al concilio che il Trono di Spade deve rispondere subito. Cersei, irritata dal suo tono, risponde che tocca ad Alto Giardino riprendersi quegli scogli. Il fratello di Margaery, [[loras-tyrell|Loras]], chiede la flotta di lord Redwyne, che assedia Roccia del Drago, e Cersei rifiuta. Allora Loras chiede di prendere lui stesso Roccia del Drago entro due settimane, e Cersei, compiaciuta, glielo concede.',
+        en: 'The ironborn have taken the Shields, and Margaery angrily tells [[cersei-lannister|Cersei]] and the council that the Iron Throne must answer at once. Cersei, stung by her tone, says it falls to Highgarden to win back those rocks. Margaery’s brother [[loras-tyrell|Loras]] asks for Lord Redwyne’s fleet, now besieging Dragonstone, and Cersei refuses. Loras then asks leave to take Dragonstone himself within a fortnight, and Cersei, pleased, grants it.',
+      },
+    ),
+    inBooks(
+      [44, 262],
+      { it: 'Notizie da Roccia del Drago', en: 'Word from Dragonstone' },
+      {
+        it: 'Roccia del Drago è caduta, e [[cersei-lannister|Cersei]] porta di persona la notizia a Margaery: durante l’assalto il fratello di Margaery, [[loras-tyrell|Loras]], è stato colpito dall’olio bollente versato dalle mura, e sta morendo. Cersei descrive a Margaery la sorte di Loras. Margaery, sconvolta, ordina a Cersei di uscire dai suoi appartamenti. Margaery continua a spingere [[tommen-baratheon|Tommen]] a partecipare alle udienze di corte, come il re racconta alla madre a cena.',
+        en: 'Dragonstone has fallen, and [[cersei-lannister|Cersei]] brings the news to Margaery herself: during the assault Margaery’s brother [[loras-tyrell|Loras]] had boiling oil poured on him from the walls, and he lies dying. Cersei describes Loras’s fate to Margaery. Margaery, appalled, orders Cersei out of her rooms. Margaery keeps urging [[tommen-baratheon|Tommen]] to attend court, as the king tells his mother at dinner.',
+      },
+    ),
+    inBooks(
+      [47, 269],
+      { it: 'Un campione per Margaery', en: 'A champion for Margaery' },
+      {
+        it: 'La Fede imprigiona Margaery e le sue cugine nel Grande Tempio di Baelor per adulterio e alto tradimento. Una septa riferisce alla corte che Margaery non è vergine, e [[pycelle|Pycelle]] ammette di averle preparato il tè della luna. In cella Margaery viene spogliata e ogni ora le chiedono di confessare. Quando [[cersei-lannister|Cersei]] va da lei e le promette un cavaliere della Guardia reale come campione, Margaery pretende il fratello [[garlan-tyrell|Garlan]] al posto di [[loras-tyrell|Loras]], che è ferito. Capite le intenzioni di Cersei, Margaery le dà della vile intrigante e le dice di andarsene.',
+        en: 'The Faith imprisons Margaery and her cousins in the Great Sept for adultery and high treason. A septa tells the court that Margaery is no maiden, and [[pycelle|Pycelle]] admits he has mixed moon tea for her. In her cell Margaery is stripped and asked every hour to confess. When [[cersei-lannister|Cersei]] comes and promises her a knight of the Kingsguard as champion, Margaery demands her brother [[garlan-tyrell|Garlan]] in place of the wounded [[loras-tyrell|Loras]]. Seeing through Cersei, Margaery calls her a vile schemer and tells her to leave.',
+      },
+    ),
   ],
   'mace-tyrell': [
     inBooks(
@@ -1418,6 +1499,31 @@ export const season2Chronicles = {
       {
         it: 'Mace siede con [[tywin-lannister|Tywin]] e [[oberyn-martell|Oberyn Martell]] come uno dei tre giudici al processo a [[tyrion-lannister|Tyrion]] per l’omicidio del re. Quando Tyrion chiede un processo per combattimento e la regina insiste perché gli sia concesso, Mace chiede a Tyrion chi sarà il suo campione. Con sgomento della corte, Tyrion nomina Oberyn, un altro dei giudici, e Tywin, adirato, accoglie la richiesta.',
         en: 'Mace sits with [[tywin-lannister|Tywin]] and [[oberyn-martell|Oberyn Martell]] as one of the three judges at [[tyrion-lannister|Tyrion]]’s trial for the king’s murder. When Tyrion demands a trial by battle and the queen insists that it be granted, Mace asks Tyrion who his champion is. To the court’s consternation, Tyrion names Oberyn, another of the judges, and Tywin, angry, grants the request.',
+      },
+    ),
+    // King’s Landing, the fifth stage (#1866).
+    onScreen(
+      [42, 243],
+      { it: 'Maestro del conio', en: 'Master of coin' },
+      {
+        it: 'Al concilio ristretto [[cersei-lannister|Cersei]] annuncia che re [[tommen-baratheon|Tommen]] ha nominato Mace maestro del conio, oltre che maestro delle navi. Mace si pavoneggia per i nuovi incarichi. Nella stessa seduta [[qyburn|Qyburn]] diventa maestro dei sussurri, tra l’indignazione di [[pycelle|Pycelle]], e [[kevan-lannister|Kevan Lannister]] rifiuta la carica di maestro della guerra e se ne va: Kevan aspetterà gli ordini del re in persona a Castel Granito.',
+        en: 'At the small council [[cersei-lannister|Cersei]] announces that King [[tommen-baratheon|Tommen]] has made Mace master of coin, on top of his duties as master of ships. Mace preens at his new responsibilities. The same council sees [[qyburn|Qyburn]] named master of whisperers, to [[pycelle|Pycelle]]’s outrage, and [[kevan-lannister|Kevan Lannister]] refuse the post of master of war and walk out: Kevan will wait for the king’s own orders at Casterly Rock.',
+      },
+    ),
+    onScreen(
+      [44, 344],
+      { it: 'Un inviato a Braavos', en: 'An envoy to Braavos' },
+      {
+        it: 'Al concilio ristretto Mace porta cattive notizie: la Banca di Ferro di Braavos ha cominciato a reclamare un decimo del debito della corona, e la corona può pagarne solo la metà. Mace offre l’oro dei Tyrell per coprirlo, ma [[cersei-lannister|Cersei]] non vuole dare ai Tyrell altro potere sulla corona. Manda invece Mace a Braavos, a trattare per avere più tempo. Mace lo prende come un grande onore, senza capire che Cersei lo sta allontanando dalla capitale, e ser [[meryn-trant|Meryn Trant]] della Guardia reale parte con lui come scorta.',
+        en: 'At the small council Mace brings bad news: the Iron Bank of Braavos has begun to call in a tenth of the crown’s debt, and the crown can pay only half. Mace offers Tyrell gold to cover it, but [[cersei-lannister|Cersei]] will not give the Tyrells more power over the crown. She sends Mace to Braavos instead, to bargain for time. Mace takes it as a high honour, unaware that Cersei is getting him out of the capital, and Ser [[meryn-trant|Meryn Trant]] of the Kingsguard goes with him as his guard.',
+      },
+    ),
+    inBooks(
+      [41, 233],
+      { it: 'Una carica per Garth', en: 'A post for Garth' },
+      {
+        it: 'Alla veglia di [[tywin-lannister|lord Tywin]] nel Grande Tempio di Baelor, Mace dice a [[cersei-lannister|Cersei]] che lo zio Garth sta arrivando per assumere la carica di maestro del conio, come voleva Tywin. Cersei, che non vuole altri Tyrell nel concilio ristretto, risponde che la carica l’ha già accettata [[gyles-rosby|Gyles Rosby]]. Mace e la madre, [[olenna-tyrell|lady Olenna]], ne sono irritati. Più tardi lo zio di Cersei, [[kevan-lannister|Kevan]], la rimprovera per aver ridicolizzato Mace davanti a mezza corte.',
+        en: 'At the wake for [[tywin-lannister|Lord Tywin]] in the Great Sept, Mace tells [[cersei-lannister|Cersei]] that his uncle Garth is on his way to take up the duties of master of coin, as Tywin wished. Cersei, who wants no more Tyrells on the small council, answers that [[gyles-rosby|Gyles Rosby]] has already accepted the post. Mace and his mother, [[olenna-tyrell|Lady Olenna]], are upset. Later Cersei’s uncle [[kevan-lannister|Kevan]] rebukes her for making Mace look a fool in front of half the court.',
       },
     ),
   ],
@@ -1886,6 +1992,31 @@ export const season2Chronicles = {
       {
         it: 'Alla cerimonia che premia i vincitori delle Acque Nere, ser Osmund è uno dei tre cavalieri della Guardia reale che, con [[balon-swann|ser Balon Swann]] e [[meryn-trant|ser Meryn Trant]], creano più di seicento nuovi cavalieri. Lo stesso giorno [[loras-tyrell|ser Loras Tyrell]] entra nella Guardia reale, e [[joffrey-baratheon|Joffrey]] sposerà [[margaery-tyrell|Margaery Tyrell]] invece di Sansa.',
         en: 'At the court that rewards the victors of the Blackwater, Ser Osmund is one of the three knights of the Kingsguard, with [[balon-swann|Ser Balon Swann]] and [[meryn-trant|Ser Meryn Trant]], who make more than six hundred new knights. The same day [[loras-tyrell|Ser Loras Tyrell]] is named to the Kingsguard, and [[joffrey-baratheon|Joffrey]] is to wed [[margaery-tyrell|Margaery Tyrell]] instead of Sansa.',
+      },
+    ),
+    // King’s Landing, the fifth stage (#1866).
+    inBooks(
+      [41, 229],
+      { it: 'La notte della latrina', en: 'The night of the privy' },
+      {
+        it: 'Ser Osmund è tra i cavalieri che svegliano [[cersei-lannister|Cersei]] con la notizia che il padre, [[tywin-lannister|lord Tywin]], è stato assassinato. Le dice che le guardie erano al loro posto, ma che dietro un focolare della Torre del Primo Cavaliere è stato trovato un passaggio segreto, e che [[jaime-lannister|Jaime]] vi è entrato a perlustrarlo. Osmund accompagna Cersei alla torre. Lì lei ordina a Osmund e ai suoi due fratelli di far sparire la ragazza morta trovata nel letto di lord Tywin, [[shae|Shae]], perché nessuno ne senta mai parlare.',
+        en: 'Ser Osmund is among the knights who wake [[cersei-lannister|Cersei]] with the news that her father [[tywin-lannister|Lord Tywin]] has been murdered. He tells Cersei that the guards were at their posts, but that a secret passage has been found behind a hearth in the Tower of the Hand, and that [[jaime-lannister|Jaime]] has gone in to search it. Osmund escorts Cersei to the tower. There she orders Osmund and his two brothers to get rid of the dead girl found in Lord Tywin’s bed, [[shae|Shae]], so that no one ever hears of her.',
+      },
+    ),
+    inBooks(
+      [41, 234],
+      { it: 'I due carcerieri', en: 'The two gaolers' },
+      {
+        it: 'Su ordine di [[cersei-lannister|Cersei]], ser Osmund e ser [[boros-blount|Boros Blount]] hanno ucciso i due carcerieri che dormivano durante la fuga di [[tyrion-lannister|Tyrion]]. [[jaime-lannister|Jaime]], lord comandante della Guardia reale, rimprovera i due cavalieri. Avverte Osmund e Boros di non uccidere mai più nessuno su ordine di Cersei senza prima chiederlo a Jaime.',
+        en: 'On [[cersei-lannister|Cersei]]’s orders, Ser Osmund and Ser [[boros-blount|Boros Blount]] have killed the two gaolers who slept through [[tyrion-lannister|Tyrion]]’s escape. [[jaime-lannister|Jaime]], the Lord Commander of the Kingsguard, rebukes the two knights for it. He warns Osmund and Boros never again to kill anyone on Cersei’s orders without asking Jaime first.',
+      },
+    ),
+    inBooks(
+      [42, 253],
+      { it: 'Al comando della Guardia reale', en: 'Command of the Kingsguard' },
+      {
+        it: '[[cersei-lannister|Cersei]] manda [[jaime-lannister|Jaime]], Lord Comandante della Guardia reale, lontano da Approdo del Re a porre fine all’assedio di Delta delle Acque. Jaime sostiene che il suo posto è accanto al re, ma Cersei risponde che le serve nelle Terre dei Fiumi. Mentre Jaime sarà via, dice, il comando della Guardia reale andrà a ser Osmund. A Jaime l’idea non piace, ma parte, portando con sé ser [[ilyn-payne|Ilyn Payne]] e ser [[addam-marbrand|Addam Marbrand]], e Osmund resta alla guida della guardia del re.',
+        en: '[[cersei-lannister|Cersei]] sends [[jaime-lannister|Jaime]], Lord Commander of the Kingsguard, away from King’s Landing to end the siege of Riverrun. Jaime argues that his place is beside the king, but Cersei answers that she needs him in the riverlands. While Jaime is away, she says, Ser Osmund will command the Kingsguard. Jaime dislikes the idea, but he rides out, taking Ser [[ilyn-payne|Ilyn Payne]] and Ser [[addam-marbrand|Addam Marbrand]] with him, and Osmund stays behind at the head of the king’s guard.',
       },
     ),
   ],

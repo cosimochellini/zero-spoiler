@@ -1,6 +1,7 @@
 import type { PlaceDossier } from '~/data/types'
 
 import type { ThronesSaga, ThronesVocabulary } from './saga'
+import { season5Chronicles } from './season-5.chronicle'
 import { season5Relationships } from './season-5.relationships'
 
 /**
@@ -45,6 +46,7 @@ export const season5: ThronesSaga = {
     // Sparrow).
     'high-sparrow': {
       relationships: season5Relationships['high-sparrow'],
+      chronicle: season5Chronicles['high-sparrow'],
       role: [
         // The sparrows' leader at both gates: "High Sparrow" (episode 43),
         // before he is High Septon, and Cersei VIII (262), where the
@@ -83,6 +85,7 @@ export const season5: ThronesSaga = {
     // killing Jon Snow at the Wall (A Wiki of Ice and Fire, Chapter 17).
     'osney-kettleblack': {
       relationships: season5Relationships['osney-kettleblack'],
+      chronicle: season5Chronicles['osney-kettleblack'],
       role: {
         it: 'Cavaliere al servizio della regina',
         en: 'Knight in the queen’s service',
@@ -115,6 +118,7 @@ export const season5: ThronesSaga = {
     // seats him on her small council as grand admiral (Chapter 17).
     'aurane-waters': {
       relationships: season5Relationships['aurane-waters'],
+      chronicle: season5Chronicles['aurane-waters'],
       role: [
         {
           episode: 42,
@@ -164,6 +168,7 @@ export const season5: ThronesSaga = {
     // Ice and Fire, Chapter 17).
     'orton-merryweather': {
       relationships: season5Relationships['orton-merryweather'],
+      chronicle: season5Chronicles['orton-merryweather'],
       role: [
         {
           episode: 42,
@@ -212,6 +217,7 @@ export const season5: ThronesSaga = {
     // Chapter 17).
     'harys-swyft': {
       relationships: season5Relationships['harys-swyft'],
+      chronicle: season5Chronicles['harys-swyft'],
       role: [
         {
           episode: 42,
@@ -262,6 +268,7 @@ export const season5: ThronesSaga = {
     // names Gyles in both sentences, so neither reads as Mace.
     'gyles-rosby': {
       relationships: season5Relationships['gyles-rosby'],
+      chronicle: season5Chronicles['gyles-rosby'],
       role: { it: 'Maestro del conio', en: 'Master of coin' },
       log: {
         it: 'È un vecchio lord malato. Ai funerali di lord Tywin la regina Cersei dice a Mace Tyrell che lord Gyles ha già accettato il posto di maestro del conio, prima ancora di aver offerto il posto a Gyles. Sulla via del ritorno alla Fortezza Rossa la regina offre il posto a Gyles, e Gyles accetta.',
@@ -289,6 +296,7 @@ export const season5: ThronesSaga = {
     // funeral, but its synopsis only narrates her (owner check).
     'falyse-stokeworth': {
       relationships: season5Relationships['falyse-stokeworth'],
+      chronicle: season5Chronicles['falyse-stokeworth'],
       role: {
         it: 'Figlia maggiore di lady Tanda Stokeworth',
         en: 'Elder daughter of Lady Tanda Stokeworth',
@@ -319,6 +327,7 @@ export const season5: ThronesSaga = {
     // Fire, Chapter 24; Lollys Stokeworth, for Bronn's marriage).
     'balman-byrch': {
       relationships: season5Relationships['balman-byrch'],
+      chronicle: season5Chronicles['balman-byrch'],
       role: { it: 'Cavaliere', en: 'Knight' },
       log: {
         it: 'È il marito di Falyse Stokeworth. Cena con la moglie dalla regina Cersei. La regina lascia capire di temere che Bronn, marito della sorella di Falyse, nasconda Tyrion o raduni spade per Tyrion. Balman dice a Cersei di non preoccuparsi: a Bronn penserà Balman stesso.',
@@ -345,6 +354,7 @@ export const season5: ThronesSaga = {
     // Chapter 39). He opens a prisoner, taken at his gate.
     'blue-bard': {
       relationships: season5Relationships['blue-bard'],
+      chronicle: season5Chronicles['blue-bard'],
       role: { it: 'Cantore', en: 'Singer' },
       log: {
         it: 'Suona per la regina Margaery e le sue dame, che lo preferiscono agli altri cantori. La regina Cersei lo fa venire a cena e lo accusa di essere andato a letto con Margaery. Lui nega, finché Qyburn, nelle celle nere, non lo costringe a dire quello che Cersei vuole.',
