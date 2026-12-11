@@ -3387,6 +3387,11 @@ export const season1: ThronesSaga = {
         // Petyr's ship, "Breaker of Chains" (episode 33) and Sansa V
         // (chapter 205).
         { episode: 33, chapter: 205, value: 'alive' },
+        // Stage 5 (#1870), show only: locked in her bedchamber since the
+        // wedding, "The Gift" (episode 47), ordered at A Ghost in
+        // Winterfell (318) like her story there. Where the leap of episode
+        // 50 lands her is left to stage 6.
+        { episode: 47, chapter: 318, source: 'episode', value: 'captured' },
       ],
       affiliation: [
         {

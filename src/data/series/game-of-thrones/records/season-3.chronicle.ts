@@ -1277,8 +1277,8 @@ export const season3Chronicles = {
       [46, 309],
       { it: 'Il bagno', en: 'The bath' },
       {
-        it: 'Myranda si offre di aiutare [[sansa-stark|Sansa]] a fare il bagno, perché Sansa sia presentabile per [[ramsay-snow|Ramsay]] alle nozze. Mentre le lava la schiena, Myranda le parla di altre tre ragazze con cui Ramsay è stato, e di come se la sia presa con loro quando lo hanno annoiato. Sansa capisce dove vuole arrivare e le chiede da quanto tempo ami Ramsay. Poi Sansa le ricorda di essere una Stark di Grande Inverno, che non si lascia intimidire, e la manda via per finire il bagno da sola.',
-        en: 'Myranda offers to help [[sansa-stark|Sansa]] bathe, so that Sansa will be presentable to [[ramsay-snow|Ramsay]] at the wedding. As she washes Sansa’s back, Myranda tells her of three other girls Ramsay has been with, and how he turned on them once they bored him. Sansa sees what Myranda is after and asks how long she has loved Ramsay. Then Sansa says that she is a Stark of Winterfell, who will not be intimidated, and sends Myranda away to finish the bath alone.',
+        it: 'Myranda si offre di aiutare [[sansa-stark|Sansa]] a fare il bagno, perché Sansa sia presentabile per [[ramsay-snow|Ramsay]] alle nozze. Mentre le lava la schiena, Myranda le parla di altre tre ragazze con cui Ramsay è stato, e di come se la sia presa con loro quando lo hanno annoiato. Sansa capisce dove vuole arrivare e le chiede da quanto tempo Myranda ami Ramsay. Poi Sansa le ricorda di essere una Stark di Grande Inverno, che non si lascia intimidire, e la manda via per finire il bagno da sola.',
+        en: 'Myranda offers to help [[sansa-stark|Sansa]] bathe, so that Sansa will be presentable to [[ramsay-snow|Ramsay]] at the wedding. As she washes Sansa’s back, Myranda tells her of three other girls Ramsay has been with, and how he turned on them once they bored him. Sansa sees what Myranda is after and asks how long Myranda has loved Ramsay. Then Sansa says that she is a Stark of Winterfell, who will not be intimidated, and sends Myranda away to finish the bath alone.',
       },
     ),
     onScreen(

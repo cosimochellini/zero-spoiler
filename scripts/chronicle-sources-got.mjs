@@ -8404,6 +8404,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_49,
       note: 'Show: the North synopsis (GOT509): Ramsay and twenty men raiding the camp at night, the tents in flames, the food and heavy siege weapons burned, hundreds of horses dead, and Davos’s report that they can neither march back to Castle Black nor advance on Winterfell, cannot storm the castle without siege weapons, and that the Boltons know the terrain better. The Sacrifice (site 334), which the episode page lists, orders it.',
     },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the North synopsis (GOT510): Stannis’s depleted army preparing a siege, the mounted Bolton army easily defeating Stannis’s tired and unhorsed men, Ramsay finishing off the few remaining Baratheon soldiers and heading back to Winterfell, and Sansa and Theon with nowhere to go as Ramsay returns from the battle. Ordered at 344 with Stannis’s rout there, matching his death step.',
+    },
   },
   'big-walder-frey': {
     '13:90': {

@@ -850,7 +850,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 48,
     chapter: 323,
-    title: 'Two farm boys',
+    title: 'Confronting Reek',
   },
   {
     id: 'sansa-stark',
@@ -1102,7 +1102,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 45,
     chapter: 309,
-    title: 'A trueborn brother',
+    title: 'A family dinner',
   },
   {
     id: 'ramsay-snow',
@@ -1131,6 +1131,13 @@ const STORIES: Row[] = [
     episode: 49,
     chapter: 334,
     title: 'Fire in the camp',
+  },
+  {
+    id: 'ramsay-snow',
+    medium: 'show',
+    episode: 50,
+    chapter: 344,
+    title: 'Outside the walls',
   },
   {
     id: 'brienne-of-tarth',
@@ -1242,7 +1249,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 45,
     chapter: 309,
-    title: 'A boy on the way',
+    title: 'Dinner at Winterfell',
   },
   {
     id: 'lothor-brune',
