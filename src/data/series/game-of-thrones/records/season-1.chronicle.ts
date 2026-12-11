@@ -3915,6 +3915,65 @@ export const season1Chronicles = {
         en: 'Jaime frees [[tyrion-lannister|Tyrion]] from the black cells the night before Tyrion is to be beheaded. Jaime has forced [[varys|Varys]] to help find a ship to take Tyrion out of King’s Landing. It is a debt, Jaime says, and Tyrion presses until Jaime admits the truth about Tysha, Tyrion’s first wife: she was no whore, but a crofter’s daughter, and [[tywin-lannister|Tywin]] made Jaime lie. Tyrion strikes Jaime and swears to make Jaime, their father and [[cersei-lannister|Cersei]] pay. When Jaime asks whether Tyrion poisoned [[joffrey-baratheon|Joffrey]], Tyrion, in his anger, lies that he did. He also tells Jaime that Cersei has slept with [[lancel-lannister|Lancel]], [[osmund-kettleblack|Ser Osmund Kettleblack]] and perhaps others. Then Tyrion walks off without another word.',
       },
     ),
+    // Dorne, the fifth stage (#1867): the show's Jaime, from the Great Sept
+    // to the ship home. A show story sits at the chapter its episode adapts
+    // (`season-5.chronicle.ts`). His Feast chapters are the Riverlands'.
+    onScreen(
+      [41, 234],
+      { it: 'Il corpo nel tempio', en: 'The body in the sept' },
+      {
+        it: 'Il corpo di [[tywin-lannister|Tywin]] è esposto nel Grande Tempio di Baelor, con delle pietre dipinte sugli occhi. Quando [[cersei-lannister|Cersei]] arriva a rendere omaggio al padre, trova dentro il fratello Jaime. Cersei rimprovera a Jaime di aver liberato il loro fratello [[tyrion-lannister|Tyrion]]: liberando Tyrion, Jaime ha causato la morte del padre, anche se per errore. Tyrion, dice Cersei, almeno lo ha ucciso di proposito. Poi Cersei raggiunge la veglia funebre di Tywin.',
+        en: '[[tywin-lannister|Tywin]] lies in state in the Great Sept of Baelor, with painted stones over his eyes. When [[cersei-lannister|Cersei]] arrives to pay her respects to their father, she finds her brother Jaime inside. Cersei chastises Jaime for freeing their brother [[tyrion-lannister|Tyrion]]: by setting Tyrion loose, Jaime caused their father’s death, if by mistake. Tyrion, Cersei says, at least killed their father on purpose. Then Cersei goes on to Tywin’s wake.',
+      },
+    ),
+    onScreen(
+      [42, 242],
+      { it: 'Un dono da Dorne', en: 'A gift from Dorne' },
+      {
+        it: 'Nello studio del padre morto, [[cersei-lannister|Cersei]] mostra a Jaime un dono arrivato da Dorne: una vipera intagliata, con il pendente di [[myrcella-baratheon|Myrcella]] appeso alle zanne. Cersei lo considera una minaccia contro Myrcella, e Jaime non può darle torto. Cersei lo accusa di non essere mai stato un padre per i propri figli; Jaime risponde che, se lo fosse stato, i loro figli verrebbero lapidati per strada. Promette di sistemare le cose. A Castel Stokeworth trova [[bronn|Bronn]] con la promessa sposa e gli dice che Cersei ha dato la ragazza a un altro. Se Bronn lo aiuterà a riportare Myrcella da Dorne, Jaime gli procurerà una sposa migliore, con un castello migliore.',
+        en: 'In their late father’s office, [[cersei-lannister|Cersei]] shows Jaime a gift from Dorne: a carved viper, with [[myrcella-baratheon|Myrcella]]’s pendant hanging from its fangs. Cersei takes it as a threat against Myrcella, and Jaime cannot argue. She lashes out at him for never being a father to his children; Jaime answers that if he had been, their children would be stoned in the streets. He promises to fix it. At Castle Stokeworth he finds [[bronn|Bronn]] with his betrothed, and tells Bronn that Cersei has given the girl to another man. If Bronn helps him bring Myrcella back from Dorne, Jaime will find him a better bride, with a better castle.',
+      },
+    ),
+    onScreen(
+      [44, 239],
+      { it: 'L’Isola di Zaffiro', en: 'The Sapphire Isle' },
+      {
+        it: 'Jaime e [[bronn|Bronn]] navigano su una nave mercantile pentoshi. Jaime scambia Tarth per Estermont, e la correzione del capitano gli ricorda [[brienne-of-tarth|Brienne]]. Jaime ha pagato il capitano perché li lasci scendere a terra con una barca vicino a Lancia del Sole e ai Giardini dell’Acqua. Sottocoperta, quando Bronn insinua che Jaime voglia rimediare all’aver lasciato fuggire [[tyrion-lannister|Tyrion]], Jaime dà la colpa a [[varys|Varys]] e dice che taglierà Tyrion in due per aver ucciso [[tywin-lannister|Tywin]]. Il mattino dopo una pattuglia dorniana non crede alla loro storia. Nello scontro Jaime fatica a combattere con la sinistra, ma para la spada di una sentinella con la mano d’oro e la uccide.',
+        en: 'Jaime and [[bronn|Bronn]] sail on a Pentoshi merchant ship. Jaime mistakes Tarth for Estermont, and the captain’s correction reminds him of [[brienne-of-tarth|Brienne]]. Jaime has bribed the captain to let them take a boat ashore near Sunspear and the Water Gardens. Below decks, when Bronn suggests that Jaime wants to make up for letting [[tyrion-lannister|Tyrion]] escape, Jaime blames [[varys|Varys]], and says he will split Tyrion in two for killing [[tywin-lannister|Tywin]]. The next morning a Dornish patrol sees through their story. In the fight Jaime struggles with his left hand, but catches a sentry’s sword with his golden hand and kills the man.',
+      },
+    ),
+    onScreen(
+      [46, 247],
+      { it: 'Vesti dorniane', en: 'Dornish robes' },
+      {
+        it: 'Jaime e [[bronn|Bronn]] arrivano ai Giardini dell’Acqua con le vesti dei soldati che hanno ucciso. Trovano [[myrcella-baratheon|Myrcella]] che bacia [[trystane-martell|Trystane Martell]]. Jaime cerca di convincerla a venire con lui, ma Trystane, insospettito dalle macchie di sangue sulle loro vesti, mette mano alla spada, e Bronn lo stende, con orrore di Myrcella. Mentre Jaime la porta via, le Serpi delle Sabbie attaccano, e [[obara-sand|Obara]] allontana Jaime da Myrcella con la lancia. Poi [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] li circondano e li costringono a gettare le armi, e Jaime e Bronn vengono arrestati con [[ellaria-sand|Ellaria]] e le Serpi delle Sabbie.',
+        en: 'Jaime and [[bronn|Bronn]] reach the Water Gardens wearing the robes of the soldiers they killed. They find [[myrcella-baratheon|Myrcella]] kissing [[trystane-martell|Trystane Martell]]. Jaime tries to convince her to come with him, but Trystane, suspicious of the bloodstains on their robes, reaches for his sword, and Bronn knocks him down, to Myrcella’s horror. As Jaime leads her away, the Sand Snakes attack, and [[obara-sand|Obara]] drives Jaime from Myrcella with her spear. Then [[areo-hotah|Areo Hotah]] and [[doran-martell|Prince Doran]]’s guards surround them and make them drop their weapons, and Jaime and Bronn are taken into custody with [[ellaria-sand|Ellaria]] and the Sand Snakes.',
+      },
+    ),
+    onScreen(
+      [47, 266],
+      { it: 'Una missione diplomatica', en: 'A diplomatic mission' },
+      {
+        it: 'Jaime è confinato in un alloggio dei Giardini dell’Acqua. Poiché Jaime teme per la sicurezza di [[myrcella-baratheon|Myrcella]], il principe [[doran-martell|Doran]] gliela fa portare da [[areo-hotah|Areo Hotah]]. Myrcella diffida della missione diplomatica che, secondo Jaime, lo ha portato a riprenderla per Approdo del Re, e Jaime le risponde soltanto che ci sono di mezzo questioni complicate. Myrcella rifiuta senza esitare di tornare con lui: vuole sposare [[trystane-martell|Trystane]].',
+        en: 'Jaime is confined to quarters in the Water Gardens. Because Jaime fears for [[myrcella-baratheon|Myrcella]]’s safety, [[doran-martell|Prince Doran]] has [[areo-hotah|Areo Hotah]] bring her to him. Myrcella is suspicious of the diplomatic mission that, Jaime says, has brought him to take her back to King’s Landing, and Jaime only answers that complicated matters are involved. Myrcella flatly refuses to go back with him: she means to marry [[trystane-martell|Trystane]].',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'Ricevuto dal principe', en: 'Received by the prince' },
+      {
+        it: '[[areo-hotah|Areo Hotah]] scorta Jaime dal principe [[doran-martell|Doran]], che lo riceve con [[ellaria-sand|Ellaria]], il figlio di Doran, [[trystane-martell|Trystane]], e [[myrcella-baratheon|Myrcella]]. Jaime racconta della minaccia mandata ad Approdo del Re, il pendente di Myrcella nella bocca di una vipera, e Doran fulmina Ellaria con lo sguardo. Doran non farà decapitare Jaime, perché non vuole la guerra, e brinda a re [[tommen-baratheon|Tommen]]. Myrcella tornerà a casa con Trystane, che prenderà il seggio di [[oberyn-martell|Oberyn]] nel concilio ristretto. Jaime chiede di [[bronn|Bronn]], che viene portato fuori dalle celle ed è libero a una condizione: Areo colpisce Bronn in faccia per aver colpito Trystane. Più tardi Ellaria trova Jaime che scrive con la sinistra e gli dice di sapere che Myrcella, la figlia di Jaime, non ha avuto parte nella morte di Oberyn.',
+        en: '[[areo-hotah|Areo Hotah]] escorts Jaime to [[doran-martell|Prince Doran]], who receives him with [[ellaria-sand|Ellaria]], Doran’s son [[trystane-martell|Trystane]] and [[myrcella-baratheon|Myrcella]]. Jaime tells of the threat sent to King’s Landing, Myrcella’s pendant in a viper’s mouth, and Doran glares at Ellaria. Doran will not behead Jaime, because he wants no war, and he toasts King [[tommen-baratheon|Tommen]]. Myrcella will go home with Trystane, who will take [[oberyn-martell|Oberyn]]’s seat on the small council. Jaime asks after [[bronn|Bronn]], who is brought from the cells and goes free on one condition: Areo strikes Bronn in the face for hitting Trystane. Later Ellaria finds Jaime writing with his left hand, and tells him she knows that Myrcella, Jaime’s daughter, had no part in Oberyn’s death.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'In mare', en: 'Out to sea' },
+      {
+        it: 'A un molo di Dorne, Jaime, [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] e [[trystane-martell|Trystane]] salutano i Martell per salpare verso Approdo del Re; [[ellaria-sand|Ellaria]] bacia Myrcella sulle labbra. A bordo, Jaime parla con Myrcella di [[cersei-lannister|Cersei]] e comincia, impacciato, a dirle che nessuno sceglie chi amare. Myrcella risponde che sa che Jaime è suo padre, e che ne è felice. I due si abbracciano. Poi il sorriso di Myrcella svanisce, le esce sangue dal naso e Myrcella si accascia e muore tra le braccia di Jaime.',
+        en: 'At a dock in Dorne, Jaime, [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] and [[trystane-martell|Trystane]] take their leave of the Martells to sail for King’s Landing; [[ellaria-sand|Ellaria]] kisses Myrcella on the lips. On board, Jaime talks with Myrcella about [[cersei-lannister|Cersei]] and begins, awkwardly, to tell her that no one chooses whom they love. Myrcella answers that she knows Jaime is her father, and that she is glad of it. They embrace. Then Myrcella’s smile fades, her nose starts to bleed, and she collapses and dies in Jaime’s arms.',
+      },
+    ),
   ],
   'tywin-lannister': [
     onScreen(
@@ -5273,6 +5332,48 @@ export const season1Chronicles = {
       {
         it: 'Myrcella lascia Approdo del Re per Dorne, dove sarà pupilla del principe Doran e in seguito sposerà suo figlio Trystane. [[tyrion-lannister|Tyrion]] manda con lei [[arys-oakheart|ser Arys Oakheart]] della Guardia reale come scudo giurato. Salpa con una piccola flotta per Braavos, da dove navi braavosiane la porteranno a destinazione. Il principe Doran ha promesso di schierare i suoi vessilli sui passi di montagna quando lei sarà al sicuro a Lancia del Sole.',
         en: 'Myrcella leaves King’s Landing for Dorne, where she is to be a ward of Prince Doran and later marry his son Trystane. [[tyrion-lannister|Tyrion]] sends [[arys-oakheart|Ser Arys Oakheart]] of the Kingsguard with her as her sworn shield. She sails with a small fleet to Braavos, from where Braavosi ships will take her the rest of the way. Prince Doran has promised to move his banners into the high passes once she is safe at Sunspear.',
+      },
+    ),
+    // Dorne, the fifth stage (#1867). The show and the books tell her
+    // year in Dorne differently, so each story is one medium's.
+    onScreen(
+      [46, 247],
+      { it: 'Un bacio nei giardini', en: 'A kiss in the gardens' },
+      {
+        it: 'Myrcella passeggia per i Giardini dell’Acqua con il promesso sposo, [[trystane-martell|Trystane Martell]], e i due si baciano. Due uomini in vesti dorniane macchiate di sangue li sorprendono: [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]]. Jaime cerca di convincere Myrcella a venire con lui. Quando Trystane mette mano alla spada, Bronn lo stende, e Myrcella ne è inorridita. Mentre Jaime la porta via, le Serpi delle Sabbie attaccano, e una di loro cerca di prendere Myrcella prigioniera, ma [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] li circondano e li arrestano tutti.',
+        en: 'Myrcella strolls through the Water Gardens with her betrothed, [[trystane-martell|Trystane Martell]], and they kiss. Two men in bloodstained Dornish robes come upon them: [[jaime-lannister|Jaime Lannister]] and [[bronn|Bronn]]. Jaime tries to convince Myrcella to come with him. When Trystane reaches for his sword, Bronn knocks him down, to Myrcella’s horror. As Jaime leads her away, the Sand Snakes attack, and one of them tries to take Myrcella prisoner, but [[areo-hotah|Areo Hotah]] and [[doran-martell|Prince Doran]]’s guards surround them and take them all into custody.',
+      },
+    ),
+    onScreen(
+      [47, 266],
+      { it: 'Restare a Dorne', en: 'Staying in Dorne' },
+      {
+        it: 'Per ordine del principe [[doran-martell|Doran]], [[areo-hotah|Areo Hotah]] porta Myrcella nell’alloggio dove è confinato [[jaime-lannister|Jaime]], perché Jaime teme per la sicurezza di Myrcella. Myrcella diffida della missione diplomatica che, secondo Jaime, lo ha portato a riprenderla per Approdo del Re, e Jaime risponde soltanto che ci sono di mezzo questioni complicate. Myrcella rifiuta senza esitare di tornare con lui: vuole sposare [[trystane-martell|Trystane]].',
+        en: 'On [[doran-martell|Prince Doran]]’s orders, [[areo-hotah|Areo Hotah]] brings Myrcella to the quarters where [[jaime-lannister|Jaime]] is confined, since Jaime fears for her safety. Myrcella is suspicious of the diplomatic mission that, Jaime says, has brought him to take her back to King’s Landing, and Jaime only answers that complicated matters are involved. Myrcella flatly refuses to go back with him: she means to marry [[trystane-martell|Trystane]].',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'Il ritorno a casa', en: 'Going home' },
+      {
+        it: 'Myrcella, che ora porta un abito dorniano, siede stretta a [[trystane-martell|Trystane]] quando il principe [[doran-martell|Doran]] riceve [[jaime-lannister|Jaime]]. Myrcella dice a Jaime che il clima caldo di Dorne le fa bene. Quando Jaime parla del pendente di Myrcella arrivato ad Approdo del Re nella bocca di una vipera, Myrcella, confusa, spiega che le era stato semplicemente rubato dalla stanza. Doran dice di non poter disobbedire al suo re, il fratello di Myrcella, [[tommen-baratheon|Tommen]]: Myrcella tornerà ad Approdo del Re. Myrcella ci resta male, finché Doran non aggiunge che Trystane partirà con lei per prendere un seggio nel concilio ristretto; allora è felicissima.',
+        en: 'Myrcella, now in a Dornish dress, sits close to [[trystane-martell|Trystane]] when [[doran-martell|Prince Doran]] receives [[jaime-lannister|Jaime]]. She tells Jaime that the warm climate of Dorne agrees with her. When Jaime speaks of her pendant sent to King’s Landing in a viper’s mouth, Myrcella, confused, says it was simply stolen from her room. Doran says that he cannot disobey his king, Myrcella’s brother [[tommen-baratheon|Tommen]]: Myrcella will return to King’s Landing. She is upset, until Doran adds that Trystane will go with her to take a seat on the small council; then she is overjoyed.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Lasciare Dorne', en: 'Leaving Dorne' },
+      {
+        it: 'Myrcella lascia Dorne per Approdo del Re con [[jaime-lannister|Jaime]], [[bronn|Bronn]] e [[trystane-martell|Trystane]]. Al molo, mentre salutano i Martell, [[ellaria-sand|Ellaria]] la bacia sulle labbra. Sulla nave Jaime comincia, impacciato, a parlarle della madre, [[cersei-lannister|Cersei]], e del fatto che nessuno sceglie chi amare. Myrcella gli dice che sa che Jaime è il suo vero padre, e che ne è felice, e i due si abbracciano. Poi le esce sangue dal naso, e Myrcella si accascia e muore tra le braccia di Jaime.',
+        en: 'Myrcella leaves Dorne for King’s Landing with [[jaime-lannister|Jaime]], [[bronn|Bronn]] and [[trystane-martell|Trystane]]. At the dock, as they say goodbye to the Martells, [[ellaria-sand|Ellaria]] kisses her on the lips. On the ship, Jaime awkwardly starts to talk to Myrcella about her mother, [[cersei-lannister|Cersei]], and about how no one chooses whom they love. Myrcella tells Jaime that she knows he is her real father, and that she is glad of it, and they embrace. Then her nose starts to bleed, and Myrcella collapses and dies in Jaime’s arms.',
+      },
+    ),
+    inBooks(
+      [46, 247],
+      { it: 'Vostra Grazia', en: 'Your Grace' },
+      {
+        it: '[[arys-oakheart|Ser Arys Oakheart]] porta Myrcella a un pozzo nascosto a Shandystone, dove la principessa [[arianne-martell|Arianne]] le presenta i suoi compagni. Quando conosce [[gerold-dayne|Gerold Dayne]], Myrcella ricorda il grande cavaliere Arthur Dayne, cosa che sembra irritare Gerold. Di notte partono verso il Sangue Verde. Arys non ha detto niente a Myrcella, e tutti la chiamano Vostra Grazia. Arianne le spiega che vogliono incoronarla regina, perché il fratello di Myrcella, [[tommen-baratheon|Tommen]], è nelle mani di cattivi consiglieri. Durante il viaggio, Myrcella chiede a Garin perché la sua gente si chiami orfani. Al fiume li aspettano i balestrieri di [[areo-hotah|Areo Hotah]]. Arys cade, e Myrcella resta carponi, con il sangue che le cola lungo le braccia.',
+        en: '[[arys-oakheart|Ser Arys Oakheart]] brings Myrcella to a hidden well at Shandystone, where [[arianne-martell|Princess Arianne]] introduces her to Arianne’s companions. Meeting [[gerold-dayne|Gerold Dayne]], Myrcella recalls the great knight Arthur Dayne, which seems to upset Gerold. They set off at night for the Greenblood. Arys has told Myrcella nothing, and everyone calls her Your Grace. Arianne explains that they mean to crown her queen, because Myrcella’s brother [[tommen-baratheon|Tommen]] is in the hands of evil councillors. On the way, Myrcella asks Garin why his people are called orphans. At the river, [[areo-hotah|Areo Hotah]]’s crossbowmen are waiting. Arys falls, and Myrcella is left on her hands and knees, blood streaming down her arms.',
       },
     ),
   ],
@@ -7063,6 +7164,23 @@ export const season1Chronicles = {
         en: 'Ser Arys Oakheart is a knight of the Kingsguard. He rode with his sworn brothers in the tourney for the new Hand, and stood by [[robert-baratheon|King Robert]] when [[gregor-clegane|Gregor]] and [[sandor-clegane|Sandor Clegane]] fought in the lists. Now that Robert is dead, he serves King [[joffrey-baratheon|Joffrey]]. He is in the throne room when [[barristan-selmy|Barristan Selmy]] is dismissed from the Kingsguard and [[jaime-lannister|Jaime Lannister]] is named Lord Commander in his place.',
       },
     ),
+    // Dorne, the fifth stage (#1867), books only.
+    inBooks(
+      [42, 239],
+      { it: 'Due principesse', en: 'Two princesses' },
+      {
+        it: 'Ser Arys Oakheart, scudo giurato della principessa [[myrcella-baratheon|Myrcella]] a Dorne, attraversa di notte Lancia del Sole per incontrare la principessa [[arianne-martell|Arianne]]. Il principe Doran gli ha detto che Myrcella sarà più al sicuro ai Giardini dell’Acqua, e gli ha chiesto di non scrivere ad Approdo del Re dello spostamento. Arys vuole dire ad Arianne che la loro storia deve finire, ma i due giacciono di nuovo insieme. Poi Arianne risponde ai sensi di colpa di Arys: Myrcella sarebbe una regina migliore di [[tommen-baratheon|Tommen]], e a Dorne regna il primogenito. Dice che i Giardini dell’Acqua servono a tenere Myrcella lontana da chi vorrebbe incoronarla, e che il fratello di Arianne, Quentyn, potrebbe togliere ad Arianne ciò che le spetta. Arys giura di difendere il diritto di Myrcella al trono, e di proteggere quello di Arianne.',
+        en: 'Ser Arys Oakheart, Princess [[myrcella-baratheon|Myrcella]]’s sworn shield in Dorne, slips through Sunspear at night to meet Princess [[arianne-martell|Arianne]]. Prince Doran has told him that Myrcella will be safer at the Water Gardens, and asked him not to write to King’s Landing about the move. Arys means to tell Arianne that their affair must end, but they lie together again. Afterwards Arianne answers his guilt: Myrcella would rule better than [[tommen-baratheon|Tommen]], and in Dorne the eldest child rules. She says the Water Gardens are meant to keep Myrcella from those who would crown her, and that her brother Quentyn may be meant to take Arianne’s birthright. Arys swears to defend Myrcella’s right to rule, and to protect Arianne’s.',
+      },
+    ),
+    inBooks(
+      [46, 247],
+      { it: 'La carica', en: 'The charge' },
+      {
+        it: 'Ser Arys Oakheart porta la principessa [[myrcella-baratheon|Myrcella]] a un pozzo nascosto a Shandystone, dove la principessa [[arianne-martell|Arianne]] aspetta con i suoi compagni. Myrcella non sa niente. Arys diffida di [[gerold-dayne|Gerold Dayne]], e prende Arianne in disparte per dirle che lord [[tywin-lannister|Tywin]] è morto. Di notte cavalcano verso il Sangue Verde, dove li aspetta una chiatta, ma dalla cabina esce [[areo-hotah|Areo Hotah]] con una dozzina di balestrieri. Arys carica la barca per proteggere le sue due principesse. Colpito da diversi dardi, raggiunge il ponte, e cade sotto l’ascia di Areo.',
+        en: 'Ser Arys Oakheart brings Princess [[myrcella-baratheon|Myrcella]] to a hidden well at Shandystone, where [[arianne-martell|Princess Arianne]] waits with her companions. Myrcella has been told nothing. Arys is wary of [[gerold-dayne|Gerold Dayne]], and draws Arianne aside to tell her that Lord [[tywin-lannister|Tywin]] is dead. They ride at night for the Greenblood, where a barge is waiting, but [[areo-hotah|Areo Hotah]] steps from its cabin with a dozen crossbowmen. Arys charges the boat to protect his two princesses. Struck by several bolts, he reaches the deck, and falls to Areo’s longaxe.',
+      },
+    ),
   ],
   // Book only in stage 1: the show names him at episode 11.
   'dontos-hollard': [
@@ -8223,6 +8341,48 @@ export const season1Chronicles = {
       {
         it: 'Dalla sua cella nella torre, [[tyrion-lannister|Tyrion]] manda a chiamare Bronn, sperando che sia il suo campione se si arriverà a un processo per combattimento contro [[gregor-clegane|Gregor Clegane]]. Bronn è un uomo cambiato. Sta per sposare [[lollys-stokeworth|Lollys Stokeworth]], e la regina lo paga bene. Bronn non si batterà per Tyrion contro la Montagna, e lascia che il nano se la cavi da solo.',
         en: 'From his tower cell, [[tyrion-lannister|Tyrion]] sends for Bronn, hoping he will be his champion if it comes to a trial by combat against [[gregor-clegane|Gregor Clegane]]. Bronn is a changed man. He is soon to marry [[lollys-stokeworth|Lollys Stokeworth]], and the queen is paying him well. Bronn will not stand for Tyrion against the Mountain, and he leaves the dwarf to fend for himself.',
+      },
+    ),
+    // Dorne, the fifth stage (#1867): the show's trip; the books only
+    // mention Bronn in A Feast for Crows.
+    onScreen(
+      [42, 242],
+      { it: 'Un castello migliore', en: 'A better castle' },
+      {
+        it: 'A Castel Stokeworth Bronn passa il tempo con la promessa sposa, che gli ricorda che il castello andrà alla sorella maggiore quando la loro madre morirà; Bronn risponde con ironia che le persone cattive di solito ricevono quello che si meritano. [[jaime-lannister|Jaime]] li trova e dice a Bronn che [[cersei-lannister|Cersei]] ha mancato alla parola data e ha promesso la ragazza a ser Wyllis Bracken. Bronn è furioso, finché Jaime non gli fa un’offerta: se Bronn lo aiuterà a riportare la principessa [[myrcella-baratheon|Myrcella]] da Dorne, avrà una ragazza migliore, con diritti su un castello migliore.',
+        en: 'At Castle Stokeworth, Bronn spends time with his betrothed, who reminds him that her elder sister will get the castle when their mother dies; Bronn answers wryly that mean people usually get what is coming to them. [[jaime-lannister|Jaime]] finds them, and tells Bronn that [[cersei-lannister|Cersei]] has broken her word and promised the girl to Ser Wyllis Bracken instead. Bronn is furious, until Jaime makes an offer: if Bronn helps him bring Princess [[myrcella-baratheon|Myrcella]] back from Dorne, Bronn will get a better girl, with rights to a better castle.',
+      },
+    ),
+    onScreen(
+      [44, 239],
+      { it: 'Sbarco a Dorne', en: 'Ashore in Dorne' },
+      {
+        it: 'Bronn e [[jaime-lannister|Jaime]] navigano verso sud su una nave mercantile pentoshi. Sottocoperta Bronn ipotizza che Jaime voglia salvare [[myrcella-baratheon|Myrcella]] di persona perché ha lasciato fuggire [[tyrion-lannister|Tyrion]]. Bronn porta entrambi a terra a remi vicino a Lancia del Sole, perché Jaime non può remare con una mano sola, e la mattina arrostisce un serpente per colazione. Teme che il capitano parli. Una pattuglia dorniana trova le loro tracce e chiede le loro armi; Bronn pianta la spada nella sabbia, poi lancia il pugnale nella gola del capo, e i due combattono. Bronn uccide un cavallo perché Jaime possa battersi a piedi. Morta la pattuglia, Bronn trascina via i corpi per seppellirli, visto che Jaime non può scavare.',
+        en: 'Bronn and [[jaime-lannister|Jaime]] sail south on a Pentoshi merchant ship. Below decks, Bronn guesses that Jaime wants to save [[myrcella-baratheon|Myrcella]] himself because he let [[tyrion-lannister|Tyrion]] escape. Bronn rows them both ashore near Sunspear, since Jaime cannot row with one hand, and in the morning roasts a snake for breakfast. He worries that the captain will talk. A Dornish patrol finds their tracks and demands their weapons; Bronn plants his sword in the sand, then throws his dagger into the leader’s throat, and the two of them fight. Bronn kills a horse so that Jaime can fight on foot. With the patrol dead, Bronn drags off the bodies to bury them, since Jaime cannot dig.',
+      },
+    ),
+    onScreen(
+      [46, 247],
+      { it: 'Travestiti da dorniani', en: 'Dressed as Dornishmen' },
+      {
+        it: 'Bronn e [[jaime-lannister|Jaime]] si avvicinano ai Giardini dell’Acqua con le vesti dei soldati dorniani che hanno ucciso. Bronn chiede che cosa farà Jaime una volta dentro, e Jaime risponde che gli piace improvvisare. Trovano [[myrcella-baratheon|Myrcella]] che bacia [[trystane-martell|Trystane Martell]]; quando Trystane, insospettito dalle macchie di sangue, cerca di sguainare la spada, Bronn lo stende. Le Serpi delle Sabbie attaccano, e Bronn ne affronta due contemporaneamente. Poi [[areo-hotah|Areo Hotah]] e le guardie del principe li circondano tutti e li costringono a gettare le armi. Bronn e Jaime vengono arrestati, insieme a [[ellaria-sand|Ellaria]] e alle Serpi delle Sabbie.',
+        en: 'Bronn and [[jaime-lannister|Jaime]] approach the Water Gardens in the robes of the Dornish soldiers they killed. Bronn asks what Jaime will do once inside, and Jaime says he likes to improvise. They come upon [[myrcella-baratheon|Myrcella]] kissing [[trystane-martell|Trystane Martell]]; when Trystane, suspicious of the bloodstains, tries to draw his sword, Bronn knocks him down. The Sand Snakes attack, and Bronn fights two of them at once. Then [[areo-hotah|Areo Hotah]] and the prince’s guards surround them all and force them to drop their weapons. Bronn and Jaime are taken into custody, with [[ellaria-sand|Ellaria]] and the Sand Snakes.',
+      },
+    ),
+    onScreen(
+      [47, 266],
+      { it: 'Una canzone nelle celle', en: 'A song in the cells' },
+      {
+        it: 'Nella sua cella Bronn canta La moglie del dorniano, mentre dalla cella accanto lo ascoltano tre delle Serpi delle Sabbie, tra cui [[obara-sand|Obara]]. Si scambiano frecciate, e la più giovane delle tre gli chiede del taglio che gli ha fatto al braccio nello scontro; Bronn lo chiama una cicatrice nuova. Lei comincia a spogliarsi, e Bronn cambia idea sulla sua bellezza, finché il naso non gli sanguina e la vista gli si annebbia. I pugnali della ragazza erano intinti in un veleno lento, spiega lei, e il cuore di Bronn, battendo più forte, lo ha affrettato. Gli lancia l’antidoto che porta alla collana solo quando Bronn ammette che lei è la donna più bella del mondo.',
+        en: 'In his cell, Bronn sings The Dornishman’s Wife, while three of the Sand Snakes listen from the next cell, [[obara-sand|Obara]] among them. They trade barbs, and the youngest of the three asks about the cut she gave his arm in the fight; Bronn calls it a new scar. She begins to undress, and Bronn changes his mind about her beauty, until his nose bleeds and his vision blurs. Her daggers were coated with a slow poison, she explains, and his racing heart has hastened it. She tosses him the antidote from her necklace only once Bronn agrees that she is the most beautiful woman in the world.',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'La condizione', en: 'One condition' },
+      {
+        it: 'Le guardie vengono a liberare Bronn dalle celle, mentre due delle Serpi delle Sabbie si allenano a combattere e [[obara-sand|Obara]] cerca di dormire; la più giovane lo deride mentre se ne va. [[areo-hotah|Areo Hotah]] lo porta nel salotto dove lo aspettano il principe [[doran-martell|Doran]], [[jaime-lannister|Jaime]] e gli altri. Bronn chiede scusa a [[trystane-martell|Trystane]] per averlo colpito. Jaime gli dice che i Martell lo lasceranno partire con Jaime a una condizione, e Areo la mette in pratica senza dire una parola: una gomitata in faccia a Bronn, così forte da mandarlo a terra, per ripagarlo del colpo dato a Trystane.',
+        en: 'The guards come to free Bronn from the cells, while two of the Sand Snakes spar and [[obara-sand|Obara]] tries to sleep; the youngest mocks him as he leaves. [[areo-hotah|Areo Hotah]] leads him to the solar where [[doran-martell|Prince Doran]], [[jaime-lannister|Jaime]] and the others are waiting. Bronn apologizes to [[trystane-martell|Trystane]] for hitting him. Jaime tells Bronn that the Martells will let him go with Jaime on one condition, and Areo delivers it without a word: an elbow to Bronn’s face, hard enough to knock him to the floor, as payback for striking Trystane.',
       },
     ),
   ],

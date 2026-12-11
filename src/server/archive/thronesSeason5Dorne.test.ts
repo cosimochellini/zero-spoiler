@@ -200,7 +200,7 @@ const STATUS_STEPS: {
     {
       id,
       episode: 49,
-      chapter: 266,
+      chapter: 310,
       source: 'episode' as const,
       value: 'alive' as const,
     },
