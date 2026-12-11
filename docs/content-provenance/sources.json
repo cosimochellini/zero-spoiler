@@ -14862,6 +14862,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728187",
       "contentSha256": "8d212b1b720129f1c979d4ee65fb5f4f9c53dea6d06d3768d43dad5540dd910b"
     },
+    "got-en-Aemon-746594.json": {
+      "locale": "en",
+      "title": "Aemon",
+      "revision": 746594,
+      "revisionDate": "2026-08-09T20:02:44Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Aemon",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=746594",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=746594",
+      "contentSha256": "a72598acef1485f5448a99000c2e4fbebc707a56dee108892bbb35014881200b"
+    },
     "got-en-Aeron_Greyjoy-728164.json": {
       "locale": "en",
       "title": "Aeron Greyjoy",
