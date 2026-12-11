@@ -92,9 +92,10 @@ const MAX_PRINTED = 60
  * Per series: a bookmark in the middle of the story, so a page shows revealed
  * and fogged content together, and the record of each kind to open, which has
  * to be open at that bookmark. `indexes` are its kinds with one page and no
- * record, and `pages` the pages past the bookmark the sitemap cannot list,
- * scanned with the bookmark. The sitemap has to list every kind named here, so a page type that
- * leaves it fails the gate; add a kind here when a series gains one. A series
+ * record, and `pages` further pages to scan with the bookmark, such as a
+ * region's page, which the sitemap lists under the places. The sitemap has
+ * to list every kind named here, so a page type that leaves it fails the
+ * gate; add a kind here when a series gains one. A series
  * or a kind that is not listed is still scanned, the series with no bookmark
  * and the kind on its first record in the sitemap, and the gate says so.
  */
@@ -115,7 +116,8 @@ const SAMPLES = {
   },
   'game-of-thrones': { ep: 35, characters: 'jon-snow', places: 'winterfell' },
 }
-// A region's page (#1921): open at the bookmark, and in no sitemap.
+// A region's page (#1921), open at the bookmark. The sitemap lists the
+// regions open with no bookmark (#1933), but not as a kind of its own.
 SAMPLES['game-of-thrones'].pages = ['places/regions/the-north']
 
 const repositoryRoot = path.resolve(import.meta.dirname, '..')

@@ -1,6 +1,8 @@
 import { type ReaderArchive, withFeatures } from '~/data/features'
+import { revealAt } from '~/data/reveal'
 import { archiveOf, OPEN_SERIES } from '~/data/series'
-import type { Entity } from '~/data/types'
+import { archiveIn } from '~/data/source'
+import type { Entity, SeriesArchive } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import { hasPage } from '~/lib/progress/series'
 import { localeAlternates } from '~/lib/seo/paths'
@@ -42,8 +44,44 @@ function pathsFor(
   ]
 }
 
+/**
+ * The regions whose page (#1921) opens with no bookmark: the regions of the
+ * places open at the demo's end, as the places page lists them, that have an
+ * outline and a name. The same rule as `regionPage` (`reads: 'list'`), which
+ * the sitemap may not import: a route's chunk never loads a projection
+ * (`gate:archive`). `sitemap.test.ts` holds the two equal. None for a world
+ * that draws its own regions, which has no region pages.
+ */
+function regionPagesOf(archive: SeriesArchive): string[] {
+  const { series } = archive
+  const told = archiveIn(archive, null)
+  if (!series.features.worldMap || told.regionShapesFor === undefined) {
+    return []
+  }
+  const at = revealAt(
+    {
+      revealedAtEpisode: series.demoLastEpisode,
+      revealedAtChapter: series.demoLastChapter,
+    },
+    series,
+  )
+  const words = new Set(
+    told.places.flatMap((place) =>
+      at.sees(place) ? (told.placeDossierOf(place)?.region ?? []) : [],
+    ),
+  )
+  const ids: string[] = []
+  const shapes = told.regionShapesFor(told.regionsFor(words))
+  for (const region of shapes) {
+    if (region.label !== undefined && words.has(region.id)) {
+      ids.push(region.id)
+    }
+  }
+  return ids
+}
+
 /** Only the pages the series declares get addresses. */
-function suffixes(archive: ReaderArchive): Suffix[] {
+function suffixes(archive: ReaderArchive, filed: SeriesArchive): Suffix[] {
   const { abilities, characters, fruits, places, ships, series } = archive
   const { slug } = series
   return [
@@ -53,7 +91,12 @@ function suffixes(archive: ReaderArchive): Suffix[] {
     : []),
     ...(hasPage(series, 'fruits') ? pathsFor('/fruits', fruits, slug) : []),
     ...(hasPage(series, 'places') ?
-      pathsFor('/places', [...places, ...ships], slug)
+      [
+        ...pathsFor('/places', [...places, ...ships], slug),
+        ...regionPagesOf(filed).map((region) => ({
+          path: `/places/regions/${region}`,
+        })),
+      ]
     : []),
     ...(hasPage(series, 'filler') ? [{ path: '/filler' }] : []),
     ...(hasPage(series, 'ranks') ? [{ path: '/ranks' }] : []),
@@ -88,8 +131,9 @@ function entryFor(path: string, image?: string): string {
   ].join('\n')
 }
 
-function seriesEntries(archive: ReaderArchive): string[] {
-  return suffixes(archive).flatMap(({ path, image }) =>
+function seriesEntries(filed: SeriesArchive): string[] {
+  const archive = withFeatures(filed)
+  return suffixes(archive, filed).flatMap(({ path, image }) =>
     LOCALES.map((locale) =>
       entryFor(`/${archive.series.slug}/${locale}${path}`, image),
     ),
@@ -109,8 +153,9 @@ async function buildSitemap(): Promise<string> {
     ]),
     // Every filed record has a page with no bookmark: one both sources tell
     // at its first appearance, one of a single source at its own threshold
-    // in that source (#1431).
-    ...archives.flatMap((archive) => seriesEntries(withFeatures(archive))),
+    // in that source (#1431). A region's page is listed where it opens with
+    // no bookmark too.
+    ...archives.flatMap((archive) => seriesEntries(archive)),
     '</urlset>',
     '',
   ].join('\n')

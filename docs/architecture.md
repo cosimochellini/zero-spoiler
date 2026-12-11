@@ -806,9 +806,13 @@ holds. Under the map is the places index for that region alone. A region the
 reader has not reached in their medium, the sea, which has no outline, and a
 word no region has all answer the same `null`, so the not-found page is byte for
 byte the same; a series whose world sets no `regionPages` answers 404 in the
-route's `beforeLoad`. `regionPage.test.ts` pins each region at its first place's
-gate and one bookmark earlier, in both units and locales, and the #993 sweep
-holds what the page draws to the one region it sends.
+route's `beforeLoad`. The sitemap lists a region's page in both locales where it
+opens with no bookmark (#1933): `regionPagesOf`
+(`src/server/seo/sitemap.server.ts`) reads the same rule from the archive, since
+a route's chunk may load no projection, and `sitemap.test.ts` holds it to
+`regionPage`. `regionPage.test.ts` pins each region at its first place's gate
+and one bookmark earlier, in both units and locales, and the #993 sweep holds
+what the page draws to the one region it sends.
 
 **Cost.** Label placement is the map's costliest step. The server places names
 for the orientation it serves only (#781): `namesOf` (`seaChartNames.ts`) reads

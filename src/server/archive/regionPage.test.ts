@@ -101,6 +101,9 @@ const REGION_PINS = [
 /** The region words that have no page whatever the bookmark: the sea. */
 const NO_PAGE = ['the-seas'] as const
 
+/** The series' name in each locale, which a page's title carries. */
+const SERIES_NAME = { en: 'Game of Thrones', it: 'Il Trono di Spade' } as const
+
 /** A word no region has. */
 const JUNK = 'no-such-region'
 
@@ -225,7 +228,9 @@ describe('a Game of Thrones region’s page', () => {
 
       expect(region.region.id).toBe(pin.region)
       expect(region.region.name).toBe(pin[locale])
-      expect(head.title).toBe(`${pin[locale]} | Zero Spoiler`)
+      expect(head.title).toBe(
+        `${pin[locale]} | ${SERIES_NAME[locale]} | Zero Spoiler`,
+      )
       expect(open).toContain(pin[unit].place)
       // Exactly the places the places page has open under it, in its order.
       expect(open).toStrictEqual(openIn(pin.region, bookmark, locale))
