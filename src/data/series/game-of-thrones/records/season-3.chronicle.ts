@@ -159,6 +159,34 @@ export const season3Chronicles = {
         en: 'Outside Meereen, [[daenerys-targaryen|Daenerys]]’s freedmen are eating bare the lands around the city. Missandei goes with the queen and the old squire [[arstan-whitebeard|Arstan]] to visit the camps. There [[mero|Mero]] of Braavos attacks Daenerys, and Arstan strikes him down with his staff alone. When the queen reaches her pavilion, Arstan says that he is a knight, and [[jorah-mormont|Ser Jorah]] knows him: he is Ser [[barristan-selmy|Barristan Selmy]].',
       },
     ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [45, 295],
+      { it: 'Accanto a Verme Grigio', en: 'At Grey Worm’s side' },
+      {
+        it: 'Missandei veglia [[grey-worm|Verme Grigio]], privo di sensi per le ferite ricevute dai Figli dell’Arpia. Quando Verme Grigio si sveglia e chiede di [[barristan-selmy|ser Barristan]], Missandei scuote la testa. Verme Grigio si vergogna di aver avuto paura, e Missandei gli dice che tutti temono la morte; lui risponde che temeva di non rivedere mai più Missandei, e lei lo bacia. Più tardi [[daenerys-targaryen|Daenerys]] chiede a Missandei se debba riaprire le fosse da combattimento. Missandei risponde che la regina ascolta i consiglieri quando le manca l’esperienza, e li ignora quando la regina li ritiene in errore.',
+        en: 'Missandei watches over [[grey-worm|Grey Worm]], unconscious from the wounds the Sons of the Harpy gave him. When he wakes and asks after [[barristan-selmy|Ser Barristan]], Missandei shakes her head. Grey Worm is ashamed of having been afraid, and Missandei tells him that everyone fears death; Grey Worm answers that he feared never seeing Missandei again, and she kisses him. Later [[daenerys-targaryen|Daenerys]] asks Missandei whether to reopen the fighting pits. Missandei answers that the queen listens to her advisers where her own experience falls short, and ignores them when the queen believes they are wrong.',
+      },
+    ),
+    onScreen(
+      [49, 324],
+      { it: 'Nel palco reale', en: 'In the royal box' },
+      {
+        it: 'Missandei accompagna [[daenerys-targaryen|Daenerys]] nel palco reale della grande fossa, con [[tyrion-lannister|Tyrion]], [[daario-naharis|Daario]] e [[hizdahr-zo-loraq|Hizdahr]], e guarda [[jorah-mormont|Jorah]] vincere la mischia. Quando i Figli dell’Arpia insorgono in tutta l’arena, Daario e Jorah portano via Daenerys, e Tyrion salva Missandei. Accerchiata con gli Immacolati al centro della fossa, Daenerys prende la mano di Missandei, pronta a morire. Allora scende [[drogon|Drogon]] e disperde gli assalitori, e Missandei guarda Daenerys salire in groppa al drago e volare via.',
+        en: 'Missandei attends [[daenerys-targaryen|Daenerys]] in the royal box of the great pit, with [[tyrion-lannister|Tyrion]], [[daario-naharis|Daario]] and [[hizdahr-zo-loraq|Hizdahr]], and watches [[jorah-mormont|Jorah]] win the melee. When the Sons of the Harpy rise across the arena, Daario and Jorah hurry Daenerys away, and Tyrion rescues Missandei. Surrounded with the Unsullied in the middle of the pit, Daenerys takes Missandei’s hand, ready to die. Then [[drogon|Drogon]] comes down and scatters the attackers, and Missandei watches Daenerys climb onto the dragon’s back and fly away.',
+      },
+    ),
+    onScreen(
+      [50, 327],
+      { it: 'Tenere Meereen', en: 'Holding Meereen' },
+      {
+        it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su Drogon, Missandei porta [[grey-worm|Verme Grigio]] da [[tyrion-lannister|Tyrion]], [[jorah-mormont|Jorah]] e [[daario-naharis|Daario]], che stanno discutendo. Missandei cerca di spiegare come Tyrion l’abbia salvata senza usare la parola dell’alto valyriano per “nano”, e Tyrion la corregge. Jorah e Daario decidono di partire in cerca della regina, e Daario dice agli altri di restare: Missandei, la confidente più vicina a Daenerys, servirà ad aiutare Verme Grigio e Tyrion a governare Meereen in assenza della regina.',
+        en: 'With [[daenerys-targaryen|Daenerys]] gone, Missandei brings [[grey-worm|Grey Worm]] to [[tyrion-lannister|Tyrion]], [[jorah-mormont|Jorah]] and [[daario-naharis|Daario]], who are arguing. Missandei tries to explain how Tyrion saved her without using the High Valyrian word for “dwarf”, and Tyrion corrects her. Jorah and Daario decide to go after the queen, and Daario tells the others to stay: Missandei, as Daenerys’s closest confidante, is needed to help Grey Worm and Tyrion run Meereen while the queen is away.',
+      },
+    ),
   ],
   'kraznys-mo-nakloz': [
     inBooks(
@@ -233,6 +261,50 @@ export const season3Chronicles = {
       {
         it: 'Al consiglio di guerra di [[daenerys-targaryen|Daenerys]] davanti a Meereen, [[daario-naharis|Daario Naharis]] dice che gli Immacolati potrebbero abbattere le porte con le asce, perché per loro l’olio bollente non è che un bagno caldo. Verme Grigio risponde che non è vero: gli Immacolati non sentono le ustioni come gli altri uomini, ma l’olio li accecherebbe e li ucciderebbe. Che diano loro un ariete, dice, e abbatteranno la porta o moriranno. Daenerys non vuole sprecare le vite degli Immacolati. Quando si propone di entrare in città attraverso le fogne, non li conta tra quelli da mandare.',
         en: 'At [[daenerys-targaryen|Daenerys]]’s war council before Meereen, [[daario-naharis|Daario Naharis]] says that the Unsullied could hack down the gates with axes, since boiling oil is no more than a warm bath to them. Grey Worm says that is false: the Unsullied do not feel burns as other men do, but the oil would blind and kill them. Give them a ram, he says, and they will batter down the gate or die. Daenerys will not throw away Unsullied lives. When a way into the city through the sewers is put forward, she does not count them among those to send.',
+      },
+    ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [41, 274],
+      { it: 'Perché un bordello', en: 'Why a brothel' },
+      {
+        it: 'Uno degli Immacolati viene ucciso in un bordello dai Figli dell’Arpia, e Verme Grigio ne riferisce a [[daenerys-targaryen|Daenerys]]. Daenerys gli ordina di trovare i colpevoli e fa seppellire il soldato nel Tempio delle Grazie. Più tardi [[missandei|Missandei]] chiede a Verme Grigio perché uno degli Immacolati dovrebbe andare in un bordello. Verme Grigio risponde di non saperlo, e se ne va.',
+        en: 'One of the Unsullied is killed in a brothel by the Sons of the Harpy, and Grey Worm reports it to [[daenerys-targaryen|Daenerys]]. Daenerys orders him to find those responsible, and has the soldier buried in the Temple of the Graces. Later [[missandei|Missandei]] asks Grey Worm why one of the Unsullied would go to a brothel. Grey Worm answers that he does not know, and leaves.',
+      },
+    ),
+    onScreen(
+      [42, 215],
+      { it: 'Il falso muro', en: 'The false wall' },
+      {
+        it: '[[daario-naharis|Daario]] guida Verme Grigio alla casa di un Figlio dell’Arpia ritenuto responsabile dell’uccisione del soldato. Daario spiega di usare i Secondi Figli come spie in tutta Meereen, perché danno meno nell’occhio degli Immacolati e condividono i vizi dei loro informatori, poi pianta il pugnale in un falso muro e ferisce gravemente l’uomo nascosto dietro. Verme Grigio siede nel consiglio di [[daenerys-targaryen|Daenerys]] quando si discute del prigioniero, ed è presente quando il liberto che ha ucciso il prigioniero viene giustiziato. Quando scoppia una rivolta, Verme Grigio guida gli Immacolati che portano via Daenerys.',
+        en: '[[daario-naharis|Daario]] leads Grey Worm to the house of a Son of the Harpy said to be behind the soldier’s murder. Daario explains that he uses the Second Sons as spies throughout Meereen, since they draw less notice than the Unsullied and share the vices of their informants, then stabs his dagger through a false wall and badly wounds the man hiding behind it. Grey Worm sits in [[daenerys-targaryen|Daenerys]]’s council when it debates the prisoner, and is there when the freedman who killed the prisoner is executed. When a riot breaks out, Grey Worm leads the Unsullied who escort Daenerys away.',
+      },
+    ),
+    onScreen(
+      [44, 283],
+      { it: 'L’agguato nel vicolo', en: 'Ambush in the alley' },
+      {
+        it: 'Mentre Verme Grigio pattuglia Meereen con altri Immacolati, una prostituta li indirizza in un vicolo stretto, dove li circonda un numero molto più grande di Figli dell’Arpia. Verme Grigio uccide molti assalitori, ma perde l’elmo, viene ferito a una gamba e pugnalato al fianco; si strappa il pugnale e lo usa per uccidere un nemico. Presto è l’ultimo degli Immacolati ancora in piedi. Arriva [[barristan-selmy|ser Barristan]], che attira gli assalitori su di sé e ne uccide sette prima che l’ottavo lo pugnali. Verme Grigio pianta la lancia nella schiena di quell’uomo prima che possa tagliare la gola a Barristan, raggiunge a fatica il cavaliere e crolla accanto a lui.',
+        en: 'While Grey Worm patrols Meereen with other Unsullied, a prostitute points them into a narrow alley, where a much larger number of Sons of the Harpy surround them. Grey Worm kills many attackers, but loses his helmet, is slashed in the leg and stabbed in the side; he pulls out the dagger and kills a foe with it. Soon he is the last of the Unsullied standing. [[barristan-selmy|Ser Barristan]] arrives and draws the attackers away, killing seven of them before the eighth stabs him. Grey Worm drives his spear into that man’s back before the man can cut Barristan’s throat, staggers over to the knight and collapses beside him.',
+      },
+    ),
+    onScreen(
+      [45, 295],
+      { it: 'La paura', en: 'Afraid' },
+      {
+        it: '[[missandei|Missandei]] veglia Verme Grigio, privo di sensi per le ferite. Quando si sveglia, Verme Grigio chiede se [[barristan-selmy|ser Barristan]] sia sopravvissuto, e Missandei scuote la testa. Verme Grigio dice di aver deluso Barristan, i suoi uomini e [[daenerys-targaryen|Daenerys]], e di vergognarsi di aver avuto paura quando è stato pugnalato. Missandei risponde che tutti temono la morte, ma Verme Grigio dice che a spaventarlo non era la morte: era il pensiero di non rivedere mai più Missandei. Missandei lo bacia.',
+        en: '[[missandei|Missandei]] watches over Grey Worm while he lies unconscious from his wounds. When he wakes, Grey Worm asks whether [[barristan-selmy|Ser Barristan]] survived, and Missandei shakes her head. Grey Worm says that he failed Barristan, his men and [[daenerys-targaryen|Daenerys]], and that he is ashamed to have been afraid when he was stabbed. Missandei answers that everyone fears death, but Grey Worm says that it was not death that frightened him: it was the thought of never seeing Missandei again. Missandei kisses him.',
+      },
+    ),
+    onScreen(
+      [50, 327],
+      { it: 'In assenza della regina', en: 'In the queen’s absence' },
+      {
+        it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su [[drogon|Drogon]], [[missandei|Missandei]] porta Verme Grigio, ancora convalescente, dai consiglieri della regina, dove [[tyrion-lannister|Tyrion]], [[jorah-mormont|Jorah]] e [[daario-naharis|Daario]] stanno discutendo. Drogon è stato visto portare Daenerys verso nord, e Jorah e Daario andranno a cercarla. Verme Grigio si offre di andare con loro, ma Daario rifiuta: Verme Grigio serve al comando degli Immacolati, per tenere la città sotto controllo. Con l’aiuto di Missandei, Verme Grigio e Tyrion dovranno tenere Meereen finché Daenerys non tornerà.',
+        en: 'With [[daenerys-targaryen|Daenerys]] flown away on [[drogon|Drogon]], [[missandei|Missandei]] brings Grey Worm, still recovering from his wounds, to the queen’s advisers, where [[tyrion-lannister|Tyrion]], [[jorah-mormont|Jorah]] and [[daario-naharis|Daario]] are arguing. Drogon was seen carrying Daenerys north, and Jorah and Daario will go in search of her. Grey Worm offers to go with them, but Daario refuses: Grey Worm is needed to command the Unsullied and keep the city under control. With Missandei’s help, Grey Worm and Tyrion are to hold Meereen until Daenerys returns.',
       },
     ),
   ],
@@ -351,6 +423,66 @@ export const season3Chronicles = {
       {
         it: 'Meereen è caduta, e i Corvi della Tempesta di Daario riscuotono un decimo ogni volta che qualcuno si vende come schiavo. Quando [[daenerys-targaryen|Daenerys]] esilia [[jorah-mormont|ser Jorah]], Daario la avverte che non avrebbe dovuto lasciar andare Jorah: potrebbe pentirsi di non averlo tenuto vicino, o di non averlo fatto uccidere. Poi la regina decide di restare a Meereen e di imparare a governare, prima di pensare al trono di Westeros.',
         en: 'Meereen has fallen, and Daario’s Stormcrows collect a tenth whenever someone sells themselves into slavery. When [[daenerys-targaryen|Daenerys]] exiles [[jorah-mormont|Ser Jorah]], Daario warns her that she should not have let Jorah go: she may come to regret not keeping him near, or not having him killed. Then the queen decides to stay in Meereen and learn to rule, before she thinks of the throne of Westeros.',
+      },
+    ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [41, 274],
+      { it: 'Il ragazzo delle fosse', en: 'The boy from the pits' },
+      {
+        it: 'Daario e un nobile di Meereen tornano da Yunkai e riferiscono a [[daenerys-targaryen|Daenerys]]: i Saggi Padroni cederanno il potere a un consiglio di ex schiavi ed ex padroni, ma chiedono che Daenerys riapra le fosse da combattimento. Daenerys rifiuta. Più tardi Daario le racconta di essere cresciuto combattendo nelle fosse, che gli hanno dato l’abilità per entrare nei Secondi Figli, dove ha conosciuto Daenerys, e la convince a ripensarci. Saputo che [[drogon|Drogon]] non si vede da settimane, Daario sottolinea l’ironia di una regina dei draghi senza draghi.',
+        en: 'Daario and a Meereenese nobleman come back from Yunkai and report to [[daenerys-targaryen|Daenerys]]: the Wise Masters will hand power to a council of former slaves and former masters, but they ask Daenerys to reopen the fighting pits. Daenerys refuses. Later Daario tells her that he grew up fighting in the pits, which gave him the skills that took him into the Second Sons, where he met Daenerys, and he persuades her to reconsider. Hearing that [[drogon|Drogon]] has not been seen in weeks, Daario remarks on the irony of a dragon queen with no dragons.',
+      },
+    ),
+    onScreen(
+      [42, 215],
+      { it: 'Spie in città', en: 'Spies in the city' },
+      {
+        it: 'Daario guida [[grey-worm|Verme Grigio]] alla casa di un Figlio dell’Arpia ritenuto responsabile dell’uccisione del soldato. I suoi Secondi Figli, spiega Daario, sono spie migliori degli Immacolati, perché danno meno nell’occhio e condividono i vizi dei loro informatori. Per dimostrarlo, Daario pianta il pugnale in un falso muro e ferisce gravemente l’uomo nascosto dietro. Al consiglio di [[daenerys-targaryen|Daenerys]] Daario riferisce che il prigioniero sa ben poco. Quando un liberto del consiglio uccide il prigioniero, Daenerys fa decapitare il liberto da Daario in pubblico, e scoppia una rivolta.',
+        en: 'Daario leads [[grey-worm|Grey Worm]] to the house of a Son of the Harpy said to be behind the soldier’s murder. His Second Sons, Daario explains, make better spies than the Unsullied, since they draw less notice and share the vices of their informants. To prove it, Daario stabs his dagger through a false wall and badly wounds the man hiding behind it. At [[daenerys-targaryen|Daenerys]]’s council Daario reports that the prisoner knows very little. When a freedman of the council kills the prisoner, Daenerys has Daario behead the freedman in public, and a riot breaks out.',
+      },
+    ),
+    onScreen(
+      [44, 283],
+      { it: 'I supplici del giorno', en: 'The day’s supplicants' },
+      {
+        it: 'Daario annuncia a [[daenerys-targaryen|Daenerys]] che i supplici del giorno la aspettano nella sala del trono, e primo fra tutti [[hizdahr-zo-loraq|Hizdahr zo Loraq]]. Daario la proteggerà, e Daenerys dà a [[barristan-selmy|ser Barristan]] il giorno libero. Daario è accanto a Daenerys quando Hizdahr le chiede ancora una volta di riaprire le fosse da combattimento, e lei rifiuta di nuovo. Intanto i Figli dell’Arpia attaccano nelle strade, e Barristan, uscito in città, muore combattendo contro di loro.',
+        en: 'Daario tells [[daenerys-targaryen|Daenerys]] that the day’s supplicants are waiting in the throne room, [[hizdahr-zo-loraq|Hizdahr zo Loraq]] first among them. Assured that Daario will guard her, Daenerys gives [[barristan-selmy|Ser Barristan]] the day off. Daario is beside Daenerys when Hizdahr asks her once more to reopen the fighting pits, and she refuses again. Meanwhile the Sons of the Harpy attack in the streets, and Barristan, out in the city, dies fighting them.',
+      },
+    ),
+    onScreen(
+      [45, 295],
+      { it: 'Le grandi famiglie', en: 'The great families' },
+      {
+        it: 'Daario e [[daenerys-targaryen|Daenerys]] vegliano il corpo di [[barristan-selmy|ser Barristan]], e [[hizdahr-zo-loraq|Hizdahr]] viene a porgere le condoglianze. Daario propone di ritirarsi intorno alla piramide e dare la caccia ai Figli dell’Arpia da lì; Daenerys sceglie invece un’altra idea di Daario e fa arrestare i capi delle grandi famiglie, Hizdahr compreso. Nelle catacombe Daario spinge uno dei prigionieri verso i draghi, e [[rhaegal|Rhaegal]] brucia vivo quell’uomo prima che Rhaegal e [[viserion|Viserion]] lo divorino. Più tardi Daenerys racconta a [[missandei|Missandei]] che Daario vorrebbe farle giustiziare tutti i Grandi Padroni.',
+        en: 'Daario and [[daenerys-targaryen|Daenerys]] keep watch over [[barristan-selmy|Ser Barristan]]’s body, and [[hizdahr-zo-loraq|Hizdahr]] comes to offer his condolences. Daario suggests pulling back around the pyramid and hunting the Sons of the Harpy from there; instead Daenerys takes up another of his ideas and has the heads of the great families seized, Hizdahr among them. In the catacombs Daario pushes one of the captives toward the dragons, and [[rhaegal|Rhaegal]] burns that man alive before Rhaegal and [[viserion|Viserion]] devour him. Later Daenerys tells [[missandei|Missandei]] that Daario wants her to execute all the Great Masters.',
+      },
+    ),
+    onScreen(
+      [47, 315],
+      { it: 'Una proposta', en: 'A proposal' },
+      {
+        it: 'A letto con [[daenerys-targaryen|Daenerys]], Daario le chiede se presto [[hizdahr-zo-loraq|Hizdahr]] prenderà lì il posto di Daario, e Daenerys trova divertente la gelosia di Daario. Daario si propone come marito al posto di Hizdahr, e Daenerys rifiuta. Allora Daario le consiglia di far arrestare tutti i Grandi, i Saggi e i Buoni Padroni il giorno in cui riapriranno le fosse da combattimento, e di farli giustiziare. Daenerys inorridisce: è una regina, non una macellaia.',
+        en: 'In bed with [[daenerys-targaryen|Daenerys]], Daario asks whether [[hizdahr-zo-loraq|Hizdahr]] will soon take Daario’s place there, and Daenerys finds Daario’s jealousy amusing. Daario offers himself as her husband instead of Hizdahr, and Daenerys refuses. Daario then advises her to seize all the Great, Wise and Good Masters on the day the fighting pits reopen, and have them executed. Daenerys is horrified: she is a queen, not a butcher.',
+      },
+    ),
+    onScreen(
+      [49, 324],
+      { it: 'Velocità contro stazza', en: 'Speed against size' },
+      {
+        it: 'Nel palco reale della grande fossa Daario consiglia a [[daenerys-targaryen|Daenerys]] di puntare sul combattente più piccolo, perché la velocità batte la stazza, mentre fa roteare il pugnale intorno alla testa di [[hizdahr-zo-loraq|Hizdahr]]; vince il più grosso, come aveva previsto Hizdahr. [[jorah-mormont|Jorah]] vince la mischia, poi scaglia una lancia contro un Figlio dell’Arpia che si avvicinava alle spalle di Daario. Quando attaccano i Figli dell’Arpia, Daario ne uccide molti e vede Hizdahr pugnalato più e più volte. Con Jorah, Daario porta Daenerys al centro della fossa, dove li accerchiano, finché scende [[drogon|Drogon]]. Daario guarda Daenerys volare via in groppa al drago.',
+        en: 'In the royal box of the great pit, Daario tells [[daenerys-targaryen|Daenerys]] to bet on the smaller fighter, since speed beats size, while twirling his dagger around [[hizdahr-zo-loraq|Hizdahr]]’s head; the larger man wins, as Hizdahr predicted. [[jorah-mormont|Jorah]] wins the melee, then hurls a spear into a Son of the Harpy creeping up behind Daario. As the Sons of the Harpy attack, Daario kills many of them and sees Hizdahr stabbed again and again. With Jorah, Daario takes Daenerys to the middle of the pit, where they are surrounded, until [[drogon|Drogon]] comes down. Daario watches Daenerys fly away on the dragon’s back.',
+      },
+    ),
+    onScreen(
+      [50, 327],
+      { it: 'La partenza', en: 'Riding out' },
+      {
+        it: 'Ora che [[daenerys-targaryen|Daenerys]] è volata via su [[drogon|Drogon]], Daario discute nella sala del trono con [[tyrion-lannister|Tyrion]] e [[jorah-mormont|Jorah]] del tradimento di Jorah, ma decidono di non giudicare nulla senza la regina. Drogon è stato visto portarla verso nord, e Daario e Jorah andranno a cercarla. Daario rifiuta di portare con sé Tyrion o [[grey-worm|Verme Grigio]], ancora convalescente: Verme Grigio deve comandare gli Immacolati e tenere la città sotto controllo, e Tyrion è l’unico con esperienza politica. Con l’aiuto di [[missandei|Missandei]], dice Daario, i due terranno Meereen. Poi Daario e Jorah partono a cavallo.',
+        en: 'With [[daenerys-targaryen|Daenerys]] gone, Daario argues in the throne room with [[tyrion-lannister|Tyrion]] and [[jorah-mormont|Jorah]] over Jorah’s betrayal, but they agree to judge nothing without the queen. [[drogon|Drogon]] was seen carrying her north, and Daario and Jorah will go after her. Daario refuses to take Tyrion or [[grey-worm|Grey Worm]], who is still recovering: Grey Worm must command the Unsullied and keep the city under control, while Tyrion is the only one with political experience. With [[missandei|Missandei]]’s help, Daario says, the two can hold Meereen. Then Daario and Jorah ride out.',
       },
     ),
   ],
