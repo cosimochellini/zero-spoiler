@@ -23,6 +23,10 @@ const EPISODE_48 = `${SHOW}Hardhome_(episode)`
 const EPISODE_49 = `${SHOW}The_Dance_of_Dragons_(episode)`
 const EPISODE_50 = `${SHOW}Mother's_Mercy`
 const ASOS_AWOIAF = `${AWOIAF}A_Storm_of_Swords-Chapter_`
+// A Feast for Crows (#1835). A Wiki of Ice and Fire's page is
+// `${AFFC_AWOIAF}N`, N counting from the chapter after the prologue, so the
+// site chapter is 226 + N; the prologue is site chapter 226. The fifth stage
+// is the whole book, to chapter 45 (site 271).
 const AFFC_AWOIAF = `${AWOIAF}A_Feast_for_Crows-Chapter_`
 const WALL_223 = `${ASOS_AWOIAF}79`
 // The King’s Landing cast of the fifth stage (#1866): Cersei I to X and

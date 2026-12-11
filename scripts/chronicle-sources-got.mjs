@@ -127,13 +127,6 @@ const ASOS_AWOIAF = `${AWOIAF}A_Storm_of_Swords-Chapter_`
 /* eslint-enable @typescript-eslint/no-unused-vars -- back on after the A Storm of Swords pattern */
 /* eslint-disable-next-line @typescript-eslint/no-unused-vars -- cited by the season-4 chronicles of #1746 */
 const ASOS_EPILOGUE = `${AWOIAF}A_Storm_of_Swords-Epilogue`
-// A Feast for Crows (#1835). A Wiki of Ice and Fire's page is
-// `${AFFC_AWOIAF}N`, N counting from the chapter after the prologue, so the
-// site chapter is 226 + N; the prologue is site chapter 226. The fifth stage
-// is the whole book, to chapter 45 (site 271).
-/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-5 chronicles of #1841 */
-const AFFC_PROLOGUE = `${AWOIAF}A_Feast_for_Crows-Prologue`
-/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the A Feast for Crows pattern */
 // The Essos and Qarth cast of the second stage (#1478): Daenerys I to V of
 // A Clash of Kings, site chapters 86, 101, 114, 122 and 137.
 const ACOK_12 = `${ACOK_AWOIAF}12`
