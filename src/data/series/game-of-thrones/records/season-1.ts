@@ -4663,9 +4663,10 @@ export const season1: ThronesSaga = {
         // the Water Gardens, "Unbowed, Unbent, Unbroken" (episode 46), and
         // Prince Doran receives him and agrees to send Myrcella home with
         // him, "The Dance of Dragons" (episode 49). The books' Jaime never
-        // goes to Dorne; chapters 247 and 266 only order them.
+        // goes to Dorne; chapter 247 and The Watcher of A Dance with Dragons
+        // (310), where his 49 story sits, only order them.
         { episode: 46, chapter: 247, source: 'episode', value: 'captured' },
-        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
+        { episode: 49, chapter: 310, source: 'episode', value: 'alive' },
         { episode: 72, chapter: 344, source: 'episode', value: 'deceased' },
       ],
     },
@@ -5334,10 +5335,11 @@ export const season1: ThronesSaga = {
         // after the fight in the Water Gardens, "Unbowed, Unbent, Unbroken"
         // (episode 46), and Prince Doran lets him go with Jaime, "The Dance
         // of Dragons" (episode 49). The books' Bronn never goes to Dorne;
-        // chapters 247 and 266, which the episodes adapt for the plot in the
-        // Water Gardens, only order them.
+        // chapter 247, which episode 46 adapts for the plot in the Water
+        // Gardens, and The Watcher of A Dance with Dragons (310), where his 49
+        // story sits, only order them.
         { episode: 46, chapter: 247, source: 'episode', value: 'captured' },
-        { episode: 49, chapter: 266, source: 'episode', value: 'alive' },
+        { episode: 49, chapter: 310, source: 'episode', value: 'alive' },
       ],
     },
     'shae': {

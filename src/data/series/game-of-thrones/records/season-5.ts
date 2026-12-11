@@ -379,6 +379,7 @@ export const season5: ThronesSaga = {
     // way, by The Queenmaker, which "Unbowed, Unbent, Unbroken" adapts.
     'doran-martell': {
       relationships: season5Relationships['doran-martell'],
+      chronicle: season5Chronicles['doran-martell'],
       role: { it: 'Principe di Dorne', en: 'Prince of Dorne' },
       log: {
         it: 'La gotta gli ha tolto l’uso delle gambe. Non vuole la guerra per la morte del fratello Oberyn, ucciso in un processo per singolar tenzone: per la legge non è un omicidio. Chi era più vicino a Oberyn vuole vendetta sui Lannister, e Doran la nega.',
@@ -395,6 +396,7 @@ export const season5: ThronesSaga = {
     },
     'areo-hotah': {
       relationships: season5Relationships['areo-hotah'],
+      chronicle: season5Chronicles['areo-hotah'],
       role: {
         it: 'Capitano delle guardie del principe Doran',
         en: 'Captain of Prince Doran’s guards',
@@ -415,6 +417,7 @@ export const season5: ThronesSaga = {
     // Show only: his log is "Unbowed, Unbent, Unbroken"'s (episode 46).
     'trystane-martell': {
       relationships: season5Relationships['trystane-martell'],
+      chronicle: season5Chronicles['trystane-martell'],
       role: [
         {
           episode: 46,
@@ -457,6 +460,7 @@ export const season5: ThronesSaga = {
     },
     'obara-sand': {
       relationships: season5Relationships['obara-sand'],
+      chronicle: season5Chronicles['obara-sand'],
       role: {
         it: 'Figlia bastarda maggiore di Oberyn Martell',
         en: 'Oberyn Martell’s eldest bastard daughter',
@@ -495,6 +499,7 @@ export const season5: ThronesSaga = {
     // Sand), a later threshold kept (#852); episode 49 only orders it.
     'nymeria-sand': {
       relationships: season5Relationships['nymeria-sand'],
+      chronicle: season5Chronicles['nymeria-sand'],
       role: {
         it: 'Figlia bastarda di Oberyn Martell',
         en: 'Bastard daughter of Oberyn Martell',
@@ -519,6 +524,7 @@ export const season5: ThronesSaga = {
     // Books only, as Nymeria above, released with her at 310.
     'tyene-sand': {
       relationships: season5Relationships['tyene-sand'],
+      chronicle: season5Chronicles['tyene-sand'],
       role: {
         it: 'Figlia bastarda di Oberyn Martell',
         en: 'Bastard daughter of Oberyn Martell',
@@ -545,6 +551,7 @@ export const season5: ThronesSaga = {
     // (266).
     'arianne-martell': {
       relationships: season5Relationships['arianne-martell'],
+      chronicle: season5Chronicles['arianne-martell'],
       role: [
         {
           episode: 42,
@@ -589,6 +596,7 @@ export const season5: ThronesSaga = {
     // Books only: The Queenmaker (247).
     'gerold-dayne': {
       relationships: season5Relationships['gerold-dayne'],
+      chronicle: season5Chronicles['gerold-dayne'],
       role: {
         it: 'Cavaliere di Alto Eremo, detto Stella Nera',
         en: 'Knight of High Hermitage, called Darkstar',
@@ -620,6 +628,7 @@ export const season5: ThronesSaga = {
     // her life to the god (A Wiki of Ice and Fire, Chapter 22 and Waif).
     'waif': {
       relationships: season5Relationships.waif,
+      chronicle: season5Chronicles.waif,
       role: {
         it: 'Serva del Dio dei Mille Volti',
         en: 'Servant of the Many-Faced God',
@@ -647,6 +656,7 @@ export const season5: ThronesSaga = {
     // Ice and Fire Wiki, Ternesio Terys).
     'ternesio-terys': {
       relationships: season5Relationships['ternesio-terys'],
+      chronicle: season5Chronicles['ternesio-terys'],
       role: {
         it: 'Capitano di una nave mercantile di Braavos',
         en: 'Captain of a Braavosi trading ship',
@@ -677,6 +687,7 @@ export const season5: ThronesSaga = {
     // names neither trade.
     'brusco': {
       relationships: season5Relationships.brusco,
+      chronicle: season5Chronicles.brusco,
       role: { it: 'Uomo di Braavos', en: 'Man of Braavos' },
       log: {
         it: 'Vive a Braavos. Arya, che in città si fa chiamare con un altro nome, lo incontra mentre vende molluschi per le strade.',
