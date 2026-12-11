@@ -1200,6 +1200,8 @@
       "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
       "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_%28episode%29",
       "https://iceandfire.fandom.com/wiki/Eddard_I_-_A_Game_of_Thrones",
+      "https://gameofthrones.fandom.com/wiki/High_Sparrow_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy_(episode)",
       "https://gameofthrones.fandom.com/wiki/Missandei",
       "https://gameofthrones.fandom.com/wiki/Hizdahr_zo_Loraq"
     ],
@@ -1219,6 +1221,7 @@
       "Stage 5 (#1848), show only: role \"Adviser to Daenerys Targaryen, helping run Meereen in the queen's absence\" at 50 (\"Mother's Mercy\", Daario leaves him with Grey Worm and Missandei to keep the city), ordered at 327, The Queensguard (Chapter 55), as #1847 orders Grey Worm's and Missandei's steps.",
       "Stage 5 (#1848): the Italian role and affiliation texts are mine (“Fuggiasco, in viaggio verso est…”, “Consigliere di Daenerys Targaryen” and the slave and captive steps), unchecked against the dub or the Mondadori edition. Neither the episodes nor the books were viewed: the steps rest on the Game of Thrones Wiki's season-5 synopses and A Wiki of Ice and Fire's cached chapter synopses.",
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
+      "Chronicles (#1872), the show’s alone: the stories of episodes 41 to 47 rest on the Game of Thrones Wiki’s synopses of those episodes and its Tyrion Lannister and Jorah Mormont pages; the episodes were not viewed. Each is ordered at the A Dance with Dragons chapter its episode page lists for Tyrion (277 for 41 and 42, 299 for 43 and 44, 305 for 45, 312 for 46, 319 for 47), at his step’s pair where the episode has one (#852). Nothing of A Dance with Dragons is told on the book side, and A Feast for Crows has no Tyrion chapter, so he has no book story. His Meereen episodes, 48 to 50, are the Meereen group’s (#1871).",
       "Chronicles (#1871), the show’s alone: the stories of episodes 48, 49, 50 rest on the Game of Thrones Wiki’s Meereen synopses of those episodes and the character pages listed above; the episodes were not viewed. A Feast for Crows has no Meereen chapter and the books tell this Meereen in A Dance with Dragons, past the stage, so there is no book story (#852). Each is ordered by a chapter its episode page lists, or by the pair of the step it tells: 48 at 338; 49 at 329; 50 at 327. Only the Meereen scenes of 48 to 50; the road stories are #1872’s."
     ]
   },
@@ -1787,7 +1790,11 @@
       "https://gameofthrones.fandom.com/wiki/The_Wars_To_Come",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_3",
       "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_17",
-      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy"
+      "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
+      "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White",
+      "https://gameofthrones.fandom.com/wiki/High_Sparrow_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_4",
+      "https://awoiaf.westeros.org/index.php/A_Feast_for_Crows-Chapter_8"
     ],
     "unverified": [
       "Italian title 'Maestro dei sussurri' is it.wikipedia's form; the Mondadori books may say otherwise, but the dub governs.",
@@ -1798,7 +1805,8 @@
       "Stage 5 (#1848): his single role becomes a timeline. \"Master of whisperers, vanished from the Red Keep\" at 41 / 229 (\"The Wars To Come\", in Pentos with Tyrion and unable to return; Cersei I, Chapter 3, Cersei finds him absent and sends Ser Meryn to find him, told through her thoughts: owner check, else 243).",
       "Stage 5 (#1848): role \"Former master of whisperers, vanished from the Red Keep\" at 42 / 243, the pair of Qyburn's step (#1842); Cersei IV, Chapter 17, has Qyburn replace Varys on the council. Affiliation \"Former member of the small council\" books only at 243 (42 orders it), and \"Supporter of House Targaryen\" show only at 41 (he tells Tyrion he and Illyrio worked to restore House Targaryen), ordered at 233 (Cersei II, which the episode adapts), before the books' own step at 243.",
       "Stage 5 (#1848), show only: role \"Former master of whisperers, come to Meereen to join Tyrion Lannister\" at 50 (\"Mother's Mercy\", he walks up to Tyrion on the walls and offers his little birds), ordered at 327 (The Queensguard), as Tyrion's step of the episode.",
-      "Stage 5 (#1848): the Italian role and affiliation texts are mine (“Sostenitore di Casa Targaryen”, “Ex membro del concilio ristretto” and the role steps), unchecked against the dub or the Mondadori edition. Neither the episodes nor the books were viewed: the steps rest on the Game of Thrones Wiki's season-5 synopses and A Wiki of Ice and Fire's cached chapter synopses."
+      "Stage 5 (#1848): the Italian role and affiliation texts are mine (“Sostenitore di Casa Targaryen”, “Ex membro del concilio ristretto” and the role steps), unchecked against the dub or the Mondadori edition. Neither the episodes nor the books were viewed: the steps rest on the Game of Thrones Wiki's season-5 synopses and A Wiki of Ice and Fire's cached chapter synopses.",
+      "Chronicles (#1872): the show stories rest on the Game of Thrones Wiki’s synopses of episodes 41, 42, 43 and 50 and its Varys page; the episodes were not viewed. They are ordered at 233 (his affiliation step), 277 and 294 (the Tyrion chapters the episode pages list) and 327 (his role step) (#852). He has no scene in A Feast for Crows: the book stories at 41/229 and 42/243, the pairs of his role steps, tell his absence from A Wiki of Ice and Fire’s cached synopses of Feast chapters 3, 4, 8 and 17 (sites 229, 230, 234 and 243); the chapters’ own text was not read."
     ]
   },
   "pycelle": {
@@ -2238,7 +2246,9 @@
       "https://gameofthrones.fandom.com/wiki/Hardhome_%28episode%29",
       "https://gameofthrones.fandom.com/wiki/Mother's_Mercy",
       "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_%28episode%29",
-      "https://gameofthrones.fandom.com/wiki/Yezzan_zo_Qaggaz"
+      "https://gameofthrones.fandom.com/wiki/Yezzan_zo_Qaggaz",
+      "https://gameofthrones.fandom.com/wiki/High_Sparrow_(episode)",
+      "https://gameofthrones.fandom.com/wiki/Sons_of_the_Harpy_(episode)"
     ],
     "unverified": [
       "That the show’s episode 1 makes clear he knows the Dothraki well (summary). The books say so at site chapter 4.",
@@ -2253,6 +2263,7 @@
       "Stage 5 (#1848), show only, role \"Knight banished again by Daenerys, back in the fighting pits by choice\" and status alive at 48 (\"Hardhome\": Daenerys exiles him from the city; he returns to Yezzan and offers to fight; the Yezzan page has Yezzan note he is now free), ordered at 338 (Tyrion XII).",
       "Stage 5 (#1848), show only: role \"Knight banished by Daenerys, winner of the melee in the great pit\" at 49 (\"The Dance of Dragons\", the last fighter standing before the Sons of the Harpy attack), ordered at 329, Tyrion XI (Chapter 57), which the episode page lists for the games; role \"Banished knight, gone with Daario Naharis in search of Daenerys\" at 50 (\"Mother's Mercy\"), ordered at 327 as #1847's Daario step. The books' Jorah stays a slave past the stage.",
       "Stage 5 (#1848): the Italian role texts are mine (the captor, captive, slave, pit and banished-knight steps, “grande fossa” included), unchecked against the dub or the Mondadori edition. Neither the episodes nor the books were viewed: the steps rest on the Game of Thrones Wiki's season-5 synopses and A Wiki of Ice and Fire's cached chapter synopses.",
+      "Chronicles (#1872), the show’s alone: the stories of episodes 43 to 47 rest on the Game of Thrones Wiki’s synopses of those episodes and its Jorah Mormont page; the episodes were not viewed. Each is ordered as Tyrion’s of the same episode is (299, 299, 305, 312, 319), at his step’s pair where he has one (#852). A Feast for Crows does not show him, so he has no book story. His Meereen episodes, 48 to 50, are the Meereen group’s (#1871).",
       "Chronicles (#1871), the show’s alone: the stories of episodes 48, 49, 50 rest on the Game of Thrones Wiki’s Meereen synopses of those episodes and the character pages listed above; the episodes were not viewed. A Feast for Crows has no Meereen chapter and the books tell this Meereen in A Dance with Dragons, past the stage, so there is no book story (#852). Each is ordered by a chapter its episode page lists, or by the pair of the step it tells: 48 at 338; 49 at 329; 50 at 327. Only the Meereen scenes of 48 to 50; the road stories are #1872’s."
     ]
   },
