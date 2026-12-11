@@ -1366,6 +1366,15 @@ export const season3Chronicles = {
         en: '[[jon-snow|Jon]] comes from the Watch to treat with Mance, under secret orders to kill him. Mance knows the Watch is nearly out of supplies. He shows Jon the Horn of Winter and says he will not blow it: without the Wall his people, fleeing the Others, would find no refuge. He offers the Horn for passage south, and threatens to have [[tormund|Tormund]] blow the Horn of Winter in three days if refused. Knights attack from the east and the north, shouting for [[stannis-baratheon|Stannis]], and Mance is surrounded and taken. In Mance’s tent [[dalla|Dalla]] gives birth, with [[val|Val]] at her side.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [41, 282],
+      { it: 'Il re del popolo libero', en: 'The free folk’s king' },
+      {
+        it: '[[stannis-baratheon|Stannis]] vuole che i bruti combattano per lui contro i Bolton, e manda [[jon-snow|Jon Snow]] a convincere Mance a piegare il ginocchio in cambio di libertà e terre. Mance rifiuta: agli occhi della sua gente inginocchiarsi sarebbe una debolezza imperdonabile. Poiché non combatterà per Stannis, viene condannato al rogo. La notte dell’esecuzione Mance si presenta davanti a Stannis e, pur non potendo piegare il ginocchio, augura al re buona fortuna nelle guerre che verranno. [[melisandre|Melisandre]] accende la pira. Quando Mance comincia a urlare, una freccia scoccata da Jon gli trafigge il petto, e Mance muore prima che le fiamme facciano il peggio.',
+        en: '[[stannis-baratheon|Stannis]] wants the wildlings to fight for him against the Boltons, and sends [[jon-snow|Jon Snow]] to persuade Mance to bend the knee in exchange for freedom and land. Mance refuses: in the eyes of his people, kneeling would be an unforgivable weakness. Since he will not fight for Stannis, he is sentenced to burn. On the night of the execution Mance stands before Stannis, and though he cannot bend the knee, he wishes the king luck in the wars to come. [[melisandre|Melisandre]] lights the pyre. As Mance begins to scream, an arrow shot by Jon pierces his chest, and he dies before the flames do their worst.',
+      },
+    ),
   ],
   'tormund': [
     inBooks(
@@ -1446,6 +1455,31 @@ export const season3Chronicles = {
       {
         it: 'Quando [[jon-snow|Jon]] arriva a trattare con [[mance-rayder|Mance]], Tormund è il primo ad accoglierlo. Tormund porta Jon alla tenda di Mance e difende il diritto di Jon a parlare. Mance minaccia di far suonare a Tormund il Corno dell’Inverno e di far crollare la Barriera. Poi i cavalieri di [[stannis-baratheon|Stannis]] piombano sull’accampamento. Tormund guida contro di loro tre file di lancieri, ma i cavalieri li prendono sul fianco e le file si spezzano.',
         en: 'When [[jon-snow|Jon]] comes to treat with [[mance-rayder|Mance]], Tormund is the first to greet him. Tormund brings Jon to Mance’s tent and stands up for Jon’s right to speak. Mance threatens to have Tormund blow the Horn of Winter and bring down the Wall. Then [[stannis-baratheon|Stannis]]’s knights fall on the camp. Tormund leads three lines of spearmen against them, but the knights strike their flank and the lines break.',
+      },
+    ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [45, 325],
+      { it: 'Senza catene', en: 'Unchained' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] offre un’alleanza a Tormund, che è in catene: se Tormund radunerà i bruti oltre la Barriera, Jon aprirà i cancelli e darà loro terre a sud, e in cambio i bruti combatteranno al fianco dei Guardiani della notte quando arriveranno gli Estranei. Tormund è riluttante, così Jon gli toglie le catene. Allora Tormund rivela dove si è radunata la maggior parte dei bruti. Jon offre cavalli e uomini, ma Tormund dice che serviranno delle navi, e Jon le chiederà a [[stannis-baratheon|Stannis]]. L’ultima condizione di Tormund è che Jon vada con lui, perché il popolo libero non tema una trappola.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] offers the chained Tormund an alliance: if Tormund rallies the wildlings beyond the Wall, Jon will open the gates and give them land south of it, and in return they will fight beside the Night’s Watch when the White Walkers come. Tormund is reluctant, so Jon unlocks his chains. Tormund then reveals where most of the wildlings have gathered. Jon offers horses and men, but Tormund says they will need ships, which Jon will borrow from [[stannis-baratheon|Stannis]]. Tormund’s last condition is that Jon come with him, so that the free folk fear no trap.',
+      },
+    ),
+    onScreen(
+      [48, 341],
+      { it: 'Il bastone del capo', en: 'A chief’s staff' },
+      {
+        it: 'Tormund e [[jon-snow|Jon Snow]] sbarcano ad Aspra Dimora. Un capo dei bruti insulta Tormund perché sta con un corvo, e Tormund lo uccide a colpi del bastone dello stesso capo. Quando gli anziani scoprono che Jon ha ucciso [[mance-rayder|Mance]] con una freccia, fanno per ucciderlo, ma Tormund racconta come Jon abbia risparmiato a Mance il fuoco voluto da [[stannis-baratheon|Stannis]]. Alcuni capi si convincono, altri se ne vanno. Mentre si caricano le barche, gli Estranei attaccano con un esercito di morti, e Tormund combatte per trattenerli. Con Jon ed [[eddison-tollett|Edd]] raggiunge l’ultima barca, e dall’acqua guardano i bruti uccisi rialzarsi.',
+        en: 'Tormund and [[jon-snow|Jon Snow]] land at Hardhome. A wildling chief insults Tormund for siding with a crow, and Tormund beats him to death with the chief’s own staff. When the elders learn that Jon shot [[mance-rayder|Mance]], they move to kill him, but Tormund tells how Jon spared Mance the fire [[stannis-baratheon|Stannis]] meant for him. Some leaders are convinced, others leave. As the boats load, the White Walkers attack with a host of the dead, and Tormund fights to hold them off. With Jon and [[eddison-tollett|Edd]] he reaches the last boat, and from the water they watch the slain wildlings rise.',
+      },
+    ),
+    onScreen(
+      [49, 330],
+      { it: 'Di nuovo alla Barriera', en: 'Back to the Wall' },
+      {
+        it: 'Tormund e [[jon-snow|Jon Snow]] tornano alla Barriera con le poche migliaia di bruti sopravvissuti ad Aspra Dimora. Davanti al cancello di Castello Nero [[alliser-thorne|Alliser Thorne]] esita per un momento di tensione, poi dà l’ordine di aprirlo. Migliaia di bruti attraversano la Barriera ed entrano a Castello Nero, tra cui molte donne e bambini e perfino un gigante, sotto gli sguardi ostili di molti uomini dei Guardiani della notte.',
+        en: 'Tormund and [[jon-snow|Jon Snow]] come back to the Wall with the few thousand wildlings who survived Hardhome. Before the gate of Castle Black [[alliser-thorne|Alliser Thorne]] hesitates for a tense moment, then gives the order to open it. Thousands of wildlings come through the Wall into Castle Black, many women and children among them and even a giant, while many men of the Night’s Watch glare at them.',
       },
     ),
   ],
