@@ -392,6 +392,22 @@ export const season5: ThronesSaga = {
           chapter: 228,
           value: { it: 'Casa Martell', en: 'House Martell' },
         },
+        // #1874, the books' alone: in The Princess in the Tower (A Feast for
+        // Crows 40, site 266) he tells Arianne he has worked at Tywin's
+        // downfall since he learned of Elia and her children, that Quentyn
+        // has gone east for their heart's desire, and presses a cyvasse
+        // dragon into her hand (A Wiki of Ice and Fire, the chapter). The
+        // show never tells the pact; episode 49, where Arianne's heir step
+        // sets the same chapter, only orders it.
+        {
+          episode: 49,
+          chapter: 266,
+          source: 'chapter',
+          value: {
+            it: 'Sostenitore di Casa Targaryen',
+            en: 'Supporter of House Targaryen',
+          },
+        },
       ],
     },
     'areo-hotah': {
@@ -1531,7 +1547,7 @@ export const season5: ThronesSaga = {
         it: 'La prima delle figlie bastarde di Oberyn Martell, le Serpi delle Sabbie.',
         en: 'The first of Oberyn Martell’s bastard daughters, the Sand Snakes.',
       },
-      visual: { art: 'obara-sand', tint: 'vermilion' },
+      visual: { art: 'obara-sand', tint: 'orange' },
     },
     // Books only: The Captain of Guards (228), where she meets Doran on the
     // road to Sunspear; the synopsis calls her Lady Nym, and the lines
@@ -1967,7 +1983,7 @@ export const season5: ThronesSaga = {
         it: 'La sorella di Tywin Lannister, sposata con Emmon Frey.',
         en: 'Tywin Lannister’s sister, married to Emmon Frey.',
       },
-      visual: { art: 'genna-lannister', tint: 'red' },
+      visual: { art: 'genna-lannister', tint: 'ocher' },
     },
     // Books: Jaime V (site chapter 259), to Jaime: "a just overlord in
     // Emmon Frey" (A Wiki of Ice and Fire, Emmon Frey, quotes, citing

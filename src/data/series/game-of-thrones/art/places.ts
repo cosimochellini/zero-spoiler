@@ -509,13 +509,11 @@ const GREAT_SEPT: Stroke[] = [
 ]
 
 /**
- * Riverrun: the wedge of a castle in the fork where two rivers meet, its
- * point towards the viewer with the water gate at its foot and the Tully
- * trout flying over it, where Catelyn returns by boat in Catelyn XI
- * (chapter 72) and the show buries Hoster Tully in episode 23. The right
- * wall turns away and is hatched; the accent is the trout banner.
+ * Riverrun's wedge of a castle in the fork where two rivers meet, its point
+ * towards the viewer with the water gate at its foot, the rivers and the
+ * sea, without its banner: what both of its drawings share.
  */
-const RIVERRUN: Stroke[] = [
+const RIVERRUN_CASTLE: Stroke[] = [
   { d: 'M68 142 V74 H92 V142' },
   { d: 'M68 86 L30 72 M68 136 L30 114 M92 86 L130 72 M92 136 L130 114' },
   { d: 'M20 116 V60 H32 V112 M128 112 V60 H140 V116' },
@@ -526,10 +524,6 @@ const RIVERRUN: Stroke[] = [
   { d: 'M72 142 V128 Q80 118 88 128 V142', role: 'soft' },
   { d: 'M76 142 V126 M80 142 V122 M84 142 V126', role: 'soft' },
   {
-    d: 'M80 69 V40 M80 40 H100 L95 46 L100 52 H80 M84 46 Q89 42 94 46 Q89 50 84 46 L82 44 M84 46 L82 48',
-    role: 'accent',
-  },
-  {
     d: 'M100 92 l6 -3 M106 104 l6 -3 M112 116 l6 -3 M134 72 l4 -2 M134 86 l4 -2',
     role: 'ambient',
   },
@@ -538,6 +532,34 @@ const RIVERRUN: Stroke[] = [
     role: 'ambient',
   },
   ...SEA,
+]
+/**
+ * Riverrun: the castle with the Tully trout flying over it, where Catelyn
+ * returns by boat in Catelyn XI (chapter 72) and the show buries Hoster
+ * Tully in episode 23. The right wall turns away and is hatched; the accent
+ * is the trout banner.
+ */
+const RIVERRUN: Stroke[] = [
+  ...RIVERRUN_CASTLE,
+  {
+    d: 'M80 69 V40 M80 40 H100 L95 46 L100 52 H80 M84 46 Q89 42 94 46 Q89 50 84 46 L82 44 M84 46 L82 48',
+    role: 'accent',
+  },
+]
+/**
+ * Riverrun yielded: the same castle with its banner struck and the staff
+ * bare, its halyard slack, which is the accent. The show's Edmure orders
+ * the garrison to yield in "No One" (episode 58); in the books he has
+ * turned the castle over to the Lannisters by Jaime VII of A Feast for
+ * Crows (chapter 270), the first chapter that tells it, hauling down the
+ * Stark direwolf as the token of surrender. The show drapes the Lannister
+ * and Frey banners on the walls; no book page names a banner raised, so
+ * the drawing keeps to what both media share and draws no new banner
+ * (#1874).
+ */
+const RIVERRUN_YIELDED: Stroke[] = [
+  ...RIVERRUN_CASTLE,
+  { d: `M80 69 V40 ${circle(80, 37, 3)} M80 42 Q86 54 81 66`, role: 'accent' },
 ]
 
 /**
@@ -2740,23 +2762,33 @@ const WATER_GARDENS: Stroke[] = [
 ]
 
 /**
- * Hardhome: wildling huts behind a palisade of logs on a stony beach, a
- * longboat drawn up at the water, as Jon and Tormund land there in
- * "Hardhome" (episode 48), the show's alone. The huts' far slopes are
- * hatched; the accent is the palisade.
+ * Hardhome as "Hardhome" (episode 48), the show's alone, leaves it: the
+ * village opens in the episode that overruns it, so its one drawing is the
+ * village after the attack (#1874). The palisade of logs broken, two stakes
+ * standing, two snapped and one leaning, its gate fallen flat on the
+ * stones; a hut burning; the longboat pulling off the beach, oars in the
+ * water. No figure and no dead are drawn. Which stakes break and how the
+ * hut burns are drawn by eye. The hut's far slope is hatched; the accent is
+ * the broken palisade.
  */
 const HARDHOME: Stroke[] = [
   {
-    d: 'M20 132 V92 L24 86 L28 92 V132 M36 132 V90 L40 84 L44 90 V132 M52 132 V92 L56 86 L60 92 V132 M68 132 V90 L72 84 L76 90 V132 M84 132 V92 L88 86 L92 92 V132',
+    d: 'M20 132 V92 L24 86 L28 92 V132 M36 132 V90 L40 84 L44 90 V132 M52 132 V114 L55 108 L57 113 L60 110 V132 M70 132 L84 98 L90 96 L90 104 L78 132 M88 132 V120 L91 116 L93 121 L96 118 V132',
     role: 'accent',
   },
-  { d: 'M100 132 V112 L116 96 L132 112 V132' },
-  { d: 'M108 132 V120 H118 V132', role: 'soft' },
+  { d: 'M40 144 L48 136 H84 L76 144 Z' },
+  { d: 'M50 144 L58 136 M60 144 L68 136', role: 'soft' },
+  { d: 'M104 132 V112 L120 96 L136 112 V132' },
+  { d: 'M112 132 V120 H122 V132', role: 'soft' },
+  {
+    d: 'M110 100 Q106 88 114 82 Q114 90 120 86 Q120 74 128 70 Q132 82 126 90 Q132 92 130 102',
+    role: 'soft',
+  },
+  { d: 'M128 104 l4 4 M132 110 l2 2', role: 'ambient' },
   { d: 'M44 84 L56 70 L68 84', role: 'soft' },
-  { d: 'M124 104 l4 4 M128 110 l2 2', role: 'ambient' },
   { d: 'M10 140 H150', role: 'ambient', dashed: true },
-  { d: 'M104 146 Q120 154 140 150 L146 142 H100 Z' },
-  { d: 'M30 144 l3 -2 M54 146 l3 -2 M76 143 l3 -2', role: 'ambient' },
+  { d: 'M100 152 Q118 160 140 156 L148 148 H98 Z' },
+  { d: 'M108 152 l-8 8 M118 154 l-8 8 M128 154 l-8 8', role: 'soft' },
   ...SEA,
 ]
 
@@ -2812,8 +2844,11 @@ const PEBBLETON: Stroke[] = [
 /**
  * Hammerhorn: a squat square castle of grey stone on a cliff, cave mouths
  * of old mines in the rock beneath it, where Lord Goodbrother receives
- * Aeron in The Prophet (chapter 227), the books' alone. The cliff's far
- * side is hatched; the accent is the castle's iron gate.
+ * Aeron in The Prophet (chapter 227), the books' alone. The mine mouths
+ * are two dark openings, a wide one low on the left and a small one high
+ * on the right, hatched, so that they never pair into eyes under the gate
+ * (#1874). The cliff's far side is hatched; the accent is the castle's
+ * iron gate.
  */
 const HAMMERHORN: Stroke[] = [
   { d: 'M14 150 L28 104 H132 L146 150' },
@@ -2826,7 +2861,13 @@ const HAMMERHORN: Stroke[] = [
     d: 'M72 104 V84 H88 V104 M76 84 V104 M80 84 V104 M84 84 V104',
     role: 'accent',
   },
-  { d: 'M46 132 Q52 122 58 132 M96 140 Q104 128 112 140', role: 'soft' },
+  {
+    d: 'M30 146 Q30 130 42 128 Q56 130 56 146 Z M108 122 Q109 114 115 113 Q121 114 121 122 Z',
+  },
+  {
+    d: 'M35 144 l8 -11 M42 145 l9 -12 M49 145 l5 -7 M111 121 l5 -6 M116 121 l3 -4',
+    role: 'ambient',
+  },
   {
     d: 'M120 72 l-6 3 M120 88 l-6 3 M136 118 l-6 3 M140 134 l-6 3',
     role: 'ambient',
@@ -3606,6 +3647,10 @@ export const placesRedrawn: Redrawings = {
       value: WINTERFELL_BREACHED,
     },
   ],
+  // Yielded (#1874): Edmure orders the garrison to yield in "No One"
+  // (episode 58); A Feast for Crows tells the castle turned over to the
+  // Lannisters in Jaime VII (AFFC 44, site 270).
+  'riverrun': [{ episode: 58, chapter: 270, value: RIVERRUN_YIELDED }],
   'winter-town': [
     { episode: 20, chapter: 143, source: 'chapter', value: WINTER_TOWN_BURNED },
   ],

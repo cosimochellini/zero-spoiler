@@ -2,49 +2,50 @@ import type { Drawings, Redrawings, Stroke } from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
 /**
- * What both of Xhondo's drawings share: the hook, the collar with its
- * clasp, the cloak's shoulders falling to an opening down the front, its
- * drape, a row of feather tips across it and the far side hatched.
+ * What both of Xhondo's drawings share: the peg rail and its hook, the
+ * collar with its clasp, the cloak's squared shoulders falling straight to
+ * the hem, a fold down each side and the feathers hatched across it.
  */
 const FEATHER_CAPE: Stroke[] = [
-  { d: 'M80 24 V34 Q80 38 84 36', role: 'ambient' },
-  { d: 'M66 46 Q80 40 94 46 L96 40 Q80 34 64 40 Z' },
+  { d: 'M50 22 H110', role: 'ambient' },
+  { d: 'M80 22 V32 Q80 38 86 36' },
+  { d: 'M68 46 Q80 40 92 46 L93 40 Q80 34 67 40 Z' },
   { d: circle(80, 43, 3), role: 'soft' },
   {
-    d: 'M66 46 Q50 52 44 70 Q36 110 32 148 M94 46 Q110 52 116 70 Q124 110 128 148 M77 47 Q75 100 74 148 M83 47 Q85 100 86 148',
+    d: 'M68 46 L42 54 Q34 58 35 70 L32 150 M92 46 L118 54 Q126 58 125 70 L128 150',
   },
+  { d: 'M50 64 Q46 100 44 140 M110 64 Q114 100 116 140', role: 'soft' },
   {
-    d: 'M36 112 q1.3 10 4.5 12 q3.1 -2 4.5 -12 M45 112 q1.3 10 4.5 12 q3.1 -2 4.5 -12 M54 112 q1.3 10 4.5 12 q3.1 -2 4.5 -12 M63 112 q1.3 10 4.5 12 q3.1 -2 4.5 -12 M88 112 q1.3 10 4.5 12 q3.1 -2 4.5 -12 M97 112 q1.3 10 4.5 12 q3.1 -2 4.5 -12 M106 112 q1.3 10 4.5 12 q3.1 -2 4.5 -12 M115 112 q1.3 10 4.5 12 q3.1 -2 4.5 -12',
-    role: 'soft',
+    d: 'M38 76 l3 5 l3 -5 M54 80 l3 5 l3 -5 M62 96 l3 5 l3 -5 M40 100 l3 5 l3 -5 M52 112 l3 5 l3 -5 M94 96 l3 5 l3 -5 M100 80 l3 5 l3 -5 M114 76 l3 5 l3 -5 M106 110 l3 5 l3 -5 M116 100 l3 5 l3 -5',
+    role: 'ambient',
   },
-  { d: 'M54 60 Q48 90 46 106 M106 60 Q112 90 114 106', role: 'soft' },
-  { d: 'M118 80 l5 -3 M121 100 l5 -3 M123 124 l5 -3', role: 'ambient' },
 ]
+/** The right half of the cloak's hem, a run of feather tips. */
+const RIGHT_HEM =
+  'M90 150 l3.8 12 l3.8 -12 l3.8 12 l3.8 -12 l3.8 12 l3.8 -12 l3.8 12 l3.8 -12 l3.8 12 l3.8 -12'
 /**
- * Xhondo: his feather cloak hung by its collar from a hook, open down the
- * front, its lower half long feathers ending in a hem of feather tips. In
- * Samwell III (chapter 252), where the record opens, he wears a feather
- * cloak of black and scarlet, and dives into the canal in it to pull Sam
- * out (A Wiki of Ice and Fire, Xhondo Dhoru, citing Chapter 26). The
- * hook, the clasp, the cut and the feathers' shapes are drawn by eye. The
- * accent is the hem. The record is the books'; the ruined cloak is a
- * stage.
+ * Xhondo: his feather cloak hung by its collar from a hook on a peg rail,
+ * open down the front, its feathers hatched across it and its hem a run of
+ * feather tips. In Samwell III (chapter 252), where the record opens, he
+ * wears a feather cloak of black and scarlet, and dives into the canal in
+ * it to pull Sam out (A Wiki of Ice and Fire, Xhondo Dhoru, citing Chapter
+ * 26). The rail, the hook, the clasp, the cut and the feathers' shapes are
+ * drawn by eye. The accent is the hem. The record is the books'; the
+ * ruined cloak is a stage.
  */
 const FEATHER_CLOAK: Stroke[] = [
   ...FEATHER_CAPE,
+  { d: 'M78 47 L70 150 M82 47 L90 150' },
   {
-    d: 'M32 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M42.5 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M53 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M63.5 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M86 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M96.5 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M107 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M117.5 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16',
+    d: `M32 150 l3.8 12 l3.8 -12 l3.8 12 l3.8 -12 l3.8 12 l3.8 -12 l3.8 12 l3.8 -12 l3.8 12 l3.8 -12 ${RIGHT_HEM}`,
     role: 'accent',
   },
-  {
-    d: 'M37.2 124 V160 M47.8 124 V160 M58.2 124 V160 M68.8 124 V160 M91.2 124 V160 M101.8 124 V160 M112.2 124 V160 M122.8 124 V160',
-    role: 'soft',
-  },
+  shadow(80, 172, 46),
 ]
 
 /** One long feather lying loose, its tip at the origin. */
 const LOOSE_FEATHER: Stroke = {
-  d: 'M0 0 Q-6 22 0 40 Q6 22 0 0 M0 4 V36',
+  d: 'M0 0 Q-6 18 0 34 Q6 18 0 0 M0 4 V30',
   role: 'soft',
 }
 
@@ -140,28 +141,31 @@ export const OLDTOWN_DRAWINGS = {
 /** Sam's road to Oldtown drawn again later in the story. */
 export const oldtownRedrawn: Redrawings = {
   xhondo: [
-    // The same cloak ruined: two of its long feathers gone from the hem and
-    // lying fallen under it. A Wiki of Ice and Fire's Xhondo Dhoru page
-    // cites Samwell IV (chapter 261) for the feather cloak ruined when he
-    // dove into the canal, and for Sam giving him his sword and scabbard to
-    // make up for it. The record is the books'; episode 47,
+    // The same cloak ruined, a whole run of the hem's feathers gone on the
+    // left and fallen in a heap under it, and Sam's sword in its scabbard
+    // hung by its belt from the same hook. A Wiki of Ice and Fire's Xhondo
+    // Dhoru page cites Samwell IV (chapter 261) for the feather cloak ruined
+    // when he dove into the canal, and for Sam giving him his sword and
+    // scabbard to make up for it. The record is the books'; episode 47,
     // which adapts the same chapter for Aemon's death, orders it. Which
-    // feathers are lost, and how, is drawn by eye.
+    // feathers are lost, and how the sword hangs, is drawn by eye. The
+    // accent moves to the scabbard.
     {
       episode: 47,
       chapter: 261,
       value: [
         ...FEATHER_CAPE,
+        { d: 'M78 47 L71.6 128 M82 47 L90 150' },
         {
-          d: 'M32 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M53 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M63.5 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M86 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M96.5 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16 M117.5 148 q1.6 14 5.2 16 q3.7 -2 5.2 -16',
-          role: 'accent',
-        },
-        {
-          d: 'M37.2 124 V160 M58.2 124 V160 M68.8 124 V160 M91.2 124 V160 M101.8 124 V160 M122.8 124 V160',
+          d: `M32 150 l3.8 12 l3.8 -12 L42 128 l4 6 l3 -7 l4 5 l3 -6 l4 6 l3 -7 l4 4 L71.6 128 ${RIGHT_HEM}`,
           role: 'soft',
         },
-        { ...LOOSE_FEATHER, transform: 'translate(36 168) rotate(-76)' },
-        { ...LOOSE_FEATHER, transform: 'translate(98 170) rotate(-100)' },
+        { d: 'M80 36 L70 92 M84 36 L92 92 M70 92 Q81 98 92 92', role: 'soft' },
+        { d: `${circle(81, 58, 4)} M78 62 H84 V78 H78 Z M68 78 H94 V83 H68 Z` },
+        { d: 'M76 83 V150 Q81 160 86 150 V83', role: 'accent' },
+        { ...LOOSE_FEATHER, transform: 'translate(30 168) rotate(-84)' },
+        { ...LOOSE_FEATHER, transform: 'translate(36 162) rotate(-104)' },
+        { ...LOOSE_FEATHER, transform: 'translate(46 168) rotate(-66)' },
         { d: 'M14 170 H150', role: 'ambient', dashed: true },
       ],
     },

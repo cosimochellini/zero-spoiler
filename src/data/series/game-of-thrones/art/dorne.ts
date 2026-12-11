@@ -1,4 +1,9 @@
-import type { Drawings, Redrawings, Stroke } from '~/data/art/stroke'
+import {
+  type Drawings,
+  type Redrawings,
+  softened,
+  type Stroke,
+} from '~/data/art/stroke'
 import { circle, ellipse, shadow } from '~/lib/svg/primitives'
 
 /** The ground every Dornish drawing here stands on. */
@@ -9,23 +14,28 @@ const GROUND: Stroke = { d: 'M4 150 H156', role: 'ambient', dashed: true }
  * prince whose gout keeps him from walking. The show keeps him to a
  * wheelchair at the Water Gardens, where he first appears in "The House of
  * Black and White" (episode 42), before his name is said; in the books his
- * wheeled chair carries him in The Captain of Guards (chapter 228). The
- * far wheel shows behind the near one and the far side of the backrest is
- * hatched; the accent is the near wheel's rim.
+ * wheeled chair carries him in The Captain of Guards (chapter 228). It is
+ * drawn as a wooden chair on two wheels (#1874): a tall back with a crest
+ * rail, finials and a pierced splat, an arm with a scrolled end on a turned
+ * post, turned front legs standing on the floor, and no caster and no push
+ * handles. The carving is drawn by eye. The far wheel shows behind the
+ * near one and the far side of the back is hatched; the accent is the near
+ * wheel's rim.
  */
 const WHEELED_CHAIR: Stroke[] = [
   { d: 'M40 100 H100 L112 92 H52 Z' },
-  { d: 'M100 100 L108 40 Q110 34 116 34 L120 34 L112 92' },
-  { d: 'M104 92 L110 44 M108 92 L113 46', role: 'soft' },
-  { d: 'M44 100 V136 M44 126 L28 130 L30 134 L44 132' },
-  { d: circle(44, 143, 7) },
-  { d: 'M50 76 H104 M54 76 V100' },
+  { d: 'M42 106 Q56 100 70 106 Q84 100 98 106', role: 'soft' },
+  { d: 'M100 100 L106 40 M112 92 L118 32 M104 48 Q110 34 120 34' },
+  { d: `${circle(106, 36, 3)} ${circle(118, 28, 3)}` },
+  { d: 'M104 88 Q102 70 108 62 Q112 54 108 46', role: 'soft' },
+  { d: 'M48 76 H104 M48 76 q-6 0 -6 6 q0 4 4 4 M54 76 V100' },
+  { d: 'M44 100 V150 M54 92 V142' },
+  { d: 'M42 116 h4 M42 132 h4 M52 84 h4 M52 92 h4', role: 'soft' },
   { d: circle(92, 120, 30), role: 'accent' },
   {
-    d: `${circle(92, 120, 4)} M92 94 V116 M92 124 V146 M66 120 H88 M96 120 H118`,
+    d: `${circle(92, 120, 4)} M92 94 V116 M92 124 V146 M66 120 H88 M96 120 H118 M74 102 L89 117 M95 123 L110 138 M110 102 L95 117 M89 123 L74 138`,
     role: 'soft',
   },
-  { d: circle(92, 120, 25), role: 'soft' },
   { d: 'M118 98 A30 30 0 0 1 128 140', role: 'ambient' },
   { d: 'M114 52 l4 -2 M113 62 l4 -2 M112 72 l4 -2', role: 'ambient' },
   GROUND,
@@ -33,48 +43,34 @@ const WHEELED_CHAIR: Stroke[] = [
 ]
 
 /**
- * What both of Areo Hotah's drawings share: the long ash shaft standing on
- * its butt, its grain, the ground and the shadow.
+ * The same chair with a cyvasse dragon set on its seat, the accent moved
+ * to the piece: in The Princess in the Tower (chapter 266) Doran tells
+ * Arianne he has worked at Tywin Lannister's downfall since he learned of
+ * Elia and her children, that Quentyn has gone east to bring back their
+ * heart's desire, and presses a cyvasse dragon into her hand (A Wiki of
+ * Ice and Fire, A Feast for Crows-Chapter 40). The books' alone; the show
+ * never tells the pact. The piece's carving is drawn by eye.
  */
-const AXE_FOOT: Stroke[] = [
-  { d: 'M80 96 V140', role: 'soft' },
-  { d: 'M36 150 H124', role: 'ambient', dashed: true },
-  shadow(80, 156, 30),
+const CYVASSE_DRAGON: Stroke[] = [
+  { d: ellipse(74, 93, 10, 3), role: 'soft' },
+  {
+    d: 'M66 92 Q62 80 70 74 Q72 64 80 60 L86 62 L80 65 Q76 70 78 78 Q84 86 82 92 M70 76 L58 62 L64 76 L58 74 L68 82',
+    role: 'accent',
+  },
 ]
 
 /**
- * Areo Hotah, as the books draw him: his longaxe stood upright on the butt
- * of its shaft of mountain ash, as he brings it down on the marble floor
- * before Tyene in The Captain of Guards (chapter 228), its head the
- * double-headed one of a Norvoshi longaxe, a crescent blade either side of
- * the shaft. The show's weapon is another shape, drawn from its own gate
- * below. The lower halves of the head are hatched; the accent is the two
- * edges.
+ * Areo Hotah: his longaxe stood upright on the butt of its long shaft, a
+ * single long blade, curved on its edge and straight at its back, closer
+ * to a glaive than an axe, which the show's captain carries when Prince
+ * Doran asks him in "Unbowed, Unbent, Unbroken" (episode 46) whether he
+ * still knows how to use it, and puts to Jaime's neck in the Water
+ * Gardens. The books' captain brings his longaxe down on the marble floor
+ * before Tyene in The Captain of Guards (chapter 228); where the two media
+ * differ, the show's is drawn, for both (#1874). The far side of the blade
+ * is hatched; the accent is its edge.
  */
 const LONGAXE: Stroke[] = [
-  { d: 'M78 150 V30 Q80 26 82 30 V150 Z' },
-  {
-    d: 'M82 44 Q94 44 104 32 M82 76 Q94 76 104 88 M78 44 Q66 44 56 32 M78 76 Q66 76 56 88',
-  },
-  { d: 'M104 32 Q132 60 104 88 M56 32 Q28 60 56 88', role: 'accent' },
-  { d: 'M100 42 Q120 60 100 78 M60 42 Q40 60 60 78', role: 'soft' },
-  { d: 'M76 40 H84 M76 80 H84', role: 'soft' },
-  {
-    d: 'M108 74 l6 -5 M102 80 l8 -6 M52 74 l-6 -5 M58 80 l-8 -6',
-    role: 'ambient',
-  },
-  ...AXE_FOOT,
-]
-
-/**
- * Areo Hotah, as the show draws him: the same shaft under a single long
- * blade, curved on its edge and straight at its back, closer to a glaive
- * than an axe, which the show's captain carries when Prince Doran asks him
- * in "Unbowed, Unbent, Unbroken" (episode 46) whether he still knows how to
- * use it, and puts to Jaime's neck in the Water Gardens. The far side of
- * the blade is hatched; the accent is its edge.
- */
-const SHOW_LONGAXE: Stroke[] = [
   { d: 'M78 150 V60 H82 V150 Z' },
   { d: 'M76 60 H84 V50 H76 Z' },
   { d: 'M78 54 H82', role: 'soft' },
@@ -82,7 +78,9 @@ const SHOW_LONGAXE: Stroke[] = [
   { d: 'M77 6 Q114 18 104 40 Q96 50 83 50', role: 'accent' },
   { d: 'M81 46 V14 Q104 24 98 40', role: 'soft' },
   { d: 'M98 44 l4 -3 M92 47 l4 -3', role: 'ambient' },
-  ...AXE_FOOT,
+  { d: 'M80 96 V140', role: 'soft' },
+  { d: 'M36 150 H124', role: 'ambient', dashed: true },
+  shadow(80, 156, 30),
 ]
 
 /** How Obara's spear leans where it stands in the ground. */
@@ -262,13 +260,18 @@ export const DORNE_DRAWINGS = {
   'gerold-dayne': OILSTONE_SWORD,
 } satisfies Drawings
 
-/** The Dorne cast drawn again in another medium (#1851). */
+/** The Dorne cast drawn again later in the story. */
 export const dorneRedrawn: Redrawings = {
-  'areo-hotah': [
-    // The show's glaive-like blade in place of the books' double head, from
-    // the show's gate, "Unbowed, Unbent, Unbroken" (episode 46): a show
-    // viewer meets only this drawing, a book reader never does. Chapter
-    // 228, the books' gate, only orders it (#1683).
-    { episode: 46, chapter: 228, source: 'episode', value: SHOW_LONGAXE },
+  'doran-martell': [
+    // The pact he reveals to Arianne in The Princess in the Tower (chapter
+    // 266), as his affiliation step has it: the books' alone. Episode 49,
+    // where the filed heir step of Arianne's sets the same chapter, only
+    // orders it (#1874).
+    {
+      episode: 49,
+      chapter: 266,
+      source: 'chapter',
+      value: [...softened(WHEELED_CHAIR), ...CYVASSE_DRAGON],
+    },
   ],
 }

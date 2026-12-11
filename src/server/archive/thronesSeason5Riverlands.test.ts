@@ -855,11 +855,12 @@ const LOOKS = {
     strokes: 12,
     accent: { d: 'M50 40 L126 30 Q140 68 124 106 L62 114 Q44 80 50 40 Z' },
   },
-  // The Hunt deer, slung on its pole by its four legs, head down.
+  // The Hunt deer, slung on its pole by its four legs, on a shield, its
+  // head hanging in profile (#1874).
   'slung deer': {
-    strokes: 8,
+    strokes: 9,
     accent: {
-      d: 'M47 146 L63 146 L58 170 Q55 175 52 170 Z M47 148 Q36 147 33 138 Q42 137 48 145 M63 148 Q74 147 77 138 Q68 137 62 145',
+      d: 'M58 110 Q56 114 58 118 L64 132 Q67 136 70 132 L70 116 Q70 110 66 110 Z M60 114 Q50 112 46 118 Q52 120 59 118',
     },
   },
 
