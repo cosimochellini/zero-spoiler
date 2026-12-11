@@ -1307,6 +1307,31 @@ export const season3Chronicles = {
         en: 'Myranda spends the night in bed with [[ramsay-snow|Ramsay Snow]], and Myranda’s moans echo through the Dreadfort. Meanwhile [[asha-greyjoy|Yara]] and a band of ironborn climb the castle walls to free Yara’s brother, [[theon-greyjoy|Theon]]. They find Theon in the kennels, but Theon, now Ramsay’s servant Reek, refuses to go with them. Ramsay arrives with his soldiers and drives the ironborn out with his dogs.',
       },
     ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [45, 309],
+      { it: 'I canili', en: 'The kennels' },
+      {
+        it: 'Myranda confessa a [[ramsay-snow|Ramsay]] di essere gelosa di [[sansa-stark|Sansa]], perché quando era un bastardo Ramsay aveva promesso di sposare lei. Quando Myranda dice che forse si sposerà anche lei, Ramsay le ricorda che è sua e che sta cominciando ad annoiarlo, e Myranda sa che cosa fa Ramsay a chi lo annoia. Giura di non annoiarlo mai più. Più tardi avvicina Sansa con finta gentilezza, le parla della morte della madre di Sansa e la porta nei canili, dove Sansa trova [[theon-greyjoy|Reek]] in una gabbia.',
+        en: 'Myranda admits to [[ramsay-snow|Ramsay]] that she is jealous of [[sansa-stark|Sansa]], since he promised to marry Myranda when he was a bastard. When Myranda says that she may marry too, Ramsay tells her that she is his and that she is starting to bore him, and Myranda knows what Ramsay does to people who bore him. She swears never to bore him again. Later she approaches Sansa with false friendliness, speaks of the death of Sansa’s mother and leads her down to the kennels, where Sansa finds [[theon-greyjoy|Reek]] in a cage.',
+      },
+    ),
+    onScreen(
+      [46, 309],
+      { it: 'Il bagno', en: 'The bath' },
+      {
+        it: 'Myranda si offre di aiutare [[sansa-stark|Sansa]] a fare il bagno, perché Sansa sia presentabile per [[ramsay-snow|Ramsay]] alle nozze. Mentre le lava la schiena, Myranda le parla di altre tre ragazze con cui Ramsay è stato, e di come se la sia presa con loro quando lo hanno annoiato. Sansa capisce dove vuole arrivare e le chiede da quanto tempo Myranda ami Ramsay. Poi Sansa le ricorda di essere una Stark di Grande Inverno, che non si lascia intimidire, e la manda via per finire il bagno da sola.',
+        en: 'Myranda offers to help [[sansa-stark|Sansa]] bathe, so that Sansa will be presentable to [[ramsay-snow|Ramsay]] at the wedding. As she washes Sansa’s back, Myranda tells her of three other girls Ramsay has been with, and how he turned on them once they bored him. Sansa sees what Myranda is after and asks how long Myranda has loved Ramsay. Then Sansa says that she is a Stark of Winterfell, who will not be intimidated, and sends Myranda away to finish the bath alone.',
+      },
+    ),
+    onScreen(
+      [50, 323],
+      { it: 'L’arco', en: 'The bow' },
+      {
+        it: 'Durante la battaglia contro [[stannis-baratheon|Stannis]], Myranda e [[theon-greyjoy|Reek]] fermano [[sansa-stark|Sansa]] sui bastioni di Grande Inverno mentre cerca di scappare. Myranda punta l’arco contro Sansa e le dice che a [[ramsay-snow|Ramsay]] Sansa serve soltanto per avere un erede, e che per quello non gli serve tutta intera. Mentre Myranda tende l’arco, Theon si libera del potere dei Bolton, le fa sbagliare il tiro e la getta giù dai bastioni. Myranda muore sul colpo nel cortile sottostante.',
+        en: 'During the battle against [[stannis-baratheon|Stannis]], Myranda and [[theon-greyjoy|Reek]] stop [[sansa-stark|Sansa]] on the ramparts of Winterfell as she tries to slip away. Myranda aims her bow at Sansa and says that [[ramsay-snow|Ramsay]] needs Sansa only for an heir, and does not need all of her in one piece for that. As Myranda draws, Theon breaks free of the Boltons’ hold, spoils the shot and hurls Myranda over the ramparts. Myranda dies instantly in the courtyard below.',
+      },
+    ),
   ],
   // The Wall and beyond (#1664).
   'mance-rayder': [

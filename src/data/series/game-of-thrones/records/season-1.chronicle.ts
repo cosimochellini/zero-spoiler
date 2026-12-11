@@ -6313,6 +6313,79 @@ export const season1Chronicles = {
         en: 'At the Eyrie, Petyr helps [[sansa-stark|Sansa]] finish a snow castle, tells her she is more beautiful than her mother was at her age, and kisses her. His wife, [[lysa-arryn|Lysa]], learns of it, drags Sansa to the Moon Door and pushes her toward the edge. Petyr comes and tells Lysa to let the girl go. Lysa pours out how she got him his first post through Jon Arryn, put the tears of Lys in her husband’s wine at Petyr’s word, and wrote to her sister, [[catelyn-stark|Catelyn]], blaming the Lannisters. Petyr promises never to leave her again. As she falls into his arms, he says he has only ever loved Catelyn, and shoves Lysa out of the Moon Door. He calls the guards and accuses [[marillion|Marillion]] of Lysa’s death.',
       },
     ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [41, 267],
+      { it: 'Verso ovest da Runestone', en: 'West from Runestone' },
+      {
+        it: 'A Runestone Petyr e [[sansa-stark|Sansa]] guardano [[robin-arryn|Robin Arryn]] battersi con un altro ragazzo. [[yohn-royce|Lord Yohn Royce]] ha accettato di prendere Robin come pupillo e di insegnargli a combattere. Petyr legge un messaggio e lo nasconde nella manica. Ha detto a lord Yohn che Sansa e lui sarebbero andati alle Dita, ma i due si dirigono invece verso ovest. Quando Sansa gli chiede se abbiano qualcosa da temere da Yohn, Petyr risponde di non fidarsi dei servitori e dei soldati che li hanno visti, e che la porterà dove i Lannister non la troveranno mai.',
+        en: 'At Runestone, Petyr and [[sansa-stark|Sansa]] watch [[robin-arryn|Robin Arryn]] spar with another boy. [[yohn-royce|Lord Yohn Royce]] has agreed to take Robin as his ward and teach him to fight. Petyr reads a message and hides it in his sleeve. He told Lord Yohn that Sansa and he were going to the Fingers, but the two head west instead. When Sansa asks whether they have anything to fear from Yohn, Petyr says he does not trust the retainers and soldiers who saw them, and that he is taking her where the Lannisters will never find her.',
+      },
+    ),
+    onScreen(
+      [42, 267],
+      { it: 'Un incontro alla locanda', en: 'A meeting at the inn' },
+      {
+        it: 'In una locanda lungo la strada, [[brienne-of-tarth|Brienne]] si avvicina al tavolo di Petyr e [[sansa-stark|Sansa]] e offre la sua protezione a Sansa, per il giuramento fatto alla madre di lei, [[catelyn-stark|Catelyn]]. Petyr fa notare che Brienne è stata accusata di aver ucciso [[renly-baratheon|Renly Baratheon]], e che Renly e Catelyn sono entrambi morti. Sansa rifiuta. Petyr insiste perché Brienne resti alla locanda, dato che la strada non è sicura, ma Brienne la prende per una trappola e fugge a cavallo con [[podrick-payne|Podrick]]. Alcuni uomini li inseguono nella foresta, e Brienne li affronta.',
+        en: 'At an inn on the road, [[brienne-of-tarth|Brienne]] comes to the table Petyr shares with [[sansa-stark|Sansa]] and offers to protect Sansa, by the vow Brienne swore to Sansa’s mother, [[catelyn-stark|Catelyn]]. Petyr points out that Brienne was accused of murdering [[renly-baratheon|Renly Baratheon]], and that Renly and Catelyn are both dead. Sansa refuses. Petyr urges Brienne to stay at the inn, since the road is not safe, but Brienne takes it for a trap and escapes on horseback with [[podrick-payne|Podrick]]. Men chase the two through a forest, and Brienne fights them.',
+      },
+    ),
+    onScreen(
+      [43, 292],
+      { it: 'Un matrimonio per Sansa', en: 'A match for Sansa' },
+      {
+        it: 'Superata Moat Cailin, Petyr dice a [[sansa-stark|Sansa]] che sposerà [[ramsay-snow|Ramsay Bolton]], che a Grande Inverno nessuno la cercherà, e che questa è la sua occasione di vendicarsi. A Grande Inverno avverte con discrezione Ramsay di non farle del male. [[roose-bolton|Roose Bolton]] diffida di Petyr e gli chiede perché abbia tradito i Lannister. Petyr risponde che [[tywin-lannister|Tywin]] è morto, che [[jaime-lannister|Jaime]] ha perso una mano e non conta più nulla in politica, e che [[cersei-lannister|Cersei]] sta per essere messa da parte da [[margaery-tyrell|Margaery]], che è affezionata a Sansa. Roose pretende comunque di leggere ogni messaggio che Petyr manderà nella capitale.',
+        en: 'Past Moat Cailin, Petyr tells [[sansa-stark|Sansa]] that she will marry [[ramsay-snow|Ramsay Bolton]], that no one will look for her at Winterfell, and that this is her chance for revenge. At Winterfell he quietly warns Ramsay not to harm her. [[roose-bolton|Roose Bolton]], suspicious, asks why Petyr has betrayed the Lannisters. Petyr answers that [[tywin-lannister|Tywin]] is dead, that [[jaime-lannister|Jaime]] has lost a hand and counts for nothing in politics, and that [[cersei-lannister|Cersei]] is about to be pushed aside by [[margaery-tyrell|Margaery]], who is fond of Sansa. Roose still demands to read any message Petyr sends to the capital.',
+      },
+    ),
+    onScreen(
+      [44, 292],
+      { it: 'La tomba di Lyanna', en: 'Lyanna’s tomb' },
+      {
+        it: 'Petyr trova [[sansa-stark|Sansa]] nelle cripte di Grande Inverno, davanti alla tomba della zia Lyanna. Lui vide Lyanna una volta, al torneo di Harrenhal, quando il principe Rhaegar passò davanti alla propria moglie per posare la corona di rose d’inverno in grembo a Lyanna; poi Rhaegar portò via Lyanna, e morirono in migliaia. Petyr è vestito per partire: [[cersei-lannister|Cersei]] lo ha convocato ad Approdo del Re. Dice a Sansa che probabilmente [[stannis-baratheon|Stannis]] attaccherà i Bolton, vincerà e la nominerà signora del Nord; se Stannis cadrà, il matrimonio con [[ramsay-snow|Ramsay]] le permetterà di distruggere i Bolton dall’interno. Petyr la bacia e parte.',
+        en: 'Petyr finds [[sansa-stark|Sansa]] in the crypts of Winterfell, at the tomb of her aunt Lyanna. He saw Lyanna once, at the tourney at Harrenhal, when Prince Rhaegar rode past his own wife to lay the crown of winter roses in Lyanna’s lap; later Rhaegar carried Lyanna off, and thousands died. Petyr is dressed for riding: [[cersei-lannister|Cersei]] has summoned him to King’s Landing. He tells Sansa that [[stannis-baratheon|Stannis]] will likely attack the Boltons, win and name her ruler of the North; if Stannis falls, her marriage to [[ramsay-snow|Ramsay]] will let her destroy the Boltons from within. Petyr kisses her and leaves.',
+      },
+    ),
+    onScreen(
+      [46, 269],
+      { it: 'Protettore del Nord', en: 'Warden of the North' },
+      {
+        it: 'Ad Approdo del Re fratello [[lancel-lannister|Lancel]] avverte Petyr che la nuova città non tollererà i suoi bordelli, e Petyr non gli dà peso. [[cersei-lannister|Cersei]] gli chiede se la Valle combatterà per il trono. Petyr le rivela che [[sansa-stark|Sansa]] è a Grande Inverno, dove [[roose-bolton|Roose Bolton]] ha combinato le sue nozze con il figlio [[ramsay-snow|Ramsay]]; tace che il matrimonio l’ha combinato lui stesso. Le consiglia di lasciare che i Bolton e [[stannis-baratheon|Stannis]] si combattano e poi di schiacciare il vincitore, e offre i cavalieri della Valle per farlo. In cambio chiede di essere nominato Protettore del Nord, e Cersei promette di parlarne al re.',
+        en: 'In King’s Landing, Brother [[lancel-lannister|Lancel]] warns Petyr that the new city will not tolerate his brothels, and Petyr dismisses him. [[cersei-lannister|Cersei]] asks whether the Vale will fight for the throne. Petyr reveals that [[sansa-stark|Sansa]] is at Winterfell, where [[roose-bolton|Roose Bolton]] has arranged to marry her to his son [[ramsay-snow|Ramsay]]; Petyr does not say that he arranged the match himself. He counsels letting the Boltons and [[stannis-baratheon|Stannis]] fight, then crushing the winner, and offers the knights of the Vale to do it. In return he asks to be named Warden of the North, and Cersei agrees to raise it with the king.',
+      },
+    ),
+    onScreen(
+      [47, 269],
+      { it: 'La Regina di Spine', en: 'The Queen of Thorns' },
+      {
+        it: '[[olenna-tyrell|Olenna Tyrell]] incontra Petyr nel suo bordello devastato. Gli ricorda la parte che entrambi hanno avuto nell’assassinio di [[joffrey-baratheon|Joffrey]]: se la sua casata cadrà, Olenna non avrà più motivo di tacere quella di Petyr, e i suoi uomini hanno l’ordine di ucciderlo se le capiterà un incidente. Petyr spiega di essere tornato ad Approdo del Re perché non osava rifiutare la convocazione di [[cersei-lannister|Cersei]], e di aver dovuto darle delle informazioni. A Olenna promette la stessa cosa che ha dato a Cersei: un bel giovane.',
+        en: '[[olenna-tyrell|Olenna Tyrell]] meets Petyr in his ransacked brothel. She reminds him of the part they both played in [[joffrey-baratheon|Joffrey]]’s murder: if her house falls, Olenna will have no reason to keep Petyr’s part secret, and her men have orders to kill him should she meet with an accident. Petyr explains that he came back to King’s Landing because he dared not refuse [[cersei-lannister|Cersei]]’s summons, and that he had to give her information. He promises Olenna the same thing he gave Cersei: a handsome young man.',
+      },
+    ),
+    inBooks(
+      [41, 236],
+      { it: 'Un dono per lord Nestor', en: 'A grant for Lord Nestor' },
+      {
+        it: 'Al Nido dell’Aquila [[marillion|Marillion]] ha confessato di aver ucciso [[lysa-arryn|Lysa]], e in cambio Petyr ha risparmiato la vita e la voce del cantore. Petyr dice a [[sansa-stark|Sansa]] che dovrà confermare la confessione. Quando [[nestor-royce|Nestor Royce]] arriva a indagare, Sansa e Marillion lo convincono. Nestor avverte Petyr che il proprio cugino, [[yohn-royce|Yohn Royce]], sta radunando dei lord per togliergli la carica di Lord Protettore della Valle. Petyr lo sa già. Concede a Nestor e ai suoi eredi le Porte della Luna, dicendo che Lysa voleva farlo prima di morire, e spiega a Sansa che ora i Royce delle Porte staranno dalla sua parte: se Petyr cadesse, il dono verrebbe contestato.',
+        en: 'At the Eyrie, [[marillion|Marillion]] has confessed to murdering [[lysa-arryn|Lysa]], and in return Petyr has spared the singer’s life and voice. Petyr tells [[sansa-stark|Sansa]] that she must back the confession. When [[nestor-royce|Nestor Royce]] comes to investigate, Sansa and Marillion convince him. Nestor warns Petyr that Nestor’s cousin [[yohn-royce|Yohn Royce]] is gathering lords to remove Petyr as Lord Protector of the Vale. Petyr already knows. He grants the Gates of the Moon to Nestor’s line, saying that Lysa meant to before she died, and tells Sansa that Nestor and his son will now be on Petyr’s side: if Petyr falls, the grant will be challenged.',
+      },
+    ),
+    inBooks(
+      [43, 249],
+      { it: 'Un anno', en: 'One year' },
+      {
+        it: 'I lord dichiaranti sono accampati sotto le Porte della Luna e mandano otto di loro al Nido dell’Aquila per trattare. Petyr teme soltanto [[lyn-corbray|Lyn Corbray]]. Rassicura [[sansa-stark|Sansa]]: [[yohn-royce|Yohn Royce]] non la riconoscerà, perché gli uomini vedono ciò che si aspettano di vedere. Nel suo solar Petyr si offre di firmare la loro dichiarazione, ma Yohn risponde che sono venuti a destituire Petyr e a portare [[robin-arryn|Robin]] a Runestone. Petyr rifiuta. Quando Lyn sguaina la spada, gli altri lord si rivoltano contro di lui, e Petyr pretende un anno per rimettere in ordine la Valle. Tutti accettano tranne Yohn. Lyn, dirà poi Petyr a Sansa, si può comprare.',
+        en: 'The Lords Declarant camp below the Gates of the Moon and send eight of their number up to the Eyrie to parley. Petyr worries only about [[lyn-corbray|Lyn Corbray]]. He tells [[sansa-stark|Sansa]] that [[yohn-royce|Yohn Royce]] will not know her, since men see what they expect to see. In his solar Petyr offers to sign the lords’ declaration, but Yohn answers that they have come to remove Petyr and take [[robin-arryn|Robin]] to Runestone. Petyr refuses. When Lyn draws his sword, the other lords turn on Lyn, and Petyr demands a year to set the Vale right. All but Yohn agree. Lyn, Petyr later tells Sansa, can be bought.',
+      },
+    ),
+    inBooks(
+      [41, 267],
+      { it: 'Tre doni', en: 'Three gifts' },
+      {
+        it: 'Tornato alle Porte della Luna dalle nozze di lord Lyonel Corbray, Petyr congeda tre cavalieri erranti che ha appena assoldato e racconta a [[sansa-stark|Sansa]] della caduta di [[cersei-lannister|Cersei]], che manda all’aria la sua speranza di qualche anno tranquillo. Poi le dà un contratto di matrimonio con Harrold Hardyng: prima del fidanzamento Sansa dovrà conquistarne il favore. Harrold è l’erede di [[robin-arryn|Robin]], e quando Robin morirà, dice Petyr, i cavalieri della Valle si raduneranno intorno a Harrold, e intorno a Sansa quando alle nozze si mostrerà come una Stark. I suoi doni, le dice, sono Harrold, il Nido dell’Aquila e Grande Inverno.',
+        en: 'Back at the Gates of the Moon from Lord Lyonel Corbray’s wedding, Petyr dismisses three hedge knights he has hired and tells [[sansa-stark|Sansa]] of [[cersei-lannister|Cersei]]’s downfall, which spoils his hopes of a few quiet years. Then he gives Sansa a marriage contract with Harrold Hardyng: before they are betrothed, she must win Harrold’s approval. Harrold is [[robin-arryn|Robin]]’s heir, and when Robin dies, Petyr says, the knights of the Vale will rally to Harrold, and to Sansa when she shows herself as a Stark at the wedding. His gifts to her, he says, are Harrold, the Eyrie and Winterfell.',
+      },
+    ),
   ],
   'varys': [
     inBooks(
@@ -9009,6 +9082,42 @@ export const season1Chronicles = {
         en: 'On the morning of the last day of his trial, [[tyrion-lannister|Tyrion]] asks Podrick whether Pod believes him guilty. Podrick hesitates and stammers. That day [[shae|Shae]] testifies against Tyrion, and Tyrion demands a trial by battle. When Tyrion’s champion, [[oberyn-martell|Oberyn Martell]], falls to [[gregor-clegane|Gregor Clegane]] the next morning, Tyrion is condemned and taken to the black cells.',
       },
     ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [41, 267],
+      { it: 'Il giuramento a Jaime', en: 'The oath to Jaime' },
+      {
+        it: 'Podrick cerca di decidere la prossima mossa per sé e per [[brienne-of-tarth|Brienne]], ma lei non vuole nessuno al seguito. Pod le ricorda il giuramento fatto a [[jaime-lannister|Jaime]] di trovare le ragazze Stark, e Brienne risponde che [[arya-stark|Arya]] non ha voluto la sua protezione. Ad Approdo del Re Pod non era al sicuro, dice Brienne, ma ora che ne sono lontani lo è, e le loro strade possono separarsi. Poi li supera una carrozza che porta [[petyr-baelish|Petyr Baelish]] e [[sansa-stark|Sansa]].',
+        en: 'Podrick tries to plan the next move for [[brienne-of-tarth|Brienne]] and himself, but she does not want anyone following her. Pod reminds her of the oath she swore to [[jaime-lannister|Jaime]] to find the Stark girls, and Brienne answers that [[arya-stark|Arya]] did not want her protection. Pod was not safe in King’s Landing, Brienne says, but he is now that they are far from it, and they can go their separate ways. Then a carriage carrying [[petyr-baelish|Petyr Baelish]] and [[sansa-stark|Sansa]] passes them.',
+      },
+    ),
+    onScreen(
+      [42, 267],
+      { it: 'Disarcionato', en: 'Thrown from the saddle' },
+      {
+        it: 'In una locanda Podrick nota [[sansa-stark|Sansa]] con [[petyr-baelish|Petyr Baelish]], e [[brienne-of-tarth|Brienne]] lo manda a preparare i cavalli mentre lei li affronta. Sansa rifiuta la protezione di Brienne, e Brienne, fiutando una trappola, fugge con Pod sui cavalli. Alcuni uomini li inseguono in una foresta; Brienne li combatte, e Pod viene sbalzato da cavallo. Quando si ritrovano, Pod fa notare che entrambe le ragazze Stark hanno rifiutato Brienne, ma lei dubita che Sansa sia al sicuro con Petyr, e manda Pod a prendere il suo cavallo per seguirli.',
+        en: 'At an inn, Podrick spots [[sansa-stark|Sansa]] with [[petyr-baelish|Petyr Baelish]], and [[brienne-of-tarth|Brienne]] sends him to ready the horses while she confronts them. Sansa refuses Brienne’s protection, and Brienne, seeing a trap, escapes with Pod on the horses. Men chase them through a forest; Brienne fights them, and Pod is thrown from his horse. When they find each other again, Pod points out that both Stark girls have refused Brienne, but she doubts that Sansa is safe with Petyr, and sends Pod for his horse to follow them.',
+      },
+    ),
+    onScreen(
+      [43, 246],
+      { it: 'Come Pod divenne scudiero', en: 'How Pod became a squire' },
+      {
+        it: 'Podrick e [[brienne-of-tarth|Brienne]] guardano [[petyr-baelish|Petyr]] e [[sansa-stark|Sansa]] avvicinarsi a Moat Cailin. Pod teme di perderli di vista, ma Brienne dice di sapere dove sono diretti. All’accampamento Pod le racconta come è diventato scudiero di [[tyrion-lannister|Tyrion]], loda l’abilità di Brienne in combattimento e dice di essere fiero di servirla. Brienne si scusa per la sua scortesia e si offre di insegnargli la spada e l’equitazione. Poi Pod le chiede di [[renly-baratheon|Renly]], e lei gli racconta del ballo in cui Renly la invitò a ballare.',
+        en: 'Podrick and [[brienne-of-tarth|Brienne]] watch [[petyr-baelish|Petyr]] and [[sansa-stark|Sansa]] approach Moat Cailin. Pod worries about losing sight of them, but Brienne says she knows where they are going. At camp Pod tells her how he became [[tyrion-lannister|Tyrion]]’s squire, praises her fighting and says he is proud to serve her. Brienne apologises for her rudeness and offers to teach him the sword and riding. Then Pod asks her about [[renly-baratheon|Renly]], and she tells him of the ball where Renly danced with her.',
+      },
+    ),
+    onScreen(
+      [45, 309],
+      {
+        it: 'La locanda vicino a Grande Inverno',
+        en: 'The inn near Winterfell',
+      },
+      {
+        it: 'Sempre sulle tracce di [[sansa-stark|Sansa]], Podrick e [[brienne-of-tarth|Brienne]] arrivano in una locanda vicino a Grande Inverno. Pod pensa che Sansa possa stare meglio a Grande Inverno, lontana dai Lannister. Brienne invece è convinta che Sansa non sarà al sicuro tra i Bolton, che hanno ucciso la madre e il fratello di Sansa. Un servitore li interrompe, e Brienne, intuendo che è ancora fedele agli Stark, convince il vecchio a far arrivare un messaggio a Sansa.',
+        en: 'Still pursuing [[sansa-stark|Sansa]], Podrick and [[brienne-of-tarth|Brienne]] reach an inn near Winterfell. Pod suggests that Sansa may be better off at Winterfell, far from the Lannisters. Brienne believes instead that Sansa will not be safe among the Boltons, who murdered Sansa’s mother and brother. A servant interrupts them, and Brienne, guessing that he is still loyal to the Starks, persuades the old man to get a message through to Sansa.',
+      },
+    ),
   ],
   'addam-marbrand': [
     onScreen(
@@ -9488,6 +9597,39 @@ export const season1Chronicles = {
         en: 'At the Eyrie, Robin comes upon his cousin [[sansa-stark|Sansa]] as his stepfather, [[petyr-baelish|Petyr Baelish]], kisses her beside the snow castle she has built in the likeness of Winterfell. Robin starts to wreck it with his ragged doll. Sansa grabs the doll, it tears in half, and Robin begins to shake violently. The maester is sent for to leech him. His mother, [[lysa-arryn|Lysa]], cares less about the fit than about the kiss, and soon after Petyr pushes Lysa out of the Moon Door.',
       },
     ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [41, 267],
+      { it: 'Duello a Runestone', en: 'Sparring at Runestone' },
+      {
+        it: 'A Runestone Robin fatica a battersi con un altro ragazzo, sotto gli occhi di [[petyr-baelish|Petyr Baelish]] e di [[sansa-stark|Sansa]]. [[yohn-royce|Lord Yohn Royce]] ha accettato di prendere Robin come pupillo e di insegnargli a combattere, ma lord Yohn non ha molta fiducia nell’abilità del ragazzo con la spada. Petyr ha detto a Yohn che Sansa e lui sarebbero andati alle Dita, ma lascia Robin a Runestone e porta invece Sansa verso ovest.',
+        en: 'At Runestone, Robin struggles as he spars with another boy, watched by [[petyr-baelish|Petyr Baelish]] and [[sansa-stark|Sansa]]. [[yohn-royce|Lord Yohn Royce]] has agreed to take Robin as his ward and teach him to fight, but Lord Yohn holds out little hope for the boy’s swordsmanship. Petyr has told Yohn that Sansa and he are going to the Fingers, but Petyr leaves Robin at Runestone and takes Sansa west instead.',
+      },
+    ),
+    inBooks(
+      [41, 236],
+      { it: 'Nel letto di Sansa', en: 'In Sansa’s bed' },
+      {
+        it: 'Al Nido dell’Aquila [[marillion|Marillion]] canta dalla sua cella del cielo dopo aver confessato l’assassinio di [[lysa-arryn|Lysa]], la madre di Robin. [[nestor-royce|Nestor Royce]] sale al castello per indagare, e il cantore e [[sansa-stark|Sansa]] gli raccontano come è morta Lysa. Quella notte Robin si infila di nuovo nel letto di Sansa, come fa da quando la madre è morta, e le chiede se adesso è lei sua madre. Sansa risponde di sì, perché sa che quella bugia lo calmerà.',
+        en: 'At the Eyrie, [[marillion|Marillion]] sings from his sky cell after confessing to the murder of [[lysa-arryn|Lysa]], Robin’s mother. [[nestor-royce|Nestor Royce]] comes up to investigate, and the singer and [[sansa-stark|Sansa]] tell him how Lysa died. That night Robin creeps into Sansa’s bed again, as he has done since his mother died, and asks Sansa whether she is his mother now. Sansa says yes, because she knows that the lie will soothe him.',
+      },
+    ),
+    inBooks(
+      [43, 249],
+      { it: 'Niente uova né pancetta', en: 'No eggs, no bacon' },
+      {
+        it: 'I lord dichiaranti tagliano i rifornimenti al Nido dell’Aquila, e Robin è più irritabile del solito perché non ci sono uova né pancetta. Dice a [[sansa-stark|Sansa]] che sente ancora [[marillion|Marillion]] cantare ogni notte, e lei gli assicura che il cantore è morto. Dopo l’ennesima crisi di Robin, [[petyr-baelish|Petyr]] suggerisce a maestro Colemon di dargli il dolce sonno, ma il maestro esita. Quando i lord dichiaranti salgono a trattare, chiedono di portare Robin a Runestone come pupillo.',
+        en: 'With the Lords Declarant cutting off supplies to the Eyrie, Robin is more irritable than ever, since there are no eggs or bacon. He tells [[sansa-stark|Sansa]] that he still hears [[marillion|Marillion]] singing every night, and she assures him that the singer is dead. After another of Robin’s fits, [[petyr-baelish|Petyr]] suggests that Maester Colemon give the boy sweetsleep, and the maester is reluctant. When the Lords Declarant come up to parley, they demand to take Robin to Runestone as a ward.',
+      },
+    ),
+    inBooks(
+      [41, 267],
+      { it: 'Giù dalla montagna', en: 'Down the mountain' },
+      {
+        it: 'Con l’inverno alle porte, la corte lascia il Nido dell’Aquila per le Porte della Luna, e [[sansa-stark|Sansa]] deve convincere un Robin capriccioso a vestirsi per la discesa. Maestro Colemon teme che gli diano il dolce sonno troppo spesso, perché alla lunga è un veleno, ma non vede altro modo di portarlo giù senza una crisi. Dopo la cesta fino a Cielo, la corte scende sui muli guidati da [[mya-stone|Mya Stone]], e Sansa porta in braccio Robin, che trema, oltre una gola. Alle Porte [[petyr-baelish|Petyr]] dice a Sansa che l’erede di Robin è Harrold Hardyng.',
+        en: 'With winter coming, the household leaves the Eyrie for the Gates of the Moon, and [[sansa-stark|Sansa]] has to coax a petulant Robin into dressing for the descent. Maester Colemon worries that the boy is given sweetsleep too often, since it is poison over time, but sees no other way to get him down without a fit. After the basket down to Sky, the household rides mules led by [[mya-stone|Mya Stone]], and Sansa carries the shaking Robin across a gorge. At the Gates, [[petyr-baelish|Petyr]] tells Sansa that Robin’s heir is Harrold Hardyng.',
+      },
+    ),
   ],
   'hugh-of-the-vale': [
     inBoth(
@@ -9549,6 +9691,23 @@ export const season1Chronicles = {
         en: 'Lord Yohn Royce sits with Lady [[anya-waynwood|Anya Waynwood]] and a knight of the Vale to question [[petyr-baelish|Petyr Baelish]] about the death of [[lysa-arryn|Lysa Arryn]], so soon after her marriage. They do not believe Petyr’s claim that Lysa took her own life, given her devotion to her son. They hear the only other witness, the girl Petyr calls his niece, Alayne. She reveals that she is [[sansa-stark|Sansa Stark]], tells how she was held and escaped in King’s Landing, then of Lysa’s jealousy and death. The lords are convinced.',
       },
     ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [41, 267],
+      { it: 'Un pupillo a Runestone', en: 'A ward at Runestone' },
+      {
+        it: 'Lord Yohn ha accettato di prendere [[robin-arryn|Robin Arryn]] come pupillo a Runestone e di insegnargli a combattere. Mentre Robin si batte con un altro ragazzo davanti a [[petyr-baelish|Petyr Baelish]] e [[sansa-stark|Sansa]], Yohn non si fa illusioni sull’abilità del ragazzo con la spada. Petyr gli ha detto che Sansa e lui sarebbero andati alle Dita, ma i due partono invece verso ovest. A Sansa Petyr spiega di non fidarsi dei servitori e dei soldati che li hanno visti.',
+        en: 'Lord Yohn has agreed to take [[robin-arryn|Robin Arryn]] as his ward at Runestone and teach him to fight. As Robin spars with another boy before [[petyr-baelish|Petyr Baelish]] and [[sansa-stark|Sansa]], Yohn is not hopeful about the boy’s swordsmanship. Petyr has told Yohn that Sansa and he are going to the Fingers, but the two leave for the west instead. Petyr tells Sansa that he does not trust the retainers and soldiers who saw them.',
+      },
+    ),
+    inBooks(
+      [43, 249],
+      { it: 'Non per una firma', en: 'Not for a signature' },
+      {
+        it: 'Yohn Royce è uno dei lord dichiaranti che salgono al Nido dell’Aquila per trattare con [[petyr-baelish|Petyr Baelish]]. [[sansa-stark|Sansa]] teme che la riconosca da Grande Inverno. Quando Petyr si offre di firmare la loro dichiarazione, Yohn risponde che non sono venuti per la firma di Petyr, ma per destituirlo e portare [[robin-arryn|Robin]] a Runestone come pupillo. Quando [[lyn-corbray|Lyn Corbray]] sguaina la spada, Yohn gli ordina di rinfoderarla, ricordandogli che sono ospiti. Petyr chiede un anno per rimettere in ordine la Valle, e tutti i lord accettano tranne Yohn.',
+        en: 'Yohn Royce is one of the Lords Declarant who come up to the Eyrie to parley with [[petyr-baelish|Petyr Baelish]]. [[sansa-stark|Sansa]] fears that Yohn will know her from Winterfell. When Petyr offers to sign their declaration, Yohn answers that they have not come for Petyr’s signature, but to remove Petyr and take [[robin-arryn|Robin]] to Runestone as a ward. When [[lyn-corbray|Lyn Corbray]] draws his sword, Yohn tells Lyn to put his steel away, reminding him that they are guests. Petyr asks for a year to set the Vale right, and every lord agrees but Yohn.',
+      },
+    ),
   ],
   'nestor-royce': [
     inBooks(
@@ -9559,6 +9718,15 @@ export const season1Chronicles = {
         en: 'Nestor Royce is the High Steward of the Vale, and he holds the Gates of the Moon, the castle at the foot of the mountain where the Eyrie stands, for Lady [[lysa-arryn|Lysa Arryn]]. There he receives [[catelyn-stark|Catelyn Stark]], Lysa’s sister, when she arrives with her prisoner, [[tyrion-lannister|Tyrion Lannister]]. Lysa orders Catelyn to come up to the Eyrie at once, and the young [[mya-stone|Mya Stone]] guides her up the path by night.',
       },
     ),
+    // Winterfell, the fifth stage (#1870).
+    inBooks(
+      [41, 236],
+      { it: 'Signore delle Porte', en: 'Lord of the Gates' },
+      {
+        it: 'Nestor Royce e il figlio salgono al Nido dell’Aquila per indagare sulla morte di [[lysa-arryn|Lysa Arryn]]. [[sansa-stark|Sansa]] dice loro che Lysa è stata uccisa da [[marillion|Marillion]], e il cantore confessa di non aver sopportato l’idea di vedere Lysa sposata a [[petyr-baelish|Petyr]]. I Royce non hanno mai avuto in simpatia Marillion, e accettano di lasciarlo in una cella del cielo. Nestor avverte Petyr che il proprio cugino [[yohn-royce|Yohn]] sta radunando dei lord contro Petyr. Petyr allora concede a Nestor e ai suoi discendenti le Porte della Luna, un castello che Nestor finora teneva soltanto come castellano.',
+        en: 'Nestor Royce and his son come up to the Eyrie to look into the death of [[lysa-arryn|Lysa Arryn]]. [[sansa-stark|Sansa]] tells them that [[marillion|Marillion]] killed Lysa, and the singer confesses that he could not bear to see Lysa married to [[petyr-baelish|Petyr]]. The Royces never liked Marillion, and agree to leave him in a sky cell. Nestor warns Petyr that Nestor’s cousin [[yohn-royce|Yohn]] is gathering lords against Petyr. Petyr then grants Nestor and his descendants the Gates of the Moon, a castle Nestor has so far held only as castellan.',
+      },
+    ),
   ],
   'mya-stone': [
     inBooks(
@@ -9567,6 +9735,15 @@ export const season1Chronicles = {
       {
         it: 'Mya è una giovane donna al servizio dei Royce delle Porte della Luna. Con i suoi muli porta i viveri su per la montagna fino al Nido dell’Aquila, e ne conosce ogni passo. Quando [[lysa-arryn|Lysa Arryn]] ordina alla sorella [[catelyn-stark|Catelyn]] di salire subito, è Mya a guidarla di notte lungo il sentiero. Durante la salita le racconta di essere innamorata di uno scudiero, Mychel Redfort, e di volerlo sposare quando diventerà cavaliere. Catelyn pensa che non accadrà: Mya è una bastarda, e i Redfort sono una casata nobile.',
         en: 'Mya is a young woman in the service of the Royces of the Gates of the Moon. With her mules she carries food up the mountain to the Eyrie, and she knows every step of the way. When [[lysa-arryn|Lysa Arryn]] orders her sister [[catelyn-stark|Catelyn]] to come up at once, it is Mya who guides her up the path by night. On the way she tells Catelyn that she loves a squire, Mychel Redfort, and hopes to marry him once he is knighted. Catelyn thinks it will not happen: Mya is baseborn, and the Redforts are a noble house.',
+      },
+    ),
+    // Winterfell, the fifth stage (#1870).
+    inBooks(
+      [41, 267],
+      { it: 'La discesa', en: 'The descent' },
+      {
+        it: 'Con l’inverno alle porte, Mya Stone guida la corte del Nido dell’Aquila giù dalla montagna sui muli, da Cielo alle Porte della Luna, e tra loro ci sono [[sansa-stark|Sansa]] e il giovane [[robin-arryn|Robin]]. Lungo la strada la figlia di lord Nestor racconta che il cavaliere che Mya amava, ser Mychel Redfort, ha sposato una delle figlie di [[yohn-royce|Yohn Royce]]. Sansa pensa che [[lothor-brune|Lothor Brune]] abbia un debole per Mya, la figlia bastarda di re [[robert-baratheon|Robert]], ma non crede che Mya se ne sia accorta.',
+        en: 'With winter coming, Mya Stone leads the Eyrie’s household down the mountain on mules, from Sky to the Gates of the Moon, with [[sansa-stark|Sansa]] and young [[robin-arryn|Robin]] among them. On the way Lord Nestor’s daughter gossips that the knight Mya loved, Ser Mychel Redfort, has married one of [[yohn-royce|Yohn Royce]]’s daughters. Sansa thinks that [[lothor-brune|Lothor Brune]] fancies Mya, the bastard daughter of King [[robert-baratheon|Robert]], though Sansa does not believe Mya knows.',
       },
     ),
   ],
@@ -9634,6 +9811,15 @@ export const season1Chronicles = {
         en: 'Lady [[lysa-arryn|Lysa]] does not choose Ser Lyn as her champion but Ser [[vardis-egen|Vardis Egen]], and the sellsword [[bronn|Bronn]] kills Vardis. So [[tyrion-lannister|Tyrion Lannister]] goes free. It is Lyn who escorts Tyrion and Bronn down the mountain to the Bloody Gate, where he leaves them to go on alone along the high road and orders them never to come back to the Vale.',
       },
     ),
+    // Winterfell, the fifth stage (#1870).
+    inBooks(
+      [43, 249],
+      { it: 'La spada sguainata', en: 'A drawn sword' },
+      {
+        it: 'Lyn Corbray, che combatté contro Jon Arryn all’inizio della ribellione di Robert e poi al fianco di Jon Arryn al Tridente, si è unito ai lord dichiaranti, anche se il fratello maggiore sostiene [[petyr-baelish|Petyr Baelish]]. Degli otto che salgono a trattare al Nido dell’Aquila, Petyr teme soltanto Lyn. Quando Petyr rifiuta di lasciare la Valle e di consegnare [[robin-arryn|Robin]], Lyn sguaina la sua spada di acciaio di Valyria, e gli altri lord si infuriano; [[yohn-royce|Yohn Royce]] gli ordina di rinfoderarla, e Lyn se ne va. Più tardi Petyr dice a [[sansa-stark|Sansa]] che Lyn si può comprare con l’oro, con i ragazzi e con le promesse.',
+        en: 'Lyn Corbray, who fought against Jon Arryn at the start of Robert’s Rebellion and later beside him at the Trident, has joined the Lords Declarant, though his elder brother supports [[petyr-baelish|Petyr Baelish]]. Of the eight who come up to parley at the Eyrie, Petyr fears only Lyn. When Petyr refuses to leave the Vale or give up [[robin-arryn|Robin]], Lyn draws his Valyrian steel sword, and the other lords are enraged; [[yohn-royce|Yohn Royce]] tells Lyn to put it away, and Lyn stalks off. Later Petyr tells [[sansa-stark|Sansa]] that Lyn can be bought with gold, boys and promises.',
+      },
+    ),
   ],
   'anya-waynwood': [
     inBooks(
@@ -9651,6 +9837,15 @@ export const season1Chronicles = {
       {
         it: 'Lady Anya Waynwood, con lord [[yohn-royce|Yohn Royce]] e un cavaliere della Valle, interroga [[petyr-baelish|Petyr Baelish]] sulla morte di [[lysa-arryn|Lysa Arryn]]. I tre respingono la spiegazione di Petyr, che Lysa si sia tolta la vita, e chiedono di parlare con l’unica altra testimone, la ragazza che Petyr chiama sua nipote, Alayne. Dopo aver accettato che Petyr resti, ascoltano la ragazza rivelare di essere [[sansa-stark|Sansa Stark]]. Lei racconta l’instabilità e la gelosia di Lysa, dice che Lysa si è gettata da sola dalla Porta della Luna e scoppia in lacrime. I signori le credono.',
         en: 'Lady Anya Waynwood, with Lord [[yohn-royce|Yohn Royce]] and a knight of the Vale, questions [[petyr-baelish|Petyr Baelish]] about the death of [[lysa-arryn|Lysa Arryn]]. The three reject Petyr’s claim that Lysa took her own life, and ask to speak with the only other witness, the girl Petyr calls his niece, Alayne. Once they agree that Petyr may stay, the girl tells them she is [[sansa-stark|Sansa Stark]]. She speaks of Lysa’s instability and jealousy, says that Lysa threw herself through the Moon Door, and breaks down in tears. The lords believe her.',
+      },
+    ),
+    // Winterfell, the fifth stage (#1870).
+    inBooks(
+      [43, 249],
+      { it: 'Un pupillo per lord Petyr', en: 'A ward for Lord Petyr' },
+      {
+        it: 'Lady Anya Waynwood è tra i lord dichiaranti che salgono al Nido dell’Aquila per trattare con [[petyr-baelish|Petyr Baelish]]. Sono venuti a destituire Petyr e a portare [[robin-arryn|Robin]] a Runestone. Petyr dice di voler accogliere al Nido i figli di altri lord, perché Robin abbia accanto ragazzi della sua età, e chiede ad Anya di mandargli Harrold Hardyng come pupillo; i lord lo deridono. Dopo che [[lyn-corbray|Lyn Corbray]] ha sguainato la spada, Petyr chiede un anno, e tutti i lord accettano tranne [[yohn-royce|Yohn Royce]].',
+        en: 'Lady Anya Waynwood is among the Lords Declarant who come up to the Eyrie to parley with [[petyr-baelish|Petyr Baelish]]. They have come to remove Petyr and take [[robin-arryn|Robin]] to Runestone. Petyr says that he means to foster other lords’ sons at the Eyrie, so that Robin will have boys his own age around him, and asks Anya to send Harrold Hardyng to the Eyrie as Petyr’s ward; the lords scoff. After [[lyn-corbray|Lyn Corbray]] draws his sword, Petyr asks for a year, and every lord agrees but [[yohn-royce|Yohn Royce]].',
       },
     ),
   ],
@@ -9715,6 +9910,26 @@ export const season1Chronicles = {
       {
         it: 'Marillion è al Nido dell’Aquila quando lady [[lysa-arryn|Lysa]] trascina la nipote [[sansa-stark|Sansa]] fino alla Porta della Luna, chiamandolo a gran voce. Il marito di Lysa, [[petyr-baelish|Petyr Baelish]], le ordina di lasciare andare la ragazza, poi spinge giù dalla Porta della Luna Lysa stessa. Petyr chiama le guardie e accusa Marillion della morte di Lysa.',
         en: 'Marillion is at the Eyrie when Lady [[lysa-arryn|Lysa]] drags her niece [[sansa-stark|Sansa]] to the Moon Door, calling for him as she goes. Lysa’s husband, [[petyr-baelish|Petyr Baelish]], tells her to let the girl go, then pushes Lysa herself out of the Moon Door. Petyr calls the guards and accuses Marillion of Lysa’s death.',
+      },
+    ),
+    // Winterfell, the fifth stage (#1870).
+    inBooks(
+      [41, 236],
+      {
+        it: 'Una confessione in cambio della voce',
+        en: 'A confession for his voice',
+      },
+      {
+        it: 'Dalla sua cella del cielo aperta Marillion canta giorno e notte, e le sue canzoni si sentono in tutto il Nido dell’Aquila. Ha confessato di aver ucciso [[lysa-arryn|Lysa]], e in cambio [[petyr-baelish|Petyr]] gli ha risparmiato la vita e la voce. Quando [[nestor-royce|Nestor Royce]] arriva a indagare, [[sansa-stark|Sansa]] indica Marillion come l’assassino, e il cantore confessa di non aver sopportato l’idea di vedere Lysa sposata a Petyr. I Royce, che non hanno mai avuto in simpatia il cantore, accettano di lasciarlo nelle celle del cielo.',
+        en: 'From his open sky cell, Marillion sings day and night, and his songs carry through the Eyrie. He has confessed to murdering [[lysa-arryn|Lysa]], and in return [[petyr-baelish|Petyr]] has spared the singer’s life and voice. When [[nestor-royce|Nestor Royce]] comes to investigate, [[sansa-stark|Sansa]] names Marillion as the killer, and the singer confesses that he could not bear to see Lysa married to Petyr. The Royces, who never liked the singer, agree to leave him in the sky cells.',
+      },
+    ),
+    inBooks(
+      [43, 249],
+      { it: 'Canta ancora', en: 'Still singing' },
+      {
+        it: 'Marillion è morto, o almeno così [[sansa-stark|Sansa]] assicura al giovane [[robin-arryn|Robin]], anche se il corpo non l’ha visto. Robin, più irritabile che mai ora che i lord dichiaranti tagliano i rifornimenti al Nido dell’Aquila, dice di sentire ancora il cantore ogni notte. Sansa invece non sente più cantare. Sotto le Porte della Luna sono accampati gli eserciti dei lord dichiaranti, che stanno salendo a trattare con [[petyr-baelish|Petyr]].',
+        en: 'Marillion is dead, or so [[sansa-stark|Sansa]] assures young [[robin-arryn|Robin]], though she has not seen the body. Robin, more irritable than ever now that the Lords Declarant are cutting off the Eyrie’s supplies, says that he still hears the singer every night. Sansa herself no longer hears any singing. The armies of the Lords Declarant are camped below the Gates of the Moon, and their lords are coming up to parley with [[petyr-baelish|Petyr]].',
       },
     ),
   ],
@@ -10321,6 +10536,106 @@ export const season1Chronicles = {
       {
         it: 'Al Nido dell’Aquila Sansa fa con la neve un castello come Grande Inverno. [[petyr-baelish|Petyr]] la aiuta a finirlo, le dice che è più bella di quanto fosse la madre alla stessa età e la bacia. Il cugino [[robin-arryn|Robin]] li interrompe e distrugge il castello con la sua bambola. Sansa gliela strappa, la bambola si rompe in due e Robin ha una crisi. La zia [[lysa-arryn|Lysa]] accusa Sansa di voler sedurre Petyr, come un tempo la madre di Sansa, [[catelyn-stark|Catelyn]]; la trascina alla Porta della Luna e la spinge verso il vuoto. Petyr le ordina di lasciarla. Lysa dice di aver avvelenato Jon Arryn su ordine di Petyr. Petyr le dice di aver amato solo Catelyn e spinge Lysa giù dalla Porta della Luna. Poi chiama le guardie e accusa [[marillion|Marillion]].',
         en: 'At the Eyrie, Sansa builds Winterfell in snow. [[petyr-baelish|Petyr]] helps her finish it, tells her she is more beautiful than her mother was at her age, and kisses her. Her cousin [[robin-arryn|Robin]] interrupts them and wrecks the castle with his doll. Sansa grabs the doll, it tears in half, and Robin falls into a fit. Her aunt [[lysa-arryn|Lysa]] then accuses Sansa of trying to seduce Petyr, as Sansa’s mother, [[catelyn-stark|Catelyn]], once tried to steal him; she drags Sansa to the Moon Door and pushes her toward the edge. Petyr tells his wife to let her go. Lysa says she poisoned Jon Arryn at Petyr’s word. Petyr tells her he has only ever loved Catelyn, and shoves Lysa out of the Moon Door. He calls the guards and blames [[marillion|Marillion]].',
+      },
+    ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [41, 267],
+      { it: 'Via da Runestone', en: 'Away from Runestone' },
+      {
+        it: 'A Runestone, Sansa e [[petyr-baelish|Petyr Baelish]] guardano [[robin-arryn|Robin Arryn]] che fatica a battersi con un altro ragazzo. [[yohn-royce|Lord Yohn Royce]] ha accettato di prendere Robin come pupillo e di addestrarlo, anche se se ne aspetta poco. Sansa vede Petyr leggere un messaggio e nasconderlo nella manica. Petyr ha detto a lord Yohn che sarebbero andati alle Dita, ma i due si dirigono invece verso ovest. Petyr dice di non fidarsi degli uomini che li hanno visti, e che porterà Sansa dove i Lannister non la troveranno mai. Per strada la loro carrozza supera [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]].',
+        en: 'At Runestone, Sansa and [[petyr-baelish|Petyr Baelish]] watch [[robin-arryn|Robin Arryn]] struggle as he spars with another boy. [[yohn-royce|Lord Yohn Royce]] has agreed to take Robin as his ward and train him, though he expects little of the boy. Sansa sees Petyr read a message and hide it in his sleeve. Petyr told Lord Yohn that they were going to the Fingers, but the two head west instead. Petyr says he does not trust the men who saw them, and that he is taking Sansa where the Lannisters will never find her. On the road their carriage passes [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]].',
+      },
+    ),
+    onScreen(
+      [42, 267],
+      { it: 'Brienne alla locanda', en: 'Brienne at the inn' },
+      {
+        it: 'Sansa e [[petyr-baelish|Petyr]] si fermano a una locanda, dove li nota [[podrick-payne|Podrick Payne]]. [[brienne-of-tarth|Brienne]] li affronta e chiede a Sansa di accettare la sua protezione, in nome del giuramento fatto alla madre di Sansa, [[catelyn-stark|Catelyn]]. Petyr ricorda che Brienne è stata accusata di aver ucciso [[renly-baratheon|Renly Baratheon]], e che Renly e Catelyn sono entrambi morti. Sansa rifiuta. Petyr insiste perché Brienne resti alla locanda, dato che la strada non è sicura, ma Brienne fiuta una trappola e fugge con Podrick. Alcuni uomini li inseguono nella foresta.',
+        en: 'Sansa and [[petyr-baelish|Petyr]] stop at an inn, where [[podrick-payne|Podrick Payne]] spots them. [[brienne-of-tarth|Brienne]] confronts them and asks Sansa to accept her protection, by the vow Brienne swore to Sansa’s mother, [[catelyn-stark|Catelyn]]. Petyr points out that Brienne was accused of murdering [[renly-baratheon|Renly Baratheon]], and that Renly and Catelyn are both dead. Sansa refuses. Petyr urges Brienne to stay at the inn, since the road is not safe, but Brienne sees a trap and escapes with Podrick. Men chase the two through a forest.',
+      },
+    ),
+    onScreen(
+      [43, 292],
+      { it: 'Moat Cailin', en: 'Moat Cailin' },
+      {
+        it: 'Quando vede Moat Cailin, Sansa capisce che [[petyr-baelish|Petyr]] la sta riportando a Grande Inverno, dai Bolton, e che il matrimonio di cui le aveva parlato è per lei. Preferirebbe morire che sposare [[roose-bolton|Roose Bolton]]. Petyr le dice che sposerà il figlio di Roose, [[ramsay-snow|Ramsay]], che nessuno la cercherà lì, e che questa è la sua occasione di vendicarsi. Sansa accetta. A Grande Inverno accoglie il benvenuto di Roose con la cortesia che l’ha protetta ad Approdo del Re. Una serva la accompagna nella sua vecchia stanza, le dà il bentornato e le sussurra che il Nord ricorda. Più tardi, mentre Sansa gira per il castello, [[theon-greyjoy|Reek]] le nasconde il volto.',
+        en: 'When Sansa sees Moat Cailin, she understands that [[petyr-baelish|Petyr]] is taking her back to Winterfell, to the Boltons, and that the marriage he spoke of is meant for her. She would rather die than marry [[roose-bolton|Roose Bolton]]. Petyr tells her that she will marry Roose’s son, [[ramsay-snow|Ramsay]], that no one will look for her there, and that this is her chance for revenge. Sansa agrees. At Winterfell she accepts Roose’s welcome with the courtesy that protected her in King’s Landing. A servant shows her to her old room, welcomes her back and quietly tells her that the North remembers. Later, as Sansa explores the castle, [[theon-greyjoy|Reek]] hides his face from her.',
+      },
+    ),
+    onScreen(
+      [44, 292],
+      { it: 'Le cripte', en: 'The crypts' },
+      {
+        it: 'Nelle cripte di Grande Inverno Sansa si ferma davanti alla tomba della zia Lyanna, morta prima che lei nascesse. [[petyr-baelish|Petyr]] la raggiunge e le racconta del torneo di Harrenhal, quando il principe Rhaegar Targaryen passò davanti alla propria moglie per posare la corona di rose d’inverno in grembo a Lyanna; poco dopo Rhaegar la portò via, e ne seguì la ribellione di Robert. Sansa ribatte che Rhaegar rapì e violentò Lyanna. Petyr è vestito per partire: [[cersei-lannister|Cersei]] lo ha convocato ad Approdo del Re. Prevede che [[stannis-baratheon|Stannis]] attaccherà i Bolton e vincerà, e nominerà Sansa signora del Nord; se Stannis cadrà, il matrimonio con [[ramsay-snow|Ramsay]] le permetterà comunque di distruggere i Bolton dall’interno. Petyr la bacia e parte.',
+        en: 'In the crypts of Winterfell, Sansa stands at the tomb of her aunt Lyanna, who died before Sansa was born. [[petyr-baelish|Petyr]] finds her there and tells her of the tourney at Harrenhal, where Prince Rhaegar Targaryen rode past his own wife to lay the crown of winter roses in Lyanna’s lap; soon after, Rhaegar carried Lyanna off, and Robert’s Rebellion followed. Sansa answers that Rhaegar kidnapped and raped Lyanna. Petyr is dressed for riding: [[cersei-lannister|Cersei]] has summoned him to King’s Landing. He expects [[stannis-baratheon|Stannis]] to attack the Boltons and win, and to name Sansa ruler of the North; if Stannis falls, her marriage to [[ramsay-snow|Ramsay]] will still let her destroy the Boltons from within. Petyr kisses her and leaves.',
+      },
+    ),
+    onScreen(
+      [45, 309],
+      {
+        it: 'Una candela nella Torre Spezzata',
+        en: 'A candle in the Broken Tower',
+      },
+      {
+        it: 'Una cameriera porta a Sansa un messaggio di [[brienne-of-tarth|Brienne]]: Sansa ha ancora alleati nel Nord, e se le servirà aiuto dovrà accendere una candela alla finestra più alta della Torre Spezzata. Mentre Sansa guarda la torre, [[myranda|Myranda]] le si avvicina con finta gentilezza e la porta nei canili, dove Sansa trova [[theon-greyjoy|Reek]] in una gabbia. Quando lo chiama Theon, Reek scuote soltanto la testa e le dice che non dovrebbe essere lì. A cena [[ramsay-snow|Ramsay]] costringe Reek a scusarsi con Sansa per quella che Sansa crede l’uccisione dei suoi fratelli [[bran-stark|Bran]] e [[rickon-stark|Rickon]], e propone che sia Reek ad accompagnarla all’altare. Poi la moglie di [[roose-bolton|Roose]], [[walda-frey|Walda]], annuncia di aspettare un maschio, e Sansa si gode il turbamento di Ramsay.',
+        en: 'A maid brings Sansa a message from [[brienne-of-tarth|Brienne]]: Sansa still has allies in the North, and if she ever needs help she must light a candle in the highest window of the Broken Tower. While Sansa looks at the tower, [[myranda|Myranda]] approaches her with false friendliness and leads her down to the kennels, where Sansa finds [[theon-greyjoy|Reek]] in a cage. When she calls him Theon, Reek only shakes his head and tells her she should not be there. At dinner [[ramsay-snow|Ramsay]] makes Reek apologise to Sansa for what Sansa believes is the murder of her brothers [[bran-stark|Bran]] and [[rickon-stark|Rickon]], and suggests that Reek give her away at the wedding. Then [[roose-bolton|Roose]]’s wife, [[walda-frey|Walda]], announces that she is pregnant with a boy, and Ramsay’s distress delights Sansa.',
+      },
+    ),
+    onScreen(
+      [46, 309],
+      { it: 'Le nozze nel parco degli dèi', en: 'The wedding in the godswood' },
+      {
+        it: '[[myranda|Myranda]] si offre di aiutare Sansa a fare il bagno prima delle nozze, e le parla di altre tre ragazze con cui [[ramsay-snow|Ramsay]] è stato, e di come se la sia presa con loro quando lo hanno annoiato. Sansa capisce dove vuole arrivare e le chiede da quanto tempo ami Ramsay. Poi, dicendo di essere una Stark di Grande Inverno e di non lasciarsi intimidire, manda via Myranda, anche se il racconto l’ha scossa. Quando [[theon-greyjoy|Reek]] viene a prenderla per le nozze, Sansa rifiuta il suo braccio. Nel parco degli dèi Reek la consegna a Ramsay, e [[roose-bolton|Roose Bolton]] celebra il rito davanti a molti lord del Nord. Quella notte Ramsay interroga Sansa, le strappa il vestito e la violenta, costringendo Reek a guardare.',
+        en: '[[myranda|Myranda]] offers to help Sansa bathe before the wedding, and tells her of three other girls [[ramsay-snow|Ramsay]] has been with, and how he turned on them once they bored him. Sansa sees what Myranda is after and asks how long Myranda has loved Ramsay. Saying that she is a Stark of Winterfell and will not be cowed, Sansa sends Myranda away, though the story has shaken her. When [[theon-greyjoy|Reek]] comes to take her to the wedding, Sansa refuses his arm. In the godswood Reek gives her away to Ramsay, and [[roose-bolton|Roose Bolton]] officiates before many northern lords. That night Ramsay questions Sansa, tears open her dress and rapes her, while he makes Reek watch.',
+      },
+    ),
+    onScreen(
+      [47, 318],
+      { it: 'La vecchia serva', en: 'The old woman' },
+      {
+        it: 'Chiusa nella sua stanza dalle nozze, con [[ramsay-snow|Ramsay]] che la violenta ogni notte, Sansa implora [[theon-greyjoy|Reek]] di aiutarla quando le porta da mangiare. Reek le dice di obbedire. Lei gli ricorda che ha tradito la famiglia di lei, lo chiama con il suo vero nome, Theon Greyjoy, e gli fa promettere di accendere una candela nella Torre Spezzata. Reek porta invece la candela a Ramsay. Sui bastioni Sansa si mette in tasca un cavatappi. Ramsay si vanta che sconfiggerà [[stannis-baratheon|Stannis]] e che un giorno sarà Protettore del Nord, e Sansa gli ricorda che il figlio che aspetta [[walda-frey|Walda]], se sarà maschio, sarà legittimo. Poi Ramsay le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto.',
+        en: 'Locked in her room since the wedding, with [[ramsay-snow|Ramsay]] forcing himself on her every night, Sansa begs [[theon-greyjoy|Reek]] for help when he brings her food. Reek tells her to obey. She reminds him that he betrayed her family, calls him by his true name, Theon Greyjoy, and makes him promise to light a candle in the Broken Tower. Reek takes the candle to Ramsay instead. On the ramparts Sansa pockets a corkscrew. Ramsay boasts that he will defeat [[stannis-baratheon|Stannis]] and one day be Warden of the North, and Sansa reminds him that [[walda-frey|Walda]]’s child, if a boy, will be trueborn. Then Ramsay shows her the flayed body of the old woman who promised her help.',
+      },
+    ),
+    onScreen(
+      [48, 323],
+      { it: 'Il confronto con Reek', en: 'Confronting Reek' },
+      {
+        it: 'Sansa affronta [[theon-greyjoy|Reek]] per il suo tradimento. Lui dice che la stava aiutando: da [[ramsay-snow|Ramsay]] non si scappa, e quando Theon Greyjoy ci provò, Ramsay lo riprese e lo torturò finché di Theon non rimase nulla. Sansa risponde che, se potesse, gli farebbe lo stesso. Reek ammette di essersela meritata per aver ucciso quei ragazzi. Davanti alla furia di Sansa, Reek confessa che non erano i fratelli di lei, [[bran-stark|Bran]] e [[rickon-stark|Rickon]], ma due ragazzi di una fattoria. Quando Sansa gli chiede dove siano andati i fratelli, chiamandolo di nuovo Theon, Reek crolla e scappa dalla stanza.',
+        en: 'Sansa confronts [[theon-greyjoy|Reek]] over his betrayal. He says he was helping her: there is no escaping [[ramsay-snow|Ramsay]], and when Theon Greyjoy tried, Ramsay caught him and tortured him until no Theon was left. Sansa answers that she would do the same to him if she could. Reek admits that he deserved it for killing those boys. Faced with Sansa’s fury, Reek confesses that they were not her brothers [[bran-stark|Bran]] and [[rickon-stark|Rickon]], only two farm boys. When Sansa asks where her brothers went, calling him Theon again, Reek breaks down and runs from the room.',
+      },
+    ),
+    onScreen(
+      [50, 323],
+      { it: 'Il salto', en: 'The leap' },
+      {
+        it: 'Sansa usa il cavatappi per uscire dalla sua stanza e accende la candela nella torre. Vedendo i Bolton scontrarsi con l’esercito di [[stannis-baratheon|Stannis]], prova a scivolare fuori da Grande Inverno, ma sui bastioni la fermano [[myranda|Myranda]] e [[theon-greyjoy|Reek]]. Myranda le punta contro l’arco e le dice che a [[ramsay-snow|Ramsay]] serve soltanto un erede, e che non gli serve Sansa tutta intera. Ma Theon si ribella: fa sbagliare il tiro a Myranda e la getta giù dai bastioni, uccidendola. Con Ramsay di ritorno dalla battaglia, Sansa e Theon non hanno più vie di fuga. Si prendono per mano e saltano dalle mura.',
+        en: 'Sansa uses the corkscrew to get out of her room and lights the candle in the tower. Seeing the Boltons clash with [[stannis-baratheon|Stannis]]’s army, she tries to slip out of Winterfell, but [[myranda|Myranda]] and [[theon-greyjoy|Reek]] stop her on the ramparts. Myranda aims a bow at Sansa and tells her that [[ramsay-snow|Ramsay]] needs Sansa only for an heir, and does not need all of her in one piece. Then Theon turns: he spoils Myranda’s shot and hurls Myranda from the ramparts to her death. With Ramsay returning from the battle, Sansa and Theon have nowhere left to go. They take each other’s hands and jump from the walls.',
+      },
+    ),
+    inBooks(
+      [41, 236],
+      { it: 'La confessione del cantore', en: 'The singer’s confession' },
+      {
+        it: 'Al Nido dell’Aquila [[marillion|Marillion]] canta giorno e notte dalla sua cella del cielo. [[petyr-baelish|Petyr]] spiega a Sansa che il cantore ha confessato di aver ucciso [[lysa-arryn|Lysa]], in cambio della vita e della voce, e che lei dovrà confermare la confessione. Sansa sa che non è stato Marillion, e teme che le sue bugie vengano scoperte. Quando [[nestor-royce|Nestor Royce]] arriva a indagare, Sansa gli dice che Lysa è stata uccisa da Marillion, e la paura e le lacrime la rendono soltanto più convincente. Quella notte [[robin-arryn|Robin]] si infila nel suo letto, come fa da quando è morta sua madre, e le chiede se adesso è lei sua madre. Sansa dice di sì, per calmarlo.',
+        en: 'At the Eyrie, [[marillion|Marillion]] sings day and night from his sky cell. [[petyr-baelish|Petyr]] tells Sansa that the singer has confessed to murdering [[lysa-arryn|Lysa]], in return for his life and his voice, and that she must back the confession. Sansa knows that Marillion did not kill Lysa, and fears that her lies will be seen through. When [[nestor-royce|Nestor Royce]] comes to investigate, Sansa tells him that Marillion killed Lysa, and her fright and tears only make her more convincing. That night [[robin-arryn|Robin]] creeps into her bed, as he has done since his mother died, and asks whether Sansa is his mother now. Sansa says yes, to soothe him.',
+      },
+    ),
+    inBooks(
+      [43, 249],
+      { it: 'I lord dichiaranti', en: 'The Lords Declarant' },
+      {
+        it: 'Nei panni di Alayne Stone, Sansa ha ormai molta influenza al Nido dell’Aquila. Dal balcone guarda gli eserciti dei lord dichiaranti accampati sotto le Porte della Luna. Assicura a [[robin-arryn|Robin]] che [[marillion|Marillion]] è morto, anche se non ha visto il corpo. Teme che [[yohn-royce|Yohn Royce]] la riconosca, perché l’ha vista a Grande Inverno, ma [[petyr-baelish|Petyr]] le risponde che gli uomini vedono ciò che si aspettano di vedere. Al colloquio [[lyn-corbray|Lyn Corbray]] sguaina la spada e fa infuriare gli altri lord, e Petyr ottiene un anno per rimettere in ordine la Valle. Quella sera Petyr le spiega che in un anno qualche lord potrebbe morire, e che Lyn si può comprare.',
+        en: 'As Alayne Stone, Sansa now has real influence at the Eyrie. From her balcony she watches the armies of the Lords Declarant camped below the Gates of the Moon. She assures [[robin-arryn|Robin]] that [[marillion|Marillion]] is dead, though she has not seen the body. She fears that [[yohn-royce|Yohn Royce]] will know her, having met her at Winterfell, but [[petyr-baelish|Petyr]] answers that men see what they expect to see. At the parley [[lyn-corbray|Lyn Corbray]] draws his sword and enrages the other lords, and Petyr wins a year to set the Vale right. That night Petyr explains that in a year some of the lords may die, and that Lyn can be bought.',
+      },
+    ),
+    inBooks(
+      [41, 267],
+      { it: 'Un contratto di matrimonio', en: 'A marriage contract' },
+      {
+        it: 'Sansa convince [[robin-arryn|Robin]] a scendere dalla montagna verso le Porte della Luna con il resto della corte, sui muli guidati da [[mya-stone|Mya Stone]]. Lungo la strada la figlia di lord Nestor non smette di spettegolare, e Sansa si tradisce solo quando sente che il fratellastro [[jon-snow|Jon]] ora comanda i Guardiani della notte. Poi Sansa porta in braccio il ragazzo tremante oltre una gola. Alle Porte [[petyr-baelish|Petyr]] le dà un contratto di matrimonio con Harrold Hardyng, l’erede di Robin: prima del fidanzamento Sansa dovrà conquistarne il favore. Quando Robin morirà, dice Petyr, i cavalieri della Valle si raduneranno alle nozze di Harrold, e quando Sansa si mostrerà come una Stark, la aiuteranno a riprendersi Grande Inverno.',
+        en: 'Sansa coaxes [[robin-arryn|Robin]] down the mountain to the Gates of the Moon with the household, on mules led by [[mya-stone|Mya Stone]]. Lord Nestor’s daughter gossips on the way, and Sansa stumbles only when she hears that her half-brother [[jon-snow|Jon]] now commands the Night’s Watch. Then Sansa carries the shaking boy across a gorge. At the Gates [[petyr-baelish|Petyr]] gives her a marriage contract with Harrold Hardyng, Robin’s heir: before they are betrothed, Sansa must win Harrold’s approval. When Robin dies, Petyr says, the knights of the Vale will gather for Harrold’s wedding, and when Sansa shows herself as a Stark, they will win Winterfell back for her.',
       },
     ),
   ],
@@ -11767,6 +12082,55 @@ export const season1Chronicles = {
       {
         it: '[[ramsay-snow|Ramsay]] assedia Moat Cailin e manda Reek a trattare con la guarnigione degli uomini di ferro, nei panni di Theon Greyjoy, principe delle Isole di Ferro. Al cancello Reek per poco non si tradisce, ma riesce a entrare. Dentro trova cadaveri e uomini malati e sfiniti. Theon dice la verità, che i Bolton lo hanno tenuto prigioniero, e legge le condizioni di Ramsay: chi si arrende potrà tornare a casa sano e salvo. Il comandante chiama Theon un cane bastonato, non un vero uomo di ferro, finché un altro uomo di ferro non uccide il comandante con un’ascia e accetta. Appena la guarnigione si arrende, Ramsay fa scuoiare tutti gli uomini di ferro. Poi Theon segue Ramsay e l’esercito di [[roose-bolton|Roose Bolton]] verso Grande Inverno.',
         en: '[[ramsay-snow|Ramsay]] lays siege to Moat Cailin and sends Reek in to treat with the ironborn garrison as Theon Greyjoy, Prince of the Iron Islands. Reek nearly gives himself away at the gate, but gets in. Inside are corpses, and sick, exhausted men. Theon truthfully tells them that the Boltons have held him prisoner, and reads Ramsay’s terms: safe passage home for those who surrender. The commander calls Theon a whipped dog, no true ironborn, until another of the ironborn kills the commander with an axe and accepts. Once the garrison surrenders, Ramsay has every man flayed. Then Theon rides with Ramsay and [[roose-bolton|Roose Bolton]]’s army toward Winterfell.',
+      },
+    ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [43, 309],
+      { it: 'Il volto nascosto', en: 'Hiding his face' },
+      {
+        it: 'A Grande Inverno Reek serve il pranzo a [[roose-bolton|Roose Bolton]] e a [[ramsay-snow|Ramsay]], mentre Roose rimprovera il figlio per aver scuoiato lord Cerwyn e la sua famiglia. Roose dice che ai Bolton serve un matrimonio per tenere il Nord. Poco dopo [[petyr-baelish|Petyr Baelish]] porta a Grande Inverno [[sansa-stark|Sansa]], che dovrà sposare Ramsay. Mentre Sansa esplora il castello, Reek le nasconde il volto, anche se sembra faticare a trattenersi dal chiamarla.',
+        en: 'At Winterfell, Reek serves lunch to [[roose-bolton|Roose Bolton]] and [[ramsay-snow|Ramsay]] while Roose scolds his son for flaying Lord Cerwyn and his family. Roose says that the Boltons need a marriage to hold the North. Soon after, [[petyr-baelish|Petyr Baelish]] brings [[sansa-stark|Sansa]] to Winterfell as Ramsay’s bride. As Sansa explores the castle, Reek hides his face from her, though he seems to struggle not to call out to her.',
+      },
+    ),
+    onScreen(
+      [45, 309],
+      { it: 'Le scuse', en: 'The apology' },
+      {
+        it: '[[myranda|Myranda]] porta [[sansa-stark|Sansa]] nei canili, dove Sansa trova Reek addormentato in una gabbia. Quando lei lo chiama Theon, Reek scuote soltanto la testa e le dice che non dovrebbe essere lì. Poi Reek confessa a [[ramsay-snow|Ramsay]] che Sansa lo ha visto; Ramsay finge di volerlo punire duramente, poi lo perdona. A cena Ramsay costringe Reek a scusarsi con Sansa per quella che Sansa crede l’uccisione dei suoi fratelli [[bran-stark|Bran]] e [[rickon-stark|Rickon]], e alla fine Reek mormora le sue scuse. Ramsay propone poi che sia Reek ad accompagnare Sansa all’altare, visto che è quanto di più simile a un parente le sia rimasto.',
+        en: '[[myranda|Myranda]] leads [[sansa-stark|Sansa]] down to the kennels, where Sansa finds Reek asleep in a cage. When she calls him Theon, Reek only shakes his head and tells her she should not be there. Reek then confesses to [[ramsay-snow|Ramsay]] that Sansa saw him; Ramsay pretends he will punish Reek severely, then forgives him. At dinner Ramsay makes Reek apologise to Sansa for what Sansa believes is the murder of her brothers [[bran-stark|Bran]] and [[rickon-stark|Rickon]], and Reek finally mutters the apology. Ramsay then suggests that Reek give Sansa away at the wedding, as the closest thing to kin she has left.',
+      },
+    ),
+    onScreen(
+      [46, 309],
+      { it: 'Accompagnare la sposa', en: 'Giving the bride away' },
+      {
+        it: 'Reek va a prendere [[sansa-stark|Sansa]] per le nozze e la supplica di prendergli il braccio, perché [[ramsay-snow|Ramsay]] lo punirà se lei non lo farà. Sansa rifiuta con freddezza. Nel parco degli dèi, davanti a [[roose-bolton|Roose Bolton]] e a molti lord del Nord, Reek consegna Sansa a Ramsay, che gli permette di presentarsi come Theon Greyjoy. Nella camera nuziale Ramsay ordina a Reek di restare a guardare. Reek piange in silenzio mentre Ramsay violenta Sansa.',
+        en: 'Reek comes to fetch [[sansa-stark|Sansa]] for the wedding and begs her to take his arm, since [[ramsay-snow|Ramsay]] will punish him if she does not. Sansa coldly refuses. In the godswood, before [[roose-bolton|Roose Bolton]] and many northern lords, Reek gives Sansa away to Ramsay, who lets Reek call himself Theon Greyjoy. In the bedchamber Ramsay orders Reek to stay and watch. Reek weeps silently as Ramsay rapes Sansa.',
+      },
+    ),
+    onScreen(
+      [47, 318],
+      { it: 'La candela', en: 'The candle' },
+      {
+        it: 'Reek porta da mangiare a [[sansa-stark|Sansa]], chiusa nella sua stanza dalle nozze, e lei lo implora di aiutarla contro [[ramsay-snow|Ramsay]]. Reek le dice di obbedire. Quando Sansa gli ricorda che ha tradito la famiglia di lei, Reek si scusa più volte. Lei gli chiede di accendere una candela nella Torre Spezzata per avvertire i suoi alleati e, chiamandolo con il suo vero nome, Theon Greyjoy, gli fa promettere di farlo. Reek attraversa la neve con la candela, sale le scale ed entra nella stanza di Ramsay. Più tardi Ramsay dice a Sansa che Reek gli ha raccontato tutto.',
+        en: 'Reek brings food to [[sansa-stark|Sansa]], locked in her room since the wedding, and she begs him for help against [[ramsay-snow|Ramsay]]. Reek tells her to obey. When Sansa reminds him that he betrayed her family, Reek apologises again and again. She asks him to light a candle in the Broken Tower to signal her allies and, calling him by his true name, Theon Greyjoy, makes him promise. Reek carries the candle through the snow, up the stairs and into Ramsay’s room. Later Ramsay tells Sansa that Reek told him everything.',
+      },
+    ),
+    onScreen(
+      [48, 323],
+      { it: 'Non Theon', en: 'Not Theon' },
+      {
+        it: '[[sansa-stark|Sansa]] affronta Reek per il suo tradimento. Lui dice che da [[ramsay-snow|Ramsay]] non si scappa: Theon Greyjoy ci provò, e Ramsay lo riprese e lo torturò finché di Theon non rimase nulla. Reek ammette di essersela meritata per aver ucciso quei ragazzi. Quando Sansa gli chiede perché i suoi fratelli debbano essere morti mentre lui respira ancora, Reek confessa che quei ragazzi non erano [[bran-stark|Bran]] e [[rickon-stark|Rickon]], ma due ragazzi di una fattoria. Quando Sansa gli chiede dove siano andati i fratelli e lo chiama di nuovo Theon, Reek crolla e scappa via gridando di essere Reek.',
+        en: '[[sansa-stark|Sansa]] confronts Reek over his betrayal. He says there is no escaping [[ramsay-snow|Ramsay]]: Theon Greyjoy tried, and Ramsay caught him and tortured him until there was no Theon left. Reek admits that he deserved it for killing those boys. When Sansa demands to know why her brothers should be dead while he still breathes, Reek admits that the boys were not [[bran-stark|Bran]] and [[rickon-stark|Rickon]], only two farm boys. When Sansa asks where her brothers went and calls him Theon again, Reek breaks down and runs out, crying that he is Reek.',
+      },
+    ),
+    onScreen(
+      [50, 323],
+      { it: 'Oltre le mura', en: 'Over the walls' },
+      {
+        it: 'Durante la battaglia contro [[stannis-baratheon|Stannis]], [[myranda|Myranda]] e Reek fermano [[sansa-stark|Sansa]] sui bastioni di Grande Inverno mentre lei cerca di fuggire. Myranda le punta contro l’arco e le dice che a [[ramsay-snow|Ramsay]] Sansa serve soltanto per avere un erede. Allora Theon spezza finalmente il potere dei Bolton su di lui: fa sbagliare il tiro a Myranda e la getta giù dai bastioni, uccidendola. Con Ramsay di ritorno dalla battaglia e nessuna via di fuga, Theon e Sansa si prendono per mano e saltano dalle mura, sperando di finire nella neve alta.',
+        en: 'During the battle against [[stannis-baratheon|Stannis]], [[myranda|Myranda]] and Reek stop [[sansa-stark|Sansa]] on the ramparts of Winterfell as she tries to flee. Myranda aims her bow at Sansa and tells her that [[ramsay-snow|Ramsay]] needs Sansa only for an heir. Then Theon finally breaks the Boltons’ hold on him: he spoils Myranda’s shot and hurls Myranda from the ramparts to her death. With Ramsay returning from the battle and nowhere left to go, Theon and Sansa take each other’s hands and jump from the walls, hoping to land in deep snow.',
       },
     ),
   ],
@@ -13575,6 +13939,31 @@ export const season1Chronicles = {
       {
         it: 'Ad Approdo del Re, re [[tommen-baratheon|Tommen]] firma i documenti che [[kevan-lannister|ser Kevan]] porta davanti al Concilio ristretto. Con questi la corona nomina Roose Bolton Protettore del Nord e legittima il figlio bastardo di Roose, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Steelshanks Walton]], uomo di Roose, si prepara a lasciare la città con i propri soldati e con una ragazza che dice di essere [[arya-stark|Arya Stark]], da presentare a Roose e a Ramsay a Forte Terrore. [[jaime-lannister|Jaime]] è quasi certo che non sia la vera Arya, ma una ragazza del Nord trovata da [[tywin-lannister|lord Tywin]].',
         en: 'In King’s Landing, King [[tommen-baratheon|Tommen]] signs the papers that [[kevan-lannister|Ser Kevan]] brings before the small council. With them the crown names Roose Bolton Warden of the North and legitimises Roose’s bastard son, [[ramsay-snow|Ramsay Snow]]. [[steelshanks-walton|Steelshanks Walton]], Roose’s man, makes ready to leave the city with his soldiers and a girl who claims to be [[arya-stark|Arya Stark]], to be presented to Roose and Ramsay at the Dreadfort. [[jaime-lannister|Jaime]] is fairly sure she is not the real Arya, but a northern girl [[tywin-lannister|Lord Tywin]] has found.',
+      },
+    ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [43, 304],
+      { it: 'Un matrimonio per il Nord', en: 'A marriage for the North' },
+      {
+        it: 'Roose rimprovera il figlio [[ramsay-snow|Ramsay]] per aver scuoiato lord Cerwyn e la sua famiglia durante una normale riscossione delle tasse. Il terrore non basterà a tenere il Nord, dice Roose: i Bolton sono in minoranza se le altre casate si ribelleranno, e il patto con i Lannister è morto con [[tywin-lannister|Tywin]]. Il modo migliore per tenere il Nord è un matrimonio. A Grande Inverno Roose accoglie [[sansa-stark|Sansa]], poi chiede a [[petyr-baelish|Petyr Baelish]] perché Petyr abbia tradito i Lannister. Roose pretende comunque di leggere ogni messaggio che Petyr manderà nella capitale.',
+        en: 'Roose scolds his son [[ramsay-snow|Ramsay]] for flaying Lord Cerwyn and his family over a routine tax collection. Terror will not hold the North, Roose says: the Boltons are outnumbered if the other houses rise, and the pact with the Lannisters died with [[tywin-lannister|Tywin]]. The best way to hold the North is marriage. At Winterfell Roose welcomes [[sansa-stark|Sansa]], then asks [[petyr-baelish|Petyr Baelish]] why Petyr has betrayed the Lannisters. Roose still demands to read any message Petyr sends to the capital.',
+      },
+    ),
+    onScreen(
+      [45, 309],
+      { it: 'Una buona notizia', en: 'Good news' },
+      {
+        it: 'A cena [[ramsay-snow|Ramsay]] costringe [[theon-greyjoy|Reek]] a scusarsi con [[sansa-stark|Sansa]] e propone che sia Reek a consegnarla allo sposo, e Roose acconsente distratto. Vedendo il figlio troppo sicuro di sé, Roose fa annunciare alla moglie, [[walda-frey|Walda]], che aspetta un maschio. Dopo cena rimprovera Ramsay per essersi coperto di vergogna, e gli racconta come è nato Ramsay: Roose violentò la moglie di un mugnaio dopo averne impiccato il marito, e tenne il bambino quando vide che era suo. Poi Roose dice a Ramsay che [[stannis-baratheon|Stannis]] ha un esercito al Castello Nero e vuole il Nord, e gli chiede aiuto per sconfiggere Stannis.',
+        en: 'At dinner [[ramsay-snow|Ramsay]] makes [[theon-greyjoy|Reek]] apologise to [[sansa-stark|Sansa]] and suggests that Reek give her away, and Roose distractedly agrees. Seeing his son grow complacent, Roose has his wife, [[walda-frey|Walda]], announce that she is pregnant with a boy. After dinner Roose reprimands Ramsay for disgracing himself, and tells Ramsay how Ramsay was born: Roose raped a miller’s wife after hanging her husband, and kept the baby when he saw it was his. Then Roose tells Ramsay that [[stannis-baratheon|Stannis]] has an army at Castle Black and wants the North, and asks for Ramsay’s help to defeat Stannis.',
+      },
+    ),
+    onScreen(
+      [48, 323],
+      { it: 'Provviste per sei mesi', en: 'Six months of supplies' },
+      {
+        it: 'Mentre [[stannis-baratheon|Stannis]] marcia su Grande Inverno, Roose sostiene che l’esercito dei Bolton deve restare dentro il castello, che ha provviste sufficienti per sei mesi di assedio. Secondo Roose la fame spezzerà le forze di Stannis e spingerà i suoi uomini all’ammutinamento. Il figlio, [[ramsay-snow|Ramsay]], vuole invece sconfiggere Stannis una volta per tutte, e chiede al padre di prestargli soltanto venti uomini scelti.',
+        en: 'With [[stannis-baratheon|Stannis]] marching on Winterfell, Roose maintains that the Bolton army must wait inside the castle, which has supplies enough to last six months under siege. Hunger, Roose says, will break Stannis’s forces and drive their ranks to mutiny. His son [[ramsay-snow|Ramsay]] wants instead to defeat Stannis decisively, and asks his father to lend him just twenty good men.',
       },
     ),
   ],

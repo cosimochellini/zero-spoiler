@@ -37,6 +37,24 @@ import { inBooks, onScreen } from './chronicle'
  * books' High Sparrow is the new High Septon, unnamed and unlinked, and the
  * show's knight in golden armour stays unnamed.
  *
+ * The Winterfell cast (#1870) follows. The show tells Sansa's road north,
+ * her wedding and Stannis's march; the books tell those in A Dance with
+ * Dragons (#852), so every Winterfell show story is the show's alone and
+ * sits at the chapter its episode page lists: Alayne II, 267, for the Vale
+ * and the road of 41 and the inn of 42, which no book tells; Brienne IV,
+ * 246, for Brienne and Podrick past Moat Cailin in 43; Reek II, 292, for
+ * Sansa and Petyr in 43 and 44, and Reek III, 304, for Roose's rebuke of 43;
+ * The Prince of Winterfell, 309, for 43 to 46 at Winterfell; The King's
+ * Prize, 314, for Stannis's camp in 47 and A Ghost in Winterfell, 318, for
+ * Winterfell in 47; Theon I, 323, for 48 and the leap of 50; The Sacrifice,
+ * 334, for Ramsay's raid in 49; and 344, the last, for Shireen's pyre and
+ * Stannis's end, as their show deaths are. Petyr's King's Landing scenes of
+ * 46 and 47 sit at Cersei X, 269. The book stories are the Vale's: Sansa I,
+ * 236, ordered at 41; Alayne I, 249, at 43; Alayne II, 267, at 41, as the
+ * chapters' steps are. Walda is told only on screen here: her book gate is
+ * Reek III (304), past the stage. Lothor is the books' alone; the chapter
+ * synopses never name him, so his stories rest on his own page.
+ *
  * The Wall cast (#1869) splits by medium too: the show keeps Jon's command,
  * Stannis's household at Castle Black and Hardhome, the books Sam's voyage
  * with Gilly and Aemon through Braavos to Oldtown. Jon's own book chapters
@@ -66,6 +84,7 @@ import { inBooks, onScreen } from './chronicle'
  * for Samwell V (271). The show's Hardhome names neither the Lord of Bones
  * nor the giant, the Thenn, the wildling woman or the White Walkers' leader,
  * whose names no spoken line of the season gives.
+ *
  * The Dorne cast (#1867) follows. The show sends Jaime and Bronn to the
  * Water Gardens and gives the plot to Ellaria and the Sand Snakes; the books
  * give it to Arianne, Arys Oakheart and Gerold Dayne. No scene is told the
@@ -316,6 +335,43 @@ export const season5Chronicles = {
       {
         it: 'La Fede imprigiona [[margaery-tyrell|Margaery]] e le sue cugine nel Grande Tempio di Baelor per adulterio e tradimento, e [[qyburn|Qyburn]] consegna il Bardo Blu all’Alto Septon. A sua volta la Fede tortura il cantore, ma lui continua a cantare la canzone che gli hanno insegnato Qyburn e [[cersei-lannister|Cersei]]. Qyburn lo racconta a Cersei nella cella di lei, quando la Fede ha imprigionato anche lei, e aggiunge che Margaery sarà processata dallo stesso tribunale di Cersei.',
         en: 'The Faith imprisons [[margaery-tyrell|Margaery]] and her cousins at the Great Sept for adultery and treason, and [[qyburn|Qyburn]] hands the Blue Bard over to the High Septon. The Faith tortures the singer in turn, but he keeps singing the song Qyburn and [[cersei-lannister|Cersei]] taught him. Qyburn tells Cersei so in her own cell, once the Faith has imprisoned her too, and adds that Margaery will be tried by the same court as Cersei.',
+      },
+    ),
+  ],
+  // Winterfell (#1870).
+  'walda-frey': [
+    onScreen(
+      [45, 309],
+      { it: 'La cena a Grande Inverno', en: 'Dinner at Winterfell' },
+      {
+        it: 'Walda, la moglie di [[roose-bolton|Roose Bolton]], cena a Grande Inverno con Roose, con il figlio di lui, [[ramsay-snow|Ramsay]], e con la promessa sposa di Ramsay, [[sansa-stark|Sansa]]. Ramsay brinda alle nozze, poi costringe [[theon-greyjoy|Reek]] a scusarsi con Sansa per quella che Sansa crede l’uccisione dei suoi fratelli. Vedendo Ramsay troppo sicuro di sé, Roose fa annunciare a Walda la loro notizia: aspetta un maschio. Ramsay è visibilmente turbato, e Sansa ne gode. Dopo cena Ramsay confida al padre di temere che il bambino minacci il suo diritto sul Nord.',
+        en: 'Walda, the wife of [[roose-bolton|Roose Bolton]], dines at Winterfell with Roose, his son [[ramsay-snow|Ramsay]] and Ramsay’s bride-to-be, [[sansa-stark|Sansa]]. Ramsay toasts the wedding, then makes [[theon-greyjoy|Reek]] apologise to Sansa for what Sansa believes is the murder of her brothers. Seeing Ramsay grow complacent, Roose has Walda share their news: she is pregnant with a boy. Ramsay is clearly distressed, which delights Sansa. After dinner Ramsay tells his father that he fears the child will threaten his claim on the North.',
+      },
+    ),
+  ],
+  'lothor-brune': [
+    inBooks(
+      [41, 236],
+      { it: 'Brune sorveglia Kettleblack', en: 'Brune watches Kettleblack' },
+      {
+        it: 'Al Nido dell’Aquila [[petyr-baelish|Petyr]] dice a [[sansa-stark|Sansa]] che ser Lothor Brune sa chi è lei, come lo sa [[oswell-kettleblack|Oswell Kettleblack]]. Brune è di poche parole, dice Petyr, e i due si sorvegliano a vicenda per conto di Petyr. Per impedire al giovane [[robin-arryn|Robin]] di infilarsi nel suo letto, Sansa chiede a Lothor di chiudere a chiave la porta di Robin. Quando Robin ha una crisi e scivola giù dal trono di albero-diga, Lothor lo afferra, e il ragazzo, in preda agli spasmi, colpisce Lothor in faccia con un calcio.',
+        en: 'At the Eyrie, [[petyr-baelish|Petyr]] tells [[sansa-stark|Sansa]] that Ser Lothor Brune knows who she is, as [[oswell-kettleblack|Oswell Kettleblack]] does. Brune is close-mouthed, Petyr says, and the two men watch each other for Petyr. To keep young [[robin-arryn|Robin]] from climbing into her bed, Sansa asks Lothor to lock Robin’s door. When Robin has a shaking fit and slips from the weirwood throne, Lothor catches him, and the spasming boy kicks Lothor in the face.',
+      },
+    ),
+    inBooks(
+      [43, 249],
+      { it: 'Alla porta del solar', en: 'At the solar door' },
+      {
+        it: 'I lord dichiaranti salgono al Nido dell’Aquila per trattare con [[petyr-baelish|Petyr Baelish]], e ser Lothor sta di guardia alla porta del solar di Petyr. Quando Petyr rifiuta di lasciare la Valle e di consegnare [[robin-arryn|Robin]], [[lyn-corbray|Lyn Corbray]] sguaina la sua spada di acciaio di Valyria, e Lothor porta la mano alla propria. Prima che accada qualcosa, gli altri lord dichiaranti convincono Lyn a rinfoderare la lama. Petyr volge a suo vantaggio la rabbia dei lord e ottiene un anno per rimettere in ordine la Valle.',
+        en: 'The Lords Declarant come up to the Eyrie to parley with [[petyr-baelish|Petyr Baelish]], and Ser Lothor stands guard at the door of Petyr’s solar. When Petyr refuses to leave the Vale or give up [[robin-arryn|Robin]], [[lyn-corbray|Lyn Corbray]] draws his Valyrian steel sword, and Lothor goes for his own. Before anything can happen, the other Lords Declarant persuade Lyn to put his blade away. Petyr turns the lords’ anger to his advantage and wins a year to set the Vale right.',
+      },
+    ),
+    inBooks(
+      [41, 267],
+      { it: 'Sorrisi per Mya', en: 'Smiles for Mya' },
+      {
+        it: 'Quando la corte lascia il Nido dell’Aquila per le Porte della Luna, il giovane [[robin-arryn|Robin]] non vuole alzarsi dal letto e tira il vaso da notte addosso a maestro Colemon, così ser Lothor va a cercare [[sansa-stark|Sansa]] perché convinca il ragazzo a uscire. Lothor aiuta a caricare le provviste nella stanza dell’argano prima di scendere dalla montagna. Sansa pensa che Lothor abbia un debole per [[mya-stone|Mya Stone]], che guida la corte giù dalla montagna, perché sorride sempre quando parla di lei; la figlia di lord Nestor dubita che abbia speranze.',
+        en: 'When the Eyrie’s household leaves for the Gates of the Moon, young [[robin-arryn|Robin]] will not leave his bed and throws his chamber pot at Maester Colemon, so Ser Lothor seeks out [[sansa-stark|Sansa]] to coax the boy out. Lothor helps load supplies in the winch room before going down the mountain. Sansa thinks that Lothor fancies [[mya-stone|Mya Stone]], who leads the household down, since he always smiles when he speaks of her; Lord Nestor’s daughter doubts his chances.',
       },
     ),
   ],
