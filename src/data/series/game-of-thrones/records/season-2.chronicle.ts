@@ -260,7 +260,7 @@ export const season2Chronicles = {
       [41, 283],
       { it: 'In catene', en: 'In chains' },
       {
-        it: 'Rhaegal e [[viserion|Viserion]] sono incatenati nelle catacombe sotto Meereen, dove [[daenerys-targaryen|Daenerys]] li ha rinchiusi perché non uccidessero innocenti e non fuggissero, come ha fatto [[drogon|Drogon]]. In prigionia sono cresciuti ancora. Quando Daenerys scende a trovarli, entrambi i draghi si scagliano contro di lei e le sputano fuoco addosso, e Daenerys deve uscire in fretta.',
+        it: 'Rhaegal e [[viserion|Viserion]] sono incatenati nelle catacombe sotto Meereen, dove [[daenerys-targaryen|Daenerys]] li ha rinchiusi perché non uccidessero innocenti e non fuggissero, come ha fatto [[drogon|Drogon]]. In prigionia sono cresciuti ancora. Quando Daenerys scende a trovarli, entrambi i draghi si scagliano contro di lei e le sputano fuoco contro, e Daenerys deve uscire in fretta.',
         en: 'Rhaegal and [[viserion|Viserion]] are chained in the catacombs beneath Meereen, where [[daenerys-targaryen|Daenerys]] locked them away so that they could neither kill innocents nor flee, as [[drogon|Drogon]] did. They have grown larger in captivity. When Daenerys comes down to visit them, both dragons lash out and breathe fire at her, and Daenerys has to hurry out.',
       },
     ),
@@ -299,7 +299,7 @@ export const season2Chronicles = {
       [41, 283],
       { it: 'In catene', en: 'In chains' },
       {
-        it: 'Viserion e [[rhaegal|Rhaegal]] sono incatenati nelle catacombe sotto Meereen, dove [[daenerys-targaryen|Daenerys]] li ha rinchiusi perché non uccidessero innocenti e non fuggissero, come ha fatto [[drogon|Drogon]]. In prigionia sono cresciuti ancora. Quando Daenerys scende a trovarli, entrambi i draghi si scagliano contro di lei e le sputano fuoco addosso, e Daenerys deve uscire in fretta.',
+        it: 'Viserion e [[rhaegal|Rhaegal]] sono incatenati nelle catacombe sotto Meereen, dove [[daenerys-targaryen|Daenerys]] li ha rinchiusi perché non uccidessero innocenti e non fuggissero, come ha fatto [[drogon|Drogon]]. In prigionia sono cresciuti ancora. Quando Daenerys scende a trovarli, entrambi i draghi si scagliano contro di lei e le sputano fuoco contro, e Daenerys deve uscire in fretta.',
         en: 'Viserion and [[rhaegal|Rhaegal]] are chained in the catacombs beneath Meereen, where [[daenerys-targaryen|Daenerys]] locked them away so that they could neither kill innocents nor flee, as [[drogon|Drogon]] did. They have grown larger in captivity. When Daenerys comes down to visit them, both dragons lash out and breathe fire at her, and Daenerys has to hurry out.',
       },
     ),

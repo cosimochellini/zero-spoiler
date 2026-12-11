@@ -794,6 +794,10 @@ export const season5: ThronesSaga = {
       },
       status: [
         { episode: 44, chapter: 274, value: 'alive' },
+        // Stage 5 (#1871), show only: arrested with the heads of the great
+        // families in "Kill the Boy" (45), free at the pit in "The Gift" (47).
+        { episode: 45, chapter: 302, source: 'episode', value: 'captured' },
+        { episode: 47, chapter: 315, source: 'episode', value: 'alive' },
         // Show only: the Sons of the Harpy stab him to death at the great
         // pit in "The Dance of Dragons" (episode 49). The books' Hizdahr
         // lives through Daenerys IX (site 324), the chapter the episode
