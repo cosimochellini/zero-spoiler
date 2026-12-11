@@ -944,6 +944,13 @@ const STORIES: Row[] = [
     title: 'The Darkstar',
   },
   {
+    id: 'gerold-dayne',
+    medium: 'books',
+    episode: 49,
+    chapter: 266,
+    title: 'The scar',
+  },
+  {
     id: 'jaime-lannister',
     medium: 'show',
     episode: 41,

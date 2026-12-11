@@ -2355,7 +2355,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '50:344': {
       source: EPISODE_50,
-      note: 'Show: the Dorne synopsis (GOT510): the farewells at the dock, Ellaria’s kiss on Myrcella’s lips, Jaime awkwardly telling Myrcella that we cannot choose who we love, Myrcella saying she knows he is her father and is glad, the embrace, the nosebleed and her collapse in his arms. Myrcella’s show death step is 50/344, which orders it.',
+      note: 'Show: the Dorne synopsis (GOT510): the farewells at the dock, Ellaria’s kiss on Myrcella’s lips, Jaime awkwardly telling Myrcella that we cannot choose who we love, Myrcella saying she knows he is her father and is glad, the embrace, the nosebleed, and her collapse and death in his arms (the episode page’s notes: “the manner in which Myrcella dies”). Myrcella’s show death step is 50/344, which orders it.',
     },
   },
   'tywin-lannister': {
@@ -3045,11 +3045,11 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '50:344': {
       source: EPISODE_50,
-      note: 'Show: the Dorne synopsis (GOT510): leaving for King’s Landing with Jaime, Bronn and Trystane, Ellaria’s kiss on the lips at the dock, Jaime’s awkward talk of Cersei and of not choosing whom we love, Myrcella knowing he is her real father and glad of it, the embrace, the nosebleed and the collapse in his arms. Her show death step is 50/344, which orders it.',
+      note: 'Show: the Dorne synopsis (GOT510): leaving for King’s Landing with Jaime, Bronn and Trystane, Ellaria’s kiss on the lips at the dock, Jaime’s awkward talk of Cersei and of not choosing whom we love, Myrcella knowing he is her real father and glad of it, the embrace, the nosebleed, and the collapse and death in his arms (the episode page’s notes: “the manner in which Myrcella dies”). Her show death step is 50/344, which orders it.',
     },
     '46:chapter': {
       source: DORNE5_247,
-      note: 'Books: The Queenmaker (site 247), cached synopsis: brought by her sworn sword to the hidden well at Shandystone, introduced to Arianne’s companions, recalling Arthur Dayne on meeting Darkstar, told nothing by Arys and called your Grace, told of the plan to crown her because Tommen is controlled by evil councillors, her question to Garin about the orphans of the Greenblood, Areo’s crossbowmen, Arys falling, Myrcella on her hands and knees with blood streaming down her arms. Her wounded step is 46/247. Who struck her is told only at 266, so the story does not say.',
+      note: 'Books: The Queenmaker (site 247), cached synopsis: brought by her sworn sword to the hidden well at Shandystone, introduced to Arianne’s companions, recalling Arthur Dayne on meeting Darkstar, then, on the night ride to the Greenblood, told nothing by Arys and called your Grace, told of the plan to crown her because Tommen is controlled by evil councillors, her question to Garin about the orphans of the Greenblood, Areo’s crossbowmen, Arys falling, Myrcella on her hands and knees with blood streaming down her arms. Her wounded step is 46/247. Who struck her is told only at 266, so the story does not say.',
     },
   },
   'tommen-baratheon': {
@@ -8896,7 +8896,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '49:310': {
       source: EPISODE_49,
-      note: 'Show: the Water Gardens synopsis (GOT509): Doran receiving Jaime with Ellaria present, his glare at her over the viper, the toast and her wine poured on the floor, no spine, his quiet warning, the courtyard ultimatum of allegiance or death, her kneeling and kissing his hand, forgiven with no third chance, and her words to Jaime that Myrcella had no part in what befell Oberyn. Her alive step is 49/266; the return home in the same scene is The Watcher (site 310), which orders it (#852).',
+      note: 'Show: the Water Gardens synopsis (GOT509): Doran receiving Jaime with Ellaria present, his glare at her over the viper, the toast and her wine poured on the floor, no spine, his quiet warning, the courtyard ultimatum of allegiance or death, her kneeling and kissing his hand, forgiven with no third chance, and her words to Jaime that Myrcella had no part in what befell Oberyn. Her alive step and the return home in the same scene are both ordered at The Watcher (site 310, #852).',
     },
     '50:344': {
       source: EPISODE_50,
@@ -9696,17 +9696,21 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '46:247': {
       source: DORNE5_247,
-      note: 'Books only: The Queenmaker (site 247), cached synopsis: the hidden well at Shandystone, her trust in Garin, Drey and Sylva but not Darkstar, his warning that war is begun with steel, the plan to crown Myrcella because Tommen is controlled by evil councillors, the barge on the Greenblood, Areo’s crossbowmen, Arys falling to the longaxe, Darkstar fleeing, Arianne falling from her horse and seeing Myrcella bleeding, and someone told. Her captured step is 46/247.',
+      note: 'Books only: The Queenmaker (site 247), cached synopsis: the hidden well at Shandystone, her trust in Garin, Drey and Sylva but not Darkstar, his warning that war is begun with steel, Arianne introducing Myrcella to the companions at the well and telling her of the plan to crown her, because Tommen is controlled by evil councillors, on the night ride to the Greenblood, the barge on the Greenblood, Areo’s crossbowmen, Arys falling to the longaxe, Darkstar fleeing, Arianne falling from her horse and seeing Myrcella bleeding, and someone told. Her captured step is 46/247.',
     },
     '49:266': {
       source: DORNE5_266,
-      note: 'Books only: The Princess in the Tower (site 266), cached synopsis: imprisoned atop the Spear Tower, Dayne’s attack and the scar on Myrcella’s face, weeks without a word, Cedra and the letter, Areo bringing her to her father, the dishonour, no war with the Iron Throne, Balon Swann on his way, her retort that he has disappointed her for years (paraphrased), Dorne to be hers, the betrothal to Viserys, Quentyn overseas. Her heir step is 49/266.',
+      note: 'Books only: The Princess in the Tower (site 266), cached synopsis: imprisoned atop the Spear Tower, Dayne’s attack and the scar on Myrcella’s face, weeks without a word, Cedra agreeing to carry her letter to Lord Fowler and never returning, Areo bringing her to her father, the dishonour, no war with the Iron Throne, Balon Swann on his way, her retort that he has disappointed her for years (paraphrased), Dorne to be hers, the betrothal to Viserys, Quentyn overseas. Her heir step is 49/266.',
     },
   },
   'gerold-dayne': {
     '46:247': {
       source: DORNE5_247,
       note: 'Books only, his gate: The Queenmaker (site 247), cached synopsis: Darkstar at the hidden well, Arianne unsure of him but needing his sword and castle, the scheme that will not work, the sword drawn and war incited with steel, Myrcella recalling Arthur Dayne and upsetting the Knight of High Hermitage, and his flight with Areo’s horsemen sent after him. His blow to Myrcella is told only at 266 and is left out. Episode 46 orders it.',
+    },
+    '49:266': {
+      source: DORNE5_266,
+      note: 'Books only: The Princess in the Tower (site 266), cached synopsis, where he is only mentioned: Gerold Dayne’s unprovoked attack on Myrcella, which Arianne never expected, the terrible scar on her face from a stroke that barely missed beheading her, his escape from Hotah’s men, Doran telling Arianne that Dayne has not been caught and that the damage to Myrcella, a ward of their house, has brought the Martells only dishonour. The first chapter to tell the blow. Episode 49 orders it.',
     },
   },
 }
