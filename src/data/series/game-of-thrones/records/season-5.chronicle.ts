@@ -54,6 +54,7 @@ import { inBooks, onScreen } from './chronicle'
  * chapters' steps are. Walda is told only on screen here: her book gate is
  * Reek III (304), past the stage. Lothor is the books' alone; the chapter
  * synopses never name him, so his stories rest on his own page.
+ *
  * The Dorne cast (#1867) follows. The show sends Jaime and Bronn to the
  * Water Gardens and gives the plot to Ellaria and the Sand Snakes; the books
  * give it to Arianne, Arys Oakheart and Gerold Dayne. No scene is told the
