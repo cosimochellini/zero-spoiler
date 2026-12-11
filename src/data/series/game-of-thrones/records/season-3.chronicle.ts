@@ -853,6 +853,15 @@ export const season3Chronicles = {
         en: 'When [[robb-stark|Robb]] rides for the Twins, to the wedding of [[edmure-tully|Edmure]] and a daughter of Lord [[walder-frey|Walder Frey]], he leaves Jeyne behind at Riverrun. Of her family, only her brother [[raynald-westerling|Raynald]] rides with the king, and her uncle [[rolph-spicer|Ser Rolph]] has been sent to the Golden Tooth with a Lannister prisoner. On the march Robb tells [[catelyn-stark|Catelyn]] that, should he and Jeyne have no child, he means to name his brother [[jon-snow|Jon]] his heir.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [58, 270],
+      { it: 'Uno schiaffo fermato', en: 'A slap stopped' },
+      {
+        it: 'Dopo la resa di Delta delle Acque, Jeyne Westerling e la madre, lady Sybell, vengono portate davanti a ser [[jaime-lannister|Jaime Lannister]]. Jeyne porta il lutto per il marito, [[robb-stark|Robb]], e sfida la madre; quando Sybell fa per schiaffeggiare Jeyne, Jaime si mette in mezzo e chiede gentilmente a Jeyne di uscire. Jaime dice a Sybell che Casa Westerling è stata perdonata e che per le figlie di Sybell verranno combinati dei matrimoni, ma Jeyne dovrà aspettare due anni prima di risposarsi, perché nessuno dica che i figli di Jeyne sono di Robb. Jeyne parte sotto scorta per Castel Granito con la madre ed [[edmure-tully|Edmure Tully]]: Jaime ordina alla scorta di uccidere Jeyne, come Edmure, se tenta la fuga, perché Jeyne è due volte più pericolosa di Edmure.',
+        en: 'After Riverrun yields, Jeyne Westerling and her mother, Lady Sybell, are brought before Ser [[jaime-lannister|Jaime Lannister]]. Jeyne is in mourning for her husband, [[robb-stark|Robb]], and defies her mother; when Sybell moves to slap Jeyne, Jaime steps in and kindly asks Jeyne to leave. Jaime tells Sybell that House Westerling has its pardon and that marriages will be arranged for Sybell’s daughters, though Jeyne must wait two years before marrying again, so that no one can claim that children of Jeyne’s are Robb’s. Jeyne leaves under guard for Casterly Rock with her mother and [[edmure-tully|Edmure Tully]]: Jaime orders the escort to kill Jeyne, as Edmure, if she tries to escape, since Jeyne is twice as dangerous as Edmure.',
+      },
+    ),
   ],
   'rolph-spicer': [
     inBooks(
@@ -1019,6 +1028,23 @@ export const season3Chronicles = {
       {
         it: 'Al banchetto di nozze Ryman siede accanto a [[catelyn-stark|Catelyn]], e suda mentre beve. Le conferma che Olyvar e Alesander Frey, amici degli Stark, non sono alle nozze, poi esce barcollando dalla sala. Quando i musici si rivelano balestrieri, Ryman rientra dalla porta in armatura, alla testa di uomini dei Frey armati di lunghe asce. [[dacey-mormont|Dacey Mormont]] corre verso quella porta, e lui le pianta l’ascia nel ventre. Quando Catelyn punta un pugnale alla gola di [[aegon-frey|Campanello]], Ryman e uno dei suoi figli le girano alle spalle.',
         en: 'At the wedding feast Ryman sits beside [[catelyn-stark|Catelyn]], sweating as he drinks. He confirms that Olyvar and Alesander Frey, who are friendly to the Starks, are not at the wedding, then staggers out of the hall. When the musicians turn out to be crossbowmen, Ryman comes back through the door in armour, at the head of Frey men-at-arms with longaxes. [[dacey-mormont|Dacey Mormont]] is running for that door, and he sinks his axe into her belly. When Catelyn holds a dagger to [[aegon-frey|Jinglebell]]’s throat, Ryman and one of his sons circle behind her.',
+      },
+    ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [58, 264],
+      { it: 'Un pugno d’oro', en: 'A golden fist' },
+      {
+        it: 'Ser Ryman Frey è troppo ubriaco per partecipare al consiglio di guerra di [[jaime-lannister|Jaime Lannister]] davanti a Delta delle Acque. Quando Jaime arriva all’accampamento dei Frey e fa liberare [[edmure-tully|Edmure Tully]], Ryman protesta di essere l’erede delle Torri Gemelle. Jaime colpisce Ryman in faccia con la mano d’oro e, stanco del vino e delle donne di Ryman, lo rimanda alle Torri Gemelle, ordinandogli di lasciare la corona di lame che porta la prostituta di Ryman. Jaime mette a capo dei Frey il figlio di Ryman, Edwyn, che lascia intravedere il disprezzo per il padre. Jaime prende per sé anche il cantastorie di Ryman.',
+        en: 'Ser Ryman Frey is too drunk to attend [[jaime-lannister|Jaime Lannister]]’s war council before Riverrun. When Jaime comes to the Frey camp and has [[edmure-tully|Edmure Tully]] cut loose, Ryman protests that he is the heir to the Twins. Jaime punches Ryman in the face with his golden hand and, sick of Ryman’s whoring and drinking, sends him back to the Twins, ordering him to leave behind the bladed crown that Ryman’s whore wears. Jaime puts Ryman’s son Edwyn in charge of the Freys, and Edwyn’s contempt for his father shows. Jaime also takes Ryman’s singer for himself.',
+      },
+    ),
+    inBooks(
+      [58, 270],
+      { it: 'Vicino a Fairmarket', en: 'Near Fairmarket' },
+      {
+        it: 'A Delta delle Acque Edwyn Frey racconta a ser [[jaime-lannister|Jaime Lannister]] che il padre di Edwyn, ser Ryman Frey, è stato impiccato con tutto il suo seguito vicino a Fairmarket dai fuorilegge di Lady Stoneheart, a un solo giorno di cavallo dalle Torri Gemelle. Edwyn dà la colpa a Jaime, che aveva rimandato indietro Ryman, anche se Jaime sa che a Edwyn non importa nulla della morte del padre. Morto Ryman, ora l’erede delle Torri Gemelle è Edwyn. A Jaime preoccupa soltanto che i fuorilegge stiano diventando più audaci, se uccidono l’erede di [[walder-frey|lord Walder]] così vicino alle Torri Gemelle.',
+        en: 'At Riverrun, Edwyn Frey tells Ser [[jaime-lannister|Jaime Lannister]] that Edwyn’s father, Ser Ryman Frey, has been hanged with his whole retinue near Fairmarket by Lady Stoneheart’s outlaws, only a day’s ride from the Twins. Edwyn blames Jaime, who sent Ryman back, though Jaime knows that Edwyn could not care less that his father is dead. With Ryman dead, Edwyn is now heir to the Twins. Jaime’s only real worry is that the outlaws must be growing bolder, to kill [[walder-frey|Lord Walder]]’s heir so close to the Twins.',
       },
     ),
   ],

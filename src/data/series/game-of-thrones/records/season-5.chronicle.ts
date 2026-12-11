@@ -111,6 +111,26 @@ import { inBooks, onScreen } from './chronicle'
  * own gate (Doran and Obara 44 / 228, Areo 46 / 228), so a book story there
  * links no one the show opens later. Nym, Tyene, Arianne and Gerold Dayne
  * are the books' alone: the show stories leave the two Sand Snakes unnamed.
+ *
+ * The Riverlands and Iron Islands cast (#1873) is the books' alone here:
+ * season 5 shows none of Brienne's search, Jaime at Riverrun or the
+ * kingsmoot, whose show scenes come in season 6, and the show's Brienne and
+ * Jaime of season 5 are the Winterfell and Dorne stories. A book story sits
+ * at the season-5 episode that lists its chapter: 41 for Jaime I (234), 42
+ * for Jaime II and III (242, 253), 43 for Brienne I, III and IV (230, 240,
+ * 246). Elsewhere it takes the pair the records' dated steps give the
+ * chapter (#1849): 43 for Brienne II (235) and The Kraken's Daughter (237),
+ * before Cersei III's 238; 44 for Jaime IV and Brienne VI (256, 257), by
+ * Cersei VII's 258; 55, Aeron's gate and Euron's, for The Prophet, The Iron
+ * Captain, The Drowned Man and The Reaver (227, 244, 245, 255); 57, "The
+ * Broken Man", for Brienne V and Jaime V (251, 259); 58, "No One", for Jaime
+ * VI, Brienne VIII and Jaime VII (264, 268, 270). A death step keeps its own
+ * pair, and so does the story that tells it: 37 for Rorge (263) and Biter
+ * (268), 38 for Vargo Hoat (253), 70 for Beric (268). Brienne VII (263)
+ * takes Rorge's 37. Hyle Hunt and Nimble Dick open at their gate, 42 / 240.
+ * Euron is named at 244: Aeron's 227 calls him another of Aeron's brothers,
+ * and Asha's 237, ordered at 43, names neither the brother nor Aeron, whose
+ * record opens at episode 55.
  */
 export const season5Chronicles = {
   // King’s Landing (#1866).
@@ -739,6 +759,126 @@ export const season5Chronicles = {
       {
         it: 'Brusco fa il buttafuori in un bordello di Braavos. Una notte arriva ser [[meryn-trant|Meryn Trant]] con alcune guardie dei Lannister, e [[arya-stark|Arya]], che nei panni di Lanna vende ostriche e vongole da un cesto, cerca di entrare dietro a Meryn. Brusco non vuole farla entrare, ma una delle donne, che compra spesso da Arya, dice a Brusco di lasciar restare Arya, perché le ostriche sono ritenute afrodisiache. Arya ne vende qualcuna, poi scivola nelle stanze sul retro a spiare Meryn, finché la tenutaria non la incontra e la caccia fuori.',
         en: 'Brusco keeps the door of a brothel in Braavos. One night Ser [[meryn-trant|Meryn Trant]] comes with a few Lannister guards, and [[arya-stark|Arya]], selling oysters and clams from a basket as Lanna, tries to follow Meryn in. Brusco does not want to let her in, but one of the women, who often buys from Arya, tells Brusco to let Arya stay, since oysters are held to stir desire. Arya sells a few, then slips into the back rooms to spy on Meryn, until the madam runs into her and shoos her out.',
+      },
+    ),
+  ],
+  // The Riverlands and the Iron Islands (#1873).
+  'hyle-hunt': [
+    inBooks(
+      [42, 240],
+      { it: 'Un cavaliere di lord Tarly', en: 'One of Lord Tarly’s knights' },
+      {
+        it: 'Ser Hyle Hunt è un cavaliere di alto grado nell’esercito di lord Randyll Tarly a Maidenpool. Alle porte della città risparmia a [[brienne-of-tarth|Brienne di Tarth]] uno scontro con le guardie, che vogliono prendere a un contadino le uova e la moglie. Hyle si prende gioco di Brienne, poi la porta da lord Randyll al porto. Più tardi Hyle cerca di scusarsi per ciò che fece ad Alto Giardino, e Brienne lo manda via. Ad Alto Giardino Hyle era stato uno dei giovani cavalieri che avevano corteggiato Brienne per una scommessa.',
+        en: 'Ser Hyle Hunt is a knight highly placed in Lord Randyll Tarly’s army at Maidenpool. At the town’s gates he spares [[brienne-of-tarth|Brienne of Tarth]] a fight with the guards, who mean to take a farmer’s eggs and his wife. Hyle mocks Brienne, then takes her to Lord Randyll at the harbour. Later Hyle tries to apologize for what he did at Highgarden, and Brienne sends him away. At Highgarden, Hyle was one of the young knights who courted Brienne for a wager.',
+      },
+    ),
+    inBooks(
+      [43, 246],
+      { it: 'Il cavaliere alle loro spalle', en: 'The rider behind them' },
+      {
+        it: 'Un cavaliere segue [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]] e [[nimble-dick|Nimble Dick]] attraverso Punta della Chela Spezzata, un paio di miglia dietro di loro, come nota Podrick. Alle rovine dei Sussurri Brienne uccide Shagwell e i suoi due compagni, fa scavare una fossa per Dick e lascia due draghi d’oro sulla tomba. Poi sente una risata dal muro in rovina: è Hyle. Lord Randyll Tarly ha mandato Hyle a restare al fianco di Brienne, nel caso Brienne trovi [[sansa-stark|Sansa Stark]].',
+        en: 'A rider follows [[brienne-of-tarth|Brienne]], [[podrick-payne|Podrick]] and [[nimble-dick|Nimble Dick]] across Crackclaw Point, a couple of miles behind them, as Podrick notices. At the ruins of the Whispers Brienne kills Shagwell and his two companions, has a grave dug for Dick and leaves two gold dragons on it. Then she hears a laugh from the ruined wall: it is Hyle. Lord Randyll Tarly has sent Hyle to stay at Brienne’s side, in case Brienne finds [[sansa-stark|Sansa Stark]].',
+      },
+    ),
+    inBooks(
+      [57, 251],
+      { it: 'Un septon esperto', en: 'A septon who knows the way' },
+      {
+        it: 'Tornato a Maidenpool, Hyle riferisce a lord Randyll Tarly che [[brienne-of-tarth|Brienne]] ha ucciso tre dei Bravi Camerati. Il mattino dopo raggiunge Brienne e [[podrick-payne|Podrick]] con un piano per trovare [[sandor-clegane|Sandor Clegane]]. Il Mastino non si è unito a [[beric-dondarrion|Beric Dondarrion]], spiega Hyle, e la parte di Beric nella scorreria a Saltpans è una voce messa in giro da lord Randyll per mettere il popolo contro Beric. Hyle conosce un septon esperto delle Terre dei Fiumi, e propone di andare a Saltpans con il septon. Quando Brienne rifiuta di viaggiare con Hyle, lui le dice di non essere più al servizio di lord Tarly. Partono con septon Meribald.',
+        en: 'Back in Maidenpool, Hyle tells Lord Randyll Tarly that [[brienne-of-tarth|Brienne]] has killed three of the Brave Companions. The next morning he meets Brienne and [[podrick-payne|Podrick]] with a plan to find [[sandor-clegane|Sandor Clegane]]. The Hound has not joined [[beric-dondarrion|Beric Dondarrion]], Hyle explains, and Beric’s part in the raid on the Saltpans is a rumour Lord Randyll spread to turn the smallfolk against Beric. Hyle knows a septon who knows the riverlands well, and proposes that they go to the Saltpans with the septon. When Brienne refuses to travel with Hyle, he tells her that he is no longer in Lord Tarly’s service. They set out with Septon Meribald.',
+      },
+    ),
+    inBooks(
+      [58, 268],
+      {
+        it: 'Davanti al capo dei fuorilegge',
+        en: 'Before the outlaws’ leader',
+      },
+      {
+        it: 'I fuorilegge portano Hyle, [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] in una grotta, perché li giudichi il loro capo, Lady Stoneheart. Davanti a Lady Stoneheart vengono posati la spada di Brienne e il mandato di re [[tommen-baratheon|Tommen]], prova che Brienne serve i Lannister. Lady Stoneheart si toglie il cappuccio: è [[catelyn-stark|Catelyn Stark]]. Dice a Brienne di uccidere [[jaime-lannister|Jaime Lannister]] o di essere impiccata, e quando Brienne non sceglie, Lady Stoneheart li condanna tutti e tre all’impiccagione. Hyle implora pietà, ma i cappi vengono stretti intorno al collo dei tre, che vengono issati.',
+        en: 'The outlaws take Hyle, [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] to a cave, to be judged by their leader, Lady Stoneheart. Brienne’s sword and her writ from King [[tommen-baratheon|Tommen]] are laid before Lady Stoneheart as proof that Brienne serves the Lannisters. Lady Stoneheart lowers her hood: she is [[catelyn-stark|Catelyn Stark]]. She tells Brienne to kill [[jaime-lannister|Jaime Lannister]] or hang, and when Brienne will not choose, Lady Stoneheart condemns all three to hang. Hyle pleads for mercy, but the nooses are looped around their necks, and the three are hoisted up.',
+      },
+    ),
+  ],
+  'nimble-dick': [
+    inBooks(
+      [42, 240],
+      { it: 'Un giullare e due ragazze', en: 'A fool and two girls' },
+      {
+        it: 'In una taverna di Maidenpool Nimble Dick incontra [[brienne-of-tarth|Brienne di Tarth]], che gli offre da bere mentre lui racconta. Le parla di un giullare spaventato che lo aveva pagato per trovare una nave oltre il Mare Stretto per sé e per due ragazze, e che non poteva rischiare i porti di Maidenpool. Dick aveva preso le monete del giullare e lo aveva mandato lungo la costa, a una vecchia cala di contrabbandieri oltre Punta della Chela Spezzata. Per una grossa somma Dick accetta di portarci Brienne, visto che è di quelle parti, e la mette in guardia dai Sussurri, una rocca costruita da un leggendario antenato di Dick, ser Clarence Crabb.',
+        en: 'In a tavern in Maidenpool, Nimble Dick meets [[brienne-of-tarth|Brienne of Tarth]], who buys him drinks while he talks. He tells her of a frightened fool who paid him to find a ship across the narrow sea for himself and two girls, and who could not risk the ports of Maidenpool. Dick took the fool’s coin and sent him along the shore to an old smugglers’ cove past Crackclaw Point. For a large sum Dick agrees to take Brienne there, since he is from those parts, and warns her of the Whispers, a keep built by a legendary ancestor of Dick’s, Ser Clarence Crabb.',
+      },
+    ),
+    inBooks(
+      [43, 246],
+      { it: 'La trappola ai Sussurri', en: 'The trap at the Whispers' },
+      {
+        it: 'Nimble Dick guida [[brienne-of-tarth|Brienne]] e [[podrick-payne|Podrick]] verso la cala dove aveva mandato il giullare. Podrick sorprende Dick a frugare nelle bisacce di Brienne, e Dick racconta loro la storia della regione. Brienne, già diffidente, arriva a sospettare che Dick sia un disertore. Alle rovine dei Sussurri Brienne e Dick trovano un fuoco spento da poco. Poi scatta la trappola: il giullare è Shagwell, uno dei Bravi Camerati, e uccide Dick con la sua mazza ferrata. Brienne sconfigge Shagwell e i suoi compagni, costringe Shagwell a scavare una fossa per Dick e poi uccide Shagwell. Sulla tomba di Dick lascia due draghi d’oro.',
+        en: 'Nimble Dick leads [[brienne-of-tarth|Brienne]] and [[podrick-payne|Podrick]] toward the cove where he sent the fool. Podrick catches Dick going through Brienne’s saddlebags, and Dick tells them the history of the region. Brienne, already wary, comes to suspect that Dick may be a deserter. At the ruins of the Whispers, Brienne and Dick find a cookfire recently put out. Then the trap is sprung: the fool is Shagwell, one of the Brave Companions, and he kills Dick with his morningstar. Brienne defeats Shagwell and his companions, makes Shagwell dig a grave for Dick and then kills Shagwell. She leaves two gold dragons on Dick’s grave.',
+      },
+    ),
+  ],
+  'genna-lannister': [
+    inBooks(
+      [57, 259],
+      { it: 'Una zia all’accampamento', en: 'An aunt in the camp' },
+      {
+        it: 'Lady Genna Lannister, sorella di Tywin, va con il marito [[emmon-frey|Emmon Frey]] alla tenda del nipote [[jaime-lannister|Jaime]] davanti a Delta delle Acque. Quando Emmon ha finito di lamentarsi, Genna lo manda via per parlare con Jaime da sola. Giudica una follia la scelta di [[cersei-lannister|Cersei]] di riarmare la Fede, critica i consiglieri di Cersei, l’affronto al fratello di Genna, [[kevan-lannister|Kevan]] e la sciocchezza di [[lancel-lannister|Lancel]], e dice che Jaime farebbe meglio a decapitare [[edmure-tully|Edmure Tully]] che a trattare. Racconta che [[tywin-lannister|Tywin]], a dieci anni, si oppose quando il loro padre promise Genna, che ne aveva sette, a Emmon, e che per questo Genna volle bene a Tywin. Quando Jaime insiste di essere figlio del padre, Genna risponde che il figlio di Tywin è [[tyrion-lannister|Tyrion]], non Jaime.',
+        en: 'Lady Genna Lannister, Tywin’s sister, comes with her husband [[emmon-frey|Emmon Frey]] to her nephew [[jaime-lannister|Jaime]]’s tent before Riverrun. When Emmon has finished complaining, Genna sends him away to speak with Jaime alone. She calls [[cersei-lannister|Cersei]]’s rearming of the Faith a folly, and criticizes Cersei’s councillors, the slight to Genna’s brother [[kevan-lannister|Kevan]] and [[lancel-lannister|Lancel]]’s foolishness, and says that Jaime would do better to behead [[edmure-tully|Edmure Tully]] than to parley. She tells Jaime that [[tywin-lannister|Tywin]], at ten, objected when their father promised the seven-year-old Genna to Emmon, and that Genna loved Tywin for it. When Jaime insists that he is his father’s son, Genna answers that [[tyrion-lannister|Tyrion]] is Tywin’s son, not Jaime.',
+      },
+    ),
+  ],
+  'emmon-frey': [
+    inBooks(
+      [57, 259],
+      { it: 'Un castello sotto assedio', en: 'A seat under siege' },
+      {
+        it: 'Ser Emmon Frey, figlio di [[walder-frey|lord Walder Frey]] e marito di [[genna-lannister|Genna]], sorella di Tywin Lannister, è stato nominato lord di Delta delle Acque, ma il castello resiste ancora. Agli accampamenti Emmon mette alla prova la pazienza di [[daven-lannister|Daven Lannister]] lamentandosi che l’assedio rovinerà il suo nuovo castello. Emmon e Genna vanno a trovare il nipote di Genna, [[jaime-lannister|Jaime]], nella sua tenda, e Jaime mente dicendo che il loro figlio [[cleos-frey|Cleos]] è morto da valoroso. Emmon si lamenta dell’assedio anche con Jaime, e si indigna quando Jaime gli spiega che il lord di Delta delle Acque è vassallo di [[petyr-baelish|Petyr Baelish]], lord supremo del Tridente. Poi Genna manda via Emmon per parlare con Jaime da sola.',
+        en: 'Ser Emmon Frey, [[walder-frey|Lord Walder Frey]]’s son and husband to Tywin Lannister’s sister [[genna-lannister|Genna]], has been named Lord of Riverrun, but the castle still holds out. In the camps Emmon tries the patience of [[daven-lannister|Daven Lannister]] by complaining that a siege will damage his new seat. Emmon and Genna visit Genna’s nephew [[jaime-lannister|Jaime]] in his tent, and Jaime lies that their son [[cleos-frey|Cleos]] died bravely. Emmon complains to Jaime about the siege too, and is outraged when Jaime explains that the Lord of Riverrun is a vassal of [[petyr-baelish|Petyr Baelish]], the Lord Paramount of the Trident. Then Genna sends Emmon away so that she can speak with Jaime alone.',
+      },
+    ),
+    inBooks(
+      [58, 270],
+      { it: 'La testa di Edmure', en: 'Edmure’s head' },
+      {
+        it: 'Il castello di Delta delle Acque è passato ai Lannister, ed Emmon Frey ora ne è lord di fatto oltre che di nome. Poiché [[edmure-tully|Edmure Tully]] ha aiutato lo zio [[brynden-tully|Brynden]] a fuggire quando ha consegnato il castello, Emmon chiede a [[jaime-lannister|Jaime]] la testa di Edmure, ma Jaime rifiuta e manda Edmure prigioniero a ovest, a Castel Granito. Più tardi Emmon tiene un discorso al popolo di Delta delle Acque. Durante il discorso il cantastorie che Jaime ha preso a [[ryman-frey|Ryman Frey]] si rivela a Jaime come [[tom-of-sevenstreams|Tom di Settecorrenti]], e dice di sperare di suonare per [[genna-lannister|lady Genna]] e lord Emmon durante l’inverno.',
+        en: 'Riverrun has passed to the Lannisters, and Emmon Frey is now its lord in fact as well as in name. Because [[edmure-tully|Edmure Tully]] helped his uncle [[brynden-tully|Brynden]] escape when Edmure handed over the castle, Emmon demands Edmure’s head from [[jaime-lannister|Jaime]], but Jaime refuses and sends Edmure west to Casterly Rock as a prisoner. Later Emmon makes a speech to the people of Riverrun. During the speech, the singer Jaime took from [[ryman-frey|Ryman Frey]] reveals himself to Jaime as [[tom-of-sevenstreams|Tom of Sevenstreams]], and says he hopes to play for [[genna-lannister|Lady Genna]] and Lord Emmon over the winter.',
+      },
+    ),
+  ],
+  'daven-lannister': [
+    inBooks(
+      [57, 259],
+      { it: 'Le lamentele del campo', en: 'Complaints from the camps' },
+      {
+        it: 'Ser Daven Lannister comanda gli accampamenti che assediano Delta delle Acque. Sputa quando viene a sapere che fu [[vargo-hoat|Vargo Hoat]] a far tagliare la mano al cugino [[jaime-lannister|Jaime]]. Daven si lamenta dei Frey: [[emmon-frey|Emmon Frey]] teme che l’assedio rovini il suo nuovo castello, e ogni mattina [[ryman-frey|Ryman Frey]] mette un cappio al collo di [[edmure-tully|Edmure Tully]], anche se [[brynden-tully|Brynden Tully]] ha capito da tempo che la minaccia è vuota. Daven racconta a Jaime che [[kevan-lannister|Kevan]] è passato dagli accampamenti diretto a ovest, e che la moglie di Edmure, [[roslin-frey|Roslin]], è incinta.',
+        en: 'Ser Daven Lannister commands the camps besieging Riverrun. He spits when he learns that it was [[vargo-hoat|Vargo Hoat]] who had his cousin [[jaime-lannister|Jaime]]’s hand cut off. Daven complains of the Freys: [[emmon-frey|Emmon Frey]] fears a siege will damage his new seat, and every morning [[ryman-frey|Ryman Frey]] puts a noose around [[edmure-tully|Edmure Tully]]’s neck, though [[brynden-tully|Brynden Tully]] has long seen that the threat is empty. Daven tells Jaime that [[kevan-lannister|Kevan]] passed through the camps heading west, and that Edmure’s wife, [[roslin-frey|Roslin]], is pregnant.',
+      },
+    ),
+  ],
+  'euron-greyjoy': [
+    inBooks(
+      [55, 244],
+      { it: 'Di ritorno per l’acclamazione', en: 'Back for the kingsmoot' },
+      {
+        it: 'Euron Greyjoy arriva a Vecchia Wyk per l’acclamazione di re, quasi tre anni dopo che il fratello [[balon-greyjoy|Balon]] lo ha esiliato, e sembra non essere invecchiato di un giorno. Il fratello [[aeron-greyjoy|Aeron]] dice a Euron che nessun uomo senza dio può sedere sul trono delle isole, ma Euron intimidisce Aeron fino a farlo uscire dalla sala. La nipote [[asha-greyjoy|Asha]] accusa Euron della morte del padre di lei, ed Euron nega. Quando per poco non scoppia una rissa tra Asha e uno degli uomini di Euron, l’altro fratello di Euron, [[victarion-greyjoy|Victarion]], ordina a Euron di andarsene, ed Euron se ne va. Fuori, Victarion racconta ad Asha che Balon esiliò Euron perché Euron aveva messo incinta la moglie di Victarion.',
+        en: 'Euron Greyjoy arrives on Old Wyk for the kingsmoot, almost three years after his brother [[balon-greyjoy|Balon]] banished him, and seems not to have aged a day. His brother [[aeron-greyjoy|Aeron]] tells Euron that no godless man may sit the throne of the islands, but Euron cows Aeron into leaving the hall. Euron’s niece [[asha-greyjoy|Asha]] accuses him of her father’s death, and Euron denies it. When a fight nearly breaks out between Asha and one of Euron’s men, Euron’s other brother, [[victarion-greyjoy|Victarion]], demands that Euron leave, and Euron goes. Outside, Victarion tells Asha that Balon banished Euron because Euron got Victarion’s wife with child.',
+      },
+    ),
+    inBooks(
+      [55, 245],
+      { it: 'Il corno del drago', en: 'The dragon horn' },
+      {
+        it: 'All’acclamazione di re su Vecchia Wyk, mentre i capitani gridano il nome di [[asha-greyjoy|Asha]], suona un enorme corno da guerra cerchiato di glifi valyriani: uno degli uomini di Euron lo suona finché le labbra dell’uomo non si coprono di vesciche e sangue. Euron si fa avanti e dice di aver navigato più lontano e osato più di qualunque altro uomo di ferro. Offre agli uomini di ferro non solo pace e terre, ma tutto Westeros. Quando Asha gli chiede come, Euron risponde che conquisterà i Sette Regni con i draghi, come fece Aegon il Conquistatore, grazie al corno trovato tra le ceneri di Valyria, che piega i draghi alla volontà di Euron; e sa dove trovare tre draghi. I capitani acclamano re Euron.',
+        en: 'At the kingsmoot on Old Wyk, as the captains cheer for [[asha-greyjoy|Asha]], a giant war horn bound with Valyrian glyphs sounds: one of Euron’s men blows it until the man’s lips blister and bleed. Euron steps forward and says he has sailed further and braved more than any other ironman. He offers the ironborn not only peace and land but all of Westeros. When Asha asks how, Euron answers that he will conquer the Seven Kingdoms with dragons, as Aegon the Conqueror did, with the horn he found in the ashes of Valyria, which binds dragons to Euron’s will; and he knows where three dragons are. The captains acclaim Euron king.',
+      },
+    ),
+    inBooks(
+      [55, 255],
+      { it: 'Una sposa per il re', en: 'A bride for the king' },
+      {
+        it: 'La flotta di re Euron prende le Isole Scudo, e gli uomini acclamano Euron per l’audace attacco, anche se a comandare la battaglia è stato il fratello [[victarion-greyjoy|Victarion]]. Al banchetto su Oakenshield Euron nomina quattro capitani lord delle Isole Scudo, sottraendo i luogotenenti ai suoi avversari. Annuncia che la flotta salperà per le Città Libere e poi andrà a cercare i draghi promessi, ed esce dalla sala quando molti capitani si oppongono. In privato Euron dice a Victarion che soltanto la Flotta di Ferro può raggiungere la Baia degli Schiavisti, e promette a Victarion il trono delle Isole di Ferro se Victarion tornerà con [[daenerys-targaryen|Daenerys]], che Euron vuole sposare per prendersi il Trono di Spade.',
+        en: 'King Euron’s fleet takes the Shield Islands, and the men cheer Euron for the bold attack, though his brother [[victarion-greyjoy|Victarion]] commanded the battle. At the feast on Oakenshield, Euron raises four captains to be lords of the Shields, stealing away his rivals’ lieutenants. He announces that the fleet will sail to the Free Cities and on to find the dragons he promised, and stalks from the hall when many captains object. In private Euron tells Victarion that only the Iron Fleet can reach Slaver’s Bay, and promises Victarion the throne of the Iron Islands if Victarion brings back [[daenerys-targaryen|Daenerys]], whom Euron means to marry, and so take the Iron Throne.',
       },
     ),
   ],

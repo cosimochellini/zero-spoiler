@@ -31462,6 +31462,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27313",
       "contentSha256": "113e6a496122a059d0190a1c5cf19a594b38a9017821cb849a870c576ad1efe9"
     },
+    "iaf-en-Asha_Greyjoy-27316.json": {
+      "locale": "en",
+      "title": "Asha Greyjoy",
+      "revision": 27316,
+      "revisionDate": "2025-05-13T03:21:41Z",
+      "url": "https://iceandfire.fandom.com/wiki/Asha_Greyjoy",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27316",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27316",
+      "contentSha256": "fb1957f5427299271b3b4dde869c005ec9f2cd0c3f0b38bda8b3b8a2acf4a23a"
+    },
     "iaf-en-Astapor-15344.json": {
       "locale": "en",
       "title": "Astapor",

@@ -1024,6 +1024,7 @@ export const season5: ThronesSaga = {
     // Fire, Chapter 14 and Hyle Hunt).
     'hyle-hunt': {
       relationships: season5Relationships['hyle-hunt'],
+      chronicle: season5Chronicles['hyle-hunt'],
       role: [
         {
           episode: 42,
@@ -1097,6 +1098,7 @@ export const season5: ThronesSaga = {
     // Ice and Fire, Chapter 14 and Dick Crabb).
     'nimble-dick': {
       relationships: season5Relationships['nimble-dick'],
+      chronicle: season5Chronicles['nimble-dick'],
       role: {
         it: 'Guida assoldata da Brienne di Tarth',
         en: 'Guide hired by Brienne of Tarth',
@@ -1130,6 +1132,7 @@ export const season5: ThronesSaga = {
     // dated step.
     'euron-greyjoy': {
       relationships: season5Relationships['euron-greyjoy'],
+      chronicle: season5Chronicles['euron-greyjoy'],
       role: [
         {
           episode: 55,
@@ -1173,6 +1176,7 @@ export const season5: ThronesSaga = {
     // (A Wiki of Ice and Fire, Chapter 33 and Genna Lannister).
     'genna-lannister': {
       relationships: season5Relationships['genna-lannister'],
+      chronicle: season5Chronicles['genna-lannister'],
       role: {
         it: 'Sorella di Tywin Lannister, moglie di Emmon Frey',
         en: 'Tywin Lannister’s sister, Emmon Frey’s wife',
@@ -1200,6 +1204,7 @@ export const season5: ThronesSaga = {
     // Chapter 33 and Emmon Frey).
     'emmon-frey': {
       relationships: season5Relationships['emmon-frey'],
+      chronicle: season5Chronicles['emmon-frey'],
       role: [
         {
           episode: 57,
@@ -1242,6 +1247,7 @@ export const season5: ThronesSaga = {
     // father was avenged, a vengeance Robb Stark took from him (A Wiki of Ice and Fire, Chapter 33 and Daven Lannister).
     'daven-lannister': {
       relationships: season5Relationships['daven-lannister'],
+      chronicle: season5Chronicles['daven-lannister'],
       role: [
         {
           episode: 57,
