@@ -64,6 +64,7 @@ const RECORDS = [
   'scripts/chronicle-sources.mjs',
   'scripts/chronicle-sources-hxh.mjs',
   'scripts/chronicle-sources-got.mjs',
+  'scripts/chronicle-sources-got-5.mjs',
 ]
 const TOKENS = ['src/**/*.stylex.ts']
 
