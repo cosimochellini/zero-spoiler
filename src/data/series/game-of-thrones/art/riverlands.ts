@@ -1025,36 +1025,35 @@ const STEEL_GREAVES: Stroke[] = [
 
 /**
  * Hyle Hunt: the arms his white surcoat bears, a brown deer slung on a pole
- * in the hunter's carry, side-on: its four slender legs straight up, each
- * with a knee or a hock, crossed in pairs at the pole and bound there with
- * a cord loop; its barrel slung below, with the rump and a short upturned
- * tail at the hind end; at the front its neck hangs down to the head, a
- * narrow muzzle with two ears. No antlers: the arms give "a brown deer".
- * He wears the surcoat at the gates of Maidenpool in Brienne III (chapter
- * 240), where he opens, and A Wiki of Ice and Fire gives the arms of House
- * Hunt from the same chapter. The books' alone. The head is the accent, as
- * the mark that names a deer; the far flank is hatched. The white field is
- * not drawn.
+ * in the hunter's carry, on a heater shield in 3/4. The deer hangs side on
+ * below the pole: its four slender legs bound up to it, each with a knee
+ * or a hock; its barrel slung beneath, with the rump and a short tail at
+ * the hind end; at the front its long neck hangs down to the head, seen in
+ * profile, the face long to the nose and one ear laid back, no eye. No
+ * antlers: the arms give "a brown deer". He wears the surcoat at the gates
+ * of Maidenpool in Brienne III (chapter 240), where he opens, and A Wiki of
+ * Ice and Fire gives the arms of House Hunt from the same chapter. The
+ * books' alone. Drawn bare, the slung deer read as a boot at tile size, so
+ * the arms go on a shield, as the owner chose for that case (#1874). The
+ * head is the accent, as the mark that names a deer; the shield's edge is
+ * hatched. The white field is not drawn.
  */
 const SLUNG_DEER: Stroke[] = [
-  { d: `M16 54 H144 ${circle(14, 54, 2)} ${circle(146, 54, 2)}` },
-  // legs, crossed in pairs at the pole
+  ...HEATER_SHIELD,
+  { d: 'M48 54 H104' },
   {
-    d: 'M60 98 L57 78 L66 50 M68 98 L67 78 L56 50 M102 95 L109 78 L98 50 M110 95 L101 77 L108 50',
+    d: 'M66 78 L64 66 L68 54 M72 78 L72 66 L66 54 M90 78 L94 66 L90 54 M96 80 L92 66 L96 54',
+    role: 'soft',
   },
-  { d: `${ellipse(61, 54, 7, 4)} ${ellipse(103, 54, 7, 4)}`, role: 'soft' },
-  // barrel, rump and neck
   {
-    d: 'M56 98 Q84 106 114 94 Q128 96 126 110 Q122 126 100 128 Q82 130 70 124 Q62 132 61 146 L49 146 Q46 116 56 98 Z',
+    d: 'M64 80 Q80 74 96 80 Q104 84 102 90 Q98 96 88 94 Q78 96 70 92 Q66 100 66 110 M64 80 Q58 84 58 110',
   },
-  { d: 'M124 99 q6 -2 8 -9', role: 'soft' },
-  // head: wedge muzzle down, two ears
+  { d: 'M102 84 q5 -1 6 -6', role: 'soft' },
   {
-    d: 'M47 146 L63 146 L58 170 Q55 175 52 170 Z M47 148 Q36 147 33 138 Q42 137 48 145 M63 148 Q74 147 77 138 Q68 137 62 145',
+    d: 'M58 110 Q56 114 58 118 L64 132 Q67 136 70 132 L70 116 Q70 110 66 110 Z M60 114 Q50 112 46 118 Q52 120 59 118',
     role: 'accent',
   },
-  { d: 'M90 116 l6 -3 M98 112 l6 -3', role: 'ambient' },
-  shadow(80, 184, 36),
+  shadow(80, 156, 38),
 ]
 
 /**

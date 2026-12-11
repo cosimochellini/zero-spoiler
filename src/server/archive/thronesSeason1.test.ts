@@ -1438,6 +1438,8 @@ const STAGES: {
   { id: 'winterfell', episode: 43, chapter: 309, stage: 1 },
   { id: 'winterfell', episode: 70, chapter: 344, source: 'episode', stage: 2 },
   { id: 'winter-town', episode: 20, chapter: 143, source: 'chapter' },
+  // Yielded to the Lannisters, its banner struck (#1874).
+  { id: 'riverrun', episode: 58, chapter: 270 },
   { id: 'darry', episode: 20, chapter: 138, source: 'chapter' },
   { id: 'darry', episode: 41, chapter: 256, source: 'chapter', stage: 1 },
   { id: 'moles-town', episode: 38, chapter: 199 },

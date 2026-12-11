@@ -1037,10 +1037,11 @@ const EMPTY_CUIRASS: Stroke[] = [
  * with Dragons (chapter 274) he asks Queen Daenerys once more to reopen
  * Meereen's fighting pits, and she refuses. The pit is seen from above in
  * 3/4: the top of the stands, two tiers on the far side, a gate in the far
- * wall, dark and hatched, and an outer wall of two storeys of arches, its
- * far side hatched. The sand floor is the accent. No pit is shown by his
- * gates and none is named, so this is no particular pit: its tiers, gate
- * and arches are drawn by eye, and nothing in it says the pits are shut or
+ * wall, dark and hatched, and a low outer wall with one row of arches at
+ * its foot, its far side hatched. The sand floor is the accent. No pit is
+ * shown by his gates and none is named, so this is no particular pit: its
+ * tiers, gate and arches are drawn by eye, with no second storey that no
+ * source gives (#1874), and nothing in it says the pits are shut or
  * open. The books' tokar and winged hair (Chapter 2) are on no show page,
  * and no show page gives him an object of his own, so neither is drawn.
  */
@@ -1049,18 +1050,13 @@ const FIGHTING_PIT: Stroke[] = [
   { d: 'M24 76 A56 20 0 0 1 136 76 M36 81 A44 15 0 0 1 124 81', role: 'soft' },
   { d: 'M74 76 V69 Q80 62 86 69 V76' },
   { d: 'M78 70 V76 M82 70 V76', role: 'ambient' },
-  { d: 'M12 70 V124 A68 26 0 0 0 148 124 V70' },
-  { d: 'M12 97 A68 26 0 0 0 148 97', role: 'soft' },
+  { d: 'M12 70 V104 A68 26 0 0 0 148 104 V70' },
   {
-    d: 'M37 115.6 V109.6 Q41 103.6 45 109.6 V117.8 M56 119.8 V113.8 Q60 107.8 64 113.8 V120.8 M76 121.5 V115.5 Q80 109.5 84 115.5 V121.5 M96 120.8 V113.8 Q100 107.8 104 113.8 V119.8 M115 117.8 V109.6 Q119 103.6 123 109.6 V115.6',
+    d: 'M37 121.6 V113.6 Q41 107.6 45 113.6 V123.8 M56 125.8 V117.8 Q60 111.8 64 117.8 V126.8 M76 127.5 V119.5 Q80 113.5 84 119.5 V127.5 M96 126.8 V117.8 Q100 111.8 104 117.8 V125.8 M115 123.8 V113.6 Q119 107.6 123 113.6 V121.6',
     role: 'soft',
   },
-  {
-    d: 'M37 142.6 V136.6 Q41 130.6 45 136.6 V144.8 M56 146.8 V140.8 Q60 134.8 64 140.8 V147.8 M76 148.5 V142.5 Q80 136.5 84 142.5 V148.5 M96 147.8 V140.8 Q100 134.8 104 140.8 V146.8 M115 144.8 V136.6 Q119 130.6 123 136.6 V142.6',
-    role: 'soft',
-  },
-  { d: 'M138 90 l5 -3 M138 116 l5 -3 M138 142 l5 -3', role: 'ambient' },
-  shadow(80, 155, 64),
+  { d: 'M138 86 l5 -3 M138 102 l5 -3 M136 118 l5 -3', role: 'ambient' },
+  shadow(80, 140, 64),
 ]
 
 /** The pit's sand floor, where the fighters meet. */
@@ -1071,19 +1067,20 @@ const PIT_SAND = ellipse(80, 82, 34, 11)
  * the accent, and nothing else of how: at the Great Pit of Daznak the Sons
  * of the Harpy grab Hizdahr and stab him "repeatedly in the chest" in "The
  * Dance of Dragons" (episode 49), the show's alone. No page says what
- * blade they use; a dagger is drawn by eye.
+ * blade they use; a dagger is drawn by eye, its blade short and its guard
+ * wide so that it reads as a dagger, not a sword.
  */
 const PIT_DAGGER: Stroke[] = [
   ...FIGHTING_PIT,
   { d: PIT_SAND },
   ...moved(
     [
-      { d: 'M75 50 L75 96 L80 108 L85 96 L85 50', role: 'accent' },
-      { d: 'M80 54 V96', role: 'soft' },
-      { d: 'M66 50 H94' },
-      { d: `M77 50 V36 M83 50 V36 ${circle(80, 32, 4)}` },
+      { d: 'M75 58 L75 84 L80 96 L85 84 L85 58', role: 'accent' },
+      { d: 'M80 62 V86', role: 'soft' },
+      { d: 'M62 53 H98 V58 H62 Z' },
+      { d: `M77 58 V44 M83 58 V44 ${circle(80, 40, 4)}` },
     ],
-    'translate(36 -6) rotate(30 80 100)',
+    'translate(36 -2) rotate(30 80 100)',
   ),
 ]
 

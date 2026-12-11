@@ -994,8 +994,9 @@ const COUGHING_SILK: Stroke[] = [
  * golden goblet in its raised foreleg, no face, for Lady Tanda's elder
  * daughter at Cersei's table in Cersei V of A Feast for Crows (chapter
  * 250). The books give her nothing of her own to carry, so her house
- * stands in. The lamb is white, so nothing is hatched; the accent is the
- * goblet's cup.
+ * stands in. The lamb raises a foreleg and holds the goblet up by its stem,
+ * as the arms have it (#1874). The lamb is white, so nothing is hatched;
+ * the accent is the goblet's cup.
  */
 const LAMB_GOBLET: Stroke[] = [
   {
@@ -1003,16 +1004,16 @@ const LAMB_GOBLET: Stroke[] = [
   },
   { d: 'M84 86 Q78 74 66 76 Q56 80 58 92 Q62 100 74 100 Q80 100 86 96' },
   { d: 'M70 77 q-6 -8 -12 -4 q2 6 10 6', role: 'soft' },
-  { d: 'M86 104 Q72 108 58 104 M86 110 Q72 116 58 110 M58 104 Q54 107 58 110' },
+  { d: 'M86 104 Q68 98 46 92 M86 110 Q66 106 46 100 M46 92 Q38 96 46 100' },
   { d: 'M96 114 V148 M126 114 V148' },
   { d: 'M134 110 V146', role: 'soft' },
   { d: 'M140 90 q8 2 6 10', role: 'soft' },
   {
-    d: `${ellipse(40, 84, 14, 4)} M26 84 Q28 104 40 106 Q52 104 54 84`,
+    d: `${ellipse(40, 60, 14, 4)} M26 60 Q28 80 40 82 Q52 80 54 60`,
     role: 'accent',
   },
-  { d: 'M40 106 V138 M28 146 Q40 136 52 146 Z' },
-  { d: 'M36 120 H44', role: 'soft' },
+  { d: 'M40 82 V114 M30 120 Q40 112 50 120 Z' },
+  { d: 'M36 96 H44', role: 'soft' },
   { d: 'M14 150 H150', role: 'ambient', dashed: true },
   shadow(90, 155, 56),
 ]

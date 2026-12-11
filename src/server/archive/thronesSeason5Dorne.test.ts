@@ -59,9 +59,9 @@ const RECORDS: {
 ]
 
 /**
- * Every role step the group adds after a record's gate, new records' and
- * earlier stages' alike, by its English text; `source` for a step one medium
- * alone tells.
+ * Every role or affiliation step the group adds after a record's gate, new
+ * records' and earlier stages' alike, by its English text; `source` for a
+ * step one medium alone tells.
  */
 const STEPS: {
   chapter: number
@@ -80,6 +80,14 @@ const STEPS: {
   {
     id: 'arianne-martell',
     en: 'Prince Doran’s heir',
+    episode: 49,
+    chapter: 266,
+    source: 'chapter',
+  },
+  // The pact Doran reveals to Arianne in The Princess in the Tower (#1874).
+  {
+    id: 'doran-martell',
+    en: 'Supporter of House Targaryen',
     episode: 49,
     chapter: 266,
     source: 'chapter',
@@ -209,8 +217,8 @@ const STATUS_STEPS: {
 
 const UNITS: Unit[] = ['episode', 'chapter']
 
-/** The records with a stage, Areo alone (`STAGES` below). */
-const STAGED = new Set<string>(['areo-hotah'])
+/** The records with a stage, Doran alone (`STAGES` below). */
+const STAGED = new Set<string>(['doran-martell'])
 
 /** The fifth stage's last episode and chapter (#1834). */
 const EDGE = { episode: 50, chapter: 271 }
@@ -333,10 +341,11 @@ describe('the new records’ drawings', () => {
     expect(sharers).toStrictEqual([])
   })
 
-  // No step of the group changes how any of them looks within the stage:
-  // the captivities of Obara, Nym, Tyene and Arianne are states of the body,
-  // and every role step leaves the drawing as it is (#1851). Areo's one
-  // stage is the show's own weapon, in `STAGES` below.
+  // No other step of the group changes how any of them looks: the
+  // captivities of Obara, Nym, Tyene and Arianne are states of the body,
+  // and every role step leaves the drawing as it is (#1851). Areo's axe is
+  // the show's in both media, with no stage (#1874). Doran's one stage is
+  // his pact, in `STAGES` below.
   it.each(byUnit(RECORDS.filter(({ id }) => !STAGED.has(id))))(
     'keeps $id’s first drawing by $unit to the end of that medium',
     ({ id, unit }) => {
@@ -353,42 +362,18 @@ describe('the new records’ drawings', () => {
   )
 })
 
-describe('Areo Hotah’s weapon in each medium', () => {
-  it('gives a reader of the books the double head to the end of the books', () => {
-    const areo = character('areo-hotah')
-
-    expect(
-      drawingOf(areo, reader('chapter', archive.series.chapterCeiling)).strokes,
-    ).toStrictEqual(DRAWINGS['areo-hotah'])
-  })
-
-  it('gives Areo the one stage this test pins, and no other', () => {
-    expect(REDRAWINGS['areo-hotah']).toHaveLength(1)
-  })
-
-  it('gives a viewer of the show only its own blade, from the show’s gate', () => {
-    const areo = character('areo-hotah')
-    const blade = REDRAWINGS['areo-hotah']?.[0]?.value
-
-    expect(drawingOf(areo, reader('episode', 46)).strokes).toStrictEqual(blade)
-    expect(
-      drawingOf(areo, reader('episode', archive.series.episodeCeiling)).strokes,
-    ).toStrictEqual(blade)
-  })
-})
-
 /**
- * Every stage the group's drawing child adds (#1851), with the medium the
- * engine reads it in, pinned by hand. Areo's show blade sits at the show's
- * gate (#1683): the books draw a double-headed Norvoshi longaxe, the show
- * a glaive-like blade, so each medium sees only its own.
+ * Every stage the group's drawings add, with the medium the engine reads
+ * it in, pinned by hand: Doran's cyvasse dragon, the pact he reveals in The
+ * Princess in the Tower (chapter 266), the books' alone; episode 49 only
+ * orders it (#1874).
  */
 const STAGES: {
   chapter: number
   episode: number
   id: keyof typeof DRAWINGS
   source?: Unit
-}[] = [{ id: 'areo-hotah', episode: 46, chapter: 228, source: 'episode' }]
+}[] = [{ id: 'doran-martell', episode: 49, chapter: 266, source: 'chapter' }]
 
 describe.each(
   STAGES.flatMap((stage) =>
@@ -457,6 +442,20 @@ describe.each(byUnit(STEPS))(
     })
   },
 )
+
+describe('Doran’s pact', () => {
+  it('orders the books’ step by the episode Arianne’s heir step uses', () => {
+    // The show never tells it, so its episode only orders it; this pins
+    // that point, which no reader's page can show (#1874).
+    const pact = season5.dossiers['doran-martell']?.affiliation.find(
+      ({ value }) => value.en === 'Supporter of House Targaryen',
+    )
+
+    expect(pact).toStrictEqual(
+      expect.objectContaining({ episode: 49, chapter: 266, source: 'chapter' }),
+    )
+  })
+})
 
 describe('the steps one medium alone tells', () => {
   it.each(STEPS.filter(({ source }) => source !== undefined))(

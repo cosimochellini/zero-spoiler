@@ -509,14 +509,15 @@ function accentOf(strokes: Stroke[]): Stroke {
  */
 const HIZDAHR_LOOKS = {
   pit: {
-    strokes: 11,
+    strokes: 9,
     accent: { d: 'M46 82 a34 11 0 1 0 68 0 a34 11 0 1 0 -68 0' },
   },
+  // A short blade under a wide guard, so it reads as a dagger (#1874).
   dagger: {
-    strokes: 15,
+    strokes: 13,
     accent: {
-      d: 'M75 50 L75 96 L80 108 L85 96 L85 50',
-      transform: 'translate(36 -6) rotate(30 80 100)',
+      d: 'M75 58 L75 84 L80 96 L85 84 L85 58',
+      transform: 'translate(36 -2) rotate(30 80 100)',
     },
   },
 }
