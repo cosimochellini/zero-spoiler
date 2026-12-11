@@ -1895,6 +1895,82 @@ export const season1Chronicles = {
         en: '[[stannis-baratheon|Stannis]] has offered to legitimize Jon and make him Lord of Winterfell. Jon overhears [[alliser-thorne|Alliser]] and [[bowen-marsh|Bowen Marsh]] speak of a letter in which Lord [[tywin-lannister|Tywin]] backed [[janos-slynt|Janos]] as Lord Commander. Torn, Jon walks out beyond the Wall, where [[ghost-direwolf|Ghost]] comes back to him. Ghost’s red eyes are a weirwood’s, and Jon chooses the old gods. At the choosing he finds his own name put forward. [[othell-yarwyck|Othell Yarwyck]] withdraws in Jon’s favour, Mormont’s raven lands on Jon’s shoulder calling his name, and the brothers elect Jon the 998th Lord Commander of the Night’s Watch.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [41, 282],
+      { it: 'Un re sulla Barriera', en: 'A king on the Wall' },
+      {
+        it: 'Jon sta addestrando una giovane recluta nel cortile di Castello Nero quando [[melisandre|Melisandre]] viene a chiamarlo per conto di [[stannis-baratheon|Stannis]]. Mentre salgono in cima alla Barriera, la presenza e le domande di Melisandre mettono Jon a disagio. Stannis vuole riprendersi il Nord da [[roose-bolton|Roose Bolton]] e vuole che il popolo libero combatta per lui: Jon deve convincere [[mance-rayder|Mance]] a piegare il ginocchio, e in cambio i bruti saranno liberati e avranno terre a Westeros. Mance rifiuta e viene condannato al rogo. Melisandre accende la pira. Jon non riesce a guardare e se ne va. Poi una freccia scoccata da Jon trafigge Mance al petto, e Mance muore prima di sentire il peggio delle fiamme.',
+        en: 'Jon is training a young recruit in the yard of Castle Black when [[melisandre|Melisandre]] comes to fetch him for [[stannis-baratheon|Stannis]]. On the ride to the top of the Wall her presence and her questions unsettle Jon. Stannis means to take the North back from [[roose-bolton|Roose Bolton]] and wants the free folk to fight for him: Jon must persuade [[mance-rayder|Mance]] to bend the knee, and the wildlings will be freed and given land in Westeros. Mance refuses, and is sentenced to burn. Melisandre lights the pyre. Unable to watch, Jon storms off. Then an arrow shot by Jon pierces Mance’s chest, and Mance dies before he feels the worst of the flames.',
+      },
+    ),
+    onScreen(
+      [42, 223],
+      { it: 'Un’offerta e un voto', en: 'An offer and a vote' },
+      {
+        it: '[[stannis-baratheon|Stannis]] mostra a Jon una lettera della signora dell’Isola dell’Orso, una bambina di dieci anni: Casa Mormont non riconosce altro re che il Re del Nord, e il suo nome è Stark. Jon dice che gli uomini del Nord seguiranno solo uno dei loro. Allora Stannis si offre di legittimarlo come Jon Stark, lord di Grande Inverno, se Jon lascerà i Guardiani della notte e radunerà il Nord. Jon è commosso, ma dice a [[samwell-tarly|Sam]] che rifiuterà. Alla scelta del nuovo Lord Comandante [[janos-slynt|Janos Slynt]] propone [[alliser-thorne|Alliser Thorne]], un altro confratello propone [[denys-mallister|Denys Mallister]] e Sam propone Jon. Jon e Alliser sono pari finché maestro [[aemon|Aemon]] vota per Jon, e i confratelli acclamano Jon novecentonovantottesimo Lord Comandante.',
+        en: '[[stannis-baratheon|Stannis]] shows Jon a letter from the ten-year-old lady of Bear Island: House Mormont knows no king but the King in the North, whose name is Stark. Jon says the northerners will follow only one of their own. So Stannis offers to legitimize Jon as Jon Stark, Lord of Winterfell, if Jon leaves the Night’s Watch and rallies the North. Jon is moved, but tells [[samwell-tarly|Sam]] that he will refuse. At the choosing of the new Lord Commander, [[janos-slynt|Janos Slynt]] names [[alliser-thorne|Alliser Thorne]], another brother names [[denys-mallister|Denys Mallister]], and Sam names Jon. Jon and Alliser are tied until Maester [[aemon|Aemon]] votes for Jon, and the brothers hail Jon as the 998th Lord Commander.',
+      },
+    ),
+    onScreen(
+      [43, 279],
+      { it: 'L’ordine rifiutato', en: 'The order refused' },
+      {
+        it: 'Jon rifiuta di nuovo l’offerta di [[stannis-baratheon|Stannis]]: il suo posto è con i Guardiani della notte, che non si schierano nelle guerre del regno. Castello Nero non può sfamare tutti a lungo, e Stannis dice che presto marcerà su Grande Inverno. Lascia a Jon i prigionieri bruti e gli suggerisce di mandare [[alliser-thorne|Alliser]] a comandare Forte Orientale; Jon preferisce tenersi vicini i nemici. Nella sala Jon nomina Alliser Primo Ranger e ordina a [[janos-slynt|Janos Slynt]] di restaurare Guardia Grigia, un castello in rovina. Janos rifiuta tre volte e lo insulta. Jon fa portare fuori Janos e chiede a [[olly|Olly]] di portargli la spada. Nel cortile Janos implora pietà, e Jon gli taglia la testa mentre Stannis guarda e annuisce.',
+        en: 'Jon turns down [[stannis-baratheon|Stannis]]’s offer again: his place is with the Night’s Watch, which takes no side in the wars of the realm. Castle Black cannot feed everyone for long, and Stannis says he will march on Winterfell soon. He leaves the wildling prisoners to Jon and suggests sending [[alliser-thorne|Alliser]] to command Eastwatch; Jon would rather keep his enemies close. In the hall Jon names Alliser First Ranger and orders [[janos-slynt|Janos Slynt]] to restore the ruined castle of Greyguard. Janos refuses three times and insults him. Jon has Janos taken outside and calls for [[olly|Olly]] to bring his sword. In the yard Janos begs for mercy, and Jon beheads him while Stannis looks on and nods.',
+      },
+    ),
+    onScreen(
+      [44, 279],
+      { it: 'Lettere e una visita', en: 'Letters and a visit' },
+      {
+        it: 'Jon addestra le reclute nel cortile sotto gli occhi di [[stannis-baratheon|Stannis]], [[selyse-baratheon|Selyse]] e [[shireen-baratheon|Shireen]]. Mentre esamina le lettere con [[samwell-tarly|Sam]], Jon si blocca davanti a quella che chiede uomini a [[roose-bolton|Roose Bolton]], perché Roose ha ucciso suo fratello [[robb-stark|Robb]]. Sam ricorda a Jon che ora Roose è il Protettore del Nord e che i Guardiani non si schierano, e Jon firma. Poi entra [[melisandre|Melisandre]] e chiede a Jon di aiutare Stannis a prendere Grande Inverno. Si slaccia la veste e lo invita a giacere con lei. Jon rifiuta: ha i suoi voti, e ama ancora [[ygritte|Ygritte]]. Melisandre se ne va dicendo a Jon quello che gli diceva sempre Ygritte: che non sa niente.',
+        en: 'Jon trains recruits in the yard while [[stannis-baratheon|Stannis]], [[selyse-baratheon|Selyse]] and [[shireen-baratheon|Shireen]] watch. Going through letters with [[samwell-tarly|Sam]], Jon balks at one asking [[roose-bolton|Roose Bolton]] for men, because Roose killed his brother [[robb-stark|Robb]]. Sam reminds Jon that Roose is now Warden of the North and that the Watch takes no side, and Jon signs it. Then [[melisandre|Melisandre]] comes in and asks Jon to help Stannis take Winterfell. She undoes her dress and urges him to lie with her. Jon refuses: he has his vows, and he still loves [[ygritte|Ygritte]]. Melisandre leaves, telling Jon what Ygritte always told him, that he knows nothing.',
+      },
+    ),
+    onScreen(
+      [45, 325],
+      {
+        it: 'Un’alleanza con il popolo libero',
+        en: 'An alliance with the free folk',
+      },
+      {
+        it: 'Jon chiede consiglio a maestro [[aemon|Aemon]] su un ordine per cui metà dei Guardiani lo odierà. Aemon gli dice di fidarsi del proprio comando e di lasciar morire il ragazzo che è in lui, perché nasca l’uomo. Poi Jon offre a [[tormund|Tormund]] un’alleanza: i bruti potranno stabilirsi a sud della Barriera se combatteranno al fianco dei Guardiani quando arriveranno gli Estranei. Jon gli toglie le catene. Tormund gli dice dove si è radunata la maggior parte dei bruti, che serviranno delle navi e che Jon dovrà andare con lui. Jon chiederà le navi a [[stannis-baratheon|Stannis]]. I confratelli prendono male la notizia, perfino [[eddison-tollett|Edd]], ma Jon non cambia idea.',
+        en: 'Jon asks Maester [[aemon|Aemon]] for advice on an order that half the Watch will hate him for. Aemon tells Jon to trust in his command, and to let the boy in him die so that the man can be born. Jon then offers [[tormund|Tormund]] an alliance: the wildlings may settle south of the Wall if they fight beside the Watch when the White Walkers come. Jon unlocks Tormund’s chains. Tormund tells him where most of the wildlings have gathered, says they will need ships, and asks Jon to come with him. Jon will borrow the ships from [[stannis-baratheon|Stannis]]. The brothers take the news badly, even [[eddison-tollett|Edd]], but Jon holds to his plan.',
+      },
+    ),
+    onScreen(
+      [48, 341],
+      { it: 'Aspra Dimora', en: 'Hardhome' },
+      {
+        it: 'Jon e [[tormund|Tormund]] arrivano ad Aspra Dimora per convincere il resto dei bruti. Un capo insulta Tormund, e Tormund lo uccide a bastonate. Nella sala Jon propone l’alleanza e ammette di aver ucciso [[mance-rayder|Mance]] con una freccia; Tormund racconta come quella freccia abbia risparmiato le fiamme a Mance. Alcuni capi accettano, altri se ne vanno. Mentre circa cinquemila bruti salgono sulle barche, gli Estranei attaccano con un esercito di morti. Jon uccide un Estraneo con Lungo Artiglio, il cui acciaio di Valyria regge il colpo. Jon, [[eddison-tollett|Edd]] e Tormund raggiungono l’ultima barca, e dall’acqua guardano i bruti uccisi rialzarsi tra i morti.',
+        en: 'Jon and [[tormund|Tormund]] reach Hardhome to win over the rest of the wildlings. A chief insults Tormund, and Tormund beats him to death. In the hall Jon proposes the alliance and admits that he shot [[mance-rayder|Mance]] with an arrow; Tormund tells how that arrow spared Mance the flames. Some leaders agree, others leave. While about five thousand wildlings board the boats, the White Walkers attack with a host of the dead. Jon kills a White Walker with Longclaw, whose Valyrian steel holds. Jon, [[eddison-tollett|Edd]] and Tormund reach the last boat, and from the water they watch the slain wildlings rise as the dead.',
+      },
+    ),
+    onScreen(
+      [49, 330],
+      { it: 'Oltre il cancello', en: 'Through the gate' },
+      {
+        it: 'Jon, [[tormund|Tormund]] e le poche migliaia di bruti sopravvissuti ad Aspra Dimora tornano alla Barriera. Per un momento di tensione [[alliser-thorne|Alliser Thorne]] esita, poi ordina di aprire il cancello di Castello Nero, e migliaia di bruti, tra cui donne, bambini e perfino un gigante, passano sotto gli sguardi ostili di molti confratelli. Con freddezza Alliser dice a Jon che il suo buon cuore potrebbe farli ammazzare tutti. Jon dice a [[samwell-tarly|Sam]] che la missione è stata un disastro e che hanno salvato solo una piccola parte dei bruti. Sam indica i bruti che passano: ognuno di loro sarebbe morto, se Jon non avesse fatto niente.',
+        en: 'Jon, [[tormund|Tormund]] and the few thousand wildlings who survived Hardhome come back to the Wall. For a tense moment [[alliser-thorne|Alliser Thorne]] hesitates, then orders the gate of Castle Black opened, and thousands of wildlings, women and children among them, and even a giant, pass through while many brothers glare at them. Alliser coolly tells Jon that his good heart may get them all killed. Jon tells [[samwell-tarly|Sam]] that the mission was a disaster and that they saved only a small part of the wildlings. Sam points to the wildlings passing by: each of them would have died if Jon had done nothing.',
+      },
+    ),
+    onScreen(
+      [50, 341],
+      { it: 'Notizie di uno zio', en: 'News of an uncle' },
+      {
+        it: 'Jon racconta a [[samwell-tarly|Sam]] che cosa ha visto ad Aspra Dimora, e gli permette di partire per Vecchia Città per diventare maestro al posto di [[aemon|Aemon]], con [[gilly|Gilly]] e suo figlio. [[davos-seaworth|Davos]], tornato a Castello Nero, insiste perché Jon convinca i bruti a combattere per [[stannis-baratheon|Stannis]]; Jon rifiuta. Poi arriva a cavallo [[melisandre|Melisandre]], e quando Davos le chiede di [[shireen-baratheon|Shireen]] lei non risponde. Quella notte [[olly|Olly]] dice a Jon che un bruto sa dove si trova lo zio di Jon, [[benjen-stark|Benjen]]. Jon corre fuori e trova un cartello con la scritta traditore. [[alliser-thorne|Alliser]] lo pugnala per primo, poi altri confratelli, e Olly per ultimo. Lo lasciano da solo nella neve, e lì Jon muore.',
+        en: 'Jon tells [[samwell-tarly|Sam]] what he saw at Hardhome, and lets Sam leave for Oldtown to train as a maester in [[aemon|Aemon]]’s place, with [[gilly|Gilly]] and her son. [[davos-seaworth|Davos]], back at Castle Black, urges Jon to win the wildlings over for [[stannis-baratheon|Stannis]]; Jon refuses. Then [[melisandre|Melisandre]] rides in, and when Davos asks her about [[shireen-baratheon|Shireen]] she says nothing. That night [[olly|Olly]] tells Jon that a wildling knows where Jon’s uncle [[benjen-stark|Benjen]] is. Jon hurries out and finds a placard reading traitor. [[alliser-thorne|Alliser]] stabs Jon first, then other brothers, and Olly last. They leave Jon alone in the snow, and Jon dies there.',
+      },
+    ),
+    inBooks(
+      [42, 231],
+      { it: 'Una lettera per re Tommen', en: 'A letter to King Tommen' },
+      {
+        it: 'Nel suo studio il Lord Comandante Jon mostra a [[samwell-tarly|Sam]] una lettera per re [[tommen-baratheon|Tommen]]: [[stannis-baratheon|Stannis]] aiuta i Guardiani, ma i Guardiani della notte non hanno giurato per la sua causa. Parlano del piano di [[melisandre|Melisandre]] di bruciare [[mance-rayder|Mance]] per il suo sangue di re, che secondo Jon non è più regale del suo. Jon manderà [[gilly|Gilly]] e il bambino lontano dalla Barriera. E manderà via anche Sam, alla Cittadella, perché diventi maestro e prenda il posto di maestro [[aemon|Aemon]]: partirà per mare da Forte Orientale con Gilly, il bambino e Aemon. Jon ordina a Sam di non darsi mai più del codardo. Il mattino dopo Gilly supplica Jon di trovare una buona balia per l’altro bambino.',
+        en: 'In his solar, Lord Commander Jon shows [[samwell-tarly|Sam]] a letter to King [[tommen-baratheon|Tommen]]: [[stannis-baratheon|Stannis]] is helping the Watch, but the Night’s Watch is not sworn to his cause. They talk of [[melisandre|Melisandre]]’s plan to burn [[mance-rayder|Mance]] for his king’s blood, which Jon says is no more royal than his own. Jon is sending [[gilly|Gilly]] and the baby far from the Wall. He is sending Sam too, to the Citadel to become a maester and replace Maester [[aemon|Aemon]], by sea from Eastwatch with Gilly, the baby and Aemon. Jon orders Sam never to call himself craven again. The next morning Gilly begs Jon to find a good wet nurse for the other baby.',
+      },
+    ),
   ],
   'jeor-mormont': [
     inBooks(
@@ -2144,6 +2220,66 @@ export const season1Chronicles = {
         en: 'On the night of the attack, Aemon finds [[samwell-tarly|Sam]] reading about the wildlings, guesses that Sam loves [[gilly|Gilly]], and remembers the girl he once loved himself. After the battle Aemon speaks over the pyre of the fallen brothers: they died for people who will never know who they were, and the living must keep their memory. Sam helps Aemon light the pyre as [[stannis-baratheon|Stannis]] and [[davos-seaworth|Davos]] look on. Aemon also tends the arrow wounds of the captive [[tormund|Tormund]], since a maester is sworn to heal friend and foe.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [42, 223],
+      { it: 'Il voto decisivo', en: 'The deciding vote' },
+      {
+        it: 'Maestro Aemon presiede la scelta del nuovo Lord Comandante dei Guardiani della notte. [[janos-slynt|Janos Slynt]] propone [[alliser-thorne|Alliser Thorne]], un altro confratello propone [[denys-mallister|Denys Mallister]] e [[samwell-tarly|Sam]] propone [[jon-snow|Jon Snow]]. Quando Janos prende in giro Sam, Sam rivela che durante l’attacco dei bruti Janos si era nascosto, e Aemon sorride dell’audacia del suo attendente. Si contano i voti, e Jon e Alliser sono pari. Con un sorriso ironico Aemon dà il suo voto a Jon, e i confratelli acclamano Jon novecentonovantottesimo Lord Comandante.',
+        en: 'Maester Aemon oversees the choosing of the new Lord Commander of the Night’s Watch. [[janos-slynt|Janos Slynt]] names [[alliser-thorne|Alliser Thorne]], another brother names [[denys-mallister|Denys Mallister]], and [[samwell-tarly|Sam]] names [[jon-snow|Jon Snow]]. When Janos mocks Sam, Sam reveals that Janos hid during the wildlings’ attack, and Aemon smiles at his steward’s boldness. The votes are counted, and Jon and Alliser are tied. With a wry smile, Aemon casts his own vote for Jon, and the brothers hail Jon as the 998th Lord Commander.',
+      },
+    ),
+    onScreen(
+      [45, 261],
+      {
+        it: 'Un consiglio al Lord Comandante',
+        en: 'Advice for the Lord Commander',
+      },
+      {
+        it: '[[samwell-tarly|Sam]] legge ad Aemon una lettera dalla Baia degli Schiavisti che parla di [[daenerys-targaryen|Daenerys]]. Aemon è in pena per la pronipote: è sola e assediata, senza quasi nessuno a guidarla, mentre il suo ultimo parente è inutile e sta morendo a migliaia di miglia di distanza. [[jon-snow|Jon]] viene a chiedere ad Aemon un consiglio in privato su un ordine per cui metà dei Guardiani lo odierà. Metà degli uomini lo odia già, risponde Aemon, e Jon deve fidarsi del proprio comando. Essere Lord Comandante non gli darà gioia, ma con un po’ di fortuna Jon troverà la forza di fare ciò che va fatto. Aemon gli dice di lasciar morire il ragazzo che è in lui, perché nasca l’uomo.',
+        en: '[[samwell-tarly|Sam]] reads Aemon a letter from Slaver’s Bay about [[daenerys-targaryen|Daenerys]]. Aemon worries for his great-niece: she is alone and under siege, with hardly anyone to guide her, while her last relation is useless and dying thousands of miles away. [[jon-snow|Jon]] comes to ask Aemon’s advice in private on an order that half the Watch will hate him for. Half the men already hate him, Aemon answers, and Jon should trust in his command. Jon will not enjoy being Lord Commander, but with luck he may find the strength to do what must be done. Aemon tells him to let the boy in him die, so that the man can be born.',
+      },
+    ),
+    onScreen(
+      [47, 261],
+      { it: 'Un sogno di Egg', en: 'A dream of Egg' },
+      {
+        it: 'Aemon è costretto a letto, morente di vecchiaia. [[samwell-tarly|Sam]] e [[gilly|Gilly]] vanno a trovarlo, e Gilly gli fa tenere in braccio il figlio; il bambino ride come rideva da piccolo Egg, il fratello minore di Aemon, re Aegon. In un momento di lucidità Aemon avverte Gilly di lasciare la Barriera con il bambino prima che arrivi l’inverno. Durante la notte Aemon perde e riprende conoscenza. Verso la fine si sveglia da un sogno, chiama Egg e dice di aver sognato di essere un vecchio. Poco dopo Aemon muore. Nel cortile Sam ne pronuncia l’elogio, lo chiama sangue del drago e accende la pira.',
+        en: 'Aemon lies bedridden, dying of old age. [[samwell-tarly|Sam]] and [[gilly|Gilly]] visit him, and Gilly lets him hold her son; the boy laughs like Aemon’s little brother Egg, King Aegon, did as a baby. In a moment of clarity Aemon warns Gilly to take her son and leave the Wall before winter comes. Through the night Aemon fades in and out. Near the end he wakes from a dream, calls out to Egg and says he dreamt he was an old man. Aemon dies soon after. In the yard Sam speaks for him, calling him the blood of the dragon, and lights his pyre.',
+      },
+    ),
+    inBooks(
+      [42, 231],
+      { it: 'Destinazione Vecchia Città', en: 'Bound for Oldtown' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] parla a [[samwell-tarly|Sam]] del piano di [[melisandre|Melisandre]] di bruciare [[mance-rayder|Mance]] per il suo sangue di re. Jon ha deciso che Sam andrà alla Cittadella per diventare maestro e prendere il posto di Aemon. Aemon stesso partirà per mare con Sam da Forte Orientale, insieme a [[gilly|Gilly]] e al bambino, e a Forte Orientale si uniranno a [[dareon|Dareon]]. Il mattino dopo il gruppo si prepara a partire per Forte Orientale.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] tells [[samwell-tarly|Sam]] of [[melisandre|Melisandre]]’s plan to burn [[mance-rayder|Mance]] for his king’s blood. Jon has decided that Sam will go to the Citadel to train as a maester and replace Aemon. Aemon himself will sail with Sam from Eastwatch, together with [[gilly|Gilly]] and the baby, and at Eastwatch they will join [[dareon|Dareon]]. The next morning the party gets ready to set off for Eastwatch.',
+      },
+    ),
+    inBooks(
+      [43, 241],
+      { it: 'Un viaggio ricordato', en: 'A voyage remembered' },
+      {
+        it: 'Aemon parte per Braavos su una nave dei Guardiani della notte con [[samwell-tarly|Sam]], [[gilly|Gilly]], il bambino e [[dareon|Dareon]]. Racconta del suo viaggio verso la Barriera di tanti anni prima, con il Lord Comandante di allora come guardia d’onore. Con il passare dei giorni la salute di Aemon peggiora. Quando Sam non riesce a consolare Gilly, Aemon gli dice di guardare bene il bambino, e Sam capisce che è il figlio di [[dalla|Dalla]] e di [[mance-rayder|Mance Rayder]]. Quali minacce o promesse abbia fatto [[jon-snow|Jon]] a Gilly, dice Aemon, lui può solo immaginarlo.',
+        en: 'Aemon sails for Braavos aboard a ship of the Night’s Watch with [[samwell-tarly|Sam]], [[gilly|Gilly]], the baby and [[dareon|Dareon]]. He tells them of his own voyage to the Wall long ago, with the Lord Commander of the time as his honour guard. As the voyage goes on, Aemon’s health fails. When Sam cannot console Gilly, Aemon tells him to look closely at the baby, and Sam understands that the child is the son of [[dalla|Dalla]] and [[mance-rayder|Mance Rayder]]. What threats or promises [[jon-snow|Jon]] made to Gilly, Aemon says, he can only guess.',
+      },
+    ),
+    inBooks(
+      [42, 252],
+      { it: 'Fuoco e gelo', en: 'Fire and cold' },
+      {
+        it: 'A Braavos Aemon giace in una locanda, febbricitante e morente. [[samwell-tarly|Sam]] ha speso quasi tutto il denaro per le stanze, un guaritore e il passaggio su una nave su cui non sono potuti salire per la salute di Aemon. Aemon supplica Sam di tornare al porto e saperne di più su una voce che parla di draghi, sentita da [[dareon|Dareon]]. Mormora di draghi, dolore e gloria della sua casata, di fratelli uccisi dai loro sogni di draghi e di profezie ricordate a metà che avrebbe dovuto vedere. Quella notte Sam esce a cercare Dareon, e [[xhondo|Xhondo]], un uomo delle Isole dell’Estate che sa di quei draghi, lo tira fuori da un canale.',
+        en: 'In Braavos, Aemon lies feverish and dying at an inn. [[samwell-tarly|Sam]] has spent nearly all their coin on rooms, a healer and passage on a ship they could not board because of Aemon’s health. Aemon begs Sam to go back to the docks and learn more of a rumour of dragons that [[dareon|Dareon]] heard. He mumbles of dragons, the grief and glory of his house, of brothers whom the dreams of dragons killed, and of half-remembered prophecies he should have seen. That night Sam goes out to find Dareon, and [[xhondo|Xhondo]], a Summer Islander who knows of the dragons, pulls Sam from a canal.',
+      },
+    ),
+    inBooks(
+      [47, 261],
+      { it: 'L’errore di traduzione', en: 'The error in the translation' },
+      {
+        it: 'La notizia di tre draghi portata da [[xhondo|Xhondo]] ridà forza ad Aemon, ma non abbastanza. Durante il viaggio da Braavos Aemon spiega a [[samwell-tarly|Sam]] che la profezia è stata tradotta male: i draghi non sono né maschi né femmine, e la persona promessa è [[daenerys-targaryen|Daenerys]], non Rhaegar. [[melisandre|Melisandre]] ha letto male i segni in [[stannis-baratheon|Stannis]]. La Cittadella deve mandare a Daenerys un maestro che la consigli e la protegga, e Aemon supplica Sam di convincere gli arcimaestri. Al largo di Dorne Sam guida le preghiere per Aemon, morto a bordo. [[gilly|Gilly]] dice che [[jon-snow|Jon]] ha mandato via Aemon per salvarlo dai fuochi di Melisandre.',
+        en: '[[xhondo|Xhondo]]’s news of three dragons gives Aemon new strength, but not enough. On the voyage from Braavos he tells [[samwell-tarly|Sam]] that the prophecy was mistranslated: dragons are neither male nor female, and the one it promised is [[daenerys-targaryen|Daenerys]], not Rhaegar. [[melisandre|Melisandre]] has misread the signs in [[stannis-baratheon|Stannis]]. The Citadel must send Daenerys a maester to counsel and protect her, and Aemon begs Sam to convince the archmaesters. Off the coast of Dorne, Sam leads the prayers for Aemon, who has died aboard ship. [[gilly|Gilly]] says that [[jon-snow|Jon]] sent Aemon away to save him from Melisandre’s fires.',
+      },
+    ),
   ],
   'samwell-tarly': [
     inBoth(
@@ -2390,6 +2526,111 @@ export const season1Chronicles = {
         en: 'At Castle Black, [[gilly|Gilly]] nurses her own son and the son of [[dalla|Dalla]], who died giving birth. True to the oath he swore to [[coldhands|Coldhands]], Sam tells no one, not even [[jon-snow|Jon]], that [[bran-stark|Bran]] is alive. The choosing of a new Lord Commander drags on, and [[janos-slynt|Janos Slynt]] gains votes. Maester [[aemon|Aemon]] hints that Sam could help. Sam speaks to [[cotter-pyke|Cotter Pyke]] and to Cotter’s rival of the Shadow Tower, playing one against the other, until each agrees to back Jon.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [41, 282],
+      { it: 'Una promessa a Gilly', en: 'A promise to Gilly' },
+      {
+        it: 'Nel cortile di Castello Nero [[gilly|Gilly]] dice a Sam che [[alliser-thorne|Alliser Thorne]] la odia perché è una bruta, e che teme di essere mandata via se i confratelli sceglieranno Alliser come Lord Comandante. Sam le promette di nuovo che ovunque andranno lei e il bambino, andrà anche lui. Gilly risponde che Sam non può partire con lei: verrebbe giustiziato per aver tradito i voti. Più tardi Sam è nel cortile quando [[melisandre|Melisandre]] brucia [[mance-rayder|Mance Rayder]], che si è rifiutato di piegare il ginocchio davanti a [[stannis-baratheon|Stannis]]. Gilly distoglie lo sguardo dal fuoco e piange sulla spalla di Sam.',
+        en: 'In the yard of Castle Black, [[gilly|Gilly]] tells Sam that [[alliser-thorne|Alliser Thorne]] hates her for a wildling and that she fears being sent away if the brothers choose Alliser as Lord Commander. Sam promises again that wherever she and her baby go, he will go too. Gilly answers that he cannot leave with her: he would be executed for breaking his vows. Later Sam is in the yard when [[melisandre|Melisandre]] burns [[mance-rayder|Mance Rayder]] for refusing to bend the knee to [[stannis-baratheon|Stannis]]. Gilly turns away from the fire and cries on Sam’s shoulder.',
+      },
+    ),
+    onScreen(
+      [42, 223],
+      { it: 'Sam fa il nome di Jon', en: 'Sam names Jon' },
+      {
+        it: 'In biblioteca [[shireen-baratheon|Shireen]] insegna a leggere a [[gilly|Gilly]] sotto gli occhi di Sam, finché la regina [[selyse-baratheon|Selyse]] non manda via Sam e Gilly. [[jon-snow|Jon]] dice a Sam che [[stannis-baratheon|Stannis]] gli ha offerto di farlo lord di Grande Inverno, e che rifiuterà. Alla scelta del Lord Comandante Sam propone il nome di Jon. [[janos-slynt|Janos Slynt]] prende in giro Sam per Gilly, e Sam risponde che durante l’attacco dei bruti Janos si è nascosto con Gilly e il bambino. Poi Sam ricorda ai confratelli quello che Jon ha fatto per i Guardiani. Jon e [[alliser-thorne|Alliser]] sono pari finché maestro [[aemon|Aemon]] non vota per Jon.',
+        en: 'In the library [[shireen-baratheon|Shireen]] teaches [[gilly|Gilly]] to read while Sam looks on, until Queen [[selyse-baratheon|Selyse]] sends Sam and Gilly away. [[jon-snow|Jon]] tells Sam that [[stannis-baratheon|Stannis]] has offered to make him Lord of Winterfell, and that he will refuse. At the choosing, Sam puts Jon’s name forward. [[janos-slynt|Janos Slynt]] mocks Sam over Gilly, and Sam answers that Janos hid with Gilly and her baby during the wildlings’ attack. Sam then reminds the brothers of what Jon has done for the Watch. The vote between Jon and [[alliser-thorne|Alliser]] is tied until Maester [[aemon|Aemon]] votes for Jon.',
+      },
+    ),
+    onScreen(
+      [44, 231],
+      { it: 'La lettera ai Bolton', en: 'The letter to the Boltons' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon]] esamina con Sam le lettere di casate minori, ognuna delle quali offre una manciata di reclute. Jon si blocca davanti alla lettera per [[roose-bolton|Roose Bolton]], che ha ucciso suo fratello [[robb-stark|Robb]]. Sam gli fa notare che ora Roose è il Protettore del Nord e ha più uomini di tutti da mandare, molti di più delle casate di cui Jon non ha mai sentito parlare. Gli ricorda poi che i Guardiani della notte hanno giurato di non schierarsi. Disgustato, Jon firma la lettera. Sam esce mentre entra [[melisandre|Melisandre]].',
+        en: 'Lord Commander [[jon-snow|Jon]] goes through letters with Sam from minor houses, each offering a handful of recruits. Jon balks at the letter for [[roose-bolton|Roose Bolton]], who killed his brother [[robb-stark|Robb]]. Sam points out that Roose is now Warden of the North and has the most men to send, far more than the houses Jon has never even heard of. He reminds Jon that the Night’s Watch has sworn to take no side. With disgust, Jon signs the letter. Sam leaves as [[melisandre|Melisandre]] comes in.',
+      },
+    ),
+    onScreen(
+      [45, 261],
+      { it: 'Un pugnale di vetro di drago', en: 'A dragonglass dagger' },
+      {
+        it: 'Sam legge a maestro [[aemon|Aemon]] una lettera dalla Baia degli Schiavisti che parla di [[daenerys-targaryen|Daenerys]]. Sam ne loda il coraggio, ma Aemon teme per la pronipote, sola e assediata, senza quasi nessuno a guidarla. Arriva [[jon-snow|Jon]], che vuole parlare con Aemon in privato. Più tardi, in biblioteca, Sam racconta a [[gilly|Gilly]] che prima di essere mandato alla Barriera voleva andare alla Cittadella e diventare maestro. Entra [[stannis-baratheon|Stannis]], che ricorda come il padre di Sam sconfisse [[robert-baratheon|Robert]] ad Ashford e chiede a Sam come abbia ucciso un Estraneo. Con un pugnale di vetro di drago, risponde Sam. A Roccia del Drago ce n’è in abbondanza, dice Stannis, e dice a Sam di continuare a leggere.',
+        en: 'Sam reads Maester [[aemon|Aemon]] a letter from Slaver’s Bay about [[daenerys-targaryen|Daenerys]]. Sam praises her courage, but Aemon fears for his great-niece, alone and besieged with hardly anyone to guide her. [[jon-snow|Jon]] comes to speak with Aemon in private. Later, in the library, Sam tells [[gilly|Gilly]] that before he was sent to the Wall he wanted to go to the Citadel and become a maester. [[stannis-baratheon|Stannis]] walks in, recalls how Sam’s father defeated [[robert-baratheon|Robert]] at Ashford, and asks how Sam killed a White Walker. With a dragonglass dagger, Sam says. There is plenty of dragonglass on Dragonstone, Stannis says, and he tells Sam to keep reading.',
+      },
+    ),
+    onScreen(
+      [47, 261],
+      { it: 'Al capezzale del maestro', en: 'At the maester’s bedside' },
+      {
+        it: 'Prima che [[jon-snow|Jon]] parta con [[tormund|Tormund]], Sam gli dà delle armi di vetro di drago. Sam e [[gilly|Gilly]] vanno da maestro [[aemon|Aemon]], costretto a letto e morente. Aemon dice che il figlio di Gilly ride come rideva suo fratello minore Egg, e avverte Gilly di lasciare la Barriera con il bambino prima che arrivi l’inverno. Sam resta con Aemon per tutta la notte, e verso la fine Aemon chiama Egg e muore. Nel cortile Sam pronuncia l’elogio di Aemon e accende la pira. [[alliser-thorne|Alliser]] dice a Sam che sta perdendo gli amici uno dopo l’altro. Due confratelli aggrediscono Gilly nella sala; Sam la difende e viene picchiato duramente, finché il metalupo di Jon, [[ghost-direwolf|Spettro]], non la soccorre. Gilly cura le ferite di Sam, e fanno l’amore.',
+        en: 'Before [[jon-snow|Jon]] leaves with [[tormund|Tormund]], Sam gives him dragonglass weapons. Sam and [[gilly|Gilly]] visit Maester [[aemon|Aemon]], bedridden and dying. Aemon says that Gilly’s son laughs like his little brother Egg, and warns Gilly to leave the Wall with the boy before winter comes. Sam stays with Aemon through the night, and near the end Aemon calls out for Egg and dies. In the yard Sam speaks for Aemon and lights his pyre. [[alliser-thorne|Alliser]] tells Sam he is losing his friends one by one. Two brothers attack Gilly in the hall; Sam is badly beaten defending her, until Jon’s direwolf [[ghost-direwolf|Ghost]] comes to her rescue. Gilly tends Sam’s wounds, and they make love.',
+      },
+    ),
+    onScreen(
+      [48, 341],
+      { it: 'La domanda di Olly', en: 'Olly’s question' },
+      {
+        it: '[[gilly|Gilly]] sta ancora curando le ferite di Sam quando [[olly|Olly]] porta da mangiare. Uscita Gilly, Olly chiede perché [[jon-snow|Jon]] voglia allearsi con i bruti, e soprattutto con [[tormund|Tormund]], che ha guidato la razzia in cui sono stati uccisi i genitori di Olly. Sam risponde che Jon sa quello che fa: se Jon non ci riesce, né i Guardiani della notte né Westeros hanno speranza contro gli Estranei. È una scelta difficile e impopolare, dice Sam, e Olly non deve preoccuparsi, perché Jon torna sempre. Olly non sembra convinto.',
+        en: '[[gilly|Gilly]] is still tending Sam’s wounds when [[olly|Olly]] brings food. Once Gilly leaves, Olly asks why [[jon-snow|Jon]] would join forces with the wildlings, and with [[tormund|Tormund]] above all, who led the raid in which Olly’s parents were killed. Sam answers that Jon knows what he is doing: unless Jon succeeds, neither the Night’s Watch nor Westeros stands a chance against the White Walkers. It is a hard choice and not a popular one, Sam says, and Olly should not worry, because Jon always comes back. Olly does not look convinced.',
+      },
+    ),
+    onScreen(
+      [49, 330],
+      { it: 'Ognuno di loro', en: 'Each one saved' },
+      {
+        it: '[[jon-snow|Jon]] torna a Castello Nero con [[tormund|Tormund]] e le poche migliaia di bruti sopravvissuti ad Aspra Dimora, e dopo un momento di esitazione [[alliser-thorne|Alliser Thorne]] fa aprire il cancello. Molti confratelli guardano con ostilità i bruti che passano. Sam trova Jon abbattuto: la missione è stata un disastro, dice Jon, e hanno salvato solo una piccola parte dei bruti. Sam indica i bruti che passano. Ognuno di loro, dice, sarebbe morto se Jon non avesse fatto niente, quindi non è stato un fallimento completo.',
+        en: '[[jon-snow|Jon]] comes back to Castle Black with [[tormund|Tormund]] and the few thousand wildlings who survived Hardhome, and [[alliser-thorne|Alliser Thorne]], after a moment’s hesitation, has the gate opened for them. Many brothers glare as the wildlings pass. Sam finds Jon despondent: the mission was a disaster, Jon says, and they saved only a small part of the wildlings. Sam points to the wildlings walking by. Each of them, he says, would have died if Jon had done nothing at all, so it was not a complete failure.',
+      },
+    ),
+    onScreen(
+      [50, 231],
+      { it: 'Partenza per Vecchia Città', en: 'Leave for Oldtown' },
+      {
+        it: '[[jon-snow|Jon]] racconta a Sam che cosa ha visto ad Aspra Dimora: a Westeros non c’è abbastanza vetro di drago né acciaio di Valyria per combattere gli Estranei. Sam chiede di andare a Vecchia Città, per studiare alla Cittadella e prendere il posto di [[aemon|Aemon]] come maestro dei Guardiani. Non sa combattere, e questo è il suo modo di aiutare. Teme per [[gilly|Gilly]] e per suo figlio, e vuole portarli con sé. Jon gli ricorda che la Cittadella non gli permetterà di stare con una donna, e ride quando sente che ormai è troppo tardi. Sam promette di tornare, brindano, e Jon saluta l’amico che parte.',
+        en: '[[jon-snow|Jon]] tells Sam what he saw at Hardhome: there is not enough dragonglass or Valyrian steel in Westeros to fight the White Walkers. Sam asks to go to Oldtown, to study at the Citadel and replace Maester [[aemon|Aemon]] as the Watch’s maester. He cannot fight, and this is how he can help. He is afraid for [[gilly|Gilly]] and her son and wants to take them with him. Jon reminds him that the Citadel will not let him be with women, and laughs to hear it is already too late for that. Sam promises to come back, they drink to it, and Jon sees his friend off.',
+      },
+    ),
+    inBooks(
+      [50, 231],
+      { it: 'Ordini per Vecchia Città', en: 'Orders for Oldtown' },
+      {
+        it: 'Nella biblioteca sotto Castello Nero, Sam cerca qualcosa sugli Estranei per il Lord Comandante [[jon-snow|Jon]]. [[eddison-tollett|Edd]], [[pypar|Pyp]] e [[grenn|Grenn]] gli dicono quanto Jon sia cambiato. Nel suo studio Jon mostra a Sam una lettera per re [[tommen-baratheon|Tommen]] e gli dice che manderà [[gilly|Gilly]] e il bambino lontano dalla Barriera. Sam ha trovato poco, ma un libro dice che le spade di acciaio di drago funzionano contro gli Estranei. Poi Jon manda Sam alla Cittadella, perché diventi maestro e prenda il posto di maestro [[aemon|Aemon]]: partirà per mare da Forte Orientale con Gilly, il bambino e Aemon. L’idea spaventa Sam, che ricorda la collera del padre. Jon gli ordina di non darsi mai più del codardo.',
+        en: 'In the library beneath Castle Black, Sam searches for anything on the Others for Lord Commander [[jon-snow|Jon]]. [[eddison-tollett|Edd]], [[pypar|Pyp]] and [[grenn|Grenn]] tell him how much Jon has changed. In his solar Jon shows Sam a letter to King [[tommen-baratheon|Tommen]] and says he is sending [[gilly|Gilly]] and the baby far from the Wall. Sam has found little, but one book says that dragonsteel swords work against the Others. Then Jon sends Sam to the Citadel, to become a maester and replace Maester [[aemon|Aemon]], by sea from Eastwatch with Gilly, the baby and Aemon. The thought frightens Sam, who remembers his father’s anger. Jon orders him never to call himself craven again.',
+      },
+    ),
+    inBooks(
+      [43, 241],
+      { it: 'Il dolore di Gilly', en: 'Gilly’s grief' },
+      {
+        it: 'Durante un viaggio difficile verso Braavos su una nave dei Guardiani, Sam cerca di tenere calmi [[gilly|Gilly]] e se stesso. Maestro [[aemon|Aemon]] racconta il suo viaggio verso la Barriera di tanti anni prima. Niente di quello che Sam dice consola Gilly, Aemon si indebolisce e [[dareon|Dareon]] ha solo disprezzo per la ragazza dei bruti. Aemon dice a Sam di guardare bene il bambino, e Sam capisce che non è il figlio di Gilly ma quello di [[dalla|Dalla]] e di [[mance-rayder|Mance Rayder]]. Sam capisce che [[jon-snow|Jon]] l’ha fatto per salvare il bambino dai fuochi di [[melisandre|Melisandre]], ma resta sconvolto da quanto costi a Gilly.',
+        en: 'On a rough voyage to Braavos aboard a ship of the Watch, Sam tries to keep [[gilly|Gilly]] and himself calm. Maester [[aemon|Aemon]] tells them of his own voyage to the Wall, long ago. Nothing Sam says consoles Gilly, Aemon grows weaker, and [[dareon|Dareon]] has only scorn for the wildling girl. Aemon tells Sam to look closely at the baby, and Sam realizes it is not Gilly’s son but the son of [[dalla|Dalla]] and [[mance-rayder|Mance Rayder]]. Sam understands that [[jon-snow|Jon]] did it to save the child from [[melisandre|Melisandre]]’s fires, but he is shocked at what it costs Gilly.',
+      },
+    ),
+    inBooks(
+      [42, 252],
+      { it: 'Nel canale', en: 'Into the canal' },
+      {
+        it: 'A Braavos Sam non sa più che fare. [[dareon|Dareon]] li ha lasciati per i bordelli, [[gilly|Gilly]] è inconsolabile e maestro [[aemon|Aemon]] peggiora ogni giorno. Sam ha speso quasi tutto il denaro, e non sono potuti salire sulla loro nave per la salute di Aemon. In preda alla febbre, Aemon supplica Sam di saperne di più su una voce che parla di draghi. Quella notte due bravi fermano Sam perché porta la spada, finché una ragazza chiamata Cat dei Canali non lo salva e gli parla di un altro confratello in nero. In un bordello Dareon dice a Sam che con il nero ha chiuso. Sam gli dà un pugno e viene gettato nel canale, e [[xhondo|Xhondo]], secondo su una nave delle Isole dell’Estate, lo tira fuori e gli dice di sapere di quei draghi.',
+        en: 'In Braavos, Sam is at his wits’ end. [[dareon|Dareon]] has left them for the brothels, [[gilly|Gilly]] cannot be consoled, and Maester [[aemon|Aemon]] grows worse every day. Sam has spent nearly all their coin, and they could not board their ship because of Aemon’s health. Feverish, Aemon begs Sam to learn more of a rumour of dragons. That night two bravos stop Sam for wearing a sword, until a girl called Cat of the Canals saves him and tells him of another black brother. At a brothel Dareon tells Sam he is done with the black. Sam punches him and is thrown into the canal, and [[xhondo|Xhondo]], a mate from the Summer Isles, pulls him out and says he knows of these dragons.',
+      },
+    ),
+    inBooks(
+      [47, 261],
+      { it: 'Al largo di Dorne', en: 'Off the coast of Dorne' },
+      {
+        it: 'Al largo di Dorne, sulla nave degli isolani dell’Estate, Sam guida le preghiere per maestro [[aemon|Aemon]], che è morto. La notizia di tre draghi portata da [[xhondo|Xhondo]] aveva ridato forza ad Aemon, ma non abbastanza. Durante il viaggio Aemon aveva detto a Sam che la profezia parla di [[daenerys-targaryen|Daenerys]], che [[melisandre|Melisandre]] ha letto male i segni e che la Cittadella deve mandare un maestro a Daenerys; aveva supplicato Sam di convincere gli arcimaestri. Bevendo rum, [[gilly|Gilly]] dice che [[jon-snow|Jon]] ha mandato via Aemon per salvarlo dai fuochi di Melisandre. Sottocoperta Sam e Gilly fanno l’amore. Sam si sente in colpa e la evita, finché la figlia del capitano non gli dice che non c’è niente di male.',
+        en: 'Off the coast of Dorne, aboard the Summer Islanders’ ship, Sam leads the prayers for Maester [[aemon|Aemon]], who has died. [[xhondo|Xhondo]]’s word of three dragons gave Aemon new strength, but not enough. On the voyage Aemon told Sam that the prophecy speaks of [[daenerys-targaryen|Daenerys]], that [[melisandre|Melisandre]] has misread the signs, and that the Citadel must send Daenerys a maester; he begged Sam to convince the archmaesters. Over rum, [[gilly|Gilly]] says that [[jon-snow|Jon]] sent Aemon away to save him from Melisandre’s fires. Below decks Sam and Gilly make love. Sam feels guilty and avoids her, until the captain’s daughter tells him there is nothing wrong in it.',
+      },
+    ),
+    inBooks(
+      [50, 271],
+      { it: 'Il Mago', en: 'The Mage' },
+      {
+        it: 'La nave arriva a Vecchia Città, sfuggendo lungo la rotta alle navi lunghe degli uomini di ferro, e [[gilly|Gilly]] resta a bordo mentre Sam va alla Cittadella. Mentre aspetta di essere ricevuto dal siniscalco, Sam incontra [[alleras|Alleras]], detto la Sfinge, e gli racconta la sua storia. Alleras dice che solo un arcimaestro gli crederà, e porta Sam da [[marwyn|Marwyn]]. Sam racconta a Marwyn che maestro [[aemon|Aemon]] vedeva in [[daenerys-targaryen|Daenerys]] la persona promessa dalla profezia. Marwyn dice che gli arcimaestri avrebbero potuto uccidere Aemon per questo. Poi Marwyn parte per la Baia degli Schiavisti per raggiungere Daenerys, e raccomanda a Sam di forgiare in fretta la catena e di non parlare di draghi. Un novizio accompagna Sam nelle sue stanze.',
+        en: 'The ship reaches Oldtown, evading the ironborn’s longships on the way, and [[gilly|Gilly]] stays aboard while Sam goes to the Citadel. Kept waiting to see the Seneschal, Sam meets [[alleras|Alleras]], called the Sphinx, and tells him his story. Alleras says that only one archmaester will believe it, and takes Sam to [[marwyn|Marwyn]]. Sam tells Marwyn that Maester [[aemon|Aemon]] believed [[daenerys-targaryen|Daenerys]] to be the one the prophecy promised. Marwyn says the archmaesters might have killed Aemon for that. Then Marwyn leaves for Slaver’s Bay to find Daenerys, telling Sam to forge his chain quickly and say nothing of dragons. A novice shows Sam to his rooms.',
+      },
+    ),
   ],
   'alliser-thorne': [
     inBoth(
@@ -2438,6 +2679,39 @@ export const season1Chronicles = {
       {
         it: 'Mentre i fuochi dei bruti illuminano il nord, Alliser ammette con [[jon-snow|Jon]] che avrebbero dovuto bloccare il cancello, come Jon aveva consigliato. Quando la banda di [[tormund|Tormund]] attacca Castello Nero da sud, Alliser lascia [[janos-slynt|Janos Slynt]] al comando sulla Barriera e scende a combattere. Con un discorso rianima i confratelli e guida la carica nel cortile. Affronta Tormund sulle passerelle, viene ferito gravemente e trascinato al sicuro, mentre continua a dare ordini.',
         en: 'As the wildlings’ fires light up the north, Alliser admits to [[jon-snow|Jon]] that they should have sealed the gate, as Jon advised. When [[tormund|Tormund]]’s band attacks Castle Black from the south, Alliser leaves [[janos-slynt|Janos Slynt]] in command on the Wall and goes down to fight. Alliser rallies the brothers with a speech and leads the charge in the courtyard. He duels Tormund on the catwalks, is badly wounded, and is dragged to safety, still shouting orders.',
+      },
+    ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [42, 223],
+      { it: 'Per un voto', en: 'One vote short' },
+      {
+        it: 'Con la scelta del nuovo Lord Comandante ormai vicina, Alliser è il favorito. [[janos-slynt|Janos Slynt]] propone il suo nome, un altro confratello propone [[denys-mallister|Denys Mallister]] e [[samwell-tarly|Sam]] propone [[jon-snow|Jon Snow]]. Alliser riconosce quello che Jon ha fatto, ma ricorda ai confratelli la simpatia di Jon per i bruti. Al voto Alliser e Jon sono pari, e maestro [[aemon|Aemon]] dà il suo voto a Jon. Alliser perde per quel solo voto, e i confratelli acclamano Jon novecentonovantottesimo Lord Comandante.',
+        en: 'With the choosing of a new Lord Commander at hand, Alliser is the favourite. [[janos-slynt|Janos Slynt]] puts his name forward, another brother names [[denys-mallister|Denys Mallister]], and [[samwell-tarly|Sam]] names [[jon-snow|Jon Snow]]. Alliser acknowledges what Jon has done, but reminds the brothers of Jon’s sympathy for the wildlings. When the votes are cast, Alliser and Jon are tied, and Maester [[aemon|Aemon]] gives his own vote to Jon. Alliser loses by that single vote, and the brothers hail Jon as the 998th Lord Commander.',
+      },
+    ),
+    onScreen(
+      [43, 279],
+      { it: 'Primo Ranger', en: 'First Ranger' },
+      {
+        it: '[[stannis-baratheon|Stannis]] consiglia a [[jon-snow|Jon Snow]] di mandare Alliser a comandare Forte Orientale, ma Jon preferisce tenersi vicini i nemici. Nella sala Alliser si aspetta che Jon lo umili, e resta sorpreso quando Jon loda la sua esperienza e lo nomina Primo Ranger. Quando [[janos-slynt|Janos Slynt]] rifiuta l’ordine di Jon e insulta il Lord Comandante, Jon fa portare fuori Janos. Alliser all’inizio sbarra la strada, poi si fa da parte e lascia che [[eddison-tollett|Edd]] e gli altri afferrino Janos. Alliser guarda con il resto dei Guardiani mentre Jon decapita Janos nel cortile.',
+        en: '[[stannis-baratheon|Stannis]] advises [[jon-snow|Jon Snow]] to send Alliser to command Eastwatch, but Jon would rather keep his enemies close. In the hall Alliser expects Jon to humiliate him, and is surprised when Jon praises his experience and names him First Ranger. When [[janos-slynt|Janos Slynt]] refuses Jon’s order and insults Jon, the Lord Commander has Janos taken outside. Alliser at first blocks the way, then steps aside and lets [[eddison-tollett|Edd]] and the others seize Janos. Alliser watches with the rest of the Watch as Jon beheads Janos in the yard.',
+      },
+    ),
+    onScreen(
+      [49, 330],
+      { it: 'Il cancello', en: 'The gate' },
+      {
+        it: '[[jon-snow|Jon Snow]] e [[tormund|Tormund]] tornano alla Barriera con le poche migliaia di bruti sopravvissuti ad Aspra Dimora. Per un momento di tensione Alliser esita a far passare tanti vecchi nemici, poi dà l’ordine di aprire il cancello di Castello Nero. Migliaia di bruti, tra cui molte donne e bambini e perfino un gigante, entrano nel castello sotto gli sguardi ostili di molti confratelli. Con freddezza Alliser riconosce a Jon un buon cuore, e lo avverte che quel cuore potrebbe finire per farli ammazzare tutti.',
+        en: '[[jon-snow|Jon Snow]] and [[tormund|Tormund]] come back to the Wall with the few thousand wildlings who survived Hardhome. For a tense moment Alliser hesitates to let so many old enemies through, then gives the order to open the gate of Castle Black. Thousands of wildlings, many women and children among them, and even a giant, pass into the castle while many brothers glare at them. Alliser coolly grants Jon a good heart, and warns that it may end up getting them all killed.',
+      },
+    ),
+    onScreen(
+      [50, 341],
+      { it: 'Notte nel cortile', en: 'Night in the yard' },
+      {
+        it: '[[olly|Olly]] dice al Lord Comandante [[jon-snow|Jon Snow]] che un bruto sa dove si trova lo zio di Jon, [[benjen-stark|Benjen]], scomparso da tempo, e Jon corre fuori con Alliser. Invece trova un gruppo di confratelli intorno a un cartello con la scritta traditore. Alliser pugnala Jon per primo. Gli altri si stringono intorno a Jon e lo pugnalano uno dopo l’altro, tra loro [[othell-yarwyck|Othell Yarwyck]] e [[bowen-marsh|Bowen Marsh]], e Olly per ultimo. Alliser e gli ammutinati se ne vanno e lasciano Jon a morire nella neve.',
+        en: '[[olly|Olly]] tells Lord Commander [[jon-snow|Jon Snow]] that a wildling knows where Jon’s long-missing uncle [[benjen-stark|Benjen]] is, and Jon hurries out with Alliser. Instead Jon finds a group of brothers around a placard reading traitor. Alliser stabs Jon first. The others close in and stab Jon one after another, [[othell-yarwyck|Othell Yarwyck]] and [[bowen-marsh|Bowen Marsh]] among them, and Olly last. Alliser and the mutineers walk away and leave Jon to die in the snow.',
       },
     ),
   ],
@@ -2858,6 +3132,31 @@ export const season1Chronicles = {
         en: 'Dareon is taken into the Night’s Watch with [[jon-snow|Jon Snow]] and named to the stewards, like Jon and [[samwell-tarly|Samwell Tarly]]. Bowen Marsh tells him he will be sent to Eastwatch to deal with the merchants there. When Jon rants that it is unfair to make him a steward, Dareon is angry: he says he himself was sent to the Wall unjustly, after a lord’s daughter falsely named it rape when he was found in her bed.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    inBooks(
+      [43, 241],
+      { it: 'Disprezzo per la bruta', en: 'Scorn for the wildling' },
+      {
+        it: 'Dareon parte per Braavos su una nave dei Guardiani della notte con [[samwell-tarly|Sam]], [[gilly|Gilly]], il bambino e maestro [[aemon|Aemon]], per assumere un nuovo incarico come reclutatore dei Guardiani. Durante il viaggio difficile Gilly è inconsolabile, Aemon si indebolisce e Dareon ha solo disprezzo per la ragazza dei bruti. Aemon dice a Sam di guardare bene il bambino, e Sam capisce che è il figlio di [[dalla|Dalla]] e di [[mance-rayder|Mance Rayder]].',
+        en: 'Dareon sails for Braavos aboard a ship of the Night’s Watch with [[samwell-tarly|Sam]], [[gilly|Gilly]], her baby and Maester [[aemon|Aemon]], to take up a new role as a recruiter for the Watch. On the rough voyage Gilly cannot be consoled, Aemon grows weaker, and Dareon has nothing but scorn for the wildling girl. Aemon tells Sam to look closely at the baby, and Sam realizes it is the son of [[dalla|Dalla]] and [[mance-rayder|Mance Rayder]].',
+      },
+    ),
+    inBooks(
+      [42, 252],
+      { it: 'Basta con il nero', en: 'Done with the black' },
+      {
+        it: 'A Braavos Dareon lascia [[samwell-tarly|Sam]], [[gilly|Gilly]] e maestro [[aemon|Aemon]] alla locanda per andare nei bordelli. In una bettola ha sentito una voce che parla di draghi, e Aemon, morente, manda Sam a saperne di più. Sam trova Dareon in un bordello, ma Dareon non vuole più avere niente a che fare con il nero, né con Gilly e Aemon. Sam gli dà un pugno in faccia, e i padroni del bordello gettano Sam nel canale, dove lo salva [[xhondo|Xhondo]], un uomo delle Isole dell’Estate.',
+        en: 'In Braavos, Dareon leaves [[samwell-tarly|Sam]], [[gilly|Gilly]] and Maester [[aemon|Aemon]] at their inn for the brothels. He has heard a rumour of dragons at a winesink, and the dying Aemon sends Sam to learn more. Sam finds Dareon at a brothel, but Dareon wants nothing more to do with the black, or with Gilly and Aemon. Sam punches him in the face, and the brothel’s keepers throw Sam into the canal, where [[xhondo|Xhondo]], a Summer Islander, saves him.',
+      },
+    ),
+    inBooks(
+      [41, 260],
+      { it: 'All’uscita dal bordello', en: 'Leaving the brothel' },
+      {
+        it: 'Una notte, all’inizio della luna nera, Dareon esce dal bordello e incontra [[arya-stark|Arya]], che di giorno vende vongole per Braavos come Cat dei Canali. Arya è furiosa perché il cantore ha abbandonato i voti di confratello in nero. Poi, alla Casa del Bianco e del Nero, Arya racconta al sacerdote le tre cose nuove che ha imparato, e l’ultima è che Dareon è morto: gli hanno tagliato la gola e hanno gettato il corpo nel canale. Quando il sacerdote le chiede chi l’abbia ucciso, Arya risponde che è stata Arya di Casa Stark.',
+        en: 'One night, as the black moon begins, Dareon leaves the brothel and meets [[arya-stark|Arya]], who sells clams in Braavos by day as Cat of the Canals. Arya is angry that the singer has abandoned his vows as a black brother. Then, at the House of Black and White, Arya tells the priest the three new things she has learned, the last that Dareon is dead: his throat was slit and his body dumped in the canal. Asked who killed him, Arya answers that it was Arya of House Stark.',
+      },
+    ),
   ],
   'halder': [
     inBooks(
@@ -2944,6 +3243,23 @@ export const season1Chronicles = {
         en: 'Othell goes with [[jon-snow|Jon Snow]] and [[samwell-tarly|Samwell Tarly]] into the Haunted Forest to witness their vows before a heart tree, and is among the first to congratulate them. His party finds the bodies of [[othor|Othor]] and [[jafer-flowers|Jafer Flowers]] and brings them back to Castle Black. Othell agrees with Sam that the corpses do not smell, though they look weeks dead. Like Jon, he wants them burned at once, but Lord Commander [[jeor-mormont|Jeor Mormont]] wants them examined first.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [45, 325],
+      { it: 'Meno nemici', en: 'Fewer enemies' },
+      {
+        it: 'Othell è nella sala comune quando il Lord Comandante [[jon-snow|Jon Snow]] spiega ai confratelli il suo piano di salvare i bruti e farli passare dai cancelli. Othell è decisamente contrario, anche quando Jon gli dice che migliaia di donne e bambini moriranno se i Guardiani non faranno niente. Othell non si lascia smuovere: sarebbe meglio se morissero, dice, perché i Guardiani della notte avrebbero meno nemici.',
+        en: 'Othell is in the common hall when Lord Commander [[jon-snow|Jon Snow]] tells the brothers of his plan to rescue the wildlings and bring them through the gates. Othell is fiercely against it, even when Jon tells him that thousands of women and children will die if the Watch does nothing. Othell is unmoved: it would be better if they died, he says, because the Night’s Watch would have fewer enemies.',
+      },
+    ),
+    onScreen(
+      [50, 341],
+      { it: 'Di notte nel cortile', en: 'In the yard at night' },
+      {
+        it: 'Othell aiuta a organizzare un ammutinamento contro il Lord Comandante [[jon-snow|Jon Snow]], che secondo molti confratelli ha tradito i Guardiani della notte per i bruti. [[olly|Olly]] attira Jon nel cortile con notizie dello zio di Jon, e Jon trova un cartello con la scritta traditore. [[alliser-thorne|Alliser Thorne]] pugnala Jon per primo e Othell per secondo, poi [[bowen-marsh|Bowen Marsh]] e altri, e Olly per ultimo. Othell e gli altri ammutinati lasciano il loro Lord Comandante a dissanguarsi nella neve.',
+        en: 'Othell helps to organise a mutiny against Lord Commander [[jon-snow|Jon Snow]], who many brothers believe has forsaken the Night’s Watch for the wildlings. [[olly|Olly]] lures Jon into the yard with word of Jon’s uncle, and Jon finds a placard reading traitor. [[alliser-thorne|Alliser Thorne]] stabs Jon first and Othell second, then [[bowen-marsh|Bowen Marsh]] and others, and Olly last. Othell and the other mutineers leave their Lord Commander to bleed out in the snow.',
+      },
+    ),
   ],
   'bowen-marsh': [
     inBooks(
@@ -2963,6 +3279,23 @@ export const season1Chronicles = {
       {
         it: 'Dopo l’assegnazione degli incarichi, Bowen comunica agli attendenti dove serviranno. [[samwell-tarly|Samwell Tarly]] lavorerà nella biblioteca di maestro [[aemon|Aemon]] e con i suoi corvi, perché [[chett|Chett]] è stato spostato ai canili. [[dareon|Dareon]] andrà a Forte Orientale. [[jon-snow|Jon Snow]] sarà l’attendente personale del lord comandante, su richiesta di Mormont. Nel pomeriggio Bowen apre i tre cancelli sotto la Barriera per Jon e Sam e li accompagna fino a un boschetto di alberi-diga, dove i due pronunciano il giuramento. Quando si rialzano, Bowen li dichiara uomini dei Guardiani della notte.',
         en: 'After the new brothers are given their posts, Bowen tells the stewards where they will serve. [[samwell-tarly|Samwell Tarly]] will work in the library and rookery of Maester [[aemon|Aemon]], since [[chett|Chett]] has been moved to the kennels. [[dareon|Dareon]] goes to Eastwatch. [[jon-snow|Jon Snow]] will be the Lord Commander’s own steward, at Mormont’s request. That afternoon Bowen unlocks the three gates under the Wall for Jon and Sam and goes with them to a weirwood grove, where they swear their vows. When they rise, he declares them men of the Night’s Watch.',
+      },
+    ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [45, 325],
+      { it: 'Il Dono vuoto', en: 'The empty Gift' },
+      {
+        it: 'A una riunione dei Guardiani della notte Bowen siede accanto al Lord Comandante [[jon-snow|Jon Snow]], ad [[alliser-thorne|Alliser Thorne]] e a [[othell-yarwyck|Othell Yarwyck]], e si oppone apertamente al piano di Jon di far passare i bruti oltre la Barriera perché si stabiliscano nei Sette Regni. [[samwell-tarly|Sam]] propone il Dono, dove molte terre coltivabili sono abbandonate. Bowen ricorda a Sam che il Dono è abbandonato perché i bruti lo hanno razziato più e più volte, e porta come esempio il villaggio di [[olly|Olly]].',
+        en: 'At a meeting of the Night’s Watch, Bowen sits beside Lord Commander [[jon-snow|Jon Snow]], [[alliser-thorne|Alliser Thorne]] and [[othell-yarwyck|Othell Yarwyck]], and openly opposes Jon’s plan to let the wildlings through the Wall to settle in the Seven Kingdoms. [[samwell-tarly|Sam]] suggests the Gift, where much of the farmland lies deserted. Bowen reminds Sam that the Gift is deserted because the wildlings raided it again and again, and gives [[olly|Olly]]’s village as an example.',
+      },
+    ),
+    onScreen(
+      [50, 341],
+      { it: 'Una trappola nel cortile', en: 'A trap in the yard' },
+      {
+        it: 'Bowen aiuta a organizzare un ammutinamento contro il Lord Comandante [[jon-snow|Jon Snow]], che secondo molti confratelli ha tradito i Guardiani della notte per i bruti. [[olly|Olly]] attira Jon nel cortile con notizie dello zio di Jon, e gli ammutinati lo chiudono in un angolo. [[alliser-thorne|Alliser Thorne]] pugnala Jon per primo e [[othell-yarwyck|Othell Yarwyck]] per secondo; Bowen è il terzo, con un’aria quasi pentita. Seguono altri confratelli, e Olly per ultimo. Bowen e gli ammutinati lasciano Jon in fin di vita.',
+        en: 'Bowen helps to organise a mutiny against Lord Commander [[jon-snow|Jon Snow]], who many brothers believe has forsaken the Night’s Watch for the wildlings. [[olly|Olly]] lures Jon into the yard with word of Jon’s uncle, and the mutineers trap him in a corner. [[alliser-thorne|Alliser Thorne]] stabs Jon first and [[othell-yarwyck|Othell Yarwyck]] second; Bowen is the third, looking somewhat remorseful. More brothers follow, and Olly last. Bowen and the mutineers leave Jon for dead.',
       },
     ),
   ],
@@ -6916,6 +7249,23 @@ export const season1Chronicles = {
       {
         it: 'Janos Slynt è arrivato alla Barriera e ha trovato un amico in [[alliser-thorne|Alliser Thorne]]. Alcuni uomini del Forte Orientale trascinano [[jon-snow|Jon]] davanti a loro due, che accusano Jon di essere un voltagabbana e uno spergiuro e usano il prigioniero [[lord-of-bones|Lord delle Ossa]] a sostegno dell’accusa. Maestro [[aemon|Aemon]] non riesce a smuovere Janos. Janos, un tempo comandante della Guardia cittadina di Approdo del Re, si gode l’occasione di punire un figlio di [[eddard-stark|Ned Stark]], e fa gettare Jon in una cella di ghiaccio.',
         en: 'Janos Slynt has come to the Wall and found a friend in [[alliser-thorne|Alliser Thorne]]. Men from Eastwatch drag [[jon-snow|Jon]] before the two of them, and they accuse Jon of being a turncloak and an oathbreaker, using the captive [[lord-of-bones|Lord of Bones]] to back the charge. Maester [[aemon|Aemon]] cannot sway Janos. Janos, once commander of the City Watch of King’s Landing, relishes the chance to punish a son of [[eddard-stark|Ned Stark]], and has Jon thrown into an ice cell.',
+      },
+    ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [42, 223],
+      { it: 'Un discorso per Alliser', en: 'A speech for Alliser' },
+      {
+        it: 'Alla scelta del novecentonovantottesimo Lord Comandante, Janos sostiene [[alliser-thorne|Alliser Thorne]] e parla in suo favore. Quando [[samwell-tarly|Sam]] si alza per parlare a favore di [[jon-snow|Jon Snow]], Janos lo prende in giro per [[gilly|Gilly]]. Sam risponde raccontando come Janos si sia nascosto con Gilly e il bambino durante l’attacco dei bruti, e tutta la sala ride di Janos, che dice che è una menzogna. Alliser e Jon sono pari finché maestro [[aemon|Aemon]] non vota per Jon, e Jon vince.',
+        en: 'At the choosing of the 998th Lord Commander, Janos backs [[alliser-thorne|Alliser Thorne]] and speaks for him. When [[samwell-tarly|Sam]] stands up to speak for [[jon-snow|Jon Snow]], Janos mocks Sam over [[gilly|Gilly]]. Sam answers by telling how Janos cowered with Gilly and her baby during the wildlings’ attack, and the whole hall laughs at Janos, who calls it a lie. The vote between Alliser and Jon is tied until Maester [[aemon|Aemon]] votes for Jon, and Jon wins.',
+      },
+    ),
+    onScreen(
+      [43, 279],
+      { it: 'Guardia Grigia', en: 'Greyguard' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] affida a Janos il compito di restaurare e presidiare Guardia Grigia, un castello in rovina sulla Barriera. Janos rifiuta tre volte, e quando Jon lo avverte che sta disobbedendo a un ordine diretto, lo insulta davanti ai confratelli. Jon chiede a [[olly|Olly]] di portargli la spada. [[eddison-tollett|Edd]] e altri confratelli afferrano Janos, che si vanta dei suoi amici potenti a corte, e lo trascinano nel cortile. Lì Janos crolla, piange e implora pietà, dicendo di aver sempre avuto paura. Jon decapita Janos con un solo colpo di Lungo Artiglio.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] gives Janos the task of restoring and manning Greyguard, a ruined castle on the Wall. Janos refuses three times, and when Jon warns that Janos is disobeying a direct order, Janos insults Jon in front of the brothers. Jon calls for [[olly|Olly]] to bring his sword. [[eddison-tollett|Edd]] and other brothers seize Janos, who boasts of his powerful friends at court, and drag him into the yard. There Janos breaks down, cries and begs for mercy, saying he has always been afraid. Jon beheads Janos with a single stroke of Longclaw.',
       },
     ),
   ],

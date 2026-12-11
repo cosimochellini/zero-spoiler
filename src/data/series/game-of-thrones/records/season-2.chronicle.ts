@@ -567,6 +567,50 @@ export const season2Chronicles = {
         en: 'Stannis’s knights fall on the wildling host from the east and the north, and [[mance-rayder|Mance]] is captured. At Castle Black, [[melisandre|Melisandre]] brings [[jon-snow|Jon]] before Stannis. Stannis does not believe Jon a traitor, for he knew both [[janos-slynt|Janos Slynt]] and [[eddard-stark|Ned Stark]]. Stannis offers to legitimize Jon and make him Lord of Winterfell, if Jon will take the Lord of Light as his god and burn the godswood of Winterfell. Stannis means to settle the wildlings in the Gift and to marry Jon to [[val|Val]]. Jon asks for time.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [41, 282],
+      { it: 'Piegare il ginocchio', en: 'Bend the knee' },
+      {
+        it: 'In cima alla Barriera Stannis dice a [[jon-snow|Jon]] che vuole riprendersi il Nord da [[roose-bolton|Roose Bolton]] e che gli serve un esercito: vuole che il popolo libero combatta per lui. Jon deve convincere [[mance-rayder|Mance Rayder]] a piegare il ginocchio, e in cambio Stannis libererà i bruti e darà loro terre a Westeros. Mance rifiuta e viene condannato al rogo. La notte dell’esecuzione Mance si presenta davanti a Stannis; non può piegare il ginocchio, ma augura a Stannis buona fortuna nelle guerre che verranno. [[melisandre|Melisandre]] accende la pira, e Jon mette fine alle sofferenze di Mance con una freccia.',
+        en: 'On top of the Wall, Stannis tells [[jon-snow|Jon]] that he means to take the North back from [[roose-bolton|Roose Bolton]] and needs an army: he wants the free folk to fight for him. Jon must persuade [[mance-rayder|Mance Rayder]] to bend the knee, and in exchange Stannis will free the wildlings and give them land in Westeros. Mance refuses, and is sentenced to burn. On the night of the execution Mance stands before Stannis; he cannot bend the knee, but he wishes Stannis luck in the wars to come. [[melisandre|Melisandre]] lights the pyre, and Jon ends Mance’s suffering with an arrow.',
+      },
+    ),
+    onScreen(
+      [42, 223],
+      { it: 'Un’offerta a Jon', en: 'An offer to Jon' },
+      {
+        it: 'Stannis mostra a [[jon-snow|Jon]] la risposta che ha ricevuto dalla signora dell’Isola dell’Orso, una bambina di dieci anni: Casa Mormont non riconosce altro re che il Re del Nord, e il suo nome è Stark. Jon dice a Stannis che gli uomini del Nord, come i bruti, seguiranno solo uno dei loro. Vedendo che è vero, Stannis fa a Jon un’offerta: se Jon lascerà i Guardiani della notte, Stannis userà la sua autorità di re per legittimarlo come Jon Stark, lord di Grande Inverno, perché Jon raduni il Nord per Stannis e combatta i Bolton, i Frey e i Lannister.',
+        en: 'Stannis shows [[jon-snow|Jon]] the answer he has had from the ten-year-old lady of Bear Island: House Mormont knows no king but the King in the North, whose name is Stark. Jon tells Stannis that the northerners, like the wildlings, will follow only one of their own. Seeing that this is true, Stannis makes Jon an offer: if Jon leaves the Night’s Watch, Stannis will use his authority as king to legitimize him as Jon Stark, Lord of Winterfell, so that Jon can rally the North to Stannis and fight the Boltons, the Freys and the Lannisters.',
+      },
+    ),
+    onScreen(
+      [43, 279],
+      {
+        it: 'Un cenno dall’altra parte del cortile',
+        en: 'A nod across the yard',
+      },
+      {
+        it: 'Stannis insiste perché il nuovo Lord Comandante, [[jon-snow|Jon Snow]], accetti la sua offerta, e Jon rifiuta: il suo posto è con i Guardiani della notte, che non si schierano nelle faccende del regno. Jon chiede quando Stannis partirà, perché Castello Nero non può sfamare tutti; presto, dice Stannis, per affrontare i Bolton a Grande Inverno prima che la neve blocchi il suo esercito alla Barriera. Lascia a Jon i prigionieri bruti e gli suggerisce di affidare Forte Orientale ad [[alliser-thorne|Alliser Thorne]]. Più tardi, dall’altra parte del cortile, Stannis guarda Jon decapitare [[janos-slynt|Janos Slynt]] per aver rifiutato un ordine, e annuisce in segno di approvazione.',
+        en: 'Stannis presses the new Lord Commander, [[jon-snow|Jon Snow]], to accept his offer, and Jon declines: his place is with the Night’s Watch, which takes no side in the affairs of the realm. Jon asks when Stannis will leave, since Castle Black cannot feed everyone; soon, Stannis says, to face the Boltons at Winterfell before the snows trap his army at the Wall. He leaves the wildling prisoners to Jon, and suggests making [[alliser-thorne|Alliser Thorne]] commander of Eastwatch. Later, from across the yard, Stannis watches Jon behead [[janos-slynt|Janos Slynt]] for refusing an order, and nods his approval.',
+      },
+    ),
+    onScreen(
+      [44, 279],
+      { it: 'Una bambola da Dorne', en: 'A doll from Dorne' },
+      {
+        it: 'Stannis e [[selyse-baratheon|Selyse]] guardano [[jon-snow|Jon Snow]] addestrare le reclute, insieme alla figlia [[shireen-baratheon|Shireen]]. Selyse teme che Stannis vorrebbe Jon come figlio, perché lei gli ha dato solo bambini nati morti; Stannis dice che non è colpa sua. [[melisandre|Melisandre]] chiede se la lascerà indietro per la battaglia di Grande Inverno, come fece alle Acque Nere, e Stannis promette di no. Più tardi Shireen gli chiede se si vergogna di lei. Stannis le racconta come una bambola portata da un mercante dorniano le abbia trasmesso il morbo grigio, e come lui si sia rifiutato di mandarla dagli uomini di pietra a Valyria e abbia chiamato tutti i guaritori che poteva. Shireen lo abbraccia.',
+        en: 'Stannis and [[selyse-baratheon|Selyse]] watch [[jon-snow|Jon Snow]] train recruits, with their daughter [[shireen-baratheon|Shireen]]. Selyse fears that Stannis wishes Jon were his son, because she gave him only stillbirths; Stannis says it was not her fault. [[melisandre|Melisandre]] asks whether he will leave her behind for the battle for Winterfell, as he did at the Blackwater, and Stannis promises that he will not. Later Shireen asks him if he is ashamed of her. Stannis tells her how a doll from a Dornish trader gave her greyscale, and how he refused to send her to the Stone Men in Valyria and called in every healer he could. Shireen hugs him.',
+      },
+    ),
+    onScreen(
+      [45, 314],
+      { it: 'L’ordine di marcia', en: 'Orders to march' },
+      {
+        it: 'In biblioteca Stannis trova [[samwell-tarly|Sam]] con [[gilly|Gilly]]. Ricorda come il padre di Sam sconfisse [[robert-baratheon|Robert]] ad Ashford e chiede a Sam come abbia ucciso un Estraneo; con il vetro di drago, risponde Sam. A Roccia del Drago ce n’è in abbondanza, riflette Stannis, e dice a Sam di continuare le ricerche. Più tardi dice a [[davos-seaworth|Davos]] che il mattino dopo marceranno su Grande Inverno. Davos propone di aspettare [[jon-snow|Jon]] e i bruti, ma Stannis non vuole dare tempo ai Bolton, e porterà con sé [[selyse-baratheon|Selyse]] e [[shireen-baratheon|Shireen]], che alla Barriera, tra i criminali, non sono al sicuro. Il mattino dopo Stannis guida fuori l’esercito con [[melisandre|Melisandre]].',
+        en: 'In the library Stannis finds [[samwell-tarly|Sam]] with [[gilly|Gilly]]. He recalls how Sam’s father defeated [[robert-baratheon|Robert]] at Ashford and asks how Sam killed a White Walker; with dragonglass, Sam says. There is plenty of it on Dragonstone, Stannis muses, and he tells Sam to keep researching. Later he tells [[davos-seaworth|Davos]] that they will march on Winterfell the next morning. Davos suggests waiting for [[jon-snow|Jon]] and the wildlings, but Stannis will not give the Boltons time, and he will take [[selyse-baratheon|Selyse]] and [[shireen-baratheon|Shireen]], who are not safe among the criminals of the Wall. The next morning Stannis leads his army out with [[melisandre|Melisandre]].',
+      },
+    ),
   ],
   'melisandre': [
     inBooks(
@@ -714,6 +758,47 @@ export const season2Chronicles = {
       {
         it: 'Quando [[davos-seaworth|Davos]] annuncia a [[stannis-baratheon|Stannis]] che [[joffrey-baratheon|Joffrey]] è morto, Melisandre dice che sarà incoronato [[tommen-baratheon|Tommen]] e chiede di nuovo a Stannis [[edric-storm|Edric Storm]]. Stannis la avverte che, se si sbaglia, pagherà con la vita. Melisandre è certa che Stannis sia l’eroe di una profezia vecchia di cinquemila anni, ma Edric è partito, e dal volto di Melisandre Davos capisce che le fiamme non lo avevano previsto. A Castello Nero Melisandre va a prendere [[jon-snow|Jon]] nel cortile d’addestramento e lo porta da Stannis, che parla della guerra che Melisandre ha visto nelle fiamme.',
         en: 'When [[davos-seaworth|Davos]] tells [[stannis-baratheon|Stannis]] that [[joffrey-baratheon|Joffrey]] is dead, Melisandre says that [[tommen-baratheon|Tommen]] will be named king, and asks Stannis again for [[edric-storm|Edric Storm]]. Stannis warns that she will pay with her life if she is wrong. Melisandre is sure that Stannis is the hero of a prophecy five thousand years old, but Edric is gone, and her face shows Davos that her flames did not foresee it. At Castle Black, Melisandre fetches [[jon-snow|Jon]] from the training yard and brings him before Stannis, who speaks of the war Melisandre has seen in her flames.',
+      },
+    ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [41, 282],
+      { it: 'La pira nel cortile', en: 'The pyre in the yard' },
+      {
+        it: '[[stannis-baratheon|Stannis]] manda Melisandre a chiamare [[jon-snow|Jon Snow]] nel cortile di Castello Nero, e mentre salgono in cima alla Barriera la presenza e le domande di Melisandre mettono Jon a disagio. Stannis vuole che i bruti combattano per lui, ma [[mance-rayder|Mance Rayder]] non piega il ginocchio e viene condannato al rogo. La notte dell’esecuzione Melisandre accende la pira, accusa Mance di essere un re della menzogna e proclama Stannis unico vero re. Mance comincia a bruciare, ma quando inizia a urlare una freccia scoccata da Jon gli trafigge il petto, e Mance muore prima di sentire il peggio delle fiamme.',
+        en: '[[stannis-baratheon|Stannis]] sends Melisandre to fetch [[jon-snow|Jon Snow]] from the yard of Castle Black, and on the ride to the top of the Wall her presence and her questions unsettle Jon. Stannis wants the wildlings to fight for him, but [[mance-rayder|Mance Rayder]] will not bend the knee, and is sentenced to burn. On the night of the execution Melisandre lights the pyre, denouncing Mance as a king of lies and proclaiming Stannis the one true king. Mance begins to burn, but as he starts to scream an arrow shot by Jon pierces his chest, and Mance dies before he feels the worst of the flames.',
+      },
+    ),
+    onScreen(
+      [44, 279],
+      { it: 'La vita o la morte', en: 'Life or death' },
+      {
+        it: 'Nel cortile Melisandre si schiera con [[stannis-baratheon|Stannis]] contro [[selyse-baratheon|Selyse]]: al Signore della Luce non importa del morbo grigio di [[shireen-baratheon|Shireen]], e Shireen ha il sangue del padre. Uscita Selyse, Melisandre chiede a Stannis se la lascerà indietro come alle Acque Nere; stavolta, dice Stannis, verrà con lui. Poi Melisandre va da [[jon-snow|Jon Snow]] e gli chiede di aiutare Stannis a prendere Grande Inverno, un castello che Jon conosce bene. Chiedendogli se stia dalla parte della vita o della morte, si slaccia la veste, ma Jon rifiuta: ha i suoi voti, e ama ancora [[ygritte|Ygritte]]. Melisandre se ne va dicendo a Jon quello che gli diceva sempre Ygritte: che non sa niente.',
+        en: 'In the yard, Melisandre takes [[stannis-baratheon|Stannis]]’s side against [[selyse-baratheon|Selyse]]: the Lord of Light does not care about [[shireen-baratheon|Shireen]]’s greyscale, and Shireen has her father’s blood. Once Selyse leaves, Melisandre asks Stannis whether he will leave her behind as at the Blackwater; this time, he says, she will come. Then she goes to [[jon-snow|Jon Snow]] and asks him to help Stannis take Winterfell, a castle Jon knows well. Asking whether he is on the side of life or of death, she undoes her dress, but Jon refuses: he has his vows, and he still loves [[ygritte|Ygritte]]. Melisandre leaves, telling Jon what Ygritte always told him, that he knows nothing.',
+      },
+    ),
+    onScreen(
+      [47, 314],
+      { it: 'Sangue di re', en: 'King’s blood' },
+      {
+        it: 'L’esercito di [[stannis-baratheon|Stannis]] è bloccato nell’accampamento da una tempesta di neve sulla strada per Grande Inverno. Stannis chiede a Melisandre se sia sicura della vittoria. Lei gli ricorda che l’ha vista anche lui nelle fiamme, ma Stannis non è più sicuro di ciò che ha visto. Melisandre gli assicura che le sue visioni si avvereranno, ma dice che per garantire la vittoria serve un sacrificio di sangue di re, e intende la figlia di Stannis, [[shireen-baratheon|Shireen]]. Stannis va su tutte le furie e ordina a Melisandre di andarsene.',
+        en: 'The army of [[stannis-baratheon|Stannis]] is held in camp by a snowstorm on the road to Winterfell. Stannis asks Melisandre whether she is sure of their victory. She reminds him that he too saw it in the flames, but Stannis is no longer sure of what he saw. Melisandre assures him that her visions will come true, but says that a sacrifice of king’s blood must be made to ensure the victory, meaning Stannis’s daughter [[shireen-baratheon|Shireen]]. Stannis is infuriated by the suggestion and orders Melisandre to leave.',
+      },
+    ),
+    onScreen(
+      [49, 344],
+      { it: 'La pira nell’accampamento', en: 'The pyre in the camp' },
+      {
+        it: 'Melisandre sta fissando le fiamme del suo braciere quando gli uomini di [[ramsay-snow|Ramsay]] danno fuoco all’accampamento di [[stannis-baratheon|Stannis]]. Più tardi i soldati si radunano intorno a una pira con un palo, e Melisandre aspetta davanti. Alcuni soldati trascinano [[shireen-baratheon|Shireen]] al palo e ve la legano, e Melisandre le dice che presto sarà tutto finito. Stannis e [[selyse-baratheon|Selyse]] guardano. Melisandre offre la vita della bambina al Signore della Luce, perché faccia cessare la bufera, e accende la pira. Selyse crolla e si slancia in avanti, ma i soldati la trattengono, e Shireen muore bruciata.',
+        en: 'Melisandre is gazing into the flames of her brazier when [[ramsay-snow|Ramsay]]’s men set the camp of [[stannis-baratheon|Stannis]] on fire. Later the soldiers gather around a pyre with a stake, and Melisandre waits before it. Soldiers drag [[shireen-baratheon|Shireen]] to the stake and tie her to it, and Melisandre tells her it will soon be over. Stannis and [[selyse-baratheon|Selyse]] watch. Melisandre offers the girl’s life to the Lord of Light, so that he will lift the blizzard, and sets the pyre alight. Selyse breaks down and rushes forward, but soldiers hold her back, and Shireen burns to death.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Fuga verso la Barriera', en: 'Flight to the Wall' },
+      {
+        it: 'Quando la neve comincia a sciogliersi, Melisandre esulta. Poi [[stannis-baratheon|Stannis]] scopre che quasi metà dei suoi uomini ha disertato e che [[selyse-baratheon|Selyse]] si è impiccata, e il suo comandante gli riferisce che Melisandre è fuggita. Melisandre torna a cavallo a Castello Nero, dove [[jon-snow|Jon Snow]] e [[davos-seaworth|Davos]] la vedono arrivare muta e abbattuta. Davos le chiede notizie e domanda di [[shireen-baratheon|Shireen]], ma Melisandre non dice niente, e dopo aver visto il vuoto nei suoi occhi Davos la lascia andare.',
+        en: 'As the snow begins to melt, Melisandre is elated. Then [[stannis-baratheon|Stannis]] learns that nearly half his men have deserted, and that [[selyse-baratheon|Selyse]] has hanged herself, and his general reports that Melisandre has fled. She rides back to Castle Black, where [[jon-snow|Jon Snow]] and [[davos-seaworth|Davos]] see her arrive speechless and despondent. Davos presses her for news and asks after [[shireen-baratheon|Shireen]], but Melisandre says nothing, and after seeing the empty look in her eyes Davos lets her go.',
       },
     ),
   ],
@@ -881,6 +966,47 @@ export const season2Chronicles = {
         en: 'Before [[stannis-baratheon|Stannis]], Davos asks [[melisandre|Melisandre]] why she needs [[edric-storm|Edric Storm]]’s life to wake a stone dragon, and points out that the kings her leeches cursed died by other hands. Maester Pylos, who is teaching Davos to read, shows him a letter from the Wall, warning that the wildlings may take it; Stannis has never seen it. As the King’s Hand, Davos sends Edric away on one of [[salladhor-saan|Salladhor]]’s ships. Then Davos tells Stannis that [[joffrey-baratheon|Joffrey]] is dead and that Edric has been sent away. When Stannis draws his sword on Davos, Davos begins to read out the letter.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [43, 279],
+      { it: 'Un verso del giuramento', en: 'A line of the oath' },
+      {
+        it: 'Mentre si prepara ad andarsene con [[stannis-baratheon|Stannis]], che non è riuscito a convincere il nuovo Lord Comandante, Davos chiede a [[jon-snow|Jon Snow]] di riflettere su un verso vicino alla fine del giuramento dei Guardiani della notte: che i Guardiani sono lo scudo che protegge i regni degli uomini. Davos fa recitare il giuramento a [[olly|Olly]], l’attendente di Jon, e lo ferma a quel verso, che potrebbe voler dire qualcosa di più che difendere i Sette Regni da ciò che c’è oltre la Barriera. Poi assicura a Jon che Stannis gli dà consigli perché il re ha preso Jon in simpatia.',
+        en: 'Getting ready to leave with [[stannis-baratheon|Stannis]], who has failed to win over the new Lord Commander, Davos asks [[jon-snow|Jon Snow]] to think about a line near the end of the Night’s Watch oath: that the Watch is the shield that guards the realms of men. Davos has [[olly|Olly]], Jon’s steward, recite the oath and stops him at that line, which may mean more than guarding the Seven Kingdoms from what lies beyond the Wall. He also assures Jon that Stannis gives him advice because the king has taken a liking to him.',
+      },
+    ),
+    onScreen(
+      [45, 314],
+      { it: 'Senza aspettare', en: 'No waiting' },
+      {
+        it: '[[stannis-baratheon|Stannis]] dice a Davos che il mattino dopo marceranno su Grande Inverno. Davos propone di aspettare che [[jon-snow|Jon Snow]] torni con i bruti, ma Stannis rifiuta, perché ogni ritardo favorisce i Bolton. Stannis vuole anche portare con sé [[selyse-baratheon|Selyse]] e [[shireen-baratheon|Shireen]], perché non crede che alla Barriera, circondate da criminali, sarebbero al sicuro. Il mattino dopo l’esercito parte da Castello Nero verso Grande Inverno, con Stannis e [[melisandre|Melisandre]] alla testa.',
+        en: '[[stannis-baratheon|Stannis]] tells Davos that they will march on Winterfell the next morning. Davos suggests waiting until [[jon-snow|Jon Snow]] comes back with the wildlings, but Stannis refuses, because any delay helps the Boltons. Stannis also means to take [[selyse-baratheon|Selyse]] and [[shireen-baratheon|Shireen]] with them, since he does not think they will be safe at the Wall, surrounded by criminals. The next morning the army sets out from Castle Black for Winterfell, with Stannis and [[melisandre|Melisandre]] at its head.',
+      },
+    ),
+    onScreen(
+      [47, 314],
+      { it: 'Bloccati dalla neve', en: 'Snowbound' },
+      {
+        it: 'L’esercito di [[stannis-baratheon|Stannis]] si accampa in una violenta tempesta di neve sulla strada per Grande Inverno. Davos dice a Stannis che nella notte sono morti quaranta cavalli e che altri moriranno prima del tramonto, e che una compagnia di mercenari è fuggita col buio. Con così poco cibo, dice Davos, dovrebbero tornare a Castello Nero e aspettare che il tempo migliori. Stannis rifiuta: non vuole essere ricordato come il re che fuggì, e a Castello Nero l’inverno potrebbe bloccarli per anni mentre i Bolton si rafforzano. Non vedendo modo di fargli cambiare idea, Davos se ne va.',
+        en: '[[stannis-baratheon|Stannis]]’s army makes camp in a violent snowstorm on the road to Winterfell. Davos tells Stannis that forty horses died in the night and more will die by sunset, and that a company of sellswords has fled in the dark. With too little food, Davos says, they should go back to Castle Black and wait out the weather. Stannis refuses: he will not be known as the king who ran, and at Castle Black winter could trap them for years while the Boltons grow stronger. Seeing no way to change Stannis’s mind, Davos leaves.',
+      },
+    ),
+    onScreen(
+      [49, 344],
+      { it: 'Un cervo intagliato', en: 'A carved stag' },
+      {
+        it: 'Nella notte [[ramsay-snow|Ramsay]] e venti uomini fanno irruzione nell’accampamento di [[stannis-baratheon|Stannis]] e bruciano gran parte delle provviste e delle macchine d’assedio; muoiono centinaia di cavalli. Davos dice a Stannis che non hanno cibo a sufficienza né per tornare a Castello Nero né per arrivare a Grande Inverno. Stannis ordina a Davos di tornare a Castello Nero a chiedere provviste a [[jon-snow|Jon Snow]], e non vuole mandare un messaggero al suo posto. Prima di partire Davos va da [[shireen-baratheon|Shireen]] e le regala un cervo di legno che ha intagliato. Le dice che insegnandogli a leggere lei lo ha aiutato a fare ciò che suo figlio [[matthos-seaworth|Matthos]], morto in guerra, aveva sempre voluto.',
+        en: 'In the night [[ramsay-snow|Ramsay]] and twenty men raid [[stannis-baratheon|Stannis]]’s camp and burn much of the food and the siege engines; hundreds of horses die. Davos tells Stannis they have food enough neither to go back to Castle Black nor to reach Winterfell. Stannis orders Davos back to Castle Black to ask [[jon-snow|Jon Snow]] for supplies, and will not send a messenger instead. Before leaving, Davos visits [[shireen-baratheon|Shireen]] and gives her a wooden stag he has carved. He tells her that by teaching him to read she helped him do what his son [[matthos-seaworth|Matthos]], who died in the war, always wanted.',
+      },
+    ),
+    onScreen(
+      [50, 341],
+      { it: 'Di ritorno a Castello Nero', en: 'Back at Castle Black' },
+      {
+        it: 'Rimandato a Castello Nero da [[stannis-baratheon|Stannis]], Davos insiste perché [[jon-snow|Jon Snow]] chieda ai bruti di combattere per Stannis. Jon rifiuta: i bruti non si schiererebbero con Stannis, e non è la loro guerra. Poi entrambi restano sconvolti nel vedere [[melisandre|Melisandre]] tornare alla Barriera, muta e abbattuta. Davos le chiede notizie e domanda di [[shireen-baratheon|Shireen]], ma Melisandre non dice niente. Dopo aver visto il vuoto nei suoi occhi, Davos la lascia andare.',
+        en: 'Sent back to Castle Black by [[stannis-baratheon|Stannis]], Davos urges [[jon-snow|Jon Snow]] to ask the wildlings to fight for Stannis. Jon refuses: the wildlings would not side with Stannis, and it is not their fight. Then both are shocked to see [[melisandre|Melisandre]] ride back to the Wall, speechless and despondent. Davos presses her for news and asks after [[shireen-baratheon|Shireen]], but Melisandre says nothing. After seeing the empty look in her eyes, Davos lets her go.',
+      },
+    ),
   ],
   'cressen': [
     onScreen(
@@ -996,6 +1122,39 @@ export const season2Chronicles = {
         en: 'Selyse is praying over a fire to the Lord of Light when her husband [[stannis-baratheon|Stannis]] visits her for the first time since the Blackwater. She tells him not to despair: he will be victorious. He begins to confess that he broke his vows, but she already knows: [[melisandre|Melisandre]] told her, and nothing done in the Lord of Light’s service can be a sin. She wept for joy, because Melisandre gave him the son she never could. Then she weeps over her three stillborn sons, kept in glass jars, and says she has given him nothing. When Stannis wants to see their daughter, [[shireen-baratheon|Shireen]], too, Selyse calls her a distraction, but gives way: it is not her place to question her king.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [42, 223],
+      { it: 'Una bruta in biblioteca', en: 'A wildling in the library' },
+      {
+        it: 'Selyse trova la figlia [[shireen-baratheon|Shireen]] che insegna a leggere a [[gilly|Gilly]] nella biblioteca di Castello Nero, sotto gli occhi di [[samwell-tarly|Sam]]. Le interrompe e manda via Sam e Gilly. Poi Selyse fa la predica a Shireen sui pericoli di frequentare i bruti: [[stannis-baratheon|Stannis]] ha sconfitto il popolo di Gilly, e i bruti potrebbero usare Gilly per colpire Stannis attraverso Shireen. Shireen dubita che le cose andranno così, e Selyse la rimprovera di essere ingenua nonostante tutti i suoi libri.',
+        en: 'Selyse finds her daughter [[shireen-baratheon|Shireen]] teaching [[gilly|Gilly]] to read in the library of Castle Black, with [[samwell-tarly|Sam]] looking on. She interrupts them and dismisses Sam and Gilly. Then Selyse lectures Shireen on the danger of spending time with any wildling: [[stannis-baratheon|Stannis]] has conquered Gilly’s people, and they could use Gilly to harm Stannis through Shireen. Shireen doubts that things will go that way, and Selyse scolds her for being naive despite all her books.',
+      },
+    ),
+    onScreen(
+      [44, 279],
+      { it: 'Davanti al cortile', en: 'Watching the yard' },
+      {
+        it: 'Selyse guarda [[jon-snow|Jon Snow]] addestrare le reclute nel cortile di Castello Nero insieme a [[stannis-baratheon|Stannis]] e alla figlia [[shireen-baratheon|Shireen]]. Selyse teme che Stannis vorrebbe Jon come figlio, perché lei gli ha dato solo bambini nati morti e debolezza. Stannis le dice che non è colpa sua. [[melisandre|Melisandre]] li raggiunge e si schiera con Stannis: al Signore della Luce non importa del morbo grigio di Shireen, dice, e Shireen ha comunque il sangue del padre. Poi Selyse se ne va.',
+        en: 'Selyse watches [[jon-snow|Jon Snow]] train recruits in the yard of Castle Black with [[stannis-baratheon|Stannis]] and their daughter [[shireen-baratheon|Shireen]]. Selyse fears that Stannis wishes Jon were his son, because she gave him only stillbirths and weakness. Stannis tells her it was not her fault. [[melisandre|Melisandre]] joins them and takes Stannis’s side: the Lord of Light does not care about Shireen’s greyscale, she says, and Shireen still has her father’s blood. Then Selyse leaves them.',
+      },
+    ),
+    onScreen(
+      [49, 344],
+      { it: 'Davanti alla pira', en: 'At the pyre' },
+      {
+        it: 'Nell’accampamento sulla strada per Grande Inverno i soldati si radunano intorno a una pira dove aspetta [[melisandre|Melisandre]], e Selyse e [[stannis-baratheon|Stannis]] sono tra la folla mentre la figlia [[shireen-baratheon|Shireen]] viene legata al palo. Shireen li implora di aiutarla, e Selyse ripete a se stessa che il sacrificio è ciò che vuole il Signore della Luce. Melisandre accende la pira. Mentre Shireen continua a chiamare la madre, Selyse all’improvviso crolla, si slancia in avanti e supplica di fermarsi. I soldati la trattengono, e Selyse cade a terra in lacrime mentre Shireen brucia.',
+        en: 'In the camp on the road to Winterfell, the soldiers gather around a pyre where [[melisandre|Melisandre]] waits, and Selyse and [[stannis-baratheon|Stannis]] stand in the crowd as their daughter [[shireen-baratheon|Shireen]] is tied to the stake. Shireen begs them for help, and Selyse tells herself that the sacrifice is what the Lord of Light wants. Melisandre sets the pyre alight. As Shireen keeps crying out for her mother, Selyse suddenly breaks, rushes forward and begs that they stop. Soldiers restrain her, and Selyse sinks to the ground sobbing as Shireen burns.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Il dolore', en: 'Grief' },
+      {
+        it: 'Dopo il rogo di [[shireen-baratheon|Shireen]] la neve comincia a sciogliersi, e [[melisandre|Melisandre]] esulta. Ancora in lutto, [[stannis-baratheon|Stannis]] si prepara a marciare su Grande Inverno, ma quasi metà dei suoi uomini ha disertato, e i mercenari se ne sono andati con tutti i cavalli. Poi un soldato porta altre notizie: Selyse si è impiccata per il dolore della morte della figlia. Stannis va a vedere il corpo di Selyse, e mentre lo guarda il suo comandante gli riferisce che Melisandre è fuggita.',
+        en: 'After [[shireen-baratheon|Shireen]]’s burning, the snow begins to melt, and [[melisandre|Melisandre]] is elated. Still grieving, [[stannis-baratheon|Stannis]] prepares to march on Winterfell, but nearly half his men have deserted, the sellswords with all their horses. Then a soldier brings more news: Selyse has hanged herself out of grief for her daughter. Stannis goes to see Selyse’s body, and while he looks at it his general reports that Melisandre has fled.',
+      },
+    ),
   ],
   'shireen-baratheon': [
     inBooks(
@@ -1020,6 +1179,31 @@ export const season2Chronicles = {
       {
         it: 'Nel giardino del castello di Roccia del Drago, Shireen gioca a mostri e fanciulle con il suo giullare e con un ragazzo che ha l’aspetto del defunto re Robert. [[davos-seaworth|Davos]], tornato dopo le Acque Nere, li vede mentre aspetta di essere ricevuto dal padre di lei. Il ragazzo chiama zio [[stannis-baratheon|Stannis]] e dice che Stannis non avrebbe mai dovuto tagliare le dita a Davos. Prima che possa aggiungere altro, arrivano gli uomini della regina e portano via Davos.',
         en: 'In the castle garden on Dragonstone, Shireen plays monsters and maidens with her fool and a boy who has the late King Robert’s looks. [[davos-seaworth|Davos]], back from the Blackwater, sees them while he waits to see her father. The boy calls [[stannis-baratheon|Stannis]] his uncle, and says that Stannis should never have cut off Davos’s fingers. Before he can say more, the queen’s men come and take Davos away.',
+      },
+    ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [42, 223],
+      { it: 'Le lettere per Gilly', en: 'Letters for Gilly' },
+      {
+        it: 'Nella biblioteca di Castello Nero Shireen insegna a leggere a [[gilly|Gilly]] sotto gli occhi di [[samwell-tarly|Sam]]. Gilly chiede a Shireen delle cicatrici del morbo grigio, e racconta che due delle sue sorelle hanno preso la malattia e sono impazzite, finché [[craster|Craster]] non ha messo fine alle loro sofferenze. La madre di Shireen, la regina [[selyse-baratheon|Selyse]], entra e manda via Sam e Gilly, poi avverte Shireen che una bruta potrebbe essere usata per colpire [[stannis-baratheon|Stannis]] attraverso di lei. Shireen dubita che le cose andranno così.',
+        en: 'In the library of Castle Black, Shireen teaches [[gilly|Gilly]] to read while [[samwell-tarly|Sam]] looks on. Gilly asks about Shireen’s greyscale scars, and says that two of her own sisters caught the disease and were driven mad before [[craster|Craster]] put them out of their misery. Shireen’s mother, Queen [[selyse-baratheon|Selyse]], comes in and dismisses Sam and Gilly, then warns Shireen that a wildling could be used to harm [[stannis-baratheon|Stannis]] through her. Shireen doubts that things will go that way.',
+      },
+    ),
+    onScreen(
+      [44, 279],
+      { it: 'Nessuna vergogna', en: 'Not ashamed' },
+      {
+        it: 'Shireen guarda [[jon-snow|Jon Snow]] addestrare le reclute con i genitori, [[stannis-baratheon|Stannis]] e [[selyse-baratheon|Selyse]]. Più tardi va nelle stanze del padre. Stannis comincia a scusarsi per averla portata a Castello Nero, che non è un posto per una bambina, ma Shireen è contenta di essere lì: si aspettava di restare a Roccia del Drago, come voleva sua madre. Chiede al padre se si vergogna di lei. Stannis le racconta come la bambola di un mercante dorniano le abbia trasmesso il morbo grigio quando era piccola, come gli avessero consigliato di mandarla dagli uomini di pietra a Valyria e come lui abbia rifiutato e chiamato tutti i guaritori e i maestri che poteva. Shireen lo abbraccia, e dopo un attimo Stannis ricambia l’abbraccio.',
+        en: 'Shireen watches [[jon-snow|Jon Snow]] train recruits with her parents, [[stannis-baratheon|Stannis]] and [[selyse-baratheon|Selyse]]. Later she comes to her father’s chambers. Stannis begins to apologize for bringing her to Castle Black, no place for a child, but Shireen is happy to be there: she expected to be left on Dragonstone, as her mother wanted. She asks if he is ashamed of her. Stannis tells her how a Dornish trader’s doll gave her greyscale as a baby, how he was urged to send her to the Stone Men in Valyria, and how he refused and summoned every healer and maester he could. Shireen hugs him, and after a pause Stannis hugs her back.',
+      },
+    ),
+    onScreen(
+      [49, 344],
+      { it: 'La Danza dei Draghi', en: 'The Dance of the Dragons' },
+      {
+        it: 'Nell’accampamento sulla strada per Grande Inverno, Shireen sta leggendo della Danza dei Draghi quando [[davos-seaworth|Davos]] viene a salutarla e le regala un cervo di legno che ha intagliato. Più tardi suo padre, [[stannis-baratheon|Stannis]], visibilmente scosso, le chiede del libro. Shireen dice che in quella guerra non avrebbe scelto nessuna delle due parti. Vuole aiutarlo, dice, perché è sua figlia, e Stannis la stringe a sé e le chiede perdono. Poi alcuni soldati trascinano Shireen a una pira e la legano al palo. Shireen implora la madre e il padre di aiutarla, ma [[melisandre|Melisandre]] accende la pira, e Shireen muore bruciata.',
+        en: 'In camp on the road to Winterfell, Shireen is reading about the Dance of the Dragons when [[davos-seaworth|Davos]] comes to say goodbye and gives her a wooden stag he has carved. Later her father, [[stannis-baratheon|Stannis]], visibly shaken, asks about her book. Shireen says she would have chosen neither side in that war. She wants to help him, she says, because she is his daughter, and he holds her and asks her forgiveness. Then soldiers drag Shireen to a pyre and tie her to the stake. She begs her mother and father for help, but [[melisandre|Melisandre]] lights the pyre, and Shireen burns to death.',
       },
     ),
   ],
@@ -2841,6 +3025,31 @@ export const season2Chronicles = {
         en: 'Edd asks his friends that whichever of them is the last alive burn the others, since he does not want to come back after death. On the night of the attack, [[jon-snow|Jon]] goes down into the fight and leaves Edd in command on top of the Wall. Edd has the scythe dropped: a huge blade on a chain swings along the face of the Wall and mows down the climbing wildlings. As the wildlings pull back into the forest, Edd says that [[mance-rayder|Mance]] was only testing the defences.',
       },
     ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [43, 279],
+      { it: 'Il ceppo', en: 'The block' },
+      {
+        it: 'Edd siede accanto a [[samwell-tarly|Sam]] mentre il Lord Comandante [[jon-snow|Jon Snow]] assegna gli incarichi, e i due si scambiano uno sguardo perplesso quando Jon nomina [[alliser-thorne|Alliser Thorne]] Primo Ranger. Quando [[janos-slynt|Janos Slynt]] rifiuta di restaurare Guardia Grigia e insulta Jon, Jon lo fa portare fuori. All’inizio Alliser sbarra la strada a Edd, poi si fa da parte, ed Edd e altri due confratelli trascinano Janos nel cortile. Edd costringe Janos a piegarsi sul ceppo e guarda Jon decapitarlo.',
+        en: 'Edd sits with [[samwell-tarly|Sam]] as Lord Commander [[jon-snow|Jon Snow]] hands out assignments, and the two exchange a puzzled look when Jon names [[alliser-thorne|Alliser Thorne]] First Ranger. When [[janos-slynt|Janos Slynt]] refuses to restore Greyguard and insults Jon, the Lord Commander orders Janos taken outside. Alliser at first blocks Edd, then steps aside, and Edd and two other brothers drag Janos into the yard. Edd forces Janos down onto the block and watches Jon behead him.',
+      },
+    ),
+    onScreen(
+      [45, 325],
+      { it: 'Nessun perdono', en: 'Not forgiven' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] spiega ai confratelli il suo piano: i bruti passeranno la Barriera per sfuggire agli Estranei. Gli uomini dei Guardiani della notte prendono male la notizia, e ricordano le tante vite che i bruti hanno preso. Perfino Edd, amico di Jon, rifiuta la decisione. Seguirà Jon qualunque cosa accada, dice Edd, ma non dimenticherà né perdonerà ai bruti la morte di [[grenn|Grenn]], di [[pypar|Pyp]] e degli altri. Jon va avanti comunque: abbandonati, i bruti morirebbero tutti e si rialzerebbero tra i morti.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] tells the brothers of his plan: the wildlings will be let through the Wall to escape the White Walkers. The men of the Night’s Watch take the news badly, citing the many lives the wildlings have taken. Even Edd, Jon’s friend, rejects the decision. He will follow Jon whatever happens, Edd says, but he will not forget or forgive the wildlings for the deaths of [[grenn|Grenn]], [[pypar|Pyp]] and the others. Jon goes ahead anyway: abandoned, the wildlings would all die and rise again among the dead.',
+      },
+    ),
+    onScreen(
+      [48, 341],
+      { it: 'Il gigante e il pugnale', en: 'The giant and the dagger' },
+      {
+        it: 'Edd va ad Aspra Dimora con [[jon-snow|Jon Snow]] e [[tormund|Tormund]]. Dopo le trattative Jon gli fa raccogliere le armi di vetro di drago. Un gigante che ne tiene una non vuole cederla e, nell’Antica Lingua, chiede che cosa abbia Edd da guardare, ed Edd se ne va senza. Poi gli Estranei attaccano con un esercito di morti. Edd, il gigante e altri restano intrappolati nella sala in fiamme, e nella confusione la sacca del vetro di drago va perduta. Edd si apre la strada combattendo, ritrova Jon, e insieme a Tormund raggiungono l’ultima barca e si allontanano a remi mentre i bruti uccisi si rialzano.',
+        en: 'Edd goes with [[jon-snow|Jon Snow]] and [[tormund|Tormund]] to Hardhome. After the talks Jon has Edd gather the dragonglass weapons. A giant holding one of them will not give it up and, in the Old Tongue, asks what Edd is looking at, and Edd walks away without it. Then the White Walkers attack with a host of the dead. Edd, the giant and others are trapped in the burning hall, and in the confusion the bag of dragonglass is lost. Edd fights his way out, finds Jon, and they reach the last boat with Tormund, rowing clear as the slain wildlings rise.',
+      },
+    ),
   ],
   'jarman-buckwell': [
     inBooks(
@@ -3050,6 +3259,82 @@ export const season2Chronicles = {
       {
         it: 'Gilly è tornata a Castello Nero con [[samwell-tarly|Sam]]. [[dalla|Dalla]] è morta di parto durante l’attacco di [[stannis-baratheon|Stannis]] ai bruti, e ora Gilly allatta il figlio di Dalla insieme al proprio. [[val|Val]], sorella di Dalla, vorrebbe portare il neonato da [[mance-rayder|Mance]], ma solo maestro [[aemon|Aemon]] può vedere il re prigioniero. Sam pensa di mandare Gilly e il bambino di lei a Collina del Corno, con una lettera in cui Sam si dichiara padre del figlio di Gilly.',
         en: 'Gilly is back at Castle Black with [[samwell-tarly|Sam]]. [[dalla|Dalla]] died giving birth during [[stannis-baratheon|Stannis]]’s attack on the wildlings, and Gilly now nurses Dalla’s son as well as her own. [[val|Val]], Dalla’s sister, wants to take the baby to [[mance-rayder|Mance]], but only Maester [[aemon|Aemon]] may see the captive king. Sam thinks of sending Gilly and her son to Horn Hill, with a letter claiming that Sam fathered her son.',
+      },
+    ),
+    // The Wall, the fifth stage (#1869).
+    onScreen(
+      [41, 282],
+      { it: 'Rammendi nel cortile', en: 'Mending in the yard' },
+      {
+        it: 'Gilly rammenda i vestiti dei Guardiani della notte nel cortile di Castello Nero. Dice a [[samwell-tarly|Sam]] che [[alliser-thorne|Alliser Thorne]] la odia perché è una bruta, e teme di essere mandata via. Sam le promette di nuovo che ovunque andrà lei, andrà anche lui. Gilly risponde che Sam non può lasciare Castello Nero con lei: verrebbe giustiziato per aver tradito i voti. Più tardi Gilly è nel cortile quando [[melisandre|Melisandre]] brucia [[mance-rayder|Mance Rayder]], che si è rifiutato di piegare il ginocchio davanti a [[stannis-baratheon|Stannis]]. Inorridita, Gilly distoglie lo sguardo prima che le fiamme raggiungano Mance.',
+        en: 'Gilly mends clothes for the Night’s Watch in the yard of Castle Black. She tells [[samwell-tarly|Sam]] that [[alliser-thorne|Alliser Thorne]] hates her because she is a wildling, and she fears being sent away. Sam promises again that wherever she goes, he will go too. Gilly answers that he cannot leave Castle Black with her: he would be executed for breaking his vows. Later Gilly is in the yard when [[melisandre|Melisandre]] burns [[mance-rayder|Mance Rayder]] for refusing to bend the knee to [[stannis-baratheon|Stannis]]. Horrified, Gilly turns away before the flames reach Mance.',
+      },
+    ),
+    onScreen(
+      [42, 223],
+      { it: 'Imparare a leggere', en: 'Learning letters' },
+      {
+        it: 'Nella biblioteca di Castello Nero [[shireen-baratheon|Shireen]] insegna a leggere a Gilly sotto gli occhi di [[samwell-tarly|Sam]]. Gilly chiede a Shireen delle cicatrici del morbo grigio. I bruti non hanno una vera parola per quella malattia, dice Gilly, e due delle sue sorelle l’hanno presa e sono impazzite, finché [[craster|Craster]] non ha messo fine alle loro sofferenze. Entra la regina [[selyse-baratheon|Selyse]], che manda via Sam e Gilly. Poi Selyse mette in guardia Shireen dal frequentare i bruti: potrebbero usare Gilly per colpire [[stannis-baratheon|Stannis]] attraverso Shireen. Shireen ne dubita.',
+        en: 'In the library of Castle Black, [[shireen-baratheon|Shireen]] teaches Gilly to read while [[samwell-tarly|Sam]] looks on. Gilly asks about Shireen’s greyscale scars. The wildlings have no real word for it, Gilly says, and two of her sisters caught it and went mad before [[craster|Craster]] put them out of their misery. Queen [[selyse-baratheon|Selyse]] comes in and sends Sam and Gilly away. Then Selyse warns Shireen against spending time with any wildling, who might use Gilly to harm [[stannis-baratheon|Stannis]] through Shireen. Shireen doubts it.',
+      },
+    ),
+    onScreen(
+      [47, 261],
+      { it: 'L’avvertimento di Aemon', en: 'Aemon’s warning' },
+      {
+        it: 'Gilly e [[samwell-tarly|Sam]] vanno da maestro [[aemon|Aemon]], costretto a letto e morente. Gilly fa tenere il figlio in braccio ad Aemon; il bambino ride come rideva da piccolo Egg, il fratello minore di Aemon. In un momento di lucidità Aemon avverte Gilly che lei e il bambino devono lasciare la Barriera prima che arrivi l’inverno. Gilly insiste perché Sam vada a dormire, ma Sam resta con Aemon, che verso la fine chiama Egg e muore. Dopo che Sam ha acceso la pira di Aemon, due confratelli aggrediscono Gilly nella sala. Sam la difende e viene picchiato duramente, finché il metalupo di [[jon-snow|Jon]], [[ghost-direwolf|Spettro]], non la soccorre. Gilly cura le ferite di Sam, e fanno l’amore.',
+        en: 'Gilly and [[samwell-tarly|Sam]] visit Maester [[aemon|Aemon]], bedridden and dying. Gilly lets Aemon hold her son; the boy laughs like Aemon’s little brother Egg did as a baby. In a moment of clarity Aemon warns Gilly that she and her son must leave the Wall before winter comes. Gilly urges Sam to sleep, but Sam stays with Aemon, who calls out for Egg near the end and dies. After Sam lights Aemon’s pyre, two brothers attack Gilly in the hall. Sam is badly beaten defending her, until [[jon-snow|Jon]]’s direwolf [[ghost-direwolf|Ghost]] comes to her rescue. Gilly tends Sam’s wounds, and they make love.',
+      },
+    ),
+    onScreen(
+      [50, 231],
+      { it: 'A sud con Sam', en: 'South with Sam' },
+      {
+        it: '[[samwell-tarly|Sam]] chiede al Lord Comandante [[jon-snow|Jon]] di lasciarlo andare a Vecchia Città, per studiare alla Cittadella e prendere il posto di [[aemon|Aemon]] come maestro dei Guardiani. Sam non sa combattere e teme per Gilly e per il bambino, perciò vuole portarli con sé, lontano dalla guerra che verrà contro gli Estranei. Jon ricorda a Sam che la Cittadella non gli permetterà di stare con una donna, e ride quando sente che ormai è troppo tardi. Jon li lascia andare, e Sam, Gilly e il bambino partono da Castello Nero.',
+        en: '[[samwell-tarly|Sam]] asks Lord Commander [[jon-snow|Jon]] to let him go to Oldtown, to study at the Citadel and replace Maester [[aemon|Aemon]] as the Watch’s maester. Sam cannot fight, and he is afraid for Gilly and her son, so he wants to take them with him, away from the coming war against the White Walkers. Jon reminds Sam that the Citadel will not let him be with women, and laughs to hear that it is already too late for that. Jon lets them go, and Sam, Gilly and the baby leave Castle Black.',
+      },
+    ),
+    inBooks(
+      [50, 231],
+      { it: 'Lontano dalla Barriera', en: 'Sent from the Wall' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon]] dice a [[samwell-tarly|Sam]] che manderà Gilly e il bambino lontano dalla Barriera. Anche Sam partirà, per la Cittadella, dove diventerà maestro e prenderà il posto di maestro [[aemon|Aemon]]. Viaggeranno per mare da Forte Orientale, Sam con Gilly, il bambino e Aemon, e a Forte Orientale si uniranno a [[dareon|Dareon]]. Il mattino dopo, mentre il gruppo si prepara a partire, Gilly supplica Jon di trovare una buona balia per l’altro bambino.',
+        en: 'Lord Commander [[jon-snow|Jon]] tells [[samwell-tarly|Sam]] that he is sending Gilly and the baby far from the Wall. Sam is to go too, to the Citadel to train as a maester and replace Maester [[aemon|Aemon]]. They will travel by sea from Eastwatch, Sam with Gilly, the baby and Aemon, and at Eastwatch they will join [[dareon|Dareon]]. The next morning, as the party gets ready to set off, Gilly begs Jon to find a good wet nurse for the other baby.',
+      },
+    ),
+    inBooks(
+      [43, 241],
+      {
+        it: 'Nessun conforto durante il viaggio',
+        en: 'No comfort on the voyage',
+      },
+      {
+        it: 'Durante il viaggio verso Braavos, [[samwell-tarly|Sam]] cerca di tenere calma Gilly e spera che lei possa essere felice a Collina del Corno con il bambino. Niente di quello che dice la consola. [[dareon|Dareon]] ha solo disprezzo per la ragazza dei bruti, e maestro [[aemon|Aemon]] si indebolisce. Aemon dice a Sam di guardare bene il bambino, e Sam capisce che non è il figlio di Gilly ma quello di [[dalla|Dalla]] e di [[mance-rayder|Mance Rayder]]. [[jon-snow|Jon]] l’ha fatto per salvare il bambino dai fuochi di [[melisandre|Melisandre]], capisce Sam, e resta sconvolto da quanto costi a Gilly.',
+        en: 'On the voyage to Braavos, [[samwell-tarly|Sam]] tries to keep Gilly calm and hopes she will find happiness at Horn Hill with the baby. Nothing he says consoles her. [[dareon|Dareon]] has only scorn for the wildling girl, and Maester [[aemon|Aemon]] grows weaker. Aemon tells Sam to look closely at the baby, and Sam realizes that the child is not Gilly’s own son but the son of [[dalla|Dalla]] and [[mance-rayder|Mance Rayder]]. [[jon-snow|Jon]] did it to save the child from [[melisandre|Melisandre]]’s fires, Sam understands, and he is shocked at what it costs Gilly.',
+      },
+    ),
+    inBooks(
+      [42, 252],
+      { it: 'In attesa a Braavos', en: 'Waiting in Braavos' },
+      {
+        it: 'A Braavos Gilly alloggia in una locanda con [[samwell-tarly|Sam]] e maestro [[aemon|Aemon]], e niente la consola. [[dareon|Dareon]] li ha lasciati per i bordelli, Aemon peggiora di giorno in giorno e Sam ha speso quasi tutto il denaro per le stanze, un guaritore e il passaggio su una nave su cui non sono potuti salire per la salute di Aemon. Quella notte Sam esce a cercare Dareon e a saperne di più su una voce che parla di draghi. In un bordello Sam si batte con Dareon e viene gettato in un canale, e [[xhondo|Xhondo]], un uomo delle Isole dell’Estate, lo tira fuori e gli dice di sapere di quei draghi.',
+        en: 'In Braavos, Gilly stays at an inn with [[samwell-tarly|Sam]] and Maester [[aemon|Aemon]], and nothing consoles her. [[dareon|Dareon]] has left them for the brothels, Aemon grows worse by the day, and Sam has spent nearly all their coin on the rooms, a healer and passage on a ship they could not board because of Aemon’s health. That night Sam goes out to find Dareon and learn more of a rumour of dragons. At a brothel Sam fights Dareon and is thrown into a canal, and [[xhondo|Xhondo]], a Summer Islander, pulls him out and says he knows of the dragons.',
+      },
+    ),
+    inBooks(
+      [47, 261],
+      { it: 'Rum e preghiere', en: 'Rum and prayers' },
+      {
+        it: 'Al largo di Dorne, [[samwell-tarly|Sam]] guida le preghiere per maestro [[aemon|Aemon]], morto sulla nave degli isolani dell’Estate. Bevendo rum, Gilly dice a Sam che se Aemon fosse rimasto alla Barriera [[melisandre|Melisandre]] avrebbe potuto bruciarlo per il suo sangue di re: [[jon-snow|Jon]] doveva saperlo, e ha mandato via sia Aemon sia il bambino di [[dalla|Dalla]] per salvarli dai fuochi di Melisandre. Gilly dice che quando il bambino avrà due anni gli darà il nome di Aemon. Sottocoperta lei e Sam fanno l’amore. Poi Sam evita Gilly per il senso di colpa, finché la figlia del capitano non gli dice che Gilly sa che non potranno mai essere marito e moglie.',
+        en: 'Off the coast of Dorne, [[samwell-tarly|Sam]] leads the prayers for Maester [[aemon|Aemon]], who has died aboard the Summer Islanders’ ship. Over rum Gilly tells Sam that, had Aemon stayed at the Wall, [[melisandre|Melisandre]] might have burned him for his king’s blood: [[jon-snow|Jon]] must have known, and sent away both Aemon and [[dalla|Dalla]]’s boy to save them from her fires. Gilly says that when the boy is two she will name him after Aemon. Below decks she and Sam make love. Afterwards Sam avoids Gilly out of guilt, until the captain’s daughter tells him that Gilly knows they can never be man and wife.',
+      },
+    ),
+    inBooks(
+      [50, 271],
+      { it: 'Al sicuro a bordo', en: 'Safe aboard' },
+      {
+        it: 'La nave degli isolani dell’Estate porta Gilly e [[samwell-tarly|Sam]] a Vecchia Città attraverso gli stretti di Redwyne, sfuggendo due volte alle navi lunghe degli uomini di ferro e respingendole una volta. Ora gli uomini di ferro tengono città intorno ad Arbor e lungo il Mander, e perfino Vecchia Città è in pericolo. Sam si chiede se Collina del Corno sarà sicura per Gilly, ora che lì è rimasta solo una piccola guarnigione. Per adesso Gilly resta a bordo, dove sarà al sicuro mentre Sam va alla Cittadella e scopre come stanno le cose a Vecchia Città.',
+        en: 'The Summer Islanders’ ship carries Gilly and [[samwell-tarly|Sam]] through the Redwyne Straits to Oldtown, twice evading the ironborn’s longships and once driving them off. The ironborn now hold towns around the Arbor and along the Mander, and even Oldtown is at risk. Sam wonders whether Horn Hill will be safe for Gilly, with only a small guard left there. For now Gilly stays aboard the ship, where she will be safe while Sam goes to the Citadel and learns more of how things stand in Oldtown.',
       },
     ),
   ],
