@@ -48,7 +48,8 @@ const STAGE_5: Stage = { episode: 50, chapter: 271 }
  * moving any entry, or changing its medium, fails here. A show story's
  * chapter may pass the stage: it is the A Dance with Dragons chapter that
  * orders it (#852). Each cast group's chronicle child adds its rows: King's
- * Landing first (#1866), then Dorne (#1867).
+ * Landing first (#1866), then Dorne (#1867), Braavos (#1868) and Tyrion
+ * and Varys's road (#1872).
  */
 const STORIES: Row[] = [
   // King’s Landing (#1866).
@@ -1279,6 +1280,133 @@ const STORIES: Row[] = [
     episode: 49,
     chapter: 336,
     title: 'At the brothel door',
+  },
+  // Tyrion and Varys's road (#1872).
+  {
+    id: 'tyrion-lannister',
+    medium: 'show',
+    episode: 41,
+    chapter: 277,
+    title: 'Out of the crate',
+  },
+  {
+    id: 'tyrion-lannister',
+    medium: 'show',
+    episode: 42,
+    chapter: 277,
+    title: 'The carriage',
+  },
+  {
+    id: 'tyrion-lannister',
+    medium: 'show',
+    episode: 43,
+    chapter: 299,
+    title: 'The Long Bridge',
+  },
+  {
+    id: 'tyrion-lannister',
+    medium: 'show',
+    episode: 44,
+    chapter: 299,
+    title: 'A stolen boat',
+  },
+  {
+    id: 'tyrion-lannister',
+    medium: 'show',
+    episode: 45,
+    chapter: 305,
+    title: 'Through the fog',
+  },
+  {
+    id: 'tyrion-lannister',
+    medium: 'show',
+    episode: 46,
+    chapter: 312,
+    title: 'On foot along the bay',
+  },
+  {
+    id: 'tyrion-lannister',
+    medium: 'show',
+    episode: 47,
+    chapter: 319,
+    title: 'The slave market',
+  },
+  {
+    id: 'varys',
+    medium: 'books',
+    episode: 41,
+    chapter: 229,
+    title: 'Nowhere to be found',
+  },
+  {
+    id: 'varys',
+    medium: 'books',
+    episode: 42,
+    chapter: 243,
+    title: 'The council seat',
+  },
+  {
+    id: 'varys',
+    medium: 'show',
+    episode: 41,
+    chapter: 233,
+    title: 'At Illyrio’s manse',
+  },
+  {
+    id: 'varys',
+    medium: 'show',
+    episode: 42,
+    chapter: 277,
+    title: 'By way of Volantis',
+  },
+  {
+    id: 'varys',
+    medium: 'show',
+    episode: 43,
+    chapter: 294,
+    title: 'On foot through Volantis',
+  },
+  {
+    id: 'varys',
+    medium: 'show',
+    episode: 50,
+    chapter: 327,
+    title: 'An offer of help',
+  },
+  {
+    id: 'jorah-mormont',
+    medium: 'show',
+    episode: 43,
+    chapter: 299,
+    title: 'In a Volantis brothel',
+  },
+  {
+    id: 'jorah-mormont',
+    medium: 'show',
+    episode: 44,
+    chapter: 299,
+    title: 'A fisherman’s boat',
+  },
+  {
+    id: 'jorah-mormont',
+    medium: 'show',
+    episode: 45,
+    chapter: 305,
+    title: 'The ruins of Valyria',
+  },
+  {
+    id: 'jorah-mormont',
+    medium: 'show',
+    episode: 46,
+    chapter: 312,
+    title: 'Berries and roots',
+  },
+  {
+    id: 'jorah-mormont',
+    medium: 'show',
+    episode: 47,
+    chapter: 319,
+    title: 'A helmet in the pit',
   },
 ]
 

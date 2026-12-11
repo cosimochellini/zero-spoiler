@@ -68,7 +68,6 @@ const EPISODE_40 = `${SHOW}The_Children`
 // Season 5 (#1835). Episodes 43, 44, 48 and 49 carry "(episode)": their bare
 // titles are a character, a group, a village and a war. Episode 41's page
 // capitalises "To"; its lower-case title redirects to the soundtrack.
-/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-5 chronicles of #1841 */
 const EPISODE_41 = `${SHOW}The_Wars_To_Come`
 const EPISODE_42 = `${SHOW}The_House_of_Black_and_White`
 const EPISODE_43 = `${SHOW}High_Sparrow_(episode)`
@@ -79,7 +78,6 @@ const EPISODE_47 = `${SHOW}The_Gift`
 const EPISODE_48 = `${SHOW}Hardhome_(episode)`
 const EPISODE_49 = `${SHOW}The_Dance_of_Dragons_(episode)`
 const EPISODE_50 = `${SHOW}Mother's_Mercy`
-/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the season-5 episodes */
 const DANY_I = `${BOOKS}Daenerys_I_-_A_Game_of_Thrones`
 const DANY_II = `${BOOKS}Daenerys_II_-_A_Game_of_Thrones`
 const DANY_III = `${BOOKS}Daenerys_III_-_A_Game_of_Thrones`
@@ -802,6 +800,27 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:chapter': {
       source: ESSOS_215,
       note: 'Books only: Daenerys VI (site 215), A Wiki of Ice and Fire’s cached synopsis: the men sent into the sewers opened the gates, the two knights sent for and Daenerys wishing they had died in the sewers, Barristan absolved, Jorah not begging forgiveness, defensive, insisting he did nothing wrong, exiled as the knight once her closest friend and protector, on pain of death; Daario’s warning about keeping him near or having him killed. Episode 38, the show’s banishment, orders it.',
+    },
+    // Tyrion and Varys's road (#1872), the show's alone.
+    '43:299': {
+      source: EPISODE_43,
+      note: 'Show: the Jorah Mormont page (GOT503): drinking in a Volantis brothel, shamefully eyeing a whore dressed as Daenerys, recognizing Tyrion and Varys from afar, approaching Tyrion urinating alone, rope and gag, taking him to “the Queen”; the Volantis synopsis (GOT503): the Long Bridge’s markets, the dark-haired prostitute, urinating off the bridge out of Varys’s sight. Tyrion VII (site 299), the first chapter naming Jorah as the captor, orders it, as his role step at 43/299 does (#852).',
+    },
+    '44:299': {
+      source: EPISODE_44,
+      note: 'Show: the Summer Sea synopsis and the Jorah Mormont page (GOT504): the fisherman knocked out, the stolen boat sailing east towards Meereen, Tyrion’s muffled whining and the gag removed, nothing volunteered, the bear sigil, the queen he serves, the exile for spying for Varys deduced, Tyrion already heading to her, the mocking hope of a pardon (she might pardon Tyrion and behead Jorah), and the blow across the face. Tyrion VII (site 299), listed by the episode page, orders it (#852).',
+    },
+    '45:305': {
+      source: EPISODE_45,
+      note: 'Show: the Old Valyria synopsis (GOT505): the shorter route pirates avoid, the poem on the Doom with Jorah joining in, Drogon, the Stone Men with greyscale leaping from the aqueduct, Jorah fighting them off, Tyrion rolling into the water and pulled down, dragged ashore by Jorah, neither touched, the fishing village and a boat or the walk around Slaver’s Bay, the firewood, the cracked skin on his wrist out of Tyrion’s view, and the glance at Tyrion and towards Meereen. Tyrion VIII (site 305), which the episode page lists for the two sailing past Valyria, orders it (#852).',
+    },
+    '46:312': {
+      source: EPISODE_46,
+      note: 'Show: the Slaver’s Bay synopsis and the Jorah Mormont page (GOT506): on foot with berries and roots, Tywin killed, the good father, Jeor met at the Wall and murdered by his own men in a mutiny, Jorah processing it in silent grief and saying they must keep moving, his belief in Daenerys since she emerged from the flames unharmed with baby dragons and the throne hers by right, the slavers, Malko (unnamed here) planning to sell them in Volantis, and Jorah taken to the pits of Meereen instead. Tyrion IX (site 312) orders it, as his slavers step does (#852).',
+    },
+    '47:319': {
+      source: EPISODE_47,
+      note: 'Show: the Jorah Mormont page and the Meereen synopsis (GOT507): the auction on the outskirts of Meereen with exaggerated accomplishments, Yezzan (not filed, unnamed) buying Jorah and then Tyrion, a lower pit, Daenerys present, the sword taken, the early entry disguised by a helmet, the other fighters beaten without killing, the helmet removed before her, the order to take him away, the gift, and Tyrion revealing himself. Tyrion X (site 319) orders it, as his slave step does (#852).',
     },
   },
   'illyrio-mopatis': {
@@ -2172,6 +2191,35 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_221,
       note: 'Tyrion XI (site 221), cached synopsis: Jaime frees him before the beheading and has coerced Varys into finding a ship, Tysha a crofter’s daughter and the lie Tywin forced on Jaime, the punch, the false admission, Cersei with Lancel and Osmund, Varys and the ladder to the Tower of the Hand, Shae in Tywin’s bed with the chain of office, the strangling, Tywin in the privy, the question about Tysha, and the bolt that kills him. Episode 40 adapts the chapter; Tyrion’s escape, Shae’s death and Tywin’s are at 40/221.',
     },
+    // Tyrion and Varys's road (#1872), the show's alone.
+    '41:277': {
+      source: EPISODE_41,
+      note: 'Show: the Pentos synopsis (GOT501): let out of the crate by Varys, Varys and Illyrio working in secret to restore House Targaryen, their errors leaving them in Pentos unable to return to King’s Landing, the drinking, Varys snapping him out of his self-pity, his talents, a ruler stronger than Tommen and gentler than Stannis and beloved by the people, no such man and the ruler never said to be a man, the choice of Pentos or Meereen, and his agreement. The episode page lists Tyrion I and Tyrion II of A Dance with Dragons; Tyrion II (site 277) orders it, as his role step does (#852).',
+    },
+    '42:277': {
+      source: EPISODE_42,
+      note: 'Show: the Flatlands synopsis (GOT502): the large wheelhouse pulled by many horses, the drinking into a stupor, Meereen by way of Volantis, the effective acting Hand, the eunuch and the dwarf as outsiders walling themselves off as in the carriage and never satisfied apart, tired of being confined in a box, the lordship for his head, and every dwarf in the world. Tyrion II (site 277), which the episode page lists for the journey, orders it (#852).',
+    },
+    '43:299': {
+      source: EPISODE_43,
+      note: 'Show: the Volantis synopsis (GOT503): Tyrion insisting on leaving the carriage, the Long Bridge’s markets and the slaves’ tattoos, Varys nearly losing him at the red priestess’s sermon, Thoros of Myr the only red priest in King’s Landing, the priestess once a slave preaching of a Dragon Queen, the stare, the brothel and the prostitute dressed as Daenerys, Varys on sermons and whores, the dark-haired prostitute he cannot patronize, urinating off the bridge, and Jorah taking him to “the queen”. Tyrion VII (site 299), listed by the episode page, orders it, as his and Jorah’s role steps do; his captured step sits at 43/294 (#852). The priestess and the prostitute are unnamed in the synopsis.',
+    },
+    '44:299': {
+      source: EPISODE_44,
+      note: 'Show: the Summer Sea synopsis (GOT504): the fisherman knocked out and the boat stolen at night in Volantis, the gag, the bear sigil on the armor, Daenerys not Cersei, Jorah spying on her for Varys and his exile deduced, Tyrion laughing that he was already heading to her, Daenerys as likely to stay angry with Jorah and welcome Tyrion, and the slap. Tyrion VII (site 299), which the episode page lists for Tyrion naming Jorah, orders it (#852).',
+    },
+    '45:305': {
+      source: EPISODE_45,
+      note: 'Show: the Old Valyria synopsis (GOT505): Tyrion asking where they are, the ruins as a shorter route that pirates avoid, the domes, towers and aqueducts, the poem on the Doom with Jorah joining in, Drogon in the fog, the statues on the aqueduct rising as Stone Men with greyscale, Jorah fighting them off, Tyrion tied up and rolling into the water, pulled down, waking on the shore dragged out by Jorah, neither touched, and Jorah going for firewood. Tyrion VIII (site 305), which the episode page lists for Tyrion and Jorah sailing past Valyria, orders it (#852).',
+    },
+    '46:312': {
+      source: EPISODE_46,
+      note: 'Show: the Slaver’s Bay synopsis (GOT506): the boat lost, berries and roots, why he was in Volantis, Tywin killed for trying to have him executed and for the woman he loved, the good father Jorah had, Jeor met at the Wall and murdered by his own men in a mutiny, Jorah not knowing, the Mad King’s daughter doubted, the slavers, Malko (unnamed here) meaning to return them to Volantis, and Jorah worth more in the reopened pits of Meereen. Tyrion IX (site 312), which the episode page lists for the slavers sighting them, orders it, as his slavers step does (#852).',
+    },
+    '47:319': {
+      source: EPISODE_47,
+      note: 'Show: the Meereen synopsis (GOT507) and the Jorah Mormont page (GOT507): Jorah sold by Malko to Yezzan (neither filed, so neither named) on the outskirts of Meereen, Tyrion convincing Yezzan that he and Jorah are a team and bought too, the fighters taken to a lower pit to be tested before Daenerys, Jorah entering early and defeating the others without killing them, revealing himself, ordered taken away, the gift, and Tyrion revealing himself to the astonished queen. Tyrion X (site 319), listed by the episode page, orders it, as his slave step does (#852).',
+    },
   },
   'jaime-lannister': {
     '1:5': {
@@ -3459,6 +3507,31 @@ export const GAME_OF_THRONES_SOURCES = {
     '40:chapter': {
       source: KL_221,
       note: 'Tyrion XI (site 221), cached synopsis: Jaime has coerced Varys into helping charter a ship, Tyrion to be beheaded on the morrow, Tyrion confronting Varys for his betrayal, no trace of Sansa, the fourth level where Maegor built torture chambers, the tower chamber with a ladder up to the Tower of the Hand, and Tyrion telling Varys to wait. Episode 40 adapts the chapter.',
+    },
+    // Tyrion and Varys's road (#1872).
+    '41:229': {
+      source: KL5_229,
+      note: 'Books only: Cersei I (site 229), A Wiki of Ice and Fire’s cached synopsis: Tywin’s murder, the secret passage behind a hearth in the Hand’s Tower, the body found in the privy, Tyrion’s execution set for that day; Varys, usually present when something important happens in the Red Keep, absent, Cersei’s conclusion that he was in the plot to forestall his own downfall since Tywin never loved him, perhaps knowing of the passage and acting for Stannis; Ser Meryn ordered to find the master of whisperers; Ser Boros reporting Tyrion gone. The chapter’s text was not read. Episode 41 orders it, as his role step at 41/229 does.',
+    },
+    '42:243': {
+      source: KL5_243,
+      note: 'Books only: A Wiki of Ice and Fire’s cached synopses of Brienne I (site 230: Ser Shadrich, unnamed here, seeking Sansa for a purse of gold offered by Varys), Jaime I (site 234: at the vigil Jaime as much to blame as Tyrion or Varys, wondering what happened to the eunuch) and Cersei IV (site 243: Qyburn raised to lord and replacing Varys on the council as master of whisperers, Pycelle near apoplectic). The chapters’ text was not read. Episode 42 orders it, as his role step at 42/243 does.',
+    },
+    '41:233': {
+      source: EPISODE_41,
+      note: 'Show: the Pentos synopsis (GOT501) and the Varys page (GOT501): Illyrio’s manse, the crate, Varys and Illyrio working to restore House Targaryen; Tyrion asking why Varys freed him, Jaime’s request and the danger of refusing the Kingslayer, done for the Seven Kingdoms, the powerful preying on the powerless; Varys snapping him out of his self-pity, a ruler stronger than Tommen and gentler than Stannis, never said to be a man, Pentos or Meereen, and Tyrion agreeing. Cersei II (site 233), which the episode adapts, orders it, as his affiliation step at 41/233 does (#852).',
+    },
+    '42:277': {
+      source: EPISODE_42,
+      note: 'Show: the Flatlands synopsis (GOT502) and the Varys page (GOT502): the large carriage, Tyrion drinking, Meereen by way of Volantis, the effective acting Hand, the eunuch and the dwarf as outsiders who enjoyed accumulating power but walled themselves off and were never satisfied, tired of the box, the lordship for his head, and every dwarf in the world. Tyrion II (site 277), which the episode page lists for the journey, orders it (#852).',
+    },
+    '43:294': {
+      source: EPISODE_43,
+      note: 'Show: the Volantis synopsis (GOT503) and the Varys page (GOT503): Tyrion forcing Varys to let him walk, the Long Bridge’s markets and the slaves’ tattoos, Tyrion nearly lost at the red priestess’s sermon of a Dragon Queen, the brothel, the prostitute dressed as Daenerys and Varys on sermons and whores, Varys keeping an eye on him for much of the excursion and losing sight of him as he urinates off the bridge, and Jorah abducting him. Tyrion VI (site 294), which the episode page lists for the sermon, the brothel and the capture, orders it (#852).',
+    },
+    '50:327': {
+      source: EPISODE_50,
+      note: 'Show: the Meereen synopsis (GOT510): Daenerys gone on Drogon (GOT509), Daario keeping Grey Worm and Tyrion in the city with Missandei’s help, Tyrion watching Daario and Jorah depart, Varys walking up calmly, teasing Tyrion about abandoning him in Volantis, pleased to see him in a role that suits him, his experience running a city full of people trying to kill each other, and his little birds there to help. The Queensguard (site 327) orders it, as his role step at 50/327 does (#852).',
     },
   },
   'pycelle': {
