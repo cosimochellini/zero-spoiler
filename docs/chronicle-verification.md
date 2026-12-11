@@ -4,7 +4,8 @@
      `src/data/series/<series>/records/*.chronicle.ts` and the sources in
      `scripts/chronicle-sources.mjs` (One Piece),
      `scripts/chronicle-sources-hxh.mjs` (Hunter x Hunter) or
-     `scripts/chronicle-sources-got.mjs` (Game of Thrones), then regenerate. -->
+     `scripts/chronicle-sources-got.mjs` (Game of Thrones; the fifth stage on in
+     `scripts/chronicle-sources-got-5.mjs`), then regenerate. -->
 
 Every story in a character's chronicle (`chronicle` in the dossiers, filed in
 `src/data/series/<series>/records/<saga>.chronicle.ts`) was checked against the

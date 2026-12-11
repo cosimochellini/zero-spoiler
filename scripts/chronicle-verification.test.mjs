@@ -17,10 +17,13 @@ import {
   characters as onePieceCharacters,
   dossierOf as onePieceDossierOf,
 } from '../src/data/series/one-piece/characters.ts'
-import { GAME_OF_THRONES_SOURCES } from './chronicle-sources-got.mjs'
 import { HUNTER_X_HUNTER_SOURCES } from './chronicle-sources-hxh.mjs'
 import { CHRONICLE_SOURCES } from './chronicle-sources.mjs'
-import { DOC_PATH } from './chronicle-verification.mjs'
+import {
+  DOC_PATH,
+  GAME_OF_THRONES_SOURCES,
+  mergeSources,
+} from './chronicle-verification.mjs'
 
 const hunter = await filedArchiveOf('hunter-x-hunter')
 const thrones = await filedArchiveOf('game-of-thrones')
@@ -428,6 +431,22 @@ describe('the Game of Thrones show pins', () => {
       'game-of-thrones/jorah-mormont @4 / 30 both — Test cites episode 5',
       'game-of-thrones/jorah-mormont @4 / 30 both — Test cites episode 5',
     ])
+  })
+})
+
+describe('the two Game of Thrones source files', () => {
+  it('merge into one table and refuse a key both files hold', () => {
+    const earlier = { arya: { '1:1': { note: 'a' } } }
+    expect(
+      mergeSources(earlier, { arya: { '2:2': { note: 'b' } }, sansa: {} }),
+    ).toStrictEqual({
+      arya: { '1:1': { note: 'a' }, '2:2': { note: 'b' } },
+      sansa: {},
+    })
+    expect(() =>
+      mergeSources(earlier, { arya: { '1:1': { note: 'c' } } }),
+    ).toThrow('arya 1:1 has a source in both Game of Thrones files')
+    expect(earlier.arya).toStrictEqual({ '1:1': { note: 'a' } })
   })
 })
 
