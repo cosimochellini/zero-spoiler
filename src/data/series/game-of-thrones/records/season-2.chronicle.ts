@@ -205,6 +205,34 @@ export const season2Chronicles = {
         en: 'Drogon and his two brothers have grown to the size of small horses. When they fight over a dead lamb by the sea, Drogon snaps at [[daenerys-targaryen|Daenerys]] as she tries to calm him. After she takes Meereen, Drogon burns a goatherd’s flock and carries off a goat, and Daenerys pays the goatherd three times the worth of his animals. Then another goatherd brings her the charred bones of his three-year-old daughter, killed by Drogon. Drogon was last seen over the Black Cliffs and cannot be found, and Daenerys chains his two brothers in the catacombs beneath the city.',
       },
     ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [42, 215],
+      { it: 'Sopra il balcone', en: 'Above the balcony' },
+      {
+        it: 'Dopo una rivolta a Meereen, [[daenerys-targaryen|Daenerys]] congeda il suo consiglio ed esce sul balcone. Drogon, che non si vedeva da settimane ed è ormai grande come una piccola casa, si è posato proprio sopra di lei. Daenerys tende una mano, e Drogon la annusa. Non la attacca, ma vola via di nuovo, lasciando sola sua madre.',
+        en: 'After a riot in Meereen, [[daenerys-targaryen|Daenerys]] dismisses her council and goes out onto her balcony. Drogon, unseen for weeks and now the size of a small house, has landed just above her. Daenerys holds out her hand, and Drogon sniffs it. He does not attack her, but he flies away again, leaving his mother alone.',
+      },
+    ),
+    onScreen(
+      [49, 324],
+      { it: 'Dalle fiamme', en: 'Out of the flames' },
+      {
+        it: 'Nella grande fossa di Meereen i Figli dell’Arpia hanno accerchiato [[daenerys-targaryen|Daenerys]] e i suoi compagni quando Drogon scende da una vampata di fuoco. Brucia, morde e schiaccia gli assalitori più vicini, e molti fuggono atterriti. Gli altri gli scagliano contro lance che gli si conficcano nella pelle. Daenerys gli estrae una lancia, e Drogon ruggisce e si volta contro di lei, ma si ferma e si calma. Daenerys gli sale in groppa, gli ordina di volare, e Drogon la porta fuori dall’arena e lontano da Meereen.',
+        en: 'In the great pit of Meereen, the Sons of the Harpy have [[daenerys-targaryen|Daenerys]] and her companions surrounded when Drogon comes down out of a burst of flame. He burns, bites and crushes the nearest attackers, and many flee in terror. The rest throw spears that lodge in his hide. Daenerys pulls out a spear, and Drogon roars and turns on her, but stops short and calms. Daenerys climbs onto his back and bids him fly, and Drogon carries her out of the arena and away from Meereen.',
+      },
+    ),
+    onScreen(
+      [50, 343],
+      { it: 'La collina', en: 'The hill' },
+      {
+        it: 'Drogon ha portato [[daenerys-targaryen|Daenerys]] su una collina del Mare Dothraki, lontano da Meereen. Ancora ferito dalle lance dell’arena, Drogon non vuole riportarla indietro, e quando Daenerys cerca di salirgli in groppa la scrolla via. Drogon non trova nemmeno da mangiare per nessuno dei due, così Daenerys si allontana da sola in cerca di cibo, e presto un khalasar dothraki la circonda.',
+        en: 'Drogon has carried [[daenerys-targaryen|Daenerys]] to a hill in the Dothraki Sea, far from Meereen. Still recovering from the wounds he took in the arena, Drogon will not fly her back, and when Daenerys tries to climb onto his back he shakes her off. Nor does Drogon find any food for either of them, so Daenerys wanders off alone to look for some, and a Dothraki khalasar soon surrounds her.',
+      },
+    ),
   ],
   'rhaegal': [
     inBooks(
@@ -224,6 +252,26 @@ export const season2Chronicles = {
         en: 'On the voyage from Qarth Rhaegal flies over the sea with his brothers around [[daenerys-targaryen|Daenerys]]’s ships. He and [[viserion|Viserion]] often play together, while [[drogon|Drogon]] would rather hunt. [[jorah-mormont|Ser Jorah]] and [[arstan-whitebeard|Arstan Whitebeard]] talk with Daenerys about dragons: Balerion lived two hundred years. In her cabin Daenerys shows that she has taught her dragons to breathe fire at the word “dracarys”.',
       },
     ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [41, 283],
+      { it: 'In catene', en: 'In chains' },
+      {
+        it: 'Rhaegal e [[viserion|Viserion]] sono incatenati nelle catacombe sotto Meereen, dove [[daenerys-targaryen|Daenerys]] li ha rinchiusi perché non uccidessero innocenti e non fuggissero, come ha fatto [[drogon|Drogon]]. In prigionia sono cresciuti ancora. Quando Daenerys scende a trovarli, entrambi i draghi si scagliano contro di lei sputando fuoco, e Daenerys deve uscire in fretta.',
+        en: 'Rhaegal and [[viserion|Viserion]] are chained in the catacombs beneath Meereen, where [[daenerys-targaryen|Daenerys]] locked them away so that they could neither kill innocents nor flee, as [[drogon|Drogon]] did. They have grown larger in captivity. When Daenerys comes down to visit them, both dragons lash out and breathe fire at her, and Daenerys has to hurry out.',
+      },
+    ),
+    onScreen(
+      [45, 295],
+      { it: 'Nel buio', en: 'Out of the dark' },
+      {
+        it: 'Dopo la morte di [[barristan-selmy|ser Barristan]], [[daenerys-targaryen|Daenerys]] fa portare nelle catacombe dove sono incatenati Rhaegal e [[viserion|Viserion]] i capi delle grandi famiglie di Meereen, tra cui [[hizdahr-zo-loraq|Hizdahr]]. I due draghi ringhiano nel buio mentre gli Immacolati spingono avanti i prigionieri. Quando uno dei capi viene spinto più avanti, Rhaegal gli dà fuoco, e i due draghi fanno a pezzi quell’uomo e lo divorano. Daenerys risparmia gli altri: non vuole, dice, nutrire troppo i suoi draghi.',
+        en: 'After [[barristan-selmy|Ser Barristan]]’s death, [[daenerys-targaryen|Daenerys]] has the heads of the great families of Meereen, [[hizdahr-zo-loraq|Hizdahr]] among them, brought down to the catacombs where Rhaegal and [[viserion|Viserion]] are chained. The two dragons growl from the darkness as the Unsullied push the captives toward them. When one of the leaders is pushed further forward, Rhaegal sets him on fire, and the two dragons tear that man apart and eat him. Daenerys spares the rest, saying that she does not want to overfeed her dragons.',
+      },
+    ),
   ],
   'viserion': [
     inBooks(
@@ -241,6 +289,26 @@ export const season2Chronicles = {
       {
         it: 'Durante la navigazione da Qarth il drago color crema e oro vola con i suoi fratelli sopra le tre navi di [[daenerys-targaryen|Daenerys]]. Viserion e [[rhaegal|Rhaegal]] spesso giocano insieme in aria, mentre [[drogon|Drogon]] preferisce cacciare. Nella sua cabina Daenerys mostra a [[jorah-mormont|ser Jorah]] che i draghi hanno imparato a sputare fuoco quando lei dice “dracarys”, la parola alto valyriana per il fuoco di drago.',
         en: 'On the voyage from Qarth the cream-and-gold dragon flies with his brothers above [[daenerys-targaryen|Daenerys]]’s three ships. Viserion and [[rhaegal|Rhaegal]] often play together in the air, while [[drogon|Drogon]] would rather hunt. In her cabin Daenerys shows [[jorah-mormont|Ser Jorah]] that the dragons have learned to breathe fire when she says “dracarys”, the High Valyrian word for dragonfire.',
+      },
+    ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [41, 283],
+      { it: 'In catene', en: 'In chains' },
+      {
+        it: 'Viserion e [[rhaegal|Rhaegal]] sono incatenati nelle catacombe sotto Meereen, dove [[daenerys-targaryen|Daenerys]] li ha rinchiusi perché non uccidessero innocenti e non fuggissero, come ha fatto [[drogon|Drogon]]. In prigionia sono cresciuti ancora. Quando Daenerys scende a trovarli, entrambi i draghi si scagliano contro di lei sputando fuoco, e Daenerys deve uscire in fretta.',
+        en: 'Viserion and [[rhaegal|Rhaegal]] are chained in the catacombs beneath Meereen, where [[daenerys-targaryen|Daenerys]] locked them away so that they could neither kill innocents nor flee, as [[drogon|Drogon]] did. They have grown larger in captivity. When Daenerys comes down to visit them, both dragons lash out and breathe fire at her, and Daenerys has to hurry out.',
+      },
+    ),
+    onScreen(
+      [45, 295],
+      { it: 'Nel buio', en: 'Out of the dark' },
+      {
+        it: 'Dopo la morte di [[barristan-selmy|ser Barristan]], [[daenerys-targaryen|Daenerys]] fa portare nelle catacombe dove sono incatenati Viserion e [[rhaegal|Rhaegal]] i capi delle grandi famiglie di Meereen, tra cui [[hizdahr-zo-loraq|Hizdahr]]. I due draghi ringhiano nel buio mentre gli Immacolati spingono avanti i prigionieri. Quando uno dei capi viene spinto più avanti, Rhaegal gli dà fuoco, e Viserion divide il pasto con Rhaegal: i due draghi fanno a pezzi quell’uomo e lo divorano. Daenerys risparmia gli altri: non vuole, dice, nutrire troppo i suoi draghi.',
+        en: 'After [[barristan-selmy|Ser Barristan]]’s death, [[daenerys-targaryen|Daenerys]] has the heads of the great families of Meereen, [[hizdahr-zo-loraq|Hizdahr]] among them, brought down to the catacombs where Viserion and [[rhaegal|Rhaegal]] are chained. The two dragons growl from the darkness as the Unsullied push the captives toward them. When one of the leaders is pushed further forward, Rhaegal sets him on fire, and Viserion shares the meal: the two dragons tear that man apart and eat him. Daenerys spares the rest, saying that she does not want to overfeed her dragons.',
       },
     ),
   ],

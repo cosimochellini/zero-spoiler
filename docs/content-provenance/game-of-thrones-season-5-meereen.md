@@ -61,8 +61,8 @@ Gates as episode / site chapter. The new record is drawn by #1855 (see "Drawings
   - Status `deceased` at 49, show only: the Sons of the Harpy stab him at the
     great pit in "The Dance of Dragons". The books' Hizdahr lives through
     Daenerys IX (324), which orders the step.
-  - Not stepped: his arrest in "Kill the Boy", which ends in the same episode
-    with the betrothal.
+  - Status captured at 45/302 and alive at 47/315, show only (#1871): his arrest
+    in "Kill the Boy" and his freedom at the pit in "The Gift".
   - Italian: Italian Wikipedia,
     `Personaggi delle Cronache del ghiaccio e del fuoco#Hizdahr zo Loraq`;
     "fosse da combattimento" is that section's form.
