@@ -41,6 +41,28 @@ import { inBooks, onScreen } from './chronicle'
  * chapter, and the books tell this Meereen in A Dance with Dragons. Hizdahr,
  * the group's one new record, opens on screen at 44; the returning cast's
  * Meereen stories sit in their own modules.
+ *
+ * The Dorne cast (#1867) follows. The show sends Jaime and Bronn to the
+ * Water Gardens and gives the plot to Ellaria and the Sand Snakes; the books
+ * give it to Arianne, Arys Oakheart and Gerold Dayne. No scene is told the
+ * same way, so every story is one medium's. A show story sits at the Dorne
+ * chapter its episode adapts (the episode pages' "In the books" lists):
+ *
+ * - The Captain of Guards, 228, for Ellaria's 42; Jaime's and Bronn's 42 sit
+ *   at Jaime II, 242, with Bronn's Dorne step;
+ * - The Soiled Knight, 239, for 44;
+ * - The Queenmaker, 247, for 46, with the captures;
+ * - The Princess in the Tower, 266, for 47;
+ * - The Watcher of A Dance with Dragons, 310, for 49, with Myrcella's and
+ *   Trystane's steps (#852);
+ * - 344, Myrcella's show death step, for the stories of 50 that tell it.
+ *
+ * A book story sits at the episode that adapts its chapter: 42 for The
+ * Captain of Guards and The Soiled Knight, 46 for The Queenmaker, 49 for The
+ * Princess in the Tower. A character's first story sits at the character's
+ * own gate (Doran and Obara 44 / 228, Areo 46 / 228), so a book story there
+ * links no one the show opens later. Nym, Tyene, Arianne and Gerold Dayne
+ * are the books' alone: the show stories leave the two Sand Snakes unnamed.
  */
 export const season5Chronicles = {
   // King’s Landing (#1866).
@@ -270,6 +292,202 @@ export const season5Chronicles = {
       {
         it: 'La Fede imprigiona [[margaery-tyrell|Margaery]] e le sue cugine nel Grande Tempio di Baelor per adulterio e tradimento, e [[qyburn|Qyburn]] consegna il Bardo Blu all’Alto Septon. A sua volta la Fede tortura il cantore, ma lui continua a cantare la canzone che gli hanno insegnato Qyburn e [[cersei-lannister|Cersei]]. Qyburn lo racconta a Cersei nella cella di lei, quando la Fede ha imprigionato anche lei, e aggiunge che Margaery sarà processata dallo stesso tribunale di Cersei.',
         en: 'The Faith imprisons [[margaery-tyrell|Margaery]] and her cousins at the Great Sept for adultery and treason, and [[qyburn|Qyburn]] hands the Blue Bard over to the High Septon. The Faith tortures the singer in turn, but he keeps singing the song Qyburn and [[cersei-lannister|Cersei]] taught him. Qyburn tells Cersei so in her own cell, once the Faith has imprisoned her too, and adds that Margaery will be tried by the same court as Cersei.',
+      },
+    ),
+  ],
+  // Dorne (#1867).
+  'doran-martell': [
+    inBooks(
+      [44, 228],
+      {
+        it: 'Il principe ai Giardini dell’Acqua',
+        en: 'The prince at the Water Gardens',
+      },
+      {
+        it: 'Il principe Doran vive da quasi due anni ai Giardini dell’Acqua, dove guarda i bambini giocare nelle vasche mentre combatte con la gotta. [[obara-sand|Obara Sand]], la maggiore delle figlie bastarde di [[oberyn-martell|Oberyn]], chiede giustizia per il padre: metà dell’esercito di Dorne per bruciare Vecchia Città, l’altra metà alla sorella [[nymeria-sand|lady Nym]] per marciare lungo la strada del Re. Doran risponde che Oberyn non è stato assassinato ma è morto in singolar tenzone, e che lord [[tywin-lannister|Tywin]] ha promesso loro la testa di ser [[gregor-clegane|Gregor]]. Sulla strada del ritorno a Lancia del Sole, a Nym basta la sorella [[tyene-sand|Tyene]], per uccidere Cersei, Jaime, Tywin e Tommen, e nella sala del trono Tyene lo esorta a incoronare [[myrcella-baratheon|Myrcella]]. Doran fa rinchiudere le tre sorelle in cima alla Torre della Lancia e confina ai Giardini dell’Acqua le figlie piccole di [[ellaria-sand|Ellaria]].',
+        en: 'Prince Doran has spent nearly two years at the Water Gardens, watching the children play in the pools while he struggles with his gout. [[obara-sand|Obara Sand]], the eldest of [[oberyn-martell|Oberyn]]’s bastard daughters, demands justice for her father: half the Dornish army to burn Oldtown, the other half for her sister [[nymeria-sand|Lady Nym]] to march up the kingsroad. Doran answers that Oberyn was not murdered but died in single combat, and that Lord [[tywin-lannister|Tywin]] has promised them Ser [[gregor-clegane|Gregor]]’s head. On the road back to Sunspear, Nym says she needs only her sister [[tyene-sand|Tyene]], to kill Cersei, Jaime, Tywin and Tommen, and in the throne room Tyene urges him to crown [[myrcella-baratheon|Myrcella]]. Doran has the three sisters locked at the top of the Spear Tower, and confines [[ellaria-sand|Ellaria]]’s young daughters to the Water Gardens.',
+      },
+    ),
+    onScreen(
+      [46, 247],
+      { it: 'Dall’alto dei giardini', en: 'Watching from above' },
+      {
+        it: 'Dall’alto dei Giardini dell’Acqua il principe Doran e la sua guardia del corpo, [[areo-hotah|Areo Hotah]], guardano [[myrcella-baratheon|Myrcella]] passeggiare con il figlio di Doran, [[trystane-martell|Trystane]]. Doran dice che i due stanno bene insieme, ma che non si rendono conto di quanto sia pericoloso il loro fidanzamento, e che Areo e lui devono proteggerli. Chiede ad Areo se ricorda ancora come si usa la sua ascia dal lungo manico, e Areo gli assicura di sì. Poco dopo [[jaime-lannister|Jaime Lannister]], [[bronn|Bronn]] e le Serpi delle Sabbie vengono a prendere Myrcella, e Areo e le guardie di Doran li arrestano tutti, insieme a [[ellaria-sand|Ellaria]].',
+        en: 'From above the Water Gardens, Prince Doran and his bodyguard, [[areo-hotah|Areo Hotah]], watch [[myrcella-baratheon|Myrcella]] stroll with Doran’s son, [[trystane-martell|Trystane]]. Doran says the two look lovely together, but do not realize how dangerous their betrothal is, and that Areo and he must protect them. He asks whether Areo still remembers how to use his longaxe, and Areo assures him that he does. Soon [[jaime-lannister|Jaime Lannister]], [[bronn|Bronn]] and the Sand Snakes come for Myrcella, and Areo and Doran’s guards take them all into custody, with [[ellaria-sand|Ellaria]].',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'Un brindisi al re', en: 'A toast to the king' },
+      {
+        it: 'Il principe Doran riceve [[jaime-lannister|Jaime Lannister]] in un salotto dei Giardini dell’Acqua, con [[ellaria-sand|Ellaria]], il figlio [[trystane-martell|Trystane]] e [[myrcella-baratheon|Myrcella]]. Quando Jaime racconta della vipera mandata ad Approdo del Re, Doran fulmina Ellaria con lo sguardo. Doran non farà decapitare Jaime: ha visto che cosa fa la guerra e non ne vuole, e brinda a re [[tommen-baratheon|Tommen]]. Myrcella tornerà ad Approdo del Re, e Trystane con lei, a prendere il seggio di [[oberyn-martell|Oberyn]], fratello di Doran, nel concilio ristretto e a mantenere il fidanzamento. Quando Ellaria dice che a Doran manca la spina dorsale, Doran la avverte a bassa voce. Più tardi, nel cortile, Doran fa scegliere a Ellaria tra la fedeltà e la morte: Ellaria si inginocchia, e Doran la perdona, ma non concede terze possibilità.',
+        en: 'Prince Doran receives [[jaime-lannister|Jaime Lannister]] in a solar of the Water Gardens, with [[ellaria-sand|Ellaria]], his son [[trystane-martell|Trystane]] and [[myrcella-baratheon|Myrcella]]. When Jaime tells of the viper sent to King’s Landing, Doran glares at Ellaria. Doran will not behead Jaime: he has seen what war does and wants none, and he toasts King [[tommen-baratheon|Tommen]]. Myrcella will go back to King’s Landing, and Trystane with her, to take the seat of his uncle, Doran’s brother [[oberyn-martell|Oberyn]], on the small council and keep the betrothal. When Ellaria says Doran has no spine, Doran quietly warns her. Later, in the courtyard, Doran makes Ellaria choose between allegiance and death: Ellaria kneels, and Doran forgives her, but grants no third chance.',
+      },
+    ),
+    inBooks(
+      [49, 266],
+      { it: 'I piani del principe', en: 'The prince’s plans' },
+      {
+        it: 'Il principe Doran fa portare la figlia [[arianne-martell|Arianne]] giù dalla Torre della Lancia da [[areo-hotah|Areo Hotah]]. [[gerold-dayne|Gerold Dayne]] non è stato preso, e la cicatrice che ha lasciato alla principessa [[myrcella-baratheon|Myrcella]], pupilla della loro casa, disonora i Martell. Dorne, ammette Doran, è il meno popoloso dei Sette Regni e non sopravvivrebbe a una guerra aperta con il Trono di Spade, e ser [[balon-swann|Balon Swann]] è in viaggio verso Lancia del Sole. Doran non ha imprigionato i compagni di Arianne, ma li ha mandati lontano, e non le dice chi l’ha tradita. Le rivela che lavora alla rovina di lord [[tywin-lannister|Tywin]] da quando ha saputo di Elia e dei suoi figli, che Dorne sarà di Arianne e che l’aveva promessa al principe [[viserys-targaryen|Viserys]]. Quentyn, il fratello di Arianne, è oltremare per volere di Doran.',
+        en: 'Prince Doran has [[areo-hotah|Areo Hotah]] bring his daughter [[arianne-martell|Arianne]] down from the Spear Tower. [[gerold-dayne|Gerold Dayne]] has not been caught, and the scar he left on Princess [[myrcella-baratheon|Myrcella]], a ward of their house, dishonours the Martells. Dorne, Doran admits, is the least populous of the Seven Kingdoms and could not survive open war with the Iron Throne, and Ser [[balon-swann|Balon Swann]] is on his way to Sunspear. Doran has not imprisoned Arianne’s companions but sent them away, and will not tell her who betrayed her. He tells her that he has worked at Lord [[tywin-lannister|Tywin]]’s downfall since he heard of Elia and her children, that Dorne will be Arianne’s, and that he had promised her to Prince [[viserys-targaryen|Viserys]]. Arianne’s brother Quentyn is overseas on Doran’s errand.',
+      },
+    ),
+  ],
+  'areo-hotah': [
+    inBooks(
+      [46, 228],
+      { it: 'Il capitano delle guardie', en: 'The captain of guards' },
+      {
+        it: 'Areo Hotah è il capitano delle guardie del principe [[doran-martell|Doran]] ai Giardini dell’Acqua. Quando [[obara-sand|Obara Sand]] viene a cercare il principe, Areo le sbarra la strada, finché Doran non la fa entrare prima che vengano alle mani. Doran dice ad Areo che deve tornare lui stesso a Lancia del Sole, e Areo gli ricorda che lì c’è la principessa [[myrcella-baratheon|Myrcella]] e che [[arys-oakheart|ser Arys Oakheart]] scrive alla regina [[cersei-lannister|Cersei]]. Areo pensa che un giorno lui e quel cavaliere incroceranno le spade, e che Areo lo ucciderà. Nella sala del trono, quando [[tyene-sand|Tyene]] allunga la mano verso lo zio, Areo batte il calcio dell’ascia sul pavimento e la fa scendere dal palco. Poi, per ordine di Doran, Areo fa rinchiudere Obara, [[nymeria-sand|Nym]] e Tyene nella Torre della Lancia.',
+        en: 'Areo Hotah is the captain of [[doran-martell|Prince Doran]]’s guards at the Water Gardens. When [[obara-sand|Obara Sand]] comes to see the prince, Areo bars her way, until Doran calls her in before they come to blows. Doran tells Areo that he himself must go back to Sunspear, and Areo reminds Doran that Princess [[myrcella-baratheon|Myrcella]] is there and that [[arys-oakheart|Ser Arys Oakheart]] writes to Queen [[cersei-lannister|Cersei]]. Areo thinks that one day he and that knight will cross swords, and that Areo will kill him. In the throne room, when [[tyene-sand|Tyene]] reaches out to her uncle, Areo brings the butt of his longaxe down on the floor and orders her off the dais. Then, on Doran’s orders, Areo has Obara, [[nymeria-sand|Nym]] and Tyene locked in the Spear Tower.',
+      },
+    ),
+    onScreen(
+      [46, 247],
+      { it: 'Le guardie nei giardini', en: 'Guards in the gardens' },
+      {
+        it: 'Areo Hotah è con il principe [[doran-martell|Doran]] sopra i Giardini dell’Acqua e guarda [[myrcella-baratheon|Myrcella]] passeggiare con il figlio del principe, [[trystane-martell|Trystane]]. Doran dice che il fidanzamento è pericoloso e che devono proteggere i due ragazzi, e chiede ad Areo se ricorda ancora come si usa la sua ascia dal lungo manico. Areo gli assicura di sì. Quando [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]] cercano di portare via Myrcella e le Serpi delle Sabbie li attaccano, Areo e le guardie del principe li circondano tutti e li costringono a gettare le armi. Jaime, Bronn, [[ellaria-sand|Ellaria]] e le Serpi delle Sabbie vengono arrestati.',
+        en: 'Areo Hotah stands with [[doran-martell|Prince Doran]] above the Water Gardens, watching [[myrcella-baratheon|Myrcella]] walk with the prince’s son, [[trystane-martell|Trystane]]. Doran says that the betrothal is dangerous and that they must protect the pair, and asks whether Areo still remembers how to use his longaxe. Areo assures him that he does. When [[jaime-lannister|Jaime Lannister]] and [[bronn|Bronn]] try to take Myrcella and the Sand Snakes attack them, Areo and the prince’s guards surround them all and force them to drop their weapons. Jaime, Bronn, [[ellaria-sand|Ellaria]] and the Sand Snakes are taken into custody.',
+      },
+    ),
+    inBooks(
+      [46, 247],
+      { it: 'La chiatta sul Sangue Verde', en: 'The barge on the Greenblood' },
+      {
+        it: 'Sul Sangue Verde, Areo Hotah aspetta nella cabina della chiatta su cui la principessa [[arianne-martell|Arianne]] vuole portare [[myrcella-baratheon|Myrcella]] verso ovest. Quando i cavalieri si avvicinano, Areo esce con una dozzina di balestrieri. [[arys-oakheart|Ser Arys Oakheart]] carica la barca: colpito da diversi dardi, raggiunge il ponte e cade sotto l’ascia di Areo. Areo manda dei cavalieri all’inseguimento di [[gerold-dayne|Gerold Dayne]], che è fuggito. Myrcella è carponi, con il sangue che le cola lungo le braccia. Arianne viene portata davanti ad Areo e lo implora di dirle come il padre abbia scoperto il piano; Areo le risponde soltanto che qualcuno ha parlato.',
+        en: 'On the Greenblood, Areo Hotah waits in the cabin of the barge on which [[arianne-martell|Princess Arianne]] means to take [[myrcella-baratheon|Myrcella]] west. When the riders draw near, Areo steps out with a dozen crossbowmen. [[arys-oakheart|Ser Arys Oakheart]] charges the boat: struck by several bolts, Arys reaches the deck and falls to Areo’s longaxe. Areo sends horsemen after [[gerold-dayne|Gerold Dayne]], who has fled. Myrcella is on her hands and knees, blood streaming down her arms. Arianne is brought before Areo and begs to know how her father learned of the plan; Areo tells her only that someone told.',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'La condizione del principe', en: 'The prince’s condition' },
+      {
+        it: 'Areo Hotah scorta [[jaime-lannister|Jaime Lannister]] nel salotto dove il principe [[doran-martell|Doran]] lo riceve. Più tardi Areo porta [[bronn|Bronn]] dalle celle al salotto, dove Bronn chiede scusa a [[trystane-martell|Trystane]] per averlo colpito. I Martell lasceranno partire Bronn con Jaime a una condizione, e Areo la mette in pratica senza dire una parola: colpisce Bronn in faccia con il gomito, così forte da mandarlo a terra. Nel cortile, Areo porta [[ellaria-sand|Ellaria]] e le Serpi delle Sabbie davanti a Doran, che fa scegliere a Ellaria tra giurargli fedeltà e la morte.',
+        en: 'Areo Hotah escorts [[jaime-lannister|Jaime Lannister]] into the solar where [[doran-martell|Prince Doran]] receives him. Later Areo leads [[bronn|Bronn]] from the cells to the solar, where Bronn apologizes to [[trystane-martell|Trystane]] for hitting Trystane. The Martells will let Bronn go with Jaime on one condition, and Areo delivers it without a word, striking Bronn in the face with his elbow so hard that Bronn falls to the floor. In the courtyard, Areo brings [[ellaria-sand|Ellaria]] and the Sand Snakes before Doran, who makes Ellaria choose between swearing allegiance to him and death.',
+      },
+    ),
+  ],
+  'trystane-martell': [
+    onScreen(
+      [46, 247],
+      { it: 'Due sconosciuti', en: 'Two strangers' },
+      {
+        it: 'Trystane Martell, il figlio del principe [[doran-martell|Doran]], passeggia per i Giardini dell’Acqua con la promessa sposa, la principessa [[myrcella-baratheon|Myrcella]], mentre Doran e [[areo-hotah|Areo Hotah]] li guardano dall’alto. Mentre i due si baciano, [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]] li sorprendono in vesti dorniane, e Jaime cerca di convincere Myrcella a partire con lui. Insospettito dalle macchie di sangue sulle loro vesti, Trystane cerca di sguainare la spada, ma Bronn lo stende subito. Poi le Serpi delle Sabbie attaccano gli intrusi, finché Areo e le guardie del principe non li circondano tutti e li arrestano.',
+        en: 'Trystane Martell, [[doran-martell|Prince Doran]]’s son, strolls through the Water Gardens with his betrothed, Princess [[myrcella-baratheon|Myrcella]], while Doran and [[areo-hotah|Areo Hotah]] watch from above. As the two kiss, [[jaime-lannister|Jaime Lannister]] and [[bronn|Bronn]] come upon them in Dornish robes, and Jaime tries to convince Myrcella to leave with him. Suspicious of the bloodstains on their robes, Trystane tries to draw his sword, but Bronn quickly knocks him down. Then the Sand Snakes attack the intruders, until Areo and the prince’s guards surround them all and take them into custody.',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'Un seggio nel concilio', en: 'A seat on the council' },
+      {
+        it: 'Trystane siede accanto alla principessa [[myrcella-baratheon|Myrcella]] quando il padre, il principe [[doran-martell|Doran]], riceve [[jaime-lannister|Jaime Lannister]]. Doran accetta di rimandare Myrcella ad Approdo del Re, come ordina re [[tommen-baratheon|Tommen]], ma Trystane partirà con lei per prendere il seggio dello zio [[oberyn-martell|Oberyn]] nel concilio ristretto, e il fidanzamento resterà valido. Myrcella è felicissima. Quando si parla di [[bronn|Bronn]], che ha steso Trystane nei giardini, Trystane dice di aver imparato da Doran il valore della clemenza, ma pone una condizione: [[areo-hotah|Areo Hotah]] colpisce Bronn in faccia con il gomito, per ripagarlo.',
+        en: 'Trystane sits with Princess [[myrcella-baratheon|Myrcella]] when his father, [[doran-martell|Prince Doran]], receives [[jaime-lannister|Jaime Lannister]]. Doran agrees to send Myrcella back to King’s Landing, as King [[tommen-baratheon|Tommen]] commands, but Trystane will go with her, to take his uncle [[oberyn-martell|Oberyn]]’s seat on the small council, and the betrothal will stand. Myrcella is delighted. When talk turns to [[bronn|Bronn]], who knocked Trystane down in the gardens, Trystane says he has learned the value of mercy from Doran, but sets one condition: [[areo-hotah|Areo Hotah]] strikes Bronn in the face with his elbow, as payback.',
+      },
+    ),
+  ],
+  'obara-sand': [
+    inBooks(
+      [44, 228],
+      { it: 'Metà dell’esercito', en: 'Half the army' },
+      {
+        it: 'Obara Sand è la maggiore delle figlie bastarde di [[oberyn-martell|Oberyn Martell]]. Ai Giardini dell’Acqua Areo Hotah le sbarra la strada, finché lo zio, il principe [[doran-martell|Doran]], non la fa entrare. Obara chiede giustizia per il padre: metà dell’esercito di Dorne per marciare su Vecchia Città e bruciarla, l’altra metà alla sorella [[nymeria-sand|lady Nym]] per risalire la strada del Re. Doran risponde che Oberyn è morto in singolar tenzone e non è stato assassinato, e che lord [[tywin-lannister|Tywin]] ha promesso loro la testa di ser [[gregor-clegane|Gregor]]. Obara deride lo zio per la sua mitezza e se ne va a grandi passi, con l’ordine di aspettare la sua parola a Lancia del Sole. Più tardi Doran la fa rinchiudere in una cella in cima alla Torre della Lancia.',
+        en: 'Obara Sand is the eldest of [[oberyn-martell|Oberyn Martell]]’s bastard daughters. At the Water Gardens Areo Hotah bars her way, until her uncle, [[doran-martell|Prince Doran]], calls her in. Obara demands justice for her father: half the Dornish army, to march on Oldtown and burn it, and the other half for her sister [[nymeria-sand|Lady Nym]], to march up the kingsroad. Doran answers that Oberyn died in single combat and was not murdered, and that Lord [[tywin-lannister|Tywin]] has promised them Ser [[gregor-clegane|Gregor]]’s head. Obara mocks her uncle for his meekness and stalks off, told to await his word in Sunspear. Later Doran has her locked in a cell at the top of the Spear Tower.',
+      },
+    ),
+    onScreen(
+      [44, 239],
+      { it: 'La lancia', en: 'The spear' },
+      {
+        it: 'Obara è la maggiore delle figlie bastarde di [[oberyn-martell|Oberyn Martell]], le Serpi delle Sabbie, ed è figlia di una contadina. Fuori da Lancia del Sole, Obara e due delle sorelle incontrano [[ellaria-sand|Ellaria Sand]], che vuole uccidere [[myrcella-baratheon|Myrcella]] per scatenare una guerra. Obara racconta a Ellaria che il capitano pentoshi che ha portato [[jaime-lannister|Jaime Lannister]] a Dorne ha cercato di venderle a Planky Town la notizia dell’arrivo di Jaime, e le sorelle lo hanno sepolto fino al collo nella sabbia sotto un secchio di scorpioni. Quando Ellaria le chiede se è con lei, Obara racconta di quando Oberyn venne a prenderla, gettò la lancia ai suoi piedi, indicò le lacrime della madre di Obara e le disse di scegliere. Obara scelse la lancia tanto tempo fa, dice, e con la sua lancia trafigge la testa del capitano.',
+        en: 'Obara is the eldest of [[oberyn-martell|Oberyn Martell]]’s bastard daughters, the Sand Snakes, and the daughter of a peasant woman. Outside Sunspear, Obara and two of her sisters meet [[ellaria-sand|Ellaria Sand]], who wants to kill [[myrcella-baratheon|Myrcella]] to start a war. Obara tells Ellaria that the Pentoshi captain who brought [[jaime-lannister|Jaime Lannister]] to Dorne tried to sell her news of Jaime’s arrival in Planky Town, and the sisters have buried him to the neck in the sand under a bucket of scorpions. When Ellaria asks whether she is with her, Obara tells how Oberyn once came for her, threw his spear at her feet, pointed to her mother’s tears and told her to choose. Obara chose the spear long ago, she says, and throws hers through the captain’s head.',
+      },
+    ),
+    onScreen(
+      [46, 247],
+      { it: 'Lo scontro nei giardini', en: 'The fight in the gardens' },
+      {
+        it: 'Mandate da [[ellaria-sand|Ellaria]], Obara e due delle sorelle vanno a rapire [[myrcella-baratheon|Myrcella]] ai Giardini dell’Acqua. Trovano già lì [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]], che cercano di portarla via. Obara attacca Jaime con la lancia e lo allontana da Myrcella, mentre le sorelle combattono contro Bronn. Obara ordina a una sorella di staccarsi e prendere la principessa, ma [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] le tagliano la strada e costringono tutti a gettare le armi. Obara viene arrestata con le sorelle, Ellaria, Jaime e Bronn.',
+        en: 'Sent by [[ellaria-sand|Ellaria]], Obara and two of her sisters go to abduct [[myrcella-baratheon|Myrcella]] in the Water Gardens. They find [[jaime-lannister|Jaime Lannister]] and [[bronn|Bronn]] already there, trying to take her away. Obara attacks Jaime with her spear and drives him away from Myrcella, while her sisters fight Bronn. Obara orders one sister to break away and take the princess, but [[areo-hotah|Areo Hotah]] and [[doran-martell|Prince Doran]]’s guards cut them off and force them all to drop their weapons. Obara is taken into custody with her sisters, Ellaria, Jaime and Bronn.',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'Davanti al principe', en: 'Before the prince' },
+      {
+        it: 'Nelle celle dei Giardini dell’Acqua, Obara cerca di dormire mentre due delle sorelle si allenano a combattere per noia, e le guardie vengono a liberare [[bronn|Bronn]]. Più tardi [[areo-hotah|Areo Hotah]] porta Obara, le sorelle ed [[ellaria-sand|Ellaria]] davanti al principe [[doran-martell|Doran]], nel cortile. Doran lascia a Ellaria la scelta tra giurargli fedeltà e la morte. Trattenendo le lacrime, Ellaria si inginocchia e gli bacia la mano, e Doran la perdona, avvertendola che non crede nelle terze possibilità.',
+        en: 'In the cells of the Water Gardens, Obara tries to sleep while two of her sisters spar out of boredom, and the guards come to free [[bronn|Bronn]]. Later [[areo-hotah|Areo Hotah]] brings Obara, her sisters and [[ellaria-sand|Ellaria]] before [[doran-martell|Prince Doran]] in the courtyard. Doran gives Ellaria the choice between swearing allegiance to him and death. Holding back tears, Ellaria kneels and kisses his hand, and Doran forgives her, warning that he does not believe in third chances.',
+      },
+    ),
+  ],
+  'nymeria-sand': [
+    inBooks(
+      [42, 228],
+      { it: 'Diciassette anni', en: 'Seventeen years' },
+      {
+        it: 'Sulla strada del ritorno verso Lancia del Sole, il seguito del principe Doran incontra lady Nym, una delle figlie bastarde di [[oberyn-martell|Oberyn Martell]]. È molto più diplomatica della sorella maggiore Obara, ma decisa quanto lei a vendicare il padre. Nym si fa beffe della guerra chiesta da Obara: le basta la sorella [[tyene-sand|Tyene]], e insieme uccideranno la regina [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]], lord [[tywin-lannister|Tywin]] e re [[tommen-baratheon|Tommen]]. Doran dice che Oberyn doveva soltanto prendere la misura della corte di [[joffrey-baratheon|Joffrey]], non vendicare Elia. Nym risponde che le sorelle e lei non aspetteranno diciassette anni per la loro vendetta. Più tardi Doran fa rinchiudere Nym nella Torre della Lancia.',
+        en: 'On the road back to Sunspear, Prince Doran’s party comes upon Lady Nym, one of [[oberyn-martell|Oberyn Martell]]’s bastard daughters. She is far more tactful than her elder sister Obara, but just as set on avenging their father. Nym scoffs at Obara’s call for war: she needs only her sister [[tyene-sand|Tyene]], and the two of them will kill Queen [[cersei-lannister|Cersei]], [[jaime-lannister|Jaime]], Lord [[tywin-lannister|Tywin]] and King [[tommen-baratheon|Tommen]]. Doran says that Oberyn was only meant to take the measure of [[joffrey-baratheon|Joffrey]]’s court, not to avenge Elia. Nym answers that her sisters and she will not wait seventeen years for their vengeance. Later Doran has Nym locked in the Spear Tower.',
+      },
+    ),
+  ],
+  'tyene-sand': [
+    inBooks(
+      [42, 228],
+      { it: 'Il ricamo', en: 'The embroidery' },
+      {
+        it: 'Tyene Sand, un’altra delle figlie bastarde di [[oberyn-martell|Oberyn Martell]], aspetta lo zio, il principe Doran, nella sala del trono di Lancia del Sole, ricamando. Gli offre la stoffa, che ritrae il padre su un destriero delle sabbie, perché Doran non dimentichi Oberyn. Lo esorta a dare subito in sposa [[myrcella-baratheon|Myrcella]] al figlio Trystane e a incoronarla, come si usa a Dorne: la regina reggente e Alto Giardino marcerebbero su Dorne e si dissanguerebbero nei suoi passi e nei suoi deserti. Quando Tyene allunga la mano verso lo zio, il capitano delle guardie batte il calcio dell’ascia sul pavimento e le ordina di scendere dal palco. Dopo che se n’è andata, un maestro controlla che il principe non sia stato punto dagli aghi di Tyene. Poco dopo Doran la fa rinchiudere nella Torre della Lancia.',
+        en: 'Tyene Sand, another of [[oberyn-martell|Oberyn Martell]]’s bastard daughters, waits for her uncle, Prince Doran, in the throne room at Sunspear, embroidering. She offers him the cloth, which shows her father on a sand steed, so that Doran will not forget Oberyn. She urges him to wed his son Trystane to [[myrcella-baratheon|Myrcella]] now and crown her, as is the Dornish way: the queen regent and Highgarden would march on Dorne and bleed in its passes and deserts. When Tyene reaches out to her uncle, the captain of his guards brings the butt of his longaxe down on the floor and orders her off the dais. After she leaves, a maester checks the prince for pricks from her needles. Soon after, Doran has her locked in the Spear Tower.',
+      },
+    ),
+  ],
+  'arianne-martell': [
+    inBooks(
+      [42, 228],
+      { it: 'Il ritorno del principe', en: 'The prince comes home' },
+      {
+        it: 'Il principe Doran torna dai Giardini dell’Acqua a Lancia del Sole, dove la folla assale il suo seguito chiedendo vendetta per la Vipera Rossa, suo fratello [[oberyn-martell|Oberyn]]. Al Palazzo Vecchio la figlia di Doran, la principessa Arianne, accoglie il padre e gli dice che la cugina [[tyene-sand|Tyene Sand]] lo aspetta nella sala del trono. Tyene esorta Doran a incoronare la principessa [[myrcella-baratheon|Myrcella]]. Poco dopo Doran fa rinchiudere Tyene e le sorellastre, Obara e [[nymeria-sand|lady Nym]], nella Torre della Lancia, e confina ai Giardini dell’Acqua le figlie piccole di [[ellaria-sand|Ellaria]].',
+        en: 'Prince Doran returns from the Water Gardens to Sunspear, where townspeople accost his retinue, calling for vengeance for the Red Viper, his brother [[oberyn-martell|Oberyn]]. In the Old Palace, Doran’s daughter, Princess Arianne, greets her father and tells him that her cousin [[tyene-sand|Tyene Sand]] awaits him in the throne room. Tyene urges Doran to crown Princess [[myrcella-baratheon|Myrcella]]. Soon after, Doran has Tyene and her half-sisters, Obara and [[nymeria-sand|Lady Nym]], locked in the Spear Tower, and confines [[ellaria-sand|Ellaria]]’s young daughters to the Water Gardens.',
+      },
+    ),
+    inBooks(
+      [42, 239],
+      { it: 'Un incontro segreto', en: 'A secret meeting' },
+      {
+        it: 'In un luogo segreto di Lancia del Sole, Arianne incontra il suo amante, [[arys-oakheart|ser Arys Oakheart]], venuto con l’intenzione di chiudere la loro storia. Arianne risponde a ogni suo dubbio: altri cavalieri della Guardia reale hanno infranto i voti, e lo disonorano i mostri che ha servito. Gli dice che a Dorne regna il primogenito, quindi il trono spetterebbe a [[myrcella-baratheon|Myrcella]] e non al fratello [[tommen-baratheon|Tommen]], e che il principe Doran vuole portare Myrcella ai Giardini dell’Acqua per tenerla lontana da chi vorrebbe incoronarla. Se le Serpi delle Sabbie possono essere rinchiuse per averlo voluto, dice Arianne, può esserlo anche lei. Crede che il fratello Quentyn, a cui una lettera del padre prometteva Dorne, sia oltre il Mare Stretto ad assoldare la Compagnia Dorata. Arys giura di difendere il diritto di Myrcella al trono, e quello di Arianne.',
+        en: 'In a secret place in Sunspear, Arianne meets her lover, [[arys-oakheart|Ser Arys Oakheart]], who has come meaning to end it. Arianne answers each of his doubts: other Kingsguard broke their vows, and it is the monsters he has served that dishonour him. She tells him that in Dorne the eldest child rules, so the throne should be [[myrcella-baratheon|Myrcella]]’s and not her brother [[tommen-baratheon|Tommen]]’s, and that Prince Doran means to move Myrcella to the Water Gardens to keep her from those who would crown her. If the Sand Snakes can be locked up for wanting that, Arianne says, so can she. She believes that her brother Quentyn, whom a letter of their father’s promised Dorne, is across the narrow sea hiring the Golden Company. Arys swears to defend Myrcella’s right to rule, and Arianne’s.',
+      },
+    ),
+    inBooks(
+      [46, 247],
+      { it: 'Il pozzo di Shandystone', en: 'The well at Shandystone' },
+      {
+        it: 'A un pozzo nascosto a Shandystone, Arianne e i suoi compagni aspettano [[myrcella-baratheon|Myrcella]] e [[arys-oakheart|ser Arys]]. Arianne si fida di tutti tranne che di [[gerold-dayne|Gerold Dayne]], la Stella Nera, che le dice che il piano non funzionerà e che una guerra si comincia con l’acciaio. Quando Myrcella arriva, Arianne le presenta i compagni. Durante la cavalcata notturna verso il Sangue Verde, Arianne spiega a Myrcella che vogliono incoronarla regina, perché il fratello di Myrcella, [[tommen-baratheon|Tommen]], è nelle mani di cattivi consiglieri. Al fiume, dalla chiatta esce [[areo-hotah|Areo Hotah]] con una dozzina di balestrieri. Arys carica e cade sotto l’ascia di Areo; Gerold fugge. Arianne cade da cavallo e vede Myrcella carponi, con il sangue che le cola lungo le braccia. Davanti ad Areo, Arianne chiede come l’abbia saputo il padre, e Areo risponde soltanto che qualcuno ha parlato.',
+        en: 'At a hidden well at Shandystone, Arianne and her companions wait for [[myrcella-baratheon|Myrcella]] and [[arys-oakheart|Ser Arys]]. Arianne trusts them all except [[gerold-dayne|Gerold Dayne]], the Darkstar, who tells her the plan will not work and that a war is begun with steel. When Myrcella arrives, Arianne introduces her to the companions. On the night ride to the Greenblood, Arianne tells Myrcella that they mean to crown her queen, because Myrcella’s brother [[tommen-baratheon|Tommen]] is in the hands of evil councillors. At the river, [[areo-hotah|Areo Hotah]] steps from the barge with a dozen crossbowmen. Arys charges and falls to Areo’s longaxe; Gerold flees. Arianne falls from her horse and sees Myrcella on her hands and knees, blood streaming down her arms. Brought before Areo, Arianne asks how her father knew, and Areo answers only that someone told.',
+      },
+    ),
+    inBooks(
+      [49, 266],
+      { it: 'Settimane nella torre', en: 'Weeks in the tower' },
+      {
+        it: 'Arianne è prigioniera in cima alla Torre della Lancia. Non si aspettava che [[gerold-dayne|Gerold Dayne]] attaccasse [[myrcella-baratheon|Myrcella]]: Gerold è fuggito, ma ha lasciato una terribile cicatrice sul viso di Myrcella. Passano settimane in cui nessuno le rivolge la parola; una giovane serva accetta di portare una sua lettera a lord Fowler e non torna più. Poi [[areo-hotah|Areo Hotah]] la conduce dal padre. Il principe [[doran-martell|Doran]] le dice che la ferita di Myrcella ha disonorato la loro casa, che Dorne non sopravvivrebbe a una guerra con il Trono di Spade e che ser [[balon-swann|Balon Swann]] sta arrivando a Lancia del Sole. Arianne lo accusa di averla delusa per anni. Doran le rivela che Dorne sarà sua, che l’aveva promessa al principe [[viserys-targaryen|Viserys]] e che il fratello di Arianne, Quentyn, è oltremare per volere del padre.',
+        en: 'Arianne is a prisoner at the top of the Spear Tower. She never expected [[gerold-dayne|Gerold Dayne]] to attack [[myrcella-baratheon|Myrcella]]: Gerold escaped, but left a terrible scar on Myrcella’s face. Weeks pass with no one speaking to her; a young serving girl agrees to carry a letter of hers to Lord Fowler and never comes back. Then [[areo-hotah|Areo Hotah]] brings her before her father. [[doran-martell|Prince Doran]] tells her that Myrcella’s wound has dishonoured their house, that Dorne could not survive a war with the Iron Throne, and that Ser [[balon-swann|Balon Swann]] is on his way to Sunspear. Arianne tells him he has disappointed her for years. Doran reveals that Dorne will be hers, that he had promised her to Prince [[viserys-targaryen|Viserys]], and that Arianne’s brother Quentyn is overseas on their father’s errand.',
+      },
+    ),
+  ],
+  'gerold-dayne': [
+    inBooks(
+      [46, 247],
+      { it: 'La Stella Nera', en: 'The Darkstar' },
+      {
+        it: 'Gerold Dayne, la Stella Nera, cavaliere di Alto Eremo, aspetta con la principessa [[arianne-martell|Arianne]] e i suoi compagni a un pozzo nascosto a Shandystone. Arianne non è sicura di lui, ma potrebbe avere bisogno della sua spada e del suo castello. Gerold le dice che il piano per incoronare [[myrcella-baratheon|Myrcella]] non andrà come Arianne spera, sguaina la spada e dice che una guerra si comincia con l’acciaio. Quando Myrcella arriva e lo conosce, ricorda Arthur Dayne, il famoso cugino di Gerold, e la cosa lo irrita. Sul Sangue Verde [[areo-hotah|Areo Hotah]] fa scattare la trappola con i suoi balestrieri, e Gerold fugge, inseguito dai cavalieri di Areo.',
+        en: 'Gerold Dayne, the Darkstar, a knight of High Hermitage, waits with [[arianne-martell|Princess Arianne]] and her companions at a hidden well at Shandystone. Arianne is unsure of him, but may need his sword and his castle. Gerold tells her the scheme to crown [[myrcella-baratheon|Myrcella]] will not go as Arianne hopes, draws his sword and says that a war is begun with steel. When Myrcella arrives and meets him, she recalls Arthur Dayne, Gerold’s famous cousin, which irks him. On the Greenblood [[areo-hotah|Areo Hotah]] springs his trap with crossbowmen, and Gerold flees, with Areo’s horsemen sent after him.',
+      },
+    ),
+    inBooks(
+      [49, 266],
+      { it: 'La cicatrice', en: 'The scar' },
+      {
+        it: 'Si scopre ora che sul Sangue Verde Gerold ha colpito [[myrcella-baratheon|Myrcella]]: il colpo non l’ha decapitata, ma le ha lasciato una terribile cicatrice sul viso. Gerold è sfuggito agli uomini di [[areo-hotah|Areo Hotah]] e non è stato preso. La principessa [[arianne-martell|Arianne]], prigioniera nella Torre della Lancia, non si aspettava quell’attacco. Il principe [[doran-martell|Doran]] dice ad Arianne che la ferita inflitta da Gerold a Myrcella, pupilla della loro casa, ha portato ai Martell soltanto disonore.',
+        en: 'Gerold, it now turns out, struck at [[myrcella-baratheon|Myrcella]] on the Greenblood: the blow missed her neck but left a terrible scar on her face. He has escaped [[areo-hotah|Areo Hotah]]’s men and has not been caught. [[arianne-martell|Princess Arianne]], held in the Spear Tower, never expected the attack. [[doran-martell|Prince Doran]] tells Arianne that the wound Gerold gave Myrcella, a ward of their house, has brought the Martells nothing but dishonour.',
       },
     ),
   ],

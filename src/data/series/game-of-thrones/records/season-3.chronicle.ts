@@ -771,6 +771,49 @@ export const season3Chronicles = {
         en: '[[tyrion-lannister|Tyrion]], on trial for the king’s murder, demands a trial by battle and names [[oberyn-martell|Oberyn]], one of his judges, as his champion against the queen’s, [[gregor-clegane|Gregor Clegane]]. The next morning Ellaria is in the outer yard of the Red Keep, where Oberyn fights with a spear and light armour, accusing Gregor of the rape and murder of Elia, the prince’s sister, and the killing of her children. Oberyn wounds Gregor badly, but Gregor drags him down and kills him with his bare hands, admitting to the murders. Ellaria wails in terror at her lover’s death.',
       },
     ),
+    // Dorne, the fifth stage (#1867), the show alone: A Feast for Crows only
+    // mentions her. A show story sits at the chapter its episode adapts
+    // (`season-5.chronicle.ts`).
+    onScreen(
+      [42, 228],
+      { it: 'Un pezzo alla volta', en: 'Piece by piece' },
+      {
+        it: 'Tornata a Dorne, ai Giardini dell’Acqua, Ellaria pretende in modo sgarbato di parlare con il principe che governa Dorne. La guardia del principe le sbarra la strada, ma il principe la lascia passare. Ellaria vuole prendere la principessa [[myrcella-baratheon|Myrcella]], che è nei giardini con il suo promesso sposo, e mandarla a [[cersei-lannister|Cersei]] un pezzo alla volta, per vendicare la morte di [[oberyn-martell|Oberyn]]. Il principe rifiuta: Oberyn è morto in un processo per combattimento, quindi la sua morte è legittima e non un assassinio, e finché governerà lui Dorne non mutilerà dei bambini, anche se le Serpi delle Sabbie stanno con Ellaria. Ellaria gli chiede per quanto tempo crede di governare ancora, ed esce infuriata.',
+        en: 'Back in Dorne, at the Water Gardens, Ellaria rudely demands to see the ruling Prince of Dorne. The prince’s bodyguard blocks her path, but the prince lets her pass. She wants to take Princess [[myrcella-baratheon|Myrcella]], who is in the gardens with her betrothed, and send her to [[cersei-lannister|Cersei]] piece by piece, as revenge for [[oberyn-martell|Oberyn]]’s death. The prince refuses: Oberyn died in a trial by combat, so his death was lawful and no murder, and Dorne will not mutilate children while the prince rules, even if the Sand Snakes side with Ellaria. Ellaria asks how long he expects to rule, and storms out.',
+      },
+    ),
+    onScreen(
+      [44, 239],
+      { it: 'La corsa per Myrcella', en: 'The race for Myrcella' },
+      {
+        it: 'Fuori da Lancia del Sole, Ellaria incontra tre delle Serpi delle Sabbie, le figlie bastarde di [[oberyn-martell|Oberyn]], tra cui la maggiore, [[obara-sand|Obara]]. Dice loro che il principe [[doran-martell|Doran]] non chiamerà a raccolta gli eserciti di Dorne per vendicare Oberyn. Per cominciare una guerra non serve un esercito: basta uccidere la figlia di [[cersei-lannister|Cersei]], [[myrcella-baratheon|Myrcella]]. Obara rivela che il capitano pentoshi che ha portato [[jaime-lannister|Jaime Lannister]] a Dorne ha cercato di venderle la notizia dell’arrivo di Jaime; le sorelle lo hanno sepolto fino al collo nella sabbia, sotto un secchio di scorpioni. Ora è una corsa tra Jaime e loro per arrivare a Myrcella. Ellaria chiede se sono con lei, e tutte e tre rispondono di sì.',
+        en: 'Outside Sunspear, Ellaria meets three of the Sand Snakes, [[oberyn-martell|Oberyn]]’s bastard daughters, among them the eldest, [[obara-sand|Obara]]. She tells them that [[doran-martell|Prince Doran]] will not raise Dorne’s armies to avenge Oberyn. To start a war they need no army: they need only kill [[cersei-lannister|Cersei]]’s daughter, [[myrcella-baratheon|Myrcella]]. Obara reveals that the Pentoshi captain who brought [[jaime-lannister|Jaime Lannister]] to Dorne tried to sell her news of Jaime’s arrival; the sisters have buried the man to the neck in the sand, under a bucket of scorpions. Now it is a race to Myrcella between Jaime and themselves. Ellaria asks whether they are with her, and all three say yes.',
+      },
+    ),
+    onScreen(
+      [46, 247],
+      { it: 'Per Oberyn', en: 'For Oberyn' },
+      {
+        it: 'Dentro i Giardini dell’Acqua, Ellaria manda le Serpi delle Sabbie a rapire [[myrcella-baratheon|Myrcella]], per [[oberyn-martell|Oberyn]]. Le sorelle trovano la principessa con [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]], venuti a prenderla travestiti da dorniani, e li attaccano. [[obara-sand|Obara]] allontana Jaime da Myrcella con la lancia e ordina a una sorella di prendere la ragazza. Ma [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] tagliano loro la strada e costringono tutti a gettare le armi. Ellaria, le Serpi delle Sabbie, Jaime e Bronn vengono arrestati.',
+        en: 'Inside the Water Gardens, Ellaria sends the Sand Snakes to abduct [[myrcella-baratheon|Myrcella]], for [[oberyn-martell|Oberyn]]’s sake. The sisters find the princess with [[jaime-lannister|Jaime Lannister]] and [[bronn|Bronn]], who have come for her in Dornish disguise, and attack them. [[obara-sand|Obara]] drives Jaime away from Myrcella with her spear, and orders one of her sisters to take the girl. But [[areo-hotah|Areo Hotah]] and [[doran-martell|Prince Doran]]’s guards cut them off and force everyone to drop their weapons. Ellaria, the Sand Snakes, Jaime and Bronn are all taken into custody.',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'Una seconda possibilità', en: 'A second chance' },
+      {
+        it: 'Il principe [[doran-martell|Doran]] riceve [[jaime-lannister|Jaime Lannister]] alla presenza di Ellaria. Quando sente della vipera mandata ad Approdo del Re, Doran fulmina Ellaria con lo sguardo. Doran brinda a re [[tommen-baratheon|Tommen]], ed Ellaria versa il vino sul pavimento. Ellaria dice a Doran che non ha spina dorsale, e Doran la avverte a bassa voce che, se gli parlerà ancora così, la sua vita non sarà lunga. Nel cortile, Doran fa scegliere a Ellaria tra la fedeltà e la morte, ed Ellaria si inginocchia e gli bacia la mano; Doran la perdona, ma non concede una terza possibilità. Più tardi Ellaria dice a Jaime di sapere che [[myrcella-baratheon|Myrcella]] non ha avuto parte nella morte di [[oberyn-martell|Oberyn]].',
+        en: '[[doran-martell|Prince Doran]] receives [[jaime-lannister|Jaime Lannister]] with Ellaria present. When he hears of the viper sent to King’s Landing, Doran glares at Ellaria. Doran toasts King [[tommen-baratheon|Tommen]], and Ellaria pours her wine onto the floor. Ellaria tells Doran that he has no spine, and Doran quietly warns her that if she speaks to him that way again, her life will not be long. In the courtyard, Doran makes Ellaria choose between allegiance and death, and Ellaria kneels and kisses his hand; Doran forgives her, but grants no third chance. Later Ellaria tells Jaime that she knows [[myrcella-baratheon|Myrcella]] had no part in [[oberyn-martell|Oberyn]]’s death.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Saluti al molo', en: 'Goodbye at the dock' },
+      {
+        it: 'A un molo di Dorne, Ellaria e i Martell salutano [[jaime-lannister|Jaime Lannister]], [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] e [[trystane-martell|Trystane]], in partenza per Approdo del Re. Salutandola, Ellaria bacia Myrcella sulle labbra. In mare, a bordo della nave, a Myrcella esce sangue dal naso e la ragazza si accascia tra le braccia di Jaime. A riva, Ellaria si asciuga il sangue dal proprio naso e prende l’antidoto del veleno che le ricopriva le labbra.',
+        en: 'At a dock in Dorne, Ellaria and the Martells see off [[jaime-lannister|Jaime Lannister]], [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] and [[trystane-martell|Trystane]], who sail for King’s Landing. Saying goodbye, Ellaria kisses Myrcella on the lips. Out at sea, aboard the ship, Myrcella’s nose starts to bleed and she collapses in Jaime’s arms. Back on shore, Ellaria wipes the blood from her own nose and takes the antidote to the poison that coated her lips.',
+      },
+    ),
   ],
   // Robb's war and the Riverlands (#1661). The show and the books tell the
   // riverlands in different scenes, with different people: the show has

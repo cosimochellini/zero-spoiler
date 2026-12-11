@@ -123,16 +123,16 @@ Steps in the module that first filed each, as episode / site chapter.
   Bracken, and Jaime takes him to Dorne). Books: "Knight wed to Lollys
   Stokeworth" (Jaime II: he lives at Stokeworth and names Lollys's son Tyrion
   Tanner). "Lord of Stokeworth" at 262, books only (Cersei VIII; 44 orders it).
-  Show only: `captured` at 46 and `alive` at 49, ordered at 247 and 266.
+  Show only: `captured` at 46 and `alive` at 49, ordered at 247 and 310.
 - Jaime Lannister (`season-1.ts`): show only, `captured` at 46 and `alive` at 49
-  (Doran receives him), ordered at 247 and 266.
+  (Doran receives him), ordered at 247 and 310.
 - Lollys Stokeworth (`season-2.ts`, books only): her role becomes a timeline;
   "Ser Bronn's wife" at 242 (Jaime II) and "Lady of Stokeworth" at 262 (Cersei
   VIII), ordered at 42 and 44 (A Wiki of Ice and Fire, Lollys Stokeworth).
 - Ellaria Sand (`season-3.ts`): her role becomes a timeline; "Oberyn Martell's
   paramour, bent on avenging him" at 42, show only (ordered at 228, which the
   episode adapts with Obara in her place); `captured` at 46 and `alive` at 49,
-  show only (she swears allegiance to Doran), ordered at 247 and 266.
+  show only (she swears allegiance to Doran), ordered at 247 and 310.
 
 Not stepped:
 
