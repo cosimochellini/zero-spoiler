@@ -3523,7 +3523,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '42:277': {
       source: EPISODE_42,
-      note: 'Show: the Flatlands synopsis (GOT502) and the Varys page (GOT502): the large carriage, Tyrion drinking, Meereen by way of Volantis, the effective acting Hand, the eunuch and the dwarf as outsiders who enjoyed accumulating power but walled themselves off and were never satisfied, tired of the box, the lordship for his head, and every dwarf in the world. Tyrion II (site 277), which the episode page lists for the journey, orders it (#852).',
+      note: 'Show: the Flatlands synopsis (GOT502) and the Varys page (GOT502): the large carriage, Tyrion drinking, Meereen by way of Volantis, the effective acting Hand, the eunuch and the dwarf as outsiders who enjoyed accumulating power but walled themselves off and were never satisfied, tired of the box, the lordship for his head, and every dwarf in the world; the House of Black and White synopsis (GOT502): Cersei announcing that the king has declared Qyburn the new Master of Whisperers. Tyrion II (site 277), which the episode page lists for the journey, orders it (#852).',
     },
     '43:294': {
       source: EPISODE_43,
@@ -3531,7 +3531,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '50:327': {
       source: EPISODE_50,
-      note: 'Show: the Meereen synopsis (GOT510): Daenerys gone on Drogon (GOT509), Daario keeping Grey Worm and Tyrion in the city with Missandei’s help, Tyrion watching Daario and Jorah depart, Varys walking up calmly, teasing Tyrion about abandoning him in Volantis, pleased to see him in a role that suits him, his experience running a city full of people trying to kill each other, and his little birds there to help. The Queensguard (site 327) orders it, as his role step at 50/327 does (#852).',
+      note: 'Show: the Meereen synopsis (GOT510): Daenerys gone on Drogon (GOT509), Daario keeping Grey Worm and Tyrion in the city with Missandei’s help, Tyrion watching Daario and Jorah depart, Varys walking up calmly, teasing Tyrion about abandoning him in Volantis, pleased to see him in a role that suits him, Tyrion’s experience running a city full of people trying to kill each other, and his little birds there to help. The Queensguard (site 327) orders it, as his role step at 50/327 does (#852).',
     },
   },
   'pycelle': {
