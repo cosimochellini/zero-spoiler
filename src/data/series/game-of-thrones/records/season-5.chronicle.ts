@@ -55,6 +55,36 @@ import { inBooks, onScreen } from './chronicle'
  * Reek III (304), past the stage. Lothor is the books' alone; the chapter
  * synopses never name him, so his stories rest on his own page.
  *
+ * The Wall cast (#1869) splits by medium too: the show keeps Jon's command,
+ * Stannis's household at Castle Black and Hardhome, the books Sam's voyage
+ * with Gilly and Aemon through Braavos to Oldtown. Jon's own book chapters
+ * are in A Dance with Dragons, so his only book story here is Samwell I
+ * (231). A show story sits at the chapter its episode adapts for the scene:
+ *
+ * - Jon III of A Dance with Dragons, 282, for Mance's burning in 41;
+ * - Jon XII of A Storm of Swords, 223, for the choosing in 42 (Samwell V,
+ *   222, for Denys Mallister, at his gate);
+ * - Jon II, 279, for 43 and 44 (Samwell I, 231, for Sam's letter in 44);
+ * - Samwell IV, 261, for Aemon in 45 and 47; Jon XI, 325, for the alliance
+ *   of 45; 314, Stannis's march step, for his household's 45;
+ * - Jon XIII, 341, for Hardhome in 48 and the mutiny in 50, at the gates of
+ *   Hardhome and of the mutiny steps; Jon XII, 330, for the gate of 49;
+ * - Samwell I, 231, for Sam and Gilly's 50, at their steps.
+ *
+ * Stannis's household on the march (Davos and Melisandre at 47 and 49,
+ * Shireen at 49, Selyse at 49 and 50, Melisandre at 50) is the Wall group's
+ * too, left to it by the Winterfell writer (#1870); Stannis's own 47, 49
+ * and 50 are Winterfell's. They sit where his do: 314 for 47, The King's
+ * Prize, and 344 for 49 and 50, the chapter of the show's deaths.
+ *
+ * A book story sits at the episode that adapts its chapter, or at the step
+ * it tells: 41 for the prologue (226) and Cat of the Canals (260), 42 for
+ * Samwell I (Jon's and Aemon's, 231) and Samwell III (252), 43 for Samwell
+ * II (241), 47 for Samwell IV (261), 50 for Sam's and Gilly's Samwell I and
+ * for Samwell V (271). The show's Hardhome names neither the Lord of Bones
+ * nor the giant, the Thenn, the wildling woman or the White Walkers' leader,
+ * whose names no spoken line of the season gives.
+ *
  * The Dorne cast (#1867) follows. The show sends Jaime and Bronn to the
  * Water Gardens and gives the plot to Ellaria and the Sand Snakes; the books
  * give it to Arianne, Arys Oakheart and Gerold Dayne. No scene is told the
@@ -342,6 +372,118 @@ export const season5Chronicles = {
       {
         it: 'Quando la corte lascia il Nido dell’Aquila per le Porte della Luna, il giovane [[robin-arryn|Robin]] non vuole alzarsi dal letto e tira il vaso da notte addosso a maestro Colemon, così ser Lothor va a cercare [[sansa-stark|Sansa]] perché convinca il ragazzo a uscire. Lothor aiuta a caricare le provviste nella stanza dell’argano prima di scendere dalla montagna. Sansa pensa che Lothor abbia un debole per [[mya-stone|Mya Stone]], che guida la corte giù dalla montagna, perché sorride sempre quando parla di lei; la figlia di lord Nestor dubita che abbia speranze.',
         en: 'When the Eyrie’s household leaves for the Gates of the Moon, young [[robin-arryn|Robin]] will not leave his bed and throws his chamber pot at Maester Colemon, so Ser Lothor seeks out [[sansa-stark|Sansa]] to coax the boy out. Lothor helps load supplies in the winch room before going down the mountain. Sansa thinks that Lothor fancies [[mya-stone|Mya Stone]], who leads the household down, since he always smiles when he speaks of her; Lord Nestor’s daughter doubts his chances.',
+      },
+    ),
+  ],
+  // The Wall (#1869).
+  'olly': [
+    onScreen(
+      [43, 279],
+      { it: 'La spada del Lord Comandante', en: 'The Lord Commander’s sword' },
+      {
+        it: 'Olly è l’attendente del nuovo Lord Comandante, [[jon-snow|Jon Snow]], ed è presente all’incontro di Jon con [[stannis-baratheon|Stannis]] e [[davos-seaworth|Davos]]. Davos fa recitare a Olly il giuramento dei Guardiani della notte e lo ferma allo scudo che protegge i regni degli uomini. Nella sala, quando [[janos-slynt|Janos Slynt]] rifiuta l’ordine di Jon di restaurare Guardia Grigia e insulta il Lord Comandante, Jon fa portare fuori Janos e chiede a Olly di portargli la spada. Olly guarda Jon decapitare Janos nel cortile.',
+        en: 'Olly is the steward of the new Lord Commander, [[jon-snow|Jon Snow]], and stands by at Jon’s meeting with [[stannis-baratheon|Stannis]] and [[davos-seaworth|Davos]]. Davos has Olly recite the Night’s Watch oath and stops him at the shield that guards the realms of men. In the hall, when [[janos-slynt|Janos Slynt]] refuses Jon’s order to restore Greyguard and insults Jon, the Lord Commander has Janos taken outside and calls for Olly to bring his sword. Olly watches as Jon beheads Janos in the yard.',
+      },
+    ),
+    onScreen(
+      [45, 325],
+      { it: 'Il villaggio di Olly', en: 'Olly’s village' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] propone di far passare i bruti oltre la Barriera, e [[bowen-marsh|Bowen Marsh]] ricorda quello che i bruti hanno fatto alla famiglia e agli amici di Olly nel Dono. Più tardi, nelle stanze di Jon, Olly gli chiede se intenda attirare i bruti in una trappola. Jon dice di no: nonostante tutto quello che i Guardiani hanno perso per mano dei bruti, serviranno tutti gli aiuti possibili per avere una speranza contro gli Estranei.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] proposes letting the wildlings through the Wall, and [[bowen-marsh|Bowen Marsh]] points out what the wildlings did to Olly’s family and friends in the Gift. Later, in Jon’s rooms, Olly asks whether Jon means to lure the wildlings into a trap. Jon says no: despite all that the Watch has lost to the wildlings, it will need all the help it can get to stand a chance against the White Walkers.',
+      },
+    ),
+    onScreen(
+      [48, 341],
+      { it: 'Cibo per Sam', en: 'Food for Sam' },
+      {
+        it: 'Saputo quello che è successo, Olly porta da mangiare a [[samwell-tarly|Sam]], le cui ferite sono curate da [[gilly|Gilly]]. Uscita Gilly, Olly chiede perché [[jon-snow|Jon]] voglia allearsi con i bruti, soprattutto con [[tormund|Tormund]], che ha guidato la razzia in cui sono stati uccisi i genitori di Olly. Sam lo rassicura: Jon sa quello che fa, e se non ci riesce, né i Guardiani né Westeros hanno speranza contro gli Estranei. Jon torna sempre, dice Sam. Olly non sembra convinto.',
+        en: 'Having heard what happened, Olly brings food to [[samwell-tarly|Sam]], whose wounds [[gilly|Gilly]] is tending. Once Gilly leaves, Olly asks why [[jon-snow|Jon]] would join forces with the wildlings, above all with [[tormund|Tormund]], who led the raid in which Olly’s parents were killed. Sam reassures him that Jon knows what he is doing, and that unless Jon succeeds, neither the Watch nor Westeros stands a chance against the White Walkers. Jon always comes back, Sam says. Olly does not look convinced.',
+      },
+    ),
+    onScreen(
+      [49, 330],
+      { it: 'Un sorriso senza risposta', en: 'A smile not returned' },
+      {
+        it: 'Il Lord Comandante [[jon-snow|Jon Snow]] torna da Aspra Dimora con migliaia di bruti, e [[alliser-thorne|Alliser Thorne]] fa aprire per loro il cancello di Castello Nero. Olly è tra i molti confratelli che guardano con disgusto i bruti che passano, e il Lord Comandante che li fa entrare. Quando Jon gli sorride, Olly se ne va arrabbiato.',
+        en: 'Lord Commander [[jon-snow|Jon Snow]] comes back from Hardhome with thousands of wildlings, and [[alliser-thorne|Alliser Thorne]] has the gate of Castle Black opened for them. Olly is among the many brothers who watch with disgust as the wildlings pass, and as their Lord Commander lets them in. When Jon smiles at Olly, the boy walks away angrily.',
+      },
+    ),
+    onScreen(
+      [50, 341],
+      { it: 'Notizie di Benjen', en: 'Word of Benjen' },
+      {
+        it: 'Olly viene mandato nella stanza del Lord Comandante [[jon-snow|Jon Snow]] a dirgli che un bruto sa dove si trova lo zio di Jon, [[benjen-stark|Benjen]], scomparso da tempo. Jon corre fuori con [[alliser-thorne|Alliser Thorne]] e trova un cartello con la scritta traditore. Alliser pugnala Jon per primo, e gli altri confratelli lo seguono, uno dopo l’altro. Olly arriva per ultimo, in lacrime. Jon pronuncia a fatica il nome di Olly, e Olly sferra il colpo finale. I confratelli lasciano Jon a morire da solo nella neve.',
+        en: 'Olly is sent to Lord Commander [[jon-snow|Jon Snow]]’s room to tell him that a wildling knows where Jon’s long-missing uncle [[benjen-stark|Benjen]] is. Jon hurries out with [[alliser-thorne|Alliser Thorne]] and finds a placard reading traitor. Alliser stabs Jon first, and the other brothers follow, one after another. Olly comes last, in tears. Jon gasps Olly’s name, and Olly delivers the final blow. The brothers leave Jon to die alone in the snow.',
+      },
+    ),
+  ],
+  'denys-mallister': [
+    onScreen(
+      [42, 222],
+      {
+        it: 'Candidato a Lord Comandante',
+        en: 'A candidate for Lord Commander',
+      },
+      {
+        it: 'Alla scelta del nuovo Lord Comandante dei Guardiani della notte, dopo che [[janos-slynt|Janos Slynt]] ha proposto [[alliser-thorne|Alliser Thorne]], un confratello propone Denys, comandante della Torre delle Ombre. Poi [[samwell-tarly|Sam]] propone [[jon-snow|Jon Snow]]. Al conteggio dei voti Jon e Alliser sono pari, e maestro [[aemon|Aemon]] dà il voto decisivo a Jon. Denys perde, e saluta Jon per congratularsi con lui.',
+        en: 'Denys, Commander of the Shadow Tower, is put forward by a brother at the choosing of the new Lord Commander of the Night’s Watch, after [[janos-slynt|Janos Slynt]] names [[alliser-thorne|Alliser Thorne]]. [[samwell-tarly|Sam]] then names [[jon-snow|Jon Snow]]. When the votes are counted, Jon and Alliser are tied, and Maester [[aemon|Aemon]] casts the deciding vote for Jon. Denys loses, and salutes Jon to congratulate him.',
+      },
+    ),
+  ],
+  'xhondo': [
+    inBooks(
+      [42, 252],
+      { it: 'Un tuffo nel canale', en: 'A dive into the canal' },
+      {
+        it: 'Xhondo, un uomo enorme delle Isole dell’Estate, secondo su una nave del suo paese, sta giocando a tessere in un bordello di Braavos quando [[samwell-tarly|Sam]] si batte con [[dareon|Dareon]], che ha abbandonato i Guardiani della notte. Sam viene gettato nel canale e per poco non annega. Xhondo si tuffa, lo tira fuori e gli fa sputare l’acqua dai polmoni. Poi Xhondo dice a Sam di sapere dei draghi di cui Sam va chiedendo per conto di maestro [[aemon|Aemon]].',
+        en: 'Xhondo, a huge Summer Islander and mate on a ship from the Summer Isles, is playing tiles at a brothel in Braavos when [[samwell-tarly|Sam]] fights [[dareon|Dareon]], who has given up the Night’s Watch. Sam is thrown into the canal and almost drowns. Xhondo dives in after him, pulls him out and pounds the water from his lungs. Then Xhondo tells Sam that he knows of the dragons Sam has been asking about on behalf of Maester [[aemon|Aemon]].',
+      },
+    ),
+    inBooks(
+      [47, 261],
+      { it: 'Il mantello rovinato', en: 'The ruined cloak' },
+      {
+        it: 'La notizia di [[daenerys-targaryen|Daenerys]] e dei suoi draghi, che Xhondo ha visto a Qarth, ridà forza per un po’ a maestro [[aemon|Aemon]]. Xhondo fa da interprete per il suo capitano mentre [[samwell-tarly|Sam]] paga il passaggio per Vecchia Città con quasi tutto ciò che ha, e Sam dà a Xhondo la spada e il fodero in cambio del mantello di piume rovinato nel canale. Dopo il funerale di Aemon, Xhondo fa aprire all’equipaggio un barile di rum speziato per bere alla sua memoria. Quando Sam evita [[gilly|Gilly]] per il senso di colpa, Xhondo lo trascina dalla figlia del capitano.',
+        en: 'Xhondo’s news of [[daenerys-targaryen|Daenerys]] and her dragons, which he saw in Qarth, revives Maester [[aemon|Aemon]] for a while. Xhondo translates for his captain as [[samwell-tarly|Sam]] pays for passage to Oldtown with nearly all he has, and Sam gives Xhondo his sword and scabbard for the feather cloak ruined in the canal. After Aemon’s funeral, Xhondo has the crew open a cask of spiced rum to drink to his memory. When Sam avoids [[gilly|Gilly]] out of guilt, Xhondo drags him to the captain’s daughter.',
+      },
+    ),
+    inBooks(
+      [50, 271],
+      { it: 'Relitti in mare', en: 'Wreckage at sea' },
+      {
+        it: 'Mentre la nave degli isolani dell’Estate si avvicina a Vecchia Città, Xhondo e [[samwell-tarly|Sam]] osservano i relitti di una battaglia navale nello stretto davanti a Vecchia Città. Sam si chiede chi possa essere tanto folle da compiere razzie così vicino alla città, e Xhondo indica una nave lunga mezza affondata con uno stendardo che nessuno dei due riconosce. Attraversando gli stretti di Redwyne la nave è sfuggita due volte alle navi lunghe degli uomini di ferro, e una volta le ha respinte.',
+        en: 'As the Summer Islanders’ ship nears Oldtown, Xhondo and [[samwell-tarly|Sam]] look over the wreckage of a sea battle in the sound before Oldtown. Sam wonders who would be mad enough to raid so close to Oldtown, and Xhondo points out a half-sunken longship flying a banner neither of them recognizes. On the way through the Redwyne Straits the ship has twice evaded the ironborn’s longships and once driven them off.',
+      },
+    ),
+  ],
+  'pate': [
+    inBooks(
+      [41, 226],
+      { it: 'La chiave dell’arcimaestro', en: 'The archmaester’s key' },
+      {
+        it: 'Pate siede con altri studenti della Cittadella in una locanda di Vecchia Città, dove si discute se i draghi esistano ancora, e uno di loro dice che [[daenerys-targaryen|Daenerys]] è viva. Pate aspetta un alchimista che gli ha promesso un dragone d’oro in cambio di una chiave di ferro, che Pate ha rubato dal forziere di un arcimaestro insieme a un sacchetto d’argento. L’alchimista non viene, e all’alba Pate se ne va. Per strada l’alchimista lo trova e lo porta in un vicolo. Dà a Pate la moneta. Pate consegna la chiave, si volta con la testa che gli gira e cade morto sul selciato.',
+        en: 'Pate sits with other students of the Citadel at an inn in Oldtown, where they argue over whether dragons still exist, and one of them says that [[daenerys-targaryen|Daenerys]] is alive. Pate is waiting for an alchemist who has promised him a gold dragon for an iron key, which Pate has stolen from an archmaester’s strongbox along with a sack of silver. The alchemist does not come, and at dawn Pate leaves. In the streets the alchemist finds him and leads him into an alley. He gives Pate the coin. Pate hands over the key, turns away feeling light-headed, and falls dead on the cobblestones.',
+      },
+    ),
+  ],
+  'marwyn': [
+    inBooks(
+      [50, 271],
+      { it: 'La candela di vetro', en: 'The glass candle' },
+      {
+        it: '[[alleras|Alleras]] porta [[samwell-tarly|Sam]] da Marwyn il Mago. Marwyn spiega come i Valyriani usassero il vetro di drago per la magia, e nota l’interesse di Sam per la candela di ossidiana. Sam ripete che maestro [[aemon|Aemon]] vedeva in [[daenerys-targaryen|Daenerys]] la persona promessa dalla profezia. Le profezie sono volubili e infide, dice Marwyn, ma la cosa lo incuriosisce, e avverte Sam che gli arcimaestri avrebbero potuto uccidere Aemon se Aemon avesse detto quello che pensava. Marwyn dice ad Alleras di occuparsi di Sam, e parte per la Baia degli Schiavisti per raggiungere Daenerys prima degli altri arcimaestri, raccomandando a Sam di forgiare in fretta la catena e di non parlare mai di draghi.',
+        en: '[[alleras|Alleras]] brings [[samwell-tarly|Sam]] to Marwyn the Mage. Marwyn explains how the Valyrians used dragonglass for magic, noticing Sam’s interest in the obsidian candle. Sam repeats that Maester [[aemon|Aemon]] believed [[daenerys-targaryen|Daenerys]] to be the one the prophecy promised. Prophecy is fickle and treacherous, Marwyn says, but he is intrigued, and he warns Sam that the archmaesters might have killed Aemon had Aemon spoken his mind. Marwyn tells Alleras to look after Sam, and leaves for Slaver’s Bay to reach Daenerys before the other archmaesters, advising Sam to forge his chain quickly and never speak of dragons.',
+      },
+    ),
+  ],
+  'alleras': [
+    inBooks(
+      [50, 271],
+      { it: 'La Sfinge', en: 'The Sphinx' },
+      {
+        it: 'Alla corte del siniscalco, [[samwell-tarly|Sam]], stanco di aspettare, viene avvicinato da Alleras, un accolito, che dice che per passare ci vuole un soldo e si presenta come la Sfinge. Sam racconta ad Alleras come sia arrivato a Vecchia Città, tacendo solo i segreti che ha giurato di custodire. Saputo che maestro [[aemon|Aemon]] voleva che la Cittadella sapesse di [[daenerys-targaryen|Daenerys]], Alleras dice a Sam di lasciar perdere il siniscalco: solo un arcimaestro gli crederà, [[marwyn|Marwyn]]. Marwyn affida Sam ad Alleras. Dopo, Alleras dice a Sam che il loro incontro non è stato un caso: il Mago sapeva che Sam stava arrivando.',
+        en: 'At the Seneschal’s Court, a weary [[samwell-tarly|Sam]] is approached by Alleras, an acolyte, who says it will take a penny to get past him and introduces himself as the Sphinx. Sam tells Alleras how he reached Oldtown, keeping back only the secrets he has sworn to keep. Hearing of Maester [[aemon|Aemon]]’s plea that the Citadel learn of [[daenerys-targaryen|Daenerys]], Alleras tells Sam to forget the Seneschal: only one archmaester will believe him, [[marwyn|Marwyn]]. Marwyn charges Alleras with looking after Sam. Afterwards Alleras tells Sam that their meeting was no chance: the Mage knew that Sam was coming.',
       },
     ),
   ],

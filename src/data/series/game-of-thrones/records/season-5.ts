@@ -827,6 +827,7 @@ export const season5: ThronesSaga = {
     // Thrones Wiki, Olly and "High Sparrow").
     'olly': {
       relationships: season5Relationships.olly,
+      chronicle: season5Chronicles.olly,
       role: [
         {
           episode: 43,
@@ -874,6 +875,7 @@ export const season5: ThronesSaga = {
     // of Thrones Wiki, Denys Mallister).
     'denys-mallister': {
       relationships: season5Relationships['denys-mallister'],
+      chronicle: season5Chronicles['denys-mallister'],
       role: {
         it: 'Comandante della Torre delle Ombre',
         en: 'Commander of the Shadow Tower',
@@ -900,6 +902,7 @@ export const season5: ThronesSaga = {
     // asked about (A Wiki of Ice and Fire, Chapter 26 and Xhondo).
     'xhondo': {
       relationships: season5Relationships.xhondo,
+      chronicle: season5Chronicles.xhondo,
       role: {
         it: 'Secondo su una nave delle Isole dell’Estate',
         en: 'Mate on a ship from the Summer Isles',
@@ -929,6 +932,7 @@ export const season5: ThronesSaga = {
     // ends.
     'pate': {
       relationships: season5Relationships.pate,
+      chronicle: season5Chronicles.pate,
       role: { it: 'Novizio della Cittadella', en: 'Novice of the Citadel' },
       log: {
         it: 'È arrivato alla Cittadella di Vecchia Città dalle Terre dell’Ovest, e in cinque anni non ha forgiato nemmeno un anello della sua catena. Si occupa di un vecchio arcimaestro e dei corvi dell’arcimaestro. Uno sconosciuto che si fa chiamare alchimista offre a Pate un dragone d’oro in cambio della chiave dell’arcimaestro. Pate ruba la chiave e in un vicolo riceve la moneta dall’alchimista. Pate consegna la chiave e cade morto sul selciato.',
@@ -955,6 +959,7 @@ export const season5: ThronesSaga = {
     // Wiki of Ice and Fire, Prologue, Chapter 45 and Marwyn).
     'marwyn': {
       relationships: season5Relationships.marwyn,
+      chronicle: season5Chronicles.marwyn,
       role: {
         it: 'Arcimaestro della Cittadella',
         en: 'Archmaester of the Citadel',
@@ -983,6 +988,7 @@ export const season5: ThronesSaga = {
     // Ice and Fire, Prologue, Chapter 45 and Alleras).
     'alleras': {
       relationships: season5Relationships.alleras,
+      chronicle: season5Chronicles.alleras,
       role: { it: 'Accolito della Cittadella', en: 'Acolyte of the Citadel' },
       log: {
         it: 'Lo chiamano la Sfinge: il padre era dorniano, la madre veniva dalle Isole dell’Estate. È un ottimo arciere. In una taverna di Vecchia Città festeggia un nuovo anello della sua catena e racconta agli amici che Daenerys Targaryen è viva. Quando Samwell Tarly arriva alla Cittadella, Alleras va incontro a Samwell e accompagna Samwell dall’arcimaestro Marwyn, che affida Samwell ad Alleras.',
