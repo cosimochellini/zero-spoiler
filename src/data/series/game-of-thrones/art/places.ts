@@ -547,15 +547,15 @@ const RIVERRUN: Stroke[] = [
   },
 ]
 /**
- * Riverrun yielded: the same castle with its banner struck and the staff
- * bare, its halyard slack, which is the accent. The show's Edmure orders
- * the garrison to yield in "No One" (episode 58); in the books he has
- * turned the castle over to the Lannisters by Jaime VII of A Feast for
- * Crows (chapter 270), the first chapter that tells it, hauling down the
- * Stark direwolf as the token of surrender. The show drapes the Lannister
- * and Frey banners on the walls; no book page names a banner raised, so
- * the drawing keeps to what both media share and draws no new banner
- * (#1874).
+ * Riverrun yielded: the same castle with the trout banner struck, leaving
+ * the bare staff, its knob and a slack halyard as the accent. The show's
+ * Edmure orders the garrison to yield in "No One" (episode 58); in the
+ * books he has turned the castle over to the Lannisters by Jaime VII of A
+ * Feast for Crows (chapter 270), the first chapter that tells it. The
+ * show drapes the Lannister and Frey banners on the walls; the cited book
+ * synopsis names no banner raised, so the drawing keeps to what both
+ * media share and draws no new banner. The direwolf hauled down in the
+ * books is the owner's pin check, not a cited page (#1874).
  */
 const RIVERRUN_YIELDED: Stroke[] = [
   ...RIVERRUN_CASTLE,
