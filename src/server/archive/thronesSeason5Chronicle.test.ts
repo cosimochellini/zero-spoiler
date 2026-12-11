@@ -2437,7 +2437,7 @@ const STORIES: Row[] = [
     medium: 'show',
     episode: 45,
     chapter: 305,
-    title: 'Through the fog',
+    title: 'Through the ruins of Valyria',
   },
   {
     id: 'tyrion-lannister',
