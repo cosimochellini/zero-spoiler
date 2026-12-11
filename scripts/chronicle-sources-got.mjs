@@ -2219,7 +2219,7 @@ export const GAME_OF_THRONES_SOURCES = {
     // Meereen (#1871), the show's alone.
     '48:338': {
       source: EPISODE_48,
-      note: 'Show: the Meereen synopsis (GOT508): brought before Daenerys with Jorah, why she should not kill a Lannister, both his parents killed, rumours and Varys, Tyrion spared, his plea for Jorah, Jorah exiled, the wine and their fathers, Varys, adviser and the wine taken away, the Iron Throne, no great house of Westeros backing her, and her plan to break the wheel. His role and status steps are 48/338. Meereen scene (#1871); his road stories are #1872’s. The episode page lists only Tyrion XII of A Dance with Dragons (site 338), which orders it, as the role and status steps of the same episode are ordered (#852).',
+      note: 'Show: the Meereen synopsis (GOT508): brought before Daenerys with Jorah, why she should not kill a Lannister, both his parents killed, rumours and Varys, Tyrion spared, his plea for Jorah, Jorah exiled, the wine and their fathers, Varys, adviser and the wine taken away, the Iron Throne, the Lannisters and Stannis never backing her and the Tyrells alone not enough, and her plan to break the wheel. His role and status steps are 48/338. Meereen scene (#1871); his road stories are #1872’s. The episode page lists only Tyrion XII of A Dance with Dragons (site 338), which orders it, as the role and status steps of the same episode are ordered (#852).',
     },
     '49:329': {
       source: EPISODE_49,
