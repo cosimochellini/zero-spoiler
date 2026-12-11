@@ -68,7 +68,6 @@ const EPISODE_40 = `${SHOW}The_Children`
 // Season 5 (#1835). Episodes 43, 44, 48 and 49 carry "(episode)": their bare
 // titles are a character, a group, a village and a war. Episode 41's page
 // capitalises "To"; its lower-case title redirects to the soundtrack.
-/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-5 chronicles of #1841 */
 const EPISODE_41 = `${SHOW}The_Wars_To_Come`
 const EPISODE_42 = `${SHOW}The_House_of_Black_and_White`
 const EPISODE_43 = `${SHOW}High_Sparrow_(episode)`
@@ -79,7 +78,6 @@ const EPISODE_47 = `${SHOW}The_Gift`
 const EPISODE_48 = `${SHOW}Hardhome_(episode)`
 const EPISODE_49 = `${SHOW}The_Dance_of_Dragons_(episode)`
 const EPISODE_50 = `${SHOW}Mother's_Mercy`
-/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the season-5 episodes */
 const DANY_I = `${BOOKS}Daenerys_I_-_A_Game_of_Thrones`
 const DANY_II = `${BOOKS}Daenerys_II_-_A_Game_of_Thrones`
 const DANY_III = `${BOOKS}Daenerys_III_-_A_Game_of_Thrones`
@@ -586,6 +584,39 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ESSOS_215,
       note: 'Books only: Daenerys VI (site 215), A Wiki of Ice and Fire’s cached synopsis: the city conquered after the men she sent into the sewers opened the gates, the envoy from Astapor for a former butcher who rules as king in her name, wishes to marry her and trains new Unsullied, Jorah and Barristan sent for and back from the sewers, her father mad and Viserys like him rather than like Rhaegar, Barristan absolved and his sword sworn, Jorah not begging and exiled on pain of death, Daario on keeping him near or killing him, her choice to stay and rule. The butcher, Cleon, is left unnamed. Episode 38, the show’s banishment, orders it.',
     },
+    // Meereen (#1871), the show's alone.
+    '41:274': {
+      source: EPISODE_41,
+      note: 'Show: the Meereen synopsis (GOT501): the golden harpy toppled from the Great Pyramid by the Unsullied, White Rat killed in a brothel by the Sons of the Harpy, Grey Worm ordered to find those responsible and the soldier buried in the Temple of the Graces, Hizdahr and Daario back from Yunkai with the Wise Masters’ council of former slaves and masters and their wish for the pits reopened, her refusal, Daario persuading her to reconsider from his youth in the pits, and Rhaegal and Viserion attacking her in the catacombs. White Rat stays unnamed (pending) and Hizdahr, whose show gate is 44, is a Meereenese nobleman. The episode page lists Daenerys I of A Dance with Dragons (site 274) for the scene, which orders it (#852).',
+    },
+    '42:215': {
+      source: EPISODE_42,
+      note: 'Show: the Meereen synopsis (GOT502): Daario and Grey Worm finding the Son of the Harpy, the council’s debate ending in a shouting match between Mossador and Hizdahr, Barristan on the Mad King and the crimes against House Stark that led to the rebellion, the promised trial, Mossador killing the prisoner, his public execution, the hissing, stones and riot, and Drogon, the size of a small house, above the balcony, sniffing her hand and flying off. Mossador (pending) is a freedman and Hizdahr (gate 44) a nobleman of the council. The episode page lists only Daenerys VI of A Storm of Swords (site 215) for Meereen, which orders it.',
+    },
+    '44:283': {
+      source: EPISODE_44,
+      note: 'Show: the Meereen synopsis (GOT504): Barristan on Rhaegar singing for coins in the streets with Barristan guarding him, Viserys’s account of a great killer, Daario announcing the supplicants with Hizdahr chief among them, Barristan’s day off, Hizdahr asking again on the traditional opening day of the fighting season, her refusal, the attacks in the streets, Grey Worm wounded and Barristan saving him; Barristan is in the episode’s Deaths list and his page says he succumbs. The episode page lists Daenerys II of A Dance with Dragons (site 283) for the scene, which orders it (#852).',
+    },
+    '45:302': {
+      source: EPISODE_45,
+      note: 'Show: the Meereen synopsis (GOT505): the vigil over Barristan with Daario, Hizdahr’s condolences, Daario’s idea of pulling back around the pyramid, the heads of the great families rounded up, Rhaegal setting one aflame and both dragons eating him, the rest led away, the question to Missandei on the pits, Hizdahr begging in his cell, the pits reopened for free men only, and the marriage to the head of an old family already on his knees. Her betrothal step is 45/302. Ordered at 302, Daenerys V of A Dance with Dragons, the pair of the betrothal step it tells (#1847, #852); the episode page lists Daenerys II, IV and VI (283, 295, 308).',
+    },
+    '47:315': {
+      source: EPISODE_47,
+      note: 'Show: the Meereen synopsis (GOT507): Daario’s offer to marry her rejected, his advice to kill all the masters on the day the pits reopen, her fear of a butcher’s reputation, Hizdahr convincing her to visit the lower pits, her wish to leave, Jorah entering early and beating the others without killing, his face shown, the order to take him away, the gift and Tyrion revealing himself. Yezzan is not filed and stays unnamed. The dialogue line is not quoted. The episode page lists Daenerys VII of A Dance with Dragons (site 315) for the scene, which orders it (#852).',
+    },
+    '48:338': {
+      source: EPISODE_48,
+      note: 'Show: the Meereen synopsis (GOT508): why she should not kill a Lannister, Tyrion’s claim to have killed both his parents, her lack of political experience and knowledge of Westeros, Tyrion spared, his plea for Jorah, devoted but a spy who never told her, Jorah exiled, the wine and the talk of their fathers and Varys, Tyrion made adviser and the wine taken away, staying until the city is stable, and her plan to break the wheel of the great houses. The episode page lists only Tyrion XII of A Dance with Dragons (site 338), which orders it, as the role and status steps of the same episode are ordered (#852).',
+    },
+    '49:324': {
+      source: EPISODE_49,
+      note: 'Show: the Meereen synopsis (GOT509): the royal box with Tyrion, Missandei and Daario, Hizdahr late and the clap, Jorah’s dedication and the melee, the spear into the Son of the Harpy behind Daario, the masters and freedmen slaughtered, Hizdahr included, the stand in the centre of the pit, Missandei’s hand, Drogon burning the Sons, the spears, one pulled out (Drogon page), and the flight on his back. Her role step is 49/324. The episode page lists Daenerys IX of A Dance with Dragons (site 324) for the great pit, which orders it (#852).',
+    },
+    '50:343': {
+      source: EPISODE_50,
+      note: 'Show: the Dothraki Sea synopsis (GOT510): a hill in a sea of green grass far from Meereen, Drogon recovering from the arena wounds and unwilling to fly back or find food, the walk for food, three Dothraki bloodriders, the khalasar surrounding her and the ring dropped in the grass as a trail; the Drogon page has him shaking her off when she tries to climb onto his back. The episode page lists Daenerys X of A Dance with Dragons (site 343) for the Dothraki Sea, which orders it (#852).',
+    },
   },
   'viserys-targaryen': {
     '1:4': {
@@ -795,6 +826,19 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:chapter': {
       source: ESSOS_215,
       note: 'Books only: Daenerys VI (site 215), A Wiki of Ice and Fire’s cached synopsis: the men sent into the sewers opened the gates, the two knights sent for and Daenerys wishing they had died in the sewers, Barristan absolved, Jorah not begging forgiveness, defensive, insisting he did nothing wrong, exiled as the knight once her closest friend and protector, on pain of death; Daario’s warning about keeping him near or having him killed. Episode 38, the show’s banishment, orders it.',
+    },
+    // Meereen (#1871), the show's alone.
+    '48:338': {
+      source: EPISODE_48,
+      note: 'Show: the Meereen synopsis (GOT508): brought before Daenerys with Tyrion, Tyrion spared, his plea that Jorah is devoted and possibly in love with her but never told her of his mission to spy for King Robert and cannot stand by her, the queen keeping her oath but not killing those devoted to her, Jorah exiled, his greyscale, and his offer to fight for Yezzan, who is not filed, to win the Great Pit for the queen and then sell him. His role and status steps are 48/338. Meereen scene (#1871); his road stories are #1872’s. The episode page lists only Tyrion XII of A Dance with Dragons (site 338), which orders it, as the role and status steps of the same episode are ordered (#852).',
+    },
+    '49:329': {
+      source: EPISODE_49,
+      note: 'Show: the Meereen synopsis (GOT509): the dedication, the Norvosi long-axe fighter and the dagger in his chest, the Braavosi water dancer, the many cuts, the pit fighter killing the water dancer from behind, Jorah killing the pit fighter, the last one standing, his stare and the spear into the Son behind Daario, the evacuation, the stand, Drogon and the flight. His role step is 49/329. Meereen scene (#1871). The episode page lists Tyrion XI of A Dance with Dragons (site 329) for the games, which orders it, as Jorah’s step of the same episode is ordered (#852).',
+    },
+    '50:327': {
+      source: EPISODE_50,
+      note: 'Show: the Meereen synopsis (GOT510): Daenerys gone, the argument over Jorah’s betrayal, no judgment without her, Drogon seen taking her north, the search, Tyrion and Grey Worm refused, Missandei’s help, and Tyrion watching Daario and Jorah depart. His role step is 50/327. Meereen scene (#1871). The episode page lists The Queensguard of A Dance with Dragons (site 327) for the council, which orders it, as the role steps of the same scene are ordered (#852).',
     },
   },
   'illyrio-mopatis': {
@@ -2165,6 +2209,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_221,
       note: 'Tyrion XI (site 221), cached synopsis: Jaime frees him before the beheading and has coerced Varys into finding a ship, Tysha a crofter’s daughter and the lie Tywin forced on Jaime, the punch, the false admission, Cersei with Lancel and Osmund, Varys and the ladder to the Tower of the Hand, Shae in Tywin’s bed with the chain of office, the strangling, Tywin in the privy, the question about Tysha, and the bolt that kills him. Episode 40 adapts the chapter; Tyrion’s escape, Shae’s death and Tywin’s are at 40/221.',
     },
+    // Meereen (#1871), the show's alone.
+    '48:338': {
+      source: EPISODE_48,
+      note: 'Show: the Meereen synopsis (GOT508): brought before Daenerys with Jorah, why she should not kill a Lannister, both his parents killed, rumours and Varys, Tyrion spared, his plea for Jorah, Jorah exiled, the wine and their fathers, Varys, adviser and the wine taken away, the Iron Throne, no great house of Westeros backing her, and her plan to break the wheel. His role and status steps are 48/338. Meereen scene (#1871); his road stories are #1872’s. The episode page lists only Tyrion XII of A Dance with Dragons (site 338), which orders it, as the role and status steps of the same episode are ordered (#852).',
+    },
+    '49:329': {
+      source: EPISODE_49,
+      note: 'Show: the Meereen synopsis (GOT509): the royal box with Daenerys, Missandei and Daario, Jorah’s melee and the spear, the Sons attacking, Tyrion rescuing Missandei, the stand in the centre, Drogon and the flight; the Missandei page has Tyrion killing a Son of the Harpy, and the Hizdahr zo Loraq page Hizdahr’s praise of the pits belittled by Daenerys and Tyrion. Meereen scene (#1871). The episode page lists Tyrion XI of A Dance with Dragons (site 329) for the games, which orders it, as Jorah’s step of the same episode is ordered (#852).',
+    },
+    '50:327': {
+      source: EPISODE_50,
+      note: 'Show: the Meereen synopsis (GOT510): the council unsure, Tyrion on Jorah’s and Daario’s feelings for her, the argument over Jorah’s betrayal, no judgment without her, Tyrion’s offer refused, his political experience, Grey Worm and Missandei, Daario and Jorah departing, and Varys walking up, teasing him about Volantis and implying that he and his little birds are there to help. His role step is 50/327. Meereen scene (#1871). The episode page lists The Queensguard of A Dance with Dragons (site 327) for the council, which orders it, as the role steps of the same scene are ordered (#852).',
+    },
   },
   'jaime-lannister': {
     '1:5': {
@@ -3178,6 +3235,19 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:chapter': {
       source: ESSOS_215,
       note: 'Books only: Daenerys VI (site 215), A Wiki of Ice and Fire’s cached synopsis: the men sent into the sewers opened the gates, the two knights sent for, greater warriors than that suicide quest, Barristan on things she never knew, her father mad and Viserys even as a boy more like his father than Rhaegar, Barristan absolved and his sword sworn to her cause, Jorah not begging and exiled on pain of death. The quotation on the Targaryens and madness is not used. Episode 38 orders it.',
+    },
+    // Meereen (#1871), the show's alone.
+    '41:274': {
+      source: EPISODE_41,
+      note: 'Show: the Meereen synopsis (GOT501) has the mask presented to Daenerys, Grey Worm ordered to find the killers and the burial in the Temple of the Graces; the Barristan Selmy page has him presenting the mask, warning that the Sons will see the funeral as another reason to oppose her, and her hope that it will make them easier to find and eliminate. White Rat stays unnamed (pending). The episode page lists Daenerys I of A Dance with Dragons (site 274) for the scene, which orders it (#852).',
+    },
+    '42:215': {
+      source: EPISODE_42,
+      note: 'Show: the Meereen synopsis (GOT502) has the council’s debate, Barristan on the Mad King and the rebellion, the promised trial, Mossador killing the prisoner and his public execution; the Barristan Selmy page has the fair trial counselled, the private word, Aerys believing he dispensed justice, Barristan in his Kingsguard from the first, and Barristan present when Mossador is beheaded. Mossador (pending) is a freedman of the council. The quoted dialogue on the page is not reproduced. The episode page lists only Daenerys VI of A Storm of Swords (site 215) for Meereen, which orders it.',
+    },
+    '44:344': {
+      source: EPISODE_44,
+      note: 'Show: the Meereen synopsis (GOT504): Rhaegar singing for coins with Barristan guarding him, the money given away and once spent on getting drunk, Daario’s announcement, the day off, the Unsullied trapped, Grey Worm the last left, Barristan drawing the attackers and killing seven of eight, stabbed by the eighth, whom Grey Worm kills before he can cut Barristan’s throat; the bells and the fleeing civilians and the death of his wounds are on the Barristan Selmy page, and he is in the episode’s Deaths list. Ordered at 344, the books’ last chapter, the pair of his show-only deceased step (#1287): the books’ Barristan lives.',
     },
   },
   'syrio-forel': {
@@ -7037,6 +7107,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: SHOW_DROGON,
       note: 'Show: the Drogon page (GOT401): Drogon and his brothers the size of small horses, the fight over the dead lamb, his hiss at his mother; (GOT406): the goatherd’s goats killed and one carried off, three times their worth paid; (GOT410): the young daughter of another goatherd killed, last seen over the Black Cliffs, his two brothers confined to the catacombs. The synopsis (GOT410): the three-year-old girl, the charred bones. His show gate is 40, so the story at 40 tells the earlier scenes too; Rhaegal and Viserion open at 41 and stay unnamed. Ordered at Daenerys II of A Dance with Dragons (site 283), as Daenerys’s story of 40 is (#852).',
     },
+    // Meereen (#1871), the show's alone.
+    '42:215': {
+      source: EPISODE_42,
+      note: 'Show: the Meereen synopsis (GOT502): the council dismissed, the balcony, Drogon the size of a small house alighting just above it, sniffing her hand, not attacking and flying away, leaving his mother alone; the riot comes earlier in the synopsis, and “not seen in weeks” is episode 41’s. The episode page lists only Daenerys VI of A Storm of Swords (site 215) for Meereen, which orders it.',
+    },
+    '49:324': {
+      source: EPISODE_49,
+      note: 'Show: the Meereen synopsis (GOT509): Drogon flying out of a flame burst, biting, crushing and burning the Sons, many scattering, the spears in his hide, the roar and his calm, Daenerys climbing on his back and bidding him fly; the Drogon page has her pulling a spear from his neck. His role step is 49/324. The episode page lists Daenerys IX of A Dance with Dragons (site 324) for the great pit, which orders it (#852).',
+    },
+    '50:343': {
+      source: EPISODE_50,
+      note: 'Show: the Dothraki Sea synopsis (GOT510): the hill in a sea of grass, Drogon recovering and uninterested in flying back or in finding food, Daenerys going off to find something and the khalasar surrounding her; the Drogon page has him shaking her off when she tries to climb onto his back. The episode page lists Daenerys X of A Dance with Dragons (site 343) for the Dothraki Sea, which orders it (#852).',
+    },
   },
   'rhaegal': {
     '41:86': {
@@ -7047,6 +7130,15 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ESSOS_152,
       note: 'Daenerys I (site 152), cached synopsis: the dragons flying over the sea, Rhaegal and Viserion often playing while Drogon prefers to hunt, Jorah and Arstan on dragons and Balerion two hundred years old, and the cabin demonstration of “dracarys”. Ordered at episode 41, his show gate.',
     },
+    // Meereen (#1871), the show's alone.
+    '41:283': {
+      source: EPISODE_41,
+      note: 'Show: the Meereen synopsis (GOT501): Viserion and Rhaegal locked in the catacombs to stop them killing innocents or fleeing, as Drogon did, and attacking Daenerys when she approaches, so that she escapes the room; the Rhaegal and Viserion pages have them grown larger in captivity and breathing fire at her. The episode page lists Daenerys II of A Dance with Dragons (site 283) for the scene, which orders it (#852).',
+    },
+    '45:295': {
+      source: EPISODE_45,
+      note: 'Show: the Meereen synopsis (GOT505): after Barristan’s death the leaders of the great families, Hizdahr among them, brought to the catacombs, the dragons growling from the darkness, the Unsullied pushing the leaders forward, one pushed further, Rhaegal setting him aflame and both dragons tearing him apart and eating him, and the rest spared so as not to overfeed the dragons; the Rhaegal and Viserion pages have Rhaegal roasting the noble and sharing the meal with Viserion. The episode page lists Daenerys IV of A Dance with Dragons (site 295) for the betrothal, which orders it, as the relationship cards of the same episode are ordered (#852).',
+    },
   },
   'viserion': {
     '41:86': {
@@ -7056,6 +7148,15 @@ export const GAME_OF_THRONES_SOURCES = {
     '41:152': {
       source: ESSOS_152,
       note: 'Daenerys I (site 152), cached synopsis: the dragons flying over the ships, Rhaegal and Viserion often playing while Drogon prefers to hunt (corrected after review: not alone), and the cabin demonstration of “dracarys”, High Valyrian for dragonfire, with Jorah there. Ordered at episode 41, his show gate.',
+    },
+    // Meereen (#1871), the show's alone.
+    '41:283': {
+      source: EPISODE_41,
+      note: 'Show: the Meereen synopsis (GOT501): Viserion and Rhaegal locked in the catacombs to stop them killing innocents or fleeing, as Drogon did, and attacking Daenerys when she approaches, so that she escapes the room; the Rhaegal and Viserion pages have them grown larger in captivity and breathing fire at her. The episode page lists Daenerys II of A Dance with Dragons (site 283) for the scene, which orders it (#852).',
+    },
+    '45:295': {
+      source: EPISODE_45,
+      note: 'Show: the Meereen synopsis (GOT505): after Barristan’s death the leaders of the great families, Hizdahr among them, brought to the catacombs, the dragons growling from the darkness, the Unsullied pushing the leaders forward, one pushed further, Rhaegal setting him aflame and both dragons tearing him apart and eating him, and the rest spared so as not to overfeed the dragons; the Rhaegal and Viserion pages have Rhaegal roasting the noble and sharing the meal with Viserion. The episode page lists Daenerys IV of A Dance with Dragons (site 295) for the betrothal, which orders it, as the relationship cards of the same episode are ordered (#852).',
     },
   },
   'strong-belwas': {
@@ -8630,6 +8731,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: ESSOS_201,
       note: 'Books only: Daenerys V (site 201), A Wiki of Ice and Fire’s cached synopsis: the freedmen eating up the surrounding lands, Daenerys going off with Arstan and Missandei to visit the camps, Mero of Braavos attacking her, Arstan killing him with his staff alone, and at the pavilion Arstan revealing that he is a knight and Jorah recognizing Barristan. The synopsis does not say Missandei was at the pavilion, so the story does not put her there. Episode 33 orders it.',
     },
+    // Meereen (#1871), the show's alone.
+    '45:295': {
+      source: EPISODE_45,
+      note: 'Show: the Meereen synopsis (GOT505): Missandei watching over Grey Worm, Barristan not surviving, his shame, everyone fearing death, his fear of never seeing her again, the kiss, and Daenerys asking her about the pits, with her answer that the queen listens to her counselors where her own experience is lacking and ignores them when she thinks them wrong. The episode page lists Daenerys IV of A Dance with Dragons (site 295) for the betrothal, which orders it, as the relationship cards of the same episode are ordered (#852).',
+    },
+    '49:324': {
+      source: EPISODE_49,
+      note: 'Show: the Meereen synopsis (GOT509): the royal box with Daenerys, Tyrion and Daario, Hizdahr arriving, Jorah’s melee, Jorah and Daario evacuating Daenerys while Tyrion rescues Missandei, the stand with the Unsullied, Daenerys taking her hand ready to face her death, Drogon and the flight; the Missandei page has her watching the melee and the others in amazement as Daenerys rides off. The episode page lists Daenerys IX of A Dance with Dragons (site 324) for the great pit, which orders it (#852).',
+    },
+    '50:327': {
+      source: EPISODE_50,
+      note: 'Show: the Meereen synopsis (GOT510) has Daario relying on Missandei’s help to keep the city under control; the Missandei page has her bringing Grey Worm to Tyrion, Jorah and Daario as they argue, her tactful avoidance of the High Valyrian word for dwarf and Tyrion correcting her, and Daario telling her, as Daenerys’s closest confidante, to help Grey Worm and Tyrion run Meereen in the queen’s absence. Her role step is 50/327. The episode page lists The Queensguard of A Dance with Dragons (site 327) for the council, which orders it, as the role steps of the same scene are ordered (#852).',
+    },
   },
   'kraznys-mo-nakloz': {
     '24:171': {
@@ -8669,6 +8783,27 @@ export const GAME_OF_THRONES_SOURCES = {
     '33:201': {
       source: GREY_WORM_AWOIAF,
       note: 'Books only: A Wiki of Ice and Fire’s cached Grey Worm page, cited to Chapter 57 (Daenerys V, site 201): the planning for the siege, Daario on axes and boiling oil as a warm bath, Grey Worm calling it false, the oil blinding and killing, a ram to batter down the gate or die, Daenerys refusing to throw away Unsullied lives, and the Unsullied left out of those she would send through the sewers. Episode 33 orders it.',
+    },
+    // Meereen (#1871), the show's alone.
+    '41:274': {
+      source: EPISODE_41,
+      note: 'Show: the Meereen synopsis (GOT501) has White Rat’s murder in a brothel by the Sons of the Harpy, Grey Worm ordered to find those responsible and the burial in the Temple of the Graces; the Grey Worm and Missandei pages have him reporting it and Missandei asking him why an Unsullied would go to a brothel, his not knowing and leaving (the episode page’s In the books has the same question). White Rat stays unnamed (pending). The episode page lists Daenerys I of A Dance with Dragons (site 274) for the scene, which orders it (#852).',
+    },
+    '42:215': {
+      source: EPISODE_42,
+      note: 'Show: the Meereen synopsis (GOT502): Daario and Grey Worm at the house of the Son of the Harpy, the Second Sons as spies, less conspicuous and sharing their informants’ vices, the dagger through the false wall; the Grey Worm page has him at the council, present at Mossador’s execution, and leading the Unsullied who escort Daenerys away from the riot. Mossador (pending) is the freedman. The episode page lists only Daenerys VI of A Storm of Swords (site 215) for Meereen, which orders it.',
+    },
+    '44:283': {
+      source: EPISODE_44,
+      note: 'Show: the Meereen synopsis (GOT504): the prostitute directing the Unsullied into the narrow alley, the larger number of Sons of the Harpy, the helmet lost, the slash to the leg and the stab in the side, the dagger pulled out and used, the last one left, Barristan drawing the attackers and killing seven of eight, the spear into the eighth before he can cut Barristan’s throat, and Grey Worm staggering over to Barristan and collapsing. Vala (pending) is the prostitute. The episode page lists Daenerys II of A Dance with Dragons (site 283) for the scene, which orders it (#852).',
+    },
+    '45:295': {
+      source: EPISODE_45,
+      note: 'Show: the Meereen synopsis (GOT505): Missandei watching over him unconscious, Barristan not surviving, his sense of failing Barristan, his men and Daenerys, his shame at being afraid when stabbed, everyone fearing death, his fear of never seeing Missandei again, and her kiss. The episode page lists Daenerys IV of A Dance with Dragons (site 295) for the betrothal, which orders it, as the relationship cards of the same episode are ordered (#852).',
+    },
+    '50:327': {
+      source: EPISODE_50,
+      note: 'Show: the Meereen synopsis (GOT510): Daenerys gone, Drogon seen taking her north, Grey Worm still recovering and offering to go, Daario refusing, Grey Worm needed to command the Unsullied and keep the city under control, Missandei’s help until they return; the Grey Worm and Missandei pages have Missandei bringing him to the meeting. His role step is 50/327. The episode page lists The Queensguard of A Dance with Dragons (site 327) for the council, which orders it, as the role steps of the same scene are ordered (#852).',
     },
   },
   'grazdan-mo-eraz': {
@@ -8731,6 +8866,35 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:215': {
       source: DAARIO_AWOIAF,
       note: 'Books only: A Wiki of Ice and Fire’s cached Daario Naharis page, cited to Chapter 71 (Daenerys VI, site 215): after the siege the Stormcrows collect a tenth whenever someone sells themselves into slavery. The cached chapter synopsis: Jorah exiled, Daario’s warning that she should not have banished him and may regret not keeping him near or having him killed, and her choice to learn to rule before the throne of Westeros. Episode 38 orders it.',
+    },
+    // Meereen (#1871), the show's alone.
+    '41:274': {
+      source: EPISODE_41,
+      note: 'Show: the Meereen synopsis (GOT501): back from Yunkai with Hizdahr, the Wise Masters’ council and their wish for the pits, her refusal, his youth in the pits and the skills that took him to the Second Sons, where he met her, persuading her to reconsider, and his remark on a dragon queen with no dragons after hearing that Drogon has not been seen for weeks. Hizdahr (gate 44) is a Meereenese nobleman. The episode page lists Daenerys I of A Dance with Dragons (site 274) for the scene, which orders it (#852).',
+    },
+    '42:215': {
+      source: EPISODE_42,
+      note: 'Show: the Meereen synopsis (GOT502): the house of the Son of the Harpy, the Second Sons as spies and the dagger through the false wall; the Daario Naharis page has his report that the prisoner knows little and Daario beheading Mossador on Daenerys’s order, and the synopsis the riot. Mossador (pending) is the freedman. The episode page lists only Daenerys VI of A Storm of Swords (site 215) for Meereen, which orders it.',
+    },
+    '44:283': {
+      source: EPISODE_44,
+      note: 'Show: the Meereen synopsis (GOT504): the supplicants waiting with Hizdahr chief among them, Barristan sent off once Daenerys is assured that Daario has her back, Hizdahr’s plea and her refusal, the attacks, and Barristan’s death (Deaths list); the Daario Naharis page has him present at the plea. The episode page lists Daenerys II of A Dance with Dragons (site 283) for the scene, which orders it (#852).',
+    },
+    '45:295': {
+      source: EPISODE_45,
+      note: 'Show: the Meereen synopsis (GOT505): the vigil, Hizdahr’s condolences, pulling back around the pyramid, the leaders rounded up, Daario nodded forward to push one of them, Rhaegal setting him aflame and both dragons eating him; the Daario Naharis page has the round-up as Daario’s other suggestion, and Daenerys telling Missandei that Daario thinks she should execute all the Great Masters. The episode page lists Daenerys IV of A Dance with Dragons (site 295) for the betrothal, which orders it, as the relationship cards of the same episode are ordered (#852).',
+    },
+    '47:315': {
+      source: EPISODE_47,
+      note: 'Show: the Meereen synopsis (GOT507) has Daario’s offer rejected and his advice to kill all the Great, Wise and Good Masters on the day the pits reopen, and her reluctance; the Daario Naharis page has the scene in bed, his question whether Hizdahr will take his place, the jealousy she finds amusing, and her horror that she is a queen and not a butcher. The quoted dialogue line is not reproduced. The episode page lists Daenerys VII of A Dance with Dragons (site 315) for the scene, which orders it (#852).',
+    },
+    '49:324': {
+      source: EPISODE_49,
+      note: 'Show: the Daario Naharis page: the bet on the smaller man, speed against size, the dagger twirled around Hizdahr’s head, the larger man winning as Hizdahr predicted, Jorah’s spear into the Son behind Daario, Daario killing many Sons and seeing Hizdahr stabbed repeatedly; the synopsis (GOT509) has Jorah and Daario evacuating Daenerys, the stand in the centre, Drogon and the flight. The episode page lists Daenerys IX of A Dance with Dragons (site 324) for the great pit, which orders it (#852).',
+    },
+    '50:327': {
+      source: EPISODE_50,
+      note: 'Show: the Meereen synopsis (GOT510): Daenerys gone, the argument with Tyrion and Jorah over Jorah’s betrayal, no judgment without her, Drogon seen taking her north, Grey Worm still recovering and Tyrion both refused, Grey Worm to command the Unsullied, Tyrion the only one with political experience, Missandei’s help, and Daario and Jorah departing. His role step is 50/327. The episode page lists The Queensguard of A Dance with Dragons (site 327) for the council, which orders it, as the role steps of the same scene are ordered (#852).',
     },
   },
   'prendahl-na-ghezn': {
@@ -9611,6 +9775,25 @@ export const GAME_OF_THRONES_SOURCES = {
     '49:336': {
       source: EPISODE_49,
       note: 'Show, his gate: the Braavos synopsis (GOT509): Meryn and a few Lannister guards at a brothel at night, Arya selling oysters and clams from a basket, the bouncer Brusco not wanting her in, the prostitute Lhara, a regular customer, telling him to let her stay as oysters are held an aphrodisiac, a few sold, the back chambers and the shutters, the madam shooing her out. Lhara stays unnamed: no spoken naming is confirmed. The episode page lists The Ugly Little Girl of A Dance with Dragons (site 336) for Arya, which orders it (#852).',
+    },
+  },
+  // Meereen (#1871).
+  'hizdahr-zo-loraq': {
+    '44:283': {
+      source: EPISODE_44,
+      note: 'Show, his gate: the Meereen synopsis (GOT504) has Daario announcing the supplicants with Hizdahr chief among them, his plea on the traditional opening of the fighting season, her refusal, his argument that the pits are a spectacle enjoyed by masters and slaves alike and one of the few things that can bring the city together, his concession that it is only a start, and the Sons of the Harpy attacking as he speaks. The episode page lists Daenerys II of A Dance with Dragons (site 283) for the scene, which orders it (#852).',
+    },
+    '45:302': {
+      source: EPISODE_45,
+      note: 'Show: the Meereen synopsis (GOT505): his condolences, the heads of the great families rounded up, Rhaegal setting one aflame and both dragons eating him, her hand on Hizdahr’s back as if to push him, the rest led away, his begging in the cell, the pits reopened for free men only, and the marriage to the head of an old family already on his knees. His betrothal step is 45/302. Ordered at 302, Daenerys V of A Dance with Dragons, the pair of the betrothal step it tells (#1847, #852); the episode page lists Daenerys II, IV and VI (283, 295, 308).',
+    },
+    '47:315': {
+      source: EPISODE_47,
+      note: 'Show: the Meereen synopsis (GOT507) has Hizdahr convincing Daenerys that the ruler visits the lower pits, the fighters tested for the Great Pit of Daznak, her wish to leave, Jorah beating the others without killing, his face, the order, the gift and Tyrion; the Hizdahr zo Loraq page has him persuading her to stay out of respect for tradition and witnessing the reveal. The episode page lists Daenerys VII of A Dance with Dragons (site 315) for the scene, which orders it (#852).',
+    },
+    '49:324': {
+      source: EPISODE_49,
+      note: 'Show: the Meereen synopsis (GOT509): Hizdahr late, the clap, Daario sparring with him through the first match, and the Sons slaughtering masters and freedmen, Hizdahr included; the Hizdahr zo Loraq page has the first fight ending as he predicted, his praise of the pits belittled by Daenerys and Tyrion, and his attempt to lead Daenerys to safety before four Sons stab him repeatedly in the chest. He is in the episode’s Deaths list; his deceased step is 49/324. The episode page lists Daenerys IX of A Dance with Dragons (site 324) for the great pit, which orders it (#852).',
     },
   },
 }

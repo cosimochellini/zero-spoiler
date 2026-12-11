@@ -431,6 +431,77 @@ export const season1Chronicles = {
         en: 'Meereen is Daenerys’s: the men she sent into the sewers opened the gates. An envoy from Astapor tells her that a former butcher now rules there as king in her name, wants to marry her, and is training new slaves as Unsullied. Daenerys sends for [[jorah-mormont|Ser Jorah]] and [[barristan-selmy|Ser Barristan]], who came back alive from the sewers. Barristan tells her that her father was mad, and that her brother [[viserys-targaryen|Viserys]], even as a boy, seemed more like their father than like Rhaegar. Daenerys forgives Barristan, and he swears his sword to her. Jorah does not beg forgiveness, so she exiles him, threatening to have him killed if she ever sees him again. [[daario-naharis|Daario]] tells her she should have kept Jorah near or had him killed. Daenerys decides to stay in Meereen and rule as queen.',
       },
     ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [41, 274],
+      { it: 'L’arpia abbattuta', en: 'The harpy pulled down' },
+      {
+        it: 'Gli Immacolati abbattono l’arpia d’oro dalla cima della Grande Piramide. Uno degli Immacolati viene ucciso in un bordello dai Figli dell’Arpia, e Daenerys ordina a [[grey-worm|Verme Grigio]] di trovare i colpevoli e fa seppellire il soldato nel Tempio delle Grazie. [[daario-naharis|Daario]] e un nobile di Meereen tornano da Yunkai: i Saggi Padroni cederanno il potere a un consiglio di ex schiavi ed ex padroni, ma chiedono che Daenerys riapra le fosse da combattimento. Daenerys rifiuta. Più tardi Daario, che da ragazzo ha imparato a combattere nelle fosse, la convince a ripensarci. Poi Daenerys scende da [[rhaegal|Rhaegal]] e [[viserion|Viserion]], che ha fatto incatenare sotto la città, e i due draghi la attaccano, costringendola ad andarsene in fretta.',
+        en: 'The Unsullied pull down the golden harpy from the top of the Great Pyramid. One of the Unsullied is killed in a brothel by the Sons of the Harpy, and Daenerys orders [[grey-worm|Grey Worm]] to find those responsible and has the dead soldier buried in the Temple of the Graces. [[daario-naharis|Daario]] and a Meereenese nobleman come back from Yunkai: the Wise Masters will hand power to a council of former slaves and former masters, but they ask Daenerys to reopen the fighting pits. Daenerys refuses. Later Daario, who learned to fight in the pits as a boy, persuades her to reconsider. Then Daenerys goes down to [[rhaegal|Rhaegal]] and [[viserion|Viserion]], whom she had chained beneath the city, and the two dragons attack her, so she leaves in haste.',
+      },
+    ),
+    onScreen(
+      [42, 215],
+      { it: 'Un processo per il prigioniero', en: 'A trial for the prisoner' },
+      {
+        it: '[[daario-naharis|Daario]] e [[grey-worm|Verme Grigio]] catturano un Figlio dell’Arpia, e il consiglio di Daenerys discute se giustiziarlo, finché un liberto e un nobile del consiglio finiscono per urlarsi contro. Rimasto solo con Daenerys, [[barristan-selmy|ser Barristan]] le dice che il padre di lei era davvero pazzo, e che i suoi crimini contro gli Stark portarono alla ribellione che quasi cancellò i Targaryen. Daenerys promette al prigioniero un processo. Prima del processo il liberto uccide il prigioniero, e Daenerys fa giustiziare il liberto in pubblico. Gli schiavi liberati la fischiano e le tirano pietre, e scoppia una rivolta. Quella notte [[drogon|Drogon]], ormai grande come una piccola casa, si posa sopra il balcone di Daenerys, le annusa la mano e vola via di nuovo.',
+        en: '[[daario-naharis|Daario]] and [[grey-worm|Grey Worm]] capture a Son of the Harpy, and Daenerys’s council argues over whether to execute him, until a freedman and a nobleman of the council end up shouting at each other. Alone with Daenerys, [[barristan-selmy|Ser Barristan]] tells her that her father really was mad, and that his crimes against the Starks led to the rebellion that all but wiped out the Targaryens. Daenerys promises the prisoner a trial. Before it, the freedman kills the prisoner, and Daenerys has the freedman executed in public. The freed slaves hiss at her and throw stones, and a riot breaks out. That night [[drogon|Drogon]], now the size of a small house, lands above her balcony, sniffs her hand and flies away again.',
+      },
+    ),
+    onScreen(
+      [44, 283],
+      { it: 'Le canzoni di Rhaegar', en: 'Rhaegar’s songs' },
+      {
+        it: 'Dalla Grande Piramide Daenerys ascolta [[barristan-selmy|ser Barristan]] ricordare il fratello di lei, Rhaegar, che amava cantare per qualche moneta nelle strade di Approdo del Re, con Barristan a proteggerlo. [[viserys-targaryen|Viserys]] le aveva detto soltanto che Rhaegar era un grande uccisore. [[daario-naharis|Daario]] annuncia che i supplici del giorno aspettano, e primo fra tutti [[hizdahr-zo-loraq|Hizdahr zo Loraq]]. Daenerys dà a Barristan il giorno libero. Nella sala del trono Hizdahr le chiede di nuovo di riaprire le fosse da combattimento, nel giorno in cui un tempo cominciava la stagione dei combattimenti, e di nuovo Daenerys rifiuta. Intanto i Figli dell’Arpia attaccano in tutta la città. Barristan accorre in aiuto di [[grey-worm|Verme Grigio]], ferito, uccide molti degli assalitori e viene ucciso.',
+        en: 'From the Great Pyramid, Daenerys listens as [[barristan-selmy|Ser Barristan]] remembers her brother Rhaegar, who liked to sing for coins in the streets of King’s Landing, with Barristan to guard him. [[viserys-targaryen|Viserys]] had only told her that Rhaegar was a great killer. [[daario-naharis|Daario]] comes to say that the day’s supplicants are waiting, [[hizdahr-zo-loraq|Hizdahr zo Loraq]] first among them. Daenerys gives Barristan the day off. In the throne room Hizdahr asks her again to reopen the fighting pits, on the day the fighting season used to begin, and again she refuses. Meanwhile the Sons of the Harpy attack across the city. Barristan comes to the aid of a wounded [[grey-worm|Grey Worm]], kills many of the attackers and is killed.',
+      },
+    ),
+    onScreen(
+      [45, 302],
+      {
+        it: 'I capi delle grandi famiglie',
+        en: 'The heads of the great families',
+      },
+      {
+        it: 'Daenerys e [[daario-naharis|Daario]] vegliano il corpo di [[barristan-selmy|ser Barristan]], e [[hizdahr-zo-loraq|Hizdahr]] viene a porgere le condoglianze. Invece di ritirarsi intorno alla piramide, come propone Daario, Daenerys fa arrestare i capi delle grandi famiglie di Meereen, Hizdahr compreso, e li fa portare nelle catacombe. [[rhaegal|Rhaegal]] dà fuoco a uno dei prigionieri, e Rhaegal e [[viserion|Viserion]] lo divorano. Daenerys lascia portare via gli altri. Più tardi chiede a [[missandei|Missandei]] se debba riaprire le fosse da combattimento. Poi va da Hizdahr, che nella sua cella implora di avere salva la vita. Daenerys gli annuncia che riaprirà le fosse, solo per uomini liberi, e che sposerà il capo di un’antica famiglia di Meereen per legarsi alla città: uno di loro è già in ginocchio davanti a lei.',
+        en: 'Daenerys and [[daario-naharis|Daario]] keep watch over [[barristan-selmy|Ser Barristan]]’s body, and [[hizdahr-zo-loraq|Hizdahr]] comes to offer his condolences. Instead of pulling back around the pyramid, as Daario suggests, Daenerys has the heads of the great families of Meereen seized, Hizdahr among them, and brought to the catacombs. [[rhaegal|Rhaegal]] sets one of the captives on fire, and Rhaegal and [[viserion|Viserion]] devour him. Daenerys lets the others be led away. Later she asks [[missandei|Missandei]] whether to reopen the fighting pits. Then she visits Hizdahr, who begs for his life in his cell. Daenerys tells Hizdahr that she will reopen the pits, for free men only, and that she will marry the head of an old Meereenese family to bind herself to the city: one of them is already on his knees before her.',
+      },
+    ),
+    onScreen(
+      [47, 315],
+      { it: 'Le fosse minori', en: 'The lower pits' },
+      {
+        it: '[[daario-naharis|Daario]] chiede a Daenerys di sposare lui invece di [[hizdahr-zo-loraq|Hizdahr]], e lei rifiuta. Allora Daario le consiglia di radunare tutti i padroni il giorno in cui riapriranno le fosse da combattimento e di ucciderli, ma Daenerys non vuole passare per una macellaia. Hizdahr convince Daenerys a visitare una delle fosse minori, dove si mettono alla prova i combattenti per la grande fossa. Lo spettacolo la disgusta e vuole andarsene, ma un combattente entra in anticipo e batte tutti gli altri senza uccidere nessuno, e Daenerys resta. Quando il combattente scopre il volto, è [[jorah-mormont|ser Jorah]], e lei ordina di portarlo via. Jorah dice di averle portato un dono, e [[tyrion-lannister|Tyrion Lannister]] entra nella fossa e le rivela chi è.',
+        en: '[[daario-naharis|Daario]] asks Daenerys to marry him instead of [[hizdahr-zo-loraq|Hizdahr]], and she refuses. Daario then advises her to gather all the masters on the day the fighting pits reopen and kill them, but Daenerys will not be known as a butcher. Hizdahr persuades Daenerys to visit one of the lower pits, where fighters are tested for the great pit. The fighting repels her and she means to leave, but one fighter steps in early and beats all the others without killing anyone, and Daenerys stays. When the fighter shows his face, he is [[jorah-mormont|Ser Jorah]], and she orders him taken away. Jorah says that he has brought her a gift, and [[tyrion-lannister|Tyrion Lannister]] walks into the pit and tells her who he is.',
+      },
+    ),
+    onScreen(
+      [48, 338],
+      { it: 'Il consigliere', en: 'The adviser' },
+      {
+        it: 'Nella sala del trono Daenerys chiede a [[tyrion-lannister|Tyrion]] perché non dovrebbe ucciderlo, visto che è un Lannister. Tyrion risponde di aver ucciso entrambi i genitori, e di essere quindi anche lui un nemico dei Lannister; a Daenerys, senza esperienza politica e senza conoscere Westeros, servono i suoi consigli. Daenerys lo risparmia, e Tyrion difende [[jorah-mormont|Jorah]]: le è devoto, ma l’ha spiata senza mai dirglielo. Daenerys esilia di nuovo Jorah dalla città. Più tardi, davanti al vino, Daenerys e Tyrion parlano dei loro padri e di [[varys|Varys]]. Daenerys fa di Tyrion il suo consigliere, ma gli toglie il vino. Tyrion le suggerisce di restare a governare Meereen; Daenerys resterà finché la città non sarà stabile, ma vuole spezzare la ruota delle grandi casate che schiaccia la gente comune.',
+        en: 'In the throne room Daenerys asks [[tyrion-lannister|Tyrion]] why she should not kill him, a Lannister. Tyrion answers that he killed both his parents, so he is an enemy of the Lannisters too, and that she, with no political experience and no knowledge of Westeros, needs his advice. Daenerys spares him, and Tyrion speaks for [[jorah-mormont|Jorah]]: devoted to her, but a man who spied on her and never told her. Daenerys exiles Jorah from the city again. Later, over wine, Daenerys and Tyrion talk about their fathers and about [[varys|Varys]]. She makes Tyrion her adviser, but takes away his wine. Tyrion suggests that she stay and rule Meereen; Daenerys will stay until the city is stable, but she means to break the wheel of great houses that crushes the common people.',
+      },
+    ),
+    onScreen(
+      [49, 324],
+      { it: 'La grande fossa', en: 'The great pit' },
+      {
+        it: 'Daenerys siede nel palco reale della grande fossa con [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] e [[daario-naharis|Daario]]. [[hizdahr-zo-loraq|Hizdahr]] arriva in ritardo e le fa dare inizio ai giochi con un battito di mani. [[jorah-mormont|Jorah]] le dedica il suo combattimento e resta l’ultimo in piedi nella mischia, poi scaglia una lancia verso il palco e uccide un Figlio dell’Arpia alle spalle di Daario. I Figli dell’Arpia insorgono in tutta l’arena e uccidono padroni e liberti, anche Hizdahr. Accerchiata al centro della fossa, Daenerys prende la mano di Missandei. Allora scende [[drogon|Drogon]] e brucia gli assalitori. Quando le loro lance feriscono Drogon, Daenerys ne estrae una, gli sale in groppa e vola via da Meereen.',
+        en: 'Daenerys sits in the royal box of the great pit with [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] and [[daario-naharis|Daario]]. [[hizdahr-zo-loraq|Hizdahr]] arrives late and has her start the games with a clap of her hands. [[jorah-mormont|Jorah]] dedicates his fight to her and is the last man standing in the melee, then hurls a spear at the box and kills a Son of the Harpy behind Daario. The Sons of the Harpy rise all over the arena and kill masters and freedmen alike, Hizdahr among them. Surrounded in the middle of the pit, Daenerys takes Missandei’s hand. Then [[drogon|Drogon]] comes down and burns the attackers. When their spears wound Drogon, Daenerys pulls one out, climbs onto his back and flies away from Meereen.',
+      },
+    ),
+    onScreen(
+      [50, 343],
+      { it: 'Un mare d’erba', en: 'A sea of grass' },
+      {
+        it: 'Lontano da Meereen, Daenerys si ritrova su una collina in mezzo al Mare Dothraki con [[drogon|Drogon]], che si sta ancora riprendendo dalle ferite dell’arena. Drogon non vuole riportarla indietro, e quando Daenerys cerca di salirgli in groppa la scrolla via. Drogon non trova nemmeno da mangiare per nessuno dei due. Daenerys si allontana da sola in cerca di cibo, e compaiono tre cavalieri di sangue dothraki. In pochi minuti un intero khalasar la circonda. Daenerys si sfila un anello e lo lascia cadere nell’erba, per lasciare una traccia.',
+        en: 'Far from Meereen, Daenerys is on a hill in the Dothraki Sea with [[drogon|Drogon]], who is still recovering from the wounds he took in the arena. Drogon will not fly her back, and when Daenerys tries to climb onto his back he shakes her off. Nor does Drogon find any food for either of them. Daenerys wanders off alone to look for something to eat, and three Dothraki bloodriders appear. Within minutes a whole khalasar surrounds her. Daenerys slips a ring off her finger and drops it in the grass, to leave a trail.',
+      },
+    ),
   ],
   'viserys-targaryen': [
     inBoth(
@@ -847,6 +918,34 @@ export const season1Chronicles = {
       {
         it: 'Meereen è caduta dopo che gli uomini mandati nelle fogne hanno aperto le porte. [[daenerys-targaryen|Daenerys]] manda a chiamare Jorah e [[barristan-selmy|ser Barristan]], e quasi vorrebbe che fossero morti là sotto. Dopo aver ascoltato Barristan, la regina lo perdona. Jorah invece non chiede perdono e resta sulla difensiva, insistendo di non aver fatto nulla di male. Daenerys esilia il cavaliere che un tempo era il suo amico e protettore più vicino, e minaccia di farlo uccidere se lo rivedrà. Più tardi [[daario-naharis|Daario]] le dice che non avrebbe dovuto lasciar andare Jorah, e che potrebbe pentirsi di non averlo tenuto vicino o di non averlo fatto uccidere.',
         en: 'Meereen has fallen after the men sent into the sewers opened the gates. [[daenerys-targaryen|Daenerys]] sends for Jorah and [[barristan-selmy|Ser Barristan]], and almost wishes they had died down there. After hearing Barristan out, the queen forgives him. Jorah does not beg forgiveness and stays on the defensive, insisting that he has done nothing wrong. Daenerys exiles the knight who was once her closest friend and protector, and threatens to have him killed if she ever sees him again. Later [[daario-naharis|Daario]] tells her that she should not have let Jorah go, and that she may come to regret not keeping him near or having him killed.',
+      },
+    ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [48, 338],
+      { it: 'Bandito di nuovo', en: 'Banished again' },
+      {
+        it: 'Jorah e [[tyrion-lannister|Tyrion]] vengono portati davanti a [[daenerys-targaryen|Daenerys]] nella sala del trono. Daenerys risparmia Tyrion, che dice che Jorah le è devoto e forse innamorato di lei, ma che non ci si può fidare di Jorah al fianco della regina, perché Jorah non le ha mai detto di averla spiata per re [[robert-baratheon|Robert]]. Una regina deve mantenere la parola, ma non uccidere chi le è devoto. Daenerys esilia di nuovo Jorah dalla città. Guardando il morbo grigio che lo consuma, Jorah torna dal padrone che lo aveva comprato e si offre di combattere per lui: vincerà per la regina il torneo della grande fossa, e poi il padrone potrà venderlo per una fortuna.',
+        en: 'Jorah and [[tyrion-lannister|Tyrion]] are brought before [[daenerys-targaryen|Daenerys]] in the throne room. Daenerys spares Tyrion, who says that Jorah is devoted to her and perhaps in love with her, but cannot be trusted at the queen’s side, since Jorah never told her that he spied on her for King [[robert-baratheon|Robert]]. A queen should keep her word, but should not kill those devoted to her. Daenerys exiles Jorah from the city again. Looking at his greyscale, Jorah goes back to the master who bought him and offers to fight for that master: Jorah will win the tournament of the great pit for the queen, and the master can then sell him for a fortune.',
+      },
+    ),
+    onScreen(
+      [49, 329],
+      { it: 'La mischia', en: 'The melee' },
+      {
+        it: 'Nella grande fossa Jorah dedica il suo combattimento a [[daenerys-targaryen|Daenerys]], seduta nel palco reale. Nella mischia un guerriero di Norvos con l’ascia lo atterra, ma Jorah gli pianta un pugnale nel petto. Un danzatore dell’acqua di Braavos lo ferisce più e più volte e sta per finirlo quando un combattente delle fosse uccide il danzatore alle spalle. Jorah uccide quel combattente e resta l’ultimo in piedi. Fissa Daenerys, poi scaglia una lancia contro un Figlio dell’Arpia che si avvicinava alle spalle di [[daario-naharis|Daario]]. Quando i Figli dell’Arpia attaccano, Jorah e Daario portano Daenerys al centro della fossa, finché scende [[drogon|Drogon]] e Daenerys vola via in groppa al drago.',
+        en: 'In the great pit, Jorah dedicates his fight to [[daenerys-targaryen|Daenerys]] in the royal box. In the melee a Norvosi axeman knocks him down, but Jorah buries a dagger in the axeman’s chest. A Braavosi water dancer cuts Jorah again and again and is about to kill him when a pit fighter kills the water dancer from behind. Jorah kills the pit fighter and is the last man standing. He stares at Daenerys, then hurls a spear into a Son of the Harpy creeping up behind [[daario-naharis|Daario]]. When the Sons of the Harpy attack, Jorah and Daario take Daenerys to the middle of the pit, until [[drogon|Drogon]] comes down and Daenerys flies away on the dragon’s back.',
+      },
+    ),
+    onScreen(
+      [50, 327],
+      { it: 'La ricerca', en: 'The search' },
+      {
+        it: 'Ora che [[daenerys-targaryen|Daenerys]] non c’è più, Jorah, [[tyrion-lannister|Tyrion]] e [[daario-naharis|Daario]] discutono del tradimento di Jorah, ma decidono di non giudicare nulla senza la regina. [[drogon|Drogon]] è stato visto portarla verso nord, e Jorah e Daario andranno a cercarla. Daario rifiuta di portare Tyrion o [[grey-worm|Verme Grigio]]: con l’aiuto di [[missandei|Missandei]], quei due dovranno tenere Meereen sotto controllo. Jorah e Daario lasciano la città a cavallo, mentre Tyrion li guarda partire.',
+        en: 'With [[daenerys-targaryen|Daenerys]] gone, Jorah, [[tyrion-lannister|Tyrion]] and [[daario-naharis|Daario]] argue over Jorah’s betrayal, but agree to judge nothing without the queen. [[drogon|Drogon]] was seen carrying her north, and Jorah and Daario will go after her. Daario refuses to take Tyrion or [[grey-worm|Grey Worm]]: with [[missandei|Missandei]]’s help, those two are to keep Meereen under control. Jorah and Daario ride out of the city together, while Tyrion watches them go.',
       },
     ),
   ],
@@ -3585,6 +3684,34 @@ export const season1Chronicles = {
         en: 'On the eve of his beheading, [[jaime-lannister|Jaime]] frees Tyrion from the black cells, and has made [[varys|Varys]] find him a ship. Tyrion presses him and learns that Tysha, his first wife, was no whore: their father made Jaime lie. Tyrion punches Jaime, falsely claims to have poisoned Joffrey, and tells him that [[cersei-lannister|Cersei]] has slept with [[lancel-lannister|Lancel]] and [[osmund-kettleblack|Osmund Kettleblack]]. Varys leads Tyrion to a ladder up into the Tower of the Hand. In his father’s bed Tyrion finds [[shae|Shae]], wearing the Hand’s chain, and strangles her with it. With a crossbow he finds [[tywin-lannister|Tywin]] in the privy. Tywin cannot say what became of Tysha, and Tyrion kills him with a bolt.',
       },
     ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [48, 338],
+      { it: 'Davanti alla regina', en: 'Before the queen' },
+      {
+        it: 'Portato con [[jorah-mormont|Jorah]] davanti a [[daenerys-targaryen|Daenerys]] nella sala del trono, Tyrion si sente chiedere perché lei non dovrebbe ucciderlo, visto che è un Lannister. Tyrion risponde di aver ucciso entrambi i genitori, e di essere quindi anche lui un nemico dei Lannister, e racconta di aver saputo di lei da [[varys|Varys]]. Daenerys risparmia Tyrion e gli chiede che cosa fare di Jorah. Tyrion dice che Jorah le è devoto, ma l’ha spiata senza mai dirglielo, e Daenerys esilia di nuovo Jorah. Più tardi, davanti al vino, Tyrion e Daenerys parlano dei loro padri e di Varys. Daenerys fa di Tyrion il suo consigliere, ma gli toglie il vino. Quando lei parla del Trono di Spade, Tyrion la avverte che nessuna grande casata di Westeros la sosterrà; Daenerys vuole spezzare la ruota delle grandi casate.',
+        en: 'Brought before [[daenerys-targaryen|Daenerys]] in the throne room with [[jorah-mormont|Jorah]], Tyrion is asked why she should not kill him, a Lannister. Tyrion answers that he killed both his parents, so he is an enemy of the Lannisters too, and that he learned of her from [[varys|Varys]]. Daenerys spares Tyrion and asks what to do with Jorah. Tyrion says that Jorah is devoted to her, but spied on her and never told her, and Daenerys exiles Jorah again. Later, over wine, Tyrion and Daenerys talk about their fathers and about Varys. She makes Tyrion her adviser, but takes away his wine. When she speaks of the Iron Throne, Tyrion warns that no great house of Westeros will back her; Daenerys means to break the wheel of the great houses.',
+      },
+    ),
+    onScreen(
+      [49, 329],
+      { it: 'I giochi', en: 'The games' },
+      {
+        it: 'Tyrion siede nel palco reale della grande fossa con [[daenerys-targaryen|Daenerys]], [[missandei|Missandei]] e [[daario-naharis|Daario]]. Insieme a Daenerys sminuisce le lodi di [[hizdahr-zo-loraq|Hizdahr]] alle fosse. [[jorah-mormont|Jorah]] vince la mischia e con una lancia uccide un Figlio dell’Arpia che si avvicinava al palco. Quando i Figli dell’Arpia attaccano, Daario e Jorah portano via Daenerys, e Tyrion salva Missandei, uccidendo uno degli assalitori. Accerchiati al centro della fossa, si salvano quando scende [[drogon|Drogon]], e Tyrion guarda Daenerys volare via in groppa al drago.',
+        en: 'Tyrion sits in the royal box of the great pit with [[daenerys-targaryen|Daenerys]], [[missandei|Missandei]] and [[daario-naharis|Daario]]. With Daenerys he belittles [[hizdahr-zo-loraq|Hizdahr]]’s praise of the pits. [[jorah-mormont|Jorah]] wins the melee and kills with a spear a Son of the Harpy creeping up on the box. When the Sons of the Harpy attack, Daario and Jorah hurry Daenerys away, and Tyrion rescues Missandei, killing one of the attackers. Surrounded in the middle of the pit, they are saved when [[drogon|Drogon]] comes down, and Tyrion watches Daenerys fly away on the dragon’s back.',
+      },
+    ),
+    onScreen(
+      [50, 327],
+      { it: 'Al governo della città', en: 'Left to hold the city' },
+      {
+        it: 'Ora che [[daenerys-targaryen|Daenerys]] non c’è più, Tyrion, [[jorah-mormont|Jorah]] e [[daario-naharis|Daario]] non sanno come andare avanti. Tyrion parla dei sentimenti che entrambi provano per la regina, e i tre discutono del tradimento di Jorah, ma decidono di non giudicare nulla senza di lei. Tyrion si offre di partecipare alla ricerca, ma Daario rifiuta: Tyrion è l’unico con esperienza politica, e con l’aiuto di [[missandei|Missandei]] dovrà tenere Meereen sotto controllo insieme a [[grey-worm|Verme Grigio]]. Mentre Tyrion guarda Daario e Jorah partire, [[varys|Varys]] gli si avvicina, lo prende in giro per averlo abbandonato a Volantis e gli fa capire che Varys e i suoi uccelletti sono lì per aiutarlo.',
+        en: 'With [[daenerys-targaryen|Daenerys]] gone, Tyrion, [[jorah-mormont|Jorah]] and [[daario-naharis|Daario]] are unsure how to go on. Tyrion speaks of the feelings both men have for the queen, and the three argue over Jorah’s betrayal, but agree to judge nothing without her. Tyrion offers to join the search, but Daario refuses: Tyrion is the only one with political experience, and with [[missandei|Missandei]]’s help he is to keep Meereen under control together with [[grey-worm|Grey Worm]]. As Tyrion watches Daario and Jorah ride out, [[varys|Varys]] walks up, teases Tyrion about abandoning Varys in Volantis, and lets Tyrion know that Varys and his little birds are there to help.',
+      },
+    ),
   ],
   // Chapter 5 only shows Jaime riding in beside the prince, so the book side
   // opens at chapter 9, where he acts.
@@ -5629,6 +5756,34 @@ export const season1Chronicles = {
       {
         it: 'Barristan e [[jorah-mormont|ser Jorah]] tornano vivi dalle fogne di Meereen, e gli uomini mandati là sotto hanno aperto le porte. [[daenerys-targaryen|Daenerys]] manda a chiamare i due cavalieri. Barristan le racconta cose che lei non ha mai saputo: il padre di lei era pazzo, e [[viserys-targaryen|Viserys]], già da bambino, somigliava al padre più che a Rhaegar. Daenerys perdona Barristan, che giura la propria spada alla causa della regina. Jorah non chiede perdono, e la regina lo esilia, minacciando di farlo uccidere se lo rivedrà.',
         en: 'Barristan and [[jorah-mormont|Ser Jorah]] come back alive from the sewers of Meereen, and the men sent down there have opened the gates. [[daenerys-targaryen|Daenerys]] sends for the two knights. Barristan tells her things she never knew: her father was mad, and her brother [[viserys-targaryen|Viserys]], even as a boy, seemed more like their father than like Rhaegar. Daenerys forgives Barristan, and he swears his sword to her cause. Jorah does not beg forgiveness, and the queen exiles him, threatening to have him killed if she ever sees him again.',
+      },
+    ),
+    // Meereen (#1871). The show's alone: A Feast for Crows has no Meereen
+    // chapter, and the books tell this Meereen in A Dance with Dragons, past
+    // the stage (#852). Each story is ordered by a Meereen chapter its
+    // episode page lists, or by the pair of the step it tells.
+    onScreen(
+      [41, 274],
+      { it: 'La maschera', en: 'The mask' },
+      {
+        it: 'Ser Barristan mostra a [[daenerys-targaryen|Daenerys]] la maschera lasciata dall’assassino di un soldato immacolato, ucciso in un bordello dai Figli dell’Arpia. Daenerys ordina a [[grey-worm|Verme Grigio]] di trovare i colpevoli, e fa seppellire il soldato con un funerale pubblico nel Tempio delle Grazie. Barristan avverte che i Figli dell’Arpia vedranno nel funerale un motivo in più per opporsi a lei. Daenerys spera invece che così sarà più facile trovarli ed eliminarli.',
+        en: 'Ser Barristan shows [[daenerys-targaryen|Daenerys]] the mask left by the killer of an Unsullied soldier, murdered in a brothel by the Sons of the Harpy. Daenerys orders [[grey-worm|Grey Worm]] to find those responsible, and has the soldier given a public funeral in the Temple of the Graces. Barristan warns that the Sons of the Harpy will see the funeral as one more reason to oppose her. Daenerys hopes instead that it will make them easier to find and eliminate.',
+      },
+    ),
+    onScreen(
+      [42, 215],
+      { it: 'Il Re Folle', en: 'The Mad King' },
+      {
+        it: 'Quando il consiglio discute di un Figlio dell’Arpia catturato, ser Barristan consiglia un processo giusto invece di un’esecuzione. Rimasto solo con [[daenerys-targaryen|Daenerys]], Barristan insiste perché lei sappia la verità sul padre: il Re Folle era davvero pazzo, e i suoi crimini, che lui credeva giustizia, portarono alla ribellione che quasi cancellò i Targaryen. Barristan era nella sua Guardia reale fin dall’inizio. Daenerys promette al prigioniero un processo, ma un liberto del consiglio uccide il prigioniero prima, e Barristan è presente quando il liberto viene decapitato in pubblico.',
+        en: 'When the council debates a captured Son of the Harpy, Ser Barristan counsels a fair trial rather than an execution. Alone with [[daenerys-targaryen|Daenerys]], Barristan insists that she learn the truth about her father: the Mad King really was mad, and his crimes, which he believed were justice, led to the rebellion that all but wiped out the Targaryens. Barristan served in his Kingsguard from the first. Daenerys promises the prisoner a trial, but a freedman of the council kills the prisoner first, and Barristan is there when the freedman is beheaded in public.',
+      },
+    ),
+    onScreen(
+      [44, 344],
+      { it: 'Un giorno libero', en: 'A day off' },
+      {
+        it: 'Sulla Grande Piramide ser Barristan racconta a [[daenerys-targaryen|Daenerys]] che il fratello di lei, Rhaegar, cantava per qualche moneta nelle strade di Approdo del Re, con Barristan a proteggerlo; davano via il denaro, e una volta lo spesero per ubriacarsi. Quando [[daario-naharis|Daario]] annuncia i supplici, Daenerys dà a Barristan il giorno libero. Per strada Barristan sente le campane e vede la gente fuggire. I Figli dell’Arpia hanno chiuso gli Immacolati in un vicolo, e solo [[grey-worm|Verme Grigio]], gravemente ferito, combatte ancora. Barristan attira gli assalitori su di sé e ne uccide sette, ma l’ottavo lo pugnala. Verme Grigio uccide l’ottavo prima che quell’uomo possa tagliare la gola a Barristan. Barristan muore per le ferite.',
+        en: 'On the Great Pyramid, Ser Barristan tells [[daenerys-targaryen|Daenerys]] how her brother Rhaegar used to sing for coins in the streets of King’s Landing, with Barristan to guard him; they gave the money away, and once spent it on getting drunk. When [[daario-naharis|Daario]] says the supplicants are waiting, Daenerys gives Barristan the day off. In the streets Barristan hears the bells and sees people flee. The Sons of the Harpy have trapped the Unsullied in an alley, and only [[grey-worm|Grey Worm]], badly wounded, is still fighting. Barristan draws the attackers away and kills seven of them, but the eighth stabs him. Grey Worm kills the eighth before that man can cut Barristan’s throat. Barristan dies of his wounds.',
       },
     ),
   ],

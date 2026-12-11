@@ -765,6 +765,7 @@ export const season5: ThronesSaga = {
     // books' purchase of the pits are each one medium's and stay out.
     'hizdahr-zo-loraq': {
       relationships: season5Relationships['hizdahr-zo-loraq'],
+      chronicle: season5Chronicles['hizdahr-zo-loraq'],
       role: [
         {
           episode: 44,

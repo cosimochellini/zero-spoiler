@@ -36,6 +36,11 @@ import { inBooks, onScreen } from './chronicle'
  * their stories are book stories, the first at the gate. Before 262 the
  * books' High Sparrow is the new High Septon, unnamed and unlinked, and the
  * show's knight in golden armour stays unnamed.
+ *
+ * Meereen (#1871) is the show's alone: A Feast for Crows has no Meereen
+ * chapter, and the books tell this Meereen in A Dance with Dragons. Hizdahr,
+ * the group's one new record, opens on screen at 44; the returning cast's
+ * Meereen stories sit in their own modules.
  */
 export const season5Chronicles = {
   // King’s Landing (#1866).
@@ -319,6 +324,43 @@ export const season5Chronicles = {
       {
         it: 'Brusco fa il buttafuori in un bordello di Braavos. Una notte arriva ser [[meryn-trant|Meryn Trant]] con alcune guardie dei Lannister, e [[arya-stark|Arya]], che nei panni di Lanna vende ostriche e vongole da un cesto, cerca di entrare dietro a Meryn. Brusco non vuole farla entrare, ma una delle donne, che compra spesso da Arya, dice a Brusco di lasciar restare Arya, perché le ostriche sono ritenute afrodisiache. Arya ne vende qualcuna, poi scivola nelle stanze sul retro a spiare Meryn, finché la tenutaria non la incontra e la caccia fuori.',
         en: 'Brusco keeps the door of a brothel in Braavos. One night Ser [[meryn-trant|Meryn Trant]] comes with a few Lannister guards, and [[arya-stark|Arya]], selling oysters and clams from a basket as Lanna, tries to follow Meryn in. Brusco does not want to let her in, but one of the women, who often buys from Arya, tells Brusco to let Arya stay, since oysters are held to stir desire. Arya sells a few, then slips into the back rooms to spy on Meryn, until the madam runs into her and shoos her out.',
+      },
+    ),
+  ],
+  // Meereen (#1871). Hizdahr opens on screen at 44 and in the books at 274,
+  // past the stage; every story is the show's, each ordered by a Meereen
+  // chapter its episode page lists, or by the pair of the step it tells.
+  'hizdahr-zo-loraq': [
+    onScreen(
+      [44, 283],
+      { it: 'La stagione dei combattimenti', en: 'The fighting season' },
+      {
+        it: 'Hizdahr zo Loraq è il primo dei supplici del giorno nella sala del trono di [[daenerys-targaryen|Daenerys]]. È il giorno in cui per tradizione comincia la stagione dei combattimenti, e Hizdahr le chiede ancora una volta di riaprire le fosse da combattimento di Meereen. Quando lei rifiuta di nuovo, Hizdahr sostiene che le fosse sono uno spettacolo che padroni e schiavi hanno sempre amato, una delle poche cose capaci di unire la città. Riaprirle non risolverà tutti i problemi della regina, ammette, ma sarebbe un inizio. Intanto i Figli dell’Arpia attaccano nelle strade.',
+        en: 'Hizdahr zo Loraq is first among the day’s supplicants in [[daenerys-targaryen|Daenerys]]’s throne room. It is the day the fighting season traditionally begins, and Hizdahr asks her once more to reopen the fighting pits of Meereen. When she refuses again, Hizdahr argues that the pits are a spectacle that masters and slaves have always enjoyed, one of the few things that can bring the city together. Reopening them will not solve all the queen’s problems, he concedes, but it would be a start. Meanwhile the Sons of the Harpy attack in the streets.',
+      },
+    ),
+    onScreen(
+      [45, 302],
+      { it: 'In ginocchio', en: 'On his knees' },
+      {
+        it: 'Dopo la morte di [[barristan-selmy|ser Barristan]], Hizdahr porge le condoglianze a [[daenerys-targaryen|Daenerys]]. Daenerys fa arrestare i capi delle grandi famiglie di Meereen, Hizdahr compreso, e li fa portare nelle catacombe, dove [[rhaegal|Rhaegal]] dà fuoco a uno dei prigionieri e Rhaegal e [[viserion|Viserion]] divorano quel prigioniero. Daenerys tocca la schiena di Hizdahr come per spingerlo avanti, poi lascia portare via gli altri. Più tardi Daenerys va da Hizdahr nella sua cella, e lui implora di avere salva la vita. Daenerys gli annuncia che riaprirà le fosse da combattimento, solo per uomini liberi, e che sposerà il capo di un’antica famiglia di Meereen, uno già in ginocchio davanti a lei.',
+        en: 'After [[barristan-selmy|Ser Barristan]]’s death, Hizdahr offers [[daenerys-targaryen|Daenerys]] his condolences. Daenerys has the heads of the great families of Meereen seized, Hizdahr among them, and brought to the catacombs, where [[rhaegal|Rhaegal]] sets one of the captives on fire and Rhaegal and [[viserion|Viserion]] devour that captive. Daenerys touches Hizdahr’s back as if to push him forward, then lets the rest be led away. Later Daenerys visits Hizdahr in his cell, and he begs for his life. Daenerys tells Hizdahr that she will reopen the fighting pits, for free men only, and that she will marry the head of an old Meereenese family, one already on his knees before her.',
+      },
+    ),
+    onScreen(
+      [47, 315],
+      { it: 'La tradizione', en: 'Tradition' },
+      {
+        it: 'Hizdahr, ormai promesso sposo di [[daenerys-targaryen|Daenerys]], la convince che chi governa Meereen deve visitare di tanto in tanto le fosse minori, dove si mettono alla prova i combattenti per la grande fossa. La violenza disgusta Daenerys, ma Hizdahr la convince a restare per rispetto della tradizione. Un combattente batte tutti gli altri senza uccidere nessuno, poi scopre il volto: è [[jorah-mormont|ser Jorah]], e Daenerys ordina di portarlo via. Jorah dice di averle portato un dono, e [[tyrion-lannister|Tyrion Lannister]] entra nella fossa e le rivela chi è. Hizdahr assiste a tutto.',
+        en: 'Hizdahr, now betrothed to [[daenerys-targaryen|Daenerys]], persuades her that the ruler of Meereen should visit the lower pits from time to time, where fighters are tested for the great pit. The violence disturbs Daenerys, but Hizdahr persuades her to stay out of respect for tradition. One fighter beats all the others without killing anyone, then shows his face: he is [[jorah-mormont|Ser Jorah]], and Daenerys orders him taken away. Jorah says that he has brought her a gift, and [[tyrion-lannister|Tyrion Lannister]] walks into the pit and tells her who he is. Hizdahr witnesses it all.',
+      },
+    ),
+    onScreen(
+      [49, 324],
+      { it: 'Il palco reale', en: 'The royal box' },
+      {
+        it: 'Hizdahr arriva in ritardo alla grande fossa, dove [[daenerys-targaryen|Daenerys]] aspetta nel palco reale con [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] e [[daario-naharis|Daario]], e le fa dare inizio ai giochi con un battito di mani. Daario punzecchia Hizdahr per tutto il primo scontro, che finisce come Hizdahr aveva previsto. Daenerys e Tyrion sminuiscono le lodi di Hizdahr alle fosse. Quando attaccano i Figli dell’Arpia, Hizdahr cerca di portare Daenerys in salvo, ma quattro di loro lo afferrano e lo uccidono a pugnalate nel petto.',
+        en: 'Hizdahr arrives late at the great pit, where [[daenerys-targaryen|Daenerys]] waits in the royal box with [[tyrion-lannister|Tyrion]], [[missandei|Missandei]] and [[daario-naharis|Daario]], and has her start the games with a clap of her hands. Daario taunts Hizdahr through the first fight, which ends as Hizdahr predicted. Daenerys and Tyrion belittle Hizdahr’s praise of the pits. When the Sons of the Harpy attack, Hizdahr tries to lead Daenerys to safety, but four of them seize him and stab him to death in the chest.',
       },
     ),
   ],
