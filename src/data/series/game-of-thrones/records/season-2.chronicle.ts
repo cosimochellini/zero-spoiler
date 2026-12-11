@@ -1229,6 +1229,71 @@ export const season2Chronicles = {
         en: '[[jaime-lannister|Jaime]] has Brienne brought from her cell with [[loras-tyrell|Ser Loras Tyrell]], who, having talked with her, now believes she may be innocent of [[renly-baratheon|Renly]]’s death. When Loras has gone, Jaime tells Brienne that he believes his brother [[tyrion-lannister|Tyrion]] innocent too, and that the girl just sent north as [[arya-stark|Arya Stark]] is not Arya. He asks Brienne to find and protect [[catelyn-stark|Catelyn]]’s daughters, as both of them swore to do. He gives her the Valyrian steel sword that [[tywin-lannister|Tywin]] gave Jaime, forged from the steel of [[eddard-stark|Eddard Stark]]’s greatsword, and asks her to call it Oathkeeper. He also gives her money, a mail shirt, a shield and a letter signed by King [[tommen-baratheon|Tommen]]. [[sansa-stark|Sansa]], Jaime tells her, is his last chance for honour.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [43, 230],
+      { it: 'Cavalieri erranti sulla strada', en: 'Hedge knights on the road' },
+      {
+        it: 'Brienne cerca [[sansa-stark|Sansa Stark]], come le ha chiesto [[jaime-lannister|Jaime]], e lungo le strade chiede di una fanciulla di alto lignaggio senza mai fare il nome di Sansa. Oltre Rosby divide l’accampamento con due cavalieri erranti, ser Illifer e ser Creighton. Sullo scudo di Brienne Illifer nota il pipistrello di una casata caduta in disgrazia, uno scudo che Jaime aveva preso a Harrenhal, e capisce che lei è Brienne, la donna accusata di aver ucciso [[renly-baratheon|re Renly]]. Brienne nega, e i due cavalieri viaggiano con lei verso Duskendale. Lungo la strada un terzo cavaliere errante, ser Shadrich, le confida che anche lui cerca Sansa, per una borsa d’oro offerta da [[varys|Varys]]. Quella notte, in una locanda, Brienne se ne va da sola, giurando di non deludere Jaime come ha deluso Renly e lady [[catelyn-stark|Catelyn]].',
+        en: 'Brienne is searching for [[sansa-stark|Sansa Stark]], as [[jaime-lannister|Jaime]] charged her to, and along the roads she asks after a highborn maid without ever saying Sansa’s name. Past Rosby she shares a camp with two hedge knights, Ser Illifer and Ser Creighton. Illifer notices the bat of a disgraced house on her shield, a shield Jaime took from Harrenhal, and works out that she is Brienne, the woman said to have killed [[renly-baratheon|King Renly]]. Brienne denies it, and the two knights ride with her toward Duskendale. On the road a third hedge knight, Ser Shadrich, tells her privately that he is looking for Sansa too, for a purse of gold [[varys|Varys]] has offered. That night, at an inn, Brienne slips away alone, swearing not to fail Jaime as she failed Renly and Lady [[catelyn-stark|Catelyn]].',
+      },
+    ),
+    inBooks(
+      [43, 235],
+      { it: 'Il ragazzo che la segue', en: 'The boy who follows her' },
+      {
+        it: 'A Duskendale il maestro del castello dice a Brienne che molti sono venuti prima di lei a chiedere di Sansa e di [[dontos-hollard|ser Dontos Hollard]]. Le racconta di quando lord Darklyn prese in ostaggio re Aerys, che poi fece uccidere o privare dei titoli quasi tutti i Darklyn e gli Hollard; Dontos, allora un ragazzo, si salvò perché ser Barristan chiese al re di risparmiarlo. Il castellano dice che Duskendale sarebbe l’ultimo posto dove Dontos fuggirebbe. In una locanda un confratello nano parla a Brienne di un uomo di Maidenpool che si vanta di aver gabbato un giullare in cerca di un passaggio per tre oltre il Mare Stretto. Brienne riparte verso Maidenpool, e accampata vicino a un castello in rovina scopre il ragazzo che la segue da Rosby: è [[podrick-payne|Podrick Payne]], che chiede di restare con lei.',
+        en: 'At Duskendale the castle’s maester tells Brienne that many have come before her asking after Sansa and [[dontos-hollard|Ser Dontos Hollard]]. He tells her how Lord Darklyn once took King Aerys hostage, and how Aerys afterwards had nearly every Darklyn and Hollard killed or attainted; Dontos, a boy then, lived because Ser Barristan asked the king to spare him. The castellan says Duskendale is the last place Dontos would have fled to. At an inn a dwarf brother tells Brienne of a man in Maidenpool who boasts of fooling a fool who sought passage for three across the narrow sea. Brienne rides on toward Maidenpool, and camped by a ruined castle she catches the boy who has followed her since Rosby: it is [[podrick-payne|Podrick Payne]], who asks to stay with her.',
+      },
+    ),
+    inBooks(
+      [43, 240],
+      { it: 'Alle porte di Maidenpool', en: 'The gates of Maidenpool' },
+      {
+        it: 'Alle porte della città un sergente vuole prendere a un contadino le uova e la moglie, e Brienne sguaina la spada; [[hyle-hunt|ser Hyle Hunt]] arriva prima che Brienne debba combattere. Hyle la porta da lord Randyll Tarly, che le chiede se ha ucciso [[renly-baratheon|Renly]] e dice che dovrebbe rimandarla a Tarth. Brienne gli mostra il mandato del re che le ha dato [[jaime-lannister|Jaime]] e dice che cerca [[sansa-stark|Sansa]]. Randyll risponde che Sansa non è a Maidenpool, né nella Valle, perché lady [[lysa-arryn|Lysa Arryn]] è morta, e Brienne ne resta sconvolta. In una taverna Brienne ricorda la scommessa che Hyle e altri giovani cavalieri fecero su di lei ad Alto Giardino. Poi [[nimble-dick|Nimble Dick]] le racconta di un giullare che ha mandato a una vecchia cala di contrabbandieri, e per una bella somma accetta di portarla lì.',
+        en: 'At the gates of Maidenpool a serjeant means to take a farmer’s eggs and his wife, and Brienne draws her sword; [[hyle-hunt|Ser Hyle Hunt]] arrives before Brienne has to fight. Hyle takes her to Lord Randyll Tarly, who asks whether she killed [[renly-baratheon|Renly]] and says he should ship her back to Tarth. Brienne shows him the king’s writ [[jaime-lannister|Jaime]] gave her and says she is seeking [[sansa-stark|Sansa]]. Randyll answers that Sansa is not in Maidenpool, nor in the Vale, since Lady [[lysa-arryn|Lysa Arryn]] is dead, and Brienne is shocked. In a tavern Brienne remembers the wager Hyle and other young knights made on her at Highgarden. Then [[nimble-dick|Nimble Dick]] tells her of a fool he sent to an old smugglers’ cove, and for a good sum agrees to take her there.',
+      },
+    ),
+    inBooks(
+      [43, 246],
+      { it: 'Le rovine dei Sussurri', en: 'The ruins of the Whispers' },
+      {
+        it: '[[podrick-payne|Podrick]] sorprende [[nimble-dick|Nimble Dick]] a frugare nelle bisacce di Brienne, ma a Brienne non resta che seguire Dick fino a Punta della Chela Spezzata. Alle rovine dei Sussurri scatta la trappola: il giullare è Shagwell, uno dei Bravi Camerati, e uccide Dick con la sua mazza ferrata. Shagwell dice che [[rorge|Rorge]] è andato a Saltpans, e che la figlia di lord Stark è stata vista l’ultima volta con [[sandor-clegane|Sandor Clegane]]. Brienne abbatte con Giuramento i due compagni di Shagwell, e un sasso lanciato da Podrick colpisce Shagwell alla testa. Brienne costringe Shagwell a scavare una fossa per Dick, e uccide Shagwell quando lui la attacca. Sulla tomba lascia due draghi d’oro. Poi dal muro in rovina ride [[hyle-hunt|Hyle Hunt]]: lord Randyll lo ha mandato a restare al fianco di Brienne nel caso trovi Sansa.',
+        en: '[[podrick-payne|Podrick]] catches [[nimble-dick|Nimble Dick]] going through Brienne’s saddlebags, but Brienne has no choice but to follow Dick to Crackclaw Point. At the ruins of the Whispers the trap is sprung: the fool is Shagwell, one of the Brave Companions, and he kills Dick with his morningstar. Shagwell says that [[rorge|Rorge]] has gone to the Saltpans, and that Lord Stark’s daughter was last seen with [[sandor-clegane|Sandor Clegane]]. Brienne cuts down Shagwell’s two companions with Oathkeeper, and a stone thrown by Podrick strikes Shagwell in the head. Brienne makes Shagwell dig a grave for Dick, and kills Shagwell when he attacks her. She leaves two gold dragons on the grave. Then [[hyle-hunt|Hyle Hunt]] laughs from the ruined wall: Lord Randyll has sent him to stay at Brienne’s side in case she finds Sansa.',
+      },
+    ),
+    inBooks(
+      [57, 251],
+      { it: 'Con septon Meribald', en: 'With Septon Meribald' },
+      {
+        it: 'Tornato a Maidenpool, [[hyle-hunt|Hyle Hunt]] riferisce a lord Randyll Tarly che Brienne ha ucciso tre dei Bravi Camerati. Randyll avverte ancora una volta Brienne di smettere di giocare al cavaliere, ma Brienne non rinuncia a cercare [[sansa-stark|Sansa]]. Il mattino dopo Hyle spiega a Brienne e a [[podrick-payne|Podrick]] come trovare [[sandor-clegane|Sandor Clegane]]: il Mastino non si è unito a [[beric-dondarrion|Beric Dondarrion]], e la parte della banda di Beric nella scorreria a Saltpans è una voce messa in giro da lord Randyll per mettere il popolo contro Beric. Hyle propone di andare a Saltpans con un septon esperto delle Terre dei Fiumi. Quando Brienne rifiuta di viaggiare con lui, Hyle dice di non essere più al servizio di lord Tarly. Partono con septon Meribald, che li avverte degli uomini spezzati che potrebbero incontrare lungo la strada.',
+        en: 'Back in Maidenpool, [[hyle-hunt|Hyle Hunt]] tells Lord Randyll Tarly that Brienne has killed three of the Brave Companions. Randyll warns Brienne once more against playing at knighthood, but Brienne will not give up her search for [[sansa-stark|Sansa]]. The next morning Hyle tells Brienne and [[podrick-payne|Podrick]] how to find [[sandor-clegane|Sandor Clegane]]: the Hound has not joined [[beric-dondarrion|Beric Dondarrion]], and the part of Beric’s band in the raid on the Saltpans is a rumour Lord Randyll spread to turn the smallfolk against Beric. Hyle proposes that they go to the Saltpans with a septon who knows the riverlands well. When Brienne refuses to travel with him, Hyle says he is no longer in Lord Tarly’s service. They set out with Septon Meribald, who warns them of the broken men they may meet on the road.',
+      },
+    ),
+    inBooks(
+      [44, 257],
+      { it: 'Il Confratello Anziano', en: 'The Elder Brother' },
+      {
+        it: 'Sull’Isola Silenziosa Brienne e i suoi compagni vengono portati dal Confratello Anziano. In privato Brienne dice di cercare una ragazza di alto lignaggio, e il Confratello Anziano capisce che si tratta di [[sansa-stark|Sansa]]. Le dice che cerca la Stark sbagliata: il Mastino ha preso [[arya-stark|Arya]]. Le dice anche che [[sandor-clegane|Sandor Clegane]] è morto, che lo ha seppellito lui stesso, e che un altro fuorilegge ha preso l’elmo del Mastino dalla tomba e lo ha portato a Saltpans. Un tempo il Confratello Anziano era un cavaliere e combatté per il principe Rhaegar sul Tridente. Esorta Brienne a tornare a casa. Brienne piange, gli racconta la sua storia e dice che deve provare a salvare la ragazza, o morire nel tentativo.',
+        en: 'On the Quiet Isle, Brienne and her companions are taken to the Elder Brother. In private Brienne says she seeks a highborn girl, and the Elder Brother knows she means [[sansa-stark|Sansa]]. He tells her that she seeks the wrong Stark: the Hound took [[arya-stark|Arya]]. He also tells her that [[sandor-clegane|Sandor Clegane]] is dead, that the Elder Brother buried him himself, and that another outlaw took the Hound’s helm from the grave and wore it at the Saltpans. The Elder Brother was once a knight who fought for Prince Rhaegar on the Trident. He urges Brienne to go home. Brienne weeps, tells him her story, and says she has to try to save the girl, or die in the attempt.',
+      },
+    ),
+    inBooks(
+      [37, 263],
+      { it: 'La locanda all’incrocio', en: 'The inn at the crossroads' },
+      {
+        it: 'Vicino alla locanda all’incrocio il gruppo di Brienne passa accanto a uomini impiccati agli alberi con un pezzo di salgemma in bocca, forse predoni di Saltpans impiccati dai fuorilegge di [[beric-dondarrion|lord Beric]]. Alla locanda il fabbro, [[gendry|Gendry]], somiglia tanto a [[renly-baratheon|Renly]] che Brienne quasi vacilla. Portando da mangiare a Gendry alla forgia, gli fa notare quanto somigli a [[robert-baratheon|re Robert]], ma arrivano dei cavalieri. Tra loro Brienne riconosce [[biter|Mordente]]; il loro capo porta l’elmo del Mastino e minaccia di uccidere una ragazza se scocca la sua balestra. Brienne sguaina Giuramento. L’uomo con l’elmo la carica, e Brienne lo trafigge. L’uomo è [[rorge|Rorge]], e muore. Poi Mordente getta a terra Brienne, le rompe le ossa del viso e del braccio e le morde la faccia, mentre intorno risuonano le spade.',
+        en: 'Near the inn at the crossroads Brienne’s party passes men hanged from the trees with rock salt in their mouths, likely raiders of the Saltpans hanged by [[beric-dondarrion|Lord Beric]]’s outlaws. At the inn the smith, [[gendry|Gendry]], looks so like [[renly-baratheon|Renly]] that Brienne is nearly floored. Bringing Gendry food at his forge, she remarks on how like [[robert-baratheon|King Robert]] he looks, but riders arrive. Among them Brienne recognizes [[biter|Biter]]; their leader wears the Hound’s helm and threatens to kill a girl if she fires her crossbow. Brienne draws Oathkeeper. The man in the helm charges her, and Brienne runs him through. The man is [[rorge|Rorge]], and he dies. Then Biter knocks Brienne down, breaks the bones of her face and her arm, and bites into her face as swords clash around them.',
+      },
+    ),
+    inBooks(
+      [58, 268],
+      { it: 'La signora incappucciata', en: 'The hooded lady' },
+      {
+        it: 'Ferita gravemente e in preda alla febbre, Brienne viene portata via dai fuorilegge. Viene a sapere che [[biter|Mordente]] è morto, trafitto dalla lancia di [[gendry|Gendry]]. In una grotta [[thoros-of-myr|Thoros di Myr]] le racconta che il fuoco di [[beric-dondarrion|lord Beric]] si è spento e che ora li guida un’ombra più cupa. Portata con [[podrick-payne|Podrick]] e [[hyle-hunt|Hyle]] davanti a Lady Stoneheart, Brienne vede posare davanti a Lady Stoneheart Giuramento e il mandato di re [[tommen-baratheon|Tommen]]. Lady Stoneheart si toglie il cappuccio: è [[catelyn-stark|Catelyn Stark]], tornata dalla tomba. Thoros dice che lord Beric le ha dato il bacio della vita, a costo della propria. Lady Stoneheart ordina a Brienne di uccidere [[jaime-lannister|Jaime]] o di essere impiccata. Brienne rifiuta di scegliere, e i tre vengono issati con il cappio al collo; Brienne grida una parola.',
+        en: 'Badly hurt and in a fever, Brienne is carried off by the outlaws. She learns that [[biter|Biter]] is dead, killed by [[gendry|Gendry]]’s spear. In a cave, [[thoros-of-myr|Thoros of Myr]] tells her that [[beric-dondarrion|Lord Beric]]’s fire has gone out and a grimmer shadow leads them now. Brought with [[podrick-payne|Podrick]] and [[hyle-hunt|Hyle]] before Lady Stoneheart, Brienne sees Oathkeeper and her writ from King [[tommen-baratheon|Tommen]] laid before Lady Stoneheart. Lady Stoneheart lowers her hood: she is [[catelyn-stark|Catelyn Stark]], risen from the grave. Thoros says that Lord Beric gave her the kiss of life, at the cost of his own. Lady Stoneheart orders Brienne to kill [[jaime-lannister|Jaime]] or hang. Brienne refuses to choose, and the three are hoisted with nooses around their necks; Brienne screams a word.',
+      },
+    ),
   ],
   'margaery-tyrell': [
     onScreen(
@@ -1855,6 +1920,15 @@ export const season2Chronicles = {
         en: 'With [[roose-bolton|Roose Bolton]] gone for the Twins, Vargo holds Harrenhal. Lord Selwyn Tarth has promised him three hundred gold dragons for [[brienne-of-tarth|Brienne]], but Vargo wants more, still sure there are sapphires on Tarth. Brienne bites off his ear, and he throws her into the bear pit with a tourney sword. When [[jaime-lannister|Jaime]] returns with [[steelshanks-walton|Steelshanks Walton]]’s two hundred men, Vargo, his face bandaged, will not pull her up. Jaime jumps in, and Walton’s crossbowmen kill the bear; outnumbered two to one, the Brave Companions cannot stop them. Vargo asks Jaime to tell Lord Tywin that he was merciful, and Jaime promises that Vargo will get his ransom.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [38, 253],
+      { it: 'Jaime a Harrenhal', en: 'Jaime at Harrenhal' },
+      {
+        it: 'Quando [[jaime-lannister|Jaime Lannister]] torna a Harrenhal diretto a Delta delle Acque, si fa mostrare la testa di Vargo Hoat. La carne è quasi tutta sparita, ma Jaime la riconosce dal pizzetto. Due uomini di [[gregor-clegane|Gregor Clegane]] raccontano a Jaime che Gregor trovò Vargo da solo in una sala del castello, mezzo impazzito per il dolore e la febbre della ferita infetta. Gregor gli tagliò mani e piedi, poi braccia e gambe, facendo bendare le ferite per tenerlo in vita, e diede i pezzi da mangiare ai prigionieri e allo stesso Vargo.',
+        en: 'When [[jaime-lannister|Jaime Lannister]] comes back to Harrenhal on his way to Riverrun, he has Vargo Hoat’s head shown to him. Most of the flesh is gone, but Jaime knows it by the goatee. Two of [[gregor-clegane|Gregor Clegane]]’s men tell Jaime that Gregor found Vargo alone in a hall of the castle, half mad with pain and fever from his festering wound. Gregor cut off Vargo’s hands and feet, then his arms and legs, having the wounds bound to keep him alive, and fed the pieces to the prisoners and to Vargo himself.',
+      },
+    ),
   ],
   // King’s Landing and the Blackwater (#1484).
   'daisy': [
@@ -2181,6 +2255,39 @@ export const season2Chronicles = {
         en: 'Yara keeps her word and sails to free her brother [[theon-greyjoy|Theon]]. Before the attack she reads the letter in which [[ramsay-snow|Ramsay Snow]] threatens to flay every ironborn left in the North. Then she takes the ironborn upriver in boats to the Dreadfort. They climb the walls and quietly kill the guards. Yara learns from one guard that Theon is in the kennels, then kills the guard. But Theon, now Reek, will not come: Theon screams that he is Reek, and bites Yara’s hand. Ramsay arrives with his soldiers and looses the dogs, and the ironborn flee to their ship. When one of her men asks about Theon, Yara answers that her brother is dead.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [43, 237],
+      { it: 'Capitani per una pretesa', en: 'Captains for a claim' },
+      {
+        it: 'Al banchetto di Dieci Torri Asha aspetta i suoi sostenitori, ma ci sono molti Harlaw e pochi uomini di altre casate. Lo zio di Asha, Rodrik Harlaw, lord di Harlaw, ha convocato i capitani a nome di lei. Rodrik dice ad Asha che è stata indetta un’acclamazione di re, un’assemblea di tutti i capitani per scegliere il re, e che la causa di Asha è senza speranza, perché nessuna donna ha mai regnato sugli uomini di ferro. Le consiglia di stare lontana da Vecchia Wyk e le offre in cambio Dieci Torri. Asha rifiuta. Tornando nella sala incontra Tristifer Botley, che da ragazzo era innamorato di lei e ora vuole sposarla; Asha lo respinge con durezza, ricordandogli che è la sua regina, non sua moglie.',
+        en: 'At the feast at Ten Towers, Asha waits for her supporters, but there are many Harlaws and few men of other houses. Asha’s uncle Rodrik Harlaw, the Lord of Harlaw, has summoned the captains in her name. Rodrik tells Asha that a kingsmoot has been called, an assembly of all the captains to choose the king, and that her cause is hopeless, since no woman has ever ruled the ironborn. He advises her to stay away from Old Wyk, and offers her Ten Towers instead. Asha refuses. On her way back to the hall she meets Tristifer Botley, who loved her as a boy and now wants to marry her; Asha sharply refuses him, reminding Tristifer that she is his queen, not his wife.',
+      },
+    ),
+    inBooks(
+      [55, 244],
+      { it: 'Un’offerta a Victarion', en: 'An offer to Victarion' },
+      {
+        it: 'Su Vecchia Wyk lo zio [[victarion-greyjoy|Victarion]] consiglia ad Asha di non avanzare la sua pretesa, perché una donna non può regnare sugli uomini di ferro. Asha non rinuncia. Quando arriva l’altro zio, [[euron-greyjoy|Euron]], Asha lo accusa della morte del padre, [[balon-greyjoy|Balon]], ed Euron nega. Fuori dalla sala Asha chiede a Victarion perché Balon esiliò Euron, e Victarion le racconta che Euron mise incinta la moglie di Victarion. Asha si offre allora di rinunciare alla pretesa se Victarion la nominerà suo Primo Cavaliere e metterà fine alla guerra: restituirebbe i castelli presi nel Nord in cambio di una parte della costa. Victarion non ne vuole sapere, e Asha dice che reclamerà il trono.',
+        en: 'On Old Wyk her uncle [[victarion-greyjoy|Victarion]] advises Asha not to press her claim, since a woman has no place ruling the ironborn. Asha stands by it. When her other uncle, [[euron-greyjoy|Euron]], arrives, Asha accuses him of her father [[balon-greyjoy|Balon]]’s death, and Euron denies it. Outside, Asha asks Victarion why Balon banished Euron, and Victarion tells her that Euron got Victarion’s wife with child. Asha then offers to set aside her claim if Victarion names her his Hand and ends the war: she would give back the castles taken in the north in exchange for part of its coast. Victarion will not hear of it, and Asha says she will claim the throne.',
+      },
+    ),
+    inBooks(
+      [55, 245],
+      { it: 'Pace e terre', en: 'Peace and land' },
+      {
+        it: 'All’acclamazione di re su Vecchia Wyk, Asha liquida un pretendente vecchio e grasso chiedendogli di alzarsi dalla sedia. Mentre i capitani gridano il nome dello zio [[victarion-greyjoy|Victarion]], Asha interviene: come figlia di [[balon-greyjoy|Balon]], la sua pretesa è la migliore. La guerra dissangua gli uomini di ferro, dice, e offre la pace con gli uomini del Nord e buone terre sulle coste occidentali del Nord. Apre i suoi forzieri per mostrare il magro bottino della guerra nel Nord, e il sostegno che riceve è enorme. Poi suona un grande corno, e l’altro zio, [[euron-greyjoy|Euron]], promette agli uomini di ferro tutto Westeros, conquistato con i draghi. Quando Asha gli chiede come, Euron parla del corno del drago e dei tre draghi che sa dove trovare, e i capitani acclamano re Euron.',
+        en: 'At the kingsmoot on Old Wyk, Asha dismisses an old, heavy claimant by asking him to stand up from his chair. As the captains shout for her uncle [[victarion-greyjoy|Victarion]], Asha interrupts: as [[balon-greyjoy|Balon]]’s daughter, her claim is best. The war is bleeding the ironborn, she says, and she offers peace with the northmen and good land on the North’s western shores. She opens her chests to show the scant spoils of the war in the north, and the support she wins is staggering. Then a great horn sounds, and her other uncle, [[euron-greyjoy|Euron]], promises the ironborn all of Westeros, won with dragons. When Asha asks how, Euron tells of the dragon horn and the three dragons he knows of, and the captains acclaim Euron king.',
+      },
+    ),
+    inBooks(
+      [55, 255],
+      { it: 'Notizie dalle Isole Scudo', en: 'Word from the Shield Islands' },
+      {
+        it: 'Dopo l’acclamazione di re su Vecchia Wyk, dove i capitani hanno scelto come re lo zio [[euron-greyjoy|Euron]], Asha è fuggita dalle Isole di Ferro con chi le è rimasto fedele. L’altro zio, [[victarion-greyjoy|Victarion]], lo ricorda dopo che la flotta di re Euron ha preso le Isole Scudo. Lord Baelor Blacktyde, che dopo l’acclamazione si è rifiutato di riconoscere Euron, è stato catturato con l’aiuto di Victarion e lo ha pagato con la vita.',
+        en: 'After the kingsmoot on Old Wyk, where the captains chose her uncle [[euron-greyjoy|Euron]] as king, Asha has escaped the Iron Islands with those loyal to her. Her other uncle, [[victarion-greyjoy|Victarion]], remembers it after King Euron’s fleet has taken the Shield Islands. Lord Baelor Blacktyde, who refused to acknowledge Euron after the kingsmoot, was captured with Victarion’s help and has paid for it with his life.',
+      },
+    ),
   ],
   'aeron-greyjoy': [
     inBooks(
@@ -2210,6 +2317,31 @@ export const season2Chronicles = {
         en: 'The men of [[theon-greyjoy|Theon]] have beaten a band of young northern lancers on the Stony Shore and taken their leader, Benfred Tallhart. Aeron insists that the captive be given to the Drowned God, and Theon gives in, though he will not see to it himself. Benfred is drowned. Theon means to leave Aeron six ships to go on raiding the coast while he sends [[dagmer|Dagmer]] against Torrhen’s Square.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [55, 227],
+      { it: 'Il profeta sulla spiaggia', en: 'The prophet on the beach' },
+      {
+        it: 'Su una spiaggia di Grande Wyk Aeron annega uomini per il Dio Abissale e poi li riporta in vita. Un Buonfratello viene a dirgli che il re, suo fratello [[balon-greyjoy|Balon]], è morto. Ad Hammerhorn il maestro di lord Gorold Buonfratello dice ad Aeron che un altro dei suoi fratelli si è preso il trono delle Isole di Ferro, un uomo senza dio che Aeron odia. Aeron non vuole come sovrano né [[asha-greyjoy|Asha]], perché una donna non deve regnare sugli uomini di ferro, né [[theon-greyjoy|Theon]], debole e probabilmente morto: il re deve essere [[victarion-greyjoy|Victarion]]. Predicando a Pebbleton, Aeron trova la risposta: gli uomini di ferro sceglieranno il loro re con un’acclamazione di re, come ai vecchi tempi, e ogni capitano dovrà andare su Vecchia Wyk.',
+        en: 'On a beach of Great Wyk, Aeron drowns men for the Drowned God and brings them back to life. A Goodbrother comes to tell him that the king, his brother [[balon-greyjoy|Balon]], is dead. At Hammerhorn, Lord Gorold Goodbrother’s maester tells Aeron that another of his brothers has taken the throne of the Iron Islands, a godless man whom Aeron hates. Aeron wants neither [[asha-greyjoy|Asha]] to rule, since a woman should not rule the ironborn, nor [[theon-greyjoy|Theon]], weak and probably dead: the king must be [[victarion-greyjoy|Victarion]]. Preaching at Pebbleton, Aeron finds the answer: the ironborn will choose their king at a kingsmoot, as in the old days, and every captain is to come to Old Wyk.',
+      },
+    ),
+    inBooks(
+      [55, 244],
+      { it: 'Nessun uomo senza dio', en: 'No godless man' },
+      {
+        it: 'Aeron è il primo ad accogliere [[victarion-greyjoy|Victarion]] quando la Flotta di Ferro arriva a Vecchia Wyk per l’acclamazione di re, e quella sera siede accanto a Victarion al banchetto. Aeron vuole che sia Victarion a prendere il posto di [[balon-greyjoy|Balon]]. Quando arriva il loro fratello [[euron-greyjoy|Euron]], Aeron lo affronta: nessun uomo senza dio può sedere sul trono delle isole. Ma Euron intimidisce Aeron fino a farlo uscire dalla sala.',
+        en: 'Aeron is the first to greet [[victarion-greyjoy|Victarion]] when the Iron Fleet reaches Old Wyk for the kingsmoot, and that night he sits at Victarion’s side at the feast. Aeron means to see Victarion take [[balon-greyjoy|Balon]]’s place. When their brother [[euron-greyjoy|Euron]] arrives, Aeron confronts him: no godless man may sit the throne of the islands. But Euron cows Aeron into leaving the hall.',
+      },
+    ),
+    inBooks(
+      [55, 245],
+      { it: 'L’acclamazione di re', en: 'The kingsmoot' },
+      {
+        it: 'Pentito di essere fuggito davanti a [[euron-greyjoy|Euron]], all’alba Aeron fa suonare tamburi e corni ai suoi annegati per aprire l’acclamazione di re su Vecchia Wyk. Tre pretendenti parlano per primi e non convincono. [[victarion-greyjoy|Victarion]] chiede la benedizione di Aeron, e molti capitani gridano il nome di Victarion, finché [[asha-greyjoy|Asha]] offre pace con il Nord e terre, e riceve un grande sostegno. Mentre teme che vinca una donna, Aeron sente un enorme corno: uno degli uomini di Euron suona un corno del drago trovato tra le rovine di Valyria. Euron promette agli uomini di ferro tutto Westeros, conquistato con i draghi legati al corno, e dice di sapere dove trovarne tre. I capitani acclamano re Euron.',
+        en: 'Berating himself for running from [[euron-greyjoy|Euron]], Aeron has his drowned men sound the drums and horns at dawn to open the kingsmoot on Old Wyk. Three claimants speak first and fail to win the captains. [[victarion-greyjoy|Victarion]] asks for Aeron’s blessing, and many captains shout Victarion’s name, until [[asha-greyjoy|Asha]] offers peace with the north and land, and wins great support. Fearing that a woman will win, Aeron hears a great horn: one of Euron’s men is sounding a dragon horn found in the ruins of Valyria. Euron promises the ironborn all of Westeros, won with dragons bound by the horn, and says he knows where three dragons are. The captains acclaim Euron king.',
+      },
+    ),
   ],
   'victarion-greyjoy': [
     inBooks(
@@ -2218,6 +2350,34 @@ export const season2Chronicles = {
       {
         it: 'Victarion Greyjoy, fratello minore di lord [[balon-greyjoy|Balon]], è un capitano instancabile e ligio al dovere. Ha prestato il suo timoniere al nipote [[theon-greyjoy|Theon]] per la nuova nave di Theon. Dopo il banchetto a Pyke siede nel solario di Balon con l’altro fratello, Aeron, mentre Balon espone la guerra. Victarion guiderà l’attacco principale, risalendo i fiumi fino a Moat Cailin, perché [[robb-stark|Robb Stark]] non possa tornare nel Nord, mentre [[asha-greyjoy|Asha]] prende Deepwood Motte.',
         en: 'Victarion Greyjoy, Lord [[balon-greyjoy|Balon]]’s younger brother, is a tireless and dutiful captain. He has lent his steersman to his nephew [[theon-greyjoy|Theon]] for Theon’s new ship. After the feast at Pyke he sits in Balon’s solar with their brother Aeron as Balon lays out the war. Victarion is to make the main thrust, up the rivers to Moat Cailin, so that [[robb-stark|Robb Stark]] cannot return to the North, while [[asha-greyjoy|Asha]] takes Deepwood Motte.',
+      },
+    ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [55, 244],
+      {
+        it: 'La Flotta di Ferro a Vecchia Wyk',
+        en: 'The Iron Fleet at Old Wyk',
+      },
+      {
+        it: 'Victarion lascia ad altri la difesa di Moat Cailin e porta la Flotta di Ferro a Vecchia Wyk per l’acclamazione di re, dove le sue navi bloccano la nave di [[euron-greyjoy|Euron]]. Il primo ad accogliere Victarion è [[aeron-greyjoy|Aeron]]. Al banchetto diversi capitani promettono la loro voce a Victarion, che consiglia alla nipote [[asha-greyjoy|Asha]] di non avanzare la sua pretesa. Quando arriva Euron e per poco non scoppia una rissa tra Asha e uno degli uomini di Euron, Victarion ordina a Euron di andarsene. Fuori, Victarion racconta ad Asha perché [[balon-greyjoy|Balon]] esiliò Euron: Euron mise incinta la moglie di Victarion, e Balon proibì a Victarion di uccidere Euron. Poi Victarion uccise la moglie con le proprie mani. Asha si offre di rinunciare alla pretesa se Victarion la nominerà Primo Cavaliere; Victarion non ne vuole sapere.',
+        en: 'Victarion leaves the defence of Moat Cailin to another and sails the Iron Fleet to Old Wyk for the kingsmoot, where his ships blockade [[euron-greyjoy|Euron]]’s ship. [[aeron-greyjoy|Aeron]] is the first to greet Victarion. At the feast several captains pledge their voices to Victarion, who advises his niece [[asha-greyjoy|Asha]] not to press her claim. When Euron arrives and a fight nearly breaks out between Asha and one of Euron’s men, Victarion demands that Euron leave. Outside, Victarion tells Asha why [[balon-greyjoy|Balon]] banished Euron: Euron got Victarion’s wife with child, and Balon forbade Victarion to kill Euron. Later Victarion killed his wife with his own hands. Asha offers to set aside her claim if Victarion names her his Hand; Victarion is not receptive.',
+      },
+    ),
+    inBooks(
+      [55, 245],
+      { it: 'La pretesa di Victarion', en: 'Victarion’s claim' },
+      {
+        it: 'All’acclamazione di re su Vecchia Wyk, Victarion si fa avanti e chiede la benedizione del fratello [[aeron-greyjoy|Aeron]]. Il suo discorso è breve: continuerà il regno del fratello [[balon-greyjoy|Balon]]. I suoi doni sono generosi, e molti capitani gridano il nome di Victarion, finché la nipote [[asha-greyjoy|Asha]] interrompe le grida e conquista un grande sostegno offrendo la pace. Poi suona un corno, e l’altro fratello di Victarion, [[euron-greyjoy|Euron]], promette agli uomini di ferro i draghi e tutto Westeros. I capitani acclamano re Euron.',
+        en: 'At the kingsmoot on Old Wyk, Victarion steps forward and asks for the blessing of his brother [[aeron-greyjoy|Aeron]]. His speech is short: he will go on with the rule of their brother [[balon-greyjoy|Balon]]. His gifts are generous, and many captains shout Victarion’s name, until his niece [[asha-greyjoy|Asha]] interrupts the shouts and wins great support with an offer of peace. Then a horn sounds, and Victarion’s other brother, [[euron-greyjoy|Euron]], promises the ironborn dragons and all of Westeros. The captains acclaim Euron king.',
+      },
+    ),
+    inBooks(
+      [55, 255],
+      { it: 'Una sposa per Euron', en: 'A bride for Euron' },
+      {
+        it: 'Victarion comanda la flotta degli uomini di ferro che prende le Isole Scudo, alla foce del Mander, ma gli uomini acclamano re [[euron-greyjoy|Euron]] per l’attacco. Victarion viene ferito a una mano nei combattimenti, e una donna che Euron ha dato a Victarion cura la mano ferita. Victarion ricorda la promessa di [[aeron-greyjoy|Aeron]] di trovare un modo per togliere il trono a Euron, e lord Baelor Blacktyde, che Victarion ha aiutato a catturare e che ha pagato con la vita il rifiuto di riconoscere Euron. In privato Euron promette a Victarion il trono delle Isole di Ferro se Victarion porterà la Flotta di Ferro nella Baia degli Schiavisti e tornerà con [[daenerys-targaryen|Daenerys]], che Euron vuole sposare. Victarion accetta, pensando che prenderà la sposa di Euron come Euron ha preso la moglie di Victarion.',
+        en: 'Victarion commands the ironborn fleet that takes the Shield Islands, at the mouth of the Mander, but the men cheer King [[euron-greyjoy|Euron]] for the attack. Victarion’s hand is wounded in the fighting, and a woman Euron gave Victarion tends it. Victarion remembers [[aeron-greyjoy|Aeron]]’s promise to find a way to remove Euron from the throne, and Lord Baelor Blacktyde, whom Victarion helped capture and who paid with his life for refusing Euron. In private, Euron promises Victarion the throne of the Iron Islands if Victarion sails the Iron Fleet to Slaver’s Bay and brings back [[daenerys-targaryen|Daenerys]], whom Euron means to marry. Victarion agrees, thinking that he will take Euron’s bride as Euron took Victarion’s wife.',
       },
     ),
   ],

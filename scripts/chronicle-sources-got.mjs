@@ -391,6 +391,30 @@ const BRAAVOS5_232 = `${AFFC_AWOIAF}6`
 const BRAAVOS5_248 = `${AFFC_AWOIAF}22`
 const BRAAVOS5_260 = `${AFFC_AWOIAF}34`
 
+// The Riverlands and Iron Islands cast of the fifth stage (#1873): Brienne I
+// to VIII, Jaime V to VII and The Prophet, The Kraken’s Daughter, The Iron
+// Captain, The Drowned Man and The Reaver of A Feast for Crows, by site
+// chapter (Jaime I to IV are the King’s Landing constants above), and A Wiki
+// of Ice and Fire’s Vargo Hoat and Addam Marbrand pages.
+const RIVER5_230 = `${AFFC_AWOIAF}4`
+const RIVER5_235 = `${AFFC_AWOIAF}9`
+const RIVER5_240 = `${AFFC_AWOIAF}14`
+const RIVER5_246 = `${AFFC_AWOIAF}20`
+const RIVER5_251 = `${AFFC_AWOIAF}25`
+const RIVER5_257 = `${AFFC_AWOIAF}31`
+const RIVER5_259 = `${AFFC_AWOIAF}33`
+const RIVER5_263 = `${AFFC_AWOIAF}37`
+const RIVER5_264 = `${AFFC_AWOIAF}38`
+const RIVER5_268 = `${AFFC_AWOIAF}42`
+const RIVER5_270 = `${AFFC_AWOIAF}44`
+const IRON5_227 = `${AFFC_AWOIAF}1`
+const IRON5_237 = `${AFFC_AWOIAF}11`
+const IRON5_244 = `${AFFC_AWOIAF}18`
+const IRON5_245 = `${AFFC_AWOIAF}19`
+const IRON5_255 = `${AFFC_AWOIAF}29`
+const VARGO_AWOIAF = `${AWOIAF}Vargo_Hoat`
+const ADDAM_AWOIAF = `${AWOIAF}Addam_Marbrand`
+
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
   'No chapter page exists past site chapter 33, so the pin rests on the episode page’s adaptation list and the reviewed relationship pins; unverified on the chapter text.'
@@ -2334,11 +2358,11 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_221,
       note: 'Books only: Tyrion XI (site 221), cached synopsis: Jaime frees Tyrion from the black cells, the beheading set for the morrow, Varys coerced into chartering a ship, the debt, Tysha a crofter’s daughter and not a whore, Tywin forcing Jaime to lie, Tyrion’s punch and his warning to Jaime, Tywin and Cersei, the lie that he poisoned Joffrey, Cersei with Lancel, Osmund and perhaps others, and Tyrion stalking off. Episode 40 adapts the chapter.',
     },
-    '41:234': {
+    '41:episode': {
       source: EPISODE_41,
       note: 'Show: the King’s Landing synopsis (GOT501): Cersei arriving at the Great Sept to pay respect to Tywin and, inside, chastising Jaime for freeing Tyrion and so indirectly causing their father’s death; the episode page’s notes give the painted stones over Tywin’s eyes. The line that Tyrion killed him on purpose is paraphrased from the page, not quoted. The page’s In the books list gives Jaime I (site 234), which orders it.',
     },
-    '42:242': {
+    '42:episode': {
       source: EPISODE_42,
       note: 'Show: the Crownlands synopsis (GOT502): Cersei shows Jaime the carved viper with Myrcella’s pendant in its fangs in their late father’s office, takes it as a threat Jaime cannot refute, lashes out at him for never being a father, and he answers that their children would be stoned in the streets and says he will fix it; at Castle Stokeworth he tells Bronn that Cersei has offered Lollys to Wyllis Bracken and promises a better girl with a better castle. Bronn’s Dorne step is 42/242, which orders it.',
     },
@@ -2361,6 +2385,35 @@ export const GAME_OF_THRONES_SOURCES = {
     '50:344': {
       source: EPISODE_50,
       note: 'Show: the Dorne synopsis (GOT510): the farewells at the dock, Ellaria’s kiss on Myrcella’s lips, Jaime awkwardly telling Myrcella that we cannot choose who we love, Myrcella saying she knows he is her father and is glad, the embrace, the nosebleed, and her collapse and death in his arms (the episode page’s notes: “the manner in which Myrcella dies”). Myrcella’s show death step is 50/344, which orders it.',
+    },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '41:chapter': {
+      source: KL5_234,
+      note: 'Jaime I (Chapter 8): the seven-day vigil and his share of the blame with Tyrion and Varys, Rhaegar leaving him to guard Aerys, the rebuke to Boros and Osmund for the gaolers, Cersei’s night visit with Kevan’s refusal and his own, Tommen sick at the bier and taken outside, Mace asked to dine with Cersei, and Storm’s End after the wedding. “The Wars To Come” (41) lists the chapter. The show story at 41 / 234 takes the `41:episode` note.',
+    },
+    '42:chapter': {
+      source: KL5_242,
+      note: 'Jaime II (Chapter 16): the ride beside Kevan and his cool rejection, Pycelle’s news that Bronn has named Lollys’s bastard Tyrion, the warning about Taena, Paxter Redwyne urged over Aurane Waters, “dwarfs in every shadow” and Cersei throwing him out, and the talk with Loras in the White Sword Tower on the famous and the infamous. “The House of Black and White” (42) lists the chapter. The show story at 42 / 242 takes the `42:episode` note.',
+    },
+    '42:253': {
+      source: KL5_253,
+      note: 'Jaime III (Chapter 27): Cersei sending him to Riverrun and to Harrenhal for the prisoners Gregor’s men have not released, Ilyn Payne and Addam Marbrand demanded as his concessions, the nightly training with Ilyn from Hayford on, the prisoners released and Bonifer Hasty left to hold Harrenhal for Petyr Baelish, the order to kill Sandor or Thoros if caught, and Ronnet Connington struck with the golden hand for mocking Brienne. “The House of Black and White” (42) lists the chapter, the pair of his role step (42 / 253).',
+    },
+    '44:256': {
+      source: KL5_256,
+      note: 'Jaime IV (Chapter 30): Darry and Lancel’s marriage, Lady Amerei’s plea against Beric, the Hound and the outlaws, the cloaked and hooded woman they now follow and Beric unseen, Lancel’s confession in the sept (the wine, Cersei) and his plan to join the Warrior’s Sons, the Faith rearmed, Tyrion not lying about Cersei’s infidelity, and Jaime’s admission to Ilyn in the yard. No episode lists the chapter; 44, the episode of Cersei VII (258), orders it, as Lancel’s story at 44 / 256.',
+    },
+    '57:259': {
+      source: RIVER5_259,
+      note: 'Jaime V (Chapter 33): Daven on the Freys (Emmon fearing for his seat, Ryman’s daily noose for Edmure, exposed by the Blackfish as empty), the tent in sight of Riverrun, Genna and Emmon’s visit, the lie about Cleos, Emmon a vassal of Petyr, Genna on Cersei’s rearming of the Faith and her councillors, beheading Edmure rather than parleying, and “Tyrion is Tywin’s son, not you”. No season-5 episode lists the chapter; “The Broken Man” (57) does, and orders it, as the records’ gates at 57 / 259.',
+    },
+    '58:264': {
+      source: RIVER5_264,
+      note: 'Jaime VI (Chapter 38): the parley at the drawbridge, Edmure offered for Sybell Spicer and her children, freedom or the black for the garrison, the refusal and the duel of champions refused, the resolve to break his vow to Catelyn and the war council, Edmure cut loose by Ilyn, Ryman punched and sent back to the Twins, the terms, the trebuchet threat and The Rains of Castamere. “The Broken Man” (57) and “No One” (58) list the chapter; 58 orders it, as Edmure’s role step at 58 / 264.',
+    },
+    '58:270': {
+      source: RIVER5_270,
+      note: 'Jaime VII (Chapter 44): Emmon demanding Edmure’s head after Edmure helped the Blackfish escape, Edmure sent to Casterly Rock with Sybell and Jeyne, Edwyn’s news of Ryman hanged by Lady Stoneheart near Fairmarket, Desmond Grell and Robin Ryger allowed to take the black, Tom of Sevenstreams revealed, and Cersei’s message written by Qyburn put in the fire. “No One” (58) lists the chapter, the pair of his role step (58 / 270).',
     },
   },
   'tywin-lannister': {
@@ -3820,6 +3873,11 @@ export const GAME_OF_THRONES_SOURCES = {
       source: BWB_183,
       note: 'Arya VII (site 183), cached synopsis: Gendry joining the outlaws as a blacksmith and knighted by Lord Beric, Jack-Be-Lucky approving (Jack-Be-Lucky page, citing Chapter 39), and Sandor returning for his gold. His smith role step is at 25 / 183. Episode 25, where the show tells the same stretch, orders it.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '58:268': {
+      source: RIVER5_268,
+      note: 'Brienne VII (Chapter 37) and VIII (Chapter 42): Gendry at the crossroads inn with the orphans, his likeness to Renly and Robert, the prayer he skips because he worships the Lord of Light, the riders he calls friends with Biter among them, and, told in Brienne VIII, Biter killed by Gendry’s spear through the head. The story sits at 268, where the last of it is told; “No One” (58) lists the chapter.',
+    },
   },
   'ilyn-payne': {
     '2:16': {
@@ -4235,6 +4293,11 @@ export const GAME_OF_THRONES_SOURCES = {
       source: BWB_187,
       note: 'Arya VIII (site 187), cached synopsis: Master Mott’s false priest, “Fire consumes”, the ghost calling Beric the Lord of Corpses, Arya bound for Riverrun and the Twins instead, Thoros’s flames, and Beric worried that Riverrun will soon come under attack (Lem page, citing Chapter 43). Episode 27, where the show tells the same stretch, orders it.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '70:268': {
+      source: RIVER5_268,
+      note: 'Brienne VIII (Chapter 42): Thoros, a ghost of his former self, on Lord Beric’s fire gone out and a grimmer shadow leading in his place, the hood lowered on Catelyn, and Thoros revealing that Beric gave her the kiss of life, extinguishing his own. The story tells the death of his `deceased` step at 70 / 268 (both media), at its pair.',
+    },
   },
   'thoros-of-myr': {
     '22:30': {
@@ -4272,6 +4335,11 @@ export const GAME_OF_THRONES_SOURCES = {
     '27:187': {
       source: BWB_187,
       note: 'Arya VIII (site 187), cached synopsis: Master Mott’s false priest and Thoros agreeing, sent to bring word of R’hllor but eating and whoring, Robert’s fondness and the flaming sword in melees, Beric silencing him, the flames showing Riverrun under attack again, and the ghost’s dream that Catelyn and Robb are at the Twins. Episode 27, where the show tells the same stretch, orders it.',
+    },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '58:268': {
+      source: RIVER5_268,
+      note: 'Brienne VIII (Chapter 42): Brienne waking in the cave, Thoros a ghost of his former self, his words on Lord Beric’s fire, the grimmer shadow and war making monsters, the hood lowered on Catelyn, and the kiss of life that ended Beric. “No One” (58) lists the chapter.',
     },
   },
   'walder-frey': {
@@ -4371,6 +4439,15 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_30,
       note: 'At the Twins, the next morning: Walder and Roose gloat; Walder made Lord of Riverrun and the Freys replacing the Tullys as the Lannisters’ vassals. The Edmure Tully page (GOT310) has him taken prisoner and Walder’s remark that he spent his wedding night in a dungeon. Chapter 197, his capture step, orders it.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '58:264': {
+      source: RIVER5_264,
+      note: 'Jaime VI (Chapter 38): Edmure cut loose by Ilyn, Ryman sent back to the Twins, the bath in Jaime’s pavilion, the return to Riverrun and the terms (the black for the Blackfish, Edmure and the pregnant Roslin prisoners at Casterly Rock), the trebuchet threat, The Rains of Castamere and Edmure’s plea. “No One” (58) lists the chapter, the pair of his role step (58 / 264).',
+    },
+    '58:270': {
+      source: RIVER5_270,
+      note: 'Jaime VII (Chapter 44): Edmure’s help to the Blackfish when he turned the castle over, Emmon demanding his head, Jaime tempted but refusing, Edmure’s parting words before he is escorted west to Casterly Rock as a noble prisoner, and Forley Prester ordered to guard him and kill him if he slips away. “No One” (58) lists the chapter, the pair of his role step (58 / 270).',
+    },
   },
   'hoster-tully': {
     '23:72': {
@@ -4434,6 +4511,19 @@ export const GAME_OF_THRONES_SOURCES = {
     '30:197': {
       source: `${SHOW}Brynden_Tully`,
       note: 'Brynden Tully page (GOT309, GOT310): angered by Walder’s insult to Talisa but restraining himself, drinking heavily, Roose’s dowry of silver matching his bride’s weight, stepping out to relieve himself and escaping; Walder and Roose discovering his escape, Roose concerned, Walder undisturbed. The escape is known only at 30; chapter 197 orders it.',
+    },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '57:259': {
+      source: RIVER5_259,
+      note: 'Jaime V (Chapter 33): the Blackfish holding Riverrun, Gawen Westerling’s wife and children his captives, Ryman’s daily noose for Edmure long exposed as empty, Jaime considering a parley, and his memory of Riverrun as Sumner Crakehall’s squire, seated by Lysa but more taken with her uncle. His role step “holding Riverrun against a siege” is at 57 / 259; “The Broken Man” (57) lists the chapter.',
+    },
+    '58:264': {
+      source: RIVER5_264,
+      note: 'Jaime VI (Chapter 38): the parley across the drawbridge, the oath to Catelyn and her daughters, Edmure offered for Sybell Spicer and her children and refused for the oath to his king, the black refused for death with swords in hand, the provisions, Tywin’s hand in the Red Wedding, and the champions’ duel and the goading. “No One” (58) lists the chapter and orders it, as Jaime’s and Edmure’s stories.',
+    },
+    '58:270': {
+      source: RIVER5_270,
+      note: 'Jaime VII (Chapter 44): Edmure helping his uncle escape as he turned Riverrun over, the massive search, Jaime sure the Blackfish will not be found nor abandon the fight, and his warning to Forley Prester that the Blackfish or Beric might try to free Edmure. A Wiki of Ice and Fire’s Addam Marbrand page cites the chapter for Addam commanding the search south of the Red Fork. “No One” (58) lists the chapter, the pair of his role step (58 / 270).',
     },
   },
   'bronn': {
@@ -4689,6 +4779,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_214,
       note: 'Books only: Tyrion X (site 214), cached synopsis: on the morning of the trial Tyrion asks his squire whether he thinks Tyrion did it, and Podrick hesitates and sputters; Shae the last witness, the trial by battle, Oberyn as champion, his death at Gregor’s hands the next morning, and Tyrion taken to the black cells, condemned. Episode 38 adapts the combat.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '43:235': {
+      source: RIVER5_235,
+      note: 'Brienne II (Chapter 9): the skinny boy on a piebald rounsey seen at Rosby who runs off at Duskendale, the rider by the ruins of the Hollard castle, and Podrick asking to stay with her in the hope that finding Sansa may lead him back to Tyrion. His role step “Travelling with Brienne of Tarth” is at 34 / 235; no episode lists the chapter, so 43, the episode of Cersei III (238), orders the story, as Brienne’s.',
+    },
+    '43:246': {
+      source: RIVER5_246,
+      note: 'Brienne IV (Chapter 20): Pod catching Dick in the saddlebags after Brienne’s warning, the rider a couple of miles behind them, Pod left with the horses, his stone striking Shagwell in the head, and the rider turning out to be Hyle. “High Sparrow” (43) lists the chapter.',
+    },
+    '58:268': {
+      source: RIVER5_268,
+      note: 'Brienne VIII (Chapter 42): Pod and Hyle judged with Brienne before Lady Stoneheart, Oathkeeper and Tommen’s writ as proof that she is about Lannister business, the hood lowered on Catelyn, kill Jaime or hang, Hyle’s pleas and Podrick’s stoicism, and the nooses. The chapter ends with the three hoisted, so his `captured` step at 58 / 268 holds. “No One” (58) lists the chapter.',
+    },
   },
   'addam-marbrand': {
     '10:63': {
@@ -4702,6 +4805,11 @@ export const GAME_OF_THRONES_SOURCES = {
     '21:148': {
       source: KL_148,
       note: 'Books only: Tyrion I (site 148), cached synopsis: Jacelyn Bywater killed by his own men in the battle, Addam Marbrand replacing him as Commander of the City Watch, the meeting on the turnpike stair of the Tower of the Hand, and Tyrek still missing after the riots and feared dead. His role step at 148 is from #1673. Episode 21 adapts the chapter.',
+    },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '42:253': {
+      source: ADDAM_AWOIAF,
+      note: 'Jaime III (Chapter 27), on A Wiki of Ice and Fire’s Addam Marbrand page, which cites the chapter: Jaime demanding Addam and Ilyn, Addam glad to leave the gold cloaks for the outriders, his report at Hayford on Tyrek, Ilyn replacing him as sparring partner while he keeps his friend’s secret, and the wolves that run off and kill one of his men’s horses. “The House of Black and White” (42) lists the chapter, the pair of his role step (42 / 253).',
     },
   },
   'hot-pie': {
@@ -4853,6 +4961,11 @@ export const GAME_OF_THRONES_SOURCES = {
       source: HAR_175,
       note: 'Books only: Jaime IV (site 175), cached synopsis: the Mummers come to rape Brienne and Jaime’s “sapphires” for the Goat to hear. The Ice and Fire Wiki’s Rorge page: with Zollo and Shagwell the Fool, the argument over who goes first, Jaime thwarting them; its Vargo Hoat page: Vargo stopping them for her weight in sapphires. A Wiki of Ice and Fire’s Brienne of Tarth page (cached) names the three, citing Chapter 31. Episode 25 orders it.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '37:263': {
+      source: RIVER5_263,
+      note: 'Brienne VII (Chapter 37): the seven riders with Biter among them, the leader in Sandor Clegane’s helm, the plea for fresh horses with outlaws behind them, the threat to Willow and her crossbow, Brienne drawing Oathkeeper, Rorge charging, remembering her, and dying on her sword, and Biter blindsiding her. The story tells the death of his `deceased` step at 37 / 263, at its pair.',
+    },
   },
   'biter': {
     '12:79': {
@@ -4866,6 +4979,11 @@ export const GAME_OF_THRONES_SOURCES = {
     '18:121': {
       source: `${ACOK_AWOIAF}47`,
       note: 'Arya VII (site 104): his half-healed wounds in Amory’s column; Arya IX (site 121): two kettles carried at once to the cells beneath the Widow’s Tower and the soup thrown over the guards. Episode 18 orders it.',
+    },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '37:268': {
+      source: RIVER5_268,
+      note: 'Brienne VII (Chapter 37) and VIII (Chapter 42): Biter among the seven riders, his attack on Brienne after Rorge dies (the broken face and forearm, the bite), and, in Brienne VIII, Jeyne Heddle tending Brienne as she learns that Gendry killed him with a spear through the head. The story tells the death of his `deceased` step at 37 / 268, at its pair.',
     },
   },
   'lysa-arryn': {
@@ -6600,6 +6718,11 @@ export const GAME_OF_THRONES_SOURCES = {
       source: RIV_195,
       note: 'Books only: Catelyn VII (site 195), cached synopsis: seated between Ryman and Roose, the absent Freys, the bedding, “The Rains of Castamere”, the chain mail under Edwyn’s sleeve, the crossbows, Robb struck, Jinglebell seized, a son for a son refused, Robb killed, the halfwit’s throat cut, her laughing and shouting, and steel across her own throat. Episode 29 adapts the chapter, her death step.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '58:268': {
+      source: RIVER5_268,
+      note: 'Brienne VIII (Chapter 42): Lady Stoneheart leading the outlaws, Brienne, Pod and Hyle judged before her, Oathkeeper and Tommen’s writ, her hand at her throat to speak, the hood lowered on Catelyn Stark, Thoros on the kiss of life that ended Beric, the ultimatum and the order to hang them. Her role step “Called Lady Stoneheart” is at 58 / 268; “No One” (58) lists the chapter.',
+    },
   },
   'robb-stark': {
     '1:2': {
@@ -7333,6 +7456,11 @@ export const GAME_OF_THRONES_SOURCES = {
       source: HAR_188,
       note: 'Books only: Jaime VI (site 188), cached synopsis: Roose gone for the Twins, the three hundred dragons and the sapphires, the bandage where Brienne bit off his ear, the pit and the tourney sword, Vargo refusing to pull her up, the quarrels, the Mummers outnumbered two to one, the plea to say he had been merciful and the promised ransom. That he throws her in after the bite is the Ice and Fire Wiki’s Vargo Hoat page. Episode 27, which adapts the chapter, orders it.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '38:253': {
+      source: VARGO_AWOIAF,
+      note: 'Jaime III (Chapter 27), on A Wiki of Ice and Fire’s Vargo Hoat page, which cites the chapter: Jaime has the head shown to him and knows it by the goatee; Shitmouth and Raff tell him that Gregor found Vargo alone in the Hall of a Hundred Hearths, half mad with pain and fever from his festering wound, cut off his limbs piece by piece with the wounds bandaged to keep him alive, and fed them to the northern prisoners and to Vargo. The chapter synopsis lists him as dead. The story tells the death of his `deceased` step at 38 / 253, at its pair.',
+    },
   },
   // Stannis, Renly and the stormlands (#1485).
   'stannis-baratheon': {
@@ -7796,6 +7924,39 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_216,
       note: 'Books only: Jaime IX (site 216), cached synopsis: Brienne and Loras brought before Jaime, Loras now believing she may be innocent, Jaime’s belief that Tyrion is innocent and that the girl sent north with Steelshanks is not Arya, the command to find and protect Lady Catelyn’s daughters as both pledged, the Valyrian sword from his father forged from Ice, named Oathkeeper, and Sansa his last chance for honour (paraphrased). A Wiki of Ice and Fire’s Brienne of Tarth page (cached), citing Chapter 72: two bags of coin, a mail hauberk, a shield and a letter signed by King Tommen. Episode 35, Tommen’s king step, orders it.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '43:230': {
+      source: RIVER5_230,
+      note: 'Brienne I (Chapter 4): the search without saying Sansa’s name, Illifer and Creighton past Rosby, the Lothston bat on the shield Jaime took from Harrenhal, Illifer naming her as Renly’s murderess and her denial, Shadrich seeking Sansa for Varys’s gold, and Brienne slipping off from the Old Stone Bridge inn, swearing not to fail Jaime as she failed Renly and Catelyn. “High Sparrow” (43) lists the chapter.',
+    },
+    '43:235': {
+      source: RIVER5_235,
+      note: 'Brienne II (Chapter 9): the bald maester of the Dun Fort on those who asked after Dontos and Sansa, the Defiance of Duskendale (Darklyn taking Aerys hostage, the Darklyns and Hollards killed or attainted, Dontos spared at Barristan’s asking), the castellan’s word, the dwarf brother at the Seven Swords on a man in Maidenpool who “fooled a fool”, and Podrick caught by the ruined Hollard castle. Nimble Dick goes unnamed: his gate is 240. No episode lists the chapter; 43, the episode of Cersei III (238), orders it, as the records’ steps for this cast do.',
+    },
+    '43:240': {
+      source: RIVER5_240,
+      note: 'Brienne III (Chapter 14): the Serrett serjeant at the gates and the farmer’s eggs and wife, Hyle sparing her the fight, Randyll at the fishmarket on Renly and Tarth, the king’s writ, Sansa in neither Maidenpool nor the Vale since Lysa is dead, the Highgarden wager remembered at the Stinking Goose, and Nimble Dick’s fool and the smugglers’ cove. “High Sparrow” (43) lists the chapter.',
+    },
+    '43:246': {
+      source: RIVER5_246,
+      note: 'Brienne IV (Chapter 20): Pod catching Dick in the saddlebags, the trap at the Whispers, Shagwell killing Dick with his morningstar, his word on Rorge heading for Saltpans and on Lord Stark’s daughter last seen with Sandor Clegane, Pyg and Timeon cut down, Pod’s stone, the grave dug before Shagwell attacks and dies, the two dragons, and Hyle laughing from the wall, sent by Randyll. “High Sparrow” (43) lists the chapter.',
+    },
+    '57:251': {
+      source: RIVER5_251,
+      note: 'Brienne V (Chapter 25): Hyle’s report to Randyll of three Mummers killed, Randyll’s warning, Hyle’s plan for the Hound, who has not joined Beric, whose band had no part in the Saltpans raid (Tarly’s rumour), the septon who knows the riverlands, Hyle no longer in Tarly’s service, and Meribald on broken men. No season-5 episode lists the chapter; “The Broken Man” (57) does, and orders it, as it does Hyle’s step at 57 / 251.',
+    },
+    '44:257': {
+      source: RIVER5_257,
+      note: 'Brienne VI (Chapter 31): the Elder Brother knowing she means Sansa, the wrong Stark (the Hound captured Arya), Sandor dead and buried by him, the helm taken by another outlaw who raided Saltpans, the Elder Brother’s past at the Trident, and Brienne’s tears and vow. No episode lists the chapter; 44, the episode of Cersei VII (258), orders it.',
+    },
+    '37:263': {
+      source: RIVER5_263,
+      note: 'Brienne VII (Chapter 37): the hanged men with rock salt in their mouths, probably Saltpans raiders hanged by Lord Beric’s band, Gendry’s likeness to Renly and to Robert, Biter among the riders, the leader in the Hound’s helm threatening Willow, Rorge run through by Oathkeeper and dying, and Biter breaking her face and forearm and biting her while swords clash. No episode lists the chapter; 37, the pair of Rorge’s death step (37 / 263), orders it.',
+    },
+    '58:268': {
+      source: RIVER5_268,
+      note: 'Brienne VIII (Chapter 42): Biter dead by Gendry’s spear, Thoros on Lord Beric’s fire gone out and a grimmer shadow, Oathkeeper and the writ signed by Tommen laid before Lady Stoneheart, the hood lowered on Catelyn, the kiss of life that ended Beric, the choice between killing Jaime and hanging, and the three hoisted as Brienne screams a word. The chapter ends with the nooses tightening, so her `captured` step at 58 / 268 holds. “No One” (58) lists the chapter.',
+    },
   },
   'margaery-tyrell': {
     '13:episode': {
@@ -8117,6 +8278,23 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_36,
       note: 'Show: the At the Dreadfort synopsis (GOT406): Yara preparing the assault, the letter threatening to flay every ironborn who does not leave the North, the walls scaled and the guards taken out, the guard questioned and killed, Theon in a cage in the kennels refusing to go, the fight, the bite, the hounds, the retreat to her ship, and Theon called dead to one of her men. The Yara Greyjoy page (GOT406) has the boats upriver. Her show name is Yara on stories, as in her stage-3 show stories (episodeName); the episode’s notes say the books have no equivalent. The Wayward Bride (site 298), which orders her stage-3 show story and her stage-4 relationships, orders it.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '43:237': {
+      source: IRON5_237,
+      note: 'The Kraken’s Daughter (Chapter 11): the feast at Ten Towers with many Harlaws and few others, Rodrik summoning the captains in her name, his news of the kingsmoot, her hopeless cause as a woman, his counsel to stay away from Old Wyk and the offer of Ten Towers, and Tristifer Botley refused: she is his queen, not his wife. Aeron, who called the kingsmoot, opens at episode 55, so this story leaves him unnamed, and Euron (244) too. No episode lists the chapter; 43, the episode of Cersei III (238), orders it, as her role step at 43 / 237.',
+    },
+    '55:244': {
+      source: IRON5_244,
+      note: 'The Iron Captain (Chapter 18): Victarion’s advice that a woman has no place ruling, Asha standing by her claim, her accusation of Euron over her father’s death and his denial, the reason for Euron’s banishment, her offer to set aside her claim to be Victarion’s Hand and end the war (the agreement with Sybelle Glover: Sea Dragon Point and the Stony Shore kept for Deepwood Motte, Torrhen’s Square and Moat Cailin), and her claim when he is not receptive. No episode lists the chapter; 55, Euron’s gate (55 / 244), orders it.',
+    },
+    '55:245': {
+      source: IRON5_245,
+      note: 'The Drowned Man (Chapter 19): Asha dismissing Erik Ironmaker by asking him to stand, her interruption of the shouts for Victarion, her claim as Balon’s daughter, the war bleeding the ironborn, peace and the western shores of the North, the chests of scant spoils and the staggering support, and Euron’s horn, dragons and acclamation after her question. Her role step “passed over at the kingsmoot” is at 55 / 245; “The Door” (55) lists the chapter.',
+    },
+    '55:255': {
+      source: IRON5_255,
+      note: 'The Reaver (Chapter 29): after the taking of the Shields Victarion remembers Baelor Blacktyde, whom he helped capture and who paid with his life for refusing Euron after the kingsmoot, and that Asha had escaped the Iron Islands with those loyal to her. Her role step “fled from the Iron Islands” is at 55 / 255; “The Door” (55) lists the chapter.',
+    },
   },
   'aeron-greyjoy': {
     '55:85': {
@@ -8131,11 +8309,37 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WF_THEON_III,
       note: 'Theon III (site 111): the Wild Hares beaten and Benfred taken, Aeron insisting on the drowning, Theon giving in but declining to be in charge of it, Benfred’s body dragged from the water, and six ships for Aeron while Dagmer marches on Torrhen’s Square.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '55:227': {
+      source: IRON5_227,
+      note: 'The Prophet (Chapter 1): Aeron drowning men on the beach of Great Wyk, Gormond Goodbrother’s news of the king’s death, the maester at Hammerhorn on the brother who now holds the Seastone Chair, ungodly and hated by Aeron, Asha a woman and Theon weak and likely dead, Victarion his choice, and the kingsmoot called at Pebbleton, every captain to Nagga’s Hill on Old Wyk. The brother is Euron, named at 244, his gate, so the story leaves him unnamed. “Home” (52) lists the chapter, outside the stage; 55, Aeron’s gate and the episode of his book stories, orders it.',
+    },
+    '55:244': {
+      source: IRON5_244,
+      note: 'The Iron Captain (Chapter 18): Aeron first to greet Victarion ashore and at his side for the feast, his intent to make Victarion Balon’s successor, and his confrontation with Euron (“no godless man may sit the Seastone Chair”), Euron cowing him into leaving the hall. No episode lists the chapter; 55, Euron’s gate (55 / 244), orders it.',
+    },
+    '55:245': {
+      source: IRON5_245,
+      note: 'The Drowned Man (Chapter 19): Aeron berating himself for running from Euron, the drums and horns at dawn, Gylbert Farwynd, Erik Ironmaker and Dunstan Drumm failing, Victarion asking his blessing, Asha’s peace and land and the support she wins, the horn with Valyrian glyphs blown by Euron’s mute, Euron’s promise of Westeros with dragons bound by the horn, the three dragons, and “Euron King”. “The Door” (55) lists the chapter.',
+    },
   },
   'victarion-greyjoy': {
     '13:98': {
       source: WF_THEON_II,
       note: 'Theon II (site 98): Victarion lending Theon his steersman Rymolf Stormdrunk, Theon calling him tireless and dutiful, the solar with Balon and Aeron, the main thrust up the Saltspear and the Fever River to Moat Cailin so that Robb cannot return north, and Asha to Deepwood Motte. Aeron is named unlinked: his show gate is 55.',
+    },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '55:244': {
+      source: IRON5_244,
+      note: 'The Iron Captain (Chapter 18): Moat Cailin left to Ralf Kenning, the Iron Fleet blockading the Silence at Nagga’s Cradle, Aeron first to greet him, the captains’ pledges, his advice to Asha, Euron’s arrival and the near fight, Euron sent out, the reason for Euron’s banishment and the wife Victarion killed, and Asha’s offer to be his Hand. No episode lists the chapter; 55, Euron’s gate (55 / 244), orders it.',
+    },
+    '55:245': {
+      source: IRON5_245,
+      note: 'The Drowned Man (Chapter 19): Victarion asking Aeron’s blessing, his short speech to continue Balon’s rule, his generous offerings and the captains’ voices, Asha interrupting the shouts of “Victarion!” with her offer of peace, and Euron’s horn, dragons and acclamation. “The Door” (55) lists the chapter.',
+    },
+    '55:255': {
+      source: IRON5_255,
+      note: 'The Reaver (Chapter 29): the taking of the Shields at the mouth of the Mander, the cheers for Euron, Victarion’s wounded hand tended by the dusky woman Euron gave him, Aeron’s words, Baelor Blacktyde’s capture and death, and Euron’s offer of the Seastone Chair for bringing back Daenerys from Slaver’s Bay with the Iron Fleet, which Victarion accepts thinking to take Euron’s bride. “The Door” (55) lists the chapter, the pair of his role step (55 / 255).',
     },
   },
   'dagmer': {
@@ -8996,6 +9200,11 @@ export const GAME_OF_THRONES_SOURCES = {
       source: RIV_189,
       note: 'Books only: Catelyn V (site 189), cached synopsis: Robb left Jeyne at Riverrun, only Raynald travels with them, Rolph sent to the Golden Tooth with a captive, and Robb’s plan to name Jon heir should he and Jeyne not have a child. Episode 27 adapts the chapter.',
     },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '58:270': {
+      source: RIVER5_270,
+      note: 'Jaime VII (Chapter 44): Sybell and Jeyne before Jaime, Jeyne mourning Robb and defiant, the slap stopped and Jeyne kindly sent out, the Westerling pardon, the marriages and the two years’ wait against rumours of Robb’s children, the departure with Edmure and Forley Prester, and Jaime’s order to treat Jeyne as Edmure, twice as dangerous should she escape. The story matches her role and `captured` steps at 58 / 270.',
+    },
   },
   'rolph-spicer': {
     '23:158': {
@@ -9087,6 +9296,15 @@ export const GAME_OF_THRONES_SOURCES = {
     '29:195': {
       source: RIV_RYMAN,
       note: 'Books only: A Wiki of Ice and Fire’s Ryman Frey page (cached), citing Catelyn VII (site 195): perspiring while drinking, confirming that Olyvar and Alesander are absent, staggering out, storming back armored with longaxe men, killing Dacey, and circling behind Catelyn with his son. Catelyn VII, cached, agrees on Dacey. Episode 29 adapts the chapter.',
+    },
+    // The Riverlands and the Iron Islands, the fifth stage (#1873).
+    '58:264': {
+      source: RIVER5_264,
+      note: 'Jaime VI (Chapter 38): Ryman too drunk for the war council, his protest as heir to the Crossing when Edmure is cut loose, the golden hand, his dismissal to the Twins for his whoring and drinking, the bladed crown his whore wears, Edwyn put in charge with a glimpse of his contempt, and the singer taken. “No One” (58) lists the chapter.',
+    },
+    '58:270': {
+      source: RIVER5_270,
+      note: 'Jaime VII (Chapter 44): Edwyn’s news that Ryman and his whole retinue were hanged by Lady Stoneheart near Fairmarket, Edwyn blaming Jaime though he cares nothing for his father’s death, Edwyn now heir to the Twins, and Jaime’s concern that the outlaws grow bolder to kill Lord Walder’s heir a day’s ride from the Twins. The story tells the death of his `deceased` step at 58 / 270, at its pair.',
     },
   },
   'aegon-frey': {
@@ -9818,6 +10036,71 @@ export const GAME_OF_THRONES_SOURCES = {
     '49:336': {
       source: EPISODE_49,
       note: 'Show, his gate: the Braavos synopsis (GOT509): Meryn and a few Lannister guards at a brothel at night, Arya selling oysters and clams from a basket, the bouncer Brusco not wanting her in, the prostitute Lhara, a regular customer, telling him to let her stay as oysters are held an aphrodisiac, a few sold, the back chambers and the shutters, the madam shooing her out. Lhara stays unnamed: no spoken naming is confirmed. The episode page lists The Ugly Little Girl of A Dance with Dragons (site 336) for Arya, which orders it (#852).',
+    },
+  },
+  // The Riverlands and the Iron Islands, the fifth stage (#1873).
+  'hyle-hunt': {
+    '42:240': {
+      source: RIVER5_240,
+      note: 'Brienne III (Chapter 14): Hyle, highly placed in Tarly’s army, sparing Brienne the fight with the gate guards, mocking her, taking her to Randyll at the harbour, his attempted apology sent off, and the Highgarden wager. His gate pair (42 / 240) opens the story.',
+    },
+    '43:246': {
+      source: RIVER5_246,
+      note: 'Brienne IV (Chapter 20): the rider Pod spies a couple of miles behind them, the fight at the Whispers, the grave and the two dragons, and the laugh from the ruined wall: Hyle, sent by Randyll Tarly to stay at her side in case she finds Sansa. “High Sparrow” (43) lists the chapter, as Hyle’s step at 43 / 246 is ordered.',
+    },
+    '57:251': {
+      source: RIVER5_251,
+      note: 'Brienne V (Chapter 25): Hyle’s report to Randyll, his plan for the Hound, the Hound not with Beric and Beric’s band no part of the Saltpans raid (Tarly’s rumour), the septon with great knowledge of the riverlands, and Hyle no longer in Tarly’s service. “The Broken Man” (57) lists the chapter and orders it, as it does Hyle’s steps at 57 / 251.',
+    },
+    '58:268': {
+      source: RIVER5_268,
+      note: 'Brienne VIII (Chapter 42): the three judged before Lady Stoneheart, Oathkeeper and Tommen’s writ, the hood lowered on Catelyn, the ultimatum and its refusal, Hyle’s pleas for mercy, and the nooses as they are hoisted. The chapter ends there, so his `captured` step at 58 / 268 holds. “No One” (58) lists the chapter.',
+    },
+  },
+  'nimble-dick': {
+    '42:240': {
+      source: RIVER5_240,
+      note: 'Brienne III (Chapter 14): Dick Crabb at the Stinking Goose, Brienne’s drinks, the frightened fool with two girls who could not chance the Maidenpool ports, the coin taken and the fool sent to the smugglers’ cove past Crackclaw Point, the price, and the Whispers built by his ancestor Ser Clarence Crabb. His gate pair (42 / 240) opens the story.',
+    },
+    '43:246': {
+      source: RIVER5_246,
+      note: 'Brienne IV (Chapter 20): the road to the cove and Dick’s history of the region, Pod catching him in the saddlebags, Brienne’s suspicion that he deserted, the cookfire at the Whispers, Shagwell killing him with the morningstar, the grave dug by Shagwell before Brienne kills him, and the two dragons. The story tells the death of his `deceased` step at 43 / 246; “High Sparrow” (43) lists the chapter.',
+    },
+  },
+  'genna-lannister': {
+    '57:259': {
+      source: RIVER5_259,
+      note: 'Jaime V (Chapter 33): Genna and Emmon at Jaime’s tent, Emmon sent away, Genna on the rearmed Faith, Cersei’s councillors, Kevan passed over as Hand and Lancel leaving his lordship, beheading Edmure rather than parleying, Tywin at ten objecting to her betrothal at seven, and “Tyrion is Tywin’s son, not you”. Her gate pair (57 / 259) opens the story.',
+    },
+  },
+  'emmon-frey': {
+    '57:259': {
+      source: RIVER5_259,
+      note: 'Jaime V (Chapter 33): Daven on Emmon trying his patience over his new seat, the visit with Genna, the lie about Cleos, Emmon’s complaint about the siege, his outrage at being Petyr Baelish’s vassal as Lord Paramount of the Trident, and Genna sending him off. His gate pair (57 / 259) opens the story.',
+    },
+    '58:270': {
+      source: RIVER5_270,
+      note: 'Jaime VII (Chapter 44): Emmon, Lord of Riverrun in fact as well as name, demanding Edmure’s head after Edmure helped the Blackfish escape, Jaime refusing and sending Edmure west, Emmon’s speech to the people of Riverrun, and Tom of Sevenstreams, Ryman’s singer, hoping to play for Genna and Emmon over the winter. “No One” (58) lists the chapter, the pair of his role step (58 / 270).',
+    },
+  },
+  'daven-lannister': {
+    '57:259': {
+      source: RIVER5_259,
+      note: 'Jaime V (Chapter 33): Daven spitting at Vargo Hoat’s part in Jaime’s hand, his complaints of the Freys (Emmon and his seat, Ryman’s daily noose, the Blackfish exposing the threat as empty), Kevan passing west through the camps, and Roslin pregnant. His gate pair (57 / 259) opens the story.',
+    },
+  },
+  'euron-greyjoy': {
+    '55:244': {
+      source: IRON5_244,
+      note: 'The Iron Captain (Chapter 18): Euron’s arrival, unaged in the almost three years since Balon banished him, Aeron’s challenge and Euron cowing him out of the hall, Asha’s accusation and his denial, the near fight with one of his men, Victarion sending him out, and Victarion telling Asha why Balon banished him. His gate pair (55 / 244) opens the story.',
+    },
+    '55:245': {
+      source: IRON5_245,
+      note: 'The Drowned Man (Chapter 19): the war horn with Valyrian glyphs blown by one of Euron’s mongrels until his lips blister, Euron’s claim to have sailed further and braved more, the offer of all Westeros, Asha’s question, the dragons as Aegon used them, the horn from the ashes of Old Valyria and the three dragons, and the cheers of “Euron King”. The story tells his `King of the Iron Islands` step at 55 / 245; “The Door” (55) lists the chapter.',
+    },
+    '55:255': {
+      source: IRON5_255,
+      note: 'The Reaver (Chapter 29): the Shields taken under Victarion’s command but cheered as Euron’s, the four new Lords of the Four Shields taken from his adversaries, the plan to sail through the Free Cities to the dragons, the captains’ objections and his exit, and his offer to Victarion of the Seastone Chair for bringing back Daenerys, whom he means to marry and so take the Iron Throne. “The Door” (55) lists the chapter.',
     },
   },
 }

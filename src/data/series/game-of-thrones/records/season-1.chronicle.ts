@@ -3974,6 +3974,63 @@ export const season1Chronicles = {
         en: 'At a dock in Dorne, Jaime, [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] and [[trystane-martell|Trystane]] take their leave of the Martells to sail for King’s Landing; [[ellaria-sand|Ellaria]] kisses Myrcella on the lips. On board, Jaime talks with Myrcella about [[cersei-lannister|Cersei]] and begins, awkwardly, to tell her that no one chooses whom they love. Myrcella answers that she knows Jaime is her father, and that she is glad of it. They embrace. Then Myrcella’s smile fades, her nose starts to bleed, and she collapses and dies in Jaime’s arms.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [41, 234],
+      { it: 'La veglia', en: 'The vigil' },
+      {
+        it: 'Jaime veglia per sette giorni il feretro del padre, [[tywin-lannister|Tywin]], e si sente colpevole della morte di Tywin quanto [[tyrion-lannister|Tyrion]] o [[varys|Varys]]. Ricorda il giorno in cui il principe Rhaegar partì per il Tridente e lasciò Jaime a proteggere re Aerys. Jaime rimprovera ser [[osmund-kettleblack|Osmund Kettleblack]] e ser [[boros-blount|Boros Blount]] per aver ucciso due carcerieri su ordine di [[cersei-lannister|Cersei]]. Nella notte Cersei gli dice che [[kevan-lannister|Kevan]] ha rifiutato di diventare il suo Primo Cavaliere e chiede di nuovo a Jaime di prendere la carica; Jaime rifiuta. Al mattino Jaime porta fuori [[tommen-baratheon|Tommen]], che si è sentito male, poi chiede a [[mace-tyrell|Mace Tyrell]] di cenare con Cersei, e consiglia a Cersei di mandare Mace di nuovo ad assediare Capo Tempesta dopo le nozze.',
+        en: 'Jaime keeps a seven-day vigil over his father [[tywin-lannister|Tywin]]’s bier, and feels as much to blame for Tywin’s death as [[tyrion-lannister|Tyrion]] or [[varys|Varys]]. He remembers the day Prince Rhaegar rode for the Trident and left Jaime behind to guard King Aerys. Jaime rebukes Ser [[osmund-kettleblack|Osmund Kettleblack]] and Ser [[boros-blount|Boros Blount]] for killing two gaolers on [[cersei-lannister|Cersei]]’s orders. In the night Cersei tells him that [[kevan-lannister|Kevan]] has refused to be her Hand, and asks Jaime again to take the post; Jaime refuses. In the morning Jaime takes the sickened [[tommen-baratheon|Tommen]] outside, then asks [[mace-tyrell|Mace Tyrell]] to dine with Cersei, and tells Cersei to send Mace to besiege Storm’s End again once the wedding is done.',
+      },
+    ),
+    inBooks(
+      [42, 242],
+      { it: 'Nani in ogni ombra', en: 'Dwarfs in every shadow' },
+      {
+        it: 'Jaime cavalca per un tratto accanto allo zio [[kevan-lannister|Kevan]], che porta verso ovest il feretro di Tywin, e Kevan lo respinge con freddezza. Tornato ad Approdo del Re, Jaime trova [[cersei-lannister|Cersei]] con [[pycelle|Pycelle]], che porta una notizia: [[bronn|ser Bronn]] ha chiamato Tyrion il figlio bastardo appena nato di [[lollys-stokeworth|Lollys]]. Rimasto solo con Cersei, Jaime la mette in guardia da [[taena-merryweather|lady Taena]] e le consiglia di nominare maestro delle navi Paxter Redwyne invece di [[aurane-waters|Aurane Waters]]. Le dice che vede nani in ogni ombra e che si fa nemici degli amici, e Cersei lo caccia. Nella torre della Guardia reale Jaime chiede a [[loras-tyrell|ser Loras]] dei cavalieri del passato, e gli ricorda che anche i peggiori vengono ricordati.',
+        en: 'Jaime rides for a while beside his uncle [[kevan-lannister|Kevan]], who is taking Tywin’s casket west, and Kevan coolly rejects him. Back in King’s Landing, Jaime finds [[cersei-lannister|Cersei]] with [[pycelle|Pycelle]], who brings word that [[bronn|Ser Bronn]] has named [[lollys-stokeworth|Lollys]]’s newborn bastard Tyrion. Alone with Cersei, Jaime warns her about [[taena-merryweather|Lady Taena]], and urges her to make Paxter Redwyne master of ships rather than [[aurane-waters|Aurane Waters]]. He tells Cersei that she sees dwarfs in every shadow and makes foes of friends, and Cersei throws him out. In the Kingsguard’s tower Jaime asks [[loras-tyrell|Ser Loras]] about the knights of the past, and reminds him that the worst are remembered too.',
+      },
+    ),
+    inBooks(
+      [42, 253],
+      { it: 'Le lezioni con ser Ilyn', en: 'Lessons with Ser Ilyn' },
+      {
+        it: '[[cersei-lannister|Cersei]] manda Jaime a porre fine all’assedio di Delta delle Acque e a farsi consegnare i prigionieri che gli uomini di [[gregor-clegane|Gregor Clegane]] tengono a Harrenhal. Jaime porta con sé ser [[ilyn-payne|Ilyn Payne]] e ser [[addam-marbrand|Addam Marbrand]]. Dalla prima notte, a Hayford, Jaime si allena ogni sera con Ilyn, sperando di diventare un buon spadaccino con la sinistra. A Harrenhal fa liberare tutti i prigionieri e lascia una guarnigione a tenere il castello finché [[petyr-baelish|Petyr Baelish]] non ne prenderà possesso. Ordina di uccidere [[sandor-clegane|Sandor Clegane]] o [[thoros-of-myr|Thoros di Myr]] se vengono catturati. Fuori ser Ronnet Connington, un tempo promesso sposo di [[brienne-of-tarth|Brienne]], schernisce Brienne, e Jaime colpisce Ronnet in faccia con la mano d’oro.',
+        en: '[[cersei-lannister|Cersei]] sends Jaime to end the siege of Riverrun and to free the prisoners [[gregor-clegane|Gregor Clegane]]’s men hold at Harrenhal. Jaime takes Ser [[ilyn-payne|Ilyn Payne]] and Ser [[addam-marbrand|Addam Marbrand]] with him. From the first night, at Hayford, Jaime trains every night with Ilyn, hoping to become a good swordsman with his left hand. At Harrenhal he has all the prisoners released, and leaves a garrison to hold the castle until [[petyr-baelish|Petyr Baelish]] takes up its lordship. He orders that [[sandor-clegane|Sandor Clegane]] or [[thoros-of-myr|Thoros of Myr]] be killed if caught. Outside, Ser Ronnet Connington, once betrothed to [[brienne-of-tarth|Brienne]], mocks Brienne, and Jaime strikes Ronnet in the face with his golden hand.',
+      },
+    ),
+    inBooks(
+      [44, 256],
+      { it: 'Un banchetto a Darry', en: 'A feast at Darry' },
+      {
+        it: 'Il piccolo esercito di Jaime arriva a Darry, di cui ora è lord suo cugino [[lancel-lannister|Lancel]]. Al banchetto la moglie di Lancel implora Jaime di restare e aiutarli contro [[beric-dondarrion|Beric Dondarrion]], il Mastino e gli altri fuorilegge, e Jaime viene a sapere che ora i fuorilegge sembrano seguire una donna incappucciata, e che da un po’ nessuno vede Beric. Nel tempio Lancel confessa di aver servito il vino che portò alla morte di re [[robert-baratheon|Robert]] e di essere stato a letto con [[cersei-lannister|Cersei]], e dice che andrà ad Approdo del Re a unirsi ai Figli del Guerriero. Jaime scopre che Cersei ha riarmato la Fede, e che [[tyrion-lannister|Tyrion]] non mentiva sui tradimenti di Cersei. Nel cortile confessa a ser [[ilyn-payne|Ilyn Payne]] di essere stato a letto con Cersei quando lei venne a Darry con Robert.',
+        en: 'Jaime’s small host reaches Darry, where his cousin [[lancel-lannister|Lancel]] is now lord. At the feast Lancel’s wife begs Jaime to stay and help against [[beric-dondarrion|Beric Dondarrion]], the Hound and the other outlaws, and Jaime learns that the outlaws now seem to follow a hooded woman, while no one has seen Beric for a while. In the sept Lancel confesses that he served the wine that led to King [[robert-baratheon|Robert]]’s death and that he slept with [[cersei-lannister|Cersei]], and says he will go to King’s Landing to join the Warrior’s Sons. Jaime learns that Cersei has rearmed the Faith, and that [[tyrion-lannister|Tyrion]] was not lying about Cersei’s infidelity. In the yard he admits to Ser [[ilyn-payne|Ilyn Payne]] that he slept with Cersei when she came to Darry with Robert.',
+      },
+    ),
+    inBooks(
+      [57, 259],
+      { it: 'Davanti a Delta delle Acque', en: 'Before Riverrun' },
+      {
+        it: 'Agli accampamenti davanti a Delta delle Acque Jaime incontra il cugino [[daven-lannister|Daven]], che si lamenta dei Frey: [[emmon-frey|Emmon Frey]] teme per il suo nuovo castello, e ogni mattina [[ryman-frey|Ryman Frey]] mette un cappio al collo di [[edmure-tully|Edmure Tully]], una minaccia che [[brynden-tully|Brynden Tully]] ha smascherato da tempo. Jaime pianta la tenda in vista delle mura, e la zia [[genna-lannister|Genna]] arriva con il marito, Emmon. Jaime mente dicendo che il loro figlio [[cleos-frey|Cleos]] è morto da valoroso, e spiega a Emmon che il lord di Delta delle Acque è vassallo di [[petyr-baelish|Petyr Baelish]]. Rimasta sola con Jaime, Genna critica le scelte di [[cersei-lannister|Cersei]] e dice che Jaime farebbe meglio a decapitare Edmure che a trattare. Quando Jaime insiste di essere figlio del padre, Genna risponde che il figlio di [[tywin-lannister|Tywin]] è Tyrion, non Jaime.',
+        en: 'At the camps before Riverrun, Jaime meets his cousin [[daven-lannister|Daven]], who complains of the Freys: [[emmon-frey|Emmon Frey]] fears for his new seat, and every morning [[ryman-frey|Ryman Frey]] puts a noose around [[edmure-tully|Edmure Tully]]’s neck, a threat [[brynden-tully|Brynden Tully]] long ago saw through. Jaime pitches his tent in sight of the walls, and his aunt [[genna-lannister|Genna]] comes with her husband, Emmon. Jaime lies that their son [[cleos-frey|Cleos]] died bravely, and tells Emmon that the Lord of Riverrun is [[petyr-baelish|Petyr Baelish]]’s vassal. Alone with Jaime, Genna criticizes [[cersei-lannister|Cersei]]’s choices and says that Jaime would do better to behead Edmure than to parley. When Jaime insists that he is his father’s son, Genna answers that Tyrion is [[tywin-lannister|Tywin]]’s son, not Jaime.',
+      },
+    ),
+    inBooks(
+      [58, 264],
+      { it: 'Trattativa al ponte levatoio', en: 'Parley at the drawbridge' },
+      {
+        it: 'Jaime tratta da solo con [[brynden-tully|Brynden Tully]] al ponte levatoio di Delta delle Acque. Offre [[edmure-tully|Edmure]] in cambio di lady Sybell Spicer e dei figli di lei, e la libertà o la Barriera per la guarnigione, ma Brynden rifiuta, e rifiuta anche un duello tra campioni. Deciso a infrangere il voto fatto a [[catelyn-stark|lady Catelyn]] e ad assaltare il castello, Jaime riunisce un consiglio di guerra. Poi va all’accampamento dei Frey, fa liberare Edmure da ser [[ilyn-payne|Ilyn]], colpisce [[ryman-frey|Ryman Frey]] con la mano d’oro e rimanda Ryman alle Torri Gemelle. Offre a Edmure le sue condizioni per la resa del castello e minaccia, se Edmure rifiuta, di assaltare Delta delle Acque e di mandare a Edmure il figlio appena nato con un trabucco. Uscendo, Jaime fa suonare al cantastorie di Ryman Le piogge di Castamere per Edmure.',
+        en: 'Jaime parleys alone with [[brynden-tully|Brynden Tully]] at Riverrun’s drawbridge. He offers [[edmure-tully|Edmure]] in exchange for Lady Sybell Spicer and her children, and freedom or the Wall for the garrison, but Brynden refuses, and refuses a duel of champions too. Resolved to break his vow to [[catelyn-stark|Lady Catelyn]] and storm the castle, Jaime holds a war council. Then he goes to the Frey camp, has Ser [[ilyn-payne|Ilyn]] cut Edmure loose, strikes [[ryman-frey|Ryman Frey]] with his golden hand and sends Ryman back to the Twins. He offers Edmure terms for yielding the castle, and threatens, if Edmure refuses, to storm Riverrun and send Edmure his newborn child by trebuchet. Leaving, Jaime has Ryman’s singer play The Rains of Castamere for Edmure.',
+      },
+    ),
+    inBooks(
+      [58, 270],
+      { it: 'Una lettera di Cersei', en: 'A letter from Cersei' },
+      {
+        it: 'Delta delle Acque è nelle mani dei Lannister, ma [[edmure-tully|Edmure]] ha aiutato [[brynden-tully|Brynden Tully]] a fuggire, e [[emmon-frey|lord Emmon]] vuole la testa di Edmure. Jaime rifiuta e manda Edmure prigioniero a ovest, a Castel Granito, con lady Sybell e la figlia di lei, [[jeyne-westerling|Jeyne]]. Edwyn Frey dice a Jaime che il padre di Edwyn, [[ryman-frey|Ryman]], è stato impiccato dai fuorilegge di Lady Stoneheart vicino a Fairmarket. Jaime permette a due cavalieri di Delta delle Acque di unirsi ai Guardiani della notte. Il cantastorie di Ryman si rivela essere [[tom-of-sevenstreams|Tom di Settecorrenti]]. Al mattino arriva una lettera di [[cersei-lannister|Cersei]], scritta da [[qyburn|Qyburn]]. Jaime la fa gettare nel fuoco.',
+        en: 'Riverrun is in Lannister hands, but [[edmure-tully|Edmure]] has helped [[brynden-tully|Brynden Tully]] escape, and [[emmon-frey|Lord Emmon]] demands Edmure’s head. Jaime refuses, and sends Edmure west to Casterly Rock as a prisoner, with Lady Sybell and her daughter [[jeyne-westerling|Jeyne]]. Edwyn Frey tells Jaime that Edwyn’s father, [[ryman-frey|Ryman]], has been hanged by Lady Stoneheart’s outlaws near Fairmarket. Jaime lets two of Riverrun’s knights join the Night’s Watch. Ryman’s singer reveals himself as [[tom-of-sevenstreams|Tom of Sevenstreams]]. In the morning a letter arrives from [[cersei-lannister|Cersei]], written by [[qyburn|Qyburn]]. Jaime has it put in the fire.',
+      },
+    ),
   ],
   'tywin-lannister': [
     onScreen(
@@ -6922,6 +6979,15 @@ export const season1Chronicles = {
         en: 'After the battle at the burning septry, where the outlaws hang the Brave Companions they catch, Gendry asks to join the brotherhood as its smith. Lord [[beric-dondarrion|Beric]] takes him in, and knights him too. [[jack-be-lucky|Jack-Be-Lucky]] approves. Soon after, [[sandor-clegane|Sandor Clegane]] comes back to the camp to demand his gold, and [[thoros-of-myr|Thoros]] sends him away.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [58, 268],
+      { it: 'Il fabbro all’incrocio', en: 'The smith at the crossroads' },
+      {
+        it: 'Gendry è il fabbro della locanda all’incrocio, dove vivono anche degli orfani. Quando arrivano [[brienne-of-tarth|Brienne di Tarth]] e i suoi compagni, Brienne resta colpita da quanto Gendry somigli a [[renly-baratheon|Renly]]. Gendry non si unisce alla preghiera di septon Meribald, e un ragazzo orfano dice che è perché Gendry venera il Signore della Luce. Brienne porta da mangiare a Gendry e gli fa notare quanto somigli a re [[robert-baratheon|Robert]], ma arrivano dei cavalieri. Gendry dice che sono amici, ma tra loro Brienne riconosce [[biter|Mordente]]. Mentre Mordente attacca Brienne, Gendry lo uccide con una lancia attraverso la testa, come Brienne viene a sapere più tardi.',
+        en: 'Gendry is the smith at the inn at the crossroads, where orphans live too. When [[brienne-of-tarth|Brienne of Tarth]] and her companions arrive, Brienne is struck by how much Gendry looks like [[renly-baratheon|Renly]]. Gendry does not join Septon Meribald’s prayer, and an orphan boy says it is because Gendry worships the Lord of Light. Brienne brings Gendry food and remarks on how like King [[robert-baratheon|Robert]] he looks, but riders arrive. Gendry says they are friends, but among them Brienne recognizes [[biter|Biter]]. While Biter is attacking Brienne, Gendry kills him with a spear through the head, as Brienne later learns.',
+      },
+    ),
   ],
   'ilyn-payne': [
     inBoth(
@@ -7743,6 +7809,15 @@ export const season1Chronicles = {
         en: 'On the road [[gendry|Gendry]] says that his old master thought [[thoros-of-myr|Thoros]] a false priest, and Thoros agrees. Beric silences Thoros: fire consumes, and when it is done there is nothing left. At High Heart the [[ghost-of-high-heart|Ghost of High Heart]] calls Beric the Lord of Corpses, for the stink of the grave is fresh on him. Beric tells her that [[arya-stark|Arya]] is being taken to Riverrun, and she tells him to seek the girl’s mother at the Twins instead. When Thoros sees in his flames that Riverrun will soon come under attack, Beric fears for the castle.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [70, 268],
+      { it: 'Il racconto di Thoros', en: 'What Thoros tells' },
+      {
+        it: 'In una grotta dei fuorilegge [[thoros-of-myr|Thoros di Myr]], ormai l’ombra di sé stesso, racconta a [[brienne-of-tarth|Brienne di Tarth]] che il fuoco di lord Beric si è spento, e che al posto di Beric ora guida la Fratellanza un’ombra più cupa. Più tardi il capo dei fuorilegge, Lady Stoneheart, si toglie il cappuccio davanti a Brienne: è [[catelyn-stark|Catelyn Stark]], tornata dalla tomba. Thoros rivela che è stato Beric stesso a dare a Catelyn il bacio della vita, e che così facendo Beric ha rinunciato alla propria vita.',
+        en: 'In a cave of the outlaws, [[thoros-of-myr|Thoros of Myr]], now a ghost of his former self, tells [[brienne-of-tarth|Brienne of Tarth]] that Lord Beric’s fire has gone out of this world, and that a grimmer shadow leads the Brotherhood in Beric’s place. Later the outlaws’ leader, Lady Stoneheart, lowers her hood before Brienne: she is [[catelyn-stark|Catelyn Stark]], risen from the grave. Thoros reveals that it was Beric himself who gave Catelyn the kiss of life, and that in doing so Beric gave up his own life.',
+      },
+    ),
   ],
   'thoros-of-myr': [
     inBooks(
@@ -7820,6 +7895,15 @@ export const season1Chronicles = {
       {
         it: 'Quando [[gendry|Gendry]] ripete che il suo vecchio maestro considerava Thoros un falso prete, Thoros gli dà ragione. Era stato mandato nei Sette Regni a diffondere la parola del Signore della Luce, ma passava il tempo a mangiare e andare a donne, e re Robert si era affezionato a lui e alla sua spada fiammeggiante nelle mischie. Lord [[beric-dondarrion|Beric]] interrompe Thoros. Più tardi Thoros vede nelle fiamme che Delta delle Acque sarà presto attaccata di nuovo dai Lannister, e crede al sogno del [[ghost-of-high-heart|Fantasma di Cuore Alto]]: la madre e il fratello di [[arya-stark|Arya]] sono alle Torri Gemelle.',
         en: 'When [[gendry|Gendry]] repeats that his old master thought Thoros a false priest, Thoros agrees. He was sent to the Seven Kingdoms to spread the word of the Lord of Light, but spent his time eating and whoring, and King Robert was fond of him and of his flaming sword in the melees. Lord [[beric-dondarrion|Beric]] cuts Thoros short. Later Thoros sees in his flames that Riverrun will soon come under attack by the Lannisters again, and he believes the [[ghost-of-high-heart|Ghost of High Heart]]’s dream: [[arya-stark|Arya]]’s mother and brother are at the Twins.',
+      },
+    ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [58, 268],
+      { it: 'Un’ombra più cupa', en: 'A grimmer shadow' },
+      {
+        it: 'Thoros di Myr è il fantasma del prete rosso che era. Quando [[brienne-of-tarth|Brienne di Tarth]], gravemente ferita, si risveglia nella grotta dei fuorilegge, Thoros le dice che il fuoco di [[beric-dondarrion|lord Beric]] si è spento, che al posto di Beric li guida un’ombra più cupa, e che la guerra rende tutti dei mostri. Quando Brienne viene portata davanti a Lady Stoneheart, Lady Stoneheart si toglie il cappuccio: è [[catelyn-stark|Catelyn Stark]]. Thoros rivela che lord Beric ha dato a Catelyn il bacio della vita, rinunciando per questo alla propria.',
+        en: 'Thoros of Myr is a ghost of the red priest he was. When the badly hurt [[brienne-of-tarth|Brienne of Tarth]] wakes in the outlaws’ cave, Thoros tells her that [[beric-dondarrion|Lord Beric]]’s fire has gone out of this world, that a grimmer shadow leads them in Beric’s place, and that war makes monsters of them all. When Brienne is brought before Lady Stoneheart, Lady Stoneheart lowers her hood: she is [[catelyn-stark|Catelyn Stark]]. Thoros reveals that Lord Beric gave Catelyn the kiss of life, and gave up his own life to do it.',
       },
     ),
   ],
@@ -8018,6 +8102,26 @@ export const season1Chronicles = {
         en: 'Edmure lives through the slaughter at the Twins, but he is taken prisoner and kept as a hostage by Lord [[walder-frey|Walder Frey]]. The next morning Lord Walder and [[roose-bolton|Roose Bolton]] gloat over their victory in the great hall. Lord Walder will have Riverrun, and the Freys will replace the Tullys as the Lannisters’ vassals in the riverlands. He remarks to Roose that Edmure spent his wedding night in a dungeon.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [58, 264],
+      { it: 'Il cappio tagliato', en: 'The noose cut' },
+      {
+        it: 'Ser [[jaime-lannister|Jaime Lannister]] arriva all’accampamento dei Frey, fa liberare Edmure da ser [[ilyn-payne|Ilyn Payne]] e rimanda [[ryman-frey|Ryman Frey]] alle Torri Gemelle. Nel padiglione di Jaime, Edmure riceve un bagno, e Jaime dice a Edmure che Edmure verrà riportato a Delta delle Acque: se Edmure cederà il castello, lo zio [[brynden-tully|Brynden]] potrà unirsi ai Guardiani della notte, ed Edmure e la moglie incinta, [[roslin-frey|Roslin]], saranno prigionieri ben trattati a Castel Granito. Se Edmure rifiuta, Jaime assalterà Delta delle Acque e gli manderà dentro il figlio appena nato con un trabucco. Uscendo, Jaime fa suonare al cantastorie di Ryman Le piogge di Castamere, ed Edmure implora Jaime di portare via il cantastorie.',
+        en: 'Ser [[jaime-lannister|Jaime Lannister]] comes to the Frey camp, has Ser [[ilyn-payne|Ilyn Payne]] cut Edmure loose and sends [[ryman-frey|Ryman Frey]] back to the Twins. In Jaime’s pavilion Edmure is given a bath, and Jaime tells Edmure that Edmure will be returned to Riverrun: if Edmure yields the castle, his uncle [[brynden-tully|Brynden]] may join the Night’s Watch, and Edmure and his pregnant wife, [[roslin-frey|Roslin]], will be well-treated prisoners at Casterly Rock. If Edmure refuses, Jaime will storm Riverrun and send Edmure his newborn child by trebuchet. As he leaves, Jaime has Ryman’s singer play The Rains of Castamere, and Edmure begs Jaime to take the singer away.',
+      },
+    ),
+    inBooks(
+      [58, 270],
+      {
+        it: 'Parole per lo Sterminatore di re',
+        en: 'Words for the Kingslayer',
+      },
+      {
+        it: 'Edmure ha ceduto Delta delle Acque, ma ha aiutato lo zio [[brynden-tully|Brynden]] a fuggire dal castello. [[emmon-frey|Emmon Frey]], ora lord di Delta delle Acque, vuole la testa di Edmure, e ser [[jaime-lannister|Jaime Lannister]], pur tentato, rifiuta. Prima di essere scortato a ovest, a Castel Granito, come prigioniero di rango, Edmure dice a Jaime che Jaime non saprà mai quanto a Edmure ripugni vederlo in quella stanza, né quanto Edmure lo disprezzi. Jaime ordina a ser Forley Prester, che scorta i prigionieri, di sorvegliare bene Edmure e di ucciderlo se tenta la fuga.',
+        en: 'Edmure has yielded Riverrun, but he has helped his uncle [[brynden-tully|Brynden]] escape the castle. [[emmon-frey|Emmon Frey]], now Lord of Riverrun, demands Edmure’s head, and Ser [[jaime-lannister|Jaime Lannister]], though tempted, refuses. Before he is escorted west to Casterly Rock as a noble prisoner, Edmure tells Jaime that Jaime will never know how sick it makes Edmure to see Jaime in that room, or how much Edmure despises him. Jaime warns Ser Forley Prester, who escorts the prisoners, to guard Edmure well and to kill Edmure if he tries to slip away.',
+      },
+    ),
   ],
   'hoster-tully': [
     inBooks(
@@ -8140,6 +8244,31 @@ export const season1Chronicles = {
       {
         it: 'Al banchetto di nozze alle Torri Gemelle Brynden si irrita quando lord [[walder-frey|Walder]] insulta [[talisa-maegyr|Talisa]], ma si trattiene. Beve molto, e [[roose-bolton|Roose Bolton]] racconta a lui e a [[catelyn-stark|Catelyn]] di aver sposato una nipote di lord Walder per una dote in argento pari al peso della sposa. Brynden esce a fare i suoi bisogni, e così non è nella sala quando comincia il massacro. Il mattino dopo lord Walder e Roose scoprono che è fuggito. Roose teme che raggiunga Delta delle Acque, ma lord Walder non se ne preoccupa.',
         en: 'At the wedding feast at the Twins, Brynden is angered when Lord [[walder-frey|Walder]] insults [[talisa-maegyr|Talisa]], but holds his tongue. He drinks heavily, and [[roose-bolton|Roose Bolton]] tells him and [[catelyn-stark|Catelyn]] that he married a granddaughter of Lord Walder for a dowry of the bride’s weight in silver. Brynden steps outside to relieve himself, and so is not in the hall when the massacre begins. The next morning Lord Walder and Roose learn that he has escaped. Roose fears that he will reach Riverrun, but Lord Walder is not worried.',
+      },
+    ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [57, 259],
+      { it: 'Sotto assedio', en: 'Under siege' },
+      {
+        it: 'Brynden Tully, il Pesce Nero, tiene Delta delle Acque contro l’esercito dei Lannister e dei Frey, e nel castello tiene la moglie e i figli di lord Gawen Westerling. Ogni mattina [[ryman-frey|Ryman Frey]] mette un cappio al collo del nipote di Brynden, [[edmure-tully|Edmure]], e minaccia di impiccarlo se il castello non si arrende, ma Brynden ha smascherato da tempo la minaccia. Arrivato all’assedio, ser [[jaime-lannister|Jaime Lannister]] pensa di trattare con Brynden, e ricorda quando venne a Delta delle Acque da scudiero con un messaggio: [[hoster-tully|lord Hoster]] fece sedere Jaime accanto a [[lysa-arryn|Lysa]], ma a Jaime interessava di più il famoso zio di Lysa, il Pesce Nero.',
+        en: 'Brynden Tully, the Blackfish, holds Riverrun against the Lannister and Frey host, and holds Lord Gawen Westerling’s wife and children in the castle. Every morning [[ryman-frey|Ryman Frey]] puts a noose around the neck of Brynden’s nephew [[edmure-tully|Edmure]] and threatens to hang him unless the castle yields, but Brynden has long since exposed the threat as empty. Arriving at the siege, Ser [[jaime-lannister|Jaime Lannister]] considers a parley with Brynden, and remembers coming to Riverrun as a squire with a message: [[hoster-tully|Lord Hoster]] seated Jaime beside [[lysa-arryn|Lysa]], but Jaime cared more for Lysa’s famous uncle, the Blackfish.',
+      },
+    ),
+    inBooks(
+      [58, 264],
+      { it: 'Condizioni respinte', en: 'Terms refused' },
+      {
+        it: 'Brynden tratta da solo con ser [[jaime-lannister|Jaime Lannister]] al ponte levatoio di Delta delle Acque. Conosce il giuramento di Jaime a [[catelyn-stark|Catelyn]], ma Jaime non ha le figlie di Catelyn. Jaime offre [[edmure-tully|Edmure]] in cambio di lady Sybell e dei figli di lei; Brynden rifiuta, perché ha giurato al suo re di proteggere la moglie del re da un cappio dei Frey. Rifiuta di cedere il castello e di unirsi ai Guardiani della notte: i suoi uomini, dice, preferiscono morire con la spada in pugno, e il castello ha provviste per un lungo assedio. Brynden crede che [[tywin-lannister|lord Tywin]] abbia avuto parte nelle Nozze Rosse. Quando Jaime propone un duello tra campioni, Brynden provoca Jaime a battersi di persona, ma non si fida delle condizioni di Jaime.',
+        en: 'Brynden parleys alone with Ser [[jaime-lannister|Jaime Lannister]] at Riverrun’s drawbridge. He knows of Jaime’s oath to [[catelyn-stark|Catelyn]], but Jaime does not have Catelyn’s daughters. Jaime offers [[edmure-tully|Edmure]] in exchange for Lady Sybell and her children; Brynden refuses, having sworn to his king to keep the king’s wife safe from a Frey noose. He refuses to yield the castle and join the Night’s Watch: his men, he says, would rather die with swords in their hands, and the castle is provisioned for a long siege. Brynden believes [[tywin-lannister|Lord Tywin]] had a hand in the Red Wedding. When Jaime proposes a duel of champions, Brynden goads Jaime to fight him himself, but does not trust Jaime’s terms.',
+      },
+    ),
+    inBooks(
+      [58, 270],
+      { it: 'Il fratello di Hoster', en: 'Hoster’s brother' },
+      {
+        it: 'Quando [[edmure-tully|Edmure]] consegna Delta delle Acque ai Lannister, aiuta lo zio Brynden a fuggire dal castello. I Lannister cercano ovunque il fratello di lord Hoster, e ser [[addam-marbrand|Addam Marbrand]] guida le ricerche a sud della Forca Rossa, ma ser [[jaime-lannister|Jaime]] sa che il Pesce Nero non verrà trovato, né smetterà di combattere. Jaime teme che Brynden o [[beric-dondarrion|Beric Dondarrion]] tentino di liberare Edmure, e ordina al cavaliere che scorta Edmure a ovest di sorvegliare bene il prigioniero.',
+        en: 'When [[edmure-tully|Edmure]] turns Riverrun over to the Lannisters, he helps his uncle Brynden escape the castle. The Lannisters search far and wide for Lord Hoster’s brother, and Ser [[addam-marbrand|Addam Marbrand]] leads the search south of the Red Fork, but Ser [[jaime-lannister|Jaime]] knows that the Blackfish will not be found, nor will he give up the fight. Jaime fears that Brynden or [[beric-dondarrion|Beric Dondarrion]] may try to free Edmure, and orders the knight escorting Edmure west to guard the prisoner well.',
       },
     ),
   ],
@@ -8659,6 +8788,31 @@ export const season1Chronicles = {
         en: 'On the morning of the last day of his trial, [[tyrion-lannister|Tyrion]] asks Podrick whether Pod believes him guilty. Podrick hesitates and stammers. That day [[shae|Shae]] testifies against Tyrion, and Tyrion demands a trial by battle. When Tyrion’s champion, [[oberyn-martell|Oberyn Martell]], falls to [[gregor-clegane|Gregor Clegane]] the next morning, Tyrion is condemned and taken to the black cells.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [43, 235],
+      { it: 'Sulle tracce di Brienne', en: 'On Brienne’s trail' },
+      {
+        it: 'Un ragazzo magro su un cavallo pezzato segue [[brienne-of-tarth|Brienne]] da Rosby. A Duskendale Brienne lo urta per strada, e il ragazzo scappa. Oltre Duskendale, mentre Brienne è accampata vicino alle rovine del castello degli Hollard, sente arrivare un cavaliere e scopre chi la segue: è Podrick Payne. Podrick chiede di restare con Brienne, sperando che, se Brienne troverà [[sansa-stark|Sansa]], questo lo riporti da [[tyrion-lannister|Tyrion]].',
+        en: 'A skinny boy on a piebald horse has followed [[brienne-of-tarth|Brienne]] since Rosby. At Duskendale Brienne bumps into him, and the boy runs away. Past Duskendale, as Brienne camps by the ruins of the Hollard castle, she hears a rider and finds out who has been following her: it is Podrick Payne. Podrick asks to stay with Brienne, hoping that if Brienne finds [[sansa-stark|Sansa]], it may lead him back to [[tyrion-lannister|Tyrion]].',
+      },
+    ),
+    inBooks(
+      [43, 246],
+      { it: 'Un sasso ai Sussurri', en: 'A stone at the Whispers' },
+      {
+        it: 'Sulla strada per Punta della Chela Spezzata Podrick sorprende [[nimble-dick|Nimble Dick]] a frugare nelle bisacce di [[brienne-of-tarth|Brienne]]; Brienne aveva detto a Podrick di tenere d’occhio la guida. Podrick nota anche un cavaliere un paio di miglia dietro di loro. Alle rovine dei Sussurri Brienne lascia Podrick a guardia dei cavalli. Quando scatta la trappola e Brienne affronta Shagwell, uno dei Bravi Camerati, un sasso lanciato da Podrick colpisce Shagwell alla testa. Il cavaliere che Podrick aveva visto è [[hyle-hunt|ser Hyle Hunt]].',
+        en: 'On the way to Crackclaw Point, Podrick catches [[nimble-dick|Nimble Dick]] looking through [[brienne-of-tarth|Brienne]]’s saddlebags; Brienne had told Podrick to keep an eye on their guide. Podrick also spots a rider a couple of miles behind them. At the ruins of the Whispers Brienne leaves Podrick to watch the horses. When the trap is sprung and Brienne faces Shagwell, one of the Brave Companions, a stone thrown by Podrick strikes Shagwell in the head. The rider Podrick saw turns out to be [[hyle-hunt|Ser Hyle Hunt]].',
+      },
+    ),
+    inBooks(
+      [58, 268],
+      { it: 'Giudicati nella grotta', en: 'Judged in the cave' },
+      {
+        it: 'I fuorilegge portano Podrick, [[brienne-of-tarth|Brienne]] e [[hyle-hunt|ser Hyle Hunt]] in una grotta, perché li giudichi il loro capo, Lady Stoneheart. Davanti a Lady Stoneheart vengono posati la spada di Brienne e il mandato di re [[tommen-baratheon|Tommen]], prova che Brienne serve i Lannister. Quando Lady Stoneheart si toglie il cappuccio, è [[catelyn-stark|Catelyn Stark]]. Lady Stoneheart ordina a Brienne di uccidere [[jaime-lannister|Jaime Lannister]] o di essere impiccata, e quando Brienne rifiuta li condanna all’impiccagione. Mentre Hyle implora pietà, Podrick resta impassibile, e i tre vengono issati con il cappio al collo.',
+        en: 'The outlaws take Podrick, [[brienne-of-tarth|Brienne]] and [[hyle-hunt|Ser Hyle Hunt]] to a cave, to be judged by their leader, Lady Stoneheart. Brienne’s sword and her writ from King [[tommen-baratheon|Tommen]] are laid before Lady Stoneheart as proof that Brienne serves the Lannisters. When Lady Stoneheart lowers her hood, she is [[catelyn-stark|Catelyn Stark]]. Lady Stoneheart orders Brienne to kill [[jaime-lannister|Jaime Lannister]] or hang, and when Brienne refuses, condemns them to hang. While Hyle pleads for mercy, Podrick stays stoic, and the three are hoisted with nooses around their necks.',
+      },
+    ),
   ],
   'addam-marbrand': [
     onScreen(
@@ -8689,6 +8843,15 @@ export const season1Chronicles = {
       {
         it: 'Ucciso [[jacelyn-bywater|lord Jacelyn Bywater]] dai suoi stessi uomini nella battaglia delle Acque Nere, ser Addam Marbrand ha preso il suo posto al comando della Guardia cittadina, le cappe dorate. [[tyrion-lannister|Tyrion]] lo incontra sulla scala a chiocciola della Torre del Primo Cavaliere, mentre va dal padre. Addam gli dice che il cugino di Tyrion, Tyrek, scomparso durante la rivolta, non è ancora stato trovato e si teme sia morto.',
         en: 'With [[jacelyn-bywater|Lord Jacelyn Bywater]] killed by his own men in the Battle of the Blackwater, Ser Addam Marbrand has replaced him as commander of the City Watch, the gold cloaks. [[tyrion-lannister|Tyrion]] meets him on the turnpike stair of the Tower of the Hand, on his way to see his father. Addam tells him that his cousin Tyrek, lost in the riots, has still not been found and is feared dead.',
+      },
+    ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [42, 253],
+      { it: 'Di nuovo con gli esploratori', en: 'Back with the outriders' },
+      {
+        it: 'Quando [[cersei-lannister|Cersei]] manda [[jaime-lannister|Jaime]] a Harrenhal e a Delta delle Acque, Jaime pretende che lo accompagnino ser Addam Marbrand e ser [[ilyn-payne|Ilyn Payne]]. Addam è contento di lasciare le cappe dorate e di tornare a comandare gli esploratori. A cena a Hayford Addam riferisce di non aver trovato traccia del cugino di Jaime, Tyrek, lord del castello per matrimonio. Jaime sceglie Ilyn invece di Addam come compagno di allenamento, e Addam mantiene il segreto di Jaime. Lungo la strada gli esploratori sono tormentati dai lupi, e un branco mette in fuga e uccide il cavallo di uno degli uomini di Addam.',
+        en: 'When [[cersei-lannister|Cersei]] sends [[jaime-lannister|Jaime]] to Harrenhal and Riverrun, Jaime insists that Ser Addam Marbrand and Ser [[ilyn-payne|Ilyn Payne]] ride with him. Addam is glad to leave the gold cloaks and command the outriders again. Dining at Hayford, Addam reports that he has found no trace of Jaime’s cousin Tyrek, the castle’s lord by marriage. Jaime takes Ilyn rather than Addam as his sparring partner, and Addam keeps Jaime’s secret. On the road the outriders are troubled by wolves, and a pack runs off and kills the horse of one of Addam’s men.',
       },
     ),
   ],
@@ -8991,6 +9154,15 @@ export const season1Chronicles = {
         en: 'On the march to Harrenhal, Rorge joins Zollo and the fool Shagwell when they come for [[brienne-of-tarth|Brienne]] in the night, and argues with Zollo over who should rape her first. [[jaime-lannister|Jaime]], feverish from the loss of his hand, shouts “sapphires” loud enough for [[vargo-hoat|Vargo Hoat]] to hear, and the three are stopped before they can harm her: Vargo believes her father will pay her weight in sapphires if she comes back untouched.',
       },
     ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [37, 263],
+      { it: 'L’elmo del Mastino', en: 'The Hound’s helm' },
+      {
+        it: 'Rorge guida sette cavalieri fino alla locanda all’incrocio, con in testa l’elmo di [[sandor-clegane|Sandor Clegane]]. Uno dei suoi uomini dice che sono feriti, che vogliono solo cavalli freschi e che dei fuorilegge li inseguono. Rorge minaccia di uccidere una ragazza della locanda se scocca la sua balestra, e [[brienne-of-tarth|Brienne di Tarth]] sguaina Giuramento e si mette in mezzo. Rorge si ricorda bene di Brienne e la carica, ma Brienne lo trafigge, e Rorge muore. Poi [[biter|Mordente]], che cavalca con Rorge, getta a terra Brienne.',
+        en: 'Rorge leads seven riders to the inn at the crossroads, wearing the helm of [[sandor-clegane|Sandor Clegane]]. One of his men says that they are wounded, that they want only fresh horses and that outlaws are chasing them. Rorge threatens to kill a girl at the inn if she fires her crossbow, and [[brienne-of-tarth|Brienne of Tarth]] draws Oathkeeper and steps in. Rorge remembers Brienne well and charges her, but Brienne runs him through, and Rorge dies. Then [[biter|Biter]], who rides with Rorge, knocks Brienne down.',
+      },
+    ),
   ],
   'biter': [
     inBooks(
@@ -9015,6 +9187,15 @@ export const season1Chronicles = {
       {
         it: "Mordente è arrivato a Harrenhal tra gli uomini di ser [[amory-lorch|Amory Lorch]], con il corpo coperto di ferite non ancora rimarginate, ed è rimasto con loro. La notte in cui i Bravi Camerati si rivoltano contro i Lannister, aiuta [[jaqen-hghar|Jaqen H'ghar]] e [[rorge|Rorge]] a liberare i prigionieri del Nord per conto di [[arya-stark|Arya]]. Mordente porta da solo due calderoni di zuppa bollente fino alle celle sotto la Torre della Vedova, dove i tre uomini rovesciano la zuppa sulle guardie.",
         en: "Biter rode into Harrenhal among Ser [[amory-lorch|Amory Lorch]]’s men, his body covered in half-healed wounds, and stayed with them. On the night the Brave Companions turn on the Lannisters, he helps [[jaqen-hghar|Jaqen H'ghar]] and [[rorge|Rorge]] free the northern prisoners for [[arya-stark|Arya]]. Biter carries two kettles of boiling soup at once to the cells beneath the Widow’s Tower, where the three men throw the soup over the guards.",
+      },
+    ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [37, 268],
+      { it: 'Tra i sette cavalieri', en: 'Among the seven riders' },
+      {
+        it: 'Mordente cavalca con la banda di [[rorge|Rorge]] fino alla locanda all’incrocio, dove [[brienne-of-tarth|Brienne di Tarth]] lo riconosce tra i sette cavalieri. Dopo che Brienne ha ucciso Rorge, Mordente la coglie di sorpresa e la getta a terra. Le spacca il viso, rompendole le ossa, le frantuma l’avambraccio e le morde la faccia. Mentre i fuorilegge la portano via, Brienne viene a sapere da una donna che la cura che Mordente è morto: [[gendry|Gendry]] lo ha ucciso con una lancia attraverso la testa.',
+        en: 'Biter rides with [[rorge|Rorge]]’s band to the inn at the crossroads, where [[brienne-of-tarth|Brienne of Tarth]] recognizes him among the seven riders. After Brienne kills Rorge, Biter blindsides her and knocks her to the ground. He smashes her face, breaking bones, shatters her forearm and bites into her face. As the outlaws carry Brienne away, she learns from a woman tending her that Biter is dead: [[gendry|Gendry]] killed him with a spear through the head.',
       },
     ),
   ],
@@ -12471,6 +12652,15 @@ export const season1Chronicles = {
       {
         it: 'Al banchetto di nozze Catelyn siede tra [[ryman-frey|Ryman Frey]] e [[roose-bolton|Roose Bolton]]. Si insospettisce quando scopre che diversi Frey non ci sono. Dopo la cerimonia della messa a letto, i musici attaccano “Le piogge di Castamere”. Catelyn afferra il braccio di Edwyn Frey e sente la cotta di maglia sotto la manica, e i musici cominciano a tirare. [[robb-stark|Robb]] cade, colpito dai dardi. Catelyn afferra [[aegon-frey|Campanello]], gli punta un pugnale alla gola e offre un figlio per un figlio, ma lord [[walder-frey|Walder]] rifiuta. Quando Robb viene ucciso, lei taglia la gola al povero idiota, ridendo e gridando, finché qualcuno passa una lama sulla sua.',
         en: 'At the wedding feast Catelyn sits between [[ryman-frey|Ryman Frey]] and [[roose-bolton|Roose Bolton]]. She grows wary when she learns that several Freys are not there. After the bedding, the musicians strike up “The Rains of Castamere”. Catelyn grabs Edwyn Frey by the arm and feels mail beneath his sleeve, and the musicians start shooting. [[robb-stark|Robb]] falls, struck by bolts. Catelyn seizes [[aegon-frey|Jinglebell]], puts a dagger to his throat and offers a son for a son, but Lord [[walder-frey|Walder]] refuses. When Robb is killed, she cuts the poor halfwit’s throat, laughing and shouting, until someone draws steel across her own.',
+      },
+    ),
+    // The Riverlands and the Iron Islands, the fifth stage (#1873), books only.
+    inBooks(
+      [58, 268],
+      { it: 'La donna incappucciata', en: 'The hooded woman' },
+      {
+        it: 'I fuorilegge della Fratellanza senza vessilli ora seguono una donna incappucciata che chiamano Lady Stoneheart. In una grotta [[brienne-of-tarth|Brienne di Tarth]], [[podrick-payne|Podrick Payne]] e [[hyle-hunt|ser Hyle Hunt]] vengono portati davanti a Lady Stoneheart per essere giudicati. I fuorilegge posano davanti a Lady Stoneheart Giuramento, la spada di Brienne, e il mandato di re [[tommen-baratheon|Tommen]]. Per parlare Lady Stoneheart deve tenersi una mano sulla gola. Quando si toglie il cappuccio, Brienne vede che è Catelyn, tornata dalla tomba. [[thoros-of-myr|Thoros di Myr]] racconta che [[beric-dondarrion|lord Beric]] ha dato a Catelyn il bacio della vita, a costo della propria. Catelyn ordina a Brienne di uccidere [[jaime-lannister|Jaime Lannister]] o di essere impiccata; quando Brienne non sceglie, Catelyn fa impiccare i tre.',
+        en: 'The outlaws of the Brotherhood Without Banners now follow a hooded woman they call Lady Stoneheart. In a cave, [[brienne-of-tarth|Brienne of Tarth]], [[podrick-payne|Podrick Payne]] and [[hyle-hunt|Ser Hyle Hunt]] are brought before Lady Stoneheart to be judged. The outlaws lay Brienne’s sword, Oathkeeper, and her writ from King [[tommen-baratheon|Tommen]] before Lady Stoneheart. Lady Stoneheart has to hold a hand to her throat to speak. When she lowers her hood, Brienne sees that she is Catelyn, risen from the grave. [[thoros-of-myr|Thoros of Myr]] says that [[beric-dondarrion|Lord Beric]] gave Catelyn the kiss of life, at the cost of his own. Catelyn orders Brienne to kill [[jaime-lannister|Jaime Lannister]] or hang; when Brienne will not choose, Catelyn has the three hanged.',
       },
     ),
   ],
