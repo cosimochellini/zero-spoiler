@@ -4523,7 +4523,7 @@ export const GAME_OF_THRONES_SOURCES = {
     },
     '58:270': {
       source: RIVER5_270,
-      note: 'Jaime VII (Chapter 44): Edmure helping his uncle escape as he turned Riverrun over, the massive search, Jaime sure the Blackfish will not be found nor abandon the fight, and his warning to Forley Prester that the Blackfish or Beric might try to free Edmure. A Wiki of Ice and Fire’s Addam Marbrand page cites the chapter for Addam commanding the search south of the Red Fork. “No One” (58) lists the chapter, the pair of his role step (58 / 270).',
+      note: 'Jaime VII (Chapter 44): Edmure helping his uncle escape as he turned Riverrun over, the massive search, Jaime sure the Blackfish will not be found nor abandon the fight, and his warning to Forley Prester that the Blackfish or Beric might try to free Edmure. “No One” (58) lists the chapter, the pair of his role step (58 / 270).',
     },
   },
   'bronn': {
