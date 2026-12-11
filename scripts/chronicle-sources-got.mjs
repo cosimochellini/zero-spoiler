@@ -9692,7 +9692,7 @@ export const GAME_OF_THRONES_SOURCES = {
   'doran-martell': {
     '44:228': {
       source: DORNE5_228,
-      note: 'Books, his gate: The Captain of Guards (site 228), cached synopsis: nearly two years at the Water Gardens with his gout, Obara’s demand of half the army for Oldtown and half for Lady Nym, single combat and no murder, Gregor’s head promised by Tywin, the return to Sunspear, Nym asking only for Tyene to kill four Lannisters, Tyene urging Myrcella’s crowning, the three locked at the top of the Spear Tower and Ellaria’s young daughters confined to the Water Gardens. Areo is left unlinked: his show gate is 46. Episode 44, his show gate, orders it.',
+      note: 'Books, his gate: The Captain of Guards (site 228), cached synopsis: nearly two years at the Water Gardens with his gout, Obara’s demand of half the army for Oldtown and half for Lady Nym, single combat and no murder, Gregor’s head promised by Tywin, the return to Sunspear, Nym needing only Tyene to kill Cersei, Jaime, Tywin and Tommen, Tyene urging Myrcella’s crowning, the three locked at the top of the Spear Tower and Ellaria’s young daughters confined to the Water Gardens. Areo is left unlinked: his show gate is 46. Episode 44, his show gate, orders it.',
     },
     '46:247': {
       source: EPISODE_46,
