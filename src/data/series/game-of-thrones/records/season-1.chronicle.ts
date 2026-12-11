@@ -4248,6 +4248,65 @@ export const season1Chronicles = {
         en: 'Jaime frees [[tyrion-lannister|Tyrion]] from the black cells the night before Tyrion is to be beheaded. Jaime has forced [[varys|Varys]] to help find a ship to take Tyrion out of King’s Landing. It is a debt, Jaime says, and Tyrion presses until Jaime admits the truth about Tysha, Tyrion’s first wife: she was no whore, but a crofter’s daughter, and [[tywin-lannister|Tywin]] made Jaime lie. Tyrion strikes Jaime and swears to make Jaime, their father and [[cersei-lannister|Cersei]] pay. When Jaime asks whether Tyrion poisoned [[joffrey-baratheon|Joffrey]], Tyrion, in his anger, lies that he did. He also tells Jaime that Cersei has slept with [[lancel-lannister|Lancel]], [[osmund-kettleblack|Ser Osmund Kettleblack]] and perhaps others. Then Tyrion walks off without another word.',
       },
     ),
+    // Dorne, the fifth stage (#1867): the show's Jaime, from the Great Sept
+    // to the ship home. A show story sits at the chapter its episode adapts
+    // (`season-5.chronicle.ts`). His Feast chapters are the Riverlands'.
+    onScreen(
+      [41, 234],
+      { it: 'Il corpo nel tempio', en: 'The body in the sept' },
+      {
+        it: 'Il corpo di [[tywin-lannister|Tywin]] è esposto nel Grande Tempio di Baelor, con delle pietre dipinte sugli occhi. Quando [[cersei-lannister|Cersei]] arriva a rendere omaggio al padre, trova dentro il fratello Jaime. Cersei rimprovera a Jaime di aver liberato il loro fratello [[tyrion-lannister|Tyrion]]: liberando Tyrion, Jaime ha causato la morte del padre, anche se per errore. Tyrion, dice Cersei, almeno lo ha ucciso di proposito. Poi Cersei raggiunge la veglia funebre di Tywin.',
+        en: '[[tywin-lannister|Tywin]] lies in state in the Great Sept of Baelor, with painted stones over his eyes. When [[cersei-lannister|Cersei]] arrives to pay her respects to their father, she finds her brother Jaime inside. Cersei chastises Jaime for freeing their brother [[tyrion-lannister|Tyrion]]: by setting Tyrion loose, Jaime caused their father’s death, if by mistake. Tyrion, Cersei says, at least killed their father on purpose. Then Cersei goes on to Tywin’s wake.',
+      },
+    ),
+    onScreen(
+      [42, 242],
+      { it: 'Un dono da Dorne', en: 'A gift from Dorne' },
+      {
+        it: 'Nello studio del padre morto, [[cersei-lannister|Cersei]] mostra a Jaime un dono arrivato da Dorne: una vipera intagliata, con il pendente di [[myrcella-baratheon|Myrcella]] appeso alle zanne. Cersei lo considera una minaccia contro Myrcella, e Jaime non può darle torto. Cersei lo accusa di non essere mai stato un padre per i propri figli; Jaime risponde che, se lo fosse stato, i loro figli verrebbero lapidati per strada. Promette di sistemare le cose. A Castel Stokeworth trova [[bronn|Bronn]] con la promessa sposa e gli dice che Cersei ha dato la ragazza a un altro. Se Bronn lo aiuterà a riportare Myrcella da Dorne, Jaime gli procurerà una sposa migliore, con un castello migliore.',
+        en: 'In their late father’s office, [[cersei-lannister|Cersei]] shows Jaime a gift from Dorne: a carved viper, with [[myrcella-baratheon|Myrcella]]’s pendant hanging from its fangs. Cersei takes it as a threat against Myrcella, and Jaime cannot argue. She lashes out at him for never being a father to his children; Jaime answers that if he had been, their children would be stoned in the streets. He promises to fix it. At Castle Stokeworth he finds [[bronn|Bronn]] with his betrothed, and tells Bronn that Cersei has given the girl to another man. If Bronn helps him bring Myrcella back from Dorne, Jaime will find him a better bride, with a better castle.',
+      },
+    ),
+    onScreen(
+      [44, 239],
+      { it: 'L’Isola di Zaffiro', en: 'The Sapphire Isle' },
+      {
+        it: 'Jaime e [[bronn|Bronn]] navigano su una nave mercantile pentoshi. Jaime scambia Tarth per Estermont, e la correzione del capitano gli ricorda [[brienne-of-tarth|Brienne]]. Jaime ha pagato il capitano perché li lasci scendere a terra con una barca vicino a Lancia del Sole e ai Giardini dell’Acqua. Sottocoperta, quando Bronn insinua che Jaime voglia rimediare all’aver lasciato fuggire [[tyrion-lannister|Tyrion]], Jaime dà la colpa a [[varys|Varys]] e dice che taglierà Tyrion in due per aver ucciso [[tywin-lannister|Tywin]]. Il mattino dopo una pattuglia dorniana non crede alla loro storia. Nello scontro Jaime fatica a combattere con la sinistra, ma para la spada di una sentinella con la mano d’oro e la uccide.',
+        en: 'Jaime and [[bronn|Bronn]] sail on a Pentoshi merchant ship. Jaime mistakes Tarth for Estermont, and the captain’s correction reminds him of [[brienne-of-tarth|Brienne]]. Jaime has bribed the captain to let them take a boat ashore near Sunspear and the Water Gardens. Below decks, when Bronn suggests that Jaime wants to make up for letting [[tyrion-lannister|Tyrion]] escape, Jaime blames [[varys|Varys]], and says he will split Tyrion in two for killing [[tywin-lannister|Tywin]]. The next morning a Dornish patrol sees through their story. In the fight Jaime struggles with his left hand, but catches a sentry’s sword with his golden hand and kills the man.',
+      },
+    ),
+    onScreen(
+      [46, 247],
+      { it: 'Vesti dorniane', en: 'Dornish robes' },
+      {
+        it: 'Jaime e [[bronn|Bronn]] arrivano ai Giardini dell’Acqua con le vesti dei soldati che hanno ucciso. Trovano [[myrcella-baratheon|Myrcella]] che bacia [[trystane-martell|Trystane Martell]]. Jaime cerca di convincerla a venire con lui, ma Trystane, insospettito dalle macchie di sangue sulle loro vesti, mette mano alla spada, e Bronn lo stende, con orrore di Myrcella. Mentre Jaime la porta via, le Serpi delle Sabbie attaccano, e [[obara-sand|Obara]] allontana Jaime da Myrcella con la lancia. Poi [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] li circondano e li costringono a gettare le armi, e Jaime e Bronn vengono arrestati con [[ellaria-sand|Ellaria]] e le Serpi delle Sabbie.',
+        en: 'Jaime and [[bronn|Bronn]] reach the Water Gardens wearing the robes of the soldiers they killed. They find [[myrcella-baratheon|Myrcella]] kissing [[trystane-martell|Trystane Martell]]. Jaime tries to convince her to come with him, but Trystane, suspicious of the bloodstains on their robes, reaches for his sword, and Bronn knocks him down, to Myrcella’s horror. As Jaime leads her away, the Sand Snakes attack, and [[obara-sand|Obara]] drives Jaime from Myrcella with her spear. Then [[areo-hotah|Areo Hotah]] and [[doran-martell|Prince Doran]]’s guards surround them and make them drop their weapons, and Jaime and Bronn are taken into custody with [[ellaria-sand|Ellaria]] and the Sand Snakes.',
+      },
+    ),
+    onScreen(
+      [47, 266],
+      { it: 'Una missione diplomatica', en: 'A diplomatic mission' },
+      {
+        it: 'Jaime è confinato in un alloggio dei Giardini dell’Acqua. Poiché Jaime teme per la sicurezza di [[myrcella-baratheon|Myrcella]], il principe [[doran-martell|Doran]] gliela fa portare da [[areo-hotah|Areo Hotah]]. Myrcella diffida della missione diplomatica che, secondo Jaime, lo ha portato a riprenderla per Approdo del Re, e Jaime le risponde soltanto che ci sono di mezzo questioni complicate. Myrcella rifiuta senza esitare di tornare con lui: vuole sposare [[trystane-martell|Trystane]].',
+        en: 'Jaime is confined to quarters in the Water Gardens. Because Jaime fears for [[myrcella-baratheon|Myrcella]]’s safety, [[doran-martell|Prince Doran]] has [[areo-hotah|Areo Hotah]] bring her to him. Myrcella is suspicious of the diplomatic mission that, Jaime says, has brought him to take her back to King’s Landing, and Jaime only answers that complicated matters are involved. Myrcella flatly refuses to go back with him: she means to marry [[trystane-martell|Trystane]].',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'Ricevuto dal principe', en: 'Received by the prince' },
+      {
+        it: '[[areo-hotah|Areo Hotah]] scorta Jaime dal principe [[doran-martell|Doran]], che lo riceve con [[ellaria-sand|Ellaria]], il figlio di Doran, [[trystane-martell|Trystane]], e [[myrcella-baratheon|Myrcella]]. Jaime racconta della minaccia mandata ad Approdo del Re, il pendente di Myrcella nella bocca di una vipera, e Doran fulmina Ellaria con lo sguardo. Doran non farà decapitare Jaime, perché non vuole la guerra, e brinda a re [[tommen-baratheon|Tommen]]. Myrcella tornerà a casa con Trystane, che prenderà il seggio di [[oberyn-martell|Oberyn]] nel concilio ristretto. Jaime chiede di [[bronn|Bronn]], che viene portato fuori dalle celle ed è libero a una condizione: Areo colpisce Bronn in faccia per aver colpito Trystane. Più tardi Ellaria trova Jaime che scrive con la sinistra e gli dice di sapere che Myrcella, la figlia di Jaime, non ha avuto parte nella morte di Oberyn.',
+        en: '[[areo-hotah|Areo Hotah]] escorts Jaime to [[doran-martell|Prince Doran]], who receives him with [[ellaria-sand|Ellaria]], Doran’s son [[trystane-martell|Trystane]] and [[myrcella-baratheon|Myrcella]]. Jaime tells of the threat sent to King’s Landing, Myrcella’s pendant in a viper’s mouth, and Doran glares at Ellaria. Doran will not behead Jaime, because he wants no war, and he toasts King [[tommen-baratheon|Tommen]]. Myrcella will go home with Trystane, who will take [[oberyn-martell|Oberyn]]’s seat on the small council. Jaime asks after [[bronn|Bronn]], who is brought from the cells and goes free on one condition: Areo strikes Bronn in the face for hitting Trystane. Later Ellaria finds Jaime writing with his left hand, and tells him she knows that Myrcella, Jaime’s daughter, had no part in Oberyn’s death.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'In mare', en: 'Out to sea' },
+      {
+        it: 'A un molo di Dorne, Jaime, [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] e [[trystane-martell|Trystane]] salutano i Martell per salpare verso Approdo del Re; [[ellaria-sand|Ellaria]] bacia Myrcella sulle labbra. A bordo, Jaime parla con Myrcella di [[cersei-lannister|Cersei]] e comincia, impacciato, a dirle che nessuno sceglie chi amare. Myrcella risponde che sa che Jaime è suo padre, e che ne è felice. I due si abbracciano. Poi il sorriso di Myrcella svanisce, le esce sangue dal naso e Myrcella si accascia e muore tra le braccia di Jaime.',
+        en: 'At a dock in Dorne, Jaime, [[bronn|Bronn]], [[myrcella-baratheon|Myrcella]] and [[trystane-martell|Trystane]] take their leave of the Martells to sail for King’s Landing; [[ellaria-sand|Ellaria]] kisses Myrcella on the lips. On board, Jaime talks with Myrcella about [[cersei-lannister|Cersei]] and begins, awkwardly, to tell her that no one chooses whom they love. Myrcella answers that she knows Jaime is her father, and that she is glad of it. They embrace. Then Myrcella’s smile fades, her nose starts to bleed, and she collapses and dies in Jaime’s arms.',
+      },
+    ),
   ],
   'tywin-lannister': [
     onScreen(
@@ -5606,6 +5665,48 @@ export const season1Chronicles = {
       {
         it: 'Myrcella lascia Approdo del Re per Dorne, dove sarà pupilla del principe Doran e in seguito sposerà suo figlio Trystane. [[tyrion-lannister|Tyrion]] manda con lei [[arys-oakheart|ser Arys Oakheart]] della Guardia reale come scudo giurato. Salpa con una piccola flotta per Braavos, da dove navi braavosiane la porteranno a destinazione. Il principe Doran ha promesso di schierare i suoi vessilli sui passi di montagna quando lei sarà al sicuro a Lancia del Sole.',
         en: 'Myrcella leaves King’s Landing for Dorne, where she is to be a ward of Prince Doran and later marry his son Trystane. [[tyrion-lannister|Tyrion]] sends [[arys-oakheart|Ser Arys Oakheart]] of the Kingsguard with her as her sworn shield. She sails with a small fleet to Braavos, from where Braavosi ships will take her the rest of the way. Prince Doran has promised to move his banners into the high passes once she is safe at Sunspear.',
+      },
+    ),
+    // Dorne, the fifth stage (#1867). The show and the books tell her
+    // year in Dorne differently, so each story is one medium's.
+    onScreen(
+      [46, 247],
+      { it: 'Un bacio nei giardini', en: 'A kiss in the gardens' },
+      {
+        it: 'Myrcella passeggia per i Giardini dell’Acqua con il promesso sposo, [[trystane-martell|Trystane Martell]], e i due si baciano. Due uomini in vesti dorniane macchiate di sangue li sorprendono: [[jaime-lannister|Jaime Lannister]] e [[bronn|Bronn]]. Jaime cerca di convincere Myrcella a venire con lui. Quando Trystane mette mano alla spada, Bronn lo stende, e Myrcella ne è inorridita. Mentre Jaime la porta via, le Serpi delle Sabbie attaccano, e una di loro cerca di prendere Myrcella prigioniera, ma [[areo-hotah|Areo Hotah]] e le guardie del principe [[doran-martell|Doran]] li circondano e li arrestano tutti.',
+        en: 'Myrcella strolls through the Water Gardens with her betrothed, [[trystane-martell|Trystane Martell]], and they kiss. Two men in bloodstained Dornish robes come upon them: [[jaime-lannister|Jaime Lannister]] and [[bronn|Bronn]]. Jaime tries to convince Myrcella to come with him. When Trystane reaches for his sword, Bronn knocks him down, to Myrcella’s horror. As Jaime leads her away, the Sand Snakes attack, and one of them tries to take Myrcella prisoner, but [[areo-hotah|Areo Hotah]] and [[doran-martell|Prince Doran]]’s guards surround them and take them all into custody.',
+      },
+    ),
+    onScreen(
+      [47, 266],
+      { it: 'Restare a Dorne', en: 'Staying in Dorne' },
+      {
+        it: 'Per ordine del principe [[doran-martell|Doran]], [[areo-hotah|Areo Hotah]] porta Myrcella nell’alloggio dove è confinato [[jaime-lannister|Jaime]], perché Jaime teme per la sicurezza di Myrcella. Myrcella diffida della missione diplomatica che, secondo Jaime, lo ha portato a riprenderla per Approdo del Re, e Jaime risponde soltanto che ci sono di mezzo questioni complicate. Myrcella rifiuta senza esitare di tornare con lui: vuole sposare [[trystane-martell|Trystane]].',
+        en: 'On [[doran-martell|Prince Doran]]’s orders, [[areo-hotah|Areo Hotah]] brings Myrcella to the quarters where [[jaime-lannister|Jaime]] is confined, since Jaime fears for her safety. Myrcella is suspicious of the diplomatic mission that, Jaime says, has brought him to take her back to King’s Landing, and Jaime only answers that complicated matters are involved. Myrcella flatly refuses to go back with him: she means to marry [[trystane-martell|Trystane]].',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'Il ritorno a casa', en: 'Going home' },
+      {
+        it: 'Myrcella, che ora porta un abito dorniano, siede stretta a [[trystane-martell|Trystane]] quando il principe [[doran-martell|Doran]] riceve [[jaime-lannister|Jaime]]. Myrcella dice a Jaime che il clima caldo di Dorne le fa bene. Quando Jaime parla del pendente di Myrcella arrivato ad Approdo del Re nella bocca di una vipera, Myrcella, confusa, spiega che le era stato semplicemente rubato dalla stanza. Doran dice di non poter disobbedire al suo re, il fratello di Myrcella, [[tommen-baratheon|Tommen]]: Myrcella tornerà ad Approdo del Re. Myrcella ci resta male, finché Doran non aggiunge che Trystane partirà con lei per prendere un seggio nel concilio ristretto; allora è felicissima.',
+        en: 'Myrcella, now in a Dornish dress, sits close to [[trystane-martell|Trystane]] when [[doran-martell|Prince Doran]] receives [[jaime-lannister|Jaime]]. She tells Jaime that the warm climate of Dorne agrees with her. When Jaime speaks of her pendant sent to King’s Landing in a viper’s mouth, Myrcella, confused, says it was simply stolen from her room. Doran says that he cannot disobey his king, Myrcella’s brother [[tommen-baratheon|Tommen]]: Myrcella will return to King’s Landing. She is upset, until Doran adds that Trystane will go with her to take a seat on the small council; then she is overjoyed.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Lasciare Dorne', en: 'Leaving Dorne' },
+      {
+        it: 'Myrcella lascia Dorne per Approdo del Re con [[jaime-lannister|Jaime]], [[bronn|Bronn]] e [[trystane-martell|Trystane]]. Al molo, mentre salutano i Martell, [[ellaria-sand|Ellaria]] la bacia sulle labbra. Sulla nave Jaime comincia, impacciato, a parlarle della madre, [[cersei-lannister|Cersei]], e del fatto che nessuno sceglie chi amare. Myrcella gli dice che sa che Jaime è il suo vero padre, e che ne è felice, e i due si abbracciano. Poi le esce sangue dal naso, e Myrcella si accascia e muore tra le braccia di Jaime.',
+        en: 'Myrcella leaves Dorne for King’s Landing with [[jaime-lannister|Jaime]], [[bronn|Bronn]] and [[trystane-martell|Trystane]]. At the dock, as they say goodbye to the Martells, [[ellaria-sand|Ellaria]] kisses her on the lips. On the ship, Jaime awkwardly starts to talk to Myrcella about her mother, [[cersei-lannister|Cersei]], and about how no one chooses whom they love. Myrcella tells Jaime that she knows he is her real father, and that she is glad of it, and they embrace. Then her nose starts to bleed, and Myrcella collapses and dies in Jaime’s arms.',
+      },
+    ),
+    inBooks(
+      [46, 247],
+      { it: 'Vostra Grazia', en: 'Your Grace' },
+      {
+        it: '[[arys-oakheart|Ser Arys Oakheart]] porta Myrcella a un pozzo nascosto a Shandystone, dove la principessa [[arianne-martell|Arianne]] le presenta i suoi compagni. Quando conosce [[gerold-dayne|Gerold Dayne]], Myrcella ricorda il grande cavaliere Arthur Dayne, cosa che sembra irritare Gerold. Di notte partono verso il Sangue Verde. Arys non ha detto niente a Myrcella, e tutti la chiamano Vostra Grazia. Arianne le spiega che vogliono incoronarla regina, perché il fratello di Myrcella, [[tommen-baratheon|Tommen]], è nelle mani di cattivi consiglieri. Durante il viaggio, Myrcella chiede a Garin perché la sua gente si chiami orfani. Al fiume li aspettano i balestrieri di [[areo-hotah|Areo Hotah]]. Arys cade, e Myrcella resta carponi, con il sangue che le cola lungo le braccia.',
+        en: '[[arys-oakheart|Ser Arys Oakheart]] brings Myrcella to a hidden well at Shandystone, where [[arianne-martell|Princess Arianne]] introduces her to Arianne’s companions. Meeting [[gerold-dayne|Gerold Dayne]], Myrcella recalls the great knight Arthur Dayne, which seems to upset Gerold. They set off at night for the Greenblood. Arys has told Myrcella nothing, and everyone calls her Your Grace. Arianne explains that they mean to crown her queen, because Myrcella’s brother [[tommen-baratheon|Tommen]] is in the hands of evil councillors. On the way, Myrcella asks Garin why his people are called orphans. At the river, [[areo-hotah|Areo Hotah]]’s crossbowmen are waiting. Arys falls, and Myrcella is left on her hands and knees, blood streaming down her arms.',
       },
     ),
   ],
@@ -7346,6 +7447,33 @@ export const season1Chronicles = {
         en: 'King [[joffrey-baratheon|Joffrey]] takes [[sansa-stark|Sansa Stark]] to see the heads of traitors on the walls, her father’s among them. Meryn is with them. When Sansa says that her brother may one day bring her Joffrey’s head, the king orders Meryn to strike her, and Meryn obeys. [[sandor-clegane|Sandor Clegane]] wipes the blood from her face.',
       },
     ),
+    // Braavos, the fifth stage (#1868), the show's alone: in A Feast for
+    // Crows Meryn stays at court with no scene of his own. Both stories sit
+    // at 344, A Dance with Dragons' epilogue, as his Braavos steps do (#852).
+    onScreen(
+      [44, 344],
+      { it: 'Verso Braavos', en: 'Bound for Braavos' },
+      {
+        it: 'Durante una riunione del Concilio ristretto, [[mace-tyrell|Mace Tyrell]], maestro del conio, riferisce che la Banca di Ferro di Braavos chiede la restituzione di una parte dei debiti della corona, e la corona può pagarne solo metà. [[cersei-lannister|Cersei]] non vuole che i Tyrell anticipino il denaro, e manda Mace in persona a Braavos per ottenere più tempo. Ser Meryn della Guardia reale andrà con Mace come scorta.',
+        en: 'At a meeting of the small council, [[mace-tyrell|Mace Tyrell]], the master of coin, reports that the Iron Bank of Braavos is calling in part of the crown’s debts, and the crown can pay only half. [[cersei-lannister|Cersei]] will not let the Tyrells front the money, and sends Mace himself to Braavos to ask for more time. Ser Meryn of the Kingsguard will go with Mace as his escort.',
+      },
+    ),
+    onScreen(
+      [49, 344],
+      { it: 'La scorta di Mace', en: 'Mace’s escort' },
+      {
+        it: 'A Braavos Meryn, al comando delle guardie di Mace, scende dalla barca con Mace. Quella notte Meryn e alcune guardie dei Lannister lasciano Mace e vanno in un bordello. Mentre [[arya-stark|Arya]] lo spia da dietro una persiana, Meryn la intravede, ma non ci fa caso. La tenutaria mostra a Meryn una ragazza dopo l’altra, anche la migliore e la più costosa, e Meryn le rifiuta tutte perché troppo vecchie, finché la tenutaria non capisce e gli porta una ragazzina molto giovane. Meryn la accetta, e ne vuole un’altra per il giorno dopo.',
+        en: 'In Braavos Meryn, in command of Mace’s guards, steps off the boat with Mace. That night Meryn and a few Lannister guards leave Mace and go to a brothel. While [[arya-stark|Arya]] spies on him from behind a shutter, Meryn catches a brief look at her, but thinks nothing of it. The madam shows Meryn girl after girl, even her best and most expensive, and Meryn turns each away as too old, until the madam understands and brings him a very young girl. Meryn takes the girl, and wants another one the next day.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Tre ragazzine', en: 'Three young girls' },
+      {
+        it: 'Nel bordello di Braavos Meryn esamina tre ragazzine e le frusta. Due gridano, e Meryn le manda via. La terza non emette un suono, e Meryn le dà un pugno. È [[arya-stark|Arya]], con il volto di una bambina malata morta al tempio. Arya si toglie quel volto, pugnala Meryn agli occhi e al petto più e più volte e lo imbavaglia perché non gridi. Poi Arya gli rivela il proprio nome, gli rinfaccia la morte di [[syrio-forel|Syrio Forel]], lo chiama nessuno e gli taglia la gola.',
+        en: 'In the Braavos brothel, Meryn looks over three young girls and whips them. Two cry out, and Meryn sends them away. The third makes no sound, and Meryn punches her. She is [[arya-stark|Arya]], wearing the face of a sick girl who died at the temple. Arya takes off that face, stabs Meryn in the eyes and the chest again and again, and gags him to stop his cries. Then Arya tells Meryn who she is, reminds him that he killed [[syrio-forel|Syrio Forel]], calls him no one and cuts his throat.',
+      },
+    ),
   ],
   // Book only in stage 1: the show names him at episode 19.
   'boros-blount': [
@@ -7384,6 +7512,23 @@ export const season1Chronicles = {
       {
         it: 'Ser Arys Oakheart è un cavaliere della Guardia reale. Ha partecipato con i suoi confratelli giurati al torneo per il nuovo Primo Cavaliere ed è rimasto al fianco di [[robert-baratheon|re Robert]] quando [[gregor-clegane|Gregor]] e [[sandor-clegane|Sandor Clegane]] si sono affrontati nella lizza. Ora che Robert è morto, serve re [[joffrey-baratheon|Joffrey]]. È nella sala del trono quando [[barristan-selmy|Barristan Selmy]] viene allontanato dalla Guardia reale e al suo posto viene nominato Lord Comandante [[jaime-lannister|Jaime Lannister]].',
         en: 'Ser Arys Oakheart is a knight of the Kingsguard. He rode with his sworn brothers in the tourney for the new Hand, and stood by [[robert-baratheon|King Robert]] when [[gregor-clegane|Gregor]] and [[sandor-clegane|Sandor Clegane]] fought in the lists. Now that Robert is dead, he serves King [[joffrey-baratheon|Joffrey]]. He is in the throne room when [[barristan-selmy|Barristan Selmy]] is dismissed from the Kingsguard and [[jaime-lannister|Jaime Lannister]] is named Lord Commander in his place.',
+      },
+    ),
+    // Dorne, the fifth stage (#1867), books only.
+    inBooks(
+      [42, 239],
+      { it: 'Due principesse', en: 'Two princesses' },
+      {
+        it: 'Ser Arys Oakheart, scudo giurato della principessa [[myrcella-baratheon|Myrcella]] a Dorne, attraversa di notte Lancia del Sole per incontrare la principessa [[arianne-martell|Arianne]]. Il principe Doran gli ha detto che Myrcella sarà più al sicuro ai Giardini dell’Acqua, e gli ha chiesto di non scrivere ad Approdo del Re dello spostamento. Arys vuole dire ad Arianne che la loro storia deve finire, ma i due giacciono di nuovo insieme. Poi Arianne risponde ai sensi di colpa di Arys: Myrcella sarebbe una regina migliore di [[tommen-baratheon|Tommen]], e a Dorne regna il primogenito. Dice che i Giardini dell’Acqua servono a tenere Myrcella lontana da chi vorrebbe incoronarla, e che il fratello di Arianne, Quentyn, potrebbe togliere ad Arianne ciò che le spetta. Arys giura di difendere il diritto di Myrcella al trono, e di proteggere quello di Arianne.',
+        en: 'Ser Arys Oakheart, Princess [[myrcella-baratheon|Myrcella]]’s sworn shield in Dorne, slips through Sunspear at night to meet Princess [[arianne-martell|Arianne]]. Prince Doran has told him that Myrcella will be safer at the Water Gardens, and asked him not to write to King’s Landing about the move. Arys means to tell Arianne that their affair must end, but they lie together again. Afterwards Arianne answers his guilt: Myrcella would rule better than [[tommen-baratheon|Tommen]], and in Dorne the eldest child rules. She says the Water Gardens are meant to keep Myrcella from those who would crown her, and that her brother Quentyn may be meant to take Arianne’s birthright. Arys swears to defend Myrcella’s right to rule, and to protect Arianne’s.',
+      },
+    ),
+    inBooks(
+      [46, 247],
+      { it: 'La carica', en: 'The charge' },
+      {
+        it: 'Ser Arys Oakheart porta la principessa [[myrcella-baratheon|Myrcella]] a un pozzo nascosto a Shandystone, dove la principessa [[arianne-martell|Arianne]] aspetta con i suoi compagni. Myrcella non sa niente. Arys diffida di [[gerold-dayne|Gerold Dayne]], e prende Arianne in disparte per dirle che lord [[tywin-lannister|Tywin]] è morto. Di notte cavalcano verso il Sangue Verde, dove li aspetta una chiatta, ma dalla cabina esce [[areo-hotah|Areo Hotah]] con una dozzina di balestrieri. Arys carica la barca per proteggere le sue due principesse. Colpito da diversi dardi, raggiunge il ponte, e cade sotto l’ascia di Areo.',
+        en: 'Ser Arys Oakheart brings Princess [[myrcella-baratheon|Myrcella]] to a hidden well at Shandystone, where [[arianne-martell|Princess Arianne]] waits with her companions. Myrcella has been told nothing. Arys is wary of [[gerold-dayne|Gerold Dayne]], and draws Arianne aside to tell her that Lord [[tywin-lannister|Tywin]] is dead. They ride at night for the Greenblood, where a barge is waiting, but [[areo-hotah|Areo Hotah]] steps from its cabin with a dozen crossbowmen. Arys charges the boat to protect his two princesses. Struck by several bolts, he reaches the deck, and falls to Areo’s longaxe.',
       },
     ),
   ],
@@ -8548,6 +8693,48 @@ export const season1Chronicles = {
         en: 'From his tower cell, [[tyrion-lannister|Tyrion]] sends for Bronn, hoping he will be his champion if it comes to a trial by combat against [[gregor-clegane|Gregor Clegane]]. Bronn is a changed man. He is soon to marry [[lollys-stokeworth|Lollys Stokeworth]], and the queen is paying him well. Bronn will not stand for Tyrion against the Mountain, and he leaves the dwarf to fend for himself.',
       },
     ),
+    // Dorne, the fifth stage (#1867): the show's trip; the books only
+    // mention Bronn in A Feast for Crows.
+    onScreen(
+      [42, 242],
+      { it: 'Un castello migliore', en: 'A better castle' },
+      {
+        it: 'A Castel Stokeworth Bronn passa il tempo con la promessa sposa, che gli ricorda che il castello andrà alla sorella maggiore quando la loro madre morirà; Bronn risponde con ironia che le persone cattive di solito ricevono quello che si meritano. [[jaime-lannister|Jaime]] li trova e dice a Bronn che [[cersei-lannister|Cersei]] ha mancato alla parola data e ha promesso la ragazza a ser Wyllis Bracken. Bronn è furioso, finché Jaime non gli fa un’offerta: se Bronn lo aiuterà a riportare la principessa [[myrcella-baratheon|Myrcella]] da Dorne, avrà una ragazza migliore, con diritti su un castello migliore.',
+        en: 'At Castle Stokeworth, Bronn spends time with his betrothed, who reminds him that her elder sister will get the castle when their mother dies; Bronn answers wryly that mean people usually get what is coming to them. [[jaime-lannister|Jaime]] finds them, and tells Bronn that [[cersei-lannister|Cersei]] has broken her word and promised the girl to Ser Wyllis Bracken instead. Bronn is furious, until Jaime makes an offer: if Bronn helps him bring Princess [[myrcella-baratheon|Myrcella]] back from Dorne, Bronn will get a better girl, with rights to a better castle.',
+      },
+    ),
+    onScreen(
+      [44, 239],
+      { it: 'Sbarco a Dorne', en: 'Ashore in Dorne' },
+      {
+        it: 'Bronn e [[jaime-lannister|Jaime]] navigano verso sud su una nave mercantile pentoshi. Sottocoperta Bronn ipotizza che Jaime voglia salvare [[myrcella-baratheon|Myrcella]] di persona perché ha lasciato fuggire [[tyrion-lannister|Tyrion]]. Bronn porta entrambi a terra a remi vicino a Lancia del Sole, perché Jaime non può remare con una mano sola, e la mattina arrostisce un serpente per colazione. Teme che il capitano parli. Una pattuglia dorniana trova le loro tracce e chiede le loro armi; Bronn pianta la spada nella sabbia, poi lancia il pugnale nella gola del capo, e i due combattono. Bronn uccide un cavallo perché Jaime possa battersi a piedi. Morta la pattuglia, Bronn trascina via i corpi per seppellirli, visto che Jaime non può scavare.',
+        en: 'Bronn and [[jaime-lannister|Jaime]] sail south on a Pentoshi merchant ship. Below decks, Bronn guesses that Jaime wants to save [[myrcella-baratheon|Myrcella]] himself because he let [[tyrion-lannister|Tyrion]] escape. Bronn rows them both ashore near Sunspear, since Jaime cannot row with one hand, and in the morning roasts a snake for breakfast. He worries that the captain will talk. A Dornish patrol finds their tracks and demands their weapons; Bronn plants his sword in the sand, then throws his dagger into the leader’s throat, and the two of them fight. Bronn kills a horse so that Jaime can fight on foot. With the patrol dead, Bronn drags off the bodies to bury them, since Jaime cannot dig.',
+      },
+    ),
+    onScreen(
+      [46, 247],
+      { it: 'Travestiti da dorniani', en: 'Dressed as Dornishmen' },
+      {
+        it: 'Bronn e [[jaime-lannister|Jaime]] si avvicinano ai Giardini dell’Acqua con le vesti dei soldati dorniani che hanno ucciso. Bronn chiede che cosa farà Jaime una volta dentro, e Jaime risponde che gli piace improvvisare. Trovano [[myrcella-baratheon|Myrcella]] che bacia [[trystane-martell|Trystane Martell]]; quando Trystane, insospettito dalle macchie di sangue, cerca di sguainare la spada, Bronn lo stende. Le Serpi delle Sabbie attaccano, e Bronn ne affronta due contemporaneamente. Poi [[areo-hotah|Areo Hotah]] e le guardie del principe li circondano tutti e li costringono a gettare le armi. Bronn e Jaime vengono arrestati, insieme a [[ellaria-sand|Ellaria]] e alle Serpi delle Sabbie.',
+        en: 'Bronn and [[jaime-lannister|Jaime]] approach the Water Gardens in the robes of the Dornish soldiers they killed. Bronn asks what Jaime will do once inside, and Jaime says he likes to improvise. They come upon [[myrcella-baratheon|Myrcella]] kissing [[trystane-martell|Trystane Martell]]; when Trystane, suspicious of the bloodstains, tries to draw his sword, Bronn knocks him down. The Sand Snakes attack, and Bronn fights two of them at once. Then [[areo-hotah|Areo Hotah]] and the prince’s guards surround them all and force them to drop their weapons. Bronn and Jaime are taken into custody, with [[ellaria-sand|Ellaria]] and the Sand Snakes.',
+      },
+    ),
+    onScreen(
+      [47, 266],
+      { it: 'Una canzone nelle celle', en: 'A song in the cells' },
+      {
+        it: 'Nella sua cella Bronn canta La moglie del dorniano, mentre dalla cella accanto lo ascoltano tre delle Serpi delle Sabbie, tra cui [[obara-sand|Obara]]. Si scambiano frecciate, e la più giovane delle tre gli chiede del taglio che gli ha fatto al braccio nello scontro; Bronn lo chiama una cicatrice nuova. Lei comincia a spogliarsi, e Bronn cambia idea sulla sua bellezza, finché il naso non gli sanguina e la vista gli si annebbia. I pugnali della ragazza erano intinti in un veleno lento, spiega lei, e il cuore di Bronn, battendo più forte, lo ha affrettato. Gli lancia l’antidoto che porta alla collana solo quando Bronn ammette che lei è la donna più bella del mondo.',
+        en: 'In his cell, Bronn sings The Dornishman’s Wife, while three of the Sand Snakes listen from the next cell, [[obara-sand|Obara]] among them. They trade barbs, and the youngest of the three asks about the cut she gave his arm in the fight; Bronn calls it a new scar. She begins to undress, and Bronn changes his mind about her beauty, until his nose bleeds and his vision blurs. Her daggers were coated with a slow poison, she explains, and his racing heart has hastened it. She tosses him the antidote from her necklace only once Bronn agrees that she is the most beautiful woman in the world.',
+      },
+    ),
+    onScreen(
+      [49, 310],
+      { it: 'La condizione', en: 'One condition' },
+      {
+        it: 'Le guardie vengono a liberare Bronn dalle celle, mentre due delle Serpi delle Sabbie si allenano a combattere e [[obara-sand|Obara]] cerca di dormire; la più giovane lo deride mentre se ne va. [[areo-hotah|Areo Hotah]] lo porta nel salotto dove lo aspettano il principe [[doran-martell|Doran]], [[jaime-lannister|Jaime]] e gli altri. Bronn chiede scusa a [[trystane-martell|Trystane]] per averlo colpito. Jaime gli dice che i Martell lo lasceranno partire con Jaime a una condizione, e Areo la mette in pratica senza dire una parola: una gomitata in faccia a Bronn, così forte da mandarlo a terra, per ripagarlo del colpo dato a Trystane.',
+        en: 'The guards come to free Bronn from the cells, while two of the Sand Snakes spar and [[obara-sand|Obara]] tries to sleep; the youngest mocks him as he leaves. [[areo-hotah|Areo Hotah]] leads him to the solar where [[doran-martell|Prince Doran]], [[jaime-lannister|Jaime]] and the others are waiting. Bronn apologizes to [[trystane-martell|Trystane]] for hitting him. Jaime tells Bronn that the Martells will let him go with Jaime on one condition, and Areo delivers it without a word: an elbow to Bronn’s face, hard enough to knock him to the floor, as payback for striking Trystane.',
+      },
+    ),
   ],
   'shae': [
     onScreen(
@@ -9057,6 +9244,59 @@ export const season1Chronicles = {
       {
         it: 'Dopo la fuga, Jaqen aspetta [[arya-stark|Arya]], [[gendry|Gendry]] e [[hot-pie|Frittella]] su una rupe sopra la loro strada. Si offre di portare Arya a Braavos, ad addestrarsi con gli Uomini senza volto, ma lei vuole ritrovare la sua famiglia. Jaqen le dà una moneta di ferro: se mai avrà bisogno di trovarlo, dovrà mostrarla a un uomo di Braavos e dire “valar morghulis”. Dice che Jaqen è morto, si volta e si gira di nuovo con il volto di un altro uomo. “Addio, Arya Stark”, dice, e se ne va.',
         en: 'After her escape, Jaqen waits for [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]] on a cliff above their road. He offers to take Arya to Braavos to train with the Faceless Men, but she wants to find her family. He gives her an iron coin: if she ever needs to find him, she must show it to any man from Braavos and say “valar morghulis”. He says that Jaqen is dead, turns away, and turns back with another man’s face. “Farewell, Arya Stark”, he says, and leaves.',
+      },
+    ),
+    // Braavos, the fifth stage (#1868), the show's alone: the books' priest
+    // at the temple says he does not know Jaqen's name, and no Feast chapter
+    // shows Jaqen. Each story sits at the chapter its episode adapts for
+    // Arya, as his steps and relationships (#1860) do: 232 for 42, 248 for
+    // 43, 260 for 46, 48 and 50, and 336 for 49.
+    onScreen(
+      [42, 232],
+      { it: 'La porta del tempio', en: 'The temple door' },
+      {
+        it: 'Alla Casa del Bianco e del Nero di Braavos un vecchio respinge [[arya-stark|Arya]], anche se lei gli mostra la moneta di Jaqen e chiede di Jaqen. Arya aspetta fuori per giorni, poi getta la moneta in acqua e se ne va. Quando alcuni giovani teppisti la minacciano per strada, scappano all’arrivo del vecchio. Arya segue il vecchio fino al tempio, dove lui le restituisce la moneta, si toglie il volto e mostra quello di Jaqen. Dice di non essere Jaqen H’ghar, ma nessuno, e che è questo che Arya deve diventare. Poi la fa entrare.',
+        en: 'At the House of Black and White in Braavos, an old man turns [[arya-stark|Arya]] away, though she shows him Jaqen’s coin and asks for Jaqen. Arya waits outside for days, then throws the coin into the water and leaves. When young thugs threaten her in the streets, they scatter as the old man appears. Arya follows the old man back to the temple, where he gives back her coin, peels off his face and shows Jaqen’s. He says he is not Jaqen H’ghar but no one, and that this is what Arya must become. Then he lets her in.',
+      },
+    ),
+    onScreen(
+      [43, 248],
+      { it: 'Vestiti, argento e una spada', en: 'Clothes, silver and a sword' },
+      {
+        it: 'Al tempio Jaqen aiuta uno sconosciuto a bere dalla fonte, e non dà retta ad [[arya-stark|Arya]] quando lei dice di voler imparare. Una ragazza del tempio colpisce Arya ogni volta che Arya dice di essere nessuno, e Jaqen interviene, perché la ragazza è andata troppo oltre. Ma Jaqen fa notare che Arya non può essere nessuno: indossa i vestiti di Arya Stark, tiene l’argento rubato da Arya Stark ed era pronta a colpire con la spada di Arya Stark. Arya getta in acqua i vestiti e l’argento, e nasconde Ago. Poi Jaqen la lascia entrare in una stanza più interna, ad aiutare a lavare i morti.',
+        en: 'At the temple Jaqen helps a stranger drink from the well, and brushes [[arya-stark|Arya]] off when she says she wants to learn. When a girl of the temple strikes Arya each time Arya says she is no one, Jaqen steps in, because the girl has gone too far. But Jaqen points out that Arya cannot be no one: she wears Arya Stark’s clothes, keeps Arya Stark’s stolen silver and was ready to strike with Arya Stark’s sword. Arya throws the clothes and the silver into the water, and hides Needle. Then Jaqen lets her into an inner chamber, to help wash the dead.',
+      },
+    ),
+    onScreen(
+      [46, 260],
+      { it: 'La verga', en: 'The switch' },
+      {
+        it: 'Di notte Jaqen chiede ad [[arya-stark|Arya]] chi sia. Arya racconta come è arrivata al tempio, infilando nel racconto qualche bugia, e Jaqen la colpisce con una verga ogni volta che Arya mente, più e più volte quando dice di aver odiato il [[sandor-clegane|Mastino]]. Arya mente anche a sé stessa, le dice Jaqen. Più tardi Arya convince una bambina malata a bere l’acqua del tempio, e la bambina muore in pace. Arya ha dimostrato di saper mentire. Jaqen la porta nella Sala dei Volti, dove sono conservati i volti dei morti lavati nel tempio. Arya non è pronta a essere nessuno, dice Jaqen, ma è pronta a essere qualcun altro.',
+        en: 'At night Jaqen asks [[arya-stark|Arya]] who she is. She tells him how she came to the temple, slipping lies into the story, and Jaqen strikes her with a switch each time Arya lies, again and again when she says she hated [[sandor-clegane|the Hound]]. Arya is lying to herself as well, Jaqen tells her. Later Arya talks a sick girl into drinking the temple’s water, and the girl dies in peace. Arya has shown that she can lie. Jaqen takes her to the Hall of Faces, where the faces of the dead washed in the temple are kept. Arya is not ready to be no one, Jaqen says, but she is ready to be someone else.',
+      },
+    ),
+    onScreen(
+      [48, 260],
+      { it: 'L’uomo magro', en: 'The thin man' },
+      {
+        it: 'Nei panni di Lanna, una ragazza che vende molluschi, [[arya-stark|Arya]] dimostra a Jaqen di saper essere qualcun altro, con tutta una storia inventata. Jaqen la manda al porto, dove Arya vede un uomo magro rifiutarsi di assicurare la barca di un uomo. Jaqen le spiega che l’uomo magro assicura le navi, ma quando un capitano muore in mare, spesso l’uomo magro non paga la famiglia del capitano. Jaqen ordina ad Arya di uccidere l’uomo magro, e le dà una fiala di veleno da offrirgli in dono.',
+        en: 'As Lanna, a girl who sells shellfish, [[arya-stark|Arya]] shows Jaqen that she can be someone else, with a whole life story to match. Jaqen sends her to the harbour, where she watches a thin man refuse to insure a man’s boat. Jaqen explains that the thin man insures ships, but when a captain dies at sea, the thin man often does not pay the captain’s family. Jaqen tells Arya to kill the thin man, and gives her a vial of poison as a gift for the thin man.',
+      },
+    ),
+    onScreen(
+      [49, 336],
+      { it: 'Niente ostriche', en: 'No oysters today' },
+      {
+        it: 'Jaqen ha mandato [[arya-stark|Arya]] a uccidere l’uomo magro con delle ostriche avvelenate. Arya torna al tempio a mani vuote: ha seguito invece ser [[meryn-trant|Meryn Trant]], ma non lo dice. Quando Jaqen le chiede che cosa sia successo, Arya mente: oggi l’uomo magro non aveva fame, e non voleva ostriche. Arya promette di finire il lavoro il giorno dopo e se ne va. Jaqen sembra sospettare la bugia, ma non lo dà a vedere.',
+        en: 'Jaqen sent [[arya-stark|Arya]] to kill the thin man with poisoned oysters. Arya comes back to the temple empty-handed: she followed Ser [[meryn-trant|Meryn Trant]] instead, but does not say so. When Jaqen asks what happened, she lies: the thin man was not hungry today, and did not want her oysters. Arya promises to finish the job the next day and leaves. Jaqen seems to suspect the lie, but shows nothing.',
+      },
+    ),
+    onScreen(
+      [50, 260],
+      { it: 'Un debito da pagare', en: 'A debt to be paid' },
+      {
+        it: '[[arya-stark|Arya]] torna al tempio dal bordello e restituisce il volto che ha usato per uccidere ser [[meryn-trant|Meryn Trant]]. Jaqen e una ragazza del tempio la aspettano: la vita di Meryn non spettava ad Arya, e c’è un debito da pagare. La ragazza tiene ferma Arya mentre Jaqen tira fuori una fiala, ma è Jaqen a bere il veleno e a cadere a terra. Arya grida che Jaqen era suo amico. Poi sente la voce di Jaqen alle sue spalle: ora la ragazza ha il volto di Jaqen, e dice che l’uomo a terra era nessuno. Arya stacca dal corpo un volto dopo l’altro, finché non trova il proprio. Poi perde la vista.',
+        en: '[[arya-stark|Arya]] comes back to the temple from the brothel and returns the face she wore to kill Ser [[meryn-trant|Meryn Trant]]. Jaqen and a girl of the temple are waiting: Meryn’s life was not Arya’s to take, and a debt must be paid. The girl holds Arya while Jaqen takes out a vial, but it is Jaqen who drinks the poison and falls. Arya cries out that Jaqen was her friend. Then she hears Jaqen’s voice behind her: the girl now wears Jaqen’s face, and says that the man on the floor was no one. Arya peels face after face from the body until she finds her own. Then she loses her sight.',
       },
     ),
   ],
@@ -10530,6 +10770,86 @@ export const season1Chronicles = {
       {
         it: 'Il [[sandor-clegane|Mastino]] porta Arya alla Locanda all’Incrocio, dove bevono [[polliver|Polliver]], il [[tickler|Tickler]] e uno scudiero brufoloso. Il Tickler racconta le notizie: la morte di [[joffrey-baratheon|Joffrey]], l’arresto di [[tyrion-lannister|Tyrion]] e [[gregor-clegane|Gregor]] a Harrenhal. Quando il Mastino rifiuta di tornare dal fratello, il Tickler gli lancia un coltello. Il Mastino abbatte Polliver; Arya pugnala lo scudiero, poi pugnala il Tickler più e più volte, ripetendo le domande che il Tickler faceva ai prigionieri, e si riprende Ago. Il Mastino esce dallo scontro gravemente ferito: il giorno dopo cade di sella, febbricitante, e la incita a concedergli il dono della pietà. Arya lo lascia lì e va da sola fino a un porto, dove mostra al capitano di una nave per Braavos la moneta di [[jaqen-hghar|Jaqen]], dice “valar morghulis” e ottiene il passaggio.',
         en: '[[sandor-clegane|The Hound]] brings Arya to the inn at the crossroads, where [[polliver|Polliver]], the [[tickler|Tickler]] and a pimply squire are drinking. The Tickler tells the news: [[joffrey-baratheon|Joffrey]]’s death, [[tyrion-lannister|Tyrion]]’s arrest, [[gregor-clegane|Gregor]] at Harrenhal. When the Hound refuses to go back to his brother, the Tickler throws a knife at the Hound. The Hound cuts Polliver down; Arya stabs the squire, then stabs the Tickler over and over, asking the questions the Tickler asked his prisoners, and takes back Needle. The Hound comes out badly wounded: the next day he falls from his saddle in a fever and urges her to give him the gift of mercy. She leaves him and rides alone to a port, where she shows the captain of a ship bound for Braavos the coin [[jaqen-hghar|Jaqen]] gave her, says “valar morghulis”, and is given passage.',
+      },
+    ),
+    // Braavos, the fifth stage (#1868). The show and the books tell Arya's
+    // training in different scenes, so every story is one medium's. A show
+    // story sits at the chapter its episode adapts for Arya, as her
+    // relationships (#1860) do: 232 for 42, 248 for 43, 260 for 46, 48 and
+    // 50, and 336 (The Ugly Little Girl, A Dance with Dragons) for 49. A
+    // book story sits at the episode that adapts its chapter: 42 for Arya I
+    // (232), 43 for Arya II (248) and 50 for Cat of the Canals (260), where
+    // Brusco (49) is open. A book reader at 271 leaves her blind.
+    onScreen(
+      [42, 232],
+      { it: 'La porta chiusa', en: 'The closed door' },
+      {
+        it: 'Arya arriva a Braavos per nave e viene portata in barca alla Casa del Bianco e del Nero. Alla porta un vecchio la respinge, anche se Arya gli mostra la moneta di [[jaqen-hghar|Jaqen]] e chiede di Jaqen. Arya aspetta fuori per giorni, ripetendo i nomi delle persone che vuole uccidere, poi getta la moneta in acqua e se ne va per la città. Quando alcuni giovani teppisti minacciano di prenderle il cibo e Ago, scappano all’arrivo del vecchio. Arya segue il vecchio fino al tempio. Lì il vecchio le restituisce la moneta, si toglie il volto e mostra quello di Jaqen. Dice di non essere Jaqen H’ghar, ma nessuno, e che anche Arya deve diventare nessuno. Poi la fa entrare.',
+        en: 'Arya reaches Braavos by ship and is brought by boat to the House of Black and White. At the door an old man turns her away, though she shows him [[jaqen-hghar|Jaqen]]’s coin and asks for Jaqen. Arya waits outside for days, reciting the names of the people she means to kill, then throws the coin into the water and wanders off into the city. When some young thugs threaten to take her food and Needle, they scatter as the old man appears. Arya follows the old man back to the temple. There he gives back her coin, peels off his face and shows Jaqen’s. He says he is not Jaqen H’ghar but no one, and that Arya must become no one too. Then he lets her in.',
+      },
+    ),
+    onScreen(
+      [43, 248],
+      { it: 'Le cose di Arya Stark', en: 'Arya Stark’s things' },
+      {
+        it: 'Arya pulisce il tempio mentre [[jaqen-hghar|Jaqen]] aiuta uno sconosciuto a bere dalla fonte. Arya vuole imparare, ma Jaqen non le dà retta. Nella stanza di Arya una ragazza del tempio le chiede più e più volte chi sia, e la colpisce ogni volta che Arya risponde di essere nessuno. Jaqen interviene, ma fa notare ad Arya che indossa ancora i vestiti di Arya Stark, tiene l’argento rubato da Arya Stark ed era pronta a colpire con la spada di Arya Stark. Arya lega i vestiti a un sasso e li getta in acqua insieme all’argento. Non riesce a separarsi da Ago, e lo nasconde in un muro sul mare. Al tempio, Jaqen le permette di aiutare la ragazza a lavare i corpi dei morti.',
+        en: 'Arya cleans the temple while [[jaqen-hghar|Jaqen]] helps a stranger drink from its well. She wants to learn, but Jaqen brushes her off. In Arya’s room a girl of the temple asks her again and again who she is, and strikes her each time Arya answers that she is no one. Jaqen steps in, but points out that Arya still wears Arya Stark’s clothes, keeps Arya Stark’s stolen silver and was ready to strike with Arya Stark’s sword. Arya ties her clothes to a stone and throws them into the water with the silver. She cannot part with Needle, and hides it in a seawall. Back at the temple, Jaqen lets her help the girl wash the bodies of the dead.',
+      },
+    ),
+    onScreen(
+      [46, 260],
+      { it: 'Il gioco dei volti', en: 'The game of faces' },
+      {
+        it: 'Una ragazza del tempio tiene Arya lontana dalla porta da cui vengono portati via i morti lavati. Arya chiede di giocare al gioco dei volti. La ragazza racconta di essere stata quasi avvelenata dalla matrigna, poi chiede ad Arya se ci abbia creduto. Quella notte [[jaqen-hghar|Jaqen]] chiede ad Arya chi sia, e la colpisce con una verga ogni volta che Arya mente, soprattutto quando dice di aver odiato il [[sandor-clegane|Mastino]]. Poi un padre porta al tempio la figlia malata. Arya racconta alla bambina che un tempo l’acqua del tempio ha guarito anche Arya, e la bambina beve e muore in pace. Jaqen porta Arya nella Sala dei Volti. Arya non è pronta a essere nessuno, dice Jaqen, ma è pronta a essere qualcun altro.',
+        en: 'A girl of the temple keeps Arya from the door through which the washed dead are taken. Arya asks to play the game of faces. The girl says she was nearly poisoned by her stepmother, then asks whether Arya believed it. That night [[jaqen-hghar|Jaqen]] asks Arya who she is, and strikes her with a switch each time Arya lies, most of all when she says she hated [[sandor-clegane|the Hound]]. Then a father brings his sick daughter to the temple. Arya tells the sick girl that the temple’s water once healed Arya too, and the sick girl drinks and dies in peace. Jaqen takes Arya to the Hall of Faces. Arya is not ready to be no one, Jaqen says, but she is ready to be someone else.',
+      },
+    ),
+    onScreen(
+      [48, 260],
+      { it: 'Ostriche, vongole e cuori', en: 'Oysters, clams and cockles' },
+      {
+        it: 'Arya diventa Lanna, una ragazza che vende ostriche, vongole e cuori di mare, e dimostra a [[jaqen-hghar|Jaqen]] di saper essere qualcun altro, con tutta una storia inventata. Jaqen la manda al porto nei panni di Lanna. Lì Arya vede un uomo magro rifiutarsi di assicurare la barca di un uomo, che resta disperato. Jaqen le spiega che l’uomo magro assicura le navi, ma quando un capitano muore in mare, spesso l’uomo magro non paga la famiglia del capitano. Jaqen le ordina di uccidere l’uomo magro, e le dà una fiala di veleno da offrirgli in dono. Una ragazza del tempio dubita che Arya ci riesca.',
+        en: 'Arya becomes Lanna, a girl who sells oysters, clams and cockles, and shows [[jaqen-hghar|Jaqen]] that she can be someone else, with a whole life story to match. Jaqen sends her to the harbour as Lanna. There Arya watches a thin man refuse to insure a man’s boat, leaving that man in despair. Jaqen explains that the thin man insures ships, but when a captain dies at sea, the thin man often does not pay the captain’s family. Jaqen tells Arya to kill the thin man, and gives her a vial of poison as a gift for the thin man. A girl of the temple doubts that Arya will succeed.',
+      },
+    ),
+    onScreen(
+      [49, 336],
+      { it: 'Un nome della lista', en: 'A name on the list' },
+      {
+        it: 'Nei panni di Lanna, Arya spinge il suo carretto lungo i canali con le ostriche avvelenate per l’uomo magro. Proprio mentre lo raggiunge, vede scendere da una barca [[mace-tyrell|Mace Tyrell]], e con lui ser [[meryn-trant|Meryn Trant]] della Guardia reale, uno dei nomi che Arya ripete ogni giorno. Arya dimentica l’uomo magro e quella notte segue Meryn fino a un bordello. Alla porta [[brusco|Brusco]] vorrebbe mandarla via, ma una delle donne vuole le ostriche di Arya. Da dietro una persiana Arya guarda Meryn rifiutare una ragazza dopo l’altra perché troppo vecchie, finché la tenutaria non gli porta una ragazzina molto giovane. Al tempio Arya dice a [[jaqen-hghar|Jaqen]] che oggi l’uomo magro non voleva ostriche, e promette di finire il lavoro il giorno dopo.',
+        en: 'As Lanna, Arya pushes her cart along the canals with poisoned oysters for the thin man. Just as she reaches the thin man, she sees [[mace-tyrell|Mace Tyrell]] step off a boat, and with him Ser [[meryn-trant|Meryn Trant]] of the Kingsguard, one of the names she recites every day. Arya forgets the thin man and that night follows Meryn to a brothel. At the door [[brusco|Brusco]] would send her away, but one of the women wants Arya’s oysters. From behind a shutter Arya watches Meryn turn down girl after girl as too old, until the madam brings him a very young girl. At the temple Arya tells [[jaqen-hghar|Jaqen]] that the thin man did not want oysters today, and promises to finish the job the next day.',
+      },
+    ),
+    onScreen(
+      [50, 260],
+      { it: 'La terza ragazza', en: 'The third girl' },
+      {
+        it: 'Nel bordello di Braavos, [[meryn-trant|Meryn Trant]] frusta tre ragazzine. Manda via le due che gridano, e colpisce con un pugno la terza, che non grida. È Arya, con il volto della bambina malata che ha bevuto l’acqua del tempio. Arya si toglie quel volto, pugnala Meryn più e più volte e, dopo avergli rinfacciato la morte di [[syrio-forel|Syrio Forel]], gli taglia la gola. Al tempio Arya restituisce il volto. [[jaqen-hghar|Jaqen]] dice che la vita di Meryn non spettava ad Arya, e che c’è un debito da pagare. Jaqen beve un veleno e cade a terra. Poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra Arya trova il proprio, e perde la vista.',
+        en: 'In the Braavos brothel, [[meryn-trant|Meryn Trant]] whips three young girls. He sends away the two who cry out, and punches the third, who does not. She is Arya, wearing the face of the sick girl who drank the temple’s water. Arya takes off that face, stabs Meryn again and again, reminds Meryn that he killed [[syrio-forel|Syrio Forel]], and cuts his throat. At the temple Arya gives the face back. [[jaqen-hghar|Jaqen]] says that Meryn’s life was not hers to take, and that a debt must be paid. Jaqen drinks poison and falls. Then Arya sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body Arya finds her own, and she loses her sight.',
+      },
+    ),
+    inBooks(
+      [42, 232],
+      { it: 'Il Titano di Braavos', en: 'The Titan of Braavos' },
+      {
+        it: 'Arya avrebbe voluto che il capitano [[ternesio-terys|Ternesio Terys]] la portasse alla Barriera, ma la nave va a Braavos, da dove veniva [[syrio-forel|Syrio Forel]], e forse anche [[jaqen-hghar|Jaqen]]. Il figlio minore del capitano racconta ad Arya del Titano che sorveglia il porto, e il capitano fa portare Arya a terra dal figlio maggiore prima che salgano a bordo i doganieri. Arya viene lasciata alla Casa del Bianco e del Nero, un tempio buio di strane statue e di persone morte o morenti. Un uomo in tonaca dalla voce gentile le chiede il nome finché Arya non ammette di essere Arya Stark. Arya gli dice di non temere la morte. L’uomo si toglie il cappuccio e mostra un volto in decomposizione, ma Arya vede oltre l’illusione. Allora il sacerdote le chiede se ha fame.',
+        en: 'Arya had wanted Captain [[ternesio-terys|Ternesio Terys]] to sail for the Wall, but his ship is bound for Braavos, where [[syrio-forel|Syrio Forel]] came from, and perhaps [[jaqen-hghar|Jaqen]] too. The captain’s younger son tells Arya of the Titan that guards the harbour, and the captain has his elder son row Arya ashore before the customs men come aboard. She is left at the House of Black and White, a dark temple of strange statues and people dead or dying. A robed man with a kind voice asks her name until she admits that she is Arya Stark. She tells him she does not fear death. He lowers his cowl to show a rotting face, but she sees through it. The priest then asks if she is hungry.',
+      },
+    ),
+    inBooks(
+      [43, 248],
+      { it: 'Novizia del tempio', en: 'A novice of the temple' },
+      {
+        it: 'Ogni giorno il sacerdote chiede ad Arya chi sia. Quando lei risponde nessuno, il sacerdote le dice che mente. Arya pulisce il tempio e vede gente che viene ad accendere candele, a morire accanto alle statue o a parlare con il sacerdote. I nomi che sussurra la notte, ammette Arya, sono di persone che vuole uccidere; solo il Dio dei Mille Volti decide chi muore, risponde il sacerdote. Arya si libera delle sue cose, tranne Ago, che nasconde fuori dal tempio, sotto una pietra. Da novizia, Arya e l’[[waif|Orfana]] si insegnano a vicenda le loro lingue. Arya chiede come cambiare volto come faceva [[jaqen-hghar|Jaqen]]; il sacerdote non conosce quel nome, e dice che servono anni. Poi la manda fuori dal tempio a cercare un pescivendolo, e Arya sceglie un nuovo nome: Cat.',
+        en: 'Every day the priest asks Arya who she is. When she answers no one, he tells her she lies. She cleans the temple and watches people come to light candles, to die by the statues, or to speak with the priest. The names she whispers at night, Arya admits, are of people she wants to kill; only the Many-Faced God decides who dies, the priest answers. She gives up her things, all but Needle, which she hides under a stone outside. As a novice, she and the [[waif|waif]] teach each other their languages. Arya asks how to change her face as [[jaqen-hghar|Jaqen]] did; the priest does not know that name, and says it takes years. Then he sends her out of the temple to find a fishmonger, and Arya chooses a new name: Cat.',
+      },
+    ),
+    inBooks(
+      [50, 260],
+      { it: 'Tre cose nuove', en: 'Three new things' },
+      {
+        it: 'Come Cat dei Canali, di giorno Arya vende vongole per [[brusco|Brusco]] e di notte dorme accanto alle figlie del pescivendolo. Ogni volta che viene mandata fuori deve imparare tre cose nuove, e a ogni luna nera passa tre giorni al tempio. Una di quelle notti incontra [[dareon|Dareon]], un cantore dei Guardiani della notte che ha abbandonato i voti, e la diserzione la fa infuriare. Arya porta a Brusco le monete e un paio di stivali nuovi, poi va al tempio, dove l’[[waif|Orfana]] le insegna i veleni. Arya dice al sacerdote le tre cose nuove: l’ultima è che Dareon è morto, con la gola tagliata. Quando il sacerdote chiede chi abbia ucciso Dareon, Arya risponde: Arya della Casa Stark. Il sacerdote fa portare ad Arya del latte caldo dall’Orfana. La mattina dopo Arya si sveglia cieca.',
+        en: 'As Cat of the Canals, Arya sells clams for [[brusco|Brusco]] by day and sleeps beside the fishmonger’s daughters by night. Each time she is sent out she must learn three new things, and at each black moon she spends three days at the temple. One such night she meets [[dareon|Dareon]], a singer of the Night’s Watch who has abandoned his vows, and his desertion angers her. She brings Brusco his coin and a pair of new boots, then goes to the temple, where the [[waif|waif]] teaches her poisons. Arya tells the priest her three new things: the last is that Dareon is dead, his throat cut. Asked who killed Dareon, she answers Arya of House Stark. The priest has the waif bring Arya warm milk. In the morning Arya wakes blind.',
       },
     ),
   ],
