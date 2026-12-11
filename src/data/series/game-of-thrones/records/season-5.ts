@@ -628,6 +628,7 @@ export const season5: ThronesSaga = {
     // her life to the god (A Wiki of Ice and Fire, Chapter 22 and Waif).
     'waif': {
       relationships: season5Relationships.waif,
+      chronicle: season5Chronicles.waif,
       role: {
         it: 'Serva del Dio dei Mille Volti',
         en: 'Servant of the Many-Faced God',
@@ -655,6 +656,7 @@ export const season5: ThronesSaga = {
     // Ice and Fire Wiki, Ternesio Terys).
     'ternesio-terys': {
       relationships: season5Relationships['ternesio-terys'],
+      chronicle: season5Chronicles['ternesio-terys'],
       role: {
         it: 'Capitano di una nave mercantile di Braavos',
         en: 'Captain of a Braavosi trading ship',
@@ -685,6 +687,7 @@ export const season5: ThronesSaga = {
     // names neither trade.
     'brusco': {
       relationships: season5Relationships.brusco,
+      chronicle: season5Chronicles.brusco,
       role: { it: 'Uomo di Braavos', en: 'Man of Braavos' },
       log: {
         it: 'Vive a Braavos. Arya, che in città si fa chiamare con un altro nome, lo incontra mentre vende molluschi per le strade.',
