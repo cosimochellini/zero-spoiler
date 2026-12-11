@@ -465,8 +465,8 @@ export const season3Chronicles = {
       [47, 315],
       { it: 'Una proposta', en: 'A proposal' },
       {
-        it: 'A letto con [[daenerys-targaryen|Daenerys]], Daario le chiede se presto [[hizdahr-zo-loraq|Hizdahr]] prenderà il posto di Daario nel suo letto, e Daenerys trova divertente la gelosia di Daario. Daario si propone come marito al posto di Hizdahr, e Daenerys rifiuta. Allora Daario le consiglia di far arrestare tutti i Grandi, i Saggi e i Buoni Padroni il giorno in cui riapriranno le fosse da combattimento, e di farli giustiziare. Daenerys inorridisce: è una regina, non una macellaia.',
-        en: 'In bed with [[daenerys-targaryen|Daenerys]], Daario asks whether [[hizdahr-zo-loraq|Hizdahr]] will soon take Daario’s place in her bed, and Daenerys finds Daario’s jealousy amusing. Daario offers himself as her husband instead of Hizdahr, and Daenerys refuses. Daario then advises her to seize all the Great, Wise and Good Masters on the day the fighting pits reopen, and have them executed. Daenerys is horrified: she is a queen, not a butcher.',
+        it: 'A letto con [[daenerys-targaryen|Daenerys]], Daario le chiede se presto [[hizdahr-zo-loraq|Hizdahr]] prenderà lì il posto di Daario, e Daenerys trova divertente la gelosia di Daario. Daario si propone come marito al posto di Hizdahr, e Daenerys rifiuta. Allora Daario le consiglia di far arrestare tutti i Grandi, i Saggi e i Buoni Padroni il giorno in cui riapriranno le fosse da combattimento, e di farli giustiziare. Daenerys inorridisce: è una regina, non una macellaia.',
+        en: 'In bed with [[daenerys-targaryen|Daenerys]], Daario asks whether [[hizdahr-zo-loraq|Hizdahr]] will soon take Daario’s place there, and Daenerys finds Daario’s jealousy amusing. Daario offers himself as her husband instead of Hizdahr, and Daenerys refuses. Daario then advises her to seize all the Great, Wise and Good Masters on the day the fighting pits reopen, and have them executed. Daenerys is horrified: she is a queen, not a butcher.',
       },
     ),
     onScreen(
