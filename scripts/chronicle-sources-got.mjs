@@ -68,7 +68,6 @@ const EPISODE_40 = `${SHOW}The_Children`
 // Season 5 (#1835). Episodes 43, 44, 48 and 49 carry "(episode)": their bare
 // titles are a character, a group, a village and a war. Episode 41's page
 // capitalises "To"; its lower-case title redirects to the soundtrack.
-/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-5 chronicles of #1841 */
 const EPISODE_41 = `${SHOW}The_Wars_To_Come`
 const EPISODE_42 = `${SHOW}The_House_of_Black_and_White`
 const EPISODE_43 = `${SHOW}High_Sparrow_(episode)`
@@ -79,7 +78,6 @@ const EPISODE_47 = `${SHOW}The_Gift`
 const EPISODE_48 = `${SHOW}Hardhome_(episode)`
 const EPISODE_49 = `${SHOW}The_Dance_of_Dragons_(episode)`
 const EPISODE_50 = `${SHOW}Mother's_Mercy`
-/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the season-5 episodes */
 const DANY_I = `${BOOKS}Daenerys_I_-_A_Game_of_Thrones`
 const DANY_II = `${BOOKS}Daenerys_II_-_A_Game_of_Thrones`
 const DANY_III = `${BOOKS}Daenerys_III_-_A_Game_of_Thrones`
@@ -378,6 +376,12 @@ const KL5_258 = `${AFFC_AWOIAF}32`
 const KL5_262 = `${AFFC_AWOIAF}36`
 const KL5_265 = `${AFFC_AWOIAF}39`
 const KL5_269 = `${AFFC_AWOIAF}43`
+// The Winterfell cast of the fifth stage (#1870): Sansa I, Alayne I and
+// Alayne II of A Feast for Crows, by site chapter, and Lothor Brune’s page.
+const WF5_236 = `${AFFC_AWOIAF}10`
+const WF5_249 = `${AFFC_AWOIAF}23`
+const WF5_267 = `${AFFC_AWOIAF}41`
+const LOTHOR_AWOIAF = `${AWOIAF}Lothor_Brune`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -3298,6 +3302,42 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EYRIE_224,
       note: 'Books: Sansa VII (site 224), cached synopsis: the snow castle, the kiss, Lysa at the Moon Door, his first post through Jon Arryn, the tears of Lys in Jon’s wine at his word, the letter to her sister naming the Lannisters, his promise never to leave her, the one woman, Cat, the shove, and the guards called on Marillion. Episode 37 adapts the chapter.',
     },
+    '41:episode': {
+      source: EPISODE_41,
+      note: 'Show: the Vale synopsis (GOT501): Robin sparring at Runestone, Yohn Royce taking him as his ward to train him, the message read and hidden in a sleeve, the Fingers given out and the road west taken, Sansa’s question about Lord Yohn and Petyr’s distrust of the retainers and soldiers who saw them, and a place the Lannisters will never find her. Alayne II (site 267), the Vale chapter the episode page lists, orders it.',
+    },
+    '42:267': {
+      source: EPISODE_42,
+      note: 'Show: the Vale synopsis (GOT502): Brienne confronting Sansa and Petyr at the inn with her vow to Catelyn, Petyr recalling the charge of Renly’s murder and that both Renly and Catelyn are dead, Sansa refusing, Petyr urging her to stay since the road is unsafe, the escape on the horses and the chase through a forest where Brienne fights the men. No book tells the inn; Alayne II (site 267), the Vale chapter of episodes 41 and 43, orders it.',
+    },
+    '43:292': {
+      source: EPISODE_43,
+      note: 'Show: the North synopsis (GOT503): Moat Cailin, Ramsay named as the groom, nobody looking for her there and the chance of revenge; at Winterfell the subtle warning to Ramsay, Roose suspicious of the betrayal of the Lannisters, Tywin dead, Jaime one-handed and politically useless, Cersei about to be pushed aside by Margaery, who is fond of Sansa, and Roose demanding to read his messages to the capital. Reek II (site 292), which the episode page lists, orders it, as it does Sansa’s step.',
+    },
+    '44:292': {
+      source: EPISODE_44,
+      note: 'Show: the Winterfell synopsis (GOT504): Petyr finding Sansa at Lyanna’s tomb, his memory of the tourney at Harrenhal and the crown of winter roses in Lyanna’s lap, the abduction and the thousands dead, the riding clothes and Cersei’s summons, the plan (Stannis likely to attack and win and make her ruler of the North, or the marriage to destroy the Boltons from within), the kiss and his departure. No Winterfell chapter of the books is listed; Reek II (site 292), as for episode 43, orders it.',
+    },
+    '46:269': {
+      source: EPISODE_46,
+      note: 'Show: the King’s Landing synopsis (GOT506): Lancel and the Sparrows warning him off his business, dismissed; Cersei’s question about the Vale, Sansa at Winterfell to marry Ramsay by Roose’s arrangement (his own part omitted), letting the Boltons and Stannis fight and striking the victor, the soldiers of the Vale offered, the Wardenship of the North asked, and Cersei agreeing to talk to the king. Cersei X (site 269), which the episode page lists, orders it, as it does Cersei’s story of the episode.',
+    },
+    '47:269': {
+      source: EPISODE_47,
+      note: 'Show: the King’s Landing synopsis (GOT507): the letter with his seal, the meeting in his ransacked brothel, Olenna recalling their part in Joffrey’s murder and her men’s orders if she meets an accident, the summons he dared not refuse and the information he had to give, and the promise of what he gave Cersei, a handsome young man. Cersei X (site 269), which the episode page lists, orders it.',
+    },
+    '41:236': {
+      source: WF5_236,
+      note: 'Books: Sansa I (site 236), cached synopsis: Marillion’s confession bought with his life and voice, Sansa told to corroborate it, Nestor and his son convinced, Nestor’s warning that his cousin Yohn is gathering lords to remove Petyr as Lord Protector, Petyr unfazed, the hereditary grant of the Gates of the Moon said to be Lysa’s intent, and the Royces now on his side since the grant would be challenged if he were removed. No episode lists the chapter; episode 41 orders it, as it does his step.',
+    },
+    '43:249': {
+      source: WF5_249,
+      note: 'Books: Alayne I (site 249), cached synopsis: the Lords Declarant camped below the Gates of the Moon, eight coming up to parley, Lyn Corbray the only one Petyr worries about, men see what they expect to see, the offer to sign the declaration, Yohn’s demand to remove him and foster Robert at Runestone, the refusal, Lyn drawing Lady Forlorn and the other lords enraged, the year demanded, all agreeing but Yohn, and Lyn to be bought. Episode 43 orders it.',
+    },
+    '41:chapter': {
+      source: WF5_267,
+      note: 'Books: Alayne II (site 267), cached synopsis: Petyr back from Lyonel Corbray’s wedding, the three hedge knights dismissed, Cersei’s spiralling downfall and the quiet years he had hoped for, the marriage contract with Harry the Heir and the approval to be won before a betrothal, Harry as Robert’s heir, the knights of the Vale rallying at the wedding when she comes out as a Stark, and the gifts: Harry, the Eyrie and Winterfell. Ser Shadrich is the Riverlands group’s, so the knights stay unnamed. Episode 41 orders it.',
+    },
   },
   'varys': {
     '3:19': {
@@ -4588,6 +4628,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_214,
       note: 'Books only: Tyrion X (site 214), cached synopsis: on the morning of the trial Tyrion asks his squire whether he thinks Tyrion did it, and Podrick hesitates and sputters; Shae the last witness, the trial by battle, Oberyn as champion, his death at Gregor’s hands the next morning, and Tyrion taken to the black cells, condemned. Episode 38 adapts the combat.',
     },
+    '41:267': {
+      source: EPISODE_41,
+      note: 'Show: the Vale synopsis (GOT501): Podrick planning the next move, Brienne wanting no one following her, the oath to Jaime to find the Stark girls, Arya refusing her protection, Pod unsafe in King’s Landing but safe now, the separate ways, and Littlefinger and Sansa’s carriage passing them. Alayne II (site 267), as for Brienne, orders it.',
+    },
+    '42:267': {
+      source: EPISODE_42,
+      note: 'Show: the Vale synopsis (GOT502): Podrick spotting Sansa and Petyr, Brienne sending him to ready the horses, her confrontation and Sansa’s refusal, the escape, the chase through a forest, Brienne fighting the men and Pod thrown from his horse, their reunion, his remark that both Stark girls refused her, her doubt about Littlefinger and the pursuit. Alayne II (site 267), as for episode 41, orders it.',
+    },
+    '43:246': {
+      source: EPISODE_43,
+      note: 'Show: the North synopsis (GOT503): Podrick and Brienne watching Petyr and Sansa approach Moat Cailin, his worry about losing sight of them, the story of how he became Tyrion’s squire, his praise and pride, her apology and the offer to teach him the sword and riding, and his question about Renly and her tale of the ball. Brienne IV (site 246), which the episode page lists, orders it, as it does Brienne’s step.',
+    },
+    '45:309': {
+      source: EPISODE_45,
+      note: 'Show: the North synopsis (GOT505): Brienne and Podrick at an inn near Winterfell, Pod’s suggestion that Sansa may be better off there away from the Lannisters, Brienne’s answer about the Boltons who murdered her mother and brother, and the old servant, still loyal to the Starks, persuaded to get a message to Sansa. The Prince of Winterfell (site 309) orders it, as it does Brienne’s step.',
+    },
   },
   'addam-marbrand': {
     '10:63': {
@@ -4801,6 +4857,22 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EYRIE_224,
       note: 'Books: Sansa VII (site 224), cached synopsis: Robert (the record’s Robin) interrupts the kiss, destroys the snow castle with his ragged doll, the doll tears in half, he shakes violently and the maester is called to leech him (Colemon, unfiled, so unnamed); Lysa cares more about the kiss; Petyr shoves her out of the Moon Door. Petyr is his stepfather since the wedding of 212. Episode 37 adapts the chapter.',
     },
+    '41:episode': {
+      source: EPISODE_41,
+      note: 'Show: the Vale synopsis (GOT501): Robin’s struggles sparring with another boy, watched by Littlefinger and Sansa, Yohn Royce agreeing to take him as his ward and train him but not optimistic about his abilities, and the Fingers given out while the pair head west. Alayne II (site 267), the Vale chapter the episode page lists, orders it, as it does his step.',
+    },
+    '41:236': {
+      source: WF5_236,
+      note: 'Books: Sansa I (site 236), cached synopsis: Marillion singing from his open cell after confessing to Lysa’s murder, Nestor Royce coming to investigate and hearing Sansa and Marillion, and Robert creeping into Sansa’s bed, as he has since his mother died, asking if she is his mother now, and Sansa saying yes to soothe him. Episode 41 orders it.',
+    },
+    '43:249': {
+      source: WF5_249,
+      note: 'Books: Alayne I (site 249), cached synopsis: the blockade of supplies, Robert irritable without eggs or bacon, still hearing Marillion every night and assured he is dead, another fit and Petyr’s suggestion of sweetsleep to a reticent Colemon, and the Lords Declarant’s demand to foster him at Runestone. Episode 43 orders it.',
+    },
+    '41:chapter': {
+      source: WF5_267,
+      note: 'Books: Alayne II (site 267), cached synopsis: Robert petulant about dressing for the descent, the household retreating before winter, Colemon’s worry about sweetsleep, poisonous over time, the basket down to Sky and the mules led by Mya Stone, Alayne carrying the shaking boy across the gorge, and Petyr naming Harry the Heir as Robert’s heir. Episode 41 orders it.',
+    },
   },
   'hugh-of-the-vale': {
     '4:30': {
@@ -4831,17 +4903,33 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_38,
       note: 'Show only, his show gate: the Vale synopsis has Yohn Royce, Anya Waynwood and Vance Corbray (left unnamed, owner ruling) question Petyr about a death so soon after the marriage, refuse the suicide given Lysa’s devotion to her son, hear the niece Alayne, who reveals herself as Sansa and tells of her captivity, her escape, Lysa’s jealousy and death; the lords are convinced (GOT408). Sansa I of A Feast for Crows (site 236) orders it (#852).',
     },
+    '41:267': {
+      source: EPISODE_41,
+      note: 'Show: the Vale synopsis (GOT501): Yohn Royce agreeing to take Robin as his ward and train him to fight, not optimistic about his abilities as Robin spars, the Fingers given out as the destination and the road west taken, and Petyr’s distrust of the retainers and soldiers. Alayne II (site 267), the Vale chapter the episode page lists, orders it, as it does Robin’s step.',
+    },
+    '43:249': {
+      source: WF5_249,
+      note: 'Books: Alayne I (site 249), cached synopsis: Yohn among the Lords Declarant at the parley, Alayne’s fear that he will recognise her from Winterfell, the offer to sign the declaration and Yohn’s answer that they came to remove Petyr and foster Robert at Runestone, Bronze Yohn telling Lyn to up his steel since they are guests, and all agreeing to the year except Yohn. Episode 43 orders it, as it does his step.',
+    },
   },
   'nestor-royce': {
     '5:35': {
       source: `${BOOKS}Mya_Stone`,
       note: `No page for Nestor on either wiki. The Mya Stone page, citing AGOT 34 (site 35), has Catelyn at the Gates of the Moon, Lysa ordering her up and Mya guiding her; his office and his receiving Catelyn are his record’s log and the relationship pin at 5/35. ${PAST_CHAPTER_PAGES}`,
     },
+    '41:236': {
+      source: WF5_236,
+      note: 'Books: Sansa I (site 236), cached synopsis: Nestor and his son arriving to investigate Lysa’s murder, Sansa naming Marillion, his confession that he could not bear to see her married to Petyr, the Royces’ dislike of him and the sky cells, Nestor’s warning about his cousin Yohn gathering lords, and the hereditary grant of the Gates of the Moon, which he held as castellan. Episode 41 orders it, as it does his step.',
+    },
   },
   'mya-stone': {
     '5:35': {
       source: `${BOOKS}Mya_Stone`,
       note: 'Citing AGOT 34, site 35: Lysa orders Catelyn up, Mya takes her up with mules, and she tells Catelyn of her love for the squire Mychel Redfort; Catelyn thinks it unlikely because Mya is baseborn. The night climb and the supplies are her record’s log.',
+    },
+    '41:267': {
+      source: WF5_267,
+      note: 'Books: Alayne II (site 267), cached synopsis: the household retreating before winter, the mules led by Mya Stone from Sky, Myranda Royce (pending, left unnamed as Nestor’s daughter) gossiping that Mya’s beloved Ser Mychel Redfort married one of Lord Yohn’s daughters, and Alayne’s belief that Lothor Brune likes Mya, the bastard daughter of Robert Baratheon, who is unaware. Episode 41 orders it.',
     },
   },
   'vardis-egen': {
@@ -4877,6 +4965,10 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${BOOKS}Lyn_Corbray`,
       note: `Rebuffed for Vardis; after Bronn kills Vardis he escorts Tyrion and Bronn down to the Bloody Gate and tells them never to return. The relationship pin at 6/43 (Tyrion VI) holds the escort. ${PAST_CHAPTER_PAGES}`,
     },
+    '43:249': {
+      source: WF5_249,
+      note: 'Books: Alayne I (site 249), cached synopsis: Lyn fighting Jon Arryn at Gulltown at the onset of Robert’s Rebellion and beside him at the Trident, his elder brother Lyonel supporting Petyr, Lyn the only one of the eight Petyr worries about, Lady Forlorn drawn when Petyr refuses to leave or hand over Robert, the other lords enraged and Yohn telling him to put up his steel, Lyn stalking off, and Petyr’s word that he can be bought with gold, boys and promises. Episode 43 orders it, as it does his step.',
+    },
   },
   'anya-waynwood': {
     '38:39': {
@@ -4886,6 +4978,10 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:236': {
       source: EPISODE_38,
       note: 'Show only, her show gate: the Vale synopsis has the tribunal (Vance Corbray left unnamed, owner ruling) rebuff Petyr’s explanations and ask for the only other witness, his niece; after confirming Petyr may stay, Sansa reveals herself, tells of Lysa’s instability and jealousy, says Lysa threw herself through the Moon Door and breaks down in tears; the lords are convinced (GOT408). Sansa I of A Feast for Crows (site 236) orders it (#852).',
+    },
+    '43:249': {
+      source: WF5_249,
+      note: 'Books: Alayne I (site 249), cached synopsis: the Lords Declarant’s parley, their aim to remove Petyr and foster Robert at Runestone, Petyr’s plan to foster other lords’ sons and his request that Lady Anya send Harrold Hardyng as his ward, scoffed at, Lyn drawing his sword, and the year agreed by all but Yohn. Episode 43 orders it, as it does her step.',
     },
   },
   'donnel-waynwood': {
@@ -4918,6 +5014,14 @@ export const GAME_OF_THRONES_SOURCES = {
     '37:224': {
       source: EYRIE_224,
       note: 'Books only: Sansa VII (site 224), cached synopsis: Lysa drags Sansa to the Moon Door while calling for Marillion, Petyr tells her to release Sansa, shoves Lysa out, and calls the guards, accusing Marillion of killing his wife. His accused role is at 37/224. Episode 37 orders it.',
+    },
+    '41:236': {
+      source: WF5_236,
+      note: 'Books: Sansa I (site 236), cached synopsis: Marillion singing day and night from his open sky cell, the confession to Lysa’s murder in return for his life and voice, Sansa naming him to Nestor Royce, his confession that he could not bear to see Lysa married to Petyr, and the Royces, who never liked him, confining him to the sky cells, where he will fall or jump. Episode 41 orders it, as it does his role and status steps.',
+    },
+    '43:249': {
+      source: WF5_249,
+      note: 'Books: Alayne I (site 249), cached synopsis: Robert still hearing Marillion singing every night, Alayne assuring him the bard is dead though she has not seen the body and no longer hearing the singing herself, the blockade, and the Lords Declarant camped below the Gates of the Moon and coming up to parley. Episode 43 orders it, as it does his death step.',
     },
   },
   'stiv': {
@@ -5218,6 +5322,54 @@ export const GAME_OF_THRONES_SOURCES = {
     '37:chapter': {
       source: EYRIE_224,
       note: 'Books: Sansa VII (site 224), cached synopsis: the snow castle of Winterfell, Petyr’s help, more beautiful than her mother at her age, the kiss, Robin and his doll, the torn doll and the fit, Lysa’s accusation and her mother’s attempt to steal Petyr, the Moon Door, the tears of Lys and Jon Arryn, the one woman he loved, the shove and Marillion accused. Episode 37 adapts the chapter; Lysa dies at 37/224.',
+    },
+    '41:episode': {
+      source: EPISODE_41,
+      note: 'Show: the Vale synopsis (GOT501): Robin sparring at Runestone, Yohn Royce taking him as his ward with little hope, the message hidden in a sleeve, the Fingers given out as the destination and the road west taken, the distrust of the retainers who saw them, a place the Lannisters will never find, and the carriage passing Brienne and Podrick. Alayne II (site 267), the Vale chapter the episode page lists, orders it, as it does her books-only step there.',
+    },
+    '42:267': {
+      source: EPISODE_42,
+      note: 'Show: the Vale synopsis (GOT502): Podrick spotting Sansa and Petyr at an inn, Brienne confronting them with her vow to Catelyn, Petyr recalling the charge of Renly’s murder and that Renly and Catelyn are dead, Sansa refusing, Petyr urging her to stay since the road is unsafe, the escape and the chase through a forest. No book tells the inn; Alayne II (site 267), the Vale chapter of episodes 41 and 43, orders it.',
+    },
+    '43:292': {
+      source: EPISODE_43,
+      note: 'Show: the North synopsis (GOT503): Moat Cailin, the realisation that the proposal is for her, rather dying than marrying Roose, Ramsay named as the groom, nobody looking for her there and the chance of revenge, her agreement; the Boltons’ welcome accepted with the politeness that protected her in King’s Landing, her old room and the servant’s welcome, and Reek hiding his face. Reek II (site 292), which the episode page lists, orders it, as it does her step.',
+    },
+    '44:292': {
+      source: EPISODE_44,
+      note: 'Show: the Winterfell synopsis (GOT504): the crypts and Lyanna’s tomb, Lyanna dead before Sansa was born, Petyr’s tale of the tourney at Harrenhal and the crown of winter roses laid in Lyanna’s lap past Elia, the abduction and the rebellion, Sansa’s answer, Petyr in riding clothes summoned by Cersei, the plan (Stannis likely to win and make her ruler of the North, or the marriage to work from within), the kiss and his departure. No Winterfell chapter of the books is listed; Reek II (site 292), as for episode 43, orders it.',
+    },
+    '45:309': {
+      source: EPISODE_45,
+      note: 'Show: the North synopsis (GOT505): the maid carrying Brienne’s message, allies in the North, the candle in the highest window of the Broken Tower, Myranda’s false friendliness and the kennels, Reek in a cage shaking his head at the name Theon and warning her, the dinner apology for Bran and Rickon, Reek to give her away, Walda announcing a boy, Ramsay distressed and Sansa delighted. The Prince of Winterfell (site 309), which the episode page lists, orders it, as it does Brienne’s step.',
+    },
+    '46:309': {
+      source: EPISODE_46,
+      note: 'Show: the Winterfell synopsis (GOT506): Myranda at the bath and the three other girls Ramsay victimised once they bored him (unnamed: Tansy stays pending), Sansa asking how long she has loved Ramsay and dismissing her as a Stark of Winterfell, shaken; the refused arm, Reek giving her away in front of the godswood with Roose officiating before many northern lords, the questions in the bedchamber, the torn dress and the rape with Reek made to stay. The Prince of Winterfell (site 309) orders it, as it does her wife step.',
+    },
+    '47:318': {
+      source: EPISODE_47,
+      note: 'Show: the North synopsis (GOT507): locked in her chamber since the wedding and visited by Ramsay every night, Reek bringing food and telling her to obey, the betrayal recalled, the name Theon and the promise to light the candle, the candle taken to Ramsay’s room; the corkscrew on the ramparts, Ramsay’s boast about Stannis and the Wardenship, the unborn trueborn child, and the crucified, partly flayed old woman. The episode page lists A Ghost in Winterfell (site 318) for Winterfell, which orders it.',
+    },
+    '48:323': {
+      source: EPISODE_48,
+      note: 'Show: the Winterfell synopsis (GOT508): Sansa confronting Reek over the betrayal, no escaping Ramsay, Theon caught and tortured until no Theon was left, her wish to do the same, Reek deserving it for killing those boys, the admission that they were two farm boys, not Bran and Rickon, and Reek breaking down and running out when called Theon. Theon I (site 323), which the episode page lists, orders it.',
+    },
+    '50:323': {
+      source: EPISODE_50,
+      note: 'Show: the North synopsis (GOT510): the corkscrew, the candle lit, the Boltons clashing with Stannis’s army, the attempt to slip out, Myranda and Reek on the ramparts, the bow and the heir, Theon breaking the Boltons’ hold, the misfire and Myranda’s fall to her death, Ramsay returning, and the jump hand in hand. Theon I (site 323), which the episode page lists, orders it, as it does her step.',
+    },
+    '41:236': {
+      source: WF5_236,
+      note: 'Books: Sansa I (site 236), cached synopsis: Marillion singing day and night from his open sky cell, the confession to Lysa’s murder bought with his life and his voice, Sansa told to corroborate it and afraid her lies will be seen through, her testimony to Nestor and Albar Royce made convincing by her fright and tears, and Robert in her bed asking if she is his mother now. No episode lists the chapter; episode 41 orders it, as it does the chapter’s steps.',
+    },
+    '43:249': {
+      source: WF5_249,
+      note: 'Books: Alayne I (site 249), cached synopsis: Alayne’s influence at the Eyrie, the Lords Declarant’s armies below the Gates of the Moon, her assurance to Robert that Marillion is dead though she has not seen the body, her fear that Yohn Royce will recognise her from Winterfell and Petyr’s answer, the parley with Lyn Corbray drawing his sword, the year granted, and Petyr’s lesson that night: older lords may die, Lyn can be bought. No episode lists the chapter; episode 43 orders it, as it does the chapter’s steps.',
+    },
+    '41:chapter': {
+      source: WF5_267,
+      note: 'Books: Alayne II (site 267), cached synopsis: coaxing Robert down for the descent, the basket and the mules led by Mya Stone, Nestor’s daughter’s gossip and Alayne’s stumble at the news that Eddard’s bastard commands the Night’s Watch, Robert carried across the gorge, and Petyr’s gift at the Gates of the Moon: the contract with Harry the Heir, whose approval she must win before a betrothal, Robert’s heir, and the knights of the Vale rallying to win back Winterfell when she comes out as a Stark. Episode 41 orders it, as it does her step.',
     },
   },
   'arya-stark': {
@@ -5902,6 +6054,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:292': {
       source: `${SHOW}Theon_Greyjoy`,
       note: 'Show: the Theon Greyjoy page, Season 4 (GOT408): the mission as Theon Greyjoy, prince of the Iron Islands, the slip at the gate, corpses and sick, exhausted men, the truth that he has been the Boltons’ prisoner, the terms of safe passage home, the commander calling him a whipped dog and no true ironborn, the axe in the commander’s head, the surrender, the flaying, and the ride with Roose’s army toward Winterfell. The commander and his killer stay unnamed (pending, #1788). Reek II (site 292), past the stage, orders it.',
+    },
+    '43:309': {
+      source: EPISODE_43,
+      note: 'Show: the North synopsis (GOT503): Reek serving lunch while Roose scolds Ramsay for flaying Lord Cerwyn and his family, a marriage as the way to hold the North, Sansa brought by Petyr to marry Ramsay, and Reek hiding his face from her while struggling not to call out. The Prince of Winterfell (site 309), which the episode page lists, orders it, as it does his servant step.',
+    },
+    '45:309': {
+      source: EPISODE_45,
+      note: 'Show: the North synopsis (GOT505): Myranda leading Sansa to the kennels, Reek asleep in a cage, shaking his head at the name Theon and warning her, his confession to Ramsay and the feigned punishment and forgiveness, the forced apology at dinner for Bran and Rickon, and Ramsay’s suggestion that Reek give her away as the closest thing she has to kin. The Prince of Winterfell (site 309) orders it.',
+    },
+    '46:309': {
+      source: EPISODE_46,
+      note: 'Show: the Winterfell synopsis (GOT506): Reek fetching Sansa and pleading that Ramsay will punish him, her cold refusal, Reek giving her away in front of the godswood with Roose officiating before many northern lords and Ramsay letting him call himself Theon Greyjoy, the order to stay in the bedchamber, and Reek crying silently during the rape. The Prince of Winterfell (site 309) orders it.',
+    },
+    '47:318': {
+      source: EPISODE_47,
+      note: 'Show: the North synopsis (GOT507): Reek bringing food, Sansa begging for help, his advice to obey, the betrayal recalled and his apologies, the candle at the top of the Broken Tower and the promise under the name Theon Greyjoy, Reek trudging through the snow into Ramsay’s room, and Ramsay later revealing that Reek told him everything. A Ghost in Winterfell (site 318), which the episode page lists, orders it.',
+    },
+    '48:323': {
+      source: EPISODE_48,
+      note: 'Show: the Winterfell synopsis (GOT508): Sansa confronting Reek, no escaping Ramsay, Theon caught and tortured until no Theon was left, Reek deserving it for killing those boys, Sansa’s demand and the admission that they were two farm boys, and Reek breaking down and running out, crying that he is Reek, not Theon. Theon I (site 323), which the episode page lists, orders it.',
+    },
+    '50:323': {
+      source: EPISODE_50,
+      note: 'Show: the North synopsis (GOT510): Myranda and Reek stopping the fleeing Sansa on the ramparts during the clash with Stannis’s army, the bow and the heir, Theon breaking the Boltons’ hold, the misfire and Myranda hurled to her death, Ramsay returning, and the jump hand in hand hoping for deep snow. Theon I (site 323), which the episode page lists, orders it, as it does his step.',
     },
   },
   'luwin': {
@@ -6803,6 +6979,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: KL_216,
       note: 'Books only: Jaime IX (site 216), cached synopsis: Tommen signing the papers Ser Kevan brings before the small council, Ramsay Snow legitimised and Roose Bolton named Warden of the North, Steelshanks Walton and his men preparing to leave King’s Landing with a girl who claims to be Arya Stark, to be presented to Roose and Ramsay at the Dreadfort, Jaime pretty sure she is not the real Arya, and the northern girl his father has found. That Steelshanks is Roose’s man is Roose’s story at 27 / 188 (Jaime VI). The girl stays unnamed: Jeyne Poole’s step waits for Reek II (292). Episode 38, the show’s legitimisation, orders it, as it orders Ramsay’s role step (#1788).',
     },
+    '43:304': {
+      source: EPISODE_43,
+      note: 'Show: the North synopsis (GOT503): Roose scolding Ramsay over Lord Cerwyn, terror unable to sustain their hold, the Boltons outnumbered, the pact with the Lannisters dead with Tywin, marriage as the way to cement Bolton control, the welcome to Sansa, his suspicion of Littlefinger’s motives and the demand to read his messages. Reek III (site 304), which the episode page lists for Roose’s rebuke, orders it.',
+    },
+    '45:309': {
+      source: EPISODE_45,
+      note: 'Show: the North synopsis (GOT505): the dinner apology and Roose’s distracted consent to Reek giving her away, Walda’s announcement of a boy to check a complacent Ramsay, the reprimand after dinner, the story of Ramsay’s conception (the miller’s wife, the hanged husband, the baby kept), Stannis’s army at Castle Black and his designs on the North, and Ramsay’s help asked and given. The Prince of Winterfell (site 309) orders it.',
+    },
+    '48:323': {
+      source: EPISODE_48,
+      note: 'Show: the Winterfell synopsis (GOT508): Roose maintaining that the army must wait inside Winterfell, supplied for six months of siege, starving out Stannis’s forces until mutiny breaks them, and Ramsay’s plan to defeat Stannis decisively with just twenty good men. Theon I (site 323), which the episode page lists, orders it.',
+    },
   },
   'galbart-glover': {
     '8:episode': {
@@ -7269,6 +7457,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_220,
       note: 'Books only: Jon X (site 217), cached synopsis: the knights from the east and north, Mance captured. Jon XI (site 220), cached synopsis: Melisandre fetching Jon, Stannis knowing Janos and Ned, the offer to legitimize Jon as Lord of Winterfell, the wildlings in the Gift, the marriage to Val, the Lord of Light and the godswood, Jon asking for time. Episode 40, which adapts both chapters, orders it.',
     },
+    '47:314': {
+      source: EPISODE_47,
+      note: 'Show: the North synopsis (GOT507): the camp in a violent snowstorm, forty horses dead, the Stormcrows fled, Davos urging a return to Castle Black, Stannis refusing to retreat or be stuck there for years while the Boltons regain strength, his question to Melisandre about victory at Winterfell, her call for a sacrifice of king’s blood implying Shireen, and his fury. The King’s Prize (site 314), which the episode page lists and where the books march him on Winterfell, orders it, as it does his step.',
+    },
+    '49:344': {
+      source: EPISODE_49,
+      note: 'Show: the North synopsis (GOT509): the raid on the camp, the watchmen ordered executed and the dead horses slaughtered, Davos sent to Castle Black so he will not be there to stop what follows, Stannis and Shireen on the Dance of the Dragons and choosing, her offer to help, the pyre before the soldiers, Melisandre setting it on fire, Selyse breaking and restrained, and Shireen burning to death as Stannis looks away. Chapter 344, the last, orders it, as it does Shireen’s show death.',
+    },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the North synopsis (GOT510): the melting snow, the march prepared, nearly half the men deserted with the sellswords and their horses, Selyse hanged in grief for Shireen, Melisandre fled, the Bolton cavalry meeting his tired, unhorsed army before the siege, the rout, Stannis wounded fighting off two soldiers against a tree, and Brienne’s declaration and sword. Chapter 344, the last, orders it, as it does his defeat step and his show death.',
+    },
   },
   'melisandre': {
     '11:episode': {
@@ -7632,6 +7832,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '35:216': {
       source: KL_216,
       note: 'Books only: Jaime IX (site 216), cached synopsis: Brienne and Loras brought before Jaime, Loras now believing she may be innocent, Jaime’s belief that Tyrion is innocent and that the girl sent north with Steelshanks is not Arya, the command to find and protect Lady Catelyn’s daughters as both pledged, the Valyrian sword from his father forged from Ice, named Oathkeeper, and Sansa his last chance for honour (paraphrased). A Wiki of Ice and Fire’s Brienne of Tarth page (cached), citing Chapter 72: two bags of coin, a mail hauberk, a shield and a letter signed by King Tommen. Episode 35, Tommen’s king step, orders it.',
+    },
+    '41:267': {
+      source: EPISODE_41,
+      note: 'Show: the Vale synopsis (GOT501): Podrick planning their next move, Brienne wanting no one following her, the oath to Jaime to find the Stark girls, Arya not wanting her protection, Pod unsafe in King’s Landing but safe now and free to go his own way, and Littlefinger and Sansa’s carriage passing them unawares. Alayne II (site 267), the chapter the episode page lists for that road, orders it.',
+    },
+    '42:267': {
+      source: EPISODE_42,
+      note: 'Show: the Vale synopsis (GOT502): Pod spotting Sansa and Petyr at the inn, Brienne’s vow to Catelyn, the charge of Renly’s murder, Sansa’s refusal and Petyr’s urging to stay, the escape and the fight in the forest, Pod’s remark that both Stark girls refused her, her doubt that Sansa is safe with Littlefinger, and the pursuit. No book tells the inn; Alayne II (site 267), as for episode 41, orders it.',
+    },
+    '43:246': {
+      source: EPISODE_43,
+      note: 'Show: the North synopsis (GOT503): Brienne and Podrick watching Petyr and Sansa approach Moat Cailin, bypassing the castle since she knows where they are going, Pod’s story of becoming Tyrion’s squire, her apology and the offer of sword and riding lessons, the ball her father held and Renly’s dance, her love for Renly though he cared only for men, and her plan to kill Stannis for the shadow resembling him. Brienne IV (site 246), which the episode page lists, orders it, as it does her step.',
+    },
+    '45:309': {
+      source: EPISODE_45,
+      note: 'Show: the North synopsis (GOT505): Brienne and Podrick at an inn near Winterfell, Pod’s suggestion that Sansa is better off there and Brienne’s answer about the Boltons who murdered her mother and brother, the servant still loyal to the Starks persuaded by her allegiance to Catelyn, and the maid carrying the message: a candle in the highest window of the Broken Tower. The Prince of Winterfell (site 309) orders it, as it does her step.',
+    },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the North synopsis (GOT510): Podrick’s warning of Stannis’s arrival, Brienne leaving her watch for Sansa’s signal, the wounded Stannis found after the battle, her declaration that her king was killed by his brother’s shadow that bore his face, Stannis telling her to do her duty, and the swing of her sword after a moment’s hesitation. Chapter 344, the last, orders it, as it does his show death.',
     },
   },
   'margaery-tyrell': {
@@ -8159,6 +8379,30 @@ export const GAME_OF_THRONES_SOURCES = {
     '38:216': {
       source: KL_216,
       note: 'Books only: Jaime IX (site 216), cached synopsis: Tommen signing the papers Ser Kevan brings before the small council, the crown legitimising Ramsay Snow and naming Roose Bolton Warden of the North, Steelshanks Walton and his men preparing to leave with a girl who claims to be Arya Stark, to be presented to Roose and Ramsay at the Dreadfort, and Jaime pretty sure she is not the real Arya. The girl stays unnamed: Jeyne Poole’s step waits for Reek II (292). Episode 38 orders it, as it orders his role step (#1788).',
+    },
+    '43:304': {
+      source: EPISODE_43,
+      note: 'Show: the North synopsis (GOT503): lunch served by Reek, Roose scolding Ramsay over the flaying of Lord Cerwyn and his family, Ramsay pointing out he got the taxes, terror unable to hold the North, the Boltons outnumbered, the Lannister pact dead with Tywin, marriage as the answer, and Petyr’s subtle warning against harming Sansa. Reek III (site 304), which the episode page lists for Roose’s rebuke, orders it.',
+    },
+    '45:309': {
+      source: EPISODE_45,
+      note: 'Show: the North synopsis (GOT505): Myranda’s jealousy and the promise made when he was a bastard, her threat to marry and his warning that she bores him, the forced apology at dinner, Walda’s announcement of a boy and Ramsay’s distress over his claim, the story of his conception, Stannis’s army at Castle Black with the road south through Winterfell, and Ramsay agreeing to help. The Prince of Winterfell (site 309) orders it.',
+    },
+    '46:309': {
+      source: EPISODE_46,
+      note: 'Show: the Winterfell synopsis (GOT506): the wedding in front of the godswood with Roose officiating before many northern lords, Reek giving her away under the name Theon Greyjoy, the questions about her virginity, the order to undress, Reek made to stay and taunted, the torn dress and the rape. The Prince of Winterfell (site 309) orders it, as it does his husband step.',
+    },
+    '47:318': {
+      source: EPISODE_47,
+      note: 'Show: the North synopsis (GOT507): the ramparts under construction, soldiers trained to fight in the snow against Stannis, the boast of Winterfell and the Wardenship, the unborn child who would be trueborn, the legitimisation by a king who is another bastard, Jon’s appointment as Lord Commander, the crucified, partly flayed old woman and Reek’s report. A Ghost in Winterfell (site 318), which the episode page lists, orders it.',
+    },
+    '48:323': {
+      source: EPISODE_48,
+      note: 'Show: the Winterfell synopsis (GOT508): Reek’s account to Sansa that there is no escaping Ramsay and that Theon was caught and tortured until no Theon was left, Roose’s plan to wait inside Winterfell with six months of supplies and starve Stannis’s army into mutiny, and Ramsay asking for twenty good men to defeat Stannis decisively. Theon I (site 323), which the episode page lists, orders it.',
+    },
+    '49:334': {
+      source: EPISODE_49,
+      note: 'Show: the North synopsis (GOT509): Ramsay and twenty men raiding the camp at night, the tents in flames, the food and heavy siege weapons burned, hundreds of horses dead, and Davos’s report that they can neither march back to Castle Black nor advance on Winterfell, cannot storm the castle without siege weapons, and that the Boltons know the terrain better. The Sacrifice (site 334), which the episode page lists, orders it.',
     },
   },
   'big-walder-frey': {
@@ -9120,6 +9364,18 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Myranda`,
       note: 'Show: the Myranda page, Season 4 (GOT406): violent sex with Ramsay, her moans echoing around the Dreadfort, Yara and the ironborn climbing the walls to rescue Theon, who refuses to leave. The Laws of Gods and Men synopsis (GOT406) has Ramsay and his troops driving them out with the hounds. Reek II (site 292) orders it, as it orders her relationships.',
     },
+    '45:309': {
+      source: EPISODE_45,
+      note: 'Show: the North synopsis (GOT505): Myranda’s jealousy and Ramsay’s promise when he was a bastard, her threat to marry too, his anger, that she bores him and what he does to those who bore him, her oath never to bore him again, and her false friendliness toward Sansa, the talk of her mother’s demise and the kennels where Sansa finds Reek. The Prince of Winterfell (site 309) orders it.',
+    },
+    '46:309': {
+      source: EPISODE_46,
+      note: 'Show: the Winterfell synopsis (GOT506): Myranda offering to help with the bath so Sansa will be presentable for the wedding, the three other girls Ramsay victimised once they bored him (unnamed: Tansy stays pending), Sansa’s question about how long she has loved Ramsay, her reply as a Stark of Winterfell, and Myranda dismissed. The Prince of Winterfell (site 309) orders it.',
+    },
+    '50:323': {
+      source: EPISODE_50,
+      note: 'Show: the North synopsis (GOT510): Myranda and Reek stopping the escaping Sansa on the ramparts during the clash with Stannis’s army, the bow, the heir and Sansa not needed in one piece, Theon breaking the Boltons’ hold and causing the misfire, and Myranda hurled over the ramparts, killed instantly on the courtyard floor. Theon I (site 323), which the episode page lists, orders it, as it does her death step.',
+    },
   },
   // The Wall and beyond (#1664).
   'mance-rayder': {
@@ -9504,6 +9760,26 @@ export const GAME_OF_THRONES_SOURCES = {
     '47:269': {
       source: KL5_269,
       note: 'Books only: Cersei X (site 269), cached synopsis: Margaery and her cousins imprisoned at the Great Sept; Qyburn tells the imprisoned Cersei that he delivered the Blue Bard to the High Septon and that, despite the Faith’s torture, the singer is still singing the song they taught him, and that Margaery will be tried by the same court as Cersei. Episode 47 adapts the chapter.',
+    },
+  },
+  'walda-frey': {
+    '45:309': {
+      source: EPISODE_45,
+      note: 'Show: the North synopsis (GOT505): the dinner at Winterfell, Ramsay’s toast to the wedding and the forced apology for Bran and Rickon, Roose having his new wife announce that she is pregnant with a boy to check a complacent Ramsay, Ramsay’s distress and Sansa’s delight, and his fear after dinner for his claim on the North. The Prince of Winterfell (site 309), which the episode page lists, orders it; the books keep her gate at Reek III (site 304) and tell the pregnancy in Theon I (323).',
+    },
+  },
+  'lothor-brune': {
+    '41:236': {
+      source: LOTHOR_AWOIAF,
+      note: 'Books: Sansa I (site 236), A Wiki of Ice and Fire’s Lothor Brune page (cached), its A Feast for Crows section and quotes, citing Chapter 10: Petyr’s word that Ser Lothor knows as well as Oswell, that Brune is close-mouthed and each watches the other for him; Sansa asking Lothor to lock Robert in his room; Lothor catching Robert when the boy slips from the weirwood throne in a fit, and the kick to the face. The chapter synopsis does not name him. Episode 41 orders it, as it does his gate.',
+    },
+    '43:249': {
+      source: LOTHOR_AWOIAF,
+      note: 'Books: Alayne I (site 249): A Wiki of Ice and Fire’s Lothor Brune page (cached), citing Chapter 23, for Lothor at the door of Petyr’s solar during the parley, going for his sword when Lyn draws Lady Forlorn, and Lyn persuaded by the other lords to put it down; the cached chapter synopsis for the parley, the refusal to leave or hand over Robert and the year Petyr wins. Episode 43 orders it.',
+    },
+    '41:267': {
+      source: LOTHOR_AWOIAF,
+      note: 'Books: Alayne II (site 267): A Wiki of Ice and Fire’s Lothor Brune page (cached), citing Chapter 41, for Robert’s chamber pot thrown at Colemon and Lothor seeking Alayne’s help, the supplies loaded in the winch room, Alayne’s belief that he fancies Mya because he smiles when he speaks of her, and Myranda Royce’s scepticism (she is pending, so she stays Nestor’s daughter); the cached chapter synopsis for the descent led by Mya. Episode 41 orders it.',
     },
   },
 }

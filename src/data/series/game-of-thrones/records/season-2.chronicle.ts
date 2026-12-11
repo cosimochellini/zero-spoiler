@@ -499,6 +499,31 @@ export const season2Chronicles = {
         en: 'Stannis’s knights fall on the wildling host from the east and the north, and [[mance-rayder|Mance]] is captured. At Castle Black, [[melisandre|Melisandre]] brings [[jon-snow|Jon]] before Stannis. Stannis does not believe Jon a traitor, for he knew both [[janos-slynt|Janos Slynt]] and [[eddard-stark|Ned Stark]]. Stannis offers to legitimize Jon and make him Lord of Winterfell, if Jon will take the Lord of Light as his god and burn the godswood of Winterfell. Stannis means to settle the wildlings in the Gift and to marry Jon to [[val|Val]]. Jon asks for time.',
       },
     ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [47, 314],
+      { it: 'Nessuna ritirata', en: 'No retreat' },
+      {
+        it: 'L’esercito di Stannis si accampa in una violenta tempesta di neve. [[davos-seaworth|Davos Seaworth]] riferisce che quaranta cavalli sono morti nella notte e che i Corvi della Tempesta, una compagnia di mercenari, sono fuggiti. Davos vorrebbe tornare al Castello Nero e aspettare che il tempo migliori, ma Stannis non vuole ritirarsi, né rischiare di restare bloccato lì per anni mentre i Bolton si rafforzano. Chiede a [[melisandre|Melisandre]] se è sicura della vittoria. Lei risponde che serve un sacrificio di sangue reale, lasciando intendere la figlia di Stannis, [[shireen-baratheon|Shireen]], e Stannis la caccia infuriato.',
+        en: 'Stannis’s army makes camp in a violent snowstorm. [[davos-seaworth|Davos Seaworth]] reports that forty horses died in the night and that the Stormcrows, a sellsword company, have fled. Davos wants to go back to Castle Black and wait out the weather, but Stannis will not retreat, nor risk being stuck there for years while the Boltons regain their strength. He asks [[melisandre|Melisandre]] whether she is sure of victory. She answers that a sacrifice of king’s blood is needed, implying Stannis’s daughter, [[shireen-baratheon|Shireen]], and Stannis angrily orders her out.',
+      },
+    ),
+    onScreen(
+      [49, 344],
+      { it: 'La scelta', en: 'The choice' },
+      {
+        it: 'Dopo che l’incursione di [[ramsay-snow|Ramsay]] ha bruciato gran parte delle provviste e le macchine d’assedio, Stannis fa giustiziare le sentinelle e macellare i cavalli morti. Manda [[davos-seaworth|Davos]] al Castello Nero a chiedere rifornimenti, perché il suo Primo Cavaliere non sia lì a fermarlo. Stannis va dalla figlia, [[shireen-baratheon|Shireen]], le dice che a volte un uomo è costretto a scegliere, e lei si offre di aiutarlo. Più tardi Shireen viene legata a un rogo davanti all’esercito, e [[melisandre|Melisandre]] lo accende. La moglie di Stannis, [[selyse-baratheon|Selyse]], crolla e implora di fermarsi, ma i soldati la trattengono. Mentre Shireen brucia, nemmeno Stannis riesce più a guardare.',
+        en: 'After [[ramsay-snow|Ramsay]]’s raid burns much of the food and the siege weapons, Stannis has the watchmen executed and the dead horses slaughtered for meat. He sends [[davos-seaworth|Davos]] back to Castle Black for supplies, so that his Hand will not be there to stop him. Stannis visits his daughter, [[shireen-baratheon|Shireen]], tells her that sometimes a man must choose, and she offers to help him. Later Shireen is tied to a pyre before the army, and [[melisandre|Melisandre]] lights it. Stannis’s wife, [[selyse-baratheon|Selyse]], breaks down and begs them to stop, but soldiers hold her back. As Shireen burns to death, even Stannis cannot bear to look.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Davanti a Grande Inverno', en: 'Before Winterfell' },
+      {
+        it: 'Mentre la neve si scioglie, Stannis, ancora in lutto, si prepara a marciare su Grande Inverno. Quasi metà dei suoi uomini ha disertato, i mercenari con tutti i cavalli. La moglie, [[selyse-baratheon|Selyse]], si è impiccata per il dolore della morte della figlia, e [[melisandre|Melisandre]] è fuggita. Con meno di metà dell’esercito, Stannis viene affrontato dalla cavalleria dei Bolton prima di poter cingere d’assedio il castello, e i suoi uomini stremati vengono sbaragliati. Ferito, Stannis respinge due soldati e crolla contro un albero. Lì lo trova [[brienne-of-tarth|Brienne]], che gli dice chi è e lo accusa di aver ucciso [[renly-baratheon|Renly]] con un’ombra. Stannis le dice di fare il suo dovere, e Brienne cala la spada.',
+        en: 'As the snow melts, Stannis, still grieving, prepares to march on Winterfell. Nearly half his men have deserted, the sellswords with all their horses. His wife, [[selyse-baratheon|Selyse]], has hanged herself out of grief for their daughter, and [[melisandre|Melisandre]] has fled. With less than half his army, Stannis is met by the Bolton horse before he can lay siege, and his tired men are routed. Wounded, he fights off two soldiers and collapses against a tree. There [[brienne-of-tarth|Brienne]] finds him, tells him who she is and accuses him of killing [[renly-baratheon|Renly]] with a shadow. Stannis tells her to do her duty, and Brienne swings her sword.',
+      },
+    ),
   ],
   'melisandre': [
     inBooks(
@@ -1227,6 +1252,47 @@ export const season2Chronicles = {
       {
         it: '[[jaime-lannister|Jaime]] fa portare Brienne fuori dalla cella insieme a [[loras-tyrell|ser Loras Tyrell]], che dopo averle parlato ora crede che lei possa essere innocente della morte di [[renly-baratheon|Renly]]. Congedato Loras, Jaime dice a Brienne di credere innocente anche il fratello, [[tyrion-lannister|Tyrion]], e che la ragazza appena mandata al Nord come [[arya-stark|Arya Stark]] non è Arya. Le chiede di trovare e proteggere le figlie di [[catelyn-stark|Catelyn]], come avevano giurato entrambi. Le dà la spada d’acciaio di Valyria che [[tywin-lannister|Tywin]] ha regalato a Jaime, forgiata con l’acciaio dello spadone di [[eddard-stark|Eddard Stark]], e le chiede di chiamarla Giuramento. Le dà anche del denaro, una cotta di maglia, uno scudo e una lettera firmata da re [[tommen-baratheon|Tommen]]. Jaime le confida che [[sansa-stark|Sansa]] è per lui l’ultima occasione di riscattarsi.',
         en: '[[jaime-lannister|Jaime]] has Brienne brought from her cell with [[loras-tyrell|Ser Loras Tyrell]], who, having talked with her, now believes she may be innocent of [[renly-baratheon|Renly]]’s death. When Loras has gone, Jaime tells Brienne that he believes his brother [[tyrion-lannister|Tyrion]] innocent too, and that the girl just sent north as [[arya-stark|Arya Stark]] is not Arya. He asks Brienne to find and protect [[catelyn-stark|Catelyn]]’s daughters, as both of them swore to do. He gives her the Valyrian steel sword that [[tywin-lannister|Tywin]] gave Jaime, forged from the steel of [[eddard-stark|Eddard Stark]]’s greatsword, and asks her to call it Oathkeeper. He also gives her money, a mail shirt, a shield and a letter signed by King [[tommen-baratheon|Tommen]]. [[sansa-stark|Sansa]], Jaime tells her, is his last chance for honour.',
+      },
+    ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [41, 267],
+      { it: 'Strade separate', en: 'Separate ways' },
+      {
+        it: '[[podrick-payne|Podrick]] cerca di decidere dove andare con Brienne, ma lei non vuole nessuno al seguito. Pod le ricorda il giuramento fatto a [[jaime-lannister|Jaime]] di trovare le ragazze Stark, e Brienne risponde che [[arya-stark|Arya]] non ha voluto la sua protezione. Ad Approdo del Re Pod non era al sicuro, dice Brienne, ma ora che sono lontani dalla capitale lo è, e le loro strade possono separarsi. Li supera una carrozza che porta [[petyr-baelish|Petyr Baelish]] e [[sansa-stark|Sansa]], e Brienne non sa quanto è vicina alla sua meta.',
+        en: '[[podrick-payne|Podrick]] tries to plan where Brienne and he go next, but she wants no one following her. Pod reminds her of the oath she swore to [[jaime-lannister|Jaime]] to find the Stark girls, and Brienne answers that [[arya-stark|Arya]] did not want her protection. Pod was not safe in King’s Landing, Brienne says, but now that they are far from the capital he is, and they can go their separate ways. A carriage carrying [[petyr-baelish|Petyr Baelish]] and [[sansa-stark|Sansa]] passes them, and Brienne does not know how close her goal is.',
+      },
+    ),
+    onScreen(
+      [42, 267],
+      { it: 'Un altro rifiuto', en: 'Refused again' },
+      {
+        it: 'In una locanda [[podrick-payne|Podrick]] nota [[sansa-stark|Sansa]] con [[petyr-baelish|Petyr Baelish]]. Brienne li affronta e offre a Sansa la sua protezione, in nome del giuramento fatto alla madre di Sansa, [[catelyn-stark|Catelyn]]. Petyr ricorda che Brienne è stata accusata di aver ucciso [[renly-baratheon|Renly]]. Sansa rifiuta, e Petyr insiste perché Brienne resti, dato che la strada non è sicura. Fiutando una trappola, Brienne fugge con Pod e affronta gli uomini che li inseguono nella foresta. Pod fa notare che entrambe le ragazze Stark l’hanno rifiutata, ma Brienne dubita che Sansa sia al sicuro con Petyr, e i due si mettono sulle tracce di Sansa e Petyr.',
+        en: 'At an inn, [[podrick-payne|Podrick]] spots [[sansa-stark|Sansa]] with [[petyr-baelish|Petyr Baelish]]. Brienne confronts them and offers Sansa her protection, by her vow to Sansa’s mother, [[catelyn-stark|Catelyn]]. Petyr points out that Brienne was accused of murdering [[renly-baratheon|Renly]]. Sansa refuses, and Petyr urges Brienne to stay, since the road is not safe. Seeing a trap, Brienne escapes with Pod and fights the men who chase them through a forest. Pod notes that both Stark girls have refused her, but Brienne doubts that Sansa is safe with Petyr, and the two set off after Sansa and Petyr.',
+      },
+    ),
+    onScreen(
+      [43, 246],
+      { it: 'Il ballo con Renly', en: 'The dance with Renly' },
+      {
+        it: 'Da lontano Brienne e [[podrick-payne|Podrick]] vedono [[petyr-baelish|Petyr]] e [[sansa-stark|Sansa]] arrivare a Moat Cailin. Brienne decide di aggirare il castello, sicura di sapere dove sono diretti. All’accampamento scopre come Pod è diventato scudiero di [[tyrion-lannister|Tyrion]], si scusa per averlo trattato male e si offre di insegnargli la spada e l’equitazione. Gli racconta di un ballo dato da suo padre, dove i giovani lord si presero gioco di lei e [[renly-baratheon|Renly]] la invitò a ballare. Ha amato Renly, anche se a lui interessavano solo gli uomini, e vuole vendicarlo uccidendo [[stannis-baratheon|Stannis]], perché l’ombra che uccise Renly aveva il volto di Stannis.',
+        en: 'From afar, Brienne and [[podrick-payne|Podrick]] see [[petyr-baelish|Petyr]] and [[sansa-stark|Sansa]] approach Moat Cailin. Brienne decides to go around the castle, sure that she knows where they are going. At camp she learns how Pod became [[tyrion-lannister|Tyrion]]’s squire, apologises for treating him badly, and offers to teach him the sword and riding. She tells him of a ball her father gave, where young lords toyed with her and [[renly-baratheon|Renly]] danced with her. She loved Renly, though he was only interested in men, and means to avenge him by killing [[stannis-baratheon|Stannis]], because the shadow that killed Renly looked like Stannis.',
+      },
+    ),
+    onScreen(
+      [45, 309],
+      { it: 'Un messaggio per Sansa', en: 'A message for Sansa' },
+      {
+        it: 'Sempre sulle tracce di [[sansa-stark|Sansa]], Brienne e [[podrick-payne|Podrick]] arrivano in una locanda vicino a Grande Inverno. Pod pensa che Sansa possa stare meglio lì, lontana dai Lannister, ma Brienne è convinta che non sarà al sicuro con i Bolton, che hanno ucciso la madre e il fratello di Sansa. Intuendo che un servitore della locanda è ancora fedele agli Stark, Brienne gli parla del suo servizio presso [[catelyn-stark|Catelyn]] e convince il vecchio a far arrivare un messaggio a Sansa. Il messaggio raggiunge Sansa attraverso una cameriera: se le servirà aiuto, dovrà accendere una candela alla finestra più alta della Torre Spezzata.',
+        en: 'Still following [[sansa-stark|Sansa]], Brienne and [[podrick-payne|Podrick]] reach an inn near Winterfell. Pod suggests that Sansa may be better off there, far from the Lannisters, but Brienne believes that Sansa will not be safe with the Boltons, who murdered Sansa’s mother and brother. Guessing that a servant at the inn is still loyal to the Starks, Brienne tells him of her service to [[catelyn-stark|Catelyn]] and persuades the old man to get a message to Sansa. The message reaches Sansa through a maid: if she ever needs help, she must light a candle in the highest window of the Broken Tower.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Il dovere', en: 'Duty' },
+      {
+        it: 'Avvertita da [[podrick-payne|Podrick]] dell’arrivo di [[stannis-baratheon|Stannis]], Brienne lascia la sua veglia in attesa del segnale di [[sansa-stark|Sansa]]. Dopo che i Bolton hanno sbaragliato l’esercito di Stannis, Brienne trova Stannis ferito, accasciato contro un albero. Gli dice chi è, e che il re che lei serviva, [[renly-baratheon|Renly]], fu ucciso da un’ombra con il volto di Stannis. Stannis, che ha perso tutto, le dice di fare il suo dovere. Dopo un attimo di esitazione, Brienne cala la spada.',
+        en: 'Warned by [[podrick-payne|Podrick]] that [[stannis-baratheon|Stannis]] has arrived, Brienne leaves her watch for [[sansa-stark|Sansa]]’s signal. After the Boltons rout Stannis’s army, Brienne finds Stannis wounded, slumped against a tree. She tells him who she is, and that her king, [[renly-baratheon|Renly]], was killed by a shadow with Stannis’s face. Stannis, who has lost everything, tells her to do her duty. After a moment’s hesitation, Brienne swings her sword.',
       },
     ),
   ],
@@ -2590,6 +2656,55 @@ export const season2Chronicles = {
       {
         it: 'Ad Approdo del Re, re [[tommen-baratheon|Tommen]] firma i documenti che [[kevan-lannister|ser Kevan]] porta davanti al Concilio ristretto. Con questi la corona legittima Ramsay Snow e nomina il padre di Ramsay, [[roose-bolton|Roose Bolton]], Protettore del Nord. [[steelshanks-walton|Steelshanks Walton]] si prepara a partire con una ragazza che dice di essere [[arya-stark|Arya Stark]], da presentare a Roose e a Ramsay a Forte Terrore. [[jaime-lannister|Jaime]] guarda i preparativi, ed è quasi certo che la ragazza non sia la vera Arya.',
         en: 'In King’s Landing, King [[tommen-baratheon|Tommen]] signs the papers that [[kevan-lannister|Ser Kevan]] brings before the small council. With them the crown legitimises Ramsay Snow and names Ramsay’s father, [[roose-bolton|Roose Bolton]], Warden of the North. [[steelshanks-walton|Steelshanks Walton]] makes ready to leave with a girl who claims to be [[arya-stark|Arya Stark]], to be presented to Roose and Ramsay at the Dreadfort. [[jaime-lannister|Jaime]] watches them make ready, and is fairly sure the girl is not the real Arya.',
+      },
+    ),
+    // Winterfell, the fifth stage (#1870).
+    onScreen(
+      [43, 304],
+      { it: 'Le tasse di lord Cerwyn', en: 'Lord Cerwyn’s taxes' },
+      {
+        it: 'Servito da [[theon-greyjoy|Reek]], [[roose-bolton|Roose Bolton]] rimprovera Ramsay per aver scuoiato lord Cerwyn e la sua famiglia durante una normale riscossione delle tasse. Ramsay fa notare che le tasse le ha avute. Roose risponde che il terrore non basterà a tenere il Nord, che i Bolton sono in minoranza se le altre casate si ribelleranno, e che il patto con i Lannister è morto con [[tywin-lannister|Tywin]]: per tenere il Nord serve un matrimonio. A Grande Inverno [[petyr-baelish|Petyr Baelish]] porta [[sansa-stark|Sansa]] in sposa a Ramsay, e con discrezione lo avverte di non farle del male.',
+        en: 'Served by [[theon-greyjoy|Reek]], [[roose-bolton|Roose Bolton]] scolds Ramsay for flaying Lord Cerwyn and his family over a routine tax collection. Ramsay points out that he got the taxes. Roose answers that terror will not hold the North, that the Boltons are outnumbered if the other houses rise, and that the pact with the Lannisters died with [[tywin-lannister|Tywin]]: a marriage will hold the North. At Winterfell [[petyr-baelish|Petyr Baelish]] brings [[sansa-stark|Sansa]] as Ramsay’s bride, and quietly warns Ramsay not to harm her.',
+      },
+    ),
+    onScreen(
+      [45, 309],
+      { it: 'Un fratello legittimo', en: 'A trueborn brother' },
+      {
+        it: '[[myranda|Myranda]] confessa la sua gelosia per [[sansa-stark|Sansa]]: un tempo Ramsay aveva promesso di sposare lei. Quando Myranda dice che forse si sposerà anche lei, Ramsay le ricorda che è sua e la avverte di non annoiarlo. A cena Ramsay costringe [[theon-greyjoy|Reek]] a scusarsi con Sansa; poi la moglie di [[roose-bolton|Roose]], [[walda-frey|Walda]], annuncia di aspettare un maschio. Ramsay teme per il suo diritto sul Nord. Roose gli racconta come fu concepito Ramsay: Roose violentò la moglie di un mugnaio dopo averne impiccato il marito, e tenne il bambino. Poi Roose gli dice che [[stannis-baratheon|Stannis]] ha un esercito al Castello Nero e punta su Grande Inverno, e Ramsay accetta di aiutarlo a sconfiggere Stannis.',
+        en: '[[myranda|Myranda]] admits her jealousy of [[sansa-stark|Sansa]]: Ramsay once promised to marry Myranda. When Myranda says that perhaps she will marry too, Ramsay tells her that she is his and warns her not to bore him. At dinner Ramsay makes [[theon-greyjoy|Reek]] apologise to Sansa; then [[roose-bolton|Roose]]’s wife, [[walda-frey|Walda]], announces that she is pregnant with a boy. Ramsay fears for his claim on the North. Roose tells Ramsay how Ramsay was conceived: Roose raped a miller’s wife after hanging her husband, and kept the baby. Then Roose tells Ramsay that [[stannis-baratheon|Stannis]] has an army at Castle Black and means to take Winterfell, and Ramsay agrees to help defeat Stannis.',
+      },
+    ),
+    onScreen(
+      [46, 309],
+      { it: 'Il parco degli dèi', en: 'The godswood' },
+      {
+        it: 'Ramsay sposa [[sansa-stark|Sansa]] nel parco degli dèi di Grande Inverno, e il padre, [[roose-bolton|Roose Bolton]], celebra il rito davanti a molti lord del Nord. È [[theon-greyjoy|Reek]] a consegnare la sposa, e Ramsay gli permette perfino di presentarsi come Theon Greyjoy. Nella camera nuziale Ramsay interroga Sansa sulla sua verginità, le ordina di spogliarsi e costringe Reek a restare, schernendolo perché è cresciuto con lei. Poi Ramsay le strappa il vestito e la violenta, mentre Reek piange.',
+        en: 'Ramsay weds [[sansa-stark|Sansa]] in the godswood of Winterfell, with his father, [[roose-bolton|Roose Bolton]], officiating before many northern lords. [[theon-greyjoy|Reek]] gives the bride away, and Ramsay even lets Reek call himself Theon Greyjoy. In the bedchamber Ramsay questions Sansa about her virginity, orders her to undress and makes Reek stay, taunting Reek for having grown up with her. Then Ramsay tears open her dress and rapes her while Reek weeps.',
+      },
+    ),
+    onScreen(
+      [47, 318],
+      { it: 'Sui bastioni', en: 'On the ramparts' },
+      {
+        it: 'Ramsay porta [[sansa-stark|Sansa]] sui bastioni ancora in costruzione di Grande Inverno. I suoi uomini, abituati a combattere nella neve, sconfiggeranno facilmente l’esercito di [[stannis-baratheon|Stannis]], dice, e un giorno lui sarà signore di Grande Inverno e Protettore del Nord. Sansa gli ricorda che il figlio che aspetta [[walda-frey|Walda]], se sarà maschio, sarà legittimo. Ramsay risponde che il re lo ha legittimato, e Sansa gli fa notare che anche il re è un bastardo. Ramsay le dice che [[jon-snow|Jon Snow]] è ora Lord Comandante dei Guardiani della notte, poi le mostra il corpo scuoiato della vecchia che le aveva promesso aiuto. Gli ha raccontato tutto [[theon-greyjoy|Reek]].',
+        en: 'Ramsay takes [[sansa-stark|Sansa]] up on the unfinished ramparts of Winterfell. His men, trained to fight in the snow, will easily beat [[stannis-baratheon|Stannis]]’s army, he says, and one day he will be Lord of Winterfell and Warden of the North. Sansa reminds him that [[walda-frey|Walda]]’s child, if a boy, will be trueborn. Ramsay answers that the king legitimised him, and Sansa points out that the king is a bastard too. Ramsay tells her that [[jon-snow|Jon Snow]] is now Lord Commander of the Night’s Watch, then shows her the flayed body of the old woman who promised her help. [[theon-greyjoy|Reek]] told him everything.',
+      },
+    ),
+    onScreen(
+      [48, 323],
+      { it: 'Venti uomini scelti', en: 'Twenty good men' },
+      {
+        it: 'A Grande Inverno [[theon-greyjoy|Reek]] dice a [[sansa-stark|Sansa]] che da Ramsay non si scappa: quando Theon Greyjoy ci provò, Ramsay lo riprese e lo torturò finché di Theon non rimase nulla. Intanto il padre di Ramsay, [[roose-bolton|Roose Bolton]], vuole aspettare [[stannis-baratheon|Stannis]] dentro il castello, che ha provviste per sei mesi di assedio, e lasciare che la fame spinga i suoi uomini all’ammutinamento. Ramsay ha un altro piano: per sconfiggere Stannis una volta per tutte chiede a Roose soltanto venti uomini scelti.',
+        en: 'At Winterfell, [[theon-greyjoy|Reek]] tells [[sansa-stark|Sansa]] that there is no escaping Ramsay: when Theon Greyjoy tried, Ramsay caught him and tortured him until no Theon was left. Meanwhile Ramsay’s father, [[roose-bolton|Roose Bolton]], means to wait out [[stannis-baratheon|Stannis]] inside the castle, which has supplies for six months of siege, and let hunger drive Stannis’s men to mutiny. Ramsay has another plan: to defeat Stannis decisively, he asks Roose for just twenty good men.',
+      },
+    ),
+    onScreen(
+      [49, 334],
+      { it: 'Fuoco nell’accampamento', en: 'Fire in the camp' },
+      {
+        it: 'Di notte Ramsay e venti uomini attaccano l’accampamento di [[stannis-baratheon|Stannis]]. Le tende prendono fuoco, gran parte delle provviste e delle macchine d’assedio va a fuoco, e centinaia di cavalli muoiono nell’incendio. [[davos-seaworth|Davos Seaworth]] dice a Stannis che ora l’esercito non può né tornare al Castello Nero né avanzare su Grande Inverno, e che senza macchine d’assedio non riuscirà a prendere il castello e le sue provviste. I Bolton, dice Davos, conoscono il Nord meglio di loro.',
+        en: 'At night Ramsay and twenty men raid [[stannis-baratheon|Stannis]]’s camp. Tents go up in flames, much of the food and the heavy siege weapons burn, and hundreds of horses die in the fire. [[davos-seaworth|Davos Seaworth]] tells Stannis that the army can now neither march back to Castle Black nor advance on Winterfell, and that without siege weapons it has little chance of storming the castle for its food. The Boltons, Davos says, know the North better than they do.',
       },
     ),
   ],

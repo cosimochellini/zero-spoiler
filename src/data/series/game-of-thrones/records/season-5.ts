@@ -701,6 +701,7 @@ export const season5: ThronesSaga = {
     // (chapter 323), so it waits for stage 6.
     'walda-frey': {
       relationships: season5Relationships['walda-frey'],
+      chronicle: season5Chronicles['walda-frey'],
       role: { it: 'Moglie di Roose Bolton', en: 'Roose Bolton’s wife' },
       log: {
         it: 'È una nipote di lord Walder Frey. Roose Bolton l’ha scelta in sposa perché lord Walder ha offerto a Roose in dote il peso della ragazza in argento.',
@@ -725,6 +726,7 @@ export const season5: ThronesSaga = {
     // A Feast for Crows).
     'lothor-brune': {
       relationships: season5Relationships['lothor-brune'],
+      chronicle: season5Chronicles['lothor-brune'],
       role: {
         it: 'Cavaliere al servizio di Petyr Baelish',
         en: 'Knight in Petyr Baelish’s service',
