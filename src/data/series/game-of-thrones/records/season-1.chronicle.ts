@@ -6996,6 +6996,33 @@ export const season1Chronicles = {
         en: 'King [[joffrey-baratheon|Joffrey]] takes [[sansa-stark|Sansa Stark]] to see the heads of traitors on the walls, her father’s among them. Meryn is with them. When Sansa says that her brother may one day bring her Joffrey’s head, the king orders Meryn to strike her, and Meryn obeys. [[sandor-clegane|Sandor Clegane]] wipes the blood from her face.',
       },
     ),
+    // Braavos, the fifth stage (#1868), the show's alone: in A Feast for
+    // Crows Meryn stays at court with no scene of his own. Both stories sit
+    // at 344, A Dance with Dragons' epilogue, as his Braavos steps do (#852).
+    onScreen(
+      [44, 344],
+      { it: 'Verso Braavos', en: 'Bound for Braavos' },
+      {
+        it: 'Durante una riunione del Concilio ristretto, [[mace-tyrell|Mace Tyrell]], maestro del conio, riferisce che la Banca di Ferro di Braavos chiede la restituzione di una parte dei debiti della corona, e la corona può pagarne solo metà. [[cersei-lannister|Cersei]] non vuole che i Tyrell anticipino il denaro, e manda Mace in persona a Braavos per ottenere più tempo. Ser Meryn della Guardia reale andrà con Mace come scorta.',
+        en: 'At a meeting of the small council, [[mace-tyrell|Mace Tyrell]], the master of coin, reports that the Iron Bank of Braavos is calling in part of the crown’s debts, and the crown can pay only half. [[cersei-lannister|Cersei]] will not let the Tyrells front the money, and sends Mace himself to Braavos to ask for more time. Ser Meryn of the Kingsguard will go with Mace as his escort.',
+      },
+    ),
+    onScreen(
+      [49, 344],
+      { it: 'La scorta di Mace', en: 'Mace’s escort' },
+      {
+        it: 'A Braavos Meryn, al comando delle guardie di Mace, scende dalla barca con Mace. Quella notte Meryn e alcune guardie dei Lannister lasciano Mace e vanno in un bordello. Mentre [[arya-stark|Arya]] lo spia da dietro una persiana, Meryn la intravede, ma non ci fa caso. La tenutaria mostra a Meryn una ragazza dopo l’altra, anche la migliore e la più costosa, e Meryn le rifiuta tutte perché troppo vecchie, finché la tenutaria non capisce e gli porta una ragazzina molto giovane. Meryn la accetta, e ne vuole un’altra per il giorno dopo.',
+        en: 'In Braavos Meryn, in command of Mace’s guards, steps off the boat with Mace. That night Meryn and a few Lannister guards leave Mace and go to a brothel. While [[arya-stark|Arya]] spies on him from behind a shutter, Meryn catches a brief look at her, but thinks nothing of it. The madam shows Meryn girl after girl, even her best and most expensive, and Meryn turns each away as too old, until the madam understands and brings him a very young girl. Meryn takes the girl, and wants another one the next day.',
+      },
+    ),
+    onScreen(
+      [50, 344],
+      { it: 'Tre ragazzine', en: 'Three young girls' },
+      {
+        it: 'Nel bordello di Braavos Meryn esamina tre ragazzine e le frusta. Due gridano, e Meryn le manda via. La terza non emette un suono, e Meryn le dà un pugno. È [[arya-stark|Arya]], con il volto di una bambina malata morta al tempio. Arya si toglie quel volto, pugnala Meryn agli occhi e al petto più e più volte e lo imbavaglia perché non gridi. Poi Arya gli rivela il proprio nome, gli rinfaccia la morte di [[syrio-forel|Syrio Forel]], lo chiama nessuno e gli taglia la gola.',
+        en: 'In the Braavos brothel, Meryn looks over three young girls and whips them. Two cry out, and Meryn sends them away. The third makes no sound, and Meryn punches her. She is [[arya-stark|Arya]], wearing the face of a sick girl who died at the temple. Arya takes off that face, stabs Meryn in the eyes and the chest again and again, and gags him to stop his cries. Then Arya tells Meryn who she is, reminds him that he killed [[syrio-forel|Syrio Forel]], calls him no one and cuts his throat.',
+      },
+    ),
   ],
   // Book only in stage 1: the show names him at episode 19.
   'boros-blount': [
@@ -8709,6 +8736,59 @@ export const season1Chronicles = {
         en: 'After her escape, Jaqen waits for [[arya-stark|Arya]], [[gendry|Gendry]] and [[hot-pie|Hot Pie]] on a cliff above their road. He offers to take Arya to Braavos to train with the Faceless Men, but she wants to find her family. He gives her an iron coin: if she ever needs to find him, she must show it to any man from Braavos and say “valar morghulis”. He says that Jaqen is dead, turns away, and turns back with another man’s face. “Farewell, Arya Stark”, he says, and leaves.',
       },
     ),
+    // Braavos, the fifth stage (#1868), the show's alone: the books' priest
+    // at the temple says he does not know Jaqen's name, and no Feast chapter
+    // shows Jaqen. Each story sits at the chapter its episode adapts for
+    // Arya, as his steps and relationships (#1860) do: 232 for 42, 248 for
+    // 43, 260 for 46, 48 and 50, and 336 for 49.
+    onScreen(
+      [42, 232],
+      { it: 'La porta del tempio', en: 'The temple door' },
+      {
+        it: 'Alla Casa del Bianco e del Nero di Braavos un vecchio respinge [[arya-stark|Arya]], anche se lei gli mostra la moneta di Jaqen e chiede di Jaqen. Arya aspetta fuori per giorni, poi getta la moneta in acqua e se ne va. Quando alcuni giovani teppisti la minacciano per strada, scappano all’arrivo del vecchio. Arya segue il vecchio fino al tempio, dove lui le restituisce la moneta, si toglie il volto e mostra quello di Jaqen. Dice di non essere Jaqen H’ghar, ma nessuno, e che è questo che Arya deve diventare. Poi la fa entrare.',
+        en: 'At the House of Black and White in Braavos, an old man turns [[arya-stark|Arya]] away, though she shows him Jaqen’s coin and asks for Jaqen. Arya waits outside for days, then throws the coin into the water and leaves. When young thugs threaten her in the streets, they scatter as the old man appears. Arya follows the old man back to the temple, where he gives back her coin, peels off his face and shows Jaqen’s. He says he is not Jaqen H’ghar but no one, and that this is what Arya must become. Then he lets her in.',
+      },
+    ),
+    onScreen(
+      [43, 248],
+      { it: 'Vestiti, argento e una spada', en: 'Clothes, silver and a sword' },
+      {
+        it: 'Al tempio Jaqen aiuta uno sconosciuto a bere dalla fonte, e non dà retta ad [[arya-stark|Arya]] quando lei dice di voler imparare. Una ragazza del tempio colpisce Arya ogni volta che Arya dice di essere nessuno, e Jaqen interviene, perché la ragazza è andata troppo oltre. Ma Jaqen fa notare che Arya non può essere nessuno: indossa i vestiti di Arya Stark, tiene l’argento rubato da Arya Stark ed era pronta a colpire con la spada di Arya Stark. Arya getta in acqua i vestiti e l’argento, e nasconde Ago. Poi Jaqen la lascia entrare in una stanza più interna, ad aiutare a lavare i morti.',
+        en: 'At the temple Jaqen helps a stranger drink from the well, and brushes [[arya-stark|Arya]] off when she says she wants to learn. When a girl of the temple strikes Arya each time Arya says she is no one, Jaqen steps in, because the girl has gone too far. But Jaqen points out that Arya cannot be no one: she wears Arya Stark’s clothes, keeps Arya Stark’s stolen silver and was ready to strike with Arya Stark’s sword. Arya throws the clothes and the silver into the water, and hides Needle. Then Jaqen lets her into an inner chamber, to help wash the dead.',
+      },
+    ),
+    onScreen(
+      [46, 260],
+      { it: 'La verga', en: 'The switch' },
+      {
+        it: 'Di notte Jaqen chiede ad [[arya-stark|Arya]] chi sia. Arya racconta come è arrivata al tempio, infilando nel racconto qualche bugia, e Jaqen la colpisce con una verga ogni volta che Arya mente, più e più volte quando dice di aver odiato il [[sandor-clegane|Mastino]]. Arya mente anche a sé stessa, le dice Jaqen. Più tardi Arya convince una bambina malata a bere l’acqua del tempio, e la bambina muore in pace. Arya ha dimostrato di saper mentire. Jaqen la porta nella Sala dei Volti, dove sono conservati i volti dei morti lavati nel tempio. Arya non è pronta a essere nessuno, dice Jaqen, ma è pronta a essere qualcun altro.',
+        en: 'At night Jaqen asks [[arya-stark|Arya]] who she is. She tells him how she came to the temple, slipping lies into the story, and Jaqen strikes her with a switch each time Arya lies, again and again when she says she hated [[sandor-clegane|the Hound]]. Arya is lying to herself as well, Jaqen tells her. Later Arya talks a sick girl into drinking the temple’s water, and the girl dies in peace. Arya has shown that she can lie. Jaqen takes her to the Hall of Faces, where the faces of the dead washed in the temple are kept. Arya is not ready to be no one, Jaqen says, but she is ready to be someone else.',
+      },
+    ),
+    onScreen(
+      [48, 260],
+      { it: 'L’uomo magro', en: 'The thin man' },
+      {
+        it: 'Nei panni di Lanna, una ragazza che vende molluschi, [[arya-stark|Arya]] dimostra a Jaqen di saper essere qualcun altro, con tutta una storia inventata. Jaqen la manda al porto, dove Arya vede un uomo magro rifiutarsi di assicurare la barca di un uomo. Jaqen le spiega che l’uomo magro assicura le navi, ma quando un capitano muore in mare, spesso l’uomo magro non paga la famiglia del capitano. Jaqen ordina ad Arya di uccidere l’uomo magro, e le dà una fiala di veleno da offrirgli in dono.',
+        en: 'As Lanna, a girl who sells shellfish, [[arya-stark|Arya]] shows Jaqen that she can be someone else, with a whole life story to match. Jaqen sends her to the harbour, where she watches a thin man refuse to insure a man’s boat. Jaqen explains that the thin man insures ships, but when a captain dies at sea, the thin man often does not pay the captain’s family. Jaqen tells Arya to kill the thin man, and gives her a vial of poison as a gift for the thin man.',
+      },
+    ),
+    onScreen(
+      [49, 336],
+      { it: 'Niente ostriche', en: 'No oysters today' },
+      {
+        it: 'Jaqen ha mandato [[arya-stark|Arya]] a uccidere l’uomo magro con delle ostriche avvelenate. Arya torna al tempio a mani vuote: ha seguito invece ser [[meryn-trant|Meryn Trant]], ma non lo dice. Quando Jaqen le chiede che cosa sia successo, Arya mente: oggi l’uomo magro non aveva fame, e non voleva ostriche. Arya promette di finire il lavoro il giorno dopo e se ne va. Jaqen sembra sospettare la bugia, ma non lo dà a vedere.',
+        en: 'Jaqen sent [[arya-stark|Arya]] to kill the thin man with poisoned oysters. Arya comes back to the temple empty-handed: she followed Ser [[meryn-trant|Meryn Trant]] instead, but does not say so. When Jaqen asks what happened, she lies: the thin man was not hungry today, and did not want her oysters. Arya promises to finish the job the next day and leaves. Jaqen seems to suspect the lie, but shows nothing.',
+      },
+    ),
+    onScreen(
+      [50, 260],
+      { it: 'Un debito da pagare', en: 'A debt to be paid' },
+      {
+        it: '[[arya-stark|Arya]] torna al tempio dal bordello e restituisce il volto che ha usato per uccidere ser [[meryn-trant|Meryn Trant]]. Jaqen e una ragazza del tempio la aspettano: la vita di Meryn non spettava ad Arya, e c’è un debito da pagare. La ragazza tiene ferma Arya mentre Jaqen tira fuori una fiala, ma è Jaqen a bere il veleno e a cadere a terra. Arya grida che Jaqen era suo amico. Poi sente la voce di Jaqen alle sue spalle: ora la ragazza ha il volto di Jaqen, e dice che l’uomo a terra era nessuno. Arya stacca dal corpo un volto dopo l’altro, finché non trova il proprio. Poi perde la vista.',
+        en: '[[arya-stark|Arya]] comes back to the temple from the brothel and returns the face she wore to kill Ser [[meryn-trant|Meryn Trant]]. Jaqen and a girl of the temple are waiting: Meryn’s life was not Arya’s to take, and a debt must be paid. The girl holds Arya while Jaqen takes out a vial, but it is Jaqen who drinks the poison and falls. Arya cries out that Jaqen was her friend. Then she hears Jaqen’s voice behind her: the girl now wears Jaqen’s face, and says that the man on the floor was no one. Arya peels face after face from the body until she finds her own. Then she loses her sight.',
+      },
+    ),
   ],
   'rorge': [
     inBooks(
@@ -10180,6 +10260,86 @@ export const season1Chronicles = {
       {
         it: 'Il [[sandor-clegane|Mastino]] porta Arya alla Locanda all’Incrocio, dove bevono [[polliver|Polliver]], il [[tickler|Tickler]] e uno scudiero brufoloso. Il Tickler racconta le notizie: la morte di [[joffrey-baratheon|Joffrey]], l’arresto di [[tyrion-lannister|Tyrion]] e [[gregor-clegane|Gregor]] a Harrenhal. Quando il Mastino rifiuta di tornare dal fratello, il Tickler gli lancia un coltello. Il Mastino abbatte Polliver; Arya pugnala lo scudiero, poi pugnala il Tickler più e più volte, ripetendo le domande che il Tickler faceva ai prigionieri, e si riprende Ago. Il Mastino esce dallo scontro gravemente ferito: il giorno dopo cade di sella, febbricitante, e la incita a concedergli il dono della pietà. Arya lo lascia lì e va da sola fino a un porto, dove mostra al capitano di una nave per Braavos la moneta di [[jaqen-hghar|Jaqen]], dice “valar morghulis” e ottiene il passaggio.',
         en: '[[sandor-clegane|The Hound]] brings Arya to the inn at the crossroads, where [[polliver|Polliver]], the [[tickler|Tickler]] and a pimply squire are drinking. The Tickler tells the news: [[joffrey-baratheon|Joffrey]]’s death, [[tyrion-lannister|Tyrion]]’s arrest, [[gregor-clegane|Gregor]] at Harrenhal. When the Hound refuses to go back to his brother, the Tickler throws a knife at the Hound. The Hound cuts Polliver down; Arya stabs the squire, then stabs the Tickler over and over, asking the questions the Tickler asked his prisoners, and takes back Needle. The Hound comes out badly wounded: the next day he falls from his saddle in a fever and urges her to give him the gift of mercy. She leaves him and rides alone to a port, where she shows the captain of a ship bound for Braavos the coin [[jaqen-hghar|Jaqen]] gave her, says “valar morghulis”, and is given passage.',
+      },
+    ),
+    // Braavos, the fifth stage (#1868). The show and the books tell Arya's
+    // training in different scenes, so every story is one medium's. A show
+    // story sits at the chapter its episode adapts for Arya, as her
+    // relationships (#1860) do: 232 for 42, 248 for 43, 260 for 46, 48 and
+    // 50, and 336 (The Ugly Little Girl, A Dance with Dragons) for 49. A
+    // book story sits at the episode that adapts its chapter: 42 for Arya I
+    // (232), 43 for Arya II (248) and 50 for Cat of the Canals (260), where
+    // Brusco (49) is open. A book reader at 271 leaves her blind.
+    onScreen(
+      [42, 232],
+      { it: 'La porta chiusa', en: 'The closed door' },
+      {
+        it: 'Arya arriva a Braavos per nave e viene portata in barca alla Casa del Bianco e del Nero. Alla porta un vecchio la respinge, anche se Arya gli mostra la moneta di [[jaqen-hghar|Jaqen]] e chiede di Jaqen. Arya aspetta fuori per giorni, ripetendo i nomi delle persone che vuole uccidere, poi getta la moneta in acqua e se ne va per la città. Quando alcuni giovani teppisti minacciano di prenderle il cibo e Ago, scappano all’arrivo del vecchio. Arya segue il vecchio fino al tempio. Lì il vecchio le restituisce la moneta, si toglie il volto e mostra quello di Jaqen. Dice di non essere Jaqen H’ghar, ma nessuno, e che anche Arya deve diventare nessuno. Poi la fa entrare.',
+        en: 'Arya reaches Braavos by ship and is brought by boat to the House of Black and White. At the door an old man turns her away, though she shows him [[jaqen-hghar|Jaqen]]’s coin and asks for Jaqen. Arya waits outside for days, reciting the names of the people she means to kill, then throws the coin into the water and wanders off into the city. When some young thugs threaten to take her food and Needle, they scatter as the old man appears. Arya follows the old man back to the temple. There he gives back her coin, peels off his face and shows Jaqen’s. He says he is not Jaqen H’ghar but no one, and that Arya must become no one too. Then he lets her in.',
+      },
+    ),
+    onScreen(
+      [43, 248],
+      { it: 'Le cose di Arya Stark', en: 'Arya Stark’s things' },
+      {
+        it: 'Arya pulisce il tempio mentre [[jaqen-hghar|Jaqen]] aiuta uno sconosciuto a bere dalla fonte. Arya vuole imparare, ma Jaqen non le dà retta. Nella stanza di Arya una ragazza del tempio le chiede più e più volte chi sia, e la colpisce ogni volta che Arya risponde di essere nessuno. Jaqen interviene, ma fa notare ad Arya che indossa ancora i vestiti di Arya Stark, tiene l’argento rubato da Arya Stark ed era pronta a colpire con la spada di Arya Stark. Arya lega i vestiti a un sasso e li getta in acqua insieme all’argento. Non riesce a separarsi da Ago, e lo nasconde in un muro sul mare. Al tempio, Jaqen le permette di aiutare la ragazza a lavare i corpi dei morti.',
+        en: 'Arya cleans the temple while [[jaqen-hghar|Jaqen]] helps a stranger drink from its well. She wants to learn, but Jaqen brushes her off. In Arya’s room a girl of the temple asks her again and again who she is, and strikes her each time Arya answers that she is no one. Jaqen steps in, but points out that Arya still wears Arya Stark’s clothes, keeps Arya Stark’s stolen silver and was ready to strike with Arya Stark’s sword. Arya ties her clothes to a stone and throws them into the water with the silver. She cannot part with Needle, and hides it in a seawall. Back at the temple, Jaqen lets her help the girl wash the bodies of the dead.',
+      },
+    ),
+    onScreen(
+      [46, 260],
+      { it: 'Il gioco dei volti', en: 'The game of faces' },
+      {
+        it: 'Una ragazza del tempio tiene Arya lontana dalla porta da cui vengono portati via i morti lavati. Arya chiede di giocare al gioco dei volti. La ragazza racconta di essere stata quasi avvelenata dalla matrigna, poi chiede ad Arya se ci abbia creduto. Quella notte [[jaqen-hghar|Jaqen]] chiede ad Arya chi sia, e la colpisce con una verga ogni volta che Arya mente, soprattutto quando dice di aver odiato il [[sandor-clegane|Mastino]]. Poi un padre porta al tempio la figlia malata. Arya racconta alla bambina che un tempo l’acqua del tempio ha guarito anche Arya, e la bambina beve e muore in pace. Jaqen porta Arya nella Sala dei Volti. Arya non è pronta a essere nessuno, dice Jaqen, ma è pronta a essere qualcun altro.',
+        en: 'A girl of the temple keeps Arya from the door through which the washed dead are taken. Arya asks to play the game of faces. The girl says she was nearly poisoned by her stepmother, then asks whether Arya believed it. That night [[jaqen-hghar|Jaqen]] asks Arya who she is, and strikes her with a switch each time Arya lies, most of all when she says she hated [[sandor-clegane|the Hound]]. Then a father brings his sick daughter to the temple. Arya tells the sick girl that the temple’s water once healed Arya too, and the sick girl drinks and dies in peace. Jaqen takes Arya to the Hall of Faces. Arya is not ready to be no one, Jaqen says, but she is ready to be someone else.',
+      },
+    ),
+    onScreen(
+      [48, 260],
+      { it: 'Ostriche, vongole e cuori', en: 'Oysters, clams and cockles' },
+      {
+        it: 'Arya diventa Lanna, una ragazza che vende ostriche, vongole e cuori di mare, e dimostra a [[jaqen-hghar|Jaqen]] di saper essere qualcun altro, con tutta una storia inventata. Jaqen la manda al porto nei panni di Lanna. Lì Arya vede un uomo magro rifiutarsi di assicurare la barca di un uomo, che resta disperato. Jaqen le spiega che l’uomo magro assicura le navi, ma quando un capitano muore in mare, spesso l’uomo magro non paga la famiglia del capitano. Jaqen le ordina di uccidere l’uomo magro, e le dà una fiala di veleno da offrirgli in dono. Una ragazza del tempio dubita che Arya ci riesca.',
+        en: 'Arya becomes Lanna, a girl who sells oysters, clams and cockles, and shows [[jaqen-hghar|Jaqen]] that she can be someone else, with a whole life story to match. Jaqen sends her to the harbour as Lanna. There Arya watches a thin man refuse to insure a man’s boat, leaving that man in despair. Jaqen explains that the thin man insures ships, but when a captain dies at sea, the thin man often does not pay the captain’s family. Jaqen tells Arya to kill the thin man, and gives her a vial of poison as a gift for the thin man. A girl of the temple doubts that Arya will succeed.',
+      },
+    ),
+    onScreen(
+      [49, 336],
+      { it: 'Un nome della lista', en: 'A name on the list' },
+      {
+        it: 'Nei panni di Lanna, Arya spinge il suo carretto lungo i canali con le ostriche avvelenate per l’uomo magro. Proprio mentre lo raggiunge, vede scendere da una barca [[mace-tyrell|Mace Tyrell]], e con lui ser [[meryn-trant|Meryn Trant]] della Guardia reale, uno dei nomi che Arya ripete ogni giorno. Arya dimentica l’uomo magro e quella notte segue Meryn fino a un bordello. Alla porta [[brusco|Brusco]] vorrebbe mandarla via, ma una delle donne vuole le ostriche di Arya. Da dietro una persiana Arya guarda Meryn rifiutare una ragazza dopo l’altra perché troppo vecchie, finché la tenutaria non gli porta una ragazzina molto giovane. Al tempio Arya dice a [[jaqen-hghar|Jaqen]] che oggi l’uomo magro non voleva ostriche, e promette di finire il lavoro il giorno dopo.',
+        en: 'As Lanna, Arya pushes her cart along the canals with poisoned oysters for the thin man. Just as she reaches the thin man, she sees [[mace-tyrell|Mace Tyrell]] step off a boat, and with him Ser [[meryn-trant|Meryn Trant]] of the Kingsguard, one of the names she recites every day. Arya forgets the thin man and that night follows Meryn to a brothel. At the door [[brusco|Brusco]] would send her away, but one of the women wants Arya’s oysters. From behind a shutter Arya watches Meryn turn down girl after girl as too old, until the madam brings him a very young girl. At the temple Arya tells [[jaqen-hghar|Jaqen]] that the thin man did not want oysters today, and promises to finish the job the next day.',
+      },
+    ),
+    onScreen(
+      [50, 260],
+      { it: 'La terza ragazza', en: 'The third girl' },
+      {
+        it: 'Nel bordello di Braavos, [[meryn-trant|Meryn Trant]] frusta tre ragazzine. Manda via le due che gridano, e colpisce con un pugno la terza, che non grida. È Arya, con il volto della bambina malata che ha bevuto l’acqua del tempio. Arya si toglie quel volto, pugnala Meryn più e più volte e, dopo avergli rinfacciato la morte di [[syrio-forel|Syrio Forel]], gli taglia la gola. Al tempio Arya restituisce il volto. [[jaqen-hghar|Jaqen]] dice che la vita di Meryn non spettava ad Arya, e che c’è un debito da pagare. Jaqen beve un veleno e cade a terra. Poi Arya vede il volto di Jaqen su una ragazza del tempio. Sotto i volti del corpo a terra Arya trova il proprio, e perde la vista.',
+        en: 'In the Braavos brothel, [[meryn-trant|Meryn Trant]] whips three young girls. He sends away the two who cry out, and punches the third, who does not. She is Arya, wearing the face of the sick girl who drank the temple’s water. Arya takes off that face, stabs Meryn again and again, reminds Meryn that he killed [[syrio-forel|Syrio Forel]], and cuts his throat. At the temple Arya gives the face back. [[jaqen-hghar|Jaqen]] says that Meryn’s life was not hers to take, and that a debt must be paid. Jaqen drinks poison and falls. Then Arya sees Jaqen’s face on a girl of the temple. Under the faces on the fallen body Arya finds her own, and she loses her sight.',
+      },
+    ),
+    inBooks(
+      [42, 232],
+      { it: 'Il Titano di Braavos', en: 'The Titan of Braavos' },
+      {
+        it: 'Arya avrebbe voluto che il capitano [[ternesio-terys|Ternesio Terys]] la portasse alla Barriera, ma la nave va a Braavos, da dove veniva [[syrio-forel|Syrio Forel]], e forse anche [[jaqen-hghar|Jaqen]]. Il figlio minore del capitano racconta ad Arya del Titano che sorveglia il porto, e il capitano fa portare Arya a terra dal figlio maggiore prima che salgano a bordo i doganieri. Arya viene lasciata alla Casa del Bianco e del Nero, un tempio buio di strane statue e di persone morte o morenti. Un uomo in tonaca dalla voce gentile le chiede il nome finché Arya non ammette di essere Arya Stark. Arya gli dice di non temere la morte. L’uomo si toglie il cappuccio e mostra un volto in decomposizione, ma Arya vede oltre l’illusione. Allora il sacerdote le chiede se ha fame.',
+        en: 'Arya had wanted Captain [[ternesio-terys|Ternesio Terys]] to sail for the Wall, but his ship is bound for Braavos, where [[syrio-forel|Syrio Forel]] came from, and perhaps [[jaqen-hghar|Jaqen]] too. The captain’s younger son tells Arya of the Titan that guards the harbour, and the captain has his elder son row Arya ashore before the customs men come aboard. She is left at the House of Black and White, a dark temple of strange statues and people dead or dying. A robed man with a kind voice asks her name until she admits that she is Arya Stark. She tells him she does not fear death. He lowers his cowl to show a rotting face, but she sees through it. The priest then asks if she is hungry.',
+      },
+    ),
+    inBooks(
+      [43, 248],
+      { it: 'Novizia del tempio', en: 'A novice of the temple' },
+      {
+        it: 'Ogni giorno il sacerdote chiede ad Arya chi sia. Quando lei risponde nessuno, il sacerdote le dice che mente. Arya pulisce il tempio e vede gente che viene ad accendere candele, a morire accanto alle statue o a parlare con il sacerdote. I nomi che sussurra la notte, ammette Arya, sono di persone che vuole uccidere; solo il Dio dei Mille Volti decide chi muore, risponde il sacerdote. Arya si libera delle sue cose, tranne Ago, che nasconde fuori dal tempio, sotto una pietra. Da novizia, Arya e l’[[waif|Orfana]] si insegnano a vicenda le loro lingue. Arya chiede come cambiare volto come faceva [[jaqen-hghar|Jaqen]]; il sacerdote non conosce quel nome, e dice che servono anni. Poi la manda fuori dal tempio a cercare un pescivendolo, e Arya sceglie un nuovo nome: Cat.',
+        en: 'Every day the priest asks Arya who she is. When she answers no one, he tells her she lies. She cleans the temple and watches people come to light candles, to die by the statues, or to speak with the priest. The names she whispers at night, Arya admits, are of people she wants to kill; only the Many-Faced God decides who dies, the priest answers. She gives up her things, all but Needle, which she hides under a stone outside. As a novice, she and the [[waif|waif]] teach each other their languages. Arya asks how to change her face as [[jaqen-hghar|Jaqen]] did; the priest does not know that name, and says it takes years. Then he sends her out of the temple to find a fishmonger, and Arya chooses a new name: Cat.',
+      },
+    ),
+    inBooks(
+      [50, 260],
+      { it: 'Tre cose nuove', en: 'Three new things' },
+      {
+        it: 'Come Cat dei Canali, di giorno Arya vende vongole per [[brusco|Brusco]] e di notte dorme accanto alle figlie del pescivendolo. Ogni volta che viene mandata fuori deve imparare tre cose nuove, e a ogni luna nera passa tre giorni al tempio. Una di quelle notti incontra [[dareon|Dareon]], un cantore dei Guardiani della notte che ha abbandonato i voti, e la diserzione la fa infuriare. Arya porta a Brusco le monete e un paio di stivali nuovi, poi va al tempio, dove l’[[waif|Orfana]] le insegna i veleni. Arya dice al sacerdote le tre cose nuove: l’ultima è che Dareon è morto, con la gola tagliata. Quando il sacerdote chiede chi abbia ucciso Dareon, Arya risponde: Arya della Casa Stark. Il sacerdote fa portare ad Arya del latte caldo dall’Orfana. La mattina dopo Arya si sveglia cieca.',
+        en: 'As Cat of the Canals, Arya sells clams for [[brusco|Brusco]] by day and sleeps beside the fishmonger’s daughters by night. Each time she is sent out she must learn three new things, and at each black moon she spends three days at the temple. One such night she meets [[dareon|Dareon]], a singer of the Night’s Watch who has abandoned his vows, and his desertion angers her. She brings Brusco his coin and a pair of new boots, then goes to the temple, where the [[waif|waif]] teaches her poisons. Arya tells the priest her three new things: the last is that Dareon is dead, his throat cut. Asked who killed Dareon, she answers Arya of House Stark. The priest has the waif bring Arya warm milk. In the morning Arya wakes blind.',
       },
     ),
   ],

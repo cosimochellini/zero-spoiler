@@ -268,4 +268,58 @@ export const season5Chronicles = {
       },
     ),
   ],
+  // Braavos (#1868). The waif and Ternesio Terys are the books' alone, so
+  // their stories are book stories, each first at the record's gate (43 /
+  // 248 and 42 / 232); a book story sits at the episode that adapts its
+  // chapter, 50 for Cat of the Canals (260). Brusco is two men under one
+  // name: the books' fishmonger opens at his gate, 49 / 260, and the show's
+  // brothel doorman sits at 336, The Ugly Little Girl of A Dance with
+  // Dragons, the chapter "The Dance of Dragons" (49) adapts for Arya, as
+  // Arya's own 49 does (#852). The show's girl of the temple is unnamed.
+  'waif': [
+    inBooks(
+      [43, 248],
+      { it: 'Leggere una bugia', en: 'Reading a lie' },
+      {
+        it: 'L’Orfana serve nella Casa del Bianco e del Nero, dove [[arya-stark|Arya]] viene accolta. Quando Arya diventa novizia, il vecchio sacerdote del tempio fa sì che l’Orfana e Arya si insegnino a vicenda le loro lingue. Mentre Arya impara il braavosiano, l’Orfana le insegna a leggere una bugia su un volto. L’Orfana sembra una bambina pallida, ma Arya scopre che l’Orfana ha ben più di trent’anni: ha preso dei veleni come parte del proprio sacrificio per diventare una degli Uomini senza volto.',
+        en: 'The waif serves in the House of Black and White, where [[arya-stark|Arya]] is taken in. Once Arya is a novice, the temple’s old priest has the waif and Arya teach each other their languages. As Arya learns Braavosi, the waif teaches her to read a lie on a face. The waif looks like a pale little girl, but Arya learns that the waif is well over thirty: the waif has taken poisons as part of her sacrifice to become one of the Faceless Men.',
+      },
+    ),
+    inBooks(
+      [50, 260],
+      { it: 'La storia dell’Orfana', en: 'The waif’s story' },
+      {
+        it: 'Alla luna nera l’Orfana insegna ad [[arya-stark|Arya]] a riconoscere alcuni veleni. Poi l’Orfana racconta come è arrivata lei al tempio: è la figlia maggiore di un’antica casata, e quando la matrigna ha avuto una figlia propria, la matrigna ha cercato di avvelenare l’Orfana. Il padre dell’Orfana ha dato due terzi delle proprie ricchezze alla Casa del Bianco e del Nero, e poco dopo la matrigna era morta. L’Orfana ammette che una parte della storia è una bugia. Prima che Arya possa indovinare quale, arriva il vecchio sacerdote. Il sacerdote interroga Arya, poi fa portare ad Arya dall’Orfana del latte caldo per aiutarla a dormire. La mattina dopo Arya si sveglia cieca.',
+        en: 'At the black moon the waif teaches [[arya-stark|Arya]] to recognize certain poisons. Then the waif tells how she came to the temple: she is the eldest child of an ancient house, and when her stepmother had a daughter of her own, the stepmother tried to poison the waif. The waif’s father gave two-thirds of his wealth to the House of Black and White, and soon the stepmother was dead. The waif admits that part of the tale is a lie. Before Arya can guess which part, the old priest comes. The priest questions Arya, then has the waif bring Arya warm milk to help her sleep. The next morning Arya wakes blind.',
+      },
+    ),
+  ],
+  'ternesio-terys': [
+    inBooks(
+      [42, 232],
+      { it: 'Ritorno a Braavos', en: 'Home to Braavos' },
+      {
+        it: 'Ternesio Terys è il capitano della nave braavosiana che porta [[arya-stark|Arya]] attraverso il Mare Stretto. Arya voleva che il capitano la portasse alla Barriera, ma la nave torna a casa, a Braavos. Durante il viaggio il capitano e i marinai cercano di farle imparare i loro nomi, e molti dell’equipaggio sembrano avere paura di lei. Il figlio minore del capitano racconta ad Arya di Braavos e del Titano che ne sorveglia il porto. All’arrivo, Ternesio fa portare Arya a terra in barca dal figlio maggiore prima che salgano a bordo gli uomini della dogana, e il figlio la lascia al molo della Casa del Bianco e del Nero.',
+        en: 'Ternesio Terys is the captain of the Braavosi ship that carries [[arya-stark|Arya]] across the narrow sea. Arya wanted the captain to sail for the Wall, but the ship is going home to Braavos. On the voyage the captain and his sailors try to make Arya learn their names, and many of the crew seem afraid of her. The captain’s younger son tells Arya about Braavos and the Titan that guards its harbour. When they arrive, Ternesio has his elder son row Arya ashore before the customs men come aboard, and the son leaves her at the quay of the House of Black and White.',
+      },
+    ),
+  ],
+  'brusco': [
+    inBooks(
+      [49, 260],
+      { it: 'Le vongole di Brusco', en: 'Brusco’s clams' },
+      {
+        it: 'Brusco è un pescivendolo di Braavos. [[arya-stark|Arya]], che si fa chiamare Cat dei Canali, di giorno vende le vongole di Brusco e di notte dorme in un letto con le figlie del pescivendolo. A ogni luna nera Arya torna per tre giorni alla Casa del Bianco e del Nero. La notte in cui comincia una luna nera, Arya porta a Brusco le monete guadagnate con i molluschi, insieme a un paio di stivali nuovi, poi parte per il tempio.',
+        en: 'Brusco is a fishmonger in Braavos. [[arya-stark|Arya]], who calls herself Cat of the Canals, sells Brusco’s clams by day and sleeps in a bed with his daughters by night. For three days at each black moon she goes back to the House of Black and White. On the night a black moon begins, Arya brings Brusco the coin she has made selling his shellfish, together with a pair of new boots, and then leaves for the temple.',
+      },
+    ),
+    onScreen(
+      [49, 336],
+      { it: 'Alla porta del bordello', en: 'At the brothel door' },
+      {
+        it: 'Brusco fa il buttafuori in un bordello di Braavos. Una notte arriva ser [[meryn-trant|Meryn Trant]] con alcune guardie dei Lannister, e [[arya-stark|Arya]], che nei panni di Lanna vende ostriche e vongole da un cesto, cerca di entrare dietro a Meryn. Brusco non vuole farla entrare, ma una delle donne, che compra spesso da Arya, dice a Brusco di lasciar restare Arya, perché le ostriche sono ritenute afrodisiache. Arya ne vende qualcuna, poi scivola nelle stanze sul retro a spiare Meryn, finché la tenutaria non la incontra e la caccia fuori.',
+        en: 'Brusco keeps the door of a brothel in Braavos. One night Ser [[meryn-trant|Meryn Trant]] comes with a few Lannister guards, and [[arya-stark|Arya]], selling oysters and clams from a basket as Lanna, tries to follow Meryn in. Brusco does not want to let her in, but one of the women, who often buys from Arya, tells Brusco to let Arya stay, since oysters are held to stir desire. Arya sells a few, then slips into the back rooms to spy on Meryn, until the madam runs into her and shoos her out.',
+      },
+    ),
+  ],
 } satisfies Record<string, Timeline<Story>>
