@@ -305,7 +305,7 @@ export const season5Chronicles = {
       { it: 'La spada del Lord Comandante', en: 'The Lord Commander’s sword' },
       {
         it: 'Olly è l’attendente del nuovo Lord Comandante, [[jon-snow|Jon Snow]], ed è presente all’incontro di Jon con [[stannis-baratheon|Stannis]] e [[davos-seaworth|Davos]]. Davos fa recitare a Olly il giuramento dei Guardiani della notte e lo ferma allo scudo che protegge i regni degli uomini. Nella sala, quando [[janos-slynt|Janos Slynt]] rifiuta l’ordine di Jon di restaurare Guardia Grigia e insulta il Lord Comandante, Jon fa portare fuori Janos e chiede a Olly di portargli la spada. Olly guarda Jon decapitare Janos nel cortile.',
-        en: 'Olly is the steward of the new Lord Commander, [[jon-snow|Jon Snow]], and stands by at Jon’s meeting with [[stannis-baratheon|Stannis]] and [[davos-seaworth|Davos]]. Davos has Olly recite the Night’s Watch oath and stops him at the shield that guards the realms of men. In the hall, when [[janos-slynt|Janos Slynt]] refuses Jon’s order to restore Greyguard and insults Jon, Jon has Janos taken outside and calls for Olly to bring his sword. Olly watches as Jon beheads Janos in the yard.',
+        en: 'Olly is the steward of the new Lord Commander, [[jon-snow|Jon Snow]], and stands by at Jon’s meeting with [[stannis-baratheon|Stannis]] and [[davos-seaworth|Davos]]. Davos has Olly recite the Night’s Watch oath and stops him at the shield that guards the realms of men. In the hall, when [[janos-slynt|Janos Slynt]] refuses Jon’s order to restore Greyguard and insults Jon, the Lord Commander has Janos taken outside and calls for Olly to bring his sword. Olly watches as Jon beheads Janos in the yard.',
       },
     ),
     onScreen(

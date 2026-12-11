@@ -2963,7 +2963,7 @@ export const season2Chronicles = {
       { it: 'Il ceppo', en: 'The block' },
       {
         it: 'Edd siede accanto a [[samwell-tarly|Sam]] mentre il Lord Comandante [[jon-snow|Jon Snow]] assegna gli incarichi, e i due si scambiano uno sguardo perplesso quando Jon nomina [[alliser-thorne|Alliser Thorne]] Primo Ranger. Quando [[janos-slynt|Janos Slynt]] rifiuta di restaurare Guardia Grigia e insulta Jon, Jon lo fa portare fuori. All’inizio Alliser sbarra la strada a Edd, poi si fa da parte, ed Edd e altri due confratelli trascinano Janos nel cortile. Edd costringe Janos a piegarsi sul ceppo e guarda Jon decapitarlo.',
-        en: 'Edd sits with [[samwell-tarly|Sam]] as Lord Commander [[jon-snow|Jon Snow]] hands out assignments, and the two exchange a puzzled look when Jon names [[alliser-thorne|Alliser Thorne]] First Ranger. When [[janos-slynt|Janos Slynt]] refuses to restore Greyguard and insults Jon, Jon orders him taken outside. Alliser at first blocks Edd, then steps aside, and Edd and two other brothers drag Janos into the yard. Edd forces Janos down onto the block and watches Jon behead him.',
+        en: 'Edd sits with [[samwell-tarly|Sam]] as Lord Commander [[jon-snow|Jon Snow]] hands out assignments, and the two exchange a puzzled look when Jon names [[alliser-thorne|Alliser Thorne]] First Ranger. When [[janos-slynt|Janos Slynt]] refuses to restore Greyguard and insults Jon, the Lord Commander orders Janos taken outside. Alliser at first blocks Edd, then steps aside, and Edd and two other brothers drag Janos into the yard. Edd forces Janos down onto the block and watches Jon behead him.',
       },
     ),
     onScreen(
