@@ -68,7 +68,6 @@ const EPISODE_40 = `${SHOW}The_Children`
 // Season 5 (#1835). Episodes 43, 44, 48 and 49 carry "(episode)": their bare
 // titles are a character, a group, a village and a war. Episode 41's page
 // capitalises "To"; its lower-case title redirects to the soundtrack.
-/* eslint-disable @typescript-eslint/no-unused-vars -- cited by the season-5 chronicles of #1841 */
 const EPISODE_41 = `${SHOW}The_Wars_To_Come`
 const EPISODE_42 = `${SHOW}The_House_of_Black_and_White`
 const EPISODE_43 = `${SHOW}High_Sparrow_(episode)`
@@ -79,7 +78,6 @@ const EPISODE_47 = `${SHOW}The_Gift`
 const EPISODE_48 = `${SHOW}Hardhome_(episode)`
 const EPISODE_49 = `${SHOW}The_Dance_of_Dragons_(episode)`
 const EPISODE_50 = `${SHOW}Mother's_Mercy`
-/* eslint-enable @typescript-eslint/no-unused-vars -- back on after the season-5 episodes */
 const DANY_I = `${BOOKS}Daenerys_I_-_A_Game_of_Thrones`
 const DANY_II = `${BOOKS}Daenerys_II_-_A_Game_of_Thrones`
 const DANY_III = `${BOOKS}Daenerys_III_-_A_Game_of_Thrones`
@@ -378,6 +376,24 @@ const KL5_258 = `${AFFC_AWOIAF}32`
 const KL5_262 = `${AFFC_AWOIAF}36`
 const KL5_265 = `${AFFC_AWOIAF}39`
 const KL5_269 = `${AFFC_AWOIAF}43`
+// The Wall cast of the fifth stage (#1869): the prologue, Samwell I to V and
+// Cat of the Canals of A Feast for Crows, by site chapter, and the character
+// pages read.
+const WALL5_226 = `${AWOIAF}A_Feast_for_Crows-Prologue`
+const WALL5_231 = `${AFFC_AWOIAF}5`
+const WALL5_241 = `${AFFC_AWOIAF}15`
+const WALL5_252 = `${AFFC_AWOIAF}26`
+const WALL5_260 = `${AFFC_AWOIAF}34`
+const WALL5_261 = `${AFFC_AWOIAF}35`
+const WALL5_271 = `${AFFC_AWOIAF}45`
+const XHONDO5_AWOIAF = `${AWOIAF}Xhondo`
+const SHOW_SAM = `${SHOW}Samwell_Tarly`
+const SHOW_GILLY = `${SHOW}Gilly`
+const SHOW_JANOS = `${SHOW}Janos_Slynt`
+const SHOW_EDD = `${SHOW}Eddison_Tollett`
+const SHOW_OTHELL = `${SHOW}Othell_Yarwyck`
+const SHOW_BOWEN = `${SHOW}Bowen_Marsh`
+const SHOW_OLLY = `${SHOW}Olly`
 
 /** The note on a book pin past the Ice and Fire Wiki's chapter pages. */
 const PAST_CHAPTER_PAGES =
@@ -1263,9 +1279,46 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_217,
       note: 'Books only: Jon X (site 217), cached synopsis: Jon out of the ice cell, sent by Janos to meet Mance and kill him, Tormund treating him almost as a friend, the Horn of Winter and Mance’s reasons not to blow it, the Others, the offer of the Horn for passage south, the attack from the east and the north, the knights shouting Stannis, Mance captured, Dalla giving birth with Val. His alive step is at 40 / 217; episode 40, which adapts the parley, orders it.',
     },
-    '42:223': {
+    '42:chapter': {
       source: WALL_223,
       note: 'Books only: Jon XII (site 223), cached synopsis: Stannis’s offer to make him Jon Stark, Lord of Winterfell (Jon XI, site 220), Alliser and Bowen with Tywin’s letter backing Janos, Jon going beyond the Wall, Ghost’s return and his weirwood eyes, the old gods, his name put forward, Othell withdrawing for Jon, Mormont’s raven on his shoulder, the 998th Lord Commander. His Lord Commander role is 42 / 223; the show tells the choosing only in episode 42, which orders it (#852).',
+    },
+    // The Wall, the fifth stage (#1869).
+    '41:282': {
+      source: EPISODE_41,
+      note: 'Show: the Wall synopsis (GOT501): Jon training a recruit interrupted by Melisandre, the ride up the Wall, Stannis’s plan to retake the North from Roose Bolton with the free folk, the offer of freedom and land if Mance bends the knee, the refusal and the sentence, the pyre lit by Melisandre, Jon storming off and the arrow he shoots into Mance’s chest. Jon III of A Dance with Dragons (site 282), the burning the episode adapts, orders it, as Mance’s death step does.',
+    },
+    '42:episode': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): the letter from the ten-year-old Lady of Bear Island refusing any king but a Stark, Jon on the northerners following only their own, the offer to legitimize him as Jon Stark, Lord of Winterfell, if he leaves the Watch, his plan to refuse told to Sam, the choosing with Janos naming Alliser, another brother Denys Mallister and Sam naming Jon, the tie and Aemon’s vote, Jon hailed as the 998th Lord Commander. Jon XII of A Storm of Swords (site 223), the choosing, orders it, as his Lord Commander step does.',
+    },
+    '43:279': {
+      source: EPISODE_43,
+      note: 'Show: the Wall synopsis (GOT503): Jon declining Stannis’s offer again and restating the Watch’s neutrality, the stores too small, Stannis to leave soon for Winterfell, the prisoners left to Jon, Alliser suggested for Eastwatch and Jon keeping his enemies close; in the hall Alliser named First Ranger, Janos given Greyguard and refusing three times with an insult, taken outside, Olly sent for the sword, Janos begging and beheaded while Stannis nods. Jon II of A Dance with Dragons (site 279), the execution, orders it, as Janos’s death step does.',
+    },
+    '44:279': {
+      source: EPISODE_44,
+      note: 'Show: the Wall synopsis (GOT504): Jon training recruits watched by Stannis, Selyse and Shireen, the letters with Sam, Jon balking at the request to Roose Bolton who killed Robb, Sam on the Warden of the North and the Watch’s neutrality, Jon signing; Melisandre asking him to help take Winterfell, undoing her dress, Jon refusing for his vows and his love for Ygritte, and Melisandre leaving with the words Ygritte always told him. Jon II of A Dance with Dragons (site 279), the letter the episode adapts, orders it.',
+    },
+    '45:325': {
+      source: EPISODE_45,
+      note: 'Show: the Wall synopsis (GOT505): Jon asking Aemon’s advice on an order half the Watch will hate, Aemon telling him to trust his command and let the man be born, the alliance offered to Tormund, the chains unlocked, the wildlings’ gathering place, the ships to be borrowed from Stannis and Jon to go with Tormund, the brothers and Edd rejecting the plan and Jon going ahead. Jon XI of A Dance with Dragons (site 325), the alliance, orders it, as Tormund’s steps do.',
+    },
+    '48:341': {
+      source: EPISODE_48,
+      note: 'Show: the Hardhome synopsis (GOT508): the arrival with Tormund, the Lord of Bones beaten to death (unnamed here: his show side stays closed), the elders in the hall, Jon admitting he shot Mance and Tormund vouching for him, some convinced and others leaving, about five thousand boarding, the attack, the White Walker shattered by Longclaw, the flight to the last boat with Edd and Tormund and the dead rising. Jon XIII of A Dance with Dragons (site 341), the rescue mission the episode lists, orders it, as Hardhome’s own gate does.',
+    },
+    '49:330': {
+      source: EPISODE_49,
+      note: 'Show: the Wall synopsis (GOT509): Jon, Tormund and the few thousand survivors at the gate, Alliser hesitating and then opening it, thousands coming through, women, children and the giant, the brothers glaring, Alliser on the good heart that may get them killed, Jon calling the mission a disaster and Sam pointing out that each wildling passing would otherwise have died. Jon XII of A Dance with Dragons (site 330), where the free folk come through the Wall, orders it.',
+    },
+    '50:341': {
+      source: EPISODE_50,
+      note: 'Show: the Wall synopsis (GOT510): Jon telling Sam what he saw at Hardhome and letting him go to Oldtown with Gilly and the child, Davos urging him to win the wildlings for Stannis and Jon refusing, Melisandre returning silent when Davos asks after Shireen, Olly’s word of the missing uncle, the placard reading traitor, Thorne stabbing first, the others, Olly last, and Jon left to die alone in the snow. Jon XIII of A Dance with Dragons (site 341), the stabbing, orders it, as his show death step does.',
+    },
+    '42:231': {
+      source: WALL5_231,
+      note: 'Books: Samwell I (site 231), cached synopsis: in Jon’s solar the letter to Tommen saying Stannis aids the Watch but the Watch is not sworn to him, Melisandre’s plan to burn Mance for his king’s blood and Jon on his own blood, Gilly and the boy sent far from the Wall, Sam sent to the Citadel to replace Aemon by sea from Eastwatch with Gilly, the baby and Aemon, the order never to call himself craven, and Gilly begging for a wet nurse for the other baby. Episode 42, the first whose list names the chapter, orders it, as Aemon’s step does.',
     },
   },
   'jeor-mormont': {
@@ -1391,6 +1444,35 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_40,
       note: 'Show: the Wall synopsis (GOT410): the eulogy at the pyre, the people of the south who will never know who the dead were, the duty to keep their memory, Sam helping Aemon set the pyre alight with Stannis and Davos watching, Aemon patching Tormund’s arrow wounds as sworn to heal all wounded men. Episode 39’s synopsis (GOT409) has the library, the guess about Gilly and the girl he once loved. Ordered at Jon XI (site 220), which the episode adapts.',
     },
+    // The Wall, the fifth stage (#1869).
+    '42:223': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): the choosing overseen by Aemon, Janos naming Alliser, another brother Denys Mallister, Sam naming Jon, the tie and Aemon’s wry vote for Jon, Jon hailed as the 998th Lord Commander; the Aemon page (GOT502) adds Sam revealing that Janos hid during the battle and Aemon smiling at his steward’s boldness. Jon XII of A Storm of Swords (site 223) orders it.',
+    },
+    '45:261': {
+      source: EPISODE_45,
+      note: 'Show: the Wall synopsis (GOT505): the letter from Slaver’s Bay, Aemon worrying for his great-niece alone and under siege while her last relation is useless and dying far away, Jon asking for advice in private on a controversial order, half the men already hating him, trust in his command, no joy in the command but perhaps the strength to do what is needed, and the boy and the man. Samwell IV (site 261), which the episode lists for Aemon and Daenerys, orders it.',
+    },
+    '47:episode': {
+      source: EPISODE_47,
+      note: 'Show: the Wall synopsis (GOT507): the bedridden Aemon, Gilly’s son laughing like Egg, King Aegon V, the warning to Gilly to leave before winter, the night of fading in and out, the dream of being an old man, Aemon’s death, and Sam’s eulogy calling him the blood of the dragon before lighting the pyre. Samwell IV (site 261), his death, orders it, as his death step does.',
+    },
+    '42:231': {
+      source: WALL5_231,
+      note: 'Books: Samwell I (site 231), cached synopsis: Jon and Sam on Melisandre’s plan to burn Mance for his king’s blood, Sam sent to the Citadel to replace Aemon, the voyage by sea from Eastwatch with Gilly, the baby and Aemon, Dareon to join them, the party setting off the next morning. His step is 42/231, which orders it.',
+    },
+    '43:241': {
+      source: WALL5_241,
+      note: 'Books: Samwell II (site 241), cached synopsis: the Blackbird bound for Braavos with Sam, Gilly, the babe and Dareon, Aemon’s tale of his voyage to the Wall with Lord Commander Duncan the Tall as his honour guard, his failing health, the baby Dalla and Mance’s, and Aemon guessing at Jon’s threats and promises. Episode 43 lists the chapter and orders it.',
+    },
+    '42:252': {
+      source: WALL5_252,
+      note: 'Books: Samwell III (site 252), cached synopsis: Aemon feverish and dying at the inn, the coin spent on rooms, a healer and the passage they could not take, his plea to learn of the dragons Dareon heard of, his mumbled words on dragons, his house, his brothers, the prophecies and fire and cold, Sam leaving that night, and Xhondo pulling him from the canal. Episode 42 lists the chapter and orders it.',
+    },
+    '47:chapter': {
+      source: WALL5_261,
+      note: 'Books: Samwell IV (site 261), cached synopsis: Xhondo’s news giving Aemon a second wind, not enough, his words on the voyage from Braavos (the error in the translation, dragons neither male nor female, Daenerys the one, Melisandre misreading the signs, Stannis’s dragon blood, a maester to be sent to Daenerys), the plea to convince the archmaesters, the prayers off Dorne, and Gilly on Jon saving him from Melisandre’s fires. Episode 47 lists the chapter and orders it, as his death step does.',
+    },
   },
   'samwell-tarly': {
     '4:27': {
@@ -1513,6 +1595,59 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_222,
       note: 'Books only: Samwell IV (site 219), cached synopsis: Gilly nursing her son and Mance’s, Dalla dead in childbirth, Sam keeping his oath to Coldhands and to Bran and Jojen, the votes drifting to Janos. Samwell V (site 222), cached synopsis: Aemon hinting at the choosing, Sam meeting Cotter Pyke and the rival of the Shadow Tower, playing one off the other until each backs Jon. Ser Denys Mallister stays unnamed: his record is pending. Episode 40 orders it.',
     },
+    // The Wall, the fifth stage (#1869).
+    '41:282': {
+      source: SHOW_SAM,
+      note: 'Show: the Game of Thrones Wiki’s Samwell Tarly and Gilly pages, season 5 (GOT501): Gilly worried that Alliser Thorne will send her away if he is chosen, Sam renewing his promise to go wherever she and the baby go, Gilly answering that he would be executed for breaking his vows, and Sam at Mance’s burning with Gilly crying on his shoulder; the episode synopsis has Gilly turning away from the pyre. Jon III of A Dance with Dragons (site 282), the burning, orders it.',
+    },
+    '42:223': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): Shireen teaching Gilly to read with Sam present, Selyse dismissing Sam and Gilly, Jon admitting to Sam that he will turn Stannis down, Sam putting Jon forward, the tie and Aemon’s vote; the Samwell Tarly page (GOT502) adds Janos mocking Sam over Gilly, Sam answering that Janos hid with Gilly and the baby during the attack, and Sam’s speech on what Jon did for the Watch. Jon XII of A Storm of Swords (site 223), the choosing, orders it.',
+    },
+    '44:231': {
+      source: EPISODE_44,
+      note: 'Show: the Wall synopsis (GOT504): Jon and Sam going through letters from minor houses offering a handful of recruits, Jon balking at the request to Roose Bolton, Sam on the Warden of the North with the most recruits and on the Watch’s oath of neutrality, Jon signing with disgust, Sam leaving as Melisandre enters. Samwell I (site 231), which the episode page lists for the letter, orders it.',
+    },
+    '45:261': {
+      source: EPISODE_45,
+      note: 'Show: the Wall synopsis (GOT505): the letter from Slaver’s Bay read to Aemon, Sam praising Daenerys and Aemon worrying for his great-niece alone and besieged, Jon asking to speak to Aemon in private; in the library Sam telling Gilly of his wish to be a maester, Stannis walking in, Randyll Tarly’s victory over Robert at Ashford, the White Walker killed with a dragonglass dagger, the dragonglass on Dragonstone and the order to keep researching. Samwell IV (site 261), which the episode lists for Aemon and Daenerys, orders it.',
+    },
+    '47:episode': {
+      source: EPISODE_47,
+      note: 'Show: the Wall synopsis (GOT507): Jon leaving with Tormund after Sam gives him dragonglass, the visit to the bedridden Aemon, Egg’s laugh, the warning to Gilly to leave before winter, Sam staying through the night, Aemon calling for Egg and dying, the eulogy and the pyre, Alliser’s warning that Sam is losing his friends, the two brothers attacking Gilly, Sam beaten and Ghost coming to her rescue, and Gilly tending him before they have sex. Samwell IV (site 261), Aemon’s death, orders it, as his death step does.',
+    },
+    '48:341': {
+      source: EPISODE_48,
+      note: 'Show: the Wall synopsis (GOT508): Gilly tending Sam, Olly bringing food, his worry over the alliance and over Tormund, who led the raid that killed his parents, Sam’s answer that without Jon’s success neither the Watch nor Westeros stands a chance, the hard and unpopular choice, Jon always coming back, Olly unconvinced. Jon XIII of A Dance with Dragons (site 341), which the episode adapts, orders it.',
+    },
+    '49:330': {
+      source: EPISODE_49,
+      note: 'Show: the Wall synopsis (GOT509): Jon, Tormund and the survivors at the gate, Alliser hesitating and then opening it, the brothers glaring, Sam reuniting with the despondent Jon, the mission called a disaster with only a fraction saved, and Sam pointing out the wildlings who would otherwise have died. Jon XII of A Dance with Dragons (site 330) orders it.',
+    },
+    '50:episode': {
+      source: EPISODE_50,
+      note: 'Show: the Wall synopsis (GOT510): Jon telling Sam of Hardhome and of too little dragonglass and Valyrian steel, Sam asking to go to Oldtown to replace Aemon since he cannot fight, his fear for Gilly and the child, Jon on the Citadel and women and his amusement that it is too late, the promise to return, the toast, and Jon seeing him off. Samwell I (site 231), which the episode lists for Sam’s journey, orders it, as Sam’s step does.',
+    },
+    '50:chapter': {
+      source: WALL5_231,
+      note: 'Books: Samwell I (site 231), cached synopsis: Sam in the library beneath Castle Black looking for the Others, Edd, Pyp and Grenn on how Jon has changed, the letter to Tommen, Gilly and the boy sent from the Wall, dragonsteel in one book, Sam sent to the Citadel to replace Aemon by sea from Eastwatch with Gilly, the baby and Aemon, his fear and his father’s wrath, and the order never to call himself craven. His step is 50/231, which orders it.',
+    },
+    '43:241': {
+      source: WALL5_241,
+      note: 'Books: Samwell II (site 241), cached synopsis: the stormy voyage to Braavos on the Blackbird, Sam keeping Gilly and himself calm, Aemon’s tale of his own voyage to the Wall, Gilly beyond consoling, Aemon failing, Dareon’s scorn, Aemon telling Sam to look at the baby, the child Dalla and Mance’s, Jon saving it from Melisandre’s fires and the cost to Gilly. Episode 43 lists the chapter and orders it, as Dareon’s step does.',
+    },
+    '42:252': {
+      source: WALL5_252,
+      note: 'Books: Samwell III (site 252), cached synopsis: Sam at wits’ end at the inn, Dareon in the brothels, Gilly inconsolable, Aemon worsening, the coin spent and the ship missed, Aemon’s plea to learn of the dragons, the two bravos, Cat of the Canals telling him of another black brother, Dareon at the Happy Port done with the black, the punch, the canal, and Xhondo, mate of the Cinnamon Wind, who knows of the dragons. Episode 42 lists the chapter and orders it, as Dareon’s and Xhondo’s steps do.',
+    },
+    '47:chapter': {
+      source: WALL5_261,
+      note: 'Books: Samwell IV (site 261), cached synopsis: the Cinnamon Wind off Dorne, Sam leading the prayers for Aemon, Xhondo’s news of the dragons giving him a second wind, Aemon’s words on the voyage (Daenerys the one, Melisandre misreading the signs, a maester to be sent to her, the archmaesters to be convinced), the rum, Gilly on Jon saving Aemon from Melisandre’s fires, the night below decks, Sam’s guilt and Kojja Mo telling him there was nothing wrong. Episode 47 lists the chapter and orders it, as Aemon’s death step does.',
+    },
+    '50:271': {
+      source: WALL5_271,
+      note: 'Books: Samwell V (site 271), cached synopsis: the passage through the Redwyne Straits past the ironborn, Gilly safe aboard, the wait at the Seneschal’s Court, Alleras the Sphinx, Sam’s story, the one archmaester who will believe it, Marwyn, Aemon’s belief about Daenerys, the archmaesters who might have killed Aemon, Marwyn leaving for Slaver’s Bay and advising Sam to forge his chain quickly and keep silent on dragons, and the novice who shows Sam to his quarters. His Citadel step is 50/271, which orders it.',
+    },
   },
   'alliser-thorne': {
     '3:20': {
@@ -1538,6 +1673,23 @@ export const GAME_OF_THRONES_SOURCES = {
     '39:208': {
       source: EPISODE_39,
       note: 'Show: the synopsis (GOT409): the conflagration to the north, Alliser admitting they should have heeded Jon and blocked the gates, Janos left in command when Tormund’s band appears at the southern entrance, the speech and the charge, the duel with Tormund on the catwalks, the grievous wound, dragged to safety shouting orders. Jon VIII (site 208), which the episode adapts, orders it.',
+    },
+    // The Wall, the fifth stage (#1869).
+    '42:223': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): Janos naming Alliser, another brother Denys Mallister, Sam naming Jon, the tie and Aemon’s vote, Jon hailed as the 998th Lord Commander; the Alliser Thorne page (GOT502) adds that he was the favourite, that he acknowledged Jon’s deeds but reminded the brothers of his sympathy for the wildlings, and that he lost by a single vote. Jon XII of A Storm of Swords (site 223) orders it, as his step does.',
+    },
+    '43:279': {
+      source: EPISODE_43,
+      note: 'Show: the Wall synopsis (GOT503): Stannis suggesting Alliser for Eastwatch and Jon keeping his enemies close, Alliser named First Ranger for his experience, Janos’s refusal and insult, Alliser hesitating and then moving aside to let Edd and others seize Janos, the beheading; the Alliser Thorne page (GOT503) adds that he expected to be humiliated and watched with the rest of the Watch. Jon II of A Dance with Dragons (site 279) orders it, as his First Ranger step does.',
+    },
+    '49:330': {
+      source: EPISODE_49,
+      note: 'Show: the Wall synopsis (GOT509): Jon, Tormund and the few thousand survivors before the gates, Alliser hesitating to let their old enemies through and then giving the order, thousands coming through with women, children and the giant, the brothers glaring, and Alliser telling Jon that his good heart may get them all killed. Jon XII of A Dance with Dragons (site 330) orders it.',
+    },
+    '50:341': {
+      source: EPISODE_50,
+      note: 'Show: the Wall synopsis (GOT510): Olly’s word of the missing uncle, Jon rushing out with Thorne, the placard reading traitor, Thorne stabbing first, the others in turn, Olly last, Jon left to die in the snow; the Alliser Thorne page (GOT510) names Othell Yarwyck and Bowen Marsh among them. Jon XIII of A Dance with Dragons (site 341) orders it, as his mutiny step does.',
     },
   },
   'yoren': {
@@ -1751,6 +1903,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_AGOT_48,
       note: 'Book only, Jon VI (site 49): Dareon to the stewards with Sam and Jon, sent by Bowen Marsh to Eastwatch to work with the merchants, and angered by Jon’s tantrum because he was sent to the Wall on a false accusation.',
     },
+    // The Wall, the fifth stage (#1869).
+    '43:241': {
+      source: WALL5_241,
+      note: 'Books: Samwell II (site 241), cached synopsis: the Blackbird bound for Braavos, Dareon to serve as a recruiter, Gilly beyond consoling, Aemon failing, Dareon’s scorn for the wildling girl, and the baby Dalla and Mance’s. Episode 43 lists the chapter and orders it, as his step does.',
+    },
+    '42:252': {
+      source: WALL5_252,
+      note: 'Books: Samwell III (site 252), cached synopsis: Dareon gone to the brothels, the rumour of dragons he heard at a winesink, Aemon sending Sam, Dareon at the Happy Port wanting nothing more to do with the black, Gilly or Aemon, Sam’s punch, the proprietors tossing Sam into the canal, and Xhondo saving him. Episode 42 lists the chapter and orders it, as his desertion steps do.',
+    },
+    '41:260': {
+      source: WALL5_260,
+      note: 'Books: Cat of the Canals (site 260), cached synopsis: Arya selling clams as Cat of the Canals, meeting Dareon one night at the start of the black moon as he leaves the Happy Port, angered at his abandoned vows, then at the House of Black and White telling the kindly man the three things, the last that Dareon is dead with his throat slit and his body in the canal, and naming Arya of House Stark as the killer. His death step is 41/260, which orders it.',
+    },
   },
   'halder': {
     '7:20': {
@@ -1797,6 +1962,15 @@ export const GAME_OF_THRONES_SOURCES = {
       source: `${SHOW}Othell_Yarwyck`,
       note: 'Show only, citing GOT107 and GOT108: witnessing the vows at the heart tree, congratulating Jon and Sam, his party bringing back the bodies, confirming they do not smell, and wanting them burned before Mormont overrules him. The book does not send him to the grove.',
     },
+    // The Wall, the fifth stage (#1869).
+    '45:325': {
+      source: SHOW_OTHELL,
+      note: 'Show: the Game of Thrones Wiki’s Othell Yarwyck page, season 5 (GOT505): Othell in the common hall as Jon announces the plan to rescue the wildlings, vehemently against it even when told thousands of women and children will die, saying it would mean fewer enemies (in the page, a grammatical slip), and Stannis quietly correcting his grammar. The episode synopsis tells the brothers taking the news badly. Jon XI of A Dance with Dragons (site 325) orders it.',
+    },
+    '50:341': {
+      source: SHOW_OTHELL,
+      note: 'Show: the Game of Thrones Wiki’s Othell Yarwyck page, season 5 (GOT510): Othell helping to organise the mutiny against a Lord Commander thought to have forsaken the Watch, Jon trapped, Othell the second to stab him after Alliser, among Bowen Marsh, Olly and others, and the mutineers leaving Jon to bleed out; the episode synopsis has Olly bring the word of the uncle and the placard. Jon XIII of A Dance with Dragons (site 341) orders it.',
+    },
   },
   'bowen-marsh': {
     '41:22': {
@@ -1806,6 +1980,15 @@ export const GAME_OF_THRONES_SOURCES = {
     '41:49': {
       source: WALL_AGOT_48,
       note: 'Book only, Jon VI (site 49): Bowen assigns Sam to the library and rookery because Chett goes to the kennels, Dareon to Eastwatch and Jon to Mormont at his request, unlocks the three gates under the Wall, and declares Jon and Sam men of the Watch at the grove.',
+    },
+    // The Wall, the fifth stage (#1869).
+    '45:325': {
+      source: SHOW_BOWEN,
+      note: 'Show: the Game of Thrones Wiki’s Bowen Marsh page, season 5 (GOT505): Bowen sitting with Jon, Thorne and Othell Yarwyck, openly opposing the plan to let the wildlings settle south of the Wall, Sam citing the deserted Gift, and Bowen answering that the wildlings raided it, citing Olly’s village. Jon XI of A Dance with Dragons (site 325) orders it.',
+    },
+    '50:341': {
+      source: SHOW_BOWEN,
+      note: 'Show: the Game of Thrones Wiki’s Bowen Marsh page, season 5 (GOT510): Bowen helping to organise the mutiny against a Lord Commander thought to have forsaken the Watch, Jon tricked into a corner, Bowen the third to stab him after Alliser and Othell, looking somewhat remorseful, and the mutineers leaving Jon for dead; the episode synopsis has Olly lure Jon with word of the uncle and stab last. Jon XIII of A Dance with Dragons (site 341) orders it.',
     },
   },
   'jaremy-rykker': {
@@ -3681,6 +3864,15 @@ export const GAME_OF_THRONES_SOURCES = {
     '39:213': {
       source: WALL_213,
       note: 'Books only: Jon IX (site 213), cached synopsis: Jon brought by men from Eastwatch before Alliser and his new friend Janos, the charges of turncloak and oathbreaker, the captive Rattleshirt, Aemon unable to persuade Slynt, the former commander of the City Watch relishing punishing one of Ned Stark’s sons, the ice cell. Jon’s imprisoned step at 39 / 213 orders it.',
+    },
+    // The Wall, the fifth stage (#1869).
+    '42:223': {
+      source: SHOW_JANOS,
+      note: 'Show: the Game of Thrones Wiki’s Janos Slynt page, season 5 (GOT502): Janos supporting Alliser with a speech, mocking Sam over Gilly, Sam revealing that he cowered with Gilly and her baby during the attack, the room laughing, Janos calling it lies, and Jon winning; the episode synopsis gives the tie and Aemon’s vote. Jon XII of A Storm of Swords (site 223) orders it.',
+    },
+    '43:279': {
+      source: EPISODE_43,
+      note: 'Show: the Wall synopsis (GOT503): Janos given Greyguard to restore and man, refusing three times, insulting Jon after the warning, taken outside, Olly sent for the sword, Edd and others seizing him, his talk of important friends at court, his tears and pleas that he has always been afraid, and the single swing of Longclaw. Jon II of A Dance with Dragons (site 279) orders it, as his death step does.',
     },
   },
   'gendry': {
@@ -7269,6 +7461,27 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_220,
       note: 'Books only: Jon X (site 217), cached synopsis: the knights from the east and north, Mance captured. Jon XI (site 220), cached synopsis: Melisandre fetching Jon, Stannis knowing Janos and Ned, the offer to legitimize Jon as Lord of Winterfell, the wildlings in the Gift, the marriage to Val, the Lord of Light and the godswood, Jon asking for time. Episode 40, which adapts both chapters, orders it.',
     },
+    // The Wall, the fifth stage (#1869).
+    '41:282': {
+      source: EPISODE_41,
+      note: 'Show: the Wall synopsis (GOT501): Stannis on top of the Wall, his plan to retake the North from Roose Bolton with the free folk, Jon sent to persuade Mance to bend the knee for freedom and land, the refusal and the sentence, Mance before Stannis on the night of the execution wishing him luck in the wars to come, the pyre lit by Melisandre and Jon’s merciful arrow. Jon III of A Dance with Dragons (site 282), the burning, orders it.',
+    },
+    '42:223': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): Stannis showing Jon the reply of Lady Lyanna Mormont, ten years old, that the Mormonts know only the King in the North whose name is Stark, Jon on the northerners following only their own, and the offer to legitimize him as Jon Stark, Lord of Winterfell, if he leaves the Watch, to rally the North against the Boltons, Freys and Lannisters. Jon XII of A Storm of Swords (site 223), the episode’s choosing, orders it.',
+    },
+    '43:279': {
+      source: EPISODE_43,
+      note: 'Show: the Wall synopsis (GOT503): Stannis failing to talk Jon into the offer, Jon on the Watch’s neutrality and asking when Stannis will leave as the stores are short, Stannis leaving soon to face the Boltons before the snows trap him, the prisoners left to Jon, Alliser suggested for Eastwatch-by-the-Sea, and Stannis nodding in approval across the courtyard at Janos’s beheading. Jon II of A Dance with Dragons (site 279) orders it.',
+    },
+    '44:279': {
+      source: EPISODE_44,
+      note: 'Show: the Wall synopsis (GOT504): Stannis, Selyse and Shireen watching Jon train recruits, Selyse fearing Stannis wishes Jon were his son since she gave him only stillbirths, Stannis saying it was not her fault, Melisandre asking not to be left behind as at the Blackwater, Shireen asking if he is ashamed of her, the Dornish trader’s doll, the Stone Men of Valyria refused, every healer summoned, and the hug. Jon II of A Dance with Dragons (site 279) orders it.',
+    },
+    '45:314': {
+      source: EPISODE_45,
+      note: 'Show: the Wall synopsis (GOT505): Stannis in the library with Sam and Gilly, Randyll Tarly’s victory over Robert at Ashford, the White Walker killed with dragonglass, the dragonglass on Dragonstone and the order to keep researching, the march on Winterfell set for the next morning, Davos suggesting they wait for Jon, Stannis refusing to give the Boltons time and taking Selyse and Shireen, unsafe among criminals, and the army leaving with Stannis and Melisandre at its head. His march step is 45/314, which orders it.',
+    },
   },
   'melisandre': {
     '11:episode': {
@@ -7342,6 +7555,27 @@ export const GAME_OF_THRONES_SOURCES = {
     '40:220': {
       source: WALL_220,
       note: 'Books only: Davos VI (site 207), cached synopsis: Joffrey’s death told, Tommen to be named king, the request for the boy, the warning that she will pay with her life, the prophecy of 5,000 years, Edric gone and her reaction. Jon XI (site 220), cached synopsis: Melisandre arriving to take Jon from the yard to Stannis, the war she has seen in her flames. Episode 40, which adapts Jon XI, orders it.',
+    },
+    // The Wall, the fifth stage (#1869).
+    '41:282': {
+      source: EPISODE_41,
+      note: 'Show: the Wall synopsis (GOT501): Melisandre sent to fetch Jon, the ride up the Wall that discomfits him, Stannis wanting the free folk, Mance refusing and sentenced to burn, Melisandre lighting the pyre, Mance starting to scream and the arrow shot by Jon; the Melisandre page (GOT501) adds that she denounces him as a King of Lies and proclaims Stannis the one true king. Jon III of A Dance with Dragons (site 282) orders it.',
+    },
+    '44:279': {
+      source: EPISODE_44,
+      note: 'Show: the Wall synopsis (GOT504): Melisandre siding with Stannis on Shireen’s greyscale and her father’s blood, asking after Selyse leaves whether she will be left behind as at the Blackwater, Stannis assuring her she will come, her visit to Jon for Winterfell and his knowledge of the castle, life or death, the undone dress, Jon refusing for his vows and Ygritte, and her parting words, Ygritte’s. Jon I of A Dance with Dragons (site 275) is her approach in the books; Jon II (site 279) orders it, as the episode’s other Wall stories.',
+    },
+    '47:314': {
+      source: EPISODE_47,
+      note: 'Show: the In the North synopsis (GOT507): the camp in the storm, Stannis asking Melisandre if she is sure of victory, the vision in the flames he is no longer sure of, her assurance and the sacrifice of king’s blood that implies Shireen, and Stannis furious ordering her out. The King’s Prize of A Dance with Dragons (site 314), the snowstorm the episode lists, orders it, as Stannis’s march step and his Winterfell-group story of the episode do.',
+    },
+    '49:344': {
+      source: EPISODE_49,
+      note: 'Show: the In the North synopsis (GOT509): Melisandre gazing into her brazier as the tents burst into flames, the soldiers gathered at the pyre with Melisandre before it, Shireen tied to the stake and soothed, Stannis and Selyse in the crowd, the life offered to the Lord of Light to lift the blizzard, the pyre lit, Selyse rushing forward and restrained, and Shireen burning to death. Ordered at 344, as Shireen’s show death step and Stannis’s Winterfell-group story of the episode are (#852).',
+    },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the In the North synopsis (GOT510): Melisandre elated as the snow melts, half the men deserted, Selyse hanged, the general reporting Melisandre fled; the Wall synopsis (GOT510): her silent, despondent return to Castle Black, Davos asking after Shireen and letting her go. Ordered at 344, as Selyse’s show death step and Stannis’s Winterfell-group story of the episode are (#852).',
     },
   },
   'davos-seaworth': {
@@ -7425,6 +7659,27 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_207,
       note: 'Books only: Davos V (site 198), cached synopsis: Davos asking Melisandre why she needs Edric Storm’s life to raise the stone dragon and how her leeches caused the deaths of Robb, killed by Walder Frey, and Balon, fallen from a bridge, and Pylos showing him the letter from the Wall the king has not seen. Davos VI (site 207), cached synopsis: Pylos calling him the King’s Hand, Edric smuggled to Salladhor’s ship, Joffrey’s death and Edric’s escape told, Stannis drawing his sword, the letter read. Episode 33, which adapts both chapters, orders it.',
     },
+    // The Wall, the fifth stage (#1869).
+    '43:279': {
+      source: EPISODE_43,
+      note: 'Show: the Wall synopsis (GOT503): Davos, preparing to leave with Stannis, inviting Jon to ponder the second-to-last stanza of the oath, the shield that guards the realms of men, and assuring him that Stannis advises him because the king likes him; the Davos Seaworth and Olly pages (GOT503) add that he has Olly recite the oath and stops him at that line, which may mean more than guarding the realm from beyond the Wall. Jon II of A Dance with Dragons (site 279) orders it.',
+    },
+    '45:314': {
+      source: EPISODE_45,
+      note: 'Show: the Wall synopsis (GOT505): Stannis telling Davos they march on Winterfell the next morning, Davos suggesting they wait for Jon and the wildlings, Stannis refusing since delay helps the Boltons, Selyse and Shireen to come as they are not safe among criminals, and the army setting out with Stannis and Melisandre at its head. Stannis’s march step is 45/314, which orders it.',
+    },
+    '47:314': {
+      source: EPISODE_47,
+      note: 'Show: the In the North synopsis (GOT507): the camp in a violent snowstorm, Davos reporting forty horses dead and more to die by sunset, the Stormcrows fled in the night, his counsel to go back to Castle Black for want of food, Stannis refusing to be known as the king who ran and fearing years at Castle Black while the Boltons regain strength, and Davos leaving. The King’s Prize of A Dance with Dragons (site 314), the snowstorm the episode lists, orders it, as Stannis’s march step and his Winterfell-group story of the episode do.',
+    },
+    '49:344': {
+      source: EPISODE_49,
+      note: 'Show: the In the North synopsis (GOT509): Ramsay and twenty men burning the food and siege weapons, hundreds of horses dead, Davos on too little food to go back or forward, Stannis sending Davos to Castle Black to ask Jon for supplies rather than a messenger, and Davos’s goodbye to Shireen with the carved stag and his son Matthos’s wish that he learn to read. Ordered at 344, as Shireen’s show death step and Stannis’s Winterfell-group story of the episode are (#852).',
+    },
+    '50:341': {
+      source: EPISODE_50,
+      note: 'Show: the Wall synopsis (GOT510): Davos back at Castle Black on Stannis’s orders urging Jon to win the wildlings, Jon refusing as it is not their fight, Melisandre returning speechless and despondent, Davos pressing her about Shireen, her silence and empty look, and Davos letting her leave. Jon XIII of A Dance with Dragons (site 341), the episode’s Wall chapter, orders it.',
+    },
   },
   'cressen': {
     '11:episode': {
@@ -7485,6 +7740,23 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_25,
       note: 'Show: the Dragonstone synopsis and the Selyse Baratheon page: praying over a fire to the Lord of Light, the first visit since the battle, not to despair and he will be victorious, the confession cut short, Melisandre told her, no act in the Lord of Light’s service a sin, wept for joy at the son she never could give, the three stillborn sons in jars, given him nothing, Shireen a distraction, and not her place to question her king (GOT305). Davos III (site 169) orders it, as Stannis’s story at 25.',
     },
+    // The Wall, the fifth stage (#1869).
+    '42:223': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): Selyse interrupting Shireen’s lesson with Gilly, dismissing Sam and Gilly, and lecturing Shireen that wildlings could use Gilly to harm Stannis through her; Shireen doubting it. The Selyse Baratheon page (GOT502) adds that Stannis conquered Gilly’s people and that Selyse calls Shireen naive despite her reading. Jon XII of A Storm of Swords (site 223) orders it.',
+    },
+    '44:279': {
+      source: EPISODE_44,
+      note: 'Show: the Wall synopsis (GOT504): Selyse, Stannis and Shireen watching Jon train recruits, Selyse fearing Stannis wishes Jon were his son as she gave him only stillbirths and weakness, Stannis saying it was not her fault, Melisandre taking Stannis’s side on Shireen’s greyscale and her father’s blood, and Selyse departing. Jon II of A Dance with Dragons (site 279) orders it.',
+    },
+    '49:344': {
+      source: EPISODE_49,
+      note: 'Show: the In the North synopsis (GOT509): the soldiers at the pyre with Melisandre, Stannis and Selyse in the crowd, Shireen tied to the stake begging them, Selyse insisting aloud that the Lord of Light wants it, the pyre lit, Selyse breaking, rushing forward and begging, restrained, and sinking to the ground sobbing as Shireen burns. Ordered at 344, as Shireen’s show death step and Stannis’s Winterfell-group story of the episode are (#852).',
+    },
+    '50:344': {
+      source: EPISODE_50,
+      note: 'Show: the In the North synopsis (GOT510): the snow melting and Melisandre elated, Stannis still grieving and preparing to march, nearly half the men deserted, the sellswords with all the horses, the soldier reporting that Selyse hanged herself out of grief for her daughter, Stannis viewing her body, and the general reporting that Melisandre has fled. Her show death step is 50/344, which orders it.',
+    },
   },
   'shireen-baratheon': {
     '25:74': {
@@ -7498,6 +7770,19 @@ export const GAME_OF_THRONES_SOURCES = {
     '25:154': {
       source: DRAG_154,
       note: 'Books only: Davos II (site 154), cached synopsis: Shireen and Edric playing monsters and maidens with Patchface in Aegon’s Garden while Davos waits, the boy resembling Robert, his remark that his uncle Stannis should never have chopped off Davos’s fingers, and Axell arriving with queen’s men before he can say more. Edric and Axell open only at 180, so they are described. Episode 25, her show gate, orders it.',
+    },
+    // The Wall, the fifth stage (#1869).
+    '42:223': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): Shireen teaching Gilly to read with Sam present, Gilly asking about the greyscale scars and telling of her two sisters driven mad before Craster put them out of their misery, Selyse dismissing Sam and Gilly and warning Shireen that wildlings could use Gilly to harm Stannis through her, and Shireen doubting it. Jon XII of A Storm of Swords (site 223) orders it.',
+    },
+    '44:279': {
+      source: EPISODE_44,
+      note: 'Show: the Wall synopsis (GOT504): Shireen with her parents as Jon trains recruits, her visit to Stannis’s chambers, his apology for Castle Black, her gladness at not being left at Dragonstone as Selyse wanted, the question whether he is ashamed of her, the Dornish trader’s doll, the advice to send her to the Stone Men, every healer, apothecary and maester summoned, and the hug returned after a pause. Jon II of A Dance with Dragons (site 279) orders it.',
+    },
+    '49:344': {
+      source: EPISODE_49,
+      note: 'Show: the In the North synopsis (GOT509): Shireen reading of the Dance of the Dragons, Davos’s goodbye and the carved stag, Stannis visibly shaken asking about her reading, her answer that she would have chosen neither side, her wish to help as his daughter, the embrace and the plea for forgiveness, the soldiers tying her to the stake, her pleas to her mother and father, Melisandre lighting the pyre and her death. Her show death step is 49/344, which orders it.',
     },
   },
   'brienne-of-tarth': {
@@ -8252,6 +8537,19 @@ export const GAME_OF_THRONES_SOURCES = {
       source: EPISODE_39,
       note: 'Show: the synopsis (GOT409): Edd left in command atop the Wall, the scythe on its chain mowing down the climbers, the withdrawal into the Haunted Forest, Mance testing their defences. Episode 38’s synopsis (GOT408) has his wish to be burned by the last man alive. Jon VIII (site 208), which the episode adapts, orders it.',
     },
+    // The Wall, the fifth stage (#1869).
+    '43:279': {
+      source: SHOW_EDD,
+      note: 'Show: the Game of Thrones Wiki’s Eddison Tollett page, season 5 (GOT503): Edd sitting with Sam at the assignments and their puzzled look at Alliser named First Ranger, Janos refusing Greyguard, Thorne first blocking Edd and then stepping aside, Edd and two brothers bringing Janos out, Edd forcing him onto the block and watching the execution; the episode synopsis has Edd and others seizing Slynt. Jon II of A Dance with Dragons (site 279) orders it.',
+    },
+    '45:325': {
+      source: EPISODE_45,
+      note: 'Show: the Wall synopsis (GOT505): the brothers taking the alliance badly over the lives the wildlings took, Edd rejecting it because the wildlings killed Grenn and Pyp, and Jon going ahead since the White Walkers would kill the wildlings and raise them as wights; the Eddison Tollett page (GOT505) adds that he will follow Jon no matter what. Jon XI of A Dance with Dragons (site 325) orders it.',
+    },
+    '48:341': {
+      source: EPISODE_48,
+      note: 'Show: the Hardhome synopsis (GOT508): Edd sent to gather the dragonglass, the giant who keeps the arrowhead and answers him in the Old Tongue, Edd walking away, the attack, Edd, the giant and others trapped in the burning townhall, the dragonglass lost, the flight to the last boat and the dead rising; the Eddison Tollett page (GOT508) adds that Edd fights off wights and finds Jon. Jon XIII of A Dance with Dragons (site 341) orders it.',
+    },
   },
   'jarman-buckwell': {
     '11:87': {
@@ -8355,6 +8653,43 @@ export const GAME_OF_THRONES_SOURCES = {
     '40:219': {
       source: WALL_219,
       note: 'Books only: Samwell IV (site 219), cached synopsis: Gilly nursing both her son and Mance’s, Dalla dead in childbirth, the return to Castle Black, Val wanting to bring the baby to Mance and only Aemon allowed to see him, Sam thinking of sending Gilly and her son to Horn Hill with a letter claiming he fathered the boy. A Wiki of Ice and Fire’s Dalla page (cached): the birth during the battle beneath the Wall. Dalla’s death step at 40 / 219 orders it.',
+    },
+    // The Wall, the fifth stage (#1869).
+    '41:282': {
+      source: SHOW_GILLY,
+      note: 'Show: the Game of Thrones Wiki’s Gilly page, season 5 (GOT501): Gilly mending clothes in the courtyard, her fear of Alliser Thorne’s hatred and of being sent away, Sam renewing his promise, Gilly answering that he would be executed for breaking his vows, and Gilly turning away from Mance’s burning before the flames consume him, as the episode synopsis also tells. Jon III of A Dance with Dragons (site 282), the burning, orders it.',
+    },
+    '42:223': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): Shireen teaching Gilly to read in the library to Sam’s chagrin, Gilly asking about the greyscale scars, the wildlings having no word for it and two of her sisters driven mad by it before Craster put them out of their misery, Selyse dismissing Sam and Gilly and lecturing Shireen that wildlings could use Gilly to harm Stannis through her, and Shireen doubting it. Jon XII of A Storm of Swords (site 223), the episode’s choosing, orders it.',
+    },
+    '47:episode': {
+      source: EPISODE_47,
+      note: 'Show: the Wall synopsis (GOT507): the visit to the bedridden Aemon, Gilly’s son and Egg’s laugh, the warning to leave the Wall before winter, Gilly urging Sam to sleep and Sam staying, Aemon calling for Egg and dying, the pyre, the two brothers attacking Gilly, Sam beaten and Ghost coming to her rescue, and Gilly climbing on top of him as she tends his injuries. Samwell IV (site 261), Aemon’s death, orders it.',
+    },
+    '50:episode': {
+      source: SHOW_GILLY,
+      note: 'Show: the Wall synopsis of “Mother’s Mercy” (GOT510): Sam asking to go to Oldtown to replace Aemon since he cannot fight, his fear for Gilly and her child and his wish to take them, Jon on the Citadel and women and his amusement that it is too late; the Gilly page (GOT510) adds that Jon allows it and that Sam, Gilly and the baby depart. Samwell I (site 231), which the episode lists for the journey, orders it, as her step does.',
+    },
+    '50:chapter': {
+      source: WALL5_231,
+      note: 'Books: Samwell I (site 231), cached synopsis: Jon sending Gilly and the boy far from the Wall, Sam to the Citadel to replace Aemon, the voyage by sea from Eastwatch with Gilly, the baby and Aemon, Dareon to join them at Eastwatch, and Gilly begging Jon for a good wet nurse for the other baby the next morning. Her step is 50/231, which orders it.',
+    },
+    '43:241': {
+      source: WALL5_241,
+      note: 'Books: Samwell II (site 241), cached synopsis: the voyage to Braavos, Sam keeping Gilly calm and hoping for her happiness at Horn Hill, nothing consoling her, Dareon’s scorn, Aemon failing, the baby Dalla and Mance’s, Jon saving it from Melisandre’s fires, and Sam shocked at the cost to Gilly. Episode 43 lists the chapter and orders it.',
+    },
+    '42:252': {
+      source: WALL5_252,
+      note: 'Books: Samwell III (site 252), cached synopsis: the inn in Braavos, Gilly inconsolable, Dareon in the brothels, Aemon worsening, the coin spent on rooms, a healer and passage on the Lady Ushanora they could not board, Sam leaving that night for Dareon and the dragons, the fight at the Happy Port, the canal, and Xhondo, who knows of the dragons. Episode 42 lists the chapter and orders it.',
+    },
+    '47:chapter': {
+      source: WALL5_261,
+      note: 'Books: Samwell IV (site 261), cached synopsis: the prayers for Aemon off Dorne, the rum, Gilly on Melisandre and Aemon’s king’s blood and on Jon sending Aemon and Dalla’s boy away to save them, the name Aemon given at two (the story leaves out the rest of the name, whose Mondadori form is unchecked), the night below decks, Sam avoiding Gilly and Kojja Mo telling him Gilly knows they can never be man and wife. Episode 47 lists the chapter and orders it.',
+    },
+    '50:271': {
+      source: WALL5_271,
+      note: 'Books: Samwell V (site 271), cached synopsis: the Cinnamon Wind through the Redwyne Straits, twice evading and once driving off the ironmen’s longships, the ironborn holding towns around the Arbor and along the Mander, Oldtown at risk, Sam doubting Horn Hill’s safety with only a small regiment of guards, and Gilly safe aboard while he learns more in Oldtown. Her Oldtown step is 50/271, which orders it.',
     },
   },
   'qhorin-halfhand': {
@@ -9151,6 +9486,11 @@ export const GAME_OF_THRONES_SOURCES = {
       source: WALL_217,
       note: 'Books only: Jon X (site 217), cached synopsis: Jon sent by Janos to meet Mance and kill him, the Watch nearly out of provisions, the Horn of Winter and the Wall’s fall, the Others, the offer for passage south, the threat of the Horn of Joramun in three days, the attack from the east and north, the knights shouting Stannis, Mance surrounded and captured, Dalla giving birth with Val. His captured step is 40 / 217; episode 40 orders it.',
     },
+    // The Wall, the fifth stage (#1869).
+    '41:282': {
+      source: EPISODE_41,
+      note: 'Show: the Wall synopsis (GOT501): Stannis’s offer relayed by Jon, Mance refusing because kneeling would be unforgivable weakness before his people, the sentence of burning, Mance before Stannis wishing him luck in the wars to come, Melisandre lighting the pyre, and Jon’s arrow as Mance begins to scream, a death before the agony of the flames. Jon III of A Dance with Dragons (site 282) orders it, as his death step does.',
+    },
   },
   'tormund': {
     '23:151': {
@@ -9192,6 +9532,19 @@ export const GAME_OF_THRONES_SOURCES = {
     '40:217': {
       source: TORMUND_AWOIAF,
       note: 'Books only: A Wiki of Ice and Fire’s Tormund page (cached), A Storm of Swords section: the first to greet Jon, bringing him to Mance’s tent and defending his right to speak, the threat to have Tormund blow the Horn of Winter, the triple line of spearmen broken on the flank by Stannis’s knights. His escape is left out: the page cites it to Jon XI (site 220), past the pin. Jon X (site 217), cached synopsis, agrees on the parley and the attack. Episode 40, which adapts Jon X, orders it.',
+    },
+    // The Wall, the fifth stage (#1869).
+    '45:325': {
+      source: EPISODE_45,
+      note: 'Show: the Wall synopsis (GOT505): Jon offering Tormund the alliance (gates opened, land south of the Wall, the wildlings to fight the White Walkers beside the Watch), Tormund reluctant, his chains unlocked, the wildlings’ gathering place revealed, horses and men offered, ships needed, Jon to go as a guarantee against traps, and the ships to be borrowed from Stannis. Jon XI of A Dance with Dragons (site 325) orders it, as his release steps do.',
+    },
+    '48:341': {
+      source: EPISODE_48,
+      note: 'Show: the Hardhome synopsis (GOT508): the arrival with Jon, the Lord of Bones (unnamed here, his show side closed) insulting Tormund and beaten to death with his staff, the elders moving on Jon over Mance and Tormund vouching for him, some convinced and others leaving, the attack, Jon and Tormund fighting, the flight with Edd to the last boat and the dead rising. Jon XIII of A Dance with Dragons (site 341) orders it.',
+    },
+    '49:330': {
+      source: EPISODE_49,
+      note: 'Show: the Wall synopsis (GOT509): Jon, Tormund and the few thousand survivors before the gates, Alliser hesitating and giving the order, thousands coming through with women, children and the giant, and the brothers glaring. Jon XII of A Dance with Dragons (site 330) orders it.',
     },
   },
   'orell': {
@@ -9504,6 +9857,67 @@ export const GAME_OF_THRONES_SOURCES = {
     '47:269': {
       source: KL5_269,
       note: 'Books only: Cersei X (site 269), cached synopsis: Margaery and her cousins imprisoned at the Great Sept; Qyburn tells the imprisoned Cersei that he delivered the Blue Bard to the High Septon and that, despite the Faith’s torture, the singer is still singing the song they taught him, and that Margaery will be tried by the same court as Cersei. Episode 47 adapts the chapter.',
+    },
+  },
+  // The Wall (#1869).
+  'olly': {
+    '43:279': {
+      source: SHOW_OLLY,
+      note: 'Show: the Game of Thrones Wiki’s Olly page, season 5 (GOT503): Olly named Jon’s steward, present at the meeting with Stannis and Davos, reciting the oath for Davos, at the meeting where Janos refuses Greyguard, sent to bring Longclaw, and witnessing the execution; the episode synopsis has Jon call for Olly to fetch his sword. Jon II of A Dance with Dragons (site 279) orders it, as his gate and steward step do.',
+    },
+    '45:325': {
+      source: SHOW_OLLY,
+      note: 'Show: the Game of Thrones Wiki’s Olly page, season 5 (GOT505): Jon’s suggestion to let the wildlings through, Bowen Marsh on what the wildlings did to Olly’s family and friends in the Gift, Olly asking in Jon’s office whether he means to lure them into a trap, and Jon denying it, since the Watch needs every help against the White Walkers. Jon XI of A Dance with Dragons (site 325) orders it.',
+    },
+    '48:341': {
+      source: EPISODE_48,
+      note: 'Show: the Wall synopsis (GOT508): Olly bringing food after hearing what happened, Gilly leaving, his concern over the alliance and over Tormund, who led the raid that killed his parents, Sam’s reassurance that without Jon’s success neither the Watch nor Westeros stands a chance, Jon always coming back, and Olly unconvinced. Jon XIII of A Dance with Dragons (site 341) orders it.',
+    },
+    '49:330': {
+      source: SHOW_OLLY,
+      note: 'Show: the Game of Thrones Wiki’s Olly page, season 5 (GOT509): Olly among the black brothers looking with disgust at the wildlings and their Lord Commander when Jon lets them in, and walking away angrily when Jon smiles at him; the episode synopsis has Alliser open the gate. Jon XII of A Dance with Dragons (site 330) orders it.',
+    },
+    '50:341': {
+      source: EPISODE_50,
+      note: 'Show: the Wall synopsis (GOT510): Olly telling Jon that a wildling knows where his missing uncle is, Jon rushing out with Thorne, the placard reading traitor, Thorne stabbing first, the others one after another, a tearful Olly last, Jon gasping his name and the final blow, and Jon left to die alone in the snow; the Olly page (GOT510) names the uncle Benjen. Jon XIII of A Dance with Dragons (site 341) orders it, as his mutiny step does.',
+    },
+  },
+  'denys-mallister': {
+    '42:222': {
+      source: EPISODE_42,
+      note: 'Show: the Wall synopsis (GOT502): Janos naming Alliser, another brother naming Denys Mallister, Commander of the Shadow Tower, Sam naming Jon, the tie and Aemon’s vote; the Denys Mallister page (GOT502) adds that he loses to Jon and salutes him. Samwell V of A Storm of Swords (site 222), the choosing the episode adapts, orders it, as his gate does.',
+    },
+  },
+  'xhondo': {
+    '42:252': {
+      source: XHONDO5_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s Xhondo page (cached), citing Samwell III (site 252): playing tiles at the Happy Port while Sam fights Dareon, who is giving up the Watch, Sam thrown into the canal and nearly drowned, Xhondo diving in, pulling him out and pounding the water from his lungs, and telling him he knows of the dragons Sam sought for Aemon. Episode 42 lists the chapter and orders it, as his gate does.',
+    },
+    '47:261': {
+      source: XHONDO5_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s Xhondo page (cached), citing Samwell IV (site 261): his news of Daenerys’s dragons, seen in Qarth, reviving Aemon, Xhondo translating for Quhuru Mo as Sam pays almost all he has for passage, the sword and scabbard given for the ruined feather cloak, the cask of spiced rum after the funeral, and Xhondo dragging Sam to Kojja Mo. Episode 47 lists the chapter and orders it.',
+    },
+    '50:271': {
+      source: XHONDO5_AWOIAF,
+      note: 'Books: A Wiki of Ice and Fire’s Xhondo page (cached), citing Samwell V (site 271): Xhondo and Sam viewing the wreckage of a sea battle in the Whispering Sound, Sam wondering who would raid so close to Oldtown, and Xhondo pointing out a half-sunken longship with a banner they do not recognize; the chapter’s cached synopsis gives the passage through the Redwyne Straits. Episode 50 orders it, as Samwell V’s records are.',
+    },
+  },
+  'pate': {
+    '41:226': {
+      source: WALL5_226,
+      note: 'Books: the prologue of A Feast for Crows (site 226), cached synopsis: Pate with his fellow students at the Quill and Tankard, the talk of dragons and the news that Daenerys lives, the alchemist’s promise of gold for an iron item, the key and the silver stolen from Walgrave’s strongbox, the night ending with no alchemist, the meeting in the street, the alley, the coin, the key, and Pate light-headed and dead on the cobblestones. Alleras and Marwyn go unnamed: their book gates are 271. Episode 41 orders it, as his gate does.',
+    },
+  },
+  'marwyn': {
+    '50:271': {
+      source: WALL5_271,
+      note: 'Books: Samwell V (site 271), cached synopsis: Marwyn the Mage ushering Sam and Alleras into his chambers, the Valyrians’ magical use of dragonglass and Sam’s interest in the obsidian candle, Aemon’s belief about Daenerys, prophecy as fickle and treacherous, the archmaesters who might have killed Aemon, Alleras told to look after Sam, Marwyn leaving for Slaver’s Bay ahead of the other archmaesters, and his advice on the chain and on silence. Episode 50 orders it, as his gate does.',
+    },
+  },
+  'alleras': {
+    '50:271': {
+      source: WALL5_271,
+      note: 'Books: Samwell V (site 271), cached synopsis: Sam waiting at the Seneschal’s Court, Alleras asking a penny to get past the acolyte and introducing himself as the Sphinx, Sam’s story without his sworn secrets, Aemon’s plea about Daenerys, the Seneschal to be forgotten and Marwyn the one who will believe, Alleras told to look after Sam, and the meeting no chance, as the Mage knew Sam was coming. Episode 50 orders it, as his gate does.',
     },
   },
 }
