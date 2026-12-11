@@ -282,7 +282,7 @@ export const season5Chronicles = {
       { it: 'Leggere una bugia', en: 'Reading a lie' },
       {
         it: 'L’Orfana serve nella Casa del Bianco e del Nero, dove [[arya-stark|Arya]] viene accolta. Quando Arya diventa novizia, il vecchio sacerdote del tempio fa sì che l’Orfana e Arya si insegnino a vicenda le loro lingue. Mentre Arya impara il braavosiano, l’Orfana le insegna a leggere una bugia su un volto. L’Orfana sembra una bambina pallida, ma Arya scopre che l’Orfana ha ben più di trent’anni: ha preso dei veleni come parte del proprio sacrificio per diventare una degli Uomini senza volto.',
-        en: 'The waif serves in the House of Black and White, where [[arya-stark|Arya]] is taken in. Once Arya is a novice, the temple’s old priest has the waif and Arya teach each other their languages. As Arya learns Braavosi, the waif teaches her to read a lie on a face. The waif looks like a pale little girl, but Arya learns that the waif is well over thirty: she has taken poisons as part of her sacrifice to become one of the Faceless Men.',
+        en: 'The waif serves in the House of Black and White, where [[arya-stark|Arya]] is taken in. Once Arya is a novice, the temple’s old priest has the waif and Arya teach each other their languages. As Arya learns Braavosi, the waif teaches her to read a lie on a face. The waif looks like a pale little girl, but Arya learns that the waif is well over thirty: the waif has taken poisons as part of her sacrifice to become one of the Faceless Men.',
       },
     ),
     inBooks(
@@ -290,14 +290,14 @@ export const season5Chronicles = {
       { it: 'La storia dell’Orfana', en: 'The waif’s story' },
       {
         it: 'Alla luna nera l’Orfana insegna ad [[arya-stark|Arya]] a riconoscere alcuni veleni. Poi l’Orfana racconta come è arrivata lei al tempio: è la figlia maggiore di un’antica casata, e quando la matrigna ha avuto una figlia propria, la matrigna ha cercato di avvelenare l’Orfana. Il padre dell’Orfana ha dato due terzi delle proprie ricchezze alla Casa del Bianco e del Nero, e poco dopo la matrigna era morta. L’Orfana ammette che una parte della storia è una bugia. Prima che Arya possa indovinare quale, arriva il vecchio sacerdote. Il sacerdote interroga Arya, poi fa portare ad Arya dall’Orfana del latte caldo per aiutarla a dormire. La mattina dopo Arya si sveglia cieca.',
-        en: 'At the black moon the waif teaches [[arya-stark|Arya]] to know certain poisons. Then the waif tells how she came to the temple: she is the eldest child of an ancient house, and when her stepmother had a daughter of her own, the stepmother tried to poison the waif. The waif’s father gave two-thirds of his wealth to the House of Black and White, and soon the stepmother was dead. The waif admits that part of the tale is a lie. Before Arya can guess which part, the old priest comes. The priest questions Arya, then has the waif bring Arya warm milk to help her sleep. The next morning Arya wakes blind.',
+        en: 'At the black moon the waif teaches [[arya-stark|Arya]] to recognize certain poisons. Then the waif tells how she came to the temple: she is the eldest child of an ancient house, and when her stepmother had a daughter of her own, the stepmother tried to poison the waif. The waif’s father gave two-thirds of his wealth to the House of Black and White, and soon the stepmother was dead. The waif admits that part of the tale is a lie. Before Arya can guess which part, the old priest comes. The priest questions Arya, then has the waif bring Arya warm milk to help her sleep. The next morning Arya wakes blind.',
       },
     ),
   ],
   'ternesio-terys': [
     inBooks(
       [42, 232],
-      { it: 'Sotto il Titano', en: 'Under the Titan' },
+      { it: 'Ritorno a Braavos', en: 'Home to Braavos' },
       {
         it: 'Ternesio Terys è il capitano della nave braavosiana che porta [[arya-stark|Arya]] attraverso il Mare Stretto. Arya voleva che il capitano la portasse alla Barriera, ma la nave torna a casa, a Braavos. Durante il viaggio il capitano e i marinai cercano di farle imparare i loro nomi, e molti dell’equipaggio sembrano avere paura di lei. Il figlio minore del capitano racconta ad Arya di Braavos e del Titano che ne sorveglia il porto. All’arrivo, Ternesio fa portare Arya a terra in barca dal figlio maggiore prima che salgano a bordo gli uomini della dogana, e il figlio la lascia al molo della Casa del Bianco e del Nero.',
         en: 'Ternesio Terys is the captain of the Braavosi ship that carries [[arya-stark|Arya]] across the narrow sea. Arya wanted the captain to sail for the Wall, but the ship is going home to Braavos. On the voyage the captain and his sailors try to make Arya learn their names, and many of the crew seem afraid of her. The captain’s younger son tells Arya about Braavos and the Titan that guards its harbour. When they arrive, Ternesio has his elder son row Arya ashore before the customs men come aboard, and the son leaves her at the quay of the House of Black and White.',

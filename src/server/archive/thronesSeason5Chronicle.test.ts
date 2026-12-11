@@ -904,6 +904,13 @@ const STORIES: Row[] = [
   {
     id: 'meryn-trant',
     medium: 'show',
+    episode: 44,
+    chapter: 344,
+    title: 'Bound for Braavos',
+  },
+  {
+    id: 'meryn-trant',
+    medium: 'show',
     episode: 49,
     chapter: 344,
     title: 'Mace’s escort',
@@ -934,7 +941,7 @@ const STORIES: Row[] = [
     medium: 'books',
     episode: 42,
     chapter: 232,
-    title: 'Under the Titan',
+    title: 'Home to Braavos',
   },
   {
     id: 'brusco',

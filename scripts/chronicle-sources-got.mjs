@@ -3858,6 +3858,10 @@ export const GAME_OF_THRONES_SOURCES = {
       note: `Episode 10 (GOT110 on the Meryn page): Joffrey shows Sansa her father’s head, she answers that Robb may bring her his, and Meryn strikes her on his order. The Ice and Fire Wiki’s Meryn page: he beats Sansa on Joffrey’s orders; the reviewed pins at 10/68. ${PAST_CHAPTER_PAGES}`,
     },
     // Braavos, the fifth stage (#1868), the show's alone.
+    '44:344': {
+      source: EPISODE_44,
+      note: 'Show: the King’s Landing synopsis (GOT504): at the small council Mace, master of coin, reports the Iron Bank calling in a tenth of the crown’s debts, of which the crown can afford half; Cersei refuses the Tyrells fronting the money and sends Mace himself to Braavos to negotiate for more time, with Ser Meryn of the Kingsguard to guard him. His role step sits at the same pair (#852).',
+    },
     '49:344': {
       source: EPISODE_49,
       note: 'Show: the Braavos synopsis (GOT509): Mace sent by Cersei to treat with the Iron Bank, Meryn commander of his guards stepping off the boat; at night Meryn and a few Lannister guards leaving Mace for a brothel, the madam’s girls turned down as too old, the best and most expensive among them, a very young girl accepted and another wanted the next day, the brief look at Arya shrugged off. Sons of the Harpy (GOT504) has Cersei send him with Mace. The episode page gives the escort to the Epilogue of A Dance with Dragons (site 344), which orders it (#852), as his Braavos step does.',
