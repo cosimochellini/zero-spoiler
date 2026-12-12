@@ -5,6 +5,7 @@ import { archiveIn } from '~/data/source'
 import type { Entity, SeriesArchive } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import { hasPage } from '~/lib/progress/series'
+import type { Gated } from '~/lib/progress/spoiler'
 import { localeAlternates } from '~/lib/seo/paths'
 import { absoluteUrl } from '~/lib/seo/site'
 import { recordImages } from '~/lib/seo/socialImage'
@@ -45,26 +46,20 @@ function pathsFor(
 }
 
 /**
- * The regions whose page (#1921) opens with no bookmark: the regions of the
- * places open at the demo's end, as the places page lists them, that have an
- * outline and a name. The same rule as `regionPage` (`reads: 'list'`), which
- * the sitemap may not import: a route's chunk never loads a projection
- * (`gate:archive`). `sitemap.test.ts` holds the two equal. None for a world
- * that draws its own regions, which has no region pages.
+ * The regions whose page (#1921) a reader with no bookmark gets on a page
+ * drawn at `point` (`revealAt`): the regions of the places open there, as the
+ * places page lists them, that have an outline and a name. The same rule as
+ * `regionPage` (`reads: 'list'`), which the sitemap may not import: a route's
+ * chunk never loads a projection (`gate:archive`). `sitemap.test.ts` holds
+ * the two equal at the demo's end, and holds this one to its pins in each
+ * unit. None for a world without region pages (`hasRegionPages`).
  */
-function regionPagesOf(archive: SeriesArchive): string[] {
-  const { series } = archive
+export function regionPagesOf(archive: SeriesArchive, point: Gated): string[] {
   const told = archiveIn(archive, null)
-  if (!series.features.worldMap || told.regionShapesFor === undefined) {
+  if (told.regionShapesFor === undefined) {
     return []
   }
-  const at = revealAt(
-    {
-      revealedAtEpisode: series.demoLastEpisode,
-      revealedAtChapter: series.demoLastChapter,
-    },
-    series,
-  )
+  const at = revealAt(point, archive.series)
   const words = new Set(
     told.places.flatMap((place) =>
       at.sees(place) ? (told.placeDossierOf(place)?.region ?? []) : [],
@@ -80,8 +75,34 @@ function regionPagesOf(archive: SeriesArchive): string[] {
   return ids
 }
 
+/**
+ * Whether a series' regions have pages: a world map, and region outlines on
+ * the server. The region route's guard reads its own flag, `regionPages` on
+ * the client world map (`beforeRegionLoad`), which the server may not
+ * import; `sitemap.test.ts` holds the two equal for every series, so the
+ * sitemap never lists an address that route answers with a 404.
+ */
+export function hasRegionPages(archive: SeriesArchive): boolean {
+  return (
+    archive.series.features.worldMap
+    && archiveIn(archive, null).regionShapesFor !== undefined
+  )
+}
+
+/** The region pages a series lists: those open at the demo's end. */
+function listedRegionsOf(archive: SeriesArchive): string[] {
+  const { series } = archive
+  if (!hasRegionPages(archive)) {
+    return []
+  }
+  return regionPagesOf(archive, {
+    revealedAtEpisode: series.demoLastEpisode,
+    revealedAtChapter: series.demoLastChapter,
+  })
+}
+
 /** Only the pages the series declares get addresses. */
-function suffixes(archive: ReaderArchive, filed: SeriesArchive): Suffix[] {
+function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
   const { abilities, characters, fruits, places, ships, series } = archive
   const { slug } = series
   return [
@@ -93,9 +114,7 @@ function suffixes(archive: ReaderArchive, filed: SeriesArchive): Suffix[] {
     ...(hasPage(series, 'places') ?
       [
         ...pathsFor('/places', [...places, ...ships], slug),
-        ...regionPagesOf(filed).map((region) => ({
-          path: `/places/regions/${region}`,
-        })),
+        ...regions.map((region) => ({ path: `/places/regions/${region}` })),
       ]
     : []),
     ...(hasPage(series, 'filler') ? [{ path: '/filler' }] : []),
@@ -133,7 +152,8 @@ function entryFor(path: string, image?: string): string {
 
 function seriesEntries(filed: SeriesArchive): string[] {
   const archive = withFeatures(filed)
-  return suffixes(archive, filed).flatMap(({ path, image }) =>
+  const regions = listedRegionsOf(filed)
+  return suffixes(archive, regions).flatMap(({ path, image }) =>
     LOCALES.map((locale) =>
       entryFor(`/${archive.series.slug}/${locale}${path}`, image),
     ),
