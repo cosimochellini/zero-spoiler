@@ -41,14 +41,16 @@ The `Check` column says what the pin waits for:
 - **books, _Dance_** and **show, season 6**: a one-medium pin inside the stage.
   Check it against its chapter or episode.
 
-Where a record's two media split between groups, its pins follow the medium
-inside the window: Tyrion's and Jorah's book side is #1989's and their show side
-#1988's; Varys's book side #1983's, show side #1988's; Davos's book side
-#1985's, show side #1984's; Asha's book side #1985's, show side #1990's to
-episode 56 and #1988's from 57; Theon's book side #1985's, show side #1985's to
-53, #1990's to 56 and #1988's from 57; Jaime's book side #1990's, show side
-#1983's to 56 and #1990's from 57; Brienne's and Podrick's book side #1990's,
-show side #1985's to 56 and #1990's from 57.
+Where a record's two media split between groups, each pin goes to the group of
+whichever of its two numbers falls inside the window, whatever the pin's own
+medium, so a show-only or book-only row can sit in the other medium's group. The
+tables are authoritative; in broad terms: Tyrion's and Jorah's book side is
+#1989's and their show side #1988's; Varys's book side #1983's, show side
+#1988's; Davos's book side #1985's, show side #1984's; Asha's book side #1985's,
+show side #1990's to episode 56 and #1988's from 57; Theon's book side #1985's,
+show side #1985's to 53, #1990's to 56 and #1988's from 57; Jaime's book side
+#1990's, show side #1983's to 56 and #1990's from 57; Brienne's and Podrick's
+book side #1990's, show side #1985's to 56 and #1990's from 57.
 
 ## Why #1939 is split
 
