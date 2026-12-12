@@ -609,7 +609,7 @@ Sunspear books-only ones. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-places.md`.
 
 The sixth stage, season 6 and the whole of _A Dance with Dragons_, prologue to
-epilogue (episodes 51–60, site chapters 272–344), is filed under #1937 in
+epilogue (episodes 51–60, site chapters 272–344), is being filed under #1937 in
 `records/season-6.ts` and its `SEASON_6_PLACES`. It finishes the books; seasons
 7 and 8 are later, show-only stages. The heading's drawing, a weirwood heart
 tree, is in `art/seasons.ts` and stays out of the archive until the season files
