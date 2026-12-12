@@ -58,7 +58,7 @@ a reason (owner, #851). Every other record takes another tint.
   comet for season 2. It shows from the season's first episode and chapter, so
   it holds no reveal of the season in either medium, and it is drawn like a
   place. It lands with the season's first records or before them (seasons 4
-  and 5 came with their archive prep, #1740 and #1835):
+  to 6 came with their archive prep, #1740, #1835 and #1938):
   `src/data/series/index.test.ts` fails on a filed season with no drawing, and
   `game-of-thrones/archive.ts` keeps the drawing of a season with no record
   out of the archive, so its own test (`thronesSeasonNHeading.test.ts`) holds
