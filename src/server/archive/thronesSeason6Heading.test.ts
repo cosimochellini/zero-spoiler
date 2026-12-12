@@ -60,9 +60,15 @@ describe('the sixth season’s heading', () => {
   it.each([
     // Each medium's frame turns to season 6 with that medium's first season-6
     // record: the filing child that files it moves its row to `season-6` and
-    // `vermilion`, the other row staying until that medium has one too.
+    // `vermilion`, the other row staying until that medium has one too. The
+    // books' first is a place (#1941); the show's waits for a character.
     { unit: 'episode', count: LAST_EPISODE, season: 'season-5', tint: 'teal' },
-    { unit: 'chapter', count: LAST_CHAPTER, season: 'season-5', tint: 'teal' },
+    {
+      unit: 'chapter',
+      count: LAST_CHAPTER,
+      season: 'season-6',
+      tint: 'vermilion',
+    },
   ] as const)(
     'frames a reader at $unit $count in $season',
     ({ unit, count, season, tint }) => {

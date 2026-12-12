@@ -616,6 +616,14 @@ tree, is in `art/seasons.ts` and stays out of the archive until the season files
 a record (#1938). The stage's chronicle notes are in
 `scripts/chronicle-sources-got-6.mjs`.
 
+The stage's places (#1941) add the places a scene is set in for the first time,
+each with its own drawing and a point on the map. Season 6 names none of the new
+places it visits on screen, so all nine are the books' alone: Ghoyan Drohe,
+Chroyane, Selhorys and Volon Therys down the Rhoyne, Sisterton on the Three
+Sisters, Raventree Hall and Pennytree in the Riverlands, the Isle of Cedars and
+Griffin's Roost. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-places.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -954,11 +962,11 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 432                                                                                     |
+| Records                | 441                                                                                     |
 | Characters             | 304                                                                                     |
-| Places                 | 128                                                                                     |
-| Saga modules           | 5                                                                                       |
-| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 281 redrawings of 200 records |
+| Places                 | 137                                                                                     |
+| Saga modules           | 6                                                                                       |
+| Line drawings          | 447, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
 | Dated timelines        | 1532                                                                                    |
 | Affiliation steps      | 364                                                                                     |

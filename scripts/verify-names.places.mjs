@@ -96,6 +96,8 @@ export const PLACE_ITALIAN_TITLES = {
     // #1838: the fifth stage's places.
     'hardhome': `${PLACES}#Aspra Dimora`,
     'rhoyne': `${PLACES}#Rhoyne`,
+    // #1941: the sixth stage's places.
+    'chroyane': `${PLACES}#Chroyane`,
   },
 }
 
@@ -275,4 +277,16 @@ export const PLACE_NAMES_KEPT = {
   // #1838: Sow's Horn is the Italian Game of Thrones Wiki's Casa Hogg page's
   // form.
   'sows-horn': 'Corno di Scrofa',
+  // #1941: the sixth stage's places with no section of their own, each the
+  // Italian Game of Thrones Wiki's page (Sisterton its Scudo di Sisterton
+  // page, Selhorys its Qavo Nogarys page, the Isle of Cedars its Ghozai
+  // page). The Mondadori forms are unchecked.
+  'ghoyan-drohe': 'Ghoyan Drohe',
+  'sisterton': 'Sisterton',
+  'selhorys': 'Selhorys',
+  'volon-therys': 'Volon Therys',
+  'raventree-hall': 'Raventree Hall',
+  'pennytree': 'Pennytree',
+  'isle-of-cedars': 'Isola dei Cedri',
+  'griffins-roost': 'Posatoio del Grifone',
 }
