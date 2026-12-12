@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { loadMapWorld } from '~/components/maps'
 import { SERIES } from '~/data/series'
 import { characters } from '~/data/series/one-piece/characters'
 import { fruits } from '~/data/series/one-piece/fruits'
@@ -9,7 +10,7 @@ import { readerAt } from '~/server/archive/endpoint.server'
 import { regionPage } from '~/server/archive/regionPage.server'
 import { loadedSeries } from '~/test/series'
 
-import { sitemapXml } from './sitemap.server'
+import { hasRegionPages, regionPagesOf, sitemapXml } from './sitemap.server'
 
 /** The series filed but not open: none once every series has opened. */
 const CLOSED = SERIES.filter(({ open }) => !open)
@@ -42,6 +43,55 @@ const THRONES_REGIONS = [
 
 /** Game of Thrones' demo: its first season, and the first book's end. */
 const THRONES_DEMO = { episode: 10, chapter: 73 } as const
+
+/**
+ * A point past every gate in one unit, so a page drawn there is held back
+ * by the other unit alone.
+ */
+const PAST = Number.MAX_SAFE_INTEGER
+
+/**
+ * The four edges of each pinned region, one unit at a time: open at its
+ * first place's episode or chapter, closed one before it. A rule that reads
+ * one unit only, or `<` for `<=`, fails one of them.
+ */
+const REGION_EDGES = THRONES_REGIONS.flatMap(
+  ({ region, episode, chapter }) =>
+    [
+      {
+        region,
+        unit: 'episode',
+        at: episode,
+        opens: true,
+        episode,
+        chapter: PAST,
+      },
+      {
+        region,
+        unit: 'episode',
+        at: episode - 1,
+        opens: false,
+        episode: episode - 1,
+        chapter: PAST,
+      },
+      {
+        region,
+        unit: 'chapter',
+        at: chapter,
+        opens: true,
+        episode: PAST,
+        chapter,
+      },
+      {
+        region,
+        unit: 'chapter',
+        at: chapter - 1,
+        opens: false,
+        episode: PAST,
+        chapter: chapter - 1,
+      },
+    ] as const,
+)
 
 const REGION_ADDRESS = /\/places\/regions\/(?<region>[^/<]+)$/u
 
@@ -316,6 +366,31 @@ describe('the sitemap', () => {
       for (const locale of ['en', 'it']) {
         expect(listedRegions(series, locale)).toStrictEqual([])
       }
+    }
+  })
+
+  it.each(REGION_EDGES)(
+    'opens $region at its first place’s $unit, and not one before: $unit $at',
+    ({ region, opens, episode, chapter }) => {
+      const { archive } = loadedSeries('game-of-thrones')
+      const listed = regionPagesOf(archive, {
+        revealedAtEpisode: episode,
+        revealedAtChapter: chapter,
+      })
+
+      expect(listed.includes(region)).toBe(opens)
+    },
+  )
+
+  it('gives region pages to the series whose world map links them, and no other', async () => {
+    for (const { open, slug } of SERIES) {
+      if (!open) {
+        continue
+      }
+      const { archive } = loadedSeries(slug)
+      const world = await loadMapWorld(slug)
+
+      expect(hasRegionPages(archive), slug).toBe(world?.regionPages === true)
     }
   })
 })
