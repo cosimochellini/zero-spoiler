@@ -29,7 +29,7 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   // The world map names regions alone, each a link to its own page, which
   // names its places (#1921).
   'chart.regionOpen': '{name}, mappa della regione',
-  'region.pageTitle': '{name} | Zero Spoiler',
+  'region.pageTitle': '{name} | {series} | Zero Spoiler',
   'region.pageDescription':
     '{name}: la mappa della regione e i luoghi fino al tuo segnalibro.',
   'characters.count':

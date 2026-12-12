@@ -131,6 +131,24 @@ describe('the pages the design gate scans', () => {
     expect(landing).not.toContain('/saga/en/places/regions/north')
   })
 
+  it('takes no region page the sitemap lists for a record of its kind', () => {
+    const { bookmarked } = pagesOf(
+      sitemapOf([
+        '/saga/en',
+        '/saga/en/characters',
+        '/saga/en/characters/hero',
+        '/saga/en/places',
+        '/saga/en/places/regions/north',
+        '/saga/en/places/harbour',
+      ]),
+      { saga: { ep: 40, characters: 'hero' } },
+      'en',
+    )
+
+    expect(pathsOf(bookmarked)).toContain('/saga/en/places/harbour')
+    expect(pathsOf(bookmarked)).not.toContain('/saga/en/places/regions')
+  })
+
   it('names a kind it opens on the first record for want of a sample', () => {
     const { bookmarked, thin } = pagesOf(
       sitemapOf([...SAGA, '/saga/en/crews', '/saga/en/crews/first']),

@@ -35,7 +35,7 @@ export const gameOfThronesEn = {
   // The world map names regions alone, each a link to its own page, which
   // names its places (#1921).
   'chart.regionOpen': '{name}, map of the region',
-  'region.pageTitle': '{name} | Zero Spoiler',
+  'region.pageTitle': '{name} | {series} | Zero Spoiler',
   'region.pageDescription':
     '{name}: the region’s map and its places up to your bookmark.',
   'characters.count':

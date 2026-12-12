@@ -60,7 +60,7 @@ function seriesPages(slug, own, sample) {
         [index, { path: `${root}/${kind}/${id}`, id }]
       )
   })
-  // Pages behind the sample's bookmark the sitemap cannot list (#1921).
+  // Region pages (#1921) are scanned from here; `pagesOf` drops the sitemap's.
   const more = extra.map((page) => ({ path: `${root}/${page}` }))
   return { pages: [{ path: root }, ...pages, ...more], thin }
 }
@@ -106,7 +106,7 @@ export function pagesOf(sitemap, samples, locale) {
     const sample = samples[slug] ?? {}
     const series = seriesPages(
       slug,
-      paths.filter((parts) => parts[0] === slug),
+      paths.filter((parts) => parts[0] === slug && parts.length < 5),
       sample,
     )
     thin.push(...series.thin)

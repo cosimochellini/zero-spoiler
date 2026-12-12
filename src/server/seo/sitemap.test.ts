@@ -5,6 +5,9 @@ import { characters } from '~/data/series/one-piece/characters'
 import { fruits } from '~/data/series/one-piece/fruits'
 import { places, ships } from '~/data/series/one-piece/places'
 import { SITE_ORIGIN } from '~/lib/seo/site'
+import { readerAt } from '~/server/archive/endpoint.server'
+import { regionPage } from '~/server/archive/regionPage.server'
+import { loadedSeries } from '~/test/series'
 
 import { sitemapXml } from './sitemap.server'
 
@@ -16,6 +19,73 @@ const LOCALE_COUNT = 2
 
 const document = await sitemapXml()
 
+/**
+ * The pins: every region of Game of Thrones' map with a page (#1921), and
+ * the episode and the chapter of the first place filed under it, the same
+ * snapshot as `REGION_PINS` in `regionPage.test.ts`. A region's page is
+ * listed when both are inside the demo (`THRONES_DEMO`), where a page with
+ * no bookmark is drawn; the sea has no page.
+ */
+const THRONES_REGIONS = [
+  { region: 'beyond-the-wall', episode: 1, chapter: 1 },
+  { region: 'the-north', episode: 1, chapter: 2 },
+  { region: 'the-westerlands', episode: 1, chapter: 3 },
+  { region: 'essos', episode: 1, chapter: 3 },
+  { region: 'the-crownlands', episode: 1, chapter: 4 },
+  { region: 'the-riverlands', episode: 2, chapter: 3 },
+  { region: 'the-reach', episode: 3, chapter: 22 },
+  { region: 'the-vale', episode: 4, chapter: 14 },
+  { region: 'the-iron-islands', episode: 4, chapter: 25 },
+  { region: 'the-stormlands', episode: 13, chapter: 96 },
+  { region: 'dorne', episode: 31, chapter: 197 },
+] as const
+
+/** Game of Thrones' demo: its first season, and the first book's end. */
+const THRONES_DEMO = { episode: 10, chapter: 73 } as const
+
+const REGION_ADDRESS = /\/places\/regions\/(?<region>[^/<]+)$/u
+
+/** Every region word Game of Thrones' places carry. */
+function thronesRegionWords(): string[] {
+  const { archive } = loadedSeries('game-of-thrones')
+  return [
+    ...new Set(
+      archive.places.flatMap(
+        (place) => archive.placeDossierOf(place)?.region ?? [],
+      ),
+    ),
+  ]
+}
+
+/** The region words whose page opens with no bookmark, as `loadRegion` draws it. */
+function regionsOpenToVisitor(locale: 'en' | 'it'): string[] {
+  const { archive } = loadedSeries('game-of-thrones')
+  return thronesRegionWords().filter(
+    (id) =>
+      regionPage(id, readerAt('list', archive, { bookmark: null, id, locale }))
+      !== null,
+  )
+}
+
+/** The pinned regions whose first place is inside the demo in both units. */
+function pinnedInDemo(): string[] {
+  const inside: string[] = []
+  for (const { region, episode, chapter } of THRONES_REGIONS) {
+    if (episode <= THRONES_DEMO.episode && chapter <= THRONES_DEMO.chapter) {
+      inside.push(region)
+    }
+  }
+  return inside
+}
+
+/** Region words neither pinned nor the sea. */
+function unpinnedRegions(): string[] {
+  const pinned = new Set<string>(THRONES_REGIONS.map(({ region }) => region))
+  return thronesRegionWords().filter(
+    (word) => word !== 'the-seas' && !pinned.has(word),
+  )
+}
+
 const LOCATION = /<loc>(?<url>[^<]+)<\/loc>/gu
 
 function locations(): string[] {
@@ -23,6 +93,18 @@ function locations(): string[] {
     document.matchAll(LOCATION),
     (match) => match.groups?.['url'] ?? '',
   )
+}
+
+/** The region pages the sitemap lists for a series in a locale. */
+function listedRegions(series: string, locale: string): string[] {
+  const prefix = `${SITE_ORIGIN}/${series}/${locale}/places/regions/`
+  const regions: string[] = []
+  for (const url of locations()) {
+    if (url.startsWith(prefix)) {
+      regions.push(REGION_ADDRESS.exec(url)?.groups?.['region'] ?? url)
+    }
+  }
+  return regions
 }
 
 describe('the sitemap', () => {
@@ -203,5 +285,37 @@ describe('the sitemap', () => {
 
   it('is built once and handed out again', async () => {
     await expect(sitemapXml()).resolves.toBe(document)
+  })
+
+  it('lists the Game of Thrones regions open at the demo’s end, and no other', () => {
+    const expected = pinnedInDemo()
+
+    expect(expected).toHaveLength(9)
+    expect(new Set(listedRegions('game-of-thrones', 'en'))).toStrictEqual(
+      new Set(expected),
+    )
+    expect(new Set(listedRegions('game-of-thrones', 'it'))).toStrictEqual(
+      new Set(expected),
+    )
+  })
+
+  it('pins every Game of Thrones region but the sea', () => {
+    expect(unpinnedRegions()).toStrictEqual([])
+  })
+
+  it('lists a region exactly when its page opens with no bookmark', () => {
+    for (const locale of ['en', 'it'] as const) {
+      expect(new Set(listedRegions('game-of-thrones', locale))).toStrictEqual(
+        new Set(regionsOpenToVisitor(locale)),
+      )
+    }
+  })
+
+  it('lists no region page for a series whose map draws its own regions, or has none', () => {
+    for (const series of ['one-piece', 'hunter-x-hunter']) {
+      for (const locale of ['en', 'it']) {
+        expect(listedRegions(series, locale)).toStrictEqual([])
+      }
+    }
   })
 })
