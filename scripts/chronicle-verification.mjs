@@ -3,8 +3,8 @@
 // episodes come from each series' `records/*.chronicle.ts`; the wiki page and
 // the note come from `chronicle-sources.mjs` (One Piece),
 // `chronicle-sources-hxh.mjs` (Hunter x Hunter) and `chronicle-sources-got.mjs`
-// with `chronicle-sources-got-5.mjs` (Game of Thrones, the fifth stage on),
-// the only part a human keeps.
+// with `chronicle-sources-got-5.mjs` and `chronicle-sources-got-6.mjs` (Game of
+// Thrones, the fifth and sixth stages), the only part a human keeps.
 //
 // Run it with `npm run docs:chronicle`. The output is already shaped the way
 // Prettier wants it, so `format:check` passes on a freshly generated file.
@@ -14,16 +14,18 @@ import { byNumber, byValue } from 'sort-es'
 
 import { importArchive, ROOT } from './archive-loader.mjs'
 import { GAME_OF_THRONES_STAGE_5_SOURCES } from './chronicle-sources-got-5.mjs'
+import { GAME_OF_THRONES_STAGE_6_SOURCES } from './chronicle-sources-got-6.mjs'
 import { GAME_OF_THRONES_SOURCES as GAME_OF_THRONES_EARLIER } from './chronicle-sources-got.mjs'
 import { HUNTER_X_HUNTER_SOURCES } from './chronicle-sources-hxh.mjs'
 import { CHRONICLE_SOURCES } from './chronicle-sources.mjs'
 import { isMain } from './is-main.mjs'
 
 /**
- * Game of Thrones' sources, kept in two files so neither outgrows
- * react-doctor's source-length limit, merged back into one table.
- * @param {Record<string, Record<string, unknown>>} earlier The first four stages.
- * @param {Record<string, Record<string, unknown>>} later The fifth stage on.
+ * Game of Thrones' sources, kept in a file per stage from the fifth on so
+ * none outgrows react-doctor's source-length limit, merged back into one
+ * table, one later file at a time.
+ * @param {Record<string, Record<string, unknown>>} earlier The stages so far.
+ * @param {Record<string, Record<string, unknown>>} later The next stage's file.
  * @returns {Record<string, Record<string, unknown>>} One table, by character.
  */
 export function mergeSources(earlier, later) {
@@ -44,10 +46,10 @@ export function mergeSources(earlier, later) {
   return merged
 }
 
-/** Every Game of Thrones source, from both files. */
+/** Every Game of Thrones source, from all three files. */
 export const GAME_OF_THRONES_SOURCES = mergeSources(
-  GAME_OF_THRONES_EARLIER,
-  GAME_OF_THRONES_STAGE_5_SOURCES,
+  mergeSources(GAME_OF_THRONES_EARLIER, GAME_OF_THRONES_STAGE_5_SOURCES),
+  GAME_OF_THRONES_STAGE_6_SOURCES,
 )
 
 /** Where the rendered log is written. */
@@ -60,8 +62,9 @@ const PREAMBLE = `# Chronicle verification
      \`src/data/series/<series>/records/*.chronicle.ts\` and the sources in
      \`scripts/chronicle-sources.mjs\` (One Piece),
      \`scripts/chronicle-sources-hxh.mjs\` (Hunter x Hunter) or
-     \`scripts/chronicle-sources-got.mjs\` (Game of Thrones; the fifth stage on in
-     \`scripts/chronicle-sources-got-5.mjs\`), then regenerate. -->
+     \`scripts/chronicle-sources-got.mjs\` (Game of Thrones; the fifth stage in
+     \`scripts/chronicle-sources-got-5.mjs\`, the sixth in
+     \`scripts/chronicle-sources-got-6.mjs\`), then regenerate. -->
 
 Every story in a character's chronicle (\`chronicle\` in the dossiers, filed in
 \`src/data/series/<series>/records/<saga>.chronicle.ts\`) was checked against the
@@ -199,7 +202,7 @@ function sourceFor(sources, story, id) {
 
   if (source === undefined) {
     throw new Error(
-      `No verification source for ${id} at episode ${story.episode}: add it to scripts/chronicle-sources.mjs (One Piece), scripts/chronicle-sources-hxh.mjs (Hunter x Hunter) or scripts/chronicle-sources-got-5.mjs (Game of Thrones).`,
+      `No verification source for ${id} at episode ${story.episode}: add it to scripts/chronicle-sources.mjs (One Piece), scripts/chronicle-sources-hxh.mjs (Hunter x Hunter) or scripts/chronicle-sources-got-6.mjs (Game of Thrones).`,
     )
   }
 

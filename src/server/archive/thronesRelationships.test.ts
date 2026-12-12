@@ -122,6 +122,7 @@ const STAGES: (Edge & { stage: number })[] = [
   { stage: 3, episode: 30, chapter: 196 },
   { stage: 4, episode: 40, chapter: 225 },
   { stage: 5, episode: 50, chapter: 271 },
+  { stage: 6, episode: 60, chapter: 344 },
 ]
 
 /**
@@ -873,6 +874,23 @@ const STAGE_5_GROUPS: { group: string; issue: string; owners: string[] }[] = [
   },
 ]
 
+/**
+ * The owners each stage-6 relationships child authors (#1943), one row per
+ * cast group of #1937: its new characters and the earlier characters it
+ * gives a stage-6 snapshot. Each child fills its own row's `owners`.
+ */
+const STAGE_6_GROUPS: { group: string; issue: string; owners: string[] }[] = [
+  { group: 'King’s Landing', issue: '#1963', owners: [] },
+  { group: 'The Wall', issue: '#1964', owners: [] },
+  { group: 'Winterfell and the North', issue: '#1965', owners: [] },
+  { group: 'Beyond the Wall', issue: '#1966', owners: [] },
+  { group: 'Braavos', issue: '#1967', owners: [] },
+  { group: 'Meereen and the Dothraki', issue: '#1968', owners: [] },
+  { group: 'Tyrion’s road and the Golden Company', issue: '#1969', owners: [] },
+  { group: 'The Riverlands and the Iron Islands', issue: '#1970', owners: [] },
+  { group: 'Dorne and the Reach', issue: '#1971', owners: [] },
+]
+
 /** Ids in alphabetical order. */
 function byId(a: string, b: string): number {
   return a.localeCompare(b)
@@ -1000,6 +1018,7 @@ describe('Game of Thrones relationship stages', () => {
     { stage: 3, groups: STAGE_3_GROUPS, early: STAGE_3_EARLY },
     { stage: 4, groups: STAGE_4_GROUPS, early: STAGE_4_EARLY },
     { stage: 5, groups: STAGE_5_GROUPS, early: {} },
+    { stage: 6, groups: STAGE_6_GROUPS, early: {} },
   ])(
     'files every stage-$stage owner in exactly one group row',
     ({ stage, groups, early }) => {
@@ -1020,6 +1039,7 @@ describe('Game of Thrones relationship stages', () => {
     ...STAGE_3_GROUPS,
     ...STAGE_4_GROUPS,
     ...STAGE_5_GROUPS,
+    ...STAGE_6_GROUPS,
   ])('moves the $group group ($issue) out of pending', ({ owners: ids }) => {
     for (const id of ids) {
       expect(Object.keys(coverage.authored), id).toContain(id)
@@ -1061,6 +1081,7 @@ describe.each(LOCALES)(
       ...STAGE_3_GROUPS.map((row) => ({ ...row, stage: 3 })),
       ...STAGE_4_GROUPS.map((row) => ({ ...row, stage: 4 })),
       ...STAGE_5_GROUPS.map((row) => ({ ...row, stage: 5 })),
+      ...STAGE_6_GROUPS.map((row) => ({ ...row, stage: 6 })),
     ])(
       'holds the $group selections at the stage-$stage edge',
       ({ owners: ids, stage }) => {

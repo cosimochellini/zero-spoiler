@@ -216,4 +216,55 @@ export const SEASON_DRAWINGS = {
     { d: 'M72 122 H88 Q91 131 88 140 H72 Q69 131 72 122 Z', role: 'soft' },
     ...SEA,
   ],
+  /**
+   * A heart tree in the snow: a weirwood's gnarled pale bole, its roots
+   * over the ground and its limbs sprawling wide under clumps of red leaves,
+   * with a black pool beside it, as in Winterfell's godswood. Bran looks
+   * into the past through the weirwoods in "Home" (episode 52) and in
+   * Bran III of A Dance with Dragons (chapter 306), which the episode
+   * adapts. Both media have shown the godswood's heart tree since their
+   * first episode and Catelyn I (chapter 3), and its face is left out, so
+   * the tree shows nothing past the season's start. The bark is pale, so it
+   * is not hatched; the leaves' undersides are. The accent is the leaves.
+   */
+  'season-6': [
+    {
+      d: 'M66 150 Q70 136 66 124 Q62 110 70 100 Q76 92 72 82 M96 150 Q92 138 96 126 Q100 112 92 102 Q86 94 90 84',
+    },
+    {
+      d: 'M66 150 Q54 144 40 150 M68 142 Q58 136 48 138 M96 150 Q108 144 120 150 M94 140 Q104 134 112 136',
+    },
+    {
+      d: 'M72 82 Q58 78 42 81 Q32 83 26 81 M74 90 Q62 72 52 63 M90 84 Q104 80 120 82 Q130 83 136 81 M88 90 Q100 72 110 63 M81 88 Q83 70 80 54',
+    },
+    { d: 'M80 146 Q76 132 80 120 M78 110 Q80 100 78 94', role: 'soft' },
+    {
+      d: 'M13 74 Q11 64.9 19.5 64.9 Q21.7 58.5 29.3 62.2 Q39 60.4 39 69.5 Q43 77 32.5 78.6 Q26 83.1 19.5 78.6 Q10 78.6 13 74 Z M38 56 Q36 46.2 45 46.2 Q47.3 39.3 55.5 43.3 Q66 41.3 66 51.1 Q70 59.3 59 60.9 Q52 65.8 45 60.9 Q35 60.9 38 56 Z M65 46 Q63 35.5 72.5 35.5 Q75 28.2 83.8 32.4 Q95 30.3 95 40.8 Q99 49.5 87.5 51.3 Q80 56.5 72.5 51.3 Q62 51.3 65 46 Z M96 56 Q94 46.2 103 46.2 Q105.3 39.3 113.5 43.3 Q124 41.3 124 51.1 Q128 59.3 117 60.9 Q110 65.8 103 60.9 Q93 60.9 96 56 Z M123 74 Q121 64.9 129.5 64.9 Q131.7 58.5 139.3 62.2 Q149 60.4 149 69.5 Q153 77 142.5 78.6 Q136 83.1 129.5 78.6 Q120 78.6 123 74 Z',
+      role: 'accent',
+    },
+    {
+      d: 'M20 86 l4 -3 M46 68 l4 -3 M104 68 l4 -3 M130 86 l4 -3',
+      role: 'ambient',
+    },
+    {
+      d: 'M102 156 Q120 150 142 154 Q150 158 138 162 Q118 166 104 162 Q96 159 102 156 Z',
+    },
+    { d: 'M110 158 H122 M126 157 H134', role: 'ambient' },
+    {
+      d: dots([
+        [20, 26],
+        [142, 22],
+        [12, 108],
+        [150, 112],
+        [34, 124],
+        [128, 120],
+        [50, 100],
+        [114, 100],
+        [60, 22],
+        [104, 20],
+      ]),
+      role: 'ambient',
+    },
+    { d: 'M8 152 H60 M146 152 H152', role: 'ambient', dashed: true },
+  ],
 } satisfies Drawings

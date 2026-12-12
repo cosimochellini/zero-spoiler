@@ -385,8 +385,9 @@ Winterfell and northern cast (#1361), 160 stories for 39, in
 `records/season-1.chronicle.ts`: a story both media tell the same way holds at
 an episode and a chapter, and one only a single medium tells, or tells its own
 way, carries `source`, so it never reaches a reader of the other. Their notes
-are in `scripts/chronicle-sources-got.mjs` (from the fifth stage on, in
-`scripts/chronicle-sources-got-5.mjs`), and the chronicle lede is the series'
+are in `scripts/chronicle-sources-got.mjs` (the fifth stage's in
+`scripts/chronicle-sources-got-5.mjs`, the sixth's in
+`scripts/chronicle-sources-got-6.mjs`), and the chronicle lede is the series'
 own copy, since a story starts at an episode or a chapter. The second stage,
 season 2 and _A Clash of Kings_ (episodes 11–20, site chapters 74–143), was
 filed under #1455. `records/season-2.ts` holds its heading, the characters filed
@@ -516,7 +517,7 @@ their gates for Lommy, Mandon Moore and Amory Lorch, and Barristan Selmy's sword
 back on its rack in the show at episode 23.
 
 The fifth stage, season 5 and the whole of _A Feast for Crows_, prologue to
-chapter 45 (episodes 41–50, site chapters 226–271), is filed under #1834 in
+chapter 45 (episodes 41–50, site chapters 226–271), was filed under #1834 in
 `records/season-5.ts` and its `SEASON_5_PLACES`; _A Dance with Dragons_ (site
 chapters 272–344) waits for stage 6. The heading's drawing, the Titan of
 Braavos, is in `art/seasons.ts` and stays out of the archive until the season
@@ -606,6 +607,14 @@ Shield Islands and the Quiet Isle; and, named only, the Rhoyne. Braavos takes a
 shared visit, Volantis and Valyria show-only ones, and Oldtown, the Citadel and
 Sunspear books-only ones. Its inventory is
 `docs/content-provenance/game-of-thrones-season-5-places.md`.
+
+The sixth stage, season 6 and the whole of _A Dance with Dragons_, prologue to
+epilogue (episodes 51–60, site chapters 272–344), is being filed under #1937 in
+`records/season-6.ts` and its `SEASON_6_PLACES`. It finishes the books; seasons
+7 and 8 are later, show-only stages. The heading's drawing, a weirwood heart
+tree, is in `art/seasons.ts` and stays out of the archive until the season files
+a record (#1938). The stage's chronicle notes are in
+`scripts/chronicle-sources-got-6.mjs`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
