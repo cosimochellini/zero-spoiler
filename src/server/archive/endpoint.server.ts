@@ -4,7 +4,14 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { Series } from '~/lib/progress/series'
 import type { InputKind, Inputs, Located } from '~/server/inputs'
 
-import { liftReader, pageReader, type Reader, readerFor } from './reader.server'
+import {
+  bandOf,
+  liftReader,
+  pageReader,
+  type PageReaderOptions,
+  type Reader,
+  readerFor,
+} from './reader.server'
 
 /**
  * What an entry of `ENDPOINTS` (`./payloads.server`) is made of: its input,
@@ -16,20 +23,26 @@ import { liftReader, pageReader, type Reader, readerFor } from './reader.server'
 /**
  * The bookmark a page is drawn for: the request's cookie, through `readerFor`
  * (`cookie`; `liftReader` for a handle) or `pageReader` (`page`; `list` for
- * a page with an id that names no record, drawn as a list is), the cookie
- * and the trial (`trial`, the landing alone), or the demo's `null` whatever
- * the cookie (`demo`).
+ * a page with an id that names no record, drawn as a list is; `band` for a
+ * record's own lists, drawn as `bandOf` says), the cookie and the trial
+ * (`trial`, the landing alone), or the demo's `null` whatever the cookie
+ * (`demo`).
  */
-export type Reads = 'cookie' | 'demo' | 'list' | 'page' | 'trial'
+export type Reads = 'band' | 'cookie' | 'demo' | 'list' | 'page' | 'trial'
 
-/** The two kinds of page `pageReader` draws at a point. */
-export type DrawnAt = 'list' | 'record'
+/**
+ * The kinds of page `pageReader` draws at a point: a record page at its
+ * record, a list at the demo's end, and a record's own lists (`band`, an
+ * arc page's bands, #2043) at the later of the two (`bandOf`).
+ */
+export type DrawnAt = 'band' | 'list' | 'record'
 
 /** What the sweep needs of an entry, whatever its input and answer. */
 export interface Swept {
   /**
    * How `pageReader` draws the page for a reader with no bookmark (#1430): a
-   * record page at its key's first appearance, a list at the end of the demo.
+   * record page at its key's first appearance, a list at the end of the demo,
+   * a record's own lists at the later of the two (`bandOf`, #2043).
    * Absent for a page read by the bookmark alone.
    */
   drawnAt?: DrawnAt
@@ -76,6 +89,9 @@ export function readerAt(
   ask: ReaderAsk,
 ): Reader {
   switch (reads) {
+    case 'band': {
+      return pageReader(archive, ask.bookmark, bandAsk(archive, ask))
+    }
     case 'demo': {
       return readerFor(archive, null, ask.locale)
     }
@@ -92,6 +108,18 @@ export function readerAt(
         : liftReader(archive, ask.bookmark, { ...ask, handle: ask.handle })
     }
   }
+}
+
+/**
+ * What `pageReader` is asked for a record's own lists: the record `bandOf`
+ * picks with no bookmark. With one the id is never read.
+ */
+function bandAsk(archive: SeriesArchive, ask: ReaderAsk): PageReaderOptions {
+  const id =
+    ask.bookmark === null && ask.id !== undefined ?
+      bandOf(archive, ask.id)
+    : undefined
+  return { locale: ask.locale, ...(id !== undefined && { id }) }
 }
 
 /** The input the wrapper would have been sent for one key of the sweep. */
@@ -119,6 +147,7 @@ export function archivePage<K extends InputKind, R, P extends boolean = false>({
       drawnAt: input === 'addressed' ? 'record' : 'list',
     }),
     ...(reads === 'list' && { drawnAt: 'list' }),
+    ...(reads === 'band' && { drawnAt: 'band' }),
     input,
     ...(keys !== undefined && { keys }),
     page,

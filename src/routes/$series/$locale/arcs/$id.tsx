@@ -31,15 +31,20 @@ import {
   RecordStage,
   type StageChip,
 } from '~/routes/$series/$locale/-stage'
-import { liftArc, loadArc, loadArcStories } from '~/server/api'
+import { liftArc, loadArc, loadArcBands, loadArcStories } from '~/server/api'
 
 export const Route = createFileRoute('/$series/$locale/arcs/$id')({
   beforeLoad: ({ context }) => {
     requirePage(context.series, 'arcs')
   },
   // Decided on the server, from the bookmark in the request: the document
-  // title must not carry a name the reader has not reached.
-  loader: async (match) => orNotFound(await loadArc(recordArgs(match))),
+  // title must not carry a name the reader has not reached. The bands come
+  // apart, drawn at their own point with no bookmark (#2043).
+  loader: async (match) => {
+    const args = recordArgs(match)
+    const [page, bands] = await Promise.all([loadArc(args), loadArcBands(args)])
+    return { ...orNotFound(page), bands: await readPlain(bands) }
+  },
   head: (match) => recordHead(match, 'arcs') ?? {},
   component: ArcPage,
   notFoundComponent: ArcNotFound,
@@ -52,7 +57,7 @@ export const Route = createFileRoute('/$series/$locale/arcs/$id')({
  * the stage with its handle only.
  */
 function ArcPage(): ReactElement {
-  const { detail } = Route.useLoaderData()
+  const { bands, detail } = Route.useLoaderData()
   const { id } = Route.useParams()
   const { locale, series } = useSeriesParams()
   const askStories = useServerFn(loadArcStories)
@@ -71,15 +76,18 @@ function ArcPage(): ReactElement {
           <RecordBackLink section="arcs" />
         </p>
 
-        <VisitorBanner slot={detail.slot} />
+        <VisitorBanner
+          slot={detail.slot}
+          toDemo={bands?.demo === true}
+        />
 
         <div>
           <ArcStage slot={detail.slot} />
         </div>
 
-        {detail.bands === undefined ? null : (
+        {bands === null ? null : (
           <ArcBands
-            bands={detail.bands}
+            bands={bands}
             loadStories={loadStories}
           />
         )}

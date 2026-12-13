@@ -88,6 +88,8 @@ export const itDictionary: Dictionary = {
 
   'visitor.record':
     'Vedi {name} com’era alla prima apparizione ({at}). Il resto rimane nella nebbia.',
+  'visitor.arc':
+    'Vedi {name} com’era alla prima apparizione ({at}). Quello che vi compare per la prima volta è visibile fino all’episodio {episode} e al capitolo {chapter}. Il resto rimane nella nebbia.',
   'visitor.list':
     'Senza segnalibro è visibile solo l’inizio della storia. Il resto rimane nella nebbia.',
   'visitor.listEmpty':

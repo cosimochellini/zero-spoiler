@@ -87,6 +87,11 @@ export interface ArcBands {
   powers: RecordView[]
   /** The chronicle stories told in the stretch, up to the bookmark (#1999). */
   stories: ArcStories
+  /**
+   * Drawn with no bookmark at the end of the demo, past the arc's own first
+   * appearance where its header stands (#2043): the banner says how far.
+   */
+  demo?: true
 }
 
 /**
@@ -110,12 +115,10 @@ export interface ArcStories {
 }
 
 /**
- * An arc's own page: the record, or its handle under fog. The bands only
- * with an open arc: a covered page has none, and "Show anyway" lifts the
- * header alone.
+ * An arc's own page: the record, or its handle under fog. Its bands are sent
+ * apart (`loadArcBands`, #2043).
  */
 export interface ArcDetail extends PageUnit {
-  bands?: ArcBands
   slot: Slot<ArcView>
 }
 

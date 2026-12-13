@@ -6,9 +6,15 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcStory } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
 
-import { type ArcEvent, arcPage, arcStoriesRest, eventsOf } from './arcs.server'
+import {
+  arcBands,
+  type ArcEvent,
+  arcStoriesRest,
+  eventsOf,
+} from './arcs.server'
 import { CHRONICLE_OPEN } from './chronicle.server'
-import { pageReader, type Reader, readerFor } from './reader.server'
+import { readerAt } from './endpoint.server'
+import { type Reader, readerFor } from './reader.server'
 
 /**
  * The chronicle stories an arc's page tells (#1999), against pins read off
@@ -30,7 +36,7 @@ const chapter = (count: number): NonNullable<Bookmark> => ({
 
 /** Every story an open arc's page tells a reader: the page's and the rest. */
 function storiesFor(id: string, r: Reader): ArcStory[] {
-  const stories = arcPage(id, r)?.detail.bands?.stories
+  const stories = arcBands(id, r)?.stories
   if (stories === undefined) {
     throw new Error(`${id} has no stories for this reader`)
   }
@@ -234,7 +240,7 @@ describe('an arc page’s stories', () => {
   it('tells the stories in story order, the first few whole', () => {
     const r = readerFor(ONE_PIECE, episode(312), 'en')
     const stories = storiesFor('enies-lobby-arc', r)
-    const sent = arcPage('enies-lobby-arc', r)?.detail.bands?.stories
+    const sent = arcBands('enies-lobby-arc', r)?.stories
 
     expect(sent?.entries).toHaveLength(CHRONICLE_OPEN)
     // Episodes 264–275 (One Piece Wiki): the gate, the courthouse, then
@@ -270,19 +276,36 @@ describe('an arc page’s stories', () => {
   it('sends no story for a covered arc, an id with no page, or none reached', () => {
     const r = readerFor(ONE_PIECE, episode(100), 'en')
 
-    expect(arcPage('enies-lobby-arc', r)?.detail.bands).toBeUndefined()
+    expect(arcBands('enies-lobby-arc', r)).toBeUndefined()
     expect(arcStoriesRest('enies-lobby-arc', r)).toStrictEqual([])
     expect(arcStoriesRest('monkey-d-luffy', r)).toStrictEqual([])
-    // With no bookmark the page stands at the arc's own first point, which
-    // no Enies Lobby story is filed at in both units.
-    expect(
-      storiesFor(
-        'enies-lobby-arc',
-        pageReader(ONE_PIECE, null, { id: 'enies-lobby-arc', locale: 'en' }),
-      ),
-    ).toStrictEqual([])
+  })
+
+  /**
+   * With no bookmark the stories stand where the bands do (#2043): at the
+   * demo's end (episode 336, chapter 441) for an arc inside it, so the Enies
+   * Lobby stories both media have told by then are told, the later ones
+   * by the button's reader too (`readerAt`, as both endpoints); at the
+   * arc's own first point for one past it, which no Thriller Bark story is
+   * filed at in both units.
+   */
+  it('tells a visitor the stories up to the demo’s end, inside it only', () => {
+    const titles = visitorStories('enies-lobby-arc').map(({ title }) => title)
+
+    expect(titles).toStrictEqual(
+      expect.arrayContaining(['Over the fence', 'The girl in the library']),
+    )
+    expect(titles.length).toBeGreaterThan(CHRONICLE_OPEN)
+    expect(visitorStories('thriller-bark-arc')).toStrictEqual([])
   })
 })
+
+/** An arc's stories for a visitor, by the reader its endpoints pick. */
+const visitorStories = (id: string): ArcStory[] =>
+  storiesFor(
+    id,
+    readerAt('band', ONE_PIECE, { bookmark: null, id, locale: 'en' }),
+  )
 
 /** A filed character, for the grouping's fixtures. */
 function filedCharacter(id: string): Entity {

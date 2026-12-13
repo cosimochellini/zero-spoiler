@@ -9,8 +9,15 @@ import type { ArcBands } from '~/lib/view/arcs'
 import type { RecordView } from '~/lib/view/records'
 import { loadedSeries } from '~/test/series'
 
-import { arcPage } from './arcs.server'
-import { pageReader, type Reader, readerFor } from './reader.server'
+import { arcBands, arcPage } from './arcs.server'
+import { readerAt } from './endpoint.server'
+import { ENDPOINTS } from './payloads.server'
+import {
+  pageReader,
+  reachedByDemo,
+  type Reader,
+  readerFor,
+} from './reader.server'
 
 /**
  * What an arc page lists as first appearing in its arc (#1998), against
@@ -33,7 +40,7 @@ const chapter = (count: number): NonNullable<Bookmark> => ({
 
 /** An open arc page's bands for a reader. */
 function bandsFor(id: string, r: Reader): ArcBands {
-  const bands = arcPage(id, r)?.detail.bands
+  const bands = arcBands(id, r)
   if (bands === undefined) {
     throw new Error(`${id} has no bands for this reader`)
   }
@@ -46,6 +53,10 @@ const bandsAt = (
   id: string,
   bookmark: Bookmark,
 ): ArcBands => bandsFor(id, readerFor(archive, bookmark, 'en'))
+
+/** An arc page's bands for a visitor, by the reader the endpoint picks. */
+const visitorBands = (archive: SeriesArchive, id: string): ArcBands =>
+  bandsFor(id, readerAt('band', archive, { bookmark: null, id, locale: 'en' }))
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
 
@@ -148,31 +159,103 @@ describe('an arc page’s bands', () => {
   })
 
   it('sends no band for a covered arc', () => {
-    const page = arcPage(
-      'enies-lobby-arc',
-      readerFor(ONE_PIECE, episode(100), 'en'),
-    )
+    const r = readerFor(ONE_PIECE, episode(100), 'en')
 
-    expect(page?.detail.slot.open).toBe(false)
-    expect(page?.detail.bands).toBeUndefined()
+    expect(arcPage('enies-lobby-arc', r)?.detail.slot.open).toBe(false)
+    expect(arcBands('enies-lobby-arc', r)).toBeUndefined()
   })
 
-  it('opens nothing past the arc’s own start for a reader with no bookmark', () => {
-    const bands = bandsFor(
+  /**
+   * With no bookmark the header stands at the arc's own first appearance
+   * and the bands at the demo's end, episode 336 and chapter 441 (owner,
+   * 2026-11-28: through Water Seven, Enies Lobby included), once the demo
+   * has reached the arc (owner, 2026-12-13, #2043). Each is drawn by
+   * the reader its endpoint picks (`readerAt`).
+   */
+  it('opens a visitor’s bands up to the demo’s end, the header at the arc’s start', () => {
+    const header = arcPage(
       'enies-lobby-arc',
-      pageReader(ONE_PIECE, null, { id: 'enies-lobby-arc', locale: 'en' }),
+      readerAt('page', ONE_PIECE, {
+        bookmark: null,
+        id: 'enies-lobby-arc',
+        locale: 'en',
+      }),
     )
+    const bands = visitorBands(ONE_PIECE, 'enies-lobby-arc')
 
-    expect(bands.debuts).toStrictEqual([])
-    expect(bands.powers).toStrictEqual([])
-    expect(pairs(bands)).toStrictEqual(
+    expect(header?.detail.slot.open).toBe(true)
+    expect(header?.detail).not.toHaveProperty('bands')
+    expect(ids(bands.debuts)).toStrictEqual(
+      expect.arrayContaining(['baskerville', 'jaguar-d-saul']),
+    )
+    expect(ids(bands.places)).toStrictEqual(['enies-lobby'])
+    expect(ids(bands.powers)).toStrictEqual(
       expect.arrayContaining([
-        'character ep 267 ch 379',
-        'character ep 275 ch 392',
-        'fruit ep 285 ch 400',
+        'elephant-elephant-fruit',
+        'dog-dog-fruit-model-wolf',
       ]),
     )
+    expect(bands.covered).toStrictEqual([])
+    expect(bands.demo).toBe(true)
   })
+
+  it('serves the bands and the later stories from the band reader', () => {
+    expect(ENDPOINTS.loadArcBands).toMatchObject({
+      drawnAt: 'band',
+      reads: 'band',
+    })
+    expect(ENDPOINTS.loadArcStories).toMatchObject({
+      drawnAt: 'band',
+      reads: 'band',
+    })
+  })
+
+  /**
+   * One Piece's demo ends at episode 336 and chapter 441: a record past it in
+   * either unit, or one source only tells, is past it.
+   */
+  it.each([
+    { at: { revealedAtEpisode: 336, revealedAtChapter: 441 }, reached: true },
+    { at: { revealedAtEpisode: 337, revealedAtChapter: 441 }, reached: false },
+    { at: { revealedAtEpisode: 336, revealedAtChapter: 442 }, reached: false },
+    {
+      at: { revealedAtEpisode: 300, revealedAtChapter: 400, source: 'chapter' },
+      reached: false,
+    },
+  ] as const)('holds the demo to both units: $at', ({ at, reached }) => {
+    expect(reachedByDemo(at, ONE_PIECE.series)).toBe(reached)
+  })
+
+  it('claims the demo’s end only for a reader standing there', () => {
+    const own = pageReader(ONE_PIECE, null, {
+      id: 'enies-lobby-arc',
+      locale: 'en',
+    })
+
+    expect(bandsFor('enies-lobby-arc', own)).not.toHaveProperty('demo')
+  })
+
+  /**
+   * Thriller Bark (ep 337–384, ch 442–489) starts one point past the demo,
+   * and the Succession Contest is the manga's alone: a visitor's bands stay
+   * at the arc's own first appearance, as the header, and open nothing the
+   * header's reader does not.
+   */
+  it.each([
+    { archive: ONE_PIECE, id: 'thriller-bark-arc' },
+    { archive: HUNTER, id: 'kakin-arc' },
+  ])(
+    'keeps a visitor’s bands at $id’s own start, past the demo',
+    ({ archive, id }) => {
+      const bands = visitorBands(archive, id)
+
+      expect(bands).toStrictEqual(
+        bandsFor(id, pageReader(archive, null, { id, locale: 'en' })),
+      )
+      expect(bands.covered.length).toBeGreaterThan(0)
+      expect(bands).not.toHaveProperty('demo')
+    },
+  )
 
   /**
    * Heavens Arena (ep 27–36, ch 44–63), from the Hunter x Hunter Wiki:
