@@ -6,7 +6,10 @@ import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
 import type { Source } from '~/lib/progress/spoiler'
+import type { Debuted } from '~/lib/view/debut'
+import type { DocumentHead } from '~/lib/view/records'
 import { abilityPage } from '~/server/archive/abilities.server'
+import { arcPage } from '~/server/archive/arcs.server'
 import { fruitPage } from '~/server/archive/fruitPage.server'
 import { characterPage, drawingsFor } from '~/server/archive/pages.server'
 import { placePage } from '~/server/archive/placePage.server'
@@ -213,21 +216,37 @@ export function recordIn(archive: SeriesArchive, id: string): Entity {
   return record
 }
 
+/** A record page of any kind, a ship's detail read as any other's. */
+export interface AnyRecordPage {
+  detail: Debuted & { slot: { open: boolean } }
+  head: DocumentHead
+}
+
 /**
- * Whether a record's own page, of whatever kind, is open at a reader. A
- * record of the other source has no page for this reader at all.
+ * A record's own page, of whatever kind, at a reader, built by its loader
+ * (`recordPage`). `undefined` for an id with no page for this reader: a
+ * record of the other source has none at all.
  */
-function slotOpen(id: string, reader: Reader): boolean {
+export function recordPageOf(
+  id: string,
+  reader: Reader,
+): AnyRecordPage | undefined {
   const page =
     characterPage(id, reader)
     ?? placePage(id, reader)
     ?? abilityPage(id, reader)
     ?? fruitPage(id, reader)
+    ?? arcPage(id, reader)
   if (page === undefined) {
-    return false
+    return undefined
   }
 
-  return ('ship' in page ? page.ship : page.detail).slot.open
+  return { head: page.head, detail: 'ship' in page ? page.ship : page.detail }
+}
+
+/** Whether a record's own page, of whatever kind, is open at a reader. */
+function slotOpen(id: string, reader: Reader): boolean {
+  return recordPageOf(id, reader)?.detail.slot.open ?? false
 }
 
 /** The fewest strokes a real drawing has. */

@@ -27,6 +27,7 @@ import {
   opPlacesPage as placesPage,
 } from '~/test/archive'
 import { leaksOf } from '~/test/fog'
+import { recordPageOf } from '~/test/gates'
 import {
   type LoadedSeries as ListedSeries,
   loadedSeries,
@@ -35,7 +36,6 @@ import {
 } from '~/test/series'
 import { drawnFor, heldTo, sweptInFull } from '~/test/visitor'
 
-import { debutOf } from './debut.server'
 import { readerAt } from './endpoint.server'
 import { fruitAlbum } from './fruits.server'
 import { entityForHandle } from './handle.server'
@@ -1196,16 +1196,18 @@ function arcFailures(
   ]
 }
 
-/** A record page's debut at a bookmark, as the page's reader draws it. */
+/** A record page's debut at a bookmark, as its page draws it. */
 function debutAt(
   { archive }: ListedSeries,
   record: Entity,
   bookmark: Bookmark,
 ): Debuted {
-  return debutOf(
-    record,
+  const debut = recordPageOf(
+    record.id,
     pageReader(archive, bookmark, { id: record.id, locale: 'en' }),
-  )
+  )?.detail.debut
+
+  return debut === undefined ? {} : { debut }
 }
 
 /** A record's point one unit earlier in this source. */
