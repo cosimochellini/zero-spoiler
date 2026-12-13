@@ -207,6 +207,10 @@ export const CHAPTER_KEPT = {
   // (chapter 63) crosses the Lannister host's camp by the Green Fork, where
   // Bronn has found him Podrick and Shae.
   'lannister-camp': 63,
+  // #1941: Jaime I of A Dance with Dragons (chapter 320) links Pennytree from
+  // its Place row and synopsis, which the check does not read, and its page
+  // lists characters only; Jaime rides to the village there.
+  'pennytree': 320,
 }
 
 /**

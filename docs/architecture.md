@@ -614,9 +614,19 @@ epilogue (episodes 51–60, site chapters 272–344), is being filed under #1937
 7 and 8 are later, show-only stages. The heading's drawing, a weirwood heart
 tree, is in `art/seasons.ts` and stays out of the archive until the season files
 a record (#1938). The stage's chronicle notes are in
-`scripts/chronicle-sources-got-6.mjs`. Its King's Landing group (#1945) files
-the first records, Unella in both media and the books' Robert Strong, so the
-heading is in the archive; their drawings wait for #1946.
+`scripts/chronicle-sources-got-6.mjs`.
+
+The stage's places (#1941) add the places a scene is set in for the first time,
+each with its own drawing and a point on the map. Season 6 names none of the new
+places it visits on screen, so all nine are the books' alone: Ghoyan Drohe,
+Chroyane, Selhorys and Volon Therys down the Rhoyne, Sisterton on the Three
+Sisters, Raventree Hall and Pennytree in the Riverlands, the Isle of Cedars and
+Griffin's Roost. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-places.md`.
+
+Its King's Landing group (#1945) files the first characters, Unella in both
+media and the books' Robert Strong, so the heading is in the archive in both
+media; their drawings wait for #1946.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -956,11 +966,11 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 434                                                                                     |
+| Records                | 443                                                                                     |
 | Characters             | 306                                                                                     |
-| Places                 | 128                                                                                     |
+| Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 440, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
+| Line drawings          | 449, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
 | Dated timelines        | 1536                                                                                    |
 | Affiliation steps      | 366                                                                                     |

@@ -75,6 +75,9 @@ export const POINTS: Record<string, MapPoint> = {
   'mummers-ford': { x: 207, y: 495 },
   // #1838
   'quiet-isle': { x: 252, y: 468 },
+  // #1941
+  'raventree-hall': { x: 172, y: 436 },
+  'pennytree': { x: 182, y: 447 },
 
   // The Vale
   'mountains-of-the-moon': { x: 276, y: 400 },
@@ -82,6 +85,9 @@ export const POINTS: Record<string, MapPoint> = {
   'bloody-gate': { x: 262, y: 432 },
   'the-eyrie': { x: 304, y: 420 },
   'gates-of-the-moon': { x: 300, y: 438 },
+  // #1941: Sisterton, on the Three Sisters, which the map does not draw,
+  // stands on the Vale's shore of the Bite.
+  'sisterton': { x: 326, y: 352 },
 
   // The Iron Islands: Pyke, and (#1838) Great Wyk, Old Wyk and Harlaw
   'pyke': { x: 98, y: 456 },
@@ -123,6 +129,8 @@ export const POINTS: Record<string, MapPoint> = {
   // The Stormlands
   'storms-end': { x: 362, y: 640 },
   'tarth': { x: 410, y: 616 },
+  // #1941
+  'griffins-roost': { x: 354, y: 660 },
 
   // The Reach
   'bitterbridge': { x: 216, y: 600 },
@@ -154,6 +162,11 @@ export const POINTS: Record<string, MapPoint> = {
   'lys': { x: 563, y: 699 },
   'volantis': { x: 632, y: 698 },
   'valyria': { x: 711, y: 790 },
+  // #1941: down the Rhoyne from the Little Rhoyne to Volantis
+  'ghoyan-drohe': { x: 590, y: 470 },
+  'chroyane': { x: 614, y: 562 },
+  'selhorys': { x: 628, y: 640 },
+  'volon-therys': { x: 622, y: 676 },
 
   // Essos: the grass plains and Vaes Dothrak
   'dothraki-sea': { x: 820, y: 430 },
@@ -167,6 +180,8 @@ export const POINTS: Record<string, MapPoint> = {
   'yunkai': { x: 860, y: 628 },
   'astapor': { x: 848, y: 690 },
   'meereen': { x: 992, y: 610 },
+  // #1941
+  'isle-of-cedars': { x: 925, y: 699 },
 
   // Essos: the Red Waste and Qarth
   'red-waste': { x: 1150, y: 680 },

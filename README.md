@@ -52,7 +52,7 @@ site.
   about 330 characters, 30 Nen abilities and 40 places. The abilities page
   groups the Nen abilities by Nen type.
 - **Game of Thrones**, the first five seasons and the first four books, with the
-  sixth season and the fifth book being filed: about 300 characters and 130
+  sixth season and the fifth book being filed: about 300 characters and 140
   places.
 
 Every entry has its own line drawing, made for this project, except the newest
