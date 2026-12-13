@@ -33662,6 +33662,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=8972",
       "contentSha256": "495edde410b781da47069bf00e3369625cbd573036dfac04c0b0c804c7d3182c"
     },
+    "iaf-en-Needle-21199.json": {
+      "locale": "en",
+      "title": "Needle",
+      "revision": 21199,
+      "revisionDate": "2018-02-13T08:25:39Z",
+      "url": "https://iceandfire.fandom.com/wiki/Needle",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=21199",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=21199",
+      "contentSha256": "6fe6e99c8b179a6173c27688316cde4b8a968a29ddf9e74b0b6c7fb715dbd0ad"
+    },
     "iaf-en-Nymeria_Sand-27338.json": {
       "locale": "en",
       "title": "Nymeria Sand",
