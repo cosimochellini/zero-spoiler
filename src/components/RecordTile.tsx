@@ -40,18 +40,10 @@ export interface RecordTileProps {
  */
 export function RecordTile({ slot, peek }: RecordTileProps): ReactElement {
   const t = useT()
-  const threshold = useThreshold()
-  const kindLabel = useKindLabel()
-  const filed = slot.open ? slot.record : slot.covered
 
   return (
     <span {...stylex.props(styles.tile)}>
-      <span {...stylex.props(bandStyles.meta)}>
-        <span {...stylex.props(styles.kind)}>{kindLabel(filed.kind)}</span>
-        <span {...stylex.props(bandStyles.episode)}>
-          {threshold('chart.opensAt', filed)}
-        </span>
-      </span>
+      <Meta filed={slot.open ? slot.record : slot.covered} />
       <SpoilerVeil
         density="inline"
         peek={peek}
@@ -67,6 +59,44 @@ export function RecordTile({ slot, peek }: RecordTileProps): ReactElement {
           return <Card record={record} />
         }}
       </SpoilerVeil>
+    </span>
+  )
+}
+
+/** The open record a tile draws. */
+export interface OpenRecordTileProps {
+  record: RecordView
+}
+
+/**
+ * An open record's tile, where the page sends no covered one: an arc page's
+ * places and powers, whose covered entries are one block of fog (#1998).
+ */
+export function OpenRecordTile({ record }: OpenRecordTileProps): ReactElement {
+  return (
+    <span {...stylex.props(styles.tile)}>
+      <Meta filed={record} />
+      <Card record={record} />
+    </span>
+  )
+}
+
+/** The record a tile files, open or covered. */
+interface MetaProps {
+  filed: Pick<RecordView, 'kind' | 'revealedAtChapter' | 'revealedAtEpisode'>
+}
+
+/** The tile's first line: the record's kind, and where it opens. */
+function Meta({ filed }: MetaProps): ReactElement {
+  const threshold = useThreshold()
+  const kindLabel = useKindLabel()
+
+  return (
+    <span {...stylex.props(bandStyles.meta)}>
+      <span {...stylex.props(styles.kind)}>{kindLabel(filed.kind)}</span>
+      <span {...stylex.props(bandStyles.episode)}>
+        {threshold('chart.opensAt', filed)}
+      </span>
     </span>
   )
 }
@@ -108,12 +138,8 @@ const RECORD_PAGE = {
  * text (#1379); an arc has no page, so its card is no link at all. A ship's
  * page is served from a place's address.
  *
- * No tile is handed a fruit or an ability today: the two callers are a
- * port's `filedHere` and the two records beside one on the landing chart,
- * and the chart draws neither. The kinds are here because `filedHere` is a
- * list of record ids and takes any id the day somebody writes one — it is
- * the data that decides, not another edit here, and a tile that met one
- * would otherwise print a name it had a page for and no way to reach it.
+ * An arc page's powers band hands it devil fruits and Nen abilities
+ * (#1998); a port's `filedHere` takes any record id the data writes.
  */
 function Card({ record }: RecordProps): ReactElement {
   const { series, locale } = useSeriesParams()

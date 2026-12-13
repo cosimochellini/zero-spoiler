@@ -2,16 +2,19 @@ import { arcTableOf, type PagedArc } from '~/data/arcs'
 import type { Entity } from '~/data/types'
 import type { Source } from '~/lib/progress/spoiler'
 import type {
+  ArcBands,
   ArcIndexView,
   ArcPage,
   ArcSagaView,
   ArcTileView,
   ArcView,
 } from '~/lib/view/arcs'
+import type { RecordView } from '~/lib/view/records'
 
+import { debutsIn, firstIn } from './debut.server'
 import { entityForHandle } from './handle.server'
 import { headFor, type HeadKeys } from './head.server'
-import { deferredOf, recordOf } from './project.server'
+import { characterOf, deferredOf, recordOf } from './project.server'
 import { pageUnit, type Reader } from './reader.server'
 
 /**
@@ -26,6 +29,14 @@ import { pageUnit, type Reader } from './reader.server'
  * and more. The rest come by id (`loadDrawings`).
  */
 const INLINE_ARCS = 6
+
+/**
+ * How many tiles of an arc page's bands ship their drawings with them: the
+ * debuts' first rows, and the first few of each other band. The rest come
+ * by id (`loadDrawings`).
+ */
+const INLINE_DEBUTS = 8
+const INLINE_BAND = 3
 
 /** What an arc's page calls itself, open and under fog. */
 const ARC_HEAD: HeadKeys = {
@@ -124,13 +135,67 @@ export function arcPage(id: string, r: Reader): ArcPage | undefined {
   }
   const { description, title } = headFor(paged.arc, ARC_HEAD, r)
 
+  const slot = r.slot(paged.arc, () => arcViewOf(paged, r))
+
   return {
     head: { description, title },
     detail: {
       ...pageUnit(r),
-      slot: r.slot(paged.arc, () => arcViewOf(paged, r)),
+      slot,
+      ...(slot.open && { bands: bandsOf(paged, r) }),
     },
   }
+}
+
+/**
+ * What first appears in an open arc (#1998), as the reader stands: the
+ * characters whose first appearance lies in its stretch (`debutsIn`, the
+ * query a record page's debut asks too), the places filed under it, and
+ * the fruits or abilities first named or shown in the stretch, all counted
+ * in the reader's unit. Each list is split at the bookmark and the covered
+ * entries of all three go to one fog block, in the reader's order. An arc
+ * with no stretch in the reader's unit lists no debut and no power.
+ *
+ * ponytail: every request filters the copy's characters, places and powers
+ * afresh. That projection is cheap (under 0.1 ms for Kakin at chapter 400,
+ * 148 debuts); rendering the page dominates, about 16 ms of wall time for
+ * the same page on `vite preview`, against 13 ms for One Piece's characters
+ * list. Debuts are not capped (owner, #1996). A per-copy table of members
+ * (as `arcTableOf`) and a lighter tile are the upgrades if a killed-request
+ * report (#1887) ever names this page.
+ */
+function bandsOf(paged: PagedArc, r: Reader): ArcBands {
+  const span = paged.stretch[unitOf(r)]
+  const debuts = r.split(
+    span === undefined ? [] : debutsIn(span, r),
+    characterOf,
+  )
+  const places = r.split(
+    r.archive.places.filter(
+      (place) => r.archive.placeDossierOf(place)?.arc === paged.arc.id,
+    ),
+    recordOf,
+  )
+  const powers = r.split(
+    span === undefined ?
+      []
+    : firstIn(span, [...r.archive.fruits, ...r.archive.abilities], r),
+    recordOf,
+  )
+
+  return {
+    covered: [...debuts.covered, ...places.covered, ...powers.covered].toSorted(
+      (a, b) => r.threshold(a) - r.threshold(b),
+    ),
+    debuts: inlineFirst(debuts.open, INLINE_DEBUTS),
+    places: inlineFirst(places.open, INLINE_BAND),
+    powers: inlineFirst(powers.open, INLINE_BAND),
+  }
+}
+
+/** A band's tiles, the drawings past the first few left for the page to ask for. */
+function inlineFirst<T extends RecordView>(open: T[], inline: number): T[] {
+  return open.map((tile, at) => (at < inline ? tile : deferredOf(tile)))
 }
 
 /**
