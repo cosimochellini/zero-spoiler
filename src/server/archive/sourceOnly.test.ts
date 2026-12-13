@@ -171,10 +171,11 @@ describe.each(SOURCES)('a record of the %s alone', (source) => {
       // The planting adds no page, so the two lists match one for one.
       const real = before[index] ?? mine
 
-      // Its own page, which opens with no bookmark (#1431), is held below.
+      // Its own page, which opens with no bookmark (#1431), is held below,
+      // and an arc's bands with it (`band`, at the arc's own point, #2043).
+      const ownPage = mine.drawnAt === 'record' || mine.drawnAt === 'band'
       const asks = asksOf(mine, real, others).filter(
-        ({ bookmark, key }) =>
-          bookmark !== null || mine.drawnAt !== 'record' || !twins.has(key),
+        ({ bookmark, key }) => bookmark !== null || !ownPage || !twins.has(key),
       )
       const changed = asks.flatMap(({ bookmark, key, locale }) => {
         const sent = JSON.stringify(mine.run(bookmark, locale, key))
@@ -264,6 +265,25 @@ describe.each(SOURCES)('a record of the %s alone', (source) => {
       expect(handlesIn(owned).filter(isMarked)).toStrictEqual([])
     },
   )
+
+  // An arc's bands stand at the arc's own point too: no demo reaches a
+  // record of one source only (#2043).
+  it('opens its arc’s bands for a reader with no bookmark as its own reader at its threshold', () => {
+    const { id } = twin.arc
+    const bands = payloadNamed(after, 'loadArcBands')
+    const visited = bands.run(null, 'en', id)
+    const owned = bands.run(
+      at(source, ownThreshold(twin.arc, source)),
+      'en',
+      id,
+    )
+
+    expect(owned).not.toBeNull()
+    expect(unmarked(visited)).toBe(JSON.stringify(owned))
+    expect(
+      handlesIn(visited).filter((handle) => !isMarked(handle)),
+    ).toStrictEqual([])
+  })
 
   it('lifts every handle its page covers, with no bookmark, to the record it covered, and none under a bookmark', () => {
     const visitor = pageReader(planted.archive, null, {

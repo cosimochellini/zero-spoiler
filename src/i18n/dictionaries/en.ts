@@ -97,6 +97,8 @@ export const enDictionary = {
 
   'visitor.record':
     'You are seeing {name} as first seen ({at}). The rest stays under fog.',
+  'visitor.arc':
+    'You are seeing {name} as first seen ({at}). What first appears in it is open up to episode {episode} and chapter {chapter}. The rest stays under fog.',
   'visitor.list':
     'Without a bookmark, only the start of the story is open. The rest stays under fog.',
   'visitor.listEmpty':

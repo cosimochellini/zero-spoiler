@@ -6,7 +6,7 @@ import { copyOf } from '~/server/copy.server'
 import { legalOf } from '~/server/sources.server'
 
 import { abilityPage, abilitySheet } from './abilities.server'
-import { arcIndex, arcPage, arcStoriesRest, peekArc } from './arcs.server'
+import * as arcs from './arcs.server'
 import { chronicleRestOf } from './chronicle.server'
 import { creditsPage } from './credits.server'
 import {
@@ -292,28 +292,35 @@ export const ENDPOINTS = {
   loadArcs: archivePage({
     input: 'located',
     reads: 'page',
-    page: (_, r) => arcIndex(r),
+    page: (_, r) => arcs.arcIndex(r),
   }),
   loadArc: archivePage({
     input: 'addressed',
     reads: 'page',
     keys: (archive) => archive.arcs.map(({ id }) => id),
-    page: ({ id }, r) => arcPage(id, r) ?? null,
+    page: ({ id }, r) => arcs.arcPage(id, r) ?? null,
   }),
   liftArc: archivePage({
     input: 'handled',
     reads: 'cookie',
     keys: handles,
-    page: ({ handle }, r) => peekArc(handle, r) ?? null,
+    page: ({ handle }, r) => arcs.peekArc(handle, r) ?? null,
   }),
-  // Plain JSON: the browser asks for an arc's later stories on the reader's
-  // click (#1999), as a character's older ones.
+  // Plain JSON, drawn where an arc page's bands are (`band`, #2043): its later
+  // stories, asked on the reader's click (#1999), and the bands below.
   loadArcStories: archivePage({
     input: 'addressed',
-    reads: 'page',
+    reads: 'band',
     plain: true,
     keys: (archive) => archive.arcs.map(({ id }) => id),
-    page: ({ id }, r) => arcStoriesRest(id, r),
+    page: ({ id }, r) => arcs.arcStoriesRest(id, r),
+  }),
+  loadArcBands: archivePage({
+    input: 'addressed',
+    reads: 'band',
+    plain: true,
+    keys: (archive) => archive.arcs.map(({ id }) => id),
+    page: ({ id }, r) => arcs.arcBands(id, r) ?? null,
   }),
 }
 

@@ -54,26 +54,30 @@ gates.
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
   own first appearance (an arc's page too), and a list (characters, places, a
   region's page, fruits, abilities, ranks, the filler guide, the arcs' index) at
-  the end of the demo, each with `revealAt` (`src/data/reveal.ts`): what a
-  reader at the point's episode and one at its chapter would both see. The
-  reader keeps the null bookmark and the null-bookmark archive copy, so its
-  handles are the ones “Show anyway” resolves. A record of one source only is in
-  no such copy, so its page is drawn as a reader of its source sees it at its
-  own threshold in that source (#1431), the other unit's number, which only
-  orders it, left out. Its reader keeps the null bookmark and is handed that
-  source's copy, whose handles carry the source (`c:1a`, `hunter-x-hunter:e:1a`;
-  `markedCopy` in `src/server/archive/handle.server.ts`). With no bookmark,
-  “Show anyway” resolves a marked handle in the copy it names (`liftReader`);
-  under a bookmark a marked handle is no handle and fails closed. A page about a
-  record only the manga or the books tell says so (`detail.unit`), and the
-  browser prints its thresholds, and opens the bookmark form, in chapters. Lists
-  keep the null copy. A bookmark or a trial gets its own reader, unchanged. Each
-  such payload says so (`reads: 'page'`, or `reads: 'list'` for a list keyed by
-  a word that is no record id, in `src/server/archive/payloads.server.ts`, hence
-  its `drawnAt`), and the leak sweep reads every key of it with no bookmark, in
-  both locales, held to both of its points, or, for a record of one source only,
-  to the one bookmark of its source at its threshold (`heldTo` in
-  `src/test/visitor.ts`, with pins beside it in `visitor.test.ts`).
+  the end of the demo. An arc page's bands and stories stand at the later of the
+  two (`bandOf`, #2043): the demo's end once the demo has reached the arc, else
+  the arc's own first appearance. Each is drawn with `revealAt`
+  (`src/data/reveal.ts`): what a reader at the point's episode and one at its
+  chapter would both see. The reader keeps the null bookmark and the
+  null-bookmark archive copy, so its handles are the ones “Show anyway”
+  resolves. A record of one source only is in no such copy, so its page is drawn
+  as a reader of its source sees it at its own threshold in that source (#1431),
+  the other unit's number, which only orders it, left out. Its reader keeps the
+  null bookmark and is handed that source's copy, whose handles carry the source
+  (`c:1a`, `hunter-x-hunter:e:1a`; `markedCopy` in
+  `src/server/archive/handle.server.ts`). With no bookmark, “Show anyway”
+  resolves a marked handle in the copy it names (`liftReader`); under a bookmark
+  a marked handle is no handle and fails closed. A page about a record only the
+  manga or the books tell says so (`detail.unit`), and the browser prints its
+  thresholds, and opens the bookmark form, in chapters. Lists keep the null
+  copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
+  says so (`reads: 'page'`, `reads: 'list'` for a list keyed by a word that is
+  no record id, or `reads: 'band'` for an arc page's bands, in
+  `src/server/archive/payloads.server.ts`, hence its `drawnAt`), and the leak
+  sweep reads every key of it with no bookmark, in both locales, held to both of
+  its points, or, for a record of one source only, to the one bookmark of its
+  source at its threshold (`heldTo` in `src/test/visitor.ts`, with pins beside
+  it in `visitor.test.ts`).
 - An open record page ends with its first appearance (#1828, `debutOf` in
   `src/server/archive/debut.server.ts`): the arc (a season in Game of Thrones)
   and its summary, the places that file the record, the seats it holds and up to
@@ -672,15 +676,20 @@ asks too, with no cap), the places filed under it, and the devil fruits or Nen
 abilities first named or shown in the stretch, each counted in the reader's
 unit. Each list is split at the bookmark and every covered entry of all three is
 one fog block. A covered arc's page has no bands, and "Show anyway" lifts its
-header alone. With no bookmark the page is drawn at the arc's own first
-appearance, so its bands are fog. Under the bands come the chronicle stories
-told in the arc (#1999): every story the reader has reached whose gate lies in
-the stretch, in the reader's unit, in story order. Stories several chronicles
-file at the same gate under the same English title are one event, sent once with
-every character whose chronicle tells it. Markers resolve as on a character's
-chronicle. The first five come with the page and the rest through
-`loadArcStories` on the reader's click. A covered story is in no list and no
-count, as on a character's page, so the fog block counts the bands alone.
+header alone. The bands come apart from the page (`loadArcBands`, awaited beside
+`loadArc`): with no bookmark the header stands at the arc's own first
+appearance, and the bands, the stories below them included, at the demo's end
+once the demo has reached the arc in both units; past the demo, and for an arc
+one source alone tells, at the arc's own first appearance (owner, 2026-12-13,
+#2043). The banner then says how far the bands open (`visitor.arc`). Under the
+bands come the chronicle stories told in the arc (#1999): every story the reader
+has reached whose gate lies in the stretch, in the reader's unit, in story
+order. Stories several chronicles file at the same gate under the same English
+title are one event, sent once with every character whose chronicle tells it.
+Markers resolve as on a character's chronicle. The first five come with the page
+and the rest through `loadArcStories` on the reader's click. A covered story is
+in no list and no count, as on a character's page, so the fog block counts the
+bands alone.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -913,7 +922,7 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
   byte: `loadArcs`, `loadArc` and `liftArc` (#1997), then `loadArcStories`
-  (#1999), are the last.
+  (#1999) and `loadArcBands` (#2043), are the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.
