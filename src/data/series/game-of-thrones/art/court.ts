@@ -1145,7 +1145,8 @@ export const courtRedrawn: Redrawings = {
   'meryn-trant': [
     // The white helm fallen on its side: Arya kills him in Braavos in
     // "Mother's Mercy" (episode 50). The show's alone: in the books he is
-    // still alive, so chapter 344, the last, only orders it.
+    // still alive, so chapter 344, the last, only orders it (#1987: at
+    // Kevan's council in the epilogue).
     {
       episode: 50,
       chapter: 344,

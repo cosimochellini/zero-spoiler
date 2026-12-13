@@ -7686,10 +7686,12 @@ export const season1: ThronesSaga = {
           },
         },
         // Stage 5 (#1844), the show's alone: Cersei sends him with Mace
-        // Tyrell to the Iron Bank in "Sons of the Harpy" (episode 44). In
-        // the books an unnamed Kingsguard escorts the new master of coin to
-        // Braavos in A Dance with Dragons' epilogue (chapter 344), the
-        // chapter the episode page lists, which only orders it.
+        // Tyrell to the Iron Bank in "Sons of the Harpy" (episode 44). The
+        // episode page lists A Dance with Dragons' epilogue (chapter 344),
+        // which only orders it. #1987, checked against stage 6: no Dance
+        // chapter sends him. In the epilogue Ser Kevan only suggests that
+        // Harys Swyft go to Braavos, and Meryn sits at Kevan's council in
+        // King's Landing (A Wiki of Ice and Fire, Epilogue).
         {
           episode: 44,
           chapter: 344,
@@ -7708,7 +7710,9 @@ export const season1: ThronesSaga = {
         { episode: 8, chapter: 30, value: 'alive' },
         // Arya kills him in Braavos in "Mother's Mercy" (episode 50). The
         // show's alone: in the books he is alive, so chapter 344 only orders
-        // it.
+        // it. #1987: alive through the books' last chapter too, at Kevan's
+        // council in the epilogue; episodes 49 and 50 list only a Winds of
+        // Winter sample chapter for his scenes.
         { episode: 50, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
