@@ -5,6 +5,7 @@ import { styles as grid } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
 import { FogRun } from '~/components/FogRun'
 import { OpenRecordTile } from '~/components/RecordTile'
+import { useKindLabel } from '~/components/useKindLabel'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import type { ArcBands as Bands } from '~/lib/view/arcs'
 import type { RecordView } from '~/lib/view/records'
@@ -27,14 +28,17 @@ export function ArcBands({ bands }: ArcBandsProps): ReactElement {
   const t = useSeriesT()
   const fruits = useSeriesT('one-piece')
   const abilities = useSeriesT('hunter-x-hunter')
+  const kindLabel = useKindLabel()
   const powers = fruits?.('fruits.title') ?? abilities?.('abilities.title')
+  const [power] = bands.powers
 
   return (
     <>
       <Band
         at={1}
         count={bands.debuts.length}
-        title={t('arc.debuts')}
+        many={t('arc.debuts')}
+        one={t('debut.title')}
       >
         <ul {...stylex.props(grid.tiles)}>
           {bands.debuts.map((record) => (
@@ -47,14 +51,16 @@ export function ArcBands({ bands }: ArcBandsProps): ReactElement {
       </Band>
       <RecordBand
         at={2}
+        many={t('places.title')}
+        one={kindLabel('place')}
         records={bands.places}
-        title={t('places.title')}
       />
-      {powers === undefined ? null : (
+      {powers === undefined || power === undefined ? null : (
         <RecordBand
           at={3}
+          many={powers}
+          one={kindLabel(power.kind)}
           records={bands.powers}
-          title={powers}
         />
       )}
       <FogRun covered={bands.covered} />
@@ -62,19 +68,33 @@ export function ArcBands({ bands }: ArcBandsProps): ReactElement {
   )
 }
 
-/** One band: where it settles, how many it holds, its title and its tiles. */
-interface BandProps {
+/**
+ * One band's title, for one entry and for more: the count stands in front
+ * of it, so "1 Places" would misread.
+ */
+interface BandTitles {
+  many: string
+  one: string
+}
+
+/** One band: where it settles, how many it holds, its titles and its tiles. */
+interface BandProps extends BandTitles {
   at: number
   children: ReactNode
   count: number
-  title: string
 }
 
 /**
  * A band headed by its count, large, and its title; nothing at all when it
  * holds nothing open, so no heading stands over an empty grid.
  */
-function Band({ at, children, count, title }: BandProps): null | ReactElement {
+function Band({
+  at,
+  children,
+  count,
+  many,
+  one,
+}: BandProps): null | ReactElement {
   const titleId = useId()
 
   if (count === 0) {
@@ -90,28 +110,28 @@ function Band({ at, children, count, title }: BandProps): null | ReactElement {
         id={titleId}
         {...stylex.props(styles.head)}
       >
-        <span {...stylex.props(styles.count)}>{count}</span>
-        <span {...stylex.props(styles.title)}>{title}</span>
+        <span {...stylex.props(styles.count)}>{count}</span>{' '}
+        <span {...stylex.props(styles.title)}>{count === 1 ? one : many}</span>
       </h2>
       {children}
     </section>
   )
 }
 
-/** A band of places or powers: where it settles, its records, its title. */
-interface RecordBandProps {
+/** A band of places or powers: where it settles, its records, its titles. */
+interface RecordBandProps extends BandTitles {
   at: number
   records: RecordView[]
-  title: string
 }
 
 /** Places and powers: a plate per record, each a link to its page. */
-function RecordBand({ at, records, title }: RecordBandProps): ReactElement {
+function RecordBand({ at, many, one, records }: RecordBandProps): ReactElement {
   return (
     <Band
       at={at}
       count={records.length}
-      title={title}
+      many={many}
+      one={one}
     >
       <ul {...stylex.props(styles.plates)}>
         {records.map((record) => (

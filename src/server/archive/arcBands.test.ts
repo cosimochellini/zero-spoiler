@@ -124,6 +124,21 @@ describe('an arc page’s bands', () => {
     expect(pairs(bands)).toContain('fruit ep 286 ch 401')
   })
 
+  /**
+   * The One Piece Wiki: the Gomu Gomu no Mi is in chapter 1 and episode 1,
+   * the first point of Romance Dawn in both units; Kalifa first uses the
+   * Awa Awa no Mi in episode 293, inside Enies Lobby's episodes.
+   */
+  it('counts a fruit at the arc’s first point, and one inside its episodes', () => {
+    const viewer = bandsAt(ONE_PIECE, 'romance-dawn', episode(4))
+    const reader = bandsAt(ONE_PIECE, 'romance-dawn', chapter(7))
+    const enies = bandsAt(ONE_PIECE, 'enies-lobby-arc', episode(312))
+
+    expect(ids(viewer.powers)).toContain('gum-gum-fruit')
+    expect(ids(reader.powers)).toContain('gum-gum-fruit')
+    expect(ids(enies.powers)).toContain('bubble-bubble-fruit')
+  })
+
   it('sends no band for a covered arc', () => {
     const page = arcPage(
       'enies-lobby-arc',
