@@ -115,8 +115,8 @@ export const season6: ThronesSaga = {
       visual: { art: 'unella', tint: 'ivory' },
     },
     // Books: Cersei II of A Dance with Dragons (Chapter 65, site 337), where
-    // Qyburn introduces him to Cersei as Ser Robert Strong: "If it please
-    // Your Grace, Ser Robert has taken a holy vow of silence" (A Wiki of Ice
+    // Qyburn introduces him to Cersei as Ser Robert Strong: "Ser Robert has taken a holy vow of
+    // silence" (A Wiki of Ice
     // and Fire, Robert Strong). Feast's Cersei VII (258) and X (269) have
     // Qyburn speak of an unnamed champion. The show never says the name: its
     // giant knight of "Mother's Mercy" is Gregor Clegane's record. Episode

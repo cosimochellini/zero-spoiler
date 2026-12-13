@@ -61,8 +61,8 @@ describe('the sixth season’s heading', () => {
     // Each medium's frame turns to season 6 with that medium's first season-6
     // record: the filing child that files it moves its row to `season-6` and
     // `vermilion`, the other row staying until that medium has one too.
-    // King's Landing (#1945) files the first in both: Unella at episode 51
-    // and chapter 326.
+    // The books' first is a place (#1941); the show's is King's Landing's
+    // Unella at episode 51 (#1945).
     {
       unit: 'episode',
       count: LAST_EPISODE,

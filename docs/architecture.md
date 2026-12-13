@@ -625,8 +625,9 @@ Griffin's Roost. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-places.md`.
 
 Its King's Landing group (#1945) files the first characters, Unella in both
-media and the books' Robert Strong, so the heading is in the archive in both
-media; their drawings wait for #1946.
+media and the books' Robert Strong. Unella is the show's first season-6 record,
+so the heading opens for show readers at episode 51; the drawings wait for
+#1946.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
