@@ -2462,7 +2462,7 @@ export const SEASON_5_PLACES: Record<
     // (330) are later or one medium's, told in the stories and in the show's
     // drawing stage.
     log: {
-      it: 'Si trova sulla costa, molto oltre la Barriera. I bruti in fuga dai morti cercano di raggiungerlo.',
+      it: 'Si trova sulla costa, molto oltre la Barriera. I bruti in fuga dai morti cercano di raggiungerla.',
       en: 'It lies on the coast, far beyond the Wall. The free folk who flee the dead make for it.',
     },
     filedHere: [],
