@@ -1,5 +1,6 @@
 import type { SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
+import type { Gated } from '~/lib/progress/spoiler'
 import type { Payload } from '~/server/archive/payloads.server'
 import { bandOf, ownBookmark, pointOf } from '~/server/archive/reader.server'
 
@@ -22,23 +23,48 @@ export interface HeldToOptions {
  */
 export function heldTo(
   archive: SeriesArchive,
-  { bookmark, key, payload }: HeldToOptions,
+  options: HeldToOptions,
 ): Bookmark[] {
-  if (!sweptInFull(payload, bookmark)) {
-    return [bookmark]
-  }
-  const point = pointOf(archive, drawnId(archive, payload.drawnAt, key))
+  const point = pointDrawnAt(archive, options)
 
   if (point?.source !== undefined) {
     return [ownBookmark(point, point.source)]
   }
 
   return point === undefined ?
-      [bookmark]
+      [options.bookmark]
     : [
         { mode: 'episode', episode: point.revealedAtEpisode },
         { mode: 'chapter', chapter: point.revealedAtChapter },
       ]
+}
+
+/**
+ * The bookmark whose copy (`~/data/source`) draws a payload asked for at this
+ * one: the bookmark itself, but a one-source record's page drawn with no
+ * bookmark is drawn from that source's copy (`pageReader`), so from the
+ * bookmark `heldTo` holds it to. The leak check names records by it
+ * (`LeakOptions.drawnFor`).
+ */
+export function drawnFor(
+  archive: SeriesArchive,
+  options: HeldToOptions,
+): Bookmark {
+  const point = pointDrawnAt(archive, options)
+
+  return point?.source === undefined ?
+      options.bookmark
+    : ownBookmark(point, point.source)
+}
+
+/** The point a payload is drawn at with no bookmark, if it is one. */
+function pointDrawnAt(
+  archive: SeriesArchive,
+  { bookmark, key, payload }: HeldToOptions,
+): Gated | undefined {
+  return sweptInFull(payload, bookmark) ?
+      pointOf(archive, drawnId(archive, payload.drawnAt, key))
+    : undefined
 }
 
 /** The record a payload is drawn at with no bookmark: none for a list. */

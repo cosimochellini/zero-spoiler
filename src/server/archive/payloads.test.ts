@@ -33,7 +33,7 @@ import {
   ONE_PIECE_LOADED,
   LOADED_SERIES as SERIES,
 } from '~/test/series'
-import { heldTo, sweptInFull } from '~/test/visitor'
+import { drawnFor, heldTo, sweptInFull } from '~/test/visitor'
 
 import { debutOf } from './debut.server'
 import { readerAt } from './endpoint.server'
@@ -247,11 +247,14 @@ describe.each(SERIES)('every payload of $slug', (series) => {
         const keys = keysAt(asked, { at, bookmark })
         for (const key of keys) {
           const payload = run(bookmark, locale, key)
-          const held = heldTo(series.archive, { bookmark, key, payload: asked })
+          const ask = { bookmark, key, payload: asked }
+          const held = heldTo(series.archive, ask)
+          const drawn = drawnFor(series.archive, ask)
           for (const fog of held) {
-            const leaked = leaksIn(payload, fog, (entity) =>
-              excuse(entity, key, fog),
-            )
+            const leaked = leaksIn(payload, fog, {
+              drawnFor: drawn,
+              excused: (entity) => excuse(entity, key, fog),
+            })
             leaks.push(
               ...leaked.map(
                 (id) =>

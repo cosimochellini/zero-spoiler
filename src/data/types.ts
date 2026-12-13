@@ -66,8 +66,9 @@ export interface Entity {
    * record's own episode (`~/data/source`); a chapter reader keeps `name`
    * and reaches this one at `chapter`. No text may say it before then (the
    * leak scan in `~/data/leaks.test`), and the payload sweep holds it as fog
-   * until each reader reaches it (`~/test/fog`). A manga that never says it
-   * takes a chapter past its last.
+   * until each reader reaches it, and `name` as fog in every payload of an
+   * episode reader's copy (`~/test/fog`). A manga that never says it takes a
+   * chapter past its last.
    */
   episodeName?: { chapter: number; name: LocalizedText }
   id: string
