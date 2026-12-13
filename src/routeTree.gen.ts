@@ -24,6 +24,8 @@ import { Route as SeriesLocaleFillerRouteImport } from './routes/$series/$locale
 import { Route as SeriesLocaleRanksRouteImport } from './routes/$series/$locale/ranks'
 import { Route as SeriesLocaleAbilitiesIndexRouteImport } from './routes/$series/$locale/abilities/index'
 import { Route as SeriesLocaleAbilitiesIdRouteImport } from './routes/$series/$locale/abilities/$id'
+import { Route as SeriesLocaleArcsIndexRouteImport } from './routes/$series/$locale/arcs/index'
+import { Route as SeriesLocaleArcsIdRouteImport } from './routes/$series/$locale/arcs/$id'
 import { Route as SeriesLocaleCharactersIndexRouteImport } from './routes/$series/$locale/characters/index'
 import { Route as SeriesLocaleCharactersIdRouteImport } from './routes/$series/$locale/characters/$id'
 import { Route as SeriesLocaleFruitsIndexRouteImport } from './routes/$series/$locale/fruits/index'
@@ -108,6 +110,16 @@ const SeriesLocaleAbilitiesIdRoute = SeriesLocaleAbilitiesIdRouteImport.update({
   path: '/abilities/$id',
   getParentRoute: () => SeriesLocaleRoute,
 } as any)
+const SeriesLocaleArcsIndexRoute = SeriesLocaleArcsIndexRouteImport.update({
+  id: '/arcs/',
+  path: '/arcs/',
+  getParentRoute: () => SeriesLocaleRoute,
+} as any)
+const SeriesLocaleArcsIdRoute = SeriesLocaleArcsIdRouteImport.update({
+  id: '/arcs/$id',
+  path: '/arcs/$id',
+  getParentRoute: () => SeriesLocaleRoute,
+} as any)
 const SeriesLocaleCharactersIndexRoute =
   SeriesLocaleCharactersIndexRouteImport.update({
     id: '/characters/',
@@ -162,10 +174,12 @@ export interface FileRoutesByFullPath {
   '/$series/$locale/ranks': typeof SeriesLocaleRanksRoute
   '/$series/$locale/': typeof SeriesLocaleIndexRoute
   '/$series/$locale/abilities/$id': typeof SeriesLocaleAbilitiesIdRoute
+  '/$series/$locale/arcs/$id': typeof SeriesLocaleArcsIdRoute
   '/$series/$locale/characters/$id': typeof SeriesLocaleCharactersIdRoute
   '/$series/$locale/fruits/$id': typeof SeriesLocaleFruitsIdRoute
   '/$series/$locale/places/$id': typeof SeriesLocalePlacesIdRoute
   '/$series/$locale/abilities/': typeof SeriesLocaleAbilitiesIndexRoute
+  '/$series/$locale/arcs/': typeof SeriesLocaleArcsIndexRoute
   '/$series/$locale/characters/': typeof SeriesLocaleCharactersIndexRoute
   '/$series/$locale/fruits/': typeof SeriesLocaleFruitsIndexRoute
   '/$series/$locale/places/': typeof SeriesLocalePlacesIndexRoute
@@ -184,10 +198,12 @@ export interface FileRoutesByTo {
   '/$series/$locale/ranks': typeof SeriesLocaleRanksRoute
   '/$series/$locale': typeof SeriesLocaleIndexRoute
   '/$series/$locale/abilities/$id': typeof SeriesLocaleAbilitiesIdRoute
+  '/$series/$locale/arcs/$id': typeof SeriesLocaleArcsIdRoute
   '/$series/$locale/characters/$id': typeof SeriesLocaleCharactersIdRoute
   '/$series/$locale/fruits/$id': typeof SeriesLocaleFruitsIdRoute
   '/$series/$locale/places/$id': typeof SeriesLocalePlacesIdRoute
   '/$series/$locale/abilities': typeof SeriesLocaleAbilitiesIndexRoute
+  '/$series/$locale/arcs': typeof SeriesLocaleArcsIndexRoute
   '/$series/$locale/characters': typeof SeriesLocaleCharactersIndexRoute
   '/$series/$locale/fruits': typeof SeriesLocaleFruitsIndexRoute
   '/$series/$locale/places': typeof SeriesLocalePlacesIndexRoute
@@ -209,10 +225,12 @@ export interface FileRoutesById {
   '/$series/$locale/ranks': typeof SeriesLocaleRanksRoute
   '/$series/$locale/': typeof SeriesLocaleIndexRoute
   '/$series/$locale/abilities/$id': typeof SeriesLocaleAbilitiesIdRoute
+  '/$series/$locale/arcs/$id': typeof SeriesLocaleArcsIdRoute
   '/$series/$locale/characters/$id': typeof SeriesLocaleCharactersIdRoute
   '/$series/$locale/fruits/$id': typeof SeriesLocaleFruitsIdRoute
   '/$series/$locale/places/$id': typeof SeriesLocalePlacesIdRoute
   '/$series/$locale/abilities/': typeof SeriesLocaleAbilitiesIndexRoute
+  '/$series/$locale/arcs/': typeof SeriesLocaleArcsIndexRoute
   '/$series/$locale/characters/': typeof SeriesLocaleCharactersIndexRoute
   '/$series/$locale/fruits/': typeof SeriesLocaleFruitsIndexRoute
   '/$series/$locale/places/': typeof SeriesLocalePlacesIndexRoute
@@ -235,10 +253,12 @@ export interface FileRouteTypes {
     | '/$series/$locale/ranks'
     | '/$series/$locale/'
     | '/$series/$locale/abilities/$id'
+    | '/$series/$locale/arcs/$id'
     | '/$series/$locale/characters/$id'
     | '/$series/$locale/fruits/$id'
     | '/$series/$locale/places/$id'
     | '/$series/$locale/abilities/'
+    | '/$series/$locale/arcs/'
     | '/$series/$locale/characters/'
     | '/$series/$locale/fruits/'
     | '/$series/$locale/places/'
@@ -257,10 +277,12 @@ export interface FileRouteTypes {
     | '/$series/$locale/ranks'
     | '/$series/$locale'
     | '/$series/$locale/abilities/$id'
+    | '/$series/$locale/arcs/$id'
     | '/$series/$locale/characters/$id'
     | '/$series/$locale/fruits/$id'
     | '/$series/$locale/places/$id'
     | '/$series/$locale/abilities'
+    | '/$series/$locale/arcs'
     | '/$series/$locale/characters'
     | '/$series/$locale/fruits'
     | '/$series/$locale/places'
@@ -281,10 +303,12 @@ export interface FileRouteTypes {
     | '/$series/$locale/ranks'
     | '/$series/$locale/'
     | '/$series/$locale/abilities/$id'
+    | '/$series/$locale/arcs/$id'
     | '/$series/$locale/characters/$id'
     | '/$series/$locale/fruits/$id'
     | '/$series/$locale/places/$id'
     | '/$series/$locale/abilities/'
+    | '/$series/$locale/arcs/'
     | '/$series/$locale/characters/'
     | '/$series/$locale/fruits/'
     | '/$series/$locale/places/'
@@ -406,6 +430,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SeriesLocaleAbilitiesIdRouteImport
       parentRoute: typeof SeriesLocaleRoute
     }
+    '/$series/$locale/arcs/': {
+      id: '/$series/$locale/arcs/'
+      path: '/arcs'
+      fullPath: '/$series/$locale/arcs/'
+      preLoaderRoute: typeof SeriesLocaleArcsIndexRouteImport
+      parentRoute: typeof SeriesLocaleRoute
+    }
+    '/$series/$locale/arcs/$id': {
+      id: '/$series/$locale/arcs/$id'
+      path: '/arcs/$id'
+      fullPath: '/$series/$locale/arcs/$id'
+      preLoaderRoute: typeof SeriesLocaleArcsIdRouteImport
+      parentRoute: typeof SeriesLocaleRoute
+    }
     '/$series/$locale/characters/': {
       id: '/$series/$locale/characters/'
       path: '/characters'
@@ -480,10 +518,12 @@ interface SeriesLocaleRouteChildren {
   SeriesLocaleRanksRoute: typeof SeriesLocaleRanksRoute
   SeriesLocaleIndexRoute: typeof SeriesLocaleIndexRoute
   SeriesLocaleAbilitiesIdRoute: typeof SeriesLocaleAbilitiesIdRoute
+  SeriesLocaleArcsIdRoute: typeof SeriesLocaleArcsIdRoute
   SeriesLocaleCharactersIdRoute: typeof SeriesLocaleCharactersIdRoute
   SeriesLocaleFruitsIdRoute: typeof SeriesLocaleFruitsIdRoute
   SeriesLocalePlacesIdRoute: typeof SeriesLocalePlacesIdRoute
   SeriesLocaleAbilitiesIndexRoute: typeof SeriesLocaleAbilitiesIndexRoute
+  SeriesLocaleArcsIndexRoute: typeof SeriesLocaleArcsIndexRoute
   SeriesLocaleCharactersIndexRoute: typeof SeriesLocaleCharactersIndexRoute
   SeriesLocaleFruitsIndexRoute: typeof SeriesLocaleFruitsIndexRoute
   SeriesLocalePlacesIndexRoute: typeof SeriesLocalePlacesIndexRoute
@@ -495,10 +535,12 @@ const SeriesLocaleRouteChildren: SeriesLocaleRouteChildren = {
   SeriesLocaleRanksRoute: SeriesLocaleRanksRoute,
   SeriesLocaleIndexRoute: SeriesLocaleIndexRoute,
   SeriesLocaleAbilitiesIdRoute: SeriesLocaleAbilitiesIdRoute,
+  SeriesLocaleArcsIdRoute: SeriesLocaleArcsIdRoute,
   SeriesLocaleCharactersIdRoute: SeriesLocaleCharactersIdRoute,
   SeriesLocaleFruitsIdRoute: SeriesLocaleFruitsIdRoute,
   SeriesLocalePlacesIdRoute: SeriesLocalePlacesIdRoute,
   SeriesLocaleAbilitiesIndexRoute: SeriesLocaleAbilitiesIndexRoute,
+  SeriesLocaleArcsIndexRoute: SeriesLocaleArcsIndexRoute,
   SeriesLocaleCharactersIndexRoute: SeriesLocaleCharactersIndexRoute,
   SeriesLocaleFruitsIndexRoute: SeriesLocaleFruitsIndexRoute,
   SeriesLocalePlacesIndexRoute: SeriesLocalePlacesIndexRoute,

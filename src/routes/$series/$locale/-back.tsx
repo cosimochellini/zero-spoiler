@@ -12,6 +12,7 @@ import { recordStyles } from './-record.styles'
 
 const BACK = {
   abilities: { to: '/$series/$locale/abilities', label: null },
+  arcs: { to: '/$series/$locale/arcs', label: 'arc.back' },
   characters: { to: '/$series/$locale/characters', label: 'character.back' },
   fruits: { to: '/$series/$locale/fruits', label: null },
   places: { to: '/$series/$locale/places', label: 'place.back' },
@@ -61,12 +62,13 @@ export function RecordBackLink({ section }: RecordBackLinkProps): ReactElement {
 /** The section a missing record belongs to, and its index's words. */
 export interface SectionNotFoundProps {
   body: string | undefined
-  section: 'abilities' | 'fruits'
+  section: 'abilities' | 'arcs' | 'fruits'
   title: string | undefined
 }
 
 /**
- * `/fruits/<not-a-fruit>` or `/abilities/<not-an-ability>`: says so, and
+ * `/fruits/<not-a-fruit>`, `/abilities/<not-an-ability>` or
+ * `/arcs/<not-an-arc>`: says so, and
  * points at the index. A series without the page gets the site's not-found
  * page, with no link back to it; so does a page whose words are not on this
  * series' page.

@@ -20,6 +20,8 @@ import { Route as SeriesRoute } from '~/routes/$series'
 import { Route as SeriesLocaleRoute } from '~/routes/$series/$locale'
 import { Route as AbilityRoute } from '~/routes/$series/$locale/abilities/$id'
 import { Route as AbilitiesRoute } from '~/routes/$series/$locale/abilities/index'
+import { Route as ArcRoute } from '~/routes/$series/$locale/arcs/$id'
+import { Route as ArcsRoute } from '~/routes/$series/$locale/arcs/index'
 import { Route as CharacterRoute } from '~/routes/$series/$locale/characters/$id'
 import { Route as CharactersRoute } from '~/routes/$series/$locale/characters/index'
 import { Route as FillerRoute } from '~/routes/$series/$locale/filler'
@@ -95,6 +97,8 @@ const PAGE_ROUTES: {
   { page: 'ranks', path: 'ranks', route: RanksRoute },
   { page: 'abilities', path: 'abilities', route: AbilitiesRoute },
   { page: 'abilities', path: 'abilities/$id', route: AbilityRoute },
+  { page: 'arcs', path: 'arcs', route: ArcsRoute },
+  { page: 'arcs', path: 'arcs/$id', route: ArcRoute },
 ]
 
 const root = createRootRouteWithContext<{ series: null | Series }>()()
@@ -211,6 +215,28 @@ describe('the pages a series declares', () => {
     expect(hasPage(HUNTER_X_HUNTER_SERIES, 'places')).toBe(true)
     // Open before its first body is filed (#1442).
     expect(hasPage(HUNTER_X_HUNTER_SERIES, 'ranks')).toBe(true)
+  })
+
+  // No series opens its arc pages yet (#1997): each answers 404 above, and
+  // a series that declares them, here One Piece with the flag on, has them.
+  it.each(['arcs', 'arcs/any-id'])(
+    'answers /one-piece/en/%s once One Piece declares its arc pages',
+    async (path) => {
+      const opened = {
+        ...ONE_PIECE_SERIES,
+        features: { ...ONE_PIECE_SERIES.features, arcPages: true },
+      }
+      vi.mocked(seriesDescription).mockResolvedValue(opened)
+      vi.mocked(seriesCopy).mockResolvedValue(copyOf(opened, 'en'))
+
+      await expect(isNotFound(`/one-piece/en/${path}`)).resolves.toBe(false)
+    },
+  )
+
+  it('gives the arc pages to no series yet', () => {
+    expect(
+      SERIES.map(({ description }) => hasPage(description, 'arcs')),
+    ).toStrictEqual(SERIES.map(() => false))
   })
 
   it('gives the abilities page to a series that files the kind', () => {

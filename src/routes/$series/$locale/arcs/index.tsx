@@ -1,0 +1,43 @@
+import { createFileRoute } from '@tanstack/react-router'
+import type { ReactElement } from 'react'
+
+import { ArchivePage } from '~/components/ArchivePage'
+import { ArcIndex } from '~/components/ArcIndex'
+import { VisitorBanner } from '~/components/VisitorBanner'
+import { useT } from '~/i18n/LocaleContext'
+import { seriesPageHead } from '~/routes/$locale/-head'
+import { requirePage } from '~/routes/$series/$locale/-found'
+import { loadArcs } from '~/server/api'
+
+export const Route = createFileRoute('/$series/$locale/arcs/')({
+  beforeLoad: ({ context }) => {
+    requirePage(context.series, 'arcs')
+  },
+  loader: async ({ context }) =>
+    loadArcs({ data: { series: context.series.slug, locale: context.locale } }),
+  head: (match) => seriesPageHead('arcs', match),
+  component: ArcsPage,
+})
+
+/**
+ * The arcs' index (#1997): the brand line and how many arcs have a page,
+ * then the arcs up to the bookmark (`ArcIndex`) and the fog after them.
+ */
+function ArcsPage(): ReactElement {
+  const t = useT()
+  const index = Route.useLoaderData()
+
+  return (
+    <ArchivePage
+      count={
+        index.filed === 1 ?
+          t('arcs.countOne')
+        : t('arcs.count', { count: index.filed })
+      }
+      title={t('arcs.title')}
+    >
+      <VisitorBanner nothingOpen={index.sagas.length === 0} />
+      <ArcIndex index={index} />
+    </ArchivePage>
+  )
+}

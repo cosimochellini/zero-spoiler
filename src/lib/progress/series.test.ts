@@ -131,6 +131,10 @@ describe('the series a link parameter sets the bookmark of', () => {
     '/one-piece/fr',
     '/one-piece/en/places/regions/east-blue/extra',
     '/hunter-x-hunter/en/places/regions/yorbia',
+    // No series opens its arc pages yet (#1997).
+    '/one-piece/en/arcs',
+    '/one-piece/en/arcs/enies-lobby-arc',
+    '/hunter-x-hunter/it/arcs/kakin-arc',
   ])('is none on %s', (path) => {
     expect(linkedSeries(path, filed)).toBeNull()
   })
@@ -144,6 +148,27 @@ describe('the series a link parameter sets the bookmark of', () => {
     '/one-piece/en/places/regions/east-blue',
   ])('is One Piece on %s', (path) => {
     expect(linkedSeries(path, filed)).toBe(ONE_PIECE_SERIES)
+  })
+})
+
+describe('the arc pages a series declares (#1997)', () => {
+  /** One Piece, as it reads once it opens its arc pages. */
+  const opened: Series = {
+    ...ONE_PIECE_SERIES,
+    features: { ...ONE_PIECE_SERIES.features, arcPages: true },
+  }
+
+  it.each(['/one-piece/en/arcs', '/one-piece/it/arcs/enies-lobby-arc'])(
+    'carries the bookmark on %s once the series declares them',
+    (path) => {
+      expect(linkedSeries(path, () => opened)).toBe(opened)
+    },
+  )
+
+  it('carries none under an arc page', () => {
+    expect(
+      linkedSeries('/one-piece/en/arcs/enies-lobby-arc/extra', () => opened),
+    ).toBeNull()
   })
 })
 

@@ -19,6 +19,8 @@ vi.mock(import('~/data/series'), async (original) => {
       slug: 'test-series',
       kinds: ['character', 'ability'],
       features: {
+        // Arc pages declared, so the index and the pages are listed (#1997).
+        arcPages: true,
         bounty: false,
         factions: false,
         filler: false,
@@ -105,6 +107,24 @@ describe('a sitemap with more than one series', () => {
 
     await expect(sitemapXml()).resolves.toBe(xml)
     expect(archiveOf).toHaveBeenCalledTimes(OPEN_SERIES.length * 2)
+  })
+
+  it('lists the arc pages of a series that declares them, with no picture', async () => {
+    const xml = await sitemapXml()
+
+    expect(xml).toContain(`${SITE_ORIGIN}/test-series/en/arcs</loc>`)
+    expect(xml).toContain(
+      `<loc>${SITE_ORIGIN}/test-series/it/arcs/enies-lobby-arc</loc>\n    <xhtml:link`,
+    )
+    expect(xml).not.toContain('/og/test-series/en/enies-lobby-arc')
+    // The East Blue Saga, filed as an arc where Romance Dawn starts, has no
+    // page (#2037).
+    expect(xml).not.toContain('/test-series/en/arcs/east-blue<')
+    expect(xml).toContain(
+      `${SITE_ORIGIN}/test-series/en/arcs/romance-dawn</loc>`,
+    )
+    // No series opens its arc pages yet (#2000, #2001, #2002).
+    expect(xml).not.toContain(`${SITE_ORIGIN}/one-piece/en/arcs`)
   })
 
   it('lists the abilities of a series that files the kind', async () => {

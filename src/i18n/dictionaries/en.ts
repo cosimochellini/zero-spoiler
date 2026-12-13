@@ -387,6 +387,40 @@ export const enDictionary = {
   'place.notFoundBody':
     'There is no place at this address. The places page lists all of them.',
 
+  'arcs.title': 'Arcs',
+  'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',
+  'arcs.pageDescription':
+    '{series} arcs in story order, each hidden until the episode where it starts.',
+  'arcs.count': '{count} arcs',
+  'arcs.countOne': '1 arc',
+  'arcs.here': 'You are here',
+
+  'arc.opensAt.episode': 'Starts in episode {threshold}',
+  'arc.opensAt.season': 'Starts in {threshold}',
+  'arc.opensAt.chapter': 'Starts in chapter {threshold}',
+  'arc.opensAt.book': 'Starts in book {book}, chapter {chapter}',
+  'arc.foggedName': 'An arc under fog',
+  'arc.foggedTitle': 'An arc under fog | {series} | Zero Spoiler',
+  'arc.foggedDescription.episode':
+    'A {series} arc that starts in episode {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.season':
+    'A {series} arc that starts in {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.chapter':
+    'A {series} arc that starts in chapter {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.book':
+    'A {series} arc that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
+  'arc.back': 'All arcs',
+  'arc.span.episode': 'Episodes',
+  'arc.span.season': 'Episodes',
+  'arc.span.chapter': 'Chapters',
+  'arc.spanFrom.episode': 'From episode',
+  'arc.spanFrom.season': 'From',
+  'arc.spanFrom.chapter': 'From chapter',
+  'arc.notFoundTitle': 'Arc not found',
+  'arc.notFoundBody':
+    'There is no arc at this address. The arcs page lists all of them.',
+
   'form.village': 'Village',
   'form.town': 'Town',
   'form.restaurant': 'Floating restaurant',

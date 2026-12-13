@@ -1,0 +1,140 @@
+import { arcTableOf, type PagedArc } from '~/data/arcs'
+import type { Entity } from '~/data/types'
+import type { Source } from '~/lib/progress/spoiler'
+import type {
+  ArcIndexView,
+  ArcPage,
+  ArcSagaView,
+  ArcTileView,
+  ArcView,
+} from '~/lib/view/arcs'
+
+import { entityForHandle } from './handle.server'
+import { headFor, type HeadKeys } from './head.server'
+import { deferredOf, recordOf } from './project.server'
+import { pageUnit, type Reader } from './reader.server'
+
+/**
+ * What the arcs' index and an arc's own page are allowed to know (#1997).
+ * Every arc is gated as a record; the table of sagas and stretches is the
+ * archive's (`arcTableOf`), so a page gates a few dozen arcs and walks
+ * nothing else.
+ */
+
+/**
+ * How many open tiles ship their drawings with them: a phone's first screen
+ * and more. The rest come by id (`loadDrawings`).
+ */
+const INLINE_ARCS = 6
+
+/** What an arc's page calls itself, open and under fog. */
+const ARC_HEAD: HeadKeys = {
+  foggedDescription: 'arc.foggedDescription',
+  foggedTitle: 'arc.foggedTitle',
+  pageTitle: 'arc.pageTitle',
+}
+
+/** The unit a reader's spans are counted in: a season reader's is episodes. */
+function unitOf(r: Reader): Source {
+  return r.mode === 'chapter' ? 'chapter' : 'episode'
+}
+
+/** The paged arc behind an entity the table gave, which it always has. */
+function pagedOf(entity: Entity, r: Reader): PagedArc {
+  const paged = arcTableOf(r.archive).byId.get(entity.id)
+  if (paged === undefined) {
+    throw new Error(`${entity.id} has no arc page`)
+  }
+  return paged
+}
+
+/** An open arc's tile: the record and its span in the reader's unit. */
+function tileOf(paged: PagedArc, r: Reader): ArcTileView {
+  const span = paged.stretch[unitOf(r)]
+  return { ...recordOf(paged.arc, r), ...(span !== undefined && { span }) }
+}
+
+/** An open arc as its page draws it. */
+function arcViewOf(paged: PagedArc, r: Reader): ArcView {
+  return {
+    ...tileOf(paged, r),
+    saga: paged.saga.name[r.locale],
+    summary: paged.arc.summary[r.locale],
+  }
+}
+
+/**
+ * The arcs' index: the open arcs in the reader's order, saga by saga, and
+ * every covered arc in one list. A saga is named only once one of its arcs
+ * is open, and not at all when it holds a single arc under its own name.
+ * Past the first few tiles the drawings are left for the page to ask for.
+ */
+export function arcIndex(r: Reader): ArcIndexView {
+  const { arcs } = arcTableOf(r.archive)
+  const { covered, open, total } = r.split(
+    arcs.map(({ arc }) => arc),
+    (arc) => pagedOf(arc, r),
+  )
+  const current = r.bookmark === null ? undefined : open.at(-1)?.arc.id
+
+  return {
+    covered,
+    ...(current !== undefined && { current }),
+    filed: total,
+    sagas: sagasOf(open, r),
+  }
+}
+
+/**
+ * The open arcs, run by run of the same saga, the drawings past the first
+ * few left behind. A saga that holds a single arc under its own name is not
+ * named apart from it.
+ */
+function sagasOf(open: PagedArc[], r: Reader): ArcSagaView[] {
+  const sagas: (ArcSagaView & { saga: PagedArc['saga'] })[] = []
+  for (const [at, paged] of open.entries()) {
+    const tile = tileOf(paged, r)
+    const sent = at < INLINE_ARCS ? tile : deferredOf(tile)
+    const run = sagas.at(-1)
+    if (run?.saga === paged.saga) {
+      run.arcs.push(sent)
+    } else {
+      const name = paged.saga.name[r.locale]
+      const alone = paged.sagaArcs === 1 && name === paged.arc.name[r.locale]
+      sagas.push({ arcs: [sent], name: alone ? null : name, saga: paged.saga })
+    }
+  }
+  return sagas.map(({ arcs, name }) => ({ arcs, name }))
+}
+
+/**
+ * An arc's page, or `undefined` for an id that is no arc with a page: the
+ * route turns that into its 404. The head keeps the site's card: arcs have
+ * no social pictures yet (#2038).
+ */
+export function arcPage(id: string, r: Reader): ArcPage | undefined {
+  const paged = arcTableOf(r.archive).byId.get(id)
+  if (paged === undefined) {
+    return undefined
+  }
+  const { description, title } = headFor(paged.arc, ARC_HEAD, r)
+
+  return {
+    head: { description, title },
+    detail: {
+      ...pageUnit(r),
+      slot: r.slot(paged.arc, () => arcViewOf(paged, r)),
+    },
+  }
+}
+
+/**
+ * An arc, as its page draws it, lifted from under the fog by hand. A handle
+ * that stands for anything else answers nothing.
+ */
+export function peekArc(handle: string, r: Reader): ArcView | undefined {
+  const entity = entityForHandle(handle, r.archive)
+  const paged =
+    entity === undefined ? undefined : arcTableOf(r.archive).byId.get(entity.id)
+  return paged === undefined ? undefined : arcViewOf(paged, r)
+}

@@ -165,7 +165,7 @@ export interface RecordPage {
   locale: Locale
   pathname: string
   /** The index above it, which is the path and the trail's one crumb. */
-  section: 'abilities' | 'characters' | 'fruits' | 'places'
+  section: 'abilities' | 'arcs' | 'characters' | 'fruits' | 'places'
 }
 
 /**
