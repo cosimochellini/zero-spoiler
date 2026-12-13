@@ -50,25 +50,36 @@ export function bookmarkProblem({ slug, ep }, { status, setCookie }) {
 const SENT_ID = /[{,]id:"(?<id>[^"]+)"[,}]/gu
 
 /**
+ * The record kinds, as their index's path names them, with no social card
+ * of their own yet: arcs until #2038. Drop a kind here once it has cards,
+ * so its pages are held to the card again.
+ */
+const NO_CARD = new Set(['arcs'])
+
+/**
  * A bookmarked page as the gate must find it. A record whose gate moved past
  * the sample's bookmark still answers 200, as a page under fog. An open
  * record's page has the record's own card as its `og:image`, or, for a kind
  * with no cards yet (arcs, #2038), the record whole in its loader data
  * (#2000).
- * @param {{slug: string, locale: string, ep: number, id?: string}} page The
+ * @param {{slug: string, locale: string, ep: number, id?: string, path: string}} page The
  *   page asked for.
  * @param {{status: number, html: string}} response What the server sent
  *   with the bookmark cookie.
  * @returns {null | string} What is wrong, or null.
  */
-export function bookmarkedPageProblem({ slug, locale, ep, id }, response) {
+export function bookmarkedPageProblem(page, response) {
+  const { slug, locale, ep, id, path } = page
   const problem = pageProblem(response)
   if (problem !== null || id === undefined) {
     return problem
   }
+  // The record's address is `/{series}/{locale}/{kind}/{id}`.
+  const kind = path.split('/').at(-2)
+  const sent = response.html.matchAll(SENT_ID).map((match) => match.groups.id)
   const open =
     response.html.includes(`/og/${slug}/${locale}/${id}.png`)
-    || response.html.matchAll(SENT_ID).some((match) => match.groups.id === id)
+    || (NO_CARD.has(kind) && sent.some((sentId) => sentId === id))
   return open ? null : (
       `is under fog at episode ${ep}: raise the bookmark or pick another record in SAMPLES`
     )

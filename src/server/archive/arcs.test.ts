@@ -10,6 +10,7 @@ import { loadedSeries } from '~/test/series'
 
 import { arcIndex, arcPage, peekArc } from './arcs.server'
 import { handleOf } from './handle.server'
+import { placePage } from './placePage.server'
 import { pageReader, type Reader, readerFor } from './reader.server'
 
 /**
@@ -177,6 +178,11 @@ const STRETCHES: {
   },
 ]
 
+/** Enies Lobby's page title for a reader at episode 400. */
+const eniesTitleIn = (locale: Locale): string | undefined =>
+  arcPage('enies-lobby-arc', readerFor(ONE_PIECE, episode(400), locale))?.head
+    .title
+
 describe('an arc page', () => {
   it.each(STRETCHES)(
     '$id in $series runs as its wiki says at $bookmark',
@@ -206,6 +212,38 @@ describe('an arc page', () => {
     // No social pictures for arcs yet (#2038): the page keeps the site's.
     expect(page?.head.image).toBeUndefined()
   })
+
+  it('names the index in its title, as One Piece words it (#2000)', () => {
+    expect(eniesTitleIn('en')).toBe(
+      'Enies Lobby | Arcs | One Piece | Zero Spoiler',
+    )
+    expect(eniesTitleIn('it')).toBe(
+      'Enies Lobby | Saghe | One Piece | Zero Spoiler',
+    )
+  })
+
+  it.each(LOCALES)(
+    'shares no title with a place or a ship page, in %s (#2000)',
+    (locale) => {
+      // The last point of each unit, where every arc and place is open.
+      for (const source of ['episode', 'chapter'] as const) {
+        const bookmark = source === 'episode' ? episode(1300) : chapter(1300)
+        const r = readerFor(ONE_PIECE, bookmark, locale)
+        const { places, ships } = archiveIn(ONE_PIECE, source)
+        const placeTitles = new Set(
+          [...places, ...ships].map(({ id }) => placePage(id, r)?.head.title),
+        )
+        const arcTitles = arcTableOf(ONE_PIECE).arcs.map(
+          ({ arc }) => arcPage(arc.id, r)?.head.title,
+        )
+
+        expect(arcTitles).not.toContain(undefined)
+        expect(
+          arcTitles.filter((title) => placeTitles.has(title)),
+        ).toStrictEqual([])
+      }
+    },
+  )
 
   it('is a covered page before its arc opens, its name nowhere in it', () => {
     for (const locale of LOCALES) {
