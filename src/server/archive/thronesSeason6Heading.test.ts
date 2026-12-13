@@ -64,7 +64,8 @@ describe('the sixth season’s heading', () => {
     // The books' first is a place (#1941); the show's is King's Landing's
     // Unella at episode 51 (#1945). The Wall's records (#1947) are the
     // books' alone and later in both, so they turn neither row; nor do
-    // Winterfell and the North's (#1949), which open at 52 and later.
+    // Winterfell and the North's (#1949): Wolkan opens at 51 with Unella,
+    // and the rest later.
     {
       unit: 'episode',
       count: LAST_EPISODE,

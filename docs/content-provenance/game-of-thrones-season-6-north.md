@@ -80,9 +80,11 @@ draws it, and is `pending` → #1965 in the relationship registry.
 - **Wylla Manderly**: Lord Wyman's granddaughter, House Manderly, alive. The
   show has no Wylla.
 - **Barbrey Dustin**: lady of Barrowton, widow of Lord Dustin, House Dustin,
-  alive. Her grudge against Eddard Stark is in the log: Roose's line at the gate
-  goes on to say it (cited to Chapter 32), and The Turncloak (313) has her tell
-  it again. The show has no Barbrey.
+  alive. Her grudge against Eddard Stark is not filed. The cached Reek III page
+  does not tell it, and the Ice and Fire Wiki cites it to The Turncloak (313).
+  No role or affiliation step fits it, so it is left to the North's chronicle
+  (owner check: A Wiki of Ice and Fire's Barbrey page, not cached, cites it to
+  Chapter 32). The show has no Barbrey.
 - **Arnolf Karstark**: castellan of Karhold, House Karstark, alive. In Reek I he
   speaks and knows Theon for Stark's ward. Role steps: secretly allied with the
   Boltons at 55 / 304 (Reek III), in Stannis's camp at 54 / 334 (The Sacrifice).

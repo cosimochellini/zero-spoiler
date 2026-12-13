@@ -415,20 +415,22 @@ export const season6: ThronesSaga = {
       ],
     },
     // Books only: Reek III (304). She hosts the Boltons at Barrowton and
-    // will not have Ramsay at Barrow Hall; Roose says she holds Ned Stark to
-    // blame for her husband's death, which keeps Barrowton loyal (the same
-    // line as the gate's, cited to Chapter 32 on her page), and that
-    // she was fond of his late son Domeric, whose death she lays at
-    // Ramsay's door. Roose brings Theon to her at Barrow Hall (A Wiki of Ice
-    // and Fire, Chapter 32 and Barbrey Dustin).
+    // will not have Ramsay at Barrow Hall; Roose says she was fond of his
+    // late son Domeric, whose death she lays at Ramsay's door. Roose brings
+    // Theon to her at Barrow Hall (A Wiki of Ice and Fire, Chapter 32 and
+    // Barbrey Dustin). Her grudge against Eddard Stark is not in the log:
+    // the cached Reek III page does not tell it, and the Ice and Fire Wiki
+    // cites it to The Turncloak (313). No role or affiliation step fits
+    // it, so it is left to the North's chronicle (owner check: A Wiki of
+    // Ice and Fire's Barbrey page, not cached, cites it to Chapter 32).
     'barbrey-dustin': {
       role: {
         it: 'Lady di Città delle Tombe, vedova di lord Dustin',
         en: 'Lady of Barrowton, widow of Lord Dustin',
       },
       log: {
-        it: 'Ospita i Bolton a Città delle Tombe, ma non vuole Ramsay Bolton nella sua sala. Voleva bene a Domeric, il figlio legittimo di Roose Bolton, e accusa Ramsay della morte di Domeric. Ritiene Eddard Stark responsabile della morte di suo marito, e per questo Città delle Tombe sta con i Bolton. Roose le porta Theon Greyjoy, e lei chiede a Roose se Theon sia impazzito.',
-        en: 'She hosts the Boltons at Barrowton, but will not have Ramsay Bolton in her hall. She was fond of Domeric, Roose Bolton’s trueborn son, and blames Ramsay for Domeric’s death. She holds Eddard Stark to blame for her husband’s death, and that keeps Barrowton loyal to the Boltons. Roose brings Theon Greyjoy to her, and she asks Roose whether Theon has gone mad.',
+        it: 'Ospita i Bolton a Città delle Tombe, ma non vuole Ramsay Bolton nella sua sala. Voleva bene a Domeric, il figlio legittimo di Roose Bolton, e accusa Ramsay della morte di Domeric. Roose le porta Theon Greyjoy, e lei chiede a Roose se Theon sia impazzito.',
+        en: 'She hosts the Boltons at Barrowton, but will not have Ramsay Bolton in her hall. She was fond of Domeric, Roose Bolton’s trueborn son, and blames Ramsay for Domeric’s death. Roose brings Theon Greyjoy to her, and she asks Roose whether Theon has gone mad.',
       },
       status: [
         { episode: 55, chapter: 304, source: 'chapter', value: 'alive' },
