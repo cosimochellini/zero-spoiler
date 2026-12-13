@@ -660,6 +660,14 @@ Piece's `east-blue`, the saga filed as an arc, #2037). `arcTableOf`
 its start to the point before the next arc, once per copy of the archive; the
 pages (`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request,
 and the sitemap reads the same table. Arcs have no social pictures yet (#2038).
+An open arc's page also lists what first appears in it (#1998): the characters
+whose threshold lies in its stretch (`debutsIn`, the query a record page's debut
+asks too, with no cap), the places filed under it, and the devil fruits or Nen
+abilities first named or shown in the stretch, each counted in the reader's
+unit. Each list is split at the bookmark and every covered entry of all three is
+one fog block. A covered arc's page has no bands, and "Show anyway" lifts its
+header alone. With no bookmark the page is drawn at the arc's own first
+appearance, so its bands are fog.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a

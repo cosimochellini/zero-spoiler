@@ -5,6 +5,7 @@
  */
 
 import type {
+  CharacterView,
   CoveredRecord,
   DocumentHead,
   PageUnit,
@@ -64,8 +65,33 @@ export interface ArcIndexView {
   sagas: ArcSagaView[]
 }
 
-/** An arc's own page: the record, or its handle under fog. */
+/**
+ * What first appears in an open arc (#1998), each list the open entries in
+ * the reader's order, and every covered entry of every list in one, for one
+ * fog block. An entry counts in the reader's unit: a manga reader's list can
+ * differ from an anime viewer's, as the stretches do. A record the reader's
+ * source does not tell is in no list and no count.
+ */
+export interface ArcBands {
+  covered: CoveredRecord[]
+  /** The characters whose first appearance lies in the arc's stretch. */
+  debuts: CharacterView[]
+  /** The places filed under the arc. */
+  places: RecordView[]
+  /**
+   * The devil fruits (One Piece) or Nen abilities (Hunter x Hunter) first
+   * named or shown in the stretch; none for a series that files neither.
+   */
+  powers: RecordView[]
+}
+
+/**
+ * An arc's own page: the record, or its handle under fog. The bands only
+ * with an open arc: a covered page has none, and "Show anyway" lifts the
+ * header alone.
+ */
 export interface ArcDetail extends PageUnit {
+  bands?: ArcBands
   slot: Slot<ArcView>
 }
 
