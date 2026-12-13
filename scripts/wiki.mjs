@@ -20,7 +20,6 @@ import { ROOT } from './archive-loader.mjs'
 import { isMain } from './is-main.mjs'
 import { animePairs, pairChapters } from './wiki-pairs.mjs'
 
-// fallow-ignore-next-line security-sink -- ROOT is this repository's absolute path; both child segments are literals.
 const CACHE = path.join(ROOT, '.gate', 'wiki')
 
 /** The queries, each missing only its titles, after a wiki's `api.php`. */
@@ -45,13 +44,11 @@ const REDIRECTS = '?action=query&prop=redirects&rdlimit=max&format=json&titles='
  * @returns {Wiki} Its wiki.
  */
 export function wikiOf({ slug, wiki }) {
-  // fallow-ignore-next-line security-sink -- the slug comes from the repository's own series list
   const own = { cache: path.join(CACHE, slug), en: wiki.en, it: wiki.it, slug }
   if (wiki.episodes === undefined) {
     return own
   }
 
-  // fallow-ignore-next-line security-sink -- the series' cache folder and a literal
   const cache = path.join(own.cache, 'episodes')
 
   return { ...own, episodes: { ...own, cache, en: wiki.episodes } }
@@ -156,7 +153,6 @@ export async function cached(file, label, url, isAnswer) {
  */
 export async function fetchPage(title, wiki) {
   const { parse } = await cached(
-    // fallow-ignore-next-line security-sink -- the series' cache folder, from its slug in the repository's own list, and a URI-encoded title that cannot contain a path separator
     path.join(wiki.cache, `${encodeURIComponent(title)}.json`),
     title,
     wiki.en + PARSE + encodeURIComponent(title),
@@ -222,7 +218,6 @@ async function fetchChapters(batch, wiki) {
   const label = `chapters ${String(from)}-${String(to)}`
   const titles = batch.map(([title]) => title)
   const { query } = await fetchBatch(
-    // fallow-ignore-next-line security-sink -- the series' cache folder, from its slug in the repository's own list, and numeric bounds from the batch loop
     path.join(wiki.cache, 'chapters', `${String(from)}-${String(to)}.json`),
     label,
     wiki.en + REVISIONS + encodeURIComponent(titles.join('|')),
@@ -279,7 +274,6 @@ export function textOf(page, titles) {
  */
 export async function redirectsOf(title, wiki) {
   const { query } = await fetchBatch(
-    // fallow-ignore-next-line security-sink -- the series' cache folder, from its slug in the repository's own list, a literal, and a URI-encoded title that cannot contain a path separator
     path.join(wiki.cache, 'redirects', `${encodeURIComponent(title)}.json`),
     `redirects of ${title}`,
     wiki.en + REDIRECTS + encodeURIComponent(title),
@@ -299,7 +293,6 @@ export async function redirectsOf(title, wiki) {
 export async function italianTitles(titles, wiki) {
   const pages = await queried(
     wiki.en + LANGLINKS,
-    // fallow-ignore-next-line security-sink -- the series' cache folder, from its slug in the repository's own list, and a literal
     path.join(wiki.cache, 'langlinks'),
     titles,
   )
@@ -322,7 +315,6 @@ export async function italianTitles(titles, wiki) {
 export async function italianPages(titles, wiki) {
   const pages = await queried(
     wiki.it + ITALIAN,
-    // fallow-ignore-next-line security-sink -- the series' cache folder, from its slug in the repository's own list, and a literal
     path.join(wiki.cache, 'it'),
     titles,
   )
@@ -354,7 +346,6 @@ async function queried(api, folder, titles) {
     const batch = titles.slice(from, from + BATCH)
     const key = createHash('sha256').update(batch.join('|')).digest('hex')
     const { query } = await fetchBatch(
-      // fallow-ignore-next-line security-sink -- the series' cache folder (from its slug in the repository's own list) plus a literal, and a hex digest
       path.join(folder, `${key}.json`),
       `${path.basename(folder)} ${String(from)}`,
       api + encodeURIComponent(batch.join('|')),
@@ -394,7 +385,6 @@ export function pageOf(query, asked) {
  */
 export async function chapterPairs(chapter, directory = CACHE) {
   const title = `Chapter_${String(chapter)}`
-  // fallow-ignore-next-line security-sink -- directory is the repository cache or a test tempdir; chapter is a validated positive integer.
   const file = path.join(directory, 'pairs', `${String(chapter)}.json`)
   const { parse } = await cached(
     file,

@@ -81,7 +81,6 @@ const coveredAt = statSync(coveragePath).mtimeMs
  * @returns {boolean} True when it is newer than the coverage.
  */
 function isNewerThanCoverage(file) {
-  // fallow-ignore-next-line security-sink -- the names come from `git ls-files` of this repository
   const absolute = path.join(repositoryRoot, file)
   return existsSync(absolute) && statSync(absolute).mtimeMs > coveredAt
 }
@@ -108,7 +107,6 @@ if (newer.length > 0) {
  * @returns {number} fallow's exit status.
  */
 function fallow(args) {
-  // fallow-ignore-next-line security-sink -- the command is the installed fallow binary and every argument is a literal in this file
   const child = spawnSync(command, args, {
     cwd: repositoryRoot,
     stdio: 'inherit',

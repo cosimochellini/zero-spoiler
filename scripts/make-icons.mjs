@@ -44,7 +44,6 @@ function render(source, width, height = width) {
  * @returns {string} Its path.
  */
 function iconFile(name) {
-  // fallow-ignore-next-line security-sink -- the name is built from the repository's own series list and literals, never outside input
   return path.join(icons, name)
 }
 

@@ -26,7 +26,6 @@ function fileFor(specifier, parent) {
   }
 
   if (parent !== undefined && specifier.startsWith('.')) {
-    // fallow-ignore-next-line security-sink -- the specifier is an import written in this repository's own source, never outside input
     return path.resolve(path.dirname(fileURLToPath(parent)), specifier)
   }
 
@@ -40,7 +39,6 @@ function fileFor(specifier, parent) {
  * @returns {string[]} The candidates, in the order they are tried.
  */
 function filesFor(file) {
-  // fallow-ignore-next-line security-sink -- the path was resolved from an import written in this repository's own source
   return [`${file}.ts`, path.join(file, 'index.ts')]
 }
 
@@ -66,7 +64,6 @@ function registerArchiveResolution() {
 export function resolveArchive(specifier, context, nextResolve) {
   const aliased =
     specifier.startsWith('~/') ?
-      // fallow-ignore-next-line security-sink -- the specifier is an import written in this repository's own source, never outside input
       pathToFileURL(path.join(ROOT, 'src', specifier.slice(2))).href
     : specifier
 
@@ -95,7 +92,6 @@ export function resolveArchive(specifier, context, nextResolve) {
 export function importArchive(module) {
   registerArchiveResolution()
 
-  // fallow-ignore-next-line security-sink -- the module is a path under src/ named by a script in this repository
   return import(pathToFileURL(path.join(ROOT, 'src', module)).href)
 }
 
@@ -152,7 +148,6 @@ export async function seriesOrExit(args = process.argv.slice(2)) {
  */
 export function importOrExit(series, module, lacking) {
   const file = `data/series/${series.folder}/${module}`
-  // fallow-ignore-next-line security-sink -- the folder comes from the repository's own series list and the module is a literal in a script
   if (!existsSync(path.join(ROOT, 'src', file))) {
     console.error(`${series.slug} has ${lacking}`)
     process.exit(2)

@@ -14,7 +14,6 @@ import { ROOT, seriesOrExit } from './archive-loader.mjs'
 import { isMain } from './is-main.mjs'
 import { cached, wikiOf } from './wiki.mjs'
 
-// fallow-ignore-next-line security-sink -- ROOT is this repository's absolute path; the rest is a literal.
 const MANIFEST = path.join(ROOT, 'docs', 'content-provenance', 'sources.json')
 
 /** The query of a pinned revision, missing only `revids=` or `titles=`. */
@@ -124,7 +123,6 @@ export function targetOf(series, name) {
     prefix: thrones.prefix,
     wiki: {
       ...own,
-      // fallow-ignore-next-line security-sink -- the series' cache folder and a literal
       cache: path.join(own.cache, thrones.folder),
       en: series.wiki[thrones.wiki] ?? '',
     },
@@ -217,7 +215,6 @@ async function revisionPage(wiki, title, revision) {
       ]
     : [`revisions/${String(revision)}.json`, `&revids=${String(revision)}`]
   const { query: answer } = await cached(
-    // fallow-ignore-next-line security-sink -- the series' cache folder and a URI-encoded title or a revision number, neither of which can hold a path separator
     path.join(wiki.cache, file),
     title,
     wiki.en + QUERY + query,
@@ -274,7 +271,6 @@ export async function pinTitle(asked, { prefix, wiki, sources }) {
     throw new Error(`MISSING\t${asked}`)
   }
 
-  // fallow-ignore-next-line security-sink -- the series' cache folder and a revision number
   const file = path.join(
     wiki.cache,
     'revisions',

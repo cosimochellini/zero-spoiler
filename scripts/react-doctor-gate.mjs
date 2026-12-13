@@ -231,7 +231,6 @@ function snapshotSources() {
   )
     .trim()
     .split('\n')
-    // fallow-ignore-next-line security-sink -- the names come from `git ls-files` of this repository
     .map((file) => path.join(repositoryRoot, file))
     .filter((file) => existsSync(file) && statSync(file).isFile())
 

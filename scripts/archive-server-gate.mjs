@@ -317,7 +317,6 @@ export function mappedSources(repositoryRoot, file, text) {
   if (url.startsWith('data:')) {
     return 'an inline source map'
   }
-  // fallow-ignore-next-line security-sink -- file comes from Vite's local emitted manifest and the map's name from the chunk it wrote, never a request or CLI argument
   const mapPath = path.resolve(
     repositoryRoot,
     'dist/server',
@@ -328,11 +327,9 @@ export function mappedSources(repositoryRoot, file, text) {
   if (typeof map === 'string') {
     return map
   }
-  // fallow-ignore-next-line security-sink -- sourceRoot comes from the local emitted map, and the result is only compared, never read
   const base = path.resolve(path.dirname(mapPath), map.sourceRoot ?? '')
   return map.sources.map((source) =>
     path
-      // fallow-ignore-next-line security-sink -- the map's own sources, turned into module ids to compare, never read
       .relative(repositoryRoot, path.resolve(base, source))
       .split(path.sep)
       .join('/'),
@@ -348,14 +345,12 @@ export function mappedSources(repositoryRoot, file, text) {
 function readServerBuild(repositoryRoot) {
   try {
     const manifest = JSON.parse(
-      // fallow-ignore-next-line security-sink -- the caller supplies this script's repository root; SERVER_MANIFEST is a fixed build-artifact path
       readFileSync(path.join(repositoryRoot, SERVER_MANIFEST), 'utf8'),
     )
     const files = new Set(Object.values(manifest).map((entry) => entry.file))
     const chunks = Object.fromEntries(
       [...files].map((file) => [
         file,
-        // fallow-ignore-next-line security-sink -- file comes from Vite's local emitted manifest, never a request or CLI argument
         readFileSync(path.join(repositoryRoot, 'dist/server', file), 'utf8'),
       ]),
     )

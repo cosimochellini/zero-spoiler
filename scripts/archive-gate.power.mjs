@@ -55,7 +55,6 @@ export function powerCanaries(repositoryRoot, folder) {
   const dir = `src/data/series/${folder}/power`
   let names
   try {
-    // fallow-ignore-next-line security-sink -- The root is the gate's directory or a test fixture; dir is a series folder named in the repository's own series list.
     names = readdirSync(path.join(repositoryRoot, dir))
   } catch (error) {
     // No `power/` folder: the series files no body. Anything else is a fault.
@@ -69,7 +68,6 @@ export function powerCanaries(repositoryRoot, folder) {
     .filter((name) => name.endsWith('.ts') && !name.endsWith('.test.ts'))
     .map((name) => {
       const file = `${dir}/${name}`
-      // fallow-ignore-next-line security-sink -- As above: a module of that folder.
       const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
       const id = longestFirst(source, HOLDER_PATTERN, 'id').find((holder) =>
         holder.includes('-'),
@@ -93,7 +91,6 @@ export function powerCanaries(repositoryRoot, folder) {
  */
 export function descriptionCanaries(repositoryRoot, folder) {
   return powerCanaries(repositoryRoot, folder).map(({ file }) => {
-    // fallow-ignore-next-line security-sink -- As above: a module of that folder.
     const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
     const phrase = longestFirst(source, DESCRIPTION_PATTERN, 'text').at(0)
 

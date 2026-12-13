@@ -102,6 +102,7 @@
     "eslint-plugin-testing-library": "7.16.3",
     "eslint-plugin-unicorn": "81.0.1",
     "fallow": "3.57.0",
+    "fallow-type-aware": "3.57.0",
     "globals": "17.15.0",
     "impeccable": "4.13.11",
     "jsdom": "31.3.0",
