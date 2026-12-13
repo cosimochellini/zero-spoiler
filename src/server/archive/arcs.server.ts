@@ -206,7 +206,7 @@ function bandsOf(paged: PagedArc, r: Reader): ArcBands {
 }
 
 /** One event told in an arc: the story shown, and whose chronicles tell it. */
-interface ArcEvent {
+export interface ArcEvent {
   subjects: Entity[]
   told: FiledStory
 }

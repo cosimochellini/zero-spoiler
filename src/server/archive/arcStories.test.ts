@@ -6,7 +6,7 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcStory } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
 
-import { arcPage, arcStoriesRest, eventsOf } from './arcs.server'
+import { type ArcEvent, arcPage, arcStoriesRest, eventsOf } from './arcs.server'
 import { CHRONICLE_OPEN } from './chronicle.server'
 import { pageReader, type Reader, readerFor } from './reader.server'
 
@@ -309,7 +309,7 @@ const toldAt = (id: string, source?: 'episode'): FiledStory => ({
 })
 
 /** Each event's subjects, by id. */
-const subjectIdsOf = (events: ReturnType<typeof eventsOf>): string[][] =>
+const subjectIdsOf = (events: ArcEvent[]): string[][] =>
   events.map(({ subjects }) => subjects.map(({ id }) => id))
 
 describe('the events stories gather into', () => {
