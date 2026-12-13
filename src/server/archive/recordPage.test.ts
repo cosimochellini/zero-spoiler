@@ -5,7 +5,7 @@ import { arcTableOf } from '~/data/arcs'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import { bookmarkAt, recordPageOf, type Unit } from '~/test/gates'
-import { LOADED_SERIES } from '~/test/series'
+import { LOADED_SERIES, ONE_PIECE_LOADED } from '~/test/series'
 
 import { pageUnit, type Reader, readerFor } from './reader.server'
 import { COVERED, type Extras } from './recordPage.server'
@@ -15,10 +15,25 @@ import { COVERED, type Extras } from './recordPage.server'
  * every record page of every series: one unit before its record, a page is
  * its covered head, its covered slot, what a covered page shows (the unit,
  * a place's index and total) and the covered defaults, and nothing else.
- * An extra built beside the guard, or a default that says more, fails here.
+ * An extra built beside the guard, a default that says more than the pins
+ * below, or a kind of record page the sweep does not list fails here.
  */
 
 const UNITS: Unit[] = ['episode', 'chapter']
+
+/** The covered defaults, by kind of record page: nothing placed, drawn or dated. */
+const COVERED_PINS: Extras = {
+  ability: {},
+  arc: {},
+  character: {
+    log: null,
+    facts: { mode: 'facts' },
+    chronicle: { mode: 'chronicle', entries: [], rest: 0 },
+  },
+  fruit: { drawings: [], history: [], saga: null, sagaRail: [] },
+  place: { chart: null, drawings: [], visits: [], natives: [] },
+  ship: { drawings: [] },
+}
 
 /** Every record of a copy that has a page, by the kind of page it has. */
 function pagedIn(copy: Reader['archive']): [keyof Extras, Entity[]][] {
@@ -40,16 +55,13 @@ interface CoveredPagesResult {
 
 /**
  * Whether a record's page at a reader who has not reached it says more than
- * a covered page of its kind: `undefined` for a record with no page here.
+ * a covered page of its kind, or is missing: every record the sweep lists
+ * has a page in its own copy, so `recordPageOf` must know its kind.
  */
-function saysMore(
-  kind: keyof Extras,
-  record: Entity,
-  reader: Reader,
-): boolean | undefined {
+function saysMore(kind: keyof Extras, record: Entity, reader: Reader): boolean {
   const page = recordPageOf(record.id, reader)
   if (page === undefined) {
-    return undefined
+    return true
   }
   const { detail } = page
   const shown =
@@ -60,7 +72,7 @@ function saysMore(
     ...pageUnit(reader),
     slot: detail.slot,
     ...shown,
-    ...COVERED[kind](),
+    ...COVERED_PINS[kind],
   }
 
   return (
@@ -96,14 +108,24 @@ function coveredPages(
   )
 
   return {
-    checked: checked.filter(({ more }) => more !== undefined).length,
-    failures: checked
-      .filter(({ more }) => more === true)
-      .map(({ what }) => what),
+    checked: checked.length,
+    failures: checked.filter(({ more }) => more).map(({ what }) => what),
   }
 }
 
 describe('a record page before its record', () => {
+  // `Extras` names every kind, so a new kind needs a pin, and this fails
+  // until the sweep lists it too.
+  it('gets the pinned defaults, and the sweep lists every kind of page', () => {
+    const { archive } = ONE_PIECE_LOADED
+    const copy = readerFor(archive, bookmarkAt('episode', 1), 'en').archive
+    const listed = pagedIn(copy).map(([kind]) => kind)
+
+    expect(
+      Object.fromEntries(listed.map((kind) => [kind, COVERED[kind]()])),
+    ).toStrictEqual(COVERED_PINS)
+  })
+
   it.each(
     LOADED_SERIES.flatMap(({ archive, slug }) =>
       UNITS.map((unit) => ({ archive, slug, unit })),

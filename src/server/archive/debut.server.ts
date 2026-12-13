@@ -15,8 +15,9 @@ const NAMED = 8
  * characters who first appear in the same arc before it, each only once a
  * reader at that point has reached it (`debutReader`), spread into the
  * page's payload, with the unit all of it is counted in. Only an open page
- * asks for it (`recordPage`): a covered page has none. A place that files the record, a seat it holds and the arc before it
- * may each open later than the record: each is gated on its own.
+ * asks for it (`recordPage`): a covered page has none. A place that files
+ * the record, a seat it holds and the arc before it may each open later than
+ * the record: each is gated on its own.
  */
 export function debutOf(entity: Entity, r: Reader): Debuted {
   const at = debutReader(entity, r)
