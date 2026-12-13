@@ -182,6 +182,8 @@ const AFFILIATIONS: {
   chapter: number
   episode: number
   id: string
+  /** #1983: the count where the other medium's own step says the same. */
+  otherTellsAt?: number
   source?: Unit
   value: Text
 }[] = [
@@ -200,6 +202,8 @@ const AFFILIATIONS: {
     episode: 41,
     chapter: 233,
     source: 'episode',
+    // #1983: the books say it in A Dance with Dragons' epilogue.
+    otherTellsAt: 344,
     value: {
       en: 'Supporter of House Targaryen',
       it: 'Sostenitore di Casa Targaryen',
@@ -381,11 +385,12 @@ describe('the steps one medium alone tells', () => {
 
   it.each(AFFILIATIONS.filter(({ source }) => source !== undefined))(
     'never gives $id “$value.en” to a reader of the other medium',
-    ({ id, value, source = 'episode', ...step }) => {
+    ({ id, value, source = 'episode', otherTellsAt, ...step }) => {
       const other = otherOf(source)
+      const last = (otherTellsAt ?? endOf(other) + 1) - 1
 
       for (const locale of LOCALES) {
-        for (const count of [countIn(step, other), endOf(other)]) {
+        for (const count of [countIn(step, other), last]) {
           expect(
             archive.latestOf(
               reader(other, count, locale),

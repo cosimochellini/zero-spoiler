@@ -89,12 +89,14 @@ const STEPS: {
     chapter: 344,
     source: 'episode',
   },
+  // #1983: re-pinned from the epilogue to Cersei I, where Ser Kevan's
+  // regency ends his governing with Pycelle.
   {
     id: 'harys-swyft',
     en: 'Master of coin',
     it: 'Maestro del conio',
-    episode: 60,
-    chapter: 344,
+    episode: 48,
+    chapter: 326,
     source: 'chapter',
   },
 ]

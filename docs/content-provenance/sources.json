@@ -16152,6 +16152,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=744838",
       "contentSha256": "25c0cf086c8ad7b6cb05f2c64555214736a01256ca477ca11f5188257c8a6a94"
     },
+    "got-en-Great_Sept_of_Baelor-716113.json": {
+      "locale": "en",
+      "title": "Great Sept of Baelor",
+      "revision": 716113,
+      "revisionDate": "2025-12-30T11:43:07Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Great_Sept_of_Baelor",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=716113",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=716113",
+      "contentSha256": "9b5594f0bdd1aa261e2fe5c9af247b52975d2b03c46669d33f207f48d173df74"
+    },
     "got-en-Greatjon_Umber-728516.json": {
       "locale": "en",
       "title": "Greatjon Umber",

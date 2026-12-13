@@ -4659,6 +4659,15 @@ export const season1: ThronesSaga = {
           chapter: 5,
           value: { it: 'Guardia reale', en: 'Kingsguard' },
         },
+        // Stage 6 (#1983), the show's alone: out of the Kingsguard, he
+        // serves his house and his king away from the capital, "Blood of My
+        // Blood" (episode 56), with his role step above.
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Lannister', en: 'House Lannister' },
+        },
       ],
       log: {
         it: 'È un cavaliere della Guardia reale, al servizio del re. Arriva a Grande Inverno con la corte, accanto alla sorella, la regina.',
@@ -4693,6 +4702,20 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Lord Comandante della Guardia reale, mandato a porre fine all’assedio di Delta delle Acque',
             en: 'Lord Commander of the Kingsguard, sent to end the siege of Riverrun',
+          },
+        },
+        // Stage 6 (#1983), the show's alone: after the standoff at the Great
+        // Sept, Tommen strips him of his place in the Kingsguard and he is
+        // ordered to help the Freys retake Riverrun, in "Blood of My Blood"
+        // (episode 56; Game of Thrones Wiki, the episode). The books keep him
+        // Lord Commander; chapter 344 orders it, as his drawing stage.
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Rimosso dalla Guardia reale, mandato a riprendere Delta delle Acque',
+            en: 'Dismissed from the Kingsguard, sent to retake Riverrun',
           },
         },
         // Jaime VII (chapter 270): Riverrun yields without a battle
@@ -5851,6 +5874,19 @@ export const season1: ThronesSaga = {
             en: 'Former master of whisperers, come to Meereen to join Tyrion Lannister',
           },
         },
+        // Stage 6 (#1983), the books' own: he comes out of hiding in the Red
+        // Keep and kills Ser Kevan, in A Dance with Dragons' epilogue (site
+        // chapter 344; A Wiki of Ice and Fire, Epilogue). "The Winds of
+        // Winter" (episode 60), which adapts the epilogue, only orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'chapter',
+          value: {
+            it: 'Ex maestro dei sussurri, tornato in segreto nella Fortezza Rossa',
+            en: 'Former master of whisperers, back in the Red Keep in secret',
+          },
+        },
       ],
       log: {
         it: 'Siede nel Concilio ristretto come maestro dei sussurri, e i suoi informatori gli riferiscono ciò che accade in città. Sa che Catelyn è arrivata in segreto e si unisce al suo incontro con Ditocorto per esaminare il pugnale.',
@@ -5893,6 +5929,19 @@ export const season1: ThronesSaga = {
             en: 'Former member of the small council',
           },
         },
+        // Stage 6 (#1983), the books' own: he tells the dying Kevan that he
+        // works for a Targaryen's return to the throne, in A Dance with
+        // Dragons' epilogue (site chapter 344; A Wiki of Ice and Fire,
+        // Epilogue). Episode 60, which adapts the epilogue, only orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'chapter',
+          value: {
+            it: 'Sostenitore di Casa Targaryen',
+            en: 'Supporter of House Targaryen',
+          },
+        },
       ],
     },
     'pycelle': {
@@ -5914,7 +5963,12 @@ export const season1: ThronesSaga = {
         // Lancel the queen may have him, though not back on the council
         // (#1617).
         { episode: 14, chapter: 103, value: 'alive' },
-        { episode: 60, chapter: 344, source: 'episode', value: 'deceased' },
+        // Killed in both media (#1983): Qyburn's little birds in "The Winds
+        // of Winter" (episode 60), and in A Dance with Dragons' epilogue
+        // (site chapter 344) Ser Kevan, struck by Varys's crossbow bolt, sees
+        // him dead at his table. The episode adapts the epilogue (Game of
+        // Thrones Wiki, the episode; A Wiki of Ice and Fire, Epilogue).
+        { episode: 60, chapter: 344, value: 'deceased' },
       ],
       affiliation: [
         {
@@ -8308,6 +8362,21 @@ export const season1: ThronesSaga = {
           source: 'episode',
           value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
         },
+        // Stage 6 (#1983), the books' own: he is back in King's Landing as
+        // Lord Regent, visits Cersei in her cell and tells her Mace Tyrell is
+        // Hand, in Cersei I of A Dance with Dragons (site chapter 326; A
+        // Wiki of Ice and Fire, Chapter 54 and Epilogue; Ice and Fire Wiki,
+        // Kevan Lannister). Episode 48, which adapts the chapter for him,
+        // only orders it.
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'chapter',
+          value: {
+            it: 'Lord reggente per re Tommen',
+            en: 'Lord Regent for King Tommen',
+          },
+        },
       ],
       log: {
         it: 'Combatte al fianco del fratello Tywin nell’esercito Lannister. È con lui quando Tyrion raggiunge l’esercito con i clan delle montagne.',
@@ -9931,6 +10000,31 @@ export const SEASON_1_PLACES: Record<
       en: 'A crowd fills the plaza before the sept when a prisoner is brought out to confess on its steps. A statue of King Baelor stands in the plaza.',
     },
     filedHere: [],
+    // Stage 6 (#1983). Cersei's walk of atonement starts here: "Mother's
+    // Mercy" (episode 50) and Cersei II of A Dance with Dragons (site
+    // chapter 337, Chapter 65), the pair of her release step. The sept
+    // burns in "The Winds of Winter" (episode 60; Game of Thrones Wiki,
+    // the episode and Great Sept of Baelor), the show's alone: the books
+    // leave it standing, so chapter 344 orders it, as its drawing stage.
+    visits: [
+      {
+        episode: 50,
+        chapter: 337,
+        value: {
+          it: 'Cersei parte dal tempio per la camminata dell’espiazione verso la Fortezza Rossa, nuda davanti alla folla.',
+          en: 'Cersei sets out from the sept on her walk of atonement to the Red Keep, naked before the crowd.',
+        },
+      },
+      {
+        episode: 60,
+        chapter: 344,
+        source: 'episode',
+        value: {
+          it: 'Durante un processo, l’altofuoco nascosto sotto il tempio esplode e lo distrugge con tutti quelli che sono dentro.',
+          en: 'During a trial, wildfire hidden beneath the sept explodes and destroys it with everyone inside.',
+        },
+      },
+    ],
   },
   'riverrun': {
     form: 'castle',

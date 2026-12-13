@@ -255,11 +255,14 @@ export const season5: ThronesSaga = {
         // Stage 6 (#1945): he sits as master of coin on Ser Kevan's small
         // council and reports the treasury empty, in A Dance with Dragons'
         // epilogue (site chapter 344; A Wiki of Ice and Fire, Epilogue; Ice
-        // and Fire Wiki, Harys Swyft). Episode 60, which adapts the
-        // epilogue, only orders it.
+        // and Fire Wiki, Harys Swyft). #1983 pins it at Cersei I (site
+        // chapter 326, Chapter 54), where Ser Kevan is back as Lord Regent
+        // with Mace Tyrell as Hand, so the realm is no longer his and
+        // Pycelle's to govern; he keeps the treasury he held from chapter
+        // 265. Episode 48, which adapts Cersei I, only orders it.
         {
-          episode: 60,
-          chapter: 344,
+          episode: 48,
+          chapter: 326,
           source: 'chapter',
           value: { it: 'Maestro del conio', en: 'Master of coin' },
         },
