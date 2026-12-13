@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
-import type { SeriesArchive } from '~/data/types'
+import type { Entity, FiledStory, SeriesArchive } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcStory } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
 
-import { arcPage, arcStoriesRest } from './arcs.server'
+import { arcPage, arcStoriesRest, eventsOf } from './arcs.server'
 import { CHRONICLE_OPEN } from './chronicle.server'
 import { pageReader, type Reader, readerFor } from './reader.server'
 
@@ -111,6 +111,18 @@ function hagyaNamed(bookmark: Bookmark, locale: Locale): string[] {
   return [...new Set(names.map(({ name }) => name))]
 }
 
+/** The words a story's paragraph opens on, up to its first link. */
+function openingOf(story: ArcStory | undefined): string {
+  const [first] = story?.body ?? []
+  return first?.kind === 'text' ? first.text : ''
+}
+
+/** How Shanks's telling of his meeting with Whitebeard opens (ep 316). */
+const SHANKS_OPENS: Record<Locale, RegExp> = {
+  en: /^His letter was torn up unread/u,
+  it: /^La sua lettera è stata strappata/u,
+}
+
 describe('an arc page’s stories', () => {
   it('cuts the stories past a bookmark inside the arc, and the names they link', () => {
     // Enies Lobby (ep 264–312, ch 375–430). Episode 276 (One Piece Wiki):
@@ -206,6 +218,9 @@ describe('an arc page’s stories', () => {
       ).filter(({ revealedAtEpisode }) => revealedAtEpisode === 405)
 
       expect(subjectsOf(meeting)).toStrictEqual([['shanks', 'edward-newgate']])
+      // The first story in the archive's order is the one shown: Shanks's
+      // own, which opens on the letter Whitebeard tore up.
+      expect(openingOf(meeting[0])).toMatch(SHANKS_OPENS[locale])
       expect(subjectsOf(scattered)).toStrictEqual([
         ['monkey-d-luffy', 'bartholomew-kuma'],
       ])
@@ -220,7 +235,6 @@ describe('an arc page’s stories', () => {
     const r = readerFor(ONE_PIECE, episode(312), 'en')
     const stories = storiesFor('enies-lobby-arc', r)
     const sent = arcPage('enies-lobby-arc', r)?.detail.bands?.stories
-    const titles = stories.map(({ title }) => title)
 
     expect(sent?.entries).toHaveLength(CHRONICLE_OPEN)
     // Episodes 264–275 (One Piece Wiki): the gate, the courthouse, then
@@ -244,7 +258,6 @@ describe('an arc page’s stories', () => {
       '274 Guilty',
       '275 The girl in the library',
     ])
-    expect(new Set(titles)).toHaveProperty('size', stories.length)
   })
 
   it('counts a chapter reader’s stories in chapters', () => {
@@ -268,5 +281,43 @@ describe('an arc page’s stories', () => {
         pageReader(ONE_PIECE, null, { id: 'enies-lobby-arc', locale: 'en' }),
       ),
     ).toStrictEqual([])
+  })
+})
+
+/** A filed character, for the grouping's fixtures. */
+function filedCharacter(id: string): Entity {
+  const entity = ONE_PIECE.getCharacter(id)
+  if (entity === undefined) {
+    throw new Error(`${id} is not filed`)
+  }
+  return entity
+}
+
+/** A story at episode 10, chapter 20, as one medium or both tell it. */
+const toldAt = (id: string, source?: 'episode'): FiledStory => ({
+  character: filedCharacter(id),
+  episode: 10,
+  gate: {
+    revealedAtEpisode: 10,
+    revealedAtChapter: 20,
+    ...(source !== undefined && { source }),
+  },
+  story: {
+    title: { en: 'The same title', it: 'Lo stesso titolo' },
+    body: { en: 'A story.', it: 'Una storia.' },
+  },
+})
+
+/** Each event's subjects, by id. */
+const subjectIdsOf = (events: ReturnType<typeof eventsOf>): string[][] =>
+  events.map(({ subjects }) => subjects.map(({ id }) => id))
+
+describe('the events stories gather into', () => {
+  it('keeps a story one medium tells apart from one both tell', () => {
+    const both = eventsOf([toldAt('nami'), toldAt('usopp')])
+    const apart = eventsOf([toldAt('nami'), toldAt('usopp', 'episode')])
+
+    expect(subjectIdsOf(both)).toStrictEqual([['nami', 'usopp']])
+    expect(subjectIdsOf(apart)).toStrictEqual([['nami'], ['usopp']])
   })
 })

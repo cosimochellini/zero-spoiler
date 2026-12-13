@@ -46,8 +46,10 @@ export interface CharacterChronicleProps {
 }
 
 /**
- * The stories the reader has reached, latest first, as one ledger down the
- * page: the mark in mono, the title as a heading, the paragraph under it.
+ * The stories the reader has reached, in the order the page sends them (a
+ * character's latest first, an arc's in story order), as one ledger down
+ * the page: the mark in mono, the title as a heading, the paragraph under
+ * it. "Show more" appends the rest the page left out.
  *
  * Every story here is one the server has already decided the reader may
  * read; the component draws what it is given and never a count of what it
@@ -58,7 +60,7 @@ export function CharacterChronicle({
   chronicle,
   loadRest,
 }: CharacterChronicleProps): null | ReactElement {
-  const { older, failed, loading, more } = useOlder(chronicle, loadRest)
+  const { rest, failed, loading, more } = useRest(chronicle, loadRest)
 
   if (chronicle.entries.length === 0) {
     return null
@@ -67,7 +69,7 @@ export function CharacterChronicle({
   return (
     <>
       <ol {...stylex.props(styles.ledger)}>
-        {[...chronicle.entries, ...older].map((entry) => {
+        {[...chronicle.entries, ...rest].map((entry) => {
           return (
             <StoryRow
               // Two stories can share an episode (Kakin files every manga story
@@ -90,30 +92,30 @@ export function CharacterChronicle({
   )
 }
 
-/** The older stories, the button's state, and what a press asks for. */
-interface UseOlderResult {
+/** The rest of the stories, the button's state, and what a press asks for. */
+interface UseRestResult {
   failed: boolean
   loading: boolean
   more: (() => void) | undefined
-  older: LedgerEntry[]
+  rest: LedgerEntry[]
 }
 
 /**
- * The older stories the reader asked for, and the button's state. They belong
+ * The rest of the stories the reader asked for, and the button's state. They belong
  * to the chronicle they were asked for: a moved bookmark brings a new one, and
  * these are dropped with it. `more` is `undefined` when there is nothing to ask.
  */
-function useOlder(
+function useRest(
   chronicle: Chronicle,
   loadRest: CharacterChronicleProps['loadRest'],
-): UseOlderResult {
+): UseRestResult {
   const [loaded, setLoaded] = useState<null | {
     entries: LedgerEntry[]
     of: Chronicle
   }>(null)
   const [state, setState] = useState<'failed' | 'idle' | 'loading'>('idle')
-  const older = loaded?.of === chronicle ? loaded.entries : []
-  const waiting = chronicle.rest > 0 && older.length === 0
+  const rest = loaded?.of === chronicle ? loaded.entries : []
+  const waiting = chronicle.rest > 0 && rest.length === 0
 
   const ask = async (load: () => Promise<LedgerEntry[]>): Promise<void> => {
     setState('loading')
@@ -126,7 +128,7 @@ function useOlder(
   }
 
   return {
-    older,
+    rest,
     failed: state === 'failed',
     loading: state === 'loading',
     more:
@@ -135,7 +137,7 @@ function useOlder(
 }
 
 /** The button's state, and what a press calls. */
-interface ShowMoreProps extends Pick<UseOlderResult, 'failed' | 'loading'> {
+interface ShowMoreProps extends Pick<UseRestResult, 'failed' | 'loading'> {
   onClick: () => void
 }
 

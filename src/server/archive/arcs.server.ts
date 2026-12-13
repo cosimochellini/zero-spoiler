@@ -244,9 +244,10 @@ function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
 
 /**
  * Stories gathered into events, in the order given: one per gate (source
- * included) and English title, shown as the first one filed.
+ * included) and English title, shown as the first one filed. Exported for
+ * its test.
  */
-function eventsOf(stories: FiledStory[]): ArcEvent[] {
+export function eventsOf(stories: FiledStory[]): ArcEvent[] {
   const events: ArcEvent[] = []
   const byKey = new Map<string, ArcEvent>()
   for (const filed of stories) {
@@ -269,6 +270,8 @@ function eventsOf(stories: FiledStory[]): ArcEvent[] {
  * resolved as a character's chronicle resolves them. A subject is named
  * through the reader's copy too: the archive's stories carry the filed
  * record, and an episode reader knows Hagya as Leol (`Entity.episodeName`).
+ * A subject the copy does not file is left out, as a marker falls back to
+ * text: the filed name is never sent.
  */
 function arcStoryOf({ subjects, told }: ArcEvent, r: Reader): ArcStory {
   const resolve = characterName(r)
@@ -276,10 +279,10 @@ function arcStoryOf({ subjects, told }: ArcEvent, r: Reader): ArcStory {
     ...told.gate,
     title: told.story.title[r.locale],
     body: segmentsOf(told.story.body[r.locale], resolve),
-    subjects: subjects.map((character) => ({
-      id: character.id,
-      name: resolve(character.id) ?? character.name[r.locale],
-    })),
+    subjects: subjects.flatMap(({ id }) => {
+      const name = resolve(id)
+      return name === undefined ? [] : { id, name }
+    }),
   }
 }
 
