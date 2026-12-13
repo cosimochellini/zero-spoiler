@@ -3742,6 +3742,27 @@ export const season1: ThronesSaga = {
             en: 'Lord Commander of the Night’s Watch',
           },
         },
+        // Stage 6 (#1947), the show's alone: after hanging his murderers he
+        // gives Edd his cloak and Castle Black and says his watch is ended,
+        // in "Oathbreaker" (episode 53); the northern lords hail him King in
+        // the North at Winterfell in "The Winds of Winter" (episode 60) (Game
+        // of Thrones Wiki, both episode pages). The books leave him for dead
+        // in Jon XIII; no chapter tells either, so chapter 344 orders both.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ex Lord Comandante dei Guardiani della notte',
+            en: 'Former Lord Commander of the Night’s Watch',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Re del Nord', en: 'King in the North' },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 2. Show: season 1 episode 1 (GOT101): Jon’s praise for Bran, the
@@ -3795,6 +3816,15 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 20,
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // Stage 6 (#1947), the show's alone: he leaves the Watch in
+        // "Oathbreaker" (episode 53) and raises the North for House Stark;
+        // chapter 344 orders it, as it does his role.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
     },
@@ -4646,6 +4676,35 @@ export const season1: ThronesSaga = {
             en: 'Queen regent for King Tommen',
           },
         },
+        // Stage 6 (#1945), books only: in Cersei I of A Dance with Dragons
+        // (site chapter 326) she is still held in the Great Sept, and Ser
+        // Kevan rules as Lord Regent with Mace Tyrell as Hand (A Wiki of Ice
+        // and Fire, Chapter 54 and Robert Strong; Ice and Fire Wiki, Mace
+        // Tyrell). The show never made her regent; episode 48, which adapts
+        // the chapter, only orders it.
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'chapter',
+          value: {
+            it: 'Regina madre, privata della reggenza',
+            en: 'Queen mother, stripped of the regency',
+          },
+        },
+        // Stage 6 (#1945), the show's alone: after the Great Sept burns and
+        // Tommen dies, Qyburn crowns her on the Iron Throne in "The Winds of
+        // Winter" (episode 60; Game of Thrones Wiki, Qyburn and Cersei
+        // Lannister). The books end with her awaiting trial, so chapter 344,
+        // the epilogue the episode adapts, only orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Regina dei Sette Regni, sul Trono di Spade',
+            en: 'Queen of the Seven Kingdoms, on the Iron Throne',
+          },
+        },
       ],
       status: [
         { episode: 1, chapter: 5, value: 'alive' },
@@ -5122,6 +5181,21 @@ export const season1: ThronesSaga = {
           episode: 35,
           chapter: 216,
           value: { it: 'Re dei Sette Regni', en: 'King of the Seven Kingdoms' },
+        },
+        // Stage 6 (#1945), the show's alone: at the Great Sept he announces
+        // that the Crown and the Faith stand together, and Margaery need not
+        // walk, in "Blood of My Blood" (episode 56; Game of Thrones Wiki,
+        // High Sparrow and Tommen Baratheon). The books' Tommen makes no such
+        // pact; Cersei I (chapter 326), which the episode adapts, only
+        // orders it.
+        {
+          episode: 56,
+          chapter: 326,
+          source: 'episode',
+          value: {
+            it: 'Re, alleato della Fede',
+            en: 'King, allied with the Faith',
+          },
         },
       ],
       status: [

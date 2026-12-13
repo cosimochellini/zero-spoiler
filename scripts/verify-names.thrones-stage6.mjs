@@ -26,6 +26,20 @@ export const THRONES_STAGE_6_TITLES = {
  * @type {Record<string, string>}
  */
 export const THRONES_STAGE_6_KEPT = {
+  // #1945, the sixth stage's King's Landing cast. No Italian Wikipedia
+  // section: both names stay as they are until the Mondadori forms (and,
+  // for Unella, the dub's) are checked.
+  'unella': 'Unella',
+  'robert-strong': 'Robert Strong',
+  // #1947, the sixth stage's Wall cast, all the books' alone. No Italian
+  // Wikipedia section: the names stay as they are until the Mondadori forms
+  // are checked. Patrek's is Italian Wikipedia's own, from its Jon Snow page.
+  'wun-weg-wun-dar-wun': 'Wun Weg Wun Dar Wun',
+  'leathers': 'Leathers',
+  'alys-karstark': 'Alys Karstark',
+  'sigorn': 'Sigorn',
+  'patrek-of-kings-mountain': 'Patrek della Montagna del Re',
+  'gerrick-kingsblood': 'Gerrick Kingsblood',
   // #1949, the sixth stage's Winterfell and North cast. No Italian Wikipedia
   // section: the names stay as they are until the dub's (Wolkan, Harald) or
   // the Mondadori edition's (Wylla) forms are checked.

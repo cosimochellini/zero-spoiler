@@ -624,14 +624,26 @@ Sisters, Raventree Hall and Pennytree in the Riverlands, the Isle of Cedars and
 Griffin's Roost. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-places.md`.
 
+Its King's Landing group (#1945) files the first characters, Unella in both
+media and the books' Robert Strong. Unella is the show's first season-6 record,
+so the heading opens for show readers at episode 51; the drawings wait for
+#1946.
+
+Its Wall group (#1947) files six records, all the books' alone, from Jon's
+chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
+Patrek of King's Mountain (321) and Gerrick Kingsblood (341); their drawings
+wait for #1948. It steps Val and Cotter Pyke in the books, and in the show Jon's
+return to House Stark and his crown, Edd's command of Castle Black, Davos's and
+Tormund's service with Jon, Melisandre's banishment and Olly's hanging. Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-wall.md`.
+
 Its Winterfell and North group (#1949) files three records of each medium's
-alone. The show's are Wolkan (52), Harald Karstark (53) and Lyanna Mormont (57),
-which open the heading for a viewer. The books' are Wylla Manderly (301),
-Barbrey Dustin (304) and Arnolf Karstark (334). Their drawings wait for #1950.
-It steps the Bolton household, Sansa, Brienne, Theon, Rickon and Osha in the
-show, and in the books Jeyne Poole's road from Moat Cailin to Stannis's camp,
-Davos and Robett Glover at White Harbor, Lord Wyman, Asha's capture and
-Stannis's march. Its inventory is
+alone. The show's are Wolkan (52), Harald Karstark (53) and Lyanna Mormont (57).
+The books' are Wylla Manderly (301), Barbrey Dustin (304) and Arnolf Karstark
+(334). Their drawings wait for #1950. It steps the Bolton household, Sansa,
+Brienne, Theon, Rickon and Osha in the show, and in the books Jeyne Poole's road
+from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
+Lord Wyman, Asha's capture and Stannis's march. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-north.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
@@ -972,15 +984,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 447                                                                                     |
-| Characters             | 310                                                                                     |
+| Records                | 455                                                                                     |
+| Characters             | 318                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 453, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
+| Line drawings          | 461, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1547                                                                                    |
-| Affiliation steps      | 370                                                                                     |
-| Status steps           | 590                                                                                     |
+| Dated timelines        | 1567                                                                                    |
+| Affiliation steps      | 379                                                                                     |
+| Status steps           | 605                                                                                     |
 | Later visits to places | 34                                                                                      |
 
 <!-- End of the generated counts. -->

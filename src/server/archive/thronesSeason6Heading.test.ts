@@ -60,9 +60,11 @@ describe('the sixth season’s heading', () => {
   it.each([
     // Each medium's frame turns to season 6 with that medium's first season-6
     // record: the filing child that files it moves its row to `season-6` and
-    // `vermilion`, the other row staying until that medium has one too. The
-    // books' first is a place (#1941). The show's is a character: Winterfell
-    // and the North (#1949) files Wolkan at episode 52.
+    // `vermilion`, the other row staying until that medium has one too.
+    // The books' first is a place (#1941); the show's is King's Landing's
+    // Unella at episode 51 (#1945). The Wall's records (#1947) are the
+    // books' alone and later in both, so they turn neither row; nor do
+    // Winterfell and the North's (#1949), which open at 52 and later.
     {
       unit: 'episode',
       count: LAST_EPISODE,

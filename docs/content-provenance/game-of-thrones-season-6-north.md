@@ -54,14 +54,14 @@ Gates as episode / site chapter. Each record is one medium's alone: its other
 number only orders it. Each shows the placeholder bust (`PERSON`) until #1950
 draws it, and is `pending` → #1965 in the relationship registry.
 
-| Record            | Medium | Gate and naming                                                                                            | Lower points (owner check)                                                    |
-| ----------------- | ------ | ---------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| `wolkan`          | show   | 52 / 344, "Home": Ramsay, "Maester Wolkan, send ravens to all the northern houses."                        | 51, "The Red Woman": seen with Myranda's body, named in the synopsis only     |
-| `harald-karstark` | show   | 53 / 344, "Oathbreaker": Smalljon Umber, "And you, Lord Karstark, your people share blood with the Starks" | 52, "Home": seen, named in the synopsis only; no line read says "Harald"      |
-| `lyanna-mormont`  | show   | 57 / 344, "The Broken Man": Jon Snow, "I served under your uncle at Castle Black, Lady Lyanna."            | none: Stannis reads her name at 42, where she is only a letter                |
-| `wylla-manderly`  | books  | 60 / 301, Davos IV: Lord Wyman, "Wylla. Did you see how brave she was?"                                    | 291, Davos III: speaks before the court, no quote read names her              |
-| `barbrey-dustin`  | books  | 55 / 304, Reek III: Roose, "Lady Barbrey is a woman who knows how to nurse a grievance."                   | none in the cached chapters                                                   |
-| `arnolf-karstark` | books  | 54 / 334, The Sacrifice: Ser Justin Massey, "Your courage is admirable, Lord Karstark"                     | 284, Reek I: at Ramsay's side, unrecognised; Stannis names him at 275 and 289 |
+| Record            | Medium | Gate and naming                                                                          | Lower points (owner check)                                                    |
+| ----------------- | ------ | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `wolkan`          | show   | 52 / 344, "Home": Ramsay, "Maester Wolkan, send ravens"                                  | 51, "The Red Woman": seen with Myranda's body, named in the synopsis only     |
+| `harald-karstark` | show   | 53 / 344, "Oathbreaker": Smalljon Umber, "And you, Lord Karstark"                        | 52, "Home": seen, named in the synopsis only; no line read says "Harald"      |
+| `lyanna-mormont`  | show   | 57 / 344, "The Broken Man": Jon Snow, "Lady Lyanna"                                      | none: Stannis reads her name at 42, where she is only a letter                |
+| `wylla-manderly`  | books  | 60 / 301, Davos IV: Lord Wyman, "Wylla. Did you see how brave she was?"                  | 291, Davos III: speaks before the court, no quote read names her              |
+| `barbrey-dustin`  | books  | 55 / 304, Reek III: Roose, "Lady Barbrey is a woman who knows how to nurse a grievance." | none in the cached chapters                                                   |
+| `arnolf-karstark` | books  | 54 / 334, The Sacrifice: Ser Justin Massey, "Your courage is admirable, Lord Karstark"   | 284, Reek I: at Ramsay's side, unrecognised; Stannis names him at 275 and 289 |
 
 - **Wolkan**: maester in House Bolton's service, alive. The books have no
   Wolkan.

@@ -18452,6 +18452,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735757",
       "contentSha256": "73f1c94c36ee1762b302faf9b1be2684864129cf08da2b6b484c6cf62a3e1fde"
     },
+    "got-en-Scolera-728421.json": {
+      "locale": "en",
+      "title": "Scolera",
+      "revision": 728421,
+      "revisionDate": "2026-02-05T08:38:35Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Scolera",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728421",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728421",
+      "contentSha256": "875c9ffbe679534f76206dd25b2bc1511c342f387dcf66f2a91e9f810ffd35b6"
+    },
     "got-en-Sea_Dragon_Point-660080.json": {
       "locale": "en",
       "title": "Sea Dragon Point",
@@ -31632,6 +31642,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25300",
       "contentSha256": "f3c76ef3fa06a1382c8e6acb24b874565fa9390467a744a9a7e5d42698df7680"
     },
+    "iaf-en-Alys_Karstark-25639.json": {
+      "locale": "en",
+      "title": "Alys Karstark",
+      "revision": 25639,
+      "revisionDate": "2022-08-30T06:44:07Z",
+      "url": "https://iceandfire.fandom.com/wiki/Alys_Karstark",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25639",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25639",
+      "contentSha256": "23e8a18bab0765fb39bb4b9403b4990395fe3b6aaab3abce6ff729d5746201bc"
+    },
     "iaf-en-Amory_Lorch-27117.json": {
       "locale": "en",
       "title": "Amory Lorch",
@@ -31891,6 +31911,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27123",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27123",
       "contentSha256": "ced35109dc23ace1ea1f5da23011719a470a92220686017ca14985ae8a9111ab"
+    },
+    "iaf-en-Borroq-26891.json": {
+      "locale": "en",
+      "title": "Borroq",
+      "revision": 26891,
+      "revisionDate": "2024-08-18T11:13:13Z",
+      "url": "https://iceandfire.fandom.com/wiki/Borroq",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=26891",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=26891",
+      "contentSha256": "f3fe53a6071aff16961443a661907ba6436bd674c22247201ae350d26603f22e"
     },
     "iaf-en-Bowen_Marsh-27243.json": {
       "locale": "en",
@@ -32171,6 +32201,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23069",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23069",
       "contentSha256": "b7b09f311d790c04deac64a4f4137bad8df363f36837d69d760731d3c8c9ba78"
+    },
+    "iaf-en-Cregan_Karstark-27291.json": {
+      "locale": "en",
+      "title": "Cregan Karstark",
+      "revision": 27291,
+      "revisionDate": "2025-02-17T11:55:30Z",
+      "url": "https://iceandfire.fandom.com/wiki/Cregan_Karstark",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27291",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27291",
+      "contentSha256": "5946a832c8ae7d53d86335af71edc899644e4e95c3cbcf48f35617fd0d1e85be"
     },
     "iaf-en-Cressen-25047.json": {
       "locale": "en",
@@ -32591,6 +32631,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27137",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27137",
       "contentSha256": "33d96aff8376c51d76875f9a6a1abe1877ca323b029aba6bdc899bc5d2f98d8e"
+    },
+    "iaf-en-Gerrick_Kingsblood-27293.json": {
+      "locale": "en",
+      "title": "Gerrick Kingsblood",
+      "revision": 27293,
+      "revisionDate": "2025-02-17T13:57:44Z",
+      "url": "https://iceandfire.fandom.com/wiki/Gerrick_Kingsblood",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27293",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27293",
+      "contentSha256": "fd5dce9fe4c4f06137a98826693dee01c94d64757d1d7819c2ce63aa12a237b5"
     },
     "iaf-en-Ghost-24566.json": {
       "locale": "en",
@@ -33191,6 +33241,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25358",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25358",
       "contentSha256": "a790f978c7aacd577841bcd68032a9e33a9ac38e4f3cc855256adbc3f530b7cd"
+    },
+    "iaf-en-Leathers-23881.json": {
+      "locale": "en",
+      "title": "Leathers",
+      "revision": 23881,
+      "revisionDate": "2020-06-24T21:46:48Z",
+      "url": "https://iceandfire.fandom.com/wiki/Leathers",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23881",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23881",
+      "contentSha256": "8bb5216ed980ce726151e4a08d55f610982c80058cacd78587b484da9f51bc6d"
     },
     "iaf-en-Lem_Lemoncloak-27156.json": {
       "locale": "en",
@@ -34022,6 +34082,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25338",
       "contentSha256": "45678f1ab226fbda09e3b26d8ce55fd499aab42c9cea6dfdf5ad4c14e55431ae"
     },
+    "iaf-en-Robert_Strong-24234.json": {
+      "locale": "en",
+      "title": "Robert Strong",
+      "revision": 24234,
+      "revisionDate": "2020-09-06T18:16:56Z",
+      "url": "https://iceandfire.fandom.com/wiki/Robert_Strong",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24234",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24234",
+      "contentSha256": "77bf9ea2de4192f9cfb666f6856422d7f8b8345bbe9cb84d92639705413b8b74"
+    },
     "iaf-en-Robett_Glover-27280.json": {
       "locale": "en",
       "title": "Robett Glover",
@@ -34251,6 +34321,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27446",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27446",
       "contentSha256": "96ec985eb1fb50c627ba5fc77fb72c2ce34f0c27f5cf04f6eacdeac725939727"
+    },
+    "iaf-en-Sigorn-25538.json": {
+      "locale": "en",
+      "title": "Sigorn",
+      "revision": 25538,
+      "revisionDate": "2022-08-27T11:54:24Z",
+      "url": "https://iceandfire.fandom.com/wiki/Sigorn",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25538",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25538",
+      "contentSha256": "1e6b8223e62c645a0186a61a26bb993ffa8f6b83a00e334f6a4206818464fe9b"
     },
     "iaf-en-Small_Paul-24930.json": {
       "locale": "en",

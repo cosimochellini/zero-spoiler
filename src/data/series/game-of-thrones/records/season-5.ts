@@ -70,7 +70,15 @@ export const season5: ThronesSaga = {
         it: 'Guida i passeri, uomini e donne della Fede, poveri come lui, arrivati in massa ad Approdo del Re. Va scalzo e porta una veste semplice. La regina Cersei va a incontrarlo di persona.',
         en: 'He leads the sparrows, men and women of the Faith as poor as he is, who have crowded into King’s Landing. He goes barefoot in a plain robe. Queen Cersei goes to meet him in person.',
       },
-      status: [{ episode: 43, chapter: 262, value: 'alive' }],
+      status: [
+        { episode: 43, chapter: 262, value: 'alive' },
+        // Stage 6 (#1945), the show's alone: he dies in the wildfire under
+        // the Great Sept in "The Winds of Winter" (episode 60; Game of
+        // Thrones Wiki, the episode and High Sparrow). The books leave him
+        // alive, so chapter 344, the epilogue the episode adapts, only
+        // orders it.
+        { episode: 60, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
       affiliation: [
         {
           episode: 43,
@@ -243,6 +251,17 @@ export const season5: ThronesSaga = {
             it: 'Al governo del regno con Pycelle',
             en: 'Governing the realm with Pycelle',
           },
+        },
+        // Stage 6 (#1945): he sits as master of coin on Ser Kevan's small
+        // council and reports the treasury empty, in A Dance with Dragons'
+        // epilogue (site chapter 344; A Wiki of Ice and Fire, Epilogue; Ice
+        // and Fire Wiki, Harys Swyft). Episode 60, which adapts the
+        // epilogue, only orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'chapter',
+          value: { it: 'Maestro del conio', en: 'Master of coin' },
         },
       ],
       log: {
@@ -886,6 +905,11 @@ export const season5: ThronesSaga = {
       },
       status: [
         { episode: 43, chapter: 279, source: 'episode', value: 'alive' },
+        // Stage 6 (#1947): Jon hangs him with Alliser Thorne, Othell
+        // Yarwyck and Bowen Marsh in "Oathbreaker" (episode 53) (Game of
+        // Thrones Wiki, Olly and "Oathbreaker"). Chapter 344 orders it, as
+        // it does theirs.
+        { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
