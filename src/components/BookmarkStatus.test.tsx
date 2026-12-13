@@ -22,9 +22,10 @@ import { BookmarkStatus } from './BookmarkStatus'
 import { EpisodeMark } from './EpisodeMark'
 import { TrialStrip } from './TrialStrip'
 
-/** How many entries the fixture's listing has open at an episode. */
+/** Holds "Episode" and its number on one line in the saved sentence. */
 const NO_BREAK_SPACE = '\u{A0}'
 
+/** How many entries the fixture's listing has open at an episode. */
 const OPEN = new Map<null | number, number>([
   [20, 36],
   [21, 37],

@@ -164,7 +164,9 @@ function providerOnly(id) {
  */
 function providerModules(key, text = '', mapped = NO_MAP) {
   const regions = text
-    .matchAll(/^\/\/(?:#region)? (?<id>.+)$/gmu)
+    // A bare `// ` marker holds one id with no space, so a prose comment at
+    // column 0 is never read as a module.
+    .matchAll(/^\/\/(?:#region | (?=\S+$))(?<id>.+)$/gmu)
     .map((match) => match.groups.id)
     .toArray()
   // Start's resolver and manifest chunks hold no source to map; a map that is

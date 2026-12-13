@@ -859,6 +859,14 @@ describe('emitted server archive boundaries', () => {
       '//, since Rolldown 1.4',
       [String.raw`// \0virtual:registry`, 'registry'].join('\n'),
     ],
+    [
+      '//, beside a prose comment',
+      [
+        String.raw`// \0virtual:registry`,
+        '// a note, not a module',
+        'registry',
+      ].join('\n'),
+    ],
   ])(
     'lets a chunk of virtual modules alone go without a map, marked %s',
     (_marker, chunk) => {
