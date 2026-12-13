@@ -111,13 +111,7 @@ interface ArcStationProps {
 function ArcStation({ arc, here }: ArcStationProps): ReactElement {
   const t = useT()
   const params = useSeriesParams()
-  const series = useBookmarkSeries()
-  const mode = useReaderMode()
   const { ref, strokes } = useDrawing(arc.id, arc.visual)
-  const span =
-    arc.span === undefined ?
-      undefined
-    : spanWords(t, arc.span, { mode, series })
 
   return (
     <li {...stylex.props(styles.station)}>
@@ -144,15 +138,36 @@ function ArcStation({ arc, here }: ArcStationProps): ReactElement {
             <span {...stylex.props(styles.here)}>{t('arcs.here')}</span>
           : null}
           <span {...stylex.props(styles.name)}>{arc.name}</span>
-          {span === undefined ? null : (
-            <span {...stylex.props(styles.span)}>
-              <span {...stylex.props(styles.spanLabel)}>{span.label}</span>{' '}
-              <span {...stylex.props(styles.spanValue)}>{span.value}</span>
-            </span>
-          )}
+          <StationSpan arc={arc} />
         </span>
       </Link>
     </li>
+  )
+}
+
+/** A station's arc. */
+interface StationSpanProps {
+  arc: ArcTileView
+}
+
+/**
+ * Where a station's arc runs, in the reader's unit: a label and the
+ * numbers. Nothing for an arc the reader's medium does not span.
+ */
+function StationSpan({ arc }: StationSpanProps): null | ReactElement {
+  const t = useT()
+  const series = useBookmarkSeries()
+  const mode = useReaderMode()
+  if (arc.span === undefined) {
+    return null
+  }
+  const { label, value } = spanWords(t, arc.span, { mode, series })
+
+  return (
+    <span {...stylex.props(styles.span)}>
+      <span {...stylex.props(styles.spanLabel)}>{label}</span>{' '}
+      <span {...stylex.props(styles.spanValue)}>{value}</span>
+    </span>
   )
 }
 

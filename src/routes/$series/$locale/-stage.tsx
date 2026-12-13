@@ -6,6 +6,8 @@
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement, ReactNode } from 'react'
 
+import { tintOf } from '~/components/drawing'
+import { OpenArt } from '~/components/FruitArt'
 import { FruitFrame } from '~/components/FruitFrame'
 import { useStageVeil } from '~/components/useStageVeil'
 import type { RecordView, Slot } from '~/lib/view/records'
@@ -13,6 +15,28 @@ import { morphPart } from '~/styles/morph'
 
 import { styles as entryStyles } from './characters/-$id.styles'
 import { styles } from './fruits/-$id.styles'
+
+/** The record whose drawing glows. */
+export interface GlowingArtProps {
+  record: RecordView
+}
+
+/**
+ * A drawing that does not travel, glowing in its own tint: a stage's art
+ * for a record whose page no tile morphs into (a Nen ability, an arc).
+ */
+export function GlowingArt({ record }: GlowingArtProps): ReactElement {
+  return (
+    <div {...stylex.props(styles.glow(tintOf(record.visual.tint)))}>
+      <OpenArt
+        always={false}
+        glow
+        morph={false}
+        record={record}
+      />
+    </div>
+  )
+}
 
 /** One chip under the name; `accent` sets it in the accent ink. */
 export interface StageChip {

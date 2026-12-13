@@ -3,8 +3,6 @@ import { createFileRoute } from '@tanstack/react-router'
 import type { ReactElement } from 'react'
 
 import { spanWords } from '~/components/arcSpan'
-import { tintOf } from '~/components/drawing'
-import { OpenArt } from '~/components/FruitArt'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import {
@@ -24,8 +22,11 @@ import {
 } from '~/routes/$series/$locale/-found'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
-import { RecordStage, type StageChip } from '~/routes/$series/$locale/-stage'
-import { styles } from '~/routes/$series/$locale/fruits/-$id.styles'
+import {
+  GlowingArt,
+  RecordStage,
+  type StageChip,
+} from '~/routes/$series/$locale/-stage'
 import { liftArc, loadArc } from '~/server/api'
 
 export const Route = createFileRoute('/$series/$locale/arcs/$id')({
@@ -84,18 +85,7 @@ function ArcStage({ slot }: ArcStageProps): ReactElement {
 
   return (
     <RecordStage
-      art={(record) => {
-        return (
-          <div {...stylex.props(styles.glow(tintOf(record.visual.tint)))}>
-            <OpenArt
-              always={false}
-              glow
-              morph={false}
-              record={record}
-            />
-          </div>
-        )
-      }}
+      art={(record) => <GlowingArt record={record} />}
       chips={(record) => {
         const chips: StageChip[] = [{ accent: true, label: record.saga }]
         if (record.span !== undefined) {

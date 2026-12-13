@@ -99,12 +99,17 @@ function sagasOf(open: PagedArc[], r: Reader): ArcSagaView[] {
     if (run?.saga === paged.saga) {
       run.arcs.push(sent)
     } else {
-      const name = paged.saga.name[r.locale]
-      const alone = paged.sagaArcs === 1 && name === paged.arc.name[r.locale]
-      sagas.push({ arcs: [sent], saga: paged.saga, title: alone ? null : name })
+      sagas.push({ arcs: [sent], saga: paged.saga, title: titleOf(paged, r) })
     }
   }
   return sagas.map(({ arcs, title }) => ({ arcs, title }))
+}
+
+/** An arc's saga's title, or `null` for a saga that is only that arc. */
+function titleOf(paged: PagedArc, r: Reader): null | string {
+  const name = paged.saga.name[r.locale]
+  const alone = paged.sagaArcs === 1 && name === paged.arc.name[r.locale]
+  return alone ? null : name
 }
 
 /**
