@@ -122,6 +122,20 @@ describe('each series’ own copy', () => {
 
 /** The keys every series words for itself, as the copies hold them. */
 const COMMON = new Set<string>([
+  'arc.back',
+  'arc.foggedDescription.book',
+  'arc.foggedDescription.chapter',
+  'arc.foggedDescription.episode',
+  'arc.foggedDescription.season',
+  'arc.foggedName',
+  'arc.foggedTitle',
+  'arc.notFoundBody',
+  'arc.notFoundTitle',
+  'arcs.count',
+  'arcs.countOne',
+  'arcs.pageDescription',
+  'arcs.pageTitle',
+  'arcs.title',
   'character.chronicleLede',
   'chart.seeSaga',
   'characters.bookLede',

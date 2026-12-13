@@ -98,6 +98,27 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'onboarding.arcs': 'Saghe',
   'characters.sectionFogged': 'Saga nella nebbia',
   'kind.arc': 'Saga',
+  // The arcs' index and an arc's own page (#1997), in the series' words.
+  'arcs.title': 'Saghe',
+  'arcs.pageTitle': 'Saghe | {series} | Zero Spoiler',
+  'arcs.pageDescription':
+    'Le saghe di Hunter x Hunter nell’ordine della storia, ognuna nascosta fino all’episodio in cui comincia.',
+  'arcs.count': '{count} saghe',
+  'arcs.countOne': '1 saga',
+  'arc.foggedName': 'Una saga nella nebbia',
+  'arc.foggedTitle': 'Una saga nella nebbia | {series} | Zero Spoiler',
+  'arc.foggedDescription.episode':
+    'Una saga di {series} che comincia nell’episodio {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.season':
+    'Una saga di {series} che comincia in {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.chapter':
+    'Una saga di {series} che comincia nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.book':
+    'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
+  'arc.back': 'Tutte le saghe',
+  'arc.notFoundTitle': 'Saga non trovata',
+  'arc.notFoundBody':
+    'A questo indirizzo non c’è nessuna saga. Le trovi tutte nella pagina Saghe.',
   'debut.also': 'Altre prime apparizioni di questa saga',
   'places.allSagas': 'Tutte le saghe',
   'places.arc': 'Saga',

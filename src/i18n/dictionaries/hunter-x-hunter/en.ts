@@ -98,6 +98,27 @@ export const hunterXHunterEn = {
   'onboarding.arcs': 'Arcs',
   'characters.sectionFogged': 'Arc under fog',
   'kind.arc': 'Arc',
+  // The arcs' index and an arc's own page (#1997), in the series' words.
+  'arcs.title': 'Arcs',
+  'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',
+  'arcs.pageDescription':
+    'Hunter x Hunter arcs in story order, each hidden until the episode where it starts.',
+  'arcs.count': '{count} arcs',
+  'arcs.countOne': '1 arc',
+  'arc.foggedName': 'An arc under fog',
+  'arc.foggedTitle': 'An arc under fog | {series} | Zero Spoiler',
+  'arc.foggedDescription.episode':
+    'A {series} arc that starts in episode {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.season':
+    'A {series} arc that starts in {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.chapter':
+    'A {series} arc that starts in chapter {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.book':
+    'A {series} arc that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
+  'arc.back': 'All arcs',
+  'arc.notFoundTitle': 'Arc not found',
+  'arc.notFoundBody':
+    'There is no arc at this address. The arcs page lists all of them.',
   'debut.also': 'Also first seen in this arc',
   'places.allSagas': 'All sagas',
   'places.arc': 'Arc',

@@ -23,6 +23,8 @@ export type SentenceForm = 'book' | BookmarkMode
  * and a season code stands on its own.
  */
 export type ThresholdSentence<S extends SeriesSlug = never> =
+  | 'arc.foggedDescription'
+  | 'arc.opensAt'
   | 'character.foggedDescription'
   | 'character.opensAt'
   | 'character.relationshipAt'

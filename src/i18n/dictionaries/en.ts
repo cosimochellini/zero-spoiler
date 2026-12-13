@@ -387,6 +387,20 @@ export const enDictionary = {
   'place.notFoundBody':
     'There is no place at this address. The places page lists all of them.',
 
+  'arcs.here': 'You are here',
+
+  'arc.opensAt.episode': 'Starts in episode {threshold}',
+  'arc.opensAt.season': 'Starts in {threshold}',
+  'arc.opensAt.chapter': 'Starts in chapter {threshold}',
+  'arc.opensAt.book': 'Starts in book {book}, chapter {chapter}',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
+  'arc.span.episode': 'Episodes',
+  'arc.span.season': 'Episodes',
+  'arc.span.chapter': 'Chapters',
+  'arc.spanFrom.episode': 'From episode',
+  'arc.spanFrom.season': 'From',
+  'arc.spanFrom.chapter': 'From chapter',
+
   'form.village': 'Village',
   'form.town': 'Town',
   'form.restaurant': 'Floating restaurant',

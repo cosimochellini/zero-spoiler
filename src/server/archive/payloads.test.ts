@@ -93,6 +93,7 @@ function byDesignOf({
     liftPort: lifted,
     liftShip: lifted,
     liftAbility: lifted,
+    liftArc: lifted,
   }
 }
 

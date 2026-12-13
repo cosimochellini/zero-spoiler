@@ -164,3 +164,15 @@ export const loadTour = createServerFn()
 export const loadRegion = createServerFn()
   .validator(INPUTS.addressed)
   .handler(async ({ data }) => serve(ENDPOINTS.loadRegion, data))
+
+export const loadArcs = createServerFn()
+  .validator(INPUTS.located)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadArcs, data))
+
+export const loadArc = createServerFn()
+  .validator(INPUTS.addressed)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadArc, data))
+
+export const liftArc = createServerFn()
+  .validator(INPUTS.handled)
+  .handler(async ({ data }) => serve(ENDPOINTS.liftArc, data))

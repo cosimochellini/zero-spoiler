@@ -39,6 +39,23 @@ const PINS: { held: Bookmark[]; id: string; series: string }[] = [
     id: 'shiso-tree',
     held: [{ mode: 'chapter', chapter: 134 }],
   },
+  // One Piece, an arc (#1997): Enies Lobby opens chapter 375 and episode
+  // 264, as the One Piece Wiki's arc box gives them.
+  {
+    series: 'one-piece',
+    id: 'enies-lobby-arc',
+    held: [
+      { mode: 'episode', episode: 264 },
+      { mode: 'chapter', chapter: 375 },
+    ],
+  },
+  // Hunter x Hunter, an arc of the manga alone: the Succession Contest opens
+  // at chapter 340, which the 2011 anime never reached.
+  {
+    series: 'hunter-x-hunter',
+    id: 'kakin-arc',
+    held: [{ mode: 'chapter', chapter: 340 }],
+  },
   // Game of Thrones, a place of the books alone: the judgment at Castle
   // Darry, Eddard III (site chapter 17).
   {

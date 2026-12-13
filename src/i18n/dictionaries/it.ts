@@ -389,6 +389,20 @@ export const itDictionary: Dictionary = {
   'place.notFoundBody':
     'A questo indirizzo non c’è nessun luogo. Li trovi tutti nella pagina Luoghi.',
 
+  'arcs.here': 'Sei qui',
+
+  'arc.opensAt.episode': 'Comincia nell’episodio {threshold}',
+  'arc.opensAt.season': 'Comincia in {threshold}',
+  'arc.opensAt.chapter': 'Comincia nel capitolo {threshold}',
+  'arc.opensAt.book': 'Comincia nel libro {book}, capitolo {chapter}',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
+  'arc.span.episode': 'Episodi',
+  'arc.span.season': 'Episodi',
+  'arc.span.chapter': 'Capitoli',
+  'arc.spanFrom.episode': 'Dall’episodio',
+  'arc.spanFrom.season': 'Da',
+  'arc.spanFrom.chapter': 'Dal capitolo',
+
   'form.village': 'Villaggio',
   'form.town': 'Cittadina',
   'form.restaurant': 'Ristorante galleggiante',
