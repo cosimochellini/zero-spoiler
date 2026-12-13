@@ -63,11 +63,16 @@ export function RecordTile({ slot, peek }: RecordTileProps): ReactElement {
   )
 }
 
+/** The open record a tile draws. */
+export interface OpenRecordTileProps {
+  record: RecordView
+}
+
 /**
  * An open record's tile, where the page sends no covered one: an arc page's
  * places and powers, whose covered entries are one block of fog (#1998).
  */
-export function OpenRecordTile({ record }: RecordProps): ReactElement {
+export function OpenRecordTile({ record }: OpenRecordTileProps): ReactElement {
   return (
     <span {...stylex.props(styles.tile)}>
       <Meta filed={record} />
