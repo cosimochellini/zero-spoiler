@@ -37,12 +37,14 @@ export interface ArcView extends ArcTileView {
 }
 
 /**
- * One saga's open arcs. `name` is `null` for a saga that holds a single arc
+ * One saga's open arcs. `title` is `null` for a saga that holds a single arc
  * under its own name (each of Hunter x Hunter's), which would say it twice.
+ * A title, as the places page's saga picks have (`SagaPick`), not a `name`:
+ * a saga is no record, and is named once one of its arcs is open.
  */
 export interface ArcSagaView {
   arcs: ArcTileView[]
-  name: null | string
+  title: null | string
 }
 
 /**

@@ -101,10 +101,10 @@ function sagasOf(open: PagedArc[], r: Reader): ArcSagaView[] {
     } else {
       const name = paged.saga.name[r.locale]
       const alone = paged.sagaArcs === 1 && name === paged.arc.name[r.locale]
-      sagas.push({ arcs: [sent], name: alone ? null : name, saga: paged.saga })
+      sagas.push({ arcs: [sent], saga: paged.saga, title: alone ? null : name })
     }
   }
-  return sagas.map(({ arcs, name }) => ({ arcs, name }))
+  return sagas.map(({ arcs, title }) => ({ arcs, title }))
 }
 
 /**

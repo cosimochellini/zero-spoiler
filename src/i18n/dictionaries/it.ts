@@ -389,39 +389,19 @@ export const itDictionary: Dictionary = {
   'place.notFoundBody':
     'A questo indirizzo non c’è nessun luogo. Li trovi tutti nella pagina Luoghi.',
 
-  'arcs.title': 'Saghe',
-  'arcs.pageTitle': 'Saghe | {series} | Zero Spoiler',
-  'arcs.pageDescription':
-    'Le saghe di {series} nell’ordine della storia, ognuna nascosta fino all’episodio in cui comincia.',
-  'arcs.count': '{count} saghe',
-  'arcs.countOne': '1 saga',
   'arcs.here': 'Sei qui',
 
   'arc.opensAt.episode': 'Comincia nell’episodio {threshold}',
   'arc.opensAt.season': 'Comincia in {threshold}',
   'arc.opensAt.chapter': 'Comincia nel capitolo {threshold}',
   'arc.opensAt.book': 'Comincia nel libro {book}, capitolo {chapter}',
-  'arc.foggedName': 'Una saga nella nebbia',
-  'arc.foggedTitle': 'Una saga nella nebbia | {series} | Zero Spoiler',
-  'arc.foggedDescription.episode':
-    'Una saga di {series} che comincia nell’episodio {threshold}. Imposta il segnalibro per leggere la pagina.',
-  'arc.foggedDescription.season':
-    'Una saga di {series} che comincia in {threshold}. Imposta il segnalibro per leggere la pagina.',
-  'arc.foggedDescription.chapter':
-    'Una saga di {series} che comincia nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
-  'arc.foggedDescription.book':
-    'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.pageTitle': '{name} | {series} | Zero Spoiler',
-  'arc.back': 'Tutte le saghe',
   'arc.span.episode': 'Episodi',
   'arc.span.season': 'Episodi',
   'arc.span.chapter': 'Capitoli',
   'arc.spanFrom.episode': 'Dall’episodio',
   'arc.spanFrom.season': 'Da',
   'arc.spanFrom.chapter': 'Dal capitolo',
-  'arc.notFoundTitle': 'Saga non trovata',
-  'arc.notFoundBody':
-    'A questo indirizzo non c’è nessuna saga. Le trovi tutte nella pagina Saghe.',
 
   'form.village': 'Villaggio',
   'form.town': 'Cittadina',

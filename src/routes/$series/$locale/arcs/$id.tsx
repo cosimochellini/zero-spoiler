@@ -6,7 +6,7 @@ import { spanWords } from '~/components/arcSpan'
 import { tintOf } from '~/components/drawing'
 import { OpenArt } from '~/components/FruitArt'
 import { VisitorBanner } from '~/components/VisitorBanner'
-import { useSeriesT, useT } from '~/i18n/LocaleContext'
+import { useSeriesT } from '~/i18n/LocaleContext'
 import {
   PageUnitContext,
   useBookmarkSeries,
@@ -118,7 +118,7 @@ function ArcStage({ slot }: ArcStageProps): ReactElement {
 
 /** `/arcs/<not-an-arc>`: says so, and points at the index. */
 function ArcNotFound(): ReactElement {
-  const t = useT()
+  const t = useSeriesT()
 
   return (
     <SectionNotFound

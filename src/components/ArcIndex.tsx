@@ -46,10 +46,10 @@ export function ArcIndex({ index }: ArcIndexProps): ReactElement {
             const [first] = saga.arcs
             return (
               <SagaRun
-                key={first?.id ?? saga.name}
+                key={first?.id ?? saga.title}
                 arcs={saga.arcs}
                 current={index.current}
-                name={saga.name}
+                title={saga.title}
               />
             )
           })}
@@ -64,24 +64,24 @@ export function ArcIndex({ index }: ArcIndexProps): ReactElement {
 interface SagaRunProps {
   arcs: ArcTileView[]
   current: string | undefined
-  name: null | string
+  title: null | string
 }
 
 /** A saga: its name, when it is not its one arc's, then its stations. */
-function SagaRun({ arcs, current, name }: SagaRunProps): ReactElement {
+function SagaRun({ arcs, current, title }: SagaRunProps): ReactElement {
   const headingId = useId()
 
   return (
     <li
-      aria-labelledby={name === null ? undefined : headingId}
+      aria-labelledby={title === null ? undefined : headingId}
       {...stylex.props(styles.saga)}
     >
-      {name === null ? null : (
+      {title === null ? null : (
         <h2
           id={headingId}
           {...stylex.props(styles.sagaName)}
         >
-          {name}
+          {title}
         </h2>
       )}
       <ol {...stylex.props(styles.line)}>

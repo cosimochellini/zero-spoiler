@@ -52,27 +52,27 @@ gates.
   and a person get the same records (#1430). The places map's orientation is the
   one thing the `User-Agent` decides (below). `pageReader`
   (`src/server/archive/reader.server.ts`) draws a record page at the record's
-  own first appearance, and a list (characters, places, a region's page, fruits,
-  abilities, ranks, the filler guide) at the end of the demo, each with
-  `revealAt` (`src/data/reveal.ts`): what a reader at the point's episode and
-  one at its chapter would both see. The reader keeps the null bookmark and the
-  null-bookmark archive copy, so its handles are the ones “Show anyway”
-  resolves. A record of one source only is in no such copy, so its page is drawn
-  as a reader of its source sees it at its own threshold in that source (#1431),
-  the other unit's number, which only orders it, left out. Its reader keeps the
-  null bookmark and is handed that source's copy, whose handles carry the source
-  (`c:1a`, `hunter-x-hunter:e:1a`; `markedCopy` in
-  `src/server/archive/handle.server.ts`). With no bookmark, “Show anyway”
-  resolves a marked handle in the copy it names (`liftReader`); under a bookmark
-  a marked handle is no handle and fails closed. A page about a record only the
-  manga or the books tell says so (`detail.unit`), and the browser prints its
-  thresholds, and opens the bookmark form, in chapters. Lists keep the null
-  copy. A bookmark or a trial gets its own reader, unchanged. Each such payload
-  says so (`reads: 'page'`, or `reads: 'list'` for a list keyed by a word that
-  is no record id, in `src/server/archive/payloads.server.ts`, hence its
-  `drawnAt`), and the leak sweep reads every key of it with no bookmark, in both
-  locales, held to both of its points, or, for a record of one source only, to
-  the one bookmark of its source at its threshold (`heldTo` in
+  own first appearance (an arc's page too), and a list (characters, places, a
+  region's page, fruits, abilities, ranks, the filler guide, the arcs' index) at
+  the end of the demo, each with `revealAt` (`src/data/reveal.ts`): what a
+  reader at the point's episode and one at its chapter would both see. The
+  reader keeps the null bookmark and the null-bookmark archive copy, so its
+  handles are the ones “Show anyway” resolves. A record of one source only is in
+  no such copy, so its page is drawn as a reader of its source sees it at its
+  own threshold in that source (#1431), the other unit's number, which only
+  orders it, left out. Its reader keeps the null bookmark and is handed that
+  source's copy, whose handles carry the source (`c:1a`, `hunter-x-hunter:e:1a`;
+  `markedCopy` in `src/server/archive/handle.server.ts`). With no bookmark,
+  “Show anyway” resolves a marked handle in the copy it names (`liftReader`);
+  under a bookmark a marked handle is no handle and fails closed. A page about a
+  record only the manga or the books tell says so (`detail.unit`), and the
+  browser prints its thresholds, and opens the bookmark form, in chapters. Lists
+  keep the null copy. A bookmark or a trial gets its own reader, unchanged. Each
+  such payload says so (`reads: 'page'`, or `reads: 'list'` for a list keyed by
+  a word that is no record id, in `src/server/archive/payloads.server.ts`, hence
+  its `drawnAt`), and the leak sweep reads every key of it with no bookmark, in
+  both locales, held to both of its points, or, for a record of one source only,
+  to the one bookmark of its source at its threshold (`heldTo` in
   `src/test/visitor.ts`, with pins beside it in `visitor.test.ts`).
 - An open record page ends with its first appearance (#1828, `debutOf` in
   `src/server/archive/debut.server.ts`): the arc (a season in Game of Thrones)
@@ -648,6 +648,18 @@ sitemap entries. Shared engine and server modules use the registry rather than
 importing a series directly. Optional slices are declared through features;
 `hasPage` governs page availability, navigation and sitemap membership.
 
+Arc pages (#1997) are one generic route each series declares
+(`features.arcPages`, off for every series until #2000, #2001 and #2002 open
+them): `/{series}/{locale}/arcs`, the open arcs saga by saga and every covered
+one in one fog block, and `/arcs/{id}`, an arc record's page. Only arc records
+have one: a saga's own heading (Game of Thrones' seasons) waits for #2002, and
+an arc that starts where the next one starts in every unit gets none (One
+Piece's `east-blue`, the saga filed as an arc, #2037). `arcTableOf`
+(`src/data/arcs.ts`) holds each arc's saga and its stretch in each unit, from
+its start to the point before the next arc, once per copy of the archive; the
+pages (`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request,
+and the sitemap reads the same table. Arcs have no social pictures yet (#2038).
+
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
 route's own not-found page, and a record route of a section its series does not
@@ -873,7 +885,7 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   Start's compiler needs one per export. The sweep, the dump and the JSON
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
-  byte: `loadRegion` (#1921) is the last.
+  byte: `loadArcs`, `loadArc` and `liftArc` (#1997) are the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.

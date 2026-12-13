@@ -12,7 +12,7 @@ import { recordStyles } from './-record.styles'
 
 const BACK = {
   abilities: { to: '/$series/$locale/abilities', label: null },
-  arcs: { to: '/$series/$locale/arcs', label: 'arc.back' },
+  arcs: { to: '/$series/$locale/arcs', label: null },
   characters: { to: '/$series/$locale/characters', label: 'character.back' },
   fruits: { to: '/$series/$locale/fruits', label: null },
   places: { to: '/$series/$locale/places', label: 'place.back' },
@@ -21,15 +21,20 @@ const BACK = {
 /**
  * What a back link says. The fruits are One Piece's and the abilities
  * Hunter x Hunter's: only their own pages link back to them, in the
- * series' own words.
+ * series' own words, as every series words its arcs.
  */
 function useBackLabel(section: keyof typeof BACK): string {
   const t = useT()
   const onePiece = useSeriesT('one-piece')
   const hunter = useSeriesT('hunter-x-hunter')
+  const own = useSeriesT()
   const { label } = BACK[section]
   if (label !== null) {
     return t(label)
+  }
+  // Every series words its arcs' index (Game of Thrones': its seasons').
+  if (section === 'arcs') {
+    return own('arc.back')
   }
 
   return section === 'abilities' ?
