@@ -34,9 +34,7 @@ import {
 
 /** @typedef {import('./og-pictures.mjs').Picture} Picture */
 
-// fallow-ignore-next-line security-sink -- a constant path under the repository
 const PUBLIC = path.join(ROOT, 'public')
-// fallow-ignore-next-line security-sink -- a constant path under the repository
 const MANIFEST = path.join(ROOT, 'scripts', 'og-images.manifest.json')
 
 /**
@@ -44,7 +42,6 @@ const MANIFEST = path.join(ROOT, 'scripts', 'og-images.manifest.json')
  * @returns {string[]} The paths, e.g. `/og/one-piece/franky.png`.
  */
 export function publishedPictures() {
-  // fallow-ignore-next-line security-sink -- a constant path under the repository
   const folder = path.join(PUBLIC, 'og')
   if (!existsSync(folder)) {
     return []
@@ -72,10 +69,8 @@ function fontFaces() {
     /url\('\/fonts\/(?<file>[^']+)'\)/gu,
     (...match) => {
       const { file } = match.at(-1)
-      // fallow-ignore-next-line security-sink -- a font file the repository's own stylesheet names
       const font = readFileSync(path.join(PUBLIC, 'fonts', file))
-      // eslint-disable-next-line unicorn/prefer-uint8array-base64 -- Node 24 has no Uint8Array#toBase64
-      return `url(data:font/woff2;base64,${font.toString('base64')})`
+      return `url(data:font/woff2;base64,${font.toBase64()})`
     },
   )
 }
@@ -103,7 +98,6 @@ async function draw(pictures) {
       await globalThis.document.fonts.ready
     })
     await page.evaluate(FIT_NAME)
-    // fallow-ignore-next-line security-sink -- a path built from the repository's own record ids
     const file = path.join(PUBLIC, picture.file)
     mkdirSync(path.dirname(file), { recursive: true })
     await page.screenshot({ path: file, type: 'png' })
@@ -126,7 +120,6 @@ async function main() {
   )
   await draw(todo)
   for (const file of orphans) {
-    // fallow-ignore-next-line security-sink -- a file found under public/og/
     rmSync(path.join(PUBLIC, file))
   }
   const manifest = Object.fromEntries(

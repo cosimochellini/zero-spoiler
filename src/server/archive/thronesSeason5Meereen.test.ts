@@ -383,22 +383,24 @@ describe('the stage’s edge', () => {
     'keeps Hizdahr closed to a reader of the books at 271 and 272, in %s',
     (locale) => {
       // His book gate is A Dance with Dragons' Daenerys I (274).
-      for (const count of [EDGE.chapter, EDGE.chapter + 1]) {
-        expect(
-          opened('hizdahr-zo-loraq', reader('chapter', count, locale)),
-        ).toBe(false)
-      }
+      expect(
+        opened('hizdahr-zo-loraq', reader('chapter', EDGE.chapter, locale)),
+      ).toBe(false)
+      expect(
+        opened('hizdahr-zo-loraq', reader('chapter', EDGE.chapter + 1, locale)),
+      ).toBe(false)
     },
   )
 
   it.each(LOCALES)(
     'opens Hizdahr for a reader of the show at 50 and 51, in %s',
     (locale) => {
-      for (const count of [EDGE.episode, EDGE.episode + 1]) {
-        expect(
-          opened('hizdahr-zo-loraq', reader('episode', count, locale)),
-        ).toBe(true)
-      }
+      expect(
+        opened('hizdahr-zo-loraq', reader('episode', EDGE.episode, locale)),
+      ).toBe(true)
+      expect(
+        opened('hizdahr-zo-loraq', reader('episode', EDGE.episode + 1, locale)),
+      ).toBe(true)
     },
   )
 

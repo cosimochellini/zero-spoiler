@@ -16,7 +16,6 @@ import { importArchive, ROOT } from './archive-loader.mjs'
 import { isMain } from './is-main.mjs'
 
 /** The document the table sits in. */
-// fallow-ignore-next-line security-sink -- a constant: the repository's own docs folder
 export const DOC_PATH = path.join(ROOT, 'docs', 'architecture.md')
 
 /** The row of arcs, places and ships names each kind so, in this order. */

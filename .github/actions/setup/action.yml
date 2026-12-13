@@ -13,13 +13,13 @@ runs:
         node-version-file: .nvmrc
         cache: npm
 
-    # setup-node pins Node only. package.json pins npm through
-    # `packageManager`, and corepack is what actually enforces it, so
-    # without this step CI runs whichever npm ships with the Node build.
+    # setup-node pins Node only, and Node 26 no longer bundles corepack.
+    # package.json pins npm through `packageManager`, so this installs that
+    # npm; without it CI runs whichever npm ships with the Node build.
     - name: Pin npm
       shell: bash
       run: |
-        corepack enable npm
+        npm install --global "$(node -p 'require("./package.json").packageManager')"
         npm --version
 
     # Never add --omit=optional: fallow and impeccable (the engine behind

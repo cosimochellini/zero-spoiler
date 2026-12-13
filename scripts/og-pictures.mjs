@@ -46,7 +46,6 @@ const SQUARE_ART = { x: 0, y: 0, width: 208, height: 260 }
 /** How far a long name may shrink to fit its lines (`FIT_NAME`). */
 const FIT = { size: 46, floor: 24, lines: 2, leading: 1.04 }
 
-// fallow-ignore-next-line security-sink -- a constant path under the repository
 const STYLESHEET = path.join(ROOT, 'src', 'styles', 'global.css')
 
 /**

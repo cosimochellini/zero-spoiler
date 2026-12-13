@@ -28,8 +28,8 @@ const SHARED_SEA = new Set(SEA.map((stroke) => lineOf(stroke)))
 describe('the hub emblems', () => {
   it.each(Object.entries(EMBLEMS))(
     '%s shares no line with any record drawing but the sea',
-    (_, emblem) => {
-      const lines = (emblem ?? []).map((stroke) => lineOf(stroke))
+    (_, emblem = []) => {
+      const lines = emblem.map((stroke) => lineOf(stroke))
 
       for (const series of LOADED_SERIES) {
         const records = recordLines(series.archive)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reproduce the bounded #719 comparisons. Run from the repository root.
 
-Requires Python 3, curl and the project's Node 24.21+. Sources are revision-pinned;
+Requires Python 3, curl and the project's Node 26.15+. Sources are revision-pinned;
 network responses stay under ignored .gate/provenance. No archive files are edited.
 """
 import difflib

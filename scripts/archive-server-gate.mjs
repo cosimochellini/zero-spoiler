@@ -8,8 +8,9 @@
  * route: PR #1496's first round did it through one validator reading
  * `ENDPOINTS`, and the shared chunk it made was named after `src/lib/plain`,
  * so only the modules inside a chunk can tell. A chunk's modules are the
- * `//#region <module id>` lines Rolldown writes into the unminified server
- * chunks together with the `sources` of its source map: Rolldown gives some
+ * lines Rolldown writes before each module of the unminified server
+ * chunks (`//#region <module id>` before Rolldown 1.4, `// <module id>`
+ * since) together with the `sources` of its source map: Rolldown gives some
  * modules no region of their own (`chronicle.server.ts` sits under
  * `markers.ts`'s), and only the map names them. So every reached chunk needs a
  * readable map (`environments.ssr.build.sourcemap` in `vite.config.ts`), save
@@ -163,7 +164,9 @@ function providerOnly(id) {
  */
 function providerModules(key, text = '', mapped = NO_MAP) {
   const regions = text
-    .matchAll(/^\/\/#region (?<id>.+)$/gmu)
+    // A bare `// ` marker holds one id with no space, so a prose comment at
+    // column 0 is never read as a module.
+    .matchAll(/^\/\/(?:#region | (?=\S+$))(?<id>.+)$/gmu)
     .map((match) => match.groups.id)
     .toArray()
   // Start's resolver and manifest chunks hold no source to map; a map that is
@@ -316,7 +319,6 @@ export function mappedSources(repositoryRoot, file, text) {
   if (url.startsWith('data:')) {
     return 'an inline source map'
   }
-  // fallow-ignore-next-line security-sink -- file comes from Vite's local emitted manifest and the map's name from the chunk it wrote, never a request or CLI argument
   const mapPath = path.resolve(
     repositoryRoot,
     'dist/server',
@@ -327,11 +329,9 @@ export function mappedSources(repositoryRoot, file, text) {
   if (typeof map === 'string') {
     return map
   }
-  // fallow-ignore-next-line security-sink -- sourceRoot comes from the local emitted map, and the result is only compared, never read
   const base = path.resolve(path.dirname(mapPath), map.sourceRoot ?? '')
   return map.sources.map((source) =>
     path
-      // fallow-ignore-next-line security-sink -- the map's own sources, turned into module ids to compare, never read
       .relative(repositoryRoot, path.resolve(base, source))
       .split(path.sep)
       .join('/'),
@@ -347,14 +347,12 @@ export function mappedSources(repositoryRoot, file, text) {
 function readServerBuild(repositoryRoot) {
   try {
     const manifest = JSON.parse(
-      // fallow-ignore-next-line security-sink -- the caller supplies this script's repository root; SERVER_MANIFEST is a fixed build-artifact path
       readFileSync(path.join(repositoryRoot, SERVER_MANIFEST), 'utf8'),
     )
     const files = new Set(Object.values(manifest).map((entry) => entry.file))
     const chunks = Object.fromEntries(
       [...files].map((file) => [
         file,
-        // fallow-ignore-next-line security-sink -- file comes from Vite's local emitted manifest, never a request or CLI argument
         readFileSync(path.join(repositoryRoot, 'dist/server', file), 'utf8'),
       ]),
     )

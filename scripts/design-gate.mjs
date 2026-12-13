@@ -168,7 +168,6 @@ function fail(headline) {
  *   The child and both streams, filled as it writes.
  */
 function start(args, cwd = repositoryRoot) {
-  // fallow-ignore-next-line security-sink -- this Node binary, on a script path this file builds
   const child = spawn(process.execPath, args, {
     cwd,
     detached: true,

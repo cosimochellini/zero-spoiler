@@ -179,9 +179,7 @@ function clientChunks(clientDir) {
     .filter((name) => name.endsWith('.js'))
     .map((name) => ({
       name,
-      // fallow-ignore-next-line security-sink -- name is a file the build wrote to its own assets folder, listed by readdirSync.
       bytes: statSync(path.join(assets, name)).size,
-      // fallow-ignore-next-line security-sink -- As above.
       text: readFileSync(path.join(assets, name), 'utf8'),
     }))
 }
@@ -239,7 +237,6 @@ function report(verdict) {
  */
 function modulesIn(repositoryRoot, dir) {
   try {
-    // fallow-ignore-next-line security-sink -- The root is this script’s directory or a test fixture; dir is a series folder named in the repository's own series list.
     return readdirSync(path.join(repositoryRoot, dir))
       .filter((name) => name.endsWith('.ts') && !name.endsWith('.test.ts'))
       .map((name) => `${dir}/${name}`)
@@ -264,7 +261,6 @@ export function proseCanaries(repositoryRoot, folder) {
   }
 
   return [...sagas, ...(EXTRA[folder]?.prose ?? [])].flatMap((file) => {
-    // fallow-ignore-next-line security-sink -- The root is this script’s directory or a test fixture; file is a module of a series folder named in the repository's own series list, or one of its listed extras.
     const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
     const phrase = canaryFrom(source)
 
@@ -313,7 +309,6 @@ export function slugCanaries(repositoryRoot, folder) {
   }
 
   return [...drawings, ...(EXTRA[folder]?.slugs ?? [])].flatMap((file) => {
-    // fallow-ignore-next-line security-sink -- The root is this script’s directory or a test fixture; file is a module of a series' art folder named in the repository's own series list, or one of its listed extras.
     const source = readFileSync(path.join(repositoryRoot, file), 'utf8')
     const phrase = slugsFrom(source)[0] ?? pathFrom(source)
 
@@ -331,7 +326,6 @@ export function sourceCanaries(repositoryRoot) {
   const file = 'docs/content-provenance/sources.json'
   try {
     const manifest = JSON.parse(
-      // fallow-ignore-next-line security-sink -- The root is this script’s directory or a test fixture; file is a fixed repository path, never request input.
       readFileSync(path.join(repositoryRoot, file), 'utf8'),
     )
     return Object.values(manifest.sources).map(({ revisionUrl }) => ({

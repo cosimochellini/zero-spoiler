@@ -53,12 +53,10 @@ export function parityArgs(args) {
   const bookmarks =
     values.bookmarks === undefined ?
       []
-      // fallow-ignore-next-line security-sink -- a file named on the developer's own command line, read only by the dump.
     : ['--bookmarks', path.resolve(values.bookmarks)]
 
   return {
     base: values.base,
-    // fallow-ignore-next-line security-sink -- a worktree named on the developer's own command line.
     baseDir: values['base-dir'] && path.resolve(values['base-dir']),
     dump: [
       ...series,
@@ -332,9 +330,7 @@ async function baseTree(ref) {
       ['merge-base', 'origin/main', 'HEAD']
     : ['rev-parse', '--verify', `${ref}^0`]),
   )
-  // fallow-ignore-next-line security-sink -- the system's temporary folder and a literal prefix.
   const folder = mkdtempSync(path.join(tmpdir(), 'archive-parity-'))
-  // fallow-ignore-next-line security-sink -- folder is this run's own mkdtemp folder.
   const tree = path.join(folder, 'base')
   // Set before the worktree is made, so the cleanup finds a half-made one.
   RUN.base = tree
@@ -380,14 +376,12 @@ const BLOCKING = [
  * @returns {{ lines: AsyncIterable<string>, stop: () => void, failure: () => Promise<string | undefined> }} Its lines, a way to stop it, and why it failed on its own, if it did.
  */
 function dumpOf(tree, args) {
-  // fallow-ignore-next-line security-sink -- the command is this Node; the script is the dump of this checkout or of the base worktree, and the flags were parsed by parseArgs.
   const child = spawn(
     process.execPath,
     [
       '--input-type=module',
       '-e',
       BLOCKING,
-      // fallow-ignore-next-line security-sink -- tree is this checkout or the base worktree.
       path.join(tree, 'scripts/archive-dump.mjs'),
       ...args,
     ],

@@ -72,10 +72,10 @@ const DOCUMENT = readFileSync(DOC_PATH, 'utf8')
 
 /** The quotation marks a note quotes with: English, straight, Japanese. */
 const QUOTATION_MARKS = [
-  ['\u{201C}', '\u{201D}'],
+  ['“', '”'],
   ['"', '"'],
-  ['\u{300C}', '\u{300D}'],
-  ['\u{2018}', '\u{2019}'],
+  ['「', '」'],
+  ['‘', '’'],
 ]
 
 /** One kana or kanji, so subtitle lines left unquoted are counted too. */

@@ -362,9 +362,12 @@ describe('the steps one medium alone tells', () => {
       for (const locale of LOCALES) {
         const text = locale === 'en' ? en : italian
 
-        for (const count of [countIn(step, other), endOf(other)]) {
-          expect(shows({ id, unit: other, count, locale }, text)).toBe(false)
-        }
+        expect(
+          shows({ id, unit: other, count: countIn(step, other), locale }, text),
+        ).toBe(false)
+        expect(
+          shows({ id, unit: other, count: endOf(other), locale }, text),
+        ).toBe(false)
       }
     },
   )

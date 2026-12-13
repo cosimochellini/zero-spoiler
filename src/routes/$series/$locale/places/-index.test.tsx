@@ -58,10 +58,15 @@ function Index({ covered, stops }: IndexProps): ReactElement {
   )
 }
 
-async function draw(
-  search = '',
-  { stops = open } = {},
-): Promise<ReturnType<typeof renderOnRoute>> {
+interface DrawOptions {
+  /** The URL's query, `?` included. */
+  search?: string
+  stops?: typeof open
+}
+
+async function draw({ search = '', stops = open }: DrawOptions = {}): Promise<
+  ReturnType<typeof renderOnRoute>
+> {
   return renderOnRoute(
     <Index
       covered={fogged}
@@ -133,7 +138,7 @@ describe('the places index', () => {
   })
 
   it('searches the open places and lights only those on the chart', async () => {
-    await draw('?q=peak')
+    await draw({ search: '?q=peak' })
 
     expect(seas()).toStrictEqual(['Grand Line'])
     expect(screen.getByLabelText('lit')).toHaveTextContent('whisky-peak')
@@ -141,7 +146,7 @@ describe('the places index', () => {
   })
 
   it('says when a query finds nothing', async () => {
-    await draw('?q=zou')
+    await draw({ search: '?q=zou' })
 
     expect(screen.queryAllByRole('link')).toHaveLength(0)
 
@@ -164,7 +169,7 @@ describe('the places index', () => {
   })
 
   it('reads a type and a saga from the address, an old layout left out', async () => {
-    await draw('?form=town&saga=1&view=list')
+    await draw({ search: '?form=town&saga=1&view=list' })
 
     expect(
       screen.queryByRole('radio', { name: 'Grid' }),
@@ -192,7 +197,7 @@ describe('the places index', () => {
   })
 
   it('ignores a pick the reader has not reached', async () => {
-    await draw('?sea=new-world&saga=8')
+    await draw({ search: '?sea=new-world&saga=8' })
 
     expect(seas()).toStrictEqual(['East Blue', 'Grand Line'])
     expect(screen.getByLabelText('lit')).toHaveTextContent('all')
@@ -201,7 +206,7 @@ describe('the places index', () => {
 
   it('offers every place back when the picks leave none', async () => {
     const user = userEvent.setup()
-    await draw('?sea=grand-line&saga=1')
+    await draw({ search: '?sea=grand-line&saga=1' })
 
     expect(
       screen.getByText('No open place matches these filters.'),
@@ -214,7 +219,7 @@ describe('the places index', () => {
 
   it('offers every place back when a query and a pick leave none', async () => {
     const user = userEvent.setup()
-    await draw('?q=zou&sea=grand-line')
+    await draw({ search: '?q=zou&sea=grand-line' })
 
     await user.click(screen.getByRole('button', { name: 'Show all' }))
 
@@ -223,7 +228,7 @@ describe('the places index', () => {
   })
 
   it('leaves a query alone that finds nothing, with no pick to clear', async () => {
-    await draw('?q=zou')
+    await draw({ search: '?q=zou' })
 
     expect(
       screen.queryByRole('button', { name: 'Show all' }),
@@ -253,7 +258,7 @@ describe('the places index', () => {
   })
 
   it('names a picked sea as picked, wherever the reader is', async () => {
-    await draw('?sea=grand-line')
+    await draw({ search: '?sea=grand-line' })
     layOut({ 'grand-line': -500 })
     fireEvent.scroll(globalThis.window)
 
@@ -263,7 +268,7 @@ describe('the places index', () => {
   })
 
   it('is not there with nothing open', async () => {
-    await draw('', { stops: [] })
+    await draw({ stops: [] })
 
     expect(screen.queryByRole('search')).not.toBeInTheDocument()
     expect(screen.queryByText(/under fog/u)).not.toBeInTheDocument()
