@@ -637,6 +637,13 @@ return to House Stark and his crown, Edd's command of Castle Black, Davos's and
 Tormund's service with Jon, Melisandre's banishment and Olly's hanging. Its
 inventory is `docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
+Its Braavos group (#1953) files Lady Crane, the show's alone (55, ordered at
+344); her drawing waits for #1954. It steps Arya's role in both media: her sight
+given back (53 / 317), the books' acolyte (336), and in the show the actress she
+is sent to kill, her break with the temple, her return to her name and her
+revenge at the Twins. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-braavos.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -1001,15 +1008,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 449                                                                                     |
-| Characters             | 312                                                                                     |
+| Records                | 450                                                                                     |
+| Characters             | 313                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 455, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 456, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1552                                                                                    |
-| Affiliation steps      | 375                                                                                     |
-| Status steps           | 590                                                                                     |
+| Dated timelines        | 1554                                                                                    |
+| Affiliation steps      | 376                                                                                     |
+| Status steps           | 592                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->
