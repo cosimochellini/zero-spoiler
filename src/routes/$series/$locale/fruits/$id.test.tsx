@@ -34,7 +34,10 @@ interface Meta {
 
 type Head = (input: {
   loaderData: undefined | { head: DocumentHead }
-  match: { context: { copy: SeriesCopy }; pathname: string }
+  match: {
+    context: { copy: SeriesCopy; series: { slug: string } }
+    pathname: string
+  }
   params: { locale: string; series: string }
 }) => {
   links?: { href: string; rel: string }[]
@@ -60,7 +63,10 @@ function headFor(head: DocumentHead | undefined): ReturnType<Head> {
 
   return describeHead({
     loaderData: head === undefined ? undefined : { head },
-    match: { context: { copy: COPY }, pathname: PATHNAME },
+    match: {
+      context: { copy: COPY, series: { slug: 'one-piece' } },
+      pathname: PATHNAME,
+    },
     params: { locale: 'en', series: 'one-piece' },
   })
 }
