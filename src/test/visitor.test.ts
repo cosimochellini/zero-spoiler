@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type { Bookmark } from '~/lib/progress/episode'
 import { loadedSeries } from '~/test/series'
-import { heldTo } from '~/test/visitor'
+import { drawnFor, heldTo } from '~/test/visitor'
 
 /**
  * The bookmarks the sweep holds a record page drawn with no bookmark to,
@@ -81,6 +81,20 @@ describe('the bookmarks a record page with no bookmark is held to', () => {
         payload: { drawnAt: 'record' },
       }),
     ).toStrictEqual(held)
+  })
+})
+
+// A record of one source only is drawn from that source's copy, at the one
+// bookmark it is held to; any other with no bookmark, from the copy of none.
+describe('the bookmark whose copy draws a record page with no bookmark', () => {
+  it.each(PINS)('$id in $series', ({ held, id, series }) => {
+    expect(
+      drawnFor(loadedSeries(series).archive, {
+        bookmark: null,
+        key: id,
+        payload: { drawnAt: 'record' },
+      }),
+    ).toStrictEqual(held.length === 1 ? held[0] : null)
   })
 })
 

@@ -2,10 +2,10 @@ import { describe, expect, it } from 'vitest'
 
 import type { ReaderArchive } from '~/data/features'
 import { archiveIn } from '~/data/source'
-import type { Entity, LocalizedText } from '~/data/types'
+import type { Entity, LocalizedText, SeriesArchive } from '~/data/types'
 import type { Source } from '~/lib/progress/spoiler'
 import type { FruitForm } from '~/lib/view/records'
-import { LOADED_SERIES } from '~/test/series'
+import { LOADED_SERIES, loadedSeries } from '~/test/series'
 
 /** Every lookup of a copy that takes a record's id. */
 type IdLookup = {
@@ -117,4 +117,53 @@ describe('a reader’s copy', () => {
       expect([...new Set(wrong.map(({ id }) => id))]).toStrictEqual([])
     },
   )
+})
+
+/** The anime's name for a record in `renamedIn`, in both locales. */
+const ANIME_NAME = { en: 'Anime name', it: 'Nome dell’anime' }
+
+/** A record renamed by the anime from chapter 1. */
+function renamed(entity: Entity): Entity {
+  return { ...entity, episodeName: { chapter: 1, name: ANIME_NAME } }
+}
+
+/**
+ * Hunter x Hunter with its first shelf's arc renamed and one renamed native
+ * of Whale Island: no record the archive files reaches either field yet, so
+ * the walk above cannot see them.
+ */
+function renamedIn(filed: SeriesArchive): SeriesArchive {
+  const [first, ...rest] = filed.bookSections
+  const native = filed.getCharacter('gon-freecss')
+  if (first === undefined || native === undefined) {
+    throw new Error('Hunter x Hunter shelves no arc or files no Gon')
+  }
+
+  return {
+    ...filed,
+    bookSections: [{ ...first, arc: renamed(first.arc) }, ...rest],
+    nativesOf: (id) =>
+      id === 'whale-island' ? [{ entity: renamed(native), gate: native }] : [],
+  }
+}
+
+describe('a reader’s copy of a renamed native and shelf', () => {
+  const archive = renamedIn(loadedSeries('hunter-x-hunter').archive)
+  const nativeName = (source: Source): LocalizedText | undefined =>
+    archiveIn(archive, source).nativesOf('whale-island')[0]?.entity.name
+  const shelfName = (source: Source): LocalizedText | undefined =>
+    archiveIn(archive, source).bookSections[0]?.arc.name
+
+  it('names them as the anime does for an episode reader', () => {
+    expect(nativeName('episode')).toStrictEqual(ANIME_NAME)
+    expect(shelfName('episode')).toStrictEqual(ANIME_NAME)
+  })
+
+  it('names them by their own names for a chapter reader', () => {
+    expect(nativeName('chapter')).toStrictEqual({
+      en: 'Gon Freecss',
+      it: 'Gon Freecss',
+    })
+    expect(shelfName('chapter')).not.toStrictEqual(ANIME_NAME)
+  })
 })

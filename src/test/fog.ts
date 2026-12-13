@@ -650,9 +650,10 @@ function foggedAt(
 /** How one payload is checked, past the bookmark its fog is for. */
 export interface LeakOptions {
   /**
-   * The bookmark the payload was drawn for, whose copy names its records
+   * The bookmark whose copy drew the payload and names its records
    * (`~/data/source`): the fog's own by default. A page drawn with no
-   * bookmark and held to a reader's fog (`heldTo`) says the filed names.
+   * bookmark says the filed names, unless it is a one-source record's,
+   * drawn from that source's copy (`drawnFor` in `~/test/visitor`).
    */
   drawnFor?: Bookmark
   /** What the page says by design. */
