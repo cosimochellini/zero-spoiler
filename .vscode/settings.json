@@ -11,9 +11,9 @@
   "files.insertFinalNewline": true,
   "files.trimTrailingWhitespace": true,
   "search.exclude": {
+    "**/.cloudflare": true,
     "**/.fallow": true,
     "**/.gate": true,
-    "**/coverage": true,
-    "**/dist": true
+    "**/coverage": true
   }
 }

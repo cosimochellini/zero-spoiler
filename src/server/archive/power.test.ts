@@ -140,11 +140,15 @@ function namesIn(page: PowerPageView): string[] {
   ].filter((word) => served.includes(word))
 }
 
+interface PassedAtOptions {
+  archive?: SeriesArchive
+  locale?: Locale
+}
+
 /** That seat: its holder's id when held, else the whole seat as sent. */
 function passedAt(
   bookmark: Bookmark,
-  locale: Locale = 'en',
-  archive: SeriesArchive = PASSED_ARCHIVE,
+  { locale = 'en', archive = PASSED_ARCHIVE }: PassedAtOptions = {},
 ): SeatView | string | undefined {
   const seat = powerPage(readerFor(archive, bookmark, locale)).bodies[0]
     ?.seats[0]
@@ -351,7 +355,7 @@ describe('the power page', () => {
           title: 'Fixture Throne',
           state: 'unknown',
         })
-        expect(passedAt(bookmark, 'it')).toStrictEqual({
+        expect(passedAt(bookmark, { locale: 'it' })).toStrictEqual({
           title: 'Trono di prova',
           state: 'unknown',
         })
@@ -380,10 +384,10 @@ describe('the power page', () => {
       const archive = passedTo(toldOnlyIn(only))
 
       for (const bookmark of kept) {
-        expect(passedAt(bookmark, 'en', archive)).toBe(EARLY.id)
+        expect(passedAt(bookmark, { archive })).toBe(EARLY.id)
       }
 
-      expect(passedAt(seen, 'en', archive)).toBe(`late-${only}-only`)
+      expect(passedAt(seen, { archive })).toBe(`late-${only}-only`)
     },
   )
 
@@ -490,12 +494,14 @@ describe('the power page', () => {
   it('keeps a body that ends with every seat under fog in the fog line', () => {
     const archive = withSeats(SCEPTRE)
 
-    for (const bookmark of [chapter(MIDWAY.chapter), chapter(1000)]) {
-      expect(fixturePage(archive, bookmark)).toStrictEqual({
-        bodies: [],
-        fogged: true,
-      })
-    }
+    expect(fixturePage(archive, chapter(MIDWAY.chapter))).toStrictEqual({
+      bodies: [],
+      fogged: true,
+    })
+    expect(fixturePage(archive, chapter(1000))).toStrictEqual({
+      bodies: [],
+      fogged: true,
+    })
   })
 
   it('hides a body again while its one known seat is under fog', () => {

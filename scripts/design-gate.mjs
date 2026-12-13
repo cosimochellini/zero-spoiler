@@ -168,7 +168,6 @@ function fail(headline) {
  *   The child and both streams, filled as it writes.
  */
 function start(args, cwd = repositoryRoot) {
-  // fallow-ignore-next-line security-sink -- this Node binary, on a script path this file builds
   const child = spawn(process.execPath, args, {
     cwd,
     detached: true,
@@ -459,8 +458,8 @@ async function main() {
   // A stale report must never survive a failed run.
   rmSync(reportPath, { force: true })
   const config = readConfig()
-  if (!existsSync(path.join(repositoryRoot, 'dist', 'client'))) {
-    fail('dist/ is missing: run `npm run build` first')
+  if (!existsSync(path.join(repositoryRoot, '.cloudflare', 'output'))) {
+    fail('.cloudflare/output is missing: run `npm run build` first')
   }
 
   const started = Date.now()

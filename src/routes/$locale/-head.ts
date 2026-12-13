@@ -21,14 +21,9 @@ import { hasPage, type Series, type SeriesPage } from '~/lib/progress/series'
 import { type Crumb, pageJsonLd, type PageKind } from '~/lib/seo/jsonLd'
 import { localeAlternates, localeRoot, normalisePath } from '~/lib/seo/paths'
 import { absoluteUrl } from '~/lib/seo/site'
+import { siteImage } from '~/lib/seo/socialImage'
 import { describeSocial, type MetaTag } from '~/lib/seo/tags'
 import type { DocumentHead } from '~/lib/view/records'
-
-/**
- * The social card, drawn once for the whole site by `scripts/make-icons.mjs`.
- * An open record's page has its own (`scripts/og-images.mjs`).
- */
-const SOCIAL_IMAGE = '/og-card.png'
 
 /** What a route knows about itself when the head is written. */
 interface PageDescription {
@@ -36,6 +31,11 @@ interface PageDescription {
   kind: PageKind
   locale: Locale
   pathname: string
+  /**
+   * The series the page belongs to, whose card it shows when it has none of
+   * its own; none on the hub's pages, which show the hub's.
+   */
+  series?: string
   /** The pages above this one, outermost first. Empty for an index. */
   trail?: Crumb[]
 }
@@ -72,7 +72,9 @@ function describePage(page: PageDescription): HeadTags {
       ...describeSocial({
         description: page.head.description,
         imageAlt: image?.alt ?? translate(dictionary, 'seo.imageAlt'),
-        imageUrl: absoluteUrl(image?.card ?? SOCIAL_IMAGE),
+        imageUrl: absoluteUrl(
+          image?.card ?? siteImage(page.locale, page.series),
+        ),
         locale: page.locale,
         siteName,
         title: page.head.title,
@@ -110,6 +112,8 @@ export interface NamedPage<S extends SeriesSlug = never> {
   kind: PageKind
   locale: Locale
   pathname: string
+  /** The series' slug, on a page of a series. */
+  series?: string
   titleKey: TranslationKey<S>
 }
 
@@ -124,6 +128,7 @@ export function describeNamedPage<S extends SeriesSlug = never>(
     kind: page.kind,
     locale: page.locale,
     pathname: page.pathname,
+    ...(page.series !== undefined && { series: page.series }),
   })
 }
 
@@ -152,6 +157,7 @@ export function seriesPageHead(
         kind: 'index',
         locale: params.locale,
         pathname: match.pathname,
+        series: match.context.series.slug,
         titleKey: `${page}.pageTitle`,
       })
     : {}
@@ -165,7 +171,9 @@ export interface RecordPage {
   locale: Locale
   pathname: string
   /** The index above it, which is the path and the trail's one crumb. */
-  section: 'abilities' | 'characters' | 'fruits' | 'places'
+  section: 'abilities' | 'arcs' | 'characters' | 'fruits' | 'places'
+  /** The series' slug, whose card a covered record's page shows. */
+  series: string
 }
 
 /**
@@ -182,6 +190,7 @@ function describeRecordPage(page: RecordPage): HeadTags {
     kind: 'record',
     locale: page.locale,
     pathname: page.pathname,
+    series: page.series,
     trail: [
       {
         name: t(`${page.section}.title`),
@@ -196,7 +205,10 @@ function describeRecordPage(page: RecordPage): HeadTags {
 /** What a record route's `head` option is handed, as far as it reads it. */
 export interface RecordHeadContext {
   loaderData?: { head: DocumentHead }
-  match: { context: { copy: SeriesCopy }; pathname: string }
+  match: {
+    context: { copy: SeriesCopy; series: Pick<Series, 'slug'> }
+    pathname: string
+  }
   params: { locale: string }
 }
 
@@ -221,5 +233,6 @@ export function recordHead(
         locale: params.locale,
         pathname: match.pathname,
         section,
+        series: match.context.series.slug,
       })
 }

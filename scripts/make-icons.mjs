@@ -1,14 +1,13 @@
 // Renders public/icon.svg into the hub's bitmap icons, each open series' hub
-// emblem (src/components/seriesEmblems.ts) into that series' own icons, the
-// web app manifests the head links point at (#1517), and scripts/og-card.svg
-// into the social card the Open Graph tags point at. Run by hand after
-// editing either SVG, an emblem, a theme or a series' name:
+// emblem (src/components/seriesEmblems.ts) into that series' own icons, and
+// the web app manifests the head links point at (#1517). Run by hand after
+// editing the SVG, an emblem, a theme or a series' name:
 // `node scripts/make-icons.mjs`; `make-icons.test.mjs` fails until then on
 // the manifests and on each series' tab SVG, the text its bitmaps are drawn
 // from. Needs
 // `rsvg-convert` (librsvg) on PATH; the outputs are committed, so the build
-// never depends on it. A record's own card and square icon are drawn by
-// scripts/og-images.mjs instead.
+// never depends on it. The social cards, the site's and each record's, are
+// drawn by scripts/og-images.mjs instead.
 import { Buffer } from 'node:buffer'
 import { execFileSync } from 'node:child_process'
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -22,17 +21,13 @@ import { isMain } from './is-main.mjs'
 const root = path.join(import.meta.dirname, '..')
 const svg = path.join(root, 'public', 'icon.svg')
 const icons = path.join(root, 'public', 'icons')
-const card = path.join(root, 'scripts', 'og-card.svg')
 
-// The icons are square, the card is not, so the two edges are separate
-// arguments: rsvg-convert stretches to the box it is given rather than
-// letterboxing into it.
-function render(source, width, height = width) {
+function render(source, size) {
   return execFileSync('rsvg-convert', [
     '-w',
-    String(width),
+    String(size),
     '-h',
-    String(height),
+    String(size),
     source,
   ])
 }
@@ -44,7 +39,6 @@ function render(source, width, height = width) {
  * @returns {string} Its path.
  */
 function iconFile(name) {
-  // fallow-ignore-next-line security-sink -- the name is built from the repository's own series list and literals, never outside input
   return path.join(icons, name)
 }
 
@@ -377,17 +371,8 @@ async function main() {
     writeFileSync(iconFile(file), manifestText(manifest))
   }
 
-  // The size every platform crops its link preview from: 1.91:1, and large
-  // enough that Twitter and Slack take the wide card rather than the small one.
-  const CARD_WIDTH = 1200
-  const CARD_HEIGHT = 630
-  writeFileSync(
-    path.join(root, 'public', 'og-card.png'),
-    render(card, CARD_WIDTH, CARD_HEIGHT),
-  )
-
   process.stdout.write(
-    'wrote public/favicon.ico, public/apple-touch-icon.png, public/icons/ and public/og-card.png\n',
+    'wrote public/favicon.ico, public/apple-touch-icon.png and public/icons/\n',
   )
 }
 

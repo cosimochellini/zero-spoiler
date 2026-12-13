@@ -54,7 +54,7 @@ export const itDictionary: Dictionary = {
   'hub.tour.nen': 'Abilità Nen',
   'hub.tour.bondsOf': 'Relazioni di {name}',
   'seo.imageAlt':
-    'La card di Zero Spoiler: il logo sopra una rotta che sparisce nella nebbia.',
+    'La card di Zero Spoiler: un segnalibro, e le voci che lo seguono nella nebbia.',
 
   'nav.skip': 'Vai al contenuto',
   'nav.characters': 'Personaggi',
@@ -388,6 +388,21 @@ export const itDictionary: Dictionary = {
   'place.notFoundTitle': 'Luogo non trovato',
   'place.notFoundBody':
     'A questo indirizzo non c’è nessun luogo. Li trovi tutti nella pagina Luoghi.',
+
+  'arcs.here': 'Sei qui',
+
+  'arc.opensAt.episode': 'Comincia nell’episodio {threshold}',
+  'arc.opensAt.season': 'Comincia in {threshold}',
+  'arc.opensAt.chapter': 'Comincia nel capitolo {threshold}',
+  'arc.opensAt.book': 'Comincia nel libro {book}, capitolo {chapter}',
+  'arc.debuts': 'Prime apparizioni',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
+  'arc.span.episode': 'Episodi',
+  'arc.span.season': 'Episodi',
+  'arc.span.chapter': 'Capitoli',
+  'arc.spanFrom.episode': 'Dall’episodio',
+  'arc.spanFrom.season': 'Da',
+  'arc.spanFrom.chapter': 'Dal capitolo',
 
   'form.village': 'Villaggio',
   'form.town': 'Cittadina',

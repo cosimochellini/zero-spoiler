@@ -1,3 +1,4 @@
+import { arcTableOf } from '~/data/arcs'
 import { type ReaderArchive, withFeatures } from '~/data/features'
 import { revealAt } from '~/data/reveal'
 import { archiveOf, OPEN_SERIES } from '~/data/series'
@@ -121,6 +122,16 @@ function suffixes(archive: ReaderArchive, regions: string[]): Suffix[] {
     ...(hasPage(series, 'ranks') ? [{ path: '/ranks' }] : []),
     ...(hasPage(series, 'abilities') ?
       pathsFor('/abilities', abilities, slug)
+    : []),
+    // The arcs with a page (`arcTableOf`, #1997), with no picture yet
+    // (#2038).
+    ...(hasPage(series, 'arcs') ?
+      [
+        { path: '/arcs' },
+        ...arcTableOf(archive).arcs.map(({ arc }) => ({
+          path: `/arcs/${arc.id}`,
+        })),
+      ]
     : []),
   ]
 }

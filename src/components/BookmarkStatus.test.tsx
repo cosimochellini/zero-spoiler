@@ -22,6 +22,9 @@ import { BookmarkStatus } from './BookmarkStatus'
 import { EpisodeMark } from './EpisodeMark'
 import { TrialStrip } from './TrialStrip'
 
+/** Holds "Episode" and its number on one line in the saved sentence. */
+const NO_BREAK_SPACE = '\u{A0}'
+
 /** How many entries the fixture's listing has open at an episode. */
 const OPEN = new Map<null | number, number>([
   [20, 36],
@@ -314,7 +317,7 @@ describe('BookmarkStatus', () => {
 
     // The point is held together by a no-break space.
     expect(said).toStrictEqual([
-      'Bookmark moved: Episode\u{A0}45. 15 more entries are open.',
+      `Bookmark moved: Episode${NO_BREAK_SPACE}45. 15 more entries are open.`,
     ])
   })
 

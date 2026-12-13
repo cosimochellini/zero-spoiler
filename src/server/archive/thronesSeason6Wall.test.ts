@@ -498,12 +498,12 @@ describe('the steps one medium alone tells', () => {
       // never sees the state it ends.
       const unit = other(source)
 
-      for (const view of [
-        reader(unit, countOf(step, unit)),
-        otherAtTheEnd(source),
-      ]) {
-        expect(archive.latestOf(view, character(id), 'status')).not.toBe(before)
-      }
+      const own = reader(unit, countOf(step, unit))
+
+      expect(archive.latestOf(own, character(id), 'status')).not.toBe(before)
+      expect(
+        archive.latestOf(otherAtTheEnd(source), character(id), 'status'),
+      ).not.toBe(before)
     },
   )
 

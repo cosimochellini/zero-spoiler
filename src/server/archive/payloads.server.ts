@@ -6,6 +6,7 @@ import { copyOf } from '~/server/copy.server'
 import { legalOf } from '~/server/sources.server'
 
 import { abilityPage, abilitySheet } from './abilities.server'
+import { arcIndex, arcPage, peekArc } from './arcs.server'
 import { chronicleRestOf } from './chronicle.server'
 import { creditsPage } from './credits.server'
 import {
@@ -282,6 +283,28 @@ export const ENDPOINTS = {
     reads: 'list',
     keys: regionWords,
     page: ({ id }, r) => regionPage(id, r),
+  }),
+  // The arcs' index and an arc's own page (#1997), drawn as the other lists
+  // and record pages are: with no bookmark, at the demo's end and at the
+  // arc's own first appearance. Every arc of the archive is asked for, a
+  // saga's heading (Game of Thrones' seasons) and an arc with no page of its
+  // own included, as the not-found page they answer.
+  loadArcs: archivePage({
+    input: 'located',
+    reads: 'page',
+    page: (_, r) => arcIndex(r),
+  }),
+  loadArc: archivePage({
+    input: 'addressed',
+    reads: 'page',
+    keys: (archive) => archive.arcs.map(({ id }) => id),
+    page: ({ id }, r) => arcPage(id, r) ?? null,
+  }),
+  liftArc: archivePage({
+    input: 'handled',
+    reads: 'cookie',
+    keys: handles,
+    page: ({ handle }, r) => peekArc(handle, r) ?? null,
   }),
 }
 

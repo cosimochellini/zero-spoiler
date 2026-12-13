@@ -72,12 +72,12 @@ describe('Game of Thrones relationship coverage', () => {
   it.each([...Object.keys(coverage.omitted), ...Object.keys(coverage.pending)])(
     'shows no relationships for %s',
     (id) => {
-      for (const bookmark of [
-        ep(archive.series.episodeCeiling),
-        ch(archive.series.chapterCeiling),
-      ]) {
-        expect(projected(id, bookmark, 'en')).toStrictEqual([])
-      }
+      expect(
+        projected(id, ep(archive.series.episodeCeiling), 'en'),
+      ).toStrictEqual([])
+      expect(
+        projected(id, ch(archive.series.chapterCeiling), 'en'),
+      ).toStrictEqual([])
     },
   )
 })
@@ -1127,9 +1127,8 @@ describe.each(LOCALES)(
       ])
       expect(types(ch(12))).toContain(bride)
 
-      for (const episode of [6, archive.series.episodeCeiling]) {
-        expect(types(ep(episode))).not.toContain(bride)
-      }
+      expect(types(ep(6))).not.toContain(bride)
+      expect(types(ep(archive.series.episodeCeiling))).not.toContain(bride)
     })
 
     it('keeps Varys a show-only link', () => {
@@ -1138,11 +1137,12 @@ describe.each(LOCALES)(
       expect(people('illyrio-mopatis', ep(4))).not.toContain('varys')
       expect(people('illyrio-mopatis', ep(5))).toContain('varys')
 
-      for (const id of ['jorah-mormont', 'illyrio-mopatis']) {
-        expect(people(id, ch(archive.series.chapterCeiling))).not.toContain(
-          'varys',
-        )
-      }
+      expect(
+        people('jorah-mormont', ch(archive.series.chapterCeiling)),
+      ).not.toContain('varys')
+      expect(
+        people('illyrio-mopatis', ch(archive.series.chapterCeiling)),
+      ).not.toContain('varys')
     })
 
     it('hands the whip on Viserys to Rakharo in the show and Jhogo in the books', () => {
@@ -2198,9 +2198,12 @@ describe.each(LOCALES)(
     })
 
     it('keeps the books’ King’s Landing cast off show pages and the show’s off book pages', () => {
-      for (const id of ['jacelyn-bywater', 'osmund-kettleblack']) {
-        expect(people('tyrion-lannister', ep(20))).not.toContain(id)
-      }
+      expect(people('tyrion-lannister', ep(20))).not.toContain(
+        'jacelyn-bywater',
+      )
+      expect(people('tyrion-lannister', ep(20))).not.toContain(
+        'osmund-kettleblack',
+      )
 
       expect(people('cersei-lannister', ep(18))).toContain('ros')
       expect(people('cersei-lannister', ep(18))).not.toContain('alayaya')
@@ -2550,9 +2553,14 @@ describe.each(LOCALES)(
     })
 
     it('keeps Kraznys and Prendahl, named in the books alone, off show pages', () => {
-      for (const id of ['kraznys-mo-nakloz', 'prendahl-na-ghezn']) {
-        expect(projected(id, showCeiling, locale), id).toStrictEqual([])
-      }
+      expect(
+        projected('kraznys-mo-nakloz', showCeiling, locale),
+        'kraznys-mo-nakloz',
+      ).toStrictEqual([])
+      expect(
+        projected('prendahl-na-ghezn', showCeiling, locale),
+        'prendahl-na-ghezn',
+      ).toStrictEqual([])
 
       expect(projected('kraznys-mo-nakloz', ch(170), locale)).toStrictEqual([])
       expect(people('kraznys-mo-nakloz', ch(171))).toContain('drogon')
@@ -2641,11 +2649,14 @@ describe.each(LOCALES)(
     })
 
     it('opens the books’ voyage to Astapor at chapter 152', () => {
-      for (const owner of ['jorah-mormont', 'arstan-whitebeard']) {
-        expect(said(owner, 'daenerys-targaryen', ch(152)), owner).not.toBe(
-          said(owner, 'daenerys-targaryen', ch(151)),
-        )
-      }
+      expect(
+        said('jorah-mormont', 'daenerys-targaryen', ch(152)),
+        'jorah-mormont',
+      ).not.toBe(said('jorah-mormont', 'daenerys-targaryen', ch(151)))
+      expect(
+        said('arstan-whitebeard', 'daenerys-targaryen', ch(152)),
+        'arstan-whitebeard',
+      ).not.toBe(said('arstan-whitebeard', 'daenerys-targaryen', ch(151)))
 
       expect(people('daenerys-targaryen', ch(151))).not.toContain(
         'illyrio-mopatis',
@@ -2862,11 +2873,8 @@ describe.each(LOCALES)(
       expect(people('sansa-stark', ch(171))).not.toContain('garlan-tyrell')
       expect(people('sansa-stark', ch(172))).toContain('garlan-tyrell')
 
-      for (const episode of [28, 30]) {
-        expect(people('sansa-stark', ep(episode))).not.toContain(
-          'garlan-tyrell',
-        )
-      }
+      expect(people('sansa-stark', ep(28))).not.toContain('garlan-tyrell')
+      expect(people('sansa-stark', ep(30))).not.toContain('garlan-tyrell')
     })
 
     it.each([
@@ -3282,9 +3290,14 @@ describe.each(LOCALES)(
     })
 
     it('keeps Talisa and Martyn off book pages, and Lothar and Walder Rivers off show pages', () => {
-      for (const id of ['talisa-maegyr', 'martyn-lannister']) {
-        expect(projected(id, bookCeiling, locale), id).toStrictEqual([])
-      }
+      expect(
+        projected('talisa-maegyr', bookCeiling, locale),
+        'talisa-maegyr',
+      ).toStrictEqual([])
+      expect(
+        projected('martyn-lannister', bookCeiling, locale),
+        'martyn-lannister',
+      ).toStrictEqual([])
       for (const id of ['lothar-frey', 'walder-rivers']) {
         expect(projected(id, ep(30), locale), id).toStrictEqual([])
         expect(projected(id, ch(178), locale), id).toStrictEqual([])
@@ -6323,9 +6336,12 @@ describe.each(LOCALES)(
     )
 
     it('drops Tywin from Ellaria’s and Gregor’s show pages before his death at 40', () => {
-      for (const owner of ['ellaria-sand', 'gregor-clegane']) {
-        expect(people(owner, ep(40)), owner).not.toContain('tywin-lannister')
-      }
+      expect(people('ellaria-sand', ep(40)), 'ellaria-sand').not.toContain(
+        'tywin-lannister',
+      )
+      expect(people('gregor-clegane', ep(40)), 'gregor-clegane').not.toContain(
+        'tywin-lannister',
+      )
 
       expect(people('ellaria-sand', ep(37))).toContain('tywin-lannister')
     })
@@ -8539,11 +8555,8 @@ describe.each(LOCALES)(
       expect(people('bran-stark', ch(199))).not.toContain('coldhands')
       expect(people('bran-stark', ch(200))).toContain('coldhands')
 
-      for (const chapter of [200, 225]) {
-        expect(people('bran-stark', ch(chapter))).not.toContain(
-          'three-eyed-crow',
-        )
-      }
+      expect(people('bran-stark', ch(200))).not.toContain('three-eyed-crow')
+      expect(people('bran-stark', ch(225))).not.toContain('three-eyed-crow')
 
       expect(projected('three-eyed-crow', ep(39), locale)).toStrictEqual([])
       expect(people('three-eyed-crow', ep(40))).toContain('bran-stark')
@@ -11668,11 +11681,12 @@ describe.each(LOCALES)(
       (person) => {
         const books = wordsOf(['high-sparrow', person], ch(262), locale)
 
-        for (const episode of [44, 46]) {
-          expect(
-            wordsOf(['high-sparrow', person], ep(episode), locale)?.summary,
-          ).not.toBe(books?.summary)
-        }
+        expect(
+          wordsOf(['high-sparrow', person], ep(44), locale)?.summary,
+        ).not.toBe(books?.summary)
+        expect(
+          wordsOf(['high-sparrow', person], ep(46), locale)?.summary,
+        ).not.toBe(books?.summary)
       },
     )
 
@@ -15092,11 +15106,12 @@ describe.each(LOCALES)(
       expect(projected('brusco', ch(259), locale)).toStrictEqual([])
       expect(projected('brusco', ep(48), locale)).toStrictEqual([])
 
-      for (const owner of ['waif', 'ternesio-terys']) {
-        expect(
-          projected(owner, ep(archive.series.episodeCeiling), locale),
-        ).toStrictEqual([])
-      }
+      expect(
+        projected('waif', ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual([])
+      expect(
+        projected('ternesio-terys', ep(archive.series.episodeCeiling), locale),
+      ).toStrictEqual([])
     })
 
     it('blinds Arya at 50 in the show and 260 in the books, and keeps her blind at 271', () => {
@@ -15118,9 +15133,8 @@ describe.each(LOCALES)(
           blindWords[locale],
         )
 
-        for (const chapter of [260, 271]) {
-          expect(said(owner, person, ch(chapter))).toMatch(blindWords[locale])
-        }
+        expect(said(owner, person, ch(260))).toMatch(blindWords[locale])
+        expect(said(owner, person, ch(271))).toMatch(blindWords[locale])
       }
     })
 
@@ -16568,14 +16582,14 @@ describe.each(LOCALES)(
     })
 
     it('keeps the cards Barristan and Hizdahr die with', () => {
-      for (const [owner, at] of [
-        ['barristan-selmy', 44],
-        ['hizdahr-zo-loraq', 49],
-      ] as const) {
-        expect(
-          projected(owner, ep(archive.series.episodeCeiling), locale),
-        ).toStrictEqual(projected(owner, ep(at), locale))
-      }
+      const end = ep(archive.series.episodeCeiling)
+
+      expect(projected('barristan-selmy', end, locale)).toStrictEqual(
+        projected('barristan-selmy', ep(44), locale),
+      )
+      expect(projected('hizdahr-zo-loraq', end, locale)).toStrictEqual(
+        projected('hizdahr-zo-loraq', ep(49), locale),
+      )
     })
 
     it('leaves Grey Worm wounded, not dead, from 44', () => {

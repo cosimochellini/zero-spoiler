@@ -483,9 +483,12 @@ describe('the status steps one medium alone tells', () => {
       const other: Unit = source === 'episode' ? 'chapter' : 'episode'
       const count = other === 'chapter' ? chapter : episode
 
-      for (const view of [reader(other, count), otherAtTheEnd(source)]) {
-        expect(archive.latestOf(view, character(id), 'status')).not.toBe(value)
-      }
+      expect(
+        archive.latestOf(reader(other, count), character(id), 'status'),
+      ).not.toBe(value)
+      expect(
+        archive.latestOf(otherAtTheEnd(source), character(id), 'status'),
+      ).not.toBe(value)
     },
   )
 })

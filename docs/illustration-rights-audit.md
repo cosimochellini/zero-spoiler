@@ -122,7 +122,10 @@ captions when retaining before/after evidence.
 
 `public/icon.svg` and its raster icon variants show a compass/star on a dark
 rounded tile. `scripts/og-card.svg` / `public/og-card.png` combine the compass
-with a fading route and plain “Zero Spoiler” typography.
+with a fading route and plain “Zero Spoiler” typography. Since 2026-12-13 (not
+re-audited), both are gone: the cards a page without its own unfurls are
+`public/og/site/`, the hub's and each series' hub emblem with a bookmark ribbon
+and generic placeholder tiles, drawn by `scripts/og-pictures.mjs`.
 `docs/media/hero-banner.svg` combines plain typography, a generic sailboat, a
 route and stars. Since #1259 (2026-11-16, not re-audited), the hero draws Luffy,
 Gon and Eddard from the project's own first drawings, `docs/media/` holds six

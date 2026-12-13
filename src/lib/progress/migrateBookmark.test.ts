@@ -50,11 +50,12 @@ describe('legacy One Piece bookmark migration', () => {
   })
 
   it('preserves seasons and chapters and keeps trials session-only', () => {
-    for (const value of ['s2e3', 'c1044']) {
-      expect(migrateBookmark(request(`opzs_ep=${value}`))[0]).toBe(
-        `zs_one-piece=${value}; Path=/; SameSite=Lax; Max-Age=31536000`,
-      )
-    }
+    expect(migrateBookmark(request(`opzs_ep=s2e3`))[0]).toBe(
+      `zs_one-piece=s2e3; Path=/; SameSite=Lax; Max-Age=31536000`,
+    )
+    expect(migrateBookmark(request(`opzs_ep=c1044`))[0]).toBe(
+      `zs_one-piece=c1044; Path=/; SameSite=Lax; Max-Age=31536000`,
+    )
 
     expect(migrateBookmark(request('opzs_try=c40'))).toStrictEqual([
       'zs_one-piece_try=c40; Path=/; SameSite=Lax',

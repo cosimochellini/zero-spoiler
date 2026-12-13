@@ -94,26 +94,30 @@ describe.each(LOCALES)('Dressrosa story revelations in %s', (locale) => {
   })
 
   it('keeps Bartolomeo’s later confrontation out of his Dressrosa selection', () => {
-    for (const bookmark of [ep(1155), ch(1125)]) {
-      expect(
-        projected('bartolomeo', bookmark, locale).map(
-          ({ person }) => person.id,
-        ),
-      ).not.toContain('shanks')
-    }
-    for (const bookmark of [ep(1156), ch(1126)]) {
-      expect(
-        projected('bartolomeo', bookmark, locale).map(
-          ({ person }) => person.id,
-        ),
-      ).toStrictEqual([
-        'monkey-d-luffy',
-        'shanks',
-        'gambia',
-        'bellamy',
-        'cavendish',
-      ])
-    }
+    expect(
+      projected('bartolomeo', ep(1155), locale).map(({ person }) => person.id),
+    ).not.toContain('shanks')
+    expect(
+      projected('bartolomeo', ch(1125), locale).map(({ person }) => person.id),
+    ).not.toContain('shanks')
+    expect(
+      projected('bartolomeo', ep(1156), locale).map(({ person }) => person.id),
+    ).toStrictEqual([
+      'monkey-d-luffy',
+      'shanks',
+      'gambia',
+      'bellamy',
+      'cavendish',
+    ])
+    expect(
+      projected('bartolomeo', ch(1126), locale).map(({ person }) => person.id),
+    ).toStrictEqual([
+      'monkey-d-luffy',
+      'shanks',
+      'gambia',
+      'bellamy',
+      'cavendish',
+    ])
   })
 
   it('reveals Kanjuro’s betrayal only at the reached turning point', () => {

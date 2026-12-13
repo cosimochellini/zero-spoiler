@@ -49,6 +49,12 @@ export interface BookmarkSeries {
 /** Public identity and the units and pages a series supports. */
 export interface Series extends BookmarkSeries {
   features: {
+    /**
+     * Whether it gives each arc a page and lists them (#1997): the
+     * `/arcs` index and `/arcs/{id}`. Off for every series until its
+     * opening (#2000, #2001, #2002).
+     */
+    arcPages: boolean
     bounty: boolean
     factions: boolean
     filler: boolean
@@ -133,6 +139,7 @@ export const ONE_PIECE_SERIES: Series = {
   units: ['episode', 'season', 'chapter'],
   kinds: ['arc', 'character', 'fruit', 'place', 'ship'],
   features: {
+    arcPages: false,
     bounty: true,
     factions: true,
     filler: true,
@@ -191,6 +198,7 @@ export const HUNTER_X_HUNTER_SERIES: Series = {
   units: ['episode', 'season', 'chapter'],
   kinds: ['ability', 'arc', 'character', 'place'],
   features: {
+    arcPages: false,
     bounty: false,
     factions: false,
     filler: false,
@@ -247,6 +255,7 @@ export const GAME_OF_THRONES_SERIES: Series = {
   units: ['episode', 'season', 'chapter'],
   kinds: ['character', 'place'],
   features: {
+    arcPages: false,
     bounty: false,
     factions: false,
     filler: false,
@@ -259,12 +268,14 @@ export const GAME_OF_THRONES_SERIES: Series = {
 
 /** A page under `/{series}/{locale}/` that only some series have. */
 export type SeriesPage =
-  'abilities' | 'characters' | 'filler' | 'fruits' | 'places' | 'ranks'
+  'abilities' | 'arcs' | 'characters' | 'filler' | 'fruits' | 'places' | 'ranks'
 
 /** What decides each of those pages: a kind the series files, or a feature. */
 const PAGES: Record<SeriesPage, (series: Series) => boolean> = {
   // Hunter x Hunter's Nen abilities, once it files the kind (#924).
   abilities: (series) => series.kinds.includes('ability'),
+  // An arc's page and their index, once the series opens them (#1997).
+  arcs: (series) => series.features.arcPages,
   characters: (series) => series.kinds.includes('character'),
   places: (series) =>
     series.kinds.includes('place') || series.kinds.includes('ship'),

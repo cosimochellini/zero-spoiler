@@ -18,6 +18,27 @@ export const gameOfThronesEn = {
   'onboarding.arcs': 'Seasons',
   'characters.sectionFogged': 'Season under fog',
   'kind.arc': 'Season',
+  // The arcs' index and an arc's own page (#1997), in the series' words.
+  'arcs.title': 'Seasons',
+  'arcs.pageTitle': 'Seasons | {series} | Zero Spoiler',
+  'arcs.pageDescription':
+    'Game of Thrones seasons in order, each hidden until the episode where it starts.',
+  'arcs.count': '{count} seasons',
+  'arcs.countOne': '1 season',
+  'arc.foggedName': 'A season under fog',
+  'arc.foggedTitle': 'A season under fog | {series} | Zero Spoiler',
+  'arc.foggedDescription.episode':
+    'A {series} season that starts in episode {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.season':
+    'A {series} season that starts in {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.chapter':
+    'A {series} season that starts in chapter {threshold}. Set your bookmark to read this page.',
+  'arc.foggedDescription.book':
+    'A {series} season that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
+  'arc.back': 'All seasons',
+  'arc.notFoundTitle': 'Season not found',
+  'arc.notFoundBody':
+    'There is no season at this address. The seasons page lists all of them.',
   'debut.also': 'Also first seen in this season',
   'places.allSagas': 'All seasons',
   'places.arc': 'Season',

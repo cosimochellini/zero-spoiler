@@ -280,7 +280,6 @@ async function captureRows(browser, origin, rows, file) {
 export async function artShots(args) {
   const rows = await shotRows(args)
   // gate:archive reads this file after every build, so it cannot go stale.
-  // fallow-ignore-next-line security-sink -- ROOT is this script's repository; SERVER_MANIFEST is a literal
   if (!existsSync(path.join(ROOT, SERVER_MANIFEST))) {
     throw new Error('Built site missing. Run npm run build before art:shots.')
   }
@@ -340,10 +339,8 @@ async function saveShots(browser, server, rows, ids) {
   if (address === null || typeof address === 'string') {
     throw new Error('Preview did not bind a TCP port')
   }
-  // fallow-ignore-next-line security-sink -- a constant directory under this script's repository
   const directory = path.join(ROOT, '.gate', 'shots')
   mkdirSync(directory, { recursive: true })
-  // fallow-ignore-next-line security-sink -- shotRows rejects every id not in the archive before capture starts
   const file = path.join(directory, `${ids.join('+')}.png`)
   await captureRows(browser, `http://127.0.0.1:${address.port}`, rows, file)
   return file

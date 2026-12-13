@@ -551,10 +551,10 @@ describe('a map with no route', () => {
       expect(screen.getByText(one)).toBeInTheDocument()
       expect(screen.getAllByRole('img', { name: label })).toHaveLength(1)
 
-      const [across] = screen.getAllByRole('list', { name: title })
+      const [across = container] = screen.getAllByRole('list', { name: title })
 
       expect(
-        within(across ?? container)
+        within(across)
           .getAllByRole('link')
           .map((link) => link.getAttribute('aria-label')),
       ).toStrictEqual(links)

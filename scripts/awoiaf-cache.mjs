@@ -223,7 +223,6 @@ export function cachedChapterLinks(
       continue
     }
 
-    // fallow-ignore-next-line security-sink -- the cache folder and a page key, which holds only [\w.-] characters, so it cannot leave the folder
     const file = path.join(directory, `${pageKey(AWOIAF + page)}.md`)
     if (existsSync(file)) {
       read.chapters.set(chapter, chapterLinksOf(readFileSync(file, 'utf8')))

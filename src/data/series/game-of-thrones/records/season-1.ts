@@ -3494,6 +3494,79 @@ export const season1: ThronesSaga = {
             en: 'Struck blind in the temple in Braavos',
           },
         },
+        // Stage 6 (#1953). Her sight comes back after her training blind:
+        // "Oathbreaker" (episode 53), where Jaqen gives her water from the
+        // temple's well, and The Blind Girl (chapter 317), where she sees a
+        // candle flame at the end of the chapter (A Wiki of Ice and Fire,
+        // Chapter 45, Kindly man and Waif; Game of Thrones Wiki,
+        // "Oathbreaker", which adapts it).
+        {
+          episode: 53,
+          chapter: 317,
+          value: {
+            it: 'In addestramento nel tempio di Braavos, con la vista restituita',
+            en: 'Training in the temple in Braavos, her sight given back',
+          },
+        },
+        // The books alone: after her first killing, the poisoned coin for
+        // the old man, the kindly man gives her an acolyte's robe, in The
+        // Ugly Little Girl (chapter 336; A Wiki of Ice and Fire, Chapter 64,
+        // Kindly man and Waif). "The Dance of Dragons" (episode 49), which
+        // adapts the chapter for the old man, only orders it.
+        {
+          episode: 49,
+          chapter: 336,
+          source: 'chapter',
+          value: {
+            it: 'Accolita del tempio di Braavos',
+            en: 'Acolyte of the temple in Braavos',
+          },
+        },
+        // The show alone, ordered at chapter 344: the episode pages list no
+        // Dance chapter for these scenes (Game of Thrones Wiki, Arya Stark
+        // and each episode). Jaqen gives her the actress to kill in "The
+        // Door" (55); she spares Lady Crane and leaves the temple with Needle
+        // in "Blood of My Blood" (56).
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Mandata dal tempio di Braavos a uccidere un’attrice',
+            en: 'Sent by the temple in Braavos to kill an actress',
+          },
+        },
+        {
+          episode: 56,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Fuggita dal tempio di Braavos dopo aver risparmiato l’attrice',
+            en: 'Gone from the temple in Braavos after sparing the actress',
+          },
+        },
+        // "No One" (58): she kills the waif, tells Jaqen who she is and says
+        // she is going home. "The Winds of Winter" (60): at the Twins she
+        // takes revenge on Lord Walder Frey for her mother and brother,
+        // ordered at 344 with his death, which an earlier stage filed there.
+        {
+          episode: 58,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Di nuovo Arya Stark, diretta a casa',
+            en: 'Arya Stark once more, bound for home',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Tornata a Westeros per vendicare la sua famiglia',
+            en: 'Back in Westeros, avenging her family',
+          },
+        },
       ],
       log: {
         it: 'Accoglie il re nel cortile di Grande Inverno con il resto della famiglia. Come i suoi fratelli, tiene uno dei cuccioli di meta-lupo.',

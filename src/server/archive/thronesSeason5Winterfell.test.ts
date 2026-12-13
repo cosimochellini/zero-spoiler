@@ -529,9 +529,14 @@ describe('the steps one medium alone tells', () => {
       for (const locale of LOCALES) {
         const text = locale === 'en' ? en : italian
 
-        for (const count of [countIn(step, other), endOf(other)]) {
-          expect(shows({ id, unit: other, count, locale }, text)).toBe(false)
-        }
+        const atStep = countIn(step, other)
+
+        expect(shows({ id, unit: other, count: atStep, locale }, text)).toBe(
+          false,
+        )
+        expect(
+          shows({ id, unit: other, count: endOf(other), locale }, text),
+        ).toBe(false)
       }
     },
   )
@@ -541,11 +546,11 @@ describe('the steps one medium alone tells', () => {
     ({ id, value, source = 'episode', ...step }) => {
       const other = otherOf(source)
 
-      for (const count of [countIn(step, other), endOf(other)]) {
-        expect(
-          archive.latestOf(reader(other, count), character(id), 'status'),
-        ).not.toBe(value)
-      }
+      const atStep = reader(other, countIn(step, other))
+      const atEnd = reader(other, endOf(other))
+
+      expect(archive.latestOf(atStep, character(id), 'status')).not.toBe(value)
+      expect(archive.latestOf(atEnd, character(id), 'status')).not.toBe(value)
     },
   )
 })

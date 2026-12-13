@@ -215,8 +215,8 @@ function landsOpenAt(unit: Unit, at: number): string[] {
 }
 
 /** The ids of the regions a page sends, in order. */
-function sentIds(regions: MapRegionView[] | undefined): string[] {
-  return (regions ?? []).map(({ id }) => id).toSorted(byText)
+function sentIds(regions: MapRegionView[] = []): string[] {
+  return regions.map(({ id }) => id).toSorted(byText)
 }
 
 const REGION_CASES = REGION_PINS.flatMap((pin) =>

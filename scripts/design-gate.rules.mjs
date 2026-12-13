@@ -286,7 +286,6 @@ function globToRegex(glob) {
       ?? escaped(token)
     )
   })
-  // fallow-ignore-next-line security-sink -- the glob comes from .impeccable/config.json, not from input, and every character but the wildcards is escaped
   return new RegExp(`^${pattern}$`, 'u') // eslint-disable-line security/detect-non-literal-regexp -- see above
 }
 

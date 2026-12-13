@@ -66,7 +66,7 @@ export const enDictionary = {
   'hub.tour.nen': 'Nen abilities',
   'hub.tour.bondsOf': 'Relationships of {name}',
   'seo.imageAlt':
-    'The Zero Spoiler card: the logo above a route that disappears into fog.',
+    'The Zero Spoiler card: a bookmark ribbon, with the entries after it under fog.',
 
   'nav.skip': 'Skip to content',
   'nav.characters': 'Characters',
@@ -386,6 +386,21 @@ export const enDictionary = {
   'place.notFoundTitle': 'Place not found',
   'place.notFoundBody':
     'There is no place at this address. The places page lists all of them.',
+
+  'arcs.here': 'You are here',
+
+  'arc.opensAt.episode': 'Starts in episode {threshold}',
+  'arc.opensAt.season': 'Starts in {threshold}',
+  'arc.opensAt.chapter': 'Starts in chapter {threshold}',
+  'arc.opensAt.book': 'Starts in book {book}, chapter {chapter}',
+  'arc.debuts': 'First appearances',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
+  'arc.span.episode': 'Episodes',
+  'arc.span.season': 'Episodes',
+  'arc.span.chapter': 'Chapters',
+  'arc.spanFrom.episode': 'From episode',
+  'arc.spanFrom.season': 'From',
+  'arc.spanFrom.chapter': 'From chapter',
 
   'form.village': 'Village',
   'form.town': 'Town',

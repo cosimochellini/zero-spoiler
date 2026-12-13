@@ -190,6 +190,11 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jon-snow',
     'melisandre',
     'alys-karstark',
+    // Braavos (#1953): the girl in training at the temple, the servant who
+    // trains her in the books, and the actress the show sends her to kill.
+    'arya-stark',
+    'waif',
+    'lady-crane',
     // Winterfell and the North (#1949): the sister who takes back her home,
     // the lord who holds it against her, the girl who rules Bear Island in
     // the show, and the widow who rules Barrowton in the books.

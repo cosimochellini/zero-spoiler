@@ -16,6 +16,27 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'onboarding.arcs': 'Stagioni',
   'characters.sectionFogged': 'Stagione nella nebbia',
   'kind.arc': 'Stagione',
+  // The arcs' index and an arc's own page (#1997), in the series' words.
+  'arcs.title': 'Stagioni',
+  'arcs.pageTitle': 'Stagioni | {series} | Zero Spoiler',
+  'arcs.pageDescription':
+    'Le stagioni del Trono di Spade in ordine, ognuna nascosta fino all’episodio in cui comincia.',
+  'arcs.count': '{count} stagioni',
+  'arcs.countOne': '1 stagione',
+  'arc.foggedName': 'Una stagione nella nebbia',
+  'arc.foggedTitle': 'Una stagione nella nebbia | {series} | Zero Spoiler',
+  'arc.foggedDescription.episode':
+    'Una stagione di {series} che comincia nell’episodio {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.season':
+    'Una stagione di {series} che comincia in {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.chapter':
+    'Una stagione di {series} che comincia nel capitolo {threshold}. Imposta il segnalibro per leggere la pagina.',
+  'arc.foggedDescription.book':
+    'Una stagione di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
+  'arc.back': 'Tutte le stagioni',
+  'arc.notFoundTitle': 'Stagione non trovata',
+  'arc.notFoundBody':
+    'A questo indirizzo non c’è nessuna stagione. Le trovi tutte nella pagina Stagioni.',
   'debut.also': 'Altre prime apparizioni di questa stagione',
   'places.allSagas': 'Tutte le stagioni',
   'places.arc': 'Stagione',

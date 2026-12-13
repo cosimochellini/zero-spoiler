@@ -759,7 +759,7 @@ describe('every record drawn again later in the story', () => {
 
     for (const unit of ['episode', 'chapter'] as const) {
       const stages = (REDRAWINGS[id] ?? []).filter(
-        ({ source }) => (source ?? unit) === unit,
+        ({ source = unit }) => source === unit,
       )
 
       for (const [index, stage] of stages.entries()) {

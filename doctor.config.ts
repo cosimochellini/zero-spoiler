@@ -37,6 +37,10 @@ const config = defineConfig({
   supplyChain: { enabled: false },
   noScore: true,
   share: false,
+  // The build (#2036). The security scan walks every directory, generated
+  // ones included, and reads React DOM's server renderer in the Worker bundle
+  // as our code.
+  ignore: { files: ['.cloudflare/**'] },
   warnings: true,
   // Matches what scripts/react-doctor-gate.mjs decides from the JSON report, so
   // a bare `npx react-doctor` agrees with the gate.

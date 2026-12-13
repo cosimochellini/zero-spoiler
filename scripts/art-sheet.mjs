@@ -118,8 +118,15 @@ function parseTokens(source) {
  * @returns {string} The text.
  */
 function stylesFile(file) {
-  // fallow-ignore-next-line security-sink -- a constant path under the repository
   return readFileSync(path.join(ROOT, 'src', 'styles', file), 'utf8')
+}
+
+/**
+ * The site's own colours, the hub's: the tokens file's neutrals and tints.
+ * @returns {Palette} The colours by token name.
+ */
+export function neutralPalette() {
+  return parseTokens(stylesFile('tokens.stylex.ts'))
 }
 
 /**
@@ -142,10 +149,7 @@ export function seriesPalette(series) {
   if (end === -1) {
     throw new Error(`src/styles/themes.ts does not close \`${marker}\``)
   }
-  return {
-    ...parseTokens(stylesFile('tokens.stylex.ts')),
-    ...parseTokens(themes.slice(start, end)),
-  }
+  return { ...neutralPalette(), ...parseTokens(themes.slice(start, end)) }
 }
 
 /**
@@ -276,7 +280,6 @@ export function readArgs(args) {
     options: {
       draft: { type: 'string' },
       kind: { type: 'string' },
-      // fallow-ignore-next-line security-sink -- a constant default under the repository
       out: { type: 'string', default: path.join(ROOT, '.gate', 'art') },
       saga: { type: 'string' },
       series: { type: 'string', default: 'one-piece' },
@@ -321,7 +324,6 @@ export function stagesOf(entity, art) {
  */
 async function idsOfSaga(series, saga) {
   const file = `data/series/${series}/art/${saga}.ts`
-  // fallow-ignore-next-line security-sink -- a local CLI: the series is a registered slug and the saga a name the person running it typed
   if (!existsSync(path.join(ROOT, 'src', file))) {
     throw new Error(
       `${series} has no saga art module ${saga}.ts: pass --kind instead`,
@@ -412,7 +414,6 @@ async function draftsOf(file, tint = 'ivory') {
   if (file === undefined) {
     return []
   }
-  // fallow-ignore-next-line security-sink -- a local CLI: the draft module is one the person running it chose to import
   const module = await import(pathToFileURL(path.resolve(file)).href)
   return Object.entries(module.default).map(([key, strokes]) => {
     const label = `draft: ${key}`
@@ -462,7 +463,6 @@ export function writeSheets({ name, cells }, palette, out) {
   return Array.from({ length: pages }, (_, page) => {
     const suffix = pages === 1 ? '' : `-${page + 1}`
     return writePage(
-      // fallow-ignore-next-line security-sink -- a local CLI: the output folder is the one the person running it named
       path.join(out, `${name}${suffix}`),
       sheetSvg(cells.slice(page * PAGE, (page + 1) * PAGE), palette),
       zoom,

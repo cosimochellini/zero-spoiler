@@ -89,8 +89,8 @@ ${report}
 The owner chose on 2026-10-28 to stay on Workers Free until this happens (#775). The fix is Workers Paid ($5/month):
 
 - Upgrade the account in the Cloudflare dashboard (owner).
-- Cap a request at 1000 ms in \`wrangler.jsonc\`: \`"limits": { "cpu_ms": 1000 }\` (owner, 2026-10-28).
-- Workers Logs then keeps logs for 7 days instead of 3: rewrite \`privacy.logs\` and \`privacy.updated\` in \`src/i18n/dictionaries/privacy.ts\`, the Workers Logs entry in \`docs/privacy-audit.md\` and the comment in \`wrangler.jsonc\`.
+- Cap a request at 1000 ms in \`cloudflare.config.ts\`: \`limits: { cpuMs: 1000 }\` under \`worker\` (owner, 2026-10-28).
+- Workers Logs then keeps logs for 7 days instead of 3: rewrite \`privacy.logs\` and \`privacy.updated\` in \`src/i18n/dictionaries/privacy.ts\`, the Workers Logs entry in \`docs/privacy-audit.md\` and the comment in \`cloudflare.config.ts\`.
 
 ## Why
 Every killed request is a page a reader did not get. Cloudflare enforces the limit when requests come in a burst: 19 were killed in one minute on 2026-10-24.
