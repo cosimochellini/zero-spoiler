@@ -66,7 +66,7 @@ export const enDictionary = {
   'hub.tour.nen': 'Nen abilities',
   'hub.tour.bondsOf': 'Relationships of {name}',
   'seo.imageAlt':
-    'The Zero Spoiler card: the logo above a route that disappears into fog.',
+    'The Zero Spoiler card: a bookmark ribbon, with the entries after it under fog.',
 
   'nav.skip': 'Skip to content',
   'nav.characters': 'Characters',

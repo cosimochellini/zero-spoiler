@@ -54,7 +54,7 @@ export const itDictionary: Dictionary = {
   'hub.tour.nen': 'Abilità Nen',
   'hub.tour.bondsOf': 'Relazioni di {name}',
   'seo.imageAlt':
-    'La card di Zero Spoiler: il logo sopra una rotta che sparisce nella nebbia.',
+    'La card di Zero Spoiler: un segnalibro, e le voci che lo seguono nella nebbia.',
 
   'nav.skip': 'Vai al contenuto',
   'nav.characters': 'Personaggi',
