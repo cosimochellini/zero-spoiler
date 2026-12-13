@@ -2,10 +2,11 @@ import { describe, expect, it } from 'vitest'
 
 import type { Entity, LocalizedText } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
-import { gateCases, opened, sidesOf, type Unit } from '~/test/gates'
+import { gateCases, opened, recordIn, sidesOf, type Unit } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { placePage } from './placePage.server'
+import { drawingOf } from './project.server'
 import { readerFor } from './reader.server'
 
 const { archive } = loadedSeries('game-of-thrones')
@@ -41,6 +42,15 @@ const STEPS: {
     it: 'Ex Re oltre la Barriera, sotto le sembianze del Lord delle Ossa',
     episode: 55,
     chapter: 303,
+    source: 'chapter',
+  },
+  // Jon VII: gone from Castle Black, as Jon recalls.
+  {
+    id: 'mance-rayder',
+    en: 'Former King-Beyond-the-Wall, gone south with six spearwives',
+    it: 'Ex Re oltre la Barriera, partito verso sud con sei mogli di lancia',
+    episode: 55,
+    chapter: 307,
     source: 'chapter',
   },
   // Jon XI: the terms at Castle Black.
@@ -105,6 +115,16 @@ function statusAt(id: string, bookmark: Bookmark): unknown {
   )
 }
 
+/** Hardhome's drawing a reader at this bookmark is sent. */
+function hardhomeStrokes(bookmark: Bookmark): string {
+  return JSON.stringify(
+    drawingOf(
+      recordIn(archive, HARDHOME.id),
+      readerFor(archive, bookmark, 'en'),
+    ).strokes,
+  )
+}
+
 describe.each(
   STEPS.flatMap((step) =>
     sidesOf(step, archive.series).map((side) => ({ ...step, ...side })),
@@ -157,7 +177,18 @@ describe('Hardhome in both media', () => {
     )
     const text = JSON.stringify(page)
 
-    expect(text).toContain('Thousands of wildlings have gathered here.')
+    expect(text).toContain('The free folk who flee the dead make for it.')
+    expect(text).not.toContain('Jon Snow')
     expect(text).not.toContain('army of the dead')
+  })
+
+  it('draws the overrun village for a viewer from 48, never for a reader', () => {
+    const atGate = { mode: 'chapter', chapter: 311 } as const
+    const lastChapter = otherCeiling('episode')
+    const viewer = { mode: 'episode', episode: 48 } as const
+
+    // The books never show it overrun: a reader keeps the first drawing.
+    expect(hardhomeStrokes(lastChapter)).toBe(hardhomeStrokes(atGate))
+    expect(hardhomeStrokes(viewer)).not.toBe(hardhomeStrokes(atGate))
   })
 })

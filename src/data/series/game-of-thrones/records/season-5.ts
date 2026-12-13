@@ -2134,8 +2134,8 @@ export const season5: ThronesSaga = {
       unanchored: true,
       name: { it: 'Aspra Dimora', en: 'Hardhome' },
       summary: {
-        it: 'Un luogo sulla costa oltre la Barriera, dove si raccolgono i bruti.',
-        en: 'A place on the coast beyond the Wall where the wildlings gather.',
+        it: 'Un insediamento dei bruti sulla costa oltre la Barriera.',
+        en: 'A wildling settlement on the coast beyond the Wall.',
       },
       visual: { art: 'hardhome', tint: 'ice' },
     },
@@ -2449,16 +2449,21 @@ export const SEASON_5_PLACES: Record<
   'hardhome': {
     form: 'town',
     region: 'beyond-the-wall',
+    // #1984: the landmark is what the first drawing shows, which both media
+    // support: huts on the shore under high ground.
     landmark: {
-      it: 'Capanne dietro una palizzata di tronchi, su una spiaggia di sassi',
-      en: 'Huts behind a log palisade on a stony beach',
+      it: 'Capanne su una spiaggia di sassi, sotto un promontorio',
+      en: 'Huts on a stony beach below a headland',
     },
     // #1984: shared since the books' side opens at 311, so the log holds
-    // what both media tell there. The show's landing and the army of the
-    // dead (episode 48) are told in Jon's story of that episode.
+    // only what both media tell at their gates: where it lies, and that the
+    // free folk fleeing the dead make for it. Jon's plans for them, the
+    // show's landing and the army of the dead (48) and Cotter Pyke's letter
+    // (330) are later or one medium's, told in the stories and in the show's
+    // drawing stage.
     log: {
-      it: 'Qui si sono radunati migliaia di bruti. Jon Snow vuole portarli a sud della Barriera prima che li raggiungano i morti.',
-      en: 'Thousands of wildlings have gathered here. Jon Snow means to bring them south of the Wall before the dead reach them.',
+      it: 'Si trova sulla costa, molto oltre la Barriera. I bruti in fuga dai morti cercano di raggiungerlo.',
+      en: 'It lies on the coast, far beyond the Wall. The free folk who flee the dead make for it.',
     },
     filedHere: [],
   },

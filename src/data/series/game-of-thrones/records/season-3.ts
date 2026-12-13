@@ -802,6 +802,20 @@ export const season3: ThronesSaga = {
             en: 'Former King-Beyond-the-Wall, disguised as the Lord of Bones',
           },
         },
+        // #1984, the books' alone: by Jon VII (site chapter 307) he has left
+        // Castle Black with six spearwives to find the girl Melisandre saw,
+        // as Jon recalls (A Wiki of Ice and Fire, Chapter 35). The text says
+        // only that he has gone south. 55, at the same point of the stage,
+        // only orders it.
+        {
+          episode: 55,
+          chapter: 307,
+          source: 'chapter',
+          value: {
+            it: 'Ex Re oltre la Barriera, partito verso sud con sei mogli di lancia',
+            en: 'Former King-Beyond-the-Wall, gone south with six spearwives',
+          },
+        },
       ],
       log: {
         it: 'Jon Snow viene portato nella sua tenda e all’inizio scambia un altro uomo per il re. Mance sa che Jon ha ucciso Qhorin il Monco, e gli chiede perché vuole lasciare i Guardiani della notte.',
