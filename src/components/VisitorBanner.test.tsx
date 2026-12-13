@@ -59,6 +59,22 @@ describe('VisitorBanner', () => {
     expect(within(dialog).getByRole('radio', { name: 'Chapter' })).toBeChecked()
   })
 
+  it('says how far an arc page’s bands open past its first appearance (#2043)', () => {
+    renderWithProviders(
+      <VisitorBanner
+        slot={openSlot(record({ name: 'Enies Lobby', ...at(264) }))}
+        toDemo
+      />,
+      { path: '/one-piece/en/arcs/enies-lobby-arc' },
+    )
+
+    expect(
+      screen.getByText(
+        'You are seeing Enies Lobby as first seen (Episode 264). What first appears in it is open up to episode 336. The rest stays under fog.',
+      ),
+    ).toBeInTheDocument()
+  })
+
   it('says a list opens only the start of the story', () => {
     renderWithProviders(<VisitorBanner />, { path: '/one-piece/en/characters' })
 

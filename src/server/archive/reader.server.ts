@@ -7,6 +7,7 @@ import { archiveIn } from '~/data/source'
 import type { Entity, SeriesArchive } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import type { BookmarkSeries } from '~/lib/progress/series'
 import { type Gated, type Source, thresholdIn } from '~/lib/progress/spoiler'
 import type { CoveredRecord, PageUnit, Slot } from '~/lib/view/records'
 
@@ -346,14 +347,40 @@ export function pointOf(
   archive: SeriesArchive,
   id?: string,
 ): Gated | undefined {
-  const { series } = archive
-
   return id === undefined ?
-      {
-        revealedAtEpisode: series.demoLastEpisode,
-        revealedAtChapter: series.demoLastChapter,
-      }
+      demoPoint(archive.series)
     : recordOf(withFeatures(archive), id)
+}
+
+/** The end of a series' demo: its last episode and its last chapter. */
+function demoPoint(series: BookmarkSeries): Gated {
+  return {
+    revealedAtEpisode: series.demoLastEpisode,
+    revealedAtChapter: series.demoLastChapter,
+  }
+}
+
+/**
+ * Whether the demo has reached a record: both its last episode and its last
+ * chapter have, and both media tell it. A record of one source only is past
+ * every demo, as a reader with no bookmark has none.
+ */
+export function reachedByDemo(gated: Gated, series: BookmarkSeries): boolean {
+  return revealAt(demoPoint(series), series).sees(gated)
+}
+
+/**
+ * The record a record's own lists (an arc page's bands, #2043) are drawn at
+ * for a reader with no bookmark: none, so the end of the demo, once the demo
+ * has reached the record; else the record itself, at its first appearance.
+ * Never earlier than the record's own page, so nothing the page opens is
+ * fogged below it.
+ */
+export function bandOf(archive: SeriesArchive, id: string): string | undefined {
+  const own = pointOf(archive, id)
+  return own !== undefined && reachedByDemo(own, archive.series) ?
+      undefined
+    : id
 }
 
 /** Any record a page can be about: ships and fruits are kept apart. */

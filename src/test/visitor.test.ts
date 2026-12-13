@@ -83,3 +83,67 @@ describe('the bookmarks a record page with no bookmark is held to', () => {
     ).toStrictEqual(held)
   })
 })
+
+/**
+ * The bookmarks an arc page's bands with no bookmark are held to (#2043):
+ * the demo's end once the demo has reached the arc, else the arc's own
+ * first appearance. One Piece's demo runs through episode 336 and chapter
+ * 441, the end of the Water Seven saga (owner, 2026-11-28); Hunter x
+ * Hunter's through the Hunter Exam, episode 26 (2011) and chapter 43.
+ */
+const BAND_PINS: { held: Bookmark[]; id: string; series: string }[] = [
+  // Enies Lobby (ep 264, ch 375) is inside the demo.
+  {
+    series: 'one-piece',
+    id: 'enies-lobby-arc',
+    held: [
+      { mode: 'episode', episode: 336 },
+      { mode: 'chapter', chapter: 441 },
+    ],
+  },
+  {
+    series: 'hunter-x-hunter',
+    id: 'hunter-exam-arc',
+    held: [
+      { mode: 'episode', episode: 26 },
+      { mode: 'chapter', chapter: 43 },
+    ],
+  },
+  // Thriller Bark opens episode 337 and chapter 442, one past the demo, as
+  // the One Piece Wiki's arc box gives them.
+  {
+    series: 'one-piece',
+    id: 'thriller-bark-arc',
+    held: [
+      { mode: 'episode', episode: 337 },
+      { mode: 'chapter', chapter: 442 },
+    ],
+  },
+  // Heavens Arena opens episode 27 (2011) and chapter 44.
+  {
+    series: 'hunter-x-hunter',
+    id: 'heavens-arena-arc',
+    held: [
+      { mode: 'episode', episode: 27 },
+      { mode: 'chapter', chapter: 44 },
+    ],
+  },
+  // The Succession Contest, the manga's alone, at chapter 340.
+  {
+    series: 'hunter-x-hunter',
+    id: 'kakin-arc',
+    held: [{ mode: 'chapter', chapter: 340 }],
+  },
+]
+
+describe('the bookmarks an arc page’s bands with no bookmark are held to', () => {
+  it.each(BAND_PINS)('$id in $series', ({ held, id, series }) => {
+    expect(
+      heldTo(loadedSeries(series).archive, {
+        bookmark: null,
+        key: id,
+        payload: { drawnAt: 'band' },
+      }),
+    ).toStrictEqual(held)
+  })
+})

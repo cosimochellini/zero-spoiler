@@ -180,3 +180,7 @@ export const liftArc = createServerFn()
 export const loadArcStories = createServerFn()
   .validator(INPUTS.addressed)
   .handler(async ({ data }) => serve(ENDPOINTS.loadArcStories, data))
+
+export const loadArcBands = createServerFn()
+  .validator(INPUTS.addressed)
+  .handler(async ({ data }) => serve(ENDPOINTS.loadArcBands, data))

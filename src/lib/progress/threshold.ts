@@ -36,6 +36,7 @@ export type ThresholdSentence<S extends SeriesSlug = never> =
   | 'places.firstSeen'
   | 'places.foggedDescription'
   | 'veil.locked'
+  | 'visitor.until'
   // The sentences of a series' own features, by series.
   | {
       'game-of-thrones': never

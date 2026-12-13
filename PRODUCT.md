@@ -91,7 +91,9 @@ for this project, and no official artwork is used.
     fruits, abilities, ranks, the filler guide) opens the demo stretch, what
     both its last episode and its last chapter have reached, and every record
     page opens the record at its own first appearance, in both units (owner,
-    2026-11-20, #1430, #1432).
+    2026-11-20, #1430, #1432). An arc page's bands and stories open the demo
+    stretch too, once the demo has reached the arc; its header stays at the
+    arc's own first appearance (owner, 2026-12-13, #2043).
 
   Anything else that shows, names or hints at an entry past the bookmark is a
   leak. An arc's name is gated everywhere outside this list.
