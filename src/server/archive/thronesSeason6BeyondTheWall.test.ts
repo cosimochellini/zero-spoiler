@@ -31,10 +31,7 @@ const RECORDS: {
   id: keyof typeof DRAWINGS
   opens?: CharacterStatus
   source?: Unit
-}[] = [
-  { id: 'night-king', episode: 55, chapter: 344, source: 'episode' },
-  { id: 'leaf', episode: 52, chapter: 306, source: 'chapter' },
-]
+}[] = [{ id: 'night-king', episode: 55, chapter: 344, source: 'episode' }]
 
 /**
  * Every role step the group adds to earlier stages' records, by its English
@@ -85,6 +82,14 @@ const STEPS: {
     it: 'Guida di Bran Stark e dei suoi compagni oltre la Barriera',
     episode: 34,
     chapter: 276,
+    source: 'chapter',
+  },
+  {
+    id: 'coldhands',
+    en: 'Rider in black, left outside the cave beyond the Wall',
+    it: 'Cavaliere vestito di nero, rimasto fuori dalla grotta oltre la Barriera',
+    episode: 56,
+    chapter: 285,
     source: 'chapter',
   },
 ]
@@ -328,7 +333,7 @@ describe('the stage’s edge', () => {
 describe('the season’s leads', () => {
   it('lists the leads beyond the Wall', () => {
     expect(archive.leads['season-6']).toStrictEqual(
-      expect.arrayContaining(['bran-stark', 'night-king', 'leaf']),
+      expect.arrayContaining(['bran-stark', 'night-king']),
     )
   })
 })

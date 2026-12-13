@@ -629,9 +629,9 @@ media and the books' Robert Strong. Unella is the show's first season-6 record,
 so the heading opens for show readers at episode 51; the drawings wait for
 #1946.
 
-Its group beyond the Wall (#1951) files the show's Night King and the books'
-Leaf, and steps Bran, Benjen, Coldhands and the three-eyed crow; the drawings
-wait for #1952. Its inventory is
+Its group beyond the Wall (#1951) files the show's Night King, and steps Bran,
+Benjen, Coldhands and the three-eyed crow; the drawing waits for #1952. Its
+inventory is
 `docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
@@ -972,15 +972,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 445                                                                                     |
-| Characters             | 308                                                                                     |
+| Records                | 444                                                                                     |
+| Characters             | 307                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 451, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
+| Line drawings          | 450, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1542                                                                                    |
-| Affiliation steps      | 368                                                                                     |
-| Status steps           | 584                                                                                     |
+| Dated timelines        | 1540                                                                                    |
+| Affiliation steps      | 367                                                                                     |
+| Status steps           | 583                                                                                     |
 | Later visits to places | 34                                                                                      |
 
 <!-- End of the generated counts. -->

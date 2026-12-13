@@ -250,7 +250,6 @@ export const DRAWINGS = {
   'robert-strong': PERSON,
   // #1951: the sixth stage's cast beyond the Wall, until #1952 draws it.
   'night-king': PERSON,
-  'leaf': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

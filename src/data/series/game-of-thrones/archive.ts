@@ -186,11 +186,9 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'tommen-baratheon',
     'unella',
     // Beyond the Wall (#1951): the boy who learns the greenseer's sight,
-    // the leader of the dead who comes for him, and the child of the forest
-    // who guides him in the books.
+    // and the leader of the dead who comes for him.
     'bran-stark',
     'night-king',
-    'leaf',
   ],
 }
 

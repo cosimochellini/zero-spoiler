@@ -8401,7 +8401,7 @@
       "Italian: \"Manifredde\", the form the Italian Game of Thrones Wiki uses (Ollo Lophand); the Mondadori translation was not checked.",
       "Drawing (#1760): the great elk he rides, side on, with its antlers as the accent. At his gate Gilly says he brought her and Sam there on his elk (A Wiki of Ice and Fire, Coldhands, quote cited to Chapter 56); the Appearance section has him ride a great elk (Chapter 46). Only the animal is drawn: his black hands and his face, which A Dance with Dragons ties to his being dead, stay out. The elk's shape and antlers are drawn by eye. Books not viewed.",
       "Chronicles (#1776): the book stories (30 / 200) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read.",
-      "Stage 6 (#1951): books-only role \"Guide to Bran Stark and his companions beyond the Wall\" at 276 (Bran I of A Dance with Dragons, Chapter 4; he brings them to the cave in Bran II, Chapter 13). \"Oathkeeper\" (34), the first episode to list Bran I, only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951)."
+      "Stage 6 (#1951): books-only role \"Guide to Bran Stark and his companions beyond the Wall\" at 276 (Bran I of A Dance with Dragons, Chapter 4); \"Oathkeeper\" (34), the first episode to list Bran I, only orders it. Books-only role \"Rider in black, left outside the cave beyond the Wall\" at 285 (Bran II, Chapter 13: the cave's wards keep him out when the others go in); \"Blood of My Blood\" (56), which lists Bran II, only orders it. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951)."
     ]
   },
   "cotter-pyke": {
@@ -9628,10 +9628,12 @@
     "unverified": [
       "Show gate 55: the Game of Thrones Wiki's notes on \"The Door\" say the episode is the first to call him the Night King in on-screen dialogue; the line itself is not quoted. Lower points, unnamed on screen: \"Oathkeeper\" (34) and \"Hardhome\" (48). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951).",
       "Show only: the books have no such character (their Night's King is a legend, never on the page). Chapter 344 only orders the record.",
-      "Italian: \"Re della Notte\", Italian Wikipedia's page of that name. Drawing: the shared placeholder bust until the drawing child (#1952)."
+      "Italian: \"Re della Notte\", Italian Wikipedia's page of that name. Drawing: the shared placeholder bust until the drawing child (#1952).",
+      "Log (#1951 review round 1): it says the children turn a captive man into the first White Walker, not that the man is the Night King; the Game of Thrones Wiki says the episode leaves that unclear and only the \"Inside the Episode\" featurette states it."
     ]
   },
   "leaf": {
+    "pending": true,
     "sources": [
       "https://awoiaf.westeros.org/index.php/Leaf",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_13",
@@ -9641,9 +9643,9 @@
       "https://gameofthrones.fandom.com/wiki/The_Door"
     ],
     "unverified": [
-      "Book gate 306 (Bran III of A Dance with Dragons, Chapter 34): A Wiki of Ice and Fire's Leaf page says Meera calls her Leaf, since the children's true names are too long for a human tongue; the cached chapter synopsis says Bran names her. Reported, not quoted (owner check); the stage-4 inventory (game-of-thrones-season-4-wall-and-beyond.md) already put her book gate here. Bran II (285) shows her unnamed. Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter synopses and pages, show facts from the Game of Thrones Wiki (#1951).",
-      "Show side pending: she appears in \"The Children\" (40) and in \"Home\" (52) to \"The Door\" (55), but no page read has the name said aloud; the Game of Thrones Wiki calls it a name Bran gives her. If a line says it, the show side opens at that episode. \"Home\" (52) lists Bran III and only orders the record.",
-      "Italian: \"Foglia\", not checked against the Mondadori edition; Italian Wikipedia has no section for her. Drawing: the shared placeholder bust until the drawing child (#1952)."
+      "Pending in both media, not filed (#1951 review round 1). Books: in Bran III of A Dance with Dragons (site 306, Chapter 34) A Wiki of Ice and Fire's Leaf page says Meera calls her Leaf, since the children's true names are too long for a human tongue; the cached chapter synopsis says Bran names her. Both are reported, not a quoted line, so the naming signal is not met; Bran II (285) shows her unnamed. If a quoted line in Bran III says the name, she is filed there. Neither the episodes nor the books were viewed (#1951).",
+      "Show: she appears in \"The Children\" (40) and in \"Home\" (52) to \"The Door\" (55), but no page read has the name said aloud; the Game of Thrones Wiki calls it a name Bran gives her. Pending.",
+      "Italian, if filed: \"Foglia\", not checked against the Mondadori edition."
     ]
   }
 }

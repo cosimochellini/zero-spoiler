@@ -32,29 +32,26 @@ of the forest) and Varamyr's prologue.
   Gerold Hightower, Howland Reed, Hodor, Benjen Stark and Three-Eyed Raven
   pages. Every open point is under `unverified` in `game-of-thrones.json`.
 
-Counts: 2 filed (one show-only, one books-only), 4 earlier records stepped, 7
-pending or owner checks, the rest omitted or left to another child.
+Counts: 1 filed (show only), 4 earlier records stepped, 8 pending or owner
+checks, the rest omitted or left to another child.
 
 ## Filed
 
-Gates as episode / site chapter. Each shows the placeholder bust (`PERSON`)
-until #1952 draws it, and is `pending` → #1966 in the relationship registry.
+Gates as episode / site chapter. The record shows the placeholder bust
+(`PERSON`) until #1952 draws it, and is `pending` → #1966 in the relationship
+registry.
 
-| Record                   | Gate     | Naming                                                                                                                                                                                            | Lower points (owner check)                          |
-| ------------------------ | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
-| `night-king` (show only) | 55 / 344 | "The Door": the Game of Thrones Wiki's notes say it is the first episode whose dialogue calls him the Night King. The line is not quoted.                                                         | 34 ("Oathkeeper") and 48 ("Hardhome"), seen unnamed |
-| `leaf` (books only)      | 52 / 306 | Bran III: the children's true names are too long for a human tongue, and Meera calls her Leaf (A Wiki of Ice and Fire, Leaf). Reported, not quoted; the stage-4 inventory put her book gate here. | 285, Bran II: she leads the party in, unnamed       |
+| Record                   | Gate     | Naming                                                                                                                                    | Lower points (owner check)                          |
+| ------------------------ | -------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| `night-king` (show only) | 55 / 344 | "The Door": the Game of Thrones Wiki's notes say it is the first episode whose dialogue calls him the Night King. The line is not quoted. | 34 ("Oathkeeper") and 48 ("Hardhome"), seen unnamed |
 
 - **Night King**: leader of the White Walkers and the army of the dead, White
   Walkers, alive. The books have no such character; their Night's King is a
   legend, never on the page, so chapter 344 only orders the record. Italian: "Re
-  della Notte", Italian Wikipedia's page.
-- **Leaf**: child of the forest in the cave, Children of the forest, alive. The
-  show has her in "The Children" (40) and from "Home" (52) to "The Door" (55),
-  but no page read has "Leaf" said aloud (the Game of Thrones Wiki calls it a
-  name Bran gives her), so the show side stays pending, and her show death at 55
-  with it. "Home" (52) orders the record. Italian: "Foglia", not checked against
-  the Mondadori edition.
+  della Notte", Italian Wikipedia's page. The log says the children turn a
+  captive man into the first White Walker, not that the man is the Night King:
+  the Game of Thrones Wiki says the episode leaves that unclear, and only the
+  "Inside the Episode" featurette states it.
 
 ## Earlier records stepped
 
@@ -72,7 +69,9 @@ pin of #1986's inventory (`game-of-thrones-stage-6-waiting.md`, section 4).
   / 344.
 - Coldhands (`season-4.ts`), the books' alone: his role becomes a timeline;
   "Guide to Bran Stark and his companions beyond the Wall" at 34 / 276 (Bran I;
-  "Oathkeeper" orders it).
+  "Oathkeeper" orders it), and "Rider in black, left outside the cave beyond the
+  Wall" at 56 / 285 (Bran II: the cave's wards keep him out; "Blood of My Blood"
+  orders it).
 - The three-eyed crow (`season-4.ts`), the show's alone: `deceased` at 55 / 344
   ("The Door"). The books leave him alive in the cave.
 
@@ -89,6 +88,15 @@ visions change none of their fields.
 
 ## Pending or owner check
 
+- **Leaf** (both media). Books: in Bran III (306) the children's true names are
+  too long for a human tongue, and Meera calls her Leaf (A Wiki of Ice and Fire,
+  Leaf; the cached synopsis says Bran names her). That is reported, not a quoted
+  line, so the naming signal is not met (review round 1 of #2035, which filed
+  her there first); Bran II (285) shows her unnamed. Show: she appears in "The
+  Children" (40) and from "Home" (52) to "The Door" (55), but no page read has
+  "Leaf" said aloud. Pending in both; her research stays in
+  `game-of-thrones.json` with `pending: true`. If a quoted line in Bran III says
+  the name, she is filed there, books only, ordered by "Home" (52).
 - **Lyanna Stark** (show, visions in 52, 53 and 60). The show has said her name
   since episode 1, but no line read says it in a scene where she is seen: the
   quoted lines of "Home" and "The Winds of Winter" do not, and in "Oathbreaker"

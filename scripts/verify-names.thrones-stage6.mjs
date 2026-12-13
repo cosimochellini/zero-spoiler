@@ -28,7 +28,4 @@ export const THRONES_STAGE_6_KEPT = {
   // for Unella, the dub's) are checked.
   'unella': 'Unella',
   'robert-strong': 'Robert Strong',
-  // #1951, beyond the Wall. No Italian Wikipedia section: the books-only
-  // name in Italian until the Mondadori form is checked.
-  'leaf': 'Foglia',
 }

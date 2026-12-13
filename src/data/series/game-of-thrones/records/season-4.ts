@@ -196,8 +196,8 @@ export const season4: ThronesSaga = {
         },
         // #1951, books only: he leads Bran Stark, the Reeds and Hodor
         // through the haunted forest toward the three-eyed crow in Bran I
-        // of A Dance with Dragons (chapter 276), and brings them to the
-        // cave in Bran II (285) (A Wiki of Ice and Fire, Chapters 4 and 13).
+        // of A Dance with Dragons (chapter 276) (A Wiki of Ice and Fire,
+        // Chapter 4).
         // "Oathkeeper" (episode 34), the first episode to list Bran I, only
         // orders it.
         {
@@ -207,6 +207,19 @@ export const season4: ThronesSaga = {
           value: {
             it: 'Guida di Bran Stark e dei suoi compagni oltre la Barriera',
             en: 'Guide to Bran Stark and his companions beyond the Wall',
+          },
+        },
+        // #1951, books only: the wards of the cave keep him out, and he
+        // stays outside when the others go down into it, in Bran II
+        // (chapter 285) (A Wiki of Ice and Fire, Chapter 13). "Blood of My
+        // Blood" (episode 56), which lists Bran II, only orders it.
+        {
+          episode: 56,
+          chapter: 285,
+          source: 'chapter',
+          value: {
+            it: 'Cavaliere vestito di nero, rimasto fuori dalla grotta oltre la Barriera',
+            en: 'Rider in black, left outside the cave beyond the Wall',
           },
         },
       ],
