@@ -40,7 +40,7 @@ const RECORDS: {
 }[] = [
   {
     id: 'wolkan',
-    episode: 52,
+    episode: 51,
     chapter: 344,
     source: 'episode',
     role: {
@@ -97,8 +97,8 @@ const RECORDS: {
   },
   {
     id: 'arnolf-karstark',
-    episode: 54,
-    chapter: 334,
+    episode: 52,
+    chapter: 284,
     source: 'chapter',
     role: { en: 'Castellan of Karhold', it: 'Castellano di Karhold' },
     affiliation: { en: 'House Karstark', it: 'Casa Karstark' },
@@ -245,6 +245,30 @@ const STEPS: (Text & {
     source: 'chapter',
   },
   {
+    id: 'harald-karstark',
+    en: 'Lord of Karhold, fallen fighting for the Boltons',
+    it: 'Lord di Karhold, caduto combattendo per i Bolton',
+    episode: 59,
+    chapter: 344,
+    source: 'episode',
+  },
+  {
+    id: 'arnolf-karstark',
+    en: 'Castellan of Karhold, secretly allied with the Boltons against Stannis Baratheon',
+    it: 'Castellano di Karhold, in segreto alleato dei Bolton contro Stannis Baratheon',
+    episode: 55,
+    chapter: 304,
+    source: 'chapter',
+  },
+  {
+    id: 'arnolf-karstark',
+    en: 'Castellan of Karhold, in Stannis Baratheon’s camp and secretly allied with the Boltons',
+    it: 'Castellano di Karhold, al campo di Stannis Baratheon e in segreto alleato dei Bolton',
+    episode: 54,
+    chapter: 334,
+    source: 'chapter',
+  },
+  {
     id: 'stannis-baratheon',
     en: 'Claimant to the Iron Throne, snowbound short of Winterfell',
     it: 'Pretendente al Trono di Spade, bloccato dalla neve prima di Grande Inverno',
@@ -296,6 +320,15 @@ const STATUS_STEPS: {
     chapter: 344,
     source: 'episode',
     other: 'alive',
+  },
+  // He falls in "Battle of the Bastards", the show's alone.
+  {
+    id: 'harald-karstark',
+    before: 'alive',
+    value: 'deceased',
+    episode: 59,
+    chapter: 344,
+    source: 'episode',
   },
   // Brienne saves him in "The Red Woman"; the books leave him in the leap.
   {

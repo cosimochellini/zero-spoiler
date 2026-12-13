@@ -6043,7 +6043,7 @@
       "Show gate 60 (\"The Winds of Winter\"), his one appearance on the Game of Thrones Wiki; no quote has his name said. Episode not viewed.",
       "nameSaidAt 29: Wendel Manderly's season-1 story, books only, names his father; the books name him from Catelyn's landing (chapter 56), which that story orders at episode 29.",
       "Italian: Wyman Manderly (Italian Wikipedia's characters list).",
-      "Drawing (#1473): the litter he is carried in, Bran II (chapter 90): \"so fat he can no longer ride a horse and must be carried in a litter\" (A Wiki of Ice and Fire). The show's Wyman (episode 60) has no object of his own. Neither the episodes nor the books were viewed; drawn by eye from the wikis.",
+      "Drawing (#1473): the litter he is carried in, Bran II (chapter 90): \"so fat he can no longer ride a horse\" (A Wiki of Ice and Fire). The show's Wyman (episode 60) has no object of his own. Neither the episodes nor the books were viewed; drawn by eye from the wikis.",
       "Stage 6 (#1949), books only: his role becomes a timeline. \"Lord of White Harbor, pledged to King Tommen\" at 291 (Davos III, Chapter 19: he has made his peace with the Iron Throne, betrothed his granddaughters to Freys and sends Stannis's envoy to the Wolf's Den) and \"Lord of White Harbor, secretly working against the Freys and the Boltons\" at 301 (Davos IV, Chapter 29: he tells Davos the court was a show for the Freys while Wylis is a Lannister hostage). \"The Winds of Winter\" (60), his show gate, lists both chapters and orders them. His wound at Hosteen Frey's hands (Theon I, 323) changes no field."
     ]
   },
@@ -9792,10 +9792,11 @@
     "sources": [
       "https://gameofthrones.fandom.com/wiki/Wolkan",
       "https://gameofthrones.fandom.com/wiki/The_Red_Woman",
-      "https://gameofthrones.fandom.com/wiki/Home"
+      "https://gameofthrones.fandom.com/wiki/Home",
+      "https://gameofthrones.fandom.com/wiki/Kill_the_Boy"
     ],
     "unverified": [
-      "Show gate 52 (#1949): \"Home\", Ramsay to him: \"Maester Wolkan, send ravens\" (Game of Thrones Wiki, episode quotes). Owner check: he is first seen in \"The Red Woman\" (51), tending Myranda's body with Ramsay, named there only in the synopsis. Roose speaks of the maester's belief that Walda's child is a boy in \"Kill the Boy\" (45); no page read says the name there. Neither the episodes nor the books were viewed.",
+      "Show gate 51 (#1949): \"The Red Woman\", where he is first seen, asking Ramsay whether to bury Myranda's body or burn it (Game of Thrones Wiki, Wolkan). His name is said before that, in \"Kill the Boy\" (45), Roose at dinner: \"Maester Wolkan says it looks like a boy\" (the episode page's quotes); the gate is his first sight after it. No text dated before 51 says his name, so no nameSaidAt is filed. \"Home\" (52) has Ramsay say it again. Neither the episodes nor the books were viewed.",
       "Show only: the books have no Wolkan, so chapter 344 only orders the record and its steps.",
       "Italian: the name is kept; Italian Wikipedia has no section for him.",
       "Drawing: the placeholder bust (PERSON) until #1950 draws him."
@@ -9811,7 +9812,7 @@
     "unverified": [
       "Show gate 53 (#1949): \"Oathbreaker\", Smalljon Umber to him: \"And you, Lord Karstark\" (Game of Thrones Wiki, Harald Karstark, quotes). Owner check: no page read has \"Harald\" said aloud in season 6; the gate rests on the surname with his title, as Yohn Royce's \"Lord Royce\" did. He is first seen in \"Home\" (52), where the quotes read have him say \"Lord Bolton\" and \"your lord\" but no line names him. Neither the episodes nor the books were viewed.",
       "Show only: the books have no Harald Karstark (the Game of Thrones Wiki's In the books section: he condenses Arnolf, Harrion and Alys). Chapter 344 only orders the record.",
-      "His death in \"Battle of the Bastards\" (59) is not shown on screen; the Game of Thrones Wiki says season 7's premiere tells it, past the stage, so no status step is filed.",
+      "Show only (#1949): status deceased and the closing role step at 59. \"Battle of the Bastards\" lists him under Deaths, and his page has him lead the Bolton cavalry, shot into by Ramsay's own archers, and killed in the press (Game of Thrones Wiki, Harald Karstark, citing GOT609). Chapter 344 orders both.",
       "Italian: the name is kept; Italian Wikipedia has no section for him.",
       "Drawing: the placeholder bust (PERSON) until #1950 draws him."
     ]
@@ -9838,7 +9839,7 @@
     ],
     "unverified": [
       "Book gate 301 (#1949): Davos IV (Chapter 29), Lord Wyman to Davos: \"Wylla. Did you see how brave she was?\" (A Wiki of Ice and Fire, Wylla Manderly, quotes; read through the Firecrawl tool, now cached). The chapter's text was not read.",
-      "Owner check: she speaks before the court in Davos III (Chapter 19, site 291), where no quote read says her name; Wylla's own quoted lines there name Maester Theomore, not her. A Feast for Crows (243) has Cersei report the Manderly granddaughters' betrothals; no quote read names her there.",
+      "Owner check: she speaks before the court in Davos III (Chapter 19, site 291), where no quote read says her name; her own lines there call on the court's maester, not her. A Feast for Crows (243) has Cersei report the Manderly granddaughters' betrothals; no quote read names her there.",
       "Books only: the show has no Wylla. \"The Winds of Winter\" (60), the first season-6 episode whose In the books list names Davos IV, only orders the record.",
       "Italian: the name is kept; the Mondadori form is not checked.",
       "Drawing: the placeholder bust (PERSON) until #1950 draws her."
@@ -9852,6 +9853,7 @@
     ],
     "unverified": [
       "Book gate 304 (#1949): Reek III (Chapter 32), Roose to Ramsay: \"Lady Barbrey is a woman who knows how to nurse a grievance.\" (A Wiki of Ice and Fire, Barbrey Dustin, quotes, citing Chapter 32; read through the Firecrawl tool). The chapter's text was not read. The page was read from the scrape's own result; the Firecrawl hook did not save it in .gate/firecrawl/.",
+      "The log's grudge against Eddard Stark rests on the gate's own line: Roose goes on to say Barrowton is staunch for Bolton because she holds Ned Stark to blame for her husband's death (A Wiki of Ice and Fire, Barbrey Dustin, quotes about her, cited to Chapter 32). The Turncloak (Chapter 41, 313) tells it again in her own words.",
       "No lower point found: the cached chapters first name her in Reek III. The Wayward Bride (298) has her among the signatories of Ramsay's letter (A Wiki of Ice and Fire, Barbrey Dustin, citing Chapter 26), where she is not on the page.",
       "Books only: the show has no Barbrey. No season-6 episode's In the books list names Reek III, so the record's episode is the one at the same point of the stage, 55, and only orders it.",
       "Italian: the name is kept; the Mondadori form is not checked. \"Città delle Tombe\" is the Barrowton place record's Italian name.",
@@ -9861,6 +9863,7 @@
   "arnolf-karstark": {
     "sources": [
       "https://awoiaf.westeros.org/index.php/Arnolf_Karstark",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_3",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_12",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_32",
       "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_44",
@@ -9868,10 +9871,10 @@
       "https://gameofthrones.fandom.com/wiki/Book_of_the_Stranger"
     ],
     "unverified": [
-      "Book gate 334 (#1949): The Sacrifice (Chapter 62), Ser Justin Massey to him: \"Your courage is admirable, Lord Karstark\" (A Wiki of Ice and Fire, Arnolf Karstark, quotes, citing Chapter 62; read through the Firecrawl tool). The chapter's text was not read. The page was read from the scrape's own result; the Firecrawl hook did not save it in .gate/firecrawl/.",
-      "Owner check: no quote read says \"Arnolf\" while he is on the page; the gate rests on the surname with his courtesy title. Lower points: Reek I (Chapter 12, site 284), where he sits beside Ramsay at the Dreadfort and Theon does not know him (the chapter synopsis names him in narration; A Wiki of Ice and Fire's Arnolf page says only The Winds of Winter's sample chapter confirms it); Jon I (275) and Jon IV (289), where Stannis names him while he is away.",
+      "Book gate 284 (#1949): Reek I (Chapter 12), his first sight: at Ramsay's side at the Dreadfort with Hother Umber, he speaks and knows Theon for Stark's ward (the chapter's cached synopsis). His name is said before that, in Jon I (Chapter 3, site 275), Stannis to Jon: \"Is Arnolf Karstark the only man of honor in the north?\" (A Wiki of Ice and Fire, Arnolf Karstark, quotes, citing Chapter 3; read through the Firecrawl tool, whose hook did not save the page in .gate/firecrawl/). A Feast for Crows has him only in its appendix, which does not count. The chapters' text was not read.",
+      "Role steps, books only: \"secretly allied with the Boltons against Stannis Baratheon\" at 304 (Reek III, Chapter 32: Roose tells Ramsay the Karstarks are double-crossing Stannis), ordered at 55, the episode at the same point of the stage, since none lists Reek III; \"in Stannis Baratheon's camp\" at 334 (The Sacrifice, Chapter 62: he joins the snowbound host at the crofters' village), ordered at 54, the first episode to list it. Jon IX (Chapter 44, 316) has Alys warn Jon of the betrayal; it changes no field.",
       "The log's betrayal rests on Reek III (Chapter 32: Roose counts on him to turn on Stannis at Winterfell) and Jon IX (Chapter 44: Alys Karstark's warning), both before the gate.",
-      "Books only: the show has no Arnolf (the Game of Thrones Wiki's Harald Karstark page: Harald condenses him). \"Book of the Stranger\" (54), the first season-6 episode whose In the books list names The Sacrifice, only orders the record.",
+      "Books only: the show has no Arnolf (the Game of Thrones Wiki's Harald Karstark page: Harald condenses him). No season-6 episode's In the books list names Reek I, so 52, at the same point of the stage, only orders the record.",
       "Italian: the name is kept; the Mondadori form is not checked.",
       "Drawing: the placeholder bust (PERSON) until #1950 draws him."
     ]

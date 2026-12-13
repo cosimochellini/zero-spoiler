@@ -12,8 +12,11 @@ to the crofters' village, and Davos at Sisterton and White Harbor.
 - **Gates.** A character opens at the first explicit naming signal in each
   medium: the name said aloud, in quoted speech, a letter or a caption (owner,
   2026-11-21; `filing-records` §2, owner, 2026-11-26, #1145). Narration and the
-  credits never count. Each gate cites its naming scene (#1425). A name only a
-  transcript gives stays pending.
+  credits never count. A quoted line that says the name counts whether or not
+  the character is there to hear it; an unnamed sight is a floor, so the gate is
+  the first sight once the name has been said (Wolkan, Arnolf Karstark), or the
+  first naming after the first sight (Wylla Manderly). Each gate cites its
+  naming scene (#1425). A name only a transcript gives stays pending.
 - **Chapters.** Site chapter = 272 + the book's chapter N (A Wiki of Ice and
   Fire's `A_Dance_with_Dragons-Chapter_N`). The group's chapters are Davos I (9,
   281), Reek I (12, 284), Davos II (15, 287), Davos III (19, 291), Reek II (20,
@@ -30,11 +33,12 @@ to the crofters' village, and Davos at Sisterton and White Harbor.
   chapter: 51 for Theon I, 54 for The Sacrifice, 57 for Davos III and The King's
   Prize, 60 for Davos IV and The Prince of Winterfell. Where no episode lists
   the chapter, it is the episode at the same point of the stage, 51 + ⌊10 ×
-  (chapter − 272) ÷ 73⌋: 53 for Reek II (292), 55 for Reek III (304). A step on
-  a record whose show gate is later takes that gate instead (Wyman Manderly,
-  60). A show-only record or step that no chapter tells is ordered at 344, the
-  epilogue; one whose episode adapts a chapter of the scene is ordered there
-  (Theon's escape in "The Red Woman", 323). The other number only orders it.
+  (chapter − 272) ÷ 73⌋: 52 for Reek I (284), 53 for Reek II (292), 55 for Reek
+  III (304). A step on a record whose show gate is later takes that gate instead
+  (Wyman Manderly, 60). A show-only record or step that no chapter tells is
+  ordered at 344, the epilogue; one whose episode adapts a chapter of the scene
+  is ordered there (Theon's escape in "The Red Woman", 323). The other number
+  only orders it.
 - **Not viewed.** Neither the episodes nor the books were viewed. Book facts
   come from A Wiki of Ice and Fire's chapter pages (cached in the main
   checkout's `.gate/firecrawl/`) and its character pages for Wylla Manderly,
@@ -54,31 +58,35 @@ Gates as episode / site chapter. Each record is one medium's alone: its other
 number only orders it. Each shows the placeholder bust (`PERSON`) until #1950
 draws it, and is `pending` → #1965 in the relationship registry.
 
-| Record            | Medium | Gate and naming                                                                          | Lower points (owner check)                                                    |
-| ----------------- | ------ | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| `wolkan`          | show   | 52 / 344, "Home": Ramsay, "Maester Wolkan, send ravens"                                  | 51, "The Red Woman": seen with Myranda's body, named in the synopsis only     |
-| `harald-karstark` | show   | 53 / 344, "Oathbreaker": Smalljon Umber, "And you, Lord Karstark"                        | 52, "Home": seen, named in the synopsis only; no line read says "Harald"      |
-| `lyanna-mormont`  | show   | 57 / 344, "The Broken Man": Jon Snow, "Lady Lyanna"                                      | none: Stannis reads her name at 42, where she is only a letter                |
-| `wylla-manderly`  | books  | 60 / 301, Davos IV: Lord Wyman, "Wylla. Did you see how brave she was?"                  | 291, Davos III: speaks before the court, no quote read names her              |
-| `barbrey-dustin`  | books  | 55 / 304, Reek III: Roose, "Lady Barbrey is a woman who knows how to nurse a grievance." | none in the cached chapters                                                   |
-| `arnolf-karstark` | books  | 54 / 334, The Sacrifice: Ser Justin Massey, "Your courage is admirable, Lord Karstark"   | 284, Reek I: at Ramsay's side, unrecognised; Stannis names him at 275 and 289 |
+| Record            | Medium | Gate and naming                                                                                                       | Lower points (owner check)                                               |
+| ----------------- | ------ | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `wolkan`          | show   | 51 / 344, "The Red Woman", first sight; named at 45, "Kill the Boy": Roose, "Maester Wolkan says it looks like a boy" | none: the name at 45 comes before any sight                              |
+| `harald-karstark` | show   | 53 / 344, "Oathbreaker": Smalljon Umber, "And you, Lord Karstark"                                                     | 52, "Home": seen, named in the synopsis only; no line read says "Harald" |
+| `lyanna-mormont`  | show   | 57 / 344, "The Broken Man": Jon Snow, "Lady Lyanna"                                                                   | none: Stannis reads her name at 42, where she is only a letter           |
+| `wylla-manderly`  | books  | 60 / 301, Davos IV: Lord Wyman, "Wylla. Did you see how brave she was?"                                               | 291, Davos III: speaks before the court, no quote read names her         |
+| `barbrey-dustin`  | books  | 55 / 304, Reek III: Roose, "Lady Barbrey is a woman who knows how to nurse a grievance."                              | none in the cached chapters                                              |
+| `arnolf-karstark` | books  | 52 / 284, Reek I, first sight; named at 275, Jon I: Stannis, "Is Arnolf Karstark the only man of honor in the north?" | none: the name at 275 comes before any sight                             |
 
-- **Wolkan**: maester in House Bolton's service, alive. The books have no
-  Wolkan.
+- **Wolkan**: maester in House Bolton's service, alive. "Home" (52) has Ramsay
+  say his name again. No text dated before 51 names him, so no `nameSaidAt`. The
+  books have no Wolkan.
 - **Harald Karstark**: Rickard Karstark's son, lord of Karhold, sworn to the
   Boltons, alive. His gate rests on "Lord Karstark", the surname with his title,
-  as Yohn Royce's rested on "Lord Royce" (owner check). His death in "Battle of
-  the Bastards" (59) is told on screen only in season 7, so no status step is
-  filed. The books have no Harald.
+  as Yohn Royce's rested on "Lord Royce" (owner check). He dies in "Battle of
+  the Bastards" (59): `deceased` and a closing role step there, the show's
+  alone. The books have no Harald.
 - **Lyanna Mormont**: lady of Bear Island, House Mormont, alive. The books only
   mention her.
 - **Wylla Manderly**: Lord Wyman's granddaughter, House Manderly, alive. The
   show has no Wylla.
 - **Barbrey Dustin**: lady of Barrowton, widow of Lord Dustin, House Dustin,
-  alive. The show has no Barbrey.
-- **Arnolf Karstark**: castellan of Karhold, House Karstark, alive. His gate
-  rests on "Lord Karstark", his courtesy title (owner check). The show has no
-  Arnolf.
+  alive. Her grudge against Eddard Stark is in the log: Roose's line at the gate
+  goes on to say it (cited to Chapter 32), and The Turncloak (313) has her tell
+  it again. The show has no Barbrey.
+- **Arnolf Karstark**: castellan of Karhold, House Karstark, alive. In Reek I he
+  speaks and knows Theon for Stark's ward. Role steps: secretly allied with the
+  Boltons at 55 / 304 (Reek III), in Stannis's camp at 54 / 334 (The Sacrifice).
+  A Feast for Crows has him only in its appendix. The show has no Arnolf.
 
 Italian: Lyanna Mormont, Barbrey Dustin and Arnolf Karstark have sections on
 Italian Wikipedia's character list (`THRONES_STAGE_6_TITLES`); Wolkan, Harald
@@ -142,11 +150,12 @@ not a record of its own.
 - **Justin Massey** (books, first seen in Jon II, 279, at the Wall). No quote
   read says his name; the Wall group's chapters and this group's both have him.
   Pending.
-- **Wynafryd Manderly and Leona Woolfield** (books, Davos III, 291). Lord Wyman
-  names both in Davos IV (301): "her sister Wynafryd", "as did Lady Leona". Bit
-  parts; not filed (owner check: file them at 60 / 301 if wanted).
-- **Theomore** (books, Davos III, 291). Wylla: "Maester Theomore, tell them!" A
-  bit part; not filed (owner check).
+- **Wynafryd Manderly and Leona Woolfield** (books, Davos III, 291). Wylla's
+  sister and mother stand with her before the court; Lord Wyman speaks of Lady
+  Leona by name in Davos IV (301). No quote read names Wynafryd. Bit parts; not
+  filed (owner check).
+- **Theomore** (books, Davos III, 291). The court's maester, whom Wylla calls on
+  by name. A bit part; not filed (owner check).
 
 ## Omitted
 

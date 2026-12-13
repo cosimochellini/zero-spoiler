@@ -638,9 +638,9 @@ Tormund's service with Jon, Melisandre's banishment and Olly's hanging. Its
 inventory is `docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Its Winterfell and North group (#1949) files three records of each medium's
-alone. The show's are Wolkan (52), Harald Karstark (53) and Lyanna Mormont (57).
+alone. The show's are Wolkan (51), Harald Karstark (53) and Lyanna Mormont (57).
 The books' are Wylla Manderly (301), Barbrey Dustin (304) and Arnolf Karstark
-(334). Their drawings wait for #1950. It steps the Bolton household, Sansa,
+(284). Their drawings wait for #1950. It steps the Bolton household, Sansa,
 Brienne, Theon, Rickon and Osha in the show, and in the books Jeyne Poole's road
 from Moat Cailin to Stannis's camp, Davos and Robett Glover at White Harbor,
 Lord Wyman, Asha's capture and Stannis's march. Its inventory is

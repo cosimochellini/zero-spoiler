@@ -264,25 +264,24 @@ export const season6: ThronesSaga = {
     // episode and character pages; A Wiki of Ice and Fire, the chapter and
     // character pages).
     //
-    // Show only: "The Red Woman" (51) and "Home" (52). He tends Myranda's
-    // body with Ramsay, announces the birth of Lady Walda's son, and Ramsay
-    // orders him to send ravens saying Roose was poisoned by his enemies
-    // (Game of Thrones Wiki, Wolkan, "The Red Woman" and "Home").
+    // Show only: "The Red Woman" (51). He asks Ramsay whether to bury
+    // Myranda's body or burn it (Game of Thrones Wiki, Wolkan and "The Red
+    // Woman"). The log holds no more: "Home" (52) is past his gate.
     'wolkan': {
       role: {
         it: 'Maestro al servizio di Casa Bolton',
         en: 'Maester in House Bolton’s service',
       },
       log: {
-        it: 'È il maestro dei Bolton. A Grande Inverno prepara con Ramsay Bolton la sepoltura di Myranda. Annuncia a Roose Bolton che lady Walda ha dato alla luce un maschio, e poco dopo Ramsay gli ordina di mandare corvi a tutte le case del Nord: Roose Bolton è morto, avvelenato dai suoi nemici.',
-        en: 'He is the Boltons’ maester. At Winterfell he sees to Myranda’s burial with Ramsay Bolton. He tells Roose Bolton that Lady Walda has given birth to a boy, and soon after Ramsay orders him to send ravens to every house in the North: Roose Bolton is dead, poisoned by his enemies.',
+        it: 'È il maestro dei Bolton a Grande Inverno. Dopo la morte di Myranda chiede a Ramsay Bolton se seppellirla o bruciarla, ma Ramsay ha altri piani per il corpo.',
+        en: 'He is the Boltons’ maester at Winterfell. After Myranda’s death he asks Ramsay Bolton whether to bury her or burn her, but Ramsay has other plans for the body.',
       },
       status: [
-        { episode: 52, chapter: 344, source: 'episode', value: 'alive' },
+        { episode: 51, chapter: 344, source: 'episode', value: 'alive' },
       ],
       affiliation: [
         {
-          episode: 52,
+          episode: 51,
           chapter: 344,
           source: 'episode',
           value: { it: 'Casa Bolton', en: 'House Bolton' },
@@ -293,19 +292,39 @@ export const season6: ThronesSaga = {
     // Starks when Robb beheaded his father, counsels the Boltons against
     // Jon Snow, stands by while Ramsay kills Roose, and is at Winterfell when
     // the Smalljon brings Rickon and Osha (Game of Thrones Wiki, Harald
-    // Karstark, "Home" and "Oathbreaker"). His death at the Battle of the
-    // Bastards is told only in season 7, so no status step is filed.
+    // Karstark, "Home" and "Oathbreaker"). He dies in "Battle of the
+    // Bastards" (59), the show's alone: he leads the Bolton cavalry, which
+    // Ramsay's own archers shoot into, and is killed in the press (Game of
+    // Thrones Wiki, Harald Karstark and "Battle of the Bastards", Deaths).
+    // Chapter 344 orders it.
     'harald-karstark': {
-      role: {
-        it: 'Lord di Karhold, alleato dei Bolton',
-        en: 'Lord of Karhold, sworn to the Boltons',
-      },
+      role: [
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Karhold, alleato dei Bolton',
+            en: 'Lord of Karhold, sworn to the Boltons',
+          },
+        },
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord di Karhold, caduto combattendo per i Bolton',
+            en: 'Lord of Karhold, fallen fighting for the Boltons',
+          },
+        },
+      ],
       log: {
         it: 'È il figlio di Rickard Karstark e il nuovo capo di Casa Karstark. Ha voltato le spalle agli Stark quando Robb Stark ha fatto decapitare Rickard, e ora sta con i Bolton. A Grande Inverno consiglia di non lasciare vivo Jon Snow, e non muove un dito quando Ramsay Bolton uccide Roose Bolton. È presente quando Smalljon Umber offre a Ramsay l’alleanza degli Umber.',
         en: 'He is Rickard Karstark’s son and the new head of House Karstark. He turned his back on the Starks when Robb Stark had Rickard beheaded, and now stands with the Boltons. At Winterfell he warns against leaving Jon Snow alive, and does nothing when Ramsay Bolton kills Roose Bolton. He is there when Smalljon Umber offers Ramsay the Umbers’ alliance.',
       },
       status: [
         { episode: 53, chapter: 344, source: 'episode', value: 'alive' },
+        { episode: 59, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
@@ -367,7 +386,8 @@ export const season6: ThronesSaga = {
     },
     // Books only: Reek III (304). She hosts the Boltons at Barrowton and
     // will not have Ramsay at Barrow Hall; Roose says she holds Ned Stark to
-    // blame for her husband's death, which keeps Barrowton loyal, and that
+    // blame for her husband's death, which keeps Barrowton loyal (the same
+    // line as the gate's, cited to Chapter 32 on her page), and that
     // she was fond of his late son Domeric, whose death she lays at
     // Ramsay's door. Roose brings Theon to her at Barrow Hall (A Wiki of Ice
     // and Fire, Chapter 32 and Barbrey Dustin).
@@ -392,26 +412,56 @@ export const season6: ThronesSaga = {
         },
       ],
     },
-    // Books only: Reek III (304), Jon IX (316) and The Sacrifice (334).
-    // Castellan of Karhold while his great-nephew Harrion is a Lannister
-    // captive, he is the one northern lord to declare for Stannis; Roose
-    // counts on him to turn on Stannis at Winterfell, and his great-niece
-    // Alys warns Jon of it. He joins the snowbound king at the crofters'
-    // village with his men and swears to take Winterfell (A Wiki of Ice and
-    // Fire, Chapters 32, 44 and 62 and Arnolf Karstark).
+    // Books only. Jon I (275): Stannis, who has had no homage from the
+    // north save the Karstarks', names him to Jon. Reek I (284): he sits
+    // with Ramsay and Hother Umber at the Dreadfort and knows Theon for
+    // Stark's ward. Reek III (304): Roose tells Ramsay the Karstarks mean to
+    // betray Stannis. The Sacrifice (334): he joins the snowbound king at
+    // the crofters' village with his men (A Wiki of Ice and Fire, Chapters
+    // 3, 12, 32 and 62 and Arnolf Karstark). The log holds what 284 tells;
+    // the rest are role steps, each ordered as its record is.
     'arnolf-karstark': {
-      role: { it: 'Castellano di Karhold', en: 'Castellan of Karhold' },
-      log: {
-        it: 'È lo zio di Rickard Karstark e governa Karhold mentre l’erede di Rickard è prigioniero dei Lannister. È l’unico signore del Nord a dichiararsi per Stannis Baratheon, ma Roose Bolton conta su di lui perché tradisca il re a Grande Inverno. Raggiunge con i suoi uomini l’esercito di Stannis, bloccato dalla neve in un villaggio di contadini, e giura che prenderanno Grande Inverno.',
-        en: 'He is Rickard Karstark’s uncle and holds Karhold while Rickard’s heir is a captive of the Lannisters. He is the one northern lord to declare for Stannis Baratheon, but Roose Bolton counts on him to betray the king at Winterfell. He brings his men to Stannis’s host, snowbound at a crofters’ village, and swears that they will take Winterfell.',
-      },
-      status: [
-        { episode: 54, chapter: 334, source: 'chapter', value: 'alive' },
-      ],
-      affiliation: [
+      role: [
+        {
+          episode: 52,
+          chapter: 284,
+          source: 'chapter',
+          value: { it: 'Castellano di Karhold', en: 'Castellan of Karhold' },
+        },
+        // No season-6 episode lists Reek III: 55, at the same point of the
+        // stage, orders it.
+        {
+          episode: 55,
+          chapter: 304,
+          source: 'chapter',
+          value: {
+            it: 'Castellano di Karhold, in segreto alleato dei Bolton contro Stannis Baratheon',
+            en: 'Castellan of Karhold, secretly allied with the Boltons against Stannis Baratheon',
+          },
+        },
+        // "Book of the Stranger" (54) is the first episode to list The
+        // Sacrifice.
         {
           episode: 54,
           chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Castellano di Karhold, al campo di Stannis Baratheon e in segreto alleato dei Bolton',
+            en: 'Castellan of Karhold, in Stannis Baratheon’s camp and secretly allied with the Boltons',
+          },
+        },
+      ],
+      log: {
+        it: 'È lo zio di Rickard Karstark e governa Karhold. Stannis Baratheon conta sui Karstark, l’unica casa del Nord che gli abbia reso omaggio. Alla Forte Terrore siede con Ramsay Bolton e Hother Umber, e riconosce in Theon Greyjoy il pupillo degli Stark.',
+        en: 'He is Rickard Karstark’s uncle and holds Karhold. Stannis Baratheon counts on the Karstarks, the one northern house to have done him homage. At the Dreadfort he sits with Ramsay Bolton and Hother Umber, and knows Theon Greyjoy for the Starks’ ward.',
+      },
+      status: [
+        { episode: 52, chapter: 284, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 52,
+          chapter: 284,
           source: 'chapter',
           value: { it: 'Casa Karstark', en: 'House Karstark' },
         },
@@ -762,24 +812,26 @@ export const season6: ThronesSaga = {
       visual: { art: 'griffins-roost', tint: 'azure' },
     },
     // #1941 end.
-    // #1949: Winterfell and the North. A show record's gate is the first
-    // episode whose quoted line says its name; no chapter tells it, so 344
-    // only orders it. A book record's gate is the first chapter where a
-    // quoted line says its name; its episode, the season-6 episode whose "In
+    // #1949: Winterfell and the North. A record's gate is the first episode
+    // or chapter where it is seen once a quoted line (or a letter) has said
+    // its name, whether or not it was there to hear it. A show record has
+    // no chapter that tells it, so 344 only orders it. A book record's
+    // episode, the season-6 episode whose "In
     // the books" list first names the chapter or, where none does, the one
     // at the same point of the stage (51 + 10 × (chapter − 272) ÷ 73,
     // rounded down), only orders it. The inventory is
     // `docs/content-provenance/game-of-thrones-season-6-north.md`.
     //
-    // Show: "Home" (episode 52), Ramsay to him: "Maester Wolkan, send
-    // ravens" (Game of Thrones Wiki, "Home", quotes).
-    // He is first seen in "The Red Woman" (51), named only in the synopsis
-    // (owner check). The books have no Wolkan.
+    // Show: "Kill the Boy" (episode 45), Roose: "Maester Wolkan says it
+    // looks like a boy" (Game of Thrones Wiki, "Kill the Boy", quotes). He
+    // is first seen in "The Red Woman" (51), which is the gate. No text
+    // dated before 51 says his name, so no `nameSaidAt`. "Home" (52) has
+    // Ramsay say it again. The books have no Wolkan.
     {
       id: 'wolkan',
       kind: 'character',
       source: 'episode',
-      revealedAtEpisode: 52,
+      revealedAtEpisode: 51,
       revealedAtChapter: 344,
       name: { it: 'Wolkan', en: 'Wolkan' },
       summary: {
@@ -789,7 +841,8 @@ export const season6: ThronesSaga = {
       visual: { art: 'wolkan', tint: 'ocher' },
     },
     // Show: "Oathbreaker" (episode 53), Smalljon Umber to him: "And you,
-    // Lord Karstark" (Game of Thrones Wiki, Harald Karstark, quotes). No line read says
+    // Lord Karstark" (Game of Thrones Wiki, Harald Karstark, quotes). No
+    // line read says
     // "Harald": the surname with his title is the signal (owner check). He
     // is first seen in "Home" (52), named only in the synopsis. The books
     // have no Harald; their Karstarks are other people.
@@ -860,20 +913,20 @@ export const season6: ThronesSaga = {
       },
       visual: { art: 'barbrey-dustin', tint: 'lavender' },
     },
-    // Books: The Sacrifice (site chapter 334), Ser Justin Massey to him:
-    // "Your courage is admirable, Lord Karstark" (A Wiki of Ice and Fire,
-    // Arnolf Karstark, quotes, citing Chapter 62). No line read says
-    // "Arnolf" while he is on the page (owner check): he sits with Ramsay at
-    // the Dreadfort in Reek I (284) unrecognised, and Stannis names him in
-    // Jon I (275) while he is away. "Book of the Stranger" (54) is the first
-    // episode to list The Sacrifice. The show has no Arnolf. Italian: the
-    // name is kept.
+    // Books: Jon I (site chapter 275), Stannis to Jon: "Is Arnolf Karstark
+    // the only man of honor in the north?" (A Wiki of Ice and Fire, Arnolf
+    // Karstark, quotes, citing Chapter 3). He is first seen in Reek I (284),
+    // at Ramsay's side at the Dreadfort, where he speaks and knows Theon
+    // for Stark's ward: that is the gate. No season-6 episode lists Reek I,
+    // so 52, at the same point of the stage, orders it. A Feast for Crows
+    // has him only in its appendix, which does not count. The show has no
+    // Arnolf. Italian: the name is kept.
     {
       id: 'arnolf-karstark',
       kind: 'character',
       source: 'chapter',
-      revealedAtEpisode: 54,
-      revealedAtChapter: 334,
+      revealedAtEpisode: 52,
+      revealedAtChapter: 284,
       name: { it: 'Arnolf Karstark', en: 'Arnolf Karstark' },
       summary: {
         it: 'Lo zio di Rickard Karstark, castellano di Karhold.',
