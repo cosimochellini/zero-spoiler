@@ -5935,8 +5935,8 @@ export const season1: ThronesSaga = {
         { episode: 14, chapter: 103, value: 'alive' },
         // Killed in both media (#1983): Qyburn's little birds in "The Winds
         // of Winter" (episode 60), and in A Dance with Dragons' epilogue
-        // (site chapter 344) Ser Kevan finds him dead at his table before
-        // Varys shoots Kevan. The episode adapts the epilogue (Game of
+        // (site chapter 344) Ser Kevan, struck by Varys's crossbow bolt, sees
+        // him dead at his table. The episode adapts the epilogue (Game of
         // Thrones Wiki, the episode; A Wiki of Ice and Fire, Epilogue).
         { episode: 60, chapter: 344, value: 'deceased' },
       ],
