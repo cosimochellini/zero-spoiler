@@ -130,14 +130,15 @@ visions change none of their fields.
   places child (#1941, `game-of-thrones-season-6-places.md`).
 - Collectives and descriptors: the children of the forest as a people, the White
   Walkers and wights, the Kingsguard at the tower, the handmaidens and Ned's
-  other companions, the captive man of the vision (he is the Night King's
-  record).
+  other companions, the captive man of the vision (the episode does not say who
+  he is; only the featurette does, so no record or text identifies him).
 - Vision flashes with no scene of their own: King Aerys in "Blood of My Blood"
   (56), with the other images of that flood of visions.
 - Named by Bran in narration, one line each: Ash, Scales, Black Knife,
   Snowylocks and Coals (Bran III).
 - Only mentioned: Haggon, Bump, Meha and Varamyr's animals (the prologue);
-  Brynden, the name the crow says he once had (Bran III), is the crow's own
-  record.
+  Brynden, the name the crow says he once had (Bran III, 306), is reported
+  speech only, so the crow's record does not carry it; any later step for it is
+  the crow's waiting-pin owner's (#1986).
 - Other groups' records: Jon, Edd, Tormund and Melisandre (#1947); Sansa, Theon,
   Rickon, Osha and the Boltons (#1949).
