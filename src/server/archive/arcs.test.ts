@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { arcTableOf } from '~/data/arcs'
 import { archiveIn } from '~/data/source'
 import type { SeriesArchive } from '~/data/types'
-import { LOCALES } from '~/i18n/locales'
+import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcIndexView, ArcSpan } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
@@ -254,6 +254,53 @@ describe('an arc page', () => {
   })
 })
 
+/** A reader at each bookmark the saga sweep reads, the demo first. */
+const SWEPT: Bookmark[] = [
+  null,
+  episode(1),
+  episode(100),
+  episode(400),
+  episode(1100),
+  chapter(1),
+  chapter(400),
+  chapter(1100),
+]
+
+/**
+ * What is wrong with an index's saga titles, as strings: a run of arcs of
+ * more than one saga, or a title that is not its one saga's name (or not
+ * left out for a saga that is only its arc). Every run holds an open arc,
+ * so no saga is titled before one of its arcs opens.
+ */
+function titleFaults(r: Reader): string[] {
+  const { byId } = arcTableOf(r.archive)
+  const faults: string[] = []
+  for (const { arcs, title } of arcIndex(r).sagas) {
+    const runOf = arcs.map(({ id }) => byId.get(id))
+    const sagas = new Set(runOf.map((paged) => paged?.saga))
+    const [paged] = runOf
+    if (paged === undefined || sagas.size !== 1) {
+      faults.push(`${String(title)}: ${String(sagas.size)} sagas`)
+      continue
+    }
+    const name = paged.saga.name[r.locale]
+    const alone = paged.sagaArcs === 1 && name === paged.arc.name[r.locale]
+    const expected = alone ? null : name
+    if (title !== expected) {
+      faults.push(`${String(title)} ≠ ${String(expected)}`)
+    }
+  }
+  return faults
+}
+
+/** The readers of the sweep, for one series in one locale. */
+const sweptReaders = (archive: SeriesArchive, locale: Locale): Reader[] =>
+  SWEPT.map((bookmark) =>
+    bookmark === null ?
+      pageReader(archive, null, { locale })
+    : readerFor(archive, bookmark, locale),
+  )
+
 describe('the arcs’ index', () => {
   it('opens the arcs up to the bookmark, saga by saga, and covers the rest', () => {
     // Alabasta starts at episode 92 and Jaya at 144.
@@ -294,6 +341,34 @@ describe('the arcs’ index', () => {
     expect(openIn(index).at(-1)).toBe('post-enies-lobby')
     expect(index.current).toBeUndefined()
     expect(index.covered).toHaveLength(16)
+  })
+
+  it.each(LOCALES)(
+    'titles a saga only once one of its arcs is open, in %s',
+    (locale) => {
+      for (const archive of [ONE_PIECE, HUNTER]) {
+        const faults = sweptReaders(archive, locale).flatMap((r) =>
+          titleFaults(r),
+        )
+
+        expect(faults).toStrictEqual([])
+      }
+    },
+  )
+
+  it('leaves Hunter x Hunter’s sagas untitled in Italian too', () => {
+    const index = arcIndex(readerFor(HUNTER, chapter(400), 'it'))
+
+    expect(index.sagas.map(({ title }) => title)).toStrictEqual(
+      PAGED['hunter-x-hunter']?.map(() => null),
+    )
+  })
+
+  it('marks the arc a chapter reader is in', () => {
+    // Enies Lobby runs from chapter 375 to 430.
+    const r = at(ONE_PIECE, chapter(400))
+
+    expect(arcIndex(r).current).toBe('enies-lobby-arc')
   })
 
   it('names no saga apart from an arc of the same name', () => {
