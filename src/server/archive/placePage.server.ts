@@ -11,7 +11,7 @@ import type {
 import type { DocumentHead, RecordView } from '~/lib/view/records'
 
 import { debutOf } from './debut.server'
-import { headFor, type HeadKeys } from './head.server'
+import type { HeadKeys } from './head.server'
 import {
   namedRegionsOf,
   portOf,
@@ -21,7 +21,8 @@ import {
 } from './places.server'
 import { printedRegion, regionNamesOf } from './printed.server'
 import { recordOf } from './project.server'
-import { pageUnit, type Reader } from './reader.server'
+import type { Reader } from './reader.server'
+import { recordPage } from './recordPage.server'
 
 /** A stop's sea on the stretch of chart, or `null` for one with no dossier. */
 function seaOf(place: Entity, r: Reader): null | string {
@@ -86,28 +87,26 @@ export function placePage(
 
   const order = r.order(r.archive.places)
   const index = order.findIndex((place) => place.id === id)
-  const open = r.sees(entity)
 
-  return {
-    head: headFor(entity, PLACE_HEAD, r),
-    detail: {
-      ...pageUnit(r),
-      slot: r.slot(entity, portOf),
-      index,
-      total: order.length,
-      // Under fog the page places nothing and draws nothing: where the place
-      // lies and how it looks are what the fog is for.
+  return recordPage(
+    {
+      kind: 'place',
+      entity,
+      head: PLACE_HEAD,
+      slot: portOf,
+      shown: { index, total: order.length },
       // A series without the world map has none to draw.
-      chart:
-        open && r.archive.series.features.worldMap ?
-          chartOf(entity, order, r)
-        : null,
-      drawings: open ? drawingsOf(entity, r) : [],
-      visits: open ? visitsOf(entity, r) : [],
-      natives: open ? nativesFor(entity, r) : [],
-      ...debutOf(entity, r),
+      open: () => ({
+        chart:
+          r.archive.series.features.worldMap ? chartOf(entity, order, r) : null,
+        drawings: drawingsOf(entity, r),
+        visits: visitsOf(entity, r),
+        natives: nativesFor(entity, r),
+        ...debutOf(entity, r),
+      }),
     },
-  }
+    r,
+  )
 }
 
 /**
@@ -120,15 +119,18 @@ export function placePage(
  * episode, as a covered character's does.
  */
 function shipPage(entity: Entity, r: Reader): ShipPage {
-  return {
-    head: headFor(entity, SHIP_HEAD, r),
-    ship: {
-      ...pageUnit(r),
-      slot: r.slot(entity, shipOf),
-      drawings: r.sees(entity) ? drawingsOf(entity, r) : [],
-      ...debutOf(entity, r),
+  const { head, detail } = recordPage(
+    {
+      kind: 'ship',
+      entity,
+      head: SHIP_HEAD,
+      slot: shipOf,
+      open: () => ({ drawings: drawingsOf(entity, r), ...debutOf(entity, r) }),
     },
-  }
+    r,
+  )
+
+  return { head, ship: detail }
 }
 
 /**

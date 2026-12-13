@@ -10,9 +10,10 @@ import type {
 
 import { debutOf } from './debut.server'
 import { gatedOf, SIBLING_COUNT } from './fruits.server'
-import { headFor, type HeadKeys } from './head.server'
+import type { HeadKeys } from './head.server'
 import { fruitOf } from './project.server'
-import { pageUnit, type Reader } from './reader.server'
+import type { Reader } from './reader.server'
+import { recordPage } from './recordPage.server'
 import { sagaOf } from './sagaLabels.server'
 
 /**
@@ -46,33 +47,30 @@ export function fruitPage(id: string, r: Reader): FruitPage | undefined {
     return undefined
   }
 
-  return {
-    head: headFor(entity, FRUIT_HEAD, r),
-    detail: {
-      ...pageUnit(r),
-      slot: r.slot(entity, (seen) => fruitOf(seen, form, r)),
-      ...storyOf(entity, r),
-      ...debutOf(entity, r),
+  return recordPage(
+    {
+      kind: 'fruit',
+      entity,
+      head: FRUIT_HEAD,
+      slot: (seen) => fruitOf(seen, form, r),
+      open: () => ({ ...storyOf(entity, r), ...debutOf(entity, r) }),
     },
-  }
+    r,
+  )
 }
 
-/** What a page tells of a fruit beyond its name, empty while it is covered. */
+/** What a page tells of an open fruit beyond its name. */
 type FruitStory = Pick<
   FruitDetail,
   'drawings' | 'history' | 'log' | 'saga' | 'sagaRail'
 >
 
 /**
- * The saga the fruit is first named in, its drawings, its history, its log
- * and its saga's rail. Under fog the lists are empty, the saga is `null` and
- * there is no log: a covered fruit's saga is not named, nor anything that
- * would place it.
+ * The saga an open fruit is first named in, its drawings, its history, its
+ * log and its saga's rail. A covered fruit's page has none of them
+ * (`COVERED`): its saga is not named, nor anything that would place it.
  */
 function storyOf(entity: Entity, r: Reader): FruitStory {
-  if (!r.sees(entity)) {
-    return { drawings: [], history: [], saga: null, sagaRail: [] }
-  }
   const log = r.archive.fruitLogOf(entity)?.[r.locale]
 
   return {

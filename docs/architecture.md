@@ -88,6 +88,14 @@ gates.
   band's lede names. A covered page sends none. `payloads.test.ts` holds every
   record's at its gate, one point earlier and at the unit's last bookmark, and
   checks its arc; `debut.test.ts` pins a page per series.
+- Every record page (a character, place, ship, fruit, ability or arc) is built
+  by `recordPage` (`src/server/archive/recordPage.server.ts`, #2053): its head,
+  its slot and, only while the reader sees the record, its extras (log, facts,
+  chronicle, chart, drawings, visits, natives, history, saga, debut). A covered
+  page gets the covered defaults written once there (`COVERED`) and shows only
+  its unit and, on a place, its index and total. `recordPage.test.ts` holds
+  every record page of every series, one unit before its record, to exactly
+  that.
 - Drawings, search aliases, relationships, place labels and source credits use
   the same gates as prose. Later information belongs in dated entries.
 - A record's social pictures (`public/og/`, [Social pictures](#social-pictures))

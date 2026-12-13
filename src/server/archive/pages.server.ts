@@ -13,7 +13,7 @@ import type { RelationshipView } from '~/lib/view/relationships'
 
 import { chronicleOf } from './chronicle.server'
 import { debutOf } from './debut.server'
-import { headFor, type HeadKeys } from './head.server'
+import type { HeadKeys } from './head.server'
 import { seatsHeldBy } from './power.server'
 import {
   characterOf,
@@ -23,7 +23,8 @@ import {
   recordOf,
   searchableOf,
 } from './project.server'
-import { pageUnit, type Reader } from './reader.server'
+import type { Reader } from './reader.server'
+import { recordPage } from './recordPage.server'
 import { relationshipsOf } from './relationships.server'
 
 /**
@@ -164,20 +165,26 @@ export function characterPage(
     return undefined
   }
 
-  const dossier = r.archive.dossierOf(entity)
-  const seats = seatsHeldBy(entity, r)
+  return recordPage(
+    {
+      kind: 'character',
+      entity,
+      head: CHARACTER_HEAD,
+      slot: pageRecordOf,
+      open: () => {
+        const dossier = r.archive.dossierOf(entity)
+        const seats = seatsHeldBy(entity, r)
 
-  return {
-    head: headFor(entity, CHARACTER_HEAD, r),
-    detail: {
-      ...pageUnit(r),
-      slot: r.slot(entity, pageRecordOf),
-      log: dossier !== undefined && r.sees(entity) ? dossier.log[locale] : null,
-      facts: { ...factsOf(entity, r), ...(seats.length > 0 && { seats }) },
-      chronicle: chronicleOf(entity, r),
-      ...debutOf(entity, r),
+        return {
+          log: dossier === undefined ? null : dossier.log[locale],
+          facts: { ...factsOf(entity, r), ...(seats.length > 0 && { seats }) },
+          chronicle: chronicleOf(entity, r),
+          ...debutOf(entity, r),
+        }
+      },
     },
-  }
+    r,
+  )
 }
 
 /** A character with the summary their own page prints. */

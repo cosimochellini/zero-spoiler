@@ -10,9 +10,10 @@ import type { DocumentHead } from '~/lib/view/records'
 
 import { debutOf } from './debut.server'
 import { openUsersOf } from './fruits.server'
-import { headFor, type HeadKeys } from './head.server'
+import type { HeadKeys } from './head.server'
 import { abilityOf, deferredOf } from './project.server'
-import { pageUnit, type Reader } from './reader.server'
+import type { Reader } from './reader.server'
+import { recordPage } from './recordPage.server'
 
 /**
  * What the abilities page and an ability's own page are allowed to know:
@@ -103,12 +104,14 @@ export function abilityPage(id: string, r: Reader): AbilityPage | undefined {
     return undefined
   }
 
-  return {
-    head: headFor(entity, ABILITY_HEAD, r),
-    detail: {
-      ...pageUnit(r),
-      slot: r.slot(entity, (seen) => openAbilityOf(seen, r)),
-      ...debutOf(entity, r),
+  return recordPage(
+    {
+      kind: 'ability',
+      entity,
+      head: ABILITY_HEAD,
+      slot: (seen) => openAbilityOf(seen, r),
+      open: () => debutOf(entity, r),
     },
-  }
+    r,
+  )
 }

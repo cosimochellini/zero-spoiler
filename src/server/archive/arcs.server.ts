@@ -17,14 +17,10 @@ import type { RecordView } from '~/lib/view/records'
 import { characterName, CHRONICLE_OPEN, segmentsOf } from './chronicle.server'
 import { debutsIn, firstIn, inSpan } from './debut.server'
 import { entityForHandle } from './handle.server'
-import { headFor, type HeadKeys } from './head.server'
+import type { HeadKeys } from './head.server'
 import { characterOf, deferredOf, recordOf } from './project.server'
-import {
-  demoPoint,
-  pageUnit,
-  reachedByDemo,
-  type Reader,
-} from './reader.server'
+import { demoPoint, reachedByDemo, type Reader } from './reader.server'
+import { recordPage } from './recordPage.server'
 
 /**
  * What the arcs' index and an arc's own page are allowed to know (#1997).
@@ -143,11 +139,18 @@ export function arcPage(id: string, r: Reader): ArcPage | undefined {
   if (paged === undefined) {
     return undefined
   }
-  const { description, title } = headFor(paged.arc, ARC_HEAD, r)
+  const { head, detail } = recordPage(
+    {
+      kind: 'arc',
+      entity: paged.arc,
+      head: ARC_HEAD,
+      slot: () => arcViewOf(paged, r),
+      open: () => ({}),
+    },
+    r,
+  )
 
-  const slot = r.slot(paged.arc, () => arcViewOf(paged, r))
-
-  return { head: { description, title }, detail: { ...pageUnit(r), slot } }
+  return { head: { description: head.description, title: head.title }, detail }
 }
 
 /**
