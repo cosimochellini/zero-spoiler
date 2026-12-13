@@ -72,7 +72,10 @@ describe('the landing route', () => {
 
 type Head = (input: {
   loaderData: unknown
-  match: { context: { copy: unknown }; pathname: string }
+  match: {
+    context: { copy: unknown; series: { slug: string } }
+    pathname: string
+  }
   params: { locale: string }
 }) => { links: { href: string; rel: string }[] }
 
@@ -89,7 +92,10 @@ function preloadedFor(loaderData: unknown): unknown {
   const { links } = head({
     loaderData,
     match: {
-      context: { copy: copyOf(ONE_PIECE_SERIES, 'en') },
+      context: {
+        copy: copyOf(ONE_PIECE_SERIES, 'en'),
+        series: ONE_PIECE_SERIES,
+      },
       pathname: '/one-piece/en',
     },
     params: { locale: 'en' },

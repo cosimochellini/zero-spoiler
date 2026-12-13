@@ -1,6 +1,7 @@
-// Draws every record page's social pictures into public/og/, ahead of time:
-// the wide card WhatsApp and Telegram unfurl (drawing, name, one line, the
-// site's name) and the square icon search engines show beside a result.
+// Draws the social pictures into public/og/, ahead of time: each record
+// page's wide card WhatsApp and Telegram unfurl (drawing, name, one line, the
+// site's name) and square icon search engines show beside a result, and the
+// site's own cards for every other page (public/og/site/).
 //
 //   npm run og:images
 //

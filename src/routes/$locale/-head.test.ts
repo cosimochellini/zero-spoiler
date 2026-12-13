@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  GAME_OF_THRONES_SERIES,
   HUNTER_X_HUNTER_SERIES,
   ONE_PIECE_SERIES,
   type Series,
@@ -213,7 +214,10 @@ function recordAt(head: DocumentHead): HeadTags {
       {
         loaderData: { head },
         match: {
-          context: { copy: copyOf(ONE_PIECE_SERIES, 'en') },
+          context: {
+            copy: copyOf(ONE_PIECE_SERIES, 'en'),
+            series: ONE_PIECE_SERIES,
+          },
           pathname: '/one-piece/en/characters/nico-robin',
         },
         params: { locale: 'en' },
@@ -236,7 +240,10 @@ describe('series-specific structured data and social addresses', () => {
             },
           },
           match: {
-            context: { copy: copyOf(HUNTER_X_HUNTER_SERIES, 'en') },
+            context: {
+              copy: copyOf(HUNTER_X_HUNTER_SERIES, 'en'),
+              series: HUNTER_X_HUNTER_SERIES,
+            },
             pathname,
           },
           params: { locale: 'en' },
@@ -268,7 +275,7 @@ describe('series-specific structured data and social addresses', () => {
     expect(structured).not.toContain(absoluteUrl('/en/characters'))
   })
 
-  it('unfurls an open record with its own card and a covered one with the site’s', () => {
+  it('unfurls an open record with its own card and a covered one with its series’', () => {
     const open = recordAt({
       title: 'Nico Robin',
       description: 'A scholar.',
@@ -296,9 +303,52 @@ describe('series-specific structured data and social addresses', () => {
     )
     expect(covered.meta).toContainEqual({
       property: 'og:image',
-      content: absoluteUrl('/og-card.png'),
+      content: absoluteUrl('/og/site/one-piece/en.png'),
     })
-    expect(JSON.stringify(covered)).not.toContain('/og/')
+    expect(JSON.stringify(covered)).not.toContain('/og/one-piece/')
+  })
+
+  it('unfurls every other page of a series with that series’ card', () => {
+    for (const page of PAGES) {
+      expect(headOf(page.route, page.matched).meta).toContainEqual({
+        property: 'og:image',
+        content: absoluteUrl('/og/site/one-piece/en.png'),
+      })
+    }
+    for (const series of [
+      ONE_PIECE_SERIES,
+      HUNTER_X_HUNTER_SERIES,
+      GAME_OF_THRONES_SERIES,
+    ]) {
+      const card = {
+        property: 'og:image',
+        content: absoluteUrl(`/og/site/${series.slug}/en.png`),
+      }
+
+      expect(
+        headOf(LandingRoute, `/${series.slug}/en/`, series).meta,
+      ).toContainEqual(card)
+      expect(
+        headOf(CharactersRoute, `/${series.slug}/en/characters/`, series).meta,
+      ).toContainEqual(card)
+    }
+  })
+
+  it('unfurls the hub’s pages with the hub’s card in their own language', () => {
+    for (const locale of ['en', 'it'] as const) {
+      const head = describeNamedPage({
+        descriptionKey: 'legal.description',
+        kind: 'index',
+        locale,
+        pathname: `/${locale}/legal`,
+        titleKey: 'legal.pageTitle',
+      })
+
+      expect(head.meta).toContainEqual({
+        property: 'og:image',
+        content: absoluteUrl(`/og/site/${locale}.png`),
+      })
+    }
   })
 
   it('keeps the legal page attached to the series-free hub', () => {

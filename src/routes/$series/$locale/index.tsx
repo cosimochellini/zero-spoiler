@@ -42,6 +42,7 @@ export const Route = createFileRoute('/$series/$locale/')({
       kind: 'landing',
       locale: params.locale,
       pathname: match.pathname,
+      series: match.context.series.slug,
       titleKey: 'site.title',
     })
     const links = [...page.links]

@@ -1,13 +1,14 @@
 // The social pictures there should be, each with the page it is captured
-// from and a digest of that page: the wide card a messaging app unfurls and
-// the square icon a search engine shows. Pure, so the test can hold the
+// from and a digest of that page: a record's wide card a messaging app
+// unfurls and square icon a search engine shows, and the site's own cards
+// (the hub's and each series', `sitePictures`). Pure, so the test can hold the
 // committed files to it without a browser; `og-images.mjs` draws them.
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 
 import { importArchive, ROOT } from './archive-loader.mjs'
-import { drawingSvg, seriesPalette } from './art-sheet.mjs'
+import { drawingSvg, neutralPalette, seriesPalette } from './art-sheet.mjs'
 import { pagedRecords, wordsOf } from './og-words.mjs'
 
 /** @typedef {import('./art-sheet.mjs').Palette} Palette */
@@ -21,8 +22,9 @@ const [
   { hasPage },
   { LOCALES },
   { pageReader },
-  { recordImages },
+  { recordImages, siteImage },
   { withFeatures },
+  { EMBLEMS },
 ] = await Promise.all(
   [
     'data/series/index.ts',
@@ -31,6 +33,7 @@ const [
     'server/archive/reader.server.ts',
     'lib/seo/socialImage.ts',
     'data/features.ts',
+    'components/seriesEmblems.ts',
   ].map((module) => importArchive(module)),
 )
 
@@ -208,6 +211,179 @@ async function seriesPictures(slug) {
 }
 
 /**
+ * The words on the site's own cards, in each locale. The chips name what
+ * follows the bookmark besides the entries themselves (`hub.tour.groups`,
+ * `hub.tour.bonds`), each card only what its series has.
+ */
+const SITE_WORDS = {
+  en: {
+    hub: 'Wikis without spoilers',
+    series: 'The wiki without spoilers',
+    crews: 'Crews',
+    houses: 'Houses',
+    relationships: 'Relationships',
+    nen: 'Nen',
+  },
+  it: {
+    hub: 'Wiki senza spoiler',
+    series: 'La wiki senza spoiler',
+    crews: 'Ciurme',
+    houses: 'Casate',
+    relationships: 'Relazioni',
+    nen: 'Nen',
+  },
+}
+
+/** @type {Record<string, (keyof typeof SITE_WORDS.en)[]>} */
+const SITE_CHIPS = {
+  'hub': ['crews', 'houses', 'relationships', 'nen'],
+  'one-piece': ['crews', 'relationships'],
+  'hunter-x-hunter': ['relationships', 'nen'],
+  'game-of-thrones': ['houses', 'relationships'],
+}
+
+/** The bookmark: a ribbon hung from the top edge, the open part before it. */
+const RIBBON = { width: 30, height: 288, notch: 13 }
+
+/**
+ * The parts every site card shares: the chips, the ribbon and the entries
+ * under fog after it, as markup and as rules.
+ * @param {Palette} palette The card's colours.
+ * @param {number} ribbon Where the ribbon's left edge stands.
+ * @param {string[]} chips The chips' words.
+ * @returns {{ chips: string, after: string, style: string }} The parts.
+ */
+function bookmarkParts(palette, ribbon, chips) {
+  const ghost = `<div class="ghost"><i></i><i></i></div>`
+  const items = chips.map((chip) => `<li>${escapeHtml(chip)}</li>`).join('')
+  return {
+    chips: `<ul class="chips">${items}</ul>`,
+    after: `<div class="ghosts">${ghost}${ghost}</div><div class="fog"></div><div class="ribbon"></div>`,
+    style: [
+      `.chips{display:flex;gap:6px;margin:0;padding:0;list-style:none}`,
+      `.chips li{font:700 9px/1 'JetBrains Mono',monospace;letter-spacing:0.12em;text-transform:uppercase;color:${palette.ink2};border:1px solid ${palette.rule2};border-radius:3px;padding:5px 7px 4px}`,
+      `.ribbon{position:absolute;left:${ribbon}px;top:0;width:${RIBBON.width}px;height:${RIBBON.height}px;background:${palette.accent};clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - ${RIBBON.notch}px),0 100%)}`,
+      `.ghosts{position:absolute;left:${ribbon + RIBBON.width + 22}px;bottom:30px;display:flex;gap:12px}`,
+      `.ghost{width:104px;height:128px;box-sizing:border-box;border:1px solid ${palette.rule};border-radius:4px;background:${palette.paper2};display:flex;flex-direction:column;justify-content:flex-end;gap:7px;padding:14px}`,
+      `.ghost i{display:block;height:8px;width:62%;border-radius:4px;background:${palette.rule}}.ghost i+i{width:38%}`,
+      `.fog{position:absolute;left:${ribbon + RIBBON.width}px;right:0;top:0;bottom:0;background:linear-gradient(90deg,${palette.paper}1a,${palette.paper}b3 55%,${palette.paper})}`,
+    ].join(''),
+  }
+}
+
+/**
+ * The hub's card: the open series, each on its own colours with its hub
+ * emblem, then the bookmark and the fog.
+ * @param {string} locale The card's locale.
+ * @returns {string} The page.
+ */
+function hubCardHtml(locale) {
+  const words = SITE_WORDS[locale]
+  const palette = neutralPalette()
+  // ponytail: the ribbon stands after three tiles; a fourth open series
+  // needs the tiles narrowed or the ribbon moved.
+  const parts = bookmarkParts(
+    palette,
+    434,
+    SITE_CHIPS.hub.map((chip) => words[chip]),
+  )
+  const tiles = OPEN_SERIES.map(({ slug, description }) => {
+    const own = seriesPalette(slug)
+    const art = drawingSvg(
+      { strokes: EMBLEMS[slug] ?? [], tint: 'accent' },
+      own,
+      { x: 0, y: 0, width: 72, height: 90 },
+    )
+    return `<div class="tile" style="background:${own.paper};border-color:${own.rule}"><div class="art">${art}</div><p style="color:${own.ink}">${escapeHtml(description.name[locale])}</p></div>`
+  })
+  return pageOf(
+    CARD,
+    palette,
+    [
+      `<h1 class="mark">Zero Spoiler</h1><p class="line">${escapeHtml(words.hub)}</p>`,
+      `<div class="top">${parts.chips}</div>`,
+      `<div class="tiles">${tiles.join('')}</div>`,
+      parts.after,
+    ].join(''),
+    [
+      parts.style,
+      `.mark{position:absolute;left:32px;top:26px;margin:0;font:800 50px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-0.01em;text-transform:uppercase}`,
+      `.line{position:absolute;left:33px;top:84px;margin:0;font:400 19px/1.2 'Instrument Sans',sans-serif;color:${palette.ink2}}`,
+      `.top{position:absolute;left:33px;top:118px}`,
+      `.tiles{position:absolute;left:32px;bottom:30px;display:flex;gap:12px}`,
+      `.tile{width:120px;height:128px;box-sizing:border-box;border:1px solid;border-radius:4px;display:flex;flex-direction:column;align-items:center;padding:8px 8px 10px}`,
+      `.tile .art{width:72px;height:90px}`,
+      `.tile p{margin:auto 0 0;align-self:flex-start;font:800 12.5px/1.1 'Bricolage Grotesque',sans-serif;letter-spacing:-0.01em}`,
+    ].join(''),
+  )
+}
+
+/**
+ * A series' card: its hub emblem, its name, then the bookmark and the fog,
+ * on its own colours.
+ * @param {string} slug The series' slug.
+ * @param {string} locale The card's locale.
+ * @returns {string} The page.
+ */
+function seriesCardHtml(slug, locale) {
+  const words = SITE_WORDS[locale]
+  const palette = seriesPalette(slug)
+  const series = OPEN_SERIES.find((open) => open.slug === slug)
+  const chips = SITE_CHIPS[slug]
+  if (series === undefined || chips === undefined) {
+    throw new Error(`no site card words for ${slug}: add it to SITE_CHIPS`)
+  }
+  const parts = bookmarkParts(
+    palette,
+    448,
+    chips.map((chip) => words[chip]),
+  )
+  const art = drawingSvg(
+    { strokes: EMBLEMS[slug] ?? [], tint: 'accent' },
+    palette,
+    { x: 0, y: 0, width: 168, height: 210 },
+  )
+  return pageOf(
+    CARD,
+    palette,
+    [
+      `<div class="art">${art}</div>`,
+      `<div class="text"><p class="mark">Zero Spoiler</p>`,
+      `<h1 class="series">${escapeHtml(series.description.name[locale])}</h1>`,
+      `<p class="line">${escapeHtml(words.series)}</p>`,
+      parts.chips,
+      '</div>',
+      parts.after,
+    ].join(''),
+    [
+      parts.style,
+      `.art{position:absolute;left:20px;top:${(CARD.height - 210) / 2}px;width:168px;height:210px}`,
+      `.text{position:absolute;left:204px;width:236px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:10px}`,
+      `.mark{margin:0;font:800 13px/1 'Bricolage Grotesque',sans-serif;letter-spacing:0.08em;text-transform:uppercase;color:${palette.accent}}`,
+      `.series{margin:0;font:800 44px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em;text-wrap:balance}`,
+      `.line{margin:0 0 4px;font:400 17px/1.25 'Instrument Sans',sans-serif;color:${palette.ink2}}`,
+      `.chips{flex-wrap:wrap}`,
+    ].join(''),
+  )
+}
+
+/**
+ * The site's own cards: the hub's and each open series', in every locale,
+ * for every page no record's card covers (`siteImage`).
+ * @returns {Omit<Picture, 'hash'>[]} The cards.
+ */
+function sitePictures() {
+  return LOCALES.flatMap((locale) => [
+    { file: siteImage(locale), ...CARD, html: hubCardHtml(locale) },
+    ...OPEN_SERIES.map(({ slug }) => ({
+      file: siteImage(locale, slug),
+      ...CARD,
+      html: seriesCardHtml(slug, locale),
+    })),
+  ])
+}
+
+/**
  * Every picture of every open series, with the page it is captured from.
  * @returns {Promise<Picture[]>} The pictures, sorted by file.
  */
@@ -215,8 +391,7 @@ export async function picturesOf() {
   const bySeries = await Promise.all(
     OPEN_SERIES.map(({ slug }) => seriesPictures(slug)),
   )
-  return bySeries
-    .flat()
+  return [...bySeries.flat(), ...sitePictures()]
     .map((picture) => ({ ...picture, hash: hashOf(picture.html) }))
     .toSorted((a, b) => a.file.localeCompare(b.file))
 }
