@@ -162,7 +162,13 @@ const DOT = '0.75rem'
 
 const styles = stylex.create({
   index: { gap: space.xl, display: 'grid' },
-  sagas: { gap: space.xl, display: 'grid' },
+  sagas: {
+    margin: 0,
+    padding: 0,
+    gap: space.xl,
+    display: 'grid',
+    listStyleType: 'none',
+  },
   saga: { gap: space.md, display: 'grid' },
   sagaName: {
     color: color.ink,
@@ -175,11 +181,13 @@ const styles = stylex.create({
   },
   // The story's line: a hairline down the left, the stations hung on it.
   line: {
+    margin: 0,
     gap: space.sm,
     borderInlineStartColor: color.rule2,
     borderInlineStartStyle: 'solid',
     borderInlineStartWidth: rule.hair,
     display: 'grid',
+    listStyleType: 'none',
     marginInlineStart: LINE_INSET,
     paddingInlineStart: space.lg,
   },
