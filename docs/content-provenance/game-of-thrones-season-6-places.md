@@ -125,8 +125,10 @@ gains its first place, in either medium.
   Windblown's camp near Astapor (The Windblown), the Yunkish camp outside
   Meereen (Tyrion X–XII), the crofters' village in the wolfswood (The King's
   Prize, The Sacrifice), the abandoned village of the prologue, the
-  Brotherhood's and Brother Ray's settlements in the show (57), the ruins of Ny
-  Sar, passed in Tyrion IV.
+  Brotherhood's and Brother Ray's settlements in the show (57).
+- **Named but only passed**: the ruins of Ny Sar, named in Tyrion IV's synopsis
+  (286) as the boat goes by; no scene is set there, so the story never visits it
+  (owner check).
 - **Regions and lands**: Slaver's Bay, the Gulf of Grief, the Dothraki sea's
   hills, Cape Wrath, the Three Sisters and Sweetsister (their town is filed),
   the Bite, the Velvet Hills.
