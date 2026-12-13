@@ -53,7 +53,8 @@ for this project, and no official artwork is used.
 - **Show anyway.** A reader can lift the fog from one entry by hand.
 - **Routes.** `/<locale>` is the hub and holds the legal page.
   `/<series>/<locale>/…` holds a series: home, characters, places and, where the
-  series has them, devil fruits or Nen abilities, ranks and filler episodes.
+  series has them, devil fruits or Nen abilities, ranks, filler episodes and
+  arcs.
 
 ## Capabilities and Constraints
 

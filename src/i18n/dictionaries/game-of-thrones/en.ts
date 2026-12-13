@@ -37,6 +37,7 @@ export const gameOfThronesEn = {
     'A {series} season that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'arc.back': 'All seasons',
   'arc.notFoundTitle': 'Season not found',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.notFoundBody':
     'There is no season at this address. The seasons page lists all of them.',
   'debut.also': 'Also first seen in this season',

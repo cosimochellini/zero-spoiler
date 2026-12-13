@@ -123,8 +123,8 @@ describe('a sitemap with more than one series', () => {
     expect(xml).toContain(
       `${SITE_ORIGIN}/test-series/en/arcs/romance-dawn</loc>`,
     )
-    // No series opens its arc pages yet (#2000, #2001, #2002).
-    expect(xml).not.toContain(`${SITE_ORIGIN}/one-piece/en/arcs`)
+    // Hunter x Hunter opens its arc pages in #2001.
+    expect(xml).not.toContain(`${SITE_ORIGIN}/hunter-x-hunter/en/arcs`)
   })
 
   it('lists the abilities of a series that files the kind', async () => {

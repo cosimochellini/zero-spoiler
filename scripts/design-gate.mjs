@@ -63,14 +63,12 @@ import { setTimeout as sleep } from 'node:timers/promises'
 import { fileURLToPath } from 'node:url'
 
 import {
-  bookmarkedPageProblem,
-  bookmarkProblem,
   detectWithRetry,
   judge,
-  pageProblem,
   pagesOf,
   refusedWaivers,
 } from './design-gate.rules.mjs'
+import * as pageState from './design-gate.served.mjs'
 import { scanTokens, TOKEN_VIEWPORT } from './design-gate.tokens.mjs'
 
 const EXIT_CLEAN = 0
@@ -80,7 +78,6 @@ const EXIT_TOOL_FAILURE = 2
 const SIGNAL_EXITS = { SIGINT: 130, SIGTERM: 143 }
 
 const VIEWPORTS = ['390x844', '1440x900']
-const LOCALE = 'en'
 const HOST = '127.0.0.1'
 const READY_TIMEOUT_MS = 60_000
 const READY_POLL_MS = 250
@@ -105,6 +102,8 @@ const SAMPLES = {
     characters: 'monkey-d-luffy',
     places: 'water-seven',
     fruits: 'gum-gum-fruit',
+    // Open at ep 500 with every band and the stories (#2000).
+    arcs: 'enies-lobby-arc',
     indexes: ['filler', 'ranks'],
   },
   'hunter-x-hunter': {
@@ -274,7 +273,7 @@ async function serve() {
  */
 async function pageAnswer(url) {
   const answer = await ask(url)
-  return { problem: pageProblem(answer), html: answer.html }
+  return { problem: pageState.pageProblem(answer), html: answer.html }
 }
 
 /**
@@ -287,13 +286,14 @@ async function pageAnswer(url) {
  */
 async function bookmarkedAnswer(origin, page) {
   const redirect = await ask(`${origin}${page.path}?ep=${page.ep}`)
-  const problem = bookmarkProblem(page, redirect)
-  if (problem !== null) {
-    return { problem, html: '' }
+  const refused = pageState.bookmarkProblem(page, redirect)
+  if (refused !== null) {
+    return { problem: refused, html: '' }
   }
   const [cookie] = redirect.setCookie.split(';', 1)
   const answer = await ask(origin + redirect.location, cookie)
-  return { problem: bookmarkedPageProblem(page, answer), html: answer.html }
+  const problem = pageState.bookmarkedPageProblem(page, answer)
+  return { problem, html: answer.html }
 }
 
 /**
@@ -380,7 +380,7 @@ async function detect(viewport, urls, cwd = repositoryRoot) {
  * @returns {Promise<object[]>} Every raw finding.
  */
 async function scan(origin, sitemap) {
-  const pages = pagesOf(sitemap, SAMPLES, LOCALE)
+  const pages = pagesOf(sitemap, SAMPLES, 'en')
   const served = await assertServed(origin, pages)
   const addresses = served.map(({ address }) => address)
   const landing = addresses.slice(0, pages.landing.length)

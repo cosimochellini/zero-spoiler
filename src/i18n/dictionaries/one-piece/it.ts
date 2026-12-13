@@ -15,9 +15,11 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'arcs.title': 'Saghe',
   'arcs.pageTitle': 'Saghe | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Le saghe di One Piece nell’ordine della storia, ognuna nascosta fino all’episodio in cui comincia.',
-  'arcs.count': '{count} saghe',
-  'arcs.countOne': '1 saga',
+    'Le saghe di One Piece in ordine, con i personaggi, i luoghi e i frutti del diavolo che compaiono per la prima volta in ognuna. Ogni saga è nascosta fino all’episodio in cui comincia.',
+  'arcs.count':
+    '{count} saghe, nell’ordine della storia. Ognuna si apre all’episodio in cui comincia.',
+  'arcs.countOne': '1 saga. Si apre all’episodio in cui comincia.',
+  'arc.pageTitle': '{name} | Saghe | {series} | Zero Spoiler',
   'arc.foggedName': 'Una saga nella nebbia',
   'arc.foggedTitle': 'Una saga nella nebbia | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':

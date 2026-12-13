@@ -117,6 +117,7 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
     'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le saghe',
   'arc.notFoundTitle': 'Saga non trovata',
+  'arc.pageTitle': '{name} | Saghe | {series} | Zero Spoiler',
   'arc.notFoundBody':
     'A questo indirizzo non c’è nessuna saga. Le trovi tutte nella pagina Saghe.',
   'debut.also': 'Altre prime apparizioni di questa saga',

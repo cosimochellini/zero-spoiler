@@ -47,7 +47,8 @@ site.
   130 devil fruits and 40 places. The Ranks page shows who holds the ranks in
   about fifteen groups, such as the Emperors and the Marines. When filler is
   close, the landing page warns you, and the Filler episodes page lists every
-  one.
+  one. Each arc has a page with the characters, places and devil fruits that
+  first appear in it.
 - **Hunter x Hunter**, from the Hunter Exam to Kakin, up to its latest chapter:
   about 330 characters, 30 Nen abilities and 40 places. The abilities page
   groups the Nen abilities by Nen type.

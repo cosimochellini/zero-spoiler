@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { loadMapWorld } from '~/components/maps'
+import { arcTableOf } from '~/data/arcs'
 import { SERIES } from '~/data/series'
 import { characters } from '~/data/series/one-piece/characters'
 import { fruits } from '~/data/series/one-piece/fruits'
@@ -15,7 +16,8 @@ import { hasRegionPages, regionPagesOf, sitemapXml } from './sitemap.server'
 /** The series filed but not open: none once every series has opened. */
 const CLOSED = SERIES.filter(({ open }) => !open)
 
-const SECTION_COUNT = 6
+/** One Piece's indexes: its home, characters, fruits, places, filler, ranks and arcs. */
+const SECTION_COUNT = 7
 const LOCALE_COUNT = 2
 
 const document = await sitemapXml()
@@ -250,9 +252,36 @@ describe('the sitemap', () => {
         + characters.length
         + fruits.length
         + places.length
-        + ships.length)
+        + ships.length
+        + arcTableOf(loadedSeries('one-piece').archive).arcs.length)
         * LOCALE_COUNT,
     )
+  })
+
+  it('lists One Piece’s arc pages with no picture, and no other series’ (#2000)', () => {
+    const entries = document.split('<url>')
+    for (const locale of ['en', 'it']) {
+      expect(locations()).toContain(`${SITE_ORIGIN}/one-piece/${locale}/arcs`)
+      const page = `${SITE_ORIGIN}/one-piece/${locale}/arcs/enies-lobby-arc`
+      expect(locations()).toContain(page)
+      expect(
+        entries.find((entry) => entry.includes(`<loc>${page}</loc>`)),
+      ).not.toContain('<image:')
+      // The East Blue Saga, filed as an arc, has no page (#2037).
+      expect(locations()).not.toContain(
+        `${SITE_ORIGIN}/one-piece/${locale}/arcs/east-blue`,
+      )
+      // Opened by #2001 and #2002.
+      expect(document).not.toContain(
+        `${SITE_ORIGIN}/hunter-x-hunter/${locale}/arcs`,
+      )
+      expect(document).not.toContain(
+        `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs`,
+      )
+    }
+    expect(
+      locations().filter((url) => url.includes('/one-piece/en/arcs/')),
+    ).toHaveLength(33)
   })
 
   it('carries both ships’ pages, in both languages', () => {

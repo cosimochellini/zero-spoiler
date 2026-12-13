@@ -117,6 +117,7 @@ export const hunterXHunterEn = {
     'A {series} arc that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'arc.back': 'All arcs',
   'arc.notFoundTitle': 'Arc not found',
+  'arc.pageTitle': '{name} | Arcs | {series} | Zero Spoiler',
   'arc.notFoundBody':
     'There is no arc at this address. The arcs page lists all of them.',
   'debut.also': 'Also first seen in this arc',
