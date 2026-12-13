@@ -6,11 +6,13 @@
 
 import type {
   CharacterView,
+  ChronicleEntry,
   CoveredRecord,
   DocumentHead,
   PageUnit,
   RecordView,
   Slot,
+  StorySubject,
 } from '~/lib/view/records'
 
 /**
@@ -83,6 +85,28 @@ export interface ArcBands {
    * named or shown in the stretch; none for a series that files neither.
    */
   powers: RecordView[]
+  /** The chronicle stories told in the stretch, up to the bookmark (#1999). */
+  stories: ArcStories
+}
+
+/**
+ * One story told in an arc: a chronicle entry, and every character whose
+ * chronicle tells it. A story several chronicles file at the same gate under
+ * the same English title is one event, sent once with all of them.
+ */
+export interface ArcStory extends ChronicleEntry {
+  subjects: StorySubject[]
+}
+
+/**
+ * The stories told in an open arc that the reader has reached, in story
+ * order: the first few whole, and how many more the reader's button asks for
+ * (`loadArcStories`). Only reached stories are counted: a story past the
+ * bookmark is in neither, so this is no count of fog.
+ */
+export interface ArcStories {
+  entries: ArcStory[]
+  rest: number
 }
 
 /**

@@ -550,9 +550,15 @@ export interface ShelfView {
   total: number
 }
 
+/** A character whose chronicle tells a story: the id and the name, to link. */
+export interface StorySubject {
+  id: string
+  name: string
+}
+
 /** One story on the home page: a reached entry, and whose page it leads to. */
 export interface HomeStory extends ChronicleEntry {
-  subject: { id: string; name: string }
+  subject: StorySubject
 }
 
 /**

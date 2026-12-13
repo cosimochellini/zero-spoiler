@@ -1,6 +1,10 @@
 import * as stylex from '@stylexjs/stylex'
 import { type ReactElement, type ReactNode, useId } from 'react'
 
+import {
+  CharacterChronicle,
+  type CharacterChronicleProps,
+} from '~/components/CharacterChronicle'
 import { styles as grid } from '~/components/CharacterGrid.styles'
 import { CharacterTile } from '~/components/CharacterTile'
 import { FogRun } from '~/components/FogRun'
@@ -15,16 +19,20 @@ import { color, font, leading, space, text } from '~/styles/tokens.stylex'
 /** What first appears in the arc, as the server split it at the bookmark. */
 export interface ArcBandsProps {
   bands: Bands
+  /** Asks the server for the reached stories the page left out. */
+  loadStories?: CharacterChronicleProps['loadRest']
 }
 
 /**
  * What first appears in an open arc (#1998): who, where, and the devil
  * fruits or Nen abilities, each band headed by how many of them the reader
- * has reached. A band with nothing open is not drawn; every covered entry of
- * all three is the one block of fog at the foot, so a count past the
- * bookmark is said once, as a number with no kind.
+ * has reached; then the stories told in it (#1999). A band with nothing open
+ * is not drawn; every covered entry of the first three is the one block of
+ * fog at the foot, so a count past the bookmark is said once, as a number
+ * with no kind. A covered story is in no band and no count, as on a
+ * character's page.
  */
-export function ArcBands({ bands }: ArcBandsProps): ReactElement {
+export function ArcBands({ bands, loadStories }: ArcBandsProps): ReactElement {
   const t = useSeriesT()
   const fruits = useSeriesT('one-piece')
   const abilities = useSeriesT('hunter-x-hunter')
@@ -63,6 +71,17 @@ export function ArcBands({ bands }: ArcBandsProps): ReactElement {
           records={bands.powers}
         />
       )}
+      <Band
+        at={4}
+        count={bands.stories.entries.length + bands.stories.rest}
+        many={t('arc.stories')}
+        one={t('arc.story')}
+      >
+        <CharacterChronicle
+          chronicle={bands.stories}
+          loadRest={loadStories}
+        />
+      </Band>
       <FogRun covered={bands.covered} />
     </>
   )

@@ -1,17 +1,21 @@
+import { byNumber, byValue } from 'sort-es'
+
 import { arcTableOf, type PagedArc } from '~/data/arcs'
-import type { Entity } from '~/data/types'
+import type { Entity, FiledStory } from '~/data/types'
 import type { Source } from '~/lib/progress/spoiler'
 import type {
   ArcBands,
   ArcIndexView,
   ArcPage,
   ArcSagaView,
+  ArcStory,
   ArcTileView,
   ArcView,
 } from '~/lib/view/arcs'
 import type { RecordView } from '~/lib/view/records'
 
-import { debutsIn, firstIn } from './debut.server'
+import { characterName, CHRONICLE_OPEN, segmentsOf } from './chronicle.server'
+import { debutsIn, firstIn, inSpan } from './debut.server'
 import { entityForHandle } from './handle.server'
 import { headFor, type HeadKeys } from './head.server'
 import { characterOf, deferredOf, recordOf } from './project.server'
@@ -183,6 +187,8 @@ function bandsOf(paged: PagedArc, r: Reader): ArcBands {
     recordOf,
   )
 
+  const stories = eventsIn(paged, r)
+
   return {
     covered: [...debuts.covered, ...places.covered, ...powers.covered].toSorted(
       (a, b) => r.threshold(a) - r.threshold(b),
@@ -190,7 +196,103 @@ function bandsOf(paged: PagedArc, r: Reader): ArcBands {
     debuts: inlineFirst(debuts.open, INLINE_DEBUTS),
     places: inlineFirst(places.open, INLINE_BAND),
     powers: inlineFirst(powers.open, INLINE_BAND),
+    stories: {
+      entries: stories
+        .slice(0, CHRONICLE_OPEN)
+        .map((event) => arcStoryOf(event, r)),
+      rest: Math.max(0, stories.length - CHRONICLE_OPEN),
+    },
   }
+}
+
+/** One event told in an arc: the story shown, and whose chronicles tell it. */
+interface ArcEvent {
+  subjects: Entity[]
+  told: FiledStory
+}
+
+/**
+ * The stories told in an arc's stretch that the reader has reached (#1999),
+ * in story order (the reader's unit, ties in the archive's order), each
+ * event once. A story's date is its gate, the later of its own and its
+ * subject's, so it opens here no sooner than on the character's page.
+ *
+ * Stories several chronicles file at the same gate under the same English
+ * title are one event (owner, #1999): the first in the archive's order is
+ * shown, with every subject. The English title, so both locales merge the
+ * same stories; the whole gate, so an event opens all at once. Covered
+ * stories are left out, count and all, as on a character's page.
+ *
+ * ponytail: the copy's stories are filtered afresh on every request, under
+ * 0.1 ms for the largest copy; only the stories sent are cut into links. A
+ * per-copy table of each arc's events is the upgrade if a killed-request
+ * report (#1887) names the page. Two tellings of one scene under different
+ * titles stay apart until stories carry an explicit shared key.
+ */
+function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
+  const span = paged.stretch[unitOf(r)]
+  if (span === undefined) {
+    return []
+  }
+  const told = r.archive.stories.filter(
+    ({ gate }) => r.sees(gate) && inSpan(span, r.threshold(gate)),
+  )
+  return eventsOf(told).toSorted(
+    byValue(({ told: first }) => r.threshold(first.gate), byNumber()),
+  )
+}
+
+/**
+ * Stories gathered into events, in the order given: one per gate (source
+ * included) and English title, shown as the first one filed.
+ */
+function eventsOf(stories: FiledStory[]): ArcEvent[] {
+  const events: ArcEvent[] = []
+  const byKey = new Map<string, ArcEvent>()
+  for (const filed of stories) {
+    const { revealedAtChapter, revealedAtEpisode, source } = filed.gate
+    const key = `${String(revealedAtEpisode)}:${String(revealedAtChapter)}:${source ?? ''}:${filed.story.title.en}`
+    const event = byKey.get(key)
+    if (event === undefined) {
+      const first = { subjects: [filed.character], told: filed }
+      byKey.set(key, first)
+      events.push(first)
+    } else {
+      event.subjects.push(filed.character)
+    }
+  }
+  return events
+}
+
+/**
+ * An event as the page prints it, in the reader's language, its markers
+ * resolved as a character's chronicle resolves them.
+ */
+function arcStoryOf({ subjects, told }: ArcEvent, r: Reader): ArcStory {
+  return {
+    ...told.gate,
+    title: told.story.title[r.locale],
+    body: segmentsOf(told.story.body[r.locale], characterName(r)),
+    subjects: subjects.map((character) => ({
+      id: character.id,
+      name: character.name[r.locale],
+    })),
+  }
+}
+
+/**
+ * The reached stories of an open arc its page left for the reader's button,
+ * cut at the same bookmark. None for an id that is no arc with a page, or an
+ * arc the reader has not reached: its page sends no stories either.
+ */
+export function arcStoriesRest(id: string, r: Reader): ArcStory[] {
+  const paged = arcTableOf(r.archive).byId.get(id)
+
+  return paged === undefined || !r.sees(paged.arc) ?
+      []
+    : eventsIn(paged, r)
+        .slice(CHRONICLE_OPEN)
+        .map((event) => arcStoryOf(event, r))
 }
 
 /** A band's tiles, the drawings past the first few left for the page to ask for. */

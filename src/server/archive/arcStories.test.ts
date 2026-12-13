@@ -1,0 +1,205 @@
+import { describe, expect, it } from 'vitest'
+
+import type { SeriesArchive } from '~/data/types'
+import type { Locale } from '~/i18n/locales'
+import type { Bookmark } from '~/lib/progress/episode'
+import type { ArcStory } from '~/lib/view/arcs'
+import { loadedSeries } from '~/test/series'
+
+import { arcPage, arcStoriesRest } from './arcs.server'
+import { CHRONICLE_OPEN } from './chronicle.server'
+import { pageReader, type Reader, readerFor } from './reader.server'
+
+/**
+ * The chronicle stories an arc's page tells (#1999), against pins read off
+ * the wikis through the MediaWiki API: which stories a bookmark inside the
+ * arc reaches, in what order, and the events several chronicles file once.
+ */
+
+const ONE_PIECE = loadedSeries('one-piece').archive
+const HUNTER = loadedSeries('hunter-x-hunter').archive
+
+const episode = (count: number): NonNullable<Bookmark> => ({
+  mode: 'episode',
+  episode: count,
+})
+const chapter = (count: number): NonNullable<Bookmark> => ({
+  mode: 'chapter',
+  chapter: count,
+})
+
+/** Every story an open arc's page tells a reader: the page's and the rest. */
+function storiesFor(id: string, r: Reader): ArcStory[] {
+  const stories = arcPage(id, r)?.detail.bands?.stories
+  if (stories === undefined) {
+    throw new Error(`${id} has no stories for this reader`)
+  }
+  const rest = arcStoriesRest(id, r)
+  expect(rest).toHaveLength(stories.rest)
+  return [...stories.entries, ...rest]
+}
+
+/** Where a reader stands and reads, for `storiesAt`. */
+interface At {
+  bookmark: Bookmark
+  locale?: Locale
+}
+
+/** The stories of an arc for a reader at a bookmark, in English by default. */
+const storiesAt = (
+  archive: SeriesArchive,
+  id: string,
+  { bookmark, locale = 'en' }: At,
+): ArcStory[] => storiesFor(id, readerFor(archive, bookmark, locale))
+
+/** Each story's subjects, by id. */
+const subjectsOf = (stories: ArcStory[]): string[][] =>
+  stories.map(({ subjects }) => subjects.map(({ id }) => id))
+
+/** The stories whose subjects include a character. */
+const toldBy = (stories: ArcStory[], id: string): ArcStory[] =>
+  stories.filter(({ subjects }) =>
+    subjects.some((subject) => subject.id === id),
+  )
+
+/** The stories under one title. */
+const titled = (stories: ArcStory[], title: string): ArcStory[] =>
+  stories.filter((story) => story.title === title)
+
+/**
+ * Greed Island (ep 59–75, ch 120–185): the six Phantom Troupe members swim
+ * ashore and Razor sends them off with a creators' card in chapter 145, told
+ * in episode 65 (2011) (Hunter x Hunter Wiki, Chapter 145). Each of the six
+ * chronicles files it, at that pair and under one title.
+ */
+const ASHORE = 'Arriving by sea'
+const TROUPE = [
+  'shizuku',
+  'feitan',
+  'franklin',
+  'phinks',
+  'shalnark',
+  'kortopi',
+]
+
+/** The Troupe's landing among Greed Island's stories at a bookmark. */
+const ashoreAt = (bookmark: Bookmark): ArcStory[] =>
+  titled(storiesAt(HUNTER, 'greed-island-arc', { bookmark }), ASHORE)
+
+/**
+ * Kakin, the manga's alone. Chapter 376 (Hunter x Hunter Wiki): Benjamin and
+ * Camilla stand trial; Camilla's and Cleapatro's chronicles file it.
+ */
+const trialAt = (count: number): ArcStory[] =>
+  titled(
+    storiesAt(HUNTER, 'kakin-arc', { bookmark: chapter(count) }),
+    'The trial',
+  )
+
+describe('an arc page’s stories', () => {
+  it('cuts the stories past a bookmark inside the arc, and the names they link', () => {
+    // Enies Lobby (ep 264–312, ch 375–430). Episode 276 (One Piece Wiki):
+    // Olvia comes back to Ohara and her shot grazes Spandine; both chronicles
+    // file it there, each linking the other.
+    const before = storiesAt(ONE_PIECE, 'enies-lobby-arc', {
+      bookmark: episode(275),
+    })
+    const at = storiesAt(ONE_PIECE, 'enies-lobby-arc', {
+      bookmark: episode(276),
+    })
+
+    for (const word of ['spandine', 'Spandine', 'nico-olvia', 'Olvia']) {
+      expect(JSON.stringify(before)).not.toContain(word)
+      expect(JSON.stringify(at)).toContain(word)
+    }
+    expect(toldBy(at, 'nico-olvia').map(({ title }) => title)).toStrictEqual([
+      'The only one who came back',
+    ])
+    expect(toldBy(at, 'spandine').map(({ title }) => title)).toStrictEqual([
+      'A shot through the sleeve',
+    ])
+  })
+
+  it('tells an event several chronicles file once, with every subject', () => {
+    for (const bookmark of [episode(65), chapter(145)]) {
+      const ashore = ashoreAt(bookmark)
+
+      expect(subjectsOf(ashore)).toStrictEqual([TROUPE])
+      expect(ashore[0]).toMatchObject({
+        revealedAtEpisode: 65,
+        revealedAtChapter: 145,
+      })
+    }
+    expect(ashoreAt(episode(64))).toStrictEqual([])
+    expect(ashoreAt(chapter(144))).toStrictEqual([])
+  })
+
+  it('merges by the English title, so both locales tell the event once', () => {
+    // Episode 316 (One Piece Wiki): Shanks boards Whitebeard's ship. Episode
+    // 405: Kuma sends the crew off one by one; the two chronicles' Italian
+    // titles differ.
+    for (const locale of ['en', 'it'] as const) {
+      const meeting = toldBy(
+        storiesAt(ONE_PIECE, 'post-enies-lobby', {
+          bookmark: episode(316),
+          locale,
+        }),
+        'shanks',
+      )
+      const scattered = toldBy(
+        storiesAt(ONE_PIECE, 'sabaody', { bookmark: episode(405), locale }),
+        'bartholomew-kuma',
+      ).filter(({ revealedAtEpisode }) => revealedAtEpisode === 405)
+
+      expect(subjectsOf(meeting)).toStrictEqual([['shanks', 'edward-newgate']])
+      expect(subjectsOf(scattered)).toStrictEqual([
+        ['monkey-d-luffy', 'bartholomew-kuma'],
+      ])
+    }
+    const before = storiesAt(ONE_PIECE, 'post-enies-lobby', {
+      bookmark: episode(315),
+    })
+    expect(toldBy(before, 'edward-newgate')).toStrictEqual([])
+  })
+
+  it('tells the stories in story order, the first few whole', () => {
+    const r = readerFor(ONE_PIECE, episode(312), 'en')
+    const stories = storiesFor('enies-lobby-arc', r)
+    const sent = arcPage('enies-lobby-arc', r)?.detail.bands?.stories
+    const episodes = stories.map(({ revealedAtEpisode }) => revealedAtEpisode)
+    const titles = stories.map(({ title }) => title)
+
+    expect(sent?.entries).toHaveLength(CHRONICLE_OPEN)
+    expect(episodes).toStrictEqual(episodes.toSorted((a, b) => a - b))
+    // Episodes 264–267: Sodom and Gomorrah carry the crew over the gate.
+    expect(titles.slice(0, 3)).toStrictEqual([
+      'Over the fence',
+      'Pinning a giant',
+      'A giant on a rope',
+    ])
+    expect(new Set(titles)).toHaveProperty('size', stories.length)
+  })
+
+  it('counts a chapter reader’s stories in chapters', () => {
+    expect(trialAt(375)).toStrictEqual([])
+    expect(subjectsOf(trialAt(376))).toStrictEqual([
+      ['camilla-hui-guo-rou', 'cleapatro'],
+    ])
+  })
+
+  it('sends no story for a covered arc, an id with no page, or none reached', () => {
+    const r = readerFor(ONE_PIECE, episode(100), 'en')
+
+    expect(arcPage('enies-lobby-arc', r)?.detail.bands).toBeUndefined()
+    expect(arcStoriesRest('enies-lobby-arc', r)).toStrictEqual([])
+    expect(arcStoriesRest('monkey-d-luffy', r)).toStrictEqual([])
+    // With no bookmark the page stands at the arc's own first point, which
+    // no Enies Lobby story is filed at in both units.
+    expect(
+      storiesFor(
+        'enies-lobby-arc',
+        pageReader(ONE_PIECE, null, { id: 'enies-lobby-arc', locale: 'en' }),
+      ),
+    ).toStrictEqual([])
+  })
+})
