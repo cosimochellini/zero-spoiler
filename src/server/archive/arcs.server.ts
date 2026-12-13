@@ -11,7 +11,7 @@ import type {
 } from '~/lib/view/arcs'
 import type { RecordView } from '~/lib/view/records'
 
-import { debutsIn } from './debut.server'
+import { debutsIn, firstIn } from './debut.server'
 import { entityForHandle } from './handle.server'
 import { headFor, type HeadKeys } from './head.server'
 import { characterOf, deferredOf, recordOf } from './project.server'
@@ -157,20 +157,15 @@ export function arcPage(id: string, r: Reader): ArcPage | undefined {
  * with no stretch in the reader's unit lists no debut and no power.
  *
  * ponytail: every request filters the copy's characters, places and powers
- * afresh, a few hundred records at well under a millisecond; a per-copy
- * table of members (as `arcTableOf`) is the upgrade if a killed-request
+ * afresh. That projection is cheap (under 0.1 ms for Kakin at chapter 400,
+ * 148 debuts); rendering the page dominates, about 16 ms of wall time for
+ * the same page on `vite preview`, against 13 ms for One Piece's characters
+ * list. Debuts are not capped (owner, #1996). A per-copy table of members
+ * (as `arcTableOf`) and a lighter tile are the upgrades if a killed-request
  * report (#1887) ever names this page.
  */
 function bandsOf(paged: PagedArc, r: Reader): ArcBands {
   const span = paged.stretch[unitOf(r)]
-  const inSpan = (entity: Entity): boolean => {
-    const here = r.threshold(entity)
-    return (
-      span !== undefined
-      && here >= span.first
-      && (span.last === undefined || here <= span.last)
-    )
-  }
   const debuts = r.split(
     span === undefined ? [] : debutsIn(span, r),
     characterOf,
@@ -182,9 +177,9 @@ function bandsOf(paged: PagedArc, r: Reader): ArcBands {
     recordOf,
   )
   const powers = r.split(
-    [...r.archive.fruits, ...r.archive.abilities].filter((power) =>
-      inSpan(power),
-    ),
+    span === undefined ?
+      []
+    : firstIn(span, [...r.archive.fruits, ...r.archive.abilities], r),
     recordOf,
   )
 

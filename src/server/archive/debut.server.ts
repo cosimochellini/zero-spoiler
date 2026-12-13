@@ -70,9 +70,22 @@ export function debutOf(entity: Entity, r: Reader): Debuted {
  * to the record, and an arc's own page, its whole stretch (#1998). Every
  * character of `at`'s copy, open or not; the caller gates them.
  */
-export function debutsIn({ first, last }: ArcSpan, at: Reader): Entity[] {
-  return at.archive.characters.filter((character) => {
-    const here = at.threshold(character)
+export function debutsIn(span: ArcSpan, at: Reader): Entity[] {
+  return firstIn(span, at.archive.characters, at)
+}
+
+/**
+ * The records among `records` whose threshold in `at`'s unit lies in a
+ * stretch, both ends inclusive, in the order given: the one rule an arc's
+ * debuts and its fruits or abilities are both counted by.
+ */
+export function firstIn(
+  { first, last }: ArcSpan,
+  records: Entity[],
+  at: Reader,
+): Entity[] {
+  return records.filter((record) => {
+    const here = at.threshold(record)
     return here >= first && (last === undefined || here <= last)
   })
 }

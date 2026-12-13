@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
 import { arcTableOf } from '~/data/arcs'
-import type { SeriesArchive } from '~/data/types'
+import { withFeatures } from '~/data/features'
+import type { Entity, SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import { type Source, thresholdIn } from '~/lib/progress/spoiler'
 import type { ArcBands } from '~/lib/view/arcs'
@@ -52,12 +53,19 @@ const byText = (a: string, b: string): number => a.localeCompare(b)
 const ids = (band: Pick<RecordView, 'id'>[]): string[] =>
   band.map(({ id }) => id)
 
-/** How many entries the bands hold, open and covered. */
-const sizeOf = (bands: ArcBands): number =>
-  bands.debuts.length
-  + bands.places.length
-  + bands.powers.length
-  + bands.covered.length
+/** Whether a record opens in chapters 189–318, past a reader at 188. */
+const isAhead = (record: Entity): boolean =>
+  record.revealedAtChapter > 188 && record.revealedAtChapter <= 318
+
+/** Each covered entry's kind and threshold in a bookmark's unit. */
+const unitPairs = (
+  bands: ArcBands,
+  bookmark: NonNullable<Bookmark>,
+): string[] =>
+  bands.covered.map(
+    (covered) =>
+      `${covered.kind} ${String(bookmark.mode === 'chapter' ? covered.revealedAtChapter : covered.revealedAtEpisode)}`,
+  )
 
 /** Where a covered entry opens, as the pins write it. */
 const pairs = (bands: ArcBands): string[] =>
@@ -167,29 +175,74 @@ describe('an arc page’s bands', () => {
   })
 
   /**
-   * Heavens Arena, from the Hunter x Hunter Wiki: Kastro debuts in chapter 52
-   * and episode 31 (2011); Gido sets Battle Waltz spinning in chapter 49 and
-   * episode 29 (2011).
+   * Heavens Arena (ep 27–36, ch 44–63), from the Hunter x Hunter Wiki:
+   * Kastro debuts in chapter 52 and episode 31 (2011); Gido sets Battle
+   * Waltz spinning in chapter 49 and episode 29 (2011). Each is covered a
+   * point before its gate and open at it, in both units.
    */
-  it('lists Nen abilities as Hunter x Hunter’s powers', () => {
-    const bands = bandsAt(HUNTER, 'heavens-arena-arc', episode(36))
+  it.each([
+    { id: 'kastro', band: 'debuts', kind: 'character', gate: episode(31) },
+    { id: 'kastro', band: 'debuts', kind: 'character', gate: chapter(52) },
+    { id: 'battle-waltz', band: 'powers', kind: 'ability', gate: episode(29) },
+    { id: 'battle-waltz', band: 'powers', kind: 'ability', gate: chapter(49) },
+  ] as const)('opens $id in its $band at its own gate', (pin) => {
+    const at = pin.gate.mode === 'chapter' ? pin.gate.chapter : pin.gate.episode
+    const before =
+      pin.gate.mode === 'chapter' ? chapter(at - 1) : episode(at - 1)
+    const early = bandsAt(HUNTER, 'heavens-arena-arc', before)
+    const open = bandsAt(HUNTER, 'heavens-arena-arc', pin.gate)
 
-    expect(ids(bands.debuts)).toContain('kastro')
-    expect(ids(bands.powers)).toContain('battle-waltz')
+    expect(ids(early[pin.band])).not.toContain(pin.id)
+    expect(unitPairs(early, pin.gate)).toContain(`${pin.kind} ${String(at)}`)
+    expect(ids(open[pin.band])).toContain(pin.id)
+  })
+
+  /**
+   * The Succession Contest is the manga's alone (from chapter 340, pinned in
+   * `arcs.test.ts`). The Hunter x Hunter Wiki has Tserriednich first in
+   * chapter 343, in a photograph.
+   */
+  it('lists a manga-only arc for a chapter reader and nobody else', () => {
+    const viewer = readerFor(HUNTER, episode(148), 'en')
+
+    expect(arcPage('kakin-arc', viewer)).toBeUndefined()
+
+    const before = bandsAt(HUNTER, 'kakin-arc', chapter(342))
+    const at = bandsAt(HUNTER, 'kakin-arc', chapter(343))
+
+    expect(ids(before.debuts)).not.toContain('tserriednich-hui-guo-rou')
+    expect(unitPairs(before, chapter(343))).toContain('character 343')
+    expect(ids(at.debuts)).toContain('tserriednich-hui-guo-rou')
   })
 
   /**
    * Kurt is named in episode 77 (2011) alone, which the manga never does
    * (`chimera-ant-ngl.ts`): an anime viewer meets him in the Chimera Ant
-   * arc's debuts, and a manga reader neither meets nor counts him.
+   * arc's debuts, and a manga reader neither meets nor counts him. The
+   * arc runs chapters 186–318 (the Hunter x Hunter Wiki's arc box); a
+   * reader at chapter 188 is covered exactly what opens in 189–318 and is
+   * told by the manga, counted here from the whole archive, not the
+   * reader's copy.
    */
   it('leaves out a character the reader’s medium does not tell, count included', () => {
+    const whole = withFeatures(HUNTER)
+    const later = [
+      ...whole.characters.filter((record) => isAhead(record)),
+      ...whole.abilities.filter((record) => isAhead(record)),
+      ...whole.places.filter(
+        (place) =>
+          whole.placeDossierOf(place)?.arc === 'chimera-ant-arc'
+          && place.revealedAtChapter > 188,
+      ),
+    ]
+    const manga = later.filter((record) => record.source !== 'episode')
+    const mid = bandsAt(HUNTER, 'chimera-ant-arc', chapter(188))
     const end = bandsAt(HUNTER, 'chimera-ant-arc', chapter(318))
-    const start = bandsAt(HUNTER, 'chimera-ant-arc', chapter(186))
     const viewer = bandsAt(HUNTER, 'chimera-ant-arc', episode(136))
 
+    expect(manga.length).toBeLessThan(later.length)
+    expect(mid.covered).toHaveLength(manga.length)
     expect(ids(end.debuts)).not.toContain('kurt')
-    expect(sizeOf(start)).toBe(sizeOf(end))
     expect(ids(viewer.debuts)).toContain('kurt')
   })
 
