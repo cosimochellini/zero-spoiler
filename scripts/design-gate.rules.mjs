@@ -1,8 +1,8 @@
 /**
  * The decisions of the design gate, apart from the processes it runs: which
  * pages to scan (whether a page was served as asked is in
- * `design-gate.served.mjs`), what the detector's exit status means, and which findings a waiver covers.
- * `scripts/design-gate.mjs` acts on them.
+ * `design-gate.served.mjs`), what the detector's exit status means, and
+ * which findings a waiver covers. `scripts/design-gate.mjs` acts on them.
  */
 
 /** The two record kinds every series files. */
