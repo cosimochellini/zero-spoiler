@@ -1140,7 +1140,12 @@ interface ArcFailuresOptions {
   source: Source
 }
 
-/** The arc a record's point falls in, counted in one source. */
+/**
+ * The arc a record's point falls in, counted in one source. An arc the other
+ * source alone tells (a heading whose season files that source's records
+ * only, as season 6's places do before its characters, #1941) is never a
+ * reader's arc in this one.
+ */
 function arcOf(
   { archive }: ListedSeries,
   record: Entity,
@@ -1148,7 +1153,8 @@ function arcOf(
 ): Entity | undefined {
   return orderByMode(archive.arcs, source).findLast(
     (candidate) =>
-      thresholdIn(candidate, source) <= thresholdIn(record, source),
+      toldIn(candidate, source)
+      && thresholdIn(candidate, source) <= thresholdIn(record, source),
   )
 }
 
