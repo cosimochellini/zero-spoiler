@@ -2374,6 +2374,20 @@ export const season2: ThronesSaga = {
             en: 'Master of coin, sent to the Iron Bank in Braavos',
           },
         },
+        // Stage 6 (#1983), the show's alone: back from Braavos, he sits on
+        // Ser Kevan's small council while Olenna pleads for his children, in
+        // "Oathbreaker" (episode 53; Game of Thrones Wiki, the episode and
+        // Mace Tyrell). The books never send him; chapter 344, the epilogue
+        // the episode adapts, orders it after his step at 44.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Maestro del conio, tornato ad Approdo del Re',
+            en: 'Master of coin, back in King’s Landing',
+          },
+        },
         // Stage 6 (#1945), books only: Kevan tells Cersei that Mace is now
         // Hand of the King, in Cersei I of A Dance with Dragons (site chapter
         // 326; A Wiki of Ice and Fire, Chapter 54; Ice and Fire Wiki, Mace

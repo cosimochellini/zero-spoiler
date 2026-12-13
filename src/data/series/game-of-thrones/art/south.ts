@@ -554,6 +554,23 @@ const SONGBIRD: Stroke[] = [
 ]
 
 /**
+ * The perch's post carved with a disc of the three-headed dragon, the sigil
+ * of House Targaryen, under the songbird: Varys's stage once he says whom he
+ * serves, in each medium.
+ */
+const TARGARYEN_PERCH: Stroke[] = [
+  ...LITTLE_BIRD,
+  ...PERCH_BAR,
+  { d: 'M78 112 V130 M82 112 V130 M78 148 V152 M82 148 V152' },
+  { d: circle(80, 139, 9) },
+  {
+    d: 'M74 145 Q71 138 75 133 l-3 -1 M80 146 V132 l-3 -1 M86 145 Q89 138 85 133 l3 -1',
+  },
+  { d: ellipse(80, 154, 24, 6) },
+  shadow(80, 163, 26),
+]
+
+/**
  * Pycelle: the Grand Maester's heavy chain, two rows of links hung on a
  * stand, for the old man who sits on the small council from episode 3 and
  * Eddard IV (chapter 21). Wider than Luwin's, and hung rather than laid.
@@ -1536,22 +1553,12 @@ export const southRedrawn: Redrawings = {
     // the sigil of House Targaryen, whom he tells Tyrion he serves in "The
     // Wars to Come" (episode 41). Tyrion I of A Dance with Dragons (chapter
     // 273), where the book brings Tyrion to Pentos, only orders it.
-    {
-      episode: 41,
-      chapter: 273,
-      source: 'episode',
-      value: [
-        ...LITTLE_BIRD,
-        ...PERCH_BAR,
-        { d: 'M78 112 V130 M82 112 V130 M78 148 V152 M82 148 V152' },
-        { d: circle(80, 139, 9) },
-        {
-          d: 'M74 145 Q71 138 75 133 l-3 -1 M80 146 V132 l-3 -1 M86 145 Q89 138 85 133 l3 -1',
-        },
-        { d: ellipse(80, 154, 24, 6) },
-        shadow(80, 163, 26),
-      ],
-    },
+    { episode: 41, chapter: 273, source: 'episode', value: TARGARYEN_PERCH },
+    // The books' own (#1983), the same drawing: in A Dance with Dragons'
+    // epilogue (chapter 344) he tells the dying Kevan that he works for a
+    // Targaryen's return. Episode 60, which adapts the epilogue, only
+    // orders it.
+    { episode: 60, chapter: 344, source: 'chapter', value: TARGARYEN_PERCH },
     // The show alone: the perch empty and the bird on its back on the
     // ground. Daenerys has him burned in "The Bells" (episode 72); the books
     // keep him alive, so their last chapter only orders the stage.
@@ -1591,14 +1598,14 @@ export const southRedrawn: Redrawings = {
         },
       ],
     },
-    // The show alone: the stand empty and the chain down on the floor,
-    // broken, one link apart. Qyburn's little birds kill him in "The Winds
-    // of Winter" (episode 60); the books keep him alive, so their last
-    // chapter only orders the stage. The accent is the loose link.
+    // The stand empty and the chain down on the floor, broken, one link
+    // apart. Qyburn's little birds kill him in "The Winds of Winter"
+    // (episode 60), and he is found dead at his table in A Dance with
+    // Dragons' epilogue (chapter 344), which the episode adapts (#1983).
+    // The accent is the loose link.
     {
       episode: 60,
       chapter: 344,
-      source: 'episode',
       value: [
         { d: 'M42 42 Q80 30 118 42 M80 36 V24' },
         { d: 'M80 36 V144' },
