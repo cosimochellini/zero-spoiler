@@ -11,6 +11,8 @@ describe('cloudflare.config.ts', () => {
     expect(config.worker).toMatchObject({
       name: 'zero-spoiler',
       entrypoint: 'src/server.ts',
+      compatibilityDate: '2026-10-19',
+      compatibilityFlags: ['nodejs_compat'],
       workersDev: false,
       previewUrls: false,
       domains: ['zerospoiler.app'],

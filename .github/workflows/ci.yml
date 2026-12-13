@@ -253,16 +253,19 @@ jobs:
           cd "$RUNNER_TEMP/client-budget-base"
           npm ci
           npm run build
-          # A base from before #2036 built into dist/client; drop the fallback
+          # The client build (CLIENT_BUILD in scripts/archive-server-gate.mjs).
+          # A base from before #2036 built into dist/client; drop that branch
           # once no open PR is based on one.
-          cp -r .cloudflare/output/v1/workers/default/assets "$RUNNER_TEMP/client-base" \
-            || cp -r dist/client "$RUNNER_TEMP/client-base"
+          client=.cloudflare/output/v1/workers/default/assets
+          [ -d "$client" ] || client=dist/client
+          cp -r "$client" "$RUNNER_TEMP/client-base"
 
       - name: Client growth budget
         if: github.event_name == 'pull_request'
         env:
           # PR prose is data, never interpolated into the shell script.
           PR_BODY: ${{ github.event.pull_request.body }}
+        # The head path is CLIENT_BUILD in scripts/archive-server-gate.mjs.
         run:
           node scripts/client-budget.mjs "$RUNNER_TEMP/client-base"
           .cloudflare/output/v1/workers/default/assets

@@ -132,9 +132,11 @@ Worker on `https://zerospoiler.app`. The Worker's configuration was
 Since 13 December 2026 (#2036) the configuration is `cloudflare.config.ts`, with
 the same settings. `npm run build` writes the deployed form to
 `.cloudflare/output/v1/workers/default/worker.config.json`, and
-`cf deploy --prebuilt` uploads it. `cf deploy` also uploads the Worker's source
-maps, which `wrangler deploy` did not: Cloudflare keeps them to map stack traces
-in Workers Logs and does not serve them.
+`cf deploy --prebuilt` uploads it. Both deploy the Worker's source maps, as
+`wrangler deploy` did from 4.150 on with observability enabled: Cloudflare keeps
+them to map stack traces in Workers Logs and does not serve them. The settings
+below are wrangler's names; `worker.config.json` spells them `observability`,
+`workersDev`, `previewUrls`, `domains` and `env`.
 
 | Setting         | Value                                                                                               |
 | --------------- | --------------------------------------------------------------------------------------------------- |
