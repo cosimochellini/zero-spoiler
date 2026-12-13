@@ -185,6 +185,11 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'cersei-lannister',
     'tommen-baratheon',
     'unella',
+    // The Wall (#1947): the Lord Commander the show brings back, the priestess
+    // who does it, and the heir who flees to Castle Black in the books.
+    'jon-snow',
+    'melisandre',
+    'alys-karstark',
   ],
 }
 

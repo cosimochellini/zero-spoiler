@@ -629,6 +629,14 @@ media and the books' Robert Strong. Unella is the show's first season-6 record,
 so the heading opens for show readers at episode 51; the drawings wait for
 #1946.
 
+Its Wall group (#1947) files six records, all the books' alone, from Jon's
+chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
+Patrek of King's Mountain (321) and Gerrick Kingsblood (341); their drawings
+wait for #1948. It steps Val and Cotter Pyke in the books, and in the show Jon's
+return to House Stark and his crown, Edd's command of Castle Black, Davos's and
+Tormund's service with Jon, Melisandre's banishment and Olly's hanging. Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-wall.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -967,15 +975,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 443                                                                                     |
-| Characters             | 306                                                                                     |
+| Records                | 449                                                                                     |
+| Characters             | 312                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 449, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
+| Line drawings          | 455, one per record and 6 for the seasons' headings, plus 282 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1536                                                                                    |
-| Affiliation steps      | 368                                                                                     |
-| Status steps           | 581                                                                                     |
+| Dated timelines        | 1552                                                                                    |
+| Affiliation steps      | 375                                                                                     |
+| Status steps           | 590                                                                                     |
 | Later visits to places | 36                                                                                      |
 
 <!-- End of the generated counts. -->

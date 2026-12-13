@@ -62,7 +62,8 @@ describe('the sixth season’s heading', () => {
     // record: the filing child that files it moves its row to `season-6` and
     // `vermilion`, the other row staying until that medium has one too.
     // The books' first is a place (#1941); the show's is King's Landing's
-    // Unella at episode 51 (#1945).
+    // Unella at episode 51 (#1945). The Wall's records (#1947) are the
+    // books' alone and later in both, so they turn neither row.
     {
       unit: 'episode',
       count: LAST_EPISODE,

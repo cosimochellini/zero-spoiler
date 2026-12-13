@@ -901,6 +901,11 @@ export const season5: ThronesSaga = {
       },
       status: [
         { episode: 43, chapter: 279, source: 'episode', value: 'alive' },
+        // Stage 6 (#1947): Jon hangs him with Alliser Thorne, Othell
+        // Yarwyck and Bowen Marsh in "Oathbreaker" (episode 53) (Game of
+        // Thrones Wiki, Olly and "Oathbreaker"). Chapter 344 orders it, as
+        // it does theirs.
+        { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
         {
