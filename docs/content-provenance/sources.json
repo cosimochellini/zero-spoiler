@@ -18432,6 +18432,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735757",
       "contentSha256": "73f1c94c36ee1762b302faf9b1be2684864129cf08da2b6b484c6cf62a3e1fde"
     },
+    "got-en-Scolera-728421.json": {
+      "locale": "en",
+      "title": "Scolera",
+      "revision": 728421,
+      "revisionDate": "2026-02-05T08:38:35Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Scolera",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728421",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728421",
+      "contentSha256": "875c9ffbe679534f76206dd25b2bc1511c342f387dcf66f2a91e9f810ffd35b6"
+    },
     "got-en-Sea_Dragon_Point-660080.json": {
       "locale": "en",
       "title": "Sea Dragon Point",
@@ -33981,6 +33991,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25338",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25338",
       "contentSha256": "45678f1ab226fbda09e3b26d8ce55fd499aab42c9cea6dfdf5ad4c14e55431ae"
+    },
+    "iaf-en-Robert_Strong-24234.json": {
+      "locale": "en",
+      "title": "Robert Strong",
+      "revision": 24234,
+      "revisionDate": "2020-09-06T18:16:56Z",
+      "url": "https://iceandfire.fandom.com/wiki/Robert_Strong",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24234",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24234",
+      "contentSha256": "77bf9ea2de4192f9cfb666f6856422d7f8b8345bbe9cb84d92639705413b8b74"
     },
     "iaf-en-Robett_Glover-27280.json": {
       "locale": "en",

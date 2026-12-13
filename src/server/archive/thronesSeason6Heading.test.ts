@@ -60,9 +60,15 @@ describe('the sixth season’s heading', () => {
   it.each([
     // Each medium's frame turns to season 6 with that medium's first season-6
     // record: the filing child that files it moves its row to `season-6` and
-    // `vermilion`, the other row staying until that medium has one too. The
-    // books' first is a place (#1941); the show's waits for a character.
-    { unit: 'episode', count: LAST_EPISODE, season: 'season-5', tint: 'teal' },
+    // `vermilion`, the other row staying until that medium has one too.
+    // The books' first is a place (#1941); the show's is King's Landing's
+    // Unella at episode 51 (#1945).
+    {
+      unit: 'episode',
+      count: LAST_EPISODE,
+      season: 'season-6',
+      tint: 'vermilion',
+    },
     {
       unit: 'chapter',
       count: LAST_CHAPTER,

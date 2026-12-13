@@ -1420,6 +1420,19 @@ export const season3: ThronesSaga = {
             en: 'Off the small council, still running the whisperers',
           },
         },
+        // Stage 6 (#1945), the show's alone: Cersei makes him her Hand after
+        // the Great Sept burns, in "The Winds of Winter" (episode 60; Game of
+        // Thrones Wiki, Qyburn). The books give him no such post; chapter
+        // 344, the epilogue the episode adapts, only orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Primo Cavaliere della regina',
+            en: 'Hand of the Queen',
+          },
+        },
       ],
       log: {
         it: 'Si trova a Harrenhal mentre il castello è in mano agli uomini del Nord.',

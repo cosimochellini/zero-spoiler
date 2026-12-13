@@ -624,6 +624,11 @@ Sisters, Raventree Hall and Pennytree in the Riverlands, the Isle of Cedars and
 Griffin's Roost. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-places.md`.
 
+Its King's Landing group (#1945) files the first characters, Unella in both
+media and the books' Robert Strong. Unella is the show's first season-6 record,
+so the heading opens for show readers at episode 51; the drawings wait for
+#1946.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -962,15 +967,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 441                                                                                     |
-| Characters             | 304                                                                                     |
+| Records                | 443                                                                                     |
+| Characters             | 306                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 447, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
+| Line drawings          | 449, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1532                                                                                    |
-| Affiliation steps      | 364                                                                                     |
-| Status steps           | 575                                                                                     |
+| Dated timelines        | 1536                                                                                    |
+| Affiliation steps      | 366                                                                                     |
+| Status steps           | 581                                                                                     |
 | Later visits to places | 34                                                                                      |
 
 <!-- End of the generated counts. -->
