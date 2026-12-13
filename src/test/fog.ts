@@ -1,6 +1,6 @@
 import { expect } from 'vitest'
 
-import { type Reveal, reveal } from '~/data/reveal'
+import { type Reveal, reveal, sourceOf } from '~/data/reveal'
 import type {
   Entity,
   OwnPlaceWords,
@@ -200,11 +200,12 @@ function fogOf(
   { entities, series }: SeriesArchive,
 ): Map<string, Entity[]> {
   const at = reveal(bookmark, series)
+  const namings = namingsIn(entities, bookmark)
   const said = [
     ...entities
       .filter((entity) => !at.sees(entity))
       .map((entity) => ({ entity, name: entity.id })),
-    ...LOCALES.flatMap((locale) => unreachedNames(at, locale, entities)),
+    ...LOCALES.flatMap((locale) => unreachedNames(at, locale, namings)),
   ]
   const fog = new Map<string, Entity[]>()
   for (const { entity, name } of said) {
@@ -220,6 +221,19 @@ interface RecordName {
   name: string
 }
 
+/** One of a record's namings (`namingsOf`), with the record. */
+interface Naming {
+  entity: Entity
+  naming: Entity
+}
+
+/** Every naming of every record, for a reader at this bookmark. */
+function namingsIn(entities: Entity[], bookmark: Bookmark): Naming[] {
+  return entities.flatMap((entity) =>
+    namingsOf(entity, bookmark).map((naming) => ({ entity, naming })),
+  )
+}
+
 /**
  * The names in one locale that a reader has not reached, each with its
  * record, less any a reached record goes by.
@@ -227,16 +241,14 @@ interface RecordName {
 function unreachedNames(
   at: Reveal,
   locale: Locale,
-  entities: Entity[],
+  namings: Naming[],
 ): RecordName[] {
-  const taken = reachedNames(at, locale, entities)
+  const taken = reachedNames(at, locale, namings)
 
-  return entities.flatMap((entity) =>
-    namingsOf(entity)
-      .filter((naming) => !at.sees(naming))
-      .map((naming) => ({ entity, name: naming.name[locale] }))
-      .filter(({ name }) => !taken.has(name)),
-  )
+  return namings
+    .filter(({ naming }) => !at.sees(naming))
+    .map(({ entity, naming }) => ({ entity, name: naming.name[locale] }))
+    .filter(({ name }) => !taken.has(name))
 }
 
 /**
@@ -263,10 +275,23 @@ export function laterNameOf(entity: Entity): Entity | undefined {
   return alias
 }
 
-/** Each name a record goes by, as a record gated where a reader reaches it. */
-function namingsOf(entity: Entity): Entity[] {
+/**
+ * Each name a record goes by, as a record gated where a reader reaches it.
+ * The anime never says the name a record it renames is filed under, so an
+ * episode reader never reaches that one (`~/data/source`): the sweep holds
+ * the rule both ways. With no bookmark, every name the record goes by.
+ */
+function namingsOf(entity: Entity, bookmark: Bookmark = null): Entity[] {
   const later = laterNameOf(entity)
-  return later === undefined ? [entity] : [entity, later]
+  if (later === undefined) {
+    return [entity]
+  }
+
+  const own =
+    sourceOf(bookmark) === 'episode' ?
+      { ...entity, revealedAtChapter: Infinity, revealedAtEpisode: Infinity }
+    : entity
+  return [own, later]
 }
 
 /**
@@ -281,9 +306,7 @@ function foldedFogOf(
   const at = reveal(bookmark, series)
   const folded = (naming: Entity): string[] =>
     LOCALES.map((locale) => foldName(naming.name[locale]))
-  const namings = entities.flatMap((entity) =>
-    namingsOf(entity).map((naming) => ({ entity, naming })),
-  )
+  const namings = namingsIn(entities, bookmark)
   const taken = new Set(
     namings.flatMap(({ naming }) => (at.sees(naming) ? folded(naming) : [])),
   )
@@ -316,14 +339,12 @@ function fold(entity: Entity): string[] {
 function reachedNames(
   at: Reveal,
   locale: Locale,
-  entities: Entity[],
+  namings: Naming[],
 ): Set<string> {
   return new Set(
-    entities.flatMap((entity) =>
-      namingsOf(entity)
-        .filter((naming) => at.sees(naming))
-        .map((naming) => naming.name[locale]),
-    ),
+    namings
+      .filter(({ naming }) => at.sees(naming))
+      .map(({ naming }) => naming.name[locale]),
   )
 }
 

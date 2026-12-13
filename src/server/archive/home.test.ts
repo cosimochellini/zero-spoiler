@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
 import type { SeriesArchive } from '~/data/types'
+import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Gated } from '~/lib/progress/spoiler'
-import { LOADED_SERIES, ONE_PIECE_LOADED } from '~/test/series'
+import { LOADED_SERIES, loadedSeries, ONE_PIECE_LOADED } from '~/test/series'
 
 import { homePage } from './home.server'
 import { readerFor } from './reader.server'
@@ -102,5 +103,52 @@ describe('just met', () => {
 
   it('takes the arc before somewhere, so the fallback is held', () => {
     expect(sweep(archive, 'episode')[1]).toBeGreaterThan(0)
+  })
+})
+
+/** Every name a home page's stories give one subject, once each. */
+function subjectNamed(
+  slug: string,
+  bookmark: NonNullable<Bookmark>,
+  id: string,
+): string[] {
+  return LOCALES.flatMap((locale) => {
+    const home = homePage(
+      readerFor(loadedSeries(slug).archive, bookmark, locale),
+    )
+    const names = home.stories
+      .filter(({ subject }) => subject.id === id)
+      .map(({ subject }) => subject.name)
+    return [...new Set(names)]
+  })
+}
+
+describe('a story’s subject', () => {
+  it('is named as the reader’s medium names it (#2048)', () => {
+    // Hagya, named in chapter 192, is Leol in the 2011 anime (Hunter x Hunter
+    // Wiki, Leol); his stories are at episodes 106 and 107, chapters 252–253.
+    expect(
+      subjectNamed(
+        'hunter-x-hunter',
+        { mode: 'episode', episode: 110 },
+        'hagya',
+      ),
+    ).toStrictEqual(['Leol', 'Leol'])
+    expect(
+      subjectNamed(
+        'hunter-x-hunter',
+        { mode: 'chapter', chapter: 254 },
+        'hagya',
+      ),
+    ).toStrictEqual(['Hagya', 'Hagya'])
+    // Asha Greyjoy is the show's Yara, met in "The Night Lands" (season 2,
+    // episode 2, overall 12); she is given thirty ships the episode after.
+    expect(
+      subjectNamed(
+        'game-of-thrones',
+        { mode: 'episode', episode: 13 },
+        'asha-greyjoy',
+      ),
+    ).toStrictEqual(['Yara Greyjoy', 'Yara Greyjoy'])
   })
 })

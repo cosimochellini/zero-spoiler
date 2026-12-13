@@ -1979,6 +1979,15 @@ describe('Chimera Ant dated facts', () => {
     expect(leaks(payload, at('episode', 106))).toStrictEqual([])
   })
 
+  it('holds Hagya as fog for an episode reader, who never hears it', () => {
+    const leaks = leaksOf(series)
+    const payload = { name: 'Hagya' }
+
+    expect(leaks(payload, at('chapter', 192))).toStrictEqual([])
+    expect(leaks(payload, at('episode', 106))).toContain('hagya')
+    expect(leaks(payload, at('episode', 148))).toContain('hagya')
+  })
+
   it.each(LOCALES)('uses the name told by each medium in %s', (locale) => {
     const anime = readerFor(archive, at('episode', 106), locale)
     const manga = readerFor(archive, at('chapter', 192), locale)
