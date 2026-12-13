@@ -365,7 +365,7 @@ function seriesCardHtml(slug, locale) {
  * for every page no record's card covers (`siteImage`).
  * @returns {Omit<Picture, 'hash'>[]} The cards.
  */
-export function sitePictures() {
+function sitePictures() {
   return LOCALES.flatMap((locale) => [
     { file: siteImage(locale), ...CARD, html: hubCardHtml(locale) },
     ...OPEN_SERIES.map(({ slug }) => ({
