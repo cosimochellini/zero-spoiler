@@ -905,7 +905,8 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   Start's compiler needs one per export. The sweep, the dump and the JSON
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
-  byte: `loadArcs`, `loadArc` and `liftArc` (#1997) are the last.
+  byte: `loadArcs`, `loadArc` and `liftArc` (#1997), then `loadArcStories`
+  (#1999), are the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.

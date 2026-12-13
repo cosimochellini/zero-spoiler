@@ -48,7 +48,8 @@ export const Route = createFileRoute('/$series/$locale/arcs/$id')({
 /**
  * An arc's page (#1997): the drawing large, the kind and where it starts,
  * the name, its saga and where it runs, and the sentence; then what first
- * appears in it (#1998) and the stories told in it (#1999). Under fog, the stage with its handle only.
+ * appears in it (#1998) and the stories told in it (#1999). Under fog,
+ * the stage with its handle only.
  */
 function ArcPage(): ReactElement {
   const { detail } = Route.useLoaderData()

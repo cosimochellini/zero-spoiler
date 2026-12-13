@@ -96,6 +96,21 @@ const trialAt = (count: number): ArcStory[] =>
     'The trial',
   )
 
+/** The titles of Shiki's stories on an arc's page at a bookmark. */
+const shikiIn = (id: string, bookmark: Bookmark): string[] =>
+  toldBy(storiesAt(ONE_PIECE, id, { bookmark }), 'shiki').map(
+    ({ title }) => title,
+  )
+
+/** Every name Chimera Ant's bylines give Hagya, once each. */
+function hagyaNamed(bookmark: Bookmark, locale: Locale): string[] {
+  const stories = storiesAt(HUNTER, 'chimera-ant-arc', { bookmark, locale })
+  const names = toldBy(stories, 'hagya').flatMap(({ subjects }) =>
+    subjects.filter(({ id }) => id === 'hagya'),
+  )
+  return [...new Set(names.map(({ name }) => name))]
+}
+
 describe('an arc page’s stories', () => {
   it('cuts the stories past a bookmark inside the arc, and the names they link', () => {
     // Enies Lobby (ep 264–312, ch 375–430). Episode 276 (One Piece Wiki):
@@ -118,6 +133,45 @@ describe('an arc page’s stories', () => {
     expect(toldBy(at, 'spandine').map(({ title }) => title)).toStrictEqual([
       'A shot through the sleeve',
     ])
+  })
+
+  it('cuts a chapter reader at the chapter, ids and names included', () => {
+    // The same scene in chapter 394 (One Piece Wiki, Spandine: the shot that
+    // grazes his sleeve), one past a reader at 393.
+    const before = storiesAt(ONE_PIECE, 'enies-lobby-arc', {
+      bookmark: chapter(393),
+    })
+    const at = storiesAt(ONE_PIECE, 'enies-lobby-arc', {
+      bookmark: chapter(394),
+    })
+
+    for (const word of ['spandine', 'Spandine', 'nico-olvia', 'Olvia']) {
+      expect(JSON.stringify(before)).not.toContain(word)
+      expect(JSON.stringify(at)).toContain(word)
+    }
+  })
+
+  it('dates a story at its subject’s first appearance when that comes later', () => {
+    // Shiki's escape story is told in episode 425, inside Impel Down, where
+    // the anime shows his silhouette. The manga only names him there (ch 530)
+    // and shows him in Roger's past, in silhouette, in chapter 962 (One Piece
+    // Wiki, Shiki and Chapter 962), in Wano: a manga reader meets him there.
+    expect(shikiIn('impel-down-arc', episode(500))).toContain(
+      'The one who got out',
+    )
+    expect(shikiIn('impel-down-arc', chapter(1000))).toStrictEqual([])
+    expect(shikiIn('wano', chapter(961))).toStrictEqual([])
+    expect(shikiIn('wano', chapter(962))).toContain('The one who got out')
+  })
+
+  it('names a subject as the reader’s medium does', () => {
+    // Hagya, named in chapter 192, is Leol in the 2011 anime (Hunter x Hunter
+    // Wiki, Leol); his "Leol's chosen name" story is at episode 106 and
+    // chapter 252.
+    for (const locale of ['en', 'it'] as const) {
+      expect(hagyaNamed(episode(110), locale)).toStrictEqual(['Leol'])
+      expect(hagyaNamed(chapter(254), locale)).toStrictEqual(['Hagya'])
+    }
   })
 
   it('tells an event several chronicles file once, with every subject', () => {
@@ -166,16 +220,29 @@ describe('an arc page’s stories', () => {
     const r = readerFor(ONE_PIECE, episode(312), 'en')
     const stories = storiesFor('enies-lobby-arc', r)
     const sent = arcPage('enies-lobby-arc', r)?.detail.bands?.stories
-    const episodes = stories.map(({ revealedAtEpisode }) => revealedAtEpisode)
     const titles = stories.map(({ title }) => title)
 
     expect(sent?.entries).toHaveLength(CHRONICLE_OPEN)
-    expect(episodes).toStrictEqual(episodes.toSorted((a, b) => a - b))
-    // Episodes 264–267: Sodom and Gomorrah carry the crew over the gate.
-    expect(titles.slice(0, 3)).toStrictEqual([
-      'Over the fence',
-      'Pinning a giant',
-      'A giant on a rope',
+    // Episodes 264–275 (One Piece Wiki): the gate, the courthouse, then
+    // Robin's past from Clover's library. Ties keep the archive's order.
+    expect(
+      stories
+        .slice(0, 10)
+        .map(
+          ({ revealedAtEpisode, title }) =>
+            `${String(revealedAtEpisode)} ${title}`,
+        ),
+    ).toStrictEqual([
+      '264 Over the fence',
+      '266 Pinning a giant',
+      '267 A giant on a rope',
+      '267 In command',
+      '270 Go on without me',
+      '272 As far as the courthouse',
+      '273 One step higher',
+      '274 In front of the courthouse',
+      '274 Guilty',
+      '275 The girl in the library',
     ])
     expect(new Set(titles)).toHaveProperty('size', stories.length)
   })

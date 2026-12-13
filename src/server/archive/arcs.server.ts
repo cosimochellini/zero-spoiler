@@ -266,16 +266,19 @@ function eventsOf(stories: FiledStory[]): ArcEvent[] {
 
 /**
  * An event as the page prints it, in the reader's language, its markers
- * resolved as a character's chronicle resolves them.
+ * resolved as a character's chronicle resolves them. A subject is named
+ * through the reader's copy too: the archive's stories carry the filed
+ * record, and an episode reader knows Hagya as Leol (`Entity.episodeName`).
  */
 function arcStoryOf({ subjects, told }: ArcEvent, r: Reader): ArcStory {
+  const resolve = characterName(r)
   return {
     ...told.gate,
     title: told.story.title[r.locale],
-    body: segmentsOf(told.story.body[r.locale], characterName(r)),
+    body: segmentsOf(told.story.body[r.locale], resolve),
     subjects: subjects.map((character) => ({
       id: character.id,
-      name: character.name[r.locale],
+      name: resolve(character.id) ?? character.name[r.locale],
     })),
   }
 }
