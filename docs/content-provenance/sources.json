@@ -15272,6 +15272,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=717286",
       "contentSha256": "dcce0e9eca96ac368d5e09f0996b64b924ac5e0f74ed4a6a7b7e4c317740c842"
     },
+    "got-en-Book_of_the_Stranger-748989.json": {
+      "locale": "en",
+      "title": "Book of the Stranger",
+      "revision": 748989,
+      "revisionDate": "2026-10-07T21:39:58Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Book_of_the_Stranger",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748989",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748989",
+      "contentSha256": "14216a069676aa2c8e46ef5478f37923ba747d9102d7f8ff4664e5d988ac0197"
+    },
     "got-en-Boros_Blount-727968.json": {
       "locale": "en",
       "title": "Boros Blount",
@@ -17572,6 +17582,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735730",
       "contentSha256": "073f04df6674fdbf66ed61c076898285d073c02247abbcdf54a10def5cfb7588"
     },
+    "got-en-Oathbreaker-740219.json": {
+      "locale": "en",
+      "title": "Oathbreaker",
+      "revision": 740219,
+      "revisionDate": "2026-06-27T12:33:24Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Oathbreaker",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=740219",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=740219",
+      "contentSha256": "7e2f649b9fae7d97904f03fb957f79cb430f3968bb46fcbb986892c473f9e117"
+    },
     "got-en-Oathkeeper_(episode)-729801.json": {
       "locale": "en",
       "title": "Oathkeeper (episode)",
@@ -18271,6 +18291,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=735757",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735757",
       "contentSha256": "73f1c94c36ee1762b302faf9b1be2684864129cf08da2b6b484c6cf62a3e1fde"
+    },
+    "got-en-Scolera-728421.json": {
+      "locale": "en",
+      "title": "Scolera",
+      "revision": 728421,
+      "revisionDate": "2026-02-05T08:38:35Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Scolera",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728421",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728421",
+      "contentSha256": "875c9ffbe679534f76206dd25b2bc1511c342f387dcf66f2a91e9f810ffd35b6"
     },
     "got-en-Seagard-708337.json": {
       "locale": "en",
@@ -19111,6 +19141,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=708358",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=708358",
       "contentSha256": "888c36b057da109c1c8fc95d29a0897684e656d87e9bfb1c93b09e27124bd23e"
+    },
+    "got-en-The_Red_Woman-748678.json": {
+      "locale": "en",
+      "title": "The Red Woman",
+      "revision": 748678,
+      "revisionDate": "2026-09-10T16:15:01Z",
+      "url": "https://gameofthrones.fandom.com/wiki/The_Red_Woman",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=748678",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=748678",
+      "contentSha256": "2f295f8e7f8cef588e1409ecc4d2d547a51b83497f0ceacd18b3019ef34a395b"
     },
     "got-en-The_Wars_To_Come-740202.json": {
       "locale": "en",
@@ -33691,6 +33731,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25338",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25338",
       "contentSha256": "45678f1ab226fbda09e3b26d8ce55fd499aab42c9cea6dfdf5ad4c14e55431ae"
+    },
+    "iaf-en-Robert_Strong-24234.json": {
+      "locale": "en",
+      "title": "Robert Strong",
+      "revision": 24234,
+      "revisionDate": "2020-09-06T18:16:56Z",
+      "url": "https://iceandfire.fandom.com/wiki/Robert_Strong",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24234",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24234",
+      "contentSha256": "77bf9ea2de4192f9cfb666f6856422d7f8b8345bbe9cb84d92639705413b8b74"
     },
     "iaf-en-Robett_Glover-27280.json": {
       "locale": "en",

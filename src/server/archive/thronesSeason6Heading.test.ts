@@ -61,8 +61,20 @@ describe('the sixth season’s heading', () => {
     // Each medium's frame turns to season 6 with that medium's first season-6
     // record: the filing child that files it moves its row to `season-6` and
     // `vermilion`, the other row staying until that medium has one too.
-    { unit: 'episode', count: LAST_EPISODE, season: 'season-5', tint: 'teal' },
-    { unit: 'chapter', count: LAST_CHAPTER, season: 'season-5', tint: 'teal' },
+    // King's Landing (#1945) files the first in both: Unella at episode 51
+    // and chapter 326.
+    {
+      unit: 'episode',
+      count: LAST_EPISODE,
+      season: 'season-6',
+      tint: 'vermilion',
+    },
+    {
+      unit: 'chapter',
+      count: LAST_CHAPTER,
+      season: 'season-6',
+      tint: 'vermilion',
+    },
   ] as const)(
     'frames a reader at $unit $count in $season',
     ({ unit, count, season, tint }) => {

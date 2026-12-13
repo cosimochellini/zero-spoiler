@@ -1,0 +1,135 @@
+# Game of Thrones, season 6 characters: King's Landing
+
+Research for #1945, the King's Landing group of the sixth stage (#1937, #1940):
+HBO season 6 (episodes 51–60) and _A Dance with Dragons_, prologue to epilogue
+(site chapters 272–344). The group is the High Sparrow and the Faith Militant,
+Margaery, Tommen, Cersei's trial and the Sept, Olenna, Qyburn's birds and Lancel
+in the show; Cersei's _Dance_ chapters (the walk, the new Kingsguard) and
+Kevan's epilogue in the books.
+
+- **Gates.** A character opens at the first explicit naming signal in each
+  medium: an introduction, the name in quoted speech, a caption or a title card
+  (owner, 2026-11-26, #1145). Narration and the credits never count. Each gate
+  cites its naming scene (#1425). A name only a transcript gives stays pending.
+- **Chapters.** Site chapter = 272 + the book's chapter N, prologue 272,
+  epilogue 344 (A Wiki of Ice and Fire's `A_Dance_with_Dragons-Chapter_N`). The
+  group's chapters are Cersei I (326, Chapter 54), Cersei II (337, Chapter 65)
+  and the Epilogue (344).
+- **Dated steps** pin both numbers and stop at episode 60 / chapter 344. A step
+  one medium alone tells carries `source`; its other number only orders it: the
+  chapter its episode adapts (the Game of Thrones Wiki's "In the books" lists:
+  "The Dance of Dragons" (48) and "Blood of My Blood" (56) list Cersei I, "The
+  Winds of Winter" (60) the Epilogue), or the episode that adapts a book
+  chapter.
+- **The waiting pins** of the group's earlier records (Cersei's walk, Kevan's
+  regency and death, Pycelle, Varys's book side, the show deaths at 60 already
+  filed) are #1983's, listed in section 1 of
+  `game-of-thrones-stage-6-waiting.md`. Nothing here writes them.
+- **Not viewed.** Neither the episodes nor the books were viewed. Book facts
+  come from A Wiki of Ice and Fire's chapter pages, cached in the main
+  checkout's `.gate/firecrawl/`, its Unella, Moelle, Scolera, Robert Strong and
+  Margaery Tyrell pages (read through the Firecrawl tool) and the Ice and Fire
+  Wiki; show facts from the Game of Thrones Wiki's season-6 episode and
+  character pages. Every open point is under `unverified` in
+  `game-of-thrones.json`.
+
+Candidates come from the Game of Thrones Wiki's pages for the ten season-6
+episodes (King's Landing synopses, Firsts, Deaths, Guest starring, In the books)
+and its character pages for Unella, Moelle, Scolera, Gregor Clegane, Qyburn, the
+High Sparrow, Tommen, Margaery, Cersei, Loras, Olenna, Lancel and Jaime; A Wiki
+of Ice and Fire's synopses and Appearing and Mentioned lists of Cersei I, Cersei
+II and the Epilogue.
+
+Counts: 2 filed, 2 owner checks left unfiled, the rest omitted; 8 earlier
+records stepped.
+
+## Filed
+
+Gates as episode / site chapter. A `source` record gives the other number only
+to order it. Both new records show the placeholder bust until the drawing child
+(#1946) draws them, and are `pending` → #1963 in the relationship registry.
+
+| Record                       | Show                                                                                                                                                                                                                    | Books                                                                                                                                                                                                              |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `unella`                     | 51, "The Red Woman": the High Sparrow stops her striking Margaery and says Septa Unella at times takes her devotion too far. The Game of Thrones Wiki says season 5 never names her on screen and the premiere is first | 326, Cersei I: Cersei tells Unella she wishes to confess (A Wiki of Ice and Fire, Unella; the line is not quoted, so the pin is unverified)                                                                        |
+| `robert-strong` (books only) | none; 50 orders him                                                                                                                                                                                                     | 337, Cersei II: Qyburn introduces him to Cersei, "If it please Your Grace, Ser Robert has taken a holy vow of silence" (A Wiki of Ice and Fire, Robert Strong). The show's giant knight is Gregor Clegane's record |
+
+Dated steps on the new records:
+
+- Unella: `captured` at 60 / 344, show only (Cersei chains her in the Red Keep's
+  dungeons after the Great Sept burns).
+- Robert Strong: none; he opens alive, a knight of the Kingsguard and the
+  queen's champion.
+
+## Stage-6 steps on earlier records
+
+| Record             | Module   | Step                                                                                                     | Pin                |
+| ------------------ | -------- | -------------------------------------------------------------------------------------------------------- | ------------------ |
+| cersei-lannister   | season-1 | role "Queen mother, stripped of the regency", books only                                                 | 326 (48 orders it) |
+| cersei-lannister   | season-1 | role "Queen of the Seven Kingdoms, on the Iron Throne", show only                                        | 60 (344 orders it) |
+| tommen-baratheon   | season-1 | role "King, allied with the Faith", show only                                                            | 56 (326 orders it) |
+| margaery-tyrell    | season-2 | status `alive`: out of the cells before her trial (the show's release, the books' custody of Lord Tarly) | 56 / 326           |
+| mace-tyrell        | season-2 | role "Hand of the King", books only                                                                      | 326 (48 orders it) |
+| osmund-kettleblack | season-2 | status `captured`, books only (Kevan has the free Kettleblacks seized)                                   | 344 (60 orders it) |
+| qyburn             | season-3 | role "Hand of the Queen", show only                                                                      | 60 (344 orders it) |
+| high-sparrow       | season-5 | status `deceased`, show only (the wildfire under the Great Sept)                                         | 60 (344 orders it) |
+| harys-swyft        | season-5 | role "Master of coin", books only                                                                        | 344 (60 orders it) |
+
+Not stepped here:
+
+- **#1983's pins and their held-back sides**: Kevan's book-side regency (the
+  books' own step for his show Hand at 48 / 326) and his death; Pycelle's
+  book-side death in the epilogue (his show death is pinned 60 / 344 with
+  `source: 'episode'`); Cersei's walk and release; Lancel's, Loras's, Mace's,
+  Margaery's and Tommen's show deaths at 60; Varys's book side; Jaime's show
+  pins to 56.
+- **Jaime's dismissal from the Kingsguard** ("Blood of My Blood", 56) leads
+  straight to Riverrun; left to the Riverlands group (#1959), whose Riverrun
+  steps begin there.
+- **Olenna**: her leaving the capital (57) and her alliance (60) are Dorne and
+  the Reach's (#1961).
+- **Gregor Clegane**: named "Ser Gregor" on screen through the season as
+  Cersei's guard; his role, Cersei's champion since 37 / 214, still holds, and
+  Tommen's ban on trial by combat (58) changes no field.
+- **Lancel and Loras**: Lancel stays sworn to the Faith Militant; Loras's
+  confession at 60 falls in the episode of his death.
+
+## Earlier stories reworded
+
+Three season-5 show stories of Cersei's (`season-1.chronicle.ts`, episodes 47,
+48 and 50) named "Septa Unella", whom the show first names in episode 51. With
+her record filed, the leak scan flags them; they now say "a septa" / "una septa"
+and "the septa who locked her in" / "la septa che l’ha chiusa dentro".
+
+## Owner check, not filed
+
+- **Moelle** (books only in effect). Show: one of the septas of "The Gift" (47)
+  and "Mother's Mercy" (50); the Game of Thrones Wiki has no on-screen naming.
+  Books: Cersei X (269) has Septa Moelle bring the court word of Margaery's
+  arrest, named in the synopsis's narration; she speaks to Cersei in Cersei X
+  and Cersei I (326), but no quote read has her name said aloud. If a quoted
+  line names her, she is filed there with `source: 'chapter'`.
+- **Scolera** (books only in effect). Show: as Moelle, never named on screen.
+  Books: she arrests Cersei in Cersei X (269) and speaks to her in Cersei I
+  (326); no quote read names her aloud. Stage 5 omitted her as a bit part; she
+  stays so unless a quoted naming is found.
+- **Lower point for Unella's book gate**: Cersei X (269) lists her as appearing
+  and has Margaery wish to claw her eyes out. If a quoted line there names her,
+  her book gate moves to 269.
+
+## Omitted
+
+- **Bit parts, one scene in the stage:** Ronnet Connington (the epilogue's
+  council; stage 5 omitted him among Jaime's company), Theodan Wells (Cersei
+  II's escort), the novice and the boy who summon Kevan (Epilogue).
+- **Descriptors and collectives:** the King's Landing boaster Gregor kills in
+  "Home" (52), the Faith Militant member of "No One" (58), Brother Boake (60;
+  stage 5 omitted him as a Faith Militant descriptor), the silent sisters,
+  Qyburn's and Varys's little birds.
+- **Only mentioned in the stage:** Owen Merryweather, Qarlton Chelsted, Rossart,
+  Dorna Swyft, Garth Tyrell, Willas Tyrell (Epilogue).
+- **Other groups:** Randyll Tarly (on the epilogue's council and Margaery's
+  custodian in the books, first seen in the show at Horn Hill in "Blood of My
+  Blood"; Dorne and the Reach, #1961, which files the Tarlys); Aerys II in
+  Bran's visions (Beyond the Wall, #1951); Myrcella's funeral and the Dornish
+  steps (#1961).

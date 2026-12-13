@@ -18,4 +18,10 @@ export const THRONES_STAGE_6_TITLES = {}
  * `NAMES_KEPT`.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_6_KEPT = {}
+export const THRONES_STAGE_6_KEPT = {
+  // #1945, the sixth stage's King's Landing cast. No Italian Wikipedia
+  // section: both names stay as they are until the Mondadori forms (and,
+  // for Unella, the dub's) are checked.
+  'unella': 'Unella',
+  'robert-strong': 'Robert Strong',
+}
