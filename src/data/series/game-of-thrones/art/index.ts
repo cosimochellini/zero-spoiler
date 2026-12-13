@@ -162,7 +162,7 @@ const GOBLET: Stroke[] = [
 
 /**
  * What a sixth-stage person shows until its drawing child draws it (#1942,
- * #1948 for the Wall):
+ * #1946 for King's Landing, #1948 for the Wall):
  * a bust with a blank head and no face, the collar in the record's tint. It
  * stands for nobody, so it tells a reader nothing.
  */
@@ -218,9 +218,10 @@ const PERSON: Stroke[] = [
  * `essos.ts` (#1855). Its Riverlands and Iron Islands cast (#1849) is drawn
  * by #1857: Hyle Hunt, Nimble Dick, with his grave, Genna Lannister, Emmon
  * Frey and Daven Lannister in `riverlands.ts`, and Euron Greyjoy in
- * `ironborn.ts`. The sixth stage's Wall cast (#1947) shows `PERSON` until
- * its drawing child (#1948) draws it. `satisfies` rather than an
- * annotation, so `ArtId` below stays the literal keys.
+ * `ironborn.ts`. The sixth stage's King's Landing (#1945) and Wall (#1947)
+ * casts show `PERSON` until their drawing children (#1946, #1948) draw them.
+ * `satisfies` rather than an annotation, so `ArtId` below stays the literal
+ * keys.
  */
 export const DRAWINGS = {
   ...WINTERFELL_DRAWINGS,
@@ -244,6 +245,9 @@ export const DRAWINGS = {
   'jon-snow': RUNT,
   'tyrion-lannister': GOBLET,
   'daenerys-targaryen': DRAGON_EGG,
+  // #1945: the sixth stage's King's Landing cast, until #1946 draws it.
+  'unella': PERSON,
+  'robert-strong': PERSON,
   // #1947: the sixth stage's Wall cast, until #1948 draws it.
   'wun-weg-wun-dar-wun': PERSON,
   'leathers': PERSON,

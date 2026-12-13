@@ -3091,6 +3091,214 @@ const RHOYNE: Stroke[] = [
   },
 ]
 
+// #1941: the sixth stage's places.
+
+/**
+ * Ghoyan Drohe: the broken arches of an old city sinking at the water's
+ * edge, and the poleboat that waits on the river, as Tyrion reaches it in
+ * Tyrion III (chapter 280), the books' alone. The arch's far side is
+ * hatched; the accent is the poleboat.
+ */
+const GHOYAN_DROHE: Stroke[] = [
+  { d: 'M20 130 V84 Q36 62 52 84 V130' },
+  { d: 'M52 84 Q58 76 64 74 M76 130 V96 L72 90 L78 84 L80 92' },
+  { d: 'M24 102 H48 M24 118 H48', role: 'soft' },
+  { d: 'M52 92 l-5 3 M52 106 l-5 3 M52 120 l-5 3', role: 'ambient' },
+  { d: 'M86 130 L90 120 H114 L110 130 Z', role: 'soft' },
+  { d: 'M10 130 H150', role: 'ambient', dashed: true },
+  { d: 'M88 142 H146 L140 152 H94 Z M104 142 V132 H128 V142', role: 'accent' },
+  { d: 'M138 152 L152 110', role: 'soft' },
+  { d: 'M18 144 q8 -3 16 0 M44 152 q8 -3 16 0', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * Sisterton: a squat stone castle on the rocks above a few thatched hovels
+ * and a plank walk, where Davos is brought before the island's lord in
+ * Davos I (chapter 281), the books' alone. The keep's far face is hatched;
+ * the accent is the castle's gate.
+ */
+const SISTERTON: Stroke[] = [
+  { d: 'M84 140 L92 112 H136 L146 140' },
+  { d: 'M96 112 V64 H134 V112' },
+  {
+    d: 'M96 64 V58 H104 V64 M111 64 V58 H119 V64 M126 64 V58 H134 V64',
+    role: 'soft',
+  },
+  { d: 'M108 112 V98 Q115 90 122 98 V112', role: 'accent' },
+  { d: 'M134 72 l-6 3 M134 86 l-6 3 M134 100 l-6 3', role: 'ambient' },
+  { d: 'M16 132 V114 L27 103 L38 114 V132 M46 132 V116 L56 106 L66 116 V132' },
+  {
+    d: 'M20 112 L27 105 M50 114 L56 108 M16 120 H38 M46 122 H66',
+    role: 'soft',
+  },
+  { d: 'M10 136 H82 M20 136 V142 M44 136 V142 M68 136 V142', role: 'soft' },
+  ...SEA,
+]
+
+/**
+ * Chroyane: a broken bridge and a ruined palace's towers in the mist over
+ * the river, as the boat drifts past them in Tyrion V (chapter 290), the
+ * books' alone. The towers' far faces are hatched; the accent is the
+ * broken bridge.
+ */
+const CHROYANE: Stroke[] = [
+  {
+    d: 'M10 116 H60 L66 122 M10 116 V136 M24 136 Q31 124 38 136 M38 116 V136 M52 136 Q56 128 60 132',
+    role: 'accent',
+  },
+  { d: 'M90 136 V70 L96 62 L100 70 L104 64 V136' },
+  { d: 'M112 136 V84 H130 V100 L126 106 V136' },
+  { d: 'M97 82 V90 M97 102 V110 M121 92 V98', role: 'soft' },
+  {
+    d: 'M104 74 l-5 3 M104 92 l-5 3 M130 108 l-5 3 M130 122 l-5 3',
+    role: 'ambient',
+  },
+  { d: 'M14 100 Q40 94 66 100 T118 100 T146 98', role: 'soft' },
+  { d: 'M30 84 Q56 78 82 84 T134 82', role: 'soft' },
+  { d: 'M10 136 H150', role: 'ambient', dashed: true },
+  ...SEA,
+]
+
+/**
+ * Selhorys: a walled town with a gatehouse above the river quays, where
+ * the boat docks in Tyrion VI (chapter 294), the books' alone. The walls'
+ * far faces are hatched; the accent is the town's gate.
+ */
+const SELHORYS: Stroke[] = [
+  { d: 'M14 128 V96 H58 M102 96 H146 V128' },
+  {
+    d: 'M14 96 V90 H22 V96 M30 96 V90 H38 V96 M46 96 V90 H54 V96 M106 96 V90 H114 V96 M122 96 V90 H130 V96 M138 96 V90 H146 V96',
+    role: 'soft',
+  },
+  { d: 'M58 128 V70 H102 V128' },
+  {
+    d: 'M58 70 V64 H66 V70 M76 70 V64 H84 V70 M94 70 V64 H102 V70',
+    role: 'soft',
+  },
+  { d: 'M70 128 V106 Q80 94 90 106 V128', role: 'accent' },
+  { d: 'M22 90 L32 78 L42 90 M116 90 L128 76 L140 90', role: 'soft' },
+  {
+    d: 'M102 78 l-6 3 M102 94 l-6 3 M146 104 l-6 3 M146 118 l-6 3',
+    role: 'ambient',
+  },
+  { d: 'M8 136 H152 M8 128 H152', role: 'soft' },
+  ...SEA,
+]
+
+/**
+ * Volon Therys: sellswords' tents outside the town's walls under the
+ * Golden Company's ragged cloth-of-gold banner, as The Lost Lord (chapter
+ * 296) finds the company camped there, the books' alone. The far faces
+ * are hatched; the accent is the banner.
+ */
+const VOLON_THERYS: Stroke[] = [
+  { d: 'M106 150 V100 H146 V150' },
+  { d: 'M110 100 V84 H122 V100 M130 100 V88 H140 V100', role: 'soft' },
+  { d: 'M146 110 l-5 3 M146 124 l-5 3 M146 138 l-5 3', role: 'ambient' },
+  { d: 'M14 150 L36 108 L58 150 Z M46 150 L64 116 L82 150' },
+  { d: 'M36 108 V150 M64 116 V150', role: 'soft' },
+  { d: 'M40 120 l4 3 M44 132 l4 3 M48 144 l4 3', role: 'ambient' },
+  { d: 'M92 150 V52', role: 'soft' },
+  {
+    d: 'M92 54 H118 V72 L114 68 L110 74 L106 68 L102 74 L98 68 L94 74 L92 72',
+    role: 'accent',
+  },
+  GROUND,
+  shadow(80, 158, 66),
+]
+
+/**
+ * Raventree Hall: mossy walls and the two square towers that flank its
+ * gate, the great dead weirwood rising behind them with ravens over it, as
+ * Jaime sees it in Jaime I (chapter 320), the books' alone. The towers'
+ * far faces are hatched; the accent is the weirwood.
+ */
+const RAVENTREE_HALL: Stroke[] = [
+  { d: 'M14 150 V112 H56 M104 112 H146 V150' },
+  { d: 'M56 150 V96 H72 V150 M88 150 V96 H104 V150' },
+  { d: 'M72 150 V132 Q80 124 88 132 V150', role: 'soft' },
+  {
+    d: 'M78 96 V62 M82 96 V64 M80 76 L60 54 L52 48 M80 68 L102 46 L114 42 M80 62 L74 38 M66 62 L58 66 M96 52 L100 36',
+    role: 'accent',
+  },
+  {
+    d: 'M42 40 q4 -3 6 1 q2 -4 6 -1 M108 28 q4 -3 6 1 q2 -4 6 -1 M86 22 q4 -3 6 1 q2 -4 6 -1',
+    role: 'soft',
+  },
+  {
+    d: 'M104 104 l-6 3 M104 120 l-6 3 M146 122 l-6 3 M146 138 l-6 3',
+    role: 'ambient',
+  },
+  { d: 'M14 120 H56 M104 120 H146', role: 'soft' },
+  shadow(80, 158, 66),
+]
+
+/**
+ * Pennytree: the great oak with copper pennies nailed to its trunk, beside
+ * the village holdfast and a house, where Jaime stops in Jaime I (chapter
+ * 320), the books' alone. The crown's far side is hatched; the accent is
+ * the pennies.
+ */
+const PENNYTREE: Stroke[] = [
+  { d: 'M70 150 Q74 120 72 96 M90 150 Q86 120 88 96' },
+  {
+    d: 'M72 96 Q40 96 40 72 Q40 46 66 44 Q76 26 98 34 Q124 36 122 62 Q126 90 88 96',
+  },
+  { d: 'M76 96 L64 80 M84 96 L98 76', role: 'soft' },
+  {
+    d: `${circle(78, 112, 2.5)} ${circle(84, 124, 2.5)} ${circle(77, 134, 2.5)} ${circle(83, 142, 2.5)}`,
+    role: 'accent',
+  },
+  { d: 'M14 150 V112 H42 V150' },
+  { d: 'M14 112 V106 H21 V112 M28 112 V106 H35 V112', role: 'soft' },
+  { d: 'M112 150 V126 L126 112 L140 126 V150' },
+  { d: 'M118 48 l-5 3 M122 62 l-5 3 M118 78 l-5 3', role: 'ambient' },
+  GROUND,
+  shadow(80, 158, 66),
+]
+
+/**
+ * The Isle of Cedars: a wooded island with cedars and a ruined step
+ * pyramid on its shore, which Victarion's fleet lies off in The Iron
+ * Suitor (chapter 328), the books' alone. The slope's far side is hatched;
+ * the accent is the cedars.
+ */
+const ISLE_OF_CEDARS: Stroke[] = [
+  { d: 'M10 150 Q40 118 80 114 Q120 118 150 150' },
+  { d: 'M92 116 V108 H98 V100 H104 V92 H112 L114 98 L118 96 V108 H124 V116' },
+  { d: 'M98 108 H118 M104 100 H112', role: 'soft' },
+  {
+    d: 'M40 118 V96 M22 106 L40 96 L58 106 M27 96 L40 88 L53 96 M32 88 L40 80 L48 88 M66 116 V100 M54 108 L66 100 L78 108 M58 100 L66 94 L74 100',
+    role: 'accent',
+  },
+  { d: 'M124 108 l-5 3 M128 130 l5 -3 M136 140 l5 -3', role: 'ambient' },
+  ...SEA,
+]
+
+/**
+ * Griffin's Roost: a castle on a cliff above the sea, a banner on its
+ * keep, which the Golden Company takes in The Griffin Reborn (chapter
+ * 333), the books' alone. The far faces are hatched; the accent is the
+ * banner.
+ */
+const GRIFFINS_ROOST: Stroke[] = [
+  { d: 'M10 150 L28 110 H116 L124 126 L146 150' },
+  { d: 'M42 110 V64 H86 V110' },
+  { d: 'M86 110 V80 H104 V110' },
+  {
+    d: 'M42 64 V58 H50 V64 M58 64 V58 H66 V64 M74 64 V58 H82 V64 M86 80 V74 H94 V80 M98 80 V74 H104 V80',
+    role: 'soft',
+  },
+  { d: 'M64 58 V36 M64 38 H82 L78 44 L82 50 H64', role: 'accent' },
+  { d: 'M60 110 V96 Q64 90 68 96 V110', role: 'soft' },
+  {
+    d: 'M104 86 l-5 3 M104 100 l-5 3 M122 122 l-5 3 M132 136 l-5 3',
+    role: 'ambient',
+  },
+  ...SEA,
+]
+
 /**
  * The first season's places (#1053), the ones it only names (#1035), the
  * second stage's visited places (#1469) and named ones (#1476), the third
@@ -3226,6 +3434,16 @@ export const PLACE_DRAWINGS = {
   'shield-islands': SHIELD_ISLANDS,
   'quiet-isle': QUIET_ISLE,
   'rhoyne': RHOYNE,
+  // #1941: the sixth stage's places.
+  'ghoyan-drohe': GHOYAN_DROHE,
+  'sisterton': SISTERTON,
+  'chroyane': CHROYANE,
+  'selhorys': SELHORYS,
+  'volon-therys': VOLON_THERYS,
+  'raventree-hall': RAVENTREE_HALL,
+  'pennytree': PENNYTREE,
+  'isle-of-cedars': ISLE_OF_CEDARS,
+  'griffins-roost': GRIFFINS_ROOST,
 } satisfies Drawings
 
 /** Smoke rising from a ruin: two curls. */

@@ -1694,6 +1694,11 @@ export const season2: ThronesSaga = {
       },
       status: [
         { episode: 18, chapter: 123, source: 'chapter', value: 'alive' },
+        // Stage 6 (#1945): Kevan tells Cersei that he has had the two
+        // Kettleblacks still free seized for lying with a queen, in A Dance
+        // with Dragons' epilogue (site chapter 344; A Wiki of Ice and Fire,
+        // Epilogue). Episode 60, which adapts the epilogue, only orders it.
+        { episode: 60, chapter: 344, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {
@@ -2249,6 +2254,15 @@ export const season2: ThronesSaga = {
         // 46); the books' Faith takes her and her cousins on the charges
         // Cersei arranged, Cersei X (site chapter 269).
         { episode: 46, chapter: 269, value: 'captured' },
+        // Stage 6 (#1945): out of the cells, still to face the Faith. The
+        // show's High Sparrow frees her at the Great Sept once she has
+        // brought Tommen to the Faith, "Blood of My Blood" (episode 56); the
+        // books' hands her to Lord Randyll Tarly's custody until her trial,
+        // as Kevan tells Cersei in Cersei I of A Dance with Dragons (site
+        // chapter 326), which the episode adapts (Game of Thrones Wiki,
+        // "Blood of My Blood"; A Wiki of Ice and Fire, Margaery Tyrell, read
+        // through Firecrawl, and Chapter 54).
+        { episode: 56, chapter: 326, value: 'alive' },
         // The show alone: she dies in the wildfire under the Great Sept in
         // "The Winds of Winter" (episode 60); the books leave her alive, so
         // chapter 344 only orders it (#1471).
@@ -2298,6 +2312,17 @@ export const season2: ThronesSaga = {
             it: 'Maestro del conio, inviato alla Banca di Ferro di Braavos',
             en: 'Master of coin, sent to the Iron Bank in Braavos',
           },
+        },
+        // Stage 6 (#1945), books only: Kevan tells Cersei that Mace is now
+        // Hand of the King, in Cersei I of A Dance with Dragons (site chapter
+        // 326; A Wiki of Ice and Fire, Chapter 54; Ice and Fire Wiki, Mace
+        // Tyrell). The show never makes him Hand; episode 48, which adapts
+        // the chapter, only orders it.
+        {
+          episode: 48,
+          chapter: 326,
+          source: 'chapter',
+          value: { it: 'Primo Cavaliere del re', en: 'Hand of the King' },
         },
       ],
       log: {

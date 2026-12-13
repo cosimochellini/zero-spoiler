@@ -616,14 +616,26 @@ tree, is in `art/seasons.ts` and stays out of the archive until the season files
 a record (#1938). The stage's chronicle notes are in
 `scripts/chronicle-sources-got-6.mjs`.
 
+The stage's places (#1941) add the places a scene is set in for the first time,
+each with its own drawing and a point on the map. Season 6 names none of the new
+places it visits on screen, so all nine are the books' alone: Ghoyan Drohe,
+Chroyane, Selhorys and Volon Therys down the Rhoyne, Sisterton on the Three
+Sisters, Raventree Hall and Pennytree in the Riverlands, the Isle of Cedars and
+Griffin's Roost. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-places.md`.
+
+Its King's Landing group (#1945) files the first characters, Unella in both
+media and the books' Robert Strong. Unella is the show's first season-6 record,
+so the heading opens for show readers at episode 51; the drawings wait for
+#1946.
+
 Its Wall group (#1947) files six records, all the books' alone, from Jon's
 chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
-Patrek of King's Mountain (321) and Gerrick Kingsblood (341), which open the
-heading for a book reader; their drawings wait for #1948. It steps Val and
-Cotter Pyke in the books, and in the show Jon's return to House Stark and his
-crown, Edd's command of Castle Black, Davos's and Tormund's service with Jon,
-Melisandre's banishment and Olly's hanging. Its inventory is
-`docs/content-provenance/game-of-thrones-season-6-wall.md`.
+Patrek of King's Mountain (321) and Gerrick Kingsblood (341); their drawings
+wait for #1948. It steps Val and Cotter Pyke in the books, and in the show Jon's
+return to House Stark and his crown, Edd's command of Castle Black, Davos's and
+Tormund's service with Jon, Melisandre's banishment and Olly's hanging. Its
+inventory is `docs/content-provenance/game-of-thrones-season-6-wall.md`.
 
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
@@ -963,15 +975,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 438                                                                                     |
-| Characters             | 310                                                                                     |
-| Places                 | 128                                                                                     |
+| Records                | 449                                                                                     |
+| Characters             | 312                                                                                     |
+| Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 444, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
+| Line drawings          | 455, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1548                                                                                    |
-| Affiliation steps      | 371                                                                                     |
-| Status steps           | 584                                                                                     |
+| Dated timelines        | 1552                                                                                    |
+| Affiliation steps      | 373                                                                                     |
+| Status steps           | 590                                                                                     |
 | Later visits to places | 34                                                                                      |
 
 <!-- End of the generated counts. -->

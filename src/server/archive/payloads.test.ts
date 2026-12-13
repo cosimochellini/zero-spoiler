@@ -1141,9 +1141,10 @@ interface ArcFailuresOptions {
 }
 
 /**
- * The arc a record's point falls in, counted in one source. An arc the
- * source does not tell (a heading one medium alone opens, as season 6's
- * does for the books at #1947) is not one its readers can be in.
+ * The arc a record's point falls in, counted in one source. An arc the other
+ * source alone tells (a heading whose season files that source's records
+ * only, as season 6's places do before its characters, #1941) is never a
+ * reader's arc in this one.
  */
 function arcOf(
   { archive }: ListedSeries,

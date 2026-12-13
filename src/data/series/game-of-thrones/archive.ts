@@ -180,6 +180,11 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   // The sixth stage's cast row (#1937): its filing children (#1940) add
   // each lead as they file it.
   'season-6': [
+    // King's Landing (#1945): the queen facing the Faith's trial, the king
+    // the Faith wins over, and the septa who guards its prisoners.
+    'cersei-lannister',
+    'tommen-baratheon',
+    'unella',
     // The Wall (#1947): the Lord Commander the show brings back, the priestess
     // who does it, and the heir who flees to Castle Black in the books.
     'jon-snow',

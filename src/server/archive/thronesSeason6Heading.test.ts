@@ -61,9 +61,15 @@ describe('the sixth season’s heading', () => {
     // Each medium's frame turns to season 6 with that medium's first season-6
     // record: the filing child that files it moves its row to `season-6` and
     // `vermilion`, the other row staying until that medium has one too.
-    { unit: 'episode', count: LAST_EPISODE, season: 'season-5', tint: 'teal' },
-    // The Wall (#1947) files the books' first, Wun Weg Wun Dar Wun and
-    // Leathers at chapter 311; its records are the books' alone.
+    // The books' first is a place (#1941); the show's is King's Landing's
+    // Unella at episode 51 (#1945). The Wall's records (#1947) are the
+    // books' alone and later in both, so they turn neither row.
+    {
+      unit: 'episode',
+      count: LAST_EPISODE,
+      season: 'season-6',
+      tint: 'vermilion',
+    },
     {
       unit: 'chapter',
       count: LAST_CHAPTER,
