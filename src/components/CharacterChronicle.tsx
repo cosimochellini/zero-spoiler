@@ -208,7 +208,7 @@ function Subjects({ subjects }: SubjectsProps): ReactElement {
     <p {...stylex.props(styles.subjects)}>
       {subjects.map((subject, at) => (
         <Fragment key={subject.id}>
-          {at > 0 && ' · '}
+          {at > 0 && <span {...stylex.props(styles.dot)}> · </span>}
           <Link
             params={{ series, locale, id: subject.id }}
             to="/$series/$locale/characters/$id"
@@ -335,6 +335,8 @@ const styles = stylex.create({
     lineHeight: leading.body,
     overflowWrap: 'anywhere',
   },
+  // The dot between two names, set apart so a run of six still reads as six.
+  dot: { paddingInline: space.xs3, color: color.ink2, whiteSpace: 'pre' },
   title: {
     margin: 0,
     color: color.ink,

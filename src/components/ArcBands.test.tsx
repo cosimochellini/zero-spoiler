@@ -118,9 +118,9 @@ describe('ArcBands', () => {
       'href',
       '/one-piece/en/characters/edward-newgate',
     )
-    expect(screen.getByText('·', { exact: false })).toHaveTextContent(
-      'Shanks · Whitebeard',
-    )
+    expect(
+      screen.getByRole('link', { name: 'Shanks' }).parentElement,
+    ).toHaveTextContent('Shanks · Whitebeard')
     expect(screen.getByRole('button', { name: 'Show more' })).toBeVisible()
   })
 
