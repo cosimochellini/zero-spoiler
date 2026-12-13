@@ -1,6 +1,7 @@
 // The social pictures there should be, each with the page it is captured
-// from and a digest of that page: the wide card a messaging app unfurls and
-// the square icon a search engine shows. Pure, so the test can hold the
+// from and a digest of that page: a record's wide card a messaging app
+// unfurls and square icon a search engine shows, and the site's own cards
+// (the hub's and each series', `sitePictures`). Pure, so the test can hold the
 // committed files to it without a browser; `og-images.mjs` draws them.
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
@@ -279,6 +280,8 @@ function bookmarkParts(palette, ribbon, chips) {
 function hubCardHtml(locale) {
   const words = SITE_WORDS[locale]
   const palette = neutralPalette()
+  // ponytail: the ribbon stands after three tiles; a fourth open series
+  // needs the tiles narrowed or the ribbon moved.
   const parts = bookmarkParts(
     palette,
     434,
@@ -326,10 +329,14 @@ function seriesCardHtml(slug, locale) {
   const words = SITE_WORDS[locale]
   const palette = seriesPalette(slug)
   const series = OPEN_SERIES.find((open) => open.slug === slug)
+  const chips = SITE_CHIPS[slug]
+  if (series === undefined || chips === undefined) {
+    throw new Error(`no site card words for ${slug}: add it to SITE_CHIPS`)
+  }
   const parts = bookmarkParts(
     palette,
     448,
-    (SITE_CHIPS[slug] ?? []).map((chip) => words[chip]),
+    chips.map((chip) => words[chip]),
   )
   const art = drawingSvg(
     { strokes: EMBLEMS[slug] ?? [], tint: 'accent' },
@@ -342,7 +349,7 @@ function seriesCardHtml(slug, locale) {
     [
       `<div class="art">${art}</div>`,
       `<div class="text"><p class="mark">Zero Spoiler</p>`,
-      `<h1 class="series">${escapeHtml(series?.description.name[locale] ?? slug)}</h1>`,
+      `<h1 class="series">${escapeHtml(series.description.name[locale])}</h1>`,
       `<p class="line">${escapeHtml(words.series)}</p>`,
       parts.chips,
       '</div>',

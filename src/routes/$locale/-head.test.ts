@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import {
+  GAME_OF_THRONES_SERIES,
   HUNTER_X_HUNTER_SERIES,
   ONE_PIECE_SERIES,
   type Series,
@@ -313,6 +314,23 @@ describe('series-specific structured data and social addresses', () => {
         property: 'og:image',
         content: absoluteUrl('/og/site/one-piece/en.png'),
       })
+    }
+    for (const series of [
+      ONE_PIECE_SERIES,
+      HUNTER_X_HUNTER_SERIES,
+      GAME_OF_THRONES_SERIES,
+    ]) {
+      const card = {
+        property: 'og:image',
+        content: absoluteUrl(`/og/site/${series.slug}/en.png`),
+      }
+
+      expect(
+        headOf(LandingRoute, `/${series.slug}/en/`, series).meta,
+      ).toContainEqual(card)
+      expect(
+        headOf(CharactersRoute, `/${series.slug}/en/characters/`, series).meta,
+      ).toContainEqual(card)
     }
   })
 

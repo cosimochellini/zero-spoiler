@@ -708,22 +708,24 @@ name). Its JSON-LD and its sitemap entry point at a square icon
 (`/og/<series>/<id>.png`, 600×600). A covered record page and every other page
 of a series show that series' card (`/og/site/<series>/<locale>.png`: its hub
 emblem, its name, a bookmark ribbon with placeholder tiles under fog after it,
-and chips for what else follows the bookmark), and the hub's pages show the
-hub's (`/og/site/<locale>.png`, with every open series' tile); `siteImage` names
-them. `npm run og:images` draws every picture in Chrome, on the developer's
-machine. They are committed under `public/og/` and served as static assets, so
-the Worker never draws one. Each picture uses the record's first drawing, never
-a redrawing, and prints the name and one line of the page a link preview fetches
-with no bookmark (`pageReader`, drawn at the record's first appearance in both
-media): a character's epithet, else its role; a fruit's type; an ability's Nen
-type, else its kind; a place's form and region; a ship's kind. So a card says
-what the page's title says, the record's own name where the anime names it
-otherwise (Hagya, not Leol, which the manga gives only at chapter 240), and
-`scripts/og-images.test.mjs` holds the two equal for every such record and every
-record of one source only, whose page and card are its source's reader's at the
-record's threshold. Re-run the script after changing a record, a first drawing
-or the card layout. It draws only what changed. `scripts/og-images.test.mjs`
-fails while a picture is missing, stale or orphaned.
+and chips for what else follows the bookmark), and the hub's pages that carry
+social tags show the hub's (`/og/site/<locale>.png`, with every open series'
+tile); `siteImage` names them. `npm run og:images` draws every picture in
+Chrome, on the developer's machine. They are committed under `public/og/` and
+served as static assets, so the Worker never draws one. Each picture uses the
+record's first drawing, never a redrawing, and prints the name and one line of
+the page a link preview fetches with no bookmark (`pageReader`, drawn at the
+record's first appearance in both media): a character's epithet, else its role;
+a fruit's type; an ability's Nen type, else its kind; a place's form and region;
+a ship's kind. So a card says what the page's title says, the record's own name
+where the anime names it otherwise (Hagya, not Leol, which the manga gives only
+at chapter 240), and `scripts/og-images.test.mjs` holds the two equal for every
+such record and every record of one source only, whose page and card are its
+source's reader's at the record's threshold. Re-run the script after changing a
+record, a first drawing, a layout, a hub emblem, a theme, a series' name, the
+site cards' words or a font. It draws only what changed.
+`scripts/og-images.test.mjs` fails while a picture is missing, stale or
+orphaned.
 
 ## Localization
 

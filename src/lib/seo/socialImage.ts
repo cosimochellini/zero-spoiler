@@ -16,7 +16,7 @@ export interface RecordImages {
   square: string
 }
 
-/** The card and the site's own `/og-card.png` share one size. */
+/** Every wide social card, a record's or the site's, has one size. */
 export const CARD_SIZE = { width: 1200, height: 630 } as const
 
 /** The two pictures of one record, as paths under the site's origin. */
