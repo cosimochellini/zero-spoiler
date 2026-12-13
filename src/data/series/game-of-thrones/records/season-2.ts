@@ -1814,7 +1814,27 @@ export const season2: ThronesSaga = {
     'melisandre': {
       relationships: season2Relationships.melisandre,
       chronicle: season2Chronicles.melisandre,
-      role: { it: 'Sacerdotessa rossa', en: 'Red priestess' },
+      role: [
+        {
+          episode: 11,
+          chapter: 74,
+          value: { it: 'Sacerdotessa rossa', en: 'Red priestess' },
+        },
+        // Stage 6 (#1947), the show's alone: at Winterfell she owns to
+        // Shireen's burning, and Jon banishes her from the North on pain of
+        // death in "The Winds of Winter" (episode 60) (Game of Thrones Wiki,
+        // Melisandre and the episode page). The books keep her at Castle
+        // Black; chapter 344 orders it.
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Sacerdotessa rossa, bandita dal Nord da Jon Snow',
+            en: 'Red priestess, banished from the North by Jon Snow',
+          },
+        },
+      ],
       log: {
         it: 'Viene dall’oriente e serve il Signore della Luce. A Roccia del Drago si è guadagnata un posto accanto a Stannis Baratheon.',
         en: 'She comes from the east and serves the Lord of Light. On Dragonstone she has won a place at Stannis Baratheon’s side.',
@@ -1884,6 +1904,21 @@ export const season2: ThronesSaga = {
           value: {
             it: 'Primo Cavaliere di re Stannis',
             en: 'Hand of King Stannis',
+          },
+        },
+        // Stage 6 (#1947), the show's alone: after Stannis's death he stays
+        // at Castle Black, guards Jon's body and stands by Jon once he lives
+        // again; in "The Door" (episode 55) he sits at Jon's war council and
+        // rides out with Jon to raise the North (Game of Thrones Wiki, Davos
+        // Seaworth and "The Door"). The books keep him on Stannis's errand
+        // in White Harbor; chapter 344 orders it.
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere al servizio di Jon Snow',
+            en: 'Knight in Jon Snow’s service',
           },
         },
       ],
@@ -3130,10 +3165,40 @@ export const season2: ThronesSaga = {
     'eddison-tollett': {
       relationships: season2Relationships['eddison-tollett'],
       chronicle: season2Chronicles['eddison-tollett'],
-      role: {
-        it: 'Confratello dei Guardiani della notte',
-        en: 'Brother of the Night’s Watch',
-      },
+      role: [
+        {
+          episode: 20,
+          chapter: 87,
+          value: {
+            it: 'Confratello dei Guardiani della notte',
+            en: 'Brother of the Night’s Watch',
+          },
+        },
+        // Stage 6 (#1947), the show's alone: Jon hands him his cloak and
+        // gives him Castle Black in "Oathbreaker" (episode 53), and when Jon
+        // rides out in "The Door" (episode 55) a brother asks the "Lord
+        // Commander" whether to close the gate (Game of Thrones Wiki,
+        // Eddison Tollett). In the books Jon is Lord Commander to the end;
+        // chapter 344 orders both.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Confratello dei Guardiani della notte, al comando di Castello Nero',
+            en: 'Brother of the Night’s Watch, in command of Castle Black',
+          },
+        },
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord Comandante facente funzione dei Guardiani della notte',
+            en: 'Acting Lord Commander of the Night’s Watch',
+          },
+        },
+      ],
       log: {
         it: 'Cavalca con i Guardiani della notte oltre la Barriera, insieme a Jon Snow e ai suoi amici, e accoglie ogni disagio con una battuta cupa.',
         en: 'He rides beyond the Wall with the Night’s Watch, alongside Jon Snow and his friends, and meets every hardship with a gloomy joke.',

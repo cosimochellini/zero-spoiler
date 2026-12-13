@@ -3701,6 +3701,27 @@ export const season1: ThronesSaga = {
             en: 'Lord Commander of the Night’s Watch',
           },
         },
+        // Stage 6 (#1947), the show's alone: after hanging his murderers he
+        // gives Edd his cloak and Castle Black and says his watch is ended,
+        // in "Oathbreaker" (episode 53); the northern lords hail him King in
+        // the North at Winterfell in "The Winds of Winter" (episode 60) (Game
+        // of Thrones Wiki, both episode pages). The books leave him for dead
+        // in Jon XIII; no chapter tells either, so chapter 344 orders both.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Ex Lord Comandante dei Guardiani della notte',
+            en: 'Former Lord Commander of the Night’s Watch',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Re del Nord', en: 'King in the North' },
+        },
       ],
       // Log lengthened for #1831 with what both media hold by episode 1 and site
       // chapter 2. Show: season 1 episode 1 (GOT101): Jon’s praise for Bran, the
@@ -3754,6 +3775,15 @@ export const season1: ThronesSaga = {
           episode: 3,
           chapter: 20,
           value: { it: 'Guardiani della notte', en: 'Night’s Watch' },
+        },
+        // Stage 6 (#1947), the show's alone: he leaves the Watch in
+        // "Oathbreaker" (episode 53) and raises the North for House Stark;
+        // chapter 344 orders it, as it does his role.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Casa Stark', en: 'House Stark' },
         },
       ],
     },
