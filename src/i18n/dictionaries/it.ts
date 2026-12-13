@@ -395,6 +395,7 @@ export const itDictionary: Dictionary = {
   'arc.opensAt.season': 'Comincia in {threshold}',
   'arc.opensAt.chapter': 'Comincia nel capitolo {threshold}',
   'arc.opensAt.book': 'Comincia nel libro {book}, capitolo {chapter}',
+  'arc.debuts': 'Prime apparizioni',
   'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.span.episode': 'Episodi',
   'arc.span.season': 'Episodi',

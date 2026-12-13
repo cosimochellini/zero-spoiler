@@ -2,6 +2,7 @@ import * as stylex from '@stylexjs/stylex'
 import { createFileRoute } from '@tanstack/react-router'
 import type { ReactElement } from 'react'
 
+import { ArcBands } from '~/components/ArcBands'
 import { spanWords } from '~/components/arcSpan'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
@@ -42,9 +43,9 @@ export const Route = createFileRoute('/$series/$locale/arcs/$id')({
 })
 
 /**
- * An arc's page (#1997), its header for now: the drawing large, the kind and
- * where it starts, the name, its saga and where it runs, and the sentence.
- * Under fog, the stage with its handle only.
+ * An arc's page (#1997): the drawing large, the kind and where it starts,
+ * the name, its saga and where it runs, and the sentence; then what first
+ * appears in it (#1998). Under fog, the stage with its handle only.
  */
 function ArcPage(): ReactElement {
   const { detail } = Route.useLoaderData()
@@ -64,6 +65,8 @@ function ArcPage(): ReactElement {
         <div>
           <ArcStage slot={detail.slot} />
         </div>
+
+        {detail.bands === undefined ? null : <ArcBands bands={detail.bands} />}
       </main>
     </PageUnitContext>
   )

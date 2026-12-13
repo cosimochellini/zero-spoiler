@@ -1,4 +1,5 @@
 import type { Entity } from '~/data/types'
+import type { ArcSpan } from '~/lib/view/arcs'
 import type { Debuted } from '~/lib/view/debut'
 import type { RecordLink } from '~/lib/view/facts'
 
@@ -36,11 +37,8 @@ export function debutOf(entity: Entity, r: Reader): Debuted {
   const met =
     arc === undefined ?
       []
-    : r.archive.characters.filter(
-        (character) =>
-          character.id !== entity.id
-          && at.sees(character)
-          && at.threshold(character) >= at.threshold(arc),
+    : debutsIn({ first: at.threshold(arc) }, at).filter(
+        (character) => character.id !== entity.id && at.sees(character),
       )
   const also = at.nearest(entity, met, NAMED)
   const places = at
@@ -64,4 +62,17 @@ export function debutOf(entity: Entity, r: Reader): Debuted {
       ...(at.mode === 'chapter' && { unit: 'chapter' as const }),
     },
   }
+}
+
+/**
+ * The characters who first appear in a stretch of `at`'s unit, both ends
+ * inclusive, in the archive's order: the arc a record page's debut names, up
+ * to the record, and an arc's own page, its whole stretch (#1998). Every
+ * character of `at`'s copy, open or not; the caller gates them.
+ */
+export function debutsIn({ first, last }: ArcSpan, at: Reader): Entity[] {
+  return at.archive.characters.filter((character) => {
+    const here = at.threshold(character)
+    return here >= first && (last === undefined || here <= last)
+  })
 }

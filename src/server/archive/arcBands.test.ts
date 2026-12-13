@@ -1,0 +1,238 @@
+import { describe, expect, it } from 'vitest'
+
+import { arcTableOf } from '~/data/arcs'
+import type { SeriesArchive } from '~/data/types'
+import type { Bookmark } from '~/lib/progress/episode'
+import { type Source, thresholdIn } from '~/lib/progress/spoiler'
+import type { ArcBands } from '~/lib/view/arcs'
+import type { RecordView } from '~/lib/view/records'
+import { loadedSeries } from '~/test/series'
+
+import { arcPage } from './arcs.server'
+import { pageReader, type Reader, readerFor } from './reader.server'
+
+/**
+ * What an arc page lists as first appearing in its arc (#1998), against
+ * pins read off the wikis' infoboxes through the MediaWiki API, beside a
+ * sweep that holds every arc's debuts to the characters page's own shelves.
+ */
+
+const ONE_PIECE = loadedSeries('one-piece').archive
+const HUNTER = loadedSeries('hunter-x-hunter').archive
+const THRONES = loadedSeries('game-of-thrones').archive
+
+const episode = (count: number): NonNullable<Bookmark> => ({
+  mode: 'episode',
+  episode: count,
+})
+const chapter = (count: number): NonNullable<Bookmark> => ({
+  mode: 'chapter',
+  chapter: count,
+})
+
+/** An open arc page's bands for a reader. */
+function bandsFor(id: string, r: Reader): ArcBands {
+  const bands = arcPage(id, r)?.detail.bands
+  if (bands === undefined) {
+    throw new Error(`${id} has no bands for this reader`)
+  }
+  return bands
+}
+
+/** An open arc page's bands for a reader at a bookmark, in English. */
+const bandsAt = (
+  archive: SeriesArchive,
+  id: string,
+  bookmark: Bookmark,
+): ArcBands => bandsFor(id, readerFor(archive, bookmark, 'en'))
+
+const byText = (a: string, b: string): number => a.localeCompare(b)
+
+/** The ids of a band's open tiles. */
+const ids = (band: Pick<RecordView, 'id'>[]): string[] =>
+  band.map(({ id }) => id)
+
+/** How many entries the bands hold, open and covered. */
+const sizeOf = (bands: ArcBands): number =>
+  bands.debuts.length
+  + bands.places.length
+  + bands.powers.length
+  + bands.covered.length
+
+/** Where a covered entry opens, as the pins write it. */
+const pairs = (bands: ArcBands): string[] =>
+  bands.covered.map(
+    (covered) =>
+      `${covered.kind} ep ${String(covered.revealedAtEpisode)} ch ${String(covered.revealedAtChapter)}`,
+  )
+
+/**
+ * Enies Lobby (ep 264–312, ch 375–430), from the One Piece Wiki:
+ * Baskerville first appears in chapter 379 and episode 267; Jaguar D. Saul
+ * in chapter 392 and episode 275; the Zou Zou no Mi is named in chapter 400
+ * and episode 285 (Funkfreed turns into a sword for Spandam); the Inu Inu
+ * no Mi, Model: Wolf in chapter 401 and episode 286. The island itself is
+ * the arc's one place.
+ */
+describe('an arc page’s bands', () => {
+  it('lists the debuts, places and fruits of an arc the reader has passed', () => {
+    for (const bookmark of [episode(312), chapter(430)]) {
+      const bands = bandsAt(ONE_PIECE, 'enies-lobby-arc', bookmark)
+
+      expect(ids(bands.debuts)).toStrictEqual(
+        expect.arrayContaining(['baskerville', 'jaguar-d-saul']),
+      )
+      expect(ids(bands.places)).toStrictEqual(['enies-lobby'])
+      expect(ids(bands.powers)).toStrictEqual(
+        expect.arrayContaining([
+          'elephant-elephant-fruit',
+          'dog-dog-fruit-model-wolf',
+        ]),
+      )
+      expect(bands.covered).toStrictEqual([])
+    }
+  })
+
+  it('covers what comes after a bookmark inside the arc, ids and names left out', () => {
+    const bands = bandsAt(ONE_PIECE, 'enies-lobby-arc', episode(270))
+    const sent = JSON.stringify(bands)
+
+    expect(ids(bands.debuts)).toContain('baskerville')
+    expect(pairs(bands)).toStrictEqual(
+      expect.arrayContaining([
+        'character ep 275 ch 392',
+        'fruit ep 285 ch 400',
+        'fruit ep 286 ch 401',
+      ]),
+    )
+    for (const later of [
+      'jaguar-d-saul',
+      'Jaguar',
+      'elephant-elephant-fruit',
+      'Elephant',
+      'dog-dog-fruit-model-wolf',
+      'Wolf',
+    ]) {
+      expect(sent).not.toContain(later)
+    }
+  })
+
+  it('splits a chapter reader at the chapter, between two fruits a chapter apart', () => {
+    const bands = bandsAt(ONE_PIECE, 'enies-lobby-arc', chapter(400))
+
+    expect(ids(bands.powers)).toStrictEqual(['elephant-elephant-fruit'])
+    expect(pairs(bands)).toContain('fruit ep 286 ch 401')
+  })
+
+  it('sends no band for a covered arc', () => {
+    const page = arcPage(
+      'enies-lobby-arc',
+      readerFor(ONE_PIECE, episode(100), 'en'),
+    )
+
+    expect(page?.detail.slot.open).toBe(false)
+    expect(page?.detail.bands).toBeUndefined()
+  })
+
+  it('opens nothing past the arc’s own start for a reader with no bookmark', () => {
+    const bands = bandsFor(
+      'enies-lobby-arc',
+      pageReader(ONE_PIECE, null, { id: 'enies-lobby-arc', locale: 'en' }),
+    )
+
+    expect(bands.debuts).toStrictEqual([])
+    expect(bands.powers).toStrictEqual([])
+    expect(pairs(bands)).toStrictEqual(
+      expect.arrayContaining([
+        'character ep 267 ch 379',
+        'character ep 275 ch 392',
+        'fruit ep 285 ch 400',
+      ]),
+    )
+  })
+
+  /**
+   * Heavens Arena, from the Hunter x Hunter Wiki: Kastro debuts in chapter 52
+   * and episode 31 (2011); Gido sets Battle Waltz spinning in chapter 49 and
+   * episode 29 (2011).
+   */
+  it('lists Nen abilities as Hunter x Hunter’s powers', () => {
+    const bands = bandsAt(HUNTER, 'heavens-arena-arc', episode(36))
+
+    expect(ids(bands.debuts)).toContain('kastro')
+    expect(ids(bands.powers)).toContain('battle-waltz')
+  })
+
+  /**
+   * Kurt is named in episode 77 (2011) alone, which the manga never does
+   * (`chimera-ant-ngl.ts`): an anime viewer meets him in the Chimera Ant
+   * arc's debuts, and a manga reader neither meets nor counts him.
+   */
+  it('leaves out a character the reader’s medium does not tell, count included', () => {
+    const end = bandsAt(HUNTER, 'chimera-ant-arc', chapter(318))
+    const start = bandsAt(HUNTER, 'chimera-ant-arc', chapter(186))
+    const viewer = bandsAt(HUNTER, 'chimera-ant-arc', episode(136))
+
+    expect(ids(end.debuts)).not.toContain('kurt')
+    expect(sizeOf(start)).toBe(sizeOf(end))
+    expect(ids(viewer.debuts)).toContain('kurt')
+  })
+
+  it('is not there for Game of Thrones, whose seasons have no page yet', () => {
+    expect(
+      THRONES.arcs.map((arc) =>
+        arcPage(arc.id, readerFor(THRONES, episode(73), 'en')),
+      ),
+    ).toStrictEqual(THRONES.arcs.map(() => undefined))
+  })
+})
+
+/** The last point any record of the copy opens at, in a unit. */
+function lastIn(archive: SeriesArchive, unit: Source): number {
+  return Math.max(
+    ...archive.entities.map((entity) => thresholdIn(entity, unit)),
+  )
+}
+
+/**
+ * The engine, against the characters page's own shelving (`shelvesOf`): at
+ * the end of the anime every arc with a page lists, as its debuts, the
+ * characters its shelf holds. Two derivations of one rule, so a stretch or
+ * a shelf that drifts from the other fails here. A manga reader's shelves
+ * keep the anime's order where they can (`chapterShelves`), so chapters are
+ * held to the wiki's Enies Lobby stretch instead (ch 375–430).
+ */
+describe('every arc’s debuts', () => {
+  it.each([ONE_PIECE, HUNTER])(
+    'match the shelves in $series.slug',
+    (archive) => {
+      const r = readerFor(archive, episode(lastIn(archive, 'episode')), 'en')
+      const shelves = new Map(
+        r.archive.bookSections.map(({ arc, characters }) => [
+          arc.id,
+          ids(characters).toSorted(byText),
+        ]),
+      )
+
+      for (const { arc } of arcTableOf(r.archive).arcs) {
+        expect(
+          ids(bandsFor(arc.id, r).debuts).toSorted(byText),
+          arc.id,
+        ).toStrictEqual(shelves.get(arc.id) ?? [])
+      }
+    },
+  )
+
+  it('are the characters a chapter reader first meets in the arc’s chapters', () => {
+    const r = readerFor(ONE_PIECE, chapter(430), 'en')
+    const inStretch = r.archive.characters.filter(
+      (character) =>
+        character.revealedAtChapter >= 375
+        && character.revealedAtChapter <= 430,
+    )
+
+    expect(
+      ids(bandsFor('enies-lobby-arc', r).debuts).toSorted(byText),
+    ).toStrictEqual(ids(inStretch).toSorted(byText))
+  })
+})
