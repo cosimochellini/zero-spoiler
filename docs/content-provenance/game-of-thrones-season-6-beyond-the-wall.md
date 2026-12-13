@@ -1,0 +1,135 @@
+# Game of Thrones, season 6 characters: beyond the Wall
+
+Research for #1951, the group beyond the Wall of the sixth stage (#1937, #1940):
+HBO season 6 (episodes 51–60) and _A Dance with Dragons_, prologue to epilogue
+(site chapters 272–344). In the show the group is Bran's training in the cave,
+his visions (Winterfell's past, the Tower of Joy, Hodor's youth, the making of
+the first White Walker), the fall of the cave, Benjen's return and the road back
+to the Wall. In the books it is Bran I to III (Coldhands, the cave, the children
+of the forest) and Varamyr's prologue.
+
+- **Gates.** A character opens at the first explicit naming signal in each
+  medium (owner, 2026-11-21; `filing-records` §2, owner, 2026-11-26, #1145).
+  Narration and the credits never count. Each gate cites its naming scene
+  (#1425). A name only a transcript gives stays pending. A vision character is
+  filed only where the show names it on screen within 51–60 (owner, #1951).
+- **Chapters.** Site chapter = 272 + the book's chapter N (A Wiki of Ice and
+  Fire's `A_Dance_with_Dragons-Chapter_N`): the prologue is 272, Bran I 276
+  (Chapter 4), Bran II 285 (Chapter 13), Bran III 306 (Chapter 34).
+- **Episodes.** Bran's scenes are in "Home" (52), "Oathbreaker" (53), "The Door"
+  (55), "Blood of My Blood" (56) and "The Winds of Winter" (60). "Home" lists
+  Bran III among the chapters it adapts, "Blood of My Blood" Bran II;
+  "Oathkeeper" (34) and "First of His Name" (35) list Bran I.
+- **One-medium steps.** A show-only step that no chapter tells is ordered at
+  chapter 344; a book-only step takes the first episode whose "In the books"
+  list names its chapter.
+- **Not viewed.** Neither the episodes nor the books were viewed. Book facts
+  come from A Wiki of Ice and Fire's cached chapter pages (the prologue and
+  Chapters 4, 13 and 34) and its Varamyr, Leaf, Thistle and Coldhands pages (the
+  first three read through the Firecrawl tool, now cached), and the Ice and Fire
+  Wiki's Varamyr and Coldhands; show facts from the Game of Thrones Wiki's
+  season-6 episode pages and its Night King, Leaf, Lyanna Stark, Arthur Dayne,
+  Gerold Hightower, Howland Reed, Hodor, Benjen Stark and Three-Eyed Raven
+  pages. Every open point is under `unverified` in `game-of-thrones.json`.
+
+Counts: 2 filed (one show-only, one books-only), 4 earlier records stepped, 7
+pending or owner checks, the rest omitted or left to another child.
+
+## Filed
+
+Gates as episode / site chapter. Each shows the placeholder bust (`PERSON`)
+until #1952 draws it, and is `pending` → #1966 in the relationship registry.
+
+| Record                   | Gate     | Naming                                                                                                                                                                                            | Lower points (owner check)                          |
+| ------------------------ | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| `night-king` (show only) | 55 / 344 | "The Door": the Game of Thrones Wiki's notes say it is the first episode whose dialogue calls him the Night King. The line is not quoted.                                                         | 34 ("Oathkeeper") and 48 ("Hardhome"), seen unnamed |
+| `leaf` (books only)      | 52 / 306 | Bran III: the children's true names are too long for a human tongue, and Meera calls her Leaf (A Wiki of Ice and Fire, Leaf). Reported, not quoted; the stage-4 inventory put her book gate here. | 285, Bran II: she leads the party in, unnamed       |
+
+- **Night King**: leader of the White Walkers and the army of the dead, White
+  Walkers, alive. The books have no such character; their Night's King is a
+  legend, never on the page, so chapter 344 only orders the record. Italian: "Re
+  della Notte", Italian Wikipedia's page.
+- **Leaf**: child of the forest in the cave, Children of the forest, alive. The
+  show has her in "The Children" (40) and from "Home" (52) to "The Door" (55),
+  but no page read has "Leaf" said aloud (the Game of Thrones Wiki calls it a
+  name Bran gives her), so the show side stays pending, and her show death at 55
+  with it. "Home" (52) orders the record. Italian: "Foglia", not checked against
+  the Mondadori edition.
+
+## Earlier records stepped
+
+Steps in the module that first filed each, as episode / site chapter. None is a
+pin of #1986's inventory (`game-of-thrones-stage-6-waiting.md`, section 4).
+
+- Bran Stark (`season-1.ts`): role "Pupil of the greenseer in the cave beyond
+  the Wall" at 52 / 306, both media ("Home": the old man shows him young Ned at
+  Winterfell; Bran III: he sees his father through the heart tree). The show's
+  alone, ordered at 344: "Fleeing the cave with Meera Reed, beyond the Wall" at
+  55 ("The Door") and "The new Three-Eyed Raven, beyond the Wall" at 56 ("Blood
+  of My Blood", where Benjen tells him he must now be the raven).
+- Benjen Stark (`season-1.ts`), the show's alone: his role becomes a timeline;
+  "Former ranger, saved by the children of the forest beyond the Wall" at 56
+  / 344.
+- Coldhands (`season-4.ts`), the books' alone: his role becomes a timeline;
+  "Guide to Bran Stark and his companions beyond the Wall" at 34 / 276 (Bran I;
+  "Oathkeeper" orders it).
+- The three-eyed crow (`season-4.ts`), the show's alone: `deceased` at 55 / 344
+  ("The Door"). The books leave him alive in the cave.
+
+Left to the check child (#1986), which owns the group's pins already filed in
+seasons 1–5 and their book-side counterparts: Benjen's return at 56, Hodor's and
+Summer's deaths at 55, Jojen's, Meera's and Bran's earlier show pins ordered in
+_Dance_, the crow's gate and the drawing stages.
+
+Checked, not stepped: Meera's role ("Daughter of Howland Reed") holds through
+the stage in both media; Hodor's youth as Wylis ("Home", 52, and "The Door", 55)
+is a past the show tells, not a change to his card; young Ned, young Benjen, Old
+Nan and young Rodrik Cassel in the visions are their own records, and the
+visions change none of their fields.
+
+## Pending or owner check
+
+- **Lyanna Stark** (show, visions in 52, 53 and 60). The show has said her name
+  since episode 1, but no line read says it in a scene where she is seen: the
+  quoted lines of "Home" and "The Winds of Winter" do not, and in "Oathbreaker"
+  Ned asks only for his sister. Pending; if a line in 52, 53 or 60 says it, she
+  is filed at that episode, show only (the books have her only in Ned's dream).
+- **Arthur Dayne** (show, "Oathbreaker", 53). The Game of Thrones Wiki's notes
+  say he is the only one of the tower's Kingsguard named in the show, but none
+  of the episode's quoted lines says the name (Ned greets him, Bran calls him
+  "he"). Pending; if a 53 line says it, he is filed at 53, show only (the books
+  have him only in Ned's dream, omitted in stage 3).
+- **Howland Reed** (show, 53). The synopsis says the old man points him out as
+  Meera's father; the line is reported, not quoted, and may not say the name.
+  Pending, show only (the books only mention him).
+- **Gerold Hightower** (show, 53). Never named on screen, per the same notes.
+  Pending.
+- **Rickard Stark** (show, 55). Young Ned says goodbye to his father in the
+  vision; no line read names him. Pending.
+- **Varamyr** (books, the prologue, 272). The prologue is his point of view and
+  names him only in narration; he travels under the name Haggon there. He
+  appears in Jon II (159) and Jon X (217) of _A Storm of Swords_, and Tormund
+  speaks of him in Jon XII (330), but no quote read says his name aloud. Owner
+  check: a quoted naming in 159 or 217 would put his gate before the stage
+  (omitted, as the Wall group omitted Satin and Toregg); one in 272 or 330 files
+  him there, books only (the show has no Varamyr).
+- **Thistle** (books, the prologue, 272). Named in Varamyr's narration only; no
+  quote read has the name said. Pending.
+
+## Omitted
+
+- The Tower of Joy, as a place: never named on screen, left pending by the
+  places child (#1941, `game-of-thrones-season-6-places.md`).
+- Collectives and descriptors: the children of the forest as a people, the White
+  Walkers and wights, the Kingsguard at the tower, the handmaidens and Ned's
+  other companions, the captive man of the vision (he is the Night King's
+  record).
+- Vision flashes with no scene of their own: King Aerys in "Blood of My Blood"
+  (56), with the other images of that flood of visions.
+- Named by Bran in narration, one line each: Ash, Scales, Black Knife,
+  Snowylocks and Coals (Bran III).
+- Only mentioned: Haggon, Bump, Meha and Varamyr's animals (the prologue);
+  Brynden, the name the crow says he once had (Bran III), is the crow's own
+  record.
+- Other groups' records: Jon, Edd, Tormund and Melisandre (#1947); Sansa, Theon,
+  Rickon, Osha and the Boltons (#1949).

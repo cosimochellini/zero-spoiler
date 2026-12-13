@@ -11,7 +11,11 @@
  * a section.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_6_TITLES = {}
+export const THRONES_STAGE_6_TITLES = {
+  // #1951, beyond the Wall: the Italian dub's name, Italian Wikipedia's
+  // page of its own.
+  'night-king': 'Re della Notte',
+}
 
 /**
  * Sixth-stage names kept after a hand check found no Italian page; see
@@ -24,4 +28,7 @@ export const THRONES_STAGE_6_KEPT = {
   // for Unella, the dub's) are checked.
   'unella': 'Unella',
   'robert-strong': 'Robert Strong',
+  // #1951, beyond the Wall. No Italian Wikipedia section: the books-only
+  // name in Italian until the Mondadori form is checked.
+  'leaf': 'Foglia',
 }

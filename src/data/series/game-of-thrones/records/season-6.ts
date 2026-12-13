@@ -89,6 +89,60 @@ export const season6: ThronesSaga = {
         },
       ],
     },
+    // #1951: beyond the Wall.
+    // Show only. The gate texts hold what "The Door" (episode 55) shows:
+    // Bran's vision of the children of the forest turning a captive man
+    // into the first White Walker, the mark he leaves on Bran's arm in
+    // another vision, and his march on the cave (Game of Thrones Wiki,
+    // Night King and "The Door").
+    'night-king': {
+      role: {
+        it: 'Capo degli Estranei e dell’esercito dei morti',
+        en: 'Leader of the White Walkers and the army of the dead',
+      },
+      log: {
+        it: 'Guida gli Estranei e l’esercito dei morti oltre la Barriera. In una visione del passato lontano, Bran Stark vede i figli della foresta legare un uomo a un albero-diga e trasformarlo nel primo Estraneo: è lui. In un’altra visione Bran gli si avvicina troppo, e lui lo afferra per il braccio e gli lascia un segno. Grazie a quel segno trova la grotta dove Bran si nasconde e ci porta il suo esercito.',
+        en: 'He leads the White Walkers and the army of the dead beyond the Wall. In a vision of the distant past, Bran Stark sees the children of the forest bind a man to a weirwood and turn him into the first White Walker: him. In another vision Bran comes too close to him, and he grabs Bran’s arm and leaves a mark on it. The mark lets him find the cave where Bran is hiding, and he brings his army there.',
+      },
+      status: [
+        { episode: 55, chapter: 344, source: 'episode', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Estranei', en: 'White Walkers' },
+        },
+      ],
+    },
+    // Books only. The gate texts hold Bran III (chapter 306): she is the
+    // only child of the forest in the cave who speaks the Common Tongue,
+    // Meera gives her the name, and she feeds Bran the weirwood paste; Bran
+    // II (285) has her lead the party into the cave with a torch (A Wiki of
+    // Ice and Fire, Leaf and Chapters 13 and 34).
+    'leaf': {
+      role: {
+        it: 'Figlia della foresta nella grotta oltre la Barriera',
+        en: 'Child of the forest in the cave beyond the Wall',
+      },
+      log: {
+        it: 'È una dei figli della foresta che vivono nella grotta del corvo con tre occhi, oltre la Barriera, e l’unica lì a parlare la lingua comune. I loro veri nomi sono troppo lunghi per una lingua umana, così Bran Stark e Meera Reed danno loro dei nomi, e Meera la chiama Foglia. Ha guidato Bran e i suoi compagni dentro la grotta, scacciando i morti con una torcia. Ora aiuta il corvo con tre occhi a istruire Bran, e gli dà da mangiare una pasta di albero-diga.',
+        en: 'She is one of the children of the forest who live in the cave of the three-eyed crow, beyond the Wall, and the only one there who speaks the Common Tongue. Their true names are too long for a human tongue, so Bran Stark and Meera Reed give them names, and Meera calls her Leaf. She led Bran and his companions into the cave, driving off the dead with a torch. Now she helps the three-eyed crow teach Bran, and feeds him a paste made from a weirwood.',
+      },
+      status: [
+        { episode: 52, chapter: 306, source: 'chapter', value: 'alive' },
+      ],
+      affiliation: [
+        {
+          episode: 52,
+          chapter: 306,
+          source: 'chapter',
+          value: { it: 'Figli della foresta', en: 'Children of the forest' },
+        },
+      ],
+    },
+    // #1951 end.
   },
   entries: [
     // #1945: King's Landing.
@@ -134,6 +188,55 @@ export const season6: ThronesSaga = {
       },
       visual: { art: 'robert-strong', tint: 'ivory' },
     },
+    // #1951: beyond the Wall. The inventory is
+    // `docs/content-provenance/game-of-thrones-season-6-beyond-the-wall.md`.
+    //
+    // Show: "The Door" (episode 55), the first episode to say the name on
+    // screen: the Game of Thrones Wiki's notes on the episode say the
+    // dialogue never used it before. He is seen unnamed from "Oathkeeper"
+    // (34) and at Hardhome (48), floors only. The books have no such
+    // figure (their Night's King is a legend, not a character on the page),
+    // so the record is the show's alone; no chapter tells it, so chapter
+    // 344 only orders it. Italian: Italian Wikipedia's page "Re della
+    // Notte".
+    {
+      id: 'night-king',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 344,
+      name: { it: 'Re della Notte', en: 'Night King' },
+      summary: {
+        it: 'Il capo degli Estranei, al comando dell’esercito dei morti.',
+        en: 'The leader of the White Walkers, at the head of the army of the dead.',
+      },
+      visual: { art: 'night-king', tint: 'ice' },
+    },
+    // Books: Bran III of A Dance with Dragons (site chapter 306), where the
+    // children's true names are too long for the human tongue and Meera
+    // calls her Leaf (A Wiki of Ice and Fire, Leaf, citing Chapter 34).
+    // The naming is reported, not quoted (owner check); the stage-4
+    // inventory already put her book gate here. Bran II (285) shows her
+    // unnamed, a floor. Show: she appears in "The Children" (40) and in
+    // "Home" (52) to "The Door" (55), but no page read has "Leaf" said
+    // aloud (the Game of Thrones Wiki calls the name Bran's), so the show
+    // side stays pending. "Home" (52), which lists Bran III among the
+    // chapters it adapts, only orders her. Italian: "Foglia", not checked
+    // against the Mondadori edition.
+    {
+      id: 'leaf',
+      kind: 'character',
+      source: 'chapter',
+      revealedAtEpisode: 52,
+      revealedAtChapter: 306,
+      name: { it: 'Foglia', en: 'Leaf' },
+      summary: {
+        it: 'Una dei figli della foresta che vivono nella grotta del corvo con tre occhi, oltre la Barriera.',
+        en: 'One of the children of the forest who live in the three-eyed crow’s cave, beyond the Wall.',
+      },
+      visual: { art: 'leaf', tint: 'green' },
+    },
+    // #1951 end.
     // #1941: the sixth stage's places. Each is a place a scene of the stage
     // is set in for the first time, gated at the chapter whose scene is set
     // there (the 2026-11-13 rule: a point-of-view character's close-third
