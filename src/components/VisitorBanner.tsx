@@ -76,21 +76,23 @@ type RecordWords = (
 /**
  * The banner's sentence over a record page: the record at its first
  * appearance, and on an arc page whose bands open to the demo's end, how far
- * they open (#2043).
+ * they open (#2043). Both units: an entry opens there only once both have
+ * reached it.
  */
 function useRecordWords(toDemo: boolean): RecordWords {
   const t = useT()
   const threshold = useThreshold()
-  const series = useBookmarkSeries()
-  const until = threshold('visitor.until', {
-    revealedAtEpisode: series.demoLastEpisode,
-    revealedAtChapter: series.demoLastChapter,
-  })
+  const { demoLastChapter, demoLastEpisode } = useBookmarkSeries()
 
   return (record) => {
     const at = threshold('chart.opensAt', record)
     return toDemo ?
-        t('visitor.arc', { at, name: record.name, until })
+        t('visitor.arc', {
+          at,
+          chapter: demoLastChapter,
+          episode: demoLastEpisode,
+          name: record.name,
+        })
       : t('visitor.record', { at, name: record.name })
   }
 }

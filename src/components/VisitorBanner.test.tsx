@@ -70,7 +70,7 @@ describe('VisitorBanner', () => {
 
     expect(
       screen.getByText(
-        'You are seeing Enies Lobby as first seen (Episode 264). What first appears in it is open up to episode 336. The rest stays under fog.',
+        'You are seeing Enies Lobby as first seen (Episode 264). What first appears in it is open up to episode 336 and chapter 441. The rest stays under fog.',
       ),
     ).toBeInTheDocument()
   })

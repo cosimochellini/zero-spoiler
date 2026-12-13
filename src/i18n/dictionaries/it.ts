@@ -89,11 +89,7 @@ export const itDictionary: Dictionary = {
   'visitor.record':
     'Vedi {name} com’era alla prima apparizione ({at}). Il resto rimane nella nebbia.',
   'visitor.arc':
-    'Vedi {name} com’era alla prima apparizione ({at}). Quello che vi compare per la prima volta è visibile {until}. Il resto rimane nella nebbia.',
-  'visitor.until.episode': 'fino all’episodio {threshold}',
-  'visitor.until.season': 'fino a {threshold}',
-  'visitor.until.chapter': 'fino al capitolo {threshold}',
-  'visitor.until.book': 'fino al libro {book}, capitolo {chapter}',
+    'Vedi {name} com’era alla prima apparizione ({at}). Quello che vi compare per la prima volta è visibile fino all’episodio {episode} e al capitolo {chapter}. Il resto rimane nella nebbia.',
   'visitor.list':
     'Senza segnalibro è visibile solo l’inizio della storia. Il resto rimane nella nebbia.',
   'visitor.listEmpty':

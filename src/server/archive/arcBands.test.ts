@@ -11,7 +11,13 @@ import { loadedSeries } from '~/test/series'
 
 import { arcBands, arcPage } from './arcs.server'
 import { readerAt } from './endpoint.server'
-import { pageReader, type Reader, readerFor } from './reader.server'
+import { ENDPOINTS } from './payloads.server'
+import {
+  pageReader,
+  reachedByDemo,
+  type Reader,
+  readerFor,
+} from './reader.server'
 
 /**
  * What an arc page lists as first appearing in its arc (#1998), against
@@ -191,6 +197,42 @@ describe('an arc page’s bands', () => {
     )
     expect(bands.covered).toStrictEqual([])
     expect(bands.demo).toBe(true)
+  })
+
+  it('serves the bands and the later stories from the band reader', () => {
+    expect(ENDPOINTS.loadArcBands).toMatchObject({
+      drawnAt: 'band',
+      reads: 'band',
+    })
+    expect(ENDPOINTS.loadArcStories).toMatchObject({
+      drawnAt: 'band',
+      reads: 'band',
+    })
+  })
+
+  /**
+   * One Piece's demo ends at episode 336 and chapter 441: a record past it in
+   * either unit, or one source only tells, is past it.
+   */
+  it.each([
+    { at: { revealedAtEpisode: 336, revealedAtChapter: 441 }, reached: true },
+    { at: { revealedAtEpisode: 337, revealedAtChapter: 441 }, reached: false },
+    { at: { revealedAtEpisode: 336, revealedAtChapter: 442 }, reached: false },
+    {
+      at: { revealedAtEpisode: 300, revealedAtChapter: 400, source: 'chapter' },
+      reached: false,
+    },
+  ] as const)('holds the demo to both units: $at', ({ at, reached }) => {
+    expect(reachedByDemo(at, ONE_PIECE.series)).toBe(reached)
+  })
+
+  it('claims the demo’s end only for a reader standing there', () => {
+    const own = pageReader(ONE_PIECE, null, {
+      id: 'enies-lobby-arc',
+      locale: 'en',
+    })
+
+    expect(bandsFor('enies-lobby-arc', own)).not.toHaveProperty('demo')
   })
 
   /**

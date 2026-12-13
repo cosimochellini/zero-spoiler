@@ -98,11 +98,7 @@ export const enDictionary = {
   'visitor.record':
     'You are seeing {name} as first seen ({at}). The rest stays under fog.',
   'visitor.arc':
-    'You are seeing {name} as first seen ({at}). What first appears in it is open {until}. The rest stays under fog.',
-  'visitor.until.episode': 'up to episode {threshold}',
-  'visitor.until.season': 'up to {threshold}',
-  'visitor.until.chapter': 'up to chapter {threshold}',
-  'visitor.until.book': 'up to book {book}, chapter {chapter}',
+    'You are seeing {name} as first seen ({at}). What first appears in it is open up to episode {episode} and chapter {chapter}. The rest stays under fog.',
   'visitor.list':
     'Without a bookmark, only the start of the story is open. The rest stays under fog.',
   'visitor.listEmpty':
