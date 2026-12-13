@@ -255,7 +255,7 @@ function leaksAcross(p: Payload): string[] {
 
     // A page drawn at a point (`heldTo`) is held to both of its bookmarks.
     return heldTo(ARCHIVE, { bookmark, key, payload: p }).flatMap((held) =>
-      leaksIn(payload, held, lifted).map(
+      leaksIn(payload, held, { drawnFor: bookmark, excused: lifted }).map(
         (id) => `${id} via '${key}' @ ${JSON.stringify(bookmark)}`,
       ),
     )

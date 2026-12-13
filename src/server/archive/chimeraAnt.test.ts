@@ -1986,6 +1986,10 @@ describe('Chimera Ant dated facts', () => {
     expect(leaks(payload, at('chapter', 192))).toStrictEqual([])
     expect(leaks(payload, at('episode', 106))).toContain('hagya')
     expect(leaks(payload, at('episode', 148))).toContain('hagya')
+    // A page drawn with no bookmark says the filed name, held to his episode.
+    expect(
+      leaks(payload, at('episode', 106), { drawnFor: null }),
+    ).toStrictEqual([])
   })
 
   it.each(LOCALES)('uses the name told by each medium in %s', (locale) => {

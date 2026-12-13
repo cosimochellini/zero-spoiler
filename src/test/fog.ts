@@ -9,6 +9,7 @@ import type {
 } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import type { Source } from '~/lib/progress/spoiler'
 import { foldName } from '~/lib/search/fold'
 import type { Stroke } from '~/lib/view/records'
 import {
@@ -198,9 +199,10 @@ const ALIASES_KEPT: Kept<string[]> = {
 function fogOf(
   bookmark: Bookmark,
   { entities, series }: SeriesArchive,
+  source: null | Source,
 ): Map<string, Entity[]> {
   const at = reveal(bookmark, series)
-  const namings = namingsIn(entities, bookmark)
+  const namings = namingsIn(entities, source)
   const said = [
     ...entities
       .filter((entity) => !at.sees(entity))
@@ -227,10 +229,10 @@ interface Naming {
   naming: Entity
 }
 
-/** Every naming of every record, for a reader at this bookmark. */
-function namingsIn(entities: Entity[], bookmark: Bookmark): Naming[] {
+/** Every naming of every record, in the copy of this source. */
+function namingsIn(entities: Entity[], source: null | Source): Naming[] {
   return entities.flatMap((entity) =>
-    namingsOf(entity, bookmark).map((naming) => ({ entity, naming })),
+    namingsOf(entity, source).map((naming) => ({ entity, naming })),
   )
 }
 
@@ -277,18 +279,18 @@ export function laterNameOf(entity: Entity): Entity | undefined {
 
 /**
  * Each name a record goes by, as a record gated where a reader reaches it.
- * The anime never says the name a record it renames is filed under, so an
- * episode reader never reaches that one (`~/data/source`): the sweep holds
- * the rule both ways. With no bookmark, every name the record goes by.
+ * The anime never says the name a record it renames is filed under, so a
+ * payload of an episode reader's copy never says that one (`~/data/source`):
+ * the sweep holds the rule both ways. A copy of no source, every name.
  */
-function namingsOf(entity: Entity, bookmark: Bookmark = null): Entity[] {
+function namingsOf(entity: Entity, source: null | Source = null): Entity[] {
   const later = laterNameOf(entity)
   if (later === undefined) {
     return [entity]
   }
 
   const own =
-    sourceOf(bookmark) === 'episode' ?
+    source === 'episode' ?
       { ...entity, revealedAtChapter: Infinity, revealedAtEpisode: Infinity }
     : entity
   return [own, later]
@@ -302,11 +304,12 @@ function namingsOf(entity: Entity, bookmark: Bookmark = null): Entity[] {
 function foldedFogOf(
   bookmark: Bookmark,
   { entities, series }: SeriesArchive,
+  source: null | Source,
 ): Map<string, Entity[]> {
   const at = reveal(bookmark, series)
   const folded = (naming: Entity): string[] =>
     LOCALES.map((locale) => foldName(naming.name[locale]))
-  const namings = namingsIn(entities, bookmark)
+  const namings = namingsIn(entities, source)
   const taken = new Set(
     namings.flatMap(({ naming }) => (at.sees(naming) ? folded(naming) : [])),
   )
@@ -622,6 +625,40 @@ function leakedIn(
   })
 }
 
+/** A bookmark's fog, and its place words'. */
+interface Fogged {
+  fog: Fog
+  wordFog: Map<string, Entity[]>
+}
+
+/** The fog at a bookmark, for a payload of this source's copy. */
+function foggedAt(
+  series: ListedSeries,
+  bookmark: Bookmark,
+  source: null | Source,
+): Fogged {
+  return {
+    fog: {
+      drawn: drawnFogOf(bookmark, series.archive),
+      folded: foldedFogOf(bookmark, series.archive, source),
+      plain: fogOf(bookmark, series.archive, source),
+    },
+    wordFog: wordFogOf(bookmark, series, series.placeWords),
+  }
+}
+
+/** How one payload is checked, past the bookmark its fog is for. */
+export interface LeakOptions {
+  /**
+   * The bookmark the payload was drawn for, whose copy names its records
+   * (`~/data/source`): the fog's own by default. A page drawn with no
+   * bookmark and held to a reader's fog (`heldTo`) says the filed names.
+   */
+  drawnFor?: Bookmark
+  /** What the page says by design. */
+  excused?: (entity: Entity) => boolean
+}
+
 /**
  * The leak check of one series: the ids of the records the reader at this
  * bookmark has not reached, or does not have at all (`Reveal.has`: a record
@@ -634,31 +671,28 @@ function leakedIn(
 export function leaksOf(
   series: ListedSeries,
   list: ListedSeries[] = SERIES,
-): (
-  payload: unknown,
-  bookmark: Bookmark,
-  excused?: (entity: Entity) => boolean,
-) => string[] {
+): (payload: unknown, bookmark: Bookmark, options?: LeakOptions) => string[] {
   // Both kept for this series and list alone, so a test's own series never
   // reads another's. One fog per bookmark: a sweep asks for the same one many
   // times over, and so one place-word fog: rebuilt for every payload, it was
   // most of Hunter x Hunter's sweep (#1177). The foreign words do not depend
   // on the bookmark.
-  const fogs = new Map<string, { fog: Fog; wordFog: Map<string, Entity[]> }>()
+  const fogs = new Map<string, Fogged>()
   let foreign: Foreign | undefined
 
-  return (payload, bookmark, excused = () => false) => {
-    const key = JSON.stringify(bookmark)
-    const fogged = fogs.get(key) ?? {
-      fog: {
-        drawn: drawnFogOf(bookmark, series.archive),
-        folded: foldedFogOf(bookmark, series.archive),
-        plain: fogOf(bookmark, series.archive),
-      },
-      wordFog: wordFogOf(bookmark, series, series.placeWords),
-    }
+  const foggedFor = (
+    bookmark: Bookmark,
+    drawnFor: Bookmark = bookmark,
+  ): Fogged => {
+    const source = sourceOf(drawnFor)
+    const key = JSON.stringify([bookmark, source])
+    const fogged = fogs.get(key) ?? foggedAt(series, bookmark, source)
     fogs.set(key, fogged)
-    const { fog, wordFog } = fogged
+    return fogged
+  }
+
+  return (payload, bookmark, { drawnFor, excused = () => false } = {}) => {
+    const { fog, wordFog } = foggedFor(bookmark, drawnFor)
     foreign ??= foreignTo(series, list)
 
     const words = {

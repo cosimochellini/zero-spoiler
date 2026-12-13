@@ -249,9 +249,10 @@ describe.each(SERIES)('every payload of $slug', (series) => {
           const payload = run(bookmark, locale, key)
           const held = heldTo(series.archive, { bookmark, key, payload: asked })
           for (const fog of held) {
-            const leaked = leaksIn(payload, fog, (entity) =>
-              excuse(entity, key, fog),
-            )
+            const leaked = leaksIn(payload, fog, {
+              drawnFor: bookmark,
+              excused: (entity) => excuse(entity, key, fog),
+            })
             leaks.push(
               ...leaked.map(
                 (id) =>

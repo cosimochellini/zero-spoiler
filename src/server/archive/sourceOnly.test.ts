@@ -344,9 +344,13 @@ describe.each(SOURCES)('a record of the %s alone', (source) => {
     const otherCeiling = at(other, ceilingOf(other))
     const ownCeiling = at(source, ceilingOf(source))
 
-    expect(leaks(named, otherCeiling, byDesign)).toStrictEqual([twin.arc.id])
-    expect(leaks(named, null, byDesign)).toStrictEqual([twin.arc.id])
-    expect(leaks(named, ownCeiling, byDesign)).toStrictEqual([])
+    expect(leaks(named, otherCeiling, { excused: byDesign })).toStrictEqual([
+      twin.arc.id,
+    ])
+    expect(leaks(named, null, { excused: byDesign })).toStrictEqual([
+      twin.arc.id,
+    ])
+    expect(leaks(named, ownCeiling, { excused: byDesign })).toStrictEqual([])
   })
 })
 

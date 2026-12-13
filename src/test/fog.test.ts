@@ -80,9 +80,9 @@ describe('the leak check of one series against another', () => {
   })
 
   it('excuses nothing of another series, whatever the page says by design', () => {
-    expect(leaksIn({ id: 'gon-freecss' }, ALL, () => true)).toStrictEqual([
-      'dummy/gon-freecss',
-    ])
+    expect(
+      leaksIn({ id: 'gon-freecss' }, ALL, { excused: () => true }),
+    ).toStrictEqual(['dummy/gon-freecss'])
   })
 
   it('holds the other series to One Piece the same way', () => {
