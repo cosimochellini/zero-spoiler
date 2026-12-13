@@ -673,7 +673,14 @@ abilities first named or shown in the stretch, each counted in the reader's
 unit. Each list is split at the bookmark and every covered entry of all three is
 one fog block. A covered arc's page has no bands, and "Show anyway" lifts its
 header alone. With no bookmark the page is drawn at the arc's own first
-appearance, so its bands are fog.
+appearance, so its bands are fog. Under the bands come the chronicle stories
+told in the arc (#1999): every story the reader has reached whose gate lies in
+the stretch, in the reader's unit, in story order. Stories several chronicles
+file at the same gate under the same English title are one event, sent once with
+every character whose chronicle tells it. Markers resolve as on a character's
+chronicle. The first five come with the page and the rest through
+`loadArcStories` on the reader's click. A covered story is in no list and no
+count, as on a character's page, so the fog block counts the bands alone.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -905,7 +912,8 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   Start's compiler needs one per export. The sweep, the dump and the JSON
   round-trip checks read the same entry. A new entry goes at the end of the
   table, after the deployed ones, so One Piece's sweep and dump stay byte for
-  byte: `loadArcs`, `loadArc` and `liftArc` (#1997) are the last.
+  byte: `loadArcs`, `loadArc` and `liftArc` (#1997), then `loadArcStories`
+  (#1999), are the last.
 - Register new prose outside a series' `records/` in its `EXTRA.prose` entry in
   `scripts/archive-gate.mjs` and in `textsOf` in `src/data/leaks.test.ts`, using
   the page's actual gate.

@@ -6,7 +6,7 @@ import { copyOf } from '~/server/copy.server'
 import { legalOf } from '~/server/sources.server'
 
 import { abilityPage, abilitySheet } from './abilities.server'
-import { arcIndex, arcPage, peekArc } from './arcs.server'
+import { arcIndex, arcPage, arcStoriesRest, peekArc } from './arcs.server'
 import { chronicleRestOf } from './chronicle.server'
 import { creditsPage } from './credits.server'
 import {
@@ -305,6 +305,15 @@ export const ENDPOINTS = {
     reads: 'cookie',
     keys: handles,
     page: ({ handle }, r) => peekArc(handle, r) ?? null,
+  }),
+  // Plain JSON: the browser asks for an arc's later stories on the reader's
+  // click (#1999), as a character's older ones.
+  loadArcStories: archivePage({
+    input: 'addressed',
+    reads: 'page',
+    plain: true,
+    keys: (archive) => archive.arcs.map(({ id }) => id),
+    page: ({ id }, r) => arcStoriesRest(id, r),
   }),
 }
 

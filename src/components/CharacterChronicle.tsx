@@ -1,14 +1,14 @@
 import * as stylex from '@stylexjs/stylex'
 import { Link } from '@tanstack/react-router'
-import { type ReactElement, useState } from 'react'
+import { Fragment, type ReactElement, useState } from 'react'
 
 import { Button } from '~/components/ui/Button'
 import { useT } from '~/i18n/LocaleContext'
 import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
 import type {
-  CharacterChronicle as Chronicle,
   ChronicleEntry,
   ProseSegment,
+  StorySubject,
 } from '~/lib/view/records'
 import {
   color,
@@ -21,6 +21,20 @@ import {
   text,
 } from '~/styles/tokens.stylex'
 
+/**
+ * A ledger story: a chronicle entry, and, on a page that gathers several
+ * chronicles (an arc's, #1999), the characters whose chronicles tell it.
+ */
+export interface LedgerEntry extends ChronicleEntry {
+  subjects?: StorySubject[]
+}
+
+/** The stories sent with the page, and how many more the button asks for. */
+export interface Chronicle {
+  entries: LedgerEntry[]
+  rest: number
+}
+
 /** The chronicle as it stands at the reader's bookmark. */
 export interface CharacterChronicleProps {
   chronicle: Chronicle
@@ -28,12 +42,14 @@ export interface CharacterChronicleProps {
    * Asks the server for the reached stories the page left out. A prop, not an
    * import: a component may not call a server function.
    */
-  loadRest?: (() => Promise<ChronicleEntry[]>) | undefined
+  loadRest?: (() => Promise<LedgerEntry[]>) | undefined
 }
 
 /**
- * The stories the reader has reached, latest first, as one ledger down the
- * page: the mark in mono, the title as a heading, the paragraph under it.
+ * The stories the reader has reached, in the order the page sends them (a
+ * character's latest first, an arc's in story order), as one ledger down
+ * the page: the mark in mono, the title as a heading, the paragraph under
+ * it. "Show more" appends the rest the page left out.
  *
  * Every story here is one the server has already decided the reader may
  * read; the component draws what it is given and never a count of what it
@@ -44,7 +60,7 @@ export function CharacterChronicle({
   chronicle,
   loadRest,
 }: CharacterChronicleProps): null | ReactElement {
-  const { older, failed, loading, more } = useOlder(chronicle, loadRest)
+  const { rest, failed, loading, more } = useRest(chronicle, loadRest)
 
   if (chronicle.entries.length === 0) {
     return null
@@ -53,12 +69,13 @@ export function CharacterChronicle({
   return (
     <>
       <ol {...stylex.props(styles.ledger)}>
-        {[...chronicle.entries, ...older].map((entry) => {
+        {[...chronicle.entries, ...rest].map((entry) => {
           return (
             <StoryRow
               // Two stories can share an episode (Kakin files every manga story
-              // at episode 148), never an episode, a chapter and a title.
-              key={`${String(entry.revealedAtEpisode)}-${String(entry.revealedAtChapter)}-${entry.title}`}
+              // at episode 148), never an episode, a chapter, a title and a
+              // first subject.
+              key={`${String(entry.revealedAtEpisode)}-${String(entry.revealedAtChapter)}-${entry.title}-${entry.subjects?.[0]?.id ?? ''}`}
               entry={entry}
             />
           )
@@ -75,32 +92,32 @@ export function CharacterChronicle({
   )
 }
 
-/** The older stories, the button's state, and what a press asks for. */
-interface UseOlderResult {
+/** The rest of the stories, the button's state, and what a press asks for. */
+interface UseRestResult {
   failed: boolean
   loading: boolean
   more: (() => void) | undefined
-  older: ChronicleEntry[]
+  rest: LedgerEntry[]
 }
 
 /**
- * The older stories the reader asked for, and the button's state. They belong
+ * The rest of the stories the reader asked for, and the button's state. They belong
  * to the chronicle they were asked for: a moved bookmark brings a new one, and
  * these are dropped with it. `more` is `undefined` when there is nothing to ask.
  */
-function useOlder(
+function useRest(
   chronicle: Chronicle,
   loadRest: CharacterChronicleProps['loadRest'],
-): UseOlderResult {
+): UseRestResult {
   const [loaded, setLoaded] = useState<null | {
-    entries: ChronicleEntry[]
+    entries: LedgerEntry[]
     of: Chronicle
   }>(null)
   const [state, setState] = useState<'failed' | 'idle' | 'loading'>('idle')
-  const older = loaded?.of === chronicle ? loaded.entries : []
-  const waiting = chronicle.rest > 0 && older.length === 0
+  const rest = loaded?.of === chronicle ? loaded.entries : []
+  const waiting = chronicle.rest > 0 && rest.length === 0
 
-  const ask = async (load: () => Promise<ChronicleEntry[]>): Promise<void> => {
+  const ask = async (load: () => Promise<LedgerEntry[]>): Promise<void> => {
     setState('loading')
     try {
       setLoaded({ of: chronicle, entries: await load() })
@@ -111,7 +128,7 @@ function useOlder(
   }
 
   return {
-    older,
+    rest,
     failed: state === 'failed',
     loading: state === 'loading',
     more:
@@ -120,7 +137,7 @@ function useOlder(
 }
 
 /** The button's state, and what a press calls. */
-interface ShowMoreProps extends Pick<UseOlderResult, 'failed' | 'loading'> {
+interface ShowMoreProps extends Pick<UseRestResult, 'failed' | 'loading'> {
   onClick: () => void
 }
 
@@ -151,10 +168,13 @@ function ShowMore({ failed, loading, onClick }: ShowMoreProps): ReactElement {
 
 /** The story a row draws. */
 interface StoryRowProps {
-  entry: ChronicleEntry
+  entry: LedgerEntry
 }
 
-/** One story: the mark in the reader's unit, the title, the paragraph. */
+/**
+ * One story: the mark in the reader's unit, whose story it is where the page
+ * gathers several chronicles, the title, the paragraph.
+ */
 function StoryRow({ entry }: StoryRowProps): ReactElement {
   const threshold = useThreshold()
 
@@ -162,12 +182,45 @@ function StoryRow({ entry }: StoryRowProps): ReactElement {
     <li {...stylex.props(styles.story)}>
       <p {...stylex.props(styles.mark)}>{threshold('chart.opensAt', entry)}</p>
       <div {...stylex.props(styles.words)}>
+        {entry.subjects === undefined ? null : (
+          <Subjects subjects={entry.subjects} />
+        )}
         <h3 {...stylex.props(styles.title)}>{entry.title}</h3>
         <p {...stylex.props(styles.body)}>
           <Prose segments={entry.body} />
         </p>
       </div>
     </li>
+  )
+}
+
+/** The characters a story belongs to. */
+interface SubjectsProps {
+  subjects: StorySubject[]
+}
+
+/**
+ * Whose chronicles tell the story, each a link to the character's page,
+ * joined by a middle dot: one event several chronicles file is one row.
+ */
+function Subjects({ subjects }: SubjectsProps): ReactElement {
+  const { series, locale } = useSeriesParams()
+
+  return (
+    <p {...stylex.props(styles.subjects)}>
+      {subjects.map((subject, at) => (
+        <Fragment key={subject.id}>
+          {at > 0 && <span {...stylex.props(styles.dot)}> · </span>}
+          <Link
+            params={{ series, locale, id: subject.id }}
+            to="/$series/$locale/characters/$id"
+            {...stylex.props(styles.link)}
+          >
+            {subject.name}
+          </Link>
+        </Fragment>
+      ))}
+    </p>
   )
 }
 
@@ -275,6 +328,17 @@ const styles = stylex.create({
     textTransform: 'uppercase',
   },
   words: { gap: space.xs, display: 'grid', minWidth: 0 },
+  // Whose story it is, over the title in the mark's tracking, so a ledger
+  // that gathers many chronicles reads by person as well as by date.
+  subjects: {
+    margin: 0,
+    color: color.ink2,
+    fontSize: text.base,
+    lineHeight: leading.body,
+    overflowWrap: 'anywhere',
+  },
+  // The dot between two names, set apart so a run of six still reads as six.
+  dot: { paddingInline: space.xs3, color: color.ink2, whiteSpace: 'pre' },
   title: {
     margin: 0,
     color: color.ink,

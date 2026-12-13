@@ -394,6 +394,8 @@ export const enDictionary = {
   'arc.opensAt.chapter': 'Starts in chapter {threshold}',
   'arc.opensAt.book': 'Starts in book {book}, chapter {chapter}',
   'arc.debuts': 'First appearances',
+  'arc.stories': 'Stories',
+  'arc.story': 'Story',
   'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.span.episode': 'Episodes',
   'arc.span.season': 'Episodes',

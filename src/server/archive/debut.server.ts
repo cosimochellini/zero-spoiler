@@ -76,16 +76,21 @@ export function debutsIn(span: ArcSpan, at: Reader): Entity[] {
 
 /**
  * The records among `records` whose threshold in `at`'s unit lies in a
- * stretch, both ends inclusive, in the order given: the one rule an arc's
- * debuts and its fruits or abilities are both counted by.
+ * stretch, in the order given: the rule an arc's debuts and its fruits or
+ * abilities are both counted by.
  */
 export function firstIn(
-  { first, last }: ArcSpan,
+  span: ArcSpan,
   records: Entity[],
   at: Reader,
 ): Entity[] {
-  return records.filter((record) => {
-    const here = at.threshold(record)
-    return here >= first && (last === undefined || here <= last)
-  })
+  return records.filter((record) => inSpan(span, at.threshold(record)))
+}
+
+/**
+ * Whether a threshold lies in a stretch, both ends inclusive: the one rule
+ * for what an arc's page counts as inside the arc, its stories included.
+ */
+export function inSpan({ first, last }: ArcSpan, here: number): boolean {
+  return here >= first && (last === undefined || here <= last)
 }
