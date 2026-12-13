@@ -190,18 +190,29 @@ describe('before a scrape', () => {
     const file = savePage(dir, { url: CHAPTER, markdown: PAGE, fetched: NOW })
     const reason = `Already fetched on 2026-11-23: read \`${file}\` (grep it); no credit spent. If that copy is wrong, delete it and its .json to fetch it again.`
 
-    for (const formats of [['markdown'], ['query']]) {
-      expect(
-        beforeScrape(
-          { url: `https://${HOST}/index.php?title=${TITLE}`, formats },
-          dir,
-        ),
-      ).toStrictEqual({
-        hookEventName: 'PreToolUse',
-        permissionDecision: 'deny',
-        permissionDecisionReason: reason,
-      })
-    }
+    expect(
+      beforeScrape(
+        {
+          url: `https://${HOST}/index.php?title=${TITLE}`,
+          formats: ['markdown'],
+        },
+        dir,
+      ),
+    ).toStrictEqual({
+      hookEventName: 'PreToolUse',
+      permissionDecision: 'deny',
+      permissionDecisionReason: reason,
+    })
+    expect(
+      beforeScrape(
+        { url: `https://${HOST}/index.php?title=${TITLE}`, formats: ['query'] },
+        dir,
+      ),
+    ).toStrictEqual({
+      hookEventName: 'PreToolUse',
+      permissionDecision: 'deny',
+      permissionDecisionReason: reason,
+    })
   })
 })
 

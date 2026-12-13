@@ -791,15 +791,20 @@ describe('the stage’s edge', () => {
   )
 
   it('keeps Brienne and Podrick alive for a show reader at episode 50', () => {
-    for (const id of ['brienne-of-tarth', 'podrick-payne']) {
-      expect(
-        archive.latestOf(
-          reader('episode', EDGE.episode),
-          character(id),
-          'status',
-        ),
-      ).toBe('alive')
-    }
+    expect(
+      archive.latestOf(
+        reader('episode', EDGE.episode),
+        character('brienne-of-tarth'),
+        'status',
+      ),
+    ).toBe('alive')
+    expect(
+      archive.latestOf(
+        reader('episode', EDGE.episode),
+        character('podrick-payne'),
+        'status',
+      ),
+    ).toBe('alive')
   })
 })
 

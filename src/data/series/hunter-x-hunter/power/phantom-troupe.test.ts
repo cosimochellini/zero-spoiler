@@ -15,6 +15,11 @@ const HUNTER_X_HUNTER = loadedSeries('hunter-x-hunter')
 const troupeAt = (bookmark: Bookmark): string[] | undefined =>
   seatsOf(HUNTER_X_HUNTER, 'phantom-troupe', bookmark)
 
+/** How many places after the Zoldyck family the Phantom Troupe sits. */
+function troupeAfterZoldycks(ids: string[]): number {
+  return ids.indexOf('phantom-troupe') - ids.indexOf('zoldyck-family')
+}
+
 /** Which description version (its index) the page sends at a bookmark. */
 function versionAt(bookmark: Bookmark): number {
   const sent = powerPage(
@@ -139,11 +144,8 @@ describe('the Phantom Troupe', () => {
       ),
     ).bodies.map(({ id }) => id)
 
-    for (const ids of [BODIES.map(({ id }) => id), page]) {
-      expect(ids.indexOf('phantom-troupe')).toBe(
-        ids.indexOf('zoldyck-family') + 1,
-      )
-    }
+    expect(troupeAfterZoldycks(BODIES.map(({ id }) => id))).toBe(1)
+    expect(troupeAfterZoldycks(page)).toBe(1)
   })
 
   it.each([

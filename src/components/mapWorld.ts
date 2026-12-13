@@ -156,11 +156,11 @@ export interface DrawnRegionsOptions {
 export function drawnRegionsOf(
   world: MapWorld,
   words: string[],
-  { seas, sent }: DrawnRegionsOptions,
+  { seas, sent = [] }: DrawnRegionsOptions,
 ): MapRegionView[] {
   const own = world.regions
   if (own === undefined) {
-    return sent ?? []
+    return sent
   }
 
   const drawn: MapRegionView[] = []

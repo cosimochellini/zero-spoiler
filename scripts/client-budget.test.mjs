@@ -73,12 +73,13 @@ describe('client growth relative to the PR base', () => {
   })
 
   it('accepts larger growth only with a reason on its own line', () => {
-    for (const body of [
-      'client-budget: new feature',
-      'Summary\r\nclient-budget: new feature\r\n',
-    ]) {
-      expect(judgeClientBudget(1, 9000, body).ok).toBe(true)
-    }
+    expect(judgeClientBudget(1, 9000, 'client-budget: new feature').ok).toBe(
+      true,
+    )
+    expect(
+      judgeClientBudget(1, 9000, 'Summary\r\nclient-budget: new feature\r\n')
+        .ok,
+    ).toBe(true)
     for (const body of [
       '',
       'client-budget:',

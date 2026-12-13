@@ -850,12 +850,24 @@ describe('emitted server archive boundaries', () => {
     },
   )
 
-  it('lets a chunk of virtual modules alone go without a map', () => {
-    const { manifest, archives, chunks, sources } = serverBuild()
-    chunks['registry.js'] = region(String.raw`\0virtual:registry`, 'registry')
-    Reflect.deleteProperty(sources, 'registry.js')
-    expect(judgeServer(manifest, archives, chunks, sources).ok).toBe(true)
-  })
+  it.each([
+    [
+      '//#region, before Rolldown 1.4',
+      region(String.raw`\0virtual:registry`, 'registry'),
+    ],
+    [
+      '//, since Rolldown 1.4',
+      [String.raw`// \0virtual:registry`, 'registry'].join('\n'),
+    ],
+  ])(
+    'lets a chunk of virtual modules alone go without a map, marked %s',
+    (_marker, chunk) => {
+      const { manifest, archives, chunks, sources } = serverBuild()
+      chunks['registry.js'] = chunk
+      Reflect.deleteProperty(sources, 'registry.js')
+      expect(judgeServer(manifest, archives, chunks, sources).ok).toBe(true)
+    },
+  )
 
   it.each([
     [

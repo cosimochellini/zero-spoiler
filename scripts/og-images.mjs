@@ -74,8 +74,7 @@ function fontFaces() {
       const { file } = match.at(-1)
       // fallow-ignore-next-line security-sink -- a font file the repository's own stylesheet names
       const font = readFileSync(path.join(PUBLIC, 'fonts', file))
-      // eslint-disable-next-line unicorn/prefer-uint8array-base64 -- Node 24 has no Uint8Array#toBase64
-      return `url(data:font/woff2;base64,${font.toString('base64')})`
+      return `url(data:font/woff2;base64,${font.toBase64()})`
     },
   )
 }

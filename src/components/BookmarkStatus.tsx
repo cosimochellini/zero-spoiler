@@ -19,6 +19,9 @@ import { bookmarkPoint } from '~/lib/progress/threshold'
 /** How long the sentence waits for a listing's count before it is said. */
 const SETTLE_MS = 250
 
+/** Holds "Episode" and its number on one line. */
+const NO_BREAK_SPACE = '\u{A0}'
+
 /**
  * The line under the bar after the bookmark is saved, moved or cleared: where
  * it is now, and on a listing how many entries that opened or sent back under
@@ -178,6 +181,6 @@ function movedWords(
 
   // No-break spaces, so a narrow phone never parts "Episode" from its number.
   return t(from === null ? 'status.set' : 'status.moved', {
-    point: bookmarkPoint(t, to, books).replaceAll(' ', '\u{A0}'),
+    point: bookmarkPoint(t, to, books).replaceAll(' ', () => NO_BREAK_SPACE),
   })
 }

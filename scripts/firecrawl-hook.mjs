@@ -451,7 +451,7 @@ export function respond(input, env, now) {
  * @returns {object | undefined} The `hookSpecificOutput`, if any.
  */
 function fromStdin() {
-  // eslint-disable-next-line unicorn/prefer-temporal -- Node 24 has no Temporal yet
+  // eslint-disable-next-line unicorn/prefer-temporal -- the hook runs on the shell's default Node, not .nvmrc's, and Node 24 has no Temporal
   const now = new Date()
   try {
     return respond(

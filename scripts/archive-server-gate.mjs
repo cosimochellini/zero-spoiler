@@ -8,8 +8,9 @@
  * route: PR #1496's first round did it through one validator reading
  * `ENDPOINTS`, and the shared chunk it made was named after `src/lib/plain`,
  * so only the modules inside a chunk can tell. A chunk's modules are the
- * `//#region <module id>` lines Rolldown writes into the unminified server
- * chunks together with the `sources` of its source map: Rolldown gives some
+ * lines Rolldown writes before each module of the unminified server
+ * chunks (`//#region <module id>` before Rolldown 1.4, `// <module id>`
+ * since) together with the `sources` of its source map: Rolldown gives some
  * modules no region of their own (`chronicle.server.ts` sits under
  * `markers.ts`'s), and only the map names them. So every reached chunk needs a
  * readable map (`environments.ssr.build.sourcemap` in `vite.config.ts`), save
@@ -163,7 +164,7 @@ function providerOnly(id) {
  */
 function providerModules(key, text = '', mapped = NO_MAP) {
   const regions = text
-    .matchAll(/^\/\/#region (?<id>.+)$/gmu)
+    .matchAll(/^\/\/(?:#region)? (?<id>.+)$/gmu)
     .map((match) => match.groups.id)
     .toArray()
   // Start's resolver and manifest chunks hold no source to map; a map that is
