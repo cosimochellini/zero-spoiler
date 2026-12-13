@@ -35,7 +35,6 @@ env:
   REACT_DOCTOR_NO_COLOR: '1'
   NPM_CONFIG_FUND: 'false'
   NPM_CONFIG_AUDIT: 'false'
-  COREPACK_ENABLE_DOWNLOAD_PROMPT: '0'
   # No git hooks in CI. lefthook's own installer already skips when CI is set;
   # this also stops the release job's `chore(release)` commit, whose body is the
   # generated notes, from being judged by commitlint.
@@ -383,12 +382,12 @@ jobs:
       # (commit-analyzer only depends on conventional-changelog-angular), and
       # neither does the git plugin, so both are listed.
       #
-      # The preset is held at 9.x on purpose. 10.x requires
-      # conventional-changelog-writer@9, while release-notes-generator@14
-      # still depends on ^8, and the mismatch only surfaces at release time as
-      # `Missing helper: "conventional-changelog-conventionalcommits requires
-      # conventional-changelog-writer@9 or newer"`. Raise it once
-      # release-notes-generator ships a writer@9 dependency.
+      # Keep the preset's major in step with the one semantic-release's own
+      # release-notes-generator uses: 26.x ships generator 15, which needs
+      # conventional-changelog-writer@9 and the preset at ^10. A mismatch
+      # only surfaces at release time, as `Missing helper:
+      # "conventional-changelog-conventionalcommits requires
+      # conventional-changelog-writer@9 or newer"`.
       - name: Release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -398,7 +397,7 @@ jobs:
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
         run: |
           npx --yes \
-            -p semantic-release@25.0.9 \
+            -p semantic-release@26.0.2 \
             -p @semantic-release/git@11.0.1 \
-            -p conventional-changelog-conventionalcommits@9.3.1 \
+            -p conventional-changelog-conventionalcommits@10.4.1 \
             semantic-release
