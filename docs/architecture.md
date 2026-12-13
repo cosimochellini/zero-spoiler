@@ -616,6 +616,15 @@ tree, is in `art/seasons.ts` and stays out of the archive until the season files
 a record (#1938). The stage's chronicle notes are in
 `scripts/chronicle-sources-got-6.mjs`.
 
+Its Wall group (#1947) files six records, all the books' alone, from Jon's
+chapters: Wun Weg Wun Dar Wun and Leathers (311), Alys Karstark, Sigorn and Ser
+Patrek of King's Mountain (321) and Gerrick Kingsblood (341), which open the
+heading for a book reader; their drawings wait for #1948. It steps Val and
+Cotter Pyke in the books, and in the show Jon's return to House Stark and his
+crown, Edd's command of Castle Black, Davos's and Tormund's service with Jon,
+Melisandre's banishment and Olly's hanging. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-wall.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -954,15 +963,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 432                                                                                     |
-| Characters             | 304                                                                                     |
+| Records                | 438                                                                                     |
+| Characters             | 310                                                                                     |
 | Places                 | 128                                                                                     |
-| Saga modules           | 5                                                                                       |
-| Line drawings          | 437, one per record and 5 for the seasons' headings, plus 281 redrawings of 200 records |
+| Saga modules           | 6                                                                                       |
+| Line drawings          | 444, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1532                                                                                    |
-| Affiliation steps      | 364                                                                                     |
-| Status steps           | 575                                                                                     |
+| Dated timelines        | 1548                                                                                    |
+| Affiliation steps      | 371                                                                                     |
+| Status steps           | 584                                                                                     |
 | Later visits to places | 34                                                                                      |
 
 <!-- End of the generated counts. -->

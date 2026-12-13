@@ -179,7 +179,13 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   ],
   // The sixth stage's cast row (#1937): its filing children (#1940) add
   // each lead as they file it.
-  'season-6': [],
+  'season-6': [
+    // The Wall (#1947): the Lord Commander the show brings back, the priestess
+    // who does it, and the heir who flees to Castle Black in the books.
+    'jon-snow',
+    'melisandre',
+    'alys-karstark',
+  ],
 }
 
 const { core } = sagaArchive({

@@ -1140,7 +1140,11 @@ interface ArcFailuresOptions {
   source: Source
 }
 
-/** The arc a record's point falls in, counted in one source. */
+/**
+ * The arc a record's point falls in, counted in one source. An arc the
+ * source does not tell (a heading one medium alone opens, as season 6's
+ * does for the books at #1947) is not one its readers can be in.
+ */
 function arcOf(
   { archive }: ListedSeries,
   record: Entity,
@@ -1148,7 +1152,8 @@ function arcOf(
 ): Entity | undefined {
   return orderByMode(archive.arcs, source).findLast(
     (candidate) =>
-      thresholdIn(candidate, source) <= thresholdIn(record, source),
+      toldIn(candidate, source)
+      && thresholdIn(candidate, source) <= thresholdIn(record, source),
   )
 }
 

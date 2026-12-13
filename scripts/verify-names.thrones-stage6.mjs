@@ -18,4 +18,14 @@ export const THRONES_STAGE_6_TITLES = {}
  * `NAMES_KEPT`.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_6_KEPT = {}
+export const THRONES_STAGE_6_KEPT = {
+  // #1947, the sixth stage's Wall cast, all the books' alone. No Italian
+  // Wikipedia section: the names stay as they are until the Mondadori forms
+  // are checked. Patrek's is Italian Wikipedia's own, from its Jon Snow page.
+  'wun-weg-wun-dar-wun': 'Wun Weg Wun Dar Wun',
+  'leathers': 'Leathers',
+  'alys-karstark': 'Alys Karstark',
+  'sigorn': 'Sigorn',
+  'patrek-of-kings-mountain': 'Patrek della Montagna del Re',
+  'gerrick-kingsblood': 'Gerrick Kingsblood',
+}

@@ -62,7 +62,14 @@ describe('the sixth season’s heading', () => {
     // record: the filing child that files it moves its row to `season-6` and
     // `vermilion`, the other row staying until that medium has one too.
     { unit: 'episode', count: LAST_EPISODE, season: 'season-5', tint: 'teal' },
-    { unit: 'chapter', count: LAST_CHAPTER, season: 'season-5', tint: 'teal' },
+    // The Wall (#1947) files the books' first, Wun Weg Wun Dar Wun and
+    // Leathers at chapter 311; its records are the books' alone.
+    {
+      unit: 'chapter',
+      count: LAST_CHAPTER,
+      season: 'season-6',
+      tint: 'vermilion',
+    },
   ] as const)(
     'frames a reader at $unit $count in $season',
     ({ unit, count, season, tint }) => {

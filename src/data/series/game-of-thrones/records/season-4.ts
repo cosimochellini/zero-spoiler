@@ -212,10 +212,43 @@ export const season4: ThronesSaga = {
     'cotter-pyke': {
       relationships: season4Relationships['cotter-pyke'],
       chronicle: season4Chronicles['cotter-pyke'],
-      role: {
-        it: 'Comandante del Forte Orientale',
-        en: 'Commander of Eastwatch-by-the-Sea',
-      },
+      role: [
+        {
+          episode: 40,
+          chapter: 222,
+          source: 'chapter',
+          value: {
+            it: 'Comandante del Forte Orientale',
+            en: 'Commander of Eastwatch-by-the-Sea',
+          },
+        },
+        // Stage 6 (#1947), books only, Hardhome by report: a raven tells Jon
+        // in Jon X (chapter 321) that Cotter has sailed from Eastwatch for
+        // Hardhome with the fleet, and his letter in Jon XII (chapter 330)
+        // says he is stranded there, with ships lost and the dead in the
+        // woods (A Wiki of Ice and Fire, Chapters 49 and 58 and Cotter Pyke).
+        // Their episodes, at the same point of the stage, only order them.
+        // The texts leave Hardhome unnamed: its place record is the show's
+        // alone until the books' side is filed.
+        {
+          episode: 57,
+          chapter: 321,
+          source: 'chapter',
+          value: {
+            it: 'Comandante del Forte Orientale, salpato con la flotta per salvare i bruti',
+            en: 'Commander of Eastwatch-by-the-Sea, sailing with the fleet to rescue the free folk',
+          },
+        },
+        {
+          episode: 58,
+          chapter: 330,
+          source: 'chapter',
+          value: {
+            it: 'Comandante del Forte Orientale, bloccato con i bruti oltre la Barriera',
+            en: 'Commander of Eastwatch-by-the-Sea, stranded with the free folk beyond the Wall',
+          },
+        },
+      ],
       log: {
         it: 'Comanda il Forte Orientale, all’estremità est della Barriera, ed è venuto a Castello Nero per la scelta del nuovo Lord Comandante, dove è uno dei due candidati con più voti. Disprezza l’altro, il comandante della Torre delle Ombre, e non vuole lasciargli i Guardiani della notte. Samwell Tarly lo convince a sostenere Jon Snow.',
         en: 'He commands Eastwatch-by-the-Sea, at the eastern end of the Wall, and has come to Castle Black for the choosing of the new Lord Commander, where he is one of the two candidates with the most votes. He despises the other, the commander of the Shadow Tower, and will not hand him the Night’s Watch. Samwell Tarly talks him into backing Jon Snow.',
