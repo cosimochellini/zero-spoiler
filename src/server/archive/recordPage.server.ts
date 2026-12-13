@@ -51,7 +51,7 @@ export const COVERED: { [K in keyof Extras]: () => Extras[K] } = {
 }
 
 /** One record page, as its loader describes it. */
-interface RecordPageOptions<K extends keyof Extras, V, S> {
+export interface RecordPageOptions<K extends keyof Extras, V, S> {
   entity: Entity
   head: HeadKeys
   kind: K
@@ -63,7 +63,7 @@ interface RecordPageOptions<K extends keyof Extras, V, S> {
 }
 
 /** A record page's head and detail. */
-interface RecordPageResult<K extends keyof Extras, V, S> {
+export interface RecordPageResult<K extends keyof Extras, V, S> {
   detail: Extras[K] & PageUnit & S & { slot: Slot<V> }
   head: DocumentHead
 }
