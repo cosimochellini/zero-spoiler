@@ -218,8 +218,9 @@ const PERSON: Stroke[] = [
  * `essos.ts` (#1855). Its Riverlands and Iron Islands cast (#1849) is drawn
  * by #1857: Hyle Hunt, Nimble Dick, with his grave, Genna Lannister, Emmon
  * Frey and Daven Lannister in `riverlands.ts`, and Euron Greyjoy in
- * `ironborn.ts`. The sixth stage's King's Landing (#1945) and Wall (#1947)
- * casts show `PERSON` until their drawing children (#1946, #1948) draw them.
+ * `ironborn.ts`. The sixth stage's King's Landing (#1945), Wall (#1947)
+ * and Braavos (#1953) casts show `PERSON` until their drawing children
+ * (#1946, #1948, #1954) draw them.
  * `satisfies` rather than an annotation, so `ArtId` below stays the literal
  * keys.
  */
@@ -255,6 +256,8 @@ export const DRAWINGS = {
   'sigorn': PERSON,
   'patrek-of-kings-mountain': PERSON,
   'gerrick-kingsblood': PERSON,
+  // #1953: the sixth stage's Braavos cast, until #1954 draws it.
+  'lady-crane': PERSON,
 } satisfies Drawings
 
 /** The drawing a record names, by its own id. */

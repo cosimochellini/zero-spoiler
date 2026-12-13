@@ -190,6 +190,11 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'jon-snow',
     'melisandre',
     'alys-karstark',
+    // Braavos (#1953): the girl in training at the temple, the servant who
+    // trains her in the books, and the actress the show sends her to kill.
+    'arya-stark',
+    'waif',
+    'lady-crane',
   ],
 }
 

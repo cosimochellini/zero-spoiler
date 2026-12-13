@@ -33,4 +33,7 @@ export const THRONES_STAGE_6_KEPT = {
   'sigorn': 'Sigorn',
   'patrek-of-kings-mountain': 'Patrek della Montagna del Re',
   'gerrick-kingsblood': 'Gerrick Kingsblood',
+  // #1953, the sixth stage's Braavos cast. No Italian Wikipedia section: the
+  // name is the one Italian Wikipedia's cast list of the series gives.
+  'lady-crane': 'Lady Crane',
 }

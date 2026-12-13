@@ -255,6 +255,36 @@ export const season6: ThronesSaga = {
         },
       ],
     },
+    // #1953: Braavos. Show only: her log is "The Door"'s (episode 55).
+    // Jaqen gives Arya the task of killing her; Arya watches her play Queen
+    // Cersei, and backstage hears that the actress alone of the company
+    // drinks rum (Game of Thrones Wiki, Lady Crane and "The Door"). No Dance
+    // chapter tells these scenes, so chapter 344 orders every entry.
+    'lady-crane': {
+      role: {
+        it: 'Attrice di una compagnia teatrale di Braavos',
+        en: 'Actress in a company of players in Braavos',
+      },
+      log: {
+        it: 'È un’attrice di una compagnia teatrale di Braavos, e interpreta la regina Cersei in uno spettacolo sulla corte di Approdo del Re. Jaqen affida ad Arya il compito di ucciderla. Arya la osserva sul palco e dietro le quinte. In tutta la compagnia, solo l’attrice beve rum.',
+        en: 'She is an actress in a company of players in Braavos, and on stage she plays Queen Cersei in a play about the court of King’s Landing. Jaqen gives Arya the task of killing her. Arya watches the actress on stage and backstage. Of the whole company, only the actress drinks rum.',
+      },
+      status: [
+        { episode: 55, chapter: 344, source: 'episode', value: 'alive' },
+        // "No One" (episode 58): the waif, come for Arya, kills her in her
+        // rooms the morning after the actress shelters Arya (Game of
+        // Thrones Wiki, Lady Crane and "No One").
+        { episode: 58, chapter: 344, source: 'episode', value: 'deceased' },
+      ],
+      affiliation: [
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: { it: 'Nessuna casata', en: 'No house' },
+        },
+      ],
+    },
   },
   entries: [
     // #1945: King's Landing.
@@ -427,6 +457,25 @@ export const season6: ThronesSaga = {
         en: 'A wildling who claims descent from Raymun Redbeard, a King-Beyond-the-Wall.',
       },
       visual: { art: 'gerrick-kingsblood', tint: 'red' },
+    },
+    // #1953: Braavos. Show: "The Door" (episode 55), where Jaqen names Arya's
+    // target, an actress "who calls herself Lady Crane" (Game of Thrones
+    // Wiki, Sheelba Square, quote). The books have no Lady Crane in any
+    // published chapter, so the record is the show's alone. The episode
+    // adapts no Dance chapter for Braavos, so chapter 344 orders it.
+    // Italian: the name is kept, as Italian Wikipedia's cast list gives it.
+    {
+      id: 'lady-crane',
+      kind: 'character',
+      source: 'episode',
+      revealedAtEpisode: 55,
+      revealedAtChapter: 344,
+      name: { it: 'Lady Crane', en: 'Lady Crane' },
+      summary: {
+        it: 'Un’attrice di una compagnia teatrale di Braavos.',
+        en: 'An actress in a company of players in Braavos.',
+      },
+      visual: { art: 'lady-crane', tint: 'vermilion' },
     },
     // #1941: the sixth stage's places. Each is a place a scene of the stage
     // is set in for the first time, gated at the chapter whose scene is set
