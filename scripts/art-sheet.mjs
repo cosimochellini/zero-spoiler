@@ -122,6 +122,14 @@ function stylesFile(file) {
 }
 
 /**
+ * The site's own colours, the hub's: the tokens file's neutrals and tints.
+ * @returns {Palette} The colours by token name.
+ */
+export function neutralPalette() {
+  return parseTokens(stylesFile('tokens.stylex.ts'))
+}
+
+/**
  * The tints from the tokens file, on one series' surfaces and inks: since
  * #757 each series' colours are a theme in `src/styles/themes.ts`, while the
  * tokens file holds the site's own neutral ones and the tints every series
@@ -141,10 +149,7 @@ export function seriesPalette(series) {
   if (end === -1) {
     throw new Error(`src/styles/themes.ts does not close \`${marker}\``)
   }
-  return {
-    ...parseTokens(stylesFile('tokens.stylex.ts')),
-    ...parseTokens(themes.slice(start, end)),
-  }
+  return { ...neutralPalette(), ...parseTokens(themes.slice(start, end)) }
 }
 
 /**

@@ -30,3 +30,15 @@ export function recordImages(
     square: `/og/${series}/${id}.png`,
   }
 }
+
+/**
+ * The card a page without its own shows: the hub's, or a series' for every
+ * page of that series a record's own card does not cover. One per locale,
+ * because it prints words; drawn by `scripts/og-images.mjs` with the
+ * records' pictures. `site` is no series' slug, so it cannot meet one.
+ */
+export function siteImage(locale: Locale, series?: string): string {
+  return series === undefined ?
+      `/og/site/${locale}.png`
+    : `/og/site/${series}/${locale}.png`
+}
