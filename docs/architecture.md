@@ -656,31 +656,34 @@ importing a series directly. Optional slices are declared through features;
 `hasPage` governs page availability, navigation and sitemap membership.
 
 Arc pages (#1997) are one generic route each series declares
-(`features.arcPages`, off for every series until #2000, #2001 and #2002 open
-them): `/{series}/{locale}/arcs`, the open arcs saga by saga and every covered
-one in one fog block, and `/arcs/{id}`, an arc record's page. Only arc records
-have one: a saga's own heading (Game of Thrones' seasons) waits for #2002, and
-an arc that starts where the next one starts in every unit gets none (One
-Piece's `east-blue`, the saga filed as an arc, #2037). `arcTableOf`
-(`src/data/arcs.ts`) holds each arc's saga and its stretch in each unit, from
-its start to the point before the next arc, once per copy of the archive; the
-pages (`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request,
-and the sitemap reads the same table. Arcs have no social pictures yet (#2038).
-An open arc's page also lists what first appears in it (#1998): the characters
-whose threshold lies in its stretch (`debutsIn`, the query a record page's debut
-asks too, with no cap), the places filed under it, and the devil fruits or Nen
-abilities first named or shown in the stretch, each counted in the reader's
-unit. Each list is split at the bookmark and every covered entry of all three is
-one fog block. A covered arc's page has no bands, and "Show anyway" lifts its
-header alone. With no bookmark the page is drawn at the arc's own first
-appearance, so its bands are fog. Under the bands come the chronicle stories
-told in the arc (#1999): every story the reader has reached whose gate lies in
-the stretch, in the reader's unit, in story order. Stories several chronicles
-file at the same gate under the same English title are one event, sent once with
-every character whose chronicle tells it. Markers resolve as on a character's
-chronicle. The first five come with the page and the rest through
-`loadArcStories` on the reader's click. A covered story is in no list and no
-count, as on a character's page, so the fog block counts the bands alone.
+(`features.arcPages`, open for One Piece since #2000; Hunter x Hunter and Game
+of Thrones open theirs in #2001 and #2002): `/{series}/{locale}/arcs`, the open
+arcs saga by saga and every covered one in one fog block, and `/arcs/{id}`, an
+arc record's page. Only arc records have one: a saga's own heading (Game of
+Thrones' seasons) waits for #2002, and an arc that starts where the next one
+starts in every unit gets none (One Piece's `east-blue`, the saga filed as an
+arc, #2037). `arcTableOf` (`src/data/arcs.ts`) holds each arc's saga and its
+stretch in each unit, from its start to the point before the next arc, once per
+copy of the archive; the pages (`src/server/archive/arcs.server.ts`) gate a few
+dozen arcs per request, and the sitemap reads the same table. Arcs have no
+social pictures yet (#2038). An arc page's title names the index too
+(`arc.pageTitle`, "Enies Lobby | Arcs | One Piece"), because most arcs share
+their name with a place, whose page the name alone titles (#2000). An open arc's
+page also lists what first appears in it (#1998): the characters whose threshold
+lies in its stretch (`debutsIn`, the query a record page's debut asks too, with
+no cap), the places filed under it, and the devil fruits or Nen abilities first
+named or shown in the stretch, each counted in the reader's unit. Each list is
+split at the bookmark and every covered entry of all three is one fog block. A
+covered arc's page has no bands, and "Show anyway" lifts its header alone. With
+no bookmark the page is drawn at the arc's own first appearance, so its bands
+are fog. Under the bands come the chronicle stories told in the arc (#1999):
+every story the reader has reached whose gate lies in the stretch, in the
+reader's unit, in story order. Stories several chronicles file at the same gate
+under the same English title are one event, sent once with every character whose
+chronicle tells it. Markers resolve as on a character's chronicle. The first
+five come with the page and the rest through `loadArcStories` on the reader's
+click. A covered story is in no list and no count, as on a character's page, so
+the fog block counts the bands alone.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a

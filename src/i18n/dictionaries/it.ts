@@ -398,7 +398,6 @@ export const itDictionary: Dictionary = {
   'arc.debuts': 'Prime apparizioni',
   'arc.stories': 'Storie',
   'arc.story': 'Storia',
-  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.span.episode': 'Episodi',
   'arc.span.season': 'Episodi',
   'arc.span.chapter': 'Capitoli',

@@ -21,6 +21,7 @@ export type CommonKey =
   | 'arc.foggedTitle'
   | 'arc.notFoundBody'
   | 'arc.notFoundTitle'
+  | 'arc.pageTitle'
   | 'arcs.count'
   | 'arcs.countOne'
   | 'arcs.pageDescription'

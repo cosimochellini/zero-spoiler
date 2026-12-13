@@ -35,6 +35,7 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
     'Una stagione di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le stagioni',
   'arc.notFoundTitle': 'Stagione non trovata',
+  'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.notFoundBody':
     'A questo indirizzo non c’è nessuna stagione. Le trovi tutte nella pagina Stagioni.',
   'debut.also': 'Altre prime apparizioni di questa stagione',

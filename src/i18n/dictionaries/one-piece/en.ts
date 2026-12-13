@@ -18,9 +18,12 @@ export const onePieceEn = {
   'arcs.title': 'Arcs',
   'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'One Piece arcs in story order, each hidden until the episode where it starts.',
-  'arcs.count': '{count} arcs',
-  'arcs.countOne': '1 arc',
+    'One Piece arcs in story order, with the characters, places and devil fruits that first appear in each. Every arc is hidden until the episode where it starts.',
+  'arcs.count':
+    '{count} arcs, in story order. Each one opens at the episode where it starts.',
+  'arcs.countOne': '1 arc. It opens at the episode where it starts.',
+  // Not the name alone: most arcs share theirs with a place (#2000).
+  'arc.pageTitle': '{name} | Arcs | {series} | Zero Spoiler',
   'arc.foggedName': 'An arc under fog',
   'arc.foggedTitle': 'An arc under fog | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':
