@@ -633,13 +633,8 @@ const CHANGES: {
     value: 'deceased',
     source: 'episode',
   },
-  {
-    id: 'pycelle',
-    episode: 60,
-    chapter: 344,
-    value: 'deceased',
-    source: 'episode',
-  },
+  // #1983: the books' epilogue kills him too.
+  { id: 'pycelle', episode: 60, chapter: 344, value: 'deceased' },
   { id: 'sandor-clegane', episode: 40, chapter: 218, value: 'presumed-dead' },
   {
     id: 'sandor-clegane',
@@ -1650,9 +1645,11 @@ const STAGES: {
     stage: 1,
   },
   { id: 'varys', episode: 41, chapter: 273, source: 'episode' },
-  { id: 'varys', episode: 72, chapter: 344, source: 'episode', stage: 1 },
+  // #1983: the books' own Targaryen stage, and Pycelle's death in both.
+  { id: 'varys', episode: 60, chapter: 344, source: 'chapter', stage: 1 },
+  { id: 'varys', episode: 72, chapter: 344, source: 'episode', stage: 2 },
   { id: 'pycelle', episode: 13, chapter: 99 },
-  { id: 'pycelle', episode: 60, chapter: 344, source: 'episode', stage: 1 },
+  { id: 'pycelle', episode: 60, chapter: 344, stage: 1 },
   { id: 'sandor-clegane', episode: 40, chapter: 218 },
   {
     id: 'sandor-clegane',
@@ -1870,9 +1867,15 @@ describe('the stages one medium alone tells', () => {
   // stage their medium tells (Lancel's Sparrow star, before the show alone
   // kills him), or the first drawing when it tells none, both read off the
   // table: a stage that lost its `source` is drawn for them and fails here.
-  // Lommy's two stages share one drawing, walked below instead.
+  // Lommy's two stages share one drawing, walked below instead, and so do
+  // Varys's Targaryen post in each medium (#1983).
   it.each(
-    STAGES.filter(({ id, source }) => source !== undefined && id !== 'lommy'),
+    STAGES.filter(
+      ({ id, source, stage = 0 }) =>
+        source !== undefined
+        && id !== 'lommy'
+        && (id !== 'varys' || stage >= 2),
+    ),
   )(
     'never redraws $id for a reader of the other medium',
     ({ id, source, stage: index = 0 }) => {
@@ -1902,5 +1905,21 @@ describe('Lommy’s death in each medium', () => {
     ).strokes
 
     expect(drawn).toStrictEqual(DRAWINGS.lommy)
+  })
+})
+
+describe('Varys’s Targaryen post in each medium (#1983)', () => {
+  // The same drawing, the show's from episode 41 and the books' own from
+  // the epilogue: before it, a book reader sees the first drawing.
+  it.each([
+    { unit: 'episode', count: 41 },
+    { unit: 'chapter', count: 344 },
+  ] as const)('is drawn by $unit at $count', ({ unit, count }) => {
+    const drawn = (at: number): unknown =>
+      drawingOf(recordIn(archive, 'varys'), reader(unit, at)).strokes
+
+    expect(drawn(count - 1)).toStrictEqual(DRAWINGS.varys)
+    expect(drawn(count)).toStrictEqual(REDRAWINGS['varys']?.at(0)?.value)
+    expect(drawn(count)).toStrictEqual(REDRAWINGS['varys']?.at(1)?.value)
   })
 })
