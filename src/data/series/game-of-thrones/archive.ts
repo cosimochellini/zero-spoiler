@@ -179,7 +179,15 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
   ],
   // The sixth stage's cast row (#1937): its filing children (#1940) add
   // each lead as they file it.
-  'season-6': [],
+  'season-6': [
+    // Winterfell and the North (#1949): the sister who takes back her home,
+    // the lord who holds it against her, the girl who rules Bear Island in
+    // the show, and the widow who rules Barrowton in the books.
+    'sansa-stark',
+    'ramsay-snow',
+    'lyanna-mormont',
+    'barbrey-dustin',
+  ],
 }
 
 const { core } = sagaArchive({

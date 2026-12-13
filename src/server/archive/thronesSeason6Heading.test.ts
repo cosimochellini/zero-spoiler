@@ -61,8 +61,14 @@ describe('the sixth season’s heading', () => {
     // Each medium's frame turns to season 6 with that medium's first season-6
     // record: the filing child that files it moves its row to `season-6` and
     // `vermilion`, the other row staying until that medium has one too. The
-    // books' first is a place (#1941); the show's waits for a character.
-    { unit: 'episode', count: LAST_EPISODE, season: 'season-5', tint: 'teal' },
+    // books' first is a place (#1941). The show's is a character: Winterfell
+    // and the North (#1949) files Wolkan at episode 52.
+    {
+      unit: 'episode',
+      count: LAST_EPISODE,
+      season: 'season-6',
+      tint: 'vermilion',
+    },
     {
       unit: 'chapter',
       count: LAST_CHAPTER,

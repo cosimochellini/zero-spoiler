@@ -624,6 +624,16 @@ Sisters, Raventree Hall and Pennytree in the Riverlands, the Isle of Cedars and
 Griffin's Roost. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-places.md`.
 
+Its Winterfell and North group (#1949) files three records of each medium's
+alone. The show's are Wolkan (52), Harald Karstark (53) and Lyanna Mormont (57),
+which open the heading for a viewer. The books' are Wylla Manderly (301),
+Barbrey Dustin (304) and Arnolf Karstark (334). Their drawings wait for #1950.
+It steps the Bolton household, Sansa, Brienne, Theon, Rickon and Osha in the
+show, and in the books Jeyne Poole's road from Moat Cailin to Stannis's camp,
+Davos and Robett Glover at White Harbor, Lord Wyman, Asha's capture and
+Stannis's march. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-north.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
@@ -962,15 +972,15 @@ epithet, bounty and the like) are counted only as part of the timelines row.
 
 | Thing                  | Count                                                                                   |
 | ---------------------- | --------------------------------------------------------------------------------------- |
-| Records                | 441                                                                                     |
-| Characters             | 304                                                                                     |
+| Records                | 447                                                                                     |
+| Characters             | 310                                                                                     |
 | Places                 | 137                                                                                     |
 | Saga modules           | 6                                                                                       |
-| Line drawings          | 447, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
+| Line drawings          | 453, one per record and 6 for the seasons' headings, plus 281 redrawings of 200 records |
 | Chronicle stories      | 2485, for 304 characters                                                                |
-| Dated timelines        | 1532                                                                                    |
-| Affiliation steps      | 364                                                                                     |
-| Status steps           | 575                                                                                     |
+| Dated timelines        | 1547                                                                                    |
+| Affiliation steps      | 370                                                                                     |
+| Status steps           | 590                                                                                     |
 | Later visits to places | 34                                                                                      |
 
 <!-- End of the generated counts. -->

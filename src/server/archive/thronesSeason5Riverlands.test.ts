@@ -716,11 +716,20 @@ describe.each(byUnit(AFFILIATION_STEPS))(
 )
 
 describe('the stage’s edge', () => {
+  it('holds brienne-of-tarth’s show role at episode 50, until the next stage’s first step', () => {
+    // Season 6 swears her to Sansa in its first episode (#1949), so episode
+    // 51 shows that step instead.
+    const text = 'Waiting near Winterfell for a signal from Sansa Stark'
+
+    expect(
+      shows('brienne-of-tarth', reader('episode', EDGE.episode), text),
+    ).toBe(true)
+    expect(
+      shows('brienne-of-tarth', reader('episode', NEXT.episode), text),
+    ).toBe(false)
+  })
+
   it.each([
-    {
-      id: 'brienne-of-tarth',
-      text: 'Waiting near Winterfell for a signal from Sansa Stark',
-    },
     { id: 'podrick-payne', text: 'Travelling with Brienne of Tarth' },
     {
       id: 'edmure-tully',

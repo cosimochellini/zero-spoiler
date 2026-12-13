@@ -1786,6 +1786,20 @@ export const season2: ThronesSaga = {
             en: 'Claimant to the Iron Throne, defeated by the Boltons before Winterfell',
           },
         },
+        // Stage 6 (#1949), books only: snowbound for weeks at a crofters'
+        // village between the lakes, three days short of Winterfell, his
+        // host starving, in The Sacrifice (chapter 334) (A Wiki of Ice and
+        // Fire, Chapter 62). "Book of the Stranger" (54), the first episode
+        // to list the chapter, orders it.
+        {
+          episode: 54,
+          chapter: 334,
+          source: 'chapter',
+          value: {
+            it: 'Pretendente al Trono di Spade, bloccato dalla neve prima di Grande Inverno',
+            en: 'Claimant to the Iron Throne, snowbound short of Winterfell',
+          },
+        },
       ],
       log: {
         it: 'Da Roccia del Drago rivendica il Trono di Spade come erede di Robert, ma pochi lord si schierano con lui. La sacerdotessa rossa Melisandre ha la sua fiducia.',
@@ -1881,6 +1895,21 @@ export const season2: ThronesSaga = {
             en: 'Hand of King Stannis',
           },
         },
+        // Stage 6 (#1949), books only: in Davos IV (chapter 301) Lord Wyman
+        // Manderly, who has faked his execution, asks him as the price of
+        // White Harbor's support to bring back Rickon Stark, and Wex marks
+        // on a map where the boy went (A Wiki of Ice and Fire, Chapter 29).
+        // "The Winds of Winter" (60), the first episode to list the chapter,
+        // orders it.
+        {
+          episode: 60,
+          chapter: 301,
+          source: 'chapter',
+          value: {
+            it: 'Primo Cavaliere di re Stannis, mandato da lord Wyman Manderly a cercare Rickon Stark',
+            en: 'Hand of King Stannis, sent by Lord Wyman Manderly to find Rickon Stark',
+          },
+        },
       ],
       log: {
         it: 'È tra gli uomini più fidati di Stannis Baratheon, e uno dei pochi che gli parlano con franchezza.',
@@ -1905,6 +1934,14 @@ export const season2: ThronesSaga = {
         // Stannis frees him: "Second Sons" (episode 28, GOT308) and Davos
         // IV (chapter 180), where Axell brings him before the king.
         { episode: 28, chapter: 180, value: 'alive' },
+        // Stage 6 (#1949), books only: Lord Wyman has him dragged to the
+        // Wolf's Den as a traitor in Davos III (chapter 291), and Robett
+        // Glover takes him out of it to Lord Wyman in Davos IV (chapter 301)
+        // (A Wiki of Ice and Fire, Chapters 19 and 29). The first episodes
+        // to list the chapters, "The Broken Man" (57) and "The Winds of
+        // Winter" (60), order them.
+        { episode: 57, chapter: 291, source: 'chapter', value: 'imprisoned' },
+        { episode: 60, chapter: 301, source: 'chapter', value: 'alive' },
       ],
       affiliation: [
         {
@@ -2096,6 +2133,30 @@ export const season2: ThronesSaga = {
           value: {
             it: 'In attesa, vicino a Grande Inverno, di un segnale di Sansa Stark',
             en: 'Waiting near Winterfell for a signal from Sansa Stark',
+          },
+        },
+        // Stage 6 (#1949), the show's alone: she and Podrick save Sansa and
+        // Theon from the Bolton hunters, and Sansa accepts her service, in
+        // "The Red Woman" (episode 51); at Castle Black Sansa sends her to
+        // Riverrun to ask Brynden Tully for his men, in "The Door" (episode
+        // 55) (Game of Thrones Wiki, Brienne of Tarth and both episode
+        // pages). No chapter tells either, so chapter 344 orders them.
+        {
+          episode: 51,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark',
+            en: 'Sworn sword of Sansa Stark',
+          },
+        },
+        {
+          episode: 55,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Spada giurata di Sansa Stark, mandata a Delta delle Acque',
+            en: 'Sworn sword of Sansa Stark, sent to Riverrun',
           },
         },
       ],
@@ -2706,12 +2767,32 @@ export const season2: ThronesSaga = {
             en: 'Ironborn captain, fled from the Iron Islands',
           },
         },
+        // Stage 6 (#1949), books only: Stannis's northmen take her in the
+        // wolfswood at the end of The Wayward Bride (chapter 298); The
+        // King's Prize (chapter 314) is the first chapter that has her held,
+        // chained in the baggage train on the march to Winterfell (A Wiki of
+        // Ice and Fire, Chapters 26 and 42), the safe later pin. "The Broken
+        // Man" (57), the first episode to list it, orders it.
+        {
+          episode: 57,
+          chapter: 314,
+          source: 'chapter',
+          value: {
+            it: 'Capitana degli uomini di ferro, prigioniera di Stannis Baratheon',
+            en: 'Ironborn captain, Stannis Baratheon’s captive',
+          },
+        },
       ],
       log: {
         it: 'Incontra Theon al suo ritorno senza dirgli chi è, e cavalca con lui fino a Pyke. Lì il padre mostra di fidarsi più di lei che del figlio.',
         en: 'She meets Theon when he comes home without telling him who she is, and rides with him to Pyke. There their father shows he trusts her more than his son.',
       },
-      status: [{ episode: 12, chapter: 98, value: 'alive' }],
+      status: [
+        { episode: 12, chapter: 98, value: 'alive' },
+        // Stage 6 (#1949), books only: held by Stannis from The King's Prize
+        // (chapter 314), as her role says.
+        { episode: 57, chapter: 314, source: 'chapter', value: 'captured' },
+      ],
       affiliation: [
         {
           episode: 12,
@@ -2967,6 +3048,20 @@ export const season2: ThronesSaga = {
             en: 'Ramsay Bolton, Sansa Stark’s husband',
           },
         },
+        // Stage 6 (#1949), the show's alone: he stabs Roose Bolton to death
+        // once Walda has borne a son, tells Walda "I am Lord Bolton", and
+        // has her and the baby killed, in "Home" (episode 52) (Game of
+        // Thrones Wiki, Ramsay Bolton and "Home"). No chapter tells it, so
+        // chapter 344 orders it.
+        {
+          episode: 52,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord Bolton, signore di Grande Inverno',
+            en: 'Lord Bolton, master of Winterfell',
+          },
+        },
       ],
       log: {
         it: 'I suoi uomini tolgono Grande Inverno agli uomini di ferro e la danno alle fiamme.',
@@ -3033,7 +3128,39 @@ export const season2: ThronesSaga = {
     'wyman-manderly': {
       relationships: season2Relationships['wyman-manderly'],
       chronicle: season2Chronicles['wyman-manderly'],
-      role: { it: 'Lord di Porto Bianco', en: 'Lord of White Harbor' },
+      role: [
+        {
+          episode: 60,
+          chapter: 90,
+          value: { it: 'Lord di Porto Bianco', en: 'Lord of White Harbor' },
+        },
+        // Stage 6 (#1949), books only: in Davos III (chapter 291) he has
+        // made his peace with the Iron Throne, betrothed his granddaughters
+        // to Freys and sends Stannis's envoy to the Wolf's Den; in Davos IV
+        // (chapter 301) he tells Davos in secret that the show was for the
+        // Freys, while his son Wylis is a Lannister hostage, and that the
+        // North remembers (A Wiki of Ice and Fire, Chapters 19 and 29). "The
+        // Winds of Winter" (60), his show gate, lists both chapters and
+        // orders them.
+        {
+          episode: 60,
+          chapter: 291,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Porto Bianco, fedele a re Tommen',
+            en: 'Lord of White Harbor, pledged to King Tommen',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 301,
+          source: 'chapter',
+          value: {
+            it: 'Lord di Porto Bianco, in segreto contro i Frey e i Bolton',
+            en: 'Lord of White Harbor, secretly working against the Freys and the Boltons',
+          },
+        },
+      ],
       log: {
         it: 'Va a Grande Inverno per incontrare lo Stark che la tiene, e gli offre il suo sostegno.',
         en: 'He travels to Winterfell to meet the Stark who holds it, and offers his support.',
