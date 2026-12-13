@@ -228,15 +228,15 @@ export const season4: ThronesSaga = {
         // says he is stranded there, with ships lost and the dead in the
         // woods (A Wiki of Ice and Fire, Chapters 49 and 58 and Cotter Pyke).
         // Their episodes, at the same point of the stage, only order them.
-        // The texts leave Hardhome unnamed: its place record is the show's
-        // alone until the books' side is filed.
+        // #1984: the texts name Hardhome, whose books' side opens at Jon VIII
+        // (chapter 311), before both steps.
         {
           episode: 57,
           chapter: 321,
           source: 'chapter',
           value: {
-            it: 'Comandante del Forte Orientale, salpato con la flotta per salvare i bruti',
-            en: 'Commander of Eastwatch-by-the-Sea, sailing with the fleet to rescue the free folk',
+            it: 'Comandante del Forte Orientale, salpato con la flotta verso Aspra Dimora per salvare i bruti',
+            en: 'Commander of Eastwatch-by-the-Sea, sailing with the fleet to Hardhome to rescue the free folk',
           },
         },
         {
@@ -244,8 +244,8 @@ export const season4: ThronesSaga = {
           chapter: 330,
           source: 'chapter',
           value: {
-            it: 'Comandante del Forte Orientale, bloccato con i bruti oltre la Barriera',
-            en: 'Commander of Eastwatch-by-the-Sea, stranded with the free folk beyond the Wall',
+            it: 'Comandante del Forte Orientale, bloccato ad Aspra Dimora con i bruti',
+            en: 'Commander of Eastwatch-by-the-Sea, stranded at Hardhome with the free folk',
           },
         },
       ],

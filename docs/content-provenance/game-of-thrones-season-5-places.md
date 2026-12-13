@@ -76,7 +76,8 @@ each in the stage:
   mentioned in Cersei II (233) and Cersei V (250), which is not a naming, so the
   record is the show's and Cersei V, which episode 42 adapts, only orders it.
 - Hardhome: the show names it (45, paraphrase) and visits it (48); no chapter
-  page of _A Feast for Crows_ lists it.
+  page of _A Feast for Crows_ lists it. Stage 6 (#1984) opens its books' side at
+  Jon VIII of _A Dance with Dragons_ (311), so the record is now shared.
 - The twelve books-only places: no season 5 Appearances page (Locations or
   Mentions) and no season 5 episode page names any of them; the books name and
   visit each at the chapters above. Sow's Horn is marked on a map in season 4,

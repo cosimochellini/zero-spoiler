@@ -4510,6 +4510,20 @@ export const season1: ThronesSaga = {
             en: 'Leader of the mutiny against Lord Commander Jon Snow',
           },
         },
+        // #1984, the books' alone: in Jon VI of A Dance with Dragons (site
+        // chapter 300) Jon sends him beyond the Wall with Dywen on a ranging
+        // (A Wiki of Ice and Fire, Chapter 28), and in Jon VIII (311) Leathers
+        // is master-at-arms. No season-6 episode lists the chapter, so 54, at
+        // the same point of the stage, only orders it.
+        {
+          episode: 54,
+          chapter: 300,
+          source: 'chapter',
+          value: {
+            it: 'Confratello dei Guardiani della notte, mandato da Jon Snow in ricognizione oltre la Barriera',
+            en: 'Brother of the Night’s Watch, sent ranging beyond the Wall by Jon Snow',
+          },
+        },
       ],
       log: {
         it: 'Addestra le reclute dei Guardiani della notte con disprezzo. Jon è il più abile di loro, e lui lo chiama “Lord Snow” per deriderlo.',
@@ -4517,6 +4531,11 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 3, chapter: 20, value: 'alive' },
+        // #1984, the show's alone: once Jon is back in "Home" (episode 52)
+        // he, Olly and the officers who mutinied with him are led to the ice
+        // cells (Game of Thrones Wiki, "Home"), until the hanging at 53.
+        // Chapter 344 orders it.
+        { episode: 52, chapter: 344, source: 'episode', value: 'imprisoned' },
         { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -9262,6 +9281,9 @@ export const season1: ThronesSaga = {
       },
       status: [
         { episode: 7, chapter: 49, value: 'alive' },
+        // #1984, the show's alone: held in the ice cells from "Home"
+        // (episode 52) until the hanging, as Alliser Thorne is.
+        { episode: 52, chapter: 344, source: 'episode', value: 'imprisoned' },
         { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [
@@ -9275,16 +9297,37 @@ export const season1: ThronesSaga = {
     'bowen-marsh': {
       relationships: season1Relationships['bowen-marsh'],
       chronicle: season1Chronicles['bowen-marsh'],
-      role: {
-        it: 'Capo degli attendenti dei Guardiani della notte',
-        en: 'Head of the stewards of the Night’s Watch',
-      },
+      role: [
+        {
+          episode: 41,
+          chapter: 22,
+          value: {
+            it: 'Capo degli attendenti dei Guardiani della notte',
+            en: 'Head of the stewards of the Night’s Watch',
+          },
+        },
+        // #1984: he stabs Jon in the mutiny in "Mother's Mercy" (episode 50)
+        // and in Jon XIII of A Dance with Dragons (site chapter 341), the
+        // pair of his drawing stage. Who leads it differs (Alliser Thorne in
+        // the show), so the shared text says only that he is among them.
+        {
+          episode: 50,
+          chapter: 341,
+          value: {
+            it: 'Capo degli attendenti dei Guardiani della notte, tra gli ammutinati contro Jon Snow',
+            en: 'Head of the stewards of the Night’s Watch, among the mutineers against Jon Snow',
+          },
+        },
+      ],
       log: {
         it: 'Comanda gli attendenti dei Guardiani della notte a Castello Nero.',
         en: 'He commands the stewards of the Night’s Watch at Castle Black.',
       },
       status: [
         { episode: 41, chapter: 22, value: 'alive' },
+        // #1984, the show's alone: held in the ice cells from "Home"
+        // (episode 52) until the hanging, as Alliser Thorne is.
+        { episode: 52, chapter: 344, source: 'episode', value: 'imprisoned' },
         { episode: 53, chapter: 344, source: 'episode', value: 'deceased' },
       ],
       affiliation: [

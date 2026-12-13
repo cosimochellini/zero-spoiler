@@ -939,7 +939,11 @@
       "https://gameofthrones.fandom.com/wiki/Mutiny_at_Castle_Black",
       "https://gameofthrones.fandom.com/wiki/The_House_of_Black_and_White",
       "https://gameofthrones.fandom.com/wiki/High_Sparrow_(episode)",
-      "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_(episode)"
+      "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_28",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_39",
+      "https://iceandfire.fandom.com/wiki/Alliser_Thorne",
+      "https://gameofthrones.fandom.com/wiki/Home"
     ],
     "unverified": [
       "Episode 3: the wikis give the first appearance, not who says the name aloud; check that the name is spoken or clearly given in “Lord Snow”.",
@@ -949,7 +953,9 @@
       "Stage 5 (#1845), the show's alone: role \"Brother of the Night's Watch\" at 42 (\"The House of Black and White\": the brothers choose Jon Snow Lord Commander over him, ending his acting command filed at 31; Game of Thrones Wiki, episode synopsis). Ordered at 223, the chapter of Jon's own Lord Commander step; the books never make him acting Lord Commander. Not viewed.",
       "Stage 5 (#1845), the show's alone: role \"First Ranger of the Night's Watch\" at 43 (\"High Sparrow\": Jon names him First Ranger), ordered at 279, Jon II of A Dance with Dragons, which the episode adapts; role \"Leader of the mutiny against Lord Commander Jon Snow\" at 50 (\"Mother's Mercy\": he stabs Jon first, \"For the Watch\"), ordered at 341, Jon XIII, which the episode lists for the mutiny. The books never make him First Ranger, and Jon's attackers in Jon XIII are other brothers. Episodes not viewed.",
       "Drawing (#1853): a show-only stage at 50 / 341, before his hanging at 53: the same dummy with a dagger struck into its side, the accent moved to the dagger. In “Mother’s Mercy” (50) he leads the mutineers, who each stab Jon “For the Watch” (Game of Thrones Wiki, Mutiny at Castle Black, revision 729863); the same page says the books’ Alliser is away on Jon’s errand at the mutiny, so Jon XIII (341) only orders the stage, as it orders his role step and Othell’s dagger. Owner check: the dagger’s place in the dummy is a composition. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
-      "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852)."
+      "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852).",
+      "Stage 6 (#1984), books only: role \"Brother of the Night's Watch, sent ranging beyond the Wall by Jon Snow\" at 300, Jon VI of A Dance with Dragons (Jon sends him out with Dywen; A Wiki of Ice and Fire, Chapter 28); Leathers is master-at-arms from Jon VIII (311). No season-6 episode lists the chapter, so 54 orders it.",
+      "Stage 6 (#1984), the show's alone: status imprisoned at 52, \"Home\" (he, Olly and the officers who mutinied with him are led to the ice cells; Game of Thrones Wiki, episode synopsis), before the hanging at 53. Chapter 344 orders it. Episodes not viewed."
     ]
   },
   "yoren": {
@@ -4476,13 +4482,16 @@
       "https://awoiaf.westeros.org/index.php/Othell_Yarwyck",
       "https://gameofthrones.fandom.com/wiki/Othell_Yarwyck",
       "https://gameofthrones.fandom.com/wiki/You_Win_or_You_Die",
-      "https://it.wikipedia.org/wiki/Guardiani_della_notte"
+      "https://it.wikipedia.org/wiki/Guardiani_della_notte",
+      "https://gameofthrones.fandom.com/wiki/Home",
+      "https://gameofthrones.fandom.com/wiki/Oathbreaker"
     ],
     "unverified": [
       "Book gate rests on Jon VI’s Appearing list; the synopsis does not name him there.",
       "Mutiny (#1295): he is the second to stab Jon in 'Mother's Mercy' (episode 50), Fandom; the books leave it open, so the stage is the show's alone, ordered by Jon XIII (site chapter 341, ADWD 69, not checked on AWOIAF).",
       "Death (#1295): hanged in 'Oathbreaker' (episode 53), Fandom; alive in the books, so the stage and status are the show's alone, at chapter 344. Episodes not viewed.",
-      "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852)."
+      "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852).",
+      "Stage 6 (#1984), the show's alone: status imprisoned at 52, \"Home\" (the mutineers are led to the ice cells; Game of Thrones Wiki, episode synopsis), before the hanging at 53 that \"Oathbreaker\" names him in. Chapter 344 orders it. Episodes not viewed."
     ]
   },
   "bowen-marsh": {
@@ -4492,7 +4501,12 @@
       "https://gameofthrones.fandom.com/wiki/Bowen_Marsh",
       "https://gameofthrones.fandom.com/wiki/The_Wars_To_Come",
       "https://gameofthrones.fandom.com/wiki/You_Win_or_You_Die",
-      "https://it.wikipedia.org/wiki/Guardiani_della_notte"
+      "https://it.wikipedia.org/wiki/Guardiani_della_notte",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_53",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_69",
+      "https://iceandfire.fandom.com/wiki/Bowen_Marsh",
+      "https://gameofthrones.fandom.com/wiki/Home",
+      "https://gameofthrones.fandom.com/wiki/Oathbreaker"
     ],
     "unverified": [
       "Show gate rests on the Game of Thrones Wiki’s infobox and biography citation; that the name is spoken aloud in the episode is unverified.",
@@ -4500,7 +4514,9 @@
       "Mutiny (#1295): he stabs Jon in 'Mother's Mercy' (episode 50), Fandom, and in Jon XIII of A Dance with Dragons; site chapter 341 (ADWD 69) is not checked on AWOIAF.",
       "Death (#1295): hanged in 'Oathbreaker' (episode 53), Fandom; alive in the books, so the stage and status are the show's alone, at chapter 344. Episodes not viewed.",
       "Drawing (#1295): the ledger and quill are the steward's work, not an object either medium shows in his hand; a declared B.",
-      "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852)."
+      "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852).",
+      "Stage 6 (#1984), both media: role \"Head of the stewards of the Night's Watch, among the mutineers against Jon Snow\" at 50 / 341, the pair of his drawing stage: he stabs Jon in \"Mother's Mercy\" (Game of Thrones Wiki) and in Jon XIII (A Wiki of Ice and Fire, Chapter 69; the Ice and Fire Wiki, Bowen Marsh). The show has Alliser Thorne lead the mutiny, so the text says only that he is among them.",
+      "Stage 6 (#1984), the show's alone: status imprisoned at 52, \"Home\" (the mutineers are led to the ice cells; Game of Thrones Wiki, episode synopsis), before the hanging at 53 that \"Oathbreaker\" names him in. Chapter 344 orders it. Episodes not viewed."
     ]
   },
   "jaremy-rykker": {
@@ -7481,7 +7497,8 @@
       "https://awoiaf.westeros.org/index.php/Mance_Rayder",
       "https://gameofthrones.fandom.com/wiki/The_Children",
       "https://awoiaf.westeros.org/index.php/A_Storm_of_Swords-Chapter_73",
-      "https://gameofthrones.fandom.com/wiki/The_Wars_To_Come"
+      "https://gameofthrones.fandom.com/wiki/The_Wars_To_Come",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_31"
     ],
     "unverified": [
       "Show gate 21 (\"Valar Dohaeris\"): Jon kneels to Tormund, and Mance, sitting in a corner, introduces himself (the episode's synopsis; the Game of Thrones Wiki's Mance Rayder page).",
@@ -7495,7 +7512,8 @@
       "Chronicles (#1664): the show stories rest on the Game of Thrones Wiki’s season-3 episode synopses; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached chapter synopses and character pages; the chapters’ own text was not read.",
       "Stage 4 (#1752): status captured at 40 / 217 (he surrenders to Stannis in \"The Children\"; surrounded and captured in Jon X). Neither the episodes nor the books were viewed.",
       "Chronicles (#1776): the show stories (40 / 217) rest on the Game of Thrones Wiki’s season-4 episode synopses; the episodes were not viewed; the book stories (40 / 217) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read.",
-      "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852)."
+      "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852).",
+      "Stage 6 (#1984), books only: role \"Former King-Beyond-the-Wall, disguised as the Lord of Bones\" at 303, Melisandre I (she lifts the glamour before Jon; A Wiki of Ice and Fire, Chapter 31), the pair of his status and drawing steps. No season-6 episode lists the chapter, so 55 orders it."
     ]
   },
   "tormund": {
@@ -7518,7 +7536,10 @@
       "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
       "https://gameofthrones.fandom.com/wiki/Hardhome_(episode)",
       "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_(episode)",
-      "https://gameofthrones.fandom.com/wiki/The_Door"
+      "https://gameofthrones.fandom.com/wiki/The_Door",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_39",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_49",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_53"
     ],
     "unverified": [
       "Show gate 23 (\"Walk of Punishment\"): Mance orders Tormund to take twenty men and Jon over the Wall (the episode's synopsis; the Game of Thrones Wiki's Mance Rayder page), reported speech whose line is not quoted. Owner check: episodes 21 and 22 name him only in narration (Jon takes him for Mance in \"Valar Dohaeris\"; he stands beside Orell in \"Dark Wings, Dark Words\"), and none of his season-3 quotes on his page says his name.",
@@ -7533,7 +7554,8 @@
       "Stage 5 (#1845), the show's alone: status alive at 45 (\"Kill the Boy\": Jon unlocks his chains to win the wildlings' alliance), ending the show-only captivity filed at 39; ordered at 325, Jon XI of A Dance with Dragons, which the episode lists for the alliance. Episode not viewed.",
       "Stage 5 (#1845), the show's alone: role \"Wildling chief, freed by Jon Snow to bring the free folk south\" at 45 (\"Kill the Boy\": Jon unlocks his chains and sends him north to bring the wildlings south of the Wall; Game of Thrones Wiki, episode synopsis, revision 740307). Ordered at 325 (Jon XI), like his status step. Not viewed.",
       "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852).",
-      "Stage 6 (#1947), show only: role \"Wildling chief, marching with Jon Snow\" at 55, \"The Door\" (war council; he leaves Castle Black with Jon). Chapter 344 orders it. The books' own alliance step (Jon XI, 325) is the check child's (#1984), as the waiting-pins inventory lists his 45/325 step."
+      "Stage 6 (#1947), show only: role \"Wildling chief, marching with Jon Snow\" at 55, \"The Door\" (war council; he leaves Castle Black with Jon). Chapter 344 orders it. The books' own alliance step (Jon XI, 325) is the check child's (#1984), as the waiting-pins inventory lists his 45/325 step.",
+      "Stage 6 (#1984), books only: role \"Wildling chief, allied with Jon Snow to bring his people south of the Wall\" at 325, Jon XI of A Dance with Dragons (Jon treats with him at Castle Black; his people pass the Wall for hostages and their valuables; A Wiki of Ice and Fire, Chapter 53). No season-6 episode lists the chapter, so 58 orders it, as it does Val's step. Owner check: from the breaking of Mance's host (217) to 324 the books still read his first role, \"Wildling chief in Mance Rayder's host\"; Jon XIII (341) plans to send him to Hardhome in command, a plan not filed."
     ]
   },
   "orell": {
@@ -8445,7 +8467,8 @@
       "Italian: Guardiani della notte#Cotter Pyke (Italian Wikipedia).",
       "Drawing (#1760): his studded brigantine, with the studs as the accent and two dice at its foot. A Wiki of Ice and Fire's Cotter Pyke page cites Samwell V (Chapter 78), his gate, for the studded brigantine and roughspun breeches he wears and for his liking for dice. The cut of the brigantine and the dice are drawn by eye. Books not viewed.",
       "Chronicles (#1776): the book stories (40 / 222) rest on A Wiki of Ice and Fire’s cached synopses of A Storm of Swords and its cached character pages, or the Ice and Fire Wiki’s; the chapters’ own text was not read.",
-      "Stage 6 (#1947), books only, Hardhome by report: role \"Commander of Eastwatch-by-the-Sea, sailing with the fleet to rescue the free folk\" at 321 (Jon X: the raven reports the fleet has left Eastwatch) and \"Commander of Eastwatch-by-the-Sea, stranded with the free folk beyond the Wall\" at 330 (Jon XII: his letter). Their episodes, 57 and 58, are at the same point of the stage and only order them."
+      "Stage 6 (#1947), books only, Hardhome by report: role \"Commander of Eastwatch-by-the-Sea, sailing with the fleet to rescue the free folk\" at 321 (Jon X: the raven reports the fleet has left Eastwatch) and \"Commander of Eastwatch-by-the-Sea, stranded with the free folk beyond the Wall\" at 330 (Jon XII: his letter). Their episodes, 57 and 58, are at the same point of the stage and only order them.",
+      "Stage 6 (#1984): both role steps now name Hardhome (\"…, sailing with the fleet to Hardhome to rescue the free folk\" at 321, \"…, stranded at Hardhome with the free folk\" at 330), whose books' side opens at 311."
     ]
   },
   "three-eyed-crow": {
@@ -9032,7 +9055,8 @@
       "https://it.wikipedia.org/wiki/Personaggi_delle_Cronache_del_ghiaccio_e_del_fuoco",
       "https://gameofthrones.fandom.com/wiki/Mutiny_at_Castle_Black",
       "https://gameofthrones.fandom.com/wiki/Hardhome_(episode)",
-      "https://gameofthrones.fandom.com/wiki/Oathbreaker"
+      "https://gameofthrones.fandom.com/wiki/Oathbreaker",
+      "https://gameofthrones.fandom.com/wiki/Home"
     ],
     "unverified": [
       "Show gate 43 (#1845): \"High Sparrow\", Jon: \"Take Lord Janos outside. Olly, bring me my sword.\" (Game of Thrones Wiki, episode quotes). The episode was not viewed.",
@@ -9043,7 +9067,8 @@
       "Owner check: his hanging in season 6 (episode 53) is past the stage and waits for stage 6; Alliser Thorne, Othell Yarwyck and Bowen Marsh already carry deaths at 53 / 344 from an earlier stage, so a show reader past 50 sees Olly alive beside them until then.",
       "Drawing (#1853): a round shield stood on its rim with a practice sword leaning beside it (art/wall.ts), for the boy Jon drills with sword and shield in the yard in “The Wars To Come” (41), who has little experience with either (Game of Thrones Wiki, Olly, GOT501). Stage at 50 / 341 (the record is the show’s): the same shield and sword with a dagger struck slanting into the shield’s rim, drawn longer than the other mutiny daggers so that it reads at tile size (review round 1), the accent moved to the dagger, for the last stab in the mutiny in “Mother’s Mercy” (Olly, GOT510; Mutiny at Castle Black), as Othell’s and Bowen’s mutiny stages draw it. Owner checks: the shield’s round shape, planks and boss, and whether the yard’s swords are wooden (the practice sword is the one Grenn’s drawing uses), are by eye; the dagger struck into the rim is a composition, not a scene. Neither the episodes nor the books were viewed; no frame or page was checked, and every shape is drawn by eye.",
       "Chronicles (#1869): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses and season-5 character sections; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows (the prologue, Samwell I to V, Cat of the Canals) and its cached Xhondo page; the chapters’ own text was not read. Show stories past site 271 (279 to 344, chapters of A Dance with Dragons) only order the stories (#852).",
-      "Stage 6 (#1947): status deceased at 53, \"Oathbreaker\": Jon hangs him with Alliser Thorne, Othell Yarwyck and Bowen Marsh (Olly page; episode synopsis). Chapter 344 orders it, as it does theirs. This files the death the stage-5 owner check above left to stage 6."
+      "Stage 6 (#1947): status deceased at 53, \"Oathbreaker\": Jon hangs him with Alliser Thorne, Othell Yarwyck and Bowen Marsh (Olly page; episode synopsis). Chapter 344 orders it, as it does theirs. This files the death the stage-5 owner check above left to stage 6.",
+      "Stage 6 (#1984), the show's alone: status imprisoned at 52, \"Home\" (the mutineers are led to the ice cells; Game of Thrones Wiki, episode synopsis), before the hanging at 53 that \"Oathbreaker\" names him in. Chapter 344 orders it. Episodes not viewed."
     ]
   },
   "denys-mallister": {
@@ -9290,13 +9315,22 @@
       "https://gameofthrones.fandom.com/wiki/Hardhome_(episode)/Appearances",
       "https://gameofthrones.fandom.com/wiki/Kill_the_Boy",
       "https://gameofthrones.fandom.com/wiki/Tormund",
-      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Aspra_Dimora"
+      "https://it.wikipedia.org/wiki/Luoghi_delle_Cronache_del_ghiaccio_e_del_fuoco#Aspra_Dimora",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_39",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_44",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_49",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_58",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_69",
+      "https://iceandfire.fandom.com/wiki/Hardhome",
+      "https://gameofthrones.fandom.com/wiki/The_Gift"
     ],
     "unverified": [
       "Show only (#1838): the visit in \"Hardhome\" (48). \"Kill the Boy\" (45) has Tormund tell Jon the free folk are at Hardhome (episode synopsis, a paraphrase; no quote found names it in 45 or 48), so the gate takes the safe later episode; 45 is an owner check. Neither the episodes nor the books were viewed.",
-      "The books never visit it in the stage; Jon XIII of A Dance with Dragons (site 341), which episode 48 adapts, only orders it, and nothing from that book is told.",
+      "The books never visit it in stage 5 (A Feast for Crows does not name it); its books' side opens in stage 6 (#1984, below).",
       "Italian \"Aspra Dimora\": Italian Wikipedia's section; the dub form is unchecked. Drawing: huts behind a log palisade on a beach, drawn by eye from the episode page; grade B.",
-      "Redrawn (#1874, owner decision Q5, option A: the gate stays at 48). The record opens in the episode that overruns the village, so its one drawing is the village as “Hardhome” (48) leaves it: the palisade broken and its gate down, a hut burning, the longboat pulling off the beach; no figure and no dead (Game of Thrones Wiki, Hardhome: the village “invaded and destroyed”). Which stakes break and how the hut burns are drawn by eye. Grade B. The episode was not viewed."
+      "Redrawn (#1874, owner decision Q5, option A: the gate stays at 48). The record opens in the episode that overruns the village, so its one drawing is the village as “Hardhome” (48) leaves it: the palisade broken and its gate down, a hut burning, the longboat pulling off the beach; no figure and no dead (Game of Thrones Wiki, Hardhome: the village “invaded and destroyed”). Which stakes break and how the hut burns are drawn by eye. Grade B. The episode was not viewed.",
+      "Books' side (#1984): gate 311, Jon VIII of A Dance with Dragons, where Jon tells his officers that thousands of wildlings are making for Hardhome (A Wiki of Ice and Fire, Chapter 39: the synopsis and the chapter's place list); the line itself was not read. The prologue (272) lists it only among the places mentioned, not a naming (owner check). The books never set a scene there; Cotter Pyke's fleet reaches it by report (Jon X, 321; Jon XII, 330). The record is shared and unanchored: episode 48 adapts Jon XIII (341), far from 311.",
+      "Text (#1984): the summary and the log now say only what both media tell at their gates (the wildlings gathered there; Jon means to bring them south). The show's landing and the army of the dead (48) leave the log. Owner check: the one drawing is the overrun village as episode 48 leaves it (#1874), which a book reader now meets at 311."
     ]
   },
   "castle-stokeworth": {

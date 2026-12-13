@@ -782,7 +782,27 @@ export const season3: ThronesSaga = {
     // #1638: the Wall and beyond.
     'mance-rayder': {
       relationships: season3Relationships['mance-rayder'],
-      role: { it: 'Re oltre la Barriera', en: 'King-Beyond-the-Wall' },
+      role: [
+        {
+          episode: 21,
+          chapter: 151,
+          value: { it: 'Re oltre la Barriera', en: 'King-Beyond-the-Wall' },
+        },
+        // #1984, the books' alone: in Melisandre I of A Dance with Dragons
+        // (site chapter 303) she lifts the glamour, and the Lord of Bones at
+        // her side is Mance (A Wiki of Ice and Fire, Chapter 31), the pair of
+        // his status step. No season-6 episode lists the chapter, so 55, at
+        // the same point of the stage, only orders it.
+        {
+          episode: 55,
+          chapter: 303,
+          source: 'chapter',
+          value: {
+            it: 'Ex Re oltre la Barriera, sotto le sembianze del Lord delle Ossa',
+            en: 'Former King-Beyond-the-Wall, disguised as the Lord of Bones',
+          },
+        },
+      ],
       log: {
         it: 'Jon Snow viene portato nella sua tenda e all’inizio scambia un altro uomo per il re. Mance sa che Jon ha ucciso Qhorin il Monco, e gli chiede perché vuole lasciare i Guardiani della notte.',
         en: 'Jon Snow is brought into his tent and at first takes another man for the king. Mance knows that Jon killed Qhorin Halfhand, and asks him why he wants to leave the Night’s Watch.',
@@ -857,6 +877,21 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Capo dei bruti, in marcia con Jon Snow',
             en: 'Wildling chief, marching with Jon Snow',
+          },
+        },
+        // #1984, the books' alone: in Jon XI of A Dance with Dragons (site
+        // chapter 325) Jon treats with him at Castle Black, and his people
+        // are let through the Wall for hostages and their valuables (A Wiki
+        // of Ice and Fire, Chapter 53). No season-6 episode lists the
+        // chapter, so 58, at the same point of the stage, only orders it,
+        // as it does Val's step in the same scene.
+        {
+          episode: 58,
+          chapter: 325,
+          source: 'chapter',
+          value: {
+            it: 'Capo dei bruti, alleato di Jon Snow per portare la sua gente a sud della Barriera',
+            en: 'Wildling chief, allied with Jon Snow to bring his people south of the Wall',
           },
         },
       ],

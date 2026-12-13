@@ -32722,6 +32722,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=16400",
       "contentSha256": "cf4d95dfe5a97ec943567acc4e3b1a741d6db45728ff2e91abf4b62c90b94311"
     },
+    "iaf-en-Hardhome-25583.json": {
+      "locale": "en",
+      "title": "Hardhome",
+      "revision": 25583,
+      "revisionDate": "2022-08-27T22:03:19Z",
+      "url": "https://iceandfire.fandom.com/wiki/Hardhome",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=25583",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=25583",
+      "contentSha256": "3500a59adad718b24bc555a2f9e931e5361cdc412033125abaaf7f6db0265b2e"
+    },
     "iaf-en-Harrold_Hardyng-27089.json": {
       "locale": "en",
       "title": "Harrold Hardyng",

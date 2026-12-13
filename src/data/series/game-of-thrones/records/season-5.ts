@@ -901,6 +901,9 @@ export const season5: ThronesSaga = {
       },
       status: [
         { episode: 43, chapter: 279, source: 'episode', value: 'alive' },
+        // #1984: held in the ice cells from "Home" (episode 52) until the
+        // hanging, as Alliser Thorne is. Chapter 344 orders it.
+        { episode: 52, chapter: 344, source: 'episode', value: 'imprisoned' },
         // Stage 6 (#1947): Jon hangs him with Alliser Thorne, Othell
         // Yarwyck and Bowen Marsh in "Oathbreaker" (episode 53) (Game of
         // Thrones Wiki, Olly and "Oathbreaker"). Chapter 344 orders it, as
@@ -2110,24 +2113,29 @@ export const season5: ThronesSaga = {
       },
       visual: { art: 'water-gardens', tint: 'teal' },
     },
-    // Show only. "Hardhome" (episode 48), Jon and Tormund land at the
-    // village. "Kill the Boy" (45) has Tormund tell Jon that most of the
-    // free folk are at Hardhome (Game of Thrones Wiki, episode synopsis: a
+    // Show: "Hardhome" (episode 48), Jon and Tormund land at the village.
+    // "Kill the Boy" (45) has Tormund tell Jon that most of the free folk
+    // are at Hardhome (Game of Thrones Wiki, episode synopsis: a
     // paraphrase, no quoted line names it), so the gate takes the safe
-    // later episode, the visit; 45 is an owner check. The books neither
-    // visit nor name it in the stage (no chapter page of A Feast for Crows
-    // lists it); Jon XIII of A Dance with Dragons (site chapter 341), which
-    // episode 48 adapts, only orders it.
+    // later episode, the visit; 45 is an owner check.
+    // #1984, the books' side: the books never set a scene there, and name
+    // it first in Jon VIII of A Dance with Dragons (site chapter 311), where
+    // Jon tells his officers that thousands of free folk are making for it
+    // (A Wiki of Ice and Fire, Chapter 39, synopsis and Place row). The
+    // prologue (272) lists it only among the places mentioned, which is not
+    // a naming (owner check). Episode 48 adapts Jon XIII (341), far from
+    // 311, so the pair vouches for no chapter table row. The summary and
+    // the log say only what both media tell at their gates.
     {
       id: 'hardhome',
       kind: 'place',
-      source: 'episode',
       revealedAtEpisode: 48,
-      revealedAtChapter: 341,
+      revealedAtChapter: 311,
+      unanchored: true,
       name: { it: 'Aspra Dimora', en: 'Hardhome' },
       summary: {
-        it: 'Un villaggio di pescatori dei bruti sulla costa oltre la Barriera.',
-        en: 'A wildling fishing village on the coast beyond the Wall.',
+        it: 'Un luogo sulla costa oltre la Barriera, dove si raccolgono i bruti.',
+        en: 'A place on the coast beyond the Wall where the wildlings gather.',
       },
       visual: { art: 'hardhome', tint: 'ice' },
     },
@@ -2445,9 +2453,12 @@ export const SEASON_5_PLACES: Record<
       it: 'Capanne dietro una palizzata di tronchi, su una spiaggia di sassi',
       en: 'Huts behind a log palisade on a stony beach',
     },
+    // #1984: shared since the books' side opens at 311, so the log holds
+    // what both media tell there. The show's landing and the army of the
+    // dead (episode 48) are told in Jon's story of that episode.
     log: {
-      it: 'Jon Snow ci arriva per mare con Tormund per portare i bruti a sud della Barriera. Un esercito di morti si abbatte sul villaggio mentre si caricano le barche, e si salva solo chi raggiunge le navi.',
-      en: 'Jon Snow sails here with Tormund to bring the wildlings south of the Wall. An army of the dead falls on the village while the boats are loading, and only those who reach the ships get away.',
+      it: 'Qui si sono radunati migliaia di bruti. Jon Snow vuole portarli a sud della Barriera prima che li raggiungano i morti.',
+      en: 'Thousands of wildlings have gathered here. Jon Snow means to bring them south of the Wall before the dead reach them.',
     },
     filedHere: [],
   },

@@ -196,16 +196,17 @@ const STEPS: (Text & {
   },
   {
     id: 'cotter-pyke',
-    en: 'Commander of Eastwatch-by-the-Sea, sailing with the fleet to rescue the free folk',
-    it: 'Comandante del Forte Orientale, salpato con la flotta per salvare i bruti',
+    // #1984: the text names Hardhome, open in the books from 311.
+    en: 'Commander of Eastwatch-by-the-Sea, sailing with the fleet to Hardhome to rescue the free folk',
+    it: 'Comandante del Forte Orientale, salpato con la flotta verso Aspra Dimora per salvare i bruti',
     episode: 57,
     chapter: 321,
     source: 'chapter',
   },
   {
     id: 'cotter-pyke',
-    en: 'Commander of Eastwatch-by-the-Sea, stranded with the free folk beyond the Wall',
-    it: 'Comandante del Forte Orientale, bloccato con i bruti oltre la Barriera',
+    en: 'Commander of Eastwatch-by-the-Sea, stranded at Hardhome with the free folk',
+    it: 'Comandante del Forte Orientale, bloccato ad Aspra Dimora con i bruti',
     episode: 58,
     chapter: 330,
     source: 'chapter',
@@ -224,10 +225,11 @@ const STATUS_STEPS: {
   source?: Unit
   value: string
 }[] = [
-  // Hanged with the other mutineers in "Oathbreaker".
+  // Hanged with the other mutineers in "Oathbreaker", out of the ice cells
+  // he is held in from "Home" (#1984).
   {
     id: 'olly',
-    before: 'alive',
+    before: 'imprisoned',
     value: 'deceased',
     episode: 53,
     chapter: 344,
