@@ -5,20 +5,22 @@
 import { describe, expect, it } from 'vitest'
 
 import {
-  bookmarkedPageProblem,
-  bookmarkProblem,
   CANARY,
   clientBuilt,
   detectorProblem,
   detectWithRetry,
   judge,
-  pageProblem,
   pagesOf,
   PERMANENT,
   refusedWaivers,
   savedCopy,
   tokenFindings,
 } from './design-gate.rules.mjs'
+import {
+  bookmarkedPageProblem,
+  bookmarkProblem,
+  pageProblem,
+} from './design-gate.served.mjs'
 
 const SAMPLES = {
   saga: { ep: 40, characters: 'hero', places: 'harbour', ships: 'sloop' },
@@ -268,6 +270,45 @@ describe('the state a page is served in', () => {
     expect(
       bookmarkedPageProblem(bookmarked, { status: 500, html: open }),
     ).toContain('answered 500')
+  })
+
+  it('takes a record sent whole in its loader data as open, with no card (#2000)', () => {
+    const site =
+      '<meta property="og:image" content="https://x.test/og/saga/en/saga.png">'
+    const served = (data) => ({
+      status: 200,
+      html: `${site}<script>${data}</script>`,
+    })
+    const fogged = 'under fog at episode 40'
+
+    expect(
+      bookmarkedPageProblem(
+        bookmarked,
+        served('$R[57]={open:!0,record:$R[58]={id:"harbour",kind:"arc"}}'),
+      ),
+    ).toBeNull()
+    expect(
+      bookmarkedPageProblem(bookmarked, served('{kind:"arc",id:"harbour"}')),
+    ).toBeNull()
+    // Covered: the page's own address is there, the record a handle only.
+    expect(
+      bookmarkedPageProblem(
+        bookmarked,
+        served(
+          '$R[53]={i:"#saga#en#places#harbour"},$R[57]={open:!1,covered:{handle:"h-1f3a",kind:"arc"}}',
+        ),
+      ),
+    ).toContain(fogged)
+    // An id that holds this one, at either end, is another record.
+    for (const other of [
+      '{id:"harbour-town",kind:"place"}',
+      '{id:"old-harbour",kind:"place"}',
+      '{uuid:"harbour",kind:"place"}',
+    ]) {
+      expect(bookmarkedPageProblem(bookmarked, served(other)), other).toContain(
+        fogged,
+      )
+    }
   })
 
   it('asks an index page only to be served', () => {

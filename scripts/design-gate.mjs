@@ -63,14 +63,12 @@ import { setTimeout as sleep } from 'node:timers/promises'
 import { fileURLToPath } from 'node:url'
 
 import {
-  bookmarkedPageProblem,
-  bookmarkProblem,
   detectWithRetry,
   judge,
-  pageProblem,
   pagesOf,
   refusedWaivers,
 } from './design-gate.rules.mjs'
+import * as pageState from './design-gate.served.mjs'
 import { scanTokens, TOKEN_VIEWPORT } from './design-gate.tokens.mjs'
 
 const EXIT_CLEAN = 0
@@ -275,7 +273,7 @@ async function serve() {
  */
 async function pageAnswer(url) {
   const answer = await ask(url)
-  return { problem: pageProblem(answer), html: answer.html }
+  return { problem: pageState.pageProblem(answer), html: answer.html }
 }
 
 /**
@@ -288,13 +286,14 @@ async function pageAnswer(url) {
  */
 async function bookmarkedAnswer(origin, page) {
   const redirect = await ask(`${origin}${page.path}?ep=${page.ep}`)
-  const problem = bookmarkProblem(page, redirect)
-  if (problem !== null) {
-    return { problem, html: '' }
+  const refused = pageState.bookmarkProblem(page, redirect)
+  if (refused !== null) {
+    return { problem: refused, html: '' }
   }
   const [cookie] = redirect.setCookie.split(';', 1)
   const answer = await ask(origin + redirect.location, cookie)
-  return { problem: bookmarkedPageProblem(page, answer), html: answer.html }
+  const problem = pageState.bookmarkedPageProblem(page, answer)
+  return { problem, html: answer.html }
 }
 
 /**
