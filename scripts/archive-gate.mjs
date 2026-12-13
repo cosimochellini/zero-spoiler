@@ -68,7 +68,7 @@ import { byNumber, byValue } from 'sort-es'
 import { serverCopies } from './archive-gate.copy.mjs'
 import { descriptionCanaries, powerCanaries } from './archive-gate.power.mjs'
 import { importArchive } from './archive-loader.mjs'
-import { checkServer } from './archive-server-gate.mjs'
+import { checkServer, CLIENT_BUILD } from './archive-server-gate.mjs'
 
 const EXIT_FOUND = 1
 const EXIT_UNUSABLE = 2
@@ -223,7 +223,7 @@ export function judge(chunks, canaries) {
 function report(verdict) {
   for (const hit of verdict.found) {
     console.error(
-      `archive-gate: ${hit.file} reached the browser — found in dist/client/assets/${hit.chunk}\n  “${hit.phrase.slice(0, QUOTE_LENGTH)}…”`,
+      `archive-gate: ${hit.file} reached the browser — found in ${CLIENT_BUILD}/assets/${hit.chunk}\n  “${hit.phrase.slice(0, QUOTE_LENGTH)}…”`,
     )
   }
 }
@@ -364,7 +364,7 @@ export async function officialCanaries(series) {
  */
 function readBuild(repositoryRoot) {
   try {
-    return clientChunks(path.join(repositoryRoot, 'dist', 'client'))
+    return clientChunks(path.join(repositoryRoot, CLIENT_BUILD))
   } catch {
     return []
   }

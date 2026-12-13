@@ -1,4 +1,4 @@
-# The site runs on Cloudflare (wrangler.jsonc). Netlify keeps the old
+# The site runs on Cloudflare (cloudflare.config.ts). Netlify keeps the old
 # one-piece-zero-spoiler.netlify.app address only to send every request to the
 # new domain, so old links and search results still land on the right page.
 # Nothing is built: the forced rule shadows every published file, and Netlify

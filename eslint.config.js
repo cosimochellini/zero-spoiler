@@ -43,6 +43,7 @@ const SCRIPTS = ['scripts/**/*.mjs']
 const CONFIGS = [
   'eslint.config.js',
   'vite.config.ts',
+  'cloudflare.config.ts',
   'vitest.config.ts',
   'doctor.config.ts',
   'commitlint.config.mjs',
@@ -319,12 +320,11 @@ const config = defineConfig(
   // Global ignores. `globalIgnores` is the only form that ignores rather than
   // scopes, which is why it is not folded into any block that carries `files`.
   globalIgnores([
-    'dist/**',
+    '.cloudflare/**',
     'coverage/**',
     '.tanstack/**',
     '.output/**',
     '.nitro/**',
-    '.wrangler/**',
     '.gate/**',
     'src/routeTree.gen.ts',
     // Vendored agent skills (as in .prettierignore). impeccable installs a

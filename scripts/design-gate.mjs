@@ -458,8 +458,8 @@ async function main() {
   // A stale report must never survive a failed run.
   rmSync(reportPath, { force: true })
   const config = readConfig()
-  if (!existsSync(path.join(repositoryRoot, 'dist', 'client'))) {
-    fail('dist/ is missing: run `npm run build` first')
+  if (!existsSync(path.join(repositoryRoot, '.cloudflare', 'output'))) {
+    fail('.cloudflare/output is missing: run `npm run build` first')
   }
 
   const started = Date.now()

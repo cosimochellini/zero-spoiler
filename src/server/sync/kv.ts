@@ -32,7 +32,7 @@ function kvSyncStore(namespace: KVNamespace): SyncStore {
   }
 }
 
-/** The store bound as `SYNC` in `wrangler.jsonc`, or `null` without one. */
+/** The store bound as `SYNC` in `cloudflare.config.ts`, or `null` without one. */
 export function syncStoreFromEnv(env: unknown): null | SyncStore {
   const namespace: unknown =
     typeof env === 'object' && env !== null ? Reflect.get(env, 'SYNC') : null

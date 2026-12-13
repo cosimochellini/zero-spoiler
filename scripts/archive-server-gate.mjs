@@ -49,8 +49,20 @@ const NO_MAP = 'no source map'
 const MAPS_REQUIRED =
   'the server build must emit source maps (environments.ssr.build.sourcemap in vite.config.ts)'
 
+/**
+ * Where `npm run build` writes the Worker. The Cloudflare Vite plugin (2.0+)
+ * fixes the path: it is the Build Output `cf deploy --prebuilt` uploads (#2036).
+ */
+const BUILD_OUTPUT = '.cloudflare/output/v1/workers/default'
+
+/** The built client, served as static assets without running the Worker. */
+export const CLIENT_BUILD = `${BUILD_OUTPUT}/assets`
+
+/** The built Worker: its entry, its chunks and their source maps. */
+export const SERVER_BUILD = `${BUILD_OUTPUT}/bundle`
+
 /** The emitted SSR dependency graph, not a guess from source imports. */
-export const SERVER_MANIFEST = 'dist/server/.vite/manifest.json'
+export const SERVER_MANIFEST = `${SERVER_BUILD}/.vite/manifest.json`
 
 /**
  * Every statically loaded dependency of runtime entry points.
@@ -321,7 +333,7 @@ export function mappedSources(repositoryRoot, file, text) {
   }
   const mapPath = path.resolve(
     repositoryRoot,
-    'dist/server',
+    SERVER_BUILD,
     path.dirname(file),
     url,
   )
@@ -353,7 +365,7 @@ function readServerBuild(repositoryRoot) {
     const chunks = Object.fromEntries(
       [...files].map((file) => [
         file,
-        readFileSync(path.join(repositoryRoot, 'dist/server', file), 'utf8'),
+        readFileSync(path.join(repositoryRoot, SERVER_BUILD, file), 'utf8'),
       ]),
     )
     const sources = Object.fromEntries(
