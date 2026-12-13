@@ -50,10 +50,10 @@ without the lock; CI runs its steps on their own and never takes it. Regenerate
 counts with `docs:counts` and chronicle evidence with `docs:chronicle` when
 their inputs change. CI measures the client JavaScript the entry loads: the
 build's entry and what it imports statically, from
-`dist/client/.vite/manifest.json`. A chunk reached only through a dynamic
-`import()` does not count. Growth over 2,048 bytes needs a standalone
-`client-budget: <reason>` in the PR body; leak checks remain blocking and scan
-every chunk.
+`.cloudflare/output/v1/workers/default/assets/.vite/manifest.json`. A chunk
+reached only through a dynamic `import()` does not count. Growth over 2,048
+bytes needs a standalone `client-budget: <reason>` in the PR body; leak checks
+remain blocking and scan every chunk.
 
 `gate:design` serves the build and scans its pages with impeccable's detector at
 390 and 1440 px wide. It needs Chrome, Chromium or Edge; set

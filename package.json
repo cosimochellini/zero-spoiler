@@ -19,7 +19,7 @@
     "check:auto": "node scripts/check-auto.mjs",
     "check:content": "npm run typecheck && npm run lint && npm run format:check && npm run gate:docs && vitest run src/data src/server/archive src/test scripts/archive-gate scripts/chronicle-verification scripts/og-images /-records.test id.relationships.test src/components/seriesEmblems src/components/LegalPage src/lib/search/fold",
     "check:unlocked": "node scripts/dependencies-fresh.mjs && npm run typecheck && npm run lint && npm run format:check && npm run gate:docs && npm run test && npm run build && npm run gate:design && npm run gate:react-doctor && npm run gate:fallow && npm run gate:archive",
-    "deploy": "npm run build && wrangler deploy",
+    "deploy": "cf deploy",
     "dev": "vite dev",
     "docs:chronicle": "node scripts/chronicle-verification.mjs",
     "docs:counts": "node scripts/archive-counts.mjs",
@@ -61,7 +61,7 @@
     "uqr": "0.1.3"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.2",
+    "@cloudflare/vite-plugin": "2.0.3",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
@@ -80,6 +80,7 @@
     "@vitejs/plugin-react": "6.3.1",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/eslint-plugin": "1.6.28",
+    "cf": "1.1.0",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-import-resolver-typescript": "4.4.6",
@@ -114,8 +115,7 @@
     "typescript": "6.0.3",
     "typescript-eslint": "8.75.0",
     "vite": "8.4.2",
-    "vitest": "5.1.2",
-    "wrangler": "4.173.1"
+    "vitest": "5.1.2"
   },
   "packageManager": "npm@12.2.3",
   "engines": {

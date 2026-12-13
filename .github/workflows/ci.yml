@@ -253,7 +253,10 @@ jobs:
           cd "$RUNNER_TEMP/client-budget-base"
           npm ci
           npm run build
-          cp -r dist/client "$RUNNER_TEMP/client-base"
+          # A base from before #2036 built into dist/client; drop the fallback
+          # once no open PR is based on one.
+          cp -r .cloudflare/output/v1/workers/default/assets "$RUNNER_TEMP/client-base" \
+            || cp -r dist/client "$RUNNER_TEMP/client-base"
 
       - name: Client growth budget
         if: github.event_name == 'pull_request'
@@ -261,7 +264,8 @@ jobs:
           # PR prose is data, never interpolated into the shell script.
           PR_BODY: ${{ github.event.pull_request.body }}
         run:
-          node scripts/client-budget.mjs "$RUNNER_TEMP/client-base" dist/client
+          node scripts/client-budget.mjs "$RUNNER_TEMP/client-base"
+          .cloudflare/output/v1/workers/default/assets
 
       - name: Upload gate reports
         if: always()

@@ -37,7 +37,12 @@ import {
 } from './archive-gate.mjs'
 import { descriptionCanaries, powerCanaries } from './archive-gate.power.mjs'
 import { importArchive } from './archive-loader.mjs'
-import { judgeServer, mappedSources } from './archive-server-gate.mjs'
+import {
+  judgeServer,
+  mappedSources,
+  SERVER_BUILD,
+  SERVER_MANIFEST,
+} from './archive-server-gate.mjs'
 
 const repositoryRoot = path.resolve(import.meta.dirname, '..')
 
@@ -768,7 +773,7 @@ describe('emitted server archive boundaries', () => {
     expect(judgeServer(null, archives, chunks)).toStrictEqual({
       ok: false,
       problems: [],
-      unreadable: ['dist/server/.vite/manifest.json'],
+      unreadable: [SERVER_MANIFEST],
     })
   })
 
@@ -949,16 +954,17 @@ describe('emitted server archive boundaries', () => {
 
   it('reads a chunk source map, named or beside it, relative to the repository', () => {
     const root = mkdtempSync(path.join(tmpdir(), 'archive-gate-'))
-    const assets = path.join(root, 'dist/server/assets')
+    const assets = path.join(root, SERVER_BUILD, 'assets')
+    const up = path.relative(assets, root)
     mkdirSync(path.join(assets, 'maps'), { recursive: true })
     writeFileSync(
       path.join(assets, 'maps/named.js.map'),
-      JSON.stringify({ sourceRoot: '../', sources: ['../../../src/a.ts'] }),
+      JSON.stringify({ sourceRoot: '../', sources: [`${up}/src/a.ts`] }),
     )
     writeFileSync(path.join(assets, 'corrupt.js.map'), '{"version": 3,')
     writeFileSync(
       path.join(assets, 'beside.js.map'),
-      JSON.stringify({ sources: ['../../../src/b.ts?tss-serverfn-split'] }),
+      JSON.stringify({ sources: [`${up}/src/b.ts?tss-serverfn-split`] }),
     )
 
     try {

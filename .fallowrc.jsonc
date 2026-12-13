@@ -13,6 +13,7 @@
     "src/start.ts",
     "src/server.ts",
     "doctor.config.ts",
+    "cloudflare.config.ts",
     "commitlint.config.mjs",
   ],
   // These are developer commands, not production runtime roots: their browser
@@ -30,12 +31,13 @@
   // like any other unused export.
   "includeEntryExports": true,
   // Exports a tool loads by name, so nothing imports them: react-doctor's
-  // config, the router and Start instance TanStack Start looks up, and the
-  // Worker entry wrangler.jsonc names, and the Vitest reporter the pre-push
-  // job passes to `--reporter`.
+  // and cf's configs, the router and Start instance TanStack Start looks up,
+  // the Worker entry cloudflare.config.ts names, and the Vitest reporter the
+  // pre-push job passes to `--reporter`.
   "ignoreExports": [
     { "file": "scripts/pre-push-test.mjs", "exports": ["default"] },
     { "file": "doctor.config.ts", "exports": ["default"] },
+    { "file": "cloudflare.config.ts", "exports": ["default"] },
     { "file": "src/router.tsx", "exports": ["getRouter"] },
     { "file": "src/start.ts", "exports": ["startInstance"] },
     { "file": "src/server.ts", "exports": ["default"] },
@@ -47,7 +49,7 @@
     "src/routeTree.gen.ts",
     ".output/**",
     ".nitro/**",
-    ".wrangler/**",
+    ".cloudflare/**",
     ".tanstack/**",
     ".gate/**",
   ],
@@ -56,8 +58,7 @@
   "ignoreBinaries": ["rsvg-convert"],
   "typeAware": {
     "enabled": true,
-    // tsconfig.fallow.json says why it leaves vite.config.ts out.
-    "projects": ["tsconfig.fallow.json"],
+    "projects": ["tsconfig.json"],
     // An app has no `exports` or `main` for type coupling to start from (3.57+):
     // its public surface is what the runtime loads, the roots `entry` names.
     "apiEntryPoints": [
@@ -195,6 +196,7 @@
         "vitest.config.ts",
         "eslint.config.js",
         "doctor.config.ts",
+        "cloudflare.config.ts",
         "commitlint.config.mjs",
         "scripts/**",
       ],
