@@ -3,7 +3,7 @@ import * as stylex from '@stylexjs/stylex'
 import { color, type NEUTRAL } from '~/styles/tokens.stylex'
 
 /** A theme sets every colour token, so nothing of the site's own leaks in. */
-type Palette = Record<keyof typeof NEUTRAL, string>
+export type Palette = Record<keyof typeof NEUTRAL, string>
 
 /**
  * One Piece, "Sea Chart". Every colour is OKLCH. The neutrals are all tinted

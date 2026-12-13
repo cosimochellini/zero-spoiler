@@ -918,8 +918,9 @@ sent. Only `game-of-thrones/archive.ts` imports the geometry
   `gate:archive` walks the static imports of every runtime chunk of the server
   build except Start's server-function chunks (`?tss-serverfn-split`) and fails
   if one reaches such a chunk, `src/server/archive/`, `serve.server.ts`,
-  `copy.server.ts` or `sources.server.ts`. It reads a chunk's modules from its
-  `//#region` lines and its source map's `sources`, because Rolldown gives some
+  `copy.server.ts` or `sources.server.ts`. It reads a chunk's modules from the
+  line Rolldown writes before each (`//#region <id>` before Rolldown 1.4,
+  `// <id>` since) and its source map's `sources`, because Rolldown gives some
   modules no region of their own. So every reached chunk but Start's virtual
   ones needs a readable map (`environments.ssr.build.sourcemap` in
   `vite.config.ts`); a missing or unreadable one leaves the gate unusable.

@@ -75,15 +75,13 @@ if (
 }
 
 /**
- * jsdom has no `matchMedia`. A window that matches no query stands in, wide
- * and with no preference, so the sea chart is drawn across; a test that
- * needs a narrow window spies on it. Skipped under the plain Node
- * environment, as above.
+ * A window that matches no query, wide and with no preference, so the sea
+ * chart is drawn across; a test that needs a narrow window spies on it.
+ * jsdom's own `matchMedia` (31.1+) answers for a 1024 × 768 screen and its
+ * `matches` cannot be overridden, so this replaces it. Skipped under the
+ * plain Node environment, as above.
  */
-if (
-  typeof document !== 'undefined'
-  && typeof globalThis.matchMedia !== 'function'
-) {
+if (typeof document !== 'undefined') {
   Object.defineProperty(globalThis, 'matchMedia', {
     value: (media: string): MediaQueryList =>
       Object.assign(new EventTarget(), {

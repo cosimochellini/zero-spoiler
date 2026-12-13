@@ -1193,11 +1193,9 @@ function sprockets(from: number, to: number): string[] {
   const ticks: string[] = []
 
   for (let along = from + 0.025; along < to - 0.01; along += 0.06) {
-    for (const way of [1, -1]) {
-      ticks.push(
-        `M${point(...film(along, way * SNIP.half))} L${point(...film(along, way * (SNIP.half - 2.5)))}`,
-      )
-    }
+    const tick = (way: number): string =>
+      `M${point(...film(along, way * SNIP.half))} L${point(...film(along, way * (SNIP.half - 2.5)))}`
+    ticks.push(tick(1), tick(-1))
   }
 
   return ticks

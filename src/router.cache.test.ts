@@ -9,7 +9,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 
 import type { Bookmark } from '~/lib/progress/episode'
 import { type BookmarkSeries, ONE_PIECE_BOOKMARK } from '~/lib/progress/series'
-import { Route as LandingRoute } from '~/routes/$series/$locale/index'
+import { Route as LandingRoute } from '~/routes/$series/$locale/'
 
 import { getRouter } from './router'
 

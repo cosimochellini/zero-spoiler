@@ -106,9 +106,11 @@ describe('a record lifted by hand', () => {
   })
 
   it('lifts a ship and nothing else as a ship, cut at the reader’s bookmark', () => {
-    for (const other of ['syrup-village', 'nami']) {
-      expect(peekShip(handleOf(other), 'en', null), other).toBeUndefined()
-    }
+    expect(
+      peekShip(handleOf('syrup-village'), 'en', null),
+      'syrup-village',
+    ).toBeUndefined()
+    expect(peekShip(handleOf('nami'), 'en', null), 'nami').toBeUndefined()
 
     const merry = peekShip(handleOf('going-merry'), 'en', null)
     const sunny = peekShip(handleOf('thousand-sunny'), 'en', {

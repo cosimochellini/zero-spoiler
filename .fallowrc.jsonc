@@ -51,9 +51,22 @@
     ".tanstack/**",
     ".gate/**",
   ],
+  // System tools the scripts run when present, never npm packages: librsvg's
+  // converter (scripts/art-sheet.mjs, scripts/make-icons.mjs).
+  "ignoreBinaries": ["rsvg-convert"],
   "typeAware": {
     "enabled": true,
-    "projects": ["tsconfig.json"],
+    // tsconfig.fallow.json says why it leaves vite.config.ts out.
+    "projects": ["tsconfig.fallow.json"],
+    // An app has no `exports` or `main` for type coupling to start from (3.57+):
+    // its public surface is what the runtime loads, the roots `entry` names.
+    "apiEntryPoints": [
+      "src/routes/**/*.ts",
+      "src/routes/**/*.tsx",
+      "src/router.tsx",
+      "src/start.ts",
+      "src/server.ts",
+    ],
     "require": "complete",
   },
   "rules": {
@@ -259,7 +272,9 @@
         "permissive-cors",
         "postmessage-wildcard-origin",
         "prototype-pollution",
+        "react-router-open-redirect",
         "redos-regex",
+        "remix-open-redirect",
         "resource-amplification",
         "route-send-file",
         "secret-pii-log",

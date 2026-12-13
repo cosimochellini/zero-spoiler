@@ -44,12 +44,12 @@ describe('Hunter x Hunter relationship coverage', () => {
   it.each([...Object.keys(coverage.omitted), ...Object.keys(coverage.pending)])(
     'shows no relationships for %s',
     (id) => {
-      for (const bookmark of [
-        ep(archive.series.episodeCeiling),
-        ch(archive.series.chapterCeiling),
-      ]) {
-        expect(projected(id, bookmark, 'en')).toStrictEqual([])
-      }
+      expect(
+        projected(id, ep(archive.series.episodeCeiling), 'en'),
+      ).toStrictEqual([])
+      expect(
+        projected(id, ch(archive.series.chapterCeiling), 'en'),
+      ).toStrictEqual([])
     },
   )
 })

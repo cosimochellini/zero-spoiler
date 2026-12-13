@@ -108,12 +108,16 @@ function thronesRegionWords(): string[] {
 }
 
 /** The region words whose page opens with no bookmark, as `loadRegion` draws it. */
-function regionsOpenToVisitor(locale: 'en' | 'it'): string[] {
+function regionsOpenToVisitor(locale: 'en' | 'it'): Set<string> {
   const { archive } = loadedSeries('game-of-thrones')
-  return thronesRegionWords().filter(
-    (id) =>
-      regionPage(id, readerAt('list', archive, { bookmark: null, id, locale }))
-      !== null,
+  return new Set(
+    thronesRegionWords().filter(
+      (id) =>
+        regionPage(
+          id,
+          readerAt('list', archive, { bookmark: null, id, locale }),
+        ) !== null,
+    ),
   )
 }
 
@@ -173,11 +177,12 @@ describe('the sitemap', () => {
           `${SITE_ORIGIN}/hunter-x-hunter/${locale}${path}`,
         )
       }
-      for (const path of ['fruits', 'filler']) {
-        expect(locations()).not.toContain(
-          `${SITE_ORIGIN}/hunter-x-hunter/${locale}/${path}`,
-        )
-      }
+      expect(locations()).not.toContain(
+        `${SITE_ORIGIN}/hunter-x-hunter/${locale}/fruits`,
+      )
+      expect(locations()).not.toContain(
+        `${SITE_ORIGIN}/hunter-x-hunter/${locale}/filler`,
+      )
     }
   })
 
@@ -354,18 +359,18 @@ describe('the sitemap', () => {
   })
 
   it('lists a region exactly when its page opens with no bookmark', () => {
-    for (const locale of ['en', 'it'] as const) {
-      expect(new Set(listedRegions('game-of-thrones', locale))).toStrictEqual(
-        new Set(regionsOpenToVisitor(locale)),
-      )
-    }
+    expect(new Set(listedRegions('game-of-thrones', 'en'))).toStrictEqual(
+      regionsOpenToVisitor('en'),
+    )
+    expect(new Set(listedRegions('game-of-thrones', 'it'))).toStrictEqual(
+      regionsOpenToVisitor('it'),
+    )
   })
 
   it('lists no region page for a series whose map draws its own regions, or has none', () => {
     for (const series of ['one-piece', 'hunter-x-hunter']) {
-      for (const locale of ['en', 'it']) {
-        expect(listedRegions(series, locale)).toStrictEqual([])
-      }
+      expect(listedRegions(series, 'en')).toStrictEqual([])
+      expect(listedRegions(series, 'it')).toStrictEqual([])
     }
   })
 

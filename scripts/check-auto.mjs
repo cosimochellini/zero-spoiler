@@ -82,7 +82,6 @@ function lockFile() {
     ['rev-parse', '--path-format=absolute', '--git-common-dir'],
     { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] },
   )
-  // fallow-ignore-next-line security-sink -- Git's own answer for this checkout and a literal file name.
   return path.join(common.trim(), 'check.lock')
 }
 

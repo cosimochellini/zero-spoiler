@@ -354,9 +354,8 @@ describe('the Hunter Exam’s first two phases', () => {
 
       expect(sent).not.toMatch(/Gittarackur|Illumi|Mamen|Beans|Zoldyck|Morow/iu)
 
-      for (const id of ['illumi-zoldyck', 'mamen-beans']) {
-        expect(archive.getEntity(id)).toBeUndefined()
-      }
+      expect(archive.getEntity('illumi-zoldyck')).toBeUndefined()
+      expect(archive.getEntity('mamen-beans')).toBeUndefined()
     },
   )
 })

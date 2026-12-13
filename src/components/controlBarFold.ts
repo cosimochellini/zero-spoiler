@@ -108,7 +108,8 @@ function watchPin(
 ): WatchPinResult {
   let pinned = false
   const decide = (top: number): void => {
-    if (top < line() + 1 === pinned) {
+    const under = top < line() + 1
+    if (under === pinned) {
       return
     }
 

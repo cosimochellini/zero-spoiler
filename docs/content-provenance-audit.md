@@ -62,7 +62,7 @@ notice decisions; this report assigns no new license.
 
 ## Reproduction and limits of the method
 
-From the repository root with the project's Node 24.21+ on `PATH`, Python 3 and
+From the repository root with the project's Node 26.15+ on `PATH`, Python 3 and
 `curl`:
 
 ```sh
