@@ -44,14 +44,14 @@ Gates as episode / site chapter. Each record is the books' alone: its episode
 only orders it. Each shows the placeholder bust (`PERSON`) until #1948 draws it,
 and is `pending` → #1964 in the relationship registry.
 
-| Record                     | Books gate and naming                                                                               | Lower points (owner check)                                   |
-| -------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| `wun-weg-wun-dar-wun`      | 56 / 311, Jon VIII: Jon to Othell, "His name is Wun Weg Wun Dar Wun, Leathers tells me."            | 307, Jon VII: seen in the grove, no quoted naming read       |
-| `leathers`                 | 56 / 311, Jon VIII: Bowen Marsh, "this savage Leathers as our master-at-arms?"                      | 307, Jon VII: named in narration as he swears his vows       |
-| `alys-karstark`            | 57 / 321, Jon X: Melisandre, "Alys, do you swear to share your fire with Sigorn"                    | 316, Jon IX: arrives, no quoted naming read                  |
-| `sigorn`                   | 57 / 321, Jon X: Melisandre, "Sigorn, will you share your fire with Alys"                           | 289, Jon IV and 293, Jon V: seen and speaking, no quote read |
-| `patrek-of-kings-mountain` | 57 / 321, Jon X: Axell Florent, "Ser Patrek feels he would have made a better match for Lady Alys." | 316, Jon IX: arrives with Selyse, no quoted naming read      |
-| `gerrick-kingsblood`       | 57 / 341, Jon XIII: Axell Florent, "Gerrick of House Redbeard, King of the Wildlings."              | 330, Jon XII: crosses the Wall, no quoted naming read        |
+| Record                     | Books gate and naming                                                                    | Lower points (owner check)                                   |
+| -------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| `wun-weg-wun-dar-wun`      | 56 / 311, Jon VIII: Jon to Othell, "His name is Wun Weg Wun Dar Wun, Leathers tells me." | 307, Jon VII: seen in the grove, no quoted naming read       |
+| `leathers`                 | 56 / 311, Jon VIII: Bowen Marsh, "this savage Leathers as our master-at-arms?"           | 307, Jon VII: named in narration as he swears his vows       |
+| `alys-karstark`            | 57 / 321, Jon X: Melisandre, "Alys, do you swear to share your fire with Sigorn"         | 316, Jon IX: arrives, no quoted naming read                  |
+| `sigorn`                   | 57 / 321, Jon X: Melisandre, "Sigorn, will you share your fire with Alys"                | 289, Jon IV and 293, Jon V: seen and speaking, no quote read |
+| `patrek-of-kings-mountain` | 57 / 321, Jon X: Axell Florent, "Ser Patrek feels he would have made a better match"     | 316, Jon IX: arrives with Selyse, no quoted naming read      |
+| `gerrick-kingsblood`       | 57 / 341, Jon XIII: Axell Florent, "Gerrick of House Redbeard, King of the Wildlings."   | 330, Jon XII: crosses the Wall, no quoted naming read        |
 
 - **Wun Weg Wun Dar Wun**: giant brought to Castle Black by Jon Snow, Wildlings,
   alive. The show shows him from "Hardhome" (48) to "Battle of the Bastards"

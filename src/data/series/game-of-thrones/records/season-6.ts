@@ -329,11 +329,11 @@ export const season6: ThronesSaga = {
       },
       visual: { art: 'wun-weg-wun-dar-wun', tint: 'ice' },
     },
-    // Books: Jon VIII (site chapter 311), Bowen Marsh to Jon: "Is it true
-    // that you mean to replace Emmett with this savage Leathers as our
-    // master-at-arms?" (A Wiki of Ice and Fire, Leathers, quotes, citing
-    // Chapter 39). He is first seen in Jon VII (307), named there in
-    // narration on the pages read (owner check). The show has no Leathers.
+    // Books: Jon VIII (site chapter 311), where Bowen Marsh asks Jon about
+    // "this savage Leathers as our master-at-arms" (A Wiki of Ice and Fire,
+    // Leathers, quotes, citing Chapter 39). He is first seen in Jon VII
+    // (307), named there in narration on the pages read (owner check). The
+    // show has no Leathers.
     // Italian: the name is kept; the Mondadori form is not checked.
     {
       id: 'leathers',
@@ -387,9 +387,9 @@ export const season6: ThronesSaga = {
       visual: { art: 'sigorn', tint: 'ice' },
     },
     // Books: Jon X (site chapter 321), Axell Florent to Jon: "Ser Patrek
-    // feels he would have made a better match for Lady Alys." (A Wiki of Ice
-    // and Fire, Patrek of King's Mountain, quotes, citing Chapter 49). He
-    // arrives with Queen Selyse in Jon IX (316), where no quote read says
+    // feels he would have made a better match" (A Wiki of Ice and Fire,
+    // Patrek of King's Mountain, quotes, citing Chapter 49). He arrives with
+    // Queen Selyse in Jon IX (316), where no quote read says
     // his name (owner check). The show has no Patrek. Italian: "Patrek della
     // Montagna del Re", as Italian Wikipedia's Jon Snow page writes it; the
     // Mondadori form is not checked.
