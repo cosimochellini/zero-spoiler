@@ -1,0 +1,121 @@
+# Game of Thrones, season 6 characters: Braavos
+
+Research for #1953, the Braavos group of the sixth stage (#1937, #1940): HBO
+season 6 (episodes 51–60) and _A Dance with Dragons_, prologue to epilogue (site
+chapters 272–344). The group is Arya in both media: in the show the waif, Jaqen,
+the temple and Lady Crane's company of players; in the books Arya's two _Dance_
+chapters and the people of her Braavos there.
+
+- **Gates.** A character opens at the first explicit naming signal in each
+  medium: the name said aloud or in a caption (owner, 2026-11-21;
+  `filing-records` §2, owner, 2026-11-26, #1145). Narration, the credits and a
+  synopsis that reports a naming never count. Each gate cites its naming scene
+  (#1425). A name only a transcript gives stays pending.
+- **Chapters.** Site chapter = 272 + the book's chapter N (A Wiki of Ice and
+  Fire's `A_Dance_with_Dragons-Chapter_N`). Arya's chapters are The Blind Girl
+  (Chapter 45, site 317) and The Ugly Little Girl (Chapter 64, site 336).
+- **Episodes.** Arya's Braavos scenes are in "The Red Woman" (51), "Home" (52),
+  "Oathbreaker" (53), "The Door" (55), "Blood of My Blood" (56), "The Broken
+  Man" (57) and "No One" (58); she is at the Twins in "The Winds of Winter"
+  (60). The synopses of "Book of the Stranger" (54) and "Battle of the Bastards"
+  (59) have no Arya scene.
+- **Order.** Episodes 51–53 list The Blind Girl in their "In the books"; "The
+  Dance of Dragons" (49) lists The Ugly Little Girl, so a book-only step at 336
+  takes 49, as the season header's rule says. The Braavos scenes of 55–58 list
+  no _Dance_ chapter (55 lists only a sample chapter of the sixth book), so a
+  show-only record or step there is ordered at 344. Arya's step at 60 is ordered
+  at 344 with Lord Walder Frey's death, which an earlier stage filed there.
+- **Not viewed.** Neither the episodes nor the books were viewed. Book facts
+  come from A Wiki of Ice and Fire's cached pages (Chapters 45 and 64, Kindly
+  man, Waif) and the Ice and Fire Wiki (Arya Stark, Waif); show facts from the
+  Game of Thrones Wiki's season-6 episode pages and its pages for Lady Crane,
+  Izembaro, Bianca, Clarenzo, Camello, Bobono, the Waif, Jaqen H'ghar, Arya
+  Stark, The Bloody Hand and Sheelba Square. Every open point is under
+  `unverified` in `game-of-thrones.json`.
+
+Counts: 1 filed (the show's alone), 1 earlier record stepped, 8 pending or owner
+checks, the rest omitted.
+
+## Filed
+
+Gates as episode / site chapter. The record shows the placeholder bust
+(`PERSON`) until #1954 draws it, and is `pending` → #1967 in the relationship
+registry.
+
+| Record                   | Show gate and naming                                                                                                    | Books                                |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+| `lady-crane` (show only) | 55 / 344, "The Door": Jaqen names Arya's target, an actress "who calls herself Lady Crane" (Sheelba Square page, quote) | none; no published chapter shows her |
+
+- **Lady Crane**: actress in a company of players in Braavos, no house, alive at
+  55; `deceased` at 58 ("No One": the waif kills her in her rooms). Her log
+  holds "The Door": she plays Queen Cersei in a play about the court of King's
+  Landing, Jaqen gives Arya the task of killing her, and she alone of the
+  company drinks rum. The books' counterpart, Lady Stork, appears only in a
+  sample chapter of the sixth book. Italian: "Lady Crane", Italian Wikipedia's
+  cast list of the series; the dub is not checked.
+
+## Earlier records stepped
+
+Arya Stark (`season-1.ts`), role, as episode / site chapter:
+
+- "Training in the temple in Braavos, her sight given back" at 53 / 317, both
+  media: in "Oathbreaker" Jaqen gives her water from the temple's well and she
+  sees again; at the end of The Blind Girl she sees a candle flame.
+- "Acolyte of the temple in Braavos" at 49 / 336, the books' alone: after her
+  first killing, the poisoned coin for the old man, the kindly man gives her an
+  acolyte's robe (The Ugly Little Girl).
+- The show's alone, ordered at 344: "Sent by the temple in Braavos to kill an
+  actress" at 55; "Gone from the temple in Braavos after sparing the actress" at
+  56 (she knocks the poisoned rum away, retrieves Needle and hides); "Arya Stark
+  once more, bound for home" at 58 (she kills the waif and tells Jaqen who she
+  is); "Back in Westeros, avenging her family" at 60 (the Twins).
+
+The struck-blind step (50 / 260) holds through her blind begging in "The Red
+Woman" and "Home" and in The Blind Girl until the sight step.
+
+Checked, not stepped:
+
+- Jaqen H'ghar (`season-1.ts`): the show keeps him serving the temple through
+  season 6, so "Serving a temple in Braavos" (42) holds. No _Dance_ synopsis
+  read shows him, so the books have no step.
+- Waif (`season-5.ts`, books only): she keeps Arya blind with poisoned milk and
+  trains her in The Blind Girl, and helps with the poison and the face in The
+  Ugly Little Girl; no field changes.
+- Brusco (`season-5.ts`): Arya returns to his household as Cat in The Ugly
+  Little Girl; no field changes.
+- Walder Frey's death at 60 / 344 is the Riverlands' pin, filed before (waiting
+  inventory, #1990).
+- Arya's waiting pins (her story and cards at 49 / 336, her drawing stage at 56
+  / 344), Brusco's, Jaqen's and Meryn Trant's are #1987's
+  (`game-of-thrones-stage-6-waiting.md`, Braavos); not touched here.
+
+## Pending or owner check
+
+- **Izembaro, Bianca, Clarenzo, Camello and Bobono** (show 55–58). Every page
+  read has them only in synopses, credits or quotes that do not say their names:
+  "Blood of My Blood" reports that Arya warns Lady Crane about Bianca, and that
+  Lady Crane argues with Izembaro, but neither line is quoted. Pending. In the
+  books Izembaro is only mentioned (The Ugly Little Girl, the troupe Arya is
+  sent to), and Bobono appears only in the sixth book's sample chapter.
+- **The waif, show side** (51–58). The Game of Thrones Wiki's "No One" notes say
+  no one calls her the waif in dialogue; the record stays the books' alone, and
+  her show death at 58 is not filed.
+- **The kindly man** (books, 317 and 336). Still only Arya's word for him in
+  narration; not filed, as in stage 5.
+- **Brea and Talea** (books, 336, Brusco's daughters). Named in narration only
+  on the pages read; owner check, as in stage 5.
+- **Arya, Faceless Men affiliation** (books, 336). The acolyte step is a role;
+  no affiliation step is filed. Owner check.
+
+## Omitted
+
+- **Descriptors:** plague face, the handsome man, the squinter, the fat fellow,
+  the lordling (the meeting of the Faceless Men, The Ugly Little Girl); the old
+  man who sells insurance, her first target, and his guards; the two Westerosi
+  traders Arya pays for passage in "The Broken Man"; the old woman and the young
+  man whose faces the waif wears.
+- **Only mentioned or bit parts:** Pynto and the Sealord (The Blind Girl); Red
+  Roggo, Tagganaro, Casso, the Sailor's Wife and Izembaro (The Ugly Little
+  Girl), as in stage 5.
+- **Other groups:** Walder Frey and his sons at the Twins (the Riverlands,
+  #1959); Meryn Trant and Mace Tyrell in Braavos (waiting pins, #1987).

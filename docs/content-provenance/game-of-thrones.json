@@ -258,7 +258,15 @@
       "https://iceandfire.fandom.com/wiki/Eddard_I_-_A_Game_of_Thrones",
       "https://iceandfire.fandom.com/wiki/Arya_I_-_A_Game_of_Thrones",
       "https://gameofthrones.fandom.com/wiki/Unbowed,_Unbent,_Unbroken",
-      "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_(episode)"
+      "https://gameofthrones.fandom.com/wiki/The_Dance_of_Dragons_(episode)",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_45",
+      "https://awoiaf.westeros.org/index.php/A_Dance_with_Dragons-Chapter_64",
+      "https://awoiaf.westeros.org/index.php/Kindly_man",
+      "https://awoiaf.westeros.org/index.php/Waif",
+      "https://gameofthrones.fandom.com/wiki/Oathbreaker",
+      "https://gameofthrones.fandom.com/wiki/The_Door",
+      "https://gameofthrones.fandom.com/wiki/No_One",
+      "https://gameofthrones.fandom.com/wiki/The_Winds_of_Winter"
     ],
     "unverified": [
       "Chapter gate 5 (Eddard I): AWOIAF lists her as appearing; that she is named in Eddard I is not stated by the synopsis. If not, the gate is 6 (Jon I, named as Tommen's partner at the feast).",
@@ -276,7 +284,9 @@
       "Stage 5 (#1844): \"Taken in by a temple in Braavos\" at 42 / 232 (Jaqen lets her in, \"The House of Black and White\"; the old priest asks if she is hungry, Arya I); \"Sent out of the temple under another name\" at 48 / 248 (selling shellfish as Lanna and reporting back to the temple, \"Hardhome\"; sent to the fishmonger Brusco and choosing the name Cat, Arya II); \"Struck blind in the temple in Braavos\" at 50 / 260 (\"Mother's Mercy\"; Cat of the Canals, the morning after the waif's milk). Episodes not viewed; chapters' text not read.",
       "First-appearance text (#1831): the show half rests on the Game of Thrones Wiki’s episode synopses and character pages, the book half on the Ice and Fire Wiki’s chapter and character pages and A Wiki of Ice and Fire’s cached chapters 1, 2, 4, 5 and 62; the episodes were not viewed and the chapters’ own text was not read.",
       "Stage 5 drawing (#1852): her costume as a shellfish seller. The handcart heaped with shellfish from “Hardhome” (episode 48), where as Lanna she sells oysters, clams and cockles on the canals (Game of Thrones Wiki, the episode); the wiki’s “Hardhome” page does not name the cart, but “The Dance of Dragons” (49) has her “once again pushing her cart” (Game of Thrones Wiki, the episode), so the cart is drawn from her first scene as Lanna at 48 (owner check: 48 rests on that “once again”), filed with source episode at 48 / 260. The books’ Arya is sent out as Cat in Arya II (Chapter 22, 248), but her selling from a cart is first told in Cat of the Canals (Chapter 34, 260; the episode page’s “In the books”), the chapter that also ends with her back in the temple and blind, so no book bookmark sees the cart; chapter 260 orders the stage. The hidden Needle under the stones comes back at 50 / 260, the costume gone (“Mother’s Mercy”; Cat of the Canals), as the one const NEEDLE_UNDER_STONES. Her blindness at 50 / 260 is a state of the body and is not drawn. Owner checks: whether the cart is a costume stage at all (it follows her Harrenhal cupbearer’s flagon, #1472) and whether the books’ costume should be the show’s alone in the engine; the cart’s shape (two handles, a leg, one spoked wheel), the shellfish and the accent on the handles are drawn by eye. Neither the episodes nor the books were viewed; no frame was checked.",
-      "Chronicles (#1868): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses (42, 43, 46, 48, 49 and 50) and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows chapters 6, 22 and 34 (Arya I, Arya II and Cat of the Canals); the chapters’ own text was not read. Show stories at 336 (The Ugly Little Girl of A Dance with Dragons) only order the stories (#852)."
+      "Chronicles (#1868): the show stories rest on the Game of Thrones Wiki’s season-5 episode synopses (42, 43, 46, 48, 49 and 50) and “In the books” lists; the episodes were not viewed; the book stories rest on A Wiki of Ice and Fire’s cached synopses of A Feast for Crows chapters 6, 22 and 34 (Arya I, Arya II and Cat of the Canals); the chapters’ own text was not read. Show stories at 336 (The Ugly Little Girl of A Dance with Dragons) only order the stories (#852).",
+      "Stage 6 role steps (#1953). Shared at 53 / 317: her sight given back, \"Oathbreaker\" (Jaqen gives her water from the temple's well) and The Blind Girl (Chapter 45: she sees a candle flame at the end of the chapter; the Kindly man and Waif pages tell it the same way). Books only at 336, ordered at 49: acolyte, The Ugly Little Girl (Chapter 64, after the poisoned coin for the old man; \"The Dance of Dragons\" lists the chapter). Show only, ordered at 344 because the episode pages list no A Dance with Dragons chapter for these scenes: sent to kill the actress (55, \"The Door\"), gone from the temple after sparing her (56, \"Blood of My Blood\"), herself again and bound for home (58, \"No One\"), back in Westeros at the Twins (60, \"The Winds of Winter\"; ordered at 344 with Lord Walder Frey's death, filed there before, though the episode lists The Prince of Winterfell, Chapter 37, for a northern lord's pies). Neither the episodes nor the books were viewed; book facts come from A Wiki of Ice and Fire's cached chapter and character pages, show facts from the Game of Thrones Wiki's episode pages.",
+      "Owner check (#1953): no Faceless Men affiliation is filed for her, though the books make her an acolyte at 336."
     ]
   },
   "bran-stark": {
@@ -9778,6 +9788,23 @@
       "Books only: the show has no Gerrick. \"The Broken Man\" (57), which lists Jon XIII, orders the record.",
       "Italian: the name is kept; \"Raymun Barbarossa\" in the summary is not checked against the Mondadori edition.",
       "Drawing: the placeholder bust (PERSON) until #1948 draws him."
+    ]
+  },
+  "lady-crane": {
+    "sources": [
+      "https://gameofthrones.fandom.com/wiki/Lady_Crane",
+      "https://gameofthrones.fandom.com/wiki/Sheelba_Square",
+      "https://gameofthrones.fandom.com/wiki/The_Door",
+      "https://gameofthrones.fandom.com/wiki/Blood_of_My_Blood",
+      "https://gameofthrones.fandom.com/wiki/No_One",
+      "https://it.wikipedia.org/wiki/Il_Trono_di_Spade_(serie_televisiva)"
+    ],
+    "unverified": [
+      "Show gate 55 (#1953): \"The Door\", Jaqen names Arya's target, an actress \"who calls herself Lady Crane\" (Game of Thrones Wiki, Sheelba Square, quote). The episode was not viewed.",
+      "Show only: the books' counterpart is Lady Stork, whom no published chapter of the five books shows; the episode pages list no A Dance with Dragons chapter for the Braavos scenes of \"The Door\", so chapter 344 orders the record and its steps.",
+      "Status deceased at 58 / 344: \"No One\", the waif kills her in her rooms (Game of Thrones Wiki, Lady Crane and \"No One\").",
+      "Italian: \"Lady Crane\" is the form of Italian Wikipedia's cast list of the series; the dub was not checked.",
+      "Drawing: the placeholder bust (PERSON) until #1954 draws her."
     ]
   }
 }
