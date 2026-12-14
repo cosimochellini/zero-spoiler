@@ -13,7 +13,7 @@ import { gatedOf, SIBLING_COUNT } from './fruits.server'
 import type { HeadKeys } from './head.server'
 import { fruitOf } from './project.server'
 import type { Reader } from './reader.server'
-import { recordPage } from './recordPage.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 import { sagaOf } from './sagaLabels.server'
 
 /**
@@ -41,22 +41,31 @@ export interface FruitPage {
  * RPC boundary is only an error.
  */
 export function fruitPage(id: string, r: Reader): FruitPage | undefined {
+  const page = fruitRecord(id, r)
+  return page === undefined ? undefined : recordPage(page, r)
+}
+
+/**
+ * A fruit's page as its loader describes it, which its lift draws too
+ * (`./peek.server`), or `undefined` for an id that is no fruit.
+ */
+export function fruitRecord(
+  id: string,
+  r: Reader,
+): RecordPageOptions<'fruit', FruitView, object> | undefined {
   const entity = r.archive.getFruit(id)
   const form = entity === undefined ? undefined : r.archive.fruitFormOf(entity)
   if (entity === undefined || form === undefined) {
     return undefined
   }
 
-  return recordPage(
-    {
-      kind: 'fruit',
-      entity,
-      head: FRUIT_HEAD,
-      slot: (seen) => fruitOf(seen, form, r),
-      open: () => ({ ...storyOf(entity, r), ...debutOf(entity, r) }),
-    },
-    r,
-  )
+  return {
+    kind: 'fruit',
+    entity,
+    head: FRUIT_HEAD,
+    slot: (seen) => fruitOf(seen, form, r),
+    open: () => ({ ...storyOf(entity, r), ...debutOf(entity, r) }),
+  }
 }
 
 /** What a page tells of an open fruit beyond its name. */

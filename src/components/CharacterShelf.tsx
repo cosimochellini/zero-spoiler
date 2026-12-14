@@ -59,6 +59,8 @@ export function CharacterShelf({
         arc={section.arc}
         count={section.total}
         headingId={headingId}
+        // The page's `liftCharacter` lifts the arc too: it takes any record,
+        // so it must stay unfiltered (#2060).
         peek={peek}
       />
       {folded ? null : (

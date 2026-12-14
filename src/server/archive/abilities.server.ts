@@ -13,7 +13,7 @@ import { openUsersOf } from './fruits.server'
 import type { HeadKeys } from './head.server'
 import { abilityOf, deferredOf } from './project.server'
 import type { Reader } from './reader.server'
-import { recordPage } from './recordPage.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /**
  * What the abilities page and an ability's own page are allowed to know:
@@ -45,7 +45,7 @@ const ABILITY_HEAD: HeadKeys = {
 }
 
 /** An open ability, with the users the reader has reached. */
-export function openAbilityOf(entity: Entity, r: Reader): AbilityView {
+function openAbilityOf(entity: Entity, r: Reader): AbilityView {
   return abilityOf(entity, openUsersOf(r.archive.usersOf(entity.id), r), r)
 }
 
@@ -99,19 +99,28 @@ export interface AbilityPage {
  * an ability: the route turns that into its 404, as a fruit's does.
  */
 export function abilityPage(id: string, r: Reader): AbilityPage | undefined {
+  const page = abilityRecord(id, r)
+  return page === undefined ? undefined : recordPage(page, r)
+}
+
+/**
+ * An ability's page as its loader describes it, which its lift draws too
+ * (`./peek.server`), or `undefined` for an id that is no ability.
+ */
+export function abilityRecord(
+  id: string,
+  r: Reader,
+): RecordPageOptions<'ability', AbilityView, object> | undefined {
   const entity = r.archive.getAbility(id)
   if (entity === undefined) {
     return undefined
   }
 
-  return recordPage(
-    {
-      kind: 'ability',
-      entity,
-      head: ABILITY_HEAD,
-      slot: (seen) => openAbilityOf(seen, r),
-      open: () => debutOf(entity, r),
-    },
-    r,
-  )
+  return {
+    kind: 'ability',
+    entity,
+    head: ABILITY_HEAD,
+    slot: (seen) => openAbilityOf(seen, r),
+    open: () => debutOf(entity, r),
+  }
 }

@@ -8,7 +8,12 @@ import type {
   ShipDetail,
   VisitView,
 } from '~/lib/view/places'
-import type { DocumentHead, RecordView } from '~/lib/view/records'
+import type {
+  DocumentHead,
+  PortView,
+  RecordView,
+  ShipView,
+} from '~/lib/view/records'
 
 import { debutOf } from './debut.server'
 import type { HeadKeys } from './head.server'
@@ -22,7 +27,7 @@ import {
 import { printedRegion, regionNamesOf } from './printed.server'
 import { recordOf } from './project.server'
 import type { Reader } from './reader.server'
-import { recordPage } from './recordPage.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /** A stop's sea on the stretch of chart, or `null` for one with no dossier. */
 function seaOf(place: Entity, r: Reader): null | string {
@@ -75,62 +80,85 @@ export function placePage(
   id: string,
   r: Reader,
 ): PlacePage | ShipPage | undefined {
-  const ship = r.archive.getShip(id)
+  const ship = shipRecord(id, r)
   if (ship !== undefined) {
-    return shipPage(ship, r)
+    const { head, detail } = recordPage(ship, r)
+    return { head, ship: detail }
   }
 
+  const page = placeRecord(id, r)
+  return page === undefined ? undefined : recordPage(page, r)
+}
+
+/**
+ * A place's page as its loader describes it, which its lift draws too
+ * (`./peek.server`), or `undefined` for an id that is no place: a ship has
+ * her own (`shipRecord`).
+ */
+export function placeRecord(
+  id: string,
+  r: Reader,
+):
+  | RecordPageOptions<'place', PortView, Pick<PlaceDetail, 'index' | 'total'>>
+  | undefined {
   const entity = r.archive.getPlace(id)
   if (entity === undefined) {
     return undefined
   }
 
-  const order = r.order(r.archive.places)
-  const index = order.findIndex((place) => place.id === id)
+  // Sorted once, and only when the page is drawn: a lift draws neither.
+  let order: Entity[] | undefined
+  const ordered = (): Entity[] => (order ??= r.order(r.archive.places))
 
-  return recordPage(
-    {
-      kind: 'place',
-      entity,
-      head: PLACE_HEAD,
-      slot: portOf,
-      shown: { index, total: order.length },
-      // A series without the world map has none to draw.
-      open: () => ({
-        chart:
-          r.archive.series.features.worldMap ? chartOf(entity, order, r) : null,
-        drawings: drawingsOf(entity, r),
-        visits: visitsOf(entity, r),
-        natives: nativesFor(entity, r),
-        ...debutOf(entity, r),
-      }),
-    },
-    r,
-  )
+  return {
+    kind: 'place',
+    entity,
+    head: PLACE_HEAD,
+    slot: portOf,
+    shown: () => ({
+      index: ordered().findIndex((place) => place.id === id),
+      total: ordered().length,
+    }),
+    // A series without the world map has none to draw.
+    open: () => ({
+      chart:
+        r.archive.series.features.worldMap ?
+          chartOf(entity, ordered(), r)
+        : null,
+      drawings: drawingsOf(entity, r),
+      visits: visitsOf(entity, r),
+      natives: nativesFor(entity, r),
+      ...debutOf(entity, r),
+    }),
+  }
 }
 
 /**
- * A ship's page: her entry, her fate and the places she reaches as far as
- * the reader has come (`shipOf`), and her drawings. Under fog, her slot's
- * handle and thresholds, and no drawing: the covered page a character or a
- * place has (orchestrator ruling for #676). Nothing on the site links to a
- * ship the reader has not reached, so only a reader who already has her
- * name, typed in the address, lands on it; the page adds the kind and the
- * episode, as a covered character's does.
+ * A ship's page as its loader describes it, which her lift draws too, or
+ * `undefined` for an id that is no ship. Her page holds her entry, her fate
+ * and the places she reaches as far as the reader has come (`shipOf`), and
+ * her drawings. Under fog, her slot's handle and thresholds, and no drawing:
+ * the covered page a character or a place has (orchestrator ruling for
+ * #676). Nothing on the site links to a ship the reader has not reached, so
+ * only a reader who already has her name, typed in the address, lands on it;
+ * the page adds the kind and the episode, as a covered character's does.
  */
-function shipPage(entity: Entity, r: Reader): ShipPage {
-  const { head, detail } = recordPage(
-    {
-      kind: 'ship',
-      entity,
-      head: SHIP_HEAD,
-      slot: shipOf,
-      open: () => ({ drawings: drawingsOf(entity, r), ...debutOf(entity, r) }),
-    },
-    r,
-  )
+export function shipRecord(
+  id: string,
+  r: Reader,
+): RecordPageOptions<'ship', ShipView, object> | undefined {
+  const entity = r.archive.getShip(id)
+  if (entity === undefined) {
+    return undefined
+  }
 
-  return { head, ship: detail }
+  return {
+    kind: 'ship',
+    entity,
+    head: SHIP_HEAD,
+    slot: shipOf,
+    open: () => ({ drawings: drawingsOf(entity, r), ...debutOf(entity, r) }),
+  }
 }
 
 /**
