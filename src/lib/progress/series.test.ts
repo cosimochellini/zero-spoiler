@@ -111,6 +111,10 @@ describe('the series a link parameter sets the bookmark of', () => {
     '/hunter-x-hunter/en/abilities',
     '/hunter-x-hunter/en/abilities/any-ability',
     '/hunter-x-hunter/it/ranks',
+    // Its arc pages, open since #2001: Kakin's too, which only a chapter
+    // reader has.
+    '/hunter-x-hunter/en/arcs',
+    '/hunter-x-hunter/it/arcs/kakin-arc',
   ])('is Hunter x Hunter on %s, a page it declares', (path) => {
     expect(linkedSeries(path, filed)).toBe(HUNTER_X_HUNTER_SERIES)
   })
@@ -131,8 +135,6 @@ describe('the series a link parameter sets the bookmark of', () => {
     '/one-piece/fr',
     '/one-piece/en/places/regions/east-blue/extra',
     '/hunter-x-hunter/en/places/regions/yorbia',
-    // Hunter x Hunter opens its arc pages in #2001.
-    '/hunter-x-hunter/it/arcs/kakin-arc',
   ])('is none on %s', (path) => {
     expect(linkedSeries(path, filed)).toBeNull()
   })
