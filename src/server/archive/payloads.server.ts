@@ -130,7 +130,7 @@ export const ENDPOINTS = {
     input: 'listed',
     reads: 'page',
     plain: true,
-    keys: (archive) => archive.entities.map(({ id }) => id),
+    keys: arcs.drawnIds,
     page: ({ ids }, r) => drawingsFor(ids, r),
   }),
   loadFruits: archivePage({

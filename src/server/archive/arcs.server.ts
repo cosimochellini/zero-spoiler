@@ -18,7 +18,12 @@ import { debutsIn, firstIn, inSpan } from './debut.server'
 import { entityForHandle, handleOf } from './handle.server'
 import type { HeadKeys } from './head.server'
 import { characterOf, deferredOf, recordOf } from './project.server'
-import { demoPoint, reachedByDemo, type Reader } from './reader.server'
+import {
+  bookmarkPosition,
+  demoPoint,
+  reachedByDemo,
+  type Reader,
+} from './reader.server'
 import { recordPage } from './recordPage.server'
 
 /**
@@ -90,7 +95,7 @@ export function arcIndex(r: Reader): ArcIndexView | undefined {
     arcs.map(({ arc }) => arc),
     (arc) => pagedOf(arc, r),
   )
-  const current = r.bookmark === null ? undefined : open.at(-1)?.arc.id
+  const current = currentOf(open.at(-1), r)
 
   return {
     covered,
@@ -98,6 +103,21 @@ export function arcIndex(r: Reader): ArcIndexView | undefined {
     filed: total,
     sagas: sagasOf(open, r),
   }
+}
+
+/**
+ * The arc the bookmark stands in: the last open one, unless the bookmark is
+ * past its end. A Game of Thrones reader in seasons 7 or 8, which have no
+ * page, stands in none; an arc open to the end of the story holds anyone
+ * past its start.
+ */
+function currentOf(last: PagedArc | undefined, r: Reader): string | undefined {
+  const here = bookmarkPosition(r)
+  if (here === null || last === undefined) {
+    return undefined
+  }
+  const span = last.stretch[r.unit]
+  return span === undefined || inSpan(span, here) ? last.arc.id : undefined
 }
 
 /**
@@ -338,13 +358,18 @@ function inlineFirst<T extends RecordView>(open: T[], inline: number): T[] {
 }
 
 /**
- * Every handle an arc page can be asked to lift, for the sweep: the
- * records', then the seasons' pages', numbered after them (#2002).
+ * Every id a page can leave a drawing behind for, for the sweep: the
+ * records', then the seasons' pages' (#2002).
  */
-export function arcHandles(archive: SeriesArchive): string[] {
-  return [...archive.entities, ...(archive.seasonPages ?? [])].map(({ id }) =>
-    handleOf(id, archive),
+export function drawnIds(archive: SeriesArchive): string[] {
+  return [...archive.entities, ...(archive.seasonPages ?? [])].map(
+    ({ id }) => id,
   )
+}
+
+/** Every handle an arc page can be asked to lift, for the sweep. */
+export function arcHandles(archive: SeriesArchive): string[] {
+  return drawnIds(archive).map((id) => handleOf(id, archive))
 }
 
 /**
