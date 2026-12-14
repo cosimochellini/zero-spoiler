@@ -45,7 +45,7 @@ const ABILITY_HEAD: HeadKeys = {
 }
 
 /** An open ability, with the users the reader has reached. */
-export function openAbilityOf(entity: Entity, r: Reader): AbilityView {
+function openAbilityOf(entity: Entity, r: Reader): AbilityView {
   return abilityOf(entity, openUsersOf(r.archive.usersOf(entity.id), r), r)
 }
 

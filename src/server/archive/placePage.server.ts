@@ -98,7 +98,9 @@ export function placePage(
 export function placeRecord(
   id: string,
   r: Reader,
-): RecordPageOptions<'place', PortView, PlaceShown> | undefined {
+):
+  | RecordPageOptions<'place', PortView, Pick<PlaceDetail, 'index' | 'total'>>
+  | undefined {
   const entity = r.archive.getPlace(id)
   if (entity === undefined) {
     return undefined
@@ -124,9 +126,6 @@ export function placeRecord(
     }),
   }
 }
-
-/** What a place's page shows under fog too: where it stands in the index. */
-type PlaceShown = Pick<PlaceDetail, 'index' | 'total'>
 
 /**
  * A ship's page as its loader describes it, which her lift draws too, or
