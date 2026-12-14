@@ -6,15 +6,21 @@ import { ArcIndex } from '~/components/ArcIndex'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import { seriesPageHead } from '~/routes/$locale/-head'
-import { requirePage } from '~/routes/$series/$locale/-found'
+import { orNotFound, requirePage } from '~/routes/$series/$locale/-found'
 import { loadArcs } from '~/server/api'
 
 export const Route = createFileRoute('/$series/$locale/arcs/')({
   beforeLoad: ({ context }) => {
     requirePage(context.series, 'arcs')
   },
+  // `null` for a reader with no arc at all: a book reader of Game of
+  // Thrones, whose seasons are the show's (#2002).
   loader: async ({ context }) =>
-    loadArcs({ data: { series: context.series.slug, locale: context.locale } }),
+    orNotFound(
+      await loadArcs({
+        data: { series: context.series.slug, locale: context.locale },
+      }),
+    ),
   head: (match) => seriesPageHead('arcs', match),
   component: ArcsPage,
 })

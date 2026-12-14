@@ -20,9 +20,11 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'arcs.title': 'Stagioni',
   'arcs.pageTitle': 'Stagioni | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Le stagioni del Trono di Spade in ordine, ognuna nascosta fino all’episodio in cui comincia.',
-  'arcs.count': '{count} stagioni',
-  'arcs.countOne': '1 stagione',
+    'Le stagioni del Trono di Spade in ordine, con i personaggi e i luoghi che compaiono per la prima volta in ognuna. Ogni stagione è nascosta fino all’episodio in cui comincia.',
+  'arcs.count':
+    '{count} stagioni della serie, in ordine. Ognuna si apre all’episodio in cui comincia.',
+  'arcs.countOne':
+    '1 stagione della serie. Si apre all’episodio in cui comincia.',
   'arc.foggedName': 'Una stagione nella nebbia',
   'arc.foggedTitle': 'Una stagione nella nebbia | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':

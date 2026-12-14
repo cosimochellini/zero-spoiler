@@ -1,9 +1,15 @@
 import { describe, expect, it } from 'vitest'
 
+import { ONE_PIECE_SERIES } from '~/lib/progress/series'
 import type { Source } from '~/lib/progress/spoiler'
 import { LOADED_SERIES } from '~/test/series'
 
-import { type ArcSource, arcTableOf } from './arcs'
+import {
+  type ArcSource,
+  type ArcStretch,
+  type ArcTable,
+  arcTableOf,
+} from './arcs'
 import { archiveIn } from './source'
 import type { Entity } from './types'
 
@@ -45,7 +51,36 @@ function sourceOf(records: Entity[], headings: Entity[] = []): ArcSource {
     sagas: [
       { dossiers: {}, entries: records, name: { en: 'Saga', it: 'Saga' } },
     ],
+    series: ONE_PIECE_SERIES,
   }
+}
+
+/** Whether a stretch holds a point. */
+const holds = (span: ArcStretch | undefined, point: number): boolean =>
+  span !== undefined
+  && span.first <= point
+  && (span.last === undefined || point <= span.last)
+
+/** Text in alphabetical order. */
+const byText = (a: string, b: string): number => a.localeCompare(b)
+
+/** The arc record at a point that has a page, if any; a season is not one. */
+function arcPagedAt(
+  table: ArcTable,
+  unit: Source,
+  point: number,
+): null | string {
+  const found = table.at(unit, point)
+  const paged = found === undefined ? undefined : table.byId.get(found.id)
+  return paged === undefined || paged.season === true ? null : paged.arc.id
+}
+
+/** The season whose page holds an episode, if any. */
+function seasonAt(table: ArcTable, point: number): null | string {
+  const season = table.arcs.find(
+    (paged) => paged.season === true && holds(paged.stretch.episode, point),
+  )
+  return season?.arc.id ?? null
 }
 
 /** The ids of a unit's route. */
@@ -121,19 +156,12 @@ describe.each(LOADED_SERIES)('$slug’s arc table', ({ archive }) => {
           archive.series.episodeCeiling
         : archive.series.chapterCeiling
       const wrong: number[] = []
+      // A season's page runs over the show's table, not up to the next
+      // heading (#2002): its own test is below.
+      const arcs = table.arcs.filter(({ season }) => season !== true)
       for (let point = 1; point <= ceiling; point += 1) {
-        const holder = table.arcs.find(({ stretch }) => {
-          const span = stretch[unit]
-          return (
-            span !== undefined
-            && span.first <= point
-            && (span.last === undefined || point <= span.last)
-          )
-        })
-        const found = table.at(unit, point)
-        const paged =
-          found !== undefined && table.byId.has(found.id) ? found.id : null
-        if ((holder?.arc.id ?? null) !== paged) {
+        const holder = arcs.find(({ stretch }) => holds(stretch[unit], point))
+        if ((holder?.arc.id ?? null) !== arcPagedAt(table, unit, point)) {
           wrong.push(point)
         }
       }
@@ -141,6 +169,24 @@ describe.each(LOADED_SERIES)('$slug’s arc table', ({ archive }) => {
       expect(wrong).toStrictEqual([])
     },
   )
+
+  it('gives, at every record a show reader has, the season whose page holds it', () => {
+    const copy = archiveIn(archive, 'episode')
+    const table = arcTableOf(copy)
+    const wrong = copy.entities.filter(({ revealedAtEpisode: point }) => {
+      const season = seasonAt(table, point)
+      return season !== null && season !== table.at('episode', point)?.id
+    })
+
+    // Season 5's heading opens at its own first record, episode 42, so the
+    // three records of episode 41 that earlier modules file are under
+    // season 4 there and under season 5 on its page (#2065).
+    expect(idsIn(wrong).toSorted(byText)).toStrictEqual(
+      archive.series.slug === 'game-of-thrones' ?
+        ['bowen-marsh', 'rhaegal', 'viserion']
+      : [],
+    )
+  })
 
   it('orders the arcs both units tell the same way in both', () => {
     const { route } = arcTableOf(archiveIn(archive, null))

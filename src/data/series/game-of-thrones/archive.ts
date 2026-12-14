@@ -213,6 +213,24 @@ const { core } = sagaArchive({
   series: SERIES,
 })
 
+/**
+ * Each season's page (#2002): its heading, opening at the season's first
+ * episode in the show's table rather than at its first record, so season 5
+ * opens at episode 41. The chapter, the stage's first in the books, only
+ * gates it for a reader with no bookmark.
+ */
+const seasonPages = core.arcs.map((heading) => {
+  const season = SERIES.seasons.find(
+    ({ first, last }) =>
+      first <= heading.revealedAtEpisode
+      && heading.revealedAtEpisode <= (last ?? Infinity),
+  )
+  if (season === undefined) {
+    throw new Error(`${heading.id} starts in no season of the show`)
+  }
+  return { ...heading, revealedAtEpisode: season.first }
+})
+
 /** One dynamically loaded archive; its public description contains no records. */
 export const GAME_OF_THRONES_ARCHIVE: SeriesArchive = {
   series: SERIES,
@@ -232,6 +250,7 @@ export const GAME_OF_THRONES_ARCHIVE: SeriesArchive = {
   regionShapesFor: thronesRegionShapesFor,
   // Each place's point (#1735), sent with a reached place only.
   chartPointOf: thronesPointOf,
+  seasonPages,
   leads: Object.fromEntries(
     Object.entries(LEADS_BY_SEASON).filter(([, ids]) => ids.length > 0),
   ),

@@ -258,7 +258,7 @@ describe('the sitemap', () => {
     )
   })
 
-  it('lists One Piece’s arc pages with no picture, and none of Game of Thrones (#2000)', () => {
+  it('lists One Piece’s arc pages with no picture (#2000)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       expect(locations()).toContain(`${SITE_ORIGIN}/one-piece/${locale}/arcs`)
@@ -271,14 +271,35 @@ describe('the sitemap', () => {
       expect(locations()).not.toContain(
         `${SITE_ORIGIN}/one-piece/${locale}/arcs/east-blue`,
       )
-      // Opened by #2002.
-      expect(document).not.toContain(
-        `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs`,
-      )
     }
     expect(
       locations().filter((url) => url.includes('/one-piece/en/arcs/')),
     ).toHaveLength(33)
+  })
+
+  it('lists Game of Thrones’ six seasons with no picture, show material as it is (#2002)', () => {
+    const entries = document.split('<url>')
+    for (const locale of ['en', 'it']) {
+      expect(locations()).toContain(
+        `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs`,
+      )
+      const pages = locations().filter((url) =>
+        url.includes(`/game-of-thrones/${locale}/arcs/`),
+      )
+
+      expect(pages).toStrictEqual(
+        [1, 2, 3, 4, 5, 6].map(
+          (season) =>
+            `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs/season-${String(season)}`,
+        ),
+      )
+      for (const page of pages) {
+        const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
+
+        expect(entry, page).toContain('hreflang="x-default"')
+        expect(entry, page).not.toContain('<image:')
+      }
+    }
   })
 
   it('lists Hunter x Hunter’s arc pages with no picture, Kakin’s too (#2001)', () => {

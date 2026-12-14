@@ -377,12 +377,16 @@ export function bandOf(archive: SeriesArchive, id: string): string | undefined {
     : id
 }
 
-/** Any record a page can be about: ships and fruits are kept apart. */
+/**
+ * Any record a page can be about: ships and fruits are kept apart, and so
+ * are the seasons' pages (#2002).
+ */
 function recordOf(archive: ReaderArchive, id: string): Entity | undefined {
   return (
     archive.getEntity(id)
     ?? archive.getShip(id)
     ?? archive.getFruit(id)
     ?? archive.getAbility(id)
+    ?? archive.seasonPages?.find((page) => page.id === id)
   )
 }

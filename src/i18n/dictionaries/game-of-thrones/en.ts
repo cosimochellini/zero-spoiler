@@ -22,9 +22,11 @@ export const gameOfThronesEn = {
   'arcs.title': 'Seasons',
   'arcs.pageTitle': 'Seasons | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Game of Thrones seasons in order, each hidden until the episode where it starts.',
-  'arcs.count': '{count} seasons',
-  'arcs.countOne': '1 season',
+    'Game of Thrones seasons in order, with the characters and places that first appear in each. Every season is hidden until the episode where it starts.',
+  'arcs.count':
+    '{count} seasons of the show, in order. Each one opens at the episode where it starts.',
+  'arcs.countOne':
+    '1 season of the show. It opens at the episode where it starts.',
   'arc.foggedName': 'A season under fog',
   'arc.foggedTitle': 'A season under fog | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':

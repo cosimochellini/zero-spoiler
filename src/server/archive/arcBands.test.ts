@@ -329,12 +329,16 @@ describe('an arc page’s bands', () => {
     expect(ids(viewer.debuts)).toContain('kurt')
   })
 
-  it('is not there for Game of Thrones, whose seasons have no page yet', () => {
-    expect(
-      THRONES.arcs.map((arc) =>
-        arcPage(arc.id, readerFor(THRONES, episode(73), 'en')),
-      ),
-    ).toStrictEqual(THRONES.arcs.map(() => undefined))
+  it('is not there for a book reader of Game of Thrones (#2002)', () => {
+    const books = readerFor(THRONES, chapter(344), 'en')
+    const show = readerFor(THRONES, episode(73), 'en')
+
+    expect(THRONES.arcs.map((arc) => arcBands(arc.id, books))).toStrictEqual(
+      THRONES.arcs.map(() => undefined),
+    )
+    expect(THRONES.arcs.map((arc) => arcPage(arc.id, show))).not.toContain(
+      undefined,
+    )
   })
 })
 

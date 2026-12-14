@@ -62,12 +62,7 @@ import process from 'node:process'
 import { setTimeout as sleep } from 'node:timers/promises'
 import { fileURLToPath } from 'node:url'
 
-import {
-  detectWithRetry,
-  judge,
-  pagesOf,
-  refusedWaivers,
-} from './design-gate.rules.mjs'
+import * as rules from './design-gate.rules.mjs'
 import * as pageState from './design-gate.served.mjs'
 import { scanTokens, TOKEN_VIEWPORT } from './design-gate.tokens.mjs'
 
@@ -115,7 +110,13 @@ const SAMPLES = {
     arcs: 'yorknew-city-arc',
     indexes: ['ranks'],
   },
-  'game-of-thrones': { ep: 35, characters: 'jon-snow', places: 'winterfell' },
+  'game-of-thrones': {
+    ep: 35,
+    characters: 'jon-snow',
+    places: 'winterfell',
+    // Open at ep 35, the whole season with its bands and stories (#2002).
+    arcs: 'season-3',
+  },
 }
 // A region's page (#1921), open at the bookmark. The sitemap lists the
 // regions open with no bookmark (#1933), but not as a kind of its own.
@@ -359,7 +360,7 @@ async function detect(viewport, urls, cwd = repositoryRoot) {
   // The engine scans every address in one browser and does not say which one
   // failed in a form worth parsing, so the whole run goes again.
   const label = `${urls.length} page(s) at ${viewport}`
-  const { problem, output } = await detectWithRetry(run, label, (line) =>
+  const { problem, output } = await rules.detectWithRetry(run, label, (line) =>
     process.stdout.write(line),
   )
   if (problem !== null) {
@@ -382,7 +383,7 @@ async function detect(viewport, urls, cwd = repositoryRoot) {
  * @returns {Promise<object[]>} Every raw finding.
  */
 async function scan(origin, sitemap) {
-  const pages = pagesOf(sitemap, SAMPLES, 'en')
+  const pages = rules.pagesOf(sitemap, SAMPLES, 'en')
   const served = await assertServed(origin, pages)
   const addresses = served.map(({ address }) => address)
   const landing = addresses.slice(0, pages.landing.length)
@@ -446,7 +447,7 @@ function conclude(verdict, stale) {
 
 function readConfig() {
   const config = JSON.parse(readFileSync(configPath, 'utf8'))
-  const refused = refusedWaivers(config)
+  const refused = rules.refusedWaivers(config)
   if (refused.length > 0) {
     fail(
       `.impeccable/config.json holds ${refused.length} waiver(s) the gate refuses (see CONTRIBUTING.md, "Checks"):\n    ${refused.join('\n    ')}`,
@@ -467,7 +468,7 @@ async function main() {
   const started = Date.now()
   const { origin, sitemap } = await serve()
   const findings = await scan(origin, sitemap)
-  const { blocking, stale } = judge(findings, config)
+  const { blocking, stale } = rules.judge(findings, config)
   writeFileSync(
     reportPath,
     `${JSON.stringify({ blocking, stale, findings }, null, 2)}\n`,

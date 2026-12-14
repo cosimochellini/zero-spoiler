@@ -287,12 +287,12 @@ export const ENDPOINTS = {
   // The arcs' index and an arc's own page (#1997), drawn as the other lists
   // and record pages are: with no bookmark, at the demo's end and at the
   // arc's own first appearance. Every arc of the archive is asked for, a
-  // saga's heading (Game of Thrones' seasons) and an arc with no page of its
-  // own included, as the not-found page they answer.
+  // saga's heading included (Game of Thrones' seasons, whose pages share its
+  // id, #2002), and an arc with no page of its own as its not-found page.
   loadArcs: archivePage({
     input: 'located',
     reads: 'page',
-    page: (_, r) => arcs.arcIndex(r),
+    page: (_, r) => arcs.arcIndex(r) ?? null,
   }),
   loadArc: archivePage({
     input: 'addressed',
@@ -303,7 +303,7 @@ export const ENDPOINTS = {
   liftArc: archivePage({
     input: 'handled',
     reads: 'cookie',
-    keys: handles,
+    keys: arcs.arcHandles,
     page: ({ handle }, r) => arcs.peekArc(handle, r) ?? null,
   }),
   // Plain JSON, drawn where an arc page's bands are (`band`, #2043): its later

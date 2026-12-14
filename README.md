@@ -55,7 +55,8 @@ site.
   places and Nen abilities that first appear in it.
 - **Game of Thrones**, the first five seasons and the first four books, with the
   sixth season and the fifth book being filed: about 300 characters and 140
-  places.
+  places. Each season of the show has a page with the characters and places that
+  first appear in it.
 
 Every entry has its own line drawing, made for this project, except the newest
 Game of Thrones characters, which show a placeholder until theirs is drawn;
