@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { REDRAWINGS } from '~/data/series/game-of-thrones/art'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import { recordIn } from '~/test/gates'
+import { recordIn, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -59,7 +59,6 @@ const STEPS: {
   },
 ]
 
-type Unit = 'chapter' | 'episode'
 const UNITS: Unit[] = ['episode', 'chapter']
 
 /** The fourth stage's episodes and site chapters (#1739). */

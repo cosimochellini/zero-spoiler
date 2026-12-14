@@ -4,6 +4,7 @@ import { POINTS } from '~/data/series/game-of-thrones/map/points'
 import type { SeriesArchive } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { PlaceDetail } from '~/lib/view/places'
+import type { Unit } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { placePage } from './placePage.server'
@@ -104,8 +105,6 @@ const NEVER_IN = { episode: 'darry', chapter: 'kingswood' } as const
 
 /** The last episode and chapter, past every place. */
 const LAST = { episode: 73, chapter: 344 } as const
-
-type Unit = 'chapter' | 'episode'
 
 /** A bookmark `at` in a unit; nothing set before its first. */
 function bookmarkIn(unit: Unit, at: number): Bookmark {

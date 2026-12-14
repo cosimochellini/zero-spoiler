@@ -9,7 +9,7 @@ import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
-import { recordIn } from '~/test/gates'
+import { recordIn, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -57,7 +57,6 @@ const STATUS_STEPS: {
   { id: 'sandor-clegane', episode: 40, chapter: 218, value: 'presumed-dead' },
 ]
 
-type Unit = 'chapter' | 'episode'
 const UNITS: Unit[] = ['episode', 'chapter']
 
 /** The fourth stage's episodes and site chapters (#1739). */

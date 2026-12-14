@@ -245,7 +245,7 @@ export function recordPageOf(
 }
 
 /** Whether a record's own page, of whatever kind, is open at a reader. */
-function slotOpen(id: string, reader: Reader): boolean {
+export function slotOpen(id: string, reader: Reader): boolean {
   return recordPageOf(id, reader)?.detail.slot.open ?? false
 }
 
