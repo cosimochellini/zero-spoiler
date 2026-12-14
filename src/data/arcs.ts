@@ -29,10 +29,25 @@ export interface PagedArc {
   stretch: Partial<Record<Source, ArcStretch>>
 }
 
-/** The paged arcs in the archive's order, and each by id. */
+/**
+ * The paged arcs in the archive's order, and each by id; every arc each unit
+ * tells, in its order, and the arc at a point.
+ */
 export interface ArcTable {
   arcs: PagedArc[]
+  /**
+   * The last arc in `route[unit]` that starts at or before `point`, the later
+   * in route order when two start together. It decides nothing about
+   * visibility: the caller gates what it sends.
+   */
+  at: (unit: Source, point: number) => Entity | undefined
   byId: Map<string, PagedArc>
+  /**
+   * Every arc each unit tells, saga headings included, in that unit's order
+   * (`orderByMode`): ties go to the other unit's threshold, then to the
+   * archive's order.
+   */
+  route: Record<Source, Entity[]>
 }
 
 /** What the table is read from: a copy of an archive, or the whole one. */
@@ -60,10 +75,16 @@ export function arcTableOf(archive: ArcSource): ArcTable {
     return known
   }
 
+  const routeIn = (unit: Source): Entity[] =>
+    orderByMode(
+      archive.arcs.filter((arc) => toldIn(arc, unit)),
+      unit,
+    )
+  const route = { episode: routeIn('episode'), chapter: routeIn('chapter') }
   const filed = archive.arcs.filter(
     (arc) => archive.getEntity(arc.id) !== undefined,
   )
-  const stretches = stretchesOf(filed)
+  const stretches = stretchesOf(route)
   const sagaOf = new Map(
     archive.sagas.flatMap((saga) =>
       saga.entries.map((entry) => [entry.id, saga] as const),
@@ -81,8 +102,11 @@ export function arcTableOf(archive: ArcSource): ArcTable {
     sagaArcs: paged.filter(({ saga }) => saga === entry.saga).length,
   }))
   const table = {
+    at: (unit: Source, point: number) =>
+      route[unit].findLast((arc) => thresholdIn(arc, unit) <= point),
     arcs,
     byId: new Map(arcs.map((entry) => [entry.arc.id, entry])),
+    route,
   }
   tables.set(archive, table)
 
@@ -93,13 +117,12 @@ export function arcTableOf(archive: ArcSource): ArcTable {
  * Each arc's stretch in every unit that tells it, by id; an arc with none
  * in any unit is not in the map.
  */
-function stretchesOf(filed: Entity[]): Map<string, PagedArc['stretch']> {
+function stretchesOf(
+  route: ArcTable['route'],
+): Map<string, PagedArc['stretch']> {
   const stretches = new Map<string, PagedArc['stretch']>()
   for (const unit of UNITS) {
-    const told = orderByMode(
-      filed.filter((arc) => toldIn(arc, unit)),
-      unit,
-    )
+    const told = route[unit]
     for (const [at, arc] of told.entries()) {
       const stretch = stretchIn(arc, told[at + 1], unit)
       if (stretch !== undefined) {

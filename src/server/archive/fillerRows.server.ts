@@ -1,3 +1,4 @@
+import { arcTableOf } from '~/data/arcs'
 import type { FillerEntry, ReaderArchive } from '~/data/features'
 import type { Entity } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
@@ -79,22 +80,13 @@ export function positionOf(entry: FillerEntry): number {
   return 'episode' in entry ? entry.episode : entry.after
 }
 
-/** The canon arcs, in the order the anime reaches them. */
-const canon = new WeakMap<ReaderArchive, Entity[]>()
-function canonArcs(r: Looker): Entity[] {
-  let arcs = canon.get(r.archive)
-  if (arcs === undefined) {
-    arcs = r.archive.entities
-      .filter((entity) => entity.kind === 'arc')
-      .toSorted((a, b) => a.revealedAtEpisode - b.revealedAtEpisode)
-    canon.set(r.archive, arcs)
-  }
-  return arcs
-}
-
-/** The canon arc an episode falls in: the last one opened by then. */
+/**
+ * The canon arc an episode falls in, for every reader: the arc the anime is
+ * at there, so an arc the anime does not tell keys no group (owner,
+ * 2026-12-14).
+ */
 export function canonArcOf(episode: number, r: Looker): Entity | undefined {
-  return canonArcs(r).findLast((arc) => arc.revealedAtEpisode <= episode)
+  return arcTableOf(r.archive).at('episode', episode)
 }
 
 /** When a reader reaches a canon arc's group. */

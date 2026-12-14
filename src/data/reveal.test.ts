@@ -106,6 +106,8 @@ describe.each(KINDS)('reveal, at $name', (kind) => {
   it('counts and prints thresholds in the reader’s unit', () => {
     expect(at.mode).toBe(kind.mode)
     expect(at.threshold(ROBIN)).toBe(kind.mode === 'chapter' ? 218 : 130)
+    // A season reader, and one with no bookmark, count episodes.
+    expect(at.unit).toBe(kind.mode === 'chapter' ? 'chapter' : 'episode')
   })
 })
 
@@ -174,6 +176,7 @@ describe('revealAt, a page drawn at one point for a reader with no bookmark', ()
     expect(atRobin.sees({ ...SHANKS, source: 'episode' })).toBe(false)
     expect(atRobin.sees({ ...SHANKS, source: 'chapter' })).toBe(false)
     expect(atRobin.mode).toBe('episode')
+    expect(atRobin.unit).toBe('episode')
     expect(atRobin.threshold(ROBIN)).toBe(130)
   })
 })

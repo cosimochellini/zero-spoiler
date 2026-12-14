@@ -160,7 +160,7 @@ function marqueeFruitOf(
  * whole; the rest of the rail's come by id as it scrolls.
  */
 function marqueeOf(bookmark: Bookmark, r: Reader): FruitMarqueeView | null {
-  const starts = sagaStarts(r.mode === 'chapter' ? 'chapter' : 'episode', r)
+  const starts = sagaStarts(r.unit, r)
   const group = (sagasReached(bookmark, starts, r) ?? 0) - 1
   const saga = starts[group]
   const open = r.order(r.archive.fruits).filter((fruit) => r.sees(fruit))
@@ -204,7 +204,7 @@ function sagasOf(
   bookmark: Bookmark,
   r: Reader,
 ): Pick<FruitAlbumView, 'later' | 'sagas'> {
-  const starts = sagaStarts(r.mode === 'chapter' ? 'chapter' : 'episode', r)
+  const starts = sagaStarts(r.unit, r)
   const reached = sagasReached(bookmark, starts, r)
   if (reached === null) {
     return { later: [], sagas: [] }
