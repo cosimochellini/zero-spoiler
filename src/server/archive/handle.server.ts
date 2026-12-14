@@ -12,7 +12,10 @@ interface HandleTable {
 const tables = new WeakMap<object, HandleTable>()
 
 /** What a handle table is read from: a copy of an archive, or the whole one. */
-type HandleSource = Pick<SeriesArchive, 'entities' | 'seasonPages' | 'series'>
+export type HandleSource = Pick<
+  SeriesArchive,
+  'entities' | 'seasonPages' | 'series'
+>
 
 /**
  * Build one canonical episode order for each loaded archive: its records,
