@@ -183,6 +183,11 @@ const eniesTitleIn = (locale: Locale): string | undefined =>
   arcPage('enies-lobby-arc', readerFor(ONE_PIECE, episode(400), locale))?.head
     .title
 
+/** Heavens Arena's page title for a reader at episode 40. */
+const heavensTitleIn = (locale: Locale): string | undefined =>
+  arcPage('heavens-arena-arc', readerFor(HUNTER, episode(40), locale))?.head
+    .title
+
 describe('an arc page', () => {
   it.each(STRETCHES)(
     '$id in $series runs as its wiki says at $bookmark',
@@ -213,6 +218,37 @@ describe('an arc page', () => {
     expect(page?.head.image).toBeUndefined()
   })
 
+  it.each(LOCALES)(
+    'names no saga that is the arc alone under its own name, in %s (#2001)',
+    (locale) => {
+      const r = readerFor(HUNTER, chapter(430), locale)
+      const sagas = arcTableOf(HUNTER).arcs.map(({ arc }) => {
+        const slot = arcPage(arc.id, r)?.detail.slot
+        return slot?.open === true ? slot.record.saga : undefined
+      })
+
+      expect(sagas).toStrictEqual(PAGED['hunter-x-hunter']?.map(() => null))
+    },
+  )
+
+  it.each(LOCALES)(
+    'names no saga on One Piece’s Wano, its saga’s one arc, in %s (#2063)',
+    (locale) => {
+      // Wano is filed under the Wano Country Saga's own name; Enies Lobby
+      // shares its saga with other arcs and keeps it (owner, #2063).
+      const r = readerFor(ONE_PIECE, episode(1100), locale)
+      const sagaOf = (id: string): null | string | undefined => {
+        const slot = arcPage(id, r)?.detail.slot
+        return slot?.open === true ? slot.record.saga : undefined
+      }
+
+      expect(sagaOf('wano')).toBeNull()
+      expect(sagaOf('enies-lobby-arc')).toBe(
+        locale === 'en' ? 'Water Seven Saga' : 'Saga di Water Seven',
+      )
+    },
+  )
+
   it('names the index in its title, as One Piece words it (#2000)', () => {
     expect(eniesTitleIn('en')).toBe(
       'Enies Lobby | Arcs | One Piece | Zero Spoiler',
@@ -222,18 +258,36 @@ describe('an arc page', () => {
     )
   })
 
-  it.each(LOCALES)(
-    'shares no title with a place or a ship page, in %s (#2000)',
-    (locale) => {
+  it('names the index in its title, as Hunter x Hunter words it (#2001)', () => {
+    expect(heavensTitleIn('en')).toBe(
+      'Heavens Arena | Arcs | Hunter x Hunter | Zero Spoiler',
+    )
+    expect(heavensTitleIn('it')).toBe(
+      'Arena Celeste | Saghe | Hunter x Hunter | Zero Spoiler',
+    )
+  })
+
+  it.each(
+    LOCALES.flatMap((locale) => [
+      { archive: ONE_PIECE, locale },
+      { archive: HUNTER, locale },
+    ]),
+  )(
+    'shares no title with a place or a ship page, in $archive.series.slug $locale (#2000)',
+    ({ archive, locale }) => {
       // The last point of each unit, where every arc and place is open.
       for (const source of ['episode', 'chapter'] as const) {
-        const bookmark = source === 'episode' ? episode(1300) : chapter(1300)
-        const r = readerFor(ONE_PIECE, bookmark, locale)
-        const { places, ships } = archiveIn(ONE_PIECE, source)
+        const { chapterCeiling, episodeCeiling } = archive.series
+        const bookmark =
+          source === 'episode' ?
+            episode(episodeCeiling)
+          : chapter(chapterCeiling)
+        const r = readerFor(archive, bookmark, locale)
+        const { places, ships } = archiveIn(archive, source)
         const placeTitles = new Set(
           [...places, ...ships].map(({ id }) => placePage(id, r)?.head.title),
         )
-        const arcTitles = arcTableOf(ONE_PIECE).arcs.map(
+        const arcTitles = arcTableOf(archiveIn(archive, source)).arcs.map(
           ({ arc }) => arcPage(arc.id, r)?.head.title,
         )
 
@@ -261,6 +315,12 @@ describe('an arc page', () => {
     const r = at(HUNTER, episode(148))
 
     expect(arcPage('kakin-arc', r)).toBeUndefined()
+    // A chapter reader has it, covered until chapter 340 (#2001).
+    const before = arcPage('kakin-arc', at(HUNTER, chapter(339)))
+    const opened = arcPage('kakin-arc', at(HUNTER, chapter(340)))
+
+    expect(before?.detail.slot.open).toBe(false)
+    expect(opened?.detail.slot.open).toBe(true)
   })
 
   it('is not found for a record that is no arc, or a season heading', () => {

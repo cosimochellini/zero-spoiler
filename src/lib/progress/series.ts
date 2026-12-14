@@ -51,8 +51,8 @@ export interface Series extends BookmarkSeries {
   features: {
     /**
      * Whether it gives each arc a page and lists them (#1997): the
-     * `/arcs` index and `/arcs/{id}`. Open for One Piece (#2000); the
-     * other series open theirs in #2001 and #2002.
+     * `/arcs` index and `/arcs/{id}`. Open for One Piece (#2000) and
+     * Hunter x Hunter (#2001); Game of Thrones opens its seasons in #2002.
      */
     arcPages: boolean
     bounty: boolean
@@ -198,7 +198,7 @@ export const HUNTER_X_HUNTER_SERIES: Series = {
   units: ['episode', 'season', 'chapter'],
   kinds: ['ability', 'arc', 'character', 'place'],
   features: {
-    arcPages: false,
+    arcPages: true,
     bounty: false,
     factions: false,
     filler: false,

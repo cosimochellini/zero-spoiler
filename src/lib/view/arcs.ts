@@ -33,9 +33,14 @@ export interface ArcTileView extends RecordView {
   span?: ArcSpan
 }
 
-/** An open arc as its page draws it: the tile, its saga and the sentence. */
+/**
+ * An open arc as its page draws it: the tile, its saga and the sentence.
+ * `saga` is `null` for a saga that holds the arc alone under its own name
+ * (each of Hunter x Hunter's, and One Piece's Wano), as an index title is
+ * (#2001).
+ */
 export interface ArcView extends ArcTileView {
-  saga: string
+  saga: null | string
   summary: string
 }
 

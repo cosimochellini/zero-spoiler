@@ -68,7 +68,7 @@ function tileOf(paged: PagedArc, r: Reader): ArcTileView {
 function arcViewOf(paged: PagedArc, r: Reader): ArcView {
   return {
     ...tileOf(paged, r),
-    saga: paged.saga.name[r.locale],
+    saga: titleOf(paged, r),
     summary: paged.arc.summary[r.locale],
   }
 }

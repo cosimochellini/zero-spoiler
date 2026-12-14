@@ -258,7 +258,7 @@ describe('the sitemap', () => {
     )
   })
 
-  it('lists One Piece’s arc pages with no picture, and no other series’ (#2000)', () => {
+  it('lists One Piece’s arc pages with no picture, and none of Game of Thrones (#2000)', () => {
     const entries = document.split('<url>')
     for (const locale of ['en', 'it']) {
       expect(locations()).toContain(`${SITE_ORIGIN}/one-piece/${locale}/arcs`)
@@ -271,10 +271,7 @@ describe('the sitemap', () => {
       expect(locations()).not.toContain(
         `${SITE_ORIGIN}/one-piece/${locale}/arcs/east-blue`,
       )
-      // Opened by #2001 and #2002.
-      expect(document).not.toContain(
-        `${SITE_ORIGIN}/hunter-x-hunter/${locale}/arcs`,
-      )
+      // Opened by #2002.
       expect(document).not.toContain(
         `${SITE_ORIGIN}/game-of-thrones/${locale}/arcs`,
       )
@@ -282,6 +279,29 @@ describe('the sitemap', () => {
     expect(
       locations().filter((url) => url.includes('/one-piece/en/arcs/')),
     ).toHaveLength(33)
+  })
+
+  it('lists Hunter x Hunter’s arc pages with no picture, Kakin’s too (#2001)', () => {
+    const entries = document.split('<url>')
+    for (const locale of ['en', 'it']) {
+      expect(locations()).toContain(
+        `${SITE_ORIGIN}/hunter-x-hunter/${locale}/arcs`,
+      )
+      // Kakin, told by the manga alone, opens with no bookmark in chapters
+      // (#1431).
+      for (const id of ['hunter-exam-arc', 'kakin-arc']) {
+        const page = `${SITE_ORIGIN}/hunter-x-hunter/${locale}/arcs/${id}`
+        const entry = entries.find((at) => at.includes(`<loc>${page}</loc>`))
+
+        expect(entry, page).toContain('hreflang="x-default"')
+        expect(entry, page).not.toContain('<image:')
+      }
+      expect(
+        locations().filter((url) =>
+          url.includes(`/hunter-x-hunter/${locale}/arcs/`),
+        ),
+      ).toHaveLength(7)
+    }
   })
 
   it('carries both ships’ pages, in both languages', () => {

@@ -102,9 +102,11 @@ export const hunterXHunterEn = {
   'arcs.title': 'Arcs',
   'arcs.pageTitle': 'Arcs | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Hunter x Hunter arcs in story order, each hidden until the episode where it starts.',
-  'arcs.count': '{count} arcs',
-  'arcs.countOne': '1 arc',
+    'Hunter x Hunter arcs in story order, with the characters, places and Nen abilities that first appear in each. Every arc is hidden until the episode or chapter where it starts.',
+  // "Or chapter": Kakin is told by the manga alone (#2001).
+  'arcs.count':
+    '{count} arcs, in story order. Each one opens at the episode or chapter where it starts.',
+  'arcs.countOne': '1 arc. It opens at the episode or chapter where it starts.',
   'arc.foggedName': 'An arc under fog',
   'arc.foggedTitle': 'An arc under fog | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':

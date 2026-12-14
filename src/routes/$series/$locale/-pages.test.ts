@@ -217,16 +217,22 @@ describe('the pages a series declares', () => {
     expect(hasPage(HUNTER_X_HUNTER_SERIES, 'ranks')).toBe(true)
   })
 
-  // One Piece opens its arc pages (#2000); the other series answer 404
-  // until #2001 and #2002 open theirs.
-  it.each(['arcs', 'arcs/any-id'])('answers /one-piece/en/%s', async (path) => {
-    vi.mocked(seriesDescription).mockResolvedValue(ONE_PIECE_SERIES)
-    vi.mocked(seriesCopy).mockResolvedValue(copyOf(ONE_PIECE_SERIES, 'en'))
+  // One Piece (#2000) and Hunter x Hunter (#2001) open their arc pages;
+  // Game of Thrones answers 404 until #2002 opens its seasons.
+  it.each(
+    [ONE_PIECE_SERIES, HUNTER_X_HUNTER_SERIES].flatMap((declared) =>
+      ['arcs', 'arcs/any-id'].map((path) => ({ declared, path })),
+    ),
+  )('answers /$declared.slug/en/$path', async ({ declared, path }) => {
+    vi.mocked(seriesDescription).mockResolvedValue(declared)
+    vi.mocked(seriesCopy).mockResolvedValue(copyOf(declared, 'en'))
 
-    await expect(isNotFound(`/one-piece/en/${path}`)).resolves.toBe(false)
+    await expect(isNotFound(`/${declared.slug}/en/${path}`)).resolves.toBe(
+      false,
+    )
   })
 
-  it('gives the arc pages to One Piece alone', () => {
+  it('gives the arc pages to One Piece and Hunter x Hunter', () => {
     expect(
       Object.fromEntries(
         SERIES.map(({ description }) => [
@@ -236,7 +242,7 @@ describe('the pages a series declares', () => {
       ),
     ).toStrictEqual({
       'game-of-thrones': false,
-      'hunter-x-hunter': false,
+      'hunter-x-hunter': true,
       'one-piece': true,
     })
   })

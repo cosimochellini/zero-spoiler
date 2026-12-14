@@ -102,9 +102,11 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'arcs.title': 'Saghe',
   'arcs.pageTitle': 'Saghe | {series} | Zero Spoiler',
   'arcs.pageDescription':
-    'Le saghe di Hunter x Hunter nell’ordine della storia, ognuna nascosta fino all’episodio in cui comincia.',
-  'arcs.count': '{count} saghe',
-  'arcs.countOne': '1 saga',
+    'Le saghe di Hunter x Hunter in ordine, con i personaggi, i luoghi e le abilità Nen che compaiono per la prima volta in ognuna. Ogni saga è nascosta fino all’episodio o al capitolo in cui comincia.',
+  'arcs.count':
+    '{count} saghe, nell’ordine della storia. Ognuna si apre all’episodio o al capitolo in cui comincia.',
+  'arcs.countOne':
+    '1 saga. Si apre all’episodio o al capitolo in cui comincia.',
   'arc.foggedName': 'Una saga nella nebbia',
   'arc.foggedTitle': 'Una saga nella nebbia | {series} | Zero Spoiler',
   'arc.foggedDescription.episode':
