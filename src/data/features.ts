@@ -1,5 +1,5 @@
 import type { Reveal } from '~/data/reveal'
-import type { Gated } from '~/lib/progress/spoiler'
+import type { Gated, Source } from '~/lib/progress/spoiler'
 import type { AbilityNen, NenType } from '~/lib/view/facts'
 import type { FillerKind } from '~/lib/view/filler'
 import type { BodyKind } from '~/lib/view/power'
@@ -9,8 +9,10 @@ import type {
   Dated,
   Entity,
   LocalizedText,
+  PlaceDossier,
   SeriesArchive,
   Timeline,
+  Visit,
   Vocabulary,
 } from './types'
 
@@ -238,39 +240,215 @@ export interface Features<V extends Vocabulary = Vocabulary> {
   ships?: ShipFeature
 }
 
-/** An archive as the server reads it: its core, and every slice filled. */
+/** A dated entry as the reader's archive hands it out: with its gate. */
+export type WithGate<T> = T & { gate: Gated }
+
+/** A seat as the reader's archive hands it out: each holding with its gate. */
+export interface ReaderSeat extends Omit<Seat, 'holders'> {
+  holders: WithGate<Holding>[]
+}
+
+/**
+ * A body as the reader's archive hands it out: each description version and
+ * each seat's holdings with their gates.
+ */
+export interface ReaderBody<V extends Vocabulary = Vocabulary> extends Omit<
+  PowerBody<V>,
+  'description' | 'seats'
+> {
+  description: [WithGate<Description>, ...WithGate<Description>[]]
+  seats: ReaderSeat[]
+}
+
+/** A place's dossier as the reader's archive hands it out: visits gated. */
+export type ReaderPlaceDossier<V extends Vocabulary = Vocabulary> = Omit<
+  PlaceDossier<V>,
+  'visits'
+> & { visits?: WithGate<Visit>[] }
+
+/**
+ * An archive as the server reads it: its core, and every slice filled. It
+ * has no `gateOf`: every dated entry it hands out carries its gate already,
+ * so no page builds one by hand.
+ */
 export type ReaderArchive<V extends Vocabulary = Vocabulary> = AbilityFeature
   & FactionFeature<V>
   & FillerFeature
-  & FruitFeature
-  & Omit<SeriesArchive<V>, 'features'>
-  & PowerFeature<V>
-  & ShipFeature
+  & Omit<FruitFeature, 'fruitRedrawn'>
+  & Omit<SeriesArchive<V>, 'features' | 'gateOf' | 'placeDossierOf'>
+  & ShipFeature & {
+    bodies: ReaderBody<V>[]
+    fruitRedrawn: Record<string, WithGate<FruitRedrawing>[]>
+    placeDossierOf: (entity: Entity) => ReaderPlaceDossier<V> | undefined
+  }
 
 const none = (): undefined => undefined
 const empty = (): never[] => []
 
 /**
+ * The one source that tells a fact and the records it belongs to, or none
+ * when all of them are told by both. Throws when two name different sources,
+ * as `dossiersOf` refuses a character filed twice: the fact's gate would
+ * depend on which one won.
+ */
+function soleSource(
+  label: string,
+  gates: Pick<Gated, 'source'>[],
+): Source | undefined {
+  const sources = new Set(gates.flatMap(({ source }) => source ?? []))
+  if (sources.size > 1) {
+    throw new Error(`${label} is told by both sources`)
+  }
+
+  return [...sources][0]
+}
+
+/**
+ * Gives a dated entry its gate: the later of its own and every record it
+ * belongs to, in each unit, told by the one source any of them names
+ * (`soleSource`). `label` names the entry in a throw.
+ */
+type Gate = <T extends Dated<unknown>>(
+  entry: T,
+  owners: [Gated, ...Gated[]],
+  label: string,
+) => WithGate<T>
+
+/** The `Gate` of an archive, read off its chapter table (`gateOf`). */
+function gateBy(gateOf: SeriesArchive['gateOf']): Gate {
+  return (entry, owners, label) => {
+    const source = soleSource(label, [entry, ...owners])
+    const gates = owners.map((owner) => gateOf(entry, owner))
+
+    return {
+      ...entry,
+      gate: {
+        revealedAtEpisode: Math.max(...gates.map((g) => g.revealedAtEpisode)),
+        revealedAtChapter: Math.max(...gates.map((g) => g.revealedAtChapter)),
+        ...(source !== undefined && { source }),
+      },
+    }
+  }
+}
+
+/**
+ * A body with its dated entries gated: a description version behind the
+ * body, a holding behind its seat's `told` and the body. A seat told by one
+ * source sits in a body told by both or by the same one.
+ */
+function gatedBody<V extends Vocabulary>(
+  body: PowerBody<V>,
+  gate: Gate,
+): ReaderBody<V> {
+  const described = (version: Description): WithGate<Description> =>
+    gate(version, [body], `${body.id} description @${String(version.episode)}`)
+  const [first, ...rest] = body.description
+
+  return {
+    ...body,
+    description: [described(first), ...rest.map((v) => described(v))],
+    seats: body.seats.map((seat) => {
+      const label = `${body.id} ${seat.title.en}`
+      soleSource(label, [seat.told, body])
+
+      return {
+        ...seat,
+        holders: seat.holders.map((holding) =>
+          gate(
+            holding,
+            [seat.told, body],
+            `${label} @${String(holding.episode)}`,
+          ),
+        ),
+      }
+    }),
+  }
+}
+
+/** Every fruit's redrawings, each behind its fruit. */
+function gatedRedrawings(
+  { fruitRedrawn, getFruit }: Pick<FruitFeature, 'fruitRedrawn' | 'getFruit'>,
+  gate: Gate,
+): ReaderArchive['fruitRedrawn'] {
+  return Object.fromEntries(
+    Object.entries(fruitRedrawn).map(([id, entries]) => {
+      const fruit = getFruit(id)
+      if (fruit === undefined) {
+        throw new Error(`${id} is redrawn but not filed as a fruit`)
+      }
+
+      return [
+        id,
+        entries.map((entry) =>
+          gate(entry, [fruit], `${id} redrawing @${String(entry.episode)}`),
+        ),
+      ]
+    }),
+  )
+}
+
+/** A place's dossier with each of its visits behind the place. */
+function gatedVisits<V extends Vocabulary>(
+  placeDossierOf: SeriesArchive<V>['placeDossierOf'],
+  gate: Gate,
+): ReaderArchive<V>['placeDossierOf'] {
+  return (entity) => {
+    const dossier = placeDossierOf(entity)
+    if (dossier === undefined) {
+      return undefined
+    }
+    const { visits, ...place } = dossier
+
+    return visits === undefined ? place : (
+        {
+          ...place,
+          visits: visits.map((visit) =>
+            gate(
+              visit,
+              [entity],
+              `${entity.id} visit @${String(visit.episode)}`,
+            ),
+          ),
+        }
+      )
+  }
+}
+
+const NO_FRUITS: FruitFeature = {
+  eatersOf: empty,
+  fruitFormOf: none,
+  fruitLogOf: none,
+  fruitRedrawn: {},
+  fruits: [],
+  fruitsOfForm: empty,
+  getFruit: none,
+}
+
+/**
  * An archive with every feature slice it lacks filled with nothing: no fruits,
  * no ships, no filler guide (aired to the series' last episode), no factions,
  * no bodies of power, no abilities.
+ *
+ * Every dated entry of a feature comes with its gate, the later of its own
+ * and its records' (`Gate`): a fruit's redrawing behind the fruit, a place's
+ * visit behind the place, a body's description behind the body, a seat's
+ * holding behind the seat and the body. `gateOf` stays behind, so a page
+ * reads `.gate` and cannot compose one of its own. Their sources may only
+ * agree: a conflict throws, here for a fruit or a body, at the lookup for a
+ * place's visits.
  */
 export function withFeatures<V extends Vocabulary>(
   archive: SeriesArchive<V>,
 ): ReaderArchive<V> {
-  const { features, ...core } = archive
+  const { features, gateOf, placeDossierOf, ...core } = archive
+  const gate = gateBy(gateOf)
+  const fruits = features.fruits ?? NO_FRUITS
 
   return {
     ...core,
-    ...(features.fruits ?? {
-      eatersOf: empty,
-      fruitFormOf: none,
-      fruitLogOf: none,
-      fruitRedrawn: {},
-      fruits: [],
-      fruitsOfForm: empty,
-      getFruit: none,
-    }),
+    ...fruits,
+    fruitRedrawn: gatedRedrawings(fruits, gate),
+    placeDossierOf: gatedVisits(placeDossierOf, gate),
     ...(features.ships ?? { getShip: none, shipDossierOf: none, ships: [] }),
     ...(features.filler ?? {
       filler: [],
@@ -278,7 +456,7 @@ export function withFeatures<V extends Vocabulary>(
       lastAired: core.series.episodeCeiling,
     }),
     ...(features.factions ?? { factionsOf: none }),
-    ...(features.power ?? { bodies: [] }),
+    bodies: (features.power?.bodies ?? []).map((body) => gatedBody(body, gate)),
     ...(features.abilities ?? {
       abilities: [],
       abilityNenOf: none,

@@ -3,8 +3,9 @@ import { describe, expect, it } from 'vitest'
 
 import {
   type FillerEntry,
-  type PowerBody,
   type ReaderArchive,
+  type ReaderBody,
+  type ReaderPlaceDossier,
   withFeatures,
 } from '~/data/features'
 import { toldIn } from '~/data/reveal'
@@ -13,7 +14,6 @@ import type {
   Entity,
   Field,
   LocalizedText,
-  PlaceDossier,
   PlaceWords,
   Story,
 } from '~/data/types'
@@ -174,18 +174,14 @@ function factionTexts(archive: ReaderArchive, owner: Entity): Text[] {
 
 /** A place's later visits, each note reached at its visit's own gate. */
 function visitTexts(archive: ReaderArchive, owner: Entity): Text[] {
-  return (archive.placeDossierOf(owner)?.visits ?? []).map((visit) => {
-    const gate = archive.gateOf(visit, owner)
-
-    return {
-      chapter: gate.revealedAtChapter,
-      episode: gate.revealedAtEpisode,
-      label: `${owner.id}.visit@${String(visit.episode)}`,
-      owner,
-      source: gate.source,
-      text: visit.value,
-    }
-  })
+  return (archive.placeDossierOf(owner)?.visits ?? []).map((visit) => ({
+    chapter: visit.gate.revealedAtChapter,
+    episode: visit.gate.revealedAtEpisode,
+    label: `${owner.id}.visit@${String(visit.episode)}`,
+    owner,
+    source: visit.gate.source,
+    text: visit.value,
+  }))
 }
 
 /**
@@ -338,7 +334,7 @@ function copyTexts(slug: string): Text[] {
  * `told`: the power page prints a title from there, whoever holds the seat
  * (#1087).
  */
-function seatTexts(body: PowerBody): Text[] {
+function seatTexts(body: ReaderBody): Text[] {
   return body.seats.map(({ told: seat, title }, place) => ({
     chapter: Math.max(body.revealedAtChapter, seat.revealedAtChapter),
     episode: Math.max(body.revealedAtEpisode, seat.revealedAtEpisode),
@@ -350,17 +346,17 @@ function seatTexts(body: PowerBody): Text[] {
 }
 
 /**
- * A body's description versions (#1196), each at the later of the body's gate
- * and its own: the ranks page prints a version from there, under the name.
+ * A body's description versions (#1196), each at its gate: the ranks page
+ * prints a version from there, under the name.
  */
-function aboutTexts(body: PowerBody): Text[] {
-  return body.description.map((version, at) => ({
-    chapter: Math.max(body.revealedAtChapter, version.chapter),
-    episode: Math.max(body.revealedAtEpisode, version.episode),
+function aboutTexts(body: ReaderBody): Text[] {
+  return body.description.map(({ gate, value }, at) => ({
+    chapter: gate.revealedAtChapter,
+    episode: gate.revealedAtEpisode,
     label: `${body.id}.about@${String(at)}`,
     owner: { id: `power:${body.id}` },
-    source: version.source ?? body.source,
-    text: version.value,
+    source: gate.source,
+    text: value,
   }))
 }
 
@@ -852,7 +848,7 @@ describe('a place word a series labels itself', () => {
       summary: everywhere('A port.'),
       visual: { art: 'fixture-port', tint: 'yellow' },
     }
-    const dossier: PlaceDossier = {
+    const dossier: ReaderPlaceDossier = {
       arc: 'fixture-arc',
       filedHere: [],
       form: 'port',
