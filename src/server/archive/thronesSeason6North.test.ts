@@ -165,6 +165,22 @@ const STEPS: (Text & {
     source: 'episode',
   },
   {
+    id: 'ramsay-snow',
+    en: 'Lord Bolton, defeated at Winterfell',
+    it: 'Lord Bolton, sconfitto a Grande Inverno',
+    episode: 59,
+    chapter: 344,
+    source: 'episode',
+  },
+  {
+    id: 'osha',
+    en: 'Prisoner at Winterfell with Rickon Stark',
+    it: 'Prigioniera a Grande Inverno con Rickon Stark',
+    episode: 53,
+    chapter: 344,
+    source: 'episode',
+  },
+  {
     id: 'theon-greyjoy',
     en: 'Escaped from Winterfell, brought to Stannis Baratheon’s camp',
     it: 'Fuggito da Grande Inverno, portato al campo di Stannis Baratheon',

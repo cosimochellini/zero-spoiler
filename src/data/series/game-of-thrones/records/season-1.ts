@@ -4345,6 +4345,17 @@ export const season1: ThronesSaga = {
             en: 'On the run with Rickon Stark',
           },
         },
+        // The show alone: handed to Ramsay with Rickon in "Oathbreaker"
+        // (episode 53), with her status. Chapter 344 orders it.
+        {
+          episode: 53,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Prigioniera a Grande Inverno con Rickon Stark',
+            en: 'Prisoner at Winterfell with Rickon Stark',
+          },
+        },
       ],
       log: {
         it: 'Con un gruppo di fuorilegge assale Bran mentre cavalca fuori da Grande Inverno. Quando i suoi compagni vengono uccisi, si arrende a Robb. Robb la porta al castello come prigioniera.',

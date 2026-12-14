@@ -3136,6 +3136,18 @@ export const season2: ThronesSaga = {
             en: 'Lord Bolton, master of Winterfell',
           },
         },
+        // The show alone: Jon's and Sansa's host takes Winterfell back in
+        // "Battle of the Bastards" (episode 59), where he dies. Chapter 344
+        // orders it, with his status.
+        {
+          episode: 59,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Lord Bolton, sconfitto a Grande Inverno',
+            en: 'Lord Bolton, defeated at Winterfell',
+          },
+        },
       ],
       log: {
         it: 'I suoi uomini tolgono Grande Inverno agli uomini di ferro e la danno alle fiamme.',
