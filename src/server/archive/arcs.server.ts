@@ -2,7 +2,6 @@ import { byNumber, byValue } from 'sort-es'
 
 import { arcTableOf, type PagedArc } from '~/data/arcs'
 import type { Entity, FiledStory } from '~/data/types'
-import type { Source } from '~/lib/progress/spoiler'
 import type {
   ArcBands,
   ArcIndexView,
@@ -50,11 +49,6 @@ const ARC_HEAD: HeadKeys = {
   pageTitle: 'arc.pageTitle',
 }
 
-/** The unit a reader's spans are counted in: a season reader's is episodes. */
-function unitOf(r: Reader): Source {
-  return r.mode === 'chapter' ? 'chapter' : 'episode'
-}
-
 /** The paged arc behind an entity the table gave, which it always has. */
 function pagedOf(entity: Entity, r: Reader): PagedArc {
   const paged = arcTableOf(r.archive).byId.get(entity.id)
@@ -66,7 +60,7 @@ function pagedOf(entity: Entity, r: Reader): PagedArc {
 
 /** An open arc's tile: the record and its span in the reader's unit. */
 function tileOf(paged: PagedArc, r: Reader): ArcTileView {
-  const span = paged.stretch[unitOf(r)]
+  const span = paged.stretch[r.unit]
   return { ...recordOf(paged.arc, r), ...(span !== undefined && { span }) }
 }
 
@@ -198,7 +192,7 @@ export function arcBands(id: string, r: Reader): ArcBands | undefined {
  * report (#1887) ever names this page.
  */
 function bandsOf(paged: PagedArc, r: Reader): ArcBands {
-  const span = paged.stretch[unitOf(r)]
+  const span = paged.stretch[r.unit]
   const debuts = r.split(
     span === undefined ? [] : debutsIn(span, r),
     characterOf,
@@ -259,7 +253,7 @@ export interface ArcEvent {
  * titles stay apart until stories carry an explicit shared key.
  */
 function eventsIn(paged: PagedArc, r: Reader): ArcEvent[] {
-  const span = paged.stretch[unitOf(r)]
+  const span = paged.stretch[r.unit]
   if (span === undefined) {
     return []
   }

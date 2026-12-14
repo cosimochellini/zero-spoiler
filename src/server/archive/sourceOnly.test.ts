@@ -12,6 +12,7 @@ import { ONE_PIECE_LOADED } from '~/test/series'
 import { plant } from '~/test/sourceOnly'
 import { handlesIn, isMarked, unmarked } from '~/test/visitor'
 
+import { fillerPage } from './filler.server'
 import { entityForHandle, handleOf } from './handle.server'
 import { landingPage } from './home.server'
 import { characterPage, charactersPage } from './pages.server'
@@ -351,6 +352,17 @@ describe.each(SOURCES)('a record of the %s alone', (source) => {
       twin.arc.id,
     ])
     expect(leaks(named, ownCeiling, { excused: byDesign })).toStrictEqual([])
+  })
+})
+
+describe('the filler guide, beside an arc the anime does not tell', () => {
+  it('keys no group by it, even for a chapter reader (owner, 2026-12-14)', () => {
+    const { archive, twin } = plant(BASE, 'chapter')
+    const last = at('chapter', ceilingOf('chapter'))
+    const page = fillerPage(readerFor(archive, last, 'en'))
+
+    expect(page.groups.length).toBeGreaterThan(0)
+    expect(names(page.groups)).not.toContain(twin.arc.name.en)
   })
 })
 

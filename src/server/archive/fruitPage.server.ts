@@ -77,7 +77,7 @@ function storyOf(entity: Entity, r: Reader): FruitStory {
     drawings: drawingsOf(entity, r),
     history: historyOf(entity, r),
     ...(log !== undefined && { log }),
-    saga: sagaOf(unitOf(r), r.threshold(entity), r)?.name[r.locale] ?? null,
+    saga: sagaOf(r.unit, r.threshold(entity), r)?.name[r.locale] ?? null,
     sagaRail: sagaRailOf(entity, r),
   }
 }
@@ -102,11 +102,6 @@ function drawingsOf(entity: Entity, r: Reader): FruitDrawing[] {
     { look: 'power', strokes: r.archive.drawings[entity.visual.art] ?? [] },
     ...reached.map(({ look, value }) => ({ look, strokes: value })),
   ]
-}
-
-/** The unit the sagas are counted in: a season reader counts episodes. */
-function unitOf(r: Reader): 'chapter' | 'episode' {
-  return r.mode === 'chapter' ? 'chapter' : 'episode'
 }
 
 /**
@@ -171,10 +166,9 @@ const SAGA_RAIL_FLOOR = 2
  * never here, so the rail counts nothing past the bookmark.
  */
 function sagaRailOf(entity: Entity, r: Reader): Slot<FruitView>[] {
-  const saga = sagaOf(unitOf(r), r.threshold(entity), r)
+  const saga = sagaOf(r.unit, r.threshold(entity), r)
   const same = r.archive.fruits.filter(
-    (fruit) =>
-      r.sees(fruit) && sagaOf(unitOf(r), r.threshold(fruit), r) === saga,
+    (fruit) => r.sees(fruit) && sagaOf(r.unit, r.threshold(fruit), r) === saga,
   )
   const near = r.nearest(entity, same, SIBLING_COUNT)
   if (near.length < SAGA_RAIL_FLOOR) {

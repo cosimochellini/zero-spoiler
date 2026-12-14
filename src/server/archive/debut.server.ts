@@ -1,3 +1,4 @@
+import { arcTableOf } from '~/data/arcs'
 import type { Entity } from '~/data/types'
 import type { ArcSpan } from '~/lib/view/arcs'
 import type { Debuted } from '~/lib/view/debut'
@@ -27,11 +28,10 @@ export function debutOf(entity: Entity, r: Reader): Debuted {
     name: record.name[r.locale],
   })
 
-  const arc = at
-    .order(r.archive.arcs)
-    .findLast(
-      (candidate) => at.sees(candidate) && at.threshold(candidate) <= here,
-    )
+  // The arc at the record's point, or none while it is covered: never an
+  // earlier one the reader has seen (owner, 2026-12-14).
+  const own = arcTableOf(at.archive).at(at.unit, here)
+  const arc = own !== undefined && at.sees(own) ? own : undefined
   const met =
     arc === undefined ?
       []

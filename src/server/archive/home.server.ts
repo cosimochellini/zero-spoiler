@@ -1,5 +1,6 @@
 import { byNumber, byValue } from 'sort-es'
 
+import { arcTableOf } from '~/data/arcs'
 import type { Entity, FiledStory } from '~/data/types'
 import type { Bookmark } from '~/lib/progress/episode'
 import { markedIds } from '~/lib/prose/markers'
@@ -104,12 +105,14 @@ export function homePage(r: Reader): HomeView {
 
 /**
  * The arcs the reader has reached, last first: the one they are in, then the
- * one before. A bookmark the cookie grammar admits always reaches the first
- * arc; the fallback is for the type, not for a case the route can show.
+ * one before, two that start together ordered as `ArcTable.at` orders them. A
+ * bookmark the cookie grammar admits always reaches the first arc; the
+ * fallback is for the type, not for a case the route can show.
  */
 function reachedArcs(r: Reader): [Entity, Entity | undefined] {
-  const reached = r.order(r.archive.arcs).filter((arc) => r.sees(arc))
-  const [saga = r.archive.arcs[0], previous] = reached.toReversed()
+  const route = arcTableOf(r.archive).route[r.unit]
+  const reached = route.filter((arc) => r.sees(arc))
+  const [saga = route[0], previous] = reached.toReversed()
   if (saga === undefined) {
     throw new Error('The archive files no arc')
   }

@@ -1,5 +1,6 @@
 import { byNumber, byValue } from 'sort-es'
 
+import { arcTableOf } from '~/data/arcs'
 import { type ReaderArchive, withFeatures } from '~/data/features'
 import { orderByMode } from '~/data/order'
 import { type Reveal, reveal, revealAt, sourceOf } from '~/data/reveal'
@@ -243,7 +244,10 @@ export function debutReader(entity: Entity, r: Reader): Reader {
     entity.source === undefined ? ['episode', 'chapter'] : [entity.source]
   const unit =
     sources.find((candidate) => {
-      const own = arcIn(r.archive.arcs, entity, candidate)
+      const own = arcTableOf(r.archive).at(
+        candidate,
+        thresholdIn(entity, candidate),
+      )
       return own === undefined || r.sees(own)
     }) ?? sources[0]
 
@@ -253,22 +257,12 @@ export function debutReader(entity: Entity, r: Reader): Reader {
       mode: unit,
       sees: r.sees,
       threshold: (gated) => thresholdIn(gated, unit),
+      unit,
     },
     bookmark: null,
     locale: r.locale,
     told: r.archive,
   })
-}
-
-/** The last arc that starts at or before a record's point in one source. */
-function arcIn(
-  arcs: Entity[],
-  entity: Entity,
-  source: Source,
-): Entity | undefined {
-  return orderByMode(arcs, source).findLast(
-    (arc) => thresholdIn(arc, source) <= thresholdIn(entity, source),
-  )
 }
 
 /** The handle a reader lifts, and their language. */
