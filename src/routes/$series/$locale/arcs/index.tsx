@@ -21,7 +21,9 @@ export const Route = createFileRoute('/$series/$locale/arcs/')({
         data: { series: context.series.slug, locale: context.locale },
       }),
     ),
-  head: (match) => seriesPageHead('arcs', match),
+  // A book reader's 404 keeps the shell's title, as a record page's does.
+  head: (match) =>
+    match.loaderData === undefined ? {} : seriesPageHead('arcs', match),
   component: ArcsPage,
 })
 
