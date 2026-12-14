@@ -297,7 +297,7 @@ function soleSource(
 ): Source | undefined {
   const sources = new Set(gates.flatMap(({ source }) => source ?? []))
   if (sources.size > 1) {
-    throw new Error(`${label} is told by both sources`)
+    throw new Error(`${label} names two different sources`)
   }
 
   return [...sources][0]

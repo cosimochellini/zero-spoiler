@@ -156,7 +156,7 @@ describe('withFeatures', () => {
 
     expect(() =>
       withFeatures(archive([{ ...THRONE, holders: [], told: animeTold }])),
-    ).toThrow('warlords Fixture Throne is told by both sources')
+    ).toThrow('warlords Fixture Throne names two different sources')
     expect(() =>
       withFeatures(
         archive([{ ...THRONE, holders: [{ ...SEATED, source: 'episode' }] }]),
