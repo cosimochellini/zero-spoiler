@@ -677,8 +677,11 @@ starts in every unit gets none (One Piece's `east-blue`, the saga filed as an
 arc, #2037). `arcTableOf` (`src/data/arcs.ts`) holds each arc's saga and its
 stretch in each unit, from its start to the point before the next arc, once per
 copy of the archive; the pages (`src/server/archive/arcs.server.ts`) gate a few
-dozen arcs per request, and the sitemap reads the same table. Arcs have no
-social pictures yet (#2038). An arc page's title names the index too
+dozen arcs per request, and the sitemap reads the same table. The table also
+answers which arc is at a point in a unit (`at`, over `route`, every arc the
+unit tells, saga headings included; the later of two that start together), for
+the home page, a record's debut, the filler guide and the saga dialog. Arcs have
+no social pictures yet (#2038). An arc page's title names the index too
 (`arc.pageTitle`, "Enies Lobby | Arcs | One Piece"), because most arcs share
 their name with a place, whose page the name alone titles (#2000). An open arc's
 page also lists what first appears in it (#1998): the characters whose threshold
