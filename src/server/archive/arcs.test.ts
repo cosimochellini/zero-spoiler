@@ -231,6 +231,24 @@ describe('an arc page', () => {
     },
   )
 
+  it.each(LOCALES)(
+    'names no saga on One Piece’s Wano, its saga’s one arc, in %s (#2063)',
+    (locale) => {
+      // Wano is filed under the Wano Country Saga's own name; Enies Lobby
+      // shares its saga with other arcs and keeps it (owner, #2063).
+      const r = readerFor(ONE_PIECE, episode(1100), locale)
+      const sagaOf = (id: string): null | string | undefined => {
+        const slot = arcPage(id, r)?.detail.slot
+        return slot?.open === true ? slot.record.saga : undefined
+      }
+
+      expect(sagaOf('wano')).toBeNull()
+      expect(sagaOf('enies-lobby-arc')).toBe(
+        locale === 'en' ? 'Water Seven Saga' : 'Saga di Water Seven',
+      )
+    },
+  )
+
   it('names the index in its title, as One Piece words it (#2000)', () => {
     expect(eniesTitleIn('en')).toBe(
       'Enies Lobby | Arcs | One Piece | Zero Spoiler',

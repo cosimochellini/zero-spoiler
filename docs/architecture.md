@@ -681,27 +681,27 @@ gate a few dozen arcs per request, and the sitemap reads the same table. Arcs
 have no social pictures yet (#2038). An arc page's title names the index too
 (`arc.pageTitle`, "Enies Lobby | Arcs | One Piece"), because most arcs share
 their name with a place, whose page the name alone titles (#2000). A saga that
-holds one arc under its own name (each of Hunter x Hunter's) is named neither on
-the index nor on that arc's page (#2001). An arc one source alone tells (Hunter
-x Hunter's Kakin, manga only) is absent for a reader of the other, as any record
-of one source: the index does not count it and its address is the arc's
-not-found page. With no bookmark its page is drawn in chapters at its own first
-appearance, and the sitemap lists it. An open arc's page also lists what first
-appears in it (#1998): the characters whose threshold lies in its stretch
-(`debutsIn`, the query a record page's debut asks too, with no cap), the places
-filed under it, and the devil fruits or Nen abilities first named or shown in
-the stretch, each counted in the reader's unit. Each list is split at the
-bookmark and every covered entry of all three is one fog block. A covered arc's
-page has no bands, and "Show anyway" lifts its header alone. The bands come
-apart from the page (`loadArcBands`, awaited beside `loadArc`): with no bookmark
-the header stands at the arc's own first appearance, and the bands, the stories
-below them included, at the demo's end once the demo has reached the arc in both
-units; past the demo, and for an arc one source alone tells, at the arc's own
-first appearance (owner, 2026-12-13, #2043). The banner then says how far the
-bands open (`visitor.arc`). Under the bands come the chronicle stories told in
-the arc (#1999): every story the reader has reached whose gate lies in the
-stretch, in the reader's unit, in story order. Stories several chronicles file
-at the same gate under the same English title are one event, sent once with
+holds one arc under its own name (each of Hunter x Hunter's, and One Piece's
+Wano) is named neither on the index nor on that arc's page (#2001). An arc one
+source alone tells (Hunter x Hunter's Kakin, manga only) is absent for a reader
+of the other, as any record of one source: the index does not count it and its
+address is the arc's not-found page. With no bookmark its page is drawn in
+chapters at its own first appearance, and the sitemap lists it. An open arc's
+page also lists what first appears in it (#1998): the characters whose threshold
+lies in its stretch (`debutsIn`, the query a record page's debut asks too, with
+no cap), the places filed under it, and the devil fruits or Nen abilities first
+named or shown in the stretch, each counted in the reader's unit. Each list is
+split at the bookmark and every covered entry of all three is one fog block. A
+covered arc's page has no bands, and "Show anyway" lifts its header alone. The
+bands come apart from the page (`loadArcBands`, awaited beside `loadArc`): with
+no bookmark the header stands at the arc's own first appearance, and the bands,
+the stories below them included, at the demo's end once the demo has reached the
+arc in both units; past the demo, and for an arc one source alone tells, at the
+arc's own first appearance (owner, 2026-12-13, #2043). The banner then says how
+far the bands open (`visitor.arc`). Under the bands come the chronicle stories
+told in the arc (#1999): every story the reader has reached whose gate lies in
+the stretch, in the reader's unit, in story order. Stories several chronicles
+file at the same gate under the same English title are one event, sent once with
 every character whose chronicle tells it. Markers resolve as on a character's
 chronicle. The first five come with the page and the rest through
 `loadArcStories` on the reader's click. A covered story is in no list and no
