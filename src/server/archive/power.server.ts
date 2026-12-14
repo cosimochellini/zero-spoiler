@@ -1,4 +1,4 @@
-import type { PowerBody, Seat } from '~/data/features'
+import type { ReaderBody, ReaderSeat } from '~/data/features'
 import type { Entity } from '~/data/types'
 import type {
   BodyView,
@@ -15,12 +15,19 @@ import type { Reader } from './reader.server'
  * What the power page may say at one bookmark (epic #1084).
  *
  * A body the reader has not met is absent, not covered, and so is a seat of
- * one they have: the count of seats is a fact the story tells too. A holder
- * opens at the later of their entry, the seat, the body and the character
- * themselves, so a seat met before its holder is named sends its title and
- * nothing else. The latest change the reader has reached decides the seat:
- * once it is told, the holder before it is gone, so a change to someone not
- * met yet sends the title alone too, never the old holder nor the new one.
+ * one they have: the count of seats is a fact the story tells too. A holding
+ * opens at its gate, the later of its entry, the seat's `told` and the body
+ * (`withFeatures`), and its holder is named once the reader has met them too.
+ * The latest holding the reader has reached decides the seat, by three rules:
+ *
+ * - A holder the reader has not met leaves the seat fogged: the change is
+ *   told, so the holder before it is gone, and the new one is not named yet.
+ *   The page sends the title alone, never the old holder nor the new one.
+ * - A holder only the other medium has means the change never happened for
+ *   this reader, and the previous holder stays.
+ * - A holder is not named as such on their character page before the seat
+ *   is told (`seatsHeldBy` asks the same `holderOf`).
+ *
  * Only a holder reached sends a drawing: the one at the reader's bookmark.
  * A body's description is the latest version the reader has reached, in
  * their medium, and only that one: a later version never travels ahead.
@@ -48,17 +55,15 @@ export function powerPage(r: Reader): PowerPageView {
   return fogged ? { bodies, fogged } : { bodies }
 }
 
-function bodyOf(body: PowerBody, r: Reader): BodyView {
+function bodyOf(body: ReaderBody, r: Reader): BodyView {
   const seats: SeatView[] = []
   for (const seat of body.seats) {
     if (r.sees(seat.told)) {
-      seats.push(seatOf(seat, body, r))
+      seats.push(seatOf(seat, r))
     }
   }
 
-  const described = body.description.findLast((version) =>
-    r.sees(r.archive.gateOf(version, body)),
-  )
+  const described = body.description.findLast((version) => r.sees(version.gate))
 
   return {
     ...(described !== undefined && { description: described.value[r.locale] }),
@@ -70,9 +75,9 @@ function bodyOf(body: PowerBody, r: Reader): BodyView {
   }
 }
 
-function seatOf(seat: Seat, body: PowerBody, r: Reader): SeatView {
+function seatOf(seat: ReaderSeat, r: Reader): SeatView {
   const title = seat.title[r.locale]
-  const holder = holderOf(seat, body, r)
+  const holder = holderOf(seat, r)
   if (holder === undefined) {
     return { title, state: 'unknown' }
   }
@@ -97,11 +102,7 @@ function seatOf(seat: Seat, body: PowerBody, r: Reader): SeatView {
  * character's own page (`seatsHeldBy`) both ask here, so the two can never
  * disagree on who holds what.
  */
-function holderOf(
-  seat: Seat,
-  body: PowerBody,
-  r: Reader,
-): Entity | null | undefined {
+function holderOf(seat: ReaderSeat, r: Reader): Entity | null | undefined {
   // A holder the reader's source does not tell is not in their archive at
   // all, so that change never happened for them and the source's own last
   // holder stays. A mistyped id is caught by `bodyFaults`, not here.
@@ -109,9 +110,7 @@ function holderOf(
     (entry) =>
       (entry.value === null
         || r.archive.getCharacter(entry.value) !== undefined)
-      && [body, seat.told].every((owner) =>
-        r.sees(r.archive.gateOf(entry, owner)),
-      ),
+      && r.sees(entry.gate),
   )
   if (holding === undefined) {
     return undefined
@@ -124,11 +123,7 @@ function holderOf(
   // fogged, neither the old holder nor the new.
   const character = r.archive.getCharacter(holding.value)
 
-  return (
-      character !== undefined && r.sees(r.archive.gateOf(holding, character))
-    ) ?
-      character
-    : undefined
+  return character !== undefined && r.sees(character) ? character : undefined
 }
 
 /**
@@ -146,10 +141,10 @@ export function seatsHeldBy(entity: Entity, r: Reader): SeatLink[] {
 }
 
 /** The seats of one body a character holds at the bookmark. */
-function heldIn(body: PowerBody, entity: Entity, r: Reader): SeatLink[] {
+function heldIn(body: ReaderBody, entity: Entity, r: Reader): SeatLink[] {
   const held: SeatLink[] = []
   for (const seat of body.seats) {
-    if (!r.sees(seat.told) || holderOf(seat, body, r)?.id !== entity.id) {
+    if (!r.sees(seat.told) || holderOf(seat, r)?.id !== entity.id) {
       continue
     }
     held.push({
@@ -163,16 +158,16 @@ function heldIn(body: PowerBody, entity: Entity, r: Reader): SeatLink[] {
 }
 
 /** Whether the reader has met a body and not yet seen it end. */
-function stands(body: PowerBody, r: Reader): boolean {
+function stands(body: ReaderBody, r: Reader): boolean {
   return r.sees(body) && (body.ended === undefined || !r.sees(body.ended))
 }
 
 /** A chain's or a crew's name, which its seat titles do not say. */
-function nameIfUntold(body: PowerBody, r: Reader): Pick<SeatLink, 'body'> {
+function nameIfUntold(body: ReaderBody, r: Reader): Pick<SeatLink, 'body'> {
   return body.kind === 'council' ? {} : { body: labelOf(body, r) }
 }
 
 /** A body's name as the pages print it. */
-function labelOf(body: PowerBody, r: Reader): string {
+function labelOf(body: ReaderBody, r: Reader): string {
   return groupLabel(body.id, r)
 }

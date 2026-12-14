@@ -94,14 +94,14 @@ function storyOf(entity: Entity, r: Reader): FruitStory {
 /**
  * The drawings of an open fruit the reader has reached, oldest first: the
  * fruit and its power, then each redrawing whose gate, the later of its own
- * and the fruit's (`gateOf`), the reader has passed. The same entries
+ * and the fruit's (`withFeatures`), the reader has passed. The same entries
  * `drawingOf` picks the last of, so the last here is the drawing the stage
  * already holds. Empty while only the first is reached: there is nothing to
  * switch between, and the page then sends the one drawing it always did.
  */
 function drawingsOf(entity: Entity, r: Reader): FruitDrawing[] {
   const reached = (r.archive.fruitRedrawn[entity.id] ?? []).filter((entry) =>
-    r.sees(r.archive.gateOf(entry, entity)),
+    r.sees(entry.gate),
   )
   if (reached.length === 0) {
     return []

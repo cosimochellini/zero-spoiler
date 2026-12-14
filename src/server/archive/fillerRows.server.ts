@@ -98,7 +98,7 @@ export function arcGateOf(arc: Entity | undefined): Gated {
 }
 
 /** When a reader reaches an entry, in both units. */
-function gateOf(entry: FillerEntry, r: Looker): Gated {
+function entryGateOf(entry: FillerEntry, r: Looker): Gated {
   const arc = canonArcOf(positionOf(entry), r)
 
   return {
@@ -117,7 +117,7 @@ function placeOf(entry: FillerEntry): FillerPlace {
 export function rowOf({ entry, index }: Indexed, look: Looker): FillerRowView {
   return {
     ...placeOf(entry),
-    ...gateOf(entry, look),
+    ...entryGateOf(entry, look),
     handle: indexHandle(index, look.archive),
     kind: entry.kind,
     title: entry.title[look.locale],
@@ -129,7 +129,7 @@ export function rowOf({ entry, index }: Indexed, look: Looker): FillerRowView {
 /** An entry, open or covered, for this reader. */
 export function slotOf(item: Indexed, look: Looker): FillerSlot {
   const { entry, index } = item
-  const gate = gateOf(entry, look)
+  const gate = entryGateOf(entry, look)
   if (look.sees(gate)) {
     return { open: true, record: rowOf(item, look) }
   }

@@ -211,7 +211,7 @@ function chartOf(
 /**
  * The drawings of an open place or ship the reader has reached, oldest first
  * in the reader's unit: its first drawing, then each redrawing whose gate,
- * the later of its own and the record's (`gateOf`), the reader has passed.
+ * the later of its own and the record's (`reachedOf`), the reader has passed.
  * The same entries `drawingOf` picks the last of, so the last here is the
  * drawing the plate already holds. Empty while only the first is reached:
  * one drawing is not a change.
@@ -234,7 +234,7 @@ function drawingsOf(entity: Entity, r: Reader): PlaceDrawing[] {
 
 /**
  * The later visits to a place the reader has reached, oldest first: each at
- * the later of its own pair and the place's (`gateOf`), so a visit past the
+ * the later of its own pair and the place's (`withFeatures`), so a visit past the
  * bookmark, or its note, is never sent.
  */
 function visitsOf(entity: Entity, r: Reader): VisitView[] {
@@ -244,10 +244,9 @@ function visitsOf(entity: Entity, r: Reader): VisitView[] {
     return reached
   }
 
-  for (const visit of visits) {
-    const gate = r.archive.gateOf(visit, entity)
+  for (const { gate, value } of visits) {
     if (r.sees(gate)) {
-      reached.push({ ...gate, note: visit.value[r.locale] })
+      reached.push({ ...gate, note: value[r.locale] })
     }
   }
 

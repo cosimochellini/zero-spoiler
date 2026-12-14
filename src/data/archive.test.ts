@@ -2,6 +2,7 @@ import { byNumber, byString } from 'sort-es'
 import { describe, expect, it } from 'vitest'
 
 import { vouches } from '~/data/chapterTable'
+import type { PowerBody } from '~/data/features'
 import { toldIn } from '~/data/reveal'
 import { archiveIn } from '~/data/source'
 import type {
@@ -277,6 +278,54 @@ function visitsOf(archive: SeriesArchive): PlaceVisits[] {
 
     return visits.length === 0 ? [] : { place, visits }
   })
+}
+
+/** A dated fact outside the timelines, with its sources and its records'. */
+interface OwnedSources {
+  label: string
+  sources: (Source | undefined)[]
+}
+
+/** A body's description versions, seats and holdings, with their sources. */
+function bodySources(body: PowerBody): OwnedSources[] {
+  return [
+    ...body.description.map((version) => ({
+      label: `${body.id} description @${String(version.episode)}`,
+      sources: [version.source, body.source],
+    })),
+    ...body.seats.flatMap(({ holders, title, told }) => [
+      {
+        label: `${body.id} ${title.en} told`,
+        sources: [told.source, body.source],
+      },
+      ...holders.map((holding) => ({
+        label: `${body.id} ${title.en} @${String(holding.episode)}`,
+        sources: [holding.source, told.source, body.source],
+      })),
+    ]),
+  ]
+}
+
+/** Every visit, fruit redrawing, description and holding, with its sources. */
+function ownedSources(archive: SeriesArchive): OwnedSources[] {
+  const { fruits, power } = archive.features
+  const redrawings = Object.entries(fruits?.fruitRedrawn ?? {})
+
+  return [
+    ...visitsOf(archive).flatMap(({ place, visits }) =>
+      visits.map((visit) => ({
+        label: `${place.id} visit @${String(visit.episode)}`,
+        sources: [visit.source, place.source],
+      })),
+    ),
+    ...redrawings.flatMap(([id, entries]) =>
+      entries.map((entry) => ({
+        label: `${id} redrawing @${String(entry.episode)}`,
+        sources: [entry.source, fruits?.getFruit(id)?.source],
+      })),
+    ),
+    ...(power?.bodies ?? []).flatMap((body) => bodySources(body)),
+  ]
 }
 
 describe.each(LOADED_SERIES)(
@@ -612,6 +661,22 @@ describe.each(LOADED_SERIES)(
           && owner.source !== undefined
           && entry.source !== owner.source,
       ).map(({ label }) => label)
+
+      expect(crossed).toStrictEqual([])
+    })
+
+    it('tells no other dated fact by a source its record does not', () => {
+      // A visit, a fruit's redrawing, a body's description and a seat's
+      // holding open at the later of their own gate and their records', so
+      // their sources may only agree (`withFeatures` throws otherwise); a
+      // seat told by one source sits in a body told by both or by the same.
+      const crossed = ownedSources(archive)
+        .filter(({ sources }) => {
+          const told = new Set(sources.filter(Boolean))
+
+          return told.size > 1
+        })
+        .map(({ label }) => label)
 
       expect(crossed).toStrictEqual([])
     })
