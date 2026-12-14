@@ -57,8 +57,11 @@ export interface RecordPageOptions<K extends keyof Extras, V, S> {
   kind: K
   /** What an open page of this kind shows beside its slot. */
   open: () => Extras[K]
-  /** What a covered page shows too: a place's index and total. */
-  shown?: S
+  /**
+   * What a covered page shows too: a place's index and total. Built only
+   * when the page is drawn, never for its lift (`liftedSlot`).
+   */
+  shown?: () => S
   slot: (seen: Entity, r: Reader) => V
 }
 
@@ -80,8 +83,21 @@ export function recordPage<
     // type the whole detail as perhaps without it.
     detail: Object.assign(
       { ...pageUnit(r), slot: r.slot(page.entity, page.slot) },
-      page.shown,
+      page.shown?.(),
       r.sees(page.entity) ? page.open() : COVERED[page.kind](),
     ),
   }
+}
+
+/**
+ * A record page's slot opened for its one record, as "Show anyway" lifts it:
+ * the record as the page draws it, built from the page's own description,
+ * and nothing else of the page. The reader lifting it has chosen to see it,
+ * so it is drawn whatever the bookmark; no extras, no head.
+ */
+export function liftedSlot<K extends keyof Extras, V, S>(
+  page: RecordPageOptions<K, V, S>,
+  r: Reader,
+): V {
+  return page.slot(page.entity, r)
 }
