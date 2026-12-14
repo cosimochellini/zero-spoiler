@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import type { Entity } from '~/data/types'
 import type { Locale } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { DebutView } from '~/lib/view/debut'
@@ -155,6 +156,43 @@ describe('Zoro’s page, at episode 2 and chapter 3', () => {
     expect(debut?.places).toStrictEqual([
       { id: 'shells-town', name: 'Sheltz Town' },
     ])
+  })
+})
+
+/** An arc no series files, opening at this episode and chapter. */
+function plantedArc(id: string, atEpisode: number, atChapter: number): Entity {
+  return {
+    id,
+    kind: 'arc',
+    name: { en: id, it: id },
+    summary: { en: id, it: id },
+    visual: { art: id, tint: 'orange' },
+    revealedAtEpisode: atEpisode,
+    revealedAtChapter: atChapter,
+  }
+}
+
+describe('a debut whose arc at the point is covered', () => {
+  // Two arcs planted round Zoro's 2 / 3: one at episode 2 that the manga
+  // reaches at chapter 4, one at chapter 3 that the anime reaches at
+  // episode 3. The arc at his point is covered in either unit, and the page
+  // names none rather than Romance Dawn (owner, 2026-12-14).
+  it('names no arc, not an earlier one the reader has seen', () => {
+    const { archive } = loadedSeries('one-piece')
+    const crossed = {
+      ...archive,
+      arcs: [
+        ...archive.arcs,
+        plantedArc('anime-first', 2, 4),
+        plantedArc('manga-first', 3, 3),
+      ],
+    }
+    const id = 'roronoa-zoro'
+    const r = pageReader(crossed, null, { id, locale: 'en' })
+    const debut = characterPage(id, r)?.detail.debut
+
+    expect(debut).toBeDefined()
+    expect(debut?.arc).toBeUndefined()
   })
 })
 

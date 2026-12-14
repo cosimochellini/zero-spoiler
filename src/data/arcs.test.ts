@@ -102,6 +102,11 @@ describe('the arc at a point', () => {
     expect(idsIn(table.route.episode)).toStrictEqual(['filed', 'saga'])
     expect(table.at('episode', 7)?.id).toBe('saga')
     expect(table.byId.has('saga')).toBe(false)
+    // The heading ends the stretch of the paged arc before it.
+    expect(table.byId.get('filed')?.stretch).toStrictEqual({
+      episode: { first: 1, last: 5 },
+      chapter: { first: 1, last: 7 },
+    })
     expect(table.arcs.map(({ arc: { id } }) => id)).toStrictEqual(['filed'])
   })
 })
