@@ -111,6 +111,8 @@ const SAMPLES = {
     characters: 'gon-freecss',
     places: 'heavens-arena',
     abilities: 'battle-waltz',
+    // Open at ep 75 with all three bands and the stories (#2001).
+    arcs: 'yorknew-city-arc',
     indexes: ['ranks'],
   },
   'game-of-thrones': { ep: 35, characters: 'jon-snow', places: 'winterfell' },

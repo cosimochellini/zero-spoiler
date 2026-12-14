@@ -4,7 +4,6 @@ import { useServerFn } from '@tanstack/react-start'
 import { type ReactElement, useCallback } from 'react'
 
 import { ArcBands } from '~/components/ArcBands'
-import { spanWords } from '~/components/arcSpan'
 import { VisitorBanner } from '~/components/VisitorBanner'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import { readPlain } from '~/lib/plain'
@@ -26,12 +25,10 @@ import {
 } from '~/routes/$series/$locale/-found'
 import { usePeek } from '~/routes/$series/$locale/-peek'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
-import {
-  GlowingArt,
-  RecordStage,
-  type StageChip,
-} from '~/routes/$series/$locale/-stage'
+import { GlowingArt, RecordStage } from '~/routes/$series/$locale/-stage'
 import { liftArc, loadArc, loadArcBands, loadArcStories } from '~/server/api'
+
+import { arcChips } from './-chips'
 
 export const Route = createFileRoute('/$series/$locale/arcs/$id')({
   beforeLoad: ({ context }) => {
@@ -113,14 +110,7 @@ function ArcStage({ slot }: ArcStageProps): ReactElement {
   return (
     <RecordStage
       art={(record) => <GlowingArt record={record} />}
-      chips={(record) => {
-        const chips: StageChip[] = [{ accent: true, label: record.saga }]
-        if (record.span !== undefined) {
-          const { label, value } = spanWords(t, record.span, { mode, series })
-          chips.push({ label: `${label} ${value}` })
-        }
-        return chips
-      }}
+      chips={(record) => arcChips(t, record, { mode, series })}
       fogged={{
         description: threshold('arc.foggedDescription', gate),
         name: t('arc.foggedName'),
