@@ -85,3 +85,16 @@ export function recordPage<
     ),
   }
 }
+
+/**
+ * A record page's slot opened for its one record, as "Show anyway" lifts it:
+ * the record as the page draws it, built from the page's own description,
+ * and nothing else of the page. The reader lifting it has chosen to see it,
+ * so it is drawn whatever the bookmark; no extras, no head.
+ */
+export function liftedSlot<K extends keyof Extras, V, S>(
+  page: RecordPageOptions<K, V, S>,
+  r: Reader,
+): V {
+  return page.slot(page.entity, r)
+}

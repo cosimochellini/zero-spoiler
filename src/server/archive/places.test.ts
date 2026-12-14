@@ -89,8 +89,8 @@ describe('the sea chart in the places payload', () => {
     })
   })
 
-  it('has no point for a record that is not a place', () => {
-    expect(peekPort(handleOf('monkey-d-luffy'), 'en', null)?.chart).toBeNull()
+  it('lifts nothing for a record that is not a place', () => {
+    expect(peekPort(handleOf('monkey-d-luffy'), 'en', null)).toBeUndefined()
   })
 })
 
