@@ -106,19 +106,25 @@ export function placeRecord(
     return undefined
   }
 
-  const order = r.order(r.archive.places)
-  const index = order.findIndex((place) => place.id === id)
+  // Sorted once, and only when the page is drawn: a lift draws neither.
+  let order: Entity[] | undefined
+  const ordered = (): Entity[] => (order ??= r.order(r.archive.places))
 
   return {
     kind: 'place',
     entity,
     head: PLACE_HEAD,
     slot: portOf,
-    shown: { index, total: order.length },
+    shown: () => ({
+      index: ordered().findIndex((place) => place.id === id),
+      total: ordered().length,
+    }),
     // A series without the world map has none to draw.
     open: () => ({
       chart:
-        r.archive.series.features.worldMap ? chartOf(entity, order, r) : null,
+        r.archive.series.features.worldMap ?
+          chartOf(entity, ordered(), r)
+        : null,
       drawings: drawingsOf(entity, r),
       visits: visitsOf(entity, r),
       natives: nativesFor(entity, r),

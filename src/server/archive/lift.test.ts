@@ -7,9 +7,19 @@ import type { EntityKind } from '~/lib/view/records'
 import { recordPageOf } from '~/test/gates'
 import { LOADED_SERIES, type LoadedSeries } from '~/test/series'
 
+import { abilityRecord } from './abilities.server'
+import { arcRecord } from './arcs.server'
+import { fruitRecord } from './fruitPage.server'
 import { handleOf } from './handle.server'
+import { characterRecord } from './pages.server'
 import { type Payload, payloadsFor } from './payloads.server'
+import { placeRecord, shipRecord } from './placePage.server'
 import { type Reader, readerFor } from './reader.server'
+import {
+  type Extras,
+  liftedSlot,
+  type RecordPageOptions,
+} from './recordPage.server'
 
 /**
  * "Show anyway" on a record's own page lifts the record through that page's
@@ -25,6 +35,35 @@ const PAGE_LIFT: Record<EntityKind, string> = {
   fruit: 'liftFruit',
   place: 'liftPort',
   ship: 'liftShip',
+}
+
+/** Each kind's page, as its loader describes it. */
+const DESCRIBE: Record<
+  EntityKind,
+  (
+    id: string,
+    r: Reader,
+  ) => RecordPageOptions<keyof Extras, unknown, object> | undefined
+> = {
+  ability: abilityRecord,
+  arc: arcRecord,
+  character: characterRecord,
+  fruit: fruitRecord,
+  place: placeRecord,
+  ship: shipRecord,
+}
+
+/**
+ * A covered record's page slot opened for it, as the reader would see it at
+ * their own bookmark, so the records it mentions keep their own fog. Not
+ * the lift's own code path: the description, then its slot.
+ */
+function openedFor(entity: Entity, r: Reader): unknown {
+  const page = DESCRIBE[entity.kind](entity.id, r)
+  if (page === undefined) {
+    throw new Error(`${entity.id} has a page but no description`)
+  }
+  return liftedSlot(page, r)
 }
 
 /** A payload of the list, or the test is wrong. */
@@ -86,6 +125,28 @@ describe.each(LOADED_SERIES)('lifting a record in $slug', (series) => {
           lift.run(r.bookmark, r.locale, handle),
           `${entity.id} at ${JSON.stringify(r.bookmark)} in ${r.locale}`,
         ).toStrictEqual(slot.record)
+        checked++
+      }
+    }
+    expect(checked).toBeGreaterThan(0)
+  }, 60_000)
+
+  it('lifts a covered record as its page would draw it opened, with its own id', () => {
+    let checked = 0
+    for (const r of readersOf(series)) {
+      for (const entity of r.archive.entities) {
+        if (recordPageOf(entity.id, r)?.detail.slot.open !== false) {
+          continue
+        }
+        const lift = payloadNamed(payloads, PAGE_LIFT[entity.kind])
+        const lifted = lift.run(
+          r.bookmark,
+          r.locale,
+          handleOf(entity.id, r.archive),
+        )
+        const where = `${entity.id} at ${JSON.stringify(r.bookmark)} in ${r.locale}`
+        expect(lifted, where).toMatchObject({ id: entity.id })
+        expect(lifted, where).toStrictEqual(openedFor(entity, r))
         checked++
       }
     }
