@@ -216,6 +216,24 @@ export function recordIn(archive: SeriesArchive, id: string): Entity {
   return record
 }
 
+/** A table's row or a module's record: all `recordIds` reads of either. */
+export interface Listed {
+  id: string
+  kind?: string
+}
+
+/**
+ * The record ids a table lists, or a module files, sorted: the two sides of a
+ * test's "files exactly these records". An arc's own record is left out,
+ * `arcs.test.ts` lists those.
+ */
+export function recordIds(rows: Listed[]): string[] {
+  return rows
+    .filter(({ kind }) => kind !== 'arc')
+    .map(({ id }) => id)
+    .toSorted((a, b) => a.localeCompare(b))
+}
+
 /** A record page of any kind, a ship's detail read as any other's. */
 export interface AnyRecordPage {
   detail: Debuted & { slot: Slot<unknown> }

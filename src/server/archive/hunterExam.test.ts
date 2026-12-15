@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
 import { toldIn } from '~/data/reveal'
+import { hunterExam } from '~/data/series/hunter-x-hunter/records/hunter-exam'
+import { trickTower } from '~/data/series/hunter-x-hunter/records/trick-tower'
+import { zevil } from '~/data/series/hunter-x-hunter/records/zevil'
 import type { Entity, LocalizedText, Opened } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
@@ -8,7 +11,12 @@ import { thresholdIn } from '~/lib/progress/spoiler'
 import { foldName, matchFolded } from '~/lib/search/fold'
 import type { RecordView, SearchableCharacter, Slot } from '~/lib/view/records'
 import { leaksOf } from '~/test/fog'
-import { bookmarkAt as bookmark, gateCases, recordIn } from '~/test/gates'
+import {
+  bookmarkAt as bookmark,
+  gateCases,
+  recordIds,
+  recordIn,
+} from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { onboardingPage } from './onboarding.server'
@@ -27,8 +35,18 @@ const series = loadedSeries('hunter-x-hunter')
 const { archive } = series
 const leaksIn = leaksOf(series)
 
-// The named scenes of episodes 3–6 / chapters 5–12, not the wiki debut floors.
+// The named scenes of episodes 1–6 / chapters 1–12, not the wiki debut floors;
+// the first eight rows' scenes are their debuts too (Hunter x Hunter Wiki
+// infoboxes and the Episode 1–2 and Chapter 1–4 summaries, read 2026-12-15).
 const RECORDS = [
+  { id: 'gon-freecss', episode: 1, chapter: 1, kind: 'character' },
+  { id: 'mito-freecss', episode: 1, chapter: 1, kind: 'character' },
+  { id: 'whale-island', episode: 1, chapter: 1, kind: 'place' },
+  { id: 'leorio-paradinight', episode: 1, chapter: 2, kind: 'character' },
+  { id: 'kurapika', episode: 1, chapter: 2, kind: 'character' },
+  { id: 'katzo', episode: 1, chapter: 2, kind: 'character' },
+  { id: 'dolle-harbor', episode: 2, chapter: 3, kind: 'place' },
+  { id: 'kiriko', episode: 2, chapter: 4, kind: 'character' },
   { id: 'tonpa', episode: 3, chapter: 5, kind: 'character' },
   { id: 'hisoka', episode: 3, chapter: 5, kind: 'character' },
   { id: 'todo', episode: 3, chapter: 5, kind: 'character' },
@@ -164,7 +182,18 @@ function filedAt(id: string, r: Reader): Slot<RecordView>[] | undefined {
   return page.detail.slot.record.dossier?.filedHere
 }
 
+// Trick Tower and Zevil Island file their own records, listed by their tests.
+const LATER = new Set(
+  [...trickTower.entries, ...zevil.entries].map(({ id }) => id),
+)
+
 describe('the Hunter Exam’s first two phases', () => {
+  it('files exactly these records', () => {
+    expect(
+      recordIds(hunterExam.entries.filter(({ id }) => !LATER.has(id))),
+    ).toStrictEqual(recordIds([...RECORDS]))
+  })
+
   it('gives a new visitor the exam and its five leads without later records', () => {
     const demo = onboardingPage(null, readerFor(archive, null, 'en'))
 

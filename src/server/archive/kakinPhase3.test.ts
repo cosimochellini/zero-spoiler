@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
+import { KAKIN_PHASE_THREE } from '~/data/series/hunter-x-hunter/records/kakin-phase-3'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import { opened, recordIn } from '~/test/gates'
+import { opened, recordIds, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage, drawingsFor, relationshipsPage } from './pages.server'
@@ -33,16 +34,9 @@ const CHARACTERS = [
   ['gantai', 383],
   ['tamazo', 383],
   ['ridge', 383],
+  // #1142: filed with this phase, named in the one before.
+  ['vergei', 361],
 ] as const
-
-// #1143: records filed later whose gate moves to a scene in this window;
-// their first relationships stay at the later chapters that tell them.
-const MOVED = [
-  { id: 'cleapatro', chapter: 371 },
-  { id: 'coventoba', chapter: 374 },
-  { id: 'hinrigh', chapter: 378 },
-  { id: 'morena', chapter: 378 },
-]
 
 // #1143: the status each new record opens with at its gate. Hanzo kills
 // Tuffdy in the chapter that names him; Wolfe died at 373.
@@ -84,6 +78,14 @@ const DEATHS = [
 
 const CASES = CHARACTERS.map(([id, chapter]) => ({ id, chapter }))
 
+// Records filed in a later phase that are named in this window are listed
+// by that phase's test.
+describe('Kakin phase 3’s records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(KAKIN_PHASE_THREE.entries)).toStrictEqual(recordIds(CASES))
+  })
+})
+
 describe.each(LOCALES)('Kakin phase 3 in %s', (locale) => {
   const read = (bookmark: Bookmark): Reader =>
     readerFor(archive, bookmark, locale)
@@ -109,16 +111,6 @@ describe.each(LOCALES)('Kakin phase 3 in %s', (locale) => {
         expect(archive.reachedOf(before, owner, field)).toStrictEqual([])
         expect(archive.reachedOf(reached, owner, field)).toHaveLength(1)
       }
-    },
-  )
-
-  it.each(MOVED)(
-    'opens $id and its drawing at chapter $chapter',
-    ({ id, chapter }) => {
-      expect(opened(id, read({ mode: 'chapter', chapter: chapter - 1 }))).toBe(
-        false,
-      )
-      expect(opened(id, read({ mode: 'chapter', chapter }))).toBe(true)
     },
   )
 
@@ -158,7 +150,7 @@ describe.each(LOCALES)('Kakin phase 3 in %s', (locale) => {
     { mode: 'episode', episode: 148 },
     { mode: 'season', season: 6, episode: 12 },
   ])('anime bookmark $mode', (bookmark) => {
-    it.each([...CASES, ...MOVED])('omits $id from the anime', ({ id }) => {
+    it.each(CASES)('omits $id from the anime', ({ id }) => {
       const reader = read(bookmark)
 
       expect(characterPage(id, reader)).toBeUndefined()

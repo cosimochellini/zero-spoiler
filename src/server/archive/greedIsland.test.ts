@@ -1,11 +1,13 @@
 import { describe, expect, it } from 'vitest'
 
+import { greedIsland } from '~/data/series/hunter-x-hunter/records/greed-island'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import {
   bookmarkAt as at,
   gateCases,
   opened,
+  recordIds,
   recordIn,
   stageMissedAt,
 } from '~/test/gates'
@@ -173,7 +175,22 @@ const ARRIVAL = [
   { id: 'list', episode: 75, chapter: 184, source: 'chapter' },
   { id: 'eta', episode: 75, chapter: 184, source: 'chapter' },
   { id: 'elena', episode: 75, chapter: 184, source: 'chapter' },
+  // The alliances against Genthru's bombers.
+  { id: 'genthru', episode: 65, chapter: 144, source: 'chapter' },
+  { id: 'jispa', episode: 65, chapter: 144, source: 'chapter' },
+  { id: 'razor', episode: 67, chapter: 145, source: undefined },
+  { id: 'dorias', episode: 66, chapter: 151, source: 'chapter' },
+  { id: 'soufrabi', episode: 67, chapter: 155, source: undefined },
+  { id: 'aiai', episode: 68, chapter: 159, source: 'episode' },
 ]
+
+describe('the Greed Island records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(greedIsland.entries)).toStrictEqual(
+      recordIds([...RECORDS, ...ARRIVAL]),
+    )
+  })
+})
 
 const NAMED_CASES = gateCases(ARRIVAL, archive.series)
 const OTHER_SOURCE_CASES = ARRIVAL.flatMap((record) =>
@@ -441,5 +458,17 @@ describe.each(LOCALES)('Kosofftro’s manga-only death in %s', (locale) => {
     expect(before['kosofftro']).toBeDefined()
     expect(before).toStrictEqual(drawingsFor(['kosofftro'], read(132)))
     expect(drawingsFor(['kosofftro'], read(144))).not.toStrictEqual(before)
+  })
+})
+
+describe.each(LOCALES)('manga naming evidence in %s', (locale) => {
+  it('opens Jispa already deceased with his reached relationship', () => {
+    const jispa = recordIn(archive, 'jispa')
+    const reader = readerFor(archive, at('chapter', 144), locale)
+    const status = archive.latestOf(reader, jispa, 'status')
+    const people = relationshipsOf(jispa, reader).map(({ person }) => person.id)
+
+    expect(status).toBe('deceased')
+    expect(people).toContain('genthru')
   })
 })

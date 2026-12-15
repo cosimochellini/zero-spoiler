@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest'
 
 import { HUNTER_X_HUNTER_ARCHIVE as archive } from '~/data/series/hunter-x-hunter/archive'
+import { finalPhase } from '~/data/series/hunter-x-hunter/records/final-phase'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
+import { recordIds } from '~/test/gates'
 
 import { characterPage, drawingsFor, shelvesPage } from './pages.server'
 import { readerFor } from './reader.server'
@@ -45,6 +47,10 @@ function entityOf(id: string): Entity {
 }
 
 describe('the Hunter Exam Final Phase', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(finalPhase.entries)).toStrictEqual(recordIds([...CASES]))
+  })
+
   it.each(['episode', 'chapter'] as const)(
     'withholds the disguise connection before its %s reveal',
     (mode) => {
