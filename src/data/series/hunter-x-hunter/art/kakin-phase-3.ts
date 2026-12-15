@@ -95,7 +95,7 @@ const PIANO: Stroke[] = [
 /** The keyboard in 3/4 at the piano's left end, under its fallboard. */
 const PIANO_KEYBED = 'M8 114 L32 106 V116 L8 124 Z'
 
-export const KAKIN_PHASE_THREE_DRAWINGS = {
+export const KAKIN_PHASE_3_DRAWINGS = {
   // A telephone on its base, the receiver in tint resting on the cradle and
   // its coiled cord down the side: Vergei is first heard over the phone,
   // calling Kurapika from Marayam's hidden room, chapters 373 and 374. The
@@ -571,7 +571,7 @@ export const KAKIN_PHASE_THREE_DRAWINGS = {
 } satisfies Drawings
 
 /** The Kakin records of phase 3 whose drawing changes after they open. */
-export const kakinPhaseThreeRedrawn: Redrawings = {
+export const kakinPhase3Redrawn: Redrawings = {
   theta: [
     // The same head and suit (`THETA`), the scratch under the bandage now
     // spreading across her cheek like an infection: the beast's brand for

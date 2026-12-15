@@ -84,7 +84,7 @@ function classmate(pair: Pair, partner: string): Dossier {
 }
 
 /** Manga-only records whose naming scenes fall in chapters 358–370. */
-export const KAKIN_PHASE_TWO: Pick<HunterSaga, 'dossiers' | 'entries'> = {
+export const KAKIN_PHASE_2: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   entries: [
     {
       id: 'tokarine',

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { KAKIN_PHASE_TWO } from '~/data/series/hunter-x-hunter/records/kakin-phase-2'
+import { KAKIN_PHASE_2 } from '~/data/series/hunter-x-hunter/records/kakin-phase-2'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { opened, recordIds, recordIn } from '~/test/gates'
@@ -45,7 +45,7 @@ const CASES = CHARACTERS.map(([id, chapter]) => ({ id, chapter }))
 // by that phase's test.
 describe('Kakin phase 2’s records', () => {
   it('files exactly these records', () => {
-    expect(recordIds(KAKIN_PHASE_TWO.entries)).toStrictEqual(recordIds(CASES))
+    expect(recordIds(KAKIN_PHASE_2.entries)).toStrictEqual(recordIds(CASES))
   })
 })
 

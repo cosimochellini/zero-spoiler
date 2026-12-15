@@ -9,7 +9,7 @@ import { KAKIN_PLACES } from './records/kakin-places'
 import type { HunterVocabulary } from './records/saga'
 import { TRICK_TOWER_PLACES } from './records/trick-tower'
 import { YORKNEW_CITY_PLACES } from './records/yorknew-city'
-import { ZOLDYCK_PLACES } from './zoldyckPlaces'
+import { ZOLDYCK_PLACES } from './records/zoldyck-places'
 
 /**
  * The log entry of every Hunter x Hunter place, by the place's id, in its own

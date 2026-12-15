@@ -258,9 +258,9 @@ const ART_SLICE = {
  * remove a file from a list when you fix it, never add one.
  */
 const SLICE_GRANDFATHERED = [
-  'src/data/series/hunter-x-hunter/art/chimera-ant-phase-five.ts',
-  'src/data/series/hunter-x-hunter/art/chimera-ant-phase-four.ts',
-  'src/data/series/hunter-x-hunter/art/chimera-ant-phase-three.ts',
+  'src/data/series/hunter-x-hunter/art/chimera-ant-phase-5.ts',
+  'src/data/series/hunter-x-hunter/art/chimera-ant-phase-4.ts',
+  'src/data/series/hunter-x-hunter/art/chimera-ant-phase-3.ts',
   'src/data/series/hunter-x-hunter/art/chimera-ant-returning.ts',
   'src/data/series/hunter-x-hunter/art/chimera-ant-squads.ts',
   'src/data/series/hunter-x-hunter/art/election.ts',
