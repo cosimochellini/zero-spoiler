@@ -5,7 +5,7 @@ import type { ReactElement } from 'react'
 import { ChartArt } from '~/components/ChartArt'
 import { EpisodeMark } from '~/components/EpisodeMark'
 import { styles } from '~/components/HomeFold.styles'
-import { useDeclares } from '~/components/useDeclares'
+import { useReadsPage } from '~/components/useReadsPage'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
 import {
   useBookmarkSeries,
@@ -96,8 +96,8 @@ interface ArcLinkProps {
 function ArcLink({ id }: ArcLinkProps): null | ReactElement {
   const t = useSeriesT()
   const params = useSeriesParams()
-  const declares = useDeclares()
-  if (!declares('arcs')) {
+  const reads = useReadsPage()
+  if (!reads('arcs')) {
     return null
   }
 

@@ -8,7 +8,7 @@ import {
   type RecordPage,
   SeatLinks,
 } from '~/components/CharacterFacts'
-import { useDeclares } from '~/components/useDeclares'
+import { useReadsPage } from '~/components/useReadsPage'
 import { useSeriesT, useT } from '~/i18n/LocaleContext'
 import {
   useBookmarkSeries,
@@ -210,12 +210,12 @@ interface ArcEntryProps {
  */
 function ArcEntry({ arc }: ArcEntryProps): ReactElement {
   const params = useSeriesParams()
-  const declares = useDeclares()
+  const reads = useReadsPage()
 
   return (
     <div {...stylex.props(styles.arc)}>
       <h3 {...stylex.props(styles.arcName)}>
-        {declares('arcs') ?
+        {reads('arcs') ?
           <Link
             params={{ ...params, id: arc.id }}
             to="/$series/$locale/arcs/$id"

@@ -698,7 +698,7 @@ to its page; and the welcome block. Every link names an arc already in the page,
 reached by the reader, so its page is open to them. Whether a reader gets arc
 pages at all is decided in the browser, from the public description and the
 bookmark (`readsPage` in `src/lib/progress/series.ts`, read through
-`useDeclares`): Game of Thrones declares `arcPages: 'show'`, so a book reader
+`useReadsPage`): Game of Thrones declares `arcPages: 'show'`, so a book reader
 gets no link, the debut keeps the season's shelf on the characters page, and an
 arc address is the plain 404. `src/server/archive/arcLinks.test.ts` holds that
 answer to the server's copy. Arcs have no social pictures yet (#2038). An arc

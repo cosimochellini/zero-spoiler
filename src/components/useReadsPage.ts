@@ -11,7 +11,7 @@ import { readsPage, type SeriesPage } from '~/lib/progress/series'
  * the bookmark the pages stand at. With no description (a bare test router,
  * never a series page) every page counts as declared.
  */
-export function useDeclares(): (page: SeriesPage) => boolean {
+export function useReadsPage(): (page: SeriesPage) => boolean {
   const described = useMatch({ from: '/$series', shouldThrow: false })?.context
     .series
   const bookmark = use(BookmarkContext)?.bookmark ?? null
