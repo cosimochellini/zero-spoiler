@@ -453,3 +453,45 @@ describe.each(FILED)('$slug coverage', ({ slug, filed }) => {
     ).toStrictEqual([])
   })
 })
+
+// Positive controls: the real data is green, so without these a rule or a
+// fault branch that stopped working would pass unseen.
+describe('the checks themselves', () => {
+  const filed = FILED.find(({ slug }) => slug === 'one-piece')?.filed
+  if (filed === undefined) {
+    throw new Error('One Piece is not loaded')
+  }
+  const luffy = 'monkey-d-luffy'
+
+  it('reports a story that reaches no dossier', () => {
+    const stray = { ...filed, chronicles: [{ [luffy]: [{ stray: true }] }] }
+
+    expect(RULES['chronicleAttached']?.(stray)).toStrictEqual([luffy])
+  })
+
+  it('reports a drawing the merge drops', () => {
+    const shadow = { ...filed, art: [{ [luffy]: [{ d: 'M0 0' }] }] }
+
+    expect(RULES['artIds']?.(shadow)).toStrictEqual([luffy])
+  })
+
+  it('reports each kind of fault', () => {
+    const { archive } = filed
+
+    expect(
+      faultsOf(archive, [[luffy], [luffy, 'nami']], {
+        'nami': '#1',
+        'nobody-at-all': '#1',
+        'gold-roger': '#1',
+      }),
+    ).toStrictEqual([
+      `${luffy}: fill the gap, or waive it with its issue`,
+      'nobody-at-all: not in the series',
+      'nobody-at-all: complies, drop the waiver',
+      'gold-roger: complies, drop the waiver',
+    ])
+    expect(faultsOf(archive, [[], []], '#1')).toStrictEqual([
+      'nothing breaks it: drop the waiver',
+    ])
+  })
+})
