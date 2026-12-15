@@ -200,12 +200,16 @@ function isStage(entry: unknown): entry is Stage {
  */
 function lost(archive: SeriesArchive, id: string, entries: unknown[]): boolean {
   const entity = archive.getEntity(id)
+  if (entries.some((entry) => !isStage(entry))) {
+    // A season heading's drawing names no record but is one of the archive's.
+    const drawing: unknown = archive.drawings[id]
+    return (
+      (entity !== undefined || Object.hasOwn(archive.drawings, id))
+      && drawing !== entries
+    )
+  }
   if (entity === undefined) {
     return false
-  }
-  if (entries.some((entry) => !isStage(entry))) {
-    const drawing: unknown = archive.drawings[id]
-    return drawing !== entries
   }
   const merged = new Set<unknown>(
     archive.datedOf(entity, 'redrawing').map(({ value }) => value),
@@ -309,6 +313,8 @@ function exists(archive: SeriesArchive, id: string): boolean {
 
   return (
     archive.getEntity(record) !== undefined
+    // A Game of Thrones season is a built heading, not a record.
+    || archive.bookSections.some(({ arc }) => arc.id === record)
     || Object.keys(archive.series.features).includes(id)
   )
 }
@@ -384,7 +390,28 @@ describe('the coverage manifest', () => {
   })
 })
 
+/** The characters whose dossier holds more stories than the modules found. */
+function undiscovered({ archive, chronicles }: Filed): string[] {
+  return archive.characters
+    .filter(
+      (entity) =>
+        (archive.dossierOf(entity)?.chronicle?.length ?? 0)
+        > chronicles.reduce(
+          (sum, module) => sum + (module[entity.id]?.length ?? 0),
+          0,
+        ),
+    )
+    .map(({ id }) => id)
+}
+
 describe.each(FILED)('$slug coverage', ({ slug, filed }) => {
+  // The modules are found by name: a renamed or nested one would leave
+  // chronicleAttached and artIds checking nothing.
+  it('finds the modules behind every story and drawing', () => {
+    expect(filed.art.length).toBeGreaterThan(0)
+    expect(undiscovered(filed)).toStrictEqual([])
+  })
+
   it.each(RULE_NAMES)('%s', (rule) => {
     const breakers = RULES[rule]?.(filed) ?? []
 
