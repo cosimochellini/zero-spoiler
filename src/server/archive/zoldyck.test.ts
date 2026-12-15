@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest'
 
+import { zoldyck } from '~/data/series/hunter-x-hunter/records/zoldyck'
 import {
   bookmarkAt as at,
   gateCases,
   opened,
+  recordIds,
   stageMissedAt,
 } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
@@ -28,6 +30,12 @@ const RECORDS = [
   { id: 'kukuroo-mountain', episode: 22, chapter: 39 },
 ]
 const CASES = gateCases(RECORDS, archive.series)
+
+describe('the Zoldyck records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(zoldyck.entries)).toStrictEqual(recordIds(RECORDS))
+  })
+})
 
 describe.each(CASES)('$id in $locale by $unit', (row) => {
   it('opens the record and drawing at its named-scene gate, never before', () => {

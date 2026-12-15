@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest'
 
+import { KAKIN_PHASE_TWO } from '~/data/series/hunter-x-hunter/records/kakin-phase-2'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
-import { opened, recordIn } from '~/test/gates'
+import { opened, recordIds, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage, drawingsFor, relationshipsPage } from './pages.server'
-import { placePage } from './placePage.server'
 import { type Reader, readerFor } from './reader.server'
 
 const { archive } = loadedSeries('hunter-x-hunter')
@@ -37,19 +37,17 @@ const CHARACTERS = [
   ['sayird', 360],
   ['sevanti-hui-guo-rou', 360],
   ['kurton', 361],
-  ['vergei', 361],
 ] as const
 
 const CASES = CHARACTERS.map(([id, chapter]) => ({ id, chapter }))
 
-// #1142: records filed later whose gate moves to a scene in this window;
-// their first relationships stay at the later chapters that tell them.
-const MOVED = [
-  { id: 'bill', chapter: 360 },
-  { id: 'balsamilco', chapter: 363 },
-  { id: 'hashito', chapter: 366 },
-  { id: 'sakata', chapter: 366 },
-]
+// Records filed in a later phase that are named in this window are listed
+// by that phase's test.
+describe('Kakin phase 2’s records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(KAKIN_PHASE_TWO.entries)).toStrictEqual(recordIds(CASES))
+  })
+})
 
 // Each status the new records open with, or change to, at its pin.
 const STATUSES = [
@@ -117,16 +115,6 @@ describe.each(LOCALES)('Kakin phase 2 in %s', (locale) => {
     },
   )
 
-  it.each(MOVED)(
-    'opens $id and its drawing at chapter $chapter',
-    ({ id, chapter }) => {
-      expect(opened(id, read({ mode: 'chapter', chapter: chapter - 1 }))).toBe(
-        false,
-      )
-      expect(opened(id, read({ mode: 'chapter', chapter }))).toBe(true)
-    },
-  )
-
   it.each(STATUSES)(
     'gives $id the status $after at chapter $chapter',
     ({ id, chapter, before, after }) => {
@@ -179,27 +167,12 @@ describe.each(LOCALES)('Kakin phase 2 in %s', (locale) => {
     { mode: 'episode', episode: 148 },
     { mode: 'season', season: 6, episode: 12 },
   ])('anime bookmark $mode', (bookmark) => {
-    it.each([...CASES, ...MOVED])('omits $id from the anime', ({ id }) => {
+    it.each(CASES)('omits $id from the anime', ({ id }) => {
       const reader = read(bookmark)
 
       expect(characterPage(id, reader)).toBeUndefined()
       expect(drawingsFor([id], reader)).toStrictEqual({})
     })
-  })
-
-  it('opens the Black Whale at its chapter 342 naming, for manga readers only', () => {
-    const anime = placePage(
-      'black-whale',
-      read({ mode: 'episode', episode: 148 }),
-    )
-
-    expect(opened('black-whale', read({ mode: 'chapter', chapter: 341 }))).toBe(
-      false,
-    )
-    expect(opened('black-whale', read({ mode: 'chapter', chapter: 342 }))).toBe(
-      true,
-    )
-    expect(anime).toBeUndefined()
   })
 
   it('pins Momoze’s death at chapter 368', () => {

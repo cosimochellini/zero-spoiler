@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
+import { chimeraAnt } from '~/data/series/hunter-x-hunter/records/chimera-ant'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import { leaksOf } from '~/test/fog'
@@ -7,6 +8,7 @@ import {
   bookmarkAt as at,
   gateCases,
   opened,
+  recordIds,
   recordIn,
   stageMissedAt,
 } from '~/test/gates'
@@ -70,6 +72,14 @@ const PHASE_TWO: Row[] = [
   { id: 'meruem', episode: 92, chapter: 215, place: false },
   // Filed for the ranks page (#1447).
   { id: 'chimera-ant-queen', episode: 77, chapter: 187, place: false },
+  // The manga alone names it, at chapter 186; episode 76 only orders it.
+  {
+    id: 'kakin-empire',
+    episode: 76,
+    chapter: 186,
+    place: true,
+    source: 'chapter',
+  },
   { id: 'dr-lee', episode: 92, chapter: 215, place: false, source: 'chapter' },
   { id: 'chimera-ant-nest', episode: 78, chapter: 188, place: true },
   { id: 'd2-manufacturing-plant', episode: 82, chapter: 192, place: true },
@@ -150,6 +160,12 @@ const OPENING = [
   ...PHASE_FIVE,
 ]
 const CASES = gateCases(OPENING, archive.series)
+
+describe('the Chimera Ant records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(chimeraAnt.entries)).toStrictEqual(recordIds(OPENING))
+  })
+})
 /** The records one medium alone names, asked in the other medium. */
 const UNNAMED = [
   ...PHASE_TWO,

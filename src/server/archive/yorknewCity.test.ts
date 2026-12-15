@@ -1,11 +1,13 @@
 import { describe, expect, it } from 'vitest'
 
+import { yorknewCity } from '~/data/series/hunter-x-hunter/records/yorknew-city'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { RecordView, Slot } from '~/lib/view/records'
 import {
   bookmarkAt as at,
   gateCases,
   opened,
+  recordIds,
   recordIn,
   stageMissedAt,
 } from '~/test/gates'
@@ -20,6 +22,8 @@ import { type Reader, readerFor } from './reader.server'
 const { archive } = loadedSeries('hunter-x-hunter')
 const RECORDS = [
   { id: 'noko', episode: 37, chapter: 64, source: 'chapter' as const },
+  // Named from episode 1 and chapter 1; filed where he is first shown.
+  { id: 'ging-freecss', episode: 37, chapter: 66 },
   { id: 'melody', episode: 40, chapter: 68 },
   { id: 'basho', episode: 40, chapter: 68 },
   { id: 'baise', episode: 40, chapter: 68 },
@@ -57,6 +61,12 @@ const RECORDS = [
   { id: 'cemetery-building', episode: 42, chapter: 72 },
 ]
 const CASES = gateCases(RECORDS, archive.series)
+
+describe('the Yorknew City records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(yorknewCity.entries)).toStrictEqual(recordIds(RECORDS))
+  })
+})
 
 describe.each(CASES)('$id in $locale by $unit', (row) => {
   it('opens the record and drawing at its named scene, never before', () => {
