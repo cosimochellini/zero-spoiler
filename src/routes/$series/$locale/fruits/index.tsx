@@ -81,7 +81,7 @@ function FruitsPage(): ReactElement {
   const { filed, marquee, plates } = Route.useLoaderData()
   const { album, retry } = useFruitAlbum()
   // A reload deep in the album: back where the reader was once the plates
-  // are in, or at a saga's anchor (`../-scrollBack`).
+  // are in; a fresh visit to a saga's anchor: at it (`../-scrollBack`).
   useScrollBackOnceTall(true)
   useScrollToHashOnce()
 

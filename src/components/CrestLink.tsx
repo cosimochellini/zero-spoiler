@@ -21,9 +21,9 @@ import {
 } from '~/styles/tokens.stylex'
 
 export interface CrestLinkProps {
-  /** The character: a fruit's eater, an ability's user. */
   highlight: [number, number] | null
   more: number
+  /** The character: a fruit's eater, an ability's user. */
   person: EaterView
   /** The count of the others, said in full: "and 2 more characters…". */
   said: string

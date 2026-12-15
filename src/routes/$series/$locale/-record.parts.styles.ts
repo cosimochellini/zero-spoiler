@@ -4,7 +4,8 @@
  * the shell, and these are only a record page's, loaded with it.
  *
  * The dossier (`dossierStyles`) is a character's and a place's, with the
- * band heads under it; the stage (`stageStyles`) is every record's that sets
+ * band heads under it, and also every kind's debut band (`./-debut`) and
+ * the stage's log: a change here restyles those too; the stage (`stageStyles`) is every record's that sets
  * one drawing under the lights (a fruit, an ability, an arc), with its
  * bands. The two keep their own values (a lede's measure, a band head's
  * gap), so neither is folded into the other. The leading `-` keeps the file
