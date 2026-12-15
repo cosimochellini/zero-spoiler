@@ -17,6 +17,7 @@ import { type StageVeil, useStageVeil } from '~/components/useStageVeil'
 import { useT } from '~/i18n/LocaleContext'
 import { useThreshold } from '~/lib/progress/BookmarkContext'
 import type { CharacterDetail, Slot } from '~/lib/view/records'
+import { recordStyles } from '~/routes/$series/$locale/-record.styles'
 import { morphPart } from '~/styles/morph'
 
 import { styles } from './-$id.styles'
@@ -45,7 +46,7 @@ export function DossierDiptych({
   const veil = useStageVeil(detail.slot, peek)
 
   return (
-    <section {...stylex.props(styles.diptych, veil.stage)}>
+    <section {...stylex.props(recordStyles.diptych, veil.stage)}>
       <CrestPlate veil={veil} />
       <DossierColumn
         detail={detail}
@@ -65,14 +66,14 @@ function CrestPlate({ veil }: CrestPlateProps): ReactElement {
   return veil.drawing(
     // A bare seal under fog: the drawing and its colour stay out of the
     // served HTML along with the name.
-    <div {...stylex.props(styles.plate)}>
+    <div {...stylex.props(recordStyles.plate)}>
       <CharacterCrest />
     </div>,
     (record) => {
       return (
         <div
           {...stylex.props(
-            styles.plate,
+            recordStyles.plate,
             morphPart('character', record.id, 'art'),
           )}
         >
@@ -103,18 +104,22 @@ function DossierColumn({ detail, veil }: DossierColumnProps): ReactElement {
   const filed = detail.slot.open ? detail.slot.record : detail.slot.covered
 
   return (
-    <div {...stylex.props(styles.dossier)}>
+    <div {...stylex.props(recordStyles.dossier)}>
       <p {...stylex.props(bandStyles.meta)}>
-        <span {...stylex.props(styles.kind)}>{kindLabel(filed.kind)}</span>
+        <span {...stylex.props(recordStyles.kind)}>
+          {kindLabel(filed.kind)}
+        </span>
         <span {...stylex.props(bandStyles.episode)}>
           {threshold('character.opensAt', filed)}
         </span>
       </p>
 
       {veil.words(
-        <div {...stylex.props(styles.words)}>
-          <h1 {...stylex.props(styles.name)}>{t('character.foggedName')}</h1>
-          <p {...stylex.props(styles.summary)}>
+        <div {...stylex.props(recordStyles.words)}>
+          <h1 {...stylex.props(recordStyles.name)}>
+            {t('character.foggedName')}
+          </h1>
+          <p {...stylex.props(recordStyles.summary)}>
             {threshold('character.foggedDescription', filed)}
           </p>
         </div>,
@@ -140,10 +145,10 @@ interface DossierWordsProps {
 /** The name, the role, the sentence, the facts and the log entry. */
 function DossierWords({ detail, record }: DossierWordsProps): ReactElement {
   return (
-    <div {...stylex.props(styles.words)}>
+    <div {...stylex.props(recordStyles.words)}>
       <h1
         {...stylex.props(
-          styles.name,
+          recordStyles.name,
           morphPart('character', record.id, 'name'),
         )}
       >
@@ -152,10 +157,10 @@ function DossierWords({ detail, record }: DossierWordsProps): ReactElement {
       {record.role === undefined ? null : (
         <p {...stylex.props(styles.role)}>{record.role}</p>
       )}
-      <p {...stylex.props(styles.summary)}>{record.summary}</p>
+      <p {...stylex.props(recordStyles.summary)}>{record.summary}</p>
       <CharacterFacts facts={detail.facts} />
       {detail.log === null ? null : (
-        <p {...stylex.props(styles.entry)}>{detail.log}</p>
+        <p {...stylex.props(recordStyles.entry)}>{detail.log}</p>
       )}
     </div>
   )

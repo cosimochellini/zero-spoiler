@@ -3,8 +3,8 @@ import { Link } from '@tanstack/react-router'
 import type { ReactElement } from 'react'
 
 import { Marked } from '~/components/CharacterCard'
+import { CrestLink } from '~/components/CrestLink'
 import { OpenArt } from '~/components/FruitArt'
-import { FruitEater } from '~/components/FruitEater'
 import type { EaterMatch } from '~/components/recordMatches'
 import { useSeriesParams } from '~/lib/progress/BookmarkContext'
 import type { EaterView, RecordView } from '~/lib/view/records'
@@ -79,10 +79,10 @@ export function UsedTile({
         record={record}
       />
       {shown === undefined ? null : (
-        <FruitEater
-          eater={shown}
+        <CrestLink
           highlight={eater.highlight}
           more={more}
+          person={shown}
           said={said(more)}
         />
       )}

@@ -389,6 +389,23 @@ export const enDictionary = {
   'place.notFoundBody':
     'There is no place at this address. The places page lists all of them.',
 
+  // The ranks page (#1441), on the series whose `features.power` opens it.
+  // No group's name is here: each series' are its own, sent with their
+  // bodies only.
+  'nav.ranks': 'Ranks',
+  'character.ranks': 'Ranks',
+  'ranks.title': 'Ranks of the world',
+  'ranks.lede':
+    'The ranks of each group you have reached, and who holds them at your bookmark.',
+  'ranks.pageTitle': 'Ranks of the world | {series} | Zero Spoiler',
+  'ranks.pageDescription':
+    'Who holds each rank in the {series} world, each holder hidden until the chapter or episode that names them.',
+  'ranks.none': 'Nothing on this page is open at your bookmark.',
+  'ranks.vacant': 'Vacant',
+  'ranks.unknown': 'Under fog',
+  'ranks.ended': 'This group has been dissolved.',
+  'ranks.fogged': 'Other groups under fog',
+  'ranks.allFogged': 'Every group you have reached is under fog.',
   'arcs.here': 'You are here',
 
   'arc.opensAt.episode': 'Starts in episode {threshold}',

@@ -1,72 +1,14 @@
 /**
- * Every declaration the character page draws with.
- *
- * Lifted out of the route module because the page is long enough without two
- * hundred lines of table under it, and a reader following the markup should
- * not have to scroll past the whole sheet to reach the next component. The
- * leading `-` keeps the file out of the generated route tree: everything else
- * in this directory is a route, and the file-based router would otherwise mint
- * `/$locale/characters/$id/styles` from the name.
+ * The one declaration only a character's page draws with: the role under the
+ * name. The rest of the dossier is every record's (`../-record.styles`).
+ * The leading `-` keeps the file out of the generated route tree.
  */
 import * as stylex from '@stylexjs/stylex'
 
-import {
-  color,
-  font,
-  leading,
-  radius,
-  rule,
-  space,
-  text,
-} from '~/styles/tokens.stylex'
+import { color, leading, text } from '~/styles/tokens.stylex'
 
-// The floor every grid column here takes. Written once because `1fr` on its
-// own has `min-content` for a floor, and one `white-space: nowrap` child is
-// then enough to push a column, and the page with it, wider than a phone.
-const ONE_COLUMN = 'minmax(0, 1fr)'
-
-/** The page's sheet. Exported as one object so the route reads as markup. */
+/** The character page's own sheet. */
 export const styles = stylex.create({
-  // The diptych: two halves with a wide gutter and no rule between them.
-  // The crest half is the narrower one; the words need the width more.
-  diptych: {
-    alignItems: 'start',
-    columnGap: space.xl2,
-    display: 'grid',
-    gridTemplateColumns: {
-      'default': ONE_COLUMN,
-      '@media (min-width: 60rem)': 'minmax(0, 5fr) minmax(0, 7fr)',
-    },
-    rowGap: space.lg,
-  },
-  plate: {
-    padding: space.lg,
-    borderColor: color.rule,
-    borderRadius: radius.card,
-    borderStyle: 'solid',
-    borderWidth: rule.hair,
-    marginInline: { 'default': 'auto', '@media (min-width: 60rem)': 0 },
-    overflow: 'hidden',
-    aspectRatio: '1',
-    backgroundColor: color.paper2,
-    maxWidth: '26rem',
-    width: '100%',
-  },
-  dossier: { gap: space.md, display: 'grid', minWidth: 0 },
-  words: { gap: space.sm, display: 'grid', minWidth: 0 },
-  kind: { fontFamily: font.body, fontWeight: 600 },
-  // The one display line on the page. Names run 4 to 22 characters, so the
-  // full display size holds two lines at most in the 7fr column.
-  name: {
-    color: color.ink,
-    fontFamily: font.display,
-    fontSize: text.display,
-    fontWeight: 800,
-    letterSpacing: '-0.035em',
-    lineHeight: leading.display,
-    overflowWrap: 'anywhere',
-    minWidth: 0,
-  },
   role: {
     color: color.ink2,
     fontSize: text.xl,
@@ -74,40 +16,4 @@ export const styles = stylex.create({
     letterSpacing: '-0.01em',
     lineHeight: leading.heading,
   },
-  summary: {
-    color: color.ink2,
-    fontSize: text.lg,
-    lineHeight: leading.body,
-    maxWidth: '52ch',
-  },
-  // The log entry proper, after the facts: body size, a measure that holds
-  // three sentences without a wall, about 75 characters a line (#1379).
-  entry: {
-    color: color.ink2,
-    fontSize: text.base,
-    lineHeight: leading.body,
-    marginBlockStart: space.xs,
-    maxWidth: '52ch',
-  },
-
-  sectionTitle: {
-    color: color.ink,
-    fontFamily: font.display,
-    fontSize: text.xl,
-    fontWeight: 800,
-    letterSpacing: '-0.02em',
-    lineHeight: leading.heading,
-    overflowWrap: 'anywhere',
-    minWidth: 0,
-  },
-  lede: {
-    color: color.muted,
-    fontSize: text.base,
-    lineHeight: leading.body,
-    maxWidth: '52ch',
-  },
-  // The chronicle band: a heading, a lede and one ledger, full width.
-  chronicle: { gap: space.lg, display: 'grid', minWidth: 0 },
-  // A band's heading and its lede, stacked: the chronicle and relationships.
-  bandHead: { gap: space.xs, display: 'grid' },
 })

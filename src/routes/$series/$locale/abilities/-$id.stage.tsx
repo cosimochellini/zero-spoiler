@@ -6,15 +6,14 @@
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement } from 'react'
 
-import { FruitEater } from '~/components/FruitEater'
+import { CrestLink } from '~/components/CrestLink'
 import { onlyUnder, useSeriesOnlyT } from '~/i18n/LocaleContext'
 import { useThreshold } from '~/lib/progress/BookmarkContext'
 import { typeLabel } from '~/lib/search/abilityParams'
 import type { AbilityView } from '~/lib/view/abilities'
 import type { Slot } from '~/lib/view/records'
-import { GlowingArt, RecordStage } from '~/routes/$series/$locale/-stage'
-import { Band } from '~/routes/$series/$locale/fruits/-$id.bands'
-import { styles } from '~/routes/$series/$locale/fruits/-$id.styles'
+import { stageStyles as styles } from '~/routes/$series/$locale/-record.styles'
+import { Band, GlowingArt, RecordStage } from '~/routes/$series/$locale/-stage'
 
 const SERIES = 'hunter-x-hunter'
 
@@ -80,10 +79,10 @@ export function UsersBand({
           {users.map((user) => {
             return (
               <li key={user.id}>
-                <FruitEater
-                  eater={user}
+                <CrestLink
                   highlight={null}
                   more={0}
+                  person={user}
                   said=""
                 />
               </li>

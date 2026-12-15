@@ -13,8 +13,7 @@ import { ART_VIEWBOX, tintOf } from '~/components/drawing'
 import { emblemStyles } from '~/components/emblem.styles'
 import { styles } from '~/components/PowerBoard.styles'
 import { VisitorBanner } from '~/components/VisitorBanner'
-import { onlyUnder, useSeriesT } from '~/i18n/LocaleContext'
-import type { SeriesTranslate } from '~/i18n/types'
+import { useT } from '~/i18n/LocaleContext'
 import { useBookmark, useSeriesParams } from '~/lib/progress/BookmarkContext'
 import {
   type BodyView,
@@ -45,7 +44,7 @@ export interface PowerBoardProps {
  * carries no text.
  */
 export function PowerBoard({ page }: PowerBoardProps): ReactElement {
-  const t = useRanksT()
+  const t = useT()
   const { bookmark } = useBookmark()
 
   return (
@@ -78,20 +77,6 @@ export function PowerBoard({ page }: PowerBoardProps): ReactElement {
   )
 }
 
-/**
- * The ranks page's words, in the copy of the series whose page it is: One
- * Piece's and Hunter x Hunter's both word it, and only a key both define
- * typechecks, since a call must suit either. Any other series has no ranks
- * page, so reaching here from one is a routing bug.
- */
-function useRanksT():
-  SeriesTranslate<'hunter-x-hunter'> | SeriesTranslate<'one-piece'> {
-  const onePiece = useSeriesT('one-piece')
-  const hunter = useSeriesT('hunter-x-hunter')
-
-  return onePiece ?? onlyUnder(hunter, 'hunter-x-hunter')
-}
-
 /** A body's number, `01` on: two digits hold every body the epic lists. */
 const NUMERAL_DIGITS = 2
 
@@ -101,7 +86,7 @@ interface BodyProps {
 }
 
 function Body({ body, at }: BodyProps): ReactElement {
-  const t = useRanksT()
+  const t = useT()
   // The section is what a seat on a character's page links to; its heading
   // names it.
   const anchor = powerAnchor(body.id)
@@ -234,7 +219,7 @@ function ThroneArt({ seat }: SeatProps): ReactElement {
 }
 
 function Holder({ seat }: SeatProps): ReactElement | string {
-  const t = useRanksT()
+  const t = useT()
   const { series, locale } = useSeriesParams()
 
   if (seat.state === 'held') {

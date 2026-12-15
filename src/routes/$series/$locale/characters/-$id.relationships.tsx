@@ -6,6 +6,7 @@ import { CharacterCrest } from '~/components/CharacterCrest'
 import { useT } from '~/i18n/LocaleContext'
 import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
 import type { RelationshipView } from '~/lib/view/relationships'
+import { recordStyles as styles } from '~/routes/$series/$locale/-record.styles'
 import { settleStyles } from '~/styles/settle'
 import {
   color,
@@ -16,8 +17,6 @@ import {
   space,
   text,
 } from '~/styles/tokens.stylex'
-
-import { styles } from './-$id.styles'
 
 /** A character's relationships, and the band's place down the page. */
 export interface RelationshipBandProps {

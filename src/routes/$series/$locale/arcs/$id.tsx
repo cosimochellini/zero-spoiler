@@ -9,13 +9,8 @@ import { useSeriesT } from '~/i18n/LocaleContext'
 import { readPlain } from '~/lib/plain'
 import {
   PageUnitContext,
-  useBookmarkSeries,
-  useReaderMode,
   useSeriesParams,
-  useThreshold,
 } from '~/lib/progress/BookmarkContext'
-import type { ArcView } from '~/lib/view/arcs'
-import type { Slot } from '~/lib/view/records'
 import { recordHead } from '~/routes/$locale/-head'
 import { RecordBackLink, SectionNotFound } from '~/routes/$series/$locale/-back'
 import {
@@ -23,12 +18,10 @@ import {
   recordArgs,
   requirePage,
 } from '~/routes/$series/$locale/-found'
-import { usePeek } from '~/routes/$series/$locale/-peek'
 import { recordStyles } from '~/routes/$series/$locale/-record.styles'
-import { GlowingArt, RecordStage } from '~/routes/$series/$locale/-stage'
-import { liftArc, loadArc, loadArcBands, loadArcStories } from '~/server/api'
+import { loadArc, loadArcBands, loadArcStories } from '~/server/api'
 
-import { arcChips } from './-chips'
+import { ArcStage } from './-$id.stage'
 
 export const Route = createFileRoute('/$series/$locale/arcs/$id')({
   beforeLoad: ({ context }) => {
@@ -90,36 +83,6 @@ function ArcPage(): ReactElement {
         )}
       </main>
     </PageUnitContext>
-  )
-}
-
-/** An arc's slot, as the page was sent it. */
-interface ArcStageProps {
-  slot: Slot<ArcView>
-}
-
-/** The stage every record with one shares, in an arc's words. */
-function ArcStage({ slot }: ArcStageProps): ReactElement {
-  const t = useSeriesT()
-  const threshold = useThreshold()
-  const series = useBookmarkSeries()
-  const mode = useReaderMode()
-  const peek = usePeek(liftArc)
-  const gate = slot.open ? slot.record : slot.covered
-
-  return (
-    <RecordStage
-      art={(record) => <GlowingArt record={record} />}
-      chips={(record) => arcChips(t, record, { mode, series })}
-      fogged={{
-        description: threshold('arc.foggedDescription', gate),
-        name: t('arc.foggedName'),
-      }}
-      kind={t('kind.arc')}
-      opensAt={threshold('arc.opensAt', gate)}
-      peek={peek}
-      slot={slot}
-    />
   )
 }
 
