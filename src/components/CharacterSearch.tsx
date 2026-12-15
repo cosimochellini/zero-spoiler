@@ -2,7 +2,7 @@ import type { ReactElement } from 'react'
 
 import { ControlBar } from '~/components/ControlBar'
 import { SearchField, type SearchFieldProps } from '~/components/SearchField'
-import { useT } from '~/i18n/LocaleContext'
+import { useSeriesT } from '~/i18n/LocaleContext'
 
 /** The field's id and query, and the status line under it. */
 export type CharacterSearchProps = Pick<
@@ -21,7 +21,7 @@ export function CharacterSearch({
   query,
   status,
 }: CharacterSearchProps): ReactElement {
-  const t = useT()
+  const t = useSeriesT()
   const trimmed = query.trim()
 
   return (
@@ -35,7 +35,7 @@ export function CharacterSearch({
         fieldId={fieldId}
         label={t('characters.searchLabel')}
         onQuery={onQuery}
-        placeholder="Nami"
+        placeholder={t('characters.searchPlaceholder')}
         query={query}
         status={status}
       />

@@ -97,6 +97,7 @@ export const hunterXHunterIt: SeriesWords<'hunter-x-hunter'> = {
   'dialog.saga': 'Saga · {name}',
   'onboarding.arcs': 'Saghe',
   'characters.sectionFogged': 'Saga nella nebbia',
+  'characters.searchPlaceholder': 'Gon',
   'kind.arc': 'Saga',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Saghe',

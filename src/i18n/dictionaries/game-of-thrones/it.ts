@@ -15,6 +15,7 @@ export const gameOfThronesIt: SeriesWords<'game-of-thrones'> = {
   'dialog.saga': '',
   'onboarding.arcs': 'Stagioni',
   'characters.sectionFogged': 'Stagione nella nebbia',
+  'characters.searchPlaceholder': 'Waymar Royce',
   'kind.arc': 'Stagione',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Stagioni',

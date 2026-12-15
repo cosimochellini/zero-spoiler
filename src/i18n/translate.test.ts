@@ -142,6 +142,7 @@ const COMMON = new Set<string>([
   'characters.bookLede',
   'characters.count',
   'characters.featuredLede',
+  'characters.searchPlaceholder',
   'characters.sectionFogged',
   'credits.coverage',
   'credits.otherTerms',

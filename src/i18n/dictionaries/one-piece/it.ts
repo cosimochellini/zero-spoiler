@@ -10,6 +10,7 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'dialog.saga': 'Saga · {name}',
   'onboarding.arcs': 'Saghe',
   'characters.sectionFogged': 'Saga nella nebbia',
+  'characters.searchPlaceholder': 'Rufy',
   'kind.arc': 'Saga',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Saghe',
