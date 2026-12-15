@@ -100,8 +100,8 @@ about ten spoilers: Bon Clay (#1264), Apoo (#1271), Bonney (#1272), Cracker
 ## Filing a stage
 
 - The entry goes in the `<saga>Redrawn` timeline of the saga that first drew
-  the record. A saga's first redrawing is also spread into `REDRAWINGS` and
-  added to `src/data/series/one-piece/art/index.test.ts`.
+  the record. A saga's first redrawing is also spread into `REDRAWINGS`;
+  `artIds` in `src/data/coverage.test.ts` fails when the merge drops one.
 - `src/server/archive/slices.test.ts` walks every stage from the data
   (episode − 1, episode, no bookmark, chapter − 1, chapter), so a stage needs
   no test of its own; a stage that is an earlier drawing again gets a row in
