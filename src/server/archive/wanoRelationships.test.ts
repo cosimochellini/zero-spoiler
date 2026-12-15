@@ -1,7 +1,5 @@
 import { describe, expect, it } from 'vitest'
 
-import { wano } from '~/data/series/one-piece/records/wano'
-import { wanoRelationships } from '~/data/series/one-piece/records/wano.relationships'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
@@ -13,8 +11,6 @@ import {
 const ep = (episode: number): Bookmark => ({ mode: 'episode', episode })
 const ch = (chapter: number): Bookmark => ({ mode: 'chapter', chapter })
 
-const owners = wano.entries.filter(({ kind }) => kind === 'character')
-
 /** Public page projection, including covered owners and source filtering. */
 function projected(
   id: string,
@@ -23,23 +19,6 @@ function projected(
 ): RelationshipView[] {
   return withoutDrawings(relationshipsPage(id, bookmark, locale))
 }
-
-describe('Wano relationship coverage', () => {
-  it('accounts for exactly the current debut cohort', () => {
-    expect(
-      Object.keys(wanoRelationships).toSorted((a, b) => a.localeCompare(b)),
-    ).toStrictEqual(
-      owners.map(({ id }) => id).toSorted((a, b) => a.localeCompare(b)),
-    )
-  })
-
-  it.each(owners)(
-    'authors at least one supported selection for $id',
-    (owner) => {
-      expect(wano.dossiers[owner.id]?.relationships?.length).toBeGreaterThan(0)
-    },
-  )
-})
 
 describe.each(LOCALES)('Wano verified revelations in %s', (locale) => {
   function pair(

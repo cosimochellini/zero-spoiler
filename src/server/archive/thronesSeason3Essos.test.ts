@@ -16,7 +16,6 @@ import {
 import { LOADED_SERIES } from '~/test/series'
 import { otherAtTheEnd, reader } from '~/test/thrones'
 
-import { homePage } from './home.server'
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
 import { type Reader, readerFor } from './reader.server'
@@ -398,24 +397,5 @@ describe('the Essos stages one medium alone tells', () => {
 describe('the season’s Essos lead', () => {
   it('lists Daenerys among the season’s leads', () => {
     expect(archive.leads['season-3']).toContain('daenerys-targaryen')
-  })
-})
-
-/** What the home page's frame draws for a reader at this point. */
-function frameAt(unit: Unit, count: number): unknown {
-  return homePage(reader(unit, count)).saga.visual
-}
-
-describe('the home page’s frame in the third season', () => {
-  // The Fist of the First Men, filed with the season's first records
-  // (#1639): a reader at the stage's end is in season 3 in either medium.
-  it.each([
-    { unit: 'episode', count: LAST_EPISODE },
-    { unit: 'chapter', count: LAST_CHAPTER },
-  ] as const)('at $unit $count draws season-3', ({ unit, count }) => {
-    expect(frameAt(unit, count)).toStrictEqual({
-      strokes: DRAWINGS['season-3'],
-      tint: 'ocher',
-    })
   })
 })

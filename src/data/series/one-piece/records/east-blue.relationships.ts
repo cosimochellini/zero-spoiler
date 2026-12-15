@@ -784,7 +784,7 @@ const retained = {
   },
 } satisfies Record<string, Relationship>
 
-/** Directed, dated selections; evidence in relationships.json and sources.json. */
+/** Directed, dated selections; evidence in one-piece-relationships.json and sources.json. */
 export const eastBlueRelationships = {
   'monkey-d-luffy': [
     // Source-specific openings: chapter 1 introduces Shanks before Koby, while the

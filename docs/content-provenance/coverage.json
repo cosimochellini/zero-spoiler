@@ -63,6 +63,17 @@
       "lady-crane": "#1954",
       "patrek-of-kings-mountain": "#1948"
     },
+    "leadsNamed": {
+      "season-6:cersei-lannister": "#1944",
+      "season-6:tommen-baratheon": "#1944",
+      "season-6:unella": "#1944",
+      "season-6:jon-snow": "#1944",
+      "season-6:melisandre": "#1944",
+      "season-6:alys-karstark": "#1944",
+      "season-6:arya-stark": "#1944",
+      "season-6:waif": "#1944",
+      "season-6:lady-crane": "#1944"
+    },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",
       "factions": "#2032",

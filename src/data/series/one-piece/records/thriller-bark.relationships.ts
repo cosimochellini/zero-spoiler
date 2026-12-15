@@ -895,12 +895,6 @@ const links = {
   },
 } satisfies Record<string, Relationship>
 
-/** The dining-room attack supplies no sustained personal link to select. */
-export const thrillerBarkRelationshipOmissions = {
-  buhichuck:
-    'His dining-room ambush offers no developed personal relationship; no link is invented from a single attack.',
-}
-
 export const thrillerBarkRelationships = {
   'brook': [
     { episode: 339, chapter: 443, value: [links.brookLuffy] },

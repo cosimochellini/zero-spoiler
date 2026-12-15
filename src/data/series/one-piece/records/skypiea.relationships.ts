@@ -373,9 +373,6 @@ const links = {
   },
 } satisfies Record<string, Relationship>
 
-/** All 39 debut characters have supported links; no omissions in this cohort. */
-export const skypieaRelationshipOmissions: Record<string, string> = {}
-
 export const skypieaRelationships = {
   ...recurringRelationships,
   ...skyRelationships,

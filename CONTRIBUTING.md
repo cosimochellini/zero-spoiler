@@ -215,11 +215,12 @@ floor on the source count, so nothing else needs bumping. Beside it, each ledger
 below is checked by `src/data/provenance.test.ts`, which describes every series
 once and runs the same checks over all of them:
 
-- `relationships.json` maps each One Piece character with a `relationships`
-  timeline to the `sources.json` key of their character revision, or `null`. A
-  test fails when a timeline has no key, a key is stale, or an entry's episode
-  or chapter page is not pinned. A one-source entry's other number only orders
-  it and needs no page.
+- `one-piece-relationships.json` lists every archived One Piece character once:
+  under `authored`, with the `sources.json` key of their character revision or
+  no key, under `omitted`, with the reason, or under `pending`, with the issue
+  that will author it. A test fails when a timeline has no entry, a key is
+  stale, or an entry's episode or chapter page is not pinned. A one-source
+  entry's other number only orders it and needs no page.
 - `hunter-x-hunter.json` and `game-of-thrones.json` list, per record id, the
   pages read (`sources`) and the checks nobody has made yet (`unverified`).
   Every archived record has an entry; one marked `pending: true` is research for

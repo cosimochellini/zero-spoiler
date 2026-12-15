@@ -1,6 +1,6 @@
 import type { Relationship, Timeline } from '~/data/types'
 
-/** Facts and threshold revisions: docs/content-provenance/relationships.json. */
+/** Facts and threshold revisions: docs/content-provenance/one-piece-relationships.json. */
 const links = {
   'vpDragon': {
     character: 'monkey-d-dragon',
@@ -1396,12 +1396,6 @@ const links = {
     },
   },
 } satisfies Record<string, Relationship>
-
-/** No personal bond is inferred from sharing a fleet or rank. */
-export const eggheadRelationshipOmissions = {
-  hound:
-    'The reached story establishes fleet service and reactions to Vegapunk’s broadcast, but no sufficiently supported personal relationship.',
-}
 
 export const eggheadRelationships = {
   'vegapunk': [
