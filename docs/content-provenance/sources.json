@@ -15042,6 +15042,16 @@
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=735758",
       "contentSha256": "166602aa8a6dd74d0a81cbbc2f62fe50a56159d181c8547598707622b55b5368"
     },
+    "got-en-Ash-727941.json": {
+      "locale": "en",
+      "title": "Ash",
+      "revision": 727941,
+      "revisionDate": "2026-02-05T04:23:54Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Ash",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=727941",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=727941",
+      "contentSha256": "030f0b77787cac307620fa9cd5500e614c581e061da0f3604fcdd6bb87823cca"
+    },
     "got-en-Ashemark-708335.json": {
       "locale": "en",
       "title": "Ashemark",
@@ -16921,6 +16931,16 @@
       "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728205",
       "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728205",
       "contentSha256": "0b88decf908770bf8d49bb4d0c350ffb60adf44c85b49c31b99b88ad765f236c"
+    },
+    "got-en-Kesh-728208.json": {
+      "locale": "en",
+      "title": "Kesh",
+      "revision": 728208,
+      "revisionDate": "2026-02-05T06:59:26Z",
+      "url": "https://gameofthrones.fandom.com/wiki/Kesh",
+      "revisionUrl": "https://gameofthrones.fandom.com/index.php?oldid=728208",
+      "apiUrl": "https://gameofthrones.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=728208",
+      "contentSha256": "f69b699ab1c42d547f36bcd8f33d6341bebb2c837216f6910f76bfe6b7a7822e"
     },
     "got-en-Kevan_Lannister-736314.json": {
       "locale": "en",
@@ -33212,6 +33232,16 @@
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=18054",
       "contentSha256": "db37b27eb831fcbfc2f594ba18f3b61f7b9ab05fb619c4d271a03d0d224ca9a6"
     },
+    "iaf-en-Irri-24789.json": {
+      "locale": "en",
+      "title": "Irri",
+      "revision": 24789,
+      "revisionDate": "2021-04-09T09:14:37Z",
+      "url": "https://iceandfire.fandom.com/wiki/Irri",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24789",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24789",
+      "contentSha256": "32f66ac1707ac39323e0113d1c0d892a510eb66604d3275c0be287cc9f71ef65"
+    },
     "iaf-en-Jacelyn_Bywater-26530.json": {
       "locale": "en",
       "title": "Jacelyn Bywater",
@@ -33291,6 +33321,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=20116",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=20116",
       "contentSha256": "a5b3f64d19fd3c796a8fd054b8b755c26f641255c5485b02159c6841bbf20bab"
+    },
+    "iaf-en-Jhiqui-23597.json": {
+      "locale": "en",
+      "title": "Jhiqui",
+      "revision": 23597,
+      "revisionDate": "2020-01-20T04:16:20Z",
+      "url": "https://iceandfire.fandom.com/wiki/Jhiqui",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=23597",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=23597",
+      "contentSha256": "241859137a9630bdbb92a561cf432f45e27e6ee1025e568b446ce4e72ec5f79b"
     },
     "iaf-en-Jhogo-27145.json": {
       "locale": "en",
@@ -34111,6 +34151,16 @@
       "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=27013",
       "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=27013",
       "contentSha256": "f335e6d6670a62fc052dc543c8cd9df37f85382c160a4fa3fc1c6dfa9bd5e1dd"
+    },
+    "iaf-en-Rakharo-24793.json": {
+      "locale": "en",
+      "title": "Rakharo",
+      "revision": 24793,
+      "revisionDate": "2021-04-10T17:50:11Z",
+      "url": "https://iceandfire.fandom.com/wiki/Rakharo",
+      "revisionUrl": "https://iceandfire.fandom.com/index.php?oldid=24793",
+      "apiUrl": "https://iceandfire.fandom.com/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2&revids=24793",
+      "contentSha256": "adc793215c63ff31da794eb26973326b05ab70eb22fee66a1dec7e46ef07b397"
     },
     "iaf-en-Ralf_Kenning-27295.json": {
       "locale": "en",

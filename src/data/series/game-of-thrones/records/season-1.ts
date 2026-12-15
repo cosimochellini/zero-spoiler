@@ -5035,14 +5035,14 @@ export const season1: ThronesSaga = {
             en: 'Adviser to Daenerys Targaryen, helping run Meereen in the queen’s absence',
           },
         },
-        // #1955: the show alone. Daenerys is back in Meereen and he advises
-        // her on the masters' fleet, in "Battle of the Bastards" (59),
-        // ordered at The Queen's Hand (Chapter 70, site 342), which the
-        // episode lists. She names him Hand of the Queen in "The Winds of
-        // Winter" (60), which no Dance chapter tells, so 344 orders it (Game
-        // of Thrones Wiki, the two episodes).
+        // #1955: the show alone. Daenerys comes back to Meereen on Drogon in
+        // "No One" (58), ordered at The Queen's Hand (Chapter 70, site 342),
+        // which the episode lists, and he advises her on the masters' fleet
+        // in "Battle of the Bastards" (59). She names him Hand of the Queen
+        // in "The Winds of Winter" (60), which no Dance chapter tells, so
+        // 344 orders it (Game of Thrones Wiki, the three episodes).
         {
-          episode: 59,
+          episode: 58,
           chapter: 342,
           source: 'episode',
           value: {
@@ -6842,6 +6842,18 @@ export const season1: ThronesSaga = {
           value: {
             it: 'Cavaliere bandito, partito con Daario Naharis in cerca di Daenerys',
             en: 'Banished knight, gone with Daario Naharis in search of Daenerys',
+          },
+        },
+        // #1955: the show alone, ordered at 344: no Dance chapter tells it.
+        // In "Book of the Stranger" (54) he and Daario steal into Vaes
+        // Dothrak and find her there (Game of Thrones Wiki, the episode).
+        {
+          episode: 54,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Cavaliere bandito, ha ritrovato Daenerys a Vaes Dothrak',
+            en: 'Banished knight, reunited with Daenerys in Vaes Dothrak',
           },
         },
         // #1955: the show alone, ordered at 344: no Dance chapter tells it.

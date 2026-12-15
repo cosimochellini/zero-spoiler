@@ -55,13 +55,19 @@
       "alys-karstark": "#1944",
       "sigorn": "#1944",
       "patrek-of-kings-mountain": "#1944",
-      "gerrick-kingsblood": "#1944"
+      "gerrick-kingsblood": "#1944",
+      "moro": "#1944",
+      "quentyn-martell": "#1944",
+      "tattered-prince": "#1944",
+      "skahaz-mo-kandaq": "#1944"
     },
     "deathDrawing": {
       "high-sparrow": "#1946",
       "olly": "#1948",
       "lady-crane": "#1954",
-      "patrek-of-kings-mountain": "#1948"
+      "patrek-of-kings-mountain": "#1948",
+      "moro": "#1956",
+      "quentyn-martell": "#1956"
     },
     "leadsNamed": {
       "season-6:cersei-lannister": "#1944",
@@ -72,7 +78,11 @@
       "season-6:alys-karstark": "#1944",
       "season-6:arya-stark": "#1944",
       "season-6:waif": "#1944",
-      "season-6:lady-crane": "#1944"
+      "season-6:lady-crane": "#1944",
+      "season-6:daenerys-targaryen": "#1944",
+      "season-6:tyrion-lannister": "#1944",
+      "season-6:moro": "#1944",
+      "season-6:quentyn-martell": "#1944"
     },
     "features": {
       "bounty": "ruling:src/lib/progress/series.ts",

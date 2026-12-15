@@ -59,12 +59,13 @@ export const season3: ThronesSaga = {
             en: 'Daenerys’s interpreter, helping run Meereen in the queen’s absence',
           },
         },
-        // #1955: the show alone. Daenerys is back in Meereen, and Missandei
-        // is at her side at the parley with the masters, in "Battle of the
-        // Bastards" (59), ordered at The Queen's Hand (Chapter 70, site
-        // 342), which the episode lists (Game of Thrones Wiki, the episode).
+        // #1955: the show alone. Daenerys comes back to Meereen on Drogon at
+        // the end of its part of "No One" (58), and Missandei is at her side
+        // again ("Battle of the Bastards", 59, the parley with the masters).
+        // Ordered at The Queen's Hand (Chapter 70, site 342), which "No One"
+        // lists (Game of Thrones Wiki, the two episodes).
         {
-          episode: 59,
+          episode: 58,
           chapter: 342,
           source: 'episode',
           value: {
@@ -136,12 +137,13 @@ export const season3: ThronesSaga = {
             en: 'Commander of the Unsullied, keeping order in Meereen in the queen’s absence',
           },
         },
-        // #1955: the show alone. Daenerys is back in Meereen, and he is at
-        // her side at the parley with the masters, in "Battle of the
-        // Bastards" (59), ordered at The Queen's Hand (Chapter 70, site 342),
-        // which the episode lists (Game of Thrones Wiki, the episode).
+        // #1955: the show alone. Daenerys comes back to Meereen on Drogon in
+        // "No One" (58), where he has the command of the city's defence, so
+        // he no longer keeps it in her absence. Ordered at The Queen's Hand
+        // (Chapter 70, site 342), which the episode lists (Game of Thrones
+        // Wiki, the episode).
         {
-          episode: 59,
+          episode: 58,
           chapter: 342,
           source: 'episode',
           value: {
