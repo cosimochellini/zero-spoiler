@@ -26,7 +26,7 @@ import {
 import type { RecordLink } from '~/lib/view/facts'
 import type { SeatLink } from '~/lib/view/power'
 import type { Slot } from '~/lib/view/records'
-import { styles as page } from '~/routes/$series/$locale/characters/-$id.styles'
+import { dossierStyles as page } from '~/routes/$series/$locale/-record.parts.styles'
 import { settleStyles } from '~/styles/settle'
 import {
   color,

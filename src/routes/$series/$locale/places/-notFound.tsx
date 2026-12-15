@@ -5,9 +5,8 @@
  */
 import type { ReactElement } from 'react'
 
-import { ArchivePage } from '~/components/ArchivePage'
 import { useT } from '~/i18n/LocaleContext'
-import { RecordBackLink } from '~/routes/$series/$locale/-back'
+import { SectionNotFound } from '~/routes/$series/$locale/-back'
 
 /**
  * `/places/<not-a-place>`, and `/places/regions/<not-a-region>`: says so,
@@ -18,13 +17,10 @@ export function PlaceNotFound(): ReactElement {
   const t = useT()
 
   return (
-    <ArchivePage
-      count={t('place.notFoundBody')}
+    <SectionNotFound
+      body={t('place.notFoundBody')}
+      section="places"
       title={t('place.notFoundTitle')}
-    >
-      <p>
-        <RecordBackLink section="places" />
-      </p>
-    </ArchivePage>
+    />
   )
 }

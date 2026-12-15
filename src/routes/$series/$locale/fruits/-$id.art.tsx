@@ -11,6 +11,7 @@ import { OpenArt } from '~/components/FruitArt'
 import { FruitFrame } from '~/components/FruitFrame'
 import { useSeriesOnlyT } from '~/i18n/LocaleContext'
 import type { FruitDrawing, FruitLook, FruitView } from '~/lib/view/records'
+import { stageStyles } from '~/routes/$series/$locale/-record.parts.styles'
 import { morphPart } from '~/styles/morph'
 
 import { styles } from './-$id.styles'
@@ -52,7 +53,7 @@ export function StageArt({ drawings, record }: StageArtProps): ReactElement {
             setDrawing(false)
           }
         }}
-        {...stylex.props(styles.glow(tintOf(record.visual.tint)))}
+        {...stylex.props(stageStyles.glow(tintOf(record.visual.tint)))}
       >
         <DrawInContext value={drawing}>
           {drawings.length === 0 ?
