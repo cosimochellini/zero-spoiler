@@ -116,7 +116,7 @@ function sweepPower(series: LoadedSeries): void {
   function powerGates(): Gated[] {
     return bodies.flatMap((body) => [
       ...bodyGates(series, body),
-      ...body.description.map((version) => archive.gateOf(version, body)),
+      ...body.description.map(({ gate }) => gate),
       ...(body.ended === undefined ? [] : [body.ended]),
     ])
   }

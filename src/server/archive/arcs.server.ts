@@ -15,7 +15,7 @@ import type { RecordView } from '~/lib/view/records'
 
 import { characterName, CHRONICLE_OPEN, segmentsOf } from './chronicle.server'
 import { debutsIn, firstIn, inSpan } from './debut.server'
-import { entityForHandle, handleOf } from './handle.server'
+import { handleOf } from './handle.server'
 import type { HeadKeys } from './head.server'
 import { characterOf, deferredOf, recordOf } from './project.server'
 import {
@@ -24,7 +24,7 @@ import {
   reachedByDemo,
   type Reader,
 } from './reader.server'
-import { recordPage } from './recordPage.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 
 /**
  * What the arcs' index and an arc's own page are allowed to know (#1997).
@@ -154,22 +154,33 @@ function titleOf(paged: PagedArc, r: Reader): null | string {
  * bookmark they are drawn at another point than the header (#2043).
  */
 export function arcPage(id: string, r: Reader): ArcPage | undefined {
-  const paged = arcTableOf(r.archive).byId.get(id)
-  if (paged === undefined) {
+  const page = arcRecord(id, r)
+  if (page === undefined) {
     return undefined
   }
-  const { head, detail } = recordPage(
-    {
-      kind: 'arc',
-      entity: paged.arc,
-      head: ARC_HEAD,
-      slot: () => arcViewOf(paged, r),
-      open: () => ({}),
-    },
-    r,
-  )
+  const { head, detail } = recordPage(page, r)
 
   return { head: { description: head.description, title: head.title }, detail }
+}
+
+/**
+ * An arc's page as its loader describes it, which its lift draws too
+ * (`./peek.server`), or `undefined` for an id that is no arc with a page.
+ */
+export function arcRecord(
+  id: string,
+  r: Reader,
+): RecordPageOptions<'arc', ArcView, object> | undefined {
+  const paged = arcTableOf(r.archive).byId.get(id)
+  return paged === undefined ? undefined : (
+      {
+        kind: 'arc',
+        entity: paged.arc,
+        head: ARC_HEAD,
+        slot: () => arcViewOf(paged, r),
+        open: () => ({}),
+      }
+    )
 }
 
 /**
@@ -370,15 +381,4 @@ export function drawnIds(archive: SeriesArchive): string[] {
 /** Every handle an arc page can be asked to lift, for the sweep. */
 export function arcHandles(archive: SeriesArchive): string[] {
   return drawnIds(archive).map((id) => handleOf(id, archive))
-}
-
-/**
- * An arc, as its page draws it, lifted from under the fog by hand. A handle
- * that stands for anything else answers nothing.
- */
-export function peekArc(handle: string, r: Reader): ArcView | undefined {
-  const entity = entityForHandle(handle, r.archive)
-  const paged =
-    entity === undefined ? undefined : arcTableOf(r.archive).byId.get(entity.id)
-  return paged === undefined ? undefined : arcViewOf(paged, r)
 }

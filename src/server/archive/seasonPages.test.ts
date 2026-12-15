@@ -7,15 +7,10 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcBands } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
 
-import {
-  arcBands,
-  arcIndex,
-  arcPage,
-  arcStoriesRest,
-  peekArc,
-} from './arcs.server'
+import { arcBands, arcIndex, arcPage, arcStoriesRest } from './arcs.server'
 import { readerAt } from './endpoint.server'
 import { entityForHandle, handleOf, indexHandle } from './handle.server'
+import { peekArc } from './peek.server'
 import { pageReader, type Reader, readerFor } from './reader.server'
 
 /**

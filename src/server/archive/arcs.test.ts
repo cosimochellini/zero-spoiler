@@ -8,8 +8,9 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcIndexView, ArcSpan } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
 
-import { arcPage, arcIndex as indexOrNone, peekArc } from './arcs.server'
+import { arcPage, arcIndex as indexOrNone } from './arcs.server'
 import { handleOf } from './handle.server'
+import { peekArc } from './peek.server'
 import { placePage } from './placePage.server'
 import { pageReader, type Reader, readerFor } from './reader.server'
 

@@ -7,7 +7,7 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
 import type { Source } from '~/lib/progress/spoiler'
 import type { Debuted } from '~/lib/view/debut'
-import type { DocumentHead } from '~/lib/view/records'
+import type { DocumentHead, Slot } from '~/lib/view/records'
 import { abilityPage } from '~/server/archive/abilities.server'
 import { arcPage } from '~/server/archive/arcs.server'
 import { fruitPage } from '~/server/archive/fruitPage.server'
@@ -218,7 +218,7 @@ export function recordIn(archive: SeriesArchive, id: string): Entity {
 
 /** A record page of any kind, a ship's detail read as any other's. */
 export interface AnyRecordPage {
-  detail: Debuted & { slot: { open: boolean } }
+  detail: Debuted & { slot: Slot<unknown> }
   head: DocumentHead
 }
 
