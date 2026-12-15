@@ -80,7 +80,9 @@ async function filedOf(folder: string, archive: SeriesArchive): Promise<Filed> {
     .filter(
       (entry) =>
         entry.isDirectory()
-        || (/^[^.]+\.ts$/u.test(entry.name) && entry.name !== 'index.ts'),
+        || (entry.name.endsWith('.ts')
+          && !entry.name.endsWith('.test.ts')
+          && entry.name !== 'index.ts'),
     )
     .map((entry) =>
       entry.isDirectory() ? `art/${entry.name}/index.ts` : `art/${entry.name}`,
@@ -129,6 +131,23 @@ function stopped(arcs: Arcs): string[] {
       .slice(holding.lastIndexOf(true) + 1)
       .map(([arc]) => `${arc}:${field}`)
   })
+}
+
+/**
+ * `arc:field` for each arc that lacks a field two or more arcs hold. A
+ * waived arc stays a gap until that arc files the field itself, so filling
+ * a later arc never lifts an earlier arc's waiver.
+ */
+function lacking(arcs: Arcs): string[] {
+  const fields = new Set(arcs.flatMap(([, held]) => [...held]))
+
+  return [...fields].flatMap((field) =>
+    arcs.filter(([, held]) => held.has(field)).length < 2 ?
+      []
+    : arcs
+        .filter(([, held]) => !held.has(field))
+        .map(([arc]) => `${arc}:${field}`),
+  )
 }
 
 const DEAD = new Set(['deceased', 'presumed-dead'])
@@ -273,28 +292,9 @@ const RULES: Record<string, (filed: Filed) => string[]> = {
 
   /**
    * A field two or more arcs file is filed in every arc after them: each
-   * arc after the last that files it breaks the rule, as `arc:field`. A
-   * character belongs to the arc they are first met in, a place to its
-   * dossier's `arc` (Game of Thrones' places name none).
+   * arc after the last that files it breaks the rule, as `arc:field`.
    */
-  arcFields: ({ archive }) => {
-    const cast: Arcs = archive.bookSections.map(({ arc, characters }) => [
-      arc.id,
-      heldBy(characters.flatMap((entity) => archive.dossierOf(entity) ?? [])),
-    ])
-    const dossiers = archive.places.flatMap(
-      (entity) => archive.placeDossierOf(entity) ?? [],
-    )
-    const places: Arcs = archive.arcs
-      .map(({ id }) => ({
-        id,
-        records: dossiers.filter(({ arc }) => arc === id),
-      }))
-      .filter(({ records }) => records.length > 0)
-      .map(({ id, records }) => [id, heldBy(records)])
-
-    return [...stopped(cast), ...stopped(places)]
-  },
+  arcFields: (filed) => arcsOf(filed).flatMap((arcs) => stopped(arcs)),
 
   /** Every feature a series turns off has the issue or ruling that keeps it off. */
   features: ({ archive }) =>
@@ -303,6 +303,38 @@ const RULES: Record<string, (filed: Filed) => string[]> = {
       .map(([feature]) => feature),
 }
 const RULE_NAMES = Object.keys(RULES)
+
+/**
+ * A rule whose waivers outlive its breakers: the ids still a gap, though
+ * no longer a break. Any other rule's gaps are its breakers.
+ */
+const GAPS: Partial<Record<string, (filed: Filed) => string[]>> = {
+  arcFields: (filed) => arcsOf(filed).flatMap((arcs) => lacking(arcs)),
+}
+
+/**
+ * The arcs of a series with the fields their records hold: the cast by the
+ * arc it is first met in, the places by their dossier's `arc` (Game of
+ * Thrones' places name none).
+ */
+function arcsOf({ archive }: Filed): Arcs[] {
+  const cast: Arcs = archive.bookSections.map(({ arc, characters }) => [
+    arc.id,
+    heldBy(characters.flatMap((entity) => archive.dossierOf(entity) ?? [])),
+  ])
+  const dossiers = archive.places.flatMap(
+    (entity) => archive.placeDossierOf(entity) ?? [],
+  )
+  const places: Arcs = archive.arcs
+    .map(({ id }) => ({
+      id,
+      records: dossiers.filter(({ arc }) => arc === id),
+    }))
+    .filter(({ records }) => records.length > 0)
+    .map(({ id, records }) => [id, heldBy(records)])
+
+  return [cast, places]
+}
 
 /**
  * Whether a waived id names something the series has: a record, a feature,
@@ -326,7 +358,7 @@ function exists(archive: SeriesArchive, id: string): boolean {
  */
 function faultsOf(
   archive: SeriesArchive,
-  breakers: string[],
+  [breakers, gaps]: [string[], string[]],
   waivers: Waivers,
 ): string[] {
   if (typeof waivers === 'string') {
@@ -342,7 +374,7 @@ function faultsOf(
       .filter((id) => !exists(archive, id))
       .map((id) => `${id}: not in the series`),
     ...waived
-      .filter((id) => !breakers.includes(id))
+      .filter((id) => !gaps.includes(id))
       .map((id) => `${id}: complies, drop the waiver`),
   ]
 }
@@ -414,9 +446,10 @@ describe.each(FILED)('$slug coverage', ({ slug, filed }) => {
 
   it.each(RULE_NAMES)('%s', (rule) => {
     const breakers = RULES[rule]?.(filed) ?? []
+    const gaps = GAPS[rule]?.(filed) ?? breakers
 
     expect(
-      faultsOf(filed.archive, breakers, MANIFEST[slug]?.[rule] ?? {}),
+      faultsOf(filed.archive, [breakers, gaps], MANIFEST[slug]?.[rule] ?? {}),
     ).toStrictEqual([])
   })
 })
