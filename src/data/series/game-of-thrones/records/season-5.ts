@@ -851,6 +851,14 @@ export const season5: ThronesSaga = {
         // lives through Daenerys IX (site 324), the chapter the episode
         // adapts, which only orders it.
         { episode: 49, chapter: 324, source: 'episode', value: 'deceased' },
+        // #1955: the books alone. In The Kingbreaker (Chapter 67, site 339)
+        // Ser Barristan seizes him in his chambers to hold him until the
+        // queen returns; The Queen's Hand (Chapter 70, site 342) first has
+        // him held, with a mob demanding his release (A Wiki of Ice and
+        // Fire, Chapters 67 and 70), so the step takes the later chapter.
+        // "No One" (58), the first season-6 episode that lists Chapter 70,
+        // only orders it.
+        { episode: 58, chapter: 342, source: 'chapter', value: 'captured' },
       ],
       affiliation: [
         {

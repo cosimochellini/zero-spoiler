@@ -59,6 +59,19 @@ export const season3: ThronesSaga = {
             en: 'Daenerys’s interpreter, helping run Meereen in the queen’s absence',
           },
         },
+        // #1955: the show alone. Daenerys is back in Meereen, and Missandei
+        // is at her side at the parley with the masters, in "Battle of the
+        // Bastards" (59), ordered at The Queen's Hand (Chapter 70, site
+        // 342), which the episode lists (Game of Thrones Wiki, the episode).
+        {
+          episode: 59,
+          chapter: 342,
+          source: 'episode',
+          value: {
+            it: 'Interprete e consigliera di Daenerys',
+            en: 'Daenerys’s interpreter and adviser',
+          },
+        },
       ],
       log: {
         it: 'Traduce per lo schiavista che vende gli Immacolati a Daenerys, e ne addolcisce gli insulti. Daenerys la ottiene dal suo padrone nell’accordo e la prende al suo servizio. Quando le chiede il nome e la avverte dei pericoli che correrà, lei risponde “Valar morghulis”.',
@@ -121,6 +134,19 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Comandante degli Immacolati, mantiene l’ordine a Meereen in assenza della regina',
             en: 'Commander of the Unsullied, keeping order in Meereen in the queen’s absence',
+          },
+        },
+        // #1955: the show alone. Daenerys is back in Meereen, and he is at
+        // her side at the parley with the masters, in "Battle of the
+        // Bastards" (59), ordered at The Queen's Hand (Chapter 70, site 342),
+        // which the episode lists (Game of Thrones Wiki, the episode).
+        {
+          episode: 59,
+          chapter: 342,
+          source: 'episode',
+          value: {
+            it: 'Comandante degli Immacolati della regina Daenerys',
+            en: 'Commander of Queen Daenerys’s Unsullied',
           },
         },
       ],
@@ -219,6 +245,30 @@ export const season3: ThronesSaga = {
           value: {
             it: 'Capitano mercenario, partito in cerca di Daenerys',
             en: 'Sellsword captain, gone in search of Daenerys',
+          },
+        },
+        // #1955: the show alone, ordered at 344: no Dance chapter tells it.
+        // In "Book of the Stranger" (54) he and Jorah reach her in Vaes
+        // Dothrak and ride back to Meereen with her and the khalasars; in
+        // "The Winds of Winter" (60) she leaves him in Meereen with the
+        // Second Sons to keep the peace (Game of Thrones Wiki, the episodes
+        // and Daario Naharis).
+        {
+          episode: 54,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capitano mercenario, di nuovo al fianco di Daenerys',
+            en: 'Sellsword captain, back at Daenerys’s side',
+          },
+        },
+        {
+          episode: 60,
+          chapter: 344,
+          source: 'episode',
+          value: {
+            it: 'Capitano dei Secondi Figli, lasciato a mantenere la pace a Meereen',
+            en: 'Captain of the Second Sons, left to keep the peace in Meereen',
           },
         },
       ],

@@ -11,7 +11,10 @@
  * a section.
  * @type {Record<string, string>}
  */
-export const THRONES_STAGE_6_TITLES = {}
+export const THRONES_STAGE_6_TITLES = {
+  // #1955, the sixth stage's Meereen and Dothraki cast.
+  'quentyn-martell': 'Casa Martell#Quentyn Martell',
+}
 
 /**
  * Sixth-stage names kept after a hand check found no Italian page; see
@@ -36,4 +39,12 @@ export const THRONES_STAGE_6_KEPT = {
   // #1953, the sixth stage's Braavos cast. No Italian Wikipedia section: the
   // name is the one Italian Wikipedia's cast list of the series gives.
   'lady-crane': 'Lady Crane',
+  // #1955, the sixth stage's Meereen and Dothraki cast. No Italian Wikipedia
+  // section. Moro is the form Italian Wikipedia's cast list of the series
+  // gives ("Khal Moro"); "Principe Straccione" is Italian Wikipedia's own,
+  // from its Secondi Figli page; Skahaz stays as it is until the Mondadori
+  // form is checked.
+  'moro': 'Moro',
+  'tattered-prince': 'Principe Straccione',
+  'skahaz-mo-kandaq': 'Skahaz mo Kandaq',
 }

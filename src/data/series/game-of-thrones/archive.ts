@@ -195,6 +195,14 @@ const LEADS_BY_SEASON: Record<string, string[]> = {
     'arya-stark',
     'waif',
     'lady-crane',
+    // Meereen and the Dothraki (#1955): the queen the Dothraki take and
+    // who returns at their head, her adviser who keeps the city, the khal
+    // who takes her in the show, and the prince of Dorne who comes to wed
+    // her in the books.
+    'daenerys-targaryen',
+    'tyrion-lannister',
+    'moro',
+    'quentyn-martell',
   ],
 }
 

@@ -656,6 +656,16 @@ is sent to kill, her break with the temple, her return to her name and her
 revenge at the Twins. Its inventory is
 `docs/content-provenance/game-of-thrones-season-6-braavos.md`.
 
+Its Meereen group (#1955) files Khal Moro, the show's alone (51, ordered at
+344), and three records the books have alone: the Tattered Prince (297), Skahaz
+mo Kandaq (295) and Quentyn Martell (315). Their drawings wait for #1956. In the
+show it steps Daenerys's captivity among the Dothraki and her return at their
+head, Tyrion as her Hand, Varys's errand to Westeros, Jorah's search for a cure,
+Daario's charge in Meereen, Grey Worm and Missandei at her side again and the
+Greyjoys' alliance; in the books, Ser Barristan as the queen's Hand and
+Hizdahr's arrest. Its inventory is
+`docs/content-provenance/game-of-thrones-season-6-meereen.md`.
+
 Public metadata in `src/lib/progress/series.ts` holds cookies, ranges, seasons,
 demo bounds, features and themes, without archive records. Pass the series to
 bookmark conversions; shared code must not assume One Piece.
