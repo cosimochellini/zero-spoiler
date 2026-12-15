@@ -13,6 +13,9 @@ export const onePieceEn = {
   'dialog.saga': 'Arc · {name}',
   'onboarding.arcs': 'Arcs',
   'characters.sectionFogged': 'Arc under fog',
+  // The search field's example: a character open at the first episode
+  // and chapter, so it names no one a reader has not met (#2089).
+  'characters.searchPlaceholder': 'Luffy',
   'kind.arc': 'Arc',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Arcs',

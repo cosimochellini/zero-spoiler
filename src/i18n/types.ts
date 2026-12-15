@@ -31,6 +31,7 @@ export type CommonKey =
   | 'characters.bookLede'
   | 'characters.count'
   | 'characters.featuredLede'
+  | 'characters.searchPlaceholder'
   | 'characters.sectionFogged'
   | 'chart.seeSaga'
   | 'credits.coverage'
