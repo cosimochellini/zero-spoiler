@@ -1,7 +1,8 @@
 /**
  * The top of a record's page that sets one drawing under the lights: a
- * devil fruit's, a Nen ability's. A sibling of the route modules; the
- * leading `-` keeps the file out of the generated route tree.
+ * devil fruit's, a Nen ability's, an arc's; and `Band`, each band under it.
+ * A sibling of the route modules; the leading `-` keeps the file out of the
+ * generated route tree.
  */
 import * as stylex from '@stylexjs/stylex'
 import type { ReactElement, ReactNode } from 'react'
