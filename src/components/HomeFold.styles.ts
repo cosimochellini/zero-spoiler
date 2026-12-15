@@ -136,7 +136,8 @@ export const styles = stylex.create({
   },
   // The way on to the arc's own page: second to the bookmark, so the
   // accent is its word and its arrow, never a border or a fill. The mono
-  // label of the marquee's "See the whole saga", at the same 44px.
+  // label of the marquee's "See the whole saga" in the weight of the bar's
+  // bookmark mark, at the same 44px.
   arcLink: {
     gap: space.xs2,
     alignItems: 'center',
@@ -144,8 +145,8 @@ export const styles = stylex.create({
     display: 'inline-flex',
     fontFamily: font.mono,
     fontSize: text.xs,
-    fontWeight: 600,
-    letterSpacing: '0.12em',
+    fontWeight: 700,
+    letterSpacing: '0.1em',
     outlineColor: { 'default': 'transparent', ':focus-visible': color.focus },
     outlineOffset: space.xs3,
     outlineStyle: 'solid',
