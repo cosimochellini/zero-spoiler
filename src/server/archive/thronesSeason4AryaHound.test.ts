@@ -7,9 +7,8 @@ import {
 } from '~/data/series/game-of-thrones/art'
 import type { Entity } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
 import type { CharacterStatus } from '~/lib/view/records'
-import { recordIn, type Unit } from '~/test/gates'
+import { bookmarkAt, recordIn, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
 
 import { characterPage } from './pages.server'
@@ -65,12 +64,6 @@ const LAST_EPISODE = 40
 const FIRST_CHAPTER = 197
 const LAST_CHAPTER = 225
 
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
 function character(id: string): Entity {
   const record = archive.getCharacter(id)
   if (record === undefined) {
@@ -82,7 +75,7 @@ function character(id: string): Entity {
 /** The status a reader at this count of this unit sees on the record. */
 function statusAt(id: string, unit: Unit, count: number): unknown {
   return archive.latestOf(
-    readerFor(archive, at(unit, count), 'en'),
+    readerFor(archive, bookmarkAt(unit, count), 'en'),
     character(id),
     'status',
   )
@@ -98,7 +91,7 @@ describe.each(
   const { id, episode, chapter, unit, locale } = step
   // A page names a role as a whole string of its own.
   const shown = (count: number): boolean => {
-    const view: Reader = readerFor(archive, at(unit, count), locale)
+    const view: Reader = readerFor(archive, bookmarkAt(unit, count), locale)
     return JSON.stringify(characterPage(id, view) ?? null).includes(
       JSON.stringify(step[locale]),
     )
