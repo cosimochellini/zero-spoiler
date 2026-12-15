@@ -26,6 +26,12 @@ export interface PagedArc {
   saga: Saga
   /** How many paged arcs its saga holds. */
   sagaArcs: number
+  /**
+   * A season's page (`SeriesArchive.seasonPages`, #2002) rather than an arc
+   * record's: the series files its places under no arc, so its places are
+   * those first seen in its stretch.
+   */
+  season?: true
   stretch: Partial<Record<Source, ArcStretch>>
 }
 
@@ -51,7 +57,10 @@ export interface ArcTable {
 }
 
 /** What the table is read from: a copy of an archive, or the whole one. */
-export type ArcSource = Pick<SeriesArchive, 'arcs' | 'getEntity' | 'sagas'>
+export type ArcSource = Pick<
+  SeriesArchive,
+  'arcs' | 'getEntity' | 'sagas' | 'seasonPages' | 'series'
+>
 
 const tables = new WeakMap<ArcSource, ArcTable>()
 
@@ -59,8 +68,9 @@ const UNITS: Source[] = ['episode', 'chapter']
 
 /**
  * The table of a copy of an archive, built on its first ask and kept with
- * it. Only arc records have pages: a saga's own heading (`Saga.heading`,
- * Game of Thrones' seasons) is no record, and its page waits for #2002.
+ * it. Arc records have pages, and the seasons of a series that files them
+ * (`seasonPages`, Game of Thrones', #2002), after the arcs: a season runs
+ * over its episodes in the show's table, and no chapter.
  *
  * An arc runs from its own start to the point before the next arc the unit
  * tells, filler included. An arc that starts where the next one starts in
@@ -97,10 +107,13 @@ export function arcTableOf(archive: ArcSource): ArcTable {
         []
       : { arc, saga, stretch }
   })
-  const arcs = paged.map((entry) => ({
-    ...entry,
-    sagaArcs: paged.filter(({ saga }) => saga === entry.saga).length,
-  }))
+  const arcs = [
+    ...paged.map((entry) => ({
+      ...entry,
+      sagaArcs: paged.filter(({ saga }) => saga === entry.saga).length,
+    })),
+    ...seasonsOf(archive),
+  ]
   const table = {
     at: (unit: Source, point: number) =>
       route[unit].findLast((arc) => thresholdIn(arc, unit) <= point),
@@ -111,6 +124,33 @@ export function arcTableOf(archive: ArcSource): ArcTable {
   tables.set(archive, table)
 
   return table
+}
+
+/**
+ * Each season's page with its saga, the season alone, and the season's
+ * episodes in the show's table.
+ */
+function seasonsOf({ sagas, seasonPages = [], series }: ArcSource): PagedArc[] {
+  return seasonPages.flatMap((page) => {
+    const saga = sagas.find(({ heading }) => heading?.id === page.id)
+    const season = series.seasons.find(
+      ({ first }) => first === page.revealedAtEpisode,
+    )
+    return saga === undefined || season === undefined ?
+        []
+      : {
+          arc: page,
+          saga,
+          sagaArcs: 1,
+          season: true,
+          stretch: {
+            episode: {
+              first: season.first,
+              ...(season.last !== null && { last: season.last }),
+            },
+          },
+        }
+  })
 }
 
 /**

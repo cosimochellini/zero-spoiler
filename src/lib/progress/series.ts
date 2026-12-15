@@ -2,7 +2,7 @@ import { isLocale, type Locale } from '~/i18n/locales'
 import type { EntityKind } from '~/lib/view/records'
 import type { SeriesTheme } from '~/styles/themes'
 
-import type { BookmarkMode } from './episode'
+import type { Bookmark, BookmarkMode } from './episode'
 
 /** One season's inclusive absolute episode range. */
 export interface Season {
@@ -52,9 +52,10 @@ export interface Series extends BookmarkSeries {
     /**
      * Whether it gives each arc a page and lists them (#1997): the
      * `/arcs` index and `/arcs/{id}`. Open for One Piece (#2000) and
-     * Hunter x Hunter (#2001); Game of Thrones opens its seasons in #2002.
+     * Hunter x Hunter (#2001). `'show'` for Game of Thrones' seasons, the
+     * show's alone (#2002): a reader of the books gets none (`readsPage`).
      */
-    arcPages: boolean
+    arcPages: 'show' | boolean
     bounty: boolean
     factions: boolean
     filler: boolean
@@ -64,7 +65,8 @@ export interface Series extends BookmarkSeries {
     /** Whether it has the page of who holds the world's seats of power. */
     power: boolean
     /**
-     * Whether its places pages draw One Piece's world map. Without it the
+     * Whether its places pages draw the series' own world map (One Piece's
+     * sea chart, Game of Thrones' Westeros and Essos, #1732). Without it the
      * index, grouped by region, is the places page, and a place's page has
      * no map; the server sends no point to draw.
      */
@@ -186,9 +188,8 @@ const HUNTER_X_HUNTER_BOOKMARK: BookmarkSeries = {
  * Hunter x Hunter's public description. No bounty, no factions, no devil
  * fruits and no filler guide: those are One Piece's (owner, 2026-10-23). The
  * kinds are the ones it launches with. Its own feature is the Nen type, a
- * dated field of the character (#922). It has the ranks page (#1441), open
- * before its first body is filed: until then the page has nothing to open at
- * any bookmark (owner, 2026-11-21, #1442).
+ * dated field of the character (#922). It has the ranks page (#1441), which
+ * opened before its first body was filed (owner, 2026-11-21, #1442).
  */
 export const HUNTER_X_HUNTER_SERIES: Series = {
   ...HUNTER_X_HUNTER_BOOKMARK,
@@ -205,6 +206,8 @@ export const HUNTER_X_HUNTER_SERIES: Series = {
     fruits: false,
     nen: true,
     power: true,
+    // No map for now (owner, 2026-12-01, #1732, #1733): its places page is
+    // the index alone.
     worldMap: false,
   },
 }
@@ -244,8 +247,9 @@ const GAME_OF_THRONES_BOOKMARK: BookmarkSeries = {
 
 /**
  * Game of Thrones' public description, filed in #849 and open since #856.
- * It files characters and places and no arcs; of One Piece's features, the
- * world map alone (#1732, on since #1736), with no route and no ship.
+ * It files characters and places and no arcs. Of One Piece's features it has
+ * the world map (#1732, on since #1736), with no route and no ship, and the
+ * arc pages, one per season for the show's reader (#2002).
  */
 export const GAME_OF_THRONES_SERIES: Series = {
   ...GAME_OF_THRONES_BOOKMARK,
@@ -255,7 +259,7 @@ export const GAME_OF_THRONES_SERIES: Series = {
   units: ['episode', 'season', 'chapter'],
   kinds: ['character', 'place'],
   features: {
-    arcPages: false,
+    arcPages: 'show',
     bounty: false,
     factions: false,
     filler: false,
@@ -275,7 +279,7 @@ const PAGES: Record<SeriesPage, (series: Series) => boolean> = {
   // Hunter x Hunter's Nen abilities, once it files the kind (#924).
   abilities: (series) => series.kinds.includes('ability'),
   // An arc's page and their index, once the series opens them (#1997).
-  arcs: (series) => series.features.arcPages,
+  arcs: (series) => series.features.arcPages !== false,
   characters: (series) => series.kinds.includes('character'),
   places: (series) =>
     series.kinds.includes('place') || series.kinds.includes('ship'),
@@ -290,6 +294,21 @@ const PAGES: Record<SeriesPage, (series: Series) => boolean> = {
  */
 export function hasPage(series: Series, page: SeriesPage): boolean {
   return PAGES[page](series)
+}
+
+/**
+ * Whether a reader at `bookmark` gets the page: the one answer the links to
+ * it (the bar, the home, a record's debut) read. A series whose arc pages
+ * are the show's (Game of Thrones' seasons, #2002) has none for a reader of
+ * the books, whose copy files no season page, so the route is their 404.
+ */
+export function readsPage(
+  series: Series,
+  page: SeriesPage,
+  bookmark: Bookmark,
+): boolean {
+  const showOnly = page === 'arcs' && series.features.arcPages === 'show'
+  return hasPage(series, page) && (!showOnly || bookmark?.mode !== 'chapter')
 }
 
 function isSeriesPage(page: string): page is SeriesPage {

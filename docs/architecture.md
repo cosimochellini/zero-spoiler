@@ -177,11 +177,12 @@ restores the pair’s reached history. Both endpoints and each snapshot are gate
 before names or text reach the client; perspectives remain directed.
 
 Character pages in every series show reached relationships or omit the section
-entirely, including while it loads. The cohort inventories account for every One
-Piece and every archived Hunter x Hunter character through authored selections
-or documented deliberate omissions; Hunter x Hunter characters filed later wait
-under `pending` with the issue that will author them
-(`docs/content-provenance/hunter-x-hunter-relationships.json`). The Game of
+entirely, including while it loads. The cohort inventories account for every
+archived One Piece and Hunter x Hunter character through authored selections or
+documented deliberate omissions; characters filed later wait under `pending`
+with the issue that will author them
+(`docs/content-provenance/one-piece-relationships.json`,
+`docs/content-provenance/hunter-x-hunter-relationships.json`). The Game of
 Thrones inventory accounts for every archived character through authored
 selections or documented deliberate omissions; a character filed later waits
 under `pending` with the issue that will author it
@@ -675,50 +676,71 @@ gates and scripts) from reader-accessible ones (`OPEN_SERIES` / `archiveOf`). A
 filed but closed series is announced by name, serves no archive and has no
 sitemap entries. Shared engine and server modules use the registry rather than
 importing a series directly. Optional slices are declared through features;
-`hasPage` governs page availability, navigation and sitemap membership.
+`hasPage` governs page availability, navigation and sitemap membership;
+`readsPage` narrows the links to what a reader at a bookmark gets (below).
 
 Arc pages (#1997) are one generic route each series declares
-(`features.arcPages`, open for One Piece since #2000 and Hunter x Hunter since
-#2001; Game of Thrones opens its seasons in #2002): `/{series}/{locale}/arcs`,
-the open arcs saga by saga and every covered one in one fog block, and
-`/arcs/{id}`, an arc record's page. Only arc records have one: a saga's own
-heading (Game of Thrones' seasons) waits for #2002, and an arc that starts where
-the next one starts in every unit gets none (One Piece's `east-blue`, the saga
-filed as an arc, #2037). `arcTableOf` (`src/data/arcs.ts`) holds each arc's saga
-and its stretch in each unit, from its start to the point before the next arc,
-once per copy of the archive; the pages (`src/server/archive/arcs.server.ts`)
-gate a few dozen arcs per request, and the sitemap reads the same table. The
-table also answers which arc is at a point in a unit (`at`, over `route`, every
-arc the unit tells, saga headings included; the later of two that start
-together), for the home page, a record's debut, the filler guide and the saga
-dialog. Arcs have no social pictures yet (#2038). An arc page's title names the
-index too (`arc.pageTitle`, "Enies Lobby | Arcs | One Piece"), because most arcs
-share their name with a place, whose page the name alone titles (#2000). A saga
-that holds one arc under its own name (each of Hunter x Hunter's, and One
-Piece's Wano) is named neither on the index nor on that arc's page (#2001). An
-arc one source alone tells (Hunter x Hunter's Kakin, manga only) is absent for a
-reader of the other, as any record of one source: the index does not count it
-and its address is the arc's not-found page. With no bookmark its page is drawn
-in chapters at its own first appearance, and the sitemap lists it. An open arc's
-page also lists what first appears in it (#1998): the characters whose threshold
-lies in its stretch (`debutsIn`, the query a record page's debut asks too, with
-no cap), the places filed under it, and the devil fruits or Nen abilities first
-named or shown in the stretch, each counted in the reader's unit. Each list is
-split at the bookmark and every covered entry of all three is one fog block. A
-covered arc's page has no bands, and "Show anyway" lifts its header alone. The
-bands come apart from the page (`loadArcBands`, awaited beside `loadArc`): with
-no bookmark the header stands at the arc's own first appearance, and the bands,
-the stories below them included, at the demo's end once the demo has reached the
-arc in both units; past the demo, and for an arc one source alone tells, at the
-arc's own first appearance (owner, 2026-12-13, #2043). The banner then says how
-far the bands open (`visitor.arc`). Under the bands come the chronicle stories
-told in the arc (#1999): every story the reader has reached whose gate lies in
-the stretch, in the reader's unit, in story order. Stories several chronicles
-file at the same gate under the same English title are one event, sent once with
-every character whose chronicle tells it. Markers resolve as on a character's
-chronicle. The first five come with the page and the rest through
-`loadArcStories` on the reader's click. A covered story is in no list and no
-count, as on a character's page, so the fog block counts the bands alone.
+(`features.arcPages`, open for One Piece since #2000, Hunter x Hunter since
+#2001 and Game of Thrones' seasons since #2002): `/{series}/{locale}/arcs`, the
+open arcs saga by saga and every covered one in one fog block, and `/arcs/{id}`,
+an arc's page. Arc records have one, except an arc that starts where the next
+one starts in every unit (One Piece's `east-blue`, the saga filed as an arc,
+#2037). Game of Thrones files no arc record. Each of its seasons has a page
+under its heading's id (`SeriesArchive.seasonPages`). The page opens at the
+season's first episode in the show's table and runs over that season's episodes,
+so season 5 is episodes 41–50, though its heading opens at its first record,
+episode 42 (#2065). A season page is show material: a book reader's copy
+(`~/data/source`) has none, so the index and every season page are a 404 for
+that reader, and no handle stands for one. A reader with no bookmark keeps them,
+gated in both units as on every page he lands on: the index opens season 1,
+whose bands open to the demo's end. Season pages come after the records in the
+handle table, so no record's ordinal moves. A season lists the places first seen
+in it, since the series files places under no arc. `arcTableOf`
+(`src/data/arcs.ts`) holds each arc's saga and its stretch in each unit, from
+its start to the point before the next arc, once per copy of the archive; the
+pages (`src/server/archive/arcs.server.ts`) gate a few dozen arcs per request,
+and the sitemap reads the same table. The table also answers which arc is at a
+point in a unit (`at`, over `route`, every arc the unit tells, saga headings
+included; the later of two that start together), for the home page, a record's
+debut, the filler guide and the saga dialog. The arc pages are linked where a
+reader meets arcs (#2003): the bar, after Places ("Arcs", "Seasons"); the home's
+fold, under the arc it names ("Arc page"); a record's debut, whose arc name goes
+to its page; and the welcome block. Every link names an arc already in the page,
+reached by the reader, so its page is open to them. Whether a reader gets arc
+pages at all is decided in the browser, from the public description and the
+bookmark (`readsPage` in `src/lib/progress/series.ts`, read through
+`useReadsPage`): Game of Thrones declares `arcPages: 'show'`, so a book reader
+gets no link, the debut keeps the season's shelf on the characters page, and an
+arc address is the plain 404. `src/server/archive/arcLinks.test.ts` holds that
+answer to the server's copy. Arcs have no social pictures yet (#2038). An arc
+page's title names the index too (`arc.pageTitle`, "Enies Lobby | Arcs | One
+Piece"), because most arcs share their name with a place, whose page the name
+alone titles (#2000). A saga that holds one arc under its own name (each of
+Hunter x Hunter's, and One Piece's Wano) is named neither on the index nor on
+that arc's page (#2001). An arc one source alone tells (Hunter x Hunter's Kakin,
+manga only) is absent for a reader of the other, as any record of one source:
+the index does not count it and its address is the arc's not-found page. With no
+bookmark its page is drawn in chapters at its own first appearance, and the
+sitemap lists it. An open arc's page also lists what first appears in it
+(#1998): the characters whose threshold lies in its stretch (`debutsIn`, the
+query a record page's debut asks too, with no cap), the places filed under it,
+and the devil fruits or Nen abilities first named or shown in the stretch, each
+counted in the reader's unit. Each list is split at the bookmark and every
+covered entry of all three is one fog block. A covered arc's page has no bands,
+and "Show anyway" lifts its header alone. The bands come apart from the page
+(`loadArcBands`, awaited beside `loadArc`): with no bookmark the header stands
+at the arc's own first appearance, and the bands, the stories below them
+included, at the demo's end once the demo has reached the arc in both units;
+past the demo, and for an arc one source alone tells, at the arc's own first
+appearance (owner, 2026-12-13, #2043). The banner then says how far the bands
+open (`visitor.arc`). Under the bands come the chronicle stories told in the arc
+(#1999): every story the reader has reached whose gate lies in the stretch, in
+the reader's unit, in story order. Stories several chronicles file at the same
+gate under the same English title are one event, sent once with every character
+whose chronicle tells it. Markers resolve as on a character's chronicle. The
+first five come with the page and the rest through `loadArcStories` on the
+reader's click. A covered story is in no list and no count, as on a character's
+page, so the fog block counts the bands alone.
 
 Content routes are `/<series>/<locale>/…`; `/<locale>` is the hub and hosts
 legal/privacy pages. Unknown series and locales return 404. A 404 without a
@@ -854,6 +876,9 @@ place's page. One engine draws every map (`SeaChart*`, `PlaceMap`,
   and the framing; its type forbids regions and decor, since a region's id or
   outline tells a reader where the story goes. Game of Thrones' is one
   (`src/components/maps/game-of-thrones/`).
+
+Hunter x Hunter has no map for now (owner, 2026-12-01, #1732, #1733): its places
+page is the index alone.
 
 **Loading.** Each world is a chunk of its own (`WORLDS`,
 `src/components/maps/index.ts`), so a reader downloads their own series' world

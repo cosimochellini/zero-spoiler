@@ -482,6 +482,14 @@ export interface SeriesArchive<V extends Vocabulary = Vocabulary> {
    */
   roleOf: (at: Reveal, entity: Entity) => LocalizedText | undefined
   sagas: Saga<V>[]
+  /**
+   * The seasons that have a page of their own (Game of Thrones', #2002):
+   * each season's heading, opening at the season's first episode. Show
+   * material, so a book reader's copy (`~/data/source`) has none; a reader
+   * with no bookmark keeps them, gated in both units as every page he lands
+   * on (owner, 2026-12-14). Absent for a series whose arcs are records.
+   */
+  seasonPages?: Entity[]
   series: Series
   stories: FiledStory[]
   timelines: OwnedTimeline[]

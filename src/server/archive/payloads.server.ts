@@ -33,15 +33,7 @@ import {
   relationshipsPage,
   shelvesPage,
 } from './pages.server'
-import {
-  peekAbility,
-  peekCharacter,
-  peekDossier,
-  peekFruit,
-  peekPort,
-  peekRecord,
-  peekShip,
-} from './peek.server'
+import * as peek from './peek.server'
 import { placePage } from './placePage.server'
 import { placesPage } from './places.server'
 import { powerPage } from './power.server'
@@ -130,7 +122,7 @@ export const ENDPOINTS = {
     input: 'listed',
     reads: 'page',
     plain: true,
-    keys: (archive) => archive.entities.map(({ id }) => id),
+    keys: arcs.drawnIds,
     page: ({ ids }, r) => drawingsFor(ids, r),
   }),
   loadFruits: archivePage({
@@ -198,37 +190,37 @@ export const ENDPOINTS = {
     input: 'handled',
     reads: 'cookie',
     keys: handles,
-    page: ({ handle }, r) => peekCharacter(handle, r) ?? null,
+    page: ({ handle }, r) => peek.peekCharacter(handle, r) ?? null,
   }),
   liftDossier: archivePage({
     input: 'handled',
     reads: 'cookie',
     keys: handles,
-    page: ({ handle }, r) => peekDossier(handle, r) ?? null,
+    page: ({ handle }, r) => peek.peekDossier(handle, r) ?? null,
   }),
   liftFruit: archivePage({
     input: 'handled',
     reads: 'cookie',
     keys: handles,
-    page: ({ handle }, r) => peekFruit(handle, r) ?? null,
+    page: ({ handle }, r) => peek.peekFruit(handle, r) ?? null,
   }),
   liftRecord: archivePage({
     input: 'handled',
     reads: 'cookie',
     keys: handles,
-    page: ({ handle }, r) => peekRecord(handle, r) ?? null,
+    page: ({ handle }, r) => peek.peekRecord(handle, r) ?? null,
   }),
   liftPort: archivePage({
     input: 'handled',
     reads: 'cookie',
     keys: handles,
-    page: ({ handle }, r) => peekPort(handle, r) ?? null,
+    page: ({ handle }, r) => peek.peekPort(handle, r) ?? null,
   }),
   liftShip: archivePage({
     input: 'handled',
     reads: 'cookie',
     keys: handles,
-    page: ({ handle }, r) => peekShip(handle, r) ?? null,
+    page: ({ handle }, r) => peek.peekShip(handle, r) ?? null,
   }),
   // A series' own copy in one locale, sent with its pages: its words reach no
   // client chunk, so a reader of one series never downloads another's.
@@ -264,7 +256,7 @@ export const ENDPOINTS = {
     input: 'handled',
     reads: 'cookie',
     keys: handles,
-    page: ({ handle }, r) => peekAbility(handle, r) ?? null,
+    page: ({ handle }, r) => peek.peekAbility(handle, r) ?? null,
   }),
   // The hub's tour (#1703): the same public demo as the landing, a few of its
   // records and covered ones past it, whatever the bookmark.
@@ -287,12 +279,12 @@ export const ENDPOINTS = {
   // The arcs' index and an arc's own page (#1997), drawn as the other lists
   // and record pages are: with no bookmark, at the demo's end and at the
   // arc's own first appearance. Every arc of the archive is asked for, a
-  // saga's heading (Game of Thrones' seasons) and an arc with no page of its
-  // own included, as the not-found page they answer.
+  // saga's heading included (Game of Thrones' seasons, whose pages share its
+  // id, #2002), and an arc with no page of its own as its not-found page.
   loadArcs: archivePage({
     input: 'located',
     reads: 'page',
-    page: (_, r) => arcs.arcIndex(r),
+    page: (_, r) => arcs.arcIndex(r) ?? null,
   }),
   loadArc: archivePage({
     input: 'addressed',
@@ -303,8 +295,8 @@ export const ENDPOINTS = {
   liftArc: archivePage({
     input: 'handled',
     reads: 'cookie',
-    keys: handles,
-    page: ({ handle }, r) => arcs.peekArc(handle, r) ?? null,
+    keys: arcs.arcHandles,
+    page: ({ handle }, r) => peek.peekArc(handle, r) ?? null,
   }),
   // Plain JSON, drawn where an arc page's bands are (`band`, #2043): its later
   // stories, asked on the reader's click (#1999), and the bands below.

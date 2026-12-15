@@ -7,7 +7,7 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { BookmarkSeries } from '~/lib/progress/series'
 import type { Source } from '~/lib/progress/spoiler'
 import type { Debuted } from '~/lib/view/debut'
-import type { DocumentHead } from '~/lib/view/records'
+import type { DocumentHead, Slot } from '~/lib/view/records'
 import { abilityPage } from '~/server/archive/abilities.server'
 import { arcPage } from '~/server/archive/arcs.server'
 import { fruitPage } from '~/server/archive/fruitPage.server'
@@ -216,9 +216,27 @@ export function recordIn(archive: SeriesArchive, id: string): Entity {
   return record
 }
 
+/** A table's row or a module's record: all `recordIds` reads of either. */
+export interface Listed {
+  id: string
+  kind?: string
+}
+
+/**
+ * The record ids a table lists, or a module files, sorted: the two sides of a
+ * test's "files exactly these records". An arc's own record is left out,
+ * `arcs.test.ts` lists those.
+ */
+export function recordIds(rows: Listed[]): string[] {
+  return rows
+    .filter(({ kind }) => kind !== 'arc')
+    .map(({ id }) => id)
+    .toSorted((a, b) => a.localeCompare(b))
+}
+
 /** A record page of any kind, a ship's detail read as any other's. */
 export interface AnyRecordPage {
-  detail: Debuted & { slot: { open: boolean } }
+  detail: Debuted & { slot: Slot<unknown> }
   head: DocumentHead
 }
 
@@ -245,7 +263,7 @@ export function recordPageOf(
 }
 
 /** Whether a record's own page, of whatever kind, is open at a reader. */
-function slotOpen(id: string, reader: Reader): boolean {
+export function slotOpen(id: string, reader: Reader): boolean {
   return recordPageOf(id, reader)?.detail.slot.open ?? false
 }
 

@@ -5,6 +5,7 @@ import { type Reader, readerFor } from '~/server/archive/reader.server'
 import {
   drawnIn,
   opened,
+  recordIds,
   shownIn,
   sidesOf,
   type StageRow,
@@ -123,5 +124,17 @@ describe('unlisted', () => {
     expect(unlisted(ROWS, { a: [1, 2, 3, 4], b: [1], c: [1] })).toStrictEqual([
       'a@3',
     ])
+  })
+})
+
+describe('recordIds', () => {
+  it('lists every record but an arc, sorted', () => {
+    expect(
+      recordIds([
+        { id: 'b' },
+        { id: 'saga-arc', kind: 'arc' },
+        { id: 'a', kind: 'place' },
+      ]),
+    ).toStrictEqual(['a', 'b'])
   })
 })

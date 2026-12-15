@@ -51,11 +51,13 @@ site.
   first appear in it.
 - **Hunter x Hunter**, from the Hunter Exam to Kakin, up to its latest chapter:
   about 330 characters, 30 Nen abilities and 40 places. The abilities page
-  groups the Nen abilities by Nen type. Each arc has a page with the characters,
-  places and Nen abilities that first appear in it.
+  groups the Nen abilities by Nen type. The Ranks page shows who holds the ranks
+  in five groups, such as the Hunter Association. Each arc has a page with the
+  characters, places and Nen abilities that first appear in it.
 - **Game of Thrones**, the first five seasons and the first four books, with the
   sixth season and the fifth book being filed: about 300 characters and 140
-  places.
+  places. Each season of the show has a page with the characters and places that
+  first appear in it.
 
 Every entry has its own line drawing, made for this project, except the newest
 Game of Thrones characters, which show a placeholder until theirs is drawn;
@@ -88,7 +90,7 @@ requests.
 ## Stack
 
 React 19 · TanStack Start (SSR) · StyleX · TypeScript `strict` · Vite · Vitest ·
-Cloudflare Workers. Six runtime dependencies, each pinned to an exact version.
+Cloudflare Workers. Seven runtime dependencies, each pinned to an exact version.
 
 ## License
 

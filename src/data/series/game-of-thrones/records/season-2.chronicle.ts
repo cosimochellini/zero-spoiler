@@ -1,6 +1,6 @@
 import type { Story, Timeline } from '~/data/types'
 
-import { inBooks, onScreen } from './chronicle'
+import { inBooks, onScreen } from './media'
 
 /**
  * Season 2 and *A Clash of Kings*: the stories of the characters the second

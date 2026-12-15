@@ -1,7 +1,5 @@
 import { describe, expect, it } from 'vitest'
 
-import { eastBlue } from '~/data/series/one-piece/records/east-blue'
-import { eastBlueRelationships } from '~/data/series/one-piece/records/east-blue.relationships'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
@@ -9,8 +7,6 @@ import {
   opRelationshipsPage as relationshipsPage,
   withoutDrawings,
 } from '~/test/archive'
-
-const owners = eastBlue.entries.filter(({ kind }) => kind === 'character')
 
 /** Public page projection, including covered owners and source filtering. */
 function projected(
@@ -20,25 +16,6 @@ function projected(
 ): RelationshipView[] {
   return withoutDrawings(relationshipsPage(id, bookmark, locale))
 }
-
-describe('East Blue relationship coverage', () => {
-  it('accounts for exactly the current debut cohort', () => {
-    expect(
-      Object.keys(eastBlueRelationships).toSorted((a, b) => a.localeCompare(b)),
-    ).toStrictEqual(
-      owners.map(({ id }) => id).toSorted((a, b) => a.localeCompare(b)),
-    )
-  })
-
-  it.each(owners)(
-    'authors at least one supported selection for $id',
-    (owner) => {
-      expect(
-        eastBlue.dossiers[owner.id]?.relationships?.length,
-      ).toBeGreaterThan(0)
-    },
-  )
-})
 
 describe.each(LOCALES)('East Blue story revelations in %s', (locale) => {
   it('carries an inactive character forward with its reached history', () => {

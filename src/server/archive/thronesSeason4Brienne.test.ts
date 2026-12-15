@@ -6,14 +6,13 @@ import {
   REDRAWINGS,
 } from '~/data/series/game-of-thrones/art'
 import type { Entity } from '~/data/types'
-import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
+import { LOCALES } from '~/i18n/locales'
 import type { CharacterStatus } from '~/lib/view/records'
-import { recordIn } from '~/test/gates'
+import { recordIn, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
-import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
@@ -21,7 +20,6 @@ if (series === undefined) {
 }
 const { archive } = series
 
-type Unit = 'chapter' | 'episode'
 const UNITS: Unit[] = ['episode', 'chapter']
 
 /**
@@ -75,24 +73,6 @@ const FIRST_EPISODE = 31
 const LAST_EPISODE = 40
 const FIRST_CHAPTER = 197
 const LAST_CHAPTER = 225
-
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
-
-/** The reader of the other medium at its last count. */
-function otherAtTheEnd(source: Unit): Reader {
-  return source === 'episode' ?
-      reader('chapter', archive.series.chapterCeiling)
-    : reader('episode', archive.series.episodeCeiling)
-}
 
 function character(id: string): Entity {
   const record = archive.getCharacter(id)

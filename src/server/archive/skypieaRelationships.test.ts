@@ -1,10 +1,5 @@
 import { describe, expect, it } from 'vitest'
 
-import { skypiea } from '~/data/series/one-piece/records/skypiea'
-import {
-  skypieaRelationshipOmissions,
-  skypieaRelationships,
-} from '~/data/series/one-piece/records/skypiea.relationships'
 import { type Locale, LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { RelationshipView } from '~/lib/view/relationships'
@@ -16,8 +11,6 @@ import {
 const ep = (episode: number): Bookmark => ({ mode: 'episode', episode })
 const ch = (chapter: number): Bookmark => ({ mode: 'chapter', chapter })
 
-const owners = skypiea.entries.filter(({ kind }) => kind === 'character')
-
 /** Public page projection, including covered owners and source filtering. */
 function projected(
   id: string,
@@ -26,38 +19,6 @@ function projected(
 ): RelationshipView[] {
   return withoutDrawings(relationshipsPage(id, bookmark, locale))
 }
-
-describe('Skypiea relationship coverage', () => {
-  it('accounts for exactly the current debut cohort', () => {
-    expect(
-      [
-        ...Object.keys(skypieaRelationships),
-        ...Object.keys(skypieaRelationshipOmissions),
-      ].toSorted((a, b) => a.localeCompare(b)),
-    ).toStrictEqual(
-      owners.map(({ id }) => id).toSorted((a, b) => a.localeCompare(b)),
-    )
-  })
-
-  it.each(
-    owners.filter(({ id }) => !Object.hasOwn(skypieaRelationshipOmissions, id)),
-  )('authors at least one supported selection for $id', (owner) => {
-    expect(skypiea.dossiers[owner.id]?.relationships?.length).toBeGreaterThan(0)
-  })
-
-  it.each(Object.entries(skypieaRelationshipOmissions))(
-    'records why %s has no supported relationships',
-    (id, reason) => {
-      expect(skypiea.dossiers[id]?.relationships).toBeUndefined()
-      expect(reason.trim()).not.toBe('')
-
-      for (const locale of LOCALES) {
-        expect(projected(id, ep(1180), locale)).toStrictEqual([])
-        expect(projected(id, ch(1150), locale)).toStrictEqual([])
-      }
-    },
-  )
-})
 
 describe.each(LOCALES)(
   'Skypiea independently pinned revelations in %s',

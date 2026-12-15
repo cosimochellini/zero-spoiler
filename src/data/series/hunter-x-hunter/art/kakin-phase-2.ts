@@ -256,7 +256,7 @@ const SAYIRD_BEAST: Stroke[] = [
   { d: 'M134 126 C144 128 150 120 146 112', role: 'soft' },
 ]
 
-export const KAKIN_PHASE_TWO_DRAWINGS = {
+export const KAKIN_PHASE_2_DRAWINGS = {
   // The Black Whale 1 in 3/4 from the bow, on the water: the hull, the
   // five tiers its habitable areas are split into stepped up the ship with
   // their rows of windows, and the top dome in tint. Kakin presents it in
@@ -633,7 +633,7 @@ export const KAKIN_PHASE_TWO_DRAWINGS = {
 } satisfies Drawings
 
 /** The Kakin records of phase 2 whose drawing changes in chapters 340–420 (#1154, #1156, #1158). */
-export const kakinPhaseTwoRedrawn: Redrawings = {
+export const kakinPhase2Redrawn: Redrawings = {
   sayird: [
     // The same hair and suit with the beast gone: it crawls out of his ear
     // and escapes into a vent once Kurapika's chain drains his aura, chapter

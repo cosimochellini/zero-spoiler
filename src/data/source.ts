@@ -114,6 +114,9 @@ function copyIn(archive: ReaderArchive, source: null | Source): ReaderArchive {
       ...saga,
       entries: kept(saga.entries),
     })),
+    // The seasons' pages are the show's: the books get none (#2002).
+    ...(archive.seasonPages !== undefined
+      && source === 'chapter' && { seasonPages: [] }),
     stories: relinked(archive.stories, (filed) => {
       const character = found(filed.character)
       return character === undefined ? undefined : { ...filed, character }

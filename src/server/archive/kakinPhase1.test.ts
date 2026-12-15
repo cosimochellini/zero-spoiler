@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest'
 
+import { KAKIN_PHASE_1 } from '~/data/series/hunter-x-hunter/records/kakin-phase-1'
+import { KAKIN_PLACE_ENTRIES } from '~/data/series/hunter-x-hunter/records/kakin-places'
 import type { Field } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
-import { opened, recordIn } from '~/test/gates'
+import { opened, recordIds, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { homePage } from './home.server'
@@ -50,7 +52,9 @@ const GATES: [string, number][] = [
   ['pekotero', 346],
   ['mascher', 347],
   ['nugui', 349],
-  ['oito-hui-guo-rou', 350],
+  // The arc's places, named in its opening chapters.
+  ['dark-continent', 340],
+  ['black-whale', 342],
 ]
 const PINS: [string, Field, number][] = [
   ['beyond-netero', 'status', 341],
@@ -125,11 +129,15 @@ const SELECTIONS: { chapter: number; id: string; targets: string[] }[] = [
   },
 ]
 
-const ANIME_HIDDEN = [
-  ...GATES.map(([id]) => id),
-  'dark-continent',
-  'kakin-empire',
-]
+const ANIME_HIDDEN = [...GATES.map(([id]) => id), 'kakin-empire']
+
+describe('Kakin phase 1’s records', () => {
+  it('files exactly these records', () => {
+    expect(
+      recordIds([...KAKIN_PHASE_1.entries, ...KAKIN_PLACE_ENTRIES]),
+    ).toStrictEqual(recordIds(GATES.map(([id]) => ({ id }))))
+  })
+})
 
 describe.each(LOCALES)('Kakin phase 1 in %s', (locale) => {
   const read = (chapter: number): ReturnType<typeof readerFor> =>
@@ -220,32 +228,22 @@ describe.each(LOCALES)('Kakin phase 1 in %s', (locale) => {
     }
   })
 
-  it('opens the named flashback place only for manga readers', () => {
-    expect(opened('dark-continent', read(339))).toBe(false)
-    expect(opened('dark-continent', read(340))).toBe(true)
-    expect(
-      placePage(
-        'dark-continent',
-        readerFor(archive, { mode: 'episode', episode: 148 }, locale),
-      ),
-    ).toBeUndefined()
-  })
+  it.each(['dark-continent', 'black-whale'])(
+    'keeps the place %s from anime readers',
+    (id) => {
+      expect(
+        placePage(
+          id,
+          readerFor(archive, { mode: 'episode', episode: 148 }, locale),
+        ),
+      ).toBeUndefined()
+    },
+  )
 
   it('opens Pairo already dead, in the flashback that names him', () => {
     expect(
       archive.latestOf(read(344), recordIn(archive, 'pairo'), 'status'),
     ).toBe('deceased')
-  })
-
-  it('opens the Kakin Empire at its chapter 186 naming, for manga readers only', () => {
-    expect(opened('kakin-empire', read(185))).toBe(false)
-    expect(opened('kakin-empire', read(186))).toBe(true)
-    expect(
-      placePage(
-        'kakin-empire',
-        readerFor(archive, { mode: 'episode', episode: 148 }, locale),
-      ),
-    ).toBeUndefined()
   })
 
   it('opens the arc and registers its leads', () => {

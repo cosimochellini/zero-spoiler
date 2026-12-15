@@ -170,7 +170,7 @@ const IKALGO_GROUND: Stroke[] = [
   shadow(72, 176, 54),
 ]
 
-export const CHIMERA_ANT_PHASE_THREE_DRAWINGS = {
+export const CHIMERA_ANT_PHASE_3_DRAWINGS = {
   // An apartment block in 3/4 on its street, its windows soft, one
   // window thrown open in tint and the side wall hatched: the blocks
   // where Killua tells the residents to flee and one shouts back at him,
@@ -550,7 +550,7 @@ export const CHIMERA_ANT_PHASE_THREE_DRAWINGS = {
 } satisfies Drawings
 
 /** The phase's drawings that change with the story. */
-export const chimeraAntPhaseThreeRedrawn: Redrawings = {
+export const chimeraAntPhase3Redrawn: Redrawings = {
   flutter: [
     // His wings folded and still on the ground, the fore wing in tint, no
     // body: after Knov's ambush his corpse first shows among
@@ -596,11 +596,7 @@ export const chimeraAntPhaseThreeRedrawn: Redrawings = {
     },
     // The rifle and its tentacle again: Bloster blows Flutter's body apart
     // and Ikalgo gets out of it first, chapter 279 and episode 118.
-    {
-      episode: 118,
-      chapter: 279,
-      value: CHIMERA_ANT_PHASE_THREE_DRAWINGS.ikalgo,
-    },
+    { episode: 118, chapter: 279, value: CHIMERA_ANT_PHASE_3_DRAWINGS.ikalgo },
   ],
   meleoron: [
     // The same tail fading out, its lower half broken open lines that stop
@@ -629,7 +625,7 @@ export const chimeraAntPhaseThreeRedrawn: Redrawings = {
       episode: 118,
       chapter: 279,
       value: [
-        ...CHIMERA_ANT_PHASE_THREE_DRAWINGS.bloster,
+        ...CHIMERA_ANT_PHASE_3_DRAWINGS.bloster,
         {
           d: 'M128 62 L140 55 M146 51.6 L158 44.6 M124 67 L134 62 M140 59 L152 53 M158 49 L166 45 M134 55 L142 50 M150 46 L160 40 M136 66 L146 61 M152 58 L162 53',
           role: 'ambient',
@@ -680,7 +676,7 @@ export const chimeraAntPhaseThreeRedrawn: Redrawings = {
       episode: 148,
       chapter: 339,
       value: [
-        ...softened(CHIMERA_ANT_PHASE_THREE_DRAWINGS.komugi.slice(0, -1)),
+        ...softened(CHIMERA_ANT_PHASE_3_DRAWINGS.komugi.slice(0, -1)),
         {
           d: 'M50 161.8 L43 158.6 L33 158.6 L26 161.8 L26 166.2 L33 169.4 L43 169.4 L50 166.2 Z M26 166.2 V172.2 L33 175.4 H43 L50 172.2 V166.2 M33 169.4 V175.4 M43 169.4 V175.4 M136 162.8 L129 159.6 L119 159.6 L112 162.8 L112 167.2 L119 170.4 L129 170.4 L136 167.2 Z M112 167.2 V173.2 L119 176.4 H129 L136 173.2 V167.2 M119 170.4 V176.4 M129 170.4 V176.4',
           role: 'accent',

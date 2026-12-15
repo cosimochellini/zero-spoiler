@@ -24,7 +24,7 @@ import {
   searchableOf,
 } from './project.server'
 import type { Reader } from './reader.server'
-import { recordPage } from './recordPage.server'
+import { recordPage, type RecordPageOptions } from './recordPage.server'
 import { relationshipsOf } from './relationships.server'
 
 /**
@@ -108,7 +108,10 @@ export function drawingsFor(
 ): Record<string, Stroke[]> {
   return Object.fromEntries(
     ids.flatMap((id) => {
-      const entity = r.archive.getEntity(id)
+      // A season's page is no record, but its tile defers its drawing too.
+      const entity =
+        r.archive.getEntity(id)
+        ?? r.archive.seasonPages?.find((page) => page.id === id)
       return entity !== undefined && r.sees(entity) ?
           [[id, drawingOf(entity, r).strokes]]
         : []
@@ -158,6 +161,18 @@ export function characterPage(
   id: string,
   r: Reader,
 ): CharacterPage | undefined {
+  const page = characterRecord(id, r)
+  return page === undefined ? undefined : recordPage(page, r)
+}
+
+/**
+ * A character's page as its loader describes it, which its lift draws too
+ * (`./peek.server`), or `undefined` for an id that is no character.
+ */
+export function characterRecord(
+  id: string,
+  r: Reader,
+): RecordPageOptions<'character', CharacterPageRecord, object> | undefined {
   const { locale } = r
 
   const entity = r.archive.getCharacter(id)
@@ -165,30 +180,27 @@ export function characterPage(
     return undefined
   }
 
-  return recordPage(
-    {
-      kind: 'character',
-      entity,
-      head: CHARACTER_HEAD,
-      slot: pageRecordOf,
-      open: () => {
-        const dossier = r.archive.dossierOf(entity)
-        const seats = seatsHeldBy(entity, r)
+  return {
+    kind: 'character',
+    entity,
+    head: CHARACTER_HEAD,
+    slot: pageRecordOf,
+    open: () => {
+      const dossier = r.archive.dossierOf(entity)
+      const seats = seatsHeldBy(entity, r)
 
-        return {
-          log: dossier === undefined ? null : dossier.log[locale],
-          facts: { ...factsOf(entity, r), ...(seats.length > 0 && { seats }) },
-          chronicle: chronicleOf(entity, r),
-          ...debutOf(entity, r),
-        }
-      },
+      return {
+        log: dossier === undefined ? null : dossier.log[locale],
+        facts: { ...factsOf(entity, r), ...(seats.length > 0 && { seats }) },
+        chronicle: chronicleOf(entity, r),
+        ...debutOf(entity, r),
+      }
     },
-    r,
-  )
+  }
 }
 
 /** A character with the summary their own page prints. */
-interface CharacterPageRecord extends CharacterView {
+export interface CharacterPageRecord extends CharacterView {
   summary: string
 }
 

@@ -438,11 +438,13 @@ function drawnFogOf(
   archive: SeriesArchive,
 ): Map<string, Entity[]> {
   const at = reveal(bookmark, archive.series)
-  // A season's heading files no record but has a drawing of its own (#1601).
+  // A season's heading files no record but has a drawing of its own (#1601),
+  // which its page shows from the season's first episode (#2002).
   const headings = archive.arcs.filter(
     (arc) => archive.getEntity(arc.id) === undefined,
   )
-  const all = [...archive.entities, ...headings].flatMap((entity) =>
+  const pages = archive.seasonPages ?? []
+  const all = [...archive.entities, ...headings, ...pages].flatMap((entity) =>
     drawingsOf(entity, at, archive),
   )
   const shown = new Set(all.filter(({ seen }) => seen).map(({ key }) => key))

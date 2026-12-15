@@ -123,8 +123,10 @@ describe('a sitemap with more than one series', () => {
     expect(xml).toContain(
       `${SITE_ORIGIN}/test-series/en/arcs/romance-dawn</loc>`,
     )
-    // Game of Thrones opens its seasons' pages in #2002.
-    expect(xml).not.toContain(`${SITE_ORIGIN}/game-of-thrones/en/arcs`)
+    // Game of Thrones lists its seasons' pages (#2002).
+    expect(xml).toContain(
+      `${SITE_ORIGIN}/game-of-thrones/en/arcs/season-1</loc>`,
+    )
   })
 
   it('lists the abilities of a series that files the kind', async () => {

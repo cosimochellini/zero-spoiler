@@ -8,8 +8,9 @@ import type { Bookmark } from '~/lib/progress/episode'
 import type { ArcIndexView, ArcSpan } from '~/lib/view/arcs'
 import { loadedSeries } from '~/test/series'
 
-import { arcIndex, arcPage, peekArc } from './arcs.server'
+import { arcPage, arcIndex as indexOrNone } from './arcs.server'
 import { handleOf } from './handle.server'
+import { peekArc } from './peek.server'
 import { placePage } from './placePage.server'
 import { pageReader, type Reader, readerFor } from './reader.server'
 
@@ -34,6 +35,15 @@ const chapter = (count: number): NonNullable<Bookmark> => ({
   chapter: count,
 })
 
+/** The index of a reader with arcs, which every reader here is. */
+function arcIndex(r: Reader): ArcIndexView {
+  const index = indexOrNone(r)
+  if (index === undefined) {
+    throw new Error('This reader has no arc')
+  }
+  return index
+}
+
 /** The ids of an index's open arcs, in its order. */
 const openIn = (index: ArcIndexView): string[] =>
   index.sagas.flatMap(({ arcs }) => arcs.map(({ id }) => id))
@@ -46,7 +56,7 @@ const at = (archive: SeriesArchive, bookmark: Bookmark): Reader =>
  * Every arc with a page, in the order the anime reaches them. One Piece's
  * `east-blue` is not one: it is the East Blue Saga filed as an arc, where
  * Romance Dawn starts in both media (owner, 2026-12-13; #2037). Game of
- * Thrones files no arc record; its seasons get their pages in #2002.
+ * Thrones files no arc record: its seasons have the pages (#2002).
  */
 const PAGED: Record<string, string[]> = {
   'one-piece': [
@@ -93,12 +103,19 @@ const PAGED: Record<string, string[]> = {
     'election-arc',
     'kakin-arc',
   ],
-  'game-of-thrones': [],
+  'game-of-thrones': [
+    'season-1',
+    'season-2',
+    'season-3',
+    'season-4',
+    'season-5',
+    'season-6',
+  ],
 }
 
 describe('the arcs with a page', () => {
   it.each([ONE_PIECE, HUNTER, THRONES])(
-    'are every arc record of $series.slug but one that covers no stretch',
+    'are every arc record or season of $series.slug but an arc that covers no stretch',
     (archive) => {
       expect(arcTableOf(archive).arcs.map(({ arc }) => arc.id)).toStrictEqual(
         PAGED[archive.series.slug],
@@ -188,6 +205,10 @@ const heavensTitleIn = (locale: Locale): string | undefined =>
   arcPage('heavens-arena-arc', readerFor(HUNTER, episode(40), locale))?.head
     .title
 
+/** Season 2's title at the end of the season, for a show reader (#2002). */
+const seasonTitleIn = (locale: Locale): string | undefined =>
+  arcPage('season-2', readerFor(THRONES, episode(20), locale))?.head.title
+
 describe('an arc page', () => {
   it.each(STRETCHES)(
     '$id in $series runs as its wiki says at $bookmark',
@@ -258,6 +279,15 @@ describe('an arc page', () => {
     )
   })
 
+  it('names the season alone in its title, as Game of Thrones words it (#2002)', () => {
+    expect(seasonTitleIn('en')).toBe(
+      'Season 2 | Game of Thrones | Zero Spoiler',
+    )
+    expect(seasonTitleIn('it')).toBe(
+      'Stagione 2 | Il Trono di Spade | Zero Spoiler',
+    )
+  })
+
   it('names the index in its title, as Hunter x Hunter words it (#2001)', () => {
     expect(heavensTitleIn('en')).toBe(
       'Heavens Arena | Arcs | Hunter x Hunter | Zero Spoiler',
@@ -271,6 +301,7 @@ describe('an arc page', () => {
     LOCALES.flatMap((locale) => [
       { archive: ONE_PIECE, locale },
       { archive: HUNTER, locale },
+      { archive: THRONES, locale },
     ]),
   )(
     'shares no title with a place or a ship page, in $archive.series.slug $locale (#2000)',
@@ -291,6 +322,7 @@ describe('an arc page', () => {
           ({ arc }) => arcPage(arc.id, r)?.head.title,
         )
 
+        // A book reader of Game of Thrones has no season page (#2002).
         expect(arcTitles).not.toContain(undefined)
         expect(
           arcTitles.filter((title) => placeTitles.has(title)),
@@ -323,12 +355,14 @@ describe('an arc page', () => {
     expect(opened?.detail.slot.open).toBe(true)
   })
 
-  it('is not found for a record that is no arc, or a season heading', () => {
+  it('is not found for a record that is no arc, or a season for a book reader', () => {
     const visitor = at(ONE_PIECE, null)
-    const thrones = at(THRONES, episode(10))
+    const show = at(THRONES, episode(73))
+    const books = at(THRONES, chapter(344))
 
     expect(arcPage('nami', visitor)).toBeUndefined()
-    expect(arcPage('season-1', thrones)).toBeUndefined()
+    expect(arcPage('jon-snow', show)).toBeUndefined()
+    expect(arcPage('season-1', books)).toBeUndefined()
   })
 
   it('is drawn with no bookmark at the arc’s own first appearance', () => {
@@ -485,9 +519,11 @@ describe('the arcs’ index', () => {
     expect(arcIndex(manga).filed).toBe(7)
   })
 
-  it('is empty for Game of Thrones until its seasons have pages (#2002)', () => {
-    const r = at(THRONES, episode(73))
+  it('is not there for a book reader of Game of Thrones (#2002)', () => {
+    const books = at(THRONES, chapter(344))
+    const show = at(THRONES, episode(73))
 
-    expect(arcIndex(r)).toStrictEqual({ covered: [], filed: 0, sagas: [] })
+    expect(indexOrNone(books)).toBeUndefined()
+    expect(arcIndex(show).filed).toBe(6)
   })
 })

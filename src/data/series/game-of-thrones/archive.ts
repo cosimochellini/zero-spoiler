@@ -1,6 +1,6 @@
 import { sagaArchive } from '~/data/sagaArchive'
 import { aroundGates, gatesOf, sweepOf } from '~/data/sweep'
-import type { SeriesArchive } from '~/data/types'
+import type { Entity, SeriesArchive } from '~/data/types'
 import { GAME_OF_THRONES_SERIES as SERIES } from '~/lib/progress/series'
 
 import { DRAWINGS, REDRAWINGS } from './art'
@@ -221,6 +221,31 @@ const { core } = sagaArchive({
   series: SERIES,
 })
 
+/**
+ * A season's page (#2002): its heading, opening at the season's first
+ * episode in the show's table rather than at its first record, so season 5
+ * opens at episode 41. The chapter, the stage's first in the books, only
+ * gates it for a reader with no bookmark. No source, even for a season the
+ * show alone tells: a page is the show's and the books are kept from it by
+ * their copy (`copyIn`), so a visitor meets it plain, as seasons 1 to 6,
+ * never as a one-source record.
+ */
+export function seasonPageOf(heading: Entity): Entity {
+  const season = SERIES.seasons.find(
+    ({ first, last }) =>
+      first <= heading.revealedAtEpisode
+      && heading.revealedAtEpisode <= (last ?? Infinity),
+  )
+  if (season === undefined) {
+    throw new Error(`${heading.id} starts in no season of the show`)
+  }
+  const page: Entity = { ...heading, revealedAtEpisode: season.first }
+  delete page.source
+  return page
+}
+
+const seasonPages = core.arcs.map((heading) => seasonPageOf(heading))
+
 /** One dynamically loaded archive; its public description contains no records. */
 export const GAME_OF_THRONES_ARCHIVE: SeriesArchive = {
   series: SERIES,
@@ -240,6 +265,7 @@ export const GAME_OF_THRONES_ARCHIVE: SeriesArchive = {
   regionShapesFor: thronesRegionShapesFor,
   // Each place's point (#1735), sent with a reached place only.
   chartPointOf: thronesPointOf,
+  seasonPages,
   leads: Object.fromEntries(
     Object.entries(LEADS_BY_SEASON).filter(([, ids]) => ids.length > 0),
   ),

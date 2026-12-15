@@ -4,6 +4,7 @@ import type { SeriesArchive } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
 import type { Bookmark } from '~/lib/progress/episode'
 import type { Gated } from '~/lib/progress/spoiler'
+import type { Unit } from '~/test/gates'
 import { LOADED_SERIES, loadedSeries, ONE_PIECE_LOADED } from '~/test/series'
 
 import { homePage } from './home.server'
@@ -15,8 +16,6 @@ const { archive } = ONE_PIECE_LOADED
 function metAt(bookmark: NonNullable<Bookmark>): string[] {
   return homePage(readerFor(archive, bookmark, 'it')).met.map(({ id }) => id)
 }
-
-type Unit = 'chapter' | 'episode'
 
 /** A record's threshold in one unit. */
 function opensIn(record: Gated, unit: Unit): number {

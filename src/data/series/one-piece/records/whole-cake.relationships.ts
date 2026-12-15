@@ -1,6 +1,6 @@
 import type { Relationship, Timeline } from '~/data/types'
 
-/** Facts and threshold revisions: docs/content-provenance/relationships.json. */
+/** Facts and threshold revisions: docs/content-provenance/one-piece-relationships.json. */
 const links = {
   'jackKaido': {
     character: 'kaido',

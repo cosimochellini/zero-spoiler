@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 
 import { HUNTER_X_HUNTER_ARCHIVE as archive } from '~/data/series/hunter-x-hunter/archive'
+import { trickTower } from '~/data/series/hunter-x-hunter/records/trick-tower'
 import { leaksOf } from '~/test/fog'
-import { bookmarkAt as at, gateCases, recordIn } from '~/test/gates'
+import { bookmarkAt as at, gateCases, recordIds, recordIn } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import {
@@ -26,6 +27,14 @@ const NAMED = [
   { id: 'majtani', episode: 9, chapter: 18, kind: 'character' },
   { id: 'leroute', episode: 10, chapter: 20, kind: 'character' },
   { id: 'johness', episode: 11, chapter: 21, kind: 'character' },
+  // The anime alone names him; chapter 19 only orders him.
+  {
+    id: 'togari',
+    episode: 10,
+    chapter: 19,
+    kind: 'character',
+    source: 'episode',
+  },
 ] as const
 
 const CASES = gateCases([...NAMED], archive.series).map((entry) => ({
@@ -34,6 +43,10 @@ const CASES = gateCases([...NAMED], archive.series).map((entry) => ({
 }))
 
 describe('the named characters and place of Trick Tower', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(trickTower.entries)).toStrictEqual(recordIds([...NAMED]))
+  })
+
   it.each(CASES)('opens $id at its named $mode scene ($locale)', (entry) => {
     const { before } = entry
     const hidden = readerFor(archive, before, entry.locale)
@@ -76,19 +89,6 @@ describe('the named characters and place of Trick Tower', () => {
           placePage('trick-tower', manga),
         ]),
       ).not.toContain('togari')
-
-      const before = readerFor(archive, at('episode', 9), locale)
-      const reached = readerFor(archive, at('episode', 10), locale)
-
-      expect(characterPage('togari', before)).toMatchObject({
-        detail: { slot: { open: false } },
-      })
-      expect(characterPage('togari', reached)).toMatchObject({
-        detail: { slot: { open: true, record: { id: 'togari' } } },
-      })
-      expect(
-        drawingsFor(['togari'], reached)['togari']?.length,
-      ).toBeGreaterThan(3)
     },
   )
 

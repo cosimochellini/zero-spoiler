@@ -1,5 +1,6 @@
 /**
- * Every declaration a fruit's page draws with.
+ * What only a fruit's page draws with: its drawings' switch and its history.
+ * The stage and the bands are every staged record's (`../-record.parts.styles`).
  *
  * Lifted out of the route module so a reader following the markup does not
  * have to scroll past the whole sheet to reach the next component. The
@@ -28,25 +29,6 @@ const ONE_COLUMN = 'minmax(0, 1fr)'
 
 /** The page's sheet. Exported as one object so the route reads as markup. */
 export const styles = stylex.create({
-  // The stage: the drawing full width on a phone and about half the page on
-  // a wide one, the words beside it.
-  stage: {
-    alignItems: 'center',
-    columnGap: space.xl2,
-    display: 'grid',
-    gridTemplateColumns: {
-      'default': ONE_COLUMN,
-      '@media (min-width: 60rem)': `${ONE_COLUMN} ${ONE_COLUMN}`,
-    },
-    rowGap: space.lg,
-    minWidth: 0,
-  },
-  drawing: { justifySelf: 'center', width: 'min(100%, 34rem)' },
-  // The fruit's own tint, glowing past the frame's edges as well as in it.
-  glow: (hue: string) => ({
-    padding: 'clamp(1rem, 5vw, 2.5rem)',
-    backgroundImage: `radial-gradient(closest-side, color-mix(in oklch, ${hue} 45%, transparent), transparent)`,
-  }),
   // A fruit's drawings, one over the other in one cell. The one going out
   // waits for the one coming in to cover it, then goes. With reduced motion
   // the global floor (`global.css`) holds every transition at 150ms, the
@@ -77,69 +59,6 @@ export const styles = stylex.create({
     zIndex: 1,
   },
   lookSwitch: { display: 'flex', justifyContent: 'center', minWidth: 0 },
-
-  words: { gap: space.md, display: 'grid', minWidth: 0 },
-  meta: {
-    alignItems: 'baseline',
-    color: color.muted,
-    columnGap: space.md,
-    display: 'flex',
-    flexWrap: 'wrap',
-    fontSize: text.xs,
-    letterSpacing: '0.08em',
-    lineHeight: leading.body,
-    textTransform: 'uppercase',
-  },
-  kind: { fontFamily: font.body, fontWeight: 600 },
-  episode: {
-    color: color.ink2,
-    fontFamily: font.mono,
-    fontVariantNumeric: 'tabular-nums',
-    fontWeight: 600,
-  },
-  name: {
-    marginBlock: 0,
-    color: color.ink,
-    fontFamily: font.display,
-    fontSize: text.hero,
-    fontWeight: 800,
-    letterSpacing: '-0.03em',
-    lineHeight: leading.display,
-    overflowWrap: 'anywhere',
-    minWidth: 0,
-  },
-  chips: {
-    margin: 0,
-    padding: 0,
-    gap: space.xs,
-    display: 'flex',
-    flexWrap: 'wrap',
-    listStyleType: 'none',
-  },
-  chip: {
-    borderColor: color.rule2,
-    borderRadius: radius.pill,
-    borderStyle: 'solid',
-    borderWidth: rule.hair,
-    paddingBlock: space.xs3,
-    paddingInline: space.sm,
-    color: color.ink2,
-    fontFamily: font.mono,
-    fontSize: text.xs,
-    fontWeight: 600,
-    letterSpacing: '0.08em',
-    lineHeight: leading.body,
-    overflowWrap: 'anywhere',
-    textTransform: 'uppercase',
-    minWidth: 0,
-  },
-  sagaChip: { borderColor: color.accent, color: color.accent },
-  summary: {
-    color: color.ink2,
-    fontSize: text.lg,
-    lineHeight: leading.body,
-    maxWidth: '52ch',
-  },
 
   // The history: one rule down the side, a dot per entry, oldest first.
   timeline: {
@@ -205,30 +124,5 @@ export const styles = stylex.create({
     textDecorationLine: 'underline',
     textDecorationThickness: rule.hair,
     textUnderlineOffset: '3px',
-  },
-
-  // The bands under the stage, each with its own heading and hairline.
-  band: {
-    gap: space.md,
-    borderBlockStartColor: color.rule,
-    borderBlockStartStyle: 'solid',
-    borderBlockStartWidth: rule.hair,
-    display: 'grid',
-    paddingBlockStart: space.lg,
-  },
-  bandHead: { gap: space.xs2, display: 'grid' },
-  sectionTitle: {
-    color: color.ink,
-    fontFamily: font.display,
-    fontSize: text.xl,
-    fontWeight: 800,
-    letterSpacing: '-0.02em',
-    lineHeight: leading.heading,
-  },
-  lede: {
-    color: color.muted,
-    fontSize: text.base,
-    lineHeight: leading.body,
-    maxWidth: '58ch',
   },
 })

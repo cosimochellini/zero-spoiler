@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 
+import { chapterOne } from '~/data/series/hunter-x-hunter/records/chapter-one'
 import { LOCALES } from '~/i18n/locales'
-import { opened, stageMissedAt } from '~/test/gates'
+import { opened, recordIds, stageMissedAt } from '~/test/gates'
 import { loadedSeries } from '~/test/series'
 
 import { characterPage, shelvesPage } from './pages.server'
@@ -10,6 +11,14 @@ import { type Reader, readerFor } from './reader.server'
 const { archive } = loadedSeries('hunter-x-hunter')
 const IDS = ['kite', 'kon']
 const CASES = LOCALES.flatMap((locale) => IDS.map((id) => ({ id, locale })))
+
+describe('Chapter one’s records', () => {
+  it('files exactly these records', () => {
+    expect(recordIds(chapterOne.entries)).toStrictEqual(
+      recordIds(IDS.map((id) => ({ id }))),
+    )
+  })
+})
 
 function shelfContaining(id: string, reader: Reader): unknown {
   return shelvesPage(reader).find((candidate) =>

@@ -10,6 +10,7 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'dialog.saga': 'Saga · {name}',
   'onboarding.arcs': 'Saghe',
   'characters.sectionFogged': 'Saga nella nebbia',
+  'characters.searchPlaceholder': 'Rufy',
   'kind.arc': 'Saga',
   // The arcs' index and an arc's own page (#1997), in the series' words.
   'arcs.title': 'Saghe',
@@ -31,6 +32,8 @@ export const onePieceIt: SeriesWords<'one-piece'> = {
   'arc.foggedDescription.book':
     'Una saga di {series} che comincia nel libro {book}, capitolo {chapter}. Imposta il segnalibro per leggere la pagina.',
   'arc.back': 'Tutte le saghe',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Pagina della saga',
   'arc.notFoundTitle': 'Saga non trovata',
   'arc.notFoundBody':
     'A questo indirizzo non c’è nessuna saga. Le trovi tutte nella pagina Saghe.',
