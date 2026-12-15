@@ -65,7 +65,8 @@ export interface Series extends BookmarkSeries {
     /** Whether it has the page of who holds the world's seats of power. */
     power: boolean
     /**
-     * Whether its places pages draw One Piece's world map. Without it the
+     * Whether its places pages draw the series' own world map (One Piece's
+     * sea chart, Game of Thrones' Westeros and Essos, #1732). Without it the
      * index, grouped by region, is the places page, and a place's page has
      * no map; the server sends no point to draw.
      */
@@ -187,9 +188,8 @@ const HUNTER_X_HUNTER_BOOKMARK: BookmarkSeries = {
  * Hunter x Hunter's public description. No bounty, no factions, no devil
  * fruits and no filler guide: those are One Piece's (owner, 2026-10-23). The
  * kinds are the ones it launches with. Its own feature is the Nen type, a
- * dated field of the character (#922). It has the ranks page (#1441), open
- * before its first body is filed: until then the page has nothing to open at
- * any bookmark (owner, 2026-11-21, #1442).
+ * dated field of the character (#922). It has the ranks page (#1441), which
+ * opened before its first body was filed (owner, 2026-11-21, #1442).
  */
 export const HUNTER_X_HUNTER_SERIES: Series = {
   ...HUNTER_X_HUNTER_BOOKMARK,
@@ -206,6 +206,8 @@ export const HUNTER_X_HUNTER_SERIES: Series = {
     fruits: false,
     nen: true,
     power: true,
+    // No map for now (owner, 2026-12-01, #1732, #1733): its places page is
+    // the index alone.
     worldMap: false,
   },
 }
@@ -245,8 +247,9 @@ const GAME_OF_THRONES_BOOKMARK: BookmarkSeries = {
 
 /**
  * Game of Thrones' public description, filed in #849 and open since #856.
- * It files characters and places and no arcs; of One Piece's features, the
- * world map alone (#1732, on since #1736), with no route and no ship.
+ * It files characters and places and no arcs. Of One Piece's features it has
+ * the world map (#1732, on since #1736), with no route and no ship, and the
+ * arc pages, one per season for the show's reader (#2002).
  */
 export const GAME_OF_THRONES_SERIES: Series = {
   ...GAME_OF_THRONES_BOOKMARK,

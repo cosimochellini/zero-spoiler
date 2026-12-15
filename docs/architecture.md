@@ -866,6 +866,9 @@ place's page. One engine draws every map (`SeaChart*`, `PlaceMap`,
   outline tells a reader where the story goes. Game of Thrones' is one
   (`src/components/maps/game-of-thrones/`).
 
+Hunter x Hunter has no map for now (owner, 2026-12-01, #1732, #1733): its places
+page is the index alone.
+
 **Loading.** Each world is a chunk of its own (`WORLDS`,
 `src/components/maps/index.ts`), so a reader downloads their own series' world
 only. The places routes' `beforeLoad` (`beforePlacesLoad`, `places/-world.ts`)

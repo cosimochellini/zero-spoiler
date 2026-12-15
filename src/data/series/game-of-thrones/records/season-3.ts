@@ -2984,8 +2984,8 @@ export const season3: ThronesSaga = {
  * (`../placeWords`), as `SEASON_2_PLACES` has season 2's (#1630).
  * `filedHere` names the characters first met there; where the two media
  * meet one at different places, the show's place has them, and the book's
- * when the show's is not filed (a road or a camp). A cast group filed later
- * adds its own characters here.
+ * when the show's is not filed (a road or a camp). The cast groups filed
+ * later have not all added their characters here yet: #2082 tracks it.
  */
 export const SEASON_3_PLACES: Record<
   string,

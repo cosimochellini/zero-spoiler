@@ -659,8 +659,8 @@ export const SEASON_6_PLACES: Record<
   string,
   PlaceDossier<ThronesVocabulary>
 > = {
-  // #1941: the sixth stage's places. A cast group filed later adds its own
-  // characters to `filedHere`.
+  // #1941: the sixth stage's places. The cast groups filed later have not
+  // added their characters to `filedHere` yet: #2082 tracks it.
   'ghoyan-drohe': {
     form: 'ruin',
     region: 'essos',

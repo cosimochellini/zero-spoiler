@@ -25,8 +25,8 @@ Agents take their work from the issue list by label, so every issue is a queue e
 - **Body**: `## What`, `## Why`, `## How to verify`. Name the files, record ids, episode/chapter pairs and the commands that prove it is done. The agent that picks it up knows only the body.
 - **Ruling**: before filing an `area:art` or `area:records` issue, read the area's skill (`.claude/skills/line-drawings/SKILL.md` and its `<series>.md`, or `.agents/skills/filing-records/SKILL.md`) and the owner rulings in the parent epic and in the issues that name the same record id, bodies and comments, then quote in `## Why` each sentence the change rests on, or write `Ruling: none (read: <sections>)`.
 - **Blocked work**: one line starting `Unblocks at:` listing every condition, comma-separated. All of them must hold:
-  - `ch. 1178`: an episode adapts chapter 1178;
-  - `ch. 1151 p. 9`: an episode adapts page 9 (use this when the episode before has already adapted part of the chapter);
+  - `ch. 1178`: an episode adapts chapter 1178, read from the One Piece Wiki alone, so it is One Piece's condition;
+  - `ch. 1151 p. 9`: an episode adapts page 9 (use this when the episode before has already adapted part of the chapter), One Piece's too;
   - `#656`: issue 656 is closed.
 
 ```sh
