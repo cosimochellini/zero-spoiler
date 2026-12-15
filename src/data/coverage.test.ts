@@ -520,6 +520,10 @@ describe('the checks themselves', () => {
   if (filed === undefined) {
     throw new Error('One Piece is not loaded')
   }
+  const first = filed.archive.stories.at(0)
+  if (first === undefined) {
+    throw new Error('One Piece has no story')
+  }
   const luffy = 'monkey-d-luffy'
 
   it('reports a story that reaches no dossier', () => {
@@ -541,6 +545,50 @@ describe('the checks themselves', () => {
         archive: { ...archive, featuredCharacters: few.slice(0, 1) },
       }),
     ).toStrictEqual(few.slice(0, 1).map(({ id }) => id))
+  })
+
+  it('reports a featured character who says nothing of what became of them', () => {
+    const { archive } = filed
+    const silent = {
+      ...archive,
+      featuredCharacters: archive.characters.filter(({ id }) => id === luffy),
+      dossierOf: (entity: Parameters<typeof archive.dossierOf>[0]) => {
+        const dossier = archive.dossierOf(entity)
+        if (dossier === undefined) {
+          return undefined
+        }
+        const mute = { ...dossier }
+        delete mute.status
+        return mute
+      },
+    }
+
+    expect(RULES['featured']?.({ ...filed, archive: silent })).toStrictEqual([
+      luffy,
+    ])
+  })
+
+  it('counts a story only in a medium that tells it', () => {
+    const { archive } = filed
+    // Told in the manga alone, at a chapter far past the arc: its episode
+    // ordering number falls in the arc's window, and must not count there.
+    const mangaOnly = {
+      ...first,
+      character: { ...first.character, id: 'jaygarcia-saturn' },
+      gate: {
+        ...first.gate,
+        revealedAtChapter: Number.MAX_SAFE_INTEGER,
+        source: 'chapter' as const,
+      },
+    }
+    const leads = { 'romance-dawn': ['jaygarcia-saturn'] }
+
+    expect(
+      RULES['leadsNamed']?.({
+        ...filed,
+        archive: { ...archive, leads, stories: [mangaOnly] },
+      }),
+    ).toStrictEqual(['romance-dawn:jaygarcia-saturn'])
   })
 
   it('reports a lead no story of the arc names', () => {
