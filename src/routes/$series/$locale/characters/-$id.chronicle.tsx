@@ -12,7 +12,7 @@ import type { ReactElement } from 'react'
 import { CharacterChronicle } from '~/components/CharacterChronicle'
 import { useSeriesT } from '~/i18n/LocaleContext'
 import type { CharacterDetail, ChronicleEntry } from '~/lib/view/records'
-import { recordStyles as styles } from '~/routes/$series/$locale/-record.styles'
+import { dossierStyles as styles } from '~/routes/$series/$locale/-record.parts.styles'
 import { settleStyles } from '~/styles/settle'
 
 /** A character's page, its place down it, and the rest of its chronicle. */

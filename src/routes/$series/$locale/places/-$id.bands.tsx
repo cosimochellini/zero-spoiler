@@ -18,7 +18,7 @@ import { onlyUnder, useSeriesT, useT } from '~/i18n/LocaleContext'
 import { useThreshold } from '~/lib/progress/BookmarkContext'
 import type { PlaceDetail, PlaceDrawing, VisitView } from '~/lib/view/places'
 import type { RecordView, Slot } from '~/lib/view/records'
-import { recordStyles as page } from '~/routes/$series/$locale/-record.styles'
+import { dossierStyles as page } from '~/routes/$series/$locale/-record.parts.styles'
 import {
   color,
   font,

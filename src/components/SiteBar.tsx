@@ -116,8 +116,7 @@ function SeriesCrumb({ slug }: SeriesCrumbProps): ReactElement {
  * The bar's pages, in its order; the filler guide is reached from the footer.
  * Labelled by the page's own copy: the arcs in each series' words (Game of
  * Thrones' seasons), the fruits and the filler guide One Piece's, the
- * abilities Hunter x Hunter's. The ranks page's words are shared, and each
- * series with it lists it in its own place in the bar. Only a page the reader
+ * abilities Hunter x Hunter's, the ranks page both's. Only a page the reader
  * gets is linked: a reader of Game of Thrones' books has no seasons (#2003).
  */
 const NAV: PageEntry<CommonKey | TranslationKey>[] = [

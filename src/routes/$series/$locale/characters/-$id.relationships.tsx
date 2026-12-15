@@ -6,7 +6,7 @@ import { CharacterCrest } from '~/components/CharacterCrest'
 import { useT } from '~/i18n/LocaleContext'
 import { useSeriesParams, useThreshold } from '~/lib/progress/BookmarkContext'
 import type { RelationshipView } from '~/lib/view/relationships'
-import { recordStyles as styles } from '~/routes/$series/$locale/-record.styles'
+import { dossierStyles as styles } from '~/routes/$series/$locale/-record.parts.styles'
 import { settleStyles } from '~/styles/settle'
 import {
   color,

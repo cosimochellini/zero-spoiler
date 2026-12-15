@@ -12,7 +12,7 @@ import { useThreshold } from '~/lib/progress/BookmarkContext'
 import { typeLabel } from '~/lib/search/abilityParams'
 import type { AbilityView } from '~/lib/view/abilities'
 import type { Slot } from '~/lib/view/records'
-import { stageStyles as styles } from '~/routes/$series/$locale/-record.styles'
+import { stageStyles as styles } from '~/routes/$series/$locale/-record.parts.styles'
 import { Band, GlowingArt, RecordStage } from '~/routes/$series/$locale/-stage'
 
 const SERIES = 'hunter-x-hunter'

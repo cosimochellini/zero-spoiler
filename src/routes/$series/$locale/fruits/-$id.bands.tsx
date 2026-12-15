@@ -19,7 +19,7 @@ import type {
   FruitView,
   Slot,
 } from '~/lib/view/records'
-import { stageStyles as styles } from '~/routes/$series/$locale/-record.styles'
+import { stageStyles as styles } from '~/routes/$series/$locale/-record.parts.styles'
 import { Band } from '~/routes/$series/$locale/-stage'
 
 /** The three lines a streamed band says: its title, its lede, and its wait. */

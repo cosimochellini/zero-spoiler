@@ -14,7 +14,7 @@ import { useStageVeil } from '~/components/useStageVeil'
 import type { RecordView, Slot } from '~/lib/view/records'
 import { morphPart } from '~/styles/morph'
 
-import { recordStyles, stageStyles } from './-record.styles'
+import { dossierStyles, stageStyles } from './-record.parts.styles'
 
 /** The record whose drawing glows. */
 export interface GlowingArtProps {
@@ -165,7 +165,7 @@ function StageWords({
       )}
       <p {...stylex.props(stageStyles.summary)}>{record.summary}</p>
       {log === undefined ? null : (
-        <p {...stylex.props(recordStyles.entry)}>{log}</p>
+        <p {...stylex.props(dossierStyles.entry)}>{log}</p>
       )}
     </>
   )

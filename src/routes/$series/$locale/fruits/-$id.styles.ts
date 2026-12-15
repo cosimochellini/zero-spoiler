@@ -1,6 +1,6 @@
 /**
  * What only a fruit's page draws with: its drawings' switch and its history.
- * The stage and the bands are every staged record's (`../-record.styles`).
+ * The stage and the bands are every staged record's (`../-record.parts.styles`).
  *
  * Lifted out of the route module so a reader following the markup does not
  * have to scroll past the whole sheet to reach the next component. The

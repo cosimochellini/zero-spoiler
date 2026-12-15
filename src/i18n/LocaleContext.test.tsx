@@ -160,14 +160,21 @@ describe('useSeriesT', () => {
     expectTypeOf<'fruits.title'>().toExtend<TranslationKey<'one-piece'>>()
   })
 
-  it('keeps the series’ own keys apart, but the common ones', () => {
-    // The ranks page's keys are shared since #2091, so neither series words
-    // them.
+  it('keeps the series’ own keys apart, but the common ones and the ranks page', () => {
+    // The ranks page is both series' (#1442), worded by each in the same
+    // keys, so `PowerBoard` reads them in either copy.
+    type RanksKey = 'character.ranks' | 'nav.ranks' | `ranks.${string}`
+
     expectTypeOf<
       Exclude<
         keyof SeriesCopies['hunter-x-hunter'] & keyof SeriesCopies['one-piece'],
-        CommonKey
+        CommonKey | RanksKey
       >
     >().toBeNever()
+    expectTypeOf<
+      Extract<keyof SeriesCopies['one-piece'], RanksKey>
+    >().toEqualTypeOf<
+      Extract<keyof SeriesCopies['hunter-x-hunter'], RanksKey>
+    >()
   })
 })

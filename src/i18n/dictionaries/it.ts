@@ -391,22 +391,6 @@ export const itDictionary: Dictionary = {
   'place.notFoundBody':
     'A questo indirizzo non c’è nessun luogo. Li trovi tutti nella pagina Luoghi.',
 
-  // La pagina delle cariche (#1441), nelle serie con `features.power`.
-  'nav.ranks': 'Cariche',
-  'character.ranks': 'Cariche',
-  'ranks.title': 'Le cariche del mondo',
-  'ranks.lede':
-    'Le cariche di ogni gruppo che hai raggiunto e chi le ricopre al punto del tuo segnalibro.',
-  'ranks.pageTitle': 'Le cariche del mondo | {series} | Zero Spoiler',
-  'ranks.pageDescription':
-    'Chi ricopre ogni carica nel mondo di {series}, ognuno nascosto fino al capitolo o all’episodio che lo nomina.',
-  'ranks.none':
-    'Niente di questa pagina è visibile al punto del tuo segnalibro.',
-  'ranks.vacant': 'Vacante',
-  'ranks.unknown': 'Nella nebbia',
-  'ranks.ended': 'Questo gruppo è stato sciolto.',
-  'ranks.fogged': 'Altri gruppi nella nebbia',
-  'ranks.allFogged': 'Ogni gruppo che hai raggiunto è nella nebbia.',
   'arcs.here': 'Sei qui',
 
   'arc.opensAt.episode': 'Comincia nell’episodio {threshold}',

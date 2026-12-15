@@ -26,7 +26,7 @@ import {
 import type { RecordLink } from '~/lib/view/facts'
 import type { SeatLink } from '~/lib/view/power'
 import type { Slot } from '~/lib/view/records'
-import { recordStyles as page } from '~/routes/$series/$locale/-record.styles'
+import { dossierStyles as page } from '~/routes/$series/$locale/-record.parts.styles'
 import { settleStyles } from '~/styles/settle'
 import {
   color,
@@ -66,6 +66,7 @@ export function DebutBand({
   named = false,
 }: DebutBandProps): null | ReactElement {
   const t = useSeriesT()
+  const ranks = useRanks()
   const titleId = useId()
   const { debut, slot } = detail
 
@@ -76,8 +77,7 @@ export function DebutBand({
   const { arc, places, seats } = debut
   const rows: [string, ReactNode][] = [
     [t('debut.place'), linksRow(places, PLACE_PAGE)],
-    // Only a series with ranks sends a seat to label.
-    [t('character.ranks'), seatsRow(seats)],
+    [ranks, seatsRow(seats)],
     [t('debut.also'), alsoRow(debut)],
   ]
 
@@ -143,6 +143,17 @@ function Lede({ debut, gated, named }: LedeProps): string {
 
 const PLACE_PAGE: RecordPage = '/$series/$locale/places/$id'
 const CHARACTER_PAGE: RecordPage = '/$series/$locale/characters/$id'
+
+/**
+ * The seats row's label, in the words of a series with ranks. Game of
+ * Thrones has none, and sends no seat to label.
+ */
+function useRanks(): string {
+  const onePiece = useSeriesT('one-piece')
+  const hunter = useSeriesT('hunter-x-hunter')
+
+  return onePiece?.('character.ranks') ?? hunter?.('character.ranks') ?? ''
+}
 
 /** The seats row, or none when the character held no seat there. */
 function seatsRow(seats: SeatLink[]): ReactNode {

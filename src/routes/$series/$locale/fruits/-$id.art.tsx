@@ -11,7 +11,7 @@ import { OpenArt } from '~/components/FruitArt'
 import { FruitFrame } from '~/components/FruitFrame'
 import { useSeriesOnlyT } from '~/i18n/LocaleContext'
 import type { FruitDrawing, FruitLook, FruitView } from '~/lib/view/records'
-import { stageStyles } from '~/routes/$series/$locale/-record.styles'
+import { stageStyles } from '~/routes/$series/$locale/-record.parts.styles'
 import { morphPart } from '~/styles/morph'
 
 import { styles } from './-$id.styles'

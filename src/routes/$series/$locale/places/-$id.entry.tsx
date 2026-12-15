@@ -26,7 +26,7 @@ import { useThreshold } from '~/lib/progress/BookmarkContext'
 import type { Gated } from '~/lib/progress/spoiler'
 import type { PlaceDetail } from '~/lib/view/places'
 import type { PortView, RecordView, ShipView, Slot } from '~/lib/view/records'
-import { recordStyles as styles } from '~/routes/$series/$locale/-record.styles'
+import { dossierStyles as styles } from '~/routes/$series/$locale/-record.parts.styles'
 
 /** The words a place's entry and a ship's differ by. */
 interface EntryWords {

@@ -89,6 +89,7 @@ export const onePieceEn = {
   'form.train': 'Sea train',
 
   'nav.fruits': 'Fruits',
+  'nav.ranks': 'Ranks',
 
   'home.filler.title': 'Watch out for filler',
   'home.filler.link': 'See all filler',
@@ -98,6 +99,7 @@ export const onePieceEn = {
 
   'dialog.filler': 'Filler',
 
+  'character.ranks': 'Ranks',
   'character.devilFruit': 'Devil fruit',
   'character.bounty': 'Bounty',
   'character.bountyValue': '{amount} Berry',
@@ -179,6 +181,18 @@ export const onePieceEn = {
   'fruits.pageTitle': 'Devil fruits | {series} | Zero Spoiler',
   'fruits.pageDescription':
     'One Piece devil fruits, each hidden until the episode where it is first named.',
+  'ranks.title': 'Ranks of the world',
+  'ranks.lede':
+    'The ranks of each group you have reached, and who holds them at your bookmark.',
+  'ranks.pageTitle': 'Ranks of the world | {series} | Zero Spoiler',
+  'ranks.pageDescription':
+    'Who holds each rank in the One Piece world, each holder hidden until the chapter or episode that names them.',
+  'ranks.none': 'Nothing on this page is open at your bookmark.',
+  'ranks.vacant': 'Vacant',
+  'ranks.unknown': 'Under fog',
+  'ranks.ended': 'This group has been dissolved.',
+  'ranks.fogged': 'Other groups under fog',
+  'ranks.allFogged': 'Every group you have reached is under fog.',
   'fruits.searchLabel': 'Search devil fruits',
   'fruits.searchClear': 'Clear search',
   'fruits.searchPlaceholder': 'Gum-Gum, Luffy',
