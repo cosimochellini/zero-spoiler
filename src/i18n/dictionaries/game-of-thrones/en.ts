@@ -38,6 +38,8 @@ export const gameOfThronesEn = {
   'arc.foggedDescription.book':
     'A {series} season that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'arc.back': 'All seasons',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Season page',
   'arc.notFoundTitle': 'Season not found',
   'arc.pageTitle': '{name} | {series} | Zero Spoiler',
   'arc.notFoundBody':

@@ -118,6 +118,8 @@ export const hunterXHunterEn = {
   'arc.foggedDescription.book':
     'A {series} arc that starts in book {book}, chapter {chapter}. Set your bookmark to read this page.',
   'arc.back': 'All arcs',
+  // The home's link to the page of the arc the reader is in (#2003).
+  'home.arcLink': 'Arc page',
   'arc.notFoundTitle': 'Arc not found',
   'arc.pageTitle': '{name} | Arcs | {series} | Zero Spoiler',
   'arc.notFoundBody':

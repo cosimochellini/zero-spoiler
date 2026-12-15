@@ -1,11 +1,16 @@
 import * as stylex from '@stylexjs/stylex'
+import { Link } from '@tanstack/react-router'
 import type { ReactElement } from 'react'
 
 import { ChartArt } from '~/components/ChartArt'
 import { EpisodeMark } from '~/components/EpisodeMark'
 import { styles } from '~/components/HomeFold.styles'
-import { useT } from '~/i18n/LocaleContext'
-import { useBookmarkSeries } from '~/lib/progress/BookmarkContext'
+import { useDeclares } from '~/components/useDeclares'
+import { useSeriesT, useT } from '~/i18n/LocaleContext'
+import {
+  useBookmarkSeries,
+  useSeriesParams,
+} from '~/lib/progress/BookmarkContext'
 import type { Bookmark } from '~/lib/progress/episode'
 import { bookmarkPoint } from '~/lib/progress/threshold'
 import type { WaypointView } from '~/lib/view/records'
@@ -35,7 +40,9 @@ export interface HomeFoldProps {
  * set into its lower-left corner.
  *
  * Nothing here is under fog. The arc is one the reader has reached, so its
- * name, drawing and colour may all be in the served HTML.
+ * name, drawing and colour may all be in the served HTML, and so may the
+ * link to its own page (#2003), which only a reader who gets arc pages is
+ * given: a reader of Game of Thrones' books has no season page.
  */
 export function HomeFold({ band, point, saga }: HomeFoldProps): ReactElement {
   const t = useT()
@@ -73,8 +80,35 @@ export function HomeFold({ band, point, saga }: HomeFoldProps): ReactElement {
           )}
         >
           <EpisodeMark placement="fold" />
+          <ArcLink id={saga.id} />
         </div>
       </div>
     </section>
+  )
+}
+
+/** The arc whose page the fold links. */
+interface ArcLinkProps {
+  id: string
+}
+
+/** "Arc page →" ("Season page" in Game of Thrones), or nothing. */
+function ArcLink({ id }: ArcLinkProps): null | ReactElement {
+  const t = useSeriesT()
+  const params = useSeriesParams()
+  const declares = useDeclares()
+  if (!declares('arcs')) {
+    return null
+  }
+
+  return (
+    <Link
+      params={{ ...params, id }}
+      to="/$series/$locale/arcs/$id"
+      {...stylex.props(styles.arcLink)}
+    >
+      {t('home.arcLink')}
+      <span aria-hidden="true">→</span>
+    </Link>
   )
 }
