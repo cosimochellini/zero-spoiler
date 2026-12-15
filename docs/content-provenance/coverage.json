@@ -1,0 +1,75 @@
+{
+  "one-piece": {
+    "chronicle": "#2073",
+    "arcFields": {
+      "wano:visits": "#2071",
+      "egghead:visits": "#2071",
+      "elbaf:visits": "#2071"
+    },
+    "features": { "nen": "ruling:#921" }
+  },
+  "hunter-x-hunter": {
+    "chronicle": {
+      "salkov": "#2080",
+      "bharate": "#2080",
+      "rice": "#2080",
+      "javietti": "#2080",
+      "odessa": "#2080",
+      "gadeau": "#2080",
+      "macne": "#2080",
+      "scairt": "#2080",
+      "umanma": "#2080",
+      "nukuocon": "#2080",
+      "cavic": "#2080",
+      "connelly": "#2080",
+      "noko": "#2080",
+      "michael": "#2080",
+      "chimera-ant-queen": "#2080"
+    },
+    "arcFields": {
+      "greed-island-arc:nen": "#2094",
+      "greed-island-arc:ability": "#2094",
+      "chimera-ant-arc:nen": "#2095",
+      "chimera-ant-arc:ability": "#2095",
+      "election-arc:nen": "#2096",
+      "election-arc:ability": "#2096",
+      "kakin-arc:nen": "#2097",
+      "kakin-arc:ability": "#2097",
+      "kakin-arc:epithet": "#2071"
+    },
+    "features": {
+      "bounty": "ruling:src/lib/progress/series.ts",
+      "factions": "#2022",
+      "filler": "ruling:src/lib/progress/series.ts",
+      "fruits": "ruling:src/lib/progress/series.ts",
+      "worldMap": "ruling:#1733"
+    }
+  },
+  "game-of-thrones": {
+    "chronicle": {
+      "robert-strong": "#1944",
+      "unella": "#1944",
+      "lady-crane": "#1944",
+      "wun-weg-wun-dar-wun": "#1944",
+      "leathers": "#1944",
+      "alys-karstark": "#1944",
+      "sigorn": "#1944",
+      "patrek-of-kings-mountain": "#1944",
+      "gerrick-kingsblood": "#1944"
+    },
+    "deathDrawing": {
+      "high-sparrow": "#1946",
+      "olly": "#1948",
+      "lady-crane": "#1954",
+      "patrek-of-kings-mountain": "#1948"
+    },
+    "features": {
+      "bounty": "ruling:src/lib/progress/series.ts",
+      "factions": "#2032",
+      "filler": "ruling:src/lib/progress/series.ts",
+      "fruits": "ruling:src/lib/progress/series.ts",
+      "nen": "ruling:#921",
+      "power": "#2072"
+    }
+  }
+}
