@@ -13,7 +13,9 @@ import { ZOLDYCK_PLACES } from './zoldyckPlaces'
 
 /**
  * The log entry of every Hunter x Hunter place, by the place's id, in its own
- * words (`../placeWords`). The Hunter Exam (#760), Heavens Arena (#896) and Yorknew City (#900).
+ * words (`../placeWords`). The Hunter Exam (#760), Heavens Arena (#896),
+ * Yorknew City (#900), Greed Island (#903), Chimera Ant (#907), Election
+ * (#911) and Kakin (#915).
  */
 export const PLACE_DOSSIERS: Record<string, PlaceDossier<HunterVocabulary>> = {
   ...TRICK_TOWER_PLACES,

@@ -220,8 +220,9 @@ const PROVENANCE: Provenance[] = [
       'got-': 'gameofthrones.fandom.com',
       'iaf-': 'iceandfire.fandom.com',
     },
-    // A Wiki of Ice and Fire refuses scripted requests, so its pages cannot
-    // be pinned by revision until #1009 unblocks: they stay URLs, with why.
+    // A Wiki of Ice and Fire refuses scripted requests, and its pages are read
+    // from the Firecrawl cache (#1009), which keeps no revision ids: they
+    // cannot be pinned, and stay URLs, with why.
     unpinnable: 'awoiaf.westeros.org',
     // The show's wiki for the show's cards, the two book wikis for the
     // books' (#1477).

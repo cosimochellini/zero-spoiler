@@ -239,8 +239,10 @@ once and runs the same checks over all of them:
   holds the `got-` and `iaf-` keys of the revisions read; each key must be
   pinned from the wiki its prefix names, so a page of the same title on the
   other wiki is no evidence. The A Wiki of Ice and Fire pages read stay URLs in
-  the entry's `unpinned`, with its `reason`, until #1009 unblocks: that host
-  alone may appear there.
+  the entry's `unpinned`, with its `reason`: that site refuses scripted
+  requests, and #1009 closed with a reader of the Firecrawl cache
+  (`scripts/awoiaf-cache.mjs`), which keeps no revision ids. That host alone may
+  appear there.
 
 The same test reads every other file in `docs/content-provenance/` and fails on
 a `?oldid=` URL from a series' wiki that `sources.json` does not pin at that

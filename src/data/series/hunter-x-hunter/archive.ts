@@ -11,10 +11,10 @@ import { sagas } from './sagas'
 
 /**
  * Hunter x Hunter's archive: its arcs, and the characters and places of the
- * Hunter Exam (#760), Heavens Arena (#896), Yorknew City (#900) and Greed
- * Island recruitment, training and alliances (#1016–#1018) filed so far. The engine derives their lists, shelves
- * and dated facts from the records and dossiers the sagas file, as it does
- * One Piece's.
+ * Hunter Exam (#760), Heavens Arena (#896), Yorknew City (#900), Greed Island
+ * (#903), Chimera Ant (#907), Election (#911) and Kakin (#915) arcs. The
+ * engine derives their lists, shelves and dated facts from the records and
+ * dossiers the sagas file, as it does One Piece's.
  */
 const { core } = sagaArchive({
   abilities: NEN_ABILITIES,
@@ -47,7 +47,7 @@ export const HUNTER_X_HUNTER_ARCHIVE: SeriesArchive = {
   ]),
   drawings: DRAWINGS,
   ...core,
-  // The ranks page's bodies, empty until #1443–#1447 file them (#1442).
+  // The ranks page's bodies, filed by #1443–#1447 (#1442).
   features: { ...core.features, power: { bodies: BODIES } },
   leads: {
     'kakin-arc': [
