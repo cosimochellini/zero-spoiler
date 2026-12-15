@@ -855,8 +855,7 @@ A series with `features.worldMap` (One Piece, Game of Thrones;
 `src/lib/progress/series.ts`) draws a world map on its places page and on each
 place's page. One engine draws every map (`SeaChart*`, `PlaceMap`,
 `seaChartModel.ts`) and reads nothing of a series but its world, a `MapWorld`
-(`src/components/mapWorld.ts`), one of two kinds. Hunter x Hunter has no map for
-now (owner, 2026-12-01, #1732, #1733): its places page is the index alone.
+(`src/components/mapWorld.ts`), one of two kinds:
 
 - A `StaticWorld` carries its own regions, decor and route to the browser: One
   Piece's (`src/components/maps/one-piece/`), whose sea names its copy ships
@@ -866,6 +865,9 @@ now (owner, 2026-12-01, #1732, #1733): its places page is the index alone.
   and the framing; its type forbids regions and decor, since a region's id or
   outline tells a reader where the story goes. Game of Thrones' is one
   (`src/components/maps/game-of-thrones/`).
+
+Hunter x Hunter has no map for now (owner, 2026-12-01, #1732, #1733): its places
+page is the index alone.
 
 **Loading.** Each world is a chunk of its own (`WORLDS`,
 `src/components/maps/index.ts`), so a reader downloads their own series' world
