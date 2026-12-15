@@ -11,7 +11,7 @@ import {
 import { readerFor } from '~/server/archive/reader.server'
 import { bookmarkAt, opened, recordPageOf } from '~/test/gates'
 import { renderWithProviders } from '~/test/providers'
-import { loadedSeries } from '~/test/series'
+import { LOADED_SERIES, loadedSeries } from '~/test/series'
 
 import { CharacterSearch } from './CharacterSearch'
 
@@ -48,12 +48,19 @@ const CASES = PINS.flatMap((pin) =>
   (['en', 'it'] as const).map((locale) => ({
     ...pin,
     locale,
+    shown: pin.placeholder[locale],
     slug: pin.series.slug,
   })),
 )
 
 describe('CharacterSearch placeholder', () => {
-  it.each(CASES)('names $placeholder.en on $slug in $locale', (row) => {
+  it('pins every series the site files', () => {
+    expect(new Set(PINS.map(({ series }) => series.slug))).toStrictEqual(
+      new Set(LOADED_SERIES.map(({ slug }) => slug)),
+    )
+  })
+
+  it.each(CASES)('names $shown on $slug in $locale', (row) => {
     renderWithProviders(
       <CharacterSearch
         fieldId="characters"
