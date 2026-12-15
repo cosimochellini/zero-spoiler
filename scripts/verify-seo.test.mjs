@@ -47,6 +47,23 @@ describe('what is wrong with a head', () => {
     ).toEqual(['title lacks "One Piece": Ozu Junior | Zero Spoiler'])
   })
 
+  it('reads the series name in the page’s language', () => {
+    const path = '/game-of-thrones/it/characters/jon-snow'
+    const thrones = (title) =>
+      page({
+        title,
+        ogTitle: title,
+        canonical: `https://zerospoiler.app${path}`,
+      })
+
+    expect(
+      problemsOf(path, thrones('Jon Snow | Il Trono di Spade | Zero Spoiler')),
+    ).toEqual([])
+    expect(problemsOf(path, thrones('Jon Snow | Zero Spoiler'))).toEqual([
+      'title lacks "Il Trono di Spade": Jon Snow | Zero Spoiler',
+    ])
+  })
+
   it('asks no series of the hub', () => {
     expect(
       problemsOf(
