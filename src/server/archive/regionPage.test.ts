@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 
 import type { Bookmark } from '~/lib/progress/episode'
 import type { MapPoint, MapRect } from '~/lib/view/map'
+import type { Unit } from '~/test/gates'
 import { loadedSeries, ONE_PIECE_LOADED } from '~/test/series'
 
 import { placesPage } from './places.server'
@@ -119,7 +120,6 @@ const ONE_MEDIUM = [
   { place: 'kingswood', region: 'the-crownlands', in: 'episode', at: 6 },
 ] as const
 
-type Unit = 'chapter' | 'episode'
 type Locale = 'en' | 'it'
 
 const OTHER: Record<Unit, Unit> = { chapter: 'episode', episode: 'chapter' }

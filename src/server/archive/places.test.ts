@@ -10,6 +10,7 @@ import {
   opPeekPort as peekPort,
   opPlacesPage as placesPage,
 } from '~/test/archive'
+import type { Unit } from '~/test/gates'
 import { loadedSeries, ONE_PIECE_LOADED as ONE_PIECE } from '~/test/series'
 
 import { type PlacePage, placePage } from './placePage.server'
@@ -192,8 +193,6 @@ const REGION_PINS = [
     chapter: { place: 'sunspear', at: 197 },
   },
 ] as const
-
-type Unit = 'chapter' | 'episode'
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
 

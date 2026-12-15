@@ -2,19 +2,17 @@ import { describe, expect, it } from 'vitest'
 
 import type { Entity } from '~/data/types'
 import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
+import type { Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
-import { type Reader, readerFor } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
   throw new Error('Season 5 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /** Text in both locales. */
 interface Text {
@@ -225,17 +223,6 @@ const UNITS: Unit[] = ['episode', 'chapter']
 
 /** The fifth stage's last chapter (#1834). */
 const EDGE_CHAPTER = 271
-
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
 
 /** The other medium. */
 function otherOf(unit: Unit): Unit {

@@ -2,21 +2,20 @@ import { describe, expect, it } from 'vitest'
 
 import { season6 } from '~/data/series/game-of-thrones/records/season-6'
 import type { Entity } from '~/data/types'
-import { type Locale, LOCALES } from '~/i18n/locales'
-import type { Bookmark } from '~/lib/progress/episode'
+import { LOCALES } from '~/i18n/locales'
+import { slotOpen, type Unit } from '~/test/gates'
 import { LOADED_SERIES } from '~/test/series'
+import { otherAtTheEnd, reader } from '~/test/thrones'
 
 import { characterPage } from './pages.server'
 import { drawingOf } from './project.server'
-import { type Reader, readerFor } from './reader.server'
+import type { Reader } from './reader.server'
 
 const series = LOADED_SERIES.find(({ slug }) => slug === 'game-of-thrones')
 if (series === undefined) {
   throw new Error('Season 6 tests require Game of Thrones')
 }
 const { archive } = series
-
-type Unit = 'chapter' | 'episode'
 
 /** A text in both locales. */
 interface Text {
@@ -278,27 +277,9 @@ const UNITS: Unit[] = ['episode', 'chapter']
 /** The sixth stage's last episode and chapter (#1937). */
 const EDGE = { episode: 60, chapter: 344 }
 
-function at(unit: Unit, count: number): Bookmark {
-  return unit === 'chapter' ?
-      { mode: 'chapter', chapter: count }
-    : { mode: 'episode', episode: count }
-}
-
-/** A reader at this count of this unit, in this locale. */
-function reader(unit: Unit, count: number, locale: Locale = 'en'): Reader {
-  return readerFor(archive, at(unit, count), locale)
-}
-
 /** The other medium. */
 function other(source: Unit): Unit {
   return source === 'episode' ? 'chapter' : 'episode'
-}
-
-/** The reader of the other medium at its last count. */
-function otherAtTheEnd(source: Unit, locale: Locale = 'en'): Reader {
-  return source === 'episode' ?
-      reader('chapter', archive.series.chapterCeiling, locale)
-    : reader('episode', archive.series.episodeCeiling, locale)
 }
 
 /** A row with its medium named. */
@@ -331,11 +312,6 @@ const RECORD_ROWS = byUnit(RECORDS).flatMap((row) =>
 )
 
 const byText = (a: string, b: string): number => a.localeCompare(b)
-
-function opened(id: string, view: Reader): boolean {
-  const page = characterPage(id, view)
-  return page !== undefined && 'detail' in page && page.detail.slot.open
-}
 
 function character(id: string): Entity {
   const record = archive.getCharacter(id)
@@ -385,9 +361,9 @@ describe('the sixth season’s Wall cast', () => {
     (record) => {
       const gate = countOf(record, record.unit)
 
-      expect(opened(record.id, reader(record.unit, gate, record.locale))).toBe(
-        true,
-      )
+      expect(
+        slotOpen(record.id, reader(record.unit, gate, record.locale)),
+      ).toBe(true)
     },
   )
 
@@ -397,7 +373,7 @@ describe('the sixth season’s Wall cast', () => {
       const gate = countOf(record, record.unit)
 
       expect(
-        opened(record.id, reader(record.unit, gate - 1, record.locale)),
+        slotOpen(record.id, reader(record.unit, gate - 1, record.locale)),
       ).toBe(false)
     },
   )
@@ -420,15 +396,15 @@ describe('the sixth season’s Wall cast', () => {
     ({ id, source = 'episode' }) => {
       const unit = other(source)
 
-      expect(opened(id, otherAtTheEnd(source))).toBe(false)
-      expect(opened(id, reader(unit, EDGE[unit]))).toBe(false)
+      expect(slotOpen(id, otherAtTheEnd(source))).toBe(false)
+      expect(slotOpen(id, reader(unit, EDGE[unit]))).toBe(false)
     },
   )
 
   it.each(byUnit(RECORDS))(
     'opens $id by $unit at the stage’s edge',
     ({ id, unit }) => {
-      expect(opened(id, reader(unit, EDGE[unit]))).toBe(true)
+      expect(slotOpen(id, reader(unit, EDGE[unit]))).toBe(true)
     },
   )
 })
