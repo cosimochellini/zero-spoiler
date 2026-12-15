@@ -297,7 +297,7 @@ describe('the prose the gate looks for', { timeout: 30_000 }, () => {
     const dir = path.join(root, 'src/data/series/helpers/records')
     mkdirSync(dir, { recursive: true })
     writeFileSync(
-      path.join(dir, 'chronicle.ts'),
+      path.join(dir, 'media.ts'),
       'export function inBoth(at, title, body) {\n  return { episode: at[0], chapter: at[1], value: { title, body } }\n}\n',
     )
 

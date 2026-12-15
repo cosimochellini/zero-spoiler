@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { KAKIN_PHASE_ONE } from '~/data/series/hunter-x-hunter/records/kakin-phase-1'
+import { KAKIN_PHASE_1 } from '~/data/series/hunter-x-hunter/records/kakin-phase-1'
 import { KAKIN_PLACE_ENTRIES } from '~/data/series/hunter-x-hunter/records/kakin-places'
 import type { Field } from '~/data/types'
 import { LOCALES } from '~/i18n/locales'
@@ -134,7 +134,7 @@ const ANIME_HIDDEN = [...GATES.map(([id]) => id), 'kakin-empire']
 describe('Kakin phase 1’s records', () => {
   it('files exactly these records', () => {
     expect(
-      recordIds([...KAKIN_PHASE_ONE.entries, ...KAKIN_PLACE_ENTRIES]),
+      recordIds([...KAKIN_PHASE_1.entries, ...KAKIN_PLACE_ENTRIES]),
     ).toStrictEqual(recordIds(GATES.map(([id]) => ({ id }))))
   })
 })

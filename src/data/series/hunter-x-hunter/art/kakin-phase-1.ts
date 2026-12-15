@@ -496,7 +496,7 @@ const NASUBI_HEAD: Stroke[] = [
   shadow(80, 192, 66),
 ]
 
-export const KAKIN_PHASE_ONE_DRAWINGS = {
+export const KAKIN_PHASE_1_DRAWINGS = {
   // The map the king's video shows in chapter 340: the Dark Continent in a
   // ring round Lake Mobius, its outer coast in tint and its land hatched,
   // water lines on the lake, and in the middle of the lake the small
@@ -954,7 +954,7 @@ const DHARMACHAKRA: Stroke[] = [
 const KAKIN = { episode: 148, source: 'chapter' } as const
 
 /** The Kakin records of phase 1 whose drawing changes in chapters 340–412 (#1154, #1156, #1333). */
-export const kakinPhaseOneRedrawn: Redrawings = {
+export const kakinPhase1Redrawn: Redrawings = {
   'beyond-netero': [
     // The same back view with open lines rising round it: Longhi tells
     // Kurapika that Beyond marked the children he fathered through sham
@@ -1103,7 +1103,7 @@ const TENTACLE = 'M80 40 C72 30 72 18 77 12 Q80 16 83 12 C88 18 88 30 80 40'
  * each above its prince's own object, made small. Only the wiki's prose
  * describes them here, and no face is drawn on any of them.
  */
-export const kakinPhaseOneBeasts: Redrawings = {
+export const kakinPhase1Beasts: Redrawings = {
   'nasubi-hui-guo-rou': [
     // The King's head made small, and above it the form of his Guardian
     // Spirit Beast with rows of paired breasts across its body, the one

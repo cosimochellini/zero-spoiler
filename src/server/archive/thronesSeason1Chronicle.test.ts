@@ -4152,7 +4152,7 @@ function titlesOf(rows: Row[], locale: Locale): string[] {
   return rows.map((row) => titleIn(row, locale)).toSorted(byString())
 }
 
-describe('the Essos chronicles of the first stage', () => {
+describe('the chronicles of the first stage', () => {
   it('files exactly the stories the table lists', () => {
     const filed = FILED.map((row) => lineOf(row)).toSorted(byString())
     const listed = STORIES.map((row) => lineOf(row)).toSorted(byString())
@@ -4190,7 +4190,7 @@ describe('the Essos chronicles of the first stage', () => {
   })
 })
 
-describe.each(LOCALES)('the Essos chronicles in %s', (locale) => {
+describe.each(LOCALES)('the chronicles of the first stage in %s', (locale) => {
   const read = (bookmark: Bookmark): Reader =>
     readerFor(archive, bookmark, locale)
   const at = (owner: Entity, bookmark: Bookmark): string[] =>

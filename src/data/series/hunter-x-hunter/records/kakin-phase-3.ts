@@ -502,7 +502,7 @@ const FILINGS: Filing[] = [
 const FILED = filedAll(FILINGS)
 
 /** Manga-only naming scenes in chapters 371–383. */
-export const KAKIN_PHASE_THREE: Pick<HunterSaga, 'dossiers' | 'entries'> = {
+export const KAKIN_PHASE_3: Pick<HunterSaga, 'dossiers' | 'entries'> = {
   entries: [
     {
       id: 'vergei',

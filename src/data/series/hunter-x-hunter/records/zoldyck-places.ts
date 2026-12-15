@@ -1,6 +1,6 @@
 import type { PlaceDossier } from '~/data/types'
 
-import type { HunterVocabulary } from './records/saga'
+import type { HunterVocabulary } from './saga'
 
 /** The visited country and mountain; smaller estate locations stay landmarks. */
 export const ZOLDYCK_PLACES: Record<string, PlaceDossier<HunterVocabulary>> = {

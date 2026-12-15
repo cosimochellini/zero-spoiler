@@ -56,7 +56,7 @@ export const NETERO_GETA: Stroke[] = [
   { d: 'M34 109 l6 4 M118 104 l8 -3', role: 'ambient' },
 ]
 
-export const CHIMERA_ANT_PHASE_FOUR_DRAWINGS = {
+export const CHIMERA_ANT_PHASE_4_DRAWINGS = {
   // Taragetter's two dark forewings lying over his shoulders and down his
   // spine to the small of his back, seen from behind and a little to the
   // side: the near wing's leading edge in tint, the far wing narrowed and
@@ -86,7 +86,7 @@ export const CHIMERA_ANT_PHASE_FOUR_DRAWINGS = {
   ],
 } satisfies Drawings
 
-export const chimeraAntPhaseFourRedrawn: Redrawings = {
+export const chimeraAntPhase4Redrawn: Redrawings = {
   // The same shorts thrown down among the rubble, one leg folded under: Silva
   // crushes Cheetu with one blow from above, episode 117 / chapter 278. No
   // body is drawn.

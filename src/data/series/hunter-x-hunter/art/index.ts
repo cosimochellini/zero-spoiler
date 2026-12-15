@@ -27,18 +27,18 @@ import {
   chimeraAntNglRedrawn,
 } from './chimera-ant-ngl'
 import {
-  CHIMERA_ANT_PHASE_FIVE_DRAWINGS,
-  chimeraAntPhaseFiveRedrawn,
-} from './chimera-ant-phase-five'
+  CHIMERA_ANT_PHASE_3_DRAWINGS,
+  chimeraAntPhase3Redrawn,
+} from './chimera-ant-phase-3'
 import {
-  CHIMERA_ANT_PHASE_FOUR_DRAWINGS,
-  chimeraAntPhaseFourRedrawn,
+  CHIMERA_ANT_PHASE_4_DRAWINGS,
+  chimeraAntPhase4Redrawn,
   NETERO_GETA,
-} from './chimera-ant-phase-four'
+} from './chimera-ant-phase-4'
 import {
-  CHIMERA_ANT_PHASE_THREE_DRAWINGS,
-  chimeraAntPhaseThreeRedrawn,
-} from './chimera-ant-phase-three'
+  CHIMERA_ANT_PHASE_5_DRAWINGS,
+  chimeraAntPhase5Redrawn,
+} from './chimera-ant-phase-5'
 import {
   CHIMERA_ANT_PLACE_DRAWINGS,
   chimeraAntPlacesRedrawn,
@@ -60,21 +60,18 @@ import { FINAL_PHASE_DRAWINGS, finalPhaseRedrawn } from './final-phase'
 import { GREED_ISLAND_DRAWINGS, greedIslandRedrawn } from './greed-island'
 import { HEAVENS_ARENA_DRAWINGS, heavensArenaRedrawn } from './heavens-arena'
 import {
-  KAKIN_PHASE_ONE_DRAWINGS,
-  kakinPhaseOneBeasts,
-  kakinPhaseOneRedrawn,
+  KAKIN_PHASE_1_DRAWINGS,
+  kakinPhase1Beasts,
+  kakinPhase1Redrawn,
 } from './kakin-phase-1'
 import {
   BLACK_WHALE,
-  KAKIN_PHASE_TWO_DRAWINGS,
-  kakinPhaseTwoRedrawn,
+  KAKIN_PHASE_2_DRAWINGS,
+  kakinPhase2Redrawn,
 } from './kakin-phase-2'
-import {
-  KAKIN_PHASE_THREE_DRAWINGS,
-  kakinPhaseThreeRedrawn,
-} from './kakin-phase-3'
-import { KAKIN_PHASE_4_DRAWINGS, kakinPhaseFourRedrawn } from './kakin-phase-4'
-import { KAKIN_PHASE_5_DRAWINGS, kakinPhaseFiveRedrawn } from './kakin-phase-5'
+import { KAKIN_PHASE_3_DRAWINGS, kakinPhase3Redrawn } from './kakin-phase-3'
+import { KAKIN_PHASE_4_DRAWINGS, kakinPhase4Redrawn } from './kakin-phase-4'
+import { KAKIN_PHASE_5_DRAWINGS, kakinPhase5Redrawn } from './kakin-phase-5'
 import { TRICK_TOWER_DRAWINGS } from './trick-tower'
 import {
   BANDITS_SECRET,
@@ -329,9 +326,9 @@ export const DRAWINGS = {
   ...ZOLDYCK_DRAWINGS,
   ...CHAPTER_ONE_DRAWINGS,
   ...CHIMERA_ANT_PLACE_DRAWINGS,
-  ...CHIMERA_ANT_PHASE_FOUR_DRAWINGS,
-  ...CHIMERA_ANT_PHASE_FIVE_DRAWINGS,
-  ...CHIMERA_ANT_PHASE_THREE_DRAWINGS,
+  ...CHIMERA_ANT_PHASE_4_DRAWINGS,
+  ...CHIMERA_ANT_PHASE_5_DRAWINGS,
+  ...CHIMERA_ANT_PHASE_3_DRAWINGS,
   ...CHIMERA_ANT_HUNTERS_DRAWINGS,
   ...CHIMERA_ANT_NGL_DRAWINGS,
   ...CHIMERA_ANT_ROYALS_DRAWINGS,
@@ -341,9 +338,9 @@ export const DRAWINGS = {
   ...zevilArt,
   ...FINAL_PHASE_DRAWINGS,
   ...ELECTION_DRAWINGS,
-  ...KAKIN_PHASE_ONE_DRAWINGS,
-  ...KAKIN_PHASE_TWO_DRAWINGS,
-  ...KAKIN_PHASE_THREE_DRAWINGS,
+  ...KAKIN_PHASE_1_DRAWINGS,
+  ...KAKIN_PHASE_2_DRAWINGS,
+  ...KAKIN_PHASE_3_DRAWINGS,
   ...KAKIN_PHASE_4_DRAWINGS,
   ...KAKIN_PHASE_5_DRAWINGS,
   ...HEAVENS_ARENA_DRAWINGS,
@@ -1695,17 +1692,17 @@ export const REDRAWINGS: Redrawings = {
   ...chimeraAntRoyalsRedrawn,
   ...chimeraAntSquadsRedrawn,
   ...chimeraAntReturningRedrawn,
-  ...chimeraAntPhaseFourRedrawn,
-  ...chimeraAntPhaseFiveRedrawn,
-  ...chimeraAntPhaseThreeRedrawn,
+  ...chimeraAntPhase4Redrawn,
+  ...chimeraAntPhase5Redrawn,
+  ...chimeraAntPhase3Redrawn,
   ...chimeraAntPlacesRedrawn,
   ...electionRedrawn,
   ...electionReturningRedrawn,
-  ...kakinPhaseOneRedrawn,
-  ...kakinPhaseOneBeasts,
-  ...kakinPhaseTwoRedrawn,
-  ...kakinPhaseThreeRedrawn,
+  ...kakinPhase1Redrawn,
+  ...kakinPhase1Beasts,
+  ...kakinPhase2Redrawn,
+  ...kakinPhase3Redrawn,
   ...kakinReturningRedrawn,
-  ...kakinPhaseFourRedrawn,
-  ...kakinPhaseFiveRedrawn,
+  ...kakinPhase4Redrawn,
+  ...kakinPhase5Redrawn,
 }
