@@ -35,7 +35,9 @@ const series = loadedSeries('hunter-x-hunter')
 const { archive } = series
 const leaksIn = leaksOf(series)
 
-// The named scenes of episodes 1–6 / chapters 1–12, not the wiki debut floors.
+// The named scenes of episodes 1–6 / chapters 1–12, not the wiki debut floors;
+// the first eight rows' scenes are their debuts too (Hunter x Hunter Wiki
+// infoboxes and the Episode 1–2 and Chapter 1–4 summaries, read 2026-12-15).
 const RECORDS = [
   { id: 'gon-freecss', episode: 1, chapter: 1, kind: 'character' },
   { id: 'mito-freecss', episode: 1, chapter: 1, kind: 'character' },

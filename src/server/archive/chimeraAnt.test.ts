@@ -15,6 +15,7 @@ import {
 import { loadedSeries } from '~/test/series'
 
 import { characterPage, drawingsFor } from './pages.server'
+import { placePage } from './placePage.server'
 import { type Reader, readerFor } from './reader.server'
 import { relationshipsOf } from './relationships.server'
 
@@ -2232,5 +2233,16 @@ describe.each([
 ])('$id at episode $episode / chapter $chapter', ({ change, ...pin }) => {
   it(`shows the ${change} stage at its pin, never before`, () => {
     expect(stageMissedAt(archive, pin.id, pin)).toStrictEqual([])
+  })
+})
+
+describe('the Kakin Empire', () => {
+  it('is absent for an anime reader, not covered', () => {
+    expect(
+      placePage(
+        'kakin-empire',
+        readerFor(archive, { mode: 'episode', episode: 148 }, 'en'),
+      ),
+    ).toBeUndefined()
   })
 })
